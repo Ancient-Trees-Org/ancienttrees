@@ -443,8 +443,8 @@ struct WorthItButton: View {
         .buttonStyle(.plain)
         .accessibilityIdentifier(compact ? "worthit-count" : "worthit-button")
         .accessibilityLabel(cast
-            ? String(localized: "You found \(tree.name) worth the visit. Tap to undo")
-            : String(localized: "Yes, \(tree.name) was worth the visit"))
+            ? String(localized: "You found \(tree.shownName) worth the visit. Tap to undo")
+            : String(localized: "Yes, \(tree.shownName) was worth the visit"))
         .accessibilityAddTraits(cast ? .isSelected : [])
         .sheet(isPresented: $signingIn) {
             SignInSheet(reason: .feedback)

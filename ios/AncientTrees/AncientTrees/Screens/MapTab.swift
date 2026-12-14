@@ -302,7 +302,7 @@ struct MapTab: View {
                     .foregroundStyle(Brand.inkSoft)
                     .padding(.top, 6).padding(.bottom, 6)
                 SheetLink(route: .tree(n.tree.id)) {
-                    EmptyPlaceRow(name: n.tree.name,
+                    EmptyPlaceRow(name: n.tree.shownName,
                                   sub: "\(EmptyPlace.distance(n.km, units.unit)) · \(n.tree.city)",
                                   icon: "tree", inset: 0)
                 }
@@ -1185,7 +1185,7 @@ struct MapTab: View {
     private func arrivalCard(_ t: Tree) -> some View {
         VStack(spacing: 10) {
             Text("You are standing in front of").font(.caption).foregroundStyle(.secondary)
-            Text(t.name).font(.title3.bold()).multilineTextAlignment(.center)
+            Text(t.shownName).font(.title3.bold()).multilineTextAlignment(.center)
             // A tap, not a Button, drawn as the green pill it was: this card
             // sits in the sheet a thumb raises (sheetTap, 2026-11-05).
             Label(saved.isVisited(t.id) ? "Collected" : "Photograph to collect",

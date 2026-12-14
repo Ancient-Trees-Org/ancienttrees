@@ -46,7 +46,7 @@ struct TreeRow: View {
         HStack(spacing: 12) {
             thumb.accessibilityHidden(true)
             VStack(alignment: .leading, spacing: 4) {
-                Text(tree.name)
+                Text(tree.shownName)
                     .font(.brand(16, .bold))
                     .foregroundStyle(Brand.ink)
                     .lineLimit(2)
@@ -110,7 +110,7 @@ struct HighlightCard: View {
                 .overlay(alignment: .topLeading) {
                     if saved.isVisited(tree.id) { SeenTag().padding(8) }
                 }
-            Text(tree.name)
+            Text(tree.shownName)
                 .font(.brand(15, .bold))
                 .foregroundStyle(Brand.ink)
                 .lineLimit(2, reservesSpace: true)

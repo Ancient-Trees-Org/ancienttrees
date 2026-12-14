@@ -45,17 +45,17 @@ struct TreePlaceHeader: View {
                 Color.clear.frame(width: 38, height: 38)
             } else {
                 ShareLink(item: Shared.page(tree.url, from: "map_card")!,
-                          subject: Text(tree.name)) {
+                          subject: Text(tree.shownName)) {
                     PlaceCircle(symbol: "square.and.arrow.up")
                 }
                 .buttonStyle(.plain)
                 .countsShare("map_card")
-                .accessibilityLabel("Share \(tree.name)")
+                .accessibilityLabel("Share \(tree.shownName)")
                 .accessibilityIdentifier("place-share")
             }
 
             VStack(spacing: 2) {
-                Text(tree.name)
+                Text(tree.shownName)
                     .font(.brand(20, .bold, relativeTo: .title3))
                     .foregroundStyle(Brand.ink)
                     .lineLimit(3)

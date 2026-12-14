@@ -128,7 +128,7 @@ struct VisitorPhotosView: View {
                     .clipShape(Self.tileShape)
                     .contentShape(.rect)
                     .accessibilityElement(children: .ignore)
-                    .accessibilityLabel("\(it.tree.name), \(it.tree.city)")
+                    .accessibilityLabel("\(it.tree.shownName), \(it.tree.city)")
             }
             .buttonStyle(.plain)
             .doubleTapHeart(it.row.sighting_id.uuidString.lowercased())
@@ -144,7 +144,7 @@ struct VisitorPhotosView: View {
                 // city. A text-high link here was a 34 point button under
                 // Apple's 44 and a right edge short of the others (appfit
                 // SMALL and TRAIL, ios.yml red 2026-11-20).
-                VisitorTitle(name: it.tree.name, width: width)
+                VisitorTitle(name: it.tree.shownName, width: width)
                     .accessibilityHidden(true)
                 VisitorLine(row: it.row, width: width) { _ in open(it) }
             }

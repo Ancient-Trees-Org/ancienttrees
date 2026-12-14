@@ -75,7 +75,7 @@ struct ContributeView: View {
                     if let t = about {
                         Section {
                             VStack(alignment: .leading, spacing: 3) {
-                                Text(t.name).font(.callout.weight(.semibold))
+                                Text(t.shownName).font(.callout.weight(.semibold))
                                 Text(t.city).font(.footnote).foregroundStyle(.secondary)
                             }
                         } header: {

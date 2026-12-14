@@ -106,6 +106,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.zIndex
 import app.ancienttrees.R
+import app.ancienttrees.feed.shownName
 import app.ancienttrees.feed.SpeciesShown
 import app.ancienttrees.feed.shownCommonName
 import app.ancienttrees.account.Account
@@ -285,7 +286,8 @@ fun TreeDetail(
     // prints our own name in the app's language (SpeciesShown).
     LaunchedEffect(tree.id) {
         val age = tree.age?.let { Tree.firstAgeClause(it).ifEmpty { it } }.orEmpty()
-        translation.prepare(listOf(tree.name, age, tree.story, tree.howToRecognise, tree.access, tree.transport))
+        // A title we translated ourselves (tree.titles) needs no machine pass.
+        translation.prepare(listOf(if (tree.shownName != tree.name) "" else tree.name, age, tree.story, tree.howToRecognise, tree.access, tree.transport))
     }
     androidx.compose.runtime.CompositionLocalProvider(LocalTranslation provides translation) {
     PlainText { TreeDetailInner(tree = tree, account = account, signedIn = signedIn, fix = fix, hearted = hearted, collected = collected, votes = votes, counts = counts, actions = actions, openPhotoAtStart = openPhotoAtStart, openCollectAtStart = openCollectAtStart) }
@@ -608,7 +610,7 @@ private fun TreeDetailInner(
     if (choosingCollect) {
         BrandSheet(
             icon = if (collected) Sym.VerifiedFill else Sym.PhotoCamera,
-            title = if (collected) stringResource(R.string.collected_title, tree.name) else stringResource(R.string.collect_title, tree.name),
+            title = if (collected) stringResource(R.string.collected_title, tree.shownName) else stringResource(R.string.collect_title, tree.shownName),
             message = if (collected) actions.collectedAt?.let {
                 stringResource(R.string.collected_on, java.text.DateFormat.getDateInstance(java.text.DateFormat.LONG).format(java.util.Date(it)))
             } else stringResource(R.string.collect_lead),
@@ -1037,7 +1039,7 @@ private fun Header(tree: Tree, votes: MyVotes, counts: VoteCounts, signedIn: Boo
     val brand = Brand.colors
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
         Text(
-            translated(tree.name),
+            if (tree.shownName != tree.name) tree.shownName else translated(tree.name),
             fontFamily = BrandFace,
             fontWeight = FontWeight.Bold,
             fontSize = 30.sp,
@@ -1097,7 +1099,7 @@ private fun WorthItButton(tree: Tree, votes: MyVotes, counts: VoteCounts, signed
     val brand = Brand.colors
     val scope = rememberCoroutineScope()
     val cast = votes.vote(tree.id) == "up"
-    val label = if (cast) stringResource(R.string.worth_cast, tree.name) else stringResource(R.string.worth_ask, tree.name)
+    val label = if (cast) stringResource(R.string.worth_cast, tree.shownName) else stringResource(R.string.worth_ask, tree.shownName)
     fun send(why: String) = scope.launch {
         Submission.feedback(tree.city, Submission.treeField(tree.id, tree.name), why, account.fresh()?.accessToken)
     }
@@ -1347,7 +1349,7 @@ private fun YourPhotos(tree: Tree, actions: TreePageActions, onOpen: (Int) -> Un
         }
         val share = actions.onShareOwn
         if (shots.first().published && share != null) {
-            val text = stringResource(R.string.tree_your_photo_share_text, tree.name, tree.city)
+            val text = stringResource(R.string.tree_your_photo_share_text, tree.shownName, tree.city)
             SheetButtonView(SheetButton(stringResource(R.string.tree_your_photo_share), SheetKind.SECONDARY, icon = Sym.Share) { share(text) }, Modifier.testTag("tree-your-photo-share"))
         }
     }
@@ -1540,7 +1542,7 @@ private fun NotesSection(tree: Tree, account: Account, signedIn: Boolean, action
         val named = me?.takeIf { it.second }?.first
         BrandSheet(
             title = stringResource(R.string.note_sheet_title),
-            message = tree.name,
+            message = tree.shownName,
             onDismiss = { writing = false },
             footnote = if (failed) stringResource(R.string.note_failed) else null,
             buttons = buildList {
@@ -1995,7 +1997,7 @@ private fun ActionBar(
                 BarCircle(collectIcon, collectLabel, on = collected, tag = "tree-collect", onClick = onCollect)
             }
             // SaveHeart, inBar.
-            val save = if (hearted) stringResource(R.string.saved_tap_remove, tree.name) else stringResource(R.string.save_tree, tree.name)
+            val save = if (hearted) stringResource(R.string.saved_tap_remove, tree.shownName) else stringResource(R.string.save_tree, tree.shownName)
             BarCircle(
                 if (hearted) Sym.BookmarkFill else Sym.Bookmark,
                 save,

@@ -48,6 +48,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import android.content.res.Resources
 import app.ancienttrees.R
+import app.ancienttrees.feed.shownName
 import app.ancienttrees.feed.SpeciesShown
 import app.ancienttrees.feed.shownCommonName
 import androidx.compose.ui.platform.testTag
@@ -108,7 +109,8 @@ private class SearchIndex(c: Catalogue) {
     val countries: List<CountryRow> = c.byCountry.map { (name, ts) ->
         CountryRow(name, ts.size, ts.map { it.citySlug }.toSet().size)
     }.sortedByDescending { it.count }
-    val folded: List<Pair<Tree, String>> = c.trees.map { it to fold(it.name) }
+    // Both titles: a Dutch phone finds "De eik van Baarn" by either.
+    val folded: List<Pair<Tree, String>> = c.trees.map { it to fold(if (it.shownName == it.name) it.name else it.name + " " + it.shownName) }
 
     fun treesNamed(q: String): List<Tree> = folded.filter { it.second.startsWith(q) || it.second.contains(" $q") }.map { it.first }
 
@@ -412,7 +414,7 @@ fun MapSearch(
                 val near = nearby
                 if (near.isNotEmpty()) {
                     item { Head(stringResource(R.string.feed_near)) }
-                    for (t in near) item { Box(Modifier.testTag("search-result-tree")) { ResultRow(t.name, "${t.shownCommonName} · ${t.city}", Sym.Park, query) { pick(SearchHit.OneTree(t)) } } }
+                    for (t in near) item { Box(Modifier.testTag("search-result-tree")) { ResultRow(t.shownName, "${t.shownCommonName} · ${t.city}", Sym.Park, query) { pick(SearchHit.OneTree(t)) } } }
                 }
                 item { Head(stringResource(R.string.search_places_worth)) }
                 for (c in index.cities.take(6)) {
@@ -455,7 +457,7 @@ fun MapSearch(
                         item { Head(stringResource(R.string.search_nearest_tree)) }
                         item {
                             Box(Modifier.testTag("empty-place-nearest")) {
-                                PlainResultRow(t.name, stringResource(R.string.search_distance_from, EmptyPlace.distance(km), town.name, t.city), Sym.Park, onClick = { pick(SearchHit.OneTree(t)) })
+                                PlainResultRow(t.shownName, stringResource(R.string.search_distance_from, EmptyPlace.distance(km), town.name, t.city), Sym.Park, onClick = { pick(SearchHit.OneTree(t)) })
                             }
                         }
                     }
@@ -486,7 +488,7 @@ fun MapSearch(
                 }
                 if (showTrees && r.trees.isNotEmpty()) {
                     if (lane == Lane.TOP) item { Head(stringResource(R.string.search_lane_trees)) }
-                    for (t in r.trees) item { Box(Modifier.testTag("search-result-tree")) { ResultRow(t.name, "${t.shownCommonName} · ${t.city}", Sym.Park, query) { pick(SearchHit.OneTree(t)) } } }
+                    for (t in r.trees) item { Box(Modifier.testTag("search-result-tree")) { ResultRow(t.shownName, "${t.shownCommonName} · ${t.city}", Sym.Park, query) { pick(SearchHit.OneTree(t)) } } }
                 }
                 // Below everything of ours, as Spotify puts people under the music.
                 if (whoRows.isNotEmpty()) {

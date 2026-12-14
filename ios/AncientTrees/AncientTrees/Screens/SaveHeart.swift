@@ -45,8 +45,8 @@ struct SaveHeart: View {
         Button(action: tap) { glyph }
             .buttonStyle(.plain)
             .accessibilityIdentifier("save-heart")
-            .accessibilityLabel(isSaved ? String(localized: "Saved \(tree.name). Tap to remove")
-                                        : String(localized: "Save \(tree.name)", comment: "VoiceOver label: save this tree to Want to visit"))
+            .accessibilityLabel(isSaved ? String(localized: "Saved \(tree.shownName). Tap to remove")
+                                        : String(localized: "Save \(tree.shownName)", comment: "VoiceOver label: save this tree to Want to visit"))
             .sensoryFeedback(.selection, trigger: isSaved)
     }
 

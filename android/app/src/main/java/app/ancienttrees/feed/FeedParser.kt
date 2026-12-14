@@ -243,6 +243,9 @@ object FeedParser {
         return Tree(
             id = o.need("id"),
             name = o.need("name"),
+            titles = o.optJSONObject("titles")?.let { s ->
+                s.keys().asSequence().mapNotNull { k -> s.optString(k).takeIf { it.isNotBlank() }?.let { k to it } }.toMap()
+            }.orEmpty(),
             species = o.need("species"),
             age = o.text("age"),
             ageShort = o.text("age_short"),

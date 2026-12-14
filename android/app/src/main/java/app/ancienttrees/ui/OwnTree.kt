@@ -84,6 +84,7 @@ import androidx.compose.ui.unit.sp
 import androidx.compose.ui.zIndex
 import androidx.core.content.FileProvider
 import app.ancienttrees.R
+import app.ancienttrees.feed.shownName
 import app.ancienttrees.feed.SpeciesShown
 import app.ancienttrees.feed.shownCommonName
 import app.ancienttrees.account.Collector
@@ -210,7 +211,7 @@ private fun OwnTreeInner(
             ) {
                 Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     Text(
-                        tree.name,
+                        tree.shownName,
                         fontFamily = BrandFace,
                         fontWeight = FontWeight.Bold,
                         fontSize = 30.sp,
@@ -301,7 +302,7 @@ private fun OwnTreeInner(
                         val image = card?.let { androidx.core.content.FileProvider.getUriForFile(context, context.packageName + ".photos", it) }
                         val send = Intent(Intent.ACTION_SEND).apply {
                             type = if (image != null) "image/jpeg" else "text/plain"
-                            putExtra(Intent.EXTRA_SUBJECT, tree.name)
+                            putExtra(Intent.EXTRA_SUBJECT, tree.shownName)
                             putExtra(Intent.EXTRA_TEXT, url)
                             if (image != null) {
                                 putExtra(Intent.EXTRA_STREAM, image)
@@ -358,7 +359,7 @@ private fun OwnTreeInner(
     }
     if (removing) {
         BrandSheet(
-            title = stringResource(R.string.ot_remove_title, tree.name),
+            title = stringResource(R.string.ot_remove_title, tree.shownName),
             message = stringResource(R.string.ot_remove_body),
             onDismiss = { removing = false },
             buttons = listOf(

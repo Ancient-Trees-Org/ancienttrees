@@ -1113,7 +1113,7 @@ struct CollectSheet: View {
                             .contentShape(.rect)
                     }
                     .buttonStyle(.plain)
-                    .accessibilityLabel("Compare \(t.name)")
+                    .accessibilityLabel("Compare \(t.shownName)")
                     .accessibilityIdentifier("collect-compare-\(i)")
                 }
             }
@@ -1268,7 +1268,7 @@ struct CollectSheet: View {
     /// be offered as a thing you can confirm.
     private func compareState(_ t: Tree) -> some View {
         VStack(spacing: 0) {
-            sheetTitle(t.name)
+            sheetTitle(t.shownName)
             sheetMessage(Self.candidateLabel(species: t.shownCommonName,
                                              metres: (at != nil || location.known)
                                                  ? Int(Geo.km(at ?? origin, (t.lat, t.lng)) * 1000)
@@ -1383,7 +1383,7 @@ struct CollectSheet: View {
         HStack(alignment: .top, spacing: 12) {
             thumb(t)
             VStack(alignment: .leading, spacing: 3) {
-                Text(t.name)
+                Text(t.shownName)
                     .font(.brand(16, .bold))
                     .foregroundStyle(Brand.ink)
                     .multilineTextAlignment(.leading)
@@ -1464,8 +1464,8 @@ struct CollectSheet: View {
             SheetIconTile(symbol: newFind ? "checkmark.seal.fill" : "photo.fill").padding(.bottom, 16)
             // A tree already in your trees is not found again: the photo is
             // the news, so the title says that and nothing celebrates.
-            sheetTitle(newFind ? String(localized: "You found \(Self.midSentence(t.name))")
-                       : Self.addedTitle(count: sentPhotos.count, name: t.name))
+            sheetTitle(newFind ? String(localized: "You found \(Self.midSentence(t.shownName))")
+                       : Self.addedTitle(count: sentPhotos.count, name: t.shownName))
             sheetMessage(subtitle(t))
             if let claimedId, !sentPhotos.isEmpty {
                 sendRow(claimedId)
@@ -1512,7 +1512,7 @@ struct CollectSheet: View {
             // sharing the note (CONVENTIONS.md "Where the payoff share sits":
             // AllTrails and Strava share after saving, never inside the form).
             if let url = Shared.page(t.url, from: "collect") {
-                ShareLink(item: url, subject: Text(t.name), message: Text("\(t.name), \(t.city).")) {
+                ShareLink(item: url, subject: Text(t.shownName), message: Text("\(t.shownName), \(t.city).")) {
                     Label("Share this tree", systemImage: "square.and.arrow.up")
                 }
                 .buttonStyle(SheetButtonStyle(kind: .secondary))

@@ -87,6 +87,7 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import app.ancienttrees.R
+import app.ancienttrees.feed.shownName
 import app.ancienttrees.feed.SpeciesShown
 import app.ancienttrees.feed.shownCommonName
 import app.ancienttrees.account.Account
@@ -1027,7 +1028,7 @@ private fun IdentifyStep(
             candidates.forEachIndexed { i, t ->
                 Box {
                     CandidateRow(t, here, located, compass, Modifier.clickable(role = Role.Button) { onPick(t) }.testTag("collect-candidate-$i"))
-                    val label = stringResource(R.string.cf_compare_named, t.name)
+                    val label = stringResource(R.string.cf_compare_named, t.shownName)
                     Box(
                         contentAlignment = Alignment.Center,
                         modifier = Modifier
@@ -1120,7 +1121,7 @@ private fun CandidateRow(t: Tree, here: Here, located: Boolean, compass: Array<S
         }
         Spacer(Modifier.width(12.dp))
         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
-            Text(t.name, fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 16.sp, color = brand.ink)
+            Text(t.shownName, fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 16.sp, color = brand.ink)
             Text(candidateLabel(t, here, located, compass), fontSize = 13.sp, color = brand.inkSoft)
             if (t.howToRecognise.isNotEmpty()) {
                 Text(t.howToRecognise, fontSize = 13.sp, color = brand.ink, maxLines = 2, overflow = TextOverflow.Ellipsis)
@@ -1138,7 +1139,7 @@ private fun CandidateRow(t: Tree, here: Here, located: Boolean, compass: Array<S
 private fun ColumnScope.CompareStep(t: Tree, here: Here, located: Boolean, onThis: () -> Unit, onBack: () -> Unit) {
     val brand = Brand.colors
     val compass = stringArrayResource(R.array.cf_compass)
-    SheetTitleText(t.name)
+    SheetTitleText(t.shownName)
     SheetMessageText(candidateLabel(t, here, located, compass))
     t.photo?.let { p ->
         RemoteImage(p.full, null, Modifier.padding(top = 18.dp).fillMaxWidth().height(220.dp).clip(RoundedCornerShape(14.dp)))
@@ -1195,7 +1196,7 @@ private fun ColumnScope.TickedStep(t: Tree, newFind: Boolean, pinReported: Boole
 
     SheetIconTile(if (newFind) Sym.VerifiedFill else Sym.ImageFill)
     Spacer(Modifier.height(16.dp))
-    SheetTitleText(stringResource(if (newFind) R.string.cf_you_found else R.string.cf_photo_added, t.name))
+    SheetTitleText(stringResource(if (newFind) R.string.cf_you_found else R.string.cf_photo_added, t.shownName))
     val age = CollectRules.ageNeedsOld(t.age)?.let { needs -> if (needs) stringResource(R.string.cf_age_old, t.age!!.trim()) else t.age!!.trim() }
     SheetMessageText(listOfNotNull(t.shownCommonName.ifEmpty { null }, age).joinToString(", "))
     if (pinReported) SheetFootnoteText(stringResource(R.string.cf_pin_thanks))

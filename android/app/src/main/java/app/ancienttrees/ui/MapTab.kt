@@ -56,6 +56,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
 import app.ancienttrees.R
+import app.ancienttrees.feed.shownName
 import app.ancienttrees.feed.SpeciesShown
 import app.ancienttrees.feed.shownCommonName
 import androidx.compose.ui.res.stringResource
@@ -929,10 +930,10 @@ internal fun TreePlaceHeader(tree: Tree, onShare: () -> Unit, onClose: () -> Uni
         horizontalArrangement = Arrangement.spacedBy(12.dp),
         modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp).offset(y = (-14).dp).padding(bottom = 2.dp),
     ) {
-        PlaceCircle(Sym.Share, stringResource(R.string.map_share_tree, tree.name), onShare)
+        PlaceCircle(Sym.Share, stringResource(R.string.map_share_tree, tree.shownName), onShare)
         Column(Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally) {
             Text(
-                tree.name,
+                tree.shownName,
                 fontFamily = BrandFace,
                 fontWeight = FontWeight.Bold,
                 fontSize = 20.sp,
@@ -1173,7 +1174,7 @@ private fun ArrivalCard(tree: Tree, collected: Boolean, onCollect: () -> Unit) {
         modifier = Modifier.fillMaxWidth().background(brand.surfaceMuted, RoundedCornerShape(14.dp)).padding(16.dp),
     ) {
         Text(stringResource(R.string.map_standing_in_front), fontSize = 12.sp, color = brand.inkSoft)
-        Text(tree.name, fontSize = 20.sp, fontWeight = FontWeight.Bold, color = brand.ink, textAlign = TextAlign.Center)
+        Text(tree.shownName, fontSize = 20.sp, fontWeight = FontWeight.Bold, color = brand.ink, textAlign = TextAlign.Center)
         Row(
             horizontalArrangement = Arrangement.Center,
             verticalAlignment = Alignment.CenterVertically,

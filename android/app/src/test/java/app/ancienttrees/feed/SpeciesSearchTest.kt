@@ -73,4 +73,21 @@ class SpeciesSearchTest {
         assertEquals(SpeciesSearch.fold("Liškiava"), SpeciesSearch.fold("Liškiava"))
         assertEquals("zurich", SpeciesSearch.fold("Zürich"))
     }
+
+    // Our titles are descriptions, so a Dutch phone reads its own (Hidde, 2026-12-14).
+    @Test fun aDutchPhonePrintsOurDutchTitle() {
+        val t = Tree(
+            id = "baa_001", name = "The Oak of Baarn", titles = mapOf("nl" to "De eik van Baarn"),
+            species = "Pedunculate Oak (Quercus robur)", age = null, ageShort = null,
+            lat = 52.2, lng = 5.3, city = "Baarn", citySlug = "baarn", country = "Netherlands",
+            neighbourhood = "", access = "", paidEntry = false, transport = "", story = "s",
+            storyLatin = emptyList(), howToRecognise = "", url = "/baarn/baa_001", precision = Precision.CONFIRMED,
+            photo = null, saves = 0, mini = false,
+        )
+        assertEquals("De eik van Baarn", t.shownName("nl"))
+        assertEquals("The Oak of Baarn", t.shownName("en"))
+        assertEquals("The Oak of Baarn", t.shownName("de"))
+        val row = """{"version":"v1","count":1,"trees":[{"id":"a1","name":"The Oak","titles":{"nl":"De eik"},"species":"Oak","lat":52.1,"lng":5.2,"city":"Baarn","city_slug":"baarn","country":"Netherlands","story":"Old.","url":"/baarn/oak"}]}"""
+        assertEquals("De eik", FeedParser.trees(row).rows.single().shownName("nl"))
+    }
 }

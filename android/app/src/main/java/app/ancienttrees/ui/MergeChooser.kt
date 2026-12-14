@@ -29,6 +29,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import app.ancienttrees.R
+import app.ancienttrees.feed.shownName
 import app.ancienttrees.feed.SpeciesShown
 import app.ancienttrees.feed.shownCommonName
 import app.ancienttrees.feed.Catalogue
@@ -86,7 +87,7 @@ fun MergeChooser(
                 val metres = (Geo.km(lat, lng, t.lat, t.lng) * 1000).toInt()
                 SpeciesListRow(onClick = { confirming = t }) {
                     Column(Modifier.weight(1f)) {
-                        Text(t.name, fontSize = 17.sp, color = brand.ink)
+                        Text(t.shownName, fontSize = 17.sp, color = brand.ink)
                         Spacer(Modifier.padding(top = 2.dp))
                         Text("${t.shownCommonName} · ${CollectRules.distance(metres, Units.now)}", fontSize = 13.sp, color = brand.inkSoft)
                     }
@@ -99,7 +100,7 @@ fun MergeChooser(
     confirming?.let { t ->
         BrandSheet(
             icon = Sym.Merge,
-            title = stringResource(R.string.mg_confirm_title, t.name),
+            title = stringResource(R.string.mg_confirm_title, t.shownName),
             message = stringResource(R.string.mg_confirm_body),
             onDismiss = { confirming = null },
             buttons = listOf(

@@ -1,0 +1,6742 @@
+{
+"aac_001": {
+"en": "The Forster Linde",
+"de": "Die Forster Linde"
+},
+"ali_006": {
+"en": "Ficus of Parque de Canalejas",
+"es": "Ficus del Parque de Canalejas"
+},
+"ali_007": {
+"en": "Ficus of Parque de Canalejas (west)",
+"es": "Ficus del Parque de Canalejas (oeste)"
+},
+"ali_008": {
+"en": "The Ficus de Benalúa",
+"es": "El Ficus de Benalúa"
+},
+"ali_009": {
+"en": "The Fig of Plaza de Navarro Rodrigo",
+"es": "El ficus de la Plaza de Navarro Rodrigo"
+},
+"ali_010": {
+"en": "The Ficus of Avenida de Salamanca",
+"es": "El ficus de la Avenida de Salamanca"
+},
+"ali_011": {
+"en": "The Fig of Paseito de Ramiro",
+"es": "El ficus del Paseito de Ramiro"
+},
+"ali_012": {
+"en": "Ficus of Parque de Canalejas (north)",
+"es": "Ficus del Parque de Canalejas (norte)"
+},
+"ali_013": {
+"en": "Ficus of Parque de Canalejas (south)",
+"es": "Ficus del Parque de Canalejas (sur)"
+},
+"ali_014": {
+"en": "The Ficus of Plaza de la Pipa",
+"es": "El ficus de la Plaza de la Pipa"
+},
+"ali_015": {
+"en": "The Araucaria of Plaza de Calvo Sotelo",
+"es": "La Araucaria de la Plaza de Calvo Sotelo"
+},
+"ali_016": {
+"en": "The Ficus of Plaza de Calvo Sotelo",
+"es": "El ficus de la Plaza de Calvo Sotelo"
+},
+"ali_017": {
+"en": "The Araucaria of Plaza de Santa Teresa",
+"es": "La Araucaria de la Plaza de Santa Teresa"
+},
+"ali_018": {
+"en": "The Araucaria of Plaza de Galicia",
+"es": "La Araucaria de la Plaza de Galicia"
+},
+"ali_019": {
+"en": "The Centenary Olives of Plaza de Galicia",
+"es": "Los Olivos Centenarios de la Plaza de Galicia"
+},
+"ali_020": {
+"en": "The Centenary Elms of Panteón de Quijano",
+"es": "Los Olmos Centenarios del Panteón de Quijano"
+},
+"ali_021": {
+"en": "The Silky Oaks of Passeig de Canalejas",
+"es": "Los Robles Australianos del Passeig de Canalejas"
+},
+"ame_001": {
+"en": "The Catalpa on the City Wall",
+"nl": "De trompetboom op de stadswal"
+},
+"ame_002": {
+"en": "The Oak at the Hertekop",
+"nl": "De eik bij de Hertekop"
+},
+"ame_003": {
+"en": "The Copper Beech of the Xaverius Church",
+"nl": "De rode beuk van de Xaveriuskerk"
+},
+"ame_004": {
+"en": "The Plane of the Snouckaertlaan",
+"nl": "De plataan van de Snouckaertlaan"
+},
+"ame_005": {
+"en": "The Weeping Silver Lime of Park Schothorst",
+"nl": "De treurzilverlinde van Park Schothorst"
+},
+"ame_006": {
+"en": "The Copper Beech behind the Amershof",
+"nl": "De rode beuk achter de Amershof"
+},
+"ame_007": {
+"en": "The Copper Beech at the Zonnehof",
+"nl": "De rode beuk bij de Zonnehof"
+},
+"ame_008": {
+"en": "The Plane of the Sint Jorisschool",
+"nl": "De plataan van de Sint Jorisschool"
+},
+"ame_009": {
+"en": "The Plane of the Catholic Cemetery",
+"nl": "De plataan van de katholieke begraafplaats"
+},
+"ame_010": {
+"en": "The Copper Beech of the Old Library",
+"nl": "De rode beuk van de oude bibliotheek"
+},
+"ame_011": {
+"en": "The Sweet Chestnut of the Old Barracks",
+"nl": "De tamme kastanje van de oude kazerne"
+},
+"ame_012": {
+"en": "The Hungarian Oak of Randenbroek",
+"nl": "De Hongaarse eik van Randenbroek"
+},
+"ame_013": {
+"en": "The Horse Chestnut of the Station Square",
+"nl": "De paardenkastanje op het Stationsplein"
+},
+"ame_014": {
+"en": "The Red Horse Chestnut by the Tower",
+"nl": "De rode paardenkastanje bij de toren"
+},
+"ame_015": {
+"en": "The Bald Cypress at the Monnikendam",
+"nl": "De moerascipres bij de Monnikendam"
+},
+"ame_016": {
+"en": "The King's Lime at the Stadsring",
+"nl": "De Koningslinde aan de Stadsring"
+},
+"ame_017": {
+"en": "The Last Lime of the Westsingel",
+"nl": "De laatste linde van de Westsingel"
+},
+"ame_018": {
+"en": "The Lime of the Havik",
+"nl": "De linde van de Havik"
+},
+"ame_019": {
+"en": "The Oak at the Randenbroek Pond",
+"nl": "De eik aan de vijver van Randenbroek"
+},
+"ame_020": {
+"en": "The Planes at the Randenbroek Gate",
+"nl": "De platanen bij de poort van Randenbroek"
+},
+"ame_021": {
+"en": "The Yew of Randenbroek",
+"nl": "De taxus van Randenbroek"
+},
+"ams_001": {
+"en": "The Heimanseik",
+"nl": "De Heimanseik"
+},
+"ams_002": {
+"en": "The Leidsebosje Planes",
+"nl": "De platanen van het Leidsebosje"
+},
+"ams_003": {
+"en": "The Vondelpark Poplar",
+"nl": "De populier van het Vondelpark"
+},
+"ams_004": {
+"en": "The Wertheimpark Wingnut",
+"nl": "De vleugelnoot van het Wertheimpark"
+},
+"ams_005": {
+"en": "The Cycad of the Hortus",
+"nl": "De broodboom van de Hortus"
+},
+"ams_006": {
+"en": "The Olifantsiep",
+"nl": "De Olifantsiep"
+},
+"ams_007": {
+"en": "The Lomanstraat Cathedral of Trees",
+"nl": "De Kathedraal van Bomen in de Lomanstraat"
+},
+"ams_008": {
+"en": "The Amstelkade Olive Willow",
+"nl": "De olijfwilg van de Amstelkade"
+},
+"ams_009": {
+"en": "The Wingnuts of Amstelveld",
+"nl": "De vleugelnoten van het Amstelveld"
+},
+"ams_010": {
+"en": "The Rijksmuseum Wingnut",
+"nl": "De vleugelnoot van het Rijksmuseum"
+},
+"ams_011": {
+"en": "The Turkish Hazel of the Hortus",
+"nl": "De boomhazelaar van de Hortus"
+},
+"ams_016": {
+"en": "The Turner's Oak of the Hortus",
+"nl": "De Turner-eik van de Hortus"
+},
+"ams_018": {
+"en": "The Westkant Plane of Wertheimpark",
+"nl": "De westelijke plataan van het Wertheimpark"
+},
+"ams_019": {
+"en": "The Oriental Plane of Wertheimpark",
+"nl": "De oosterse plataan van het Wertheimpark"
+},
+"ams_020": {
+"en": "The Leopold Maple of Wertheimpark",
+"nl": "De Leopold-esdoorn van het Wertheimpark"
+},
+"ams_021": {
+"en": "The Oudemanhuispoort Elm",
+"nl": "De iep van de Oudemanhuispoort"
+},
+"ams_022": {
+"en": "The Wilhelminalinde",
+"nl": "De Wilhelminalinde"
+},
+"ams_023": {
+"en": "The Van Loon Copper Beech",
+"nl": "De rode beuk van Van Loon"
+},
+"ams_024": {
+"en": "The Rijksmuseum Poplar",
+"nl": "De populier van het Rijksmuseum"
+},
+"ams_027": {
+"en": "The Leaning Poplar of the Weteringschans",
+"nl": "De scheve populier van de Weteringschans"
+},
+"ams_028": {
+"en": "The Weteringplantsoen Plane",
+"nl": "De plataan van het Weteringplantsoen"
+},
+"ams_030": {
+"en": "The Falckplantsoen Pagoda Tree",
+"nl": "De honingboom van het Falckplantsoen"
+},
+"ams_032": {
+"en": "The Last Elm of Stationsplein",
+"nl": "De laatste iep van het Stationsplein"
+},
+"ams_034": {
+"en": "The Jakoba Mulder Tulip Tree",
+"nl": "De Jakoba Mulder Tulpenboom"
+},
+"ams_035": {
+"en": "The Old Lady of the Forest",
+"nl": "De Oude Dame van het Bos"
+},
+"ams_039": {
+"en": "The Beatrix Lime",
+"nl": "De Beatrix Linde"
+},
+"ams_040": {
+"en": "The Catalpa of the Cleopatralaan",
+"nl": "De Trompetboom van de Cleopatralaan"
+},
+"ams_041": {
+"en": "The Canadian Poplar of Entrepothof",
+"nl": "De Canadapopulier van de Entrepothof"
+},
+"arn_002": {
+"en": "The Dalweg Oak",
+"nl": "De Dalweg-eik"
+},
+"arn_003": {
+"en": "The Huissensedijk Plane",
+"nl": "De plataan van de Huissensedijk"
+},
+"arn_004": {
+"en": "The Poplar of Lauwersgrachtpark",
+"nl": "De populier van het Lauwersgrachtpark"
+},
+"arn_005": {
+"en": "The Scarlet Oak of Velperplein",
+"nl": "De scharlaken eik van Velperplein"
+},
+"arn_006": {
+"en": "The Weeping Pagoda Tree of Musis Sacrum",
+"nl": "De treurhoningboom van Musis Sacrum"
+},
+"arn_007": {
+"en": "The Oriental Plane of Velperplein",
+"nl": "De oosterse plataan van Velperplein"
+},
+"arn_008": {
+"en": "The Black Walnut of Velperplein",
+"nl": "De zwarte walnoot van Velperplein"
+},
+"arn_009": {
+"en": "The Sessile Oak of Musispark",
+"nl": "De wintereik van Musispark"
+},
+"arn_010": {
+"en": "The Lorentz Monument Oak",
+"nl": "De eik bij het Lorentz-monument"
+},
+"arn_011": {
+"en": "The Watermill Oak",
+"nl": "De watermolen-eik"
+},
+"arn_012": {
+"en": "The North Meadow Oak",
+"nl": "De eik van de noordweide"
+},
+"arn_013": {
+"en": "The Zijpendaalseweg Oak",
+"nl": "De eik van de Zijpendaalseweg"
+},
+"arn_014": {
+"en": "The Sonsbeek Yew",
+"nl": "De taxus van Sonsbeek"
+},
+"arn_016": {
+"en": "The Sonsbeek Forest Chestnut",
+"nl": "De boskastanje van Sonsbeek"
+},
+"arn_017": {
+"en": "The Willemsplein Plane",
+"nl": "De plataan van Willemsplein"
+},
+"arn_018": {
+"en": "The Zijpendaalseweg Lime",
+"nl": "De linde van de Zijpendaalseweg"
+},
+"arn_019": {
+"en": "The Nieuwe Plein Plane",
+"nl": "De plataan van Nieuwe Plein"
+},
+"arn_021": {
+"en": "The Plane of Lauwersgrachtpark",
+"nl": "De plataan van het Lauwersgrachtpark"
+},
+"arn_023": {
+"en": "The Boulevard Heuvelink Plane",
+"nl": "De plataan van Boulevard Heuvelink"
+},
+"arn_024": {
+"en": "The Agnietenstraat Turkey Oak",
+"nl": "De Moseik van de Agnietenstraat"
+},
+"arn_025": {
+"en": "The Velperweg Copper Beech",
+"nl": "De rode beuk van de Velperweg"
+},
+"arn_026": {
+"en": "The Zijpendaal Giant Arborvitae",
+"nl": "De reuzenlevensboom van Zijpendaal"
+},
+"arn_027": {
+"en": "The Zijpendaal Oak",
+"nl": "De Zijpendaal-eik"
+},
+"arn_028": {
+"en": "The Hungarian Oak of Park Zijpendaal",
+"nl": "De Hongaarse eik van Park Zijpendaal"
+},
+"arn_029": {
+"en": "The Twin Giant Sequoias of Gulden Bodem",
+"nl": "De tweeling-mammoetbomen van Gulden Bodem"
+},
+"arn_033": {
+"en": "The Cattenpoelseweg Oak",
+"nl": "De eik van de Cattenpoelseweg"
+},
+"arn_035": {
+"en": "The Tulip Tree of Angerenstein",
+"nl": "De tulpenboom van Angerenstein"
+},
+"arn_036": {
+"en": "The Japanese Maple of Angerenstein",
+"nl": "De Japanse esdoorn van Angerenstein"
+},
+"arn_037": {
+"en": "The Angerenstein Pond Oak",
+"nl": "De vijvereik van Angerenstein"
+},
+"arn_038": {
+"en": "The Robinia of Kasteel Doorwerth",
+"nl": "De Robinia van Kasteel Doorwerth"
+},
+"arn_039": {
+"en": "The Yew of Brantsenpark",
+"nl": "De Taxus van het Brantsenpark"
+},
+"bai_001": {
+"en": "The Gomero de la Recoleta",
+"es": "El Gomero de la Recoleta"
+},
+"bai_002": {
+"en": "The Magnolias del Protomedicato",
+"es": "Las Magnolias del Protomedicato"
+},
+"bai_003": {
+"en": "The Magnolia de Avellaneda",
+"es": "La Magnolia de Avellaneda"
+},
+"bai_004": {
+"en": "The Esterculia of Plaza Lavalle",
+"es": "La Esterculia de Plaza Lavalle"
+},
+"bai_005": {
+"en": "The Gomero of Plaza San Martín",
+"es": "El Gomero de Plaza San Martín"
+},
+"bar_001": {
+"en": "The Ombu of Piazza Umberto I",
+"it": "L'Ombù di Piazza Umberto I"
+},
+"bar_002": {
+"en": "The Mangiafumo of Piazza Umberto I",
+"it": "La Mangiafumo di Piazza Umberto I"
+},
+"bar_003": {
+"en": "The Pine of Carrassi",
+"it": "Il Pino di Carrassi"
+},
+"bar_004": {
+"en": "The Lie Tree of Quasano",
+"it": "L'Albero della Bugia di Quasano"
+},
+"bar_005": {
+"en": "The Roverella of Pilapalucci",
+"it": "La Roverella di Pilapalucci"
+},
+"bcn_001": {
+"en": "The Holm Oak of Carrer de l'Encarnacio",
+"es": "La encina del carrer de l'Encarnació"
+},
+"bcn_002": {
+"en": "The Carob of the Viaduct",
+"es": "El algarrobo del viaducto"
+},
+"bcn_003": {
+"en": "The Regrown Carob of Placa de la Natura",
+"es": "El algarrobo rebrotado de la Plaça de la Natura"
+},
+"bcn_004": {
+"en": "The Himalayan Cedar of the Labyrinth",
+"es": "El cedro del Himalaya del Laberint"
+},
+"bcn_005": {
+"en": "The Wingnut of the Sot de l'Estany",
+"es": "La pterocaria del Sot de l'Estany"
+},
+"bcn_006": {
+"en": "The Green Ash of the Sot de l'Estany",
+"es": "El fresno americano del Sot de l'Estany"
+},
+"bcn_007": {
+"en": "The Magnolia of the Maternity Gardens",
+"es": "La magnolia de los Jardins de la Maternitat"
+},
+"bcn_008": {
+"en": "The Silk Tree of the Ciutadella",
+"es": "La acacia de Constantinopla de la Ciutadella"
+},
+"bcn_009": {
+"en": "The Ombu of Placa Prim",
+"es": "El ombú de la Plaça Prim"
+},
+"bcn_010": {
+"en": "The Palms of Casa de la Misericordia",
+"es": "Las palmeras de la Casa de la Misericòrdia"
+},
+"bcn_011": {
+"en": "The Casuarina of the Cascada",
+"es": "La casuarina de la Cascada"
+},
+"bcn_012": {
+"en": "The Mexican Oak of the Ciutadella",
+"es": "El roble mexicano de la Ciutadella"
+},
+"bcn_013": {
+"en": "The Osage Orange of the Ciutadella",
+"es": "El naranjo de los osages de la Ciutadella"
+},
+"bcn_014": {
+"en": "The Red Gum of the Placa de les Caramelles",
+"es": "El eucalipto rojo de la Plaça de les Caramelles"
+},
+"bcn_015": {
+"en": "The Holm Oak of the Bacardi Gardens",
+"es": "La encina de los Jardins de Bacardí"
+},
+"bcn_016": {
+"en": "The Wild Olive of Park Guell",
+"es": "El acebuche del Park Güell"
+},
+"bcn_017": {
+"en": "The Pica-Pica Tree of the Teatre Grec",
+"es": "El árbol pica-pica del Teatre Grec"
+},
+"bcn_018": {
+"en": "The Bunya Pine of the Teatre Grec",
+"es": "La araucaria bunya del Teatre Grec"
+},
+"bcn_019": {
+"en": "The Coral Tree of the Laribal Path",
+"es": "El árbol del coral del camino de Laribal"
+},
+"bcn_020": {
+"en": "The Tipu Tree of Placa Carles Buigas",
+"es": "La tipuana de la Plaça Carles Buïgas"
+},
+"bcn_021": {
+"en": "The Ash of the Sot de l'Estany",
+"es": "El fresno del Sot de l'Estany"
+},
+"bcn_022": {
+"en": "The Sycamore of the Sot de l'Estany",
+"es": "El arce sicómoro del Sot de l'Estany"
+},
+"bcn_023": {
+"en": "The Stone Pine of the Palau de Pedralbes Gardens",
+"es": "El pino piñonero de los Jardins del Palau de Pedralbes"
+},
+"bcn_024": {
+"en": "The Himalayan Cedars of the Palau de Pedralbes Gardens",
+"es": "Los cedros del Himalaya del Palau de Pedralbes"
+},
+"bcn_025": {
+"en": "The Barbary Thuja of the Palau de Pedralbes Gardens",
+"es": "El ciprés de Cartagena de los Jardins del Palau de Pedralbes"
+},
+"bcn_026": {
+"en": "The Stone Pines of the Torre Girona Gardens",
+"es": "Los pinos piñoneros de los Jardins de Torre Girona"
+},
+"bcn_027": {
+"en": "The Aleppo Pine of the Torre Girona Gardens",
+"es": "El pino carrasco de los Jardins de Torre Girona"
+},
+"bcn_028": {
+"en": "The Bottle Tree of the Torre Girona Gardens",
+"es": "El árbol botella de los Jardins de Torre Girona"
+},
+"bcn_029": {
+"en": "The London Plane of the Vil.la Amelia Gardens",
+"es": "El plátano de los Jardins de la Vil·la Amèlia"
+},
+"bcn_030": {
+"en": "The White Eucalyptus of the Vil.la Amelia Gardens",
+"es": "El eucalipto blanco de los Jardins de la Vil·la Amèlia"
+},
+"bcn_031": {
+"en": "The Peruvian Pepper Tree of the Vil.la Amelia Gardens",
+"es": "El pimentero del Perú de los Jardins de la Vil·la Amèlia"
+},
+"bcn_032": {
+"en": "The Canary Island Palms of the Vil.la Amelia Gardens",
+"es": "Las palmeras canarias de los Jardins de la Vil·la Amèlia"
+},
+"bcn_033": {
+"en": "The Mastic of Hort de l'Avi",
+"es": "El lentisco del Hort de l'Avi"
+},
+"bcn_034": {
+"en": "The Camphor Tree of the Historic Botanical Garden",
+"es": "El alcanforero del Jardí Botànic Històric"
+},
+"bcn_035": {
+"en": "The Black Locust of the Ciutadella",
+"es": "La falsa acacia de la Ciutadella"
+},
+"bcn_036": {
+"en": "The London Plane of the Ciutadella",
+"es": "El plátano de la Ciutadella"
+},
+"bcn_037": {
+"en": "The Japanese Cheesewood of the Ciutadella",
+"es": "El pitosporo de la Ciutadella"
+},
+"bcn_038": {
+"en": "The Norfolk Island Pine of the Casa de la Misericordia",
+"es": "La araucaria de Norfolk de la Casa de la Misericòrdia"
+},
+"bcn_039": {
+"en": "The Oriental Plane of Placa de la Universitat",
+"es": "El plátano oriental de la Plaça de la Universitat"
+},
+"bcn_040": {
+"en": "The Avocado of Placa de Can Bruixa",
+"es": "El aguacate de la Plaça de Can Bruixa"
+},
+"bcn_041": {
+"en": "The Pepper Tree of Carrer Joaquim Blume",
+"es": "El pimentero del carrer Joaquim Blume"
+},
+"bcn_042": {
+"en": "The Osage Orange of Carrer Maria Montessori",
+"es": "El naranjo de los osages del carrer Maria Montessori"
+},
+"bcn_043": {
+"en": "The Horse Chestnut of Placa Carles Buigas",
+"es": "El castaño de Indias de la Plaça Carles Buïgas"
+},
+"bcn_044": {
+"en": "The Jujube of the Jardins Joan Maragall",
+"es": "El azufaifo de los Jardins Joan Maragall"
+},
+"bcn_045": {
+"en": "The Ginkgo of the Jardins de Mossen Cinto Verdaguer",
+"es": "El ginkgo de los Jardins de Mossèn Cinto Verdaguer"
+},
+"bcn_046": {
+"en": "The Judas Tree of Placa Joanic",
+"es": "El árbol del amor de la Plaça Joanic"
+},
+"bcn_047": {
+"en": "The Silky Oak of Jardins dels Drets Humans",
+"es": "El roble australiano de Drets Humans"
+},
+"bcn_048": {
+"en": "The Hackberry of Jardins dels Drets Humans",
+"es": "El almez de los Jardins dels Drets Humans"
+},
+"bcn_049": {
+"en": "The Coast Coral Tree of Jardins de Mossen Costa i Llobera",
+"es": "El árbol del coral costero de Montjuïc"
+},
+"bcn_050": {
+"en": "The Tree Yucca of Jardins de Mossen Costa i Llobera",
+"es": "La yuca de los Jardins de Mossèn Costa i Llobera"
+},
+"bcn_051": {
+"en": "The Avocado of Teatre Lliure",
+"es": "El aguacate del Teatre Lliure"
+},
+"bcn_052": {
+"en": "The Japanese Pagoda Tree of Carrer de la Guardia Urbana",
+"es": "El árbol de las pagodas de Poble-sec"
+},
+"bcn_053": {
+"en": "The Castanyer Bord of Placa de Carles Buigas",
+"es": "El castanyer bord de la plaça de Carles Buïgas"
+},
+"bcn_054": {
+"en": "The Judas Trees of Placa Joanic",
+"es": "Els arbres de l'amor de la plaça Joanic"
+},
+"bcn_055": {
+"en": "The Hornbeam of the Sot de l'Estany",
+"es": "El carpe del Sot de l'Estany"
+},
+"bcn_059": {
+"en": "The Osage Oranges of the Torre Girona Gardens",
+"es": "Los Naranjos de Luisiana de los Jardines de Torre Girona"
+},
+"bcn_060": {
+"en": "The Female Ginkgo of the Sot de la Masia",
+"es": "El ginkgo hembra del Sot de la Masia"
+},
+"bcn_061": {
+"en": "The Olive of the Historic Botanical Garden Gate",
+"es": "El olivo de la entrada del Jardí Botànic Històric"
+},
+"bcn_062": {
+"en": "The Plane of Carrer de Cantabria",
+"es": "El plátano de la calle Cantàbria"
+},
+"bcn_063": {
+"en": "The Roped Black Locust of the Ciutadella",
+"es": "La robinia trenzada de la Ciutadella"
+},
+"bdx_001": {
+"en": "The Black Poplar of Chante-Grillon",
+"fr": "Le Peuplier noir de Chante-Grillon"
+},
+"bdx_002": {
+"en": "The Pecan of the Jardin Public",
+"fr": "Le Pacanier du Jardin Public"
+},
+"bdx_003": {
+"en": "The Kentucky Coffeetree of Parc Bordelais",
+"fr": "Le Chicot du Canada du Parc Bordelais"
+},
+"bdx_004": {
+"en": "The Magnolia of Place Gambetta",
+"fr": "Le Magnolia de la place Gambetta"
+},
+"bdx_005": {
+"en": "The Ginkgo of the Jardin Public",
+"fr": "Le Ginkgo du Jardin Public"
+},
+"bdx_006": {
+"en": "The Redwood Twins of Chante-Grillon",
+"fr": "Les Séquoias jumeaux de Chante-Grillon"
+},
+"bdx_007": {
+"en": "The Caucasian Elm of Parc Bordelais",
+"fr": "Le Zelkova du Caucase du Parc Bordelais"
+},
+"bdx_008": {
+"en": "The Black Locust of Parc Bordelais",
+"fr": "Le Robinier faux-acacia du Parc Bordelais"
+},
+"bdx_009": {
+"en": "The Giant Sequoia of Parc de Bourran",
+"fr": "Le Séquoia géant du parc de Bourran"
+},
+"bdx_010": {
+"en": "The Himalayan Cedar of Parc de Bourran",
+"fr": "Le Cèdre de l'Himalaya du parc de Bourran"
+},
+"ber_002": {
+"en": "The Humboldt Oak",
+"de": "Die Humboldteiche"
+},
+"ber_003": {
+"en": "The Steinlanke Oak",
+"de": "Die Eiche an der Steinlanke"
+},
+"ber_004": {
+"en": "The Swamp Cypress of Charlottenburg",
+"de": "Die Sumpfzypresse von Charlottenburg"
+},
+"ber_005": {
+"en": "The Great Elm of Treptower Park",
+"de": "Die Große Flatterulme im Treptower Park"
+},
+"ber_006": {
+"en": "The Mahlsdorf Village Lime",
+"de": "Die Mahlsdorfer Dorflinde"
+},
+"ber_007": {
+"en": "The Treskow Plane",
+"de": "Die Treskow-Platane"
+},
+"ber_008": {
+"en": "The Kaisereiche",
+"de": "Die Kaisereiche"
+},
+"ber_009": {
+"en": "The Ginkgo of Schlosspark Britz",
+"de": "Der Ginkgo im Schlosspark Britz"
+},
+"ber_010": {
+"en": "The Giant Sequoia of the Tiergarten",
+"de": "Der Riesenmammutbaum im Tiergarten"
+},
+"ber_011": {
+"en": "The Great Oak of Pfaueninsel",
+"de": "Die Große Eiche der Pfaueninsel"
+},
+"ber_012": {
+"en": "The Tuereiche (Door Oak) of Pfaueninsel",
+"de": "Die Türeiche der Pfaueninsel"
+},
+"ber_013": {
+"en": "The Pond Oak of Pfaueninsel",
+"de": "Die Teicheiche der Pfaueninsel"
+},
+"ber_014": {
+"en": "The Ferry Landing Plane",
+"de": "Die Platane am Fähranleger"
+},
+"ber_015": {
+"en": "The Cut-Leaf Oak of Pfaueninsel",
+"de": "Die Schlitzblatteiche der Pfaueninsel"
+},
+"ber_016": {
+"en": "The Lietzensee Plane",
+"de": "Die Platane am Lietzensee"
+},
+"ber_017": {
+"en": "The Lietzensee Wingnut",
+"de": "Die Flügelnuss am Lietzensee"
+},
+"ber_018": {
+"en": "The Karpfenteich Elm",
+"de": "Die Flatterulme am Karpfenteich"
+},
+"ber_019": {
+"en": "The Copper Beech of the Fraenkel Garden",
+"de": "Die Blutbuche im Fraenkel-Garten"
+},
+"ber_020": {
+"en": "The Podbielski Oak",
+"de": "Die Podbielski-Eiche"
+},
+"ber_021": {
+"en": "Berlin's Tallest Tree",
+"de": "Berlins höchster Baum"
+},
+"ber_022": {
+"en": "The Englischer Garten Wingnut",
+"de": "Die Flügelnuss im Englischen Garten"
+},
+"ber_023": {
+"en": "The Queen's Oak of the Englischer Garten",
+"de": "Die Eiche der Königin im Englischen Garten"
+},
+"ber_024": {
+"en": "The Oak of the Kleistpark",
+"de": "Die Eiche im Kleistpark"
+},
+"ber_025": {
+"en": "The Twin Yews of Johannaplatz",
+"de": "Die Zwillingseiben von Johannaplatz"
+},
+"ber_026": {
+"en": "The Caucasian Wingnut of the TU Schaugärten",
+"de": "Die Kaukasische Flügelnuss der TU-Schaugärten"
+},
+"ber_027": {
+"en": "The Yew of the TU Schaugärten",
+"de": "Die Eibe der TU-Schaugärten"
+},
+"ber_028": {
+"en": "The Giant Thuja of the TU Schaugärten",
+"de": "Der Riesen-Lebensbaum der TU-Schaugärten"
+},
+"ber_029": {
+"en": "The Juniper of the TU Schaugärten",
+"de": "Der Wacholder der TU-Schaugärten"
+},
+"ber_030": {
+"en": "The Saucer Magnolia of the TU Schaugärten",
+"de": "Die Tulpen-Magnolie der TU-Schaugärten"
+},
+"ber_031": {
+"en": "The Swiss Stone Pine of the TU Schaugärten",
+"de": "Die Zirbelkiefer der TU-Schaugärten"
+},
+"ber_032": {
+"en": "The Katsura of the TU Schaugärten",
+"de": "Der Kuchenbaum der TU-Schaugärten"
+},
+"ber_033": {
+"en": "The Weymouth Pine of the TU Schaugärten",
+"de": "Die Weymouth-Kiefer der TU-Schaugärten"
+},
+"ber_034": {
+"en": "The Lebanon Oak of the Tiergarten",
+"de": "Die Libanon-Eiche im Tiergarten"
+},
+"ber_035": {
+"en": "The Silver Lime by the Bismarck Monument",
+"de": "Die Silberlinde am Bismarck-Denkmal"
+},
+"ber_036": {
+"en": "The White Elm east of the English Garden",
+"de": "Die Flatterulme östlich des Englischen Gartens"
+},
+"ber_037": {
+"en": "The Oak east of the English Garden",
+"de": "Die Eiche östlich des Englischen Gartens"
+},
+"ber_038": {
+"en": "The Katsura of Altonaer Strasse",
+"de": "Der Kuchenbaum in der Altonaer Straße"
+},
+"ber_039": {
+"en": "The Katsura south of the Fauler See",
+"de": "Der Kuchenbaum südlich des Faulen Sees"
+},
+"ber_040": {
+"en": "The Zehlendorf Peace Oak",
+"de": "Die Zehlendorfer Friedenseiche"
+},
+"ber_041": {
+"en": "The 500-Year Oak of Berlin Zoo",
+"de": "Die 500-jährige Eiche im Berliner Zoo"
+},
+"ber_042": {
+"en": "The Asia Minor Fontanesia of the Kleiner Tiergarten",
+"de": "Die Kleinasiatische Fontanesie im Kleinen Tiergarten"
+},
+"ber_043": {
+"en": "The Tulip Tree of Luiseninsel",
+"de": "Der Tulpenbaum auf der Luiseninsel"
+},
+"ber_044": {
+"en": "The Dawn Redwood of the Rehberge",
+"de": "Der Urweltmammutbaum in den Rehbergen"
+},
+"ber_045": {
+"en": "The Bosnian Maple of Gendarmenmarkt",
+"de": "Der Bosnische Ahorn am Gendarmenmarkt"
+},
+"ber_046": {
+"en": "The Kentucky Coffeetree of Maerkischer Platz",
+"de": "Der Geweihbaum am Märkischen Platz"
+},
+"ber_047": {
+"en": "The Velvet-leaf Euodia of Fischerinsel",
+"de": "Die Samthaarige Stinkesche auf der Fischerinsel"
+},
+"ber_048": {
+"en": "The Ginkgo of the Humboldt University Courtyard",
+"de": "Der Ginkgo im Hof der Humboldt-Universität"
+},
+"ber_049": {
+"en": "The Red Horse Chestnut of the Humboldt University Forecourt",
+"de": "Die Rotblühende Rosskastanie der Humboldt-Universität"
+},
+"ber_050": {
+"en": "The Plane Tree of Bebelplatz",
+"de": "Die Platane auf dem Bebelplatz"
+},
+"ber_051": {
+"en": "The White Mulberry of Viktoriapark",
+"de": "Die Weiße Maulbeere im Viktoriapark"
+},
+"ber_052": {
+"en": "The Bald Cypress of Buergerpark Pankow",
+"de": "Die Sumpfzypresse im Bürgerpark Pankow"
+},
+"ber_053": {
+"en": "The Black Poplar of Kreuzpfuhl",
+"de": "Die Schwarzpappel am Kreuzpfuhl"
+},
+"ber_054": {
+"en": "The Copper Beeches of the Natural History Museum Forecourt",
+"de": "Die Blutbuchen vor dem Museum für Naturkunde"
+},
+"ber_055": {
+"en": "The Sessile Oak by the Carillon",
+"de": "Die Traubeneiche am Carillon"
+},
+"ber_056": {
+"en": "The Black Locust of the Victory Column Island",
+"de": "Die Robinie auf der Insel der Siegessäule"
+},
+"ber_057": {
+"en": "The Plane Tree east of the Neuer See",
+"de": "Die Platane östlich vom Neuen See"
+},
+"ber_058": {
+"en": "The Plane Tree of Lichtensteinallee",
+"de": "Die Platane an der Lichtensteinallee"
+},
+"ber_059": {
+"en": "The Oak between the Neuer See and the Landwehr Canal",
+"de": "Die Eiche zwischen Neuem See und Landwehrkanal"
+},
+"ber_060": {
+"en": "The Oak of Katharina-Heinroth-Ufer",
+"de": "Die Eiche am Katharina-Heinroth-Ufer"
+},
+"ber_061": {
+"en": "The Oak of Bellevueallee",
+"de": "Die Eiche an der Bellevueallee"
+},
+"ber_062": {
+"en": "The Beech south of the Kleiner Stern",
+"de": "Die Buche südlich vom Kleinen Stern"
+},
+"ber_063": {
+"en": "The Fluttering Elm near the Grosse Sternallee Bridge",
+"de": "Die Flatterulme an der Brücke der Großen Sternallee"
+},
+"bgm_001": {
+"en": "The Bald Cypresses of Parco Marenzi",
+"it": "I Cipressi calvi del Parco Marenzi"
+},
+"bgm_002": {
+"en": "The Atlas Cedar of Parco Caprotti",
+"it": "Il Cedro dell'Atlante del Parco Caprotti"
+},
+"bgm_003": {
+"en": "The Strawberry Tree of Via alla Rocca",
+"it": "Il Corbezzolo di Via alla Rocca"
+},
+"bgm_004": {
+"en": "The Silk Mulberries of Giardino Paul Harris",
+"it": "I Gelsi della seta del Giardino Paul Harris"
+},
+"bgm_005": {
+"en": "The Giant Cedar of Pedrengo",
+"it": "Il Cedro gigante di Pedrengo"
+},
+"bgm_006": {
+"en": "The Himalayan Cedar of Villa Piccinelli",
+"it": "Il Cedro dell'Himalaya di Villa Piccinelli"
+},
+"bgm_007": {
+"en": "The Pagoda Trees of Villa Piccinelli",
+"it": "Le Sofore di Villa Piccinelli"
+},
+"bgm_008": {
+"en": "The Horse Chestnut of Viale delle Rimembranze",
+"it": "L'Ippocastano di Viale delle Rimembranze"
+},
+"bgm_009": {
+"en": "The Cork Oak of Villa Siotto Pintor",
+"it": "La Quercia da sughero di Villa Siotto Pintor"
+},
+"bol_001": {
+"en": "The Monumental Planes of the Montagnola",
+"it": "I platani monumentali della Montagnola"
+},
+"bol_002": {
+"en": "The Sequoia of the Giardini Margherita",
+"it": "La sequoia dei Giardini Margherita"
+},
+"bol_003": {
+"en": "The Plane Tree of Piazza Minghetti",
+"it": "Il platano di Piazza Minghetti"
+},
+"bol_004": {
+"en": "The Oriental Plane of Piazza Malpighi",
+"it": "Il platano orientale di Piazza Malpighi"
+},
+"bol_005": {
+"en": "The Himalayan Cedar of the Rizzoli",
+"it": "Il cedro dell'Himalaya del Rizzoli"
+},
+"bol_006": {
+"en": "The Ginkgo of Piazza Cavour",
+"it": "Il ginkgo di Piazza Cavour"
+},
+"bol_007": {
+"en": "The Ginkgo of the Botanical Garden",
+"it": "Il ginkgo dell'Orto Botanico"
+},
+"bol_008": {
+"en": "The Cypress of Carducci's Tomb",
+"it": "Il cipresso della tomba di Carducci"
+},
+"bol_009": {
+"en": "The Himalayan Cedar of Villa Ghigi",
+"it": "Il cedro dell'Himalaya di Villa Ghigi"
+},
+"bol_010": {
+"en": "The Camphor of San Michele in Bosco",
+"it": "La canfora di San Michele in Bosco"
+},
+"bol_011": {
+"en": "The Grey Walnut of the Botanical Garden",
+"it": "Il noce cinerino dell'Orto Botanico"
+},
+"bol_012": {
+"en": "The Atlas Cedar of Villa delle Rose",
+"it": "Il cedro dell'Atlante di Villa delle Rose"
+},
+"bol_013": {
+"en": "The Oak of Villa Salina",
+"it": "La quercia di Villa Salina"
+},
+"bol_014": {
+"en": "The Three-Hundred-Year Poplar of Lagoverde",
+"it": "Il pioppo trecentenario del Lagoverde"
+},
+"bol_015": {
+"en": "The Golden Ginkgo of Via de Rolandis",
+"it": "Il ginkgo d'oro di Via de Rolandis"
+},
+"bol_016": {
+"en": "The Himalayan Cedar of the Languages Courtyard",
+"it": "Il cedro dell'Himalaya del cortile di Lingue"
+},
+"boz_001": {
+"en": "The Linden of Linn",
+"de": "Die Linde von Linn"
+},
+"bru_001": {
+"en": "The Chene Josephine",
+"fr": "Le Chêne Joséphine"
+},
+"bru_002": {
+"en": "The Kasterlinde",
+"fr": "Le Kasterlinde"
+},
+"bru_003": {
+"en": "The Oriental Plane of Parc Leopold",
+"fr": "Le Platane d'Orient du parc Léopold"
+},
+"bru_004": {
+"en": "The Pond Oaks and Beeches of the Bois de la Cambre",
+"fr": "Les Chênes et Hêtres des étangs du Bois de la Cambre"
+},
+"bru_005": {
+"en": "The Giant Sequoia of Parc de Woluwe",
+"fr": "Le Séquoia géant du parc de Woluwe"
+},
+"bru_006": {
+"en": "The Purple Beech of Parc Tournay-Solvay",
+"fr": "Le Hêtre pourpre du parc Tournay-Solvay"
+},
+"bru_007": {
+"en": "The Douglas Fir of the Hippodrome",
+"fr": "Le Douglas de l'Hippodrome"
+},
+"bru_008": {
+"en": "The Sophora of the Abbaye de la Cambre",
+"fr": "Le Sophora de l'Abbaye de la Cambre"
+},
+"bru_009": {
+"en": "The Black Mulberry of the Botanical Garden",
+"fr": "Le Mûrier noir du Jardin botanique"
+},
+"bru_010": {
+"en": "The Chestnut Avenue of the Cinquantenaire",
+"fr": "L'Allée de marronniers du Cinquantenaire"
+},
+"bru_011": {
+"en": "The Turner's Oak of Parc d'Egmont",
+"fr": "Le Chêne de Turner du parc d'Egmont"
+},
+"bru_012": {
+"en": "The Ginkgo of Parc d'Egmont",
+"fr": "Le Ginkgo du parc d'Egmont"
+},
+"bru_013": {
+"en": "The Tulip Tree of Parc d'Egmont",
+"fr": "Le Tulipier du parc d'Egmont"
+},
+"bru_014": {
+"en": "The Great Sycamore of Parc d'Egmont",
+"fr": "Le Grand Érable sycomore du parc d'Egmont"
+},
+"bru_015": {
+"en": "The Cedar of Lebanon of Parc d'Egmont",
+"fr": "Le Cèdre du Liban du parc d'Egmont"
+},
+"bru_016": {
+"en": "The Red Oak of Parc d'Egmont",
+"fr": "Le Chêne rouge du parc d'Egmont"
+},
+"bru_017": {
+"en": "The London Plane of Parc d'Egmont",
+"fr": "Le Platane commun du parc d'Egmont"
+},
+"bru_018": {
+"en": "The Horse Chestnut of Parc d'Egmont",
+"fr": "Le Marronnier du parc d'Egmont"
+},
+"bru_019": {
+"en": "The Oriental Plane of Parc d'Egmont",
+"fr": "Le Platane d'Orient du parc d'Egmont"
+},
+"bru_020": {
+"en": "The Kentucky Coffeetree of Parc d'Egmont",
+"fr": "Le Chicot du Canada du parc d'Egmont"
+},
+"bru_021": {
+"en": "The Second Turner's Oak of Parc d'Egmont",
+"fr": "Le Second Chêne de Turner du parc d'Egmont"
+},
+"bru_022": {
+"en": "The White Mulberries of the Passage de Milan Gate",
+"fr": "Les Mûriers blancs de la porte du Passage de Milan"
+},
+"bru_023": {
+"en": "The Turkish Hazel of the Grand Sablon",
+"fr": "Le Noisetier de Byzance du Grand Sablon"
+},
+"bru_024": {
+"en": "The Pedunculate Oak of Mont des Arts",
+"fr": "Le Chêne pédonculé du Mont des Arts"
+},
+"bru_025": {
+"en": "The Ailanthus of Mont des Arts",
+"fr": "L'Ailante du Mont des Arts"
+},
+"bru_026": {
+"en": "The Caucasian Wingnut of Mont des Arts",
+"fr": "Le Ptérocaryer du Mont des Arts"
+},
+"bru_027": {
+"en": "The Pyramidal Holly of Parc d'Egmont",
+"fr": "Le Houx pyramidal du parc d'Egmont"
+},
+"bru_028": {
+"en": "The Pagoda Tree of Parc d'Egmont",
+"fr": "Le Sophora du parc d'Egmont"
+},
+"bru_029": {
+"en": "The Weeping Ash of Parc d'Egmont",
+"fr": "Le Frêne pleureur du parc d'Egmont"
+},
+"bru_030": {
+"en": "The Thornless Honey Locust of Parc d'Egmont",
+"fr": "Le Févier sans épines du parc d'Egmont"
+},
+"bru_031": {
+"en": "The Tree of Heaven of the Grand Sablon",
+"fr": "L'Ailante du Grand Sablon"
+},
+"bru_032": {
+"en": "The Second Oriental Plane of Parc Leopold",
+"fr": "Le Second Platane d'Orient du parc Léopold"
+},
+"bru_033": {
+"en": "The European Beech of Parc Leopold",
+"fr": "Le Hêtre commun du parc Léopold"
+},
+"bru_034": {
+"en": "The Great Beech of the Solbosch Woods",
+"fr": "Le Grand Hêtre du bois du Solbosch"
+},
+"bru_035": {
+"en": "The Silver Maple and Pagoda Tree of Place Jean Jacobs",
+"fr": "L'Érable argenté et le Sophora de la place Jean Jacobs"
+},
+"bru_036": {
+"en": "The Golden Tulip Tree by the Solbosch Beech",
+"fr": "Le Tulipier doré près du hêtre du Solbosch"
+},
+"bsc_001": {
+"en": "Wellington's Olive",
+"pt": "A Oliveira de Wellington"
+},
+"bsc_002": {
+"en": "The Bunya Pine by the Palace Hotel",
+"pt": "A Araucária-bunya do Palace Hotel"
+},
+"bsc_003": {
+"en": "The Blue Gum on the Hotel Road",
+"pt": "O Eucalipto da Estrada do Hotel"
+},
+"bsc_006": {
+"en": "The Cedro de Sao Jose",
+"pt": "O Cedro de São José"
+},
+"bsc_007": {
+"en": "The Cedro-do-Bucaco of the First Fall",
+"pt": "O Cedro-do-Buçaco da Primeira Queda"
+},
+"bsc_008": {
+"en": "The Pedunculate Oak of the Capela de Sao Pedro",
+"pt": "O Carvalho-alvarinho da Capela de São Pedro"
+},
+"bsc_009": {
+"en": "The Cork Oak of the Lago Grande",
+"pt": "O Sobreiro do Lago Grande"
+},
+"bsc_010": {
+"en": "The Redwood of the Fonte de Santa Teresa",
+"pt": "A Sequoia da Fonte de Santa Teresa"
+},
+"bsc_011": {
+"en": "The Redwood of the Porta das Lapas",
+"pt": "A Sequoia da Porta das Lapas"
+},
+"bsc_012": {
+"en": "The American Ash of the Largo do Mosteiro",
+"pt": "O Freixo-americano do Largo do Mosteiro"
+},
+"bsc_013": {
+"en": "The Sycamore Maple of the Lago da Fonte",
+"pt": "O Bordo-sicómoro do Lago da Fonte"
+},
+"bsc_014": {
+"en": "The Til of the Lago Grande",
+"pt": "O Til do Lago Grande"
+},
+"bsc_015": {
+"en": "The Cedro-do-Bucaco of the Ermida do Sacramento",
+"pt": "O Cedro-do-Buçaco da Ermida do Sacramento"
+},
+"bsc_016": {
+"en": "The Cedro-do-Bucaco of the Passo de Anas",
+"pt": "O Cedro-do-Buçaco do Passo de Anas"
+},
+"bsc_017": {
+"en": "The Cedro-do-Bucaco of the Casa de Guarda do Serpa",
+"pt": "O Cedro-do-Buçaco da Casa de Guarda do Serpa"
+},
+"bsc_018": {
+"en": "The Mexican White Pine of the Cova da Raposa",
+"pt": "O Pinheiro-branco-mexicano da Cova da Raposa"
+},
+"bsc_019": {
+"en": "The Magenta Cherry at the Forest Nursery",
+"pt": "A Cerejeira-magenta do Viveiro Florestal"
+},
+"cad_001": {
+"en": "The Ficus of Alameda Apodaca",
+"es": "El ficus de la Alameda Apodaca"
+},
+"cad_002": {
+"en": "The Dragon Tree of Parque Genoves",
+"es": "El drago del Parque Genovés"
+},
+"cad_003": {
+"en": "The Pohutukawa of Parque Genoves",
+"es": "El pohutukawa del Parque Genovés"
+},
+"cad_004": {
+"en": "The Ombu of Parque Genoves",
+"es": "El ombú del Parque Genovés"
+},
+"cad_005": {
+"en": "The Floss Silk Tree of Parque Genoves",
+"es": "El palo borracho del Parque Genovés"
+},
+"cag_001": {
+"en": "The Twin Figs of Giardini Pubblici",
+"it": "I Ficus Gemelli dei Giardini Pubblici"
+},
+"cag_002": {
+"en": "The Spino di Giuda of Giardini Pubblici",
+"it": "La Spina di Giuda dei Giardini Pubblici"
+},
+"cag_003": {
+"en": "The Jacaranda of Giardini Pubblici",
+"it": "La Jacaranda dei Giardini Pubblici"
+},
+"cag_004": {
+"en": "The Ficus of Piazza Matteotti",
+"it": "Il Ficus di Piazza Matteotti"
+},
+"cag_005": {
+"en": "The Ficus of Piazza Ingrao",
+"it": "Il Ficus di Piazza Ingrao"
+},
+"cag_006": {
+"en": "The Cypress of Pirri Cemetery",
+"it": "Il Cipresso del Cimitero di Pirri"
+},
+"cag_007": {
+"en": "The Tintitaco",
+"it": "Il Tintitaco"
+},
+"cag_008": {
+"en": "The Aleppo Pines of San Pantaleo",
+"it": "I Pini d'Aleppo di San Pantaleo"
+},
+"cag_009": {
+"en": "The Blue Eucalyptus of Campu Omu",
+"it": "L'Eucalipto Blu di Campu Omu"
+},
+"cag_010": {
+"en": "The Common Lime of Corongiu",
+"it": "Il Tiglio Comune di Corongiu"
+},
+"cag_011": {
+"en": "The Moreton Bay Fig of the Orto Botanico",
+"it": "Il Ficus dell'Orto Botanico"
+},
+"cag_012": {
+"en": "The Ombu of the Orto Botanico",
+"it": "L'Ombù dell'Orto Botanico"
+},
+"cag_013": {
+"en": "The Dragon Tree of the Orto Botanico",
+"it": "L'Albero del Drago dell'Orto Botanico"
+},
+"cag_014": {
+"en": "The Argan of the Orto Botanico",
+"it": "L'Argan dell'Orto Botanico"
+},
+"cat_001": {
+"en": "The Moreton Bay Fig of Villa Bellini",
+"it": "Il Ficus magnolioide di Villa Bellini"
+},
+"cat_002": {
+"en": "The Larger Bunya Pine of Villa Bellini",
+"it": "Il Pino di Bunya maggiore di Villa Bellini"
+},
+"cat_003": {
+"en": "The Smaller Bunya Pine of Villa Bellini",
+"it": "Il Pino di Bunya minore di Villa Bellini"
+},
+"cat_004": {
+"en": "The Dragon Tree of the Orto Botanico",
+"it": "L'Albero del Drago dell'Orto Botanico"
+},
+"cat_005": {
+"en": "The Many-Armed Dracaena of the Orto Botanico",
+"it": "La Dracena dalle mille braccia dell'Orto Botanico"
+},
+"cdb_001": {
+"en": "The Olive of the Orange Courtyard",
+"es": "El olivo del Patio de los Naranjos"
+},
+"cdb_002": {
+"en": "The Orange Courtyard of the Mezquita",
+"es": "El Patio de los Naranjos de la Mezquita"
+},
+"cdb_003": {
+"en": "The Holm Oak of the Viana Palace",
+"es": "La encina del Palacio de Viana"
+},
+"cdb_004": {
+"en": "The Jacaranda of the Orive Garden",
+"es": "La jacarandá del jardín de Orive"
+},
+"cdb_005": {
+"en": "The Giant Plane of the Agriculture Gardens",
+"es": "El plátano gigante de los Jardines de la Agricultura"
+},
+"cdb_006": {
+"en": "The Split Plane of the Alpargate",
+"es": "El plátano partido del Alpargate"
+},
+"cdb_007": {
+"en": "The Judas Tree of the San Rafael Cemetery",
+"es": "El árbol del amor del cementerio de San Rafael"
+},
+"cdb_008": {
+"en": "The Cypress of the Alcazar Entrance",
+"es": "El ciprés de la entrada del Alcázar"
+},
+"cdb_009": {
+"en": "The Siberian Elm of the Alcazar",
+"es": "El olmo siberiano del Alcázar"
+},
+"cdb_010": {
+"en": "The Himalayan Cedar of Plaza del Cardenal Toledo",
+"es": "El cedro del Himalaya de la plaza del Cardenal Toledo"
+},
+"cdb_011": {
+"en": "The Chinaberry of the Puerta de Almodóvar",
+"es": "El cinamomo de la Puerta de Almodóvar"
+},
+"cdb_013": {
+"en": "The Ginkgo of the Agriculture Gardens",
+"es": "El ginkgo de los Jardines de la Agricultura"
+},
+"cdb_014": {
+"en": "The Casuarinas of the Plaza de Jerónimo Páez",
+"es": "Las casuarinas de la plaza de Jerónimo Páez"
+},
+"cdb_016": {
+"en": "The River Red Gum of the Celia Méndez Garden",
+"es": "El eucalipto rojo del parque Celia Méndez"
+},
+"cdb_017": {
+"en": "The Ash of Santa Marina",
+"es": "El fresno de Santa Marina"
+},
+"cdb_018": {
+"en": "The Stone Pine of Santa Maria de Trassierra",
+"es": "El pino piñonero de Santa María de Trassierra"
+},
+"com_001": {
+"en": "The Cedar of Villa Olmo",
+"it": "Il cedro di Villa Olmo"
+},
+"com_002": {
+"en": "The Himalayan Cedar of Villa Geno",
+"it": "Il cedro dell'Himalaya di Villa Geno"
+},
+"com_003": {
+"en": "The Sycamore of Villa Geno",
+"it": "Il platano americano di Villa Geno"
+},
+"com_004": {
+"en": "The Ginkgo of Villa Geno",
+"it": "Il ginkgo di Villa Geno"
+},
+"com_005": {
+"en": "The Cedar of Villa del Grumello",
+"it": "Il cedro di Villa del Grumello"
+},
+"com_006": {
+"en": "The Ginkgo of Villa del Grumello",
+"it": "Il ginkgo di Villa del Grumello"
+},
+"com_007": {
+"en": "The Magnolia of Villa del Grumello",
+"it": "La magnolia di Villa del Grumello"
+},
+"com_008": {
+"en": "The Plane Tree of Piazza Camerlata",
+"it": "Il platano di Piazza Camerlata"
+},
+"com_009": {
+"en": "The Horse Chestnut of Quarcino",
+"it": "L'ippocastano di Quarcino"
+},
+"dbo_001": {
+"en": "The Weichselboom of Parklaan",
+"nl": "De weichselboom aan de Parklaan"
+},
+"dbo_002": {
+"en": "The Norway Maple of Bastion Oranje",
+"nl": "De Noorse esdoorn van Bastion Oranje"
+},
+"dbo_003": {
+"en": "The Plane, Lime and Silver Maple of Bastion Vught",
+"nl": "De plataan, linde en zilveresdoorn van Bastion Vught"
+},
+"dbo_004": {
+"en": "The Poplar of Zuiderpark",
+"nl": "De populier van het Zuiderpark"
+},
+"dbo_005": {
+"en": "The Plane of Sint Janskerkhof",
+"nl": "De plataan van het Sint Janskerkhof"
+},
+"dbo_007": {
+"en": "The Horse Chestnut of Casinotuin",
+"nl": "De paardenkastanje van de Casinotuin"
+},
+"dbo_008": {
+"en": "The Plane of Hekellaan",
+"nl": "De plataan aan de Hekellaan"
+},
+"dbo_009": {
+"en": "The Silver Maple by the Oude Dieze",
+"nl": "De zilveresdoorn aan de Oude Dieze"
+},
+"dbo_010": {
+"en": "The Oak of Pettelaarse Schans",
+"nl": "De eik van de Pettelaarse Schans"
+},
+"dbo_011": {
+"en": "The Poplar of Pettelaarse Schans",
+"nl": "De populier van de Pettelaarse Schans"
+},
+"dbo_012": {
+"en": "The Annenborch Lime",
+"nl": "De Annenborchlinde"
+},
+"dor_001": {
+"en": "The Black Locust of Park Merwestein",
+"nl": "De robinia van Park Merwestein"
+},
+"dor_002": {
+"en": "The Plane of the Arend Maartenshof",
+"nl": "De plataan van de Arend Maartenshof"
+},
+"dor_003": {
+"en": "The Silver Maple of the Weizigtpark",
+"nl": "De zilveresdoorn van het Weizigtpark"
+},
+"dor_004": {
+"en": "The Copper Beech of the Varkenmarkt",
+"nl": "De rode beuk van de Varkenmarkt"
+},
+"dor_005": {
+"en": "The Plane at Sorghvliet",
+"nl": "De plataan bij Sorghvliet"
+},
+"dor_006": {
+"en": "The Tree of Heaven of the Botgensstraat",
+"nl": "De hemelboom van de Botgensstraat"
+},
+"dor_007": {
+"en": "The Large-Leaved Lime of Louter Bloemen",
+"nl": "De zomerlinde van Louter Bloemen"
+},
+"dor_008": {
+"en": "The Pond Cypress of Weizigtpark",
+"nl": "De vijvercipres van het Weizigtpark"
+},
+"dor_009": {
+"en": "The Pedunculate Oak of the Weizigtpark",
+"nl": "De zomereik van het Weizigtpark"
+},
+"dor_011": {
+"en": "The Dutch Lime of the Spuiboulevard",
+"nl": "De Hollandse linde van de Spuiboulevard"
+},
+"dor_014": {
+"en": "The Oak-leaved Hornbeam of Park Merwestein",
+"nl": "De eikbladige haagbeuk van Park Merwestein"
+},
+"dor_015": {
+"en": "The Plane Trees of the Dordrechts Museum Garden",
+"nl": "De platanen van de tuin van het Dordrechts Museum"
+},
+"dor_016": {
+"en": "The Beeches of the Dordrechts Museum Garden",
+"nl": "De beuken van de tuin van het Dordrechts Museum"
+},
+"dor_017": {
+"en": "The Plane of the Willem Kes Plantsoen",
+"nl": "De plataan van het Willem Kes Plantsoen"
+},
+"dor_018": {
+"en": "The Horse Chestnut of the Willem Kes Plantsoen",
+"nl": "De paardenkastanje van het Willem Kes Plantsoen"
+},
+"dor_019": {
+"en": "The Plane of the Huis van Gijn Garden",
+"nl": "De plataan van de tuin van Huis van Gijn"
+},
+"dor_020": {
+"en": "The Variegated Maple of the Huis van Gijn Garden",
+"nl": "De bonte esdoorn van de tuin van Huis van Gijn"
+},
+"dre_001": {
+"en": "The Zerr-Eiche of Trinitatisplatz",
+"de": "Die Zerreiche am Trinitatisplatz"
+},
+"dre_002": {
+"en": "The Plane Tree of Albertplatz",
+"de": "Die Platane am Albertplatz"
+},
+"dre_003": {
+"en": "The Oak of Fetscherplatz",
+"de": "Die Eiche am Fetscherplatz"
+},
+"dre_004": {
+"en": "The Splittereiche",
+"de": "Die Splittereiche"
+},
+"dre_005": {
+"en": "The Kaditzer Linde",
+"de": "Die Kaditzer Linde"
+},
+"dre_006": {
+"en": "The Rieseneiche of the Sauerbusch",
+"de": "Die Rieseneiche im Sauerbusch"
+},
+"dre_007": {
+"en": "The Rotbuche of the Dresdner Heide",
+"de": "Die Rotbuche der Dresdner Heide"
+},
+"dre_008": {
+"en": "The Oak of Barnsdorfer Strasse",
+"de": "Die Eiche an der Bärnsdorfer Straße"
+},
+"dre_009": {
+"en": "The Linden on the Laubegast Riverbank",
+"de": "Die Linde am Laubegaster Ufer"
+},
+"dre_010": {
+"en": "The Fluttering Elm of Konigsbrucker Strasse",
+"de": "Die Flatterulme an der Königsbrücker Straße"
+},
+"dre_011": {
+"en": "The Sängereiche on the Elbe Meadows",
+"de": "Die Sängereiche auf den Elbwiesen"
+},
+"dre_012": {
+"en": "The Luther Oak of the Dresdner Heide",
+"de": "Die Luthereiche in der Dresdner Heide"
+},
+"dre_013": {
+"en": "The Bismarck Oak of the Waldpark Blasewitz",
+"de": "Die Bismarckeiche im Waldpark Blasewitz"
+},
+"dre_014": {
+"en": "The Pillnitz Camellia",
+"de": "Die Pillnitzer Kamelie"
+},
+"dre_015": {
+"en": "The Babisnau Poplar",
+"de": "Die Babisnauer Pappel"
+},
+"dre_016": {
+"en": "The Copper Beech of Villa Marienlust",
+"de": "Die Blutbuche der Villa Marienlust"
+},
+"dre_017": {
+"en": "The Last Oak of Hueblerstrasse",
+"de": "Die letzte Eiche der Hüblerstraße"
+},
+"dre_018": {
+"en": "The Five Brothers of Oberwartha",
+"de": "Die Fünf Brüder von Oberwartha"
+},
+"dre_019": {
+"en": "The Weeping Beech of Helfenberg Park",
+"de": "Die Hängebuche im Helfenberger Park"
+},
+"dre_020": {
+"en": "The Schulmeisterlinde of Kaditz",
+"de": "Die Schulmeisterlinde in Kaditz"
+},
+"dre_021": {
+"en": "The Meschwitz Oak of St. Pauli Cemetery",
+"de": "Die Meschwitz-Eiche auf dem St.-Pauli-Friedhof"
+},
+"dre_022": {
+"en": "The Moreau Oaks",
+"de": "Die Moreau-Eichen"
+},
+"dre_023": {
+"en": "The Luther Oak of Kleinluga",
+"de": "Die Luthereiche in Kleinluga"
+},
+"dre_024": {
+"en": "The Village Square Oak of Oberpoyritz",
+"de": "Die Dorfplatzeiche in Oberpoyritz"
+},
+"dre_025": {
+"en": "The Albert Oak of Kauscha",
+"de": "Die Alberteiche in Kauscha"
+},
+"dre_026": {
+"en": "The Albert Oak of Wasaplatz",
+"de": "Die Alberteiche am Wasaplatz"
+},
+"dre_027": {
+"en": "The Oak of the Bühlau Village Green",
+"de": "Die Eiche auf dem Bühlauer Dorfanger"
+},
+"dre_028": {
+"en": "The Fingered Horse Chestnut of Volkspark Räcknitz",
+"de": "Die Fingerblättrige Rosskastanie im Volkspark Räcknitz"
+},
+"dre_029": {
+"en": "The Oak of the Brauteich",
+"de": "Die Eiche am Brauteich"
+},
+"dre_030": {
+"en": "The Plague Oak of Pesterwitz",
+"de": "Die Pesterwitzer Pesteiche"
+},
+"dre_031": {
+"en": "The Grenzeiche of the Green Valley",
+"de": "Die Grenzeiche im Grünen Tälchen"
+},
+"dre_032": {
+"en": "The Pine of the Dresdner Heide",
+"de": "Die Kiefer in der Dresdner Heide"
+},
+"ede_001": {
+"en": "The Great Oak Stool",
+"nl": "De Grote Eikenstoof"
+},
+"ede_002": {
+"en": "The Pampel Oak",
+"nl": "De Eik van De Pampel"
+},
+"ede_003": {
+"en": "The Oak beside Kasteel Hoekelum",
+"nl": "De Eik naast Kasteel Hoekelum"
+},
+"ede_004": {
+"en": "The Oak in the Hoekelum Meadow",
+"nl": "De Eik in de Weide van Hoekelum"
+},
+"ede_006": {
+"en": "The Giant Sequoia of the Fire Station",
+"nl": "De Mammoetboom bij de Brandweerkazerne"
+},
+"ede_007": {
+"en": "The Oak on the Dorpstraat",
+"nl": "De Eik aan de Dorpstraat"
+},
+"emm_001": {
+"en": "The Lime of the Noordeind",
+"nl": "De linde van het Noordeind"
+},
+"emm_002": {
+"en": "The Oak in Hunebed D42",
+"nl": "De eik in hunebed D42"
+},
+"emm_003": {
+"en": "The Oak at the Long Grave",
+"nl": "De eik bij het langgraf"
+},
+"emm_005": {
+"en": "The Copper Beech of Nieuw-Schoonebeek",
+"nl": "De rode beuk van Nieuw-Schoonebeek"
+},
+"emm_006": {
+"en": "The Plane of the Bonifatius Park",
+"nl": "De plataan in het park van de Bonifatius"
+},
+"emm_007": {
+"en": "The Oak of Erica",
+"nl": "De eik van Erica"
+},
+"emm_008": {
+"en": "The Variegated Maple of Coevorden Castle",
+"nl": "De bonte esdoorn van Kasteel Coevorden"
+},
+"ens_001": {
+"en": "The Wellingtonia of the Ledeboerpark",
+"nl": "De Wellingtonia van het Ledeboerpark"
+},
+"ens_004": {
+"en": "The Giant Sequoia of Het Bouwhuis",
+"nl": "De mammoetboom van Het Bouwhuis"
+},
+"ens_005": {
+"en": "The Weeping Beech by the Pond",
+"nl": "De treurbeuk bij de vijver"
+},
+"ens_006": {
+"en": "The Sessile Oak of the Blijdensteinpark",
+"nl": "De wintereik van het Blijdensteinpark"
+},
+"ens_007": {
+"en": "The Plane of 't Zwik",
+"nl": "De plataan van 't Zwik"
+},
+"ens_008": {
+"en": "The Hungarian Oak of the Oosterbegraafplaats",
+"nl": "De Hongaarse eik van de Oosterbegraafplaats"
+},
+"ens_009": {
+"en": "The Sweet Gum of the Oosterbegraafplaats",
+"nl": "De amberboom van de Oosterbegraafplaats"
+},
+"ens_010": {
+"en": "The Oriental Spruce of the Oosterbegraafplaats",
+"nl": "De Kaukasische spar van de Oosterbegraafplaats"
+},
+"ens_011": {
+"en": "The Silver Lime of Stroinksbleekweg",
+"nl": "De zilverlinde aan de Stroinksbleekweg"
+},
+"ens_013": {
+"en": "The Sweet Birch of the Oosterbegraafplaats",
+"nl": "De kersenberk van de Oosterbegraafplaats"
+},
+"ens_014": {
+"en": "The Beech Arbour of Van Heekpark",
+"nl": "Het Beukenberceau van het Van Heekpark"
+},
+"ens_015": {
+"en": "The Plane Tree of Klokkenplas",
+"nl": "De plataan op de Klokkenplas"
+},
+"erd_001": {
+"en": "The Châtaignier de l'Éraudière",
+"fr": "Le Châtaignier de l'Éraudière"
+},
+"flo_001": {
+"en": "The Micheli Yew",
+"it": "Il Tasso di Micheli"
+},
+"flo_002": {
+"en": "The Cork Oak of the Giardino dei Semplici",
+"it": "La Quercia da sughero del Giardino dei Semplici"
+},
+"flo_003": {
+"en": "The Montezuma Cypress",
+"it": "Il Cipresso di Montezuma"
+},
+"flo_004": {
+"en": "The Farnia of the Ippodromo",
+"it": "La Farnia dell'Ippodromo"
+},
+"flo_005": {
+"en": "The Leccio of the Cascine",
+"it": "Il Leccio delle Cascine"
+},
+"flo_006": {
+"en": "The Honey Locust of Salviatino",
+"it": "Lo Spino di Giuda del Salviatino"
+},
+"flo_007": {
+"en": "The Cedar of the Bobolino",
+"it": "Il Cedro del Bobolino"
+},
+"flo_008": {
+"en": "The Cedar Above Pegasus",
+"it": "Il Cedro sopra Pegaso"
+},
+"flo_009": {
+"en": "The Ginkgo of Piazzale Michelangelo",
+"it": "Il Ginkgo del Piazzale Michelangelo"
+},
+"flo_010": {
+"en": "The Pine of Villa Vogel",
+"it": "Il Pino di Villa Vogel"
+},
+"flo_011": {
+"en": "The Caucasian Elm That Was Cut Back to Save It",
+"it": "L'Olmo del Caucaso tagliato per salvarlo"
+},
+"flo_012": {
+"en": "The Zelkova Somebody Keeps Measuring",
+"it": "La Zelkova che qualcuno continua a misurare"
+},
+"flo_013": {
+"en": "The Flag-Crowned Pine",
+"it": "Il Pino con la chioma a bandiera"
+},
+"flo_014": {
+"en": "The Himalayan Cedar of the Semplici",
+"it": "Il Cedro dell'Himalaya dei Semplici"
+},
+"flo_015": {
+"en": "The Tree of the Newlyweds",
+"it": "L'Albero degli Sposi"
+},
+"flo_016": {
+"en": "The Stone Pine of the Bobolino",
+"it": "Il Pino domestico del Bobolino"
+},
+"flo_017": {
+"en": "The Monterey Cypress of the Giardino Simone Weil",
+"it": "Il Cipresso di Monterey del Giardino Simone Weil"
+},
+"flo_018": {
+"en": "The Cypress of the Monte alle Croci Steps",
+"it": "Il Cipresso della salita al Monte alle Croci"
+},
+"flo_019": {
+"en": "The Aleppo Pine of Via Giramondino",
+"it": "Il Pino d'Aleppo di Via Giramondino"
+},
+"flo_020": {
+"en": "The Strawberry Tree of the Giardino dell'Iris",
+"it": "Il Corbezzolo del Giardino dell'Iris"
+},
+"flo_021": {
+"en": "The Chilean Wine Palm of Villa di Rusciano",
+"it": "La Palma del Cile di Villa di Rusciano"
+},
+"flo_022": {
+"en": "The Cypress of Villa della Petraia",
+"it": "Il Cipresso di Villa della Petraia"
+},
+"flo_023": {
+"en": "The Cypress of the Boboli Gardens",
+"it": "Il Cipresso del Giardino di Boboli"
+},
+"flo_024": {
+"en": "The Pine of Via del Pino",
+"it": "Il Pino di Via del Pino"
+},
+"flo_025": {
+"en": "The Farnia of Mantignano",
+"it": "La Farnia di Mantignano"
+},
+"flo_026": {
+"en": "The Poplar of the Renaioli",
+"it": "Il Pioppo dei Renaioli"
+},
+"flo_027": {
+"en": "The Hackberries of Piazza Vasari",
+"it": "I Bagolari di Piazza Vasari"
+},
+"frb_002": {
+"en": "The Sedanquartier Weeping Beech",
+"de": "Die Hängebuche im Sedanquartier"
+},
+"frb_003": {
+"en": "The Bernhardstraße Ginkgo",
+"de": "Der Ginkgo in der Bernhardstraße"
+},
+"frb_004": {
+"en": "The Alexandereiche",
+"de": "Die Alexandereiche"
+},
+"frb_005": {
+"en": "The Starkenstraße Giant Sequoia",
+"de": "Der Riesenmammutbaum in der Starkenstraße"
+},
+"frb_006": {
+"en": "The Lindens of the Kapellenweg",
+"de": "Die Linden am Kapellenweg"
+},
+"frb_007": {
+"en": "The Kartaus Plane",
+"de": "Die Kartaus-Platane"
+},
+"frb_008": {
+"en": "The Schönberg Beech above Ebringen",
+"de": "Die Schönberg-Buche oberhalb von Ebringen"
+},
+"frk_001": {
+"en": "The Eschersheimer Linde",
+"de": "Die Eschersheimer Linde"
+},
+"frk_002": {
+"en": "The Dawn Redwood of the Botanical Garden",
+"de": "Der Urweltmammutbaum im Botanischen Garten"
+},
+"frk_003": {
+"en": "The Weeping Beech of the Palmengarten",
+"de": "Die Hängebuche im Palmengarten"
+},
+"frk_004": {
+"en": "The Copper Beech of the Palmengarten",
+"de": "Die Blutbuche im Palmengarten"
+},
+"frk_005": {
+"en": "The Eight-Stemmed Linden of Grüneburgpark",
+"de": "Die achtstämmige Linde im Grüneburgpark"
+},
+"frk_006": {
+"en": "The Plane Tree at the Nebbiensches Gartenhaus",
+"de": "Die Platane am Nebbienschen Gartenhaus"
+},
+"frk_007": {
+"en": "The Goethe Ginkgo of Roedelheim",
+"de": "Der Goethe-Ginkgo in Rödelheim"
+},
+"frk_008": {
+"en": "The Paradieseiche of Sachsenhausen",
+"de": "Die Paradieseiche in Sachsenhausen"
+},
+"frk_009": {
+"en": "The Schwanheim Old Oaks",
+"de": "Die Schwanheimer Alteichen"
+},
+"frk_010": {
+"en": "The Peace Oak of Sossenheim",
+"de": "Die Sossenheimer Friedenseiche"
+},
+"frk_011": {
+"en": "The Castle Square Oak of Hoechst",
+"de": "Die Schlossplatzeiche in Höchst"
+},
+"frk_012": {
+"en": "The Senckenberg Yew",
+"de": "Die Senckenberg-Eibe"
+},
+"frk_013": {
+"en": "The Red Oak of the Ostpark",
+"de": "Die Roteiche im Ostpark"
+},
+"frk_014": {
+"en": "The Cemetery Lindens of Nieder-Erlenbach",
+"de": "Die Friedhofslinden von Nieder-Erlenbach"
+},
+"frk_015": {
+"en": "The Oak on An der Bleiche, Nieder-Erlenbach",
+"de": "Die Eiche An der Bleiche, Nieder-Erlenbach"
+},
+"frk_016": {
+"en": "The Chestnut at the Schaeferkoeppel",
+"de": "Die Kastanie am Schäferköppel"
+},
+"frk_017": {
+"en": "The August Reiss Oak of Offenbach",
+"de": "Die August-Reiß-Eiche in Offenbach"
+},
+"frk_018": {
+"en": "The Service Tree of Riedberg",
+"de": "Der Speierling am Riedberg"
+},
+"frk_019": {
+"en": "The Border Oak at Berger Warte",
+"de": "Die Grenzeiche an der Berger Warte"
+},
+"frk_020": {
+"en": "The Brentanopark Oak",
+"de": "Die Eiche im Brentanopark"
+},
+"frk_021": {
+"en": "The Jahn Oak of Offenbach",
+"de": "Die Jahn-Eiche in Offenbach"
+},
+"frk_022": {
+"en": "The Great Oak of the Leonhard-Eissnert-Park",
+"de": "Die große Eiche im Leonhard-Eißnert-Park"
+},
+"frk_023": {
+"en": "The Bethmannpark Ginkgo",
+"de": "Der Ginkgo im Bethmannpark"
+},
+"frk_024": {
+"en": "The Mark Oak of Offenbach",
+"de": "Die Mark-Eiche in Offenbach"
+},
+"frk_025": {
+"en": "The Ironwood Trees of the Untermainkai",
+"de": "Die Eisenholzbäume am Untermainkai"
+},
+"frk_026": {
+"en": "The Bald Cypresses of Frankfurt Zoo",
+"de": "Die Sumpfzypressen im Frankfurter Zoo"
+},
+"frk_028": {
+"en": "The Walnut on the Nidda Oxbow",
+"de": "Der Walnussbaum am Nidda-Altarm"
+},
+"frk_029": {
+"en": "The Wolfsweide Oak",
+"de": "Die Eiche an der Wolfsweide"
+},
+"fuk_001": {
+"en": "The Ayasugi of Kashii Shrine",
+"ja": "香椎宮の綾杉"
+},
+"fuk_002": {
+"en": "The Ginkgo of Kushida Shrine",
+"ja": "櫛田の銀杏"
+},
+"fuk_003": {
+"en": "The Flying Plum of Dazaifu Tenmangu",
+"ja": "太宰府天満宮の飛梅"
+},
+"fuk_004": {
+"en": "The Camphor of Kego Shrine",
+"ja": "警固神社の大クス"
+},
+"fuk_005": {
+"en": "The Great Camphor of Tajima Hachiman Shrine",
+"ja": "田島八幡神社の大クス"
+},
+"fuk_006": {
+"en": "The Great Camphor of Dazaifu",
+"ja": "太宰府天満宮の大クス"
+},
+"fuk_007": {
+"en": "Yubuta no Mori, the Bathing Camphor",
+"ja": "湯蓋の森"
+},
+"fuk_008": {
+"en": "Kinukake no Mori, the Robe Camphor",
+"ja": "衣掛の森"
+},
+"fuk_009": {
+"en": "The Broad-leaf Ehretia of Dazaifu",
+"ja": "太宰府天満宮のヒロハチシャノキ"
+},
+"fuk_010": {
+"en": "The Married Ginkgos of Kushida",
+"ja": "櫛田神社の夫婦銀杏"
+},
+"fuk_011": {
+"en": "The Bodhi Tree of Kaidan-in",
+"ja": "戒壇院の菩提樹"
+},
+"fuk_012": {
+"en": "The Great Yamamomo of Kanatake",
+"ja": "金武の大ヤマモモ"
+},
+"fuk_013": {
+"en": "The Married Camphor and Great Ginkgo of Torikai Hachimangu",
+"ja": "鳥飼八幡宮の夫婦楠と大銀杏"
+},
+"fuk_014": {
+"en": "Seicho-zakura",
+"ja": "清張桜"
+},
+"fuk_015": {
+"en": "Shimo-ose no Okatsura",
+"ja": "下合瀬の大カツラ"
+},
+"fuk_016": {
+"en": "The Camphor of Oimatsu Tenjin Shrine",
+"ja": "生松天神社のクスノキ"
+},
+"fuk_017": {
+"en": "The Camphors of Rokusho Shrine",
+"ja": "六所神社のクスノキ"
+},
+"fuk_018": {
+"en": "The Camphor of Kofuji Tenmangu",
+"ja": "小富士天満宮のクスノキ"
+},
+"fuk_019": {
+"en": "The Ginkgo of Sakurai Shrine",
+"ja": "櫻井神社のイチョウ"
+},
+"gen_001": {
+"en": "The Official Chestnut Tree",
+"fr": "Le Marronnier officiel"
+},
+"gen_002": {
+"en": "The Cedars of Parc Beaulieu",
+"fr": "Les Cèdres du parc Beaulieu"
+},
+"gen_003": {
+"en": "The Grange Cedar",
+"fr": "Le Cèdre de La Grange"
+},
+"gen_004": {
+"en": "The Botanical Garden Plane Trees",
+"fr": "Les Platanes du Jardin botanique"
+},
+"gen_005": {
+"en": "The Sequoia Grove of Parc Barton",
+"fr": "Le Bosquet de séquoias du parc Barton"
+},
+"gen_006": {
+"en": "The Place du Cirque Plane",
+"fr": "Le Platane de la place du Cirque"
+},
+"gen_007": {
+"en": "The Venerable Oak of the Botanical Garden",
+"fr": "Le Chêne vénérable du Jardin botanique"
+},
+"gen_008": {
+"en": "The Naville Cedar",
+"fr": "Le Cèdre Naville"
+},
+"gen_009": {
+"en": "The Bald Cypress of Parc des Eaux-Vives",
+"fr": "Le Cyprès chauve du parc des Eaux-Vives"
+},
+"gen_010": {
+"en": "The Great Cedar of Port-Noir",
+"fr": "Le Grand Cèdre du Port-Noir"
+},
+"gen_011": {
+"en": "The Tulip Tree of Parc de l'Impératrice",
+"fr": "Le Tulipier du parc de l'Impératrice"
+},
+"gen_012": {
+"en": "The Sécheron Plane",
+"fr": "Le Platane de Sécheron"
+},
+"gen_013": {
+"en": "The Service Tree of Chambésy",
+"fr": "Le Cormier de Chambésy"
+},
+"gen_014": {
+"en": "The Stone Pine of Parc des Eaux-Vives",
+"fr": "Le Pin parasol du parc des Eaux-Vives"
+},
+"gen_015": {
+"en": "The Plane of the University Garden",
+"fr": "Le Platane du jardin de l'Université"
+},
+"gen_016": {
+"en": "The Hackberries of Place de l'Université",
+"fr": "Les Micocouliers de la place de l'Université"
+},
+"gen_017": {
+"en": "The Oriental Plane of Domaine de Penthes",
+"fr": "Le Platane d'Orient du domaine de Penthes"
+},
+"gen_018": {
+"en": "The Holm Oak of Cimetière des Rois",
+"fr": "Le Chêne vert du cimetière des Rois"
+},
+"gen_019": {
+"en": "The Himalayan Cedar of Parc Mon Repos",
+"fr": "Le Cèdre de l'Himalaya du parc Mon Repos"
+},
+"gen_020": {
+"en": "The Himalayan Cedar of the Botanical Garden",
+"fr": "Le Cèdre de l'Himalaya du Jardin botanique"
+},
+"gen_021": {
+"en": "The Atlas Cedar of Parc La Grange",
+"fr": "Le Cèdre de l'Atlas du parc La Grange"
+},
+"gir_001": {
+"en": "The Great Oak of Ca n'Iglesies",
+"es": "El gran roble de Ca n'Iglesies"
+},
+"gir_002": {
+"en": "The Chestnut of the Pla de Sant Nicolau",
+"es": "El castaño del Pla de Sant Nicolau"
+},
+"gir_003": {
+"en": "The Ash of L'Aulet",
+"es": "El fresno de L'Aulet"
+},
+"gir_005": {
+"en": "The Mastic of Torrent",
+"es": "El lentisco de Torrent"
+},
+"gir_006": {
+"en": "The Strawberry Tree of Can Genoer",
+"es": "El madroño de Can Genoer"
+},
+"gir_007": {
+"en": "The Great Pine of L'Espinau",
+"es": "El gran pino de L'Espinau"
+},
+"gir_008": {
+"en": "The Plane by the Mercat del Lleó",
+"es": "El plátano del Mercat del Lleó"
+},
+"gnt_001": {
+"en": "The Weeping Silver Lime of Muinkpark",
+"nl": "De treurzilverlinde van het Muinkpark"
+},
+"gnt_002": {
+"en": "The Ginkgo of Muinkpark",
+"nl": "De ginkgo van het Muinkpark"
+},
+"gnt_003": {
+"en": "The Common Ash of Muinkpark",
+"nl": "De gewone es van het Muinkpark"
+},
+"gnt_004": {
+"en": "The Copper Beech of Sint-Annaplein",
+"nl": "De rode beuk van het Sint-Annaplein"
+},
+"gnt_005": {
+"en": "The Tree of Heaven of the Michael Lustig Monument",
+"nl": "De hemelboom van het Michael Lustig-monument"
+},
+"gnt_006": {
+"en": "The Peace Oak of Vroonstalledries",
+"nl": "De vredeseik van de Vroonstalledries"
+},
+"gnt_008": {
+"en": "Solitaire Plane of Prudens Van Duyseplein",
+"nl": "De solitaire plataan van het Prudens Van Duyseplein"
+},
+"gnv_001": {
+"en": "The Fernleaf Beech of Palazzo Doria-Tursi",
+"it": "Il faggio a foglie di felce di Palazzo Doria-Tursi"
+},
+"gnv_002": {
+"en": "The Poet's Holm Oak of Montesignano",
+"it": "Il leccio del poeta di Montesignano"
+},
+"gnv_003": {
+"en": "The Holm Oak of San Pantaleo",
+"it": "Il leccio di San Pantaleo"
+},
+"gnv_004": {
+"en": "The Great Camphor Tree of Via Romolo Gessi",
+"it": "La grande canfora di Via Romolo Gessi"
+},
+"gnv_005": {
+"en": "The Coast Redwood of Villa Serra",
+"it": "La sequoia sempreverde di Villa Serra"
+},
+"gnv_006": {
+"en": "The Turkey Oak of Villa Serra",
+"it": "Il cerro di Villa Serra"
+},
+"gnv_007": {
+"en": "The European Hop-hornbeam of Villa Serra",
+"it": "Il carpino nero di Villa Serra"
+},
+"gnv_008": {
+"en": "The Pedunculate Oak of Villa Serra",
+"it": "La farnia di Villa Serra"
+},
+"gnv_009": {
+"en": "The Camphor Tree of Villa Durazzo Pallavicini",
+"it": "La canfora di Villa Durazzo Pallavicini"
+},
+"gnv_010": {
+"en": "The Cedar of Lebanon of Villa Durazzo Pallavicini",
+"it": "Il cedro del Libano di Villa Durazzo Pallavicini"
+},
+"gnv_011": {
+"en": "The Bunya Pine of Villa Groppallo",
+"it": "Il pino di Bunya di Villa Groppallo"
+},
+"gnv_012": {
+"en": "The Cedar of Lebanon of Acquasanta",
+"it": "Il cedro del Libano di Acquasanta"
+},
+"gnv_013": {
+"en": "The Chilean Wine Palm of Villa Durazzo Pallavicini",
+"it": "La palma del Cile di Villa Durazzo Pallavicini"
+},
+"gnv_014": {
+"en": "The Great Yucca of Albaro",
+"it": "La grande yucca di Albaro"
+},
+"gra_001": {
+"en": "The Cypress of San Juan de la Cruz",
+"es": "El ciprés de San Juan de la Cruz"
+},
+"gra_002": {
+"en": "The Sequoias of the Generalife's Upper Gardens",
+"es": "Las secuoyas de los Jardines Altos del Generalife"
+},
+"gra_003": {
+"en": "The Ginkgo of the Botanical Garden",
+"es": "El ginkgo del Jardín Botánico"
+},
+"gra_004": {
+"en": "The Palms of the Archbishop's Palace",
+"es": "Las palmeras del palacio del arzobispo"
+},
+"gra_005": {
+"en": "The Plane Trees of the Fountain of Battles",
+"es": "Los plátanos de la Fuente de las Batallas"
+},
+"gra_006": {
+"en": "The Robinia of Cuarto Real de Santo Domingo",
+"es": "La robinia del Cuarto Real de Santo Domingo"
+},
+"gra_007": {
+"en": "The Twin Cypresses of the Parador",
+"es": "Los cipreses gemelos del Parador"
+},
+"gra_008": {
+"en": "The Sophora of the Parador Garden",
+"es": "La sófora del jardín del Parador"
+},
+"gra_010": {
+"en": "The Horse Chestnuts of the Alhambra Forest",
+"es": "Los castaños de Indias del Bosque de la Alhambra"
+},
+"gra_013": {
+"en": "El Abuelo, the Chestnut of the Vereda de la Estrella",
+"es": "El Abuelo, el castaño de la Vereda de la Estrella"
+},
+"grz_001": {
+"en": "The Schlossberg Field Maple",
+"de": "Der Feldahorn am Schlossberg"
+},
+"grz_002": {
+"en": "The Volksgarten Oak",
+"de": "Die Eiche im Volksgarten"
+},
+"grz_003": {
+"en": "The Volksgarten Plane of Muhlgasse",
+"de": "Die Volksgarten-Platane an der Mühlgasse"
+},
+"grz_004": {
+"en": "The Volksgarten Plane of Volksgartenstrasse",
+"de": "Die Volksgarten-Platane an der Volksgartenstraße"
+},
+"grz_005": {
+"en": "The Augarten Field Maple",
+"de": "Der Feldahorn im Augarten"
+},
+"grz_006": {
+"en": "The Schillerplatz Plane",
+"de": "Die Platane am Schillerplatz"
+},
+"grz_007": {
+"en": "The Panoramagasse Oak (No. 54)",
+"de": "Die Eiche in der Panoramagasse (Nr. 54)"
+},
+"grz_008": {
+"en": "The Panoramagasse Oak (No. 56)",
+"de": "Die Eiche in der Panoramagasse (Nr. 56)"
+},
+"grz_009": {
+"en": "The Eggenberg Weymouth Pine",
+"de": "Die Weymouth-Kiefer in Eggenberg"
+},
+"grz_010": {
+"en": "The Eggenberg Copper Beech",
+"de": "Die Blutbuche in Eggenberg"
+},
+"grz_011": {
+"en": "The Elisabethstrasse Plane",
+"de": "Die Platane in der Elisabethstraße"
+},
+"grz_012": {
+"en": "The Annaplatz Oak",
+"de": "Die Eiche am Annaplatz"
+},
+"grz_013": {
+"en": "The Tegetthoffplatz Hornbeam",
+"de": "Die Hainbuche am Tegetthoffplatz"
+},
+"grz_014": {
+"en": "The Lustbuhel Sweet Chestnut",
+"de": "Die Edelkastanie am Lustbühel"
+},
+"grz_015": {
+"en": "The Johannhohe Cornelian Cherry",
+"de": "Die Kornelkirsche auf der Johannhöhe"
+},
+"grz_016": {
+"en": "The Münzgrabenstrasse Oriental Plane",
+"de": "Die Morgenländische Platane in der Münzgrabenstraße"
+},
+"grz_017": {
+"en": "The Stadtpark Caucasian Wingnut",
+"de": "Die Kaukasische Flügelnuss im Stadtpark"
+},
+"gui_001": {
+"en": "The Plane Trees of the Paco dos Duques",
+"pt": "Os Plátanos do Paço dos Duques"
+},
+"gui_002": {
+"en": "The Olive Tree of Nossa Senhora da Oliveira",
+"pt": "A Oliveira de Nossa Senhora da Oliveira"
+},
+"gui_003": {
+"en": "The Camellias of Palacio Vila Flor",
+"pt": "As Camélias do Palácio Vila Flor"
+},
+"gui_004": {
+"en": "The Himalayan Cedars of Atouguia Cemetery",
+"pt": "Os Cedros-do-himalaia do Cemitério da Atouguia"
+},
+"gui_005": {
+"en": "The Oak of Santa Marinha da Costa",
+"pt": "O Carvalho de Santa Marinha da Costa"
+},
+"gui_006": {
+"en": "The Stone Pine of Silvares",
+"pt": "O Pinheiro-manso de Silvares"
+},
+"gui_007": {
+"en": "The Douglas Fir of Monte da Penha",
+"pt": "A Pseudotsuga do Monte da Penha"
+},
+"gui_008": {
+"en": "The Giant Eucalyptus of Monte da Penha",
+"pt": "O Eucalipto Gigante do Monte da Penha"
+},
+"haa_001": {
+"en": "The Lodewijk Napoleon Beech",
+"nl": "De beuk van Lodewijk Napoleon"
+},
+"haa_002": {
+"en": "The Provinciehuis Plane",
+"nl": "De plataan van het provinciehuis"
+},
+"haa_003": {
+"en": "The Kleverlaan Yew",
+"nl": "De taxus van de Kleverlaan"
+},
+"haa_004": {
+"en": "The Kenaupark Red Beech",
+"nl": "De rode beuk van het Kenaupark"
+},
+"haa_005": {
+"en": "The Weeping Beech of Prinsenhof",
+"nl": "De treurbeuk van het Prinsenhof"
+},
+"haa_006": {
+"en": "The Oak of Wijngaardtuin",
+"nl": "De zomereik van de Wijngaardtuin"
+},
+"haa_007": {
+"en": "The Bald Cypresses of Kenaupark",
+"nl": "De moerascipressen van het Kenaupark"
+},
+"haa_008": {
+"en": "The Planes of Kenaupark",
+"nl": "De platanen van het Kenaupark"
+},
+"haa_009": {
+"en": "The Common Lime of Kenaupark",
+"nl": "De Hollandse linde van het Kenaupark"
+},
+"haa_010": {
+"en": "The Ginkgo of the Bolwerken",
+"nl": "De ginkgo van de Bolwerken"
+},
+"haa_011": {
+"en": "The Oak Pair of Statenbolwerk",
+"nl": "Het eikenduo van het Statenbolwerk"
+},
+"haa_012": {
+"en": "The Caucasian Wingnut of Statenbolwerk",
+"nl": "De Kaukasische vleugelnoot van het Statenbolwerk"
+},
+"haa_013": {
+"en": "The Beech Ensemble of Statenbolwerk",
+"nl": "Het beukenensemble van het Statenbolwerk"
+},
+"haa_014": {
+"en": "The Ash of Kleverlaan",
+"nl": "De es van de Kleverlaan"
+},
+"haa_015": {
+"en": "The American Oak of Kleverlaan",
+"nl": "De Amerikaanse eik van de Kleverlaan"
+},
+"haa_016": {
+"en": "The Black Locust of Kleverlaan",
+"nl": "De robinia van de Kleverlaan"
+},
+"haa_017": {
+"en": "The Silver Lime of Kleverlaan",
+"nl": "De zilverlinde van de Kleverlaan"
+},
+"haa_018": {
+"en": "The Zocher Beeches",
+"nl": "De Zocherbeuken"
+},
+"haa_019": {
+"en": "The Plane of Frederikspark",
+"nl": "De plataan van het Frederikspark"
+},
+"haa_020": {
+"en": "The Oak Pair of Frederikspark",
+"nl": "Het eikenduo van het Frederikspark"
+},
+"haa_021": {
+"en": "The Pin Oak of Frederikspark",
+"nl": "De moeraseik van het Frederikspark"
+},
+"hag_002": {
+"en": "The Koekamp Oak",
+"nl": "De eik van de Koekamp"
+},
+"hag_003": {
+"en": "The Veteran Linden of Clingendael",
+"nl": "De veteraanlinde van Clingendael"
+},
+"hag_004": {
+"en": "The Postzegelboom",
+"nl": "De Postzegelboom"
+},
+"hag_005": {
+"en": "The Kabouterboom",
+"nl": "De Kabouterboom"
+},
+"hag_007": {
+"en": "The Westvlietweg Plane",
+"nl": "De plataan van de Westvlietweg"
+},
+"hag_008": {
+"en": "The Koeweide Oak of Ockenburgh",
+"nl": "De Koeweide-eik van Ockenburgh"
+},
+"hag_009": {
+"en": "The Van Soutelandelaan Oak",
+"nl": "De eik van de Van Soutelandelaan"
+},
+"hag_013": {
+"en": "The Mesdag Garden Oak",
+"nl": "De eik van de Mesdag-tuin"
+},
+"hag_014": {
+"en": "The Oud Eik en Duin Chestnut",
+"nl": "De kastanje van Oud Eik en Duin"
+},
+"hag_016": {
+"en": "The Van Hogenhoucklaan Beech",
+"nl": "De beuk van de Van Hogenhoucklaan"
+},
+"hag_017": {
+"en": "The Oak of the Scheveningseweg Jewish Cemetery",
+"nl": "De eik van de Joodse begraafplaats aan de Scheveningseweg"
+},
+"hag_018": {
+"en": "The Bald Cypress of Paleistuin",
+"nl": "De moerascipres van de Paleistuin"
+},
+"hag_019": {
+"en": "The Chestnuts of Vijverberg",
+"nl": "De kastanjes van de Vijverberg"
+},
+"hag_020": {
+"en": "The Planes of the Grote Kerk",
+"nl": "De platanen van de Grote Kerk"
+},
+"hag_021": {
+"en": "The Planes of Huijgenspark",
+"nl": "De platanen van het Huijgenspark"
+},
+"hag_022": {
+"en": "The Hungarian Oaks of Huijgenspark",
+"nl": "De Hongaarse eiken van het Huijgenspark"
+},
+"hag_023": {
+"en": "The Plane of Park Hoekenburg",
+"nl": "De plataan van Park Hoekenburg"
+},
+"hag_024": {
+"en": "The Copper Beech East of the Arentsburg Pond",
+"nl": "De rode beuk ten oosten van de Arentsburgvijver"
+},
+"hag_025": {
+"en": "The Copper Beech North of the Vreugd en Rust Koepel",
+"nl": "De rode beuk ten noorden van de koepel in Vreugd en Rust"
+},
+"hag_027": {
+"en": "The Den Burghstraat Beech of Park Arentsburg",
+"nl": "De beuk aan de Den Burghstraat in Park Arentsburg"
+},
+"hag_028": {
+"en": "The Copper Beech West of the Arentsburg Pond",
+"nl": "De rode beuk ten westen van de Arentsburgvijver"
+},
+"hag_029": {
+"en": "The Copper Beech at the Voorburg Cemetery Gate",
+"nl": "De rode beuk bij de poort van de begraafplaats van Voorburg"
+},
+"hag_030": {
+"en": "The Chestnut of Park Arentsburg",
+"nl": "De kastanje van Park Arentsburg"
+},
+"hag_032": {
+"en": "The Koekamplinde",
+"nl": "De Koekamplinde"
+},
+"hag_033": {
+"en": "The Wych Elm of Park Middenburg",
+"nl": "De Ruwe Iep van Park Middenburg"
+},
+"hbg_002": {
+"en": "The Hollow Oak of Jenischpark",
+"de": "Die Hohle Eiche im Jenischpark"
+},
+"hbg_003": {
+"en": "The Birch-in-Oak of Jenischpark",
+"de": "Die Birke in der Eiche im Jenischpark"
+},
+"hbg_004": {
+"en": "The Copper Beech of Alsterufer",
+"de": "Die Blutbuche am Alsterufer"
+},
+"hbg_005": {
+"en": "The Japanese Pagoda Tree of Alsterufer",
+"de": "Der Japanische Schnurbaum am Alsterufer"
+},
+"hbg_006": {
+"en": "The Sycamore Maple of Hirschpark",
+"de": "Der Bergahorn im Hirschpark"
+},
+"hbg_007": {
+"en": "The Lehmann Plane of Planten un Blomen",
+"de": "Die Lehmann-Platane in Planten un Blomen"
+},
+"hei_001": {
+"en": "The Molkenkur Linden",
+"de": "Die Molkenkur-Linde"
+},
+"hei_002": {
+"en": "The Schlossberg Beech",
+"de": "Die Buche am Schlossberg"
+},
+"hei_003": {
+"en": "The Neuenheimer Landstrasse Swamp Cypress",
+"de": "Die Sumpfzypresse in der Neuenheimer Landstraße"
+},
+"hei_004": {
+"en": "The Zwingerstrasse Horse Chestnuts",
+"de": "Die Rosskastanien in der Zwingerstraße"
+},
+"hei_005": {
+"en": "The Bergstrasse Crimean Linden",
+"de": "Die Krimlinde in der Bergstraße"
+},
+"hei_006": {
+"en": "The Ringstrasse Oak",
+"de": "Die Eiche in der Ringstraße"
+},
+"hei_007": {
+"en": "The Münchelstrasse Oaks",
+"de": "Die Eichen an der Münchelstraße"
+},
+"hei_008": {
+"en": "The Arboretum Giant Sequoia",
+"de": "Der Arboretum-Mammutbaum"
+},
+"hei_009": {
+"en": "The Holdermann Oak",
+"de": "Die Holdermanns-Eiche"
+},
+"hei_010": {
+"en": "The Oak on the Drachenhöhlenweg",
+"de": "Die Eiche am Drachenhöhlenweg"
+},
+"hst_001": {
+"en": "The Hallstatt Boat Landing Yew",
+"de": "Die Eibe an der Schiffsanlegestelle Hallstatt"
+},
+"hst_002": {
+"en": "The Obertraun Dorfeibe",
+"de": "Die Obertrauner Dorfeibe"
+},
+"hst_003": {
+"en": "The Untersee Meadow Yew",
+"de": "Die Wieseneibe von Untersee"
+},
+"hst_004": {
+"en": "The Bad Goisern Parish Church Yew",
+"de": "Die Eibe an der Pfarrkirche Bad Goisern"
+},
+"hst_005": {
+"en": "The Gosau Forestry Hill Beech",
+"de": "Die Blutbuche am Forsthügel in Gosau"
+},
+"hst_006": {
+"en": "Tausendjährige Linde (Thousand-year Linden), Bad Ischl",
+"de": "Tausendjährige Linde, Bad Ischl"
+},
+"hst_007": {
+"en": "Bergulme (Wych Elm) at the forestry office, Gosau",
+"de": "Bergulme bei der Forstverwaltung, Gosau"
+},
+"iga_001": {
+"en": "Takakura Jinja no Shibunashigaya",
+"ja": "高倉神社のシブナシガヤ"
+},
+"iga_002": {
+"en": "Kagoji no Shibunashigaya",
+"ja": "果号寺のシブナシガヤ"
+},
+"kag_001": {
+"en": "The Camphor of Shiroyama",
+"ja": "城山のクスノキ"
+},
+"kag_002": {
+"en": "The Cycad Where Sperm Was First Discovered",
+"ja": "世界で初めて精子が発見されたソテツ"
+},
+"kag_003": {
+"en": "The Kurogane Holly of Terukuni Park",
+"ja": "照国公園のクロガネモチ"
+},
+"kag_004": {
+"en": "The Camphor of Kagoshima Shrine",
+"ja": "鹿児島神社のクスノキ"
+},
+"kag_005": {
+"en": "The Ogatama of Nanshu Shrine",
+"ja": "南洲神社のオガタマノキ"
+},
+"kag_006": {
+"en": "The Camphor of Kasuga Shrine",
+"ja": "春日神社のクスノキ"
+},
+"kag_007": {
+"en": "The Akou of Tagayama Park",
+"ja": "多賀山公園のアコウ"
+},
+"kag_008": {
+"en": "The Kurogane Holly of Gionnosu Park",
+"ja": "祇園之洲公園のクロガネモチ"
+},
+"kag_009": {
+"en": "The Akou of Yuno",
+"ja": "湯之のアコウ"
+},
+"kag_010": {
+"en": "The Great Camphor of Kamo",
+"ja": "蒲生の大クス"
+},
+"kag_011": {
+"en": "The Propped Pine of Gionnosu",
+"ja": "祇園之洲の支柱のマツ"
+},
+"kag_012": {
+"en": "The Pine the Ryukyu Ships Steered By",
+"ja": "琉球船の目印になった松"
+},
+"kag_013": {
+"en": "The Ginkgo of Nanshu Shrine",
+"ja": "南洲神社のイチョウ"
+},
+"kag_014": {
+"en": "The Camphor of Kyoken Park",
+"ja": "共研公園のクスノキ"
+},
+"kag_015": {
+"en": "The Sacred Cedar of Kirishima Jingu",
+"ja": "霧島神宮の御神木"
+},
+"kag_016": {
+"en": "The Leaning Camphor of the Shiroyama Car Park",
+"ja": "城山駐車場の傾いたクスノキ"
+},
+"kan_001": {
+"en": "The Chinquapins of Dogata",
+"ja": "堂形のシイノキ"
+},
+"kan_002": {
+"en": "The Cherry of Shogetsuji",
+"ja": "松月寺のサクラ"
+},
+"kan_003": {
+"en": "The Karasaki Pine",
+"ja": "唐崎松"
+},
+"kan_004": {
+"en": "The Raised-Root Pine",
+"ja": "根上松"
+},
+"kan_005": {
+"en": "The Great Zelkova of Shinmeigu",
+"ja": "神明宮の大ケヤキ"
+},
+"kan_006": {
+"en": "The Tabunoki of Hongakuji",
+"ja": "本覚寺のタブノキ"
+},
+"kan_007": {
+"en": "The Zelkova of Yasue Sumiyoshi",
+"ja": "安江住吉神社のケヤキ"
+},
+"kmk_001": {
+"en": "The Junipers of Kenchoji",
+"ja": "建長寺のビャクシン"
+},
+"kmk_002": {
+"en": "The Great Ginkgo of Tsurugaoka Hachimangu",
+"ja": "鶴岡八幡宮の大銀杏"
+},
+"kmk_003": {
+"en": "The Tabunoki of the Goryo Shrine at Sakanoshita",
+"ja": "坂ノ下御霊神社のタブノキ"
+},
+"kmk_004": {
+"en": "The Crabapple of Kosokuji",
+"ja": "光則寺のカイドウ"
+},
+"kmk_005": {
+"en": "The Weeping Cherry of Jochiji",
+"ja": "浄智寺のシダレザクラ"
+},
+"kmk_006": {
+"en": "The Inumaki of Kakuonji",
+"ja": "覚園寺のイヌマキ"
+},
+"kng_001": {
+"en": "Junihon-yasu",
+"ja": "十二本ヤス"
+},
+"kol_001": {
+"en": "The Fourteen-Trunked Caucasian Wingnut",
+"de": "Die vierzehnstämmige Kaukasische Flügelnuss"
+},
+"kol_002": {
+"en": "The Great Plane of Hohenlind Park",
+"de": "Die Große Platane im Park Hohenlind"
+},
+"kol_003": {
+"en": "The Hohenlind Oak",
+"de": "Die Eiche von Hohenlind"
+},
+"kol_004": {
+"en": "The Turkey Oak of the Volksgarten",
+"de": "Die Zerreiche im Volksgarten"
+},
+"kol_005": {
+"en": "The Moltke Lime of the Kahnweiher",
+"de": "Die Moltke-Linde am Kahnweiher"
+},
+"kyo_001": {
+"en": "The Reclining Dragon Pine",
+"ja": "遊龍松（善峯寺）"
+},
+"kyo_002": {
+"en": "The Land Boat Pine",
+"ja": "陸舟の松（金閣寺）"
+},
+"kyo_003": {
+"en": "The Five-Needle Pine of Hosen-in",
+"ja": "宝泉院の五葉松"
+},
+"kyo_004": {
+"en": "The Inverted Ginkgo of Nishi Honganji",
+"ja": "西本願寺の逆さ銀杏"
+},
+"kyo_005": {
+"en": "The Weeping Cherry of Gion",
+"ja": "祇園の枝垂桜（円山公園）"
+},
+"kyo_006": {
+"en": "The Camphor of Munakata Shrine",
+"ja": "宗像神社の大楠（京都御苑）"
+},
+"kyo_007": {
+"en": "The Emperor's Camphor of Imakumano",
+"ja": "新熊野神社の大樟"
+},
+"kyo_008": {
+"en": "The Taiko Weeping Cherry of Daigo-ji",
+"ja": "醍醐寺三宝院の太閤しだれ桜"
+},
+"kyo_010": {
+"en": "The Emperor's Gift Cherry of Kamigamo",
+"ja": "上賀茂神社の御所桜"
+},
+"kyo_011": {
+"en": "The Hackberry of Demizu-guchi",
+"ja": "出水口のエノキ（京都御苑）"
+},
+"kyo_012": {
+"en": "The Zelkova of Ishiyakushi Gate",
+"ja": "石薬師御門のケヤキ（京都御苑）"
+},
+"kyo_013": {
+"en": "The Hackberry of Nashinoki Shrine",
+"ja": "梨木神社のエノキ"
+},
+"kyo_014": {
+"en": "The Grand Ginkgo of Goo Shrine",
+"ja": "護王神社の大イチョウ"
+},
+"kyo_015": {
+"en": "The Carriage-Turning Cherry of Kyoto Gyoen",
+"ja": "京都御苑の車返桜"
+},
+"kyo_016": {
+"en": "Sudajii of Omiya Gate, Kyoto Gyoen",
+"ja": "大宮御門のスダジイ（京都御苑）"
+},
+"kyo_017": {
+"en": "Camphor of Shimodachiuri Gate, Kyoto Gyoen",
+"ja": "下立売御門のクスノキ（京都御苑）"
+},
+"kyo_018": {
+"en": "Ginkgo of Inui Gate, Kyoto Gyoen",
+"ja": "乾御門のイチョウ（京都御苑）"
+},
+"kyo_019": {
+"en": "The Twisted Muku of Omiya Gate, Kyoto Gyoen",
+"ja": "大宮御門のねじれたムクノキ（京都御苑）"
+},
+"kyo_020": {
+"en": "The Camphor of the Kyoto University Clock Tower",
+"ja": "京都大学時計台前のクスノキ"
+},
+"lei_001": {
+"en": "The Tulip Tree of Boerhaave",
+"nl": "De tulpenboom van Boerhaave"
+},
+"lei_002": {
+"en": "The Ginkgo of the Hortus",
+"nl": "De ginkgo van de Hortus"
+},
+"lei_003": {
+"en": "The Weeping Beech of the Hortus",
+"nl": "De treurbeuk van de Hortus"
+},
+"lei_004": {
+"en": "The Golden Chain of the Hortus",
+"nl": "De goudenregen van de Hortus"
+},
+"lei_005": {
+"en": "The Beets Beech of the Burcht",
+"nl": "De Beetsbeuk op de Burcht"
+},
+"lei_006": {
+"en": "The Groenesteeg Beech",
+"nl": "De beuk van Groenesteeg"
+},
+"lei_007": {
+"en": "The Date-plum of the Hortus",
+"nl": "De dadelpruim van de Hortus"
+},
+"lei_009": {
+"en": "The Old Plane of the Plantsoen",
+"nl": "De oude plataan van het Plantsoen"
+},
+"lei_010": {
+"en": "The Horse Chestnut of the Witte Singel",
+"nl": "De paardenkastanje van de Witte Singel"
+},
+"lei_011": {
+"en": "The Siebold Zelkova",
+"nl": "De Sieboldzelkova"
+},
+"lei_016": {
+"en": "The Leaning Catalpa of the Hortus",
+"nl": "De scheve trompetboom van de Hortus"
+},
+"lei_018": {
+"en": "The Plane at Plantsoen 11",
+"nl": "De plataan aan Plantsoen 11"
+},
+"lei_019": {
+"en": "The Plane by the Garenmarkt Entrance",
+"nl": "De Plataan bij de Garenmarkt-ingang"
+},
+"lei_020": {
+"en": "The Plane on the Southeast Side",
+"nl": "De Plataan aan de zuidoostzijde"
+},
+"lei_022": {
+"en": "The X-factor Wingnut of the Plantsoen",
+"nl": "De Kaukasische vleugelnoot met de X-factor"
+},
+"lei_023": {
+"en": "The Persian Ironwoods that Named Themselves",
+"nl": "De ijzerhoutbomen die zichzelf een naam gaven"
+},
+"lei_024": {
+"en": "The Elm Inside the Burcht",
+"nl": "De iep binnen de Burcht"
+},
+"lei_025": {
+"en": "The Endegeest Linden",
+"nl": "De linde van Endegeest"
+},
+"lei_026": {
+"en": "Jan Wolkers's Oak",
+"nl": "De eik van Jan Wolkers"
+},
+"lis_001": {
+"en": "The Olive Trees of Santo Amaro",
+"pt": "As Oliveiras de Santo Amaro"
+},
+"lis_002": {
+"en": "The Ajuda Dragon Tree",
+"pt": "O Dragoeiro da Ajuda"
+},
+"lis_003": {
+"en": "The Cypress of Príncipe Real",
+"pt": "O Cipreste do Príncipe Real"
+},
+"lis_004": {
+"en": "The Ombú of Largo do Limoeiro",
+"pt": "A Bela-Sombra do Largo do Limoeiro"
+},
+"lis_005": {
+"en": "The Tipu of Jardim de São Bento",
+"pt": "A Tipuana do Jardim de São Bento"
+},
+"lis_006": {
+"en": "The Coral Trees of Jardim da Luz",
+"pt": "As Árvores-de-Coral do Jardim da Luz"
+},
+"lis_007": {
+"en": "The Nettle Tree of Avenida de Berlim",
+"pt": "O Lódão-Bastardo da Avenida de Berlim"
+},
+"lis_008": {
+"en": "The Ginkgo of Praça Paiva Couceiro",
+"pt": "O Ginkgo da Praça Paiva Couceiro"
+},
+"lis_009": {
+"en": "The Paineira of Jardim Alfredo Keil",
+"pt": "A Paineira do Jardim Alfredo Keil"
+},
+"lis_010": {
+"en": "The Giant Rubber Tree of Mouraria",
+"pt": "A Figueira-da-Borracha Gigante da Mouraria"
+},
+"lis_011": {
+"en": "The Fig of the Estrela Garden",
+"pt": "A Figueira do Jardim da Estrela"
+},
+"lis_012": {
+"en": "The Dragon Tree of the Estrela Garden",
+"pt": "O Dragoeiro do Jardim da Estrela"
+},
+"lis_013": {
+"en": "The Strangler Fig of Príncipe Real",
+"pt": "A Figueira Estranguladora do Príncipe Real"
+},
+"lis_015": {
+"en": "The Weeping Fig of Campo Santana",
+"pt": "A Figueira-Benjamim do Campo de Santana"
+},
+"lis_016": {
+"en": "The Taxodium of the Jardim da Parada",
+"pt": "O Taxódio do Jardim da Parada"
+},
+"lis_017": {
+"en": "The Pohutukawa of the Jardim da Parada",
+"pt": "O Metrosídero do Jardim da Parada"
+},
+"lis_018": {
+"en": "The Tipuana of the Ninth of April Garden",
+"pt": "A Tipuana do Jardim 9 de Abril"
+},
+"lis_019": {
+"en": "The Date Palm of the Ninth of April Garden",
+"pt": "A Tamareira do Jardim 9 de Abril"
+},
+"lis_020": {
+"en": "The Tipuana of Jardim Roque Gameiro",
+"pt": "A Tipuana do Jardim Roque Gameiro"
+},
+"lis_021": {
+"en": "The Tipuana of Praça São João Bosco",
+"pt": "A Tipuana da Praça São João Bosco"
+},
+"lis_022": {
+"en": "The Holm Oak of Parque Bensaúde",
+"pt": "A Azinheira do Parque Bensaúde"
+},
+"lis_023": {
+"en": "The Second Holm Oak of Parque Bensaúde",
+"pt": "A Segunda Azinheira do Parque Bensaúde"
+},
+"lis_024": {
+"en": "The Red-Flowering Eucalyptus of Parque Bensaúde",
+"pt": "O Eucalipto de Flor Vermelha do Parque Bensaúde"
+},
+"lis_025": {
+"en": "The Field Maple of Parque Bensaúde",
+"pt": "O Bordo-Comum do Parque Bensaúde"
+},
+"lis_026": {
+"en": "The Paperbark of Jardim Constantino",
+"pt": "A Melaleuca do Jardim Constantino"
+},
+"lis_027": {
+"en": "The Moreton Bay Fig of Jardim Constantino",
+"pt": "A Figueira-da-Austrália do Jardim Constantino"
+},
+"lis_028": {
+"en": "The Belas-Sombras of Jardim António Feijó",
+"pt": "As Belas-Sombras do Jardim António Feijó"
+},
+"lis_029": {
+"en": "The Bela-Sombra of Praça António Sardinha",
+"pt": "A Bela-Sombra da Praça António Sardinha"
+},
+"lis_030": {
+"en": "The Dragon Tree of Quinta Conde dos Arcos",
+"pt": "O Dragoeiro da Quinta Conde dos Arcos"
+},
+"lis_031": {
+"en": "The Plane Tree of Hospital Pulido Valente",
+"pt": "O Plátano do Hospital Pulido Valente"
+},
+"lis_032": {
+"en": "The Plane Tree of Travessa do Arco da Torre",
+"pt": "O Plátano da Travessa do Arco da Torre"
+},
+"lis_033": {
+"en": "The Monterey Cypress of Parque do Caramão da Ajuda",
+"pt": "O Cipreste-de-Monterey do Parque do Caramão da Ajuda"
+},
+"lis_034": {
+"en": "The First Jacarandas of Lisbon",
+"pt": "Os Primeiros Jacarandás de Lisboa"
+},
+"lis_035": {
+"en": "The Paineira of Rua dos Jerónimos",
+"pt": "A Paineira da Rua dos Jerónimos"
+},
+"lis_036": {
+"en": "The Ancient Olive of Santa Iria de Azoia",
+"pt": "A Oliveira Milenar de Santa Iria de Azoia"
+},
+"lis_037": {
+"en": "The Dragon Tree of the Goethe-Institut Garden",
+"pt": "O Dragoeiro do Jardim do Goethe-Institut"
+},
+"lis_038": {
+"en": "The Pohutukawa of Campo Santana",
+"pt": "O Metrosídero do Campo Santana"
+},
+"lis_039": {
+"en": "The Portuguese Oak of the Agronomy Cloister",
+"pt": "O Carvalho-Cerquinho do Claustro de Agronomia"
+},
+"lpz_001": {
+"en": "The Ginkgo of Karl-Heine-Strasse",
+"de": "Der Ginkgo in der Karl-Heine-Straße"
+},
+"lpz_002": {
+"en": "The European White Elm of Karl-Heine-Strasse",
+"de": "Die Flatterulme in der Karl-Heine-Straße"
+},
+"lpz_003": {
+"en": "The Bald Cypress of Karl-Heine-Strasse",
+"de": "Die Sumpfzypresse in der Karl-Heine-Straße"
+},
+"lpz_004": {
+"en": "The Copper Beech of Karl-Heine-Strasse",
+"de": "Die Blutbuche in der Karl-Heine-Straße"
+},
+"lpz_005": {
+"en": "The Pagoda Tree of Karl-Heine-Strasse",
+"de": "Der Japanische Schnurbaum in der Karl-Heine-Straße"
+},
+"lpz_006": {
+"en": "The Fern-Leaved Beech of Karl-Tauchnitz-Strasse",
+"de": "Die Farnblättrige Buche in der Karl-Tauchnitz-Straße"
+},
+"lpz_007": {
+"en": "The Oak of Kaethe-Kollwitz-Strasse",
+"de": "Die Eiche in der Käthe-Kollwitz-Straße"
+},
+"lpz_008": {
+"en": "The Menzellinde",
+"de": "Die Menzellinde"
+},
+"lpz_009": {
+"en": "The Pedunculate Oak of Dufourstrasse",
+"de": "Die Stieleiche in der Dufourstraße"
+},
+"lpz_010": {
+"en": "The Oak of Demmeringstrasse",
+"de": "Die Eiche in der Demmeringstraße"
+},
+"lpz_011": {
+"en": "The Oak of Karl-Ferlemann-Strasse",
+"de": "Die Eiche in der Karl-Ferlemann-Straße"
+},
+"lpz_012": {
+"en": "The Peace Oak of Wahren",
+"de": "Die Friedenseiche von Wahren"
+},
+"lpz_013": {
+"en": "The Plane Tree of Leibnizstrasse",
+"de": "Die Platane in der Leibnizstraße"
+},
+"lpz_014": {
+"en": "The Lebanon Oak of Schoenau",
+"de": "Die Libanon-Eiche von Schönau"
+},
+"lpz_015": {
+"en": "The Medlar-Leaved Oak of Martin-Luther-Ring",
+"de": "Die mispelblättrige Eiche am Martin-Luther-Ring"
+},
+"lpz_016": {
+"en": "The Hungarian Oak of Erich-Zeigner-Allee",
+"de": "Die Ungarische Eiche in der Erich-Zeigner-Allee"
+},
+"lpz_017": {
+"en": "The Honey Locust of Plagwitz Town Hall",
+"de": "Die Gleditschie am Rathaus Plagwitz"
+},
+"lpz_018": {
+"en": "The Wych Elm of Demmeringstrasse",
+"de": "Die Bergulme in der Demmeringstraße"
+},
+"lpz_020": {
+"en": "The Copper Beech of Kirschbergstrasse",
+"de": "Die Blutbuche in der Kirschbergstraße"
+},
+"lpz_021": {
+"en": "The Ginkgo of Kleinzschocher",
+"de": "Der Ginkgo von Kleinzschocher"
+},
+"lpz_022": {
+"en": "The Elm of Poelitzstrasse",
+"de": "Die Ulme in der Poelitzstraße"
+},
+"lpz_023": {
+"en": "The Oak of Probstheida Village Green",
+"de": "Die Eiche auf dem Dorfanger Probstheida"
+},
+"lpz_024": {
+"en": "The Japanese Pagoda Tree of Flossplatz",
+"de": "Der Japanische Schnurbaum am Floßplatz"
+},
+"lpz_025": {
+"en": "The Oak of Kantatenweg",
+"de": "Die Eiche am Kantatenweg"
+},
+"lpz_026": {
+"en": "The Starkeiche of Rosental",
+"de": "Die Starkeiche im Rosental"
+},
+"lpz_027": {
+"en": "The Steinlinde of Plausig",
+"de": "Die Steinlinde von Plaußig"
+},
+"lpz_028": {
+"en": "The Red Oak of Viertelsweg",
+"de": "Die Roteiche am Viertelsweg"
+},
+"lpz_029": {
+"en": "The Oaks of Doelitz Torhaus",
+"de": "Die Eichen am Torhaus Dölitz"
+},
+"lpz_030": {
+"en": "The European White Elm by the B2",
+"de": "Die Flatterulme an der B2"
+},
+"lsn_001": {
+"en": "The Napoleon Oak",
+"fr": "Le Chêne de Napoléon"
+},
+"lsn_002": {
+"en": "The Giant Sequoia of Parc de Mon Repos",
+"fr": "Le Séquoia géant du parc de Mon Repos"
+},
+"lsn_003": {
+"en": "The Weeping Beech of l'Hermitage",
+"fr": "Le Hêtre pleureur de l'Hermitage"
+},
+"lsn_004": {
+"en": "The Oak of the Olympic Museum",
+"fr": "Le Chêne du Musée Olympique"
+},
+"lsn_005": {
+"en": "The Cedar of Lebanon of Parc Denantou",
+"fr": "Le Cèdre du Liban du parc Denantou"
+},
+"lsn_006": {
+"en": "The Ginkgo of Parc de Mon Repos",
+"fr": "Le Ginkgo du parc de Mon Repos"
+},
+"lsn_007": {
+"en": "The Linden of Bon-Abri",
+"fr": "Le Tilleul de Bon-Abri"
+},
+"lsn_008": {
+"en": "The Black Walnut of Campagne Rohner",
+"fr": "Le Noyer noir de la Campagne Rohner"
+},
+"luc_001": {
+"en": "The Cedar of Lebanon of the Orto Botanico",
+"it": "Il cedro del Libano dell'Orto Botanico"
+},
+"luc_002": {
+"en": "The Redwood of the Orto Botanico",
+"it": "La sequoia dell'Orto Botanico"
+},
+"luc_003": {
+"en": "The Three-Trunked Ginkgo",
+"it": "Il ginkgo a tre tronchi"
+},
+"luc_004": {
+"en": "The Monterey Cypress on the San Regolo Bastion",
+"it": "Il cipresso di Monterey sul baluardo San Regolo"
+},
+"luc_005": {
+"en": "The Holm Oaks on the Torre Guinigi",
+"it": "I lecci della Torre Guinigi"
+},
+"luc_006": {
+"en": "The Cedar of the Righteous at Villa Bottini",
+"it": "Il cedro dei Giusti a Villa Bottini"
+},
+"luc_007": {
+"en": "The Corsican Pine of the Orto Botanico",
+"it": "Il pino laricio dell'Orto Botanico"
+},
+"luc_008": {
+"en": "The Magnolia of Via dell'Orto Botanico",
+"it": "La magnolia di Via dell'Orto Botanico"
+},
+"luc_009": {
+"en": "The Plane of Via del Fosso",
+"it": "Il platano di Via del Fosso"
+},
+"luc_010": {
+"en": "The Nepal Camphor of Via Barsanti e Matteucci",
+"it": "La canfora del Nepal di Via Barsanti e Matteucci"
+},
+"luc_011": {
+"en": "The Plane of Porta San Donato",
+"it": "Il platano di Porta San Donato"
+},
+"luc_012": {
+"en": "The Bald Cypress Twins of the Orto Botanico",
+"it": "I cipressi calvi gemelli dell'Orto Botanico"
+},
+"luc_013": {
+"en": "The Balearic Box of the Orto Botanico",
+"it": "Il bosso delle Baleari dell'Orto Botanico"
+},
+"luc_014": {
+"en": "The Silver Lime and Fastigiate Yew of the Orto Botanico",
+"it": "Il tiglio argentato e il tasso fastigiato dell'Orto Botanico"
+},
+"lux_001": {
+"en": "The Square Robert-Brasseur Horse Chestnut",
+"fr": "Le marronnier du square Robert-Brasseur"
+},
+"lux_002": {
+"en": "The Ginkgo of Place Dargent",
+"fr": "Le ginkgo de la place Dargent"
+},
+"lux_003": {
+"en": "The Beech of Bastion Beck",
+"fr": "Le hêtre du bastion Beck"
+},
+"lux_004": {
+"en": "The Copper Beech of Parc Pescatore",
+"fr": "Le hêtre pourpre du parc Pescatore"
+},
+"lux_005": {
+"en": "The Giant Sequoia of Parc Amelie",
+"fr": "Le séquoia géant du parc Amélie"
+},
+"lux_006": {
+"en": "The Prince Jean Chestnut",
+"fr": "Le marronnier du Prince Jean"
+},
+"lux_007": {
+"en": "The Oak of Bambesch",
+"fr": "Le chêne du Bambesch"
+},
+"lux_008": {
+"en": "The Sycamore of Hollerich",
+"fr": "L'érable sycomore de Hollerich"
+},
+"lux_009": {
+"en": "The Sycamore of Pfaffenthal",
+"fr": "L'érable sycomore du Pfaffenthal"
+},
+"lux_010": {
+"en": "The Krombach Oak",
+"fr": "Le chêne Krombach"
+},
+"lux_011": {
+"en": "The Fused Beeches of Houwald",
+"fr": "Les hêtres soudés du Houwald"
+},
+"lux_012": {
+"en": "The Copper Beech of St Michael's Church",
+"fr": "Le hêtre pourpre de l'église Saint-Michel"
+},
+"lux_013": {
+"en": "The Beeches of Kéibuer",
+"fr": "Les hêtres du Kéibuer"
+},
+"lux_014": {
+"en": "The Umbrella Pine of Bridel",
+"fr": "Le pin en parapluie de Bridel"
+},
+"lux_015": {
+"en": "The Linden of Bridel",
+"fr": "Le tilleul de Bridel"
+},
+"lux_016": {
+"en": "The Catalpa of the Englesche Gaart",
+"fr": "Le catalpa de l'Englesche Gaart"
+},
+"lux_017": {
+"en": "Prince Henry's Black Pine of Heisdorf",
+"fr": "Le pin noir du prince Henri à Heisdorf"
+},
+"lyo_001": {
+"en": "The Pin de Bunge, or Pin de Napoléon",
+"fr": "Le Pin de Bunge, ou Pin de Napoléon"
+},
+"lyo_002": {
+"en": "The Osage Orange of the Tête d'Or",
+"fr": "L'Oranger des Osages de la Tête d'Or"
+},
+"lyo_003": {
+"en": "The Bald Cypress of the Tête d'Or",
+"fr": "Le Cyprès chauve de la Tête d'Or"
+},
+"lyo_004": {
+"en": "The Giant Chestnut of Parc de la Garde",
+"fr": "Le Marronnier géant du parc de la Garde"
+},
+"lyo_005": {
+"en": "The Japanese Pagoda Tree of Parc de Gerland",
+"fr": "Le Sophora du Japon du parc de Gerland"
+},
+"lyo_006": {
+"en": "The Atlas Cedar of Parc de la Chapelle",
+"fr": "Le Cèdre de l'Atlas du parc de la Chapelle"
+},
+"lyo_008": {
+"en": "The Oak Collection of Parc de la Cerisaie",
+"fr": "La Collection de chênes du parc de la Cerisaie"
+},
+"lyo_009": {
+"en": "The Garden Trees of Jardin des Chartreux",
+"fr": "Les Arbres du jardin des Chartreux"
+},
+"lyo_010": {
+"en": "The Cappadocian Maple of the Tête d'Or",
+"fr": "L'Érable de Cappadoce de la Tête d'Or"
+},
+"lyo_011": {
+"en": "The Pedunculate Oak of Rue Viret",
+"fr": "Le Chêne pédonculé de la rue Viret"
+},
+"lyo_012": {
+"en": "The Anne Frank Chestnut",
+"fr": "Le Marronnier d'Anne Frank"
+},
+"lyo_013": {
+"en": "The Plane Tree of Place Antoine-Rivoire",
+"fr": "Le Platane de la place Antoine-Rivoire"
+},
+"lyo_014": {
+"en": "The Cedar of Square Gabrielle Dupond-Ebrard",
+"fr": "Le Cèdre du square Gabrielle Dupond-Ebrard"
+},
+"lyo_022": {
+"en": "The Plane of Montée Saint-Sébastien",
+"fr": "Le Platane de la montée Saint-Sébastien"
+},
+"mad_001": {
+"en": "The Ahuehuete of the Parterre",
+"es": "El Ahuehuete del Parterre"
+},
+"mad_002": {
+"en": "The Himalayan Cedar of the Crystal Palace",
+"es": "El cedro del Himalaya del Palacio de Cristal"
+},
+"mad_003": {
+"en": "The Three-Trunked Yew of the Velazquez Palace",
+"es": "El tejo de tres troncos del Palacio de Velázquez"
+},
+"mad_004": {
+"en": "The Bald Cypresses of the Crystal Palace Pond",
+"es": "Los cipreses calvos del estanque del Palacio de Cristal"
+},
+"mad_005": {
+"en": "The Cypress of the Royal Botanic Garden",
+"es": "El ciprés del Real Jardín Botánico"
+},
+"mad_006": {
+"en": "The Caucasian Elm of the Botanic Garden",
+"es": "El olmo del Cáucaso del Jardín Botánico"
+},
+"mad_007": {
+"en": "The Holm Oak of the Trillo Roundabout",
+"es": "La encina de la Glorieta del Trillo"
+},
+"mad_008": {
+"en": "The Aleppo Pine of Campo del Moro",
+"es": "El pino carrasco del Campo del Moro"
+},
+"mad_009": {
+"en": "The Grandfather Cedar of Parque del Oeste",
+"es": "El Abuelo, el cedro del Parque del Oeste"
+},
+"mad_010": {
+"en": "The Stone Pine of the Priest's House",
+"es": "El pino piñonero de la Casa del Cura"
+},
+"mad_011": {
+"en": "The Strawberry Tree of the Plaza de la Lealtad",
+"es": "El madroño de la Plaza de la Lealtad"
+},
+"mad_012": {
+"en": "The Cedar of Lebanon at the Prado",
+"es": "El cedro del Líbano del Prado"
+},
+"mad_013": {
+"en": "The Hackberry of the Plaza de Murillo",
+"es": "El almez de la Plaza de Murillo"
+},
+"mad_014": {
+"en": "The Himalayan Spruce of the Plaza de Murillo",
+"es": "La picea del Himalaya de la Plaza de Murillo"
+},
+"mad_015": {
+"en": "The Four-Trunked Silver Maple of Cecilio Rodriguez",
+"es": "El arce plateado de cuatro troncos de Cecilio Rodríguez"
+},
+"mad_016": {
+"en": "The Tall Cedar of the Avenida del Peru",
+"es": "El cedro alto de la Avenida del Perú"
+},
+"mad_017": {
+"en": "The Blue Gum North of the Estanque",
+"es": "El eucalipto al norte del Estanque"
+},
+"mad_018": {
+"en": "The Elm of the Paseo de la Castellana",
+"es": "El olmo del Paseo de la Castellana"
+},
+"mad_019": {
+"en": "The White-Trunked Eucalyptus of the Retiro",
+"es": "El eucalipto de tronco blanco de El Retiro"
+},
+"mar_001": {
+"en": "The Marthalen Oak",
+"de": "Die Eiche von Marthalen"
+},
+"mdr_001": {
+"en": "The Ginkgo of the Botanical Garden",
+"pt": "O Ginkgo do Jardim Botânico"
+},
+"mdr_002": {
+"en": "The Cypress of Quinta Magnolia",
+"pt": "O Cipreste da Quinta Magnólia"
+},
+"mdr_003": {
+"en": "The Copper Beech of the Emperor's Garden",
+"pt": "A Faia-Vermelha dos Jardins do Imperador"
+},
+"mdr_004": {
+"en": "The Douglas Fir of Queimadas",
+"pt": "A Pseudotsuga das Queimadas"
+},
+"mdr_005": {
+"en": "The Witch Tree of Fanal",
+"pt": "A Árvore da Bruxa do Fanal"
+},
+"mdr_006": {
+"en": "The Dragon Tree Grove of Neves",
+"pt": "O Núcleo dos Dragoeiros das Neves"
+},
+"mdr_007": {
+"en": "The Araucaria of Quinta Vigia",
+"pt": "A Araucária da Quinta Vigia"
+},
+"mdr_008": {
+"en": "The Ombu of the Municipal Garden",
+"pt": "A Bela-Sombra do Jardim Municipal"
+},
+"mdr_009": {
+"en": "The Camphor Tree of the Municipal Garden",
+"pt": "A Canforeira do Jardim Municipal"
+},
+"mdr_010": {
+"en": "The Pohutukawa of Quinta do Palheiro Ferreiro",
+"pt": "O Metrosídero da Quinta do Palheiro Ferreiro"
+},
+"mdr_011": {
+"en": "The Dragon Tree of Campo da Barca",
+"pt": "O Dragoeiro do Campo da Barca"
+},
+"mdr_012": {
+"en": "The Stone Pines of Palheiro",
+"pt": "Os Pinheiros-mansos do Palheiro"
+},
+"mdr_013": {
+"en": "The Tall Araucaria of Palheiro Gardens",
+"pt": "A Araucária Alta dos Jardins do Palheiro"
+},
+"mex_005": {
+"en": "Ahuehuete de Parque Espana",
+"es": "Ahuehuete del Parque España"
+},
+"mex_006": {
+"en": "Ahuehuete del Jardin de San Fernando",
+"es": "Ahuehuete del Jardín de San Fernando"
+},
+"mex_009": {
+"en": "Ahuehuete de Rio Magdalena (Callejon del Rio)",
+"es": "Ahuehuete del Río Magdalena (Callejón del Río)"
+},
+"mil_008": {
+"en": "La Paulownia di Via Madonnina",
+"it": "La Paulonia di Via Madonnina"
+},
+"mil_012": {
+"en": "Il Platano della Biodiversita",
+"it": "Il Platano della Biodiversità"
+},
+"mil_019": {
+"en": "The Archdevil of Villa Marietti Radice Fossati",
+"it": "L'Arcidiavolo di Villa Marietti Radice Fossati"
+},
+"mil_022": {
+"en": "The Plane of Viale Vittorio Veneto 3",
+"it": "Il Platano di Viale Vittorio Veneto"
+},
+"mlg_001": {
+"en": "The Transplanted Olive of La Concepcion",
+"es": "El olivo trasplantado de La Concepción"
+},
+"mlg_002": {
+"en": "The Ficus Avenue of the Alameda Principal",
+"es": "Los ficus de la Alameda Principal"
+},
+"mlg_004": {
+"en": "The Floss Silk Tree of Cortina del Muelle",
+"es": "El palo borracho de Cortina del Muelle"
+},
+"mlg_005": {
+"en": "The Fig of the Picasso Gardens",
+"es": "El ficus de los Jardines de Picasso"
+},
+"mlg_006": {
+"en": "The Hackberry of the Cypress Cottage",
+"es": "El almez de la Casita de los Cipreses"
+},
+"mlg_007": {
+"en": "The Tallest Araucaria in the Province",
+"es": "La araucaria más alta de la provincia"
+},
+"mlg_008": {
+"en": "The Native Oak of Malaga Park",
+"es": "La encina del Parque de Málaga"
+},
+"mlg_009": {
+"en": "The Rare Cassia of Malaga Park",
+"es": "La caña fístula del Parque de Málaga"
+},
+"muc_001": {
+"en": "The Röth-Linde",
+"de": "Die Röth-Linde"
+},
+"muc_002": {
+"en": "The Krüner Eiche",
+"de": "Die Krüner Eiche"
+},
+"muc_003": {
+"en": "The Reichs- und Friedenseiche",
+"de": "Die Reichs- und Friedenseiche"
+},
+"muc_004": {
+"en": "The Beech of the Englischer Garten",
+"de": "Die Buche im Englischen Garten"
+},
+"muc_005": {
+"en": "The Twin Elms of the Englischer Garten",
+"de": "Die beiden Ulmen im Englischen Garten"
+},
+"muc_006": {
+"en": "The Fern-leaved Beech",
+"de": "Die Farnblättrige Buche"
+},
+"muc_007": {
+"en": "The Oak of the Dörfchen, Nymphenburg",
+"de": "Die Eiche am Dörfchen, Nymphenburg"
+},
+"muc_008": {
+"en": "The Hackberries of Oskar-von-Miller-Ring",
+"de": "Die Zürgelbäume am Oskar-von-Miller-Ring"
+},
+"muc_009": {
+"en": "The Japanese Pagoda Tree of Karolinenplatz",
+"de": "Der Japanische Schnurbaum am Karolinenplatz"
+},
+"muc_010": {
+"en": "The Wych Elm of Maximiliansplatz",
+"de": "Die Bergulme am Maximiliansplatz"
+},
+"muc_011": {
+"en": "The Copper Beech of the Badenburg",
+"de": "Die Blutbuche an der Badenburg"
+},
+"muc_012": {
+"en": "The Leaning Lime of the Badenburger See",
+"de": "Die schiefe Linde am Badenburger See"
+},
+"muc_013": {
+"en": "The Fern-leaved Beech of the Amalienburg",
+"de": "Die Farnblättrige Buche an der Amalienburg"
+},
+"muc_014": {
+"en": "The Weeping Beech of the Schwanenbrücke",
+"de": "Die Hängebuche an der Schwanenbrücke"
+},
+"muc_019": {
+"en": "The White Ash of Maximiliansplatz",
+"de": "Die Weiß-Esche am Maximiliansplatz"
+},
+"muc_020": {
+"en": "The Lime of the Englischer Garten",
+"de": "Die Linde im Englischen Garten"
+},
+"muc_021": {
+"en": "The Beech of the Flaucheranlagen",
+"de": "Die Buche in den Flaucheranlagen"
+},
+"muc_022": {
+"en": "The Small-leaved Lime of the Englischer Garten",
+"de": "Die Winterlinde im Englischen Garten"
+},
+"muc_023": {
+"en": "The Norway Maple of Herrnstraße",
+"de": "Der Spitzahorn in der Herrnstraße"
+},
+"muc_024": {
+"en": "The Beech of the Wilhelmsgymnasium",
+"de": "Die Buche am Wilhelmsgymnasium"
+},
+"muc_025": {
+"en": "The Horse Chestnut of St.-Anna-Platz",
+"de": "Die Rosskastanie am St.-Anna-Platz"
+},
+"muc_026": {
+"en": "The Hackberry of the Luitpoldpark",
+"de": "Der Zürgelbaum im Luitpoldpark"
+},
+"muc_027": {
+"en": "The Amur Cork Tree of the Luitpoldpark",
+"de": "Der Amur-Korkbaum im Luitpoldpark"
+},
+"muc_028": {
+"en": "The Horse Chestnut of the Gasteig",
+"de": "Die Rosskastanie am Gasteig"
+},
+"muc_029": {
+"en": "The Horse Chestnut of Edlingerstraße",
+"de": "Die Rosskastanie in der Edlingerstraße"
+},
+"muc_030": {
+"en": "The Downy Birch of the Flaucher",
+"de": "Die Moorbirke am Flaucher"
+},
+"muc_031": {
+"en": "The Ash of Leinthalerstraße",
+"de": "Die Esche in der Leinthalerstraße"
+},
+"muc_032": {
+"en": "The Weeping Beech of Situlistraße",
+"de": "Die Hängebuche in der Situlistraße"
+},
+"muc_033": {
+"en": "The Copper Beech of Situlistraße",
+"de": "Die Blutbuche in der Situlistraße"
+},
+"muc_034": {
+"en": "The Lime of the Porcelain Manufactory",
+"de": "Die Linde an der Porzellanmanufaktur"
+},
+"muc_035": {
+"en": "The Sycamore Maple of Theresienstraße",
+"de": "Der Bergahorn in der Theresienstraße"
+},
+"muc_036": {
+"en": "The Horse Chestnut of Gollierplatz",
+"de": "Die Rosskastanie am Gollierplatz"
+},
+"muc_037": {
+"en": "The Red Oak of Hartmannshofer Park",
+"de": "Die Roteiche im Hartmannshofer Park"
+},
+"muc_038": {
+"en": "The White Willow of the Isar Floodplain",
+"de": "Die Silberweide in den Isarauen"
+},
+"muc_039": {
+"en": "The Horse Chestnut of Kirchtruderinger Straße",
+"de": "Die Rosskastanie in der Kirchtruderinger Straße"
+},
+"muc_040": {
+"en": "The Beech of Kagerstraße",
+"de": "Die Buche in der Kagerstraße"
+},
+"muc_041": {
+"en": "The Hornbeam of Wilrampark",
+"de": "Die Hainbuche im Wilrampark"
+},
+"muc_042": {
+"en": "The Norway Maple of Mondstraße",
+"de": "Der Spitzahorn in der Mondstraße"
+},
+"muc_043": {
+"en": "The Ash of Bleibtreuplatz",
+"de": "Die Esche am Bleibtreuplatz"
+},
+"muc_044": {
+"en": "The Lime of the Muttenthaler Pond",
+"de": "Die Linde am Muttenthaler Weiher"
+},
+"muc_045": {
+"en": "The Ash of Pasinger Stadtpark",
+"de": "Die Esche im Pasinger Stadtpark"
+},
+"muc_046": {
+"en": "The Lime of Landsberger Straße",
+"de": "Die Linde an der Landsberger Straße"
+},
+"muc_047": {
+"en": "The Oak of Maria-Eich-Straße",
+"de": "Die Eiche in der Maria-Eich-Straße"
+},
+"muc_048": {
+"en": "The Yew of Laimer Kirchweg",
+"de": "Die Eibe am Laimer Kirchweg"
+},
+"muc_049": {
+"en": "The Red Oak of Hartmannshofen",
+"de": "Die Roteiche von Hartmannshofen"
+},
+"muc_050": {
+"en": "The Verfassungslinde of Grünwald",
+"de": "Die Verfassungslinde von Grünwald"
+},
+"muc_051": {
+"en": "The Lime of the Nepomuk Chapel, Grünwald",
+"de": "Die Linde an der Nepomukkapelle, Grünwald"
+},
+"muc_052": {
+"en": "The Copper Beech of the Schlosspassage, Grünwald",
+"de": "Die Blutbuche an der Schlosspassage, Grünwald"
+},
+"muc_053": {
+"en": "The Oak of Bergstraße, Oberhaching",
+"de": "Die Eiche an der Bergstraße, Oberhaching"
+},
+"muc_054": {
+"en": "The Ash of Gräfelfing by the Würm",
+"de": "Die Esche von Gräfelfing an der Würm"
+},
+"muc_055": {
+"en": "The Silver Lime of Widerstandsplatz, Dachau",
+"de": "Die Silberlinde am Widerstandsplatz, Dachau"
+},
+"muc_056": {
+"en": "The Lime of Gottesackerstraße, Dachau",
+"de": "Die Linde an der Gottesackerstraße, Dachau"
+},
+"muc_057": {
+"en": "The Copper Beech of the Old Cemetery, Dachau",
+"de": "Die Blutbuche auf dem Alten Friedhof, Dachau"
+},
+"muc_058": {
+"en": "The Lime of the Wayside Cross, Dachau",
+"de": "Die Linde am Wegkreuz, Dachau"
+},
+"muc_059": {
+"en": "The Oak of the Leitenweg, Dachau",
+"de": "Die Eiche am Leitenweg, Dachau"
+},
+"muc_060": {
+"en": "The Clipped Lime Walk of the Dachau Palace Garden",
+"de": "Der geschnittene Lindenlaubengang im Dachauer Hofgarten"
+},
+"muc_061": {
+"en": "The Oak of the Hachinger Bach, Taufkirchen",
+"de": "Die Eiche am Hachinger Bach, Taufkirchen"
+},
+"muc_063": {
+"en": "The Edigna Lime of Puch",
+"de": "Die Edignalinde in Puch"
+},
+"muc_064": {
+"en": "The Seven-Stemmed Lime of Sauerlach",
+"de": "Die siebenstämmige Linde von Sauerlach"
+},
+"muc_065": {
+"en": "The Ash of Ingelsberg",
+"de": "Die Esche von Ingelsberg"
+},
+"muc_066": {
+"en": "The Hollow Lime of Obermarbach",
+"de": "Die Hohle Linde von Obermarbach"
+},
+"muc_067": {
+"en": "The Chapel Limes of St. Aegidius, Grafing",
+"de": "Die Kapellenlinden von St. Ägidius, Grafing"
+},
+"muc_068": {
+"en": "The Lime of Unterlappach",
+"de": "Die Linde bei Unterlappach"
+},
+"myz_001": {
+"en": "The Sarukawa Ginkgo",
+"ja": "去川のイチョウ"
+},
+"myz_002": {
+"en": "The Great Camphor of Kiyotake",
+"ja": "清武の大楠"
+},
+"myz_003": {
+"en": "The Camphors of Uryuno Hachiman",
+"ja": "瓜生野八幡のクスノキ群"
+},
+"myz_004": {
+"en": "The Akou of Uchiumi",
+"ja": "内海のアコウ"
+},
+"myz_005": {
+"en": "The Bald Cypress of Miyazaki Shrine",
+"ja": "宮崎神宮のラクウショウ"
+},
+"myz_006": {
+"en": "The Camphor of Ikime Shrine",
+"ja": "生目神社のクスノキ"
+},
+"myz_007": {
+"en": "The Camphor of Sumiyoshi Hachiman",
+"ja": "住吉八幡のクスノキ"
+},
+"myz_008": {
+"en": "The Camphor of Eda Shrine",
+"ja": "江田神社のクスノキ"
+},
+"nap_001": {
+"en": "The Camphor of the Garden of the Princes",
+"it": "Il Canforo del Giardino dei Principi"
+},
+"nap_002": {
+"en": "The Camphor of the Royal Orchard",
+"it": "Il Canforo della Real Fruttiera"
+},
+"nap_003": {
+"en": "The Robust Eucalyptus of Capodimonte",
+"it": "L'Eucalipto robusto di Capodimonte"
+},
+"nap_004": {
+"en": "The Yew of the Garden of the Princes",
+"it": "Il Tasso del Giardino dei Principi"
+},
+"nap_005": {
+"en": "The Montezuma Cypress of the Garden of the Princes",
+"it": "Il Cipresso di Montezuma del Giardino dei Principi"
+},
+"nap_006": {
+"en": "The Historic Citrus Grove of the Bourbons",
+"it": "L'Agrumeto storico dei Borbone"
+},
+"nap_007": {
+"en": "The Platano of San Severino",
+"it": "Il Platano di San Severino"
+},
+"nap_008": {
+"en": "The Pine of Posillipo",
+"it": "Il Pino di Posillipo"
+},
+"nap_009": {
+"en": "The Plane Tree of the Villa Comunale",
+"it": "Il Platano della Villa Comunale"
+},
+"nap_010": {
+"en": "The Holm Oak of Sant'Andrea delle Dame",
+"it": "Il Leccio di Sant'Andrea delle Dame"
+},
+"nap_011": {
+"en": "The Cretan Palm That Came Back From a War",
+"it": "La Palma di Creta tornata da una guerra"
+},
+"nap_012": {
+"en": "The Paperbark of the Garden of the Princes",
+"it": "La Melaleuca del Giardino dei Principi"
+},
+"nap_013": {
+"en": "The False Kapok of the Botanical Garden",
+"it": "L'Albero della seta dell'Orto Botanico"
+},
+"nap_014": {
+"en": "The Ginkgo of the Botanical Garden",
+"it": "Il Ginkgo dell'Orto Botanico"
+},
+"nap_015": {
+"en": "The Crenate Oak of the Botanical Garden",
+"it": "La Cerro-sughera dell'Orto Botanico"
+},
+"nap_016": {
+"en": "The Blue Gum of the Botanical Garden",
+"it": "L'Eucalipto australiano dell'Orto Botanico"
+},
+"nap_017": {
+"en": "The Chilean Wine Palm of the Botanical Garden",
+"it": "La Palma del Cile dell'Orto Botanico"
+},
+"nap_018": {
+"en": "The Cedar of Lebanon of the Principessa Jolanda Gardens",
+"it": "Il Cedro del Libano dei Giardini della Principessa Jolanda"
+},
+"nap_019": {
+"en": "The Podocarpus of Piazza Cavour",
+"it": "Il Podocarpo di Piazza Cavour"
+},
+"nap_020": {
+"en": "The Eucalyptus of the Villa Comunale",
+"it": "L'Eucalipto della Villa Comunale"
+},
+"nap_021": {
+"en": "The Ombu of Via Manzoni",
+"it": "L'Ombù di Via Manzoni"
+},
+"nap_022": {
+"en": "The Blue Palm of the Botanical Garden",
+"it": "La Palma blu dell'Orto Botanico"
+},
+"nap_023": {
+"en": "The Magnolia of Capodimonte",
+"it": "La Magnolia di Capodimonte"
+},
+"nap_024": {
+"en": "The Elephant's Foot of the Botanical Garden",
+"it": "La Pianta mangiafumo dell'Orto Botanico"
+},
+"nap_032": {
+"en": "The Moreton Bay Fig of the Palazzo Reale Gardens",
+"it": "Il ficus magnolioide dei Giardini di Palazzo Reale"
+},
+"nap_033": {
+"en": "The Downy Oak of Capodimonte",
+"it": "La Roverella di Capodimonte"
+},
+"nap_034": {
+"en": "The Three Black Pines of Capodimonte",
+"it": "I tre pini neri di Capodimonte"
+},
+"nap_035": {
+"en": "The Evergreen Oak at the Orchard Gate",
+"it": "La quercia sempreverde alla porta del frutteto"
+},
+"nbg_001": {
+"en": "The Gnarled Lime of Hallerwiese",
+"de": "Die knorrige Linde auf der Hallerwiese"
+},
+"nbg_002": {
+"en": "The First Plane of Hallerwiese",
+"de": "Die erste Platane auf der Hallerwiese"
+},
+"nbg_003": {
+"en": "The Second Plane of Hallerwiese",
+"de": "Die zweite Platane auf der Hallerwiese"
+},
+"nbg_004": {
+"en": "The Chestnut of Kontumazgarten",
+"de": "Die Kastanie im Kontumazgarten"
+},
+"nbg_005": {
+"en": "The Founders' Plane of Kontumazgarten",
+"de": "Die erste Platane im Kontumazgarten"
+},
+"nbg_006": {
+"en": "The First Beech of Kontumazgarten",
+"de": "Die erste Buche im Kontumazgarten"
+},
+"nbg_007": {
+"en": "The Close Plane of Kontumazgarten",
+"de": "Die nahe Platane im Kontumazgarten"
+},
+"nbg_008": {
+"en": "The Paired Plane of Kontumazgarten",
+"de": "Die Zwillingsplatane im Kontumazgarten"
+},
+"nbg_009": {
+"en": "The Second Beech of Kontumazgarten",
+"de": "Die zweite Buche im Kontumazgarten"
+},
+"nbg_010": {
+"en": "The Old Lime of Stadtpark",
+"de": "Die alte Linde im Stadtpark"
+},
+"nbg_011": {
+"en": "ND Nr. 29 Rotbuche im Kramer Klett Park",
+"de": "ND Nr. 29 Rotbuche im Cramer-Klett-Park"
+},
+"nbg_012": {
+"en": "ND Nr. 28 Rotbuche im Cramer Klett Park",
+"de": "ND Nr. 28 Rotbuche im Cramer-Klett-Park"
+},
+"nbg_013": {
+"en": "ND Nr. 34 Oak at the Nummernweiher, Volkspark Dutzendteich",
+"de": "Eiche ND Nr. 34 am Nummernweiher, Volkspark Dutzendteich"
+},
+"nbg_014": {
+"en": "ND Nr. 33 Oak in the Nummernweiher footpath, Dutzendteich",
+"de": "Eiche ND Nr. 33 im Uferweg am Nummernweiher, Dutzendteich"
+},
+"nbg_015": {
+"en": "ND Nr. 31 Oak north of the Nummernweiher, Dutzendteich",
+"de": "Eiche ND Nr. 31 nördlich des Nummernweihers, Dutzendteich"
+},
+"nbg_016": {
+"en": "Gustav Adolf Pear (ND Nr. 23), Gebersdorf",
+"de": "Gustav-Adolf-Birne (ND Nr. 23), Gebersdorf"
+},
+"nbg_017": {
+"en": "The Bear Oak (Bäreneiche), Platnersberg",
+"de": "Die Bäreneiche, Platnersberg"
+},
+"nbg_018": {
+"en": "The Oak on the Green at Jakob-Wolff-Strasse",
+"de": "Die Eiche auf der Grünfläche an der Jakob-Wolff-Straße"
+},
+"nbg_019": {
+"en": "The Globe Oak of the Little Dutzendteich (Globuseiche)",
+"de": "Die Globuseiche am Kleinen Dutzendteich"
+},
+"nbg_020": {
+"en": "The Burl Oak of the Little Dutzendteich",
+"de": "Die Maserknollen-Eiche am Kleinen Dutzendteich"
+},
+"nce_001": {
+"en": "The Olive Grove of the Cimiez Monastery Garden",
+"fr": "L'oliveraie du jardin du monastère de Cimiez"
+},
+"nce_002": {
+"en": "Matisse's Olive Tree",
+"fr": "L'olivier de Matisse"
+},
+"nce_003": {
+"en": "The Founding Trees of Jardin Albert 1er",
+"fr": "Les arbres fondateurs du jardin Albert Ier"
+},
+"nce_004": {
+"en": "The Olive and Pine Grove of Colline du Château",
+"fr": "L'oliveraie et la pinède de la colline du Château"
+},
+"nce_005": {
+"en": "The Cypresses of the Cimetière du Château",
+"fr": "Les cyprès du cimetière du Château"
+},
+"nce_006": {
+"en": "The Palms of the Promenade des Anglais",
+"fr": "Les palmiers de la Promenade des Anglais"
+},
+"nce_007": {
+"en": "The Washingtonia Palms of Villa Masséna",
+"fr": "Les washingtonias de la villa Masséna"
+},
+"nce_008": {
+"en": "The First Canary Island Date Palm of France",
+"fr": "Le premier palmier des Canaries de France"
+},
+"nce_009": {
+"en": "The Aleppo Pine Forest of Mont Boron",
+"fr": "La pinède d'Alep du mont Boron"
+},
+"nce_010": {
+"en": "The Strawberry Tree of Château de Crémat",
+"fr": "L'arbousier du Château de Crémat"
+},
+"nce_011": {
+"en": "The Great Cedar of Parc Chambrun",
+"fr": "Le grand cèdre du parc Chambrun"
+},
+"ngn_001": {
+"en": "The Jindai-zakura of Suzakura Shrine",
+"ja": "素桜神社の神代ザクラ"
+},
+"ngy_001": {
+"en": "The Kaya of Nagoya Castle",
+"ja": "名古屋城のカヤ"
+},
+"ngy_002": {
+"en": "The Camphor of Atsuta Shrine",
+"ja": "熱田神宮の大楠"
+},
+"ngy_003": {
+"en": "The Great Camphor of Kannonji",
+"ja": "観音寺の大楠"
+},
+"ngy_004": {
+"en": "The Great Camphor of Ota",
+"ja": "大田の大楠"
+},
+"ngy_005": {
+"en": "The Great Camphor of Yakushiji",
+"ja": "薬師寺の大楠"
+},
+"ngy_006": {
+"en": "The Omiyoshi Pine",
+"ja": "御葭の松"
+},
+"nij_001": {
+"en": "The Sycamore of Valkhofpark",
+"nl": "De esdoorn van het Valkhofpark"
+},
+"nij_002": {
+"en": "The Mother Ginkgo of Kronenburgerpark",
+"nl": "De moederginkgo van het Kronenburgerpark"
+},
+"nij_003": {
+"en": "The Beech Circle of Sterrenbos",
+"nl": "De beukenkring van het Sterrenbos"
+},
+"nij_004": {
+"en": "The Julianaboom",
+"nl": "De Julianaboom"
+},
+"nij_005": {
+"en": "The Giant Sequoia of Krayenhoffpark",
+"nl": "De mammoetboom van het Krayenhoffpark"
+},
+"nij_006": {
+"en": "The Hornbeam of Krayenhoffpark",
+"nl": "De haagbeuk van het Krayenhoffpark"
+},
+"nij_008": {
+"en": "The Chestnut of Begraafplaats Daalseweg",
+"nl": "De tamme kastanje van de begraafplaats Daalseweg"
+},
+"nij_009": {
+"en": "The Kabouterboom",
+"nl": "De Kabouterboom"
+},
+"nij_010": {
+"en": "The Limes of the Kopse Hof",
+"nl": "De lindes van de Kopse Hof"
+},
+"nij_011": {
+"en": "The Yew of the Bartholomeuskerkje",
+"nl": "De taxus van het Bartholomeuskerkje"
+},
+"nij_012": {
+"en": "The Wilhelminaboom of Hertogplein",
+"nl": "De Wilhelminaboom op het Hertogplein"
+},
+"nij_013": {
+"en": "The Beverboom of Park Leeuwenstein",
+"nl": "De beverboom van Park Leeuwenstein"
+},
+"nij_014": {
+"en": "The Pastorie Chestnut of Lent",
+"nl": "De pastoriekastanje van Lent"
+},
+"nij_015": {
+"en": "The Weeping Beech of Begraafplaats Daalseweg",
+"nl": "De treurbeuk van Begraafplaats Daalseweg"
+},
+"nij_016": {
+"en": "The Plane of the Petruskerk",
+"nl": "De plataan van de Petruskerk"
+},
+"nij_017": {
+"en": "The Copper Beech of the Antonius Abtkerk",
+"nl": "De rode beuk van de Antonius Abtkerk"
+},
+"nij_018": {
+"en": "The Silver Maple of Sumatraplein",
+"nl": "De zilveresdoorn van het Sumatraplein"
+},
+"nij_019": {
+"en": "The Horse Chestnut of Landhuis Brakkenstein",
+"nl": "De paardenkastanje van Landhuis Brakkenstein"
+},
+"nij_020": {
+"en": "The Beech of Landhuis Brakkenstein",
+"nl": "De beuk van Landhuis Brakkenstein"
+},
+"nij_022": {
+"en": "The Mariaboom of Marienbosch",
+"nl": "De Mariaboom van Marienbosch"
+},
+"nra_001": {
+"en": "The Giant Camphor of Naratsuhiko Shrine",
+"ja": "奈良豆比古神社の大楠"
+},
+"nra_002": {
+"en": "The Great Cedar of Kasuga Taisha",
+"ja": "春日大社の大杉"
+},
+"nra_003": {
+"en": "The Five-Colour Camellia of Byakugo-ji",
+"ja": "白毫寺の五色椿"
+},
+"nra_004": {
+"en": "The Soapberry with a Bamboo Through It",
+"ja": "竹の生えたムクロジ"
+},
+"nra_005": {
+"en": "The Camphors of Tobihino",
+"ja": "飛火野のクスノキ"
+},
+"nra_006": {
+"en": "The Great Nagi of Kasuga Taisha",
+"ja": "春日大社の大ナギ"
+},
+"nra_007": {
+"en": "The First Cherry of Nara",
+"ja": "奈良一番桜（氷室神社）"
+},
+"nra_008": {
+"en": "The Chinaberry of the East Pagoda Ruins",
+"ja": "東塔跡のセンダン"
+},
+"nra_009": {
+"en": "The Thickest Black Pine of Nara Park",
+"ja": "奈良公園で最も太いクロマツ"
+},
+"nra_010": {
+"en": "The Roben-sugi of Nigatsu-do",
+"ja": "二月堂の良弁杉"
+},
+"nra_015": {
+"en": "The Kaya of Nigatsu-do",
+"ja": "二月堂のカヤ"
+},
+"nra_016": {
+"en": "The Saw-leaf Zelkova of Tamukeyama Hachimangu",
+"ja": "手向山八幡宮のケヤキ"
+},
+"nra_017": {
+"en": "The Great Camphor of Wakamiya",
+"ja": "若宮の大楠"
+},
+"nra_018": {
+"en": "The Enoki of Wakamiya",
+"ja": "若宮のエノキ"
+},
+"nra_019": {
+"en": "The Great Ginkgo of Haraedo Shrine",
+"ja": "祓戸神社の大イチョウ"
+},
+"osa_001": {
+"en": "The Thousand-Year Camphor of Nankunsha",
+"ja": "楠珺社の千年楠"
+},
+"osa_002": {
+"en": "The Married Camphor of Nankunsha",
+"ja": "楠珺社の夫婦楠"
+},
+"osa_003": {
+"en": "The Achihayao Shrine Camphor",
+"ja": "阿遅速雄神社のクスノキ"
+},
+"osa_004": {
+"en": "The Namba Shrine Camphor",
+"ja": "難波神社のクスノキ"
+},
+"osa_005": {
+"en": "Noma no Okeyaki",
+"ja": "野間の大ケヤキ"
+},
+"osa_006": {
+"en": "Myokoku-ji no Sotetsu (the Homesick Cycad)",
+"ja": "妙国寺のソテツ（望郷のソテツ）"
+},
+"oty_001": {
+"en": "Sugi no Osugi",
+"ja": "杉の大杉"
+},
+"pad_001": {
+"en": "The Goethe Palm",
+"it": "La Palma di Goethe"
+},
+"pad_002": {
+"en": "The Oriental Plane of the Orto Botanico",
+"it": "Il Platano orientale dell'Orto Botanico"
+},
+"pad_003": {
+"en": "The Grafted Ginkgo of the Orto Botanico",
+"it": "Il Ginkgo innestato dell'Orto Botanico"
+},
+"pad_004": {
+"en": "The 1786 Magnolia of the Orto Botanico",
+"it": "La Magnolia del 1786 dell'Orto Botanico"
+},
+"pad_005": {
+"en": "The Magnolia of the Saint",
+"it": "La Magnolia del Santo"
+},
+"pad_006": {
+"en": "The Great Plane of Parco Treves",
+"it": "Il Grande Platano del Parco Treves"
+},
+"pad_007": {
+"en": "The Second Plane of Parco Treves",
+"it": "Il Secondo Platano del Parco Treves"
+},
+"pad_008": {
+"en": "The Leaning Hackberry of Parco Treves",
+"it": "Il Bagolaro sdraiato del Parco Treves"
+},
+"pad_009": {
+"en": "The Sophoras of Piazza Capitaniato",
+"it": "Le Sofore di Piazza Capitaniato"
+},
+"pad_010": {
+"en": "The Himalayan Cedar of the Orto Botanico",
+"it": "Il Cedro dell'Himalaya dell'Orto Botanico"
+},
+"pad_011": {
+"en": "The Cryptomeria of the Orto Botanico",
+"it": "La Criptomeria dell'Orto Botanico"
+},
+"pad_012": {
+"en": "The Second Ginkgo of the Orto Botanico",
+"it": "Il Secondo Ginkgo dell'Orto Botanico"
+},
+"pad_013": {
+"en": "The Canova Cypress of the Eremitani",
+"it": "Il Cipresso del Canova agli Eremitani"
+},
+"pad_014": {
+"en": "The Plane of the Certosa di Vigodarzere",
+"it": "Il Platano della Certosa di Vigodarzere"
+},
+"pal_001": {
+"en": "The Ficus of Piazza Marina",
+"it": "Il Ficus di Piazza Marina"
+},
+"pal_002": {
+"en": "The Falcone Tree",
+"it": "L'Albero di Falcone"
+},
+"pal_003": {
+"en": "The Ficus of the Orto Botanico",
+"it": "Il Ficus dell'Orto Botanico"
+},
+"pal_004": {
+"en": "The Dragon Tree of Villa Malfitano",
+"it": "L'Albero del Drago di Villa Malfitano"
+},
+"pal_005": {
+"en": "The Dragon Tree of the Palazzina Cinese",
+"it": "L'Albero del Drago della Palazzina Cinese"
+},
+"pal_006": {
+"en": "The Ficus of Villa Trabia",
+"it": "Il Ficus di Villa Trabia"
+},
+"pal_007": {
+"en": "The Date Palm of Villa Bonanno",
+"it": "La Palma da Dattero di Villa Bonanno"
+},
+"pal_008": {
+"en": "The Palm Avenue of Villa Giulia",
+"it": "Il Viale di Palme di Villa Giulia"
+},
+"pal_009": {
+"en": "The Fig of Villa Malfitano",
+"it": "Il Ficus di Villa Malfitano"
+},
+"pal_010": {
+"en": "The Fig of Villa Tasca",
+"it": "Il Ficus di Villa Tasca"
+},
+"pal_011": {
+"en": "The Queensland Pine of Villa Trabia",
+"it": "Il Pino di Bunya di Villa Trabia"
+},
+"pal_012": {
+"en": "The Silk-Cotton Tree of the Orto Botanico",
+"it": "L'Albero della Seta dell'Orto Botanico"
+},
+"pal_013": {
+"en": "The Yucca of Villa Malfitano",
+"it": "La Yucca di Villa Malfitano"
+},
+"pal_014": {
+"en": "The Dragon Tree of Vivai Lo Porto",
+"it": "L'Albero del Drago dei Vivai Lo Porto"
+},
+"pal_015": {
+"en": "The Fig of the Giardino Inglese",
+"it": "Il Ficus del Giardino Inglese"
+},
+"pal_016": {
+"en": "The Embracing Fig of the Giardini Reali",
+"it": "Il Ficus Abbracciante dei Giardini Reali"
+},
+"pal_017": {
+"en": "The Pecan of the Orto Botanico",
+"it": "Il Pecan dell'Orto Botanico"
+},
+"pal_018": {
+"en": "The Flame Tree of Vivai Lo Porto",
+"it": "L'Albero del Fuoco dei Vivai Lo Porto"
+},
+"pal_019": {
+"en": "The London Plane of Villa Tasca",
+"it": "Il Platano di Villa Tasca"
+},
+"pal_020": {
+"en": "The Cook Pine of Villa Tasca",
+"it": "Il Pino di Cook di Villa Tasca"
+},
+"pal_021": {
+"en": "The Norfolk Island Pine of Villa Tasca",
+"it": "Il Pino di Norfolk di Villa Tasca"
+},
+"pal_022": {
+"en": "The White Fig of Villino Favaloro",
+"it": "Il Fico bianco di Villino Favaloro"
+},
+"pam_001": {
+"en": "The Sequoia of the Palacio de Navarra",
+"es": "La secuoya del Palacio de Navarra"
+},
+"pam_002": {
+"en": "The Oak of Orkin",
+"es": "El roble de Orkin"
+},
+"pam_003": {
+"en": "The Oak of Eltzaburu",
+"es": "El roble de Eltzaburu"
+},
+"pam_004": {
+"en": "The Oaks of Jauntsarats",
+"es": "Los robles de Jauntsarats"
+},
+"pam_005": {
+"en": "The Oak of Azanza",
+"es": "El roble de Azanza"
+},
+"pam_006": {
+"en": "The Quejigo of Garinoain",
+"es": "El quejigo de Garinoáin"
+},
+"pam_007": {
+"en": "The Pollarded Poplar of Rochapea",
+"es": "El chopo trasmocho de la Rochapea"
+},
+"pam_008": {
+"en": "The Poplar of Txantrea",
+"es": "El chopo de la Txantrea"
+},
+"pam_009": {
+"en": "The Plane of Txantrea",
+"es": "El plátano de la Txantrea"
+},
+"pam_010": {
+"en": "The Poplars of Erripagaña",
+"es": "Los chopos de Erripagaña"
+},
+"pam_011": {
+"en": "The Broken-Limbed Poplar of Villava",
+"es": "El chopo de la rama rota de Villava"
+},
+"pam_012": {
+"en": "The Poplar of Villava (south)",
+"es": "El chopo de Villava (sur)"
+},
+"pam_013": {
+"en": "The Poplar of Villava (north)",
+"es": "El chopo de Villava (norte)"
+},
+"pam_014": {
+"en": "The Poplars of Zabaldika",
+"es": "Los chopos de Zabaldika"
+},
+"pam_015": {
+"en": "The Cedar of Arantzadi",
+"es": "El cedro de Arantzadi"
+},
+"pam_016": {
+"en": "The Washerwomen's Planes of the Curtidores Bridge",
+"es": "Los plátanos de las lavanderas del Puente de Curtidores"
+},
+"pam_017": {
+"en": "The Pollarded Planes of the Corralillos del Gas",
+"es": "Los plátanos trasmochos de los Corralillos del Gas"
+},
+"pam_018": {
+"en": "The Tall Plane of the Isla de Arantzadi",
+"es": "El plátano alto de la isla de Arantzadi"
+},
+"pam_019": {
+"en": "The Weeping Willow of the Ciudadela",
+"es": "El sauce llorón de la Ciudadela"
+},
+"pam_020": {
+"en": "The False Acacia on the Ciudadela Wall",
+"es": "La falsa acacia de la muralla de la Ciudadela"
+},
+"pam_021": {
+"en": "The False Acacias of the Caballo Blanco",
+"es": "Las falsas acacias del Caballo Blanco"
+},
+"pam_022": {
+"en": "The Weeping Pagoda Tree of the Café Vienés",
+"es": "La sófora llorona del Café Vienés"
+},
+"pam_023": {
+"en": "The Giant Sequoia of the Taconera",
+"es": "La secuoya gigante de la Taconera"
+},
+"pam_024": {
+"en": "The Ash of the Parque del Runa",
+"es": "El fresno del Parque del Runa"
+},
+"pam_025": {
+"en": "The Yew of the Tres Reyes Roundabout",
+"es": "El tejo de la rotonda de Tres Reyes"
+},
+"par_001": {
+"en": "The Robinier of Square Rene-Viviani",
+"fr": "Le Robinier du square René-Viviani"
+},
+"par_002": {
+"en": "The Cedar of Jussieu",
+"fr": "Le Cèdre de Jussieu"
+},
+"par_003": {
+"en": "The Second Robinier",
+"fr": "Le Second Robinier"
+},
+"par_004": {
+"en": "The Buffon Plane",
+"fr": "Le Platane de Buffon"
+},
+"par_005": {
+"en": "The Great Plane of Parc Monceau",
+"fr": "Le Grand Platane du parc Monceau"
+},
+"par_006": {
+"en": "The Sequoia of Buttes-Chaumont",
+"fr": "Le Séquoia des Buttes-Chaumont"
+},
+"par_007": {
+"en": "The Elm of Saint-Gervais",
+"fr": "L'Orme de Saint-Gervais"
+},
+"par_008": {
+"en": "The Caucasian Elm of Avenue Foch",
+"fr": "Le Zelkova de l'avenue Foch"
+},
+"par_009": {
+"en": "The Plane of Parc Montsouris",
+"fr": "Le Platane du parc Montsouris"
+},
+"par_010": {
+"en": "The Sophora by the Lake",
+"fr": "Le Sophora du bord du lac"
+},
+"par_013": {
+"en": "The Caucasian Elm of Square Samuel Paty",
+"fr": "Le Zelkova du square Samuel-Paty"
+},
+"par_014": {
+"en": "The Oriental Planes of Square Michel-Foucault",
+"fr": "Les Platanes d'Orient du square Michel-Foucault"
+},
+"par_015": {
+"en": "The Plane of Quai Saint-Bernard",
+"fr": "Le Platane du quai Saint-Bernard"
+},
+"par_016": {
+"en": "The Twisted Beech of Square des Arenes de Lutece",
+"fr": "Le Hêtre tortillard du square des Arènes de Lutèce"
+},
+"par_017": {
+"en": "The Anne Frank Chestnut",
+"fr": "Le Marronnier d'Anne Frank"
+},
+"par_018": {
+"en": "The Fig Tree of Square Georges Cain",
+"fr": "Le Figuier du square Georges-Cain"
+},
+"par_019": {
+"en": "The Sequoia of the Champs-Élysées Gardens",
+"fr": "Le Séquoia des jardins des Champs-Élysées"
+},
+"par_020": {
+"en": "The Twin Planes of Avenue Winston Churchill",
+"fr": "Les Platanes jumeaux de l'avenue Winston-Churchill"
+},
+"par_021": {
+"en": "The Magnolia of Square d'Ajaccio",
+"fr": "Le Magnolia du square d'Ajaccio"
+},
+"par_022": {
+"en": "The Plane of Square d'Ajaccio",
+"fr": "Le Platane du square d'Ajaccio"
+},
+"par_023": {
+"en": "The Turkish Hazel of Square du Temple",
+"fr": "Le Noisetier de Byzance du square du Temple"
+},
+"par_024": {
+"en": "The Old Hazel of Square Maurice-Gardette",
+"fr": "Le Vieux Noisetier du square Maurice-Gardette"
+},
+"par_025": {
+"en": "The Caucasian Wingnut of Square d'Estienne d'Orves",
+"fr": "Le Ptérocaryer du square d'Estienne-d'Orves"
+},
+"par_026": {
+"en": "The Chinaberry of Square Boucicaut",
+"fr": "Le Lilas de Perse du square Boucicaut"
+},
+"par_027": {
+"en": "The Amur Cork Tree of Square Michel-Foucault",
+"fr": "Le Phellodendron du square Michel-Foucault"
+},
+"par_028": {
+"en": "The Oriental Plane of Square Louise Michel",
+"fr": "Le Platane d'Orient du square Louise-Michel"
+},
+"par_029": {
+"en": "The Caucasian Wingnut of Square Louise Michel",
+"fr": "Le Ptérocaryer du square Louise-Michel"
+},
+"par_031": {
+"en": "The Horse Chestnut of Square Rene-Le Gall",
+"fr": "Le Marronnier du square René-Le Gall"
+},
+"par_032": {
+"en": "The Plane of Square Montholon",
+"fr": "Le Platane du square Montholon"
+},
+"par_033": {
+"en": "The Turkey Oak of Square Rene-Le Gall",
+"fr": "Le Chêne chevelu du square René-Le Gall"
+},
+"par_034": {
+"en": "The Great Lawn Plane of Parc Montsouris",
+"fr": "Le Platane de la Grande Pelouse du parc Montsouris"
+},
+"par_035": {
+"en": "The Plane of Boulevard de Charonne",
+"fr": "Le Platane du boulevard de Charonne"
+},
+"par_036": {
+"en": "The Giant Sequoia of the Pré Catelan",
+"fr": "Le Séquoia géant du Pré Catelan"
+},
+"par_037": {
+"en": "Vaillant's Pistachio",
+"fr": "Le Pistachier de Vaillant"
+},
+"par_038": {
+"en": "The Three Planes of Buttes-Chaumont",
+"fr": "Les Trois Platanes des Buttes-Chaumont"
+},
+"par_039": {
+"en": "The Twin Planes of Square Carnot",
+"fr": "Les Platanes jumeaux du square Carnot"
+},
+"par_040": {
+"en": "The Weeping Beech of Square Carnot",
+"fr": "Le Hêtre pleureur du square Carnot"
+},
+"par_041": {
+"en": "The Black Walnut of Lac Daumesnil",
+"fr": "Le Noyer noir du lac Daumesnil"
+},
+"par_042": {
+"en": "The Planes of Ile de Bercy",
+"fr": "Les Platanes de l'île de Bercy"
+},
+"par_043": {
+"en": "The Plane of Parc de Bercy",
+"fr": "Le Platane du parc de Bercy"
+},
+"par_044": {
+"en": "The Cedar of Pere Lachaise",
+"fr": "Le Cèdre du Père-Lachaise"
+},
+"par_045": {
+"en": "The Ash of Butte du Chapeau Rouge",
+"fr": "Le Frêne de la butte du Chapeau Rouge"
+},
+"par_061": {
+"en": "The Fused Plane of the Champ de Mars",
+"fr": "Le Platane soudé du Champ-de-Mars"
+},
+"par_062": {
+"en": "The Plane of Square des Batignolles",
+"fr": "Le Platane du square des Batignolles"
+},
+"par_063": {
+"en": "The Caucasian Wingnut of Square des Batignolles",
+"fr": "Le Ptérocaryer du Caucase du square des Batignolles"
+},
+"par_064": {
+"en": "The Chinese Wingnut of the Serres d'Auteuil",
+"fr": "Le Ptérocaryer de Chine des serres d'Auteuil"
+},
+"par_065": {
+"en": "The Ginkgo of the Serres d'Auteuil",
+"fr": "Le Ginkgo des serres d'Auteuil"
+},
+"par_066": {
+"en": "The Giant Sequoia of Bagatelle",
+"fr": "Le Séquoia géant de Bagatelle"
+},
+"par_067": {
+"en": "The Planes of Bagatelle",
+"fr": "Les Platanes de Bagatelle"
+},
+"par_068": {
+"en": "The Tall Plane of the Serpentine",
+"fr": "Le Grand Platane de la Serpentine"
+},
+"par_069": {
+"en": "The Wingnut on the Lower Lake",
+"fr": "Le Ptérocaryer du lac Inférieur"
+},
+"par_070": {
+"en": "The Cedar of the Grande Cascade",
+"fr": "Le Cèdre de la Grande Cascade"
+},
+"par_071": {
+"en": "The Wingnut of the Ranelagh Garden",
+"fr": "Le Ptérocaryer du jardin du Ranelagh"
+},
+"par_072": {
+"en": "The Plane of the Trocadero Gardens",
+"fr": "Le Platane des jardins du Trocadéro"
+},
+"par_073": {
+"en": "The Sycamore Maple of Parc Monceau",
+"fr": "L'Érable sycomore du parc Monceau"
+},
+"par_074": {
+"en": "The Wingnut Above the Funicular",
+"fr": "Le Ptérocaryer au-dessus du funiculaire"
+},
+"par_075": {
+"en": "The Lakeside Plane of Lac Daumesnil",
+"fr": "Le Platane du bord du lac Daumesnil"
+},
+"par_076": {
+"en": "The Bur Oak by the Cuvier Gate",
+"fr": "Le Chêne à gros fruits de la grille Cuvier"
+},
+"par_077": {
+"en": "The Tall Plane of the Jardin des Plantes",
+"fr": "Le Grand Platane du Jardin des Plantes"
+},
+"plm_002": {
+"en": "The Ficus de la Misericòrdia",
+"es": "El Ficus de la Misericòrdia"
+},
+"plm_003": {
+"en": "The Lagunària de la Llotja",
+"es": "La Lagunària de la Llotja"
+},
+"plm_004": {
+"en": "The Ficus del Cementeri",
+"es": "El Ficus del Cementeri"
+},
+"plm_005": {
+"en": "The Mata de Bellver",
+"es": "La Mata de Bellver"
+},
+"plm_006": {
+"en": "The Fig of La Llotja",
+"es": "La higuera de la Llotja"
+},
+"por_001": {
+"en": "The Tulip Tree of Casa Tait",
+"pt": "O Tulipeiro da Casa Tait"
+},
+"por_002": {
+"en": "The Magnolia of Casa Tait",
+"pt": "A Magnólia da Casa Tait"
+},
+"por_003": {
+"en": "The Metrosidero of the Library",
+"pt": "O Metrosídero da Biblioteca"
+},
+"por_004": {
+"en": "The Plane of Quinta da Macieirinha",
+"pt": "O Plátano da Quinta da Macieirinha"
+},
+"por_005": {
+"en": "The Camellias of Casa Tait",
+"pt": "As Camélias da Casa Tait"
+},
+"por_006": {
+"en": "The Bischofia Trio of the Botanical Garden",
+"pt": "O Trio de Bischófias do Jardim Botânico"
+},
+"por_007": {
+"en": "The Texas Madrone of the Botanical Garden",
+"pt": "O Medronheiro-do-texas do Jardim Botânico"
+},
+"por_008": {
+"en": "The Himalayan Cedar of the Palácio de Cristal",
+"pt": "O Cedro-do-himalaia do Palácio de Cristal"
+},
+"por_009": {
+"en": "The Coast Redwood of the Botanical Garden",
+"pt": "A Sequoia-vermelha do Jardim Botânico"
+},
+"por_010": {
+"en": "The Atlas Cedar of the Botanical Garden",
+"pt": "O Cedro-do-atlas do Jardim Botânico"
+},
+"por_012": {
+"en": "The Camphor Tree of Via Panorâmica",
+"pt": "A Canforeira da Via Panorâmica"
+},
+"por_013": {
+"en": "The Atlas Cedar of Quinta Primo Madeira",
+"pt": "O Cedro-do-atlas da Quinta Primo Madeira"
+},
+"por_014": {
+"en": "The Tulip Tree of Quinta Primo Madeira",
+"pt": "O Tulipeiro da Quinta Primo Madeira"
+},
+"por_015": {
+"en": "The London Plane of Quinta Primo Madeira",
+"pt": "O Plátano da Quinta Primo Madeira"
+},
+"por_016": {
+"en": "The Horse Chestnut of Palacete Burmester",
+"pt": "O Castanheiro-da-índia do Palacete Burmester"
+},
+"por_017": {
+"en": "The Yew of Palacete Burmester",
+"pt": "O Teixo do Palacete Burmester"
+},
+"por_018": {
+"en": "The Ginkgo of the Jardim das Virtudes",
+"pt": "O Ginkgo do Jardim das Virtudes"
+},
+"por_019": {
+"en": "The Bunya-Bunya of Jardim da Cordoaria",
+"pt": "A Araucária-bunya do Jardim da Cordoaria"
+},
+"por_020": {
+"en": "The Tulip Tree of Casa Allen",
+"pt": "O Tulipeiro da Casa Allen"
+},
+"por_021": {
+"en": "The Magnolia Ring of Jardim de São Lázaro",
+"pt": "O Anel de Magnólias do Jardim de São Lázaro"
+},
+"por_022": {
+"en": "The Camellias of Largo da Igreja de Paranhos",
+"pt": "As Camélias do Largo da Igreja de Paranhos"
+},
+"por_023": {
+"en": "The Metrosideros of Passeio Alegre",
+"pt": "Os Metrosíderos do Passeio Alegre"
+},
+"por_024": {
+"en": "The Seven Fan Palms of Palácio de Cristal",
+"pt": "As Sete Palmeiras do Palácio de Cristal"
+},
+"por_025": {
+"en": "The Magnolias of Jardim de Arca d'Água",
+"pt": "As Magnólias do Jardim de Arca d'Água"
+},
+"por_026": {
+"en": "The Alameda dos Plátanos of Jardim da Cordoaria",
+"pt": "A Alameda dos Plátanos do Jardim da Cordoaria"
+},
+"por_027": {
+"en": "The Tulip Trees of Praça Pedro Nunes",
+"pt": "Os Tulipeiros da Praça Pedro Nunes"
+},
+"por_029": {
+"en": "The Himalayan Cedar of Palacete Burmester",
+"pt": "O Cedro-do-himalaia do Palacete Burmester"
+},
+"por_030": {
+"en": "The Tulip Tree of Palacete Burmester",
+"pt": "O Tulipeiro do Palacete Burmester"
+},
+"por_031": {
+"en": "The Cork Oak of the Chapel of Santo Antonio, Cavadinha",
+"pt": "O Sobreiro da Capela de Santo António, Cavadinha"
+},
+"pot_001": {
+"en": "The Linden of Park Jagdschloss Glienicke",
+"de": "Die Linde im Park Jagdschloss Glienicke"
+},
+"pot_002": {
+"en": "The King's Linden",
+"de": "Die Königslinde"
+},
+"pot_003": {
+"en": "The Schlosspark Glienicke Oak",
+"de": "Die Eiche im Schlosspark Glienicke"
+},
+"pot_004": {
+"en": "The Jägerhof Oak",
+"de": "Die Jägerhof-Eiche"
+},
+"pot_005": {
+"en": "The Thousand-Year Oak of Sacrow",
+"de": "Die tausendjährige Eiche von Sacrow"
+},
+"pot_006": {
+"en": "The Columnar Oaks of Bassinplatz",
+"de": "Die Säuleneichen am Bassinplatz"
+},
+"pot_007": {
+"en": "The Lime of Weberplatz",
+"de": "Die Linde am Weberplatz"
+},
+"pot_008": {
+"en": "The Oak of the Schiffbauergasse",
+"de": "Die Eiche an der Schiffbauergasse"
+},
+"pot_009": {
+"en": "The Oaks of the Jungfernsee",
+"de": "Die Eichen am Jungfernsee"
+},
+"pot_010": {
+"en": "The Sessile Oak of Paetowstrasse",
+"de": "Die Traubeneiche an der Paetowstraße"
+},
+"pot_011": {
+"en": "The Three Oaks of the Weinmeisterweg",
+"de": "Die drei Eichen am Weinmeisterweg"
+},
+"pot_012": {
+"en": "The Roadside Oak of Sacrow",
+"de": "Die Eiche an der Krampnitzer Straße"
+},
+"pot_013": {
+"en": "The Plane of Am Kanal",
+"de": "Die Platane Am Kanal"
+},
+"pot_014": {
+"en": "The Oak of the Rote Kaserne",
+"de": "Die Eiche der Roten Kaserne"
+},
+"pot_015": {
+"en": "The Beech of the Königswald, Sacrow",
+"de": "Die Buche im Königswald bei Sacrow"
+},
+"pot_016": {
+"en": "The Pollarded Linden of Fahrland",
+"de": "Die Kopflinde von Fahrland"
+},
+"pot_017": {
+"en": "The Oak of Babelsberger Strasse",
+"de": "Die Eiche in der Babelsberger Straße"
+},
+"pot_018": {
+"en": "The Lindens of Nattwerder",
+"de": "Die Linden von Nattwerder"
+},
+"rgb_001": {
+"en": "The Herzogspark Plane",
+"de": "Die Platane im Herzogspark"
+},
+"rgb_002": {
+"en": "The Chestnuts of Am Gries",
+"de": "Die Kastanien Am Gries"
+},
+"rgb_003": {
+"en": "The Chestnuts of the Golden Lion",
+"de": "Die Kastanien am Goldenen Löwen"
+},
+"rgb_004": {
+"en": "The Plane of the Old Corn Market",
+"de": "Die Platane am Alten Kornmarkt"
+},
+"rgb_005": {
+"en": "The Plane at Singrün Corner",
+"de": "Die Platane an der Ecke Am Singrün"
+},
+"rgb_006": {
+"en": "The Bildeiche at Höhenhof",
+"de": "Die Bildeiche am Höhenhof"
+},
+"rgb_007": {
+"en": "The Wutzlhofen Oak",
+"de": "Die Wutzlhofener Eiche"
+},
+"rgb_008": {
+"en": "The Unterisling Oaks",
+"de": "Die Unterislinger Eichen"
+},
+"rio_001": {
+"en": "The Sumaúma of Tom Jobim",
+"pt": "A Sumaúma de Tom Jobim"
+},
+"rio_002": {
+"en": "The Giant African Mahogany",
+"pt": "O Grande Mogno-Africano"
+},
+"rio_003": {
+"en": "The Figueira Gigante of Tijuca",
+"pt": "A Figueira Gigante de Tijuca"
+},
+"rio_004": {
+"en": "The Emperor's Tree of Campo de Santana",
+"pt": "A Árvore-do-Imperador do Campo de Santana"
+},
+"rio_005": {
+"en": "The Fig Tree of Rua Faro",
+"pt": "A Figueira da Rua Faro"
+},
+"rio_006": {
+"en": "Maria Gorda, the Baobab of Paquetá",
+"pt": "Maria Gorda, o Baobá de Paquetá"
+},
+"rnd_001": {
+"en": "The Pinsapo of Las Escaleretas",
+"es": "El pinsapo de las Escaleretas"
+},
+"rnd_002": {
+"en": "The Pinsapo of La Perra",
+"es": "El pinsapo de la Perra"
+},
+"rnd_003": {
+"en": "The Yew of Froncaile",
+"es": "El tejo de Froncaile"
+},
+"rnd_004": {
+"en": "The Castano Santo",
+"es": "El Castaño Santo"
+},
+"rnd_005": {
+"en": "The Castano Arena",
+"es": "El Castaño Arena"
+},
+"rnd_006": {
+"en": "The Solitary Pinsapo",
+"es": "El pinsapo solitario"
+},
+"rom_001": {
+"en": "The Ginkgo of Villa Sciarra",
+"it": "Il Ginkgo di Villa Sciarra"
+},
+"rom_002": {
+"en": "Adonis",
+"it": "Adone"
+},
+"rom_003": {
+"en": "The Twin Planes of the Eleven Fountains",
+"it": "I platani gemelli delle Undici Fontane"
+},
+"rom_004": {
+"en": "The Cork Oak of the Orangery",
+"it": "La quercia da sughero dell'Aranciera"
+},
+"rom_005": {
+"en": "The Cedar of the Belvedere",
+"it": "Il cedro del Belvedere"
+},
+"rom_006": {
+"en": "The Leccio of the Lake",
+"it": "Il leccio del laghetto"
+},
+"rom_007": {
+"en": "The Cedar of the Garibaldi Mausoleum",
+"it": "Il cedro del Mausoleo Ossario Garibaldino"
+},
+"rom_008": {
+"en": "The Cedar of Celimontana",
+"it": "Il cedro di Villa Celimontana"
+},
+"rom_009": {
+"en": "The Aleppo Pine of Celimontana",
+"it": "Il pino d'Aleppo di Villa Celimontana"
+},
+"rom_010": {
+"en": "The Fitolacca of the Capitoline",
+"it": "La fitolacca del Campidoglio"
+},
+"rom_011": {
+"en": "The Himalayan Cedar of the German Institute",
+"it": "Il cedro dell'Himalaya dell'Istituto di Studi Germanici"
+},
+"rom_012": {
+"en": "The Podocarp of Villa Sciarra",
+"it": "Il podocarpo di Villa Sciarra"
+},
+"rom_013": {
+"en": "The Plane of Piazza San Cosimato",
+"it": "Il platano di Piazza San Cosimato"
+},
+"rom_014": {
+"en": "The Horse Chestnut of the Cordonata",
+"it": "L'ippocastano della Cordonata"
+},
+"rom_015": {
+"en": "The Cedar Above the Lake",
+"it": "Il cedro sopra il laghetto"
+},
+"rom_016": {
+"en": "The Redwood of the Pincio",
+"it": "La sequoia del Pincio"
+},
+"rom_017": {
+"en": "The Magnolia of Via Corsini",
+"it": "La magnolia di Via Corsini"
+},
+"rom_018": {
+"en": "The Cedar of Lebanon of Villa Torlonia",
+"it": "Il cedro del Libano di Villa Torlonia"
+},
+"rom_019": {
+"en": "The Podocarp of Piazza Vittorio",
+"it": "Il podocarpo di Piazza Vittorio"
+},
+"rom_020": {
+"en": "The Chir Pine of Colle Oppio",
+"it": "Il pino dell'Himalaya del Colle Oppio"
+},
+"rom_021": {
+"en": "The Cypress of Piazza di Siena",
+"it": "Il cipresso di Piazza di Siena"
+},
+"rom_022": {
+"en": "The Hackberries of the Aranciera",
+"it": "I bagolari dell'Aranciera"
+},
+"rom_023": {
+"en": "The Holm Oak of Piazza Perin del Vaga",
+"it": "Il leccio di Piazza Perin del Vaga"
+},
+"rom_024": {
+"en": "The Hackberry of the Parco degli Scipioni",
+"it": "Il bagolaro del Parco degli Scipioni"
+},
+"rom_025": {
+"en": "The Plane of Viale Jonio",
+"it": "Il platano di Viale Jonio"
+},
+"rom_026": {
+"en": "The Chir Pine of Villa Fiorelli",
+"it": "Il pino dell'Himalaya di Villa Fiorelli"
+},
+"rom_027": {
+"en": "The Black Poplar of Via Conca d'Oro",
+"it": "Il pioppo nero di Via Conca d'Oro"
+},
+"rom_028": {
+"en": "The Hackberry of the Mura Latine",
+"it": "Il bagolaro delle Mura Latine"
+},
+"rom_029": {
+"en": "The Mexican Blue Palm of Villa Sciarra",
+"it": "La palma blu di Villa Sciarra"
+},
+"rom_030": {
+"en": "The Eucalyptus of Forte Ardeatino",
+"it": "L'Eucalipto di Forte Ardeatino"
+},
+"rom_031": {
+"en": "The Almond of Villa di Faonte",
+"it": "Il Mandorlo di Villa di Faonte"
+},
+"rom_033": {
+"en": "The Cedar over the Planes of Piazza Vittorio",
+"it": "Il cedro sopra i platani di Piazza Vittorio"
+},
+"rom_034": {
+"en": "The Michelangelo Cypress of the Baths of Diocletian",
+"it": "Il cipresso di Michelangelo delle Terme di Diocleziano"
+},
+"sar_002": {
+"en": "The Second Olivastro of Santu Baltolu",
+"it": "Il secondo olivastro di Santu Baltolu"
+},
+"sar_003": {
+"en": "The Olivastro of Santa Maria Navarrese",
+"it": "L'olivastro di Santa Maria Navarrese"
+},
+"sar_004": {
+"en": "The Ancient Trees of San Pietro in Golgo",
+"it": "Gli alberi antichi di San Pietro in Golgo"
+},
+"sar_005": {
+"en": "The Cedar of Parco Aymerich",
+"it": "Il cedro del Parco Aymerich"
+},
+"sar_006": {
+"en": "The Cork Oak of Sa Tuppa",
+"it": "La sughera di Sa Tuppa"
+},
+"sar_007": {
+"en": "The Downy Oak of Su Fundale",
+"it": "La roverella di Su Fundale"
+},
+"seg_001": {
+"en": "The Cedar of the Plaza de la Merced",
+"es": "El cedro de la Plaza de la Merced"
+},
+"seg_003": {
+"en": "The Sequoia of the Andromeda Parterre",
+"es": "La secuoya del parterre de Andrómeda"
+},
+"seg_004": {
+"en": "The Douglas Fir of the Dragon Fountain",
+"es": "El abeto de Douglas de la Fuente de los Dragones"
+},
+"seg_005": {
+"en": "The Spanish Fir of the Potosi Parterre",
+"es": "El pinsapo del parterre de Potosí"
+},
+"seg_006": {
+"en": "The Cedar of Lebanon at Andromeda",
+"es": "El cedro del Líbano de Andrómeda"
+},
+"sev_001": {
+"en": "The Ginkgo Grove of the Real Alcázar",
+"es": "Los ginkgos del Real Alcázar"
+},
+"sev_002": {
+"en": "The Ombú of La Cartuja",
+"es": "El ombú de La Cartuja"
+},
+"sev_003": {
+"en": "The Figs of Plaza del Cristo de Burgos",
+"es": "Los ficus de la Plaza del Cristo de Burgos"
+},
+"sev_004": {
+"en": "The Cypress of the Glorieta de Bécquer",
+"es": "El ciprés de la Glorieta de Bécquer"
+},
+"sev_006": {
+"en": "The Centennial Hackberries of María Luisa",
+"es": "Los almeces centenarios de María Luisa"
+},
+"sev_007": {
+"en": "The Trees of the Alameda de Hércules",
+"es": "Los árboles de la Alameda de Hércules"
+},
+"sev_008": {
+"en": "The Orange Trees of the Patio de los Naranjos",
+"es": "Los naranjos del Patio de los Naranjos"
+},
+"sev_009": {
+"en": "The Fig of the Glorieta de Goya",
+"es": "El ficus de la Glorieta de Goya"
+},
+"sev_010": {
+"en": "The Camphor Tree of the Glorieta de Doña Sol",
+"es": "El alcanforero de la Glorieta de Doña Sol"
+},
+"sev_011": {
+"en": "The Ficus of the Pila del Pato",
+"es": "El ficus de la Pila del Pato"
+},
+"sev_012": {
+"en": "The Magnolia of the Cathedral",
+"es": "La magnolia de la Catedral"
+},
+"sev_013": {
+"en": "The Pineapple Guava of the Plaza de Santa Cruz",
+"es": "El guayabo de la Plaza de Santa Cruz"
+},
+"sev_014": {
+"en": "The Pecan of the Real Alcázar",
+"es": "La pacana del Real Alcázar"
+},
+"sev_015": {
+"en": "The Fig of the University Moat",
+"es": "El ficus del foso de la Universidad"
+},
+"sev_016": {
+"en": "The Ficus of the Altozano",
+"es": "El ficus del Altozano"
+},
+"sev_017": {
+"en": "The Magnolia of the Real Alcázar",
+"es": "La magnolia del Real Alcázar"
+},
+"sev_018": {
+"en": "The Judas Tree of the Real Alcázar",
+"es": "El árbol del amor del Real Alcázar"
+},
+"sev_019": {
+"en": "The Orange Tree of Pedro the Cruel",
+"es": "El naranjo de Pedro el Cruel"
+},
+"sev_020": {
+"en": "The Plane of the Macarena Wall",
+"es": "El plátano de la muralla de la Macarena"
+},
+"sev_021": {
+"en": "The Norfolk Island Pine of the Torre Norte",
+"es": "La araucaria de la Torre Norte"
+},
+"sev_022": {
+"en": "The Plane of Juanita Reina",
+"es": "El plátano de Juanita Reina"
+},
+"sev_023": {
+"en": "The Stone Pine of Monte Gurugú",
+"es": "El pino piñonero del Monte Gurugú"
+},
+"sev_024": {
+"en": "The Bald Cypress of the Isla de los Patos",
+"es": "El ciprés calvo de la Isla de los Patos"
+},
+"sev_025": {
+"en": "The Plane of the Avenida de Bécquer",
+"es": "El plátano de la Avenida de Bécquer"
+},
+"sev_026": {
+"en": "The Windmill Palm of the Inner Wall",
+"es": "La palmera excelsa de la muralla interior"
+},
+"sev_027": {
+"en": "The Bougainvillea of the Puerta de Marchena",
+"es": "La buganvilla de la Puerta de Marchena"
+},
+"sev_028": {
+"en": "The Fan Palm of the Cenador del León",
+"es": "El palmito del Cenador del León"
+},
+"sev_029": {
+"en": "The Sago Palm of the Jardín de las Damas",
+"es": "La cica del Jardín de las Damas"
+},
+"sev_030": {
+"en": "The Cypress of San Fernando Cemetery",
+"es": "El ciprés del cementerio de San Fernando"
+},
+"sev_031": {
+"en": "The River Red Gum of Pedro Salinas",
+"es": "El eucalipto de Pedro Salinas"
+},
+"sev_032": {
+"en": "The Fig of the Jardines de Chapina",
+"es": "El ficus de los Jardines de Chapina"
+},
+"sev_033": {
+"en": "The Mulberry of the Alamillo Cortijo",
+"es": "La morera del cortijo del Alamillo"
+},
+"sev_034": {
+"en": "The Senegal Date Palm of the Jardines de las Delicias",
+"es": "La palmera del Senegal de los Jardines de las Delicias"
+},
+"sev_035": {
+"en": "The Canary Pine of the Engineering School",
+"es": "El pino canario de la Escuela de Ingeniería"
+},
+"sev_036": {
+"en": "The Tipu Tree of the Parque de los Príncipes",
+"es": "La tipuana del Parque de los Príncipes"
+},
+"sev_037": {
+"en": "The Viscote of the Paseo de Colón",
+"es": "El viscote del Paseo de Colón"
+},
+"sev_038": {
+"en": "The Fig Tree of the Huerto del Rey Moro",
+"es": "La higuera del Huerto del Rey Moro"
+},
+"sev_039": {
+"en": "The Stone Pine of the Jardines de Cristina",
+"es": "El pino piñonero de los Jardines de Cristina"
+},
+"sev_040": {
+"en": "The Multi-Stemmed Palm of the Conde de Colombi",
+"es": "La palmera multicaule del Conde de Colombi"
+},
+"sev_041": {
+"en": "The Harp Eucalyptus of the Guadalquivir",
+"es": "El eucalipto arpa del Guadalquivir"
+},
+"sev_042": {
+"en": "The Grapefruit of the Cartuja Monastery",
+"es": "El pomelo del Monasterio de la Cartuja"
+},
+"sev_043": {
+"en": "The Lagunaria of the Jardines de la Madrina",
+"es": "La lagunaria de los Jardines de la Madrina"
+},
+"sev_044": {
+"en": "The Cardón of the Expo",
+"es": "El cardón de la Expo"
+},
+"sev_045": {
+"en": "The Olive of the Virgen del Rocío Hospital",
+"es": "El olivo del Hospital Virgen del Rocío"
+},
+"sin_001": {
+"en": "The Walking Tree of Pena",
+"pt": "A Árvore que Caminha do Parque da Pena"
+},
+"sin_002": {
+"en": "The Fern Cork Oak of Quinta do Relógio",
+"pt": "A Sobreira dos Fetos"
+},
+"sin_003": {
+"en": "The Plane Tree of Parque da Liberdade",
+"pt": "O Plátano do Parque da Liberdade"
+},
+"sin_004": {
+"en": "The Araucaria of Monserrate",
+"pt": "A Araucária de Monserrate"
+},
+"sin_005": {
+"en": "The Pohutukawa of Monserrate",
+"pt": "O Pohutukawa de Monserrate"
+},
+"sin_007": {
+"en": "The Moreton Bay Fig of Parque da Liberdade",
+"pt": "A Figueira-da-Austrália do Parque da Liberdade"
+},
+"sin_008": {
+"en": "The Sweet Chestnut of Caminho dos Frades",
+"pt": "O Castanheiro do Caminho dos Frades"
+},
+"sno_001": {
+"en": "Chêne Fauteuil",
+"fr": "Le Chêne Fauteuil"
+},
+"spr_001": {
+"en": "The Katsura of Maruyama",
+"ja": "円山のカツラ"
+},
+"spr_002": {
+"en": "The Katsura Fudo of Koganeyu",
+"ja": "小金湯の桂不動"
+},
+"spr_003": {
+"en": "The Willow of Nakajima Park",
+"ja": "中島公園のヤナギ"
+},
+"spr_004": {
+"en": "The Daimyo Oak of Hokkaido Shrine",
+"ja": "北海道神宮のカシワ"
+},
+"spr_005": {
+"en": "The Poplar by Gokoku Shrine",
+"ja": "護国神社のポプラ"
+},
+"spr_006": {
+"en": "The Red Oak of the Botanic Garden",
+"ja": "北大植物園のアカガシワ"
+},
+"srn_001": {
+"en": "The Holm Oak of Villa Fondi",
+"it": "Il Leccio di Villa Fondi"
+},
+"srn_002": {
+"en": "The Stone Pine of Villa Fondi",
+"it": "Il Pino Domestico di Villa Fondi"
+},
+"srn_003": {
+"en": "The Cemetery Cypress of Piano di Sorrento",
+"it": "Il Cipresso del Cimitero di Piano di Sorrento"
+},
+"srn_004": {
+"en": "The Plane Tree of Via Maresca",
+"it": "Il Platano di Via Maresca"
+},
+"srn_005": {
+"en": "The Second Cemetery Cypress of Piano di Sorrento",
+"it": "Il Secondo Cipresso del Cimitero di Piano di Sorrento"
+},
+"srn_006": {
+"en": "The Third Cemetery Cypress of Piano di Sorrento",
+"it": "Il Terzo Cipresso del Cimitero di Piano di Sorrento"
+},
+"srn_007": {
+"en": "The Rovere of Vallone San Giuseppe",
+"it": "Il Rovere del Vallone San Giuseppe"
+},
+"stg_001": {
+"en": "The Ginkgos of Place de la République",
+"fr": "Les Ginkgos de la Place de la République"
+},
+"stg_002": {
+"en": "The Spy's Gate Planes of the Meinau",
+"fr": "Les Platanes de la Grille de l'Espion, à la Meinau"
+},
+"stg_003": {
+"en": "The Great Plane of Parc du Contades",
+"fr": "Le Grand Platane du Parc du Contades"
+},
+"stg_004": {
+"en": "The Plane of the Fish Market Square",
+"fr": "Le Platane de la Place du Marché aux Poissons"
+},
+"stg_005": {
+"en": "The Old Plane of Quai de la Bruche",
+"fr": "Le Vieux Platane du Quai de la Bruche"
+},
+"stg_006": {
+"en": "The Great Beech of Parc de l'Orangerie",
+"fr": "Le Grand Hêtre du Parc de l'Orangerie"
+},
+"stg_007": {
+"en": "The Copper Beech of Place de l'Université",
+"fr": "Le Hêtre Pourpre de la Place de l'Université"
+},
+"stg_008": {
+"en": "The Rabin Memorial Cedar",
+"fr": "Le Cèdre en Mémoire de Rabin"
+},
+"stg_009": {
+"en": "The Layering Thuja of Parc de l'Orangerie",
+"fr": "Le Thuya Marcottant du Parc de l'Orangerie"
+},
+"stg_010": {
+"en": "The Parasol Pine of Parc de l'Orangerie",
+"fr": "Le Pin Parasol du Parc de l'Orangerie"
+},
+"stu_001": {
+"en": "The Bernhardskirche Linden",
+"de": "Die Linde an der Bernhardskirche"
+},
+"stu_002": {
+"en": "The Hutteneiche",
+"de": "Die Hutteneiche"
+},
+"stu_004": {
+"en": "The Oberdorfplatz Mulberry",
+"de": "Der Maulbeerbaum am Oberdorfplatz"
+},
+"stu_005": {
+"en": "The Bald Cypresses of the Kurpark",
+"de": "Die Sumpfzypressen im Kurpark"
+},
+"stu_006": {
+"en": "The Ash at Schloss Solitude",
+"de": "Die Esche am Schloss Solitude"
+},
+"stu_007": {
+"en": "The Hohenheim Love Plane",
+"de": "Die Hohenheimer Liebesplatane"
+},
+"stu_008": {
+"en": "The Schillereiche",
+"de": "Die Schillereiche"
+},
+"stu_009": {
+"en": "The Wernhalde Giant Sequoias",
+"de": "Die Wernhalde-Mammutbäume"
+},
+"stu_010": {
+"en": "The Jahneiche",
+"de": "Die Jahneiche"
+},
+"stu_012": {
+"en": "The Wilhelma sequoia grove (Mammutbaumwaeldchen)",
+"de": "Das Mammutbaumwäldchen der Wilhelma"
+},
+"stu_013": {
+"en": "The Wilhelma Ginkgo",
+"de": "Der Ginkgo der Wilhelma"
+},
+"szb_001": {
+"en": "The Poplar of Josef-Mayburger-Kai",
+"de": "Die Pappel am Josef-Mayburger-Kai"
+},
+"szb_002": {
+"en": "The Oak of Erentrudishof",
+"de": "Die Eiche am Erentrudishof"
+},
+"szb_003": {
+"en": "The Stephan-Ludwig-Roth Oak",
+"de": "Die Stephan-Ludwig-Roth-Eiche"
+},
+"szb_004": {
+"en": "The Linden of Körblleitengasse",
+"de": "Die Linde in der Körblleitengasse"
+},
+"szb_005": {
+"en": "The Giant Sequoia of the Mirabellgarten",
+"de": "Der Riesenmammutbaum im Mirabellgarten"
+},
+"szb_006": {
+"en": "The Oak of Steinbruchstraße",
+"de": "Die Eiche in der Steinbruchstraße"
+},
+"szb_007": {
+"en": "The Lime of Neutorstraße 30a",
+"de": "Die Linde in der Neutorstraße 30a"
+},
+"szb_008": {
+"en": "The Lime of Gärtnerstraße",
+"de": "Die Linde in der Gärtnerstraße"
+},
+"szb_009": {
+"en": "The Last Trees of the Fordhof",
+"de": "Die letzten Bäume des Fordhofs"
+},
+"szb_010": {
+"en": "The Hornbeam of Freisaalweg",
+"de": "Die Hainbuche am Freisaalweg"
+},
+"szb_011": {
+"en": "The Courtyard Oak of Aigner Straße",
+"de": "Die Hofeiche an der Aigner Straße"
+},
+"szb_012": {
+"en": "The Meadow Oak of Buchholzhofstraße",
+"de": "Die Wiesen-Eiche an der Buchholzhofstraße"
+},
+"szb_013": {
+"en": "The Oak of Sebastian-Kneipp-Straße",
+"de": "Die Eiche an der Sebastian-Kneipp-Straße"
+},
+"szb_014": {
+"en": "The Embankment Oak of Itzlinger Hauptstraße",
+"de": "Die Böschungseiche an der Itzlinger Hauptstraße"
+},
+"szb_015": {
+"en": "The Boundary Oak of Flurweg",
+"de": "Die Grenzeiche am Flurweg"
+},
+"szb_016": {
+"en": "The Tofferl Oak",
+"de": "Die Tofferl-Eiche"
+},
+"szb_017": {
+"en": "The Sycamore of Schartenbauer",
+"de": "Der Bergahorn beim Schartenbauern"
+},
+"szb_018": {
+"en": "The Lindens of Freisaal",
+"de": "Die Linden von Freisaal"
+},
+"szb_019": {
+"en": "The Thousand-Year Linden of Faistenau",
+"de": "Die Tausendjährige Linde von Faistenau"
+},
+"szb_020": {
+"en": "The Gschirrnlinde of Eugendorf",
+"de": "Die Gschirrnlinde von Eugendorf"
+},
+"szb_021": {
+"en": "The Pear Tree of the Walserfeld",
+"de": "Der Birnbaum auf dem Walserfeld"
+},
+"tak_001": {
+"en": "Takeo no Okusu (The Great Camphor of Takeo)",
+"ja": "武雄の大楠"
+},
+"tfe_002": {
+"en": "Pino Gordo",
+"es": "El Pino Gordo"
+},
+"tfe_003": {
+"en": "Pino de las Dos Pernadas",
+"es": "El Pino de las Dos Pernadas"
+},
+"tgn_001": {
+"en": "The Plane of the Riera de Gaia Square",
+"es": "El plátano de la plaza de La Riera de Gaià"
+},
+"tgn_003": {
+"en": "The Cypresses of the Abbot's Palace at Santes Creus",
+"es": "Los cipreses del Palau de l'Abat de Santes Creus"
+},
+"tgn_004": {
+"en": "The Wild Pear of El Cisterer",
+"es": "El peral silvestre de El Cisterer"
+},
+"tgn_005": {
+"en": "The Holm Oak above the Scrub at Altafulla",
+"es": "La encina sobre el matorral de Altafulla"
+},
+"tgn_006": {
+"en": "The Oak over the Wall at Tamarit",
+"es": "La encina sobre el muro de Tamarit"
+},
+"tok_001": {
+"en": "The Zenpukuji Ginkgo",
+"ja": "善福寺の大イチョウ（逆さイチョウ）"
+},
+"tok_002": {
+"en": "The Sensoji War Ginkgo",
+"ja": "浅草寺の戦災イチョウ"
+},
+"tok_003": {
+"en": "The Ueno Toshogu Camphor",
+"ja": "上野東照宮の大楠"
+},
+"tok_004": {
+"en": "The Head-Betting Ginkgo",
+"ja": "首かけイチョウ"
+},
+"tok_005": {
+"en": "The Shiba Toshogu Ginkgo",
+"ja": "芝東照宮の大イチョウ"
+},
+"tok_006": {
+"en": "The Three Hundred Year Pine",
+"ja": "三百年の松"
+},
+"tok_007": {
+"en": "The Ginkgo of the Sperm Discovery",
+"ja": "精子発見のイチョウ"
+},
+"tok_008": {
+"en": "The Kameido Tenjin Wisteria",
+"ja": "亀戸天神社の藤"
+},
+"tok_009": {
+"en": "The Meiji Jingu Gaien Ginkgo Avenue",
+"ja": "明治神宮外苑のいちょう並木"
+},
+"tok_010": {
+"en": "The Meoto Kusu",
+"ja": "夫婦楠"
+},
+"tok_011": {
+"en": "Kyu-Hosokawa-tei no Shii",
+"ja": "旧細川邸のシイ"
+},
+"tok_012": {
+"en": "The Himalayan Cedar of Yanaka",
+"ja": "谷中のヒマラヤスギ"
+},
+"tok_013": {
+"en": "Akiba no Kuromatsu",
+"ja": "秋葉の黒松"
+},
+"tok_014": {
+"en": "Yogo no Matsu",
+"ja": "影向のマツ"
+},
+"tok_015": {
+"en": "Yono no Okaya",
+"ja": "与野の大カヤ"
+},
+"tok_016": {
+"en": "The Yōgō Pine of Zenyoji",
+"ja": "善養寺影向のマツ"
+},
+"tok_017": {
+"en": "The Senbon Ginkgo of Katsushika Hachimangu",
+"ja": "葛飾八幡宮の千本イチョウ"
+},
+"tok_018": {
+"en": "The Great Zelkova of Nerima Hakusan Shrine",
+"ja": "練馬白山神社の大ケヤキ"
+},
+"tok_019": {
+"en": "The Great Ginkgo of Oji Shrine",
+"ja": "王子神社の大イチョウ"
+},
+"tok_020": {
+"en": "The Kaya of Zenyo-ji",
+"ja": "善養寺のカヤ"
+},
+"tok_021": {
+"en": "The Child-Rearing Ginkgo of Zoshigaya Kishimojin",
+"ja": "雑司ヶ谷鬼子母神の子育て銀杏"
+},
+"tok_022": {
+"en": "The Camphor Tree of Hongo Yumicho",
+"ja": "本郷弓町のクス"
+},
+"tok_023": {
+"en": "The Ginkgo of Kuhonbutsu",
+"ja": "九品仏のイチョウ"
+},
+"tok_024": {
+"en": "The Great Zelkova of the Ōkunitama Approach",
+"ja": "大國魂神社参道の大ケヤキ"
+},
+"tri_001": {
+"en": "The Redwood of Miramare",
+"it": "La sequoia di Miramare"
+},
+"tri_002": {
+"en": "The Monterey Cypress of Miramare",
+"it": "Il cipresso di Monterey di Miramare"
+},
+"tri_003": {
+"en": "The Ghost Pine of Miramare",
+"it": "Il pino fantasma di Miramare"
+},
+"tri_004": {
+"en": "The Greek Strawberry Tree of Miramare",
+"it": "Il corbezzolo greco di Miramare"
+},
+"tri_005": {
+"en": "The Great Plane of the Giardino Pubblico",
+"it": "Il grande platano del Giardino Pubblico"
+},
+"tri_006": {
+"en": "The Twin Horse Chestnuts of the Giardino Pubblico",
+"it": "Gli ippocastani gemelli del Giardino Pubblico"
+},
+"tri_007": {
+"en": "The Valonia Oak of the Giardino Pubblico",
+"it": "La quercia vallonea del Giardino Pubblico"
+},
+"tri_008": {
+"en": "The Plane of the Boschetto Roundabout",
+"it": "Il platano della rotonda del Boschetto"
+},
+"tri_009": {
+"en": "The Bagolaro of Piazza Hortis",
+"it": "Il bagolaro di Piazza Hortis"
+},
+"tri_010": {
+"en": "The Siberian Elm of Piazzale Rosmini",
+"it": "L'olmo siberiano di Piazzale Rosmini"
+},
+"tri_011": {
+"en": "The Aleppo Pine of Villa Revoltella",
+"it": "Il pino d'Aleppo di Villa Revoltella"
+},
+"tri_012": {
+"en": "The Second Aleppo Pine of Villa Revoltella",
+"it": "Il secondo pino d'Aleppo di Villa Revoltella"
+},
+"tri_013": {
+"en": "The Caucasian Elm of Villa Sartorio",
+"it": "L'olmo del Caucaso di Villa Sartorio"
+},
+"tri_014": {
+"en": "The Horse Chestnut of Via Nazionale",
+"it": "L'ippocastano di Via Nazionale"
+},
+"tri_015": {
+"en": "The Holm Oak of Miramare",
+"it": "Il leccio di Miramare"
+},
+"tri_016": {
+"en": "The Aleppo Pine of Miramare",
+"it": "Il pino d'Aleppo di Miramare"
+},
+"tri_017": {
+"en": "The Bagolaro of San Giusto",
+"it": "Il bagolaro di San Giusto"
+},
+"tri_018": {
+"en": "The Turkey Oak of Dolina Percedol",
+"it": "Il cerro della dolina di Percedol"
+},
+"tri_019": {
+"en": "The Maple of the Foiba di Basovizza",
+"it": "L'acero della Foiba di Basovizza"
+},
+"tri_020": {
+"en": "The Lime of Basovizza",
+"it": "Il tiglio di Basovizza"
+},
+"tri_021": {
+"en": "The Downy Oak of the University Campus",
+"it": "La roverella del campus universitario"
+},
+"tri_022": {
+"en": "The Second Redwood of Miramare",
+"it": "La seconda sequoia di Miramare"
+},
+"tri_023": {
+"en": "The Second Aleppo Pine of Miramare",
+"it": "Il secondo pino d'Aleppo di Miramare"
+},
+"tri_024": {
+"en": "The Third Aleppo Pine of Miramare",
+"it": "Il terzo pino d'Aleppo di Miramare"
+},
+"tri_025": {
+"en": "The Fourth Aleppo Pine of Miramare",
+"it": "Il quarto pino d'Aleppo di Miramare"
+},
+"tri_026": {
+"en": "The Fifth Aleppo Pine of Miramare",
+"it": "Il quinto pino d'Aleppo di Miramare"
+},
+"tri_027": {
+"en": "The Sixth Aleppo Pine of Miramare",
+"it": "Il sesto pino d'Aleppo di Miramare"
+},
+"tri_028": {
+"en": "The Second Plane of the Giardino Pubblico",
+"it": "Il secondo platano del Giardino Pubblico"
+},
+"tri_029": {
+"en": "The Third Plane of the Giardino Pubblico",
+"it": "Il terzo platano del Giardino Pubblico"
+},
+"tri_030": {
+"en": "The Fourth Plane of the Giardino Pubblico",
+"it": "Il quarto platano del Giardino Pubblico"
+},
+"tri_031": {
+"en": "The Fifth Plane of the Giardino Pubblico",
+"it": "Il quinto platano del Giardino Pubblico"
+},
+"tri_032": {
+"en": "The Sixth Plane of the Giardino Pubblico",
+"it": "Il sesto platano del Giardino Pubblico"
+},
+"tri_033": {
+"en": "The Seventh Plane of the Giardino Pubblico",
+"it": "Il settimo platano del Giardino Pubblico"
+},
+"tri_034": {
+"en": "The Eighth Plane of the Giardino Pubblico",
+"it": "L'ottavo platano del Giardino Pubblico"
+},
+"tri_035": {
+"en": "The Third Horse Chestnut of the Giardino Pubblico",
+"it": "Il terzo ippocastano del Giardino Pubblico"
+},
+"tri_036": {
+"en": "The Plane of Via San Lazzaro",
+"it": "Il platano di Via San Lazzaro"
+},
+"uda_001": {
+"en": "Matabei-zakura",
+"ja": "又兵衛桜"
+},
+"uda_002": {
+"en": "Sen'nen-zakura of Butsuryuji",
+"ja": "仏隆寺の千年桜"
+},
+"uda_003": {
+"en": "Yatsufusa Sugi",
+"ja": "八ツ房杉"
+},
+"utr_001": {
+"en": "The Uithof Linden",
+"nl": "De Uithoflinde"
+},
+"utr_002": {
+"en": "The Oude Hortus Ginkgo",
+"nl": "De ginkgo van de Oude Hortus"
+},
+"utr_003": {
+"en": "The Handkerchief Tree of the Oude Hortus",
+"nl": "De zakdoekjesboom van de Oude Hortus"
+},
+"utr_004": {
+"en": "The Oude Hortus Yew",
+"nl": "De taxus van de Oude Hortus"
+},
+"utr_006": {
+"en": "The Copper Beech of Hieronymusplantsoen",
+"nl": "De rode beuk van het Hieronymusplantsoen"
+},
+"utr_007": {
+"en": "The Zocher Planes of Hieronymusplantsoen",
+"nl": "De Zocherplatanen van het Hieronymusplantsoen"
+},
+"utr_008": {
+"en": "The Oriental Plane of Janskerkhof",
+"nl": "De oosterse plataan van het Janskerkhof"
+},
+"utr_009": {
+"en": "The Plane of Lucasbolwerk",
+"nl": "De plataan van het Lucasbolwerk"
+},
+"utr_011": {
+"en": "The Colchis Maple of Wilhelminapark",
+"nl": "De Colchische esdoorn van het Wilhelminapark"
+},
+"utr_012": {
+"en": "The Catalpa of Wilhelminapark",
+"nl": "De trompetboom van het Wilhelminapark"
+},
+"utr_013": {
+"en": "The Zocher Plane of Zonnenburg",
+"nl": "De Zocherplataan van Zonnenburg"
+},
+"utr_014": {
+"en": "The Servaasbolwerk Plane",
+"nl": "De plataan van het Servaasbolwerk"
+},
+"utr_015": {
+"en": "The Liberation Beech of Servaasbolwerk",
+"nl": "De bevrijdingsbeuk van het Servaasbolwerk"
+},
+"utr_016": {
+"en": "The Oriental Plane of Lepelenburg",
+"nl": "De oosterse plataan van Lepelenburg"
+},
+"utr_017": {
+"en": "The Markiezeneik of Amelisweerd",
+"nl": "De Markiezeneik van Amelisweerd"
+},
+"utr_018": {
+"en": "The Thickest Plane of the Zocherpark",
+"nl": "De dikste plataan van het Zocherpark"
+},
+"utr_019": {
+"en": "The Old Copper Beech of Servaasbolwerk",
+"nl": "De oude rode beuk van het Servaasbolwerk"
+},
+"utr_020": {
+"en": "The Oriental Plane of Van Asch van Wijckskade",
+"nl": "De oosterse plataan aan de Van Asch van Wijckskade"
+},
+"utr_021": {
+"en": "The Turkey Oaks of Geertebolwerk",
+"nl": "De moseiken van het Geertebolwerk"
+},
+"utr_022": {
+"en": "The Beech of Lucasbolwerk",
+"nl": "De beuk van het Lucasbolwerk"
+},
+"utr_023": {
+"en": "The Maple of the Memorial Beech",
+"nl": "De esdoorn bij de herdenkingsbeuk"
+},
+"utr_026": {
+"en": "The Copper Beech of the Servaasbolwerk",
+"nl": "De rode beuk van het Servaasbolwerk"
+},
+"utr_031": {
+"en": "The Old Pear of the Geertebolwerk",
+"nl": "De oude perenboom van het Geertebolwerk"
+},
+"utr_032": {
+"en": "The Black Walnut of the Tolsteegbrug",
+"nl": "De zwarte walnoot bij de Tolsteegbrug"
+},
+"utr_033": {
+"en": "The Field Maple of the Bartholomeibrug",
+"nl": "De Spaanse aak bij de Bartholomeibrug"
+},
+"utr_034": {
+"en": "The Dike Lime of Tull en 't Waal",
+"nl": "De dijklinde van Tull en 't Waal"
+},
+"utr_035": {
+"en": "The Oriental Plane of the Abraham Dolehof",
+"nl": "De oosterse plataan van de Abraham Dolehof"
+},
+"utr_036": {
+"en": "The Gnarled Plane of the Tolsteegbrug",
+"nl": "De knoestige plataan bij de Tolsteegbrug"
+},
+"utr_037": {
+"en": "The Courthouse Planes of Hamburgerstraat",
+"nl": "De gerechtshofplatanen aan de Hamburgerstraat"
+},
+"ven_001": {
+"en": "The Founding Trees of the Giardini della Biennale",
+"it": "Gli alberi originari dei Giardini della Biennale"
+},
+"ven_002": {
+"en": "The Cypresses of San Michele Cemetery",
+"it": "I cipressi del cimitero di San Michele"
+},
+"ven_003": {
+"en": "The Bcharre Cedars of San Lazzaro degli Armeni",
+"it": "I cedri di Bcharre di San Lazzaro degli Armeni"
+},
+"ven_004": {
+"en": "The Cypress Ring of San Francesco del Deserto",
+"it": "L'anello di cipressi di San Francesco del Deserto"
+},
+"ven_005": {
+"en": "The Black Poplar of the Certosa",
+"it": "Il pioppo nero della Certosa"
+},
+"ven_006": {
+"en": "The Olive Tree of San Servolo",
+"it": "L'olivo di San Servolo"
+},
+"ven_007": {
+"en": "The Garden Trees of Giardini Papadopoli",
+"it": "Gli alberi dei Giardini Papadopoli"
+},
+"ven_008": {
+"en": "The Hackberries of Villa Groggia",
+"it": "I bagolari di Villa Groggia"
+},
+"ven_009": {
+"en": "The Garden of Ca' Zenobio degli Armeni",
+"it": "Il giardino di Ca' Zenobio degli Armeni"
+},
+"ven_010": {
+"en": "Forte Marghera's Century Trees",
+"it": "Gli alberi secolari di Forte Marghera"
+},
+"ven_011": {
+"en": "The Palm of San Servolo",
+"it": "La palma di San Servolo"
+},
+"ven_012": {
+"en": "The Hackberry of the Certosa",
+"it": "Il bagolaro della Certosa"
+},
+"ver_001": {
+"en": "The Cedar of Piazza Bra",
+"it": "Il Cedro di Piazza Bra"
+},
+"ver_002": {
+"en": "The Plane Tree of Piazza Indipendenza",
+"it": "Il Platano di Piazza Indipendenza"
+},
+"ver_003": {
+"en": "The Ginkgo of Piazza Indipendenza",
+"it": "Il Ginkgo di Piazza Indipendenza"
+},
+"ver_004": {
+"en": "The Himalayan Cedar of Via Nino Bixio",
+"it": "Il Cedro dell'Himalaya di Via Nino Bixio"
+},
+"ver_005": {
+"en": "The Cypress Avenue of Giardino Giusti",
+"it": "Il Viale dei Cipressi del Giardino Giusti"
+},
+"ver_006": {
+"en": "The Yew and Laurel Wood of Giardino Giusti",
+"it": "Il Bosco di Tassi e Allori del Giardino Giusti"
+},
+"ver_007": {
+"en": "The Cedar of Villa Bersani",
+"it": "Il Cedro di Villa Bersani"
+},
+"ver_008": {
+"en": "The Historic Collection of Parco delle Colombare",
+"it": "La Collezione Storica del Parco delle Colombare"
+},
+"ver_009": {
+"en": "The Holm Oak of San Bonifacio Station",
+"it": "Il Leccio della Stazione di San Bonifacio"
+},
+"ver_010": {
+"en": "The Cedar of Piazza Indipendenza",
+"it": "Il Cedro di Piazza Indipendenza"
+},
+"ver_011": {
+"en": "The Silk Mulberry of Ca' di David",
+"it": "Il Gelso da Seta di Ca' di David"
+},
+"ver_012": {
+"en": "The Golden Tree by the Flagpoles",
+"it": "L'Albero d'Oro accanto ai Pennoni"
+},
+"vie_001": {
+"en": "The Cemetery Plane of Singerstraße",
+"de": "Die Friedhofsplatane der Singerstraße"
+},
+"vie_002": {
+"en": "The Ginkgo of the Schubert Monument",
+"de": "Der Ginkgo beim Schubert-Denkmal"
+},
+"vie_003": {
+"en": "The Chestnut Avenue of the Hauptallee",
+"de": "Die Kastanienallee der Hauptallee"
+},
+"vie_004": {
+"en": "The Ginkgo of Schönbrunn",
+"de": "Der Ginkgo von Schönbrunn"
+},
+"vie_005": {
+"en": "The Mozart-Platane",
+"de": "Die Mozart-Platane"
+},
+"vie_006": {
+"en": "The Founding Plane of Rathauspark",
+"de": "Die Gründungsplatane des Rathausparks"
+},
+"vie_007": {
+"en": "The Sisi-Platane of Volksgarten",
+"de": "Die Sisi-Platane im Volksgarten"
+},
+"vie_008": {
+"en": "The Oak of the Sulzwiese",
+"de": "Die Eiche auf der Sulzwiese"
+},
+"vie_009": {
+"en": "The Giant Sequoias of Pötzleinsdorfer Schlosspark",
+"de": "Die Riesenmammutbäume im Pötzleinsdorfer Schlosspark"
+},
+"vie_010": {
+"en": "The Twin Giants of Sternwartepark",
+"de": "Die Zwillingsriesen im Sternwartepark"
+},
+"vie_011": {
+"en": "The Lime of the Schönbornpark",
+"de": "Die Linde im Schönbornpark"
+},
+"vie_012": {
+"en": "The Plane Outside the Grey House",
+"de": "Die Platane vor dem Grauen Haus"
+},
+"vie_013": {
+"en": "The Fern-leaved Beech of the Rathauspark",
+"de": "Die Farnblättrige Buche im Rathauspark"
+},
+"vie_014": {
+"en": "The Persian Ironwood of the Grete-Rehor-Park",
+"de": "Der Persische Eisenholzbaum im Grete-Rehor-Park"
+},
+"vie_015": {
+"en": "The Caucasian Wingnut of the Stadtpark",
+"de": "Die Kaukasische Flügelnuss im Stadtpark"
+},
+"vie_016": {
+"en": "The Pagoda Tree of the Stadtpark",
+"de": "Der Japanische Schnurbaum im Stadtpark"
+},
+"vie_017": {
+"en": "The Judas Tree of the Altes AKH",
+"de": "Der Judasbaum im Alten AKH"
+},
+"vie_018": {
+"en": "The Field Elm of Burggasse",
+"de": "Die Feldulme in der Burggasse"
+},
+"vie_019": {
+"en": "The Turkish Hazels of Resselpark",
+"de": "Die Baumhaseln im Resselpark"
+},
+"vie_020": {
+"en": "The Twin Planes of Am Platz",
+"de": "Die Zwillingsplatanen am Platz"
+},
+"vie_021": {
+"en": "The Oak of Schönbrunn's Botanical Garden",
+"de": "Die Eiche im Botanischen Garten von Schönbrunn"
+},
+"vie_022": {
+"en": "The Yew of Schönbrunn's Botanical Garden",
+"de": "Die Eibe im Botanischen Garten von Schönbrunn"
+},
+"vie_023": {
+"en": "The Plane of Dr. Karl Lueger-Platz",
+"de": "Die Platane am Dr.-Karl-Lueger-Platz"
+},
+"vie_025": {
+"en": "The Oak of Grimmelshausengasse",
+"de": "Die Eiche in der Grimmelshausengasse"
+},
+"vie_026": {
+"en": "The Second Plane of Rathauspark",
+"de": "Die zweite Platane des Rathausparks"
+},
+"vie_027": {
+"en": "The Plane of Hügelgasse",
+"de": "Die Platane in der Hügelgasse"
+},
+"vie_028": {
+"en": "The Plane of Alser Straße",
+"de": "Die Platane in der Alser Straße"
+},
+"vie_029": {
+"en": "The Third Plane of Rathauspark",
+"de": "Die dritte Platane des Rathausparks"
+},
+"vie_030": {
+"en": "The Black Pine of Ebner-Eschenbach-Park",
+"de": "Die Schwarzkiefer im Ebner-Eschenbach-Park"
+},
+"vie_031": {
+"en": "The Sessile Oak of Belvedereallee",
+"de": "Die Traubeneiche an der Belvedereallee"
+},
+"vie_032": {
+"en": "The Elder Kugeltrompetenbaum of Schrankgasse",
+"de": "Der ältere Kugeltrompetenbaum der Schrankgasse"
+},
+"vie_033": {
+"en": "The Younger Kugeltrompetenbaum of Schrankgasse",
+"de": "Der jüngere Kugeltrompetenbaum der Schrankgasse"
+},
+"vie_034": {
+"en": "The Wertheimsteinpark Lime",
+"de": "Die Sommerlinde im Wertheimsteinpark"
+},
+"vie_035": {
+"en": "The Wertheimsteinpark Turkish Hazel",
+"de": "Die Baumhasel im Wertheimsteinpark"
+},
+"vie_036": {
+"en": "The Wertheimsteinpark Service Tree",
+"de": "Der Speierling im Wertheimsteinpark"
+},
+"vie_037": {
+"en": "The Alois-Drasche-Park Beech",
+"de": "Die Rotbuche im Alois-Drasche-Park"
+},
+"vie_038": {
+"en": "The Waldmüllerpark Wingnuts",
+"de": "Die Flügelnüsse im Waldmüllerpark"
+},
+"vie_039": {
+"en": "The Heiligenstädter Park Lime",
+"de": "Die Winterlinde im Heiligenstädter Park"
+},
+"vie_040": {
+"en": "The Wertheimsteinpark Copper Beech",
+"de": "Die Blutbuche im Wertheimsteinpark"
+},
+"vie_041": {
+"en": "The Max-Patat-Weg Plane",
+"de": "Die Platane am Max-Patat-Weg"
+},
+"vie_042": {
+"en": "The Währinger Park Oak",
+"de": "Die Eiche im Währinger Park"
+},
+"vie_043": {
+"en": "The Lombardy Poplar of Franz-Josefs-Bahnhof",
+"de": "Die Pyramidenpappel am Franz-Josefs-Bahnhof"
+},
+"vie_044": {
+"en": "The Silver Poplars of Freiligrathpark",
+"de": "Die Silberpappeln im Freiligrathpark"
+},
+"vie_045": {
+"en": "The Theodor-Körner-Park Oak",
+"de": "Die Eiche im Theodor-Körner-Park"
+},
+"vie_046": {
+"en": "The Venediger-Au-Park Plane",
+"de": "Die Platane im Venediger-Au-Park"
+},
+"vie_047": {
+"en": "The Bruno-Morpurgo-Park Weeping Willow",
+"de": "Die Trauerweide im Bruno-Morpurgo-Park"
+},
+"vie_048": {
+"en": "The Hugo-Pepper-Park Wingnut",
+"de": "Die Flügelnuss im Hugo-Pepper-Park"
+},
+"vie_049": {
+"en": "The Maurer Schubertpark Lime",
+"de": "Die Linde im Maurer Schubertpark"
+},
+"vie_050": {
+"en": "The Münchenstraße Park Ash",
+"de": "Die Esche in der Parkanlage Münchenstraße"
+},
+"vie_051": {
+"en": "The Märzpark Lombardy Poplar",
+"de": "Die Pyramidenpappeln im Märzpark"
+},
+"vie_052": {
+"en": "The Hafenzufahrtsstraße Black Poplar",
+"de": "Die Schwarzpappel an der Hafenzufahrtsstraße"
+},
+"vie_053": {
+"en": "The Haidestraße Black Poplar",
+"de": "Die Schwarzpappel an der Haidestraße"
+},
+"vie_054": {
+"en": "The Oberlaa Caucasian Wingnut",
+"de": "Die Kaukasische Flügelnuss in Oberlaa"
+},
+"vie_055": {
+"en": "The Türkisgasse Poplar",
+"de": "Die Pappel in der Türkisgasse"
+},
+"vie_056": {
+"en": "The Oberlaa Horse Chestnut",
+"de": "Die Rosskastanie in Oberlaa"
+},
+"vie_057": {
+"en": "The Traklgasse Plane",
+"de": "Die Platane in der Traklgasse"
+},
+"vie_058": {
+"en": "The Strassergasse Oak",
+"de": "Die Eiche in der Strassergasse"
+},
+"vie_059": {
+"en": "The Black Poplar of the Prater",
+"de": "Die Schwarzpappel im Prater"
+},
+"vie_063": {
+"en": "The Two-Stemmed Plane near Ebner-Eschenbach-Park",
+"de": "Die zweistämmige Platane beim Ebner-Eschenbach-Park"
+},
+"vlc_001": {
+"en": "El Titan, the Ficus of the Parterre",
+"es": "El Titán, el ficus del Parterre"
+},
+"vlc_002": {
+"en": "The Olive Tree of La Rambleta",
+"es": "El olivo de La Rambleta"
+},
+"vlc_003": {
+"en": "The Ginkgo of Jardín de Monforte",
+"es": "El ginkgo del Jardín de Monforte"
+},
+"vlc_004": {
+"en": "The Ficus of the Countess of Ripalda",
+"es": "El ficus de la condesa de Ripalda"
+},
+"vlc_005": {
+"en": "The Holm Oak of Avenida de Aragon",
+"es": "La encina de la Avenida de Aragón"
+},
+"vlc_007": {
+"en": "La Mas Delgada del Paseo",
+"es": "La Más Delgada del Paseo"
+},
+"vlc_008": {
+"en": "The Palm of Vicente Peris",
+"es": "La palmera de Vicente Peris"
+},
+"vlc_009": {
+"en": "The Eucalyptus of Benimamet",
+"es": "El eucalipto de Benimàmet"
+},
+"vlc_010": {
+"en": "The Kashmir Cypress of the Botanical Garden",
+"es": "El ciprés de Cachemira del Jardí Botànic"
+},
+"vlc_011": {
+"en": "The Ficus of Plaza Centenar de la Ploma",
+"es": "El ficus de la Plaza Centenar de la Ploma"
+},
+"vlc_013": {
+"en": "The Ficus of the Alameditas de Serranos",
+"es": "El ficus de las Alameditas de Serranos"
+},
+"vlc_014": {
+"en": "The First Ficus of the Glorieta",
+"es": "El primer ficus de la Glorieta"
+},
+"vlc_015": {
+"en": "The Caucasian Elm of the Botanic Garden",
+"es": "El olmo del Cáucaso del Jardí Botànic"
+},
+"vlc_016": {
+"en": "The Palm of the Palacio de Pineda",
+"es": "La palmera del Palacio de Pineda"
+},
+"vlc_017": {
+"en": "The Bottle Tree of the Botanic Garden",
+"es": "El palo borracho del Jardí Botànic"
+},
+"vlc_018": {
+"en": "The Virginia Oak of the Botanic Garden",
+"es": "El roble de Virginia del Jardí Botànic"
+},
+"vlc_019": {
+"en": "The Plane Tree of the Botanic Garden",
+"es": "El plátano del Jardí Botànic"
+},
+"vlc_020": {
+"en": "The Cretan Pine of the Botanic Garden",
+"es": "El pino de Creta del Jardí Botànic"
+},
+"vlc_021": {
+"en": "The Hartwiss Oak of the Botanic Garden",
+"es": "El roble de Hartwiss del Jardí Botànic"
+},
+"vlc_022": {
+"en": "The Australian Pine of the Botanic Garden",
+"es": "El pino australiano del Jardí Botànic"
+},
+"vlc_023": {
+"en": "The Second Ficus of the Glorieta",
+"es": "El segundo ficus de la Glorieta"
+},
+"vlc_024": {
+"en": "The Third Ficus of the Glorieta",
+"es": "El tercer ficus de la Glorieta"
+},
+"vlc_025": {
+"en": "The Mexican White Oak of the Botanic Garden",
+"es": "El roble blanco mexicano del Jardí Botànic"
+},
+"vlc_027": {
+"en": "The Second Bottle Tree of the Botanic Garden",
+"es": "El Segundo Árbol Botella del Jardín Botánico"
+},
+"vlc_028": {
+"en": "The Pecan of the Botanic Garden",
+"es": "El Pacano del Jardín Botánico"
+},
+"vlc_029": {
+"en": "The Persimmon of the Botanic Garden",
+"es": "El Caquí de Virginia del Jardín Botánico"
+},
+"vlc_030": {
+"en": "The Norfolk Pine of Vila de Sant Josep",
+"es": "La araucaria de Norfolk de la Vila de Sant Josep"
+},
+"vlc_031": {
+"en": "The Canary Palm of Gran Via",
+"es": "La palmera canaria de la Gran Vía"
+},
+"vlc_032": {
+"en": "The Fig of the Hort de les Camelies",
+"es": "El ficus del Hort de les Camelies"
+},
+"vno_001": {
+"en": "Chene de Venon",
+"fr": "Le Chêne de Venon"
+},
+"yab_001": {
+"en": "Tarumi-no-Ozakura",
+"ja": "樽見の大桜"
+},
+"yab_002": {
+"en": "Takinoya no Hidarimakigaya",
+"ja": "建屋のヒダリマキガヤ"
+},
+"yab_003": {
+"en": "Yashiro-no-Okeyaki",
+"ja": "八代の大ケヤキ"
+},
+"yab_004": {
+"en": "Kuchioya no O-Abemaki",
+"ja": "口大屋の大アベマキ"
+},
+"yak_001": {
+"en": "Jomon Sugi",
+"ja": "縄文杉"
+},
+"yak_002": {
+"en": "Daio-sugi (Yakushima)",
+"ja": "大王杉（屋久島）"
+},
+"yak_003": {
+"en": "Hahakosugi, the Mother and Child Cedar",
+"ja": "母子杉"
+},
+"yak_004": {
+"en": "The Nakama Banyan Gate",
+"ja": "中間ガジュマルの門"
+},
+"zur_001": {
+"en": "The 1780 Planes of Platzspitz",
+"de": "Die Platanen von 1780 am Platzspitz"
+},
+"zur_002": {
+"en": "Alfred Escher's Giant Sequoia",
+"de": "Alfred Eschers Mammutbaum"
+},
+"zur_003": {
+"en": "The Lindens of Lindenhof",
+"de": "Die Linden vom Lindenhof"
+},
+"zur_004": {
+"en": "The Mammutbaum of Hohlstrasse",
+"de": "Der Mammutbaum an der Hohlstrasse"
+},
+"zur_005": {
+"en": "The Giant Thuja of Belvoirpark",
+"de": "Der Riesen-Lebensbaum im Belvoirpark"
+},
+"zur_006": {
+"en": "The Black Walnut of Belvoirpark",
+"de": "Die Schwarznuss im Belvoirpark"
+},
+"zur_007": {
+"en": "The Caucasian Wingnut of Rieterpark",
+"de": "Die Kaukasische Flügelnuss im Rieterpark"
+},
+"zur_008": {
+"en": "The Wesendonck Beeches of Rieterpark",
+"de": "Die Wesendonck-Buchen im Rieterpark"
+},
+"zur_009": {
+"en": "The Copper Beech of Zürichhorn",
+"de": "Die Blutbuche am Zürichhorn"
+},
+"zur_010": {
+"en": "The Oak Group of the Arboretum",
+"de": "Die Eichengruppe im Arboretum"
+},
+"zur_011": {
+"en": "The Wych Elm of Klingenanlage",
+"de": "Die Bergulme in der Klingenanlage"
+},
+"zur_012": {
+"en": "The Atlas Cedar of Seeburgpark",
+"de": "Die Atlaszeder im Seeburgpark"
+}
+}

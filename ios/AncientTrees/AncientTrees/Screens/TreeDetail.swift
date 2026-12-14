@@ -524,8 +524,8 @@ struct TreeDetail: View {
             // a 404. It gets a share button the day these get a page.
             if mine == nil {
                     ShareTo(url: URL(string: "https://ancienttrees.app" + tree.url)!,
-                        subject: tree.name,
-                        message: "\(tree.name), \(tree.city).",
+                        subject: tree.shownName,
+                        message: "\(tree.shownName), \(tree.city).",
                         label: String(localized: "Share this tree"), from: "tree")
                 // THE SAME ELLIPSIS ON OUR TREES (Hidde, 2026-08-26: "we hadden
                 // daar rechtsboven drie puntjes bedacht waar je eigenlijk alle
@@ -639,16 +639,16 @@ struct TreeDetail: View {
         .fullScreenCover(isPresented: $showingPhoto) {
             if let p = tree.photo {
                 PhotoViewer(photo: p, photos: tree.shots, startAt: photoAt,
-                            title: tree.name, isPresented: $showingPhoto, authors: photoAuthors,
+                            title: tree.shownName, isPresented: $showingPhoto, authors: photoAuthors,
                             // Only where the tree has a page (the toolbar's rule).
                             shareURL: mine == nil ? URL(string: "https://ancienttrees.app" + tree.url) : nil,
-                            shareMessage: "\(tree.name), \(tree.city).",
+                            shareMessage: "\(tree.shownName), \(tree.city).",
                             // Back on the page at the picture you closed on.
                             onPage: { i in if tree.shots.indices.contains(i) { shotAt = i } })
             }
         }
         .fullScreenCover(item: $viewingOwn) { s in
-            PhotoViewer(title: tree.name,
+            PhotoViewer(title: tree.shownName,
                         isPresented: Binding(get: { viewingOwn != nil },
                                              set: { if !$0 { viewingOwn = nil } }),
                         local: sightings.image(s),
@@ -676,7 +676,7 @@ struct TreeDetail: View {
         }
         .sheet(isPresented: $removing) {
             BrandSheet(
-                title: String(localized: "Remove \(tree.name) from your trees?"),
+                title: String(localized: "Remove \(tree.shownName) from your trees?"),
                 message: String(localized: "Your photograph goes with it. Anything you already sent us stays with us."),
                 buttons: [
                     .destructive(String(localized: "Remove"), id: "remove-mine-confirm") {
@@ -1257,8 +1257,8 @@ struct TreeDetail: View {
                 // The link is the tree's page, which now carries their picture.
                 if shots.first?.status == .published,
                    let url = Shared.page(tree.url, from: "your_photo") {
-                    ShareLink(item: url, subject: Text(tree.name),
-                              message: Text("My photo of \(tree.name) in \(tree.city) is on Ancient Trees.")) {
+                    ShareLink(item: url, subject: Text(tree.shownName),
+                              message: Text("My photo of \(tree.shownName) in \(tree.city) is on Ancient Trees.")) {
                         Label("Share your photo", systemImage: "square.and.arrow.up")
                     }
                     .buttonStyle(SheetButtonStyle(kind: .secondary))
@@ -1276,7 +1276,7 @@ struct TreeDetail: View {
             // "I'M NOT SURE WHICH" (Hidde, 2026-12-01; Android's DraftTree): no
             // name to give, so the title says what this is and the shortlist
             // stands where the place line would.
-            Text(isUnsure ? String(localized: "Not sure which") : translation.shown(tree.name))
+            Text(isUnsure ? String(localized: "Not sure which") : (tree.titles?[SpeciesShown.language] != nil ? tree.shownName : translation.shown(tree.name)))
                 .font(.brand(30, .bold, relativeTo: .largeTitle))
                 .foregroundStyle(Brand.ink)
             if isUnsure { unsureCard } else { summaryLine }
@@ -1306,7 +1306,7 @@ struct TreeDetail: View {
                     .frame(width: 36, height: 36)
                     .background(Brand.surfaceMuted)
                     .clipShape(.rect(cornerRadius: 8))
-                    Text(t.name)
+                    Text(t.shownName)
                         .font(.brand(15, .bold)).foregroundStyle(Brand.ink)
                         .lineLimit(2)
                 }
@@ -2144,7 +2144,7 @@ struct TreeDetail: View {
             let first = Tree.firstAgeClause(of: raw)
             return first.isEmpty ? raw : first
         } ?? ""
-        return [tree.name, age, tree.story, tree.howToRecognise, tree.access, tree.transport]
+        return [tree.titles?[SpeciesShown.language] != nil ? "" : tree.name, age, tree.story, tree.howToRecognise, tree.access, tree.transport]
     }
 
     /// The line Google Maps draws under a translated review: who translated
@@ -2517,7 +2517,7 @@ struct TreeDetail: View {
                 await notes.load(tree: tree.id, near: [], token: await account.freshToken())
             }
             .sheet(isPresented: $writingNote) {
-                BrandSheet(title: String(localized: "A note for the next visitor"), message: tree.name,
+                BrandSheet(title: String(localized: "A note for the next visitor"), message: tree.shownName,
                            buttons: noteSheetButtons,
                            footnote: noteFailed ? String(localized: "That did not go through. Try again in a moment.") : nil,
                            extra: { noteFields })
@@ -3007,7 +3007,7 @@ struct TreeDetail: View {
             } else {
             HStack(spacing: 0) {
                 ShareLink(item: Shared.tag(URL(string: "https://ancienttrees.app" + tree.url)!, from: "tree"),
-                          subject: Text(tree.name), message: Text("\(tree.name), \(tree.city).")) {
+                          subject: Text(tree.shownName), message: Text("\(tree.shownName), \(tree.city).")) {
                     Image(systemName: "square.and.arrow.up")
                         .font(.system(size: 17, weight: .semibold))
                         .frame(width: 44, height: 44)
@@ -3225,7 +3225,7 @@ struct TreeDetail: View {
     @ViewBuilder private var collectChoice: some View {
         BrandSheet(
                 icon: collected ? "checkmark.seal" : "camera",
-                title: collected ? String(localized: "You collected \(tree.name)") : String(localized: "Collect \(tree.name)"),
+                title: collected ? String(localized: "You collected \(tree.shownName)") : String(localized: "Collect \(tree.shownName)"),
                 message: collected ? collectedOn : String(localized: "Take a photograph to add it to your trees."),
                 buttons: [
                     .primary(String(localized: "Take a photograph"), "camera", id: "collect-with-photo") { startPhoto(.camera) },

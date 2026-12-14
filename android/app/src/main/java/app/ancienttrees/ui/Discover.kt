@@ -107,6 +107,7 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import app.ancienttrees.R
+import app.ancienttrees.feed.shownName
 import app.ancienttrees.feed.SpeciesShown
 import app.ancienttrees.account.AmbassadorAsk
 import app.ancienttrees.account.NewFromVisitors
@@ -509,7 +510,7 @@ private fun LazyListScope.discoverContent(
                             Tile(tree, tree.city, Modifier.width(TILE_WIDTH).testTag("visitor-tile"), shot = shot, saveable = true) { TreeSource.mark("discover/visitors"); act.openTree(tree) }
                             // The tree's name, then who and when (Home.swift, 2026-11-20).
                             Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
-                                VisitorTitle(tree.name, TILE_WIDTH, Modifier.height(36.dp).clickable { TreeSource.mark("discover/visitors"); act.openTree(tree) })
+                                VisitorTitle(tree.shownName, TILE_WIDTH, Modifier.height(36.dp).clickable { TreeSource.mark("discover/visitors"); act.openTree(tree) })
                                 VisitorLine(row, TILE_WIDTH, openVisitor)
                             }
                         }
@@ -723,7 +724,7 @@ private fun TrendRow(rank: Int, t: Tree, onOpen: () -> Unit) {
             // standard one).
             val large = androidx.compose.ui.platform.LocalDensity.current.fontScale >= 1.3f
             Column(verticalArrangement = Arrangement.spacedBy(2.dp), modifier = Modifier.weight(1f)) {
-                Text(t.name, fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 16.sp, color = brand.ink,
+                Text(t.shownName, fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 16.sp, color = brand.ink,
                     maxLines = if (large) 3 else 1, overflow = TextOverflow.Ellipsis)
                 Text(t.city, fontSize = 15.sp, color = brand.inkSoft, maxLines = if (large) 2 else 1, overflow = TextOverflow.Ellipsis)
             }
@@ -733,7 +734,7 @@ private fun TrendRow(rank: Int, t: Tree, onOpen: () -> Unit) {
         // dots hang into the gap beside the column. Was 32 wide inside the column,
         // 14 left of the iPhone's dots (android_spacing, night QA 2026-12-08).
         Box(Modifier.width(24.dp).wrapContentWidth(Alignment.Start, unbounded = true)) {
-            val more = stringResource(R.string.trending_more, t.name)
+            val more = stringResource(R.string.trending_more, t.shownName)
             Box(
                 contentAlignment = Alignment.Center,
                 modifier = Modifier.size(width = 44.dp, height = 44.dp)
@@ -758,7 +759,7 @@ private fun TrendRow(rank: Int, t: Tree, onOpen: () -> Unit) {
                                 "utm_source=share&utm_medium=app&utm_campaign=trending"
                             val send = Intent(Intent.ACTION_SEND).apply {
                                 type = "text/plain"
-                                putExtra(Intent.EXTRA_SUBJECT, t.name)
+                                putExtra(Intent.EXTRA_SUBJECT, t.shownName)
                                 putExtra(Intent.EXTRA_TEXT, link)
                             }
                             context.startActivity(Intent.createChooser(send, null))
@@ -912,7 +913,7 @@ private fun Tile(tree: Tree, tag: String, modifier: Modifier = Modifier, shot: a
             RemoteImage(p.card, null, Modifier.fillMaxSize())
         } else {
             Text(
-                tree.name,
+                tree.shownName,
                 fontFamily = BrandFace,
                 fontWeight = FontWeight.Bold,
                 fontSize = 12.sp,

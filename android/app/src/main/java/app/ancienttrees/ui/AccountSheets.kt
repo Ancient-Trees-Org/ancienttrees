@@ -56,6 +56,7 @@ import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import app.ancienttrees.R
+import app.ancienttrees.feed.shownName
 import app.ancienttrees.feed.SpeciesShown
 import app.ancienttrees.feed.shownCommonName
 import app.ancienttrees.account.Account
@@ -144,11 +145,11 @@ fun AccountSheet(
                                 modifier = Modifier.fillMaxWidth().clickable { onOpen(t) }.padding(vertical = 8.dp),
                             ) {
                                 t.photo?.let { p ->
-                                    RemoteImage(p.card, t.name, Modifier.size(52.dp).clip(RoundedCornerShape(10.dp)))
+                                    RemoteImage(p.card, t.shownName, Modifier.size(52.dp).clip(RoundedCornerShape(10.dp)))
                                     Spacer(Modifier.size(12.dp))
                                 }
                                 Column(Modifier.weight(1f)) {
-                                    Text(t.name, fontFamily = BrandFace, fontWeight = FontWeight.Bold, maxLines = 1,
+                                    Text(t.shownName, fontFamily = BrandFace, fontWeight = FontWeight.Bold, maxLines = 1,
                                         overflow = TextOverflow.Ellipsis)
                                     Text("${t.shownCommonName} \u00B7 ${t.city}", style = MaterialTheme.typography.bodySmall,
                                         color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 1,

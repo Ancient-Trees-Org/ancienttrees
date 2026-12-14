@@ -93,6 +93,7 @@ import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import app.ancienttrees.R
+import app.ancienttrees.feed.shownName
 import app.ancienttrees.feed.SpeciesShown
 import app.ancienttrees.account.Collector
 import app.ancienttrees.feed.Catalogue
@@ -635,7 +636,7 @@ private fun UnsureCard(among: List<Tree>) {
                     if (p != null) RemoteImage(p.card, null, Modifier.fillMaxSize()) else SpeciesMark(t.commonName, brand.moss, Modifier.fillMaxSize())
                 }
                 Spacer(Modifier.width(10.dp))
-                Text(t.name, fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 15.sp, color = brand.ink, maxLines = 2)
+                Text(t.shownName, fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 15.sp, color = brand.ink, maxLines = 2)
             }
         }
     }

@@ -60,7 +60,7 @@ struct TreeMapPage: View {
                 spanMeters: 600,
                 selected: $selected)
             .ignoresSafeArea(edges: .bottom)
-            .navigationTitle(tree.name)
+            .navigationTitle(tree.shownName)
             .navigationBarTitleDisplayMode(.inline)
             .accessibilityIdentifier("tree-map-page")
             .toolbar {

@@ -60,6 +60,8 @@ data class Photo(
 data class Tree(
     val id: String,
     val name: String,
+    /** The title in the app's languages where we have one (lib/tree-titles.ts); screens print [shownName]. */
+    val titles: Map<String, String> = emptyMap(),
     val species: String,
     val age: String?,
     val ageShort: String?,

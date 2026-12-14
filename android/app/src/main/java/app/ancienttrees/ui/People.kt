@@ -77,6 +77,7 @@ import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import app.ancienttrees.R
+import app.ancienttrees.feed.shownName
 import app.ancienttrees.feed.Photo
 import app.ancienttrees.account.Account
 import app.ancienttrees.account.DemoPeople
@@ -931,7 +932,7 @@ private fun GridTile(t: Tree, approved: Boolean, modifier: Modifier, onOpen: () 
     ) {
         val photo = t.photo
         if (photo != null) RemoteImage(photo.card, null, Modifier.fillMaxSize())
-        else Text(t.name, fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 12.sp, color = brand.inkSoft,
+        else Text(t.shownName, fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 12.sp, color = brand.inkSoft,
             textAlign = TextAlign.Center, maxLines = 4, modifier = Modifier.align(Alignment.Center).padding(8.dp))
         if (t.city.isNotEmpty()) TagPill(t.city, Modifier.align(Alignment.BottomStart).padding(6.dp))
         if (approved) FirstFindPill(Modifier.align(Alignment.TopStart).padding(6.dp))

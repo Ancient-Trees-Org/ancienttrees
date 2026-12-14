@@ -128,6 +128,13 @@ object SpeciesShown {
 /** The species as a screen prints it (SpeciesShown). Never a key: group, filter and save by commonName. */
 val Tree.shownCommonName: String get() = SpeciesShown.name(commonName)
 
+/** The title in the app's language where we have one ("De eik van Baarn"), else as
+ *  written. Never a key: search, share links and sorting by id stay on [Tree.name]. */
+val Tree.shownName: String get() = shownName(SpeciesShown.language)
+
+fun Tree.shownName(language: String): String =
+    if (language == "en") name else titles[language]?.takeIf { it.isNotBlank() } ?: name
+
 /**
  * The species among [commons] a query finds, best kind of hit first, then the one
  * with the most trees, then their own order. "oak" put Adriatic and Aleppo Oak

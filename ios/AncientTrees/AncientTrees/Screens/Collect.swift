@@ -748,7 +748,7 @@ struct CollectView: View {
                         case .tree(let t, _):
                             SheetLink(route: .tree(t.id)) { CollectedTile(kind: .ours(t), city: t.city, ownShot: shots[t.id], approved: approvedIds.contains(t.id)).clipShape(Self.tileShape) }
                                 .accessibilityIdentifier("tree-card")
-                                .accessibilityLabel(approvedIds.contains(t.id) ? "\(t.name), First find" : t.name)
+                                .accessibilityLabel(approvedIds.contains(t.id) ? "\(t.shownName), First find" : t.shownName)
                         }
                     }
                 }
@@ -773,7 +773,7 @@ struct CollectView: View {
                     ForEach(list) { t in
                         SheetLink(route: .tree(t.id)) { CollectedTile(kind: .ours(t), city: t.city, ownShot: wantShots[t.id]).clipShape(Self.tileShape) }
                             .accessibilityIdentifier("tree-card")
-                            .accessibilityLabel(t.name)
+                            .accessibilityLabel(t.shownName)
                             // THE FILLED BOOKMARK, top right as on every card
                             // (Hidde, 2026-11-29: "Ja, bouw optie 1"; AllTrails'
                             // filled save and Airbnb's heart take a card off a

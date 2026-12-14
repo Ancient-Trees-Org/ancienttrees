@@ -283,7 +283,7 @@ struct PersonProfileView: View {
                                     .clipShape(Self.tileShape)
                             }
                             .accessibilityIdentifier("tree-card")
-                            .accessibilityLabel(approved.contains(t.id) ? "\(t.name), First find" : t.name)
+                            .accessibilityLabel(approved.contains(t.id) ? "\(t.shownName), First find" : t.shownName)
                         }
                     case .own(let o):
                         if let id = o.uuid {

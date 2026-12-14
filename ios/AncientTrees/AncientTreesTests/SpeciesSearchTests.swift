@@ -107,4 +107,20 @@ final class SpeciesSearchTests: XCTestCase {
         let feed = try! JSONDecoder().decode(SpeciesFeed.self, from: Data(json.utf8))
         XCTAssertNil(feed.names)
     }
+
+    // Our titles are descriptions, so a Dutch phone reads its own (Hidde, 2026-12-14).
+    func testADutchPhonePrintsOurDutchTitle() throws {
+        let json = """
+        {"id":"baa_001","name":"The Oak of Baarn","titles":{"nl":"De eik van Baarn"},
+         "species":"Pedunculate Oak (Quercus robur)","age":null,"age_min":null,"age_max":null,
+         "lat":52.2,"lng":5.3,"city":"Baarn","city_slug":"baarn","country":"Netherlands",
+         "neighbourhood":null,"access":"","transport":null,"precision":"confirmed","best_time":null,
+         "peak":null,"story":"","how_to_recognise":null,"url":"","photo":null}
+        """
+        let t = try JSONDecoder().decode(Tree.self, from: Data(json.utf8))
+        XCTAssertEqual(t.shownName(in: "nl"), "De eik van Baarn")
+        XCTAssertEqual(t.shownName(in: "en"), "The Oak of Baarn")
+        XCTAssertEqual(t.shownName(in: "de"), "The Oak of Baarn")
+        XCTAssertEqual(t.name, "The Oak of Baarn")
+    }
 }

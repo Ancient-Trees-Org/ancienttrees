@@ -45,7 +45,7 @@ struct MergeChooser: View {
                     ForEach(rows) { t in
                         Button { confirming = t } label: {
                             VStack(alignment: .leading, spacing: 2) {
-                                Text(t.name).foregroundStyle(Brand.ink)
+                                Text(t.shownName).foregroundStyle(Brand.ink)
                                 Text(CollectSheet.candidateLabel(species: t.shownCommonName,
                                                                  metres: metres(t)))
                                     .font(.footnote).foregroundStyle(Brand.inkSoft)
@@ -80,7 +80,7 @@ struct MergeChooser: View {
             .sheet(item: $confirming) { t in
                 BrandSheet(
                     icon: "arrow.triangle.merge",
-                    title: String(localized: "Merge into \(t.name)?"),
+                    title: String(localized: "Merge into \(t.shownName)?"),
                     message: String(localized: "Your photos move to its page, and this copy leaves your trees."),
                     buttons: [
                         .primary(String(localized: "Merge trees"), id: "merge-confirm") {

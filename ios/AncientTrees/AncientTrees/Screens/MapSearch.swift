@@ -331,7 +331,7 @@ struct MapSearch: View {
         if !near.isEmpty {
             head("Near you")
             ForEach(near) { t in
-                row(t.name, "\(t.shownCommonName) · \(t.city)", "tree") { pick(.tree(t)) }
+                row(t.shownName, "\(t.shownCommonName) · \(t.city)", "tree") { pick(.tree(t)) }
             }
         }
         head("Places worth a trip")
@@ -389,7 +389,7 @@ struct MapSearch: View {
         if showTrees && !r.trees.isEmpty {
             if lane == .top { head("Trees") }
             ForEach(r.trees) { t in
-                row(t.name, "\(t.shownCommonName) · \(t.city)", "tree") { pick(.tree(t)) }
+                row(t.shownName, "\(t.shownCommonName) · \(t.city)", "tree") { pick(.tree(t)) }
                     .accessibilityIdentifier("search-result-tree")
             }
         }
@@ -451,7 +451,7 @@ struct MapSearch: View {
         if let n = EmptyPlace.nearest(in: catalogue, lat: top.lat, lng: top.lng) {
             head("Nearest tree")
             Button { pick(.tree(n.tree)) } label: {
-                EmptyPlaceRow(name: n.tree.name,
+                EmptyPlaceRow(name: n.tree.shownName,
                               sub: String(localized: "\(EmptyPlace.distance(n.km, units.unit)) from \(top.name) · \(n.tree.city)"),
                               icon: "tree")
             }
@@ -628,7 +628,7 @@ struct MapSearch: View {
                 return RecentRow(entry: e, name: SpeciesShown.name(e.ref), sub: speciesSub(e.ref), hit: .species(e.ref))
             case "tree":
                 guard let t = catalogue.tree(e.ref) else { return nil }
-                return RecentRow(entry: e, name: t.name, sub: Text("\(t.shownCommonName) · \(t.city)"), hit: .tree(t))
+                return RecentRow(entry: e, name: t.shownName, sub: Text("\(t.shownCommonName) · \(t.city)"), hit: .tree(t))
             case "place":
                 let p = e.ref.split(separator: ",").compactMap { Double($0) }
                 guard p.count == 2 else { return nil }
@@ -857,7 +857,8 @@ struct MapSearch: View {
                 (name: $0.key, count: $0.value.count, cities: Set($0.value.map(\.citySlug)).count)
             }
             .sorted { $0.count > $1.count }
-            foldedNames = catalogue.trees.map { (tree: $0, folded: MapSearch.fold($0.name)) }
+            // Both titles: a Dutch phone finds "De eik van Baarn" by either.
+            foldedNames = catalogue.trees.map { t in (tree: t, folded: MapSearch.fold(t.shownName == t.name ? t.name : t.name + " " + t.shownName)) }
             species = catalogue.speciesByTreeCount()
         }
 

@@ -31,6 +31,7 @@ import { readerSeen } from "./reader-edits";
 import { BASE_URL } from "./schema";
 import { latinRanges } from "./latin";
 import { highlightRanks } from "./highlights";
+import { treeTitles } from "./tree-titles";
 
 /** The feed is read by an app on somebody's phone, which has no page to
  * resolve a relative path against. thumbUrl() returns "/photos/..." for the
@@ -53,6 +54,8 @@ export const FEED_LICENCE =
 export interface FeedTree {
   id: string;
   name: string;
+  /** The title in the app's languages, where we have one for this exact English title (lib/tree-titles). */
+  titles?: Record<string, string>;
   species: string | null;
   age: string | null;
   /// Numeric bounds where the city file has them: the app sorts an
@@ -176,6 +179,7 @@ export function feedTrees(cities: CityEntry[]): FeedTree[] {
       out.push({
         id: t.id,
         name: t.name,
+        ...(treeTitles(t.id, t.name) ? { titles: treeTitles(t.id, t.name)! } : {}),
         species: t.species ?? null,
         age: t.age_estimate ?? null,
         age_min: (t as any).age_min ?? null,

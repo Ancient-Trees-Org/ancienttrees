@@ -140,6 +140,8 @@ public struct Peak: Codable, Hashable, Sendable {
 public struct Tree: Codable, Identifiable, Hashable, Sendable {
     public let id: String
     public let name: String
+    /// The title in the app's languages where we have one (lib/tree-titles.ts); screens print `shownName`.
+    public var titles: [String: String]? = nil
     public let species: String
     public let age: String?
     /// Numeric bounds, where a city file has them. 1,159 of 1,406 trees do.
@@ -295,7 +297,7 @@ public struct Tree: Codable, Identifiable, Hashable, Sendable {
     }
 
     enum CodingKeys: String, CodingKey {
-        case id, name, species, age, lat, lng, city, country
+        case id, name, titles, species, age, lat, lng, city, country
         case neighbourhoodRaw = "neighbourhood"
         case transportRaw = "transport"
         case ageMin = "age_min"

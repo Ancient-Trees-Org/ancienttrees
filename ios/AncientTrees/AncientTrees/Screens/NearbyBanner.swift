@@ -34,7 +34,7 @@ struct NearbyBanner: View {
                         }
                         .clipShape(.rect(cornerRadius: 12))
                     VStack(alignment: .leading, spacing: 1) {
-                        Text("You are \(meters) m from \(tree.name)")
+                        Text("You are \(meters) m from \(tree.shownName)")
                             .font(.subheadline.weight(.semibold))
                             .foregroundStyle(Brand.ink)
                             .lineLimit(2)

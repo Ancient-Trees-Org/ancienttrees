@@ -60,7 +60,7 @@ struct CollectedTile: View {
             } else if let url = (shot ?? t.photo)?.card {
                 TreePhoto(url: url) { Brand.surfaceMuted }
             } else {
-                named(t.name)
+                named(t.shownName)
             }
         case .mine(let s):
             if s.photo != nil {

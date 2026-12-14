@@ -45,6 +45,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import app.ancienttrees.R
+import app.ancienttrees.feed.shownName
 import app.ancienttrees.feed.Catalogue
 import app.ancienttrees.feed.Here
 import app.ancienttrees.feed.Precision
@@ -101,7 +102,7 @@ fun NearbyBanner(shown: Nearby?, onItsPage: Boolean, open: () -> Unit, dismiss: 
                 }
                 Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(1.dp)) {
                     Text(
-                        stringResource(R.string.nearby_title, n.meters, n.tree.name),
+                        stringResource(R.string.nearby_title, n.meters, n.tree.shownName),
                         fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = brand.ink, maxLines = 2,
                     )
                     Text(

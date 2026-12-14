@@ -32,6 +32,7 @@ import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import app.ancienttrees.R
+import app.ancienttrees.feed.shownName
 import app.ancienttrees.feed.Catalogue
 import app.ancienttrees.feed.Here
 import app.ancienttrees.feed.Tree
@@ -50,7 +51,7 @@ fun TreeMapPage(tree: Tree, catalogue: Catalogue, onBack: () -> Unit, onOpen: (T
     }
     val opening = remember(tree.id) { MoveRequest(1L, boxAround(tree.lat, tree.lng, 600.0)) }
     Column(Modifier.fillMaxSize().background(brand.ground).testTag("tree-map-page")) {
-        PushedBar(tree.name, onBack) {
+        PushedBar(tree.shownName, onBack) {
             Box(
                 contentAlignment = Alignment.Center,
                 modifier = Modifier

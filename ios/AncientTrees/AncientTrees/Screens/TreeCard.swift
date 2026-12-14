@@ -71,7 +71,7 @@ struct TreeCard: View {
             }
             if showText {
                 VStack(alignment: .leading, spacing: 5) {
-                    Text(tree.name).font(.cardTitle).foregroundStyle(Brand.ink)
+                    Text(tree.shownName).font(.cardTitle).foregroundStyle(Brand.ink)
                         .lineLimit(uniformTitle ? 2 : 3, reservesSpace: uniformTitle)
                     meta
                 }

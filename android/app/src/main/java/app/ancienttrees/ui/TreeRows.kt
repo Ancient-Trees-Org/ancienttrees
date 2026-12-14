@@ -48,6 +48,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.res.stringResource
 import app.ancienttrees.R
+import app.ancienttrees.feed.shownName
 import app.ancienttrees.feed.SpeciesShown
 import app.ancienttrees.feed.shownCommonName
 import app.ancienttrees.feed.Tree
@@ -160,7 +161,7 @@ fun SaveMark(tree: Tree, onPhoto: Boolean) {
     val marks = LocalTreeMarks.current
     val on = tree.id in marks.saved
     val brand = Brand.colors
-    val label = if (on) stringResource(R.string.saved_tap_remove, tree.name) else stringResource(R.string.save_tree, tree.name)
+    val label = if (on) stringResource(R.string.saved_tap_remove, tree.shownName) else stringResource(R.string.save_tree, tree.shownName)
     Box(
         contentAlignment = Alignment.Center,
         modifier = Modifier
@@ -247,7 +248,7 @@ fun TreeRow(tree: Tree, onOpen: () -> Unit) {
         Spacer(Modifier.width(12.dp))
         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
             Text(
-                tree.name,
+                tree.shownName,
                 fontFamily = BrandFace,
                 fontWeight = FontWeight.Bold,
                 fontSize = 16.sp,
@@ -285,7 +286,7 @@ fun HighlightCard(tree: Tree, onOpen: () -> Unit) {
         // words. The old trailing "\n" made a third line Compose had to ellipsize,
         // and it clipped "The Twin Planes of the El|even" mid-word (2026-11-11).
         Text(
-            tree.name,
+            tree.shownName,
             fontFamily = BrandFace,
             fontWeight = FontWeight.Bold,
             fontSize = 15.sp,
@@ -390,7 +391,7 @@ fun TreeCard(
         if (showText) PlainText {
             Column(Modifier.padding(horizontal = 12.dp, vertical = 10.dp), verticalArrangement = Arrangement.spacedBy(5.dp)) {
                 Text(
-                    tree.name,
+                    tree.shownName,
                     fontFamily = BrandFace,
                     fontWeight = FontWeight.Bold,
                     fontSize = 17.sp,

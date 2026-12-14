@@ -58,6 +58,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import app.ancienttrees.R
+import app.ancienttrees.feed.shownName
 import app.ancienttrees.account.NewFromVisitors
 import app.ancienttrees.feed.Catalogue
 import app.ancienttrees.feed.Photo
@@ -199,7 +200,7 @@ fun VisitorPhotosPage(catalogue: Catalogue, act: DiscoverActions, onBack: () -> 
                         // The tree's name, then who and when (VisitorPhotos.swift, 2026-11-20).
                         val w = maxWidth
                         Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
-                            VisitorTitle(it.tree.name, w, Modifier.clickable { act.openTree(it.tree) })
+                            VisitorTitle(it.tree.shownName, w, Modifier.clickable { act.openTree(it.tree) })
                             VisitorLine(it.row, w) { _ -> open(it) }
                         }
                     }

@@ -518,7 +518,7 @@ struct HomeView: View {
                         // One line at the usual size; at large text the
                         // name may take three and the place two rather than
                         // a single cut word (build 45 walk 2: "The Totte...").
-                        Text(t.name)
+                        Text(t.shownName)
                             .font(.brand(16, .bold, relativeTo: .headline))
                             .foregroundStyle(Brand.ink)
                             .lineLimit(dynamicTypeSize.isAccessibilitySize ? 3 : 1)
@@ -534,7 +534,7 @@ struct HomeView: View {
             .buttonStyle(.plain)
             .opensTree(from: "discover/trending")
             .accessibilityElement(children: .combine)
-            .accessibilityLabel(String(localized: "\(rank). \(t.name), \(t.city)"))
+            .accessibilityLabel(String(localized: "\(rank). \(t.shownName), \(t.city)"))
             Menu {
                 Button {
                     if account.isSignedIn { saved.toggleSaved(t.id) } else { nudge.require(.general) }
@@ -544,7 +544,7 @@ struct HomeView: View {
                         : Label("Want to visit", systemImage: "bookmark")
                 }
                 if let url = Shared.page(t.url, from: "trending") {
-                    ShareLink(item: url, subject: Text(t.name)) {
+                    ShareLink(item: url, subject: Text(t.shownName)) {
                         Label("Share", systemImage: "square.and.arrow.up")
                     }
                 }
@@ -556,7 +556,7 @@ struct HomeView: View {
                     .contentShape(.rect)
             }
             .padding(.trailing, -20)
-            .accessibilityLabel(String(localized: "More for \(t.name)"))
+            .accessibilityLabel(String(localized: "More for \(t.shownName)"))
         }
     }
 
@@ -958,7 +958,7 @@ struct HomeView: View {
                                 // Plain text, not a second link: the photograph
                                 // above is the tile's one control (a 34 point
                                 // link failed appfit SMALL, ios.yml red 2026-11-21).
-                                VisitorTitle(name: f.tree.name, width: Self.tileWidth)
+                                VisitorTitle(name: f.tree.shownName, width: Self.tileWidth)
                                     .frame(height: VisitorTitle.height, alignment: .topLeading)
                                     .accessibilityHidden(true)
                                 visitorLine(f.row)

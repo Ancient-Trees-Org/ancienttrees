@@ -85,6 +85,7 @@ import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.navigationBars
 import androidx.activity.compose.BackHandler
 import app.ancienttrees.R
+import app.ancienttrees.feed.shownName
 import app.ancienttrees.account.MyTrees
 import app.ancienttrees.account.OwnSighting
 import app.ancienttrees.account.Saves
@@ -736,7 +737,7 @@ private fun LaneContent(
                                 OwnPhoto(item.s, mine, Modifier.fillMaxSize(), maxSide = 480) { Named(item.s.name) }
                             }
                             is TimelineItem.Sent -> CollectedTile(item.t.city) { Named(item.t.title) }
-                            is TimelineItem.Ours -> CollectedTile(item.t.city, Modifier.clickable { actions.openTree(item.t) }.semantics { contentDescription = item.t.name }, approved = item.t.id in mine.approved) {
+                            is TimelineItem.Ours -> CollectedTile(item.t.city, Modifier.clickable { actions.openTree(item.t) }.semantics { contentDescription = item.t.shownName }, approved = item.t.id in mine.approved) {
                                 OursPicture(item.t, shots[item.t.id], mine)
                             }
                         }
@@ -755,7 +756,7 @@ private fun LaneContent(
                 val tiles: List<@Composable () -> Unit> = list.map { t ->
                     @Composable {
                         Box {
-                            CollectedTile(t.city, Modifier.clickable { actions.openTree(t) }.semantics { contentDescription = t.name }) {
+                            CollectedTile(t.city, Modifier.clickable { actions.openTree(t) }.semantics { contentDescription = t.shownName }) {
                                 OursPicture(t, shots[t.id], mine)
                             }
                             // THE FILLED BOOKMARK, top right as on every card (Hidde, 2026-11-29:
@@ -829,7 +830,7 @@ private fun OursPicture(t: Tree, ownShot: OwnSighting?, mine: MyTrees) {
     when {
         ownShot != null -> OwnPhoto(ownShot, mine, Modifier.fillMaxSize(), maxSide = 480) { Box(Modifier.fillMaxSize().background(brand.surfaceMuted)) }
         t.photo != null -> RemoteImage(t.photo.card, null, Modifier.fillMaxSize(), fallback = { Box(Modifier.fillMaxSize().background(brand.surfaceMuted)) })
-        else -> Named(t.name)
+        else -> Named(t.shownName)
     }
 }
 

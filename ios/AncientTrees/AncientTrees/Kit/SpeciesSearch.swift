@@ -101,6 +101,15 @@ extension Tree {
     /// The species as a screen prints it (SpeciesShown). Never a key: group,
     /// filter and save by `commonName`.
     public var shownCommonName: String { SpeciesShown.name(commonName) }
+
+    /// The title in the app's language where we have one ("De eik van Baarn"),
+    /// else as written. Never a key: search, share links and sorting by id stay on `name`.
+    public var shownName: String { shownName(in: SpeciesShown.language) }
+
+    public func shownName(in language: String) -> String {
+        guard language != "en", let t = titles?[language], !t.isEmpty else { return name }
+        return t
+    }
 }
 
 /// Why a species answered a query, best first.
