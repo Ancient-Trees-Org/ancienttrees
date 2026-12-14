@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-14 session: Supabase Disk IO warning answered
+
+Supabase mailed that the project is running out of its Disk IO budget (balance 61%, memory 80%). Query Performance named the cause: the pg_cron clock dispatches the reader judge every ten minutes with poll=yes, and that counted as a manual dispatch, so every run read the mailbox and pulled the whole 17 MB private store, and the ambassador job pulled it again. Live on main (07831d13a): a clock dispatch keeps to the three-hour mailbox slot, the ambassador job pulls only when `ambassador.py --open` finds a request, `--welcome-missing` runs in the night knock. This also ends the mailbox login every ten minutes that the three-hour slot was built to stop. Next look: storage.search (777k calls, shared_thumbs and sightings_link list every folder) and the auth user list (47k calls), if the balance keeps falling.
+
 ## 2026-12-14 night run, second attempt: nothing to ship
 
 - Claims: none standing. Write shelf: 1 READY lead (reader's Newlands Corner yew) plus 2 verified unpublished (taiwan, wexford), under the 6-tree minimum for a write pass. reader_words, recognise --stuck and enrich: nothing to do. Own research stays paused.
