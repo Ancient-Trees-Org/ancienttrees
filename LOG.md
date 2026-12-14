@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-14 night run: iOS CI red fixed, nothing else needed a run
+
+- **iOS app red (rung 2):** ios.yml failed on 218578bbc with 411 passed, 1 failed: `SignInRuleTests.testAppleFailingNamesItsKind` crashed the test host because it built `Account()`, which reads the Keychain. It now uses `Account(restoring: nil)`, the unit-test door the other tests use (dd86c38bd). Not run here (Linux); the next ios.yml run on main is the proof. The scheduled failures of 12-14 06:55 were not read.
+- **Looked at, not acted on:** iPhone build 51 exit rate red on 1 of 50 phones, no crash reports in 14 days (app_crashes.py clean), so nothing to fix from here. Two web error types (JSON parse, `indexOf`) are under the 3-page threshold. One new tree note (Granada, gra_013) is harmless, marked read.
+- Own research is paused and the reader queue was empty. One READY lead (a reader's Newlands Corner yew) was not written this run.
+- For Hidde: the morning package (ochtendpakket, qa, pers) was reported missing at session start; the Mac's night shift owns it, this run could not run it. Two Dependabot branches (supabase-js 2.120.0, astro 7.4.14) are still unmerged.
+
 ## 2026-12-14 reader judge: the Dikke Boom of Verwolde has fallen, off the map
 
 - **Removed:** laren-gelderland/lar_001, The Dikke Boom of Verwolde. A reader reported this morning (report 1000205, in Dutch) that it fell last night. Regional news confirms it: the oak on the Verwolde estate fell in the night of 12 to 13 December, and the owner says its roots could no longer carry it (Achterhoek Nieuws, Omroep Gelderland, Het Landelijk Nieuws). A fallen trunk never ships, so it was retired the same run and is now a blocked lead. It was the only tree in Laren, so the place file is gone and /laren-gelderland redirects to Deventer (17 km, 12 trees), as was done for Velletri on 12-12. The tree's URL follows the same route.
