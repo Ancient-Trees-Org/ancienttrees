@@ -22,7 +22,7 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 ## 2026-12-14 session: a heart on every feed post
 
 - Live on main (6ad073870): every checked feed post carries a heart now, also trees and photos sent through the website's form (`tip-<n>`) or by mail (`tree:<id>`); 51 of 1085 posts had none. iOS and Android with the next build, the web with the next deploy. Tests: FeedPostsTests (iOS) and FeedPostsTest (Android) pass. Bug ESC-2026-12-14-feed-posts-sent-through-the-website-s-fo, fixed.
-- For Hidde: paste supabase/heart-every-post.sql into https://supabase.com/dashboard/project/caimvxiyrtifilimlkqw/sql/new so Activity tells the sender of such a post about a heart. Until then the heart works and counts, but the sender does not hear about it.
+- supabase/heart-every-post.sql pasted by Hidde the same day; my_photo_activity and my_activity answer 200 for the test account, so Activity now tells the sender of a form or mail post about a heart.
 
 ## 2026-12-14 session: every tree's title in the app's seven languages (Hidde, "Ja, vertaal ze")
 
