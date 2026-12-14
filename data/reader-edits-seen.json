@@ -2883,6 +2883,23 @@
     "species": "Pedunculate Oak"
    }
   },
+  "709d2a35-dbba-4ff4-80a5-3825ba964fef": {
+   "seen_at": "2026-12-14T12:59:16",
+   "tree": "syracuse/syr_001",
+   "values": {
+    "age": null,
+    "girth_cm": 45,
+    "lat": 37.058007,
+    "lng": 15.292466,
+    "months": [
+     12,
+     12
+    ],
+    "name": "A tree in Siracusa",
+    "note": "430e854c4e73f571",
+    "species": "Moreton Bay Fig (Ficus macrophylla)"
+   }
+  },
   "72bb031f-c5bd-4bc8-977e-4420760280c5": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "split/spl_006",
