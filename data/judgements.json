@@ -111,6 +111,34 @@
    "agreed": null
   },
   {
+   "id": "lead:9ddf2500-b66a-438d-896c-462071590917",
+   "seen": "2026-12-14",
+   "kind": "a tree we do not map",
+   "tree": "Moreton Bay Fig in Perth",
+   "city": null,
+   "species": "Moreton Bay Fig",
+   "photo": "p_bf90bfc272642bdc75f51047/9DDF2500-B66A-438D-896C-462071590917.jpg",
+   "reader_note": "an extraordinary canopy.",
+   "reader_girth_cm": 500,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Moreton Bay Fig"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a big fig on a public street verge in Bedford, Perth, its dense dome of crown rising above the houses; stands out in its setting. Photo GPS fix at the tree. Live as perth/per_013, species kept as Ficus sp. (leaves look small for Moreton Bay fig), the reader's girth stated as theirs.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:294aa9e4-23e0-4812-a769-0d3015f40a69",
    "seen": "2026-12-13",
    "kind": "a tree we do not map",

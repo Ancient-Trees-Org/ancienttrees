@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-14 reader judge: a big street fig in Bedford, Perth
+
+- **Live:** perth/per_013, The Park Street Fig. A reader sent it through the app; it is the same reader who sent the two Morley tuarts. The photograph shows a huge, dense dome of a crown on a street verge in Bedford, rising above the houses. Their photo has GPS, so the pin is confirmed. The street name comes from OpenStreetMap. They called it a Moreton Bay fig, but the leaves look small for one, so the page says "Fig (Ficus sp.)" and asks readers which fig it is. Their 5 m girth is in the story as theirs. Photo month 12 (from the photo itself); no season_seen, since it is an evergreen. No further photographs to sheet. The congratulation mail goes after the deploy (tell-readers).
+- Nothing else was waiting: no copyright notices, reports, note checks, edits to readers' trees, unjudged tips or open feedback. reader_backlog: nothing late.
+- qa --source-only, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-14 reader judge: the Cadzow Oaks get their first photograph
 
 - **Live:** a reader's app photograph of one of the Cadzow Oaks (Glasgow, gla_007), the tree's first. It shows the split, hollow trunk of an old pollarded oak in grazed pasture, 19 m from our pin. The pin moved to their fix and is now confirmed. Their second photograph, the whole propped oak beside the path with two walkers, is in the gallery. The trunk shot stays the lead because the people take up a third of the wide frame. Season: green (taken in August). The photo-live mail went through sightings_publish `--send`.

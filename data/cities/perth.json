@@ -619,6 +619,49 @@
         "taken_month": 12,
         "taken_month_basis": "the photograph's own date"
       }
+    },
+    {
+      "id": "per_013",
+      "name": "The Park Street Fig",
+      "species": "Fig (Ficus sp.)",
+      "location": {
+        "address": "Street verge, Park Street, Bedford, Perth",
+        "latitude": -31.9094244,
+        "longitude": 115.8963609,
+        "neighbourhood": "Bedford"
+      },
+      "how_to_recognise": "On the verge at a bend in Park Street: a short, pale fig trunk splitting low into several stems under a huge, dense dome of glossy leaves that rises above the roofs of the houses around it.",
+      "access": "Free. On a public street verge in Bedford, seen from the footpath.",
+      "story": "\"An extraordinary canopy,\" wrote the reader who sent us this fig from a street verge in Bedford, a few minutes' walk from the two tuarts they had already sent us from neighbouring Morley.\n\nIt is easy to see what they mean. From a short, pale trunk that splits almost at once into several thick stems, the fig has built a crown far bigger than anything else on the street, a dense, billowing dome of glossy leaves rising well above the roofs of the houses and leans out over the road on one side. In the reader's photograph the evening sun turns the top of it gold while the underside stays dark green, and the cars parked on the verge look small beneath it.\n\nThe reader knows it as a Moreton Bay fig and puts its girth at about five metres. Those figures are theirs. The leaves in the photograph look small for a Moreton Bay fig, so it may be another of the figs Perth planted along its streets; if you know which, or who planted it and when, tell us here.\n\nStand across the road at the bend to take in the whole dome at once.",
+      "verified_sources": [],
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "9ddf2500-b66a-438d-896c-462071590917",
+        "moved_m": 0,
+        "date": "2026-12-14",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "found_by_reader": {
+        "sighting_id": "9ddf2500-b66a-438d-896c-462071590917",
+        "date": "2026-12-14"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-14 reader judge: sent by a reader through the app (sighting 9ddf2500-b66a-438d-896c-462071590917), location kind 'photo'. Photograph viewed: the whole fig on a street verge at a bend in the road, a short pale trunk splitting low into several stems under a huge dense dome of small glossy leaves lit by low evening sun, pine-needle mulch under it, parked cars and a footpath in front, houses behind, daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Moreton Bay Fig in Perth', species 'Moreton Bay Fig', age '?', girth 500 cm (in the story as theirs, not in girth_cm). Species kept as Ficus sp.: the leaves in the photograph look small and dense for Ficus macrophylla (perhaps Ficus microcarpa), so the page asks readers. No register entry within 100 m (corroborate.py). Street from OpenStreetMap reverse lookup (Park Street, Bedford).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/per_013-park-street-fig.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1204,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_bf90bfc272642bdc75f51047",
+        "sighting_id": "9ddf2500-b66a-438d-896c-462071590917",
+        "note": "Photographed by a reader and sent through the app (2026-12-14); viewed and approved by the reader judge on 2026-12-14: the whole fig on a street verge at a bend in the road, a short pale trunk splitting low into several stems under a huge dense dome of small glossy leaves lit by low evening sun, pine-needle mulch under it, parked cars and a footpath in front, houses behind, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date"
+      }
     }
   ]
 }
