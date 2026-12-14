@@ -808,6 +808,9 @@ def check_mail_never_counts_as_feedback():
     root = Path(__file__).resolve().parent.parent
     src = (root / "scripts/daily_digest.py").read_text(encoding="utf-8")
     ns = {}
+    pr = re.search(r'^PLAY_REVIEW_PAGE = "([^"]+)"', src, re.M)
+    ns["PLAY_REVIEW_PAGE"] = pr.group(1) if pr else None
+    ns["FEEDBACK_BUTTON_PAGE"] = None
     for name in ("is_mail", "feedback_kind"):
         m = re.search(r"^def %s\(.*?(?=^def |\Z)" % name, src, re.M | re.S)
         if not m:
@@ -828,7 +831,9 @@ def check_mail_never_counts_as_feedback():
                        "(Hidde, 2026-12-08).")
     for why, page, want in (("The map is slow", "app-profile", "Feedback"),
                             ("This oak is a beech", "/london/x", "Correction on a tree"),
-                            ("This oak is a beech", "app:suggest-edit", "Correction on a tree")):
+                            ("This oak is a beech", "app:suggest-edit", "Correction on a tree"),
+                            # Hidde, 2026-12-14: a Play review is never a correction.
+                            ("New review ★★★★★", "play-console", "Play Store reviews")):
         got = ns["feedback_kind"](why, page)
         if got != want:
             out.append(f"daily_digest.feedback_kind({why!r}, {page!r}) is {got!r}, want {want!r}: "

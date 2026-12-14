@@ -2333,8 +2333,15 @@ def ambassador_requests_section(today):
     return "\n".join(out)
 
 
-FEEDBACK_KINDS = ("Feedback", "Correction on a tree", "Pin moved",
+FEEDBACK_KINDS = ("Feedback", "Play Store reviews", "Correction on a tree", "Pin moved",
                   "Report on a tree", "Could not tell which tree", "Collected far from our pin")
+
+# A Play Console alert (a store review or beta feedback), filed into
+# submissions by reader_mail_replies.py. Its own row, never a correction
+# (Hidde, 2026-12-14: three of the week's eight "corrections" were Play
+# reviews: "this is not a correction right? please make that a seperate
+# section").
+PLAY_REVIEW_PAGE = "play-console"
 
 # The app's Send feedback button sends page "app-profile" (Contribute.swift,
 # Contribute.kt). Only that is "Feedback" (Hidde, 2026-12-08: "wat voor mij
@@ -2411,6 +2418,8 @@ def feedback_kind(why, page=None):
         return "Report on a tree"
     if page == FEEDBACK_BUTTON_PAGE:
         return "Feedback"
+    if page == PLAY_REVIEW_PAGE:
+        return "Play Store reviews"
     return "Correction on a tree"
 
 
