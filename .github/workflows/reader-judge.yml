@@ -84,7 +84,11 @@ jobs:
       # that came before Google disabled the Gmail. A reader's answer to our
       # question can wait three hours. One read per three-hour slot, kept
       # exact by an empty cache entry named after the slot (a late or extra
-      # run in the same slot finds it and skips). A manual dispatch reads.
+      # run in the same slot finds it and skips). A manual dispatch reads; a
+      # dispatch with poll=yes is a clock (Supabase's pg_cron every ten
+      # minutes, judge-clock.sql, and the watchdogs) and keeps to the slot
+      # (2026-12-14: that clock had made every run read the mailbox and pull
+      # the whole 17 MB private store, Supabase warned of its Disk IO budget).
       - name: Is a mailbox read due
         id: mailslot
         run: |
@@ -101,7 +105,7 @@ jobs:
           lookup-only: true
 
       - name: Readers' mail replies become rows
-        if: github.event_name == 'workflow_dispatch' || steps.mailread.outputs.cache-hit != 'true'
+        if: (github.event_name == 'workflow_dispatch' && inputs.poll != 'yes') || steps.mailread.outputs.cache-hit != 'true'
         continue-on-error: true
         env:
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
@@ -385,12 +389,12 @@ jobs:
           RESEND_SMTP_PASS: ${{ secrets.RESEND_SMTP_PASS }}
           OUTREACH_FROM: ${{ secrets.OUTREACH_FROM }}
         run: |
+          # The private store (17 MB) is pulled only when a request waits
+          # (2026-12-14, Supabase's Disk IO warning). The welcome for a badge
+          # granted without mail credentials moved to the night run's knock.
+          if ! python3 scripts/ambassador.py --open; then exit 0; fi
           python3 scripts/private_store.py pull
           python3 scripts/ambassador.py --requests --send
-          # A badge granted on a machine without mail credentials (a session
-          # by hand, 2026-12-02 Denver) gets its standard welcome here; it
-          # never mails anyone who already had an ambassador mail.
-          python3 scripts/ambassador.py --welcome-missing --send
           python3 scripts/private_store.py push
           if ! git diff --quiet -- data/ambassadors.json; then
             git config user.name "github-actions[bot]"

@@ -256,6 +256,11 @@ jobs:
           # The open seat (2026-10-04): somebody who pressed "Become the
           # ambassador" on a city page gets the editor questions once.
           python3 scripts/ambassador.py --requests --send
+          # A badge granted on a machine without mail credentials (a session
+          # by hand, 2026-12-02 Denver) gets its standard welcome here; it
+          # never mails anyone who already had an ambassador mail. Moved from
+          # the ten-minute reader judge on 2026-12-14 (Disk IO).
+          python3 scripts/ambassador.py --welcome-missing --send || true
           # And a heads-up to an ambassador whose list grew (Hidde,
           # 2026-10-06): one mail per ambassador per knock, listing the trees
           # that went live since the last one, never one mail per tree.

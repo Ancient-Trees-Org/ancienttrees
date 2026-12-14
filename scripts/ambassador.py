@@ -898,6 +898,21 @@ def _slug_for(city):
     return None
 
 
+def requests_open():
+    """Exit 0 when a request row is not in ambassadors.json yet, else 1.
+    Reads one id list and no private file, so the ten-minute reader judge
+    pulls the private store only when there is a request to answer
+    (2026-12-14, Supabase's Disk IO warning: every run pulled all 17 MB)."""
+    if not KEY:
+        return 1
+    with open(FILE, encoding="utf-8") as fh:
+        seen = {r.get("row") for r in json.load(fh).get("requested", [])}
+    rows_ = _req("/rest/v1/submissions?select=id&kind=eq.ambassador") or []
+    new = [r["id"] for r in rows_ if r.get("id") not in seen]
+    print(f"ambassador --open: {len(new)} request(s) not answered yet")
+    return 0 if new else 1
+
+
 def requests_scan(send):
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import ours
@@ -1334,6 +1349,8 @@ def main(argv):
         return dropped(argv[i + 1]) if len(argv) > i + 1 and argv[i + 1][:1] != "-" else dropped()
     if "--heads-up" in argv:
         return heads_up("--send" in argv)
+    if "--open" in argv:
+        return requests_open()
     if "--requests" in argv:
         return requests_scan("--send" in argv)
     if "--invite-scan" in argv:
