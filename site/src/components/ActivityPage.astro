@@ -48,7 +48,7 @@ const js = `<script>
         paint(rows || []);
         // Seen once it is on screen: the dot goes on every device.
         fetch(SB + '/rest/v1/rpc/activity_seen', { method: 'POST', headers: h, body: '{}' }).then(function () {
-          document.querySelectorAll('header.bar .bell-dot').forEach(function (d) { d.hidden = true; });
+          document.querySelectorAll('header.bar .bell-count').forEach(function (d) { d.hidden = true; });
         }).catch(function () {});
       })
       .catch(function () { paint([]); });

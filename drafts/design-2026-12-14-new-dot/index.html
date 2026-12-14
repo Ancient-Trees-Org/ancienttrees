@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><title>Getal op de bel: nu en voorstel</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{--ink:#1f2a1c;--moss:#3f5b2f;--cream:#f6f1e7;--hair:rgba(31,42,28,.12);--red:#d8573f}
+body{margin:0;font:15px/1.45 -apple-system,system-ui,sans-serif;color:var(--ink);background:#fff;padding:28px}
+h1{font-size:22px;margin:0 0 4px}h2{font-size:16px;margin:28px 0 10px}
+p.k{color:#6b7466;margin:0 0 20px;max-width:680px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:960px}
+.col{border:1px solid var(--hair);border-radius:14px;padding:16px;background:#fff}
+.col h3{margin:0 0 2px;font-size:15px}.col .s{color:#6b7466;font-size:13px;margin-bottom:14px;min-height:56px}
+.col.pick{border:2px solid var(--moss)}
+.stage{display:flex;gap:22px;align-items:center;padding:20px 18px;border-radius:10px;background:var(--cream);margin-bottom:8px}
+.stage.map{background:linear-gradient(135deg,#d9e4c8,#c3d6b0 40%,#e8e2cf)}
+.z2{transform:scale(2);transform-origin:left center;margin-right:48px}
+.lbl{font-size:12px;color:#6b7466}
+/* HeaderDisc: 44, hairline, soft shadow, 18 glyph */
+.disc{position:relative;width:44px;height:44px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.06),inset 0 0 0 1px var(--hair);display:grid;place-items:center;flex:none}
+.disc svg{width:20px;height:20px}
+.bell{position:relative;width:36px;height:36px;display:grid;place-items:center;flex:none}
+.bell svg{width:19px;height:19px}
+.dot{position:absolute;border-radius:50%;background:var(--red);box-sizing:border-box;border:2px solid #fff}
+/* NOW */
+.now .disc .dot{width:10px;height:10px;top:6px;right:6px}
+.now .bell .dot{width:8px;height:8px;top:7px;right:8px}
+/* the count: a true circle for one digit, a pill only for "9+" */
+.n{position:absolute;box-sizing:border-box;border:2px solid #fff;background:var(--red);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-variant-numeric:tabular-nums;letter-spacing:-.2px}
+.b18 .n{height:18px;min-width:18px;border-radius:9px;font-size:11px}
+.b20 .n{height:20px;min-width:20px;border-radius:10px;font-size:12px}
+.n.w{padding:0 4px}
+/* middle on the disc's edge at 45 degrees: (37.6, 6.4) of 44 */
+.b18 .disc .n{top:-2.6px;right:-2.6px}
+.b20 .disc .n{top:-3.6px;right:-3.6px}
+.b18 .bell .n{top:0;right:-1px}
+.b20 .bell .n{top:-1px;right:-2px}
+table{border-collapse:collapse;max-width:960px;width:100%;margin-top:8px}
+td,th{border-bottom:1px solid var(--hair);padding:7px 8px;text-align:left;font-size:14px;vertical-align:top}
+th{font-size:13px;color:#6b7466;font-weight:600}
+a{color:var(--moss)}
+</style></head><body>
+<h1>Getal op de bel</h1>
+<p class="k">Bovenste rij per kolom op 2×, daaronder 1:1 in de app (knop) en op het web (losse bel). Cream is een gewone pagina, groen staat voor de kaart. Eén cijfer is een echt rondje, alleen "9+" wordt een pilletje.</p>
+
+<div class="grid">
+ <div class="col now"><h3>Nu</h3><div class="s">Een stip zonder getal: 6 pt rood in de app, 4 px op het web, binnen de knop.</div>
+  <div class="stage"><div class="z2"><div class="disc"><svg viewBox="0 0 24 24" fill="none" stroke="#1f2a1c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="dot"></span></div></div></div>
+  <div class="stage map"><div class="disc"><svg viewBox="0 0 24 24" fill="none" stroke="#1f2a1c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="dot"></span></div>
+   <div class="bell"><svg viewBox="0 0 24 24" fill="none" stroke="#1f2a1c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="dot"></span></div><span class="lbl">← web</span></div>
+ </div>
+
+ <div class="col b18"><h3>B · 18</h3><div class="s">De standaardmaat (Material en Firefox: 16) plus onze witte ring. Midden op de rand van de knop.</div>
+  <div class="stage"><div class="z2"><div class="disc"><svg viewBox="0 0 24 24" fill="none" stroke="#1f2a1c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="n">3</span></div></div></div>
+  <div class="stage map"><div class="disc"><svg viewBox="0 0 24 24" fill="none" stroke="#1f2a1c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="n">3</span></div>
+   <div class="disc"><svg viewBox="0 0 24 24" fill="none" stroke="#1f2a1c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="n w">9+</span></div>
+   <div class="bell"><svg viewBox="0 0 24 24" fill="none" stroke="#1f2a1c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="n">3</span></div><span class="lbl">← web</span></div>
+ </div>
+
+ <div class="col b20 pick"><h3>B · 20 (advies)</h3><div class="s">Een maat groter, omdat onze knop 44 is en niet 24. Cijfer 12 vet, dezelfde plek.</div>
+  <div class="stage"><div class="z2"><div class="disc"><svg viewBox="0 0 24 24" fill="none" stroke="#1f2a1c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="n">3</span></div></div></div>
+  <div class="stage map"><div class="disc"><svg viewBox="0 0 24 24" fill="none" stroke="#1f2a1c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="n">3</span></div>
+   <div class="disc"><svg viewBox="0 0 24 24" fill="none" stroke="#1f2a1c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="n w">9+</span></div>
+   <div class="bell"><svg viewBox="0 0 24 24" fill="none" stroke="#1f2a1c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="n">3</span></div><span class="lbl">← web</span></div>
+ </div>
+</div>
+
+<h2>Benchmark (alleen wat ik kon nalezen)</h2>
+<table>
+<tr><th>Wie</th><th>Getal-badge</th><th>Stip</th><th>Op</th><th>Bron</th></tr>
+<tr><td>Material 3 (Google, Android)</td><td>16 dp hoog</td><td>6 dp</td><td>kaal icoon van 24</td><td>BadgeTokens.kt in androidx</td></tr>
+<tr><td>Firefox Android</td><td>16 × 16</td><td>8 × 8</td><td>icoon</td><td><a href="https://acorn.firefox.com/latest/mobile/components/badges/android-fKCBlzbM">Acorn</a></td></tr>
+<tr><td>eBay</td><td>tot "99+"</td><td>n.v.t.</td><td>icoon</td><td><a href="https://playbook.ebay.com/design-system/components/badge">Playbook</a></td></tr>
+<tr><td>iOS tabbalk</td><td>maat niet gepubliceerd, niet aan te passen</td><td></td><td></td><td><a href="https://developer.apple.com/documentation/uikit/uitabbaritem/badgevalue.md">UIKit docs</a></td></tr>
+<tr><td>Facebook, YouTube, Instagram</td><td colspan="3">niet gepubliceerd, achter inlog; niet nagemeten</td><td></td></tr>
+<tr><td><b>Wij nu</b></td><td>geen getal</td><td><b>6 pt / 4 px rood</b></td><td>knop van 44</td><td>Style.swift, Activity.kt, style.css</td></tr>
+</table>
+<p class="k" style="margin-top:12px">De standaard is 16 op een icoon van 24: de badge is zo'n twee derde van het icoon. Onze bel staat in een knop van 44, dus 16 valt daar weg. Daarom 20.</p>
+</body></html>

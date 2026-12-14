@@ -230,7 +230,7 @@ const robotsName = noindexScope(Astro.url.pathname) === "google" ? "googlebot" :
       </div>
     </details>
     <details class="nav-drop">
-      <summary aria-label={t.menu} class:list={[{ "is-here": exploreHere }]}><span class="sum-desktop">{t.explore}<Fragment set:html={CARET} /></span><span class="sum-mobile" aria-hidden="true"><Fragment set:html={icon("list", "bold")} /><span class="bell-dot" hidden></span></span></summary>
+      <summary aria-label={t.menu} class:list={[{ "is-here": exploreHere }]}><span class="sum-desktop">{t.explore}<Fragment set:html={CARET} /></span><span class="sum-mobile" aria-hidden="true"><Fragment set:html={icon("list", "bold")} /><span class="bell-count" hidden></span></span></summary>
       <div class="nav-drop-menu">
         {/* Below 800px this panel is a full-screen sheet rather than a
             dropdown, copied from AllTrails' own phone menu (CONVENTIONS.md
@@ -277,7 +277,7 @@ const robotsName = noindexScope(Astro.url.pathname) === "google" ? "googlebot" :
             {/* The phone's bar has no room for the bell (42px free at 375,
                 2026-10-12), so Activity is a row here and the dot sits on the
                 menu button (2026-11-22). */}
-            <a href="/activity" class="only-mobile nav-yours nav-activity"><span class="mi"><Fragment set:html={icon("bell", "bold")} /></span><span>{t.activity}</span><span class="bell-dot" hidden></span></a>
+            <a href="/activity" class="only-mobile nav-yours nav-activity"><span class="mi"><Fragment set:html={icon("bell", "bold")} /></span><span>{t.activity}</span><span class="bell-count" hidden></span></a>
             {/* Settings as its own row (Hidde, 2026-12-03: "niet helemaal
                 duidelijk dat je daar je settings ... bij My Trees ziet").
                 Menus that are a sheet (AllTrails, Strava, komoot, Airbnb)
@@ -327,7 +327,7 @@ const robotsName = noindexScope(Astro.url.pathname) === "google" ? "googlebot" :
             gave your photographs. A dot while something came after you last
             opened it. Strava's and Instagram's web bars carry the same. */}
         <span class="bar-bell-wrap only-desktop">
-          <a href={activityHref} id="bar-bell" class="bar-bell" aria-label={t.activity} aria-haspopup="true" aria-expanded="false" hidden><Fragment set:html={icon("bell", "bold")} /><span class="bell-dot" hidden></span></a>
+          <a href={activityHref} id="bar-bell" class="bar-bell" aria-label={t.activity} aria-haspopup="true" aria-expanded="false" hidden><Fragment set:html={icon("bell", "bold")} /><span class="bell-count" hidden></span></a>
           {/* The dropdown (lib/activity-js.ts bellDropJs, Hidde 2026-11-22: "oke laten we a doen"). */}
           <div id="bell-drop" class="bell-drop" hidden>
             <p class="bell-drop-h">{t.activity}</p>
@@ -693,13 +693,14 @@ window.atPaintFace = function(inNow) {
       }).catch(function() {});
   } catch (e) {}
 };
-// THE BELL (2026-11-22): shown signed in; the dot when the server says a
-// heart or a follower came after you last opened Activity
-// (supabase/follow-activity.sql my_activity, 2026-11-24).
+// THE BELL (2026-11-22): shown signed in; the count of hearts and followers
+// that came after you last opened Activity (supabase/follow-activity.sql
+// my_activity, newest first, so 10 rows tell 1 to 9 from "9+"; Hidde,
+// 2026-12-14: the dot was "raar klein", "Ja, B op 20"; data/new-count.json).
 window.atPaintBell = function(inNow) {
   var bell = document.getElementById('bar-bell');
   if (!bell) return;
-  var dots = document.querySelectorAll('header.bar .bell-dot');
+  var dots = document.querySelectorAll('header.bar .bell-count');
   bell.hidden = !inNow;
   dots.forEach(function(d) { d.hidden = true; });
   if (!inNow) return;
@@ -707,11 +708,15 @@ window.atPaintBell = function(inNow) {
     var s = JSON.parse(localStorage.getItem('ancienttrees_session'));
     fetch(faceSB + '/rest/v1/rpc/my_activity', { method: 'POST',
           headers: { 'apikey': faceKey, 'Authorization': 'Bearer ' + s.access_token, 'Content-Type': 'application/json' },
-          body: '{"n":5}' })
+          body: '{"n":10}' })
       .then(function(r) { return r.ok ? r.json() : []; })
       .then(function(rows) {
-        var fresh = (rows || []).some(function(r) { return r.is_new; });
-        dots.forEach(function(d) { d.hidden = !fresh; });
+        var n = (rows || []).filter(function(r) { return r.is_new; }).length;
+        dots.forEach(function(d) {
+          d.textContent = n > 9 ? '9+' : String(n);
+          d.classList.toggle('wide', n > 9);
+          d.hidden = !n;
+        });
       })
       .catch(function() {});
   } catch (e) {}

@@ -4882,6 +4882,81 @@ def check_the_save_on_a_photo_is_one_look():
     return problems
 
 
+def check_the_count_on_the_bell_is_one_look():
+    """The count of new Activity rows on the bell looks the same on the
+    iPhone, Android and the website: the numbers in data/new-count.json (a
+    red 20 badge in a 2 white ring, 12 bold, one digit a true circle, past 9
+    it reads "9+", its middle on the disc's edge, the bell asking for 10
+    rows). Until 2026-12-14 it was a dot with 6 points of red on the app's 44
+    disc and 4 px on the website (Hidde: "raar klein", then "Ja, B op 20").
+
+    Removing this needs Hidde."""
+    spec_file = ROOT / "data" / "new-count.json"
+    if not spec_file.exists():
+        return ["data/new-count.json is missing: the one look of the count on the bell"]
+    spec = json.loads(spec_file.read_text())
+    size, ring, font, pad, cap, edge, fetch = (spec[k] for k in ("size", "ring", "font", "pad", "cap", "edge", "fetch"))
+    red = spec["red"].lstrip("#").upper()
+    problems = []
+    style = (ROOT / "ios/AncientTrees/AncientTrees/Kit/Style.swift").read_text()
+    if "struct NewCount" not in style:
+        problems.append("Style.swift: NewCount is missing (data/new-count.json)")
+    else:
+        badge = style.split("struct NewCount")[1].split("\n}\n")[0]
+        for need, what in (("frame(minWidth: %d, minHeight: %d, maxHeight: %d)" % (size, size, size), "%d high, one digit round" % size),
+                           ("lineWidth: %d" % ring, "a %d ring" % ring),
+                           (".system(size: %d, weight: .bold)" % font, "%d bold" % font),
+                           ("count > %d" % cap, "capped at %d" % cap),
+                           ('"%d+"' % cap, 'reading "%d+"' % cap),
+                           (".padding(.horizontal, count > %d ? %d : 0)" % (cap, pad + ring), "%d beside the text inside the ring" % pad),
+                           ("0x%s / 255" % red[:2], "red #%s" % red), ("0x%s / 255" % red[4:], "red #%s" % red)):
+            if need not in badge:
+                problems.append("Style.swift NewCount: not %s" % what)
+    disc = style.split("struct HeaderDisc")[1].split("\n}\n")[0] if "struct HeaderDisc" in style else ""
+    if ".offset(x: %d, y: -%d)" % (edge, edge) not in disc:
+        problems.append("Style.swift HeaderDisc: the count's middle is not on the disc's edge (offset %d)" % edge)
+    act_ios = (ROOT / "ios/AncientTrees/AncientTrees/Screens/Activity.swift").read_text()
+    if "n: %d)" % fetch not in act_ios:
+        problems.append("Activity.swift: the bell does not ask my_activity for %d rows" % fetch)
+    act = (ROOT / "android/app/src/main/java/app/ancienttrees/ui/Activity.kt").read_text()
+    if "fun NewCount(" not in act:
+        problems.append("Activity.kt: NewCount is missing (data/new-count.json)")
+    else:
+        badge = act.split("fun NewCount(")[1].split("\n}\n")[0]
+        for need, what in (("heightIn(min = %d.dp, max = %d.dp)" % (size, size), "%d high" % size),
+                           ("widthIn(min = %d.dp)" % size, "one digit round"),
+                           ("border(%d.dp" % ring, "a %d ring" % ring),
+                           ("fontSize = %d.sp" % font, "%d" % font), ("FontWeight.Bold", "bold"),
+                           ("count > %d" % cap, "capped at %d" % cap), ('"%d+"' % cap, 'reading "%d+"' % cap),
+                           ("horizontal = if (count > %d) %d.dp else 0.dp" % (cap, pad + ring), "%d beside the text inside the ring" % pad),
+                           ("0xFF%s" % red, "red #%s" % red)):
+            if need not in badge:
+                problems.append("Activity.kt NewCount: not %s" % what)
+        head = act.split("fun HeaderDisc(")[1].split("\n}\n")[0] if "fun HeaderDisc(" in act else ""
+        if "offset(x = %d.dp, y = (-%d).dp)" % (edge, edge) not in head:
+            problems.append("Activity.kt HeaderDisc: the count's middle is not on the disc's edge (offset %d)" % edge)
+    if "ActivityStore.load(token(), %d)" % fetch not in act:
+        problems.append("Activity.kt: the bell does not ask my_activity for %d rows" % fetch)
+    css = (ROOT / "site/public/assets/style.css").read_text()
+    need_css = (".bell-count { position: absolute; top: -%dpx; right: -%dpx; box-sizing: border-box; height: %dpx; min-width: %dpx; padding: 0; border-radius: %dpx; border: %dpx solid"
+                % (edge, edge, size, size, size // 2, ring))
+    if need_css not in css:
+        problems.append("style.css .bell-count: not the badge of data/new-count.json")
+    rule = css.split("\n.bell-count {")[-1].split("}")[0] if "\n.bell-count {" in css else ""
+    if "font: 700 %dpx/" % font not in rule:
+        problems.append("style.css .bell-count: not %d bold" % font)
+    if ".bell-count.wide { padding: 0 %dpx; }" % pad not in css:
+        problems.append("style.css .bell-count.wide: not %d beside the text" % pad)
+    if "#%s" % red.lower() not in rule.lower():
+        problems.append("style.css .bell-count: not red #%s" % red)
+    base = (ROOT / "site/src/layouts/Base.astro").read_text()
+    if "body: '{\"n\":%d}'" % fetch not in base or "> %d ? '%d+'" % (cap, cap) not in base:
+        problems.append("Base.astro atPaintBell: not %d rows asked, or not capped at %d+" % (fetch, cap))
+    if "bell-dot" in base or "bell-dot" in css:
+        problems.append("the old bell dot is still drawn on the website (Base.astro or style.css)")
+    return problems
+
+
 def check_the_web_reads_columns_that_exist():
     """Every column the website asks of `sightings` or `submissions` is one our
     SQL files create. A PostgREST read naming a column the table lacks is
@@ -6202,6 +6277,7 @@ def main():
         check_people_you_may_know_never_skips_the_follow_list,
         check_every_search_finds_a_place_in_every_language,
         check_the_save_on_a_photo_is_one_look,
+        check_the_count_on_the_bell_is_one_look,
         check_every_reader_photo_has_an_owner,
         check_an_age_is_never_cut_inside_a_number,
         check_one_tree_card,

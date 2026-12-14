@@ -42,18 +42,34 @@ final class ActivityStore {
 
     private(set) var rows: [Row] = []
     private(set) var loaded = false
-    /// Something came after you last opened Activity: the bell's dot.
-    private(set) var fresh = false
+    /// Rows that came after you last opened Activity: the count on the bell
+    /// (NewCount, Style.swift). my_activity is newest first, so the new rows
+    /// lead; the bell asks for 10, enough to know when to say "9+".
+    private(set) var unread = ActivityStore.debugCount
+    var fresh: Bool { unread > 0 }
+
+    /// Debug only, the same family as -tab= and -at=: simctl cannot make a
+    /// stranger heart a photograph, so `-activity-count=3` (or 12, for "9+")
+    /// shows the count on the bell for a screenshot.
+    private static var debugCount: Int {
+        #if DEBUG
+        ProcessInfo.processInfo.arguments.first { $0.hasPrefix("-activity-count=") }
+            .flatMap { Int($0.dropFirst(16)) } ?? 0
+        #else
+        0
+        #endif
+    }
 
     func load(token: String?, n: Int = 60) async {
-        guard let token else { rows = []; fresh = false; return }
+        if Self.debugCount > 0 { return }
+        guard let token else { rows = []; unread = 0; return }
         let r = Supa.request("/rest/v1/rpc/my_activity", token: token, body: ["n": n])
         guard let (data, resp) = try? await Net.data(for: r),
               let http = resp as? HTTPURLResponse, (200..<300).contains(http.statusCode),
               let got = try? JSONDecoder().decode([Row].self, from: data) else { return }
         rows = got
         loaded = true
-        fresh = got.contains { $0.is_new }
+        unread = got.filter(\.is_new).count
     }
 
     /// Follow back, or take it back, from a follower's row: the pill moves at
@@ -69,13 +85,13 @@ final class ActivityStore {
 
     func seen(token: String?) async {
         guard let token else { return }
-        if await Supa.post("/rest/v1/rpc/activity_seen", token: token, body: [String: String]()) { fresh = false }
+        if await Supa.post("/rest/v1/rpc/activity_seen", token: token, body: [String: String]()) { unread = 0 }
     }
 }
 
 /// The bell top right of My trees, beside the gear (Hidde, 2026-11-26: from
 /// Discover to the Feed, then the same day beside the settings on My trees),
-/// signed in only, a dot while something is new.
+/// signed in only, the count of what is new (Hidde, 2026-12-14).
 struct ActivityBell: View {
     @Environment(Account.self) private var account
     @Environment(Navigator.self) private var navigator
@@ -84,13 +100,13 @@ struct ActivityBell: View {
     var body: some View {
         if account.isSignedIn {
             Button { navigator.push = .activity } label: {
-                HeaderDisc(symbol: "bell", dot: store.fresh)
+                HeaderDisc(symbol: "bell", count: store.unread)
             }
             .buttonStyle(.plain)
             .accessibilityLabel(store.fresh ? "Activity, new" : "Activity")
             .accessibilityIdentifier("activity-bell")
             .task(id: account.session?.userId ?? "") {
-                await store.load(token: await account.freshToken(), n: 5)
+                await store.load(token: await account.freshToken(), n: 10)
             }
         }
     }

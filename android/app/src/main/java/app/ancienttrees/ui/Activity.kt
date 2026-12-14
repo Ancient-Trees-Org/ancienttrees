@@ -19,6 +19,8 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
@@ -80,11 +82,14 @@ object ActivityStore {
 
     val rows = mutableStateListOf<Row>()
     var loaded by mutableStateOf(false)
-    /** Something came after you last opened Activity: the bell's dot. */
-    var fresh by mutableStateOf(false)
+    /** Rows that came after you last opened Activity: the count on the bell
+     *  (NewCount below, Activity.swift unread). my_activity is newest first, so
+     *  the new rows lead; the bell asks for 10, enough to know when to say "9+". */
+    var unread by mutableStateOf(0)
+    val fresh: Boolean get() = unread > 0
 
     suspend fun load(token: String?, n: Int = 60) {
-        if (token == null) { rows.clear(); fresh = false; return }
+        if (token == null) { rows.clear(); unread = 0; return }
         val r = Supa.send("/rest/v1/rpc/my_activity", token = token, body = JSONObject().put("n", n).toString())
         if (!r.ok) return
         runCatching {
@@ -99,52 +104,82 @@ object ActivityStore {
             }
             rows.clear(); rows.addAll(got)
             loaded = true
-            fresh = got.any { it.isNew }
+            unread = got.count { it.isNew }
         }
     }
 
     suspend fun seen(token: String?) {
         if (token == null) return
-        if (Supa.send("/rest/v1/rpc/activity_seen", token = token, body = "{}").ok) fresh = false
+        if (Supa.send("/rest/v1/rpc/activity_seen", token = token, body = "{}").ok) unread = 0
     }
 }
 
-/** The bell top right of the Feed since 2026-11-26 (Activity.swift ActivityBell): a dot while something is new. */
+/** The bell top right of the Feed since 2026-11-26 (Activity.swift ActivityBell): the count of what is new (Hidde, 2026-12-14). */
 @Composable
 fun ActivityBell(token: suspend () -> String?, open: () -> Unit) {
-    LaunchedEffect(Unit) { ActivityStore.load(token(), 5) }
+    LaunchedEffect(Unit) { ActivityStore.load(token(), 10) }
     // Spoken as the iPhone says it (Activity.swift), never the test name.
-    HeaderDisc(Sym.Bell, "activity-bell", dot = ActivityStore.fresh,
+    HeaderDisc(Sym.Bell, "activity-bell", count = ActivityStore.unread,
         label = stringResource(if (ActivityStore.fresh) R.string.activity_new_label else R.string.activity_title), onClick = open)
 }
 
 /**
  * ONE ROUND BUTTON FOR EVERY TAB'S HEADER (Style.swift HeaderDisc, Hidde 2026-11-26):
  * a 44 dp white disc with a hairline and a soft shadow, a 24 dp glyph in ink, the
- * red dot for something new.
+ * count of what is new (NewCount).
  */
 @Composable
-fun HeaderDisc(glyph: androidx.compose.ui.graphics.vector.ImageVector, tag: String, dot: Boolean = false, label: String = tag, onClick: () -> Unit) {
+fun HeaderDisc(glyph: androidx.compose.ui.graphics.vector.ImageVector, tag: String, count: Int = 0, label: String = tag, onClick: () -> Unit) {
+    val brand = Brand.colors
+    // The disc clips to its circle, so the count stands beside it in an
+    // outer box, its middle on the disc's edge (data/new-count.json `edge`).
+    Box {
+        Box(
+            contentAlignment = Alignment.Center,
+            modifier = Modifier
+                .size(44.dp)
+                .shadow(2.dp, CircleShape, ambientColor = Color.Black.copy(alpha = 0.06f), spotColor = Color.Black.copy(alpha = 0.06f))
+                .clip(CircleShape)
+                .background(brand.surface)
+                .border(1.dp, brand.hairline, CircleShape)
+                .clickable(role = androidx.compose.ui.semantics.Role.Button, onClick = onClick)
+                .semantics { contentDescription = label }
+                .testTag(tag),
+        ) {
+            Icon(glyph, null, tint = brand.ink, modifier = Modifier.size(24.dp))
+        }
+        if (count > 0) NewCount(count, Modifier.align(Alignment.TopEnd).offset(x = 4.dp, y = (-4).dp))
+    }
+}
+
+/**
+ * THE COUNT ON THE BELL (Style.swift NewCount; Hidde, 2026-12-14: the dot was
+ * "raar klein", then "Ja, B op 20"): a red 20 badge in a 2 white ring, 12 bold,
+ * one digit a true circle, "9+" past nine as a pill. Numbers in
+ * data/new-count.json; qa check_the_count_on_the_bell_is_one_look().
+ */
+@Composable
+fun NewCount(count: Int, modifier: Modifier = Modifier) {
     val brand = Brand.colors
     Box(
         contentAlignment = Alignment.Center,
-        modifier = Modifier
-            .size(44.dp)
-            .shadow(2.dp, CircleShape, ambientColor = Color.Black.copy(alpha = 0.06f), spotColor = Color.Black.copy(alpha = 0.06f))
-            .clip(CircleShape)
-            .background(brand.surface)
-            .border(1.dp, brand.hairline, CircleShape)
-            .clickable(role = androidx.compose.ui.semantics.Role.Button, onClick = onClick)
-            .semantics { contentDescription = label }
-            .testTag(tag),
+        modifier = modifier
+            .heightIn(min = 20.dp, max = 20.dp)
+            .widthIn(min = 20.dp)
+            .background(Color(0xFFD8573F), CircleShape)
+            .border(2.dp, brand.surface, CircleShape)
+            // 4 beside the text, inside the 2 ring.
+            .padding(horizontal = if (count > 9) 6.dp else 0.dp),
     ) {
-        Icon(glyph, null, tint = brand.ink, modifier = Modifier.size(24.dp))
-        if (dot) {
-            Box(
-                Modifier.align(Alignment.TopEnd).offset(x = (-6).dp, y = 6.dp).size(10.dp)
-                    .background(Color(0xFFD8573F), CircleShape).border(2.dp, brand.surface, CircleShape),
-            )
-        }
+        Text(
+            if (count > 9) "9+" else count.toString(),
+            color = Color.White,
+            fontSize = 12.sp,
+            fontWeight = FontWeight.Bold,
+            lineHeight = 12.sp,
+            maxLines = 1,
+            style = androidx.compose.material3.LocalTextStyle.current.copy(fontFeatureSettings = "tnum"),
+        )
     }
 }
 

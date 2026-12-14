@@ -49,7 +49,7 @@ export function bellDropJs(lang: string, sb: string, key: string, agoFn: string)
       cards = v[1];
       list.innerHTML = atActRows(v[0] || [], cards, W);
       fetch(SB + '/rest/v1/rpc/activity_seen', { method: 'POST', headers: h, body: '{}' }).then(function () {
-        document.querySelectorAll('header.bar .bell-dot').forEach(function (d) { d.hidden = true; });
+        document.querySelectorAll('header.bar .bell-count').forEach(function (d) { d.hidden = true; });
       }).catch(function () {});
     });
   }

@@ -1,0 +1,11 @@
+{
+  "_note": "THE COUNT ON THE BELL, ONE LOOK ON EVERY SURFACE (Hidde, 2026-12-14: the red dot for something new was 'raar klein', 6 points of red on the app's 44 disc and 4 px on the website's bell; benchmark and mock in drafts/design-2026-12-14-new-dot, his choice 'Ja, B op 20'). A red badge with the number of new rows in Activity: one digit is a true circle of `size`, more than `cap` reads 'cap+' as a pill with `pad` beside the text inside the ring. Its middle sits on the disc's edge at 45 degrees: `edge` out from the disc's top-right corner on both axes. The bell asks my_activity for `fetch` rows, newest first, so the new ones are always among them. The numbers every platform draws: iOS NewCount (ios/AncientTrees/AncientTrees/Kit/Style.swift), Android NewCount (android/app/src/main/java/app/ancienttrees/ui/Activity.kt), website .bell-count (site/public/assets/style.css, painted by Base.astro atPaintBell). qa check_the_count_on_the_bell_is_one_look() reads this file and each surface. Change a number here and on all three in the same change.",
+  "size": 20,
+  "ring": 2,
+  "font": 12,
+  "pad": 4,
+  "cap": 9,
+  "edge": 4,
+  "fetch": 10,
+  "red": "#D8573F"
+}

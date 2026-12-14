@@ -397,10 +397,11 @@ func scientificNameText(_ sci: String) -> Text {
 /// "kun je daar eens over nadenken, hoe we dat consistenter kunnen maken").
 /// A 44 point white disc with a hairline and a soft shadow, so it reads on a
 /// white page and on the map alike, an 18 point medium glyph in ink, and the
-/// red dot for something new (Instagram's and Strava's bell).
+/// count of what is new (NewCount below).
 struct HeaderDisc: View {
     let symbol: String
-    var dot = false
+    /// New rows in Activity; 0 draws nothing.
+    var count = 0
     var body: some View {
         Image(systemName: symbol)
             // THE SAME IN A NAVIGATION BAR (Hidde, 2026-12-11, build 51: the
@@ -415,13 +416,35 @@ struct HeaderDisc: View {
             .overlay { Circle().strokeBorder(Brand.hairline, lineWidth: 1) }
             .shadow(color: .black.opacity(0.06), radius: 3, y: 1)
             .overlay(alignment: .topTrailing) {
-                if dot {
-                    Circle().fill(Color(red: 0.85, green: 0.34, blue: 0.25))
-                        .frame(width: 10, height: 10)
-                        .overlay(Circle().strokeBorder(Brand.surface, lineWidth: 2))
-                        .offset(x: -6, y: 6)
-                }
+                // Its middle on the disc's edge at 45 degrees
+                // (data/new-count.json `edge`).
+                if count > 0 { NewCount(count: count).offset(x: 4, y: -4) }
             }
             .contentShape(.circle)
+    }
+}
+
+/// THE COUNT ON THE BELL (Hidde, 2026-12-14: the dot was "raar klein", 6
+/// points of red on a 44 disc; "Ja, B op 20" after the benchmark in
+/// drafts/design-2026-12-14-new-dot). Facebook's, YouTube's and LinkedIn's
+/// count: a red 20 badge in a 2 white ring, 12 bold, one digit a true
+/// circle, "9+" past nine as a pill. The numbers live in data/new-count.json
+/// and Android (Activity.kt NewCount) and the website (.bell-count) draw the
+/// same; qa check_the_count_on_the_bell_is_one_look().
+struct NewCount: View {
+    let count: Int
+    var body: some View {
+        Text(count > 9 ? "9+" : "\(count)")
+            .font(.system(size: 12, weight: .bold))
+            .monospacedDigit()
+            .foregroundStyle(.white)
+            .lineLimit(1)
+            .fixedSize()
+            // 4 beside the text, inside the 2 ring.
+            .padding(.horizontal, count > 9 ? 6 : 0)
+            .frame(minWidth: 20, minHeight: 20, maxHeight: 20)
+            .background(Capsule().fill(Color(red: 0xD8 / 255, green: 0x57 / 255, blue: 0x3F / 255)))
+            .overlay(Capsule().strokeBorder(Brand.surface, lineWidth: 2))
+            .accessibilityHidden(true)
     }
 }

@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-14 session: the bell shows how many are new (Hidde, "Ja, B op 20")
+
+- **Product**: the red dot on the bell was 6 points of red on the app's 44 disc and 4 px on the website's bell. It is now a count, Facebook's and YouTube's way: a red 20 badge in a white ring, 12 bold, one digit a true circle, "9+" past nine, its middle on the bell's edge. iOS (`NewCount` in Style.swift), Android (`NewCount` in Activity.kt) and the website (`.bell-count`, the desktop bell, the phone's menu button and its Activity row). No server change: the bell asks `my_activity` for 10 rows, newest first, and counts `is_new`.
+- One look everywhere: numbers in data/new-count.json, qa `check_the_count_on_the_bell_is_one_look()`. Benchmark and mock: drafts/design-2026-12-14-new-dot.
+- Seen: iOS on the simulator with 3 and with 12 (`-activity-count=`, debug only), the website's CSS on the live page at phone and desktop width, Android compiled. Reaches phones with the next iOS and Android builds; the website with this deploy.
+
 ## 2026-12-14 session: a heart on every feed post
 
 - Live on main (6ad073870): every checked feed post carries a heart now, also trees and photos sent through the website's form (`tip-<n>`) or by mail (`tree:<id>`); 51 of 1085 posts had none. iOS and Android with the next build, the web with the next deploy. Tests: FeedPostsTests (iOS) and FeedPostsTest (Android) pass. Bug ESC-2026-12-14-feed-posts-sent-through-the-website-s-fo, fixed.
