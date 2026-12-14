@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-14 third window attempt: nothing to ship
+
+- Same state: no claims, 0 READY, the pending shelf is stale or duplicates (alpujarras, cardiff, cyprus, ronda and others need hand-folding, not writing), own research paused. ios.yml 49230841618 failed with 2 layout findings; the fix commits are on main and run 49252451303 is the proof. Nothing dispatched.
+
 ## 2026-12-14 second window attempt: still nothing to ship
 
 - Re-checked: no claims, 0 READY, 390 trees 'awaiting a writer' are almost all stale or duplicates in data/research (passcheck --pending), own research paused, so no dispatch. iOS run 49252451303 on main is the proof for the explore layout fix. Morning package still missing; Web errors ORANGE open.
