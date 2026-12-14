@@ -608,9 +608,21 @@ def catch_up_pins(done, today):
     return lines
 
 
+SIGHTING_ID = re.compile(r"^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$", re.I)
+
+
+def sighting_row_ids(ids):
+    """Only the ids that are rows of the sightings table (uuids). A tip sent
+    without a photograph is recorded as "tip-<n>" and has no sightings row;
+    one such id in the in.() list made Supabase refuse the whole request
+    (22P02), so no pin moved to any reader's fix (found 2026-12-14)."""
+    return [i for i in ids if SIGHTING_ID.match(str(i))]
+
+
 def supa_coordinates(sighting_ids):
     """{sighting_id: (lat, lng, taken_at)} from Supabase, {} without the key."""
     key = os.environ.get("SUPABASE_SERVICE_KEY")
+    sighting_ids = sighting_row_ids(sighting_ids)
     if not key or not sighting_ids:
         return {}
     import urllib.request

@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-14 session: readers' GPS fixes move pins again
+
+The pin catch-up in sightings_publish.py asked Supabase for the coordinates of every published photo on a rough pin in one request, tips without a photo included. "tip-717" is not a sighting id, so Supabase refused the whole request ("pins: could not read coordinates (HTTPError)" in every reader judge run) and 15 readers' photos with a GPS fix never moved their tree's pin (Melbourne, Fort Lauderdale, Washington, York, Providence and more). Tips are now left out of that request; scripts/test_pin_catch_up_ids.py. The next judge run moves the pins that are within 300 m.
+
 ## 2026-12-14 reader judge: a three-star Play review against the sign-in wall
 
 - **For Hidde: Play review 2555** (three stars, Android): "Swap your personal data for tree locations. The only option is to sign in, there's no preview." This is the sign-in wall at first start, built on your word 2026-12-08 (feed switch `signin_wall` turns it off without a release), and the first public review against it. A suggested Play reply is in drafts/reply-reader-2555-2026-12-14.md, and the idea is filed under "Ideas from readers" in PRODUCT_TODO.md. Closed `needs_hidde`.
