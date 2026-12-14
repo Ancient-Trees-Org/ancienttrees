@@ -474,7 +474,11 @@ def check(screen, large=False):
 
         # Off the LEFT edge counts too, and is how the tree page's "Take me
         # there" button sat at x=-3.5 without anyone noticing.
-        if el.x < -SAME and not in_shelf(el):
+        # A wide photograph cropped by a card that sits on the screen reads as
+        # hanging past it on BOTH sides (cropped_by_its_card); the right edge
+        # had that exemption since 2026-10-10, this one since 2026-12-14
+        # (Discover on iOS 18, an Image at x=-21 inside a tile at 16).
+        if el.x < -SAME and not in_shelf(el) and not cropped_by_its_card(el, W):
             findings.append(("CLIPPED", el,
                              f"starts at x={el.x:.0f}, so it hangs off the left edge"))
 

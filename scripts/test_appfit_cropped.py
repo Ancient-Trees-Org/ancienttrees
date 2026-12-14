@@ -48,6 +48,29 @@ def test_a_photo_off_the_margin_with_nothing_clipping_it_still_drifts():
     assert any(f[0] == "DRIFT" for f in got), got
 
 
+def clipped(*rows):
+    screen = appfit.parse(dump(*PAGE, *rows))[0]
+    return [f for f in appfit.check(screen) if f[0] == "CLIPPED"]
+
+
+# THE LEFT EDGE TOO (ios.yml red on iOS 18, 2026-12-12 to 12-14: Discover's
+# thumbnails reported an Image at x=-21 while the screenshot showed every photo
+# inside its tile). The right edge had this exemption since 2026-10-10; the
+# left one was written before it and never got it.
+def test_a_wide_photo_cropped_by_its_card_does_not_hang_off_the_left():
+    got = clipped(
+        "Button, 0x6, {{16.0, 470.0}, {60.0, 60.0}}, identifier: 'trending-row'",
+        "  Image, 0x7, {{-21.0, 470.0}, {134.0, 60.0}}")
+    assert not got, got
+
+
+def test_a_card_that_hangs_off_the_left_is_still_clipped():
+    got = clipped(
+        "Button, 0x6, {{-21.0, 470.0}, {134.0, 60.0}}, identifier: 'trending-row'",
+        "  Image, 0x7, {{-21.0, 470.0}, {134.0, 60.0}}")
+    assert got, got
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):
