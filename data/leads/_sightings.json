@@ -19961,6 +19961,47 @@
    "seen": "2026-12-14",
    "judged": "2026-12-14",
    "published_as": "meadville/mdv_001"
+  },
+  {
+   "sighting_id": "856ce973-8c9e-4056-8094-2a11727e16cc",
+   "user_id": "p_3d179648f52a09618fc8b912",
+   "mine": false,
+   "name": "The Grand Old Gum, Toodyay",
+   "unsure_among": null,
+   "species": "Flooded Gum",
+   "age": "390",
+   "girth_cm": 810,
+   "girth_hugs": null,
+   "note": "This enormous tree stands between the road and St Stephen's Church in Toodyay. According to the plaque fixed to the tree, this flooded gum is estimated to be at least 390 years old. It was saved from plans to widen the road in the early 1880s by petitions from local residents.",
+   "latitude": -31.549951381491,
+   "longitude": 116.465427183206,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 10,
+   "photo": "p_3d179648f52a09618fc8b912/856CE973-8C9E-4056-8094-2A11727E16CC.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/856ce973-8c9e-4056-8094-2a11727e16cc-extra-1.jpg",
+    "out/sightings/856ce973-8c9e-4056-8094-2a11727e16cc-extra-2.jpg",
+    "out/sightings/856ce973-8c9e-4056-8094-2a11727e16cc-extra-3.jpg"
+   ],
+   "extra_months": [
+    10,
+    10,
+    10
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-14: the whole flooded gum from the footpath of Stirling Terrace, its swollen burred trunk inside a white picket rail beside the Church of Saint Stephen sign, the pale limbs and crown against blue sky, daylight, colour. Plaque read (Plaque screwed to the trunk: 'This Grand Old Gum Tree, recorded in this year of 2024 as 390 + yrs old and with a circumference of 8.1 m or 26.5 Ft, was saved by a petition to stop it's removal for the road widening in the early 1880's.'). Live as toodyay/tdy_001 under the closed list; Shire of Toodyay and Wikipedia confirm the tree.",
+   "seen": "2026-12-14",
+   "judged": "2026-12-14",
+   "published_as": "toodyay/tdy_001"
   }
  ]
 }

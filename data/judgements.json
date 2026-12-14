@@ -46,6 +46,34 @@
    "agreed": null
   },
   {
+   "id": "lead:856ce973-8c9e-4056-8094-2a11727e16cc",
+   "seen": "2026-12-14",
+   "kind": "a tree we do not map",
+   "tree": "The Grand Old Gum, Toodyay",
+   "city": null,
+   "species": "Flooded Gum",
+   "photo": "p_3d179648f52a09618fc8b912/856CE973-8C9E-4056-8094-2A11727E16CC.jpg",
+   "reader_note": "This enormous tree stands between the road and St Stephen's Church in Toodyay. According to the plaque fixed to the tree, this flooded gum is estimated to be at least 390 years old. It was saved from plans to widen the road in the early 1880s by petitions from local residents.",
+   "reader_girth_cm": 810,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Flooded Gum"
+   },
+   "verdict": "publish",
+   "reason": "Live as toodyay/tdy_001. The photograph shows a huge burred flooded gum beside the Stirling Terrace footpath at St Stephen's church gate, public ground. The plaque was read: 390+ years in 2024, 8.1 m round, saved from road widening in the 1880s. The Shire of Toodyay (over 375 years) and Wikipedia confirm it. Pin placed by hand, so approximate. Plaque and trunk photos in the gallery; the child posing stays off (person).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:294aa9e4-23e0-4812-a769-0d3015f40a69",
    "seen": "2026-12-13",
    "kind": "a tree we do not map",

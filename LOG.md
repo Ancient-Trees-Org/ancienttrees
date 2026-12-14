@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-14 reader judge: the Grand Old Gum of Toodyay is live
+
+- A reader sent the **Grand Old Gum** from the app. It is a flooded gum (Eucalyptus rudis) at the gate of St Stephen's Anglican Church on Stirling Terrace, Toodyay, Western Australia, and it is live as toodyay/tdy_001 with their October photograph of the whole tree leading. Toodyay is a new one-tree place with its intro, questions and three FAQ. I read the plaque in their photo and copied it into verify_notes: "390 + yrs old" in 2024, 8.1 m round, saved by a petition against road widening in the early 1880s. girth_cm 810 comes from the plaque. The Shire of Toodyay's St Stephen's page (over 375 years) and Wikipedia (over 400) confirm the tree. The petition story is only on the plaque, and the page says it is the plaque's. The pin was placed by hand at the church gate, so it is approximate. The reader's opening sentence is quoted in the story.
+- Further photographs: the plaque and a view up the trunk are in the gallery. A child posing at the trunk, face covered by a sticker, stays off (`person`).
+- Nothing else waited: no copyright notices, no reports, no note checks, no edits by readers, no feedback.
+
 ## 2026-12-14 night run (seventh attempt): nothing left on the ladder
 
 - Pulled clean, no claims, 0 READY leads, prepare.py names only the two flagged single trees (Wexford street pollard lime: register band only, approximate pin, not worth a story without invention; Taiwan 1). reader_words 0, recognise --stuck 0, health rung 2 clear. Dispatched nothing; own research is paused.

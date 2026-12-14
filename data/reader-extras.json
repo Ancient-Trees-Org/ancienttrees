@@ -2337,6 +2337,27 @@
    },
    "tree": "bengaluru/ben_001"
   },
+  "856ce973-8c9e-4056-8094-2a11727e16cc": {
+   "extras": {
+    "1": {
+     "date": "2026-12-14",
+     "file": "tdy_001-the-grand-old-gum-of-toodyay-856ce973-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-14",
+     "file": "tdy_001-the-grand-old-gum-of-toodyay-856ce973-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-14",
+     "reason": "person",
+     "verdict": "left_out",
+     "what": "a child posing at the trunk, face covered with a sticker"
+    }
+   },
+   "tree": "toodyay/tdy_001"
+  },
   "861d7cdb-6e15-4015-8e3c-e2b0607ca814": {
    "extras": {
     "1": {

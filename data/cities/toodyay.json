@@ -1,0 +1,109 @@
+{
+  "city": "Toodyay",
+  "country": "Australia",
+  "status": "needs_curation",
+  "intro": "Toodyay is an old town in the Avon Valley, about an hour and a half north-east of Perth, its main street lined with nineteenth-century shopfronts. At the gate of St Stephen's Anglican Church on Stirling Terrace stands a flooded gum the Shire puts at over 375 years old, saved, its plaque says, by a petition when the road was widened in the 1880s. A reader sent us its photograph.",
+  "meta_description": "The Grand Old Gum of Toodyay: a flooded gum over 375 years old at St Stephen's Church on Stirling Terrace, saved from road widening in the 1880s.",
+  "hero_tree_id": "tdy_001",
+  "oldest_tree_id": "tdy_001",
+  "trees": [
+    {
+      "id": "tdy_001",
+      "name": "The Grand Old Gum of Toodyay",
+      "species": "Flooded Gum (Eucalyptus rudis)",
+      "age_estimate": "over 390 years by the plaque at its foot; over 375 by the Shire of Toodyay",
+      "age_min": 375,
+      "age_max": null,
+      "age_basis": "source",
+      "girth_cm": 810,
+      "location": {
+        "address": "Beside St Stephen's Anglican Church, Stirling Terrace, Toodyay, Western Australia",
+        "latitude": -31.549951381491,
+        "longitude": 116.465427183206,
+        "neighbourhood": "Toodyay"
+      },
+      "story": "\"This enormous tree stands between the road and St Stephen's Church in Toodyay,\" wrote the reader who sent it to us, and the plaque screwed to its trunk says it is still there because it was \"saved by a petition to stop its removal for the road widening in the early 1880s.\"\n\nThe road is Stirling Terrace, the main street of this old Avon Valley town, and the tree stands at the church gate. The kerb runs almost to its foot, and the tree has stayed where it was while the town grew round it. The trunk is enormous and lumpy, swollen with burls low down, ringed by a white picket rail. Above it the bark turns smooth and pale, and the limbs climb into an open, silvery crown that shades the churchyard.\n\nThe plaque recorded it in 2024 as more than 390 years old, with a trunk 8.1 metres round. The Shire of Toodyay puts it at over 375 years, and says its top was once trimmed to keep it clear of power lines that have since gone underground. That makes it a tree that was already old when European settlers reached the valley in the 1830s.\n\nWalk round the rail to the church side, where the burls are biggest, and read the plaque at its foot.",
+      "how_to_recognise": "On the footpath edge of Stirling Terrace at the church gate: a huge burred gum trunk inside a white picket rail, a small white plaque screwed to it, the Church of Saint Stephen sign beside it.",
+      "access": "Free. On the edge of the footpath of Stirling Terrace, seen from the street at any hour.",
+      "verified_sources": [
+        "https://www.toodyay.wa.gov.au/visit-toodyay/see-do/attractions/st-stephens-anglican-church.aspx (Shire of Toodyay: a flooded gum, Eucalyptus rudis, more than 375 years old towers over the church; upper branches once trimmed for power lines now underground)",
+        "https://en.wikipedia.org/wiki/St_Stephen%27s_Anglican_Church,_Toodyay (the eucalyptus in the churchyard said to be over 400 years old; its removal threatened by development in the past, now a local icon)",
+        "Plaque at the tree (no maker named on it), photographed by a reader 2026-12-14: 390+ years in 2024, 8.1 m round, saved by a petition against road widening in the early 1880s"
+      ],
+      "found_by_reader": {
+        "sighting_id": "856ce973-8c9e-4056-8094-2a11727e16cc",
+        "date": "2026-12-14"
+      },
+      "curation_status": "flagged",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "856ce973-8c9e-4056-8094-2a11727e16cc",
+        "date": "2026-12-14",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix. It sits at the church gate on Stirling Terrace, where the Shire's page puts the tree."
+      },
+      "verify_notes": "2026-12-14 reader judge: sent by a reader through the app (sighting 856ce973-8c9e-4056-8094-2a11727e16cc), name 'The Grand Old Gum, Toodyay', species 'Flooded Gum', age '390', girth 810 cm, pin placed by hand. Photograph viewed: the whole flooded gum from the footpath of Stirling Terrace, its swollen burred trunk inside a white picket rail beside the Church of Saint Stephen sign, the pale limbs and crown against blue sky, daylight, colour. Plaque screwed to the trunk: 'This Grand Old Gum Tree, recorded in this year of 2024 as 390 + yrs old and with a circumference of 8.1 m or 26.5 Ft, was saved by a petition to stop it's removal for the road widening in the early 1880's.' Further photographs: the plaque, a view up the trunk, and a child posing at the trunk with the face covered by a sticker. Shire of Toodyay and Wikipedia confirm a flooded gum of 375 to 400+ years at St Stephen's. The petition story is the plaque's; no other source found for it. Australia is open for research (Hidde, 2026-12-11).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/tdy_001-the-grand-old-gum-of-toodyay.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1248,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_3d179648f52a09618fc8b912",
+        "sighting_id": "856ce973-8c9e-4056-8094-2a11727e16cc",
+        "taken_month": 10,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent through the app (2026-12-14); viewed and approved in the reader-judge run: the whole flooded gum from the footpath of Stirling Terrace, its swollen burred trunk inside a white picket rail beside the Church of Saint Stephen sign, the pale limbs and crown against blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/tdy_001-the-grand-old-gum-of-toodyay-856ce973-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1265,
+          "height": 1600,
+          "taken_month": 10,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_3d179648f52a09618fc8b912",
+          "sighting_id": "856ce973-8c9e-4056-8094-2a11727e16cc-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-14 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/tdy_001-the-grand-old-gum-of-toodyay-856ce973-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1183,
+          "height": 1600,
+          "taken_month": 10,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_3d179648f52a09618fc8b912",
+          "sighting_id": "856ce973-8c9e-4056-8094-2a11727e16cc-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-14 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ],
+  "question_meta": "The oldest tree in Toodyay is the Grand Old Gum, a flooded gum over 375 years old beside St Stephen's Church on Stirling Terrace.",
+  "question_answer": "The Grand Old Gum, a flooded gum beside St Stephen's Anglican Church on Stirling Terrace, is over 375 years old by the Shire of Toodyay and over 390 by the plaque on its trunk.",
+  "question_context": "The Grand Old Gum stands on the edge of Stirling Terrace, Toodyay's main street, at the gate of St Stephen's Anglican Church. It is a flooded gum, Eucalyptus rudis, a tree of the river flats of south-western Australia. The Shire of Toodyay describes it as more than 375 years old and towering over the church, and notes that its upper branches were once trimmed to keep it clear of power lines, which have since been put underground. A plaque screwed to the trunk records it in 2024 as more than 390 years old with a circumference of 8.1 metres, and says it was saved by a petition when the road was to be widened in the early 1880s. Neither age comes from counted rings, so read both as estimates. What a visitor sees is a huge, burred lower trunk inside a white picket rail, with smooth pale limbs above it and a wide open crown over the churchyard. It stands beside the footpath and can be seen at any hour without going in.",
+  "faq": [
+    {
+      "q": "Where is the Grand Old Gum in Toodyay?",
+      "a": "On the edge of Stirling Terrace, at the gate of St Stephen's Anglican Church, inside a white picket rail."
+    },
+    {
+      "q": "How old is the Grand Old Gum?",
+      "a": "The Shire of Toodyay puts it at over 375 years; the plaque on its trunk recorded it in 2024 as over 390 years old."
+    },
+    {
+      "q": "Can I visit the Grand Old Gum?",
+      "a": "Yes. It stands beside the footpath of the main street and can be seen from the street at any hour, free."
+    }
+  ]
+}
