@@ -74,6 +74,21 @@
    "agreed": null
   },
   {
+   "id": "tip:2537",
+   "seen": "2026-12-14",
+   "kind": "a tip without a photograph",
+   "tree": "FE53F8A1-148A-4122-82B6-39E2C363AFD5",
+   "city": "Cranleigh",
+   "species": null,
+   "photo": null,
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "verdict": "lead",
+   "reason": "App row with a GPS fix at a tree on the Newlands Corner downs, Surrey (the app guessed Cranleigh); the reader's words name the old yews there but no photograph or sighting has reached the server. Lead in data/leads/newlands-corner.json, judged from the photograph when it arrives.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:294aa9e4-23e0-4812-a769-0d3015f40a69",
    "seen": "2026-12-13",
    "kind": "a tree we do not map",

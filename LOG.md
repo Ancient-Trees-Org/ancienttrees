@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-14 reader judge: a Newlands Corner yew waits for its photograph
+
+- tip:2537 (app collect, 10:26): a GPS fix at a tree on the Newlands Corner downs, Surrey (the app's "Cranleigh" is a guess about 10 km off), the reader's words about the old yews there, but no photograph on the row and no sighting on the server. Filed as a lead in data/leads/newlands-corner.json, as with Dunsfold (tip 1371); it goes live under the closed list once the photograph arrives. No mail.
+- Nothing else waited: no copyright notices, queue photographs, readers' trees, reports, note checks, readers' edits, feedback or readers' words, and nothing is late in reader_backlog. The 33 `lead` rows in _sightings.json are still our own account's (`mine`) and the Nara rows retired in September. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-14 third window attempt: nothing to ship
 
 - Same state: no claims, 0 READY, the pending shelf is stale or duplicates (alpujarras, cardiff, cyprus, ronda and others need hand-folding, not writing), own research paused. ios.yml 49230841618 failed with 2 layout findings; the fix commits are on main and run 49252451303 is the proof. Nothing dispatched.

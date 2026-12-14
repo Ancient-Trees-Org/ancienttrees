@@ -1,0 +1,14 @@
+{
+  "leads": [
+    {
+      "name": "A yew a reader sent from Newlands Corner, Surrey",
+      "species": "Yew (Taxus baccata)",
+      "latitude": 51.23603,
+      "longitude": -0.51186,
+      "location_precision": "approximate",
+      "source": "reader tip, submission 2537 (2026-12-14), coordinate from the app's GPS standing at the tree",
+      "why": "2026-12-14 reader judge: the app's collect flow sent a GPS fix at the tree on the Newlands Corner downs (east of Guildford; the place 'Cranleigh' on the row is the app's guess, about 10 km off) with words saying the woods there hold many old yews, the spot is near where Agatha Christie's car was found in 1926, and there is a car park, cafe and views. No photograph on the row and no sighting on the server yet, so which trunk and how big is unknown; the species is inferred from their words. No tree of ours or lead within 8 km. When the photograph arrives, judge it under the closed list (GPS fix at the tree, so it goes live if the yew is somewhat special)."
+    }
+  ],
+  "blocked": []
+}
