@@ -95,11 +95,60 @@ def thumb(data):
     return buf.getvalue()
 
 
+# WALK ONLY WHEN SOMETHING CHANGED (2026-12-14, Supabase's Disk IO warning:
+# storage.search had 777k calls, and this script made 975 of them a run, one
+# list per account folder in two buckets, after every deploy and every knock).
+# One row of the private_files table (path out/shared-thumbs-state.json, so a
+# pull writes it under the ignored out/ folder; the thumbs bucket takes JPEG
+# only) keeps what the shared rows looked like at the last walk (how many,
+# newest change); one REST read compares, and the folders are walked only
+# when it differs or the last walk is a day old. A thumb a few hours late is
+# harmless: a tile falls back to the full copy. --full walks regardless.
+STATE = "out/shared-thumbs-state.json"
+FULL_EVERY = 24 * 3600
+
+
+def table_mark():
+    """(count, newest updated_at) of shared rows, from one small read."""
+    r = urllib.request.Request(
+        URL + "/rest/v1/sightings?select=updated_at&shared=eq.true&order=updated_at.desc&limit=1",
+        headers={"apikey": KEY, "Authorization": "Bearer " + KEY, "Prefer": "count=exact"})
+    with urllib.request.urlopen(r, timeout=60) as resp:
+        total = (resp.headers.get("Content-Range") or "*/").split("/")[-1]
+        rows = json.loads(resp.read() or b"[]")
+    return [total, rows[0]["updated_at"] if rows else ""]
+
+
+def read_state():
+    try:
+        rows = json.loads(call("/rest/v1/private_files?select=content&path=eq." + urllib.parse.quote(STATE)))
+        return json.loads(rows[0]["content"]) if rows else {}
+    except Exception:
+        return {}
+
+
+def write_state(mark, now):
+    call("/rest/v1/private_files?on_conflict=path",
+         [{"path": STATE, "content": json.dumps({"mark": mark, "walked": now})},],
+         "POST", headers={"Prefer": "resolution=merge-duplicates,return=minimal"})
+
+
 def main():
     dry = "--dry" in sys.argv
     if not KEY:
         sys.exit("shared_thumbs: no SUPABASE_SERVICE_KEY")
+    import time
     have_bucket = ensure_bucket(dry)
+    try:
+        mark = table_mark()
+    except Exception as e:
+        print(f"shared_thumbs: table not read ({e.__class__.__name__}), walking")
+        mark = None
+    state = read_state()
+    if ("--full" not in sys.argv and mark is not None and state.get("mark") == mark
+            and time.time() - float(state.get("walked") or 0) < FULL_EVERY):
+        print("shared_thumbs: nothing shared or unshared since the last walk, folders not listed")
+        return
     originals = files(SRC)
     thumbs = files(DST) if have_bucket else set()
     orphans = sorted(thumbs - originals)
@@ -121,6 +170,11 @@ def main():
         call(f"/storage/v1/object/{DST}/{q}", small, "POST", raw=True,
              headers={"Content-Type": "image/jpeg", "x-upsert": "true", "cache-control": "max-age=604800"})
         made += 1
+    if have_bucket and mark is not None and not dry:
+        try:
+            write_state(mark, time.time())
+        except Exception as e:
+            print(f"shared_thumbs: state not saved ({e.__class__.__name__}), next run walks again")
     print(f"shared_thumbs: {len(originals)} shared, {made} thumb(s) made "
           f"({read / 1e6:.1f} MB read), {len(orphans)} orphan(s) {'would go' if dry else 'removed'}"
           + (f", {len(missing)} would be made (dry)" if dry else ""))

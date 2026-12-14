@@ -84,7 +84,7 @@ def accounts():
         return None
     out, page = {}, 1
     while True:
-        req = urllib.request.Request(f"{BASE}/auth/v1/admin/users?page={page}&per_page=200",
+        req = urllib.request.Request(f"{BASE}/auth/v1/admin/users?page={page}&per_page=1000",
                                      headers={"apikey": key, "Authorization": f"Bearer {key}"})
         try:
             with urllib.request.urlopen(req, timeout=30) as r:
@@ -94,7 +94,7 @@ def accounts():
         for u in users:
             if u.get("id"):
                 out[ref(u["id"], key)] = u["id"]
-        if len(users) < 200:
+        if len(users) < 1000:
             break
         page += 1
     _ACCOUNTS = out

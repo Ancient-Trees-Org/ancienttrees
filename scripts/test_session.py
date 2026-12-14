@@ -54,14 +54,14 @@ def call(method, path, key, body=None):
 def find_user(key):
     page = 1
     while page < 50:
-        st, d = call("GET", "/auth/v1/admin/users?per_page=200&page=%d" % page, key)
+        st, d = call("GET", "/auth/v1/admin/users?per_page=1000&page=%d" % page, key)
         if st != 200:
             sys.exit("could not list accounts: %s" % st)
         users = d.get("users", []) if isinstance(d, dict) else d
         for u in users:
             if (u.get("email") or "").lower() == EMAIL:
                 return u["id"]
-        if len(users) < 200:
+        if len(users) < 1000:
             return None
         page += 1
     return None

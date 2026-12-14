@@ -158,14 +158,14 @@ def load_accounts():
     key = people.service_key()
     found, page = {}, 1
     while True:
-        req = urllib.request.Request(f"{people.BASE}/auth/v1/admin/users?page={page}&per_page=200",
+        req = urllib.request.Request(f"{people.BASE}/auth/v1/admin/users?page={page}&per_page=1000",
                                      headers={"apikey": key, "Authorization": f"Bearer {key}"})
         with urllib.request.urlopen(req, timeout=30) as r:
             users = json.load(r).get("users") or []
         for u in users:
             if u.get("email"):
                 found[u["email"].lower()] = (u.get("created_at") or "")[:10]
-        if len(users) < 200:
+        if len(users) < 1000:
             break
         page += 1
     if len(found) < MIN_ACCOUNTS:
