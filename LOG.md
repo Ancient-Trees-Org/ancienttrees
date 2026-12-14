@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-14 reader judge: the Perth ambassador's reply, a draft for Hidde
+
+- Only one thing was waiting: a mail reply from Perth's new ambassador (feedback 2530). She is the reader who sent the Grand Old Gum of Toodyay. She thanked us for the "Looking after Perth" mail and said the tree she added "seems to have disappeared". It hadn't: it went live minutes after she wrote, and https://ancienttrees.app/toodyay/grand-old-gum-of-toodyay answers 200 now. This is not a bug. Her mail has her own words, so it is closed `needs_hidde`. **For Hidde: suggested answer in drafts/reply-reader-2530-2026-12-14.md** (mailcheck clean): it gives her the tree's link and asks what she thinks of the Perth list. reader_words marked it done because there is nothing in it to quote.
+- Nothing else waited: no copyright notices, queue photographs, readers' trees, reports, note checks, readers' edits, tips, mailed photos, and nothing is late in reader_backlog. The 33 `lead` rows in _sightings.json are still our own account's (`mine`). qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-14 reader judge: the Grand Old Gum of Toodyay is live
 
 - A reader sent the **Grand Old Gum** from the app. It is a flooded gum (Eucalyptus rudis) at the gate of St Stephen's Anglican Church on Stirling Terrace, Toodyay, Western Australia, and it is live as toodyay/tdy_001 with their October photograph of the whole tree leading. Toodyay is a new one-tree place with its intro, questions and three FAQ. I read the plaque in their photo and copied it into verify_notes: "390 + yrs old" in 2024, 8.1 m round, saved by a petition against road widening in the early 1880s. girth_cm 810 comes from the plaque. The Shire of Toodyay's St Stephen's page (over 375 years) and Wikipedia (over 400) confirm the tree. The petition story is only on the plaque, and the page says it is the plaque's. The pin was placed by hand at the church gate, so it is approximate. The reader's opening sentence is quoted in the story.
