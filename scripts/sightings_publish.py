@@ -588,7 +588,18 @@ def catch_up_pins(done, today):
     missing = [sid for sid, rec in want.items()
                if rec.get("lat") is None and trees.get(rec["tree_id"], (None, None))[1] == "approximate"]
     fetched = supa_coordinates(missing) if missing else {}
+    # A pin the reader dragged on the map by hand is no GPS fix (preflight's
+    # check_a_hand_placed_pin_is_not_a_fix; 2026-12-14, ftl_018 and imr_001).
+    try:
+        placed = {str(l.get("sighting_id") or "").lower()
+                  for l in load(os.path.join(ROOT, "data", "leads", "_sightings.json"), {}).get("leads") or []
+                  if l.get("location_kind") == "placed"}
+    except Exception:
+        placed = set()
     for sid, rec in want.items():
+        if str(sid).lower() in placed:
+            rec["pin_checked"] = today
+            continue
         slug, prec = trees.get(rec["tree_id"], (None, None))
         if slug is None:
             continue

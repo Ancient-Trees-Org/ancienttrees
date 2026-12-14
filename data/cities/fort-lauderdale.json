@@ -879,13 +879,12 @@
         "date": "2026-12-07"
       },
       "curation_status": "flagged",
-      "location_precision": "confirmed",
+      "location_precision": "approximate",
       "pin_source": {
-        "kind": "reader GPS fix",
+        "kind": "reader's hand-placed pin",
         "sighting_id": "e1a38f32-b58d-4cf9-8511-12c205931485",
-        "moved_m": 87,
         "date": "2026-12-14",
-        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
+        "note": "The reader placed this pin by hand on the map; close, not a GPS fix."
       },
       "verify_notes": "2026-12-07 reader judge: sent by a reader through the app (sighting e1a38f32-b58d-4cf9-8511-12c205931485), named 'Sea Grape - Botanical Park, Plantation, FL', species 'Sea Grape', age '30 + years', note 'Root System and peeling bark.'; location_kind placed (hand-placed, so approximate). Photographs viewed: the foot of a sea grape: three stems of flaking grey, cream and orange-tan bark rising from one base, pale ribbed roots running out over bare sandy ground into the lawn, daylight, colour. Further photographs: the whole tree from the lawn, three stems leaning apart under a wide low crown of round leathery leaves, park paths and benches behind; a bark close-up with curling flakes; round leathery leaves on a twig. The pin falls about 20 m south of the OpenStreetMap park polygon named 'Botanical Gardens' (way 155145264, Plantation Gardens), which matches the reader's 'Botanical Park'; 700 m west of ftl_007. No register entry within 100 m. Species plainly Coccoloba uvifera from the round leathery leaves and flaking bark. Published under the closed list for a reader's tree (Hidde, 2026-11-17): a sea grape grown into a three-stemmed tree with a wide root spread is somewhat special for a species usually clipped as a hedge. The age is the reader's.\n2026-12-07: the same reader sent this tree again (sighting a72b8d34) with the same four photographs, an age of 50 years (first sent as 30+) and a pin 87 m west; both pins hand-placed, so the reader's newer word is taken.",
       "photo": {
