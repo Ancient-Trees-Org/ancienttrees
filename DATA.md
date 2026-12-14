@@ -119,17 +119,18 @@ Reader judge: 99 agent minutes yesterday, 260 in the last 7 days.
 | Visitors | 18 | 14 | 9 | 18 | 18 | 20 | 38 | **135** |
 | New accounts | 14 | 11 | 4 | 12 | 7 | 130 | 426 | **604** |
 | Saves | 25 | 12 | 6 | 11 | 3 | 11 | 71 | **139** |
-| Android waitlist | 2 | 1 | 4 | 3 | 0 | 0 | 0 | **10** |
-| App downloads | 54 | 37 | 24 | 18 | 15 | 13 | – | **161** |
-| App deletions | 6 | 6 | 4 | 2 | 4 | 5 | 5 | **32** |
+| iPhone downloads | 54 | 37 | 24 | 18 | 15 | 13 | – | **161** |
+| Android downloads | 2 | 2 | 3 | 3 | 3 | 127 | 451 | **591** |
+| iPhone deletions | 6 | 6 | 4 | 2 | 4 | 5 | 5 | **32** |
 | App phones | 234 | 216 | 195 | 179 | 169 | 319 | 683 | **1713** |
 | Trees opened in the app | 355 | 256 | 288 | 249 | 293 | 768 | 1988 | **4197** |
 | Trees collected | 8 | 8 | 3 | 3 | 6 | 10 | 14 | **52** |
 | Trees sent | 24 | 13 | 3 | 6 | 5 | 12 | 24 | **87** |
 | Feedback | 0 | 0 | 0 | 0 | 0 | 1 | 0 | **1** |
-| Correction on a tree | 0 | 0 | 3 | 1 | 0 | 3 | 1 | **8** |
+| Correction on a tree | 0 | 0 | 2 | 1 | 0 | 2 | 0 | **5** |
 | Pin moved | 0 | 1 | 0 | 0 | 0 | 0 | 1 | **2** |
-| Report on a tree | 0 | 0 | 0 | 0 | 0 | 1 | 3 | **4** |
+| Report on a tree | 0 | 0 | 0 | 0 | 0 | 1 | 1 | **2** |
+| Could not tell which tree | 0 | 0 | 0 | 0 | 0 | 0 | 2 | **2** |
 | Worth-it votes | 3 | 6 | 3 | 3 | 1 | 6 | 20 | **42** |
 | Ambassador asks | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** |
 | Website photos | 1 | 3 | 0 | 8 | 0 | 0 | 0 | **12** |
@@ -138,8 +139,9 @@ Reader judge: 99 agent minutes yesterday, 260 in the last 7 days.
 | Tree notes | 0 | 1 | 1 | 2 | 0 | 4 | 4 | **12** |
 | Photo likes | 7 | 9 | 14 | 10 | 2 | 16 | 22 | **80** |
 | App Store reviews | 0 | 0 | 0 | 0 | 0 | 1 | 0 | **1** |
+| Play Store reviews | 0 | 0 | 1 | 0 | 0 | 1 | 1 | **3** |
 - – means the source has not reported that day yet (Apple's downloads arrive a day or two late), not zero.
-- App deletions count only phones that share analytics with developers, and Apple leaves out days too small to show: read it against the installs of the same day, not as a total.
+- iPhone deletions count only phones that share analytics with developers, and Apple leaves out days too small to show: read it against the installs of the same day, not as a total.
 
 **Trees readers sent, for you to inspect** (6 you have not looked at; ours left out)
 

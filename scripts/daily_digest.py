@@ -2572,6 +2572,15 @@ def day_by_day_section(today):
     # Phones that opened it, trees they opened, trees they stood at. Take me
     # there stays out, as in the headline (2026-10-19).
     ph_key = os.environ.get("POSTHOG_READ_KEY")
+    if not ph_key:
+        # On the Mac the key lives in ~/.ancienttrees-posthog.env: without
+        # this the digest page (show_digest.py recomputes this table) lost
+        # every app row, Android downloads included (2026-12-14).
+        try:
+            import posthog
+            ph_key = posthog.read_key()
+        except Exception:  # noqa: BLE001
+            ph_key = None
     if ph_key:
         try:
             project, _why = _ph_project(ph_key)
