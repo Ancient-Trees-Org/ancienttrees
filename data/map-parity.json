@@ -588,7 +588,7 @@
    "since": "2026-12-09",
    "web": "the phone website keeps Airbnb's tap on the floating card (row above)",
    "ios": "TreeRise.swift with BottomSheet.swift and MapTab.swift: the page waits laid out under the card, rides the finger, its own back, share and report ride with it (a tree you added: back and Edit tree, since the evening of 2026-12-09); the fall eases out and the tab bar returns as it starts; other ways to a tree still push",
-   "android": "TreeRise.kt with MapSheet.kt (cardFollow, cardBack) and MainActivity's TreeRiseLayer (2026-12-10): the page rides the finger from the card's top, a tap rises it, system back, its back arrow and a pull down at its top (nested scroll) take it into the card; the tab bar steps away while it covers; walked on the emulator. Your own trees push their page on both phones' lists; on Android their pins open the page directly, no card",
+   "android": "TreeRise.kt with MapSheet.kt (cardFollow, cardBack) and MainActivity's TreeRiseLayer (2026-12-10): the page rides the finger from the card's top, a tap rises it, system back, its back arrow and a pull down at its top (nested scroll) take it into the card; the tab bar steps away while it covers; walked on the emulator. Your own trees push their page on both phones' lists; on Android their pins open the page directly, no card. Since 2026-12-14 the card's top is read when the finger starts (MapTab.kt cardFollow), since the stored one could be 0 or the sheet's old height and the page stood at the top under a held finger; CardSwipeWalk.aPinsCardRisesIntoItsPageAndFallsBackIntoIt holds the finger halfway. The iPhone needs nothing: TreeRise.swift reads the card's top from its geometry",
    "status": "done"
   },
   {
