@@ -1967,6 +1967,17 @@
    "first_seen": "2026-12-14",
    "status": "open",
    "found_by": "reader"
+  },
+  {
+   "id": "ESC-2026-12-14-a-magnified-photo-in-the-full-screen-vie",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "ios/AncientTrees/AncientTrees/Kit/PhotoViewer.swift",
+   "summary": "A magnified photo in the full-screen viewer pans without limit until only black is left (Android the same)",
+   "first_seen": "2026-12-14",
+   "status": "open",
+   "found_by": "hidde",
+   "test": "AncientTreesTests/PhotoPanBoundsTests + android PhotoPanBoundsTest"
   }
  ]
 }

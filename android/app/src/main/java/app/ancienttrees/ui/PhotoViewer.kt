@@ -65,6 +65,40 @@ import app.ancienttrees.R
 import app.ancienttrees.feed.Photo
 import kotlin.math.abs
 
+/**
+ * How far a magnified photograph may be moved: PhotoViewer.swift's `PanBounds`,
+ * the same arithmetic (Hidde, 2026-12-14: "alle kanten opschuiven tot je m
+ * kwijt bent en een zwart scherm heb"). Apple Photos' and Google Photos' way:
+ * the picture's edge stops at the screen's edge, past it only rubber that stays
+ * under one screen, and it springs back to the edge on release.
+ */
+object PanBounds {
+    /** The picture fitted into the box; an unknown picture is taken as the box. */
+    fun fitted(imgW: Float, imgH: Float, boxW: Float, boxH: Float): Pair<Float, Float> {
+        if (imgW <= 0f || imgH <= 0f || boxW <= 0f || boxH <= 0f) return boxW to boxH
+        val s = minOf(boxW / imgW, boxH / imgH)
+        return imgW * s to imgH * s
+    }
+
+    fun limit(imgW: Float, imgH: Float, boxW: Float, boxH: Float, scale: Float): Offset {
+        val (fw, fh) = fitted(imgW, imgH, boxW, boxH)
+        return Offset(maxOf(0f, (fw * scale - boxW) / 2f), maxOf(0f, (fh * scale - boxH) / 2f))
+    }
+
+    fun clamp(o: Offset, l: Offset) = Offset(o.x.coerceIn(-l.x, l.x), o.y.coerceIn(-l.y, l.y))
+
+    /** UIScrollView's rubber band, (1 - 1 / (x * 0.55 / d + 1)) * d. */
+    fun rubber(o: Offset, l: Offset, boxW: Float, boxH: Float): Offset {
+        fun band(v: Float, lim: Float, d: Float): Float {
+            val over = abs(v) - lim
+            if (over <= 0f || d <= 0f) return v
+            val eased = (1f - 1f / (over * 0.55f / d + 1f)) * d
+            return (if (v < 0f) -1f else 1f) * (lim + eased)
+        }
+        return Offset(band(o.x, l.x, boxW), band(o.y, l.y, boxH))
+    }
+}
+
 @OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
 @Composable
 fun PhotoViewer(
@@ -148,6 +182,12 @@ fun PhotoViewer(
             at = ((at + by) % photos.size + photos.size) % photos.size
         }
         val shown = photos[at.coerceIn(0, photos.size - 1)]
+        // The picture on screen, from the memory RemoteImage drew it from;
+        // until it lands PanBounds bounds by the screen.
+        fun panLimit(boxW: Float, boxH: Float): Offset {
+            val b = (if (wantsOriginal) cachedImage(shown.url) else null) ?: cachedImage(shown.full)
+            return PanBounds.limit(b?.width?.toFloat() ?: 0f, b?.height?.toFloat() ?: 0f, boxW, boxH, scale)
+        }
         BoxWithConstraints(
             Modifier
                 .fillMaxSize()
@@ -180,7 +220,12 @@ fun PhotoViewer(
                                     scale = (scale * zoom).coerceIn(1f, 6f)
                                 }
                                 if (scale > 1f) {
-                                    offset += pan
+                                    // Bounded by the picture's own edge (PanBounds): a
+                                    // pinch out pulls it back in, a drag past the edge
+                                    // only stretches.
+                                    val l = panLimit(size.width.toFloat(), size.height.toFloat())
+                                    offset = if (zoom != 1f) PanBounds.clamp(offset + pan, l)
+                                        else PanBounds.rubber(offset + pan, l, size.width.toFloat(), size.height.toFloat())
                                 } else if (!pinched) {
                                     total += pan
                                     if (abs(total.x) > abs(total.y)) {
@@ -193,6 +238,18 @@ fun PhotoViewer(
                                 }
                                 if (scale > 1f || pinched) event.changes.forEach { if (it.positionChange() != Offset.Zero) it.consume() }
                             } while (event.changes.any { it.pressed })
+                            if (scale > 1f) {
+                                // Back to the edge, the way a scroll view springs (0.3 s, as on iOS).
+                                val edge = PanBounds.clamp(offset, panLimit(size.width.toFloat(), size.height.toFloat()))
+                                if (edge != offset) {
+                                    val from = offset
+                                    scope.launch {
+                                        androidx.compose.animation.core.animate(0f, 1f, animationSpec = tween(300, easing = Motion.EaseOut)) { f, _ ->
+                                            offset = from + (edge - from) * f
+                                        }
+                                    }
+                                }
+                            }
                             if (pinched) {
                                 if (scale > 1.2f) wantsOriginal = true
                                 if (scale <= 1f) reset()

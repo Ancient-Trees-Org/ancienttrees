@@ -22,6 +22,51 @@
 
 import SwiftUI
 
+/// How far a magnified photograph may be moved (Hidde, 2026-12-14: "dan kan die
+/// alle kanten opschuiven tot je m kwijt bent en een zwart scherm heb").
+///
+/// Apple Photos' way, and UIScrollView's, which every iOS viewer inherits: a
+/// zoomed picture pans only until its own edge meets the screen's edge, so
+/// there is always picture under the whole screen (or the picture is centred on
+/// an axis where it is smaller than the screen). Past the edge the finger meets
+/// rubber: the picture follows ever more slowly, never more than one screen
+/// away, and springs back to the edge on release. Pure, so a test holds it;
+/// Android's PhotoViewer.kt `PanBounds` is the same arithmetic.
+enum PanBounds {
+    /// The picture's size once fitted into the box, as `.fit` draws it. An
+    /// unknown picture is taken to fill the box, which still bounds the pan.
+    static func fitted(_ image: CGSize?, in box: CGSize) -> CGSize {
+        guard let image, image.width > 0, image.height > 0, box.width > 0, box.height > 0 else { return box }
+        let s = min(box.width / image.width, box.height / image.height)
+        return CGSize(width: image.width * s, height: image.height * s)
+    }
+
+    /// The furthest the centre may move on each axis at this scale.
+    static func limit(image: CGSize?, box: CGSize, scale: CGFloat) -> CGSize {
+        let f = fitted(image, in: box)
+        return CGSize(width: max(0, (f.width * scale - box.width) / 2),
+                      height: max(0, (f.height * scale - box.height) / 2))
+    }
+
+    static func clamp(_ o: CGSize, to l: CGSize) -> CGSize {
+        CGSize(width: min(max(o.width, -l.width), l.width),
+               height: min(max(o.height, -l.height), l.height))
+    }
+
+    /// UIScrollView's rubber band, (1 - 1 / (x * 0.55 / d + 1)) * d: the
+    /// overshoot grows ever slower and stays under one box `d`.
+    static func rubber(_ o: CGSize, to l: CGSize, box: CGSize) -> CGSize {
+        func band(_ v: CGFloat, _ lim: CGFloat, _ d: CGFloat) -> CGFloat {
+            let over = abs(v) - lim
+            guard over > 0, d > 0 else { return v }
+            let eased = (1 - 1 / (over * 0.55 / d + 1)) * d
+            return (v < 0 ? -1 : 1) * (lim + eased)
+        }
+        return CGSize(width: band(o.width, l.width, box.width),
+                      height: band(o.height, l.height, box.height))
+    }
+}
+
 struct PhotoViewer: View {
     var photo: Photo? = nil
     /// The whole set, when the tree has more than one (2026-09-12). Empty means
@@ -78,6 +123,8 @@ struct PhotoViewer: View {
     /// How far the row of pictures follows the finger sideways.
     @State private var swipe: CGFloat = 0
     @State private var width: CGFloat = 390
+    /// The screen the picture is fitted into, for PanBounds.
+    @State private var box = CGSize(width: 390, height: 844)
 
     /// The set to page through, and the one photograph on screen. `shown` is
     /// the only thing the picture and the credit read, so they cannot disagree.
@@ -130,8 +177,8 @@ struct PhotoViewer: View {
                     }
                 }
                 .offset(x: (gallery.count > 1 ? -geo.size.width : 0) + swipe, y: dragDown)
-                .onAppear { width = geo.size.width }
-                .onChange(of: geo.size.width) { _, w in width = w }
+                .onAppear { width = geo.size.width; box = geo.size }
+                .onChange(of: geo.size) { _, s in width = s.width; box = s }
             }
             .ignoresSafeArea()
                 .gesture(magnify)
@@ -283,9 +330,29 @@ struct PhotoViewer: View {
         }
     }
 
+    /// The size of the picture on screen, from the cache TreePhoto drew it
+    /// from; nil until it has arrived (PanBounds then bounds by the screen).
+    private var imageSize: CGSize? {
+        if let local { return local.size }
+        if let remote { return ImageStore.shared.cached(remote)?.size }
+        guard let photo = shown else { return nil }
+        let big = wantsOriginal ? original.flatMap { ImageStore.shared.cached($0) } : nil
+        return (big ?? photo.full.flatMap { ImageStore.shared.cached($0) })?.size
+    }
+
+    private func limit(_ s: CGFloat) -> CGSize {
+        PanBounds.limit(image: imageSize, box: box, scale: s)
+    }
+
     private var magnify: some Gesture {
         MagnifyGesture()
-            .onChanged { v in scale = max(1, min(steady * v.magnification, 6)) }
+            .onChanged { v in
+                scale = max(1, min(steady * v.magnification, 6))
+                // Zooming out pulls the picture back in with it, so it never
+                // shrinks off to one side of a black screen.
+                offset = PanBounds.clamp(offset, to: limit(scale))
+                settled = offset
+            }
             .onEnded { _ in
                 steady = scale
                 if scale > 1.2 { wantsOriginal = true }
@@ -300,8 +367,9 @@ struct PhotoViewer: View {
                 // because somebody moving around a trunk must not be thrown out
                 // of the viewer for dragging downward.
                 if scale > 1 {
-                    offset = CGSize(width: settled.width + v.translation.width,
-                                    height: settled.height + v.translation.height)
+                    let want = CGSize(width: settled.width + v.translation.width,
+                                      height: settled.height + v.translation.height)
+                    offset = PanBounds.rubber(want, to: limit(scale), box: box)
                 } else {
                     // Both directions follow the finger now: down to close,
                     // sideways to page, the row sliding with it (2026-11-26).
@@ -316,7 +384,13 @@ struct PhotoViewer: View {
                 }
             }
             .onEnded { v in
-                if scale > 1 { settled = offset; return }
+                if scale > 1 {
+                    // Back to the edge, the way a scroll view springs.
+                    let edge = PanBounds.clamp(offset, to: limit(scale))
+                    withAnimation(.spring(duration: 0.3)) { offset = edge }
+                    settled = edge
+                    return
+                }
                 let d = v.translation
                 // Which gesture it WAS is decided at the end by the axis that
                 // moved further, so a slightly crooked swipe still does what
