@@ -2253,6 +2253,22 @@
     "species": "Mexican Sycamore"
    }
   },
+  "59ff3fdc-ac5c-45e0-b94a-4707d7cca558": {
+   "seen_at": "2026-12-14T08:13:56",
+   "tree": "edwinstowe/edw_001",
+   "values": {
+    "age": "800",
+    "girth_cm": 1000,
+    "lat": 53.206373,
+    "lng": -1.07025,
+    "months": [
+     12
+    ],
+    "name": "A tree I found",
+    "note": null,
+    "species": "English Oak"
+   }
+  },
   "5c50a3dc-fadb-4c5e-81d4-74d6e075a5df": {
    "seen_at": "2026-12-07T07:56:36",
    "tree": "istanbul/ist_023",
