@@ -1979,6 +1979,30 @@
    "found_by": "hidde",
    "test": "AncientTreesTests/PhotoPanBoundsTests + android PhotoPanBoundsTest",
    "fixed_in": "d60198dc0"
+  },
+  {
+   "id": "ESC-2026-12-14-people-you-may-know-in-the-feed-empty-fo",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "ios/AncientTrees/AncientTrees/Screens/FeedPeople.swift",
+   "summary": "People you may know in the Feed empty for anyone following 30+: the app sent the follow list as suggested_more skip, which the server caps at 30",
+   "first_seen": "2026-12-14",
+   "status": "fixed",
+   "found_by": "hidde",
+   "test": "qa.py check_people_you_may_know_never_skips_the_follow_list",
+   "fixed_in": "ad7cfd2cb"
+  },
+  {
+   "id": "ESC-2026-12-14-people-you-may-know-missing-in-the-web-f",
+   "surface": "WEB",
+   "kind": "BUG",
+   "file": "site/src/lib/feed-page-js.ts",
+   "summary": "People you may know missing in the web Feed grid on 4 columns: it waited for 24 photographs, the first page shows about 20, so it went in after a scroll above the reader",
+   "first_seen": "2026-12-14",
+   "status": "fixed",
+   "found_by": "hidde",
+   "test": "qa.py check_people_you_may_know_never_skips_the_follow_list",
+   "fixed_in": "ad7cfd2cb"
   }
  ]
 }
