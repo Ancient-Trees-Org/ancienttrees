@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-14 session: every tree's title in the app's seven languages (Hidde, "Ja, vertaal ze")
+
+- data/tree-titles.json now holds nl/de/fr/es/it/pt/ja titles for all 5,479 trees ("De eik van Baarn" on a Dutch phone, not "The Oak of Baarn"). Cities, streets and parks stay as written; country names and the Acropolis take the language's own form. The feed carries them from the next deploy; the app code shipped in 7d3325fa5.
+- health.py rings "Tree titles" when more than 15 live trees lack a current title in any language (`tree_titles.missing()`), so a new or retitled tree that skips BRIEF_WRITING.md "Titles in seven languages" is caught within a day.
+- Cost: seven Opus translation agents, about 1.75M tokens, well over the 1M estimated.
+
 ## 2026-12-14 session: readers' GPS fixes move pins again
 
 The pin catch-up in sightings_publish.py asked Supabase for the coordinates of every published photo on a rough pin in one request, tips without a photo included. "tip-717" is not a sighting id, so Supabase refused the whole request ("pins: could not read coordinates (HTTPError)" in every reader judge run) and 15 readers' photos with a GPS fix never moved their tree's pin (Melbourne, Fort Lauderdale, Washington, York, Providence and more). Tips are now left out of that request; scripts/test_pin_catch_up_ids.py. The next judge run moves the pins that are within 300 m.

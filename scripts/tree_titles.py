@@ -91,6 +91,16 @@ def apply(path):
     print("applied %d titles" % n)
 
 
+MAX_MISSING = 15  # health.py rings above this: a day's new trees fit under it, a forgotten step does not
+
+
+def missing():
+    """Live trees without a current title in at least one language."""
+    live, d = trees(), load()
+    return [tid for tid, t in live.items()
+            if d.get(tid, {}).get("en") != t["name"] or any(l not in d[tid] for l in LANGS)]
+
+
 def status():
     live, d = trees(), load()
     for lang in LANGS:
