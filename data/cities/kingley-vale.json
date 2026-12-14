@@ -54,7 +54,23 @@
         "note": "Photographed by a reader and sent through the app (2026-11-25); viewed and approved by the reader judge on 2026-11-25: a great fluted yew trunk on the left and a lattice of twisting, crossing yew limbs filling the rest of the frame, sunlit, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
         "taken_month": 3,
         "taken_month_basis": "the photograph's own date"
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/kgv_001-the-ancient-yews-of-kingley-vale-b7fd8429.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 900,
+          "taken_month": 10,
+          "people_subject": true,
+          "source": "contributor",
+          "contributor_user_id": "p_38504228c38359599b9ca909",
+          "sighting_id": "b7fd8429-9a61-474a-b48c-56d345ec7ebd",
+          "note": "Photographed by a reader and sent through the app (2026-10-15); a viewing pass approved it on 2026-12-14: a huge fluted red-brown yew with limbs bending to the ground beside a woodland path, a walker with her hand on a limb looking at the camera for scale; daylight and colour; posed, so the gallery and never the lead or the feed Species seen: red-brown flaking fluted yew bark, dark evergreen needles. Fits the description: a cluster of huge fluted red-brown trunks whose limbs bend down and cross, low in the wooded vale.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     }
   ],
   "question_meta": "The ancient yew forest of Kingley Vale near Chichester, with trees up to 2,000 years old: what you will see and how to walk in.",

@@ -4640,6 +4640,21 @@
      "mailed": "2026-12-14"
     }
    ]
+  },
+  "p_38504228c38359599b9ca909": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "b7fd8429-9a61-474a-b48c-56d345ec7ebd",
+     "tree_id": "kgv_001",
+     "tree_name": "The Ancient Yews of Kingley Vale",
+     "city": "Kingley Vale",
+     "city_slug": "kingley-vale",
+     "display_name": null,
+     "live": "2026-12-14"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

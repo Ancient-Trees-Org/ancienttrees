@@ -11478,6 +11478,24 @@
   "7f2e1555-bd1c-427f-bd62-f935e0f26870": {
    "outcome": "lead",
    "date": "2026-12-14"
+  },
+  "dee63f4b-2d09-449e-8a3d-51dd1f6074d5": {
+   "outcome": "rejected",
+   "date": "2026-12-14",
+   "tree_id": "syr_001",
+   "reason": "duplicate: the same frame as the fig's gallery photograph 1 (709d2a35 extra 1), sent again by the reader who added the tree"
+  },
+  "b7fd8429-9a61-474a-b48c-56d345ec7ebd": {
+   "outcome": "added",
+   "date": "2026-12-14",
+   "tree_id": "kgv_001",
+   "city_slug": "kingley-vale",
+   "file": "kgv_001-the-ancient-yews-of-kingley-vale-b7fd8429.jpg",
+   "reason": "a huge fluted red-brown yew with limbs bending to the ground beside a woodland path, a walker with her hand on a limb looking at the camera for scale; daylight and colour; posed, so the gallery and never the lead or the feed Species seen: red-brown flaking fluted yew bark, dark evergreen needles. Fi",
+   "lat": 50.8891138888889,
+   "lon": -0.832747222222222,
+   "extras": 0,
+   "pin_checked": "2026-12-14"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

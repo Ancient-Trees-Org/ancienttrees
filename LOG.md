@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-14 reader judge: a Kingley Vale yew photo in the gallery, a duplicate fig photo left off, one question for Hidde
+
+- **On the site**: a reader's photograph of the Ancient Yews of Kingley Vale (kingley-vale/kgv_001), the huge fluted trunk with a walker's hand on a limb, went into the gallery behind the lead; marked as a posed photo, so it never leads and stays off the Feed.
+- **Left off**: a third photograph of the Moreton Bay Fig in Syracuse (syr_001) from the reader who added it today. It is the same frame as the fig's gallery photograph 1, so it was rejected as a duplicate.
+- **For Hidde**: the reader who sent the Candelabra Pine of Bloemendaal (bmd_001, live) wrote back asking whether it is the kind of tree we want. A suggested Dutch answer, using your standard definition and asking which path passes the tree (the page says we do not know), is in drafts/reply-reader-2550-2026-12-14.md. Feedback 2550 is closed `needs_hidde`.
+- Nothing else waited: no copyright notices, no reports, no note checks, no edits by readers. The 33 open leads in _sightings.json are all our own account's test photographs (`mine`), which a run never publishes.
+
 ## 2026-12-14 session: a tile tag no longer splits a distance (Android and iPhone)
 
 - **Product fix (next builds of both apps)**: on a small Android phone (320 dp) Discover's tree tiles read "Cadiz · 800 / m", "Cadiz · 1000 / m", "Cadiz · 1.0 k / m". Not the line breaker: our own Text() (android ui/Text.kt) copies TextKit's push-out and, seeing "1.3 km" (tied with a no-break space) as one lone word, tied the tag's only break too, so Android had to cut mid-word. The push-out now counts a no-break space as a space, and undoes itself if it ever forces a break inside a word. After: "Cadiz · / 800 m"; normal phones unchanged. Tests: PushOutTest (5, JVM) and TagBreakTest (instrumented, every tile width, fails on the old code). Screenshots in out/tagshots/ (before-cadiz, after-cadiz, normal-cadiz).
