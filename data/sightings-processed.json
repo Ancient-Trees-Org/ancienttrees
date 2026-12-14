@@ -1199,13 +1199,21 @@
    "outcome": "published",
    "date": "2026-11-15",
    "tree_id": "gsh_001",
-   "reason": "Whole sequoia on the village green, bright daylight, species clear from bark and habit."
+   "reason": "Whole sequoia on the village green, bright daylight, species clear from bark and habit.",
+   "lat": 53.234810958781,
+   "lon": -7.32068813511157,
+   "taken_at": "2026-11-15T10:56:52+00:00",
+   "pin_checked": "2026-12-14"
   },
   "fda250f8-3d69-4814-98fe-d2aa828e3ac9": {
    "outcome": "published",
    "date": "2026-11-15",
    "tree_id": "dnk_010",
-   "reason": "Whole multi-stemmed Scots pine from foot to crown, person at the trunk for scale, daylight."
+   "reason": "Whole multi-stemmed Scots pine from foot to crown, person at the trunk for scale, daylight.",
+   "lat": 56.4418808708873,
+   "lon": -3.39572431267996,
+   "taken_at": "2026-11-15T11:25:28+00:00",
+   "pin_checked": "2026-12-14"
   },
   "3f2218ef-f368-4ec1-95b5-a1ea20e4b7c5": {
    "outcome": "rejected",
@@ -2069,7 +2077,11 @@
    "outcome": "published",
    "date": "2026-11-17",
    "tree_id": "nbw_001",
-   "city_slug": "north-berwick"
+   "city_slug": "north-berwick",
+   "lat": 56.0506471666667,
+   "lon": -2.70704666666667,
+   "taken_at": "2022-07-03T11:20:08+00:00",
+   "pin_checked": "2026-12-14"
   },
   "57a70549-ac95-452e-894b-3bf467dc26ae": {
    "outcome": "published",
@@ -5726,7 +5738,11 @@
   "decf2f9f-db6f-4555-8c46-b940b0550979": {
    "outcome": "published",
    "date": "2026-11-20",
-   "tree_id": "pvd_001"
+   "tree_id": "pvd_001",
+   "lat": 41.7855164094563,
+   "lon": -71.4163617536123,
+   "taken_at": "2022-09-14T13:37:02+00:00",
+   "pin_checked": "2026-12-14"
   },
   "fc36a7af-dcf1-4c91-a09e-7ab51d1b483d": {
    "outcome": "added",
@@ -5836,19 +5852,31 @@
    "outcome": "published",
    "date": "2026-11-20",
    "tree_id": "mel_021",
-   "reason": "Sent for the Moreton Bay fig mel_005, but the tree in frame is a broadleaf with deeply furrowed, ridged bark, small rounded toothed leaves and no buttress roots: an elm by the look of it, not a fig. A big old trunk at the Rathdowne Street fence of Curtain Square, 15 m from our pin."
+   "reason": "Sent for the Moreton Bay fig mel_005, but the tree in frame is a broadleaf with deeply furrowed, ridged bark, small rounded toothed leaves and no buttress roots: an elm by the look of it, not a fig. A big old trunk at the Rathdowne Street fence of Curtain Square, 15 m from our pin.",
+   "lat": -37.7895190169691,
+   "lon": 144.972353910738,
+   "taken_at": "2026-11-20T22:38:31+00:00",
+   "pin_checked": "2026-12-14"
   },
   "e6688149-4c24-4b27-b5d4-41c7fe1ebb4a": {
    "outcome": "published",
    "date": "2026-11-20",
    "tree_id": "mel_021",
-   "reason": "Same trunk as 87930ec6 from a second reader, a person at its foot for scale: furrowed bark, small rounded toothed leaves, no buttress roots. Not a Moreton Bay fig."
+   "reason": "Same trunk as 87930ec6 from a second reader, a person at its foot for scale: furrowed bark, small rounded toothed leaves, no buttress roots. Not a Moreton Bay fig.",
+   "lat": -37.7895985308372,
+   "lon": 144.972401299072,
+   "taken_at": "2026-11-20T22:35:03+00:00",
+   "pin_checked": "2026-12-14"
   },
   "3f396716-2499-4084-8bc0-84c39d527979": {
    "outcome": "published",
    "date": "2026-11-20",
    "tree_id": "mel_021",
-   "reason": "Same trunk again, the whole tree from the lawn: furrowed bark, elm-like leaves, no buttress roots. Not a Moreton Bay fig."
+   "reason": "Same trunk again, the whole tree from the lawn: furrowed bark, elm-like leaves, no buttress roots. Not a Moreton Bay fig.",
+   "lat": -37.7895985308372,
+   "lon": 144.972401299072,
+   "taken_at": "2026-11-20T22:36:11+00:00",
+   "pin_checked": "2026-12-14"
   },
   "db51a305-e1bc-4fe9-9fe3-6d9c5ed9fa07": {
    "outcome": "published",
@@ -6680,7 +6708,11 @@
    "outcome": "published",
    "date": "2026-11-22",
    "tree_id": "cda_001",
-   "city_slug": "cassano-dadda"
+   "city_slug": "cassano-dadda",
+   "lat": 45.5256962093817,
+   "lon": 9.5240270362858,
+   "taken_at": "2026-11-22T11:57:10+00:00",
+   "pin_checked": "2026-12-14"
   },
   "2dbab77d-6bcf-46e9-aa36-00369790ac15": {
    "outcome": "published",
@@ -7275,7 +7307,11 @@
    "date": "2026-11-23",
    "tree_id": "yor_008",
    "reason": "Not the beech: a big London plane in Dean's Park with York Minster's tower behind and the old Archbishop's Palace arcade at the right, plane leaves on the grass, mottled flaking trunk. The reader named it 'Minster London Plane'; judged as a new tree.",
-   "city_slug": "york"
+   "city_slug": "york",
+   "lat": 53.9631198,
+   "lon": -1.081726,
+   "taken_at": "2026-11-23T12:31:32+00:00",
+   "pin_checked": "2026-12-14"
   },
   "f06ad221-ad18-496b-b15a-50f61b06504c": {
    "outcome": "added",
@@ -8091,7 +8127,11 @@
    "outcome": "published",
    "date": "2026-11-27",
    "tree_id": "wdc_044",
-   "city_slug": "washington-dc"
+   "city_slug": "washington-dc",
+   "lat": 38.9113849286369,
+   "lon": -76.9560320819261,
+   "taken_at": "2026-11-07T16:27:02+00:00",
+   "pin_checked": "2026-12-14"
   },
   "7941c650-7bfd-4e0d-8b0e-3eebde560748": {
    "outcome": "added",
@@ -9471,7 +9511,11 @@
   "11acb5fa-1851-45f0-a658-5a55eca40839": {
    "outcome": "published",
    "date": "2026-12-03",
-   "tree_id": "nav_001"
+   "tree_id": "nav_001",
+   "lat": 45.5939016911604,
+   "lon": 10.2585991124699,
+   "taken_at": "2026-12-03T14:24:04+00:00",
+   "pin_checked": "2026-12-14"
   },
   "b8d2a531-3e63-466c-8d51-92e64a1fbe57": {
    "outcome": "held",
@@ -10190,13 +10234,21 @@
   "e1a38f32-b58d-4cf9-8511-12c205931485": {
    "outcome": "published",
    "date": "2026-12-07",
-   "tree_id": "ftl_018"
+   "tree_id": "ftl_018",
+   "lat": 26.1281550745603,
+   "lon": -80.2315972964269,
+   "taken_at": "2026-12-06T20:00:44+00:00",
+   "pin_checked": "2026-12-14"
   },
   "a72b8d34-87fd-46fa-a543-ab471e9671e5": {
    "outcome": "published",
    "date": "2026-12-07",
    "tree_id": "ftl_018",
-   "note": "duplicate of e1a38f32"
+   "note": "duplicate of e1a38f32",
+   "lat": 26.1283349728617,
+   "lon": -80.2324422551722,
+   "taken_at": "2026-12-06T20:00:50+00:00",
+   "pin_checked": "2026-12-14"
   },
   "6005e288-d591-4a5e-bb92-5d7d65794414": {
    "outcome": "added",
@@ -10531,7 +10583,11 @@
    "city_slug": "imer",
    "tree_id": "imr_001",
    "file": "imr_001-boundary-beech-of-sol-n.jpg",
-   "reason": "New tree from the reader's own December photographs; register 01/E288/TN/22."
+   "reason": "New tree from the reader's own December photographs; register 01/E288/TN/22.",
+   "lat": 46.1493073245274,
+   "lon": 11.7695374844345,
+   "taken_at": "2026-12-08T12:07:24+00:00",
+   "pin_checked": "2026-12-14"
   },
   "tip-2308": {
    "outcome": "published",
@@ -11419,7 +11475,11 @@
    "outcome": "published",
    "date": "2026-12-13",
    "tree_id": "cjx_001",
-   "city_slug": "conjoux"
+   "city_slug": "conjoux",
+   "lat": 50.2367594821396,
+   "lon": 5.06915948279706,
+   "taken_at": "2026-07-05T14:59:42+00:00",
+   "pin_checked": "2026-12-14"
   },
   "5a408805-452e-4139-8780-fdb0ba69b7dc": {
    "outcome": "rejected",

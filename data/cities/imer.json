@@ -17,8 +17,8 @@
       "age_basis": "source",
       "location": {
         "address": "Prati di Solàn (Solan Grande), on the lane between Imèr and the Vanoi valley, Trentino",
-        "latitude": 46.149053,
-        "longitude": 11.76975,
+        "latitude": 46.149307,
+        "longitude": 11.769537,
         "neighbourhood": "Solàn"
       },
       "story": "\"Il grande albero che sorge isolato tra i prati cattura lo sguardo di chi passa,\" begins the board on the walk to this beech above Imèr in Trentino. The big tree standing alone in the meadows catches the eye of whoever passes. A reader photographed the tree and the board and sent us both, asking us to read it.\n\nThe board offers a reason the beech was spared. In 1795 a new boundary was drawn here to divide the land of Imèr from that of Canal San Bovo, from which Imèr had won its independence after decades of negotiation, and perhaps, the board says, this tree was left to grow to mark it. If so it is about 230 years old, the reader's estimate too. It quotes the writer Mario Rigoni Stern on lone trees, whose branches grow thicker and crowns rounder, and calls the beech a tree dear to the gods.\n\nItaly's national list of monumental trees records it as a beech 23 metres tall at Solàn, about a thousand metres up. In the reader's winter photograph its short fluted trunk stands on a bed of copper leaves, a narrow lane curving round it, the bare crown as broad as it is high.\n\nSolàn takes its name from its sunny meadows, once mown by whole families who slept in the hay barns. Walk the lane round the trunk, then step back to see the whole dome.",
@@ -39,12 +39,13 @@
       },
       "verify_notes": "2026-12-08 reader judge: sent by a reader through the app (sighting a03d05f6-a864-4cfa-9fec-c8f27daf62bc), named 'European Beech in Imer', age '231', girth 2300 cm (plainly a slip, 23 m round, so not on the page), note 'Read a photo' (read the sign). Photographs viewed: main, the whole tree in full summer leaf in its meadow, 1170 x 1286 px with no camera data, an iPhone screen's width, so a cropped screenshot, left off until the reader says it is theirs (doubt_photo_live); extra 1, the information board, read and copied below; extra 2, the whole bare beech in December from the meadow, its short fluted grey trunk on a bed of copper leaves, a narrow paved lane curving round it, forest behind, overcast daylight, colour. The MASAF register entry 01/E288/TN/22 (beech, Solan Grande, 23 m) stands 33 m from the reader's hand-placed pin, same species, a lone beech in that meadow: the same tree, so the pin is the register's coordinate (approximate). Information board on the walk (photographed by the reader, 2026-12): 'Il grande albero che sorge isolato tra i prati cattura lo sguardo di chi passa. Forse fu lasciato crescere proprio qui per marcare il nuovo confine, stabilito nel 1795 a separare le proprietà della comunità di Imèr da quelle di Canal San Bovo.' / 'The big isolated tree growing in the meadows catches one's eye in passing. Maybe it was left to grow so it would mark the new borders that were defined in 1795. These borders divided the property of Imèr from that of Canal San Bovo.' It goes on: 'Negli alberi isolati i rami sono più grossi e la chioma è arrotondata' ricorda Mario Rigoni Stern a proposito del faggio ... Il grande faggio, 'albero felice agli dei', doveva forse indicare la forza della nuova comunità amministrativa di Imèr, che dopo decenni di lunghe trattative e tensioni con le sparse comunità della valle del Vanoi ottenne l'autonomia da Canal San Bovo. ... da qui il nome della località, Solàn ... Per molti mesi, interi nuclei famigliari abitavano i masi, dormendo nei fienili. Map: 'voi siete qui', 'Faggio', 'IMÈR Km 3,5 (1 ora)'. The maker's credit in the margin is too small to read.",
       "curation_status": "flagged",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "pin_source": {
-        "kind": "official register coordinate",
+        "kind": "reader GPS fix",
         "sighting_id": "a03d05f6-a864-4cfa-9fec-c8f27daf62bc",
-        "date": "2026-12-08",
-        "note": "MASAF register 01/E288/TN/22, 33 m from the pin the reader placed by hand on the map."
+        "moved_m": 33,
+        "date": "2026-12-14",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
       },
       "photo": {
         "url": "https://ancienttrees.app/photos/imr_001-boundary-beech-of-sol-n.jpg",

@@ -984,8 +984,8 @@
       "location": {
         "address": "Curtain Square, Carlton North VIC 3054",
         "neighbourhood": "Carlton North",
-        "latitude": -37.7895985308372,
-        "longitude": 144.972401299072
+        "latitude": -37.789519,
+        "longitude": 144.972354
       },
       "how_to_recognise": "By the square's fence: a broad single trunk of dark bark furrowed into long ridges, a bush at its foot, and a tall crown of small, rounded, toothed leaves. No buttress roots; that is how you tell it from a fig.",
       "access": "Free, always open. Public City of Yarra park.",
@@ -997,12 +997,13 @@
         "sighting_id": "3f396716-2499-4084-8bc0-84c39d527979",
         "date": "2026-11-20"
       },
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "pin_source": {
-        "kind": "reader's app location",
-        "sighting_id": "3f396716-2499-4084-8bc0-84c39d527979",
-        "date": "2026-11-20",
-        "note": "Two readers' app locations for this trunk agree within 9 m; neither is marked as a fix from the phone, so the pin stays approximate."
+        "kind": "reader GPS fix",
+        "sighting_id": "87930ec6-49a8-4d09-b1aa-233e645888c9",
+        "moved_m": 10,
+        "date": "2026-12-14",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
       },
       "curation_status": "flagged",
       "verify_notes": "2026-11-20 reader judge: sent by a reader through the app (3f396716-2499-4084-8bc0-84c39d527979). Photograph viewed: the whole tree from the lawn, a single deeply furrowed trunk under a tall dense crown of small rounded toothed leaves, the square's fence and parked cars behind, overcast daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name '', species 'None', age 'None', girth None cm. Every figure on the page not in verified_sources is stated as theirs.",
