@@ -73,6 +73,11 @@ Supabase mailed that the project is running out of its Disk IO budget (balance 6
 - Nothing else was waiting: no copyright notices, reports, note checks, edits to readers' trees, unjudged tips or open feedback. The 33 old waiting rows in _sightings.json are all our own account's test sightings from September and October, left as earlier runs left them.
 - qa --source-only, preflight (0 problems) and i18ncheck are clean.
 
+## 2026-12-14 session: Android, a pin's card rises into its page again (a tester's point 7, Hidde "Ja, doe beide")
+
+- **What changed in the product (next Android build).** A tester on build 13 found that swiping a tapped tree's card up slid the tree page in from the right. That was already gone in builds 14 and 15 (TreeRise.kt, 2026-12-10). The stricter test written today found what was left: with the finger held halfway, the page stood at the top of the screen instead of riding the finger, because the card's height was stored when the map screen recomposed rather than when the card had landed. MapTab.kt now reads the card's top when the finger starts. Same as the iPhone now: the page rides the finger out of the card, and a pull down or back returns the card.
+- **Test:** CardSwipeWalk.aPinsCardRisesIntoItsPageAndFallsBackIntoIt (finger held halfway: the page between card and top and not moved sideways; then a pull down and the system back each bring back the same tree's card). It failed before the fix ("stood at 0.0") and passes after, as does the old swipe test. ESC row in data/code-audit.json. No mail: Hidde had already answered the tester.
+
 ## 2026-12-14 reader judge: a big street fig in Bedford, Perth
 
 - **Live:** perth/per_013, The Park Street Fig. A reader sent it through the app; it is the same reader who sent the two Morley tuarts. The photograph shows a huge, dense dome of a crown on a street verge in Bedford, rising above the houses. Their photo has GPS, so the pin is confirmed. The street name comes from OpenStreetMap. They called it a Moreton Bay fig, but the leaves look small for one, so the page says "Fig (Ficus sp.)" and asks readers which fig it is. Their 5 m girth is in the story as theirs. Photo month 12 (from the photo itself); no season_seen, since it is an evergreen. No further photographs to sheet. The congratulation mail goes after the deploy (tell-readers).

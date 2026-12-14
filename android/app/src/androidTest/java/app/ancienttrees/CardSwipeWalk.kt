@@ -77,6 +77,64 @@ class CardSwipeWalk {
         }
     }
 
+    /** The rising page's bounds on screen, or null while it waits hidden (TreeRise.kt). */
+    private fun risen(): androidx.compose.ui.geometry.Rect? {
+        rule.waitForIdle()
+        return rule.onAllNodes(hasTestTag("tree-rise"), useUnmergedTree = true)
+            .fetchSemanticsNodes().firstOrNull()?.boundsInRoot
+    }
+
+    private fun cardBack(waitMs: Long): Boolean {
+        val end = System.currentTimeMillis() + waitMs
+        do {
+            if (risen() == null && rule.onAllNodes(hasText(NAME)).fetchSemanticsNodes().isNotEmpty()) return true
+            Thread.sleep(250)
+        } while (System.currentTimeMillis() < end)
+        return false
+    }
+
+    // ONE SHEET, NO PUSH (Jill, a tester on build 13, 2026-12-12: the card "looks like
+    // a sheet you can scroll", but the page "slides in from the right"). Build 13 pushed
+    // the page sideways; TreeRise.kt (2026-12-10) grows it out of the card as the
+    // iPhone and Google Maps do. The test above passed both, since it only looks at the
+    // end. This one holds the finger halfway and checks the page rides it straight up
+    // over the map, then that a pull down and the system back each put the card back.
+    @Test fun aPinsCardRisesIntoItsPageAndFallsBackIntoIt() {
+        start()
+        val root = rule.onAllNodes(isRoot()).onFirst()
+        // Down on the card, up a quarter of the screen, and held there.
+        root.performTouchInput {
+            down(Offset(width / 2f, height * 0.80f))
+            for (i in 1..10) moveTo(Offset(width / 2f, height * (0.80f - 0.025f * i)))
+        }
+        val mid = risen()
+        shoot("rise-held")
+        root.performTouchInput {
+            moveTo(Offset(width / 2f, height * 0.40f))
+            up()
+        }
+        assertTrue("held halfway, no page rode the finger: it was pushed, not risen", mid != null)
+        assertTrue("held halfway, the page stood at ${mid!!.top}, not between the card and the top", mid.top > 1f)
+        assertTrue("held halfway, the page stood ${mid.left} to the side: it came in sideways", kotlin.math.abs(mid.left) < 1f)
+        assertTrue("let go, the page did not reach the top", treePage(8_000))
+        val top = risen()
+        assertTrue("the open page is not the risen one over the map", top != null && top.top <= 1f && kotlin.math.abs(top.left) < 1f)
+        shoot("rise-top")
+
+        // A pull down from the page's top takes it back into the card, same tree.
+        Thread.sleep(800)
+        root.performTouchInput { swipe(Offset(width * 0.35f, height * 0.55f), Offset(width * 0.35f, height * 0.90f), 300) }
+        assertTrue("a pull down on the page did not bring the tree's card back", cardBack(6_000))
+        shoot("rise-pulled-back")
+
+        // And the phone's own back, from the page standing again.
+        swipeOnCard(0.80f, 0.45f)
+        assertTrue("a second swipe up did not open the page", treePage(8_000))
+        Thread.sleep(500)
+        scenario!!.onActivity { it.onBackPressedDispatcher.onBackPressed() }
+        assertTrue("the system back did not bring the tree's card back", cardBack(6_000))
+    }
+
     @Test fun aSwipeUpOnAPinsCardOpensItsTree() {
         start()
         shoot("before")

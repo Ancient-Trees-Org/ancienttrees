@@ -574,7 +574,15 @@ fun MapTab(
             cardFits = selected != null,
             // A swipe up on the tapped tree's card opens it, as a tap does (2026-12-04).
             cardOpen = selected?.let { t -> { openCard(t) } },
-            cardFollow = if (rise != null && selected != null) { raw -> rise.follow(raw) } else null,
+            // The card's top as it stands NOW, read when the finger starts: the
+            // SideEffect above only runs when this screen recomposes, which can be
+            // before the sheet has measured its card (a tree chosen at launch left
+            // it at 0, so the page stood at the top under a finger held halfway;
+            // CardSwipeWalk.aPinsCardRisesIntoItsPageAndFallsBackIntoIt).
+            cardFollow = if (rise != null && selected != null) { raw ->
+                if (rise.top == null) rise.cardTop = sheet.topPx
+                rise.follow(raw)
+            } else null,
             cardBack = if (rise != null) { { rise.fall(riseScope) } } else null,
             // Airbnb's results list (Hidde, 2026-11-08, build 42; MapTab.swift sheetResults).
             results = true,
