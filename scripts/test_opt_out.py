@@ -14,7 +14,7 @@ CLARE = """Hi
 Please could you take me off your mailing list.
 Thanks, Clare
 
-On Sun, 13 Dec 2026 at 10:02, Ancient Trees <info@ancienttrees.app> wrote:
+On Sun, 13 Dec 2026 at 10:02, Ancient Trees <info@example.org> wrote:
 > Ancient Trees is out on Android.
 > Not for you? Reply and we will not write again.
 """
@@ -33,12 +33,12 @@ def dnc(sent):
 
 def test_clare_goes_on_the_list_once():
     sent, led = files()
-    got = oo.check("BrydenClare@gmail.com", "Re: Ancient Trees is out on Android", CLARE,
+    got = oo.check("Reader@Example.org", "Re: Ancient Trees is out on Android", CLARE,
                    "<m1>", "Sun, 13 Dec 2026 23:36", sent, led)
     assert got and "take me off" in got.lower(), got
-    assert dnc(sent) == ["old@example.org", "brydenclare@gmail.com"]
-    assert oo.check("brydenclare@gmail.com", "", CLARE, "<m1>", "", sent, led) is None
-    assert dnc(sent).count("brydenclare@gmail.com") == 1
+    assert dnc(sent) == ["old@example.org", "reader@example.org"]
+    assert oo.check("reader@example.org", "", CLARE, "<m1>", "", sent, led) is None
+    assert dnc(sent).count("reader@example.org") == 1
 
 
 def test_our_quoted_footer_is_not_their_word():
@@ -64,17 +64,17 @@ def test_other_languages():
 
 def test_undo_sticks():
     sent, led = files()
-    oo.check("a@b.nl", "", "Take me off please", "<m2>", "", sent, led)
-    assert oo.undo("a@b.nl", sent, led) == 1
-    assert "a@b.nl" not in dnc(sent)
-    assert oo.check("a@b.nl", "", "Take me off please", "<m2>", "", sent, led) is None
-    assert "a@b.nl" not in dnc(sent)
+    oo.check("second@example.org", "", "Take me off please", "<m2>", "", sent, led)
+    assert oo.undo("second@example.org", sent, led) == 1
+    assert "second@example.org" not in dnc(sent)
+    assert oo.check("second@example.org", "", "Take me off please", "<m2>", "", sent, led) is None
+    assert "second@example.org" not in dnc(sent)
 
 
 def test_no_send_log_refuses():
     d = pathlib.Path(tempfile.mkdtemp())
     try:
-        oo.check("a@b.nl", "", "unsubscribe", "<m3>", "", d / "none.json", d / "led.json")
+        oo.check("second@example.org", "", "unsubscribe", "<m3>", "", d / "none.json", d / "led.json")
     except SystemExit:
         return
     raise AssertionError("wrote without a pulled send log")
