@@ -764,6 +764,14 @@ final class Sightings {
         if all[i].draft != true { Self.syncOne?(all[i]) }
     }
 
+    /// The sighting of yours a public tree came from, by the sighting id the
+    /// feed carries (`Tree.sid`), or nil when the tree is not yours. The tree
+    /// page keeps Edit tree for it (TreeDetail.ownRow; Hidde, 2026-12-14).
+    nonisolated static func own(sid: String?, in rows: [Sighting]) -> Sighting? {
+        guard let id = sid?.trimmingCharacters(in: .whitespaces).lowercased(), !id.isEmpty else { return nil }
+        return rows.first { $0.id.uuidString.lowercased() == id }
+    }
+
     /// Whether you changed a tree of yours after we took it in: the feed
     /// carries, on the tree your sighting became, the values we last read
     /// (`seen`, scripts/reader_edits.py). Any field that differs is an edit

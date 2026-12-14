@@ -26,6 +26,16 @@ final class EditTreeTests: XCTestCase {
         return s
     }
 
+    /// A tree you added keeps Edit tree on its public page (2026-12-14, an
+    /// Android tester could not edit her tree once it was live).
+    func testYourPublishedTreeIsFoundByItsSightingId() throws {
+        let s = try sighting()
+        XCTAssertEqual(Sightings.own(sid: "6f1a2b3c-0000-4000-8000-000000000001", in: [s])?.id, s.id)
+        XCTAssertNil(Sightings.own(sid: "6f1a2b3c-0000-4000-8000-000000000009", in: [s]))
+        XCTAssertNil(Sightings.own(sid: nil, in: [s]))
+        XCTAssertNil(Sightings.own(sid: "", in: [s]))
+    }
+
     func testNothingChangedIsNotPending() throws {
         XCTAssertFalse(Sightings.pending(try sighting(), seen: try seen()))
     }

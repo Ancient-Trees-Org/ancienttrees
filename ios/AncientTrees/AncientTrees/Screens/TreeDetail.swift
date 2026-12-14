@@ -154,6 +154,18 @@ struct TreeDetail: View {
     private var live: Sightings.Sighting? {
         mine.flatMap { m in sightings.all.first { $0.id == m.id } ?? m }
     }
+    /// YOUR TREE, ON OUR PAGE (Hidde, 2026-12-14, "punt 3 doe het", after an
+    /// Android tester found no way to edit the tree she had added once it was
+    /// live): the public page of a tree that came from your own sighting keeps
+    /// Edit tree in its menu, where everybody else sees Suggest an edit. The
+    /// website's rule (edit-tree-js.ts `pending`, `.et-owner`), Google Maps'
+    /// Edit on your own contribution. Found by the sighting id the feed carries.
+    private var ownRow: Sightings.Sighting? {
+        guard mine == nil, account.isSignedIn else { return nil }
+        return Sightings.own(sid: tree.sid, in: sightings.all)
+    }
+    /// The row Edit tree opens: your own page's, or your tree on ours.
+    private var editable: Sightings.Sighting? { live ?? ownRow }
     /// A tree still being added (Sightings.Sighting.draft): Save at the foot,
     /// no "added" status yet, and leaving asks first.
     private var isDraft: Bool { live?.draft == true }
@@ -691,7 +703,7 @@ struct TreeDetail: View {
                 .environment(account)
         }
         .fullScreenCover(isPresented: $editingTree) {
-            if let m = live {
+            if let m = editable {
                 EditTree(sighting: m, catalogue: catalogue, nearbySpecies: nearbySpecies) {
                     sightings.remove(m.id)
                     leave()
@@ -2928,13 +2940,21 @@ struct TreeDetail: View {
     @ViewBuilder private var oursMenuItems: some View {
         // SUGGEST AN EDIT, first (Hidde, 2026-11-30): Google Maps',
         // komoot's and AllTrails' word for changing a place
-        // somebody else made, checked before it shows.
-        Button {
-            if account.isSignedIn { suggesting = true } else { suggestSignIn = true }
-        } label: {
-            Label("Suggest an edit", systemImage: "pencil")
+        // somebody else made, checked before it shows. On a tree you
+        // added yourself: Edit tree instead (`ownRow`).
+        if ownRow != nil {
+            Button { editingTree = true } label: {
+                Label("Edit tree", systemImage: "pencil")
+            }
+            .accessibilityIdentifier("ours-menu-edit-own")
+        } else {
+            Button {
+                if account.isSignedIn { suggesting = true } else { suggestSignIn = true }
+            } label: {
+                Label("Suggest an edit", systemImage: "pencil")
+            }
+            .accessibilityIdentifier("ours-menu-suggest")
         }
-        .accessibilityIdentifier("ours-menu-suggest")
         Button { report("Something here is wrong:") } label: {
             Label("Something is wrong here", systemImage: "exclamationmark.bubble")
         }

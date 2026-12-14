@@ -168,6 +168,15 @@ class TreePageActions(
     val onNoteDeleted: ((undo: () -> Unit) -> Unit)? = null,
 )
 
+/**
+ * TreeDetail.swift ownRow: the sighting of yours a public tree came from, by the
+ * sighting id the feed carries (`sid`), or null when the tree is not yours.
+ */
+internal fun ownRowOf(sid: String?, rows: List<app.ancienttrees.account.OwnSighting>): app.ancienttrees.account.OwnSighting? {
+    val id = sid?.trim()?.takeIf { it.isNotEmpty() } ?: return null
+    return rows.firstOrNull { it.id.equals(id, ignoreCase = true) }
+}
+
 /** Your photograph as a Photo for the full-screen viewer: the public shared copy. */
 private fun ownAsPhoto(s: app.ancienttrees.account.OwnSighting): app.ancienttrees.feed.Photo? {
     val path = s.photo ?: return null
@@ -351,6 +360,11 @@ private fun TreeDetailInner(
     // Suggest an edit (EditTree.kt), and whether this reader has one open on this tree.
     var suggesting by remember(tree.id) { mutableStateOf(false) }
     var suggestionPending by remember(tree.id) { mutableStateOf(false) }
+    // YOUR TREE, ON OUR PAGE (TreeDetail.swift ownRow; Hidde, 2026-12-14, "punt 3 doe het"):
+    // a tree that came from your own sighting keeps Edit tree in the menu, where
+    // everybody else sees Suggest an edit. The website's rule (edit-tree-js.ts .et-owner).
+    val ownRow = if (signedIn) ownRowOf(tree.sid, actions.myTrees?.all.orEmpty()) else null
+    var editingOwn by remember(tree.id) { mutableStateOf(false) }
     LaunchedEffect(tree.id, signedIn) {
         val token = if (signedIn) account.fresh()?.accessToken else null
         suggestionPending = token != null && openSuggestion(tree.id, token)
@@ -526,6 +540,7 @@ private fun TreeDetailInner(
             onShare = actions.onShare,
             onReport = { reportOpening = it },
             onSuggest = { if (signedIn) suggesting = true else actions.onNeedsSignIn { suggesting = true } },
+            onEditOwn = if (ownRow != null) ({ editingOwn = true }) else null,
         )
 
         ActionBar(
@@ -553,6 +568,22 @@ private fun TreeDetailInner(
             ownViewerAt,
             onDelete = actions.onDeleteOwn?.let { del -> { i: Int -> shots.getOrNull(i)?.let { del(it.id) } } },
         ) { ownViewerAt = -1 }
+    }
+    val editMine = actions.myTrees
+    val editCatalogue = actions.catalogue
+    if (editingOwn && ownRow != null && editMine != null && editCatalogue != null) {
+        EditTree(
+            sighting = ownRow,
+            mine = editMine,
+            catalogue = editCatalogue,
+            onClose = { editingOwn = false },
+            onRemove = {
+                // Not the page's scope (ESC-2026-11-28): leaving must not cancel the removal.
+                kotlinx.coroutines.CoroutineScope(kotlinx.coroutines.Dispatchers.Main).launch { editMine.remove(ownRow.id) }
+                editingOwn = false
+                actions.onBack()
+            },
+        )
     }
     if (suggesting) {
         SuggestEdit(
@@ -887,7 +918,7 @@ private fun AddPhotoPill(enabled: Boolean, onClick: () -> Unit) {
  */
 @Composable
 @OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
-private fun TopButtons(glassState: dev.chrisbanes.haze.HazeState?, tree: Tree, onBack: () -> Unit, onShare: () -> Unit, onReport: (String) -> Unit, onSuggest: () -> Unit) {
+private fun TopButtons(glassState: dev.chrisbanes.haze.HazeState?, tree: Tree, onBack: () -> Unit, onShare: () -> Unit, onReport: (String) -> Unit, onSuggest: () -> Unit, onEditOwn: (() -> Unit)? = null) {
     val brand = Brand.colors
     val glass = brand.ground.copy(alpha = 0.92f)
     var menu by remember { mutableStateOf(false) }
@@ -937,16 +968,29 @@ private fun TopButtons(glassState: dev.chrisbanes.haze.HazeState?, tree: Tree, o
                     Icon(Sym.FeedbackSemibold, null, tint = brand.moss, modifier = Modifier.size(22.dp))
                 }
                 DropdownMenu(expanded = menu, onDismissRequest = { menu = false }, containerColor = brand.surface) {
-                    // SUGGEST AN EDIT, first (TreeDetail.swift ours-menu-suggest, Hidde 2026-11-30).
-                    DropdownMenuItem(
-                        text = { MenuText(stringResource(R.string.et_suggest), brand.ink) },
-                        leadingIcon = { Icon(Sym.Edit, null, tint = brand.ink, modifier = Modifier.size(20.dp)) },
-                        onClick = {
-                            menu = false
-                            onSuggest()
-                        },
-                        modifier = Modifier.testTag("ours-menu-suggest"),
-                    )
+                    // SUGGEST AN EDIT, first (TreeDetail.swift ours-menu-suggest, Hidde 2026-11-30);
+                    // Edit tree in its place on a tree you added (ours-menu-edit-own, 2026-12-14).
+                    if (onEditOwn != null) {
+                        DropdownMenuItem(
+                            text = { MenuText(stringResource(R.string.et_menu), brand.ink) },
+                            leadingIcon = { Icon(Sym.Edit, null, tint = brand.ink, modifier = Modifier.size(20.dp)) },
+                            onClick = {
+                                menu = false
+                                onEditOwn()
+                            },
+                            modifier = Modifier.testTag("ours-menu-edit-own"),
+                        )
+                    } else {
+                        DropdownMenuItem(
+                            text = { MenuText(stringResource(R.string.et_suggest), brand.ink) },
+                            leadingIcon = { Icon(Sym.Edit, null, tint = brand.ink, modifier = Modifier.size(20.dp)) },
+                            onClick = {
+                                menu = false
+                                onSuggest()
+                            },
+                            modifier = Modifier.testTag("ours-menu-suggest"),
+                        )
+                    }
                     val items = listOf(
                         Triple(R.string.menu_wrong, R.string.opening_wrong, Sym.Feedback),
                         Triple(R.string.menu_pin, R.string.opening_pin, Sym.LocationOff),
