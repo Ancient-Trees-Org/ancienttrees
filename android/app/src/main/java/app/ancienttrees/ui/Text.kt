@@ -101,6 +101,32 @@ fun sfStyle(
     textAlign = textAlign,
 )
 
+/**
+ * Whether a two-line text ends on a lone word, so the push-out takes one more
+ * word down. A no-break space ties words the caller meant to keep together
+ * ("1.3 km", "Cadiz ·"), so a last line holding one already ends on two words:
+ * pushing there tied the only break left and Android split the distance
+ * mid-word, "Cadiz · 1.3 k / m" (2026-12-14, Discover's tile tags at 320 dp).
+ */
+internal fun endsOnOneWord(lastLine: String): Boolean {
+    val last = lastLine.trim()
+    return last.isNotEmpty() && last.none { it == ' ' || it == '\u00A0' }
+}
+
+/**
+ * Whether a laid-out text broke inside a word, where no break was allowed: what
+ * Android does when one unbreakable run is wider than the line. A push-out that
+ * leads there is undone, so the text keeps its greedy breaks.
+ */
+internal fun brokeInsideAWord(text: String, lineEnds: List<Int>): Boolean = lineEnds.any { end ->
+    end in 1 until text.length && text[end - 1] !in " \n-/\u2013\u200B" && text[end] != ' ' && !isIdeographic(text[end - 1])
+}
+
+private fun isIdeographic(c: Char): Boolean = Character.isIdeographic(c.code) ||
+    Character.UnicodeBlock.of(c) in setOf(Character.UnicodeBlock.HIRAGANA, Character.UnicodeBlock.KATAKANA, Character.UnicodeBlock.CJK_SYMBOLS_AND_PUNCTUATION, Character.UnicodeBlock.HALFWIDTH_AND_FULLWIDTH_FORMS)
+
+private fun lineEnds(r: TextLayoutResult): List<Int> = (0 until r.lineCount - 1).map { r.getLineEnd(it) }
+
 @Composable
 fun Text(
     text: String,
@@ -129,15 +155,17 @@ fun Text(
     // a no-break space, so the break stays greedy everywhere else.
     val wraps = softWrap && maxLines >= 2
     var pushed by remember(text) { mutableStateOf(false) }
-    val shown = if (wraps && pushed) text.trimEnd().let { t ->
+    var refused by remember(text) { mutableStateOf(false) }
+    val shown = if (wraps && pushed && !refused) text.trimEnd().let { t ->
         val i = t.lastIndexOf(' ')
         if (i > 0) t.substring(0, i) + "\u00A0" + t.substring(i + 1) else text
     } else text
     val styled = if (wraps) style.copy(lineBreak = LineBreak.Simple) else style
     val layout: ((TextLayoutResult) -> Unit)? = if (!wraps) onTextLayout else { r ->
         if (!pushed && r.lineCount == 2 && shown === text) {
-            val last = text.substring(r.getLineStart(1), r.getLineEnd(1)).trim()
-            if (last.isNotEmpty() && ' ' !in last) pushed = true
+            if (endsOnOneWord(text.substring(r.getLineStart(1), r.getLineEnd(1)))) pushed = true
+        } else if (pushed && !refused && shown !== text && brokeInsideAWord(shown, lineEnds(r))) {
+            refused = true
         }
         onTextLayout?.invoke(r)
     }
@@ -176,7 +204,8 @@ fun Text(
     // length, so the styles and links keep their ranges.
     val wraps = softWrap && maxLines >= 2
     var pushed by remember(text) { mutableStateOf(false) }
-    val shown = if (wraps && pushed) {
+    var refused by remember(text) { mutableStateOf(false) }
+    val shown = if (wraps && pushed && !refused) {
         val i = text.text.trimEnd().lastIndexOf(' ')
         if (i > 0) androidx.compose.ui.text.buildAnnotatedString {
             append(text.subSequence(0, i)); append("\u00A0"); append(text.subSequence(i + 1, text.length))
@@ -184,8 +213,9 @@ fun Text(
     } else text
     val layout: (TextLayoutResult) -> Unit = { r ->
         if (wraps && !pushed && r.lineCount == 2 && shown === text) {
-            val last = text.text.substring(r.getLineStart(1), r.getLineEnd(1)).trim()
-            if (last.isNotEmpty() && ' ' !in last) pushed = true
+            if (endsOnOneWord(text.text.substring(r.getLineStart(1), r.getLineEnd(1)))) pushed = true
+        } else if (wraps && pushed && !refused && shown !== text && brokeInsideAWord(shown.text, lineEnds(r))) {
+            refused = true
         }
         onTextLayout(r)
     }

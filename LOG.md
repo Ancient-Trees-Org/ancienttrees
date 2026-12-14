@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-14 session: a tile tag no longer splits a distance (Android and iPhone)
+
+- **Product fix (next builds of both apps)**: on a small Android phone (320 dp) Discover's tree tiles read "Cadiz · 800 / m", "Cadiz · 1000 / m", "Cadiz · 1.0 k / m". Not the line breaker: our own Text() (android ui/Text.kt) copies TextKit's push-out and, seeing "1.3 km" (tied with a no-break space) as one lone word, tied the tag's only break too, so Android had to cut mid-word. The push-out now counts a no-break space as a space, and undoes itself if it ever forces a break inside a word. After: "Cadiz · / 800 m"; normal phones unchanged. Tests: PushOutTest (5, JVM) and TagBreakTest (instrumented, every tile width, fails on the old code). Screenshots in out/tagshots/ (before-cadiz, after-cadiz, normal-cadiz).
+- **iPhone, same class of fault**: its tag used plain spaces, and TextKit at the tile's 96 points wraps long places as "Compostela · 12 / km" and "Wells · 800 / m". Home.swift's tag now ties the dot to the place and the number to its unit, as Android does.
+- **The tag takes a third line when it needs one** (TagPill, both apps): a long place ("Santiago de Compostela · 12 km") did not fit two lines at the tile's width and was cut to "Compostela · 1…", which reads as one km. Short places look as before. Reversible: one number in TagPill on each platform.
+- Seen, not fixed: both apps show "1000 m" for distances from 999.5 m up to 1 km (Units rounds metres before choosing km).
+
 ## 2026-12-14 session: Google, Bing and Apple were locked out by Cloudflare since 12-10; fixed
 
 - **Breakage**: Search Console mailed "Blocked due to access forbidden (403)" twice. The URL Inspection API confirmed it: the homepage (crawled 12-13 22:20) and every page Google fetched after the switch to Cloudflare on 12-10 got a 403; every successful crawl in a 40-page sample predates it, and both sitemaps were last read 12-09/12-10 with an error. Cloudflare's security events showed why: real Googlebot (AS15169), Bingbot and Applebot were blocked by the managed rule "Block AI training crawlers". Cloudflare counts the search crawlers as training crawlers too (their content also feeds Gemini, Copilot, Apple Intelligence), so the 12-10 setting "AI training: Block" took search down with it. In 7 days: Googlebot 736 refused, Bingbot 1,460, Applebot 575.

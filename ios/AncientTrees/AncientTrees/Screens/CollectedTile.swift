@@ -117,7 +117,9 @@ struct TagPill: View {
         Text(text)
             .font(.system(size: 10, weight: .semibold))
             .foregroundStyle(Brand.moss)
-            .lineLimit(2)
+            // Three lines, so a long place keeps its distance whole: at two,
+            // "Santiago de / Compostela · 1…" read as one km (2026-12-14).
+            .lineLimit(3)
             .padding(.horizontal, 6).padding(.vertical, 3)
             .background(Brand.surface, in: .rect(cornerRadius: 8))
     }

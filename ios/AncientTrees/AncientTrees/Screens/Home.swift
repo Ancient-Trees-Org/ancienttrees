@@ -670,8 +670,12 @@ struct HomeView: View {
         // The app's one distance format (Units.short): "400 m", and miles
         // where the person chose them (build 45 pass 3: this line alone said
         // "0.4 km" and ignored the setting).
-        return "\(t.city) · " + (d < 10 ? units.short(km: d)
-                : units.unit == .metric ? String(localized: "\(Int(d.rounded())) km") : String(localized: "\(Int((d * 0.621371).rounded())) mi"))
+        let distance = d < 10 ? units.short(km: d)
+            : units.unit == .metric ? String(localized: "\(Int(d.rounded())) km") : String(localized: "\(Int((d * 0.621371).rounded())) mi")
+        // No-break spaces tie the dot to the place and the number to its unit,
+        // as on Android (2026-12-14: at the tile's 96 points TextKit wrapped
+        // "Santiago de / Compostela · 12 / km" and "Wells · 800 / m").
+        return "\(t.city)\u{00A0}· " + distance.replacingOccurrences(of: " ", with: "\u{00A0}")
     }
 
     private static let visitorLineRoom: CGFloat = 28

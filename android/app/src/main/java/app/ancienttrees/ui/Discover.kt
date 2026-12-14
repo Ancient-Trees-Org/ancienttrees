@@ -945,7 +945,9 @@ fun TagPill(text: String, modifier: Modifier = Modifier) {
         fontSize = (10f * k).sp,
         fontWeight = FontWeight.SemiBold,
         color = brand.moss,
-        maxLines = 2,
+        // Three lines, so a long place keeps its distance whole: at two,
+        // "Santiago de / Compostela · 1…" read as one km (2026-12-14).
+        maxLines = 3,
         overflow = TextOverflow.Ellipsis,
         lineHeight = (12f * k).sp,
         modifier = modifier.background(brand.surface, RoundedCornerShape(8.dp)).padding(horizontal = 6.dp, vertical = 3.dp),
