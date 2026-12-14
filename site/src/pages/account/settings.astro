@@ -28,6 +28,7 @@ import { switchOn } from "../../lib/switches";
 const plusOn = switchOn("plus_ask");
 import { icon } from "../../lib/icons";
 import { DOWNSIZE_JS } from "../../lib/image-downsize-js";
+import { AVATAR_CROP_JS } from "../../lib/avatar-crop-js";
 import ProfileEditor from "../../components/ProfileEditor.astro";
 import { PROFILE_EDITOR_JS } from "../../lib/profile-editor-js";
 import { SUPABASE_URL, SUPABASE_KEY } from "../../lib/site-config";
@@ -202,7 +203,7 @@ const crumbItems: [string, string | null][] = [
     </div>
   </Sheet>
 </main>
-<Fragment slot="scripts" set:html={COUNTRY_JS + DOWNSIZE_JS + PROFILE_EDITOR_JS + `
+<Fragment slot="scripts" set:html={COUNTRY_JS + DOWNSIZE_JS + AVATAR_CROP_JS + PROFILE_EDITOR_JS + `
 <script>
 (function() {
   var SB = "${SUPABASE_URL}", KEY = "${SUPABASE_KEY}";

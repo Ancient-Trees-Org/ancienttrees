@@ -72,6 +72,7 @@ final class ScreenDepthTests: XCTestCase {
         check(AmbassadorRow.self)
         check(AmbassadorWantedRow.self)
         check(AppIconTile.self)
+        check(AvatarCropper.self)
         check(Chip.self)
         check(CollectIntro.self)
         check(CollectSheet.self)

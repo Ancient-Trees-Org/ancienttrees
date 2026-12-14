@@ -86,6 +86,8 @@ fun ProfileEditorSheet(account: Account, profiles: Profiles, onDismiss: () -> Un
         mutableStateOf(profiles.myCountry ?: if (profiles.myFlagHidden) null else Profiles.countryGuess())
     }
     var preview by remember { mutableStateOf<Bitmap?>(null) }
+    /** A picked photo waiting in Move and Scale (AvatarCropper.kt). */
+    var cropping by remember { mutableStateOf<Bitmap?>(null) }
     var jpeg by remember { mutableStateOf<ByteArray?>(null) }
     var saving by remember { mutableStateOf(false) }
     var failed by remember { mutableStateOf<String?>(null) }
@@ -96,11 +98,27 @@ fun ProfileEditorSheet(account: Account, profiles: Profiles, onDismiss: () -> Un
         scope.launch {
             val raw = withContext(Dispatchers.IO) { runCatching { context.contentResolver.openInputStream(uri)?.use { it.readBytes() } }.getOrNull() }
                 ?: return@launch
-            // 512 is plenty for a face in a 62 point circle.
-            val small = Collector.downsized(raw)?.let { face(it) } ?: return@launch
-            jpeg = small
-            preview = BitmapFactory.decodeByteArray(small, 0, small.size)
+            // Move and Scale first (AvatarCropper; 2026-12-14), from the upright 1600 copy.
+            val upright = Collector.downsized(raw) ?: return@launch
+            cropping = withContext(Dispatchers.Default) { BitmapFactory.decodeByteArray(upright, 0, upright.size) } ?: return@launch
         }
+    }
+    cropping?.let { img ->
+        AvatarCropper(
+            image = img,
+            onCancel = { cropping = null },
+            onChoose = { square ->
+                cropping = null
+                scope.launch {
+                    // 512 is plenty for a face in a 62 point circle.
+                    val small = withContext(Dispatchers.Default) {
+                        ByteArrayOutputStream().use { out -> square.compress(Bitmap.CompressFormat.JPEG, 80, out); out.toByteArray() }
+                    }
+                    jpeg = small
+                    preview = square
+                }
+            },
+        )
     }
 
     fun save() {
@@ -337,13 +355,3 @@ fun MakePublicSheet(onYes: () -> Unit, onNo: () -> Unit) {
     )
 }
 
-/** 512 on the long side, about forty kilobytes (ProfileEditor.swift Sightings.downsized(max: 512)). */
-private suspend fun face(jpeg: ByteArray): ByteArray? = withContext(Dispatchers.Default) {
-    runCatching {
-        val b = BitmapFactory.decodeByteArray(jpeg, 0, jpeg.size) ?: return@runCatching null
-        val side = maxOf(b.width, b.height)
-        val s = if (side > 512) 512f / side else 1f
-        val small = if (s < 1f) Bitmap.createScaledBitmap(b, (b.width * s).toInt(), (b.height * s).toInt(), true) else b
-        ByteArrayOutputStream().use { out -> small.compress(Bitmap.CompressFormat.JPEG, 80, out); out.toByteArray() }
-    }.getOrNull()
-}

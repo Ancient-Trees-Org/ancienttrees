@@ -431,6 +431,10 @@ Read 2026-09-23:
 
 ---
 
+## Cropping a profile picture (2026-12-14)
+
+An Android tester wrote "ik wil mijn profielfoto kunnen inzoomen of uitsnijden"; Hidde: "bouw dit na". **WhatsApp** (Settings, profile photo, choose): the photo full screen under a circle, the rest dimmed, "Move and Scale", pinch and drag, Cancel and Choose. **Instagram**: the same circle over the picked photo before it is set. **Apple's own** picker with editing on (UIImagePickerController allowsEditing, as Contacts uses) titles the step "Move and Scale" with Cancel and Choose at the foot. From memory of these apps, not re-opened that day. Android has no system cropper. **Ours, iOS, Android and web**: after picking, a black full-screen step titled "Move and Scale", the circle the width less 16 a side, the outside dimmed 55%, a thin white rim; pinch (or the wheel on a computer) zooms 1 to 4 times, a drag moves, and the photo never leaves a gap inside the circle; Cancel keeps nothing, Choose keeps the square behind the circle at 512 pixels, which the editor's Save then uploads as before. One arithmetic three times with the same tests: Kit/AvatarCrop.swift, AvatarCrop in ui/AvatarCropper.kt, site/src/lib/avatar-crop-js.ts.
+
 ## Setting a profile picture on the WEB (2026-09-19)
 
 The app has had this since the profile editor shipped: a PhotosPicker, a

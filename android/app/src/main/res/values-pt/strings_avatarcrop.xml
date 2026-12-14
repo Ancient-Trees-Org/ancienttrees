@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Move and Scale for a profile picture (AvatarCropper.kt, Screens/AvatarCropper.swift), 2026-12-14 -->
+<resources>
+    <string name="avatar_crop_title">Mover e redimensionar</string>
+    <string name="avatar_crop_choose">Escolher</string>
+</resources>

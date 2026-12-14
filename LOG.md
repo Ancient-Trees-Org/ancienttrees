@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-14 session: move and zoom your profile picture (Hidde, "bouw dit na", an Android tester's point 6)
+
+- **Product**: after picking a profile picture you now get "Move and Scale", the WhatsApp and Instagram step: the photo under a circle, the rest dimmed, pinch (or the mouse wheel) to zoom up to 4x, drag to move, never a gap inside the circle; Cancel or Choose. Choose keeps the square behind the circle at 512 px and Save uploads it as before. iOS (Screens/AvatarCropper.swift, Kit/AvatarCrop.swift), Android (ui/AvatarCropper.kt) and the website (lib/avatar-crop-js.ts, account and settings pages). Strings in all eight languages on both apps.
+- One arithmetic three times with the same four test cases: AvatarCropTests (iOS, green), AvatarCropTest (Android, green); convention in CONVENTIONS.md "Cropping a profile picture".
+- Seen: the website step at phone width (drag stops at the edge, the chosen circle matches). Reaches phones with the next iOS and Android builds; the website with this deploy.
+
 ## 2026-12-14 session: the bell shows how many are new (Hidde, "Ja, B op 20")
 
 - **Product**: the red dot on the bell was 6 points of red on the app's 44 disc and 4 px on the website's bell. It is now a count, Facebook's and YouTube's way: a red 20 badge in a white ring, 12 bold, one digit a true circle, "9+" past nine, its middle on the bell's edge. iOS (`NewCount` in Style.swift), Android (`NewCount` in Activity.kt) and the website (`.bell-count`, the desktop bell, the phone's menu button and its Activity row). No server change: the bell asks `my_activity` for 10 rows, newest first, and counts `is_new`.

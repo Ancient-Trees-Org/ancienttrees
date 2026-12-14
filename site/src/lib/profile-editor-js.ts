@@ -92,11 +92,17 @@ export const PROFILE_EDITOR_JS = `
   picFile.addEventListener('change', function() {
     var f = picFile.files && picFile.files[0];
     if (!f) return;
-    window.atDownsize(f, 512, function(blob) {
+    // Upright at 1600 first, then Move and Scale (avatar-crop-js.ts, 2026-12-14),
+    // which hands back the 512 square the app uploads.
+    window.atDownsize(f, 1600, function(blob) {
+      picFile.value = '';
       if (!blob) { say('That picture could not be read. Try another one.'); return; }
-      picked = blob;
-      showPicture(URL.createObjectURL(blob));
-      say('Press Save to keep it.');
+      window.atAvatarCrop(blob, function(square) {
+        if (!square) return;
+        picked = square;
+        showPicture(URL.createObjectURL(square));
+        say('Press Save to keep it.');
+      });
     });
   });
 

@@ -26,6 +26,8 @@ struct ProfileEditor: View {
     @State private var country: String?
     @State private var picked: PhotosPickerItem?
     @State private var preview: UIImage?
+    /// A picked photo waiting in Move and Scale (AvatarCropper).
+    @State private var cropping: UIImage?
     @State private var saving = false
     @State private var failed = false
     @State private var reason: String?
@@ -141,8 +143,18 @@ struct ProfileEditor: View {
                 Task {
                     if let data = try? await item.loadTransferable(type: Data.self),
                        let img = UIImage(data: data) {
-                        preview = img
+                        // Move and Scale first (AvatarCropper; 2026-12-14).
+                        cropping = img
                     }
+                    picked = nil
+                }
+            }
+            .fullScreenCover(isPresented: Binding(get: { cropping != nil },
+                                                  set: { if !$0 { cropping = nil } })) {
+                if let img = cropping {
+                    AvatarCropper(image: img,
+                                  onCancel: { cropping = nil },
+                                  onChoose: { preview = $0; cropping = nil })
                 }
             }
         }
