@@ -4631,19 +4631,15 @@
    ]
   },
   "p_ffe017002e31abbb9e50f3b8": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-14",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "70406240-14ac-474f-a647-2f8a28c8b521",
      "tree_id": "cop_030",
-     "tree_name": "The Caucasian Wingnut of Allegade",
-     "city": "Copenhagen",
-     "city_slug": "copenhagen",
-     "display_name": null,
-     "live": "2026-12-14"
+     "mailed": "2026-12-14"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
