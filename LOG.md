@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-14 second window attempt: still nothing to ship
+
+- Re-checked: no claims, 0 READY, 390 trees 'awaiting a writer' are almost all stale or duplicates in data/research (passcheck --pending), own research paused, so no dispatch. iOS run 49252451303 on main is the proof for the explore layout fix. Morning package still missing; Web errors ORANGE open.
+
 ## 2026-12-14 window attempt: nothing to ship, nothing claimed
 
 - No claims standing, 0 READY leads, own research paused. The red iOS run (49230841618, 06:55) is the CLIPPED Image check on explore that f402f2137 fixes; a fresh ios.yml run on main (49252451303) is queued as the proof. Not touched further. Open: Web errors ORANGE (a json SyntaxError on 2 pages), the morning package (ochtendpakket, qa, pers) never ran.
