@@ -20,6 +20,10 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - **For Hidde**: the reader who sent the Candelabra Pine of Bloemendaal (bmd_001, live) wrote back asking whether it is the kind of tree we want. A suggested Dutch answer, using your standard definition and asking which path passes the tree (the page says we do not know), is in drafts/reply-reader-2550-2026-12-14.md. Feedback 2550 is closed `needs_hidde`.
 - Nothing else waited: no copyright notices, no reports, no note checks, no edits by readers. The 33 open leads in _sightings.json are all our own account's test photographs (`mine`), which a run never publishes.
 
+## 2026-12-14 session: the App Store opener photo comes off with the next iPhone version
+
+The first App Store panel (the full-bleed tree photo, "Trees worth the walk") looked pixelated on the store page. Checked Apple's own file of version 1.0.7: it is 1320x2868 but the photo in it is a small image blown up, blocky at full size. Hidde: take it off, as on Play. A live version's screenshots cannot change, so: `asc_screenshots.py --drop 0-hero.png --apply` once the next version exists in Connect (release.py prints the line after every archive), and `appstore_frames.py` makes no opener any more (`OPENER = False`).
+
 ## 2026-12-14 session: a tile tag no longer splits a distance (Android and iPhone)
 
 - **Product fix (next builds of both apps)**: on a small Android phone (320 dp) Discover's tree tiles read "Cadiz · 800 / m", "Cadiz · 1000 / m", "Cadiz · 1.0 k / m". Not the line breaker: our own Text() (android ui/Text.kt) copies TextKit's push-out and, seeing "1.3 km" (tied with a no-break space) as one lone word, tied the tag's only break too, so Android had to cut mid-word. The push-out now counts a no-break space as a space, and undoes itself if it ever forces a break inside a word. After: "Cadiz · / 800 m"; normal phones unchanged. Tests: PushOutTest (5, JVM) and TagBreakTest (instrumented, every tile width, fails on the old code). Screenshots in out/tagshots/ (before-cadiz, after-cadiz, normal-cadiz).

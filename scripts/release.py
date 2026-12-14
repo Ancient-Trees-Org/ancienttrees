@@ -323,6 +323,13 @@ Before you submit it (RELEASE_CHECKLIST.md, "Every build"):
     5. Sign out, sign in again.
   Anything off: escaped.py --add, and no submit.
   At submit: Version Release -> "Release update over 7-day period using phased release".""")
+    # The store's opener photo comes off with the next version (Hidde, 2026-12-14:
+    # "net als bij android die eerste foto even weghalen"); a live version's
+    # screenshots cannot change, so it waits for the version made in Connect.
+    print("""
+Once the new version exists in App Store Connect, before submit:
+  python3 scripts/asc_screenshots.py --drop 0-hero.png          # dry run
+  python3 scripts/asc_screenshots.py --drop 0-hero.png --apply  # takes the opener photo off""")
     return 0
 
 

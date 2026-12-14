@@ -95,6 +95,7 @@ HERO_LINE = "Trees worth the walk,\nwherever you are."
 # Put the file at out/appstore/0-hero.jpg. It is not committed: out/ is
 # ignored, and a photograph in the history buys nothing when the URL is
 # written down.
+OPENER = False
 HERO_SOURCE = "https://images.unsplash.com/photo-1689706085462-93ccce26c411?q=85&w=2400&auto=format&fit=crop"
 
 # HIS ORDER AND HIS WORDS, 2026-08-29. The city comes before the single tree,
@@ -346,8 +347,16 @@ def main():
     alt_dir.mkdir(parents=True, exist_ok=True)
     alt_size = SIZES["6.5-inch"]
 
+    # No opener panel in the App Store either (Hidde, 2026-12-14, the live one
+    # was a small photo blown up and read as pixels on the store page: "net als
+    # bij android die eerste foto even weghalen"). hero() stays for the day he
+    # wants it back; OPENER = True brings it.
     photo = RAW / "0-hero.jpg"
-    if photo.exists():
+    if not OPENER:
+        for stale in (out_dir / "0-hero.png", alt_dir / "0-hero.png"):
+            if stale.exists():
+                stale.unlink()
+    elif photo.exists():
         im = hero(photo, HERO_LINE, ground)
         im.save(out_dir / "0-hero.png")
         resized(im, alt_size).save(alt_dir / "0-hero.png")

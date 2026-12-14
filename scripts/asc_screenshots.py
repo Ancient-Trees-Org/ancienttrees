@@ -9,6 +9,7 @@ show the primary's, which is how Connect already behaves. Nothing here submits.
 
     python3 scripts/asc_screenshots.py <framed-dir>            # dry run
     python3 scripts/asc_screenshots.py <framed-dir> --apply
+    python3 scripts/asc_screenshots.py --drop 0-hero.png [--apply]   # one panel off
 
 Written 2026-10-14 for 1.0.3, when the seven panels were otherwise a drag and
 drop per size per release.
@@ -59,7 +60,42 @@ def upload(set_id, path):
     return shot["id"]
 
 
+def prepared_sets():
+    v = [x for x in call("GET", f"/apps/{APP}/appStoreVersions?limit=5")["data"]
+         if x["attributes"]["appStoreState"] == "PREPARE_FOR_SUBMISSION"]
+    if not v:
+        raise SystemExit("no version in PREPARE_FOR_SUBMISSION (a live version's "
+                         "screenshots cannot change; make the next version in Connect first)")
+    loc = [l for l in call("GET", f"/appStoreVersions/{v[0]['id']}/appStoreVersionLocalizations")["data"]
+           if l["attributes"]["locale"] == PRIMARY][0]
+    return v[0]["attributes"]["versionString"], {
+        s["attributes"]["screenshotDisplayType"]: s["id"]
+        for s in call("GET", f"/appStoreVersionLocalizations/{loc['id']}/appScreenshotSets")["data"]}
+
+
+def drop(name, apply):
+    """Take one panel (by file name) out of every iPhone set, keeping the rest
+    and their order: a new version starts with the live version's screenshots,
+    so this is all it takes to remove one (Hidde, 2026-12-14, the opener photo)."""
+    version, sets = prepared_sets()
+    print(f"version {version}")
+    for kind in ("APP_IPHONE_67", "APP_IPHONE_65"):
+        sid = sets.get(kind)
+        shots = call("GET", f"/appScreenshotSets/{sid}/appScreenshots")["data"] if sid else []
+        hit = [s for s in shots if s["attributes"]["fileName"] == name]
+        print(f"{kind}: {len(shots)} panels, {len(hit)} named {name}")
+        if apply:
+            for s in hit:
+                call("DELETE", f"/appScreenshots/{s['id']}")
+    print("applied" if apply else "dry run; add --apply to write")
+
+
 def main():
+    if "--drop" in sys.argv:
+        i = sys.argv.index("--drop")
+        if i + 1 >= len(sys.argv):
+            raise SystemExit("--drop needs a file name, e.g. 0-hero.png")
+        return drop(sys.argv[i + 1], "--apply" in sys.argv)
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     if not args:
         raise SystemExit(__doc__)
