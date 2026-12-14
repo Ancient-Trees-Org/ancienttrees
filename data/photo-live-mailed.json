@@ -4620,19 +4620,15 @@
    ]
   },
   "p_f85ca121407da9f05ee05c32": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-14",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "10224fce-ab14-4205-bbe5-695592bb559b",
      "tree_id": "gla_007",
-     "tree_name": "The Cadzow Oaks",
-     "city": "Glasgow",
-     "city_slug": "glasgow",
-     "display_name": null,
-     "live": "2026-12-14"
+     "mailed": "2026-12-14"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
