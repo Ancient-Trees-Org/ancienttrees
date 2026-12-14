@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-14 night run, second attempt: nothing to ship
+
+- Claims: none standing. Write shelf: 1 READY lead (reader's Newlands Corner yew) plus 2 verified unpublished (taiwan, wexford), under the 6-tree minimum for a write pass. reader_words, recognise --stuck and enrich: nothing to do. Own research stays paused.
+- health.py: iOS fix run (49280672330) was still pending, the proof is that run. iPhone build 51 exit rate red (1 of 50), no crash reports; pausing the phased release is Hidde's. Web errors orange but under threshold.
+
 ## 2026-12-14 night run: iOS CI red fixed, nothing else needed a run
 
 - **iOS app red (rung 2):** ios.yml failed on 218578bbc with 411 passed, 1 failed: `SignInRuleTests.testAppleFailingNamesItsKind` crashed the test host because it built `Account()`, which reads the Keychain. It now uses `Account(restoring: nil)`, the unit-test door the other tests use (dd86c38bd). Not run here (Linux); the next ios.yml run on main is the proof. The scheduled failures of 12-14 06:55 were not read.
