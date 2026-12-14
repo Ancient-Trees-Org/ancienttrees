@@ -13,6 +13,16 @@ import org.json.JSONObject
 import java.net.URLEncoder
 
 class Saves(private val account: Account) {
+    companion object {
+        /**
+         * The iPhone's merge rule (CloudSync.merge): what the server holds, less what
+         * was taken off on this phone since launch, plus what this phone holds now
+         * (its own times win, as the phone's tap is the newer word).
+         */
+        fun merged(phone: Map<String, Long>, server: Map<String, Long>, takenOff: Set<String>): Map<String, Long> =
+            server.filterKeys { it !in takenOff } + phone
+    }
+
     var hearts by mutableStateOf<Set<String>>(emptySet())
         private set
     var collected by mutableStateOf<Set<String>>(emptySet())
@@ -23,24 +33,35 @@ class Saves(private val account: Account) {
     var collectedAt by mutableStateOf<Map<String, Long>>(emptyMap())
         private set
 
+    // Taken off on this phone since launch (the iPhone's Saved.unsaved and
+    // .unvisited): a read that left the server before the tap must not put it back.
+    private var unsaved = emptySet<String>()
+    private var uncollected = emptySet<String>()
+
     suspend fun load() {
         // The stand-in has no account to read; the seeded lanes stay as they are.
         if (account.standIn) return
         val s = account.fresh() ?: run { forget(); return }
         val saveRows = Supa.rows("/rest/v1/saves?select=tree_id,created_at", s.accessToken)
         val visitRows = Supa.rows("/rest/v1/visited?select=tree_id,visited_at", s.accessToken)
-        heartedAt = saveRows.mapNotNull { r ->
+        val serverHearts = saveRows.mapNotNull { r ->
             r.optString("tree_id").ifEmpty { null }?.let { it to (MyTrees.stamp(r.optString("created_at")) ?: 0L) }
         }.toMap()
-        collectedAt = visitRows.mapNotNull { r ->
+        val serverCollected = visitRows.mapNotNull { r ->
             r.optString("tree_id").ifEmpty { null }?.let { it to (MyTrees.stamp(r.optString("visited_at")) ?: 0L) }
         }.toMap()
+        // MERGED, NEVER REPLACED (CloudSync.merge on the iPhone): a save tapped while
+        // this read was on its way was wiped from the screen when the answer came in,
+        // though the server held it (ButtonWalk on CI's small phone, 2026-12-14).
+        heartedAt = merged(heartedAt, serverHearts, unsaved)
+        collectedAt = merged(collectedAt, serverCollected, uncollected)
         hearts = heartedAt.keys
         collected = collectedAt.keys
     }
 
     /** A tree just collected; the server already holds the row. */
     fun noteCollected(treeId: String) {
+        uncollected = uncollected - treeId
         collected = collected + treeId
         collectedAt = collectedAt + (treeId to System.currentTimeMillis())
     }
@@ -56,9 +77,11 @@ class Saves(private val account: Account) {
         val at = collectedAt[treeId] ?: System.currentTimeMillis()
         collected = collected - treeId
         collectedAt = collectedAt - treeId
+        uncollected = uncollected + treeId
         if (account.standIn) return at
         val ok = Supa.delete("/rest/v1/visited?tree_id=eq.${URLEncoder.encode(treeId, "UTF-8")}", s.accessToken)
         if (!ok) {
+            uncollected = uncollected - treeId
             collected = collected + treeId
             collectedAt = collectedAt + (treeId to at)
             Measure.event("sync_failed", mapOf("tree" to treeId, "why" to "visited"))
@@ -70,6 +93,7 @@ class Saves(private val account: Account) {
     /** Undo: the tick back on the day it was first made (Saved.restoreVisited). */
     suspend fun recollect(treeId: String, at: Long): Boolean {
         val s = account.fresh() ?: return false
+        uncollected = uncollected - treeId
         collected = collected + treeId
         collectedAt = collectedAt + (treeId to at)
         if (account.standIn) return true
@@ -79,6 +103,7 @@ class Saves(private val account: Account) {
             JSONArray().put(JSONObject().put("user_id", s.userId).put("tree_id", treeId).put("visited_at", Collector.day(java.util.Date(at)))),
         )
         if (!ok) {
+            uncollected = uncollected + treeId
             collected = collected - treeId; collectedAt = collectedAt - treeId
             Measure.event("sync_failed", mapOf("tree" to treeId, "why" to "visited"))
         } else {
@@ -98,6 +123,8 @@ class Saves(private val account: Account) {
 
     /** Signed out: what this phone showed goes with the account. */
     fun forget() {
+        unsaved = emptySet()
+        uncollected = emptySet()
         hearts = emptySet()
         collected = emptySet()
         heartedAt = emptyMap()
@@ -111,6 +138,7 @@ class Saves(private val account: Account) {
     suspend fun toggle(treeId: String): Boolean {
         val s = account.fresh() ?: run { Measure.event("sync_failed", mapOf("tree" to treeId, "why" to "no_session")); return false }
         val on = treeId !in hearts
+        unsaved = if (on) unsaved - treeId else unsaved + treeId
         hearts = if (on) hearts + treeId else hearts - treeId
         heartedAt = if (on) heartedAt + (treeId to System.currentTimeMillis()) else heartedAt - treeId
         // The stand-in keeps the change on screen, as the iPhone's local save does.
@@ -126,6 +154,7 @@ class Saves(private val account: Account) {
             Supa.delete("/rest/v1/saves?tree_id=eq.$id", s.accessToken)
         }
         if (!ok) {
+            unsaved = if (on) unsaved + treeId else unsaved - treeId
             hearts = if (on) hearts - treeId else hearts + treeId
             heartedAt = if (on) heartedAt - treeId else heartedAt + (treeId to System.currentTimeMillis())
             // PostHog hears when a change did NOT reach the account (ContentView's saved.onMutate).
