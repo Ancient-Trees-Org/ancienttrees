@@ -50,8 +50,16 @@ jobs:
           else
             git commit -m "Walking routes: the ones new trees had turned back into straight lines"
             for i in 1 2 3 4 5; do
-              if git -c rebase.autoStash=true pull --rebase && git push; then
+              if git -c rebase.autoStash=true pull --rebase && git push > push.out 2>&1; then
+                cat push.out
                 break
+              fi
+              cat push.out 2>/dev/null || true
+              # A refusal by the pre-push hook is not a race: name it and stop
+              # (2026-12-14, see data-digest.yml).
+              if grep -q "pre-push:" push.out 2>/dev/null; then
+                echo "::error title=QA refused the push::$(grep -E '^\s+- ' push.out | head -3 | tr '\n' ' ')"
+                exit 1
               fi
               echo "push race, attempt $i; another workflow landed a commit in between"
               sleep $((i * 5))

@@ -353,8 +353,17 @@ jobs:
             # second, and one rejected push threw the whole digest away.
             pushed=0
             for i in 1 2 3 4 5; do
-              if git -c rebase.autoStash=true pull --rebase && git push; then
+              if git -c rebase.autoStash=true pull --rebase && git push > push.out 2>&1; then
+                cat push.out
                 pushed=1
+                break
+              fi
+              cat push.out 2>/dev/null || true
+              # 2026-12-14: a qa check refused every push for a night and this
+              # loop called it a push race five times a run. A refusal by the
+              # pre-push hook is not a race: say which check, and stop.
+              if grep -q "pre-push:" push.out 2>/dev/null; then
+                echo "::error title=QA refused the push::$(grep -E '^\s+- ' push.out | head -3 | tr '\n' ' ')"
                 break
               fi
               echo "push race, attempt $i; another workflow landed a commit in between"

@@ -147,11 +147,14 @@ def git_dates():
             cwd=ROOT, capture_output=True, text=True, check=True).stdout
     except Exception:
         return {}
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from gitshallow import edge_commits
+    edge = edge_commits(ROOT)  # a shallow clone's grafted edge "adds" every file
     dates, cur, skip = {}, None, False
     for line in raw.splitlines():
         if line.startswith("\x00"):
             sha, _, day = line[1:].partition(" ")
-            skip = any(sha.startswith(b) for b in BULK_COMMITS)
+            skip = sha in edge or any(sha.startswith(b) for b in BULK_COMMITS)
             cur = day
             continue
         f = line.strip()
