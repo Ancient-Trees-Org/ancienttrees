@@ -487,6 +487,38 @@ def main():
         matched.append((i, frm, decode(h.get("Subject")), h.get("Date", ""),
                         " ".join((h.get("Message-ID") or "").split())))
 
+    # OPT-OUTS (Hidde, 2026-12-14, "Yes, build 1", after Clare's "take me off
+    # your mailing list"): every person's mail of the last OPT_OUT_DAYS not yet
+    # judged is read for a no, and a no goes on do_not_contact by itself
+    # (scripts/opt_out.py). Same login, readonly, bodies of matched mails only.
+    import datetime
+    import opt_out
+    cut = datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=opt_out.OPT_OUT_DAYS)
+    seen_ids = opt_out.judged()
+    offs = []
+    for i, frm, subj, date, mid in matched:
+        t = aware(date)
+        if not mid or mid in seen_ids or not t or t < cut or not is_person(frm):
+            continue
+        if i[0] != current:
+            d.select(folder(d, i[0]), readonly=True)
+            current = i[0]
+        ok, raw = d.fetch(i[1], "(BODY.PEEK[])")
+        if ok != "OK" or not raw or not raw[0]:
+            continue
+        phrase = opt_out.check(frm, subj, body_of(email.message_from_bytes(raw[0][1])), mid, date)
+        if phrase:
+            offs.append((frm, phrase))
+    if offs:
+        print(f"OPT-OUTS ({len(offs)}), put on do_not_contact, no reply sent "
+              f"(undo: python3 scripts/opt_out.py --undo <address>):")
+        for frm, phrase in offs:
+            print(f"  {frm}  \"{phrase}\"")
+        print()
+        import subprocess
+        subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                                     "private_store.py"), "push"], check=False)
+
     print(f"inbox since {since}: {len(ids)} messages, {len(matched)} from "
           f"addresses we wrote to, {skipped} never opened.\n")
     if bounces:

@@ -928,6 +928,21 @@ def compose(md, star_html, last_look):
         rows.append(mailed_photos_row())
     except Exception as e:  # noqa: BLE001
         rows.append(_row("Mailed photos", "?", inner="<p>%s</p>" % html.escape(str(e)[:120])))
+    # Who asked to be taken off this week, put on do_not_contact by the inbox
+    # read (scripts/opt_out.py; Hidde, 2026-12-14, "Yes, build 1"). Only when
+    # there is one; each line says how to undo it.
+    try:
+        import opt_out
+        offs = opt_out.recent()
+        if offs:
+            rows.append(_row("Taken off our list", "%d this week" % len(offs), inner="<ul>%s</ul>" % "".join(
+                "<li>%s, &ldquo;%s&rdquo;, %s%s</li>" % (
+                    html.escape(r["address"]), html.escape(r["phrase"]), r["added"],
+                    " (undone)" if r.get("undone") else
+                    " &middot; undo: <code>python3 scripts/opt_out.py --undo %s</code>" % html.escape(r["address"]))
+                for r in offs)))
+    except Exception as e:  # noqa: BLE001
+        rows.append(_row("Taken off our list", "?", inner="<p>%s</p>" % html.escape(str(e)[:120])))
     if found.get("amb"):
         a = get("amb")
         rows.append(_row("Ambassador requests", _n(r"\((\d+) ", a), inner=render(a), odd=True))

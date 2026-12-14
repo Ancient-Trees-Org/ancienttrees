@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-14 session: "take me off your list" is handled by itself
+
+Clare replied to the Android launch mail asking to be taken off; her address was already on do_not_contact. Hidde: "Yes, build 1". New scripts/opt_out.py: every outreach_inbox.py read (the morning package, any session) judges people's mails of the last 14 days, cuts off the quoted part (our footer offers a no, so it never counts), and a no in any of our eight languages goes on do_not_contact, then the private store is pushed. No reply goes out. The digest page gets a "Taken off our list" row for a week, each with `opt_out.py --undo <address>`. Ledger in data/outreach-opt-outs.json (private). Tests: scripts/test_opt_out.py. Next step, waiting for his yes: a one-click List-Unsubscribe header (needs a table of addresses).
+
 ## 2026-12-14 session: Supabase Disk IO warning answered
 
 Supabase mailed that the project is running out of its Disk IO budget (balance 61%, memory 80%). Query Performance named the cause: the pg_cron clock dispatches the reader judge every ten minutes with poll=yes, and that counted as a manual dispatch, so every run read the mailbox and pulled the whole 17 MB private store, and the ambassador job pulled it again. Live on main (07831d13a): a clock dispatch keeps to the three-hour mailbox slot, the ambassador job pulls only when `ambassador.py --open` finds a request, `--welcome-missing` runs in the night knock. This also ends the mailbox login every ten minutes that the three-hour slot was built to stop. Next look: storage.search (777k calls, shared_thumbs and sightings_link list every folder) and the auth user list (47k calls), if the balance keeps falling.
