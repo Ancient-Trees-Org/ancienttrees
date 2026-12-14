@@ -6034,14 +6034,13 @@
   },
   {
    "common": "Flooded Gum",
-   "latin": "Eucalyptus grandis",
+   "latin": "Eucalyptus rudis",
    "names": {
     "en": [
-     "grand eucalyptus",
-     "rose gum"
-    ],
-    "ja": [
-     "ユーカリプタス・グランディス"
+     "Western Australian floodedgum",
+     "colaille",
+     "gooloorto",
+     "koolert"
     ]
    }
   },
@@ -15650,6 +15649,17 @@
    }
   },
   {
+   "common": "Tuart",
+   "latin": "Eucalyptus gomphocephala",
+   "names": {
+    "en": [
+     "moorun",
+     "mouarn",
+     "tooart"
+    ]
+   }
+  },
+  {
    "common": "Tuckeroo",
    "latin": "Cupaniopsis anacardioides",
    "names": {
@@ -17323,6 +17333,26 @@
      "ソメイヨシノ",
      "吉野桜",
      "染井吉野"
+    ]
+   }
+  },
+  {
+   "common": "Yucca",
+   "latin": "Yucca sp.",
+   "names": {
+    "nl": [
+     "palmlelie"
+    ],
+    "de": [
+     "Adamsnadel",
+     "Palmlilie",
+     "Palmlilien",
+     "Yucca-Palme"
+    ],
+    "ja": [
+     "ユッカ",
+     "ユッカ属",
+     "青年の木"
     ]
    }
   },
@@ -19109,18 +19139,6 @@
    "common": "Red Flowering Gum",
    "latin": "Eucalyptus ficifolia",
    "mapped": false
-  },
-  {
-   "common": "Tuart",
-   "latin": "Eucalyptus gomphocephala",
-   "mapped": false,
-   "names": {
-    "en": [
-     "moorun",
-     "mouarn",
-     "tooart"
-    ]
-   }
   },
   {
    "common": "Nichol'S Willowleafed Peppermint",
