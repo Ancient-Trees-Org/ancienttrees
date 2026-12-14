@@ -3270,6 +3270,25 @@
     "species": null
    }
   },
+  "856ce973-8c9e-4056-8094-2a11727e16cc": {
+   "seen_at": "2026-12-14T03:43:57",
+   "tree": "toodyay/tdy_001",
+   "values": {
+    "age": "390",
+    "girth_cm": 810,
+    "lat": -31.549951,
+    "lng": 116.465427,
+    "months": [
+     10,
+     10,
+     10,
+     10
+    ],
+    "name": "The Grand Old Gum, Toodyay",
+    "note": "29de2f9dc84d3221",
+    "species": "Flooded Gum"
+   }
+  },
   "861d7cdb-6e15-4015-8e3c-e2b0607ca814": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "casargo/cgo_001",
