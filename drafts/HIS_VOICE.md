@@ -617,3 +617,9 @@ Waste added a chestnut, El Abuelo, to their article on our trees. My reply asked
 ## 2026-12-14: "I completely understand" only answers what the mail names (Julie, Cobham)
 
 Julie declined the ambassador ask because she moves next year. The draft said "I completely understand about the move". Hidde: **"we dont understand the move wtf is that"**. His "I completely understand" form answers a no or a busy, said back to that no; tacked onto news of their life it reads as nonsense. A move, a holiday, a new job: wish them well ("Good luck with the move!") and leave it.
+
+## 2026-12-14: a report that a tree is gone gets thanks, nothing more (Velletri, Dikke Boom)
+
+Two readers told us a tree was gone. The drafts thanked them, said it was off the map, then asked for another tree nearby, and the Velletri one also asked "if the photo showed another tree". Hidde: **"if the photo showed another tree rare vraag"** and **"bedank gewoon vraag niet om meer"**. A reader who reports a loss gets the thanks and what we did. Never an ask on top of that, and never a guess at what went wrong on their side.
+
+Same day, Nick sent a Guardian link. The draft praised the piece. Hidde's whole reply: **"thanks nick for sharing i will have a look :)"**. Answer a shared link at the size it came in.

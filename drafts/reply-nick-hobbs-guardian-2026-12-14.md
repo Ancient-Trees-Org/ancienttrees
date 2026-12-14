@@ -9,7 +9,6 @@ Notes for Hidde:
 ---
 Hi Nick,
 
-Thanks for sharing, what a lovely piece! A live documentary about trees, I'd love to see that.
+Thanks for sharing, I will have a look :)
 
-Thanks again for all your Istanbul trees,
 Hidde
