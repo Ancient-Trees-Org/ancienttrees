@@ -39,6 +39,7 @@ import androidx.compose.ui.test.junit4.createEmptyComposeRule
 import androidx.compose.ui.test.onAllNodesWithTag
 import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.performTouchInput
+import androidx.compose.ui.test.swipe
 import androidx.compose.ui.test.swipeUp
 import androidx.test.core.app.ActivityScenario
 import androidx.test.core.app.ApplicationProvider
@@ -330,7 +331,33 @@ class ButtonWalk {
      */
     private fun reachable(all: List<Pair<Target, Rect>>): List<Pair<Target, Rect>> {
         val barTop = all.filter { it.first.tag.startsWith("tab-") }.minOfOrNull { it.second.top } ?: Float.MAX_VALUE
-        return all.filter { (t, r) -> onScreen(r) && (t.tag.startsWith("tab-") || r.center.y < barTop) }
+        return all.filter { (t, r) -> onScreen(r) && r.center.y > statusBar() && (t.tag.startsWith("tab-") || r.center.y < barTop) }
+    }
+
+    /**
+     * NOR UNDER THE STATUS BAR (2026-12-14): CI's nightly walk on the small phone
+     * tapped save marks at y 74 and tiles at y 6, scrolled up under the status bar
+     * (0 to 81): the system took the finger, as it would on a phone, and five
+     * Discover controls read as dead. The bottom edge has had this since 2026-12-07.
+     */
+    private fun statusBar(): Float {
+        val res = InstrumentationRegistry.getInstrumentation().targetContext.resources
+        val id = res.getIdentifier("status_bar_height", "dimen", "android")
+        return if (id > 0) res.getDimensionPixelSize(id).toFloat() else 0f
+    }
+
+    /** On screen but under the status bar: the next swipe up would only hide it further. */
+    private fun underStatusBar(t: Target): Boolean =
+        buttons().any { (k, r) -> k == t && r.right > 0f && r.left < screen().right && r.center.y in 0f..statusBar() }
+
+    /** A short drag down, bringing back what the last swipe up left under the status bar. */
+    private fun nudgeDown() {
+        runCatching {
+            rule.onAllNodes(isRoot()).onFirst().performTouchInput {
+                swipe(androidx.compose.ui.geometry.Offset(centerX, height * 0.4f), androidx.compose.ui.geometry.Offset(centerX, height * 0.6f), 300)
+            }
+        }
+        rule.waitForIdle()
     }
 
     private fun spot(t: Target): Rect? = reachable(buttons()).firstOrNull { it.first == t }?.second
@@ -351,6 +378,24 @@ class ButtonWalk {
         // second one, and under the test clock that wait moves only while frames are
         // asked for; on a still Feed it never ended and every tile read as dead.
         rule.mainClock.advanceTimeBy(500)
+    }
+
+    /** Every node of every window whose box holds [p], deepest last: what a finger there meets. */
+    private fun underFinger(p: androidx.compose.ui.geometry.Offset): String {
+        val hits = ArrayList<String>()
+        fun walk(n: SemanticsNode, depth: Int) {
+            val b = n.boundsInWindow
+            if (b.contains(p)) {
+                val c = n.config
+                hits.add("$depth:" + (c.getOrNull(SemanticsProperties.TestTag) ?: "") + "/" +
+                    (c.getOrNull(SemanticsProperties.ContentDescription)?.firstOrNull() ?: c.getOrNull(SemanticsProperties.Text)?.firstOrNull()?.text ?: "").take(30) +
+                    (if (SemanticsActions.OnClick in c) "[click]" else "") + "@" + b.top.toInt() + "-" + b.bottom.toInt())
+            }
+            for (k in n.children) walk(k, depth + 1)
+        }
+        val rs = roots()
+        return runCatching { onMain { rs.forEachIndexed { i, r -> hits.add("root$i ${r.boundsInWindow}"); walk(r, 0) } }; hits.joinToString(" ; ") }
+            .getOrDefault("?")
     }
 
     private fun sh(cmd: String) = InstrumentationRegistry.getInstrumentation().uiAutomation.executeShellCommand(cmd).close()
@@ -390,7 +435,7 @@ class ButtonWalk {
             launch(args)
             // Reach it first (scrolling is not the answer looked for), read, then tap.
             var tries = 0
-            while (spot(t) == null && tries < 5) { swipeUp(); tries++ }
+            while (spot(t) == null && tries < 6) { if (underStatusBar(t)) nudgeDown() else swipeUp(); tries++ }
             if (spot(t) == null) { unreachable.add(t.key); continue }
             val before = settled()
             val at = spot(t) ?: run { unreachable.add(t.key); null } ?: continue
@@ -399,6 +444,9 @@ class ButtonWalk {
             tapAt(at)
             if (settled() == before) {
                 dead.add(t.key)
+                // WHERE IT TAPPED AND WHAT LAY THERE (2026-12-14): a dead tap on CI's
+                // small phone said only its name; this says what took the finger.
+                android.util.Log.w("ButtonWalk", "$name dead ${t.key} at ${at.center} | roots ${roots().size} | " + underFinger(at.center))
                 // A DEAD BUTTON LEAVES ITS PICTURE (2026-11-28): the screen before and
                 // after the tap, so a dead tap on a stranger's emulator can be looked at.
                 val safe = (name + "-" + t.key).replace(Regex("[^A-Za-z0-9]+"), "_").take(60)
