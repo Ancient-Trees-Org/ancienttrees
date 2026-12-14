@@ -17,6 +17,11 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 
 The pin catch-up in sightings_publish.py asked Supabase for the coordinates of every published photo on a rough pin in one request, tips without a photo included. "tip-717" is not a sighting id, so Supabase refused the whole request ("pins: could not read coordinates (HTTPError)" in every reader judge run) and 15 readers' photos with a GPS fix never moved their tree's pin (Melbourne, Fort Lauderdale, Washington, York, Providence and more). Tips are now left out of that request; scripts/test_pin_catch_up_ids.py. The next judge run moves the pins that are within 300 m.
 
+## 2026-12-14 session: replies sent, and why Amy's tree vanished
+
+- Sent on Hidde's word: Teodora (Romania register offer), Julie, the Freixo do Meio reader, Waste Magazine (El Abuelo live), Amy, Nick, Flip (TTW photos). Report answers for the Kings Weston oak, the Velletri olive and the Dikke Boom are set as reply_text and go at the knock.
+- Amy's "disappeared" tree was not only a missing Pending label (fixed in f38735b37). The judge published it at 03:42 UTC; from that moment the app drops it from her own trees (yoursOnly skips any sighting with a tree_id), but the deploy carrying tdy_001 finished at 04:10 and she wrote at 04:11. Every reader whose tree goes live has that gap of half an hour or more. Open bug ESC-2026-12-14-a-reader-s-added-tree-vanishes-from-thei in data/code-audit.json; fix: keep the sighting in yoursOnly while its tree_id is not in the loaded feed (Kit/Sightings.swift, account/MyTrees.kt).
+
 ## 2026-12-14 reader judge: a three-star Play review against the sign-in wall
 
 - **For Hidde: Play review 2555** (three stars, Android): "Swap your personal data for tree locations. The only option is to sign in, there's no preview." This is the sign-in wall at first start, built on your word 2026-12-08 (feed switch `signin_wall` turns it off without a release), and the first public review against it. A suggested Play reply is in drafts/reply-reader-2555-2026-12-14.md, and the idea is filed under "Ideas from readers" in PRODUCT_TODO.md. Closed `needs_hidde`.
@@ -46,7 +51,7 @@ Hidde found it on iOS: zoomed in on a photo full screen, it could be dragged in 
 
 ## 2026-12-14 session: the App Store opener photo comes off with the next iPhone version
 
-The first App Store panel (the full-bleed tree photo, "Trees worth the walk") looked pixelated on the store page. Checked Apple's own file of version 1.0.7: it is 1320x2868 but the photo in it is a small image blown up, blocky at full size. Hidde: take it off, as on Play. A live version's screenshots cannot change, so: `asc_screenshots.py --drop 0-hero.png --apply` once the next version exists in Connect (release.py prints the line after every archive), and `appstore_frames.py` makes no opener any more (`OPENER = False`).
+The first App Store panel (the full-bleed tree photo, "Trees worth the walk") looked pixelated on the store page. Checked Apple's own file of version 1.0.7: it is 1320x2868 but the photo in it is a small image blown up, blocky at full size. Hidde: take it off, as on Play. A live version's screenshots cannot change, so: `asc_screenshots.py --drop 0-hero.png --apply` once the next version exists in Connect (release.py prints the line after every archive), and `appstore_frames.py` makes no opener any more (`OPENER = False`). Same day, on his ask: version 1.0.8 made as a draft in Connect (PREPARE_FOR_SUBMISSION, nothing submitted), it took 1.0.7's panels, and the opener is dropped: six panels in both sizes. The project's MARKETING_VERSION is still 1.0.7 and must read 1.0.8 for the next upload.
 
 ## 2026-12-14 session: a tile tag no longer splits a distance (Android and iPhone)
 
