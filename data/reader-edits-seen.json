@@ -3772,6 +3772,22 @@
     "species": "Ginkgo"
    }
   },
+  "9ddf2500-b66a-438d-896c-462071590917": {
+   "seen_at": "2026-12-14T11:30:44",
+   "tree": "perth/per_013",
+   "values": {
+    "age": "?",
+    "girth_cm": 500,
+    "lat": -31.909424,
+    "lng": 115.896361,
+    "months": [
+     12
+    ],
+    "name": "Moreton Bay Fig in Perth",
+    "note": "68a0e76b2cbb32b8",
+    "species": "Moreton Bay Fig"
+   }
+  },
   "9e21de48-28a6-4542-afeb-c6ecebf82388": {
    "seen_at": "2026-11-30T11:00:00",
    "tree": "brisbane/bne_023",
