@@ -378,6 +378,8 @@ th,td{border-bottom:1px solid #e3e3dc;padding:5px 9px;text-align:left;vertical-a
 th{background:#eef0e8;position:sticky;top:0}td:first-child,th{white-space:nowrap}code,pre{font:12.5px ui-monospace,Menlo,monospace;background:#f0f1ec;border-radius:4px}
 code{padding:1px 4px}pre{padding:10px;overflow-x:auto}a{color:#3d6b35}ul{padding-left:20px}
 h2{font-size:17px;margin:28px 0 8px;padding-top:12px;border-top:1px solid #e3e3dc}
+h3{font-size:13px;margin:18px 0 4px;color:#5d6457;font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+.days{table-layout:fixed;width:660px;max-width:100%%}.days td:first-child,.days th:first-child{width:190px}.days td:last-child,.days th:last-child{width:64px}
 .rows{max-width:640px;margin:24px 0;border-top:1px solid #e3e3dc}
 .row{display:block;border-bottom:1px solid #e3e3dc;color:inherit;text-decoration:none}
 .row>summary,.row.link,div.row{display:flex;align-items:center;gap:10px;padding:11px 4px;cursor:pointer;list-style:none}
@@ -763,6 +765,29 @@ def _table_only(block):
     return render("\n".join(lines)) if lines else render(block)
 
 
+def _day_tables(block):
+    """The seven days as one small table per stage (Arriving, Using, Giving,
+    Telling us; daily_digest.DAY_GROUPS), each under its own heading (Hidde,
+    2026-12-14, "Yes, split it"). An entry written before the split has no
+    stage lines and shows as the one table it was."""
+    parts, title, rows = [], None, []
+
+    def flush():
+        if rows:
+            table = render("\n".join(rows)).replace("<table>", '<table class="days">', 1)
+            parts.append(("<h3>%s</h3>" % html.escape(title) if title else "") + table)
+
+    for ln in block.splitlines():
+        m = re.match(r"^\*([^*].*?)\*$", ln.strip())
+        if m:
+            flush()
+            title, rows = m.group(1), []
+        elif ln.startswith("|"):
+            rows.append(ln)
+    flush()
+    return "".join(parts)
+
+
 def night_mails():
     """The replies the Mac's morning package drafted (out/night/<day>/mail.md),
     on the page he opens (Hidde, 2026-12-08: "we hadden afgesproken dat je
@@ -900,8 +925,7 @@ def compose(md, star_html, last_look):
     if found.get("days"):
         # Yesterday stands out; the six days before it in light grey (Hidde,
         # 2026-12-08). Columns: label, six days, yesterday, the total.
-        out.append("<h2>Last 7 days</h2>" + _table_only(get("days")).replace(
-            "<table>", '<table class="days">', 1))
+        out.append("<h2>Last 7 days</h2>" + _day_tables(get("days")))
 
     rows = []
     if found.get("urgent"):

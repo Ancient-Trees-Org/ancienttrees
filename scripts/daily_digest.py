@@ -2336,6 +2336,20 @@ def ambassador_requests_section(today):
 FEEDBACK_KINDS = ("Feedback", "Play Store reviews", "Correction on a tree", "Pin moved",
                   "Report on a tree", "Could not tell which tree", "Collected far from our pin")
 
+# The day table's four stages (Hidde, 2026-12-14, "Yes, split it"). Every row
+# of day_by_day_section() belongs to one; a new row left out of all four shows
+# under "Other" until it is placed.
+DAY_GROUPS = (
+    ("Arriving", ("Visitors", "iPhone downloads", "Android downloads", "iPhone deletions",
+                  "New accounts")),
+    ("Using", ("App phones", "Trees opened in the app", "Saves", "Trees collected")),
+    ("Giving", ("Trees sent", "Website photos", "iPhone photos", "Android photos", "Tree notes",
+                "Photo likes", "Ambassador asks")),
+    ("Telling us", ("Feedback", "Correction on a tree", "Pin moved", "Report on a tree",
+                    "Could not tell which tree", "Collected far from our pin", "Worth-it votes",
+                    "App Store reviews", "Play Store reviews")),
+)
+
 # A Play Console alert (a store review or beta feedback), filed into
 # submissions by reader_mail_replies.py. Its own row, never a correction
 # (Hidde, 2026-12-14: three of the week's eight "corrections" were Play
@@ -2626,13 +2640,27 @@ def day_by_day_section(today):
     # Days across, numbers down (Hidde, 2026-10-25: "dagen horizontaal en
     # andere verticaal").
     out = ["**Day by day, the last seven days** (strangers only; visitors are Google Analytics', "
-           "so only people who accepted the cookie bar)", "",
-           "| | %s | **7 days** |" % " | ".join(d[5:] for d in days),
-           "|---|%s---:|" % ("---:|" * len(days))]
-    for k in shown:
-        cells = ("–" if d in pending.get(k, ()) else str(cols[k].get(d, 0)) for d in days)
-        out.append("| %s | %s | **%d** |" % (k, " | ".join(cells),
-                                            totals.get(k, sum(cols[k].get(d, 0) for d in days))))
+           "so only people who accepted the cookie bar)"]
+    # Four tables by stage, the platforms side by side only where a number is
+    # per platform (Hidde, 2026-12-14: "its becoming to much ... how do
+    # competitors do it?", then "Yes, split it"; the Mixpanel and Amplitude
+    # way: by stage, not one block per platform, since one account spans all
+    # three). A row with nothing all week stays out, Feedback excepted.
+    week = lambda k: totals.get(k, sum(cols[k].get(d, 0) for d in days))
+    placed = {k for _t, names in DAY_GROUPS for k in names}
+    # A row placed in no group is never lost: it goes under "Other".
+    groups = DAY_GROUPS + (("Other", tuple(k for k in shown if k not in placed)),)
+    for title, names in groups:
+        rows = [k for k in names if k in shown and (week(k) or k == "Feedback")]
+        if not rows:
+            continue
+        out += ["", "*%s*" % title, "",
+                "| | %s | **7 days** |" % " | ".join(d[5:] for d in days),
+                "|---|%s---:|" % ("---:|" * len(days))]
+        for k in rows:
+            cells = ("–" if d in pending.get(k, ()) else str(cols[k].get(d, 0)) for d in days)
+            out.append("| %s | %s | **%d** |" % (k, " | ".join(cells), week(k)))
+    out.append("")
     if any(pending.values()):
         out.append("- – means the source has not reported that day yet (Apple's downloads "
                    "arrive a day or two late), not zero.")
