@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-14 reader judge: one Plus idea filed, nothing else waiting
+
+- Nothing waited from readers: no copyright notices, queued photographs, open reports, note checks, edits to their own trees or new tips. The 33 leads in _sightings.json at `lead` without a hold are all `mine` (the owner's own test photographs, which are never published or credited), so I left them as they were.
+- Plus answer 38 (Dutch): a wish to be warned when road works, construction or pollution threaten a tree. Filed under "Ideas from readers" in PRODUCT_TODO.md and closed `handled`.
+- No new titles, no readers' words to quote. qa source checks clean, preflight 0 problems.
+
 ## 2026-12-14 session: move and zoom your profile picture (Hidde, "bouw dit na", an Android tester's point 6)
 
 - **Product**: after picking a profile picture you now get "Move and Scale", the WhatsApp and Instagram step: the photo under a circle, the rest dimmed, pinch (or the mouse wheel) to zoom up to 4x, drag to move, never a gap inside the circle; Cancel or Choose. Choose keeps the square behind the circle at 512 px and Save uploads it as before. iOS (Screens/AvatarCropper.swift, Kit/AvatarCrop.swift), Android (ui/AvatarCropper.kt) and the website (lib/avatar-crop-js.ts, account and settings pages). Strings in all eight languages on both apps.
