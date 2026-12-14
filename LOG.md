@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-14 night run (fifth attempt): rebase conflicts cleared, iOS schedule failure diagnosed
+
+- Pulled with three rebase conflicts (reader judge's Meadville rows, LOG.md); kept upstream's published state, nothing lost. No claims, no READY leads, own research paused: nothing to dispatch.
+- reader_words: the Bentley Sycamore note is pasted nwpaheritage.org text, not the reader's words; marked done, not quoted.
+- iOS "keeps failing on schedule": unit tests are green (402 passed). The red step is the appsweep (`Does it line up on iOS 18`): screen `explore` reports 2 CLIPPED Image, starting at x=-21, on four sweep passes. It fails only on scheduled runs (the push runs of the same code pass), so it looks tied to live feed content in an Explore row rather than to code. Not reproducible on this Linux runner. For a Mac session: `python3 scripts/appsweep.py` on explore against the live feed, find the row whose image sits at x=-21.
+
 ## 2026-12-14 reader judge: the Bentley Sycamore at Allegheny College is live
 
 - A reader sent the **Bentley Sycamore** from the app. It is an American sycamore beside Bentley Hall at Allegheny College in Meadville, Pennsylvania, and it is live as meadville/mdv_001 with their May photograph leading. The photo's GPS is at the tree, so the pin is confirmed. Meadville is a new one-tree place: its intro, questions and FAQ are written, and it is listed under Pennsylvania in data/us-states.json. The college's own history page dates the planting to 1822 and calls the founder Timothy Alden planting it a legend; the page says the same. The 125 ft height comes from a northwestern Pennsylvania heritage archive. I could only read it in a search summary, so the story gives it as theirs and height_m stays empty. The reader's note reads as copied from that archive, so it is not quoted. I added nwpaheritage.org to the fetch blocklist because it hangs.
