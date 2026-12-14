@@ -2036,7 +2036,8 @@ struct TreeDetail: View {
                 .contentShape(.rect)
             }
             .buttonStyle(.plain)
-            .accessibilityLabel("Add a photo taken in \(name.lowercased())")
+            // German capitalises its nouns (Herbst), so the season keeps its capital there.
+            .accessibilityLabel("Add a photo taken in \(Locale.current.language.languageCode == .german ? name : name.lowercased())")
             .accessibilityIdentifier("season-\(key)-add")
         }
     }

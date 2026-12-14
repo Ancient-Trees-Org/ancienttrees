@@ -11,31 +11,31 @@
     <string name="use_my_location">Meinen Standort verwenden</string>
     <string name="turn_on_location">Standort einschalten</string>
     <string name="my_location">Mein Standort</string>
-    <string name="zoom_for_more">Zoome hinein, um die übrigen zu sehen</string>
+    <string name="zoom_for_more">Zoom hinein, um die übrigen zu sehen</string>
     <plurals name="trees_in_view">
         <item quantity="one">1 Baum</item>
         <item quantity="other">%1$d Bäume</item>
     </plurals>
     <!-- sign-in -->
     <string name="signin_title">Deine Bäume auf jedem Gerät</string>
-    <string name="signin_sub">Ein Konto behält, was du sammelst und speicherst.</string>
-    <string name="signin_sub_named">Melde dich an, um %1$s zu speichern. Ein Konto behält, was du sammelst, auf jedem Gerät, das du benutzt.</string>
+    <string name="signin_sub">Mit einem Konto bleibt alles erhalten, was du sammelst und speicherst.</string>
+    <string name="signin_sub_named">Melde dich an, um %1$s zu speichern. Mit einem Konto bleibt alles, was du sammelst, auf jedem deiner Geräte erhalten.</string>
     <string name="signin_placeholder">du@beispiel.de</string>
     <string name="signin_send">Schick mir einen Anmeldelink</string>
     <string name="signin_apple">Weiter mit Apple</string>
     <string name="signin_google">Weiter mit Google</string>
     <string name="signin_email">Weiter mit E-Mail</string>
-    <string name="signin_fine">Wenn du fortfährst, stimmst du den &lt;a href=\"https://ancienttrees.app/terms\"&gt;AGB&lt;/a&gt; und der &lt;a href=\"https://ancienttrees.app/privacy\"&gt;Datenschutzerklärung&lt;/a&gt; zu.</string>
+    <string name="signin_fine">Wenn du fortfährst, stimmst du den &lt;a href=\"https://ancienttrees.app/terms\"&gt;Nutzungsbedingungen&lt;/a&gt; und der &lt;a href=\"https://ancienttrees.app/privacy\"&gt;Datenschutzerklärung&lt;/a&gt; zu.</string>
     <string name="signin_sent_title">Schau in dein Postfach</string>
     <string name="signin_sent_1">Wir haben einen Anmeldelink an\u0020</string>
     <string name="signin_sent_2">\u0020geschickt. Er funktioniert einmal, läuft nach 15 Minuten ab und bringt dich direkt hierher zurück.</string>
     <string name="signin_email_label">E-Mail-Adresse</string>
-    <string name="want_to_go">Will ich hin</string>
+    <string name="want_to_go">Möchte ich hin</string>
     <string name="account">Konto</string>
     <string name="sign_in">Anmelden</string>
     <string name="sign_out">Abmelden</string>
     <string name="sign_out_title">Abmelden?</string>
-    <string name="sign_out_body">Deine Sammlung bleibt in deinem Konto. Melde dich auf einem beliebigen Handy wieder an, und sie ist zurück.</string>
+    <string name="sign_out_body">Deine Sammlung bleibt in deinem Konto. Melde dich auf einem anderen Handy an, dann ist sie wieder da.</string>
     <string name="delete_account">Konto löschen</string>
     <string name="delete_title">Dein Konto löschen?</string>
     <string name="delete_body">Wir löschen deine E-Mail-Adresse und deine Sammlung. Das lässt sich nicht rückgängig machen.</string>
@@ -45,8 +45,8 @@
     <string name="problem_not_email">Das sieht nicht nach einer E-Mail-Adresse aus.</string>
     <string name="problem_send">Das ließ sich gerade nicht senden. Versuch es in einer Minute noch einmal.</string>
     <string name="problem_link">Dieser Anmeldelink wurde schon benutzt oder ist abgelaufen. Fordere einen neuen an.</string>
-    <string name="problem_google">Die Anmeldung mit Google hat nicht geklappt. Nutze vorerst deine E-Mail.</string>
-    <string name="problem_apple">Die Anmeldung mit Apple hat nicht geklappt. Nutze vorerst deine E-Mail.</string>
+    <string name="problem_google">Die Anmeldung mit Google hat nicht geklappt. Nimm vorerst deine E-Mail-Adresse.</string>
+    <string name="problem_apple">Die Anmeldung mit Apple hat nicht geklappt. Nimm vorerst deine E-Mail-Adresse.</string>
     <!-- /sign-in -->
     <!-- collect -->
     <string name="seen_it">Diesen Baum sammeln</string>
@@ -65,7 +65,7 @@
     <string name="season_autumn">Herbst</string>
     <string name="season_winter">Winter</string>
     <!-- /seasons -->
-    <string name="want_to_visit">Will ich besuchen</string>
+    <string name="want_to_visit">Möchte ich hin</string>
     <string name="tab_map">Karte</string>
     <string name="tab_discover">Entdecken</string>
     <string name="tab_my_trees">Profil</string>
@@ -78,16 +78,16 @@
     <string name="feed_just_shared">hat gerade einen Baum geteilt</string>
     <string name="feed_end">Du hast vorerst alles gesehen.</string>
     <string name="feed_empty">Noch nichts Neues.</string>
-    <string name="feed_empty_following_none">Folge Leuten, um hier die Bäume zu sehen, die sie hinzufügen.</string>
+    <string name="feed_empty_following_none">Folge anderen, um hier die Bäume zu sehen, die sie hinzufügen.</string>
     <string name="feed_empty_following">Niemand, dem du folgst, hat bisher etwas hinzugefügt.</string>
     <string name="feed_empty_near">Noch nichts Neues im Umkreis von 100 km.</string>
     <string name="feed_empty_near_off">Schalte deinen Standort ein, um Neues in deiner Nähe zu sehen.</string>
-    <string name="feed_failed">Der Feed wurde nicht geladen. Zum erneuten Versuch nach unten ziehen.</string>
-    <string name="feed_near_title">Sieh, was es in deiner Nähe Neues gibt</string>
+    <string name="feed_failed">Der Feed konnte nicht geladen werden. Zieh nach unten, um es noch mal zu versuchen.</string>
+    <string name="feed_near_title">Sieh dir an, was es in deiner Nähe Neues gibt</string>
     <string name="feed_near_body">Schalte deinen Standort ein, um die Bäume zu sehen, die andere im Umkreis von 100 km hinzugefügt haben.</string>
     <string name="feed_near_button">Meinen Standort verwenden</string>
-    <string name="feed_layout_grid">Als Raster zeigen</string>
-    <string name="feed_layout_big">Einzeln zeigen</string>
+    <string name="feed_layout_grid">Als Raster anzeigen</string>
+    <string name="feed_layout_big">Einzeln anzeigen</string>
     <string name="feed_people_title">Leute, die du vielleicht kennst</string>
     <string name="feed_people_not_now">Nicht jetzt, %1$s</string>
     <string name="collect_a_tree">Einen Baum sammeln</string>
@@ -96,13 +96,13 @@
     <string name="discover_search">Suche einen Ort, einen Baum oder eine Art</string>
     <string name="discover_hero_1">Bäume, die den Weg lohnen,</string>
     <string name="discover_hero_2">wo immer du bist.</string>
-    <string name="discover_best">Jetzt in Bestform</string>
+    <string name="discover_best">Gerade am schönsten</string>
     <string name="discover_visitors">Neu von Besuchern</string>
     <string name="discover_trending">Diesen Monat im Trend</string>
-    <string name="trending_remove_want">Aus Will ich besuchen entfernen</string>
+    <string name="trending_remove_want">Aus „Möchte ich hin“ entfernen</string>
     <string name="trending_more">Mehr zu %1$s</string>
     <string name="discover_a_visitor">Ein Besucher</string>
-    <string name="visitors_intro">Fotos, die Menschen an den Bäumen gemacht haben, die neuesten zuerst.</string>
+    <string name="visitors_intro">Fotos, die Menschen an den Bäumen gemacht haben, neueste zuerst.</string>
     <string name="visitors_end">Du hast bisher alle Fotos gesehen.</string>
     <string name="discover_cities">Unsere liebsten Baumstädte</string>
     <string name="discover_oldest">Ältester</string>
@@ -110,7 +110,7 @@
     <string name="discover_thickest">Dickster</string>
     <string name="discover_thickest_m">Dickster · %1$s</string>
     <string name="discover_tallest">Höchster</string>
-    <string name="discover_lists">Listen mit Meinung</string>
+    <string name="discover_lists">Meinungsstarke Listen</string>
     <string name="discover_countries">Baumländer</string>
     <string name="discover_find_near">Bäume in deiner Nähe finden</string>
     <string name="discover_want_signin">Melde dich an, um eine Liste der Bäume zu führen, die du besuchen willst.</string>
@@ -121,14 +121,14 @@
     <string name="discover_add_tree">Baum hinzufügen</string>
     <string name="discover_more_near">Mehr Bäume in deiner Nähe</string>
     <string name="discover_more_trees">Mehr Bäume</string>
-    <string name="see_all">Alle</string>
+    <string name="see_all">Alle ansehen</string>
     <string name="discover_ambassador_wanted">%1$s sucht einen Botschafter</string>
     <string name="discover_request_sent">Anfrage gesendet.</string>
     <string name="discover_amb_title">Werde Botschafter für %1$s</string>
     <string name="discover_amb_message">Ein Botschafter hilft uns, die Bäume dieses Ortes richtig zu erfassen.</string>
     <string name="discover_amb_p1">Fotos der Bäume hinzufügen</string>
-    <string name="discover_amb_p2">Fakten prüfen und sagen, welche Bäume fehlen</string>
-    <string name="discover_amb_p3">Spaziergänge an ihnen vorbei zusammenstellen</string>
+    <string name="discover_amb_p2">Angaben prüfen und uns sagen, welche Bäume fehlen</string>
+    <string name="discover_amb_p3">Spaziergänge zu den Bäumen zusammenstellen</string>
     <string name="discover_apply">Bewerben</string>
     <string name="discover_sending">Wird gesendet</string>
     <string name="discover_not_now">Nicht jetzt</string>
@@ -154,18 +154,18 @@
     <string name="more">mehr</string>
     <string name="photo_count">%1$d von %2$d</string>
     <string name="no_photo_yet">Noch kein Foto</string>
-    <string name="no_photo_first">Schon hier gewesen? Deins wäre das erste auf dieser Seite.</string>
+    <string name="no_photo_first">Schon hier gewesen? Dein Foto wäre das erste auf dieser Seite.</string>
     <string name="add_a_photo">Foto hinzufügen</string>
     <string name="add_photo_label">Ein Foto dieses Baums hinzufügen</string>
     <string name="your_photo_here">Dein Foto hier</string>
     <string name="your_photo_here_sub">Diesen Baum gesehen? Zeig dem nächsten Besucher, wie er aussieht.</string>
-    <string name="show_on_map">Diesen Baum auf der Karte zeigen</string>
-    <string name="show_photo_again">Das Foto wieder zeigen</string>
+    <string name="show_on_map">Diesen Baum auf der Karte anzeigen</string>
+    <string name="show_photo_again">Foto wieder anzeigen</string>
     <string name="open_full_map">Die ganze Karte öffnen</string>
     <string name="years_old">Jahre alt</string>
     <string name="age">Alter</string>
     <string name="age_not_recorded">nicht bekannt</string>
-    <string name="age_see_story">siehe die Geschichte</string>
+    <string name="age_see_story">siehe Geschichte</string>
     <string name="species">Art</string>
     <string name="species_see_all">%1$s, alle ansehen</string>
     <string name="girth">Stammumfang</string>
@@ -177,7 +177,7 @@
     <string name="see_every_tree_in">Alle Bäume in %1$s</string>
     <string name="season_add">Ein Foto aus dem %1$s hinzufügen</string>
     <string name="season_photo">%1$s, Foto %2$d von %3$d</string>
-    <string name="notes_title">Von Menschen, die hier standen</string>
+    <string name="notes_title">Von Leuten, die hier waren</string>
     <string name="notes_your">Deine Notiz</string>
     <string name="notes_visitor">Ein Besucher</string>
     <string name="notes_none">Noch keine Notizen</string>
@@ -190,16 +190,16 @@
     <string name="note_delete">Notiz löschen</string>
     <string name="note_deleted">Notiz gelöscht</string>
     <string name="note_failed">Das hat nicht geklappt. Versuch es gleich noch einmal.</string>
-    <string name="note_placeholder">Was sollten sie wissen? Wo man stehen sollte, wann man kommen sollte, was dir aufgefallen ist.</string>
+    <string name="note_placeholder">Was sollten andere wissen? Wo man am besten steht, wann man kommt, was dir aufgefallen ist.</string>
     <string name="note_examples">Zum Beispiel: „Am schönsten von der Nordseite gegen vier, wenn die Sonne durchkommt.“ Oder: „Auf diesem Platz stand bis 1755 eine Kirche.“</string>
-    <string name="note_shown_as">Angezeigt als %1$s.</string>
-    <string name="note_shown_visitor">Angezeigt als „Ein Besucher“.</string>
+    <string name="note_shown_as">Erscheint als %1$s.</string>
+    <string name="note_shown_visitor">Erscheint als „Ein Besucher“.</string>
     <string name="something_wrong">Etwas stimmt nicht</string>
     <string name="whats_wrong">Was stimmt nicht? (optional)</string>
     <string name="report_dead">Er ist tot oder weg</string>
     <string name="report_location">Falscher Standort</string>
-    <string name="report_which">Wusste nicht, welcher Baum</string>
-    <string name="report_reach">Kam nicht hin</string>
+    <string name="report_which">Unklar, welcher Baum</string>
+    <string name="report_reach">Nicht hingekommen</string>
     <string name="report_twice">Er ist doppelt auf der Karte</string>
     <string name="report_photo_mine">Ein Foto hier ist von mir</string>
     <string name="report_else">Etwas anderes</string>
@@ -215,12 +215,12 @@
     <string name="ask_reach_hint">Ein verschlossenes Tor, ein Zaun, Öffnungszeiten, Privatgelände</string>
     <string name="ask_twice_q">Welcher andere Baum ist es? (optional)</string>
     <string name="ask_twice_hint">Sein Name, oder wo die andere Markierung ist</string>
-    <string name="ask_else_q">Sag es uns in einer Zeile.</string>
-    <string name="ask_else_hint">Was wir falsch haben oder was uns fehlt</string>
+    <string name="ask_else_q">Sag es uns in einem Satz.</string>
+    <string name="ask_else_hint">Was bei uns falsch ist oder was uns fehlt</string>
     <string name="send">Senden</string>
     <string name="sending">Wird gesendet</string>
     <string name="discover_more">Mehr entdecken</string>
-    <string name="take_me_there_far">Hinführen · %1$s</string>
+    <string name="take_me_there_far">Route planen · %1$s</string>
     <string name="collect_title">%1$s sammeln</string>
     <string name="share_tree">Diesen Baum teilen</string>
     <string name="report_problem">Ein Problem melden</string>
@@ -232,10 +232,10 @@
     <string name="opening_pin">Die Markierung ist an der falschen Stelle.</string>
     <string name="opening_which">Ich wusste nicht, welcher Baum es war.</string>
     <string name="opening_gone">Dieser Baum ist weg.</string>
-    <string name="worth_cast">Du fandest %1$s den Besuch wert. Tippen zum Zurücknehmen</string>
+    <string name="worth_cast">Du findest %1$s den Besuch wert. Zum Zurücknehmen tippen</string>
     <string name="worth_ask">Ja, %1$s war den Besuch wert</string>
-    <string name="save_tree">%1$s merken</string>
-    <string name="saved_tap_remove">%1$s gemerkt. Tippen zum Entfernen</string>
+    <string name="save_tree">%1$s speichern</string>
+    <string name="saved_tap_remove">%1$s gespeichert. Zum Entfernen tippen</string>
     <string name="tell_us">Sag es uns</string>
     <string name="about_this_tree">Über diesen Baum</string>
     <string name="where_really">Wo steht er wirklich, wenn du es weißt</string>
@@ -248,14 +248,14 @@
     <string name="report_needs_account">Mit einem Konto kannst du einen Baum schicken und verfolgen, was aus ihm wird.</string>
     <!-- /tree page -->
     <!-- snack -->
-    <string name="snack_added">Zu Will ich besuchen hinzugefügt</string>
-    <string name="snack_removed">Aus Will ich besuchen entfernt</string>
+    <string name="snack_added">Zu „Möchte ich hin“ hinzugefügt</string>
+    <string name="snack_removed">Aus „Möchte ich hin“ entfernt</string>
     <string name="snack_undo">Rückgängig</string>
     <string name="snack_view">Ansehen</string>
     <string name="snack_signed_in">Du bist angemeldet</string>
     <!-- /snack -->
-    <string name="uncollect">Aus Gesammelt entfernen</string>
-    <string name="uncollected">Aus Gesammelt entfernt</string>
+    <string name="uncollect">Aus „Gesammelt“ entfernen</string>
+    <string name="uncollected">Aus „Gesammelt“ entfernt</string>
     <string name="collected_on">Am %1$s.</string>
     <!-- The near-a-tree banner (NearbyBanner.swift). -->
     <string name="nearby_title">Du bist %1$d m von %2$s entfernt</string>
@@ -263,7 +263,7 @@
     <string name="nearby_open_collect">Öffne ihn, um ihn zu sammeln</string>
     <string name="nearby_dismiss">Ausblenden</string>
     <!-- The launch loading screen, after six seconds (ContentView.swift slowStart). -->
-    <string name="slow_start">Das dauert länger als es sollte. Schließe die App und öffne sie neu, und sag uns Bescheid, wenn es wieder passiert.</string>
+    <string name="slow_start">Das dauert länger als sonst. Schließ die App und öffne sie neu. Wenn das öfter passiert, sag uns Bescheid.</string>
     <string name="tree_your_photo">Dein Foto</string>
     <string name="tree_your_photos">Deine Fotos</string>
     <string name="tree_your_photo_live">Dein Foto ist auf dieser Seite</string>

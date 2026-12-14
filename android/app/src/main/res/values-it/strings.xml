@@ -18,8 +18,8 @@
     </plurals>
     <!-- sign-in -->
     <string name="signin_title">I tuoi alberi su ogni dispositivo</string>
-    <string name="signin_sub">Un account conserva quello che raccogli e salvi.</string>
-    <string name="signin_sub_named">Accedi per salvare %1$s. Un account conserva quello che raccogli, su ogni dispositivo che usi.</string>
+    <string name="signin_sub">Con un account conservi gli alberi che collezioni e salvi.</string>
+    <string name="signin_sub_named">Accedi per salvare %1$s. Con un account conservi quello che collezioni su ogni dispositivo che usi.</string>
     <string name="signin_placeholder">tu@esempio.com</string>
     <string name="signin_send">Inviami un link di accesso</string>
     <string name="signin_apple">Continua con Apple</string>
@@ -28,17 +28,17 @@
     <string name="signin_fine">Continuando accetti i &lt;a href=\"https://ancienttrees.app/terms\"&gt;Termini&lt;/a&gt; e l\'informativa sulla &lt;a href=\"https://ancienttrees.app/privacy\"&gt;Privacy&lt;/a&gt;.</string>
     <string name="signin_sent_title">Controlla la posta</string>
     <string name="signin_sent_1">Abbiamo inviato un link di accesso a\u0020</string>
-    <string name="signin_sent_2">. Funziona una volta sola, scade tra 15 minuti e ti riporta esattamente qui.</string>
+    <string name="signin_sent_2">. Funziona una volta sola, scade tra 15 minuti e ti riporta subito qui.</string>
     <string name="signin_email_label">Indirizzo email</string>
-    <string name="want_to_go">Voglio andarci</string>
+    <string name="want_to_go">Da visitare</string>
     <string name="account">Account</string>
     <string name="sign_in">Accedi</string>
     <string name="sign_out">Esci</string>
     <string name="sign_out_title">Vuoi uscire?</string>
-    <string name="sign_out_body">La tua collezione resta nel tuo account. Accedi di nuovo da qualsiasi telefono e torna.</string>
+    <string name="sign_out_body">La tua collezione resta nel tuo account. Accedi di nuovo da qualsiasi telefono e la ritrovi.</string>
     <string name="delete_account">Elimina account</string>
     <string name="delete_title">Eliminare il tuo account?</string>
-    <string name="delete_body">Elimineremo il tuo indirizzo email e la tua collezione. Non si può annullare.</string>
+    <string name="delete_body">Elimineremo il tuo indirizzo email e la tua collezione. L\'operazione non può essere annullata.</string>
     <string name="delete">Elimina</string>
     <string name="delete_failed">Non ha funzionato. Non è stato eliminato nulla. Riprova, oppure scrivi a info@ancienttrees.app e lo faremo a mano.</string>
     <string name="cancel">Annulla</string>
@@ -52,8 +52,8 @@
     <string name="seen_it">Colleziona questo albero</string>
     <string name="seen_it_done">Collezionato</string>
     <string name="collected_title">Hai collezionato %1$s</string>
-    <string name="collect_lead">Scatta una fotografia per aggiungerlo ai tuoi alberi.</string>
-    <string name="collect_camera">Scatta una fotografia</string>
+    <string name="collect_lead">Scatta una foto per aggiungerlo ai tuoi alberi.</string>
+    <string name="collect_camera">Scatta una foto</string>
     <!-- /collect -->
     <!-- seasons -->
     <string name="seasons_heading">Stagioni</string>
@@ -78,15 +78,15 @@
     <string name="feed_just_shared">ha appena condiviso un albero</string>
     <string name="feed_end">Per ora hai visto tutto.</string>
     <string name="feed_empty">Ancora niente di nuovo.</string>
-    <string name="feed_empty_following_none">Segui delle persone per vedere qui gli alberi che aggiungono.</string>
-    <string name="feed_empty_following">Nessuno che segui ha ancora aggiunto qualcosa.</string>
+    <string name="feed_empty_following_none">Segui altre persone per vedere qui gli alberi che aggiungono.</string>
+    <string name="feed_empty_following">Le persone che segui non hanno ancora aggiunto niente.</string>
     <string name="feed_empty_near">Ancora niente di nuovo entro 100 km da te.</string>
     <string name="feed_empty_near_off">Attiva la posizione per vedere le novità vicino a te.</string>
     <string name="feed_failed">Il caricamento non è riuscito. Trascina verso il basso per riprovare.</string>
     <string name="feed_near_title">Guarda le novità vicino a te</string>
     <string name="feed_near_body">Attiva la posizione per vedere gli alberi aggiunti entro 100 km.</string>
     <string name="feed_near_button">Usa la mia posizione</string>
-    <string name="feed_layout_grid">Mostra come griglia</string>
+    <string name="feed_layout_grid">Mostra in griglia</string>
     <string name="feed_layout_big">Mostra uno alla volta</string>
     <string name="feed_people_title">Persone che potresti conoscere</string>
     <string name="feed_people_not_now">Non ora, %1$s</string>
@@ -96,24 +96,24 @@
     <string name="discover_search">Cerca un luogo, un albero o una specie</string>
     <string name="discover_hero_1">Alberi che valgono la passeggiata,</string>
     <string name="discover_hero_2">ovunque tu sia.</string>
-    <string name="discover_best">Al loro meglio ora</string>
-    <string name="discover_visitors">Nuovi dai visitatori</string>
+    <string name="discover_best">Al massimo splendore ora</string>
+    <string name="discover_visitors">Novità dai visitatori</string>
     <string name="discover_trending">Di tendenza questo mese</string>
     <string name="trending_remove_want">Rimuovi da Da visitare</string>
     <string name="trending_more">Altro per %1$s</string>
     <string name="discover_a_visitor">Un visitatore</string>
-    <string name="visitors_intro">Foto scattate dalle persone accanto agli alberi, le più recenti per prime.</string>
+    <string name="visitors_intro">Foto scattate dai visitatori agli alberi, prima le più recenti.</string>
     <string name="visitors_end">Hai visto tutte le foto per ora.</string>
     <string name="discover_cities">Le nostre città degli alberi preferite</string>
-    <string name="discover_oldest">Il più vecchio</string>
-    <string name="discover_oldest_age">Il più vecchio · %1$s</string>
+    <string name="discover_oldest">Il più antico</string>
+    <string name="discover_oldest_age">Il più antico · %1$s</string>
     <string name="discover_thickest">Il più grosso</string>
     <string name="discover_thickest_m">Il più grosso · %1$s</string>
     <string name="discover_tallest">Il più alto</string>
-    <string name="discover_lists">Liste con un\'opinione</string>
+    <string name="discover_lists">Liste d\'autore</string>
     <string name="discover_countries">Paesi degli alberi</string>
     <string name="discover_find_near">Trova alberi vicino a te</string>
-    <string name="discover_want_signin">Accedi per tenere una lista degli alberi che vuoi visitare.</string>
+    <string name="discover_want_signin">Accedi per salvare gli alberi che vuoi visitare.</string>
     <string name="discover_species">Per specie</string>
     <string name="discover_islands">Isole degli alberi</string>
     <string name="discover_growing_title">La mappa sta ancora crescendo</string>
@@ -121,14 +121,14 @@
     <string name="discover_add_tree">Aggiungi un albero</string>
     <string name="discover_more_near">Altri alberi vicino a te</string>
     <string name="discover_more_trees">Altri alberi</string>
-    <string name="see_all">Vedi tutto</string>
+    <string name="see_all">Vedi tutti</string>
     <string name="discover_ambassador_wanted">%1$s cerca un ambasciatore</string>
     <string name="discover_request_sent">Richiesta inviata.</string>
     <string name="discover_amb_title">Diventa l\'ambasciatore di %1$s</string>
     <string name="discover_amb_message">Un ambasciatore ci aiuta a raccontare bene gli alberi di questo luogo.</string>
-    <string name="discover_amb_p1">Aggiungere foto degli alberi</string>
-    <string name="discover_amb_p2">Controllare i fatti e dirci quali alberi mancano</string>
-    <string name="discover_amb_p3">Aiutare a comporre passeggiate che li toccano</string>
+    <string name="discover_amb_p1">Aggiungi foto degli alberi</string>
+    <string name="discover_amb_p2">Controlla i dati e dicci quali alberi mancano</string>
+    <string name="discover_amb_p3">Aiuta a creare passeggiate tra questi alberi</string>
     <string name="discover_apply">Candidati</string>
     <string name="discover_sending">Invio in corso</string>
     <string name="discover_not_now">Non ora</string>
@@ -139,7 +139,7 @@
     <string name="discover_amb_failed">La tua richiesta non è partita. Riprova tra un momento.</string>
     <string name="discover_index_cities">Città degli alberi</string>
     <string name="discover_index_species">Specie</string>
-    <string name="discover_index_oldest">Gli alberi più vecchi della nostra mappa</string>
+    <string name="discover_index_oldest">Gli alberi più antichi sulla nostra mappa</string>
     <string name="discover_index_search">Cerca</string>
     <plurals name="discover_trees">
         <item quantity="one">1 albero</item>
@@ -161,7 +161,7 @@
     <string name="your_photo_here_sub">Hai visto questo albero? Mostra al prossimo visitatore com’è.</string>
     <string name="show_on_map">Mostra questo albero sulla mappa</string>
     <string name="show_photo_again">Mostra di nuovo la foto</string>
-    <string name="open_full_map">Apri la mappa intera</string>
+    <string name="open_full_map">Apri la mappa completa</string>
     <string name="years_old">Anni</string>
     <string name="age">Età</string>
     <string name="age_not_recorded">non nota</string>
@@ -192,16 +192,16 @@
     <string name="note_failed">Non è andata a buon fine. Riprova tra un momento.</string>
     <string name="note_placeholder">Cosa dovrebbero sapere? Dove mettersi, quando venire, cosa hai notato.</string>
     <string name="note_examples">Per esempio: «Più bello dal lato nord verso le quattro, quando passa il sole.» Oppure: «Su questa piazza c’era una chiesa fino al 1755.»</string>
-    <string name="note_shown_as">Mostrato come %1$s.</string>
-    <string name="note_shown_visitor">Mostrato come «Un visitatore».</string>
+    <string name="note_shown_as">Compare come %1$s.</string>
+    <string name="note_shown_visitor">Compare come «Un visitatore».</string>
     <string name="something_wrong">Qualcosa non va</string>
     <string name="whats_wrong">Cosa non va? (facoltativo)</string>
     <string name="report_dead">È morto o non c’è più</string>
     <string name="report_location">Posizione sbagliata</string>
     <string name="report_which">Non ho capito quale albero</string>
     <string name="report_reach">Non sono riuscito ad arrivarci</string>
-    <string name="report_twice">È due volte sulla mappa</string>
-    <string name="report_photo_mine">Una foto qui è mia</string>
+    <string name="report_twice">È sulla mappa due volte</string>
+    <string name="report_photo_mine">Una di queste foto è mia</string>
     <string name="report_else">Altro</string>
     <string name="report_thanks">Grazie, controlleremo.</string>
     <string name="report_thanks_more">Grazie, ci è utile.</string>
@@ -211,11 +211,11 @@
     <string name="ask_location_hint">Un angolo di strada, un punto di riferimento o un segnaposto su una mappa</string>
     <string name="ask_which_q">Quale hai guardato? (facoltativo)</string>
     <string name="ask_which_hint">Il tronco più grosso, quello vicino al sentiero, vicino alla panchina</string>
-    <string name="ask_reach_q">Cosa ti ha fermato? (facoltativo)</string>
+    <string name="ask_reach_q">Cosa te l\'ha impedito? (facoltativo)</string>
     <string name="ask_reach_hint">Un cancello chiuso, una recinzione, gli orari, un terreno privato</string>
     <string name="ask_twice_q">Quale altro albero è? (facoltativo)</string>
     <string name="ask_twice_hint">Il suo nome, o dov’è l’altro segnaposto</string>
-    <string name="ask_else_q">Dicci in una riga.</string>
+    <string name="ask_else_q">Raccontacelo in una riga.</string>
     <string name="ask_else_hint">Cosa abbiamo sbagliato, o cosa ci manca</string>
     <string name="send">Invia</string>
     <string name="sending">Invio in corso</string>
@@ -232,7 +232,7 @@
     <string name="opening_pin">Il segnaposto è nel posto sbagliato.</string>
     <string name="opening_which">Non ho capito quale albero fosse.</string>
     <string name="opening_gone">Questo albero non c’è più.</string>
-    <string name="worth_cast">Hai trovato che %1$s valeva la visita. Tocca per annullare</string>
+    <string name="worth_cast">Per te %1$s valeva la visita. Tocca per annullare</string>
     <string name="worth_ask">Sì, %1$s valeva la visita</string>
     <string name="save_tree">Salva %1$s</string>
     <string name="saved_tap_remove">%1$s salvato. Tocca per rimuovere</string>
@@ -243,19 +243,19 @@
     <string name="nobody_sees">Nessun altro vede chi l’ha inviato, e non chiediamo il tuo nome.</string>
     <string name="sent_title">Inviato</string>
     <string name="thank_you">Grazie</string>
-    <string name="we_read_every_tip">Leggiamo ogni segnalazione.</string>
+    <string name="we_read_every_tip">Leggiamo ogni suggerimento.</string>
     <string name="done">Fatto</string>
     <string name="report_needs_account">Con un account puoi inviare un albero e seguire che fine fa.</string>
     <!-- /tree page -->
     <!-- snack -->
     <string name="snack_added">Aggiunto a Da visitare</string>
-    <string name="snack_removed">Tolto da Da visitare</string>
+    <string name="snack_removed">Rimosso da Da visitare</string>
     <string name="snack_undo">Annulla</string>
     <string name="snack_view">Vedi</string>
     <string name="snack_signed_in">Hai effettuato l\'accesso</string>
     <!-- /snack -->
-    <string name="uncollect">Togli dai collezionati</string>
-    <string name="uncollected">Tolto dai collezionati</string>
+    <string name="uncollect">Rimuovi dai collezionati</string>
+    <string name="uncollected">Rimosso dai collezionati</string>
     <string name="collected_on">Il %1$s.</string>
     <!-- The near-a-tree banner (NearbyBanner.swift). -->
     <string name="nearby_title">Sei a %1$d m da %2$s</string>
@@ -282,6 +282,6 @@
     <string name="shared_missing_why">Potrebbe essere stato rimosso da chi l\'aveva condiviso.</string>
     <string name="photo_delete">Elimina foto</string>
     <string name="photo_delete_title">Eliminare questa foto?</string>
-    <string name="photo_delete_message">Esce dai tuoi alberi. Se è già sulla pagina dell\'albero, lì resta.</string>
+    <string name="photo_delete_message">Viene tolta dai tuoi alberi. Se è già sulla pagina dell\'albero, resta lì.</string>
     <string name="photo_deleted">Foto eliminata</string>
 </resources>

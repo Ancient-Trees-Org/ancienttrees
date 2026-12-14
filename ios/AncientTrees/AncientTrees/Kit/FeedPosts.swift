@@ -65,7 +65,7 @@ public enum FeedPosts {
         var label: String {
             switch self {
             case .everyone: String(localized: "Everyone", comment: "feed filter: all people")
-            case .following: String(localized: "Following", comment: "feed filter: people you follow")
+            case .following: String(localized: "feed-filter.following", defaultValue: "Following", comment: "feed filter: people you follow")
             case .near: String(localized: "Near you", comment: "feed filter: posts near you")
             }
         }
