@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-14 reader judge: a three-star Play review against the sign-in wall
+
+- **For Hidde: Play review 2555** (three stars, Android): "Swap your personal data for tree locations. The only option is to sign in, there's no preview." This is the sign-in wall at first start, built on your word 2026-12-08 (feed switch `signin_wall` turns it off without a release), and the first public review against it. A suggested Play reply is in drafts/reply-reader-2555-2026-12-14.md, and the idea is filed under "Ideas from readers" in PRODUCT_TODO.md. Closed `needs_hidde`.
+- Feedback 2554 (the Haarlem reader's joke in reply to your mail) closed `handled`, nothing to quote.
+- No reader trees, photographs, reports, note checks, edits or tips were waiting. The 33 leads in _sightings.json still marked `lead` are all `mine` (the owner's own test photos), which are never published automatically.
+
 ## 2026-12-14 reader judge: a Florence magnolia held until the reader says the photos are theirs
 
 - **Held**: a second new tree from the same Florence reader, a big multi-stemmed saucer magnolia in full pink bloom on a grass verge at a crossroads with a stone gate tower behind it (lead cdddb1a4, the reader's own estimate about 70 years). Special enough to go live, but its three photographs are the same phone screenshots as their ginkgos (black bars top and bottom, no camera data, a December date on a March bloom), so the hold is `doubt_photo`. The standard mail asking whether they took them is queued (submission 2553); it may wait behind the one-week rest after the ginkgo mail. Their yes to either puts both up.
