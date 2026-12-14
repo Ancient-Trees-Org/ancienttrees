@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-14 reader judge: the Cadzow Oaks get their first photograph
+
+- **Live:** a reader's app photograph of one of the Cadzow Oaks (Glasgow, gla_007), the tree's first. It shows the split, hollow trunk of an old pollarded oak in grazed pasture, 19 m from our pin. The pin moved to their fix and is now confirmed. Their second photograph, the whole propped oak beside the path with two walkers, is in the gallery. The trunk shot stays the lead because the people take up a third of the wide frame. Season: green (taken in August). The photo-live mail went through sightings_publish `--send`.
+- Nothing else was waiting: no copyright notices, reports, note checks, edits to readers' trees, unjudged tips or open feedback. reader_backlog: nothing late. The 33 `lead` rows still in _sightings.json without a `hold` are our own account's test sightings (Japan, Baarn) and September leads that already have a verdict in judgements.json. reader_backlog does not count them, and this run left them alone.
+- qa --source-only, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-14 session: the app speaks the reader's language beyond the story (Hidde, "Ja, bouw het")
 
 - **What changed in the product (next iOS and Android build).** On a phone in Dutch, German, Spanish, Italian, French, Portuguese or Japanese the species prints in that language everywhere it shows: tree page, cards, rows, map chip, search, Discover, the species page and the chooser for naming your own tree. Typing "zomereik" now finds a row that says Zomereik, where it used to say "Pedunculate Oak" with the Dutch name small underneath, so it looked as if Dutch names found nothing (Hidde found it while adding a tree; ESC row with tests on both phones). The tree's title and its age now go through the phone's translator with the story. Text already in the reader's language (a Dutch reader's own tree or note) is no longer run through an English-to-Dutch pass that mangled it: Apple's NLLanguageRecognizer on iPhone, ML Kit language-id on Android (new, Google's own, about 1 MB).

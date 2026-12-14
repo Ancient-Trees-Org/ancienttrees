@@ -348,8 +348,8 @@
       "age_max": 700,
       "location": {
         "address": "Cadzow oak pasture, Chatelherault Country Park, Ferniegair, Hamilton ML3 7UE",
-        "latitude": 55.75797,
-        "longitude": -4.01912,
+        "latitude": 55.758142,
+        "longitude": -4.019178,
         "neighbourhood": "Chatelherault, Hamilton"
       },
       "story": "One of the oaks in this pasture has been dated to around 1440. Historic Environment Scotland, which lists the Chatelherault landscape in its inventory of designed landscapes, describes the Cadzow oaks as pollards so old they are difficult to date at all, and that one date is the firm point in the fog. Parks and Gardens UK repeats it. Most of the others are simply called ancient, and local captions say over 500 years.\n\nThey are what remains of the Hamilton High Parks, the medieval hunting forest of Cadzow on the slopes near Cadzow Castle. The oaks are the reason the ground is a Site of Special Scientific Interest. They were pollarded, cut back at head height so they regrew above the reach of grazing animals, and they still stand singly in grazed pasture, which is about as close as Scotland gets to seeing a medieval park the way it was used. Not all of them made it. Historic Environment Scotland records trees lost to intensive farming in the 20th century.\n\nWhich oak they are is less settled than you would think. One description of the site calls them pedunculate oaks, another sessile, so we list them as oak and would like to hear from anyone who has looked at the acorn stalks.\n\nChatelherault Country Park is free and open all year. The oaks were still being recorded by naturalists in September 2026.",
@@ -366,15 +366,46 @@
       "access": "Free. Chatelherault Country Park is open all year. The oaks stand in grazed pasture by the park paths near Cadzow Castle.",
       "transport": "Day trip from Glasgow to Hamilton. Train to Hamilton Central, then about 2 km by road to the park, so allow for a bus, a taxi or a longer walk.",
       "how_to_recognise": "You can recognise them as the old pollarded oaks standing singly in open grazed pasture, not in the woodland. They stand on the slope near Cadzow Castle and its earthworks in Chatelherault Country Park.",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "curation_status": "flagged",
       "verify_notes": "ENSEMBLE, one place to stand: the ancient oak pasture of the Hamilton High Parks, a medieval hunting park (Cadzow Forest). Historic Environment Scotland (GDL00101): ancient pollarded oaks so old they are difficult to date, one dated to c.1440; Hamilton High Parks is an SSSI for the oaks; some trees lost to 20th-century intensive farming. Parks and Gardens UK repeats the c.1440 date and the SSSI. A South Lanarkshire leaflet and Geograph captions say 'over 500 years' (caption only, not a source). A 2014 blog claims up to 700-900 years via dendro; treat as unverified and DO NOT use. Girth not recorded in any source I could fetch (the Woodland Trust ATI holds girths but is off limits). Species given as Pedunculate Oak by the Commons file description (Rosser1954); the blog says sessile, so species is unsettled: write 'oak (Quercus robur)' with caution or use 'Oak (Quercus sp.)'. Alive: lifecheck RECENT, iNaturalist observation 2026-09-06 at the site; Geograph photos 2007 to 2021. No individual named tree; I could not pin one trunk, so the point is the pasture beside the castle earthworks. Geotags of Geograph photos cluster at 55.7575-55.7584, -4.0189 to -4.0196. Scotsman article 'Oaks rooted in 700 years of Scots history' exists but is Cloudflare-blocked (not read). The Cadzow oaks also held Scotland's famous wild white cattle herd (not verified here). Walk: the park path network is the walk; the Avon Gorge is the same park. Writing pass 2026-11-03: species set to Oak (Quercus sp.) as these notes advise (sources disagree pedunculate/sessile). Photo approved after viewing the pixels: one Cadzow oak fills the frame in summer daylight, in leaf, titled as one of the Cadzow Oaks; two small unrecognisable figures at the right edge, outside the centre crop.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/gla_007-the-cadzow-oaks.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
-      }
+        "status": "approved",
+        "width": 1600,
+        "height": 1201,
+        "taken_month": 8,
+        "season_seen": "green",
+        "source": "contributor",
+        "contributor_user_id": "p_f85ca121407da9f05ee05c32",
+        "sighting_id": "10224fce-ab14-4205-bbe5-695592bb559b",
+        "note": "Photographed by a reader and sent through the app (2026-08-22); a viewing pass approved it on 2026-12-14: an ancient hollow pollarded oak, split open trunk with oak leaves, fenced off with crowd barriers in open pasture; 19 m from our pin, so this is one of the Cadzow Oaks Species seen: lobed oak leaves, deeply fissured grey oak bark, massive pollard. Fits the description: an old pollarded oak standing singly in grazed pasture, not woodland, with a fence and barriers; the second photograph shows the whole propped oak beside a path.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "10224fce-ab14-4205-bbe5-695592bb559b",
+        "moved_m": 19,
+        "date": "2026-12-14",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/gla_007-the-cadzow-oaks-10224fce-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1201,
+          "taken_month": 8,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_f85ca121407da9f05ee05c32",
+          "sighting_id": "10224fce-ab14-4205-bbe5-695592bb559b-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-14 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     },
     {
       "id": "gla_009",

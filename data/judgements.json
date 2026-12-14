@@ -89,6 +89,28 @@
    "agreed": null
   },
   {
+   "id": "sight:10224fce-ab14-4205-bbe5-695592bb559b",
+   "seen": "2026-12-14",
+   "kind": "photo of a tree we map",
+   "tree": "The Cadzow Oaks",
+   "city": "Glasgow",
+   "species": "Oak (Quercus sp.)",
+   "photo": "out/sightings/10224fce-ab14-4205-bbe5-695592bb559b.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 19,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Oak (Quercus sp.)"
+   },
+   "verdict": "publish",
+   "reason": "an ancient hollow pollarded oak in pasture 19 m from our pin, one of the Cadzow Oaks; the tree's first photograph, the whole-tree view in the gallery",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:294aa9e4-23e0-4812-a769-0d3015f40a69",
    "seen": "2026-12-13",
    "kind": "a tree we do not map",
