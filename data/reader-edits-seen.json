@@ -405,6 +405,22 @@
     "species": "Boab"
    }
   },
+  "10dea691-432d-4aff-a748-0eb2ab9ca6e9": {
+   "seen_at": "2026-12-14T01:00:07",
+   "tree": "meadville/mdv_001",
+   "values": {
+    "age": "200",
+    "girth_cm": null,
+    "lat": 41.648608,
+    "lng": -80.147294,
+    "months": [
+     5
+    ],
+    "name": "American Sycamore",
+    "note": "c05253e62e4aaae4",
+    "species": "American Sycamore"
+   }
+  },
   "11acb5fa-1851-45f0-a658-5a55eca40839": {
    "seen_at": "2026-12-03T16:52:25",
    "tree": "nave/nav_001",
