@@ -51,6 +51,9 @@
     <string name="ot_pending">En attente</string>
     <string name="ot_pending_body">S\'il vaut le détour, nous le mettrons sur la carte pour tout le monde.</string>
     <string name="ot_added_next">S\'il vaut le détour, nous le mettrons sur la carte pour tout le monde. Il reste dans vos arbres dans tous les cas.</string>
+    <!-- Only in your trees: looked at, not on the map (Hidde, 2026-12-14). -->
+    <string name="ot_only">Seulement dans vos arbres</string>
+    <string name="ot_only_body">Il reste ici pour vous. Si d\'autres l\'ajoutent aussi, il peut encore aller sur la carte.</string>
     <string name="ot_more_photos">Plus de photos</string>
     <string name="ot_more_photos_body">Facultatif. Une photo du panneau aide : il donne souvent le nom, l\'espèce et l\'âge.</string>
     <string name="ot_add_photo">Ajouter une photo</string>

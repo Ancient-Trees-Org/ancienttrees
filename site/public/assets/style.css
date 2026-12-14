@@ -4604,6 +4604,8 @@ button.fd-by { background: none; border: 0; font: inherit; color: inherit; curso
 .own-status { display: flex; gap: 8px; align-items: flex-start; margin: 0.9rem 0 0; padding: 12px;
   border-radius: 10px; background: rgba(74, 107, 42, 0.12); }
 .own-status[hidden] { display: none; }
+.own-status.own-only { background: rgba(38, 48, 30, 0.05); }
+.own-status.own-only svg { color: var(--ink-mid); }
 .own-status svg { flex: none; width: 18px; height: 18px; color: #C8962E; margin-top: 2px; }
 .own-status div { display: flex; flex-direction: column; gap: 3px; }
 .own-status b { font-size: 15px; color: var(--ink); }

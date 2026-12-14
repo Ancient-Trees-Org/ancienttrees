@@ -51,6 +51,9 @@
     <string name="ot_pending">Pendente</string>
     <string name="ot_pending_body">Se valer um desvio, colocamo-la no mapa para todos.</string>
     <string name="ot_added_next">Se valer um desvio, colocamo-la no mapa para todos. Fica nas tuas árvores de qualquer forma.</string>
+    <!-- Only in your trees: looked at, not on the map (Hidde, 2026-12-14). -->
+    <string name="ot_only">Só nas tuas árvores</string>
+    <string name="ot_only_body">Fica aqui para ti. Se outros também a adicionarem, ainda pode ir para o mapa.</string>
     <string name="ot_more_photos">Mais fotos</string>
     <string name="ot_more_photos_body">Opcional. Uma foto da placa ajuda: costuma indicar a árvore, a espécie e a idade.</string>
     <string name="ot_add_photo">Adicionar foto</string>

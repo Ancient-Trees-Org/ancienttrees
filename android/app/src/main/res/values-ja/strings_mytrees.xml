@@ -50,6 +50,9 @@
     <string name="ot_pending">保留中</string>
     <string name="ot_pending_body">寄り道する価値があれば、みんなの地図に載せます。</string>
     <string name="ot_added_next">寄り道する価値があれば、みんなの地図に載せます。どちらでも、あなたの木に残ります。</string>
+    <!-- Only in your trees: looked at, not on the map (Hidde, 2026-12-14). -->
+    <string name="ot_only">あなたの木だけに</string>
+    <string name="ot_only_body">この木はここに残ります。ほかの人も追加すれば、まだ地図に載ることがあります。</string>
     <string name="ot_more_photos">ほかの写真</string>
     <string name="ot_more_photos_body">任意です。看板の写真があると助かります。木の名前、種、樹齢が書かれていることが多いです。</string>
     <string name="ot_add_photo">写真を追加</string>

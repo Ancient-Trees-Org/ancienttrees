@@ -51,6 +51,9 @@
     <string name="ot_pending">In attesa</string>
     <string name="ot_pending_body">Se vale una deviazione, lo mettiamo sulla mappa per tutti.</string>
     <string name="ot_added_next">Se vale una deviazione, lo mettiamo sulla mappa per tutti. Resta comunque tra i tuoi alberi.</string>
+    <!-- Only in your trees: looked at, not on the map (Hidde, 2026-12-14). -->
+    <string name="ot_only">Solo tra i tuoi alberi</string>
+    <string name="ot_only_body">Resta qui per te. Se lo aggiungono anche altri, può ancora finire sulla mappa.</string>
     <string name="ot_more_photos">Altre foto</string>
     <string name="ot_more_photos_body">Facoltativo. Una foto del cartello aiuta: spesso indica l\'albero, la specie e l\'età.</string>
     <string name="ot_add_photo">Aggiungi foto</string>

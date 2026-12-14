@@ -137,6 +137,14 @@ final class Sightings {
         var awaitsLook: Bool {
             treeId == nil && draft != true && !isUnsure && (status == .mine || status == .sent)
         }
+        /// ONLY IN YOUR TREES: we looked and it did not go on the map (held or
+        /// declined). Said on its own page only, never on the tile, and never
+        /// as a no: where it is, and that it still can (Hidde, 2026-12-14,
+        /// "Ja, bouw het"; the 2026-11-12 rule that a second report can still
+        /// take it live).
+        var onlyYours: Bool {
+            treeId == nil && draft != true && !isUnsure && (status == .checking || status == .declined)
+        }
         /// A tree still being added: photographed, on its own page, not yet
         /// saved (Hidde, 2026-09-26: the form before the page asked what the
         /// page asks again). A draft lives on this phone only. It is never

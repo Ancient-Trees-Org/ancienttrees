@@ -68,6 +68,9 @@ data class OwnSighting(
      */
     val awaitsLook: Boolean get() = treeId == null && !unsure && (status == "mine" || status == "sent")
 
+    /** Sightings.onlyYours: looked at, not on the map; said on its own page only (Hidde, 2026-12-14). */
+    val onlyYours: Boolean get() = treeId == null && !unsure && (status == "checking" || status == "declined")
+
     /** Sightings.asTree: the same page as ours with your fields in it. */
     fun asTree(): Tree = Tree(
         id = "mine-$id",

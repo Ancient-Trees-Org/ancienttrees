@@ -51,6 +51,9 @@
     <string name="ot_pending">Ausstehend</string>
     <string name="ot_pending_body">Ist er einen Umweg wert, zeigen wir ihn allen auf der Karte.</string>
     <string name="ot_added_next">Ist er einen Umweg wert, zeigen wir ihn allen auf der Karte. In deinen Bäumen bleibt er so oder so.</string>
+    <!-- Only in your trees: looked at, not on the map (Hidde, 2026-12-14). -->
+    <string name="ot_only">Nur in deinen Bäumen</string>
+    <string name="ot_only_body">Hier bleibt er für dich. Fügen andere ihn auch hinzu, kann er noch auf die Karte kommen.</string>
     <string name="ot_more_photos">Weitere Fotos</string>
     <string name="ot_more_photos_body">Optional. Ein Foto des Schilds hilft: Es nennt oft den Baum, die Art und sein Alter.</string>
     <string name="ot_add_photo">Foto hinzufügen</string>

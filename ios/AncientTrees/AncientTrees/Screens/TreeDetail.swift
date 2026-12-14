@@ -2241,6 +2241,27 @@ struct TreeDetail: View {
             .accessibilityIdentifier("mine-awaits")
             .accessibilityElement(children: .combine)
         }
+        // After our look, when it did not go on the map: where it is and that
+        // it still can, grey, never a no (Hidde, 2026-12-14, "Ja, bouw het").
+        if let m = mine, m.onlyYours {
+            HStack(alignment: .top, spacing: 8) {
+                Image(systemName: "tree").foregroundStyle(Brand.inkSoft)
+                VStack(alignment: .leading, spacing: 3) {
+                    Text(String(localized: "Only in your trees", comment: "a tree you added that we looked at and did not put on the map"))
+                        .font(.subheadline.weight(.semibold))
+                        .foregroundStyle(Brand.ink)
+                    Text(String(localized: "It stays here for you. If others add it too, it can still go on the map."))
+                        .font(.footnote).foregroundStyle(Brand.inkSoft)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                Spacer(minLength: 0)
+            }
+            .padding(12)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .background(Brand.ink.opacity(0.05), in: .rect(cornerRadius: 10))
+            .accessibilityIdentifier("mine-only")
+            .accessibilityElement(children: .combine)
+        }
         if let m = mine, m.status == .published {
             HStack(alignment: .top, spacing: 8) {
                 // The First find seal, gold with a white tick (2026-11-30).

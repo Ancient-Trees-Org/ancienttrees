@@ -245,6 +245,7 @@ private fun OwnTreeInner(
                     }
                     // Pending while it waits for our look (TreeDetail.swift's mine-awaits, 2026-12-14).
                     if (s.awaitsLook) MineAwaits()
+                    if (s.onlyYours) MineOnly()
                     if (s.published) MineStatus()
                     // Pending (TreeDetail.swift's mine-pending): the reader judge has not
                     // taken your change in yet (scripts/reader_edits.py).
@@ -481,6 +482,22 @@ private fun MineAwaits() {
         Column(verticalArrangement = Arrangement.spacedBy(3.dp)) {
             Text(stringResource(R.string.ot_pending), fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = brand.ink)
             Text(stringResource(R.string.ot_pending_body), fontSize = 13.sp, color = brand.inkSoft)
+        }
+    }
+}
+
+/** mine-only: looked at, not on the map; where it is and that it still can, never a no (Hidde, 2026-12-14). */
+@Composable
+private fun MineOnly() {
+    val brand = Brand.colors
+    Row(
+        Modifier.fillMaxWidth().background(brand.ink.copy(alpha = 0.05f), RoundedCornerShape(10.dp)).padding(12.dp).testTag("mine-only"),
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+    ) {
+        Icon(Sym.Park, null, tint = brand.inkSoft, modifier = Modifier.size(20.dp))
+        Column(verticalArrangement = Arrangement.spacedBy(3.dp)) {
+            Text(stringResource(R.string.ot_only), fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = brand.ink)
+            Text(stringResource(R.string.ot_only_body), fontSize = 13.sp, color = brand.inkSoft)
         }
     }
 }
