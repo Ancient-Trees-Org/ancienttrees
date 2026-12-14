@@ -49,11 +49,13 @@ public enum FeedPosts {
         var isNewTree: Bool { kind == "tree" && isChecked }
 
         /// The heart is the like on a visitor's photograph (PhotoLikes), keyed
-        /// by its sightings uuid: a photo post and a reader's own new tree both
-        /// carry one (Hidde, 2026-11-26); only a tip's key is "tree:<id>" and
-        /// has no photograph row to like.
+        /// by the post's own key: a sightings uuid for what came through the
+        /// app, "tip-<n>" for the website's form, "tree:<id>" for a tree sent
+        /// by mail. Every checked post carries one (Hidde, 2026-12-14: "opeens
+        /// soms random een boomfoto geen hartje", 51 of 1085 posts had none);
+        /// photo_likes takes any key, heart-every-post.sql tells its sender.
         var likeId: String? {
-            guard isChecked, UUID(uuidString: key) != nil else { return nil }
+            guard isChecked, !key.isEmpty else { return nil }
             return key.lowercased()
         }
 

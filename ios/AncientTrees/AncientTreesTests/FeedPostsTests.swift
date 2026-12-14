@@ -59,7 +59,8 @@ final class FeedPostsTests: XCTestCase {
         XCTAssertNil(p.checked)
         XCTAssertTrue(p.isChecked)
         XCTAssertTrue(p.isNewTree)
-        XCTAssertNil(p.likeId, "a tip has no photograph row to like")
+        // Hidde, 2026-12-14: a tree sent by form or mail carries a heart too.
+        XCTAssertEqual(p.likeId, "tree:ulv_002", "every checked post carries a heart")
     }
 
     /// Andrea's Varese trees, 2026-11-26: a reader's own new tree, checked,

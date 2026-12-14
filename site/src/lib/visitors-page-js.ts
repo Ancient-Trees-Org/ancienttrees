@@ -51,16 +51,17 @@ export function visitorTileFn(): string {
   // A feed() row as the tile reads it: r the who and when (sighting_id is the
   // row's key), c the tree (name, link, picture, place), the apps' FeedPosts.
   // A visitor's photograph carries a heart, on one of ours or on a tree they
-  // added themselves (key = its sightings uuid; Hidde, 2026-11-26: the reader
-  // who brings a whole tree deserves one most). Only a tip without a
-  // photograph ("tree:<id>") has none.
+  // added themselves (Hidde, 2026-11-26: the reader who brings a whole tree
+  // deserves one most), keyed by the row's own key: a sightings uuid, "tip-<n>"
+  // from the form or "tree:<id>" from a mail. Every checked post has one
+  // (Hidde, 2026-12-14: 51 of 1085 posts had none; FeedPosts.likeId in the apps).
   // LIVE FIRST, THEN CHECKED (supabase/feed-live.sql, 2026-11-26): a row with
   // checked false is a reader's share the judge has not looked at yet: their
   // own name for it, no place and no position (hard rule 10), the share page
   // as link, and nothing to save or like until it is a tree of ours.
   function nfvFrom(f) {
     var checked = f.checked !== false;
-    var like = checked && /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(f.key);
+    var like = checked && !!f.key;
     return {
       r: { sighting_id: f.key, tree_id: f.tree_id || ('shared:' + f.key), published_at: f.published_at, author_name: f.author_name,
            author_avatar: f.author_avatar, author_id: f.author_id, like: like, checked: checked },

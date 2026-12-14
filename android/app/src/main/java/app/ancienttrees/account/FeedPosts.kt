@@ -42,9 +42,13 @@ object FeedPosts {
         /** A tree somebody added, against a photograph on one of ours; only once checked. */
         val isNewTree: Boolean get() = kind == "tree" && checked
 
-        /** The like on a visitor's photograph, keyed by its sightings uuid: a checked photo post and a reader's own new tree (Hidde, 2026-11-26); a tip ("tree:<id>") has none. */
+        /**
+         * The like on a visitor's photograph, keyed by the post's own key: a sightings uuid, "tip-<n>"
+         * (the website's form) or "tree:<id>" (a tree sent by mail). Every checked post carries one
+         * (Hidde, 2026-12-14: 51 of 1085 posts had none); FeedPosts.Post.likeId in ios.
+         */
         val likeId: String?
-            get() = if (checked && UUID_RE.matches(key)) key.lowercase() else null
+            get() = if (checked && key.isNotEmpty()) key.lowercase() else null
 
         /** The shared sighting behind an unchecked post (its key). */
         val sharedId: String? get() = if (!checked && UUID_RE.matches(key)) key.lowercase() else null

@@ -2003,6 +2003,17 @@
    "found_by": "hidde",
    "test": "qa.py check_people_you_may_know_never_skips_the_follow_list",
    "fixed_in": "ad7cfd2cb"
+  },
+  {
+   "id": "ESC-2026-12-14-feed-posts-sent-through-the-website-s-fo",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "ios/AncientTrees/AncientTrees/Kit/FeedPosts.swift",
+   "summary": "Feed: posts sent through the website's form or by mail (key tip-<n> or tree:<id>) had no heart; 51 of 1085 posts, on iOS, Android and the web",
+   "first_seen": "2026-12-14",
+   "status": "open",
+   "found_by": "hidde",
+   "test": "FeedPostsTests.testAnOlderAnswerWithoutTheColumnCountsAsChecked (iOS), FeedPostsTest.anOlderAnswerWithoutTheColumnIsChecked (Android): a tree:<id> post carries a heart"
   }
  ]
 }

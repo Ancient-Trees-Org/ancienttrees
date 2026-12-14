@@ -52,7 +52,8 @@ class FeedPostsTest {
         val p = FeedPosts.parse(page)!![2]
         assertTrue(p.checked)
         assertTrue(p.isNewTree)
-        assertNull(p.likeId)
+        // Hidde, 2026-12-14: a tree sent by form or mail carries a heart too.
+        assertEquals("tree:ulv_002", p.likeId)
     }
 
     /** Andrea's Varese trees, 2026-11-26: a reader's own new tree, checked, carries a heart. */
