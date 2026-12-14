@@ -625,7 +625,19 @@ struct TreeDetail: View {
                 // can be saved without one.
                 title: String(localized: "Added to your trees"),
                 message: savedName,
-                buttons: [.primary(String(localized: "Done"), id: "saved-done") { savedName = nil }])
+                buttons: [.primary(String(localized: "Done"), id: "saved-done") { savedName = nil }],
+                // WHAT HAPPENS NEXT (Hidde, 2026-12-14, his words chosen from
+                // three: the Perth ambassador thought her tree had gone). Ink,
+                // not the name's grey, so it reads as the sentence it is.
+                extra: {
+                    Text(String(localized: "If it's worth a detour, we'll put it on the map for everyone. It stays in your trees either way."))
+                        .font(.system(size: 15))
+                        .foregroundStyle(Brand.ink)
+                        .multilineTextAlignment(.center)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .padding(.top, 14)
+                        .accessibilityIdentifier("saved-next")
+                })
         }
         // AFTER SEND on the unsure page: the thank-you it always had, and Done
         // closes the page (nothing was added to your trees as a tree of yours).
@@ -2202,14 +2214,33 @@ struct TreeDetail: View {
     /// rejected was a toast at the moment of saving, which every benchmark
     /// pairs with a lasting state rather than using instead of one.
     ///
-    /// NO PENDING STATE (Hidde, 2026-10-08: "we should not have a pending
-    /// message but a tree just becomes your tree first and upgrades to an
-    /// ancient tree official ... but if not we don't have to mention"). The
-    /// convention is iNaturalist's: an observation is simply yours, and the
-    /// only status it ever announces is the upgrade to Research Grade. So
-    /// "being checked" and "not this time" say nothing at all; a tree that
-    /// made the map says so here.
+    /// PENDING WHILE IT WAITS (Hidde, 2026-12-14, replacing his 2026-10-08
+    /// "no pending message" after the Perth ambassador thought the tree she
+    /// added had disappeared): Google Maps keeps "Pending" on a contribution
+    /// until the review is over. Only the wait is said: once the reader judge
+    /// has looked, a tree we did not take is simply yours (`awaitsLook`), so
+    /// "not this time" is still never said. A tree that made the map says so
+    /// here.
     @ViewBuilder private var mineStatus: some View {
+        if let m = mine, m.awaitsLook {
+            HStack(alignment: .top, spacing: 8) {
+                Image(systemName: "clock").foregroundStyle(Brand.goldInk)
+                VStack(alignment: .leading, spacing: 3) {
+                    Text(String(localized: "Pending", comment: "a tree you added that we have not looked at yet"))
+                        .font(.subheadline.weight(.semibold))
+                        .foregroundStyle(Brand.ink)
+                    Text(String(localized: "If it's worth a detour, we'll put it on the map for everyone."))
+                        .font(.footnote).foregroundStyle(Brand.inkSoft)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                Spacer(minLength: 0)
+            }
+            .padding(12)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .background(Brand.gold.opacity(0.14), in: .rect(cornerRadius: 10))
+            .accessibilityIdentifier("mine-awaits")
+            .accessibilityElement(children: .combine)
+        }
         if let m = mine, m.status == .published {
             HStack(alignment: .top, spacing: 8) {
                 // The First find seal, gold with a white tick (2026-11-30).

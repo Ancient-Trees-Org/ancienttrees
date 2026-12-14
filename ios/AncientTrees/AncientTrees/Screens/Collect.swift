@@ -742,9 +742,9 @@ struct CollectView: View {
                     ForEach(shownTimeline) { item in
                         switch item {
                         case .mine(let s):
-                            SheetLink(route: .mine(s.id)) { CollectedTile(kind: .mine(s), city: cityOf(item)).clipShape(Self.tileShape) }
+                            SheetLink(route: .mine(s.id)) { CollectedTile(kind: .mine(s), city: cityOf(item), pending: s.awaitsLook).clipShape(Self.tileShape) }
                         case .sent(let t):
-                            CollectedTile(kind: .sent(t), city: t.city).clipShape(Self.tileShape)
+                            CollectedTile(kind: .sent(t), city: t.city, pending: t.status == .sent).clipShape(Self.tileShape)
                         case .tree(let t, _):
                             SheetLink(route: .tree(t.id)) { CollectedTile(kind: .ours(t), city: t.city, ownShot: shots[t.id], approved: approvedIds.contains(t.id)).clipShape(Self.tileShape) }
                                 .accessibilityIdentifier("tree-card")

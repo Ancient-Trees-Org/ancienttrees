@@ -47,6 +47,10 @@
     <string name="ot_keep">Keep it</string>
     <string name="ot_approved">First find</string>
     <string name="ot_approved_body">You put this tree on the map, so everybody can find it.</string>
+    <!-- Pending: a tree you added that we have not looked at yet (Hidde, 2026-12-14). -->
+    <string name="ot_pending">Pending</string>
+    <string name="ot_pending_body">If it\'s worth a detour, we\'ll put it on the map for everyone.</string>
+    <string name="ot_added_next">If it\'s worth a detour, we\'ll put it on the map for everyone. It stays in your trees either way.</string>
     <string name="ot_more_photos">More photographs</string>
     <string name="ot_more_photos_body">Optional. A photo of the sign helps: it often names the tree, the species and its age.</string>
     <string name="ot_add_photo">Add photo</string>

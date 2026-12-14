@@ -47,6 +47,10 @@
     <string name="ot_keep">Le garder</string>
     <string name="ot_approved">Première trouvaille</string>
     <string name="ot_approved_body">Tu as mis cet arbre sur la carte, pour que tout le monde le trouve.</string>
+    <!-- Pending: a tree you added that we have not looked at yet (Hidde, 2026-12-14). -->
+    <string name="ot_pending">En attente</string>
+    <string name="ot_pending_body">S\'il vaut le détour, nous le mettrons sur la carte pour tout le monde.</string>
+    <string name="ot_added_next">S\'il vaut le détour, nous le mettrons sur la carte pour tout le monde. Il reste dans vos arbres dans tous les cas.</string>
     <string name="ot_more_photos">Plus de photos</string>
     <string name="ot_more_photos_body">Facultatif. Une photo du panneau aide : il donne souvent le nom, l\'espèce et l\'âge.</string>
     <string name="ot_add_photo">Ajouter une photo</string>

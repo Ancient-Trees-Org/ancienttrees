@@ -733,10 +733,11 @@ private fun LaneContent(
                 Grid(Modifier.padding(top = 2.dp), shown.map { item ->
                     @Composable {
                         when (item) {
-                            is TimelineItem.Mine -> CollectedTile(cityOf(item), Modifier.clickable { actions.openMine(item.s.id) }) {
+                            is TimelineItem.Mine -> CollectedTile(cityOf(item), Modifier.clickable { actions.openMine(item.s.id) }, pending = item.s.awaitsLook) {
                                 OwnPhoto(item.s, mine, Modifier.fillMaxSize(), maxSide = 480) { Named(item.s.name) }
                             }
-                            is TimelineItem.Sent -> CollectedTile(item.t.city) { Named(item.t.title) }
+                            // A tip sent through the website's form, not yet answered (Submission.Sent.status .sent on iOS).
+                            is TimelineItem.Sent -> CollectedTile(item.t.city, pending = item.t.outcome !in setOf("changed", "holds", "open_question")) { Named(item.t.title) }
                             is TimelineItem.Ours -> CollectedTile(item.t.city, Modifier.clickable { actions.openTree(item.t) }.semantics { contentDescription = item.t.shownName }, approved = item.t.id in mine.approved) {
                                 OursPicture(item.t, shots[item.t.id], mine)
                             }
@@ -808,7 +809,7 @@ private fun CountryChips(countries: List<Pair<String, Int>>, total: Int, country
 
 /** CollectedTile: a photograph in a 3:4 tile, its city on a tag, nothing else. */
 @Composable
-private fun CollectedTile(city: String?, modifier: Modifier = Modifier, approved: Boolean = false, picture: @Composable () -> Unit) {
+private fun CollectedTile(city: String?, modifier: Modifier = Modifier, approved: Boolean = false, pending: Boolean = false, picture: @Composable () -> Unit) {
     Box(
         Modifier
             .fillMaxWidth()
@@ -820,7 +821,22 @@ private fun CollectedTile(city: String?, modifier: Modifier = Modifier, approved
         if (!city.isNullOrEmpty()) TagPill(city, Modifier.align(Alignment.BottomStart).padding(6.dp))
         // A tree you added that we took into the map (Hidde, 2026-11-12).
         if (approved) FirstFindPill(Modifier.align(Alignment.TopStart).padding(6.dp))
+        else if (pending) PendingPill(Modifier.align(Alignment.TopStart).padding(6.dp))
     }
+}
+
+/** CollectedTile.swift's PendingPill: the city tag's size, white ground, quiet ink (Hidde, 2026-12-14). */
+@Composable
+private fun PendingPill(modifier: Modifier = Modifier) {
+    val brand = Brand.colors
+    Text(
+        stringResource(R.string.ot_pending),
+        fontSize = 10.sp,
+        fontWeight = FontWeight.SemiBold,
+        color = brand.inkSoft,
+        maxLines = 1,
+        modifier = modifier.background(brand.surface, RoundedCornerShape(50)).padding(horizontal = 7.dp, vertical = 3.dp),
+    )
 }
 
 /** A tree of ours: your newest photograph of it, else ours, else its name. */

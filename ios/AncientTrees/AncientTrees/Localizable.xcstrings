@@ -33261,6 +33261,145 @@
           }
         }
       }
+    },
+    "Pending": {
+      "comment": "a tree you added that we have not looked at yet",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ausstehend"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pendiente"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En attente"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In attesa"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保留中"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In behandeling"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pendente"
+          }
+        }
+      }
+    },
+    "If it's worth a detour, we'll put it on the map for everyone. It stays in your trees either way.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ist er einen Umweg wert, zeigen wir ihn allen auf der Karte. In deinen Bäumen bleibt er so oder so."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si merece un desvío, lo pondremos en el mapa para todos. Se queda en tus árboles en cualquier caso."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "S'il vaut le détour, nous le mettrons sur la carte pour tout le monde. Il reste dans vos arbres dans tous les cas."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se vale una deviazione, lo mettiamo sulla mappa per tutti. Resta comunque tra i tuoi alberi."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "寄り道する価値があれば、みんなの地図に載せます。どちらでも、あなたの木に残ります。"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Is hij een omweg waard, dan zetten we hem voor iedereen op de kaart. Hij blijft hoe dan ook bij jouw bomen."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se valer um desvio, colocamo-la no mapa para todos. Fica nas tuas árvores de qualquer forma."
+          }
+        }
+      }
+    },
+    "If it's worth a detour, we'll put it on the map for everyone.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ist er einen Umweg wert, zeigen wir ihn allen auf der Karte."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si merece un desvío, lo pondremos en el mapa para todos."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "S'il vaut le détour, nous le mettrons sur la carte pour tout le monde."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se vale una deviazione, lo mettiamo sulla mappa per tutti."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "寄り道する価値があれば、みんなの地図に載せます。"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Is hij een omweg waard, dan zetten we hem voor iedereen op de kaart."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se valer um desvio, colocamo-la no mapa para todos."
+          }
+        }
+      }
     }
   },
   "version": "1.0"

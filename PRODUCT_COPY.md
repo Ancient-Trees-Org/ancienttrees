@@ -140,6 +140,15 @@ Hidde, 2026-12-03, on the web Feed's sign-in sheet: "do a copy check this is wei
 
 Making a chip or tab ("Following", "Favourites") the thing that acts reads like a manual, and "they" points at people the sentence never named. When a control needs a sign-in, use the sheet the app already uses for it before writing a new line. If a line is still needed, the reader is the subject and it names what they get.
 
+## A line under a title does not repeat the title
+
+Hidde, 2026-12-14, on the line under "Added to your trees" in the mock-up for a tree that waits for our look: "deze tekst kan beter".
+
+> bad **It's on your profile now. We'll have a look, then put it on the map for everyone.**
+> good **If it's worth a detour, we'll put it on the map for everyone. It stays in your trees either way.** (his pick, 2026-12-14)
+
+The first sentence said the title again in other words, and "we'll have a look" is our process told as a chore. Say what changes for the reader and on what condition, then what stays theirs.
+
 ## Before it ships
 
 `python3 scripts/copycheck.py` greps every user-facing string for these tics.

@@ -128,6 +128,15 @@ final class Sightings {
         /// so a file written before it existed still decodes.
         var signPhoto: String?
         var status: Status = .mine
+        /// PENDING: a tree only you have, not yet looked at (Hidde, 2026-12-14,
+        /// after the Perth ambassador thought the tree she added "seems to have
+        /// disappeared"; replaces the 2026-10-08 "no pending message"). Google
+        /// Maps' word for a contribution under review, shown to its owner only.
+        /// Once the reader judge has looked (checking = held, declined) it is
+        /// simply yours again, so a no is never said and Pending never sticks.
+        var awaitsLook: Bool {
+            treeId == nil && draft != true && !isUnsure && (status == .mine || status == .sent)
+        }
         /// A tree still being added: photographed, on its own page, not yet
         /// saved (Hidde, 2026-09-26: the form before the page asked what the
         /// page asks again). A draft lives on this phone only. It is never

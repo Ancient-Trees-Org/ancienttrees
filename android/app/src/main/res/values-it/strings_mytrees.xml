@@ -47,6 +47,10 @@
     <string name="ot_keep">Tienilo</string>
     <string name="ot_approved">Prima scoperta</string>
     <string name="ot_approved_body">Hai messo questo albero sulla mappa, così tutti possono trovarlo.</string>
+    <!-- Pending: a tree you added that we have not looked at yet (Hidde, 2026-12-14). -->
+    <string name="ot_pending">In attesa</string>
+    <string name="ot_pending_body">Se vale una deviazione, lo mettiamo sulla mappa per tutti.</string>
+    <string name="ot_added_next">Se vale una deviazione, lo mettiamo sulla mappa per tutti. Resta comunque tra i tuoi alberi.</string>
     <string name="ot_more_photos">Altre foto</string>
     <string name="ot_more_photos_body">Facoltativo. Una foto del cartello aiuta: spesso indica l\'albero, la specie e l\'età.</string>
     <string name="ot_add_photo">Aggiungi foto</string>

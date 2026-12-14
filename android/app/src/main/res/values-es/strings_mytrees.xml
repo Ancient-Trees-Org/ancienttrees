@@ -47,6 +47,10 @@
     <string name="ot_keep">Conservarlo</string>
     <string name="ot_approved">Primer hallazgo</string>
     <string name="ot_approved_body">Pusiste este árbol en el mapa para que todos puedan encontrarlo.</string>
+    <!-- Pending: a tree you added that we have not looked at yet (Hidde, 2026-12-14). -->
+    <string name="ot_pending">Pendiente</string>
+    <string name="ot_pending_body">Si merece un desvío, lo pondremos en el mapa para todos.</string>
+    <string name="ot_added_next">Si merece un desvío, lo pondremos en el mapa para todos. Se queda en tus árboles en cualquier caso.</string>
     <string name="ot_more_photos">Más fotos</string>
     <string name="ot_more_photos_body">Opcional. Una foto del cartel ayuda: suele indicar el árbol, la especie y su edad.</string>
     <string name="ot_add_photo">Añadir foto</string>

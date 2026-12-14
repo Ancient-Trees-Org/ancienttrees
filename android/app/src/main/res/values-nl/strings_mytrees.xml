@@ -47,6 +47,10 @@
     <string name="ot_keep">Houden</string>
     <string name="ot_approved">Eerste vondst</string>
     <string name="ot_approved_body">Je hebt deze boom op de kaart gezet, zodat iedereen hem kan vinden.</string>
+    <!-- Pending: a tree you added that we have not looked at yet (Hidde, 2026-12-14). -->
+    <string name="ot_pending">In behandeling</string>
+    <string name="ot_pending_body">Is hij een omweg waard, dan zetten we hem voor iedereen op de kaart.</string>
+    <string name="ot_added_next">Is hij een omweg waard, dan zetten we hem voor iedereen op de kaart. Hij blijft hoe dan ook bij jouw bomen.</string>
     <string name="ot_more_photos">Meer foto\'s</string>
     <string name="ot_more_photos_body">Optioneel. Een foto van het bordje helpt: daarop staan vaak de naam, de soort en de leeftijd.</string>
     <string name="ot_add_photo">Foto toevoegen</string>

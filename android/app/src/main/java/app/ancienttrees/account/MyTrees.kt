@@ -61,6 +61,13 @@ data class OwnSighting(
 ) {
     val published: Boolean get() = status == "published"
 
+    /**
+     * Sightings.awaitsLook: a tree only you have, not yet looked at, shows
+     * "Pending" to its owner (Hidde, 2026-12-14). Once the reader judge has
+     * looked (checking, declined) it is simply yours again.
+     */
+    val awaitsLook: Boolean get() = treeId == null && !unsure && (status == "mine" || status == "sent")
+
     /** Sightings.asTree: the same page as ours with your fields in it. */
     fun asTree(): Tree = Tree(
         id = "mine-$id",

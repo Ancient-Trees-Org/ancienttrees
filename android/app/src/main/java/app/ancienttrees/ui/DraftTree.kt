@@ -186,6 +186,16 @@ fun DraftTree(
                 message = n,
                 onDismiss = { savedName = null },
                 buttons = listOf(SheetButton(stringResource(R.string.cf_done), SheetKind.PRIMARY, tag = "saved-done") { savedName = null }),
+                // What happens next (TreeDetail.swift saved-next; Hidde, 2026-12-14).
+                extra = {
+                    Text(
+                        stringResource(R.string.ot_added_next),
+                        fontSize = 15.sp,
+                        color = Brand.colors.ink,
+                        textAlign = androidx.compose.ui.text.style.TextAlign.Center,
+                        modifier = Modifier.fillMaxWidth().padding(top = 14.dp).testTag("saved-next"),
+                    )
+                },
             )
         }
         return

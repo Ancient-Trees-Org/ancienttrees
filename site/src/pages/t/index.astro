@@ -89,6 +89,9 @@ const add = `${icon("plus-circle", "bold")}<span>Add</span>`;
           <div class="td-group">
             <h1 id="own-name">A tree</h1>
             <p class="tree-place" id="own-place-row" hidden><span class="tree-place-district" id="own-place"></span></p>
+            <!-- Pending while it waits for our look (Hidde, 2026-12-14; TreeDetail.swift mine-awaits),
+                 the page's yellow pending card. -->
+            <div class="et-pending" id="own-awaits" hidden><b>Pending</b><span>If it's worth a detour, we'll put it on the map for everyone.</span></div>
             <div class="own-status" id="own-found" hidden>
               <Fragment set:html={icon("seal-check", "fill")} />
               <div><b>First find</b><span>You put this tree on the map, so everybody can find it.</span></div>
@@ -207,6 +210,10 @@ const add = `${icon("plus-circle", "bold")}<span>Add</span>`;
     document.getElementById('own-note').textContent = note;
     document.getElementById('own-note-wrap').hidden = !note;
     document.getElementById('own-found').hidden = row.status !== 'published';
+    // Sightings.awaitsLook: only yours, not yet looked at. After our look a
+    // tree we did not take is simply yours, and nothing is said.
+    document.getElementById('own-awaits').hidden =
+      !(!row.tree_id && (row.status === 'mine' || row.status === 'sent'));
     // Not on an approved tree, which is ours by then, nor on one folded into ours.
     document.getElementById('own-merge').hidden = !!row.tree_id || row.status === 'published';
     document.getElementById('own-edit').dataset.sid = row.id;

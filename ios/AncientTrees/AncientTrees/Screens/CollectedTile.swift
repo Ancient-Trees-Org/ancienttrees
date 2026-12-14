@@ -28,6 +28,10 @@ struct CollectedTile: View {
     /// top-left (Hidde, 2026-11-12, worded 2026-11-30; CONVENTIONS.md "Your
     /// own trees on a public profile" and "First find").
     var approved: Bool = false
+    /// A tree you added that we have not looked at yet: "Pending" top-left,
+    /// where First find will stand (Hidde, 2026-12-14). Your own grid only,
+    /// never a public profile.
+    var pending: Bool = false
     /// Which of the tree's photographs to show instead of its lead: New from
     /// visitors passes the one that visitor sent (Hidde, 2026-11-15).
     var shot: Photo? = nil
@@ -41,7 +45,9 @@ struct CollectedTile: View {
             // the tile before the clip, which read as off-screen (appfit).
             .overlay { picture.accessibilityHidden(true) }
             .overlay(alignment: .bottomLeading) { tag.padding(6) }
-            .overlay(alignment: .topLeading) { if approved { FirstFindPill().padding(6) } }
+            .overlay(alignment: .topLeading) {
+                if approved { FirstFindPill().padding(6) } else if pending { PendingPill().padding(6) }
+            }
             .clipped()
             .contentShape(.rect)
             // ONE element the size of the tile, read as its tag. A landscape
@@ -49,7 +55,8 @@ struct CollectedTile: View {
             // clip, and its own frame read as running off the screen (appfit,
             // 2026-10-10, the third column of Discover's grid).
             .accessibilityElement(children: .ignore)
-            .accessibilityLabel([city, approved ? "First find" : nil].compactMap { $0 }.joined(separator: ", "))
+            .accessibilityLabel([city, approved ? "First find" : pending ? String(localized: "Pending") : nil]
+                .compactMap { $0 }.joined(separator: ", "))
     }
 
     @ViewBuilder private var picture: some View {
@@ -122,6 +129,21 @@ struct TagPill: View {
             .lineLimit(3)
             .padding(.horizontal, 6).padding(.vertical, 3)
             .background(Brand.surface, in: .rect(cornerRadius: 8))
+    }
+}
+
+/// "Pending" on a tree you added that we have not looked at yet (Hidde,
+/// 2026-12-14; Google Maps' word for a contribution under review). The
+/// city tag's size and white ground, in the quiet ink, so moss stays the
+/// reward's colour.
+struct PendingPill: View {
+    var body: some View {
+        Text(String(localized: "Pending", comment: "a tree you added that we have not looked at yet"))
+            .font(.system(size: 10, weight: .semibold))
+            .foregroundStyle(Brand.inkSoft)
+            .padding(.horizontal, 7).padding(.vertical, 3)
+            .background(Brand.surface, in: .capsule)
+            .accessibilityHidden(true)
     }
 }
 

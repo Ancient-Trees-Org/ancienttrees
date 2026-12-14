@@ -85,9 +85,11 @@ export const MY_TREES_JS = `
   function added(row) { return row.created_at || row.updated_at || row.taken_at; }
   function card(row) {
     var meta = [row.species, when(row.taken_at)].filter(Boolean).join(' \\u00b7 ');
-    // Yours until it makes the map, and nothing said in between (Hidde,
-    // 2026-10-08: no pending message; MineCard.swift draws the same two).
-    var label = row.status === 'published' ? LABEL.published : 'Your tree';
+    // Pending while it waits for our look, First find once it makes the map,
+    // simply yours after a look that did not take it (Hidde, 2026-12-14,
+    // replacing 2026-10-08's "no pending message"; Sightings.awaitsLook).
+    var waits = !row.tree_id && (row.status === 'mine' || row.status === 'sent');
+    var label = row.status === 'published' ? LABEL.published : waits ? 'Pending' : 'Your tree';
     // The tile opens the tree, as Collect.swift's tile does: its own page,
     // where its ⋯ holds Edit tree (2026-12-06; /t?id=, never /t/<id>, which
     // is no page). Shared or not, you see your own tree there.

@@ -70,6 +70,7 @@ import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
@@ -242,6 +243,8 @@ private fun OwnTreeInner(
                             Text(named, fontSize = 15.sp, color = brand.inkSoft, maxLines = 1)
                         }
                     }
+                    // Pending while it waits for our look (TreeDetail.swift's mine-awaits, 2026-12-14).
+                    if (s.awaitsLook) MineAwaits()
                     if (s.published) MineStatus()
                     // Pending (TreeDetail.swift's mine-pending): the reader judge has not
                     // taken your change in yet (scripts/reader_edits.py).
@@ -462,6 +465,22 @@ private fun MineStatus() {
         Column(verticalArrangement = Arrangement.spacedBy(3.dp)) {
             Text(stringResource(R.string.ot_approved), fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = brand.ink)
             Text(stringResource(R.string.ot_approved_body), fontSize = 13.sp, color = brand.inkSoft)
+        }
+    }
+}
+
+/** mine-awaits: a tree you added that we have not looked at yet (Hidde, 2026-12-14). */
+@Composable
+private fun MineAwaits() {
+    val brand = Brand.colors
+    Row(
+        Modifier.fillMaxWidth().background(brand.gold.copy(alpha = 0.14f), RoundedCornerShape(10.dp)).padding(12.dp).testTag("mine-awaits"),
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+    ) {
+        Icon(Sym.History, null, tint = brand.goldInk, modifier = Modifier.size(20.dp))
+        Column(verticalArrangement = Arrangement.spacedBy(3.dp)) {
+            Text(stringResource(R.string.ot_pending), fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = brand.ink)
+            Text(stringResource(R.string.ot_pending_body), fontSize = 13.sp, color = brand.inkSoft)
         }
     }
 }
