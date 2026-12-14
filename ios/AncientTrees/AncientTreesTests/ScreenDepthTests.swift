@@ -118,6 +118,7 @@ final class ScreenDepthTests: XCTestCase {
         check(MineTile.self)
         check(NearbyBanner.self)
         check(OwnThumb.self)
+        check(PendingPill.self)
         check(PeopleView.self)
         check(PermissionRecovery.self)
         check(PersonProfileView.self)
