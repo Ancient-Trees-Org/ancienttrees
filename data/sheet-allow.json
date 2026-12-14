@@ -13,6 +13,7 @@
     "LibraryPicker": "the system photo picker, full screen",
     "ShareSheet": "Apple's share sheet",
     "PhotoViewer": "a photograph at full size, full screen",
+    "AvatarCropper": "Move and Scale for a profile picture, full screen like Apple's own picker with editing on and WhatsApp's (CONVENTIONS.md, 2026-12-14)",
     "PlacePin": "a map to drag a pin on, full screen",
     "MapSearch": "search, full screen",
     "ProfileEditor": "a form: your name and picture",
