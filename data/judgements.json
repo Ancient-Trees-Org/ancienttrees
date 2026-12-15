@@ -209,6 +209,34 @@
    "agreed": null
   },
   {
+   "id": "lead:8b25e1e6-c954-4b86-b5d8-10fa84d67e3f",
+   "seen": "2026-12-15",
+   "kind": "a tree we do not map",
+   "tree": "sheoak ? in Perth",
+   "city": null,
+   "species": "sheoak ?",
+   "photo": "p_bf90bfc272642bdc75f51047/8B25E1E6-C954-4B86-B5D8-10FA84D67E3F.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 100,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about sheoak ?"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the whole tree inside a low fence on an open lot by Rosebery Street, Bedford; narrow leaves and orange flower clusters in December make it a Western Australian Christmas tree (Nuytsia floribunda), not a sheoak. Phone GPS fix, visible from the street, a sizeable specimen of a species that grows nowhere else. Live as perth/per_014.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:10dea691-432d-4aff-a748-0eb2ab9ca6e9",
    "seen": "2026-12-14",
    "kind": "a tree we do not map",

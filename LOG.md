@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 reader judge: a Western Australian Christmas tree in Bedford, Perth
+
+- **Live: perth/per_014, The Christmas Tree of Rosebery Street** (sighting 8b25e1e6), the fourth tree this Perth reader has sent this week. They asked "sheoak ?"; the photograph shows flat narrow leaves and orange flower clusters opening in December, so it is a Western Australian Christmas tree (Nuytsia floribunda), the world's largest mistletoe. The species is our identification from the photograph and the page can be corrected. It stands inside a low fence on an open lot and can be seen from Rosebery Street, which the `access` line says. Phone GPS fix, so the pin is confirmed. The story is written to the new 40 to 80 word rule. Titles added in all seven languages.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, tips, feedback or further photographs. preflight: 0 problems; qa source: clean; i18ncheck: clean.
+
 ## 2026-12-15 session: shorter stories, and app words become notes
 
 - New rule: our story is 40 to 80 words of fact, no quotes, no "a reader" (CLAUDE.md Stories, BRIEF_WRITING.md, BRIEF_READER_JUDGE.md, preflight and the site build accept 40 to 250). Live stories are unchanged until Hidde has judged ten examples.

@@ -662,6 +662,49 @@
         "taken_month": 12,
         "taken_month_basis": "the photograph's own date"
       }
+    },
+    {
+      "id": "per_014",
+      "name": "The Christmas Tree of Rosebery Street",
+      "species": "Western Australian Christmas Tree (Nuytsia floribunda)",
+      "location": {
+        "address": "Open lot beside Rosebery Street, Bedford, Perth",
+        "latitude": -31.9127565,
+        "longitude": 115.8883624,
+        "neighbourhood": "Bedford"
+      },
+      "how_to_recognise": "On a bare open lot beside Rosebery Street: one tree inside a low black metal fence, a rough grey-brown trunk under narrow yellow-green leaves, tipped orange in early summer, a broad-leaved bush against its right side.",
+      "access": "Seen from Rosebery Street. It stands on an open lot inside a low fence; we do not know who owns the ground, so look from the street.",
+      "story": "This Western Australian Christmas tree stands on an open lot beside Rosebery Street in Bedford, in north-east Perth, inside a low fence of its own. Nuytsia floribunda grows wild only in the south-west of Western Australia and is the largest mistletoe in the world, a tree that draws water from the roots of the plants around it. Its trunk is about a metre round, as a visitor measured it, and its crown turns bright orange with flowers around Christmas.",
+      "verified_sources": [],
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "8b25e1e6-c954-4b86-b5d8-10fa84d67e3f",
+        "moved_m": 0,
+        "date": "2026-12-15",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "found_by_reader": {
+        "sighting_id": "8b25e1e6-c954-4b86-b5d8-10fa84d67e3f",
+        "date": "2026-12-15"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-15 reader judge: sent by a reader through the app (sighting 8b25e1e6-c954-4b86-b5d8-10fa84d67e3f), location kind 'device'. Photograph viewed: the whole tree from its foot inside a low black metal fence on a bare open lot, a rough grey-brown trunk under a crown of narrow yellow-green leaves with the first orange flower clusters at the tips, a broad-leaved bush against its right side, Rosebery Street and houses behind, evening sun, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'sheoak ? in Perth', species 'sheoak ?', age '?', girth 100 cm (in the story as theirs, not in girth_cm). Species identified by us from the photograph, not a sheoak as the reader wondered: flat narrow linear leaves rather than jointed sheoak needles, and orange flower clusters opening at the branch tips in December, which is Nuytsia floribunda (species facts: https://en.wikipedia.org/wiki/Nuytsia_floribunda, a hemiparasite endemic to south-west Western Australia, the largest mistletoe, flowering around Christmas). A reader may correct it. Street from OpenStreetMap reverse lookup (Rosebery Street, Bedford). Open lot, low metal fence round the tree, visible from the street: not not_public (unsure goes live, Hidde 2026-12-07). No register entry within 100 m (corroborate.py).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/per_014-christmas-tree-of-rosebery-street.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1204,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_bf90bfc272642bdc75f51047",
+        "sighting_id": "8b25e1e6-c954-4b86-b5d8-10fa84d67e3f",
+        "note": "Photographed by a reader and sent through the app (2026-12-15); viewed and approved by the reader judge on 2026-12-15: the whole tree from its foot inside a low black metal fence on a bare open lot, a rough grey-brown trunk under a crown of narrow yellow-green leaves with the first orange flower clusters at the tips, a broad-leaved bush against its right side, Rosebery Street and houses behind, evening sun, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date"
+      }
     }
   ]
 }
