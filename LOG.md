@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 reader judge: a plane by the Avon and an oak at Croft Castle
+
+- New tree from a reader: **The Plane of Westbury Garden** (bradford-on-avon/bfa_001). It is a new one-tree place in Wiltshire. A big many-stemmed London plane stands on the river wall of Westbury Garden by the Town Bridge, its limbs reaching out over the Avon. The pin comes from the photograph's own GPS, so it is confirmed. Both of the reader's photographs are on the page; their third file was the same as the lead. Their age of 150 to 250 years is stated as theirs. Their note dates the garden to 1749 and cites the town museum. We have not confirmed that, so the story leaves it out, and the note stays as their own.
+- New tree from a reader: **The Great Oak of Fishpool Valley** (yarpole/yrp_001), on the National Trust's Croft Castle estate in Herefordshire. Their photograph shows a massive burred, hollow oak. Their girth of about 7 m is in the story as their figure. The species is kept as Quercus sp. The pin was placed by hand, so it is approximate; OpenStreetMap puts the spot in Fishpool Valley. Croft's best-known oak is the Quarry Oak, but nothing shows this is that tree, so the page does not claim it. Children sit in and beside the trunk in the photo, so it carries `people_subject` and stays off the feed.
+- Both stories follow the new rule of up to 80 words, with only what we know. Titles are in all seven app languages, and the city names have been looked up.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, new feedback or unquoted reader words.
+
 ## 2026-12-15 run 13:10 UTC: rung 2 triage, nothing published
 
 - Closed the web BUG row for the map search click (fixed in 440ec3f6c, test pagecheck walk_search_click_again). No trees written: own research is paused, and the 15 READY leads are New Zealand famous trees that overlap the 29 NZ trees already awaiting a writer, so a write pass would risk duplicates; passcheck --pending also lists many stale verified files.
