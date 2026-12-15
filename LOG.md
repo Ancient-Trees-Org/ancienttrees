@@ -13,6 +13,14 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 reader judge: the Wise Old Oak's battle line comes off
+
+- **Franklin, Tennessee, the Wise Old Oak (fwo_001)**: the reader who added it wrote back (mail reply 2588). The council's "may have been visible from this rise during the Battle of Franklin" is gone from the story and the page's longer answer: the oak stands about 3 km from the Carter House, down by Spencer Creek, and their photograph shows it at creek level. The pin stays approximate where they put it: they say it is nearer the paved trail but gave no spot, and the OpenStreetMap lookup was refused (server at capacity). Their photo stays filed as spring: they call it summer, but its own date is March and the oak's crown is bare.
+- **Brisbane, the Corner Poinciana (bne_023)**: the mailed sentence its sender agreed to have quoted is on the page now.
+- Leaderboards (eBird and iNaturalist style) filed under "Ideas from readers" in PRODUCT_TODO.md.
+- Nothing else was waiting: no photographs in the queue, no reports, no note checks, no edits, no copyright notices. The 33 `lead` rows in _sightings.json without a hold are all our own account's sightings (`mine`, 2026-09-07 to 10-30), which the inbox does not count; none came from a reader.
+- For Hidde: a reply to the Franklin reader in drafts/reply-reader-2588-2026-12-15.md (it suggests they move the pin with Edit tree and welcomes the winter photo).
+
 ## 2026-12-15 session: the search fields speak the page's language
 
 - **The map's and the homepage's search field** are translated in all seven languages (Hidde: "translate search fields"); the bar's field already was. Portuguese now says "Pesquisa" (tu), not "Pesquise".
