@@ -21,9 +21,12 @@ their words stay where they were (quoted in the story, unnamed). The cut-off
 per surface is a date below:
   WEB_SINCE  the deploy that put "Shows on the tree's page" under the website
              form's "Why is it remarkable?" (site/src/pages/contribute.astro).
-  APP_SINCE  None until the app build that carries the same line under "What
-             makes this tree special?" (TreeDetail.swift EditableField.hint) is
-             live in the App Store; the session that releases it sets the date.
+  the apps   NOT A DATE, THE BUILD THEY TYPED IN (2026-12-15). Half the
+             iPhones still send from 1.0.4, weeks after 1.0.5 carried the line,
+             so a date would publish words typed under a field that promised
+             nothing. Every recorded tree reaches PostHog with its account and
+             build (event sighting_recorded); says_so() reads that build.
+             No such event, no note: silence is not a yes.
 Our own accounts (scripts/ours.py) are left out. A text that is only a link is
 left out: it is a pointer for us, not a word for a visitor.
 
@@ -52,7 +55,12 @@ KEY = os.environ.get("SUPABASE_SERVICE_KEY")
 RECORD = os.path.join(ROOT, "data", "reader-text-notes.json")
 
 WEB_SINCE = "2026-11-15T19:00:00+00:00"
-APP_SINCE = None
+# The first builds whose field says the words show on the tree's page: iPhone
+# 1.0.5 (commit 7856828e5), Android versionCode 2 (commit 934439f5a).
+IOS_SAYS_SO = (1, 0, 5)
+ANDROID_SAYS_SO = 2
+# The same send, seen by two clocks: the submission row and the app's event.
+SAME_SEND = 600
 
 ONLY_A_LINK = re.compile(r"^\s*(https?://)?[\w.-]+\.[a-z]{2,}(/\S*)?\s*$", re.I)
 
@@ -68,6 +76,49 @@ def eligible(text, sent_at, since):
     if not body or ONLY_A_LINK.match(body):
         return None
     return body[:1000]
+
+
+def says_so(version, build_number, os_name):
+    """Did the app that sent this show "Shows on the tree's page"?"""
+    if str(os_name or "").lower().startswith("android"):
+        return str(build_number or "").isdigit() and int(build_number) >= ANDROID_SAYS_SO
+    try:
+        return tuple(int(x) for x in str(version).split(".")) >= IOS_SAYS_SO
+    except ValueError:
+        return False
+
+
+def app_sends():
+    """{account: [(unix time, said so)]} for every tree sent from an app, or
+    {} when PostHog cannot be read: then nothing from the apps is written."""
+    import daily_digest as dd
+    import posthog
+    key = posthog.read_key()
+    if not key:
+        return {}
+    out = {}
+    try:
+        project, why = dd._ph_project(key)
+        if not project:
+            raise RuntimeError(why)
+        rows = dd._posthog(
+            "select lower(toString(properties.account)), toUnixTimestamp(timestamp), properties.app_version, "
+            "properties.build_number, properties.os from events where event = 'sighting_recorded' "
+            "and timestamp > '2026-11-15' and properties.account is not null order by timestamp limit 20000", key, project)
+    except Exception as e:
+        print("reader_text_notes: PostHog not read (%s), no app words this time" % str(e)[:80])
+        return {}
+    for acc, ts, version, build, os_name in rows or []:
+        out.setdefault(acc, []).append((int(ts), says_so(version, build, os_name)))
+    return out
+
+
+def app_said_so(sends, user_id, sent_at):
+    """The nearest send of this account within SAME_SEND seconds came from a
+    build that said so. Two sends equally near that disagree: no."""
+    at = datetime.datetime.fromisoformat(sent_at[:19] + "+00:00").timestamp()
+    near = sorted((abs(t - at), ok) for t, ok in sends.get(str(user_id).lower(), []) if abs(t - at) <= SAME_SEND)
+    return bool(near) and all(ok for d, ok in near if d - near[0][0] <= 5)
 
 
 def supa(path, method="GET", body=None, prefer="return=minimal"):
@@ -108,13 +159,20 @@ def reader_trees():
 
 def candidates():
     found = []
+    sends = app_sends()
+    sighted, sent = {}, {}
+    if sends:
+        sighted = {r["id"].lower(): r for r in supa("/rest/v1/sightings?select=id,user_id,note") or []}
+        # When it was sent stands on the submission row, not on the sighting.
+        for r in supa("/rest/v1/submissions?kind=eq.tree&select=tree,created_at&order=id") or []:
+            sent.setdefault(str(r.get("tree") or "").lower(), r["created_at"])
     for tree_id, sid, tip in reader_trees():
-        if sid and APP_SINCE:
-            rows = supa(f"/rest/v1/sightings?id=eq.{sid}&select=user_id,note,created_at") or []
-            for r in rows:
-                body = eligible(r.get("note"), r.get("created_at"), APP_SINCE)
-                if body:
-                    found.append((tree_id, r["user_id"], body))
+        row = sighted.get(sid.lower()) if sid else None
+        if row and sid.lower() in sent:
+            # Any words, whenever typed: the build decides, not a date.
+            body = eligible(row.get("note"), "9999", "0000")
+            if body and app_said_so(sends, row["user_id"], sent[sid.lower()]):
+                found.append((tree_id, row["user_id"], body))
         if tip and WEB_SINCE:
             rows = supa(f"/rest/v1/submissions?id=eq.{tip}&select=user_id,why,created_at") or []
             for r in rows:
@@ -158,7 +216,7 @@ def main(argv):
     n = 0
     for tree_id, uid, body in candidates():
         key = f"{people.ref(uid)}|{tree_id}"
-        if key in rec["written"]:
+        if key in rec["written"] or tree_id in rec.get("left", {}):
             continue
         if not write:
             print(f"  would write {key}: {body[:80]}")

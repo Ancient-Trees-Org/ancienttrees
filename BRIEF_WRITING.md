@@ -24,9 +24,21 @@ calibration standard). Do not read CLAUDE.md.
 
 ## The story
 
-150 to 250 words. Direct, specific, slightly vivid: Scott Galloway meets nature
-writing. Lead with the most surprising fact in `verify_notes`. Include what the
-tree has witnessed historically. Where sources disagree, the story says so in
+40 to 80 words of fact, the way an encyclopedia opens (Hidde, 2026-12-15): what
+it is, where it stands, how old, why it is special. No mood, no description of
+the photograph, no "stand here and look up". Go longer, up to 250, only when a
+written source gives a real story; never to fill.
+
+Never quote or retell what a visitor wrote: their words stand under ours as
+their own note. Never write "a reader". A fact only a visitor gave says so:
+"about five metres round, as a visitor measured it".
+
+> A flooded gum at the gate of St Stephen's Church, on Toodyay's main street.
+> The Shire of Toodyay puts it at over 375 years old; the plaque on its trunk
+> says more than 390, with a girth of 8.1 metres. A petition saved it when the
+> road was widened in the early 1880s.
+
+Where sources disagree, the story says so in
 plain words; stating a range or a dispute honestly reads better than false
 confidence.
 

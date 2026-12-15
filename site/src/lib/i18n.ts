@@ -4684,9 +4684,9 @@ export function introBar(lang: string): [number, number] {
   return UNSPACED.has(lang) ? [150, 250] : [60, 100];
 }
 
-/** The story bar: 150-250 words, or 350-600 characters. */
+/** The story bar: 40-250 words, or 90-600 characters (2026-12-15). */
 export function storyBar(lang: string): [number, number] {
-  return UNSPACED.has(lang) ? [350, 600] : [150, 250];
+  return UNSPACED.has(lang) ? [90, 600] : [40, 250];
 }
 
 export async function translatedCityPaths(lang: string, allCities: CityLike[]) {

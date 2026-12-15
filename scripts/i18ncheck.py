@@ -8,7 +8,7 @@ before: a pass reporting success is exactly as cheap to produce as a pass that
 did the work.
 
 The build enforces some of this already (tree coverage in getStaticPaths, the
-150-250 word bar), but it enforces it by REFUSING TO BUILD, which on a static
+40-250 word bar), but it enforces it by REFUSING TO BUILD, which on a static
 site means the whole deploy dies over one long paragraph in one story. This
 runs first, names every problem at once, and costs nothing.
 

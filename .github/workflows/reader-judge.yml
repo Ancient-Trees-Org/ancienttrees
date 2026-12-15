@@ -279,6 +279,7 @@ jobs:
         continue-on-error: true
         env:
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+          POSTHOG_READ_KEY: ${{ secrets.POSTHOG_READ_KEY }}
         run: |
           git pull -q --rebase --autostash origin main || true
           python3 scripts/reader_text_notes.py --write

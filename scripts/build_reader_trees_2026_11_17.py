@@ -211,7 +211,7 @@ def main():
         TREE_SENT[spec["sid"]] = spec["sent"]
         t = dict(spec["tree"])
         words = len(t["story"].split())
-        assert 150 <= words <= 250, (t["id"], words)
+        assert 40 <= words <= 250, (t["id"], words)
         assert "—" not in t["story"], t["id"]
         path = "data/cities/%s.json" % spec["city"]
         if os.path.exists(path):

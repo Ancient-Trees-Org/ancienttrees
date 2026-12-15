@@ -1,6 +1,11 @@
 #!/usr/bin/env python3
 """Readers' own words that have not reached their tree's page yet.
 
+SINCE 2026-12-15 ONLY WORDS THAT CAME BY MAIL are listed (Hidde: a visitor's
+words are their note under the tree, never blended into our story). What
+somebody typed in an app or the form goes up through reader_text_notes.py;
+`--all` still prints those, for a fact worth using.
+
 Hidde, 2026-10-22, after the Tangier fig: "we krijgen soms zoals bij tangier
 hele stukken - zonde om die niet te gebruiken". A reader who writes about a
 tree we publish gets their words on that page, quoted and unnamed, their
@@ -215,8 +220,10 @@ def main():
         ascii_share = sum(c.isascii() for c in text) / max(len(text), 1)
         if used and not a.all:
             continue
-        todo += not used
-        flag = "on the page" if used else ("TO USE" + ("" if ascii_share > 0.97 else ", other language?"))
+        if src != "mail" and not a.all:
+            continue
+        todo += not used and src == "mail"
+        flag = "on the page" if used else ("their note, not our story" if src != "mail" else "TO USE" + ("" if ascii_share > 0.97 else ", other language?"))
         print("=" * 72)
         print(f"{tid} ({slug}/{t['name']})  {src} {rid}  {day}  {len(words(text))} words  {flag}")
         for line in text.strip().splitlines():

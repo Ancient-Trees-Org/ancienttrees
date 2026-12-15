@@ -65,7 +65,7 @@ The test before shipping any product copy: would this sentence sound overblown r
 
 ## Story mechanics (Contract, from CLAUDE.md Step 3)
 
-- 150-250 words per story; anything over 250 gets shortened
+- 40-80 words of fact per story; up to 250 only for a real story with a written source (CLAUDE.md Stories, 2026-12-15)
 - Include what the tree has witnessed historically
 - Question and city pages: the direct answer in the first two sentences (SEO_GEO_BLUEPRINT P2)
 - Every page 30-50% content that exists nowhere else; no fill-in-the-city-name templates (P3)

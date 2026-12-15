@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 session: shorter stories, and app words become notes
+
+- New rule: our story is 40 to 80 words of fact, no quotes, no "a reader" (CLAUDE.md Stories, BRIEF_WRITING.md, BRIEF_READER_JUDGE.md, preflight and the site build accept 40 to 250). Live stories are unchanged until Hidde has judged ten examples.
+- reader_text_notes.py now works for the apps: 58 notes go up at its next run, 5 are left out by tree id (copied text or nothing said). Words typed before the field said they show stay private.
+- The Perth 13/14 count (ESC-2026-12-15-a-reader-in-perth-sees-the-perth-tree-co): they use Android, and the map's count is the trees in view. Perth has 13; zoomed out far enough their Toodyay tree makes 14. Read from MapTab.kt, not reproduced on a phone.
+
 ## 2026-12-15 reader judge: the Lisbon date palm gets its first photograph
 
 - **What changed in the product:** a reader's photograph looking straight up the Ninth of April Garden date palm (lis_019, Lisbon) is now its lead photo; the tree had none. Species and recognition line match (the bare column rising through the tipuana beside it). The reader is mailed by sightings_publish. With a reader's photo the page enters Google, which surfaced a colon reveal in its story; rewritten in English and Portuguese.

@@ -82,8 +82,8 @@ export async function getStaticPaths() {
     const tslugs = treeSlugsForCity(city);
     for (const tree of trees) {
       const wc = (tree.story ?? "").split(/\s+/).filter(Boolean).length;
-      if (wc < 150 || wc > 250) {
-        throw new Error(`${city.id}/${tslugs[tree.id]}: story is ${wc} words, CLAUDE.md Step 3 requires 150-250`);
+      if (wc < 40 || wc > 250) {
+        throw new Error(`${city.id}/${tslugs[tree.id]}: story is ${wc} words, CLAUDE.md Step 3 requires 40-250`);
       }
       paths.push({
         params: { city: city.id, tree: tslugs[tree.id] },

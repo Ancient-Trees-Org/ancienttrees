@@ -2165,11 +2165,11 @@ def note_a_young_tree_is_not_ancient():
             "First few: %s" % (len(young), "; ".join(young[:3]))]
 
 
-STORY_MIN, STORY_MAX = 150, 250   # CLAUDE.md Step 3, held by site/src/pages/[tree].astro
+STORY_MIN, STORY_MAX = 40, 250   # 40 to 80 is the norm since 2026-12-15; CLAUDE.md Step 3, held by site/src/pages/[tree].astro
 
 
 def check_story_length():
-    """A tree story must be 150 to 250 words, the same range the build holds.
+    """A tree story must be 40 to 250 words, the same range the build holds.
 
     Third time this class of failure has cost a deploy, so it stops being a
     lesson. This file's own header records the first two (a city intro over

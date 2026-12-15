@@ -185,7 +185,7 @@ def brief(lang, slug):
             "Every tree id below must appear in the answer. A short overlay does "
             "not break one page, it stops the whole site deploying.",
             "No em dashes anywhere (hard rule 3).",
-            "Stories keep the English bar: 150-250 words, lead with the most "
+            "Stories keep the length of the English (40-250 words), lead with the most "
             "surprising fact, no 'hidden gem', 'must-see', 'breathtaking', "
             "'nestled'. Translate the meaning, not the word order.",
             "species: the target-language common name, the SAME Latin binomial "
@@ -291,7 +291,7 @@ def brief_batch(lang, slugs):
             "A short overlay does not break one page, it stops the whole site "
             "deploying.",
             "No em dashes anywhere (hard rule 3).",
-            "Stories keep the English bar: 150-250 words, lead with the most "
+            "Stories keep the length of the English (40-250 words), lead with the most "
             "surprising fact, no 'hidden gem', 'must-see', 'breathtaking', "
             "'nestled', nor their equivalents in your language.",
             "WRITE title AND question_title for every city. They are the only "

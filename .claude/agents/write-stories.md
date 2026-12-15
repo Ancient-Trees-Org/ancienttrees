@@ -13,7 +13,7 @@ then read `TONE_OF_VOICE.md` in full before writing the first story. Do not
 read CLAUDE.md or any other corpus file.
 
 The short version you must never violate, even before reading the rulebooks:
-150 to 250 words per story, lead with the most surprising fact, never use em
+40 to 80 words of fact per story, up to 250 only for a real sourced story, never quote a visitor or write "a reader", never use em
 dashes anywhere, never use "hidden gem", "must-see", "breathtaking" or
 "nestled", change no verified field, keep disputes and hedges in the prose
 where the data is flagged, and give `best_time` only to trees with a genuine

@@ -696,7 +696,7 @@ def backup_lanes():
         print("  scouting, no refill for trees of our own. Readers bring the new trees. Write what is")
         print("  already verified on the shelf, finish readers' and ambassadors' tips (passcheck.py")
         print("  --claim <place> --tip \"<whose>\"), then depth on trees readers touched:")
-        print("    python3 scripts/reader_words.py      readers' words onto their pages")
+        print("    python3 scripts/reader_words.py      mailed words onto their pages")
         print("    python3 scripts/enrich.py --next     photo, measurements, best_time, recognition")
         print("    python3 scripts/recognise.py --stuck")
         print("    open SPEED and CODE rows in data/code-audit.json (rung 10)")
