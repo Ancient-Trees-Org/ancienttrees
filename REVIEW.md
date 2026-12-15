@@ -18,6 +18,14 @@ Severities: **BLOCKER** (the site is wrong or broken; runs treat as rung 2),
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15
+
+Monday, but the corpus audit (6) and the copy reading (6b) were again not run (budget kept small): they are owed, not clean. Last 24 hours: reader trees (Franklin, Tennessee fwo_001, a Melbourne elm photo), 19 vendored photographs, walking routes, then log and run-health commits; no site or app source changed. Read franklin-tennessee/wise-old-oak.html built: no em dashes, the photograph is present, the council's claims are attributed ("the council says older"), the reader's estimate is stated as theirs, access says hours are unconfirmed. Standing from earlier entries, grepped today, still present (replacements as in the 2026-11-21 entry):
+- WARN miami/baobabs-of-collins-park.html "writer must not invent any": public copy narrates process.
+- WARN "every coordinate verified" still in api/browse.json, collections/ancient-oaks-of-europe.html, collections/europes-most-remarkable-yews.html (hard rule 2, pins are approximate); fix belongs in the collection data.
+- WARN bryn-coed/white-oak-of-bryn-coed.html "so it grew out instead of up": causal claim without a source.
+- NOTE franklin-tennessee/wise-old-oak.html: "That would put it here before Franklin was" leans on "more than 350 years" from one registry page; fine as attributed, look only.
+
 ## 2026-12-14
 
 Monday, but the corpus audit (6) and the copy reading (6b) were not run: this review ran out of budget for them, so they are owed, not clean. Last 24 hours: reader trees (Toodyay tdy_001, Meadville Bentley Sycamore), then judge, ambassador, log and run-health data commits; no site or app source changed. Read toodyay/grand-old-gum-of-toodyay.html and meadville/bentley-sycamore.html built: no em dashes, no banned words, the Toodyay page reads the plaque. Standing from earlier entries, grepped today, still present (replacements as in the 2026-11-21 entry):
