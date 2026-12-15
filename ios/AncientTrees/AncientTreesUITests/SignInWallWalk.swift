@@ -92,7 +92,13 @@ final class SignInWallWalk: XCTestCase {
         add(shot)
         // And the ways on can be reached, the number pad up or not.
         let other = app.buttons["signin-change-address"]
-        if !other.isHittable { app.swipeUp() }
+        if !other.isHittable {
+            // From the title, never app.swipeUp(): on an iPhone SE with iOS 26 that
+            // one starts on the number pad, which scrolls nothing (2026-12-15).
+            let title = app.staticTexts["Check your email"]
+            title.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
+                .press(forDuration: 0.05, thenDragTo: title.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: -4)))
+        }
         XCTAssertTrue(other.isHittable, "Use a different address is out of reach")
         other.tap()
         XCTAssertTrue(app.buttons["signin-email-back"].waitForExistence(timeout: 5), "not back at the address")
