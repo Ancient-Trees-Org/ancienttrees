@@ -483,6 +483,53 @@
    "agreed": null
   },
   {
+   "id": "sight:c70f0174-4143-4054-87d5-364abdc9a9f9",
+   "seen": "2026-12-15",
+   "kind": "photo of a tree we map",
+   "tree": "The Wise Old Oak",
+   "city": "Franklin, Tennessee",
+   "species": "Bur Oak (Quercus macrocarpa)",
+   "photo": "out/sightings/c70f0174-4143-4054-87d5-364abdc9a9f9.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 10,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Bur Oak (Quercus macrocarpa)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the Wise Old Oak's own plaque at its foot (bur oak, Quercus macrocarpa, Landmark Tree 2025, TUFC), 10 m from our pin. Into the gallery behind the lead; plaque text copied to verify_notes and the plaque named as a source.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:793c38f4-eda7-40b5-9cec-14c659a6ed61",
+   "seen": "2026-12-15",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Heemstede",
+   "city": null,
+   "species": null,
+   "photo": "p_4734194cabb21b7514d2cbcb/793C38F4-EDA7-40B5-9CEC-14C659A6ED61.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Photograph viewed: a Lombardy poplar with a massive burred trunk splitting low into many upright stems, on a public street green by Borneostraat, Heemstede; bare, daylight, colour. Somewhat special and public, hand-placed pin. Live as heemstede/hms_001 (one-tree place, approximate pin).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:10dea691-432d-4aff-a748-0eb2ab9ca6e9",
    "seen": "2026-12-14",
    "kind": "a tree we do not map",

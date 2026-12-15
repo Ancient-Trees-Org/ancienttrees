@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-15 reader judge: a poplar in Heemstede goes live, the Wise Old Oak's plaque read
+
+- **New: Heemstede, the Poplar of Borneostraat (hms_001)**: a stranger sent it from the app with no words of their own. The photograph shows a Lombardy poplar on a public street green among terraced houses. Its massive, burred trunk splits low into many upright stems under one narrow crown. It goes live under the closed list as a one-tree place, so it has a tree page and no place page. The pin was placed by hand, so it stays approximate. The species is judged from the columnar crown; a reader may correct it. December photo, season_seen bare. Titles are in all seven languages, and city_names now knows Heemstede. The congratulation mail waits for the deploy (tree_approved.py).
+- **Franklin, Tennessee, the Wise Old Oak (fwo_001)**: the same reader's fourth photograph is the tree's plaque ("bur oak / Quercus macrocarpa / "The Wise Old Oak" / Landmark Tree 2025 - TUFC", Franklin First UMC). It goes in the gallery as a strip photo, never the lead. The plaque text is in verify_notes and the plaque is named in verified_sources. It confirms what the page already says and gives no new figure.
+- Nothing else was waiting: no copyright notices, open reports, note checks, reader edits, unjudged feedback or unquoted mail words. `reader_backlog.py --unjudged` was empty at the start and at the end. preflight showed 0 problems, and qa source and i18ncheck were clean.
+
 ## 2026-12-15 reader judge: a third Wise Old Oak photograph, in the gallery
 
 - **Franklin, Tennessee, the Wise Old Oak (fwo_001)**: the same reader sent a third photograph, the whole tree in winter daylight from the creek side, crown, leaning trunk and root flare, with a person standing at its foot. Same tree (trunk, root flare, fern-covered limbs, creek). It went in the gallery behind the current lead, marked `people_subject` so it never leads over the tree-only shot and stays off the Feed (season_seen bare). Verdict recorded in data/judgements.json.

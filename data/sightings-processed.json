@@ -11774,8 +11774,20 @@
    "pin_checked": "2026-12-15"
   },
   "793c38f4-eda7-40b5-9cec-14c659a6ed61": {
-   "outcome": "lead",
+   "outcome": "published",
    "date": "2026-12-15"
+  },
+  "c70f0174-4143-4054-87d5-364abdc9a9f9": {
+   "outcome": "added",
+   "date": "2026-12-15",
+   "tree_id": "fwo_001",
+   "city_slug": "franklin-tennessee",
+   "file": "fwo_001-the-wise-old-oak-c70f0174.jpg",
+   "reason": "The tree's own plaque at its foot, among fallen bur oak leaves with the ridged base of the trunk behind: 'bur oak / Quercus macrocarpa / \"The Wise Old Oak\" / Landmark Tree 2025 - TUFC', Franklin First United Methodist Church logo and a QR code. Sent 10 m from our pin. A sign close-up goes in the gal",
+   "lat": 35.9450133333333,
+   "lon": -86.8594883333333,
+   "extras": 0,
+   "pin_checked": "2026-12-15"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

@@ -2706,6 +2706,12 @@
       "Districto d'Emsland",
       "Distrikto Emsland"
     ],
+    "heemstede": [
+      "ヘームステーデ",
+      "Hemstedė",
+      "Gemeente Heemstede",
+      "Hemsted"
+    ],
     "heerlen": [
       "ヘールレン",
       "Hērlena",
@@ -7703,6 +7709,7 @@
     "hawling": "Hawling",
     "hazelwood-sligo": "Hazelwood, County Sligo",
     "heede": "Emsland",
+    "heemstede": "Heemstede",
     "heerlen": "Heerlen",
     "heidelberg": "Heidelberg",
     "heinkenszand": "Heinkenszand",

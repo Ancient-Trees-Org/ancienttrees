@@ -4729,6 +4729,15 @@
      "city_slug": "franklin-tennessee",
      "display_name": null,
      "live": "2026-12-15"
+    },
+    {
+     "sighting_id": "c70f0174-4143-4054-87d5-364abdc9a9f9",
+     "tree_id": "fwo_001",
+     "tree_name": "The Wise Old Oak",
+     "city": "Franklin, Tennessee",
+     "city_slug": "franklin-tennessee",
+     "display_name": null,
+     "live": "2026-12-15"
     }
    ],
    "sent": []

@@ -1,0 +1,73 @@
+{
+  "city": "Heemstede",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "Heemstede is a garden town just south of Haarlem in North Holland, known for its old country estates and tree-lined streets. On a small green among brick terraced houses by Borneostraat stands a Lombardy poplar with a trunk far thicker than the slim roadside columns its kind usually makes, splitting into a bundle of stems that rise into one tall, narrow crown. A visitor sent us its photograph.",
+  "meta_description": "The Lombardy poplar on Borneostraat in Heemstede, near Haarlem: a massive trunk under a tall narrow crown, where it stands and what we know.",
+  "question_meta": "The Lombardy poplar on Borneostraat in Heemstede, near Haarlem: a massive trunk under a tall narrow crown, where it stands and what we know.",
+  "question_answer": "The Poplar of Borneostraat stands on a public street green by Borneostraat in Heemstede, just south of Haarlem. It can be seen from the pavement at any hour.",
+  "question_context": "Heemstede lies against the southern edge of Haarlem, a town of villas, old estates and quiet residential streets. The tree a visitor sent us from there is not on an estate but on a planted green among brick terraced houses by Borneostraat. It is a Lombardy poplar, the narrow, upright form of the black poplar that Dutch planners have long set along roads and canals as living columns. Most of those are slim. This one has a short trunk thick enough to fill the green, ivy around its foot, and just above head height it splits into a bundle of stems that rise side by side, so that the whole crown keeps the narrow shape of its kind while the base looks like a much older, broader tree. In winter the bare stems show the form best. We do not yet know when it was planted, how big round it is, or whether the town keeps it on its list of protected trees. If you know, tell us on its page and we will add it.",
+  "faq": [
+    {
+      "q": "Where is the Poplar of Borneostraat?",
+      "a": "On a small public green among terraced houses by Borneostraat in Heemstede, just south of Haarlem."
+    },
+    {
+      "q": "Can I visit the Poplar of Borneostraat?",
+      "a": "Yes. It stands on a public street green and can be seen from the pavement at any hour, for free."
+    },
+    {
+      "q": "What kind of tree is it?",
+      "a": "A Lombardy poplar, the narrow upright form of the black poplar, with a far thicker trunk than most of its kind."
+    }
+  ],
+  "hero_tree_id": "hms_001",
+  "oldest_tree_id": "hms_001",
+  "trees": [
+    {
+      "id": "hms_001",
+      "name": "The Poplar of Borneostraat",
+      "species": "Lombardy Poplar (Populus nigra 'Italica')",
+      "location": {
+        "address": "Street green by Borneostraat, Heemstede, North Holland",
+        "latitude": 52.3430160701251,
+        "longitude": 4.62667434029044,
+        "neighbourhood": "Heemstede"
+      },
+      "how_to_recognise": "On a planted green among brick terraced houses by Borneostraat: a short, enormously thick trunk, ivy at its foot, that splits just above head height into a bundle of upright stems climbing together into one tall narrow crown.",
+      "access": "Free. On a public street green, seen from the pavement at any hour.",
+      "story": "Lombardy poplars usually line Dutch roads as slim columns, but this one has a massive, burred trunk that splits low into a bundle of stems, climbing together into one tall, narrow crown. It stands on a small green among terraced houses by Borneostraat in Heemstede, just south of Haarlem.",
+      "verified_sources": [
+        "Photograph and location sent by a reader through the Ancient Trees app, 2026-12-15 (sighting 793c38f4)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "793c38f4-eda7-40b5-9cec-14c659a6ed61",
+        "date": "2026-12-15"
+      },
+      "curation_status": "flagged",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "793c38f4-eda7-40b5-9cec-14c659a6ed61",
+        "date": "2026-12-15",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "verify_notes": "2026-12-15 reader judge: sent by a reader through the app (sighting 793c38f4), location placed by hand on a street green by Borneostraat, Heemstede (OpenStreetMap reverse lookup). Photograph viewed: the whole tree from the street green: a short, massive trunk with burrs and ivy at its foot splitting low into many upright stems that rise together into a tall narrow crown, bare in winter, brick terraced houses and parked cars around it, daylight, colour. Long edge 1600 px, no overlay. Species judged from the photograph: the tall, narrow, fastigiate crown of upright stems is a Lombardy poplar's; a reader may correct it. No register entry within 100 m and no article. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader gave no name, species, age or girth.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/hms_001-poplar-of-borneostraat.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_4734194cabb21b7514d2cbcb",
+        "sighting_id": "793c38f4-eda7-40b5-9cec-14c659a6ed61",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "note": "Photographed by a reader and sent through the app (2026-12-15); viewed and approved on 2026-12-15: the whole tree from the street green: a short, massive trunk with burrs and ivy at its foot splitting low into many upright stems that rise together into a tall narrow crown, bare in winter, brick terraced houses and parked cars around it, daylight, colour. Long edge 1600 px, no overlay. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    }
+  ]
+}
