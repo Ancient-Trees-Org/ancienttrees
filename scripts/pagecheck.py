@@ -585,7 +585,14 @@ def walk_country_arrival(browser, base):
 # walk, and checks that your map draws the collected tree on Collected and the
 # saved one on Want to visit (Hidde, 2026-11-20: "de kaart volgt de tab").
 # Both rows are deleted again whatever happens.
-MINE_WALK = {"collected": ("ams_004", "Wertheimpark"), "saved": ("lon_053", "Greenwich Park")}
+# FAR FROM EVERYTHING ELSE IN THE ACCOUNT, on purpose (2026-12-15). The app's
+# tests keep trees of their own on it (Amsterdam, Baarn, Copenhagen, Chapel
+# Hill), and zoomed out, two trees close together share one pin, a saved one
+# first. With the walk's tree in Amsterdam, one save an app test left behind at
+# 18:25 UTC took its pin and stopped two deploys, while the map was right.
+# So: Cape Town and Buenos Aires, where no test leaves anything, and both
+# inside the first view (Melbourne is not).
+MINE_WALK = {"collected": ("cpt_001", "Wedding Tree"), "saved": ("bai_001", "Gomero de la Recoleta")}
 
 
 def _rest(method, path, key, token, body=None):
@@ -898,10 +905,9 @@ def run_hand_walks(browser, base, failures):
 def run_walk(browser, pw, base, failures):
     what = walk_mine(browser, base)
     if what:
-        # The app's tests on iOS and Android write to this same test account,
-        # and each of them signs in afresh, so two at once can undo each other
-        # (2026-12-15 18:49 UTC: the pins were another test's trees and the
-        # deploy stopped). Once more, from a new sign-in; a real fault fails twice.
+        # The app's tests sign in to this same account, each with a fresh
+        # password, so two at once can undo each other's sign-in. Once more
+        # from a new one; a real fault fails twice.
         print("  again your map /account, after: %s" % what[0])
         time.sleep(30)
         what = walk_mine(browser, base)

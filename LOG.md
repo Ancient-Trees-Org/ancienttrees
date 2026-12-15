@@ -21,10 +21,11 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - **Baseline for Search Console** (2026-09-15 to 12-14, these 300 pages): 63 clicks. Look again in four weeks before doing the next group.
 - **Still long**: about 4,700 own stories.
 
-## 2026-12-15 session: the own-map walk tries twice
+## 2026-12-15 session: the own-map walk no longer depends on what other tests leave behind
 
-- The 18:22 UTC deploy stopped in pagecheck's walk of your own map: the test account showed two other trees and not the one the walk collected. Every deploy before it passed, and the Android run, which uses the same account and the Heimanseik it showed, was busy at that minute. Likely a collision, not proven. walk_mine now runs once more from a new sign-in before it fails the deploy.
-
+- The deploys of 18:22 and 18:34 UTC stopped in pagecheck's walk of your own map. **The map was right, the test was not.** An app test had saved the Heimanseik on the shared test account at 18:25 UTC and left it. Zoomed out, trees close together share one pin and a saved one goes first, so the Heimanseik took the pin of the Wertheimpark Wingnut the walk waited for. Reproduced against the live site twice in two.
+- **Fixed**: the walk uses Cape Town and Buenos Aires, far from everything the app's tests keep; three of three pass with the stray save still there. The stray row is deleted. The first guess here, two tests running at once, was wrong; the second try from a new sign-in stays, because the tests do reset each other's password.
+- Open: which app test leaves its save behind (SignedInRoundTrip on iOS or Android, likely a run cut short).
 
 ## 2026-12-15 reader judge: a reader's photo now leads the Meoto Kusu in Tokyo
 
