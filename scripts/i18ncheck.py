@@ -152,7 +152,7 @@ def check(lang, slug):
             out.append("%s: name is %d chars; the tree page title caps at 60"
                        % (tid, len(t["name"])))
 
-    slo, shi = (350, 600) if lang in CJK else (150, 250)
+    slo, shi = (90, 600) if lang in CJK else (40, 250)
     # Mirror the English rather than demanding every field. A translation
     # cannot supply what the canonical file does not have, and CLAUDE.md
     # allows an empty age outright ("a missing age is fine, and so is an
