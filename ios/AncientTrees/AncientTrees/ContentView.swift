@@ -740,8 +740,11 @@ struct ContentView: View {
         // it, which would leave `nearby` set and every later tree
         // waiting behind a banner nobody can see.
         .onChange(of: rootSheet != nil) { _, open in if open { nearby = nil } }
-        .appObjects(self)
+        // INSIDE .appObjects, never after it: the form behind "Not really" reads
+        // Account, and above the stores it trapped for everybody who tapped it
+        // (nine phones, builds 48 and 51; ReviewNotReallyWalk).
         .reviewAsk(reviewPrompt)
+        .appObjects(self)
     }
 
     /// No account and the wall is on: nothing but SignInWall shows.

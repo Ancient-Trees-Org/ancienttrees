@@ -54,6 +54,24 @@ def run():
         for field in ("properties.$app_build", "properties.$os", "properties.$app_version"):
             assert field in seen["sql"], "load() no longer reads " + field
 
+        # PostHog answers 100 rows when no LIMIT is named, and Android's
+        # background kills filled them all: "No crashes" over nine real ones
+        # (2026-12-15). The LIMIT is named, the kills are cut in the query,
+        # and a full answer is an error rather than a clean one.
+        assert "LIMIT %d" % app_crashes.ROW_LIMIT in seen["sql"], "load() names no LIMIT"
+        assert "properties.on_screen) = 'yes'" in seen["sql"], "memory kills are fetched again"
+        app_crashes._q = lambda sql: [row("eeeeeeee5", 1)] * app_crashes.ROW_LIMIT
+        try:
+            app_crashes.load(days=1, all_installs=True)
+        except RuntimeError:
+            pass
+        else:
+            raise AssertionError("a cut-off answer passed as a whole one")
+        # The SDK's crash is filed under the phone Measure knows.
+        sdk = ["2026-12-13T07:43:46Z", "sdk-own-id", "$exception", None, None, None, None, "iPadOS 27.2.1",
+               "51", "1.0.7", "[]", None, None, "[]", "46BE4EA6-AFD4"]
+        assert rows_of([sdk])[0]["install"] == "46BE4EA6", "a crash is not tied to its phone"
+
         # Our own proof crash (an install that sent debug events) is cut,
         # unless --all asks for our testing.
         app_crashes._q = lambda sql: seen.__setitem__("ours", sql) or []

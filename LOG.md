@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 session: "Not really" crashed the iPhone app, and the crash script could not see it
+
+- **What changed in the product (next iOS build):** the app asks "Are you enjoying Ancient Trees?" after the 3rd, 10th and 25th different tree. "Not really" should open the feedback form; on the iPhone it closed the app instead. Nine phones since 12-04 (eight on build 48, one iPad on build 51), all at exactly their 3rd or 10th tree. `.reviewAsk` sat after `.appObjects` in ContentView, so the form had no Account. Moved inside. New test ReviewNotReallyWalk: the app dies on the old code, passes now on iPhone 17 Pro, iPad and iPhone SE (iOS 18.6), and is in the release check. Not iPad only, and build 49's "pushed page" fix was the wrong diagnosis; both records corrected. Still in the store version until 1.0.8 ships.
+- **Crash script:** `app_crashes.py` named no LIMIT, PostHog then returns 100 rows, and Android's background memory kills filled all of them, so it printed "No crashes in 14 days". It now leaves the kills out in the query, names a limit, stops with an error when that limit is reached, and files a crash under the phone our own events know, so the steps before it show. The "no crash reports in 14 days" lines in the entries of 12-14 were wrong for this reason. After the fix every crash of 14 days has an answer on file.
+- **Login wall, build 51, split:** new phones 42 of 47 through, phones that already had the app 9 of 19. The 77% of 12-14 was the two mixed. Hidde keeps the rollout running and no exception is built.
+
 ## 2026-12-15 session: the morning package, run late on the Mac
 
 - **Ekebyhovseken (ekero/eke_001)**: one sentence came out of the story. It said the two published girths (10.5 m, and nearer 11) differ by fifteen centimetres, which contradicts the sentence before it. The newspaper article behind the second figure is for subscribers only, so its number could not be checked again.

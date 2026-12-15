@@ -148,7 +148,9 @@ def ios_stages():
                   f"{ui}/{w}" for w in ("BackKeepsPlaceWalk", "CardSwipeUpWalk", "CountryStaysWalk",
                                         "FeedRefreshWalk", "LocationAskWalk", "PersonProfileWalk",
                                         "ShareProfileWalk", "TreeCardDragWalk", "UndoWalk",
-                                        "WantRemoveWalk", "AmbassadorAskWalk")]), 40 * MIN),
+                                        "WantRemoveWalk", "AmbassadorAskWalk",
+                                        "ReviewNotReallyWalk")]), 40 * MIN,
+              ["ios:walk:ReviewNotReallyWalk"]),
     ] + [
         # EVERY LANGUAGE (Hidde, 2026-12-10, after build 50 crashed in French and
         # Japanese): the random walk and every flow again with the app in that language.

@@ -213,9 +213,9 @@ public final class ReviewPrompt {
 /// will take, and adding one generic closure to that chain tipped it into
 /// "unable to type-check this expression in reasonable time".
 ///
-/// The prompt is passed in rather than read from the environment, because
-/// this modifier is applied ABOVE the root's own `.appObjects` and would
-/// therefore be looking for something injected below it.
+/// Applied BEFORE the root's `.appObjects`, so the sheets below get the app's
+/// stores. It sat after it until 2026-12-15, and "Not really" trapped on the
+/// missing Account every time it was tapped (ReviewNotReallyWalk).
 ///
 /// FIRST A QUESTION, since 2026-10-06 (Hidde: "Polarsteps doet dat ook
 /// gewoon"). The old comment said Guideline 5.6.1 forbids an "are you

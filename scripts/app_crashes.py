@@ -60,6 +60,16 @@ IOS_EXIT_PHONES = 2
 # last 48 hours (2026-11-24, the leak crashes.py had too); health.py loads
 # this many days.
 UNANSWERED_DAYS = 14
+# PostHog hands back 100 rows when a query names no LIMIT, and says nothing
+# about the rest. From build 13 on, Android's background memory kills (dropped
+# below anyway) filled all 100, so this file printed "No crashes in 14 days"
+# over nine Account crashes on iPhone and iPad (found 2026-12-15). So the kills are
+# cut in the query, the LIMIT is named, and reaching it is an error, not a
+# clean answer.
+ROW_LIMIT = 5000
+NOT_A_KILL = """AND (event != 'app_exit_abnormal'
+            OR toString(coalesce(properties.reason, '')) IN ('', %s)
+            OR (toString(properties.reason) = 'anr' AND toString(properties.on_screen) = 'yes'))"""
 # Our own testing, for PostHog's crash handler: its $exception events carry
 # the SDK's own anonymous id, so the first-seen and debug-build cuts in
 # daily_digest._ph_ours never see them. CrashReporter.swift registers
@@ -112,19 +122,28 @@ def load(days=14, all_installs=False):
                coalesce(toString(properties.app_version), toString(properties.$app_version)),
                toString(properties.$exception_list),
                properties.ended_build, properties.last,
-               toString(properties.$debug_images)
+               toString(properties.$debug_images),
+               toString(properties.install_id)
         FROM events
         WHERE event IN ('app_exit_abnormal', 'app_crash_note', '$exception')
               AND NOT startsWith(distinct_id, 'crash-probe')
-              AND timestamp >= now() - INTERVAL %d DAY %s %s
-        ORDER BY timestamp DESC""" % (int(days), ("AND " + ours) if ours else "",
-                                      "" if all_installs else OURS_SDK))
+              AND timestamp >= now() - INTERVAL %d DAY %s %s %s
+        ORDER BY timestamp DESC LIMIT %d""" % (
+        int(days), ("AND " + ours) if ours else "", "" if all_installs else OURS_SDK,
+        NOT_A_KILL % ", ".join("'%s'" % r for r in sorted(CRASH_REASONS)), ROW_LIMIT))
     if rows is None:
         return None
+    if len(rows) >= ROW_LIMIT:
+        raise RuntimeError("app_crashes: %d rows or more in %d days, older crashes are cut off; "
+                           "ask for fewer days" % (ROW_LIMIT, int(days)))
     out = []
     for raw in rows:
         t, inst, ev, reason, on_screen, trace, detail, os_name, build, version, exc, ended, last = raw[:13]
         images = raw[13] if len(raw) > 13 else None
+        # The SDK's crash carries its own anonymous id; Measure's id beside it
+        # is the phone every other event is filed under, so before() can read
+        # what that phone did (2026-12-15).
+        inst = (raw[14] if len(raw) > 14 else None) or inst
         if ev == "app_exit_abnormal" and not reason and platform(os_name) == "ios":
             # THE IPHONE'S EXIT REPORT HAS NO REASON (ExitWatch.swift: iOS
             # cannot say whether it was a crash, the memory killer, the
