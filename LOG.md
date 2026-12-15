@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 fourth attempt: same shelf, nothing to write
+
+- No claims standing; `leads.py --ready` still only the Newlands Corner yew (no photograph yet, reader judge owns it); `passcheck.py --pending` all stale or id collisions. Own research paused. Shipped 0 trees; nothing broken. iOS scheduled-run red and two dependabot branches still open for a session.
+
 ## 2026-12-15 third attempt: same shelf, nothing to write
 
 - No claims standing; `leads.py --ready` still holds only the Newlands Corner yew (reader tip 2537), which waits for its photograph and belongs to the reader judge. `prepare.py --status`: own research paused, nothing else workable on a Linux runner. Shipped 0 trees; nothing broken.
