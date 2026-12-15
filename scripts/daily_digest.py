@@ -2336,6 +2336,9 @@ def ambassador_requests_section(today):
 FEEDBACK_KINDS = ("Feedback", "Play Store reviews", "Correction on a tree", "Pin moved",
                   "Report on a tree", "Could not tell which tree", "Collected far from our pin")
 
+# Rows shown only on a day that spikes (day_by_day_section).
+SPIKE_ONLY = ("iPhone deletions",)
+
 # The day table's four stages (Hidde, 2026-12-14, "Yes, split it"). Every row
 # of day_by_day_section() belongs to one; a new row left out of all four shows
 # under "Other" until it is placed.
@@ -2650,6 +2653,20 @@ def day_by_day_section(today):
     placed = {k for _t, names in DAY_GROUPS for k in names}
     # A row placed in no group is never lost: it goes under "Other".
     groups = DAY_GROUPS + (("Other", tuple(k for k in shown if k not in placed)),)
+    # iPhone deletions only on a spike (Hidde, 2026-12-15: "skip iphone
+    # deletion for now only interesting when spikes"): a reported day of 5+
+    # that is twice the median of the week's other reported days.
+    def spikes(k):
+        vals = [cols[k].get(d, 0) for d in days if d not in pending.get(k, ())]
+        for i, v in enumerate(vals):
+            rest = sorted(vals[:i] + vals[i + 1:])
+            med = rest[len(rest) // 2] if rest else 0
+            if v >= 5 and v >= 2 * med:
+                return True
+        return False
+    for k in SPIKE_ONLY:
+        if k in shown and not spikes(k):
+            shown.remove(k)
     for title, names in groups:
         rows = [k for k in names if k in shown and (week(k) or k == "Feedback")]
         if not rows:
@@ -2664,7 +2681,7 @@ def day_by_day_section(today):
     if any(pending.values()):
         out.append("- – means the source has not reported that day yet (Apple's downloads "
                    "arrive a day or two late), not zero.")
-    if cols.get("iPhone deletions") is not None:
+    if "iPhone deletions" in shown:
         out.append("- iPhone deletions count only phones that share analytics with developers, "
                    "and Apple leaves out days too small to show: read it against the "
                    "installs of the same day, not as a total.")
