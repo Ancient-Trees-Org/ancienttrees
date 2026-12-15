@@ -4451,6 +4451,14 @@
       "place_slug": "perth",
       "place_name": "Perth",
       "date": "2026-12-14"
+    },
+    {
+      "row": null,
+      "user_id": "p_264eb67579e22a44975f68fa",
+      "place_slug": "franklin-tennessee",
+      "place_name": "Franklin, Tennessee",
+      "date": "2026-12-15",
+      "note": "catch-up 2026-11-22: badge given without the mail"
     }
   ],
   "told": {
@@ -6305,6 +6313,13 @@
         "per_012"
       ],
       "since": "2026-12-14",
+      "mailed": []
+    },
+    "franklin-tennessee": {
+      "trees": [
+        "fwo_001"
+      ],
+      "since": "2026-12-15",
       "mailed": []
     }
   },
