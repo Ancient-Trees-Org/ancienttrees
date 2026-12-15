@@ -589,6 +589,20 @@ def android_exists():
     return os.path.isdir(os.path.join(ROOT, "android"))
 
 
+def readers_cell():
+    """No reader waits for a verdict on their tree (Hidde, 2026-12-15, after a
+    tree stood as handled for a day). Red past reader_backlog.TREE_HOURS."""
+    try:
+        import reader_backlog as rb
+        now = datetime.datetime.now(datetime.timezone.utc)
+        n = len(rb.trees_without_a_verdict(rb._key(), rb._cut(now, hours=rb.TREE_HOURS)))
+    except Exception:  # noqa: BLE001
+        return "grey", "readers' waiting trees unknown"
+    if n:
+        return "red", "%d reader tree%s waiting over %d hours" % (n, "" if n == 1 else "s", rb.TREE_HOURS)
+    return "green", ""
+
+
 def assess(now=None):
     """{platform: {row: (colour, reason)}}, plus the open-bug counts."""
     now = now or datetime.datetime.now(datetime.timezone.utc)
@@ -601,7 +615,8 @@ def assess(now=None):
     q["web"] = {
         "next": combine([ci_cell("deploy.yml", "deploy", now, deploy=True), code, fresh,
                          speed_cell(), security_cell(now), legal]),
-        "live": combine([web_live(), uptime_cell(now), livecheck_cell(now), photos_cell(), signedin_cell()]),
+        "live": combine([web_live(), uptime_cell(now), livecheck_cell(now), photos_cell(), signedin_cell(),
+                         readers_cell()]),
         "bugs": web_bugs[:2],
     }
     ios_bugs = bug_cell("APP", today)

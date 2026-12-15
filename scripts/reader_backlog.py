@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Anything a reader sent that has waited more than a day without a verdict.
+"""Anything a reader sent that has waited too long without a verdict: three
+hours for a tree, a day for the rest.
 
 Hidde, 2026-11-17, on whether the reader system is watertight: the one thing
 missing was an alarm, so a tree, photo, report or message that slips through
@@ -20,7 +21,19 @@ in data/leads/_sightings.json (lost_leads below), because nobody can judge it.
 Items that wait on purpose are not counted: a `needs_hidde` or `doubt` row is
 already in front of him.
 
-    python3 scripts/reader_backlog.py          exit 1 when anything is late
+THE COUNT AGAINST WHAT CAME IN (Hidde, 2026-12-15, "hoe kunnen we in godsnaam
+een boom kwijt raken", then "verbeter dit proces"). Every list between a
+reader and the judge can lose a row: cop_064 stood as handled for a day. So
+the reader judge no longer trusts those lists alone. Every run compares the
+trees in the database with the verdicts in the repository (unjudged below):
+a tree with no verdict after RETRY_MINUTES wakes the judge again, about once
+an hour for its first day, and the judge gets it by name. After TREE_HOURS it
+is late: red in health.py and in the digest's quality line.
+
+    python3 scripts/reader_backlog.py             exit 1 when anything is late
+    python3 scripts/reader_backlog.py --unjudged  the trees with no verdict yet
+    python3 scripts/reader_backlog.py --count     how many of those
+    python3 scripts/reader_backlog.py --wake      exit 0 when the judge has to look again
 """
 import datetime
 import json
@@ -31,6 +44,41 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 MAX_HOURS = 24
+TREE_HOURS = 3         # normally judged within minutes (Hidde, 2026-12-15)
+RETRY_MINUTES = 45
+
+
+def _key():
+    key = os.environ.get("SUPABASE_SERVICE_KEY")
+    if key:
+        return key
+    import inbox
+    return inbox.load_key()
+
+
+def _cut(now, **age):
+    return (now - datetime.timedelta(**age)).strftime("%Y-%m-%dT%H:%M:%S")
+
+
+def unjudged(now=None, key=None):
+    """Every tree a stranger sent over RETRY_MINUTES ago with no verdict anywhere."""
+    now = now or datetime.datetime.now(datetime.timezone.utc)
+    return trees_without_a_verdict(key or _key(), _cut(now, minutes=RETRY_MINUTES))
+
+
+def wake(rows, now):
+    """The judge looks again: in the first twelve minutes of each hour a tree
+    has waited (the judge's clock runs every ten), for its first day. After
+    that it is a fault for a session, and an agent an hour solves nothing."""
+    for _sid, sent, _what in rows:
+        try:
+            at = datetime.datetime.fromisoformat(sent.replace("Z", "+00:00"))
+        except ValueError:
+            return True
+        minutes = (now - at).total_seconds() / 60 - RETRY_MINUTES
+        if minutes < 24 * 60 and minutes % 60 < 12:
+            return True
+    return False
 
 
 def late():
@@ -88,7 +136,7 @@ def late():
         except Exception as e:  # noqa: BLE001
             out.append("reports unreadable (%s)" % str(e)[:60])
         try:
-            for sid, when, what in trees_without_a_verdict(key, cut_ts):
+            for sid, when, what in trees_without_a_verdict(key, _cut(now, hours=TREE_HOURS)):
                 out.append("tree sent %s without a verdict: submission %s (%s)" % (when[:10], sid, what))
         except Exception as e:  # noqa: BLE001
             out.append("tree submissions unreadable (%s)" % str(e)[:60])
@@ -180,11 +228,22 @@ def trees_without_a_verdict(key, cut_ts):
 
 
 def main():
+    if {"--unjudged", "--count", "--wake"} & set(sys.argv):
+        now = datetime.datetime.now(datetime.timezone.utc)
+        rows = unjudged(now)
+        if "--count" in sys.argv:
+            print(len(rows))
+            return 0
+        print("reader backlog: %d tree(s) sent over %d minutes ago have no verdict" % (len(rows), RETRY_MINUTES))
+        for sid, when, what in rows:
+            print("  submission %s, sent %s (%s)" % (sid, when[:16], what))
+        return 0 if "--wake" not in sys.argv or wake(rows, now) else 1
     rows = late()
+    limits = "%dh for a tree, %dh for the rest" % (TREE_HOURS, MAX_HOURS)
     if not rows:
-        print("reader backlog: nothing a reader sent has waited over %dh" % MAX_HOURS)
+        print("reader backlog: nothing a reader sent waits too long (%s)" % limits)
         return 0
-    print("reader backlog: %d item(s) waited over %dh" % (len(rows), MAX_HOURS))
+    print("reader backlog: %d item(s) waited too long (%s)" % (len(rows), limits))
     for r in rows:
         print("  " + r)
     return 1

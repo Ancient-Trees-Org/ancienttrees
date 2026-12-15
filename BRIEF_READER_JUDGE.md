@@ -8,6 +8,7 @@ Everything a reader sent that has no verdict yet (and their reports on our trees
 
 1. `python3 scripts/sightings_inbox.py --status`: photographs of trees we already map (data/sighting-queue.json, files in out/sightings/).
 2. Leads in data/leads/_sightings.json with `status: "lead"` and no `hold`: trees we do not map. Their photographs are already on this machine at out/sightings/<sighting id>.jpg (`scripts/fetch_waiting_photos.py` ran before you).
+3. `python3 scripts/reader_backlog.py --unjudged`: trees in the database that have no verdict anywhere, read from what came in and not from our own lists (2026-12-15). Normally empty. A tree it names was dropped on the way: look it up with `python3 scripts/inbox.py`, file its lead again (`python3 scripts/sightings_inbox.py` does that for a lost lead), judge it, and write in LOG.md where it got lost. Run it again before you push: it has to be empty, or LOG.md says why not.
 
 A lead with `status: "lead"` and no `hold` is WAITING, whatever its `why` says. A `why` written before 2026-11-17 ("needs the site named", "no girth", "for a later pass", "a lead") is not a verdict under the closed list; judge it again from the photograph. Do not leave such leads "for the next run": they are the work.
 

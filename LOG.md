@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 session: the reader judge counts what came in against the verdicts
+
+- **Why**: cop_064 was on no list while the database had it all along (Hidde: "hoe kunnen we in godsnaam een boom kwijt raken", "verbeter dit proces"). In the git history since 2026-11-01 the leads file was behind 105 times, 104 of them minutes; the judge repaired it each time, so one outage was enough.
+- **Built**: reader_backlog.py `--unjudged` / `--count` / `--wake`. Every reader-judge run compares the trees in the database with the verdicts. No verdict after 45 minutes wakes the judge again (about hourly, for the first day) and hands it the tree by name; after 3 hours, was 24, it is red in health.py and in the quality line (Web, Live).
+- **Replayed** on the repository as it stood on 12-14: the new check finds submission 2549. Nothing waits today.
+- Not covered: while the usage limit is reached no agent can judge, so trees wait, visibly, until it resets. Photographs for trees we already map, reports and messages keep the 24-hour alarm.
+
 ## 2026-12-15 reader judge: the Wise Old Oak's battle line comes off
 
 - **Franklin, Tennessee, the Wise Old Oak (fwo_001)**: the reader who added it wrote back (mail reply 2588). The council's "may have been visible from this rise during the Battle of Franklin" is gone from the story and the page's longer answer: the oak stands about 3 km from the Carter House, down by Spencer Creek, and their photograph shows it at creek level. The pin stays approximate where they put it: they say it is nearer the paved trail but gave no spot, and the OpenStreetMap lookup was refused (server at capacity). Their photo stays filed as spring: they call it summer, but its own date is March and the oak's crown is bare.

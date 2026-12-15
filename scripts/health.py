@@ -950,11 +950,11 @@ def main():
         import reader_backlog
         late = reader_backlog.late()
         if late:
-            print(f"  {'Reader backlog':20s} {'LATE':10s} {len(late)} item(s) over {reader_backlog.MAX_HOURS}h")
-            problems.append("%d thing(s) a reader sent waited over %dh without a verdict "
+            print(f"  {'Reader backlog':20s} {'LATE':10s} {len(late)} item(s) (a tree over {reader_backlog.TREE_HOURS}h, the rest over {reader_backlog.MAX_HOURS}h)")
+            problems.append("%d thing(s) a reader sent waited too long without a verdict "
                             "(python3 scripts/reader_backlog.py): %s. Judge them per "
                             "BRIEF_READER_JUDGE.md, then find why the reader judge missed them."
-                            % (len(late), reader_backlog.MAX_HOURS, "; ".join(late[:5])))
+                            % (len(late), "; ".join(late[:5])))
         else:
             print(f"  {'Reader backlog':20s} {'ok':10s} nothing over {reader_backlog.MAX_HOURS}h")
     except Exception as e:

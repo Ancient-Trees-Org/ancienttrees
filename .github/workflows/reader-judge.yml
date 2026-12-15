@@ -158,7 +158,10 @@ jobs:
           # A red run's leftovers are looked at again even when nothing new
           # came in (scripts/judge_gap.py, 2026-12-02: a night of red runs
           # left 20 submissions and 15 photographs behind a green no-op run).
-          if [ "$polled" = "no" ] || python3 scripts/reader_poll.py --minutes "$mins" || python3 scripts/judge_gap.py --run-id "${{ github.run_id }}"; then
+          # And a tree in the database with no verdict anywhere wakes the judge
+          # whatever our own lists say (reader_backlog.py, Hidde 2026-12-15,
+          # after cop_064 stood as handled for a day with nobody to judge it).
+          if [ "$polled" = "no" ] || python3 scripts/reader_poll.py --minutes "$mins" || python3 scripts/judge_gap.py --run-id "${{ github.run_id }}" || python3 scripts/reader_backlog.py --wake; then
             echo "new=yes" >> "$GITHUB_OUTPUT"
           else
             echo "new=no" >> "$GITHUB_OUTPUT"
@@ -229,8 +232,9 @@ jobs:
           unjudged=$(python3 scripts/judgement.py --count 2>/dev/null || echo 0)
           notes=$(python3 scripts/note_checks.py --count 2>/dev/null || echo 0)
           edits=$(python3 scripts/reader_edits.py --count 2>/dev/null || echo 0)
-          echo "leads=$leads queue=$queue reports=$reports feedback=$feedback unjudged=$unjudged notes=$notes edits=$edits"
-          if [ "$leads" != "0" ] || [ "$queue" != "0" ] || [ "$reports" != "0" ] || [ "$feedback" != "0" ] || [ "$unjudged" != "0" ] || [ "$notes" != "0" ] || [ "$edits" != "0" ]; then
+          missed=$(python3 scripts/reader_backlog.py --count 2>/dev/null || echo 0)
+          echo "leads=$leads queue=$queue reports=$reports feedback=$feedback unjudged=$unjudged notes=$notes edits=$edits missed=$missed"
+          if [ "$leads" != "0" ] || [ "$queue" != "0" ] || [ "$reports" != "0" ] || [ "$feedback" != "0" ] || [ "$unjudged" != "0" ] || [ "$notes" != "0" ] || [ "$edits" != "0" ] || [ "$missed" != "0" ]; then
             # Never stopped for minutes (Hidde, 2026-11-17: "ik heb liever niet
             # dat die stopt"); scripts/judge_budget.py counts them for the digest.
             echo "go=yes" >> "$GITHUB_OUTPUT"
@@ -259,6 +263,9 @@ jobs:
             every open report on one of our trees, every open note check
             (python3 scripts/note_checks.py --open) and every edit a reader
             made to their own live tree (python3 scripts/reader_edits.py --scan).
+            Start and end with python3 scripts/reader_backlog.py --unjudged:
+            every tree it names still needs a verdict, also when no other
+            list carries it.
             The intake already ran: the photographs are in out/sightings/.
 
             Shell style: one command per Bash call. No heredocs, no pipes into
