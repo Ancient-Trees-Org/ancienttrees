@@ -13,6 +13,18 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 reader judge: three Chartwell photos in the gallery, 18 note checks closed
+
+- **The Chartwell Sequoia (Westerham)** has three more photographs from a new visitor, all looked at and all this trunk (GPS 8 to 16 m from our pin). Two show the visitor with the tree, so they are marked as posed and go in the gallery; the third is a dusk view of the trunk, also in the gallery. The autumn photo from another visitor still leads.
+- **18 note checks closed**, all flagged by today's notes. Five added a fact to the page:
+  - Cairns fig: trunk 7.5 m round, 18 m tall, crown 34 m across, as a visitor measured it.
+  - McGregor: why it is the Halfway Tree.
+  - Châtenay-Malabry cedar: 5 m of its crown lost in the storm Lothar, 1999, from the park's label.
+  - Bremen oak: one of the oldest in Bremen, from the plaque.
+  - Erler Femeiche: named a national heritage tree in 2021, from the sourced article.
+- Thirteen notes held. Their facts were already on the page, or they doubted nothing (the Oslo willow is alive; the Wallingford chestnut's page already says it may be felled). Two unsourced claims stay only in their writers' notes: "oldest in Morocco" and "largest in Senegal".
+- Titles in seven languages for cop_064. Nothing else waited: no copyright notices, reports, edits, tips or feedback. The 33 `lead` rows in _sightings.json are still the owner's own test photos (`mine`). qa source checks, preflight (0 problems), i18ncheck and season_seen --check are clean.
+
 ## 2026-12-15 session: the last 242 visitors' trees, short, and their own words as notes
 
 - **242 stories rewritten** on Hidde's word ("en kort de rest in"), average 208 words to 53, facts only from the old story, with their translations. With this every long story of a visitor's tree is done.

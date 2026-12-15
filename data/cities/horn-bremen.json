@@ -98,7 +98,7 @@
       "verified_sources": [
         "Plaque at the tree's foot, photographed by the reader on 2026-11-22: 'Stiel-Eiche, Quercus robur. Mit rund 350 Jahren eine der ältesten Eichen in Bremen.' (No. 138)"
       ],
-      "story": "The plaque at its foot puts this oak at about 350 years. It stands beside the path called Unter den Eichen, under the oaks, at the edge of the Focke-Museum grounds. A visitor puts it at about six metres round.",
+      "story": "The plaque at its foot puts this oak at about 350 years, one of the oldest in Bremen. It stands beside the path called Unter den Eichen, under the oaks, at the edge of the Focke-Museum grounds. A visitor puts it at about six metres round.",
       "found_by_reader": {
         "sighting_id": "6a9217d8-8466-480f-9831-3b3255721cce",
         "date": "2026-11-22"
@@ -112,7 +112,7 @@
         "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
       },
       "curation_status": "flagged",
-      "verify_notes": "2026-11-22 reader judge: sent by a reader (6a9217d8-8466-480f-9831-3b3255721cce, 2026-11-22, through the app). Photographs viewed: the whole oak from the path, a tall straight trunk rising into a broad crown of yellow autumn leaves, an old white house with dark shutters behind, a bench at its foot, sunny daylight, colour; a second frame looks up the furrowed trunk, a third shows the steel plaque at its foot: 'Stiel-Eiche, Quercus robur. Mit rund 350 Jahren eine der ältesten Eichen in Bremen', number 138. The GPS fix lies on the path Unter den Eichen, Riensberg (OpenStreetMap reverse lookup), about 140 m south of the Focke-Museum. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Pedunculate Oak in Horn-Lehe', species 'Pedunculate Oak', age '350', girth 600 cm; the age is also the plaque's, the girth is theirs only. No register entry within 100 m (corroborate.py).",
+      "verify_notes": "2026-11-22 reader judge: sent by a reader (6a9217d8-8466-480f-9831-3b3255721cce, 2026-11-22, through the app). Photographs viewed: the whole oak from the path, a tall straight trunk rising into a broad crown of yellow autumn leaves, an old white house with dark shutters behind, a bench at its foot, sunny daylight, colour; a second frame looks up the furrowed trunk, a third shows the steel plaque at its foot: 'Stiel-Eiche, Quercus robur. Mit rund 350 Jahren eine der ältesten Eichen in Bremen', number 138. The GPS fix lies on the path Unter den Eichen, Riensberg (OpenStreetMap reverse lookup), about 140 m south of the Focke-Museum. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Pedunculate Oak in Horn-Lehe', species 'Pedunculate Oak', age '350', girth 600 cm; the age is also the plaque's, the girth is theirs only. No register entry within 100 m (corroborate.py).\n2026-12-15 visitor's note (2026-12-15 note check): 'one of the oldest oaks in Bremen', which the plaque says too; now in the story from the plaque.",
       "photo": {
         "url": "https://ancienttrees.app/photos/hrn_002-old-oak-by-the-focke-museum.jpg",
         "license": "Provided by a reader through Ancient Trees, all rights reserved",
