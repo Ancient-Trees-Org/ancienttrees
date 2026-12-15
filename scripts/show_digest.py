@@ -908,6 +908,88 @@ def tree_notes_html(last_look):
     return "%d this week, %d new" % (len(rows), new), "".join(out)
 
 
+def _play_review(why):
+    """(stars, words) out of the Play Console alert mail filed as a submission:
+    the star line and the review text, without Google's wrapping."""
+    lines = [ln.strip() for ln in (why or "").splitlines()]
+    stars, words, on = "", [], False
+    for ln in lines:
+        # A review: "New review on <date>", then the star line. Beta
+        # feedback has no stars: "New beta feedback on <date>".
+        if not on and re.match(r"^New (review|beta feedback) on ", ln):
+            on = True
+            if "beta" in ln:
+                stars = "beta feedback"
+            continue
+        if on and not words and re.match(r"^[★☆]{1,5}$", ln):
+            stars = ln
+            continue
+        if not on and re.match(r"^[★☆]{1,5}$", ln):
+            stars, on = ln, True
+            continue
+        if on:
+            if ln.startswith("Reply") or ln.startswith("<http"):
+                break
+            words.append(ln)
+    text = " ".join(w for w in words if w).strip()
+    return stars, text or (why or "").strip()
+
+
+def feedback_html(last_look):
+    """Feedback, like the Using and Giving blocks: App Store reviews, Play
+    reviews and what people typed into the app's feedback button, each counted
+    and every message written out in full (Hidde, 2026-12-15: "ik zou graag
+    willen dat de feedback berichten uitgesplitst staan app of play review
+    altijd volledig tonen in die categorie ... mail hoeft niet mee als
+    feedback die behandel ik apart"). The last seven days, newest first, the
+    ones after his last look marked new. Mail replies never come in here."""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import inbox
+    import daily_digest as dd
+    week = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=7))
+    since = (last_look or week.strftime("%Y-%m-%dT%H:%M:%S"))[:19]
+    groups = [("App Store reviews", []), ("Play Store reviews", []), ("Written feedback in the app", [])]
+    try:
+        import asc_reviews
+        for r in asc_reviews.reviews(week.date().isoformat()):
+            groups[0][1].append((r["date"][:16].replace("T", " "), "★" * int(r.get("rating") or 0),
+                                 " ".join(x for x in (r.get("title"), r.get("body")) if x),
+                                 r.get("territory") or ""))
+    except Exception as e:  # noqa: BLE001
+        groups[0][1].append(("", "", "App Store reviews could not be read (%s)" % str(e)[:80], ""))
+    key = inbox.load_key()
+    if key:
+        rows = inbox.get("/rest/v1/submissions?select=id,user_id,why,page,created_at&kind=eq.feedback"
+                         "&page=in.(%s,%s)&created_at=gte.%s&order=created_at.desc"
+                         % (dd.PLAY_REVIEW_PAGE, dd.FEEDBACK_BUTTON_PAGE,
+                            urllib.parse.quote(week.strftime("%Y-%m-%dT%H:%M:%S"))), key) or []
+        for r in rows:
+            if r.get("id") in dd.TEST_SUBMISSION_IDS or dd.is_ours(r.get("user_id")) or dd.is_mail(r):
+                continue
+            when = r["created_at"][:16].replace("T", " ")
+            if r.get("page") == dd.PLAY_REVIEW_PAGE:
+                stars, text = _play_review(r.get("why"))
+                groups[1][1].append((when, stars, text, "#%s" % r.get("id")))
+            elif not dd.is_vote(r):
+                groups[2][1].append((when, "", (r.get("why") or "").strip(), "#%s" % r.get("id")))
+    else:
+        groups[2][1].append(("", "", "no database key on this Mac", ""))
+    parts = ["<h3>Feedback</h3>"]
+    for title, items in groups:
+        new = sum(1 for it in items if it[0] and it[0].replace(" ", "T") > since[:16])
+        parts.append('<div class="fb"><p class="fb-head"><b>%s</b> %d%s</p>' % (
+            html.escape(title), len(items), (" &middot; %d new" % new) if new else ""))
+        for when, stars, text, extra in items:
+            fresh = when and when.replace(" ", "T") > since[:16]
+            parts.append('<div class="note"><p><span class="muted">%s%s%s%s</span></p><p>%s</p></div>' % (
+                html.escape(when), (" &middot; " + stars) if stars else "",
+                (" &middot; " + html.escape(extra)) if extra else "", " &middot; new" if fresh else "",
+                html.escape(text).replace("\n", "<br>")))
+        parts.append("</div>")
+    return ('<style>.fb{margin:6px 0 14px}.fb-head{margin:10px 0 4px}</style>'
+            '<p class="muted">The last 7 days, every message whole; mail is read apart.</p>' + "".join(parts))
+
+
 def compose(md, star_html, last_look):
     """His page (Hidde, 2026-12-08, on the first rebuild: "less is more, ik heb
     fucking overload ... ik wil alleen essentiële tekst zien, en dan nummers,
@@ -933,6 +1015,10 @@ def compose(md, star_html, last_look):
         # Yesterday stands out; the six days before it in light grey (Hidde,
         # 2026-12-08). Columns: label, six days, yesterday, the total.
         out.append("<h2>Last 7 days</h2>" + _day_tables(get("days")))
+    try:
+        out.append(feedback_html(last_look))
+    except Exception as e:  # noqa: BLE001
+        out.append("<h3>Feedback</h3><p>could not be read (%s)</p>" % html.escape(str(e)[:120]))
 
     rows = []
     if found.get("urgent"):

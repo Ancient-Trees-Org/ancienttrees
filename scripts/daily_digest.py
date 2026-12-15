@@ -1902,7 +1902,10 @@ def product_section(today):
                 kinds = collections.Counter(
                     (r.get("kind") or "feedback",
                      r.get("city") if r.get("kind") == "ambassador" else None)
-                    for r in fresh if r.get("kind") not in ("tree", "city"))
+                    for r in fresh if r.get("kind") not in ("tree", "city")
+                    # Mail is never feedback (Hidde, 2026-12-15: "mail hoeft
+                    # niet mee als feedback die behandel ik apart").
+                    and not is_mail(r))
                 for (kind, city), n in sorted(kinds.items(), key=lambda kv: str(kv[0])):
                     what = "ambassador request" if kind == "ambassador" else "%s report" % kind
                     one = ("an " if what[:1] in "aeiou" else "a ") + what
