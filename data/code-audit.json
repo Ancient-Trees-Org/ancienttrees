@@ -2045,7 +2045,8 @@
    "file": "site/src/lib/search-form.ts",
    "summary": "On the map a click on the search field opened nothing: the list opened on focus only, and its late close after a blur also hit a field entered again, so every further click was dead",
    "first_seen": "2026-12-15",
-   "status": "open",
+   "status": "fixed",
+   "fixed_in": "440ec3f6c",
    "found_by": "hidde",
    "test": "scripts/pagecheck.py walk_search_click_again"
   }

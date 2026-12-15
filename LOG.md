@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 run 13:10 UTC: rung 2 triage, nothing published
+
+- Closed the web BUG row for the map search click (fixed in 440ec3f6c, test pagecheck walk_search_click_again). No trees written: own research is paused, and the 15 READY leads are New Zealand famous trees that overlap the 29 NZ trees already awaiting a writer, so a write pass would risk duplicates; passcheck --pending also lists many stale verified files.
+- Still red, needs a Mac session: the iOS scheduled run has failed three times (newest 2026-12-14 22:12). Failing steps: "Does it line up" (DRIFT on StaticText 'Pending' on several screens), the test Verdict, and the floor job (iOS 18 line-up, largest text size). Cannot run Swift or Android tests on this runner.
+- Open app BUG rows without a fix: added tree vanishes from the reader's own list between publish and feed (`yoursOnly` drops a sighting with a tree_id; iOS Sightings.swift, Android MyTrees.kt), Android taps freezing (feedback 2557), Perth tree count flipping 13/14, Dutch species names (needs a test run).
+
 ## 2026-12-15 session: a click on the map's search field always opens its list
 
 - Hidde, for the third time: once on the map, "de zoekbalk niet klikbaar". The two earlier fixes (b8c48b9ae the pill, cf143bdee the listeners after a city) still hold; this was a third cause. The list opened on focus only, and its close 150 ms after a blur also ran when the field had been entered again: caret in the field, no list, and every further click did nothing.
