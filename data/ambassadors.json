@@ -3956,6 +3956,16 @@
         "The Great Oak of Fishpool Valley"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_4734194cabb21b7514d2cbcb",
+      "place_slug": "heemstede",
+      "place_name": "Heemstede",
+      "date": "2026-12-15",
+      "trees": [
+        "The Poplar of Borneostraat"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
