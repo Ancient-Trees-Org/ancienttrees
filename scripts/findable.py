@@ -178,7 +178,12 @@ OWN_RESEARCH_PAUSED = True
 # Canada joined the same day (Hidde: "ja open canada"): 318 new phones in 30
 # days, 8 per million people against Australia's 32, and 71 trees with 11
 # photographs, mostly Ottawa. App first, like Australia.
-RESEARCH_OPEN_COUNTRIES = {"Switzerland", "Norway", "Sweden", "Luxembourg", "Australia", "Canada"}
+# New Zealand joined 2026-12-15 (Hidde: "new zealand only has 25 trees - is
+# there room for a potential run ? if so do it in a diffrerent chat"): about
+# 91 new phones in 30 days for 5.2 million people, and a press list on hold
+# until there is more to show. App first, like Australia and Canada.
+RESEARCH_OPEN_COUNTRIES = {"Switzerland", "Norway", "Sweden", "Luxembourg", "Australia", "Canada",
+                           "New Zealand"}
 SUPPLY_PAUSE_BASELINE = "data/web-freeze-baseline.json"
 SUPPLY_PAUSE_UNTIL = "2026-12-03"
 

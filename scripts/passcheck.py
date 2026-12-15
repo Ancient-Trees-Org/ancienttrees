@@ -1128,7 +1128,9 @@ def do_claim(target, kind, by, deepen=None, outside_us=None, country=None, retry
     is_us = False
     if kind not in DEPTH_KINDS:
         country = country or country_of(target)
-        is_us = country in FOCUS_COUNTRIES
+        # A country opened for our own research is open here too (New Zealand,
+        # 2026-12-15: opened by Hidde, yet refused as not a focus country).
+        is_us = country in FOCUS_COUNTRIES or country in RESEARCH_OPEN_COUNTRIES
         if not is_us and not outside_us:
             where = country or "a country nothing here can tell"
             print(f"REFUSED: {target} is in {where}, outside the focus countries")

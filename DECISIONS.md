@@ -1,5 +1,9 @@
 # Decisions
 
+## 2026-12-15: own research opens in New Zealand, app first
+
+Hidde: "new zealand only has 25 trees - is there room for a potential run ? if so do it in a diffrerent chat". There was room (168 of 8,000 minutes used that week). New Zealand had about 91 new phones in 30 days for 5.2 million people, roughly twice Canada's rate per person when Canada opened, against 25 trees in 13 places, and a press list of 11 mails waits until there is more to show. So `RESEARCH_OPEN_COUNTRIES` in findable.py gains New Zealand, app first like Australia and Canada: new trees are in the app at once, with no release list, and they do not count against the web pace. The registers of Wellington, Dunedin, Queenstown and the NZ Tree Register stay permission-needed (OPEN_DATA_SURVEY.md): nothing is copied from them. **Look again when**: New Zealand passes about 100 trees, or the new phones fall back to a trickle.
+
 ## 2026-12-15: our text is 40 to 80 words of fact, a visitor's words are their own note
 
 The Perth ambassador found her tree with "a description that wasn't in my words and referred to me as a 'reader'"; an Android tester asked for shorter generated text. Hidde: "als mensen goede tekst aanleveren, dan heb ik veel liever dat je die letterlijk bij hun tekst houdt", "een basale tekst van 40 tot 80 woorden van ons prima", "een lang verhaal alleen als het er is". So the story holds facts and is never blended with what somebody sent; their words stand under it as their note (the words already went up for website tips, and never for the apps: the script asked sightings for a `created_at` that table does not have, and its date was never set). For the apps the build they typed in decides, read from PostHog, because half the iPhones still send from 1.0.4, whose field promised nothing. Replaces "Readers' words go on the page, quoted" (2026-10-22), except for mail.
