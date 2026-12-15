@@ -391,9 +391,13 @@ fun TreeMapView(
     LaunchedEffect(ready, collected, favourites) {
         if (ready == null) return@LaunchedEffect
         if (holder.collected == collected && holder.favourites == favourites) return@LaunchedEffect
-        holder.collected = collected
-        holder.favourites = favourites
-        holder.redraw()
+        // On the main thread by name, as above: the test rule's clock ran this on a
+        // worker (SignedInRoundTrip, 2026-12-15); a phone never does.
+        kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Main.immediate) {
+            holder.collected = collected
+            holder.favourites = favourites
+            holder.redraw()
+        }
     }
 
     // THE THEME CHANGED WHILE THE MAP WAS UP: the other style, its layers with it; every
