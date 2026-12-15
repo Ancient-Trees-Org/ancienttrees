@@ -82,7 +82,7 @@ a reader arriving at either wants the same thing.
 | Meta description (≤155) | Answer + hook: what it is, why it's remarkable, one click-reason |
 | H1 | Tree name (local name in parentheses if famous) |
 | Above the fold | The app's tree page (v1.21): the photograph full bleed with the map inset in its corner (single pin), then the name, the place, and one fact card: age and species (common name, as the app shows it; girth when measured, with species on its own row). The scientific name is carried by the story and the species page. Location and access follow the story in the getting-there block. |
-| Body order | Story (what is known, up to 80 words, up to 250 with a sourced story, unique) → getting there (address, recognition line, access) → "Something's wrong" → "Trees nearby" (2-3 same-city trees, as photo cards) → Discover more (city, question page, species, park, country) → Open in the app as the primary action. Report and share sit above the photograph. |
+| Body order | Story (what is known, longer only with a sourced story, unique) → getting there (address, recognition line, access) → "Something's wrong" → "Trees nearby" (2-3 same-city trees, as photo cards) → Discover more (city, question page, species, park, country) → Open in the app as the primary action. Report and share sit above the photograph. |
 | Schema | TouristAttraction (name, description, geo lat/long, isAccessibleForFree) + BreadcrumbList |
 | Internal links (min) | 4 outgoing: city page, 2-3 nearby trees, city question page |
 

@@ -13,7 +13,7 @@ then read `TONE_OF_VOICE.md` in full before writing the first story. Do not
 read CLAUDE.md or any other corpus file.
 
 The short version you must never violate, even before reading the rulebooks:
-Only what is known per story, one sentence if that is all and at most 80 words, never a description of the photograph, up to 250 only for a real sourced story, never quote a visitor or write "a reader", never use em
+Only what is known per story, one sentence if that is all and no target length, never a description of the photograph, longer (usually up to about 150 words) only for a real sourced story, never quote a visitor or write "a reader", never use em
 dashes anywhere, never use "hidden gem", "must-see", "breathtaking" or
 "nestled", change no verified field, keep disputes and hedges in the prose
 where the data is flagged, and give `best_time` only to trees with a genuine

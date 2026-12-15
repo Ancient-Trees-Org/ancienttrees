@@ -24,14 +24,15 @@ calibration standard). Do not read CLAUDE.md.
 
 ## The story
 
-Only what is known, however short, up to 80 words (Hidde, 2026-12-15: "we hoeven
+Only what is known, as short or as long as the facts carry it (Hidde, 2026-12-15: "we hoeven
 niks te gaan verzinnen"). One sentence is fine when that is all there is: "An oak
 among beeches in the Taunus woods, a few kilometres uphill from the Schlosspark of
 Bad Homburg." With a real fact, open with the thing somebody would
 tell a friend about this tree, then what it is, where it stands and how old.
 Never end on what is not known. No mood, no description of
-the photograph, no "stand here and look up". Go longer, up to 250, only when a
-written source gives a real story; never to fill.
+the photograph, no "stand here and look up". Most trees need one to
+five sentences. When a written source gives a real story, tell it, usually up to
+about 150 words (a guideline; the build refuses above 250); never to fill.
 
 Never quote or retell what a visitor wrote: their words stand under ours as
 their own note. Never write "a reader". A fact only a visitor gave says so:

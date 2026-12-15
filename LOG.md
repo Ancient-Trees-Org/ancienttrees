@@ -14,6 +14,11 @@
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
 
+## 2026-12-15 session: no maximum length for a story, 30 trees get facts back
+
+- **The 80-word cap is gone** (Hidde; DECISIONS.md): every sentence a sourced fact worth reading, usually up to about 150 words for a tree with real history. Changed in CLAUDE.md, the two briefs, write-stories, TONE_OF_VOICE, PRODUCT_IA and SEO_GEO_BLUEPRINT; the build still refuses above 250.
+- **59 stories of 70 words or more read again beside their old text**: 30 got sourced facts back (85 to 139 words, 110 on average), with the four translations that exist (nl, pt, es, it). 28 were already complete. wsm_001 was left alone: it carries the Wellington tree group's own text.
+
 ## 2026-12-15 session: the iPhone says when it freezes
 
 - **Why**: the Feed froze on iOS 26 and no number said so; MetricKit gave three hangs in 30 days and ExitWatch calls a frozen app any bad exit. Hidde: "kunnen we nog meer doen om achter de vastlopers te komen". The TestFlight test group is for later, his word ("1 lijkt me iets meer voor nog iets later?").

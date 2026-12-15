@@ -304,7 +304,7 @@
         "longitude": -9.399571,
         "neighbourhood": "São Martinho"
       },
-      "story": "Portugal's forestry register puts this sweet chestnut at about 800 years old, and the local tree group GAAS calls it the oldest tree in the municipality. It has been protected since 1945, and measured 9.6 metres round in 1989. In February 2025 its crown was cut back to the trunk, and GAAS took the case to the public prosecutor. New growth stood above the trunk in November 2026. The tree is on private ground; you see it from the lane.",
+      "story": "Portugal's forestry register puts this sweet chestnut at about 800 years old, and the local tree group GAAS calls it the oldest tree in the municipality. It has been protected since 1945, and measured 9.6 metres round in 1989.\n\nIn February 2025 its crown was cut back to the trunk. The estate said the trunk was cracking a wall and the heavy limbs were a risk. GAAS took the case to the public prosecutor, saying the forestry service had not approved the work and the few shoots left might not keep the tree alive. New growth stood above the trunk in November 2026. The tree is on private ground; you see it from the lane.",
       "verified_sources": [
         "https://sigservices.icnf.pt/server/rest/services/BDG/AIP/MapServer/0/query?where=id%3D275&outFields=*&f=json",
         "https://www.agroportal.pt/amigos-das-arvores-de-sintra-queixam-se-a-pgr-do-corte-de-castanheiro-secular-classificado/",

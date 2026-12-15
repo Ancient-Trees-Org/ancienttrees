@@ -2165,7 +2165,7 @@ def note_a_young_tree_is_not_ancient():
             "First few: %s" % (len(young), "; ".join(young[:3]))]
 
 
-STORY_MIN, STORY_MAX = 8, 250   # only what is known, up to 80, since 2026-12-15; CLAUDE.md Step 3, held by site/src/pages/[tree].astro
+STORY_MIN, STORY_MAX = 8, 250   # only what is known, no target length, since 2026-12-15; CLAUDE.md Step 3, held by site/src/pages/[tree].astro
 
 
 def check_story_length():

@@ -58,7 +58,7 @@ Three things follow from this shape and are easy to forget:
     Tree name                         [age chip] [species chip] [pin-honesty chip]
     [ Collect: I stood here ]  [ Directions ]  [ Walk from here ]
     Answer-first opening line (what it is, why it is worth the walk)
-    The story (what is known, up to 80 words)
+    The story (what is known, as long as the facts carry it)
     Season block: "at its best in November" + the radar tie-in (eBird's why-go-now)
     Practical: access, transport, coordinates
     Nearby trees (cards, with distances)     <- no dead ends
