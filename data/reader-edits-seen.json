@@ -3030,6 +3030,22 @@
     "species": "Cerasus x kanzakura ‘Ō-kanzakura’"
    }
   },
+  "793c38f4-eda7-40b5-9cec-14c659a6ed61": {
+   "seen_at": "2026-12-15T22:33:49",
+   "tree": "heemstede/hms_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 52.343016,
+    "lng": 4.626674,
+    "months": [
+     12
+    ],
+    "name": "A tree in Heemstede",
+    "note": null,
+    "species": null
+   }
+  },
   "79b43f0c-4ee3-4174-8f8f-dd20e37c9e41": {
    "seen_at": "2026-11-30T11:00:00",
    "tree": "mainau/mnu_005",
