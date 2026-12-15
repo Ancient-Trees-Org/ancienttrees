@@ -19,6 +19,11 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - The photograph's GPS fix replaced the reader's hand-placed pin (111 m off), so the pin is now confirmed. It marks the spot outside the wire fence where they stood, which is the viewing spot for a tree in a fenced field. The `access` line now says so.
 - Nothing else was waiting: no copyright notices, reports, note checks, edits, new submissions or feedback. The 33 open leads in _sightings.json are all photos from our own account, which never publish by themselves.
 
+## 2026-12-15 night shift (Mac): QA started late, nothing tested
+
+- The qa part started at 07:01, after its 06:45 stop, so it ran no tests and fixed nothing. The evening list was empty.
+- iOS and Android are both red on main. Android's button walk says a tree card on Discover (signed in) did nothing when tapped (run 49438520305). The iOS cause is unread because GitHub broke off the log (run 49405849125). Both are rung-2 work for the next session: reproduce, then fix with a test. Report: out/night/2026-12-15/qa.md.
+
 ## 2026-12-15 reader judge: a Franklin ambassador, and a Perth count bug from a reader
 
 - The reader who sent The Wise Old Oak (franklin-tennessee/fwo_001) said yes to the ambassador ask in the congratulation P.S. (row 2571), so they now have the Franklin, Tennessee badge. This runner has no mail credentials, so the "Looking after" mail did not go. The knock's `--welcome-missing --send` sends it.
