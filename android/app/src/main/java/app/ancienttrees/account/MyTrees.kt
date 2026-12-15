@@ -157,8 +157,11 @@ class MyTrees(private val account: Account) {
     var version by mutableIntStateOf(0)
         private set
 
+    /** The ids of the catalogue on this phone, null until it is read (MainActivity keeps it). */
+    var mapped by mutableStateOf<Set<String>?>(null)
+
     /** Sightings.yoursOnly: only the ones nobody else has, newest first. */
-    val yoursOnly: List<OwnSighting> get() = all.filter { it.treeId == null && !it.unsure }
+    val yoursOnly: List<OwnSighting> get() = yoursOnly(all, mapped)
 
     /** Sightings.newestShotByTree: your newest photograph of each of our trees. */
     val newestShotByTree: Map<String, OwnSighting>
@@ -560,6 +563,16 @@ class MyTrees(private val account: Account) {
 
     companion object {
         val MAX_EXTRAS: Int get() = Collector.MAX_EXTRAS
+
+        /**
+         * A tree we took into the map stays yours until this phone has ours
+         * (2026-12-15): publishing files it under our tree's id at once, and our
+         * tree reaches the phone with a later catalogue. In between it was on
+         * neither list, and a reader in Perth wrote "it seems to have disappeared".
+         */
+        internal fun yoursOnly(all: List<OwnSighting>, mapped: Set<String>?): List<OwnSighting> =
+            all.filter { !it.unsure && (it.treeId == null || (it.published && mapped != null && it.treeId !in mapped)) }
+
         val DEMO_IDS = listOf("00000000-0000-0000-0000-0000000000A1", "00000000-0000-0000-0000-0000000000A2")
 
         /** SightingSync.url: /t and not /t/, the id in lower case. */

@@ -32,6 +32,19 @@ class MyTreesTest {
         assertEquals(app.ancienttrees.feed.Precision.CONFIRMED, t.precision)
     }
 
+    /** A reader in Perth, 2026-12-14: published, and gone from her own map until the next catalogue. */
+    @Test
+    fun aPublishedTreeStaysYoursUntilThisPhoneHasOurs() {
+        fun s(id: String, tree: String?, status: String, unsure: Boolean = false) =
+            OwnSighting(id = id, treeId = tree, name = id, lat = -31.5, lng = 116.5, date = 0L, status = status, unsure = unsure)
+        val all = listOf(s("mine", null, "mine"), s("new", "per_014", "published"), s("photo of ours", "per_001", "published"),
+            s("waiting photo", "per_099", "sent"), s("unsure", null, "mine", unsure = true))
+        fun ids(mapped: Set<String>?) = MyTrees.yoursOnly(all, mapped).map { it.id }
+        assertEquals(listOf("mine", "new"), ids(setOf("per_001")))
+        assertEquals("ours has arrived: one pin, not two", listOf("mine"), ids(setOf("per_001", "per_014")))
+        assertEquals("no catalogue yet: nothing is guessed", listOf("mine"), ids(null))
+    }
+
     @Test
     fun theShareLinkIsTheUnlistedPageInLowerCase() {
         assertEquals("https://ancienttrees.app/t?id=00000000-0000-0000-0000-0000000000a1", MyTrees.shareUrl(MyTrees.DEMO_IDS[0]))

@@ -97,6 +97,13 @@ class MainActivity : ComponentActivity() {
     override fun onResume() {
         super.onResume()
         updateGate?.check()
+        app.ancienttrees.account.HangWatch.resume()
+    }
+
+    override fun onPause() {
+        app.ancienttrees.account.HangWatch.pause()
+        app.ancienttrees.account.TapWatch.pause()
+        super.onPause()
     }
 
     override fun onTrimMemory(level: Int) {
@@ -289,6 +296,10 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
     val saves = remember { Saves(account) }
     // My trees' server half (account/MyTrees.kt): your own finds, tips and profile, memory only.
     val myTrees = remember { app.ancienttrees.account.MyTrees(account) }
+    // Which of our trees this phone has, in the same frame as the catalogue itself:
+    // a tree of yours goes from your pin to ours with no moment without either.
+    val mappedIds = remember(catalogue) { catalogue?.byId?.keys }
+    androidx.compose.runtime.SideEffect { if (myTrees.mapped !== mappedIds) myTrees.mapped = mappedIds }
     var myLane by remember { mutableStateOf(if (launch.laneWant) app.ancienttrees.ui.TreesLane.WANT else app.ancienttrees.ui.TreesLane.SEEN) }
     // The tree page's thumb and reports (WorthIt.swift): memory only.
     val votes = remember { app.ancienttrees.account.MyVotes() }
@@ -735,7 +746,6 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                 try {
                     store.refresh(current.version)?.let {
                         catalogue = it
-                        app.ancienttrees.feed.CataloguePreload.keep(it)
                     }
                 } finally {
                     refreshing = false
@@ -786,7 +796,6 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
         android.util.Log.i("AncientTrees", "catalogue ${catalogue?.trees?.size} trees in ${android.os.SystemClock.elapsedRealtime() - started} ms")
         store.refresh(catalogue?.version)?.let {
             catalogue = it
-            app.ancienttrees.feed.CataloguePreload.keep(it)
         }
         // Neither the copy on the phone nor the server's: say so (ContentView's loadError).
         if (catalogue == null) catalogueBroken = true

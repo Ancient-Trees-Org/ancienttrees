@@ -94,6 +94,7 @@ fun PinPicker(
             trees = trees,
             selected = null,
             onSelect = { },
+            pinsAnswer = false,
             origin = start,
             located = true,
             dot = false,

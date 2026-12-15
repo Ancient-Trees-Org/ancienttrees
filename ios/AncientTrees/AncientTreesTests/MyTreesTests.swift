@@ -590,6 +590,29 @@ struct WhenPermissionIsRefused {
         #expect(store.all.count == 2, "the photograph was thrown away")
     }
 
+    /// A reader in Perth, 2026-12-14: published, and gone from her own map until
+    /// the next catalogue reached the phone.
+    @MainActor @Test func aPublishedTreeStaysYoursUntilThisPhoneHasOurs() {
+        let p = Patch(); defer { p.clean() }
+        let store = Sightings(folder: p.url)
+        func add(_ name: String, _ tree: String?, _ status: Sightings.Status) {
+            var s = Sightings.Sighting(id: UUID(), treeId: tree, name: name, note: "",
+                                       species: nil, age: nil, girthCm: nil, lat: -31.5, lng: 116.5)
+            s.status = status
+            store.adopt(s, image: nil)
+        }
+        add("mine", nil, .mine)
+        add("new", "per_014", .published)
+        add("photo of ours", "per_001", .published)
+        add("waiting photo", "per_099", .sent)
+        store.mapped = ["per_001"]
+        #expect(Set(store.yoursOnly.map(\.name)) == ["mine", "new"])
+        store.mapped = ["per_001", "per_014"]
+        #expect(store.yoursOnly.map(\.name) == ["mine"], "ours has arrived: one pin, not two")
+        store.mapped = nil
+        #expect(store.yoursOnly.map(\.name) == ["mine"], "nothing is guessed before the catalogue is read")
+    }
+
     /// A tree built the way the app really gets one, through the feed's own
     /// decoder, so these tests break the day the feed's shape does.
     private static func feedTree(id: String, lat: Double, lng: Double,

@@ -11,6 +11,8 @@ import android.content.Context
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import kotlinx.coroutines.async
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
 import java.io.File
 import java.net.HttpURLConnection
 import java.net.URL
@@ -29,7 +31,7 @@ class CatalogueStore(private val context: Context) {
         return bundled(name)
     }
 
-    /** The trees file as a stream: 11.5 MB is read row by row, never held whole (RowScanner). */
+    /** The trees file as a stream: 15 MB is read row by row, never held whole (RowScanner). */
     private fun stream(name: String, bundledOnly: Boolean = false): java.io.Reader {
         val f = File(downloads, name)
         if (!bundledOnly && f.exists()) return f.bufferedReader()
@@ -70,25 +72,37 @@ class CatalogueStore(private val context: Context) {
     }
 
     /** A newer catalogue, or null when there is none or anything went wrong. */
-    suspend fun refresh(current: String?): Catalogue? = withContext(Dispatchers.IO) {
+    suspend fun refresh(current: String?): Catalogue? = withContext(Dispatchers.IO) { oneAtATime.withLock {
+        // ONE AT A TIME (2026-12-15): a launch, a return and a screen made again each ask,
+        // and a read already under way does not stop with the screen that asked. Side by
+        // side they filled the memory and wrote the same file. Who waited gets what the
+        // one before brought, without fetching anything.
+        CataloguePreload.newerThan(current)?.let { return@withLock it }
         runCatching {
             val remote = FeedParser.version(get("/api/version.json"))
-            if (remote == current) return@runCatching null
-            val trees = get("/api/$TREES")
+            if (remote == current || triedLately(remote)) return@runCatching null
+            // To the disk first and read from there row by row: the catalogue on
+            // screen is in memory already, and the whole text of a second one beside
+            // it filled a phone's memory and froze the app (feedback 2557, 2026-12-15).
+            downloads.mkdirs()
+            val newTrees = File(downloads, "$TREES.tmp")
+            download("/api/$TREES", newTrees)
             val walks = get("/api/$WALKS")
             val species = runCatching { get("/api/$SPECIES") }.getOrNull()
             val browse = runCatching { get("/api/$BROWSE") }.getOrNull()
-            val fresh = FeedParser.catalogue(trees, walks, species, browse)
+            val fresh = newTrees.bufferedReader().use { FeedParser.catalogue(it, walks, species, browse) }
+            tried.writeText(remote)
             // Written only after everything read, each file by rename so a kill
             // mid-write leaves the previous file rather than half a file.
-            downloads.mkdirs()
-            write(TREES, trees)
+            check(newTrees.renameTo(File(downloads, TREES)))
             write(WALKS, walks)
             species?.let { write(SPECIES, it) }
             browse?.let { write(BROWSE, it) }
+            // Kept here and not by the screen that asked, which may be gone by now.
+            CataloguePreload.keep(fresh)
             fresh
         }.getOrNull()
-    }
+    } }
 
     private fun write(name: String, text: String) {
         val tmp = File(downloads, "$name.tmp")
@@ -96,24 +110,49 @@ class CatalogueStore(private val context: Context) {
         tmp.renameTo(File(downloads, name))
     }
 
-    private fun get(path: String): String {
+    /** The version last fetched in full, and by its date when. */
+    private val tried = File(downloads, "fetched-version")
+
+    /**
+     * NOT THE SAME CATALOGUE AGAIN ON EVERY RETURN (2026-12-15). The website's version
+     * and the one inside the file it serves should be one word (lib/catalogue-version.ts);
+     * from 2026-08-28 they were not, so every return to the app fetched and read all of
+     * it again. Should they ever differ again, the same version is fetched at most once
+     * an hour; an hour and not for good, because a trees file can trail version.json for
+     * some minutes while a deploy settles.
+     */
+    private fun triedLately(remote: String): Boolean =
+        runCatching { fetchedLately(remote, tried.readText(), tried.lastModified(), System.currentTimeMillis()) }
+            .getOrDefault(false)
+
+    private fun download(path: String, to: File) = open(path) { input -> to.outputStream().use { input.copyTo(it) } }
+
+    private fun get(path: String): String = open(path) { input -> input.bufferedReader().readText() }
+
+    private fun <T> open(path: String, read: (java.io.InputStream) -> T): T {
         val c = URL(HOST + path).openConnection() as HttpURLConnection
         c.connectTimeout = 30_000
         c.readTimeout = 30_000
         try {
             check(c.responseCode in 200..299) { "HTTP ${c.responseCode}" }
-            return c.inputStream.bufferedReader().use { it.readText() }
+            return c.inputStream.use(read)
         } finally {
             c.disconnect()
         }
     }
 
-    private companion object {
-        const val HOST = "https://ancienttrees.app"
-        const val TREES = "trees.json"
-        const val WALKS = "walks.json"
-        const val SPECIES = "species.json"
-        const val BROWSE = "browse.json"
+    internal companion object {
+        private val oneAtATime = Mutex()
+        private const val HOST = "https://ancienttrees.app"
+        private const val TREES = "trees.json"
+        private const val WALKS = "walks.json"
+        private const val SPECIES = "species.json"
+        private const val BROWSE = "browse.json"
+        private const val AGAIN_MS = 60 * 60 * 1000L
+
+        /** Whether [remote] is the version fetched at [at], less than an hour before [now]. */
+        fun fetchedLately(remote: String, fetched: String, at: Long, now: Long): Boolean =
+            fetched == remote && now - at in 0 until AGAIN_MS
     }
 }
 
@@ -126,6 +165,11 @@ class CatalogueStore(private val context: Context) {
  */
 object CataloguePreload {
     private var job: kotlinx.coroutines.Deferred<Catalogue?>? = null
+    private var refreshed: Catalogue? = null
+
+    /** The catalogue a refresh brought in this process, when [current] is not it. */
+    @Synchronized
+    fun newerThan(current: String?): Catalogue? = refreshed?.takeIf { it.version != current }
 
     @Synchronized
     fun start(context: Context): kotlinx.coroutines.Deferred<Catalogue?> =
@@ -142,6 +186,7 @@ object CataloguePreload {
      */
     @Synchronized
     fun keep(catalogue: Catalogue) {
+        refreshed = catalogue
         job = kotlinx.coroutines.CompletableDeferred(catalogue)
     }
 }

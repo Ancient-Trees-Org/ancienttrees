@@ -482,6 +482,7 @@ fun MapTab(
             trees = mapTrees,
             selected = selected,
             onSelect = { selected = it },
+            cardAnswers = true,
             origin = origin,
             located = located,
             dot = showDot,
@@ -932,6 +933,11 @@ private fun droppedCoords(h: Here) = String.format(java.util.Locale.ROOT, "%.5f,
 /** Apple Maps' place row (TreePlaceHeader): share, the name and its meta, a cross. */
 @Composable
 internal fun TreePlaceHeader(tree: Tree, onShare: () -> Unit, onClose: () -> Unit) {
+    // The tapped pin has its answer once this card has had a frame.
+    LaunchedEffect(tree.id) {
+        androidx.compose.runtime.withFrameNanos { }
+        app.ancienttrees.account.TapWatch.answered()
+    }
     val brand = Brand.colors
     val meta = listOfNotNull(tree.shownCommonName.ifEmpty { null }, tree.shownAgeShort?.ifEmpty { null } ?: tree.cardAge).joinToString(" · ")
     Row(

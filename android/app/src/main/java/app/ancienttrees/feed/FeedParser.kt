@@ -56,27 +56,47 @@ object FeedParser {
 
     fun trees(json: String): Parsed<Tree> = trees(java.io.StringReader(json))
 
-    /** Row by row (RowScanner): the catalogue is read without ever holding it whole. */
+    /**
+     * Row by row (RowScanner): the catalogue is read without ever holding it whole.
+     * Rows are independent, so they are read on every core, a batch at a time and in
+     * order; the reader waits when the cores are behind, so only a few batches of
+     * text are in memory at once. One bad row costs one tree; running out of memory
+     * is no bad row, it fails the whole read.
+     */
     fun trees(reader: java.io.Reader): Parsed<Tree> {
-        val scanned = RowScanner.scan(reader, "trees")
-        // Rows are independent: read them on every core, each slice in order.
-        val rows = scanned.rows
         val cores = Runtime.getRuntime().availableProcessors().coerceIn(1, 8)
-        val slice = (rows.size + cores - 1) / cores
-        val parts = arrayOfNulls<List<Tree?>>(cores)
-        val threads = (0 until cores).map { k ->
-            Thread {
-                val from = k * slice
-                val to = minOf(rows.size, from + slice)
-                parts[k] = (from until to).map { i -> runCatching { tree(JSONObject(rows[i])) }.getOrNull() }
-            }.also { it.start() }
+        val pool = java.util.concurrent.Executors.newFixedThreadPool(cores)
+        val waiting = java.util.concurrent.Semaphore(cores * 2)
+        val parts = ArrayList<java.util.concurrent.Future<List<Tree?>>>()
+        try {
+            var batch = ArrayList<String>(BATCH)
+            fun hand() {
+                if (batch.isEmpty()) return
+                val rows = batch
+                batch = ArrayList(BATCH)
+                waiting.acquire()
+                parts.add(pool.submit(java.util.concurrent.Callable {
+                    try {
+                        rows.map { row -> try { tree(JSONObject(row)) } catch (_: Exception) { null } }
+                    } finally {
+                        waiting.release()
+                    }
+                }))
+            }
+            val version = RowScanner.scan(reader, "trees") { row ->
+                batch.add(row)
+                if (batch.size == BATCH) hand()
+            }
+            hand()
+            val all = parts.flatMap { it.get() }
+            val out = all.filterNotNull()
+            return Parsed(version ?: throw IllegalArgumentException("missing version"), out, all.size - out.size)
+        } finally {
+            pool.shutdownNow()
         }
-        threads.forEach { it.join() }
-        val all = parts.flatMap { it.orEmpty() }
-        val out = all.filterNotNull()
-        val skipped = all.size - out.size
-        return Parsed(scanned.version ?: throw IllegalArgumentException("missing version"), out, skipped)
     }
+
+    private const val BATCH = 64
 
     fun walks(json: String): Parsed<Walk> {
         val root = JSONObject(json)

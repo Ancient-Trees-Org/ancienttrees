@@ -360,11 +360,25 @@ def before(install, at, n=8):
     return list(reversed(rows))
 
 
+def hangs(days=14, all_installs=False):
+    """Freezes that passed and taps no card answered, per build (Android, build 16 on:
+    account/HangWatch.kt); None without a PostHog key."""
+    ours = "" if all_installs else dd._ph_ours()[0]
+    return _q("""
+        SELECT event, toString(properties.build_number), toString(properties.trace), toString(properties.how),
+               count(), count(DISTINCT distinct_id), max(toFloat(properties.secs))
+        FROM events
+        WHERE event IN ('app_hang', 'tap_unanswered') AND timestamp >= now() - INTERVAL %d DAY %s
+        GROUP BY 1, 2, 3, 4 ORDER BY 6 DESC, 5 DESC
+        LIMIT %d""" % (int(days), ("AND " + ours) if ours else "", ROW_LIMIT))
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--days", type=int, default=14)
     ap.add_argument("--open", action="store_true", help="only crashes nobody answered")
     ap.add_argument("--all", action="store_true", help="keep our own testing in")
+    ap.add_argument("--hangs", action="store_true", help="Android freezes that passed and taps without an answer")
     ap.add_argument("--rate", action="store_true",
                     help="per iPhone App Store build: phones that ended on screen, last %d days" % RATE_DAYS)
     a = ap.parse_args()
@@ -379,6 +393,17 @@ def main():
             print("| %s | %d | %d | %.1f%% |" % (r["build"], r["phones"], r["exited"], 100 * r["rate"]))
         print("\nRed at %.0f%% with %d+ phones. Build 41 and older have no exit count (ExitWatch came with 42)."
               % (100 * RATE_RED, RATE_MIN_PHONES))
+        return 0
+    if a.hangs:
+        rows = hangs(a.days, a.all)
+        if rows is None:
+            print("No PostHog key (see scripts/posthog.py).")
+            return 1
+        if not rows:
+            print("No freezes and no unanswered taps in %d days (build 16 is the first that reports them)." % a.days)
+        for ev, build, trace, how, n, phones, secs in rows:
+            print("%s  build %s  %d times on %d phone(s), longest %ds  %s" % (
+                ev, build, n, phones, secs or 0, trace or how or ""))
         return 0
     rows = load(a.days, a.all)
     if rows is None:

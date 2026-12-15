@@ -6,7 +6,6 @@
 package app.ancienttrees.map
 
 import app.ancienttrees.feed.Tree
-import java.util.Locale
 import kotlin.math.PI
 import kotlin.math.cos
 import kotlin.math.sin
@@ -15,7 +14,9 @@ object Stacks {
     const val STACK_ZOOM = 14.0
 
     /** The key of a spot, to about a metre: what "the same place" means here. */
-    fun spotKey(lat: Double, lng: Double): String = String.format(Locale.ROOT, "%.5f,%.5f", lat, lng)
+    // Counted in whole steps, never String.format: that took most of a second for
+    // 5,500 trees on the thread that also answers taps (the freeze of 2026-12-15).
+    fun spotKey(lat: Double, lng: Double): String = "${Math.round(lat * 1e5)},${Math.round(lng * 1e5)}"
 
     /** Every spot with its trees, the one that gets the pin first. */
     fun spots(trees: List<Tree>): Map<String, List<Tree>> =

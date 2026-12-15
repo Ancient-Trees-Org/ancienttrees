@@ -744,6 +744,10 @@ struct ContentView: View {
         // Account, and above the stores it trapped for everybody who tapped it
         // (nine phones, builds 48 and 51; ReviewNotReallyWalk).
         .reviewAsk(reviewPrompt)
+        // Which of our trees this phone has (Sightings.yoursOnly).
+        .onChange(of: store.catalogue?.version, initial: true) { _, _ in
+            sightings.mapped = store.catalogue.map { Set($0.trees.map(\.id)) }
+        }
         .appObjects(self)
     }
 

@@ -4,7 +4,8 @@
 // of having two files instead of one.
 import { getCollection } from "astro:content";
 import { cityIsInFeed } from "../../lib/trees";
-import { feedTrees, feedVersion } from "../../lib/app-feed";
+import { feedTrees } from "../../lib/app-feed";
+import { catalogueVersion } from "../../lib/catalogue-version";
 import { EARLY_ADOPTER_UNTIL } from "../../lib/early-adopter";
 import { switches } from "../../lib/switches";
 // EVERY FEED THE APP DOWNLOADS, not just the trees.
@@ -19,22 +20,13 @@ import { switches } from "../../lib/switches";
 // the note about a phone that "was up to date with a file it had never heard
 // of", when browse.json was added and no synced phone ever asked for it.
 //
-// The routes' own GET handlers are reused rather than their logic copied. A
-// second description of what a feed contains, kept here, would drift from the
-// real one within a fortnight and then this endpoint would be hashing a guess.
-import { GET as browseFeed } from "./browse.json";
-import { GET as speciesFeed } from "./species.json";
-import { GET as walksFeed } from "./walks.json";
+// The hash itself lives in lib/catalogue-version.ts, because trees.json has to
+// carry the same one.
 
 export async function GET() {
   const cities = (await getCollection("cities")).filter(cityIsInFeed);
   const trees = feedTrees(cities);
-  const [browse, species, walks] = await Promise.all([
-    browseFeed().then((r) => r.text()),
-    speciesFeed().then((r) => r.text()),
-    walksFeed().then((r) => r.text()),
-  ]);
-  const version = await feedVersion(JSON.stringify(trees) + browse + species + walks);
+  const version = await catalogueVersion(trees);
   const citySlugs = new Set(trees.map((t) => t.city_slug));
   return new Response(JSON.stringify({
     version,

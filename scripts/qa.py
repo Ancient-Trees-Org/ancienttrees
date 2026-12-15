@@ -4001,6 +4001,25 @@ def check_every_feed_field_reaches_the_app():
     return lines or ["crosscheck failed without saying why"]
 
 
+def check_one_catalogue_version():
+    """The version in /api/version.json is the one inside /api/trees.json.
+
+    A phone compares the two and downloads the whole catalogue when they differ.
+    From 2026-08-28 they were hashes of different things, so every launch and every
+    return to the app fetched 15 MB again, on both phones, and it froze Android
+    (feedback 2557, 2026-12-15). Both come from lib/catalogue-version.ts."""
+    said, held = DIST / "api" / "version.json", DIST / "api" / "trees.json"
+    if not (said.exists() and held.exists()):
+        return []
+    a = json.loads(said.read_text(encoding="utf-8")).get("version")
+    b = json.loads(held.read_text(encoding="utf-8")).get("version")
+    if a and a == b:
+        return []
+    return ["/api/version.json says version %s and /api/trees.json holds %s: every phone "
+            "downloads the whole catalogue again at every launch and every return "
+            "(lib/catalogue-version.ts gives both)" % (a, b)]
+
+
 def check_an_app_only_tree_stays_off_the_web():
     """A new tree of ours is in the app's feed and nowhere on the website
     until a reader adds to it (Hidde, 2026-11-05, APP FIRST; the rule in
@@ -6355,6 +6374,7 @@ def main():
     failures += check_robots_is_the_file_we_wrote()
     failures += check_the_noindex_split_holds()
     failures += check_an_app_only_tree_stays_off_the_web()
+    failures += check_one_catalogue_version()
     failures += check_approved_photos_reach_the_feed()
     failures += check_every_feed_field_reaches_the_app()
     failures += check_every_language_gets_the_same_controls()

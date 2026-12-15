@@ -116,13 +116,13 @@ private class MapHolder {
      * dipped once per data swap. Placement transitions are off for the swap and
      * back on once it is drawn, so a pan or zoom still fades pins as before.
      */
-    fun redraw() {
+    fun redraw(made: FeatureCollection? = null) {
         val st = style ?: return
         val swap = ++swaps
         // Only on a style still in charge: MapLibre throws when a transition is set
         // while a newer style loads (caught by the flow walk, 2026-11-11).
         if (st.isFullyLoaded) st.transition = org.maplibre.android.style.layers.TransitionOptions(300, 0, false)
-        st.getSourceAs<GeoJsonSource>(SOURCE)?.setGeoJson(collection(trees, spots, spread, collected, favourites))
+        st.getSourceAs<GeoJsonSource>(SOURCE)?.setGeoJson(made ?: collection(trees, spots, spread, collected, favourites))
         // THE FIRST PINS, timed from the process start: what a cold start costs a person.
         if (!firstPinsLogged && trees.isNotEmpty()) {
             firstPinsLogged = true
@@ -186,6 +186,10 @@ fun TreeMapView(
     onTapEmpty: () -> Unit = {},
     /** The one dropped pin, MapLibre's own red marker, above every layer. */
     dropped: Here? = null,
+    /** False where the pins are only there to find your way (PinPicker): a tap on one is no question. */
+    pinsAnswer: Boolean = true,
+    /** A tapped pin is answered by the sheet's card, and TapWatch says so when it is not. */
+    cardAnswers: Boolean = false,
 ) {
     val latestView by rememberUpdatedState(onView)
     val latestUserMove by rememberUpdatedState(onUserMove)
@@ -271,7 +275,9 @@ fun TreeMapView(
                 }
                 map.addOnMapClickListener { point ->
                     val at = map.projection.toScreenLocation(point)
+                    if (!pinsAnswer) return@addOnMapClickListener false
                     mineAt(map, at, context)?.let { id ->
+                        if (cardAnswers && latestSelected?.id != "mine-$id") app.ancienttrees.account.TapWatch.tapped("own")
                         app.ancienttrees.account.Measure.event("pin_tapped", mapOf("tree" to "own"))
                         latestOnMine(id)
                         return@addOnMapClickListener true
@@ -289,6 +295,7 @@ fun TreeMapView(
                     }
                     // A pin SELECTS; a tap on the map itself lets the tree go.
                     // A pin tap is a tree seen (TreeMap.swift, 2026-11-15).
+                    if (tree != null && cardAnswers && latestSelected?.id != tree.id) app.ancienttrees.account.TapWatch.tapped(tree.id)
                     if (tree != null) app.ancienttrees.account.Measure.event("pin_tapped", mapOf("tree" to tree.id))
                     latestSelect(tree)
                     if (tree == null) latestTapEmpty()
@@ -363,10 +370,22 @@ fun TreeMapView(
 
     LaunchedEffect(ready, trees) {
         if (ready == null) return@LaunchedEffect
-        holder.trees = trees
-        holder.spots = Stacks.spots(trees)
-        holder.spread = null
-        holder.redraw()
+        // Every tree's spot and pin, worked out beside the main thread: on it, a new
+        // catalogue held every tap and every frame (the freeze of 2026-12-15).
+        val ticked = holder.collected
+        val saved = holder.favourites
+        val (spots, made) = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) {
+            val s = Stacks.spots(trees)
+            s to collection(trees, s, null, ticked, saved)
+        }
+        // Back on the main thread for the map, by name (see `mine` above).
+        kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Main.immediate) {
+            holder.trees = trees
+            holder.spots = spots
+            holder.spread = null
+            // A save or a tick made meanwhile: those pins are made again.
+            holder.redraw(made.takeIf { holder.collected == ticked && holder.favourites == saved })
+        }
     }
     // A save or a tick changes the pin at once, without touching a spread pile.
     LaunchedEffect(ready, collected, favourites) {

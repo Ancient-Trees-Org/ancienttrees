@@ -474,9 +474,23 @@ final class Sightings {
 
     /// Only the ones nobody else has: your own finds, the second layer on the
     /// map.
+    ///
+    /// A tree we took into the map stays yours until this phone has ours
+    /// (2026-12-15): publishing files it under our tree's id at once, and our
+    /// tree reaches the phone with a later catalogue. In between it was on
+    /// neither list, and a reader in Perth wrote "it seems to have disappeared".
     var yoursOnly: [Sighting] {
-        newestFirst.filter { $0.treeId == nil && !$0.isUnsure }
+        newestFirst.filter { s in
+            guard !s.isUnsure else { return false }
+            guard let id = s.treeId else { return true }
+            guard s.status == .published, let mapped else { return false }
+            return !mapped.contains(id)
+        }
     }
+
+    /// The ids of the catalogue on this phone, nil until it is read
+    /// (ContentView keeps it).
+    var mapped: Set<String>?
 
     /// Every photograph you took of one of OUR trees, newest first.
     ///

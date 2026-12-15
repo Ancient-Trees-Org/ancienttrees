@@ -343,6 +343,7 @@ private fun MyTreesInner(
             onMine = { id -> ownTrees.firstOrNull { it.id == id }?.let { selected = it.asTree() } },
             selected = selected,
             onSelect = { selected = it },
+            cardAnswers = true,
             origin = centre,
             located = located,
             dot = granted,
