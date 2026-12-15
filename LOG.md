@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 night run, fourth attempt: nothing shipped, same findings
+
+- Claims: none. READY leads: the Franklin oak is live now; the Newlands Corner yew is a reader's tip. taiwan and wexford hold one unwritten tree each, below the six-candidate bar, and the rest of the writer shelf is stale or duplicate ids. No pass dispatched. The iOS Pending pill overlap still waits for a session.
+
 ## 2026-12-15 reader judge: the Wise Old Oak of Franklin, Tennessee, live; a Melbourne elm photo into the gallery
 
 - New tree, new one-tree place: The Wise Old Oak (franklin-tennessee/fwo_001) is a bur oak behind Franklin First United Methodist Church. A reader sent it through the app with their photograph: a big leaning ridged trunk with fern-covered limbs, on a lawn by a creek. The Tennessee Urban Forestry Council's Landmark Tree registry (tufc.com/project/wise-old-oak) names it and estimates it at over 350 years. The reader estimates 250 to 300, and the page gives both. The pin was placed by hand, so it is marked approximate; the access line follows the reader's "paved path behind the parking lot". The reader gave a girth of 1000 cm, which we did not use: the photographed trunk looks well under that. Franklin was added to data/us-states.json and city names, and titles were written in seven languages. The congratulation mail waits until the tree is in the live feed after the deploy.
