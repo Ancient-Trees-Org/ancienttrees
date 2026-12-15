@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-15 night run, second attempt (about 19:40 UTC)
+
+- Nothing published. No claims stood. READY leads: 10, all the ones the first attempt had already looked at and left (New Zealand rows with no pin, closed track or no source; Newlands Corner yew with no photograph). The verified shelf holds 2 unwritten trees (Taiwan, Wexford), neither in an open country. Own research is paused, so nothing was staged.
+- Rung 2: Build and deploy and iOS app reds are runs cancelled or superseded by newer pushes (one of each still building). Open app bugs: Dutch species search, Android freeze (waits for build 16), Perth count 13 vs 14 (no test yet, not reproduced, the map's "in view" count is the likely source). Nothing a run can fix without a device.
+- The window ends unspent because the shelf is empty, not because of a limit.
+
 ## 2026-12-15 night run (19:12 UTC)
 
 - Rung 1: no reader waiting too long; 150 tree notes read, none on the closed list, marked seen. No photographs waiting.
