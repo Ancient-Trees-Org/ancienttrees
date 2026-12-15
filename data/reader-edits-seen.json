@@ -3452,6 +3452,22 @@
     "species": null
    }
   },
+  "8b25e1e6-c954-4b86-b5d8-10fa84d67e3f": {
+   "seen_at": "2026-12-15T10:50:51",
+   "tree": "perth/per_014",
+   "values": {
+    "age": "?",
+    "girth_cm": 100,
+    "lat": -31.912757,
+    "lng": 115.888362,
+    "months": [
+     12
+    ],
+    "name": "sheoak ? in Perth",
+    "note": null,
+    "species": "sheoak ?"
+   }
+  },
   "8bea95ca-5896-4a4e-a003-bfd05305ef05": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "naples/nap_032",
