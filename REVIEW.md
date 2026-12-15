@@ -25,6 +25,9 @@ Monday, but the corpus audit (6) and the copy reading (6b) were again not run (b
 - WARN "every coordinate verified" still in api/browse.json, collections/ancient-oaks-of-europe.html, collections/europes-most-remarkable-yews.html (hard rule 2, pins are approximate); fix belongs in the collection data.
 - WARN bryn-coed/white-oak-of-bryn-coed.html "so it grew out instead of up": causal claim without a source.
 - NOTE franklin-tennessee/wise-old-oak.html: "That would put it here before Franklin was" leans on "more than 350 years" from one registry page; fine as attributed, look only.
+- NOTE APP search.png (SE): with the keyboard open the floating tab bar and camera button sit over the third result and the keyboard's top edge, so a result row is half hidden behind it; a person would notice. Look only.
+- NOTE APP review-ask.png (SE): "Are you enjoying Ancient Trees?" fires on a bare map with no trees visited; fine as a convention, look only.
+- profile-signed-in, refused: no contradiction found.
 
 ## 2026-12-14
 
