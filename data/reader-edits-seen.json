@@ -4322,6 +4322,22 @@
     "species": "Tulip Tree"
    }
   },
+  "aec926d6-1b2f-4e76-9d35-d3e0093203da": {
+   "seen_at": "2026-12-15T09:04:57",
+   "tree": "villafranca-del-bierzo/vfb_001",
+   "values": {
+    "age": "800",
+    "girth_cm": 1600,
+    "lat": 42.719853,
+    "lng": -6.794132,
+    "months": [
+     12
+    ],
+    "name": "Sweet Chestnut",
+    "note": null,
+    "species": "Sweet Chestnut"
+   }
+  },
   "af63c929-b2a5-443b-a829-bc13a86ada8e": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "copenhagen/cop_051",
