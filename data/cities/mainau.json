@@ -2,7 +2,7 @@
   "city": "Mainau",
   "country": "Germany",
   "status": "needs_curation",
-  "intro": "Mainau is the flower island in Lake Constance, off Konstanz. Grand Duke Friedrich I of Baden bought it in 1853 and planted it with trees from around the world, and many of them are labelled with the year they went in. A reader walking the island in late November sent us six: three giant sequoias from 1864 and 1875, an Atlas cedar of 1864, the lime planted in 1862 for the birth of the Grand Duke's daughter Victoria, and the island's first ginkgo, set beside the castle church in 1872.",
+  "intro": "Mainau is the flower island in Lake Constance, off Konstanz. Grand Duke Friedrich I of Baden bought it in 1853 and planted it with trees from around the world, and many of them are labelled with the year they went in. A visitor walking the island in late November sent us six: three giant sequoias from 1864 and 1875, an Atlas cedar of 1864, the lime planted in 1862 for the birth of the Grand Duke's daughter Victoria, and the island's first ginkgo, set beside the castle church in 1872.",
   "meta_description": "Six old trees on Mainau island in Lake Constance: giant sequoias from 1864, an Atlas cedar, the Victoria lime of 1862 and the first ginkgo of 1872.",
   "hero_tree_id": "mnu_002",
   "oldest_tree_id": "mnu_005",
@@ -99,7 +99,7 @@
       "verified_sources": [
         "Label of Mainau's gardens on the trunk, photographed by the reader on 2026-11-30: Mammutbaum, Sequoiadendron giganteum, Pflanzjahr 1864"
       ],
-      "story": "Of the six trees a reader sent us from Mainau, the flower island in Lake Constance, this giant sequoia is the one a visitor meets almost on the path. It stands at the edge of a paved walk lined with old broadleaf trees, and the label on its trunk says it was planted in 1864, eleven years after Grand Duke Friedrich I of Baden bought the island and began to fill it with trees.\n\nThe reader's photograph was taken in late November, which shows the sequoia at its best by contrast. Everything around it is bare, the limes and maples along the avenue reduced to grey branches with a few last yellow leaves, while the sequoia stands in full dark green, a dense spire of foliage rising well above them. Its trunk is straight and rust red, broad at the foot where fallen needles cover the ground, and the soft bark is deeply furrowed.\n\nMainau has more of these Californian giants, planted in the same years, and the reader sent us two others. We have no height or girth for this one yet; if you know them, tell us here.\n\nCome in winter, when the avenue is bare and the sequoia is the only green thing on it.",
+      "story": "A giant sequoia at the edge of a paved walk on Mainau, the flower island in Lake Constance. The label on its trunk says it was planted in 1864, eleven years after Grand Duke Friedrich I of Baden bought the island and began to fill it with trees.",
       "age_basis": "source",
       "found_by_reader": {
         "sighting_id": "f8813380-f188-4db3-aac6-b936ffdd426b",
@@ -161,7 +161,7 @@
       "verified_sources": [
         "Label of Mainau's gardens on the trunk, photographed by the reader on 2026-11-30: Mammutbaum, Sequoiadendron giganteum, Familie Taxodiaceae, Heimat Kalifornien, Pflanzjahr 1875"
       ],
-      "story": "The reader who sent us this giant sequoia from Mainau photographed its label first, and the label tells the story: Mammutbaum, Sequoiadendron giganteum, home California, planted 1875. That makes it the youngest of the island's sequoias they sent, a decade behind the two planted in 1864, and still a hundred and fifty years old.\n\nUp close the bark is the thing. It is thick, soft and fibrous, purple-red and grey, split into long ridges and flattened plates, and in the reader's picture it fills the frame so completely that the small white label is the only clue to how wide the trunk is. Their second photograph steps back to the path and shows a classic sequoia cone of dark, upturned branches rising far above the broadleaf trees around it, a low rope round its foot to keep visitors off the roots.\n\nMainau's trees were planted by Grand Duke Friedrich I of Baden and his family after 1853, and the island is now known for its gardens as much as for its arboretum. We have no height or girth for this tree yet; tell us here if you measure it.\n\nFind the label, then step back to the path to see the whole spire.",
+      "story": "A giant sequoia planted on Mainau in 1875, by the label on its trunk, a decade after the island's two sequoias of 1864. Grand Duke Friedrich I of Baden and his family planted the trees here from 1853 on. The species comes from California.",
       "age_basis": "source",
       "found_by_reader": {
         "sighting_id": "4df67ec7-5ffb-47d3-926f-227298bf2629",
@@ -424,9 +424,9 @@
       ]
     }
   ],
-  "question_meta": "Mainau's old trees: three giant sequoias, an Atlas cedar, the Victoria lime of 1862 and the ginkgo by the castle church, sent by a reader.",
+  "question_meta": "Mainau's old trees: three giant sequoias, an Atlas cedar, the Victoria lime of 1862 and the ginkgo by the castle church, sent by a visitor.",
   "question_answer": "The oldest of these six trees on Mainau is the Victoria lime, planted in 1862 by Grand Duke Friedrich I of Baden for the birth of his daughter Victoria, beside a paved terrace. Two giant sequoias and an Atlas cedar followed in 1864. All are inside the island's gardens, which charge an entry ticket.",
-  "question_context": "Mainau is a small island in Lake Constance, joined to Konstanz by a footbridge, and it has been a garden for more than a century and a half. Grand Duke Friedrich I of Baden bought it in 1853 and began planting an arboretum of trees from around the world, at a time when giant sequoias from California and cedars from the Atlas Mountains were the newest marvels of European gardens. Many of the trees carry labels with the year they were planted, and a reader who walked the island in late November sent us six of them with photographs of their labels. Two giant sequoias and an Atlas cedar were planted in 1864, and a third sequoia in 1875. The lime on the terrace was planted in 1862 for the birth of the Grand Duke's daughter Victoria, later Queen of Sweden, as its plaque says. The ginkgo beside the baroque castle church was the island's first, planted in 1872. The gardens charge an entry ticket and are open all year; in November the ginkgo drops a carpet of gold and the sequoias stand dark green among bare trees.",
+  "question_context": "Mainau is a small island in Lake Constance, joined to Konstanz by a footbridge, and it has been a garden for more than a century and a half. Grand Duke Friedrich I of Baden bought it in 1853 and began planting an arboretum of trees from around the world, at a time when giant sequoias from California and cedars from the Atlas Mountains were the newest marvels of European gardens. Many of the trees carry labels with the year they were planted, and a visitor who walked the island in late November sent us six of them with photographs of their labels. Two giant sequoias and an Atlas cedar were planted in 1864, and a third sequoia in 1875. The lime on the terrace was planted in 1862 for the birth of the Grand Duke's daughter Victoria, later Queen of Sweden, as its plaque says. The ginkgo beside the baroque castle church was the island's first, planted in 1872. The gardens charge an entry ticket and are open all year; in November the ginkgo drops a carpet of gold and the sequoias stand dark green among bare trees.",
   "faq": [
     {
       "q": "What is the oldest tree on Mainau?",

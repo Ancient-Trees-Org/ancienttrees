@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 session: the second 100 of the visitors' trees, short
+
+- **100 more stories rewritten** on Hidde's word ("ja doe de volgende 100"), same rule, next in order of opens in the app. Average 207 words to 52, facts only from the old story. Sixteen translations follow (fr, es, pt, it, de, ja); "reader" became "visitor" in those trees' fields and their places' texts.
+- Left: about 85 without a quote, and about 155 that carry somebody's own words and wait until the people are asked.
+
 ## 2026-12-15 night run, 15:10 UTC: deploy unblocked, one late reader tree live
 
 - **The site was not deploying and now should.** The build stopped on a new rule check: Bradford on Avon's plane used "Platanus x hispanica" while every other London Plane says "Platanus x acerifolia", and hard rule 9 allows one name. Changed to the common one (f4b2f3a69). The deploy runs from that push; not seen finishing before this entry.

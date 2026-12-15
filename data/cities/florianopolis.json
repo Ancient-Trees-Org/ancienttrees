@@ -2,13 +2,13 @@
   "city": "Florianópolis",
   "country": "Brazil",
   "status": "needs_curation",
-  "intro": "Florianópolis is the capital of Santa Catarina in southern Brazil, a city spread over an island and a strip of the mainland facing it across a narrow bay. Readers have sent us four of its trees: the great fig of Praça XV de Novembro in the old centre, a massive twisted tree with plaques on its trunk on the waterfront of Ribeirão da Ilha, a fig hung with aerial roots in Coqueiros, and a fan palm rising above the forest on the Horto trail.",
-  "meta_description": "Four trees in Florianópolis sent by readers: the great fig of Praça XV, a plaqued waterfront giant at Ribeirão da Ilha, a fig in Coqueiros and a fan palm.",
+  "intro": "Florianópolis is the capital of Santa Catarina in southern Brazil, a city spread over an island and a strip of the mainland facing it across a narrow bay. Visitors have sent us four of its trees: the great fig of Praça XV de Novembro in the old centre, a massive twisted tree with plaques on its trunk on the waterfront of Ribeirão da Ilha, a fig hung with aerial roots in Coqueiros, and a fan palm rising above the forest on the Horto trail.",
+  "meta_description": "Four trees in Florianópolis sent by visitors: the great fig of Praça XV, a plaqued waterfront giant at Ribeirão da Ilha, a fig in Coqueiros and a fan palm.",
   "hero_tree_id": "fln_001",
   "oldest_tree_id": "fln_001",
-  "question_meta": "Old trees in Florianópolis, Brazil, sent by readers: the fig of Praça XV, a twisted giant at Ribeirão da Ilha and a fig of hanging roots in Coqueiros.",
-  "question_answer": "The best-known tree in Florianópolis is the fig of Praça XV de Novembro, the main square of the old centre, free to see at any hour; a reader puts it at about 155 years old. The Plaque Tree on the Shore of Ribeirão da Ilha stands on a small paved point over the bay in the southwest of the island.",
-  "question_context": "Another reader sent us the fig of Praça XV de Novembro, the city's main square, photographed at night under its Christmas lights. It has a short trunk of enormous girth inside an iron railing and limbs reaching over the whole square, and they put it at about 155 years old. A first reader sent us two trees from their own walks. One stands on the waterfront of Ribeirão da Ilha, a village settled by families from the Azores in the eighteenth century. Its trunk is dark, massive and twisted, two plaques are fixed to it, and its limbs run out almost level over the water beside a bench where people watch the sun go down. We have not confirmed its species or what the plaques say. The other is a fig in Coqueiros, on the mainland side of the bay, a knot of mossy stems under a dense crown hung with curtains of thin aerial roots. A fan palm on the Horto trail completes the four. We have no measurements for these trees; if you know them, tell us on the tree's page.",
+  "question_meta": "Old trees in Florianópolis, Brazil, sent by visitors: the fig of Praça XV, a twisted giant at Ribeirão da Ilha and a fig of hanging roots in Coqueiros.",
+  "question_answer": "The best-known tree in Florianópolis is the fig of Praça XV de Novembro, the main square of the old centre, free to see at any hour; a visitor puts it at about 155 years old. The Plaque Tree on the Shore of Ribeirão da Ilha stands on a small paved point over the bay in the southwest of the island.",
+  "question_context": "Another visitor sent us the fig of Praça XV de Novembro, the city's main square, photographed at night under its Christmas lights. It has a short trunk of enormous girth inside an iron railing and limbs reaching over the whole square, and they put it at about 155 years old. A first visitor sent us two trees from their own walks. One stands on the waterfront of Ribeirão da Ilha, a village settled by families from the Azores in the eighteenth century. Its trunk is dark, massive and twisted, two plaques are fixed to it, and its limbs run out almost level over the water beside a bench where people watch the sun go down. We have not confirmed its species or what the plaques say. The other is a fig in Coqueiros, on the mainland side of the bay, a knot of mossy stems under a dense crown hung with curtains of thin aerial roots. A fan palm on the Horto trail completes the four. We have no measurements for these trees; if you know them, tell us on the tree's page.",
   "faq": [
     {
       "q": "Where is the big fig in Florianópolis?",
@@ -24,7 +24,7 @@
     },
     {
       "q": "Is there a fig to see in Coqueiros?",
-      "a": "Yes. A reader sent us a big fig hung with aerial roots near Rua Vereador José do Vale Pereira in Coqueiros, on the mainland side of the bay. We have not confirmed whether it stands on public ground, so look for it from the street."
+      "a": "Yes. A visitor sent us a big fig hung with aerial roots near Rua Vereador José do Vale Pereira in Coqueiros, on the mainland side of the bay. We have not confirmed whether it stands on public ground, so look for it from the street."
     }
   ],
   "trees": [
@@ -242,7 +242,7 @@
       "id": "fln_004",
       "name": "The Fig of Praça XV",
       "species": "Fig (Ficus sp.)",
-      "age_estimate": "about 155 years, by a reader's estimate",
+      "age_estimate": "about 155 years, by a visitor's estimate",
       "location": {
         "address": "Praça XV de Novembro, Centro, Florianópolis",
         "latitude": -27.5976627506052,
@@ -251,7 +251,7 @@
       },
       "how_to_recognise": "The vast fig in the middle of Praça XV de Novembro: a short massive trunk inside a low iron railing, a stone plaque among the rocks at its foot, limbs spreading over the whole square.",
       "access": "Free, in the city's main public square, open at all hours.",
-      "story": "A reader sent us this tree from Praça XV de Novembro, the main square of old Florianópolis, and gave it the name the city knows it by, the figueira da Praça XV, the fig of the square.\n\nTheir photograph was taken at night in late November, when the tree is dressed for Christmas. Thousands of small white lights are wound along its limbs, orange lanterns and paper stars hang from the branches, and the square glows around it. Under all that the tree itself is plain to see, a short trunk of enormous girth inside a low iron railing, rocks and a stone plaque at its foot, and limbs as thick as trunks reaching out level in every direction until the crown covers much of the square, thin aerial roots hanging down from it in the dark.\n\nThe reader puts it at about 155 years old. That is their figure; we have not yet found a record of when it was planted, or which fig it is, and we would like a reader who knows the square to tell us.\n\nCome back by day as well, and walk the railing all the way round to see how far the limbs reach.",
+      "story": "The fig of Praça XV de Novembro, the main square of old Florianópolis, known in the city as the figueira da Praça XV. Its limbs reach over much of the square, and at Christmas they are hung with lights and lanterns.",
       "verified_sources": [],
       "age_basis": "source",
       "found_by_reader": {

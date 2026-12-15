@@ -23,7 +23,7 @@
     },
     {
       "q": "Why does this list have only eleven trees in the city?",
-      "a": "Verona's officially documented tree heritage is smaller than several other Italian cities on this site. Rather than pad the list with unverifiable specimens, it keeps to eleven trees in the city, nine well researched and two that readers sent, one from the southern fields and one from Piazza Bra, plus the registered holm oak in front of San Bonifacio station a short train ride east; more may be added as better sources turn up."
+      "a": "Verona's officially documented tree heritage is smaller than several other Italian cities on this site. Rather than pad the list with unverifiable specimens, it keeps to eleven trees in the city, nine well researched and two that visitors sent, one from the southern fields and one from Piazza Bra, plus the registered holm oak in front of San Bonifacio station a short train ride east; more may be added as better sources turn up."
     }
   ],
   "trees": [
@@ -402,7 +402,7 @@
         "longitude": 11.274217,
         "neighbourhood": "San Bonifacio, about a quarter of an hour east of Verona by regional train"
       },
-      "story": "Step off the regional train at San Bonifacio, about a quarter of an hour east of Verona, and the first thing in front of you is this holm oak, alone on the lawn of the station square. It is on Italy's national list of monumental trees, the Elenco degli alberi monumentali d'Italia, as sheet 01/H783/VR/05.\n\nThe register gives it a girth of 263 centimetres and a height of nine metres, which is not tall. What makes it worth the stop is the width. A reader who sent it to us puts the crown at 20 metres across, more than twice the tree's height, and it spreads low, dense and dark over the grass of the square.\n\nHolm oaks keep their small, leathery leaves through the winter, so it looks much the same in January as in July. The register gives no age and no source we have dates it, so this page does not guess one. If you know when it was planted, tell us here.\n\nPlan it as a short train trip from Verona, or a stop on the way to Vicenza.",
+      "story": "Step off the train at San Bonifacio, a quarter of an hour east of Verona, and this holm oak stands in front of you on the station square. It is on Italy's national list of monumental trees, at 263 centimetres round and nine metres tall. A visitor puts its crown at 20 metres across, more than twice its height.",
       "how_to_recognise": "The one low, wide evergreen oak on the lawn of the square in front of San Bonifacio station, its crown about 20 metres across and much wider than it is tall.",
       "verified_sources": [
         "Elenco degli alberi monumentali d'Italia (MASAF), sheet 01/H783/VR/05: Quercus ilex, Piazza Stazione, San Bonifacio, girth 263 cm, height 9 m (data/registers/italy-masaf.json)"

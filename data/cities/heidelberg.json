@@ -2,7 +2,7 @@
   "city": "Heidelberg",
   "country": "Germany",
   "status": "needs_curation",
-  "intro": "Heidelberg protects seven designated trees, from a hollow, cable-strapped linden by the funicular's upper station to horse chestnuts on the way up to the castle and a pair of oaks above Ziegelhausen. Up in the city forest stand two more, a champion giant sequoia in the arboretum and a hollow, spiral-grown oak on the Heiligenberg, and a reader sent us a tall oak on a forest track above Schlierbach. The Molkenkur Linden comes closest, put at roughly 200 years by the local paper. All ten are free to visit, and eight of the ten pins are approximate.",
+  "intro": "Heidelberg protects seven designated trees, from a hollow, cable-strapped linden by the funicular's upper station to horse chestnuts on the way up to the castle and a pair of oaks above Ziegelhausen. Up in the city forest stand two more, a champion giant sequoia in the arboretum and a hollow, spiral-grown oak on the Heiligenberg, and a visitor sent us a tall oak on a forest track above Schlierbach. The Molkenkur Linden comes closest, put at roughly 200 years by the local paper. All ten are free to visit, and eight of the ten pins are approximate.",
   "meta_description": "Heidelberg's ancient trees: a hollow, cable-strapped linden above the castle, horse chestnuts, a rare hybrid linden, oaks and more. All free.",
   "question_meta": "Heidelberg's best-documented old tree is the Molkenkur Linden above the castle, put at roughly 200 years by the local paper. Where it stands.",
   "question_answer": "The closest thing to a documented age among Heidelberg's designated trees belongs to the Molkenkur Linden, hollow inside and held together with cables, put at roughly 200 years by the Rhein-Neckar-Zeitung. It stands at the Molkenkur viewpoint above Heidelberg Castle. The other six designated trees on this page carry no recorded age at all, only the date they were designated a natural monument.",
@@ -397,7 +397,7 @@
       "id": "hei_010",
       "name": "The Oak on the Drachenhöhlenweg",
       "species": "Oak (Quercus sp.)",
-      "age_estimate": "about 200 years, by a reader's estimate",
+      "age_estimate": "about 200 years, by a visitor's estimate",
       "age_min": null,
       "age_max": null,
       "location": {
@@ -408,7 +408,7 @@
       },
       "how_to_recognise": "Beside the forest track: a single tall oak with a dark, straight trunk rising clear of the beeches around it, a small sign on a post at its foot.",
       "access": "Free, beside a forest track in the Heidelberg city forest above Schlierbach. Stout shoes after rain.",
-      "story": "A reader walking the forest above Schlierbach, on Heidelberg's eastern edge, stopped at this oak on the Mittlerer Drachenhöhlenweg in November and sent us its photograph.\n\nIt is the kind of tree a forest keeps when it lets the rest come and go. Beeches crowd in on both sides of the track, their leaves gone copper, and the oak rises through them on a dark, straight trunk that runs clear for a long way before it opens into a high crown of crooked black limbs, still holding a scatter of brown leaves against the blue sky. At its foot a small sign stands on a post, so someone has thought it worth marking.\n\nThe reader puts it at about 200 years. That figure is theirs; we have no girth, no register entry and no written record of it yet, and we do not know which oak it is, pedunculate or sessile. If you can read the sign, measure the trunk or tell the two oaks apart by the acorn stalks, tell us here and we will add it.\n\nWalk on past it a little way and look back, where the trunk stands clearest against the beeches.",
+      "story": "An oak among beeches on the Mittlerer Drachenhöhlenweg, in the forest above Schlierbach on Heidelberg's eastern edge. A small sign stands at its foot.",
       "verified_sources": [],
       "age_basis": "source",
       "found_by_reader": {

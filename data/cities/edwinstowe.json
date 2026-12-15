@@ -2,7 +2,7 @@
   "city": "Edwinstowe",
   "country": "United Kingdom",
   "status": "needs_curation",
-  "intro": "Edwinstowe is a village in Nottinghamshire on the edge of Sherwood Forest, and a short walk from its high street brings you to the Major Oak, the forest's most famous tree. The RSPB, which runs the forest, announced in June 2026 that the oak had died, and it has been left standing as a monument, its great crown still held up on poles and cables. A reader who lives nearby sent us its photograph.",
+  "intro": "Edwinstowe is a village in Nottinghamshire on the edge of Sherwood Forest, and a short walk from its high street brings you to the Major Oak, the forest's most famous tree. The RSPB, which runs the forest, announced in June 2026 that the oak had died, and it has been left standing as a monument, its great crown still held up on poles and cables. A visitor who lives nearby sent us its photograph.",
   "meta_description": "The Major Oak in Sherwood Forest near Edwinstowe: an oak of 800 to 1,200 years, dead since June 2026 and left standing on its props.",
   "hero_tree_id": "edw_001",
   "oldest_tree_id": "edw_001",
@@ -11,7 +11,7 @@
       "id": "edw_001",
       "name": "The Major Oak",
       "species": "Pedunculate Oak (Quercus robur)",
-      "age_estimate": "800 to 1,200 years by the usual estimates; 800 by a reader's estimate. Dead since 2026, left standing",
+      "age_estimate": "800 to 1,200 years by the usual estimates; 800 by a visitor's estimate. Dead since 2026, left standing",
       "age_min": 800,
       "age_max": 1200,
       "age_basis": "source",
@@ -21,7 +21,7 @@
         "longitude": -1.069989,
         "neighbourhood": "Sherwood Forest"
       },
-      "story": "For centuries people have come into Sherwood Forest to stand in front of this oak, and in June 2026 the RSPB, which looks after the forest, announced that it had died. It had failed to come into leaf after a run of hot, dry summers. It has not been cut down. It stands where it always has, as a monument, and a reader who lives nearby sent us this photograph of it.\n\nEven dead it is an astonishing thing. The trunk is short and immensely broad, about ten metres round when it was measured in 1999, and from it a crown of grey, twisting limbs spreads out further than seems possible, each long arm held up on a green pole or hung from a cable. Chains first went in in 1908; the scaffolding came in the 1970s, and a fence went round its roots in 1974 because the feet of visitors were packing the soil hard.\n\nMajor Hayman Rooke described it in 1790 and thought it could not be much less than a thousand years old; it carries his name. Estimates now run from 800 to 1,200 years, and the reader puts it at 800. Local legend makes it Robin Hood's hiding place.\n\nWalk all the way round the fence. The props and the shape of the crown change at every step.",
+      "story": "For centuries people have come to Sherwood Forest to see this oak, and in June 2026 the RSPB announced that it had died, after a run of hot, dry summers. It still stands, its limbs held up by poles and cables. It is named after Major Hayman Rooke, who described it in 1790. Legend makes it Robin Hood's hiding place. Estimates of its age run from 800 to 1,200 years.",
       "how_to_recognise": "In a fenced clearing in the forest: one enormous squat trunk under a vast crown of bare grey limbs, held up all round by green poles and cables.",
       "access": "Free to walk in; the RSPB charges for its car park on Swinecote Road. The tree is dead and fenced off, and is seen from the path round the fence.",
       "verified_sources": [

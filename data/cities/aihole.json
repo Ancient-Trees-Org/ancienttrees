@@ -2,8 +2,8 @@
   "city": "Aihole",
   "country": "India",
   "status": "needs_curation",
-  "intro": "Aihole is a village in Bagalkot district in northern Karnataka, scattered with more than a hundred stone temples from the Chalukya centuries, many of them in ruins. On the ground of the Galaganatha group, by the Malaprabha river, grows a fig whose crown spreads far wider than it is tall, a stone Nandi lying beside it. A reader sent us its photograph.",
-  "meta_description": "A wide old fig on the ground of the Galaganatha temples at Aihole, Karnataka, sent by a reader: where it grows and what we know about it.",
+  "intro": "Aihole is a village in Bagalkot district in northern Karnataka, scattered with more than a hundred stone temples from the Chalukya centuries, many of them in ruins. On the ground of the Galaganatha group, by the Malaprabha river, grows a fig whose crown spreads far wider than it is tall, a stone Nandi lying beside it. A visitor sent us its photograph.",
+  "meta_description": "A wide old fig on the ground of the Galaganatha temples at Aihole, Karnataka, sent by a visitor: where it grows and what we know about it.",
   "hero_tree_id": "aih_001",
   "oldest_tree_id": "aih_001",
   "trees": [
@@ -17,9 +17,9 @@
         "longitude": 75.879506,
         "neighbourhood": "Aihole"
       },
-      "story": "A reader walking among the temple ruins of Aihole, in northern Karnataka, sent us this tree and placed it on the ground of the Galaganatha group, the cluster of old Shiva shrines on the bank of the Malaprabha river that the Archaeological Survey of India protects as a monument of national importance.\n\nTheir first photograph shows why they stopped. Across a stretch of bare red earth the tree spreads into a low, even dome of green many times wider than it is tall, the kind of shade a whole village could sit in. Walk closer and the crown turns out to stand on a short, fluted trunk that breaks almost at once into a dozen grey limbs, reaching out level in every direction, a few thin aerial roots hanging from them. A carved stone Nandi, Shiva's bull, lies on a plinth beside it, facing the tree.\n\nThe reader knows it as an Indian banyan. The leaves, the small red figs and the hanging roots say fig; which one, we would like a reader to confirm. We have no age, girth or story for it yet. If you know what the people of Aihole say about this tree, tell us here.\n\nCome early, as the reader did, and stand in the middle of the shade looking up into the limbs.",
+      "story": "A wide fig beside the temples of the Galaganatha group in Aihole, old Shiva shrines on the bank of the Malaprabha river. A carved stone Nandi, Shiva's bull, lies on a plinth facing it. A visitor knows the tree as an Indian banyan.",
       "how_to_recognise": "On the bare ground of the Galaganatha temples: a lone low fig whose crown spreads far wider than it is tall, its short trunk splitting into a dozen level grey limbs, a stone Nandi on a plinth beside it.",
-      "access": "On the grounds of the Galaganatha group of temples, a protected monument at Aihole; the reader walked up to it. Check the site's opening times before you go.",
+      "access": "On the grounds of the Galaganatha group of temples, a protected monument at Aihole; the visitor walked up to it. Check the site's opening times before you go.",
       "verified_sources": [
         "https://www.nativeplanet.com/aihole/attractions/galaganatha-group (the Galaganatha group of temples on the bank of the Malaprabha at Aihole; names the site, not the tree)",
         "https://en.wikipedia.org/wiki/List_of_Monuments_of_National_Importance_in_Bagalkot_and_Bijapur_district,_Karnataka (the Galaganatha group of temples at Aihole, a monument of national importance, at about 16.010 N, 75.879 E; names the site, not the tree)"
@@ -93,9 +93,9 @@
       ]
     }
   ],
-  "question_meta": "A wide old fig on the ground of the Galaganatha temples at Aihole, Karnataka, sent by a reader: where it grows and what we know about it.",
+  "question_meta": "A wide old fig on the ground of the Galaganatha temples at Aihole, Karnataka, sent by a visitor: where it grows and what we know about it.",
   "question_answer": "The Galaganatha Temple Fig grows on the grounds of the Galaganatha group of temples at Aihole, by the Malaprabha river. It is a protected monument site; check its opening times before you go.",
-  "question_context": "A reader walking among the temple ruins of Aihole sent us this tree and placed it on the ground of the Galaganatha group, a cluster of old Shiva shrines on the bank of the Malaprabha river that the Archaeological Survey of India protects. Across a stretch of bare red earth the tree spreads into a low, even dome of green many times wider than it is tall. Closer in, the crown stands on a short fluted trunk that breaks almost at once into a dozen grey limbs reaching out level in every direction, with a few thin aerial roots hanging from them. A carved stone Nandi lies on a plinth beside it, facing the tree. The reader knows it as an Indian banyan; the leaves, small red figs and hanging roots say fig, and we would like a reader to confirm which one. We have no age, girth or written story for it yet, so if you know what the people of Aihole say about this tree, tell us on its page.",
+  "question_context": "A visitor walking among the temple ruins of Aihole sent us this tree and placed it on the ground of the Galaganatha group, a cluster of old Shiva shrines on the bank of the Malaprabha river that the Archaeological Survey of India protects. Across a stretch of bare red earth the tree spreads into a low, even dome of green many times wider than it is tall. Closer in, the crown stands on a short fluted trunk that breaks almost at once into a dozen grey limbs reaching out level in every direction, with a few thin aerial roots hanging from them. A carved stone Nandi lies on a plinth beside it, facing the tree. The visitor knows it as an Indian banyan; the leaves, small red figs and hanging roots say fig, and we would like a visitor to confirm which one. We have no age, girth or written story for it yet, so if you know what the people of Aihole say about this tree, tell us on its page.",
   "faq": [
     {
       "q": "Can I visit The Galaganatha Temple Fig?",
@@ -103,7 +103,7 @@
     },
     {
       "q": "What kind of tree is the Galaganatha Temple Fig?",
-      "a": "A fig. The reader who sent it knows it as an Indian banyan; we would like a reader to confirm the species."
+      "a": "A fig. The visitor who sent it knows it as an Indian banyan; we would like a visitor to confirm the species."
     },
     {
       "q": "How old is the Galaganatha Temple Fig?",
