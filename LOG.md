@@ -13,6 +13,14 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 session: Android freezes less, a published own tree no longer disappears
+
+- **The Android app no longer fetches the whole catalogue on every launch and return** (feedback 2557). `version.json` and `trees.json` named different versions, so both apps thought they were behind each time. On Android that filled the memory (188 to 80 MB at the peak on Android 11, old to new) and froze the app. The website half helps the apps already in the stores as soon as it deploys; the rest is in Android build 16.
+- **A tree a reader adds stays on their own map until the phone has our version of it**, Android and iPhone (Perth, 2026-12-14). iPhone gets it with its next build.
+- **The Android app now reports freezes and taps that open nothing**: `python3 scripts/app_crashes.py --hangs`.
+- **Not proven**: the dead tap of 2557 was never reproduced, so its row stays open. One signed-in Discover walk ran out of memory right after the Mac woke from sleep; not seen again in two full walks, cause unknown.
+- **Build 16 is not released**: Hidde tries it on his Samsung first.
+
 ## 2026-12-15 17:11 UTC night run: rung 2 checked, nothing of mine to fix
 
 - **Deploy red** was the Akaroa hero photograph; main already had the fix (07cee9e1d), pulled it, the push deploy was building at 17:17. **iOS red** is GitHub not giving a macOS runner ("job was not acquired", run 49580685239), not code. **Open APP bug** rows (Amy's vanishing tree in yoursOnly, Perth count, Android freeze) need Swift/Kotlin and a simulator, which this runner lacks: left for a Mac session. The 15 READY leads are New Zealand famous trees and one Newlands Corner yew, mostly overlap with the 54 NZ trees live; no write pass dispatched. Own research is paused, so no verify pass either.

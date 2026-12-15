@@ -1965,8 +1965,10 @@
    "file": "android/app/src/main/java/app/ancienttrees/account/MyTrees.kt",
    "summary": "A reader's added tree vanishes from their own map and list between the judge publishing it (sighting gets tree_id, status published) and the app's feed carrying that tree: yoursOnly drops any sighting with a tree_id, iOS and Android. Amy, Perth, 2026-12-14: published 03:42 UTC, deploy done 04:10, she wrote 04:11 'it seems to have disappeared'. Fix: keep the sighting in yoursOnly while its tree_id is not in the loaded feed (Kit/Sightings.swift, account/MyTrees.kt).",
    "first_seen": "2026-12-14",
-   "status": "open",
-   "found_by": "reader"
+   "status": "fixed",
+   "found_by": "reader",
+   "test": "MyTreesTest.aPublishedTreeStaysYoursUntilThisPhoneHasOurs (Android), MyTreesTests.aPublishedTreeStaysYoursUntilThisPhoneHasOurs (iOS)",
+   "fixed_in": "204c20026"
   },
   {
    "id": "ESC-2026-12-14-a-magnified-photo-in-the-full-screen-vie",
@@ -2021,7 +2023,7 @@
    "surface": "APP",
    "kind": "BUG",
    "file": "android/",
-   "summary": "Android: tapping a tree sometimes shows nothing until the app is left and reopened, then the tree's details appear; the app seems to freeze regularly (feedback 2557, app-profile, 2026-12-14)",
+   "summary": "Android: tapping a tree sometimes shows nothing until the app is left and reopened, then the tree's details appear; the app seems to freeze regularly (feedback 2557, app-profile, 2026-12-14). 2026-12-15: likely cause fixed in 204c20026 (whole catalogue fetched on every return filled the memory and froze the app), on main for Android build 16; the dead tap itself was never reproduced. Stays open, so no mail claims it, until build 16 is live and app_crashes.py --hangs is read.",
    "first_seen": "2026-12-14",
    "status": "open",
    "found_by": "reader",
