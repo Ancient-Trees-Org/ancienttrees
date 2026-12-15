@@ -1804,7 +1804,7 @@ def product_section(today):
         days_ = [(since + datetime.timedelta(days=i)).isoformat() for i in range(8)]
         if any(series.get(d) for d in days_):
             out.append("")
-            out.append("| Day | Accounts | Android waitlist | Saves | Trees sent | Feedback | Ambassador asks |")
+            out.append("| Day | Accounts | Android waitlist | Saves | New trees added | Feedback | Ambassador asks |")
             out.append("|---|---:|---:|---:|---:|---:|---:|")
             for d in days_:
                 v = series.get(d, {})
@@ -1921,14 +1921,14 @@ def product_section(today):
                     k = fresh_kinds.pop()
                     k_total = sum(1 for r in allrows if (r.get("kind") or "feedback") == k
                                   or (k in ("tree", "city") and r.get("kind") in ("tree", "city")))
-                    k_word = {"ambassador": "ambassador requests", "tree": "trees sent",
-                              "city": "trees sent"}.get(k, "%s reports" % k)
+                    k_word = {"ambassador": "ambassador requests", "tree": "new trees added",
+                              "city": "new trees added"}.get(k, "%s reports" % k)
                     in_all = "%d %s in all" % (k_total, k_word)
                 else:
                     in_all = "%d submissions of every kind in all" % total
                 ATTENTION.append("%s arrived yesterday (%s)"
                                  % (" and ".join(parts) or "a submission", in_all))
-            out.append("- %-12s %d total (%d trees sent, %d feedback), newest %s" % (
+            out.append("- %-12s %d total (%d new trees added, %d feedback), newest %s" % (
                 label + ":", total, trees_n, total - trees_n, _ago(since)))
             continue
         # Counted over the digest's whole day (2026-10-24 brought 15 Android
@@ -2349,7 +2349,7 @@ DAY_GROUPS = (
     ("Arriving", ("Visitors", "iPhone downloads", "Android downloads", "iPhone deletions",
                   "New accounts")),
     ("Using", ("iPhone app phones", "Android app phones", "Trees opened in the app", "Saves", "Trees collected")),
-    ("Giving", ("Trees sent", "Website photos", "iPhone photos", "Android photos", "Tree notes",
+    ("Giving", ("New trees added", "Website photos", "iPhone photos", "Android photos", "Tree notes",
                 "Photo likes", "Ambassador asks")),
     ("Telling us", ("Feedback", "Correction on a tree", "Pin moved", "Report on a tree",
                     "Could not tell which tree", "Collected far from our pin", "Worth-it votes",
@@ -2460,7 +2460,7 @@ def day_by_day_section(today):
         # "android signup list can be replaced with android downloads").
         "Visitors", "New accounts", "Saves", "iPhone downloads", "Android downloads",
         "iPhone deletions", "iPhone app phones", "Android app phones", "Trees opened in the app", "Trees collected",
-        "Trees sent") + tuple(k for k in FEEDBACK_KINDS if k != "Play Store reviews") + (
+        "New trees added") + tuple(k for k in FEEDBACK_KINDS if k != "Play Store reviews") + (
         "Worth-it votes", "Ambassador asks", "Website photos", "iPhone photos",
         "Android photos", "Tree notes", "Photo likes",
         "App Store reviews", "Play Store reviews"))
@@ -2534,7 +2534,7 @@ def day_by_day_section(today):
             subs = [r for r in subs or [] if r.get("id") not in TEST_SUBMISSION_IDS
                     and not is_ours(r.get("user_id")) and not is_mail(r)
                     and not (r.get("why") or "").startswith("vote undone")]
-            fill("Trees sent", ((r["created_at"], 1) for r in subs if r.get("kind") in ("tree", "city")))
+            fill("New trees added", ((r["created_at"], 1) for r in subs if r.get("kind") in ("tree", "city")))
             fill("Ambassador asks", ((r["created_at"], 1) for r in subs if r.get("kind") == "ambassador"))
             feedback = [r for r in subs if r.get("kind") not in ("tree", "city", "ambassador")
                         and not is_vote(r)]
