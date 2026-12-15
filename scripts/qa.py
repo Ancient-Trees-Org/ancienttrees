@@ -3276,21 +3276,31 @@ def check_every_feed_is_in_the_version():
     # browse.json still passed. Proved by deleting the import and watching this
     # find nothing (2026-08-28). It asks for the module specifier now, which is
     # code rather than prose.
+    #
+    # Since 2026-12-15 the hash is made in lib/catalogue-version.ts, which trees.json
+    # shares, so that is where the imports are read; and version.json has to take its
+    # version from there, or the imports would cover nothing.
     src = version.read_text()
+    shared = ROOT / "site" / "src" / "lib" / "catalogue-version.ts"
+    hashed = shared.read_text() if shared.exists() else ""
+    if "const version = await catalogueVersion(trees);" not in src:
+        return ["api/version.json.ts does not take its version from catalogueVersion(trees) "
+                "(lib/catalogue-version.ts), the hash of every feed the app downloads."]
 
     def covered(feed):
         # Every feed reaches the hash through its own route's GET, except the
         # trees, which this endpoint already builds itself with feedTrees in
         # order to report the count. Both are real coverage; only a feed that
         # arrives by neither is invisible to a phone.
-        if f'"./{feed}.json"' in src:
-            return True
-        return feed == "trees" and "feedTrees(" in src
+        m = re.search(r'import \{ GET as (\w+) \} from "\.\./pages/api/%s\.json"' % feed, hashed)
+        if m:
+            return m.group(1) + "()" in hashed
+        return feed == "trees" and "feedTrees(" in src and "JSON.stringify(trees)" in hashed
 
     missing = sorted(f for f in feeds if not covered(f))
     if not missing:
         return []
-    return [f"api/version.json.ts does not cover {', '.join(missing)}, which the app "
+    return [f"lib/catalogue-version.ts does not cover {', '.join(missing)}, which the app "
             f"downloads (Kit/Sync.swift). A change to those feeds would be invisible "
             f"to every installed phone: it asks version.json, sees no change, and "
             f"never fetches the file that moved. Hash them into the version."]
