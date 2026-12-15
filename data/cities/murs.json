@@ -2,8 +2,8 @@
   "city": "Murs",
   "country": "France",
   "status": "needs_curation",
-  "intro": "Murs is a hill village in the Vaucluse, on the edge of the Monts de Vaucluse above the Luberon valley, among fields, cherry orchards and stone farmhouses. Just outside it, on the verge of a narrow lane, stands a downy oak with a squat grey trunk and a crown far wider than it is tall. A reader sent us its photographs and puts it at 600 to 1,000 years old.",
-  "meta_description": "A huge downy oak beside a lane outside Murs in the Vaucluse, sent by a reader who puts it at 600 to 1,000 years: where it stands.",
+  "intro": "Murs is a hill village in the Vaucluse, on the edge of the Monts de Vaucluse above the Luberon valley, among fields, cherry orchards and stone farmhouses. Just outside it, on the verge of a narrow lane, stands a downy oak with a squat grey trunk and a crown far wider than it is tall. A visitor sent us its photographs and puts it at 600 to 1,000 years old.",
+  "meta_description": "A huge downy oak beside a lane outside Murs in the Vaucluse, sent by a visitor who puts it at 600 to 1,000 years: where it stands.",
   "hero_tree_id": "mur_001",
   "oldest_tree_id": "mur_001",
   "trees": [
@@ -11,7 +11,7 @@
       "id": "mur_001",
       "name": "The Great Downy Oak of Murs",
       "species": "Downy Oak (Quercus pubescens)",
-      "age_estimate": "600 to 1,000 years, by a reader's estimate",
+      "age_estimate": "600 to 1,000 years, by a visitor's estimate",
       "age_basis": "source",
       "location": {
         "address": "Beside a lane in the fields outside Murs, Vaucluse",
@@ -19,7 +19,7 @@
         "longitude": 5.23972,
         "neighbourhood": "Murs"
       },
-      "story": "A reader sent us this downy oak from the countryside just outside Murs, a hill village on the edge of the Monts de Vaucluse, and put it at 600 to 1,000 years old with a trunk about six metres round.\n\nThose figures are theirs, not a measurement or a register we have seen, but the photographs explain why they think so. The trunk is a great grey column of cracked, scaly bark, flaring at the foot into knuckled roots that grip the bank like toes. At about head height it splits into three huge limbs, one of them reaching far out sideways over the verge, and above them the crown spreads into a broad dome much wider than it is tall, copper and gold in the November light.\n\nDowny oak, Quercus pubescens, is the oak of Provence's dry hills and truffle grounds. It keeps its dead leaves into winter, which is why the reader's tree is still clothed when the cherries and walnuts around it are bare. Old ones are often left standing alone at field edges, as this one is, beside a narrow lane with stone farmhouses on the slope behind.\n\nIf you know this tree's name or its story in the village, tell us here and we will add it. Walk under the outstretched limb to stand beside the trunk.",
+      "story": "A downy oak beside a narrow lane just outside Murs, a hill village on the edge of the Monts de Vaucluse. It is the oak of Provence's dry hills and truffle grounds, and it keeps its dead leaves into winter. A visitor puts it at about six metres round.",
       "how_to_recognise": "A lone, very wide oak on the verge of a narrow paved lane through the fields: a squat grey trunk on knuckled roots splitting into three great limbs, one reaching out over the verge, a flat stone lying at its foot.",
       "verified_sources": [
         "A reader's photographs and figures through the app, 2026-11-27, with the pin they placed beside a lane near Murs"
@@ -82,9 +82,9 @@
       ]
     }
   ],
-  "question_meta": "A huge downy oak beside a lane outside Murs in the Vaucluse, sent by a reader who puts it at 600 to 1,000 years: where it stands.",
+  "question_meta": "A huge downy oak beside a lane outside Murs in the Vaucluse, sent by a visitor who puts it at 600 to 1,000 years: where it stands.",
   "question_answer": "The Great Downy Oak of Murs stands on the verge of a narrow lane in the fields just outside Murs, in the Vaucluse. It can be seen from the lane at any time.",
-  "question_context": "A reader who sent us this tree from the fields just outside Murs, a hill village on the edge of the Monts de Vaucluse, puts it at 600 to 1,000 years old and its trunk at about six metres round. Neither figure comes from a register or a measurement we have seen, so they are the reader's own. Their photographs show a downy oak, Quercus pubescens, the oak of Provence's dry hills, standing alone on the verge of a narrow paved lane. The trunk is a squat grey column of cracked bark on knuckled roots, and at about head height it splits into three huge limbs, one of them reaching far out sideways over the verge. Above them the crown makes a dome much wider than it is tall, and because downy oaks keep their dead leaves into winter it was still copper and gold in late November, when the cherry trees around it were bare. Stone farmhouses stand on the slope behind. It stands beside a public lane, so it can be seen from the road at any time; we have not confirmed who owns the field.",
+  "question_context": "A visitor who sent us this tree from the fields just outside Murs, a hill village on the edge of the Monts de Vaucluse, puts it at 600 to 1,000 years old and its trunk at about six metres round. Neither figure comes from a register or a measurement we have seen, so they are the visitor's own. Their photographs show a downy oak, Quercus pubescens, the oak of Provence's dry hills, standing alone on the verge of a narrow paved lane. The trunk is a squat grey column of cracked bark on knuckled roots, and at about head height it splits into three huge limbs, one of them reaching far out sideways over the verge. Above them the crown makes a dome much wider than it is tall, and because downy oaks keep their dead leaves into winter it was still copper and gold in late November, when the cherry trees around it were bare. Stone farmhouses stand on the slope behind. It stands beside a public lane, so it can be seen from the road at any time; we have not confirmed who owns the field.",
   "faq": [
     {
       "q": "Can I visit The Great Downy Oak of Murs?",
@@ -92,7 +92,7 @@
     },
     {
       "q": "How old is the downy oak at Murs?",
-      "a": "The reader who sent it puts it at 600 to 1,000 years. We have no register or measured figure for it yet."
+      "a": "The visitor who sent it puts it at 600 to 1,000 years. We have no register or measured figure for it yet."
     },
     {
       "q": "When is the oak at Murs at its best?",

@@ -2,7 +2,7 @@
   "city": "Savernake Forest",
   "country": "United Kingdom",
   "status": "needs_curation",
-  "intro": "Savernake Forest is an old royal hunting forest just south-east of Marlborough in Wiltshire, privately owned for centuries and open to walkers. It is known for its ancient oaks, each with a name. A reader sent us two of them: the Big Belly Oak, the forest's oldest at about a thousand years, beside the A346, and the moss-green Brudenell Oak among the beeches.",
+  "intro": "Savernake Forest is an old royal hunting forest just south-east of Marlborough in Wiltshire, privately owned for centuries and open to walkers. It is known for its ancient oaks, each with a name. A visitor sent us two of them: the Big Belly Oak, the forest's oldest at about a thousand years, beside the A346, and the moss-green Brudenell Oak among the beeches.",
   "meta_description": "Two ancient oaks of Savernake Forest near Marlborough, Wiltshire: the thousand-year-old Big Belly Oak and the Brudenell Oak, with where to find them.",
   "hero_tree_id": "svk_001",
   "oldest_tree_id": "svk_001",
@@ -77,7 +77,7 @@
       "id": "svk_002",
       "name": "The Brudenell Oak",
       "species": "Pedunculate Oak (Quercus robur)",
-      "age_estimate": "about 410 years, by a reader's estimate",
+      "age_estimate": "about 410 years, by a visitor's estimate",
       "age_min": null,
       "age_max": null,
       "age_basis": "source",
@@ -87,7 +87,7 @@
         "latitude": 51.396557246383,
         "longitude": -1.69447305612424
       },
-      "story": "Savernake Forest is known for its ancient oaks, and many of them carry names on small green signs. This one is the Brudenell Oak, and a reader found it in November and sent us the photograph, the name sign standing in the fallen leaves at its foot.\n\nThe picture shows a tree that seems to open its arms. A short trunk, thick with moss from the roots up, divides at head height into two great limbs that lean apart like arms, and from them the crooked branches spread wide over the forest floor. In autumn the beeches around it turn gold and the oak's own leaves go brown, so the green of the moss is what you notice first.\n\nThe reader puts it at about 410 years. That is their figure; we have not found a measurement or a written record of its age, and we would like one. If you know it, or have measured the girth, tell us here and we will add it.\n\nThe Big Belly Oak, the forest's oldest, stands well under a kilometre to the south, so the two make a short walk together.",
+      "story": "One of the named oaks of Savernake Forest, with its name on a small sign at its foot. The Big Belly Oak, the forest's oldest, stands well under a kilometre to the south, so the two make a short walk together.",
       "how_to_recognise": "A massive moss-covered oak among beeches, its short trunk opening into two great spreading limbs, with a green sign in front reading Brudenell Oak.",
       "verified_sources": [],
       "found_by_reader": {
@@ -124,7 +124,7 @@
   ],
   "question_meta": "Two ancient oaks of Savernake Forest near Marlborough, Wiltshire: the thousand-year-old Big Belly Oak and the Brudenell Oak, with where to find them.",
   "question_answer": "The oldest tree in Savernake Forest is the Big Belly Oak, a sessile oak thought to be about 1,000 years old. It stands beside the A346 between Marlborough and Burbage.",
-  "question_context": "Savernake Forest, south-east of Marlborough in Wiltshire, is full of old oaks with names, and the oldest of them is the Big Belly Oak. It is thought to have started growing around the year 1000, so it would have been a young tree when William the Conqueror defeated King Harold in 1066. It is a sessile oak with a trunk about eleven metres round at chest height, hollow at the base and now held together by a steel band, and in 2002 it was named one of fifty Great British Trees for the Queen's Golden Jubilee. It grows right beside the A346 between Marlborough and Burbage, so it is easy to reach but needs care with the traffic. A reader who photographed it in November puts it at 1,100 years. The same reader sent us the Brudenell Oak, a massive moss-covered oak among beeches with its name on a green sign, which they put at about 410 years. Both are free to visit on foot, and the forest is open to walkers.",
+  "question_context": "Savernake Forest, south-east of Marlborough in Wiltshire, is full of old oaks with names, and the oldest of them is the Big Belly Oak. It is thought to have started growing around the year 1000, so it would have been a young tree when William the Conqueror defeated King Harold in 1066. It is a sessile oak with a trunk about eleven metres round at chest height, hollow at the base and now held together by a steel band, and in 2002 it was named one of fifty Great British Trees for the Queen's Golden Jubilee. It grows right beside the A346 between Marlborough and Burbage, so it is easy to reach but needs care with the traffic. A visitor who photographed it in November puts it at 1,100 years. The same visitor sent us the Brudenell Oak, a massive moss-covered oak among beeches with its name on a green sign, which they put at about 410 years. Both are free to visit on foot, and the forest is open to walkers.",
   "faq": [
     {
       "q": "Which is the oldest tree in Savernake Forest?",

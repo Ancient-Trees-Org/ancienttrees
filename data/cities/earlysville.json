@@ -2,8 +2,8 @@
   "city": "Earlysville",
   "country": "United States",
   "status": "needs_curation",
-  "intro": "Earlysville is a rural community in Albemarle County, Virginia, north of Charlottesville and close to the Charlottesville-Albemarle Airport. In a mown field beside Earlysville Road stands a lone oak whose crown is far wider than it is tall, marked on OpenStreetMap as the Airport Oak. A reader sent us its photograph and puts it at about 450 years old. We do not know who owns the field, so the page suggests looking from the road.",
-  "meta_description": "The Airport Oak by Earlysville Road, Virginia: a reader's photograph, where it stands and what is known about it.",
+  "intro": "Earlysville is a rural community in Albemarle County, Virginia, north of Charlottesville and close to the Charlottesville-Albemarle Airport. In a mown field beside Earlysville Road stands a lone oak whose crown is far wider than it is tall, marked on OpenStreetMap as the Airport Oak. A visitor sent us its photograph and puts it at about 450 years old. We do not know who owns the field, so the page suggests looking from the road.",
+  "meta_description": "The Airport Oak by Earlysville Road, Virginia: a visitor's photograph, where it stands and what is known about it.",
   "hero_tree_id": "ely_001",
   "oldest_tree_id": "ely_001",
   "trees": [
@@ -11,7 +11,7 @@
       "id": "ely_001",
       "name": "The Airport Oak of Earlysville",
       "species": "Oak (Quercus sp.)",
-      "age_estimate": "about 450 years, by a reader's estimate",
+      "age_estimate": "about 450 years, by a visitor's estimate",
       "age_min": null,
       "age_max": null,
       "age_basis": "source",
@@ -21,7 +21,7 @@
         "longitude": -78.4604887448675,
         "neighbourhood": "Earlysville Road"
       },
-      "story": "A reader sent this oak as the Earlysville Oak, a white oak they put at about 450 years old, standing in a field beside Earlysville Road, near the Charlottesville-Albemarle Airport in Virginia. On OpenStreetMap the same spot is marked as the Airport Oak.\n\nThe photograph shows the whole tree from across a mown field, and it is enormous. A short, broad trunk carries a crown that fills the sky, wider than it is tall, its lower limbs sweeping out almost level with the ground. The top of the crown has turned a deep red-brown while the lower branches are still green. Four people stand at the foot of the trunk and look small beside it, and two pickup trucks are parked under the edge of the crown.\n\nThe age is the reader's estimate, and we have no girth, height or register entry yet, so treat it as their figure. The leaves are too far off in the photograph to settle the species, so this page lists the tree as an oak and gives the reader's white oak beside it. If you have measured it, tell us here.\n\nWe do not know who owns the field. Look at the tree from the road.",
+      "story": "An oak in a field beside Earlysville Road, near the Charlottesville-Albemarle Airport in Virginia. OpenStreetMap calls it the Airport Oak, and a visitor knows it as the Earlysville Oak, a white oak. Look at it from the road.",
       "how_to_recognise": "A huge lone oak in a mown field by Earlysville Road, a short broad trunk under a crown far wider than it is tall, its lowest limbs sweeping out almost level with the grass.",
       "verified_sources": [],
       "found_by_reader": {
@@ -81,9 +81,9 @@
       ]
     }
   ],
-  "question_meta": "The Airport Oak by Earlysville Road, Virginia: a reader's photograph, where it stands and what is known about it.",
+  "question_meta": "The Airport Oak by Earlysville Road, Virginia: a visitor's photograph, where it stands and what is known about it.",
   "question_answer": "The Airport Oak of Earlysville stands at Earlysville Road, near Charlottesville-Albemarle Airport, Albemarle County, Virginia. Stands in an open mown field beside Earlysville Road. We do not know who owns the field, so look at it from the road unless a sign says otherwise.",
-  "question_context": "A reader sent this oak as the Earlysville Oak, a white oak they put at about 450 years old, standing in a field beside Earlysville Road, near the Charlottesville-Albemarle Airport in Virginia. On OpenStreetMap the same spot is marked as the Airport Oak. The photograph shows the whole tree from across a mown field, and it is enormous. A short, broad trunk carries a crown that fills the sky, wider than it is tall, its lower limbs sweeping out almost level with the ground. The top of the crown has turned a deep red-brown while the lower branches are still green. Four people stand at the foot of the trunk and look small beside it, and two pickup trucks are parked under the edge of the crown. The age is the reader's estimate, and we have no girth, height or register entry yet, so treat it as their figure. The leaves are too far off in the photograph to settle the species, so this page lists the tree as an oak and gives the reader's white oak beside it. If you have measured it, tell us here.",
+  "question_context": "A visitor sent this oak as the Earlysville Oak, a white oak they put at about 450 years old, standing in a field beside Earlysville Road, near the Charlottesville-Albemarle Airport in Virginia. On OpenStreetMap the same spot is marked as the Airport Oak. The photograph shows the whole tree from across a mown field, and it is enormous. A short, broad trunk carries a crown that fills the sky, wider than it is tall, its lower limbs sweeping out almost level with the ground. The top of the crown has turned a deep red-brown while the lower branches are still green. Four people stand at the foot of the trunk and look small beside it, and two pickup trucks are parked under the edge of the crown. The age is the visitor's estimate, and we have no girth, height or register entry yet, so treat it as their figure. The leaves are too far off in the photograph to settle the species, so this page lists the tree as an oak and gives the visitor's white oak beside it. If you have measured it, tell us here.",
   "faq": [
     {
       "q": "Can I visit The Airport Oak of Earlysville?",

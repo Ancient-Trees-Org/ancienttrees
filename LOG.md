@@ -22,6 +22,12 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - **Not used**: the council schedules of Wellington, Dunedin and Queenstown and the NZ Tree Register (permission needed), and Te Ara and Papers Past, which refuse automated reading.
 - What worked: named trees from OpenStreetMap, iNaturalist fixes and open photographs collected first, then short verify passes. About 840,000 tokens in subagents for 29 trees.
 
+## 2026-12-15 session: the first 100 of the remaining visitors' trees, short
+
+- **100 stories rewritten by the new rule** (DECISIONS 2026-12-15): the 100 most opened in the app over 60 days among visitors' trees whose story quotes nobody. Average 207 words to 53. Facts come from the old story only, nothing new was looked up. Eight translations (de, nl, it, pt) follow; "reader" became "visitor" in the fields of those trees and in their places' texts.
+- **Skipped on purpose**: 12 of the most opened because the old story does carry somebody's own words (lon_052, syd_008, lew_001, hth_001, cmn_002, ulv_002, mbs_001, ott_027, brk_001, pal_022, pin_001, pbo_001). They join the about 130 that wait until the people are asked whether their text may be a note.
+- Left: about 205 without a quote, in groups of about 100 after Hidde has looked at this one.
+
 ## 2026-12-15 session: the Perth ambassador answered, with three promises
 
 - Sent on Hidde's word ("Ja, verstuur"), his own text: the answer to feedback 2570, in the ambassador's thread. Draft: drafts/reply-reader-2570-2026-12-15.md.

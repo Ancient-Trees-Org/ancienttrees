@@ -2,15 +2,15 @@
   "city": "Midhurst",
   "country": "United Kingdom",
   "status": "needs_curation",
-  "intro": "Midhurst is a market town in West Sussex, inside the South Downs National Park, on the River Rother beside the ruins of Cowdray House. East of the ruins the parkland of Cowdray Park opens out, and on its grass, inside a split-rail fence, stands a broad old oak that a reader photographed in November 2026 and sent to us. The park's best-known tree, the hollow Queen Elizabeth Oak, stands about two kilometres to the north-east, near Lodsworth.",
-  "meta_description": "A broad old oak in Cowdray Park by Midhurst, West Sussex, sent by a reader: where it stands, what we know, and the Queen Elizabeth Oak nearby.",
-  "question_meta": "The broad old oak in Cowdray Park by Midhurst, West Sussex: about 400 years old by a reader's estimate, where it stands and how to find it.",
-  "question_answer": "Midhurst's oldest mapped tree is an oak on open parkland in Cowdray Park, east of the Cowdray ruins, which a reader puts at about 400 years old. No record we have found dates it.",
-  "question_context": "The oak stands on open grass in Cowdray Park, the estate parkland that runs east from the ruins of Cowdray House at Midhurst, inside the South Downs National Park. A split-rail wooden fence rings it, with a small notice on one rail. A reader photographed it in late November 2026, when the crown was nearly bare: a short, massive trunk that breaks low into great twisting limbs and spreads into a dome wider than the tree is tall. Their second photograph looks up the trunk, its grey bark in deep ridges, to an old broken stub in the fork. The reader records it as a sessile oak of about 400 years and 15 metres round; those figures are theirs, and we have not seen a measurement or a record that dates it. Cowdray Park's best-known tree, the hollow Queen Elizabeth Oak, which Wikipedia puts at 800 to 1,000 years, stands about two kilometres to the north-east near Lodsworth, so the two make a walk across the park. Keep to the public paths through the estate.",
+  "intro": "Midhurst is a market town in West Sussex, inside the South Downs National Park, on the River Rother beside the ruins of Cowdray House. East of the ruins the parkland of Cowdray Park opens out, and on its grass, inside a split-rail fence, stands a broad old oak that a visitor photographed in November 2026 and sent to us. The park's best-known tree, the hollow Queen Elizabeth Oak, stands about two kilometres to the north-east, near Lodsworth.",
+  "meta_description": "A broad old oak in Cowdray Park by Midhurst, West Sussex, sent by a visitor: where it stands, what we know, and the Queen Elizabeth Oak nearby.",
+  "question_meta": "The broad old oak in Cowdray Park by Midhurst, West Sussex: about 400 years old by a visitor's estimate, where it stands and how to find it.",
+  "question_answer": "Midhurst's oldest mapped tree is an oak on open parkland in Cowdray Park, east of the Cowdray ruins, which a visitor puts at about 400 years old. No record we have found dates it.",
+  "question_context": "The oak stands on open grass in Cowdray Park, the estate parkland that runs east from the ruins of Cowdray House at Midhurst, inside the South Downs National Park. A split-rail wooden fence rings it, with a small notice on one rail. A visitor photographed it in late November 2026, when the crown was nearly bare: a short, massive trunk that breaks low into great twisting limbs and spreads into a dome wider than the tree is tall. Their second photograph looks up the trunk, its grey bark in deep ridges, to an old broken stub in the fork. The visitor records it as a sessile oak of about 400 years and 15 metres round; those figures are theirs, and we have not seen a measurement or a record that dates it. Cowdray Park's best-known tree, the hollow Queen Elizabeth Oak, which Wikipedia puts at 800 to 1,000 years, stands about two kilometres to the north-east near Lodsworth, so the two make a walk across the park. Keep to the public paths through the estate.",
   "faq": [
     {
       "q": "How old is the oak in Cowdray Park by Midhurst?",
-      "a": "About 400 years by the estimate of the reader who sent it. We have found no record that dates it."
+      "a": "About 400 years by the estimate of the visitor who sent it. We have found no record that dates it."
     },
     {
       "q": "Where exactly does it stand?",
@@ -28,7 +28,7 @@
       "id": "mdh_001",
       "name": "The Fenced Oak of Cowdray Park",
       "species": "Oak (Quercus sp.)",
-      "age_estimate": "about 400 years, by a reader's estimate",
+      "age_estimate": "about 400 years, by a visitor's estimate",
       "age_min": null,
       "age_max": null,
       "age_basis": "source",
@@ -38,10 +38,10 @@
         "longitude": -0.723863036998286,
         "neighbourhood": "Cowdray Park"
       },
-      "story": "Cowdray Park, east of Midhurst, is known for one oak, the hollow Queen Elizabeth Oak, which this reader sent us a few days before. Then they crossed the park and stopped at this one.\n\nIt stands alone on open grass inside a ring of split-rail fence, and in the reader's photograph of late November it is nearly bare, the last brown leaves still caught in the crown. Where its famous neighbour has split open into a shell, this trunk is whole. A short, massive bole flares into the grass, then breaks low into great twisting limbs that spread into a dome wider than the tree is tall. A second photograph looks straight up the bark, which runs in deep grey ridges, to a broken stub and pale bare wood high in the fork where a limb once came away.\n\nThe reader records it as a sessile oak, about 400 years old and 15 metres round. Those are their figures, not a measurement we have seen, and a girth like that would make it bigger than the Queen Elizabeth Oak, so a second tape would be welcome. A small notice hangs on the fence, too small in the photograph to read. If you pass it, tell us what it says.\n\nWalk the fence round to the far side to see how far the lowest limbs reach.",
+      "story": "An oak inside a ring of split-rail fence in Cowdray Park, east of Midhurst. The park is best known for another oak, the hollow Queen Elizabeth Oak. A visitor knows this one as a sessile oak.",
       "how_to_recognise": "Alone on open parkland inside a round split-rail fence with a small white notice on one rail: a short, massive oak trunk breaking low into great twisting limbs under a broad dome of a crown.",
       "verified_sources": [],
-      "access": "On open parkland in Cowdray Park, east of the Cowdray ruins at Midhurst. The reader photographed it from the grass outside the wooden fence that rings it. We have not confirmed which public footpath passes closest; keep to the estate's paths.",
+      "access": "On open parkland in Cowdray Park, east of the Cowdray ruins at Midhurst. The visitor photographed it from the grass outside the wooden fence that rings it. We have not confirmed which public footpath passes closest; keep to the estate's paths.",
       "location_precision": "confirmed",
       "pin_source": {
         "kind": "reader GPS fix",

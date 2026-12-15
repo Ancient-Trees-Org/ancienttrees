@@ -2465,7 +2465,7 @@
       "id": "lon_050",
       "name": "The Bruce Castle Oak",
       "species": "Sessile Oak (Quercus petraea)",
-      "age_estimate": "about 450 to 500 years, by the council's and a reader's estimates",
+      "age_estimate": "about 450 to 500 years, by the council's and a visitor's estimates",
       "age_min": 450,
       "age_max": 500,
       "age_basis": "source",
@@ -2475,7 +2475,7 @@
         "longitude": -0.0727916666666667,
         "neighbourhood": "Tottenham, North London"
       },
-      "story": "Tottenham's oldest oak has had a hard few years. In November 2021 someone lit fires against its trunk three times in one week, and the council fenced it off while the Friends of Bruce Castle Park said it was already in a fragile state. Haringey Council believes the tree is about 500 years old, and in 2018 it came second in the Woodland Trust's England Tree of the Year.\n\nIt stands on the northern side of Bruce Castle Park, the green round the old manor house that is now Haringey's museum. The reader who sent us its photographs calls it the oldest oak in Tottenham and puts it at more than 450 years, and a local walk in 2023 said at least 450. Those are estimates from its character, not a ring count.\n\nTheir photographs show why people fight for it. The trunk is short and stout, and the great limbs leave it almost sideways, running out so long and so low that timber props now hold them up. In winter the whole crooked frame shows against the sky; in May it closes into one wide, low dome over a ring of wood chip. It is free to see, in a park open every day.",
+      "story": "Tottenham's oldest oak came second in England's Tree of the Year in 2018. In November 2021 somebody lit fires against its trunk three times in one week, and the council fenced it off. Haringey Council believes it is about 500 years old. It stands on the northern side of Bruce Castle Park, with props under its long, low limbs.",
       "how_to_recognise": "A short, stout oak whose huge low limbs reach out sideways and rest on timber props, inside a ring of wood chip on the northern side of Bruce Castle Park.",
       "verified_sources": [
         "https://www.haringey.gov.uk/leisure-parks-culture/parks-greenspaces/parks-facilities-haringey/bruce-castle-park",
@@ -2534,7 +2534,7 @@
       "id": "lon_051",
       "name": "The Master Oak",
       "species": "Pedunculate Oak (Quercus robur)",
-      "age_estimate": "at least 350 years by a local account, about 450 by a reader's estimate; legend says an acorn under Henry VIII",
+      "age_estimate": "at least 350 years by a local account, about 450 by a visitor's estimate; legend says an acorn under Henry VIII",
       "age_min": 350,
       "age_max": null,
       "age_basis": "source",
@@ -2544,7 +2544,7 @@
         "longitude": -0.332716,
         "neighbourhood": "Stanmore, Harrow"
       },
-      "story": "Two local writers call this the oldest tree in old Middlesex, and the board the Friends of Bentley Priory Nature Reserve put up beside it in 2014 says the same, adding that Henry VIII was very likely king when it was a tiny acorn. Nobody has counted its rings, and the board itself opens with \"Nobody knows the age of this ancient oak\". One of those writers says it is certainly 350 years old and may be much older, and the county's crown has a rival in the Minchenden Oak in Southgate, so take the title as Stanmore's claim rather than a settled fact.\n\nWhat has been measured is its girth. The Woodland Trust's Ancient Tree Inventory records the trunk at 7.28 metres round, taken at 0.9 metres above the ground, and lists it as an ancient pedunculate oak and a tree of national special interest. The board reads its shape as a pollard, cut back when young, probably for firewood. It also offers a theory that several acorns from a squirrel's forgotten stash grew together into this one great tree.\n\nIt stands in Bentley Priory Nature Reserve on the Stanmore side of Harrow, inside a ring of iron railings close to Summerhouse Lake. The same board says Walter Scott wrote his poem Marmion in 1807 in a summerhouse that once stood on the island in the lake, about seventy-five metres away.",
+      "story": "The board beside this oak calls it the oldest tree in old Middlesex and says Henry VIII was very likely king when it was an acorn. It also says: \"Nobody knows the age of this ancient oak\". The Woodland Trust's inventory records it at 7.28 metres round. It stands in Bentley Priory Nature Reserve in Stanmore, inside iron railings close to Summerhouse Lake, where Walter Scott is said to have written Marmion in 1807.",
       "how_to_recognise": "A huge pedunculate oak more than seven metres round, inside a ring of black iron railings near Summerhouse Lake in Bentley Priory Nature Reserve, with a board titled The Master Oak beside it.",
       "verified_sources": [
         "https://ati.woodlandtrust.org.uk/tree-search/tree?treeid=12849",
@@ -2840,7 +2840,7 @@
       "how_to_recognise": "Behind low black railings beside a path: a single dark, ridged trunk rising from a small lawn, a white house with an arched door on one side and a high brick wall on the other, and a crown that turns all gold in autumn.",
       "access": "Seen from the public path and pavement beside its railings; the lawn it stands on is fenced off.",
       "verified_sources": [],
-      "story": "A reader walking through Greenwich in November sent us this ginkgo, photographed from the path at its railings a few streets west of Greenwich Park, on a day when the whole crown had turned gold.\n\nIt is a big tree for a ginkgo in London. A single stout trunk, dark and ridged, rises from a lawn behind low black railings and divides into a tangle of limbs, and the crown above spreads wider than the white house beside it and climbs well clear of the brick walls around. In autumn every fan-shaped leaf turns the same butter yellow, and in the reader's photograph the grass beneath is already carpeted with them while the tree still holds the rest against a clear blue sky.\n\nGinkgos are known for letting their leaves go in a rush once they have turned, so the gold does not last long. We do not yet know who planted this one, or when, or how thick its trunk is. If you know its story, tell us here and we will add it.\n\nCome in late autumn and stand at the railings on the path side, where the low sun comes through the crown.",
+      "story": "A ginkgo a few streets west of Greenwich Park, on a lawn behind low railings beside a path. Ginkgos turn gold in late autumn and then drop their leaves in a rush, so the colour does not last long.",
       "found_by_reader": {
         "sighting_id": "c5a932e5-ab17-4e42-aa7b-e9367c26cb4f",
         "date": "2026-11-23"

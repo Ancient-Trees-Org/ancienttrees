@@ -2,8 +2,8 @@
   "city": "Gavardo",
   "country": "Italy",
   "status": "needs_curation",
-  "intro": "Gavardo is a small town in the province of Brescia, where the Chiese river leaves the Valle Sabbia a few kilometres west of Lake Garda. In Soseto, one of its hamlets, a reader found a weeping copper beech whose branches hang to the ground in a curtain of copper leaves, and sent it to us in late November. We know nothing yet of its age or size, and would like to.",
-  "meta_description": "A weeping copper beech in Soseto, Gavardo, near Lake Garda, sent by a reader: where it grows and what we know about it.",
+  "intro": "Gavardo is a small town in the province of Brescia, where the Chiese river leaves the Valle Sabbia a few kilometres west of Lake Garda. In Soseto, one of its hamlets, a visitor found a weeping copper beech whose branches hang to the ground in a curtain of copper leaves, and sent it to us in late November. We know nothing yet of its age or size, and would like to.",
+  "meta_description": "A weeping copper beech in Soseto, Gavardo, near Lake Garda, sent by a visitor: where it grows and what we know about it.",
   "hero_tree_id": "gav_001",
   "oldest_tree_id": "gav_001",
   "trees": [
@@ -17,10 +17,10 @@
         "longitude": 10.4193092445795,
         "neighbourhood": "Soseto"
       },
-      "story": "A reader walking near Via della Fratta in Soseto, a hamlet of Gavardo at the mouth of the Valle Sabbia, stopped in front of this tree in late November and sent it to us as a copper beech.\n\nWhat the photograph shows is less a tree than a wall. Its branches do not reach out, they hang: thin grey whips falling straight down from the crown in their hundreds, so close together that they make a curtain, and every one of them is still thick with leaves gone copper and rust in the autumn sun. Only in a few gaps can you make out the dark trunk standing inside. That hanging habit belongs to the weeping forms of the European beech, a tree gardeners have planted for its shape since the nineteenth century, and a weeping copper beech is the darkest and most dramatic of them.\n\nWe know nothing yet of its age, its size or who planted it. If you know this tree, tell us here and we will add what you know.\n\nGo in autumn, when the curtain turns copper, and look for the gap where you can step close to the trunk.",
+      "story": "A weeping copper beech near Via della Fratta in Soseto, a hamlet of Gavardo at the mouth of the Valle Sabbia. Its branches hang straight down in a curtain around the trunk. Gardeners have planted weeping beeches for their shape since the nineteenth century.",
       "how_to_recognise": "A beech whose branches hang straight down to the ground all round it like a curtain, copper-leaved in autumn, the trunk hidden inside.",
       "verified_sources": [],
-      "access": "The reader photographed it from close by, near Via della Fratta. We have not confirmed whether the ground it stands on is public; look from the lane if it is fenced.",
+      "access": "The visitor photographed it from close by, near Via della Fratta. We have not confirmed whether the ground it stands on is public; look from the lane if it is fenced.",
       "found_by_reader": {
         "sighting_id": "57e17314-5f84-45db-b4f7-88fbe5db4b51",
         "date": "2026-11-29"
@@ -67,9 +67,9 @@
       ]
     }
   ],
-  "question_meta": "A weeping copper beech in Soseto, Gavardo, near Lake Garda, sent by a reader: where it grows and what we know about it.",
+  "question_meta": "A weeping copper beech in Soseto, Gavardo, near Lake Garda, sent by a visitor: where it grows and what we know about it.",
   "question_answer": "The Copper Curtain of Soseto grows near Via della Fratta in Soseto, a hamlet of Gavardo in the province of Brescia. We have not confirmed whether the ground it stands on is public.",
-  "question_context": "A reader walking in Soseto, a hamlet of Gavardo at the mouth of the Valle Sabbia west of Lake Garda, sent us this tree in late November as a copper beech. Their photograph shows a weeping beech: thin grey branches hanging straight down from the crown in their hundreds, so close together that they form a curtain, every one still thick with leaves turned copper and rust in the autumn sun, the dark trunk only glimpsed inside. Weeping forms of the European beech have been planted for their shape since the nineteenth century, and the copper-leaved kind is the darkest of them. We have no age, girth or height for this tree, and no record of who planted it. The reader photographed it from close by, near Via della Fratta; we have not confirmed whether the ground is public, so look from the lane if it is fenced. Autumn, when the curtain turns copper, is the time to go.",
+  "question_context": "A visitor walking in Soseto, a hamlet of Gavardo at the mouth of the Valle Sabbia west of Lake Garda, sent us this tree in late November as a copper beech. Their photograph shows a weeping beech: thin grey branches hanging straight down from the crown in their hundreds, so close together that they form a curtain, every one still thick with leaves turned copper and rust in the autumn sun, the dark trunk only glimpsed inside. Weeping forms of the European beech have been planted for their shape since the nineteenth century, and the copper-leaved kind is the darkest of them. We have no age, girth or height for this tree, and no record of who planted it. The visitor photographed it from close by, near Via della Fratta; we have not confirmed whether the ground is public, so look from the lane if it is fenced. Autumn, when the curtain turns copper, is the time to go.",
   "faq": [
     {
       "q": "Where is the copper beech in Gavardo?",
@@ -77,11 +77,11 @@
     },
     {
       "q": "Can I visit The Copper Curtain of Soseto?",
-      "a": "A reader photographed it from close by. We have not confirmed whether the ground it stands on is public, so look from the lane if it is fenced."
+      "a": "A visitor photographed it from close by. We have not confirmed whether the ground it stands on is public, so look from the lane if it is fenced."
     },
     {
       "q": "When is the copper beech in Soseto at its best?",
-      "a": "In autumn, when its hanging curtain of leaves turns copper and rust, as in the reader's photograph from late November."
+      "a": "In autumn, when its hanging curtain of leaves turns copper and rust, as in the visitor's photograph from late November."
     }
   ]
 }

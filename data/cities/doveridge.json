@@ -2,7 +2,7 @@
   "city": "Doveridge",
   "country": "United Kingdom",
   "status": "needs_curation",
-  "intro": "Doveridge is a village in Derbyshire, and the churchyard of St Cuthbert's holds an old yew that a reader puts at about fourteen hundred years. A new oak frame carries the path under its lowest limbs, so that you walk beneath the twisting branches. A local legend says Robin Hood and Maid Marian were married under it. The reader sent it with a photograph of that frame.",
+  "intro": "Doveridge is a village in Derbyshire, and the churchyard of St Cuthbert's holds an old yew that a visitor puts at about fourteen hundred years. A new oak frame carries the path under its lowest limbs, so that you walk beneath the twisting branches. A local legend says Robin Hood and Maid Marian were married under it. The visitor sent it with a photograph of that frame.",
   "meta_description": "The Doveridge Yew: where it stands and what is known about it.",
   "hero_tree_id": "dvr_001",
   "oldest_tree_id": "dvr_001",
@@ -19,7 +19,7 @@
         "longitude": -1.83152166666667,
         "neighbourhood": "St Cuthbert's churchyard"
       },
-      "story": "A reader sent this yew as \"The Old Yew Tree, St Cuthberts\" and gave it an age of 1,400 years. It stands in the churchyard of St Cuthbert's at Doveridge in Derbyshire, and the photograph shows how the village looks after it, with a new oak frame carries the path under its lowest limbs, so that you walk beneath a roof of twisting red-brown branches, with the broad, fluted trunk standing just beyond the posts.\n\nWikipedia's page for Doveridge gives no age or girth for the tree. Its only mention is a legend that Robin Hood and Maid Marian were married under the old yew in the churchyard, and it says the church itself is more than nine centuries old. The 1,400 years is the reader's figure, and no ring count backs it, so treat it as an estimate.\n\nThe tree is in an open churchyard beside the path. Look for the timber frame over the gravel and the old gravestones leaning around the trunk. If you know its measurements or its history, tell us on this page.",
+      "story": "Legend says Robin Hood and Maid Marian were married under this yew. It stands in the churchyard of St Cuthbert's at Doveridge in Derbyshire, where the church is more than nine centuries old. An oak frame carries the path beneath its lowest limbs. A visitor gives its age as 1,400 years.",
       "how_to_recognise": "A broad fluted yew trunk with twisting branches, a new oak timber frame over the gravel path beneath it, gravestones around.",
       "verified_sources": [
         "https://en.wikipedia.org/wiki/Doveridge"
@@ -95,7 +95,7 @@
   ],
   "question_meta": "The Doveridge Yew: where it stands and what is known about it.",
   "question_answer": "The Doveridge Yew stands at St Cuthbert's Church, Doveridge, Derbyshire. In the churchyard of St Cuthbert's, seen from the path.",
-  "question_context": "A reader sent this yew as \"The Old Yew Tree, St Cuthberts\" and gave it an age of 1,400 years. It stands in the churchyard of St Cuthbert's at Doveridge in Derbyshire, and the photograph shows how the village looks after it, with a new oak frame carries the path under its lowest limbs, so that you walk beneath a roof of twisting red-brown branches, with the broad, fluted trunk standing just beyond the posts. Wikipedia's page for Doveridge gives no age or girth for the tree. Its only mention is a legend that Robin Hood and Maid Marian were married under the old yew in the churchyard, and it says the church itself is more than nine centuries old. The 1,400 years is the reader's figure, and no ring count backs it, so treat it as an estimate. The tree is in an open churchyard beside the path. Look for the timber frame over the gravel and the old gravestones leaning around the trunk. If you know its measurements or its history, tell us on this page.",
+  "question_context": "A visitor sent this yew as \"The Old Yew Tree, St Cuthberts\" and gave it an age of 1,400 years. It stands in the churchyard of St Cuthbert's at Doveridge in Derbyshire, and the photograph shows how the village looks after it, with a new oak frame carries the path under its lowest limbs, so that you walk beneath a roof of twisting red-brown branches, with the broad, fluted trunk standing just beyond the posts. Wikipedia's page for Doveridge gives no age or girth for the tree. Its only mention is a legend that Robin Hood and Maid Marian were married under the old yew in the churchyard, and it says the church itself is more than nine centuries old. The 1,400 years is the visitor's figure, and no ring count backs it, so treat it as an estimate. The tree is in an open churchyard beside the path. Look for the timber frame over the gravel and the old gravestones leaning around the trunk. If you know its measurements or its history, tell us on this page.",
   "faq": [
     {
       "q": "Can I visit The Doveridge Yew?",

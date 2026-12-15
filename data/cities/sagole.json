@@ -2,7 +2,7 @@
   "city": "Sagole",
   "country": "South Africa",
   "status": "needs_curation",
-  "intro": "Sagole is a village in the Vhembe district of Limpopo, in the far north of South Africa, east of Tshipise. Near it stands the Sagole Baobab, a Champion Tree and the largest baobab in the country, with a trunk almost eleven metres across and limbs as thick as tree trunks spreading over a bare earth yard. Its Venda names include Muri kunguluwa, the tree that roars. A reader sent us their photograph of it in leaf.",
+  "intro": "Sagole is a village in the Vhembe district of Limpopo, in the far north of South Africa, east of Tshipise. Near it stands the Sagole Baobab, a Champion Tree and the largest baobab in the country, with a trunk almost eleven metres across and limbs as thick as tree trunks spreading over a bare earth yard. Its Venda names include Muri kunguluwa, the tree that roars. A visitor sent us their photograph of it in leaf.",
   "meta_description": "The Sagole Baobab in Limpopo, South Africa's largest baobab: where it stands and how big it is.",
   "hero_tree_id": "sgl_001",
   "oldest_tree_id": "sgl_001",
@@ -11,7 +11,7 @@
       "id": "sgl_001",
       "name": "The Sagole Baobab",
       "species": "Baobab (Adansonia digitata)",
-      "age_estimate": "about 1,200 years, by a reader's estimate",
+      "age_estimate": "about 1,200 years, by a visitor's estimate",
       "age_min": null,
       "age_max": null,
       "age_basis": "source",
@@ -21,7 +21,7 @@
         "longitude": 30.6305002213201,
         "neighbourhood": "Sagole"
       },
-      "story": "The Sagole Baobab is the largest baobab in South Africa, a Champion Tree with a trunk 10.8 metres across and 32.89 metres round, according to Wikipedia. It stands east of Tshipise in the Vhembe district of Limpopo, near the village of Sagole, and its Venda names include Muri kunguluwa, the tree that roars. It became the stoutest tree in the country after two other large baobabs, at Glencoe and Sunland, collapsed in 2009 and 2016.\n\nA reader sent their photograph and marked the tree on the map about a kilometre from the point Wikipedia gives, with an age of about 1,200 years, which is their estimate. The photograph shows the tree in leaf, and it is less a trunk than a landscape. Grey limbs as thick as tree trunks leave the base and run out sideways, one of them bending down to rest near the ground before rising again, and the crown spreads over a bare earth yard. Two visitors stand beside that long, low limb and look small against it.\n\nWikipedia gives the tree 20.5 metres of height and a crown 38.2 metres across, and notes that mottled spinetails, a kind of swift, breed in it. It also records an entrance fee to see the tree.",
+      "story": "This is the largest baobab in South Africa, with a trunk 32.89 metres round. It took that place after two others, at Glencoe and Sunland, collapsed in 2009 and 2016. One of its Venda names, Muri kunguluwa, means the tree that roars. It stands near the village of Sagole in Limpopo, and there is an entrance fee.",
       "how_to_recognise": "A colossal spreading baobab with grey limbs as thick as trunks running out sideways from the base, one bending down to rest near the ground before rising again.",
       "verified_sources": [
         "https://en.wikipedia.org/wiki/Sagole_Baobab"
@@ -59,7 +59,7 @@
   ],
   "question_meta": "The Sagole Baobab in Limpopo, South Africa's largest baobab: where it stands and how big it is.",
   "question_answer": "The Sagole Baobab stands at Near Sagole, Mutale, Vhembe District, Limpopo. Wikipedia records an entrance fee to see the tree; a path leads to it across a bare earth yard.",
-  "question_context": "The Sagole Baobab is the largest baobab in South Africa, a Champion Tree with a trunk 10.8 metres across and 32.89 metres round, according to Wikipedia. It stands east of Tshipise in the Vhembe district of Limpopo, near the village of Sagole, and its Venda names include Muri kunguluwa, the tree that roars. It became the stoutest tree in the country after two other large baobabs, at Glencoe and Sunland, collapsed in 2009 and 2016. A reader sent their photograph and marked the tree on the map about a kilometre from the point Wikipedia gives, with an age of about 1,200 years, which is their estimate. The photograph shows the tree in leaf, and it is less a trunk than a landscape. Grey limbs as thick as tree trunks leave the base and run out sideways, one of them bending down to rest near the ground before rising again, and the crown spreads over a bare earth yard. Two visitors stand beside that long, low limb and look small against it.",
+  "question_context": "The Sagole Baobab is the largest baobab in South Africa, a Champion Tree with a trunk 10.8 metres across and 32.89 metres round, according to Wikipedia. It stands east of Tshipise in the Vhembe district of Limpopo, near the village of Sagole, and its Venda names include Muri kunguluwa, the tree that roars. It became the stoutest tree in the country after two other large baobabs, at Glencoe and Sunland, collapsed in 2009 and 2016. A visitor sent their photograph and marked the tree on the map about a kilometre from the point Wikipedia gives, with an age of about 1,200 years, which is their estimate. The photograph shows the tree in leaf, and it is less a trunk than a landscape. Grey limbs as thick as tree trunks leave the base and run out sideways, one of them bending down to rest near the ground before rising again, and the crown spreads over a bare earth yard. Two visitors stand beside that long, low limb and look small against it.",
   "faq": [
     {
       "q": "Can I visit The Sagole Baobab?",
