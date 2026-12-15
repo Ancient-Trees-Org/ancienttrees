@@ -314,8 +314,8 @@ class ButtonWalk {
                     // ONLY WHAT IS ON THE PAGE (2026-12-15): a lazy list makes its next row
                     // before it is scrolled to, and such a tile stands in this tree at 0,0 with
                     // its full size, placed nowhere. Discover's "More trees near you" in Cadiz
-                    // read as a dead tree-card most nights since 12-08; the tap fell on the
-                    // white beside another card. android.yml's walk on 320 dp showed the box.
+                    // read as a dead tree-card most nights since 12-08; the tap fell where no
+                    // tile is drawn. android.yml's walk on 320 dp showed the box.
                     nodes.filter { SemanticsProperties.Disabled !in it.config && it.boundsInRoot.width > 0f && it.layoutInfo.isPlaced }
                         .map { target(it) to it.boundsInWindow }
                 }

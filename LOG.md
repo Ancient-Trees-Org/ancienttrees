@@ -52,6 +52,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-16 session: Android's nightly "dead tree card" was the test, not the app
+
+- **GitHub's button walk (red most nights since 12-08) tapped a tile that was not on the page.** A lazy list makes its next row ahead; the walk read that tile at 0,0 and tapped where nothing is drawn (Discover in Cadiz, label Tavira). ButtonWalk now skips tiles that are placed nowhere, and a dead button names itself and its spot. Proven on GitHub on Discover and Discover in Cadiz, signed in. This is not the reader's dead tap (2557): that row stays open.
+- **The map's pin work starts from and returns to the main thread by name**, so the test clock is not carried onto another thread. The signed-out walk, which had died in Compose's slot table, passed after it (one run, so likely and not certain).
+- Known and not a layout fault: the spacing check's "1 right" on Discover compares the iPhone's trending rank 1 with a photo's heart count 1.
+- **Build 16 is still not released**: the Android release check runs on the Mac tonight, then the three walks by a session, then Hidde's Samsung.
+
 
 ## 2026-12-15 release check, iOS: ready, 26 of 26
 
