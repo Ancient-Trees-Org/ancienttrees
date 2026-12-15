@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-15 night run (19:12 UTC)
+
+- Rung 1: no reader waiting too long; 150 tree notes read, none on the closed list, marked seen. No photographs waiting.
+- Rung 2: the red "Build and deploy" was runs cancelled by newer pushes, not a failure. iOS app failing on schedule still needs a session. Open app bugs wait on builds 16 and later.
+- Write pass on the 15 READY leads (own research paused): 3 published as app-only (christchurch chc_011 and chc_012, new place waitangi wtg_001). The other 12 stay leads, each with a recheck note. Preflight 0 problems.
+
 <!-- archive-index -->
 
 **Older entries live in the archive**, moved by `scripts/archive_logs.py`, nothing deleted:
