@@ -349,6 +349,36 @@
    "agreed": null
   },
   {
+   "id": "sight:7f2e1555-bd1c-427f-bd62-f935e0f26870",
+   "seen": "2026-12-15",
+   "kind": "a tree sent from the app with a photograph",
+   "tree": "7F2E1555-BD1C-427F-BD62-F935E0F26870",
+   "city": "Copenhagen",
+   "species": null,
+   "photo": "out/sightings/7f2e1555-bd1c-427f-bd62-f935e0f26870.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "verdict": "publish",
+   "reason": "Photograph viewed: two big bare trees at the edge of a wood over a frosted meadow. Live as copenhagen/cop_064.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "tip:2549",
+   "seen": "2026-12-15",
+   "kind": "a tree sent from the app with a photograph",
+   "tree": "7F2E1555-BD1C-427F-BD62-F935E0F26870",
+   "city": "Copenhagen",
+   "species": null,
+   "photo": "out/sightings/7f2e1555-bd1c-427f-bd62-f935e0f26870.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "verdict": "publish",
+   "reason": "Photograph viewed: two big bare trees at the edge of a wood over a frosted meadow, location from the photograph itself. Live as copenhagen/cop_064, species unknown, pin confirmed.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "tip:2537",
    "seen": "2026-12-14",
    "kind": "a tip without a photograph",

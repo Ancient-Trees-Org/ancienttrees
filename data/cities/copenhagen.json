@@ -3204,6 +3204,51 @@
         "season_seen": "bare",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-12-11, through the app); viewed and approved on 2026-12-11: the whole bare oak from the shrubs at its foot to the top of its crown, a tall straight grey trunk with moss on its lower limbs, dividing high up into several long upright limbs under a tall, open crown of fine twigs, a cemetery path curving past on the left, beech in copper leaf at the left edge, dark conifers and evergreen shrubs around it, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
       }
+    },
+    {
+      "id": "cop_064",
+      "name": "The Pair at the Edge of the Wood",
+      "species": "Unknown species (broadleaf, to be confirmed)",
+      "location": {
+        "address": "Meadow edge beside a wood in Copenhagen (the pin is where the photograph was taken)",
+        "latitude": 55.64412,
+        "longitude": 12.51644,
+        "neighbourhood": "Copenhagen"
+      },
+      "story": "A reader sent us this pair of big trees from the edge of a meadow in Copenhagen. They stand a few strides apart in front of a wood, one spreading wide from a trunk that divides near the ground, the other taller and leaning on a trunk of several stems.",
+      "how_to_recognise": "Two large trees side by side where the open meadow meets the wood, the wide-crowned one on the left, the taller leaning one on the right.",
+      "verified_sources": [
+        "A reader's photograph of the trees, sent through the app on 2026-12-14."
+      ],
+      "access": "On open ground at the edge of a wood; we do not know whether a path passes it. Visit with respect for the land.",
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "7f2e1555-bd1c-427f-bd62-f935e0f26870",
+        "date": "2026-12-15",
+        "note": "The location the photograph itself carries."
+      },
+      "found_by_reader": {
+        "sighting_id": "7f2e1555-bd1c-427f-bd62-f935e0f26870",
+        "date": "2026-12-15"
+      },
+      "photo": {
+        "url": "https://ancienttrees.app/photos/cop_064-pair-at-the-edge-of-the-wood.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "frost on the meadow in the photograph; sent 2026-12-14",
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_a08f4af5b4315b49066afc94",
+        "sighting_id": "7f2e1555-bd1c-427f-bd62-f935e0f26870",
+        "note": "Photographed by a reader and sent through the app (2026-12-14); viewed and approved on 2026-12-15: two big bare broadleaf trees a few strides apart at the edge of a wood, the left one spreading wide from a trunk that divides near the ground, the right one taller with a leaning multi-stem trunk, frosted meadow in front, a disc golf basket and a dog, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "verify_notes": "2026-12-15 reader judge: sent by a reader through the app (sighting 7f2e1555-bd1c-427f-bd62-f935e0f26870, submission 2549), no name or note, location from the photograph. Photograph viewed: two big bare broadleaf trees a few strides apart at the edge of a wood, the left one spreading wide from a trunk that divides near the ground, the right one taller with a leaning multi-stem trunk, frosted meadow in front, a disc golf basket and a dog, overcast daylight, colour. Species not identifiable from a bare winter crown; no age or girth known. Nothing else invented."
     }
   ]
 }
