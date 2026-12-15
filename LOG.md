@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-15 reader judge: a third Wise Old Oak photograph, in the gallery
+
+- **Franklin, Tennessee, the Wise Old Oak (fwo_001)**: the same reader sent a third photograph, the whole tree in winter daylight from the creek side, crown, leaning trunk and root flare, with a person standing at its foot. Same tree (trunk, root flare, fern-covered limbs, creek). It went in the gallery behind the current lead, marked `people_subject` so it never leads over the tree-only shot and stays off the Feed (season_seen bare). Verdict recorded in data/judgements.json.
+- Nothing else waiting: no copyright notices, open reports, note checks, reader edits, unjudged feedback or unquoted mail words. The 33 sightings leads with no hold are still all the owner's own account (`mine`). `reader_backlog.py --unjudged` empty at start and end; preflight 0 problems, qa source and i18ncheck clean.
+
 ## 2026-12-15 reader judge: a second Wise Old Oak photograph leads
 
 - **Franklin, Tennessee, the Wise Old Oak (fwo_001)**: the reader who added it sent a second photograph from the app, a winter view from the creek side showing the whole spread of the crown. I checked it was the same tree (the leaning, ridged trunk, root flare, fern-covered limbs, creek). It now leads and the spring trunk shot moved to the gallery (season_seen bare). The photo's GPS moved the approximate pin 46 m toward the trail and the pin is now confirmed. That settles the earlier "nearer the trail than the pin" point from their mail. The photo-live mail went through sightings_publish.
