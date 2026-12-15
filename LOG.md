@@ -66,6 +66,7 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - The ten example trees have their new text, Toodyay's in the ambassador's own words; 69 placed notes now carry the day they were sent. Next, on Hidde's word: the Edit and Suggest an edit Description field (promised to the Perth ambassador by mail), then the other visitors' trees.
 - 58 more trees rewritten the same way: their stories quoted the very words that now stand under them as a note (Hidde on orc_001: "Deze heeft m nu op beide"). Five translations followed. pam_023 keeps its sourced story.
 - Translate under a note in another language (CONVENTIONS.md): website, iPhone and Android. Language detection checked on all 221 notes; Android translated rub_001's Italian note for real on the emulator. The apps carry it from their next build.
+- No minimum length any more: 41 of the 68 new texts cut to what is known (15 to 48 words, two translations with them); preflight, i18ncheck and the build accept 8 to 250 words.
 - The Perth 13/14 count (ESC-2026-12-15-a-reader-in-perth-sees-the-perth-tree-co): they use Android, and the map's count is the trees in view. Perth has 13; zoomed out far enough their Toodyay tree makes 14. Read from MapTab.kt, not reproduced on a phone.
 
 ## 2026-12-15 reader judge: the Lisbon date palm gets its first photograph

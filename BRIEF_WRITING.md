@@ -24,7 +24,10 @@ calibration standard). Do not read CLAUDE.md.
 
 ## The story
 
-40 to 80 words of fact (Hidde, 2026-12-15). Open with the thing somebody would
+Only what is known, however short, up to 80 words (Hidde, 2026-12-15: "we hoeven
+niks te gaan verzinnen"). One sentence is fine when that is all there is: "An oak
+among beeches in the Taunus woods, a few kilometres uphill from the Schlosspark of
+Bad Homburg." With a real fact, open with the thing somebody would
 tell a friend about this tree, then what it is, where it stands and how old.
 Never end on what is not known. No mood, no description of
 the photograph, no "stand here and look up". Go longer, up to 250, only when a

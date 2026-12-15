@@ -10,6 +10,8 @@ The Perth ambassador found her tree with "a description that wasn't in my words 
 
 Same day, after the first drafts: they open with the thing worth telling, never with species and street ("iets te droog"); an ambassador's own description is the story word for word; a placed note carries the day it was sent. The ten examples are live.
 
+That evening the minimum went too ("we hoeven niks te gaan verzinnen"): a text is only what is known, one sentence if that is all, and never a description of the photograph. 41 of the 68 rewritten trees were cut again for it.
+
 Not decided yet: rewriting the other stories already live, and a Description field in Suggest an edit, with the person who added the tree and the place's ambassador editing at once and everybody else pending (mockup shown 2026-12-15).
 
 ## 2026-12-14: a tree you added says "Pending" until we have looked
