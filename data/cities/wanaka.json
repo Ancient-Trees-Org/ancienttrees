@@ -1,0 +1,73 @@
+{
+  "city": "Wānaka",
+  "country": "New Zealand",
+  "status": "needs_curation",
+  "intro": "Wānaka is a lakeside town in Otago, on the South Island. In the shallows of Roys Bay, within reach of the centre, a single crack willow stands in the water. It is said to have grown from a fence post more than 70 years ago, and people know it as That Wānaka Tree, after the hashtag. You see it for free from the shore.",
+  "meta_description": "That Wānaka Tree is a willow standing alone in Lake Wānaka, said to have grown from a fence post. See it for free from the Roys Bay shore.",
+  "hero_tree_id": "wnk_001",
+  "oldest_tree_id": "wnk_001",
+  "question_meta": "Wānaka's most remarkable tree is the willow standing in the lake at Roys Bay, said to have grown from a fence post more than 70 years ago.",
+  "question_answer": "The most remarkable tree in Wānaka is That Wānaka Tree, a crack willow standing alone in the lake at Roys Bay. It is said to have grown from a fence post put in more than 70 years ago. You can see it for free from the public shore by the town.",
+  "question_context": "Willows root easily, and a fresh post pushed into wet ground can turn into a tree. That is how this one is said to have begun.\n\nIt is younger than most trees people cross the world for, and more fragile. It lost a branch to climbers in 2017, after which signs went up, and several more limbs to a saw in March 2020. Stay on the beach, keep off the roots and take your pictures from there. In late April the leaves turn yellow.\n\nThis willow is said to have started as a fence post. It went in more than 70 years ago, took root, and now stands alone in the water of Lake Wānaka. A picture of it won a New Zealand Geographic prize in 2014, and an Instagram hashtag gave it its name. A branch broke under climbing tourists in 2017, and one night in March 2020 somebody sawed off several limbs and left them on the shore.",
+  "faq": [
+    {
+      "q": "Can you climb That Wānaka Tree?",
+      "a": "No. A branch broke under climbers in 2017, and signs ask people to stay off. Keep your distance and do not stand on the roots."
+    },
+    {
+      "q": "Why does That Wānaka Tree stand in the water?",
+      "a": "It is said to have grown from a willow fence post put in at the lake more than 70 years ago. It is the only tree standing in the water there."
+    }
+  ],
+  "trees": [
+    {
+      "id": "wnk_001",
+      "name": "That Wānaka Tree",
+      "species": "Crack Willow (Salix fragilis)",
+      "age_estimate": "over 70 years",
+      "age_min": 70,
+      "location": {
+        "address": "Roys Bay lakefront, Lake Wānaka",
+        "latitude": -44.6985,
+        "longitude": 169.1175,
+        "neighbourhood": "Wānaka"
+      },
+      "story": "This willow is said to have started as a fence post. It went in more than 70 years ago, took root, and now stands alone in the water of Lake Wānaka. A picture of it won a New Zealand Geographic prize in 2014, and an Instagram hashtag gave it its name. A branch broke under climbing tourists in 2017, and one night in March 2020 somebody sawed off several limbs and left them on the shore.",
+      "how_to_recognise": "You can recognise it as the only tree standing in the water. It stands in the shallows of Roys Bay, just off the Wānaka lakefront.",
+      "verified_sources": [
+        "https://en.wikipedia.org/wiki/That_W%C4%81naka_Tree",
+        "https://www.discoverwildlife.com/trees/wanaka-tree-new-zealand",
+        "https://www.odt.co.nz/regions/wanaka/attack-wanaka-willow-slammed"
+      ],
+      "access": "Free, from the public shore of Roys Bay in Wānaka. Keep your distance, do not climb it or stand on its roots, and take your rubbish with you.",
+      "best_time": {
+        "months": [
+          4,
+          5
+        ],
+        "kind": "autumn colour",
+        "label": "late April and early May, when the willow turns yellow"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "iNaturalist GPS fix",
+        "ref": "415804451 (accuracy 2 m) and 414420794 (2 m); OSM node -44.6983546,169.1175644 within ~15 m",
+        "date": "2026-11-16"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Crack willow growing alone in Lake Wānaka, said to have grown from a willow fence post planted over 70 years ago by Tim Scur (Discover Wildlife); Notable-trees-register wording not used (off limits). Name comes from Instagram hashtag #ThatWanakaTree; Dennis Radermacher's photo won the NZ Geographic photo of the year 2014 (Wikipedia, Discover Wildlife). Damage: 2017 a branch broke after tourists climbed it, signs followed; 18 March 2020 several limbs were sawn off overnight and left on the shore (ODT 2020-03-18, Wikipedia). Lake Wanaka Tourism GM James Helmore deplored the attack (ODT). Age figures conflict across articles (at least 70 y per Discover Wildlife; other press 77-80 y); no girth/height in fetched pages. What sets it apart: it is the only tree standing in the water there. Alive: 12 iNaturalist observations Oct 2025 to Nov 2026.",
+      "age_max": null,
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/%22The_Tree%22_Lake_Wanaka._NZ_%2824202789152%29.jpg",
+        "license": "CC0",
+        "attribution": "Bernard Spragg. NZ from Christchurch, New Zealand, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:%22The_Tree%22_Lake_Wanaka._NZ_(24202789152).jpg",
+        "status": "approved",
+        "width": 4000,
+        "height": 2118,
+        "taken_month": 1,
+        "taken_month_basis": "the file page date, 2016-01-10"
+      }
+    }
+  ]
+}

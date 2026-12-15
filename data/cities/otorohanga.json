@@ -1,0 +1,60 @@
+{
+  "city": "Ōtorohanga",
+  "country": "New Zealand",
+  "status": "needs_curation",
+  "intro": "Ōtorohanga is a small town in the Waikato, on the North Island. On its edge, in a reserve named after it, stands Huipūtea, a kahikatea of about 300 years. It is remembered for a battle between Ngāti Maniapoto and Ngāpuhi in 1822. In August 2024 local people planted eight young kahikatea beneath it. Kahikatea is the tallest of New Zealand's native trees.",
+  "meta_description": "Huipūtea is a kahikatea of about 300 years on the edge of Ōtorohanga, Waikato, remembered for a battle between two iwi in 1822.",
+  "hero_tree_id": "oto_001",
+  "oldest_tree_id": "oto_001",
+  "question_meta": "The oldest known tree in Ōtorohanga is Huipūtea, a kahikatea of about 300 years. It stands in Huipūtea Reserve on the edge of the town.",
+  "question_answer": "The oldest known tree in Ōtorohanga is Huipūtea, a kahikatea that the district council puts at about 300 years old. It stands in Huipūtea Reserve, on the edge of the town.",
+  "question_context": "Kahikatea is New Zealand's tallest native tree and belongs to wet, low-lying ground. Most of the lowland forest it once formed has been turned into farmland, so an old one at the edge of a town is worth a stop in itself.\n\nThis one also carries a memory. Ngāti Maniapoto are the iwi of this district, and Ngāpuhi came from the far north. When the young trees went in around it in 2024, mana whenua, the people with authority over this land, planted them together with residents and the council.\n\nThis tree stands for a battle. Two iwi, Ngāti Maniapoto and Ngāpuhi, fought in 1822, and Huipūtea is kept as the living reminder of it. It is a kahikatea, the tallest of New Zealand's native trees, and the district council puts it at about 300 years old. That would have made it a tree of around a hundred when the battle took place.",
+  "faq": [
+    {
+      "q": "How old is Huipūtea?",
+      "a": "The district council gives about 300 years. That means the tree was already standing when the battle of 1822 was fought."
+    },
+    {
+      "q": "Where is Huipūtea?",
+      "a": "In Huipūtea Reserve, on the edge of Ōtorohanga in the Waikato."
+    }
+  ],
+  "trees": [
+    {
+      "id": "oto_001",
+      "name": "Huipūtea",
+      "species": "Kahikatea (Dacrycarpus dacrydioides)",
+      "age_estimate": "about 300 years",
+      "age_min": 250,
+      "age_max": 350,
+      "age_basis": "source",
+      "location": {
+        "address": "Huipūtea Reserve, on the edge of Ōtorohanga, Waikato",
+        "latitude": -38.1895796,
+        "longitude": 175.2117215,
+        "neighbourhood": "Ōtorohanga"
+      },
+      "story": "This tree stands for a battle. Two iwi, Ngāti Maniapoto and Ngāpuhi, fought in 1822, and Huipūtea is kept as the living reminder of it. It is a kahikatea, the tallest of New Zealand's native trees, and the district council puts it at about 300 years old. On 29 August 2024 mana whenua, residents and the council planted eight young kahikatea beneath it.",
+      "how_to_recognise": "You can recognise it as the one old kahikatea of the reserve, with eight young ones planted beneath it in 2024. It stands in Huipūtea Reserve, on the edge of Ōtorohanga.",
+      "verified_sources": [
+        "https://www.otodc.govt.nz/latest-news/all-news/article/307/a-day-of-renewal-at-huiputea-reserve (Ōtorohanga District Council, August 2024)",
+        "OpenStreetMap node 2605908056 (Huipūtea Historic Tree) and an iNaturalist observation at the trunk, 2022-04-06"
+      ],
+      "access": "It stands in Huipūtea Reserve, on the edge of Ōtorohanga. Ask the district council if you need its opening hours.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "OpenStreetMap node",
+        "ref": "2605908056; iNaturalist 110553953 stands 9 m away",
+        "date": "2022-04-06"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Council page read 2026-12-15: 'a 300 year old kahikatea tree', 'a living testament to a significant historical event', the 1822 battle between Ngāti Maniapoto and Ngāpuhi; on 29 August 2024 mana whenua, residents and the council planted eight kahikatea saplings beneath it. The wording on the battle came from a summary of the page, so keep it to: a battle between the two iwi in 1822. No girth or height found. Whether the reserve has any closing times is not stated.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

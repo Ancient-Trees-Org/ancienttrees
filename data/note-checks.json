@@ -964,6 +964,240 @@
    "outcome": "holds",
    "what": "already on the page: the plaque's age, the Tree Register, the Jubilee canopy and the top-five ranking are in the story",
    "closed": "2026-12-15"
+  },
+  "p_48cd024c76fcb12fe2d458cc|tgg_001": {
+   "tree_id": "tgg_001",
+   "city": "trephina-gorge",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-12-15T15:48:06.676256+00:00",
+   "flagged": "2026-12-15T16:01:29",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "Already on the page: the sign's height, age and largest-in-the-country title; the tallest claim and the Arrernte name stay in their note, no source for them.",
+   "closed": "2026-12-15"
+  },
+  "p_d7137f4f3088b38a72b82400|cns_001": {
+   "tree_id": "cns_001",
+   "city": "cairns",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-12-15T15:48:05.439666+00:00",
+   "flagged": "2026-12-15T16:01:29",
+   "status": "closed",
+   "outcome": "fixed",
+   "what": "Their girth, height and crown spread added to the story as theirs.",
+   "closed": "2026-12-15"
+  },
+  "p_e6900f5f21f44eff65ee679f|mcg_001": {
+   "tree_id": "mcg_001",
+   "city": "mcgregor",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-12-15T15:48:03.527096+00:00",
+   "flagged": "2026-12-15T16:01:29",
+   "status": "closed",
+   "outcome": "fixed",
+   "what": "Why it is called the Halfway Tree added to the story as theirs; the age was already on the page.",
+   "closed": "2026-12-15"
+  },
+  "p_d20c07c3bb18c7bfeadb2ddc|wfd_001": {
+   "tree_id": "wfd_001",
+   "city": "wallingford",
+   "kinds": [
+    "dead"
+   ],
+   "updated_at": "2026-12-15T15:48:00.911559+00:00",
+   "flagged": "2026-12-15T16:01:29",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "No doubt that it stands; the page already says it may be felled soon. Re-check after a felling report.",
+   "closed": "2026-12-15"
+  },
+  "p_65aaeff88f32f9e9c6a9c7fd|osl_006": {
+   "tree_id": "osl_006",
+   "city": "oslo",
+   "kinds": [
+    "dead"
+   ],
+   "updated_at": "2026-12-15T15:48:00.030407+00:00",
+   "flagged": "2026-12-15T16:01:29",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "No doubt in it: the note says the fallen willow is alive, which the page says.",
+   "closed": "2026-12-15"
+  },
+  "p_cdc28055a82c5ea92ef49afc|cma_002": {
+   "tree_id": "cma_002",
+   "city": "chatenay-malabry",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-12-15T15:47:59.773287+00:00",
+   "flagged": "2026-12-15T16:01:29",
+   "status": "closed",
+   "outcome": "fixed",
+   "what": "The 1999 storm loss, also on the park's label, added to the story.",
+   "closed": "2026-12-15"
+  },
+  "p_8ee7625f534ac175ae1c0c68|hrn_002": {
+   "tree_id": "hrn_002",
+   "city": "horn-bremen",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-12-15T15:47:59.086418+00:00",
+   "flagged": "2026-12-15T16:01:29",
+   "status": "closed",
+   "outcome": "fixed",
+   "what": "Added that it is one of the oldest oaks in Bremen, as the plaque also says.",
+   "closed": "2026-12-15"
+  },
+  "p_b940ea18aaf6152172df1c2f|tew_001": {
+   "tree_id": "tew_001",
+   "city": "tewkesbury",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-12-15T15:47:58.679264+00:00",
+   "flagged": "2026-12-15T16:01:29",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "Praise, no doubt; the girth it implies is already on the page as a visitor's.",
+   "closed": "2026-12-15"
+  },
+  "p_216cd518521fbdf73dfba32c|dtr_001": {
+   "tree_id": "dtr_001",
+   "city": "daintree",
+   "kinds": [
+    "dead"
+   ],
+   "updated_at": "2026-12-15T15:47:55.030844+00:00",
+   "flagged": "2026-12-15T16:01:29",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "No doubt about the fig: the lost host tree is already in the story.",
+   "closed": "2026-12-15"
+  },
+  "p_3e4f572d6989a515e5b7dacd|rsf_001": {
+   "tree_id": "rsf_001",
+   "city": "raesfeld",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-12-15T15:47:53.770695+00:00",
+   "flagged": "2026-12-15T16:01:29",
+   "status": "closed",
+   "outcome": "fixed",
+   "what": "Its 2021 naming as a national heritage tree added from the sourced article; the court tree fact already in the story.",
+   "closed": "2026-12-15"
+  },
+  "p_a319dde81175eb8e4af7318f|jls_001": {
+   "tree_id": "jls_001",
+   "city": "jelasnica",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-12-15T15:47:52.687827+00:00",
+   "flagged": "2026-12-15T16:01:29",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "Already on the page: the age as a visitor's; protection status left in their note.",
+   "closed": "2026-12-15"
+  },
+  "p_85c2d43904a9511a0351ab47|ess_001": {
+   "tree_id": "ess_001",
+   "city": "essaouira",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-12-15T15:47:52.531843+00:00",
+   "flagged": "2026-12-15T16:01:29",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "Age already on the page; the oldest in Morocco claim has no source and stays in their note.",
+   "closed": "2026-12-15"
+  },
+  "p_cc5f6af96d4dfa465449b1c3|mbs_001": {
+   "tree_id": "mbs_001",
+   "city": "mbissel",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-12-15T15:47:51.983979+00:00",
+   "flagged": "2026-12-15T16:01:29",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "The largest in Senegal claim has no source and stays in their note; nothing else to add.",
+   "closed": "2026-12-15"
+  },
+  "p_9cc31350702533ff4614483d|wdd_001": {
+   "tree_id": "wdd_001",
+   "city": "woodside",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-12-15T15:47:51.590689+00:00",
+   "flagged": "2026-12-15T16:01:29",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "Already on the page: age over 1800 years and 13.4 m girth.",
+   "closed": "2026-12-15"
+  },
+  "p_48178e92fdea8f66a594fb70|mdb_001": {
+   "tree_id": "mdb_001",
+   "city": "maidstone",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-12-15T15:47:51.190345+00:00",
+   "flagged": "2026-12-15T16:01:29",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "Already on the page: age and girth as a visitor's.",
+   "closed": "2026-12-15"
+  },
+  "p_9f7b25dda38d08dabcad19bf|ots_001": {
+   "tree_id": "ots_001",
+   "city": "otsu",
+   "kinds": [
+    "species"
+   ],
+   "updated_at": "2026-12-15T15:47:48.87451+00:00",
+   "flagged": "2026-12-15T16:01:29",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "No doubt about the species; a single not-large remark, the setting is the reason the tree is on the page. One signal only.",
+   "closed": "2026-12-15"
+  },
+  "p_5b3aac020b64250d61a4e162|lon_050": {
+   "tree_id": "lon_050",
+   "city": "london",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-12-15T15:47:48.639776+00:00",
+   "flagged": "2026-12-15T16:01:29",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "Already on the page: Tottenham's oldest oak opens the story.",
+   "closed": "2026-12-15"
+  },
+  "p_1ca91d2bab15f40502a64368|par_034": {
+   "tree_id": "par_034",
+   "city": "paris",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-12-15T15:47:48.022936+00:00",
+   "flagged": "2026-12-15T16:01:29",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "Already on the page: the reader's age, reasoned from the park's opening.",
+   "closed": "2026-12-15"
   }
  }
 }

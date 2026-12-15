@@ -1,0 +1,233 @@
+{
+  "akl_006": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/156187173/large.jpeg",
+    "license": "CC BY 4.0",
+    "attribution": "Andrea Gantzer, via iNaturalist",
+    "attribution_url": "https://www.inaturalist.org/observations/94173033",
+    "status": "approved",
+    "width": 1024,
+    "height": 681,
+    "taken_month": 9,
+    "taken_month_basis": "the observation's date, 2019-09-14"
+  },
+  "akl_007": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180242984/large.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Samuel Brown, via iNaturalist",
+    "attribution_url": "https://www.inaturalist.org/observations/107195539",
+    "status": "approved",
+    "width": 768,
+    "height": 1024,
+    "taken_month": 2,
+    "taken_month_basis": "the observation's date, 2022-02-06"
+  },
+  "chc_007": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/270639791/large.jpg",
+    "license": "CC0",
+    "attribution": "Katrina Muir, via iNaturalist",
+    "attribution_url": "https://www.inaturalist.org/observations/156508459",
+    "status": "approved",
+    "width": 768,
+    "height": 1024,
+    "taken_month": 4,
+    "taken_month_basis": "the observation's date, 2023-04-25"
+  },
+  "chc_008": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/270638145/large.jpg",
+    "license": "CC0",
+    "attribution": "Katrina Muir, via iNaturalist",
+    "attribution_url": "https://www.inaturalist.org/observations/156507411",
+    "status": "approved",
+    "width": 768,
+    "height": 1024,
+    "taken_month": 4,
+    "taken_month_basis": "the observation's date, 2023-04-25"
+  },
+  "chc_009": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/499816994/large.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Jon Sullivan, via iNaturalist",
+    "attribution_url": "https://www.inaturalist.org/observations/278363835",
+    "status": "approved",
+    "width": 683,
+    "height": 1024,
+    "taken_month": 4,
+    "taken_month_basis": "the observation's date, 2025-04-28"
+  },
+  "akr_002": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/309594084/large.jpg",
+    "license": "CC0",
+    "attribution": "mikoikoi, via iNaturalist",
+    "attribution_url": "https://www.inaturalist.org/observations/177963701",
+    "status": "approved",
+    "width": 768,
+    "height": 1024,
+    "taken_month": 8,
+    "taken_month_basis": "the observation's date, 2023-08-12"
+  },
+  "sqk_002": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244308939/large.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Richard Littauer, via iNaturalist",
+    "attribution_url": "https://www.inaturalist.org/observations/142496932",
+    "status": "approved",
+    "width": 768,
+    "height": 1024,
+    "taken_month": 11,
+    "taken_month_basis": "the observation's date, 2022-11-20"
+  },
+  "kti_002": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/607120729/large.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Hayden Jones, via iNaturalist",
+    "attribution_url": "https://www.inaturalist.org/observations/334331031",
+    "status": "approved",
+    "width": 769,
+    "height": 1024,
+    "taken_month": 12,
+    "taken_month_basis": "the observation's date, 2025-12-30"
+  },
+  "wlg_001": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/73708283/large.jpeg",
+    "license": "CC BY 4.0",
+    "attribution": "Doug Miller, via iNaturalist",
+    "attribution_url": "https://www.inaturalist.org/observations/46471447",
+    "status": "approved",
+    "width": 1024,
+    "height": 768,
+    "taken_month": 5,
+    "taken_month_basis": "the observation's date, 2020-05-13"
+  },
+  "rsl_001": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/466661647/large.jpeg",
+    "license": "CC BY 4.0",
+    "attribution": "John Lyden, via iNaturalist",
+    "attribution_url": "https://www.inaturalist.org/observations/259913751",
+    "status": "approved",
+    "width": 768,
+    "height": 1024,
+    "taken_month": 1,
+    "taken_month_basis": "the observation's date, 2025-01-29"
+  },
+  "mmt_001": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245231760/large.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Richard Littauer, via iNaturalist",
+    "attribution_url": "https://www.inaturalist.org/observations/143000984",
+    "status": "approved",
+    "width": 1024,
+    "height": 768,
+    "taken_month": 11,
+    "taken_month_basis": "the observation's date, 2022-11-23"
+  },
+  "plf_001": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/315995468/large.jpeg",
+    "license": "CC0",
+    "attribution": "mikoikoi, via iNaturalist",
+    "attribution_url": "https://www.inaturalist.org/observations/181329486",
+    "status": "approved",
+    "width": 576,
+    "height": 1024,
+    "taken_month": 9,
+    "taken_month_basis": "the observation's date, 2023-09-01"
+  },
+  "krm_001": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/462591651/large.jpeg",
+    "license": "CC BY 4.0",
+    "attribution": "Mike Bowie, via iNaturalist",
+    "attribution_url": "https://www.inaturalist.org/observations/257869103",
+    "status": "approved",
+    "width": 768,
+    "height": 1024,
+    "taken_month": 1,
+    "taken_month_basis": "the observation's date, 2025-01-08"
+  },
+  "dnd_001": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/333919209/large.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Cindy Bell, via iNaturalist",
+    "attribution_url": "https://www.inaturalist.org/observations/190476095",
+    "status": "approved",
+    "width": 768,
+    "height": 1024,
+    "taken_month": 11,
+    "taken_month_basis": "the observation's date, 2023-11-09"
+  },
+  "dnd_002": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2735334/large.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Steve Kerr, via iNaturalist",
+    "attribution_url": "https://www.inaturalist.org/observations/2449275",
+    "status": "approved",
+    "width": 768,
+    "height": 1024,
+    "taken_month": 12,
+    "taken_month_basis": "the observation's date, 2015-12-04"
+  },
+  "wai_003": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Four_Sisters_kauri_tree_trunks.jpg",
+    "license": "Public domain",
+    "attribution": "Pseudopanax at English Wikipedia, via Wikimedia Commons",
+    "attribution_url": "https://commons.wikimedia.org/wiki/File:Four_Sisters_kauri_tree_trunks.jpg",
+    "status": "approved",
+    "width": 3264,
+    "height": 4500,
+    "taken_month": 1,
+    "taken_month_basis": "the file page date, 2018-01-19"
+  },
+  "phi_001": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Pahi_Moreton_Bay_fig.jpg",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Mike Dickison (@adzebill), via Wikimedia Commons",
+    "attribution_url": "https://commons.wikimedia.org/wiki/File:Pahi_Moreton_Bay_fig.jpg",
+    "status": "approved",
+    "width": 4005,
+    "height": 1694,
+    "taken_month": 9,
+    "taken_month_basis": "the file page date, 2018-09-28"
+  },
+  "pfp_001": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Pouakani%2C_the_famous_giant_t%C5%8Dtara.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Oscar Dove, via Wikimedia Commons",
+    "attribution_url": "https://commons.wikimedia.org/wiki/File:Pouakani,_the_famous_giant_t%C5%8Dtara.jpg",
+    "status": "approved",
+    "width": 1538,
+    "height": 2048,
+    "taken_month": 2,
+    "taken_month_basis": "the file page date, 2023-02-11"
+  },
+  "kke_001": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/NZ.oldest.fruit.tree.JPG",
+    "license": "Public domain",
+    "attribution": "Kaiwhakahaere, via Wikimedia Commons",
+    "attribution_url": "https://commons.wikimedia.org/wiki/File:NZ.oldest.fruit.tree.JPG",
+    "status": "approved",
+    "width": 567,
+    "height": 756,
+    "taken_month": 3,
+    "taken_month_basis": "the file page date, 2009-03-17"
+  },
+  "wnk_001": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/%22The_Tree%22_Lake_Wanaka._NZ_%2824202789152%29.jpg",
+    "license": "CC0",
+    "attribution": "Bernard Spragg. NZ from Christchurch, New Zealand, via Wikimedia Commons",
+    "attribution_url": "https://commons.wikimedia.org/wiki/File:%22The_Tree%22_Lake_Wanaka._NZ_(24202789152).jpg",
+    "status": "approved",
+    "width": 4000,
+    "height": 2118,
+    "taken_month": 1,
+    "taken_month_basis": "the file page date, 2016-01-10"
+  },
+  "hln_001": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Blue_Gum_tree_in_Havelock_North_Village_Green.jpg",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Jakob (TheLoyalOrder), via Wikimedia Commons",
+    "attribution_url": "https://commons.wikimedia.org/wiki/File:Blue_Gum_tree_in_Havelock_North_Village_Green.jpg",
+    "status": "approved",
+    "width": 3072,
+    "height": 4096,
+    "taken_month": 7,
+    "taken_month_basis": "the file page date, 2024-07-02"
+  }
+}

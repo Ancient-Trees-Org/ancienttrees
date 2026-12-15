@@ -1,0 +1,153 @@
+[
+ {
+  "id": "",
+  "name": "Ratanui",
+  "species": "Northern Rata (Metrosideros robusta)",
+  "age_estimate": "roughly 500 to 1,000 years",
+  "age_min": 500,
+  "age_max": 1000,
+  "girth_cm": 1186,
+  "height_m": 43,
+  "location": {
+   "address": "Bushy Park Tarapuruhi, Kai Iwi, near Whanganui",
+   "latitude": -39.79829,
+   "longitude": 174.9279,
+   "neighbourhood": "Bushy Park Tarapuruhi"
+  },
+  "verified_sources": [
+   "https://www.whanganui.govt.nz/Services-and-Amenities/Parks-and-Reserves/Find-a-Park/Bushy-Park-Tarapuruhi",
+   "https://en.wikipedia.org/wiki/Bushy_Park_(New_Zealand)",
+   "https://rankers.co.nz/experiences/421-Bushy_Park_Tarapuruhi",
+   "https://www.nzherald.co.nz/whanganui-chronicle/news/springtime-at-whanganuis-bushy-park-tarapuruhi-sights-and-sounds-of-the-forest-with-tea-on-the-verandah/HIZ2AB7L5FDKTFDAB6DTAODK3I"
+  ],
+  "official_register": null,
+  "access": "Free (koha welcome); forest sanctuary open daylight hours per Whanganui District Council, 8am-8pm per bushypark.nz via search summary (not fetched, JS page); no dogs; homestead Wed-Sun 10-4 or by appointment. Sanctuary about 25 min north of Whanganui. Walk time to the tree not stated by any fetched source.",
+  "location_precision": "confirmed",
+  "curation_status": "ai_generated",
+  "place": "Whanganui (Bushy Park Tarapuruhi)",
+  "inat_ids": [
+   289771573,
+   144281308,
+   73882957,
+   367299102,
+   68541410
+  ],
+  "pin_source": {
+   "kind": "iNaturalist GPS fix",
+   "ref": "observation 289771573 (accuracy 4 m, large fluted trunk photo); 144281308 (1 m, 2022); 73882957 desc 'Giant rata Ratanui' (2021); 367299102 (13 m, 2026-06-01)",
+   "date": "2025-06-15"
+  },
+  "verify_notes": "Largest northern rata in the North Island (Wikipedia, rankers: 'largest known rata in New Zealand'; Whanganui council says largest rata in the southern hemisphere, a claim only they make). Height 43 m (Wikipedia and rankers 43.10 m); girth over 11 m (Wikipedia), 11.86 m with trunk diameter 3.77 m (rankers.co.nz, a listing site). Age: council 500-1,000 yr, Wikipedia about 1,000, Chronicle article a '500-year-old rata'; rankers says unknown. Rata probably germinated in the fork of a host tree (possibly rimu), roots enveloped and replaced it; base is a mass of coalesced roots (an iNaturalist note says it started as an epiphyte 3-4 m above present ground). Possums badly damaged it before the predator-exclusion fence. Bushy Park was bequeathed to Forest & Bird by farmer Frank Moore in 1962; run by a volunteer trust. Pin: iNaturalist fixes cluster at -39.7983,174.9279 (4 independent observations 2021-2026, 1-13 m, one named Ratanui in description). A separate 2021 fix (accuracy 20 m, 'on ratanui') lies about 170 m WNW at -39.79723,174.92642 and 2022 obs of 'Ratanui Track' at -39.7967,174.9286: the single 20 m fix is the outlier; tree looks huge and fluted in the 2025 photo. Alive: observations of the rata in forest here 2026-06-01. No OSM node found (Overpass blocked). Hours conflict: council daylight hours vs 8am-8pm. Pets not allowed. 3.4 km metalled tracks; Twin Ponga track wheelchair accessible. Tell-apart: other rata live on the same tracks (observations of other robusta nearby), the giant one is the one with the multi-metre buttressed trunk."
+ },
+ {
+  "id": "",
+  "name": "A'Deane's Bush Totara",
+  "species": "Tōtara (Podocarpus totara)",
+  "age_estimate": "roughly 600 years (unconfirmed)",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 880,
+  "height_m": 33.7,
+  "location": {
+   "address": "A'Deanes Bush Scenic Reserve, Makaretu Road, near Ongaonga, Central Hawke's Bay",
+   "latitude": -39.9305784,
+   "longitude": 176.3008489,
+   "neighbourhood": "Ongaonga"
+  },
+  "verified_sources": [
+   "https://www.doc.govt.nz/parks-and-recreation/places-to-go/hawkes-bay/places/adeanes-bush-and-monckton-scenic-reserves/things-to-do/adeanes-bush-walk/",
+   "https://www.rankers.co.nz/experiences/10292-A_Deane_s_Bush_Walk",
+   "https://www.nzherald.co.nz/the-country/news/friends-of-adeanes-bush-celebrate-ten-years/BLDY72WOCXVRD2RDYLOX4SZZXM",
+   "https://www.nzherald.co.nz/hawkes-bay-today/news/author-philip-simpson-says-totara-a-unique-taonga/2CUMSVFECJK4NL7HOJZ5IPNOC4"
+  ],
+  "official_register": null,
+  "access": "Free, DOC scenic reserve. Signposted from SH50 along Makaretu Road; after 4.6 km an overgrown grass vehicle track on the right leads to a small parking area by a fence (rankers.co.nz). Loop about 1 km return, about 30 min; tree is about halfway round, left fork. DOC page lists no closure or alert; dogs not stated.",
+  "location_precision": "confirmed",
+  "curation_status": "ai_generated",
+  "place": "Ongaonga, Central Hawke's Bay",
+  "inat_ids": [
+   412373842,
+   320601745,
+   258706387,
+   17485169
+  ],
+  "pin_source": {
+   "kind": "OpenStreetMap node",
+   "ref": "node at -39.9305784,176.3008489 (girth 8.8 m, height 33.7 m per OSM tags as given in brief); iNaturalist fixes within 15 m, e.g. 412373842",
+   "date": "2026-11-01"
+  },
+  "verify_notes": "DOC: about 34 m high, 'takes at least 7 people to encircle its trunk with their arms', the focal point of the track starting at the reserve entrance. DOC calls it a 'survivor' (via Hawke's Bay Today interview with Philip Simpson, author of Totara: A Natural and Cultural History; the 600-year age and 'enormous' come from the interviewer, not DOC or Simpson). Hawke's Bay Today: 34 m, 'one of the largest in the country'. Girth conflict: OSM 8.8 m; rankers.co.nz says girth 2.65 m (almost certainly a diameter; 2.65 m x pi = 8.3 m, consistent with OSM and with seven people hugging it). Height 33.7 m, clean bole 14.7 m (rankers). Age 600 yr is unsourced estimate; an iNaturalist note (2026-11-01) also says 600 yo (est). Alive: iNaturalist observation 2026-11-01. Reserve: 38.5-40 ha remnant of logged forest on a flat river terrace, mataI and kahikatea dominated; Friends of A'Deane's Bush (John and Jay Benton) restoring since 2007 with DOC; long-tailed bats, kereru, tui, reintroduced rifleman. Big totara 'kauriesque proportions' (rankers). Only one giant totara on the loop, near the centre of the reserve."
+ },
+ {
+  "id": "",
+  "name": "The Ancient Pūriri of Brooklands",
+  "species": "Pūriri (Vitex lucens)",
+  "age_estimate": "said to be about 2,000 years",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": null,
+  "height_m": 23,
+  "location": {
+   "address": "Brooklands bush reserve, Pukekura Park, New Plymouth",
+   "latitude": -39.0715,
+   "longitude": 174.08568,
+   "neighbourhood": "Brooklands, New Plymouth"
+  },
+  "verified_sources": [
+   "https://www.npdc.govt.nz/council/news/2026/july/help-pukekura-park-s-puriri-branch-into-fame-vote-for-it-as-tree-of-the-year/",
+   "https://taranaki.co.nz/explore/listing/pukekura-park-and-brooklands",
+   "https://waateanews.com/?p=163687",
+   "https://www.rnz.co.nz/news/national/434109/watchdog-fears-for-ancient-new-plymouth-trees"
+  ],
+  "official_register": null,
+  "access": "Free. Public park, open 8:30am-4pm daily except Christmas Day, until 8pm in daylight saving (taranaki.co.nz listing; no entry fee mentioned; Brooklands Zoo next door is free). Taranaki listing calls the tree 'easy to find'.",
+  "location_precision": "confirmed",
+  "curation_status": "ai_generated",
+  "place": "New Plymouth (Pukekura Park / Brooklands)",
+  "inat_ids": [
+   393746047,
+   393746497,
+   393746402,
+   337143174
+  ],
+  "pin_source": {
+   "kind": "iNaturalist GPS fix",
+   "ref": "observation 393746047 (description 'Roughly 2000 years old.') with 393746497 and 393746402 within 12 m; 337143174 accuracy 3 m at -39.07152,174.08575",
+   "date": "2026-08-21"
+  },
+  "verify_notes": "Alive: iNaturalist observations 2026-08-21, and NPDC/Notable Trees Trust named it one of six finalists in NZ Tree of the Year 2026 (voting to 8 July 2026). Age: about 2,000 years is repeated by Taranaki tourism, Waatea News and RNZ ('believed to be'), and a 1936 Papers Past article already says 2000; no dated measurement found. A separate voice in the RNZ article says trees in the upper Brooklands forest are 'probably a thousand years old or older'. Height about 23 m (NPDC 'at a glance'). No girth in any fetched source. Taranaki listing: largest pūriri in New Zealand. NPDC: size and natural hollows make it a memorable landmark; sprawling branches, large hollow cavities, still feeds native birds and insects. Brooklands bush reserve was handed to the New Plymouth Borough Council in 1934 and later became part of Pukekura Park. The Friends of Pukekura Park worry about foot traffic compacting roots in the Maranui gully (pukatea there, not this tree); council says no boardwalk planned. Pin is a GPS fix not an OSM node; observations do not state accuracy. Ginkgo not delivered (see leads). Tell-apart: the only giant hollow pūriri at the Brooklands bush, south of the main park; Brooklands Zoo is at the Brooklands Drive entrance."
+ },
+ {
+  "id": "",
+  "name": "Havelock North Blue Gum",
+  "species": "Tasmanian Blue Gum (Eucalyptus globulus)",
+  "age_estimate": "over a century",
+  "age_min": 100,
+  "age_max": null,
+  "girth_cm": 915,
+  "height_m": 37,
+  "location": {
+   "address": "St Columba's carpark beside the Village Green, Havelock North, Hastings",
+   "latitude": -39.6691825,
+   "longitude": 176.8795518,
+   "neighbourhood": "Havelock North Village Green"
+  },
+  "verified_sources": [
+   "https://www.hastingsdc.govt.nz/our-council/news/archive/article/329/the-gum-tree-is-not-going-anywhere",
+   "https://www.nzherald.co.nz/hawkes-bay-today/news/debate-continues-over-havelock-north-gum-tree/IUIN3NVQHR4MXY3UGQXJM2MTJ4/",
+   "https://www.wikidata.org/wiki/Q134587471"
+  ],
+  "official_register": null,
+  "access": "View from outside only: the tree stands in the St Columba's carpark next to the Village Green and Domain, Havelock North; a wrought-iron fence about 600 mm high at the drip line (planned 2017) keeps vehicles and people off the root zone. Free, public street/green. Protected in the Hastings district plan (NZ Herald 2011).",
+  "location_precision": "confirmed",
+  "curation_status": "flagged",
+  "place": "Havelock North (Hastings)",
+  "inat_ids": [],
+  "pin_source": {
+   "kind": "OpenStreetMap node",
+   "ref": "node at -39.6691825,176.8795518 (girth 914.8 cm, 37 m per OSM tags as given in the brief); Wikidata Q134587471 coordinate -39.66911,176.879538 about 8 m away",
+   "date": "2026-12-15"
+  },
+  "verify_notes": "FLAGGED: no iNaturalist observation; alive evidence is a Wikimedia Commons photo taken 2024-07-02 (File 'Blue Gum tree in Havelock North Village Green.jpg') and Hastings District Council's 2017 note that its arborist checks it yearly and found it in very good health. NOT in Frimley Park as the brief assumed: Wikidata (Q134587471, 'Large blue gum tree in Havelock North Village Green') and the council place it in the St Columba's carpark, Havelock North Domain (now the Village Green); the OSM point is the same spot. Council 2017: 'much-loved tallest tree in Havelock North', believed over 100 years old, Tasmanian Blue Gum, health very good; dropping branches in dry weather is its way of conserving moisture. Size: OSM girth 914.8 cm, height 37 m; Wikidata height 37 m, built 1860 (year only, referenced to a page I did not open). Planting date conflict: Wikidata 1860; a local history blog says mid-1860s, planter unknown (a nurseryman Boswell Danvers sold blue gum saplings then); council only 'over 100 years'; no age derived. NZ Herald 9 Feb 2011: a substantial limb fell onto the church carpark on 1 January 2011; church (which then owned the tree) had applied the year before to lift its protection, council kept the listing after a public petition; independent arborist said keep it, manage carefully, council to take over maintenance. The one thing to tell a friend: the church tried to have it cut down and the town petitioned to save it. Hastings council article 329 is on a JS-heavy page; the text was read at char offset 100000."
+ }
+]

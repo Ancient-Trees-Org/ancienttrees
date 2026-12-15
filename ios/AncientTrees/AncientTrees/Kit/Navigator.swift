@@ -26,6 +26,7 @@ import Observation
 @MainActor
 @Observable
 public final class Navigator {
+    nonisolated deinit {}  // no MainActor hop on the way out: SheetDragClock in BottomSheet.swift says why
     /// A tab somebody wants to be on. Set by whoever offers the shortcut,
     /// cleared by the root.
     public var selectTab: Int?

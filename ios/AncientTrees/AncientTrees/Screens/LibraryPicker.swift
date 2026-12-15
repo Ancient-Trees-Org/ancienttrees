@@ -119,6 +119,7 @@ struct LibraryPicker: UIViewControllerRepresentable {
     }
 
     final class Coordinator: NSObject, PHPickerViewControllerDelegate {
+        nonisolated deinit {}  // no MainActor hop on the way out: SheetDragClock in BottomSheet.swift says why
         let parent: LibraryPicker
         init(_ p: LibraryPicker) { parent = p }
 

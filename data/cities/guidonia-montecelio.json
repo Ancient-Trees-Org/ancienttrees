@@ -2,8 +2,8 @@
   "city": "Guidonia Montecelio",
   "country": "Italy",
   "status": "needs_curation",
-  "intro": "Guidonia Montecelio is a town on the plain north-east of Rome, below the hill village of Montecelio and a short way from Tivoli. In the La Pietrara quarter a holm oak, the evergreen oak of the Roman countryside, grows in the yard of a small sports ground, its trunk opening into a fan of upright limbs. A reader sent us its photograph and dates it to 1935.",
-  "meta_description": "A holm oak in La Pietrara, Guidonia Montecelio, near Rome, sent by a reader who dates it to 1935: where it stands and how to find it.",
+  "intro": "Guidonia Montecelio is a town on the plain north-east of Rome, below the hill village of Montecelio and a short way from Tivoli. In the La Pietrara quarter a holm oak, the evergreen oak of the Roman countryside, grows in the yard of a small sports ground, its trunk opening into a fan of upright limbs. A visitor sent us its photograph and dates it to 1935.",
+  "meta_description": "A holm oak in La Pietrara, Guidonia Montecelio, near Rome, sent by a visitor who dates it to 1935: where it stands and how to find it.",
   "hero_tree_id": "gdm_001",
   "oldest_tree_id": "gdm_001",
   "trees": [
@@ -11,7 +11,7 @@
       "id": "gdm_001",
       "name": "The Holm Oak of La Pietrara",
       "species": "Holm Oak (Quercus ilex)",
-      "age_estimate": "about 90 years, by a reader's estimate (they give 1935)",
+      "age_estimate": "about 90 years, by a visitor's estimate (they give 1935)",
       "age_min": null,
       "age_max": null,
       "age_basis": "source",
@@ -22,9 +22,9 @@
         "neighbourhood": "La Pietrara"
       },
       "how_to_recognise": "The big evergreen oak in the yard of the sports ground: one rough grey trunk splitting into a fan of upright limbs under a dark round crown, between the glazed clubhouse veranda and the netting of the small pitch.",
-      "access": "In the yard of a small sports ground with a clubhouse on Via Robert Baden Powell, where the reader stood under it. We have not confirmed its opening hours; ask at the clubhouse.",
+      "access": "In the yard of a small sports ground with a clubhouse on Via Robert Baden Powell, where the visitor stood under it. We have not confirmed its opening hours; ask at the clubhouse.",
       "verified_sources": [],
-      "story": "A reader sent us this holm oak from La Pietrara, a quarter of Guidonia on the plain north-east of Rome, where it stands in the yard of a small sports ground on Via Robert Baden Powell. They date it to 1935, which would make it about ninety years old.\n\nHolm oak, the leccio, is the evergreen oak of the Roman countryside, the tree of the old villas and the sacred groves, dark green in every month of the year. This one has been given room to show what the species does in the open. A single grey trunk, rough and checkered, rises clear of the clubhouse roofs and then opens into a fan of a dozen limbs that climb almost straight up before spreading into a dense dome of small leathery leaves. Old pruning cuts show where it has been shaped over the years, and moss runs up the shaded side of the stems. Around its foot stand the clubhouse veranda, the netting of a five-a-side pitch, a row of recycling bins and an Italian flag.\n\nThe year 1935 is the reader's; we have no girth or record of its planting. If you know the ground or the tree's story, tell us here.\n\nStand by the trunk and look straight up through the limbs.",
+      "story": "A holm oak in the yard of a small sports ground on Via Robert Baden Powell in La Pietrara, a quarter of Guidonia north-east of Rome. Holm oak, the leccio, is the evergreen oak of the Roman countryside. A visitor dates this one to 1935.",
       "found_by_reader": {
         "sighting_id": "281ca01f-f9a1-494b-89b1-416875b0be42",
         "date": "2026-11-28"
@@ -55,9 +55,9 @@
       }
     }
   ],
-  "question_meta": "A holm oak in La Pietrara, Guidonia Montecelio, near Rome, sent by a reader who dates it to 1935: where it stands and how to find it.",
+  "question_meta": "A holm oak in La Pietrara, Guidonia Montecelio, near Rome, sent by a visitor who dates it to 1935: where it stands and how to find it.",
   "question_answer": "The Holm Oak of La Pietrara grows in the yard of a small sports ground on Via Robert Baden Powell in Guidonia. Ask at the clubhouse to walk up to it.",
-  "question_context": "A reader who sent this photograph from La Pietrara, a quarter of Guidonia on the plain north-east of Rome, dates the tree to 1935. It is a holm oak, Quercus ilex, the evergreen oak that shades the villas and old groves of the Roman countryside. It grows in the yard of a small sports ground with a clubhouse on Via Robert Baden Powell, and the photograph looks straight up from its foot. A single rough grey trunk rises above the clubhouse roofs and then divides into a fan of a dozen limbs, which climb almost upright before spreading into a dense, dark crown of small leathery leaves. Old pruning cuts show it has been shaped over the years, and moss climbs the shaded side of the stems. The year 1935 is the reader's, not a date from a register or a planting record we have seen, and we have no girth for it yet. It stands inside the sports ground, so the way to see it is to ask at the clubhouse when it is open.",
+  "question_context": "A visitor who sent this photograph from La Pietrara, a quarter of Guidonia on the plain north-east of Rome, dates the tree to 1935. It is a holm oak, Quercus ilex, the evergreen oak that shades the villas and old groves of the Roman countryside. It grows in the yard of a small sports ground with a clubhouse on Via Robert Baden Powell, and the photograph looks straight up from its foot. A single rough grey trunk rises above the clubhouse roofs and then divides into a fan of a dozen limbs, which climb almost upright before spreading into a dense, dark crown of small leathery leaves. Old pruning cuts show it has been shaped over the years, and moss climbs the shaded side of the stems. The year 1935 is the visitor's, not a date from a register or a planting record we have seen, and we have no girth for it yet. It stands inside the sports ground, so the way to see it is to ask at the clubhouse when it is open.",
   "faq": [
     {
       "q": "Where is the Holm Oak of La Pietrara?",
@@ -69,7 +69,7 @@
     },
     {
       "q": "How old is the Holm Oak of La Pietrara?",
-      "a": "The reader who sent it dates it to 1935, which makes it about 90 years old. We have no register date or girth for it yet."
+      "a": "The visitor who sent it dates it to 1935, which makes it about 90 years old. We have no register date or girth for it yet."
     }
   ]
 }

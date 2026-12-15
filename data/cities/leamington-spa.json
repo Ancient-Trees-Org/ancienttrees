@@ -2,13 +2,13 @@
   "city": "Royal Leamington Spa",
   "country": "United Kingdom",
   "status": "needs_curation",
-  "intro": "Royal Leamington Spa is a Regency spa town on the River Leam in Warwickshire. Its old trees come in two groups. By the railway viaduct on the west side, a reader sent us a wide oak at the entrance to Elizabeth Park and a towering redwood at the entrance to Victoria Park. In Jephson Gardens, by the river in the centre, the council's own records point to a Japanese oak it calls one of the finest in the country, a rare Caucasian oak and the largest sweet gum in Warwickshire.",
+  "intro": "Royal Leamington Spa is a Regency spa town on the River Leam in Warwickshire. Its old trees come in two groups. By the railway viaduct on the west side, a visitor sent us a wide oak at the entrance to Elizabeth Park and a towering redwood at the entrance to Victoria Park. In Jephson Gardens, by the river in the centre, the council's own records point to a Japanese oak it calls one of the finest in the country, a rare Caucasian oak and the largest sweet gum in Warwickshire.",
   "meta_description": "Old trees in Royal Leamington Spa: an oak at Elizabeth Park, a redwood at Victoria Park, and Warwickshire's largest sweet gum in Jephson Gardens.",
   "hero_tree_id": "lsp_001",
   "oldest_tree_id": "lsp_001",
   "question_meta": "Old trees in Royal Leamington Spa: an oak at Elizabeth Park, a redwood at Victoria Park, and Warwickshire's largest sweet gum in Jephson Gardens.",
   "question_answer": "The oldest trees we know of in Royal Leamington Spa are the Oak at the Gate of Elizabeth Park, by Princes Drive in Milverton, and the Redwood at the Gate of Victoria Park a short walk away; in Jephson Gardens the council's records point to a Japanese oak, a Caucasian oak and the county's largest sweet gum. All are free to visit.",
-  "question_context": "Two of Royal Leamington Spa's trees on our map came from the same reader, and both stand near the stone arches of the railway viaduct on the west side of town. The first is an oak at the entrance to Elizabeth Park, by Princes Drive: a short, thick trunk that leans a little and breaks into crooked limbs spreading wider than the tree is tall, the open-grown shape of an oak that has never had to compete for light. The reader measured its trunk at 375 centimetres round. The second is a redwood at the entrance to Victoria Park, a red, flared trunk rising far above its neighbours. The reader measured it at 450 centimetres round and calls it a coast redwood; its hanging shoots look to us like a giant sequoia, so we ask readers who know. Those figures are theirs, and we have no planting records for either tree yet. Both parks are public.",
+  "question_context": "Two of Royal Leamington Spa's trees on our map came from the same visitor, and both stand near the stone arches of the railway viaduct on the west side of town. The first is an oak at the entrance to Elizabeth Park, by Princes Drive: a short, thick trunk that leans a little and breaks into crooked limbs spreading wider than the tree is tall, the open-grown shape of an oak that has never had to compete for light. The visitor measured its trunk at 375 centimetres round. The second is a redwood at the entrance to Victoria Park, a red, flared trunk rising far above its neighbours. The visitor measured it at 450 centimetres round and calls it a coast redwood; its hanging shoots look to us like a giant sequoia, so we ask visitors who know. Those figures are theirs, and we have no planting records for either tree yet. Both parks are public.",
   "faq": [
     {
       "q": "Where are the old trees in Royal Leamington Spa?",
@@ -20,7 +20,7 @@
     },
     {
       "q": "How big are the trees?",
-      "a": "The reader who sent the first two measured the oak's trunk at 375 centimetres round and the redwood's at 450. We have no measurements yet for the Jephson Gardens trees."
+      "a": "The visitor who sent the first two measured the oak's trunk at 375 centimetres round and the redwood's at 450. We have no measurements yet for the Jephson Gardens trees."
     }
   ],
   "trees": [
@@ -36,7 +36,7 @@
       },
       "how_to_recognise": "A single wide oak on a grassy bank at the park entrance, with the stone arches of the railway viaduct behind it and a flight of black-railed steps running down a white wall to its right.",
       "access": "Free, at the entrance to a public park, open at all hours.",
-      "story": "Nothing has ever crowded this oak, and its shape shows it. The short, thick trunk leans a little and breaks within a few metres of the ground into crooked limbs that spread wider than the tree is tall. It stands on a grassy bank by Princes Drive, with the arches of the railway viaduct behind it. A visitor measured the trunk at 3.75 metres round.",
+      "story": "An oak on a grassy bank by Princes Drive, with the arches of the railway viaduct behind it. A visitor measured the trunk at 3.75 metres round.",
       "verified_sources": [],
       "found_by_reader": {
         "sighting_id": "83d58764-b0b1-44a2-800a-74f016802b7e",
@@ -94,7 +94,7 @@
       },
       "how_to_recognise": "A single very tall conifer beside the path at the park entrance, its red, flared trunk rising far above the trees around it, with the arches of the railway viaduct behind.",
       "access": "Free, at the entrance to a public park.",
-      "story": "This tree dwarfs everything around it, the arches of the railway viaduct included. Its hanging, cord-like shoots suggest a giant sequoia, the Wellingtonia that Victorian towns planted in their new parks. It stands by the path at the entrance to Victoria Park in Royal Leamington Spa, with a red, flared and deeply furrowed trunk that a visitor measured at 4.5 metres round.",
+      "story": "A giant sequoia, or possibly a coast redwood, by the path at the entrance to Victoria Park in Royal Leamington Spa. Victorian towns liked to plant giant sequoias in their new parks. A visitor measured the trunk at 4.5 metres round.",
       "verified_sources": [],
       "found_by_reader": {
         "sighting_id": "803eb2f3-6367-4d67-befe-146a0b5d262d",
@@ -287,7 +287,7 @@
         "longitude": -1.5322,
         "neighbourhood": "Sydenham"
       },
-      "story": "Our Leamington ambassador went looking in November 2026 for the holm oak the council calls the last of the oaks planted at Jephson Gardens' Ceremony of Oaks in 1848, each one for a local or national figure. What stands there now is a broad stump by the lake with a ring of benches round it, and fresh evergreen shoots coming up from its foot. A few steps away the ambassador photographed this one, not as old in their words, but very much alive.\n\nIt is a holm oak, Quercus ilex, the evergreen oak of the Mediterranean. In the photograph several stems climb from one short trunk into a wide dome of dark leaves, a crown that stays green right through a Midlands winter.\n\nThe council's record of the 1848 oak mentions a much younger holm oak next to it, nearer the main gate, that usually carries acorns in autumn. Whether this is that tree we cannot yet say. If you know, tell us.\n\nWe have no measurement or planting date for it, so the page leaves those empty.",
+      "story": "A holm oak with several stems in Jephson Gardens, green right through the winter. A few steps away is the stump of a much older one, planted at the Ceremony of Oaks in 1848, when each oak honoured a local or national figure. Fresh shoots are coming up from its foot, inside a ring of benches.",
       "how_to_recognise": "A broad dome of dark evergreen leaves on several stems from one short trunk, beside a path near the lake, a few steps from the cut stump of the old holm oak with its ring of benches.",
       "verified_sources": [
         "Royal Leamington Spa ambassador, mail and photograph to Ancient Trees, 2026-11-29",
@@ -338,7 +338,7 @@
       "verified_sources": [
         "Reader's photograph sent through the app (2026-11-29) and her mail of 2026-12-01 placing it just to the left of tree 91, the Japanese oak, on Warwick District Council's Jephson Gardens tree map"
       ],
-      "story": "Our ambassador in Royal Leamington Spa sent this photograph for the Japanese oak in Jephson Gardens, and it showed something else, a tall pine catching the last of the evening sun. When we asked where it stands, she wrote back that it is just to the left of the oak, which the council's tree map numbers 91.\n\nIt is worth a look of its own. The trunk climbs straight and tall, the bark grey and plated low down and turning orange higher up, where the light catches it. The crown opens in loose layers of dark needles far above the paths. One long limb has grown out low and sideways, reaching across a brick gateway at the top of a flight of steps, so that anyone walking through passes under it. A white building stands at the edge of the frame and bare winter trees around it.\n\nWhich pine it is, and how old, we do not know yet; the orange upper bark suggests a Scots pine, but we would like a closer look at its needles and cones. If you know, tell us here.\n\nFind the Japanese oak first, then look just to its left for the gateway and the long limb.",
+      "story": "A tall pine, probably a Scots pine, just to the left of the Japanese oak in Jephson Gardens. One long limb reaches across a brick gateway at the top of a flight of steps, so everybody who walks through passes under it.",
       "found_by_reader": {
         "sighting_id": "d6e6a8cb-447d-41e9-968b-02f3551ad765",
         "date": "2026-12-02"

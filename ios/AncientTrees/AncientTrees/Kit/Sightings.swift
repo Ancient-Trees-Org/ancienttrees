@@ -42,6 +42,7 @@ import CryptoKit
 @MainActor
 @Observable
 final class Sightings {
+    nonisolated deinit {}  // no MainActor hop on the way out: SheetDragClock in BottomSheet.swift says why
 
     enum Status: String, Codable, Sendable {
         /// Yours, and never offered. The ordinary case.

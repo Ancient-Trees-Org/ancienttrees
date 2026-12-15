@@ -3,8 +3,8 @@
   "country": "United States",
   "state": "Iowa",
   "status": "needs_curation",
-  "intro": "Ames is a university town in central Iowa, home to Iowa State University, on the creeks and wooded bottoms that run down to the Skunk River. A reader sent us one of its trees: a lone American sycamore on a grassy bank by the road, whose upper limbs have shed their brown bark and stand bone-white against the dark woods behind it in winter.",
-  "meta_description": "A white-limbed American sycamore in Ames, Iowa, sent by a reader: what makes it stand out and how to find it.",
+  "intro": "Ames is a university town in central Iowa, home to Iowa State University, on the creeks and wooded bottoms that run down to the Skunk River. A visitor sent us one of its trees: a lone American sycamore on a grassy bank by the road, whose upper limbs have shed their brown bark and stand bone-white against the dark woods behind it in winter.",
+  "meta_description": "A white-limbed American sycamore in Ames, Iowa, sent by a visitor: what makes it stand out and how to find it.",
   "hero_tree_id": "amw_001",
   "oldest_tree_id": "amw_001",
   "trees": [
@@ -18,7 +18,7 @@
         "latitude": 42.0231028333333,
         "longitude": -93.6334083333333
       },
-      "story": "In winter, when every other tree on the bank behind it is a grey smudge, this one looks as if it had been painted white. A reader in Ames, Iowa, sent us the photograph from the sidewalk across the road, and it is easy to see why they stopped.\n\nIt is an American sycamore, the great tree of Midwestern creek bottoms, and the colour is its own doing. As a sycamore grows, its brown outer bark flakes away from the upper trunk and limbs in patches, leaving the pale inner bark bare, so an old tree turns whiter the higher you look. Here the lower trunk is still mottled brown and cream, and above it the limbs reach out sideways in long, crooked arms, bone-white against the dark woods, the lowest almost sweeping the grass.\n\nThis one has the bank to itself, which is why its crown has spread so wide and even. It stands on the northeast corner of Lincoln Way and University Boulevard. The reader who sent it later wrote: \"It has withstood many flooding, tornadoes, blizzards, droughts, events. The tree is estimated to be around 200 years old.\" We do not know its girth or who planted it, if anyone did; sycamores often seed themselves along streams.\n\nCome in winter, on a grey day, when the white is brightest.",
+      "story": "An American sycamore on the northeast corner of Lincoln Way and University Boulevard. As a sycamore grows, its brown outer bark flakes away and leaves the pale inner bark bare, so an old tree turns whiter the higher you look. In winter this one stands bone-white against the woods. \"It has withstood many flooding, tornadoes, blizzards, droughts, events,\" a visitor writes.",
       "how_to_recognise": "A lone broad sycamore on a mown bank by the road, its trunk mottled brown below and its spreading upper limbs startlingly white, with dark bare woods behind it and a pedestrian signal nearby.",
       "verified_sources": [],
       "found_by_reader": {
@@ -51,15 +51,15 @@
         "taken_month_basis": "the photograph's own date",
         "season_seen": "bare"
       },
-      "age_estimate": "about 200 years, by a reader's estimate",
+      "age_estimate": "about 200 years, by a visitor's estimate",
       "age_min": 200,
       "age_max": 200,
       "age_basis": "source"
     }
   ],
-  "question_meta": "A white-limbed American sycamore in Ames, Iowa, sent by a reader: what makes it stand out and how to find it.",
-  "question_answer": "A reader sent us this American sycamore in Ames, Iowa: a lone tree on a grassy bank at Lincoln Way and University Boulevard, its upper limbs white against the woods behind, about 200 years old by the reader's estimate.",
-  "question_context": "A reader in Ames, Iowa, sent us this American sycamore, photographed in winter from the sidewalk across the road. It stands alone on a mown bank with bare dark woods behind it, and what makes it stop people is its colour. As a sycamore grows, its brown outer bark flakes away from the upper trunk and limbs in patches and leaves the pale inner bark bare, so an old tree turns whiter the higher you look. This one is mottled brown and cream low down, and above that its limbs reach out sideways, long and crooked and bone-white, the lowest almost to the grass. Standing alone, it has grown a wide, even crown. American sycamores are trees of Midwestern creek bottoms and often seed themselves along streams. The reader puts its age at around 200 years; we do not know its girth, or whether anyone planted it. It can be seen from the sidewalk, and the best time is a grey winter day, when the white limbs are brightest.",
+  "question_meta": "A white-limbed American sycamore in Ames, Iowa, sent by a visitor: what makes it stand out and how to find it.",
+  "question_answer": "A visitor sent us this American sycamore in Ames, Iowa: a lone tree on a grassy bank at Lincoln Way and University Boulevard, its upper limbs white against the woods behind, about 200 years old by the visitor's estimate.",
+  "question_context": "A visitor in Ames, Iowa, sent us this American sycamore, photographed in winter from the sidewalk across the road. It stands alone on a mown bank with bare dark woods behind it, and what makes it stop people is its colour. As a sycamore grows, its brown outer bark flakes away from the upper trunk and limbs in patches and leaves the pale inner bark bare, so an old tree turns whiter the higher you look. This one is mottled brown and cream low down, and above that its limbs reach out sideways, long and crooked and bone-white, the lowest almost to the grass. Standing alone, it has grown a wide, even crown. American sycamores are trees of Midwestern creek bottoms and often seed themselves along streams. The visitor puts its age at around 200 years; we do not know its girth, or whether anyone planted it. It can be seen from the sidewalk, and the best time is a grey winter day, when the white limbs are brightest.",
   "faq": [
     {
       "q": "Where is the white sycamore in Ames?",

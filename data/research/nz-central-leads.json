@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Kaniwhaniwha Kahikatea (tallest kahikatea, Pirongia)",
+    "species": "Kahikatea (Dacrycarpus dacrydioides)",
+    "lat": -37.9481684,
+    "lng": 175.0511608,
+    "place": "Pirongia Forest Park",
+    "status": "lead",
+    "reason": "Closed access: the tree is at Kaniwhaniwha on Bell Track (not Te Tahi / Corcoran Road; Corcoran Road tracks go elsewhere), reached by Nikau Walk then Bell Track, a 6-hour 12 km return day walk, tree about 10 min upstream of the swingbridge. DOC release of 10 March 2026 (fetched): Bell Track closed after the 13-14 Feb storm slips, status pending assessment; Nikau Walk reopened. No later reopening found; DOC Bell Track page shows no alert text. Height: DOC says 66.5 m, tallest recorded native tree in NZ (page fetched); the 55.1 m in OSM likely comes from a register I was told not to use, so unsourced; an iNaturalist note questions the 'tallest in NZ' claim. Alive: iNaturalist 2024-12-14 (accuracy 1 m). Deliver once DOC confirms Bell Track open."
+  },
+  {
+    "name": "Whakamārama giant pūriri (Kaimai foothills)",
+    "species": "Pūriri (Vitex lucens)",
+    "lat": -37.7351427,
+    "lng": 175.9824668,
+    "place": "Whakamārama, near Tauranga",
+    "status": "lead",
+    "reason": "The point sits on Whakamarama Road (Nominatim), not inside Puketoki Scenic Reserve, which has its entrance on Leyland Rd and is a community-donated reserve 'not managed by DoC' (Motowalk, fetched); no fetched source mentions a giant pūriri there (its tree is a rimu with rata vines). One iNaturalist observation (2019-02-20, accuracy 25 m): too thin on life, size and story, and the Western Bay council page returned 403."
+  }
+]

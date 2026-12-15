@@ -2,7 +2,7 @@
   "city": "Gilgandra",
   "country": "Australia",
   "status": "needs_curation",
-  "intro": "Gilgandra is a country town on the Castlereagh River in central New South Wales, on the Newell Highway north of Dubbo. On Miller Street stands the Royal Hotel, built in 1892 as the Bridge Hotel, and in its courtyard grows a grapevine that a reader tells us was already well established in 1904. Its trunk twists up from a brick bed and its leaves roof the whole beer garden.",
+  "intro": "Gilgandra is a country town on the Castlereagh River in central New South Wales, on the Newell Highway north of Dubbo. On Miller Street stands the Royal Hotel, built in 1892 as the Bridge Hotel, and in its courtyard grows a grapevine that a visitor tells us was already well established in 1904. Its trunk twists up from a brick bed and its leaves roof the whole beer garden.",
   "meta_description": "The grapevine of the Royal Hotel, Gilgandra NSW: a vine over a century old that roofs the beer garden, where it is and what is known about it.",
   "hero_tree_id": "gil_001",
   "oldest_tree_id": "gil_001",
@@ -11,7 +11,7 @@
       "id": "gil_001",
       "name": "The Grapevine of the Royal Hotel",
       "species": "Grapevine (Vitis sp.)",
-      "age_estimate": "about 130 years, by a reader's estimate",
+      "age_estimate": "about 130 years, by a visitor's estimate",
       "age_min": null,
       "age_max": null,
       "age_basis": "source",
@@ -22,7 +22,7 @@
         "longitude": 148.669757597052,
         "neighbourhood": "Miller Street"
       },
-      "story": "In the courtyard of the Royal Hotel on Miller Street, Gilgandra, one grapevine roofs the whole beer garden. A reader who sent us its photograph wrote: \"The Royal Hotel beer garden boasts the famous grape vine - believed to have been planted in the early 1900's as it was reported to be well established when the 1904 extensions were done. It still bares grapes each year and provides great cool, summer shade.\"\n\nThe hotel itself was built in 1892 as the Bridge Hotel, and it is a heritage-listed country pub. The reader puts the vine at about 130 years old and its trunk at 300 centimetres round; those are their figures, and we have found no other record of the vine yet.\n\nThe photograph shows why it is worth a stop. A single trunk, grey and twisted like a wrung rope, rises out of a brick bed between the benches, splits into thick dark arms and runs out along a frame of steel pipes until its leaves close over the courtyard from wall to wall. Drinkers at the high tables at the back sit in its shade.\n\nIf you know when it was planted, or have a photograph of it from the old days, tell us here.",
+      "story": "One grapevine roofs the whole beer garden of the Royal Hotel on Miller Street in Gilgandra. The hotel was built in 1892 as the Bridge Hotel and is heritage-listed. A visitor puts the trunk at three metres round.",
       "how_to_recognise": "In the hotel's beer garden: one twisted grey trunk rising from a brick bed between the benches, its arms trained along steel pipes into a leaf roof over the whole courtyard.",
       "verified_sources": [
         "https://publocation.com.au/node/663"
@@ -65,5 +65,5 @@
       "a": "In the beer garden of the Royal Hotel, open to the public in the hotel's opening hours."
     }
   ],
-  "question_context": "In the courtyard of the Royal Hotel on Miller Street, Gilgandra, one grapevine roofs the whole beer garden. A reader who sent us its photograph wrote: \"The Royal Hotel beer garden boasts the famous grape vine - believed to have been planted in the early 1900's as it was reported to be well established when the 1904 extensions were done. It still bares grapes each year and provides great cool, summer shade.\" The hotel itself was built in 1892 as the Bridge Hotel, and it is a heritage-listed country pub. The reader puts the vine at about 130 years old and its trunk at 300 centimetres round; those are their figures, and we have found no other record of the vine yet. The photograph shows why it is worth a stop. A single trunk, grey and twisted like a wrung rope, rises out of a brick bed between the benches, splits into thick dark arms and runs out along a frame of steel pipes until its leaves close over the courtyard from wall to wall. Drinkers at the high tables at the back sit in its shade."
+  "question_context": "In the courtyard of the Royal Hotel on Miller Street, Gilgandra, one grapevine roofs the whole beer garden. A visitor who sent us its photograph wrote: \"The Royal Hotel beer garden boasts the famous grape vine - believed to have been planted in the early 1900's as it was reported to be well established when the 1904 extensions were done. It still bares grapes each year and provides great cool, summer shade.\" The hotel itself was built in 1892 as the Bridge Hotel, and it is a heritage-listed country pub. The visitor puts the vine at about 130 years old and its trunk at 300 centimetres round; those are their figures, and we have found no other record of the vine yet. The photograph shows why it is worth a stop. A single trunk, grey and twisted like a wrung rope, rises out of a brick bed between the benches, splits into thick dark arms and runs out along a frame of steel pipes until its leaves close over the courtyard from wall to wall. Drinkers at the high tables at the back sit in its shade."
 }

@@ -34,6 +34,7 @@ import Observation
 @MainActor
 @Observable
 public final class Nudge {
+    nonisolated deinit {}  // no MainActor hop on the way out: SheetDragClock in BottomSheet.swift says why
     private let firedKey = "nudge.fired.v1"     // which moments have been used
     private let lastKey = "nudge.last.v1"       // when we last asked
     private let maxAsks = 3

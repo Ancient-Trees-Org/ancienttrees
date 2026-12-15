@@ -2,8 +2,8 @@
   "city": "Westerham",
   "country": "United Kingdom",
   "status": "needs_curation",
-  "intro": "Westerham is a small market town on the North Downs in west Kent, and just south of it, on a wooded hillside, lies Chartwell, Winston Churchill's family home from 1924 and now the National Trust's. In its grounds a reader photographed a giant sequoia rising straight above the broadleaves near the house and sent it to us. We do not yet know its age or size, and we would like to.",
-  "meta_description": "The giant sequoia in Chartwell's grounds near Westerham, Kent, photographed by a reader: where it stands and what we know about it.",
+  "intro": "Westerham is a small market town on the North Downs in west Kent, and just south of it, on a wooded hillside, lies Chartwell, Winston Churchill's family home from 1924 and now the National Trust's. In its grounds a visitor photographed a giant sequoia rising straight above the broadleaves near the house and sent it to us. We do not yet know its age or size, and we would like to.",
+  "meta_description": "The giant sequoia in Chartwell's grounds near Westerham, Kent, photographed by a visitor: where it stands and what we know about it.",
   "hero_tree_id": "wsh_001",
   "oldest_tree_id": "wsh_001",
   "trees": [
@@ -20,7 +20,7 @@
       "how_to_recognise": "Near the house, beside a path deep in fallen leaves: a straight red-brown trunk flaring at its foot on the slope, rising through the broadleaves in front of it to a dark green crown that stands clear above them.",
       "access": "Inside Chartwell's grounds, run by the National Trust: paid entry, free for members. Check opening times before you go.",
       "verified_sources": [],
-      "story": "Chartwell, on the wooded hillside south of Westerham in Kent, was Winston Churchill's family home from 1924, and the National Trust opened its house and gardens to visitors after his death. A reader walking there in November sent us this giant sequoia, which stands a short way from the house.\n\nThe photograph looks up from a path deep in fallen leaves, through the branches of the trees in front, and the sequoia is the one that keeps going. Its trunk is red-brown and straight as a column, flaring at the foot where it meets the slope, and it climbs clear above the yellowing broadleaves around it before its dark, dense crown begins. In late autumn, when everything else in the picture has turned gold and copper, the sequoia stays green.\n\nGiant sequoias reached Britain from the Sierra Nevada in 1853 and were planted on country estates all over Victorian England, where many now stand above every other tree around them. We do not know when this one was planted, or by whom, or how tall it has grown. If you know, or have measured its girth, tell us here and we will add your figures.\n\nStop on the path below it and follow the trunk up with your eyes until it clears the other trees.",
+      "story": "A giant sequoia at Chartwell, near Westerham in Kent, Winston Churchill's family home from 1924 and now in the care of the National Trust. It stands a short way from the house. The species reached Britain in 1853 and was planted on country estates all over Victorian England.",
       "found_by_reader": {
         "sighting_id": "1776f5e7-9154-4a89-90ce-b69c6ad32464",
         "date": "2026-11-20"
@@ -49,12 +49,55 @@
         "taken_month_basis": "the photograph's own date",
         "note": "Photographed by a reader and sent through the app (2026-11-20); viewed and approved on 2026-11-20: looking up from a leaf-covered path through yellowing broadleaves to a straight red-brown sequoia trunk and its dark crown above them, daylight, colour, autumn. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
       },
-      "paid_entry": true
+      "paid_entry": true,
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/wsh_001-the-chartwell-sequoia-250352cb.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "people_subject": true,
+          "source": "contributor",
+          "contributor_user_id": "p_3af5aee219c28817d315d8b1",
+          "sighting_id": "250352cb-0989-4b19-aaed-fad29c3376d9",
+          "note": "Photographed by a reader and sent through the app (2026-12-15); a viewing pass approved it on 2026-12-15: The Chartwell sequoia's whole lower trunk with a visitor hugging it on the leaf-covered slope, bare birches behind, overcast daylight; posed, so gallery behind the reader's lead. Species seen: thick red-brown fibrous sequoia trunk flaring at the foot, evergreen sprays above. Fits the description: straight red-brown trunk flaring at its foot on a slope in fallen leaves, broadleaves around it, GPS 16 m from our pin.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/wsh_001-the-chartwell-sequoia-af9cdf5a.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "people_subject": true,
+          "source": "contributor",
+          "contributor_user_id": "p_3af5aee219c28817d315d8b1",
+          "sighting_id": "af9cdf5a-452d-4900-b426-6469df955dce",
+          "note": "Photographed by a reader and sent through the app (2026-12-15); a viewing pass approved it on 2026-12-15: Looking up the Chartwell sequoia's red trunk to its dark crown, a visitor in the foreground looking up; posed, so gallery behind the reader's lead. Species seen: spongy red-brown sequoia bark, tapering trunk, dark evergreen crown. Fits the description: straight red-brown trunk rising to a dark green crown above bare broadleaves, GPS 8 m from our pin.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/wsh_001-the-chartwell-sequoia-2b546a34.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "source": "contributor",
+          "contributor_user_id": "p_3af5aee219c28817d315d8b1",
+          "sighting_id": "2b546a34-8cea-4eb6-b337-2ebbd9be3c3c",
+          "note": "Photographed by a reader and sent through the app (2026-12-15); a viewing pass approved it on 2026-12-15: The Chartwell sequoia's trunk and crown at dusk, the valley beyond; this trunk, but dimmer than the autumn lead, so in the gallery. Species seen: red-brown sequoia trunk, evergreen sprays in the crown. Fits the description: straight red-brown trunk on the slope through bare broadleaves to a dark crown, GPS 8 m from our pin.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     }
   ],
-  "question_meta": "The giant sequoia in Chartwell's grounds near Westerham, Kent, photographed by a reader: where it stands and what we know about it.",
+  "question_meta": "The giant sequoia in Chartwell's grounds near Westerham, Kent, photographed by a visitor: where it stands and what we know about it.",
   "question_answer": "The Chartwell Sequoia stands in the grounds of Chartwell, the National Trust house south of Westerham in Kent, near the house beside a garden path. Entry is paid, free for members.",
-  "question_context": "Chartwell was Winston Churchill's family home from 1924, on a wooded hillside south of Westerham in west Kent, and the National Trust opened the house and gardens to visitors after his death. A reader walking there in November sent us a photograph of this giant sequoia, which stands a short way from the house. The picture looks up from a path deep in fallen leaves: a straight red-brown trunk, flaring at its foot on the slope, climbs through the yellowing broadleaves in front of it, and its dark green crown stands clear above them all. Giant sequoias came to Britain from California's Sierra Nevada in 1853 and were planted on estates across the country, where many now tower over everything near them. We do not know when this one was planted, who planted it, or how tall it is, so the page says so and asks. If you go, it stands near the house, and the trunk is easiest to take in from the path below it.",
+  "question_context": "Chartwell was Winston Churchill's family home from 1924, on a wooded hillside south of Westerham in west Kent, and the National Trust opened the house and gardens to visitors after his death. A visitor walking there in November sent us a photograph of this giant sequoia, which stands a short way from the house. The picture looks up from a path deep in fallen leaves: a straight red-brown trunk, flaring at its foot on the slope, climbs through the yellowing broadleaves in front of it, and its dark green crown stands clear above them all. Giant sequoias came to Britain from California's Sierra Nevada in 1853 and were planted on estates across the country, where many now tower over everything near them. We do not know when this one was planted, who planted it, or how tall it is, so the page says so and asks. If you go, it stands near the house, and the trunk is easiest to take in from the path below it.",
   "faq": [
     {
       "q": "Can I visit The Chartwell Sequoia?",

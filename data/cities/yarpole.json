@@ -1,0 +1,75 @@
+{
+  "city": "Yarpole",
+  "country": "United Kingdom",
+  "status": "needs_curation",
+  "intro": "Yarpole is a village in north Herefordshire beside the Croft Castle estate of the National Trust, whose woods and parkland hold more than 450 ancient, notable and veteran trees. In the woods around Fishpool Valley stands a great oak with a burred, mossy trunk about seven metres round, as a visitor measured it, opening into a hollow crown of several stems.",
+  "meta_description": "A great oak in the woods of Fishpool Valley on the Croft Castle estate near Yarpole, Herefordshire: where it stands and what we know.",
+  "hero_tree_id": "yrp_001",
+  "oldest_tree_id": "yrp_001",
+  "trees": [
+    {
+      "id": "yrp_001",
+      "name": "The Great Oak of Fishpool Valley",
+      "species": "Oak (Quercus sp.)",
+      "location": {
+        "address": "Woods around Fishpool Valley, Croft Castle estate (National Trust), near Yarpole, Herefordshire",
+        "latitude": 52.288747362002,
+        "longitude": -2.80448647867527,
+        "neighbourhood": "Croft Castle"
+      },
+      "how_to_recognise": "On a leaf-littered slope among slender woodland trees: a massive grey oak trunk swollen with burrs and moss, opening at about head height into a hollow crown of several broken and living stems.",
+      "access": "On the Croft Castle estate of the National Trust, where walking paths run through the woods around Fishpool Valley. We do not know which path passes closest to the trunk.",
+      "verified_sources": [
+        "https://www.nationaltrust.org.uk/visit/worcestershire-herefordshire/croft-castle-and-parkland/the-parkland-at-croft-castle (National Trust: Croft Castle and its parkland, with its ancient trees)",
+        "https://www.nationaltrust.org.uk/visit/worcestershire-herefordshire/croft-castle-and-parkland/highwood-and-fishpool-walk-at-croft-castle (National Trust: the Highwood and Fishpool walk at Croft Castle)",
+        "Photograph and location sent by a reader through the Ancient Trees app, 2026-12-15 (sighting 6d17334b)"
+      ],
+      "story": "Croft Castle in north Herefordshire looks after more than 450 ancient, notable and veteran trees, by the National Trust's count, and this oak is one of the big ones. It stands in the woods around Fishpool Valley, a short walk from the castle, its trunk about seven metres round, as a visitor measured it.",
+      "found_by_reader": {
+        "sighting_id": "6d17334b-380d-44ce-a518-1ee44a4f8c57",
+        "date": "2026-12-15"
+      },
+      "curation_status": "flagged",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "6d17334b-380d-44ce-a518-1ee44a4f8c57",
+        "date": "2026-12-15",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "verify_notes": "2026-12-15 reader judge: sent by a reader through the app (sighting 6d17334b), location placed. Photograph viewed: a massive burred oak trunk on a leafy woodland slope, opening at head height into a hollow crown of broken and living stems, children sitting in and beside it (one face blurred by the sender), bare woods behind, daylight, colour. Long edge 1600 px, no overlay. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Oak', species 'Oak', age '', girth 700 cm; stated as theirs. No register entry within 100 m. Fishpool Valley per OpenStreetMap reverse lookup of the pin. Croft's best-known oak is the Quarry Oak (sessile, 11 to 12 m round); nothing shows this is that tree, so it is not claimed. Species left as Quercus sp.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/yrp_001-great-oak-of-fishpool-valley.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 900,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_68a7b540c898738431d0e42e",
+        "sighting_id": "6d17334b-380d-44ce-a518-1ee44a4f8c57",
+        "taken_month": 4,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent through the app (2026-12-15); viewed and approved on 2026-12-15: a massive burred oak trunk on a leafy woodland slope, opening at head height into a hollow crown of broken and living stems, children sitting in and beside it (one face blurred by the sender), bare woods behind, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "people_subject": true
+      }
+    }
+  ],
+  "question_meta": "The great oak of Fishpool Valley at Croft Castle near Yarpole: where it stands, how big it is, and how to find it.",
+  "question_answer": "The Great Oak of Fishpool Valley stands in the woods around Fishpool Valley on the Croft Castle estate, near Yarpole in Herefordshire. Its trunk is about seven metres round, as a visitor measured it.",
+  "question_context": "Croft Castle sits in the hills of north Herefordshire, near the village of Yarpole and a few miles from Leominster, and the National Trust looks after it with its woods and parkland. The estate holds more than 450 ancient, notable and veteran trees by the Trust's count, and walking paths run through the woods around Fishpool Valley, a short walk from the castle. In those woods stands this oak: a massive grey trunk, swollen with burrs and moss, that opens at about head height into a hollow crown of several stems, some broken and some still growing. A visitor measured its trunk at about seven metres round. We do not yet know its age or exactly which oak species it is. Our pin is where it was placed on the map by hand, so it marks the area rather than the trunk itself. The estate's car park and the castle make a good start for a walk into the valley.",
+  "faq": [
+    {
+      "q": "Where is The Great Oak of Fishpool Valley?",
+      "a": "In the woods around Fishpool Valley on the National Trust's Croft Castle estate, near Yarpole in Herefordshire. Our pin marks the area."
+    },
+    {
+      "q": "How big is The Great Oak of Fishpool Valley?",
+      "a": "Its trunk is about seven metres round, as a visitor measured it. We have no age for it yet."
+    },
+    {
+      "q": "Can I visit The Great Oak of Fishpool Valley?",
+      "a": "Walking paths run through the woods around Fishpool Valley on the Croft Castle estate. We do not know which path passes closest to the trunk."
+    }
+  ]
+}

@@ -34,6 +34,7 @@ import StoreKit
 @MainActor
 @Observable
 public final class ReviewPrompt {
+    nonisolated deinit {}  // no MainActor hop on the way out: SheetDragClock in BottomSheet.swift says why
     private let defaults: UserDefaults
     // v2: the milestone numbers used to mean trees ticked and now mean trees
     // seen, so an early tester's fired set would silence an ask it never

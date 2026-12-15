@@ -98,7 +98,7 @@
       "verified_sources": [
         "Plaque at the tree's foot, photographed by the reader on 2026-11-22: 'Stiel-Eiche, Quercus robur. Mit rund 350 Jahren eine der ältesten Eichen in Bremen.' (No. 138)"
       ],
-      "story": "\"One of the oldest oaks in Bremen,\" wrote the reader who sent us this tree, and the small steel plaque at its foot says the same thing in German. It names a pedunculate oak, Quercus robur, about 350 years old and among the oldest oaks in the city.\n\nIt stands beside the path called Unter den Eichen, under the oaks, at the edge of the Focke-Museum grounds on the border of Schwachhausen and Horn-Lehe, and the reader caught it on a clear November day with its whole crown gone yellow. The trunk rises tall and almost straight, grey and deeply furrowed, before it splits into a high spread of crooked limbs. Behind it an old white house with dark shutters sits low in the grass, and a bench waits at its foot.\n\nThe reader puts its girth at about six metres. That is their figure; we have not seen a measurement. If the plaque's 350 years is right, the oak was already growing when Bremen was a free city of merchants and the country round here was farms.\n\nCome in late autumn, as the reader did, and stand by the bench to look straight up through the gold.",
+      "story": "The plaque at its foot puts this oak at about 350 years, one of the oldest in Bremen. It stands beside the path called Unter den Eichen, under the oaks, at the edge of the Focke-Museum grounds. A visitor puts it at about six metres round.",
       "found_by_reader": {
         "sighting_id": "6a9217d8-8466-480f-9831-3b3255721cce",
         "date": "2026-11-22"
@@ -112,7 +112,7 @@
         "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
       },
       "curation_status": "flagged",
-      "verify_notes": "2026-11-22 reader judge: sent by a reader (6a9217d8-8466-480f-9831-3b3255721cce, 2026-11-22, through the app). Photographs viewed: the whole oak from the path, a tall straight trunk rising into a broad crown of yellow autumn leaves, an old white house with dark shutters behind, a bench at its foot, sunny daylight, colour; a second frame looks up the furrowed trunk, a third shows the steel plaque at its foot: 'Stiel-Eiche, Quercus robur. Mit rund 350 Jahren eine der ältesten Eichen in Bremen', number 138. The GPS fix lies on the path Unter den Eichen, Riensberg (OpenStreetMap reverse lookup), about 140 m south of the Focke-Museum. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Pedunculate Oak in Horn-Lehe', species 'Pedunculate Oak', age '350', girth 600 cm; the age is also the plaque's, the girth is theirs only. No register entry within 100 m (corroborate.py).",
+      "verify_notes": "2026-11-22 reader judge: sent by a reader (6a9217d8-8466-480f-9831-3b3255721cce, 2026-11-22, through the app). Photographs viewed: the whole oak from the path, a tall straight trunk rising into a broad crown of yellow autumn leaves, an old white house with dark shutters behind, a bench at its foot, sunny daylight, colour; a second frame looks up the furrowed trunk, a third shows the steel plaque at its foot: 'Stiel-Eiche, Quercus robur. Mit rund 350 Jahren eine der ältesten Eichen in Bremen', number 138. The GPS fix lies on the path Unter den Eichen, Riensberg (OpenStreetMap reverse lookup), about 140 m south of the Focke-Museum. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Pedunculate Oak in Horn-Lehe', species 'Pedunculate Oak', age '350', girth 600 cm; the age is also the plaque's, the girth is theirs only. No register entry within 100 m (corroborate.py).\n2026-12-15 visitor's note (2026-12-15 note check): 'one of the oldest oaks in Bremen', which the plaque says too; now in the story from the plaque.",
       "photo": {
         "url": "https://ancienttrees.app/photos/hrn_002-old-oak-by-the-focke-museum.jpg",
         "license": "Provided by a reader through Ancient Trees, all rights reserved",
@@ -160,7 +160,7 @@
       "id": "hrn_003",
       "name": "The Nationalerbe Sequoia of Riensberg Cemetery",
       "species": "Giant Sequoia (Sequoiadendron giganteum)",
-      "age_estimate": "about 160 years, by a reader's estimate",
+      "age_estimate": "about 160 years, by a visitor's estimate",
       "age_min": null,
       "age_max": null,
       "location": {
@@ -174,7 +174,7 @@
       "verified_sources": [
         "Sign beside the tree, photographed by the reader on 2026-11-22: 'Dieser Bergmammutbaum (Sequoiadendron giganteum) wurde vom zuständigen Kuratorium am 10. Februar 2022 als Nationalerbe-Baum Deutschlands ausgerufen ... Er gehört damit zu den 100 bedeutendsten Bäumen Deutschlands.' (Deutsche Dendrologische Gesellschaft, Umweltbetrieb Bremen, nationalerbe-baeume.de)"
       ],
-      "story": "\"The national heritage tree of 2022,\" wrote the reader who sent us this giant sequoia from Bremen's Riensberg cemetery, and the steel sign in front of it bears them out. On 10 February 2022 the board behind Germany's national heritage trees named it a Nationalerbe-Baum, one of the hundred most significant trees in the country, to be protected and cared for so that it can live on for centuries more. The same reader had just photographed an old oak nearby and sent us both on one November day.\n\nIt stands among family graves behind black iron railings. From below, its reddish trunk climbs straight and fluted through tiers of drooping, curling limbs until it clears the oaks and beeches around it. From across the cemetery the crown is a dark green spire against the sky, taller than anything near it, and close up the soft, stringy bark runs in deep vertical ridges.\n\nThe reader puts it at about 160 years old and 7.3 metres round; those are their figures, not a measurement we have seen. The sign adds that a giant sequoia can live well beyond a thousand years, so by the standards of its own kind this one is still young.\n\nThe heritage scheme is an initiative of the German Dendrological Society, here with Bremen's Umweltbetrieb. The sign asks visitors to keep off the ground around the tree to spare its roots, so look up from the path.",
+      "story": "On 10 February 2022 this giant sequoia was named a Nationalerbe-Baum, one of the hundred most significant trees in Germany, to be protected for centuries to come. It stands among family graves in Bremen's Riensberg cemetery. A visitor puts it at about 7.3 metres round. The sign asks people to stay off the ground around it, to spare its roots.",
       "age_basis": "source",
       "found_by_reader": {
         "sighting_id": "84541e96-06d1-42e2-bec6-1c2cd9dfb5d7",

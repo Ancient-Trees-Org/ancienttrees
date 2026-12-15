@@ -1,0 +1,38 @@
+[
+ {
+  "id": "",
+  "official_register": null,
+  "location_site": null,
+  "name": "The Bucket Tree",
+  "species": "Macrocarpa (Hesperocyparis macrocarpa)",
+  "age_estimate": "planted in the 1850s",
+  "age_min": 160,
+  "age_max": 175,
+  "girth_cm": null,
+  "height_m": null,
+  "place": "Tawa, Wellington",
+  "location": {
+   "address": "Boscobel Lane, Tawa, Wellington (beside Willowbank Reserve entrance, near Takapu Road station)",
+   "latitude": -41.1846943,
+   "longitude": 174.8274008,
+   "neighbourhood": "Tawa"
+  },
+  "verified_sources": [
+   "https://www.treeoftheyear.co.nz/2026-trees-1/the-bucket-tree",
+   "https://www.scoop.co.nz/stories/AK2607/S00303/the-bucket-tree-wins-new-zealand-tree-of-the-year-2026.htm",
+   "https://www.poriruanews.co.nz/2026/07/09/tawas-bucket-tree-wins-national-title/",
+   "https://www.kcnews.co.nz/2026/07/05/bucket-tree-tops-national-leaderboard/"
+  ],
+  "access": "Free, view only. Stands beside Boscobel Lane, a public street with a pavement (OpenStreetMap), at the Boscobel Lane entrance to Willowbank Reserve (OSM: toilets, drinking fountain, car park, 40 m away) and 150 m from Takapu Road railway station. Look from the pavement; do not climb the fence. Land ownership not stated by any page read.",
+  "location_precision": "confirmed",
+  "curation_status": "flagged",
+  "inat_ids": [],
+  "inat_open_photos": [],
+  "pin_source": {
+   "kind": "OpenStreetMap node",
+   "ref": "node 3405135392 'The Bucket Tree' (natural=tree), version 1 from 2015",
+   "date": "2026-12-15"
+  },
+  "verify_notes": "WINNER of New Zealand Tree of the Year 2026 (NZ Notable Trees Trust, announced 9 July 2026; ahead of The Sangro Survivor and Old Goff; Scoop release). WHAT IT IS: a macrocarpa planted in the 1850s on Boscobel Farm, named the 'Earp Macrocarpa' after the farm's original owner William Earp; trimmed since about 1879 into the shape of an upturned bucket, 'nearly 150 years' (treeoftheyear.co.nz; Scoop; Porirua News). Official line: 'part tree, part living sculpture, and entirely unique' (Brad Cadwallader, Tree of the Year chair, Porirua News). Its claim is character and continuity of care, not age or size. NO girth or height on any page I may use (the register that has them is off limits). Age: 1850s planting from the sources, so about 170 years; age_min/max derived from 'planted in the 1850s' to 2026. ALIVE: 2026 news, still being trimmed. Porirua News photo caption describes it beside a roadside fence (read via fetch summary, p=20116); no page I read says in words that it can be seen from the road, so location is from OSM: node is 6 m from Boscobel Lane (public street, sidewalk mapped), no access tags. OSM address of the node is Boscobel Lane, Southgate, Tawa. No iNaturalist observation of the tree itself (observations within 50 m are other species; none of this tree), so the pin is one OSM node, no second fix. Other details I could not fetch (Stuff/The Post paywall or bot-blocked, not retried): who prunes it now. Disputes: none seen. Do not use treeregister.nz figures. Tells it apart: the only bucket-shaped macrocarpa; the Boscobel Lane reserve entrance is next to it."
+ }
+]

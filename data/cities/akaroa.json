@@ -2,9 +2,9 @@
   "city": "Akaroa",
   "country": "New Zealand",
   "status": "needs_curation",
-  "intro": "Akaroa lies at the heart of Banks Peninsula, the old volcano east of Christchurch. On the way there, where the road reaches Hilltop, a short walk off the Summit Road leads into Montgomery Park Scenic Reserve, a patch of native bush run by the Department of Conservation. In it stands a forked tōtara 8.5 metres round that the Department of Conservation says may be 2,000 years old. A reader sent us its photograph.",
+  "intro": "Akaroa lies at the heart of Banks Peninsula, the old volcano east of Christchurch. On the way there, where the road reaches Hilltop, a short walk off the Summit Road leads into Montgomery Park Scenic Reserve, a patch of native bush run by the Department of Conservation. In it stands a forked tōtara 8.5 metres round that the Department of Conservation says may be 2,000 years old. A visitor sent us its photograph.",
   "meta_description": "The giant tōtara of Montgomery Park on Banks Peninsula, which DOC says may be 2,000 years old: where it stands and how to walk to it.",
-  "hero_tree_id": "akr_001",
+  "hero_tree_id": "akr_002",
   "oldest_tree_id": "akr_001",
   "trees": [
     {
@@ -23,7 +23,7 @@
         "longitude": 172.87012441760248,
         "neighbourhood": "Montgomery Park Scenic Reserve"
       },
-      "story": "The Department of Conservation says this tōtara may be 2,000 years old. It stands a few minutes' walk into the bush of Montgomery Park Scenic Reserve, just off the Summit Road at Hilltop, on the road from Christchurch to Akaroa across Banks Peninsula.\n\nDOC calls it a huge forked lowland tōtara, 8.5 metres round. The New Zealand Tree Register measured it at 819 centimetres, 19.8 metres tall, with a crown nearly 25 metres across, and describes two stems rising from one great flare of roots, much decayed inside, with an old scar where a large limb on the southern stem broke away. In this exposed spot, the register warns, more of it may fall one day.\n\nA reader who sent us its photograph stood at the foot of it. The trunk, ribbed and grey, spreads into roots that grip the path like fingers, and splits above head height into two stems that disappear into a dense, dark-green crown.\n\nPark in the small pull-off 200 metres along the Summit Road from Hilltop. DOC warns of ongaonga, the native tree nettle, along the track. It has a very strong sting, so keep to the path.",
+      "story": "The Department of Conservation says this tōtara may be 2,000 years old. The New Zealand Tree Register measured it at 819 centimetres round and 19.8 metres tall, and warns that the trunk is much decayed inside and more of it may fall. It stands a few minutes' walk into Montgomery Park Scenic Reserve, off the Summit Road at Hilltop. Watch for ongaonga, the native tree nettle, along the track.",
       "how_to_recognise": "A few minutes into the bush from the Summit Road: a huge grey ribbed trunk on a wide flare of roots across the path, forking above head height into two stems under a dense dark-green crown.",
       "verified_sources": [
         "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/banks-peninsula-area/things-to-do/big-tree-walk-montgomery-scenic-reserve/",
@@ -61,11 +61,54 @@
         "sighting_id": "tip-908",
         "note": "Photographed by a reader and sent through the website with an account (2026-11-16); a viewing pass approved it on 2026-11-16: the trunk from its root flare into the crown, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       }
+    },
+    {
+      "id": "akr_002",
+      "name": "The Big Tōtara of Hinewai",
+      "species": "Tōtara (Podocarpus totara)",
+      "age_estimate": "about 600 years, by the sign at the tree",
+      "age_min": 500,
+      "age_max": 700,
+      "age_basis": "source",
+      "girth_cm": 591,
+      "location": {
+        "address": "Hinewai Reserve, Long Bay Road, above Ōtānerito Bay, Banks Peninsula",
+        "latitude": -43.8100798,
+        "longitude": 173.0239337,
+        "neighbourhood": "Hinewai Reserve"
+      },
+      "story": "This tōtara is male, and the sign beside it says so. Tōtara trees are one or the other, so this one never carries the red fruit. The same sign gives its age as about 600 years and its trunk as 1.88 metres across, which is nearly six metres round. It stands in Hinewai Reserve above Ōtānerito Bay, where native forest is growing back on former farmland.",
+      "how_to_recognise": "You can recognise it by the sign at its foot, which names it a male tōtara of about 600 years and 1.88 metres across. It stands in Hinewai Reserve, above Ōtānerito Bay.",
+      "verified_sources": [
+        "The sign at the tree ('Tōtara, Podocarpus (male), age c. 600 yrs, diameter 1.88 m'), photographed in https://www.inaturalist.org/observations/177963701",
+        "https://www.hinewai.org.nz/ (Maurice White Native Forest Trust: public walking tracks)",
+        "OpenStreetMap node 3270091965 (Big Totara)"
+      ],
+      "access": "Free. The Maurice White Native Forest Trust owns Hinewai Reserve and keeps about 20 km of walking tracks open to the public. Some are steep, and slippery after rain.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "OpenStreetMap node",
+        "ref": "3270091965; iNaturalist 177963701 stands 2 m away, 326757826 4 m",
+        "date": "2025-11-16"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Sign at the tree read from a photograph of 2023-08-12: Tōtara, Podocarpus, male, age c. 600 yrs, diameter 1.88 m. Girth 591 cm is derived from that diameter. Male: tōtara trees are either male or female, so this one never bears the red fruit. Hinewai is privately owned by the trust and opened to walkers; native forest regrowing on former farmland. Stands within reach of Akaroa. Not the Giant Tōtara of Montgomery Park (akr_001), which is older and near Hilltop.",
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/309594084/large.jpg",
+        "license": "CC0",
+        "attribution": "mikoikoi, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/177963701",
+        "status": "approved",
+        "width": 768,
+        "height": 1024,
+        "taken_month": 8,
+        "taken_month_basis": "the observation's date, 2023-08-12"
+      }
     }
   ],
   "question_meta": "The giant tōtara of Montgomery Park on Banks Peninsula, which DOC says may be 2,000 years old: where it stands and how to walk to it.",
   "question_answer": "The Giant Tōtara of Montgomery Park stands at Montgomery Park Scenic Reserve, Summit Road, near Hilltop, Banks Peninsula. Department of Conservation reserve, open to walk: park in the small pull-off 200 m along the Summit Road from Hilltop and walk a few minutes into the bush.",
-  "question_context": "The Department of Conservation says this tōtara may be 2,000 years old. It stands a few minutes' walk into the bush of Montgomery Park Scenic Reserve, just off the Summit Road at Hilltop, on the road from Christchurch to Akaroa across Banks Peninsula. DOC calls it a huge forked lowland tōtara, 8.5 metres round. The New Zealand Tree Register measured it at 819 centimetres, 19.8 metres tall, with a crown nearly 25 metres across, and describes two stems rising from one great flare of roots, much decayed inside, with an old scar where a large limb on the southern stem broke away. In this exposed spot, the register warns, more of it may fall one day. A reader who sent us its photograph stood at the foot of it. The trunk, ribbed and grey, spreads into roots that grip the path like fingers, and splits above head height into two stems that disappear into a dense, dark-green crown. Park in the small pull-off 200 metres along the Summit Road from Hilltop. DOC warns of ongaonga, the native tree nettle, along the track. It has a very strong sting, so keep to the path.",
+  "question_context": "The Department of Conservation says this tōtara may be 2,000 years old. It stands a few minutes' walk into the bush of Montgomery Park Scenic Reserve, just off the Summit Road at Hilltop, on the road from Christchurch to Akaroa across Banks Peninsula. DOC calls it a huge forked lowland tōtara, 8.5 metres round. The New Zealand Tree Register measured it at 819 centimetres, 19.8 metres tall, with a crown nearly 25 metres across, and describes two stems rising from one great flare of roots, much decayed inside, with an old scar where a large limb on the southern stem broke away. In this exposed spot, the register warns, more of it may fall one day. A visitor who sent us its photograph stood at the foot of it. The trunk, ribbed and grey, spreads into roots that grip the path like fingers, and splits above head height into two stems that disappear into a dense, dark-green crown. Park in the small pull-off 200 metres along the Summit Road from Hilltop. DOC warns of ongaonga, the native tree nettle, along the track. It has a very strong sting, so keep to the path.",
   "faq": [
     {
       "q": "Can I visit The Giant Tōtara of Montgomery Park?",

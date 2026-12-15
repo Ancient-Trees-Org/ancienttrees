@@ -1,0 +1,63 @@
+{
+  "city": "Ongaonga",
+  "country": "New Zealand",
+  "status": "needs_curation",
+  "intro": "Ongaonga is a village in Central Hawke's Bay, on the east side of the North Island. Nearby, off Makaretu Road, about 40 hectares of old forest survive as A'Deane's Bush. A short loop walk leads to a tōtara about 34 metres high that takes at least seven people to encircle. Its age is put at about 600 years. Long-tailed bats live in the forest.",
+  "meta_description": "A giant tōtara about 34 metres high stands in A'Deane's Bush near Ongaonga, Central Hawke's Bay. The loop walk is free and takes 30 minutes.",
+  "hero_tree_id": "ong_001",
+  "oldest_tree_id": "ong_001",
+  "question_meta": "The oldest known tree near Ongaonga is the great tōtara of A'Deane's Bush, said to be about 600 years old, on a free 30-minute loop walk.",
+  "question_answer": "The oldest known tree near Ongaonga is the great tōtara of A'Deane's Bush, said to be about 600 years old and about 34 metres high. The reserve is on Makaretu Road, signposted from State Highway 50, and the loop walk to the tree is free and takes half an hour.",
+  "question_context": "A'Deane's Bush stands on a flat river terrace. Mataī and kahikatea make up most of the forest, and this is the only giant tōtara on the path. Take the left fork and you reach it about halfway round.\n\nThe entrance is easy to miss. Along Makaretu Road, 4.6 kilometres from the turn-off, an overgrown grass track on the right runs to a small parking area by a fence. A group of volunteers, the Friends of A'Deane's Bush, has worked on the forest with the Department of Conservation since 2007.\n\nIt takes at least seven people to get their arms around this tōtara, says the Department of Conservation. It is about 34 metres high, and nearly 15 of those are bare trunk before the first branch. Its age is put at about 600 years. Around it stand some 40 hectares of forest the loggers left, looked after by volunteers since 2007, with long-tailed bats and a small native bird, the rifleman, that has been brought back.",
+  "faq": [
+    {
+      "q": "How long is the walk in A'Deane's Bush?",
+      "a": "The loop is about one kilometre and takes about 30 minutes. The great tōtara is about halfway round, on the left fork."
+    },
+    {
+      "q": "How do I find A'Deane's Bush?",
+      "a": "Turn off State Highway 50 at the sign for Makaretu Road. After 4.6 kilometres a grass track on the right leads to a small parking area by a fence."
+    }
+  ],
+  "trees": [
+    {
+      "id": "ong_001",
+      "name": "The Great Tōtara of A'Deane's Bush",
+      "species": "Tōtara (Podocarpus totara)",
+      "age_estimate": "said to be about 600 years",
+      "girth_cm": 880,
+      "height_m": 33.7,
+      "location": {
+        "address": "A'Deanes Bush Scenic Reserve, Makaretu Road, near Ongaonga, Central Hawke's Bay",
+        "latitude": -39.9305784,
+        "longitude": 176.3008489,
+        "neighbourhood": "Ongaonga"
+      },
+      "story": "It takes at least seven people to get their arms around this tōtara, says the Department of Conservation. It is about 34 metres high, and nearly 15 of those are bare trunk before the first branch. Its age is put at about 600 years. Around it stand some 40 hectares of forest the loggers left, looked after by volunteers since 2007, with long-tailed bats and a small native bird, the rifleman, that has been brought back.",
+      "how_to_recognise": "You can recognise it by a trunk that takes seven people to encircle, the only giant tōtara on the loop. It stands about halfway round, on the left fork.",
+      "verified_sources": [
+        "https://www.doc.govt.nz/parks-and-recreation/places-to-go/hawkes-bay/places/adeanes-bush-and-monckton-scenic-reserves/things-to-do/adeanes-bush-walk/",
+        "https://www.rankers.co.nz/experiences/10292-A_Deane_s_Bush_Walk",
+        "https://www.nzherald.co.nz/the-country/news/friends-of-adeanes-bush-celebrate-ten-years/BLDY72WOCXVRD2RDYLOX4SZZXM",
+        "https://www.nzherald.co.nz/hawkes-bay-today/news/author-philip-simpson-says-totara-a-unique-taonga/2CUMSVFECJK4NL7HOJZ5IPNOC4"
+      ],
+      "access": "Free. Signposted from SH50 along Makaretu Road; after 4.6 km an overgrown grass track on the right leads to a small parking area by a fence. The loop is about 1 km, 30 minutes in all.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "OpenStreetMap node",
+        "ref": "node at -39.9305784,176.3008489 (girth 8.8 m, height 33.7 m per OSM tags as given in brief); iNaturalist fixes within 15 m, e.g. 412373842",
+        "date": "2026-11-01"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "DOC: about 34 m high, 'takes at least 7 people to encircle its trunk with their arms', the focal point of the track starting at the reserve entrance. DOC calls it a 'survivor' (via Hawke's Bay Today interview with Philip Simpson, author of Totara: A Natural and Cultural History; the 600-year age and 'enormous' come from the interviewer, not DOC or Simpson). Hawke's Bay Today: 34 m, 'one of the largest in the country'. Girth conflict: OSM 8.8 m; rankers.co.nz says girth 2.65 m (almost certainly a diameter; 2.65 m x pi = 8.3 m, consistent with OSM and with seven people hugging it). Height 33.7 m, clean bole 14.7 m (rankers). Age 600 yr is unsourced estimate; an iNaturalist note (2026-11-01) also says 600 yo (est). Alive: iNaturalist observation 2026-11-01. Reserve: 38.5-40 ha remnant of logged forest on a flat river terrace, mataI and kahikatea dominated; Friends of A'Deane's Bush (John and Jay Benton) restoring since 2007 with DOC; long-tailed bats, kereru, tui, reintroduced rifleman. Big totara 'kauriesque proportions' (rankers). Only one giant totara on the loop, near the centre of the reserve.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

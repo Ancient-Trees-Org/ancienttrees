@@ -144,6 +144,7 @@ struct PendingPill: View {
             .padding(.horizontal, 7).padding(.vertical, 3)
             .background(Brand.surface, in: .capsule)
             .accessibilityHidden(true)
+            .accessibilityIdentifier("tile-pending")  // appfit's ON_A_PHOTO
     }
 }
 

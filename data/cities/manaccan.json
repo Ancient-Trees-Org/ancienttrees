@@ -19,7 +19,7 @@
         "longitude": -5.110633,
         "neighbourhood": "Carne"
       },
-      "story": "A reader walking a path above a tidal creek near Carne, on the Lizard side of the Helford River, called this \"a spectacular tree hanging over the creek\" and added that there is a lovely bench to sit and ponder. Both halves of that are easy to believe.\n\nThe trunk flares into deep, fluted buttresses at the base and rises in long vertical ridges of grey-brown bark. Several heavy limbs run out horizontally over the water, and a few of them end in old pruning cuts where the tree has been kept clear of the path. Above them the crown is dense and dark green.\n\nThe Monterey cypress comes from a pair of small groves on the California coast, yet in the mild, salt-laden air of Cornwall it grows fast and large and has become part of the creek-side landscape. We have no measurement or age for this one, so we do not guess at either. The photographs are readers', and the pin is where one of them stood to take theirs.",
+      "story": "A Monterey cypress above a tidal creek near Carne, on the Lizard side of the Helford River. The species comes from a pair of small groves on the California coast and grows fast in the mild, salty air of Cornwall.",
       "how_to_recognise": "A big Monterey cypress with a fluted, buttressed trunk and long horizontal limbs reaching out over a tidal creek, a bench beside it.",
       "verified_sources": [
         "A reader's photographs and note through the app, 2026-11-15, with a GPS fix at the tree",
@@ -86,7 +86,7 @@
       "id": "mnc_002",
       "name": "The Fig in Manaccan Church Wall",
       "species": "Common Fig (Ficus carica)",
-      "age_estimate": "at least 200 years by the parish's account; 200 to 400 by a reader's estimate",
+      "age_estimate": "at least 200 years by the parish's account; 200 to 400 by a visitor's estimate",
       "age_min": 200,
       "age_max": 400,
       "age_basis": "source",
@@ -96,7 +96,7 @@
         "longitude": -5.12654,
         "neighbourhood": "Manaccan churchyard"
       },
-      "story": "A fig tree has been growing out of the wall of Manaccan's church for at least 200 years, and nobody knows how it got there. Historic England's listing of the building mentions it in passing. The lower part of the south wall is twelfth-century work, and \"from the left-hand corner grows a very old fig tree\".\n\nThe church of St Manaccus and St Dunstan is Grade I listed and far older than its fig. The village first appears in a charter of King Edgar in 960, and the tower went up in the fourteenth and fifteenth centuries. A gardening writer who went to look explained how a tree can live in a wall at all. The wall is two faces of stone with rubble packed between them, and the roots have found their way into that core.\n\nThe reader who sent us its photographs puts it at 200 to 400 years old, by their estimate. In their words, \"The old fig tree is growing out of the walls of Manaccan Church.\" Their pictures show a gnarled, knuckled base wedged into the masonry above head height, where the south wall meets the tower, and a thicket of grey stems carrying a dome of big lobed leaves against the old stone. It is free to see from the churchyard.",
+      "story": "This fig has been growing out of the church wall for at least 200 years, and nobody knows how it got there. The wall is two faces of stone with rubble packed between them, and the roots live in that core. The south wall of Manaccan's church is partly twelfth-century. You can see the fig from the churchyard, high up where the wall meets the tower.",
       "how_to_recognise": "You can recognise it by the dome of big lobed fig leaves sprouting from the stonework above head height. It grows out of the church's south wall, at the corner where the wall meets the tower.",
       "verified_sources": [
         "https://en.wikipedia.org/wiki/St_Manaccus_and_St_Dunstan_Church",
@@ -194,7 +194,7 @@
   ],
   "question_meta": "The Monterey cypress over the creek near Carne, Manaccan, on the Helford River: what it looks like and where it stands.",
   "question_answer": "It is a large Monterey cypress growing at the edge of a tidal creek near Carne, in the parish of Manaccan on the Helford River in Cornwall. Its limbs reach out over the water, and a bench stands beside it. We have no age for it.",
-  "question_context": "A reader found this tree on the creek path near Carne and sent photographs. The trunk flares into fluted buttresses and several heavy limbs run out horizontally over the water. The Monterey cypress is native to two small groves on the California coast and grows large in Cornwall's mild air. We have no measurement or age for this tree. Several of its limbs end in old pruning cuts, where it has been kept clear of the path. In the reader's words it is a spectacular tree hanging over the creek, with a lovely bench to sit and ponder. The place is the hamlet of Carne, in the parish of Manaccan, a village on the Lizard side of the Helford River. The creek itself is not named in any source we found, so the page names the hamlet and leaves the creek unnamed. The pin is where the reader marked the trunk on the map.",
+  "question_context": "A visitor found this tree on the creek path near Carne and sent photographs. The trunk flares into fluted buttresses and several heavy limbs run out horizontally over the water. The Monterey cypress is native to two small groves on the California coast and grows large in Cornwall's mild air. We have no measurement or age for this tree. Several of its limbs end in old pruning cuts, where it has been kept clear of the path. In the visitor's words it is a spectacular tree hanging over the creek, with a lovely bench to sit and ponder. The place is the hamlet of Carne, in the parish of Manaccan, a village on the Lizard side of the Helford River. The creek itself is not named in any source we found, so the page names the hamlet and leaves the creek unnamed. The pin is where the visitor marked the trunk on the map.",
   "faq": [
     {
       "q": "Where is it?",

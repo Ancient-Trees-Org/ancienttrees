@@ -8,7 +8,7 @@ before: a pass reporting success is exactly as cheap to produce as a pass that
 did the work.
 
 The build enforces some of this already (tree coverage in getStaticPaths, the
-40-250 word bar), but it enforces it by REFUSING TO BUILD, which on a static
+8-250 word bar), but it enforces it by REFUSING TO BUILD, which on a static
 site means the whole deploy dies over one long paragraph in one story. This
 runs first, names every problem at once, and costs nothing.
 
@@ -152,7 +152,7 @@ def check(lang, slug):
             out.append("%s: name is %d chars; the tree page title caps at 60"
                        % (tid, len(t["name"])))
 
-    slo, shi = (90, 600) if lang in CJK else (40, 250)
+    slo, shi = (15, 600) if lang in CJK else (8, 250)
     # Mirror the English rather than demanding every field. A translation
     # cannot supply what the canonical file does not have, and CLAUDE.md
     # allows an empty age outright ("a missing age is fine, and so is an

@@ -2,8 +2,8 @@
   "city": "Khao Yai",
   "country": "Thailand",
   "status": "needs_curation",
-  "intro": "Khao Yai was Thailand's first national park, a sweep of monsoon forest and grassland on the hills north-east of Bangkok. Beside one of its forest trails stands a giant strangler fig whose trunk is a hollow cage of roots, the tree it once grew on long gone from the middle. A reader sent us its photograph, with daylight shining through the gaps in its roots.",
-  "meta_description": "A giant strangler fig in Khao Yai National Park, Thailand, hollow where its host tree stood: what a reader found and how to see it.",
+  "intro": "Khao Yai was Thailand's first national park, a sweep of monsoon forest and grassland on the hills north-east of Bangkok. Beside one of its forest trails stands a giant strangler fig whose trunk is a hollow cage of roots, the tree it once grew on long gone from the middle. A visitor sent us its photograph, with daylight shining through the gaps in its roots.",
+  "meta_description": "A giant strangler fig in Khao Yai National Park, Thailand, hollow where its host tree stood: what a visitor found and how to see it.",
   "hero_tree_id": "kya_001",
   "oldest_tree_id": "kya_001",
   "trees": [
@@ -11,7 +11,7 @@
       "id": "kya_001",
       "name": "The Hollow Strangler Fig of Khao Yai",
       "species": "Fig (Ficus sp.)",
-      "age_estimate": "about 500 years, by a reader's estimate",
+      "age_estimate": "about 500 years, by a visitor's estimate",
       "age_min": null,
       "age_max": null,
       "location": {
@@ -22,7 +22,7 @@
       },
       "how_to_recognise": "Beside the trail on a slope of red earth: a giant fig whose trunk is a cage of grey roots, hollow inside where its host tree once stood, with daylight showing through the gaps and great flat roots running down the slope.",
       "access": "Inside Khao Yai National Park, which charges an entry fee. Some of the park's forest trails may only be walked with a ranger or guide; ask at the visitor centre.",
-      "story": "\"There used to be another tree in the middle,\" wrote the reader who sent us this fig from Khao Yai National Park, Thailand's first national park, and the photograph shows what they mean.\n\nThis is a strangler fig. These figs start life as a seed left by a bird high in the branches of another tree, and send their roots down its trunk to the soil. Over the years the roots thicken, press together and close round the host, which dies inside them and rots away. What stands in the forest now is the fig's own cage of roots, a lattice of grey columns climbing out of the red earth into a crown far above, with daylight shining through the gaps where the other tree once stood.\n\nThe scale is in the picture too. A person standing at its foot reaches barely past the first flare of the roots, which spread down the slope in great flat ribs.\n\nThe reader puts it at 500 years old and its girth at thirty metres. Those figures are theirs, not a measurement we have seen, and a fig with no single trunk is hard to measure or to date. Which fig it is we would like a reader to tell us.\n\nStand back on the path and look up into the hollow where the host tree used to be.",
+      "story": "A strangler fig in Khao Yai, Thailand's first national park. It began as a seed high in the branches of another tree and closed its roots around the trunk. That tree died and rotted away, and daylight now shines through the gap.",
       "verified_sources": [],
       "age_basis": "source",
       "found_by_reader": {
@@ -55,13 +55,13 @@
       }
     }
   ],
-  "question_meta": "A giant strangler fig in Khao Yai National Park, Thailand, hollow where its host tree stood: what a reader found and how to see it.",
-  "question_answer": "The Hollow Strangler Fig of Khao Yai stands beside a forest trail in Khao Yai National Park, which the reader calls Route 3. The park charges an entry fee.",
-  "question_context": "A reader who walked a forest trail in Khao Yai National Park sent us this fig, with a note that says it all: there used to be another tree in the middle. It is a strangler fig, a tree that begins as a seed in the branches of another and sends its roots down to the ground. Those roots thicken and fuse around the host until it dies and rots away inside them, and what is left is the fig's own trunk, a cage of grey roots, hollow in the centre. In the reader's photograph daylight shines through the gaps where the host once stood, and the roots flare out across a slope of red earth in great flat ribs, dwarfing a person at the foot. The reader puts the fig at about 500 years old and its girth at thirty metres; those are their figures, not a measurement we have seen, and a fig without a single trunk is hard to date. Khao Yai was Thailand's first national park; it charges an entry fee, and some of its forest trails are walked with a ranger or guide, so ask at the visitor centre before you set out.",
+  "question_meta": "A giant strangler fig in Khao Yai National Park, Thailand, hollow where its host tree stood: what a visitor found and how to see it.",
+  "question_answer": "The Hollow Strangler Fig of Khao Yai stands beside a forest trail in Khao Yai National Park, which the visitor calls Route 3. The park charges an entry fee.",
+  "question_context": "A visitor who walked a forest trail in Khao Yai National Park sent us this fig, with a note that says it all: there used to be another tree in the middle. It is a strangler fig, a tree that begins as a seed in the branches of another and sends its roots down to the ground. Those roots thicken and fuse around the host until it dies and rots away inside them, and what is left is the fig's own trunk, a cage of grey roots, hollow in the centre. In the visitor's photograph daylight shines through the gaps where the host once stood, and the roots flare out across a slope of red earth in great flat ribs, dwarfing a person at the foot. The visitor puts the fig at about 500 years old and its girth at thirty metres; those are their figures, not a measurement we have seen, and a fig without a single trunk is hard to date. Khao Yai was Thailand's first national park; it charges an entry fee, and some of its forest trails are walked with a ranger or guide, so ask at the visitor centre before you set out.",
   "faq": [
     {
       "q": "Where is the strangler fig in Khao Yai?",
-      "a": "Beside a forest trail in Khao Yai National Park that the reader who sent it calls Route 3. Our pin marks where they stood."
+      "a": "Beside a forest trail in Khao Yai National Park that the visitor who sent it calls Route 3. Our pin marks where they stood."
     },
     {
       "q": "Can I visit the Hollow Strangler Fig of Khao Yai?",
@@ -69,7 +69,7 @@
     },
     {
       "q": "How old is the strangler fig in Khao Yai?",
-      "a": "The reader who sent it puts it at about 500 years. That is their estimate; we have no measurement or record of its age."
+      "a": "The visitor who sent it puts it at about 500 years. That is their estimate; we have no measurement or record of its age."
     }
   ]
 }

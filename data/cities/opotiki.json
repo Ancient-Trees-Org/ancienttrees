@@ -1,0 +1,62 @@
+{
+  "city": "Ōpōtiki",
+  "country": "New Zealand",
+  "status": "needs_curation",
+  "intro": "Ōpōtiki is a town in the eastern Bay of Plenty, on the North Island. In the bush of Hukutaia Domain, outside the town, stands Taketakerau, a pūriri more than 20 metres round that tradition makes over 2,000 years old. It was a burial tree of the Upokorehe people, whose dead were laid in its hollow trunk. Tracks lead to it, and visitors are asked to stay on them.",
+  "meta_description": "Taketakerau is a pūriri over 20 metres round in Hukutaia Domain, Ōpōtiki, a burial tree said to be more than 2,000 years old. Entry is free.",
+  "hero_tree_id": "opk_001",
+  "oldest_tree_id": "opk_001",
+  "question_meta": "The oldest tree at Ōpōtiki is Taketakerau, a hollow pūriri said to be more than 2,000 years old. It stands in Hukutaia Domain and is free to visit.",
+  "question_answer": "The oldest tree at Ōpōtiki is Taketakerau, a hollow pūriri that tradition puts at more than 2,000 years old. It stands in the centre of the bush at Hukutaia Domain, where signposted walking tracks lead to it. Entry is free, and visitors are asked to stay on the tracks and be respectful.",
+  "question_context": "The Upokorehe are a hapū, or kinship group, of the Whakatōhea people. They placed the bones of their most distinguished dead inside the trunk. Accounts differ on whether the tree is still tapu, which is reason enough to behave as if it is. Keep to the path and leave the trunk alone.\n\nThe domain is a patch of native bush of about five hectares, owned by the district council and looked after by a care group. There is parking, with seats and toilets.\n\nTaketakerau is a burial tree. The Upokorehe, a hapū of Whakatōhea, laid the bones of their distinguished dead inside its hollow trunk. By one account the bones were later taken out and reburied and the tapu lifted, while another still calls the tree highly tapu. The pūriri is between 20 and 22 metres round and a little over 20 metres high, and tradition makes it more than 2,000 years old.",
+  "faq": [
+    {
+      "q": "Can you visit Taketakerau?",
+      "a": "Yes. Hukutaia Domain is open to the public and free. Stay on the formed tracks and treat the tree with respect, as a burial place."
+    },
+    {
+      "q": "How old is Taketakerau?",
+      "a": "Tradition says more than 2,000 years, and published figures go up to 2,500."
+    }
+  ],
+  "trees": [
+    {
+      "id": "opk_001",
+      "name": "Taketakerau",
+      "species": "Pūriri (Vitex lucens)",
+      "age_estimate": "over 2,000 years by tradition",
+      "age_min": 2000,
+      "age_max": 2500,
+      "girth_cm": 2040,
+      "height_m": 21,
+      "location": {
+        "address": "Hukutaia Domain, Ōpōtiki",
+        "latitude": -38.0696526,
+        "longitude": 177.2653214,
+        "neighbourhood": "Hukutaia, Ōpōtiki"
+      },
+      "story": "Taketakerau is a burial tree. The Upokorehe, a hapū of Whakatōhea, laid the bones of their distinguished dead inside its hollow trunk. By one account the bones were later taken out and reburied and the tapu lifted, while another still calls the tree highly tapu. The pūriri is between 20 and 22 metres round, and tradition makes it more than 2,000 years old. Visitors are asked to keep to the formed tracks.",
+      "how_to_recognise": "You can recognise it by the hollow trunk of a pūriri more than 20 metres round, signposted from the tracks. It stands in the centre of the bush at Hukutaia Domain, near Ōpōtiki.",
+      "verified_sources": [
+        "https://opotiki.info/node/1730",
+        "https://www.waymarking.com/waymarks/wmJGY0_Taketakerau_Hukutaia_Domain_Opotiki_North_Island_NEW_ZEALAND",
+        "https://nzherald.co.nz/travel/have-a-tranquil-picnic-in-opotiki/2LP4S34BJAO6LWNXBXXCH3NNIM"
+      ],
+      "access": "Free. Hukutaia Domain is a council reserve with parking, seats and toilets, and walking tracks lead to the signposted tree. Stay on the formed tracks and treat it with respect, as a burial place.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "OpenStreetMap node",
+        "ref": "natural=tree node at -38.0696526,177.2653214; iNaturalist 195243003 (accuracy 1 m) is about 17 m away",
+        "date": "2023-11-15"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Burial tree of the Upokorehe hapū of Whakatōhea: the hollow trunk held the bones of the distinguished dead (opotiki.info). TAPU DISPUTE: opotiki.info calls it 'highly tapu'; Waymarking says the bones were removed and reburied long ago and the original tapu was lifted. Treat as respected: Waymarking's visitor request is to stay on the formed tracks and be respectful at this historical and cultural site; no keeper's page asking people not to visit was found. Size conflict: Waymarking about 67 ft girth (about 20.4 m) and over 70 ft high (about 21 m), over 2,000 years; NZ Herald (21 Mar 2004) about 23 m high and about 22 m girth, around 2,000 years; opotiki.info 2,000 to 2,500 years. iNaturalist notes copy the 67 ft / 70 ft / 2000 years wording. Domain is about 4.5 to 5 ha (sources vary), reserve date varies (1900s, 1918, 1930s). Alive: iNaturalist 2023-11-15, accuracy 1 m. Tradition says a storm in 1913 broke a branch and exposed the bones (from a search snippet of a 2018 NZPCN newsletter, not fetched; do not rely). Notable Trees Register not used.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

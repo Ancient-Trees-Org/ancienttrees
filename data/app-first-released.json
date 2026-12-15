@@ -1,5 +1,5 @@
 {
- "note": "App-only trees released to the website: they get their pages, under the googlebot noindex of the reader cut like any page without reader content. Read by scripts/findable.py app_only() and site/src/lib/app-first.ts. Hidde, 2026-11-06, before the Guardian and Bristol24/7 pieces, every app-only UK tree at once: \"lift limit once! this is exceptional curcumstance\". A one-off: the 25-a-day pace and APP FIRST hold for every other tree. Emptying ids takes the pages off again (each then needs a redirect, hard rule 3). Second exception, Hidde 2026-12-05, before his RTE Radio 1 Mooney Goes Wild interview: every app-only tree in the Republic of Ireland (63), \"Yes, give them pages\". Third exception, Hidde 2026-12-10, rich countries before big-name press (\"zwitserland en noorwegen en zweden doen daar is money\", \"en luxemburg\"): the new Zurich, Basel, Luxembourg City and Stockholm trees, 25, within the day's pace; Oslo and Lucerne follow on a later day.",
+ "note": "App-only trees released to the website: they get their pages, under the googlebot noindex of the reader cut like any page without reader content. Read by scripts/findable.py app_only() and site/src/lib/app-first.ts. Hidde, 2026-11-06, before the Guardian and Bristol24/7 pieces, every app-only UK tree at once: \"lift limit once! this is exceptional curcumstance\". A one-off: the 25-a-day pace and APP FIRST hold for every other tree. Emptying ids takes the pages off again (each then needs a redirect, hard rule 3). Second exception, Hidde 2026-12-05, before his RTE Radio 1 Mooney Goes Wild interview: every app-only tree in the Republic of Ireland (63), \"Yes, give them pages\". Third exception, Hidde 2026-12-10, rich countries before big-name press (\"zwitserland en noorwegen en zweden doen daar is money\", \"en luxemburg\"): the new Zurich, Basel, Luxembourg City and Stockholm trees, 25, within the day's pace; Oslo and Lucerne follow on a later day. Fourth exception, Hidde 2026-12-15, before the New Zealand press mails: the 29 new New Zealand trees at once, as Ireland (\"ja\").",
  "released": "2026-11-06",
  "ids": [
   "adl_001",
@@ -211,6 +211,35 @@
   "sto_011",
   "sto_012",
   "sto_013",
-  "sto_014"
+  "sto_014",
+  "wai_003",
+  "akl_006",
+  "akl_007",
+  "chc_007",
+  "chc_008",
+  "chc_009",
+  "chc_010",
+  "akr_002",
+  "sqk_002",
+  "kti_002",
+  "wlg_001",
+  "kke_001",
+  "rsl_001",
+  "phi_001",
+  "pfp_001",
+  "opk_001",
+  "rti_001",
+  "mmt_001",
+  "oto_001",
+  "wgn_001",
+  "ong_001",
+  "npl_001",
+  "hln_001",
+  "wnk_001",
+  "plf_001",
+  "krm_001",
+  "krm_002",
+  "dnd_001",
+  "dnd_002"
  ]
 }

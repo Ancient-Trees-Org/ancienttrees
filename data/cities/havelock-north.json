@@ -1,0 +1,67 @@
+{
+  "city": "Havelock North",
+  "country": "New Zealand",
+  "status": "needs_curation",
+  "intro": "Havelock North is a small town beside Hastings, in Hawke's Bay on the east side of the North Island. Its tallest tree is a Tasmanian blue gum 37 metres high, in the church car park next to the Village Green. A public petition helped keep it there after the church asked to have its protection lifted. It stands behind a low fence that protects its roots.",
+  "meta_description": "The tallest tree in Havelock North is a blue gum 37 metres high beside the Village Green, kept after a public petition. It is free to see.",
+  "hero_tree_id": "hln_001",
+  "oldest_tree_id": "hln_001",
+  "question_meta": "Havelock North's most remarkable tree is a blue gum of well over a century, 37 metres high, in St Columba's car park by the Village Green.",
+  "question_answer": "The most remarkable tree in Havelock North is the blue gum in St Columba's car park, 37 metres high and more than a century old. It stands beside the Village Green in the centre and can be seen for free at any hour.",
+  "question_context": "Blue gums come from Tasmania and the south-east of Australia. Who planted this one is not recorded. One local history puts it in the mid-1860s, while the council says only that it is believed to be more than 100 years old.\n\nThe council's arborist checks the tree every year and in 2017 found it in very good health. In dry weather the species can drop a branch without warning, so admire it from the green and do not linger underneath. It is protected under the Hastings district plan.\n\nThe church tried to have this tree's protection lifted, and the town signed a petition to keep it. St Columba's owned the blue gum then, and the council sided with the petition. On New Year's Day 2011 a large limb came down on the church car park, and the tree still stayed. It is the tallest in Havelock North, 37 metres high and about 9.1 metres round.",
+  "faq": [
+    {
+      "q": "How tall is the blue gum in Havelock North?",
+      "a": "About 37 metres, with a trunk about 9.1 metres round. The council calls it the tallest tree in the town."
+    },
+    {
+      "q": "Why was the Havelock North blue gum nearly lost?",
+      "a": "Its owner at the time, the church beside it, applied to have its protection lifted. After a public petition the council kept the tree on its protected list."
+    }
+  ],
+  "trees": [
+    {
+      "id": "hln_001",
+      "name": "The Blue Gum of Havelock North",
+      "species": "Tasmanian Blue Gum (Eucalyptus globulus)",
+      "age_estimate": "over a century",
+      "age_min": 100,
+      "girth_cm": 915,
+      "height_m": 37,
+      "location": {
+        "address": "St Columba's carpark beside the Village Green, Havelock North, Hastings",
+        "latitude": -39.6691825,
+        "longitude": 176.8795518,
+        "neighbourhood": "Havelock North Village Green"
+      },
+      "story": "The church tried to have this tree's protection lifted, and the town signed a petition to keep it. St Columba's owned the blue gum then, and the council sided with the petition. On New Year's Day 2011 a large limb came down on the church car park, and the tree still stayed. It is the tallest in Havelock North, 37 metres high and about 9.1 metres round. Dropping branches in dry weather is how it saves water.",
+      "how_to_recognise": "You can recognise it as the tallest tree in Havelock North, 37 metres high and about 9.1 metres round. It stands in St Columba's car park, beside the Village Green.",
+      "verified_sources": [
+        "https://www.hastingsdc.govt.nz/our-council/news/archive/article/329/the-gum-tree-is-not-going-anywhere",
+        "https://www.nzherald.co.nz/hawkes-bay-today/news/debate-continues-over-havelock-north-gum-tree/IUIN3NVQHR4MXY3UGQXJM2MTJ4/",
+        "https://www.wikidata.org/wiki/Q134587471"
+      ],
+      "access": "Free to see at any hour from the Village Green and the street. It stands in St Columba's car park; please stay off the ground above its roots.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "OpenStreetMap node",
+        "ref": "node at -39.6691825,176.8795518 (girth 914.8 cm, 37 m per OSM tags as given in the brief); Wikidata Q134587471 coordinate -39.66911,176.879538 about 8 m away",
+        "date": "2026-12-15"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "FLAGGED: no iNaturalist observation; alive evidence is a Wikimedia Commons photo taken 2024-07-02 (File 'Blue Gum tree in Havelock North Village Green.jpg') and Hastings District Council's 2017 note that its arborist checks it yearly and found it in very good health. NOT in Frimley Park as the brief assumed: Wikidata (Q134587471, 'Large blue gum tree in Havelock North Village Green') and the council place it in the St Columba's carpark, Havelock North Domain (now the Village Green); the OSM point is the same spot. Council 2017: 'much-loved tallest tree in Havelock North', believed over 100 years old, Tasmanian Blue Gum, health very good; dropping branches in dry weather is its way of conserving moisture. Size: OSM girth 914.8 cm, height 37 m; Wikidata height 37 m, built 1860 (year only, referenced to a page I did not open). Planting date conflict: Wikidata 1860; a local history blog says mid-1860s, planter unknown (a nurseryman Boswell Danvers sold blue gum saplings then); council only 'over 100 years'; no age derived. NZ Herald 9 Feb 2011: a substantial limb fell onto the church carpark on 1 January 2011; church (which then owned the tree) had applied the year before to lift its protection, council kept the listing after a public petition; independent arborist said keep it, manage carefully, council to take over maintenance. The one thing to tell a friend: the church tried to have it cut down and the town petitioned to save it. Hastings council article 329 is on a JS-heavy page; the text was read at char offset 100000.",
+      "age_max": null,
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Blue_Gum_tree_in_Havelock_North_Village_Green.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Jakob (TheLoyalOrder), via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Blue_Gum_tree_in_Havelock_North_Village_Green.jpg",
+        "status": "approved",
+        "width": 3072,
+        "height": 4096,
+        "taken_month": 7,
+        "taken_month_basis": "the file page date, 2024-07-02"
+      }
+    }
+  ]
+}

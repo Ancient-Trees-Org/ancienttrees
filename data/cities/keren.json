@@ -18,7 +18,7 @@
         "longitude": 38.4684671,
         "neighbourhood": "Dearit"
       },
-      "story": "In 1941, by the account told in Keren and recorded on Wikimedia Commons, Italian soldiers took shelter inside this baobab from British aircraft, and the tree was hit. The soldiers survived, and so did the shrine inside it. The reader who sent it to us tells it the same way, that \"the bomb landed among them but did not explode enhancing the tree's reputation as a holy place\". Keren was the scene of a key battle between Italian and British forces that spring.\n\nThe tree is the chapel. The trunk has split open, and inside the split is a small Catholic shrine to the Virgin Mary, Mariam Dearit, with a curtain across the opening and candles on a stand beside it. Wikipedia lists it among Keren's sights as the chapel lying in a baobab tree, and OpenStreetMap marks the tree itself. Pilgrims come to it, and the shoes left on the ground in the reader's photograph suggest that visitors take them off before going in.\n\nThe reader measured the trunk at about 7 metres round. Nobody has counted its rings; baobabs grow hollow with age, which makes them notoriously hard to date. Visit quietly, as you would any church.",
+      "story": "This baobab is a chapel. Inside the split trunk is a small Catholic shrine to the Virgin Mary, Mariam Dearit. In 1941, the story in Keren goes, Italian soldiers sheltered here from British aircraft and the tree was hit, but the bomb did not go off. The soldiers and the shrine survived. Pilgrims still come, so visit quietly, as you would any church.",
       "how_to_recognise": "A massive grey baobab trunk split open in the middle, with a curtained shrine inside the split, candles on a stand beside it, and a paved path leading up to the opening.",
       "verified_sources": [
         "https://en.wikipedia.org/wiki/Keren,_Eritrea",
@@ -58,7 +58,7 @@
   ],
   "question_meta": "Mariam Dearit in Keren, Eritrea: the shrine inside a baobab, its 1941 story, and how to visit.",
   "question_answer": "Mariam Dearit is a Catholic shrine to the Virgin Mary built into the split trunk of a huge baobab in Keren, Eritrea. By local accounts Italian soldiers sheltered in it from British aircraft in 1941; the tree was hit and they survived. It is a pilgrimage site, free to visit.",
-  "question_context": "Keren, about 90 km north-west of Asmara, was the scene of the Battle of Keren between Italian and British forces in February and March 1941. The story told at Mariam Dearit, and recorded with a photograph on Wikimedia Commons, is that Italian soldiers took refuge inside the baobab from British aircraft and that the tree was struck, yet the soldiers and the shrine survived; the reader who sent it adds that the bomb did not explode. Wikipedia lists the chapel lying in a baobab tree among Keren's sights. The shrine sits in the split of the trunk, curtained, with candles beside it. The reader measured the trunk at about 7 metres round; nobody has published a dated age, and baobabs, which grow hollow as they age, are hard to date at all. OpenStreetMap marks the tree inside the shrine's grounds, a little north of the town centre. It remains a working place of worship, so visitors come as guests, quietly, and the shoes left outside in the reader's photograph suggest that people take them off before stepping up to the shrine.",
+  "question_context": "Keren, about 90 km north-west of Asmara, was the scene of the Battle of Keren between Italian and British forces in February and March 1941. The story told at Mariam Dearit, and recorded with a photograph on Wikimedia Commons, is that Italian soldiers took refuge inside the baobab from British aircraft and that the tree was struck, yet the soldiers and the shrine survived; the visitor who sent it adds that the bomb did not explode. Wikipedia lists the chapel lying in a baobab tree among Keren's sights. The shrine sits in the split of the trunk, curtained, with candles beside it. The visitor measured the trunk at about 7 metres round; nobody has published a dated age, and baobabs, which grow hollow as they age, are hard to date at all. OpenStreetMap marks the tree inside the shrine's grounds, a little north of the town centre. It remains a working place of worship, so visitors come as guests, quietly, and the shoes left outside in the visitor's photograph suggest that people take them off before stepping up to the shrine.",
   "faq": [
     {
       "q": "What is Mariam Dearit?",
@@ -70,7 +70,7 @@
     },
     {
       "q": "How old is the baobab?",
-      "a": "Nobody has published a dated age. The reader who sent it measured the trunk at about 7 metres round."
+      "a": "Nobody has published a dated age. The visitor who sent it measured the trunk at about 7 metres round."
     }
   ]
 }

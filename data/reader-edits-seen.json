@@ -2819,6 +2819,22 @@
     "species": "Ginkgo"
    }
   },
+  "6d17334b-380d-44ce-a518-1ee44a4f8c57": {
+   "seen_at": "2026-12-15T13:45:38",
+   "tree": "yarpole/yrp_001",
+   "values": {
+    "age": null,
+    "girth_cm": 700,
+    "lat": 52.288747,
+    "lng": -2.804486,
+    "months": [
+     4
+    ],
+    "name": "Oak",
+    "note": null,
+    "species": "Oak"
+   }
+  },
   "6d933c25-008f-462c-9585-724e482542ad": {
    "seen_at": "2026-11-30T11:00:00",
    "tree": "varese/var_008",
@@ -3122,6 +3138,22 @@
     "name": "Bodhi Tree near Chiang Mai",
     "note": null,
     "species": "Bodhi Tree"
+   }
+  },
+  "7f2e1555-bd1c-427f-bd62-f935e0f26870": {
+   "seen_at": "2026-12-15T16:01:31",
+   "tree": "copenhagen/cop_064",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 55.644122,
+    "lng": 12.516438,
+    "months": [
+     12
+    ],
+    "name": "Caucasian Elm in Copenhagen",
+    "note": "b6433eaccbe1b985",
+    "species": "Caucasian Elm"
    }
   },
   "7ff97b69-76b5-4905-80c2-7c7e901c31c0": {
@@ -3867,6 +3899,24 @@
     "name": "A tree I found",
     "note": null,
     "species": null
+   }
+  },
+  "a039e7c5-9e41-494e-80c0-34a237f0fa79": {
+   "seen_at": "2026-12-15T13:45:38",
+   "tree": "bradford-on-avon/bfa_001",
+   "values": {
+    "age": "150-250 years",
+    "girth_cm": null,
+    "lat": 51.346858,
+    "lng": -2.251137,
+    "months": [
+     12,
+     12,
+     12
+    ],
+    "name": "London Plane in Bradford-On-Avon",
+    "note": "952c6a19e7e7651a",
+    "species": "London Plane"
    }
   },
   "a03d05f6-a864-4cfa-9fec-c8f27daf62bc": {
@@ -6842,6 +6892,76 @@
     "name": "The Wellington Wellingtonia",
     "note": "21be67c971335e9a",
     "species": "Giant Sequoia (Sequoiadendron giganteum)"
+   }
+  },
+  "f0f0f0f0-0000-4000-8000-000000002316": {
+   "seen_at": "2026-12-15T13:11:00",
+   "tree": "wellington-somerset/wsm_002",
+   "values": {
+    "age": null,
+    "girth_cm": 300,
+    "lat": 50.981875,
+    "lng": -3.238331,
+    "months": [
+     12
+    ],
+    "name": "The Copper Beech of High Path",
+    "note": "caff1885a58fcf01",
+    "species": "Copper Beech (Fagus sylvatica f. purpurea)"
+   }
+  },
+  "f0f0f0f0-0000-4000-8000-000000002317": {
+   "seen_at": "2026-12-15T13:11:00",
+   "tree": "wellington-somerset/wsm_003",
+   "values": {
+    "age": null,
+    "girth_cm": 500,
+    "lat": 50.985945,
+    "lng": -3.245611,
+    "months": [
+     12
+    ],
+    "name": "The Hollow Oak of Burchills Hill",
+    "note": "b9dabba71b3a941b",
+    "species": "Oak (Quercus sp.)"
+   }
+  },
+  "f0f0f0f0-0000-4000-8000-000000002319": {
+   "seen_at": "2026-12-15T13:11:00",
+   "tree": "wellington-somerset/wsm_004",
+   "values": {
+    "age": null,
+    "girth_cm": 600,
+    "lat": 50.978479,
+    "lng": -3.248308,
+    "months": [
+     12,
+     12,
+     null,
+     null
+    ],
+    "name": "The Lucombe Oak of Linden Meadow",
+    "note": "c3fef882bbb5262e",
+    "species": "Lucombe Oak (Quercus × hispanica 'Lucombeana')"
+   }
+  },
+  "f0f0f0f0-0000-4000-8000-000000002320": {
+   "seen_at": "2026-12-15T13:11:00",
+   "tree": "wellington-somerset/wsm_005",
+   "values": {
+    "age": null,
+    "girth_cm": 800,
+    "lat": 50.979261,
+    "lng": -3.244497,
+    "months": [
+     12,
+     null,
+     7,
+     7
+    ],
+    "name": "The Old Oak of the Basins",
+    "note": "bdc0025cade3cd7d",
+    "species": "Oak (Quercus sp.)"
    }
   },
   "f104bd47-5f3a-47df-b794-3fa042f14dd3": {

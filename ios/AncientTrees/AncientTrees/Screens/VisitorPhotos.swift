@@ -78,13 +78,18 @@ struct VisitorPhotosView: View {
                         .fixedSize(horizontal: false, vertical: true)
                         .padding(.bottom, 16)
                     let shown = items
-                    let cols = columns(shown, width)
-                    HStack(alignment: .top, spacing: Self.gap) {
-                        ForEach(0..<2, id: \.self) { c in
-                            LazyVStack(alignment: .leading, spacing: 0) {
-                                ForEach(cols[c]) { tile($0, of: shown, width: width) }
+                    // Lazy by block, never two lazy columns: see FeedPosts.blocks.
+                    LazyVStack(alignment: .leading, spacing: 0) {
+                        ForEach(FeedPosts.blocks(shown.map { Double(height($0, width)) }), id: \.lowerBound) { b in
+                            let cols = columns(Array(shown[b]), width)
+                            HStack(alignment: .top, spacing: Self.gap) {
+                                ForEach(0..<2, id: \.self) { c in
+                                    VStack(alignment: .leading, spacing: 0) {
+                                        ForEach(cols[c]) { tile($0, of: shown, width: width) }
+                                    }
+                                    .frame(width: width, alignment: .top)
+                                }
                             }
-                            .frame(width: width, alignment: .top)
                         }
                     }
                     footer(shown.isEmpty)
@@ -106,6 +111,10 @@ struct VisitorPhotosView: View {
         }
     }
 
+    private func height(_ it: Item, _ width: CGFloat) -> CGFloat {
+        width * it.ratio + 7 + VisitorTitle.height + 2 + VisitorLine.height
+    }
+
     /// Each tile into the shorter column, in order (Pinterest), measured by
     /// the photograph's own shape plus the line under it.
     private func columns(_ items: [Item], _ width: CGFloat) -> [[Item]] {
@@ -114,7 +123,7 @@ struct VisitorPhotosView: View {
         for it in items {
             let c = heights[1] < heights[0] ? 1 : 0
             cols[c].append(it)
-            heights[c] += width * it.ratio + 7 + VisitorTitle.height + 2 + VisitorLine.height
+            heights[c] += height(it, width)
         }
         return cols
     }

@@ -480,6 +480,63 @@ def walk_search_after_fly(browser, base):
             pass
 
 
+# A CLICK ON THE SEARCH FIELD ALWAYS OPENS ITS LIST (Hidde, 2026-12-15: "als ik
+# al in de map zit en iets wil zoeken de zoekbalk niet klikbaar"). Left and
+# entered again within 150 ms, the field kept the caret and lost its list, and
+# no further click brought it back. Then a town without trees picked on the map
+# itself: the map moves, and the list must close and open again on a click.
+def walk_search_click_again(browser, base, size):
+    phone = size[0] < 800
+    ctx = browser.new_context(viewport={"width": size[0], "height": size[1]}, is_mobile=phone, has_touch=phone)
+    page = ctx.new_page()
+    q = "#ex-q" if phone else "#bar-q"
+    is_open = "(q) => { const d = document.querySelector(q + ' ~ .ats-drop'); return !!d && !d.hidden; }"
+    press = page.tap if phone else page.click
+
+    def opens():
+        try:
+            page.wait_for_function(is_open, arg=q, timeout=10000)
+            return True
+        except Exception:
+            return False
+    bad = []
+    try:
+        page.goto(base + "/explore", wait_until="domcontentloaded", timeout=LOAD_MS)
+        if not page.evaluate("() => { try { return !!document.createElement('canvas').getContext('webgl'); } catch (e) { return false; } }"):
+            return None
+        page.wait_for_function("() => window.atMainMap && window.atMainMap.loaded()", timeout=LOAD_MS)
+        press(q)
+        if not opens():
+            return ["the first click on the search field opened no list"]
+        page.evaluate("(q) => { const i = document.querySelector(q); i.blur(); i.focus(); }", q)
+        page.wait_for_timeout(400)
+        if not page.evaluate(is_open, q):
+            bad.append("the field left and entered again at once lost its list")
+        page.evaluate("(q) => { document.querySelector(q + ' ~ .ats-drop').hidden = true; }", q)
+        press(q)
+        if not opens():
+            bad.append("a click on the field while it has the caret opened no list")
+        page.fill(q, "")
+        page.type(q, "bernburg", delay=30)
+        row = page.locator(q + " ~ .ats-drop:not([hidden]) .ats-row[href*='#@']").first
+        row.wait_for(timeout=15000)
+        (row.tap if phone else row.click)()
+        page.wait_for_timeout(800)
+        if page.evaluate(is_open, q):
+            bad.append("a town without trees, picked on the map, left the list open over it")
+        press(q)
+        if not opens():
+            bad.append("after that town a click on the field opened no list")
+        return bad
+    except Exception as e:
+        return bad + ["the walk stopped: %s" % str(e).splitlines()[0][:160]]
+    finally:
+        try:
+            ctx.close()
+        except Exception:
+            pass
+
+
 # A COUNTRY PICKED IN THE SEARCH ELSEWHERE lands on /explore#country=<name>
 # (Hidde, 2026-12-07): the map stood on the timezone guess, the panel saying
 # "No trees mapped here yet", until the map had loaded (seconds on a phone).
@@ -869,6 +926,17 @@ def run_walk(browser, pw, base, failures):
             print("  FAIL  search after a city %s" % one)
     else:
         print("  ok    search after a city, London then Australia")
+    for size in ((1280, 800), (375, 812)):
+        name = "phone" if size[0] < 800 else "desktop"
+        what = walk_search_click_again(browser, base, size)
+        if what is None:
+            print("  skip  a click opens the search: no WebGL on this machine")
+        elif what:
+            for one in what:
+                failures.append(("/explore", "a click opens the search", name, one))
+                print("  FAIL  a click opens the search, %s: %s" % (name, one))
+        else:
+            print("  ok    a click opens the search, %s" % name)
     what = walk_country_arrival(browser, base)
     if what:
         for one in what:

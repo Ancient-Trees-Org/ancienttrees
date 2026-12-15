@@ -845,6 +845,13 @@ def tips_with_photographs():
     return out
 
 
+def lost_lead(sid, outcome, lead_ids):
+    """Marked `lead` while the leads file has no such lead: nobody can judge it,
+    so the intake files it again (2026-12-14, cop_064: the mark was pushed, the
+    lead was not, the judge failed, and the tree lay still for a day)."""
+    return outcome == "lead" and str(sid).lower() not in {str(x).lower() for x in lead_ids}
+
+
 def main():
     if "--status" in sys.argv:
         return status()
@@ -947,6 +954,7 @@ def main():
             # tree we publish. A real verdict (published, held, duplicate)
             # still stands, and so does a lead the map has not caught up with.
             reopen = (outcome == "ours"
+                      or lost_lead(sid, outcome, lead_ids)
                       or (outcome == "lead" and sid.lower() not in unsure
                           and match(row, index)[0] is not None)
                       # A lead filed before its photographs reached the row

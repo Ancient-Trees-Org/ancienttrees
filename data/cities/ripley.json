@@ -2,8 +2,8 @@
   "city": "Ripley",
   "country": "United Kingdom",
   "status": "needs_curation",
-  "intro": "Ripley is an estate village a few miles north of Harrogate in North Yorkshire, built around Ripley Castle, home of the Ingilby family for twenty-seven generations. The castle's park is pasture scattered with old oaks and sweet chestnuts, and the register of historic parks thinks its trees may go back to the seventeenth century or earlier. A reader walking it in November sent us two of them: a broad oak still in copper leaf and a horse chestnut whose low limbs sweep down to the grass.",
-  "meta_description": "Two parkland trees a reader found at Ripley Castle near Harrogate: a broad oak in copper leaf and a horse chestnut with sweeping limbs.",
+  "intro": "Ripley is an estate village a few miles north of Harrogate in North Yorkshire, built around Ripley Castle, home of the Ingilby family for twenty-seven generations. The castle's park is pasture scattered with old oaks and sweet chestnuts, and the register of historic parks thinks its trees may go back to the seventeenth century or earlier. A visitor walking it in November sent us two of them: a broad oak still in copper leaf and a horse chestnut whose low limbs sweep down to the grass.",
+  "meta_description": "Two parkland trees a visitor found at Ripley Castle near Harrogate: a broad oak in copper leaf and a horse chestnut with sweeping limbs.",
   "hero_tree_id": "rpl_001",
   "oldest_tree_id": "rpl_001",
   "trees": [
@@ -11,7 +11,7 @@
       "id": "rpl_001",
       "name": "The Broad Oak of Ripley Park",
       "species": "Pedunculate Oak (Quercus robur)",
-      "age_estimate": "150 to 250 years, by a reader's estimate",
+      "age_estimate": "150 to 250 years, by a visitor's estimate",
       "age_min": null,
       "age_max": null,
       "location": {
@@ -21,7 +21,7 @@
         "neighbourhood": "Ripley Castle park"
       },
       "how_to_recognise": "A lone oak on open pasture, its short, very thick trunk flaring into the grass and scarred where lower limbs once grew, splitting above head height into a crown far wider than it is tall, with a stone farmhouse under a red roof beyond it.",
-      "story": "The park around Ripley Castle, a few miles north of Harrogate, is pasture scattered with old trees, and the register of historic parks and gardens singles out its large mature oaks. A reader walking there in late November sent us this one, still holding its leaves while much of the park stood bare.\n\nIn their photograph the low sun turns the whole crown copper and gold against a blue sky. The trunk is short and massive, flaring out into the grass at its foot, with old scars where lower limbs once grew, and a little above head height it breaks into a handful of great limbs that reach out almost as far as the tree is tall. That broad shape is what an oak grows into when it has stood in open parkland for a long time with nothing to crowd it. Beyond it lie a stone farmhouse under a red roof and the wooded hills of the valley.\n\nThe reader puts it at 150 to 250 years old. That is their estimate; we have no girth or planting record for it yet. If you bring a tape, tell us here and we will add your figure.\n\nLate autumn suits it, when the oak keeps its leaves longest and the grass around it is covered in them.",
+      "story": "An oak in the park around Ripley Castle, a few miles north of Harrogate. The register of historic parks and gardens singles out the large mature oaks here. This one grew up in open pasture, which is why it is so broad.",
       "access": "In the deer park of Ripley Castle, part of the castle's gardens and grounds, open every day from 10am to 4pm; there is usually an entry charge, and parking in the village is paid. Dogs are not allowed in the deer park, where livestock graze.",
       "paid_entry": true,
       "verified_sources": [
@@ -63,7 +63,7 @@
       "id": "rpl_002",
       "name": "The Sweeping Horse Chestnut of Ripley Park",
       "species": "Horse Chestnut (Aesculus hippocastanum)",
-      "age_estimate": "150 to 250 years, by a reader's estimate",
+      "age_estimate": "150 to 250 years, by a visitor's estimate",
       "age_min": null,
       "age_max": null,
       "location": {
@@ -73,7 +73,7 @@
         "neighbourhood": "Ripley Castle park"
       },
       "how_to_recognise": "A tall chestnut alone on the park lawn north of the castle, its short flared trunk rising into a dense column of limbs, the lowest branches sweeping down almost to the grass before their tips turn up.",
-      "story": "Ripley Castle, a few miles north of Harrogate, has belonged to the Ingilby family for twenty-seven generations, and the parkland around it is old. The register of historic parks and gardens says the maturity of its trees suggests origins in the seventeenth century or earlier. A reader walking the deer park in late November sent us this horse chestnut.\n\nBy then it had dropped every leaf, and they lay in a rust-brown ring on the grass around its foot, almost as wide as the crown above. That crown is the reason to come. A short, flared trunk rises into a tall column of limbs that branch and branch again, and the lowest of them sweep far out and down towards the grass before their tips turn upward, the way an old horse chestnut grows when it has a field to itself.\n\nThe reader puts it at 150 to 250 years old. That is their estimate; we have no girth or planting record for it. If you measure it, tell us here and we will add your figure.\n\nCome in May, when the tree carries its upright white candles of flowers, or in early autumn for the conkers.",
+      "story": "A horse chestnut in the deer park of Ripley Castle, a few miles north of Harrogate. The castle has belonged to the Ingilby family for twenty-seven generations, and the register of historic parks says the maturity of the trees here suggests origins in the seventeenth century or earlier. It flowers in May and drops its conkers in early autumn.",
       "access": "In the deer park of Ripley Castle, part of the castle's gardens and grounds, open every day from 10am to 4pm; there is usually an entry charge, and parking in the village is paid. Dogs are not allowed in the deer park, where livestock graze.",
       "paid_entry": true,
       "verified_sources": [
@@ -112,9 +112,9 @@
       }
     }
   ],
-  "question_meta": "The oldest trees we map in Ripley are an oak and a horse chestnut in Ripley Castle's park, each 150 to 250 years old by a reader's estimate.",
-  "question_answer": "We cannot yet name a single oldest tree in Ripley. The two we map, the Broad Oak of Ripley Park and a horse chestnut a couple of hundred metres south of it, both stand in the deer park of Ripley Castle, and the reader who sent them puts each at 150 to 250 years old. Neither has a published measurement that we know of. The park itself is older: the register of historic parks and gardens thinks its trees suggest seventeenth-century or earlier origins.",
-  "question_context": "Every age on this page is a reader's estimate. Both trees stand in the park of Ripley Castle, the Ingilby family's home for twenty-seven generations, a few miles north of Harrogate. The register of historic parks and gardens describes the park as pasture with many scattered trees, including large mature oaks and sweet chestnuts, and says the maturity of that tree cover suggests the parkland goes back to the seventeenth century or earlier. Tradition credits its design to Capability Brown, though the register finds no plans to prove it, and the two lakes in the east of the park were dug in the 1840s. The oak, short and massive in the trunk with a crown far wider than it is tall, and the horse chestnut, its low limbs sweeping down to the grass, stand a couple of hundred metres apart on the open pasture. A girth would settle more than any of us can from a photograph, so if you walk there with a tape, tell us on the tree's page. The grounds open every day from 10am to 4pm, usually with an entry charge, and dogs stay out of the deer park.",
+  "question_meta": "The oldest trees we map in Ripley are an oak and a horse chestnut in Ripley Castle's park, each 150 to 250 years old by a visitor's estimate.",
+  "question_answer": "We cannot yet name a single oldest tree in Ripley. The two we map, the Broad Oak of Ripley Park and a horse chestnut a couple of hundred metres south of it, both stand in the deer park of Ripley Castle, and the visitor who sent them puts each at 150 to 250 years old. Neither has a published measurement that we know of. The park itself is older: the register of historic parks and gardens thinks its trees suggest seventeenth-century or earlier origins.",
+  "question_context": "Every age on this page is a visitor's estimate. Both trees stand in the park of Ripley Castle, the Ingilby family's home for twenty-seven generations, a few miles north of Harrogate. The register of historic parks and gardens describes the park as pasture with many scattered trees, including large mature oaks and sweet chestnuts, and says the maturity of that tree cover suggests the parkland goes back to the seventeenth century or earlier. Tradition credits its design to Capability Brown, though the register finds no plans to prove it, and the two lakes in the east of the park were dug in the 1840s. The oak, short and massive in the trunk with a crown far wider than it is tall, and the horse chestnut, its low limbs sweeping down to the grass, stand a couple of hundred metres apart on the open pasture. A girth would settle more than any of us can from a photograph, so if you walk there with a tape, tell us on the tree's page. The grounds open every day from 10am to 4pm, usually with an entry charge, and dogs stay out of the deer park.",
   "faq": [
     {
       "q": "Where are the trees at Ripley?",
@@ -122,7 +122,7 @@
     },
     {
       "q": "How old are they?",
-      "a": "Each is 150 to 250 years old by the estimate of the reader who sent them. We have not seen measurements or planting records; the park's trees as a whole may go back to the seventeenth century."
+      "a": "Each is 150 to 250 years old by the estimate of the visitor who sent them. We have not seen measurements or planting records; the park's trees as a whole may go back to the seventeenth century."
     },
     {
       "q": "Can I visit, and can I bring a dog?",

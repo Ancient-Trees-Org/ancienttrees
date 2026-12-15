@@ -4682,6 +4682,27 @@
      "mailed": "2026-12-15"
     }
    ]
+  },
+  "p_3af5aee219c28817d315d8b1": {
+   "last": "2026-12-15",
+   "pending": [],
+   "sent": [
+    {
+     "sighting_id": "250352cb-0989-4b19-aaed-fad29c3376d9",
+     "tree_id": "wsh_001",
+     "mailed": "2026-12-15"
+    },
+    {
+     "sighting_id": "af9cdf5a-452d-4900-b426-6469df955dce",
+     "tree_id": "wsh_001",
+     "mailed": "2026-12-15"
+    },
+    {
+     "sighting_id": "2b546a34-8cea-4eb6-b337-2ebbd9be3c3c",
+     "tree_id": "wsh_001",
+     "mailed": "2026-12-15"
+    }
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {

@@ -1,0 +1,175 @@
+[
+ {
+  "id": "",
+  "name": "The Walking Tree",
+  "species": "Northern Rata (Metrosideros robusta)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": null,
+  "height_m": null,
+  "location": {
+   "address": "Paddock beside Oparara Road near Karamea Cemetery, Karamea",
+   "latitude": -41.2484486,
+   "longitude": 172.1304213,
+   "neighbourhood": "Karamea, West Coast"
+  },
+  "place": "Karamea",
+  "verified_sources": [
+   "https://www.rnz.co.nz/news/top/518694/northern-rata-walks-away-with-victory-in-tree-of-the-year-competition",
+   "https://www.komoot.com/highlight/8182519"
+  ],
+  "access": "View only, from Oparara Road or the Karamea Cemetery. The tree stands on private farmland about 200 m south-east of the cemetery; there is no public access or track to it (komoot highlight page, user-sourced; RNZ says you can see it in the paddock from the main road).",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "inat_ids": [
+   245023678
+  ],
+  "pin_source": {
+   "kind": "OpenStreetMap node",
+   "ref": "natural=tree node -41.2484486,172.1304213; iNaturalist 245023678 fix is 122 m accuracy so not a tight confirmation",
+   "date": "2024-09-30"
+  },
+  "verify_notes": "Winner of New Zealand Tree of the Year 2024, 42% of votes (RNZ, 5 June 2024). Twin-trunked northern rata whose roots split near the ground so it looks like it is striding across the paddock. Rata start as epiphytes high in a host tree and grow down; the host is long gone (possibly fell, or leaned against it). Land was cleared about 150 years ago for farming and the farming family left this tree standing (RNZ): lone survivor of the cleared forest. Age not documented anywhere fetched; species can live up to 1,000 years (RNZ), no figure for this tree. Height/girth: not in fetched sources (search summaries mention ~32 m, unverified, not recorded). Only evidence of alive: iNaturalist 2024-09-30 plus 2024 award. Access: private land, view from the road or cemetery only, no entry; komoot says parking near the cemetery or on Oparara Road. Photos best Dec-Feb when flowering (komoot)."
+ },
+ {
+  "id": "",
+  "name": "That Wānaka Tree",
+  "species": "Crack Willow (Salix x fragilis)",
+  "age_estimate": "over 70 years",
+  "age_min": 70,
+  "age_max": null,
+  "girth_cm": null,
+  "height_m": null,
+  "location": {
+   "address": "Roys Bay lakefront, Lake Wānaka",
+   "latitude": -44.6985,
+   "longitude": 169.1175,
+   "neighbourhood": "Wānaka"
+  },
+  "place": "Wānaka",
+  "verified_sources": [
+   "https://en.wikipedia.org/wiki/That_W%C4%81naka_Tree",
+   "https://www.discoverwildlife.com/trees/wanaka-tree-new-zealand",
+   "https://www.odt.co.nz/regions/wanaka/attack-wanaka-willow-slammed"
+  ],
+  "access": "Free, public lake shore at Roys Bay, Wānaka town; the tree stands in the shallows of the lake. Visitors are asked to keep their distance, not stand on its roots or climb, and take rubbish away (Discover Wildlife; Wikipedia: signs discouraging climbing since 2017).",
+  "location_precision": "confirmed",
+  "curation_status": "ai_generated",
+  "inat_ids": [
+   415804451,
+   414420794,
+   411493576
+  ],
+  "pin_source": {
+   "kind": "iNaturalist GPS fix",
+   "ref": "415804451 (accuracy 2 m) and 414420794 (2 m); OSM node -44.6983546,169.1175644 within ~15 m",
+   "date": "2026-11-16"
+  },
+  "verify_notes": "Crack willow growing alone in Lake Wānaka, said to have grown from a willow fence post planted over 70 years ago by Tim Scur (Discover Wildlife); Notable-trees-register wording not used (off limits). Name comes from Instagram hashtag #ThatWanakaTree; Dennis Radermacher's photo won the NZ Geographic photo of the year 2014 (Wikipedia, Discover Wildlife). Damage: 2017 a branch broke after tourists climbed it, signs followed; 18 March 2020 several limbs were sawn off overnight and left on the shore (ODT 2020-03-18, Wikipedia). Lake Wanaka Tourism GM James Helmore deplored the attack (ODT). Age figures conflict across articles (at least 70 y per Discover Wildlife; other press 77-80 y); no girth/height in fetched pages. What sets it apart: it is the only tree standing in the water there. Alive: 12 iNaturalist observations Oct 2025 to Nov 2026."
+ },
+ {
+  "id": "",
+  "name": "The Big Tree, Peel Forest (Big Tree Walk)",
+  "species": "Tōtara (Podocarpus totara)",
+  "age_estimate": "not documented for this tree",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 940,
+  "height_m": null,
+  "location": {
+   "address": "Big Tree Walk, Peel Forest Park Scenic Reserve, from Te Wanahu Flat, Rangitata Gorge Road",
+   "latitude": -43.8936756,
+   "longitude": 171.2567872,
+   "neighbourhood": "Peel Forest, Canterbury"
+  },
+  "place": "Peel Forest",
+  "verified_sources": [
+   "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/peel-forest-park-scenic-reserve/things-to-do/big-tree-walk/",
+   "https://www.rankers.co.nz/experiences/2061-Big_Tree_Walk_Peel_Forest_Park"
+  ],
+  "access": "Free DOC walk from Te Wanahu Flat, about 9.5 km north of Geraldine off SH72 then ~14 km up Peel Forest Road/Rangitata Gorge Road. 870 m return, about 20 min, easy, good surface (Rankers); first 100 m assisted-wheelchair suitable (DOC). No closure notice on the DOC page or Rankers; current status not confirmed, check DOC Canterbury. Dogs not permitted in the reserve (DOC Fern Walk page via search).",
+  "location_precision": "confirmed",
+  "curation_status": "flagged",
+  "inat_ids": [
+   385886138,
+   334924238,
+   266340520
+  ],
+  "pin_source": {
+   "kind": "OpenStreetMap node",
+   "ref": "-43.8936756,171.2567872; iNaturalist 334924238 (4 m) and 385886138 (14 m) within ~15 m",
+   "date": "2026-03-16"
+  },
+  "verify_notes": "DOC: the largest tree on the track is a lowland tōtara 'almost three metres across' (girth_cm 940 = 3 m diameter x pi, derived, not measured). DOC says some of the mataī, kahikatea and lowland tōtara along the track are thought to be about 1,000 years old: that is NOT stated for this tree, so no age given. Walk also passes remains of a bush tramway with wooden edging marking its width (DOC) and Agnes Mills Bush (Rankers). Start is signposted from the Te Wanahu carpark. Flagged only because DOC page does not show a live track status. Alive: iNaturalist fixes 2025-2026."
+ },
+ {
+  "id": "",
+  "name": "The Big Rimu, Karamea",
+  "species": "Rimu (Dacrydium cupressinum)",
+  "age_estimate": "perhaps 1,000 years",
+  "age_min": 900,
+  "age_max": 1100,
+  "girth_cm": 628,
+  "height_m": 36,
+  "location": {
+   "address": "End of the Big Rimu Walk, Umere Road, Karamea",
+   "latitude": -41.2507797,
+   "longitude": 172.1811163,
+   "neighbourhood": "Karamea, West Coast"
+  },
+  "place": "Karamea",
+  "verified_sources": [
+   "https://doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/kahurangi-national-park/things-to-do/tracks/big-rimu-walk",
+   "https://www.rankers.co.nz/experiences/10379-Big_Rimu_Track_Karamea"
+  ],
+  "access": "Free DOC track (Kahurangi National Park) starting on Umere Road, 7-8 km east of Karamea, last 1 km unsealed, carpark opposite the track start. 2.2 km return, about 1 hour, easy, gentle climb. Motorhomes cannot reach the site, no wheelchair access. No closure on DOC or Rankers pages; current status not confirmed, check DOC.",
+  "location_precision": "confirmed",
+  "curation_status": "flagged",
+  "inat_ids": [
+   200315560,
+   145404874
+  ],
+  "pin_source": {
+   "kind": "OpenStreetMap node",
+   "ref": "-41.2507797,172.1811163; iNaturalist 200315560 (2024-02-17) ~13 m away",
+   "date": "2024-02-17"
+  },
+  "verify_notes": "DOC: 36 m high, 2 m in diameter (girth_cm 628 derived as diameter x pi), perhaps 1,000 years old; it survived being felled by loggers in the 1940s (DOC). Rankers repeats: about 1,000 years, roughly 36 m, 2 m diameter (not independent, likely copies DOC). The walk ends at the tree; interpretation signs on forest plants. Flagged: last observation Feb 2024 and no live track status seen. Distance 7 km (Rankers) vs 8 km (DOC) from Karamea."
+ },
+ {
+  "id": "",
+  "name": "The Royal Oak, Dunedin Botanic Garden",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 160 years",
+  "age_min": 155,
+  "age_max": 165,
+  "girth_cm": null,
+  "height_m": null,
+  "location": {
+   "address": "Near the entrance, Dunedin Botanic Garden, North Dunedin",
+   "latitude": -45.8557275,
+   "longitude": 170.5193755,
+   "neighbourhood": "North Dunedin"
+  },
+  "place": "Dunedin",
+  "verified_sources": [
+   "https://www.odt.co.nz/life-and-style/the-mix/putting-down-some-roots-vp5qeem4",
+   "https://www.odt.co.nz/news/dunedin/botanic-garden-marks-150th",
+   "https://readtheplaque.com/plaque/royal-oak-dunedin"
+  ],
+  "access": "Public botanic garden, tree near the entrance. Free entry and open dawn to dusk daily according to a Dunedin City Council page that appeared in a search summary only (dunedin.govt.nz 403 to fetch): verify. Do not use the council tree schedule.",
+  "location_precision": "confirmed",
+  "curation_status": "flagged",
+  "inat_ids": [
+   405378356,
+   190476095
+  ],
+  "pin_source": {
+   "kind": "OpenStreetMap node",
+   "ref": "-45.8557275,170.5193755; iNaturalist 405378356 (4 m) ~12 m away",
+   "date": "2025-12-10"
+  },
+  "verify_notes": "Two oaks planted 30 June 1863 by Otago Superintendent John Hyde Harris to mark the marriage of the Prince of Wales and Princess Alexandra; the planting was the garden's first public event, taken as its founding (ODT 'Putting down some roots'). Plaque text says 10 March 1863 wedding (readtheplaque). Sources give the day variously (30 June vs June 10). The first garden site was flood-prone (now Otago University land); the garden moved to North Dunedin in 1869; the other royal oak was swept away and this one was transplanted as a sapling (ODT; ODT 150th piece says the surviving oak moved with the garden). Hyde Harris hoped they would be known as 'The Royal Oaks'. Canopy about 23 m (ODT); no girth in fetched sources. Interpretive sign at its base from the 150th anniversary (2013). Age derived from planting date 1863 (+163 years); it was a transplanted sapling, so true age may be a few years more. Alive: iNaturalist Dec 2025. Flagged for access source only."
+ }
+]

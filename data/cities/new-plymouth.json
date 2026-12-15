@@ -1,0 +1,62 @@
+{
+  "city": "New Plymouth",
+  "country": "New Zealand",
+  "status": "needs_curation",
+  "intro": "New Plymouth lies on the Taranaki coast, in the west of the North Island. In the Brooklands bush, at the end of Pukekura Park, stands a pūriri about 23 metres high with large hollows in its trunk. It is believed to be about 2,000 years old, a figure that has been in print since 1936. It was a finalist for New Zealand's Tree of the Year in 2026.",
+  "meta_description": "The ancient pūriri of Brooklands in Pukekura Park, New Plymouth, is believed to be about 2,000 years old. It is free to visit every day but Christmas.",
+  "hero_tree_id": "npl_001",
+  "oldest_tree_id": "npl_001",
+  "question_meta": "The oldest tree in New Plymouth is the pūriri at Brooklands, believed to be about 2,000 years old. It stands in the bush by Pukekura Park.",
+  "question_answer": "The oldest tree in New Plymouth is the ancient pūriri of Brooklands, believed to be about 2,000 years old, though that age has never been measured. It stands in the Brooklands bush reserve, part of Pukekura Park, and is free to visit every day except Christmas Day.",
+  "question_context": "Pūriri is a native of the northern half of the North Island. Old ones tend to go hollow, and this one is known for its cavities. The forest it stands in was handed to the borough council in 1934 and later joined to Pukekura Park.\n\nIt may have old company, since one account reported by RNZ puts trees in the upper Brooklands forest at probably a thousand years or more. Brooklands Zoo, also free, is next door. The park closes at 4pm, or at 8pm during daylight saving.\n\nPeople in New Plymouth have been saying that this pūriri is 2,000 years old since at least 1936, when a newspaper printed the figure. No measurement backs it up. The tree is about 23 metres high, with sprawling branches and a trunk full of large hollows, and it still feeds native birds and insects. In 2026 it was one of six finalists for New Zealand's Tree of the Year.",
+  "faq": [
+    {
+      "q": "Is the Brooklands pūriri really 2,000 years old?",
+      "a": "Nobody knows for certain. The figure was printed as early as 1936 and has been repeated since, without a measurement behind it."
+    },
+    {
+      "q": "When can you visit the Brooklands pūriri?",
+      "a": "Daily except Christmas Day, from 8:30am to 4pm, and until 8pm during daylight saving. There is no entry fee."
+    }
+  ],
+  "trees": [
+    {
+      "id": "npl_001",
+      "name": "The Ancient Pūriri of Brooklands",
+      "species": "Pūriri (Vitex lucens)",
+      "age_estimate": "said to be about 2,000 years",
+      "height_m": 23,
+      "location": {
+        "address": "Brooklands bush reserve, Pukekura Park, New Plymouth",
+        "latitude": -39.0715,
+        "longitude": 174.08568,
+        "neighbourhood": "Brooklands, New Plymouth"
+      },
+      "story": "People in New Plymouth have been saying that this pūriri is 2,000 years old since at least 1936, when a newspaper printed the figure. No measurement backs it up. The tree is about 23 metres high, with sprawling branches and a trunk full of large hollows, and it still feeds native birds and insects. In 2026 it was one of six finalists for New Zealand's Tree of the Year.",
+      "how_to_recognise": "You can recognise it by the large hollows in its trunk and its sprawling branches, the only giant pūriri here. It stands in the Brooklands bush reserve, at the Brooklands end of Pukekura Park.",
+      "verified_sources": [
+        "https://www.npdc.govt.nz/council/news/2026/july/help-pukekura-park-s-puriri-branch-into-fame-vote-for-it-as-tree-of-the-year/",
+        "https://taranaki.co.nz/explore/listing/pukekura-park-and-brooklands",
+        "https://waateanews.com/?p=163687",
+        "https://www.rnz.co.nz/news/national/434109/watchdog-fears-for-ancient-new-plymouth-trees"
+      ],
+      "access": "Free. The park is open daily except Christmas Day from 8:30am to 4pm, and until 8pm during daylight saving. The free Brooklands Zoo is next door.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "iNaturalist GPS fix",
+        "ref": "observation 393746047 (description 'Roughly 2000 years old.') with 393746497 and 393746402 within 12 m; 337143174 accuracy 3 m at -39.07152,174.08575",
+        "date": "2026-08-21"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Alive: iNaturalist observations 2026-08-21, and NPDC/Notable Trees Trust named it one of six finalists in NZ Tree of the Year 2026 (voting to 8 July 2026). Age: about 2,000 years is repeated by Taranaki tourism, Waatea News and RNZ ('believed to be'), and a 1936 Papers Past article already says 2000; no dated measurement found. A separate voice in the RNZ article says trees in the upper Brooklands forest are 'probably a thousand years old or older'. Height about 23 m (NPDC 'at a glance'). No girth in any fetched source. Taranaki listing: largest pūriri in New Zealand. NPDC: size and natural hollows make it a memorable landmark; sprawling branches, large hollow cavities, still feeds native birds and insects. Brooklands bush reserve was handed to the New Plymouth Borough Council in 1934 and later became part of Pukekura Park. The Friends of Pukekura Park worry about foot traffic compacting roots in the Maranui gully (pukatea there, not this tree); council says no boardwalk planned. Pin is a GPS fix not an OSM node; observations do not state accuracy. Ginkgo not delivered (see leads). Tell-apart: the only giant hollow pūriri at the Brooklands bush, south of the main park; Brooklands Zoo is at the Brooklands Drive entrance.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

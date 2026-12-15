@@ -34,6 +34,7 @@ import Observation
 @MainActor
 @Observable
 public final class CatalogueStore {
+    nonisolated deinit {}  // no MainActor hop on the way out: SheetDragClock in BottomSheet.swift says why
     public private(set) var catalogue: Catalogue?
     public private(set) var loadError: String?
     public private(set) var isRefreshing = false

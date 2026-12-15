@@ -2,8 +2,8 @@
   "city": "Formigine",
   "country": "Italy",
   "status": "needs_curation",
-  "intro": "Formigine is a small town in the plain just south of Modena, and at its centre the neoclassical Villa Gandini stands in a public park, the Parco della Resistenza, with ponds, ducks and old trees. The two ginkgos on the villa's south side are the park's symbols, and each autumn they turn a clear gold over the water. A reader sent us their photographs.",
-  "meta_description": "The two golden ginkgos of Villa Gandini in Formigine, near Modena: where they stand in the park, when they turn, and what a reader told us.",
+  "intro": "Formigine is a small town in the plain just south of Modena, and at its centre the neoclassical Villa Gandini stands in a public park, the Parco della Resistenza, with ponds, ducks and old trees. The two ginkgos on the villa's south side are the park's symbols, and each autumn they turn a clear gold over the water. A visitor sent us their photographs.",
+  "meta_description": "The two golden ginkgos of Villa Gandini in Formigine, near Modena: where they stand in the park, when they turn, and what a visitor told us.",
   "hero_tree_id": "frm_001",
   "oldest_tree_id": "frm_001",
   "trees": [
@@ -11,7 +11,7 @@
       "id": "frm_001",
       "name": "The Golden Ginkgos of Villa Gandini",
       "species": "Ginkgo (Ginkgo biloba)",
-      "age_estimate": "135 to 150 years, by a reader's estimate",
+      "age_estimate": "135 to 150 years, by a visitor's estimate",
       "age_min": null,
       "age_max": null,
       "age_basis": "source",
@@ -21,7 +21,7 @@
         "longitude": 10.8497766110956,
         "neighbourhood": "Centro"
       },
-      "story": "\"The two grand ginkgo bilobas on the south side of Villa Gandini are the symbols of the park,\" says Formigine's own tourism office, and in autumn a reader stood across the pond from them and sent us what they saw.\n\nIn their photographs the two crowns have turned the clear, even gold that only a ginkgo manages, so bright that the pale front of the villa looks grey beside them. The pond holds the whole scene upside down, ducks drifting through it, its surface scattered with small fan-shaped leaves already falling. Closer in, the reader shows one of the pair alone, its dark, short trunk under a crown so wide that its lowest limbs sweep down almost to the gravel, a bench in its shade and a wooden fence running along the water.\n\nThe reader puts the trees at 135 to 150 years old and one trunk at 457 centimetres round. Those figures are theirs; we have not seen them written down elsewhere, and we do not know who planted the pair.\n\nA ginkgo tends to drop its leaves within days of turning, so the reader's \"spectacular foliage in November\" is a short show. Come then, and walk all the way round the pond.",
+      "story": "Two ginkgos on the south side of Villa Gandini, called the symbols of the park by Formigine's tourism office. They turn gold in November, and the pond in front doubles the sight. A visitor measured one trunk at 457 centimetres round.",
       "how_to_recognise": "On the south side of the pale villa: two big ginkgos side by side beyond a pond with a small statue in it, a rail fence along the water, the nearer one a short dark trunk under a crown that sweeps almost to the gravel.",
       "verified_sources": [
         "https://www.visitformigine.it/the-resistenza-park/?lang=en (Comune di Formigine tourism: \"The two grand ginkgo bilobas on the south side of Villa Gandini are the symbols of the park.\" Open all days.)"
@@ -115,9 +115,9 @@
       ]
     }
   ],
-  "question_meta": "The two golden ginkgos of Villa Gandini in Formigine, near Modena: where they stand in the park, when they turn, and what a reader told us.",
+  "question_meta": "The two golden ginkgos of Villa Gandini in Formigine, near Modena: where they stand in the park, when they turn, and what a visitor told us.",
   "question_answer": "The Golden Ginkgos of Villa Gandini stand on the south side of the villa in Formigine's Parco della Resistenza, a public park open every day.",
-  "question_context": "The two ginkgos on the south side of Villa Gandini are the symbols of the Parco della Resistenza in Formigine, a small town just south of Modena, according to the town's own tourism office. A reader sent us four photographs of them in autumn. In them the two crowns have turned the clear, even gold that only a ginkgo manages, so bright that the pale front of the villa looks grey beside them, and the pond in front of them holds the whole scene upside down, with ducks drifting across it and small fan-shaped leaves already on the water. One of the pair has a short dark trunk under a crown so wide that its lowest limbs sweep down almost to the gravel path, with a bench in its shade. The reader puts the trees at 135 to 150 years old and one trunk at 457 centimetres round; those figures are theirs. The park is public and open every day. Ginkgos tend to drop their leaves within days of turning, so November is the time to go.",
+  "question_context": "The two ginkgos on the south side of Villa Gandini are the symbols of the Parco della Resistenza in Formigine, a small town just south of Modena, according to the town's own tourism office. A visitor sent us four photographs of them in autumn. In them the two crowns have turned the clear, even gold that only a ginkgo manages, so bright that the pale front of the villa looks grey beside them, and the pond in front of them holds the whole scene upside down, with ducks drifting across it and small fan-shaped leaves already on the water. One of the pair has a short dark trunk under a crown so wide that its lowest limbs sweep down almost to the gravel path, with a bench in its shade. The visitor puts the trees at 135 to 150 years old and one trunk at 457 centimetres round; those figures are theirs. The park is public and open every day. Ginkgos tend to drop their leaves within days of turning, so November is the time to go.",
   "faq": [
     {
       "q": "Can I visit The Golden Ginkgos of Villa Gandini?",
@@ -125,11 +125,11 @@
     },
     {
       "q": "When do the ginkgos of Villa Gandini turn gold?",
-      "a": "In autumn, usually in November, as in the reader's photographs. Ginkgos tend to drop their leaves within days of turning."
+      "a": "In autumn, usually in November, as in the visitor's photographs. Ginkgos tend to drop their leaves within days of turning."
     },
     {
       "q": "How old are the ginkgos of Villa Gandini?",
-      "a": "A reader puts them at 135 to 150 years old. We have not found a written record of when they were planted."
+      "a": "A visitor puts them at 135 to 150 years old. We have not found a written record of when they were planted."
     }
   ]
 }

@@ -204,12 +204,14 @@ jobs:
           # 2026-10-05) in the same minutes, not at the next knock (Hidde,
           # 2026-11-17: "pin move by reader ook toevoegen aan de reader judge").
           # Arithmetic, no agent: committed here so it lands even when nothing
-          # else waits.
+          # else waits. The leads file goes WITH sightings-processed.json: on
+          # 2026-12-14 only the second was saved, the judge then failed, and a
+          # reader's tree stood as handled with no lead for anybody to judge.
           python3 scripts/sightings_publish.py --pins || true
-          if ! git diff --quiet -- data/cities data/note-checks.json data/reader-edits-seen.json data/sightings-processed.json data/reader-extras.json || [ -n "$(git status --porcelain -- data/note-checks.json data/reader-edits-seen.json)" ]; then
+          if ! git diff --quiet -- data/cities data/note-checks.json data/reader-edits-seen.json data/sightings-processed.json data/leads/_sightings.json data/reader-extras.json || [ -n "$(git status --porcelain -- data/note-checks.json data/reader-edits-seen.json)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add data/cities data/note-checks.json data/reader-edits-seen.json data/sightings-processed.json data/reader-extras.json
+            git add data/cities data/note-checks.json data/reader-edits-seen.json data/sightings-processed.json data/leads/_sightings.json data/reader-extras.json
             git commit -q -m "reader judge: pins moved to readers' GPS fixes, doubting notes and readers' edits opened, form trees onto accounts"
             git pull -q --rebase --autostash origin main && git push -q || true
           fi

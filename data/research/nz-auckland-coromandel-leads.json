@@ -1,0 +1,29 @@
+[
+ {
+  "name": "Old Goff",
+  "species": "Sydney Red Gum / Smooth-barked Apple (Angophora costata)",
+  "lat": -36.800473,
+  "lng": 174.64612,
+  "place": "Hobsonville, Auckland (5 Williams Road)",
+  "status": "lead",
+  "reason": "Real and famous (2026 NZ Tree of the Year finalist; Tree of the Year site and press release: about 146 years old, 'largest known specimen of its species'; plaque at the base credits Governor Hobson, local legend, a blog suggests the Wiseley/Carder family c1880). On Auckland Schedule 10 as akl_1867 (schedule_id 1811, 'Gum / Smooth Barked Apple', position verified, 3 m from the OSM point -36.8004726,174.6461559) with no access field. No fetched source says whether the tree stands on public ground or is seen from the street; pages only give the address 5 Williams Road. Overpass was unreachable (406 / runtime error), so no OSM access tags. No iNaturalist observation at the spot. No girth: Hidde's OSM figures (girth 7.57 m, height 28, crown 37) are from the brief, not from a fetched page. Needs a look at the council parcel (reserve or private) before it ships."
+ },
+ {
+  "name": "Moreton Bay figs of Albert Park",
+  "species": "Moreton Bay Fig (Ficus macrophylla)",
+  "lat": -36.8505,
+  "lng": 174.7677,
+  "place": "Albert Park, central Auckland",
+  "status": "lead",
+  "reason": "No source found that names one fig as the largest or gives one a point. Searches only say Albert Park has several large figs, many planted in the 1880s (places.nz via search summary, not fetched); the 12 iNaturalist observations are spread over ~200 m of the park (-36.8503 to -36.8523), so no single tree is fixed. The coordinate in the brief is a guess. Related and better documented: 'Old Albert' in Devonport (fig grown from an Albert Park seedling in 1883, crown about 42 m, per a search summary) and the Monte Cecilia Park fig in Hillsborough. Needs the park's tree list (council) or a named fig with GPS before it can ship."
+ },
+ {
+  "name": "Clemow's Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "lat": -36.7373969,
+  "lng": 174.7058038,
+  "place": "Albany, Auckland North Shore",
+  "status": "lead",
+  "reason": "No fetched source describes this tree. Searches found only the Clemow family of Albany orchardists (NZ Geographic, Auckland Council North Shore heritage review: Clemows Lane) and nothing about an oak. No Schedule 10 point within 700 m of the point, one iNaturalist observation (95357451, 2021-09-19, acc 3 m, 'Female flowers') and no OSM node confirmed in this pass. No size, age, story or access (could be private land). Needs a source that names the tree."
+ }
+]

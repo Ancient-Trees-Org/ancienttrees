@@ -1,0 +1,65 @@
+{
+  "city": "Peel Forest",
+  "country": "New Zealand",
+  "status": "needs_curation",
+  "intro": "Peel Forest lies at the foot of the mountains in Canterbury, on the South Island, north of Geraldine. The easy Big Tree Walk from Te Wanahu Flat leads to a tōtara almost three metres across, the largest tree on the track. The mataī and kahikatea around it are old too, some of them thought to be about 1,000 years. Dogs are not allowed.",
+  "meta_description": "The Big Tree of Peel Forest in Canterbury is a tōtara almost three metres across, on an easy free walk of 870 metres from Te Wanahu Flat.",
+  "hero_tree_id": "plf_001",
+  "oldest_tree_id": "plf_001",
+  "question_meta": "The biggest tree in Peel Forest is a tōtara almost three metres across, on the Big Tree Walk from Te Wanahu Flat. Allow about 20 minutes.",
+  "question_answer": "The most remarkable tree in Peel Forest is the Big Tree, a tōtara almost three metres across. It stands on the Big Tree Walk from Te Wanahu Flat, an easy path of 870 metres there and back that takes about 20 minutes and costs nothing.",
+  "question_context": "This forest is a remnant of what once grew along the foot of the mountains. Timber was taken out of it by tramway, and the line of that tramway is still visible along the path. The Department of Conservation thinks some of the mataī, kahikatea and tōtara on the walk are about 1,000 years old, without saying which.\n\nFrom State Highway 72 north of Geraldine, follow Peel Forest Road and then Rangitata Gorge Road to the Te Wanahu car park, where the walk is signposted. The surface is good, and the first 100 metres are suitable for a wheelchair with help.\n\nThe walk is called Big Tree Walk, and this is the tree. It is a tōtara almost three metres across, so more than nine metres round, and the largest on the track. Some of the old mataī, kahikatea and tōtara along the way are thought to be about 1,000 years old.",
+  "faq": [
+    {
+      "q": "How long is the Big Tree Walk in Peel Forest?",
+      "a": "It is 870 metres there and back, about 20 minutes, on an easy path with a good surface."
+    },
+    {
+      "q": "Are dogs allowed on the Big Tree Walk?",
+      "a": "No. Dogs are not permitted in the Peel Forest reserve."
+    }
+  ],
+  "trees": [
+    {
+      "id": "plf_001",
+      "name": "The Big Tree of Peel Forest",
+      "species": "Tōtara (Podocarpus totara)",
+      "age_estimate": "not documented",
+      "girth_cm": 940,
+      "location": {
+        "address": "Big Tree Walk, Peel Forest Park Scenic Reserve, from Te Wanahu Flat, Rangitata Gorge Road",
+        "latitude": -43.8936756,
+        "longitude": 171.2567872,
+        "neighbourhood": "Peel Forest, Canterbury"
+      },
+      "story": "The walk is called Big Tree Walk, and this is the tree. It is a tōtara almost three metres across, so more than nine metres round, and the largest on the track. Some of the old mataī, kahikatea and tōtara along the way are thought to be about 1,000 years old.",
+      "how_to_recognise": "You can recognise it by a trunk almost three metres across, the thickest on the walk. It stands on the Big Tree Walk from Te Wanahu Flat in Peel Forest.",
+      "verified_sources": [
+        "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/peel-forest-park-scenic-reserve/things-to-do/big-tree-walk/",
+        "https://www.rankers.co.nz/experiences/2061-Big_Tree_Walk_Peel_Forest_Park"
+      ],
+      "access": "Free. From the Te Wanahu Flat car park it is 870 metres there and back, about 20 easy minutes; the first 100 metres suit an assisted wheelchair. Dogs are not allowed, and DOC lists any closures.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "OpenStreetMap node",
+        "ref": "-43.8936756,171.2567872; iNaturalist 334924238 (4 m) and 385886138 (14 m) within ~15 m",
+        "date": "2026-03-16"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "DOC: the largest tree on the track is a lowland tōtara 'almost three metres across' (girth_cm 940 = 3 m diameter x pi, derived, not measured). DOC says some of the mataī, kahikatea and lowland tōtara along the track are thought to be about 1,000 years old: that is NOT stated for this tree, so no age given. Walk also passes remains of a bush tramway with wooden edging marking its width (DOC) and Agnes Mills Bush (Rankers). Start is signposted from the Te Wanahu carpark. Flagged only because DOC page does not show a live track status. Alive: iNaturalist fixes 2025-2026.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/315995468/large.jpeg",
+        "license": "CC0",
+        "attribution": "mikoikoi, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/181329486",
+        "status": "approved",
+        "width": 576,
+        "height": 1024,
+        "taken_month": 9,
+        "taken_month_basis": "the observation's date, 2023-09-01"
+      }
+    }
+  ]
+}

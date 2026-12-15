@@ -32,6 +32,7 @@ enum DistanceUnit: String, CaseIterable, Identifiable {
 @MainActor
 @Observable
 final class Units {
+    nonisolated deinit {}  // no MainActor hop on the way out: SheetDragClock in BottomSheet.swift says why
     private static let key = "distanceUnit"
 
     /// Told the account when it changes, set once by the root, so this file

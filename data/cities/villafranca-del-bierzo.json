@@ -2,8 +2,8 @@
   "city": "Villafranca del Bierzo",
   "country": "Spain",
   "status": "needs_curation",
-  "intro": "Villafranca del Bierzo is a small town on the Camino de Santiago in the west of León, at the foot of the hills that rise towards the Ancares. Its valleys are chestnut country, and in a grove near the hamlet of Ribón a reader found a giant sweet chestnut, a ring of hollow, mossy stems still in leaf, and sent us its photograph. They put it at about 800 years old.",
-  "meta_description": "A giant sweet chestnut near Ribón, above Villafranca del Bierzo in León, sent by a reader: what it looks like, where it stands and what we know.",
+  "intro": "Villafranca del Bierzo is a small town on the Camino de Santiago in the west of León, at the foot of the hills that rise towards the Ancares. Its valleys are chestnut country, and in a grove near the hamlet of Ribón a visitor found a giant sweet chestnut, a ring of hollow, mossy stems still in leaf, and sent us its photograph. They put it at about 800 years old.",
+  "meta_description": "A giant sweet chestnut near Ribón, above Villafranca del Bierzo in León, sent by a visitor: what it looks like, where it stands and what we know.",
   "hero_tree_id": "vfb_001",
   "oldest_tree_id": "vfb_001",
   "trees": [
@@ -11,7 +11,7 @@
       "id": "vfb_001",
       "name": "The Giant Chestnut of Ribón",
       "species": "Sweet Chestnut (Castanea sativa)",
-      "age_estimate": "about 800 years, by a reader's estimate",
+      "age_estimate": "about 800 years, by a visitor's estimate",
       "age_min": null,
       "age_max": null,
       "age_basis": "source",
@@ -21,7 +21,7 @@
         "longitude": -6.79413205460685,
         "neighbourhood": "Ribón"
       },
-      "story": "A reader sent us this chestnut from the hills above Villafranca del Bierzo, where the road climbs north towards Villar de Acero past the hamlet of Ribón.\n\nEl Bierzo is chestnut country. The groves its people call sotos were planted and grafted for their nuts over centuries, and by one regional count the valley keeps more than a hundred monumental chestnuts in them. This one looks like one of the old ones. It is less a trunk now than a ring of wood: great fluted pillars of grey and russet bark, split, hollowed and furred with moss, each carrying its own crown. One stem has torn away and lies open on the left, its heartwood red and raw, and still the tree is in leaf, with burrs scattered over the ground beneath it.\n\nThe reader puts it at about 800 years old and its girth at sixteen metres. Those are their figures, not a measurement we have seen, and a chestnut that has split into many stems is hard to measure in one loop of tape.\n\nOur pin is where the reader placed it on the map, near the road. If you find it, send us a photograph from beside it, and tell us whether the soto it stands in has a name.\n\nWalk all the way round it before you decide where the trunk begins.",
+      "story": "A chestnut in the hills above Villafranca del Bierzo, on the road to Villar de Acero past the hamlet of Ribón. El Bierzo is chestnut country, with more than a hundred monumental ones in groves its people call sotos. The trunk of this one has split into a ring of pillars, each with its own crown. A visitor puts it at sixteen metres round.",
       "how_to_recognise": "A veteran chestnut on sloping ground among other trees: a ring of fluted, moss-covered stems around a hollow core, one great stem split open on the left with red heartwood showing, a thin young sapling standing against the trunk.",
       "verified_sources": [
         "https://www.ecoticias.com/naturaleza/29639_noticias-de-peligro-de-extincion-bosque-arboleda-selva-plantas-incendios-fuego-humedales-forestal-medio-medio-ambiente-medioambiente-medioambiental-renovables-marm (Ecoticias: El Bierzo has more than a hundred monumental chestnuts in its sotos; context, does not name this tree)",
@@ -57,17 +57,17 @@
       }
     }
   ],
-  "question_meta": "The giant sweet chestnut near Ribón, above Villafranca del Bierzo: where it stands, how old a reader thinks it is, and how to find it.",
-  "question_answer": "The Giant Chestnut of Ribón stands in a chestnut grove near Ribón, on the road from Villafranca del Bierzo to Villar de Acero. A reader puts it at about 800 years old.",
-  "question_context": "A reader sent us this sweet chestnut from the hills above Villafranca del Bierzo, in the province of León, near the hamlet of Ribón on the road that climbs north to Villar de Acero. El Bierzo is chestnut country: its groves, the sotos, were planted and grafted for their nuts over centuries, and by one regional count the valley keeps more than a hundred monumental chestnuts in them. This one is a ring of great fluted, mossy stems around a hollow core, one of them split open with its red heartwood showing, and it was still in leaf with burrs on the ground when the reader photographed it. The reader puts it at about 800 years old and its girth at sixteen metres; those are their figures, not a measurement we have seen. Our pin is where the reader placed it on the map, near the road, so it marks the area rather than the trunk itself.",
+  "question_meta": "The giant sweet chestnut near Ribón, above Villafranca del Bierzo: where it stands, how old a visitor thinks it is, and how to find it.",
+  "question_answer": "The Giant Chestnut of Ribón stands in a chestnut grove near Ribón, on the road from Villafranca del Bierzo to Villar de Acero. A visitor puts it at about 800 years old.",
+  "question_context": "A visitor sent us this sweet chestnut from the hills above Villafranca del Bierzo, in the province of León, near the hamlet of Ribón on the road that climbs north to Villar de Acero. El Bierzo is chestnut country: its groves, the sotos, were planted and grafted for their nuts over centuries, and by one regional count the valley keeps more than a hundred monumental chestnuts in them. This one is a ring of great fluted, mossy stems around a hollow core, one of them split open with its red heartwood showing, and it was still in leaf with burrs on the ground when the visitor photographed it. The visitor puts it at about 800 years old and its girth at sixteen metres; those are their figures, not a measurement we have seen. Our pin is where the visitor placed it on the map, near the road, so it marks the area rather than the trunk itself.",
   "faq": [
     {
       "q": "Where is The Giant Chestnut of Ribón?",
-      "a": "In a chestnut grove near the hamlet of Ribón, on the road that climbs north from Villafranca del Bierzo to Villar de Acero. Our pin marks the area a reader placed on the map."
+      "a": "In a chestnut grove near the hamlet of Ribón, on the road that climbs north from Villafranca del Bierzo to Villar de Acero. Our pin marks the area a visitor placed on the map."
     },
     {
       "q": "How old is The Giant Chestnut of Ribón?",
-      "a": "The reader who sent it puts it at about 800 years old and its girth at sixteen metres. Those are their figures; we have not seen a measurement."
+      "a": "The visitor who sent it puts it at about 800 years old and its girth at sixteen metres. Those are their figures; we have not seen a measurement."
     },
     {
       "q": "Can I visit The Giant Chestnut of Ribón?",

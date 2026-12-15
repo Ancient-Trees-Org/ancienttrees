@@ -2,11 +2,11 @@
   "city": "Meadville",
   "country": "United States",
   "status": "needs_curation",
-  "intro": "Meadville is a small city in northwestern Pennsylvania, home since 1815 to Allegheny College. Beside the college's first building, Bentley Hall, stands a tall American sycamore planted in 1822, which campus legend says the founder Timothy Alden set there himself, after an old belief that a tree at a building's southwest corner brings good fortune. A reader sent us its photograph.",
+  "intro": "Meadville is a small city in northwestern Pennsylvania, home since 1815 to Allegheny College. Beside the college's first building, Bentley Hall, stands a tall American sycamore planted in 1822, which campus legend says the founder Timothy Alden set there himself, after an old belief that a tree at a building's southwest corner brings good fortune. A visitor sent us its photograph.",
   "meta_description": "The Bentley Sycamore at Allegheny College in Meadville, Pennsylvania, an American sycamore planted in 1822 by Bentley Hall: its story and where it stands.",
   "question_meta": "The oldest known tree on the Allegheny College campus in Meadville is the Bentley Sycamore, an American sycamore planted in 1822 beside Bentley Hall.",
   "question_answer": "The Bentley Sycamore stands at the corner of Bentley Hall on the Allegheny College campus, North Main Street, Meadville. The campus paths are open and it is free to see.",
-  "question_context": "The tree is an American sycamore, Platanus occidentalis, planted in 1822, two years after work began on Bentley Hall, the first building of Allegheny College. The college's own history tells the legend that its founder, Timothy Alden, planted it himself, following an old belief that a tree set at a building's southwest corner brings prosperity to the people inside. That makes it a little over two hundred years old, and a reader who photographed it gives it 200. A northwestern Pennsylvania heritage archive puts its height at about 125 feet and says its health has long been linked to the college's fortunes. Like all old sycamores it is easy to pick out: the lower trunk is dark and scaly, and higher up the bark peels away to leave the limbs chalk white. It stands beside a flagstone path near the hall's white-columned portico. Late spring, when the new leaves are still thin, shows the white limbs best, and in winter they stand bare against the sky.",
+  "question_context": "The tree is an American sycamore, Platanus occidentalis, planted in 1822, two years after work began on Bentley Hall, the first building of Allegheny College. The college's own history tells the legend that its founder, Timothy Alden, planted it himself, following an old belief that a tree set at a building's southwest corner brings prosperity to the people inside. That makes it a little over two hundred years old, and a visitor who photographed it gives it 200. A northwestern Pennsylvania heritage archive puts its height at about 125 feet and says its health has long been linked to the college's fortunes. Like all old sycamores it is easy to pick out: the lower trunk is dark and scaly, and higher up the bark peels away to leave the limbs chalk white. It stands beside a flagstone path near the hall's white-columned portico. Late spring, when the new leaves are still thin, shows the white limbs best, and in winter they stand bare against the sky.",
   "faq": [
     {
       "q": "Can I visit the Bentley Sycamore?",
@@ -28,7 +28,7 @@
       "id": "mdv_001",
       "name": "The Bentley Sycamore",
       "species": "American Sycamore (Platanus occidentalis)",
-      "age_estimate": "about 200 years (planted in 1822, by college tradition); 200 by a reader's estimate",
+      "age_estimate": "about 200 years (planted in 1822, by college tradition); 200 by a visitor's estimate",
       "age_min": 200,
       "age_max": 205,
       "age_basis": "source",
@@ -38,7 +38,7 @@
         "longitude": -80.1472944444445,
         "neighbourhood": "Allegheny College"
       },
-      "story": "Allegheny College was founded in Meadville in 1815, and work on its first building, Bentley Hall, began in 1820. In 1822 a sycamore was planted by the building's southwest corner, and campus legend says the college's founder, Timothy Alden, planted it himself. Two centuries on, it is still there.\n\nThe reason for the spot, the college's own history says, was an old belief that a tree set at a building's southwest corner brings prosperity to the people inside. A northwestern Pennsylvania heritage archive says the tree's health has long been linked to the college's own fortunes, and puts its height at about 125 feet.\n\nA reader sent us this photograph from the flagstone path that runs past the hall's white columns, taken in May. It shows the tree the way American sycamores grow old, with a straight, dark, scaly lower trunk, and above it bark that peels away to leave the limbs chalk white, so the upper tree seems lit from inside against the blue sky. The fresh leaves of late spring are still thin enough to see every branch through them.\n\nThe reader gives it 200 years, which the planting date bears out.\n\nStand on the path by the portico and follow the white limbs up from the dark trunk into the crown.",
+      "story": "This sycamore was planted in 1822 at the southwest corner of Bentley Hall, the first building of Allegheny College, and campus legend says the founder, Timothy Alden, did it himself. An old belief held that a tree at that corner brings prosperity to the people inside. The tree's health has long been linked to the college's own fortunes. It is about 125 feet tall.",
       "how_to_recognise": "At the corner of Bentley Hall, the red-brick building with the tall white-columned portico: a single tall sycamore beside the flagstone path, its lower trunk dark and scaly, its upper limbs peeled chalk white.",
       "access": "Free. On the open Allegheny College campus, beside the paths around Bentley Hall.",
       "verified_sources": [

@@ -2,7 +2,7 @@
   "city": "Woodside",
   "country": "United States",
   "status": "needs_curation",
-  "intro": "Woodside is a town on the San Francisco Peninsula, and its hills run up to Skyline Boulevard, where a coast redwood called the Methuselah Tree stands. A reader calls it nearly two thousand years old and forty-four feet around, and says it is easy to reach from the road. They sent a photograph of its furrowed, burled and hollowed trunk, and the Peninsula Open Space Trust has written about it.",
+  "intro": "Woodside is a town on the San Francisco Peninsula, and its hills run up to Skyline Boulevard, where a coast redwood called the Methuselah Tree stands. A visitor calls it nearly two thousand years old and forty-four feet around, and says it is easy to reach from the road. They sent a photograph of its furrowed, burled and hollowed trunk, and the Peninsula Open Space Trust has written about it.",
   "meta_description": "The Methuselah Tree: where it stands and what is known about it.",
   "hero_tree_id": "wdd_001",
   "oldest_tree_id": "wdd_001",
@@ -21,7 +21,7 @@
         "longitude": -122.318238433769,
         "neighbourhood": "Skyline Boulevard"
       },
-      "story": "\"This is the Methuselah tree, a local landmark on the San Francisco Bay peninsula,\" a reader wrote. \"Nearly 2,000 years old, 44 feet around. Easily accessible from Skyline Boulevard.\" Their photograph shows the base, a vast reddish trunk with deeply furrowed bark, burls and a dark hollow, rising out of green redwood sprays.\n\nThe reader linked a Peninsula Open Space Trust article on old-growth redwood, which we could not open, so the figures here are theirs. Forty-four feet is about 13.4 metres. A coast redwood that wide and close to two thousand years old would be among the old survivors of a forest that was almost entirely logged in the nineteenth century, which is why a single trunk like this gets its own name.\n\nThe tree stands near Skyline Boulevard, and the reader says it is easy to reach from the road. A fence at the edge of the frame suggests a viewing path, but we do not know where exactly to park, so check the trust's own guidance before you go. If you have visited, tell us on this page how you reached it.",
+      "story": "A coast redwood near Skyline Boulevard, about 13.4 metres round by a visitor's figure. Almost all of the old forest here was logged in the nineteenth century, and this is one of the few old trees left. Check the Peninsula Open Space Trust's guidance for the way in.",
       "how_to_recognise": "A vast furrowed redwood trunk with burls and a dark hollow near the base, a wooden railing at the bottom right.",
       "verified_sources": [
         "https://openspacetrust.org/blog/old-growth-redwood/",
@@ -32,7 +32,7 @@
         "date": "2026-11-15"
       },
       "verify_notes": "2026-11-15 night run: sent by a reader through the app with a GPS fix at the tree (sighting 2ec0418a). Photograph viewed: Base of a huge redwood trunk, daylight, GPS fix at the tree. Figures and age are the reader's unless a source above says otherwise; published under the reader-found rule.",
-      "access": "Reached from Skyline Boulevard, according to the reader; check the Peninsula Open Space Trust for parking and opening.",
+      "access": "Reached from Skyline Boulevard, according to the visitor; check the Peninsula Open Space Trust for parking and opening.",
       "curation_status": "flagged",
       "location_precision": "approximate",
       "pin_source": {
@@ -111,12 +111,12 @@
     }
   ],
   "question_meta": "The Methuselah Tree: where it stands and what is known about it.",
-  "question_answer": "The Methuselah Tree stands at Skyline Boulevard, San Mateo County, California. Reached from Skyline Boulevard, according to the reader; check the Peninsula Open Space Trust for parking and opening.",
-  "question_context": "\"This is the Methuselah tree, a local landmark on the San Francisco Bay peninsula,\" a reader wrote. \"Nearly 2,000 years old, 44 feet around. Easily accessible from Skyline Boulevard.\" Their photograph shows the base, a vast reddish trunk with deeply furrowed bark, burls and a dark hollow, rising out of green redwood sprays. The reader linked a Peninsula Open Space Trust article on old-growth redwood, which we could not open, so the figures here are theirs. Forty-four feet is about 13.4 metres. A coast redwood that wide and close to two thousand years old would be among the old survivors of a forest that was almost entirely logged in the nineteenth century, which is why a single trunk like this gets its own name. The tree stands near Skyline Boulevard, and the reader says it is easy to reach from the road. A fence at the edge of the frame suggests a viewing path, but we do not know where exactly to park, so check the trust's own guidance before you go. If you have visited, tell us on this page how you reached it.",
+  "question_answer": "The Methuselah Tree stands at Skyline Boulevard, San Mateo County, California. Reached from Skyline Boulevard, according to the visitor; check the Peninsula Open Space Trust for parking and opening.",
+  "question_context": "\"This is the Methuselah tree, a local landmark on the San Francisco Bay peninsula,\" a visitor wrote. \"Nearly 2,000 years old, 44 feet around. Easily accessible from Skyline Boulevard.\" Their photograph shows the base, a vast reddish trunk with deeply furrowed bark, burls and a dark hollow, rising out of green redwood sprays. The visitor linked a Peninsula Open Space Trust article on old-growth redwood, which we could not open, so the figures here are theirs. Forty-four feet is about 13.4 metres. A coast redwood that wide and close to two thousand years old would be among the old survivors of a forest that was almost entirely logged in the nineteenth century, which is why a single trunk like this gets its own name. The tree stands near Skyline Boulevard, and the visitor says it is easy to reach from the road. A fence at the edge of the frame suggests a viewing path, but we do not know where exactly to park, so check the trust's own guidance before you go. If you have visited, tell us on this page how you reached it.",
   "faq": [
     {
       "q": "Can I visit The Methuselah Tree?",
-      "a": "Reached from Skyline Boulevard, according to the reader; check the Peninsula Open Space Trust for parking and opening."
+      "a": "Reached from Skyline Boulevard, according to the visitor; check the Peninsula Open Space Trust for parking and opening."
     }
   ]
 }

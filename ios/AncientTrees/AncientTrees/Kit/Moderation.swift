@@ -26,6 +26,7 @@ import Observation
 @MainActor
 @Observable
 public final class Moderation {
+    nonisolated deinit {}  // no MainActor hop on the way out: SheetDragClock in BottomSheet.swift says why
 
     /// Everybody this account has blocked, by user id.
     public private(set) var blocked: Set<String> = []

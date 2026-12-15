@@ -13,6 +13,106 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 17:11 UTC night run: rung 2 checked, nothing of mine to fix
+
+- **Deploy red** was the Akaroa hero photograph; main already had the fix (07cee9e1d), pulled it, the push deploy was building at 17:17. **iOS red** is GitHub not giving a macOS runner ("job was not acquired", run 49580685239), not code. **Open APP bug** rows (Amy's vanishing tree in yoursOnly, Perth count, Android freeze) need Swift/Kotlin and a simulator, which this runner lacks: left for a Mac session. The 15 READY leads are New Zealand famous trees and one Newlands Corner yew, mostly overlap with the 54 NZ trees live; no write pass dispatched. Own research is paused, so no verify pass either.
+
+## 2026-12-15 session: the Akaroa photograph that held every deploy
+
+- **Three deploys in a row failed** (15:42, 15:48 and 16:06 UTC) on one check: Akaroa's hero photograph is 500px, and its second tree, with a web page since this afternoon, has one of 768px. `hero_tree_id` in data/cities/akaroa.json is now akr_002; the photograph was looked at (whole trunk, crown, sign). The oldest tree and the page's text stay with akr_001.
+
+## 2026-12-15 reader judge: three Chartwell photos in the gallery, 18 note checks closed
+
+- **The Chartwell Sequoia (Westerham)** has three more photographs from a new visitor, all looked at and all this trunk (GPS 8 to 16 m from our pin). Two show the visitor with the tree, so they are marked as posed and go in the gallery; the third is a dusk view of the trunk, also in the gallery. The autumn photo from another visitor still leads.
+- **18 note checks closed**, all flagged by today's notes. Five added a fact to the page:
+  - Cairns fig: trunk 7.5 m round, 18 m tall, crown 34 m across, as a visitor measured it.
+  - McGregor: why it is the Halfway Tree.
+  - Châtenay-Malabry cedar: 5 m of its crown lost in the storm Lothar, 1999, from the park's label.
+  - Bremen oak: one of the oldest in Bremen, from the plaque.
+  - Erler Femeiche: named a national heritage tree in 2021, from the sourced article.
+- Thirteen notes held. Their facts were already on the page, or they doubted nothing (the Oslo willow is alive; the Wallingford chestnut's page already says it may be felled). Two unsourced claims stay only in their writers' notes: "oldest in Morocco" and "largest in Senegal".
+- Titles in seven languages for cop_064. Nothing else waited: no copyright notices, reports, edits, tips or feedback. The 33 `lead` rows in _sightings.json are still the owner's own test photos (`mine`). qa source checks, preflight (0 problems), i18ncheck and season_seen --check are clean.
+
+## 2026-12-15 session: the last 242 visitors' trees, short, and their own words as notes
+
+- **242 stories rewritten** on Hidde's word ("en kort de rest in"), average 208 words to 53, facts only from the old story, with their translations. With this every long story of a visitor's tree is done.
+- **Notes placed** for people whose sentences already stood quoted in a story: only those sentences, dated the day they were sent, under the name their profile shows. Record: data/reader-text-notes.json.
+- No note for copied texts (plaques, websites), bare labels, a sentence about somebody's front lawn, and words that were never on the site.
+- Left: the stories of our own finds, about 4,900, where the 300 most visited would come first.
+
+## 2026-12-15 session: a reader's tree can no longer lose its lead
+
+- **Why cop_064 lay still for a day**: on 2026-12-14 reader-judge.yml pushed data/sightings-processed.json ("lead") without data/leads/_sightings.json. The judge, which normally pushes the lead, failed within a second in run after run that afternoon (it looks like the usage limit), so the tree stood as handled with nothing to judge. All 62 rows marked `lead` were checked: no other lead is missing.
+- **Fixed**: both workflows save the two files together; sightings_inbox.py files a lost lead again by itself (`lost_lead`); reader_backlog.py names one at once, not after 24 hours. Test: scripts/test_lost_lead.py, run by qa.py's source checks.
+- **The Bradford stop** (one common name, two Latin names) was only refused by the site build. preflight.py now refuses it too, before a push (`check_one_latin_name_per_common_name`), for trees with a web page, as the build does.
+- Still so: one tree the checks refuse holds back the whole deploy. The Akaroa kind (hero photo size) is only seen on the built site.
+
+## 2026-12-15 session: the 29 new New Zealand trees get their web pages
+
+- Hidde's yes ("ja"), before the New Zealand press mails, the route Ireland took on 2026-12-05: data/app-first-released.json. The pages carry the googlebot noindex of the reader cut. A place with one tree has no place page, so a press mail links to the tree itself. Eleven texts cut again to what is known, and the Auckland and Christchurch page texts no longer count five and six trees. Later New Zealand trees stay app first.
+
+## 2026-12-15 session: the second 100 of the visitors' trees, short
+
+- **100 more stories rewritten** on Hidde's word ("ja doe de volgende 100"), same rule, next in order of opens in the app. Average 207 words to 52, facts only from the old story. Sixteen translations follow (fr, es, pt, it, de, ja); "reader" became "visitor" in those trees' fields and their places' texts.
+- Left: about 85 without a quote, and about 155 that carry somebody's own words and wait until the people are asked.
+
+## 2026-12-15 night run, 15:10 UTC: deploy unblocked, one late reader tree live
+
+- **The site was not deploying and now should.** The build stopped on a new rule check: Bradford on Avon's plane used "Platanus x hispanica" while every other London Plane says "Platanus x acerifolia", and hard rule 9 allows one name. Changed to the common one (f4b2f3a69). The deploy runs from that push; not seen finishing before this entry.
+- New tree from a reader: **The Pair at the Edge of the Wood** (copenhagen/cop_064). Two big bare trees stand at a wood edge over a frosted meadow, sent from the app on 12-14 with the photograph's own location, so the pin is confirmed. Species unknown, no age. The story is two sentences. It had waited over 24 hours because its sighting was marked `lead` with no lead record or verdict behind it, so the backlog alarm rang. Possible cause for the judge: intake wrote the `lead` outcome but no row in `_sightings.json`.
+- Not done, needs a Mac or a session: iOS CI is red on the layout looks (CLIPPED/DRIFT/SMALL on iOS 18 and at the largest text size; unit tests pass), three scheduled runs in a row, screenshots in the appsweep artifact of run 49547556886. Open app BUG rows I did not fix from this Linux runner, since Swift and Kotlin cannot be built here: a reader's added tree vanishing from their own list between publishing and the feed carrying it (`yoursOnly` in Kit/Sightings.swift and account/MyTrees.kt, fix described in its row), the Dutch species names, Android taps freezing, Perth's count flipping. Own research is paused, so no verify or write pass ran.
+
+## 2026-12-15 session: the iPhone app froze, in the Feed and after a swipe that was cut short
+
+Hidde asked to dig into four open iOS points before 1.0.8. **What changed in the product (next iOS build):**
+
+- **The Feed no longer freezes while scrolling.** StressWalk's fixed taps left the app at 100% processor for good in the Feed on iOS 26, so the next tap did nothing. A sample of the main thread shows the lists laying themselves out for ever: two lazy columns side by side, each guessing its height. With only the outer list made plain it hung 3 of 6 rounds at the same step; with the columns plain and the list lazy per block (FeedPosts.blocks) it hung 0 of 8. The unchanged code hung in 4 rounds around noon and in none of 6 later, so it depends on timing and on what is in the Feed. "New from visitors" had the same two columns and got the same fix. Screenshots of the Feed before and after are the same.
+- **A swipe iOS cuts short no longer leaves the map dead.** Another app coming up while a finger moved a pin's card left the card sunk, the tab bar gone and the card unreachable. SwiftUI never reports the end of such a swipe; BottomSheet now puts everything back. Failed before and passes after on iOS 26.5; passes on 18.6: `bash scripts/cut_short_swipe.sh <udid>` (by hand, the interruption comes from outside). A new swipe during the page's rise also owns the page now (TreeRiseTests).
+- **iOS 18: 24 classes could abort the app when freed** (Account did in 15 repeats of SignInRuleTests on the SE, iOS 18.6, and does not now). All carry `nonisolated deinit {}`; qa.py read only `@State private var` classes and now reads every class.
+- **Red iOS tests:** that Account abort, and "Pending" on a photo read as a layout fault (now exempt like the Seen pill). ButtonWalk never finished inside its three hours; its signed-out and signed-in halves now run side by side.
+
+**Looked at, no fault found:** rage clicks of 14 days (159 events, about 80 phones) are spread over the map and the tab bar, no single dead control. The three 1.0.6 exits after a pin tap: one was frozen in drawing a screen when iOS ended it (MetricKit 0x8BADF00D, 12-08), which this round could not reproduce at that place; the other two left no report. Two of the three trees have no photo, and that means nothing: 47.5% of all pin taps go to such a tree.
+
+## 2026-12-15 reader judge: a plane by the Avon and an oak at Croft Castle
+
+- New tree from a reader: **The Plane of Westbury Garden** (bradford-on-avon/bfa_001). It is a new one-tree place in Wiltshire. A big many-stemmed London plane stands on the river wall of Westbury Garden by the Town Bridge, its limbs reaching out over the Avon. The pin comes from the photograph's own GPS, so it is confirmed. Both of the reader's photographs are on the page; their third file was the same as the lead. Their age of 150 to 250 years is stated as theirs. Their note dates the garden to 1749 and cites the town museum. We have not confirmed that, so the story leaves it out, and the note stays as their own.
+- New tree from a reader: **The Great Oak of Fishpool Valley** (yarpole/yrp_001), on the National Trust's Croft Castle estate in Herefordshire. Their photograph shows a massive burred, hollow oak. Their girth of about 7 m is in the story as their figure. The species is kept as Quercus sp. The pin was placed by hand, so it is approximate; OpenStreetMap puts the spot in Fishpool Valley. Croft's best-known oak is the Quarry Oak, but nothing shows this is that tree, so the page does not claim it. Children sit in and beside the trunk in the photo, so it carries `people_subject` and stays off the feed.
+- Both stories follow the new rule of up to 80 words, with only what we know. Titles are in all seven app languages, and the city names have been looked up.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, new feedback or unquoted reader words.
+
+## 2026-12-15 run 13:10 UTC: rung 2 triage, nothing published
+
+- Closed the web BUG row for the map search click (fixed in 440ec3f6c, test pagecheck walk_search_click_again). No trees written: own research is paused, and the 15 READY leads are New Zealand famous trees that overlap the 29 NZ trees already awaiting a writer, so a write pass would risk duplicates; passcheck --pending also lists many stale verified files.
+- Still red, needs a Mac session: the iOS scheduled run has failed three times (newest 2026-12-14 22:12). Failing steps: "Does it line up" (DRIFT on StaticText 'Pending' on several screens), the test Verdict, and the floor job (iOS 18 line-up, largest text size). Cannot run Swift or Android tests on this runner.
+- Open app BUG rows without a fix: added tree vanishes from the reader's own list between publish and feed (`yoursOnly` drops a sighting with a tree_id; iOS Sightings.swift, Android MyTrees.kt), Android taps freezing (feedback 2557), Perth tree count flipping 13/14, Dutch species names (needs a test run).
+
+## 2026-12-15 session: a click on the map's search field always opens its list
+
+- Hidde, for the third time: once on the map, "de zoekbalk niet klikbaar". The two earlier fixes (b8c48b9ae the pill, cf143bdee the listeners after a city) still hold; this was a third cause. The list opened on focus only, and its close 150 ms after a blur also ran when the field had been entered again: caret in the field, no list, and every further click did nothing.
+- Now a click opens the list whenever it is closed, and entering the field cancels the late close (search-form.ts). A town without trees and "Trees near me", picked on the map itself, also left the list open over the map; they close it now.
+- pagecheck.py walk_search_click_again (desktop and phone) failed on the live site and passed with the fix patched into it. Inferred, not seen: that this state is the one Hidde met.
+- Left as designed: on a phone, while a tree's card is open on /explore, the sheet with the search field is away until the card is closed.
+
+## 2026-12-15 session: New Zealand goes from 25 to 54 trees, app first
+
+- **29 new trees, in the app at once, no web page** (Hidde: "new zealand only has 25 trees - is there room for a potential run ?"; later: a tree need not be in a city, a champion in a forest is as good). 17 new places: Wellington, Dunedin, Karamea, Wānaka, Kerikeri, Russell, Pahi, Pureora, Ōpōtiki, Lake Rotoiti, Matamata, Ōtorohanga, Whanganui, Ongaonga, New Plymouth, Havelock North, Peel Forest. Added to: Christchurch 4, Auckland 2, Waipoua, Akaroa, Coromandel, Katikati 1 each. 21 of the 29 have an open-licence photograph, each looked at with its card crop.
+- **Waipoua corrected**: we still said the Four Sisters walk was closed. It reopened on 30 November 2026 after seven years (DOC, RNZ); Te Matua Ngahere is now 725 m and 15 minutes on a step-free boardwalk.
+- New Zealand is open for own research (findable.RESEARCH_OPEN_COUNTRIES, DECISIONS.md); passcheck.py now reads that list too, it refused every open country outside the focus list.
+- **Held**: the Waitangi Norfolk pine of 1836 is written but has no photograph and no fix at the trunk. With 24 others in data/leads/_famous-new-zealand.json, each with its reason. Gone or closed: Hinepaaka (the original is dead), the Mighty Old Mataī (fell February 2026), A.H. Reed park.
+- **Not used**: the council schedules of Wellington, Dunedin and Queenstown and the NZ Tree Register (permission needed), and Te Ara and Papers Past, which refuse automated reading.
+- What worked: named trees from OpenStreetMap, iNaturalist fixes and open photographs collected first, then short verify passes. About 840,000 tokens in subagents for 29 trees.
+
+## 2026-12-15 session: the first 100 of the remaining visitors' trees, short
+
+- **100 stories rewritten by the new rule** (DECISIONS 2026-12-15): the 100 most opened in the app over 60 days among visitors' trees whose story quotes nobody. Average 207 words to 53. Facts come from the old story only, nothing new was looked up. Eight translations (de, nl, it, pt) follow; "reader" became "visitor" in the fields of those trees and in their places' texts.
+- **Skipped on purpose**: 12 of the most opened because the old story does carry somebody's own words (lon_052, syd_008, lew_001, hth_001, cmn_002, ulv_002, mbs_001, ott_027, brk_001, pal_022, pin_001, pbo_001). They join the about 130 that wait until the people are asked whether their text may be a note.
+- Left: about 205 without a quote, in groups of about 100 after Hidde has looked at this one.
+
+## 2026-12-15 session: the Perth ambassador answered, with three promises
+
+- Sent on Hidde's word ("Ja, verstuur"), his own text: the answer to feedback 2570, in the ambassador's thread. Draft: drafts/reply-reader-2570-2026-12-15.md.
+- **What the mail promises, none of it built yet:** (1) he is looking into the Perth count that flips between 13 and 14 (ESC-2026-12-15-a-reader-in-perth-sees-the-perth-tree-co, open); (2) he will make the check after an upload clearer; (3) an ambassador will be able to decide the whole text of the trees in their place. "Suggest an edit" exists in both apps; a right for ambassadors to set the text does not.
+
 ## 2026-12-15 session: the text under the map is gone
 
 - **/explore, all eight languages**: "What is on this map", "The tightest walks", "Islands", "What is on it" and "Browse another way" are removed (Hidde: "the website has such random text at the bottom of the map", "didnt we already delete this?"). On 2026-12-08 it was only hidden under a searched country. It was written for search engines; the heading, the list of trees and the language links stay, and Cities, Species, Collections and Parks are in the menu.
@@ -66,6 +166,7 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - The ten example trees have their new text, Toodyay's in the ambassador's own words; 69 placed notes now carry the day they were sent. Next, on Hidde's word: the Edit and Suggest an edit Description field (promised to the Perth ambassador by mail), then the other visitors' trees.
 - 58 more trees rewritten the same way: their stories quoted the very words that now stand under them as a note (Hidde on orc_001: "Deze heeft m nu op beide"). Five translations followed. pam_023 keeps its sourced story.
 - Translate under a note in another language (CONVENTIONS.md): website, iPhone and Android. Language detection checked on all 221 notes; Android translated rub_001's Italian note for real on the emulator. The apps carry it from their next build.
+- No minimum length any more: 41 of the 68 new texts cut to what is known (15 to 48 words, two translations with them); preflight, i18ncheck and the build accept 8 to 250 words.
 - The Perth 13/14 count (ESC-2026-12-15-a-reader-in-perth-sees-the-perth-tree-co): they use Android, and the map's count is the trees in view. Perth has 13; zoomed out far enough their Toodyay tree makes 14. Read from MapTab.kt, not reproduced on a phone.
 
 ## 2026-12-15 reader judge: the Lisbon date palm gets its first photograph

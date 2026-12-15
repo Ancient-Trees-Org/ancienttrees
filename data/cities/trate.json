@@ -2,11 +2,11 @@
   "city": "Trate",
   "country": "Slovenia",
   "status": "needs_curation",
-  "intro": "Trate is a village in the Slovene Hills of northeastern Slovenia, on a cliff above the Mura where the river forms the border with Austria, facing the town of Mureck across the bridge. Above it stands Cmurek Castle, first mentioned in 1148, and on the terrace beside the castle grows a huge old lime with three great stems, two benches at its foot and the plain spread out below. A reader photographed it and sent it to us.",
-  "meta_description": "The old lime on the terrace of Cmurek Castle in Trate, Slovenia, sent by a reader: where it stands, what we know and how to find it.",
-  "question_meta": "The old lime on the terrace of Cmurek Castle in Trate, Slovenia, sent by a reader: where it stands, what we know and how to find it.",
+  "intro": "Trate is a village in the Slovene Hills of northeastern Slovenia, on a cliff above the Mura where the river forms the border with Austria, facing the town of Mureck across the bridge. Above it stands Cmurek Castle, first mentioned in 1148, and on the terrace beside the castle grows a huge old lime with three great stems, two benches at its foot and the plain spread out below. A visitor photographed it and sent it to us.",
+  "meta_description": "The old lime on the terrace of Cmurek Castle in Trate, Slovenia, sent by a visitor: where it stands, what we know and how to find it.",
+  "question_meta": "The old lime on the terrace of Cmurek Castle in Trate, Slovenia, sent by a visitor: where it stands, what we know and how to find it.",
   "question_answer": "The tree to see at Trate is the Castle Linden of Cmurek: a huge old lime with three great stems on the terrace beside Cmurek Castle, above the Mura across from Mureck in Austria.",
-  "question_context": "A reader sent us this lime from the terrace beside Cmurek Castle in Trate, a village in the Slovene Hills on the Slovenian bank of the Mura, across the bridge from the Austrian town of Mureck. The castle stands on a cliff above the river and is first mentioned in 1148. The information board beside the tree, put up by Slovenia's nature conservation institute, says it is a large-leaved lime, probably planted in the first half of the sixteenth century when the castle's moat was laid out, with a trunk 780 centimetres round when it was measured in 2023, the thickest of any castle linden in Slovenia. The trunk splits low into three great stems, each as thick as a tree of its own. A wooden viewing platform stood in its crown from before the First World War until about 1985, and in 1954 the hollow trunk was filled with concrete and covered with sheet metal. It is now a protected natural monument. Two benches stand at its foot, on a paved yard with the flat Mura plain beyond the fence. The reader who sent it puts it at about 500 years old.",
+  "question_context": "A visitor sent us this lime from the terrace beside Cmurek Castle in Trate, a village in the Slovene Hills on the Slovenian bank of the Mura, across the bridge from the Austrian town of Mureck. The castle stands on a cliff above the river and is first mentioned in 1148. The information board beside the tree, put up by Slovenia's nature conservation institute, says it is a large-leaved lime, probably planted in the first half of the sixteenth century when the castle's moat was laid out, with a trunk 780 centimetres round when it was measured in 2023, the thickest of any castle linden in Slovenia. The trunk splits low into three great stems, each as thick as a tree of its own. A wooden viewing platform stood in its crown from before the First World War until about 1985, and in 1954 the hollow trunk was filled with concrete and covered with sheet metal. It is now a protected natural monument. Two benches stand at its foot, on a paved yard with the flat Mura plain beyond the fence. The visitor who sent it puts it at about 500 years old.",
   "faq": [
     {
       "q": "Where is the Castle Linden of Cmurek?",
@@ -14,11 +14,11 @@
     },
     {
       "q": "How old is the Castle Linden of Cmurek?",
-      "a": "About 500 years. The information board at the tree says it was probably planted in the first half of the sixteenth century, and the reader who sent it puts it at about 500 years."
+      "a": "About 500 years. The information board at the tree says it was probably planted in the first half of the sixteenth century, and the visitor who sent it puts it at about 500 years."
     },
     {
       "q": "Can I visit the Castle Linden of Cmurek?",
-      "a": "The reader stood on the open paved yard in front of it. We have not confirmed the opening hours of the castle grounds, so check before you go."
+      "a": "The visitor stood on the open paved yard in front of it. We have not confirmed the opening hours of the castle grounds, so check before you go."
     }
   ],
   "hero_tree_id": "trt_001",
@@ -28,7 +28,7 @@
       "id": "trt_001",
       "name": "The Castle Linden of Cmurek",
       "species": "Large-leaved Lime (Tilia platyphyllos)",
-      "age_estimate": "about 475 to 525 years: probably planted in the first half of the 16th century, by the information board at its foot; about 500 years by a reader's estimate",
+      "age_estimate": "about 475 to 525 years: probably planted in the first half of the 16th century, by the information board at its foot; about 500 years by a visitor's estimate",
       "age_min": 475,
       "age_max": 525,
       "location": {
@@ -38,12 +38,12 @@
         "neighbourhood": "Trate"
       },
       "how_to_recognise": "On the paved terrace before the bridge to Cmurek Castle's entrance: a huge lime whose gnarled trunk splits low into three great stems, two benches at its foot and an information board beside it, the Mura plain beyond the fence.",
-      "access": "On the open terrace by Cmurek Castle, where the reader stood on the paved yard in front of it. We have not confirmed the opening hours of the castle grounds.",
+      "access": "On the open terrace by Cmurek Castle, where the visitor stood on the paved yard in front of it. We have not confirmed the opening hours of the castle grounds.",
       "verified_sources": [
         "https://en.wikipedia.org/wiki/Cmurek_Castle (Cmurek Castle in Trate, on a cliff above the Mura on the border with Austria, first mentioned in 1148; the castle, not the tree)",
         "Information board at the tree by the Institute of the Republic of Slovenia for Nature Conservation (Zavod Republike Slovenije za varstvo narave), in an image of the board sent by a reader on 2026-12-10 (sighting 6b0de605-da12-440a-9881-f30ab33d62fc): large-leaved lime, trunk 780 cm round measured in 2023, the thickest castle linden in Slovenia, probably planted in the first half of the 16th century, natural monument"
       ],
-      "story": "\"500 years,\" says the reader who sent us this linden from Cmurek Castle in Trate, on the Slovenian side of the Mura, across the river from the Austrian town of Mureck, and the board beside it points the same way. The tree was probably planted in the first half of the sixteenth century, when the castle's wide defensive moat was laid out, and pictures from the eighteenth century already show it as a mighty tree.\n\nIts trunk measured 780 centimetres round in 2023, which the board says makes it the thickest castle linden in Slovenia. Low down it splits into three great stems, each thick enough to be a tree of its own. Before the First World War a wooden viewing platform was built up in the fork of the crown, looking across the river to Mureck, and it stood until about 1985. Building it damaged the trunk, which began to rot, and in 1954 the hollow was filled with concrete and covered with sheet metal, as was done then.\n\nThe castle stands on a cliff above the river and is first mentioned in 1148. Today the lime is a protected natural monument, for its age, its size and its place by the castle, and two benches stand at its foot.\n\nCome in early summer for the scent of the flowers, or in winter, as the reader did, to see the shape of the whole tree.",
+      "story": "This linden was probably planted in the first half of the sixteenth century, when the moat of Cmurek Castle was laid out. It measured 780 centimetres round in 2023, and the board beside it calls it the thickest castle linden in Slovenia. Before the First World War a viewing platform was built in its fork, looking across the river Mura to the Austrian town of Mureck; it stood until about 1985. The tree is a protected natural monument.",
       "age_basis": "source",
       "found_by_reader": {
         "sighting_id": "3d93957a-f9bc-4e6a-945d-80943ef691f1",

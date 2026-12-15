@@ -2,11 +2,11 @@
   "city": "Rungis",
   "country": "France",
   "status": "needs_curation",
-  "intro": "Rungis, just south of Paris, is known around the world for its wholesale food market, but its old village centre keeps a quieter treasure. A reader found a many-stemmed large-leaved lime there, given its own oval bed and a path that loops around it, and puts it at about 200 years. A small label on its trunk may say more; tell us if you read it.",
-  "meta_description": "A many-stemmed large-leaved lime in the old village centre of Rungis, south of Paris, about 200 years old by a reader's estimate.",
-  "question_meta": "A many-stemmed large-leaved lime in the old village centre of Rungis, south of Paris, about 200 years old by a reader's estimate.",
+  "intro": "Rungis, just south of Paris, is known around the world for its wholesale food market, but its old village centre keeps a quieter treasure. A visitor found a many-stemmed large-leaved lime there, given its own oval bed and a path that loops around it, and puts it at about 200 years. A small label on its trunk may say more; tell us if you read it.",
+  "meta_description": "A many-stemmed large-leaved lime in the old village centre of Rungis, south of Paris, about 200 years old by a visitor's estimate.",
+  "question_meta": "A many-stemmed large-leaved lime in the old village centre of Rungis, south of Paris, about 200 years old by a visitor's estimate.",
   "question_answer": "The Large-leaved Lime of Rungis stands in the old village centre of Rungis, Le Bourg Ancien, in its own oval bed with a sanded path around it.",
-  "question_context": "Most people who know the name Rungis know it for the vast wholesale food market that feeds Paris, moved here from Les Halles in 1969. The old village centre, Le Bourg Ancien, is a different place, a few streets of older houses and gardens that predate the market by centuries. A reader who has been sending us the remarkable trees south of Paris found this lime there. Someone clearly values it. It stands in its own oval bed, edged with a low kerb, with a sanded path looping all the way round and a small label fixed to the trunk. Low down the trunk divides into several stems that climb together into a tall crown. In November, when the reader came, the heart-shaped leaves were turning yellow and copper and the winged seed bracts still hung among them. The reader identifies it as a large-leaved lime, Tilia platyphyllos, the broad-leaved native lime of European woods and old parks, and gives it about 200 years, with one stem 120 centimetres round. Those figures are theirs; we have not yet seen the garden's own record. If you can read the label, tell us on the tree's page.",
+  "question_context": "Most people who know the name Rungis know it for the vast wholesale food market that feeds Paris, moved here from Les Halles in 1969. The old village centre, Le Bourg Ancien, is a different place, a few streets of older houses and gardens that predate the market by centuries. A visitor who has been sending us the remarkable trees south of Paris found this lime there. Someone clearly values it. It stands in its own oval bed, edged with a low kerb, with a sanded path looping all the way round and a small label fixed to the trunk. Low down the trunk divides into several stems that climb together into a tall crown. In November, when the visitor came, the heart-shaped leaves were turning yellow and copper and the winged seed bracts still hung among them. The visitor identifies it as a large-leaved lime, Tilia platyphyllos, the broad-leaved native lime of European woods and old parks, and gives it about 200 years, with one stem 120 centimetres round. Those figures are theirs; we have not yet seen the garden's own record. If you can read the label, tell us on the tree's page.",
   "hero_tree_id": "rng_001",
   "oldest_tree_id": "rng_001",
   "faq": [
@@ -16,7 +16,7 @@
     },
     {
       "q": "How old is it?",
-      "a": "About 200 years by the estimate of the reader who sent it. We have not yet found the garden's own record."
+      "a": "About 200 years by the estimate of the visitor who sent it. We have not yet found the garden's own record."
     },
     {
       "q": "Can I walk round it?",
@@ -28,7 +28,7 @@
       "id": "rng_001",
       "name": "The Large-leaved Lime of Rungis",
       "species": "Large-leaved Lime (Tilia platyphyllos)",
-      "age_estimate": "about 200 years, by a reader's estimate",
+      "age_estimate": "about 200 years, by a visitor's estimate",
       "location": {
         "address": "Le Bourg Ancien, Rungis, Val-de-Marne",
         "latitude": 48.7487438587201,
@@ -36,8 +36,8 @@
         "neighbourhood": "Le Bourg Ancien"
       },
       "how_to_recognise": "A tall lime whose trunk splits low into several stems, standing in its own oval bed edged with a kerb, a sanded path looping round it and a small label on the trunk.",
-      "access": "The reader photographed it from the sanded path around it. We have not confirmed the garden's opening hours.",
-      "story": "A reader who has been sending us the remarkable trees south of Paris found this lime in the old village centre of Rungis, better known to most people as the home of the great wholesale food market.\n\nThe tree has been given a place of honour. It stands in its own oval bed, edged with a low kerb, and a sanded path loops around it so that visitors can walk the whole way round. A small label is fixed to the trunk. Low down the trunk divides into several stems, dark and finely ridged, which climb together into a tall crown, the heart-shaped leaves turning yellow and copper when the reader came in November, with seed bracts hanging among them.\n\nThe reader identifies it as a large-leaved lime, Tilia platyphyllos, and gives it about 200 years; its girth they put at 120 centimetres for one stem. Those figures are theirs, and we have not yet found the garden's own record.\n\nIf you can read the label, or know the garden it stands in, tell us here and we will add it.\n\nWalk the path all the way round to see the stems part.",
+      "access": "The visitor photographed it from the sanded path around it. We have not confirmed the garden's opening hours.",
+      "story": "A lime in its own oval bed in the old village centre of Rungis, better known as the home of the great wholesale food market south of Paris. A sanded path runs all the way round it. A visitor knows it as a large-leaved lime.",
       "verified_sources": [],
       "age_basis": "source",
       "found_by_reader": {

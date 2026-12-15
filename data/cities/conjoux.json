@@ -2,11 +2,11 @@
   "city": "Conjoux",
   "country": "Belgium",
   "status": "needs_curation",
-  "intro": "Conjoux is a farming village on the Condroz plateau in the commune of Ciney, in the province of Namur. Outside it, where two country roads meet at a spot called the Baraque de Conjoux, stands a large-leaved lime planted around 1600, nearly nine metres round and counted among the largest limes in Belgium. A reader sent us its photograph, and a signed walk from the village leads to it.",
+  "intro": "Conjoux is a farming village on the Condroz plateau in the commune of Ciney, in the province of Namur. Outside it, where two country roads meet at a spot called the Baraque de Conjoux, stands a large-leaved lime planted around 1600, nearly nine metres round and counted among the largest limes in Belgium. A visitor sent us its photograph, and a signed walk from the village leads to it.",
   "meta_description": "The Tilleul de Conjoux near Ciney: a large-leaved lime planted around 1600, 8.81 metres round, at a country crossroads. Where it stands and how to see it.",
   "question_meta": "The Tilleul de Conjoux near Ciney is a large-leaved lime planted between 1590 and 1610, 8.81 metres round and 24.4 metres tall in 2014.",
   "question_answer": "The Tilleul de Conjoux stands on the grass at the Baraque de Conjoux, where the N919 and N982 meet outside the village of Conjoux in the commune of Ciney. It is free to see at any hour from the roadside.",
-  "question_context": "The tree is a large-leaved lime, Tilia platyphyllos, planted sometime between 1590 and 1610, which makes it about four hundred years old. A reader who sent us its photograph puts it at 450 years. In 2014 it measured 8.81 metres round at chest height and 24.4 metres tall, and an earlier measurement in 2007 gave 8.85 metres at a slightly greater height, so it is counted among the largest limes in Belgium. Its trunk has become a cluster of fluted, knotted buttresses, with young shoots sprouting from the burrs at its foot, and its great limbs climb together into a crown that hangs over both roads. White signposts to Chevetogne and Ronvaux stand in its shade. The village has a signed walking loop named after it, the Promenade du Tilleul, which passes the tree. It stands beside the road, so take care with traffic, and summer is the time to see the crown in full leaf.",
+  "question_context": "The tree is a large-leaved lime, Tilia platyphyllos, planted sometime between 1590 and 1610, which makes it about four hundred years old. A visitor who sent us its photograph puts it at 450 years. In 2014 it measured 8.81 metres round at chest height and 24.4 metres tall, and an earlier measurement in 2007 gave 8.85 metres at a slightly greater height, so it is counted among the largest limes in Belgium. Its trunk has become a cluster of fluted, knotted buttresses, with young shoots sprouting from the burrs at its foot, and its great limbs climb together into a crown that hangs over both roads. White signposts to Chevetogne and Ronvaux stand in its shade. The village has a signed walking loop named after it, the Promenade du Tilleul, which passes the tree. It stands beside the road, so take care with traffic, and summer is the time to see the crown in full leaf.",
   "faq": [
     {
       "q": "Can I visit the Tilleul de Conjoux?",
@@ -14,7 +14,7 @@
     },
     {
       "q": "How old is the Tilleul de Conjoux?",
-      "a": "It was planted between 1590 and 1610, so it is about 415 years old. A reader who sent us its photograph puts it at 450."
+      "a": "It was planted between 1590 and 1610, so it is about 415 years old. A visitor who sent us its photograph puts it at 450."
     },
     {
       "q": "How big is the Tilleul de Conjoux?",
@@ -28,7 +28,7 @@
       "id": "cjx_001",
       "name": "The Tilleul de Conjoux",
       "species": "Large-leaved Lime (Tilia platyphyllos)",
-      "age_estimate": "about 415 years (planted between 1590 and 1610); 450 by a reader's estimate",
+      "age_estimate": "about 415 years (planted between 1590 and 1610); 450 by a visitor's estimate",
       "age_min": 410,
       "age_max": 450,
       "age_basis": "source",
@@ -40,7 +40,7 @@
         "longitude": 5.06915948279706,
         "neighbourhood": "Conjoux"
       },
-      "story": "Sometime between 1590 and 1610, somebody planted a lime where two country roads meet outside the village of Conjoux, in the commune of Ciney, and it is still there. The spot is called the Baraque de Conjoux, and the tree is counted among the largest limes in Belgium.\n\nIt is a large-leaved lime, Tilia platyphyllos. Measured in 2014 it was 8.81 metres round at chest height and 24.4 metres tall. The reader who sent us its photograph gives it 450 years, a little more than the planting dates allow; either way it has stood at this crossroads for about four centuries.\n\nThe photograph shows what that does to a lime. The trunk is no longer a column but a cluster of swollen, fluted buttresses, knotted and fissured at the foot, with a fringe of young shoots sprouting from its burrs. Out of it several great limbs climb together into a crown that hangs over both roads, and the white signposts to Chevetogne and Ronvaux stand in its shade.\n\nWalkers know it well, and a signed loop from the village, the Promenade du Tilleul, is named after it.\n\nStand on the grass at the junction and look up through the limbs, then walk round the trunk to see how far its foot spreads.",
+      "story": "Sometime between 1590 and 1610, somebody planted a lime where two country roads meet outside the village of Conjoux. It is now one of the largest limes in Belgium, 8.81 metres round and 24.4 metres tall when it was measured in 2014. A signed walk from the village, the Promenade du Tilleul, is named after it.",
       "how_to_recognise": "On the grass where two country roads meet outside Conjoux: a huge lime whose short trunk spreads into fluted, knotted buttresses under great upright limbs, with white signposts to Chevetogne and Ronvaux beneath its crown.",
       "access": "Free. Beside the road at a country junction, open at all hours; watch for traffic.",
       "verified_sources": [

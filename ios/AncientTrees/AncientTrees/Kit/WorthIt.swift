@@ -21,6 +21,7 @@ import SwiftUI
 @MainActor
 @Observable
 final class MyVotes {
+    nonisolated deinit {}  // no MainActor hop on the way out: SheetDragClock in BottomSheet.swift says why
     private(set) var byTree: [String: String] = [:]
     /// The trees this account has already reported something about, and the
     /// ones it also typed a detail for. The website has read these out of the

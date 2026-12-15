@@ -2165,11 +2165,11 @@ def note_a_young_tree_is_not_ancient():
             "First few: %s" % (len(young), "; ".join(young[:3]))]
 
 
-STORY_MIN, STORY_MAX = 40, 250   # 40 to 80 is the norm since 2026-12-15; CLAUDE.md Step 3, held by site/src/pages/[tree].astro
+STORY_MIN, STORY_MAX = 8, 250   # only what is known, up to 80, since 2026-12-15; CLAUDE.md Step 3, held by site/src/pages/[tree].astro
 
 
 def check_story_length():
-    """A tree story must be 40 to 250 words, the same range the build holds.
+    """A tree story must be 8 to 250 words, the same range the build holds.
 
     Third time this class of failure has cost a deploy, so it stops being a
     lesson. This file's own header records the first two (a city intro over
@@ -2218,6 +2218,42 @@ def check_one_common_name_per_species():
                                for c, v in sorted(commons.items()))
             out.append("species %s uses %d common names, hard rule 9 allows one: %s"
                        % (latin, len(commons), spread))
+    return out
+
+
+def check_one_latin_name_per_common_name():
+    """The mirror of the check above, and the other half of checkSpeciesNames.
+
+    Only the first half was ported here, so on 2026-12-15 a reader's plane in
+    Bradford on Avon went in as Platanus x hispanica against x acerifolia
+    everywhere else, preflight said 0 problems, and the site build refused it:
+    every other new tree waited with it. Only trees with a web page count, as
+    in the build: an app-only tree cannot stop it.
+    """
+    from thin_pages import renderable
+    names = collections.defaultdict(lambda: collections.defaultdict(set))
+    for path in sorted(glob.glob("data/cities/*.json")):
+        with open(path, encoding="utf-8") as fh:
+            city = json.load(fh)
+        slug = os.path.basename(path)[:-5]
+        for tree in city.get("trees", []):
+            if not renderable(tree):
+                continue
+            m = re.search(r"\(([^)]+)\)", tree.get("species") or "")
+            if not m or "," in m.group(1) or " and " in m.group(1):
+                continue
+            # A cultivar or variety is a finer record of the same binomial.
+            binomial = re.split(r"\s+(?:'|f\.|subsp\.|var\.|ssp\.)", m.group(1).strip())[0].strip()
+            if not re.match(r"^[A-Z][a-z]+ (x )?[a-z-]+$", binomial):
+                continue    # "Mixed species (Napoleonic public garden)"
+            names[tree["species"][:m.start()].strip()][binomial].add(slug)
+    out = []
+    for common, latins in sorted(names.items()):
+        if len(latins) > 1:
+            spread = "; ".join("%s in %s" % (l, ", ".join(sorted(v)[:2]))
+                               for l, v in sorted(latins.items(), key=lambda x: len(x[1])))
+            out.append('"%s" is used for %d Latin names, hard rule 9 allows one: %s'
+                       % (common, len(latins), spread))
     return out
 
 
@@ -4288,6 +4324,7 @@ def main():
                 + check_own_supply_is_paused()
                 + check_story_length()
                 + check_one_common_name_per_species()
+                + check_one_latin_name_per_common_name()
                 + check_register_says_the_tree_is_gone()
                 + check_no_published_tree_is_a_redirect()
                 + check_park_words_match()

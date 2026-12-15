@@ -2,8 +2,8 @@
   "city": "Corigliano d'Otranto",
   "country": "Italy",
   "status": "needs_curation",
-  "intro": "Corigliano d'Otranto is a small town in the Salento, the heel of Italy, about 25 kilometres south of Lecce. It belongs to the Grecìa Salentina, the cluster of villages where an old Greek dialect, griko, is still spoken. A reader sent us a big oak from the town: a broad, square-cracked trunk rising from a dry-stone wall in a walled garden, its long limbs spreading wide.",
-  "meta_description": "A broad evergreen oak in a walled garden at Corigliano d'Otranto in the Salento, sent by a reader: what it looks like and where it stands.",
+  "intro": "Corigliano d'Otranto is a small town in the Salento, the heel of Italy, about 25 kilometres south of Lecce. It belongs to the Grecìa Salentina, the cluster of villages where an old Greek dialect, griko, is still spoken. A visitor sent us a big oak from the town: a broad, square-cracked trunk rising from a dry-stone wall in a walled garden, its long limbs spreading wide.",
+  "meta_description": "A broad evergreen oak in a walled garden at Corigliano d'Otranto in the Salento, sent by a visitor: what it looks like and where it stands.",
   "hero_tree_id": "cdo_001",
   "oldest_tree_id": "cdo_001",
   "trees": [
@@ -18,8 +18,8 @@
         "neighbourhood": "Corigliano d'Otranto, Grecìa Salentina"
       },
       "how_to_recognise": "A broad grey oak trunk with small square-cracked bark rising out of a dry-stone wall, its long crooked limbs spreading over a walled garden with round wooden tables and a lamp post.",
-      "story": "A reader sent us this oak from Corigliano d'Otranto, a town of the Grecìa Salentina in the heel of Italy, where people still speak an old Greek dialect, griko, alongside Italian.\n\nTheir photograph looks up from the foot of the trunk, and the trunk is the thing. It rises broad and straight out of a dry-stone wall, its grey bark cracked into small squares, and above head height it breaks into a handful of long, crooked limbs that reach far out sideways before they turn up into the crown. The leaves were still green and thick in late November, so this is one of the evergreen oaks of the south, quite possibly a holm oak, the tree that shades so many old farmyards in the Salento. Around it are a stone wall, round wooden tables and a lamp, as if the garden had been arranged to sit under it.\n\nWe do not know its age, its girth or who planted it, and the reader left no note. If you know this tree, or can put a tape round it, tell us here and we will add your figures as yours.\n\nOur pin marks the street where the reader placed it, not the trunk. Stand under the limbs and look up, as they did.",
-      "access": "The reader photographed it inside a walled garden with tables near Via Moncenisio. We have not confirmed whether the garden is open to visitors; its crown rises above the wall, so look from the street if the gate is shut.",
+      "story": "An evergreen oak, quite possibly a holm oak, growing out of a dry-stone wall in Corigliano d'Otranto. In this town in the heel of Italy people still speak griko, an old Greek dialect, alongside Italian. Our pin marks the street, not the tree.",
+      "access": "The visitor photographed it inside a walled garden with tables near Via Moncenisio. We have not confirmed whether the garden is open to visitors; its crown rises above the wall, so look from the street if the gate is shut.",
       "verified_sources": [],
       "found_by_reader": {
         "sighting_id": "0b57cd9d-b62e-412c-a904-4032f0d63652",
@@ -50,13 +50,13 @@
       }
     }
   ],
-  "question_meta": "The tree to see at Corigliano d'Otranto is a broad evergreen oak in a walled garden near Via Moncenisio, sent to us by a reader.",
-  "question_answer": "The tree we know at Corigliano d'Otranto is a big evergreen oak in a walled garden near Via Moncenisio, sent to us by a reader. Its broad grey trunk rises from a dry-stone wall and breaks into long crooked limbs. We have no age or girth for it yet.",
-  "question_context": "Corigliano d'Otranto lies in the middle of the Salento peninsula, about 25 kilometres south of Lecce and a short way north of Maglie. It is one of the towns of the Grecìa Salentina, where griko, a dialect descended from medieval Greek, is still heard. The oak on our map came from a reader who photographed it from the foot of its trunk in late November. The photograph shows a broad, straight trunk with grey bark cracked into small squares, rising from a dry-stone wall and splitting above head height into long, crooked limbs that spread far sideways. Its leaves were green and thick in November, so it is one of the evergreen oaks of the south, possibly a holm oak; we name it only as an oak until someone confirms the species. Round wooden tables and a lamp stand in the walled garden around it. We do not know who owns the garden or whether it is open, so treat the street as the place to see it from. Our pin is the reader's, placed by hand near Via Moncenisio, and marks the area rather than the trunk.",
+  "question_meta": "The tree to see at Corigliano d'Otranto is a broad evergreen oak in a walled garden near Via Moncenisio, sent to us by a visitor.",
+  "question_answer": "The tree we know at Corigliano d'Otranto is a big evergreen oak in a walled garden near Via Moncenisio, sent to us by a visitor. Its broad grey trunk rises from a dry-stone wall and breaks into long crooked limbs. We have no age or girth for it yet.",
+  "question_context": "Corigliano d'Otranto lies in the middle of the Salento peninsula, about 25 kilometres south of Lecce and a short way north of Maglie. It is one of the towns of the Grecìa Salentina, where griko, a dialect descended from medieval Greek, is still heard. The oak on our map came from a visitor who photographed it from the foot of its trunk in late November. The photograph shows a broad, straight trunk with grey bark cracked into small squares, rising from a dry-stone wall and splitting above head height into long, crooked limbs that spread far sideways. Its leaves were green and thick in November, so it is one of the evergreen oaks of the south, possibly a holm oak; we name it only as an oak until someone confirms the species. Round wooden tables and a lamp stand in the walled garden around it. We do not know who owns the garden or whether it is open, so treat the street as the place to see it from. Our pin is the visitor's, placed by hand near Via Moncenisio, and marks the area rather than the trunk.",
   "faq": [
     {
       "q": "Where is the oak at Corigliano d'Otranto?",
-      "a": "In a walled garden near Via Moncenisio, in the town. Our pin marks the area the reader gave, not the exact trunk."
+      "a": "In a walled garden near Via Moncenisio, in the town. Our pin marks the area the visitor gave, not the exact trunk."
     },
     {
       "q": "What kind of oak is it?",

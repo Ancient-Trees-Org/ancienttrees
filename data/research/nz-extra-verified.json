@@ -1,0 +1,216 @@
+[
+  {
+    "id": "",
+    "age_estimate": "over a century, from seed of trees planted about 1870",
+    "age_min": null,
+    "age_max": null,
+    "curation_status": "flagged",
+    "name": "The Tallest Tree in New Zealand",
+    "species": "Mountain Ash (Eucalyptus regnans)",
+    "place": "Dunedin",
+    "height_m": 80.5,
+    "location": {
+      "address": "Saddleback Valley Track, Orokonui Ecosanctuary, 600 Blueskin Road, near Dunedin",
+      "latitude": -45.757149,
+      "longitude": 170.593864,
+      "neighbourhood": "Orokonui Ecosanctuary"
+    },
+    "verified_sources": [
+      "https://www.odt.co.nz/news/dunedin/new-tallest-tree-titleholder (Otago Daily Times, by the ecosanctuary's general manager, 2012)",
+      "The sign at the tree, photographed in https://www.inaturalist.org/observations/2449275"
+    ],
+    "access": "Inside Orokonui Ecosanctuary, which charges entry and is closed on some weekdays: check orokonui.nz first. Two to three hours return on the Saddleback Valley Track from the visitor centre.",
+    "paid_entry": true,
+    "location_precision": "approximate",
+    "pin_source": {
+      "kind": "iNaturalist GPS fix",
+      "ref": "2449275, no stated accuracy",
+      "date": "2015-12-04"
+    },
+    "inat_ids": [
+      2449275
+    ],
+    "verify_notes": "ODT 2012: 80.5 m, the only tree in New Zealand above 80 m, measured with survey lasers by two surveyors from Washington State. Original gums planted about 1870, probably as a boundary line; fire in 1907 swept the lower valley and the trees seeded prolifically on the burnt ground, about 2.4 ha, so this tree may be one of the seedlings, no source says which. The earlier record holder next to it, the Frank Pepers tree, measured 69.1 m in 1982 and 77 m when an arborist climbed it in 2004; its first branch is 41 m up. Sign at the tree: 'The Tallest Tree in New Zealand', more than 80 m, may live another 100 years and could grow as tall as 120 m, the second tallest species in the world after the coast redwood; a native of Australia. The tallest native species is the kahikatea. Latest measurement we could read is from 2012, say so. Track description is from 2012 too. Age: keep to 'the stand goes back to gums planted about 1870'."
+  },
+  {
+    "id": "",
+    "age_estimate": "about 600 years, by the sign at the tree",
+    "age_min": 500,
+    "age_max": 700,
+    "curation_status": "flagged",
+    "name": "The Big Tōtara of Hinewai",
+    "species": "Tōtara (Podocarpus totara)",
+    "place": "Akaroa",
+    "age_basis": "source",
+    "girth_cm": 591,
+    "location": {
+      "address": "Hinewai Reserve, Long Bay Road, above Ōtānerito Bay, Banks Peninsula",
+      "latitude": -43.8100798,
+      "longitude": 173.0239337,
+      "neighbourhood": "Hinewai Reserve"
+    },
+    "verified_sources": [
+      "The sign at the tree ('Tōtara, Podocarpus (male), age c. 600 yrs, diameter 1.88 m'), photographed in https://www.inaturalist.org/observations/177963701",
+      "https://www.hinewai.org.nz/ (Maurice White Native Forest Trust: public walking tracks)",
+      "OpenStreetMap node 3270091965 (Big Totara)"
+    ],
+    "access": "Free. Hinewai Reserve is owned by the Maurice White Native Forest Trust, which keeps about 20 km of walking tracks open to the public. Some are steep, and slippery after rain.",
+    "location_precision": "confirmed",
+    "pin_source": {
+      "kind": "OpenStreetMap node",
+      "ref": "3270091965; iNaturalist 177963701 stands 2 m away, 326757826 4 m",
+      "date": "2025-11-16"
+    },
+    "inat_ids": [
+      177963701,
+      326757826
+    ],
+    "verify_notes": "Sign at the tree read from a photograph of 2023-08-12: Tōtara, Podocarpus, male, age c. 600 yrs, diameter 1.88 m. Girth 591 cm is derived from that diameter. Male: tōtara trees are either male or female, so this one never bears the red fruit. Hinewai is privately owned by the trust and opened to walkers; native forest regrowing on former farmland. Stands within reach of Akaroa. Not the Giant Tōtara of Montgomery Park (akr_001), which is older and near Hilltop."
+  },
+  {
+    "id": "",
+    "age_estimate": "planted 24 April 1869",
+    "age_min": 157,
+    "age_max": 157,
+    "curation_status": "flagged",
+    "name": "The Duke of Edinburgh's Wellingtonia",
+    "species": "Giant Sequoia (Sequoiadendron giganteum)",
+    "place": "Christchurch",
+    "age_basis": "source",
+    "location": {
+      "address": "Christchurch Botanic Gardens, Rolleston Avenue, Christchurch",
+      "latitude": -43.5318291933,
+      "longitude": 172.6266497468,
+      "neighbourhood": "Botanic Gardens"
+    },
+    "verified_sources": [
+      "The plaque at the tree ('Planted by The Duke of Edinburgh April 24 1869'), photographed in https://www.inaturalist.org/observations/156508459",
+      "https://www.inaturalist.org/observations/342529176 (the tree on 2026-03-12)"
+    ],
+    "access": "Free. Christchurch Botanic Gardens, a public garden run by the city council.",
+    "location_precision": "confirmed",
+    "pin_source": {
+      "kind": "iNaturalist GPS fix",
+      "ref": "156508459 (9 m) and 342529176 (3 m), 6 m apart",
+      "date": "2026-03-12"
+    },
+    "inat_ids": [
+      156508459,
+      342529176
+    ],
+    "verify_notes": "Plaque read from a photograph of 2023-04-25: 'Planted by The Duke of Edinburgh April 24 1869'. The duke was Prince Alfred, second son of Queen Victoria, on the first royal visit to New Zealand. At 157 years it is still a broad cone with its lower branches sweeping the lawn (seen in the photograph). No measurement we may use: say nothing of girth or height. A neighbouring large sequoia stands about 25 m south; the plaque tells them apart. Address: do not name the lawn as certain."
+  },
+  {
+    "id": "",
+    "age_estimate": "not documented",
+    "age_min": null,
+    "age_max": null,
+    "curation_status": "flagged",
+    "name": "The Deodar of the Botanic Gardens",
+    "species": "Himalayan Cedar (Cedrus deodara)",
+    "place": "Christchurch",
+    "girth_cm": 616,
+    "height_m": 26.1,
+    "official_register": {
+      "name": "Christchurch District Plan, Appendix 9.4.7.1 schedule of significant trees",
+      "url": "https://gis.ccc.govt.nz/server/rest/services/OpenData/DistrictPlanB/FeatureServer/54"
+    },
+    "location": {
+      "address": "Christchurch Botanic Gardens, Rolleston Avenue, Christchurch",
+      "latitude": -43.531718,
+      "longitude": 172.626946,
+      "neighbourhood": "Botanic Gardens"
+    },
+    "verified_sources": [
+      "https://gis.ccc.govt.nz/server/rest/services/OpenData/DistrictPlanB/FeatureServer/54 (Christchurch City Council, District Plan Tree Protection, CC BY 4.0; tree specimen 3746, schedule PTG10)",
+      "https://www.inaturalist.org/observations/156507411 (2023)",
+      "https://www.inaturalist.org/observations/333668727 (2026-01-06)"
+    ],
+    "access": "Free. Christchurch Botanic Gardens, a public garden run by the city council.",
+    "location_precision": "confirmed",
+    "pin_source": {
+      "kind": "register point",
+      "ref": "CCC tree specimen 3746; iNaturalist 156507411 stands 9 m away (11 m accuracy)",
+      "date": "2023-04-25"
+    },
+    "inat_ids": [
+      156507411,
+      333668727
+    ],
+    "verify_notes": "Council register: trunk 1.96 m across, so about 6.16 m round (derived), 26.1 m high, crown 22.5 m. Photograph 2023: a thick bare trunk, then a skirt of level branches and above it a dense flat-topped crown. No planting date found. The species comes from the western Himalaya. The Duke of Edinburgh's Wellingtonia stands about 25 m west, on the same lawn area, so the two are one stop."
+  },
+  {
+    "id": "",
+    "age_estimate": "not documented",
+    "age_min": null,
+    "age_max": null,
+    "curation_status": "flagged",
+    "name": "The Blue Gum of Cashmere Road",
+    "species": "Tasmanian Blue Gum (Eucalyptus globulus)",
+    "place": "Christchurch",
+    "girth_cm": 895,
+    "height_m": 34,
+    "official_register": {
+      "name": "Christchurch District Plan, Appendix 9.4.7.1 schedule of significant trees",
+      "url": "https://gis.ccc.govt.nz/server/rest/services/OpenData/DistrictPlanB/FeatureServer/54"
+    },
+    "location": {
+      "address": "Cashmere Road, Cashmere, Christchurch",
+      "latitude": -43.573945,
+      "longitude": 172.617347,
+      "neighbourhood": "Cashmere"
+    },
+    "verified_sources": [
+      "https://gis.ccc.govt.nz/server/rest/services/OpenData/DistrictPlanB/FeatureServer/54 (Christchurch City Council, District Plan Tree Protection, CC BY 4.0; tree specimen 1895, schedule STG12, street tree)",
+      "https://www.inaturalist.org/observations/278363835 (2025-04-28)"
+    ],
+    "access": "A council street tree beside Cashmere Road, seen from the footpath at any hour.",
+    "location_precision": "confirmed",
+    "pin_source": {
+      "kind": "register point",
+      "ref": "CCC tree specimen 1895; iNaturalist 278363835 stands 19 m away",
+      "date": "2025-04-28"
+    },
+    "inat_ids": [
+      278363835
+    ],
+    "verify_notes": "Council register: a scheduled street tree, trunk 2.85 m across, so about 8.95 m round (derived; the photograph shows two or more stems rising close together, so the figure probably spans them), 34 m high, crown 25 m. The register labels it Maiden's Gum under Eucalyptus globulus. Blue gums came to New Zealand from Australia in the 19th century. No planting date."
+  },
+  {
+    "id": "",
+    "age_estimate": "not documented",
+    "age_min": null,
+    "age_max": null,
+    "curation_status": "flagged",
+    "name": "The Macrocarpa of Woodham Park",
+    "species": "Monterey Cypress (Cupressus macrocarpa)",
+    "place": "Christchurch",
+    "girth_cm": 691,
+    "height_m": 26,
+    "official_register": {
+      "name": "Christchurch District Plan, Appendix 9.4.7.1 schedule of significant trees",
+      "url": "https://gis.ccc.govt.nz/server/rest/services/OpenData/DistrictPlanB/FeatureServer/54"
+    },
+    "location": {
+      "address": "Woodham Park, Woodham Road, Christchurch",
+      "latitude": -43.524083,
+      "longitude": 172.671351,
+      "neighbourhood": "Woodham Park"
+    },
+    "verified_sources": [
+      "https://gis.ccc.govt.nz/server/rest/services/OpenData/DistrictPlanB/FeatureServer/54 (Christchurch City Council, District Plan Tree Protection, CC BY 4.0; tree specimen 4624, schedule PTG62)",
+      "https://www.inaturalist.org/observations/285808991 (2025-06-01)"
+    ],
+    "access": "Free. A Christchurch City Council park.",
+    "location_precision": "confirmed",
+    "pin_source": {
+      "kind": "register point",
+      "ref": "CCC tree specimen 4624; iNaturalist 285808991 stands 12 m away (15 m accuracy)",
+      "date": "2025-06-01"
+    },
+    "inat_ids": [
+      285808991
+    ],
+    "verify_notes": "Council register: trunk 2.2 m across, so about 6.91 m round (derived), 26 m high, crown 18 m. New Zealanders call the species macrocarpa; it grows wild only on the Monterey coast of California and became the farm shelter tree of New Zealand. No planting date found. A walnut 5.18 m round (ccc_4238, 13 m high) stands about 55 m away in the same park: worth one sentence."
+  }
+]

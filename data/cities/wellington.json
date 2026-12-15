@@ -1,0 +1,66 @@
+{
+  "city": "Wellington",
+  "country": "New Zealand",
+  "status": "needs_curation",
+  "intro": "Wellington's best-known tree is clipped into the shape of an upturned bucket. It stands in Tawa, a suburb in the north of the capital, where it was planted in the 1850s on a farm called Boscobel. It has been trimmed since about 1879, and in 2026 New Zealand voted it Tree of the Year. A railway station is 150 metres away.",
+  "meta_description": "The Bucket Tree in Tawa, Wellington was planted in the 1850s, has been clipped since about 1879 and is New Zealand's Tree of the Year 2026.",
+  "hero_tree_id": "wlg_001",
+  "oldest_tree_id": "wlg_001",
+  "question_meta": "The Bucket Tree in Tawa, planted in the 1850s, is Wellington's most remarkable old tree. It stands on Boscobel Lane, near Takapu Road station.",
+  "question_answer": "The most remarkable old tree in Wellington is the Bucket Tree in Tawa, a Monterey cypress planted in the 1850s and clipped into the shape of an upturned bucket. It stands beside Boscobel Lane, 150 metres from Takapu Road railway station, and you can see it from the pavement for free.",
+  "question_context": "New Zealanders call the Monterey cypress macrocarpa. Left alone it is a large, spreading tree, which is what makes nearly 150 years of clipping so unusual. This one is also called the Earp Macrocarpa, after William Earp, who owned the farm it was planted on.\n\nThe entrance to Willowbank Reserve is right next to it, with a car park, toilets and a drinking fountain about 40 metres away, so it makes an easy stop by train or by car. Look at it from the street and leave the fence alone.\n\nSomebody has been clipping this tree into the shape of an upturned bucket since about 1879. It is a macrocarpa, or Monterey cypress, and it went into the ground in the 1850s on Boscobel Farm, the land of William Earp, which is why it is also known as the Earp Macrocarpa. It stands in Tawa, a northern suburb of Wellington, and the bucket is still being trimmed.",
+  "faq": [
+    {
+      "q": "Can you see the Bucket Tree for free?",
+      "a": "Yes. It stands beside Boscobel Lane, a public street in Tawa, and the view from the pavement costs nothing. Please do not climb the fence."
+    },
+    {
+      "q": "How do I get to the Bucket Tree by train?",
+      "a": "Take the train to Takapu Road station. The tree is about 150 metres away, at the Boscobel Lane entrance to Willowbank Reserve."
+    }
+  ],
+  "trees": [
+    {
+      "id": "wlg_001",
+      "name": "The Bucket Tree",
+      "species": "Monterey Cypress (Cupressus macrocarpa)",
+      "age_estimate": "planted in the 1850s",
+      "age_min": 160,
+      "age_max": 175,
+      "location": {
+        "address": "Boscobel Lane, Tawa, Wellington (beside Willowbank Reserve entrance, near Takapu Road station)",
+        "latitude": -41.1846943,
+        "longitude": 174.8274008,
+        "neighbourhood": "Tawa"
+      },
+      "story": "Somebody has been clipping this tree into the shape of an upturned bucket since about 1879. It is a macrocarpa, or Monterey cypress, planted in the 1850s on Boscobel Farm, the land of William Earp, which is why it is also called the Earp Macrocarpa. It stands in Tawa, a northern suburb of Wellington. In July 2026 it was named New Zealand's Tree of the Year, \"part tree, part living sculpture\" in the words of the competition.",
+      "how_to_recognise": "You can recognise it by its shape, a clipped evergreen like a bucket turned upside down. It stands by the fence along Boscobel Lane in Tawa, next to the entrance to Willowbank Reserve.",
+      "verified_sources": [
+        "https://www.treeoftheyear.co.nz/2026-trees-1/the-bucket-tree",
+        "https://www.scoop.co.nz/stories/AK2607/S00303/the-bucket-tree-wins-new-zealand-tree-of-the-year-2026.htm",
+        "https://www.poriruanews.co.nz/2026/07/09/tawas-bucket-tree-wins-national-title/",
+        "https://www.kcnews.co.nz/2026/07/05/bucket-tree-tops-national-leaderboard/"
+      ],
+      "access": "Free to see from the pavement of Boscobel Lane, 150 metres from Takapu Road railway station; please do not climb the fence. Willowbank Reserve next to it has toilets, a drinking fountain and a car park.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "OpenStreetMap node",
+        "ref": "3405135392; iNaturalist 46471447 stands 4 m away (4 m accuracy)",
+        "date": "2020-05-13"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "WINNER of New Zealand Tree of the Year 2026 (NZ Notable Trees Trust, announced 9 July 2026; ahead of The Sangro Survivor and Old Goff; Scoop release). WHAT IT IS: a macrocarpa planted in the 1850s on Boscobel Farm, named the 'Earp Macrocarpa' after the farm's original owner William Earp; trimmed since about 1879 into the shape of an upturned bucket, 'nearly 150 years' (treeoftheyear.co.nz; Scoop; Porirua News). Official line: 'part tree, part living sculpture, and entirely unique' (Brad Cadwallader, Tree of the Year chair, Porirua News). Its claim is character and continuity of care, not age or size. NO girth or height on any page I may use (the register that has them is off limits). Age: 1850s planting from the sources, so about 170 years; age_min/max derived from 'planted in the 1850s' to 2026. ALIVE: 2026 news, still being trimmed. Porirua News photo caption describes it beside a roadside fence (read via fetch summary, p=20116); no page I read says in words that it can be seen from the road, so location is from OSM: node is 6 m from Boscobel Lane (public street, sidewalk mapped), no access tags. OSM address of the node is Boscobel Lane, Southgate, Tawa. No iNaturalist observation of the tree itself (observations within 50 m are other species; none of this tree), so the pin is one OSM node, no second fix. Other details I could not fetch (Stuff/The Post paywall or bot-blocked, not retried): who prunes it now. Disputes: none seen. Do not use treeregister.nz figures. Tells it apart: the only bucket-shaped macrocarpa; the Boscobel Lane reserve entrance is next to it. Correction: iNaturalist 46471447 (2020-05-13) does show this tree, photographed from close by.",
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/73708283/large.jpeg",
+        "license": "CC BY 4.0",
+        "attribution": "Doug Miller, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/46471447",
+        "status": "approved",
+        "width": 1024,
+        "height": 768,
+        "taken_month": 5,
+        "taken_month_basis": "the observation's date, 2020-05-13"
+      }
+    }
+  ]
+}

@@ -15,7 +15,7 @@ CLAUDE.md or any other corpus file; everything else you need is in the brief.
 
 You are writing FOR a reader in that language, not converting English into it.
 A translated story that reads as translated has failed even when every word is
-right. Keep the length of the English (40 to 250 words; Japanese 90 to 600
+right. Keep the length of the English (at most 250 words; Japanese at most 600
 characters), lead with the most surprising fact, and keep every hedge
 where the English hedges, because a flagged age that turns confident in
 another language is the same fabrication one language along.

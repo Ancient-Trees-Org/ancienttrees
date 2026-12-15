@@ -529,6 +529,26 @@
 "pt": "O carvalho-argelino de Cornwall Park",
 "ja": "Cornwall Parkのアルジェリアガシ"
 },
+"akl_006": {
+"en": "The Emily Place Pōhutukawa",
+"nl": "De pōhutukawa van Emily Place",
+"de": "Der Pōhutukawa am Emily Place",
+"fr": "Le pōhutukawa d'Emily Place",
+"es": "El pōhutukawa de Emily Place",
+"it": "Il pōhutukawa di Emily Place",
+"pt": "O pōhutukawa de Emily Place",
+"ja": "Emily Placeのポフツカワ"
+},
+"akl_007": {
+"en": "The Parnell Pōhutukawa",
+"nl": "De pōhutukawa van Parnell",
+"de": "Der Pōhutukawa von Parnell",
+"fr": "Le pōhutukawa de Parnell",
+"es": "El pōhutukawa de Parnell",
+"it": "Il pōhutukawa di Parnell",
+"pt": "O pōhutukawa de Parnell",
+"ja": "Parnellのポフツカワ"
+},
 "akr_001": {
 "en": "The Giant Tōtara of Montgomery Park",
 "nl": "De reuzentōtara van Montgomery Park",
@@ -538,6 +558,16 @@
 "it": "Il tōtara gigante di Montgomery Park",
 "pt": "O tōtara gigante de Montgomery Park",
 "ja": "Montgomery Parkの巨大なトタラ"
+},
+"akr_002": {
+"en": "The Big Tōtara of Hinewai",
+"nl": "De grote tōtara van Hinewai",
+"de": "Die große Tōtara von Hinewai",
+"fr": "Le grand tōtara de Hinewai",
+"es": "El gran tōtara de Hinewai",
+"it": "Il grande tōtara di Hinewai",
+"pt": "O grande tōtara de Hinewai",
+"ja": "Hinewaiの大きなトタラ"
 },
 "akw_001": {
 "en": "Ardkinglas Grand Fir",
@@ -4818,6 +4848,16 @@
 "it": "L'olmo ciliato presso il ponte della Grosse Sternallee",
 "pt": "O ulmeiro-branco junto à ponte da Grosse Sternallee",
 "ja": "Grosse Sternallee橋近くのヨーロッパニレ"
+},
+"bfa_001": {
+"en": "The Plane of Westbury Garden",
+"nl": "De plataan van Westbury Garden",
+"de": "Die Platane im Westbury Garden",
+"fr": "Le platane de Westbury Garden",
+"es": "El plátano de Westbury Garden",
+"it": "Il platano di Westbury Garden",
+"pt": "O plátano de Westbury Garden",
+"ja": "ウェストベリー・ガーデンのプラタナス"
 },
 "bfm_001": {
 "en": "The Big Fig",
@@ -9809,6 +9849,46 @@
 "pt": "O plátano de Victoria Square",
 "ja": "Victoria Squareのプラタナス"
 },
+"chc_007": {
+"en": "The Duke of Edinburgh's Wellingtonia",
+"nl": "De mammoetboom van de hertog van Edinburgh",
+"de": "Der Mammutbaum des Herzogs von Edinburgh",
+"fr": "Le séquoia géant du duc d'Édimbourg",
+"es": "La secuoya gigante del duque de Edimburgo",
+"it": "La wellingtonia del duca di Edimburgo",
+"pt": "A sequoia-gigante do duque de Edimburgo",
+"ja": "エディンバラ公のジャイアントセコイア"
+},
+"chc_008": {
+"en": "The Deodar of the Botanic Gardens",
+"nl": "De himalayaceder van de Botanic Gardens",
+"de": "Die Himalaya-Zeder im Botanischen Garten",
+"fr": "Le déodar des Botanic Gardens",
+"es": "El cedro del Himalaya de los Botanic Gardens",
+"it": "Il cedro deodara dei Botanic Gardens",
+"pt": "O cedro-do-himalaia dos Botanic Gardens",
+"ja": "植物園のヒマラヤスギ"
+},
+"chc_009": {
+"en": "The Blue Gum of Cashmere Road",
+"nl": "De blauwe gomboom van Cashmere Road",
+"de": "Der Blaue Eukalyptus an der Cashmere Road",
+"fr": "Le gommier bleu de Cashmere Road",
+"es": "El eucalipto azul de Cashmere Road",
+"it": "L'eucalipto blu di Cashmere Road",
+"pt": "O eucalipto-azul de Cashmere Road",
+"ja": "Cashmere Roadのユーカリ"
+},
+"chc_010": {
+"en": "The Macrocarpa of Woodham Park",
+"nl": "De Montereycipres van Woodham Park",
+"de": "Die Monterey-Zypresse im Woodham Park",
+"fr": "Le cyprès de Monterey de Woodham Park",
+"es": "El ciprés de Monterrey de Woodham Park",
+"it": "Il cipresso di Monterey di Woodham Park",
+"pt": "O cipreste-de-monterey de Woodham Park",
+"ja": "Woodham Parkのモントレーイトスギ"
+},
 "chd_001": {
 "en": "The Chudobín Pine",
 "nl": "De den van Chudobín",
@@ -11779,6 +11859,16 @@
 "pt": "O carvalho alto do Vestre Kirkegård",
 "ja": "Vestre Kirkegårdの背の高いオーク"
 },
+"cop_064": {
+"en": "The Pair at the Edge of the Wood",
+"nl": "Het paar aan de bosrand",
+"de": "Das Paar am Waldrand",
+"fr": "Le couple à l'orée du bois",
+"es": "La pareja al borde del bosque",
+"it": "La coppia al margine del bosco",
+"pt": "O par à orla do bosque",
+"ja": "森のはずれの二本の木"
+},
 "cor_001": {
 "en": "The Witch's Yew",
 "nl": "De Heksentaxus",
@@ -13348,6 +13438,26 @@
 "it": "La quercia di Meavy",
 "pt": "O carvalho de Meavy",
 "ja": "Meavyのオーク"
+},
+"dnd_001": {
+"en": "The Royal Oak of Dunedin",
+"nl": "De Royal Oak van Dunedin",
+"de": "Die königliche Eiche von Dunedin",
+"fr": "Le chêne royal de Dunedin",
+"es": "El Roble Real de Dunedin",
+"it": "La quercia reale di Dunedin",
+"pt": "O carvalho real de Dunedin",
+"ja": "Dunedinのロイヤルオーク"
+},
+"dnd_002": {
+"en": "The Tallest Tree in New Zealand",
+"nl": "De hoogste boom van Nieuw-Zeeland",
+"de": "Der höchste Baum Neuseelands",
+"fr": "Le plus grand arbre de Nouvelle-Zélande",
+"es": "El árbol más alto de Nueva Zelanda",
+"it": "L'albero più alto della Nuova Zelanda",
+"pt": "A árvore mais alta da Nova Zelândia",
+"ja": "ニュージーランドでいちばん高い木"
 },
 "dnf_001": {
 "en": "Dunsfold Yew",
@@ -21419,6 +21529,16 @@
 "pt": "A faia-púrpura do adro de Sint Lucia",
 "ja": "Sint Lucia教会墓地のムラサキブナ"
 },
+"hln_001": {
+"en": "The Blue Gum of Havelock North",
+"nl": "De blauwe gomboom van Havelock North",
+"de": "Der Blaue Eukalyptus von Havelock North",
+"fr": "Le gommier bleu de Havelock North",
+"es": "El eucalipto azul de Havelock North",
+"it": "L'eucalipto blu di Havelock North",
+"pt": "O eucalipto-azul de Havelock North",
+"ja": "Havelock Northのユーカリ"
+},
 "hlp_001": {
 "en": "Helena the Poplar (Topola Helena)",
 "nl": "Helena de populier (Topola Helena)",
@@ -24009,6 +24129,16 @@
 "pt": "Ishito no Kaba-zakura",
 "ja": "石戸蒲ザクラ"
 },
+"kke_001": {
+"en": "The Kerikeri Pear Tree",
+"nl": "De perenboom van Kerikeri",
+"de": "Der Birnbaum von Kerikeri",
+"fr": "Le poirier de Kerikeri",
+"es": "El peral de Kerikeri",
+"it": "Il pero di Kerikeri",
+"pt": "A pereira de Kerikeri",
+"ja": "Kerikeriのセイヨウナシ"
+},
 "klg_001": {
 "en": "The Killeighter Graveyard Ash",
 "nl": "De es op de begraafplaats van Killeighter",
@@ -24789,6 +24919,26 @@
 "pt": "O carvalho do jardim Zechenter",
 "ja": "Zechenter庭園のオーク"
 },
+"krm_001": {
+"en": "The Walking Tree",
+"nl": "De Walking Tree, de wandelende boom",
+"de": "Der Walking Tree, der wandernde Baum",
+"fr": "Le Walking Tree, l'arbre qui marche",
+"es": "El Walking Tree, el árbol que camina",
+"it": "Il Walking Tree, l'albero che cammina",
+"pt": "A Walking Tree, a árvore que anda",
+"ja": "Walking Tree、歩く木"
+},
+"krm_002": {
+"en": "The Big Rimu of Karamea",
+"nl": "De grote rimu van Karamea",
+"de": "Der große Rimu von Karamea",
+"fr": "Le grand rimu de Karamea",
+"es": "El gran rimu de Karamea",
+"it": "Il grande rimu di Karamea",
+"pt": "O grande rimu de Karamea",
+"ja": "Karameaの大きなリム"
+},
 "krn_001": {
 "en": "Mariam Dearit",
 "nl": "Mariam Dearit",
@@ -24878,6 +25028,16 @@
 "it": "Il kauri dei Kaimai sopra Katikati",
 "pt": "O kauri de Kaimai acima de Katikati",
 "ja": "Katikatiの上のKaimaiカウリ"
+},
+"kti_002": {
+"en": "The Tuahu Kauri",
+"nl": "De Tuahu-kauri",
+"de": "Der Tuahu-Kauri",
+"fr": "Le kauri de Tuahu",
+"es": "El kauri de Tuahu",
+"it": "Il kauri di Tuahu",
+"pt": "O kauri de Tuahu",
+"ja": "Tuahuのカウリ"
 },
 "ktk_001": {
 "en": "The Great Ginkgo of Shingu Kumano Shrine",
@@ -31579,6 +31739,16 @@
 "pt": "O teixo de Mamhilad",
 "ja": "Mamhiladのイチイ"
 },
+"mmt_001": {
+"en": "The Party Tree",
+"nl": "De Party Tree, de feestboom",
+"de": "Der Party Tree, der Festbaum",
+"fr": "Le Party Tree, l'arbre de la fête",
+"es": "El Party Tree, el árbol de la fiesta",
+"it": "Il Party Tree, l'albero della festa",
+"pt": "A Party Tree, a árvore da festa",
+"ja": "Party Tree、パーティーの木"
+},
 "mna_001": {
 "en": "The Junipers of Kochozenji",
 "nl": "De jeneverbessen van de Kochozenji",
@@ -34499,6 +34669,16 @@
 "pt": "Azinheira de Santa Lucia di Mendola",
 "ja": "Santa Lucia di Mendolaのセイヨウヒイラギガシ"
 },
+"npl_001": {
+"en": "The Ancient Pūriri of Brooklands",
+"nl": "De oeroude pūriri van Brooklands",
+"de": "Der uralte Pūriri von Brooklands",
+"fr": "Le très vieux pūriri de Brooklands",
+"es": "El antiguo pūriri de Brooklands",
+"it": "L'antico pūriri di Brooklands",
+"pt": "O antigo pūriri de Brooklands",
+"ja": "Brooklandsのプリリの古木"
+},
 "nra_001": {
 "en": "The Giant Camphor of Naratsuhiko Shrine",
 "ja": "奈良豆比古神社の大楠",
@@ -36129,6 +36309,26 @@
 "pt": "Ondategiko Haritza (Roble de Ondategi)",
 "ja": "Ondategiko Haritza（Roble de Ondategi）"
 },
+"ong_001": {
+"en": "The Great Tōtara of A'Deane's Bush",
+"nl": "De grote tōtara van A'Deane's Bush",
+"de": "Die große Tōtara von A'Deane's Bush",
+"fr": "Le grand tōtara d'A'Deane's Bush",
+"es": "El gran tōtara de A'Deane's Bush",
+"it": "Il grande tōtara di A'Deane's Bush",
+"pt": "O grande tōtara de A'Deane's Bush",
+"ja": "A'Deane's Bushの大トタラ"
+},
+"opk_001": {
+"en": "Taketakerau",
+"nl": "Taketakerau",
+"de": "Taketakerau",
+"fr": "Taketakerau",
+"es": "Taketakerau",
+"it": "Taketakerau",
+"pt": "Taketakerau",
+"ja": "Taketakerau"
+},
 "ora_001": {
 "en": "The Eimeiji Osmanthus",
 "nl": "De geurolijf van de Eimeiji",
@@ -36428,6 +36628,16 @@
 "it": "La grande zelkova di Kanayama",
 "pt": "A grande zelkova de Kanayama",
 "ja": "金山の大ケヤキ"
+},
+"oto_001": {
+"en": "Huipūtea",
+"nl": "Huipūtea",
+"de": "Huipūtea",
+"fr": "Huipūtea",
+"es": "Huipūtea",
+"it": "Huipūtea",
+"pt": "Huipūtea",
+"ja": "Huipūtea"
 },
 "ots_001": {
 "en": "The Pine of Ukimidō",
@@ -38399,6 +38609,16 @@
 "pt": "A tília de Sully de Pesselières (Le Sully de Pesselières)",
 "ja": "PesselièresのSullyのボダイジュ（Le Sully de Pesselières）"
 },
+"pfp_001": {
+"en": "The Pouakani Tōtara",
+"nl": "De Pouakani-tōtara",
+"de": "Die Pouakani-Tōtara",
+"fr": "Le tōtara de Pouakani",
+"es": "El tōtara de Pouakani",
+"it": "Il tōtara di Pouakani",
+"pt": "O tōtara de Pouakani",
+"ja": "Pouakaniのトタラ"
+},
 "pgi_001": {
 "en": "The Palazzo Murena Cedar",
 "nl": "De ceder van het Palazzo Murena",
@@ -38648,6 +38868,16 @@
 "it": "Il Tilleul de Pérouges (albero della libertà)",
 "pt": "O Tilleul de Pérouges (árvore da liberdade)",
 "ja": "Tilleul de Pérouges（自由の木）"
+},
+"phi_001": {
+"en": "The Great Fig of Pahi",
+"nl": "De grote vijgenboom van Pahi",
+"de": "Die große Feige von Pahi",
+"fr": "Le grand figuier de Pahi",
+"es": "El gran ficus de Pahi",
+"it": "Il grande ficus di Pahi",
+"pt": "A grande figueira de Pahi",
+"ja": "Pahiの大イチジク"
 },
 "phl_001": {
 "en": "Bartram's Ginkgo",
@@ -38968,6 +39198,16 @@
 "it": "Polchower Linde",
 "pt": "Polchower Linde",
 "ja": "Polchower Linde"
+},
+"plf_001": {
+"en": "The Big Tree of Peel Forest",
+"nl": "De grote boom van Peel Forest",
+"de": "Der große Baum von Peel Forest",
+"fr": "Le grand arbre de Peel Forest",
+"es": "El gran árbol de Peel Forest",
+"it": "Il grande albero di Peel Forest",
+"pt": "A grande árvore de Peel Forest",
+"ja": "Peel Forestの大木"
 },
 "plg_001": {
 "en": "Perkūnas Oak",
@@ -42458,6 +42698,26 @@
 "it": "La Erler Femeiche",
 "pt": "A Erler Femeiche",
 "ja": "Erler Femeiche"
+},
+"rsl_001": {
+"en": "The Moreton Bay Fig of Russell",
+"nl": "De Moreton Bay-vijg van Russell",
+"de": "Die Feige von Russell",
+"fr": "Le figuier de la baie de Moreton de Russell",
+"es": "El ficus de Russell",
+"it": "Il ficus di Russell",
+"pt": "A figueira-da-austrália de Russell",
+"ja": "Russellのモートンベイイチジク"
+},
+"rti_001": {
+"en": "Hinehopu's Tree",
+"nl": "De boom van Hinehopu",
+"de": "Der Baum der Hinehopu",
+"fr": "L'arbre de Hinehopu",
+"es": "El árbol de Hinehopu",
+"it": "L'albero di Hinehopu",
+"pt": "A árvore de Hinehopu",
+"ja": "Hinehopuの木"
 },
 "rub_001": {
 "en": "The Great Beech above Rubiana",
@@ -45978,6 +46238,16 @@
 "it": "Square Kauri",
 "pt": "Square Kauri",
 "ja": "Square Kauri"
+},
+"sqk_002": {
+"en": "The Siamese Kauri",
+"nl": "De Siamese kauri",
+"de": "Der Siamesische Kauri",
+"fr": "Le kauri siamois",
+"es": "El kauri siamés",
+"it": "Il kauri siamese",
+"pt": "O kauri siamês",
+"ja": "双子のカウリ"
 },
 "sqm_001": {
 "en": "The Hollow Cedar of Shannon Falls",
@@ -52549,6 +52819,16 @@
 "pt": "Te Matua Ngahere",
 "ja": "Te Matua Ngahere"
 },
+"wai_003": {
+"en": "The Four Sisters",
+"nl": "De Four Sisters",
+"de": "Die Four Sisters",
+"fr": "Les Four Sisters",
+"es": "Las Four Sisters",
+"it": "Le Four Sisters",
+"pt": "As Four Sisters",
+"ja": "Four Sisters"
+},
 "war_001": {
 "en": "Dab Mieszko I (King Mieszko I's Oak)",
 "nl": "Dab Mieszko I (de eik van koning Mieszko I)",
@@ -53399,6 +53679,16 @@
 "pt": "O cedro retorcido do passadiço do pântano",
 "ja": "沼地の木道のねじれたヌマヒノキ"
 },
+"wgn_001": {
+"en": "Ratanui",
+"nl": "Ratanui",
+"de": "Ratanui",
+"fr": "Ratanui",
+"es": "Ratanui",
+"it": "Ratanui",
+"pt": "Ratanui",
+"ja": "Ratanui"
+},
 "wil_001": {
 "en": "The Tulip Tree of First State National Historical Park",
 "nl": "De tulpenboom van First State National Historical Park",
@@ -53509,6 +53799,16 @@
 "pt": "As Wodanseiken",
 "ja": "Wodanseiken"
 },
+"wlg_001": {
+"en": "The Bucket Tree",
+"nl": "De Bucket Tree, de emmerboom",
+"de": "Der Bucket Tree, der Eimerbaum",
+"fr": "Le Bucket Tree, l'arbre en forme de seau",
+"es": "El Bucket Tree, el árbol con forma de cubo",
+"it": "Il Bucket Tree, l'albero a forma di secchio",
+"pt": "A Bucket Tree, a árvore em forma de balde",
+"ja": "Bucket Tree、バケツの形の木"
+},
 "wlp_001": {
 "en": "The Giant Tingle Tree",
 "nl": "De reuzen-tingleboom",
@@ -53528,6 +53828,16 @@
 "it": "Tasso di Wilmington",
 "pt": "O teixo de Wilmington",
 "ja": "Wilmingtonのイチイ"
+},
+"wnk_001": {
+"en": "That Wānaka Tree",
+"nl": "That Wānaka Tree",
+"de": "That Wānaka Tree",
+"fr": "That Wānaka Tree",
+"es": "That Wānaka Tree",
+"it": "That Wānaka Tree",
+"pt": "That Wānaka Tree",
+"ja": "That Wānaka Tree"
 },
 "wnt_001": {
 "en": "The Pollard Oaks of Wantisden",
@@ -54318,6 +54628,16 @@
 "it": "Il sopravvissuto a quattro tronchi",
 "pt": "O sobrevivente de quatro troncos",
 "ja": "四本幹の生き残り"
+},
+"yrp_001": {
+"en": "The Great Oak of Fishpool Valley",
+"nl": "De grote eik van Fishpool Valley",
+"de": "Die große Eiche im Fishpool Valley",
+"fr": "Le grand chêne de Fishpool Valley",
+"es": "El gran roble de Fishpool Valley",
+"it": "La grande quercia di Fishpool Valley",
+"pt": "O grande carvalho de Fishpool Valley",
+"ja": "フィッシュプール・バレーの大オーク"
 },
 "yvi_001": {
 "en": "The Millennial Yew of Yvignac-la-Tour",

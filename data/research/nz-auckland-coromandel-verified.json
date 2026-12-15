@@ -1,0 +1,157 @@
+[
+ {
+  "id": "",
+  "name": "Siamese Kauri",
+  "species": "Kauri (Agathis australis)",
+  "age_estimate": "several centuries",
+  "age_min": 600,
+  "age_max": 800,
+  "girth_cm": null,
+  "height_m": null,
+  "place": "Waiau Kauri Grove, 309 Road, Coromandel",
+  "location": {
+   "address": "Kauri Grove, 309 Road, Coromandel Peninsula",
+   "latitude": -36.8388491,
+   "longitude": 175.5533632,
+   "neighbourhood": "Coromandel"
+  },
+  "verified_sources": [
+   "https://coromandeltown.nz/waiau-kauri-grove/",
+   "https://www.doc.govt.nz/parks-and-recreation/places-to-go/coromandel/places/coromandel-town-area/tracks/waiau-falls-and-kauri-grove-lookout/",
+   "https://thecoromandel.nz/explore/waiau-kauri-grove-and-waterfalls",
+   "https://en.wikipedia.org/wiki/Siamese_Kauri"
+  ],
+  "inat_ids": [
+   237430239,
+   37284451
+  ],
+  "pin_source": {
+   "kind": "OpenStreetMap node",
+   "ref": "OSM tree node -36.8388491,175.5533632, corroborated by iNaturalist GPS fixes 37284451 (2019-11-14, acc 5 m) and 237430239 (2024-08-23, acc 3 m), both within ~15 m",
+   "date": "2024-08-23"
+  },
+  "official_register": null,
+  "access": "Free. Short loop walk from the 309 Road carpark (toilets there; limited parking, overflow at the Waiau Falls carpark 600 m back). Coromandel Town information centre: 1 km return, 30 min return, category Easiest, no dogs. Shoe-cleaning station on arrival and departure (kauri dieback). DOC page (fetched 2026-12-15) shows no alert or closure; no fee mentioned. Road 309 is partly gravel.",
+  "location_precision": "confirmed",
+  "curation_status": "ai_generated",
+  "verify_notes": "What it is: one kauri with a second tree fused to it at the base; DOC says the grove 'contains a siamese kauri which forks just above the ground' (DOC Waiau Falls and Kauri Grove Lookout page). Wikipedia: two separate seedlings fused at the base over centuries as diameters grew. Age: coromandeltown.nz gives grove kauri as 600-700 years in the track description and 600-800 in its intro (grove, not this tree specifically). No girth or height in any fetched source. Distances disagree: Wikipedia says about 500 m off the 309 Road, the information centre says 1 km return; Wikipedia coordinate (-36.8365,175.5511) is ~300 m from the OSM/iNat point, we use the OSM/iNat one. Grove story: thecoromandel.nz calls it 'the largest, easily accessible grove of mature kauri in the region'; Wikipedia (uncited, 'citation needed') says WWII logging plans were stopped after local opposition that formed one of NZ's first conservation groups, and that its survival is unexplained. Neighbours: the grove has many young kauri; visitors may find other fused trees among them, so the Siamese one is the big forked tree on the loop. Waiau Falls are a separate short walk 1 km back down the road. Life: iNaturalist observations 2019 to 2026-10 at the spot."
+ },
+ {
+  "id": "",
+  "name": "Tuahu Kauri",
+  "species": "Kauri (Agathis australis)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 848,
+  "height_m": null,
+  "place": "Kaimai Mamaku Conservation Park, near Katikati",
+  "location": {
+   "address": "Tuahu Track, Kaimai Mamaku Conservation Park (track starts at the end of Hot Springs Road, off SH2, south of Katikati)",
+   "latitude": -37.6056481,
+   "longitude": 175.8576924,
+   "neighbourhood": "Katikati"
+  },
+  "verified_sources": [
+   "https://www.doc.govt.nz/parks-and-recreation/places-to-go/bay-of-plenty/places/kaimai-mamaku-conservation-park/things-to-do/tracks/tuahu-track/",
+   "https://exploretauranga.co.nz/tuahu-kauri-walking-tracks/",
+   "https://lifeatno22.com/2019/04/11/the-tuahu-kauri-and-sentinel-rock-trail/"
+  ],
+  "inat_ids": [
+   383986030,
+   356373525,
+   334331031
+  ],
+  "pin_source": {
+   "kind": "iNaturalist GPS fix",
+   "ref": "OSM tree node -37.6056481,175.8576924 plus iNaturalist 383986030 and 356373525 (both 2026-04-23, accuracy 4 m, within ~10 m of the node)",
+   "date": "2026-04-23"
+  },
+  "official_register": null,
+  "access": "Free. Walk in from the Tuahu Track carpark at the end of Hot Springs Road (no toilets or facilities at the trailhead). Side track to the kauri branches off about 20 to 25 minutes from the carpark (about 1.5 km) per Tauranga City sources and a 2019 blog; round trip about 50 minutes (exploretauranga.co.nz); DOC says 'a ten minute detour' from the main track. Viewing platform/walkway surrounds the tree so roots are not trampled. No dogs or bikes (exploretauranga; DOC bans mountain biking on the track). Footwear cleaning for kauri dieback. DOC Tuahu Track page (fetched 2026-12-15) shows no alert or closure but also has no status section; the pages themselves advise checking DOC alerts. The full Tuahu Track has a river crossing and steep sections, but the kauri is on the first, eastern, broad and well-formed part.",
+  "location_precision": "confirmed",
+  "curation_status": "flagged",
+  "verify_notes": "Flagged: closure status not stated on any page (no alert text found, none proves open), and the girth figure comes from one 2019 blog. What it is: DOC calls it 'a mature stand of kauri trees'; exploretauranga.co.nz says the side track leads to a stand 'that includes one of the largest remaining in the Bay of Plenty region' with a viewing platform around 'the main Tuahu Kauri tree'. DOC's Kaimai-to-coast brochure was reported by a search summary as calling it one of the largest kauri in the Bay of Plenty, but that PDF could not be read, so that claim is not verified. Size: lifeatno22.com (2019 blog) measured the largest tree at 'diameter of 2.7m at a height of 1.5m' and '12.8m to the first limb'; girth_cm 848 is derived (2.7 m x pi), single source. Age not documented. The track is a historic east-west route over the Kaimai Range linking Katikati and Te Aroha, in use since the 1890s (DOC). DO NOT confuse with 'The Kaimai Kauri above Katikati' (kti_001, -37.5046866,175.9296561, girth about 8.5 m by a visitor): a different tree about 12 km away; the two girth figures are coincidentally similar. What tells it apart: the one with the viewing platform around it on the Tuahu Track side track. Life: iNaturalist observations 2013, 2025-12 and 2026-04 at the spot."
+ },
+ {
+  "id": "",
+  "name": "The Emily Place Pōhutukawa",
+  "species": "Pohutukawa (Metrosideros excelsa)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": null,
+  "height_m": null,
+  "place": "Te Rerenga Ora Iti / Emily Place Reserve, Britomart, central Auckland",
+  "location": {
+   "address": "Emily Place Reserve (Te Rerenga Ora Iti), Emily Place, Auckland CBD",
+   "latitude": -36.8469574,
+   "longitude": 174.7701849,
+   "neighbourhood": "Britomart"
+  },
+  "verified_sources": [
+   "https://www.nzherald.co.nz/kahu/aucklands-maori-heritage-trek-through-the-city-reveals-hidden-stories-from-past/N7ZJUZ7OUCPKVHVC2SID5VIXFU/",
+   "https://www.acommunity.nz/te-rerenga-ora-iti",
+   "https://progressakl.co.nz/projects/auckland-council/emily-place-improvements-project/",
+   "https://en.wikipedia.org/wiki/Point_Britomart"
+  ],
+  "inat_ids": [
+   260422565,
+   323113733,
+   338545848,
+   192710103
+  ],
+  "pin_source": {
+   "kind": "OpenStreetMap node",
+   "ref": "OSM tree node -36.8469574,174.7701849; iNaturalist 260422565 (2025-02-03, acc 4 m, -36.84701,174.77031) and 323113733 (2025-10-26, acc 5 m) within ~15 m",
+   "date": "2026-08-14"
+  },
+  "official_register": {
+   "name": "Auckland Unitary Plan Schedule 10 Notable Trees (Auckland Council, CC BY 4.0)",
+   "url": "https://data-aucklandcouncil.opendata.arcgis.com/ (Notable Trees Overlay; schedule_id 6, id akl_2802: 'Pohutukawa (6), Maidenhair Tree (4)', unverified position, about 28 m from the pin)"
+  },
+  "access": "Free, public reserve (Auckland Council, a small pocket park off Emily Place in the city centre, steps from Britomart station). No hours found. Auckland Council's Emily Place Improvements Project (progressakl.co.nz, fetched 2026-12-15) says design is complete and a contractor is expected to be appointed in late 2026; construction dates, staging and any reserve closures are not published, so check before a visit.",
+  "location_precision": "confirmed",
+  "curation_status": "flagged",
+  "verify_notes": "Flagged: no age, girth or height in any fetched source, and the pin is on one of several pohutukawa in the reserve. Council register lists it as a group (6 pohutukawa and 4 maidenhair trees) at an unverified position, so it names the group, not this trunk. What it is: the pohutukawa of the reserve are what remains of Point Britomart, the headland where Ngāti Whātua chief Apihai Te Kawau and Governor Hobson agreed in September 1840 to found Auckland and a flagpole marked the start of the city (acommunity.nz). Auckland's first church, St Paul's, stood here (opened 1843 per Wikipedia St Paul's; the Churton Memorial marks the church site 'beneath ancient pohutukawa', NZ Herald Kahu trail). The point was quarried away in the 1870s and 1880s to reclaim land at Mechanics Bay, creating the slope of Emily Place (OurAuckland via search summary, not fetched: 403). acommunity.nz: 'stunning pohutukawa formations'. Tripadvisor reviewers note the old trees make the path a challenge. Which trunk: Hidde's note says a spreading old tree partly lying down; the OSM node and iNaturalist fixes with the 2026-08-14 comment 'Huge tree in park' cluster at two spots about 20 m apart (174.7703 and 174.7705); we pin the OSM node at the western cluster. Neighbours: pin oak, maidenhair trees and London planes nearby are other scheduled trees. Life: 12 iNaturalist observations 2023 to 2026-08."
+ },
+ {
+  "id": "",
+  "name": "The Giant Pōhutukawa of Dove-Myer Robinson Park",
+  "species": "Pohutukawa (Metrosideros excelsa)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": null,
+  "height_m": null,
+  "place": "Dove-Myer Robinson Park (Parnell Rose Gardens), Parnell, Auckland",
+  "location": {
+   "address": "Dove-Myer Robinson Park, Gladstone Road, Parnell, Auckland",
+   "latitude": -36.849097,
+   "longitude": 174.786658,
+   "neighbourhood": "Parnell"
+  },
+  "verified_sources": [
+   "https://www.tripideas.nz/place/giant-pohutukawa",
+   "https://en.wikipedia.org/wiki/Parnell_Rose_Gardens"
+  ],
+  "inat_ids": [
+   335585378,
+   315670856,
+   262233890
+  ],
+  "pin_source": {
+   "kind": "iNaturalist GPS fix",
+   "ref": "Auckland Schedule 10 point akl_317 (position verified, 'Pohutukawa, Kanuka') -36.849097,174.786658, with iNaturalist 335585378 (2026-01-19, acc 4 m, -36.84902,174.78676), 315670856 (2025-09-22, acc 4 m, -36.84929,174.78663) and 262233890 (2025-02-19, acc 5 m); a tourism map link gives -36.84893,174.786668, all within ~25 m",
+   "date": "2026-01-19"
+  },
+  "official_register": {
+   "name": "Auckland Unitary Plan Schedule 10 Notable Trees (Auckland Council, CC BY 4.0)",
+   "url": "https://data-aucklandcouncil.opendata.arcgis.com/ (Notable Trees Overlay; schedule_id 87, id akl_317, 'Pohutukawa, Kanuka', position verified)"
+  },
+  "access": "Free public park (Auckland Council reserve, no hours found; Parnell Rose Gardens). Per tripideas.nz the tree is 'immediately to the east' as you enter the park, across a strip of grass; Parnell railway station is nearby (Wikipedia). Council park page could not be fetched (406), so no closure check from the council; no closure found in other sources.",
+  "location_precision": "confirmed",
+  "curation_status": "flagged",
+  "verify_notes": "Flagged: the 'largest in Auckland' claim rests on Wikipedia ('As of 2010, the park was home to the oldest mānuka and the largest pōhutukawa tree in Auckland') and a tourism site (Auckland's largest, possibly the second largest in New Zealand); a search summary says the Auckland Council park page says the same, but that page returned 406 and was not read. No girth, height or canopy figure in a fetched page (a search summary mentioned a 50 m canopy; not seen on a fetched page, so not recorded). Age not documented. tripideas.nz: 'from the outside, it resembles a small forest, but stepping into its surrounding foliage reveals its true scale.' Register point akl_317 pairs the pohutukawa with a kanuka (schedule line 87), which fits the park's 'oldest mānuka' mention but is not proof they are the same trees. Which tree: several scheduled pohutukawa lie in the park (akl_1794 and akl_1773, 80 to 240 m away); the pin is the one at the entrance east of the entry path. Park runs down a slope to the small beach at Judges Bay. Life: iNaturalist observations at the spot 2023 to 2026-01."
+ }
+]

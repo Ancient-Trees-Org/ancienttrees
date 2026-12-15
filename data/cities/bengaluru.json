@@ -2,8 +2,8 @@
   "city": "Bengaluru",
   "country": "India",
   "status": "needs_curation",
-  "intro": "Bengaluru, long known as Bangalore, is the garden city of southern India, its avenues and compounds shaded by trees planted since the colonial era. Readers have sent us four of its rain trees: one in the grounds of the National Gallery of Modern Art, its dark limbs fanning out over the lawn, one in a small garden in Cooke Town whose huge limbs bend low over the path, and two on the Palace Grounds, a broken-crowned giant among the event halls and a leaning one with a crooked limb a few steps away.",
-  "meta_description": "Four great rain trees in Bengaluru sent by readers: at the National Gallery of Modern Art, in Cooke Town and two on the Palace Grounds.",
+  "intro": "Bengaluru, long known as Bangalore, is the garden city of southern India, its avenues and compounds shaded by trees planted since the colonial era. Visitors have sent us four of its rain trees: one in the grounds of the National Gallery of Modern Art, its dark limbs fanning out over the lawn, one in a small garden in Cooke Town whose huge limbs bend low over the path, and two on the Palace Grounds, a broken-crowned giant among the event halls and a leaning one with a crooked limb a few steps away.",
+  "meta_description": "Four great rain trees in Bengaluru sent by visitors: at the National Gallery of Modern Art, in Cooke Town and two on the Palace Grounds.",
   "hero_tree_id": "ben_001",
   "oldest_tree_id": "ben_001",
   "trees": [
@@ -17,7 +17,7 @@
         "longitude": 77.588347,
         "neighbourhood": "Vasanth Nagar"
       },
-      "story": "A reader sent us this rain tree from the garden of the National Gallery of Modern Art in Bengaluru and named it simply \"Rain tree, National Gallery of Modern Art.\"\n\nThe photograph shows why it earned a place. A thick, deeply ridged trunk rises only a short way before it divides into a dozen long limbs that fan upward and outward, spreading so far that the crown seems to fill the whole sky above the lawn. The branches are dark and gnarled and stay bare of leaf for a long stretch before they break into fine green foliage high overhead. Rain trees, Samanea saman, came to India from tropical America and have been planted along the avenues and in the gardens of old Bengaluru for generations, and the finest of them take exactly this umbrella shape.\n\nThe reader gave no age or girth, and we have none to offer from a source. If you know when this tree was planted, or the gallery's own story of it, tell us here and we will add it.\n\nStand under the crown and look up through the limbs to see how far they reach.",
+      "story": "A rain tree in the garden of the National Gallery of Modern Art in Bengaluru. Rain trees came to India from tropical America and have been planted along the city's avenues for generations.",
       "how_to_recognise": "On the lawn inside the gallery grounds: a short, thick, ridged trunk that divides into many long dark limbs fanning out into a very wide crown, a paved path curving past its foot.",
       "verified_sources": [
         "https://www.openstreetmap.org/way/121883110 (OpenStreetMap: the National Gallery of Modern Art, Palace Road, Vasanth Nagar, Bengaluru, the grounds where the reader says the tree stands)"
@@ -27,7 +27,7 @@
         "date": "2026-11-18"
       },
       "verify_notes": "2026-11-18 session: sent by a reader through the app from the grounds of the National Gallery of Modern Art, Bengaluru (sighting 853a4b12; the photograph's own GPS lay 1.3 km north of the museum, so the pin is the reader's hand-placed spot inside the grounds, report 1000083), named 'Rain tree, National Gallery of Modern Art', no age, girth or note. Photograph viewed (plus two more of the crown): the whole rain tree from its thick base up into a wide fan of long limbs, lawn and a paved path in front, cloud-soft daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17: \"we need either a gps or photo and it needs to be somewhat special\"); no register entry within 100 m and no encyclopaedia article within 300 m. The species is the reader's name, consistent with the photograph (bipinnate crown, umbrella shape). India is out of focus for our own research only, never for a reader's tree.",
-      "access": "In the grounds of the National Gallery of Modern Art; the reader photographed it from the garden. Check the gallery's opening hours and entry before you go.",
+      "access": "In the grounds of the National Gallery of Modern Art; the visitor photographed it from the garden. Check the gallery's opening hours and entry before you go.",
       "curation_status": "flagged",
       "location_precision": "approximate",
       "pin_source": {
@@ -83,7 +83,7 @@
       "id": "ben_002",
       "name": "The Rain Tree of Cooke Town",
       "species": "Rain Tree (Samanea saman)",
-      "age_estimate": "about 60 years, by a reader's estimate",
+      "age_estimate": "about 60 years, by a visitor's estimate",
       "age_min": null,
       "age_max": null,
       "location": {
@@ -93,8 +93,8 @@
         "neighbourhood": "Cooke Town"
       },
       "how_to_recognise": "In a small garden of palms and shrubs off High Street: a massive dark trunk with a stone bench at its foot, sending out several huge limbs that bend sideways and then turn upward, one of them crossing low over the path.",
-      "access": "In a small garden with benches off High Street, Cooke Town, where the reader photographed it. We have not confirmed the garden's opening hours.",
-      "story": "A reader in Cooke Town, in the east of Bengaluru, sent us this rain tree from a small garden off High Street, and the photograph is mostly limb.\n\nThe trunk is massive and dark, its bark broken into small rough plates, and a stone bench sits at its foot as if the garden had been laid out around it. A little way up the tree gives up on growing straight. Huge limbs, each as thick as an ordinary tree, swing out sideways, kink, and turn upward again, one of them crossing low over the path so that anyone walking through ducks beneath it. Above, the fine feathery leaves of a rain tree make a high green roof, and under it the garden has filled with palms and shrubs that thrive in the shade.\n\nRain trees came to Bengaluru from tropical America and became one of the trees that made it the garden city, prized for the wide shade they cast. The reader puts this one at about 60 years old and five metres round. Those figures are theirs, not a measurement we have seen.\n\nSit on the bench at the foot of the trunk and look up along the low limb.",
+      "access": "In a small garden with benches off High Street, Cooke Town, where the visitor photographed it. We have not confirmed the garden's opening hours.",
+      "story": "A rain tree in a small garden off High Street in Cooke Town, in the east of Bengaluru, with a stone bench at its foot. Rain trees came from tropical America and were planted all over the city for their wide shade. A visitor puts this one at five metres round.",
       "verified_sources": [],
       "age_basis": "source",
       "found_by_reader": {
@@ -137,8 +137,8 @@
         "neighbourhood": "Palace Grounds"
       },
       "how_to_recognise": "In a paved forecourt between event halls: a squat, enormous trunk with scaly grey-brown bark that splits low down into five or six great limbs, one of them broken off short in the middle of the crown, a bed of lilies at its foot.",
-      "access": "In the paved forecourt of an event hall on the Palace Grounds, where the reader photographed it. The halls open for events; we have not confirmed when else the forecourt can be entered.",
-      "story": "A reader at the Palace Grounds in Bengaluru, the old royal estate around Bangalore Palace that now hosts the city's weddings, fairs and concerts, sent us this tree from the paved forecourt of one of its event halls. They were not sure whether it was the rain tree we already map at the National Gallery of Modern Art, but that one stands about a kilometre to the south, so this is a second giant.\n\nThe photograph is taken from close in, and the trunk fills it. It is short and enormous, its grey-brown bark broken into small scaly plates, and barely a man's height up it gives way to five or six great limbs, each as thick as a tree, leaning out in every direction like the fingers of a hand. The middle one has snapped off long ago and stands as a jagged stump, while the others carry a high roof of fine, feathery leaves. A bed of lilies grows at its foot, and the walls of the halls stand close around it.\n\nThe shape and the leaves look like a rain tree, the shade tree that made Bengaluru the garden city; if you know it to be another, tell us. We have no age or girth for it yet.\n\nStand at the foot and look up through the broken middle into the crown.",
+      "access": "In the paved forecourt of an event hall on the Palace Grounds, where the visitor photographed it. The halls open for events; we have not confirmed when else the forecourt can be entered.",
+      "story": "A rain tree at the Palace Grounds, the old royal estate around Bangalore Palace that now hosts the city's weddings, fairs and concerts. Its short trunk splits into five or six great limbs, and the middle one snapped off long ago. The rain tree we map at the National Gallery of Modern Art stands about a kilometre to the south.",
       "verified_sources": [],
       "found_by_reader": {
         "sighting_id": "4228c0e1-fa01-4812-884c-0fa4aad14640",
@@ -180,8 +180,8 @@
         "neighbourhood": "Palace Grounds"
       },
       "how_to_recognise": "In a paved yard by a concrete boundary wall, a few steps from the broken-crowned rain tree: a single dark trunk leaning to one side, with one long limb sweeping out low and curling back like a crooked arm, a small planted bed at its foot.",
-      "access": "In a paved yard on the Palace Grounds, where the reader photographed it. The grounds open for events; we have not confirmed when else the yard can be entered.",
-      "story": "A reader on the Palace Grounds in Bengaluru, the old royal estate around Bangalore Palace that now hosts the city's weddings, fairs and concerts, sent us this tree a few steps from the broken-crowned rain tree they had sent us the same day. They were not sure it was a different one, but the photographs settle it. That tree is squat and splits into a hand of limbs; this one is all lean and reach.\n\nIts single dark trunk rises out of a small planted bed in a paved yard and tilts to one side as it climbs. Low down one limb leaves it and sweeps out sideways, long and level, then curls back on itself like an arm crooked at the elbow, holding a curtain of leaves a little above head height. Higher up the trunk divides into a fan of branches and spreads into a broad, flat crown of fine, feathery leaves, far wider than the tree is tall. Behind it runs a concrete boundary wall, and beyond the wall the wires of a railway.\n\nThe leaves and the umbrella crown look like a rain tree, the shade tree that made Bengaluru the garden city; if you know it to be another, tell us. We have no age or girth for it yet.\n\nStand back across the yard at evening, as the reader did, to see the crooked limb against the sky.",
+      "access": "In a paved yard on the Palace Grounds, where the visitor photographed it. The grounds open for events; we have not confirmed when else the yard can be entered.",
+      "story": "The second rain tree at the Palace Grounds in Bengaluru, a few steps from the one with the broken crown. This one leans, and one low limb sweeps out sideways and curls back like a bent arm.",
       "verified_sources": [],
       "found_by_reader": {
         "sighting_id": "a5269f21-5a21-4268-8504-5a3ef7a250c1",
@@ -213,9 +213,9 @@
       }
     }
   ],
-  "question_meta": "The rain tree in the grounds of the National Gallery of Modern Art, Bengaluru, sent by a reader: where it stands and what we know.",
+  "question_meta": "The rain tree in the grounds of the National Gallery of Modern Art, Bengaluru, sent by a visitor: where it stands and what we know.",
   "question_answer": "The Rain Tree of the National Gallery of Modern Art stands in the gallery's grounds in Bengaluru. Check the gallery's opening hours and entry before you go.",
-  "question_context": "A reader sent this rain tree from the grounds of the National Gallery of Modern Art in Bengaluru. The photograph shows a thick, deeply ridged trunk that rises only a short way before it divides into a dozen long limbs, fanning up and out into a crown that fills the sky above the lawn. The branches are dark and gnarled and stay bare of leaf for a long stretch before they break into fine green foliage high overhead. Rain trees, Samanea saman, came to India from tropical America and have been planted along the avenues and in the gardens of old Bengaluru for generations, and the finest of them take this umbrella shape. The reader gave no age or girth, and we have none from a source. Our pin marks the gallery grounds, where the sender placed it by hand, not the trunk itself. The way to see it is to visit the gallery's garden during opening hours and stand under the crown.",
+  "question_context": "A visitor sent this rain tree from the grounds of the National Gallery of Modern Art in Bengaluru. The photograph shows a thick, deeply ridged trunk that rises only a short way before it divides into a dozen long limbs, fanning up and out into a crown that fills the sky above the lawn. The branches are dark and gnarled and stay bare of leaf for a long stretch before they break into fine green foliage high overhead. Rain trees, Samanea saman, came to India from tropical America and have been planted along the avenues and in the gardens of old Bengaluru for generations, and the finest of them take this umbrella shape. The visitor gave no age or girth, and we have none from a source. Our pin marks the gallery grounds, where the sender placed it by hand, not the trunk itself. The way to see it is to visit the gallery's garden during opening hours and stand under the crown.",
   "faq": [
     {
       "q": "Can I visit The Rain Tree of the National Gallery of Modern Art?",
@@ -223,11 +223,11 @@
     },
     {
       "q": "What kind of tree is it?",
-      "a": "A rain tree, Samanea saman, a tropical American species long planted in Bengaluru's gardens and avenues. The species is the reader's name for it, and the photograph fits."
+      "a": "A rain tree, Samanea saman, a tropical American species long planted in Bengaluru's gardens and avenues. The species is the visitor's name for it, and the photograph fits."
     },
     {
       "q": "How old is it?",
-      "a": "We do not know. The reader gave no age and we have found no source for one. If you know when it was planted, tell us on the page."
+      "a": "We do not know. The visitor gave no age and we have found no source for one. If you know when it was planted, tell us on the page."
     }
   ]
 }

@@ -69,6 +69,7 @@ public enum Faults {
     // actor: startLoading is synchronous and cannot await.
 
     private final class Box: @unchecked Sendable {
+        nonisolated deinit {}  // no MainActor hop on the way out: SheetDragClock in BottomSheet.swift says why
         let lock = NSLock()
         var mode: Mode?
         var stubs: [Stub] = []
@@ -154,6 +155,7 @@ public enum Faults {
 /// The interceptor itself. It never performs a request: everything it claims,
 /// it answers, which is what stops a test reaching the live database.
 final class FaultProtocol: URLProtocol {
+    nonisolated deinit {}  // no MainActor hop on the way out: SheetDragClock in BottomSheet.swift says why
 
     override class func canInit(with request: URLRequest) -> Bool {
         Faults.isArmed || Faults.launchStubbed(request.url?.absoluteString ?? "")

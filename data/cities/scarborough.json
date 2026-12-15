@@ -2,8 +2,8 @@
   "city": "Scarborough",
   "country": "United Kingdom",
   "status": "needs_curation",
-  "intro": "Scarborough is a seaside town on the North Yorkshire coast. A few kilometres west, Raincliffe and Forge Valley Woods climb the hillside above the village of East Ayton, together a National Nature Reserve and a Site of Special Scientific Interest. A reader who knows the area sent us two of its big trees: a beech about four metres round in Raincliffe Woods, and a chestnut in East Ayton that is believed locally to be one of the oldest in the country.",
-  "meta_description": "Two big trees west of Scarborough a reader sent us: a beech in Raincliffe Woods and a chestnut in East Ayton.",
+  "intro": "Scarborough is a seaside town on the North Yorkshire coast. A few kilometres west, Raincliffe and Forge Valley Woods climb the hillside above the village of East Ayton, together a National Nature Reserve and a Site of Special Scientific Interest. A visitor who knows the area sent us two of its big trees: a beech about four metres round in Raincliffe Woods, and a chestnut in East Ayton that is believed locally to be one of the oldest in the country.",
+  "meta_description": "Two big trees west of Scarborough a visitor sent us: a beech in Raincliffe Woods and a chestnut in East Ayton.",
   "hero_tree_id": "sca_002",
   "oldest_tree_id": "sca_002",
   "trees": [
@@ -17,8 +17,8 @@
         "longitude": -0.473462,
         "neighbourhood": "Raincliffe Woods"
       },
-      "story": "A reader who knows Raincliffe Woods sent us this beech as one of the biggest, oldest and most beautiful trees in the wood. Its trunk is about four metres round by their own measure, and they gave us the spot where it stands, by Low Road at the foot of the wooded slope, a few kilometres west of Scarborough.\n\nRaincliffe Woods covers about 160 hectares of hillside. It is listed as planted ancient woodland: ground that has been woodland for centuries, though much of it was later replanted, a good deal of it with conifers. The Woodland Trust and the Raincliffe Community Woodland Enterprise are now turning it back into broadleaf woodland, taking out larch and other trees that do not belong. Together with Forge Valley Woods next to it, it is a Site of Special Scientific Interest and a National Nature Reserve.\n\nNobody has published an age for this beech. The reader's photographs, taken in mid-November, show it tall among the wood, a straight grey trunk forking into a wide crown of yellow and copper leaves. The pin is the reader's own spot, so look for the biggest grey trunk near it. If you know the tree or its age, tell us.",
-      "how_to_recognise": "A beech about four metres round, by the reader's measure, near Low Road at the foot of the wooded slope; look for the biggest grey trunk by the pin.",
+      "story": "A beech by Low Road in Raincliffe Woods, a few kilometres west of Scarborough. A visitor measured it at about four metres round and calls it one of the biggest and oldest in the wood. The ground has been woodland for centuries, and the conifers planted here later are now being taken out to bring the broadleaf wood back.",
+      "how_to_recognise": "A beech about four metres round, by the visitor's measure, near Low Road at the foot of the wooded slope; look for the biggest grey trunk by the pin.",
       "verified_sources": [
         "https://en.wikipedia.org/wiki/Raincliffe_Woods (161.9 hectares, planted ancient woodland, with Forge Valley Woods a Site of Special Scientific Interest)",
         "https://www.woodlandtrust.org.uk/protecting-trees-and-woods/ancient-woodland-restoration/restoring-raincliffe-woods/ (Woodland Trust with Raincliffe Community Woodland Enterprise restoring the ancient woodland)",
@@ -84,14 +84,14 @@
         "longitude": -0.482793,
         "neighbourhood": "East Ayton"
       },
-      "story": "An interpretation board in Forge Valley names the chestnut near the foot of the valley as the finest single tree in the woods, \"thought to be the second largest chestnut in the UK\". A reader who knows the woods sent it to us as believed locally to be one of the oldest chestnuts in the country, and measured its trunk at about 4.2 metres round.\n\nIt stands in the woodland just west of Seavegate, the road that runs down Forge Valley into East Ayton, fairly close to the road. The board's own map marks it south of the lower car park and north of Cray Wood. The reader's photograph, taken in mid-November, shows it bare above a floor of fallen leaves, two great stems rising from one short trunk and spreading into a wide crown among the slimmer trees around it.\n\nForge Valley Woods and Raincliffe Woods together form a National Nature Reserve and a Site of Special Scientific Interest, a few kilometres west of Scarborough. Nobody has published an age for the chestnut, and we do not yet know which tree the board counts as the largest. If you know how old it is, tell us.",
-      "how_to_recognise": "A chestnut about 4.2 metres round, by the reader's measure, in the woodland just west of Seavegate below the lower car park: two great stems rising from one short trunk.",
+      "story": "The board in Forge Valley calls this the finest single tree in the woods, \"thought to be the second largest chestnut in the UK\". Two great stems rise from one short trunk, about 4.2 metres round by a visitor's measure. It stands just west of Seavegate, south of the lower car park. The woods are a National Nature Reserve.",
+      "how_to_recognise": "A chestnut about 4.2 metres round, by the visitor's measure, in the woodland just west of Seavegate below the lower car park: two great stems rising from one short trunk.",
       "verified_sources": [
         "A reader's account (submission 1655, 2026-11-25): believed to be the second oldest chestnut in the country, girth about 420 cm by their measure, spot ///subsets.roaming.commit",
         "https://www.openstreetmap.org/way/6249528 (Seavegate, East Ayton: the road at the reader's spot)",
         "Interpretation board in Forge Valley Woods, photographed by the reader 2026-11-15 and mailed 2026-11-29: 'Though there are several notable veteran oak and beech trees near the top of Raincliffe Wood, the finest single tree is the chestnut near the foot of Forge Valley, thought to be the second largest chestnut in the UK.' Its map marks 'veteran chestnut' just west of Seavegate, south of the lower car park and north of Cray Wood."
       ],
-      "access": "In woodland beside Seavegate, a public village road in East Ayton, fairly close to the road by the reader's account; whether the woodland itself is open to walkers is not yet known.",
+      "access": "In woodland beside Seavegate, a public village road in East Ayton, fairly close to the road by the visitor's account; whether the woodland itself is open to walkers is not yet known.",
       "found_by_reader": {
         "tip": "submission 1655",
         "date": "2026-11-25"
@@ -125,21 +125,21 @@
       }
     }
   ],
-  "question_meta": "The oldest tree near Scarborough on our map is a chestnut in East Ayton, believed locally to be the second oldest in the country, by a reader's account.",
-  "question_answer": "By a reader's account, a chestnut on Seavegate in East Ayton, a few kilometres west of Scarborough, believed locally to be the second oldest chestnut in the country and about 4.2 metres round. Nothing in print confirms its age yet.",
-  "question_context": "We know two of the area's old trees so far, both from the same reader. The first is a beech in Raincliffe Woods, one of the biggest, oldest and most beautiful trees in the wood by their account, its trunk about four metres round by their measure. It stands by Low Road at the foot of the wooded slope. Raincliffe Woods covers about 160 hectares and is listed as planted ancient woodland, ground that has been woodland for centuries but was later replanted, much of it with conifers. The Woodland Trust and the Raincliffe Community Woodland Enterprise are turning it back into broadleaf woodland. With Forge Valley Woods it is a Site of Special Scientific Interest and a National Nature Reserve. The second tree is a chestnut on Seavegate in East Ayton, the village at the southern end of the woods, believed locally to be the second oldest chestnut in the country and about 4.2 metres round by the reader's measure. We have found no written source for its age, and do not yet know whether it is a sweet or a horse chestnut. Neither tree has a photograph on our map yet.",
+  "question_meta": "The oldest tree near Scarborough on our map is a chestnut in East Ayton, believed locally to be the second oldest in the country, by a visitor's account.",
+  "question_answer": "By a visitor's account, a chestnut on Seavegate in East Ayton, a few kilometres west of Scarborough, believed locally to be the second oldest chestnut in the country and about 4.2 metres round. Nothing in print confirms its age yet.",
+  "question_context": "We know two of the area's old trees so far, both from the same visitor. The first is a beech in Raincliffe Woods, one of the biggest, oldest and most beautiful trees in the wood by their account, its trunk about four metres round by their measure. It stands by Low Road at the foot of the wooded slope. Raincliffe Woods covers about 160 hectares and is listed as planted ancient woodland, ground that has been woodland for centuries but was later replanted, much of it with conifers. The Woodland Trust and the Raincliffe Community Woodland Enterprise are turning it back into broadleaf woodland. With Forge Valley Woods it is a Site of Special Scientific Interest and a National Nature Reserve. The second tree is a chestnut on Seavegate in East Ayton, the village at the southern end of the woods, believed locally to be the second oldest chestnut in the country and about 4.2 metres round by the visitor's measure. We have found no written source for its age, and do not yet know whether it is a sweet or a horse chestnut. Neither tree has a photograph on our map yet.",
   "faq": [
     {
       "q": "Where is the old beech in Raincliffe Woods?",
-      "a": "By Low Road at the foot of the wooded slope, at the spot the reader gave us. The woods are open, with public paths."
+      "a": "By Low Road at the foot of the wooded slope, at the spot the visitor gave us. The woods are open, with public paths."
     },
     {
       "q": "Is the East Ayton chestnut really the second oldest in the country?",
-      "a": "That is what the reader tells us is believed locally. We have found nothing in print to confirm it, so the page gives it as their account."
+      "a": "That is what the visitor tells us is believed locally. We have found nothing in print to confirm it, so the page gives it as their account."
     },
     {
       "q": "How old are these trees?",
-      "a": "Nobody has published an age for either. The reader measured the beech at about four metres round and the chestnut at about 4.2 metres."
+      "a": "Nobody has published an age for either. The visitor measured the beech at about four metres round and the chestnut at about 4.2 metres."
     }
   ]
 }

@@ -68,6 +68,7 @@ public enum OAuth {
 
     /// ASWebAuthenticationSession needs a window to hang the sheet on.
     final class PresentationAnchor: NSObject, ASWebAuthenticationPresentationContextProviding {
+        nonisolated deinit {}  // no MainActor hop on the way out: SheetDragClock in BottomSheet.swift says why
         func presentationAnchor(for session: ASWebAuthenticationSession) -> ASPresentationAnchor {
             let scene = UIApplication.shared.connectedScenes
                 .compactMap { $0 as? UIWindowScene }

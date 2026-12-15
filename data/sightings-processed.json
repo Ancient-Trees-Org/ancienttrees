@@ -11536,8 +11536,10 @@
    "date": "2026-12-14"
   },
   "7f2e1555-bd1c-427f-bd62-f935e0f26870": {
-   "outcome": "lead",
-   "date": "2026-12-14"
+   "outcome": "published",
+   "tree_id": "cop_064",
+   "date": "2026-12-14",
+   "pin_checked": "2026-12-15"
   },
   "dee63f4b-2d09-449e-8a3d-51dd1f6074d5": {
    "outcome": "rejected",
@@ -11663,6 +11665,70 @@
   "8b25e1e6-c954-4b86-b5d8-10fa84d67e3f": {
    "outcome": "published",
    "date": "2026-12-15"
+  },
+  "f0f0f0f0-0000-4000-8000-000000002316": {
+   "outcome": "form_tip",
+   "tip": 2316,
+   "date": "2026-12-15"
+  },
+  "f0f0f0f0-0000-4000-8000-000000002317": {
+   "outcome": "form_tip",
+   "tip": 2317,
+   "date": "2026-12-15"
+  },
+  "f0f0f0f0-0000-4000-8000-000000002319": {
+   "outcome": "form_tip",
+   "tip": 2319,
+   "date": "2026-12-15"
+  },
+  "f0f0f0f0-0000-4000-8000-000000002320": {
+   "outcome": "form_tip",
+   "tip": 2320,
+   "date": "2026-12-15"
+  },
+  "a039e7c5-9e41-494e-80c0-34a237f0fa79": {
+   "outcome": "published",
+   "date": "2026-12-15"
+  },
+  "6d17334b-380d-44ce-a518-1ee44a4f8c57": {
+   "outcome": "published",
+   "date": "2026-12-15"
+  },
+  "250352cb-0989-4b19-aaed-fad29c3376d9": {
+   "outcome": "added",
+   "date": "2026-12-15",
+   "tree_id": "wsh_001",
+   "city_slug": "westerham",
+   "file": "wsh_001-the-chartwell-sequoia-250352cb.jpg",
+   "reason": "The Chartwell sequoia's whole lower trunk with a visitor hugging it on the leaf-covered slope, bare birches behind, overcast daylight; posed, so gallery behind the reader's lead. Species seen: thick red-brown fibrous sequoia trunk flaring at the foot, evergreen sprays above. Fits the description: st",
+   "lat": 51.2446803141547,
+   "lon": 0.0823572592303902,
+   "extras": 0,
+   "pin_checked": "2026-12-15"
+  },
+  "af9cdf5a-452d-4900-b426-6469df955dce": {
+   "outcome": "added",
+   "date": "2026-12-15",
+   "tree_id": "wsh_001",
+   "city_slug": "westerham",
+   "file": "wsh_001-the-chartwell-sequoia-af9cdf5a.jpg",
+   "reason": "Looking up the Chartwell sequoia's red trunk to its dark crown, a visitor in the foreground looking up; posed, so gallery behind the reader's lead. Species seen: spongy red-brown sequoia bark, tapering trunk, dark evergreen crown. Fits the description: straight red-brown trunk rising to a dark green",
+   "lat": 51.2448297885065,
+   "lon": 0.0821848042604631,
+   "extras": 0,
+   "pin_checked": "2026-12-15"
+  },
+  "2b546a34-8cea-4eb6-b337-2ebbd9be3c3c": {
+   "outcome": "added",
+   "date": "2026-12-15",
+   "tree_id": "wsh_001",
+   "city_slug": "westerham",
+   "file": "wsh_001-the-chartwell-sequoia-2b546a34.jpg",
+   "reason": "The Chartwell sequoia's trunk and crown at dusk, the valley beyond; this trunk, but dimmer than the autumn lead, so in the gallery. Species seen: red-brown sequoia trunk, evergreen sprays in the crown. Fits the description: straight red-brown trunk on the slope through bare broadleaves to a dark cro",
+   "lat": 51.2448297885065,
+   "lon": 0.0821848042604631,
+   "extras": 0,
+   "pin_checked": "2026-12-15"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

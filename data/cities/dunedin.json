@@ -1,0 +1,115 @@
+{
+  "city": "Dunedin",
+  "country": "New Zealand",
+  "status": "needs_curation",
+  "intro": "Dunedin, on the Otago coast of the South Island, has two trees with a claim of their own. At Orokonui Ecosanctuary, outside the city, a mountain ash was measured at 80.5 metres in 2012, the tallest tree in New Zealand. Near the entrance of the botanic garden stands an oak planted in 1863 for a royal wedding, and as old as the garden itself.",
+  "meta_description": "Dunedin has New Zealand's tallest tree, a mountain ash of 80.5 metres at Orokonui, and a Royal Oak planted in 1863 in its botanic garden.",
+  "hero_tree_id": "dnd_002",
+  "oldest_tree_id": "dnd_001",
+  "question_meta": "The oldest tree here with a known date is the Royal Oak of 1863 in Dunedin Botanic Garden. The tallest in New Zealand stands at Orokonui.",
+  "question_answer": "The oldest documented tree in Dunedin is the Royal Oak, planted in June 1863, near the entrance of the Dunedin Botanic Garden. The most remarkable is the mountain ash at Orokonui Ecosanctuary, the tallest tree in New Zealand at 80.5 metres when it was last measured in 2012. Orokonui charges entry, and the walk there and back takes two to three hours.",
+  "question_context": "The oak had a twin. Both were planted for the marriage of the Prince of Wales and Princess Alexandra by John Hyde Harris, the superintendent of Otago, who hoped they would be called the Royal Oaks. Only one made the move to the garden's present site.\n\nThe mountain ash stands on the Saddleback Valley Track, starting from the visitor centre. Laser instruments gave its height, and the older record holder beside it was measured the hard way, by an arborist who climbed it in 2004 and found 77 metres. The sanctuary closes on some weekdays, so check before you drive out.\n\nTwo oaks were planted in Dunedin in June 1863 to mark the marriage of the Prince of Wales and Princess Alexandra, and the planting was the first public event of the city's botanic garden. The ground flooded, and one of the two was swept away. When the garden moved to North Dunedin in 1869, the survivor moved with it as a sapling.",
+  "faq": [
+    {
+      "q": "What is the tallest tree in New Zealand?",
+      "a": "A mountain ash in Orokonui Ecosanctuary near Dunedin, measured at 80.5 metres in 2012. The species comes from Australia and is the second tallest in the world."
+    },
+    {
+      "q": "How do I visit the tallest tree in New Zealand?",
+      "a": "Go to Orokonui Ecosanctuary at 600 Blueskin Road, pay the entry fee and allow two to three hours return on the Saddleback Valley Track. Check the opening days first."
+    }
+  ],
+  "trees": [
+    {
+      "id": "dnd_001",
+      "name": "The Royal Oak of Dunedin",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 160 years",
+      "age_min": 155,
+      "age_max": 165,
+      "location": {
+        "address": "Near the entrance, Dunedin Botanic Garden, North Dunedin",
+        "latitude": -45.8557275,
+        "longitude": 170.5193755,
+        "neighbourhood": "North Dunedin"
+      },
+      "story": "Two oaks were planted in Dunedin in June 1863 to mark the marriage of the Prince of Wales and Princess Alexandra, and the planting was the first public event of the city's botanic garden. The ground flooded, and one of the two was swept away. When the garden moved to North Dunedin in 1869, the survivor moved with it as a sapling. It now stands near the entrance with a crown about 23 metres wide.",
+      "how_to_recognise": "You can recognise it by the sign at its base, put up for the garden's 150th anniversary, and a crown about 23 metres wide. It stands near the entrance of the Dunedin Botanic Garden.",
+      "verified_sources": [
+        "https://www.odt.co.nz/life-and-style/the-mix/putting-down-some-roots-vp5qeem4",
+        "https://www.odt.co.nz/news/dunedin/botanic-garden-marks-150th",
+        "https://readtheplaque.com/plaque/royal-oak-dunedin"
+      ],
+      "access": "It stands near the entrance of Dunedin Botanic Garden, a public garden. Check the opening hours with the city council.",
+      "best_time": {
+        "months": [
+          4,
+          5
+        ],
+        "kind": "autumn colour",
+        "label": "April and May, when the oak turns gold"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "OpenStreetMap node",
+        "ref": "-45.8557275,170.5193755; iNaturalist 405378356 (4 m) ~12 m away",
+        "date": "2025-12-10"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Two oaks planted 30 June 1863 by Otago Superintendent John Hyde Harris to mark the marriage of the Prince of Wales and Princess Alexandra; the planting was the garden's first public event, taken as its founding (ODT 'Putting down some roots'). Plaque text says 10 March 1863 wedding (readtheplaque). Sources give the day variously (30 June vs June 10). The first garden site was flood-prone (now Otago University land); the garden moved to North Dunedin in 1869; the other royal oak was swept away and this one was transplanted as a sapling (ODT; ODT 150th piece says the surviving oak moved with the garden). Hyde Harris hoped they would be known as 'The Royal Oaks'. Canopy about 23 m (ODT); no girth in fetched sources. Interpretive sign at its base from the 150th anniversary (2013). Age derived from planting date 1863 (+163 years); it was a transplanted sapling, so true age may be a few years more. Alive: iNaturalist Dec 2025. Flagged for access source only.",
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/333919209/large.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "Cindy Bell, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/190476095",
+        "status": "approved",
+        "width": 768,
+        "height": 1024,
+        "taken_month": 11,
+        "taken_month_basis": "the observation's date, 2023-11-09"
+      }
+    },
+    {
+      "id": "dnd_002",
+      "name": "The Tallest Tree in New Zealand",
+      "species": "Mountain Ash (Eucalyptus regnans)",
+      "age_estimate": "not documented; the stand goes back to gums planted about 1870",
+      "height_m": 80.5,
+      "location": {
+        "address": "Saddleback Valley Track, Orokonui Ecosanctuary, 600 Blueskin Road, near Dunedin",
+        "latitude": -45.757149,
+        "longitude": 170.593864,
+        "neighbourhood": "Orokonui Ecosanctuary"
+      },
+      "story": "In 2012 surveyors with lasers measured this mountain ash at 80.5 metres, the only tree in New Zealand above 80. It is an Australian, of the second tallest species in the world after the coast redwood. The stand goes back to gums planted about 1870, probably along a boundary. A fire in 1907 swept the valley and they seeded thickly on the burnt ground. Its neighbour, the Frank Pepers tree, held the record before it.",
+      "how_to_recognise": "You can recognise it by the sign at its foot, \"The Tallest Tree in New Zealand\". It stands on the Saddleback Valley Track in Orokonui Ecosanctuary, next to the Frank Pepers tree, the earlier record holder.",
+      "verified_sources": [
+        "https://www.odt.co.nz/news/dunedin/new-tallest-tree-titleholder (Otago Daily Times, by the ecosanctuary's general manager, 2012)",
+        "The sign at the tree, photographed in https://www.inaturalist.org/observations/2449275"
+      ],
+      "access": "Inside Orokonui Ecosanctuary, which charges entry and closes on some weekdays, so check its site first. Allow two to three hours return on the Saddleback Valley Track from the visitor centre.",
+      "paid_entry": true,
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "iNaturalist GPS fix",
+        "ref": "2449275, no stated accuracy",
+        "date": "2015-12-04"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "ODT 2012: 80.5 m, the only tree in New Zealand above 80 m, measured with survey lasers by two surveyors from Washington State. Original gums planted about 1870, probably as a boundary line; fire in 1907 swept the lower valley and the trees seeded prolifically on the burnt ground, about 2.4 ha, so this tree may be one of the seedlings, no source says which. The earlier record holder next to it, the Frank Pepers tree, measured 69.1 m in 1982 and 77 m when an arborist climbed it in 2004; its first branch is 41 m up. Sign at the tree: 'The Tallest Tree in New Zealand', more than 80 m, may live another 100 years and could grow as tall as 120 m, the second tallest species in the world after the coast redwood; a native of Australia. The tallest native species is the kahikatea. Latest measurement we could read is from 2012, say so. Track description is from 2012 too. Age: keep to 'the stand goes back to gums planted about 1870'.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2735334/large.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "Steve Kerr, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/2449275",
+        "status": "approved",
+        "width": 768,
+        "height": 1024,
+        "taken_month": 12,
+        "taken_month_basis": "the observation's date, 2015-12-04"
+      }
+    }
+  ]
+}

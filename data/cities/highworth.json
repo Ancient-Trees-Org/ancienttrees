@@ -2,17 +2,17 @@
   "city": "Highworth",
   "country": "United Kingdom",
   "status": "needs_curation",
-  "intro": "Highworth is a small hilltop market town in Wiltshire, a few kilometres north-east of Swindon, looking out over the upper Thames valley. We map one tree here, sent to us by a reader: a broad old oak standing alone in a meadow at the western edge of the town, its wide crown of crooked limbs easy to pick out across the grass. The reader puts it at around 500 years old.",
-  "meta_description": "The Valley Oak at Highworth, near Swindon: a broad old oak alone in a meadow that a reader photographed at sunrise, where it stands and what we know.",
-  "question_meta": "Highworth's one mapped tree is a broad old oak alone in a meadow, sent to us by a reader who puts it at around 500 years.",
-  "question_answer": "The only tree we map in Highworth is the Valley Oak, a broad oak standing alone in a meadow at the western edge of the town. The reader who sent it puts it at around 500 years old; no register or record we know of gives its age.",
-  "question_context": "A reader photographed this oak at sunrise on a frosty November morning and sent it to us through the app, and that photograph is most of what we know about it. It shows a broad tree standing entirely on its own in a rough meadow, a short stout trunk dividing low into several great limbs that spread into a wide, rounded crown of twisting branches. With its leaves down for winter the shape stands out black against the sky, and a mown path runs through the frosted grass towards it. The reader calls it the Valley Oak, measures its trunk at about 350 centimetres round and puts its age at around 500 years. Those figures are theirs: we have found no register entry, no planting date and no written record of this tree. Open-grown oaks like this one are among the longest-lived trees in the English countryside. If you know its girth, its history or what people in Highworth call it, tell us on its page and we will add what you know as yours.",
+  "intro": "Highworth is a small hilltop market town in Wiltshire, a few kilometres north-east of Swindon, looking out over the upper Thames valley. We map one tree here, sent to us by a visitor: a broad old oak standing alone in a meadow at the western edge of the town, its wide crown of crooked limbs easy to pick out across the grass. The visitor puts it at around 500 years old.",
+  "meta_description": "The Valley Oak at Highworth, near Swindon: a broad old oak alone in a meadow that a visitor photographed at sunrise, where it stands and what we know.",
+  "question_meta": "Highworth's one mapped tree is a broad old oak alone in a meadow, sent to us by a visitor who puts it at around 500 years.",
+  "question_answer": "The only tree we map in Highworth is the Valley Oak, a broad oak standing alone in a meadow at the western edge of the town. The visitor who sent it puts it at around 500 years old; no register or record we know of gives its age.",
+  "question_context": "A visitor photographed this oak at sunrise on a frosty November morning and sent it to us through the app, and that photograph is most of what we know about it. It shows a broad tree standing entirely on its own in a rough meadow, a short stout trunk dividing low into several great limbs that spread into a wide, rounded crown of twisting branches. With its leaves down for winter the shape stands out black against the sky, and a mown path runs through the frosted grass towards it. The visitor calls it the Valley Oak, measures its trunk at about 350 centimetres round and puts its age at around 500 years. Those figures are theirs: we have found no register entry, no planting date and no written record of this tree. Open-grown oaks like this one are among the longest-lived trees in the English countryside. If you know its girth, its history or what people in Highworth call it, tell us on its page and we will add what you know as yours.",
   "hero_tree_id": "hwt_001",
   "oldest_tree_id": "hwt_001",
   "faq": [
     {
       "q": "How old is the Valley Oak at Highworth?",
-      "a": "The reader who sent it puts it at around 500 years. No register or source we know of gives its age; if you know more, tell us on its page."
+      "a": "The visitor who sent it puts it at around 500 years. No register or source we know of gives its age; if you know more, tell us on its page."
     },
     {
       "q": "Where does it stand?",
@@ -20,7 +20,7 @@
     },
     {
       "q": "Can you walk up to it?",
-      "a": "The reader's photograph shows a mown path through the meadow towards it, but we do not know whether it is a public right of way. If you have walked there, tell us."
+      "a": "The visitor's photograph shows a mown path through the meadow towards it, but we do not know whether it is a public right of way. If you have walked there, tell us."
     }
   ],
   "trees": [
@@ -28,7 +28,7 @@
       "id": "hwt_001",
       "name": "The Valley Oak of Highworth",
       "species": "Oak (Quercus sp.)",
-      "age_estimate": "about 500 years by a reader's estimate",
+      "age_estimate": "about 500 years by a visitor's estimate",
       "age_min": 500,
       "age_max": 500,
       "age_basis": "source",
@@ -38,7 +38,7 @@
         "longitude": -1.71961,
         "neighbourhood": "Highworth"
       },
-      "story": "A reader out on a frosty morning at the edge of Highworth, a hilltop market town north-east of Swindon, sent us this oak just as the sun came up behind it. They call it the Valley Oak.\n\nIt stands alone in a rough meadow, and that is the whole point of it. With nothing crowding it, the tree has grown as wide as it is tall. A short, stout trunk splits low into a handful of great limbs, each of them twisting and forking outwards into a dome of crooked branches. In winter, with the leaves down, the shape shows best, a black lattice against the sky, and on the reader's morning the grass around it was white with frost and a path had been mown through it towards the tree.\n\nMany of England's oldest oaks are trees like this one, grown in the open and simply left standing in fields and old parkland while the land around them changed.\n\nThe reader puts its trunk at about three and a half metres round and its age at around 500 years. Both are their figures; we have found no register entry or record of it yet. If you know the tree, its girth or its history, tell us here.\n\nCome on a clear winter morning, as the reader did, when the bare crown stands out best.",
+      "story": "An oak alone in a rough meadow at the edge of Highworth, a hilltop market town north-east of Swindon. A visitor knows it as the Valley Oak and puts it at about three and a half metres round.",
       "how_to_recognise": "A broad oak on its own at the edge of a rough meadow, a hedge at its side, a short stout trunk splitting low into several great twisting limbs under a wide dome of crooked branches.",
       "verified_sources": [],
       "access": "In a meadow at the western edge of Highworth, with a path through the grass towards it. We do not know whether it is a public right of way.",

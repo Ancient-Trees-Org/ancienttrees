@@ -2,8 +2,8 @@
   "city": "Mbissel",
   "country": "Senegal",
   "status": "needs_curation",
-  "intro": "Mbissel is a village in the M'bour department of Senegal, on the road that runs between Joal and Fimela near the coast south of Dakar. Beside that road stands a baobab whose trunk is a grey wall of swollen ribs and bulges, with roots snaking over bare sandy ground and people sitting in its shade. A reader sent us its photograph and calls it the largest baobab in Senegal, a claim the page gives as theirs.",
-  "meta_description": "A huge baobab by the Joal to Fimela road at Mbissel, Senegal: a reader's photograph, where it stands and what is known about it.",
+  "intro": "Mbissel is a village in the M'bour department of Senegal, on the road that runs between Joal and Fimela near the coast south of Dakar. Beside that road stands a baobab whose trunk is a grey wall of swollen ribs and bulges, with roots snaking over bare sandy ground and people sitting in its shade. A visitor sent us its photograph and calls it the largest baobab in Senegal, a claim the page gives as theirs.",
+  "meta_description": "A huge baobab by the Joal to Fimela road at Mbissel, Senegal: a visitor's photograph, where it stands and what is known about it.",
   "hero_tree_id": "mbs_001",
   "oldest_tree_id": "mbs_001",
   "trees": [
@@ -11,7 +11,7 @@
       "id": "mbs_001",
       "name": "The Baobab of Mbissel",
       "species": "Baobab (Adansonia digitata)",
-      "age_estimate": "580 to 850 years, by a reader's estimate",
+      "age_estimate": "580 to 850 years, by a visitor's estimate",
       "age_min": null,
       "age_max": null,
       "age_basis": "source",
@@ -21,7 +21,7 @@
         "longitude": -16.7786748498259,
         "neighbourhood": "Mbissel"
       },
-      "story": "A reader sent this baobab, which stands on the road between Joal and Fimela near Mbissel, in the M'bour department of Senegal, with one line: “This is the largest Baobab in Senegal.” They gave it an age of between 580 and 850 years.\n\nThe photograph shows why someone would say so. The trunk is not one column but a wall of them, grey and smooth and swollen, folded into great vertical ribs and bulges, with a knotted burr the size of a person near its foot. Roots snake out across the bare, sandy ground. Limbs as thick as ordinary trees leave the trunk at head height and spread into a leafy crown. In its shade a man sits on a chair, and a white plastic chair stands empty against the trunk, which dwarfs both.\n\nThe largest in Senegal is the reader's claim, and we have not yet checked it against a survey; the age is their estimate too, so read both as theirs. The tree is an African baobab, Adansonia digitata, as the trunk and its leaves show. If you have measured it, tell us here.\n\nLook for the ribbed grey wall by the road.",
+      "story": "A baobab on the road between Joal and Fimela, near Mbissel in the M'bour department of Senegal. Its trunk is a wall of great ribs and bulges, and limbs as thick as ordinary trees leave it at head height.",
       "how_to_recognise": "A baobab trunk like a grey wall of swollen vertical ribs, with a knotted burr near its foot and roots snaking over bare sandy ground, by the Joal to Fimela road.",
       "verified_sources": [],
       "found_by_reader": {
@@ -55,9 +55,9 @@
       }
     }
   ],
-  "question_meta": "A huge baobab by the Joal to Fimela road at Mbissel, Senegal: a reader's photograph, where it stands and what is known about it.",
+  "question_meta": "A huge baobab by the Joal to Fimela road at Mbissel, Senegal: a visitor's photograph, where it stands and what is known about it.",
   "question_answer": "The Baobab of Mbissel stands at Route Joal - Fimela, near Mbissel, M'bour department, Thiès region. Beside the road between Joal and Fimela, on open sandy ground where people sit in its shade.",
-  "question_context": "A reader sent this baobab, which stands on the road between Joal and Fimela near Mbissel, in the M'bour department of Senegal, with one line: “This is the largest Baobab in Senegal.” They gave it an age of between 580 and 850 years. The photograph shows why someone would say so. The trunk is not one column but a wall of them, grey and smooth and swollen, folded into great vertical ribs and bulges, with a knotted burr the size of a person near its foot. Roots snake out across the bare, sandy ground. Limbs as thick as ordinary trees leave the trunk at head height and spread into a leafy crown. In its shade a man sits on a chair, and a white plastic chair stands empty against the trunk, which dwarfs both. The largest in Senegal is the reader's claim, and we have not yet checked it against a survey; the age is their estimate too, so read both as theirs. The tree is an African baobab, Adansonia digitata, as the trunk and its leaves show. If you have measured it, tell us here. Look for the ribbed grey wall by the road.",
+  "question_context": "A visitor sent this baobab, which stands on the road between Joal and Fimela near Mbissel, in the M'bour department of Senegal, with one line: “This is the largest Baobab in Senegal.” They gave it an age of between 580 and 850 years. The photograph shows why someone would say so. The trunk is not one column but a wall of them, grey and smooth and swollen, folded into great vertical ribs and bulges, with a knotted burr the size of a person near its foot. Roots snake out across the bare, sandy ground. Limbs as thick as ordinary trees leave the trunk at head height and spread into a leafy crown. In its shade a man sits on a chair, and a white plastic chair stands empty against the trunk, which dwarfs both. The largest in Senegal is the visitor's claim, and we have not yet checked it against a survey; the age is their estimate too, so read both as theirs. The tree is an African baobab, Adansonia digitata, as the trunk and its leaves show. If you have measured it, tell us here. Look for the ribbed grey wall by the road.",
   "faq": [
     {
       "q": "Can I visit The Baobab of Mbissel?",

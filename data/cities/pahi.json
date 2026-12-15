@@ -1,0 +1,69 @@
+{
+  "city": "Pahi",
+  "country": "New Zealand",
+  "status": "needs_curation",
+  "intro": "Pahi is a small settlement on the Kaipara Harbour, north of Auckland, and its fig tree is 51 metres from one side to the other. The Moreton Bay fig stands in the public reserve beside the campground, with a sign that calls it one of the largest of its kind in the world. It is believed to have been planted before 1840.",
+  "meta_description": "The Great Fig of Pahi, on the Kaipara Harbour, is 14.8 metres round with a crown 51 metres across. It stands in a free public reserve.",
+  "hero_tree_id": "phi_001",
+  "oldest_tree_id": "phi_001",
+  "question_meta": "Pahi's oldest known tree is a Moreton Bay fig believed planted before 1840. It is 14.8 metres round and stands in the reserve by the campground.",
+  "question_answer": "The oldest known tree in Pahi is the Great Fig, a Moreton Bay fig believed to have been planted before 1840 and measured at 14.8 metres round in 2011. It stands in the public reserve beside the campground, and there is no charge to see it.",
+  "question_context": "The figures come from the sign at the tree, which says surveyors took them in 2011. The crown is roughly twice as wide as the tree is high, so walk around it to get the measure of it.\n\nAn older book on the great trees of New Zealand, from 1984, already counted it among the ten finest exotic trees in the country and gave it more than 14 metres round. The reserve it stands in was first set aside in 1897 and covers 1.3 hectares.\n\nSurveyors measured this fig in 2011 and found a trunk 14.8 metres round and a crown 51 metres across. It is 25.7 metres high, so the tree is twice as wide as it is tall. The sign beside it calls it one of the largest of its kind in the world, and says it is believed to have been planted before 1840. It is a Moreton Bay fig, an Australian species.",
+  "faq": [
+    {
+      "q": "How big is the fig tree at Pahi?",
+      "a": "Surveyors measured it in 2011 at 14.8 metres round and 25.7 metres high, with a crown 51 metres across."
+    },
+    {
+      "q": "Is it free to visit the Pahi fig?",
+      "a": "Yes. It stands in the public reserve next to the Pahi campground."
+    }
+  ],
+  "trees": [
+    {
+      "id": "phi_001",
+      "name": "The Great Fig of Pahi",
+      "species": "Moreton Bay Fig (Ficus macrophylla)",
+      "age_estimate": "planted before 1840, by the sign at the tree",
+      "age_basis": "source",
+      "girth_cm": 1480,
+      "height_m": 25.7,
+      "location": {
+        "address": "Pahi Reserve and Campground, Pahi",
+        "latitude": -36.15752,
+        "longitude": 174.22893,
+        "neighbourhood": "Pahi"
+      },
+      "story": "Surveyors measured this fig in 2011 and found a trunk 14.8 metres round and a crown 51 metres across. It is 25.7 metres high, so the tree is twice as wide as it is tall. The sign beside it calls it one of the largest of its kind in the world, and says it is believed to have been planted before 1840. It is a Moreton Bay fig, an Australian species.",
+      "how_to_recognise": "You can recognise it by the crown, 51 metres across, over a trunk 14.8 metres round, with a sign that gives both figures. It stands in the public reserve at Pahi, beside the campground.",
+      "verified_sources": [
+        "https://en.wikipedia.org/wiki/Pahi,_New_Zealand",
+        "https://www.inaturalist.org/observations/16987970",
+        "https://www.inaturalist.org/observations/67386629",
+        "The sign at the tree, photographed in https://www.inaturalist.org/observations/16987970"
+      ],
+      "access": "Free. It stands in the public reserve at Pahi, beside the campground.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "iNaturalist GPS fix",
+        "ref": "67386629 (2021-01-01, acc 19 m) at -36.1575221,174.2289259 and 16987970 (2018-09-28, acc 68 m) at -36.1573861,174.2286465, about 25 m apart",
+        "date": "2021-01-01"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "WHAT IT IS: one of the largest Moreton Bay figs of the species anywhere, 'girth of over 14 metres' (Wikipedia, citing Burstall and Sale 1984, Great Trees of New Zealand, p. 39; the 1984 date makes the figure 40+ years old), and 'one of the ten finest exotic trees in New Zealand'. iNaturalist 16987970 description (cc0): 'Supposedly one of the largest specimens known; certainly large for NZ.' NOT RECORDED: height, spread and age; search summaries give three differing sets of height and spread (1984, 1996, undated travel page) and a planting year of about 1850 but none was seen on a fetched page. Wikipedia's coordinates are for the settlement, not the tree. The tree-register page is off limits and was not opened. PIN: guess replaced by two agreeing iNat fixes (2018 and 2021); no OSM node found (Overpass servers unavailable). Alive: last observation 2021-01-01, over five years old, so FLAGGED thin. SIGN AT THE TREE (read from the 2018 photograph, outranks Wikipedia): 'one of the largest trees of its kind in the world', 'believed to have been planted before 1840', 'one of the finest exotic trees in New Zealand'; public reserve first designated 1897, 1.3 hectares; measured in 2011 by surveyors: height 25.7 m, girth 14.8 m, spread 51 m.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Pahi_Moreton_Bay_fig.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Mike Dickison (@adzebill), via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Pahi_Moreton_Bay_fig.jpg",
+        "status": "approved",
+        "width": 4005,
+        "height": 1694,
+        "taken_month": 9,
+        "taken_month_basis": "the file page date, 2018-09-28"
+      }
+    }
+  ]
+}

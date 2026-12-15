@@ -237,6 +237,158 @@
    "agreed": null
   },
   {
+   "id": "lead:a039e7c5-9e41-494e-80c0-34a237f0fa79",
+   "seen": "2026-12-15",
+   "kind": "a tree we do not map",
+   "tree": "London Plane in Bradford-On-Avon",
+   "city": null,
+   "species": "London Plane",
+   "photo": "p_b8a9f9498ee0e37cb3d2b9f3/A039E7C5-9E41-494E-80C0-34A237F0FA79.jpg",
+   "reader_note": "• Garden origins (1749): According to the Bradford on Avon Museum, the land for Westbury Garden was bought in 1749 by local clothier Matthew Smith as a private garden for Westbury House. The tree cannot be older than the formal garden's creation in the mid-to-late 18th century.",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about London Plane"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the whole bare London plane on the river wall of Westbury Garden by the Town Bridge, many great stems over the Avon; plainly special. GPS from the photo, so confirmed. Live as bradford-on-avon/bfa_001 with its second photo in the gallery; the reader's 150 to 250 years stated as theirs.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:6d17334b-380d-44ce-a518-1ee44a4f8c57",
+   "seen": "2026-12-15",
+   "kind": "a tree we do not map",
+   "tree": "Oak",
+   "city": null,
+   "species": "Oak",
+   "photo": "p_68a7b540c898738431d0e42e/6D17334B-380D-44CE-A518-1EE44A4F8C57.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 700,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Oak"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a massive burred hollow oak in the woods of Fishpool Valley, Croft Castle; plainly special. Hand-placed pin, so approximate. Live as yarpole/yrp_001; the reader's 7 m girth stated as theirs, species left as Quercus sp. Children in the frame, so marked people_subject and kept off the feed.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:7f2e1555-bd1c-427f-bd62-f935e0f26870",
+   "seen": "2026-12-15",
+   "kind": "a tree sent from the app with a photograph",
+   "tree": "7F2E1555-BD1C-427F-BD62-F935E0F26870",
+   "city": "Copenhagen",
+   "species": null,
+   "photo": "out/sightings/7f2e1555-bd1c-427f-bd62-f935e0f26870.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "verdict": "publish",
+   "reason": "Photograph viewed: two big bare trees at the edge of a wood over a frosted meadow. Live as copenhagen/cop_064.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "tip:2549",
+   "seen": "2026-12-15",
+   "kind": "a tree sent from the app with a photograph",
+   "tree": "7F2E1555-BD1C-427F-BD62-F935E0F26870",
+   "city": "Copenhagen",
+   "species": null,
+   "photo": "out/sightings/7f2e1555-bd1c-427f-bd62-f935e0f26870.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "verdict": "publish",
+   "reason": "Photograph viewed: two big bare trees at the edge of a wood over a frosted meadow, location from the photograph itself. Live as copenhagen/cop_064, species unknown, pin confirmed.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:250352cb-0989-4b19-aaed-fad29c3376d9",
+   "seen": "2026-12-15",
+   "kind": "photo of a tree we map",
+   "tree": "The Chartwell Sequoia",
+   "city": "Westerham",
+   "species": "Giant Sequoia (Sequoiadendron giganteum)",
+   "photo": "out/sightings/250352cb-0989-4b19-aaed-fad29c3376d9.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 16,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Giant Sequoia (Sequoiadendron giganteum)"
+   },
+   "verdict": "publish",
+   "reason": "Looked at: the Chartwell sequoia's lower trunk with a visitor hugging it, GPS 16 m from our pin; posed, so in the gallery behind the lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:af9cdf5a-452d-4900-b426-6469df955dce",
+   "seen": "2026-12-15",
+   "kind": "photo of a tree we map",
+   "tree": "The Chartwell Sequoia",
+   "city": "Westerham",
+   "species": "Giant Sequoia (Sequoiadendron giganteum)",
+   "photo": "out/sightings/af9cdf5a-452d-4900-b426-6469df955dce.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 8,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Giant Sequoia (Sequoiadendron giganteum)"
+   },
+   "verdict": "publish",
+   "reason": "Looked at: looking up the Chartwell sequoia's red trunk to its crown with a visitor in front, GPS 8 m from our pin; posed, so in the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:2b546a34-8cea-4eb6-b337-2ebbd9be3c3c",
+   "seen": "2026-12-15",
+   "kind": "photo of a tree we map",
+   "tree": "The Chartwell Sequoia",
+   "city": "Westerham",
+   "species": "Giant Sequoia (Sequoiadendron giganteum)",
+   "photo": "out/sightings/2b546a34-8cea-4eb6-b337-2ebbd9be3c3c.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 8,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Giant Sequoia (Sequoiadendron giganteum)"
+   },
+   "verdict": "publish",
+   "reason": "Looked at: the Chartwell sequoia's trunk and crown at dusk, GPS 8 m from our pin; this trunk, dimmer than the autumn lead, so in the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:10dea691-432d-4aff-a748-0eb2ab9ca6e9",
    "seen": "2026-12-14",
    "kind": "a tree we do not map",

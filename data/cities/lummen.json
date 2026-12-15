@@ -2,7 +2,7 @@
   "city": "Lummen",
   "country": "Belgium",
   "status": "needs_curation",
-  "intro": "Lummen is a municipality in Belgian Limburg, between Hasselt and Diest. In the hamlet of Mellaar, on a small wooded plot north of the Dikke Eikstraat, stands the Duizendjarige Eik, a hollow pedunculate oak the Flemish heritage inventory records as an old court tree. Local history ties it to a witch trial of 1614, and two old oaks beside it are called its son and grandson. A reader sent us its photographs in its autumn colour.",
+  "intro": "Lummen is a municipality in Belgian Limburg, between Hasselt and Diest. In the hamlet of Mellaar, on a small wooded plot north of the Dikke Eikstraat, stands the Duizendjarige Eik, a hollow pedunculate oak the Flemish heritage inventory records as an old court tree. Local history ties it to a witch trial of 1614, and two old oaks beside it are called its son and grandson. A visitor sent us its photographs in its autumn colour.",
   "meta_description": "The Thousand-Year Oak of Lummen, Belgium: a hollow pedunculate oak, an old court tree linked to a witch trial of 1614, and where to find it.",
   "hero_tree_id": "lum_001",
   "oldest_tree_id": "lum_001",
@@ -16,11 +16,11 @@
     },
     {
       "q": "How old is the Thousand-Year Oak of Lummen?",
-      "a": "Nobody knows. The name says a thousand years and the reader who sent it agrees, but the Flemish heritage inventory says its age is disputed. Its hollow core means the rings that would tell are gone."
+      "a": "Nobody knows. The name says a thousand years and the visitor who sent it agrees, but the Flemish heritage inventory says its age is disputed. Its hollow core means the rings that would tell are gone."
     },
     {
       "q": "How big is the Thousand-Year Oak of Lummen?",
-      "a": "The Flemish heritage inventory measured it in 2007 at 657 centimetres round at 150 centimetres up, 21 metres tall, with a crown 27 metres across. A reader measured 671 centimetres in 2026."
+      "a": "The Flemish heritage inventory measured it in 2007 at 657 centimetres round at 150 centimetres up, 21 metres tall, with a crown 27 metres across. A visitor measured 671 centimetres in 2026."
     }
   ],
   "trees": [
@@ -28,7 +28,7 @@
       "id": "lum_001",
       "name": "The Thousand-Year Oak of Lummen",
       "species": "Pedunculate Oak (Quercus robur)",
-      "age_estimate": "about 1,000 years by a reader's estimate and by its name; the Flemish heritage inventory calls its age disputed",
+      "age_estimate": "about 1,000 years by a visitor's estimate and by its name; the Flemish heritage inventory calls its age disputed",
       "age_min": null,
       "age_max": null,
       "age_basis": "source",
@@ -38,7 +38,7 @@
         "longitude": 5.162325,
         "neighbourhood": "Mellaar"
       },
-      "story": "In 1614, at a great oak in the hamlet of Mellaar, Odilia Sraets of Linkhout and her daughter Lynke were tried as witches. That is the story Lummen tells of this pedunculate oak, and a reader who stood beside it this November sent us the photographs.\n\nThe Flemish heritage inventory knows it as the Duizendjarige Eik, the Thousand-Year Oak, a tree said to have served as a court tree since Carolingian times, though it adds that its age is disputed. Local history, gathered on the Dutch Wikipedia page, says a priest of Berbroek declared in 1609 that he had seen someone beheaded at the thick oak, and that old land maps call the spot Het Verbrand, the burnt place. In 1967 a farmer set fire to the tree twice, and twice the fire was put out.\n\nThe core has rotted away. In the reader's photograph the trunk stands split open at the front to grey, weathered wood, yet the crown above it is still copper with leaves. The inventory measured it in 2007 at 657 centimetres round and 21 metres tall; the reader makes it 671 centimetres and gives it about a thousand years.\n\nThe municipality bought the ground in 1973 and in 2000 planted a millennium wood of 120 young oaks around it. Two old oaks nearby are known as its son and its grandson.",
+      "story": "In 1614 Odilia Sraets of Linkhout and her daughter Lynke were tried as witches at this oak, the story in Lummen goes. A farmer set fire to it twice in 1967, and twice the fire was put out. It is known as the Duizendjarige Eik, the Thousand-Year Oak, though the Flemish heritage inventory calls its age disputed. It measured 657 centimetres round in 2007. Two old oaks nearby are known as its son and its grandson.",
       "how_to_recognise": "A broad, hollow oak standing alone inside a ring of chestnut paling, its trunk split open at the front to grey weathered wood, with a short wooden boardwalk running to its foot and a small nest box on the trunk.",
       "verified_sources": [
         "https://inventaris.onroerenderfgoed.be/erfgoedobjecten/130818 (Flemish heritage inventory: Duizendjarige eik, Quercus robur, Dikke Eikstraat, Lummen; said to have been a court tree since Carolingian times; measured 2007-09-14 at 657 cm girth at 150 cm, 21 m tall, crown 27 m)",

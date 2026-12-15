@@ -2465,7 +2465,7 @@
       "id": "lon_050",
       "name": "The Bruce Castle Oak",
       "species": "Sessile Oak (Quercus petraea)",
-      "age_estimate": "about 450 to 500 years, by the council's and a reader's estimates",
+      "age_estimate": "about 450 to 500 years, by the council's and a visitor's estimates",
       "age_min": 450,
       "age_max": 500,
       "age_basis": "source",
@@ -2475,7 +2475,7 @@
         "longitude": -0.0727916666666667,
         "neighbourhood": "Tottenham, North London"
       },
-      "story": "Tottenham's oldest oak has had a hard few years. In November 2021 someone lit fires against its trunk three times in one week, and the council fenced it off while the Friends of Bruce Castle Park said it was already in a fragile state. Haringey Council believes the tree is about 500 years old, and in 2018 it came second in the Woodland Trust's England Tree of the Year.\n\nIt stands on the northern side of Bruce Castle Park, the green round the old manor house that is now Haringey's museum. The reader who sent us its photographs calls it the oldest oak in Tottenham and puts it at more than 450 years, and a local walk in 2023 said at least 450. Those are estimates from its character, not a ring count.\n\nTheir photographs show why people fight for it. The trunk is short and stout, and the great limbs leave it almost sideways, running out so long and so low that timber props now hold them up. In winter the whole crooked frame shows against the sky; in May it closes into one wide, low dome over a ring of wood chip. It is free to see, in a park open every day.",
+      "story": "Tottenham's oldest oak came second in England's Tree of the Year in 2018. In November 2021 somebody lit fires against its trunk three times in one week, and the council fenced it off. Haringey Council believes it is about 500 years old. It stands on the northern side of Bruce Castle Park, with props under its long, low limbs.",
       "how_to_recognise": "A short, stout oak whose huge low limbs reach out sideways and rest on timber props, inside a ring of wood chip on the northern side of Bruce Castle Park.",
       "verified_sources": [
         "https://www.haringey.gov.uk/leisure-parks-culture/parks-greenspaces/parks-facilities-haringey/bruce-castle-park",
@@ -2534,7 +2534,7 @@
       "id": "lon_051",
       "name": "The Master Oak",
       "species": "Pedunculate Oak (Quercus robur)",
-      "age_estimate": "at least 350 years by a local account, about 450 by a reader's estimate; legend says an acorn under Henry VIII",
+      "age_estimate": "at least 350 years by a local account, about 450 by a visitor's estimate; legend says an acorn under Henry VIII",
       "age_min": 350,
       "age_max": null,
       "age_basis": "source",
@@ -2544,7 +2544,7 @@
         "longitude": -0.332716,
         "neighbourhood": "Stanmore, Harrow"
       },
-      "story": "Two local writers call this the oldest tree in old Middlesex, and the board the Friends of Bentley Priory Nature Reserve put up beside it in 2014 says the same, adding that Henry VIII was very likely king when it was a tiny acorn. Nobody has counted its rings, and the board itself opens with \"Nobody knows the age of this ancient oak\". One of those writers says it is certainly 350 years old and may be much older, and the county's crown has a rival in the Minchenden Oak in Southgate, so take the title as Stanmore's claim rather than a settled fact.\n\nWhat has been measured is its girth. The Woodland Trust's Ancient Tree Inventory records the trunk at 7.28 metres round, taken at 0.9 metres above the ground, and lists it as an ancient pedunculate oak and a tree of national special interest. The board reads its shape as a pollard, cut back when young, probably for firewood. It also offers a theory that several acorns from a squirrel's forgotten stash grew together into this one great tree.\n\nIt stands in Bentley Priory Nature Reserve on the Stanmore side of Harrow, inside a ring of iron railings close to Summerhouse Lake. The same board says Walter Scott wrote his poem Marmion in 1807 in a summerhouse that once stood on the island in the lake, about seventy-five metres away.",
+      "story": "The board beside this oak calls it the oldest tree in old Middlesex and says Henry VIII was very likely king when it was an acorn. It also says: \"Nobody knows the age of this ancient oak\". The Woodland Trust's inventory records it at 7.28 metres round. It stands in Bentley Priory Nature Reserve in Stanmore, inside iron railings close to Summerhouse Lake, where Walter Scott is said to have written Marmion in 1807.",
       "how_to_recognise": "A huge pedunculate oak more than seven metres round, inside a ring of black iron railings near Summerhouse Lake in Bentley Priory Nature Reserve, with a board titled The Master Oak beside it.",
       "verified_sources": [
         "https://ati.woodlandtrust.org.uk/tree-search/tree?treeid=12849",
@@ -2636,7 +2636,7 @@
         "longitude": -0.17213,
         "neighbourhood": "Hampstead"
       },
-      "story": "The base of this beech has rotted into a hollow so wide that, by the count of the volunteers who care for the Heath, fifteen people once fitted inside it at the same time. It is the Hollow Beech, which Heath Hands calls perhaps the most famous tree on Hampstead Heath, hailed as the Queen of the Woods and as one of the Great Trees of London.\n\nBacteria and fungi did the work over roughly a century. Old beeches age like this. The bark stays smooth and grey while the heartwood rots away, the base opens up, and the tree carries on as a living shell. From the right angle you can see straight through the trunk. Above the hollow it still rises fluted and buttressed into a fan of heavy limbs, gold in autumn and bare against the sky in winter.\n\nSo many visitors crowded round it that their feet packed the soil over its roots, and a low rope fence now keeps people at a respectful distance. A reader sent it to us with three words: \"Amazing gnarley trunk\".\n\nIt stands in the woodland near the Vale of Health. Look for the hollow at the foot and the rope fence around it. The Heath is free and open every day. We have no age or measurement for it; if you have put a tape round it, tell us.",
+      "story": "Fifteen people once fitted inside this beech at the same time, by the count of the volunteers who care for the Heath. Bacteria and fungi hollowed it out over roughly a century, and it lives on as a shell. So many people came that their feet packed the soil over its roots, and a low rope fence now keeps everybody at a distance. It stands in the woodland near the Vale of Health.",
       "how_to_recognise": "A veteran beech in woodland on Hampstead Heath with a large dark hollow split open at its base, a fluted grey trunk and a low rope fence around it.",
       "verified_sources": [
         "A reader's photograph through the app, 2026-11-15, with a GPS fix standing at the tree",
@@ -2714,7 +2714,7 @@
         "longitude": 0.00456388333333333,
         "neighbourhood": "Greenwich Park"
       },
-      "story": "A reader sent this sweet chestnut from Greenwich Park with an age of 360 years, and its twisted, split trunk in low autumn sun explains the interest. The trunk spirals and opens into a hollow, with a rounded crown of gold leaves above it, standing beside a tarmac path on open grass.\n\nThe reader tells how Charles II, after taking the throne in 1660, set out a grand plan for the park and planted formal avenues of trees in the French style, and that many of those trees still stand. Sweet chestnut was a common choice for such avenues in the park, but we have no record naming this individual tree as one of them, and the 360 years is the reader's estimate rather than a count. A 360-year-old tree would date from about the 1660s, which fits the story but does not prove it.\n\nGreenwich Park is a Royal Park, open daily and free to enter. The tree stands beside a path in the open, so it is easy to find and to walk round. If you know more about its planting, tell us on this page.",
+      "story": "In the 1660s Charles II had hundreds of trees planted in formal avenues across Greenwich Park, in the French style he admired. Sweet chestnut was a common choice, and this one may be among them. Its twisted trunk opens into a hollow. It stands in the open beside a path.",
       "how_to_recognise": "A twisted, hollowed chestnut trunk with a broad rounded crown, beside a tarmac path on open grass.",
       "verified_sources": [
         "A reader's photograph and note through the app, 2026-11-15, GPS fix at the tree"
@@ -2791,7 +2791,7 @@
       },
       "how_to_recognise": "In a fenced garden bed: a low, leaning mulberry whose trunk is covered in knobbly burrs, a wooden post standing beside it and a woven hazel hurdle behind.",
       "access": "Free, in Morden Hall Park (National Trust), open daily. The tree stands behind a low protective fence; see it from outside.",
-      "story": "\"Described as a veteran, with a protective fence,\" wrote the reader who sent us this black mulberry from Morden Hall Park.\n\nMorden Hall Park is the old estate on the River Wandle in south London, now a National Trust park of meadows, waterways and gardens, and this tree stands in a fenced bed inside it. The photograph shows why someone thought it worth a fence. The trunk leans hard to one side and is swollen all over with burrs, knobbed and lumpy like a sack of stones, and a wooden post stands up beside it. From the top of that crooked trunk the limbs twist out in every direction, some broken short, others running long and bending back towards the light, the way old mulberries grow when they are left to lean and keep going.\n\nBlack mulberries were planted in English gardens for centuries for their dark, staining fruit, and they look ancient long before they are. By a reader's estimate this one is 200 to 300 years old. We do not know its girth yet.\n\nCome in late summer, when the fruit ripens, and look at the burrs from the path.",
+      "story": "An old black mulberry in a fenced bed in Morden Hall Park, the National Trust park on the River Wandle in south London. Its leaning trunk is covered in burrs. Black mulberries were planted in English gardens for centuries for their dark, staining fruit, which ripens in late summer.",
       "verified_sources": [],
       "found_by_reader": {
         "sighting_id": "5e81af24-c36d-4b03-a6ed-92b1030ccca3",
@@ -2822,7 +2822,7 @@
         "note": "Photographed by a reader and sent to Ancient Trees (2026-11-17, through the app); viewed and approved on 2026-11-17: the whole leaning tree in a fenced garden bed, its trunk swollen with burrs and propped by a wooden post, bare autumn crown, a woven hazel hurdle and chestnut paling behind, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
         "season_seen": "bare"
       },
-      "age_estimate": "200 to 300 years, by a reader's estimate",
+      "age_estimate": "200 to 300 years, by a visitor's estimate",
       "age_min": 200,
       "age_max": 300,
       "age_basis": "source"
@@ -2840,7 +2840,7 @@
       "how_to_recognise": "Behind low black railings beside a path: a single dark, ridged trunk rising from a small lawn, a white house with an arched door on one side and a high brick wall on the other, and a crown that turns all gold in autumn.",
       "access": "Seen from the public path and pavement beside its railings; the lawn it stands on is fenced off.",
       "verified_sources": [],
-      "story": "A reader walking through Greenwich in November sent us this ginkgo, photographed from the path at its railings a few streets west of Greenwich Park, on a day when the whole crown had turned gold.\n\nIt is a big tree for a ginkgo in London. A single stout trunk, dark and ridged, rises from a lawn behind low black railings and divides into a tangle of limbs, and the crown above spreads wider than the white house beside it and climbs well clear of the brick walls around. In autumn every fan-shaped leaf turns the same butter yellow, and in the reader's photograph the grass beneath is already carpeted with them while the tree still holds the rest against a clear blue sky.\n\nGinkgos are known for letting their leaves go in a rush once they have turned, so the gold does not last long. We do not yet know who planted this one, or when, or how thick its trunk is. If you know its story, tell us here and we will add it.\n\nCome in late autumn and stand at the railings on the path side, where the low sun comes through the crown.",
+      "story": "A ginkgo a few streets west of Greenwich Park, on a lawn behind low railings beside a path. Ginkgos turn gold in late autumn and then drop their leaves in a rush, so the colour does not last long.",
       "found_by_reader": {
         "sighting_id": "c5a932e5-ab17-4e42-aa7b-e9367c26cb4f",
         "date": "2026-11-23"
@@ -2892,7 +2892,7 @@
       "id": "lon_056",
       "name": "The Pine Tree Way Mulberry",
       "species": "Black Mulberry (Morus nigra)",
-      "age_estimate": "about 150 years; about 160 by a reader's estimate",
+      "age_estimate": "about 150 years; about 160 by a visitor's estimate",
       "age_min": null,
       "age_max": null,
       "age_basis": "source",
@@ -2902,7 +2902,7 @@
         "longitude": -0.0156979967303101,
         "neighbourhood": "Lewisham"
       },
-      "story": "\"Thought to have been on the site of a Victorian boy's school. Still fruits heavily every year,\" wrote the reader who sent us this black mulberry from the corner of Pine Tree Way in Lewisham, close to the station.\n\nThe street name is a joke the tree has outlived. Pine Tree Way belongs to the River Mill housing finished in 2007, which replaced a 1960s estate, which in turn was built over Victorian ground. Morus Londinium, the project mapping London's mulberries, found a boys' school of the 1860s on this spot and thinks the tree was planted in its playground, which would make it about 150 years old; the reader puts it at around 160. The project lists it as heritage and notable, about nine metres tall and 126 centimetres round.\n\nWhat the photograph shows is a mulberry that has had a hard and interesting life. Its short, crooked trunk, hung with ivy, splits into great snaking limbs, one of them bending out almost flat before turning up, and all of it now stands inside a low brick bed with the street sign planted in front. Each redevelopment built around it instead of through it.\n\nCome in late summer, when the fruit falls dark red on the paving.",
+      "story": "This mulberry probably stood in the playground of a boys' school of the 1860s. A 1960s estate replaced the Victorian streets, and the present housing replaced the estate in 2007; each time they built around the tree. The Morus Londinium project puts it at about 150 years and lists it as heritage, about nine metres tall. It stands on the corner of Pine Tree Way in Lewisham, close to the station.",
       "verified_sources": [
         "https://www.moruslondinium.org/map/pine-tree-way-lewisham/ (Morus Londinium, London Mulberries: black mulberry on Pine Tree Way, Lewisham, on the site of a school building on the 1894 OS map; street access; heritage and notable; height 9 m, girth 126 cm)",
         "https://moruslondinium.org/research/not-a-pine-tree (Morus Londinium research note, 2016: the Elmira Street / Pine Tree Way mulberry, more than 50 years old, on the corner of Pine Tree Way in the River Mill development of 2007; a Victorian boys' school of the 1860s on the site, the tree probably planted in its playground, about 150 years old)",
@@ -2944,7 +2944,7 @@
       "id": "lon_057",
       "name": "The Yews by Summerhouse Lake",
       "species": "European Yew (Taxus baccata)",
-      "age_estimate": "about 250 years, by a reader's estimate",
+      "age_estimate": "about 250 years, by a visitor's estimate",
       "age_min": null,
       "age_max": null,
       "age_basis": "source",
@@ -2956,7 +2956,7 @@
       },
       "how_to_recognise": "Three dark yews leaning together over the path that curves round Summerhouse Lake, a low brick wall beside it; one red trunk leans almost sideways across the path, and a small metal tag stamped 0021 is nailed into the bark.",
       "access": "Free, on footpaths in Bentley Priory Nature Reserve.",
-      "story": "\"One of three yew trees by Bentley Priory Summerhouse Lake,\" wrote the reader who sent us this tree from the nature reserve on the Stanmore side of Harrow, and the photograph shows all three, leaning together over the path that curves round the water.\n\nThey are European yews, dark and evergreen in a wood that is bare by December. One trunk sets off almost sideways, red-brown and polished by weather, and props its crown across the path before turning upwards; another twists and forks a little above the ground into limbs that wander out over the slope. A low brick wall runs beside the path at their feet. On one trunk a small round metal tag is nailed into the bark, stamped 0021, the kind of number a tree survey leaves behind.\n\nThe reader puts this yew at about 250 years old and its trunk at about 150 centimetres round. Those figures are theirs; we have not seen a measurement or a record of who planted the three.\n\nThe reserve's most famous tree, the Master Oak, stands about a hundred metres away inside its iron railings, so the two make one short walk. Come in winter, when the yews are the only green along the lake.",
+      "story": "Three yews lean over the path by Summerhouse Lake in Bentley Priory Nature Reserve, on the Stanmore side of Harrow. The reserve's most famous tree, the Master Oak, stands about a hundred metres away.",
       "verified_sources": [],
       "found_by_reader": {
         "sighting_id": "7dfcce1e-c915-4665-904a-437ae50a19e3",
@@ -3091,7 +3091,7 @@
       },
       "how_to_recognise": "By the road at Hadley Common: a huge cedar behind a clipped yew hedge and a brick wall, its long low limbs resting on timber posts, one mossy limb looping down almost to the hedge, a row of white posts and chains along the verge in front.",
       "access": "Seen from the road and its verge at Hadley Common, at all hours. The tree stands in private grounds behind a hedge; look from the road.",
-      "story": "The lowest limbs of this cedar kept growing outwards until their own weight bent them towards the ground, and timber posts now take the load. One of them swoops down almost to the hedge and loops back up. The tree towers over a red-brick house on the edge of Hadley Common, in Barnet. It stands in private grounds, but you can see it well from the road.",
+      "story": "A cedar on the edge of Hadley Common in Barnet, with timber posts under its lowest limbs to carry the weight. It stands in private grounds, but you can see it well from the road.",
       "verified_sources": [],
       "found_by_reader": {
         "sighting_id": "f5ad3167-1b81-4a1b-af0d-ce40d41c983e",
@@ -3140,7 +3140,7 @@
       "id": "lon_059",
       "name": "The Second Propped Cedar of Hadley Common",
       "species": "Cedar (Cedrus sp.)",
-      "age_estimate": "about 250 years, by a reader's estimate",
+      "age_estimate": "about 250 years, by a visitor's estimate",
       "age_min": null,
       "age_max": null,
       "age_basis": "source",
@@ -3152,7 +3152,7 @@
       },
       "how_to_recognise": "By the road at Hadley Common, a short walk from the other propped cedar: a big cedar behind a long clipped yew hedge, one heavy limb leaning low towards the hedge, its outer limbs on timber posts, a red-brick house behind it.",
       "access": "Seen from the path along the road at Hadley Common, at all hours. The tree stands in private grounds behind a hedge; look from the path.",
-      "story": "\"Another Propped Cedar,\" the reader called it. They had already sent us the propped cedar on Hadley Common, on the northern edge of Barnet, then walked on along the road and found a second one a few dozen metres away.\n\nIt stands behind a long clipped yew hedge on the lawn of a red-brick house, and it is every bit as big as its neighbour. A dark, deeply ridged trunk rises into a crown of flat, layered sprays of blue-green needles, the shape a cedar takes when nothing crowds it. Low on the road side one great limb leaves the trunk at a lean and swings out towards the hedge, and further limbs reach so far over the lawn that timber posts have been set under them to carry the weight. Beside it stands another old cedar, so from the verge the two read almost as one dark wall of green.\n\nThe reader puts it at about 250 years old and its trunk at 500 centimetres round. Those figures are theirs; we have no measurement or planting record of our own. Whether it is a cedar of Lebanon or an Atlas cedar, we would like a reader to tell us.\n\nThe grounds are private, but the hedge is low enough to see over. Walk the path along the road past the white posts and chains and look for the leaning limb.",
+      "story": "A cedar behind a clipped yew hedge on Hadley Common, on the northern edge of Barnet, with timber posts under its long limbs. A few dozen metres away stands another propped cedar. A visitor puts this one at five metres round. The grounds are private; you can see it over the hedge from the path.",
       "verified_sources": [],
       "found_by_reader": {
         "sighting_id": "494b1c18-fc82-44a4-92f2-1ede76f1c7b0",

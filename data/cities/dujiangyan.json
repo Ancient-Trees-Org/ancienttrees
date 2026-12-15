@@ -2,8 +2,8 @@
   "city": "Dujiangyan",
   "country": "China",
   "status": "needs_curation",
-  "intro": "Dujiangyan is the old town at the foot of the mountains west of Chengdu in Sichuan. In temple grounds in its Guankou district stands a broad ginkgo hung with moss and ferns, which a reader photographed and sent to us, giving it 1,300 years. A sign on its fence mentions the 1986 television Journey to the West; we would like to know what it says.",
-  "meta_description": "A mossy old temple ginkgo in Dujiangyan, Sichuan, sent by a reader who puts it at 1,300 years: where it stands and what we know.",
+  "intro": "Dujiangyan is the old town at the foot of the mountains west of Chengdu in Sichuan. In temple grounds in its Guankou district stands a broad ginkgo hung with moss and ferns, which a visitor photographed and sent to us, giving it 1,300 years. A sign on its fence mentions the 1986 television Journey to the West; we would like to know what it says.",
+  "meta_description": "A mossy old temple ginkgo in Dujiangyan, Sichuan, sent by a visitor who puts it at 1,300 years: where it stands and what we know.",
   "hero_tree_id": "djy_001",
   "oldest_tree_id": "djy_001",
   "trees": [
@@ -11,7 +11,7 @@
       "id": "djy_001",
       "name": "The Temple Ginkgo of Dujiangyan",
       "species": "Ginkgo (Ginkgo biloba)",
-      "age_estimate": "about 1,300 years, by a reader's estimate",
+      "age_estimate": "about 1,300 years, by a visitor's estimate",
       "age_min": null,
       "age_max": null,
       "location": {
@@ -21,8 +21,8 @@
         "neighbourhood": "Guankou"
       },
       "how_to_recognise": "Behind a wooden picket fence and a carved stone balustrade: a broad ginkgo with dark, mossy bark and ferns growing along its limbs, a carved stone dragon pillar beside the paving and a small sign with a QR code on the fence.",
-      "access": "In temple grounds in Guankou, Dujiangyan, where the reader walked up to the fence. We have not confirmed the opening hours or whether a ticket is needed; a fence keeps visitors off the roots.",
-      "story": "A reader sent us this ginkgo from temple grounds in Dujiangyan, the old town at the foot of the mountains west of Chengdu, with a single figure: 1,300 years old. They placed the pin themselves and have since told us it is a guess.\n\nThe photograph shows why someone would believe it. The tree stands behind a wooden picket fence and a carved stone balustrade, and its trunk is dark and shaggy with moss. Ferns have rooted along its limbs, and the branches reach so far out over the paving that a visitor standing well beyond the fence is still under the crown, as one is in the picture, head tipped back to look up. A stone pillar carved with a coiling dragon stands beside the path.\n\nA small sign on the fence, in Chinese, mentions the 1986 television Journey to the West and seems to ask where its ginseng-fruit tree is. We have not found which story the sign tells about this ginkgo. The reader believes this is the Zhang Song ginkgo of Lidui Park, named, they say, after an official of the Three Kingdoms era. A Sichuan newspaper places that ginkgo in Lidui Park, moved there in 1957; we have not confirmed that it is the same tree. If you can read the sign, or know where the tree stands exactly, tell us here; the 1,300 years are the reader's figure for now.\n\nCome in late autumn, when a ginkgo's fan-shaped leaves turn butter yellow.",
+      "access": "In temple grounds in Guankou, Dujiangyan, where the visitor walked up to the fence. We have not confirmed the opening hours or whether a ticket is needed; a fence keeps visitors off the roots.",
+      "story": "A mossy ginkgo behind a wooden fence in temple grounds in Dujiangyan, the old town at the foot of the mountains west of Chengdu. A visitor believes it is the Zhang Song ginkgo, named after an official of the Three Kingdoms era. That tree was moved to Lidui Park in 1957. The leaves turn yellow in late autumn. Our pin is a guess.",
       "verified_sources": [
         "https://cbgc.scol.com.cn/news/451237 (Chuanguan News, Sun Hai, 2020-11-16: the Zhang Song ginkgo stands in Lidui Park in the Dujiangyan scenic area, moved there in 1957 from Sansheng Temple in Chongning; over 1,700 years old by legend. The reader identifies this tree as that one; not confirmed by us)"
       ],
@@ -84,17 +84,17 @@
       ]
     }
   ],
-  "question_meta": "A mossy old temple ginkgo in Dujiangyan, Sichuan, sent by a reader who puts it at 1,300 years: where it stands and what we know.",
-  "question_answer": "The ginkgo stands behind a wooden fence in temple grounds off Gongyuan Road in Guankou, Dujiangyan, west of Chengdu in Sichuan, near the spot the reader who photographed it marked; they say their pin is a guess, so it is approximate.",
-  "question_context": "Dujiangyan is a town at the foot of the mountains west of Chengdu, in China's Sichuan province, and its old centre is Guankou. A reader who visited sent us a photograph of a ginkgo in temple grounds there, with a pin they later told us is a guess, and put the tree at 1,300 years. That figure is theirs; we have no register record or girth yet. The photograph shows a broad old tree behind a wooden picket fence and a carved stone balustrade, its bark dark and mossy, ferns rooted along its limbs, and branches reaching so far over the paving that a visitor beyond the fence still stands beneath the crown. A carved stone dragon pillar stands by the path, and a small sign on the fence, in Chinese, mentions the 1986 television Journey to the West. If you can read that sign, or know the temple's own account of the tree, tell us on its page. Ginkgo leaves turn yellow in late autumn.",
+  "question_meta": "A mossy old temple ginkgo in Dujiangyan, Sichuan, sent by a visitor who puts it at 1,300 years: where it stands and what we know.",
+  "question_answer": "The ginkgo stands behind a wooden fence in temple grounds off Gongyuan Road in Guankou, Dujiangyan, west of Chengdu in Sichuan, near the spot the visitor who photographed it marked; they say their pin is a guess, so it is approximate.",
+  "question_context": "Dujiangyan is a town at the foot of the mountains west of Chengdu, in China's Sichuan province, and its old centre is Guankou. A visitor who visited sent us a photograph of a ginkgo in temple grounds there, with a pin they later told us is a guess, and put the tree at 1,300 years. That figure is theirs; we have no register record or girth yet. The photograph shows a broad old tree behind a wooden picket fence and a carved stone balustrade, its bark dark and mossy, ferns rooted along its limbs, and branches reaching so far over the paving that a visitor beyond the fence still stands beneath the crown. A carved stone dragon pillar stands by the path, and a small sign on the fence, in Chinese, mentions the 1986 television Journey to the West. If you can read that sign, or know the temple's own account of the tree, tell us on its page. Ginkgo leaves turn yellow in late autumn.",
   "faq": [
     {
       "q": "Where is the temple ginkgo in Dujiangyan?",
-      "a": "In temple grounds off Gongyuan Road in Guankou, the old centre of Dujiangyan, west of Chengdu in Sichuan. The pin is approximate: the reader who photographed it placed it and says it is a guess."
+      "a": "In temple grounds off Gongyuan Road in Guankou, the old centre of Dujiangyan, west of Chengdu in Sichuan. The pin is approximate: the visitor who photographed it placed it and says it is a guess."
     },
     {
       "q": "How old is it?",
-      "a": "About 1,300 years by the estimate of the reader who sent it. We have not yet found a record that dates it."
+      "a": "About 1,300 years by the estimate of the visitor who sent it. We have not yet found a record that dates it."
     },
     {
       "q": "When is the best time to see it?",
