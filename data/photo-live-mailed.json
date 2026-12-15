@@ -963,27 +963,8 @@
    ]
   },
   "p_4a3e8be0cafb822ba00b39d3": {
-   "last": "2026-12-08",
-   "pending": [
-    {
-     "sighting_id": "33839a6b-fb3e-433c-8569-aad9237e2d00",
-     "tree_id": "per_003",
-     "tree_name": "Port Jackson Fig, The Cloisters",
-     "city": "Perth",
-     "city_slug": "perth",
-     "display_name": null,
-     "live": "2026-12-09"
-    },
-    {
-     "sighting_id": "f8d89890-f3da-4d8f-a206-c2921087a558",
-     "tree_id": "per_004",
-     "tree_name": "The Proclamation Tree",
-     "city": "Perth",
-     "city_slug": "perth",
-     "display_name": null,
-     "live": "2026-12-12"
-    }
-   ],
+   "last": "2026-12-15",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "ab926a56-7355-4115-aaeb-20715143d5c0",
@@ -1004,6 +985,16 @@
      "sighting_id": "6e645f81-f585-48a5-9553-72f109dd8d95",
      "tree_id": "bne_006",
      "mailed": "2026-12-08"
+    },
+    {
+     "sighting_id": "33839a6b-fb3e-433c-8569-aad9237e2d00",
+     "tree_id": "per_003",
+     "mailed": "2026-12-15"
+    },
+    {
+     "sighting_id": "f8d89890-f3da-4d8f-a206-c2921087a558",
+     "tree_id": "per_004",
+     "mailed": "2026-12-15"
     }
    ]
   },
@@ -3813,27 +3804,8 @@
    ]
   },
   "p_cf6da535e398a2e75a957235": {
-   "last": "2026-12-08",
-   "pending": [
-    {
-     "sighting_id": "6500e18a-9757-4699-bda7-8e0a89063620",
-     "tree_id": "nyc_078",
-     "tree_name": "The Willow Oak of Clove Lake",
-     "city": "New York",
-     "city_slug": "new-york",
-     "display_name": null,
-     "live": "2026-12-13"
-    },
-    {
-     "sighting_id": "6ef6427c-bad9-43f6-ab29-7c159c2f57e9",
-     "tree_id": "nyc_007",
-     "tree_name": "The Clove Lakes Colossus",
-     "city": "New York",
-     "city_slug": "new-york",
-     "display_name": null,
-     "live": "2026-12-13"
-    }
-   ],
+   "last": "2026-12-15",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "5bf6384c-898b-4cdf-bf2e-21142b33b78f",
@@ -3844,6 +3816,16 @@
      "sighting_id": "4142348c-ea47-46d2-9852-4b0142794ea7",
      "tree_id": "nyc_074",
      "mailed": "2026-12-08"
+    },
+    {
+     "sighting_id": "6500e18a-9757-4699-bda7-8e0a89063620",
+     "tree_id": "nyc_078",
+     "mailed": "2026-12-15"
+    },
+    {
+     "sighting_id": "6ef6427c-bad9-43f6-ab29-7c159c2f57e9",
+     "tree_id": "nyc_007",
+     "mailed": "2026-12-15"
     }
    ]
   },
@@ -4294,32 +4276,23 @@
    ]
   },
   "p_2c71763432822329e61d99d4": {
-   "last": "2026-12-08",
-   "pending": [
-    {
-     "sighting_id": "f0cbe9e5-22b6-4b28-8213-2aa7ce938e72",
-     "tree_id": "rgs_001",
-     "tree_name": "Moreton Bay Figs of Donnafugata Castle Park",
-     "city": "Ragusa",
-     "city_slug": "ragusa",
-     "display_name": null,
-     "live": "2026-12-09"
-    },
-    {
-     "sighting_id": "3c77a74b-5f6c-48fb-87a6-801988d59255",
-     "tree_id": "rgs_001",
-     "tree_name": "Moreton Bay Figs of Donnafugata Castle Park",
-     "city": "Ragusa",
-     "city_slug": "ragusa",
-     "display_name": null,
-     "live": "2026-12-09"
-    }
-   ],
+   "last": "2026-12-15",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "c9d82ec2-f9e2-4ab9-9b18-8e9de52a357f",
      "tree_id": "trc_001",
      "mailed": "2026-12-08"
+    },
+    {
+     "sighting_id": "f0cbe9e5-22b6-4b28-8213-2aa7ce938e72",
+     "tree_id": "rgs_001",
+     "mailed": "2026-12-15"
+    },
+    {
+     "sighting_id": "3c77a74b-5f6c-48fb-87a6-801988d59255",
+     "tree_id": "rgs_001",
+     "mailed": "2026-12-15"
     }
    ]
   },
