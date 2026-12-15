@@ -975,9 +975,11 @@ def feedback_html(last_look):
                 groups[2][1].append((when, "", (r.get("why") or "").strip(), "#%s" % r.get("id")))
     else:
         groups[2][1].append(("", "", "no database key on this Mac", ""))
-    parts = ["<h3>Feedback</h3>"]
+    parts, total, fresh_total = [], 0, 0
     for title, items in groups:
         new = sum(1 for it in items if it[0] and it[0].replace(" ", "T") > since[:16])
+        total += sum(1 for it in items if it[0])
+        fresh_total += new
         parts.append('<div class="fb"><p class="fb-head"><b>%s</b> %d%s</p>' % (
             html.escape(title), len(items), (" &middot; %d new" % new) if new else ""))
         for when, stars, text, extra in items:
@@ -987,8 +989,11 @@ def feedback_html(last_look):
                 (" &middot; " + html.escape(extra)) if extra else "", " &middot; new" if fresh else "",
                 html.escape(text).replace("\n", "<br>")))
         parts.append("</div>")
-    return ('<style>.fb{margin:6px 0 14px}.fb-head{margin:10px 0 4px}</style>'
-            '<p class="muted">The last 7 days, every message whole; mail is read apart.</p>' + "".join(parts))
+    # One line that opens, like every other row (Hidde, 2026-12-15: "maak het
+    # feedback kopje ook openklikbaar").
+    return ('<style>.fb{margin:6px 0 14px}.fb-head{margin:10px 0 4px}</style><div class="rows">%s</div>' % _row(
+        "Feedback, last 7 days", "%d%s" % (total, (", %d new" % fresh_total) if fresh_total else ""),
+        inner="".join(parts)))
 
 
 def compose(md, star_html, last_look):
