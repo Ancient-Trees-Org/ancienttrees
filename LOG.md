@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 night run (window 01:13 UTC): nothing to take, nothing shipped
+
+- No trees were added. Rung 1: one reader photo (mel_021) and one unmapped tree (The Wise Old Oak, Tennessee) wait for the reader judge, and `reader_backlog.py` says nothing is late, so the night run left them. The two READY leads are that oak and a Newlands Corner yew tip, which waits for its photograph (the judge's own note). Own research is paused. enrich, `reader_words.py` and `recognise.py --stuck` have nothing to do. pagegaps lists only species and park pages that Google would not see under the strict cut.
+- Rung 2, for a session: the iOS schedule run of 12-14 22:12 failed with 134 passed and 1 failed. `testAppleFailingNamesItsKind` crashed with signal abrt and SignInRuleTests' runner crashed while bootstrapping. That needs the Mac simulator and could not be reproduced on this runner. The live site is behind main (no deploy since 4.5 h ago), and Postbox check and Live sign-in check are over 26 h. `gh workflow run` for deploy, postbox and livecheck returned 403 from this runner's token, so none could be dispatched. Web errors is orange: "undefined has no property 'indexOf'" in an inline script.
+
 ## 2026-12-14 reader judge: two reader photographs into the galleries in Kagoshima and Yakushima
 
 - A reader sent two app photographs of trees we map, and both are now in the gallery behind the lead. The Leaning Camphor of the Shiroyama Car Park (kag_016) gets a view up its main limb as it arches level over the road under the power lines, taken 3 m from our pin. The Nakama Banyan Gate (yak_004) gets a wider view from the road that shows its stone board headed ガジュマル (gajumaru). The board's body text is too small to read in this frame. Each existing lead shows its tree better, so neither lead changed. Species and description both matched; both trees are evergreens, so no season was recorded.
