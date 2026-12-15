@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 session: four more trees in Wellington, Somerset, and the church corrected
+
+- **Live: wellington-somerset/wsm_002 to wsm_005** (tips 2316, 2317, 2319, 2320): the Copper Beech of High Path, the Hollow Oak of Burchills Hill, the Lucombe Oak of Linden Meadow and the Old Oak of the Basins. The tree group's lead said yes by mail ("It is fine to add the pictures of those remaining four trees together with the person's name"), so each photograph is credited to the person named with the tree on Tree Tales, licence "Used with permission from Transition Town Wellington; credit required". Pins are Tree Tales' what3words squares. Their personal stories on Tree Tales are not retold: the yes covers photographs. Wellington now has a place page (five trees), with new intro, question fields and FAQ.
+- Left out: two photographs of volunteers with scythes at the Lucombe oak (recognisable people).
+- **Corrected on wsm_001**: the church spire and the two water towers in the background are Rockwell Green's, not Wellington's (the group's correction).
+- **Owed**: the mail of today promises the group the links of the four trees once live, and invites their corrections to our texts. These trees get no automatic congratulation (the photographs are gifts, not the sender's own), so a session sends the links.
+
 ## 2026-12-15 fourth attempt: same shelf, nothing to write
 
 - No claims standing; `leads.py --ready` still only the Newlands Corner yew (no photograph yet, reader judge owns it); `passcheck.py --pending` all stale or id collisions. Own research paused. Shipped 0 trees; nothing broken. iOS scheduled-run red and two dependabot branches still open for a session.

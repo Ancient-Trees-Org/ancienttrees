@@ -2,10 +2,10 @@
   "city": "Wellington, Somerset",
   "country": "United Kingdom",
   "status": "needs_curation",
-  "intro": "Wellington is a small market town in Somerset, below the Blackdown Hills, and the town the Duke of Wellington took his title from. On its western edge, in a field between Foxdown Hill and Rockwell Green, a giant redwood and a big oak stand side by side, a pair local people know as Laurel and Hardy. A reader who grew up with them sent us the Wellingtonia.",
-  "meta_description": "The Wellingtonia in a field above Wellington, Somerset, beside its oak: where it stands, what it looks like and what we know so far.",
-  "hero_tree_id": "wsm_001",
-  "oldest_tree_id": "wsm_001",
+  "intro": "Wellington is a small market town in Somerset, below the Blackdown Hills, and the town the Duke of Wellington took his title from. Its finest trees stand along the western side of the town. A massive old oak hangs over the footpath through the Basins, a Lucombe oak keeps its leaves through December in Linden Meadow, and a giant redwood shares a field with another big oak. The local tree group, part of Transition Town Wellington, collects the stories people tell about them.",
+  "meta_description": "Five remarkable trees in Wellington, Somerset: the old oak of the Basins, a Lucombe oak, a hollow oak, a copper beech and a giant redwood, with a map.",
+  "hero_tree_id": "wsm_005",
+  "oldest_tree_id": "wsm_005",
   "trees": [
     {
       "id": "wsm_001",
@@ -97,23 +97,397 @@
           "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-09 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
       ]
+    },
+    {
+      "id": "wsm_002",
+      "name": "The Copper Beech of High Path",
+      "species": "Copper Beech (Fagus sylvatica f. purpurea)",
+      "location": {
+        "address": "High Path, Wellington, Somerset",
+        "latitude": 50.981875,
+        "longitude": -3.238331,
+        "neighbourhood": "High Path"
+      },
+      "how_to_recognise": "A huge dark red crown above a white gabled house and red-brick villas, on a smooth grey trunk behind the garden railings. In winter the trunk shows how it splits into a wide dome of limbs.",
+      "access": "It grows in a private garden and hangs over High Path, so look from the path.",
+      "story": "This copper beech has grown to almost twice the size of the houses beside it, and its branches hang right over High Path. It stands in a private garden, but the crown is so wide that people on the path walk underneath it. The leaves are dark red in summer and turn copper brown in autumn. The trunk is about three metres round, as a visitor measured it.",
+      "verified_sources": [
+        "https://ttw.org.uk/groups/trees/#anita-roy-copper-beach (Transition Town Wellington, Tree Tales no. 1: an old copper beech in a garden, overhanging High Path, almost twice the size of the houses; its what3words square gives the pin)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "tip-2316",
+        "date": "2026-12-15"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "published coordinate",
+        "sighting_id": "tip-2316",
+        "date": "2026-12-15",
+        "note": "Transition Town Wellington's Tree Tales map places this tree by the what3words square ///flushes.excavate.submerge (a 3 m square), read in the browser on 2026-12-09."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-15 session: sent through the website (tip-2316), girth 300 cm as the sender gave it. Photographs given with the person's name by the tree group's lead by mail on 2026-12-15, on our question of 2026-12-14. The personal story on Tree Tales is theirs and is not retold here: the yes covers the photographs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/wsm_002-copper-beech-of-high-path.jpg",
+        "license": "Used with permission from Transition Town Wellington; credit required",
+        "source": "mail",
+        "attribution": "Anita Roy",
+        "attribution_url": "https://ttw.org.uk/groups/trees/",
+        "status": "approved",
+        "width": 1000,
+        "height": 750,
+        "permission": {
+          "words": "It is fine to add the pictures of those remaining four trees together with the person's name.",
+          "date": "2026-12-15",
+          "maker": "Anita Roy, the person named with this tree on the group's Tree Tales page; the group's tree lead checked with the people concerned before saying yes"
+        },
+        "note": "From Transition Town Wellington's Tree Tales, sent in by the group's tree lead on 2026-12-08; credited by name as their yes of 2026-12-15 asks. Viewed 2026-12-15: the whole tree in dark red summer leaf above a white picket fence, a white gabled house left, red-brick houses right.",
+        "season_seen": "green"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/wsm_002-copper-beech-of-high-path-x1.jpg",
+          "license": "Used with permission from Transition Town Wellington; credit required",
+          "source": "mail",
+          "attribution": "Anita Roy",
+          "attribution_url": "https://ttw.org.uk/groups/trees/",
+          "status": "approved",
+          "width": 1000,
+          "height": 750,
+          "permission": {
+            "words": "It is fine to add the pictures of those remaining four trees together with the person's name.",
+            "date": "2026-12-15",
+            "maker": "Anita Roy, the person named with this tree on the group's Tree Tales page; the group's tree lead checked with the people concerned before saying yes"
+          },
+          "note": "From Transition Town Wellington's Tree Tales, sent in by the group's tree lead on 2026-12-08; credited by name as their yes of 2026-12-15 asks. Viewed 2026-12-15: the whole crown in copper autumn colour against a blue sky, the white house left.",
+          "season_seen": "turning"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/wsm_002-copper-beech-of-high-path-x2.jpg",
+          "license": "Used with permission from Transition Town Wellington; credit required",
+          "source": "mail",
+          "attribution": "Anita Roy",
+          "attribution_url": "https://ttw.org.uk/groups/trees/",
+          "status": "approved",
+          "width": 1000,
+          "height": 750,
+          "permission": {
+            "words": "It is fine to add the pictures of those remaining four trees together with the person's name.",
+            "date": "2026-12-15",
+            "maker": "Anita Roy, the person named with this tree on the group's Tree Tales page; the group's tree lead checked with the people concerned before saying yes"
+          },
+          "note": "From Transition Town Wellington's Tree Tales, sent in by the group's tree lead on 2026-12-08; credited by name as their yes of 2026-12-15 asks. Viewed 2026-12-15: the bare crown, a wide dome of limbs above garden railings and red-brick gables.",
+          "season_seen": "bare"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/wsm_002-copper-beech-of-high-path-x3.jpg",
+          "license": "Used with permission from Transition Town Wellington; credit required",
+          "source": "mail",
+          "attribution": "Anita Roy",
+          "attribution_url": "https://ttw.org.uk/groups/trees/",
+          "status": "approved",
+          "width": 1000,
+          "height": 750,
+          "permission": {
+            "words": "It is fine to add the pictures of those remaining four trees together with the person's name.",
+            "date": "2026-12-15",
+            "maker": "Anita Roy, the person named with this tree on the group's Tree Tales page; the group's tree lead checked with the people concerned before saying yes"
+          },
+          "note": "From Transition Town Wellington's Tree Tales, sent in by the group's tree lead on 2026-12-08; credited by name as their yes of 2026-12-15 asks. Viewed 2026-12-15: the smooth grey trunk from below, bare, with the red-brick house behind.",
+          "season_seen": "bare"
+        }
+      ]
+    },
+    {
+      "id": "wsm_003",
+      "name": "The Hollow Oak of Burchills Hill",
+      "species": "Oak (Quercus sp.)",
+      "location": {
+        "address": "By the lane at Burchills Hill, Westford, Wellington, Somerset",
+        "latitude": 50.985945,
+        "longitude": -3.245611,
+        "neighbourhood": "Westford"
+      },
+      "how_to_recognise": "An old oak at the corner of the lane, beside a low brick wall and a stream: a thick, burred trunk wrapped in ivy that splits in two, with a dark hollow in the fork.",
+      "access": "It stands at the roadside and can be seen from the lane.",
+      "story": "There is a hollow in the trunk of this old oak large enough to hold a person. It opens where the trunk splits in two, a few metres above the lane. The tree grows beside a stream at Burchills Hill in Westford, on the north-west side of Wellington, with ivy up its burred bark and crooked branches spread wide over the road. The trunk is about five metres round, as a visitor measured it.",
+      "verified_sources": [
+        "https://ttw.org.uk/groups/trees/#simon-parkin-oak (Transition Town Wellington, Tree Tales no. 5: an old, gnarled oak with a cavity large enough for a person; its what3words square gives the pin)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "tip-2317",
+        "date": "2026-12-15"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "published coordinate",
+        "sighting_id": "tip-2317",
+        "date": "2026-12-15",
+        "note": "Transition Town Wellington's Tree Tales map places this tree by the what3words square ///jumped.limelight.obviously (a 3 m square), read in the browser on 2026-12-09."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-15 session: sent through the website (tip-2317), girth 500 cm as the sender gave it. Tree Tales no. 5 says about 2 metres round and perhaps 80 years; the photographs show a trunk far thicker than that beside the wall and posts, so the sender's 500 cm is used as theirs and no age is given. Street name from OpenStreetMap at the pin. Species left at genus: not settled from the photographs. Photographs given with the person's name by the tree group's lead by mail on 2026-12-15, on our question of 2026-12-14. The personal story on Tree Tales is theirs and is not retold here: the yes covers the photographs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/wsm_003-hollow-oak-of-burchills-hill.jpg",
+        "license": "Used with permission from Transition Town Wellington; credit required",
+        "source": "mail",
+        "attribution": "Simon Parkin",
+        "attribution_url": "https://ttw.org.uk/groups/trees/",
+        "status": "approved",
+        "width": 1000,
+        "height": 750,
+        "permission": {
+          "words": "It is fine to add the pictures of those remaining four trees together with the person's name.",
+          "date": "2026-12-15",
+          "maker": "Simon Parkin, the person named with this tree on the group's Tree Tales page; the group's tree lead checked with the people concerned before saying yes"
+        },
+        "note": "From Transition Town Wellington's Tree Tales, sent in by the group's tree lead on 2026-12-08; credited by name as their yes of 2026-12-15 asks. Viewed 2026-12-15: the whole bare tree at the corner of the lane, ivy on the trunk, low brick wall and posts, a street lamp left.",
+        "season_seen": "bare"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/wsm_003-hollow-oak-of-burchills-hill-x1.jpg",
+          "license": "Used with permission from Transition Town Wellington; credit required",
+          "source": "mail",
+          "attribution": "Simon Parkin",
+          "attribution_url": "https://ttw.org.uk/groups/trees/",
+          "status": "approved",
+          "width": 1000,
+          "height": 750,
+          "permission": {
+            "words": "It is fine to add the pictures of those remaining four trees together with the person's name.",
+            "date": "2026-12-15",
+            "maker": "Simon Parkin, the person named with this tree on the group's Tree Tales page; the group's tree lead checked with the people concerned before saying yes"
+          },
+          "note": "From Transition Town Wellington's Tree Tales, sent in by the group's tree lead on 2026-12-08; credited by name as their yes of 2026-12-15 asks. Viewed 2026-12-15: the ivy-covered trunk splitting in two, a stream left and the lane with its brick wall right.",
+          "season_seen": "bare"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/wsm_003-hollow-oak-of-burchills-hill-x2.jpg",
+          "license": "Used with permission from Transition Town Wellington; credit required",
+          "source": "mail",
+          "attribution": "Simon Parkin",
+          "attribution_url": "https://ttw.org.uk/groups/trees/",
+          "status": "approved",
+          "width": 1000,
+          "height": 750,
+          "permission": {
+            "words": "It is fine to add the pictures of those remaining four trees together with the person's name.",
+            "date": "2026-12-15",
+            "maker": "Simon Parkin, the person named with this tree on the group's Tree Tales page; the group's tree lead checked with the people concerned before saying yes"
+          },
+          "note": "From Transition Town Wellington's Tree Tales, sent in by the group's tree lead on 2026-12-08; credited by name as their yes of 2026-12-15 asks. Viewed 2026-12-15: the dark hollow in the fork of the trunk, close up."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/wsm_003-hollow-oak-of-burchills-hill-x3.jpg",
+          "license": "Used with permission from Transition Town Wellington; credit required",
+          "source": "mail",
+          "attribution": "Simon Parkin",
+          "attribution_url": "https://ttw.org.uk/groups/trees/",
+          "status": "approved",
+          "width": 1000,
+          "height": 750,
+          "permission": {
+            "words": "It is fine to add the pictures of those remaining four trees together with the person's name.",
+            "date": "2026-12-15",
+            "maker": "Simon Parkin, the person named with this tree on the group's Tree Tales page; the group's tree lead checked with the people concerned before saying yes"
+          },
+          "note": "From Transition Town Wellington's Tree Tales, sent in by the group's tree lead on 2026-12-08; credited by name as their yes of 2026-12-15 asks. Viewed 2026-12-15: looking up past the hollow into yellow autumn leaves.",
+          "season_seen": "turning"
+        }
+      ]
+    },
+    {
+      "id": "wsm_004",
+      "name": "The Lucombe Oak of Linden Meadow",
+      "species": "Lucombe Oak (Quercus × hispanica 'Lucombeana')",
+      "location": {
+        "address": "Linden Meadow, Wellington, Somerset",
+        "latitude": 50.978479,
+        "longitude": -3.248308,
+        "neighbourhood": "Linden Meadow"
+      },
+      "how_to_recognise": "A broad, rounded evergreen-looking oak standing on its own in the open meadow, its crown hanging almost to the grass, with dark conifers to one side.",
+      "access": "Linden Meadow is open green land looked after by the town council.",
+      "story": "This oak is still in full leaf in December. It is a Lucombe oak, a cross between a Turkey oak and the evergreen cork oak, first raised by William Lucombe at his nursery in Exeter in 1762. This one stands in the open in Linden Meadow, on the west side of Wellington, and its round crown hangs almost to the grass. The trunk is about six metres round, as a visitor measured it.",
+      "verified_sources": [
+        "https://ttw.org.uk/groups/trees/#addy-lucombe-oak (Transition Town Wellington, Tree Tales no. 7: a Lucombe oak in Linden Meadow; its what3words square gives the pin)",
+        "https://en.wikipedia.org/wiki/Quercus_%C3%97_hispanica (Lucombe oak: a hybrid of Turkey oak and cork oak, raised by William Lucombe at his Exeter nursery in 1762)",
+        "https://wellingtontowncouncil.co.uk/greencorridor (Wellington Town Council: the Green Corridor, which includes Linden Meadow)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "tip-2319",
+        "date": "2026-12-15"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "published coordinate",
+        "sighting_id": "tip-2319",
+        "date": "2026-12-15",
+        "note": "Transition Town Wellington's Tree Tales map places this tree by the what3words square ///loved.stapled.segmented (a 3 m square), read in the browser on 2026-12-09."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-15 session: sent through the website (tip-2319), girth 600 cm as the sender gave it. The December photograph shows the crown in leaf. Two further photographs show volunteers with scythes posing and are left out: recognisable people. Photographs given with the person's name by the tree group's lead by mail on 2026-12-15, on our question of 2026-12-14. The personal story on Tree Tales is theirs and is not retold here: the yes covers the photographs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/wsm_004-lucombe-oak-of-linden-meadow.jpg",
+        "license": "Used with permission from Transition Town Wellington; credit required",
+        "source": "mail",
+        "attribution": "Addy",
+        "attribution_url": "https://ttw.org.uk/groups/trees/",
+        "status": "approved",
+        "width": 1000,
+        "height": 750,
+        "permission": {
+          "words": "It is fine to add the pictures of those remaining four trees together with the person's name.",
+          "date": "2026-12-15",
+          "maker": "Addy, the person named with this tree on the group's Tree Tales page; the group's tree lead checked with the people concerned before saying yes"
+        },
+        "note": "From Transition Town Wellington's Tree Tales, sent in by the group's tree lead on 2026-12-08; credited by name as their yes of 2026-12-15 asks. Viewed 2026-12-15: the whole tree in green leaf in December on a mown slope, bare trees around it, two stout trunks visible under the crown.",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/wsm_004-lucombe-oak-of-linden-meadow-x1.jpg",
+          "license": "Used with permission from Transition Town Wellington; credit required",
+          "source": "mail",
+          "attribution": "Addy",
+          "attribution_url": "https://ttw.org.uk/groups/trees/",
+          "status": "approved",
+          "width": 1000,
+          "height": 750,
+          "permission": {
+            "words": "It is fine to add the pictures of those remaining four trees together with the person's name.",
+            "date": "2026-12-15",
+            "maker": "Addy, the person named with this tree on the group's Tree Tales page; the group's tree lead checked with the people concerned before saying yes"
+          },
+          "note": "From Transition Town Wellington's Tree Tales, sent in by the group's tree lead on 2026-12-08; credited by name as their yes of 2026-12-15 asks. Viewed 2026-12-15: the broad, round green crown alone in a meadow of long summer grass, rooftops and hills behind.",
+          "taken_month": 7,
+          "taken_month_basis": "the photograph's own date"
+        }
+      ]
+    },
+    {
+      "id": "wsm_005",
+      "name": "The Old Oak of the Basins",
+      "species": "Oak (Quercus sp.)",
+      "location": {
+        "address": "Beside the footpath through the Basins, Wellington, Somerset",
+        "latitude": 50.979261,
+        "longitude": -3.244497,
+        "neighbourhood": "The Basins"
+      },
+      "how_to_recognise": "A short, massive trunk right beside the path, with long crooked limbs reaching low over it and dead branch tips showing above the leaves.",
+      "access": "Right beside the public footpath through the Basins.",
+      "story": "The lower limbs of this oak reach out over the footpath, so the walk through the Basins goes right underneath them. The trunk is short and massive, about eight metres round as a visitor measured it, and dead branch tips stand out above the green crown. The Basins are part of Wellington's Green Corridor, the public land between Tonedale and Rockwell Green that the town council looks after.",
+      "verified_sources": [
+        "https://ttw.org.uk/groups/trees/#fiona-oak (Transition Town Wellington, Tree Tales no. 8: a craggy old oak over the footpath in the Basins; its what3words square gives the pin)",
+        "https://wellingtontowncouncil.co.uk/greencorridor (Wellington Town Council: the Green Corridor runs from Tonedale past the Basins to Rockwell Green)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "tip-2320",
+        "date": "2026-12-15"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "published coordinate",
+        "sighting_id": "tip-2320",
+        "date": "2026-12-15",
+        "note": "Transition Town Wellington's Tree Tales map places this tree by the what3words square ///confusion.bubbles.flesh (a 3 m square), read in the browser on 2026-12-09."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-15 session: sent through the website (tip-2320), girth 800 cm as the sender gave it. Species left at genus. Photographs given with the person's name by the tree group's lead by mail on 2026-12-15, on our question of 2026-12-14. The personal story on Tree Tales is theirs and is not retold here: the yes covers the photographs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/wsm_005-old-oak-of-the-basins.jpg",
+        "license": "Used with permission from Transition Town Wellington; credit required",
+        "source": "mail",
+        "attribution": "Fiona",
+        "attribution_url": "https://ttw.org.uk/groups/trees/",
+        "status": "approved",
+        "width": 1000,
+        "height": 750,
+        "permission": {
+          "words": "It is fine to add the pictures of those remaining four trees together with the person's name.",
+          "date": "2026-12-15",
+          "maker": "Fiona, the person named with this tree on the group's Tree Tales page; the group's tree lead checked with the people concerned before saying yes"
+        },
+        "note": "From Transition Town Wellington's Tree Tales, sent in by the group's tree lead on 2026-12-08; credited by name as their yes of 2026-12-15 asks. Viewed 2026-12-15: the whole tree beside the footpath in autumn sun, crooked limbs low over the path, dead tips above.",
+        "season_seen": "turning"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/wsm_005-old-oak-of-the-basins-x1.jpg",
+          "license": "Used with permission from Transition Town Wellington; credit required",
+          "source": "mail",
+          "attribution": "Fiona",
+          "attribution_url": "https://ttw.org.uk/groups/trees/",
+          "status": "approved",
+          "width": 1000,
+          "height": 750,
+          "permission": {
+            "words": "It is fine to add the pictures of those remaining four trees together with the person's name.",
+            "date": "2026-12-15",
+            "maker": "Fiona, the person named with this tree on the group's Tree Tales page; the group's tree lead checked with the people concerned before saying yes"
+          },
+          "note": "From Transition Town Wellington's Tree Tales, sent in by the group's tree lead on 2026-12-08; credited by name as their yes of 2026-12-15 asks. Viewed 2026-12-15: the whole wide crown from the other side of the path in autumn sun.",
+          "season_seen": "turning"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/wsm_005-old-oak-of-the-basins-x2.jpg",
+          "license": "Used with permission from Transition Town Wellington; credit required",
+          "source": "mail",
+          "attribution": "Fiona",
+          "attribution_url": "https://ttw.org.uk/groups/trees/",
+          "status": "approved",
+          "width": 1000,
+          "height": 750,
+          "permission": {
+            "words": "It is fine to add the pictures of those remaining four trees together with the person's name.",
+            "date": "2026-12-15",
+            "maker": "Fiona, the person named with this tree on the group's Tree Tales page; the group's tree lead checked with the people concerned before saying yes"
+          },
+          "note": "From Transition Town Wellington's Tree Tales, sent in by the group's tree lead on 2026-12-08; credited by name as their yes of 2026-12-15 asks. Viewed 2026-12-15: the short burred trunk dividing into four great limbs, summer leaf.",
+          "taken_month": 7,
+          "taken_month_basis": "the photograph's own date",
+          "season_seen": "green"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/wsm_005-old-oak-of-the-basins-x3.jpg",
+          "license": "Used with permission from Transition Town Wellington; credit required",
+          "source": "mail",
+          "attribution": "Fiona",
+          "attribution_url": "https://ttw.org.uk/groups/trees/",
+          "status": "approved",
+          "width": 1000,
+          "height": 750,
+          "permission": {
+            "words": "It is fine to add the pictures of those remaining four trees together with the person's name.",
+            "date": "2026-12-15",
+            "maker": "Fiona, the person named with this tree on the group's Tree Tales page; the group's tree lead checked with the people concerned before saying yes"
+          },
+          "note": "From Transition Town Wellington's Tree Tales, sent in by the group's tree lead on 2026-12-08; credited by name as their yes of 2026-12-15 asks. Viewed 2026-12-15: a long low limb reaching over the grass from the trunk, summer leaf.",
+          "taken_month": 7,
+          "taken_month_basis": "the photograph's own date",
+          "season_seen": "green"
+        }
+      ]
     }
   ],
-  "question_meta": "The Wellingtonia above Wellington, Somerset, sent by a reader: where it stands, the oak beside it and what we know so far.",
-  "question_answer": "The Wellington Wellingtonia is a giant redwood in a farm field between Foxdown Hill and Rockwell Green, on the western edge of Wellington in Somerset, standing beside a big oak. Its age is not recorded.",
-  "question_context": "A reader sent us this giant redwood from the field between Foxdown Hill and Rockwell Green, on the western edge of Wellington. The species is called Wellingtonia in Britain after the Duke of Wellington, and the Duke took his title from this town, so the pairing is a happy one, though we do not know who planted the tree or when. It stands beside a broad oak, and on Transition Town Wellington's Tree Tales map the reader writes that as a child they called the two Laurel and Hardy, for their shapes, and that both were there before they were born. They put the redwood's girth at about eight metres and say it would take at least five people to reach round it. Those figures are theirs; we have seen no measurement or record. The field is farmland and we have not confirmed a public footpath across it, but the two trees stand tall above the town and show from many sides.",
+  "question_meta": "Where to see the old trees of Wellington, Somerset: the oak over the Basins footpath, a Lucombe oak, a hollow oak, a copper beech and a giant redwood.",
+  "question_answer": "The Old Oak of the Basins is the easiest to visit, right beside the public footpath on the west side of Wellington. The Lucombe oak in Linden Meadow, the hollow oak at Burchills Hill, the copper beech over High Path and the giant redwood near Rockwell Green are all within about two kilometres of it.",
+  "question_context": "Wellington's old trees stand on the western side of the town, close enough together to see in one outing. The Old Oak of the Basins has limbs that reach over the public footpath, and its trunk is about eight metres round as a visitor measured it. A few hundred metres west, in Linden Meadow, stands a Lucombe oak, a cross between Turkey oak and cork oak that was first raised in Exeter in 1762 and still carries its leaves in December. North of there, at Burchills Hill in Westford, an old oak by the lane has a hollow large enough to hold a person. The copper beech of High Path grows in a private garden, but its dark red crown hangs over the path. South of them, in a farm field between Foxdown Hill and Rockwell Green, a giant redwood stands beside a broad oak and shows from many sides. None of the five has a recorded age. Transition Town Wellington's tree group maps these and dozens of other local trees, each with the story of somebody who loves it.",
   "faq": [
+    {
+      "q": "Where can I see old trees in Wellington, Somerset?",
+      "a": "On the western side of the town. The Old Oak of the Basins stands beside the public footpath, and the Lucombe oak of Linden Meadow is a few hundred metres further west."
+    },
+    {
+      "q": "What is a Lucombe oak?",
+      "a": "A cross between a Turkey oak and a cork oak, first raised by William Lucombe at his nursery in Exeter in 1762. It keeps its leaves well into winter."
+    },
     {
       "q": "Can I visit the Wellington Wellingtonia?",
       "a": "It stands in a farm field between Foxdown Hill and Rockwell Green. We have not confirmed a public footpath across the field; the tree shows from many sides of the town."
-    },
-    {
-      "q": "How old is the Wellington Wellingtonia?",
-      "a": "We do not know. The reader who sent it says it stood there before they were born; Wellingtonias reached Britain in the 1850s, so it can be no older than that."
-    },
-    {
-      "q": "Why is it called a Wellingtonia?",
-      "a": "Giant redwoods were named Wellingtonia in Britain after the Duke of Wellington, who took his title from this Somerset town."
     }
   ]
 }
