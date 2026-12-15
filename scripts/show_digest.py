@@ -976,7 +976,13 @@ def compose(md, star_html, last_look):
         ln for ln in w.splitlines() if ln.startswith("- "))) if nw else None))
     p = get("press")
     if "Where did they come from" in p:
-        rows.append(_row("Press", "%d new" % sum(1 for ln in p.splitlines() if ln.startswith("- ")),
+        # A spike our own mail caused is no press (Hidde, 2026-12-15: "and you
+        # say press 3 new? but wasnt it just the android mailing?").
+        lines = [ln for ln in p.splitlines() if ln.startswith("- ")]
+        ours = sum(1 for ln in lines if "our own" in ln.lower())
+        press = len(lines) - ours
+        rows.append(_row("Press", ("%d new" % press) if press else
+                         "nothing new (%d spike%s from our own mail)" % (ours, "" if ours == 1 else "s"),
                          inner=render(p), odd=True))
     else:
         rows.append(_row("Press and mentions", "nothing new"))
