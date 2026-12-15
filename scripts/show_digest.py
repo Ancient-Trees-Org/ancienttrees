@@ -783,7 +783,8 @@ def _day_tables(block):
             flush()
             title, rows = m.group(1), []
         elif ln.startswith("|"):
-            rows.append(ln)
+            # Google Analytics counts only who said yes to the cookie bar.
+            rows.append(re.sub(r"^\| Visitors \|", "| Web visitors (cookie yes) |", ln))
     flush()
     return "".join(parts)
 
@@ -874,11 +875,14 @@ def tree_notes_html(last_look):
     key = inbox.load_key()
     if not key:
         return "?", "<p>no database key on this Mac</p>"
+    # The whole week, the ones after his last look marked new (Hidde,
+    # 2026-12-15: "why 0 notes on trees while there are notes on tres": the
+    # row counted only notes since his last look and said 0 beside 13).
     week = (datetime.datetime.now(datetime.timezone.utc)
             - datetime.timedelta(days=7)).strftime("%Y-%m-%dT%H:%M:%S")
-    since = max(last_look or week, week)
+    since = last_look or week
     rows = [r for r in inbox.get("/rest/v1/tree_notes?select=user_id,tree_id,body,hidden,created_at"
-                                 "&created_at=gte.%s&order=created_at.desc" % urllib.parse.quote(since), key) or []
+                                 "&created_at=gte.%s&order=created_at.desc" % urllib.parse.quote(week), key) or []
             if not is_ours(r.get("user_id"))]
     names = {}
     for path in glob.glob(os.path.join(ROOT, "data", "cities", "*.json")):
@@ -892,13 +896,16 @@ def tree_notes_html(last_look):
     if not rows:
         return 0, None
     out = []
+    new = 0
     for r in rows:
         tree = names.get(r.get("tree_id")) or r.get("tree_id") or "?"
-        out.append('<div class="note"><p><b>%s</b> <span class="muted">%s%s</span></p><p>%s</p></div>'
+        fresh = r["created_at"][:19] > since[:19]
+        new += fresh
+        out.append('<div class="note"><p><b>%s</b> <span class="muted">%s%s%s</span></p><p>%s</p></div>'
                    % (html.escape(tree), html.escape(r["created_at"][:16].replace("T", " ")),
-                      " · hidden" if r.get("hidden") else "",
+                      " · new" if fresh else "", " · hidden" if r.get("hidden") else "",
                       html.escape(r.get("body") or "").replace("\n", "<br>")))
-    return len(rows), "".join(out)
+    return "%d this week, %d new" % (len(rows), new), "".join(out)
 
 
 def compose(md, star_html, last_look):
@@ -983,7 +990,7 @@ def compose(md, star_html, last_look):
         press = len(lines) - ours
         rows.append(_row("Press", ("%d new" % press) if press else
                          "nothing new (%d spike%s from our own mail)" % (ours, "" if ours == 1 else "s"),
-                         inner=render(p), odd=True))
+                         inner=render(p), odd=bool(press)))
     else:
         rows.append(_row("Press and mentions", "nothing new"))
     try:
@@ -997,13 +1004,18 @@ def compose(md, star_html, last_look):
     full = "\n\n".join(b for b in found.get("readers", []) if b.startswith("**Everything readers sent"))
     rows.append(_row("Readers sent since you looked", sum(1 for ln in full.splitlines() if ln.startswith("| 20")),
                      inner=_table_only(full) if full else None))
+    # Quality goes to the top when a light is not green (CLAUDE.md's digest
+    # order puts it right under his numbers; on 12-14 "build failure on main"
+    # for iOS and Android sat at the bottom of the page).
     try:
         import quality
         q = quality.assess()
-        rows.append(_row("Quality", "", inner=quality_html()).replace(
-            '<b class=""></b>', '<b>%s</b>' % quality.lights(q), 1))
+        qrow = _row("Quality", "", inner=quality_html()).replace(
+            '<b class=""></b>', '<b>%s</b>' % quality.lights(q), 1)
+        bad = any(quality.overall(q, p) in ("red", "amber", "orange", "yellow") for p in quality.PLATFORMS)
     except Exception:  # noqa: BLE001
-        rows.append(_row("Quality", "?", inner=quality_html()))
+        qrow, bad = _row("Quality", "?", inner=quality_html()), True
+    rows.insert(1 if found.get("urgent") else 0, qrow) if bad else rows.append(qrow)
     # Computed now, not read from the stored entry, so a crash that no longer
     # rings leaves the page at once (Hidde, 2026-12-10).
     try:
@@ -1030,7 +1042,8 @@ def compose(md, star_html, last_look):
     f = get("fixed")
     if f:
         rows.append(_row("Fixed", _n(r"Fixed since [^:]*: (\d+)", f), inner=_table_only(f)))
-    if found.get("opened"):
+    # Where trees are opened changes slowly: Mondays only (2026-12-15 review).
+    if found.get("opened") and datetime.date.today().weekday() == 0:
         rows.append(_row("Where in the app trees are opened", "", inner=render(get("opened"))))
     if rest:
         rows.append(_row("Everything else", len(rest), inner=render("\n\n".join(rest))))

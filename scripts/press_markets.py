@@ -363,23 +363,43 @@ def digest_parts():
     import html as h
     rows = []
     ready = ready_batches()
-    inner = []
-    for path, doc in ready:
-        m = next((x for x in doc["mails"] if x.get("name")), doc["mails"][0])
-        inner.append('<details style="border-top:1px solid #eee;padding:8px 0"><summary style="cursor:pointer;'
-                     'font-weight:600">%s: %d mails (%d named)</summary><p>Sample, to %s (%s):</p>'
-                     '<pre style="white-space:pre-wrap;font:inherit;background:#f4f1ea;padding:10px 12px;'
-                     'border-radius:8px">%s</pre><p style="color:#888">%s. Say "ja" in a session to send.</p>'
-                     '</details>' % (h.escape(doc.get("batch", path)), len(doc["mails"]),
-                                     sum(1 for x in doc["mails"] if x.get("name")), h.escape(m.get("to", "")),
-                                     h.escape(m.get("outlet") or ""), h.escape(m.get("body", "")), h.escape(path)))
-    rows.append(("Press lists ready for your yes", len(ready), "".join(inner) or None, bool(ready)))
+    # One table, the mail once (Hidde, 2026-12-15: "critically look at the dd":
+    # sixteen samples of one text were ~190 lines). Every list sends the same
+    # mail; only the greeting and the P.S. tree differ, so the table names the
+    # P.S. and the sample opens below it.
+    pre = ('<pre style="white-space:pre-wrap;font:inherit;background:#f4f1ea;padding:10px 12px;'
+           'border-radius:8px">%s</pre>')
+    inner = ""
+    if ready:
+        trs = []
+        for path, doc in ready:
+            m = next((x for x in doc["mails"] if x.get("name")), doc["mails"][0])
+            ps = (m.get("body") or "").split("P.S.", 1)
+            ps = re.sub(r"\s*https?://\S+\s*$", "", ps[1]).strip() if len(ps) > 1 else ""
+            ps = re.sub(r"^One of the trees on the map is ", "", ps)
+            trs.append("<tr><td>%s</td><td>%d</td><td>%d</td><td>%s</td></tr>" % (
+                h.escape(re.sub(r"^press-|-\d{4}-\d{2}-\d{2}$", "", doc.get("batch") or os.path.basename(path))),
+                len(doc["mails"]), sum(1 for x in doc["mails"] if x.get("name")), h.escape(ps[:110])))
+        _p, first = ready[0]
+        m = next((x for x in first["mails"] if x.get("name")), first["mails"][0])
+        inner = ("<table><tr><th>list</th><th>mails</th><th>named</th><th>P.S. tree</th></tr>%s</table>"
+                 '<details><summary style="cursor:pointer">The mail (the same for every list; name and P.S. differ), '
+                 "to %s</summary>%s</details><p>Say \"ja\" in a session to send.</p>"
+                 % ("".join(trs), h.escape(m.get("outlet") or m.get("to") or ""), pre % h.escape(m.get("body", ""))))
+    rows.append(("Press lists ready for your yes", "%d lists, %d mails" % (
+        len(ready), sum(len(d["mails"]) for _p, d in ready)) if ready else 0, inner or None, bool(ready)))
 
     yday = (datetime.date.today() - datetime.timedelta(days=1)).isoformat()
     sent = [r for r in press_rows() if (r.get("date") or r.get("sent_at") or "")[:10] >= yday]
-    rows.append(("Press mails sent since yesterday", len(sent),
-                 "<ul>%s</ul>" % "".join("<li>%s</li>" % h.escape(r.get("outlet") or r.get("to") or "")
-                                         for r in sent) if sent else None, False))
+    # Per list, not per address (67 lines on 12-14); the outlets open per list.
+    by = {}
+    for r in sent:
+        by.setdefault(re.sub(r"^press-|-\d{4}-\d{2}-\d{2}$", "", str(r.get("batch") or "?")), []).append(r)
+    rows.append(("Press mails sent since yesterday", len(sent), "".join(
+        '<details><summary style="cursor:pointer">%s: %d</summary><ul>%s</ul></details>' % (
+            h.escape(b), len(rs), "".join("<li>%s</li>" % h.escape(r.get("outlet") or r.get("to") or "")
+                                          for r in rs))
+        for b, rs in sorted(by.items(), key=lambda kv: -len(kv[1]))) or None, False))
 
     due = linkedin_due()
     rows.append(("LinkedIn to send (mailed 7+ days, no answer)", len(due), "".join(
@@ -392,14 +412,39 @@ def digest_parts():
                     h.escape(d.get("note") or "(no note on file)")) for d in due) or None, bool(due)))
 
     sc = score()
-    lines = ["<table><tr><th>market</th><th>desk</th><th>named</th><th>LinkedIn</th></tr>"]
-    for mid, r in sorted(sc.items(), key=lambda kv: -sum(v[0] for v in kv[1].values())):
-        lines.append("<tr><td>%s</td>%s</tr>" % (h.escape(str(mid)), "".join(
-            "<td>%d sent, %d answered</td>" % tuple(r[k]) for k in ("desk", "named mail", "linkedin"))))
-    lines.append("</table>")
     total = sum(v[1] for r in sc.values() for v in r.values())
-    rows.append(("Press score (answers)", total, "".join(lines), False))
+    mailed = sum(v[0] for r in sc.values() for k, v in r.items() if k != "linkedin")
+    talks = interviews()
+    # Only markets that answered on the face; the full table folds away.
+    lines = ["<p>%d mailed, %d answered, %d interview%s%s.</p>" % (
+        mailed, total, len(talks), "" if len(talks) == 1 else "s",
+        (": " + ", ".join(h.escape(t) for t in talks)) if talks else "")]
+    full = ["<table><tr><th>market</th><th>desk</th><th>named</th><th>LinkedIn</th></tr>"]
+    for mid, r in sorted(sc.items(), key=lambda kv: -sum(v[0] for v in kv[1].values())):
+        full.append("<tr><td>%s</td>%s</tr>" % (h.escape(str(mid) if mid != "?" else "older lists"), "".join(
+            "<td>%d sent, %d answered</td>" % tuple(r[k]) for k in ("desk", "named mail", "linkedin"))))
+    full.append("</table>")
+    lines.append('<details><summary style="cursor:pointer">Per market</summary>%s</details>' % "".join(full))
+    rows.append(("Press score", "%d answered, %d interview%s" % (total, len(talks), "" if len(talks) == 1 else "s"),
+                 "".join(lines), False))
     return rows
+
+
+def interviews():
+    """Outlets that gave Hidde an interview, from data/outreach-replies.json
+    (a reply row whose `gave` starts with "Interview")."""
+    try:
+        reps = json.load(open(os.path.join(ROOT, "data", "outreach-replies.json"), encoding="utf-8"))["replies"]
+    except (OSError, ValueError, KeyError):
+        return []
+    idx = batch_index()
+    out = []
+    for r in reps:
+        if (r.get("gave") or "").startswith("Interview"):
+            to = (r.get("to_address") or "").lower()
+            m = idx.get(to, (None, None, {}))[2]
+            out.append(m.get("outlet") or r.get("org") or to.split("@")[-1])
+    return out
 
 
 # ---------------------------------------------------------------- main
