@@ -280,7 +280,17 @@
   },
   "p_9f7b25dda38d08dabcad19bf": {
    "last": "2026-12-05",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "0bdbbad2-10f8-4567-b49d-698edd269fae",
+     "tree_id": "tok_010",
+     "tree_name": "The Meoto Kusu",
+     "city": "Tokyo",
+     "city_slug": "tokyo",
+     "display_name": null,
+     "live": "2026-12-15"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "ca9fc102-0921-422a-ab13-5d1712d2e630",

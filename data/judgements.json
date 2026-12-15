@@ -417,6 +417,28 @@
    "agreed": null
   },
   {
+   "id": "sight:0bdbbad2-10f8-4567-b49d-698edd269fae",
+   "seen": "2026-12-15",
+   "kind": "photo of a tree we map",
+   "tree": "The Meoto Kusu",
+   "city": "Tokyo",
+   "species": "Camphor Tree (Cinnamomum camphora)",
+   "photo": "out/sightings/0bdbbad2-10f8-4567-b49d-698edd269fae.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Camphor Tree (Cinnamomum camphora)"
+   },
+   "verdict": "publish",
+   "reason": "Both Meoto Kusu camphors before the outer worship hall, shimenawa visible, daylight; the reader's photo now leads, the Commons photo moved to the gallery",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:10dea691-432d-4aff-a748-0eb2ab9ca6e9",
    "seen": "2026-12-14",
    "kind": "a tree we do not map",
