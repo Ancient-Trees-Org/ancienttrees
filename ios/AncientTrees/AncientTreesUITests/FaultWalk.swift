@@ -108,7 +108,7 @@ final class FaultWalk: XCTestCase {
         //
         // The NAME changed on 2026-09-12 and the test did not move with it,
         // which turned this red. It says "Email me a code" since 2026-12-15
-        // (Launch.emailCode on: the mail carries digits).
+        // (the mail carries digits).
         let send = app.buttons["Email me a code"]
         XCTAssertTrue(send.waitForExistence(timeout: 5), "nothing to submit the address with")
         XCTAssertEqual(field.value as? String, "walker@ancienttrees.app",

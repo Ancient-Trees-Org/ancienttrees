@@ -11,7 +11,7 @@
 // Two things this screen refuses to do, both learned from watching our own
 // website's dialog:
 //
-// There is ONE job here. The web version offers "Email me a sign-in link", then
+// There is ONE job here. The web version offers "Email me a code", then
 // "More options", then "Get the app", and "More options" leads to a page with
 // exactly the same single option on it. Three buttons at the moment of decision
 // is not generosity, it is a fork in a road somebody was already walking down.
@@ -513,7 +513,7 @@ struct SignInSheet: View {
             } label: {
                 HStack(spacing: 8) {
                     if account.state == .working { ProgressView().tint(.white) }
-                    Text(Launch.emailCode ? "Email me a code" : "Email me a sign-in link")
+                    Text("Email me a code")
                 }
                 .font(.headline).foregroundStyle(.white)
                 .frame(maxWidth: .infinity).frame(height: 52)
@@ -548,21 +548,6 @@ struct SignInSheet: View {
     }
 
 
-    /// The mail app to open from "Check your email", or nil. Chosen by the
-    /// ADDRESS, not by what is installed (Hidde, 2026-10-14: "do you say open
-    /// gmail because you know i have gmail?"): a work address on a phone that
-    /// also has Gmail belongs in Mail. iOS offers no mail-app chooser.
-    static func mailApp(for address: String) -> (label: String, url: URL)? {
-        let app = UIApplication.shared
-        let gmail = address.lowercased().hasSuffix("@gmail.com") || address.lowercased().hasSuffix("@googlemail.com")
-        if gmail, let g = URL(string: "googlegmail://"), app.canOpenURL(g) { return ("Open Gmail", g) }
-        if let m = URL(string: "message://"), app.canOpenURL(m) { return ("Open Mail", m) }
-        // The simulator has no Mail app; -email-sent is for looking at the step.
-        if ProcessInfo.processInfo.arguments.contains("-email-sent"),
-           let m = URL(string: "message://") { return ("Open Mail", m) }
-        return nil
-    }
-
     private func codeEntry(_ to: String) -> some View {
         VStack(spacing: 18) {
             // LESS IS MORE (Hidde, 2026-10-14: "way too crowded"): no mark
@@ -581,9 +566,8 @@ struct SignInSheet: View {
                     .multilineTextAlignment(.center)
                 // THE WHOLE ADDRESS (2026-11-16, CONVENTIONS.md "A mistyped
                 // email address"): a typo before the @ no list can catch, but
-                // the person can, if the step names where the link went.
-                (Launch.emailCode ? Text("We sent a sign-in code to \(Text(to).bold()).")
-                                  : Text("We sent a sign-in link to \(Text(to).bold())."))
+                // the person can, if the step names where the mail went.
+                Text("We sent a sign-in code to \(Text(to).bold()).")
                     .font(.subheadline).foregroundStyle(Brand.inkSoft)
                     .multilineTextAlignment(.center)
                     .fixedSize(horizontal: false, vertical: true)
@@ -597,12 +581,6 @@ struct SignInSheet: View {
             .padding(.horizontal, 22)
             .padding(.top, 6)
 
-            // The digits only where the mail actually carries digits. See
-            // Launch.emailCode: with the built-in sender it carries a link, and
-            // a field asking for six numbers that are nowhere in the mail is
-            // the exact fault Hidde hit on 2026-08-30 ("je hoort digits te
-            // krijgen maar ik krijg een magic link").
-            if Launch.emailCode {
             VStack(spacing: 10) {
             TextField(String("12345678".prefix(Account.codeLength)), text: $code)
                 .keyboardType(.numberPad)
@@ -639,31 +617,16 @@ struct SignInSheet: View {
             .buttonStyle(.plain)
             .disabled(account.state == .working)
             .accessibilityIdentifier("signin-code-send")
-            } else { problemLine }
 
-            // OPEN THE MAIL APP, the loud one (Hidde, 2026-10-14). Slack, Notion
-            // and Medium all lead this step with it. Gmail when it is on the
-            // phone, Apple Mail otherwise, and nothing when neither opens.
-            // ONE GROUP, 12 apart, as BrandSheet's buttons (Hidde, 2026-10-14:
-            // "look at the spacing"): the stack's 18 plus a 10 of padding each
-            // had put 28 between the two pills.
-            VStack(spacing: 12) {
-                if !Launch.emailCode, let mail = Self.mailApp(for: to) {
-                    Button { UIApplication.shared.open(mail.url) } label: {
-                        Text(mail.label)
-                    }
-                    .buttonStyle(SheetButtonStyle(kind: .primary))
-                }
-                // The sheet's own secondary pill, as every other sheet's second
-                // action (BrandSheet), not a loose green footnote.
-                Button(Launch.emailCode ? "Send another code" : "Send another link") {
-                    step("mail_again")
-                    code = ""
-                    Task { await account.sendCode(to: to) }
-                }
-                .disabled(account.state == .working)
-                .buttonStyle(SheetButtonStyle(kind: .secondary))
+            // The sheet's own secondary pill, as every other sheet's second
+            // action (BrandSheet), not a loose green footnote.
+            Button("Send another code") {
+                step("mail_again")
+                code = ""
+                Task { await account.sendCode(to: to) }
             }
+            .disabled(account.state == .working)
+            .buttonStyle(SheetButtonStyle(kind: .secondary))
             .padding(.top, 4)
 
             // Back to the field, the address still in it, as the website's
@@ -687,7 +650,6 @@ struct SignInSheet: View {
         // the same pass and takes the keyboard with it (seen on the wall, iOS 18
         // and 26, 2026-12-15).
         .task {
-            guard Launch.emailCode else { return }
             try? await Task.sleep(for: .milliseconds(350))
             focus = .code
         }

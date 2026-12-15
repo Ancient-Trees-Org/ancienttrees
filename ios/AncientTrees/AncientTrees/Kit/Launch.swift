@@ -54,17 +54,6 @@ public enum Launch {
     /// fails still signs the person in on the website, the same account.
     public static let emailSignIn = !ProcessInfo.processInfo.arguments.contains("-hide-email")
 
-    /// The eight digits half of the typed email route: "Check your email" has a
-    /// field for the code in the mail.
-    ///
-    /// ON since 2026-12-15 (1.0.8), as on Android since build 15. It was off while
-    /// Supabase's own sender mailed only a link; the send-email hook has put the
-    /// code in the mail and in its subject since, so iPhone readers were told to
-    /// type a code the app had no field for. The link in the mail still works.
-    /// `-no-email-code` shows the old step, the way back if the mail ever loses
-    /// its digits.
-    public static let emailCode = !ProcessInfo.processInfo.arguments.contains("-no-email-code")
-
     /// The collect flow's "where does it stand" step. It is otherwise reached
     /// only by choosing a photograph that carries no location of its own, and
     /// a simulator's photo roll carries nothing at all, so without this the

@@ -151,7 +151,7 @@ struct WithTheNetworkTakenAway {
             #expect(!problem.contains("500"), "a status code reached the screen")
         }
 
-        /// The eight digits from the mail (Launch.emailCode, on since 2026-12-15):
+        /// The eight digits from the mail (a field since 2026-12-15):
         /// the right ones sign in, and what is sent is what Supabase asks for.
         @Test func theCodeFromTheMailSignsIn() async {
             Faults.reset(); defer { Faults.reset() }
