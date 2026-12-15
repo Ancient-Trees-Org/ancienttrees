@@ -2,7 +2,7 @@
   "city": "Auckland",
   "country": "New Zealand",
   "status": "needs_curation",
-  "intro": "Auckland's most remarkable trees are not native. Two Moreton Bay figs, the larger of them the biggest of its species in New Zealand, a champion Algerian oak with its roots fenced off from foot traffic, and a pair of English oaks planted for two coronations eight years apart: all imported, all more than a century old. They stand in four separate corners of the city, a harbour crossing to Devonport, a school lawn in Takapuna, parks in Hillsborough and Epsom, so treat this as a city of destinations rather than one walk.",
+  "intro": "Auckland's old trees are two stories. One is native, the pōhutukawa of Emily Place and Parnell. The other came with the settlers, with two Moreton Bay figs, the larger of them the biggest of its species in New Zealand, a champion Algerian oak, and a pair of English oaks planted for two coronations eight years apart. They stand in separate corners of the city, from Devonport and Takapuna to Hillsborough and Epsom, so treat this as a city of destinations rather than one walk.",
   "meta_description": "Auckland's oldest trees: New Zealand's biggest Moreton Bay fig at Monte Cecilia Park, a champion Algerian oak, and a pair of coronation oaks.",
   "question_answer": "The oldest tree on this Auckland list is the Monte Cecilia Fig, a Moreton Bay fig in Monte Cecilia Park, Hillsborough, estimated at about 176 years, in a band of 170 to 180, from a planting date of around 1850. The New Zealand Tree Register calls it the country's largest Moreton Bay fig, with a girth of 1594 centimetres measured across three merged trunks and a crown spreading 51.7 metres on average.",
   "question_meta": "Auckland's oldest tree is a Moreton Bay fig planted around 1850. How old the rest are, and where to find the country's champion Algerian oak.",
@@ -15,7 +15,7 @@
     },
     {
       "q": "Are Auckland's remarkable trees free to visit?",
-      "a": "Three of the five are, standing in public council parks with no gate or ticket: Old Albert in Devonport's Windsor Reserve, the Monte Cecilia Fig, and the champion Algerian oak in Cornwall Park. The two coronation oaks at Takapuna Primary School are visible from the public footpath but stand on school grounds, so those two are for viewing rather than walking up to."
+      "a": "Yes. Most stand in public parks and reserves with no ticket: Old Albert in Devonport's Windsor Reserve, the Monte Cecilia Fig, the Algerian oak in Cornwall Park, and the pōhutukawa of Emily Place and Parnell. The two coronation oaks at Takapuna Primary School are visible from the public footpath but stand on school grounds, so those two are for viewing rather than walking up to."
     },
     {
       "q": "Can you get close to the coronation oaks at Takapuna?",
@@ -23,7 +23,7 @@
     },
     {
       "q": "Do you need a car to see Auckland's oldest trees?",
-      "a": "Not strictly, but you will need more than one trip. Old Albert is a short walk from the Devonport ferry, the Cornwall Park oak and the Takapuna oaks are reachable by local bus, and the Monte Cecilia Fig in Hillsborough is a short bus ride or drive from the centre. None of the five are within walking distance of another."
+      "a": "Not strictly, but you will need more than one trip. Old Albert is a short walk from the Devonport ferry, the Cornwall Park oak and the Takapuna oaks are reachable by local bus, and the Monte Cecilia Fig in Hillsborough is a short bus ride or drive from the centre. The Emily Place pōhutukawa is a few steps from Britomart station, and the Parnell one is near Parnell station."
     }
   ],
   "trees": [
@@ -254,7 +254,7 @@
         "longitude": 174.7701849,
         "neighbourhood": "Britomart"
       },
-      "story": "Auckland was agreed on at this spot. In September 1840 the Ngāti Whātua chief Apihai Te Kawau and Governor Hobson met on the headland of Point Britomart, and a flagpole marked the start of the city. The pōhutukawa of Emily Place are what remains of that headland. Auckland's first church, St Paul's, opened here in 1843. This one spreads low across the small reserve, partly lying down, a few steps from Britomart station.",
+      "story": "Auckland was agreed on at this spot. In September 1840 the Ngāti Whātua chief Apihai Te Kawau and Governor Hobson met on the headland of Point Britomart, and a flagpole marked the start of the city. The pōhutukawa of Emily Place are what remains of that headland. Auckland's first church, St Paul's, opened here in 1843.",
       "how_to_recognise": "You can recognise it by the way it spreads, an old pōhutukawa partly lying down rather than standing straight. It stands in Emily Place Reserve, where the other scheduled trees include maidenhair trees.",
       "verified_sources": [
         "https://www.nzherald.co.nz/kahu/aucklands-maori-heritage-trek-through-the-city-reveals-hidden-stories-from-past/N7ZJUZ7OUCPKVHVC2SID5VIXFU/",
@@ -307,7 +307,7 @@
         "longitude": 174.786658,
         "neighbourhood": "Parnell"
       },
-      "story": "From outside it looks like a small wood, and only when you step in under the leaves does it turn out to be one tree. This pōhutukawa was described in 2010 as the largest in Auckland. It stands near the entrance of Dove-Myer Robinson Park, home of the Parnell Rose Gardens, across a strip of grass to the east of the path. From there the park runs down a slope to the small beach at Judges Bay.",
+      "story": "This pōhutukawa was described in 2010 as the largest in Auckland. It stands near the entrance of Dove-Myer Robinson Park, home of the Parnell Rose Gardens, in the park that runs down to the small beach at Judges Bay.",
       "how_to_recognise": "You can recognise it by the size of the crown, which looks like a small wood from outside. It stands immediately east of the path as you enter Dove-Myer Robinson Park, across a strip of grass.",
       "verified_sources": [
         "https://www.tripideas.nz/place/giant-pohutukawa",

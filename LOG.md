@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 session: the 29 new New Zealand trees get their web pages
+
+- Hidde's yes ("ja"), before the New Zealand press mails, the route Ireland took on 2026-12-05: data/app-first-released.json. The pages carry the googlebot noindex of the reader cut. A place with one tree has no place page, so a press mail links to the tree itself. Eleven texts cut again to what is known, and the Auckland and Christchurch page texts no longer count five and six trees. Later New Zealand trees stay app first.
+
 ## 2026-12-15 session: the second 100 of the visitors' trees, short
 
 - **100 more stories rewritten** on Hidde's word ("ja doe de volgende 100"), same rule, next in order of opens in the app. Average 207 words to 52, facts only from the old story. Sixteen translations follow (fr, es, pt, it, de, ja); "reader" became "visitor" in those trees' fields and their places' texts.
