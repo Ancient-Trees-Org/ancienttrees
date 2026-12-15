@@ -1054,14 +1054,14 @@ def main():
         port = s.getsockname()[1]
 
     # Served only by this test, never shipped: after load it measures whether
-    # the map paints over the prose section and writes the numbers into the
+    # the map paints over the foot of the list and writes the numbers into the
     # DOM, where dump_dom can read them. Exists because the 2026-08-06 explore
     # bug (prose added inside the fixed-height flex column, map overlapping the
     # text) was invisible to every string check while being obvious to eyes.
     GEOMETRY_PROBE = b"""<script>
 setTimeout(function(){
   var m = document.getElementById('map');
-  var p = document.querySelector('.explore-prose');
+  var p = document.querySelector('.panel-lang');
   var out = 'mapH=-1 proseOverlap=-1';
   if (m && p) {
     var a = m.getBoundingClientRect(), b = p.getBoundingClientRect();
@@ -1147,7 +1147,7 @@ setTimeout(function(){
             ("maplibregl-canvas", "map canvas"),
             ("exc-", "city chooser panel rendered"),
             ('class="ats-drop"', "shared search dropdown (one interaction, home and explore)"),
-            ("proseOverlap=0", "map does not paint over the prose section (2026-08-06 bug class)"),
+            ("proseOverlap=0", "map does not paint over the foot of the list (2026-08-06 bug class)"),
         ]),
         (f"{base}/netherlands.html", "country page (Contract G)", [
             ("maplibregl-canvas", "country map canvas (JS ran)"),

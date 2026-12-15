@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 session: the text under the map is gone
+
+- **/explore, all eight languages**: "What is on this map", "The tightest walks", "Islands", "What is on it" and "Browse another way" are removed (Hidde: "the website has such random text at the bottom of the map", "didnt we already delete this?"). On 2026-12-08 it was only hidden under a searched country. It was written for search engines; the heading, the list of trees and the language links stay, and Cities, Species, Collections and Parks are in the menu.
+- pagecheck.py fails when the block comes back; smoke_test.py now measures the map against the foot of the list instead of that block.
+- Swept the other page types for the same kind of text: none has it. Species pages end in one long run of every place name (left as it is, put to Hidde).
+
 ## 2026-12-15 session: four more trees in Wellington, Somerset, and the church corrected
 
 - **Live: wellington-somerset/wsm_002 to wsm_005** (tips 2316, 2317, 2319, 2320): the Copper Beech of High Path, the Hollow Oak of Burchills Hill, the Lucombe Oak of Linden Meadow and the Old Oak of the Basins. The tree group's lead said yes by mail ("It is fine to add the pictures of those remaining four trees together with the person's name"), so each photograph is credited to the person named with the tree on Tree Tales, licence "Used with permission from Transition Town Wellington; credit required". Pins are Tree Tales' what3words squares. Their personal stories on Tree Tales are not retold: the yes covers photographs. Wellington now has a place page (five trees), with new intro, question fields and FAQ.

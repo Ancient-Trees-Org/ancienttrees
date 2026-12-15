@@ -1308,24 +1308,6 @@ button.profile-avatar.profile-edit { border: 0; padding: 0; cursor: pointer; }
   .ex-search { grid-column: 1; grid-row: auto; min-width: 0; margin-top: 0.4rem; }
 }
 .explore-now-chip { display: inline-block; background: #F3E4C3; color: #8A6414; font-weight: 700; font-size: 11.5px; border-radius: 999px; padding: 2px 10px; margin-left: 0.4rem; }
-/* The map is the page; this sits under it, for readers and for search engines
-   that cannot read a canvas. Never above the fold. */
-/* The prose moved INTO the sheet on 2026-08-18, as the city page's FAQ and
-   links already were, so the layout could become one screen on both pages
-   without putting text somewhere a phone cannot reach. Still never above the
-   fold, still there for readers and for search engines that cannot read a
-   canvas. */
-.explore-prose { padding: 1.5rem 0 0; max-width: 48rem; font-family: var(--sans); }
-.explore-prose h2 { font-size: 1.05rem; font-weight: 750; letter-spacing: -0.01em; margin: 1.4rem 0 0.4rem; }
-.explore-prose h2:first-child { margin-top: 0; }
-.explore-prose p { font-size: 14.5px; font-weight: 300; color: var(--ink-mid); line-height: 1.7; margin-bottom: 0.5rem; }
-.explore-prose a { color: var(--moss); }
-.explore-prose-more { margin-top: 1.2rem; font-size: 13.5px; }
-/* No horizontal padding: .panel-foot around it already sets the sheet's
-   gutter, and adding a second one put this prose 16px further in than the
-   cards above it on every phone (2026-09-17, the same fault as the
-   footer's). Only the room under it is this rule's to give. */
-@media (max-width: 800px) { .explore-prose { padding: 1.5rem 0 2.5rem; } }
 .pop-now { background: #F3E4C3; color: #8A6414; font-weight: 700; font-size: 10px; border-radius: 999px; padding: 1px 8px; }
 .appland { position: relative; display: flex; align-items: center; justify-content: center; padding: 5rem 1rem; }
 .appland-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; filter: brightness(0.82); }

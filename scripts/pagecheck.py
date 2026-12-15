@@ -503,11 +503,11 @@ def walk_country_arrival(browser, base):
                 if s["empty"]:
                     bad.append("the panel said 'No trees mapped here yet' while Australia was searched")
                 if s["loaded"]:
-                    # The world's prose (tightest walks, islands) is not the
-                    # searched country's (Hidde, 2026-12-08, Switzerland).
-                    page.wait_for_timeout(500)
-                    if page.evaluate("() => { const p = document.querySelector('.explore-prose'); return !!(p && !p.hidden); }"):
-                        bad.append("the whole map's text ('What is on this map', 'The tightest walks') showed under the searched country")
+                    # The prose that used to sit under the list is gone for
+                    # good (Hidde, 2026-12-15: "random text"; 2026-12-08 it
+                    # was only hidden under a searched country).
+                    if page.evaluate("() => !!document.querySelector('.explore-prose')"):
+                        bad.append("the map's old text ('What is on this map', 'The tightest walks') is back under the list")
                 if bad or s["loaded"]:
                     return bad
             time.sleep(0.2)

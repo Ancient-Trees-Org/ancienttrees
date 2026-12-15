@@ -9,9 +9,8 @@
 // second, visually quieter source: small hollow grey dots, no clustering,
 // no link out since these carry no own page - see registers.ts and
 // assets/registers.json.ts, fetched client-side rather than inlined here.
-import { getCollection } from "astro:content";
 import Base from "../layouts/Base.astro";
-import { cityIsRenderable, renderableTrees, slugify, distSpan, cityIsOnMap, mapTrees, treeHasPage, feedTreesOf, type CityEntry } from "../lib/trees";
+import { slugify, cityIsOnMap, mapTrees, treeHasPage, feedTreesOf, type CityEntry } from "../lib/trees";
 import { highlightRanks } from "../lib/highlights";
 import { placeHasPage } from "../lib/place-page";
 import { ageShort } from "../lib/age-short";
@@ -23,9 +22,7 @@ import { cityFace, cityFaceSrcset, usablePhoto } from "../lib/images";
 import { mapHead } from "../lib/map";
 import { mapPageScript } from "../lib/map-page-script";
 import { mapViewBody } from "../lib/map-view-body";
-import { viewListData } from "../lib/view-list-data";
 import { savesOf } from "../lib/saves";
-import { haversineKm } from "../lib/walks";
 import { searchForm, searchWidgetJs } from "../lib/search-form";
 import { BASE_URL } from "../lib/schema";
 import { icon } from "../lib/icons";
@@ -35,8 +32,7 @@ import PlaceHead from "./PlaceHead.astro";
 import { worldHead, oneMapView } from "../lib/place-head";
 import { chrome } from "../lib/ui-strings";
 import PlaceIntro from "./PlaceIntro.astro";
-import { byCityListOrderEntry } from "../lib/city-order";
-import { ui, translatedCities, cityTranslation, hreflangSet, translatedLanguages } from "../lib/i18n";
+import { ui, hreflangSet, translatedLanguages } from "../lib/i18n";
 import LanguagePicker from "./LanguagePicker.astro";
 import { TREE_ACTIONS_JS } from "../lib/tree-actions-js";
 // My trees filters on the account's visited list, which this page did not
@@ -53,90 +49,6 @@ const U = ui(lang);
 // The map's own head: "The ancient tree <em>map</em>", the world's trees
 // above it, the city head's look (place-head.ts, Hidde 2026-11-29).
 const WH = await worldHead(lang);
-/** A link that stays in the reader's language where a translated page exists,
- * and falls back to English where it does not. The cities index exists in
- * every language; species, collections and parks do not yet. */
-const mine = lang === "en" ? null : new Set(translatedCities(lang));
-const cityHref = (slug: string) =>
-  mine && mine.has(slug) ? `/${lang}/${slug}` : `/${slug}`;
-
-function esc(s: string): string {
-  return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-}
-
-// city-list.json order before any of the three stable sorts below (city
-// rows by rank/count, tightest-walks by spread): main() always walks
-// `renderable` in that order first (build_site.py:5721-5726).
-const allCities = byCityListOrderEntry((await getCollection("cities")).filter(cityIsRenderable));
-
-// The trees, places and species the list under the map knows, built once
-// for /explore and the city map's /api/map-view (lib/view-list-data.ts).
-const { cityRows } = await viewListData(lang);
-
-// Islands, added 2026-08-17 with Tenerife, the first one (Hidde: "lijkt me ook
-// wel leuk om een eiland sectie in explore te hebben"). They are ordinary
-// places in the one queue and ship under the existing contracts; what earns
-// them their own line here is the thing a reader feels immediately, which is
-// that an island's trees are a drive apart rather than a walk, and that the
-// competition for writing about them in English is close to nothing.
-// The section renders ONLY when islands exist, so it can never be an empty
-// promise; today that is one place.
-const islandRows = allCities
-  .filter((e) => e.data.kind === "island" && renderableTrees(e).length > 0)
-  .map((e) => ({ slug: e.id, city: e.data.city, n: renderableTrees(e).length }))
-  .sort((a, b) => b.n - a.n);
-const islandsHtml = islandRows
-  .map((r) => `<a href="/${r.slug}">${r.city}</a> (${r.n})`)
-  .join(", ");
-const treeTotal = cityRows.reduce((s, r) => s + r.n, 0);
-const countries = [...new Set(allCities.filter((e) => renderableTrees(e).length > 0).map((e) => e.data.country))].sort((a, b) =>
-  a.localeCompare(b),
-);
-
-const tightest = allCities
-  .filter((e) => renderableTrees(e).length >= 5)
-  .map((e) => {
-    const trees = renderableTrees(e);
-    let spread = 0;
-    for (const a of trees) {
-      for (const b of trees) {
-        const d = haversineKm(
-          [a.location.latitude ?? 0, a.location.longitude ?? 0],
-          [b.location.latitude ?? 0, b.location.longitude ?? 0],
-        );
-        if (d > spread) spread = d;
-      }
-    }
-    return { city: e.data.city, slug: e.id, n: trees.length, spread };
-  })
-  .sort((a, b) => a.spread - b.spread)
-  .slice(0, 6);
-
-const cityLabel = (c: { city: string; slug: string }) =>
-  (lang !== "en" && cityTranslation(lang, c.slug)?.city) || c.city;
-
-const walksHtml = tightest
-  .map((c) =>
-    c.spread < 1
-      ? `<a href="${cityHref(c.slug)}">${esc(cityLabel(c))}</a> (${esc(U.exploreWalkItem(c.n, `${Math.round(c.spread * 1000)} m`))})`
-      : `<a href="${cityHref(c.slug)}">${esc(cityLabel(c))}</a> (${esc(U.exploreWalkItem(c.n, distSpan(c.spread)))})`,
-  )
-  .join(", ");
-
-const exploreProse = `
-  <section class="explore-prose">
-    <h2>${esc(U.exploreWhatH)}</h2>
-    <p>${esc(U.exploreWhatBody(treeTotal, cityRows.length, countries.length))}</p>
-    <h2>${esc(U.exploreWalksH)}</h2>
-    <p>${esc(U.exploreWalksBody)} ${walksHtml}.</p>
-    ${islandRows.length ? `<h2 id="islands">${esc(U.exploreIslandsH)}</h2>
-    <p>${esc(U.exploreIslandsBody)} ${islandsHtml}.</p>` : ``}
-    <h2>${esc(U.exploreNotH)}</h2>
-    <p>${esc(U.exploreNotBody)}</p>
-    <p class="explore-prose-more">${esc(U.exploreBrowse)} <a href="${lang === "en" ? "/cities" : `/${lang}/cities`}">${esc(U.citiesCrumb)}</a>${lang === "en" ? `,
-    <a href="/species">by species</a>, <a href="/collections">curated collections</a>, or
-    <a href="/parks">parks and gardens</a>` : ``}.</p>
-  </section>`;
 
 const canonical = lang === "en" ? `${BASE_URL}/explore` : `${BASE_URL}/${lang}/explore`;
 const title = U.exploreTitle;
@@ -181,7 +93,6 @@ const scripts = mapScript + searchWidgetJs(lang);
         {/* The Plus sheet for the box a searched city draws (map.ts _boxHtml). */}
         <PlusAsk lang={lang} city="" row={false} />
         <div class="panel-foot">
-          <Fragment set:html={exploreProse} />
           {/* The map has no footer (footer={false}), so the bottom of the
               sheet is the footer, which is where komoot and AllTrails both
               put this. It used to sit directly under the heading, above the

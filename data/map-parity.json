@@ -2,6 +2,16 @@
  "_about": "Every way the maps differ between website, iPhone and Android, and what is owed. scripts/mapparity.py refuses a push that changes one platform's map without touching this file; qa check_map_parity_ledger() holds its shape. status: open (a platform owes the change), one-sided (different on purpose, with why), done. Hidde, 2026-11-20: \"niet alles moet hetzelfde maar als het kan wel\".",
  "rows": [
   {
+   "what": "No explanatory text under the world map's list: the list of trees ends the sheet",
+   "since": "2026-12-15",
+   "web": "ExploreMap.astro: the search-engine prose (What is on this map, The tightest walks, Islands, What is on it, Browse another way) is removed in every language; only the language picker stays under the list",
+   "ios": "MapTab's list never had such text; nothing owed",
+   "android": "The same as iOS; nothing owed",
+   "status": "one-sided",
+   "owed": "",
+   "why": "The text existed on the website only"
+  },
+  {
    "what": "Before a map's first frame, the empty map shows the page's ground colour, never a white or grey flash",
    "since": "2026-12-13",
    "web": "MapLibre GL draws into a canvas over the page's own background; no load colour of its own, nothing owed",
