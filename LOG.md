@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 session: a reader's tree can no longer lose its lead
+
+- **Why cop_064 lay still for a day**: on 2026-12-14 reader-judge.yml pushed data/sightings-processed.json ("lead") without data/leads/_sightings.json. The judge, which normally pushes the lead, failed within a second in run after run that afternoon (it looks like the usage limit), so the tree stood as handled with nothing to judge. All 62 rows marked `lead` were checked: no other lead is missing.
+- **Fixed**: both workflows save the two files together; sightings_inbox.py files a lost lead again by itself (`lost_lead`); reader_backlog.py names one at once, not after 24 hours. Test: scripts/test_lost_lead.py, run by qa.py's source checks.
+- **The Bradford stop** (one common name, two Latin names) was only refused by the site build. preflight.py now refuses it too, before a push (`check_one_latin_name_per_common_name`), for trees with a web page, as the build does.
+- Still so: one tree the checks refuse holds back the whole deploy. The Akaroa kind (hero photo size) is only seen on the built site.
+
 ## 2026-12-15 session: the 29 new New Zealand trees get their web pages
 
 - Hidde's yes ("ja"), before the New Zealand press mails, the route Ireland took on 2026-12-05: data/app-first-released.json. The pages carry the googlebot noindex of the reader cut. A place with one tree has no place page, so a press mail links to the tree itself. Eleven texts cut again to what is known, and the Auckland and Christchurch page texts no longer count five and six trees. Later New Zealand trees stay app first.

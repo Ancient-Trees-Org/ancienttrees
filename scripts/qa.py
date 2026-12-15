@@ -1193,6 +1193,18 @@ def check_nothing_mailed_is_lost():
     return out
 
 
+def check_a_readers_lead_is_never_lost():
+    """A tree marked `lead` keeps its lead: scripts/test_lost_lead.py (no
+    network). 2026-12-14, cop_064: the mark was pushed without the lead."""
+    import subprocess
+    root = Path(__file__).resolve().parent.parent
+    r = subprocess.run([sys.executable, str(root / "scripts" / "test_lost_lead.py")],
+                       capture_output=True, text=True, cwd=root, timeout=120)
+    if r.returncode:
+        return ["scripts/test_lost_lead.py fails: " + (r.stdout + r.stderr).strip()[-400:]]
+    return []
+
+
 def check_fixed_bugs_reach_the_digest():
     """The digest shows what was fixed since Hidde last looked, and every
     fixed bug names the commit that fixed it (the date the table goes by).
@@ -6239,6 +6251,7 @@ def main():
         check_the_privacy_page_names_what_we_store,
         check_a_given_photo_records_the_yes,
         check_nothing_mailed_is_lost,
+        check_a_readers_lead_is_never_lost,
         check_sign_in_buttons_never_grey_while_one_works,
         check_the_copyright_route_holds,
         check_an_old_cc_photo_keeps_its_credit,

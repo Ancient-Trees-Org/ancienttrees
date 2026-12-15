@@ -15,6 +15,8 @@ Counted, each only when older than MAX_HOURS:
   - feedback with no ledger row (scripts/feedback.py);
   - readers' notes that doubt a tree, still open in data/note-checks.json
     (scripts/note_checks.py, Hidde 2026-11-29).
+And counted AT ONCE, without the day: a photograph marked `lead` with no lead
+in data/leads/_sightings.json (lost_leads below), because nobody can judge it.
 Items that wait on purpose are not counted: a `needs_hidde` or `doubt` row is
 already in front of him.
 
@@ -49,6 +51,11 @@ def late():
                 out.append("reader lead waiting: %s (seen %s)" % ((l.get("sighting_id") or "?")[:12], l.get("seen")))
     except Exception as e:  # noqa: BLE001
         out.append("leads unreadable (%s)" % str(e)[:60])
+    try:
+        for sid in lost_leads():
+            out.append("reader's tree marked as a lead but its lead is gone: %s" % sid[:12])
+    except Exception as e:  # noqa: BLE001
+        out.append("lost leads unreadable (%s)" % str(e)[:60])
     try:
         import note_checks
         for k, v in note_checks.late(MAX_HOURS):
@@ -102,6 +109,18 @@ def late():
         except Exception as e:  # noqa: BLE001
             out.append("copyright notices unreadable (%s)" % str(e)[:60])
     return out
+
+
+def lost_leads(done=None, leads=None):
+    """Sighting ids marked `lead` that have no lead (2026-12-14, cop_064)."""
+    if done is None:
+        with open(os.path.join(ROOT, "data", "sightings-processed.json"), encoding="utf-8") as fh:
+            done = json.load(fh).get("done", {})
+    if leads is None:
+        with open(os.path.join(ROOT, "data", "leads", "_sightings.json"), encoding="utf-8") as fh:
+            leads = json.load(fh).get("leads", [])
+    have = {str(l.get("sighting_id")).lower() for l in leads}
+    return sorted(k for k, v in done.items() if v.get("outcome") == "lead" and k.lower() not in have)
 
 
 def trees_without_a_verdict(key, cut_ts):
