@@ -1226,6 +1226,24 @@
     "species": "Common Hackberry"
    }
   },
+  "30ddde6f-3814-4fb6-838b-ea1664b7e60c": {
+   "seen_at": "2026-12-15T17:50:48",
+   "tree": "franklin-tennessee/fwo_002",
+   "values": {
+    "age": "200 years",
+    "girth_cm": 210,
+    "lat": 35.903155,
+    "lng": -86.859249,
+    "months": [
+     11,
+     11,
+     11
+    ],
+    "name": "Battle of Franklin Osage orange",
+    "note": "87473dfbd20334ac",
+    "species": "Osage Orange"
+   }
+  },
   "313c857a-ab44-4040-8562-8d940acc213e": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "fukuoka/fuk_019",
