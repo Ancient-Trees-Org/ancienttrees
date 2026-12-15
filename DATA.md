@@ -26,6 +26,52 @@ event on the list is unaffected.
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## Weekly analysis 2026-12-15
+
+Twentieth weekly analysis. Reads 12-07 to 12-13 against 11-30 to 12-06, from the 12-14 daily entry (Google's last two days are partial or lagging; Apple's 12-14 is not in; Bing's 12-13 and 12-14 are empty).
+
+**Scorecard**
+
+| Week | Google impr. | Google clicks | CTR | Bing impr. / clicks | Visitors (GA, new) | From Google | iPhone downloads | Android new phones | New accounts | Saves | Readers' contributions |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 11-30 to 12-06 | 342 | 72 | 21% | 1,387 / 43 | 205 | 19 | 506 | 25 | 90 | 127 | 194 |
+| 12-07 to 12-13 | 373 | 43 | 12% | 1,210 / 48 (5 days) | 127 | 15 | 172 | 598 | 807 | 130 | 180 |
+
+Per day (12-08 to 12-14), new accounts 11 / 4 / 12 / 7 / 130 / 426 / 217; Android new phones 2 / 3 / 3 / 3 / 127 / 451 / 206; saves 12 / 6 / 11 / 3 / 11 / 71 / 16; Google clicks 12-07 to 12-13: 6 / 2 / 12 / 6 / 7 / 4 / 6. Device and per-visit ratios are not in the entries, so none is claimed. Ratios that can be read: saves per new account fell from 1.4 (127 on 90) to 0.16 (130 on 807), and trees opened per app phone is about 2.7 (5,053 on 1,877).
+
+**Outreach yield** (data/mail-yield.json, mailbox read true, built 12-15; weeks keyed by the Monday of our first mail; week before last = 11-30)
+
+| Group | Mailed, week of 11-30 | Answered of those | Mailed, total | Answered, total | Rate | Linked |
+|---|---:|---:|---:|---:|---:|---:|
+| archive | 0 | 0 | 27 | 7 | 26% | 0 |
+| nature | 2 | 0 | 86 | 8 | 9% | 1 |
+| guide | 2 | 0 | 48 | 2 | 4% | 1 |
+| source | 0 | 0 | 64 | 9 | 14% | 0 |
+| press | 23 | 0 | 336 | 15 | 4% | 0 |
+| tourism | 0 | 0 | 20 | 6 | 30% | 0 |
+| garden | 0 | 0 | 97 | 11 | 11% | 0 |
+| society | 0 | 0 | 149 | 25 | 17% | 1 |
+| council | 0 | 0 | 61 | 10 | 16% | 0 |
+| other | 105 | 8 | 3,390 | 168 | 5% | 2 |
+
+The week of 11-30 sent 132 mails and 8 answered (6%). The week of 12-07 sent 1,105 (other 1,026, press 58, nature 1, guide 1, council 1; the Android wave 3 mail of 12-13 sits inside it) and 20 answered so far, too young to judge. The week of 12-14 has 70 so far (press 47, 2 answers). Links stay at five in all, none new for four weeks. Press: 336 mails, 15 answers, 0 links.
+
+**What moved:**
+1. The Android launch, not search, drove the week: 598 new Android phones and 807 accounts, most of them on 12-12 to 12-14 after our own wave 3 mail (1,874 sent 12-13). The UK took 235 new phones on 12-13 against a normal 5; the digest traces it to that mail.
+2. Those accounts hardly engage: saves 130 (flat on 127), trees collected 51 in 7 days, on 1,877 app phones. Phones back within 30 days 3 of 16 (8 of 15 before): small base, direction down.
+3. Google is at the floor: 43 clicks on 373 impressions, daily clicks 2 to 12, brand queries only ("ancient trees app" 81 of 758 impressions in 10 days at position 1, "ancient trees" position 8). No tree query appears. Bing 1,210 impressions and 48 clicks over five days, against 1,831 and 59 for the week before.
+4. Readers' contributions held: 180 against 194 (72 trees, 78 iPhone photos, 43 Android photos, 42 of them on the three launch days). People who uploaded: 526 (+55 on the week), 105 on more than one day (+18); 1,013 of 5,479 trees have a photograph of their own (+64).
+5. New website visitors fell to 127 (205 before), 15 from Google. iOS and Android next-version lights are red (build failure on main), the web live light orange (a new TypeError on `indexOf` in an inline script).
+
+**Suggestions, ranked:**
+1. **[run]** Fix the red builds on main and the new web error. iOS and Android both show a build failure and the web has a new error type; the 598 Android phones are exactly who meets them. Rung-2 work, health.py already rings.
+2. **[run]** Read the Android wave 3 cohort at day 7 (PostHog): of 807 new accounts, how many opened on a second day, saved or sent a photo. Saves per account of 0.16 against 1.4 says the wave bought phones, not use; this decides whether a wave 4 is worth the same mail.
+3. **[FOR HIDDE]** Outreach by yield: 3,390 "other" mails gave 168 answers (5%) and 2 links; archive (26%), tourism (30%) and society (17%) answer far better on 20 to 149 mails each. Press is 336 mails, 4% answered, 0 links. Decide whether the press machine keeps its volume or the effort goes to archive and society asks (photographs unique to us are what puts a page in Google, per the reader cut).
+4. **[sessie]** Four feedback rows wait on him (2431, 2439, 2530, 2550), each with a reply drafted, plus 8 readers' trees to inspect; one is a Perth ambassador mid-conversation. Readers are the line that grows steadily, so answer them first.
+5. **[run]** Search-term gaps from the 12-14 list: indonesia (2), brisb, buenos, ekero, haili street kamani, islington, pitts, somer, stoke, wageningen. Check each against data/cities, leads and register scouting; Australia and the Netherlands are open or focus countries with Android spikes (23 and 18 phones on 12-14).
+
+**Watch next week:** whether new accounts fall back under 20 a day and saves and photos per account hold; Android photos after the launch days (42 in 3 days); answers to the week of 12-07's 1,105 mails; the three red lights back to green.
+
 ## 2026-12-14 (previous UTC day)
 
 **Today: 9 tree submissions and an ambassador request for Perth and 7 feedback reports arrived yesterday (964 submissions of every kind in all); 217 accounts were opened yesterday (2137 accounts in all).**
