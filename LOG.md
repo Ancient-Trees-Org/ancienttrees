@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 session: the Akaroa photograph that held every deploy
+
+- **Three deploys in a row failed** (15:42, 15:48 and 16:06 UTC) on one check: Akaroa's hero photograph is 500px, and its second tree, with a web page since this afternoon, has one of 768px. `hero_tree_id` in data/cities/akaroa.json is now akr_002; the photograph was looked at (whole trunk, crown, sign). The oldest tree and the page's text stay with akr_001.
+
 ## 2026-12-15 reader judge: three Chartwell photos in the gallery, 18 note checks closed
 
 - **The Chartwell Sequoia (Westerham)** has three more photographs from a new visitor, all looked at and all this trunk (GPS 8 to 16 m from our pin). Two show the visitor with the tree, so they are marked as posed and go in the gallery; the third is a dusk view of the trunk, also in the gallery. The autumn photo from another visitor still leads.
