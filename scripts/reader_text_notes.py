@@ -172,14 +172,14 @@ def candidates():
             # Any words, whenever typed: the build decides, not a date.
             body = eligible(row.get("note"), "9999", "0000")
             if body and app_said_so(sends, row["user_id"], sent[sid.lower()]):
-                found.append((tree_id, row["user_id"], body))
+                found.append((tree_id, row["user_id"], body, sent[sid.lower()]))
         if tip and WEB_SINCE:
             rows = supa(f"/rest/v1/submissions?id=eq.{tip}&select=user_id,why,created_at") or []
             for r in rows:
                 body = eligible(r.get("why"), r.get("created_at"), WEB_SINCE)
                 if body and r.get("user_id"):
-                    found.append((tree_id, r["user_id"], body))
-    return [(t, u, b) for t, u, b in found if not ours.is_ours(u)]
+                    found.append((tree_id, r["user_id"], body, r["created_at"]))
+    return [f for f in found if not ours.is_ours(f[1])]
 
 
 def follow(sid):
@@ -214,7 +214,7 @@ def main(argv):
                         "(code|tree_id) -> date. Codes, never ids; the words stay in Supabase.",
                "written": {}}
     n = 0
-    for tree_id, uid, body in candidates():
+    for tree_id, uid, body, sent_at in candidates():
         key = f"{people.ref(uid)}|{tree_id}"
         if key in rec["written"] or tree_id in rec.get("left", {}):
             continue
@@ -222,7 +222,8 @@ def main(argv):
             print(f"  would write {key}: {body[:80]}")
             continue
         supa("/rest/v1/tree_notes?on_conflict=user_id,tree_id", "POST",
-             {"user_id": uid, "tree_id": tree_id, "body": body},
+             # Dated the day they sent it, not the day we placed it (2026-12-15).
+             {"user_id": uid, "tree_id": tree_id, "body": body, "created_at": sent_at},
              prefer="resolution=ignore-duplicates,return=minimal")
         rec["written"][key] = datetime.date.today().isoformat()
         n += 1

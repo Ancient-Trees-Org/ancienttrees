@@ -2,21 +2,21 @@
   "city": "Ipswich",
   "country": "United Kingdom",
   "status": "needs_curation",
-  "intro": "Ipswich is Suffolk's county town, at the head of the Orwell estuary. We map one tree here, sent to us by a reader: a huge pollarded oak in woodland on the slope just east of Bourne Park, on the south side of the town. Its trunk is a mass of burrs and folds, nearly eight metres round by the reader's measure, with a ring of old cut limbs at the top. We do not yet know its age.",
-  "meta_description": "The great pollard oak by Bourne Park in Ipswich: a huge burred trunk a reader photographed, where it stands and what we know.",
-  "question_meta": "Ipswich's one mapped tree is a huge pollarded oak in woodland by Bourne Park, sent to us by a reader.",
-  "question_answer": "The only tree we map in Ipswich is the Great Pollard Oak by Bourne Park, a pedunculate oak in woodland just east of the park, off Wherstead Road. A reader puts its girth at 760 centimetres; its age is not yet known and no register we have checked lists it.",
-  "question_context": "A reader photographed this oak in December and sent it to us through the app, with two photographs and a girth of 760 centimetres, and that is most of what we know about it. It stands in woodland on the slope east of Bourne Park, the council park on the south side of Ipswich, among Scots pines and birches. The trunk is short and enormously thick, covered in burrs and folds, and a bare earth path has been worn round its foot. At the top of the bole a ring of thick limbs breaks out all together, the sign of a pollard, a tree cut back again and again for wood above the reach of grazing animals. Pollarding can let an oak live far longer than one left alone, and nobody has cut this one for many years, so its limbs have grown into a wide crown. The girth is the reader's figure; we have not found a measurement, a register entry or a written record of the tree, so its age is open. If you know its history, tell us on its page and we will add what you know as yours.",
+  "intro": "Ipswich is Suffolk's county town, at the head of the Orwell estuary. We map one tree here, sent to us by a visitor: a huge pollarded oak in woodland on the slope just east of Bourne Park, on the south side of the town. Its trunk is a mass of burrs and folds, nearly eight metres round by the visitor's measure, with a ring of old cut limbs at the top. We do not yet know its age.",
+  "meta_description": "The great pollard oak by Bourne Park in Ipswich: a huge burred trunk a visitor photographed, where it stands and what we know.",
+  "question_meta": "Ipswich's one mapped tree is a huge pollarded oak in woodland by Bourne Park, sent to us by a visitor.",
+  "question_answer": "The only tree we map in Ipswich is the Great Pollard Oak by Bourne Park, a pedunculate oak in woodland just east of the park, off Wherstead Road. A visitor puts its girth at 760 centimetres; its age is not yet known and no register we have checked lists it.",
+  "question_context": "A visitor photographed this oak in December and sent it to us through the app, with two photographs and a girth of 760 centimetres, and that is most of what we know about it. It stands in woodland on the slope east of Bourne Park, the council park on the south side of Ipswich, among Scots pines and birches. The trunk is short and enormously thick, covered in burrs and folds, and a bare earth path has been worn round its foot. At the top of the bole a ring of thick limbs breaks out all together, the sign of a pollard, a tree cut back again and again for wood above the reach of grazing animals. Pollarding can let an oak live far longer than one left alone, and nobody has cut this one for many years, so its limbs have grown into a wide crown. The girth is the visitor's figure; we have not found a measurement, a register entry or a written record of the tree, so its age is open. If you know its history, tell us on its page and we will add what you know as yours.",
   "hero_tree_id": "ips_001",
   "oldest_tree_id": "ips_001",
   "faq": [
     {
       "q": "Where is the pollard oak at Bourne Park?",
-      "a": "In woodland on the slope just east of Bourne Park, off Wherstead Road on the south side of Ipswich. Our pin marks the spot the reader photographed it from."
+      "a": "In woodland on the slope just east of Bourne Park, off Wherstead Road on the south side of Ipswich. Our pin marks the spot the visitor photographed it from."
     },
     {
       "q": "How old is it?",
-      "a": "We do not know yet. A reader measured its girth at 760 centimetres, which points to a great age, but no register or source we have checked gives one."
+      "a": "We do not know yet. A visitor measured its girth at 760 centimetres, which points to a great age, but no register or source we have checked gives one."
     },
     {
       "q": "Can I visit it?",
@@ -34,7 +34,7 @@
         "longitude": 1.1492543,
         "neighbourhood": "Stoke Park"
       },
-      "story": "On the wooded slope just east of Bourne Park, on the south side of Ipswich, a reader stopped in December at this oak and sent us two photographs. They put its girth at 760 centimetres, nearly eight metres round, which would make it one of the biggest oaks in Suffolk. That figure is theirs; we have not seen it measured anywhere else.\n\nThe photographs make it easy to believe. The trunk is a mass of burrs, folds and swellings from the ground to about head height and beyond, its roots running out over a path worn bare round its foot. Then, at the top of the bole, it stops and a ring of thick limbs breaks out all at once. That is the mark of a pollard, a tree cut back again and again above the reach of grazing animals, for poles and firewood, which slows it down and can let it live far longer than an oak left alone. Nobody has cut this one for a long time, and the limbs have grown into a wide crown of their own among the pines and birches.\n\nThe reader names it a pedunculate oak, the common English oak, and the leaves round its feet agree. We know nothing yet of its age or history, and no register we have checked lists it. If you know what people in Ipswich say about it, tell us here.\n\nWalk the worn path all the way round the trunk.",
+      "story": "All the limbs of this oak start at the same height. It was once pollarded, cut back again and again for wood above the reach of grazing animals, and the limbs have since grown into a wide crown. It stands in the woodland just east of Bourne Park in Ipswich. A visitor measured the trunk at 7.6 metres round.",
       "how_to_recognise": "In woodland among pines and birches: a short, enormously thick oak trunk covered in burrs and folds, with a bare earth path worn round its foot and a ring of thick old limbs breaking out all together at the top.",
       "verified_sources": [],
       "access": "In woodland on the slope just east of Bourne Park, off Wherstead Road; a worn path runs round its foot. We do not know for certain whether a public path passes it.",

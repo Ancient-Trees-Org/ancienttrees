@@ -2,11 +2,11 @@
   "city": "Brook",
   "country": "United Kingdom",
   "status": "needs_curation",
-  "intro": "Brook is a small village in Kent at the foot of the North Downs, a few kilometres east of Ashford and close to Wye. We map one tree here, sent to us by a reader: a black poplar in a hedgerow whose huge trunk has split open at the base into a hollow you could stand in, with old ivy climbing its front. We do not yet know its age.",
-  "meta_description": "The hollow black poplar at Brook, near Ashford in Kent: a huge hedgerow trunk a reader photographed, where it stands and what we know.",
-  "question_meta": "Brook's one mapped tree is a hollow black poplar in a hedgerow, sent to us by a reader; its age is not yet known.",
+  "intro": "Brook is a small village in Kent at the foot of the North Downs, a few kilometres east of Ashford and close to Wye. We map one tree here, sent to us by a visitor: a black poplar in a hedgerow whose huge trunk has split open at the base into a hollow you could stand in, with old ivy climbing its front. We do not yet know its age.",
+  "meta_description": "The hollow black poplar at Brook, near Ashford in Kent: a huge hedgerow trunk a visitor photographed, where it stands and what we know.",
+  "question_meta": "Brook's one mapped tree is a hollow black poplar in a hedgerow, sent to us by a visitor; its age is not yet known.",
   "question_answer": "The only tree we map in Brook is the Hollow Black Poplar of Brook, a black poplar (Populus nigra) in a hedgerow near Troy Town Lane. Its age has not been recorded anywhere we know of, so we cannot yet say how old it is.",
-  "question_context": "A reader photographed this poplar in spring and sent it to us through the app, and that photograph is what we know of it so far. It shows the bottom of a very large trunk that has opened at the base into a wide hollow, its two sides standing apart with bare earth between them, while the grey bark outside is cut into deep ridges and climbed by old ivy. The reader measured it at about six metres round, which would make it a big tree for a black poplar, a native tree that has become rare in the English countryside and now survives mostly in hedges and beside ditches. Hollow trunks are common in old trees and do not mean the tree is dying, but they do make age hard to read, because the oldest rings are the ones that have rotted away. We have no register entry, no planting date and no written record of it. If you have measured it, or know what people in Brook say about it, tell us on its page and we will add what you know as yours.",
+  "question_context": "A visitor photographed this poplar in spring and sent it to us through the app, and that photograph is what we know of it so far. It shows the bottom of a very large trunk that has opened at the base into a wide hollow, its two sides standing apart with bare earth between them, while the grey bark outside is cut into deep ridges and climbed by old ivy. The visitor measured it at about six metres round, which would make it a big tree for a black poplar, a native tree that has become rare in the English countryside and now survives mostly in hedges and beside ditches. Hollow trunks are common in old trees and do not mean the tree is dying, but they do make age hard to read, because the oldest rings are the ones that have rotted away. We have no register entry, no planting date and no written record of it. If you have measured it, or know what people in Brook say about it, tell us on its page and we will add what you know as yours.",
   "hero_tree_id": "bko_001",
   "oldest_tree_id": "bko_001",
   "faq": [
@@ -20,7 +20,7 @@
     },
     {
       "q": "Can you walk up to it?",
-      "a": "The reader who sent it says a footpath passes it, beside a brook near Troy Town Lane. Stay on the path and admire it from there."
+      "a": "The visitor who sent it says a footpath passes it, beside a brook near Troy Town Lane. Stay on the path and admire it from there."
     }
   ],
   "trees": [
@@ -35,8 +35,8 @@
         "neighbourhood": "Brook"
       },
       "how_to_recognise": "A massive grey trunk in the hedgerow, split open at the base into a hollow wide enough to stand in, with thick twisting ivy stems climbing its front.",
-      "access": "In a hedgerow beside a brook near Troy Town Lane in Brook. The reader who sent it says a footpath passes it.",
-      "story": "A reader walking near Brook, a small village at the foot of the North Downs east of Ashford, sent us this black poplar. \"Veteran Black Poplar located alongside a brook and also hollow,\" they wrote, \"by far the biggest and oldest poplar in the area.\"\n\nIts trunk has split open at the base. The two sides stand apart like the walls of a doorway, and between them the tree is hollow down to the bare earth, a dark room inside the trunk. The bark outside is grey and cut into deep ridges, and ivy has climbed it in ropes as thick as a wrist. A hollow like this does not mean the tree is dying. Many old trees rot out at the heart and carry on living in the shell, which is often stronger for it.\n\nThe reader measured the trunk at about six metres round and tells us mistletoe grows in it. If their figure holds, this is a big tree for its kind. The native black poplar has become rare in the English countryside, and old ones survive mostly in hedges and along ditches where nobody cleared them. A footpath passes it, and the reader wonders whether it once marked an old boundary.\n\nThe same reader puts its age at about 300 years. If you know more, tell us here.\n\nCome in spring, as the reader did, when the hedge around it is in fresh leaf.",
+      "access": "In a hedgerow beside a brook near Troy Town Lane in Brook. The visitor who sent it says a footpath passes it.",
+      "story": "The trunk of this black poplar has split open at the base into a hollow big enough to stand in. Hollow trunks are common in old trees and do not mean the tree is dying. A visitor measured this one at about six metres round. It stands in a hedgerow near the village of Brook in Kent.",
       "verified_sources": [],
       "found_by_reader": {
         "sighting_id": "2c5fb43d-1f1e-4a52-a7f4-5c1e59bae681",
@@ -99,7 +99,7 @@
           "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-12 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
       ],
-      "age_estimate": "about 300 years by a reader's estimate",
+      "age_estimate": "about 300 years by a visitor's estimate",
       "age_min": 300,
       "age_max": 300,
       "age_basis": "source"

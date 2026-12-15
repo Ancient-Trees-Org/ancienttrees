@@ -24,8 +24,9 @@ calibration standard). Do not read CLAUDE.md.
 
 ## The story
 
-40 to 80 words of fact, the way an encyclopedia opens (Hidde, 2026-12-15): what
-it is, where it stands, how old, why it is special. No mood, no description of
+40 to 80 words of fact (Hidde, 2026-12-15). Open with the thing somebody would
+tell a friend about this tree, then what it is, where it stands and how old.
+Never end on what is not known. No mood, no description of
 the photograph, no "stand here and look up". Go longer, up to 250, only when a
 written source gives a real story; never to fill.
 
@@ -33,10 +34,11 @@ Never quote or retell what a visitor wrote: their words stand under ours as
 their own note. Never write "a reader". A fact only a visitor gave says so:
 "about five metres round, as a visitor measured it".
 
-> A flooded gum at the gate of St Stephen's Church, on Toodyay's main street.
-> The Shire of Toodyay puts it at over 375 years old; the plaque on its trunk
-> says more than 390, with a girth of 8.1 metres. A petition saved it when the
-> road was widened in the early 1880s.
+> Guildford almost lost this flooded gum in 2026. A plan to cut it down for a
+> new house was withdrawn after strong local opposition. Echo News calls it the
+> oldest and largest native tree left in the town and reports that it is
+> believed to have been a Noongar gathering tree. It stands about twenty metres
+> high on the corner of Helena and Stephen Streets.
 
 Where sources disagree, the story says so in
 plain words; stating a range or a dispute honestly reads better than false

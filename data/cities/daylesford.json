@@ -2,7 +2,7 @@
   "city": "Daylesford",
   "country": "Australia",
   "status": "needs_curation",
-  "intro": "Daylesford is a spa town in the central highlands of Victoria, and above it on Wombat Hill sits a botanic garden set aside in 1854 and now on the Victorian Heritage Register. Its old conifers and broadleaf trees give the hill its shape. Two of them were sent to us by a reader: a blue Atlas cedar wearing a National Trust plaque, and a horse chestnut whose crown spreads wider than it is tall.",
+  "intro": "Daylesford is a spa town in the central highlands of Victoria, and above it on Wombat Hill sits a botanic garden set aside in 1854 and now on the Victorian Heritage Register. Its old conifers and broadleaf trees give the hill its shape. Two of them were sent to us by a visitor: a blue Atlas cedar wearing a National Trust plaque, and a horse chestnut whose crown spreads wider than it is tall.",
   "meta_description": "Two old trees in Daylesford's Wombat Hill Botanic Gardens, a National Trust-listed blue Atlas cedar and a spreading horse chestnut: where they stand.",
   "hero_tree_id": "dyl_001",
   "oldest_tree_id": "dyl_001",
@@ -11,7 +11,7 @@
       "id": "dyl_001",
       "name": "The Blue Atlas Cedar of Wombat Hill",
       "species": "Blue Atlas Cedar (Cedrus atlantica f. glauca)",
-      "age_estimate": "about 160 years, by a reader's estimate",
+      "age_estimate": "about 160 years, by a visitor's estimate",
       "age_min": null,
       "age_max": null,
       "age_basis": "source",
@@ -27,7 +27,7 @@
         "Plaque on the trunk: National Trust, 'Listed on the Register of Significant Trees of Victoria, Cedrus atlantica f. glauca, Blue Atlas Cedar', photographed by a reader 2026-12",
         "Victorian Heritage Database, Daylesford Botanic Gardens (H2202), vhd.heritagecouncil.vic.gov.au/places/1803"
       ],
-      "story": "A National Trust plaque is screwed to the trunk of this cedar, at about chest height, and it says what the tree is worth: \"Listed on the Register of Significant Trees of Victoria.\" Cedrus atlantica f. glauca, it reads, Blue Atlas Cedar.\n\nIt stands on the lawn of the Wombat Hill Botanic Gardens in Daylesford, a garden set aside in 1854 and now on the Victorian Heritage Register, known for the conifers planted in it in the nineteenth century. The cedar is the kind of tree the gardens were stocked with. A thick trunk, crusted with grey-green lichen, divides low into limbs that run out almost level, and above them the crown is the blue-grey the glauca form is named for.\n\n\"A magnificent Blue Atlas Cedar,\" wrote the reader who sent it, and they put it at about 160 years old. That figure is theirs, not the register's, and we have not seen a planting date. Walk round to the plaque, then step back to the far side of the lawn to see the whole crown.",
+      "story": "A plaque on the trunk of this blue Atlas cedar says it is on the National Trust's Register of Significant Trees of Victoria. It stands on the lawn of the Wombat Hill Botanic Gardens, set aside in 1854 on the hill above Daylesford. Its limbs sweep out almost level from a thick trunk crusted with lichen.",
       "curation_status": "flagged",
       "location_precision": "confirmed",
       "pin_source": {
@@ -126,7 +126,7 @@
   ],
   "question_meta": "Two old trees in Daylesford's Wombat Hill Botanic Gardens, a National Trust-listed blue Atlas cedar and a spreading horse chestnut: where they stand.",
   "question_answer": "The Blue Atlas Cedar of Wombat Hill, listed on the National Trust's Register of Significant Trees of Victoria, stands on a lawn in the Wombat Hill Botanic Gardens in Daylesford, free to visit.",
-  "question_context": "The Wombat Hill Botanic Gardens in Daylesford were set aside in 1854 and are on the Victorian Heritage Register. A reader sent us two of their old trees. The blue Atlas cedar, Cedrus atlantica f. glauca, carries a National Trust plaque reading \"Listed on the Register of Significant Trees of Victoria\", and stands on a lawn with a trunk crusted in lichen and limbs that sweep out level. The horse chestnut grows beside a path a few steps away, a short fluted trunk under a crown wider than it is tall, with one long limb reaching across the path and an old gun on a plinth at its foot. The reader puts the cedar at about 160 years and the chestnut at about 130; those ages are theirs, not a record. Both are free to see during the gardens' open hours, and the walk between them takes under a minute, so a visit to one is a visit to both.",
+  "question_context": "The Wombat Hill Botanic Gardens in Daylesford were set aside in 1854 and are on the Victorian Heritage Register. A visitor sent us two of their old trees. The blue Atlas cedar, Cedrus atlantica f. glauca, carries a National Trust plaque reading \"Listed on the Register of Significant Trees of Victoria\", and stands on a lawn with a trunk crusted in lichen and limbs that sweep out level. The horse chestnut grows beside a path a few steps away, a short fluted trunk under a crown wider than it is tall, with one long limb reaching across the path and an old gun on a plinth at its foot. The visitor puts the cedar at about 160 years and the chestnut at about 130; those ages are theirs, not a record. Both are free to see during the gardens' open hours, and the walk between them takes under a minute, so a visit to one is a visit to both.",
   "faq": [
     {
       "q": "Can I visit the Blue Atlas Cedar of Wombat Hill?",

@@ -4,7 +4,9 @@
 
 The Perth ambassador found her tree with "a description that wasn't in my words and referred to me as a 'reader'"; an Android tester asked for shorter generated text. Hidde: "als mensen goede tekst aanleveren, dan heb ik veel liever dat je die letterlijk bij hun tekst houdt", "een basale tekst van 40 tot 80 woorden van ons prima", "een lang verhaal alleen als het er is". So the story holds facts and is never blended with what somebody sent; their words stand under it as their note (the words already went up for website tips, and never for the apps: the script asked sightings for a `created_at` that table does not have, and its date was never set). For the apps the build they typed in decides, read from PostHog, because half the iPhones still send from 1.0.4, whose field promised nothing. Replaces "Readers' words go on the page, quoted" (2026-10-22), except for mail.
 
-Not decided yet: rewriting the stories already live (ten examples shown to Hidde first), and a Description field in Suggest an edit, with the person who added the tree and the place's ambassador editing at once and everybody else pending (mockup shown 2026-12-15).
+Same day, after the first drafts: they open with the thing worth telling, never with species and street ("iets te droog"); an ambassador's own description is the story word for word; a placed note carries the day it was sent. The ten examples are live.
+
+Not decided yet: rewriting the other stories already live, and a Description field in Suggest an edit, with the person who added the tree and the place's ambassador editing at once and everybody else pending (mockup shown 2026-12-15).
 
 ## 2026-12-14: a tree you added says "Pending" until we have looked
 

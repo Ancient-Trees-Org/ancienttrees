@@ -2520,7 +2520,7 @@ def check_a_readers_age_reaches_the_page():
             for sid in sids:
                 if sid in ages and said in ("", "not documented", "unknown"):
                     out.append("%s/%s: its reader gave an age of %s (sighting %s) and the page "
-                               "states none. Put it in as the reader's estimate (sev_044's "
+                               "states none. Put it in as by a visitor's estimate (sev_044's "
                                "wording), Hidde 2026-10-15." % (d.get("city"), t["id"], ages[sid], sid[:8]))
     return out
 

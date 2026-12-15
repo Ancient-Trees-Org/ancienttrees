@@ -2,17 +2,17 @@
   "city": "Mumbai",
   "country": "India",
   "status": "needs_curation",
-  "intro": "Mumbai's older streets are shaded by trees planted generations ago, and readers have sent us three of them. In Mahim a pavement fig has grown its roots over an iron tree guard and a small tiled shrine until only the arrowheads show. In Parel the rain trees of Dr S S Rao Marg meet over the road in a green tunnel. And in Fort a fig pours its roots down a mural wall, each one painted a different colour. We would love to hear of more.",
-  "meta_description": "Three Mumbai street trees readers photographed: a fig in Mahim that swallowed its railings, Parel's rain-tree tunnel, and a fig with painted roots.",
+  "intro": "Mumbai's older streets are shaded by trees planted generations ago, and visitors have sent us three of them. In Mahim a pavement fig has grown its roots over an iron tree guard and a small tiled shrine until only the arrowheads show. In Parel the rain trees of Dr S S Rao Marg meet over the road in a green tunnel. And in Fort a fig pours its roots down a mural wall, each one painted a different colour. We would love to hear of more.",
+  "meta_description": "Three Mumbai street trees visitors photographed: a fig in Mahim that swallowed its railings, Parel's rain-tree tunnel, and a fig with painted roots.",
   "hero_tree_id": "mum_001",
   "oldest_tree_id": "mum_001",
   "question_meta": "Which old trees can you walk to in Mumbai? A fig that swallowed its iron guard, the rain trees of Parel, and a fig with painted roots in Fort.",
-  "question_answer": "We map three Mumbai trees so far, all sent by readers: a fig on Savarkar Marg in Mahim whose roots have grown over its old iron tree guard and shrine, the huge rain trees of Dr S S Rao Marg in Parel, and a fig on Roychand Avenue in Fort whose roots run down a mural wall, painted in bright colours. None has a recorded age yet.",
-  "question_context": "All three trees came to us from readers who photographed them, so the pins mark where they stood. The first is a fig on a pavement in Mahim. Somebody once fenced it with an iron guard and built a tiled platform at its foot for offerings; the fig's roots have since grown over both, and only the rusted arrowheads of the railings still show through. The second is a stretch of Dr S S Rao Marg, Govt Gate Road, in Parel, where rain trees from tropical America, planted along Indian roads for their shade, have grown wide enough for the crowns on either side to meet over the traffic. The third is a fig near Hutatma Chowk in Fort, growing behind railings on top of a wall; its roots have come down the street side through a mural of painted computer keys, and someone has painted every root a different colour. We know no planting dates for any of them yet. If you know these trees, or another old tree in Mumbai worth the walk, tell us.",
+  "question_answer": "We map three Mumbai trees so far, all sent by visitors: a fig on Savarkar Marg in Mahim whose roots have grown over its old iron tree guard and shrine, the huge rain trees of Dr S S Rao Marg in Parel, and a fig on Roychand Avenue in Fort whose roots run down a mural wall, painted in bright colours. None has a recorded age yet.",
+  "question_context": "All three trees came to us from visitors who photographed them, so the pins mark where they stood. The first is a fig on a pavement in Mahim. Somebody once fenced it with an iron guard and built a tiled platform at its foot for offerings; the fig's roots have since grown over both, and only the rusted arrowheads of the railings still show through. The second is a stretch of Dr S S Rao Marg, Govt Gate Road, in Parel, where rain trees from tropical America, planted along Indian roads for their shade, have grown wide enough for the crowns on either side to meet over the traffic. The third is a fig near Hutatma Chowk in Fort, growing behind railings on top of a wall; its roots have come down the street side through a mural of painted computer keys, and someone has painted every root a different colour. We know no planting dates for any of them yet. If you know these trees, or another old tree in Mumbai worth the walk, tell us.",
   "faq": [
     {
       "q": "Which old trees does Ancient Trees map in Mumbai?",
-      "a": "Three, all sent by readers: a fig in Mahim whose roots have swallowed its iron tree guard, the rain trees of Dr S S Rao Marg in Parel, and a fig in Fort whose roots run down a painted wall."
+      "a": "Three, all sent by visitors: a fig in Mahim whose roots have swallowed its iron tree guard, the rain trees of Dr S S Rao Marg in Parel, and a fig in Fort whose roots run down a painted wall."
     },
     {
       "q": "Can I visit them?",
@@ -20,7 +20,7 @@
     },
     {
       "q": "How old are they?",
-      "a": "We do not know yet. None has a recorded age; a reader puts the Fort fig's girth at about three metres. If you know more, tell us on the tree's page."
+      "a": "We do not know yet. None has a recorded age; a visitor puts the Fort fig's girth at about three metres. If you know more, tell us on the tree's page."
     }
   ],
   "trees": [
@@ -148,7 +148,7 @@
       },
       "how_to_recognise": "A fig behind iron railings on top of a wall painted like a computer keyboard, its roots pouring down the wall face, each one painted yellow, red, blue or green.",
       "access": "Seen from the pavement on Roychand Avenue at any time. The ground behind the railings may not be open; the roots are on the street side.",
-      "story": "\"I love the veneration of this tree through the creative painting of its roots, and its quiet determination not to be relegated to urban construction,\" wrote the reader who sent us this fig from Roychand Avenue, a short walk from Hutatma Chowk in Mumbai's Fort district.\n\nThe tree stands behind iron railings on top of a wall, but it has not stayed there. Its roots have come over the coping and down the street side of the wall in a thick tangle, prising out tiles and bricks on the way, and somebody has painted them: yellow, red, blue, green and white, root by root. The wall itself is a mural, rows of painted computer keys with \"Enter\" and \"Logic\" among them, and the roots now run straight through the keyboard.\n\nThe reader asked the question everyone will ask: was the wall built around the tree, or did the roots push through and break it? We do not know. The heart-shaped leaves with long tips look like a peepal, the sacred fig; tell us if you know it. The reader puts its girth at about three metres, their figure.\n\nStand on the pavement opposite first to see the whole crown, then cross over for the roots.",
+      "story": "Somebody has painted the roots of this fig yellow, red, blue, green and white. The tree stands on top of a wall on Roychand Avenue, in Mumbai's Fort district, and its roots have come down the street side, pushing out tiles and bricks and running straight through a mural of computer keys.",
       "verified_sources": [],
       "found_by_reader": {
         "sighting_id": "2bd2a1e2-aa49-4289-94b4-8b8ada43c083",
