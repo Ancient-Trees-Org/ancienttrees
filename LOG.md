@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 reader judge: 13 note checks closed, a London pin report kept
+
+- **13 note checks closed `holds`, "already on the page"**: the notes the app words turned into today (Bentivoglio, Castlemaine, Brook, Toodyay, Orchha, Media PA, two in Tauranga, Katikati, Taunggyi, Bryn Coed, Teos, Doddington) were flagged `given`, but each is the note of the reader who added that tree, and its facts are already in the story and fields.
+- **Report 1000206, lon_048 Ashcombe Sweet Chestnut, wrong location**: a bare Google Maps link to 51.361897,-0.163832. That spot is a house on The Park road, about 220 m north-west of our pin. The pin is kept: the Trees for Cities OSM node (re-read today, unchanged) and the Wikipedia list agree within 30 m on the Ashcombe Road side the tree is named after, and no photograph came with the report. tree_reports.py counts the link as the reader's own words, so the report is closed `holds` with no mail and the digest shows it to Hidde. The note is in verify_notes.
+- Nothing else was waiting: no copyright notices, sightings, leads, reader edits, tips or feedback. preflight: 0 problems; qa source: clean; i18ncheck: clean.
+
 ## 2026-12-15 reader judge: a Western Australian Christmas tree in Bedford, Perth
 
 - **Live: perth/per_014, The Christmas Tree of Rosebery Street** (sighting 8b25e1e6), the fourth tree this Perth reader has sent this week. They asked "sheoak ?"; the photograph shows flat narrow leaves and orange flower clusters opening in December, so it is a Western Australian Christmas tree (Nuytsia floribunda), the world's largest mistletoe. The species is our identification from the photograph and the page can be corrected. It stands inside a low fence on an open lot and can be seen from Rosebery Street, which the `access` line says. Phone GPS fix, so the pin is confirmed. The story is written to the new 40 to 80 word rule. Titles added in all seven languages.

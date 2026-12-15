@@ -804,7 +804,10 @@
    ],
    "updated_at": "2026-12-15T10:54:45.620848+00:00",
    "flagged": "2026-12-15T11:01:20",
-   "status": "open"
+   "status": "closed",
+   "outcome": "holds",
+   "what": "already on the page: the height and trunk figures are in the story as theirs",
+   "closed": "2026-12-15"
   },
   "p_5ad3b6676edab0c30c98329c|cmn_003": {
    "tree_id": "cmn_003",
@@ -814,7 +817,10 @@
    ],
    "updated_at": "2026-12-15T10:54:45.344595+00:00",
    "flagged": "2026-12-15T11:01:20",
-   "status": "open"
+   "status": "closed",
+   "outcome": "holds",
+   "what": "already on the page: the National Trust listing and its size and age are in the story and fields",
+   "closed": "2026-12-15"
   },
   "p_88ade295a887935630820c8f|bko_001": {
    "tree_id": "bko_001",
@@ -824,7 +830,10 @@
    ],
    "updated_at": "2026-12-15T10:54:44.655541+00:00",
    "flagged": "2026-12-15T11:01:20",
-   "status": "open"
+   "status": "closed",
+   "outcome": "holds",
+   "what": "already on the page: hollow veteran poplar by the brook, from the note of the reader who added it",
+   "closed": "2026-12-15"
   },
   "p_3d179648f52a09618fc8b912|tdy_001": {
    "tree_id": "tdy_001",
@@ -834,7 +843,10 @@
    ],
    "updated_at": "2026-12-15T10:54:44.474947+00:00",
    "flagged": "2026-12-15T11:01:20",
-   "status": "open"
+   "status": "closed",
+   "outcome": "holds",
+   "what": "already on the page: the plaque's age and the 1880s petition are in the story and fields",
+   "closed": "2026-12-15"
   },
   "p_918c7d770d0649bf84500c74|orc_001": {
    "tree_id": "orc_001",
@@ -844,7 +856,10 @@
    ],
    "updated_at": "2026-12-15T10:54:44.378988+00:00",
    "flagged": "2026-12-15T11:01:20",
-   "status": "open"
+   "status": "closed",
+   "outcome": "holds",
+   "what": "already on the page: the reader who added it is its source; no measurement in the note",
+   "closed": "2026-12-15"
   },
   "p_3bb2d9b77f839015a3f92de9|mdp_003": {
    "tree_id": "mdp_003",
@@ -854,7 +869,10 @@
    ],
    "updated_at": "2026-12-15T10:54:43.837878+00:00",
    "flagged": "2026-12-15T11:01:20",
-   "status": "open"
+   "status": "closed",
+   "outcome": "holds",
+   "what": "already on the page: state champion beech, its fence and its place at Pendle Hill are in the story",
+   "closed": "2026-12-15"
   },
   "p_1c875fc7428555803f828453|tgr_002": {
    "tree_id": "tgr_002",
@@ -864,7 +882,10 @@
    ],
    "updated_at": "2026-12-15T10:54:42.150511+00:00",
    "flagged": "2026-12-15T11:01:20",
-   "status": "open"
+   "status": "closed",
+   "outcome": "holds",
+   "what": "already on the page: the claim to be the largest in New Zealand and the planting are in the story as theirs",
+   "closed": "2026-12-15"
   },
   "p_bbdee5b7a8f38ffa1b4a1176|tgr_001": {
    "tree_id": "tgr_001",
@@ -874,7 +895,10 @@
    ],
    "updated_at": "2026-12-15T10:54:42.066434+00:00",
    "flagged": "2026-12-15T11:01:20",
-   "status": "open"
+   "status": "closed",
+   "outcome": "holds",
+   "what": "already on the page: the 30 m height and the swampy spot east of the entrance are in the story as theirs",
+   "closed": "2026-12-15"
   },
   "p_bbdee5b7a8f38ffa1b4a1176|kti_001": {
    "tree_id": "kti_001",
@@ -884,7 +908,10 @@
    ],
    "updated_at": "2026-12-15T10:54:41.968649+00:00",
    "flagged": "2026-12-15T11:01:20",
-   "status": "open"
+   "status": "closed",
+   "outcome": "holds",
+   "what": "already on the page: the walk time and its size in the range are in the story",
+   "closed": "2026-12-15"
   },
   "p_a7b2bc6a0f0c24bfd2549580|tgy_001": {
    "tree_id": "tgy_001",
@@ -894,7 +921,10 @@
    ],
    "updated_at": "2026-12-15T10:54:41.692533+00:00",
    "flagged": "2026-12-15T11:01:20",
-   "status": "open"
+   "status": "closed",
+   "outcome": "holds",
+   "what": "already on the page: its place in the monastery in central Taunggyi is in the story",
+   "closed": "2026-12-15"
   },
   "p_3bb2d9b77f839015a3f92de9|bco_001": {
    "tree_id": "bco_001",
@@ -904,7 +934,10 @@
    ],
    "updated_at": "2026-12-15T10:54:41.271897+00:00",
    "flagged": "2026-12-15T11:01:20",
-   "status": "open"
+   "status": "closed",
+   "outcome": "holds",
+   "what": "already on the page: the sign's measurements and the canopy spread are in the story and fields",
+   "closed": "2026-12-15"
   },
   "p_23560197a165b863646f4ce5|sfh_001": {
    "tree_id": "sfh_001",
@@ -914,7 +947,10 @@
    ],
    "updated_at": "2026-12-15T10:54:41.174348+00:00",
    "flagged": "2026-12-15T11:01:20",
-   "status": "open"
+   "status": "closed",
+   "outcome": "holds",
+   "what": "already on the page: the tree's name and the age of about 1,800 years are in the story and fields",
+   "closed": "2026-12-15"
   },
   "p_93268936c7d94f408d689cef|ddg_001": {
    "tree_id": "ddg_001",
@@ -924,7 +960,10 @@
    ],
    "updated_at": "2026-12-15T10:54:41.036455+00:00",
    "flagged": "2026-12-15T11:01:20",
-   "status": "open"
+   "status": "closed",
+   "outcome": "holds",
+   "what": "already on the page: the plaque's age, the Tree Register, the Jubilee canopy and the top-five ranking are in the story",
+   "closed": "2026-12-15"
   }
  }
 }
