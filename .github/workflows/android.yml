@@ -267,7 +267,7 @@ jobs:
           # leaves a before and after screenshot of every dead button in
           # /data/local/tmp/walk, which died with the emulator, so a red night had
           # only names. Pulled before the emulator goes, whatever the verdict.
-          script: ./gradlew --no-daemon connectedDebugAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=app.ancienttrees.ButtonWalk || { adb pull /data/local/tmp/walk app/build/reports/androidTests/connected/dead-taps || true; exit 1; }
+          script: ./gradlew --no-daemon connectedDebugAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=app.ancienttrees.ButtonWalk || { adb pull /data/local/tmp/walk app/build/reports/androidTests/connected/dead-taps || true; adb logcat -d -s ButtonWalk:* TestRunner:* AndroidRuntime:* AncientTrees:* > app/build/reports/androidTests/connected/dead-taps/logcat.txt || true; exit 1; }
 
       - name: Keep the walk's report
         if: always()

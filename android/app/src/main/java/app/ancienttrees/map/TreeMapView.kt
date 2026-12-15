@@ -372,14 +372,15 @@ fun TreeMapView(
         if (ready == null) return@LaunchedEffect
         // Every tree's spot and pin, worked out beside the main thread: on it, a new
         // catalogue held every tap and every frame (the freeze of 2026-12-15).
-        val ticked = holder.collected
-        val saved = holder.favourites
-        val (spots, made) = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) {
-            val s = Stacks.spots(trees)
-            s to collection(trees, s, null, ticked, saved)
-        }
-        // Back on the main thread for the map, by name (see `mine` above).
+        // The main thread by name AROUND the work, so this effect comes back on it and
+        // the test rule's clock is never carried onto a worker (see `mine` above).
         kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Main.immediate) {
+            val ticked = holder.collected
+            val saved = holder.favourites
+            val (spots, made) = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) {
+                val s = Stacks.spots(trees)
+                s to collection(trees, s, null, ticked, saved)
+            }
             holder.trees = trees
             holder.spots = spots
             holder.spread = null
