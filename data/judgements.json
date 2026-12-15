@@ -165,6 +165,28 @@
    "agreed": null
   },
   {
+   "id": "sight:66c75a89-c1d5-4029-89ca-ad00e5c014b3",
+   "seen": "2026-12-15",
+   "kind": "photo of a tree we map",
+   "tree": "The Stone Wall Trees of Forbes Street",
+   "city": "Hong Kong",
+   "species": "Indian Laurel Fig (Ficus microcarpa)",
+   "photo": "out/sightings/66c75a89-c1d5-4029-89ca-ad00e5c014b3.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 41,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Indian Laurel Fig (Ficus microcarpa)"
+   },
+   "verdict": "publish",
+   "reason": "the first photograph of the Forbes Street wall banyans: roots laced over the masonry under the crown, plus two more of the wall beside the pavement; all three on the page",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:10dea691-432d-4aff-a748-0eb2ab9ca6e9",
    "seen": "2026-12-14",
    "kind": "a tree we do not map",

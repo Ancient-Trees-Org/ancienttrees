@@ -2968,7 +2968,17 @@
   },
   "p_4064b82aff8911752e244c2a": {
    "last": "2026-12-15",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "66c75a89-c1d5-4029-89ca-ad00e5c014b3",
+     "tree_id": "hkg_002",
+     "tree_name": "The Stone Wall Trees of Forbes Street",
+     "city": "Hong Kong",
+     "city_slug": "hong-kong",
+     "display_name": null,
+     "live": "2026-12-15"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "dcffbd99-b1c4-403e-87c3-48ae83bf6d51",

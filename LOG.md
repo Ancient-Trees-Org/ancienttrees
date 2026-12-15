@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 reader judge: the Forbes Street wall banyans get their first photographs
+
+- A reader sent three photographs of **The Stone Wall Trees of Forbes Street** (hong-kong/hkg_002), which had no photograph before. The lead looks up the wall: roots laced over the masonry under the fig crown. The other two show the root-covered wall along the Forbes Street pavement and one trunk with its tree tag. All three are on the page (filed December, from the photos' own date; no season set, the banyan is evergreen). The tag was too small to read, so nothing was taken from it.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, tips, feedback, unquoted reader words, mailed photos or titles to translate. The 33 open leads in _sightings.json are still our own account's (`mine`). qa source checks, preflight (0 problems), i18ncheck and season_seen --check are clean.
+
 ## 2026-12-15 reader judge: the Stonewall Fig of Hong Kong gets its first photographs
 
 - A reader sent four photographs of **The Stonewall Fig of Ka Wai Man Road** (hong-kong/hkg_007), which had no photograph before. The lead shows the whole banyan, its curtain of roots pouring over the stone retaining wall above the road. Two more look up the root curtain. The last shows its plaque, "Old and Valuable Tree No. ARCHSD CW/9, Architectural Services Department", which is our register number. All four are on the page. The plaque's text is in verify_notes and the plaque is now one of the tree's sources.

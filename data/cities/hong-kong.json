@@ -87,10 +87,17 @@
       "access": "Free, public street, viewable at any time",
       "transport": "At Exit C of MTR Kennedy Town station (Island Line)",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/hkg_002-the-stone-wall-trees-of-forbes-street.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_4064b82aff8911752e244c2a",
+        "sighting_id": "66c75a89-c1d5-4029-89ca-ad00e5c014b3",
+        "note": "Photographed by a reader and sent through the app (2026-12-15); a viewing pass approved it on 2026-12-15: Looking up a stone masonry retaining wall laced with banyan roots under a broad fig crown, in daylight and colour; the two further shots show the same root-covered wall beside the Forbes Street pavement with a minibus and shops below, and a tree tag on one trunk. Plainly the Forbes Street stone wall trees; the tree had no photograph. Species seen: aerial roots fused over a stone wall, small glossy fig leaves in a dense crown: a Chinese banyan. Fits the description: roots and trunks grown straight into a masonry retaining wall along a street pavement, as the recognition line says.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
       "notes": "Ensemble entry (27 individual banyans/figs on one wall), the collectible point is the wall itself, matching the site's ensemble bar (Amsterdam's Lomanstraat, Barcelona's Ciutadella silk tree precedent) since it is compact, famous for being exactly that, with one obvious place to stand. MTR rerouting and 2005 campaign corroborated by the Conservancy Association's own project page (cahk.org.hk) and an independent local heritage site (stonewalltreehk.com). Several individual trees on this wall carry their own OVT/SWT register entries (e.g. Department Ref ARCHSD CW/44, CW/45, CW/47), confirming government recognition, though this entry treats the wall as one collectible ensemble rather than listing each tree separately. Coordinates are the register's own grid point for the OVT-listed tree nearest the playground entrance (ARCHSD CW/47), converted from HK1980 Grid as described in hkg_001's notes. Photo viewed directly 2026-07-31: the wall's cascading roots are unmistakably the subject, daylight, colour, well framed, passes the Cadiz standard.",
@@ -102,7 +109,37 @@
       },
       "height_m": 15,
       "pin_source": "Register of Old and Valuable Trees coordinate for ARCHSD CW/47 (WGS84, as the register gives it).",
-      "verify_notes": "2026-10-20: pin moved about 300 m from 22.282723, 114.12449 to the register coordinate of ARCHSD CW/47. The old pin came from a hand conversion of the HK1980 grid reference that left out the datum shift (the same 170 m south, 252 m east error on six trees, caught by the HKU Digital Arboretum's Kam Tin videos). Register height 15 m, last inspected 2/3/2023."
+      "verify_notes": "2026-10-20: pin moved about 300 m from 22.282723, 114.12449 to the register coordinate of ARCHSD CW/47. The old pin came from a hand conversion of the HK1980 grid reference that left out the datum shift (the same 170 m south, 252 m east error on six trees, caught by the HKU Digital Arboretum's Kam Tin videos). Register height 15 m, last inspected 2/3/2023.",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/hkg_002-the-stone-wall-trees-of-forbes-street-66c75a89-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_4064b82aff8911752e244c2a",
+          "sighting_id": "66c75a89-c1d5-4029-89ca-ad00e5c014b3-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-15 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/hkg_002-the-stone-wall-trees-of-forbes-street-66c75a89-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_4064b82aff8911752e244c2a",
+          "sighting_id": "66c75a89-c1d5-4029-89ca-ad00e5c014b3-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-15 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     },
     {
       "id": "hkg_003",
