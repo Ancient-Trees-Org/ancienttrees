@@ -2345,7 +2345,7 @@ SPIKE_ONLY = ("iPhone deletions",)
 DAY_GROUPS = (
     ("Arriving", ("Visitors", "iPhone downloads", "Android downloads", "iPhone deletions",
                   "New accounts")),
-    ("Using", ("App phones", "Trees opened in the app", "Saves", "Trees collected")),
+    ("Using", ("iPhone app phones", "Android app phones", "Trees opened in the app", "Saves", "Trees collected")),
     ("Giving", ("Trees sent", "Website photos", "iPhone photos", "Android photos", "Tree notes",
                 "Photo likes", "Ambassador asks")),
     ("Telling us", ("Feedback", "Correction on a tree", "Pin moved", "Report on a tree",
@@ -2456,7 +2456,7 @@ def day_by_day_section(today):
         # to Android downloads once the app was out (Hidde, 2026-12-14:
         # "android signup list can be replaced with android downloads").
         "Visitors", "New accounts", "Saves", "iPhone downloads", "Android downloads",
-        "iPhone deletions", "App phones", "Trees opened in the app", "Trees collected",
+        "iPhone deletions", "iPhone app phones", "Android app phones", "Trees opened in the app", "Trees collected",
         "Trees sent") + tuple(k for k in FEEDBACK_KINDS if k != "Play Store reviews") + (
         "Worth-it votes", "Ambassador asks", "Website photos", "iPhone photos",
         "Android photos", "Tree notes", "Photo likes",
@@ -2604,13 +2604,17 @@ def day_by_day_section(today):
             ours = _ph_ours()[0]
             if project:
                 rows = _posthog("""
-                    SELECT toDate(timestamp), count(DISTINCT distinct_id),
-                           countIf(event = 'tree_opened'), countIf(event = 'tree_visited')
+                    SELECT toDate(timestamp),
+                           count(DISTINCT if(properties.os LIKE 'Android%%', NULL, distinct_id)),
+                           countIf(event = 'tree_opened'), countIf(event = 'tree_visited'),
+                           count(DISTINCT if(properties.os LIKE 'Android%%', distinct_id, NULL))
                     FROM events
                     WHERE timestamp >= toDateTime('%s 00:00:00') %s
                     GROUP BY 1""" % (days[0], ("AND " + ours) if ours else ""),
                     ph_key, project)
-                fill("App phones", ((r[0], int(r[1])) for r in rows))
+                # Per platform (Hidde, 2026-12-15: "app phones split between ios and andoird plz").
+                fill("iPhone app phones", ((r[0], int(r[1])) for r in rows))
+                fill("Android app phones", ((r[0], int(r[4])) for r in rows))
                 fill("Trees opened in the app", ((r[0], int(r[2])) for r in rows))
                 fill("Trees collected", ((r[0], int(r[3])) for r in rows))
                 # Android downloads: the day a phone first opened the new
@@ -2629,12 +2633,15 @@ def day_by_day_section(today):
                 fill("Android downloads", ((r[0], int(r[1])) for r in first))
                 # A phone that came on four days is one phone, not four.
                 week = _posthog("""
-                    SELECT count(DISTINCT distinct_id) FROM events
+                    SELECT count(DISTINCT if(properties.os LIKE 'Android%%', NULL, distinct_id)),
+                           count(DISTINCT if(properties.os LIKE 'Android%%', distinct_id, NULL))
+                    FROM events
                     WHERE timestamp >= toDateTime('%s 00:00:00')
                           AND timestamp < toDateTime('%s 00:00:00') %s"""
                     % (days[0], today.isoformat(), ("AND " + ours) if ours else ""),
                     ph_key, project)
-                totals["App phones"] = int(week[0][0])
+                totals["iPhone app phones"] = int(week[0][0])
+                totals["Android app phones"] = int(week[0][1])
         except Exception as e:
             print("day_by_day app: %s" % str(e)[:100])
     shown = [k for k, v in cols.items() if v is not None]
