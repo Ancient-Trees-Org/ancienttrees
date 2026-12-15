@@ -2573,6 +2573,7 @@ def check_photo_resolution():
     warns about. The second failure is the data going stale (run photo_res.py;
     the digest runs it daily).
     """
+    from findable import app_only
     MIN_CARD, MIN_HERO = 540, 960
     out = []
     root = Path(__file__).resolve().parent.parent
@@ -2602,8 +2603,11 @@ def check_photo_resolution():
         # never shows. Caught 2026-09-27 on New Orleans: a viewing pass set
         # nol_001's status to "held" and this check fired on its old width.
         if hero and hero_w and hero_photo.get("status") == "approved" and hero_w < MIN_CARD:
+            # An app-only tree's photograph is no choice the website has
+            # (2026-12-15: Akaroa's second tree, new in the app, stopped
+            # every deploy over the one photograph its page can show).
             better = max((((t.get("photo") or {}).get("width") or 0)
-                          for t in doc.get("trees", [])), default=0)
+                          for t in doc.get("trees", []) if not app_only(t)), default=0)
             if better >= MIN_CARD:
                 small_heroes.append("%s: hero %s is %dpx while a %dpx photo sits "
                                     "in the same city" % (doc["city"], hero["name"],
