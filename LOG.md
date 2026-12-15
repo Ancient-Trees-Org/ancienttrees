@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 reader judge: the fig with painted roots in Mumbai
+
+- New tree from a reader: **The Fig with the Painted Roots** (mumbai/mum_003), on Roychand Avenue near Hutatma Chowk in Fort. It grows behind railings on top of a wall, and its roots pour down a mural of painted computer keys, each root painted a different colour. It goes live with their photograph and their words quoted. Their girth (about 3 m) is in the story as their figure. The species is kept as Ficus sp., though the leaves look like a peepal. The pin is the one they placed by hand, so it is approximate; the address comes from looking it up in OpenStreetMap. Mumbai now has three trees, and its intro, question texts and FAQ say three. Titles are in all seven app languages.
+- Nothing else was waiting: no copyright notices, reports, note checks, edits, new feedback or unquoted reader words. The other open leads in _sightings.json are photos from our own account.
+
 ## 2026-12-15 daily publish: queue empty
 
 - **Daily publish: queue empty.** The builders since the last check (Ireland 12-04, rich 12-10, Sweden, Sydney, Adelaide and Perth, British Columbia 12-11) are all on main; every written tree in the 83 research files touched since 11-17 is in data/cities (the three Sweden giants live as Hoor, Ulricehamn and Nassjo). out/tmp/held_build.py no longer exists. Nothing published, pace untouched, preflight 0 problems.

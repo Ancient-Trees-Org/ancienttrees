@@ -90,6 +90,31 @@
    "agreed": null
   },
   {
+   "id": "lead:2bd2a1e2-aa49-4289-94b4-8b8ada43c083",
+   "seen": "2026-12-15",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Mumbai",
+   "city": null,
+   "species": null,
+   "photo": "p_918c7d770d0649bf84500c74/2BD2A1E2-AA49-4289-94B4-8B8ADA43C083.jpg",
+   "reader_note": "Was the wall built around the tree or did the tree roots push through and collapse the wall?\nI love the veneration of this tree through the creative painting of its roots, and its quiet determination not to be relegated to urban construction. ",
+   "reader_girth_cm": 300,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Photograph viewed: a fig behind railings on a wall in Fort, its roots pouring down a keyboard mural, every root painted a different colour. Striking and seen from the pavement; reader's hand-placed pin, approximate. Live as mumbai/mum_003.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:10dea691-432d-4aff-a748-0eb2ab9ca6e9",
    "seen": "2026-12-14",
    "kind": "a tree we do not map",

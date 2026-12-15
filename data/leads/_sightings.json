@@ -20183,6 +20183,39 @@
    "seen": "2026-12-15",
    "judged": "2026-12-15",
    "published_as": "franklin-tennessee/fwo_001"
+  },
+  {
+   "sighting_id": "2bd2a1e2-aa49-4289-94b4-8b8ada43c083",
+   "user_id": "p_918c7d770d0649bf84500c74",
+   "mine": false,
+   "name": "A tree in Mumbai",
+   "unsure_among": null,
+   "species": null,
+   "age": null,
+   "girth_cm": 300,
+   "girth_hugs": null,
+   "note": "Was the wall built around the tree or did the tree roots push through and collapse the wall?\nI love the veneration of this tree through the creative painting of its roots, and its quiet determination not to be relegated to urban construction. ",
+   "latitude": 18.9338532614596,
+   "longitude": 72.8304620409805,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_918c7d770d0649bf84500c74/2BD2A1E2-AA49-4289-94B4-8B8ADA43C083.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-15: looking up from the pavement at a fig behind iron railings on top of a wall, its roots running down the street face of the wall over a painted keyboard mural, each root painted a different colour, full green crown, daylight, colour. Live as mumbai/mum_003 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-15",
+   "judged": "2026-12-15",
+   "published_as": "mumbai/mum_003"
   }
  ]
 }
