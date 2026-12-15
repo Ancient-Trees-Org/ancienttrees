@@ -36,8 +36,11 @@ final class SignInRuleTests: XCTestCase {
                            "method": "email", "problem": "code_wrong"])
     }
 
+    /// Async and run on the main actor the way FailureTests builds its Account:
+    /// the synchronous form aborted the test host on CI (signal abrt, iOS 18 and
+    /// 26, 2026-12-14 and -15) while every async Account test passed.
     @MainActor
-    func testAppleFailingNamesItsKind() {
+    func testAppleFailingNamesItsKind() async {
         let a = Account(restoring: nil)
         a.appleFailed()
         XCTAssertEqual(a.problemKind, "apple_failed")

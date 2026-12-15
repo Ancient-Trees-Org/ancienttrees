@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 night run (window 11:10 UTC): iOS red read, one test changed, nothing else started
+
+- **Rung 1**: reader backlog clear; 58 new tree notes read, none on the closed hide list, marked seen.
+- **Rung 2, iOS app red on its schedule (3 in a row)**: the 2026-12-14 22:12 run failed on one test only, `SignInRuleTests.testAppleFailingNamesItsKind` (signal abrt on iOS 18, "test runner crashed while preparing" on the main suite), 134 of 135 and 422 of 423 passed otherwise. dd86c38bd had already swapped the Keychain init for `Account(restoring:)` and it still aborted. I changed the test to `async`, the shape FailureTests' passing Account tests use. **This is a guess made on Linux with no Xcode**: the next ios.yml run says whether it holds; if it aborts again the cause is in `Account.appleFailed()` or the @Observable deinit, and a session on the Mac must reproduce it.
+- **Open BUG rows left open**: the published-tree-vanishes row (Amy, Perth; `yoursOnly` in Kit/Sightings.swift and account/MyTrees.kt needs the feed's tree ids, ten call sites on iOS) and the Android freeze and Perth-count rows. Swift and Kotlin edited blind could turn the build red, so they wait for a session with a compiler.
+- Ladder below that: own research is paused; the single READY lead is a reader's yew (the reader judge's). No tree work this window.
+
 ## 2026-12-15 reader judge: 13 note checks closed, a London pin report kept
 
 - **13 note checks closed `holds`, "already on the page"**: the notes the app words turned into today (Bentivoglio, Castlemaine, Brook, Toodyay, Orchha, Media PA, two in Tauranga, Katikati, Taunggyi, Bryn Coed, Teos, Doddington) were flagged `given`, but each is the note of the reader who added that tree, and its facts are already in the story and fields.
