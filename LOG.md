@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 session: the own-map walk tries twice
+
+- The 18:22 UTC deploy stopped in pagecheck's walk of your own map: the test account showed two other trees and not the one the walk collected. Every deploy before it passed, and the Android run, which uses the same account and the Heimanseik it showed, was busy at that minute. Likely a collision, not proven. walk_mine now runs once more from a new sign-in before it fails the deploy.
+
 
 ## 2026-12-15 reader judge: a pin report and the broken "help us place this pin" on the web
 
