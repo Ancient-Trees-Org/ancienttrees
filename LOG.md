@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 reader judge: the Stonewall Fig of Hong Kong gets its first photographs
+
+- A reader sent four photographs of **The Stonewall Fig of Ka Wai Man Road** (hong-kong/hkg_007), which had no photograph before. The lead shows the whole banyan, its curtain of roots pouring over the stone retaining wall above the road. Two more look up the root curtain. The last shows its plaque, "Old and Valuable Tree No. ARCHSD CW/9, Architectural Services Department", which is our register number. All four are on the page. The plaque's text is in verify_notes and the plaque is now one of the tree's sources.
+- The photo moves the page into Google under the reader cut, and preflight then caught an old colon reveal in its story. I rewrote that one sentence. The story is still 232 words.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, tips, feedback, unquoted reader words or titles to translate. The 33 open leads in _sightings.json are still our own account's (`mine`). qa source checks, preflight (0 problems), i18ncheck and season_seen --check are clean.
+
 ## 2026-12-15 reader judge: a giant chestnut above Villafranca del Bierzo
 
 - New tree from a reader: **The Giant Chestnut of Ribón** (villafranca-del-bierzo/vfb_001), a new one-tree place in León, Spain. It stands in a chestnut grove near Ribón, on the road from Villafranca del Bierzo to Villar de Acero. Their photograph shows a huge hollow veteran: a ring of fluted, mossy stems, one torn open to red heartwood, still in leaf. It goes live with their photograph. Their age (800 years) and girth (16 m) are in the story as their figures. The pin is the one they placed by hand, so it is approximate. The access line says we do not know who owns the grove. The best-known chestnut in the area is El Campano of Villar de Acero, but nothing shows this is that tree, so the page does not claim it. Titles are in all seven app languages. City names have been looked up.

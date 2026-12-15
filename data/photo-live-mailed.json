@@ -2968,7 +2968,17 @@
   },
   "p_4064b82aff8911752e244c2a": {
    "last": "2026-11-22",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "202f4482-0421-4ae4-b820-0ea186530fb8",
+     "tree_id": "hkg_007",
+     "tree_name": "The Stonewall Fig of Ka Wai Man Road",
+     "city": "Hong Kong",
+     "city_slug": "hong-kong",
+     "display_name": null,
+     "live": "2026-12-15"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "dcffbd99-b1c4-403e-87c3-48ae83bf6d51",

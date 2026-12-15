@@ -596,6 +596,26 @@
    },
    "tree": "new-york/nyc_013"
   },
+  "202f4482-0421-4ae4-b820-0ea186530fb8": {
+   "extras": {
+    "1": {
+     "date": "2026-12-15",
+     "file": "hkg_007-the-stonewall-fig-of-ka-wai-man-road-202f4482-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-15",
+     "file": "hkg_007-the-stonewall-fig-of-ka-wai-man-road-202f4482-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-15",
+     "file": "hkg_007-the-stonewall-fig-of-ka-wai-man-road-202f4482-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "hong-kong/hkg_007"
+  },
   "20c30e14-d12e-4a57-a5ad-985463e83d08": {
    "extras": {
     "1": {

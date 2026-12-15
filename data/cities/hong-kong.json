@@ -281,29 +281,81 @@
         "longitude": 114.124996,
         "neighbourhood": "Kennedy Town"
       },
-      "story": "Hong Kong's government files this tree under two categories at once, and the second is the interesting half. The Old and Valuable Trees register lists it as OVT and SWT together, Old and Valuable Tree and Stonewall Tree, and the department responsible for it is not the one that runs the city's parks. It is the Architectural Services Department, which looks after government masonry. The whole story sits in that administrative detail: this fig is maintained by the people who maintain walls, because a wall is what it grows out of. The measurements are serious. A trunk 1.8 metres through, seventeen metres tall, a crown spreading twenty-four metres, and an inspection record noting three separate leans, one growing toward the light, one a response to load, and one the tree corrected by itself, which is what decades of pushing out of vertical stonework and rebalancing looks like written down. No age has ever been published for it. It sits above Ka Wai Man Road in Kennedy Town, a hundred metres from the Forbes Street wall, so it extends that walk rather than repeating it. One caveat to carry along. This corner of Kennedy Town has been an active redevelopment site since late 2022, and although the register inspected the tree in March 2023, after the work started, check the garden is open before making the trip for this tree alone.",
+      "story": "Hong Kong's government files this tree under two categories at once, and the second is the interesting half. The Old and Valuable Trees register lists it as OVT and SWT together, Old and Valuable Tree and Stonewall Tree, and the department responsible for it is not the one that runs the city's parks. It is the Architectural Services Department, which looks after government masonry. This fig is maintained by the people who maintain walls, because a wall is what it grows out of, and the plaque at its foot still names that department. The measurements are serious. A trunk 1.8 metres through, seventeen metres tall, a crown spreading twenty-four metres, and an inspection record noting three separate leans, one growing toward the light, one a response to load, and one the tree corrected by itself, which is what decades of pushing out of vertical stonework and rebalancing looks like written down. No age has ever been published for it. It sits above Ka Wai Man Road in Kennedy Town, a hundred metres from the Forbes Street wall, so it extends that walk rather than repeating it. One caveat to carry along. This corner of Kennedy Town has been an active redevelopment site since late 2022, and although the register inspected the tree in March 2023, after the work started, check the garden is open before making the trip for this tree alone.",
       "verified_sources": [
         "https://www.greening.gov.hk/en/tree-care/old-and-valuable-trees-and-tree-register/index.html",
         "https://www.cahk.org.hk/en/work/97/",
-        "https://treeregister.greening.gov.hk/map/treeindex.aspx?lang=en-US"
+        "https://treeregister.greening.gov.hk/map/treeindex.aspx?lang=en-US",
+        "Plaque at the tree by the Architectural Services Department (Old and Valuable Tree ARCHSD CW/9), photographed by a reader 2026-12-15"
       ],
       "access": "Free, public garden, viewable at any time",
       "transport": "Short walk from MTR Kennedy Town station Exit C, one street over from the Forbes Street stone wall trees",
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/hkg_007-the-stonewall-fig-of-ka-wai-man-road.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_4064b82aff8911752e244c2a",
+        "sighting_id": "202f4482-0421-4ae4-b820-0ea186530fb8",
+        "note": "Photographed by a reader and sent through the app (2026-12-15); a viewing pass approved it on 2026-12-15: The whole banyan in frame from the slope above Ka Wai Man Road: a curtain of aerial roots poured over a stone retaining wall, the garden's benches and pergola below. The reader's third extra photograph is its plaque, Old and Valuable Tree ARCHSD CW/9, Architectural Services Department, the same register number as our entry. Species seen: Chinese banyan: small glossy oval leaves, pale smooth limbs, dense hanging aerial roots; the plaque reads Ficus microcarpa. Fits the description: a fig growing out of a stone retaining wall beside Ka Wai Man Road Garden, its plaque numbered ARCHSD CW/9, 23 m from our pin.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "height_m": 17.0,
-      "verify_notes": "Height 17.0 m from the hongkong-ovt register, matched on our own pin (0 m away).",
+      "verify_notes": "Height 17.0 m from the hongkong-ovt register, matched on our own pin (0 m away). Plaque at its foot, photographed by a reader 2026-12-15: '古樹名木 榕樹 Ficus microcarpa Chinese Banyan. 古樹名木編號 Old and Valuable Tree No.: ARCHSD CW/9. 護養部門 Maintenance Department: 建築署 Architectural Services Department.' Matches our register number.",
       "how_to_recognise": "You can recognise it as a fig growing out of a stone retaining wall, maintained by the department that looks after masonry rather than parks. It stands in the Ka Wai Man Road Garden, Kennedy Town.",
       "official_register": {
         "name": "Register of Old and Valuable Trees (Development Bureau, Greening, Landscape and Tree Management Section), no. ARCHSD CW/9 (Tree Register No. ARCHSD/CW/00034, Stonewall Tree)",
         "url": null
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/hkg_007-the-stonewall-fig-of-ka-wai-man-road-202f4482-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_4064b82aff8911752e244c2a",
+          "sighting_id": "202f4482-0421-4ae4-b820-0ea186530fb8-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-15 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/hkg_007-the-stonewall-fig-of-ka-wai-man-road-202f4482-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_4064b82aff8911752e244c2a",
+          "sighting_id": "202f4482-0421-4ae4-b820-0ea186530fb8-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-15 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/hkg_007-the-stonewall-fig-of-ka-wai-man-road-202f4482-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_4064b82aff8911752e244c2a",
+          "sighting_id": "202f4482-0421-4ae4-b820-0ea186530fb8-extra-3",
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-15 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     },
     {
       "id": "hkg_008",

@@ -143,6 +143,28 @@
    "agreed": null
   },
   {
+   "id": "sight:202f4482-0421-4ae4-b820-0ea186530fb8",
+   "seen": "2026-12-15",
+   "kind": "photo of a tree we map",
+   "tree": "The Stonewall Fig of Ka Wai Man Road",
+   "city": "Hong Kong",
+   "species": "Indian Laurel Fig (Ficus microcarpa)",
+   "photo": "out/sightings/202f4482-0421-4ae4-b820-0ea186530fb8.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 23,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Indian Laurel Fig (Ficus microcarpa)"
+   },
+   "verdict": "publish",
+   "reason": "Looked at all four photographs: the whole banyan over its stone retaining wall above Ka Wai Man Road, two views up the root curtain, and its plaque reading Old and Valuable Tree ARCHSD CW/9, our register number. Lead photo on hkg_007 (it had none), three in the gallery, plaque text in verify_notes.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:10dea691-432d-4aff-a748-0eb2ab9ca6e9",
    "seen": "2026-12-14",
    "kind": "a tree we do not map",
