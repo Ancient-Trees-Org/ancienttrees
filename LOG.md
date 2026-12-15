@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 third attempt: same shelf, nothing to write
+
+- No claims standing; `leads.py --ready` still holds only the Newlands Corner yew (reader tip 2537), which waits for its photograph and belongs to the reader judge. `prepare.py --status`: own research paused, nothing else workable on a Linux runner. Shipped 0 trees; nothing broken.
+- The morning package (ochtendpakket, qa, pers) was reported missing at session start. Those are the Mac night shift tasks and this runner cannot run them. For Hidde: the Mac night shift missed them.
+
 ## 2026-12-15 second attempt (117 min left on the clock): shelf checked, nothing to write
 
 - No claims standing. `leads.py --ready` holds one lead: the Newlands Corner yew (reader tip 2537), which has a GPS fix but no photograph and no sighting on the server yet. The reader judge owns it and it goes live when the photograph arrives; a story written now would be invented.
