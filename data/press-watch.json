@@ -196,6 +196,39 @@
    "web": 1,
    "web_normal": 0,
    "source_found": "2026-12-14"
+  },
+  {
+   "day": "2026-12-14",
+   "country": "GB",
+   "source": null,
+   "source_url": null,
+   "app": 86,
+   "app_normal": 5,
+   "web": 9,
+   "web_normal": 1,
+   "follows": "2026-12-13"
+  },
+  {
+   "day": "2026-12-14",
+   "country": "AU",
+   "source": null,
+   "source_url": null,
+   "app": 23,
+   "app_normal": 3,
+   "web": 3,
+   "web_normal": 0,
+   "follows": "2026-12-13"
+  },
+  {
+   "day": "2026-12-14",
+   "country": "NL",
+   "source": null,
+   "source_url": null,
+   "app": 18,
+   "app_normal": 3,
+   "web": 1,
+   "web_normal": 1,
+   "follows": "2026-12-13"
   }
  ],
  "alerts": [
