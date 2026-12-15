@@ -41,6 +41,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+
+## 2026-12-15 release check, iOS: ready, 26 of 26
+
+- **Verdict yes for 1.0.8** on the app code of 6c330eca2 (which is main's as of 23:27; only a UI test changed after it). Run folder `.claude/worktrees/keuring-2026-12-15/out/release-check/2026-12-15-2037-ios`. No fault in the app was found.
+- **Two stages of testing were wrong, not the app**: ios-fit-small could not build on a half-cleaned /tmp/dd (green with a clean one, 0 findings on 43 screens), and SignInWallWalk's new code step was red on GitHub's iPhone SE with iOS 26 because `app.swipeUp()` moved nothing there with the number pad up. It now drags from the title; green on the SE with iOS 26.5 and 18.6.
+- **Waits for Hidde**: build number 51 to 52, the archive, a short try on his own iPhone, and the upload. ios.yml on main must be green first.
 ## 2026-12-15 session: our 300 most visited own trees rewritten short
 
 - **300 of our own 5,001 stories** (Hidde: "Ja, doe de 300"), in 161 places: 219 words on average before, 104 after (63 to 158), with the 66 translations that existed. Picked on people per tree since 2026-09-15: app opens plus the larger of GA visitors and Google clicks. They carry 45% of all visits to our own trees.
