@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 second attempt (117 min left on the clock): shelf checked, nothing to write
+
+- No claims standing. `leads.py --ready` holds one lead: the Newlands Corner yew (reader tip 2537), which has a GPS fix but no photograph and no sighting on the server yet. The reader judge owns it and it goes live when the photograph arrives; a story written now would be invented.
+- `passcheck.py --pending`: every verified file is stale (already published) or holds ids that collide with live trees; the real unpublished count is two single-tree files (taiwan, wexford) that still need a verify. Own research is paused, so no pass was dispatched.
+- Shipped 0 trees. Nothing was broken by this attempt.
+
 ## 2026-12-15 night run (window 11:10 UTC): iOS red read, one test changed, nothing else started
 
 - **Rung 1**: reader backlog clear; 58 new tree notes read, none on the closed hide list, marked seen.
