@@ -88,7 +88,6 @@ def readers_words(md, day):
 
 
 SEEN_AT = os.path.join(ROOT, "data", "digest-seen.json")
-BUILT = os.path.join(OUT, "built.json")
 
 
 def last_seen():
@@ -626,41 +625,43 @@ def quality_html():
 
 
 def mark_seen(auto=False):
-    """He has looked: everything up to when that page was built is seen, and
-    so is every reader photograph it counted.
+    """What he looked at is seen, and nothing else (Hidde, 2026-12-15).
 
-    auto: a new page is being built, so the page he was last SHOWN counts as
-    seen. A page built with --keep (the Mac's 02:30 morning package) was never
-    shown, and marking it seen hid everything sent since his real last look
-    (2026-12-08: the page opened on two trees, "waarom staan die 2 bomen er en
-    de rest niet?"). So auto uses `shown_at`, the last build without --keep."""
-    try:
-        b = json.load(open(BUILT, encoding="utf-8"))
-        built = b.get("shown_at") if auto else b["built_at"]
-    except Exception:
-        print("show_digest: build the page first (python3 scripts/show_digest.py); nothing marked")
-        return 1
-    if not built:
-        return 0
-    prev = last_seen()
-    if prev and prev >= built:
+    auto: a new page is being built. Only pages that were really on his screen
+    count (scripts/looked.py); a page nobody opened marks nothing, so a reader's
+    tree or photograph on it comes back. This replaces "the last page built
+    without --keep counts as seen", which had hidden 36 photographs nobody had loaded.
+
+    --seen: he said he has seen it, so the page he last opened counts with the
+    photographs it counted; without an opening on record, the last page built
+    for him (a --keep build only when there is no other)."""
+    import looked
+    prev = last_seen() or ""
+    fresh = [p for p in looked.pages() if p["built_at"] > prev]
+    opened = looked.opened_pages()
+    picked = [p for p in fresh if looked.number(p["built_at"]) in opened]
+    if not auto and not picked:
+        picked = ([p for p in fresh if not p.get("kept")] or fresh)[-1:]
+        if not picked:
+            print("show_digest: no page newer than the last look; nothing marked")
+            return 0 if looked.pages() else 1
+    if not picked:
         return 0
     with open(SEEN_AT, "w", encoding="utf-8") as fh:
-        json.dump({"_note": "When Hidde last looked at the digest page (show_digest.py --seen). "
-                            "The page shows everything readers sent after this.", "seen_at": built}, fh, indent=1)
-    # Every app sighting the page showed is now seen in that form.
-    try:
-        pending = json.load(open(os.path.join(OUT, "sightings-pending.json"), encoding="utf-8"))
-    except Exception:
-        pending = {}
-    if pending:
-        import sighting_changes
-        shown = sighting_changes.load()
-        shown.update(pending)
-        sighting_changes.save(shown)
-    import subprocess
-    subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "reader_photos.py"), "--seen"])
-    print("show_digest: seen up to %s UTC" % built)
+        json.dump({"_note": "When Hidde last looked at the digest page (scripts/looked.py, show_digest.py --seen). "
+                            "The page shows everything readers sent after this.",
+                   "seen_at": picked[-1]["built_at"]}, fh, indent=1)
+    # Every app sighting those pages showed is now seen in that form, oldest
+    # page first so the newest form he saw is the one kept.
+    import sighting_changes
+    shown = sighting_changes.load()
+    for p in picked:
+        shown.update(p.get("sightings") or {})
+    sighting_changes.save(shown)
+    if not auto:
+        import reader_photos
+        reader_photos.mark(picked[-1].get("photos") or [])
+    print("show_digest: seen up to %s UTC" % picked[-1]["built_at"])
     return 0
 
 
@@ -1141,23 +1142,17 @@ def main():
     if "--seen" in sys.argv:
         return mark_seen()
     os.makedirs(OUT, exist_ok=True)
-    # The page shown last time counts as seen once a new one is built, so
-    # what he already read or discussed never comes back (Hidde, 2026-11-19:
-    # "is there a way you can only leave the stuff i havnt seen or discussed
-    # yet from now on?"; --seen had never been run, so every page went a
-    # week back). --seen still marks the page in front of him at once.
+    # A page he opened counts as seen once a new one is built, so what he
+    # already read or discussed never comes back (Hidde, 2026-11-19); a page
+    # he never opened does not (2026-12-15, mark_seen). --keep marks nothing:
+    # a rebuild of the page he is reading now.
     keep = "--keep" in sys.argv
-    try:
-        prev_built = json.load(open(BUILT, encoding="utf-8"))
-    except Exception:
-        prev_built = {}
-    if prev_built and not keep:
+    if not keep:
         mark_seen(auto=True)
     now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S")
-    with open(BUILT, "w", encoding="utf-8") as fh:
-        # shown_at: the last page built for him to look at; a --keep build
-        # carries the earlier one forward (see mark_seen).
-        json.dump({"built_at": now, "shown_at": prev_built.get("shown_at") if keep else now}, fh)
+    for name in ("sightings-pending.json",):  # never an earlier build's list
+        if os.path.exists(os.path.join(OUT, name)):
+            os.remove(os.path.join(OUT, name))
     head, md = newest_entry()
     if head is None:
         print("DATA.md carries no day entry")
@@ -1196,11 +1191,13 @@ def main():
     # Every reader photograph he has not seen, new tree or existing (Hidde,
     # 2026-10-25: "het is echt kwalijk als ik niet weet van ambassadeurs of
     # fotos of trees"). reader_photos.py builds photos.html beside this page.
+    photos = []
     try:
         import subprocess
         out = subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "reader_photos.py")],
                              capture_output=True, text=True, timeout=900).stdout
         n = int(out.split("reader photos:")[1].split()[0])
+        photos = json.load(open(os.path.join(ROOT, "out", "photos", "shown.json"), encoding="utf-8"))
         md = ("**Readers' photographs you have not seen: %d.** [Open them all](http://127.0.0.1:8766/photos.html), "
               "new trees and trees we already had." % n) + "\n\n" + md
     except Exception as e:
@@ -1237,7 +1234,13 @@ def main():
         md = ("**YOUR NUMBERS ARE MISSING**: the stat tiles could not be fetched three times (%s). "
               "Rebuild with `python3 scripts/show_digest.py --keep`.\n\n" % star_err) + md
     body = compose(md, star, last_seen())
-    page = PAGE % {"day": html.escape(day), "body": body}
+    import looked
+    page = PAGE % {"day": html.escape(day), "body": body + looked.PAGE_JS % looked.number(now)}
+    try:
+        pending = json.load(open(os.path.join(OUT, "sightings-pending.json"), encoding="utf-8"))
+    except Exception:
+        pending = {}
+    looked.write_page(now, pending, photos, kept=keep)
     for folder, name in ((OUT, "index.html"), (PREVIEW, "digest.html")):
         try:
             os.makedirs(folder, exist_ok=True)
@@ -1246,6 +1249,7 @@ def main():
         except OSError as e:
             print("could not write %s (%s)" % (folder, e))
     print("digest %s: out/digest/index.html; preview: http://127.0.0.1:8766/digest.html" % day)
+    print("only checking it yourself? open http://127.0.0.1:8766/digest.html?check, or it counts as seen by him")
     # Hidde, 2026-10-15, after being shown the 13th on the 15th: when he asks
     # in the morning, yesterday's digest is made first, not shown stale.
     yesterday = (datetime.datetime.now(datetime.timezone.utc).date()

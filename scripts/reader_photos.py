@@ -15,6 +15,8 @@ the tree and its page, when it came, what we decided, and his answer if any.
     python3 scripts/reader_photos.py --seen     # after he has looked: mark everything the page showed as seen
     python3 scripts/reader_photos.py --count    # one line: how many he has not seen (exit 0 when none)
 
+A photograph that was in view on the page is marked by itself at the next run
+(scripts/looked.py); a session checking the page opens photos.html?check.
 What he has seen lives in data/photos-seen.json as sighting ids with the date,
 never a person. The page goes to out/photos/ and is mirrored beside the digest
 in the preview folder as photos.html, served by `preview_start {name: "inspect"}`.
@@ -31,6 +33,7 @@ sys.path.insert(0, HERE)
 os.chdir(ROOT)
 
 import inbox  # noqa: E402
+import looked  # noqa: E402
 import ours  # noqa: E402
 
 KEY = inbox.load_key()
@@ -52,6 +55,19 @@ def load_seen():
         return {"_note": "Reader photographs Hidde has looked at on the photo page "
                          "(scripts/reader_photos.py --seen): sighting id -> date. No people.",
                 "seen": {}}
+
+
+def mark(ids):
+    """Record these photographs as seen by Hidde; returns how many were new."""
+    seen = load_seen()
+    new = [i for i in ids if i not in seen["seen"]]
+    if new:
+        today = datetime.date.today().isoformat()
+        for sid in new:
+            seen["seen"][sid] = today
+        with open(SEEN, "w", encoding="utf-8") as fh:
+            json.dump(seen, fh, indent=1)
+    return len(new)
 
 
 def verdicts():
@@ -100,13 +116,14 @@ def main():
         except Exception:
             print("reader photos: build the page first; nothing marked")
             return 1
-        today = datetime.date.today().isoformat()
-        for sid in shown:
-            seen["seen"].setdefault(sid, today)
-        json.dump(seen, open(SEEN, "w", encoding="utf-8"), indent=1)
+        mark(shown)
         print("reader photos: %d marked seen" % len(shown))
         return 0
     all_rows = rows()
+    # The photographs that were on his screen (scripts/looked.py).
+    on_screen = looked.seen_photos()
+    mark([r["id"] for r in all_rows if r["id"].lower() in on_screen])
+    seen = load_seen()
     ours_v, hidde = verdicts()
     # A photograph he already answered on the inspect page is one he has seen.
     for sid in hidde:
@@ -140,8 +157,11 @@ def main():
         dl = "".join("<dt>%s</dt><dd>%s</dd>" % (k, html.escape(str(x))) for k, x in facts if x)
         dl += "<dt>On the site</dt><dd>%s</dd>" % page
         note = (r.get("note") or "").strip()
-        return '<section class="%s">%s<dl>%s</dl>%s</section>' % (
-            "new" if sid not in seen["seen"] else "", img, dl,
+        new = sid not in seen["seen"]
+        if new and img:
+            img = img.replace("<img ", '<img data-photo="%s" ' % sid, 1)
+        return '<section class="%s">%s<dl%s>%s</dl>%s</section>' % (
+            "new" if new else "", img, ' data-photo="%s"' % sid if new and not img else "", dl,
             "<h3>Their note, word for word</h3><pre>%s</pre>" % html.escape(note) if note else "")
 
     body = ("<h2>Not seen by you yet (%d)</h2>" % len(unseen) + ("".join(card(r) for r in unseen) or "<p>None.</p>")
@@ -156,8 +176,8 @@ img{display:block;max-width:100%%;max-height:70vh;margin:0 auto 12px;border-radi
 dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 12px}dt{color:#666}dd{margin:0}
 pre{white-space:pre-wrap;font:inherit;background:#f3f0e8;padding:12px;border-radius:8px}
 </style></head><body><h1>Readers' photographs</h1>
-<p>Every photograph a stranger shared through the app, on new trees and on trees we already had. Once you have looked, the session marks them seen.</p>
-%s</body></html>""" % body
+<p>Every photograph a stranger shared through the app, on new trees and on trees we already had. A photograph counts as seen once it has been on your screen.</p>
+%s</body></html>""" % (body + looked.PHOTO_JS)
     with open(os.path.join(OUT, "index.html"), "w", encoding="utf-8") as fh:
         fh.write(page)
     json.dump([r["id"] for r in unseen + rest], open(SHOWN, "w", encoding="utf-8"))
