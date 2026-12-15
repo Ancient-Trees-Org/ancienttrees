@@ -79,6 +79,10 @@ def main():
     assert looked.seen_photos() == {A}
     # Both pages carry the report, and the number survives the page's % format.
     assert "/looked?page=20261208014048" in looked.PAGE_JS % looked.number("2026-12-08T01:40:48")
+    # A page a session left open behind a closed pane reports nothing: both
+    # wait for a real hand, and for a page not opened with ?check.
+    for js in (looked.PAGE_JS, looked.PHOTO_JS):
+        assert "isTrusted" in js and "hand(function" in js and "check" in js
     here = os.path.dirname(os.path.abspath(__file__))
     for name, part in (("show_digest.py", "looked.PAGE_JS"), ("reader_photos.py", "looked.PHOTO_JS")):
         assert part in open(os.path.join(here, name), encoding="utf-8").read(), name

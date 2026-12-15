@@ -7,8 +7,8 @@ previous one as seen, opened or not. Of the 45 reader photographs marked seen on
 
 Every build gets its own number and a list of what stood on it (a manifest in
 out/digest/pages/). The page carries that number and asks the server for
-/looked?page=<number> once it has been on screen for 20 seconds, and the photo
-page asks /looked?photo=<sighting id> for each photograph that was in view for
+/looked?page=<number> once it has been on screen for 20 seconds after a hand
+touched it, and the photo page asks /looked?photo=<sighting id> for each photograph that was in view for
 a second. The server (scripts/preview_servers.py) has no such file and answers
 404; the line in its log is the record. Nothing is kept in the browser.
 
@@ -29,17 +29,27 @@ KEEP_PAGES = 60
 PAGE_HIT = re.compile(r'"GET /looked\?page=([0-9]{14}) ')
 PHOTO_HIT = re.compile(r'"GET /looked\?photo=([0-9a-fA-F-]{36}) ')
 
+# Nothing counts before a hand moved the mouse, scrolled, tapped or typed on the
+# page. A closed browser pane in the Claude app still calls its page "visible"
+# and still draws it (measured 2026-12-15), so a page a session left open behind
+# a closed pane would otherwise have counted as read.
+HAND_JS = """function hand(go){var ev=['pointermove','wheel','keydown','touchstart'];
+function h(e){if(!e.isTrusted)return;ev.forEach(function(n){removeEventListener(n,h,true)});go()}
+ev.forEach(function(n){addEventListener(n,h,{capture:true,passive:true})})}"""
+
 PAGE_JS = """<script>(function(){if(/[?&]check\\b/.test(location.search))return;
-var left=20,t=setInterval(function(){if(document.visibilityState!=='visible')return;
-if(--left<=0){clearInterval(t);fetch('/looked?page=%s',{cache:'no-store'}).catch(function(){})}},1000)})()</script>"""
+""" + HAND_JS + """
+hand(function(){var left=20,t=setInterval(function(){if(document.visibilityState!=='visible')return;
+if(--left<=0){clearInterval(t);fetch('/looked?page=%s',{cache:'no-store'}).catch(function(){})}},1000)})})()</script>"""
 
 PHOTO_JS = """<script>(function(){if(/[?&]check\\b/.test(location.search)||!window.IntersectionObserver)return;
-var timers={},io=new IntersectionObserver(function(es){es.forEach(function(e){var id=e.target.dataset.photo;
-clearTimeout(timers[id]);if(!e.isIntersecting)return;
-timers[id]=setTimeout(function(){if(document.visibilityState!=='visible'){return}
+""" + HAND_JS + """
+hand(function(){var timers={},io=new IntersectionObserver(function(es){es.forEach(function(e){
+var id=e.target.dataset.photo;clearTimeout(timers[id]);if(!e.isIntersecting)return;
+timers[id]=setTimeout(function(){if(document.visibilityState!=='visible')return;
 io.unobserve(e.target);fetch('/looked?photo='+id,{cache:'no-store'}).catch(function(){})},1000)})},{threshold:.5});
 function all(){document.querySelectorAll('[data-photo]').forEach(function(x){io.unobserve(x);io.observe(x)})}
-all();document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')all()})})()</script>"""
+all();document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')all()})})})()</script>"""
 
 
 def number(built_at):
