@@ -16,6 +16,7 @@
     <string name="et_age_prompt">何年くらいですか?</string>
     <string name="et_girth">胸の高さの幹回り</string>
     <string name="et_girth_prompt">メートルで。ひと抱えは約1.5 mです。</string>
+    <string name="et_description">説明</string>
     <string name="et_special">特別なところ</string>
     <string name="et_special_prompt">物語、見たもの、歩いていく価値がある理由</string>
     <string name="et_hint">あなたの言葉はプロフィール名と一緒に木のページに表示されます。</string>

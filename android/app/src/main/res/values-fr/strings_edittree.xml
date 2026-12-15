@@ -16,6 +16,7 @@
     <string name="et_age_prompt">Quel âge a-t-il ?</string>
     <string name="et_girth">Circonférence à hauteur de poitrine</string>
     <string name="et_girth_prompt">En mètres. Une étreinte fait environ 1,5 m.</string>
+    <string name="et_description">Description</string>
     <string name="et_special">Ce qui le rend spécial</string>
     <string name="et_special_prompt">Une histoire, ce que vous avez vu, pourquoi il vaut la marche</string>
     <string name="et_hint">Vos mots apparaissent sur la page de l\'arbre avec votre nom de profil.</string>

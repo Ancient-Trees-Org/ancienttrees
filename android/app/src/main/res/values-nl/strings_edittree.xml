@@ -16,6 +16,7 @@
     <string name="et_age_prompt">Hoe oud is hij?</string>
     <string name="et_girth">Omtrek op borsthoogte</string>
     <string name="et_girth_prompt">In meters. Eén keer omarmen is ongeveer 1,5 m.</string>
+    <string name="et_description">Beschrijving</string>
     <string name="et_special">Wat hem bijzonder maakt</string>
     <string name="et_special_prompt">Een verhaal, wat je zag, waarom hij de wandeling waard is</string>
     <string name="et_hint">Je woorden staan op de pagina van de boom, met je profielnaam.</string>

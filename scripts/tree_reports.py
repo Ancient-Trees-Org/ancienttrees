@@ -262,6 +262,40 @@ _MACHINE = (
 )
 
 
+def place_of(tree_id):
+    """The place slug (data/cities/<slug>.json) and the record of one tree."""
+    import glob
+    import json
+    import os
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    for f in glob.glob(os.path.join(root, "data", "cities", "*.json")):
+        with open(f, encoding="utf-8") as fh:
+            for t in json.load(fh).get("trees") or []:
+                if t.get("id") == tree_id:
+                    return os.path.basename(f)[:-5], t
+    return None, {}
+
+
+def sender_of(row, key):
+    """Who a suggested edit comes from, as far as it decides what happens to a
+    description: the place's ambassador or the person who added the tree. Never
+    a name or an account id."""
+    tid, uid = tree_id_of(row), row.get("user_id")
+    if not tid or not uid:
+        return None
+    slug, tree = place_of(tid)
+    if slug and _req("/rest/v1/ambassadors?select=place_slug&user_id=eq.%s&place_slug=eq.%s" % (uid, slug), key):
+        return "THE AMBASSADOR OF THIS PLACE: a description is taken over word for word"
+    sid = (tree.get("found_by_reader") or {}).get("sighting_id")
+    if sid and _req("/rest/v1/sightings?select=id&id=eq.%s&user_id=eq.%s" % (sid, uid), key):
+        near = _req("/rest/v1/ambassadors?select=place_slug&user_id=eq.%s" % uid, key) or []
+        if near:
+            return ("THE PERSON WHO ADDED THIS TREE, AN AMBASSADOR (%s): a description is taken over "
+                    "word for word" % ", ".join(sorted(a["place_slug"] for a in near)))
+        return "the person who added this tree"
+    return None
+
+
 def own_words(row):
     """The reader's own written words on a report, or "" when it holds only
     the chip, our app's generated line, a coordinate or a grid reference.
@@ -316,8 +350,14 @@ def _main(argv):
             # else is a draft for him.
             raise SystemExit("--close takes no reply text; use --thank pin|dead, or a draft "
                              "for Hidde (BRIEF_READER_JUDGE.md 'Who answers')")
+        # A suggested edit has no mail: the page changing is the answer
+        # (BRIEF_READER_JUDGE.md "Suggested edits on our trees"). Until
+        # 2026-12-15 this refused it, so one that went on the page could only
+        # be closed as if it had not.
         if outcome == "changed":
-            raise SystemExit("a changed report closes through --thank pin|dead")
+            got = _req("/rest/v1/tree_reports?select=reason&id=eq.%s" % int(rid), key) or []
+            if not got or got[0].get("reason") != "suggested edit":
+                raise SystemExit("a changed report closes through --thank pin|dead")
         close(key, rid, outcome)
         print("tree_reports: %s closed as %s" % (rid, outcome))
         return 0
@@ -349,6 +389,10 @@ def _main(argv):
     for r in rs:
         print("=" * 72)
         print("report %s   %s   reason %s" % (r["id"], str(r.get("created_at") or "")[:16], r.get("reason")))
+        if r.get("reason") == "suggested edit":
+            who = sender_of(r, key)
+            if who:
+                print("  %-13s %s" % ("FROM", who))
         for f in ("city", "tree", "tree_id", "lat", "lng", "location_hint"):
             if r.get(f) not in (None, ""):
                 print("  %-13s %s" % (f, r[f]))

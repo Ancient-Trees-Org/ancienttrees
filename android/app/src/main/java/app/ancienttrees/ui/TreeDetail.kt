@@ -586,6 +586,12 @@ private fun TreeDetailInner(
                 editingOwn = false
                 actions.onBack()
             },
+            published = tree,
+            account = account,
+            onSuggested = {
+                suggestionPending = true
+                actions.onSuggested?.invoke()
+            },
         )
     }
     if (suggesting) {

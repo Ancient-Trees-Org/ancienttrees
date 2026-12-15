@@ -96,6 +96,25 @@ final class EditTreeTests: XCTestCase {
                            "pin: 51.63850,-2.45210 -> 51.63910,-2.45210"])
     }
 
+    /// The page's own text (2026-12-15): the whole new text, last, under its own
+    /// line; left alone or emptied it is not an edit.
+    func testADescriptionGoesWholeAndLast() throws {
+        let json = """
+        {"id":"tor_001","name":"x","species":"","age":null,
+         "age_min":null,"age_max":null,"lat":1,"lng":2,
+         "city":"Tortworth","city_slug":"tortworth","country":"UK","neighbourhood":null,
+         "access":"","transport":null,"precision":"confirmed","best_time":null,
+         "peak":null,"story":"An old chestnut.","how_to_recognise":null,"url":"","photo":null}
+        """
+        let t = try JSONDecoder().decode(Tree.self, from: Data(json.utf8))
+        func l(_ s: String, age: String = "") -> [String] {
+            SuggestEdit.lines(tree: t, name: "x", species: "", age: age, girth: "", lat: 1, lng: 2, story: s)
+        }
+        XCTAssertEqual(l("An old chestnut.\n"), [])
+        XCTAssertEqual(l("  "), [])
+        XCTAssertEqual(l("One.\n\nTwo.", age: "600"), ["age: (none) -> 600", "description:\nOne.\n\nTwo."])
+    }
+
     func testMonthNames() {
         XCTAssertEqual(EditTree.monthName(10), "Oct")
         XCTAssertEqual(EditTree.monthName(13), "")

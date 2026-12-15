@@ -16,6 +16,7 @@
     <string name="et_age_prompt">Quanti anni ha?</string>
     <string name="et_girth">Circonferenza all\'altezza del petto</string>
     <string name="et_girth_prompt">In metri. Un abbraccio è circa 1,5 m.</string>
+    <string name="et_description">Descrizione</string>
     <string name="et_special">Cosa lo rende speciale</string>
     <string name="et_special_prompt">Una storia, cosa hai visto, perché vale la camminata</string>
     <string name="et_hint">Le tue parole compaiono sulla pagina dell\'albero con il tuo nome profilo.</string>

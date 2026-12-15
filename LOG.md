@@ -29,6 +29,14 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - **Killarney, the Tomies Wood Oak (kly_003)**: report 1000207 (the same bug) moved its approximate register pin by hand about 23 m in the wood. The reader's spot is taken, still approximate; standard pin thank-you queued, with the page link written in by hand because the tree feed answered 403.
 - Nothing else waiting: no tree without a verdict (`--unjudged` 0 at start and end), no queued photo, lead, note check, reader edit, feedback or copyright notice.
 
+## 2026-12-15 session: a Description field in Edit tree and Suggest an edit
+
+- **Web, iPhone and Android, eight languages** (Hidde: "Ja, bouw het zo"): both forms show the page's current text in one field, Description. A change is sent as a suggested edit and goes through the same review; nothing goes live by itself. No separate rights for ambassadors.
+- **From the ambassador of the place** (or an ambassador who added the tree) the text is taken over word for word, checked only for errors, copied text and inappropriate content: BRIEF_READER_JUDGE.md. `tree_reports.py` now prints who sent it.
+- **Fixed**: `tree_reports.py --close <id> changed` refused suggested edits.
+- **Checked**: web form with a fake account (nothing changed sends nothing, a failed send keeps the text, both forms), EditTreeTests and SuggestDescriptionTest pass, both app screens looked at. Nothing was sent to the live table.
+- **Open**: the apps get it with their next version.
+
 ## 2026-12-15 session: no maximum length for a story, 30 trees get facts back
 
 - **The 80-word cap is gone** (Hidde; DECISIONS.md): every sentence a sourced fact worth reading, usually up to about 150 words for a tree with real history. Changed in CLAUDE.md, the two briefs, write-stories, TONE_OF_VOICE, PRODUCT_IA and SEO_GEO_BLUEPRINT; the build still refuses above 250.

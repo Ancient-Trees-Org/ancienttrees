@@ -16,6 +16,7 @@
     <string name="et_age_prompt">Wie alt ist er?</string>
     <string name="et_girth">Umfang auf Brusthöhe</string>
     <string name="et_girth_prompt">In Metern. Eine Umarmung sind etwa 1,5 m.</string>
+    <string name="et_description">Beschreibung</string>
     <string name="et_special">Was ihn besonders macht</string>
     <string name="et_special_prompt">Eine Geschichte, was du gesehen hast, warum er den Weg wert ist</string>
     <string name="et_hint">Deine Worte stehen mit deinem Profilnamen auf der Seite des Baums.</string>
