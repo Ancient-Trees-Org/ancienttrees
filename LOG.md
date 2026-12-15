@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 night run, second attempt: nothing shipped, one finding for a session
+
+- Claims: none standing. READY leads: only the two reader trees the judge owns. Every "awaiting a writer" file is stale or duplicates a live tree under another id (alpujarras, cardiff, coimbra, cordoba, croatia, bristol id clashes), so no write pass was dispatched.
+- Rung 2 finding: the 12-15 00:08 iOS schedule run also failed the large-text fit check: on `collection-tab-full` and `early-adopter` the city tag 'Amsterdam' (bottom left) overlaps the new 'Pending' pill (top left) by 55 x 18 pt at the largest text size (CollectedTile.swift, PendingPill from 12-14). Needs the simulator to check a fix; not edited blind. Postbox and livecheck dispatch still 403 from this token.
+
 ## 2026-12-15 night run (window 01:13 UTC): nothing to take, nothing shipped
 
 - No trees were added. Rung 1: one reader photo (mel_021) and one unmapped tree (The Wise Old Oak, Tennessee) wait for the reader judge, and `reader_backlog.py` says nothing is late, so the night run left them. The two READY leads are that oak and a Newlands Corner yew tip, which waits for its photograph (the judge's own note). Own research is paused. enrich, `reader_words.py` and `recognise.py --stuck` have nothing to do. pagegaps lists only species and park pages that Google would not see under the strict cut.
