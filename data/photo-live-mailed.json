@@ -4218,7 +4218,17 @@
   },
   "p_125cc5de010c1f0e8cc513a9": {
    "last": "2026-12-07",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "cfad9d96-f2c7-4897-97fc-35b7b815d270",
+     "tree_id": "mel_021",
+     "tree_name": "The Furrowed Giant of Curtain Square",
+     "city": "Melbourne",
+     "city_slug": "melbourne",
+     "display_name": null,
+     "live": "2026-12-15"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "1a0a9c78-cff0-47aa-b3bb-63a55f421fce",

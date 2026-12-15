@@ -1046,6 +1046,20 @@
           "sighting_id": "87930ec6-49a8-4d09-b1aa-233e645888c9",
           "note": "Photographed by a reader and sent through the app (2026-11-20); viewed and approved on 2026-11-20: the same trunk and crown from a second reader, a little to the left, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
           "season_seen": "green"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/mel_021-the-furrowed-giant-of-curtain-square-cfad9d96.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "source": "contributor",
+          "contributor_user_id": "p_125cc5de010c1f0e8cc513a9",
+          "sighting_id": "cfad9d96-f2c7-4897-97fc-35b7b815d270",
+          "note": "Photographed by a reader and sent through the app (2026-12-15); in the strip since 2026-12-15, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "live_first_on": "2026-12-15"
         }
       ]
     },
