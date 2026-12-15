@@ -4370,6 +4370,10 @@ def own_photo_trees():
 
     def day_of(p):
         sid = (p.get("sighting_id") or "").lower()
+        # A sighting's second and third photographs carry "<id>-extra-N"
+        # (2026-12-15: three new trees of 12-14 counted from before the chart
+        # because their extra photo's id matched no verdict).
+        sid = re.sub(r"-extra-\d+$", "", sid)
         if sid in when:
             return when[sid]
         perm = p.get("permission") or {}
