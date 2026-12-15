@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-15 daily publish (evening): queue empty
+
+- **Daily publish: queue empty.** Checked by tree id and by place against main: every tree in the verified research files and the held folders (held-for-pace, held-pace-2026-10-22, puglia-held) is live, except two. The builder added since this morning, build_nz_2026_12_15, is fully live (29 of 29). Nothing published, pace untouched.
+- **The two that are not live do not wait for the pace**: Häradseken on Gotland (rmg_001) is held since 2026-10-22 because no source shows a public path to it (hard rule 10), and the Wexford Main Street lime (wxf_001) has no story yet.
+- For Hidde: the daily task "publish-held-trees-daily" can be switched off under Scheduled; new trees go straight into the app, so nothing waits for it.
+
 ## 2026-12-15 night run, second attempt (about 19:40 UTC)
 
 - Nothing published. No claims stood. READY leads: 10, all the ones the first attempt had already looked at and left (New Zealand rows with no pin, closed track or no source; Newlands Corner yew with no photograph). The verified shelf holds 2 unwritten trees (Taiwan, Wexford), neither in an open country. Own research is paused, so nothing was staged.
