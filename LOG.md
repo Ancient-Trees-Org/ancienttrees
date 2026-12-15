@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 night run, third attempt: nothing shipped, same findings
+
+- Claims: none. READY leads: the same two reader rows the judge owns. `prepare.py --status` names no workable staged city while own research is paused; the writer shelf is stale files and id duplicates. Dispatch of postbox.yml and livecheck.yml is still 403 from this token. Web error "undefined has no property 'indexOf'" is on 1 page, below the 3-page threshold; watch only. Nothing else was found. For a session: deploy is behind main, the iOS Pending pill overlap, Postbox and sign-in checks overdue.
+
 ## 2026-12-15 night run, second attempt: nothing shipped, one finding for a session
 
 - Claims: none standing. READY leads: only the two reader trees the judge owns. Every "awaiting a writer" file is stale or duplicates a live tree under another id (alpujarras, cardiff, coimbra, cordoba, croatia, bristol id clashes), so no write pass was dispatched.
