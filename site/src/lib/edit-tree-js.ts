@@ -116,8 +116,15 @@ export const EDIT_TREE_JS = `
       species: trim($('.et-species').value),
       age: trim($('.et-age').value),
       girth: trim($('.et-girth').value),
-      note: $('.et-note').value
+      note: $('.et-note').value,
+      desc: trim($('.et-desc').value)
     };
+  }
+  // THE PAGE'S TEXT, read where it stands, so it costs no second copy in the
+  // page. No text on this page (/t, /account): no Description field.
+  function pageStory() {
+    var el = document.querySelector('.td-story');
+    return el ? trim(el.textContent) : '';
   }
   function moved() {
     return Math.abs(cur.lat - orig.lat) > 0.000001 || Math.abs(cur.lng - orig.lng) > 0.000001;
@@ -125,7 +132,7 @@ export const EDIT_TREE_JS = `
   function dirty() {
     var v = values();
     return v.name !== orig.name || v.species !== orig.species || v.age !== orig.age
-      || v.girth !== orig.girth || (mode === 'own' && v.note !== orig.note) || moved();
+      || v.girth !== orig.girth || (mode === 'own' && v.note !== orig.note) || v.desc !== orig.desc || moved();
   }
   function status(text) {
     var el = $('.et-status');
@@ -175,6 +182,8 @@ export const EDIT_TREE_JS = `
     $('.et-age').value = v.age || '';
     $('.et-girth').value = metres(v.girth_cm);
     $('.et-note').value = v.note || '';
+    $('.et-desc').value = v.desc || '';
+    $('.et-desc-field').hidden = !v.desc;
     cur = { lat: +v.lat, lng: +v.lng };
     orig = values();
     orig.lat = cur.lat; orig.lng = cur.lng;
@@ -195,6 +204,10 @@ export const EDIT_TREE_JS = `
         // The place line under the map, "in Amsterdam" as the app's form says
         // it (EditTree.swift), when the page knows it (your tree's page, /t).
         if (ctx.place) row.place = ctx.place;
+        // Only on your tree's own page with us: there the text is this tree's.
+        var src = document.querySelector('[data-et-tree]');
+        ctx.page = src && src.dataset.sid && src.dataset.sid.toLowerCase() === String(row.id).toLowerCase() ? src.dataset : null;
+        row.desc = ctx.page ? pageStory() : '';
         fill(row);
         show('own');
         paintPhotos();
@@ -373,7 +386,7 @@ export const EDIT_TREE_JS = `
       ctx = { tree: d.tree, name: d.name, city: d.city };
       row = null;
       fill({ name: d.name, species: d.species, age: d.age, girth_cm: +d.girth || null,
-             lat: d.lat, lng: d.lng, place: d.place });
+             lat: d.lat, lng: d.lng, place: d.place, desc: pageStory() });
       show('suggest');
     };
     var C = window.atCollection;
@@ -390,24 +403,36 @@ export const EDIT_TREE_JS = `
     if (v.girth !== orig.girth) line('girth_cm', orig.girth && String(girthCm(orig.girth)), v.girth && (girthCm(v.girth) ? String(girthCm(v.girth)) : v.girth));
     var pin = moved();
     if (pin) line('pin', orig.lat.toFixed(5) + ',' + orig.lng.toFixed(5), cur.lat.toFixed(5) + ',' + cur.lng.toFixed(5));
+    if (v.desc !== orig.desc && v.desc) lines.push(descLine(v.desc));
     if (!lines.length) { close(); return; }
-    var s = session();
-    if (!s) return;
     busy = true;
     $('.et-save').disabled = true;
-    var body = { reason: 'suggested edit', tree_id: ctx.tree, tree: ctx.tree + ' (' + ctx.name + ')',
-                 city: ctx.city, page: location.pathname, detail: lines.join(String.fromCharCode(10)) };
+    postEdit(ctx, lines, pin, function(ok) {
+      busy = false;
+      if (!ok) { $('.et-save').disabled = false; status(W.failed); return; }
+      close();
+      suggested();
+    });
+  }
+  // The whole new text, last and under its own line, in the page's language
+  // when that is not English (tree_reports.py shows it to the judge).
+  function descLine(text) {
+    return 'description' + (LANG === 'en' ? '' : ' (' + LANG + ')') + ':' + String.fromCharCode(10) + text;
+  }
+  function postEdit(t, lines, pin, done) {
+    var s = session();
+    if (!s) { done(false); return; }
+    var body = { reason: 'suggested edit', tree_id: t.tree, tree: t.tree + ' (' + t.name + ')',
+                 city: t.city, page: location.pathname, detail: lines.join(String.fromCharCode(10)) };
     if (pin) { body.lat = cur.lat; body.lng = cur.lng; }
     fetch(SB + '/rest/v1/tree_reports', { method: 'POST', headers: headers(s, true), body: JSON.stringify(body) })
-      .then(function(r) {
-        if (!r.ok) throw new Error(r.status);
-        busy = false;
-        close();
-        if (window.atSnack) window.atSnack(W.thanks);
-        var card = document.querySelector('.et-pending-suggest');
-        if (card) card.hidden = false;
-        try { at.track('suggested-edit'); } catch (e) {}
-      }).catch(function() { busy = false; $('.et-save').disabled = false; status(W.failed); });
+      .then(function(r) { done(r.ok); }).catch(function() { done(false); });
+  }
+  function suggested() {
+    if (window.atSnack) window.atSnack(W.thanks);
+    var card = document.querySelector('.et-pending-suggest');
+    if (card) card.hidden = false;
+    try { at.track('suggested-edit'); } catch (e) {}
   }
 
   // ---- Save, Cancel, closing --------------------------------------------
@@ -422,15 +447,27 @@ export const EDIT_TREE_JS = `
     }
     if (v.note !== orig.note) body.note = v.note;
     if (moved()) { body.lat = cur.lat; body.lng = cur.lng; }
-    if (!Object.keys(body).length) { close(); return; }
+    var desc = ctx.page && v.desc && v.desc !== orig.desc ? v.desc : '';
+    if (!Object.keys(body).length && !desc) { close(); return; }
     busy = true;
     $('.et-save').disabled = true;
-    patch(body, function(ok) {
-      busy = false;
-      if (!ok) { $('.et-save').disabled = false; status(W.failed); return; }
-      Object.keys(body).forEach(function(k) { row[k] = body[k]; });
-      close();
-      if (ctx.onSaved) ctx.onSaved(row);
+    function failed() { busy = false; $('.et-save').disabled = false; status(W.failed); }
+    function saveRow() {
+      if (!Object.keys(body).length) { busy = false; close(); return; }
+      patch(body, function(ok) {
+        if (!ok) { failed(); return; }
+        busy = false;
+        Object.keys(body).forEach(function(k) { row[k] = body[k]; });
+        close();
+        if (ctx.onSaved) ctx.onSaved(row);
+      });
+    }
+    if (!desc) { saveRow(); return; }
+    postEdit(ctx.page, [descLine(desc)], false, function(ok) {
+      if (!ok) { failed(); return; }
+      orig.desc = v.desc;   // sent: a second Save after a failed row does not send it twice
+      suggested();
+      saveRow();
     });
   }
   form.addEventListener('submit', function(e) {

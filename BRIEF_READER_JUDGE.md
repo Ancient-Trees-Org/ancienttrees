@@ -122,6 +122,10 @@ A report with reason **suggested edit** comes from Suggest an edit on one of our
 - **species**: check it against the photographs; plainly right, fix the name in every language (hard rule 9); unsure, keep ours and say "Oak (Quercus sp.)" if ours was a guess.
 - **name**: a name the place or a sign uses goes in; a name the reader made up for one of our trees does not.
 - **pin**: as a wrong-location report (the coordinate is in `lat`/`lng`).
+- **description** (Hidde, 2026-12-15: "Ja, bouw het zo"): the whole new text for the page, under its own line `description:` at the end (`description (nl):` when they edited a translated page). `tree_reports.py` prints `FROM` above it, which decides:
+  - **the ambassador of this place, or an ambassador who added this tree themselves**: it is the `story`, word for word (CLAUDE.md Stories: an ambassador's own description is the text). Keep it back only for a fact that a source contradicts, text copied from a website or a chatbot, something hurtful or about a private person, or an invitation to harm the tree or enter closed ground. Then take everything else, or, when that leaves no text of theirs, `holds` with a draft for Hidde saying why.
+  - **anybody else, the person who added the tree included**: read it as a correction. Put right what they put right, in our own words or theirs where theirs is plainly better; a new fact needs a source, or is given as theirs ("as a visitor measured it"). A longer text that adds no fact is `holds`.
+  - In the same push, bring the story in every language overlay that carries this tree along. Their words stay out of commit messages, LOG.md and ledgers, as always. Never rewrite an ambassador's text later without a new edit from them or a fact that turned out wrong.
 
 Close with `python3 scripts/tree_reports.py --close <id> changed` when something went on the page, else `holds`. No reply mail: the page changing, and the card going, is the answer.
 

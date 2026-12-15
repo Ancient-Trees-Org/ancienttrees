@@ -757,6 +757,7 @@ export interface UIStrings {
   etGirth: string;
   etGirthPh: string;
   etNote: string;
+  etDescription: string;
   etNotePh: string;
   etNoteHint: string;
   etRemove: string;
@@ -1221,6 +1222,7 @@ const EN: UIStrings = {
   etAgePh: "How old is it?",
   etGirth: "Girth at chest height",
   etGirthPh: "In metres. One hug is about 1.5 m.",
+  etDescription: "Description",
   etNote: "What makes it special",
   etNotePh: "A story, what you saw, why it is worth the walk",
   etNoteHint: "Your words show on the tree's page with your profile name.",
@@ -1687,6 +1689,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     etAgePh: "¿Cuántos años tiene?",
     etGirth: "Perímetro a la altura del pecho",
     etGirthPh: "En metros. Un abrazo equivale a unos 1,5 m.",
+    etDescription: "Descripción",
     etNote: "Qué lo hace especial",
     etNotePh: "Una historia, lo que viste, por qué merece el paseo",
     etNoteHint: "Tus palabras aparecen en la página del árbol junto a tu nombre de perfil.",
@@ -2151,6 +2154,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     etAgePh: "Quanti anni ha?",
     etGirth: "Circonferenza all'altezza del petto",
     etGirthPh: "In metri. Un abbraccio è circa 1,5 m.",
+    etDescription: "Descrizione",
     etNote: "Cosa lo rende speciale",
     etNotePh: "Una storia, cosa hai visto, perché vale la passeggiata",
     etNoteHint: "Le tue parole compaiono sulla pagina dell'albero con il nome del tuo profilo.",
@@ -2615,6 +2619,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     etAgePh: "Hoe oud is hij?",
     etGirth: "Omtrek op borsthoogte",
     etGirthPh: "In meters. Eén knuffel is ongeveer 1,5 m.",
+    etDescription: "Beschrijving",
     etNote: "Wat maakt hem bijzonder",
     etNotePh: "Een verhaal, wat je zag, waarom hij de wandeling waard is",
     etNoteHint: "Je woorden staan op de pagina van de boom met je profielnaam.",
@@ -3079,6 +3084,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     etAgePh: "Wie alt ist er?",
     etGirth: "Umfang in Brusthöhe",
     etGirthPh: "In Metern. Eine Umarmung entspricht etwa 1,5 m.",
+    etDescription: "Beschreibung",
     etNote: "Was ihn besonders macht",
     etNotePh: "Eine Geschichte, was du gesehen hast, warum er den Weg wert ist",
     etNoteHint: "Dein Text erscheint mit deinem Profilnamen auf der Seite des Baums.",
@@ -3543,6 +3549,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     etAgePh: "Quantos anos tem?",
     etGirth: "Perímetro à altura do peito",
     etGirthPh: "Em metros. Um abraço são cerca de 1,5 m.",
+    etDescription: "Descrição",
     etNote: "O que a torna especial",
     etNotePh: "Uma história, o que viste, porque vale o passeio",
     etNoteHint: "As tuas palavras aparecem na página da árvore com o teu nome de perfil.",
@@ -4007,6 +4014,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     etAgePh: "Quel âge a-t-il ?",
     etGirth: "Circonférence à hauteur de poitrine",
     etGirthPh: "En mètres. Une étreinte fait environ 1,5 m.",
+    etDescription: "Description",
     etNote: "Ce qui le rend spécial",
     etNotePh: "Une histoire, ce que vous avez vu, pourquoi il vaut le détour",
     etNoteHint: "Vos mots apparaissent sur la page de l'arbre avec votre nom de profil.",
@@ -4470,6 +4478,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     etAgePh: "樹齢はどれくらいですか？",
     etGirth: "胸の高さの幹回り",
     etGirthPh: "メートルで。ひと抱えは約1.5 mです。",
+    etDescription: "説明",
     etNote: "この木の特別なところ",
     etNotePh: "物語、見たこと、歩いて行く価値がある理由",
     etNoteHint: "あなたの言葉はプロフィール名とともに木のページに表示されます。",

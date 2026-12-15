@@ -2051,6 +2051,19 @@
    "fixed_in": "440ec3f6c",
    "found_by": "hidde",
    "test": "scripts/pagecheck.py walk_search_click_again"
+  },
+  {
+   "id": "ESC-2026-12-15-help-us-place-this-pin-on-a-tree-page-op",
+   "surface": "WEB",
+   "kind": "BUG",
+   "file": "site/src/lib/tree-page-js.ts",
+   "summary": "Help us place this pin on a tree page opened Edit tree's pin dialog, so the report reached us as 'undefined (undefined)', 0 m, no city",
+   "first_seen": "2026-12-15",
+   "status": "fixed",
+   "found_by": "reader",
+   "test": "scripts/test_pin_dialog.py",
+   "reader_line": "moving a tree's pin on the website now tells us which tree you moved",
+   "fixed_in": "1efadd79e"
   }
  ]
 }

@@ -471,18 +471,33 @@
       "access": "Free, shrine grounds open daily",
       "transport": "1 min walk from Meiji-Jingumae Station (Chiyoda/Fukutoshin lines)",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Meiji_Jingu_005.jpg",
-        "license": "CC0 1.0",
-        "attribution": "Ocdp, Wikimedia Commons",
+        "url": "https://ancienttrees.app/photos/tok_010-the-meoto-kusu-0bdbbad2.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
-        "width": 4288,
-        "height": 2848,
-        "taken_month": 4
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 5,
+        "source": "contributor",
+        "contributor_user_id": "p_9f7b25dda38d08dabcad19bf",
+        "sighting_id": "0bdbbad2-10f8-4567-b49d-698edd269fae",
+        "note": "Photographed by a reader and sent through the app (2026-05-01); a viewing pass approved it on 2026-12-15: Both Meoto Kusu camphors in full frame before the outer worship hall at Meiji Jingu, the shimenawa rope visible between them, bright daylight; the reader's own photo, a GPS fix at our pin, so it leads. Species seen: two broad rounded evergreen crowns of glossy yellow-green new camphor foliage, dark trunks. Fits the description: two camphors side by side in front of the outer worship hall, straw rope strung at the left trunk's base, the shrine plaza around them.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
       "notes": "Sourcing is blog-level rather than an official registry or newspaper; the trees themselves and their 1920 planting date are consistently reported across independent sources, but a stronger primary source is worth finding later. Also the youngest tree on this list by far, included for its historical and cultural significance (Meiji Jingu's founding, and the site's status as Japan's most-visited shrine) rather than age. Pin corrected to a contributor-mapped OpenStreetMap node named \"夫婦楠\" directly in front of the outer worship hall, independently matching a Yahoo Map place entry for the same name within a few metres.",
       "location_precision": "confirmed",
-      "how_to_recognise": "You can recognise it by the two camphors standing side by side, bound as one by a shimenawa, the sacred straw rope. It stands just in front of the outer worship hall at Meiji Jingu."
+      "how_to_recognise": "You can recognise it by the two camphors standing side by side, bound as one by a shimenawa, the sacred straw rope. It stands just in front of the outer worship hall at Meiji Jingu.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Meiji_Jingu_005.jpg",
+          "license": "CC0 1.0",
+          "attribution": "Ocdp, Wikimedia Commons",
+          "status": "approved",
+          "width": 4288,
+          "height": 2848,
+          "taken_month": 4
+        }
+      ]
     },
     {
       "id": "tok_011",

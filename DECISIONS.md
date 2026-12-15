@@ -1,5 +1,9 @@
 # Decisions
 
+## 2026-12-15: one Description field in the forms that exist, no editing rights for ambassadors
+
+Promised to the Perth ambassador: an ambassador decides the text of the trees in their place. The plan was an Edit of their own that publishes at once, with a role per account. Hidde: "is het zoals andere het doen of maken we t nodeloosingewikkeld?" It was: on Google Maps and komoot everybody suggests, and nobody but a thing's own maker edits at once; who is ambassador of what is already in the `ambassadors` table; and our text has to reach the site and seven languages through a build anyway. So Edit tree and Suggest an edit gain one field, Description, filled with the page's text, and the reader judge takes over an ambassador's version word for word (except a wrong fact, copied text, something hurtful or dangerous). Hidde: "Ja, bouw het zo". Replaces "Not decided yet ... a Description field" in the entry on short texts below. **Look again when**: an ambassador finds the wait too long, or suggestions pile up past a day.
+
 ## 2026-12-15: no maximum length for a story, the facts decide
 
 Hidde, the evening all visitors' stories were cut to 80 words: "ik weet nou niet of het max aantal woroden een goed idee als er wel daadwerkelijk een goed verhaal te vertellen is ik snap t als richtlijn", and "Ja, doe maar" on the proposal. The old texts were bad because they were padded (the photograph described, mood, doubt repeated), not because they were long, and the cap cost real facts: the chains the Major Oak has worn since 1908, the concrete poured into the Cmurek linden. Now every sentence is a sourced fact worth reading and the text stops when the facts do. Most trees need one to five sentences; a tree with real history runs to about 150 words, as a guideline. Replaces the 80 words of the entry "our text is 40 to 80 words of fact" below; the rest of that entry stands. The 59 stories that had reached 70 words or more were read again beside their old text, and 30 got facts back. **Look again when**: stories drift back to filling.
@@ -18,7 +22,7 @@ That evening the minimum went too ("we hoeven niks te gaan verzinnen"): a text i
 
 Later that evening: all 410 stories of visitors' trees are short now. Sentences that already stood quoted in a story became that person's note without asking each of them ("allemaal vragen is wel vermoeiend"), with the name their profile shows ("ja met naam is wel veel waardevoller"). Only what was already on our page; words never shown stay private, and copied texts and bare labels got no note.
 
-Not decided yet: rewriting the stories of our own finds, and a Description field in Suggest an edit, with the person who added the tree and the place's ambassador editing at once and everybody else pending (mockup shown 2026-12-15).
+Not decided yet: rewriting the stories of our own finds.
 
 ## 2026-12-14: a tree you added says "Pending" until we have looked
 

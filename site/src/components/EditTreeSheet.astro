@@ -11,6 +11,8 @@
 //            filled with what the page says now. Send inserts one tree_reports
 //            row, reason "suggested edit", one "field: old -> new" line per
 //            change, which the reader judge reads like a correction.
+//   both     Description: the text on the tree's page. It is ours, not a field
+//            of your row, so it always goes as a suggested edit, from own too.
 //
 // The convention (CONVENTIONS.md "Editing what you contributed after you sent
 // it"): iNaturalist's Edit Observation, Polarsteps' Edit step and Google Maps'
@@ -70,6 +72,10 @@ const months = Array.from({ length: 12 }, (_, i) => i + 1);
             <input type="text" class="et-age" maxlength="60" placeholder={U.etAgePh} autocomplete="off" /></label>
           <label class="et-field"><span>{U.etGirth}</span>
             <input type="text" class="et-girth" inputmode="decimal" placeholder={U.etGirthPh} autocomplete="off" /></label>
+          {/* The page's own text (Hidde, 2026-12-15: "Ja, bouw het zo"), on both
+              uses, only where the page has one: sent as a suggested edit. */}
+          <label class="et-field et-desc-field" hidden><span>{U.etDescription}</span>
+            <textarea class="et-desc" rows="6" maxlength="2000"></textarea></label>
           <label class="et-field" data-own><span>{U.etNote}</span>
             <textarea class="et-note" rows="4" maxlength="2000" placeholder={U.etNotePh}></textarea></label>
         </div>

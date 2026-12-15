@@ -716,10 +716,10 @@ struct TreeDetail: View {
         }
         .fullScreenCover(isPresented: $editingTree) {
             if let m = editable {
-                EditTree(sighting: m, catalogue: catalogue, nearbySpecies: nearbySpecies) {
+                EditTree(sighting: m, catalogue: catalogue, nearbySpecies: nearbySpecies, onRemove: {
                     sightings.remove(m.id)
                     leave()
-                }
+                }, published: mine == nil ? tree : nil, onSuggested: suggested)
                 .environment(sightings)
                 .environment(account)
             }
@@ -801,6 +801,7 @@ struct TreeDetail: View {
             if ProcessInfo.processInfo.arguments.contains("-placepin") { placing = true }
             if ProcessInfo.processInfo.arguments.contains("-speciespick") { choosingSpecies = true }
             if ProcessInfo.processInfo.arguments.contains("-edittree"), mine != nil { editingTree = true }
+            if ProcessInfo.processInfo.arguments.contains("-suggestedit"), mine == nil { suggesting = true }
             // A screen no argument can open is a screen that ships unseen, and
             // the viewer is a screen (appsweep.py says so in its own comment).
             if ProcessInfo.processInfo.arguments.contains("-photo") { showingPhoto = true }
@@ -2313,10 +2314,7 @@ struct TreeDetail: View {
     private var suggestHost: some View {
         Color.clear
             .fullScreenCover(isPresented: $suggesting) {
-                SuggestEdit(tree: tree, catalogue: catalogue, nearbySpecies: nearbySpecies) {
-                    suggestionPending = true
-                    navigator.snack = .init(text: String(localized: "Thanks, we will take a look."), symbol: "checkmark.circle")
-                }
+                SuggestEdit(tree: tree, catalogue: catalogue, nearbySpecies: nearbySpecies, onSent: suggested)
                 .environment(account)
             }
             .sheet(isPresented: $suggestSignIn, onDismiss: { if account.isSignedIn { suggesting = true } }) {
@@ -2329,6 +2327,11 @@ struct TreeDetail: View {
                 }
                 suggestionPending = await MyVotes.openSuggestion(tree: tree.id, token: token) ?? suggestionPending
             }
+    }
+
+    private func suggested() {
+        suggestionPending = true
+        navigator.snack = .init(text: String(localized: "Thanks, we will take a look."), symbol: "checkmark.circle")
     }
 
     /// You suggested an edit to this tree and the reader judge has not closed

@@ -82,6 +82,15 @@ fun EditTree(
     onClose: () -> Unit,
     /** Remove this tree, confirmed here; the page removes it and leaves. */
     onRemove: () -> Unit,
+    /**
+     * The tree as it stands on the map, when it does: its page's own text can be edited
+     * too (Hidde, 2026-12-15). That text is ours, not a field of your row, so a change to
+     * it goes as a suggested edit, signed with `account`.
+     */
+    published: app.ancienttrees.feed.Tree? = null,
+    account: app.ancienttrees.account.Account? = null,
+    /** The text went: the page shows its Pending card and the snackbar. */
+    onSuggested: () -> Unit = {},
 ) {
     val brand = Brand.colors
     val context = LocalContext.current
@@ -94,6 +103,10 @@ fun EditTree(
     var age by remember { mutableStateOf(sighting.age.orEmpty()) }
     var girth by remember { mutableStateOf(girthText) }
     var note by remember { mutableStateOf(sighting.note) }
+    var story by remember { mutableStateOf(published?.story.orEmpty()) }
+    var sending by remember { mutableStateOf(false) }
+    var failed by remember { mutableStateOf(false) }
+    val newStory = published?.let { changedStory(it.story, story) }
     var lat by remember { mutableStateOf(sighting.lat) }
     var lng by remember { mutableStateOf(sighting.lng) }
 
@@ -105,7 +118,7 @@ fun EditTree(
     var addMenu by remember { mutableStateOf(false) }
 
     val dirty = name != sighting.name || species != sighting.species.orEmpty() || age != sighting.age.orEmpty() ||
-        girth != girthText || note != sighting.note ||
+        girth != girthText || note != sighting.note || newStory != null ||
         kotlin.math.abs(lat - sighting.lat) > 0.000001 || kotlin.math.abs(lng - sighting.lng) > 0.000001
 
     fun cancel() { if (dirty) discarding = true else onClose() }
@@ -131,6 +144,20 @@ fun EditTree(
             )
         }
         onClose()
+    }
+
+    // The page's text first, because it needs the network: when it does not go
+    // through, the screen stays open with everything you typed.
+    fun send() {
+        if (sending) return
+        if (published == null || account == null || newStory == null) { save(); return }
+        sending = true
+        failed = false
+        scope.launch {
+            val ok = postSuggestion(published, listOf(storyLine(newStory)), null, account)
+            sending = false
+            if (ok) { save(); onSuggested() } else failed = true
+        }
     }
 
     // The add-a-photo flow of MorePhotos: camera or library, each with its month.
@@ -168,7 +195,8 @@ fun EditTree(
                 full = true,
                 leading = stringResource(R.string.cancel) to { cancel() },
                 title = stringResource(R.string.et_title),
-                trailing = stringResource(R.string.ot_save) to { save() },
+                trailing = stringResource(R.string.ot_save) to { send() },
+                trailingEnabled = !sending,
                 leadingTag = "edit-tree-cancel",
                 trailingTag = "edit-tree-save",
             )
@@ -249,9 +277,14 @@ fun EditTree(
                     FormField(girth, { girth = it }, stringResource(R.string.et_girth), Modifier.fillMaxWidth().testTag("edit-tree-girth"),
                         keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
                         placeholder = stringResource(R.string.et_girth_prompt))
+                    if (published != null && account != null && published.story.isNotEmpty()) {
+                        FormField(story, { story = it }, stringResource(R.string.et_description), Modifier.fillMaxWidth().testTag("edit-tree-description"),
+                            singleLine = false, minLines = 4)
+                    }
                     FormField(note, { note = it }, stringResource(R.string.et_special), Modifier.fillMaxWidth().testTag("edit-tree-note"),
                         singleLine = false, minLines = 4, placeholder = stringResource(R.string.et_special_prompt))
                     Text(stringResource(R.string.et_hint), fontSize = 13.sp, color = brand.inkSoft, modifier = Modifier.padding(horizontal = 2.dp))
+                    if (failed) Text(stringResource(R.string.et_failed), fontSize = 13.sp, color = brand.dangerText)
                 }
                 // REMOVE, last and marked (Polarsteps' Delete step, iNaturalist's Delete).
                 Box(
@@ -405,7 +438,7 @@ private fun EditPhotoSheet(s: OwnSighting, mine: MyTrees, extra: Int?, onClose: 
  * tree_reports row, reason "suggested edit", a line per changed field (SPEC.md).
  */
 fun suggestLines(tree: app.ancienttrees.feed.Tree, name: String, species: String, age: String,
-                 girth: String, lat: Double, lng: Double): List<String> {
+                 girth: String, lat: Double, lng: Double, story: String? = null): List<String> {
     fun show(s: String?) = s?.trim().orEmpty().ifEmpty { "(none)" }
     val out = mutableListOf<String>()
     val n = OwnSighting.oneLine(name)
@@ -417,7 +450,28 @@ fun suggestLines(tree: app.ancienttrees.feed.Tree, name: String, species: String
     if (kotlin.math.abs(lat - tree.lat) > 0.000001 || kotlin.math.abs(lng - tree.lng) > 0.000001) {
         out += String.format(Locale.US, "pin: %.5f,%.5f -> %.5f,%.5f", tree.lat, tree.lng, lat, lng)
     }
+    story?.let { changedStory(tree.story, it) }?.let { out += storyLine(it) }
     return out
+}
+
+/** The page's text as it was changed, or null when it was left alone or emptied (SuggestEdit.changedStory). */
+fun changedStory(old: String, new: String): String? = new.trim().takeIf { it.isNotEmpty() && it != old.trim() }?.take(3000)
+
+/** The whole new text, last and under its own line (SPEC.md). */
+fun storyLine(text: String): String = "description:\n$text"
+
+/** One suggested edit in your reports (tree_reports, RLS: your own row). */
+suspend fun postSuggestion(tree: app.ancienttrees.feed.Tree, lines: List<String>, pin: Pair<Double, Double>?,
+                           account: app.ancienttrees.account.Account): Boolean {
+    val s = account.fresh() ?: return false
+    val body = org.json.JSONObject()
+        .put("tree_id", tree.id).put("tree", "${tree.id} (${tree.name})")
+        .put("reason", "suggested edit").put("detail", lines.joinToString("\n"))
+        .put("city", tree.city).put("page", "app:suggest-edit")
+    if (pin != null) body.put("lat", pin.first).put("lng", pin.second)
+    return app.ancienttrees.account.Supa.send(
+        "/rest/v1/tree_reports", token = s.accessToken, body = body.toString(), prefer = "return=minimal",
+    ).ok
 }
 
 @OptIn(androidx.compose.material3.ExperimentalMaterial3Api::class)
@@ -436,6 +490,7 @@ fun SuggestEdit(
     var species by remember { mutableStateOf(tree.species) }
     var age by remember { mutableStateOf(tree.age.orEmpty()) }
     var girth by remember { mutableStateOf(girthText) }
+    var story by remember { mutableStateOf(tree.story) }
     var lat by remember { mutableStateOf(tree.lat) }
     var lng by remember { mutableStateOf(tree.lng) }
     var choosingSpecies by remember { mutableStateOf(false) }
@@ -443,7 +498,7 @@ fun SuggestEdit(
     var discarding by remember { mutableStateOf(false) }
     var sending by remember { mutableStateOf(false) }
     var failed by remember { mutableStateOf(false) }
-    val changes = suggestLines(tree, name, species, age, girth, lat, lng)
+    val changes = suggestLines(tree, name, species, age, girth, lat, lng, story)
 
     fun cancel() { if (changes.isEmpty()) onClose() else discarding = true }
     fun send() {
@@ -452,15 +507,8 @@ fun SuggestEdit(
         sending = true
         failed = false
         scope.launch {
-            val s = account.fresh()
-            val body = org.json.JSONObject()
-                .put("tree_id", tree.id).put("tree", "${tree.id} (${tree.name})")
-                .put("reason", "suggested edit").put("detail", changes.joinToString("\n"))
-                .put("city", tree.city).put("page", "app:suggest-edit")
-            if (kotlin.math.abs(lat - tree.lat) > 0.000001 || kotlin.math.abs(lng - tree.lng) > 0.000001) body.put("lat", lat).put("lng", lng)
-            val ok = s != null && app.ancienttrees.account.Supa.send(
-                "/rest/v1/tree_reports", token = s.accessToken, body = body.toString(), prefer = "return=minimal",
-            ).ok
+            val moved = kotlin.math.abs(lat - tree.lat) > 0.000001 || kotlin.math.abs(lng - tree.lng) > 0.000001
+            val ok = postSuggestion(tree, changes, if (moved) lat to lng else null, account)
             sending = false
             if (ok) { onClose(); onSent() } else failed = true
         }
@@ -510,6 +558,10 @@ fun SuggestEdit(
                     FormField(girth, { girth = it }, stringResource(R.string.et_girth), Modifier.fillMaxWidth().testTag("suggest-girth"),
                         keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
                         placeholder = stringResource(R.string.et_girth_prompt))
+                    if (tree.story.isNotEmpty()) {
+                        FormField(story, { story = it }, stringResource(R.string.et_description), Modifier.fillMaxWidth().testTag("suggest-description"),
+                            singleLine = false, minLines = 4)
+                    }
                     if (failed) Text(stringResource(R.string.et_failed), fontSize = 13.sp, color = brand.dangerText)
                 }
             }

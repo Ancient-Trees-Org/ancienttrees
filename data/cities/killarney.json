@@ -108,10 +108,11 @@
       "age_max": 317,
       "location": {
         "address": "Tomies Wood, Killarney National Park, Co. Kerry",
-        "latitude": 52.03092,
-        "longitude": -9.56915,
+        "latitude": 52.030975,
+        "longitude": -9.568828,
         "neighbourhood": "Killarney"
       },
+      "pin_source": "reader report 1000207, a pin moved by hand on the map about 23 m from the register's point (52.03092, -9.56915)",
       "story": "Ireland's register of heritage trees filed this oak among its \"named trees\", and then the name never made it into the published data. Somebody, somewhere, calls the old sessile oak in Tomies Wood something. The register does not say what. What it does say is this. The Tree Council's surveyor, Aubrey Fennell, recorded it on 30 September 2009 as a maiden sessile oak, grown on its own trunk and never cut back, and estimated its age at 200 to 300 years. That is a judgement, not a measurement, and it was given in 2009, so add the years since. Sessile oak is one of Ireland's two native oaks, and Tomies Wood is native oak and holly woodland on the western shore of Lough Leane, so this tree stands among its own kind. It is part of Killarney National Park, open to walkers, with no charge. The pin is good to about a hundred metres in woodland, so expect to look among its neighbours. The 2009 survey is still the latest firm record of this trunk. If you know its name, or walk past it, tell us.",
       "how_to_recognise": "You can recognise it as a sessile oak on a single uncut trunk, its acorns sitting close to the twig without stalks. It stands in Tomies Wood, the oak and holly woodland on Lough Leane's western shore.",
       "verified_sources": [

@@ -13,6 +13,29 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 session: the own-map walk tries twice
+
+- The 18:22 UTC deploy stopped in pagecheck's walk of your own map: the test account showed two other trees and not the one the walk collected. Every deploy before it passed, and the Android run, which uses the same account and the Heimanseik it showed, was busy at that minute. Likely a collision, not proven. walk_mine now runs once more from a new sign-in before it fails the deploy.
+
+
+## 2026-12-15 reader judge: a reader's photo now leads the Meoto Kusu in Tokyo
+
+- **Tokyo, the Meoto Kusu (tok_010)**: a reader's app photograph from May shows both camphors in front of Meiji Jingu's outer worship hall, the shimenawa rope between them, in clear daylight, and the GPS fix is at our pin. It now leads, and the Commons photo has moved to the gallery (`add`, taken_month 5). The reader's mail is handled by sightings_publish's weekly bundle. No season_seen was set because the camphor is evergreen.
+- Nothing else was waiting: `--unjudged` gave 0 at the start and at the end, with no leads, reports, note checks, reader edits, feedback, copyright notices or further photographs. qa source, preflight (0 problems) and i18ncheck are clean.
+
+## 2026-12-15 reader judge: a pin report and the broken "help us place this pin" on the web
+
+- **Fixed on the website: moving an approximate pin now says which tree.** Since Edit tree came in (2026-11-30), a tree page's `querySelector('.pin-dlg')` picked Edit tree's own pin dialog, which stands earlier on the page, so a web pin move reached us as "undefined (undefined)", 0 m, no city. The selector now leaves `.et-pin` out; `scripts/test_pin_dialog.py` catches it (ESC-2026-12-15-help-us-place-this-pin-on-a-tree-page-op, found by a reader). Only two such reports came in, and the earlier one (Paris wingnut, 2026-12-03) had already been handled.
+- **Killarney, the Tomies Wood Oak (kly_003)**: report 1000207 (the same bug) moved its approximate register pin by hand about 23 m in the wood. The reader's spot is taken, still approximate; standard pin thank-you queued, with the page link written in by hand because the tree feed answered 403.
+- Nothing else waiting: no tree without a verdict (`--unjudged` 0 at start and end), no queued photo, lead, note check, reader edit, feedback or copyright notice.
+
+## 2026-12-15 session: a Description field in Edit tree and Suggest an edit
+
+- **Web, iPhone and Android, eight languages** (Hidde: "Ja, bouw het zo"): both forms show the page's current text in one field, Description. A change is sent as a suggested edit and goes through the same review; nothing goes live by itself. No separate rights for ambassadors.
+- **From the ambassador of the place** (or an ambassador who added the tree) the text is taken over word for word, checked only for errors, copied text and inappropriate content: BRIEF_READER_JUDGE.md. `tree_reports.py` now prints who sent it.
+- **Fixed**: `tree_reports.py --close <id> changed` refused suggested edits.
+- **Checked**: web form with a fake account (nothing changed sends nothing, a failed send keeps the text, both forms), EditTreeTests and SuggestDescriptionTest pass, both app screens looked at. Nothing was sent to the live table.
+- **Open**: the apps get it with their next version.
 
 ## 2026-12-15 session: no maximum length for a story, 30 trees get facts back
 

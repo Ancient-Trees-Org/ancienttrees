@@ -26,10 +26,20 @@ struct EditTree: View {
     let nearbySpecies: [String]
     /// Remove this tree, confirmed here; the page removes it and closes.
     let onRemove: () -> Void
+    /// The tree as it stands on the map, when it does: its page's own text can
+    /// be edited too (Hidde, 2026-12-15). That text is ours, not a field of
+    /// your row, so a change to it goes as a suggested edit.
+    var published: Tree? = nil
+    /// The text went: the page shows its Pending card and the snackbar.
+    var onSuggested: () -> Void = {}
 
     @Environment(Sightings.self) private var sightings
     @Environment(Account.self) private var account
     @Environment(\.dismiss) private var dismiss
+
+    @State private var story = ""
+    @State private var sending = false
+    @State private var failed = false
 
     @State private var name = ""
     @State private var species = ""
@@ -63,8 +73,13 @@ struct EditTree: View {
 
     private var dirty: Bool {
         name != sighting.name || species != (sighting.species ?? "") || age != (sighting.age ?? "")
-            || girth != girthText || note != sighting.note
+            || girth != girthText || note != sighting.note || newStory != nil
             || abs(lat - sighting.lat) > 0.000001 || abs(lng - sighting.lng) > 0.000001
+    }
+
+    /// The page's text as you changed it; nil when it was left alone.
+    private var newStory: String? {
+        published.flatMap { SuggestEdit.changedStory(from: $0.story, to: story) }
     }
 
     var body: some View {
@@ -99,7 +114,8 @@ struct EditTree: View {
                         .accessibilityIdentifier("edit-tree-cancel")
                 }
                 ToolbarItem(placement: .topBarTrailing) {
-                    Button { save() } label: { Text("Save").bold() }
+                    Button { send() } label: { Text("Save").bold() }
+                        .disabled(sending)
                         .accessibilityIdentifier("edit-tree-save")
                 }
             }
@@ -114,6 +130,7 @@ struct EditTree: View {
             age = sighting.age ?? ""
             girth = girthText
             note = sighting.note
+            story = published?.story ?? ""
             lat = sighting.lat
             lng = sighting.lng
         }
@@ -296,6 +313,10 @@ struct EditTree: View {
                         .accessibilityIdentifier("edit-tree-girth")
                 }
                 Divider().overlay(Brand.hairline)
+                if let published, !published.story.isEmpty {
+                    editDescription($story, id: "edit-tree-description")
+                    Divider().overlay(Brand.hairline)
+                }
                 field("What makes it special") {
                     TextField("A story, what you saw, why it is worth the walk", text: $note, axis: .vertical)
                         .lineLimit(4...10)
@@ -309,6 +330,10 @@ struct EditTree: View {
                 .font(.footnote)
                 .foregroundStyle(Brand.inkSoft)
                 .padding(.horizontal, 2)
+            if failed {
+                Text("That did not go through. Try again in a moment.")
+                    .font(.footnote).foregroundStyle(Brand.dangerText)
+            }
         }
     }
 
@@ -330,6 +355,21 @@ struct EditTree: View {
     }
 
     // MARK: - save
+
+    /// The page's text first, because it needs the network: when it does not
+    /// go through, the screen stays open with everything you typed.
+    private func send() {
+        guard let published, let text = newStory else { save(); return }
+        sending = true
+        failed = false
+        Task {
+            let ok = await SuggestEdit.post(tree: published, lines: [SuggestEdit.storyLine(text)], at: nil, account: account)
+            sending = false
+            guard ok else { failed = true; return }
+            save()
+            onSuggested()
+        }
+    }
 
     private func save() {
         let s = sighting
@@ -386,6 +426,7 @@ struct SuggestEdit: View {
     @State private var species = ""
     @State private var age = ""
     @State private var girth = ""
+    @State private var story = ""
     @State private var lat = 0.0
     @State private var lng = 0.0
     @State private var loaded = false
@@ -398,9 +439,19 @@ struct SuggestEdit: View {
     private var girthText: String { tree.girthCm.map(Sightings.metres) ?? "" }
     private var moved: Bool { abs(lat - tree.lat) > 0.000001 || abs(lng - tree.lng) > 0.000001 }
 
+    /// The page's text as it was changed, or nil when it was left alone or
+    /// emptied (a page is never asked to go without its text).
+    nonisolated static func changedStory(from old: String, to new: String) -> String? {
+        let t = new.trimmingCharacters(in: .whitespacesAndNewlines)
+        return t.isEmpty || t == old.trimmingCharacters(in: .whitespacesAndNewlines) ? nil : String(t.prefix(3000))
+    }
+
+    /// The whole new text, last and under its own line (SPEC.md).
+    nonisolated static func storyLine(_ text: String) -> String { "description:\n\(text)" }
+
     /// One line per field that changed, old and new: what the judge reads.
     nonisolated static func lines(tree: Tree, name: String, species: String, age: String,
-                                  girth: String, lat: Double, lng: Double) -> [String] {
+                                  girth: String, lat: Double, lng: Double, story: String? = nil) -> [String] {
         func show(_ s: String?) -> String {
             let t = s?.trimmingCharacters(in: .whitespacesAndNewlines) ?? ""
             return t.isEmpty ? "(none)" : t
@@ -422,11 +473,12 @@ struct SuggestEdit: View {
         if abs(lat - tree.lat) > 0.000001 || abs(lng - tree.lng) > 0.000001 {
             out.append(String(format: "pin: %.5f,%.5f -> %.5f,%.5f", tree.lat, tree.lng, lat, lng))
         }
+        if let story, let text = changedStory(from: tree.story, to: story) { out.append(storyLine(text)) }
         return out
     }
 
     private var changes: [String] {
-        Self.lines(tree: tree, name: name, species: species, age: age, girth: girth, lat: lat, lng: lng)
+        Self.lines(tree: tree, name: name, species: species, age: age, girth: girth, lat: lat, lng: lng, story: story)
     }
 
     var body: some View {
@@ -481,6 +533,10 @@ struct SuggestEdit: View {
                                     .keyboardType(.decimalPad)
                                     .accessibilityIdentifier("suggest-girth")
                             }
+                            if !tree.story.isEmpty {
+                                Divider().overlay(Brand.hairline)
+                                editDescription($story, id: "suggest-description")
+                            }
                         }
                         .overlay(RoundedRectangle(cornerRadius: 16).stroke(Brand.hairline))
                         if failed {
@@ -518,6 +574,7 @@ struct SuggestEdit: View {
             species = tree.species
             age = tree.age ?? ""
             girth = girthText
+            story = tree.story
             lat = tree.lat
             lng = tree.lng
         }
@@ -548,23 +605,7 @@ struct SuggestEdit: View {
         sending = true
         failed = false
         Task {
-            var row: [String: Any] = [
-                "tree_id": tree.id,
-                "tree": "\(tree.id) (\(tree.name))",
-                "reason": "suggested edit",
-                "detail": lines.joined(separator: "\n"),
-                "city": tree.city,
-                "page": "app:suggest-edit",
-            ]
-            if moved { row["lat"] = lat; row["lng"] = lng }
-            let ok: Bool
-            if let token = await account.freshToken() {
-                let r = Supa.request("/rest/v1/tree_reports", token: token, body: row, prefer: "return=minimal")
-                let status = (try? await Net.data(for: r)).flatMap { ($0.1 as? HTTPURLResponse)?.statusCode }
-                ok = status.map { (200..<300).contains($0) } ?? false
-            } else {
-                ok = false
-            }
+            let ok = await Self.post(tree: tree, lines: lines, at: moved ? (lat, lng) : nil, account: account)
             sending = false
             if ok {
                 dismiss()
@@ -573,6 +614,23 @@ struct SuggestEdit: View {
                 failed = true
             }
         }
+    }
+
+    /// One suggested edit in your reports (tree_reports, RLS: your own row).
+    static func post(tree: Tree, lines: [String], at pin: (Double, Double)?, account: Account) async -> Bool {
+        guard let token = await account.freshToken() else { return false }
+        var row: [String: Any] = [
+            "tree_id": tree.id,
+            "tree": "\(tree.id) (\(tree.name))",
+            "reason": "suggested edit",
+            "detail": lines.joined(separator: "\n"),
+            "city": tree.city,
+            "page": "app:suggest-edit",
+        ]
+        if let pin { row["lat"] = pin.0; row["lng"] = pin.1 }
+        let r = Supa.request("/rest/v1/tree_reports", token: token, body: row, prefer: "return=minimal")
+        let status = (try? await Net.data(for: r)).flatMap { ($0.1 as? HTTPURLResponse)?.statusCode }
+        return status.map { (200..<300).contains($0) } ?? false
     }
 }
 
@@ -591,6 +649,15 @@ func editField<V: View>(_ label: LocalizedStringKey, @ViewBuilder _ content: () 
     .padding(.horizontal, 15)
     .padding(.vertical, 11)
     .contentShape(.rect)
+}
+
+/// The text on the tree's page, on both screens.
+func editDescription(_ text: Binding<String>, id: String) -> some View {
+    editField("Description") {
+        TextField("Description", text: text, axis: .vertical)
+            .lineLimit(4...14)
+            .accessibilityIdentifier(id)
+    }
 }
 
 /// Our own map, as the tree page's strip draws it (MapInset), so Edit tree and

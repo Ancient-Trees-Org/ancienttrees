@@ -77,8 +77,8 @@ speech-bubble icon) gets **Suggest an edit** as its first line, the Google Maps,
 komoot and AllTrails word. It opens the same screen, titled "Suggest an edit", with
 the button **Send** instead of Save, and only these sections: Where it stands (map,
 Move the pin) and About the tree (Name, Species, Age, roughly, Girth at chest height),
-filled with what the tree has now. No photos, no text (a note or Add a photo does
-that), no Remove. Signed out, the line asks to sign in first (`signed_out_controls_ask()`).
+filled with what the tree has now. No photos, no Remove. Since 2026-12-15 it also has
+**Description** (below). Signed out, the line asks to sign in first (`signed_out_controls_ask()`).
 
 Send inserts one row into `tree_reports` with the reader's own token (RLS allows it):
 `reason` "suggested edit", `tree_id`, `tree` "<id> (<name>)", `city`, `page`, `lat`/`lng`
@@ -103,6 +103,26 @@ It shows on the tree's page once approved.
 ```
 
 The reader judge closes it (`tree_reports.py --close`), and the card goes.
+
+## Description, the page's own text (2026-12-15)
+
+Hidde: "Ja, bouw het zo", after Google Maps and komoot: everybody suggests, nobody gets
+a right of their own to publish. One multi-line field, **Description**, filled with the
+text on the tree's page, under Girth. On Suggest an edit for everybody; on Edit tree only
+when the tree is on the map (on the website: on that tree's own page), above What makes it
+special. Left alone or emptied, nothing is sent. Changed, it goes as a `tree_reports` row
+with reason "suggested edit", from Edit tree too, because that text is ours and not a
+field of the reader's row. It is the last thing in `detail`, whole and under its own line:
+
+```
+description:
+The whole new text, with its own paragraphs.
+```
+
+On a translated page of the website: `description (nl):`. The page then shows "Your
+suggestion is pending". On Edit tree the text is sent first; when it does not go through,
+the screen stays open. The reader judge takes over the text of the place's ambassador word
+for word and reads anybody else's as a correction (BRIEF_READER_JUDGE.md).
 
 ## The server side
 

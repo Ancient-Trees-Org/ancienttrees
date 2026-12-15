@@ -16,6 +16,7 @@
     <string name="et_age_prompt">¿Qué edad tiene?</string>
     <string name="et_girth">Perímetro a la altura del pecho</string>
     <string name="et_girth_prompt">En metros. Un abrazo son unos 1,5 m.</string>
+    <string name="et_description">Descripción</string>
     <string name="et_special">Qué lo hace especial</string>
     <string name="et_special_prompt">Una historia, lo que viste, por qué merece el paseo</string>
     <string name="et_hint">Tus palabras aparecen en la página del árbol con tu nombre de perfil.</string>

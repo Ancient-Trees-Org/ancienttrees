@@ -897,6 +897,14 @@ def run_hand_walks(browser, base, failures):
 
 def run_walk(browser, pw, base, failures):
     what = walk_mine(browser, base)
+    if what:
+        # The app's tests on iOS and Android write to this same test account,
+        # and each of them signs in afresh, so two at once can undo each other
+        # (2026-12-15 18:49 UTC: the pins were another test's trees and the
+        # deploy stopped). Once more, from a new sign-in; a real fault fails twice.
+        print("  again your map /account, after: %s" % what[0])
+        time.sleep(30)
+        what = walk_mine(browser, base)
     if what is None:
         print("  skip  your map walk: no SUPABASE_SERVICE_KEY or no WebGL")
     elif what:
