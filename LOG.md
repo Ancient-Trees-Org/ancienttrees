@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 reader judge: the Lisbon date palm gets its first photograph
+
+- **What changed in the product:** a reader's photograph looking straight up the Ninth of April Garden date palm (lis_019, Lisbon) is now its lead photo; the tree had none. Species and recognition line match (the bare column rising through the tipuana beside it). The reader is mailed by sightings_publish. With a reader's photo the page enters Google, which surfaced a colon reveal in its story; rewritten in English and Portuguese.
+- Nothing else waited: no copyright notices, reports, note checks, reader edits, feedback or unquoted notes. The 33 open leads in _sightings.json are all our own account's photographs (`mine`), not readers'.
+
 ## 2026-12-15 session: "Not really" crashed the iPhone app, and the crash script could not see it
 
 - **What changed in the product (next iOS build):** the app asks "Are you enjoying Ancient Trees?" after the 3rd, 10th and 25th different tree. "Not really" should open the feedback form; on the iPhone it closed the app instead. Nine phones since 12-04 (eight on build 48, one iPad on build 51), all at exactly their 3rd or 10th tree. `.reviewAsk` sat after `.appObjects` in ContentView, so the form had no Account. Moved inside. New test ReviewNotReallyWalk: the app dies on the old code, passes now on iPhone 17 Pro, iPad and iPhone SE (iOS 18.6), and is in the release check. Not iPad only, and build 49's "pushed page" fix was the wrong diagnosis; both records corrected. Still in the store version until 1.0.8 ships.

@@ -187,6 +187,28 @@
    "agreed": null
   },
   {
+   "id": "sight:d6014d8f-d5c0-4c40-ba31-434edcf0050b",
+   "seen": "2026-12-15",
+   "kind": "photo of a tree we map",
+   "tree": "The Date Palm of the Ninth of April Garden",
+   "city": "Lisbon",
+   "species": "Date Palm (Phoenix dactylifera)",
+   "photo": "out/sightings/d6014d8f-d5c0-4c40-ba31-434edcf0050b.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Date Palm (Phoenix dactylifera)"
+   },
+   "verdict": "publish",
+   "reason": "Reader's photograph looks straight up the Ninth of April Garden date palm: unbranched column of leaf bases, fronds far above through the tipuana crown beside it. Species and recognition line match; it is the tree's first photograph and leads.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:10dea691-432d-4aff-a748-0eb2ab9ca6e9",
    "seen": "2026-12-14",
    "kind": "a tree we do not map",

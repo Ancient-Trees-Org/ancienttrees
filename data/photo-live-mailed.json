@@ -4671,6 +4671,21 @@
      "mailed": "2026-12-15"
     }
    ]
+  },
+  "p_f6b6526d8b21989bfcb5a1cf": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "d6014d8f-d5c0-4c40-ba31-434edcf0050b",
+     "tree_id": "lis_019",
+     "tree_name": "The Date Palm of the Ninth of April Garden",
+     "city": "Lisbon",
+     "city_slug": "lisbon",
+     "display_name": null,
+     "live": "2026-12-15"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

@@ -804,7 +804,7 @@
         "longitude": -9.1627,
         "neighbourhood": "Santos, Estrela"
       },
-      "story": "Lisbon's city hall calls this the tallest tree in the city and puts it at 38 metres, four metres over the triumphal arch at the bottom of the Baixa. The national register measured it in 2015 and wrote down 26.7. Both figures are published, neither has been reconciled, and standing at the foot of it you will not settle the question either, because a date palm gives the eye nothing to measure against: no branches, no taper, just a grey column of old leaf bases and then a burst of fronds a long way up. Phoenix dactylifera is a desert crop from Mesopotamia and North Africa, grown for its fruit for at least five thousand years and almost never allowed to get this tall, because an orchard keeps its palms low enough to climb and harvest. Nobody was harvesting this one. It was classified in 2001 along with the tipuana and the flame tree beside it, and the register's clock puts it near 145 years. The trunk is barely one and a half metres around. It has held all that up for a century and a half, on the lip of a terrace above the Tagus that flatters the height even further.",
+      "story": "Lisbon's city hall calls this the tallest tree in the city and puts it at 38 metres, four metres over the triumphal arch at the bottom of the Baixa. The national register measured it in 2015 and wrote down 26.7. Both figures are published, neither has been reconciled, and standing at the foot of it you will not settle the question either, because a date palm gives the eye nothing to measure against. It has no branches and no taper, just a grey column of old leaf bases and then a burst of fronds a long way up. Phoenix dactylifera is a desert crop from Mesopotamia and North Africa, grown for its fruit for at least five thousand years and almost never allowed to get this tall, because an orchard keeps its palms low enough to climb and harvest. Nobody was harvesting this one. It was classified in 2001 along with the tipuana and the flame tree beside it, and the register's clock puts it near 145 years. The trunk is barely one and a half metres around. It has held all that up for a century and a half, on the lip of a terrace above the Tagus that flatters the height even further.",
       "verified_sources": [
         "https://si.icnf.pt/wfs/arv_class",
         "https://www.cmjornal.pt/DataJournalism/static/arvoresdelisboa/index.html",
@@ -813,10 +813,16 @@
       "access": "Free, municipal garden with permanent public access. This is not the museum's own garden next door and no ticket is needed",
       "transport": "Bus 727 or 713 stops on Rua das Janelas Verdes at the Museu de Arte Antiga, 1 min walk; from Santos station it is about 8 min uphill",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/lis_019-the-date-palm-of-the-ninth-of-april-garden.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_f6b6526d8b21989bfcb5a1cf",
+        "sighting_id": "d6014d8f-d5c0-4c40-ba31-434edcf0050b",
+        "note": "Photographed by a reader and sent through the app (date unknown); a viewing pass approved it on 2026-12-15: A view straight up a single tall palm column, its trunk covered in old leaf bases, the fronds bursting out far above under the feathery crown of the tipuana beside it, in daylight. The tree had no photograph; this one leads. Species seen: a palm: unbranched trunk of persistent leaf bases, pinnate fronds at the top. Fits the description: a bare grey column with no branches until the fronds near the top, rising through the canopy of a spreading tipuana, as the recognition line says.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
