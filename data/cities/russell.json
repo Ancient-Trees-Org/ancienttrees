@@ -1,0 +1,67 @@
+{
+  "city": "Russell",
+  "country": "New Zealand",
+  "status": "needs_curation",
+  "intro": "Russell is a small waterfront town in the Bay of Islands, in the north of New Zealand. On The Strand, behind a picket fence, a Moreton Bay fig stands beside the Customhouse of 1870. The family of the first collector of customs is credited with planting it. The grounds are private, but the tree is large enough to enjoy from the street.",
+  "meta_description": "A large Moreton Bay fig stands beside the 1870 Customhouse on The Strand in Russell, Bay of Islands. The grounds are private, the view is free.",
+  "hero_tree_id": "rsl_001",
+  "oldest_tree_id": "rsl_001",
+  "question_meta": "Russell's most remarkable tree is the Moreton Bay fig beside the old Customhouse on The Strand, planted by the customs officer's family after 1870.",
+  "question_answer": "The most remarkable tree in Russell is the Moreton Bay fig beside the former Customhouse on The Strand, credited to the Laing family and roughly 140 to 155 years old. You see it from the street, since the grounds are private and closed to the public.",
+  "question_context": "Edward Laing collected customs at Russell from 1870 to 1886, and the age of the tree follows from those years. No exact year is recorded. The house he lived in later served the police.\n\nThe site is a Category 1 entry on the Heritage New Zealand list, the highest of the two categories, and the entry names the tree and the fence along with the building. The fig stands directly south of the house, in the corner of the garden, so you can take in both at once from The Strand.\n\nRussell's customs officer is credited with this one. Edward Laing was the first collector of customs here and lived in the Customhouse of 1870 until 1886, and it was his family, by the account in the national heritage list, who planted the Moreton Bay fig beside it. That makes it roughly 140 to 155 years old. The building later became the police station.",
+  "faq": [
+    {
+      "q": "Can you walk up to the Moreton Bay fig in Russell?",
+      "a": "No. It stands in private grounds with no public access. You can see it well from The Strand, over the picket fence."
+    },
+    {
+      "q": "How old is the Moreton Bay fig in Russell?",
+      "a": "Roughly 140 to 155 years. It is credited to the Laing family, who lived at the Customhouse from 1870 to 1886."
+    }
+  ],
+  "trees": [
+    {
+      "id": "rsl_001",
+      "name": "The Moreton Bay Fig of Russell",
+      "species": "Moreton Bay Fig (Ficus macrophylla)",
+      "age_estimate": "roughly 140 to 155 years",
+      "age_min": 140,
+      "age_max": 156,
+      "location": {
+        "address": "Former Customhouse and police station grounds, The Strand, Russell",
+        "latitude": -35.26105,
+        "longitude": 174.12128,
+        "neighbourhood": "Russell waterfront"
+      },
+      "story": "Russell's customs officer is credited with this one. Edward Laing was the first collector of customs here and lived in the Customhouse of 1870 until 1886, and it was his family, by the account in the national heritage list, who planted the Moreton Bay fig beside it. That makes it roughly 140 to 155 years old. The building later became the police station. Its heritage listing covers the tree and the picket fence as well as the house.",
+      "how_to_recognise": "You can recognise it as the large fig behind a picket fence, immediately south of the old Customhouse. It stands on The Strand, in the south-west corner of that site.",
+      "verified_sources": [
+        "https://www.heritage.org.nz/list-details/67/Customhouse%20(Former)"
+      ],
+      "official_register": {
+        "name": "Heritage New Zealand List, Customhouse (Former), List No. 67, Category 1",
+        "url": "https://www.heritage.org.nz/list-details/67/Customhouse%20(Former)"
+      },
+      "access": "Look from The Strand, over the picket fence. The grounds of the former Customhouse are private and closed to the public.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "iNaturalist GPS fix",
+        "ref": "five fixes with accuracy 3 to 5 m within about 10 m: 385885778, 315166499, 337764081, 217240909 (and 411527060 on 2026-10-10)",
+        "date": "2026-10-10"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "WHAT IT IS: large Moreton Bay fig standing in the grounds of the 1870 Customhouse (later Russell police station), credited to the Laing family, first occupants: Edward B. Laing, first collector of customs 1870 to 1886 (Heritage NZ list text and photo caption, fetched). 'A large Moreton Bay Fig tree lies immediately to the south' of the building; the listing covers the tree and the picket fence. No size figure on the fetched page. AGE: planted during the Laing occupation 1870 to 1886 (credited, no exact year), so about 140 to 155 years. PIN: the guess point (-35.2625,174.1215) was replaced; iNaturalist fixes of Ficus macrophylla cluster at -35.2610,174.1213 (acc 3 to 5 m, 2024 to 2026), centroid used. Guess-to-fix distance about 175 m. Alive: iNat 2026-10-10 recent. Not an individual Heritage NZ tree record: second source (Russell Museum) returned 403 and was not read; FLAGGED for single source and the no-access fact. Other fig observation at -35.2580,174.1188 is a different tree.",
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/466661647/large.jpeg",
+        "license": "CC BY 4.0",
+        "attribution": "John Lyden, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/259913751",
+        "status": "approved",
+        "width": 768,
+        "height": 1024,
+        "taken_month": 1,
+        "taken_month_basis": "the observation's date, 2025-01-29"
+      }
+    }
+  ]
+}

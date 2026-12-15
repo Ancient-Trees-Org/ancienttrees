@@ -1882,6 +1882,14 @@
       "Damhliag",
       "Dulecum"
     ],
+    "dunedin": [
+      "ダニーデン",
+      "Danidinas",
+      "Danīdina",
+      "Dunedinum",
+      "Danidin",
+      "Ōtepoti"
+    ],
     "dunkeld": [
       "ダンケルド",
       "Dùn Chailleann"
@@ -2677,6 +2685,9 @@
       "Haselto",
       "Hasse"
     ],
+    "havelock-north": [
+      "Havelock Utara"
+    ],
     "heede": [
       "Landkreis Emsland",
       "Arrondissement du Pays de l'Ems",
@@ -3213,6 +3224,9 @@
       "ケレン",
       "Kerenas",
       "Kereno"
+    ],
+    "kerikeri": [
+      "ケリケリ"
     ],
     "key-west": [
       "Cayo Hueso",
@@ -4553,6 +4567,14 @@
       "Niej-Orleans",
       "Niwēorlēanas"
     ],
+    "new-plymouth": [
+      "Nueva Plymouth",
+      "ニュープリマス",
+      "Naujasis Plimutas",
+      "Nieu-Plymouth",
+      "Aberplymm Nowydh",
+      "Ngāmotu"
+    ],
     "new-york": [
       "New York City",
       "Nueva York",
@@ -5485,6 +5507,10 @@
     ],
     "runnymede": [
       "ラニーミード"
+    ],
+    "russell": [
+      "Russell på New Zealand",
+      "Raselas"
     ],
     "ruvo-di-puglia": [
       "ルーヴォ・ディ・プーリア",
@@ -6905,6 +6931,9 @@
       "Las Waipoua",
       "Waipoua-erdő"
     ],
+    "wanaka": [
+      "ワナカ"
+    ],
     "waremme": [
       "Borgworm",
       "Wareme",
@@ -6947,6 +6976,20 @@
       "County Waterford",
       "Purt Largey"
     ],
+    "wellington": [
+      "ウェリントン",
+      "Velingtonas",
+      "Velingtona",
+      "Uellington",
+      "Te Whanga-nui-a-Tara",
+      "Tábąąh Naayolí",
+      "Ueligitone",
+      "Velingtono",
+      "Vellington",
+      "Vellinqton",
+      "Veringitoni",
+      "Weligitoni"
+    ],
     "wellington-somerset": [
       "Wellington",
       "Wellington i Somerset"
@@ -6962,6 +7005,11 @@
       "Westonbirt National Arboretum",
       "Arboretum Nasional Westonbirt",
       "Gwezeg Westonbirt"
+    ],
+    "whanganui": [
+      "Wanganui",
+      "ワンガヌイ",
+      "Vanganujus"
     ],
     "willistown": [
       "Willistown Township",
@@ -7524,6 +7572,7 @@
     "dubrovnik": "Dubrovnik",
     "dujiangyan": "Dujiangyan",
     "duleek": "Duleek",
+    "dunedin": "Dunedin",
     "dunkeld": "Dunkeld",
     "dunsfold": "Dunsfold",
     "eagle-wisconsin": "Eagle, Wisconsin",
@@ -7645,6 +7694,7 @@
     "harderwijk": "Harderwijk",
     "hasselt": "Hasselt",
     "hatley": "Hatley, Cambridgeshire",
+    "havelock-north": "Havelock North",
     "hawling": "Hawling",
     "hazelwood-sligo": "Hazelwood, County Sligo",
     "heede": "Emsland",
@@ -7734,6 +7784,7 @@
     "kanker": "Kanker, Chhattisgarh",
     "kansas-city": "Kansas City, Missouri",
     "kantang": "Kantang district",
+    "karamea": "Karamea",
     "kasama": "Kasama, Ibaraki",
     "kastela": "Kaštela",
     "kasukabe": "Kasukabe, Saitama",
@@ -7745,6 +7796,7 @@
     "kefalonia": "Cephalonia",
     "kemble": "Kemble, Gloucestershire",
     "keren": "Keren, Eritrea",
+    "kerikeri": "Kerikeri",
     "key-west": "Key West",
     "khao-yai": "Khao Yai National Park",
     "killarney": "Killarney",
@@ -7887,6 +7939,7 @@
     "martina-franca": "Martina Franca",
     "martinique": "Martinique",
     "martinsville-new-jersey": "Martinsville, New Jersey",
+    "matamata": "Matamata",
     "matera": "Matera",
     "matsumae": "Matsumae, Hokkaido",
     "maui": "Maui",
@@ -7964,6 +8017,7 @@
     "nevern": "Nevern",
     "new-forest": "New Forest",
     "new-orleans": "New Orleans",
+    "new-plymouth": "New Plymouth",
     "new-york": "New York City",
     "ngahinapouri": "Ngāhinapōuri",
     "nice": "Nice",
@@ -8001,7 +8055,9 @@
     "oldbridge": "Oldbridge",
     "omishima": "Ōmishima Island",
     "ondategi": "Ondategi",
+    "ongaonga": "Ongaonga, New Zealand",
     "oostkapelle": "Oostkapelle",
+    "opotiki": "Ōpōtiki",
     "orchha": "Orchha",
     "orebic": "Orebić",
     "orlando": "Orlando, Florida",
@@ -8013,6 +8069,7 @@
     "ota": "Ōta, Gunma",
     "otama": "Ōtama, Fukushima",
     "otari-wiltons-bush": "Ōtari-Wilton's Bush",
+    "otorohanga": "Ōtorohanga",
     "otoyo": "Ōtoyo, Kōchi",
     "otsu": "Ōtsu",
     "ottawa": "Ottawa",
@@ -8020,6 +8077,7 @@
     "oxford": "Oxford",
     "oyodo": "Ōyodo, Nara",
     "padua": "Padua",
+    "pahi": "Pahi, New Zealand",
     "painswick": "Painswick",
     "pajuris": "Pajūris",
     "palagiano": "Palagiano",
@@ -8035,6 +8093,7 @@
     "parry-kauri-park": "Warkworth & District Museum",
     "passo-manghen": "Manghen Pass",
     "patagonia-arizona": "Patagonia, Arizona",
+    "peel-forest": "Peel Forest",
     "pelham": "Pelham, Ontario",
     "pemberton": "Pemberton, Western Australia",
     "penacova": "Penacova",
@@ -8073,6 +8132,7 @@
     "providence": "Providence, Rhode Island",
     "przybudki": "Przybudki",
     "pula": "Pula",
+    "pureora-forest-park": "Pureora Forest Park",
     "quebec-city": "Quebec City",
     "quito": "Quito",
     "rab": "Rab (island)",
@@ -8113,6 +8173,7 @@
     "runa": "Runa, Portugal",
     "rungis": "Rungis",
     "runnymede": "Runnymede",
+    "russell": "Russell, New Zealand",
     "ruvo-di-puglia": "Ruvo di Puglia",
     "rye": "Rye, East Sussex",
     "s-gravenvoeren": "Voeren",
@@ -8342,6 +8403,7 @@
     "vorden": "Vorden",
     "waipoua-forest": "Waipoua Forest",
     "walpole": "Walpole, Western Australia",
+    "wanaka": "Wānaka",
     "wantisden": "Wantisden",
     "waremme": "Waremme",
     "warlingham": "Warlingham",
@@ -8349,11 +8411,13 @@
     "washington-dc": "Washington, D.C.",
     "waterford": "Waterford",
     "wellfleet": "Wellfleet, Massachusetts",
+    "wellington": "Wellington",
     "wellington-somerset": "Wellington, Somerset",
     "wessobrunn": "Wessobrunn",
     "westerham": "Westerham",
     "westerlo": "Westerlo",
     "westonbirt": "Westonbirt Arboretum",
+    "whanganui": "Whanganui",
     "willistown": "Willistown Township, Chester County, Pennsylvania",
     "wilmington-delaware": "Wilmington, Delaware",
     "wimborne-st-giles": "Wimborne St Giles",
@@ -8489,6 +8553,7 @@
     "johnstown-castle": "Johnstown Castle",
     "jurgaiciai": "Jurgaičiai",
     "kanker": "Kanker, Chhattisgarh",
+    "karamea": "Karamea",
     "katikati": "Katikati",
     "kemble": "Kemble, Gloucestershire",
     "kilmacurragh": "National Botanic Gardens, Kilmacurragh",
@@ -8517,6 +8582,7 @@
     "macon": "Macon, Belgium",
     "maria-aurora": "Maria Aurora, Aurora",
     "market-bosworth": "Market Bosworth",
+    "matamata": "Matamata",
     "maxaranguape": "Maxaranguape",
     "mbissel": "Mbissel",
     "mcely": "Mcely",
@@ -8539,9 +8605,14 @@
     "nova-ves-pod-plesi": "Nová Ves pod Pleší",
     "nuenen": "Nuenen",
     "oldbridge": "Oldbridge",
+    "ongaonga": "Ongaonga, New Zealand",
+    "opotiki": "Ōpōtiki",
     "otari-wiltons-bush": "Ōtari-Wilton's Bush",
+    "otorohanga": "Ōtorohanga",
+    "pahi": "Pahi, New Zealand",
     "parry-kauri-park": "Warkworth & District Museum",
     "patagonia-arizona": "Patagonia, Arizona",
+    "peel-forest": "Peel Forest",
     "pemberton": "Pemberton, Western Australia",
     "penacova": "Penacova",
     "peruc": "Peruc",
@@ -8551,6 +8622,7 @@
     "powelltown": "Powelltown",
     "poynette": "Poynette, Wisconsin",
     "prety": "Préty",
+    "pureora-forest-park": "Pureora Forest Park",
     "raesfeld": "Raesfeld",
     "richard-bong-state-recreation-area": "Richard Bong State Recreation Area",
     "rimov": "Římov (České Budějovice District)",
@@ -8681,6 +8753,7 @@
     "kilmore-cavan": "no article within 40 km, tried Kilmore (Kilmore, no coordinates, disambiguation page); Kilmore, Ireland; search: Kilmore, Victoria; search: Dublin; search: Kilmore Carols",
     "knappfors": "no article within 40 km, tried Knappfors; Knappfors, Sweden",
     "kybarciai": "no article within 40 km, tried Kybarciai; Kybarciai, Lithuania",
+    "lake-rotoiti": "no article within 40 km, tried Lake Rotoiti (Lake Rotoiti, no coordinates, disambiguation page); Lake Rotoiti, New Zealand; search: List of lakes of New Zealand; search: Urban areas of New Zealand; search: List of statistical areas in New Zealand",
     "laumenai": "no article within 40 km, tried Laumenai; Laumenai, Lithuania; search: Šilalė District Municipality (Šilalė District Municipality, title does not match)",
     "lazy-cheb": "no article within 40 km, tried Lazy (Lazy, no coordinates, disambiguation page); Lazy, Czech Republic; search: List of German names for places in the Czech Republic; search: Aquapalace Prague; search: Capital Cities (duo)",
     "lecina": "no article within 40 km, tried Lecina; Lecina, Spain; search: Results breakdown of the 1936 Spanish general election; search: Results breakdown of the 1931 Spanish general election; search: Results breakdown of the 1933 Spanish general election",

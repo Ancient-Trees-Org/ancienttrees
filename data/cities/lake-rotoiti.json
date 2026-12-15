@@ -1,0 +1,58 @@
+{
+  "city": "Lake Rotoiti",
+  "country": "New Zealand",
+  "status": "needs_curation",
+  "intro": "Lake Rotoiti lies north-east of Rotorua, in the middle of the North Island. Where State Highway 30 runs between it and Lake Rotoehu, an old track comes out of the forest at a sacred mataī. The track has two names, Hongi's Track and Te Ara o Hinehopu, and the tree is known as Hinehopu's. It is free to visit and asks for some respect.",
+  "meta_description": "Hinehopu's Tree is a sacred mataī beside State Highway 30, between Lake Rotoiti and Lake Rotoehu near Rotorua. Free to visit, with respect.",
+  "hero_tree_id": "rti_001",
+  "oldest_tree_id": "rti_001",
+  "question_meta": "The most remarkable tree at Lake Rotoiti is Hinehopu's Tree, a sacred mataī where Hongi's Track meets State Highway 30. It is free to visit.",
+  "question_answer": "The most remarkable tree at Lake Rotoiti is Hinehopu's Tree, a sacred mataī on Hongi's Track. It stands where the track meets State Highway 30, between Lake Rotoiti and Lake Rotoehu, in a scenic reserve that is free to enter.",
+  "question_context": "Mataī is a native conifer that grows only in New Zealand. The Department of Conservation describes this one simply as the sacred mataī and uses it as the marker for the highway end of the track.\n\nFrom the tree you can make a small loop of about fifteen minutes, or carry on to the shore of Lake Rotoehu. This is a highway through forest, so pull well off the road before you stop. At the tree, look and leave everything as you find it.\n\nThe road between Lake Rotoiti and Lake Rotoehu passes a sacred tree. It is a mataī, one of New Zealand's native conifers, and it stands on the old track known both as Hongi's Track and as Te Ara o Hinehopu, the path of Hinehopu. The track meets State Highway 30 at the tree, inside a scenic reserve. Treat the mataī as the sacred place it is and leave it untouched.",
+  "faq": [
+    {
+      "q": "Where is Hinehopu's Tree?",
+      "a": "On State Highway 30 between Lake Rotoiti and Lake Rotoehu, where Hongi's Track, also called Te Ara o Hinehopu, reaches the road."
+    },
+    {
+      "q": "Is there a walk from Hinehopu's Tree?",
+      "a": "Yes. A small loop from the tree takes about 15 minutes, and the track also leads to Lake Rotoehu."
+    }
+  ],
+  "trees": [
+    {
+      "id": "rti_001",
+      "name": "Hinehopu's Tree",
+      "species": "Mataī (Prumnopitys taxifolia)",
+      "age_estimate": "not documented",
+      "location": {
+        "address": "Hongi's Track / Te Ara o Hinehopu, State Highway 30 between Lake Rotoiti and Lake Rotoehu",
+        "latitude": -38.0358197,
+        "longitude": 176.5029757,
+        "neighbourhood": "Rotoiti, Rotorua District"
+      },
+      "story": "The road between Lake Rotoiti and Lake Rotoehu passes a sacred tree. It is a mataī, one of New Zealand's native conifers, and it stands on the old track known both as Hongi's Track and as Te Ara o Hinehopu, the path of Hinehopu. The track meets State Highway 30 at the tree, inside a scenic reserve. Treat the mataī as the sacred place it is and leave it untouched.",
+      "how_to_recognise": "You can recognise it as the sacred mataī where Hongi's Track, Te Ara o Hinehopu, comes out on State Highway 30. It stands between Lake Rotoiti and Lake Rotoehu.",
+      "verified_sources": [
+        "https://doc.govt.nz/parks-and-recreation/places-to-go/bay-of-plenty/places/lake-rotoiti-and-lake-rotoma-scenic-reserves/things-to-do/hinehopu-hongis-track"
+      ],
+      "access": "Free, in a scenic reserve on State Highway 30. A small loop from the tree takes about 15 minutes, or you can walk on to Lake Rotoehu. The tree is sacred, so be respectful.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "OpenStreetMap node",
+        "ref": "natural=tree node; iNaturalist 202782132 (accuracy 5 m, 'Wishing tree, Te Ara-o-Hinehopu') is about 4 m away",
+        "date": "2024-03-17"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "FLAGGED: one fetched source only (DOC); Te Ara photo caption 'Wishing tree, Te Ara o Hinehopu' returned 403. DOC calls it the 'sacred matai'; a search summary of Te Ara, Waymarking and Motowalk says local tradition holds the baby (or young chieftainess) Hinehopu was hidden in the tree from enemies, around 1620, and the track is also called Hongi's Track after the Ngāpuhi expedition dragging canoes about 200 years later (about 1823); a straight track of about 50 m leads to the tree beside SH30 (unfetched). The tree is of Ngāti Pikiao ('sacred matai, wishing tree of Ngāti Pikiao', search summary). DOC lists no behaviour request. Alive: iNaturalist 2024-03-17. Notable Trees Register not used.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

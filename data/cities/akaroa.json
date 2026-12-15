@@ -61,6 +61,49 @@
         "sighting_id": "tip-908",
         "note": "Photographed by a reader and sent through the website with an account (2026-11-16); a viewing pass approved it on 2026-11-16: the trunk from its root flare into the crown, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       }
+    },
+    {
+      "id": "akr_002",
+      "name": "The Big Tōtara of Hinewai",
+      "species": "Tōtara (Podocarpus totara)",
+      "age_estimate": "about 600 years, by the sign at the tree",
+      "age_min": 500,
+      "age_max": 700,
+      "age_basis": "source",
+      "girth_cm": 591,
+      "location": {
+        "address": "Hinewai Reserve, Long Bay Road, above Ōtānerito Bay, Banks Peninsula",
+        "latitude": -43.8100798,
+        "longitude": 173.0239337,
+        "neighbourhood": "Hinewai Reserve"
+      },
+      "story": "This tōtara is male, and the sign beside it says so. Tōtara trees are one or the other, so this one never carries the red fruit. The same sign gives its age as about 600 years and its trunk as 1.88 metres across, which is nearly six metres round. It stands in Hinewai Reserve above Ōtānerito Bay, on land that was once farmed and where native forest is growing back. A private trust owns it and opens it to walkers.",
+      "how_to_recognise": "You can recognise it by the sign at its foot, which names it a male tōtara of about 600 years and 1.88 metres across. It stands in Hinewai Reserve, above Ōtānerito Bay.",
+      "verified_sources": [
+        "The sign at the tree ('Tōtara, Podocarpus (male), age c. 600 yrs, diameter 1.88 m'), photographed in https://www.inaturalist.org/observations/177963701",
+        "https://www.hinewai.org.nz/ (Maurice White Native Forest Trust: public walking tracks)",
+        "OpenStreetMap node 3270091965 (Big Totara)"
+      ],
+      "access": "Free. The Maurice White Native Forest Trust owns Hinewai Reserve and keeps about 20 km of walking tracks open to the public. Some are steep, and slippery after rain.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "OpenStreetMap node",
+        "ref": "3270091965; iNaturalist 177963701 stands 2 m away, 326757826 4 m",
+        "date": "2025-11-16"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Sign at the tree read from a photograph of 2023-08-12: Tōtara, Podocarpus, male, age c. 600 yrs, diameter 1.88 m. Girth 591 cm is derived from that diameter. Male: tōtara trees are either male or female, so this one never bears the red fruit. Hinewai is privately owned by the trust and opened to walkers; native forest regrowing on former farmland. Stands within reach of Akaroa. Not the Giant Tōtara of Montgomery Park (akr_001), which is older and near Hilltop.",
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/309594084/large.jpg",
+        "license": "CC0",
+        "attribution": "mikoikoi, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/177963701",
+        "status": "approved",
+        "width": 768,
+        "height": 1024,
+        "taken_month": 8,
+        "taken_month_basis": "the observation's date, 2023-08-12"
+      }
     }
   ],
   "question_meta": "The giant tōtara of Montgomery Park on Banks Peninsula, which DOC says may be 2,000 years old: where it stands and how to walk to it.",

@@ -17435,6 +17435,62 @@
       "tokens": 130008,
       "trees": 4,
       "note": "Measured. 4 stories; the acorn best_time on tro_011 dropped (phenology rates it nice), one programme line in tro_010 reworded."
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "verify",
+      "target": "new-zealand: central",
+      "tokens": 111861,
+      "trees": 4,
+      "note": "Measured tokens; the tree split over the passes is approximate (five trees were verified by the session itself)."
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "verify",
+      "target": "new-zealand: south",
+      "tokens": 106872,
+      "trees": 5,
+      "note": "Measured tokens; the tree split over the passes is approximate (five trees were verified by the session itself)."
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "verify",
+      "target": "new-zealand: auckland-coromandel",
+      "tokens": 103321,
+      "trees": 4,
+      "note": "Measured tokens; the tree split over the passes is approximate (five trees were verified by the session itself)."
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "verify",
+      "target": "new-zealand: lower-north",
+      "tokens": 116544,
+      "trees": 5,
+      "note": "Measured tokens; the tree split over the passes is approximate (five trees were verified by the session itself)."
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "verify",
+      "target": "new-zealand: north",
+      "tokens": 120754,
+      "trees": 5,
+      "note": "Measured tokens; the tree split over the passes is approximate (five trees were verified by the session itself)."
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "verify",
+      "target": "new-zealand: tree of the year",
+      "tokens": 113090,
+      "trees": 2,
+      "note": "Measured tokens; the tree split over the passes is approximate (five trees were verified by the session itself)."
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "write",
+      "target": "new-zealand",
+      "tokens": 145079,
+      "trees": 29,
+      "note": "Measured. Opus, 30 stories (one held back as a lead), 18 place texts, titles in 7 languages, Waipoua correction."
     }
   ]
 }

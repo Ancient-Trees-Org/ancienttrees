@@ -242,6 +242,110 @@
         "url": "https://www.treeregister.nz/tree/view/665"
       },
       "height_m": 27.2
+    },
+    {
+      "id": "akl_006",
+      "name": "The Emily Place Pōhutukawa",
+      "species": "Pohutukawa (Metrosideros excelsa)",
+      "age_estimate": "not documented",
+      "location": {
+        "address": "Emily Place Reserve (Te Rerenga Ora Iti), Emily Place, Auckland CBD",
+        "latitude": -36.8469574,
+        "longitude": 174.7701849,
+        "neighbourhood": "Britomart"
+      },
+      "story": "Auckland was agreed on at this spot. In September 1840 the Ngāti Whātua chief Apihai Te Kawau and Governor Hobson met on the headland of Point Britomart, and a flagpole marked the start of the city. The pōhutukawa of Emily Place are what remains of that headland. Auckland's first church, St Paul's, opened here in 1843. This one spreads low across the small reserve, partly lying down, a few steps from Britomart station.",
+      "how_to_recognise": "You can recognise it by the way it spreads, an old pōhutukawa partly lying down rather than standing straight. It stands in Emily Place Reserve, where the other scheduled trees include maidenhair trees.",
+      "verified_sources": [
+        "https://www.nzherald.co.nz/kahu/aucklands-maori-heritage-trek-through-the-city-reveals-hidden-stories-from-past/N7ZJUZ7OUCPKVHVC2SID5VIXFU/",
+        "https://www.acommunity.nz/te-rerenga-ora-iti",
+        "https://progressakl.co.nz/projects/auckland-council/emily-place-improvements-project/",
+        "https://en.wikipedia.org/wiki/Point_Britomart"
+      ],
+      "official_register": {
+        "name": "Auckland Unitary Plan Schedule 10 Notable Trees (Auckland Council, CC BY 4.0)",
+        "url": "https://data-aucklandcouncil.opendata.arcgis.com/ (Notable Trees Overlay; schedule_id 6, id akl_2802: 'Pohutukawa (6), Maidenhair Tree (4)', unverified position, about 28 m from the pin)"
+      },
+      "access": "Free, in a small public reserve a few steps from Britomart station. Auckland Council plans building work to improve Emily Place and expected to appoint a contractor in late 2026, so check for closures before you go.",
+      "best_time": {
+        "months": [
+          12
+        ],
+        "kind": "flowers",
+        "label": "December, when the pōhutukawa flowers red"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "OpenStreetMap node",
+        "ref": "OSM tree node -36.8469574,174.7701849; iNaturalist 260422565 (2025-02-03, acc 4 m, -36.84701,174.77031) and 323113733 (2025-10-26, acc 5 m) within ~15 m",
+        "date": "2026-08-14"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Flagged: no age, girth or height in any fetched source, and the pin is on one of several pohutukawa in the reserve. Council register lists it as a group (6 pohutukawa and 4 maidenhair trees) at an unverified position, so it names the group, not this trunk. What it is: the pohutukawa of the reserve are what remains of Point Britomart, the headland where Ngāti Whātua chief Apihai Te Kawau and Governor Hobson agreed in September 1840 to found Auckland and a flagpole marked the start of the city (acommunity.nz). Auckland's first church, St Paul's, stood here (opened 1843 per Wikipedia St Paul's; the Churton Memorial marks the church site 'beneath ancient pohutukawa', NZ Herald Kahu trail). The point was quarried away in the 1870s and 1880s to reclaim land at Mechanics Bay, creating the slope of Emily Place (OurAuckland via search summary, not fetched: 403). acommunity.nz: 'stunning pohutukawa formations'. Tripadvisor reviewers note the old trees make the path a challenge. Which trunk: Hidde's note says a spreading old tree partly lying down; the OSM node and iNaturalist fixes with the 2026-08-14 comment 'Huge tree in park' cluster at two spots about 20 m apart (174.7703 and 174.7705); we pin the OSM node at the western cluster. Neighbours: pin oak, maidenhair trees and London planes nearby are other scheduled trees. Life: 12 iNaturalist observations 2023 to 2026-08.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/156187173/large.jpeg",
+        "license": "CC BY 4.0",
+        "attribution": "Andrea Gantzer, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/94173033",
+        "status": "approved",
+        "width": 1024,
+        "height": 681,
+        "taken_month": 9,
+        "taken_month_basis": "the observation's date, 2019-09-14"
+      }
+    },
+    {
+      "id": "akl_007",
+      "name": "The Parnell Pōhutukawa",
+      "species": "Pohutukawa (Metrosideros excelsa)",
+      "age_estimate": "not documented",
+      "location": {
+        "address": "Dove-Myer Robinson Park, Gladstone Road, Parnell, Auckland",
+        "latitude": -36.849097,
+        "longitude": 174.786658,
+        "neighbourhood": "Parnell"
+      },
+      "story": "From outside it looks like a small wood, and only when you step in under the leaves does it turn out to be one tree. This pōhutukawa was described in 2010 as the largest in Auckland. It stands near the entrance of Dove-Myer Robinson Park, home of the Parnell Rose Gardens, across a strip of grass to the east of the path. From there the park runs down a slope to the small beach at Judges Bay.",
+      "how_to_recognise": "You can recognise it by the size of the crown, which looks like a small wood from outside. It stands immediately east of the path as you enter Dove-Myer Robinson Park, across a strip of grass.",
+      "verified_sources": [
+        "https://www.tripideas.nz/place/giant-pohutukawa",
+        "https://en.wikipedia.org/wiki/Parnell_Rose_Gardens"
+      ],
+      "official_register": {
+        "name": "Auckland Unitary Plan Schedule 10 Notable Trees (Auckland Council, CC BY 4.0)",
+        "url": "https://data-aucklandcouncil.opendata.arcgis.com/ (Notable Trees Overlay; schedule_id 87, id akl_317, 'Pohutukawa, Kanuka', position verified)"
+      },
+      "access": "Free, in a public park. The tree is just east of the path as you come in, across a strip of grass, and Parnell railway station is nearby.",
+      "best_time": {
+        "months": [
+          12
+        ],
+        "kind": "flowers",
+        "label": "December, when the pōhutukawa flowers red"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "iNaturalist GPS fix",
+        "ref": "Auckland Schedule 10 point akl_317 (position verified, 'Pohutukawa, Kanuka') -36.849097,174.786658, with iNaturalist 335585378 (2026-01-19, acc 4 m, -36.84902,174.78676), 315670856 (2025-09-22, acc 4 m, -36.84929,174.78663) and 262233890 (2025-02-19, acc 5 m); a tourism map link gives -36.84893,174.786668, all within ~25 m",
+        "date": "2026-01-19"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Flagged: the 'largest in Auckland' claim rests on Wikipedia ('As of 2010, the park was home to the oldest mānuka and the largest pōhutukawa tree in Auckland') and a tourism site (Auckland's largest, possibly the second largest in New Zealand); a search summary says the Auckland Council park page says the same, but that page returned 406 and was not read. No girth, height or canopy figure in a fetched page (a search summary mentioned a 50 m canopy; not seen on a fetched page, so not recorded). Age not documented. tripideas.nz: 'from the outside, it resembles a small forest, but stepping into its surrounding foliage reveals its true scale.' Register point akl_317 pairs the pohutukawa with a kanuka (schedule line 87), which fits the park's 'oldest mānuka' mention but is not proof they are the same trees. Which tree: several scheduled pohutukawa lie in the park (akl_1794 and akl_1773, 80 to 240 m away); the pin is the one at the entrance east of the entry path. Park runs down a slope to the small beach at Judges Bay. Life: iNaturalist observations at the spot 2023 to 2026-01.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180242984/large.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "Samuel Brown, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/107195539",
+        "status": "approved",
+        "width": 768,
+        "height": 1024,
+        "taken_month": 2,
+        "taken_month_basis": "the observation's date, 2022-02-06"
+      }
     }
   ]
 }

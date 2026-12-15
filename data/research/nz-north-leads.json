@@ -1,0 +1,20 @@
+[
+ {
+  "name": "Tāne Moana",
+  "species": "Kauri (Agathis australis)",
+  "lat": -35.6044051,
+  "lng": 174.5100429,
+  "place": "Tutukaka coast (Ngunguru / Matapouri)",
+  "status": "lead",
+  "reason": "Pin good (OSM node plus iNat fixes acc 1 to 7 m, latest 2026-03-27). Largest kauri on Northland's east coast per NZ Herald (fetched): 'nearly 30 metres' high, circumference 11 m, about 170 years old (disputed: another site says 500+), in Tutukaka Forest Conservation Park, 4 hour return walk. But no official DOC page found: visitor reviews say it was signed closed for kauri dieback (March 2024, March 2025) while others say the tree is reachable; one report of logging closing the track. Status unresolved, so no access claim; check DOC alerts before delivering."
+ },
+ {
+  "name": "A.H. Reed Memorial Kauri Park",
+  "species": "Kauri (Agathis australis)",
+  "lat": -35.696307,
+  "lng": 174.3377612,
+  "place": "Whangārei",
+  "status": "blocked",
+  "reason": "Whangārei District Council page (fetched 2026-12-15): park CLOSED for kauri protection, Phytophthora agathidicida found, no reopening date. No individual named kauri with its own figures found either."
+ }
+]

@@ -1,0 +1,70 @@
+{
+  "city": "Whanganui",
+  "country": "New Zealand",
+  "status": "needs_curation",
+  "intro": "Whanganui lies on the west coast of the North Island. About 25 minutes to the north is Bushy Park Tarapuruhi, a forest behind a predator-proof fence, and in it stands Ratanui, a northern rātā 43 metres high. Its age is put at 500 to 1,000 years. The farmer Frank Moore left the forest to the nature organisation Forest & Bird in 1962, and entry is free.",
+  "meta_description": "Ratanui, a northern rātā 43 metres high and over 11 metres round, stands in Bushy Park Tarapuruhi near Whanganui. Entry is free, koha welcome.",
+  "hero_tree_id": "wgn_001",
+  "oldest_tree_id": "wgn_001",
+  "question_meta": "The oldest tree near Whanganui is Ratanui, a northern rātā of 500 to 1,000 years. It stands in Bushy Park Tarapuruhi, 25 minutes north of town.",
+  "question_answer": "The oldest tree near Whanganui is Ratanui, a giant northern rātā estimated at 500 to 1,000 years. It stands in the Bushy Park Tarapuruhi forest sanctuary, about 25 minutes north of the town, open in daylight hours and free, with a koha welcome.",
+  "question_context": "A northern rātā usually begins high up in another tree and grows down, so its trunk is really a bundle of old roots. That is why the base of this one looks like several trees pressed together. It also makes the age hard to pin down, and published figures range from 500 years to 1,000.\n\nThe sanctuary has about 3.4 kilometres of metalled tracks, and the Twin Ponga track is suitable for wheelchairs. The fence keeps out possums, which had damaged the tree badly before it was built. Pets stay at home, and a koha is a donation of whatever you choose.\n\nRatanui is the largest known northern rātā in the North Island, 43 metres high and more than 11 metres round. It probably began as a seedling in the fork of another tree, perhaps a rimu, and sent roots down that wrapped its host and in the end replaced it. The base is a mass of those roots grown together.",
+  "faq": [
+    {
+      "q": "What does it cost to visit Bushy Park Tarapuruhi?",
+      "a": "Nothing. Entry to the forest is free and a koha, a donation, is welcome."
+    },
+    {
+      "q": "Can I bring my dog to see Ratanui?",
+      "a": "No. Pets are not allowed in the sanctuary, which is fenced to protect native birds and trees."
+    }
+  ],
+  "trees": [
+    {
+      "id": "wgn_001",
+      "name": "Ratanui",
+      "species": "Northern Rata (Metrosideros robusta)",
+      "age_estimate": "roughly 500 to 1,000 years",
+      "age_min": 500,
+      "age_max": 1000,
+      "girth_cm": 1186,
+      "height_m": 43,
+      "location": {
+        "address": "Bushy Park Tarapuruhi, Kai Iwi, near Whanganui",
+        "latitude": -39.79829,
+        "longitude": 174.9279,
+        "neighbourhood": "Bushy Park Tarapuruhi"
+      },
+      "story": "Ratanui is the largest known northern rātā in the North Island, 43 metres high and more than 11 metres round. It probably began as a seedling in the fork of another tree, perhaps a rimu, and sent roots down that wrapped its host and in the end replaced it. The base is a mass of those roots grown together. Possums damaged it badly before Bushy Park was fenced against predators. Estimates of its age run from 500 to 1,000 years.",
+      "how_to_recognise": "You can recognise it by the base, a mass of merged roots more than 11 metres round, the giant among several rātā along the tracks. It stands in the forest of Bushy Park Tarapuruhi.",
+      "verified_sources": [
+        "https://www.whanganui.govt.nz/Services-and-Amenities/Parks-and-Reserves/Find-a-Park/Bushy-Park-Tarapuruhi",
+        "https://en.wikipedia.org/wiki/Bushy_Park_(New_Zealand)",
+        "https://rankers.co.nz/experiences/421-Bushy_Park_Tarapuruhi",
+        "https://www.nzherald.co.nz/whanganui-chronicle/news/springtime-at-whanganuis-bushy-park-tarapuruhi-sights-and-sounds-of-the-forest-with-tea-on-the-verandah/HIZ2AB7L5FDKTFDAB6DTAODK3I"
+      ],
+      "access": "Free, with a koha (donation) welcome. The forest sanctuary, about 25 minutes north of Whanganui, is open during daylight hours; pets are not allowed.",
+      "best_time": {
+        "months": [
+          12
+        ],
+        "kind": "flowers",
+        "label": "December, when the northern rātā flowers red"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "iNaturalist GPS fix",
+        "ref": "observation 289771573 (accuracy 4 m, large fluted trunk photo); 144281308 (1 m, 2022); 73882957 desc 'Giant rata Ratanui' (2021); 367299102 (13 m, 2026-06-01)",
+        "date": "2025-06-15"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Largest northern rata in the North Island (Wikipedia, rankers: 'largest known rata in New Zealand'; Whanganui council says largest rata in the southern hemisphere, a claim only they make). Height 43 m (Wikipedia and rankers 43.10 m); girth over 11 m (Wikipedia), 11.86 m with trunk diameter 3.77 m (rankers.co.nz, a listing site). Age: council 500-1,000 yr, Wikipedia about 1,000, Chronicle article a '500-year-old rata'; rankers says unknown. Rata probably germinated in the fork of a host tree (possibly rimu), roots enveloped and replaced it; base is a mass of coalesced roots (an iNaturalist note says it started as an epiphyte 3-4 m above present ground). Possums badly damaged it before the predator-exclusion fence. Bushy Park was bequeathed to Forest & Bird by farmer Frank Moore in 1962; run by a volunteer trust. Pin: iNaturalist fixes cluster at -39.7983,174.9279 (4 independent observations 2021-2026, 1-13 m, one named Ratanui in description). A separate 2021 fix (accuracy 20 m, 'on ratanui') lies about 170 m WNW at -39.79723,174.92642 and 2022 obs of 'Ratanui Track' at -39.7967,174.9286: the single 20 m fix is the outlier; tree looks huge and fluted in the 2025 photo. Alive: observations of the rata in forest here 2026-06-01. No OSM node found (Overpass blocked). Hours conflict: council daylight hours vs 8am-8pm. Pets not allowed. 3.4 km metalled tracks; Twin Ponga track wheelchair accessible. Tell-apart: other rata live on the same tracks (observations of other robusta nearby), the giant one is the one with the multi-metre buttressed trunk.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

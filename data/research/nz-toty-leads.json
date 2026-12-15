@@ -1,0 +1,47 @@
+[
+ {
+  "name": "The Kissing Tree",
+  "species": "Camperdown Elm (Ulmus glabra 'Camperdownii')",
+  "lat": null,
+  "lng": null,
+  "place": "Avon River by the band rotunda, Christchurch CBD",
+  "status": "lead",
+  "reason": "2026 finalist. treeoftheyear.co.nz: planted 1930 beside the Avon near the historic band rotunda and waka mooring; couple's first kiss story; register CR/2061 (not used). No pin: Nominatim found nothing, no OSM node found, and no iNaturalist Ulmus observation within 500 m of the river bank at the rotunda. Public riverside, so access is fine. Needs an OSM node or a geotagged photo of this elm."
+ },
+ {
+  "name": "The Sangro Survivor",
+  "species": "Judas Tree (Cercis siliquastrum)",
+  "lat": null,
+  "lng": null,
+  "place": "Seddon Street park, Pukekohe, Auckland",
+  "status": "lead",
+  "reason": "2026 finalist, runner-up. treeoftheyear.co.nz (fetched): grown from seed a wounded NZ soldier (Sam Allen) collected in the Sangro Valley, Italy, in WWII; planted 1948 at Wellington Street, moved 1952 to Seddon Street; the land around it later became a public park. Good story and public park, but no pin: no OSM node found, only two iNaturalist Cercis records within 15 km (34083511, 2019-10-09, GPS accuracy 6 m at -37.20003,174.90093, cc-by-nc, and 69110660 at -37.20097,174.90564); neither is tied to this tree by any page. Needs the park name or a map point."
+ },
+ {
+  "name": "Old Goff",
+  "species": "Sydney Red Gum / Smooth-barked Apple (Angophora costata)",
+  "lat": -36.8004726,
+  "lng": 174.6461559,
+  "place": "5 Williams Road, Hobsonville, Auckland",
+  "status": "lead",
+  "reason": "Third in 2026. Pin exists (OSM node 14002292830, named Old Goff, 3 m from Auckland Schedule 10 point). Pages read: waateanews (says nothing about location), treeoftheyear.co.nz, PR.co.nz, Scoop mayor release, a local shop blog that says 'check it out at 5 Williams Road' (an invitation, not a statement that it is seen from the street or public ground). 5 Williams Road is a building in OSM, so the tree is on a private lot; Williams Road has a mapped pavement. No page says in words that it can be seen from the street. Stays a lead; one Street View check by Hidde would settle it."
+ },
+ {
+  "name": "Chook Tree",
+  "species": "Monterey Cypress (Hesperocyparis macrocarpa)",
+  "lat": -45.2689507,
+  "lng": 170.8003335,
+  "place": "Waianakarua, North Otago",
+  "status": "lead",
+  "reason": "2025 winner. Pages read (Scoop release, ODT, treeoftheyear.co.nz 2025): 'delighted passersby for nearly 50 years', shaped by Norman and Evelyn Clarke after a 1978 storm. 'Passersby' does not say it is seen from the road; no page says so in words, Stuff answered 406 (not retried). iNaturalist has no record of the tree. Stays a lead."
+ },
+ {
+  "name": "Mighty Old Mataī",
+  "species": "Mataī (Prumnopitys taxifolia)",
+  "lat": null,
+  "lng": null,
+  "place": "Glenfalloch Woodland Garden, Macandrew Bay, Dunedin",
+  "status": "blocked",
+  "reason": "Fell over in February 2026 and was lying on the ground during the 2026 contest (PR.co.nz Auckland release, 22 June 2026; ODT headlines 'Chance at fame not over for fallen tree' via search result, article text not read). Not a standing tree; do not ship. Seedlings exist but are not this tree."
+ }
+]

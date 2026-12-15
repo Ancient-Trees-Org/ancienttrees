@@ -1,0 +1,38 @@
+[
+ {
+  "name": "Pukekura Park Ginkgo",
+  "species": "Ginkgo (Ginkgo biloba)",
+  "lat": -39.0706885,
+  "lng": 174.0866315,
+  "place": "New Plymouth (Pukekura Park)",
+  "status": "lead",
+  "reason": "one iNaturalist fix (2019, 5 m, note 'planted in 1880') and a Taranaki listing placing it in the valley NE of the pūriri; no second source for its story or size, no recent observation"
+ },
+ {
+  "name": "Greytown Gum (Samuel Oates Gum)",
+  "species": "Mountain Ash (Eucalyptus regnans)",
+  "lat": -41.0815,
+  "lng": 175.459,
+  "place": "Greytown, Wairarapa",
+  "status": "lead",
+  "reason": "story and species well sourced (Powerco 2021, Listener 2025: planted 1856, wheelbarrow, Tree of the Year 2026 finalist, still alive, stands on Main Street/SH2 by St Luke's) but no real pin: only one iNaturalist observation 46 m accuracy (-41.08177,175.46507, labelled E. pulverulenta, 600 m from the guess) and OSM has St Lukes Anglican Church way at -41.08269,175.45844 on Church Street, which does not match 'Main Street corner'. Needs the tree's own coordinate. Girth/height not stated in fetched sources."
+ },
+ {
+  "name": "Royal Pohutukawa and Duke of Edinburgh Norfolk pine, Parliament grounds",
+  "species": "Pohutukawa (Metrosideros excelsa)",
+  "lat": -41.2780807,
+  "lng": 174.7773467,
+  "place": "Wellington (Parliament grounds)",
+  "status": "lead",
+  "reason": "the 1920 Prince of Wales planting, the 1869 Duke of Edinburgh pine and the post-fire state appear only in the off-limits notable trees register; non-register sources only say pohutukawa on the lawn were set alight in March 2022 (ODT, Te Papa Q&A) and the Wellington heritage page dates the Norfolk pines to the early 1900s, contradicting 1869. iNaturalist 2026-03-10 shows a pohutukawa alive at -41.27833,174.77750 (9 m) but not tied to this tree. No independent source for the story or that it survived."
+ },
+ {
+  "name": "Tangi te Korowhiti",
+  "species": "Pohutukawa (Metrosideros excelsa)",
+  "lat": -38.062,
+  "lng": 174.822,
+  "place": "Kāwhia (Maketū Marae shoreline)",
+  "status": "lead",
+  "reason": "no real pin (no OSM node, no iNaturalist or geotagged photo of this tree; only guess); story: Tainui waka tied to it, Ngāti Hikairo ki Kāwhia are kaitiaki of the trees, Waikato Times 2022 notes a mix-up with a neighbouring tree Te Papa o Karewa (not fetched, pressreader). Access: RNZ Country Life 2021 says visitors can still sit under it, but Lonely Planet (search result only, 403 on fetch) says the marae is private property and to ask the Maketū Marae Committee for permission; no source found where its keepers state a welcome policy. Needs keepers' guidance before shipping."
+ }
+]

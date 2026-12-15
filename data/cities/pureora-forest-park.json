@@ -1,0 +1,67 @@
+{
+  "city": "Pureora Forest Park",
+  "country": "New Zealand",
+  "status": "needs_curation",
+  "intro": "Pureora Forest Park lies in the middle of the North Island, west of Lake Taupō. The largest known tōtara, the Pouakani, stands just outside it in a reserve of its own off State Highway 30, between Mangakino and Pureora. It is more than 12 metres round. The walk from the road takes about twenty minutes each way. Two other great tōtara, at Peel Forest and A'Deane's Bush, are about nine metres round.",
+  "meta_description": "The Pouakani Tōtara, the largest tōtara known, is over 12 metres round. It is a 20-minute walk from State Highway 30 near Pureora Forest Park.",
+  "hero_tree_id": "pfp_001",
+  "oldest_tree_id": "pfp_001",
+  "question_meta": "The most remarkable tree at Pureora is the Pouakani Tōtara, the largest tōtara known. It stands a 20-minute walk from State Highway 30.",
+  "question_answer": "The most remarkable old tree around Pureora Forest Park is the Pouakani Tōtara, the largest tōtara known, at 12.18 metres round and about 1,000 years old by one published account. Park at the Pouakani Forest Tōtara Reserve on State Highway 30 and walk in for about twenty minutes.",
+  "question_context": "Tōtara is one of New Zealand's native conifers. This one stands on land of the Wairarapa Moana Incorporation, outside the boundary of the forest park itself.\n\nThe same account gives it 42.7 metres of height and about 200 cubic metres of wood. The tree stands about 350 metres east of the start of the track in a straight line, so do not expect to see it from the road.\n\nThis is the largest tōtara known. One published set of figures gives it 42.7 metres of height, a trunk 12.18 metres round and about 200 cubic metres of wood, and puts its age at about 1,000 years. The big tōtara of Peel Forest and A'Deane's Bush, both worth a walk of their own, are about nine metres round.\n\nIt stands in a reserve of its own off State Highway 30, between Mangakino and Pureora, just outside Pureora Forest Park. The land belongs to the Wairarapa Moana Incorporation.",
+  "faq": [
+    {
+      "q": "How long is the walk to the Pouakani Tōtara?",
+      "a": "About twenty minutes each way, so forty minutes in all, from the car park on State Highway 30."
+    },
+    {
+      "q": "Where do I park for the Pouakani Tōtara?",
+      "a": "At the Pouakani Forest Tōtara Reserve car park on State Highway 30, between Mangakino and Pureora."
+    }
+  ],
+  "trees": [
+    {
+      "id": "pfp_001",
+      "name": "The Pouakani Tōtara",
+      "species": "Tōtara (Podocarpus totara)",
+      "age_estimate": "about 1,000 years, by one published account",
+      "age_min": 1000,
+      "girth_cm": 1218,
+      "height_m": 42.7,
+      "location": {
+        "address": "Pouakani Forest Tōtara Reserve, State Highway 30, between Mangakino and Pureora",
+        "latitude": -38.4670806,
+        "longitude": 175.6166694,
+        "neighbourhood": "Pureora, Waikato"
+      },
+      "story": "This is the largest tōtara known. One published set of figures gives it 42.7 metres of height, a trunk 12.18 metres round and about 200 cubic metres of wood, and puts its age at about 1,000 years. It stands in a reserve of its own between Mangakino and Pureora, just outside Pureora Forest Park, on land that belongs to the Wairarapa Moana Incorporation.",
+      "how_to_recognise": "You can recognise it by a trunk more than 12 metres round, far thicker than anything around it. It stands at the end of the walk from the Pouakani car park on State Highway 30, about 20 minutes in.",
+      "verified_sources": [
+        "https://nzmcd.co.nz/destinations/waikato/pouakani-totara",
+        "https://en.wikipedia.org/wiki/Pureora_Forest_Park",
+        "https://nzherald.co.nz/waikato-news/news/taupo-walkers-reports-pureora-forest-and-kinloch-hikes-delight/D4PGF5JBWFBVHDOV4J3LWU374M"
+      ],
+      "access": "About 20 minutes' walk each way from the Pouakani Forest Tōtara Reserve car park on State Highway 30. The reserve belongs to the Wairarapa Moana Incorporation.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "iNaturalist GPS fix",
+        "ref": "observations 336018424, 198370705, 53015444 (three fixes within 20 m of each other)",
+        "date": "2026-01-17"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "FLAGGED: owner welcome not confirmed from the owner or DOC; Te Ara page (teara.govt.nz/en/conifers/4) returned 403 to every fetch so the brief's 39.6 m height, 3.6 m across and 1,800 years are UNSEEN by me (age_max 1800 taken from the brief, not verified). Seen on the fetched nzmcd article: 42.7 m tall, 12.18 m girth, 203.7 cubic metres of wood, about 1,000 years old, 'world's largest tōtara'. Disputes: height 39.6 (Te Ara, per brief) vs 42.7 (nzmcd); age 1,800 vs about 1,000. A search snippet from the off-limits Notable Trees Register said a sign at the base gives wrong figures; not used. Wikipedia calls it NZ's tallest/largest recorded tōtara, 'just outside the park' on the SH30 road, in the Wairapara Moana Incorporation reserve. Pin: the OSM point (-38.4660,175.6114) is the track start, not the tree; the tree is at the iNaturalist fixes ~350 m east, observed 2026-01-17 (alive; 2024 and 2020 fixes agree; 2020 note 'behind a large tree fuchsia'). Highway status not checked. SESSION 2026-12-15: the upper age of 1,800 years stood only in a search summary and was taken out.",
+      "age_max": null,
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Pouakani%2C_the_famous_giant_t%C5%8Dtara.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "Oscar Dove, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Pouakani,_the_famous_giant_t%C5%8Dtara.jpg",
+        "status": "approved",
+        "width": 1538,
+        "height": 2048,
+        "taken_month": 2,
+        "taken_month_basis": "the file page date, 2023-02-11"
+      }
+    }
+  ]
+}

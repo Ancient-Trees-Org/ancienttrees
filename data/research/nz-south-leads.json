@@ -1,0 +1,47 @@
+[
+ {
+  "name": "Hinepaaka",
+  "species": "Mataī (Prumnopitys taxifolia)",
+  "lat": -43.6064629,
+  "lng": 171.5115211,
+  "place": "Alford Forest, Mid Canterbury",
+  "status": "blocked",
+  "reason": "The original tree is gone: Ashburton College cultural narrative says a mataī was planted in 1976 to replace Hine Paaka after a tapu-lifting ceremony. A 50-year-old sapling is not an old tree; no iNaturalist observations either."
+ },
+ {
+  "name": "Mountain ash, Orokonui Ecosanctuary",
+  "species": "Mountain Ash (Eucalyptus regnans)",
+  "lat": -45.7752,
+  "lng": 170.5966,
+  "place": "Orokonui Ecosanctuary, Dunedin",
+  "status": "lead",
+  "reason": "ODT (2012, by the sanctuary manager) says the tallest tree in NZ is a mountain ash of 80.5 m in the grove of gums at the lower (north) end, measured by two US surveyors. One iNaturalist fix (2024-04-18, 15 m) is in the gum grove but cannot be shown to be the tallest tree; no individual tree pin. Entry fee not verified."
+ },
+ {
+  "name": "Kahikatea of Pūtaringamotu / Riccarton Bush",
+  "species": "Kahikatea (Dacrycarpus dacrydioides)",
+  "lat": -43.5287,
+  "lng": 172.5946,
+  "place": "Riccarton, Christchurch",
+  "status": "lead",
+  "reason": "Council says some trees are about 600 years old, but no source found names one individual tree; bush is a walk-through wood. Bush was closed June-Oct 2025 for boardwalk replacement; current opening and fee not confirmed (ccc.govt.nz pages fetched empty)."
+ },
+ {
+  "name": "Big tōtara, Hinewai Reserve",
+  "species": "Tōtara (Podocarpus totara)",
+  "lat": -43.8100798,
+  "lng": 173.0239337,
+  "place": "Hinewai Reserve, Banks Peninsula",
+  "status": "lead",
+  "reason": "Age (~600 y) and height (18.2 m) appear only in the off-limits tree register. Open sources only call it an 'ancient tōtara' on the loop walk from the Hinewai visitor centre (tripideas.nz); Hinewai is private (Maurice White Native Forest Trust) but open to walkers per search summary, not fetched. Pin has iNaturalist fixes 2024-2025 and is plausible; needs an own source for size and age."
+ },
+ {
+  "name": "Giant sequoia or Douglas fir, Queenstown Gardens",
+  "species": "Giant Sequoia (Sequoiadendron giganteum)",
+  "lat": -45.036,
+  "lng": 168.659,
+  "place": "Queenstown",
+  "status": "lead",
+  "reason": "Not attempted: council tree schedule is off limits and no individual tree had its own open source in reach."
+ }
+]

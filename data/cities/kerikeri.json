@@ -1,0 +1,73 @@
+{
+  "city": "Kerikeri",
+  "country": "New Zealand",
+  "status": "needs_curation",
+  "intro": "Kerikeri, in the Bay of Islands in the north of New Zealand, has a pear tree planted in October 1819. It is the last of 185 fruit trees and grapevines put in at the mission station here, and it still bears fruit. It grows at the Kerikeri Basin, a few steps from the Stone Store and Kemp House, so one short walk takes in all three.",
+  "meta_description": "Kerikeri in Northland has a pear tree planted in 1819, said to be New Zealand's oldest exotic tree. It stands by the Stone Store and still bears fruit.",
+  "hero_tree_id": "kke_001",
+  "oldest_tree_id": "kke_001",
+  "question_meta": "The oldest known tree in Kerikeri is a pear planted at the mission station in 1819. It stands at the Kerikeri Basin, near the Stone Store.",
+  "question_answer": "The oldest known planted tree in Kerikeri is the Kerikeri Pear Tree, which went into the ground at the mission station in October 1819 and is said to be the oldest exotic tree in New Zealand. It stands at the Kerikeri Basin beside the Plough and Feather restaurant, on public land, and it is free to visit.",
+  "question_context": "\"Exotic\" here means brought in from elsewhere, as opposed to the native trees that were in New Zealand long before any ship. Samuel Marsden ordered the planting. Of everything that was planted that month, one tree is left.\n\nIt is not a big tree, at just under nine metres, so look for the restaurant first and the tree next to it. Pears flower in spring, which in New Zealand means September and October. The Stone Store and Kemp House are a few steps further on.\n\nIn October 1819 the mission station at Kerikeri planted 185 fruit trees and grapevines. This pear is the only one still alive, and it is said to be the oldest exotic tree in New Zealand, meaning the oldest that people brought in from elsewhere.\n\nThe planting is credited to Samuel Marsden, who ordered it. More than two hundred years on the tree is almost nine metres tall, still flowers and still bears pears that can be eaten.",
+  "faq": [
+    {
+      "q": "Does the Kerikeri pear tree still bear fruit?",
+      "a": "Yes. The New Zealand Herald reported in 2022 that it still produced pears you can eat, more than two hundred years after it was planted."
+    },
+    {
+      "q": "Where is the old pear tree in Kerikeri?",
+      "a": "At the Kerikeri Basin, next to the Plough and Feather restaurant on Kerikeri Road and a few steps from the Stone Store. There is no fee."
+    }
+  ],
+  "trees": [
+    {
+      "id": "kke_001",
+      "name": "The Kerikeri Pear Tree",
+      "species": "European Pear (Pyrus communis)",
+      "age_estimate": "roughly 207 years",
+      "age_min": 205,
+      "age_max": 207,
+      "height_m": 9,
+      "location": {
+        "address": "Kerikeri Basin, next to the Plough and Feather restaurant, Kerikeri Road",
+        "latitude": -35.2182653,
+        "longitude": 173.962605,
+        "neighbourhood": "Kerikeri Basin"
+      },
+      "story": "In October 1819 the mission station at Kerikeri planted 185 fruit trees and grapevines, on the orders of Samuel Marsden. This pear is the only one still alive, and it is said to be the oldest exotic tree in New Zealand, meaning the oldest that people brought in from elsewhere. More than two hundred years on it still flowers and still bears pears that can be eaten. It stands a few steps from the Stone Store and Kemp House.",
+      "how_to_recognise": "You can recognise it as the old pear tree, almost nine metres tall, next to the Plough and Feather restaurant. It stands at the Kerikeri Basin, a few steps from the Stone Store and Kemp House.",
+      "verified_sources": [
+        "https://www.nzherald.co.nz/northern-advocate/news/northland-news-in-brief-13yo-referred-to-youth-aid-for-gas-station-robbery-202-year-old-kerikeri-pear-tree-vies-for-national-title/OOWCE2FF2HRRPQNXPPTQ3CQHF4/",
+        "https://commons.wikimedia.org/wiki/File:NZ.oldest.fruit.tree.JPG"
+      ],
+      "access": "Free. It stands on council land at the Kerikeri Basin, beside the Plough and Feather restaurant and a few steps from the Stone Store.",
+      "best_time": {
+        "months": [
+          9,
+          10
+        ],
+        "kind": "flowers",
+        "label": "September and October, when the old pear is in blossom"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "OpenStreetMap node",
+        "ref": "natural=tree node 5248396510 named 'Plough and Feather' at -35.2182653,173.9626050 (Nominatim lookup)",
+        "date": "2026-12-15"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "WHAT IT IS: the sole survivor of 185 fruit trees and grapevines planted at the Kerikeri Mission Station in October 1819, said to be NZ's oldest known exotic tree (NZ Herald 2022 quoting the Notable Tree register wording; Commons description by the uploader, 2009: 'planted in 1819 at Kerikeri by Samuel Marsden... in good health at the Stone Store Basin'). Herald: 'almost 9m-tall', 'still produces edible fruit', photographed in full flower; Heritage New Zealand nominated it for the 2022 Tree of the Year. Search summary (Scoop, not fetched) says it is almost entirely hollow. DISPUTE: who planted: Herald says the planting was ordered by Marsden; search summaries credit Rev John Butler supervising; not resolved. Stone Store 1832-36, Kemp House: sources differ, not needed. AGE: documented planting 1819 for this specimen per the Herald and register wording, 207 years in 2026. PIN: OSM node named for the restaurant, type natural=tree, matches the Herald wording 'next to the Plough and Feather'. The one iNaturalist observation (43241406, 2020, 'Pyrus', casual) lies at -35.21655,173.96201, about 190 m north in the Basin Reserve, so it does NOT confirm the node: approximate. Alive: Herald article 2022, plus the iNat 2020 record; FLAGGED, no fix 2023+. The register tree page (treeregister.nz) was not opened.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/NZ.oldest.fruit.tree.JPG",
+        "license": "Public domain",
+        "attribution": "Kaiwhakahaere, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:NZ.oldest.fruit.tree.JPG",
+        "status": "approved",
+        "width": 567,
+        "height": 756,
+        "taken_month": 3,
+        "taken_month_basis": "the file page date, 2009-03-17"
+      }
+    }
+  ]
+}

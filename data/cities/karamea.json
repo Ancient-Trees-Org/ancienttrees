@@ -1,0 +1,110 @@
+{
+  "city": "Karamea",
+  "country": "New Zealand",
+  "status": "needs_curation",
+  "intro": "Karamea is a small settlement near the top of the South Island's west coast, on the edge of Kahurangi National Park. It has two remarkable trees. The Walking Tree, a rātā that seems to stride across a paddock, was New Zealand's Tree of the Year in 2024. The Big Rimu, perhaps 1,000 years old, stands at the end of an hour's walk in the forest.",
+  "meta_description": "Karamea on New Zealand's West Coast has two remarkable trees, the Walking Tree in a paddock and the Big Rimu at the end of a one-hour forest walk.",
+  "hero_tree_id": "krm_001",
+  "oldest_tree_id": "krm_002",
+  "question_meta": "The oldest known tree in Karamea is the Big Rimu, perhaps 1,000 years old. The best known is the Walking Tree, Tree of the Year in 2024.",
+  "question_answer": "The oldest known tree in Karamea is the Big Rimu, which the Department of Conservation puts at perhaps 1,000 years. It stands at the end of a free track of 2.2 kilometres return from Umere Road. The more famous one is the Walking Tree, which you see from Oparara Road or the cemetery.",
+  "question_context": "The two trees make a good pair because they survived in opposite ways. One was passed over by loggers and still has its forest around it. The other lost its forest to farmland and was left on its own.\n\nFor the rimu, drive seven or eight kilometres east of the village. The last kilometre is unsealed and motorhomes cannot get through. Allow about an hour for the walk. For the rātā you hardly need to leave the car. It grows on a working farm, so stop by the cemetery or on Oparara Road and look across the paddock. It flowers between December and February.\n\nThis tree looks as if it is striding across a field. Its roots divide near the ground into what can only be called legs, and in 2024 New Zealand voted it Tree of the Year with 42 per cent of the votes.\n\nIt is a northern rātā, a species that often starts life high in another tree and sends its roots down to the soil.",
+  "faq": [
+    {
+      "q": "Can you walk up to the Walking Tree in Karamea?",
+      "a": "No. It stands on private farmland with no public access. The view from Oparara Road or Karamea Cemetery shows the whole tree."
+    },
+    {
+      "q": "How long is the Big Rimu Walk?",
+      "a": "It is 2.2 kilometres there and back, about an hour, on an easy track with a gentle climb from Umere Road."
+    }
+  ],
+  "trees": [
+    {
+      "id": "krm_001",
+      "name": "The Walking Tree",
+      "species": "Northern Rata (Metrosideros robusta)",
+      "age_estimate": "not documented",
+      "location": {
+        "address": "Paddock beside Oparara Road near Karamea Cemetery, Karamea",
+        "latitude": -41.2484486,
+        "longitude": 172.1304213,
+        "neighbourhood": "Karamea, West Coast"
+      },
+      "story": "It seems to stride across a field, and in 2024 New Zealand voted it Tree of the Year with 42 per cent of the votes. It is a northern rātā, a species that often starts life high in another tree and sends its roots down to the soil. The tree that carried this one is long gone, and the roots are its legs. The forest was cleared for farming about 150 years ago, and this one was left standing.",
+      "how_to_recognise": "You can recognise it by the two leg-like trunks that make it seem to walk across the paddock, alone in open farmland. It stands about 200 metres south-east of Karamea Cemetery.",
+      "verified_sources": [
+        "https://www.rnz.co.nz/news/top/518694/northern-rata-walks-away-with-victory-in-tree-of-the-year-competition",
+        "https://www.komoot.com/highlight/8182519"
+      ],
+      "access": "Look from Oparara Road or Karamea Cemetery. The tree stands on private farmland about 200 metres south-east of the cemetery, with no public access, so please stay out of the paddock.",
+      "best_time": {
+        "months": [
+          12,
+          1,
+          2
+        ],
+        "kind": "flowers",
+        "label": "December to February, when the northern rātā flowers red"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "OpenStreetMap node",
+        "ref": "natural=tree node -41.2484486,172.1304213; iNaturalist 245023678 fix is 122 m accuracy so not a tight confirmation",
+        "date": "2024-09-30"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Winner of New Zealand Tree of the Year 2024, 42% of votes (RNZ, 5 June 2024). Twin-trunked northern rata whose roots split near the ground so it looks like it is striding across the paddock. Rata start as epiphytes high in a host tree and grow down; the host is long gone (possibly fell, or leaned against it). Land was cleared about 150 years ago for farming and the farming family left this tree standing (RNZ): lone survivor of the cleared forest. Age not documented anywhere fetched; species can live up to 1,000 years (RNZ), no figure for this tree. Height/girth: not in fetched sources (search summaries mention ~32 m, unverified, not recorded). Only evidence of alive: iNaturalist 2024-09-30 plus 2024 award. Access: private land, view from the road or cemetery only, no entry; komoot says parking near the cemetery or on Oparara Road. Photos best Dec-Feb when flowering (komoot). iNaturalist 257869103 (2025-01-08, 'Famous walking tree at Karamea') photographed it whole across the paddock from about 85 m, so it is clearly seen without entering.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/462591651/large.jpeg",
+        "license": "CC BY 4.0",
+        "attribution": "Mike Bowie, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/257869103",
+        "status": "approved",
+        "width": 768,
+        "height": 1024,
+        "taken_month": 1,
+        "taken_month_basis": "the observation's date, 2025-01-08"
+      }
+    },
+    {
+      "id": "krm_002",
+      "name": "The Big Rimu of Karamea",
+      "species": "Rimu (Dacrydium cupressinum)",
+      "age_estimate": "perhaps 1,000 years",
+      "age_min": 900,
+      "age_max": 1100,
+      "girth_cm": 628,
+      "height_m": 36,
+      "location": {
+        "address": "End of the Big Rimu Walk, Umere Road, Karamea",
+        "latitude": -41.2507797,
+        "longitude": 172.1811163,
+        "neighbourhood": "Karamea, West Coast"
+      },
+      "story": "Loggers worked this forest in the 1940s and left this rimu standing. It is 36 metres high and about two metres across, and the Department of Conservation thinks it may be 1,000 years old. The walk to it is 2.2 kilometres there and back, climbing gently through the forest with signs about the plants, and it ends at the tree. It lies in Kahurangi National Park, seven or eight kilometres east of Karamea.",
+      "how_to_recognise": "You can recognise it by its height, 36 metres on a trunk about two metres across. It stands at the very end of the Big Rimu Walk from Umere Road.",
+      "verified_sources": [
+        "https://doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/kahurangi-national-park/things-to-do/tracks/big-rimu-walk",
+        "https://www.rankers.co.nz/experiences/10379-Big_Rimu_Track_Karamea"
+      ],
+      "access": "Free. The track starts on Umere Road, 7 to 8 km east of Karamea, with the last kilometre unsealed; allow an hour for the easy 2.2 km return. Motorhomes cannot get there and it is not suitable for wheelchairs. Check DOC for closures.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "OpenStreetMap node",
+        "ref": "-41.2507797,172.1811163; iNaturalist 200315560 (2024-02-17) ~13 m away",
+        "date": "2024-02-17"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "DOC: 36 m high, 2 m in diameter (girth_cm 628 derived as diameter x pi), perhaps 1,000 years old; it survived being felled by loggers in the 1940s (DOC). Rankers repeats: about 1,000 years, roughly 36 m, 2 m diameter (not independent, likely copies DOC). The walk ends at the tree; interpretation signs on forest plants. Flagged: last observation Feb 2024 and no live track status seen. Distance 7 km (Rankers) vs 8 km (DOC) from Karamea.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+[
+  {
+    "id": "",
+    "name": "Pouakani Tōtara",
+    "species": "Tōtara (Podocarpus totara)",
+    "age_estimate": "roughly 1,000 to 1,800 years",
+    "age_min": 1000,
+    "age_max": 1800,
+    "girth_cm": 1218,
+    "height_m": 42.7,
+    "location": {
+      "address": "Pouakani Forest Tōtara Reserve, State Highway 30, between Mangakino and Pureora",
+      "latitude": -38.4670806,
+      "longitude": 175.6166694,
+      "neighbourhood": "Pureora, Waikato"
+    },
+    "place": "Pureora Forest Park",
+    "inat_ids": [
+      336018424,
+      198370705,
+      53015444
+    ],
+    "pin_source": {
+      "kind": "iNaturalist GPS fix",
+      "ref": "observations 336018424, 198370705, 53015444 (three fixes within 20 m of each other)",
+      "date": "2026-01-17"
+    },
+    "verified_sources": [
+      "https://nzmcd.co.nz/destinations/waikato/pouakani-totara",
+      "https://en.wikipedia.org/wiki/Pureora_Forest_Park",
+      "https://nzherald.co.nz/waikato-news/news/taupo-walkers-reports-pureora-forest-and-kinloch-hikes-delight/D4PGF5JBWFBVHDOV4J3LWU374M"
+    ],
+    "official_register": null,
+    "access": "Walk-in from a car park on State Highway 30 (Pouakani Forest Tōtara Reserve car park); about 20 minutes each way, a 40-minute return (Motorhomes Caravans & Destinations NZ article; NZ Herald Waikato, 13 Feb 2024 'easy 40-minute walk from a state highway'). No fee mentioned. Land is described by Wikipedia as a Wairarapa Moana Incorporation reserve outside the park; no fetched source says visitors are unwelcome and the reserve car park and walk are described as a public attraction, but no page from the owner or DOC confirming welcome was found.",
+    "location_precision": "confirmed",
+    "curation_status": "flagged",
+    "verify_notes": "FLAGGED: owner welcome not confirmed from the owner or DOC; Te Ara page (teara.govt.nz/en/conifers/4) returned 403 to every fetch so the brief's 39.6 m height, 3.6 m across and 1,800 years are UNSEEN by me (age_max 1800 taken from the brief, not verified). Seen on the fetched nzmcd article: 42.7 m tall, 12.18 m girth, 203.7 cubic metres of wood, about 1,000 years old, 'world's largest tōtara'. Disputes: height 39.6 (Te Ara, per brief) vs 42.7 (nzmcd); age 1,800 vs about 1,000. A search snippet from the off-limits Notable Trees Register said a sign at the base gives wrong figures; not used. Wikipedia calls it NZ's tallest/largest recorded tōtara, 'just outside the park' on the SH30 road, in the Wairapara Moana Incorporation reserve. Pin: the OSM point (-38.4660,175.6114) is the track start, not the tree; the tree is at the iNaturalist fixes ~350 m east, observed 2026-01-17 (alive; 2024 and 2020 fixes agree; 2020 note 'behind a large tree fuchsia'). Highway status not checked."
+  },
+  {
+    "id": "",
+    "name": "Taketakerau",
+    "species": "Pūriri (Vitex lucens)",
+    "age_estimate": "over 2,000 years by tradition",
+    "age_min": 2000,
+    "age_max": 2500,
+    "girth_cm": 2040,
+    "height_m": 21,
+    "location": {
+      "address": "Hukutaia Domain, Ōpōtiki",
+      "latitude": -38.0696526,
+      "longitude": 177.2653214,
+      "neighbourhood": "Hukutaia, Ōpōtiki"
+    },
+    "place": "Ōpōtiki",
+    "inat_ids": [
+      195243003
+    ],
+    "pin_source": {
+      "kind": "OpenStreetMap node",
+      "ref": "natural=tree node at -38.0696526,177.2653214; iNaturalist 195243003 (accuracy 1 m) is about 17 m away",
+      "date": "2023-11-15"
+    },
+    "verified_sources": [
+      "https://opotiki.info/node/1730",
+      "https://www.waymarking.com/waymarks/wmJGY0_Taketakerau_Hukutaia_Domain_Opotiki_North_Island_NEW_ZEALAND",
+      "https://nzherald.co.nz/travel/have-a-tranquil-picnic-in-opotiki/2LP4S34BJAO6LWNXBXXCH3NNIM"
+    ],
+    "official_register": null,
+    "access": "Free; Hukutaia Domain is owned by Ōpōtiki District Council and cared for by a care group, with parking, seating and toilets (Herald 2004); walking tracks lead to the signposted tree in the centre of the bush. Walk time not stated by a fetched source.",
+    "location_precision": "confirmed",
+    "curation_status": "ai_generated",
+    "verify_notes": "Burial tree of the Upokorehe hapū of Whakatōhea: the hollow trunk held the bones of the distinguished dead (opotiki.info). TAPU DISPUTE: opotiki.info calls it 'highly tapu'; Waymarking says the bones were removed and reburied long ago and the original tapu was lifted. Treat as respected: Waymarking's visitor request is to stay on the formed tracks and be respectful at this historical and cultural site; no keeper's page asking people not to visit was found. Size conflict: Waymarking about 67 ft girth (about 20.4 m) and over 70 ft high (about 21 m), over 2,000 years; NZ Herald (21 Mar 2004) about 23 m high and about 22 m girth, around 2,000 years; opotiki.info 2,000 to 2,500 years. iNaturalist notes copy the 67 ft / 70 ft / 2000 years wording. Domain is about 4.5 to 5 ha (sources vary), reserve date varies (1900s, 1918, 1930s). Alive: iNaturalist 2023-11-15, accuracy 1 m. Tradition says a storm in 1913 broke a branch and exposed the bones (from a search snippet of a 2018 NZPCN newsletter, not fetched; do not rely). Notable Trees Register not used."
+  },
+  {
+    "id": "",
+    "name": "Hinehopu's Tree (the Wishing Tree)",
+    "species": "Mataī (Prumnopitys taxifolia)",
+    "age_estimate": "not documented",
+    "age_min": null,
+    "age_max": null,
+    "girth_cm": null,
+    "height_m": null,
+    "location": {
+      "address": "Hongi's Track / Te Ara o Hinehopu, State Highway 30 between Lake Rotoiti and Lake Rotoehu",
+      "latitude": -38.0358197,
+      "longitude": 176.5029757,
+      "neighbourhood": "Rotoiti, Rotorua District"
+    },
+    "place": "Lake Rotoiti",
+    "inat_ids": [
+      202782132
+    ],
+    "pin_source": {
+      "kind": "OpenStreetMap node",
+      "ref": "natural=tree node; iNaturalist 202782132 (accuracy 5 m, 'Wishing tree, Te Ara-o-Hinehopu') is about 4 m away",
+      "date": "2024-03-17"
+    },
+    "verified_sources": [
+      "https://doc.govt.nz/parks-and-recreation/places-to-go/bay-of-plenty/places/lake-rotoiti-and-lake-rotoma-scenic-reserves/things-to-do/hinehopu-hongis-track"
+    ],
+    "official_register": null,
+    "access": "Free; a DOC scenic reserve track that reaches State Highway 30 at the 'sacred matai' (DOC page; no alerts listed on the page). A small loop from the tree takes about 15 minutes back or on to Lake Rotoehu (DOC). The DOC page gives no length or fee.",
+    "location_precision": "confirmed",
+    "curation_status": "flagged",
+    "verify_notes": "FLAGGED: one fetched source only (DOC); Te Ara photo caption 'Wishing tree, Te Ara o Hinehopu' returned 403. DOC calls it the 'sacred matai'; a search summary of Te Ara, Waymarking and Motowalk says local tradition holds the baby (or young chieftainess) Hinehopu was hidden in the tree from enemies, around 1620, and the track is also called Hongi's Track after the Ngāpuhi expedition dragging canoes about 200 years later (about 1823); a straight track of about 50 m leads to the tree beside SH30 (unfetched). The tree is of Ngāti Pikiao ('sacred matai, wishing tree of Ngāti Pikiao', search summary). DOC lists no behaviour request. Alive: iNaturalist 2024-03-17. Notable Trees Register not used."
+  },
+  {
+    "id": "",
+    "name": "The Party Tree",
+    "species": "Monterey Pine (Pinus radiata)",
+    "age_estimate": "not documented",
+    "age_min": null,
+    "age_max": null,
+    "girth_cm": null,
+    "height_m": null,
+    "location": {
+      "address": "Hobbiton Movie Set, 501 Buckland Road, Hinuera, Matamata",
+      "latitude": -37.8580645,
+      "longitude": 175.6808736,
+      "neighbourhood": "Hinuera, Matamata"
+    },
+    "place": "Matamata",
+    "inat_ids": [
+      412360030,
+      389860573,
+      143000984,
+      252667050
+    ],
+    "pin_source": {
+      "kind": "OpenStreetMap node",
+      "ref": "natural=tree node; iNaturalist 143000984 ('The Party Tree', accuracy 4 m) about 14 m away; fixes up to 2026-11-01",
+      "date": "2026-11-01"
+    },
+    "verified_sources": [
+      "https://www.hobbitontours.com/en/our-story/",
+      "https://en.wikipedia.org/wiki/Hobbiton_Movie_Set"
+    ],
+    "official_register": null,
+    "access": "Paid guided tour only (Hobbiton Movie Set Tours); the tree is not reachable otherwise. Price, hours and booking terms were NOT seen on a fetched page (hobbitontours.com tour pages returned 404 or nothing; a search snippet suggested about NZ$130 adult, unverified). Address from a search listing only.",
+    "location_precision": "confirmed",
+    "curation_status": "flagged",
+    "verify_notes": "FLAGGED: access terms unverified, no size or age source. Hobbiton's own story page says scouts found a 'magnificent pine tree' beside a lake that 'would later become known' as the Party Tree on the Alexander family's 1,250-acre sheep farm, picked after a 1998 aerial search. Do not confuse with the 26-tonne artificial oak above Bag End (Wikipedia: cut down near Matamata and rebuilt with artificial leaves), which is a prop. Species Pinus radiata comes from iNaturalist identification (open observations 2022 to 2026, alive); an observer notes 'might be natural, might have been planted'. Search summaries gave conflicting stories of the tree's fate (a fake replacement tree for The Hobbit; unconfirmed). Check on the pin whether the tour's Party Tree is the real pine before publishing."
+  },
+  {
+    "id": "",
+    "name": "Huipūtea",
+    "species": "Kahikatea (Dacrycarpus dacrydioides)",
+    "age_estimate": "about 300 years",
+    "age_min": 250,
+    "age_max": 350,
+    "age_basis": "source",
+    "location": {
+      "address": "Huipūtea Reserve, on the edge of Ōtorohanga, Waikato",
+      "latitude": -38.1895796,
+      "longitude": 175.2117215,
+      "neighbourhood": "Ōtorohanga"
+    },
+    "place": "Ōtorohanga",
+    "verified_sources": [
+      "https://www.otodc.govt.nz/latest-news/all-news/article/307/a-day-of-renewal-at-huiputea-reserve (Ōtorohanga District Council, August 2024)",
+      "OpenStreetMap node 2605908056 (Huipūtea Historic Tree) and an iNaturalist observation at the trunk, 2022-04-06"
+    ],
+    "access": "In Huipūtea Reserve, on the edge of Ōtorohanga. We have not found published opening hours.",
+    "location_precision": "confirmed",
+    "pin_source": {
+      "kind": "OpenStreetMap node",
+      "ref": "2605908056; iNaturalist 110553953 stands 9 m away",
+      "date": "2022-04-06"
+    },
+    "inat_ids": [
+      110553953
+    ],
+    "curation_status": "flagged",
+    "verify_notes": "Council page read 2026-12-15: 'a 300 year old kahikatea tree', 'a living testament to a significant historical event', the 1822 battle between Ngāti Maniapoto and Ngāpuhi; on 29 August 2024 mana whenua, residents and the council planted eight kahikatea saplings beneath it. The wording on the battle came from a summary of the page, so keep it to: a battle between the two iwi in 1822. No girth or height found. Whether the reserve has any closing times is not stated."
+  }
+]

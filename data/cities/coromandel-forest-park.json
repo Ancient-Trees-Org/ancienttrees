@@ -73,6 +73,48 @@
         "qid": "Q7582018",
         "views": 82
       }
+    },
+    {
+      "id": "sqk_002",
+      "name": "The Siamese Kauri",
+      "species": "Kauri (Agathis australis)",
+      "age_estimate": "several centuries",
+      "location": {
+        "address": "Kauri Grove, 309 Road, Coromandel Peninsula",
+        "latitude": -36.8388491,
+        "longitude": 175.5533632,
+        "neighbourhood": "Coromandel"
+      },
+      "story": "Two kauri seedlings came up side by side here and, as their trunks thickened over the centuries, grew into each other. The result is a single base that forks just above the ground into two. It stands on a short loop through the kauri grove on the 309 Road, where the trees are put at 600 to 800 years old. Walkers clean their shoes on the way in and again on the way out, against kauri dieback.",
+      "how_to_recognise": "You can recognise it by the fork just above the ground, where one base becomes two big kauri trunks. It stands on the loop walk through the kauri grove on the 309 Road.",
+      "verified_sources": [
+        "https://coromandeltown.nz/waiau-kauri-grove/",
+        "https://www.doc.govt.nz/parks-and-recreation/places-to-go/coromandel/places/coromandel-town-area/tracks/waiau-falls-and-kauri-grove-lookout/",
+        "https://thecoromandel.nz/explore/waiau-kauri-grove-and-waterfalls",
+        "https://en.wikipedia.org/wiki/Siamese_Kauri"
+      ],
+      "access": "Free. A short, easy loop of about 1 km, 30 minutes in all, from the car park on the partly gravel 309 Road, which has toilets; if it is full, park at Waiau Falls 600 metres back. Clean your shoes on arrival and departure, and do not bring a dog.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "OpenStreetMap node",
+        "ref": "OSM tree node -36.8388491,175.5533632, corroborated by iNaturalist GPS fixes 37284451 (2019-11-14, acc 5 m) and 237430239 (2024-08-23, acc 3 m), both within ~15 m",
+        "date": "2024-08-23"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "What it is: one kauri with a second tree fused to it at the base; DOC says the grove 'contains a siamese kauri which forks just above the ground' (DOC Waiau Falls and Kauri Grove Lookout page). Wikipedia: two separate seedlings fused at the base over centuries as diameters grew. Age: coromandeltown.nz gives grove kauri as 600-700 years in the track description and 600-800 in its intro (grove, not this tree specifically). No girth or height in any fetched source. Distances disagree: Wikipedia says about 500 m off the 309 Road, the information centre says 1 km return; Wikipedia coordinate (-36.8365,175.5511) is ~300 m from the OSM/iNat point, we use the OSM/iNat one. Grove story: thecoromandel.nz calls it 'the largest, easily accessible grove of mature kauri in the region'; Wikipedia (uncited, 'citation needed') says WWII logging plans were stopped after local opposition that formed one of NZ's first conservation groups, and that its survival is unexplained. Neighbours: the grove has many young kauri; visitors may find other fused trees among them, so the Siamese one is the big forked tree on the loop. Waiau Falls are a separate short walk 1 km back down the road. Life: iNaturalist observations 2019 to 2026-10 at the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244308939/large.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "Richard Littauer, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/142496932",
+        "status": "approved",
+        "width": 768,
+        "height": 1024,
+        "taken_month": 11,
+        "taken_month_basis": "the observation's date, 2022-11-20"
+      }
     }
   ]
 }

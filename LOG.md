@@ -13,6 +13,15 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 session: New Zealand goes from 25 to 54 trees, app first
+
+- **29 new trees, in the app at once, no web page** (Hidde: "new zealand only has 25 trees - is there room for a potential run ?"; later: a tree need not be in a city, a champion in a forest is as good). 17 new places: Wellington, Dunedin, Karamea, Wānaka, Kerikeri, Russell, Pahi, Pureora, Ōpōtiki, Lake Rotoiti, Matamata, Ōtorohanga, Whanganui, Ongaonga, New Plymouth, Havelock North, Peel Forest. Added to: Christchurch 4, Auckland 2, Waipoua, Akaroa, Coromandel, Katikati 1 each. 21 of the 29 have an open-licence photograph, each looked at with its card crop.
+- **Waipoua corrected**: we still said the Four Sisters walk was closed. It reopened on 30 November 2026 after seven years (DOC, RNZ); Te Matua Ngahere is now 725 m and 15 minutes on a step-free boardwalk.
+- New Zealand is open for own research (findable.RESEARCH_OPEN_COUNTRIES, DECISIONS.md); passcheck.py now reads that list too, it refused every open country outside the focus list.
+- **Held**: the Waitangi Norfolk pine of 1836 is written but has no photograph and no fix at the trunk. With 24 others in data/leads/_famous-new-zealand.json, each with its reason. Gone or closed: Hinepaaka (the original is dead), the Mighty Old Mataī (fell February 2026), A.H. Reed park.
+- **Not used**: the council schedules of Wellington, Dunedin and Queenstown and the NZ Tree Register (permission needed), and Te Ara and Papers Past, which refuse automated reading.
+- What worked: named trees from OpenStreetMap, iNaturalist fixes and open photographs collected first, then short verify passes. About 840,000 tokens in subagents for 29 trees.
+
 ## 2026-12-15 session: the Perth ambassador answered, with three promises
 
 - Sent on Hidde's word ("Ja, verstuur"), his own text: the answer to feedback 2570, in the ambassador's thread. Draft: drafts/reply-reader-2570-2026-12-15.md.

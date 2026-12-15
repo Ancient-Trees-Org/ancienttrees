@@ -252,6 +252,181 @@
       "curation_status": "flagged",
       "location_precision": "approximate",
       "how_to_recognise": "You can recognise it as the only London Plane the register lists at this site, its trunk over five metres round. It stands in Victoria Square, beside the Town Hall and the Bridge of Remembrance."
+    },
+    {
+      "id": "chc_007",
+      "name": "The Duke of Edinburgh's Wellingtonia",
+      "species": "Giant Sequoia (Sequoiadendron giganteum)",
+      "age_estimate": "planted 24 April 1869",
+      "age_min": 157,
+      "age_max": 157,
+      "age_basis": "source",
+      "location": {
+        "address": "Christchurch Botanic Gardens, Rolleston Avenue, Christchurch",
+        "latitude": -43.5318291933,
+        "longitude": 172.6266497468,
+        "neighbourhood": "Botanic Gardens"
+      },
+      "story": "A son of Queen Victoria planted this giant sequoia on 24 April 1869. Prince Alfred, Duke of Edinburgh, was in New Zealand on the country's first royal visit, and the plaque gives his title and the date. More than 150 years later it is still a broad cone, with its lowest branches sweeping the grass of the Christchurch Botanic Gardens. A great deodar cedar stands about 25 metres to the east.",
+      "how_to_recognise": "You can recognise it by its plaque, \"Planted by The Duke of Edinburgh April 24 1869\", and by low branches that sweep the lawn. It stands about 25 metres north of another large sequoia.",
+      "verified_sources": [
+        "The plaque at the tree ('Planted by The Duke of Edinburgh April 24 1869'), photographed in https://www.inaturalist.org/observations/156508459",
+        "https://www.inaturalist.org/observations/342529176 (the tree on 2026-03-12)"
+      ],
+      "access": "Free. It stands in the Christchurch Botanic Gardens, a public garden run by the city council.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "iNaturalist GPS fix",
+        "ref": "156508459 (9 m) and 342529176 (3 m), 6 m apart",
+        "date": "2026-03-12"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Plaque read from a photograph of 2023-04-25: 'Planted by The Duke of Edinburgh April 24 1869'. The duke was Prince Alfred, second son of Queen Victoria, on the first royal visit to New Zealand. At 157 years it is still a broad cone with its lower branches sweeping the lawn (seen in the photograph). No measurement we may use: say nothing of girth or height. A neighbouring large sequoia stands about 25 m south; the plaque tells them apart. Address: do not name the lawn as certain.",
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/270639791/large.jpg",
+        "license": "CC0",
+        "attribution": "Katrina Muir, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/156508459",
+        "status": "approved",
+        "width": 768,
+        "height": 1024,
+        "taken_month": 4,
+        "taken_month_basis": "the observation's date, 2023-04-25"
+      }
+    },
+    {
+      "id": "chc_008",
+      "name": "The Deodar of the Botanic Gardens",
+      "species": "Himalayan Cedar (Cedrus deodara)",
+      "age_estimate": "not documented",
+      "girth_cm": 616,
+      "height_m": 26.1,
+      "location": {
+        "address": "Christchurch Botanic Gardens, Rolleston Avenue, Christchurch",
+        "latitude": -43.531718,
+        "longitude": 172.626946,
+        "neighbourhood": "Botanic Gardens"
+      },
+      "story": "The council's register of significant trees has this cedar at 26.1 metres high, with a trunk about six metres round and a crown 22.5 metres across. Deodars come from the western Himalaya. It stands in the Christchurch Botanic Gardens, about 25 metres east of the giant sequoia the Duke of Edinburgh planted in 1869.",
+      "how_to_recognise": "You can recognise it by the thick bare trunk, about six metres round, under a skirt of level branches and a flat top. It stands about 25 metres east of the Duke of Edinburgh's sequoia.",
+      "verified_sources": [
+        "https://gis.ccc.govt.nz/server/rest/services/OpenData/DistrictPlanB/FeatureServer/54 (Christchurch City Council, District Plan Tree Protection, CC BY 4.0; tree specimen 3746, schedule PTG10)",
+        "https://www.inaturalist.org/observations/156507411 (2023)",
+        "https://www.inaturalist.org/observations/333668727 (2026-01-06)"
+      ],
+      "official_register": {
+        "name": "Christchurch District Plan, Appendix 9.4.7.1 schedule of significant trees",
+        "url": "https://gis.ccc.govt.nz/server/rest/services/OpenData/DistrictPlanB/FeatureServer/54"
+      },
+      "access": "Free. It stands in the Christchurch Botanic Gardens, a public garden run by the city council.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register point",
+        "ref": "CCC tree specimen 3746; iNaturalist 156507411 stands 9 m away (11 m accuracy)",
+        "date": "2023-04-25"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Council register: trunk 1.96 m across, so about 6.16 m round (derived), 26.1 m high, crown 22.5 m. Photograph 2023: a thick bare trunk, then a skirt of level branches and above it a dense flat-topped crown. No planting date found. The species comes from the western Himalaya. The Duke of Edinburgh's Wellingtonia stands about 25 m west, on the same lawn area, so the two are one stop.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/270638145/large.jpg",
+        "license": "CC0",
+        "attribution": "Katrina Muir, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/156507411",
+        "status": "approved",
+        "width": 768,
+        "height": 1024,
+        "taken_month": 4,
+        "taken_month_basis": "the observation's date, 2023-04-25"
+      }
+    },
+    {
+      "id": "chc_009",
+      "name": "The Blue Gum of Cashmere Road",
+      "species": "Tasmanian Blue Gum (Eucalyptus globulus)",
+      "age_estimate": "not documented",
+      "girth_cm": 895,
+      "height_m": 34,
+      "location": {
+        "address": "Cashmere Road, Cashmere, Christchurch",
+        "latitude": -43.573945,
+        "longitude": 172.617347,
+        "neighbourhood": "Cashmere"
+      },
+      "story": "Christchurch lists this one as a street tree, and it is 34 metres high. The council's register gives a trunk 2.85 metres across, which comes to nearly nine metres round, though several stems rise close together here and the figure probably covers them all. The crown is about 25 metres wide. Blue gums are Australian and came to New Zealand in the nineteenth century. This one stands beside Cashmere Road.",
+      "how_to_recognise": "You can recognise it by its height, 34 metres, and by the stems rising close together at the base. It stands at the side of Cashmere Road.",
+      "verified_sources": [
+        "https://gis.ccc.govt.nz/server/rest/services/OpenData/DistrictPlanB/FeatureServer/54 (Christchurch City Council, District Plan Tree Protection, CC BY 4.0; tree specimen 1895, schedule STG12, street tree)",
+        "https://www.inaturalist.org/observations/278363835 (2025-04-28)"
+      ],
+      "official_register": {
+        "name": "Christchurch District Plan, Appendix 9.4.7.1 schedule of significant trees",
+        "url": "https://gis.ccc.govt.nz/server/rest/services/OpenData/DistrictPlanB/FeatureServer/54"
+      },
+      "access": "Free. It is a council street tree beside Cashmere Road and can be seen from the footpath at any hour.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register point",
+        "ref": "CCC tree specimen 1895; iNaturalist 278363835 stands 19 m away",
+        "date": "2025-04-28"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Council register: a scheduled street tree, trunk 2.85 m across, so about 8.95 m round (derived; the photograph shows two or more stems rising close together, so the figure probably spans them), 34 m high, crown 25 m. The register labels it Maiden's Gum under Eucalyptus globulus. Blue gums came to New Zealand from Australia in the 19th century. No planting date.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/499816994/large.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "Jon Sullivan, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/278363835",
+        "status": "approved",
+        "width": 683,
+        "height": 1024,
+        "taken_month": 4,
+        "taken_month_basis": "the observation's date, 2025-04-28"
+      }
+    },
+    {
+      "id": "chc_010",
+      "name": "The Macrocarpa of Woodham Park",
+      "species": "Monterey Cypress (Cupressus macrocarpa)",
+      "age_estimate": "not documented",
+      "girth_cm": 691,
+      "height_m": 26,
+      "location": {
+        "address": "Woodham Park, Woodham Road, Christchurch",
+        "latitude": -43.524083,
+        "longitude": 172.671351,
+        "neighbourhood": "Woodham Park"
+      },
+      "story": "New Zealanders call this tree a macrocarpa and know it as the shelter tree of their farms. In the wild it grows only on the Monterey coast of California. The one in Woodham Park is about 6.9 metres round, worked out from the council's figure for its width, and 26 metres high with a crown 18 metres across. About 55 metres away in the same park stands a walnut more than five metres round, which is worth the extra minute.",
+      "how_to_recognise": "You can recognise it as the great cypress of the park, 26 metres high on a trunk about 6.9 metres round. It stands in Woodham Park, about 55 metres from a big walnut half its height.",
+      "verified_sources": [
+        "https://gis.ccc.govt.nz/server/rest/services/OpenData/DistrictPlanB/FeatureServer/54 (Christchurch City Council, District Plan Tree Protection, CC BY 4.0; tree specimen 4624, schedule PTG62)",
+        "https://www.inaturalist.org/observations/285808991 (2025-06-01)"
+      ],
+      "official_register": {
+        "name": "Christchurch District Plan, Appendix 9.4.7.1 schedule of significant trees",
+        "url": "https://gis.ccc.govt.nz/server/rest/services/OpenData/DistrictPlanB/FeatureServer/54"
+      },
+      "access": "Free. Woodham Park is a Christchurch City Council park.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register point",
+        "ref": "CCC tree specimen 4624; iNaturalist 285808991 stands 12 m away (15 m accuracy)",
+        "date": "2025-06-01"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Council register: trunk 2.2 m across, so about 6.91 m round (derived), 26 m high, crown 18 m. New Zealanders call the species macrocarpa; it grows wild only on the Monterey coast of California and became the farm shelter tree of New Zealand. No planting date found. A walnut 5.18 m round (ccc_4238, 13 m high) stands about 55 m away in the same park: worth one sentence.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
     }
   ]
 }

@@ -1,0 +1,1187 @@
+[
+ {
+  "id": "wai_003",
+  "name": "The Four Sisters",
+  "species": "Kauri (Agathis australis)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "place": "Waipoua Forest",
+  "location": {
+   "address": "Rākau Rangatira (Kauri Walks), Waipoua Forest, State Highway 12",
+   "latitude": -35.6085464,
+   "longitude": 173.5327127,
+   "neighbourhood": "Waipoua Forest"
+  },
+  "verified_sources": [
+   "https://www.doc.govt.nz/parks-and-recreation/places-to-go/northland/places/waipoua-forest/things-to-do/rakau-rangatira-walk/",
+   "https://www.doc.govt.nz/news/media-releases/2026-media-releases/new-$8m-boardwalk-experience-opens-in-waipoua-forest/",
+   "https://www.doc.govt.nz/news/media-releases/2026-media-releases/waipoua-forest-embarks-on-bold-kauri-walks-expansion-to-enhance-visitor-experience-and-protect-trees/",
+   "https://www.rnz.co.nz/news/regions/2930417/waipoua-forest-s-living-taonga-accessible-again-as-8m-boardwalk-opens"
+  ],
+  "access": "Free, open daily from 9am to 4pm; the car park and gate are locked outside those hours and can close in bad weather, so check DOC alerts. The Four Sisters track is a step-free boardwalk of 730 metres, 15 minutes one way. Clean your shoes at the station and stay on the boardwalk.",
+  "location_precision": "confirmed",
+  "curation_status": "ai_generated",
+  "inat_ids": [
+   337913297,
+   332806911,
+   339057592
+  ],
+  "pin_source": {
+   "kind": "OpenStreetMap node",
+   "ref": "554793283; iNaturalist 18992120 stands 8 m away (9 m accuracy)",
+   "date": "2018-12-12"
+  },
+  "verify_notes": "WHAT IT IS: a cluster of four kauri growing extremely close together, trunks rising from one large mound (DOC description as relayed in search summary; Wikipedia: 'a cluster of four trees growing close together' near Te Matua Ngahere; no girths or ages for them on any fetched page). ACCESS CHANGED: closed since 2019 for kauri dieback (DOC March 2026 release, fetched: 'The Four Sisters has been closed since 2019'). The Kauri Walks, including Te Matua Ngahere, closed March 2026 for an eight-month upgrade (RNZ, fetched). Reopened Monday 30 November 2026 after a dawn karakia as 'Rākau Rangatira' ('Chiefly Trees', name gifted by Te Roroa; DOC/Te Roroa partnership, $8m, contractor Keir Projects). Te Roroa Kauri Ambassadors welcome visitors. WHAT CHANGED (DOC track page, fetched): new elevated, smooth, step-free boardwalk at least 1.7 m wide, charcoal-grey with white edge markings, mostly no handrails, rest areas with benches, pushchair friendly. Also opens previously closed wetlands and rare heathland. Loop is 1.5 km per DOC release and RNZ; the DOC track page itself says 'Rākau Rangatira Loop: 2 km return, 45 min' (conflict, record both). DOC track page: Te Matua Ngahere track 725 m one way, 15 min, ends at a viewing platform at the base of the tree; Four Sisters track 730 m one way, 15 min, can be returned the same way or continued as part of the loop. Hours 9am-4pm daily (DOC page and RNZ 'currently 9am-4pm'). The DOC release says hours are 'designated' and does not state them. Rules: stay on boardwalk, clean footwear, use toilets at Tāne Mahuta, leave food and rubbish in the car. TE MATUA NGAHERE (we publish 730 m, 20 min, 9 to 4): 730 m belongs to the Four Sisters track now; Te Matua is 725 m, 15 min, one way. Time 20 min (Wikipedia) is now 15 min per DOC. Hours 9 to 4 unchanged. Our text should add that it is a boardwalk with viewing platform, step-free, and the Four Sisters are now reachable again. Size per DOC release: girth 16.41 m, height 29.9 m, trunk height 10.21 m, volume 208.1 m3, over 2,000 years (estimate; Wikipedia gives 1,200 to 4,000, measurements from 1971), found in 1928 by Nicholas Yakas. PIN: OpenStreetMap node only; no iNaturalist fix within 30 m (nearest fixes 150 to 250 m away, e.g. 332806911 acc 4 at -35.60949,173.53403, so the node may be on the loop rather than at the trees). Recent observations in the area (2026-02-17) show it is visited and the forest alive. Pin to be treated as approximate. Distinguish from neighbours: Te Matua Ngahere is the single huge trunk about 350 m west-northwest; Four Sisters is the four-stem group.",
+  "slug": "waipoua-forest",
+  "new_place": false,
+  "story": "For seven years nobody could walk to these four kauri. The track closed in 2019 against kauri dieback, a disease that spreads in soil, and reopened on 30 November 2026 after a karakia at dawn. The walk is now part of Rākau Rangatira, \"Chiefly Trees\", a name gifted by Te Roroa, the people of this forest. The Four Sisters stand extremely close together, on the same boardwalk loop as Te Matua Ngahere, the thickest kauri trunk known.",
+  "how_to_recognise": "You can recognise it by the four kauri trunks standing close together, where Te Matua Ngahere is one huge trunk on its own. It stands on the Four Sisters track, 15 minutes by boardwalk from the Rākau Rangatira car park."
+ },
+ {
+  "id": "akl_006",
+  "name": "The Emily Place Pōhutukawa",
+  "species": "Pohutukawa (Metrosideros excelsa)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "place": "Te Rerenga Ora Iti / Emily Place Reserve, Britomart, central Auckland",
+  "location": {
+   "address": "Emily Place Reserve (Te Rerenga Ora Iti), Emily Place, Auckland CBD",
+   "latitude": -36.8469574,
+   "longitude": 174.7701849,
+   "neighbourhood": "Britomart"
+  },
+  "verified_sources": [
+   "https://www.nzherald.co.nz/kahu/aucklands-maori-heritage-trek-through-the-city-reveals-hidden-stories-from-past/N7ZJUZ7OUCPKVHVC2SID5VIXFU/",
+   "https://www.acommunity.nz/te-rerenga-ora-iti",
+   "https://progressakl.co.nz/projects/auckland-council/emily-place-improvements-project/",
+   "https://en.wikipedia.org/wiki/Point_Britomart"
+  ],
+  "inat_ids": [
+   260422565,
+   323113733,
+   338545848,
+   192710103
+  ],
+  "pin_source": {
+   "kind": "OpenStreetMap node",
+   "ref": "OSM tree node -36.8469574,174.7701849; iNaturalist 260422565 (2025-02-03, acc 4 m, -36.84701,174.77031) and 323113733 (2025-10-26, acc 5 m) within ~15 m",
+   "date": "2026-08-14"
+  },
+  "official_register": {
+   "name": "Auckland Unitary Plan Schedule 10 Notable Trees (Auckland Council, CC BY 4.0)",
+   "url": "https://data-aucklandcouncil.opendata.arcgis.com/ (Notable Trees Overlay; schedule_id 6, id akl_2802: 'Pohutukawa (6), Maidenhair Tree (4)', unverified position, about 28 m from the pin)"
+  },
+  "access": "Free, in a small public reserve a few steps from Britomart station. Auckland Council plans building work to improve Emily Place and expected to appoint a contractor in late 2026, so check for closures before you go.",
+  "location_precision": "confirmed",
+  "curation_status": "flagged",
+  "verify_notes": "Flagged: no age, girth or height in any fetched source, and the pin is on one of several pohutukawa in the reserve. Council register lists it as a group (6 pohutukawa and 4 maidenhair trees) at an unverified position, so it names the group, not this trunk. What it is: the pohutukawa of the reserve are what remains of Point Britomart, the headland where Ngāti Whātua chief Apihai Te Kawau and Governor Hobson agreed in September 1840 to found Auckland and a flagpole marked the start of the city (acommunity.nz). Auckland's first church, St Paul's, stood here (opened 1843 per Wikipedia St Paul's; the Churton Memorial marks the church site 'beneath ancient pohutukawa', NZ Herald Kahu trail). The point was quarried away in the 1870s and 1880s to reclaim land at Mechanics Bay, creating the slope of Emily Place (OurAuckland via search summary, not fetched: 403). acommunity.nz: 'stunning pohutukawa formations'. Tripadvisor reviewers note the old trees make the path a challenge. Which trunk: Hidde's note says a spreading old tree partly lying down; the OSM node and iNaturalist fixes with the 2026-08-14 comment 'Huge tree in park' cluster at two spots about 20 m apart (174.7703 and 174.7705); we pin the OSM node at the western cluster. Neighbours: pin oak, maidenhair trees and London planes nearby are other scheduled trees. Life: 12 iNaturalist observations 2023 to 2026-08.",
+  "slug": "auckland",
+  "new_place": false,
+  "story": "Auckland was agreed on at this spot. In September 1840 the Ngāti Whātua chief Apihai Te Kawau and Governor Hobson met on the headland of Point Britomart, and a flagpole marked the start of the city. The pōhutukawa of Emily Place are what remains of that headland. Auckland's first church, St Paul's, opened here in 1843. This one spreads low across the small reserve, partly lying down, a few steps from Britomart station.",
+  "how_to_recognise": "You can recognise it by the way it spreads, an old pōhutukawa partly lying down rather than standing straight. It stands in Emily Place Reserve, where the other scheduled trees include maidenhair trees.",
+  "best_time": {
+   "months": [
+    12
+   ],
+   "kind": "flowers",
+   "label": "December, when the pōhutukawa flowers red"
+  }
+ },
+ {
+  "id": "akl_007",
+  "name": "The Parnell Pōhutukawa",
+  "species": "Pohutukawa (Metrosideros excelsa)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "place": "Dove-Myer Robinson Park (Parnell Rose Gardens), Parnell, Auckland",
+  "location": {
+   "address": "Dove-Myer Robinson Park, Gladstone Road, Parnell, Auckland",
+   "latitude": -36.849097,
+   "longitude": 174.786658,
+   "neighbourhood": "Parnell"
+  },
+  "verified_sources": [
+   "https://www.tripideas.nz/place/giant-pohutukawa",
+   "https://en.wikipedia.org/wiki/Parnell_Rose_Gardens"
+  ],
+  "inat_ids": [
+   335585378,
+   315670856,
+   262233890
+  ],
+  "pin_source": {
+   "kind": "iNaturalist GPS fix",
+   "ref": "Auckland Schedule 10 point akl_317 (position verified, 'Pohutukawa, Kanuka') -36.849097,174.786658, with iNaturalist 335585378 (2026-01-19, acc 4 m, -36.84902,174.78676), 315670856 (2025-09-22, acc 4 m, -36.84929,174.78663) and 262233890 (2025-02-19, acc 5 m); a tourism map link gives -36.84893,174.786668, all within ~25 m",
+   "date": "2026-01-19"
+  },
+  "official_register": {
+   "name": "Auckland Unitary Plan Schedule 10 Notable Trees (Auckland Council, CC BY 4.0)",
+   "url": "https://data-aucklandcouncil.opendata.arcgis.com/ (Notable Trees Overlay; schedule_id 87, id akl_317, 'Pohutukawa, Kanuka', position verified)"
+  },
+  "access": "Free, in a public park. The tree is just east of the path as you come in, across a strip of grass, and Parnell railway station is nearby.",
+  "location_precision": "confirmed",
+  "curation_status": "flagged",
+  "verify_notes": "Flagged: the 'largest in Auckland' claim rests on Wikipedia ('As of 2010, the park was home to the oldest mānuka and the largest pōhutukawa tree in Auckland') and a tourism site (Auckland's largest, possibly the second largest in New Zealand); a search summary says the Auckland Council park page says the same, but that page returned 406 and was not read. No girth, height or canopy figure in a fetched page (a search summary mentioned a 50 m canopy; not seen on a fetched page, so not recorded). Age not documented. tripideas.nz: 'from the outside, it resembles a small forest, but stepping into its surrounding foliage reveals its true scale.' Register point akl_317 pairs the pohutukawa with a kanuka (schedule line 87), which fits the park's 'oldest mānuka' mention but is not proof they are the same trees. Which tree: several scheduled pohutukawa lie in the park (akl_1794 and akl_1773, 80 to 240 m away); the pin is the one at the entrance east of the entry path. Park runs down a slope to the small beach at Judges Bay. Life: iNaturalist observations at the spot 2023 to 2026-01.",
+  "slug": "auckland",
+  "new_place": false,
+  "story": "From outside it looks like a small wood, and only when you step in under the leaves does it turn out to be one tree. This pōhutukawa was described in 2010 as the largest in Auckland. It stands near the entrance of Dove-Myer Robinson Park, home of the Parnell Rose Gardens, across a strip of grass to the east of the path. From there the park runs down a slope to the small beach at Judges Bay.",
+  "how_to_recognise": "You can recognise it by the size of the crown, which looks like a small wood from outside. It stands immediately east of the path as you enter Dove-Myer Robinson Park, across a strip of grass.",
+  "best_time": {
+   "months": [
+    12
+   ],
+   "kind": "flowers",
+   "label": "December, when the pōhutukawa flowers red"
+  }
+ },
+ {
+  "id": "chc_007",
+  "age_estimate": "planted 24 April 1869",
+  "age_min": 157,
+  "age_max": 157,
+  "curation_status": "flagged",
+  "name": "The Duke of Edinburgh's Wellingtonia",
+  "species": "Giant Sequoia (Sequoiadendron giganteum)",
+  "place": "Christchurch",
+  "age_basis": "source",
+  "location": {
+   "address": "Christchurch Botanic Gardens, Rolleston Avenue, Christchurch",
+   "latitude": -43.5318291933,
+   "longitude": 172.6266497468,
+   "neighbourhood": "Botanic Gardens"
+  },
+  "verified_sources": [
+   "The plaque at the tree ('Planted by The Duke of Edinburgh April 24 1869'), photographed in https://www.inaturalist.org/observations/156508459",
+   "https://www.inaturalist.org/observations/342529176 (the tree on 2026-03-12)"
+  ],
+  "access": "Free. It stands in the Christchurch Botanic Gardens, a public garden run by the city council.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "iNaturalist GPS fix",
+   "ref": "156508459 (9 m) and 342529176 (3 m), 6 m apart",
+   "date": "2026-03-12"
+  },
+  "inat_ids": [
+   156508459,
+   342529176
+  ],
+  "verify_notes": "Plaque read from a photograph of 2023-04-25: 'Planted by The Duke of Edinburgh April 24 1869'. The duke was Prince Alfred, second son of Queen Victoria, on the first royal visit to New Zealand. At 157 years it is still a broad cone with its lower branches sweeping the lawn (seen in the photograph). No measurement we may use: say nothing of girth or height. A neighbouring large sequoia stands about 25 m south; the plaque tells them apart. Address: do not name the lawn as certain.",
+  "slug": "christchurch",
+  "new_place": false,
+  "story": "A son of Queen Victoria planted this giant sequoia on 24 April 1869. Prince Alfred, Duke of Edinburgh, was in New Zealand on the country's first royal visit, and the plaque gives his title and the date. More than 150 years later it is still a broad cone, with its lowest branches sweeping the grass of the Christchurch Botanic Gardens. A great deodar cedar stands about 25 metres to the east.",
+  "how_to_recognise": "You can recognise it by its plaque, \"Planted by The Duke of Edinburgh April 24 1869\", and by low branches that sweep the lawn. It stands about 25 metres north of another large sequoia."
+ },
+ {
+  "id": "chc_008",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "curation_status": "flagged",
+  "name": "The Deodar of the Botanic Gardens",
+  "species": "Himalayan Cedar (Cedrus deodara)",
+  "place": "Christchurch",
+  "girth_cm": 616,
+  "height_m": 26.1,
+  "official_register": {
+   "name": "Christchurch District Plan, Appendix 9.4.7.1 schedule of significant trees",
+   "url": "https://gis.ccc.govt.nz/server/rest/services/OpenData/DistrictPlanB/FeatureServer/54"
+  },
+  "location": {
+   "address": "Christchurch Botanic Gardens, Rolleston Avenue, Christchurch",
+   "latitude": -43.531718,
+   "longitude": 172.626946,
+   "neighbourhood": "Botanic Gardens"
+  },
+  "verified_sources": [
+   "https://gis.ccc.govt.nz/server/rest/services/OpenData/DistrictPlanB/FeatureServer/54 (Christchurch City Council, District Plan Tree Protection, CC BY 4.0; tree specimen 3746, schedule PTG10)",
+   "https://www.inaturalist.org/observations/156507411 (2023)",
+   "https://www.inaturalist.org/observations/333668727 (2026-01-06)"
+  ],
+  "access": "Free. It stands in the Christchurch Botanic Gardens, a public garden run by the city council.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "register point",
+   "ref": "CCC tree specimen 3746; iNaturalist 156507411 stands 9 m away (11 m accuracy)",
+   "date": "2023-04-25"
+  },
+  "inat_ids": [
+   156507411,
+   333668727
+  ],
+  "verify_notes": "Council register: trunk 1.96 m across, so about 6.16 m round (derived), 26.1 m high, crown 22.5 m. Photograph 2023: a thick bare trunk, then a skirt of level branches and above it a dense flat-topped crown. No planting date found. The species comes from the western Himalaya. The Duke of Edinburgh's Wellingtonia stands about 25 m west, on the same lawn area, so the two are one stop.",
+  "slug": "christchurch",
+  "new_place": false,
+  "story": "The council's register of significant trees has this cedar at 26.1 metres high, with a trunk about six metres round and a crown 22.5 metres across. Deodars come from the western Himalaya. It stands in the Christchurch Botanic Gardens, about 25 metres east of the giant sequoia the Duke of Edinburgh planted in 1869.",
+  "how_to_recognise": "You can recognise it by the thick bare trunk, about six metres round, under a skirt of level branches and a flat top. It stands about 25 metres east of the Duke of Edinburgh's sequoia."
+ },
+ {
+  "id": "chc_009",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "curation_status": "flagged",
+  "name": "The Blue Gum of Cashmere Road",
+  "species": "Tasmanian Blue Gum (Eucalyptus globulus)",
+  "place": "Christchurch",
+  "girth_cm": 895,
+  "height_m": 34,
+  "official_register": {
+   "name": "Christchurch District Plan, Appendix 9.4.7.1 schedule of significant trees",
+   "url": "https://gis.ccc.govt.nz/server/rest/services/OpenData/DistrictPlanB/FeatureServer/54"
+  },
+  "location": {
+   "address": "Cashmere Road, Cashmere, Christchurch",
+   "latitude": -43.573945,
+   "longitude": 172.617347,
+   "neighbourhood": "Cashmere"
+  },
+  "verified_sources": [
+   "https://gis.ccc.govt.nz/server/rest/services/OpenData/DistrictPlanB/FeatureServer/54 (Christchurch City Council, District Plan Tree Protection, CC BY 4.0; tree specimen 1895, schedule STG12, street tree)",
+   "https://www.inaturalist.org/observations/278363835 (2025-04-28)"
+  ],
+  "access": "Free. It is a council street tree beside Cashmere Road and can be seen from the footpath at any hour.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "register point",
+   "ref": "CCC tree specimen 1895; iNaturalist 278363835 stands 19 m away",
+   "date": "2025-04-28"
+  },
+  "inat_ids": [
+   278363835
+  ],
+  "verify_notes": "Council register: a scheduled street tree, trunk 2.85 m across, so about 8.95 m round (derived; the photograph shows two or more stems rising close together, so the figure probably spans them), 34 m high, crown 25 m. The register labels it Maiden's Gum under Eucalyptus globulus. Blue gums came to New Zealand from Australia in the 19th century. No planting date.",
+  "slug": "christchurch",
+  "new_place": false,
+  "story": "Christchurch lists this one as a street tree, and it is 34 metres high. The council's register gives a trunk 2.85 metres across, which comes to nearly nine metres round, though several stems rise close together here and the figure probably covers them all. The crown is about 25 metres wide. Blue gums are Australian and came to New Zealand in the nineteenth century. This one stands beside Cashmere Road.",
+  "how_to_recognise": "You can recognise it by its height, 34 metres, and by the stems rising close together at the base. It stands at the side of Cashmere Road."
+ },
+ {
+  "id": "chc_010",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "curation_status": "flagged",
+  "name": "The Macrocarpa of Woodham Park",
+  "species": "Monterey Cypress (Cupressus macrocarpa)",
+  "place": "Christchurch",
+  "girth_cm": 691,
+  "height_m": 26,
+  "official_register": {
+   "name": "Christchurch District Plan, Appendix 9.4.7.1 schedule of significant trees",
+   "url": "https://gis.ccc.govt.nz/server/rest/services/OpenData/DistrictPlanB/FeatureServer/54"
+  },
+  "location": {
+   "address": "Woodham Park, Woodham Road, Christchurch",
+   "latitude": -43.524083,
+   "longitude": 172.671351,
+   "neighbourhood": "Woodham Park"
+  },
+  "verified_sources": [
+   "https://gis.ccc.govt.nz/server/rest/services/OpenData/DistrictPlanB/FeatureServer/54 (Christchurch City Council, District Plan Tree Protection, CC BY 4.0; tree specimen 4624, schedule PTG62)",
+   "https://www.inaturalist.org/observations/285808991 (2025-06-01)"
+  ],
+  "access": "Free. Woodham Park is a Christchurch City Council park.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "register point",
+   "ref": "CCC tree specimen 4624; iNaturalist 285808991 stands 12 m away (15 m accuracy)",
+   "date": "2025-06-01"
+  },
+  "inat_ids": [
+   285808991
+  ],
+  "verify_notes": "Council register: trunk 2.2 m across, so about 6.91 m round (derived), 26 m high, crown 18 m. New Zealanders call the species macrocarpa; it grows wild only on the Monterey coast of California and became the farm shelter tree of New Zealand. No planting date found. A walnut 5.18 m round (ccc_4238, 13 m high) stands about 55 m away in the same park: worth one sentence.",
+  "slug": "christchurch",
+  "new_place": false,
+  "story": "New Zealanders call this tree a macrocarpa and know it as the shelter tree of their farms. In the wild it grows only on the Monterey coast of California. The one in Woodham Park is about 6.9 metres round, worked out from the council's figure for its width, and 26 metres high with a crown 18 metres across. About 55 metres away in the same park stands a walnut more than five metres round, which is worth the extra minute.",
+  "how_to_recognise": "You can recognise it as the great cypress of the park, 26 metres high on a trunk about 6.9 metres round. It stands in Woodham Park, about 55 metres from a big walnut half its height."
+ },
+ {
+  "id": "akr_002",
+  "age_estimate": "about 600 years, by the sign at the tree",
+  "age_min": 500,
+  "age_max": 700,
+  "curation_status": "flagged",
+  "name": "The Big Tōtara of Hinewai",
+  "species": "Tōtara (Podocarpus totara)",
+  "place": "Akaroa",
+  "age_basis": "source",
+  "girth_cm": 591,
+  "location": {
+   "address": "Hinewai Reserve, Long Bay Road, above Ōtānerito Bay, Banks Peninsula",
+   "latitude": -43.8100798,
+   "longitude": 173.0239337,
+   "neighbourhood": "Hinewai Reserve"
+  },
+  "verified_sources": [
+   "The sign at the tree ('Tōtara, Podocarpus (male), age c. 600 yrs, diameter 1.88 m'), photographed in https://www.inaturalist.org/observations/177963701",
+   "https://www.hinewai.org.nz/ (Maurice White Native Forest Trust: public walking tracks)",
+   "OpenStreetMap node 3270091965 (Big Totara)"
+  ],
+  "access": "Free. The Maurice White Native Forest Trust owns Hinewai Reserve and keeps about 20 km of walking tracks open to the public. Some are steep, and slippery after rain.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "OpenStreetMap node",
+   "ref": "3270091965; iNaturalist 177963701 stands 2 m away, 326757826 4 m",
+   "date": "2025-11-16"
+  },
+  "inat_ids": [
+   177963701,
+   326757826
+  ],
+  "verify_notes": "Sign at the tree read from a photograph of 2023-08-12: Tōtara, Podocarpus, male, age c. 600 yrs, diameter 1.88 m. Girth 591 cm is derived from that diameter. Male: tōtara trees are either male or female, so this one never bears the red fruit. Hinewai is privately owned by the trust and opened to walkers; native forest regrowing on former farmland. Stands within reach of Akaroa. Not the Giant Tōtara of Montgomery Park (akr_001), which is older and near Hilltop.",
+  "slug": "akaroa",
+  "new_place": false,
+  "story": "This tōtara is male, and the sign beside it says so. Tōtara trees are one or the other, so this one never carries the red fruit. The same sign gives its age as about 600 years and its trunk as 1.88 metres across, which is nearly six metres round. It stands in Hinewai Reserve above Ōtānerito Bay, on land that was once farmed and where native forest is growing back. A private trust owns it and opens it to walkers.",
+  "how_to_recognise": "You can recognise it by the sign at its foot, which names it a male tōtara of about 600 years and 1.88 metres across. It stands in Hinewai Reserve, above Ōtānerito Bay."
+ },
+ {
+  "id": "sqk_002",
+  "name": "The Siamese Kauri",
+  "species": "Kauri (Agathis australis)",
+  "age_estimate": "several centuries",
+  "age_min": null,
+  "age_max": null,
+  "place": "Waiau Kauri Grove, 309 Road, Coromandel",
+  "location": {
+   "address": "Kauri Grove, 309 Road, Coromandel Peninsula",
+   "latitude": -36.8388491,
+   "longitude": 175.5533632,
+   "neighbourhood": "Coromandel"
+  },
+  "verified_sources": [
+   "https://coromandeltown.nz/waiau-kauri-grove/",
+   "https://www.doc.govt.nz/parks-and-recreation/places-to-go/coromandel/places/coromandel-town-area/tracks/waiau-falls-and-kauri-grove-lookout/",
+   "https://thecoromandel.nz/explore/waiau-kauri-grove-and-waterfalls",
+   "https://en.wikipedia.org/wiki/Siamese_Kauri"
+  ],
+  "inat_ids": [
+   237430239,
+   37284451
+  ],
+  "pin_source": {
+   "kind": "OpenStreetMap node",
+   "ref": "OSM tree node -36.8388491,175.5533632, corroborated by iNaturalist GPS fixes 37284451 (2019-11-14, acc 5 m) and 237430239 (2024-08-23, acc 3 m), both within ~15 m",
+   "date": "2024-08-23"
+  },
+  "access": "Free. A short, easy loop of about 1 km, 30 minutes in all, from the car park on the partly gravel 309 Road, which has toilets; if it is full, park at Waiau Falls 600 metres back. Clean your shoes on arrival and departure, and do not bring a dog.",
+  "location_precision": "confirmed",
+  "curation_status": "ai_generated",
+  "verify_notes": "What it is: one kauri with a second tree fused to it at the base; DOC says the grove 'contains a siamese kauri which forks just above the ground' (DOC Waiau Falls and Kauri Grove Lookout page). Wikipedia: two separate seedlings fused at the base over centuries as diameters grew. Age: coromandeltown.nz gives grove kauri as 600-700 years in the track description and 600-800 in its intro (grove, not this tree specifically). No girth or height in any fetched source. Distances disagree: Wikipedia says about 500 m off the 309 Road, the information centre says 1 km return; Wikipedia coordinate (-36.8365,175.5511) is ~300 m from the OSM/iNat point, we use the OSM/iNat one. Grove story: thecoromandel.nz calls it 'the largest, easily accessible grove of mature kauri in the region'; Wikipedia (uncited, 'citation needed') says WWII logging plans were stopped after local opposition that formed one of NZ's first conservation groups, and that its survival is unexplained. Neighbours: the grove has many young kauri; visitors may find other fused trees among them, so the Siamese one is the big forked tree on the loop. Waiau Falls are a separate short walk 1 km back down the road. Life: iNaturalist observations 2019 to 2026-10 at the spot.",
+  "slug": "coromandel-forest-park",
+  "new_place": false,
+  "story": "Two kauri seedlings came up side by side here and, as their trunks thickened over the centuries, grew into each other. The result is a single base that forks just above the ground into two. It stands on a short loop through the kauri grove on the 309 Road, where the trees are put at 600 to 800 years old. Walkers clean their shoes on the way in and again on the way out, against kauri dieback.",
+  "how_to_recognise": "You can recognise it by the fork just above the ground, where one base becomes two big kauri trunks. It stands on the loop walk through the kauri grove on the 309 Road."
+ },
+ {
+  "id": "kti_002",
+  "name": "The Tuahu Kauri",
+  "species": "Kauri (Agathis australis)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 848,
+  "place": "Kaimai Mamaku Conservation Park, near Katikati",
+  "location": {
+   "address": "Tuahu Track, Kaimai Mamaku Conservation Park (track starts at the end of Hot Springs Road, off SH2, south of Katikati)",
+   "latitude": -37.6056481,
+   "longitude": 175.8576924,
+   "neighbourhood": "Katikati"
+  },
+  "verified_sources": [
+   "https://www.doc.govt.nz/parks-and-recreation/places-to-go/bay-of-plenty/places/kaimai-mamaku-conservation-park/things-to-do/tracks/tuahu-track/",
+   "https://exploretauranga.co.nz/tuahu-kauri-walking-tracks/",
+   "https://lifeatno22.com/2019/04/11/the-tuahu-kauri-and-sentinel-rock-trail/"
+  ],
+  "inat_ids": [
+   383986030,
+   356373525,
+   334331031
+  ],
+  "pin_source": {
+   "kind": "iNaturalist GPS fix",
+   "ref": "OSM tree node -37.6056481,175.8576924 plus iNaturalist 383986030 and 356373525 (both 2026-04-23, accuracy 4 m, within ~10 m of the node)",
+   "date": "2026-04-23"
+  },
+  "access": "Free. Start at the car park at the end of Hot Springs Road, which has no facilities; the side track to the kauri branches off after 20 to 25 minutes, and the round trip takes about 50 minutes. Clean your shoes, bring no dogs or bikes, and check DOC alerts before you go.",
+  "location_precision": "confirmed",
+  "curation_status": "flagged",
+  "verify_notes": "Flagged: closure status not stated on any page (no alert text found, none proves open), and the girth figure comes from one 2019 blog. What it is: DOC calls it 'a mature stand of kauri trees'; exploretauranga.co.nz says the side track leads to a stand 'that includes one of the largest remaining in the Bay of Plenty region' with a viewing platform around 'the main Tuahu Kauri tree'. DOC's Kaimai-to-coast brochure was reported by a search summary as calling it one of the largest kauri in the Bay of Plenty, but that PDF could not be read, so that claim is not verified. Size: lifeatno22.com (2019 blog) measured the largest tree at 'diameter of 2.7m at a height of 1.5m' and '12.8m to the first limb'; girth_cm 848 is derived (2.7 m x pi), single source. Age not documented. The track is a historic east-west route over the Kaimai Range linking Katikati and Te Aroha, in use since the 1890s (DOC). DO NOT confuse with 'The Kaimai Kauri above Katikati' (kti_001, -37.5046866,175.9296561, girth about 8.5 m by a visitor): a different tree about 12 km away; the two girth figures are coincidentally similar. What tells it apart: the one with the viewing platform around it on the Tuahu Track side track. Life: iNaturalist observations 2013, 2025-12 and 2026-04 at the spot.",
+  "slug": "katikati",
+  "new_place": false,
+  "story": "The lowest branch of this kauri is nearly thirteen metres up. Below it the trunk is about 8.5 metres round, going by a width of 2.7 metres measured in 2019, which makes it one of the largest kauri left in the Bay of Plenty. A platform surrounds the tree so that nobody treads on its roots. The way in follows the Tuahu Track, which has linked Katikati and Te Aroha over the Kaimai Range since the 1890s.",
+  "how_to_recognise": "You can recognise it by the viewing platform built around it and a trunk that rises nearly 13 metres to its first branch. It stands at the end of a side path off the Tuahu Track."
+ },
+ {
+  "id": "wlg_001",
+  "name": "The Bucket Tree",
+  "species": "Monterey Cypress (Cupressus macrocarpa)",
+  "age_estimate": "planted in the 1850s",
+  "age_min": 160,
+  "age_max": 175,
+  "place": "Tawa, Wellington",
+  "location": {
+   "address": "Boscobel Lane, Tawa, Wellington (beside Willowbank Reserve entrance, near Takapu Road station)",
+   "latitude": -41.1846943,
+   "longitude": 174.8274008,
+   "neighbourhood": "Tawa"
+  },
+  "verified_sources": [
+   "https://www.treeoftheyear.co.nz/2026-trees-1/the-bucket-tree",
+   "https://www.scoop.co.nz/stories/AK2607/S00303/the-bucket-tree-wins-new-zealand-tree-of-the-year-2026.htm",
+   "https://www.poriruanews.co.nz/2026/07/09/tawas-bucket-tree-wins-national-title/",
+   "https://www.kcnews.co.nz/2026/07/05/bucket-tree-tops-national-leaderboard/"
+  ],
+  "access": "Free to see from the pavement of Boscobel Lane, 150 metres from Takapu Road railway station; please do not climb the fence. Willowbank Reserve next to it has toilets, a drinking fountain and a car park.",
+  "location_precision": "confirmed",
+  "curation_status": "flagged",
+  "inat_ids": [
+   46471447
+  ],
+  "inat_open_photos": [],
+  "pin_source": {
+   "kind": "OpenStreetMap node",
+   "ref": "3405135392; iNaturalist 46471447 stands 4 m away (4 m accuracy)",
+   "date": "2020-05-13"
+  },
+  "verify_notes": "WINNER of New Zealand Tree of the Year 2026 (NZ Notable Trees Trust, announced 9 July 2026; ahead of The Sangro Survivor and Old Goff; Scoop release). WHAT IT IS: a macrocarpa planted in the 1850s on Boscobel Farm, named the 'Earp Macrocarpa' after the farm's original owner William Earp; trimmed since about 1879 into the shape of an upturned bucket, 'nearly 150 years' (treeoftheyear.co.nz; Scoop; Porirua News). Official line: 'part tree, part living sculpture, and entirely unique' (Brad Cadwallader, Tree of the Year chair, Porirua News). Its claim is character and continuity of care, not age or size. NO girth or height on any page I may use (the register that has them is off limits). Age: 1850s planting from the sources, so about 170 years; age_min/max derived from 'planted in the 1850s' to 2026. ALIVE: 2026 news, still being trimmed. Porirua News photo caption describes it beside a roadside fence (read via fetch summary, p=20116); no page I read says in words that it can be seen from the road, so location is from OSM: node is 6 m from Boscobel Lane (public street, sidewalk mapped), no access tags. OSM address of the node is Boscobel Lane, Southgate, Tawa. No iNaturalist observation of the tree itself (observations within 50 m are other species; none of this tree), so the pin is one OSM node, no second fix. Other details I could not fetch (Stuff/The Post paywall or bot-blocked, not retried): who prunes it now. Disputes: none seen. Do not use treeregister.nz figures. Tells it apart: the only bucket-shaped macrocarpa; the Boscobel Lane reserve entrance is next to it. Correction: iNaturalist 46471447 (2020-05-13) does show this tree, photographed from close by.",
+  "slug": "wellington",
+  "new_place": true,
+  "story": "Somebody has been clipping this tree into the shape of an upturned bucket since about 1879. It is a macrocarpa, or Monterey cypress, planted in the 1850s on Boscobel Farm, the land of William Earp, which is why it is also called the Earp Macrocarpa. It stands in Tawa, a northern suburb of Wellington. In July 2026 it was named New Zealand's Tree of the Year, \"part tree, part living sculpture\" in the words of the competition.",
+  "how_to_recognise": "You can recognise it by its shape, a clipped evergreen like a bucket turned upside down. It stands by the fence along Boscobel Lane in Tawa, next to the entrance to Willowbank Reserve."
+ },
+ {
+  "id": "kke_001",
+  "name": "The Kerikeri Pear Tree",
+  "species": "European Pear (Pyrus communis)",
+  "age_estimate": "roughly 207 years",
+  "age_min": 205,
+  "age_max": 207,
+  "height_m": 9,
+  "place": "Kerikeri",
+  "location": {
+   "address": "Kerikeri Basin, next to the Plough and Feather restaurant, Kerikeri Road",
+   "latitude": -35.2182653,
+   "longitude": 173.962605,
+   "neighbourhood": "Kerikeri Basin"
+  },
+  "verified_sources": [
+   "https://www.nzherald.co.nz/northern-advocate/news/northland-news-in-brief-13yo-referred-to-youth-aid-for-gas-station-robbery-202-year-old-kerikeri-pear-tree-vies-for-national-title/OOWCE2FF2HRRPQNXPPTQ3CQHF4/",
+   "https://commons.wikimedia.org/wiki/File:NZ.oldest.fruit.tree.JPG"
+  ],
+  "access": "Free. It stands on council land at the Kerikeri Basin, beside the Plough and Feather restaurant and a few steps from the Stone Store.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "inat_ids": [
+   43241406
+  ],
+  "pin_source": {
+   "kind": "OpenStreetMap node",
+   "ref": "natural=tree node 5248396510 named 'Plough and Feather' at -35.2182653,173.9626050 (Nominatim lookup)",
+   "date": "2026-12-15"
+  },
+  "verify_notes": "WHAT IT IS: the sole survivor of 185 fruit trees and grapevines planted at the Kerikeri Mission Station in October 1819, said to be NZ's oldest known exotic tree (NZ Herald 2022 quoting the Notable Tree register wording; Commons description by the uploader, 2009: 'planted in 1819 at Kerikeri by Samuel Marsden... in good health at the Stone Store Basin'). Herald: 'almost 9m-tall', 'still produces edible fruit', photographed in full flower; Heritage New Zealand nominated it for the 2022 Tree of the Year. Search summary (Scoop, not fetched) says it is almost entirely hollow. DISPUTE: who planted: Herald says the planting was ordered by Marsden; search summaries credit Rev John Butler supervising; not resolved. Stone Store 1832-36, Kemp House: sources differ, not needed. AGE: documented planting 1819 for this specimen per the Herald and register wording, 207 years in 2026. PIN: OSM node named for the restaurant, type natural=tree, matches the Herald wording 'next to the Plough and Feather'. The one iNaturalist observation (43241406, 2020, 'Pyrus', casual) lies at -35.21655,173.96201, about 190 m north in the Basin Reserve, so it does NOT confirm the node: approximate. Alive: Herald article 2022, plus the iNat 2020 record; FLAGGED, no fix 2023+. The register tree page (treeregister.nz) was not opened.",
+  "slug": "kerikeri",
+  "new_place": true,
+  "story": "In October 1819 the mission station at Kerikeri planted 185 fruit trees and grapevines, on the orders of Samuel Marsden. This pear is the only one still alive, and it is said to be the oldest exotic tree in New Zealand, meaning the oldest that people brought in from elsewhere. More than two hundred years on it still flowers and still bears pears that can be eaten. It stands a few steps from the Stone Store and Kemp House.",
+  "how_to_recognise": "You can recognise it as the old pear tree, almost nine metres tall, next to the Plough and Feather restaurant. It stands at the Kerikeri Basin, a few steps from the Stone Store and Kemp House.",
+  "best_time": {
+   "months": [
+    9,
+    10
+   ],
+   "kind": "flowers",
+   "label": "September and October, when the old pear is in blossom"
+  }
+ },
+ {
+  "id": "rsl_001",
+  "official_register": {
+   "name": "Heritage New Zealand List, Customhouse (Former), List No. 67, Category 1",
+   "url": "https://www.heritage.org.nz/list-details/67/Customhouse%20(Former)"
+  },
+  "name": "The Moreton Bay Fig of Russell",
+  "species": "Moreton Bay Fig (Ficus macrophylla)",
+  "age_estimate": "roughly 140 to 155 years",
+  "age_min": 140,
+  "age_max": 156,
+  "place": "Russell",
+  "location": {
+   "address": "Former Customhouse and police station grounds, The Strand, Russell",
+   "latitude": -35.26105,
+   "longitude": 174.12128,
+   "neighbourhood": "Russell waterfront"
+  },
+  "verified_sources": [
+   "https://www.heritage.org.nz/list-details/67/Customhouse%20(Former)"
+  ],
+  "access": "Look from The Strand, over the picket fence. The grounds of the former Customhouse are private and closed to the public.",
+  "location_precision": "confirmed",
+  "curation_status": "flagged",
+  "inat_ids": [
+   385885778,
+   315166499,
+   337764081,
+   217240909,
+   411527060
+  ],
+  "pin_source": {
+   "kind": "iNaturalist GPS fix",
+   "ref": "five fixes with accuracy 3 to 5 m within about 10 m: 385885778, 315166499, 337764081, 217240909 (and 411527060 on 2026-10-10)",
+   "date": "2026-10-10"
+  },
+  "verify_notes": "WHAT IT IS: large Moreton Bay fig standing in the grounds of the 1870 Customhouse (later Russell police station), credited to the Laing family, first occupants: Edward B. Laing, first collector of customs 1870 to 1886 (Heritage NZ list text and photo caption, fetched). 'A large Moreton Bay Fig tree lies immediately to the south' of the building; the listing covers the tree and the picket fence. No size figure on the fetched page. AGE: planted during the Laing occupation 1870 to 1886 (credited, no exact year), so about 140 to 155 years. PIN: the guess point (-35.2625,174.1215) was replaced; iNaturalist fixes of Ficus macrophylla cluster at -35.2610,174.1213 (acc 3 to 5 m, 2024 to 2026), centroid used. Guess-to-fix distance about 175 m. Alive: iNat 2026-10-10 recent. Not an individual Heritage NZ tree record: second source (Russell Museum) returned 403 and was not read; FLAGGED for single source and the no-access fact. Other fig observation at -35.2580,174.1188 is a different tree.",
+  "slug": "russell",
+  "new_place": true,
+  "story": "Russell's customs officer is credited with this one. Edward Laing was the first collector of customs here and lived in the Customhouse of 1870 until 1886, and it was his family, by the account in the national heritage list, who planted the Moreton Bay fig beside it. That makes it roughly 140 to 155 years old. The building later became the police station. Its heritage listing covers the tree and the picket fence as well as the house.",
+  "how_to_recognise": "You can recognise it as the large fig behind a picket fence, immediately south of the old Customhouse. It stands on The Strand, in the south-west corner of that site."
+ },
+ {
+  "id": "phi_001",
+  "name": "The Great Fig of Pahi",
+  "species": "Moreton Bay Fig (Ficus macrophylla)",
+  "age_estimate": "planted before 1840, by the sign at the tree",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 1480,
+  "height_m": 25.7,
+  "place": "Pahi, Kaipara Harbour",
+  "location": {
+   "address": "Pahi Reserve and Campground, Pahi",
+   "latitude": -36.15752,
+   "longitude": 174.22893,
+   "neighbourhood": "Pahi"
+  },
+  "verified_sources": [
+   "https://en.wikipedia.org/wiki/Pahi,_New_Zealand",
+   "https://www.inaturalist.org/observations/16987970",
+   "https://www.inaturalist.org/observations/67386629",
+   "The sign at the tree, photographed in https://www.inaturalist.org/observations/16987970"
+  ],
+  "access": "Free. It stands in the public reserve at Pahi, beside the campground.",
+  "location_precision": "confirmed",
+  "curation_status": "flagged",
+  "inat_ids": [
+   16987970,
+   67386629
+  ],
+  "pin_source": {
+   "kind": "iNaturalist GPS fix",
+   "ref": "67386629 (2021-01-01, acc 19 m) at -36.1575221,174.2289259 and 16987970 (2018-09-28, acc 68 m) at -36.1573861,174.2286465, about 25 m apart",
+   "date": "2021-01-01"
+  },
+  "verify_notes": "WHAT IT IS: one of the largest Moreton Bay figs of the species anywhere, 'girth of over 14 metres' (Wikipedia, citing Burstall and Sale 1984, Great Trees of New Zealand, p. 39; the 1984 date makes the figure 40+ years old), and 'one of the ten finest exotic trees in New Zealand'. iNaturalist 16987970 description (cc0): 'Supposedly one of the largest specimens known; certainly large for NZ.' NOT RECORDED: height, spread and age; search summaries give three differing sets of height and spread (1984, 1996, undated travel page) and a planting year of about 1850 but none was seen on a fetched page. Wikipedia's coordinates are for the settlement, not the tree. The tree-register page is off limits and was not opened. PIN: guess replaced by two agreeing iNat fixes (2018 and 2021); no OSM node found (Overpass servers unavailable). Alive: last observation 2021-01-01, over five years old, so FLAGGED thin. SIGN AT THE TREE (read from the 2018 photograph, outranks Wikipedia): 'one of the largest trees of its kind in the world', 'believed to have been planted before 1840', 'one of the finest exotic trees in New Zealand'; public reserve first designated 1897, 1.3 hectares; measured in 2011 by surveyors: height 25.7 m, girth 14.8 m, spread 51 m.",
+  "slug": "pahi",
+  "new_place": true,
+  "age_basis": "source",
+  "story": "Surveyors measured this fig in 2011 and found a trunk 14.8 metres round and a crown 51 metres across. It is 25.7 metres high, so the tree is twice as wide as it is tall. The sign beside it calls it one of the largest of its kind in the world, and says it is believed to have been planted before 1840. It is a Moreton Bay fig, an Australian species.",
+  "how_to_recognise": "You can recognise it by the crown, 51 metres across, over a trunk 14.8 metres round, with a sign that gives both figures. It stands in the public reserve at Pahi, beside the campground."
+ },
+ {
+  "id": "pfp_001",
+  "name": "The Pouakani Tōtara",
+  "species": "Tōtara (Podocarpus totara)",
+  "age_estimate": "about 1,000 years, by one published account",
+  "age_min": 1000,
+  "age_max": null,
+  "girth_cm": 1218,
+  "height_m": 42.7,
+  "location": {
+   "address": "Pouakani Forest Tōtara Reserve, State Highway 30, between Mangakino and Pureora",
+   "latitude": -38.4670806,
+   "longitude": 175.6166694,
+   "neighbourhood": "Pureora, Waikato"
+  },
+  "place": "Pureora Forest Park",
+  "inat_ids": [
+   336018424,
+   198370705,
+   53015444
+  ],
+  "pin_source": {
+   "kind": "iNaturalist GPS fix",
+   "ref": "observations 336018424, 198370705, 53015444 (three fixes within 20 m of each other)",
+   "date": "2026-01-17"
+  },
+  "verified_sources": [
+   "https://nzmcd.co.nz/destinations/waikato/pouakani-totara",
+   "https://en.wikipedia.org/wiki/Pureora_Forest_Park",
+   "https://nzherald.co.nz/waikato-news/news/taupo-walkers-reports-pureora-forest-and-kinloch-hikes-delight/D4PGF5JBWFBVHDOV4J3LWU374M"
+  ],
+  "access": "About 20 minutes' walk each way from the Pouakani Forest Tōtara Reserve car park on State Highway 30. The reserve belongs to the Wairarapa Moana Incorporation.",
+  "location_precision": "confirmed",
+  "curation_status": "flagged",
+  "verify_notes": "FLAGGED: owner welcome not confirmed from the owner or DOC; Te Ara page (teara.govt.nz/en/conifers/4) returned 403 to every fetch so the brief's 39.6 m height, 3.6 m across and 1,800 years are UNSEEN by me (age_max 1800 taken from the brief, not verified). Seen on the fetched nzmcd article: 42.7 m tall, 12.18 m girth, 203.7 cubic metres of wood, about 1,000 years old, 'world's largest tōtara'. Disputes: height 39.6 (Te Ara, per brief) vs 42.7 (nzmcd); age 1,800 vs about 1,000. A search snippet from the off-limits Notable Trees Register said a sign at the base gives wrong figures; not used. Wikipedia calls it NZ's tallest/largest recorded tōtara, 'just outside the park' on the SH30 road, in the Wairapara Moana Incorporation reserve. Pin: the OSM point (-38.4660,175.6114) is the track start, not the tree; the tree is at the iNaturalist fixes ~350 m east, observed 2026-01-17 (alive; 2024 and 2020 fixes agree; 2020 note 'behind a large tree fuchsia'). Highway status not checked. SESSION 2026-12-15: the upper age of 1,800 years stood only in a search summary and was taken out.",
+  "slug": "pureora-forest-park",
+  "new_place": true,
+  "story": "This is the largest tōtara known. One published set of figures gives it 42.7 metres of height, a trunk 12.18 metres round and about 200 cubic metres of wood, and puts its age at about 1,000 years. It stands in a reserve of its own between Mangakino and Pureora, just outside Pureora Forest Park, on land that belongs to the Wairarapa Moana Incorporation.",
+  "how_to_recognise": "You can recognise it by a trunk more than 12 metres round, far thicker than anything around it. It stands at the end of the walk from the Pouakani car park on State Highway 30, about 20 minutes in."
+ },
+ {
+  "id": "opk_001",
+  "name": "Taketakerau",
+  "species": "Pūriri (Vitex lucens)",
+  "age_estimate": "over 2,000 years by tradition",
+  "age_min": 2000,
+  "age_max": 2500,
+  "girth_cm": 2040,
+  "height_m": 21,
+  "location": {
+   "address": "Hukutaia Domain, Ōpōtiki",
+   "latitude": -38.0696526,
+   "longitude": 177.2653214,
+   "neighbourhood": "Hukutaia, Ōpōtiki"
+  },
+  "place": "Ōpōtiki",
+  "inat_ids": [
+   195243003
+  ],
+  "pin_source": {
+   "kind": "OpenStreetMap node",
+   "ref": "natural=tree node at -38.0696526,177.2653214; iNaturalist 195243003 (accuracy 1 m) is about 17 m away",
+   "date": "2023-11-15"
+  },
+  "verified_sources": [
+   "https://opotiki.info/node/1730",
+   "https://www.waymarking.com/waymarks/wmJGY0_Taketakerau_Hukutaia_Domain_Opotiki_North_Island_NEW_ZEALAND",
+   "https://nzherald.co.nz/travel/have-a-tranquil-picnic-in-opotiki/2LP4S34BJAO6LWNXBXXCH3NNIM"
+  ],
+  "access": "Free. Hukutaia Domain is a council reserve with parking, seats and toilets, and walking tracks lead to the signposted tree. Stay on the formed tracks and treat it with respect, as a burial place.",
+  "location_precision": "confirmed",
+  "curation_status": "ai_generated",
+  "verify_notes": "Burial tree of the Upokorehe hapū of Whakatōhea: the hollow trunk held the bones of the distinguished dead (opotiki.info). TAPU DISPUTE: opotiki.info calls it 'highly tapu'; Waymarking says the bones were removed and reburied long ago and the original tapu was lifted. Treat as respected: Waymarking's visitor request is to stay on the formed tracks and be respectful at this historical and cultural site; no keeper's page asking people not to visit was found. Size conflict: Waymarking about 67 ft girth (about 20.4 m) and over 70 ft high (about 21 m), over 2,000 years; NZ Herald (21 Mar 2004) about 23 m high and about 22 m girth, around 2,000 years; opotiki.info 2,000 to 2,500 years. iNaturalist notes copy the 67 ft / 70 ft / 2000 years wording. Domain is about 4.5 to 5 ha (sources vary), reserve date varies (1900s, 1918, 1930s). Alive: iNaturalist 2023-11-15, accuracy 1 m. Tradition says a storm in 1913 broke a branch and exposed the bones (from a search snippet of a 2018 NZPCN newsletter, not fetched; do not rely). Notable Trees Register not used.",
+  "slug": "opotiki",
+  "new_place": true,
+  "story": "Taketakerau is a burial tree. The Upokorehe, a hapū of Whakatōhea, laid the bones of their distinguished dead inside its hollow trunk. By one account the bones were later taken out and reburied and the tapu lifted, while another still calls the tree highly tapu. The pūriri is between 20 and 22 metres round, and tradition makes it more than 2,000 years old. Visitors are asked to keep to the formed tracks.",
+  "how_to_recognise": "You can recognise it by the hollow trunk of a pūriri more than 20 metres round, signposted from the tracks. It stands in the centre of the bush at Hukutaia Domain, near Ōpōtiki."
+ },
+ {
+  "id": "rti_001",
+  "name": "Hinehopu's Tree",
+  "species": "Mataī (Prumnopitys taxifolia)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Hongi's Track / Te Ara o Hinehopu, State Highway 30 between Lake Rotoiti and Lake Rotoehu",
+   "latitude": -38.0358197,
+   "longitude": 176.5029757,
+   "neighbourhood": "Rotoiti, Rotorua District"
+  },
+  "place": "Lake Rotoiti",
+  "inat_ids": [
+   202782132
+  ],
+  "pin_source": {
+   "kind": "OpenStreetMap node",
+   "ref": "natural=tree node; iNaturalist 202782132 (accuracy 5 m, 'Wishing tree, Te Ara-o-Hinehopu') is about 4 m away",
+   "date": "2024-03-17"
+  },
+  "verified_sources": [
+   "https://doc.govt.nz/parks-and-recreation/places-to-go/bay-of-plenty/places/lake-rotoiti-and-lake-rotoma-scenic-reserves/things-to-do/hinehopu-hongis-track"
+  ],
+  "access": "Free, in a scenic reserve on State Highway 30. A small loop from the tree takes about 15 minutes, or you can walk on to Lake Rotoehu. The tree is sacred, so be respectful.",
+  "location_precision": "confirmed",
+  "curation_status": "flagged",
+  "verify_notes": "FLAGGED: one fetched source only (DOC); Te Ara photo caption 'Wishing tree, Te Ara o Hinehopu' returned 403. DOC calls it the 'sacred matai'; a search summary of Te Ara, Waymarking and Motowalk says local tradition holds the baby (or young chieftainess) Hinehopu was hidden in the tree from enemies, around 1620, and the track is also called Hongi's Track after the Ngāpuhi expedition dragging canoes about 200 years later (about 1823); a straight track of about 50 m leads to the tree beside SH30 (unfetched). The tree is of Ngāti Pikiao ('sacred matai, wishing tree of Ngāti Pikiao', search summary). DOC lists no behaviour request. Alive: iNaturalist 2024-03-17. Notable Trees Register not used.",
+  "slug": "lake-rotoiti",
+  "new_place": true,
+  "story": "The road between Lake Rotoiti and Lake Rotoehu passes a sacred tree. It is a mataī, one of New Zealand's native conifers, and it stands on the old track known both as Hongi's Track and as Te Ara o Hinehopu, the path of Hinehopu. The track meets State Highway 30 at the tree, inside a scenic reserve. Treat the mataī as the sacred place it is and leave it untouched.",
+  "how_to_recognise": "You can recognise it as the sacred mataī where Hongi's Track, Te Ara o Hinehopu, comes out on State Highway 30. It stands between Lake Rotoiti and Lake Rotoehu."
+ },
+ {
+  "id": "mmt_001",
+  "name": "The Party Tree",
+  "species": "Monterey Pine (Pinus radiata)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Hobbiton Movie Set, 501 Buckland Road, Hinuera, Matamata",
+   "latitude": -37.8580645,
+   "longitude": 175.6808736,
+   "neighbourhood": "Hinuera, Matamata"
+  },
+  "place": "Matamata",
+  "inat_ids": [
+   412360030,
+   389860573,
+   143000984,
+   252667050
+  ],
+  "pin_source": {
+   "kind": "OpenStreetMap node",
+   "ref": "natural=tree node; iNaturalist 143000984 ('The Party Tree', accuracy 4 m) about 14 m away; fixes up to 2026-11-01",
+   "date": "2026-11-01"
+  },
+  "verified_sources": [
+   "https://www.hobbitontours.com/en/our-story/",
+   "https://en.wikipedia.org/wiki/Hobbiton_Movie_Set"
+  ],
+  "access": "Only on a paid guided tour of the Hobbiton Movie Set, 501 Buckland Road, Hinuera. Check tour times and prices with Hobbiton before you travel.",
+  "location_precision": "confirmed",
+  "curation_status": "flagged",
+  "verify_notes": "FLAGGED: access terms unverified, no size or age source. Hobbiton's own story page says scouts found a 'magnificent pine tree' beside a lake that 'would later become known' as the Party Tree on the Alexander family's 1,250-acre sheep farm, picked after a 1998 aerial search. Do not confuse with the 26-tonne artificial oak above Bag End (Wikipedia: cut down near Matamata and rebuilt with artificial leaves), which is a prop. Species Pinus radiata comes from iNaturalist identification (open observations 2022 to 2026, alive); an observer notes 'might be natural, might have been planted'. Search summaries gave conflicting stories of the tree's fate (a fake replacement tree for The Hobbit; unconfirmed). Check on the pin whether the tour's Party Tree is the real pine before publishing. SESSION 2026-12-15: four iNaturalist observers between 2022 and 2026-11-01 recorded a living Monterey pine at this spot, two of them naming it the Party Tree; the photograph was viewed. Published.",
+  "slug": "matamata",
+  "new_place": true,
+  "story": "Location scouts found this pine beside a lake on a sheep farm near Matamata, after a search from the air in 1998. The farm was the Alexander family's, 1,250 acres of it, and it became Hobbiton. The pine became the Party Tree. It is a Monterey pine, a Californian species, and it is a living one. The oak above Bag End is not, since it was built for the films out of a felled tree and artificial leaves.",
+  "how_to_recognise": "You can recognise it as the big living pine beside the lake, where the oak above Bag End is a prop. It stands on the Hobbiton Movie Set, near Matamata.",
+  "paid_entry": true
+ },
+ {
+  "id": "oto_001",
+  "name": "Huipūtea",
+  "species": "Kahikatea (Dacrycarpus dacrydioides)",
+  "age_estimate": "about 300 years",
+  "age_min": 250,
+  "age_max": 350,
+  "age_basis": "source",
+  "location": {
+   "address": "Huipūtea Reserve, on the edge of Ōtorohanga, Waikato",
+   "latitude": -38.1895796,
+   "longitude": 175.2117215,
+   "neighbourhood": "Ōtorohanga"
+  },
+  "place": "Ōtorohanga",
+  "verified_sources": [
+   "https://www.otodc.govt.nz/latest-news/all-news/article/307/a-day-of-renewal-at-huiputea-reserve (Ōtorohanga District Council, August 2024)",
+   "OpenStreetMap node 2605908056 (Huipūtea Historic Tree) and an iNaturalist observation at the trunk, 2022-04-06"
+  ],
+  "access": "It stands in Huipūtea Reserve, on the edge of Ōtorohanga. Ask the district council if you need its opening hours.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "OpenStreetMap node",
+   "ref": "2605908056; iNaturalist 110553953 stands 9 m away",
+   "date": "2022-04-06"
+  },
+  "inat_ids": [
+   110553953
+  ],
+  "curation_status": "flagged",
+  "verify_notes": "Council page read 2026-12-15: 'a 300 year old kahikatea tree', 'a living testament to a significant historical event', the 1822 battle between Ngāti Maniapoto and Ngāpuhi; on 29 August 2024 mana whenua, residents and the council planted eight kahikatea saplings beneath it. The wording on the battle came from a summary of the page, so keep it to: a battle between the two iwi in 1822. No girth or height found. Whether the reserve has any closing times is not stated.",
+  "slug": "otorohanga",
+  "new_place": true,
+  "story": "This tree stands for a battle. Two iwi, Ngāti Maniapoto and Ngāpuhi, fought in 1822, and Huipūtea is kept as the living reminder of it. It is a kahikatea, the tallest of New Zealand's native trees, and the district council puts it at about 300 years old. On 29 August 2024 mana whenua, residents and the council planted eight young kahikatea beneath it.",
+  "how_to_recognise": "You can recognise it as the one old kahikatea of the reserve, with eight young ones planted beneath it in 2024. It stands in Huipūtea Reserve, on the edge of Ōtorohanga."
+ },
+ {
+  "id": "wgn_001",
+  "name": "Ratanui",
+  "species": "Northern Rata (Metrosideros robusta)",
+  "age_estimate": "roughly 500 to 1,000 years",
+  "age_min": 500,
+  "age_max": 1000,
+  "girth_cm": 1186,
+  "height_m": 43,
+  "location": {
+   "address": "Bushy Park Tarapuruhi, Kai Iwi, near Whanganui",
+   "latitude": -39.79829,
+   "longitude": 174.9279,
+   "neighbourhood": "Bushy Park Tarapuruhi"
+  },
+  "verified_sources": [
+   "https://www.whanganui.govt.nz/Services-and-Amenities/Parks-and-Reserves/Find-a-Park/Bushy-Park-Tarapuruhi",
+   "https://en.wikipedia.org/wiki/Bushy_Park_(New_Zealand)",
+   "https://rankers.co.nz/experiences/421-Bushy_Park_Tarapuruhi",
+   "https://www.nzherald.co.nz/whanganui-chronicle/news/springtime-at-whanganuis-bushy-park-tarapuruhi-sights-and-sounds-of-the-forest-with-tea-on-the-verandah/HIZ2AB7L5FDKTFDAB6DTAODK3I"
+  ],
+  "access": "Free, with a koha (donation) welcome. The forest sanctuary, about 25 minutes north of Whanganui, is open during daylight hours; pets are not allowed.",
+  "location_precision": "confirmed",
+  "curation_status": "ai_generated",
+  "place": "Whanganui (Bushy Park Tarapuruhi)",
+  "inat_ids": [
+   289771573,
+   144281308,
+   73882957,
+   367299102,
+   68541410
+  ],
+  "pin_source": {
+   "kind": "iNaturalist GPS fix",
+   "ref": "observation 289771573 (accuracy 4 m, large fluted trunk photo); 144281308 (1 m, 2022); 73882957 desc 'Giant rata Ratanui' (2021); 367299102 (13 m, 2026-06-01)",
+   "date": "2025-06-15"
+  },
+  "verify_notes": "Largest northern rata in the North Island (Wikipedia, rankers: 'largest known rata in New Zealand'; Whanganui council says largest rata in the southern hemisphere, a claim only they make). Height 43 m (Wikipedia and rankers 43.10 m); girth over 11 m (Wikipedia), 11.86 m with trunk diameter 3.77 m (rankers.co.nz, a listing site). Age: council 500-1,000 yr, Wikipedia about 1,000, Chronicle article a '500-year-old rata'; rankers says unknown. Rata probably germinated in the fork of a host tree (possibly rimu), roots enveloped and replaced it; base is a mass of coalesced roots (an iNaturalist note says it started as an epiphyte 3-4 m above present ground). Possums badly damaged it before the predator-exclusion fence. Bushy Park was bequeathed to Forest & Bird by farmer Frank Moore in 1962; run by a volunteer trust. Pin: iNaturalist fixes cluster at -39.7983,174.9279 (4 independent observations 2021-2026, 1-13 m, one named Ratanui in description). A separate 2021 fix (accuracy 20 m, 'on ratanui') lies about 170 m WNW at -39.79723,174.92642 and 2022 obs of 'Ratanui Track' at -39.7967,174.9286: the single 20 m fix is the outlier; tree looks huge and fluted in the 2025 photo. Alive: observations of the rata in forest here 2026-06-01. No OSM node found (Overpass blocked). Hours conflict: council daylight hours vs 8am-8pm. Pets not allowed. 3.4 km metalled tracks; Twin Ponga track wheelchair accessible. Tell-apart: other rata live on the same tracks (observations of other robusta nearby), the giant one is the one with the multi-metre buttressed trunk.",
+  "slug": "whanganui",
+  "new_place": true,
+  "story": "Ratanui is the largest known northern rātā in the North Island, 43 metres high and more than 11 metres round. It probably began as a seedling in the fork of another tree, perhaps a rimu, and sent roots down that wrapped its host and in the end replaced it. The base is a mass of those roots grown together. Possums damaged it badly before Bushy Park was fenced against predators. Estimates of its age run from 500 to 1,000 years.",
+  "how_to_recognise": "You can recognise it by the base, a mass of merged roots more than 11 metres round, the giant among several rātā along the tracks. It stands in the forest of Bushy Park Tarapuruhi.",
+  "best_time": {
+   "months": [
+    12
+   ],
+   "kind": "flowers",
+   "label": "December, when the northern rātā flowers red"
+  }
+ },
+ {
+  "id": "ong_001",
+  "name": "The Great Tōtara of A'Deane's Bush",
+  "species": "Tōtara (Podocarpus totara)",
+  "age_estimate": "said to be about 600 years",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 880,
+  "height_m": 33.7,
+  "location": {
+   "address": "A'Deanes Bush Scenic Reserve, Makaretu Road, near Ongaonga, Central Hawke's Bay",
+   "latitude": -39.9305784,
+   "longitude": 176.3008489,
+   "neighbourhood": "Ongaonga"
+  },
+  "verified_sources": [
+   "https://www.doc.govt.nz/parks-and-recreation/places-to-go/hawkes-bay/places/adeanes-bush-and-monckton-scenic-reserves/things-to-do/adeanes-bush-walk/",
+   "https://www.rankers.co.nz/experiences/10292-A_Deane_s_Bush_Walk",
+   "https://www.nzherald.co.nz/the-country/news/friends-of-adeanes-bush-celebrate-ten-years/BLDY72WOCXVRD2RDYLOX4SZZXM",
+   "https://www.nzherald.co.nz/hawkes-bay-today/news/author-philip-simpson-says-totara-a-unique-taonga/2CUMSVFECJK4NL7HOJZ5IPNOC4"
+  ],
+  "access": "Free. Signposted from SH50 along Makaretu Road; after 4.6 km an overgrown grass track on the right leads to a small parking area by a fence. The loop is about 1 km, 30 minutes in all.",
+  "location_precision": "confirmed",
+  "curation_status": "ai_generated",
+  "place": "Ongaonga, Central Hawke's Bay",
+  "inat_ids": [
+   412373842,
+   320601745,
+   258706387,
+   17485169
+  ],
+  "pin_source": {
+   "kind": "OpenStreetMap node",
+   "ref": "node at -39.9305784,176.3008489 (girth 8.8 m, height 33.7 m per OSM tags as given in brief); iNaturalist fixes within 15 m, e.g. 412373842",
+   "date": "2026-11-01"
+  },
+  "verify_notes": "DOC: about 34 m high, 'takes at least 7 people to encircle its trunk with their arms', the focal point of the track starting at the reserve entrance. DOC calls it a 'survivor' (via Hawke's Bay Today interview with Philip Simpson, author of Totara: A Natural and Cultural History; the 600-year age and 'enormous' come from the interviewer, not DOC or Simpson). Hawke's Bay Today: 34 m, 'one of the largest in the country'. Girth conflict: OSM 8.8 m; rankers.co.nz says girth 2.65 m (almost certainly a diameter; 2.65 m x pi = 8.3 m, consistent with OSM and with seven people hugging it). Height 33.7 m, clean bole 14.7 m (rankers). Age 600 yr is unsourced estimate; an iNaturalist note (2026-11-01) also says 600 yo (est). Alive: iNaturalist observation 2026-11-01. Reserve: 38.5-40 ha remnant of logged forest on a flat river terrace, mataI and kahikatea dominated; Friends of A'Deane's Bush (John and Jay Benton) restoring since 2007 with DOC; long-tailed bats, kereru, tui, reintroduced rifleman. Big totara 'kauriesque proportions' (rankers). Only one giant totara on the loop, near the centre of the reserve.",
+  "slug": "ongaonga",
+  "new_place": true,
+  "story": "It takes at least seven people to get their arms around this tōtara, says the Department of Conservation. It is about 34 metres high, and nearly 15 of those are bare trunk before the first branch. Its age is put at about 600 years. Around it stand some 40 hectares of forest the loggers left, looked after by volunteers since 2007, with long-tailed bats and a small native bird, the rifleman, that has been brought back.",
+  "how_to_recognise": "You can recognise it by a trunk that takes seven people to encircle, the only giant tōtara on the loop. It stands about halfway round, on the left fork."
+ },
+ {
+  "id": "npl_001",
+  "name": "The Ancient Pūriri of Brooklands",
+  "species": "Pūriri (Vitex lucens)",
+  "age_estimate": "said to be about 2,000 years",
+  "age_min": null,
+  "age_max": null,
+  "height_m": 23,
+  "location": {
+   "address": "Brooklands bush reserve, Pukekura Park, New Plymouth",
+   "latitude": -39.0715,
+   "longitude": 174.08568,
+   "neighbourhood": "Brooklands, New Plymouth"
+  },
+  "verified_sources": [
+   "https://www.npdc.govt.nz/council/news/2026/july/help-pukekura-park-s-puriri-branch-into-fame-vote-for-it-as-tree-of-the-year/",
+   "https://taranaki.co.nz/explore/listing/pukekura-park-and-brooklands",
+   "https://waateanews.com/?p=163687",
+   "https://www.rnz.co.nz/news/national/434109/watchdog-fears-for-ancient-new-plymouth-trees"
+  ],
+  "access": "Free. The park is open daily except Christmas Day from 8:30am to 4pm, and until 8pm during daylight saving. The free Brooklands Zoo is next door.",
+  "location_precision": "confirmed",
+  "curation_status": "ai_generated",
+  "place": "New Plymouth (Pukekura Park / Brooklands)",
+  "inat_ids": [
+   393746047,
+   393746497,
+   393746402,
+   337143174
+  ],
+  "pin_source": {
+   "kind": "iNaturalist GPS fix",
+   "ref": "observation 393746047 (description 'Roughly 2000 years old.') with 393746497 and 393746402 within 12 m; 337143174 accuracy 3 m at -39.07152,174.08575",
+   "date": "2026-08-21"
+  },
+  "verify_notes": "Alive: iNaturalist observations 2026-08-21, and NPDC/Notable Trees Trust named it one of six finalists in NZ Tree of the Year 2026 (voting to 8 July 2026). Age: about 2,000 years is repeated by Taranaki tourism, Waatea News and RNZ ('believed to be'), and a 1936 Papers Past article already says 2000; no dated measurement found. A separate voice in the RNZ article says trees in the upper Brooklands forest are 'probably a thousand years old or older'. Height about 23 m (NPDC 'at a glance'). No girth in any fetched source. Taranaki listing: largest pūriri in New Zealand. NPDC: size and natural hollows make it a memorable landmark; sprawling branches, large hollow cavities, still feeds native birds and insects. Brooklands bush reserve was handed to the New Plymouth Borough Council in 1934 and later became part of Pukekura Park. The Friends of Pukekura Park worry about foot traffic compacting roots in the Maranui gully (pukatea there, not this tree); council says no boardwalk planned. Pin is a GPS fix not an OSM node; observations do not state accuracy. Ginkgo not delivered (see leads). Tell-apart: the only giant hollow pūriri at the Brooklands bush, south of the main park; Brooklands Zoo is at the Brooklands Drive entrance.",
+  "slug": "new-plymouth",
+  "new_place": true,
+  "story": "People in New Plymouth have been saying that this pūriri is 2,000 years old since at least 1936, when a newspaper printed the figure. No measurement backs it up. The tree is about 23 metres high, with sprawling branches and a trunk full of large hollows, and it still feeds native birds and insects. In 2026 it was one of six finalists for New Zealand's Tree of the Year.",
+  "how_to_recognise": "You can recognise it by the large hollows in its trunk and its sprawling branches, the only giant pūriri here. It stands in the Brooklands bush reserve, at the Brooklands end of Pukekura Park."
+ },
+ {
+  "id": "hln_001",
+  "name": "The Blue Gum of Havelock North",
+  "species": "Tasmanian Blue Gum (Eucalyptus globulus)",
+  "age_estimate": "over a century",
+  "age_min": 100,
+  "age_max": null,
+  "girth_cm": 915,
+  "height_m": 37,
+  "location": {
+   "address": "St Columba's carpark beside the Village Green, Havelock North, Hastings",
+   "latitude": -39.6691825,
+   "longitude": 176.8795518,
+   "neighbourhood": "Havelock North Village Green"
+  },
+  "verified_sources": [
+   "https://www.hastingsdc.govt.nz/our-council/news/archive/article/329/the-gum-tree-is-not-going-anywhere",
+   "https://www.nzherald.co.nz/hawkes-bay-today/news/debate-continues-over-havelock-north-gum-tree/IUIN3NVQHR4MXY3UGQXJM2MTJ4/",
+   "https://www.wikidata.org/wiki/Q134587471"
+  ],
+  "access": "Free to see at any hour from the Village Green and the street. It stands in St Columba's car park; please stay off the ground above its roots.",
+  "location_precision": "confirmed",
+  "curation_status": "flagged",
+  "place": "Havelock North (Hastings)",
+  "inat_ids": [],
+  "pin_source": {
+   "kind": "OpenStreetMap node",
+   "ref": "node at -39.6691825,176.8795518 (girth 914.8 cm, 37 m per OSM tags as given in the brief); Wikidata Q134587471 coordinate -39.66911,176.879538 about 8 m away",
+   "date": "2026-12-15"
+  },
+  "verify_notes": "FLAGGED: no iNaturalist observation; alive evidence is a Wikimedia Commons photo taken 2024-07-02 (File 'Blue Gum tree in Havelock North Village Green.jpg') and Hastings District Council's 2017 note that its arborist checks it yearly and found it in very good health. NOT in Frimley Park as the brief assumed: Wikidata (Q134587471, 'Large blue gum tree in Havelock North Village Green') and the council place it in the St Columba's carpark, Havelock North Domain (now the Village Green); the OSM point is the same spot. Council 2017: 'much-loved tallest tree in Havelock North', believed over 100 years old, Tasmanian Blue Gum, health very good; dropping branches in dry weather is its way of conserving moisture. Size: OSM girth 914.8 cm, height 37 m; Wikidata height 37 m, built 1860 (year only, referenced to a page I did not open). Planting date conflict: Wikidata 1860; a local history blog says mid-1860s, planter unknown (a nurseryman Boswell Danvers sold blue gum saplings then); council only 'over 100 years'; no age derived. NZ Herald 9 Feb 2011: a substantial limb fell onto the church carpark on 1 January 2011; church (which then owned the tree) had applied the year before to lift its protection, council kept the listing after a public petition; independent arborist said keep it, manage carefully, council to take over maintenance. The one thing to tell a friend: the church tried to have it cut down and the town petitioned to save it. Hastings council article 329 is on a JS-heavy page; the text was read at char offset 100000.",
+  "slug": "havelock-north",
+  "new_place": true,
+  "story": "The church tried to have this tree's protection lifted, and the town signed a petition to keep it. St Columba's owned the blue gum then, and the council sided with the petition. On New Year's Day 2011 a large limb came down on the church car park, and the tree still stayed. It is the tallest in Havelock North, 37 metres high and about 9.1 metres round. Dropping branches in dry weather is how it saves water.",
+  "how_to_recognise": "You can recognise it as the tallest tree in Havelock North, 37 metres high and about 9.1 metres round. It stands in St Columba's car park, beside the Village Green."
+ },
+ {
+  "id": "wnk_001",
+  "name": "That Wānaka Tree",
+  "species": "Crack Willow (Salix fragilis)",
+  "age_estimate": "over 70 years",
+  "age_min": 70,
+  "age_max": null,
+  "location": {
+   "address": "Roys Bay lakefront, Lake Wānaka",
+   "latitude": -44.6985,
+   "longitude": 169.1175,
+   "neighbourhood": "Wānaka"
+  },
+  "place": "Wānaka",
+  "verified_sources": [
+   "https://en.wikipedia.org/wiki/That_W%C4%81naka_Tree",
+   "https://www.discoverwildlife.com/trees/wanaka-tree-new-zealand",
+   "https://www.odt.co.nz/regions/wanaka/attack-wanaka-willow-slammed"
+  ],
+  "access": "Free, from the public shore of Roys Bay in Wānaka. Keep your distance, do not climb it or stand on its roots, and take your rubbish with you.",
+  "location_precision": "confirmed",
+  "curation_status": "ai_generated",
+  "inat_ids": [
+   415804451,
+   414420794,
+   411493576
+  ],
+  "pin_source": {
+   "kind": "iNaturalist GPS fix",
+   "ref": "415804451 (accuracy 2 m) and 414420794 (2 m); OSM node -44.6983546,169.1175644 within ~15 m",
+   "date": "2026-11-16"
+  },
+  "verify_notes": "Crack willow growing alone in Lake Wānaka, said to have grown from a willow fence post planted over 70 years ago by Tim Scur (Discover Wildlife); Notable-trees-register wording not used (off limits). Name comes from Instagram hashtag #ThatWanakaTree; Dennis Radermacher's photo won the NZ Geographic photo of the year 2014 (Wikipedia, Discover Wildlife). Damage: 2017 a branch broke after tourists climbed it, signs followed; 18 March 2020 several limbs were sawn off overnight and left on the shore (ODT 2020-03-18, Wikipedia). Lake Wanaka Tourism GM James Helmore deplored the attack (ODT). Age figures conflict across articles (at least 70 y per Discover Wildlife; other press 77-80 y); no girth/height in fetched pages. What sets it apart: it is the only tree standing in the water there. Alive: 12 iNaturalist observations Oct 2025 to Nov 2026.",
+  "slug": "wanaka",
+  "new_place": true,
+  "story": "This willow is said to have started as a fence post. It went in more than 70 years ago, took root, and now stands alone in the water of Lake Wānaka. A picture of it won a New Zealand Geographic prize in 2014, and an Instagram hashtag gave it its name. A branch broke under climbing tourists in 2017, and one night in March 2020 somebody sawed off several limbs and left them on the shore.",
+  "how_to_recognise": "You can recognise it as the only tree standing in the water. It stands in the shallows of Roys Bay, just off the Wānaka lakefront.",
+  "best_time": {
+   "months": [
+    4,
+    5
+   ],
+   "kind": "autumn colour",
+   "label": "late April and early May, when the willow turns yellow"
+  }
+ },
+ {
+  "id": "plf_001",
+  "name": "The Big Tree of Peel Forest",
+  "species": "Tōtara (Podocarpus totara)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 940,
+  "location": {
+   "address": "Big Tree Walk, Peel Forest Park Scenic Reserve, from Te Wanahu Flat, Rangitata Gorge Road",
+   "latitude": -43.8936756,
+   "longitude": 171.2567872,
+   "neighbourhood": "Peel Forest, Canterbury"
+  },
+  "place": "Peel Forest",
+  "verified_sources": [
+   "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/peel-forest-park-scenic-reserve/things-to-do/big-tree-walk/",
+   "https://www.rankers.co.nz/experiences/2061-Big_Tree_Walk_Peel_Forest_Park"
+  ],
+  "access": "Free. From the Te Wanahu Flat car park it is 870 metres there and back, about 20 easy minutes; the first 100 metres suit an assisted wheelchair. Dogs are not allowed, and DOC lists any closures.",
+  "location_precision": "confirmed",
+  "curation_status": "flagged",
+  "inat_ids": [
+   385886138,
+   334924238,
+   266340520
+  ],
+  "pin_source": {
+   "kind": "OpenStreetMap node",
+   "ref": "-43.8936756,171.2567872; iNaturalist 334924238 (4 m) and 385886138 (14 m) within ~15 m",
+   "date": "2026-03-16"
+  },
+  "verify_notes": "DOC: the largest tree on the track is a lowland tōtara 'almost three metres across' (girth_cm 940 = 3 m diameter x pi, derived, not measured). DOC says some of the mataī, kahikatea and lowland tōtara along the track are thought to be about 1,000 years old: that is NOT stated for this tree, so no age given. Walk also passes remains of a bush tramway with wooden edging marking its width (DOC) and Agnes Mills Bush (Rankers). Start is signposted from the Te Wanahu carpark. Flagged only because DOC page does not show a live track status. Alive: iNaturalist fixes 2025-2026.",
+  "slug": "peel-forest",
+  "new_place": true,
+  "story": "The walk is called Big Tree Walk, and this is the tree. It is a tōtara almost three metres across, so more than nine metres round, and the largest on the track. Some of the old mataī, kahikatea and tōtara along the way are thought to be about 1,000 years old. The path also passes what is left of a bush tramway, with the wooden edging that still marks its width. The whole walk is 870 metres there and back.",
+  "how_to_recognise": "You can recognise it by a trunk almost three metres across, the thickest on the walk. It stands on the Big Tree Walk from Te Wanahu Flat in Peel Forest."
+ },
+ {
+  "id": "krm_001",
+  "name": "The Walking Tree",
+  "species": "Northern Rata (Metrosideros robusta)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Paddock beside Oparara Road near Karamea Cemetery, Karamea",
+   "latitude": -41.2484486,
+   "longitude": 172.1304213,
+   "neighbourhood": "Karamea, West Coast"
+  },
+  "place": "Karamea",
+  "verified_sources": [
+   "https://www.rnz.co.nz/news/top/518694/northern-rata-walks-away-with-victory-in-tree-of-the-year-competition",
+   "https://www.komoot.com/highlight/8182519"
+  ],
+  "access": "Look from Oparara Road or Karamea Cemetery. The tree stands on private farmland about 200 metres south-east of the cemetery, with no public access, so please stay out of the paddock.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "inat_ids": [
+   245023678
+  ],
+  "pin_source": {
+   "kind": "OpenStreetMap node",
+   "ref": "natural=tree node -41.2484486,172.1304213; iNaturalist 245023678 fix is 122 m accuracy so not a tight confirmation",
+   "date": "2024-09-30"
+  },
+  "verify_notes": "Winner of New Zealand Tree of the Year 2024, 42% of votes (RNZ, 5 June 2024). Twin-trunked northern rata whose roots split near the ground so it looks like it is striding across the paddock. Rata start as epiphytes high in a host tree and grow down; the host is long gone (possibly fell, or leaned against it). Land was cleared about 150 years ago for farming and the farming family left this tree standing (RNZ): lone survivor of the cleared forest. Age not documented anywhere fetched; species can live up to 1,000 years (RNZ), no figure for this tree. Height/girth: not in fetched sources (search summaries mention ~32 m, unverified, not recorded). Only evidence of alive: iNaturalist 2024-09-30 plus 2024 award. Access: private land, view from the road or cemetery only, no entry; komoot says parking near the cemetery or on Oparara Road. Photos best Dec-Feb when flowering (komoot). iNaturalist 257869103 (2025-01-08, 'Famous walking tree at Karamea') photographed it whole across the paddock from about 85 m, so it is clearly seen without entering.",
+  "slug": "karamea",
+  "new_place": true,
+  "story": "It seems to stride across a field, and in 2024 New Zealand voted it Tree of the Year with 42 per cent of the votes. It is a northern rātā, a species that often starts life high in another tree and sends its roots down to the soil. The tree that carried this one is long gone, and the roots are its legs. The forest was cleared for farming about 150 years ago, and this one was left standing.",
+  "how_to_recognise": "You can recognise it by the two leg-like trunks that make it seem to walk across the paddock, alone in open farmland. It stands about 200 metres south-east of Karamea Cemetery.",
+  "best_time": {
+   "months": [
+    12,
+    1,
+    2
+   ],
+   "kind": "flowers",
+   "label": "December to February, when the northern rātā flowers red"
+  }
+ },
+ {
+  "id": "krm_002",
+  "name": "The Big Rimu of Karamea",
+  "species": "Rimu (Dacrydium cupressinum)",
+  "age_estimate": "perhaps 1,000 years",
+  "age_min": 900,
+  "age_max": 1100,
+  "girth_cm": 628,
+  "height_m": 36,
+  "location": {
+   "address": "End of the Big Rimu Walk, Umere Road, Karamea",
+   "latitude": -41.2507797,
+   "longitude": 172.1811163,
+   "neighbourhood": "Karamea, West Coast"
+  },
+  "place": "Karamea",
+  "verified_sources": [
+   "https://doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/kahurangi-national-park/things-to-do/tracks/big-rimu-walk",
+   "https://www.rankers.co.nz/experiences/10379-Big_Rimu_Track_Karamea"
+  ],
+  "access": "Free. The track starts on Umere Road, 7 to 8 km east of Karamea, with the last kilometre unsealed; allow an hour for the easy 2.2 km return. Motorhomes cannot get there and it is not suitable for wheelchairs. Check DOC for closures.",
+  "location_precision": "confirmed",
+  "curation_status": "flagged",
+  "inat_ids": [
+   200315560,
+   145404874
+  ],
+  "pin_source": {
+   "kind": "OpenStreetMap node",
+   "ref": "-41.2507797,172.1811163; iNaturalist 200315560 (2024-02-17) ~13 m away",
+   "date": "2024-02-17"
+  },
+  "verify_notes": "DOC: 36 m high, 2 m in diameter (girth_cm 628 derived as diameter x pi), perhaps 1,000 years old; it survived being felled by loggers in the 1940s (DOC). Rankers repeats: about 1,000 years, roughly 36 m, 2 m diameter (not independent, likely copies DOC). The walk ends at the tree; interpretation signs on forest plants. Flagged: last observation Feb 2024 and no live track status seen. Distance 7 km (Rankers) vs 8 km (DOC) from Karamea.",
+  "slug": "karamea",
+  "new_place": true,
+  "story": "Loggers worked this forest in the 1940s and left this rimu standing. It is 36 metres high and about two metres across, and the Department of Conservation thinks it may be 1,000 years old. The walk to it is 2.2 kilometres there and back, climbing gently through the forest with signs about the plants, and it ends at the tree. It lies in Kahurangi National Park, seven or eight kilometres east of Karamea.",
+  "how_to_recognise": "You can recognise it by its height, 36 metres on a trunk about two metres across. It stands at the very end of the Big Rimu Walk from Umere Road."
+ },
+ {
+  "id": "dnd_001",
+  "name": "The Royal Oak of Dunedin",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 160 years",
+  "age_min": 155,
+  "age_max": 165,
+  "location": {
+   "address": "Near the entrance, Dunedin Botanic Garden, North Dunedin",
+   "latitude": -45.8557275,
+   "longitude": 170.5193755,
+   "neighbourhood": "North Dunedin"
+  },
+  "place": "Dunedin",
+  "verified_sources": [
+   "https://www.odt.co.nz/life-and-style/the-mix/putting-down-some-roots-vp5qeem4",
+   "https://www.odt.co.nz/news/dunedin/botanic-garden-marks-150th",
+   "https://readtheplaque.com/plaque/royal-oak-dunedin"
+  ],
+  "access": "It stands near the entrance of Dunedin Botanic Garden, a public garden. Check the opening hours with the city council.",
+  "location_precision": "confirmed",
+  "curation_status": "flagged",
+  "inat_ids": [
+   405378356,
+   190476095
+  ],
+  "pin_source": {
+   "kind": "OpenStreetMap node",
+   "ref": "-45.8557275,170.5193755; iNaturalist 405378356 (4 m) ~12 m away",
+   "date": "2025-12-10"
+  },
+  "verify_notes": "Two oaks planted 30 June 1863 by Otago Superintendent John Hyde Harris to mark the marriage of the Prince of Wales and Princess Alexandra; the planting was the garden's first public event, taken as its founding (ODT 'Putting down some roots'). Plaque text says 10 March 1863 wedding (readtheplaque). Sources give the day variously (30 June vs June 10). The first garden site was flood-prone (now Otago University land); the garden moved to North Dunedin in 1869; the other royal oak was swept away and this one was transplanted as a sapling (ODT; ODT 150th piece says the surviving oak moved with the garden). Hyde Harris hoped they would be known as 'The Royal Oaks'. Canopy about 23 m (ODT); no girth in fetched sources. Interpretive sign at its base from the 150th anniversary (2013). Age derived from planting date 1863 (+163 years); it was a transplanted sapling, so true age may be a few years more. Alive: iNaturalist Dec 2025. Flagged for access source only.",
+  "slug": "dunedin",
+  "new_place": true,
+  "story": "Two oaks were planted in Dunedin in June 1863 to mark the marriage of the Prince of Wales and Princess Alexandra, and the planting was the first public event of the city's botanic garden. The ground flooded, and one of the two was swept away. When the garden moved to North Dunedin in 1869, the survivor moved with it as a sapling. It now stands near the entrance with a crown about 23 metres wide.",
+  "how_to_recognise": "You can recognise it by the sign at its base, put up for the garden's 150th anniversary, and a crown about 23 metres wide. It stands near the entrance of the Dunedin Botanic Garden.",
+  "best_time": {
+   "months": [
+    4,
+    5
+   ],
+   "kind": "autumn colour",
+   "label": "April and May, when the oak turns gold"
+  }
+ },
+ {
+  "id": "dnd_002",
+  "age_estimate": "not documented; the stand goes back to gums planted about 1870",
+  "age_min": null,
+  "age_max": null,
+  "curation_status": "flagged",
+  "name": "The Tallest Tree in New Zealand",
+  "species": "Mountain Ash (Eucalyptus regnans)",
+  "place": "Dunedin",
+  "height_m": 80.5,
+  "location": {
+   "address": "Saddleback Valley Track, Orokonui Ecosanctuary, 600 Blueskin Road, near Dunedin",
+   "latitude": -45.757149,
+   "longitude": 170.593864,
+   "neighbourhood": "Orokonui Ecosanctuary"
+  },
+  "verified_sources": [
+   "https://www.odt.co.nz/news/dunedin/new-tallest-tree-titleholder (Otago Daily Times, by the ecosanctuary's general manager, 2012)",
+   "The sign at the tree, photographed in https://www.inaturalist.org/observations/2449275"
+  ],
+  "access": "Inside Orokonui Ecosanctuary, which charges entry and closes on some weekdays, so check its site first. Allow two to three hours return on the Saddleback Valley Track from the visitor centre.",
+  "paid_entry": true,
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "iNaturalist GPS fix",
+   "ref": "2449275, no stated accuracy",
+   "date": "2015-12-04"
+  },
+  "inat_ids": [
+   2449275
+  ],
+  "verify_notes": "ODT 2012: 80.5 m, the only tree in New Zealand above 80 m, measured with survey lasers by two surveyors from Washington State. Original gums planted about 1870, probably as a boundary line; fire in 1907 swept the lower valley and the trees seeded prolifically on the burnt ground, about 2.4 ha, so this tree may be one of the seedlings, no source says which. The earlier record holder next to it, the Frank Pepers tree, measured 69.1 m in 1982 and 77 m when an arborist climbed it in 2004; its first branch is 41 m up. Sign at the tree: 'The Tallest Tree in New Zealand', more than 80 m, may live another 100 years and could grow as tall as 120 m, the second tallest species in the world after the coast redwood; a native of Australia. The tallest native species is the kahikatea. Latest measurement we could read is from 2012, say so. Track description is from 2012 too. Age: keep to 'the stand goes back to gums planted about 1870'.",
+  "slug": "dunedin",
+  "new_place": true,
+  "story": "In 2012 surveyors with lasers measured this mountain ash at 80.5 metres, the only tree in New Zealand above 80. It is an Australian, of the second tallest species in the world after the coast redwood. The stand goes back to gums planted about 1870, probably along a boundary. A fire in 1907 swept the valley and they seeded thickly on the burnt ground. Its neighbour, the Frank Pepers tree, held the record before it.",
+  "how_to_recognise": "You can recognise it by the sign at its foot, \"The Tallest Tree in New Zealand\". It stands on the Saddleback Valley Track in Orokonui Ecosanctuary, next to the Frank Pepers tree, the earlier record holder."
+ }
+]

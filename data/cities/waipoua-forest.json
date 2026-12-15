@@ -5,8 +5,8 @@
   "intro": "Waipoua Forest on the west coast of Northland is what survived the kauri trade, which took nearly every large tree of the species in the country during the nineteenth century. Two of the biggest kauri alive stand four kilometres apart here, each at the end of a short walk from State Highway 12: Tāne Mahuta, the tallest, and Te Matua Ngahere, the thickest. The forest is under active protection against kauri dieback, so every walk begins at a shoe-cleaning station and stays on raised boardwalk the whole way.",
   "meta_description": "Waipoua Forest in Northland holds Tāne Mahuta and Te Matua Ngahere, the two largest living kauri, each a short boardwalk off State Highway 12.",
   "question_meta": "Te Matua Ngahere in Waipoua Forest is reckoned the oldest at over 2,000 years, with Tāne Mahuta estimated at 1,250 to 2,500 years.",
-  "question_answer": "The oldest tree in Waipoua Forest is Te Matua Ngahere, which the Department of Conservation estimates at over 2,000 years, ahead of its more famous neighbour Tāne Mahuta at somewhere between 1,250 and 2,500. Neither number is measured: coring a living kauri is not an option, so every figure here is an estimate, and the published spread for Te Matua Ngahere alone runs from 1,200 to 4,000 years.\n\nThey are different trees to stand in front of. Tāne Mahuta is the size claim, 45.2 metres tall and 15.44 metres round by Dr Robert Van Pelt's 2002 measurement, the largest living kauri known, reached by a 166 metre boardwalk. Te Matua Ngahere is shorter at 29.9 metres and thicker at 16.41 metres round, a barrel of a trunk at the end of a 730 metre walk from a different car park four kilometres down the road.\n\nA third named group, the Four Sisters, leaves that same car park and is currently closed. Kauri dieback is a soil-borne disease with no cure, it has been found in this forest, and closing tracks is one of the few things that slows it. It is also why both open walks have wash stations at the entrance and decking the whole way to the tree.",
-  "question_context": "Both walks leave State Highway 12 and both are free. The Tāne Mahuta boardwalk is 166 metres, about five minutes each way, flat and usable with a wheelchair or a buggy, open 9am to 3pm. Te Matua Ngahere is 730 metres and around twenty minutes each way from the Kauri Walks car park, open 9am to 4pm, ending at a platform about ten metres from the trunk. The two car parks are four kilometres apart, so you drive between them, roughly three minutes, rather than walking through the forest.\n\nClean your shoes at the station at each entrance and stay on the boardwalk the whole way. Kauri roots run wide and shallow just under the leaf litter, and dieback spreads in the soil on footwear. The Four Sisters walk from the Kauri Walks car park is closed for the same reason. The Tāne Mahuta track reopened in December 2024 with a new boardwalk, bridge and platform, blessed at dawn by Te Roroa, the tree's guardians. There is no public transport out here: the forest is reached by car, about an hour north of Dargaville.",
+  "question_answer": "The oldest tree in Waipoua Forest is Te Matua Ngahere, which the Department of Conservation estimates at over 2,000 years, ahead of its more famous neighbour Tāne Mahuta at somewhere between 1,250 and 2,500. Neither number is measured: coring a living kauri is not an option, so every figure here is an estimate, and the published spread for Te Matua Ngahere alone runs from 1,200 to 4,000 years.\n\nThey are different trees to stand in front of. Tāne Mahuta is the size claim, 45.2 metres tall and 15.44 metres round by Dr Robert Van Pelt's 2002 measurement, the largest living kauri known, reached by a 166 metre boardwalk. Te Matua Ngahere is shorter at 29.9 metres and thicker at 16.41 metres round, a barrel of a trunk at the end of a 725 metre walk from a different car park four kilometres down the road.\n\nA third walk, to the group called the Four Sisters, leaves that same car park. It had been closed since 2019 and reopened on 30 November 2026, when the whole site was renamed Rākau Rangatira, \"Chiefly Trees\". Kauri dieback is a soil-borne disease with no cure, it has been found in this forest, and it is why the walks have wash stations at the entrance and decking the whole way to the tree.",
+  "question_context": "Both walks leave State Highway 12 and both are free. The Tāne Mahuta boardwalk is 166 metres, about five minutes each way, flat and usable with a wheelchair or a buggy, open 9am to 3pm. Te Matua Ngahere is 725 metres and about fifteen minutes each way from the Rākau Rangatira car park, also known as Kauri Walks, open 9am to 4pm, on a step-free boardwalk that ends at a viewing platform. The two car parks are four kilometres apart, so you drive between them, roughly three minutes, rather than walking through the forest.\n\nClean your shoes at the station at each entrance and stay on the boardwalk the whole way. Kauri roots run wide and shallow just under the leaf litter, and dieback spreads in the soil on footwear. The Four Sisters walk from the Rākau Rangatira car park, closed for that reason from 2019, is open again. The Tāne Mahuta track reopened in December 2024 with a new boardwalk, bridge and platform, blessed at dawn by Te Roroa, the tree's guardians. There is no public transport out here: the forest is reached by car, about an hour north of Dargaville.",
   "faq": [
     {
       "q": "Which tree in Waipoua Forest is the oldest?",
@@ -22,7 +22,7 @@
     },
     {
       "q": "What are the cleaning stations for, and is the Four Sisters walk open?",
-      "a": "They stop kauri dieback, a soil-borne disease with no cure that travels on footwear. Scrub on the way in and stay on the decking. The Four Sisters walk, from the same car park as Te Matua Ngahere, is closed for the same reason."
+      "a": "They stop kauri dieback, a soil-borne disease with no cure that travels on footwear. Scrub on the way in and stay on the decking. The Four Sisters walk, from the same car park as Te Matua Ngahere, reopened on 30 November 2026 and is open daily from 9am to 4pm."
     }
   ],
   "oldest_tree_id": "wai_001",
@@ -135,14 +135,14 @@
         "longitude": 173.52861,
         "neighbourhood": "Waipoua Forest, about 4 km / 3 minutes' drive south of the Tane Mahuta car park"
       },
-      "story": "In July 2007 a storm brought down a tree that had been growing on top of this one. A rātā had established itself as an epiphyte in the crown of Te Matua Ngahere, and when it went it took the kauri's central leader and several branches with it. The New Zealand Herald ran the story as Storm takes heart of forest king, and foresters reckoned it had shortened the tree's life by a few hundred years. It is still standing and still draws roughly 50,000 people a year.\n\nThe name means Father of the Forest, and the shape is the point. It is not tall: 29.9 metres against Tāne Mahuta's 45. But the trunk measures 16.41 metres round, thicker than any other tree in New Zealand, a barrel that stops rather than tapers. Those figures come from a 1971 Forest Service survey and the Department of Conservation still prints them, which makes them the best anyone has, not the newest.\n\nIts age is out of reach. DOC says over 2,000 years; other published estimates run from 1,200 to 4,000, and no one is going to core a living kauri to find out.\n\nThe walk is 730 metres from the Kauri Walks car park, about twenty minutes, ending at a platform ten metres short of the trunk. The Four Sisters walk leaves the same car park and is closed to keep dieback out. Tāne Mahuta is four kilometres up the road, a three-minute drive rather than a forest path.",
+      "story": "In July 2007 a storm brought down a tree that had been growing on top of this one. A rātā had established itself as an epiphyte in the crown of Te Matua Ngahere, and when it went it took the kauri's central leader and several branches with it. The New Zealand Herald ran the story as Storm takes heart of forest king, and foresters reckoned it had shortened the tree's life by a few hundred years. It is still standing and still draws roughly 50,000 people a year.\n\nThe name means Father of the Forest, and the shape is the point. It is not tall: 29.9 metres against Tāne Mahuta's 45. But the trunk measures 16.41 metres round, thicker than any other tree in New Zealand, a barrel that stops rather than tapers. Those figures come from a 1971 Forest Service survey and the Department of Conservation still prints them, which makes them the best anyone has, not the newest.\n\nIts age is out of reach. DOC says over 2,000 years; other published estimates run from 1,200 to 4,000, and no one is going to core a living kauri to find out.\n\nThe walk is 725 metres from the Rākau Rangatira car park, about fifteen minutes on a step-free boardwalk, ending at a viewing platform at the base of the tree. The Four Sisters walk leaves the same car park. Tāne Mahuta is four kilometres up the road, a three-minute drive rather than a forest path.",
       "verified_sources": [
         "https://en.wikipedia.org/wiki/Te_Matua_Ngahere",
         "https://www.doc.govt.nz/parks-and-recreation/places-to-go/northland/places/waipoua-forest/things-to-do/te-matua-ngahere-walk/",
         "https://www.treeregister.nz/tree/view/802"
       ],
-      "access": "Free. A 730 m, roughly 20-minute walk on a well-maintained, partly boardwalked track from the Kauri Walks car park off SH12, open 9am-4pm daily. Ends at a viewing platform about 10 m from the trunk; visitors must stay on the track and use the mandatory boot-cleaning wash stations to protect the tree from kauri dieback disease.",
-      "transport": "No public transport; reached by car on SH12, about 61 km from Dargaville and 21 km from Omapere. Shares the same car park area as the Four Sisters and Yakas Kauri walks, though those two are currently closed (see fam blocked note).",
+      "access": "Free. A 725 m step-free boardwalk, about 15 minutes one way, from the Rākau Rangatira (Kauri Walks) car park off SH12, open 9am-4pm daily. Ends at a viewing platform at the base of the tree; visitors must stay on the boardwalk and use the mandatory boot-cleaning wash stations to protect the tree from kauri dieback disease.",
+      "transport": "No public transport; reached by car on SH12, about 61 km from Dargaville and 21 km from Omapere. Shares its car park with the Four Sisters walk.",
       "photo": {
         "url": "https://ancienttrees.app/photos/wai_002-te-matua-ngahere-ba2053f1.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
@@ -223,6 +223,48 @@
           "note": "Photographed by a reader and sent through the app (2025-09-12); a viewing pass approved it on 2026-11-21: Viewed 2026-11-21: the tree's own track sign, 'Te Matua Ngahere, 2nd largest kauri, 15 mins', at the start of the walk; a sign of the tree goes in the gallery (Hidde, 2026-11-15). Species seen: no trunk in frame; the sign names the tree as a kauri. Fits the description: the start of the Te Matua Ngahere walk the recognition line names.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
         }
       ]
+    },
+    {
+      "id": "wai_003",
+      "name": "The Four Sisters",
+      "species": "Kauri (Agathis australis)",
+      "age_estimate": "not documented",
+      "location": {
+        "address": "Rākau Rangatira (Kauri Walks), Waipoua Forest, State Highway 12",
+        "latitude": -35.6085464,
+        "longitude": 173.5327127,
+        "neighbourhood": "Waipoua Forest"
+      },
+      "story": "For seven years nobody could walk to these four kauri. The track closed in 2019 against kauri dieback, a disease that spreads in soil, and reopened on 30 November 2026 after a karakia at dawn. The walk is now part of Rākau Rangatira, \"Chiefly Trees\", a name gifted by Te Roroa, the people of this forest. The Four Sisters stand extremely close together, on the same boardwalk loop as Te Matua Ngahere, the thickest kauri trunk known.",
+      "how_to_recognise": "You can recognise it by the four kauri trunks standing close together, where Te Matua Ngahere is one huge trunk on its own. It stands on the Four Sisters track, 15 minutes by boardwalk from the Rākau Rangatira car park.",
+      "verified_sources": [
+        "https://www.doc.govt.nz/parks-and-recreation/places-to-go/northland/places/waipoua-forest/things-to-do/rakau-rangatira-walk/",
+        "https://www.doc.govt.nz/news/media-releases/2026-media-releases/new-$8m-boardwalk-experience-opens-in-waipoua-forest/",
+        "https://www.doc.govt.nz/news/media-releases/2026-media-releases/waipoua-forest-embarks-on-bold-kauri-walks-expansion-to-enhance-visitor-experience-and-protect-trees/",
+        "https://www.rnz.co.nz/news/regions/2930417/waipoua-forest-s-living-taonga-accessible-again-as-8m-boardwalk-opens"
+      ],
+      "access": "Free, open daily from 9am to 4pm; the car park and gate are locked outside those hours and can close in bad weather, so check DOC alerts. The Four Sisters track is a step-free boardwalk of 730 metres, 15 minutes one way. Clean your shoes at the station and stay on the boardwalk.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "OpenStreetMap node",
+        "ref": "554793283; iNaturalist 18992120 stands 8 m away (9 m accuracy)",
+        "date": "2018-12-12"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "WHAT IT IS: a cluster of four kauri growing extremely close together, trunks rising from one large mound (DOC description as relayed in search summary; Wikipedia: 'a cluster of four trees growing close together' near Te Matua Ngahere; no girths or ages for them on any fetched page). ACCESS CHANGED: closed since 2019 for kauri dieback (DOC March 2026 release, fetched: 'The Four Sisters has been closed since 2019'). The Kauri Walks, including Te Matua Ngahere, closed March 2026 for an eight-month upgrade (RNZ, fetched). Reopened Monday 30 November 2026 after a dawn karakia as 'Rākau Rangatira' ('Chiefly Trees', name gifted by Te Roroa; DOC/Te Roroa partnership, $8m, contractor Keir Projects). Te Roroa Kauri Ambassadors welcome visitors. WHAT CHANGED (DOC track page, fetched): new elevated, smooth, step-free boardwalk at least 1.7 m wide, charcoal-grey with white edge markings, mostly no handrails, rest areas with benches, pushchair friendly. Also opens previously closed wetlands and rare heathland. Loop is 1.5 km per DOC release and RNZ; the DOC track page itself says 'Rākau Rangatira Loop: 2 km return, 45 min' (conflict, record both). DOC track page: Te Matua Ngahere track 725 m one way, 15 min, ends at a viewing platform at the base of the tree; Four Sisters track 730 m one way, 15 min, can be returned the same way or continued as part of the loop. Hours 9am-4pm daily (DOC page and RNZ 'currently 9am-4pm'). The DOC release says hours are 'designated' and does not state them. Rules: stay on boardwalk, clean footwear, use toilets at Tāne Mahuta, leave food and rubbish in the car. TE MATUA NGAHERE (we publish 730 m, 20 min, 9 to 4): 730 m belongs to the Four Sisters track now; Te Matua is 725 m, 15 min, one way. Time 20 min (Wikipedia) is now 15 min per DOC. Hours 9 to 4 unchanged. Our text should add that it is a boardwalk with viewing platform, step-free, and the Four Sisters are now reachable again. Size per DOC release: girth 16.41 m, height 29.9 m, trunk height 10.21 m, volume 208.1 m3, over 2,000 years (estimate; Wikipedia gives 1,200 to 4,000, measurements from 1971), found in 1928 by Nicholas Yakas. PIN: OpenStreetMap node only; no iNaturalist fix within 30 m (nearest fixes 150 to 250 m away, e.g. 332806911 acc 4 at -35.60949,173.53403, so the node may be on the loop rather than at the trees). Recent observations in the area (2026-02-17) show it is visited and the forest alive. Pin to be treated as approximate. Distinguish from neighbours: Te Matua Ngahere is the single huge trunk about 350 m west-northwest; Four Sisters is the four-stem group.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Four_Sisters_kauri_tree_trunks.jpg",
+        "license": "Public domain",
+        "attribution": "Pseudopanax at English Wikipedia, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Four_Sisters_kauri_tree_trunks.jpg",
+        "status": "approved",
+        "width": 3264,
+        "height": 4500,
+        "taken_month": 1,
+        "taken_month_basis": "the file page date, 2018-01-19"
+      }
     }
   ]
 }

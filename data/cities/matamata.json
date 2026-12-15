@@ -1,0 +1,65 @@
+{
+  "city": "Matamata",
+  "country": "New Zealand",
+  "status": "needs_curation",
+  "intro": "Matamata is a farming town in the Waikato, and its most famous tree stands on a film set. The Party Tree is a living Monterey pine beside a lake on the Alexander family's sheep farm, now the Hobbiton Movie Set. Location scouts picked the farm after searching from the air in 1998. You see the tree on a guided tour, which is the only way in.",
+  "meta_description": "The Party Tree at Hobbiton, near Matamata, is a living Monterey pine that was on the farm before the film scouts came. It is seen on a guided tour.",
+  "hero_tree_id": "mmt_001",
+  "oldest_tree_id": "mmt_001",
+  "question_meta": "Matamata's most famous tree is the Party Tree at Hobbiton, a living Monterey pine beside the lake. You can see it only on a paid guided tour.",
+  "question_answer": "The most famous tree near Matamata is the Party Tree, a living Monterey pine beside the lake at the Hobbiton Movie Set. The set is at 501 Buckland Road, Hinuera, and the only way to the tree is a paid guided tour.",
+  "question_context": "The pine was on the farm before the film was, and the set grew up around it. Monterey pine comes from California and is now planted across New Zealand for timber and shelter.\n\nThe set has a second well-known tree, the oak above Bag End, which is a prop. A real oak was cut down near Matamata, rebuilt on the hill and given artificial leaves, 26 tonnes of it in all. The one that is alive is the pine by the water. Book ahead, since the set can only be seen on a tour.\n\nLocation scouts found this pine beside a lake on a sheep farm near Matamata, after a search from the air in 1998. The farm was the Alexander family's, 1,250 acres of it, and it became Hobbiton. The pine became the Party Tree. It is a Monterey pine, a Californian species, and it is a living one. The oak above Bag End is not, since it was built for the films out of a felled tree and artificial leaves.",
+  "faq": [
+    {
+      "q": "Is the Party Tree at Hobbiton real?",
+      "a": "Yes. It is a living Monterey pine that stood on the farm before the set was built. The oak above Bag End is the artificial one."
+    },
+    {
+      "q": "Can you see the Party Tree without a tour?",
+      "a": "No. It stands inside the Hobbiton Movie Set, and you can reach it only on a paid guided tour."
+    }
+  ],
+  "trees": [
+    {
+      "id": "mmt_001",
+      "name": "The Party Tree",
+      "species": "Monterey Pine (Pinus radiata)",
+      "age_estimate": "not documented",
+      "location": {
+        "address": "Hobbiton Movie Set, 501 Buckland Road, Hinuera, Matamata",
+        "latitude": -37.8580645,
+        "longitude": 175.6808736,
+        "neighbourhood": "Hinuera, Matamata"
+      },
+      "story": "Location scouts found this pine beside a lake on a sheep farm near Matamata, after a search from the air in 1998. The farm was the Alexander family's, 1,250 acres of it, and it became Hobbiton. The pine became the Party Tree. It is a Monterey pine, a Californian species, and it is a living one. The oak above Bag End is not, since it was built for the films out of a felled tree and artificial leaves.",
+      "how_to_recognise": "You can recognise it as the big living pine beside the lake, where the oak above Bag End is a prop. It stands on the Hobbiton Movie Set, near Matamata.",
+      "verified_sources": [
+        "https://www.hobbitontours.com/en/our-story/",
+        "https://en.wikipedia.org/wiki/Hobbiton_Movie_Set"
+      ],
+      "access": "Only on a paid guided tour of the Hobbiton Movie Set, 501 Buckland Road, Hinuera. Check tour times and prices with Hobbiton before you travel.",
+      "paid_entry": true,
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "OpenStreetMap node",
+        "ref": "natural=tree node; iNaturalist 143000984 ('The Party Tree', accuracy 4 m) about 14 m away; fixes up to 2026-11-01",
+        "date": "2026-11-01"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "FLAGGED: access terms unverified, no size or age source. Hobbiton's own story page says scouts found a 'magnificent pine tree' beside a lake that 'would later become known' as the Party Tree on the Alexander family's 1,250-acre sheep farm, picked after a 1998 aerial search. Do not confuse with the 26-tonne artificial oak above Bag End (Wikipedia: cut down near Matamata and rebuilt with artificial leaves), which is a prop. Species Pinus radiata comes from iNaturalist identification (open observations 2022 to 2026, alive); an observer notes 'might be natural, might have been planted'. Search summaries gave conflicting stories of the tree's fate (a fake replacement tree for The Hobbit; unconfirmed). Check on the pin whether the tour's Party Tree is the real pine before publishing. SESSION 2026-12-15: four iNaturalist observers between 2022 and 2026-11-01 recorded a living Monterey pine at this spot, two of them naming it the Party Tree; the photograph was viewed. Published.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245231760/large.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "Richard Littauer, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/143000984",
+        "status": "approved",
+        "width": 1024,
+        "height": 768,
+        "taken_month": 11,
+        "taken_month_basis": "the observation's date, 2022-11-23"
+      }
+    }
+  ]
+}
