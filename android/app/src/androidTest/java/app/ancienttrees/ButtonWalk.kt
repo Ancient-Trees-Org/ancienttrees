@@ -311,7 +311,12 @@ class ButtonWalk {
         }.getOrDefault(emptyList()).let { nodes ->
             runCatching {
                 onMain {
-                    nodes.filter { SemanticsProperties.Disabled !in it.config && it.boundsInRoot.width > 0f }
+                    // ONLY WHAT IS ON THE PAGE (2026-12-15): a lazy list makes its next row
+                    // before it is scrolled to, and such a tile stands in this tree at 0,0 with
+                    // its full size, placed nowhere. Discover's "More trees near you" in Cadiz
+                    // read as a dead tree-card most nights since 12-08; the tap fell on the
+                    // white beside another card. android.yml's walk on 320 dp showed the box.
+                    nodes.filter { SemanticsProperties.Disabled !in it.config && it.boundsInRoot.width > 0f && it.layoutInfo.isPlaced }
                         .map { target(it) to it.boundsInWindow }
                 }
             }.getOrDefault(emptyList())
@@ -443,7 +448,7 @@ class ButtonWalk {
             frame("before")
             tapAt(at)
             if (settled() == before) {
-                dead.add(t.key)
+                dead.add("${t.key} (${t.label.take(40)}) at ${at.center.x.toInt()},${at.center.y.toInt()}")
                 // WHERE IT TAPPED AND WHAT LAY THERE (2026-12-14): a dead tap on CI's
                 // small phone said only its name; this says what took the finger.
                 android.util.Log.w("ButtonWalk", "$name dead ${t.key} at ${at.center} | roots ${roots().size} | " + underFinger(at.center))
