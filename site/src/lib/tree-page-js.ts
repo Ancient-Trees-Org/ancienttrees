@@ -175,7 +175,10 @@ if (pick) {
 }
 
 // Show us where it is.
-var pinDlg = document.querySelector('.pin-dlg');
+// Not Edit tree's own pin dialog (#et-pin, also .pin-dlg for its look), which
+// stands earlier on the page: picking it sent "undefined (undefined)", 0 m
+// (report 1000207, 2026-12-15).
+var pinDlg = document.querySelector('.pin-dlg:not(.et-pin)');
 var pinMap = null;
 function session() {
   // The one answer, verified with the server (collection-js), when it is on the page.
