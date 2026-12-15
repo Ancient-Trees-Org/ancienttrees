@@ -2346,7 +2346,7 @@ SPIKE_ONLY = ("iPhone deletions",)
 # of day_by_day_section() belongs to one; a new row left out of all four shows
 # under "Other" until it is placed.
 DAY_GROUPS = (
-    ("Arriving", ("Visitors", "iPhone downloads", "Android first opens", "iPhone deletions",
+    ("Arriving", ("Visitors", "Google clicks", "Bing clicks", "iPhone downloads", "Android first opens", "iPhone deletions",
                   "New accounts")),
     ("Using", ("iPhone app phones", "Android app phones", "Trees opened in the app", "Saves", "Trees collected")),
     ("Giving", ("New trees added", "Website photos", "iPhone photos", "Android photos", "Tree notes",
@@ -2446,6 +2446,45 @@ def feedback_kind(why, page=None):
     return "Correction on a tree"
 
 
+# This run's own Google and Bing tables (build_entry); None on the Mac, where
+# the digest page reads them from the newest entry in DATA.md.
+SEARCH_TEXT = None
+
+
+def search_clicks(days, text=None):
+    """{"Google clicks": ({day: clicks}, days not reported), "Bing clicks": ...}
+    read from the digest's two search tables (Hidde, 2026-12-15: "maybe add bing
+    and google clicks to arriving"). Read, not fetched again: the numbers are
+    then the ones further down the page, Google gets no second visit, and the
+    Mac has no Bing key. A day after the last one a source reports is not
+    reported yet, which is a dash and never a zero."""
+    if text is None:
+        text = SEARCH_TEXT
+    if text is None:
+        with open(os.path.join(ROOT, "DATA.md"), encoding="utf-8") as fh:
+            text = re.split(r"^## ", fh.read(), maxsplit=2, flags=re.M)[1]
+    short = {d[5:]: d for d in days}
+    out = {}
+    for name, head, col in (("Google clicks", "Google, the last 10 days", 0),
+                            ("Bing clicks", "**What Bing shows and sends**", 1)):
+        at = text.find(head)
+        if at < 0:
+            continue
+        got, started = {}, False
+        for line in text[at:].splitlines()[1:]:
+            if not line.startswith("|"):
+                if started:
+                    break
+                continue
+            started = True
+            m = re.match(r"\| (\d\d-\d\d)(?: \*partial\*)? \| (\d+|-) \| (\d+|-) \|", line)
+            if m and m.group(2 + col) != "-" and m.group(1) in short:
+                got[short[m.group(1)]] = int(m.group(2 + col))
+        if got:
+            out[name] = (got, {d for d in days if d > max(got)})
+    return out
+
+
 def day_by_day_section(today):
     """The last seven days, one row a day, strangers only: the table Hidde
     keeps track by (2026-10-25: "ik mis het dagelijkse overzicht van de
@@ -2458,7 +2497,8 @@ def day_by_day_section(today):
         # iPhone and Android side by side; the Android waitlist row gave way
         # to Android downloads once the app was out (Hidde, 2026-12-14:
         # "android signup list can be replaced with android downloads").
-        "Visitors", "New accounts", "Saves", "iPhone downloads", "Android first opens",
+        "Visitors", "Google clicks", "Bing clicks", "New accounts", "Saves", "iPhone downloads",
+        "Android first opens",
         "iPhone deletions", "iPhone app phones", "Android app phones", "Trees opened in the app", "Trees collected",
         "New trees added") + tuple(k for k in FEEDBACK_KINDS if k != "Play Store reviews") + (
         "Worth-it votes", "Ambassador asks", "Website photos", "iPhone photos",
@@ -2483,6 +2523,12 @@ def day_by_day_section(today):
                               for d, u, *_ in daily))
     except Exception as e:
         print("day_by_day visitors: %s" % str(e)[:100])
+    try:
+        for name, (got, missing) in search_clicks(days).items():
+            fill(name, got.items())
+            pending[name] = missing
+    except Exception as e:
+        print("day_by_day search clicks: %s" % str(e)[:100])
     if key:
         steps = {
             "New accounts": lambda: [(u.get("created_at"), 1) for u in _auth_users(key)
@@ -2653,7 +2699,7 @@ def day_by_day_section(today):
     # Days across, numbers down (Hidde, 2026-10-25: "dagen horizontaal en
     # andere verticaal").
     out = ["**Day by day, the last seven days** (strangers only; visitors are Google Analytics', "
-           "so only people who accepted the cookie bar)"]
+           "so only people who accepted the cookie bar; Google's newest day is still filling)"]
     # Four tables by stage, the platforms side by side only where a number is
     # per platform (Hidde, 2026-12-14: "its becoming to much ... how do
     # competitors do it?", then "Yes, split it"; the Mixpanel and Amplitude
@@ -4958,7 +5004,9 @@ def main():
     block(ambassador_requests_section, today)
     block(new_ambassadors_section, today)
     block(open_for_you_section, today)
-    block(day_by_day_section, today)
+    # The day table stands here but is made after Search: its Google and Bing
+    # rows are read from those two tables (search_clicks).
+    days_at = len(blocks)
     block(reader_trees_to_inspect, today)
     block(waiting_for_you_section, today)
     block(readers_gave_section, today)
@@ -4997,6 +5045,12 @@ def main():
         blocks.append("Search Console: fetch failed today (%s); numbers resume tomorrow." % e)
         if bing_text:
             blocks.append(bing_text)
+    global SEARCH_TEXT
+    SEARCH_TEXT = "\n\n".join(blocks)
+    before = len(blocks)
+    block(day_by_day_section, today)
+    if len(blocks) > before:
+        blocks.insert(days_at, blocks.pop())
 
     # Who visits, from where and on what, moves slowly: Mondays only. Google
     # Analytics is the site's one visitor source since 2026-10-19 (Hidde: "i
