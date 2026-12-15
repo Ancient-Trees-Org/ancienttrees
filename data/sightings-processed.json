@@ -11590,8 +11590,19 @@
    "pin_checked": "2026-12-14"
   },
   "bcadaac4-9b17-41ef-85ab-e0758c97caaa": {
-   "outcome": "lead",
+   "outcome": "published",
    "date": "2026-12-15"
+  },
+  "cfad9d96-f2c7-4897-97fc-35b7b815d270": {
+   "outcome": "added",
+   "date": "2026-12-15",
+   "tree_id": "mel_021",
+   "city_slug": "melbourne",
+   "file": "mel_021-the-furrowed-giant-of-curtain-square-cfad9d96.jpg",
+   "reason": "The same broad elm by the Curtain Square fence, from the lawn: the deeply furrowed trunk with a bush at its foot and the low crown of small toothed leaves, summer sun, colour. A good photo of the trunk; the current lead shows more of the whole tree, so this one stays in the gallery. Species seen: el",
+   "lat": -37.7895724299149,
+   "lon": 144.972401542793,
+   "pin_checked": "2026-12-15"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

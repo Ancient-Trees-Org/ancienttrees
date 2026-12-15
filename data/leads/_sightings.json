@@ -20178,9 +20178,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-15"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-15: the leaning, deeply ridged trunk of a big oak on a mown lawn, its root flare spreading over the grass, long limbs furred with fern reaching out both ways, a creek and spring undergrowth behind, the crown still bare, daylight, colour. The Tennessee Urban Forestry Council's registry names it the Wise Old Oak of Franklin First UMC. Live as franklin-tennessee/fwo_001 under the closed list.",
+   "seen": "2026-12-15",
+   "judged": "2026-12-15",
+   "published_as": "franklin-tennessee/fwo_001"
   }
  ]
 }

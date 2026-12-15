@@ -1,0 +1,79 @@
+{
+  "city": "Franklin, Tennessee",
+  "country": "United States",
+  "state": "Tennessee",
+  "status": "needs_curation",
+  "intro": "Franklin is a historic town in Williamson County, Middle Tennessee, a short drive south of Nashville and known for the Civil War battle fought on its edge in 1864. Behind Franklin First United Methodist Church stands a bur oak the Tennessee Urban Forestry Council lists as a Landmark Tree, the Wise Old Oak, which the council estimates at more than 350 years old. A reader sent us its photograph.",
+  "meta_description": "The Wise Old Oak in Franklin, Tennessee: a bur oak behind Franklin First UMC, a Landmark Tree estimated at over 350 years old, and how to find it.",
+  "hero_tree_id": "fwo_001",
+  "oldest_tree_id": "fwo_001",
+  "trees": [
+    {
+      "id": "fwo_001",
+      "name": "The Wise Old Oak",
+      "species": "Bur Oak (Quercus macrocarpa)",
+      "age_estimate": "over 350 years by the Tennessee Urban Forestry Council's estimate; 250 to 300 years by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Behind the parking lot of Franklin First United Methodist Church, 120 Aldersgate Way, Franklin, Tennessee",
+        "latitude": 35.9453439083742,
+        "longitude": -86.859421567184,
+        "neighbourhood": "Franklin"
+      },
+      "story": "\"This tree has been designated as a Landmark Tree by the Tennessee Urban Forestry Council,\" wrote the reader who sent us this bur oak from Franklin, and the council's registry says why. It calls the tree the Wise Old Oak, the name many locals already used, and estimates it at more than 350 years old.\n\nThat would put it here before Franklin was. The council's page says the ground was part of a 1786 Revolutionary War land grant, that the oak may have been visible from this rise during the Battle of Franklin in 1864, and that riders on the Franklin Interurban Railway, which ran from 1908 to 1926, could have seen it as they crossed the Spring Creek bridge. Franklin First United Methodist Church bought the land in 2007, and it is now among the largest open green spaces left inside the city.\n\nThe reader's photograph shows a trunk that leans hard to one side, its bark split into long grey ridges, its roots spreading over the lawn like fingers. Low limbs reach far out in both directions, carpeted in fern, and behind it a creek runs through the undergrowth. The reader puts it at 250 to 300 years by their own estimate; the council says older.\n\nFollow the paved path behind the church's parking lot, as the reader describes, and walk round to the creek side, where the lean is plainest.",
+      "how_to_recognise": "On a mown lawn beside a creek, off the paved path behind the church's parking lot: a big oak whose ridged grey trunk leans hard to one side over a spreading root flare, its long low limbs covered in fern.",
+      "access": "On the grounds of Franklin First United Methodist Church, along a paved path behind its parking lot. We have not confirmed hours; visit with respect for the church.",
+      "verified_sources": [
+        "https://tufc.com/project/wise-old-oak/ (Tennessee Urban Forestry Council, Landmark, Historic & Heritage Tree Registry: 'Wise Old Oak of Franklin First UMC', a bur oak estimated at over 350 years, on land of a 1786 land grant bought by the church in 2007)",
+        "A reader's photograph of the tree, sent through the app on 2026-12-15, with their note naming the council's Landmark Tree designation and the path behind the church's parking lot."
+      ],
+      "found_by_reader": {
+        "sighting_id": "bcadaac4-9b17-41ef-85ab-e0758c97caaa",
+        "date": "2026-12-15"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "bcadaac4-9b17-41ef-85ab-e0758c97caaa",
+        "date": "2026-12-15",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-15 reader judge: sent by a reader through the app (sighting bcadaac4-9b17-41ef-85ab-e0758c97caaa), named 'The Wise Old Oak', species 'Bur Oak', age '250-300 years', girth 1000 cm, note naming the Tennessee Urban Forestry Council Landmark Tree designation and 'the paved path behind the UMC parking lot'. Photograph viewed: the leaning, deeply ridged trunk of a big oak on a mown lawn, its root flare spreading over the grass, long limbs furred with fern reaching out both ways, a creek and spring undergrowth behind, the crown still bare, daylight, colour. The council's registry page (https://tufc.com/project/wise-old-oak/) names the Wise Old Oak of Franklin First UMC, a bur oak over 350 years by its estimate; facts read from search snippets of that page (the page itself sits behind a bot check). The reader's girth of 1000 cm is not used: the trunk in the photograph looks well under that, so it is neither on the page nor in girth_cm. Pin hand-placed, approximate; church campus at 120 Aldersgate Way.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/fwo_001-wise-old-oak.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 1600,
+        "taken_month": 3,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_264eb67579e22a44975f68fa",
+        "sighting_id": "bcadaac4-9b17-41ef-85ab-e0758c97caaa",
+        "note": "Photographed by a reader and sent through the app (2026-12-15); viewed and approved on 2026-12-15: the leaning, deeply ridged trunk of a big oak on a mown lawn, its root flare spreading over the grass, long limbs furred with fern reaching out both ways, a creek and spring undergrowth behind, the crown still bare, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      }
+    }
+  ],
+  "question_meta": "The Wise Old Oak in Franklin, Tennessee: a bur oak behind Franklin First UMC, a Landmark Tree estimated at over 350 years old, and how to find it.",
+  "question_answer": "The Wise Old Oak, a bur oak behind Franklin First United Methodist Church, is listed as a Landmark Tree by the Tennessee Urban Forestry Council, which estimates it at over 350 years old.",
+  "question_context": "Franklin's Wise Old Oak is a bur oak on the grounds of Franklin First United Methodist Church, off a paved path behind the church's parking lot. The Tennessee Urban Forestry Council lists it on its Landmark, Historic and Heritage Tree Registry and estimates it at more than 350 years old, which would make it older than the town. The council's page says the land was part of a 1786 Revolutionary War land grant, that the oak may have been visible from this rise during the Battle of Franklin in 1864, and that riders on the Franklin Interurban Railway could have seen it as they crossed the Spring Creek bridge. The church bought the land in 2007. A reader who photographed it puts it at 250 to 300 years by their own estimate. The photograph shows a trunk leaning hard to one side, bark split into long grey ridges, and long low limbs covered in fern reaching out over a lawn beside a creek. The pin on our map is approximate; follow the path behind the parking lot to find it.",
+  "faq": [
+    {
+      "q": "Where is the Wise Old Oak in Franklin?",
+      "a": "On the grounds of Franklin First United Methodist Church, 120 Aldersgate Way, off the paved path behind the church's parking lot, beside a creek."
+    },
+    {
+      "q": "How old is the Wise Old Oak?",
+      "a": "The Tennessee Urban Forestry Council estimates it at more than 350 years. A reader who photographed it puts it at 250 to 300 years."
+    },
+    {
+      "q": "Can I visit the Wise Old Oak?",
+      "a": "A reader walked to it along the paved path behind the church's parking lot. It stands on church grounds, so visit with respect; we have not confirmed hours."
+    }
+  ]
+}

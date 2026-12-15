@@ -18,6 +18,56 @@
    "agreed": null
   },
   {
+   "id": "sight:cfad9d96-f2c7-4897-97fc-35b7b815d270",
+   "seen": "2026-12-15",
+   "kind": "photo of a tree we map",
+   "tree": "The Furrowed Giant of Curtain Square",
+   "city": "Melbourne",
+   "species": "Elm (Ulmus sp.)",
+   "photo": "out/sightings/cfad9d96-f2c7-4897-97fc-35b7b815d270.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 7,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Elm (Ulmus sp.)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the same furrowed elm trunk by the Curtain Square fence, summer sun, colour. In the gallery of mel_021 behind the lead, which shows more of the tree.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:bcadaac4-9b17-41ef-85ab-e0758c97caaa",
+   "seen": "2026-12-15",
+   "kind": "a tree we do not map",
+   "tree": "The Wise Old Oak",
+   "city": null,
+   "species": "Bur Oak",
+   "photo": "p_264eb67579e22a44975f68fa/BCADAAC4-9B17-41EF-85AB-E0758C97CAAA.jpg",
+   "reader_note": "This tree has been designated as a Landmark Tree by the Tennessee Urban Forestry Council. Located on the paved path behind the the UMC parking lot. ",
+   "reader_girth_cm": 1000,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Bur Oak"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a big leaning bur oak with fern-covered limbs on a lawn by a creek, daylight. The Tennessee Urban Forestry Council's Landmark Tree registry names it the Wise Old Oak of Franklin First UMC, over 350 years by its estimate. Live as franklin-tennessee/fwo_001, hand-placed pin approximate; the reader's 1000 cm girth not used.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:10dea691-432d-4aff-a748-0eb2ab9ca6e9",
    "seen": "2026-12-14",
    "kind": "a tree we do not map",

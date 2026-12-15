@@ -1,53 +1,5 @@
 {
  "_note": "Photographs readers sent through the app, matched to a tree we map, waiting for a viewing pass. Judge with the photo-judge agent and apply with scripts/sightings_publish.py. Rebuilt on every knock from the rows without a verdict.",
  "written": "2026-12-15",
- "queue": [
-  {
-   "sighting_id": "cfad9d96-f2c7-4897-97fc-35b7b815d270",
-   "user_id": "p_125cc5de010c1f0e8cc513a9",
-   "tree_id": "mel_021",
-   "city_slug": "melbourne",
-   "city": "Melbourne",
-   "tree_name": "The Furrowed Giant of Curtain Square",
-   "match": "app",
-   "distance_m": 7,
-   "mine": false,
-   "current_photo": "approved",
-   "current_source": "contributor",
-   "tree_species": "Elm (Ulmus sp.)",
-   "recognise": "By the square's fence: a broad single trunk of dark bark furrowed into long ridges, a bush at its foot, and a tall crown of small, rounded, toothed leaves. No buttress roots; that is how you tell it from a fig.",
-   "tree_girth_cm": null,
-   "tree_height_m": null,
-   "story": "Two readers walked up to this tree in Curtain Square, Carlton North, on the same November day and photographed it, each believing it was the square's Moreton Bay fig. It is not a fig, and it is worth the walk on its own.\n\nIts bark is dark and furrowed into long, deep ridges, its leaves are small, rounded and toothed, and there are none of the ropey buttress roots a big fig spreads around itself. By the look of it this is an elm. One of the readers stood at its foot to give it scale, and the trunk is far too broad for anyone's arms. Above, it climbs as a single column before breaking into heavy limbs that carry a tall, dense crown over the lawn and the fence.\n\nThe ground it stands on has a pa",
-   "name": "The Furrowed Giant of Curtain Square",
-   "species": null,
-   "girth_cm": null,
-   "girth_hugs": null,
-   "note": "",
-   "taken_at": "2026-12-15",
-   "photo_path": "p_125cc5de010c1f0e8cc513a9/CFAD9D96-F2C7-4897-97FC-35B7B815D270.jpg",
-   "long_edge": 1600,
-   "age": null,
-   "sign_path": null,
-   "sign_file": null,
-   "extra_files": [],
-   "extra_months": null,
-   "latitude": -37.7895724299149,
-   "longitude": 144.972401542793,
-   "file": "out/sightings/cfad9d96-f2c7-4897-97fc-35b7b815d270.jpg",
-   "light": {
-    "verdict": "OK: daylight, colour, subject separated",
-    "brightness": 115.5,
-    "contrast": 45.7,
-    "colour": 0.28,
-    "blown": 0.0,
-    "dark": 0.0,
-    "subject": 115.5,
-    "subject_colour": 0.28
-   },
-   "vouched": null,
-   "rank": 1,
-   "worth": "the tree already has one: ship this only if it is better"
-  }
- ]
+ "queue": []
 }

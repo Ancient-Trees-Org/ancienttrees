@@ -2160,6 +2160,10 @@
       "Frankfurt na Majni",
       "Frankfurt pe Main"
     ],
+    "franklin-tennessee": [
+      "Franklin",
+      "フランクリン"
+    ],
     "freiburg": [
       "Freiburg im Breisgau",
       "Fribourg-en-Brisgau",
@@ -7564,6 +7568,7 @@
     "fortingall": "Fortingall",
     "francistown": "Francistown",
     "frankfurt": "Frankfurt",
+    "franklin-tennessee": "Franklin, Tennessee",
     "freiburg": "Freiburg im Breisgau",
     "fribourg": "Fribourg",
     "friedewald": "Monte Kali",
