@@ -31,6 +31,12 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 
 - **New tree: [The Battle of Franklin Osage Orange](https://ancienttrees.app/franklin-tennessee/fwo_002)** (sighting 30ddde6f, app). It stands in the garden beside Carnton House, the Confederate field hospital of 30 November 1864. The Tennessee Urban Forestry Council lists it as a Historic Tree, about 7 ft across and 90 ft tall (height_m 27 from that registry). The reader's photograph leads, with their view up the trunk in the gallery. Their third photograph was the lead again, recorded as already live. The pin was placed by hand, so it is approximate. Paid entry: `paid_entry` true, and `access` passes on the reader's hint that the desk may let you walk to the tree alone. The reader's 210 cm looks like a diameter, not a girth, so it stayed out of `girth_cm`. Seven app titles applied. Franklin, Tennessee now has two trees: intro, meta, question texts and FAQ rewritten to cover both.
 - Nothing else waited: 0 copyright notices, 0 queue photos, 0 open reports, 0 note checks, 0 reader edits, 0 unquoted mail words. preflight 0 problems, qa source-only clean, i18ncheck clean.
+## 2026-12-15 session: one faulty place no longer stops the site
+
+- **Why**: of 2026-12-11 to 12-15's failed deploys, most named the one place at fault (Akaroa's cover, Bradford on Avon's Latin name, a Copenhagen text, two hand-placed pins) and every other tree waited behind it. Hidde: "Ja, bouw dat".
+- **Built**: scripts/hold_places.py around the four gates in deploy.yml. A place a gate names goes back to its live version in that build only, as a whole (city file and translations, because its texts count its trees), and the gate runs again. Code faults, more than 8 places, or a gate that still fails stop the deploy as before. What is held is kept in the run's `held-places` artifact, and health.py shows it as rung 2.
+- A held build takes longer: the site is built and checked twice when qa is the gate that found it.
+- qa's "no measured width" line now names the tree, so that place can be held too.
 
 ## 2026-12-15 session: Android freezes less, a published own tree no longer disappears
 
