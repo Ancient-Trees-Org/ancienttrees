@@ -17,6 +17,7 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 
 - **Daily publish: queue empty.** The builders since the last check (Ireland 12-04, rich 12-10, Sweden, Sydney, Adelaide and Perth, British Columbia 12-11) are all on main; every written tree in the 83 research files touched since 11-17 is in data/cities (the three Sweden giants live as Hoor, Ulricehamn and Nassjo). out/tmp/held_build.py no longer exists. Nothing published, pace untouched, preflight 0 problems.
 - For Hidde: the daily task "publish-held-trees-daily" can be switched off under Scheduled; write passes put trees straight into the app, so nothing waits for it.
+
 ## 2026-12-15 reader judge: a second photograph of the Orchha baobab
 
 - The reader who added The Baobab in the Field at Orchha (orchha/orc_001) sent a second sunset photograph. It is a landscape shot of the whole tree, trunk to crown, in its fenced field, and it now leads. Their first photograph, a portrait, moved to the gallery.
