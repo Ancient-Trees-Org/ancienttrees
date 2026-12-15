@@ -1,0 +1,66 @@
+{
+  "city": "Waitangi",
+  "country": "New Zealand",
+  "status": "needs_curation",
+  "intro": "The Waitangi Treaty Grounds, on the Bay of Islands, were the estate of James Busby, the first British Resident in New Zealand, and his wife Agnes, who moved into their house there in January 1834. A Norfolk Island pine on the grounds carries a plaque saying Agnes Busby planted it in 1836. Heritage New Zealand lists a Norfolk Island pine among the estate's plantings and records that other Norfolk pines there were cut down during the Northern War of 1845 and 1846. The grounds charge for entry.",
+  "meta_description": "A Norfolk Island pine at the Waitangi Treaty Grounds, its plaque saying Agnes Busby planted it in 1836.",
+  "hero_tree_id": "wtg_001",
+  "oldest_tree_id": "wtg_001",
+  "question_meta": "The oldest dated tree at Waitangi is a Norfolk Island pine whose plaque says Agnes Busby planted it in 1836.",
+  "question_answer": "The oldest dated tree at Waitangi is a Norfolk Island pine in the Waitangi Treaty Grounds. The plaque at the tree says it was planted by Agnes, wife of James Busby, in 1836, which makes it about 190 years old.",
+  "question_context": "James Busby was the first British Resident in New Zealand, and he and Agnes moved into their house at Waitangi in January 1834. Heritage New Zealand lists a Norfolk Island pine among the plantings of the estate and records that it is said to have been a gift from the family of Gilbert Mair, an early Scottish trader. Other Norfolk pines on the estate were cut down during the Northern War of 1845 and 1846, when the lawns were also damaged by animals. After James Busby died in 1871, Agnes lived on the estate with their sons John and William.\n\nThe pine is not the only planting left from the Busby years. Heritage New Zealand's listing takes in two rows of cabbage trees, totara, fig trees and a pohutukawa beside the pine, and says that plantings Busby established, including some from the 1830s, still survive. The two rows of cabbage trees northwest of the house are believed to have formed a windbreak for his early vines, and more vines went in in 1836, the year on the pine's plaque.\n\nThe tree stands inside the Treaty Grounds, which charge for entry.",
+  "faq": [
+    {
+      "q": "Who planted the Norfolk Island pine at Waitangi?",
+      "a": "The plaque at the tree says Agnes Busby, wife of James Busby, planted it in 1836. Heritage New Zealand records that a Norfolk Island pine on the estate is said to have been a gift from the family of Gilbert Mair, an early Scottish trader."
+    },
+    {
+      "q": "How old is the Norfolk Island pine at Waitangi?",
+      "a": "About 190 years, going by the planting date of 1836 on its plaque."
+    },
+    {
+      "q": "Do you have to pay to see it?",
+      "a": "Yes. It stands inside the Waitangi Treaty Grounds, which charge for entry. The ticket covers the grounds and heritage buildings for two days, and children go free with a paying adult."
+    }
+  ],
+  "trees": [
+    {
+      "id": "wtg_001",
+      "name": "Agnes Busby's Norfolk Island Pine",
+      "species": "Norfolk Island Pine (Araucaria heterophylla)",
+      "age_estimate": "planted 1836, by the plaque at the tree",
+      "age_min": 190,
+      "age_max": 190,
+      "age_basis": "source",
+      "location": {
+        "address": "Waitangi Treaty Grounds, Waitangi",
+        "latitude": -35.2653019,
+        "longitude": 174.0825016,
+        "neighbourhood": "Waitangi Treaty Grounds"
+      },
+      "story": "The plaque at this Norfolk Island pine reads \"Planted by Agnes wife of James Busby 1836\". Her husband was the first British Resident in New Zealand, and their house stood on what are now the Waitangi Treaty Grounds. Heritage New Zealand records that a Norfolk Island pine on the estate is said to have been a gift from the family of Gilbert Mair, an early Scottish trader. Other Norfolk pines on the estate were cut down during the Northern War of 1845 and 1846.",
+      "how_to_recognise": "You can recognise it by its plaque, which reads \"Planted by Agnes wife of James Busby 1836\". It stands in the Waitangi Treaty Grounds, the one Norfolk Island pine Heritage New Zealand lists among the estate's old plantings.",
+      "verified_sources": [
+        "https://www.heritage.org.nz/list-details/6/Waitangi%20Treaty%20Grounds (Heritage New Zealand List no. 6: a Norfolk Island pine among the listed plantings; 'said to have been given by the immediate family of Gilbert Mair'; pines cut down in the Northern War)",
+        "https://api.openstreetmap.org/api/0.6/node/6641834355 (the tree, with the plaque text 'Planted by AGNES WIFE OF JAMES BUSBY 1836')",
+        "https://www.waitangi.org.nz/book/waitangi-admissions"
+      ],
+      "access": "Paid entry. The tree stands inside the Waitangi Treaty Grounds, whose ticket covers the grounds and heritage buildings for two days; children go free with a paying adult.",
+      "paid_entry": true,
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "OpenStreetMap node",
+        "ref": "node 6641834355, tagged natural=tree with the plaque text",
+        "date": "2026-05-21"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Plaque text from the OSM node description (edited 2026-05-21): 'Planted by AGNES WIFE OF JAMES BUSBY 1836'. Heritage NZ List entry 6 names 'a Norfolk Island pine' among the extent's plantings and says 'A Norfolk Island pine is said to have been given by the immediate family of Gilbert Mair, an early Scottish trader'; Heritage NZ does not date it or tie it to Agnes Busby, so the story keeps the two apart. Northern War: 'Norfolk Island pines were cut down'. James Busby, first British Resident; he and Agnes moved into the house in January 1834. OSM 'diameter 239.7 cm' not used (unit unclear). iNaturalist 198436678 (2024-02-05) shows it alive but its fix is 205 m wide and its photo CC BY-NC, so no photo and the pin stays approximate. Admission read 2026-12-15 (NZ residents pay a reduced price; not stated on the page).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

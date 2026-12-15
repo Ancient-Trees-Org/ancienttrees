@@ -427,6 +427,87 @@
         "attribution": null,
         "status": "missing"
       }
+    },
+    {
+      "id": "chc_011",
+      "name": "The Wellingtonia of Springmead Park",
+      "species": "Giant Sequoia (Sequoiadendron giganteum)",
+      "age_estimate": "not documented",
+      "girth_cm": 895,
+      "height_m": 30,
+      "location": {
+        "address": "Springmead Park, Christchurch",
+        "latitude": -43.543364,
+        "longitude": 172.514359,
+        "neighbourhood": "Springmead Park"
+      },
+      "story": "Of the giant sequoias Christchurch protects outside private gardens, none has a wider trunk than this one. The council's register gives it as 2.85 metres across, which makes it about 8.95 metres round, and puts the tree at 30 metres high with a crown 25 metres wide. It stands in Springmead Park, a council park.",
+      "how_to_recognise": "You can recognise it as the giant sequoia of the park, 30 metres high on a trunk about 8.95 metres round, with a crown 25 metres across. It stands in Springmead Park.",
+      "verified_sources": [
+        "https://gis.ccc.govt.nz/server/rest/services/OpenData/DistrictPlanB/FeatureServer/54 (Christchurch City Council, District Plan Tree Protection, CC BY 4.0; tree specimen 198, schedule PTG54, service status Current)"
+      ],
+      "official_register": {
+        "name": "Christchurch District Plan, Appendix 9.4.7.1 schedule of significant trees",
+        "url": "https://gis.ccc.govt.nz/server/rest/services/OpenData/DistrictPlanB/FeatureServer/54"
+      },
+      "access": "Free. Springmead Park is a Christchurch City Council park.",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "register point",
+        "ref": "CCC tree specimen 198 (register location certainty: Approximate XY)",
+        "date": "2026-09-24"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Council register ccc_3848: Wellingtonia, owned by the council, age class Mature, DBH 2.85 m so about 8.95 m round (derived), 30 m high, crown 25 m; widest of the Wellingtonias in the imported register (next: Clyde Road, 7.85 m). Register keeps only current trees (removed and stumps dropped), which is the life check; no photograph and no second fix on the trunk, so FLAGGED and the pin stays approximate. No other scheduled tree in Springmead Park. No planting date found.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "chc_012",
+      "name": "The Dutch Elm of Rutherford Cemetery",
+      "species": "Dutch Elm (Ulmus x hollandica)",
+      "age_estimate": "not documented",
+      "girth_cm": 942,
+      "height_m": 30,
+      "location": {
+        "address": "Rutherford Cemetery, Christchurch",
+        "latitude": -43.555788,
+        "longitude": 172.681901,
+        "neighbourhood": "Rutherford Cemetery"
+      },
+      "story": "Of the trees Christchurch protects outside private gardens, only the Alpine Ash of the Botanic Gardens has a wider trunk than this Dutch elm. The register gives it as 3 metres across, about 9.4 metres round, a figure that may take in more than one stem. At 30 metres it is also the tallest of the trees the council protects in Rutherford Cemetery. A second Dutch elm, 24 metres high, stands about 14 metres away.",
+      "how_to_recognise": "You can recognise it as the bigger of two Dutch elms about 14 metres apart, 30 metres high against its neighbour's 24, on a trunk the council gives as 3 metres across. It stands in Rutherford Cemetery.",
+      "verified_sources": [
+        "https://gis.ccc.govt.nz/server/rest/services/OpenData/DistrictPlanB/FeatureServer/54 (Christchurch City Council, District Plan Tree Protection, CC BY 4.0; tree specimen 2616, schedule PTG47, service status Current)",
+        "https://www.inaturalist.org/observations/18893132 (2018-12-08, elms spreading along the river 'from two massive trees down by the Cemetery')"
+      ],
+      "official_register": {
+        "name": "Christchurch District Plan, Appendix 9.4.7.1 schedule of significant trees",
+        "url": "https://gis.ccc.govt.nz/server/rest/services/OpenData/DistrictPlanB/FeatureServer/54"
+      },
+      "access": "Free. Rutherford Cemetery is a Christchurch City Council cemetery.",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "register point",
+        "ref": "CCC tree specimen 2616 (register location certainty: Approximate XY)",
+        "date": "2026-09-24"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Council register ccc_4027: Dutch Elm, owned by the council, DBH 3.0 m so about 9.42 m round (derived), 30 m high, crown 20 m. Second widest trunk in the imported register after the Alpine Ash (ccc_3501, 11.66 m); the size is large for an elm and may cover several stems, so the story hedges it. Neighbour ccc_4026, also a Dutch Elm, DBH 1.8 m, 24 m high, about 14 m away. Tallest of the ten scheduled trees in the cemetery. Life: register keeps only current trees; an iNaturalist note of 2018 names 'two massive trees down by the Cemetery' as the source of elm wildings. No photograph, no fix at the trunk: FLAGGED, approximate. No planting date found.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
     }
   ]
 }

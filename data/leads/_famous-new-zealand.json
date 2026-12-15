@@ -149,7 +149,8 @@
       "place": "Riccarton, Christchurch",
       "status": "lead",
       "reason": "Council says some trees are about 600 years old, but no source found names one individual tree; bush is a walk-through wood. Bush was closed June-Oct 2025 for boardwalk replacement; current opening and fee not confirmed (ccc.govt.nz pages fetched empty).",
-      "found": "2026-12-15"
+      "found": "2026-12-15",
+      "rechecked": "2026-12-15 write pass: skipped for the reason above (not publishable as it stands)."
     },
     {
       "name": "Giant sequoia or Douglas fir, Queenstown Gardens",
@@ -159,7 +160,8 @@
       "place": "Queenstown",
       "status": "lead",
       "reason": "Not attempted: council tree schedule is off limits and no individual tree had its own open source in reach.",
-      "found": "2026-12-15"
+      "found": "2026-12-15",
+      "rechecked": "2026-12-15 write pass: skipped for the reason above (not publishable as it stands)."
     },
     {
       "name": "Pukekura Park Ginkgo",
@@ -179,7 +181,8 @@
       "place": "Greytown, Wairarapa",
       "status": "lead",
       "reason": "story and species well sourced (Powerco 2021, Listener 2025: planted 1856, wheelbarrow, Tree of the Year 2026 finalist, still alive, stands on Main Street/SH2 by St Luke's) but no real pin: only one iNaturalist observation 46 m accuracy (-41.08177,175.46507, labelled E. pulverulenta, 600 m from the guess) and OSM has St Lukes Anglican Church way at -41.08269,175.45844 on Church Street, which does not match 'Main Street corner'. Needs the tree's own coordinate. Girth/height not stated in fetched sources.",
-      "found": "2026-12-15"
+      "found": "2026-12-15",
+      "rechecked": "2026-12-15 write pass: skipped for the reason above (not publishable as it stands)."
     },
     {
       "name": "Royal Pohutukawa and Duke of Edinburgh Norfolk pine, Parliament grounds",
@@ -189,7 +192,8 @@
       "place": "Wellington (Parliament grounds)",
       "status": "lead",
       "reason": "the 1920 Prince of Wales planting, the 1869 Duke of Edinburgh pine and the post-fire state appear only in the off-limits notable trees register; non-register sources only say pohutukawa on the lawn were set alight in March 2022 (ODT, Te Papa Q&A) and the Wellington heritage page dates the Norfolk pines to the early 1900s, contradicting 1869. iNaturalist 2026-03-10 shows a pohutukawa alive at -41.27833,174.77750 (9 m) but not tied to this tree. No independent source for the story or that it survived.",
-      "found": "2026-12-15"
+      "found": "2026-12-15",
+      "rechecked": "2026-12-15 write pass: skipped for the reason above (not publishable as it stands)."
     },
     {
       "name": "Tangi te Korowhiti",
@@ -209,7 +213,8 @@
       "place": "Tutukaka coast (Ngunguru / Matapouri)",
       "status": "lead",
       "reason": "Pin good (OSM node plus iNat fixes acc 1 to 7 m, latest 2026-03-27). Largest kauri on Northland's east coast per NZ Herald (fetched): 'nearly 30 metres' high, circumference 11 m, about 170 years old (disputed: another site says 500+), in Tutukaka Forest Conservation Park, 4 hour return walk. But no official DOC page found: visitor reviews say it was signed closed for kauri dieback (March 2024, March 2025) while others say the tree is reachable; one report of logging closing the track. Status unresolved, so no access claim; check DOC alerts before delivering.",
-      "found": "2026-12-15"
+      "found": "2026-12-15",
+      "rechecked": "2026-12-15 write pass: skipped for the reason above (not publishable as it stands)."
     },
     {
       "name": "A.H. Reed Memorial Kauri Park",
@@ -269,7 +274,8 @@
       "place": "Pirongia Forest Park",
       "status": "lead",
       "reason": "Closed access: the tree is at Kaniwhaniwha on Bell Track (not Te Tahi / Corcoran Road; Corcoran Road tracks go elsewhere), reached by Nikau Walk then Bell Track, a 6-hour 12 km return day walk, tree about 10 min upstream of the swingbridge. DOC release of 10 March 2026 (fetched): Bell Track closed after the 13-14 Feb storm slips, status pending assessment; Nikau Walk reopened. No later reopening found; DOC Bell Track page shows no alert text. Height: DOC says 66.5 m, tallest recorded native tree in NZ (page fetched); the 55.1 m in OSM likely comes from a register I was told not to use, so unsourced; an iNaturalist note questions the 'tallest in NZ' claim. Alive: iNaturalist 2024-12-14 (accuracy 1 m). Deliver once DOC confirms Bell Track open.",
-      "found": "2026-12-15"
+      "found": "2026-12-15",
+      "rechecked": "2026-12-15 write pass: skipped for the reason above (not publishable as it stands)."
     },
     {
       "name": "Whakamārama giant pūriri (Kaimai foothills)",
@@ -279,7 +285,8 @@
       "place": "Whakamārama, near Tauranga",
       "status": "lead",
       "reason": "The point sits on Whakamarama Road (Nominatim), not inside Puketoki Scenic Reserve, which has its entrance on Leyland Rd and is a community-donated reserve 'not managed by DoC' (Motowalk, fetched); no fetched source mentions a giant pūriri there (its tree is a rimu with rata vines). One iNaturalist observation (2019-02-20, accuracy 25 m): too thin on life, size and story, and the Western Bay council page returned 403.",
-      "found": "2026-12-15"
+      "found": "2026-12-15",
+      "rechecked": "2026-12-15 write pass: skipped for the reason above (not publishable as it stands)."
     },
     {
       "name": "Moreton Bay figs of Albert Park",
@@ -288,8 +295,11 @@
       "lng": 174.7677,
       "place": "Albert Park, central Auckland",
       "status": "lead",
-      "reason": "No source found that names one fig as the largest or gives one a point. Searches only say Albert Park has several large figs, many planted in the 1880s (places.nz via search summary, not fetched); the 12 iNaturalist observations are spread over ~200 m of the park (-36.8503 to -36.8523), so no single tree is fixed. The coordinate in the brief is a guess. Related and better documented: 'Old Albert' in Devonport (fig grown from an Albert Park seedling in 1883, crown about 42 m, per a search summary) and the Monte Cecilia Park fig in Hillsborough. Needs the park's tree list (council) or a named fig with GPS before it can ship.",
-      "found": "2026-12-15"
+      "reason": "No source found that names one fig as the largest or gives one a point. Searches only say Albert Park has several large figs, many planted in the 1880s (places.nz via search summary, not fetched); the 12 iNaturalist observations are spread over ~200 m of the park (-36.8503 to -36.8523), so no single tree is fixed. The coordinate in the brief is a guess. Related and better documented: 'Old Albert' in Devonport (fig grown from an Albert Park seedling in 1883, crown about 42 m, per a search summary) and the Monte Cecilia Park fig in Hillsborough. Needs the park's tree list (council) or a named fig with GPS before it can ship. MERGED 2026-12-15 with the duplicate row 'Moreton Bay Fig of Albert Park (the one photographed 2025-08-28)': iNaturalist 324412006 at -36.8514722217,174.767519445, a huge buttressed fig on the lawn; its photographs are CC BY-SA (Lewis) but the observation has no positional accuracy and is casual grade, and Auckland Schedule 10 has no Moreton Bay fig within 300 m of it. Still lacks a written source naming one fig, so no recognition line can say which of the park's figs it is.",
+      "found": "2026-12-15",
+      "photos": [
+        "https://www.inaturalist.org/observations/324412006"
+      ]
     },
     {
       "name": "Clemow's Oak",
@@ -313,7 +323,8 @@
         "https://www.rnz.co.nz/news/national/537191/access-to-tane-mahuta-restored-after-three-month-infrastructure-project",
         "https://www.engineeringnz.org/news-insights/engineering-heritage-in-october/"
       ],
-      "found": "2026-12-15"
+      "found": "2026-12-15",
+      "rechecked": "2026-12-15 write pass: skipped, no size or age and no safe place to stop on SH12."
     },
     {
       "name": "Cape Reinga Pōhutukawa",
@@ -327,17 +338,8 @@
         "https://www.doc.govt.nz/parks-and-recreation/places-to-go/northland/places/te-paki-recreation-reserve/cape-reinga-te-rerenga-wairua/heritage/",
         "https://www.doc.govt.nz/parks-and-recreation/places-to-go/northland/places/te-paki-recreation-reserve/things-to-do/tracks/cape-reinga-lighthouse-walk/"
       ],
-      "found": "2026-12-15"
-    },
-    {
-      "name": "Moreton Bay Fig of Albert Park (the one photographed 2025-08-28)",
-      "species": "Moreton Bay Fig (Ficus macrophylla)",
-      "lat": -36.8514722217,
-      "lng": 174.767519445,
-      "place": "Auckland",
-      "status": "lead",
-      "reason": "A huge buttressed fig on the lawn, open photograph CC BY-SA (iNaturalist 324412006, photo 587160631) with GPS. Lacks one written source that names the tree.",
-      "found": "2026-12-15"
+      "found": "2026-12-15",
+      "rechecked": "2026-12-15 write pass: DOC heritage page confirms the ancient pohutukawa on the headland of Te Rerenga Wairua and its story, but neither DOC page says where it is seen from, and the one iNaturalist fix (4379963) has no accuracy and a CC BY-NC photo. No viewing spot can be stated honestly; stays a lead."
     },
     {
       "name": "Giant Sequoia (Sequoiadendron giganteum), Christchurch, Springmead Park",
@@ -345,9 +347,11 @@
       "lat": -43.543364,
       "lng": 172.514359,
       "place": "Christchurch, Springmead Park",
-      "status": "lead",
+      "status": "published",
       "reason": "Council register ccc_3848: 8.95 m round (derived), 30 m. No photograph and no second fix on the trunk.",
-      "found": "2026-12-15"
+      "found": "2026-12-15",
+      "tree_id": "chc_011",
+      "published_as": "chc_011 (2026-12-15, approximate pin with a recognition line, no photograph yet)"
     },
     {
       "name": "Dutch Elm (Ulmus x hollandica), Christchurch, Rutherford Cemetery",
@@ -355,9 +359,11 @@
       "lat": -43.555788,
       "lng": 172.681901,
       "place": "Christchurch, Rutherford Cemetery",
-      "status": "lead",
+      "status": "published",
       "reason": "Council register ccc_4027: 9.42 m round (derived, probably several stems), 30 m. No photograph or second fix.",
-      "found": "2026-12-15"
+      "found": "2026-12-15",
+      "tree_id": "chc_012",
+      "published_as": "chc_012 (2026-12-15, approximate pin with a recognition line, no photograph yet)"
     },
     {
       "name": "The Waitangi Norfolk Pine",
@@ -365,14 +371,16 @@
       "lat": -35.2653019,
       "lng": 174.0825016,
       "place": "Waitangi",
-      "status": "lead",
+      "status": "published",
       "reason": "Written and checked, but there is no open photograph and no GPS fix at the trunk, so findable.py refuses it. A reader photograph or a fix makes it ready. Story kept here: The plaque at this Norfolk Island pine reads \"Planted by Agnes wife of James Busby 1836\". Her husband was the first British Resident in New Zealand, and their house stood on what are now the Waitangi Treaty Grounds. Heritage New Zealand records that the tree is said to have been a gift from the family of Gilbert Mair. Other Norfolk pines at the house were cut down during the Northern War of 1845 and 1846.",
       "sources": [
         "https://www.heritage.org.nz/list-details/6/Waitangi%20Treaty%20Grounds",
         "https://www.waitangi.org.nz/book/waitangi-admissions",
         "https://api.openstreetmap.org/api/0.6/node/6641834355"
       ],
-      "found": "2026-12-15"
+      "found": "2026-12-15",
+      "tree_id": "wtg_001",
+      "published_as": "wtg_001 (2026-12-15, approximate pin with a recognition line, no photograph yet)"
     }
   ]
 }

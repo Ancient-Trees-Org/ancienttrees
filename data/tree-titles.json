@@ -9889,6 +9889,26 @@
 "pt": "O cipreste-de-monterey de Woodham Park",
 "ja": "Woodham Parkのモントレーイトスギ"
 },
+"chc_011": {
+"en": "The Wellingtonia of Springmead Park",
+"nl": "De mammoetboom van Springmead Park",
+"de": "Der Mammutbaum im Springmead Park",
+"fr": "Le séquoia géant de Springmead Park",
+"es": "La secuoya gigante de Springmead Park",
+"it": "La wellingtonia di Springmead Park",
+"pt": "A sequoia-gigante de Springmead Park",
+"ja": "Springmead Parkのジャイアントセコイア"
+},
+"chc_012": {
+"en": "The Dutch Elm of Rutherford Cemetery",
+"nl": "De Hollandse iep van Rutherford Cemetery",
+"de": "Die Holländische Ulme auf dem Rutherford Cemetery",
+"fr": "L'orme de Hollande de Rutherford Cemetery",
+"es": "El olmo holandés de Rutherford Cemetery",
+"it": "L'olmo olandese di Rutherford Cemetery",
+"pt": "O ulmeiro-holandês de Rutherford Cemetery",
+"ja": "Rutherford Cemeteryのオランダニレ"
+},
 "chd_001": {
 "en": "The Chudobín Pine",
 "nl": "De den van Chudobín",
@@ -54178,6 +54198,16 @@
 "it": "La quercia Fennessii del People's Park",
 "pt": "O carvalho Fennessii do People's Park",
 "ja": "People's ParkのFennessiiオーク"
+},
+"wtg_001": {
+"en": "Agnes Busby's Norfolk Island Pine",
+"nl": "De Norfolkden van Agnes Busby",
+"de": "Die Norfolk-Tanne von Agnes Busby",
+"fr": "Le pin de Norfolk d'Agnes Busby",
+"es": "El pino de Norfolk de Agnes Busby",
+"it": "Il pino di Norfolk di Agnes Busby",
+"pt": "O pinheiro-de-norfolk de Agnes Busby",
+"ja": "アグネス・バスビーのノーフォークマツ"
 },
 "wtl_001": {
 "en": "The Etagelinde of Westerlo",

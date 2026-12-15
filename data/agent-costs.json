@@ -9,6 +9,14 @@
         "tokens": 0,
         "trees": 1,
         "note": "Session work, no agent pass: species-name fix that unblocked the deploy, one late reader tree (cop_064). Tokens not measured."
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "write",
+        "target": "READY leads: _famous-new-zealand (14) + newlands-corner (1)",
+        "tokens": 120000,
+        "trees": 3,
+        "note": "Write pass on Opus over the 15 READY leads. Published chc_011 (Springmead Park Wellingtonia), chc_012 (Rutherford Cemetery Dutch elm), wtg_001 (Agnes Busby's Norfolk Island pine, new place Waitangi). 12 skipped (no pin, closed track, unresolved access, no source naming the tree, no viewing spot); the two Albert Park fig rows merged into one lead. Token count estimated."
       }
     ],
     "2026-12-13": [
