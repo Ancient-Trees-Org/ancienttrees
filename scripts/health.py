@@ -852,6 +852,17 @@ def main():
                      f"{app_crashes.RATE_DAYS} days" if top else "no store build with an exit count yet"))
             if rline:
                 problems.append("Too many iPhones ended the app on screen: " + rline)
+        # Freezes, both phones' HangWatch (2026-12-15, after the Feed froze and
+        # no number said so).
+        froze = app_crashes.hangs()
+        if froze is not None:
+            hline = app_crashes.hang_line(froze)
+            real = [g for g in froze if g["event"] == "app_hang"]
+            print(f"  {'App freezes':20s} {'ACT' if hline else 'ok':10s} "
+                  f"{sum(g['n'] for g in real)} in 14 days, "
+                  f"{sum(g['ended'] for g in real)} never came back")
+            if hline:
+                problems.append("The app froze on readers' phones: " + hline)
     except Exception as e:
         unknown.append(f"app crashes in PostHog ({e.__class__.__name__})")
 

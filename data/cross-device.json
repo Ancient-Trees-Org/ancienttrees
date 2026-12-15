@@ -131,7 +131,7 @@
     },
     "exit.foreground.v1": {
       "verdict": "device",
-      "why": "Whether the app is on screen right now, with the build and the last event measured (an event name and a tree id): written when it comes to the front, removed when it goes to the back. A value still there at the next launch means the last run ended on screen (a crash, the memory killer or the watchdog), and that launch sends one app_exit_abnormal event (Hidde, 2026-11-16, \"Ja, uitzoeken\", after MetricKit reported one crash from 4,000 new phones). The app's own state, not something a person did: nothing to hang under an account. App: Kit/ExitWatch.swift.",
+      "why": "Whether the app is on screen right now, with the build and the last event measured (an event name and a tree id): written when it comes to the front, removed when it goes to the back. A value still there at the next launch means the last run ended on screen (a crash, the memory killer or the watchdog), and that launch sends one app_exit_abnormal event (Hidde, 2026-11-16, \"Ja, uitzoeken\", after MetricKit reported one crash from 4,000 new phones). Since 2026-12-15 also a freeze going on at that moment (Kit/HangWatch.swift): its seconds, the tab and the code addresses, removed when the app answers again. The app's own state, not something a person did: nothing to hang under an account. App: Kit/ExitWatch.swift.",
       "off": "Nothing: removed every time the app leaves the screen, and gone with the app."
     },
     "plus.answered.v1": {

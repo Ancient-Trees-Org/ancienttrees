@@ -128,6 +128,20 @@ def run():
         import inspect
         assert "fresh=True" in inspect.getsource(orig_q), "app_crashes reads PostHog's cache"
 
+        # Freezes: one phone is noted, two that never came back ring, and an
+        # answer silences it. Without a line of ours the system's is named.
+        stack = "libsystem_kernel.dylib+0x1;SwiftUICore+0x2;SwiftUI+0x3"
+        hang = lambda phones, how: ["app_hang", "iOS 26", "52", "hang @ x", how, "U", len(phones), phones, 9.0, stack, "24B156"]
+        app_crashes._q = lambda sql: [hang(["a"], "ended"), hang(["b"], "passed")]
+        got = app_crashes.hangs(all_installs=True)
+        assert len(got) == 1 and got[0]["signature"] == "hang in SwiftUICore, no line of ours", got
+        assert app_crashes.hang_line(got) is None
+        app_crashes._q = lambda sql: [hang(["a", "b"], "ended")]
+        got = app_crashes.hangs(all_installs=True)
+        assert "2 never came back" in (app_crashes.hang_line(got) or ""), got
+        app_crashes.load_fixes = lambda: [{"platform": "ios", "signature": got[0]["signature"], "first_fixed_build": "53"}]
+        assert app_crashes.hang_line(got) is None
+
         # An Android memory kill in the background is still not ours.
         mem = rows_of([row("dddddddd4", 1, os_name="Android 16", reason="memory")])
         assert mem == [], mem

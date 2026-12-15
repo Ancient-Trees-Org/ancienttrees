@@ -1124,6 +1124,9 @@ struct ContentView: View {
             // On screen or not, for the unclean-exit count (Kit/ExitWatch.swift).
             if phase == .active { ExitWatch.foreground() }
             if phase == .background { ExitWatch.background() }
+            // And whether it answers while it is (Kit/HangWatch.swift).
+            if phase == .active { HangWatch.resume() }
+            if phase == .background { HangWatch.pause() }
             // Switches from the server, at every return (Kit/AppSwitches.swift).
             if phase == .active { Task { await AppSwitches.shared.refresh() } }
             if phase == .active, account.isSignedIn, !profiles.meLoaded {
@@ -1176,6 +1179,9 @@ struct ContentView: View {
             Measure.event("app_open")
             // A previous run that ended on screen (crash, memory, watchdog).
             ExitWatch.report()
+            #if DEBUG
+            FreezeProbe.fireIfAsked()
+            #endif
             // The thumbs' figures, once per launch and never per card: the
             // whole table is a few thousand short rows and a request inside a
             // scrolling list is a stutter.

@@ -13,6 +13,15 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+
+## 2026-12-15 session: the iPhone says when it freezes
+
+- **Why**: the Feed froze on iOS 26 and no number said so; MetricKit gave three hangs in 30 days and ExitWatch calls a frozen app any bad exit. Hidde: "kunnen we nog meer doen om achter de vastlopers te komen". The TestFlight test group is for later, his word ("1 lijkt me iets meer voor nog iets later?").
+- **Built**: Kit/HangWatch.swift, Android's HangWatch.kt on the iPhone: no sign of life for two seconds while the app is on screen is one `app_hang`, with the seconds, the tab and the code it hung in. `passed` is sent when it comes back, `ended` at the next launch. No new store (it sits inside exit.foreground.v1) and no new tool. First in build 52.
+- **Read**: `app_crashes.py --hangs` (both phones, the iPhone's lines from our symbol map), and health.py "App freezes" rings when two phones share a freeze that never came back, or five share any.
+- **Proven**: `-freeze-now` on the simulator, passed and ended both arrived in PostHog; a Release build named the line; leaving for 35 seconds and returning gives none; 246 unit tests on iOS 18.6 and 26.5.
+- **Not covered**: while a system alert hangs over the app from the very start, iOS never calls it active and neither this nor ExitWatch counts. Not tried on a real phone.
+- **Android, the same lessons** (read in the code, not run): the Feed and the visitors' page are one staggered grid, not two lazy columns side by side, and a swipe cut short settles in MapSheet.kt and Sheet.kt. Nothing to change.
 ## 2026-12-15 session: the reader judge counts what came in against the verdicts
 
 - **Why**: cop_064 was on no list while the database had it all along (Hidde: "hoe kunnen we in godsnaam een boom kwijt raken", "verbeter dit proces"). In the git history since 2026-11-01 the leads file was behind 105 times, 104 of them minutes; the judge repaired it each time, so one outage was enough.

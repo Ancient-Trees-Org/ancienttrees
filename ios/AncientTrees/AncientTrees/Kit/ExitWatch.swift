@@ -32,10 +32,13 @@
 import Foundation
 
 enum ExitWatch {
-    private static let key = "exit.foreground.v1"
+    nonisolated private static let key = "exit.foreground.v1"
     /// Fields inside that one value (named, so the store scanner reads them
     /// as parts of exit.foreground.v1 rather than stores of their own).
     private static let buildField = "version", lastField = "last", treeField = "tree"
+    /// A freeze going on right now (Kit/HangWatch.swift), each field under this
+    /// prefix. Still there at the next launch: the app never came back from it.
+    nonisolated private static let hangPrefix = "hang."
 
     /// What the previous process left behind, read once before this launch
     /// writes anything. Set in AncientTreesApp.init, the earliest moment.
@@ -53,6 +56,18 @@ enum ExitWatch {
         guard var p = previous else { return }
         previous = nil
         let ended = p.removeValue(forKey: buildField)
+        var hang: [String: String] = [:]
+        for (k, v) in p where k.hasPrefix(hangPrefix) {
+            hang[String(k.dropFirst(hangPrefix.count))] = v
+            p.removeValue(forKey: k)
+        }
+        if !hang.isEmpty {
+            // The exit says it was a freeze; the freeze itself is its own event,
+            // the one Android sends, with the build and the tree it was on.
+            p["hang_secs"] = hang["secs"]
+            Measure.event("app_hang", hang.merging(p) { a, _ in a }
+                .merging(["how": "ended", "ended_build": ended ?? "?"]) { a, _ in a })
+        }
         Measure.event("app_exit_abnormal", p.merging(["ended_build": ended ?? "?"]) { a, _ in a })
     }
 
@@ -66,6 +81,16 @@ enum ExitWatch {
     /// The app left the screen normally.
     static func background() {
         UserDefaults.standard.removeObject(forKey: key)
+    }
+
+    /// From HangWatch's own thread, every second the app stays frozen; nil once
+    /// it answers again. The main thread is the only other writer and it is stuck.
+    nonisolated static func hanging(_ fields: [String: String]?) {
+        let d = UserDefaults.standard
+        guard var p = d.dictionary(forKey: key) as? [String: String] else { return }
+        for k in p.keys where k.hasPrefix(hangPrefix) { p.removeValue(forKey: k) }
+        for (k, v) in fields ?? [:] { p[hangPrefix + k] = v }
+        d.set(p, forKey: key)
     }
 
     /// The last thing measured while on screen, so a bad exit says where.

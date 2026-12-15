@@ -360,17 +360,105 @@ def before(install, at, n=8):
     return list(reversed(rows))
 
 
+# FREEZES (2026-12-15), both phones' HangWatch: the main thread gave no sign of
+# life for two seconds. `passed` came back by itself, `ended` (iPhone) never did.
+# Health rings when this many phones share one, until crash-fixes.json answers
+# the signature, as for a crash.
+HANG_ENDED_PHONES = 2
+HANG_PHONES = 5
+IOS_CODE = ("AncientTrees", "AncientTrees.debug.dylib")
+
+
 def hangs(days=14, all_installs=False):
-    """Freezes that passed and taps no card answered, per build (Android, build 16 on:
-    account/HangWatch.kt); None without a PostHog key."""
+    """Freezes and taps no card answered, per build and place (Android build 16 on,
+    iPhone build 52 on: HangWatch.kt and HangWatch.swift); None without a PostHog key."""
     ours = "" if all_installs else dd._ph_ours()[0]
-    return _q("""
-        SELECT event, toString(properties.build_number), toString(properties.trace), toString(properties.how),
-               count(), count(DISTINCT distinct_id), max(toFloat(properties.secs))
+    rows = _q("""
+        SELECT event, toString(properties.os), toString(coalesce(properties.ended_build, properties.build_number)),
+               toString(properties.trace), toString(properties.how), toString(properties.uuid),
+               count(), groupUniqArray(distinct_id), max(toFloat(properties.secs)),
+               any(toString(properties.stack)), any(toString(properties.os_build))
         FROM events
         WHERE event IN ('app_hang', 'tap_unanswered') AND timestamp >= now() - INTERVAL %d DAY %s
-        GROUP BY 1, 2, 3, 4 ORDER BY 6 DESC, 5 DESC
+        GROUP BY 1, 2, 3, 4, 5, 6
         LIMIT %d""" % (int(days), ("AND " + ours) if ours else "", ROW_LIMIT))
+    if rows is None:
+        return None
+    groups = {}
+    for ev, os_name, build, trace, how, uuid, n, phones, secs, stack, os_build in rows:
+        where = hang_place(stack, uuid) if stack else (trace or how or "?")
+        g = groups.setdefault((ev, platform(os_name), str(build or "?"), where), {
+            "event": ev, "platform": platform(os_name), "build": str(build or "?"), "signature": where,
+            "n": 0, "ended": 0, "phones": set(), "ended_phones": set(), "secs": 0,
+            "stack": stack, "uuid": uuid, "os_build": os_build})
+        g["n"] += n
+        g["phones"] |= set(phones)
+        g["secs"] = max(g["secs"], secs or 0)
+        if how == "ended":
+            g["ended"] += n
+            g["ended_phones"] |= set(phones)
+    return sorted(groups.values(), key=lambda g: (-len(g["phones"]), -g["n"]))
+
+
+def _ours_line(frame, uuid):
+    image, _, off = frame.partition("+")
+    if image not in IOS_CODE or _hex(off) is None:
+        return None
+    import crash_symbols
+    hit = crash_symbols.lookup(uuid, _hex(off))
+    return hit.split(" < ")[0] if hit else None
+
+
+def hang_place(stack, uuid):
+    """What one iPhone freeze is called: the line of ours nearest the top, or, when
+    only the system's code was running (SwiftUI laying a screen out for ever),
+    whose. `main` is under every stack and names nothing."""
+    frames = (stack or "").split(";")
+    ours = [f for f in frames if f.partition("+")[0] in IOS_CODE]
+    for f in ours:
+        line = _ours_line(f, uuid) or f
+        if not line.startswith(("main ", "static AncientTreesApp.$main", "__debug_main")):
+            return "hang @ " + line
+    top = [f.partition("+")[0] for f in frames if not f.startswith("libsystem")]
+    return "hang in " + (top[0] if top else "?") + ", no line of ours"
+
+
+def hang_stack(g):
+    """The whole stack in words: our lines from the symbol map, Apple's from this
+    Mac's copy of that iOS version's symbols (Xcode keeps one per phone it met)."""
+    import glob
+    import subprocess
+    roots = glob.glob(os.path.expanduser(
+        "~/Library/Developer/Xcode/iOS DeviceSupport/*(%s)*/Symbols" % (g["os_build"] or "-")))
+    out = []
+    for f in (g["stack"] or "").split(";"):
+        image, _, off = f.partition("+")
+        said = _ours_line(f, g["uuid"])
+        if not said and roots:
+            for sub in ("System/Library/Frameworks/%s.framework/%s", "System/Library/PrivateFrameworks/%s.framework/%s"):
+                path = os.path.join(roots[0], sub % (image, image))
+                if os.path.exists(path):
+                    for arch in ("arm64e", "arm64"):
+                        got = subprocess.run(["xcrun", "atos", "-arch", arch, "-o", path, "-offset", off],
+                                             capture_output=True, text=True).stdout.strip()
+                        if got and not got.startswith("0x"):
+                            said = got
+                            break
+        out.append("%s  %s" % (image, said or off))
+    return out
+
+
+def hang_line(groups):
+    """What health.py says about the freezes nobody has looked into, or None."""
+    fixes = load_fixes()
+    fresh = [g for g in groups or [] if g["event"] == "app_hang" and not answer(g, fixes)
+             and (len(g["ended_phones"]) >= HANG_ENDED_PHONES or len(g["phones"]) >= HANG_PHONES)]
+    if not fresh:
+        return None
+    return ("; ".join("%s build %s: %s (%d phones, %d never came back, longest %ds)" % (
+        g["platform"], g["build"], g["signature"], len(g["phones"]), len(g["ended_phones"]), g["secs"]) for g in fresh)
+        + ". Dive in: python3 scripts/app_crashes.py --hangs, find the cause, fix it with a test, "
+          "record the signature in data/crash-fixes.json (CLAUDE.md rung 2)")
 
 
 def main():
@@ -378,7 +466,7 @@ def main():
     ap.add_argument("--days", type=int, default=14)
     ap.add_argument("--open", action="store_true", help="only crashes nobody answered")
     ap.add_argument("--all", action="store_true", help="keep our own testing in")
-    ap.add_argument("--hangs", action="store_true", help="Android freezes that passed and taps without an answer")
+    ap.add_argument("--hangs", action="store_true", help="freezes on both phones, with the stack, and taps without an answer")
     ap.add_argument("--rate", action="store_true",
                     help="per iPhone App Store build: phones that ended on screen, last %d days" % RATE_DAYS)
     a = ap.parse_args()
@@ -400,10 +488,14 @@ def main():
             print("No PostHog key (see scripts/posthog.py).")
             return 1
         if not rows:
-            print("No freezes and no unanswered taps in %d days (build 16 is the first that reports them)." % a.days)
-        for ev, build, trace, how, n, phones, secs in rows:
-            print("%s  build %s  %d times on %d phone(s), longest %ds  %s" % (
-                ev, build, n, phones, secs or 0, trace or how or ""))
+            print("No freezes and no unanswered taps in %d days (Android reports them from build 16, "
+                  "the iPhone from build 52)." % a.days)
+        for g in rows:
+            print("%s  %s build %s  %d times on %d phone(s), %d never came back, longest %ds" % (
+                g["event"], g["platform"], g["build"], g["n"], len(g["phones"]), g["ended"], g["secs"]))
+            print("    signature: %s" % g["signature"])
+            for line in hang_stack(g) if g["stack"] else []:
+                print("      " + line)
         return 0
     rows = load(a.days, a.all)
     if rows is None:

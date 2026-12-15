@@ -231,6 +231,12 @@ No dSYM goes
 to PostHog: app_crashes.py reads the line from our own symbol map
 (data/crash-symbols/, made by `release.py` for every new archive).
 
+**A freeze proves itself the same way** (iPhone, 2026-12-15): launch a Debug build
+with `-measure -freeze-now=6`, and `app_crashes.py --all --days 1 --hangs` shows it
+as passed; with `-freeze-now=60`, end the app after ten seconds and open it again,
+and it shows as never came back. Both with the line FreezeProbe.hold in the stack
+once the build has a symbol map.
+
 **During the phased release, read the rate per build** (2026-11-30):
 `python3 scripts/app_crashes.py --rate` lists, per App Store build, how many
 of the phones that opened it ended it on screen in two days; health.py turns
