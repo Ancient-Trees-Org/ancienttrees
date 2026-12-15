@@ -2819,6 +2819,22 @@
     "species": "Ginkgo"
    }
   },
+  "6d17334b-380d-44ce-a518-1ee44a4f8c57": {
+   "seen_at": "2026-12-15T13:45:38",
+   "tree": "yarpole/yrp_001",
+   "values": {
+    "age": null,
+    "girth_cm": 700,
+    "lat": 52.288747,
+    "lng": -2.804486,
+    "months": [
+     4
+    ],
+    "name": "Oak",
+    "note": null,
+    "species": "Oak"
+   }
+  },
   "6d933c25-008f-462c-9585-724e482542ad": {
    "seen_at": "2026-11-30T11:00:00",
    "tree": "varese/var_008",
@@ -3867,6 +3883,24 @@
     "name": "A tree I found",
     "note": null,
     "species": null
+   }
+  },
+  "a039e7c5-9e41-494e-80c0-34a237f0fa79": {
+   "seen_at": "2026-12-15T13:45:38",
+   "tree": "bradford-on-avon/bfa_001",
+   "values": {
+    "age": "150-250 years",
+    "girth_cm": null,
+    "lat": 51.346858,
+    "lng": -2.251137,
+    "months": [
+     12,
+     12,
+     12
+    ],
+    "name": "London Plane in Bradford-On-Avon",
+    "note": "952c6a19e7e7651a",
+    "species": "London Plane"
    }
   },
   "a03d05f6-a864-4cfa-9fec-c8f27daf62bc": {
