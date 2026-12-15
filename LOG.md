@@ -13,6 +13,14 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 session: our 300 most visited own trees rewritten short
+
+- **300 of our own 5,001 stories** (Hidde: "Ja, doe de 300"), in 161 places: 219 words on average before, 104 after (63 to 158), with the 66 translations that existed. Picked on people per tree since 2026-09-15: app opens plus the larger of GA visitors and Google clicks. They carry 45% of all visits to our own trees.
+- **Only cut and reworded from each tree's own old text, no new fact.** Every number and name in the new texts was checked against the old record. Six writing agents, brief with before-and-after examples; main session wrote the first twelve and read the English of all of them.
+- **Contradictions inside the old texts taken out on the way**: among them a tree said to predate an owner by "a century" that was seventy years (Farmleigh), and Pinchot as governor of the wrong state (Simsbury). brn_002's recognition line says 28 m like its field. lon_036's access line carries the Trust's warning about falling branches.
+- **Baseline for Search Console** (2026-09-15 to 12-14, these 300 pages): 63 clicks. Look again in four weeks before doing the next group.
+- **Still long**: about 4,700 own stories.
+
 ## 2026-12-15 session: the own-map walk tries twice
 
 - The 18:22 UTC deploy stopped in pagecheck's walk of your own map: the test account showed two other trees and not the one the walk collected. Every deploy before it passed, and the Android run, which uses the same account and the Heimanseik it showed, was busy at that minute. Likely a collision, not proven. walk_mine now runs once more from a new sign-in before it fails the deploy.
