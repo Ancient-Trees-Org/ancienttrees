@@ -191,7 +191,21 @@ def replies():
         reps = json.load(open(os.path.join(ROOT, "data", "outreach-replies.json"), encoding="utf-8"))["replies"]
     except (OSError, ValueError, KeyError):
         return set()
-    return {(r.get("to_address") or "").lower() for r in reps if r.get("to_address") and r.get("kind") != "auto"}
+    # "inbox" is a reply nobody has read yet, often a desk's acknowledgement
+    # (2026-12-15 audit: 6 of "7 answered" were unread); counted apart.
+    return {(r.get("to_address") or "").lower() for r in reps
+            if r.get("to_address") and r.get("kind") not in ("auto", "inbox")}
+
+
+def unread_replies():
+    """Press addresses whose reply sits unread in the mailbox (kind "inbox")."""
+    try:
+        reps = json.load(open(os.path.join(ROOT, "data", "outreach-replies.json"), encoding="utf-8"))["replies"]
+    except (OSError, ValueError, KeyError):
+        return set()
+    idx = batch_index()
+    return {(r.get("to_address") or "").lower() for r in reps
+            if r.get("kind") == "inbox" and (r.get("to_address") or "").lower() in idx}
 
 
 def refresh(doc):
@@ -416,8 +430,10 @@ def digest_parts():
     mailed = sum(v[0] for r in sc.values() for k, v in r.items() if k != "linkedin")
     talks = interviews()
     # Only markets that answered on the face; the full table folds away.
-    lines = ["<p>%d mailed, %d answered, %d interview%s%s.</p>" % (
-        mailed, total, len(talks), "" if len(talks) == 1 else "s",
+    unread = len(unread_replies() - replies())
+    lines = ["<p>%d mailed, %d answered, %d reply%s not read yet, %d interview%s%s.</p>" % (
+        mailed, total, unread, "" if unread == 1 else "s (often an automatic receipt)",
+        len(talks), "" if len(talks) == 1 else "s",
         (": " + ", ".join(h.escape(t) for t in talks)) if talks else "")]
     full = ["<table><tr><th>market</th><th>desk</th><th>named</th><th>LinkedIn</th></tr>"]
     for mid, r in sorted(sc.items(), key=lambda kv: -sum(v[0] for v in kv[1].values())):

@@ -4323,11 +4323,15 @@ def _contributor_days(key):
     listing per contributing account, a handful at our volume. Plus every
     signed-in tree submission with a photograph (the website form), by its
     created_at day."""
-    rows = _supa_rows("/rest/v1/sightings?select=user_id,photo&photo=not.is.null&order=id", key)
+    rows = _supa_rows("/rest/v1/sightings?select=user_id,photo,extra_photos&photo=not.is.null&order=id", key)
     want = collections.defaultdict(set)
     for r in rows or []:
         if not is_ours(r.get("user_id")):
             want[r["user_id"]].add(r["photo"])
+            # A photo added to the sighting later is an upload on its own
+            # day (2026-12-15 audit: 3 people's second day went uncounted).
+            for x in r.get("extra_photos") or []:
+                want[r["user_id"]].add(x)
     out = {}
     for uid, photos in want.items():
         req = urllib.request.Request(

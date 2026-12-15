@@ -76,8 +76,16 @@ def verdicts():
 
 
 def rows():
-    got = si.supa("/rest/v1/sightings?select=id,user_id,tree_id,name,species,note,photo,lat,lng,taken_at,updated_at"
-                  "&shared=eq.true&photo=not.is.null&order=updated_at.desc&limit=1000") or []
+    # Paged: one call stopped at 1,000 and the oldest shared photographs were
+    # never counted or shown (2026-12-15 audit: 1,284 shared, 284 left out).
+    got, page = [], 1000
+    while True:
+        part = si.supa("/rest/v1/sightings?select=id,user_id,tree_id,name,species,note,photo,lat,lng,taken_at,"
+                       "updated_at&shared=eq.true&photo=not.is.null&order=updated_at.desc,id"
+                       "&limit=%d&offset=%d" % (page, len(got))) or []
+        got += part
+        if len(part) < page:
+            break
     return [r for r in got if not ours.is_ours(r.get("user_id"))]
 
 
