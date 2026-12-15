@@ -3140,6 +3140,22 @@
     "species": "Bodhi Tree"
    }
   },
+  "7f2e1555-bd1c-427f-bd62-f935e0f26870": {
+   "seen_at": "2026-12-15T16:01:31",
+   "tree": "copenhagen/cop_064",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 55.644122,
+    "lng": 12.516438,
+    "months": [
+     12
+    ],
+    "name": "Caucasian Elm in Copenhagen",
+    "note": "b6433eaccbe1b985",
+    "species": "Caucasian Elm"
+   }
+  },
   "7ff97b69-76b5-4905-80c2-7c7e901c31c0": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "crowhurst/crh_001",

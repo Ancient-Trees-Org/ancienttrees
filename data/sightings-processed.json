@@ -11538,7 +11538,8 @@
   "7f2e1555-bd1c-427f-bd62-f935e0f26870": {
    "outcome": "published",
    "tree_id": "cop_064",
-   "date": "2026-12-14"
+   "date": "2026-12-14",
+   "pin_checked": "2026-12-15"
   },
   "dee63f4b-2d09-449e-8a3d-51dd1f6074d5": {
    "outcome": "rejected",
