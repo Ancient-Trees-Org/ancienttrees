@@ -2346,7 +2346,7 @@ SPIKE_ONLY = ("iPhone deletions",)
 # of day_by_day_section() belongs to one; a new row left out of all four shows
 # under "Other" until it is placed.
 DAY_GROUPS = (
-    ("Arriving", ("Visitors", "iPhone downloads", "Android downloads", "iPhone deletions",
+    ("Arriving", ("Visitors", "iPhone downloads", "Android first opens", "iPhone deletions",
                   "New accounts")),
     ("Using", ("iPhone app phones", "Android app phones", "Trees opened in the app", "Saves", "Trees collected")),
     ("Giving", ("New trees added", "Website photos", "iPhone photos", "Android photos", "Tree notes",
@@ -2458,7 +2458,7 @@ def day_by_day_section(today):
         # iPhone and Android side by side; the Android waitlist row gave way
         # to Android downloads once the app was out (Hidde, 2026-12-14:
         # "android signup list can be replaced with android downloads").
-        "Visitors", "New accounts", "Saves", "iPhone downloads", "Android downloads",
+        "Visitors", "New accounts", "Saves", "iPhone downloads", "Android first opens",
         "iPhone deletions", "iPhone app phones", "Android app phones", "Trees opened in the app", "Trees collected",
         "New trees added") + tuple(k for k in FEEDBACK_KINDS if k != "Play Store reviews") + (
         "Worth-it votes", "Ambassador asks", "Website photos", "iPhone photos",
@@ -2620,7 +2620,7 @@ def day_by_day_section(today):
                 fill("Android app phones", ((r[0], int(r[4])) for r in rows))
                 fill("Trees opened in the app", ((r[0], int(r[2])) for r in rows))
                 fill("Trees collected", ((r[0], int(r[3])) for r in rows))
-                # Android downloads: the day a phone first opened the new
+                # Android first opens (named downloads until Hidde, 2026-12-15): the day a phone first opened the new
                 # Android app (build 6+), the headline's new_android() per
                 # day. Play's own install count is behind Play Console, which
                 # we do not script (one door to Google).
@@ -2633,7 +2633,7 @@ def day_by_day_section(today):
                     WHERE first >= toDateTime('%s 00:00:00')
                     GROUP BY 1""" % (("AND " + ours) if ours else "", days[0]),
                     ph_key, project)
-                fill("Android downloads", ((r[0], int(r[1])) for r in first))
+                fill("Android first opens", ((r[0], int(r[1])) for r in first))
                 # A phone that came on four days is one phone, not four.
                 week = _posthog("""
                     SELECT count(DISTINCT if(properties.os LIKE 'Android%%', NULL, distinct_id)),
