@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 reader judge: a giant chestnut above Villafranca del Bierzo
+
+- New tree from a reader: **The Giant Chestnut of Ribón** (villafranca-del-bierzo/vfb_001), a new one-tree place in León, Spain. It stands in a chestnut grove near Ribón, on the road from Villafranca del Bierzo to Villar de Acero. Their photograph shows a huge hollow veteran: a ring of fluted, mossy stems, one torn open to red heartwood, still in leaf. It goes live with their photograph. Their age (800 years) and girth (16 m) are in the story as their figures. The pin is the one they placed by hand, so it is approximate. The access line says we do not know who owns the grove. The best-known chestnut in the area is El Campano of Villar de Acero, but nothing shows this is that tree, so the page does not claim it. Titles are in all seven app languages. City names have been looked up.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, new feedback, further photos or unquoted reader words.
+
 ## 2026-12-15 reader judge: the fig with painted roots in Mumbai
 
 - New tree from a reader: **The Fig with the Painted Roots** (mumbai/mum_003), on Roychand Avenue near Hutatma Chowk in Fort. It grows behind railings on top of a wall, and its roots pour down a mural of painted computer keys, each root painted a different colour. It goes live with their photograph and their words quoted. Their girth (about 3 m) is in the story as their figure. The species is kept as Ficus sp., though the leaves look like a peepal. The pin is the one they placed by hand, so it is approximate; the address comes from looking it up in OpenStreetMap. Mumbai now has three trees, and its intro, question texts and FAQ say three. Titles are in all seven app languages.

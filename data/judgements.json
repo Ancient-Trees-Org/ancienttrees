@@ -115,6 +115,34 @@
    "agreed": null
   },
   {
+   "id": "lead:aec926d6-1b2f-4e76-9d35-d3e0093203da",
+   "seen": "2026-12-15",
+   "kind": "a tree we do not map",
+   "tree": "Sweet Chestnut",
+   "city": null,
+   "species": "Sweet Chestnut",
+   "photo": "p_bbadb8facd85c35a93d3f99d/AEC926D6-1B2F-4E76-9D35-D3E0093203DA.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 1600,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Sweet Chestnut"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a huge hollow veteran sweet chestnut, a ring of fluted mossy stems, one split open, still in leaf; plainly special. Hand-placed pin near Ribon, Villafranca del Bierzo, so approximate. Live as villafranca-del-bierzo/vfb_001; the reader's 800 years and 16 m girth stated as theirs.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:10dea691-432d-4aff-a748-0eb2ab9ca6e9",
    "seen": "2026-12-14",
    "kind": "a tree we do not map",

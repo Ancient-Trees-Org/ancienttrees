@@ -20216,6 +20216,39 @@
    "seen": "2026-12-15",
    "judged": "2026-12-15",
    "published_as": "mumbai/mum_003"
+  },
+  {
+   "sighting_id": "aec926d6-1b2f-4e76-9d35-d3e0093203da",
+   "user_id": "p_bbadb8facd85c35a93d3f99d",
+   "mine": false,
+   "name": "Sweet Chestnut",
+   "unsure_among": null,
+   "species": "Sweet Chestnut",
+   "age": "800",
+   "girth_cm": 1600,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 42.7198533336377,
+   "longitude": -6.79413205460685,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_bbadb8facd85c35a93d3f99d/AEC926D6-1B2F-4E76-9D35-D3E0093203DA.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-15: a huge veteran sweet chestnut from its foot: a ring of fluted, mossy stems around a hollow core, one stem split open on the left with red heartwood, still in leaf, burrs on the ground, daylight, colour. Live as villafranca-del-bierzo/vfb_001 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-15",
+   "judged": "2026-12-15",
+   "published_as": "villafranca-del-bierzo/vfb_001"
   }
  ]
 }
