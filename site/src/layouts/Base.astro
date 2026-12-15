@@ -207,7 +207,7 @@ const robotsName = noindexScope(Astro.url.pathname) === "google" ? "googlebot" :
       Baymard's finding; the suggestions hang UNDER it as on the homepage.
       Phone: the magnifier below opens a full-screen search, Wikipedia's
       mobile pattern. Both hidden where the page already shows a field. */}
-  <div class="bar-find only-desktop"><Fragment set:html={searchForm("bar", "bar-q", "bar-search", false, t.searchPlaceholder)} /></div>
+  <div class="bar-find only-desktop"><Fragment set:html={searchForm("bar", "bar-q", "bar-search", lang)} /></div>
   {/* Below 800px the bar is the mark, the app pill and one menu button, and
       every DESTINATION lives in the panel: Map, the browse facets and the
       account (Hidde, 2026-08-20: "gooi dan alles onder het hamburger menu").
@@ -225,7 +225,7 @@ const robotsName = noindexScope(Astro.url.pathname) === "google" ? "googlebot" :
       <div class="nav-drop-menu nav-search-panel">
         <div class="nav-search-top">
           <button type="button" class="nav-search-back" data-nav-close aria-label={t.back}><Fragment set:html={icon("arrow-left", "bold")} /></button>
-          <Fragment set:html={searchForm("bar-m", "bar-q-m", "bar-search-m", false, t.searchPlaceholder)} />
+          <Fragment set:html={searchForm("bar-m", "bar-q-m", "bar-search-m", lang)} />
         </div>
       </div>
     </details>

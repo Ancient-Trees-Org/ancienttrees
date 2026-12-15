@@ -5815,6 +5815,22 @@ QUESTION_SLUGS = {
 }
 
 
+def check_search_fields_speak_the_pages_language():
+    """No translated page carries the English search field (Hidde, 2026-12-15:
+    "translate search fields"). The map's and the homepage's fields fell back
+    to English while the bar's beside them was translated."""
+    out = []
+    for lang in LANGS:
+        lang_root = DIST / lang
+        pages = [DIST / f"{lang}.html"] + (sorted(lang_root.rglob("*.html")) if lang_root.is_dir() else [])
+        bad = [p for p in pages if p.is_file()
+               and 'placeholder="Search a city or tree"' in p.read_text(encoding="utf-8", errors="ignore")]
+        if bad:
+            out.append(f"{len(bad)} {lang} page(s) show the English search field, e.g. {bad[0].relative_to(DIST)}: "
+                       "pass the page's language to searchForm() (site/src/lib/search-form.ts)")
+    return out
+
+
 def check_every_language_gets_the_same_controls():
     """A feature shipped in English must reach all seven languages.
 
@@ -6399,6 +6415,7 @@ def main():
     failures += check_approved_photos_reach_the_feed()
     failures += check_every_feed_field_reaches_the_app()
     failures += check_every_language_gets_the_same_controls()
+    failures += check_search_fields_speak_the_pages_language()
     pages = sorted(DIST.rglob("*.html"))
     if not pages:
         print(f"QA: no pages found under {DIST}, run (cd site && npx astro build) first")

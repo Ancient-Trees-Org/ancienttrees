@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 session: the search fields speak the page's language
+
+- **The map's and the homepage's search field** are translated in all seven languages (Hidde: "translate search fields"); the bar's field already was. Portuguese now says "Pesquisa" (tu), not "Pesquise".
+- **The list under every search field** too: Places, Species, Trees, Near you, Trees near me, Start here and the counts, in the app's words. "Trees near me" on a translated page now opens the map in that language instead of the English one. Place and country names stay English, as on the pages.
+- qa `check_search_fields_speak_the_pages_language()` refuses an English field on a translated page.
+
 ## 2026-12-15 reader judge: the Battle of Franklin Osage orange is live
 
 - **New tree: [The Battle of Franklin Osage Orange](https://ancienttrees.app/franklin-tennessee/fwo_002)** (sighting 30ddde6f, app). It stands in the garden beside Carnton House, the Confederate field hospital of 30 November 1864. The Tennessee Urban Forestry Council lists it as a Historic Tree, about 7 ft across and 90 ft tall (height_m 27 from that registry). The reader's photograph leads, with their view up the trunk in the gallery. Their third photograph was the lead again, recorded as already live. The pin was placed by hand, so it is approximate. Paid entry: `paid_entry` true, and `access` passes on the reader's hint that the desk may let you walk to the tree alone. The reader's 210 cm looks like a diameter, not a girth, so it stayed out of `girth_cm`. Seven app titles applied. Franklin, Tennessee now has two trees: intro, meta, question texts and FAQ rewritten to cover both.

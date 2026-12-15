@@ -2,6 +2,14 @@
  "_about": "Every way the maps differ between website, iPhone and Android, and what is owed. scripts/mapparity.py refuses a push that changes one platform's map without touching this file; qa check_map_parity_ledger() holds its shape. status: open (a platform owes the change), one-sided (different on purpose, with why), done. Hidde, 2026-11-20: \"niet alles moet hetzelfde maar als het kan wel\".",
  "rows": [
   {
+   "what": "The map's search field and the heads and counts in its list are in the page's or phone's language",
+   "since": "2026-12-15",
+   "web": "search-form.ts searchForm(..., lang) and searchWidgetJs(lang), strings in ui-strings.ts and i18n.ts",
+   "ios": "MapSearch.swift, Localizable.xcstrings: already translated",
+   "android": "MapSearch.kt, values-*/strings.xml: already translated",
+   "status": "done"
+  },
+  {
    "what": "The Android map works out its pins off the main thread and reports a tap that opens nothing",
    "since": "2026-12-15",
    "web": "No change: no reader has reported a map that freezes there",

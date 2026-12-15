@@ -180,7 +180,7 @@ export const UI: Record<Lang, UiStrings> = {
     collections: "Coleções", yours: "O teu perfil", savedTrees: "As minhas árvores",
     yourAccount: "Definições", suggestTree: "Adicionar uma árvore",
     sponsor: "Apoiar o projeto", getApp: "Obter a app", theApp: "A app",
-    account: "Conta", activity: "Atividade", seeAll: "Ver tudo", search: "Pesquisar", searchPlaceholder: "Pesquise uma cidade ou árvore", back: "Voltar", menu: "Menu", support: "Ajuda", privacy: "Privacidade",
+    account: "Conta", activity: "Atividade", seeAll: "Ver tudo", search: "Pesquisar", searchPlaceholder: "Pesquisa uma cidade ou árvore", back: "Voltar", menu: "Menu", support: "Ajuda", privacy: "Privacidade",
     terms: "Termos",
     copyright: "Direitos de autor",
     takePart: "Participa", signIn: "Iniciar sessão", close: "Fechar",

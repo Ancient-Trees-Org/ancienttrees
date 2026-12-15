@@ -56,7 +56,7 @@ const description = U.exploreDescription;
 const exploreVariants: Record<string, string> = { en: "/explore" };
 for (const l of translatedLanguages()) exploreVariants[l] = `/${l}/explore`;
 
-const searchFormHtml = searchForm("explore", "ex-q", "ex-search");
+const searchFormHtml = searchForm("explore", "ex-q", "ex-search", lang);
 // THE ONE MAP'S WORLD VIEW (map-page-script.ts, 2026-11-29: "dit is de hele
 // reden dat ik naar 1 kaartscript wil"): the same script as every place's
 // map, with no place of its own; the list's data written into the page.

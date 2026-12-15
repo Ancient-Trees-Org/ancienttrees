@@ -3,12 +3,14 @@
 // search_form()/SEARCH_WIDGET_JS, build_site.py:2087-2225. One shared
 // /search-index.json, so home and /explore cannot drift apart.
 import { ui } from "./i18n";
+import { chrome } from "./ui-strings";
 import { icon } from "./icons";
 import { SUPABASE_URL, SUPABASE_KEY } from "./site-config";
 
-export function searchForm(ctx: string, inputId: string, formClass: string, withButton = false, placeholder = "Search a city or tree"): string {
+export function searchForm(ctx: string, inputId: string, formClass: string, lang: string, withButton = false): string {
+  const { search, searchPlaceholder: placeholder } = chrome(lang);
   const ico = withButton
-    ? '<button type="submit" class="search-ico" aria-label="Search">' +
+    ? `<button type="submit" class="search-ico" aria-label="${search}">` +
       '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">' +
       '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></button>'
     : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">' +
@@ -22,8 +24,8 @@ export function searchForm(ctx: string, inputId: string, formClass: string, with
   );
 }
 
-/** The widget in the page's language. Only the empty-place answer is
- * translated so far (2026-10-25); the older section heads are still English. */
+/** The widget in the page's language, its heads and counts included
+ * (2026-12-15). Place names stay as their pages write them. */
 export function searchWidgetJs(lang = "en"): string {
   const U = ui(lang);
   const S = {
@@ -32,6 +34,9 @@ export function searchWidgetJs(lang = "en"): string {
     explore: lang === "en" ? "/explore" : `/${lang}/explore`,
     recent: U.searchRecent, clearAll: U.searchClearAll, removeRecent: U.searchRemoveRecent,
     clear: U.searchClear, people: U.searchPeople,
+    places: U.searchPlaces, species: chrome(lang).species, trees: U.searchTrees,
+    nearYou: U.searchNearYou, nearMe: U.searchNearMe, nearMeSub: U.searchNearMeSub, start: U.searchStart,
+    oneTree: U.searchOneTree, nTrees: U.searchNTrees, nCities: U.searchNCities, nPlaces: U.searchNPlaces, nMapped: U.searchNMapped,
   };
   return `
 <script>
@@ -297,6 +302,8 @@ export function searchWidgetJs(lang = "en"): string {
     drop.hidden = true; active = -1;
   }
   function fill(s, v) { return s.replace(/\\{(\\w+)\\}/g, function(m, k) { return v[k] !== undefined ? v[k] : m; }); }
+  function cnt(s, n) { return escT(fill(s, { n: n })); }
+  function treeN(n) { return cnt(n === 1 ? STR.oneTree : STR.nTrees, n); }
   // One list of our own rows under their heads; lastKind lets a caller
   // continue a section it already opened.
   function listHtml(res, lastKind) {
@@ -304,27 +311,27 @@ export function searchWidgetJs(lang = "en"): string {
       var name, sec, head = '';
       if (r.kind === 'country') {
         name = r.it.country;
-        sec = r.it.cities + ' cities &middot; ' + r.it.n + ' trees';
+        sec = cnt(STR.nCities, r.it.cities) + ' &middot; ' + treeN(r.it.n);
       } else if (r.kind === 'state') {
         name = r.it.state;
-        sec = r.it.places + ' places &middot; ' + r.it.n + ' trees &middot; United States';
+        sec = cnt(STR.nPlaces, r.it.places) + ' &middot; ' + treeN(r.it.n) + ' &middot; United States';
       } else if (r.kind === 'city') {
         name = r.it.city;
-        sec = r.it.n + (r.it.n === 1 ? ' tree' : ' trees') + ' &middot; ' + escT(r.it.country);
+        sec = treeN(r.it.n) + ' &middot; ' + escT(r.it.country);
       } else if (r.kind === 'species') {
         name = r.it.n;
         // The scientific name under the common one, in italics, which is how
         // iNaturalist lays out a taxon row; it is also the only way a person
         // who typed the Latin can see why this row answered.
         sec = (r.via ? escT(r.via) + ' &middot; ' : '') +
-              (r.it.lh ? r.it.lh + ' &middot; ' : '') + r.it.count + ' mapped';
+              (r.it.lh ? r.it.lh + ' &middot; ' : '') + cnt(STR.nMapped, r.it.count);
       } else {
         name = r.it.n;
         sec = escT(r.it.c);
       }
-      var label = (r.kind === 'country' || r.kind === 'state' || r.kind === 'city') ? 'Places'
-                : r.kind === 'species' ? 'Species' : 'Trees';
-      if (label !== lastKind) { head = '<div class="ats-head">' + label + '</div>'; lastKind = label; }
+      var label = (r.kind === 'country' || r.kind === 'state' || r.kind === 'city') ? STR.places
+                : r.kind === 'species' ? STR.species : STR.trees;
+      if (label !== lastKind) { head = '<div class="ats-head">' + escT(label) + '</div>'; lastKind = label; }
       // A place row says which place it is, so the search on /explore can
       // move the map there instead of leaving it (go() below).
       var pk = r.kind === 'country' ? ' data-pk="country" data-pv="' + escT(r.it.country).replace(/"/g, '&quot;') + '"'
@@ -367,7 +374,7 @@ export function searchWidgetJs(lang = "en"): string {
     // Our places that only contain the letters (Oberndorf for "bern") go: the
     // visitor meant the town. Species and trees follow the nearest tree.
     var ourOther = res.filter(function(r) { return r.kind !== 'city' && r.kind !== 'country' && r.kind !== 'state'; });
-    html += '<div class="ats-head">Places</div>' + hits.map(function(p) {
+    html += '<div class="ats-head">' + escT(STR.places) + '</div>' + hits.map(function(p) {
       return row(p[0], escT(PL.k[p[2]]) + ' &middot; ' + escT(STR.onMap),
                  STR.explore + '#@' + p[3] + ',' + p[4] + ',' + encodeURIComponent(p[0]), null,
                  rk('place', (+p[3]).toFixed(4) + ',' + (+p[4]).toFixed(4)));
@@ -401,16 +408,16 @@ export function searchWidgetJs(lang = "en"): string {
       var it, h;
       if (r.kind === 'city') {
         it = IDX.c.filter(function(c) { return c.u === r.key; })[0];
-        if (it) h = { n: it.city, s: it.n + (it.n === 1 ? ' tree' : ' trees') + ' &middot; ' + escT(it.country), u: '/' + it.u,
+        if (it) h = { n: it.city, s: treeN(it.n) + ' &middot; ' + escT(it.country), u: '/' + it.u,
                       pk: ' data-pk="city" data-pv="' + escA(it.u) + '"' };
       } else if (r.kind === 'country') {
         it = IDX.k.filter(function(k) { return k.country === r.key; })[0];
-        if (it) h = { n: it.country, s: it.cities + ' cities &middot; ' + it.n + ' trees',
+        if (it) h = { n: it.country, s: cnt(STR.nCities, it.cities) + ' &middot; ' + treeN(it.n),
                       u: STR.explore + '#country=' + encodeURIComponent(it.country),
                       pk: ' data-pk="country" data-pv="' + escA(it.country) + '"' };
       } else if (r.kind === 'species') {
         it = IDX.s.filter(function(s) { return s.n === r.key; })[0];
-        if (it) h = { n: it.n, s: (it.lh ? it.lh + ' &middot; ' : '') + it.count + ' mapped', u: '/' + it.u };
+        if (it) h = { n: it.n, s: (it.lh ? it.lh + ' &middot; ' : '') + cnt(STR.nMapped, it.count), u: '/' + it.u };
       } else if (r.kind === 'tree') {
         it = IDX.t.filter(function(t) { return t.i === r.key; })[0];
         if (it) h = { n: it.n, s: escT(it.c), u: '/' + it.u, pk: ' data-pk="tree" data-pv="' + escA(it.i) + '"' };
@@ -446,17 +453,17 @@ export function searchWidgetJs(lang = "en"): string {
     var html = '';
     var rec = recents();
     if (rec.length) html += recentHtml(rec);
-    html += '<div class="ats-head">Near you</div>' +
-            row('Trees near me', 'open the map at your location', '/explore#near', 'ats-near');
+    html += '<div class="ats-head">' + escT(STR.nearYou) + '</div>' +
+            row(STR.nearMe, escT(STR.nearMeSub), STR.explore + '#near', 'ats-near');
     // The most VISITED pages, not the deepest (Hidde, 2026-09-26): the v field is
     // their search traffic, refreshed daily. Tree count only breaks ties and
     // fills in for pages nobody has visited yet. The app sorts the same way.
     var top = IDX.c.slice().sort(function(a, b) {
       return (b.v || 0) - (a.v || 0) || b.n - a.n;
     }).slice(0, 5);
-    html += '<div class="ats-head">Start here</div>';
+    html += '<div class="ats-head">' + escT(STR.start) + '</div>';
     html += top.map(function(c) {
-      return row(c.city, c.n + (c.n === 1 ? ' tree' : ' trees') + ' &middot; ' + escT(c.country), '/' + c.u,
+      return row(c.city, treeN(c.n) + ' &middot; ' + escT(c.country), '/' + c.u,
                  null, rk('city', c.u));
     }).join('');
     drop.innerHTML = html;
