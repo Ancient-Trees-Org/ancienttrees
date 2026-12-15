@@ -2462,7 +2462,10 @@ def search_clicks(days, text=None):
         text = SEARCH_TEXT
     if text is None:
         with open(os.path.join(ROOT, "DATA.md"), encoding="utf-8") as fh:
-            text = re.split(r"^## ", fh.read(), maxsplit=2, flags=re.M)[1]
+            # The newest day, not the weekly analysis that can stand above it.
+            m = re.search(r"^## \d{4}-\d{2}-\d{2} \(previous UTC day\)$(.*?)(?=^## |\Z)",
+                          fh.read(), flags=re.M | re.S)
+            text = m.group(1) if m else ""
     short = {d[5:]: d for d in days}
     out = {}
     for name, head, col in (("Google clicks", "Google, the last 10 days", 0),

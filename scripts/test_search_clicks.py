@@ -4,7 +4,9 @@ search tables, and a day not reported yet is never a zero (2026-12-15).
 
     python3 scripts/test_search_clicks.py
 """
+import datetime
 import os
+import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -40,8 +42,13 @@ def main():
     assert got["Google clicks"] == ({"2026-12-12": 4, "2026-12-13": 6}, {"2026-12-14"}), got
     assert got["Bing clicks"] == ({"2026-12-11": 17, "2026-12-12": 6}, {"2026-12-13", "2026-12-14"}), got
     assert dd.search_clicks(DAYS, "Search Console: fetch failed today") == {}
-    # The real digest still has the shape this reads.
-    assert set(dd.search_clicks(DAYS, None) or {}) <= {"Google clicks", "Bing clicks"}
+    # The newest real entry gives both rows, also on a Tuesday with a weekly
+    # analysis above it (2026-12-15: that read as no clicks at all).
+    text = open(os.path.join(dd.ROOT, "DATA.md"), encoding="utf-8").read()
+    last = datetime.date.fromisoformat(re.search(r"^## (\S+) \(previous UTC day\)$", text, re.M).group(1))
+    real = dd.search_clicks([(last - datetime.timedelta(days=i)).isoformat() for i in range(6, -1, -1)])
+    for name, label in (("Google clicks", "Google, the last 10 days"), ("Bing clicks", "| Day | Impressions | Clicks")):
+        assert label not in text[:text.find("\n## ", text.find(last.isoformat() + " (prev") + 5)] or name in real, (name, real)
     arriving = dict(dd.DAY_GROUPS)["Arriving"]
     assert arriving[:3] == ("Visitors", "Google clicks", "Bing clicks")
     print("test_search_clicks ok")
