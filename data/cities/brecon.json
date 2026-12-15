@@ -2,7 +2,7 @@
   "city": "Brecon",
   "country": "United Kingdom",
   "status": "needs_curation",
-  "intro": "Brecon is a small market and cathedral town at the foot of the Brecon Beacons in mid Wales, where the Usk and the Honddu meet. Its first tree on this map came from a reader: a cedar of Lebanon on the lawn beside the cathedral, sent with a second photograph looking out under its branches to the bare hills beyond the roofs of the close. It is free to see, in the cathedral grounds, and its age and girth are still open questions.",
+  "intro": "Brecon is a small market and cathedral town at the foot of the Brecon Beacons in mid Wales, where the Usk and the Honddu meet. Its first tree on this map came from a visitor: a cedar of Lebanon on the lawn beside the cathedral, sent with a second photograph looking out under its branches to the bare hills beyond the roofs of the close. It is free to see, in the cathedral grounds, and its age and girth are still open questions.",
   "meta_description": "The cedar of Lebanon beside Brecon Cathedral, with a view of the Brecon Beacons under its branches. Free to see in the cathedral close.",
   "hero_tree_id": "brk_001",
   "oldest_tree_id": "brk_001",
@@ -17,7 +17,7 @@
         "longitude": -3.3926687797598,
         "neighbourhood": "Cathedral close"
       },
-      "story": "A cedar of Lebanon spreads its flat shelves of needles over the lawn beside Brecon Cathedral, close enough that its longest branches reach towards the tower. A reader photographed it for us and wrote: “Next to Brecon Cathedral. Wonderful view of hills in distance.” Their second picture shows what they meant. Looking out under the cedar's lower branches, past the old stone roofs and chimneys of the close, a bare summit of the Brecon Beacons fills the gap.\n\nNobody has told us its age or its girth yet. The photograph shows a single straight trunk with ivy at its foot, forking high up into a few heavy limbs that carry the dark, layered crown out sideways, the shape a cedar takes when it has had room to grow on its own.\n\nThe lawn is part of the cathedral close, which is open to visitors. If you know when it was planted, or you have a tape and a minute, tell us on this page and it will go into the record.",
+      "story": "A cedar of Lebanon on the lawn beside Brecon Cathedral. From under its lower branches you see a summit of the Brecon Beacons above the roofs of the close. The cathedral close is open to visitors.",
       "how_to_recognise": "A tall cedar of Lebanon with a single straight trunk and flat, dark layers of needles, on the lawn beside the cathedral tower.",
       "verified_sources": [],
       "found_by_reader": {
@@ -68,8 +68,8 @@
     }
   ],
   "question_meta": "The cedar of Lebanon beside Brecon Cathedral, with the Brecon Beacons in view under its branches. Where it stands and how to see it.",
-  "question_answer": "The best-known tree we map in Brecon is a cedar of Lebanon (Cedrus libani) on the lawn beside Brecon Cathedral. A reader photographed it for us, with a view of the Brecon Beacons under its branches. It is free to see in the cathedral close; its age has not been recorded.",
-  "question_context": "The tree came to us from a reader's photographs, taken beside it, and their note: “Next to Brecon Cathedral. Wonderful view of hills in distance.” No register, plaque or published survey that we have found gives its age, height or girth, so those are left open for readers to fill in. What the photographs show is a tall cedar with one straight trunk, ivy at its foot, and flat dark layers of needles held out on a few heavy limbs, standing on the open lawn near the cathedral tower. The reader's second picture looks out under its lower branches, past the stone roofs and chimneys of the close, to a bare summit of the Brecon Beacons. Cedars of Lebanon take this layered, wide shape when they grow in the open with room on every side, which is why they look so different in a churchyard than in a forest. The cathedral close is open to visitors, and the lawn can be walked to from the town centre. A measurement or a planting date from anyone who knows the close would be the next thing to add to its page.",
+  "question_answer": "The best-known tree we map in Brecon is a cedar of Lebanon (Cedrus libani) on the lawn beside Brecon Cathedral. A visitor photographed it for us, with a view of the Brecon Beacons under its branches. It is free to see in the cathedral close; its age has not been recorded.",
+  "question_context": "The tree came to us from a visitor's photographs, taken beside it, and their note: “Next to Brecon Cathedral. Wonderful view of hills in distance.” No register, plaque or published survey that we have found gives its age, height or girth, so those are left open for visitors to fill in. What the photographs show is a tall cedar with one straight trunk, ivy at its foot, and flat dark layers of needles held out on a few heavy limbs, standing on the open lawn near the cathedral tower. The visitor's second picture looks out under its lower branches, past the stone roofs and chimneys of the close, to a bare summit of the Brecon Beacons. Cedars of Lebanon take this layered, wide shape when they grow in the open with room on every side, which is why they look so different in a churchyard than in a forest. The cathedral close is open to visitors, and the lawn can be walked to from the town centre. A measurement or a planting date from anyone who knows the close would be the next thing to add to its page.",
   "faq": [
     {
       "q": "What kind of tree is beside Brecon Cathedral?",

@@ -2,7 +2,7 @@
   "city": "MacGregor",
   "country": "Canada",
   "status": "needs_curation",
-  "intro": "MacGregor is a small town on the Manitoba prairie, on the Trans-Canada Highway between Winnipeg and Brandon. East of it a single big poplar stands alone in a field beside the highway, and travellers know it as the Halfway Tree, the marker of the halfway point between the two cities. A reader sent us its photograph and says it is over a hundred years old.",
+  "intro": "MacGregor is a small town on the Manitoba prairie, on the Trans-Canada Highway between Winnipeg and Brandon. East of it a single big poplar stands alone in a field beside the highway, and travellers know it as the Halfway Tree, the marker of the halfway point between the two cities. A visitor sent us its photograph and says it is over a hundred years old.",
   "meta_description": "The Halfway Tree beside the Trans-Canada Highway in Manitoba, a lone poplar marking the halfway point between Brandon and Winnipeg.",
   "hero_tree_id": "mcg_001",
   "oldest_tree_id": "mcg_001",
@@ -11,7 +11,7 @@
       "id": "mcg_001",
       "name": "The Halfway Tree",
       "species": "Poplar (Populus sp.)",
-      "age_estimate": "over 100 years, by a reader's estimate",
+      "age_estimate": "over 100 years, by a visitor's estimate",
       "age_min": 100,
       "location": {
         "address": "Field beside the Trans-Canada Highway (Highway 1) between Brandon and Winnipeg, east of MacGregor, Manitoba",
@@ -21,7 +21,7 @@
       },
       "how_to_recognise": "The only big tree standing alone in the open field beside the highway: a broad poplar with a short, thick grey trunk that forks low into a wide, leaning crown.",
       "access": "Seen from the highway and its shoulder; the field around it is farmland, so look from the roadside.",
-      "story": "\"This is the halfway tree,\" wrote the reader who sent it to us: \"a poplar tree over 100 years old signalling to travellers the halfway point between the cities of Brandon and Winnipeg.\"\n\nOn the prairie between those two cities the land runs flat to the horizon, and a single tree can be seen for kilometres. This one stands by itself in an open field beside the Trans-Canada Highway, with nothing near it but grass and the line of a shelterbelt far behind. The reader's photograph shows how big it is. A person standing at its foot reaches barely a quarter of the way up the trunk, which is short, thick and grey and forks low into great limbs that lean out to one side, carrying a crown far wider than the tree is tall. In their autumn picture the leaves have gone yellow and lie scattered over the grass; a second picture from the road shows it in summer green.\n\nIt looks like a cottonwood, the prairie's big poplar, but we would like a reader to confirm which poplar it is. The age is the reader's figure; we have no record of who planted it, or whether it grew here by itself.\n\nLook for it from the highway, a lone crown in the middle of the field.",
+      "story": "A poplar alone in an open field beside the Trans-Canada Highway, known as the Halfway Tree. The prairie is so flat here that a single tree can be seen for kilometres. It is probably a cottonwood, the prairie's big poplar.",
       "verified_sources": [],
       "age_basis": "source",
       "found_by_reader": {
@@ -69,9 +69,9 @@
       ]
     }
   ],
-  "question_meta": "The Halfway Tree in Manitoba: a lone poplar beside the Trans-Canada Highway between Brandon and Winnipeg, sent by a reader.",
+  "question_meta": "The Halfway Tree in Manitoba: a lone poplar beside the Trans-Canada Highway between Brandon and Winnipeg, sent by a visitor.",
   "question_answer": "The Halfway Tree stands alone in a field beside the Trans-Canada Highway east of MacGregor, Manitoba, roughly halfway between Brandon and Winnipeg. It is seen from the highway; the field is farmland.",
-  "question_context": "On the open prairie of southern Manitoba the land runs flat to the horizon, and a single big tree is a landmark for kilometres. Beside the Trans-Canada Highway east of MacGregor stands one that travellers have a name for: the Halfway Tree, which a reader tells us marks the halfway point between the cities of Brandon and Winnipeg. It is a poplar, probably a cottonwood, the prairie's big native poplar, and the reader puts it at over a hundred years old. Their photograph shows it standing alone in the middle of an open field, a short thick grey trunk forking low into great leaning limbs and a crown far wider than the tree is tall, with a person at its foot reaching barely a quarter of the way up the trunk. In autumn its leaves turn yellow; in summer it is a dark green dome against the sky. We have no record of who planted it, or whether it seeded itself. The field around it is farmland, so the tree is best seen from the roadside as you drive past. If you know its story, tell us on the tree's page.",
+  "question_context": "On the open prairie of southern Manitoba the land runs flat to the horizon, and a single big tree is a landmark for kilometres. Beside the Trans-Canada Highway east of MacGregor stands one that travellers have a name for: the Halfway Tree, which a visitor tells us marks the halfway point between the cities of Brandon and Winnipeg. It is a poplar, probably a cottonwood, the prairie's big native poplar, and the visitor puts it at over a hundred years old. Their photograph shows it standing alone in the middle of an open field, a short thick grey trunk forking low into great leaning limbs and a crown far wider than the tree is tall, with a person at its foot reaching barely a quarter of the way up the trunk. In autumn its leaves turn yellow; in summer it is a dark green dome against the sky. We have no record of who planted it, or whether it seeded itself. The field around it is farmland, so the tree is best seen from the roadside as you drive past. If you know its story, tell us on the tree's page.",
   "faq": [
     {
       "q": "Where is the Halfway Tree in Manitoba?",
@@ -83,7 +83,7 @@
     },
     {
       "q": "How old is the Halfway Tree?",
-      "a": "A reader puts it at over a hundred years old. We have no planting record yet; if you know one, tell us on the tree's page."
+      "a": "A visitor puts it at over a hundred years old. We have no planting record yet; if you know one, tell us on the tree's page."
     }
   ]
 }

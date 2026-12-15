@@ -2,8 +2,8 @@
   "city": "Thredbo",
   "country": "Australia",
   "status": "needs_curation",
-  "intro": "Thredbo is an alpine village in Kosciuszko National Park, in the Snowy Mountains of New South Wales, below Australia's highest peak. On the slopes near it a reader photographed a snow gum sprawling among granite boulders, its bark streaked grey, cream and olive, one of the rare healthy ones, they write, in a High Country where drought and a native beetle are killing many of the snow gums.",
-  "meta_description": "A healthy old snow gum among granite boulders near Thredbo, Kosciuszko National Park, sent by a reader: what it looks like and where.",
+  "intro": "Thredbo is an alpine village in Kosciuszko National Park, in the Snowy Mountains of New South Wales, below Australia's highest peak. On the slopes near it a visitor photographed a snow gum sprawling among granite boulders, its bark streaked grey, cream and olive, one of the rare healthy ones, they write, in a High Country where drought and a native beetle are killing many of the snow gums.",
+  "meta_description": "A healthy old snow gum among granite boulders near Thredbo, Kosciuszko National Park, sent by a visitor: what it looks like and where.",
   "hero_tree_id": "thr_001",
   "oldest_tree_id": "thr_001",
   "trees": [
@@ -19,7 +19,7 @@
       },
       "how_to_recognise": "A snow gum sprawling among big lichen-crusted granite boulders, several smooth trunks twisting out from one base, their bark streaked grey, cream and olive.",
       "access": "In Kosciuszko National Park, on the slopes near Thredbo, reached on foot; park entry fees apply to vehicles. Our pin marks the area.",
-      "story": "\"Snow Gum dieback is affecting a very large number of the trees across the Australian High Country,\" wrote the reader who sent us this tree from the slopes near Thredbo in Kosciuszko National Park. \"Weakened by drought, a native beetle is now attacking the Snow Gums. This beauty is one of the rare healthy specimens we came across.\"\n\nSnow gums are the trees of the Australian Alps, the eucalypts that hold the treeline, bent and shaped by snow and wind. This one sprawls among lichen-crusted granite boulders, its trunks twisting out from one base and dividing again and again into a tangle of limbs. The bark is what makes snow gums famous, and here it is at its best: smooth, pale grey streaked with cream and olive, shed in ribbons so that each limb looks freshly painted.\n\nWe do not know its age or girth. Snow gums often regrow from a buried root base after fire, so the stems can be much younger than the tree itself. If you know this one, tell us here.\n\nOur pin marks the area on the slope. Look for the granite boulders that cradle its base.",
+      "story": "A snow gum among granite boulders on the slopes near Thredbo, in Kosciuszko National Park. Snow gums hold the treeline of the Australian Alps, shaped by snow and wind. After a fire they often regrow from their roots, so the stems can be much younger than the tree. Our pin marks the area.",
       "verified_sources": [],
       "found_by_reader": {
         "sighting_id": "88830390-1b3a-4acb-81c0-8e97b27028ed",
@@ -50,9 +50,9 @@
       }
     }
   ],
-  "question_meta": "A healthy old snow gum among granite boulders near Thredbo, Kosciuszko National Park, sent by a reader: what it looks like and where.",
-  "question_answer": "A reader sent us a many-stemmed snow gum among granite boulders on the slopes near Thredbo, in Kosciuszko National Park, New South Wales.",
-  "question_context": "Thredbo is an alpine village in Kosciuszko National Park, in the Snowy Mountains of New South Wales. A reader sent us this snow gum from the slopes near it, and their note explains why it matters to them: dieback is affecting a very large number of snow gums across the Australian High Country, where drought has weakened the trees and a native beetle is now attacking them, and this was one of the rare healthy ones they came across. Snow gums are the trees of the Australian Alps, the eucalypts that hold the treeline, bent and shaped by snow and wind. This one sprawls among lichen-crusted granite boulders, several trunks twisting out from one base into a tangle of limbs, its smooth bark streaked grey, cream and olive where it sheds in ribbons. Snow gums often regrow from a buried root base after fire, so the stems can be younger than the tree itself. We do not know its age or girth. It is reached on foot in the national park.",
+  "question_meta": "A healthy old snow gum among granite boulders near Thredbo, Kosciuszko National Park, sent by a visitor: what it looks like and where.",
+  "question_answer": "A visitor sent us a many-stemmed snow gum among granite boulders on the slopes near Thredbo, in Kosciuszko National Park, New South Wales.",
+  "question_context": "Thredbo is an alpine village in Kosciuszko National Park, in the Snowy Mountains of New South Wales. A visitor sent us this snow gum from the slopes near it, and their note explains why it matters to them: dieback is affecting a very large number of snow gums across the Australian High Country, where drought has weakened the trees and a native beetle is now attacking them, and this was one of the rare healthy ones they came across. Snow gums are the trees of the Australian Alps, the eucalypts that hold the treeline, bent and shaped by snow and wind. This one sprawls among lichen-crusted granite boulders, several trunks twisting out from one base into a tangle of limbs, its smooth bark streaked grey, cream and olive where it sheds in ribbons. Snow gums often regrow from a buried root base after fire, so the stems can be younger than the tree itself. We do not know its age or girth. It is reached on foot in the national park.",
   "faq": [
     {
       "q": "Where is the snow gum near Thredbo?",
@@ -60,7 +60,7 @@
     },
     {
       "q": "Why are snow gums dying?",
-      "a": "The reader who sent this tree writes that drought has weakened snow gums across the High Country and a native beetle is now attacking them."
+      "a": "The visitor who sent this tree writes that drought has weakened snow gums across the High Country and a native beetle is now attacking them."
     },
     {
       "q": "Can I visit it?",

@@ -2,21 +2,21 @@
   "city": "Cobham",
   "country": "United Kingdom",
   "status": "needs_curation",
-  "intro": "Cobham is a village in north Kent, between Gravesend and Rochester, beside the park of Cobham Hall, a great house that is now a school and opens its house and grounds to the public on selected days. We map one tree here, sent to us by a reader who worked at the hall: a huge burred oak in the Pleasure Ground that, the story goes, already stood when Elizabeth I visited.",
-  "meta_description": "The Elizabethan oak in the Pleasure Ground at Cobham Hall, Kent: a huge burred trunk a reader photographed, its story and when you can visit.",
-  "question_meta": "Cobham's one mapped tree is a huge burred oak at Cobham Hall, about 500 years old by a reader's estimate.",
-  "question_answer": "The only tree we map in Cobham is the Elizabethan Oak of Cobham Hall, a pedunculate oak (Quercus robur) in the hall's Pleasure Ground. The reader who sent it puts it at about 500 years old; no register or written source we know of gives its age.",
-  "question_context": "A reader who worked at Cobham Hall photographed this oak in summer and sent it to us through the app, and that photograph and their note are what we know of it so far. The picture shows a very large pedunculate oak, its grey trunk swollen with burrs and opened high up by two round hollows, with a person reaching up against it who covers only a small part of it. The reader puts the tree at about 500 years old and says it is reputed to have stood when Queen Elizabeth I visited the hall. We have no register entry, girth or written record of the tree itself yet, so both the age and the royal story are the reader's. Old oaks with burrs and hollows like these are often many centuries old, but only a measurement or a document can narrow it down. Cobham Hall is a school, and its house and grounds open to visitors on selected days for guided tours. If you have measured the oak, or know its history, tell us on its page.",
+  "intro": "Cobham is a village in north Kent, between Gravesend and Rochester, beside the park of Cobham Hall, a great house that is now a school and opens its house and grounds to the public on selected days. We map one tree here, sent to us by a visitor who worked at the hall: a huge burred oak in the Pleasure Ground that, the story goes, already stood when Elizabeth I visited.",
+  "meta_description": "The Elizabethan oak in the Pleasure Ground at Cobham Hall, Kent: a huge burred trunk a visitor photographed, its story and when you can visit.",
+  "question_meta": "Cobham's one mapped tree is a huge burred oak at Cobham Hall, about 500 years old by a visitor's estimate.",
+  "question_answer": "The only tree we map in Cobham is the Elizabethan Oak of Cobham Hall, a pedunculate oak (Quercus robur) in the hall's Pleasure Ground. The visitor who sent it puts it at about 500 years old; no register or written source we know of gives its age.",
+  "question_context": "A visitor who worked at Cobham Hall photographed this oak in summer and sent it to us through the app, and that photograph and their note are what we know of it so far. The picture shows a very large pedunculate oak, its grey trunk swollen with burrs and opened high up by two round hollows, with a person reaching up against it who covers only a small part of it. The visitor puts the tree at about 500 years old and says it is reputed to have stood when Queen Elizabeth I visited the hall. We have no register entry, girth or written record of the tree itself yet, so both the age and the royal story are the visitor's. Old oaks with burrs and hollows like these are often many centuries old, but only a measurement or a document can narrow it down. Cobham Hall is a school, and its house and grounds open to visitors on selected days for guided tours. If you have measured the oak, or know its history, tell us on its page.",
   "hero_tree_id": "cob_001",
   "oldest_tree_id": "cob_001",
   "faq": [
     {
       "q": "How old is the oak at Cobham Hall?",
-      "a": "About 500 years by the estimate of the reader who sent it. No register or source we know of gives its age; if you know, tell us on its page."
+      "a": "About 500 years by the estimate of the visitor who sent it. No register or source we know of gives its age; if you know, tell us on its page."
     },
     {
       "q": "Did Elizabeth I really see this tree?",
-      "a": "The reader says the oak is reputed to have stood when Queen Elizabeth I visited the hall. We have no written record that ties the tree to the visit."
+      "a": "The visitor says the oak is reputed to have stood when Queen Elizabeth I visited the hall. We have no written record that ties the tree to the visit."
     },
     {
       "q": "Can you visit it?",
@@ -36,7 +36,7 @@
       },
       "how_to_recognise": "A huge oak in the Pleasure Ground whose grey trunk is swollen all over with burrs and opened high up by two round hollows like eyes, ivy thick around its foot.",
       "access": "In the grounds of Cobham Hall, a school. The house and grounds open to the public on selected days for guided tours; check the hall's open days before you go.",
-      "story": "\"This oak is located in the Pleasures Ground at Cobham Hall and reputedly was there when Queen Elizabeth I paid a visit to the hall,\" wrote the reader who sent it to us. They took the photograph while they were working at the hall.\n\nCobham Hall is the great house at Cobham, near Gravesend in Kent, now a school in a park of some 150 acres, and the Pleasure Ground is the garden around the house. The oak in the reader's picture is enormous. A person stands at its foot with both arms stretched up against the bark and covers only a small part of one side. The trunk is grey, cracked and swollen all over with burrs, and high up two round hollows open in it like eyes, under heavy limbs in full summer leaf. Ivy carpets the ground around its base.\n\nThe reader puts it at about 500 years. That is their estimate, and the queen is their story of it too; we have no written record of either yet. If you know its girth, or what the hall's own papers say about it, tell us here and we will add it.\n\nThe grounds are not open every day. Come on one of the hall's open days, when guided tours take visitors through the house and gardens, and ask for the old oak.",
+      "story": "An old oak in the garden of Cobham Hall, near Gravesend in Kent, its trunk swollen with burrs. The hall is now a school, and the grounds are not open every day. Come on an open day, when guided tours go through the house and gardens.",
       "verified_sources": [
         "https://www.cobhamhall.com/about-us/historic-house (Cobham Hall: the house and grounds of the 150-acre estate open to the public on selected days for guided tours; names where the tree stands, not the tree)"
       ],
@@ -53,7 +53,7 @@
       },
       "curation_status": "flagged",
       "verify_notes": "2026-12-12 reader judge: sent by a reader (297b5a3c-1075-4235-8832-e121b1c33af2, 2026-12-12, through the app) with the note naming the Pleasure Ground at Cobham Hall and Elizabeth I's visit, species Pedunculate Oak, age 500. Photograph viewed: a huge pedunculate oak in summer leaf, its grey trunk swollen with burrs and marked high up by two round hollows, a person reaching up against it for scale, ivy thick at its foot, woodland around, daylight, colour. The image is a 540 px square without camera data, so it was held doubt_photo and the reader asked whether they took it (hold_reply.py); their mail reply the same evening (feedback row 2438) says they took it while working at Cobham Hall: that is the yes. Published under the closed list for a reader's tree (Hidde, 2026-11-17). Their hand-placed pin (51.1475, 0.9774) was ~50 km off; they wrote they could not put it on the map on their Android phone, so the tree stands at the named site on an approximate pin. Access from the hall's own page (open days, guided tours). Age and the royal story are the reader's; no source checked for them.",
-      "age_estimate": "about 500 years by a reader's estimate",
+      "age_estimate": "about 500 years by a visitor's estimate",
       "age_min": 500,
       "age_max": 500,
       "age_basis": "source",

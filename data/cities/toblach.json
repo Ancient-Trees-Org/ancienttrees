@@ -2,8 +2,8 @@
   "city": "Toblach",
   "country": "Italy",
   "status": "needs_curation",
-  "intro": "Toblach, Dobbiaco in Italian, is a village in the Puster valley of South Tyrol, where the road south to Cortina turns into the Dolomites. South of the village a valley of spruce and larch runs between high limestone walls, and on a gravel path through it a reader stopped under a larch so tall it rises far above the forest. They sent us its photograph in autumn, the crown gone gold against a blue sky.",
-  "meta_description": "A very tall European larch beside a forest path south of Toblach in the Dolomites, sent by a reader: what it looks like and how to find it.",
+  "intro": "Toblach, Dobbiaco in Italian, is a village in the Puster valley of South Tyrol, where the road south to Cortina turns into the Dolomites. South of the village a valley of spruce and larch runs between high limestone walls, and on a gravel path through it a visitor stopped under a larch so tall it rises far above the forest. They sent us its photograph in autumn, the crown gone gold against a blue sky.",
+  "meta_description": "A very tall European larch beside a forest path south of Toblach in the Dolomites, sent by a visitor: what it looks like and how to find it.",
   "hero_tree_id": "tbl_001",
   "oldest_tree_id": "tbl_001",
   "trees": [
@@ -11,7 +11,7 @@
       "id": "tbl_001",
       "name": "The Tall Larch of the Landro Valley",
       "species": "European Larch (Larix decidua)",
-      "age_estimate": "70 to 100 years, by a reader's estimate",
+      "age_estimate": "70 to 100 years, by a visitor's estimate",
       "age_min": null,
       "age_max": null,
       "age_basis": "source",
@@ -21,9 +21,9 @@
         "longitude": 12.2157413562477,
         "neighbourhood": "Landro valley"
       },
-      "story": "\"Look at the photo… it's very very very tall!\" wrote the reader who sent us this larch from the valley south of Toblach, in the Dolomites of South Tyrol.\n\nThey are right, and the photograph is taken to prove it. A gravel path runs into the forest under a wall of mountain, four walkers on it, and beside them a European larch climbs on a bare, straight trunk far past the spruces around it. Most of its height is clean pole; only near the top does it open into a narrow crown, and in the reader's picture that crown has turned the deep gold larches take in autumn, lit against a blue sky while the forest below is still in shade.\n\nThe larch is the one conifer of the Alps that drops its needles every winter, which is why the slopes behind it are speckled with the same orange in November. Few of them stand out like this one.\n\nThe reader puts it at 70 to 100 years old and its trunk at about 170 centimetres round. Those figures are theirs; we have not seen a measurement or a record of this tree. Our pin marks the stretch of path, not the trunk itself, so look for the tallest gold crown beside it. If you know this tree, tell us here.\n\nCome in late October or early November, when the needles turn.",
+      "story": "A tall larch beside a gravel path in the valley south of Toblach, in the Dolomites. The larch is the one conifer of the Alps that drops its needles every winter, after turning gold in late October and November. Our pin marks the stretch of path, not the tree.",
       "how_to_recognise": "Beside a gravel path through spruce forest: one larch on a bare, straight trunk standing far taller than every tree around it, its narrow crown gold in autumn.",
-      "access": "Free. It stands beside a public gravel path through the forest, where the reader walked.",
+      "access": "Free. It stands beside a public gravel path through the forest, where the visitor walked.",
       "verified_sources": [],
       "found_by_reader": {
         "sighting_id": "0ba26d05-e4e9-4a8d-90aa-dc21290bf57e",
@@ -55,9 +55,9 @@
       }
     }
   ],
-  "question_meta": "A very tall European larch beside a forest path south of Toblach in the Dolomites, sent by a reader: what it looks like and how to find it.",
+  "question_meta": "A very tall European larch beside a forest path south of Toblach in the Dolomites, sent by a visitor: what it looks like and how to find it.",
   "question_answer": "The Tall Larch of the Landro Valley stands beside a gravel forest path in the valley south of Toblach, in the Dolomites of South Tyrol. It is free to see from the path.",
-  "question_context": "A reader who walked the forest south of Toblach, Dobbiaco in Italian, in the Dolomites of South Tyrol, sent us this larch with a note that it is very, very tall. The photograph bears them out. A gravel path runs into spruce forest under a mountain wall, four walkers on it, and beside them a European larch climbs on a bare, straight trunk far past every tree around it. Most of its height is clean pole; only near the top does it open into a narrow crown, which in the reader's picture had turned the deep gold larches take in autumn. The larch is the one conifer of the Alps that drops its needles every winter, so the slopes behind it carry the same orange in November, but few larches stand out like this one. The reader puts it at 70 to 100 years old and its trunk at about 170 centimetres round; those figures are theirs, not a measurement we have seen. Our pin marks the stretch of path rather than the trunk, so look for the tallest gold crown beside it.",
+  "question_context": "A visitor who walked the forest south of Toblach, Dobbiaco in Italian, in the Dolomites of South Tyrol, sent us this larch with a note that it is very, very tall. The photograph bears them out. A gravel path runs into spruce forest under a mountain wall, four walkers on it, and beside them a European larch climbs on a bare, straight trunk far past every tree around it. Most of its height is clean pole; only near the top does it open into a narrow crown, which in the visitor's picture had turned the deep gold larches take in autumn. The larch is the one conifer of the Alps that drops its needles every winter, so the slopes behind it carry the same orange in November, but few larches stand out like this one. The visitor puts it at 70 to 100 years old and its trunk at about 170 centimetres round; those figures are theirs, not a measurement we have seen. Our pin marks the stretch of path rather than the trunk, so look for the tallest gold crown beside it.",
   "faq": [
     {
       "q": "Can I visit The Tall Larch of the Landro Valley?",

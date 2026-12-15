@@ -1,11 +1,11 @@
 {
   "city": "Caldas da Rainha",
   "country": "Portugal",
-  "intro": "Caldas da Rainha is a spa town in Portugal's Oeste, named for the queen who founded its thermal hospital in the fifteenth century. A reader sent us a hawthorn from a grassy slope nearby, below a stand of stone pines. Every spring it grows into a broad white mound of blossom, wider than it is tall and far larger than the hedge shrubs most hawthorns stay.",
-  "meta_description": "A great hawthorn that turns white with blossom every spring near Caldas da Rainha, sent by a reader: what it looks like and when to go.",
-  "question_meta": "A great hawthorn that turns white with blossom every spring near Caldas da Rainha, sent by a reader: what it looks like and when to go.",
+  "intro": "Caldas da Rainha is a spa town in Portugal's Oeste, named for the queen who founded its thermal hospital in the fifteenth century. A visitor sent us a hawthorn from a grassy slope nearby, below a stand of stone pines. Every spring it grows into a broad white mound of blossom, wider than it is tall and far larger than the hedge shrubs most hawthorns stay.",
+  "meta_description": "A great hawthorn that turns white with blossom every spring near Caldas da Rainha, sent by a visitor: what it looks like and when to go.",
+  "question_meta": "A great hawthorn that turns white with blossom every spring near Caldas da Rainha, sent by a visitor: what it looks like and when to go.",
   "question_answer": "The Great Hawthorn of Caldas da Rainha stands on a grassy slope below stone pines near the town and flowers white in spring.",
-  "question_context": "A reader photographed this hawthorn in spring on a grassy slope near Caldas da Rainha, the spa town in Portugal's Oeste region. The photographs show it in full flower, white from the ground to the top, a broad round crown wider than it is tall, with stone pines dark behind it and a blue sky above. Underneath, only visible from close by, is a short dark trunk. Most hawthorns stay hedge shrubs, which is what made the reader write that it is \"unusual tall and large\". They name it an English hawthorn and give it about 200 years and a trunk about 50 centimetres round; those figures are theirs, and nobody else has measured it. Hawthorn flowers for a few weeks in spring, and the rest of the year it is a dense green mound that is easy to pass without noticing. We do not know yet whether a path passes it; the pin is where the reader's photograph was taken.",
+  "question_context": "A visitor photographed this hawthorn in spring on a grassy slope near Caldas da Rainha, the spa town in Portugal's Oeste region. The photographs show it in full flower, white from the ground to the top, a broad round crown wider than it is tall, with stone pines dark behind it and a blue sky above. Underneath, only visible from close by, is a short dark trunk. Most hawthorns stay hedge shrubs, which is what made the visitor write that it is \"unusual tall and large\". They name it an English hawthorn and give it about 200 years and a trunk about 50 centimetres round; those figures are theirs, and nobody else has measured it. Hawthorn flowers for a few weeks in spring, and the rest of the year it is a dense green mound that is easy to pass without noticing. We do not know yet whether a path passes it; the pin is where the visitor's photograph was taken.",
   "faq": [
     {
       "q": "When does the great hawthorn near Caldas da Rainha flower?",
@@ -17,7 +17,7 @@
     },
     {
       "q": "How old is the great hawthorn near Caldas da Rainha?",
-      "a": "The reader who sent it puts it at about 200 years; nobody else has dated it."
+      "a": "The visitor who sent it puts it at about 200 years; nobody else has dated it."
     }
   ],
   "status": "needs_curation",
@@ -34,9 +34,9 @@
         "longitude": -9.18772,
         "neighbourhood": "Caldas da Rainha"
       },
-      "story": "For a few weeks each spring this hawthorn disappears under its own blossom. A reader sent it to us from a grassy slope near Caldas da Rainha, white from the ground to the top, with stone pines dark behind it and a blue sky above.\n\n\"It is unusual tall and large,\" they wrote, and it is: most hawthorns are hedge shrubs, and this one has grown into a broad, round crown wider than it is tall, on a short dark trunk you only see when you step close and look underneath. The reader names it an English hawthorn, gives it about 200 years and a trunk about 50 centimetres round. Those figures are theirs; nobody else has measured it for us.\n\nCome in spring, when it flowers. The rest of the year it is a dense green mound on the slope, easy to walk past without knowing what it does in spring.",
+      "story": "A hawthorn on a grassy slope near Caldas da Rainha, white from the ground to the top when it flowers in spring. Most hawthorns stay hedge shrubs. A visitor knows this one as an English hawthorn.",
       "how_to_recognise": "A broad, round hawthorn wider than it is tall on a grassy slope below stone pines, white with blossom in spring, its short dark trunk hidden under the crown.",
-      "access": "On a grassy slope near Caldas da Rainha. We do not know whether a path passes it; the pin is where the reader's photograph was taken.",
+      "access": "On a grassy slope near Caldas da Rainha. We do not know whether a path passes it; the pin is where the visitor's photograph was taken.",
       "best_time": {
         "months": [
           3,
@@ -45,7 +45,7 @@
         "label": "White blossom in spring",
         "kind": "flowers"
       },
-      "age_estimate": "about 200 years, by a reader's estimate",
+      "age_estimate": "about 200 years, by a visitor's estimate",
       "age_basis": "source",
       "verified_sources": [],
       "curation_status": "flagged",

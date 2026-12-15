@@ -2,13 +2,13 @@
   "city": "Kotohira",
   "country": "Japan",
   "status": "needs_curation",
-  "intro": "Kotohira is the shrine town at the foot of Konpira-san in Kagawa, on Shikoku, where pilgrims climb long stone steps to the Kotohira-gū shrine. A reader walked its streets and sent us two of its trees: a sacred camphor wearing a straw rope in a sake brewery's courtyard on the shrine road, and a great chinaberry, propped on wooden poles, in an open ground among old tiled houses.",
-  "meta_description": "Two old trees in Kotohira, at the foot of Konpira-san in Kagawa, sent by a reader: a sacred camphor in a sake brewery's courtyard and a great chinaberry.",
+  "intro": "Kotohira is the shrine town at the foot of Konpira-san in Kagawa, on Shikoku, where pilgrims climb long stone steps to the Kotohira-gū shrine. A visitor walked its streets and sent us two of its trees: a sacred camphor wearing a straw rope in a sake brewery's courtyard on the shrine road, and a great chinaberry, propped on wooden poles, in an open ground among old tiled houses.",
+  "meta_description": "Two old trees in Kotohira, at the foot of Konpira-san in Kagawa, sent by a visitor: a sacred camphor in a sake brewery's courtyard and a great chinaberry.",
   "hero_tree_id": "kth_002",
   "oldest_tree_id": "kth_001",
-  "question_meta": "The old trees of Kotohira, Kagawa: a sacred camphor at Kinryo no Sato and the Great Sendan, a chinaberry a reader puts at 370 years.",
-  "question_answer": "By a reader's estimate the oldest tree we map in Kotohira is the Great Sendan, a chinaberry of about 370 years in an open ground among tiled houses. The other is a sacred camphor in the courtyard of Kinryo no Sato on the road up to Konpira-san.",
-  "question_context": "Kotohira grew up around Kotohira-gū, the shrine on Konpira-san that pilgrims reach by a long climb of stone steps, and both of the trees we map there were sent to us by one reader in December. The first stands in the courtyard of Kinryo no Sato, a sake brewery's grounds on the road to the shrine. A stone pillar at its foot names it the great camphor of Kinryo no Sato, a board calls it the sacred camphor, and a straw rope with white paper streamers circles the trunk beside a small copper-roofed shrine. Its thick grey trunk carries a great burr, and its evergreen crown rises far above the white storehouses. The second is a chinaberry, sendan in Japanese, a few hundred metres east. A wooden post names it the great sendan tree. Its short massive trunk breaks low into wide mossy limbs held up on wooden props. The reader puts it at about 370 years old and calls it a designated natural monument; we have not yet read a source that says so. Neither has a girth we can give yet. If you have read the boards beside them, tell us.",
+  "question_meta": "The old trees of Kotohira, Kagawa: a sacred camphor at Kinryo no Sato and the Great Sendan, a chinaberry a visitor puts at 370 years.",
+  "question_answer": "By a visitor's estimate the oldest tree we map in Kotohira is the Great Sendan, a chinaberry of about 370 years in an open ground among tiled houses. The other is a sacred camphor in the courtyard of Kinryo no Sato on the road up to Konpira-san.",
+  "question_context": "Kotohira grew up around Kotohira-gū, the shrine on Konpira-san that pilgrims reach by a long climb of stone steps, and both of the trees we map there were sent to us by one visitor in December. The first stands in the courtyard of Kinryo no Sato, a sake brewery's grounds on the road to the shrine. A stone pillar at its foot names it the great camphor of Kinryo no Sato, a board calls it the sacred camphor, and a straw rope with white paper streamers circles the trunk beside a small copper-roofed shrine. Its thick grey trunk carries a great burr, and its evergreen crown rises far above the white storehouses. The second is a chinaberry, sendan in Japanese, a few hundred metres east. A wooden post names it the great sendan tree. Its short massive trunk breaks low into wide mossy limbs held up on wooden props. The visitor puts it at about 370 years old and calls it a designated natural monument; we have not yet read a source that says so. Neither has a girth we can give yet. If you have read the boards beside them, tell us.",
   "faq": [
     {
       "q": "Can I visit the camphor at Kinryo no Sato?",
@@ -16,7 +16,7 @@
     },
     {
       "q": "How old is the Great Sendan of Kotohira?",
-      "a": "About 370 years, by the estimate of the reader who sent it to us. We have not yet read a source that gives its age."
+      "a": "About 370 years, by the estimate of the visitor who sent it to us. We have not yet read a source that gives its age."
     },
     {
       "q": "What is a sendan?",
@@ -28,7 +28,7 @@
       "id": "kth_001",
       "name": "The Great Sendan of Kotohira",
       "species": "Chinaberry (Melia azedarach)",
-      "age_estimate": "about 370 years, by a reader's estimate",
+      "age_estimate": "about 370 years, by a visitor's estimate",
       "age_min": null,
       "age_max": null,
       "location": {
@@ -38,11 +38,11 @@
         "neighbourhood": "Kotohira"
       },
       "how_to_recognise": "In an open gravel ground among old tiled houses: a short, massive dark trunk breaking low into wide mossy limbs held up on tall wooden props, with a wooden post reading 大センダンの木 and an information board beside it.",
-      "access": "Seen from the open gravel ground around it, where the reader stood. We do not know whether the ground is open at all hours.",
+      "access": "Seen from the open gravel ground around it, where the visitor stood. We do not know whether the ground is open at all hours.",
       "verified_sources": [
         "Wooden name post at the tree, '大センダンの木' (the great sendan tree), photographed by a reader 2026-12-08"
       ],
-      "story": "A reader sent us this tree from Kotohira, the shrine town at the foot of Konpira-san in Kagawa, and called it the Great Sendan. Sendan is the Japanese name for the chinaberry, Melia azedarach, and a wooden post beside the trunk carries the same name: 大センダンの木, the great sendan tree.\n\nChinaberries are usually quick, slender trees that grow fast and do not last, which is what makes this one worth the walk. Its trunk is short, dark and massive, swollen and furrowed, and it breaks low into great limbs that spread wider than the houses around it. Moss runs along the tops of the branches, and tall wooden props stand under the heaviest of them. In the reader's December photograph the leaves are gone and the crown is a net of grey twigs with pale yellow tufts, spread against a blue sky.\n\nThe reader puts it at about 370 years old and writes that it is a designated natural monument. Those are their words; the board beside the tree is too small to read in the photograph. If you have read it, tell us here.\n\nIt stands in an open gravel ground among old tiled houses. Walk round to the board, then step back to take in the whole crown.",
+      "story": "Sendan is the Japanese name for the chinaberry, and a wooden post beside the trunk calls this one the Great Sendan. Chinaberries usually grow fast and do not last, but this one has a massive trunk and wooden props under its heaviest limbs. It stands in the streets of Kotohira, the shrine town at the foot of Konpira-san.",
       "age_basis": "source",
       "found_by_reader": {
         "sighting_id": "b3d8ef18-9557-48f5-a24c-7ed7daa2f005",

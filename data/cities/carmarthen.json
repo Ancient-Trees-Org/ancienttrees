@@ -2,8 +2,8 @@
   "city": "Carmarthen",
   "country": "United Kingdom",
   "status": "needs_curation",
-  "intro": "Carmarthen, in Carmarthenshire, Wales, has one tree on our map: a ginkgo in the garden of the library at the Carmarthen campus of the University of Wales Trinity Saint David on College Road. A reader photographed it in its autumn gold, in the rain, and says the library's large windows look straight onto it. They put its age at about 180 years, reasoning that the campus opened in 1842. It is a guess rather than a record, and the gold is brief.",
-  "meta_description": "A ginkgo at the Carmarthen campus of the University of Wales Trinity Saint David: a reader's photograph and where it stands.",
+  "intro": "Carmarthen, in Carmarthenshire, Wales, has one tree on our map: a ginkgo in the garden of the library at the Carmarthen campus of the University of Wales Trinity Saint David on College Road. A visitor photographed it in its autumn gold, in the rain, and says the library's large windows look straight onto it. They put its age at about 180 years, reasoning that the campus opened in 1842. It is a guess rather than a record, and the gold is brief.",
+  "meta_description": "A ginkgo at the Carmarthen campus of the University of Wales Trinity Saint David: a visitor's photograph and where it stands.",
   "hero_tree_id": "cmt_001",
   "oldest_tree_id": "cmt_001",
   "trees": [
@@ -11,7 +11,7 @@
       "id": "cmt_001",
       "name": "The Library Ginkgo of Carmarthen",
       "species": "Ginkgo (Ginkgo biloba)",
-      "age_estimate": "about 180 years, by a reader's estimate",
+      "age_estimate": "about 180 years, by a visitor's estimate",
       "age_min": null,
       "age_max": null,
       "age_basis": null,
@@ -21,7 +21,7 @@
         "longitude": -4.3274,
         "neighbourhood": "Johnstown"
       },
-      "story": "A ginkgo in the garden of the library at the Carmarthen campus of the University of Wales Trinity Saint David turns a deep gold each autumn, and a reader sent us a photograph of it in the rain. The library has large glass windows that look onto the garden, and the reader says that in autumn the tree “shines its glory through those windows.”\n\nIn the photograph two crowns rise together out of one mass of leaves, every one the same bright yellow, against a grey sky. A white balcony and a slope of roof sit at the left edge of the frame, the grass below is green, and a few leaves are already on the ground.\n\nThe reader adds a guess at the age. The campus opened in 1842, and if the tree is as old as the campus it is about 180 years. That is their reasoning, not a record, and we have found no planting date or measurement for it.\n\nGinkgo leaves drop within a few days of turning, so the gold is brief.",
+      "story": "A ginkgo at the Carmarthen campus of the University of Wales Trinity Saint David. It turns deep gold in autumn and drops its leaves within a few days. A visitor thinks it may be as old as the campus, which opened in 1842.",
       "how_to_recognise": "A tall ginkgo in the garden beside the campus library, its two crowns turning one bright yellow in autumn.",
       "verified_sources": [],
       "found_by_reader": {
@@ -55,9 +55,9 @@
       }
     }
   ],
-  "question_meta": "A ginkgo turns gold in the library garden of the Carmarthen campus. Where it is and what a reader says about it.",
-  "question_answer": "A reader photographed a ginkgo (Ginkgo biloba) in the garden of the library at the Carmarthen campus of the University of Wales Trinity Saint David. They estimate it at about 180 years, as old as the campus, which opened in 1842.",
-  "question_context": "Everything this page says comes from one reader's photograph and note, sent through the app. The age of about 180 years is the reader's reasoning from the campus opening in 1842, not a record, and we have found no planting date, girth or height for the tree. The photograph shows a ginkgo whose crown is made of two tall stems rising together, every leaf the same bright yellow, against a grey sky, with a white balcony and a slope of roof at the left edge of the frame. The tree stands in the garden beside the library, on a university campus, and we found no published opening terms for the grounds, so follow any signs. If you know when the tree was planted, or have measured it, tell us on the page and it goes into this answer. We would also like to know its height, if anyone can say.",
+  "question_meta": "A ginkgo turns gold in the library garden of the Carmarthen campus. Where it is and what a visitor says about it.",
+  "question_answer": "A visitor photographed a ginkgo (Ginkgo biloba) in the garden of the library at the Carmarthen campus of the University of Wales Trinity Saint David. They estimate it at about 180 years, as old as the campus, which opened in 1842.",
+  "question_context": "Everything this page says comes from one visitor's photograph and note, sent through the app. The age of about 180 years is the visitor's reasoning from the campus opening in 1842, not a record, and we have found no planting date, girth or height for the tree. The photograph shows a ginkgo whose crown is made of two tall stems rising together, every leaf the same bright yellow, against a grey sky, with a white balcony and a slope of roof at the left edge of the frame. The tree stands in the garden beside the library, on a university campus, and we found no published opening terms for the grounds, so follow any signs. If you know when the tree was planted, or have measured it, tell us on the page and it goes into this answer. We would also like to know its height, if anyone can say.",
   "faq": [
     {
       "q": "What kind of tree is it?",
@@ -69,7 +69,7 @@
     },
     {
       "q": "How old is it?",
-      "a": "A reader guesses about 180 years from the campus's opening in 1842. We have found no planting date."
+      "a": "A visitor guesses about 180 years from the campus's opening in 1842. We have found no planting date."
     }
   ]
 }

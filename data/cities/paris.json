@@ -1479,7 +1479,7 @@
       "id": "par_034",
       "name": "The Great Lawn Plane of Parc Montsouris",
       "species": "London Plane (Platanus x acerifolia)",
-      "age_estimate": "about 186 years by a reader's estimate",
+      "age_estimate": "about 186 years by a visitor's estimate",
       "age_min": 186,
       "age_max": 186,
       "location": {
@@ -1489,7 +1489,7 @@
         "neighbourhood": "14th arrondissement"
       },
       "how_to_recognise": "The plane with the broad, rounded, heart-shaped crown at the edge of the Grande pelouse, the big central lawn, with shrubs behind it. The classified 6.7 metre plane is a different tree on the east side of the park.",
-      "story": "A reader sent us this plane with a photograph and one line that says it best: “This tree has a beautiful heart-shaped crown.” It is a London plane at the edge of the great lawn of Parc Montsouris, its crown so full and even that it reads as a heart against the sky. The city's own tree inventory lists it on the Grande pelouse at 480 centimetres around the trunk and 25 metres tall. Paris has not classed it as remarkable, which is why no list of the park's famous trees mentions it.\n\nThe park's classified plane, the one every guide names, stands about 190 metres to the east and is thicker, at 6.7 metres round. The two make an easy pair on one walk, the famous trunk first, then this one, which you see whole from the grass, roots to crown, with the lawn opening in front of it.\n\nHow old is it? The reader who found it puts it at about 186 years: “Given its circumference, it seems likely that it has been there since the park opened.” No record we have found gives a planting date, so if you know one, from a park plan, an old photograph or a plaque, tell us.\n\nMontsouris is also the park of Jacques Prévert's poem Le Jardin, from his collection Paroles, about a kiss there one winter morning, “au parc Montsouris à Paris”. The reader who found this tree sent us the poem along with it.",
+      "story": "A London plane at the edge of the great lawn of Parc Montsouris, 480 centimetres round and 25 metres tall in the city's tree inventory. The park's classified plane, 6.7 metres round, stands about 190 metres to the east. Jacques Prévert set his poem Le Jardin in this park, about a kiss here one winter morning.",
       "verified_sources": [
         "https://opendata.paris.fr/explore/dataset/les-arbres/table/?q=idbase%3D113345",
         "https://opendata.paris.fr/explore/dataset/les-arbres/table/?q=idbase%3D113345 (circonferenceencm 480, hauteurenm 25, stade Mature; the city's record for this exact tree, which it does not flag remarquable; paris.fr's park sheet lists a 580 cm / 40 m plane but I could not tie it to this trunk, so it is not used)"
@@ -1548,7 +1548,7 @@
         "longitude": 2.394618479034989,
         "neighbourhood": "Boulevard de Charonne, 20th arrondissement"
       },
-      "story": "A reader on r/paris sent us here in one line: an enormous plane where Boulevard de Charonne meets Rue de Bagnolet, impressive, and at least a century old. The city agrees and puts a date on it. Its own fact sheet gives a planting year of 1880, which makes the tree about 145 years old, and its register of remarkable trees measures the trunk at 425 centimetres round and 23 metres tall. The printed sheet says 407; both are the city's figures, and either one makes this a very big street tree.\n\nParis lists it as remarkable for its size and for the mark it leaves on the street. When the city's boulevards were rebuilt in the nineteenth century, plane and horse chestnut were the two trees chosen to line them, and the sheet calls this one a living witness of that work. Its date puts it a decade after the Second Empire that began the rebuilding had fallen.\n\nIt is a street tree, with no gate and no opening hours, in the 20th arrondissement by the Alexandre Dumas metro. Nothing marks it out except the size of the trunk, so the way to find it is the corner itself. We have no photograph of it yet; if you pass, one taken in daylight that shows the whole tree would help the next person find it.",
+      "story": "When Paris rebuilt its boulevards in the nineteenth century, plane and horse chestnut were the trees chosen to line them. The city calls this plane a living witness of that work. It was planted in 1880 and is listed as a remarkable tree, 425 centimetres round and 23 metres tall. It stands where Boulevard de Charonne meets Rue de Bagnolet, by the Alexandre Dumas metro.",
       "verified_sources": [
         "https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/arbresremarquablesparis (register_id 223748: Platanus x hispanica, girth 425cm, height 23m, Boulevard de Charonne)",
         "https://capgeo.sig.paris.fr/PdfEtImages/ArbresRemarquables/PDF/223748.pdf (city fact sheet: height 23 m, circumference 407 cm, planted 1880)"
@@ -1591,7 +1591,7 @@
         "longitude": 2.2526762439998396,
         "neighbourhood": "Bois de Boulogne, 16th arrondissement"
       },
-      "story": "The city planted this tree in 1872, when giant sequoias were still a novelty in Europe, and it has had a century and a half to grow; of the trees the city lists in this garden, it is the tallest. Paris lists it among its remarkable trees for its size and the mark it leaves on the landscape: its register gives a trunk 645 centimetres round and a height of 36 metres, its printed fact sheet 634 and 32. A reader on r/paris who pointed us to it remembered the year as 1876. The city's own figure is 1872, and that is the one we give.\n\nThe species comes from the western slopes of the Sierra Nevada in California, where it is a tree of fire. Its bark, as the city's sheet puts it, can grow tens of centimetres thick and does not burn, shielding the living wood inside, and its cones need heat to release their seed. In a Paris garden it gets neither the fire nor the company, and grows anyway.\n\nThe Pré Catelan is a garden inside the Bois de Boulogne, with lawns, old trees and a Shakespeare garden, and entry is free. Twenty-four metres from the sequoia the register also lists a persimmon planted in 1897. The same reader mentioned a copper beech of over two hundred years in the garden; if you know which one, tell us.",
+      "story": "The city planted this giant sequoia in 1872, when the species was still a novelty in Europe. It is the tallest of the listed trees in the Pré Catelan, 36 metres high and 645 centimetres round. In California it is a tree of fire, with thick bark that does not burn and cones that need heat to release their seed. The garden is in the Bois de Boulogne and is free.",
       "verified_sources": [
         "https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/arbresremarquablesparis (register_id 2002394: Sequoiadendron giganteum, girth 645cm, height 36m, planted 1872, Jardin du Pré Catelan)",
         "https://capgeo.sig.paris.fr/PdfEtImages/ArbresRemarquables/PDF/2002394.pdf (city fact sheet: height 32 m, circumference 634 cm, planted 1872)",

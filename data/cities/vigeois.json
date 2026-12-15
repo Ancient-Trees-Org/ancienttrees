@@ -2,7 +2,7 @@
   "city": "Vigeois",
   "country": "France",
   "status": "needs_curation",
-  "intro": "Vigeois is a small town in Corrèze, in central France, on the river Vézère between Uzerche and Brive. One of its streets, the Rue du Vieil If, is named after the old yew that stands beside it by the school playground. The Ancient Yew Group records it at 915 centimetres round, and a reader who sent it to us calls it the millennial yew of Vigeois.",
+  "intro": "Vigeois is a small town in Corrèze, in central France, on the river Vézère between Uzerche and Brive. One of its streets, the Rue du Vieil If, is named after the old yew that stands beside it by the school playground. The Ancient Yew Group records it at 915 centimetres round, and a visitor who sent it to us calls it the millennial yew of Vigeois.",
   "meta_description": "The old yew of Vigeois in Corrèze, 915 cm round by the Ancient Yew Group's record, beside the street named after it: where it stands and what is known.",
   "hero_tree_id": "vgs_001",
   "oldest_tree_id": "vgs_001",
@@ -11,7 +11,7 @@
       "id": "vgs_001",
       "name": "The Old Yew of Vigeois",
       "species": "European Yew (Taxus baccata)",
-      "age_estimate": "about 1,400 years, by a reader's estimate",
+      "age_estimate": "about 1,400 years, by a visitor's estimate",
       "age_min": null,
       "age_max": null,
       "age_basis": "source",
@@ -22,7 +22,7 @@
         "longitude": 1.516614,
         "neighbourhood": "Vigeois, Corrèze"
       },
-      "story": "A street in Vigeois is named after this tree. The Rue du Vieil If, the street of the old yew, runs past the spot where it stands beside the school playground, in a small town in Corrèze in central France.\n\nThe Ancient Yew Group, which keeps a database of Europe's oldest yews, records its girth at 915 centimetres and notes that it is commonly said to be more than nine metres round. A reader who sent it to us calls it the millennial yew of Vigeois and puts it at 1,400 years, planted when the town's abbey was founded in the sixth century. No measurement we know of dates it, so read that figure as the reader's and the village's, not as ours.\n\nThe reader writes that it carries storm damage and decay inside, and that \"local arborists carefully prune and cable it\". Above a low skirt of dense, dark green shoots, the trunk parts into several great grey-brown stems that climb into the crown.\n\nIf you know more of its story, or when it was last measured, tell us here. Walk down the Rue du Vieil If and look for it by the playground railing.",
+      "story": "A street in Vigeois is named after this yew, the Rue du Vieil If. The Ancient Yew Group records it at 915 centimetres round. A visitor calls it the millennial yew and says it is believed to have been planted when the town's abbey was founded in the sixth century. Local arborists prune and cable it. It stands beside the school playground.",
       "how_to_recognise": "A huge many-stemmed yew beside the school playground on the Rue du Vieil If, its base hidden in a low skirt of dense dark green shoots, a metal railing beside it.",
       "verified_sources": [
         "https://www.ancient-yew.org/yew_tree_database/vigeois/",
@@ -52,7 +52,7 @@
   ],
   "question_meta": "The old yew of Vigeois in Corrèze, 915 cm round by the Ancient Yew Group's record, beside the street named after it: where it stands and what is known.",
   "question_answer": "The Old Yew of Vigeois stands beside the school playground on the Rue du Vieil If in Vigeois, Corrèze. The Ancient Yew Group lists its access as public.",
-  "question_context": "A street in Vigeois is named after this tree. The Rue du Vieil If, the street of the old yew, runs past the spot where it stands beside the school playground, in a small town in Corrèze in central France. The Ancient Yew Group, which keeps a database of Europe's oldest yews, records its girth at 915 centimetres and notes that it is commonly said to be more than nine metres round. A reader who sent it to us calls it the millennial yew of Vigeois and puts it at 1,400 years, planted when the town's abbey was founded in the sixth century. No measurement we know of dates it, so that figure is the reader's and the village's. The reader writes that it carries storm damage and decay inside, and that local arborists prune and cable it. Above a low skirt of dense, dark green shoots, the trunk parts into several great grey-brown stems that climb into the crown. Walk down the Rue du Vieil If and look for it by the playground railing.",
+  "question_context": "A street in Vigeois is named after this tree. The Rue du Vieil If, the street of the old yew, runs past the spot where it stands beside the school playground, in a small town in Corrèze in central France. The Ancient Yew Group, which keeps a database of Europe's oldest yews, records its girth at 915 centimetres and notes that it is commonly said to be more than nine metres round. A visitor who sent it to us calls it the millennial yew of Vigeois and puts it at 1,400 years, planted when the town's abbey was founded in the sixth century. No measurement we know of dates it, so that figure is the visitor's and the village's. The visitor writes that it carries storm damage and decay inside, and that local arborists prune and cable it. Above a low skirt of dense, dark green shoots, the trunk parts into several great grey-brown stems that climb into the crown. Walk down the Rue du Vieil If and look for it by the playground railing.",
   "faq": [
     {
       "q": "Can I visit The Old Yew of Vigeois?",

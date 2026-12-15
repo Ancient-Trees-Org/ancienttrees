@@ -11,7 +11,7 @@
       "id": "acr_001",
       "name": "The Metrosideros of A Coruña",
       "species": "Pohutukawa (Metrosideros excelsa)",
-      "age_estimate": "more than 200 years, by local sources and a reader",
+      "age_estimate": "more than 200 years, by local sources and a visitor",
       "age_min": 200,
       "age_basis": "source",
       "location": {
@@ -20,7 +20,7 @@
         "longitude": -8.3965813,
         "neighbourhood": "Monte Alto"
       },
-      "story": "The oldest tree in A Coruña comes from the other side of the world. It is a pohutukawa, Metrosideros excelsa, the New Zealand Christmas tree, and it has grown for more than two hundred years in what are now the gardens of the Policía Local headquarters in Monte Alto. Galicia's catalogue of outstanding trees lists it under code 63A, and in November 2025 the city presented it as a candidate for Spain's Tree of the Year 2026.\n\nHow the species reached Galicia is the story locals like best. One hypothesis, taken up by the writer Winston Cowie in a book on New Zealand's history, is that pohutukawa came with Spanish sailors in the sixteenth century, after the Pacific voyages. Nobody has proved it, and this tree is not claimed to be that old.\n\nThe reader who sent it gave its measure in a sentence, in Spanish: \"More than 200 years, 20 metres tall, almost 8 metres round the trunk and a crown about 30 metres across.\" Those match the figures published when it entered the contest. The crown is the thing to see, far wider than the tree is tall.\n\nIt can be visited in the gardens of the police barracks at Rúa Tui 21, near Orillamar. We have no photograph of it yet, and one would be welcome.",
+      "story": "The oldest tree in A Coruña comes from the other side of the world. It is a pohutukawa, the New Zealand Christmas tree, and one unproven theory says Spanish sailors brought the species in the sixteenth century. This one is more than 200 years old, 20 metres tall and almost 8 metres round, and the city put it forward for Spain's Tree of the Year 2026. You can visit it in the gardens of the local police at Rúa Tui 21.",
       "how_to_recognise": "You can recognise it by its crown, about 30 metres across and far wider than the tree is tall. It stands in the gardens of the Policía Local headquarters at Rúa Tui 21 in Monte Alto.",
       "verified_sources": [
         "https://planomato.com/es/a-coruna/n/metrosidero-bicentenario-coruna-arbol-ano",
@@ -49,7 +49,7 @@
   ],
   "question_meta": "What is the oldest tree in A Coruña? The bicentenary metrosideros in Monte Alto, and where to see it.",
   "question_answer": "The oldest tree in A Coruña is a pohutukawa, Metrosideros excelsa, more than 200 years old, in the gardens of the Policía Local headquarters at Rúa Tui 21 in Monte Alto. Its crown is about 30 metres across.",
-  "question_context": "The tree is a Metrosideros excelsa, the pohutukawa or New Zealand Christmas tree, and local sources describe it as the oldest tree in the city, more than two centuries old. It is about 20 metres tall, its trunk almost 8 metres round, and its crown about 30 metres across, figures the reader who sent it to us also gave. It is in the Catálogo Galego de Árbores Senlleiras, Galicia's catalogue of outstanding trees, as 63A. In November 2025 the city presented it as a candidate for Spain's Tree of the Year 2026. One hypothesis, taken up by the writer Winston Cowie, holds that the species reached Galicia with Spanish sailors in the sixteenth century; it is unproven. The tree stands in the gardens of the police barracks at Rúa Tui 21, near Orillamar, where it can be visited. The vote, run by the conservation group Bosques Sin Fronteras, sends Spain's winner on to the European Tree of the Year.",
+  "question_context": "The tree is a Metrosideros excelsa, the pohutukawa or New Zealand Christmas tree, and local sources describe it as the oldest tree in the city, more than two centuries old. It is about 20 metres tall, its trunk almost 8 metres round, and its crown about 30 metres across, figures the visitor who sent it to us also gave. It is in the Catálogo Galego de Árbores Senlleiras, Galicia's catalogue of outstanding trees, as 63A. In November 2025 the city presented it as a candidate for Spain's Tree of the Year 2026. One hypothesis, taken up by the writer Winston Cowie, holds that the species reached Galicia with Spanish sailors in the sixteenth century; it is unproven. The tree stands in the gardens of the police barracks at Rúa Tui 21, near Orillamar, where it can be visited. The vote, run by the conservation group Bosques Sin Fronteras, sends Spain's winner on to the European Tree of the Year.",
   "faq": [
     {
       "q": "What kind of tree is the A Coruña metrosideros?",

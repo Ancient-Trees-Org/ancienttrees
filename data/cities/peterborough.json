@@ -2,8 +2,8 @@
   "city": "Peterborough",
   "country": "United Kingdom",
   "status": "needs_curation",
-  "intro": "Peterborough is a cathedral city on the River Nene in Cambridgeshire. On its western edge, beside Orton Hall in Orton Longueville, a broad path runs between two long lines of giant sequoias, the red-barked American giants that British estates planted in rows from the 1850s. A reader walked the avenue and sent us its biggest trunk, which they measured at almost six metres round.",
-  "meta_description": "A giant sequoia in the avenue beside Orton Hall, Peterborough: a reader's tree, almost six metres round, and how to find it.",
+  "intro": "Peterborough is a cathedral city on the River Nene in Cambridgeshire. On its western edge, beside Orton Hall in Orton Longueville, a broad path runs between two long lines of giant sequoias, the red-barked American giants that British estates planted in rows from the 1850s. A visitor walked the avenue and sent us its biggest trunk, which they measured at almost six metres round.",
+  "meta_description": "A giant sequoia in the avenue beside Orton Hall, Peterborough: a visitor's tree, almost six metres round, and how to find it.",
   "hero_tree_id": "pbo_001",
   "oldest_tree_id": "pbo_001",
   "trees": [
@@ -11,7 +11,7 @@
       "id": "pbo_001",
       "name": "The Giant Sequoia of the Orton Hall Avenue",
       "species": "Giant Sequoia (Sequoiadendron giganteum)",
-      "age_estimate": "about 165 years (the avenue was planted as seedlings in 1861); about 150 by a reader's estimate",
+      "age_estimate": "about 165 years (the avenue was planted as seedlings in 1861); about 150 by a visitor's estimate",
       "age_min": 165,
       "age_max": 165,
       "age_basis": "source",
@@ -21,9 +21,9 @@
         "longitude": -0.281536666666667,
         "neighbourhood": "Orton Longueville"
       },
-      "story": "\"A whole avenue of trees,\" is how the reader who sent us this sequoia described the place they found it, beside Orton Hall on the western edge of Peterborough.\n\nTheir photographs show what they mean. A broad earth path runs straight through the woods, and on either side of it stands a line of giant sequoias, their soft red trunks rising bare for a long way before the blue-green foliage begins. Ivy has climbed the nearest ones and browned in patches against the bark. This tree is the big trunk in the foreground on the left, thicker than any of its neighbours, and beyond it the line keeps going until the path disappears among the trunks.\n\nGiant sequoias reached Britain in the 1850s, and this avenue followed fast. Parks and Gardens UK records that the Marquess of Huntly and his wife Maria, keen gardeners at Orton Hall, planted a 700-yard avenue of Wellingtonias, as the Victorians called them, along the estate's south boundary as seedlings in 1861.\n\nThe reader measured this one at 589 centimetres round and puts it at about 150 years old. Those are their figures, not a measurement we have seen; the planting date is the record's.\n\nWalk the length of the path and look up as you pass each spire.",
+      "story": "The Marquess of Huntly and his wife Maria, keen gardeners at Orton Hall, planted a 700-yard avenue of these trees as seedlings in 1861. The Victorians called them Wellingtonias, and they had reached Britain only a few years before. This is one of the thickest, 589 centimetres round by a visitor's measure. A broad path runs between the two lines.",
       "how_to_recognise": "On a broad earth path lined on both sides with tall red-barked sequoias: the thick, ivy-clad trunk wider than any of its neighbours in the line.",
-      "access": "The reader photographed it from the broad path through the avenue beside Orton Hall. We have not confirmed who owns the ground or when the path is open; check before you go.",
+      "access": "The visitor photographed it from the broad path through the avenue beside Orton Hall. We have not confirmed who owns the ground or when the path is open; check before you go.",
       "verified_sources": [
         "https://www.parksandgardens.org/places/orton-longueville-hall (Parks and Gardens UK, Orton Longueville Hall: the 10th Marquess of Huntly and his wife Maria planted a 700 yard long avenue of Wellingtonias along the south boundary as seedlings in 1861)"
       ],
@@ -97,7 +97,7 @@
   ],
   "question_meta": "The giant sequoia avenue beside Orton Hall in Peterborough: where the biggest trunk stands and what we know about it.",
   "question_answer": "The Giant Sequoia of the Orton Hall Avenue stands beside Orton Hall in Orton Longueville, on the western edge of Peterborough, at the start of a long double line of sequoias along a broad earth path, planted as seedlings in 1861.",
-  "question_context": "A reader who walked the path beside Orton Hall, in Orton Longueville on the western edge of Peterborough, sent us this tree and called the place \"a whole avenue of trees\". Their photographs show a broad earth path running straight through the woods with a line of giant sequoias on each side, their soft red trunks bare for a long way before the blue-green foliage begins, ivy climbing the nearest of them. The tree on this page is the thick trunk in the foreground on the left, much wider than its neighbours. Giant sequoias, Sequoiadendron giganteum, come from the western slopes of the Sierra Nevada in California and reached Britain in the 1850s. Parks and Gardens UK records that the 10th Marquess of Huntly and his wife Maria planted a 700-yard avenue of them along the south boundary of the Orton Hall estate as seedlings in 1861. The reader measured this one at 589 centimetres round and puts it at about 150 years old; those are their figures, not a measurement we have seen. We have not confirmed who owns the ground or when the path is open, so check before you go.",
+  "question_context": "A visitor who walked the path beside Orton Hall, in Orton Longueville on the western edge of Peterborough, sent us this tree and called the place \"a whole avenue of trees\". Their photographs show a broad earth path running straight through the woods with a line of giant sequoias on each side, their soft red trunks bare for a long way before the blue-green foliage begins, ivy climbing the nearest of them. The tree on this page is the thick trunk in the foreground on the left, much wider than its neighbours. Giant sequoias, Sequoiadendron giganteum, come from the western slopes of the Sierra Nevada in California and reached Britain in the 1850s. Parks and Gardens UK records that the 10th Marquess of Huntly and his wife Maria planted a 700-yard avenue of them along the south boundary of the Orton Hall estate as seedlings in 1861. The visitor measured this one at 589 centimetres round and puts it at about 150 years old; those are their figures, not a measurement we have seen. We have not confirmed who owns the ground or when the path is open, so check before you go.",
   "faq": [
     {
       "q": "Where is the giant sequoia avenue in Peterborough?",
@@ -105,11 +105,11 @@
     },
     {
       "q": "How big is the Giant Sequoia of the Orton Hall Avenue?",
-      "a": "The reader who sent it measured it at 589 centimetres round and puts it at about 150 years old. Those are their figures; we have not seen a published measurement. The avenue itself was planted as seedlings in 1861, by Parks and Gardens UK's record."
+      "a": "The visitor who sent it measured it at 589 centimetres round and puts it at about 150 years old. Those are their figures; we have not seen a published measurement. The avenue itself was planted as seedlings in 1861, by Parks and Gardens UK's record."
     },
     {
       "q": "Can I visit the Orton Hall sequoia avenue?",
-      "a": "The reader walked it on a broad earth path. We have not confirmed who owns the ground or when the path is open, so check before you go."
+      "a": "The visitor walked it on a broad earth path. We have not confirmed who owns the ground or when the path is open, so check before you go."
     }
   ]
 }

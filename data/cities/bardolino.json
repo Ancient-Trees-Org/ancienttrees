@@ -2,8 +2,8 @@
   "city": "Bardolino",
   "country": "Italy",
   "status": "needs_curation",
-  "intro": "Bardolino is a wine town on the eastern shore of Lake Garda, in the province of Verona, its old centre running down to a lakeside promenade. Near the lake in the north of the town grows a southern magnolia that has risen on three grey stems far above the villa behind it, its crown hung with globes of light in December over the Christmas market. A reader sent us its photograph.",
-  "meta_description": "A giant southern magnolia in Bardolino on Lake Garda, sent by a reader: three grey stems, a crown hung with lights at Christmas, and where to find it.",
+  "intro": "Bardolino is a wine town on the eastern shore of Lake Garda, in the province of Verona, its old centre running down to a lakeside promenade. Near the lake in the north of the town grows a southern magnolia that has risen on three grey stems far above the villa behind it, its crown hung with globes of light in December over the Christmas market. A visitor sent us its photograph.",
+  "meta_description": "A giant southern magnolia in Bardolino on Lake Garda, sent by a visitor: three grey stems, a crown hung with lights at Christmas, and where to find it.",
   "hero_tree_id": "bdl_001",
   "oldest_tree_id": "bdl_001",
   "trees": [
@@ -11,7 +11,7 @@
       "id": "bdl_001",
       "name": "The Magnolia of Bardolino's Lakeside Park",
       "species": "Southern Magnolia (Magnolia grandiflora)",
-      "age_estimate": "about 150 years, by a reader's estimate",
+      "age_estimate": "about 150 years, by a visitor's estimate",
       "age_min": null,
       "age_max": null,
       "age_basis": "source",
@@ -21,9 +21,9 @@
         "longitude": 10.7177883333333,
         "neighbourhood": "Bardolino"
       },
-      "story": "\"Pretty cool,\" wrote the reader who sent us this tree from Bardolino on the eastern shore of Lake Garda, and the photograph shows why two words were enough.\n\nIt is a southern magnolia, Magnolia grandiflora, the evergreen of the American South that Italian villa gardens have planted since the eighteenth century for its glossy leaves and its white summer flowers the size of a plate. Most stay a neat dome. This one has grown into a giant. From a broad, flared foot three grey stems climb side by side, then branch and branch again into a tall, open crown far above the roofs of the yellow villa behind it.\n\nThe reader photographed it in December, when the town hangs wire globes of light all through its branches and the Christmas market sets out its long tables and wooden stalls in its shade. The reader puts it at about 150 years old. That figure is theirs; we have not seen a record of its planting, and if you know who planted it or when, tell us here.\n\nCome in summer for the flowers, or in December, when its lights come on over the market, and stand at its foot to see the three stems rise from one root.",
+      "story": "A southern magnolia with three stems in the lakeside park of Bardolino, on the eastern shore of Lake Garda. Italian villa gardens have planted the species since the eighteenth century for its glossy leaves and large white summer flowers. In December the town hangs lights in it and the Christmas market sets up in its shade.",
       "how_to_recognise": "A very tall magnolia with glossy evergreen leaves, three smooth grey stems rising together from one flared foot on a bed of bark, in front of a yellow villa flying the Italian and EU flags.",
-      "access": "Free. In a public space in the town where the Christmas market stands; the reader walked up to its foot.",
+      "access": "Free. In a public space in the town where the Christmas market stands; the visitor walked up to its foot.",
       "verified_sources": [],
       "found_by_reader": {
         "sighting_id": "e59f648f-aa51-4870-8f08-121c527272ef",
@@ -55,9 +55,9 @@
       }
     }
   ],
-  "question_meta": "A giant southern magnolia in Bardolino on Lake Garda, sent by a reader: three grey stems, a crown hung with lights at Christmas, and where to find it.",
+  "question_meta": "A giant southern magnolia in Bardolino on Lake Garda, sent by a visitor: three grey stems, a crown hung with lights at Christmas, and where to find it.",
   "question_answer": "The Magnolia of Bardolino's Lakeside Park grows in a public space near the lake in the north of Bardolino's town centre, on the eastern shore of Lake Garda. It is free to see.",
-  "question_context": "A reader sent us this tree from Bardolino, the wine town on the eastern shore of Lake Garda, with two words: pretty cool. It is a southern magnolia, Magnolia grandiflora, the evergreen of the American South that Italian villa gardens have planted since the eighteenth century for its glossy leaves and its huge white summer flowers. Most stay a neat dome. This one has grown into a giant: from a broad, flared foot three grey stems climb side by side, then branch into a tall, open crown far above the roofs of the yellow villa behind it. The reader photographed it in December, when the town hangs wire globes of light through its branches and the Christmas market sets out its tables and stalls in its shade. The reader puts it at about 150 years old; that figure is theirs, and we have not seen a record of its planting. Summer brings the flowers; December brings the lights.",
+  "question_context": "A visitor sent us this tree from Bardolino, the wine town on the eastern shore of Lake Garda, with two words: pretty cool. It is a southern magnolia, Magnolia grandiflora, the evergreen of the American South that Italian villa gardens have planted since the eighteenth century for its glossy leaves and its huge white summer flowers. Most stay a neat dome. This one has grown into a giant: from a broad, flared foot three grey stems climb side by side, then branch into a tall, open crown far above the roofs of the yellow villa behind it. The visitor photographed it in December, when the town hangs wire globes of light through its branches and the Christmas market sets out its tables and stalls in its shade. The visitor puts it at about 150 years old; that figure is theirs, and we have not seen a record of its planting. Summer brings the flowers; December brings the lights.",
   "faq": [
     {
       "q": "Where is the big magnolia in Bardolino?",

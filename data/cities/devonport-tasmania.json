@@ -2,17 +2,17 @@
   "city": "Devonport",
   "country": "Australia",
   "status": "needs_curation",
-  "intro": "Devonport is a port town on the north-west coast of Tasmania, where the Mersey River meets Bass Strait and the ferry from Melbourne comes in. We map one tree here, sent to us by a reader: a big sequoia on a corner of Fenton Street, its flared red-brown trunk rising beside the footpath and its crown climbing in a tall dark cone above the buildings around it.",
-  "meta_description": "The Fenton Street Sequoia in Devonport, Tasmania: a big street-corner sequoia a reader photographed, where it stands and what we know.",
-  "question_meta": "Devonport's one mapped tree is a big sequoia on a corner of Fenton Street, sent to us by a reader who puts it at about 110 years.",
-  "question_answer": "The tree we map in Devonport is the Fenton Street Sequoia, a big sequoia beside the footpath on a corner of Fenton Street. The reader who sent it puts it at about 110 years; no register we know of gives its age.",
-  "question_context": "A reader photographed this tree on a grey spring day and sent it to us through the app, and that photograph is most of what we know about it. It stands on a corner of Fenton Street in Devonport, on a stone-faced bank behind a low concrete wall, with a wooden bench on the footpath at its foot and a fenced brick building behind. The trunk flares out wide at the base, its bark thick and red-brown, and the crown rises in dense, tufted tiers into a tall cone well above the roofs. The foliage and the swollen trunk are those of a giant sequoia, the Sierra Nevada tree that Australians planted widely from the nineteenth century, and the reader names it so as well. The reader puts its age at about 110 years and its trunk at about four and a half metres round, and says it was planted by the nuns of Our Lady of Lourdes. Those figures and that history are theirs: we have found no register entry or written record of this tree yet. If you know more, tell us on its page and we will add what you know as yours.",
+  "intro": "Devonport is a port town on the north-west coast of Tasmania, where the Mersey River meets Bass Strait and the ferry from Melbourne comes in. We map one tree here, sent to us by a visitor: a big sequoia on a corner of Fenton Street, its flared red-brown trunk rising beside the footpath and its crown climbing in a tall dark cone above the buildings around it.",
+  "meta_description": "The Fenton Street Sequoia in Devonport, Tasmania: a big street-corner sequoia a visitor photographed, where it stands and what we know.",
+  "question_meta": "Devonport's one mapped tree is a big sequoia on a corner of Fenton Street, sent to us by a visitor who puts it at about 110 years.",
+  "question_answer": "The tree we map in Devonport is the Fenton Street Sequoia, a big sequoia beside the footpath on a corner of Fenton Street. The visitor who sent it puts it at about 110 years; no register we know of gives its age.",
+  "question_context": "A visitor photographed this tree on a grey spring day and sent it to us through the app, and that photograph is most of what we know about it. It stands on a corner of Fenton Street in Devonport, on a stone-faced bank behind a low concrete wall, with a wooden bench on the footpath at its foot and a fenced brick building behind. The trunk flares out wide at the base, its bark thick and red-brown, and the crown rises in dense, tufted tiers into a tall cone well above the roofs. The foliage and the swollen trunk are those of a giant sequoia, the Sierra Nevada tree that Australians planted widely from the nineteenth century, and the visitor names it so as well. The visitor puts its age at about 110 years and its trunk at about four and a half metres round, and says it was planted by the nuns of Our Lady of Lourdes. Those figures and that history are theirs: we have found no register entry or written record of this tree yet. If you know more, tell us on its page and we will add what you know as yours.",
   "hero_tree_id": "dvt_001",
   "oldest_tree_id": "dvt_001",
   "faq": [
     {
       "q": "How old is the Fenton Street Sequoia?",
-      "a": "The reader who sent it puts it at about 110 years. No register or source we know of gives its age; if you know more, tell us on its page."
+      "a": "The visitor who sent it puts it at about 110 years. No register or source we know of gives its age; if you know more, tell us on its page."
     },
     {
       "q": "Where does it stand?",
@@ -20,7 +20,7 @@
     },
     {
       "q": "Who planted the Fenton Street Sequoia?",
-      "a": "The reader who sent it says it was planted by the nuns of Our Lady of Lourdes. We have no written record of the planting yet; if you know more, tell us on its page."
+      "a": "The visitor who sent it says it was planted by the nuns of Our Lady of Lourdes. We have no written record of the planting yet; if you know more, tell us on its page."
     }
   ],
   "trees": [
@@ -28,7 +28,7 @@
       "id": "dvt_001",
       "name": "The Fenton Street Sequoia",
       "species": "Giant Sequoia (Sequoiadendron giganteum)",
-      "age_estimate": "about 110 years by a reader's estimate",
+      "age_estimate": "about 110 years by a visitor's estimate",
       "age_min": 110,
       "age_max": 110,
       "age_basis": "source",
@@ -38,7 +38,7 @@
         "longitude": 146.358483333333,
         "neighbourhood": "Devonport"
       },
-      "story": "On a corner of Fenton Street in Devonport, on Tasmania's north-west coast, a sequoia stands over the footpath, and a reader stopped to photograph it and sent it to us.\n\nIt is hard to miss. The trunk flares out at the foot like a poured candle, its bark thick, soft-looking and red-brown, and it grows from a stone-faced bank behind a low concrete wall, with a wooden bench set on the footpath in its shade. Above that the crown climbs in dense, tufted tiers into a tall cone that dwarfs the brick building behind it and the power lines in front.\n\nThe rounded clumps of foliage and the swollen, spongy trunk are those of a giant sequoia, the tree of California's Sierra Nevada, and the reader who sent it now names it so too. They call it \"one of the southernmost examples of the species\", and say it was planted by the nuns of Our Lady of Lourdes.\n\nThey put it at about 110 years old and its trunk at about four and a half metres round. Those are their figures and their history; we have found no register entry or written record of it yet.\n\nSit on the bench and look straight up the trunk.",
+      "story": "A giant sequoia on a corner of Fenton Street, with a wooden bench in its shade. A visitor writes that it was planted by the nuns of Our Lady of Lourdes, and calls it one of the southernmost examples of the species. They put it at about four and a half metres round.",
       "how_to_recognise": "A huge conical conifer on a street corner, its flared red-brown trunk rising from a stone-faced bank behind a low concrete wall, a wooden bench on the footpath at its foot.",
       "verified_sources": [],
       "access": "Free. It stands beside the footpath of Fenton Street, with a bench at its foot; the building behind it is fenced.",

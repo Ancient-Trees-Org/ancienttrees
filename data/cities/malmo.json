@@ -2,8 +2,8 @@
   "city": "Malmö",
   "country": "Sweden",
   "status": "needs_curation",
-  "intro": "Malmö is Sweden's third city, at the southern tip of the country across the Öresund from Copenhagen. In Magistratsparken, a small city park in Rådmansvången, grows a weeping beech whose hanging branches have built a three-peaked green dome on the lawn, the trunk only visible from underneath. A reader sent us its photograph and calls it majestic. We do not yet know its age or girth.",
-  "meta_description": "The weeping beech in Magistratsparken, Malmö: a green dome of hanging branches a reader photographed, where it grows and what we know.",
+  "intro": "Malmö is Sweden's third city, at the southern tip of the country across the Öresund from Copenhagen. In Magistratsparken, a small city park in Rådmansvången, grows a weeping beech whose hanging branches have built a three-peaked green dome on the lawn, the trunk only visible from underneath. A visitor sent us its photograph and calls it majestic. We do not yet know its age or girth.",
+  "meta_description": "The weeping beech in Magistratsparken, Malmö: a green dome of hanging branches a visitor photographed, where it grows and what we know.",
   "hero_tree_id": "mlm_001",
   "oldest_tree_id": "mlm_001",
   "trees": [
@@ -19,7 +19,7 @@
         "longitude": 12.9978854,
         "neighbourhood": "Rådmansvången"
       },
-      "story": "\"Majestic Hängbok,\" wrote the reader who sent us this tree from Magistratsparken in Malmö, and the photograph bears the word out. Hängbok is Swedish for weeping beech, Fagus sylvatica 'Pendula', the form of the common European beech whose branches turn down instead of up.\n\nThis one has had a lawn to itself long enough to become a building of leaves. Its crown rises in three green peaks, like a small range of hills, and from every limb the branches pour straight down in curtains until they hang just above the grass, so that from the path it reads less as a tree than as a single green mass. Only underneath, in the shade, does the trunk show, short and dark, carrying the whole weight. Benches line the path along the edge of the crown.\n\nMagistratsparken is a small city park in Rådmansvången, close to Malmö Konsthall and the city theatre. We do not know when the beech was planted, how big round its trunk is, or how old it might be. If you know, or have measured it, tell us here and we will add it with your figures.\n\nOur pin marks the park, not the tree. Come in summer and walk right round it on the lawn, and watch the dome change shape with every step.",
+      "story": "A weeping beech in Magistratsparken, a small park in Malmö close to the Konsthall and the city theatre. In Swedish it is a hängbok. Its branches hang in curtains to just above the grass and hide the trunk. Our pin marks the park, not the tree.",
       "how_to_recognise": "On the lawn of Magistratsparken: a weeping beech whose hanging branches form a three-peaked green dome almost to the grass, a short dark trunk showing underneath, benches along the gravel path beside it.",
       "access": "Free, in a public city park.",
       "verified_sources": [
@@ -54,9 +54,9 @@
       }
     }
   ],
-  "question_meta": "The weeping beech in Magistratsparken, Malmö: a green dome of hanging branches a reader photographed, where it grows and what we know.",
+  "question_meta": "The weeping beech in Magistratsparken, Malmö: a green dome of hanging branches a visitor photographed, where it grows and what we know.",
   "question_answer": "The Weeping Beech of Magistratsparken grows in Magistratsparken, a small public park in Rådmansvången, Malmö. Its age is not recorded.",
-  "question_context": "A reader sent us this tree from Magistratsparken in Malmö with two words for it: majestic Hängbok, the Swedish name for the weeping beech, Fagus sylvatica 'Pendula'. That is the form of the common European beech whose branches turn down instead of up, and in the reader's photograph it has grown into a single green mass on the lawn. The crown rises in three peaks and from every limb the branches hang straight down to just above the grass, so that the trunk, short and dark, only shows from underneath. Benches line the gravel path along the edge of the crown. Magistratsparken is a small city park in Rådmansvången, close to Malmö Konsthall and the city theatre, free to walk into. We have no record of when the beech was planted, of its girth or of its age, and we do not guess one. If you have measured it, or know its story, tell us on the tree's page and we will add it with your figures.",
+  "question_context": "A visitor sent us this tree from Magistratsparken in Malmö with two words for it: majestic Hängbok, the Swedish name for the weeping beech, Fagus sylvatica 'Pendula'. That is the form of the common European beech whose branches turn down instead of up, and in the visitor's photograph it has grown into a single green mass on the lawn. The crown rises in three peaks and from every limb the branches hang straight down to just above the grass, so that the trunk, short and dark, only shows from underneath. Benches line the gravel path along the edge of the crown. Magistratsparken is a small city park in Rådmansvången, close to Malmö Konsthall and the city theatre, free to walk into. We have no record of when the beech was planted, of its girth or of its age, and we do not guess one. If you have measured it, or know its story, tell us on the tree's page and we will add it with your figures.",
   "faq": [
     {
       "q": "Where is the weeping beech in Malmö?",

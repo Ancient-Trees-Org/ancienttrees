@@ -12,7 +12,9 @@ Same day, after the first drafts: they open with the thing worth telling, never 
 
 That evening the minimum went too ("we hoeven niks te gaan verzinnen"): a text is only what is known, one sentence if that is all, and never a description of the photograph. 41 of the 68 rewritten trees were cut again for it.
 
-Not decided yet: rewriting the other stories already live, and a Description field in Suggest an edit, with the person who added the tree and the place's ambassador editing at once and everybody else pending (mockup shown 2026-12-15).
+Later that evening: all 410 stories of visitors' trees are short now. Sentences that already stood quoted in a story became that person's note without asking each of them ("allemaal vragen is wel vermoeiend"), with the name their profile shows ("ja met naam is wel veel waardevoller"). Only what was already on our page; words never shown stay private, and copied texts and bare labels got no note.
+
+Not decided yet: rewriting the stories of our own finds, and a Description field in Suggest an edit, with the person who added the tree and the place's ambassador editing at once and everybody else pending (mockup shown 2026-12-15).
 
 ## 2026-12-14: a tree you added says "Pending" until we have looked
 

@@ -17,8 +17,10 @@ the primary key), so this only fills an empty slot.
 
 ONLY WORDS TYPED UNDER A FIELD THAT SAID SO. People who wrote before the field
 told them it would show on the page wrote to us, not to the next visitor, so
-their words stay where they were (quoted in the story, unnamed). The cut-off
-per surface is a date below:
+this script leaves them alone. Once, on 2026-12-15, the sentences of theirs that
+already stood quoted on our pages were placed by hand as their notes (Hidde:
+"ja met naam is wel veel waardevoller"); words never shown stay private. The
+cut-off per surface is below:
   WEB_SINCE  the deploy that put "Shows on the tree's page" under the website
              form's "Why is it remarkable?" (site/src/pages/contribute.astro).
   the apps   NOT A DATE, THE BUILD THEY TYPED IN (2026-12-15). Half the

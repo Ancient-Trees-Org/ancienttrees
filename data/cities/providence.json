@@ -2,8 +2,8 @@
   "city": "Providence",
   "country": "United States",
   "status": "needs_curation",
-  "intro": "Providence is the capital of Rhode Island, and Roger Williams Park on its south side is the city's great park of lakes and lawns, land given to the city by Betsey Williams, a descendant of the colony's founder. Beside her family's small red cottage in the park stands an American sycamore that a reader sent us and calls the most famous tree in Rhode Island, planted, they write, by her parents in the early 1780s.",
-  "meta_description": "The Betsey Williams Sycamore in Roger Williams Park, Providence, which a reader calls the most famous tree in Rhode Island, and where it stands.",
+  "intro": "Providence is the capital of Rhode Island, and Roger Williams Park on its south side is the city's great park of lakes and lawns, land given to the city by Betsey Williams, a descendant of the colony's founder. Beside her family's small red cottage in the park stands an American sycamore that a visitor sent us and calls the most famous tree in Rhode Island, planted, they write, by her parents in the early 1780s.",
+  "meta_description": "The Betsey Williams Sycamore in Roger Williams Park, Providence, which a visitor calls the most famous tree in Rhode Island, and where it stands.",
   "hero_tree_id": "pvd_001",
   "oldest_tree_id": "pvd_001",
   "trees": [
@@ -11,7 +11,7 @@
       "id": "pvd_001",
       "name": "The Betsey Williams Sycamore",
       "species": "American Sycamore (Platanus occidentalis)",
-      "age_estimate": "about 240 years, by a reader's estimate",
+      "age_estimate": "about 240 years, by a visitor's estimate",
       "age_min": null,
       "age_max": null,
       "age_basis": "source",
@@ -21,7 +21,7 @@
         "longitude": -71.4163617536123,
         "neighbourhood": "Roger Williams Park"
       },
-      "story": "\"The Betsey Williams Sycamore is the most famous tree in Rhode Island,\" begins the note of the reader who sent us this tree from Roger Williams Park in Providence.\n\nIt stands beside the Betsey Williams Cottage, the small red farmhouse with the gambrel roof in the photograph. The reader tells its story. Betsey Williams, a great-great-great-granddaughter of Roger Williams, the founder of Rhode Island, gave the land to the City of Providence, and it became Roger Williams Park. Her parents, they write, planted the sycamore shortly after they built the house in the early 1780s, possibly as one of a pair of \"bride and groom\" trees; the other, a mulberry, died some time after 1925.\n\nThe photograph shows why people remember it. A thick, flaring trunk rises from the lawn and splits into long limbs whose bark peels away in patches, until the upper branches are almost white against the sky, the mottled pattern of an American sycamore. The crown spreads over the cottage roof and far out across the grass towards the lake.\n\nThe reader puts it at about 240 years old and its trunk at some 450 centimetres round. Those figures are theirs; we have not seen a measurement.\n\nStand by the cottage door and look up through the pale limbs.",
+      "story": "Betsey Williams, a descendant of the founder of Rhode Island, gave this land to the City of Providence, and it became Roger Williams Park. A visitor writes that her parents planted the sycamore shortly after they built the house in the early 1780s, possibly as one of a pair of bride and groom trees; the other, a mulberry, died after 1925. The red cottage still stands beside it. The visitor puts the trunk at about 4.5 metres round.",
       "how_to_recognise": "Beside the small red Betsey Williams Cottage with its gambrel roof: a broad sycamore whose thick brown trunk splits into long limbs that turn white as they climb, its crown spreading over the cottage roof.",
       "location_site": "Betsey Williams Cottage, Roger Williams Park",
       "verified_sources": [],
@@ -56,9 +56,9 @@
       }
     }
   ],
-  "question_meta": "The Betsey Williams Sycamore in Roger Williams Park, Providence, which a reader calls the most famous tree in Rhode Island, and where it stands.",
+  "question_meta": "The Betsey Williams Sycamore in Roger Williams Park, Providence, which a visitor calls the most famous tree in Rhode Island, and where it stands.",
   "question_answer": "The Betsey Williams Sycamore stands on the lawn beside the Betsey Williams Cottage in Roger Williams Park, Providence. It is free to see in the public park.",
-  "question_context": "A reader who sent us this tree from Roger Williams Park calls it the most famous tree in Rhode Island. It is an American sycamore, and it stands beside the Betsey Williams Cottage, a small red farmhouse with a gambrel roof on the park lawn. Betsey Williams, a descendant of Roger Williams, the founder of Rhode Island, gave the land to the City of Providence, and it became the park that carries his name. The reader writes that her parents planted the sycamore shortly after they built the house in the early 1780s, possibly as one of a pair of bride and groom trees, and that the other, a mulberry, died some time after 1925. In the reader's photograph a broad, flaring trunk splits into long limbs whose bark peels in patches until the upper branches look almost white, and the crown spreads over the cottage roof towards the lake. The reader puts it at about 240 years old and its trunk at some 450 centimetres round. Those are their figures, not a measurement we have seen. The park is public, so the tree is free to visit.",
+  "question_context": "A visitor who sent us this tree from Roger Williams Park calls it the most famous tree in Rhode Island. It is an American sycamore, and it stands beside the Betsey Williams Cottage, a small red farmhouse with a gambrel roof on the park lawn. Betsey Williams, a descendant of Roger Williams, the founder of Rhode Island, gave the land to the City of Providence, and it became the park that carries his name. The visitor writes that her parents planted the sycamore shortly after they built the house in the early 1780s, possibly as one of a pair of bride and groom trees, and that the other, a mulberry, died some time after 1925. In the visitor's photograph a broad, flaring trunk splits into long limbs whose bark peels in patches until the upper branches look almost white, and the crown spreads over the cottage roof towards the lake. The visitor puts it at about 240 years old and its trunk at some 450 centimetres round. Those are their figures, not a measurement we have seen. The park is public, so the tree is free to visit.",
   "faq": [
     {
       "q": "Can I visit The Betsey Williams Sycamore?",
@@ -66,7 +66,7 @@
     },
     {
       "q": "How old is The Betsey Williams Sycamore?",
-      "a": "About 240 years, by a reader's estimate: they write that Betsey Williams's parents planted it in the early 1780s, shortly after building the cottage. We have not seen a record that dates it."
+      "a": "About 240 years, by a visitor's estimate: they write that Betsey Williams's parents planted it in the early 1780s, shortly after building the cottage. We have not seen a record that dates it."
     },
     {
       "q": "What kind of tree is The Betsey Williams Sycamore?",

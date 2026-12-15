@@ -2,8 +2,8 @@
   "city": "Tilarán",
   "country": "Costa Rica",
   "status": "needs_curation",
-  "intro": "Tilarán is a small town in the hills of Guanacaste above Lake Arenal, in northern Costa Rica. A reader sent us two of its trees: a fig whose fused roots leave an open arch in the forest, and three figs grown into one mass above a stone wall built to save them. They know them as kapoks, so we ask readers which they are.",
-  "meta_description": "Two giant figs near Tilarán in Guanacaste, Costa Rica, sent by a reader: a forest trunk with an open arch and three figs saved by a wall.",
+  "intro": "Tilarán is a small town in the hills of Guanacaste above Lake Arenal, in northern Costa Rica. A visitor sent us two of its trees: a fig whose fused roots leave an open arch in the forest, and three figs grown into one mass above a stone wall built to save them. They know them as kapoks, so we ask visitors which they are.",
+  "meta_description": "Two giant figs near Tilarán in Guanacaste, Costa Rica, sent by a visitor: a forest trunk with an open arch and three figs saved by a wall.",
   "hero_tree_id": "tlr_001",
   "oldest_tree_id": "tlr_001",
   "trees": [
@@ -11,7 +11,7 @@
       "id": "tlr_001",
       "name": "The Elephant-Trunk Fig of Tilarán",
       "species": "Fig (Ficus sp.)",
-      "age_estimate": "300 to 400 years, by a reader's estimate",
+      "age_estimate": "300 to 400 years, by a visitor's estimate",
       "age_min": null,
       "age_max": null,
       "location": {
@@ -21,8 +21,8 @@
         "neighbourhood": "Sabalito"
       },
       "how_to_recognise": "In the forest: a trunk made of many fused roots climbing together, with one root peeling away on the left to leave a tall open arch.",
-      "access": "The reader reached it on foot through forest near Vía 927. We have not confirmed who owns the land; ask locally before you go.",
-      "story": "\"It looks like an elephant's trunk,\" wrote the reader who sent this tree from the hills above Lake Arenal, near Tilarán in Costa Rica.\n\nLook at the left side of the photograph and you can see what they mean. The trunk is not one trunk at all but a column of roots that have climbed together and fused, and one of them curls away from the rest and down to the ground, leaving a tall arch you could look through. That latticed, poured look is the mark of a strangler fig, which starts high in another tree and sends its roots down until they become a trunk of their own. The reader knows it as a kapok; tell us which you think it is.\n\nThey put it at 300 to 400 years old and its girth at about twenty metres. Those are their figures, not a measurement we have seen, and a fig's fused trunk is hard to measure.\n\nIf you go, walk round to the arch and stand inside it.",
+      "access": "The visitor reached it on foot through forest near Vía 927. We have not confirmed who owns the land; ask locally before you go.",
+      "story": "A strangler fig in the hills above Lake Arenal, near Tilarán. One of its roots curls away from the trunk and leaves an arch you can stand in. A visitor knows it as a kapok and puts it at about twenty metres round.",
       "verified_sources": [],
       "age_basis": "source",
       "found_by_reader": {
@@ -74,7 +74,7 @@
       "id": "tlr_002",
       "name": "The Figs Saved by a Wall",
       "species": "Fig (Ficus sp.)",
-      "age_estimate": "300 to 400 years, by a reader's estimate",
+      "age_estimate": "300 to 400 years, by a visitor's estimate",
       "age_min": null,
       "age_max": null,
       "location": {
@@ -84,8 +84,8 @@
         "neighbourhood": "Santa Rosa"
       },
       "how_to_recognise": "Three great pale figs grown into one mass of roots on a raised bank, held in by a low stone wall with steps running up beside it.",
-      "access": "Seen from the steps beside the wall, where the reader stood. We have not confirmed who owns the land behind it.",
-      "story": "\"3 trees in close proximity, saved from destruction by building a wall in front of them,\" wrote the reader who sent us this photograph from Santa Rosa, near Tilarán in Costa Rica.\n\nThe wall is in the picture, a low run of grey stone with steps climbing beside it, and above it the three trees have grown into one another until it is hard to say where one ends. Pale roots hang from the branches, drop to the bank and thicken into new trunks, wrapping round the old ones in ropes and plates. That is how a fig behaves once it has room, and the reader's three look like it, although they know them as kapoks. Tell us which you think they are.\n\nThe reader puts them at 300 to 400 years old and one trunk at about fifteen metres round. Those figures are theirs; we have not seen a measurement. Who built the wall, and when, we would love to know too.\n\nStand on the steps and look up into the roots.",
+      "access": "Seen from the steps beside the wall, where the visitor stood. We have not confirmed who owns the land behind it.",
+      "story": "Three trees grown into one another above a low stone wall in Santa Rosa, near Tilarán. Their roots hang from the branches and thicken into new trunks, as figs do, though a visitor knows them as kapoks.",
       "verified_sources": [],
       "age_basis": "source",
       "found_by_reader": {
@@ -118,21 +118,21 @@
       }
     }
   ],
-  "question_meta": "Two giant figs near Tilarán in Guanacaste, Costa Rica, sent by a reader: where they stand and what we know about them.",
+  "question_meta": "Two giant figs near Tilarán in Guanacaste, Costa Rica, sent by a visitor: where they stand and what we know about them.",
   "question_answer": "The two trees on this page stand near Tilarán, in the hills of Guanacaste above Lake Arenal in northern Costa Rica: one in forest near Sabalito, the other above a stone wall at Santa Rosa, about six kilometres apart.",
-  "question_context": "Both trees here were sent by one reader. The first stands in forest near Sabalito, a column of fused roots with one root curling away to leave an open arch, which the reader says looks like an elephant's trunk. The second is a group of three trees grown into one mass above a low stone wall at Santa Rosa, which the reader says was built in front of them to save them from destruction. The reader knows both as kapoks and puts them at 300 to 400 years old; their fused, poured roots look like those of a strangler fig, so we ask readers which they are. The ages and girths are the reader's, not measurements we have seen, and we have not confirmed who owns the land. Tilarán is a small market town above the western end of Lake Arenal, and both trees stand in the hills around it. The pins on this page are where the reader marked the trees.",
+  "question_context": "Both trees here were sent by one visitor. The first stands in forest near Sabalito, a column of fused roots with one root curling away to leave an open arch, which the visitor says looks like an elephant's trunk. The second is a group of three trees grown into one mass above a low stone wall at Santa Rosa, which the visitor says was built in front of them to save them from destruction. The visitor knows both as kapoks and puts them at 300 to 400 years old; their fused, poured roots look like those of a strangler fig, so we ask visitors which they are. The ages and girths are the visitor's, not measurements we have seen, and we have not confirmed who owns the land. Tilarán is a small market town above the western end of Lake Arenal, and both trees stand in the hills around it. The pins on this page are where the visitor marked the trees.",
   "faq": [
     {
       "q": "Are these trees kapoks or figs?",
-      "a": "The reader who sent them knows them as kapoks. Their fused, latticed roots look like a strangler fig's, so we list them as figs and ask readers who know them to tell us."
+      "a": "The visitor who sent them knows them as kapoks. Their fused, latticed roots look like a strangler fig's, so we list them as figs and ask visitors who know them to tell us."
     },
     {
       "q": "How old are they?",
-      "a": "The reader puts both at 300 to 400 years. That is their estimate; we have not seen a measurement or a register entry."
+      "a": "The visitor puts both at 300 to 400 years. That is their estimate; we have not seen a measurement or a register entry."
     },
     {
       "q": "Can I visit them?",
-      "a": "The reader reached both on foot, one through forest near Vía 927 and one from steps beside a stone wall at Santa Rosa. We have not confirmed who owns the land, so ask locally before you go."
+      "a": "The visitor reached both on foot, one through forest near Vía 927 and one from steps beside a stone wall at Santa Rosa. We have not confirmed who owns the land, so ask locally before you go."
     }
   ]
 }

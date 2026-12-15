@@ -2,8 +2,8 @@
   "city": "Kvam",
   "country": "Norway",
   "status": "needs_curation",
-  "intro": "Kvam is a municipality on the north side of the Hardangerfjord in Vestland, western Norway, a place of orchards, steep wooded slopes and small settlements along the water. At Tolo, near the fjord road, stands a low oak whose great mossy limbs leave one short base almost at ground level and lean out in every direction. A reader sent us its photograph and puts it at more than a thousand years old.",
-  "meta_description": "The old oak at Tolo in Kvam, on the Hardangerfjord: a reader's photograph, where it stands and what is known about it.",
+  "intro": "Kvam is a municipality on the north side of the Hardangerfjord in Vestland, western Norway, a place of orchards, steep wooded slopes and small settlements along the water. At Tolo, near the fjord road, stands a low oak whose great mossy limbs leave one short base almost at ground level and lean out in every direction. A visitor sent us its photograph and puts it at more than a thousand years old.",
+  "meta_description": "The old oak at Tolo in Kvam, on the Hardangerfjord: a visitor's photograph, where it stands and what is known about it.",
   "hero_tree_id": "kvm_001",
   "oldest_tree_id": "kvm_001",
   "trees": [
@@ -11,7 +11,7 @@
       "id": "kvm_001",
       "name": "The Old Oak at Tolo",
       "species": "Oak (Quercus sp.)",
-      "age_estimate": "more than 1,000 years, by a reader's estimate",
+      "age_estimate": "more than 1,000 years, by a visitor's estimate",
       "age_min": null,
       "age_max": null,
       "age_basis": "source",
@@ -21,7 +21,7 @@
         "longitude": 6.184909,
         "neighbourhood": "Tolo"
       },
-      "story": "\"It is now over a 1000 years old, and is still just as healthy,\" writes the reader who sent this oak from Tolo in Kvam, on the Hardangerfjord in western Norway, beside the fjord road.\n\nThey call it Den freda eika, the protected oak, and one of Norway's biggest. When it was officially protected in the 1950s, they write, it was estimated at 950 years old, and they give its girth as 706 centimetres.\n\nThe photograph shows an oak that has spent its life spreading rather than climbing. From one short, broad base, four or five great limbs leave the trunk almost at ground level and lean out in every direction, twisting as they go, their grey bark dark with moss. In the middle of them stands a sawn stump, where another limb once was. The crown is thin and green, and between the trunks the water of the fjord shows pale through the trees.\n\nThe age, the girth and the protection are the reader's account, and no register we hold lists this tree yet, so read them as theirs. The photograph does not settle which oak it is, so this page names the genus. If you know more of its history, tell us here.\n\nLook for the cluster of leaning, mossy limbs on the slope above the water.",
+      "story": "This oak is known as Den freda eika, the protected oak. A visitor writes that it was estimated at 950 years old when it was protected in the 1950s, and gives its girth as 706 centimetres. Several great limbs leave the trunk almost at ground level. It stands above the fjord road at Tolo in Kvam, on the Hardangerfjord.",
       "how_to_recognise": "An oak whose four or five great mossy limbs leave one short broad base almost at ground level and lean out twisting in every direction, a sawn stump standing between them.",
       "verified_sources": [],
       "found_by_reader": {
@@ -55,9 +55,9 @@
       }
     }
   ],
-  "question_meta": "The old oak at Tolo in Kvam, on the Hardangerfjord: a reader's photograph, where it stands and what is known about it.",
+  "question_meta": "The old oak at Tolo in Kvam, on the Hardangerfjord: a visitor's photograph, where it stands and what is known about it.",
   "question_answer": "The Old Oak at Tolo stands at Tolo, near Hardangerfjordvegen, Kvam, Vestland. On open wooded ground near the Hardangerfjord road; Norway's right to roam covers uncultivated land.",
-  "question_context": "A reader sent this oak from Tolo in Kvam, on the Hardangerfjord in western Norway, beside the fjord road. They call it Den freda eika, the protected oak, one of Norway's biggest, estimated at 950 years old when it was protected in the 1950s, with a girth of 706 centimetres. The photograph shows an oak that has spent its life spreading rather than climbing. From one short, broad base, four or five great limbs leave the trunk almost at ground level and lean out in every direction, twisting as they go, their grey bark dark with moss. In the middle of them stands a sawn stump, where another limb once was. The crown is thin and green, and between the trunks the water of the fjord shows pale through the trees. The age, the girth and the protection are the reader's account, and no register we hold lists this tree yet, so read them as theirs. The photograph does not settle which oak it is, so this page names the genus. Look for the cluster of leaning, mossy limbs on the slope above the water.",
+  "question_context": "A visitor sent this oak from Tolo in Kvam, on the Hardangerfjord in western Norway, beside the fjord road. They call it Den freda eika, the protected oak, one of Norway's biggest, estimated at 950 years old when it was protected in the 1950s, with a girth of 706 centimetres. The photograph shows an oak that has spent its life spreading rather than climbing. From one short, broad base, four or five great limbs leave the trunk almost at ground level and lean out in every direction, twisting as they go, their grey bark dark with moss. In the middle of them stands a sawn stump, where another limb once was. The crown is thin and green, and between the trunks the water of the fjord shows pale through the trees. The age, the girth and the protection are the visitor's account, and no register we hold lists this tree yet, so read them as theirs. The photograph does not settle which oak it is, so this page names the genus. Look for the cluster of leaning, mossy limbs on the slope above the water.",
   "faq": [
     {
       "q": "Can I visit The Old Oak at Tolo?",

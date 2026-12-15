@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 session: the last 242 visitors' trees, short, and their own words as notes
+
+- **242 stories rewritten** on Hidde's word ("en kort de rest in"), average 208 words to 53, facts only from the old story, with their translations. With this every long story of a visitor's tree is done.
+- **Notes placed** for people whose sentences already stood quoted in a story: only those sentences, dated the day they were sent, under the name their profile shows. Record: data/reader-text-notes.json.
+- No note for copied texts (plaques, websites), bare labels, a sentence about somebody's front lawn, and words that were never on the site.
+- Left: the stories of our own finds, about 4,900, where the 300 most visited would come first.
+
 ## 2026-12-15 session: a reader's tree can no longer lose its lead
 
 - **Why cop_064 lay still for a day**: on 2026-12-14 reader-judge.yml pushed data/sightings-processed.json ("lead") without data/leads/_sightings.json. The judge, which normally pushes the lead, failed within a second in run after run that afternoon (it looks like the usage limit), so the tree stood as handled with nothing to judge. All 62 rows marked `lead` were checked: no other lead is missing.
