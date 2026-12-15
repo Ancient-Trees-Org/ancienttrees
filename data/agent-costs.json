@@ -1,6 +1,16 @@
 {
   "note": "Token cost per agent pass, as each pass reported it. Recorded so the daily retro has something to measure instead of an impression. 'trees' is what reached data/cities, not what the pass drafted.",
   "days": {
+    "2026-12-15": [
+      {
+        "date": "2026-12-15",
+        "kind": "session",
+        "target": "night run: deploy fix, Copenhagen reader tree",
+        "tokens": 0,
+        "trees": 1,
+        "note": "Session work, no agent pass: species-name fix that unblocked the deploy, one late reader tree (cop_064). Tokens not measured."
+      }
+    ],
     "2026-12-13": [
       {
         "date": "2026-12-13",

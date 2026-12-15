@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 night run, 15:10 UTC: deploy unblocked, one late reader tree live
+
+- **The site was not deploying and now should.** The build stopped on a new rule check: Bradford on Avon's plane used "Platanus x hispanica" while every other London Plane says "Platanus x acerifolia", and hard rule 9 allows one name. Changed to the common one (f4b2f3a69). The deploy runs from that push; not seen finishing before this entry.
+- New tree from a reader: **The Pair at the Edge of the Wood** (copenhagen/cop_064). Two big bare trees stand at a wood edge over a frosted meadow, sent from the app on 12-14 with the photograph's own location, so the pin is confirmed. Species unknown, no age. The story is two sentences. It had waited over 24 hours because its sighting was marked `lead` with no lead record or verdict behind it, so the backlog alarm rang. Possible cause for the judge: intake wrote the `lead` outcome but no row in `_sightings.json`.
+- Not done, needs a Mac or a session: iOS CI is red on the layout looks (CLIPPED/DRIFT/SMALL on iOS 18 and at the largest text size; unit tests pass), three scheduled runs in a row, screenshots in the appsweep artifact of run 49547556886. Open app BUG rows I did not fix from this Linux runner, since Swift and Kotlin cannot be built here: a reader's added tree vanishing from their own list between publishing and the feed carrying it (`yoursOnly` in Kit/Sightings.swift and account/MyTrees.kt, fix described in its row), the Dutch species names, Android taps freezing, Perth's count flipping. Own research is paused, so no verify or write pass ran.
+
 ## 2026-12-15 reader judge: a plane by the Avon and an oak at Croft Castle
 
 - New tree from a reader: **The Plane of Westbury Garden** (bradford-on-avon/bfa_001). It is a new one-tree place in Wiltshire. A big many-stemmed London plane stands on the river wall of Westbury Garden by the Town Bridge, its limbs reaching out over the Avon. The pin comes from the photograph's own GPS, so it is confirmed. Both of the reader's photographs are on the page; their third file was the same as the lead. Their age of 150 to 250 years is stated as theirs. Their note dates the garden to 1749 and cites the town museum. We have not confirmed that, so the story leaves it out, and the note stays as their own.
