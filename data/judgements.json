@@ -439,6 +439,28 @@
    "agreed": null
   },
   {
+   "id": "sight:c0c8f97a-483a-48f0-8e02-cd9900ceef7a",
+   "seen": "2026-12-15",
+   "kind": "photo of a tree we map",
+   "tree": "The Wise Old Oak",
+   "city": "Franklin, Tennessee",
+   "species": "Bur Oak (Quercus macrocarpa)",
+   "photo": "out/sightings/c0c8f97a-483a-48f0-8e02-cd9900ceef7a.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 46,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Bur Oak (Quercus macrocarpa)"
+   },
+   "verdict": "publish",
+   "reason": "Viewed: the Wise Old Oak in winter from the creek side, same leaning ridged trunk, root flare and fern-furred limbs; shows the whole crown, so it leads and the spring trunk shot moves to the gallery; its GPS moved the approximate pin 46 m, now confirmed",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:10dea691-432d-4aff-a748-0eb2ab9ca6e9",
    "seen": "2026-12-14",
    "kind": "a tree we do not map",

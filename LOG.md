@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-15 reader judge: a second Wise Old Oak photograph leads
+
+- **Franklin, Tennessee, the Wise Old Oak (fwo_001)**: the reader who added it sent a second photograph from the app, a winter view from the creek side showing the whole spread of the crown. I checked it was the same tree (the leaning, ridged trunk, root flare, fern-covered limbs, creek). It now leads and the spring trunk shot moved to the gallery (season_seen bare). The photo's GPS moved the approximate pin 46 m toward the trail and the pin is now confirmed. That settles the earlier "nearer the trail than the pin" point from their mail. The photo-live mail went through sightings_publish.
+- Nothing else waiting: no copyright notices, open reports, note checks, reader edits, unjudged feedback or unquoted mail words. The 33 sightings leads with no hold are all the owner's own account (`mine`), not strangers' trees. `reader_backlog.py --unjudged` was empty at the start and at the end.
+
 ## 2026-12-15 daily publish (evening): queue empty
 
 - **Daily publish: queue empty.** Checked by tree id and by place against main: every tree in the verified research files and the held folders (held-for-pace, held-pace-2026-10-22, puglia-held) is live, except two. The builder added since this morning, build_nz_2026_12_15, is fully live (29 of 29). Nothing published, pace untouched.
