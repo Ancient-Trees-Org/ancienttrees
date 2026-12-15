@@ -674,6 +674,8 @@ export interface UIStrings {
   noPhotoAsk: string;
   notesHeading: string;
   notesNone: string;
+  /** The link under a note written in another language (2026-12-15). */
+  noteTranslate: string;
   /** "{tree}" is replaced by a link to the nearest tree that has a note. */
   notesBorrowed: string;
   notesEmptyTitle: string;
@@ -1133,6 +1135,7 @@ const EN: UIStrings = {
   noPhotoAsk: "Been here? Yours would be the first on this page.",
   notesHeading: "From people who stood here",
   notesNone: "Nobody has written about this tree yet.",
+  noteTranslate: "Translate",
   notesBorrowed: "Nearby, at {tree}, a visitor left this:",
   notesEmptyTitle: "No notes yet",
   emptyPlaceTitle: "No trees mapped in {place} yet",
@@ -1283,6 +1286,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     noPhotoAsk: "¿Has estado aquí? La tuya sería la primera en esta página.",
     notesHeading: "De quienes estuvieron aquí",
     notesNone: "Nadie ha escrito todavía sobre este árbol.",
+    noteTranslate: "Traducir",
     notesBorrowed: "Cerca, en {tree}, un visitante dejó esto:",
     notesEmptyTitle: "Aún no hay notas",
     emptyPlaceTitle: "Todavía no hay árboles de {place} en el mapa",
@@ -1735,6 +1739,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     noPhotoAsk: "Sei stato qui? La tua sarebbe la prima su questa pagina.",
     notesHeading: "Da chi è stato qui",
     notesNone: "Nessuno ha ancora scritto di questo albero.",
+    noteTranslate: "Traduci",
     notesBorrowed: "Qui vicino, a {tree}, un visitatore ha lasciato questo:",
     notesEmptyTitle: "Ancora nessuna nota",
     emptyPlaceTitle: "A {place} non ci sono ancora alberi sulla mappa",
@@ -2187,6 +2192,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     noPhotoAsk: "Hier geweest? Dan is die van jou de eerste op deze pagina.",
     notesHeading: "Van mensen die hier stonden",
     notesNone: "Nog niemand heeft over deze boom geschreven.",
+    noteTranslate: "Vertalen",
     notesBorrowed: "Vlakbij, bij {tree}, liet een bezoeker dit achter:",
     notesEmptyTitle: "Nog geen notities",
     emptyPlaceTitle: "Nog geen bomen op de kaart in {place}",
@@ -2639,6 +2645,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     noPhotoAsk: "Schon hier gewesen? Dein Foto wäre das erste auf dieser Seite.",
     notesHeading: "Von Leuten, die hier waren",
     notesNone: "Noch niemand hat über diesen Baum geschrieben.",
+    noteTranslate: "Übersetzen",
     notesBorrowed: "Ganz in der Nähe, bei {tree}, hat ein Besucher dies hinterlassen:",
     notesEmptyTitle: "Noch keine Notizen",
     emptyPlaceTitle: "In {place} ist noch kein Baum auf der Karte",
@@ -3091,6 +3098,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     noPhotoAsk: "Já estiveste aqui? A tua seria a primeira desta página.",
     notesHeading: "De quem esteve aqui",
     notesNone: "Ainda ninguém escreveu sobre esta árvore.",
+    noteTranslate: "Traduzir",
     notesBorrowed: "Aqui perto, em {tree}, um visitante deixou isto:",
     notesEmptyTitle: "Ainda sem notas",
     emptyPlaceTitle: "Ainda não há árvores no mapa em {place}",
@@ -3543,6 +3551,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     noPhotoAsk: "Vous êtes passé par ici ? Votre photo serait la première de cette page.",
     notesHeading: "De ceux qui sont venus ici",
     notesNone: "Personne n'a encore écrit sur cet arbre.",
+    noteTranslate: "Traduire",
     notesBorrowed: "Tout près, à {tree}, un visiteur a laissé ceci :",
     notesEmptyTitle: "Pas encore de notes",
     emptyPlaceTitle: "Aucun arbre encore sur la carte à {place}",
@@ -3995,6 +4004,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     noPhotoAsk: "ここに来たことがありますか？あなたの写真がこのページの最初の一枚になります。",
     notesHeading: "ここを訪れた人から",
     notesNone: "この木について書いた人はまだいません。",
+    noteTranslate: "翻訳",
     notesBorrowed: "近くの{tree}に、訪れた人がこんなメモを残しています：",
     notesEmptyTitle: "まだメモはありません",
     emptyPlaceTitle: "{place}にはまだ木が登録されていません",

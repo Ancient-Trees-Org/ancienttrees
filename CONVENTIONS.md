@@ -2972,6 +2972,15 @@ the phone yet the page offers "Translate" rather than a download question on
 opening a tree; Android fetches its model by itself on Wi-Fi, because ML Kit
 asks nothing (data/android-parity.json, tree).
 
+**The same link under a visitor's note (Hidde, 2026-12-15, on an Italian note:
+"gewoon de ingebouwde vertaal tool van google", then "en bouw in apps").** A
+note is a person's own words, so it stays as written until somebody taps
+"Translate" under it, and "Show original" takes it back. Only when the note is
+in another language than the page or app, and only when the phone or the page
+is sure which one; an English app translates too. Apps: on the phone
+(Kit/NoteWords.swift, ui/NoteWords.kt). Website: a link that opens Google
+Translate with the note filled in (lib/tree-notes-js.ts).
+
 Read 2026-09-17:
 - https://support.alltrails.com/hc/en-us/articles/360028396712-How-to-change-your-AllTrails-language-settings
 - https://support.komoot.com/hc/en-us/articles/10272835126426-Changing-Language-Settings-on-the-komoot-App (via search summary; the domain is blocked by this sandbox's egress proxy)

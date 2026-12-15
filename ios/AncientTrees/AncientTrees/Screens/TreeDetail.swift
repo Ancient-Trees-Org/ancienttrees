@@ -2635,11 +2635,7 @@ struct TreeDetail: View {
                         .padding(.vertical, -10)
                 }
             }
-            Text(body)
-                .font(.system(size: 16))
-                .lineSpacing(3)
-                .foregroundStyle(Brand.ink)
-                .fixedSize(horizontal: false, vertical: true)
+            NoteWords(text: body, mine: mine)
             // OUR ANSWER UNDER THE NOTE (Hidde, 2026-12-08; Google Maps'
             // "Response from the owner"): indented with a thin line, our
             // logo in the same 28 circle, the words at the note's size.

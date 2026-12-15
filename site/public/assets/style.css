@@ -4093,6 +4093,8 @@ body:has(form.hero-search) .nav-search, body:has(form.ex-search) .nav-search { d
 .td-notes-list { display: flex; flex-direction: column; gap: 10px; }
 .td-note { background: var(--surface); border-radius: 14px; padding: 12px 14px; }
 .td-note p { margin: 6px 0 0; font-size: 16px; line-height: 1.5; color: var(--ink); white-space: pre-line; overflow-wrap: anywhere; }
+.td-note-tr { display: inline-flex; align-items: center; min-height: 44px; margin: -4px 0 -10px; font-size: 13px; font-weight: 600; color: var(--moss); text-decoration: none; }
+.td-note-tr:hover { text-decoration: underline; }
 .td-note-meta { display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 12px; color: var(--ink-light); }
 .td-note-meta b { color: var(--ink); font-weight: 600; font-size: 13px; }
 .td-note-who { display: inline-flex; align-items: center; gap: 8px; min-width: 0; }

@@ -138,6 +138,8 @@ export const TREE_NOTES_JS = `
     // A reader's own em dash as a spaced hyphen, as the build writes it
     // (lib/notes-built.ts noDash; hard rule 3).
     li.appendChild(el('p', null, String(r.body || '').replace(/\\s*\\u2014\\s*/g, ' - ')));
+    var tr = mine ? null : translateLink(r.body);
+    if (tr) li.appendChild(tr);
     // Our answer, indented under the note with a thin line, as Ancient Trees.
     if (r.answer) {
       var ans = el('div', 'td-note-answer');
@@ -154,6 +156,60 @@ export const TREE_NOTES_JS = `
       li.appendChild(ans);
     }
     return li;
+  }
+  // TRANSLATE UNDER A NOTE IN ANOTHER LANGUAGE (Hidde, 2026-12-15: "gewoon de
+  // ingebouwde vertaaltool van google"; Google Maps' and Airbnb's "Translate"
+  // under a review). The words stay as written; the link opens Google
+  // Translate with the note filled in, in the page's language. Which language
+  // a note is in is told here from its script and its commonest small words,
+  // nothing is sent to ask. Unsure, or the page's own language: no link. The
+  // apps do it in place, on the phone (NoteWords in Kit/NoteWords.swift and
+  // ui/NoteWords.kt).
+  var SMALL = {
+    en: 'the and of is this it in to was with that for are its from by on at has tree very',
+    nl: 'de het een van en is dat deze dit niet met voor zijn op te er ook naar bij boom die maar',
+    de: 'der die das und ist ein eine nicht mit von den dem zu auf im sich auch dieser baum wurde ich',
+    fr: 'le la les des est un une et du dans ce cette qui pour pas sur par arbre avec plus au il',
+    es: 'el la los las de que y es un una en del por con para este se su más árbol está',
+    it: 'il lo la gli di che e è un una nel della questo questa si con per del albero sono da alla',
+    pt: 'o os as de que e é um uma do da em no na com para este esta não árvore mais se',
+    sv: 'och det är en ett som att på av för med inte den trädet i till har',
+    da: 'og det er en et som at på af for med ikke den træet i til har',
+    pl: 'w na jest że się nie drzewo od jak ten oraz przy są',
+    tr: 've bir bu için ile çok ağaç olan da de ağacı en'
+  };
+  function langOf(text) {
+    var t = String(text || '');
+    // Another script counts only when the note is written in it: a Japanese
+    // name inside an English sentence is still English.
+    var letters = t.replace(/https?:\\S+/g, ' ').replace(/[\\s\\d.,;:!?()'"\\u3001\\u3002-]/g, '').length || 1;
+    var part = function(re) { return (t.match(re) || []).length / letters; };
+    if (part(/[\\u3040-\\u30ff\\u4e00-\\u9fff]/g) > 0.4) return /[\\u3040-\\u30ff]/.test(t) ? 'ja' : 'zh';
+    if (part(/[\\uac00-\\ud7af]/g) > 0.4) return 'ko';
+    if (part(/[\\u0400-\\u04ff]/g) > 0.4) return 'ru';
+    if (part(/[\\u0370-\\u03ff]/g) > 0.4) return 'el';
+    if (part(/[\\u0600-\\u06ff]/g) > 0.4) return 'ar';
+    if (part(/[\\u0590-\\u05ff]/g) > 0.4) return 'he';
+    if (part(/[\\u0e00-\\u0e7f]/g) > 0.4) return 'th';
+    if (part(/[\\u0900-\\u097f]/g) > 0.4) return 'hi';
+    var ws = t.toLowerCase().replace(/https?:\\S+/g, ' ').match(/[a-z\\u00c0-\\u024f]+/g) || [];
+    if (ws.length < 4) return '';
+    var best = '', top = 0, second = 0;
+    for (var l in SMALL) {
+      var set = ' ' + SMALL[l] + ' ', n = 0;
+      for (var i = 0; i < ws.length; i++) if (set.indexOf(' ' + ws[i] + ' ') >= 0) n++;
+      if (n > top) { second = top; top = n; best = l; } else if (n > second) second = n;
+    }
+    return (top >= 2 && top > second && top / ws.length >= 0.15) ? best : '';
+  }
+  function translateLink(text) {
+    var to = LOCALE.slice(0, 2).toLowerCase(), from = langOf(text);
+    if (!from || from === to) return null;
+    var a = el('a', 'td-note-tr', T('translate'));
+    a.href = 'https://translate.google.com/?sl=auto&tl=' + to + '&op=translate&text=' + encodeURIComponent(text);
+    a.target = '_blank';
+    a.rel = 'noopener noreferrer nofollow';
+    return a;
   }
   function sameNote(a, b) {
     return a && b && Math.abs(Date.parse(a.created_at) - Date.parse(b.created_at)) < 2000;

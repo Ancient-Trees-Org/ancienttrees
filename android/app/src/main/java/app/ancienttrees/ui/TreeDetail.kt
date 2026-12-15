@@ -1670,7 +1670,7 @@ private fun NoteCard(
                 Box(Modifier.height(28.dp), contentAlignment = Alignment.Center) { PhotoHeart("note-$noteId", forNote = true) }
             }
         }
-        Text(body, fontSize = 16.sp, lineHeight = 22.sp, color = brand.ink)
+        NoteWords(body, mine)
         // Our answer under the note (Google Maps' "Response from the owner"): indented with
         // a thin line, our logo in the same 28 circle, the words at the note's size.
         if (answer != null) {

@@ -114,6 +114,7 @@ final class ScreenDepthTests: XCTestCase {
         check(MapInset.self)
         check(MapSearch.self)
         check(MapTab.self)
+        check(NoteWords.self)
         check(MergeChooser.self)
         check(MineCard.self)
         check(MineTile.self)
