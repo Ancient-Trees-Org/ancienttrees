@@ -138,8 +138,14 @@ jobs:
         # take a reader's newest photograph out from under the live site.
         run: python3 scripts/photo_bucket.py --sync ${{ github.ref == 'refs/heads/main' && '--delete' || '' }}
 
+      # ONE FAULTY PLACE NEVER HOLDS UP THE SITE (Hidde, 2026-12-15). The four
+      # gates run through scripts/hold_places.py: a fault in a place that
+      # changed puts that place alone back to its live version, and the rest
+      # goes out. Any other fault stops the deploy as before.
       - name: Preflight the data
-        run: python3 scripts/preflight.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/hold_places.py --gate preflight
 
       # The same argument, one layer over: i18ncheck.py has enforced Contract J
       # since the seven languages landed and nothing ever ran it, so on
@@ -149,7 +155,9 @@ jobs:
       # already refuses an untranslated tree; it could not see a translated
       # page lying about how many there are.
       - name: Check the translation overlays
-        run: python3 scripts/i18ncheck.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/hold_places.py --gate i18n
 
       # working-directory matters beyond convention: data-dir.ts resolves
       # ../data from process.cwd(), so astro build must run with site/ as
@@ -174,11 +182,14 @@ jobs:
         run: python3 scripts/notes_for_build.py
 
       - name: Build site
-        working-directory: site
-        run: npx astro build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/hold_places.py --gate build
 
       - name: QA the built site
-        run: python3 scripts/qa.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/hold_places.py --gate qa
 
       # THE PHONES, which nothing here used to think about.
       #
@@ -244,6 +255,16 @@ jobs:
           # Seven days, not the default one, so rollback.yml can put back a
           # build from earlier in the week without rebuilding.
           retention-days: 7
+
+      # Which places this build left at an older version (hold_places.py): the
+      # next build reads it to know what is live, health.py to name it.
+      - name: Record the places held back
+        uses: actions/upload-artifact@v4
+        with:
+          name: held-places
+          path: out/held-places.json
+          if-no-files-found: error
+          retention-days: 90
 
   deploy:
     needs: build

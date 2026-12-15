@@ -1205,6 +1205,26 @@ def check_a_readers_lead_is_never_lost():
     return []
 
 
+def check_one_faulty_place_never_stops_the_site():
+    """deploy.yml runs its four gates through scripts/hold_places.py, so a
+    fault in one place holds that place and not the site (Hidde, 2026-12-15,
+    "Ja, bouw dat"). Runs scripts/test_hold_places.py. Removing this needs Hidde."""
+    import subprocess
+    root = Path(__file__).resolve().parent.parent
+    out = []
+    deploy = (root / ".github" / "workflows" / "deploy.yml").read_text(encoding="utf-8")
+    for g in ("preflight", "i18n", "build", "qa"):
+        if "hold_places.py --gate %s\n" % g not in deploy:
+            out.append("deploy.yml no longer runs the %s gate through hold_places.py" % g)
+    if "name: held-places" not in deploy:
+        out.append("deploy.yml no longer records the places it held back (held-places)")
+    r = subprocess.run([sys.executable, str(root / "scripts" / "test_hold_places.py")],
+                       capture_output=True, text=True, cwd=root, timeout=120)
+    if r.returncode:
+        out.append("scripts/test_hold_places.py fails: " + (r.stdout + r.stderr).strip()[-400:])
+    return out
+
+
 def check_fixed_bugs_reach_the_digest():
     """The digest shows what was fixed since Hidde last looked, and every
     fixed bug names the commit that fixed it (the date the table goes by).
@@ -2589,7 +2609,8 @@ def check_photo_resolution():
     MIN_CARD, MIN_HERO = 540, 960
     out = []
     root = Path(__file__).resolve().parent.parent
-    total = unmeasured = 0
+    total = 0
+    unmeasured = []
     small_heroes = []
     soft = 0
     for path in sorted((root / "data" / "cities").glob("*.json")):
@@ -2602,7 +2623,7 @@ def check_photo_resolution():
             total += 1
             w = p.get("width") or 0
             if not w:
-                unmeasured += 1
+                unmeasured.append(t.get("id") or path.stem)
             elif w < MIN_CARD:
                 soft += 1
         hero = next((t for t in doc.get("trees", [])
@@ -2634,9 +2655,10 @@ def check_photo_resolution():
         # very last step with a message about installed apps. Robenhausen did
         # exactly that on 2026-09-03 while this check let it through, so the
         # two now agree. The remedy is one command.
-        out.append("%d of %d photographs have no measured width; run "
-                   "`python3 scripts/photo_res.py` (the digest runs it daily)"
-                   % (unmeasured, total))
+        # One line per tree, so hold_places.py can hold the place it is in.
+        out += ["%s: its photograph has no measured width; run "
+                "`python3 scripts/photo_res.py` (the digest runs it daily)" % i
+                for i in unmeasured]
     return out
 
 
@@ -6291,6 +6313,7 @@ def main():
         check_a_given_photo_records_the_yes,
         check_nothing_mailed_is_lost,
         check_a_readers_lead_is_never_lost,
+        check_one_faulty_place_never_stops_the_site,
         check_sign_in_buttons_never_grey_while_one_works,
         check_the_copyright_route_holds,
         check_an_old_cc_photo_keeps_its_credit,

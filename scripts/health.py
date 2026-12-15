@@ -589,6 +589,16 @@ def main():
                             "anything else")
                 problems.append(f"{label} is {conclusion} (its newest run, "
                                 f"{hours:.0f}h ago). {what}.")
+        # A PLACE HELD BACK (2026-12-15): the site is live, that place is not.
+        if wf == "deploy.yml":
+            try:
+                import hold_places
+                for row in hold_places.status_lines():
+                    problems.append(
+                        f"{label}: the site went live without the new version of {row}. "
+                        f"Repair that place on main; the next build takes it along")
+            except Exception as e:  # noqa: BLE001
+                print(f"  held places unreadable ({str(e)[:80]})")
         # THE SITE FELL BEHIND MAIN (2026-09-17). Only for the deploy, where
         # "nothing shipped" has a plain meaning. A cancelled run is normal and
         # right here, so the alarm is not about cancellations: it is about
