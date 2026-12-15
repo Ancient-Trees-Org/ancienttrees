@@ -24,7 +24,7 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - **Live: wellington-somerset/wsm_002 to wsm_005** (tips 2316, 2317, 2319, 2320): the Copper Beech of High Path, the Hollow Oak of Burchills Hill, the Lucombe Oak of Linden Meadow and the Old Oak of the Basins. The tree group's lead said yes by mail ("It is fine to add the pictures of those remaining four trees together with the person's name"), so each photograph is credited to the person named with the tree on Tree Tales, licence "Used with permission from Transition Town Wellington; credit required". Pins are Tree Tales' what3words squares. Their personal stories on Tree Tales are not retold: the yes covers photographs. Wellington now has a place page (five trees), with new intro, question fields and FAQ.
 - Left out: two photographs of volunteers with scythes at the Lucombe oak (recognisable people).
 - **Corrected on wsm_001**: the church spire and the two water towers in the background are Rockwell Green's, not Wellington's (the group's correction).
-- **Owed**: the mail of today promises the group the links of the four trees once live, and invites their corrections to our texts. These trees get no automatic congratulation (the photographs are gifts, not the sender's own), so a session sends the links.
+- **Mailed on Hidde's word**: the answer to the group and, once live, the link to the five trees. Open: we asked whether the Hollow Oak (wsm_003) is about 2 m round (Tree Tales) or 5 m (the form); the page says 5 as a visitor measured it. They may also send corrected texts, which we invited.
 
 ## 2026-12-15 fourth attempt: same shelf, nothing to write
 
