@@ -20418,6 +20418,37 @@
    "seen": "2026-12-15",
    "judged": "2026-12-15",
    "published_as": "franklin-tennessee/fwo_002"
+  },
+  {
+   "sighting_id": "793c38f4-eda7-40b5-9cec-14c659a6ed61",
+   "user_id": "p_4734194cabb21b7514d2cbcb",
+   "mine": false,
+   "name": "A tree in Heemstede",
+   "unsure_among": null,
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 52.3430160701251,
+   "longitude": 4.62667434029044,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_4734194cabb21b7514d2cbcb/793C38F4-EDA7-40B5-9CEC-14C659A6ED61.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-15"
   }
  ]
 }
