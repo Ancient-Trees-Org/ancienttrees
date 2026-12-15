@@ -870,6 +870,21 @@
    },
    "tree": "rungis/rng_001"
   },
+  "30ddde6f-3814-4fb6-838b-ea1664b7e60c": {
+   "extras": {
+    "1": {
+     "date": "2026-12-15",
+     "file": "fwo_002-the-battle-of-franklin-osage-orange-30ddde6f-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-15",
+     "file": "fwo_002-battle-of-franklin-osage-orange.jpg",
+     "verdict": "already_live"
+    }
+   },
+   "tree": "franklin-tennessee/fwo_002"
+  },
   "310205a9-4579-44a8-b087-6b4e64e54d70": {
    "extras": {
     "1": {

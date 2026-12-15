@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 reader judge: the Battle of Franklin Osage orange is live
+
+- **New tree: [The Battle of Franklin Osage Orange](https://ancienttrees.app/franklin-tennessee/fwo_002)** (sighting 30ddde6f, app). It stands in the garden beside Carnton House, the Confederate field hospital of 30 November 1864. The Tennessee Urban Forestry Council lists it as a Historic Tree, about 7 ft across and 90 ft tall (height_m 27 from that registry). The reader's photograph leads, with their view up the trunk in the gallery. Their third photograph was the lead again, recorded as already live. The pin was placed by hand, so it is approximate. Paid entry: `paid_entry` true, and `access` passes on the reader's hint that the desk may let you walk to the tree alone. The reader's 210 cm looks like a diameter, not a girth, so it stayed out of `girth_cm`. Seven app titles applied. Franklin, Tennessee now has two trees: intro, meta, question texts and FAQ rewritten to cover both.
+- Nothing else waited: 0 copyright notices, 0 queue photos, 0 open reports, 0 note checks, 0 reader edits, 0 unquoted mail words. preflight 0 problems, qa source-only clean, i18ncheck clean.
+
 ## 2026-12-15 session: Android freezes less, a published own tree no longer disappears
 
 - **The Android app no longer fetches the whole catalogue on every launch and return** (feedback 2557). `version.json` and `trees.json` named different versions, so both apps thought they were behind each time. On Android that filled the memory (188 to 80 MB at the peak on Android 11, old to new) and froze the app. The website half helps the apps already in the stores as soon as it deploys; the rest is in Android build 16.

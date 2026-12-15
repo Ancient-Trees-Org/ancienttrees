@@ -11731,8 +11731,10 @@
    "pin_checked": "2026-12-15"
   },
   "30ddde6f-3814-4fb6-838b-ea1664b7e60c": {
-   "outcome": "lead",
-   "date": "2026-12-15"
+   "outcome": "published",
+   "date": "2026-12-15",
+   "tree_id": "fwo_002",
+   "city_slug": "franklin-tennessee"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

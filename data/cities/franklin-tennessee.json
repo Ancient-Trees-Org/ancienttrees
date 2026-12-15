@@ -3,8 +3,8 @@
   "country": "United States",
   "state": "Tennessee",
   "status": "needs_curation",
-  "intro": "Franklin is a historic town in Williamson County, Middle Tennessee, a short drive south of Nashville and known for the Civil War battle fought on its edge in 1864. Behind Franklin First United Methodist Church stands a bur oak the Tennessee Urban Forestry Council lists as a Landmark Tree, the Wise Old Oak, which the council estimates at more than 350 years old. A reader sent us its photograph.",
-  "meta_description": "The Wise Old Oak in Franklin, Tennessee: a bur oak behind Franklin First UMC, a Landmark Tree estimated at over 350 years old, and how to find it.",
+  "intro": "Franklin is a historic town in Williamson County, Middle Tennessee, a short drive south of Nashville and known for the Civil War battle fought on its edge in 1864. Two of its trees are on the Tennessee Urban Forestry Council's registry: the Wise Old Oak, a bur oak behind Franklin First United Methodist Church that the council estimates at more than 350 years, and the Osage orange in the garden at Carnton, the house that served as a field hospital in the battle. Readers sent us both.",
+  "meta_description": "Two old trees in Franklin, Tennessee: the Wise Old Oak behind Franklin First UMC and the Battle of Franklin Osage orange at Carnton, and how to find them.",
   "hero_tree_id": "fwo_001",
   "oldest_tree_id": "fwo_001",
   "trees": [
@@ -57,11 +57,80 @@
         "sighting_id": "bcadaac4-9b17-41ef-85ab-e0758c97caaa",
         "note": "Photographed by a reader and sent through the app (2026-12-15); viewed and approved on 2026-12-15: the leaning, deeply ridged trunk of a big oak on a mown lawn, its root flare spreading over the grass, long limbs furred with fern reaching out both ways, a creek and spring undergrowth behind, the crown still bare, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       }
+    },
+    {
+      "id": "fwo_002",
+      "name": "The Battle of Franklin Osage Orange",
+      "species": "Osage Orange (Maclura pomifera)",
+      "age_estimate": "about 200 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "height_m": 27,
+      "location": {
+        "address": "Garden beside Carnton House, 1345 Eastern Flank Circle, Franklin, Tennessee",
+        "latitude": 35.9031551422841,
+        "longitude": -86.859248800456,
+        "neighbourhood": "Carnton"
+      },
+      "paid_entry": true,
+      "how_to_recognise": "In the lawn of the old garden beside Carnton House, inside a white picket fence: a huge pale trunk that splits into several stems, with big burrs at head height and roots running out over the grass like ropes.",
+      "access": "At Carnton, a historic house museum where entry is paid. A visitor tells us the admission desk may let you walk to this tree alone; ask there.",
+      "story": "On 30 November 1864 Carnton stood less than a mile behind the front of the Battle of Franklin and became a Confederate field hospital. This Osage orange, in the old garden beside the house, is listed by the Tennessee Urban Forestry Council as a Historic Tree that lived through those days. By the council's figures it is close to seven feet across and about 90 feet tall, and a visitor puts it at about 200 years old.",
+      "verified_sources": [
+        "https://tufc.com/project/battle-of-franklin-osage-orange-of-carnton-plantation/ (Tennessee Urban Forestry Council, Landmark, Historic and Heritage Tree Registry: Battle of Franklin Osage Orange of Carnton Plantation, Historic Tree, nominated 2015; about seven feet in diameter and 90 feet tall, in the old garden site beside Carnton House; Carnton was a Confederate hospital in the Battle of Franklin, 30 November 1864)",
+        "Photograph and location sent by a reader through the Ancient Trees app, 2026-12-15 (sighting 30ddde6f)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "30ddde6f-3814-4fb6-838b-ea1664b7e60c",
+        "date": "2026-12-15"
+      },
+      "curation_status": "flagged",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "30ddde6f-3814-4fb6-838b-ea1664b7e60c",
+        "date": "2026-12-15",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "verify_notes": "2026-12-15 reader judge: sent by a reader through the app (sighting 30ddde6f), location placed by hand, next to Carnton House. Photograph viewed: the whole lower tree in low autumn sun: a huge pale Osage orange trunk splitting into several stems, great burrs at head height, roots spreading over the lawn, a white picket fence and a brick house behind, yellowing leaves, daylight, colour. Long edge 1600 px, no overlay. Published under the closed list for a reader's tree (Hidde, 2026-11-17). Matches the TUFC registry entry (Historic Tree, 2015): about 7 ft diameter, 90 ft tall, garden beside Carnton House, which the reader also names (plantation house, field hospital, TUFC nomination). The reader's own figures: name 'Battle of Franklin Osage orange', species 'Osage Orange', age '200 years', girth 210 cm (likely a diameter: TUFC gives about 213 cm across, so not put in girth_cm). Height 27 m from the TUFC registry (90 ft). Paid entry counts as public (hard rule 10).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/fwo_002-battle-of-franklin-osage-orange.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 1067,
+        "source": "contributor",
+        "contributor_user_id": "p_264eb67579e22a44975f68fa",
+        "sighting_id": "30ddde6f-3814-4fb6-838b-ea1664b7e60c",
+        "taken_month": 11,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "turning",
+        "note": "Photographed by a reader and sent through the app (2026-12-15); viewed and approved on 2026-12-15: the whole lower tree in low autumn sun: a huge pale Osage orange trunk splitting into several stems, great burrs at head height, roots spreading over the lawn, a white picket fence and a brick house behind, yellowing leaves, daylight, colour. Long edge 1600 px, no overlay. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/fwo_002-the-battle-of-franklin-osage-orange-30ddde6f-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1067,
+          "height": 1600,
+          "taken_month": 11,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_264eb67579e22a44975f68fa",
+          "sighting_id": "30ddde6f-3814-4fb6-838b-ea1664b7e60c-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-15 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "turning"
+        }
+      ]
     }
   ],
-  "question_meta": "The Wise Old Oak in Franklin, Tennessee: a bur oak behind Franklin First UMC, a Landmark Tree estimated at over 350 years old, and how to find it.",
-  "question_answer": "The Wise Old Oak, a bur oak behind Franklin First United Methodist Church, is listed as a Landmark Tree by the Tennessee Urban Forestry Council, which estimates it at over 350 years old.",
-  "question_context": "Franklin's Wise Old Oak is a bur oak on the grounds of Franklin First United Methodist Church, off a paved path behind the church's parking lot. The Tennessee Urban Forestry Council lists it on its Landmark, Historic and Heritage Tree Registry and estimates it at more than 350 years old, which would make it older than the town. The council's page says the land was part of a 1786 Revolutionary War land grant, that the oak may have been visible from this rise during the Battle of Franklin in 1864, and that riders on the Franklin Interurban Railway could have seen it as they crossed the Spring Creek bridge. The church bought the land in 2007. A reader who photographed it puts it at 250 to 300 years by their own estimate. The photograph shows a trunk leaning hard to one side, bark split into long grey ridges, and long low limbs covered in fern reaching out over a lawn beside a creek. The pin on our map is approximate; follow the path behind the parking lot to find it.",
+  "question_meta": "Two old trees in Franklin, Tennessee: the Wise Old Oak behind Franklin First UMC and the Battle of Franklin Osage orange at Carnton, and how to find them.",
+  "question_answer": "The oldest is the Wise Old Oak, a bur oak behind Franklin First United Methodist Church that the Tennessee Urban Forestry Council estimates at over 350 years. The Osage orange at Carnton, a Historic Tree on the same registry, lived through the Battle of Franklin in 1864.",
+  "question_context": "Franklin's Wise Old Oak is a bur oak on the grounds of Franklin First United Methodist Church, off a paved path behind the church's parking lot. The Tennessee Urban Forestry Council lists it on its Landmark, Historic and Heritage Tree Registry and estimates it at more than 350 years old, which would make it older than the town. The council's page says the land was part of a 1786 Revolutionary War land grant and that the oak may have been visible from this rise during the Battle of Franklin in 1864. A reader who photographed it puts it at 250 to 300 years by their own estimate. On the other side of town, in the old garden beside Carnton House, stands an Osage orange the same council lists as a Historic Tree: close to seven feet across and about 90 feet tall. Carnton was built in 1826 and stood less than a mile behind the front on 30 November 1864, when it became a Confederate field hospital. Carnton is a museum with paid entry. Both pins on our map are approximate.",
   "faq": [
     {
       "q": "Where is the Wise Old Oak in Franklin?",
@@ -72,8 +141,8 @@
       "a": "The Tennessee Urban Forestry Council estimates it at more than 350 years. A reader who photographed it puts it at 250 to 300 years."
     },
     {
-      "q": "Can I visit the Wise Old Oak?",
-      "a": "A reader walked to it along the paved path behind the church's parking lot. It stands on church grounds, so visit with respect; we have not confirmed hours."
+      "q": "Where is the Battle of Franklin Osage orange?",
+      "a": "In the old garden beside Carnton House, 1345 Eastern Flank Circle. Carnton is a museum with paid entry; ask at the admission desk."
     }
   ]
 }
