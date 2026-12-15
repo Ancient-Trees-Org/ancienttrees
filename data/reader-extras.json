@@ -5106,6 +5106,88 @@
     }
    },
    "tree": "balmerino/blm_001"
+  },
+  "f0f0f0f0-0000-4000-8000-000000002316": {
+   "extras": {
+    "1": {
+     "date": "2026-12-15",
+     "file": "wsm_002-copper-beech-of-high-path-x3.jpg",
+     "verdict": "already_live"
+    },
+    "2": {
+     "date": "2026-12-15",
+     "file": "wsm_002-copper-beech-of-high-path.jpg",
+     "verdict": "already_live"
+    },
+    "3": {
+     "date": "2026-12-15",
+     "file": "wsm_002-copper-beech-of-high-path-x1.jpg",
+     "verdict": "already_live"
+    }
+   },
+   "tree": "wellington-somerset/wsm_002"
+  },
+  "f0f0f0f0-0000-4000-8000-000000002317": {
+   "extras": {
+    "1": {
+     "date": "2026-12-15",
+     "file": "wsm_003-hollow-oak-of-burchills-hill.jpg",
+     "verdict": "already_live"
+    },
+    "2": {
+     "date": "2026-12-15",
+     "file": "wsm_003-hollow-oak-of-burchills-hill-x1.jpg",
+     "verdict": "already_live"
+    },
+    "3": {
+     "date": "2026-12-15",
+     "file": "wsm_003-hollow-oak-of-burchills-hill-x2.jpg",
+     "verdict": "already_live"
+    }
+   },
+   "tree": "wellington-somerset/wsm_003"
+  },
+  "f0f0f0f0-0000-4000-8000-000000002319": {
+   "extras": {
+    "1": {
+     "date": "2026-12-15",
+     "file": "wsm_004-lucombe-oak-of-linden-meadow.jpg",
+     "verdict": "already_live"
+    },
+    "2": {
+     "date": "2026-12-15",
+     "reason": "person",
+     "verdict": "left_out",
+     "what": "volunteers with scythes posing in the meadow, recognisable"
+    },
+    "3": {
+     "date": "2026-12-15",
+     "reason": "person",
+     "verdict": "left_out",
+     "what": "volunteers with scythes posing in the meadow, recognisable"
+    }
+   },
+   "tree": "wellington-somerset/wsm_004"
+  },
+  "f0f0f0f0-0000-4000-8000-000000002320": {
+   "extras": {
+    "1": {
+     "date": "2026-12-15",
+     "file": "wsm_005-old-oak-of-the-basins-x1.jpg",
+     "verdict": "already_live"
+    },
+    "2": {
+     "date": "2026-12-15",
+     "file": "wsm_005-old-oak-of-the-basins-x2.jpg",
+     "verdict": "already_live"
+    },
+    "3": {
+     "date": "2026-12-15",
+     "file": "wsm_005-old-oak-of-the-basins-x3.jpg",
+     "verdict": "already_live"
+    }
+   },
+   "tree": "wellington-somerset/wsm_005"
   }
  }
 }

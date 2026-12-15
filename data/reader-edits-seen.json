@@ -6844,6 +6844,76 @@
     "species": "Giant Sequoia (Sequoiadendron giganteum)"
    }
   },
+  "f0f0f0f0-0000-4000-8000-000000002316": {
+   "seen_at": "2026-12-15T13:11:00",
+   "tree": "wellington-somerset/wsm_002",
+   "values": {
+    "age": null,
+    "girth_cm": 300,
+    "lat": 50.981875,
+    "lng": -3.238331,
+    "months": [
+     12
+    ],
+    "name": "The Copper Beech of High Path",
+    "note": "caff1885a58fcf01",
+    "species": "Copper Beech (Fagus sylvatica f. purpurea)"
+   }
+  },
+  "f0f0f0f0-0000-4000-8000-000000002317": {
+   "seen_at": "2026-12-15T13:11:00",
+   "tree": "wellington-somerset/wsm_003",
+   "values": {
+    "age": null,
+    "girth_cm": 500,
+    "lat": 50.985945,
+    "lng": -3.245611,
+    "months": [
+     12
+    ],
+    "name": "The Hollow Oak of Burchills Hill",
+    "note": "b9dabba71b3a941b",
+    "species": "Oak (Quercus sp.)"
+   }
+  },
+  "f0f0f0f0-0000-4000-8000-000000002319": {
+   "seen_at": "2026-12-15T13:11:00",
+   "tree": "wellington-somerset/wsm_004",
+   "values": {
+    "age": null,
+    "girth_cm": 600,
+    "lat": 50.978479,
+    "lng": -3.248308,
+    "months": [
+     12,
+     12,
+     null,
+     null
+    ],
+    "name": "The Lucombe Oak of Linden Meadow",
+    "note": "c3fef882bbb5262e",
+    "species": "Lucombe Oak (Quercus × hispanica 'Lucombeana')"
+   }
+  },
+  "f0f0f0f0-0000-4000-8000-000000002320": {
+   "seen_at": "2026-12-15T13:11:00",
+   "tree": "wellington-somerset/wsm_005",
+   "values": {
+    "age": null,
+    "girth_cm": 800,
+    "lat": 50.979261,
+    "lng": -3.244497,
+    "months": [
+     12,
+     null,
+     7,
+     7
+    ],
+    "name": "The Old Oak of the Basins",
+    "note": "bdc0025cade3cd7d",
+    "species": "Oak (Quercus sp.)"
+   }
+  },
   "f104bd47-5f3a-47df-b794-3fa042f14dd3": {
    "seen_at": "2026-12-05T13:33:34",
    "tree": "new-york/nyc_145",
