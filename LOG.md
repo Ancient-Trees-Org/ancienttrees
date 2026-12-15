@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-15 reader judge: the Wise Old Oak's access line says the grounds are open
+
+- **Franklin, Tennessee, the Wise Old Oak (fwo_001)**: report 1000208 says the property has no set hours and is open to the public. The access line used to read "We have not confirmed hours". It now says, as a visitor's word, that the grounds have no set hours and are open for walking, birding and looking at trees. The report has the reader's own words, so it is general feedback: closed `holds` with no mail, and the digest shows Hidde their words. No reply draft, because the page change answers it.
+- Nothing else was waiting: no copyright notices, sightings, note checks, reader edits, unjudged tips or feedback, or unquoted mail words. The 33 sightings leads with no hold are still all the owner's own account (`mine`). `reader_backlog.py --unjudged` was empty at the start and at the end. preflight showed 0 problems, and qa source and i18ncheck were clean.
+
 ## 2026-12-15 reader judge: a poplar in Heemstede goes live, the Wise Old Oak's plaque read
 
 - **New: Heemstede, the Poplar of Borneostraat (hms_001)**: a stranger sent it from the app with no words of their own. The photograph shows a Lombardy poplar on a public street green among terraced houses. Its massive, burred trunk splits low into many upright stems under one narrow crown. It goes live under the closed list as a one-tree place, so it has a tree page and no place page. The pin was placed by hand, so it stays approximate. The species is judged from the columnar crown; a reader may correct it. December photo, season_seen bare. Titles are in all seven languages, and city_names now knows Heemstede. The congratulation mail waits for the deploy (tree_approved.py).
