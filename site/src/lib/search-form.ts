@@ -519,6 +519,14 @@ export function searchWidgetJs(lang = "en"): string {
     drop.hidden = false;
     rows = Array.prototype.slice.call(drop.querySelectorAll('.ats-row'));
   }
+  function shut() {
+    drop.hidden = true; active = -1;
+    input.blur();
+    // The phone's full-screen search (the bar's details) closes, so the
+    // map it covered can be seen moving (no page load closes it now).
+    var dt = input.closest ? input.closest('details[open]') : null;
+    if (dt) { dt.open = false; }
+  }
   function go(row) {
     lastEmpty = null;
     // Only what was picked is recorded, never what was typed.
@@ -537,14 +545,13 @@ export function searchWidgetJs(lang = "en"): string {
       var b = row.querySelector('b');
       if (b) input.value = b.textContent;
       syncClr();
-      drop.hidden = true; active = -1;
-      input.blur();
-      // The phone's full-screen search (the bar's details) closes, so the
-      // map it covered can be seen moving (no page load closes it now).
-      var dt = input.closest ? input.closest('details[open]') : null;
-      if (dt) { dt.open = false; }
+      shut();
       return;
     }
+    // A town without trees and "Trees near me" are a hash on the map. Picked
+    // on that map no page loads, so nothing closed the list: it stayed open
+    // over the map it had just moved (2026-12-15).
+    if (row.hash && row.pathname === location.pathname) { shut(); }
     window.location.href = row.getAttribute('href');
   }
   function mark(i) {
@@ -573,6 +580,7 @@ export function searchWidgetJs(lang = "en"): string {
     if (e.target.closest && e.target.closest('button')) return;
     e.preventDefault();
     input.focus();
+    if (drop.hidden) { show(); }
   });
   // The index is fetched when a pointer comes near, so the first letters
   // typed find it there instead of waiting on the network.
@@ -580,8 +588,15 @@ export function searchWidgetJs(lang = "en"): string {
   form.addEventListener('touchstart', load, { passive: true });
   input.addEventListener('input', syncClr);
   input.addEventListener('input', show);
-  input.addEventListener('focus', function() { load(); show(); });
-  input.addEventListener('blur', function() { setTimeout(hide, 150); });
+  // A CLICK ON THE FIELD ALWAYS OPENS ITS LIST (Hidde, 2026-12-15: on the map
+  // "de zoekbalk niet klikbaar"). The list opened on focus alone, and the
+  // close 150 ms after a blur also ran when the field had been entered again
+  // meanwhile: the field then had the caret and no list, and since a click on
+  // a focused field gives no new focus, every further click did nothing.
+  var hideT = null;
+  input.addEventListener('focus', function() { clearTimeout(hideT); load(); show(); });
+  input.addEventListener('click', function() { if (drop.hidden) { show(); } });
+  input.addEventListener('blur', function() { clearTimeout(hideT); hideT = setTimeout(hide, 150); });
   input.addEventListener('keydown', function(e) {
     if (drop.hidden || !rows.length) return;
     if (e.key === 'ArrowDown') { e.preventDefault(); mark((active + 1) % rows.length); }

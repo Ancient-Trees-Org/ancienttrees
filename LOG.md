@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 session: a click on the map's search field always opens its list
+
+- Hidde, for the third time: once on the map, "de zoekbalk niet klikbaar". The two earlier fixes (b8c48b9ae the pill, cf143bdee the listeners after a city) still hold; this was a third cause. The list opened on focus only, and its close 150 ms after a blur also ran when the field had been entered again: caret in the field, no list, and every further click did nothing.
+- Now a click opens the list whenever it is closed, and entering the field cancels the late close (search-form.ts). A town without trees and "Trees near me", picked on the map itself, also left the list open over the map; they close it now.
+- pagecheck.py walk_search_click_again (desktop and phone) failed on the live site and passed with the fix patched into it. Inferred, not seen: that this state is the one Hidde met.
+- Left as designed: on a phone, while a tree's card is open on /explore, the sheet with the search field is away until the card is closed.
+
 ## 2026-12-15 session: New Zealand goes from 25 to 54 trees, app first
 
 - **29 new trees, in the app at once, no web page** (Hidde: "new zealand only has 25 trees - is there room for a potential run ?"; later: a tree need not be in a city, a champion in a forest is as good). 17 new places: Wellington, Dunedin, Karamea, Wānaka, Kerikeri, Russell, Pahi, Pureora, Ōpōtiki, Lake Rotoiti, Matamata, Ōtorohanga, Whanganui, Ongaonga, New Plymouth, Havelock North, Peel Forest. Added to: Christchurch 4, Auckland 2, Waipoua, Akaroa, Coromandel, Katikati 1 each. 21 of the 29 have an open-licence photograph, each looked at with its card crop.
