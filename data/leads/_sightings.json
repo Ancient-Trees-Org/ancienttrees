@@ -20306,6 +20306,78 @@
    "seen": "2026-12-15",
    "judged": "2026-12-15",
    "published_as": "perth/per_014"
+  },
+  {
+   "sighting_id": "a039e7c5-9e41-494e-80c0-34a237f0fa79",
+   "user_id": "p_b8a9f9498ee0e37cb3d2b9f3",
+   "mine": false,
+   "name": "London Plane in Bradford-On-Avon",
+   "unsure_among": null,
+   "species": "London Plane",
+   "age": "150-250 years ",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "• Garden origins (1749): According to the Bradford on Avon Museum, the land for Westbury Garden was bought in 1749 by local clothier Matthew Smith as a private garden for Westbury House. The tree cannot be older than the formal garden's creation in the mid-to-late 18th century.",
+   "latitude": 51.3468583333333,
+   "longitude": -2.25113666666667,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_b8a9f9498ee0e37cb3d2b9f3/A039E7C5-9E41-494E-80C0-34A237F0FA79.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/a039e7c5-9e41-494e-80c0-34a237f0fa79-extra-1.jpg",
+    "out/sightings/a039e7c5-9e41-494e-80c0-34a237f0fa79-extra-2.jpg"
+   ],
+   "extra_months": [
+    12,
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-15: the whole bare London plane on the river wall, its short trunk splitting into many great stems, the Avon and the old mill buildings behind, overcast daylight, colour. Live as bradford-on-avon/bfa_001 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-15",
+   "judged": "2026-12-15",
+   "published_as": "bradford-on-avon/bfa_001"
+  },
+  {
+   "sighting_id": "6d17334b-380d-44ce-a518-1ee44a4f8c57",
+   "user_id": "p_68a7b540c898738431d0e42e",
+   "mine": false,
+   "name": "Oak",
+   "unsure_among": null,
+   "species": "Oak",
+   "age": null,
+   "girth_cm": 700,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 52.288747362002,
+   "longitude": -2.80448647867527,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 4,
+   "photo": "p_68a7b540c898738431d0e42e/6D17334B-380D-44CE-A518-1EE44A4F8C57.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-15: a massive burred oak trunk on a leafy woodland slope, opening at head height into a hollow crown of broken and living stems, children sitting in and beside it (one face blurred by the sender), bare woods behind, daylight, colour. Live as yarpole/yrp_001 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-15",
+   "judged": "2026-12-15",
+   "published_as": "yarpole/yrp_001"
   }
  ]
 }

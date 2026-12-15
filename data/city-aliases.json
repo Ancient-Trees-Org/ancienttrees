@@ -912,6 +912,10 @@
       "アルボワ",
       "Arbosia"
     ],
+    "bradford-on-avon": [
+      "Bradford-on-Avon",
+      "ブラッドフォード・オン・エイヴォン"
+    ],
     "braga": [
       "ブラガ",
       "Bracara Augusta",
@@ -7416,6 +7420,7 @@
     "boulder": "Boulder",
     "brac": "Brač",
     "bracon": "Arbois",
+    "bradford-on-avon": "Bradford on Avon",
     "braga": "Braga",
     "bratislava": "Bratislava",
     "brecon": "Brecon",
@@ -8440,6 +8445,7 @@
     "yamanashi-city": "Yamanashi (city)",
     "yangpyeong": "Yangpyeong County",
     "yangshuo": "Yangshuo County",
+    "yarpole": "Yarpole",
     "yellowstone": "Yellowstone National Park",
     "york": "York",
     "yosemite-national-park": "Yosemite National Park",
@@ -8678,6 +8684,7 @@
     "woodside": "Woodside, California",
     "woolland": "Woolland",
     "wye-mills-maryland": "Wye Mills, Maryland",
+    "yarpole": "Yarpole",
     "yungaburra": "Yungaburra",
     "zapotitlan-salinas": "Zapotitlán Salinas"
   },

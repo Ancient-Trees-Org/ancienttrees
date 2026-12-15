@@ -1,0 +1,94 @@
+{
+  "city": "Bradford on Avon",
+  "country": "United Kingdom",
+  "status": "needs_curation",
+  "intro": "Bradford on Avon is a small stone town on the River Avon in Wiltshire, a few miles from Bath, built up the hillside around its medieval Town Bridge. Beside that bridge, on the river wall of Westbury Garden, grows a big London plane with a crowd of great stems and limbs that reach out over the water. A visitor puts it at 150 to 250 years old.",
+  "meta_description": "The London plane of Westbury Garden in Bradford on Avon, beside the Town Bridge over the Avon: where it stands and what we know.",
+  "hero_tree_id": "bfa_001",
+  "oldest_tree_id": "bfa_001",
+  "trees": [
+    {
+      "id": "bfa_001",
+      "name": "The Plane of Westbury Garden",
+      "species": "London Plane (Platanus x hispanica)",
+      "age_estimate": "150 to 250 years, by a reader's estimate",
+      "age_basis": "source",
+      "location": {
+        "address": "Westbury Garden, by the Town Bridge, St Margaret's Street, Bradford on Avon, Wiltshire",
+        "latitude": 51.3468583333333,
+        "longitude": -2.25113666666667,
+        "neighbourhood": "Town Bridge"
+      },
+      "how_to_recognise": "On the river wall at the edge of Westbury Garden, a few steps from the Town Bridge: a plane whose short trunk splits almost at once into a crowd of great stems, its long limbs hanging out over the Avon.",
+      "access": "Free. Westbury Garden is a small town garden on the river beside the Town Bridge.",
+      "verified_sources": [
+        "https://britishlistedbuildings.co.uk/101036120-war-memorial-in-grounds-to-east-of-westbury-house-bradford-on-avon (British Listed Buildings: Westbury Gardens, the grounds of Westbury House, Bradford on Avon)",
+        "https://bradfordonavontowncouncil.gov.uk/wp-content/uploads/2024/11/Agenda-item-7-Draft-BOATC-Tree-Safety-Plan.pdf (Bradford on Avon Town Council tree safety plan: Westbury Garden is one of the council's tree sites)",
+        "Photograph and location sent by a reader through the Ancient Trees app, 2026-12-15 (sighting a039e7c5)"
+      ],
+      "story": "This London plane grows on the river wall of Westbury Garden, a few steps from the Town Bridge in Bradford on Avon, and its longest limbs reach out over the Avon. The garden was once the grounds of Westbury House and is now a small town garden by the water, looked after by the town council. A visitor puts the tree at 150 to 250 years old.",
+      "found_by_reader": {
+        "sighting_id": "a039e7c5-9e41-494e-80c0-34a237f0fa79",
+        "date": "2026-12-15"
+      },
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "a039e7c5-9e41-494e-80c0-34a237f0fa79",
+        "moved_m": 0,
+        "date": "2026-12-15",
+        "note": "The pin is the photograph's own location; the photograph was checked to show this tree."
+      },
+      "verify_notes": "2026-12-15 reader judge: sent by a reader through the app (sighting a039e7c5), location photo. Photograph viewed: the whole bare London plane on the river wall, its short trunk splitting into many great stems, the Avon and the old mill buildings behind, overcast daylight, colour. Long edge 1600 px, no overlay. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'London Plane in Bradford-On-Avon', species 'London Plane', age '150-250 years', girth None cm; stated as theirs. No register entry within 100 m. Town Bridge and Westbury Garden per OpenStreetMap reverse lookup of the photo's GPS. The reader's note dates the garden to 1749 citing the Bradford on Avon Museum; not confirmed by us, so not in the story (it stands as their note).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/bfa_001-plane-of-westbury-garden.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_b8a9f9498ee0e37cb3d2b9f3",
+        "sighting_id": "a039e7c5-9e41-494e-80c0-34a237f0fa79",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent through the app (2026-12-15); viewed and approved on 2026-12-15: the whole bare London plane on the river wall, its short trunk splitting into many great stems, the Avon and the old mill buildings behind, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "season_seen": "bare"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/bfa_001-the-plane-of-westbury-garden-a039e7c5-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_b8a9f9498ee0e37cb3d2b9f3",
+          "sighting_id": "a039e7c5-9e41-494e-80c0-34a237f0fa79-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-15 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ],
+  "question_meta": "The big London plane in Bradford on Avon: where it stands by the Town Bridge, how old it may be, and how to find it.",
+  "question_answer": "The Plane of Westbury Garden grows on the river wall of Westbury Garden, beside the Town Bridge in Bradford on Avon. A visitor puts it at 150 to 250 years old.",
+  "question_context": "Bradford on Avon is a small Wiltshire town on the River Avon, a few miles upstream of Bath, its streets of honey-coloured stone climbing the hill above the medieval Town Bridge. On the town side of that bridge lies Westbury Garden, once the grounds of Westbury House and now a small town garden by the water, looked after by the town council. On its river wall grows a London plane whose short trunk splits almost at once into a crowd of great stems, its longest limbs hanging out over the Avon towards the old mill buildings on the far bank. A visitor puts the tree at 150 to 250 years old; we have no measurement or planting record yet. It is free to see, a few steps from the bridge, and in winter the whole shape of the crown shows against the sky. The garden sits beside the bridge's town end, so it is an easy stop on a walk along the river or through the old town.",
+  "faq": [
+    {
+      "q": "Where is The Plane of Westbury Garden?",
+      "a": "On the river wall of Westbury Garden in Bradford on Avon, a few steps from the Town Bridge on St Margaret's Street."
+    },
+    {
+      "q": "How old is The Plane of Westbury Garden?",
+      "a": "A visitor puts it at 150 to 250 years old. We have no planting record or measurement yet."
+    },
+    {
+      "q": "Can I visit The Plane of Westbury Garden?",
+      "a": "Yes. Westbury Garden is a small town garden by the river, free to walk into, and the tree stands at its edge."
+    }
+  ]
+}
