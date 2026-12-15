@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 17:11 UTC night run: rung 2 checked, nothing of mine to fix
+
+- **Deploy red** was the Akaroa hero photograph; main already had the fix (07cee9e1d), pulled it, the push deploy was building at 17:17. **iOS red** is GitHub not giving a macOS runner ("job was not acquired", run 49580685239), not code. **Open APP bug** rows (Amy's vanishing tree in yoursOnly, Perth count, Android freeze) need Swift/Kotlin and a simulator, which this runner lacks: left for a Mac session. The 15 READY leads are New Zealand famous trees and one Newlands Corner yew, mostly overlap with the 54 NZ trees live; no write pass dispatched. Own research is paused, so no verify pass either.
+
 ## 2026-12-15 session: the Akaroa photograph that held every deploy
 
 - **Three deploys in a row failed** (15:42, 15:48 and 16:06 UTC) on one check: Akaroa's hero photograph is 500px, and its second tree, with a web page since this afternoon, has one of 768px. `hero_tree_id` in data/cities/akaroa.json is now akr_002; the photograph was looked at (whole trunk, crown, sign). The oldest tree and the page's text stay with akr_001.
