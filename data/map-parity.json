@@ -2,6 +2,16 @@
  "_about": "Every way the maps differ between website, iPhone and Android, and what is owed. scripts/mapparity.py refuses a push that changes one platform's map without touching this file; qa check_map_parity_ledger() holds its shape. status: open (a platform owes the change), one-sided (different on purpose, with why), done. Hidde, 2026-11-20: \"niet alles moet hetzelfde maar als het kan wel\".",
  "rows": [
   {
+   "what": "The iPhone map's own classes are freed without a hop to the main actor",
+   "since": "2026-12-15",
+   "web": "No Swift; nothing owed",
+   "ios": "TreeMap.swift: nonisolated deinit {} on the Coordinator, the map views, StyleState and RecentreButton; nothing on the map looks or acts differently",
+   "android": "No Swift; nothing owed",
+   "status": "one-sided",
+   "owed": "",
+   "why": "Swift's back-deployed deinit aborted the app on iOS 18 (Account, 2026-12-15); only the iPhone app is written in Swift"
+  },
+  {
    "what": "No explanatory text under the world map's list: the list of trees ends the sheet",
    "since": "2026-12-15",
    "web": "ExploreMap.astro: the search-engine prose (What is on this map, The tightest walks, Islands, What is on it, Browse another way) is removed in every language; only the language picker stays under the list",

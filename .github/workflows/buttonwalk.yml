@@ -21,6 +21,13 @@ concurrency:
 
 jobs:
   walk:
+    # TWO HALVES SIDE BY SIDE (2026-12-15): both in one job ran into the time
+    # limit on nearly every run for three weeks, so no run ever gave a verdict.
+    name: ${{ matrix.half }}
+    strategy:
+      fail-fast: false
+      matrix:
+        half: [SignedOut, SignedIn]
     runs-on: macos-15
     timeout-minutes: 170
     steps:
@@ -87,7 +94,7 @@ jobs:
             -destination "id=${{ steps.sim.outputs.udid }}" \
             -derivedDataPath /tmp/dd \
             -resultBundlePath /tmp/buttonwalk.xcresult \
-            -only-testing:AncientTreesUITests/ButtonWalk \
+            -only-testing:AncientTreesUITests/ButtonWalk/testEveryButtonAnswers${{ matrix.half }} \
             -parallel-testing-enabled NO \
             CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
             > /tmp/buttonwalk.log 2>&1 || true
@@ -103,7 +110,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: buttonwalk-${{ github.run_id }}
+          name: buttonwalk-${{ matrix.half }}-${{ github.run_id }}
           path: /tmp/buttonwalk.xcresult
           retention-days: 7
           if-no-files-found: ignore

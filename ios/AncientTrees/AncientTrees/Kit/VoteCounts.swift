@@ -23,6 +23,7 @@ import Observation
 @MainActor
 @Observable
 public final class VoteCounts {
+    nonisolated deinit {}  // no MainActor hop on the way out: SheetDragClock in BottomSheet.swift says why
     public struct Tally: Sendable, Equatable {
         public var up: Int
         public var down: Int

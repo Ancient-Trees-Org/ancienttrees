@@ -55,6 +55,11 @@ import SwiftUI
 
     /// From a swipe up on the card: the page's top under the finger.
     func follow(_ dy: CGFloat) {
+        // The finger takes over from a rise or fall still moving: without a new
+        // turn that move's end marked the page as standing, or hid it, half way
+        // under the finger (2026-12-15).
+        turn += 1
+        if falling { falling = false }
         var t = Transaction(); t.disablesAnimations = true
         withTransaction(t) { top = max(0, cardTop + min(0, dy)) }
     }
@@ -196,6 +201,7 @@ struct ScrollPullHook: UIViewRepresentable {
     func updateUIView(_ v: Hook, context: Context) { v.pull = pull }
 
     final class Hook: UIView {
+        nonisolated deinit {}  // no MainActor hop on the way out: SheetDragClock in BottomSheet.swift says why
         weak var pull: PinPull?
         private weak var scroll: UIScrollView?
         private var pulling = false

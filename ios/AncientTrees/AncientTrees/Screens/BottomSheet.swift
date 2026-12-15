@@ -260,6 +260,8 @@ extension EnvironmentValues {
 /// in each red run. A clock with nothing but a date needs no actor to die on.
 nonisolated final class SheetDragClock {
     var lastMove = Date.distantPast
+    /// A drag has moved the sheet and its end has not been handled yet.
+    var moving = false
     var justDragged: Bool { Date().timeIntervalSince(lastMove) < 0.35 }
 }
 
@@ -763,6 +765,7 @@ struct BottomSheet<Header: View, Content: View>: View {
                     .updating($dragging) { _, state, _ in state = true }
                     .onChanged { value in
                         clock.lastMove = Date()
+                        clock.moving = true
                         // SIDEWAYS IS THE SHELF'S (direction C, 2026-11-05):
                         // a swipe along the Highlights shelf leaves the sheet
                         // where it is instead of nudging it up and down.
@@ -809,6 +812,7 @@ struct BottomSheet<Header: View, Content: View>: View {
                     }
                     .onEnded { value in
                         clock.lastMove = Date()
+                        clock.moving = false
                         defer { handingOff = false }
                         // The page under the finger (TreeRise): up to the top,
                         // or back into the card. The sheet never moved.
@@ -880,6 +884,21 @@ struct BottomSheet<Header: View, Content: View>: View {
                     }
             )
             .animation(.spring(duration: 0.28), value: height)
+            // A DRAG iOS CUTS SHORT NEVER REACHES onEnded (2026-12-15): a call
+            // or another app coming up mid-swipe left the card sunk, the tab
+            // bar gone and every tap dead. `dragging` resets either way, so a
+            // drag still `moving` after that was cut short: everything goes
+            // back to where it stood. A turn later, so a real end goes first.
+            .onChange(of: dragging) { _, now in
+                guard !now else { return }
+                DispatchQueue.main.async {
+                    guard clock.moving, !dragging else { return }
+                    clock.moving = false
+                    handingOff = false
+                    if let rise = cardRise, rise.following { rise.fall(duration: 0.24) }
+                    if drag != 0 { withAnimation(.spring(duration: 0.28)) { drag = 0 } }
+                }
+            }
         }
         // Without this the reader stops at the home indicator and reports a
         // bottom inset of zero, so `bottom` above would be nothing and the band

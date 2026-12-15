@@ -109,4 +109,13 @@ final class FeedPostsTests: XCTestCase {
         XCTAssertFalse(FeedPosts.readSignedOut(signedIn), "a private profile's post has no id either way")
         XCTAssertTrue(FeedPosts.passes(signedIn[0], .following, following: ["0e3d9c7a-1111-2222-3333-444455556666"], origin: nil))
     }
+
+    /// Every post in exactly one block, in order, none longer than a block may be.
+    func testTheGridsBlocksHoldEveryPostOnce() {
+        for n in [0, 1, 7, 14, 15, 24, 61] {
+            let b = FeedPosts.blocks((0..<n).map { Double(200 + ($0 * 73) % 160) })
+            XCTAssertEqual(b.flatMap { Array($0) }, Array(0..<n))
+            XCTAssertTrue(b.allSatisfy { !$0.isEmpty && $0.count <= 14 })
+        }
+    }
 }

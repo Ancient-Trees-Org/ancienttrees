@@ -23,6 +23,7 @@ import Observation
 @MainActor
 @Observable
 public final class Saved {
+    nonisolated deinit {}  // no MainActor hop on the way out: SheetDragClock in BottomSheet.swift says why
     /// TWO LISTS THAT SHARE A ROW, never one list wearing two hats. Hidde,
     /// 2026-08-26: "je kunt niet bomen uit je collected halen door ze te
     /// ontfavorieten, die dingen zijn twee verschillende lijsten en hebben

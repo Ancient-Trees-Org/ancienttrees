@@ -18,6 +18,7 @@ import Observation
 @MainActor
 @Observable
 public final class Profiles {
+    nonisolated deinit {}  // no MainActor hop on the way out: SheetDragClock in BottomSheet.swift says why
     public struct Profile: Codable, Sendable, Hashable {
         public let user_id: String
         public var display_name: String

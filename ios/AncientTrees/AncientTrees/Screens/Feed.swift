@@ -114,8 +114,14 @@ struct FeedView: View {
                                 FeedPeopleRow(following: following).id("feed-people")
                             }
                             if list.count > cut {
-                                tiles(Array(list.dropFirst(cut)), width: geo.size.width, offset: cut, total: list.count)
-                                    .padding(.horizontal, -Self.edge)
+                                let rest = Array(list.dropFirst(cut))
+                                let blocks = FeedPosts.blocks(rest.map { Double(colW * Self.ratio($0.post) + 70) })
+                                ForEach(blocks, id: \.lowerBound) { b in
+                                    tiles(Array(rest[b]), width: geo.size.width, offset: cut + b.lowerBound, total: list.count)
+                                        .padding(.horizontal, -Self.edge)
+                                        // 16 between blocks, as between tiles (28 is the list's).
+                                        .padding(.top, b.lowerBound == 0 ? 0 : -12)
+                                }
                             }
                         } else {
                             ForEach(Array(list.enumerated()), id: \.element.post.key) { i, it in
@@ -324,7 +330,8 @@ struct FeedView: View {
         }
         return HStack(alignment: .top, spacing: gap) {
             ForEach(0..<2, id: \.self) { c in
-                LazyVStack(alignment: .leading, spacing: 16) {
+                // Not lazy: see FeedPosts.blocks.
+                VStack(alignment: .leading, spacing: 16) {
                     ForEach(cols[c], id: \.1.key) { entry in
                         tile(entry.1, prev: entry.2, width: colWidth, ratio: ratio(entry.1))
                             .onAppear { if offset + entry.0 >= max(total, list.count) - 8 { Task { await more() } } }

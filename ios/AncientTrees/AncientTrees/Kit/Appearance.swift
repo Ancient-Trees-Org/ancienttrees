@@ -35,6 +35,7 @@ enum AppTheme: String, CaseIterable, Identifiable {
 @MainActor
 @Observable
 final class Appearance {
+    nonisolated deinit {}  // no MainActor hop on the way out: SheetDragClock in BottomSheet.swift says why
     private static let key = "appearance"
 
     /// The choice as it stands on this launch, readable before the root

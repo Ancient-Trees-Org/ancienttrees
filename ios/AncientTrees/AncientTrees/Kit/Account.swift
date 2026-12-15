@@ -183,6 +183,7 @@ public struct Session: Codable, Sendable, Equatable {
 @MainActor
 @Observable
 public final class Account {
+    nonisolated deinit {}  // no MainActor hop on the way out: SheetDragClock in BottomSheet.swift says why
     public enum State: Equatable {
         case signedOut
         case working

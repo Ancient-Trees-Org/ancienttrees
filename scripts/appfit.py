@@ -149,7 +149,8 @@ FLOATS_OVER_PAGES = ("tab-map", "tab-discover", "tab-feed", "tab-my-trees", "tab
 # was measured: it sits 10 in from the hero photograph's bottom-right corner,
 # Airbnb's photo-and-map swap, and read as a 10 point TRAIL against the page's
 # 20. Inset from the photograph, like the pills; both hero branches carry it.
-ON_A_PHOTO = ("tree-card-seen", "tree-map-swap")
+# "Pending" on a tree you added (2026-12-14) is the same pill, 6 in from its tile.
+ON_A_PHOTO = ("tree-card-seen", "tree-map-swap", "tile-pending")
 
 
 def inside(el, types, idents=()):

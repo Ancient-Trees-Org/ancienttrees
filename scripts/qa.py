@@ -3108,41 +3108,35 @@ def check_one_owner_per_event():
 
 
 def check_a_state_class_dies_without_an_actor_hop():
-    """A class @State builds inline dies without a MainActor hop (2026-11-17).
+    """Every class of the app that can die does so without a MainActor hop
+    (2026-11-17, widened 2026-12-15).
 
     Under the app's default MainActor isolation a class's deinit goes through
-    Swift's back-deployed deinit-on-executor, and on iOS 18 that hop aborts
+    Swift's back-deployed deinit-on-executor, and on iOS 18 that hop can abort
     ("pointer being freed was not allocated" in TaskLocal::StopLookupScope).
-    `@State private var x = Thing()` builds a fresh Thing on every init of the
-    view's struct and throws it away, so one dies on nearly every redraw: on
-    2026-11-16 it was SheetDragClock, on 2026-11-17 MapTab's TreesMemo, each
-    time crashing whichever unit test happened to be running. Every such class
-    is `nonisolated` or carries `nonisolated deinit {}`.
+    It was SheetDragClock on 2026-11-16, MapTab's TreesMemo a day later, PinPull
+    on 12-10 and Account on 12-15. Until then this looked only at classes a
+    `@State private var` builds, so ContentView's `@State fileprivate` stores and
+    the map's own classes (its Coordinator, the map view) were never read. Now
+    every class counts, unless it is `nonisolated`, carries `nonisolated
+    deinit {}`, or is a `static let shared` that lives as long as the app.
     """
     app = ROOT / "ios" / "AncientTrees" / "AncientTrees"
     if not app.is_dir():
         return []
-    texts = {f: f.read_text(encoding="utf-8") for f in app.rglob("*.swift")}
-    built = set()
-    for text in texts.values():
-        built.update(re.findall(r"(?m)^[ \t]*@State\s+(?:private\s+)?var\s+\w+\s*=\s*([A-Z]\w*)\(", text))
     out = []
-    for name in sorted(built):
-        for f, text in texts.items():
-            # Attributes before the class count too: `@Observable final class
-            # PinPull` was missed by `\w+\s+` alone and aborted CI the same way
-            # (2026-12-10, under TreeRiseLayer).
-            m = re.search(r"^([ \t]*)((?:@?\w+(?:\([^)\n]*\))?\s+)*)class\s+%s\b[^{]*\{" % name, text, re.M)
-            if not m:
+    for f in sorted(app.rglob("*.swift")):
+        text = f.read_text(encoding="utf-8")
+        for m in re.finditer(r"^([ \t]*)((?:@?\w+(?:\([^)\n]*\))?\s+)*)class\s+([A-Z]\w*)\b[^{\n]*\{",
+                             text, re.M):
+            end = re.search(r"^%s\}" % re.escape(m.group(1)), text[m.end():], re.M)
+            body = text[m.end():m.end() + (end.start() if end else 400)]
+            if ("nonisolated" in m.group(2) or "nonisolated deinit" in body
+                    or re.search(r"static let shared\b", body)):
                 continue
-            body = text[m.end():m.end() + 400]
-            if "nonisolated" in m.group(2) or "nonisolated deinit" in body:
-                break
-            out.append("%s (%s) is built inline by @State but its deinit hops to the "
-                       "MainActor, which aborts on iOS 18: add `nonisolated deinit {}` "
-                       "as its first line (see SheetDragClock, BottomSheet.swift)"
-                       % (name, f.relative_to(ROOT)))
-            break
+            out.append("%s (%s): its deinit hops to the MainActor, which can abort on iOS 18: "
+                       "add `nonisolated deinit {}` as its first line (see SheetDragClock, "
+                       "BottomSheet.swift)" % (m.group(3), f.relative_to(ROOT)))
     return out
 
 

@@ -737,6 +737,7 @@ struct TreeMap: UIViewRepresentable {
     // MARK: coordinator
 
     final class Coordinator: NSObject, MLNMapViewDelegate {
+        nonisolated deinit {}  // no MainActor hop on the way out: SheetDragClock in BottomSheet.swift says why
         /// var, not let, and reassigned on every updateUIView. A coordinator is
         /// made once and keeps whatever struct it was born with, so a delegate
         /// method reading `parent.selected` was reading the value from launch
@@ -1318,6 +1319,7 @@ extension TreeMap.Coordinator: CLLocationManagerDelegate {
 /// VoiceOver and to XCUITest, because the map view publishes its own list of
 /// accessibility elements and anything we add is not on it. See makeUIView.
 final class MapWithControls: UIView {
+    nonisolated deinit {}  // no MainActor hop on the way out: SheetDragClock in BottomSheet.swift says why
     let map = LaidOutMapView(frame: .zero, styleURL: MapStyle.url)
 
     init() {
@@ -1356,6 +1358,7 @@ final class MapWithControls: UIView {
 }
 
 final class LaidOutMapView: MLNMapView {
+    nonisolated deinit {}  // no MainActor hop on the way out: SheetDragClock in BottomSheet.swift says why
     var onLayout: (() -> Void)?
 
     override func layoutSubviews() {
@@ -1527,6 +1530,7 @@ enum MapLayers {
     /// dealloced style's key can be reused by a new object, and inheriting a
     /// dead map's cluster state is the same bug pointing the other way.
     final class StyleState {
+        nonisolated deinit {}  // no MainActor hop on the way out: SheetDragClock in BottomSheet.swift says why
         var registered: Set<String> = []
         /// Every tree of OURS as a point feature, kept so a same-spot pile can
         /// be spread and folded without rebuilding any of this.
@@ -2507,6 +2511,7 @@ enum MapLayers {
 /// once you have panned away, which on a map whose whole premise is "near you"
 /// is the one control you cannot leave out.
 final class RecentreButton: UIButton {
+    nonisolated deinit {}  // no MainActor hop on the way out: SheetDragClock in BottomSheet.swift says why
     private weak var map: MLNMapView?
     private let onRefused: (() -> Void)?
     /// Kept alive, because a CLLocationManager released mid-request takes its

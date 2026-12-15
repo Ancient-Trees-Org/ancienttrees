@@ -100,6 +100,21 @@ public enum FeedPosts {
         return best.cut
     }
 
+    /// THE MASONRY IN BLOCKS (2026-12-15): two lazy columns side by side each
+    /// guessed their own height and kept correcting the other, and on iOS 26
+    /// the Feed sometimes laid itself out for ever under a swipe: a frozen app
+    /// (StressWalk, sampled). So the columns are plain stacks, cut into blocks
+    /// where both end most nearly level, and only the list of blocks is lazy.
+    static func blocks(_ heights: [Double], from lo: Int = 8, to hi: Int = 14) -> [Range<Int>] {
+        var out: [Range<Int>] = [], at = 0
+        while at < heights.count {
+            let left = heights.count - at
+            let n = left <= hi ? left : max(1, evenCut(Array(heights[at...]), from: lo, to: hi))
+            out.append(at..<(at + n)); at += n
+        }
+        return out
+    }
+
     /// The posts after `after`, newest first, by the server's keyset paging:
     /// a post that goes live while somebody scrolls never repeats one. Nil
     /// when the server did not answer.
