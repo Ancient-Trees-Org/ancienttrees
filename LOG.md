@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 session: the Perth ambassador answered, with three promises
+
+- Sent on Hidde's word ("Ja, verstuur"), his own text: the answer to feedback 2570, in the ambassador's thread. Draft: drafts/reply-reader-2570-2026-12-15.md.
+- **What the mail promises, none of it built yet:** (1) he is looking into the Perth count that flips between 13 and 14 (ESC-2026-12-15-a-reader-in-perth-sees-the-perth-tree-co, open); (2) he will make the check after an upload clearer; (3) an ambassador will be able to decide the whole text of the trees in their place. "Suggest an edit" exists in both apps; a right for ambassadors to set the text does not.
+
 ## 2026-12-15 session: the text under the map is gone
 
 - **/explore, all eight languages**: "What is on this map", "The tightest walks", "Islands", "What is on it" and "Browse another way" are removed (Hidde: "the website has such random text at the bottom of the map", "didnt we already delete this?"). On 2026-12-08 it was only hidden under a searched country. It was written for search engines; the heading, the list of trees and the language links stay, and Cities, Species, Collections and Parks are in the menu.
