@@ -2,6 +2,16 @@
  "_about": "Every way the maps differ between website, iPhone and Android, and what is owed. scripts/mapparity.py refuses a push that changes one platform's map without touching this file; qa check_map_parity_ledger() holds its shape. status: open (a platform owes the change), one-sided (different on purpose, with why), done. Hidde, 2026-11-20: \"niet alles moet hetzelfde maar als het kan wel\".",
  "rows": [
   {
+   "what": "The Android map works out its pins off the main thread and reports a tap that opens nothing",
+   "since": "2026-12-15",
+   "web": "No change: no reader has reported a map that freezes there",
+   "ios": "No change to the map: feedback 2557 and the recorded freezes are Android's. How the iPhone map places its pins was not measured in this change",
+   "android": "TreeMapView.kt: spots and the pin collection are computed on Dispatchers.Default and applied on the main thread; Stacks.kt rounds its keys without String.format; MapTab reports tap_unanswered (HangWatch.kt). Pins look and act as before",
+   "status": "one-sided",
+   "owed": "",
+   "why": "It repairs a freeze recorded on Android only; nothing on the map looks or acts differently"
+  },
+  {
    "what": "The iPhone map's own classes are freed without a hop to the main actor",
    "since": "2026-12-15",
    "web": "No Swift; nothing owed",
