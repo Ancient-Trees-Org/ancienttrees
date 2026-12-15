@@ -29,6 +29,12 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - **Replayed** on the repository as it stood on 12-14: the new check finds submission 2549. Nothing waits today.
 - Not covered: while the usage limit is reached no agent can judge, so trees wait, visibly, until it resets. Photographs for trees we already map, reports and messages keep the 24-hour alarm.
 
+## 2026-12-15 session: nine odd notes hidden, Istanbul's access lines corrected
+
+- **Nine tree notes hidden** (Hidde: "oke ja verberg ze maar"): bcn_012, bcn_041, bri_003, bri_004, bri_017, ame_005, ist_001, ist_002, stb_004. Reversible: `hidden` back to false in tree_notes.
+- **Checked whether each remark was dealt with**: the three Bristol pins sit 7 m from the grid references of the Bristol Tree Forum. The Dutch text of ame_005 says zilverlinde; "the largest of the Netherlands" has no source and is not on the page.
+- **Not dealt with until now**: ist_001 and ist_002 said "Free; reachable via public trails" while a visitor says the ground is officially closed. Two searches found no official rule; the access lines now give the visitor's report and say to ask the faculty.
+
 ## 2026-12-15 reader judge: the Wise Old Oak's battle line comes off
 
 - **Franklin, Tennessee, the Wise Old Oak (fwo_001)**: the reader who added it wrote back (mail reply 2588). The council's "may have been visible from this rise during the Battle of Franklin" is gone from the story and the page's longer answer: the oak stands about 3 km from the Carter House, down by Spencer Creek, and their photograph shows it at creek level. The pin stays approximate where they put it: they say it is nearer the paved trail but gave no spot, and the OpenStreetMap lookup was refused (server at capacity). Their photo stays filed as spring: they call it summer, but its own date is March and the oak's crown is bare.
