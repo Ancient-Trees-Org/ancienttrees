@@ -99,7 +99,8 @@ public final class TreeNotes {
     public func load(tree: String, near: [String], token: String?) async {
         // Debug scaffolding for the sweep and for looking at the block before
         // the table exists: -notesdemo (two notes here), -notesdemo=borrowed
-        // (none here, one on the nearest tree), -notesdemo=none (nothing).
+        // (none here, one on the nearest tree), -notesdemo=foreign (one in Italian),
+        // -notesdemo=none (nothing).
         if let arg = ProcessInfo.processInfo.arguments.first(where: { $0.hasPrefix("-notesdemo") }) {
             let mode = arg.contains("=") ? String(arg.split(separator: "=").last ?? "here") : "here"
             let iso = ISO8601DateFormatter().string(from: Date().addingTimeInterval(-86400 * 12))
@@ -107,6 +108,9 @@ public final class TreeNotes {
             if mode == "here" {
                 all = [Note(tree_id: tree, body: "Full gold this week. Stand on the north side around four, the sun comes through the leaves.", created_at: iso, author_name: "Rita M.", author_avatar: nil),
                        Note(tree_id: tree, body: "My grandfather used to bring me here on Sundays. It was already big then.", created_at: iso, author_name: nil, author_avatar: nil)]
+            } else if mode == "foreign" {
+                // A note in another language, for "Translate" under it (NoteWords.swift).
+                all = [Note(tree_id: tree, body: "Questo faggio custodisce un luogo speciale. Sotto le sue fronde si sta bene anche in piena estate.", created_at: iso, author_name: "Rita M.", author_avatar: nil)]
             } else if mode == "borrowed", let n = near.first {
                 all = [Note(tree_id: n, body: "I spent whole afternoons under this tree with my grandparents when I was small. It still smells the same.", created_at: iso, author_name: nil, author_avatar: nil)]
             }
