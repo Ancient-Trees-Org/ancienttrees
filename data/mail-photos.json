@@ -459,6 +459,16 @@
    "date": "2026-12-11",
    "outcome": "declined",
    "why": "our own WeTransfer to Inspiring News, quoted in their reply"
+  },
+  "35267dc7f3aa5fed": {
+   "date": "2026-12-15",
+   "outcome": "declined",
+   "why": "shared in conversation, not offered for the site; a park by a school with no place given"
+  },
+  "371fe7e4432f55f9": {
+   "date": "2026-12-15",
+   "outcome": "declined",
+   "why": "a photo of the printed list of remarkable trees, not of a tree; the list itself is worked through"
   }
  }
 }
