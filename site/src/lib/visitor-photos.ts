@@ -53,6 +53,16 @@ export function ownImageObjects(shots: Shot[], treeName: string, place: string):
       caption: `${treeName}, ${place}, photographed at the tree by ${byWhom(p)}`,
       creditText: p.source === "mine" ? "Ancient Trees" : "A visitor, via Ancient Trees",
       copyrightNotice: "Ancient Trees",
+      // license, acquireLicensePage and creator (2026-12-15): Search Console
+      // flagged all three as missing on image metadata. The terms are where
+      // the rights are written down (a visitor keeps the copyright and gives
+      // us permission; any other use needs a written licence from us), so
+      // they answer both licence questions. creator stays words, never a name.
+      license: "https://ancienttrees.app/terms",
+      acquireLicensePage: "https://ancienttrees.app/terms",
+      creator: p.source === "mine"
+        ? { "@type": "Organization", name: "Ancient Trees" }
+        : { "@type": "Person", name: "A visitor to the tree" },
       ...(day ? { dateCreated: day, uploadDate: day } : {}),
     };
   });
