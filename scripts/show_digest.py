@@ -783,8 +783,8 @@ def _day_tables(block):
             flush()
             title, rows = m.group(1), []
         elif ln.startswith("|"):
-            # Google Analytics counts only who said yes to the cookie bar.
-            rows.append(re.sub(r"^\| Visitors \|", "| Web visitors (cookie yes) |", ln))
+            # Visitors are the website's (Google Analytics); Hidde 2026-12-15: "cookie yes mag weg".
+            rows.append(re.sub(r"^\| Visitors \|", "| Web visitors |", ln))
     flush()
     return "".join(parts)
 
