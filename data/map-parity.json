@@ -14,7 +14,7 @@
    "since": "2026-12-15",
    "web": "No change: no reader has reported a map that freezes there",
    "ios": "No change to the map: feedback 2557 and the recorded freezes are Android's. How the iPhone map places its pins was not measured in this change",
-   "android": "TreeMapView.kt: spots and the pin collection are computed on Dispatchers.Default and applied on the main thread; Stacks.kt rounds its keys without String.format; MapTab reports tap_unanswered (HangWatch.kt). Pins look and act as before",
+   "android": "TreeMapView.kt: spots and the pin collection are computed on Dispatchers.Default and applied on the main thread, a save's or a tick's redraw too; Stacks.kt rounds its keys without String.format; MapTab reports tap_unanswered (HangWatch.kt). Pins look and act as before",
    "status": "one-sided",
    "owed": "",
    "why": "It repairs a freeze recorded on Android only; nothing on the map looks or acts differently"
