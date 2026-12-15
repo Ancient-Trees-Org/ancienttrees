@@ -12,8 +12,7 @@ import { checkPhenology } from "../../lib/phenology";
 import { usablePhoto, imgSrcset, speciesFaceTree, ogImageUrl } from "../../lib/images";
 import { breadcrumbSchema, ldScript, SITE_SCHEMA, BASE_URL } from "../../lib/schema";
 import { fitTitle } from "../../lib/title";
-import { byCityListOrder, exploreCities } from "../../lib/city-order";
-import { isNoindexed } from "../../lib/noindex";
+import { byCityListOrder } from "../../lib/city-order";
 import { latinHtml, sciNameHtml } from "../../lib/latin";
 
 export async function getStaticPaths() {
@@ -100,7 +99,6 @@ const graph = [
   { "@type": "ItemList", name: `${common} trees`, itemListElement: listElements },
   breadcrumbSchema(crumbItems, canonical),
 ];
-const exploreList = exploreCities(sections.map((x) => x.cslug), published, (slug) => !isNoindexed(`/${slug}`));
 // The species' cover for Google and share links: the same tree the app and
 // the homepage show, a person's pick (face_tree_id) first (Hidde,
 // 2026-10-01). This page had no og:image, so it shared the site default.
@@ -127,15 +125,7 @@ const speciesOgImage = speciesFaceUrl
       </Fragment>
     ))}
     <p class="suggest">
-      Explore by city:{" "}
-      {exploreList.map((p, i) => (
-        <Fragment>
-          {i > 0 && " · "}
-          <a href={`/${p.slug}`}>{p.city}</a>
-        </Fragment>
-      ))}
-      {" "}· <a href="/cities">every city</a>
-      {" "}· or browse <a href="/species">all species</a>.
+      See <a href="/cities">every city</a> or <a href="/species">all species</a>.
     </p>
 </main>
   <Fragment slot="scripts" set:html={TREE_ACTIONS_JS} />

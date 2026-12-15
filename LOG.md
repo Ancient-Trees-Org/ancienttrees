@@ -17,7 +17,7 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 
 - **/explore, all eight languages**: "What is on this map", "The tightest walks", "Islands", "What is on it" and "Browse another way" are removed (Hidde: "the website has such random text at the bottom of the map", "didnt we already delete this?"). On 2026-12-08 it was only hidden under a searched country. It was written for search engines; the heading, the list of trees and the language links stay, and Cities, Species, Collections and Parks are in the menu.
 - pagecheck.py fails when the block comes back; smoke_test.py now measures the map against the foot of the list instead of that block.
-- Swept the other page types for the same kind of text: none has it. Species pages end in one long run of every place name (left as it is, put to Hidde).
+- Swept the other page types for the same kind of text: none has it. Species pages ended in one long run of every place name; cut to "See every city or all species." (Hidde: "Yes, cut it"). Each place is still linked as the heading above its trees, which carries Contract F's links to city pages.
 
 ## 2026-12-15 session: four more trees in Wellington, Somerset, and the church corrected
 
