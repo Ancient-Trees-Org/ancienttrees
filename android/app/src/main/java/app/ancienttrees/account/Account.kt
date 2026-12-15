@@ -465,8 +465,10 @@ class Account(context: Context) {
             if (send()) set(SignIn.LinkSent(clean), null) else set(SignIn.SignedOut, Problem.COULD_NOT_SEND)
         }
 
-        /** The project's email OTP length (Account.swift codeLength, measured 2026-11-27). */
-        const val CODE_LENGTH = 8
+        /** The fewest digits Sign in takes (Account.swift shortestCode). The mail's code has
+         *  eight today and six, the convention, once Supabase says so; the field sends by
+         *  itself at AppSwitches.codeLength, which the feed names (Hidde, 2026-12-15). */
+        const val SHORTEST_CODE = 6
 
         /**
          * One try of a typed code: too short says so and sends nothing; a refusal
@@ -480,7 +482,7 @@ class Account(context: Context) {
             set: (SignIn, Problem?, Session?) -> Unit,
         ) = withContext(NonCancellable) {
             val digits = code.filter(Char::isDigit)
-            if (digits.length < CODE_LENGTH) {
+            if (digits.length < SHORTEST_CODE) {
                 set(SignIn.LinkSent(email), Problem.CODE_SHORT, null)
                 return@withContext
             }

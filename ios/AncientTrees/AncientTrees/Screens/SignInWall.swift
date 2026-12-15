@@ -21,9 +21,11 @@ import SwiftUI
 
 struct SignInWall: View {
     @State private var emailShown = false
+    @State private var codeShown = false
 
     var body: some View {
         VStack(spacing: 0) {
+            if !codeShown {
             Spacer(minLength: 24)
             VStack(spacing: 26) {
                 AppIconTile(size: 64, radius: 15)
@@ -40,7 +42,8 @@ struct SignInWall: View {
             }
             .padding(.horizontal, 28)
             Spacer(minLength: 24)
-            SignInSheet(reason: .general, wall: true, emailShown: $emailShown)
+            }
+            SignInSheet(reason: .general, wall: true, emailShown: $emailShown, codeShown: $codeShown)
                 .frame(maxWidth: .infinity)
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)

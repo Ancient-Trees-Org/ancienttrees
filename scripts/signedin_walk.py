@@ -123,6 +123,8 @@ def step_signin_form(browser, base):
             bad.append("sending the address asked Supabase for nothing")
         if not page.locator("#signin-sent").is_visible():
             bad.append("after sending, the sheet did not say to check your inbox")
+        elif not page.locator("#signin-code").is_visible():
+            bad.append("after sending, there is no field for the code in the mail")
         return bad
     except Exception as e:
         return ["the sign-in form step stopped: %s" % str(e).splitlines()[0][:160]]

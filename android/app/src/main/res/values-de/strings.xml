@@ -21,7 +21,7 @@
     <string name="signin_sub">Mit einem Konto bleibt alles erhalten, was du sammelst und speicherst.</string>
     <string name="signin_sub_named">Melde dich an, um %1$s zu speichern. Mit einem Konto bleibt alles, was du sammelst, auf jedem deiner Geräte erhalten.</string>
     <string name="signin_placeholder">du@beispiel.de</string>
-    <string name="signin_send">Schick mir einen Anmeldelink</string>
+    <string name="signin_send">Schick mir einen Code per E-Mail</string>
     <string name="signin_apple">Weiter mit Apple</string>
     <string name="signin_google">Weiter mit Google</string>
     <string name="signin_email">Weiter mit E-Mail</string>

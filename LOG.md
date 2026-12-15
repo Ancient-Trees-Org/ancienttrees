@@ -37,6 +37,15 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - **Checked**: web form with a fake account (nothing changed sends nothing, a failed send keeps the text, both forms), EditTreeTests and SuggestDescriptionTest pass, both app screens looked at. Nothing was sent to the live table.
 - **Open**: the apps get it with their next version.
 
+## 2026-12-15 session: the code from the sign-in mail, on every surface, and what the wall costs
+
+- **The iPhone has the code field** (Launch.emailCode on, next iOS build 1.0.8): the mail told people to type a code the app had no field for. Looked at on the wall it was broken in five ways, all fixed: the logo slid under the clock, the address was cut off, "Send another code" and the error sat behind the number pad, the number pad did not come by itself, and the first step jumped in while a code was checked. SignInWallWalk types a code; FailureTests signs in with one.
+- **The website has it too** (Hidde: "en doe ook gelijk web"): SignInCode.astro in the dialog and on /account, eight languages, live with the deploy. Checked in Chrome with stubbed answers at 1280, 390 and 320 wide (en, nl, de, ja); /account itself was not rendered, there is no local build.
+- **Six digits** (Hidde: "6 getallen lijkt me ook prima"): both apps and the site now take six to eight, and the length comes from `code_length` in data/app-switches.json. Not switched: Android 15 and 16 refuse fewer than eight. Android's send button says "Email me a code" from the next build.
+- **Apple's sheet no longer rises by itself** (Hidde: "moeten we niet gewoon de conventie aanhouden"): off in the app and in the feed, before any store build carried it.
+- **The 77% through the wall on build 51 was two groups**: new iPhones 49 of 54 (91%, as Android 15), phones that already had the app about half (10 of 21, Hidde's own left out). Those who stopped had looked at four trees at most and saved none. Of the 1,135 signed-out iPhones on build 48 seen in 14 days, 860 are like that and 87 looked at ten or more trees or saved something.
+- **Hidde's decisions**: the 1.0.7 phased release is paused (by him, day 4, confirmed in App Store Connect; 30 days at most), so phones that have the app go from 1.0.6 to 1.0.8. The wall stays for everybody, existing readers too ("Ja, laat staan"), with those numbers in front of him.
+
 ## 2026-12-15 session: no maximum length for a story, 30 trees get facts back
 
 - **The 80-word cap is gone** (Hidde; DECISIONS.md): every sentence a sourced fact worth reading, usually up to about 150 words for a tree with real history. Changed in CLAUDE.md, the two briefs, write-stories, TONE_OF_VOICE, PRODUCT_IA and SEO_GEO_BLUEPRINT; the build still refuses above 250.

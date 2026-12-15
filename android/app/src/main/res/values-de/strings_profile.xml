@@ -161,6 +161,6 @@
     <string name="perm_photos_decline">Fotos aus lassen</string>
     <string name="perm_photos_path">Einstellungen › Apps › Ancient Trees › Berechtigungen › Fotos und Videos</string>
     <string name="signin_code_go">Anmelden</string>
-    <string name="problem_code_short">Der Code hat 8 Ziffern.</string>
+    <string name="problem_code_short">Der Code hat %1$d Ziffern.</string>
     <string name="problem_code_wrong">Der Code hat nicht funktioniert. Prüf ihn oder fordere einen neuen an.</string>
 </resources>

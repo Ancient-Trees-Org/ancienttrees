@@ -316,6 +316,10 @@ object AppSwitches {
     /** mail_consent: the mail box on the email step (account/MailConsent.kt); the one switch that starts OFF. */
     var mailConsent by mutableStateOf(false)
         private set
+    /** code_length: how many digits the sign-in mail's code has (AppSwitches.swift codeLength). */
+    var codeLength by mutableStateOf(8)
+        private set
+    internal fun codeLength(feed: Int): Int = if (feed in 6..8) feed else 8
     private var answered by mutableStateOf<Boolean?>(null)
 
     private fun prefs(c: Context) = c.applicationContext.getSharedPreferences("device", Context.MODE_PRIVATE)
@@ -352,6 +356,7 @@ object AppSwitches {
         plusAsk = s.optBoolean("plus_ask", true)
         reviewQuestion = s.optBoolean("android_review_question", true)
         signInWall = s.optBoolean("signin_wall", true)
+        codeLength = codeLength(s.optInt("code_length", 8))
         mailConsent = "-mailbox" in args || s.optBoolean("mail_consent", false)
     }
 }

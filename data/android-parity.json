@@ -911,8 +911,8 @@
   "signin-email": {
     "status": "in-progress",
     "differences": [
-      "As signin: the iPhone's -show-email draws the same sheet; Continue with email opens the field and Email me a sign-in link.",
-      "OPEN, iPhone owes it: Check your email on Android is the iPhone's code step with Launch.emailCode on (the eight digits, Sign in, Send another code, no Open Mail), because the mail has said 'Type it in the app' since the send-email hook went live and Android's custom-scheme link did not always come back (two readers on launch day, 2026-12-12, ESC-2026-12-13-android-sign-in-the-mail-says-type-the-c). The iPhone still ships Launch.emailCode off: flipping it renames its send button and moves FaultWalk.swift and AncientTreesUITests.swift with it, for its next build."
+      "As signin: the iPhone's -show-email draws the same sheet; Continue with email opens the field. Its send button says Email me a code on both (Android from build 17): the mail carries a code and a link, and both phones have the code field on Check your email (iPhone since 2026-12-15, Launch.emailCode on).",
+      "On the wall the iPhone's code step drops the logo and the promise and puts the error under the field, so nothing hides behind the number pad (2026-12-15)."
     ],
     "owner": null,
     "spacing_allowed": [

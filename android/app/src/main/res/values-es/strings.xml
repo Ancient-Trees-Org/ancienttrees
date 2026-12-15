@@ -21,7 +21,7 @@
     <string name="signin_sub">Con una cuenta conservas lo que coleccionas y guardas.</string>
     <string name="signin_sub_named">Inicia sesión para guardar %1$s. Con una cuenta conservas lo que coleccionas en todos tus dispositivos.</string>
     <string name="signin_placeholder">tu@ejemplo.com</string>
-    <string name="signin_send">Envíame un enlace de acceso</string>
+    <string name="signin_send">Envíame un código por correo</string>
     <string name="signin_apple">Continuar con Apple</string>
     <string name="signin_google">Continuar con Google</string>
     <string name="signin_email">Continuar con el correo</string>

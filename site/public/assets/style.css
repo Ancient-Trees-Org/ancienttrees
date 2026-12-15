@@ -2556,6 +2556,15 @@ footer { border-top: 1px solid var(--cream-dark); }
 .signin-suggest { margin: 0 !important; font-size: 13px; color: var(--ink-mid); text-align: center; }
 .signin-suggest-pick, .signin-change { font: inherit; font-size: 13px; font-weight: 700; color: var(--ink-mid);
   background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; }
+/* The code from the mail (SignInCode.astro): the apps' field, centred and
+   large, the button the sheet's loud one. */
+.signin-code { max-width: 22rem; margin: 0 auto 1rem; gap: 0.6rem; }
+.signin-form.signin-code input { text-align: center; font-size: 22px; font-weight: 600; letter-spacing: 0.08em;
+  font-variant-numeric: tabular-nums; }
+.signin-code[aria-busy] .oauth-btn { opacity: 0.6; }
+.signin-dialog .signin-code-no, .signin-code-no { margin: 0; font-size: 13px; color: #B3261E; }
+.signin-code-no[hidden] { display: none; }
+.signin-dialog #signin-sent > p { margin-bottom: 1.1rem; }
 .signin-change-row { margin: 0.8rem 0 0 !important; }
 .signin-suggest-glue { white-space: nowrap; }
 .signin-suggest-glue .signin-suggest-pick { white-space: normal; overflow-wrap: anywhere; }

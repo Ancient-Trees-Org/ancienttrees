@@ -519,7 +519,60 @@ export const SIGNIN_JS = `
       el('emailbtn').hidden = true;
       if (el('email')) el('email').focus();
     });
+
+    // THE CODE FROM THE MAIL (SignInCode.astro, 2026-12-15). The last digit
+    // sends, a wrong code keeps the step and the digits, as in the apps. The
+    // session then arrives the way Apple's and a link's do, in the fragment of
+    // a reload, so the head catch and the tap they came for run unchanged.
+    var cf = el('code-form');
+    if (!cf) return;
+    var field = el('code'), no = el('code-no'), asking = false;
+    var digits = parseInt(cf.getAttribute('data-digits'), 10) || 8;
+    function say(text) { no.textContent = text || ''; no.hidden = !text; }
+    function tryCode() {
+      if (asking) return;
+      var code = field.value.replace(/[^0-9]/g, '');
+      if (code.length < 6) { say(cf.getAttribute('data-short')); field.focus(); return; }
+      asking = true; say('');
+      cf.setAttribute('aria-busy', 'true');
+      fetch(SB + '/auth/v1/verify', {
+        method: 'POST', headers: { apikey: SBK, 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: el('email').value.trim(), token: code, type: 'email' })
+      }).then(function(r) {
+        if (!r.ok) throw new Error('code ' + r.status);
+        return r.json();
+      }).then(function(s) {
+        if (!s || !s.access_token) throw new Error('no session');
+        try { at.track('signin-code', 'in'); } catch (e) {}
+        history.replaceState(null, '', location.pathname + location.search
+          + '#access_token=' + encodeURIComponent(s.access_token)
+          + '&refresh_token=' + encodeURIComponent(s.refresh_token || '')
+          + '&expires_in=' + encodeURIComponent(s.expires_in || 3600));
+        location.reload();
+      }).catch(function() {
+        asking = false;
+        cf.removeAttribute('aria-busy');
+        say(cf.getAttribute('data-wrong'));
+        try { at.track('signin-code', 'wrong'); } catch (e) {}
+      });
+    }
+    field.addEventListener('input', function() {
+      // Digits only: a code pasted as "1234 5678" signs in.
+      var d = field.value.replace(/[^0-9]/g, '').slice(0, digits);
+      if (d !== field.value) field.value = d;
+      say('');
+      if (d.length === digits) tryCode();
+    });
+    cf.addEventListener('submit', function(ev) { ev.preventDefault(); tryCode(); });
   }
+  // A mail just went out: an empty field with the cursor in it.
+  window.atCodeStep = function(p) {
+    var f = document.getElementById(p + '-code');
+    if (!f) return;
+    f.value = '';
+    document.getElementById(p + '-code-no').hidden = true;
+    f.focus();
+  };
   wire('signin');
   wire('acct');
 
@@ -767,6 +820,7 @@ export const SIGNIN_JS = `
       document.getElementById('signin-sent-to').textContent = email;
       document.getElementById('signin-ask').hidden = true;
       document.getElementById('signin-sent').hidden = false;
+      window.atCodeStep('signin');
       try { at.track('signin-link-sent'); } catch (e) {}
     }).catch(function() {
       var f = document.getElementById('signin-email');

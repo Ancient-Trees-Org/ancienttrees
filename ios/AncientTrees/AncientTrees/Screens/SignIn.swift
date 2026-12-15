@@ -35,6 +35,9 @@ struct SignInSheet: View {
     /// whole screen (Hidde, 2026-12-10: "doe gewoon conventie en links boven
     /// het totale scherm"); this tells it when, and its tap comes back here.
     var emailShown: Binding<Bool>? = nil
+    /// On the wall: "Check your email" is up, so the wall's logo and line step
+    /// aside and the code, its error and every way on stay above the number pad.
+    var codeShown: Binding<Bool>? = nil
 
     @Environment(Account.self) private var account
     @Environment(Saved.self) private var saved
@@ -65,7 +68,6 @@ struct SignInSheet: View {
     /// ground is 2.5:1, and a filled button needs a green that white still
     /// reads on. Brand carries both and each follows the appearance.
     private let brand = Brand.moss
-    private let brandFill = Brand.canopy
 
     /// iOS 26 draws a sheet as a floating card; iOS 18 runs it to the edge.
     /// See the comment on FlushBottomOnFloatingSheet below.
@@ -80,14 +82,30 @@ struct SignInSheet: View {
             .first ?? 0
     }
 
+    /// The address "Check your email" stands for, kept while the code is being
+    /// checked or a new one asked for: the account says `.working` then, and the
+    /// first step jumped in between with the typed digits gone (2026-12-15).
+    @State private var mailedTo: String?
+    private var checkingMail: String? {
+        switch account.state {
+        case .codeSent(let to): to
+        case .working: mailedTo
+        default: nil
+        }
+    }
+
     /// What the sheet and the wall both hold: the step this sign-in is on.
     private var steps: some View {
         VStack(spacing: 18) {
-            switch account.state {
-            case .signedIn: done
-            case .codeSent(let to): codeEntry(to)
-            default: ask
+            if case .signedIn = account.state { done }
+            else if let to = checkingMail {
+                if wall {
+                    ScrollView { codeEntry(to).padding(.bottom, 12) }
+                        .scrollBounceBehavior(.basedOnSize)
+                        .scrollDismissesKeyboard(.interactively)
+                } else { codeEntry(to) }
             }
+            else { ask }
         }
         // Every problem the person meets is one step too, by its kind.
         .onChange(of: account.problemKind) { _, kind in
@@ -104,6 +122,7 @@ struct SignInSheet: View {
     private var wallBody: some View {
         steps
             .onChange(of: emailStep) { _, v in emailShown?.wrappedValue = v }
+            .onChange(of: checkingMail != nil, initial: true) { _, v in codeShown?.wrappedValue = v }
             .onChange(of: emailShown?.wrappedValue ?? false) { _, v in
                 if !v, emailOpen { focus = nil; withAnimation(.snappy) { emailOpen = false } }
             }
@@ -383,11 +402,9 @@ struct SignInSheet: View {
 
     /// On the email step of the first screen, not on "Check your email".
     private var emailStep: Bool {
-        guard emailOpen else { return false }
-        switch account.state {
-        case .signedIn, .codeSent: return false
-        default: return true
-        }
+        guard emailOpen, checkingMail == nil else { return false }
+        if case .signedIn = account.state { return false }
+        return true
     }
 
     /// Back to all three ways in, the address kept. The close button's grey
@@ -472,7 +489,7 @@ struct SignInSheet: View {
                 .focused($focus, equals: .email)
                 .onSubmit { send() }
                 .padding(.horizontal, 18).frame(height: 52)
-                .background(Color(.secondarySystemBackground), in: .capsule)
+                .background(Brand.surfaceMuted, in: .capsule)
 
             // "Did you mean ...?", the corrected address the tap target, in
             // the website's words and weight (signin-suggest).
@@ -569,6 +586,7 @@ struct SignInSheet: View {
                                   : Text("We sent a sign-in link to \(Text(to).bold())."))
                     .font(.subheadline).foregroundStyle(Brand.inkSoft)
                     .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
                 // Where a link that is not in the inbox usually is (Hidde,
                 // 2026-11-20, after Guardian-day sign-ups never got in).
                 Text("Not there? Look in your spam folder.")
@@ -585,39 +603,43 @@ struct SignInSheet: View {
             // the exact fault Hidde hit on 2026-08-30 ("je hoort digits te
             // krijgen maar ik krijg een magic link").
             if Launch.emailCode {
-            TextField("12345678", text: $code)
+            VStack(spacing: 10) {
+            TextField(String("12345678".prefix(Account.codeLength)), text: $code)
                 .keyboardType(.numberPad)
                 .textContentType(.oneTimeCode)
                 .multilineTextAlignment(.center)
                 .font(.title2.monospacedDigit().weight(.semibold))
                 .focused($focus, equals: .code)
                 .padding(.vertical, 14)
-                .background(Color(.secondarySystemBackground), in: .capsule)
+                .background(Brand.surfaceMuted, in: .capsule)
+                .accessibilityIdentifier("signin-code-field")
                 .onChange(of: code) { _, new in
-                    if new.filter(\.isNumber).count == Account.codeLength {
-                        step("code_tried")
-                        Task {
-                            await account.verify(code: new, email: to)
-                            await finishIfSignedIn()
-                        }
-                    }
+                    // Digits only and no ninth: a code pasted as "1234 5678" or
+                    // with a stray space signs in. The eighth digit sends.
+                    let digits = String(new.filter(\.isNumber).prefix(Account.codeLength))
+                    if digits != new { code = digits; return }
+                    if digits.count == Account.codeLength { tryCode(to) }
                 }
+            // Under the field it is about, so the number pad never covers it.
+            problemLine
+            }
 
             Button {
-                step("code_tried")
-                Task { await account.verify(code: code, email: to) ; await finishIfSignedIn() }
+                tryCode(to)
             } label: {
                 HStack(spacing: 8) {
                     if account.state == .working { ProgressView().tint(.white) }
                     Text("Sign in")
                 }
-                .font(.headline).frame(maxWidth: .infinity).padding(.vertical, 15)
+                // The first step's own send button.
+                .font(.headline).foregroundStyle(.white)
+                .frame(maxWidth: .infinity).frame(height: 52)
+                .background(brand, in: .capsule)
             }
-            .buttonStyle(.borderedProminent).tint(brandFill).clipShape(.capsule)
+            .buttonStyle(.plain)
             .disabled(account.state == .working)
-            }
-
-            problemLine
+            .accessibilityIdentifier("signin-code-send")
+            } else { problemLine }
 
             // OPEN THE MAIL APP, the loud one (Hidde, 2026-10-14). Slack, Notion
             // and Medium all lead this step with it. Gmail when it is on the
@@ -636,8 +658,10 @@ struct SignInSheet: View {
                 // action (BrandSheet), not a loose green footnote.
                 Button(Launch.emailCode ? "Send another code" : "Send another link") {
                     step("mail_again")
+                    code = ""
                     Task { await account.sendCode(to: to) }
                 }
+                .disabled(account.state == .working)
                 .buttonStyle(SheetButtonStyle(kind: .secondary))
             }
             .padding(.top, 4)
@@ -647,6 +671,8 @@ struct SignInSheet: View {
             Button("Use a different address") {
                 step("different_address")
                 address = to
+                code = ""
+                mailedTo = nil
                 suggestionHeldFor = nil
                 emailOpen = true
                 account.useDifferentAddress()
@@ -656,7 +682,24 @@ struct SignInSheet: View {
             .underline()
             .accessibilityIdentifier("signin-change-address")
         }
-        .onAppear { if Launch.emailCode { focus = .code } }
+        .onAppear { mailedTo = to }
+        // A moment later, not in onAppear: the address field leaves the screen in
+        // the same pass and takes the keyboard with it (seen on the wall, iOS 18
+        // and 26, 2026-12-15).
+        .task {
+            guard Launch.emailCode else { return }
+            try? await Task.sleep(for: .milliseconds(350))
+            focus = .code
+        }
+    }
+
+    private func tryCode(_ to: String) {
+        guard account.state != .working else { return }
+        step("code_tried")
+        Task {
+            await account.verify(code: code, email: to)
+            await finishIfSignedIn()
+        }
     }
 
     // MARK: - done

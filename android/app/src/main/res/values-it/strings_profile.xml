@@ -161,6 +161,6 @@
     <string name="perm_photos_decline">Lascia le foto disattivate</string>
     <string name="perm_photos_path">Impostazioni › App › Ancient Trees › Autorizzazioni › Foto e video</string>
     <string name="signin_code_go">Accedi</string>
-    <string name="problem_code_short">Quel codice è di 8 cifre.</string>
+    <string name="problem_code_short">Quel codice è di %1$d cifre.</string>
     <string name="problem_code_wrong">Quel codice non ha funzionato. Controllalo, o chiedine uno nuovo.</string>
 </resources>

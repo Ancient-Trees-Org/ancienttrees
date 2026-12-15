@@ -30,18 +30,14 @@ public final class AppSwitches {
     public private(set) var signInWall = AppSwitches.wallForced || !ProcessInfo.processInfo.arguments.contains("-no-wall")
     private static var wallForced: Bool { ProcessInfo.processInfo.arguments.contains("-wall") }
 
-    /// APPLE'S SHEET RISES WITH THE WALL, once per start of the app (Hidde,
-    /// 2026-12-14, "Yes, build it": Android's Google sheet over the wall took
-    /// build 15 to 91% through it, against 77% on iPhone build 51). On until
-    /// the feed says `"apple_sheet": false`, the way back without a release:
-    /// Apple's sample raises the sheet by itself only for existing accounts,
-    /// so App Review may object to it for new ones. A walk that forces the
-    /// wall (-wall) gets no sheet over it unless it asks with -apple-sheet.
-    public private(set) var appleSheet = AppSwitches.appleSheetArg
-    private static var appleSheetArg: Bool {
-        let a = ProcessInfo.processInfo.arguments
-        if a.contains("-apple-sheet") { return true }
-        return !a.contains("-wall") && !a.contains("-no-apple-sheet")
+    /// APPLE'S SHEET RISING WITH THE WALL BY ITSELF: OFF (Hidde, 2026-12-15:
+    /// "moeten we niet gewoon de conventie aanhouden", Apple only when somebody
+    /// chooses it). Apple's sample raises it unasked only for people who already
+    /// have an account. Built the day before and never in a store build; the feed
+    /// can still turn it on with `"apple_sheet": true`. -apple-sheet shows it.
+    public private(set) var appleSheet = AppSwitches.appleSheet(feed: nil, args: ProcessInfo.processInfo.arguments)
+    static func appleSheet(feed: Any?, args: [String]) -> Bool {
+        args.contains("-apple-sheet") || (!args.contains("-wall") && (feed as? Bool) ?? false)
     }
 
     /// THE MAIL BOX on the email sign-up step (Hidde, 2026-12-08, "Ja, bouw
@@ -49,6 +45,14 @@ public final class AppSwitches {
     /// the one switch that starts off: the box must never take a yes before the
     /// table that keeps it exists (supabase/mail-consent.sql). -mailbox shows it.
     public private(set) var mailConsent = ProcessInfo.processInfo.arguments.contains("-mailbox")
+
+    /// How many digits the code in the sign-in mail has ("code_length" in the feed):
+    /// the one at which the field sends by itself. Eight until the feed says six.
+    public private(set) var codeLength = 8
+    static func codeLength(feed: Any?) -> Int {
+        guard let n = feed as? Int, (6...8).contains(n) else { return 8 }
+        return n
+    }
 
     /// This install answered the Plus question, so its rows go (Hidde,
     /// 2026-11-05: "ja dit mag je wel lokkaal opslaan"; data/cross-device.json
@@ -73,7 +77,8 @@ public final class AppSwitches {
               let s = j["switches"] as? [String: Any] else { return }
         plusAsk = (s["plus_ask"] as? Bool) ?? true
         mailConsent = ProcessInfo.processInfo.arguments.contains("-mailbox") || ((s["mail_consent"] as? Bool) ?? false)
-        appleSheet = Self.appleSheetArg && ((s["apple_sheet"] as? Bool) ?? true)
+        codeLength = Self.codeLength(feed: s["code_length"])
+        appleSheet = Self.appleSheet(feed: s["apple_sheet"], args: ProcessInfo.processInfo.arguments)
         if Self.wallForced {
             signInWall = true
         } else if !ProcessInfo.processInfo.arguments.contains("-no-wall") {

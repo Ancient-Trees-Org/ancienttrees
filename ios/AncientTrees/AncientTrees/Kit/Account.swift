@@ -432,6 +432,10 @@ public final class Account {
             fail("not_an_email", String(localized: "That does not look like an email address."))
             return
         }
+        // "Send another code" failing keeps "Check your email" up: the first mail
+        // may still arrive, and its code still works.
+        var back: State = .signedOut
+        if case .codeSent = state { back = state }
         state = .working
         problem = nil
         // redirect_to is the whole of the 2026-09-12 route. Supabase's built-in
@@ -460,15 +464,15 @@ public final class Account {
         // TAPPED Universal Link, which iOS does hand to the app (the 10-14
         // failure was a Universal Link at the END of a redirect). A computer
         // opening it is signed in by the /auth page.
-        let back = Self.mailReturn
-        let escaped = back.addingPercentEncoding(
-            withAllowedCharacters: .alphanumerics) ?? back
+        let landing = Self.mailReturn
+        let escaped = landing.addingPercentEncoding(
+            withAllowedCharacters: .alphanumerics) ?? landing
         var otp: [String: Any] = ["email": clean, "create_user": true]
         if let mail { otp["data"] = mail }
         let r = Supa.request("/auth/v1/otp?redirect_to=\(escaped)", body: otp)
         guard let (_, resp) = try? await Net.data(for: r),
               let http = resp as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
-            state = .signedOut
+            state = back
             fail("could_not_send", String(localized: "We could not send that just now. Try again in a minute."))
             return
         }
@@ -484,13 +488,17 @@ public final class Account {
         state = .signedOut
     }
 
-    /// The project's email OTP length (Supabase, Authentication, Email):
-    /// eight, measured with admin/generate_link on 2026-11-27.
-    public static let codeLength = 8
+    /// The project's email OTP length (Supabase, Authentication, Email): eight,
+    /// measured with admin/generate_link on 2026-11-27, and six, the convention,
+    /// once Supabase says so (Hidde, 2026-12-15: "6 getallen lijkt me ook prima").
+    /// The feed names it (AppSwitches.codeLength), so that day needs no release.
+    public static var codeLength: Int { AppSwitches.shared.codeLength }
+    /// Sign in takes anything from six up, whatever the feed last said.
+    public static let shortestCode = 6
 
     public func verify(code: String, email: String) async {
         let clean = code.filter(\.isNumber)
-        guard clean.count >= Self.codeLength else {
+        guard clean.count >= Self.shortestCode else {
             fail("code_short", String(localized: "That code is \(Self.codeLength) digits."))
             return
         }

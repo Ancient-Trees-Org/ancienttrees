@@ -21,7 +21,7 @@
     <string name="signin_sub">Met een account houd je wat je verzamelt en opslaat.</string>
     <string name="signin_sub_named">Log in om %1$s op te slaan. Met een account houd je wat je verzamelt, op elk apparaat dat je gebruikt.</string>
     <string name="signin_placeholder">jij@voorbeeld.nl</string>
-    <string name="signin_send">Mail me een inloglink</string>
+    <string name="signin_send">Mail me een code</string>
     <string name="signin_apple">Doorgaan met Apple</string>
     <string name="signin_google">Doorgaan met Google</string>
     <string name="signin_email">Doorgaan met e-mail</string>

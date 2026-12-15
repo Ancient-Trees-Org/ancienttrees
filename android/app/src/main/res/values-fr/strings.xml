@@ -21,7 +21,7 @@
     <string name="signin_sub">Un compte conserve ce que vous collectionnez et enregistrez.</string>
     <string name="signin_sub_named">Connectez-vous pour enregistrer %1$s. Un compte conserve ce que vous collectionnez, sur tous les appareils que vous utilisez.</string>
     <string name="signin_placeholder">vous@exemple.com</string>
-    <string name="signin_send">Recevoir un lien de connexion</string>
+    <string name="signin_send">Recevoir un code par e-mail</string>
     <string name="signin_apple">Continuer avec Apple</string>
     <string name="signin_google">Continuer avec Google</string>
     <string name="signin_email">Continuer par e-mail</string>

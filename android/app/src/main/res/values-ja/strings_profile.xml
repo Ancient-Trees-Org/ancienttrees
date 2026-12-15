@@ -160,6 +160,6 @@
     <string name="perm_photos_decline">写真をオフのままにする</string>
     <string name="perm_photos_path">設定 › アプリ › Ancient Trees › 権限 › 写真と動画</string>
     <string name="signin_code_go">ログイン</string>
-    <string name="problem_code_short">コードは8桁です。</string>
+    <string name="problem_code_short">コードは%1$d桁です。</string>
     <string name="problem_code_wrong">そのコードは使えませんでした。確認するか、新しいコードをリクエストしてください。</string>
 </resources>

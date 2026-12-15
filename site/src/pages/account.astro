@@ -30,6 +30,7 @@ import { COUNTRY_JS } from "../lib/countries";
 import { MY_TREES_JS } from "../lib/my-trees-js";
 import { TREE_ACTIONS_JS } from "../lib/tree-actions-js";
 import SignInPanel from "../components/SignInPanel.astro";
+import SignInCode from "../components/SignInCode.astro";
 import Sheet from "../components/Sheet.astro";
 import ProfileEditor from "../components/ProfileEditor.astro";
 import { PROFILE_EDITOR_JS } from "../lib/profile-editor-js";
@@ -91,7 +92,8 @@ const canonical = `${BASE_URL}/account`;
 
   <section id="st-sent" class="acct-card" hidden>
     <h1>Check your <em>inbox</em>.</h1>
-    <p class="acct-sub">We sent a sign-in link to <strong id="sent-to"></strong>. It works once.</p>
+    <p class="acct-sub">We sent a sign-in code to <strong id="sent-to"></strong>. The link in the mail works too.</p>
+    <SignInCode lang="en" prefix="acct" />
     <p class="acct-actions">
       <button type="button" id="resend" class="go-btn ghost" disabled>Resend (<span id="cool">30</span>)</button>
       <button type="button" id="change" class="acct-link">Use a different address</button>
@@ -339,7 +341,7 @@ const canonical = `${BASE_URL}/account`;
     clearInterval(cooldown);
     cooldown = setInterval(function() {
       n--; document.getElementById("cool").textContent = n;
-      if (n <= 0) { clearInterval(cooldown); btn.disabled = false; btn.textContent = "Resend link"; }
+      if (n <= 0) { clearInterval(cooldown); btn.disabled = false; btn.textContent = "Send another code"; }
     }, 1000);
   }
   function signedIn(session) {
@@ -401,7 +403,7 @@ const canonical = `${BASE_URL}/account`;
         f.addEventListener("input", function clear() { f.setCustomValidity(""); f.removeEventListener("input", clear); });
       } else if (ok) {
         document.getElementById("sent-to").textContent = mask(e);
-        show("st-sent"); startCooldown();
+        show("st-sent"); startCooldown(); if (window.atCodeStep) window.atCodeStep("acct");
       } else {
         document.getElementById("acct-email").setCustomValidity("That did not work; try again in a minute.");
         document.getElementById("acct-form").reportValidity();

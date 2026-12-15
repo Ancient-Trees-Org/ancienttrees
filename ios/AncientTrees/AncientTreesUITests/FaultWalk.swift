@@ -107,9 +107,9 @@ final class FaultWalk: XCTestCase {
         // this one is named.
         //
         // The NAME changed on 2026-09-12 and the test did not move with it,
-        // which turned this red: the button says "Email me a sign-in link"
-        // unless -show-email-code is passed, because the mail carries a link.
-        let send = app.buttons["Email me a sign-in link"]
+        // which turned this red. It says "Email me a code" since 2026-12-15
+        // (Launch.emailCode on: the mail carries digits).
+        let send = app.buttons["Email me a code"]
         XCTAssertTrue(send.waitForExistence(timeout: 5), "nothing to submit the address with")
         XCTAssertEqual(field.value as? String, "walker@ancienttrees.app",
                        "the address never reached the field, so this tests the wrong failure")

@@ -161,6 +161,6 @@
     <string name="perm_photos_decline">Mantener las fotos desactivadas</string>
     <string name="perm_photos_path">Ajustes › Aplicaciones › Ancient Trees › Permisos › Fotos y vídeos</string>
     <string name="signin_code_go">Iniciar sesión</string>
-    <string name="problem_code_short">Ese código tiene 8 dígitos.</string>
+    <string name="problem_code_short">Ese código tiene %1$d dígitos.</string>
     <string name="problem_code_wrong">Ese código no ha funcionado. Revísalo o pide uno nuevo.</string>
 </resources>

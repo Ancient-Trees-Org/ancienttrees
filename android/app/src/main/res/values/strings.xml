@@ -22,7 +22,7 @@
     <string name="signin_sub">An account keeps what you collect and save.</string>
     <string name="signin_sub_named">Sign in to save %1$s. An account keeps what you collect, on every device you use.</string>
     <string name="signin_placeholder">you@example.com</string>
-    <string name="signin_send">Email me a sign-in link</string>
+    <string name="signin_send">Email me a code</string>
     <string name="signin_apple">Continue with Apple</string>
     <string name="signin_google">Continue with Google</string>
     <string name="signin_email">Continue with email</string>

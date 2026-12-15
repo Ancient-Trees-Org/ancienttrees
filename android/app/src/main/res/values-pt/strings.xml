@@ -21,7 +21,7 @@
     <string name="signin_sub">Uma conta guarda o que colecionas e o que guardas.</string>
     <string name="signin_sub_named">Inicia sessão para guardares %1$s. Uma conta guarda o que colecionas, em todos os dispositivos que usas.</string>
     <string name="signin_placeholder">tu@exemplo.com</string>
-    <string name="signin_send">Enviar link de acesso por email</string>
+    <string name="signin_send">Enviar código por email</string>
     <string name="signin_apple">Continuar com a Apple</string>
     <string name="signin_google">Continuar com o Google</string>
     <string name="signin_email">Continuar com email</string>

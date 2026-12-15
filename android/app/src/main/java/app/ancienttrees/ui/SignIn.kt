@@ -138,7 +138,8 @@ private fun detail(r: SignInReason): String = when (r) {
 }
 
 @Composable
-private fun problemText(p: Problem): String = stringResource(
+private fun problemText(p: Problem): String = if (p == Problem.CODE_SHORT) stringResource(R.string.problem_code_short, AppSwitches.codeLength)
+else stringResource(
     when (p) {
         Problem.NOT_AN_EMAIL -> R.string.problem_not_email
         Problem.COULD_NOT_SEND -> R.string.problem_send
@@ -484,9 +485,9 @@ internal fun CheckYourEmail(account: Account, to: String) {
     BasicTextField(
         value = code,
         onValueChange = { new ->
-            val digits = new.filter(Char::isDigit).take(Account.CODE_LENGTH)
+            val digits = new.filter(Char::isDigit).take(AppSwitches.codeLength)
             code = digits
-            if (digits.length == Account.CODE_LENGTH) submit()
+            if (digits.length == AppSwitches.codeLength) submit()
         },
         singleLine = true,
         textStyle = sfStyle(fontSize = 22.sp, color = brand.ink).copy(
@@ -503,7 +504,7 @@ internal fun CheckYourEmail(account: Account, to: String) {
                 contentAlignment = Alignment.Center,
             ) {
                 if (code.isEmpty()) Text(
-                    "12345678", fontSize = 22.sp, fontWeight = FontWeight.SemiBold,
+                    "12345678".take(AppSwitches.codeLength), fontSize = 22.sp, fontWeight = FontWeight.SemiBold,
                     color = brand.inkSoft.copy(alpha = 0.5f), textAlign = TextAlign.Center,
                 )
                 inner()

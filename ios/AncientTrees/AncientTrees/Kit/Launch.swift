@@ -54,20 +54,16 @@ public enum Launch {
     /// fails still signs the person in on the website, the same account.
     public static let emailSignIn = !ProcessInfo.processInfo.arguments.contains("-hide-email")
 
-    /// The SIX DIGIT half of the typed email route.
+    /// The eight digits half of the typed email route: "Check your email" has a
+    /// field for the code in the mail.
     ///
-    /// Separate from `emailSignIn` since 2026-09-12, because the two stopped
-    /// being the same question. `emailSignIn` asks whether the typed route is
-    /// offered at all; this asks what ARRIVES when it is. Supabase's built-in
-    /// sender mails a link and its template cannot be edited without custom
-    /// SMTP, so the code screen asks for digits that are not in the mail. The
-    /// link route (Account.signInFromLink, /auth in the site's AASA) needs no
-    /// digits and no SMTP, so it is what the sent screen describes.
-    ///
-    /// NOTHING IS DELETED: the field,
-    /// the Sign in button and Account.verify(code:) all stay in the build, and
-    /// the day custom SMTP exists this is one line back rather than a rebuild.
-    public static let emailCode = ProcessInfo.processInfo.arguments.contains("-show-email-code")
+    /// ON since 2026-12-15 (1.0.8), as on Android since build 15. It was off while
+    /// Supabase's own sender mailed only a link; the send-email hook has put the
+    /// code in the mail and in its subject since, so iPhone readers were told to
+    /// type a code the app had no field for. The link in the mail still works.
+    /// `-no-email-code` shows the old step, the way back if the mail ever loses
+    /// its digits.
+    public static let emailCode = !ProcessInfo.processInfo.arguments.contains("-no-email-code")
 
     /// The collect flow's "where does it stand" step. It is otherwise reached
     /// only by choosing a photograph that carries no location of its own, and

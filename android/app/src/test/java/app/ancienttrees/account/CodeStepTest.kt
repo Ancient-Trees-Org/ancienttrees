@@ -30,10 +30,19 @@ class CodeStepTest {
         var sent = false
         var state: SignIn = SignIn.LinkSent("a@b.nl")
         var problem: Problem? = null
-        Account.codeStep("a@b.nl", "123456", send = { sent = true; session }) { s, p, _ -> state = s; problem = p }
+        Account.codeStep("a@b.nl", "12345", send = { sent = true; session }) { s, p, _ -> state = s; problem = p }
         assertEquals(false, sent)
         assertEquals(SignIn.LinkSent("a@b.nl"), state)
         assertEquals(Problem.CODE_SHORT, problem)
+    }
+
+    /** Six, the day Supabase mails six: Sign in takes them already (2026-12-15). */
+    @Test fun sixDigitsAreSentToo() = runBlocking {
+        var sent: String? = null
+        Account.codeStep("a@b.nl", "123456", send = { sent = it; session }) { _, _, _ -> }
+        assertEquals("123456", sent)
+        assertEquals(6, app.ancienttrees.ui.AppSwitches.codeLength(6))
+        assertEquals(8, app.ancienttrees.ui.AppSwitches.codeLength(40))
     }
 
     @Test fun aWrongCodeStaysOnTheStepWithTheAddress() = runBlocking {

@@ -161,6 +161,6 @@
     <string name="perm_photos_decline">Foto\'s uit laten</string>
     <string name="perm_photos_path">Instellingen › Apps › Ancient Trees › Rechten › Foto\'s en video\'s</string>
     <string name="signin_code_go">Inloggen</string>
-    <string name="problem_code_short">Die code heeft 8 cijfers.</string>
+    <string name="problem_code_short">Die code heeft %1$d cijfers.</string>
     <string name="problem_code_wrong">Die code werkte niet. Controleer hem, of vraag een nieuwe aan.</string>
 </resources>

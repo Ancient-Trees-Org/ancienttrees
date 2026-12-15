@@ -20,7 +20,7 @@
     <string name="signin_sub">アカウントがあれば、集めた木や保存した木が残ります。</string>
     <string name="signin_sub_named">ログインすると%1$sを保存できます。アカウントがあれば、集めた木がどの端末にも残ります。</string>
     <string name="signin_placeholder">sample@example.com</string>
-    <string name="signin_send">ログイン用リンクをメールで送る</string>
+    <string name="signin_send">コードをメールで送る</string>
     <string name="signin_apple">Appleで続ける</string>
     <string name="signin_google">Googleで続ける</string>
     <string name="signin_email">メールで続ける</string>

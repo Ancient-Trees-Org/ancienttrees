@@ -21,7 +21,7 @@
     <string name="signin_sub">Con un account conservi gli alberi che collezioni e salvi.</string>
     <string name="signin_sub_named">Accedi per salvare %1$s. Con un account conservi quello che collezioni su ogni dispositivo che usi.</string>
     <string name="signin_placeholder">tu@esempio.com</string>
-    <string name="signin_send">Inviami un link di accesso</string>
+    <string name="signin_send">Inviami un codice via email</string>
     <string name="signin_apple">Continua con Apple</string>
     <string name="signin_google">Continua con Google</string>
     <string name="signin_email">Continua con l\'email</string>

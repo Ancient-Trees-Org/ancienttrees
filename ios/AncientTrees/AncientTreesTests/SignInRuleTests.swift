@@ -23,6 +23,24 @@ final class SignInRuleTests: XCTestCase {
         XCTAssertFalse(SignInSheet.shouldOfferAppleSheet(wall: true, switchOn: false, offered: false, signedIn: false))
     }
 
+    /// Apple only when somebody chooses it (Hidde, 2026-12-15): without the feed, or
+    /// with a feed that says nothing, the wall waits for a tap.
+    @MainActor
+    func testAppleWaitsForATapUnlessTheFeedSaysOtherwise() async {
+        XCTAssertFalse(AppSwitches.appleSheet(feed: nil, args: []))
+        XCTAssertFalse(AppSwitches.appleSheet(feed: false, args: []))
+        XCTAssertTrue(AppSwitches.appleSheet(feed: true, args: []))
+    }
+
+    /// Eight digits until the feed says six (Supabase's setting, 2026-12-15).
+    @MainActor
+    func testTheCodeLengthFollowsTheFeed() async {
+        XCTAssertEqual(AppSwitches.codeLength(feed: nil), 8)
+        XCTAssertEqual(AppSwitches.codeLength(feed: 6), 6)
+        XCTAssertEqual(AppSwitches.codeLength(feed: 40), 8)
+        XCTAssertEqual(AppSwitches.codeLength(feed: true), 8)
+    }
+
     func testNeverToSomebodySignedIn() {
         XCTAssertFalse(SignInSheet.shouldOfferAppleSheet(wall: true, switchOn: true, offered: false, signedIn: true))
     }

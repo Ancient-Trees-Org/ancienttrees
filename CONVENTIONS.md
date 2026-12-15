@@ -4752,13 +4752,17 @@ Read on Apple's pages that day (their data files, the pages render with script):
 
 Built on the iPhone (Hidde, 2026-12-14, "Yes, build it"): the wall raises Apple's sheet once per start of the app, 0.5 s after it fades in, the same request as the button (a returning person sees Apple's continue, a new one Apple's sign-up). Closed, the wall is there as before; Apple failing on its own says nothing (nobody tapped), Apple failing after a tap says "Apple sign-in did not work on this phone. Use Google or your email instead." Off without a release with `"apple_sheet": false` in data/app-switches.json. Same day, the iPhone sends Android's `signin_step` events (email_chosen, email_back, mail_sent, mail_again, code_tried, different_address, provider_opened, came_back, problem with its kind, closed). Tests: SignInRuleTests, SignInWallWalk.
 
+**Off again the next day, before any store build carried it (Hidde, 2026-12-15: "moeten we niet gewoon de conventie aanhouden", Apple's sheet only for who chooses it).** The comparison it rested on does not carry it: build 15 brought Google's sheet AND the field for the code in the mail at the same time, and over ten days builds 14 and 15 stand at 86% and 91% (271 of 316, 279 of 305). On a phone with no Apple Account the first thing on screen was Apple's own alert. The code stays behind `"apple_sheet"`, off in the feed and in the app.
+
 ## The link in a sign-in mail points at our own address (2026-12-13, Supabase read, references from memory)
 
 Slack, Notion and Medium mail a link to their own domain, which the phone opens straight in the app because it is the tapped link itself (Universal Links and App Links are not honoured at the end of a redirect: Account.swift's 2026-10-14 note). Supabase documents the template: `{{ .SiteURL }}/auth/confirm?token_hash={{ .TokenHash }}&type=email`, spent with `verifyOtp({ token_hash, type })` (supabase.com/docs/guides/auth/auth-email-passwordless). Ours links to supabase.co's verify, which redirects to `ancienttrees://auth-callback` (send-email/index.ts), so a computer cannot open it. Not built; drafts/convention-gaps-2026-12-13.md #2.
 
 ## The code from the mail works on the website too (2026-12-13, from memory)
 
-Slack, Notion and Airbnb's websites show a code field after sending a sign-in mail, so the code works on whichever device reads the mail. Our apps take the eight digits; the website waits only for the link. The field carries `autocomplete="one-time-code"` and `inputmode="numeric"`. Not built; drafts/convention-gaps-2026-12-13.md #3.
+Slack, Notion and Airbnb's websites show a code field after sending a sign-in mail, so the code works on whichever device reads the mail. The field carries `autocomplete="one-time-code"` and `inputmode="numeric"`. Built 2026-12-15 (Hidde: "en doe ook gelijk web"): SignInCode.astro, in the dialog and on /account; the last digit sends, a wrong code keeps the step.
+
+**Six digits is the convention** (Apple, Google and Slack, from memory; Supabase's own default), ours are eight. Hidde, 2026-12-15: "6 getallen lijkt me ook prima". Both apps and the website take six to eight from iPhone 1.0.8 and Android build 17 on; Android build 15 and 16 refuse fewer than eight. So the length changes once those are out of use: Supabase (Authentication, Email, Email OTP length) and `code_length` in data/app-switches.json in the same hour.
 
 ## Autofill hints on an email field (2026-12-13, read)
 

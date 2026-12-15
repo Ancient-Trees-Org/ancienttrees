@@ -64,6 +64,41 @@ final class SignInWallWalk: XCTestCase {
         XCTAssertTrue(wall.exists, "the check-your-email step left the wall")
     }
 
+    // THE CODE FROM THE MAIL (2026-12-15): the mail says to type it, so the step has
+    // its field. The eighth digit sends; a wrong code keeps the step and the digits,
+    // where the first step used to jump in while it was checked. Nothing leaves the
+    // phone: both calls are stubbed, and {} carries no session, so it reads as wrong.
+    func testACodeCanBeTypedAndAWrongOneStays() {
+        let app = launch(["-no-cover", "-stub=/auth/v1/otp", "-stub=/auth/v1/verify"])
+        XCTAssertTrue(app.buttons["signin-email"].waitForExistence(timeout: 30), "no email button on the wall")
+        app.buttons["signin-email"].tap()
+        let field = app.textFields.firstMatch
+        XCTAssertTrue(field.waitForExistence(timeout: 5), "email field did not open")
+        field.tap()
+        field.typeText("walk@example.org\n")
+        let code = app.textFields["signin-code-field"]
+        XCTAssertTrue(code.waitForExistence(timeout: 20), "no field for the code in the mail")
+        XCTAssertTrue(app.keyboards.firstMatch.waitForExistence(timeout: 5), "the number pad did not come by itself")
+        let go = app.buttons["signin-code-send"]
+        XCTAssertTrue(go.isHittable, "Sign in is out of reach under the keyboard")
+        code.typeText("12345678")
+        let wrong = app.staticTexts.containing(NSPredicate(format: "label CONTAINS 'That code did not work'")).firstMatch
+        XCTAssertTrue(wrong.waitForExistence(timeout: 10), "a wrong code said nothing")
+        XCTAssertTrue(wrong.isHittable, "the number pad covers what went wrong")
+        XCTAssertEqual(code.value as? String, "12345678", "the typed digits went")
+        let shot = XCTAttachment(screenshot: app.screenshot())
+        shot.lifetime = .keepAlways
+        shot.name = "code-step"
+        add(shot)
+        // And the ways on can be reached, the number pad up or not.
+        let other = app.buttons["signin-change-address"]
+        if !other.isHittable { app.swipeUp() }
+        XCTAssertTrue(other.isHittable, "Use a different address is out of reach")
+        other.tap()
+        XCTAssertTrue(app.buttons["signin-email-back"].waitForExistence(timeout: 5), "not back at the address")
+        XCTAssertEqual(app.textFields.firstMatch.value as? String, "walk@example.org", "the address went")
+    }
+
     // APPLE FAILING AFTER A TAP IS SAID (2026-12-14: on build 51 two phones got
     // Apple's error 1000 and the button seemed to do nothing). -apple-fails makes
     // Apple answer with that error at once, as a phone with no Apple Account does.

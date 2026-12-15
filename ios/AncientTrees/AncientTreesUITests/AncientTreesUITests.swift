@@ -627,19 +627,15 @@ final class AncientTreesUITests: XCTestCase {
         // on 2026-08-29 and the test did not move with it.
         XCTAssertTrue(app.staticTexts["Sign in to keep this one"].waitForExistence(timeout: 10),
                       "the sign-in sheet did not present")
-        // "a sign-in link" rather than "a code" since 2026-09-12: -show-email
-        // turns the typed route ON, and what that route now SENDS is a link,
-        // because Supabase's built-in sender cannot be made to mail digits.
-        // The digits live behind -show-email-code (Launch.emailCode) and are
-        // not what ships, so this asks for the button a person would actually
-        // meet. Named rather than matched loosely, for the reason FaultWalk
-        // records: a sign-in sheet is full of buttons that sound alike.
+        // "a code" since 2026-12-15 (Launch.emailCode on): the mail carries the
+        // digits and the next step has their field. Named rather than matched
+        // loosely: a sign-in sheet is full of buttons that sound alike.
         // Since 2026-10-01 the typed route sits behind a third button, "Continue
         // with email" (Hidde: Apple, Google and email as three equal buttons),
         // so the field and its send button appear only after that tap.
         let route = app.buttons["signin-email"]
         if route.waitForExistence(timeout: 5) { route.tap() }
-        XCTAssertTrue(app.buttons["Email me a sign-in link"].waitForExistence(timeout: 5),
+        XCTAssertTrue(app.buttons["Email me a code"].waitForExistence(timeout: 5),
                       "the email route is missing from the sign-in sheet")
     }
 

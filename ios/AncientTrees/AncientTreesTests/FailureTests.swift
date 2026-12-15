@@ -150,6 +150,45 @@ struct WithTheNetworkTakenAway {
             #expect(!problem.isEmpty, "a failed sign-in said nothing at all")
             #expect(!problem.contains("500"), "a status code reached the screen")
         }
+
+        /// The eight digits from the mail (Launch.emailCode, on since 2026-12-15):
+        /// the right ones sign in, and what is sent is what Supabase asks for.
+        @Test func theCodeFromTheMailSignsIn() async {
+            Faults.reset(); defer { Faults.reset() }
+            Faults.stub("/auth/v1/verify", json: ["access_token": "a", "refresh_token": "r", "expires_in": 3600,
+                                                  "user": ["id": "u1", "email": "walker@ancienttrees.app"]] as [String: Any])
+            let account = Account(restoring: nil)
+            await account.verify(code: "1234 5678", email: "walker@ancienttrees.app")
+            #expect(account.state == .signedIn(email: "walker@ancienttrees.app"))
+            #expect(Faults.seen.contains { $0.url.contains("/auth/v1/verify") })
+            account.signOut()
+        }
+
+        /// Six digits, the day Supabase mails six: Sign in takes them already.
+        @Test func aSixDigitCodeIsSentToo() async {
+            Faults.reset(); defer { Faults.reset() }
+            Faults.stub("/auth/v1/verify", json: ["access_token": "a", "refresh_token": "r"])
+            let account = Account(restoring: nil)
+            await account.verify(code: "12345", email: "walker@ancienttrees.app")
+            #expect(Faults.seen.isEmpty, "five digits went to the server")
+            await account.verify(code: "123456", email: "walker@ancienttrees.app")
+            #expect(Faults.seen.contains { $0.url.contains("/auth/v1/verify") })
+            account.signOut()
+        }
+
+        /// "Send another code" failing keeps "Check your email" up: the first mail's
+        /// code may still come, and the first step has nowhere to type it.
+        @Test func aFailedSecondMailKeepsTheCodeStep() async {
+            Faults.reset(); defer { Faults.reset() }
+            Faults.stub("/auth/v1/otp", json: [String: String]())
+            let account = Account(restoring: nil)
+            await account.sendCode(to: "walker@ancienttrees.app")
+            #expect(account.state == .codeSent(email: "walker@ancienttrees.app"))
+            Faults.reset(); Faults.mode = .server
+            await account.sendCode(to: "walker@ancienttrees.app")
+            #expect(account.state == .codeSent(email: "walker@ancienttrees.app"), "the code step went away")
+            #expect(account.problem != nil, "a failed second mail said nothing")
+        }
     }
 
     @MainActor

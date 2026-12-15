@@ -29,13 +29,20 @@ export function switchOn(name: SwitchName): boolean {
   return load()[name] !== false;
 }
 
+/** How many digits the code in the sign-in mail has (Supabase's Email OTP length). */
+export function codeLength(): number {
+  return load()["code_length"] === 6 ? 6 : 8;
+}
+
 /** Every switch, for /api/version.json. */
-export function switches(): Record<SwitchName, boolean> {
+export function switches(): Record<SwitchName, boolean> & { code_length: number } {
   return {
     plus_ask: switchOn("plus_ask"),
     android_review_question: switchOn("android_review_question"),
     signin_wall: switchOn("signin_wall"),
     mail_consent: switchOn("mail_consent"),
     apple_sheet: switchOn("apple_sheet"),
+    // A number, not a switch: how many digits the sign-in mail's code has.
+    code_length: codeLength(),
   };
 }
