@@ -1029,6 +1029,22 @@
     "species": "Pedunculate Oak"
    }
   },
+  "2bd2a1e2-aa49-4289-94b4-8b8ada43c083": {
+   "seen_at": "2026-12-15T08:16:24",
+   "tree": "mumbai/mum_003",
+   "values": {
+    "age": null,
+    "girth_cm": 300,
+    "lat": 18.933853,
+    "lng": 72.830462,
+    "months": [
+     12
+    ],
+    "name": "A tree in Mumbai",
+    "note": "456c75dab09d7460",
+    "species": null
+   }
+  },
   "2beaef82-d143-42ab-96f8-0da147aa5ffa": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "shanghai/sha_002",
