@@ -18,6 +18,10 @@ Severities: **BLOCKER** (the site is wrong or broken; runs treat as rung 2),
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 compliance
+
+Nothing new. No open rows. Checked this week's changes: Cloudflare in front of the site and the AI-crawler block (privacy page names it, terms say the collection is ours), photos served from the Supabase bucket (named), the mail-consent box and Email switches (privacy page updated, off until the SQL is pasted), hearts and our answers on notes and on every feed post (Activity shows only public profile names; no new data), sign-in mail link to our own /auth (no new processor), mailer fixes (batch share, malformed address; no new recipients).
+
 ## 2026-12-15
 
 Monday, but the corpus audit (6) and the copy reading (6b) were again not run (budget kept small): they are owed, not clean. Last 24 hours: reader trees (Franklin, Tennessee fwo_001, a Melbourne elm photo), 19 vendored photographs, walking routes, then log and run-health commits; no site or app source changed. Read franklin-tennessee/wise-old-oak.html built: no em dashes, the photograph is present, the council's claims are attributed ("the council says older"), the reader's estimate is stated as theirs, access says hours are unconfirmed. Standing from earlier entries, grepped today, still present (replacements as in the 2026-11-21 entry):
