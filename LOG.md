@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 session: the morning package, run late on the Mac
+
+- **Ekebyhovseken (ekero/eke_001)**: one sentence came out of the story. It said the two published girths (10.5 m, and nearer 11) differ by fifteen centimetres, which contradicts the sentence before it. The newspaper article behind the second figure is for subscribers only, so its number could not be checked again.
+- Inbox and Spam read, one open mail with a draft, nothing sent. Every mailed file has an outcome. No country spike without a source.
+
 ## 2026-12-15 reader judge: the Forbes Street wall banyans get their first photographs
 
 - A reader sent three photographs of **The Stone Wall Trees of Forbes Street** (hong-kong/hkg_002), which had no photograph before. The lead looks up the wall: roots laced over the masonry under the fig crown. The other two show the root-covered wall along the Forbes Street pavement and one trunk with its tree tag. All three are on the page (filed December, from the photos' own date; no season set, the banyan is evergreen). The tag was too small to read, so nothing was taken from it.

@@ -70,6 +70,11 @@
    "outcome": "live",
    "tree": "edinburgh/edi_003"
   },
+  "31d463276f1d01e1": {
+   "date": "2026-12-14",
+   "outcome": "declined",
+   "why": "the Guardian article's link preview, not a tree photograph"
+  },
   "33e95db3eb100eee": {
    "date": "2026-12-11",
    "outcome": "declined",
@@ -219,6 +224,11 @@
    "date": "2026-12-11",
    "outcome": "live",
    "tree": "chicago/chi_065"
+  },
+  "7f2d5fa5b2d4123d": {
+   "date": "2026-12-15",
+   "outcome": "declined",
+   "why": "a calendar invitation, not a photograph"
   },
   "83a8260dde277770": {
    "date": "2026-12-11",
