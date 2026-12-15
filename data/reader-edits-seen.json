@@ -4824,6 +4824,22 @@
     "species": "Sessile Oak"
    }
   },
+  "bcadaac4-9b17-41ef-85ab-e0758c97caaa": {
+   "seen_at": "2026-12-15T01:27:03",
+   "tree": "franklin-tennessee/fwo_001",
+   "values": {
+    "age": "250-300 years",
+    "girth_cm": 1000,
+    "lat": 35.945344,
+    "lng": -86.859422,
+    "months": [
+     3
+    ],
+    "name": "The Wise Old Oak",
+    "note": "ca266ee57d193b15",
+    "species": "Bur Oak"
+   }
+  },
   "bcee6d6b-18ff-46d5-ad1d-d93c603a4d75": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "tarragona/tgn_006",
