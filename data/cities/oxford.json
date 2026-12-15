@@ -3,7 +3,7 @@
   "country": "United Kingdom",
   "status": "needs_curation",
   "oldest_tree_id": "oxf_001",
-  "intro": "Oxford's most remarkable trees mostly belong to its colleges, gardens and parks. They include a churchyard yew possibly older than the Norman church beside it, the yew Britain's first botanic garden curator planted in 1645, and a plane grown, so the story goes, from a seed a Hebrew professor carried back from the Ottoman Empire in 1636. Add two mulberries, a white one that may be the oldest of its kind in Britain and Balliol's black mulberry of about 1609, the country's tallest Caucasian elm and a pagoda tree planted in the University Parks in 1888.",
+  "intro": "Oxford's most remarkable trees mostly belong to its colleges, gardens and parks. They include a churchyard yew possibly older than the Norman church beside it, the Botanic Garden's yew of 1645, and a plane grown, so the story goes, from a seed a Hebrew professor carried back from the Ottoman Empire in 1636. The horse chestnut said to have inspired the Cheshire Cat still stands at Christ Church. Add a white mulberry that may be Britain's oldest, Balliol's black one of about 1609, and the country's tallest Caucasian elm.",
   "meta_description": "Oxford's remarkable trees: the Iffley churchyard yew, Christ Church's Jabberwocky plane, the 1645 Bobart yew and Balliol's mulberry of about 1609.",
   "question_answer": "Oxford's oldest tree is the yew in the churchyard of St Mary the Virgin in Iffley, on the southern edge of the city. Local tradition and an 1892 account put it at over 1,600 years old, predating the Norman church itself, though a more conservative reading places it at seven centuries or so, contemporary with the church's 12th-century construction. It stands free to visit, a short bus ride or 45 minute walk from Oxford city centre.",
   "question_meta": "The Iffley churchyard yew is Oxford's oldest tree, estimated at anywhere from 700 to over 1,600 years old, standing beside a 12th-century Norman church.",
@@ -407,6 +407,175 @@
         "taken_month_basis": "the photograph's own date",
         "season_seen": "turning"
       }
+    },
+    {
+      "id": "oxf_009",
+      "name": "The Cheshire Cat Tree",
+      "species": "Horse Chestnut (Aesculus hippocastanum)",
+      "age_estimate": "around 300 years",
+      "age_basis": "source",
+      "location": {
+        "address": "Deanery Garden, seen from the Cathedral Garden, Christ Church, St Aldate's, Oxford OX1 1DP",
+        "latitude": 51.75046,
+        "longitude": -1.25478,
+        "neighbourhood": "City centre"
+      },
+      "story": "The shape of this horse chestnut is said to have given Lewis Carroll his Cheshire Cat. It stands in the Deanery Garden of Christ Church, where the real Alice grew up as the Dean's daughter. The college thinks it is around 300 years old. It lost several big limbs in 2016, and after ten years of care a survey in 2026 found it in good vitality, with a denser crown.",
+      "how_to_recognise": "The old horse chestnut behind the stone wall on the north side of the Cathedral Garden, the wall with the green wooden door to the Deanery Garden.",
+      "access": "Paid admission to Christ Church. The Deanery Garden is private; the tree has been described as visible over the wall from the Cathedral Garden. Ask at the college whether that garden is open on your day.",
+      "paid_entry": true,
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "map",
+        "date": "2026-12-15",
+        "note": "Read from the garden outlines in OpenStreetMap (Dean's Garden way 359895124, Cathedral Garden way 359895128): their shared edge, the viewing side. The trunk itself is not mapped."
+      },
+      "verified_sources": [
+        "https://www.chch.ox.ac.uk/news/alices-tree-stands-strong (Christ Church, 17 July 2026: veteran horse chestnut in the Deanery Garden, Alice's Tree, thought to be around 300 years old; major limb failures in 2016; new survey finds good vitality and a denser upper canopy; tradition holds its shape inspired the Cheshire Cat)",
+        "https://www.chch.ox.ac.uk/visit/gardens (Christ Church: the door to the Deanery garden is on the north wall of the Cathedral Garden)",
+        "https://www.oxfordshirelive.co.uk/whats-on/family-kids/alice-wonderlands-fascinating-oxford-origins-5785055 (Oxfordshire Live: the horse chestnut is visible over the stone wall)"
+      ],
+      "verify_notes": "Owner's source plus a 2026 survey as life check. 2026-12-15 session: a reader in Oxford mailed us a printed Oxford map with a list of remarkable trees, this one on it; a tip by mail, no name published. No openly licensed photograph found on Commons (2026-12-15). Viewing from the Cathedral Garden rests on one newspaper article; the college does not say it.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "found_by_reader": {
+        "tip": "mail, 2026-12-15"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "oxf_010",
+      "name": "The Lamb and Flag Chestnut",
+      "species": "Horse Chestnut (Aesculus hippocastanum)",
+      "location": {
+        "address": "Lamb and Flag Passage, off St Giles', Oxford OX1 3JS",
+        "latitude": 51.7574041,
+        "longitude": -1.2590351,
+        "neighbourhood": "St Giles"
+      },
+      "story": "Dorothy L. Sayers put this tree in a novel. In chapter 10 of Gaudy Night, from the 1930s, Harriet Vane is cornered in the shadow of the big horse chestnut by the Lamb and Flag. It still stands in the passage beside the pub, the short cut on foot between St Giles and Museum Road.",
+      "how_to_recognise": "The one big tree in the passage, just before the bend as you come from St Giles.",
+      "access": "Free, open passage for walkers and cyclists, beside the Lamb and Flag pub on St Giles.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "map",
+        "date": "2026-12-15",
+        "note": "Tree node 6334684781 in OpenStreetMap, the only tree mapped in Lamb and Flag Passage, just before the bend, where the Discovering Britain walk places the horse chestnut."
+      },
+      "verified_sources": [
+        "https://radar.brookes.ac.uk/radar/file/f1655cf4-558a-4e1e-ba34-f812397fd949/1/robinson.s2016.OxfordTrails2.pdf (Oxford Brookes University, Oxford tree trail, 2016: the large tree in Lamb and Flag Passage is the horse-chestnut of Gaudy Night, chapter 10, quoted)",
+        "https://www.discoveringbritain.org/activities/south-east-england/walks/oxford-botanical.html (Royal Geographical Society, Discovering Britain: a splendid horse chestnut in Lamb and Flag Passage, before the passage bends)",
+        "https://www.enricosketching.cloud/2024/lamb-and-flag-passage (drawn from life in March 2024, coming into leaf)"
+      ],
+      "verify_notes": "Two independent sources for tree, species and place; last seen alive March 2024, no report of felling found 2026-12-15. No age source, so none is given. 2026-12-15 session: a reader in Oxford mailed us a printed Oxford map with a list of remarkable trees, this one on it; a tip by mail, no name published. No openly licensed photograph found on Commons (2026-12-15).",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "found_by_reader": {
+        "tip": "mail, 2026-12-15"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "oxf_011",
+      "name": "The Wellingtonias of University Parks",
+      "species": "Giant Sequoia (Sequoiadendron giganteum)",
+      "age_estimate": "most planted in the late 1880s",
+      "age_min": 137,
+      "age_max": 141,
+      "age_basis": "source",
+      "girth_cm": 368,
+      "height_m": 25.2,
+      "location": {
+        "address": "West Walk, near North Lodge, University Parks, Parks Road, Oxford OX1 3RF",
+        "latitude": 51.76174,
+        "longitude": -1.25863,
+        "neighbourhood": "University Parks"
+      },
+      "story": "Seven giant sequoias stand together at the western end of the University Parks. Six were planted around 1888 and the smallest joined them in 1972. They are modest for their age, because the soil here is thin and lies on river gravel. The thickest was 3.68 metres round and 25 metres tall when it was measured in 2006.",
+      "how_to_recognise": "A group of tall, pointed conifers with soft red-brown bark on West Walk, near North Lodge.",
+      "access": "Free, open access. University Parks open daily at 7.45am and close at sunset or just before (parks.ox.ac.uk).",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "published coordinate",
+        "source": "https://redwoodworld.co.uk/picturepages/oxford.htm",
+        "date": "2026-12-15",
+        "note": "The published WGS84 coordinate of the thickest of the seven (label 01908), measured July 2006."
+      },
+      "official_register": {
+        "name": "University Parks, Trees of the Parks (University of Oxford), no. 8586",
+        "url": "https://www.parks.ox.ac.uk/trees-of-the-parks"
+      },
+      "verified_sources": [
+        "https://www.parks.ox.ac.uk/trees-of-the-parks (University of Oxford, Trees of the Parks: Wellingtonias 8586, most planted in the late 1880s, the smallest in 1972, western end near North Lodge)",
+        "https://redwoodworld.co.uk/picturepages/oxford.htm (seven on West Walk, six planted about 1888 and one in 1972; coordinates, girths and heights of July 2006; thin soil over river gravel)"
+      ],
+      "verify_notes": "Owner's source plus an independent survey. girth_cm and height_m are those of tree 01908, July 2006. One entry for the group: one place to stand. 2026-12-15 session: a reader in Oxford mailed us a printed Oxford map with a list of remarkable trees, this one on it; a tip by mail, no name published. No openly licensed photograph found on Commons (2026-12-15).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "found_by_reader": {
+        "tip": "mail, 2026-12-15"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "oxf_012",
+      "name": "The Merton Mulberry",
+      "species": "Black Mulberry (Morus nigra)",
+      "age_estimate": "said to date from the early 17th century",
+      "age_basis": "source",
+      "girth_cm": 250,
+      "height_m": 9,
+      "location": {
+        "address": "Fellows' Garden, Merton College, Merton Street, Oxford OX1 4JD",
+        "latitude": 51.75083,
+        "longitude": -1.251,
+        "neighbourhood": "City centre"
+      },
+      "story": "This black mulberry is said to go back to the early 1600s and to have a link with King James I, who wanted England to make its own silk. It stands in the Fellows' Garden of Merton College. A survey gives it as nine metres tall and two and a half metres round, with a younger mulberry on the same lawn.",
+      "how_to_recognise": "The more southerly of two mulberries on the lawn of the Fellows' Garden.",
+      "access": "The Fellows' Garden is usually closed to visitors; the mulberry survey says the tree can be seen from railings inside the college. Merton opens to visitors Monday to Friday 2pm to 5pm, Saturday 10am to 5pm and Sunday noon to 5pm, adults 5 GBP, closed 22 December to 7 January. The garden itself opens for the National Garden Scheme on 25 July 2027.",
+      "paid_entry": true,
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "published coordinate",
+        "source": "https://www.moruslondinium.org/map/957",
+        "date": "2026-12-15",
+        "note": "OS grid reference SP 51801 06058 from the Morus Londinium survey, converted to WGS84; it lies at the western end of the Fellows' Garden in OpenStreetMap (relation 16469305)."
+      },
+      "verified_sources": [
+        "https://www.moruslondinium.org/map/957 (Morus Londinium mulberry survey: M. nigra in the Fellows' Garden, said to date to early 17th c., 9 m high, 2.5 m girth, visible from railings inside the college; a younger one to the north)",
+        "https://ngs.org.uk/gardens/merton-college-oxford-fellows-garden-ox1 (National Garden Scheme: ancient mulberry, said to have associations with James I; open 25 July 2027)",
+        "https://www.merton.ox.ac.uk/visitor-information (Merton College: visiting hours and prices; Fellows' Garden typically closed)"
+      ],
+      "verify_notes": "Two independent sources; the age is tradition ('said to'). The survey gives '2.5' under girth in cm, read as 2.5 m. The survey's note on visiting hours is older than the college's own page, so the college's hours are used. 2026-12-15 session: a reader in Oxford mailed us a printed Oxford map with a list of remarkable trees, this one on it; a tip by mail, no name published. No openly licensed photograph found on Commons (2026-12-15).",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "found_by_reader": {
+        "tip": "mail, 2026-12-15"
+      },
+      "curation_status": "flagged"
     }
   ]
 }

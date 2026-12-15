@@ -70,6 +70,11 @@
    "longitude": -1.2558,
    "location_precision": "approximate",
    "reason": "Scions of the Garden Quad tree (oxf_006); Fellows' Garden is not clearly on the visitor route. Not separate points. Held as a lead by the write pass 2026-11-04: scions of oxf_006, not separate points, Fellows' Garden access unconfirmed."
+  },
+  {
+   "name": "Tolkien's sycamore, Merton College",
+   "species": "Sycamore (Acer pseudoplatanus)",
+   "reason": "On a printed Oxford map a reader mailed us (2026-12-15). Said to date from 1705, in the Fellows' Garden; no source found that it still stands, and Merton took out trees in that garden in 2025. Needs a life check."
   }
  ],
  "blocked": [

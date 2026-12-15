@@ -28,6 +28,12 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - **Built**: reader_backlog.py `--unjudged` / `--count` / `--wake`. Every reader-judge run compares the trees in the database with the verdicts. No verdict after 45 minutes wakes the judge again (about hourly, for the first day) and hands it the tree by name; after 3 hours, was 24, it is red in health.py and in the quality line (Web, Live).
 - **Replayed** on the repository as it stood on 12-14: the new check finds submission 2549. Nothing waits today.
 - Not covered: while the usage limit is reached no agent can judge, so trees wait, visibly, until it resets. Photographs for trees we already map, reports and messages keep the 24-hour alarm.
+## 2026-12-15 session: four Oxford trees from a reader's mailed map, Wellington and Franklin corrected
+
+- **Oxford, four new trees** (a tip by mail, Hidde: "Ja, doe alles"): the Cheshire Cat Tree at Christ Church (oxf_009), the Lamb and Flag Chestnut (oxf_010), the Wellingtonias of University Parks (oxf_011), the Merton Mulberry (oxf_012). `found_by_reader.tip`, so they have web pages. No openly licensed photo on Commons for any of them. oxf_009 has an approximate pin (trunk not mapped), the other three a published or mapped point. Seven titles each.
+- The rest of that map: Pococke, Bobart and Balliol were live already; the black pine (2014) and St Mary's almond (2019) are gone; the 1953 clump, the 1964 garden and the 2007 walnut are too young; Tolkien's sycamore is a lead, nothing shows it still stands.
+- **Wellington, Somerset**: the Wellingtonia and the Lucombe oak carry the texts the tree group sent by mail. "As a visitor measured it" is gone from all four oaks and beech and the place text: the girths came from the group itself.
+- **Franklin, Tennessee**: the Wise Old Oak's access line now says close to the paved trail, and its photo no longer carries a month or season (the photographer says summer, the file says March).
 
 ## 2026-12-15 session: nine odd notes hidden, Istanbul's access lines corrected
 

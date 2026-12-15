@@ -37029,6 +37029,46 @@
 "pt": "O plátano de Magdalen",
 "ja": "Magdalenのプラタナス"
 },
+"oxf_009": {
+"en": "The Cheshire Cat Tree",
+"nl": "De boom van de Cheshire Cat",
+"de": "Der Baum der Grinsekatze",
+"fr": "L'arbre du chat du Cheshire",
+"es": "El árbol del Gato de Cheshire",
+"it": "L'albero dello Stregatto",
+"pt": "A árvore do Gato de Cheshire",
+"ja": "チェシャ猫の木"
+},
+"oxf_010": {
+"en": "The Lamb and Flag Chestnut",
+"nl": "De paardenkastanje van de Lamb and Flag",
+"de": "Die Rosskastanie am Lamb and Flag",
+"fr": "Le marronnier du Lamb and Flag",
+"es": "El castaño de Indias del Lamb and Flag",
+"it": "L'ippocastano del Lamb and Flag",
+"pt": "O castanheiro-da-índia do Lamb and Flag",
+"ja": "Lamb and Flagのトチノキ"
+},
+"oxf_011": {
+"en": "The Wellingtonias of University Parks",
+"nl": "De mammoetbomen van University Parks",
+"de": "Die Mammutbäume der University Parks",
+"fr": "Les séquoias géants des University Parks",
+"es": "Las secuoyas gigantes de University Parks",
+"it": "Le sequoie giganti di University Parks",
+"pt": "As sequoias-gigantes dos University Parks",
+"ja": "University Parksのセコイアデンドロン"
+},
+"oxf_012": {
+"en": "The Merton Mulberry",
+"nl": "De moerbei van Merton",
+"de": "Der Maulbeerbaum von Merton",
+"fr": "Le mûrier de Merton",
+"es": "La morera de Merton",
+"it": "Il gelso di Merton",
+"pt": "A amoreira de Merton",
+"ja": "Mertonのクワの木"
+},
 "oyd_001": {
 "en": "The Zelkova of Tsutta",
 "nl": "De zelkova van Tsutta",
