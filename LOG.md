@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 reader judge: a Franklin ambassador, and a Perth count bug from a reader
+
+- The reader who sent The Wise Old Oak (franklin-tennessee/fwo_001) said yes to the ambassador ask in the congratulation P.S. (row 2571), so they now have the Franklin, Tennessee badge. This runner has no mail credentials, so the "Looking after" mail did not go. The knock's `--welcome-missing --send` sends it.
+- The Perth ambassador wrote back (row 2570) with praise for the app and two points. First, the Perth count changes between 13 and 14. Perth has 13 trees and her own tree is in Toodyay, so this is filed as open app bug ESC-2026-12-15-a-reader-in-perth-sees-the-perth-tree-co, with a reader line, and it is now rung-2 work. Second, her tree appeared after a wait, with a description not in her words that calls her "a reader". She suggests telling people about that step when they add a tree.
+- For Hidde: the description and approval step that the Perth ambassador raised is your call. A draft reply is in drafts/reply-reader-2570-2026-12-15.md (mailcheck clean). I could not read the thread from this runner, so a session reads it before sending.
+- Nothing else waited: no copyright notices, queued photographs, reports, note checks, edits, tips or titles. The 33 `lead` rows with no hold are still the owner's own (`mine`). qa source-only, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-15 night run, fourth attempt: nothing shipped, same findings
 
 - Claims: none. READY leads: the Franklin oak is live now; the Newlands Corner yew is a reader's tip. taiwan and wexford hold one unwritten tree each, below the six-candidate bar, and the rest of the writer shelf is stale or duplicate ids. No pass dispatched. The iOS Pending pill overlap still waits for a session.

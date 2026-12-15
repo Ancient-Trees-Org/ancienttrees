@@ -793,6 +793,17 @@
    "status": "bug",
    "what": "Android tap on a tree showed nothing until the app was reopened, plus freezes; filed as an open app bug"
   },
+  "2570": {
+   "bug": "ESC-2026-12-15-a-reader-in-perth-sees-the-perth-tree-co",
+   "date": "2026-12-15",
+   "status": "bug",
+   "what": "Perth count flipping 13/14 filed as an app bug; her point about the description written for her tree and telling people about the check goes to Hidde with a draft reply in drafts/reply-reader-2570-2026-12-15.md"
+  },
+  "2571": {
+   "date": "2026-12-15",
+   "status": "handled",
+   "what": "Yes to the ambassador ask in the congratulation P.S.: badge for Franklin, Tennessee granted with the welcome mail queued"
+  },
   "405": {
    "date": "2026-11-17",
    "status": "handled",

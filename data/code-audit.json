@@ -2026,6 +2026,17 @@
    "status": "open",
    "found_by": "reader",
    "reader_line": "tapping a tree on Android now opens it at once, without leaving the app first"
+  },
+  {
+   "id": "ESC-2026-12-15-a-reader-in-perth-sees-the-perth-tree-co",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "ios/AncientTrees/AncientTrees/Screens/Home.swift",
+   "summary": "A reader in Perth sees the Perth tree count change between 13 and 14 from one look to the next; Perth has 13 trees and their own tree is in Toodyay, so something sometimes counts it under Perth",
+   "first_seen": "2026-12-15",
+   "status": "open",
+   "found_by": "reader",
+   "reader_line": "the number of trees shown for a place now stays the same each time you look"
   }
  ]
 }
