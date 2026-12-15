@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-15 reader judge: a second photograph of the Orchha baobab
+
+- The reader who added The Baobab in the Field at Orchha (orchha/orc_001) sent a second sunset photograph. It is a landscape shot of the whole tree, trunk to crown, in its fenced field, and it now leads. Their first photograph, a portrait, moved to the gallery.
+- The photograph's GPS fix replaced the reader's hand-placed pin (111 m off), so the pin is now confirmed. It marks the spot outside the wire fence where they stood, which is the viewing spot for a tree in a fenced field. The `access` line now says so.
+- Nothing else was waiting: no copyright notices, reports, note checks, edits, new submissions or feedback. The 33 open leads in _sightings.json are all photos from our own account, which never publish by themselves.
+
 ## 2026-12-15 reader judge: a Franklin ambassador, and a Perth count bug from a reader
 
 - The reader who sent The Wise Old Oak (franklin-tennessee/fwo_001) said yes to the ambassador ask in the congratulation P.S. (row 2571), so they now have the Franklin, Tennessee badge. This runner has no mail credentials, so the "Looking after" mail did not go. The knock's `--welcome-missing --send` sends it.

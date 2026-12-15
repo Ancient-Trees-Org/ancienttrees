@@ -4645,6 +4645,21 @@
      "mailed": "2026-12-14"
     }
    ]
+  },
+  "p_918c7d770d0649bf84500c74": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "7bc25f53-f6f0-4d2a-9842-6f7cc2a3929b",
+     "tree_id": "orc_001",
+     "tree_name": "The Baobab in the Field at Orchha",
+     "city": "Orchha",
+     "city_slug": "orchha",
+     "display_name": null,
+     "live": "2026-12-15"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

@@ -68,6 +68,28 @@
    "agreed": null
   },
   {
+   "id": "sight:7bc25f53-f6f0-4d2a-9842-6f7cc2a3929b",
+   "seen": "2026-12-15",
+   "kind": "photo of a tree we map",
+   "tree": "The Baobab in the Field at Orchha",
+   "city": "Orchha",
+   "species": "Baobab (Adansonia digitata)",
+   "photo": "out/sightings/7bc25f53-f6f0-4d2a-9842-6f7cc2a3929b.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 111,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Baobab (Adansonia digitata)"
+   },
+   "verdict": "publish",
+   "reason": "Second sunset shot by the reader who added the Orchha baobab; the whole tree in a landscape frame, now its lead with the first photo in the gallery; pin on the reader's spot beyond the fence.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:10dea691-432d-4aff-a748-0eb2ab9ca6e9",
    "seen": "2026-12-14",
    "kind": "a tree we do not map",
