@@ -1,0 +1,61 @@
+{
+  "city": "Holmestrand",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Holmestrand lies on the west side of the Oslofjord, and Sande is its northern part. On the farm of Gunnestad, beside the old main road Gamle Sørlandske, stands a farmyard oak 25 metres tall that has been protected since 1954. You can see it from the road. The trunk is a little over five metres round, and the first branch starts 2.5 metres up.",
+  "meta_description": "The Gunnestad Oak (Gunnestadeika), a 25-metre farmyard oak in Sande, Holmestrand, protected since 1954. It lost a great limb in a storm in 2000.",
+  "hero_tree_id": "hmt_001",
+  "oldest_tree_id": "hmt_001",
+  "question_meta": "The Gunnestad Oak in Sande is Holmestrand's best-known old tree, a farmyard oak 25 metres tall, protected since 1954.",
+  "question_answer": "Holmestrand's best-known old tree is the Gunnestad Oak (Gunnestadeika), the farmyard oak of Gunnestad in Sande, 25 metres tall and protected since 1954. You can see it from the road Gamle Sørlandske.",
+  "question_context": "In Norwegian it is a tuntre, the tree a farm keeps in its yard, and the county's guide to protected nature, Natur i Vestfold, calls Gunnestadeika a large and fine one. It was protected on 8 May 1954, when Sande was still a municipality of its own; Sande joined Holmestrand in 2020. The national register assessed its condition as not threatened. The trunk runs 2.5 metres up before the first branch. The tree stands some 30 metres from the road Gamle Sørlandske, so the crown is in plain view from there, but the yard around it is private.\n\nA storm in 2000 tore one of the great limbs off this oak, and the most exposed of the limbs left was secured so it would not follow. It is the farmyard tree of Gunnestad in Sande, 25 metres tall, with a trunk a little over five metres round just below chest height. It has been protected since 1954.",
+  "faq": [
+    {
+      "q": "Can you visit the Gunnestad Oak?",
+      "a": "You can see it from the road Gamle Sørlandske. It stands in a private farmyard, so look from the road."
+    }
+  ],
+  "trees": [
+    {
+      "id": "hmt_001",
+      "name": "The Gunnestad Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 500,
+      "height_m": 25,
+      "location": {
+        "address": "Gunnestad, Gamle Sørlandske, Sande, Holmestrand",
+        "latitude": 59.594936,
+        "longitude": 10.209959,
+        "neighbourhood": "Sande"
+      },
+      "story": "A storm in 2000 tore one of the great limbs off this oak, and the most exposed of the limbs left was secured so it would not follow. It is the farmyard tree of Gunnestad in Sande, 25 metres tall, with a trunk a little over five metres round just below chest height. It has been protected since 1954.",
+      "how_to_recognise": "You can recognise it by its size, 25 metres tall with a trunk over five metres round, on the lawn of the Gunnestad farmyard. It stands a little east of the road Gamle Sørlandske.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=VV00002113",
+        "https://no.wikipedia.org/wiki/Gunnestad_naturminne",
+        "https://web.archive.org/web/20190110183448/https://www.fylkesmannen.no/globalassets/fm-vestfold-og-telemark/miljo-og-klima/verneomrader/dokumenter/verneomraader-vestfold/gunnestadeika-botanisk-naturminne/sande-gunnestadeika-naturminne-natur-i-vestfold-2014.pdf"
+      ],
+      "official_register": {
+        "name": "Norwegian nature monument, Naturbase (VV00002113)",
+        "url": "https://faktaark.naturbase.no/?id=VV00002113"
+      },
+      "access": "In a private farmyard. Free to look at from the road Gamle Sørlandske, some 30 metres away.",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "register",
+        "ref": "centre of the Naturbase protection circle VV00002113 (about 10 m radius)",
+        "date": "2026-12-16"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Register (Naturbase, read through the Miljødirektoratet map service 2026-12-16): Gunnestad naturminne, protected 8 May 1954, condition assessed not threatened (IkkeTruet). Natur i Vestfold (County Governor and Skagerrak Forlag, revised 2014): 'et stort og flott tuntre på Gunnestad', height 25 m, girth a little over 5 m just below breast height, 2.5 m to the first branch; in 2000 a large limb was torn off in a storm and the most exposed remaining limb was secured. Its photograph shows the oak in full leaf on a lawn between a white farmhouse and a garage. Wikipedia repeats these facts and calls it a hollow oak (not used: its source does not say so). No age published. Visibility: the earlier lead doubted it could be seen from the road; the register circle is about 34 m east of Gamle Sørlandske (OSM way 8811078), and a 25 m crown that close to the road is in plain view. No open photograph found.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

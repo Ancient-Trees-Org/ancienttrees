@@ -2439,6 +2439,12 @@
       "Heróna",
       "Ĝirono"
     ],
+    "gjerdrum": [
+      "Gjerdrums kommun",
+      "Gjerdrum kommune",
+      "Gjerdrum község",
+      "Kommun Gjerdrum"
+    ],
     "glasgow": [
       "グラスゴー",
       "Glazgas",
@@ -4887,6 +4893,10 @@
       "Comuna Orebić",
       "Sabium",
       "Sabionsell"
+    ],
+    "orkland": [
+      "Orklands kommun",
+      "Orkland kommune"
     ],
     "orlando": [
       "オーランド",
@@ -7724,6 +7734,7 @@
     "gifu": "Gifu",
     "gilgandra": "Gilgandra, New South Wales",
     "girona": "Girona",
+    "gjerdrum": "Gjerdrum",
     "glasgow": "Glasgow",
     "glastonbury": "Glastonbury",
     "glen-affric": "Glen Affric",
@@ -7803,6 +7814,7 @@
     "hoi-an": "Hội An (city)",
     "hokuto": "Hokuto, Yamanashi",
     "hollywood-wicklow": "Hollywood, County Wicklow",
+    "holmestrand": "Holmestrand",
     "hong-kong": "Hong Kong",
     "hoor": "Höör",
     "hoorn": "Hoorn",
@@ -8142,6 +8154,7 @@
     "opotiki": "Ōpōtiki",
     "orchha": "Orchha",
     "orebic": "Orebić",
+    "orkland": "Orkland Municipality (1920–1963)",
     "orlando": "Orlando, Florida",
     "ormond-beach": "Ormond Beach, Florida",
     "oroville": "Oroville, California",
@@ -8630,6 +8643,7 @@
     "hethersett": "Hethersett",
     "hniszow": "Hniszów",
     "hochneukirchen-gschaidt": "Hochneukirchen-Gschaidt",
+    "holmestrand": "Holmestrand",
     "hoor": "Höör",
     "horni-bradlo": "Horní Bradlo",
     "horta": "Horta, Azores",

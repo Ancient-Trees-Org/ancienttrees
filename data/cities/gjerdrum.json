@@ -1,0 +1,66 @@
+{
+  "city": "Gjerdrum",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Gjerdrum is a farming municipality north of Oslo, in Romerike. At the farm of Nedre Fjeldstad, south of Ask, stands an oak named after Peter Christen Asbjørnsen, the folklorist who was tutor at the farm in the 1830s. Estimates of its age run from about 600 to 1,000 years. You can see it from the road Fjælstadgrenda. It has been protected since 1967.",
+  "meta_description": "Asbjørnsen's Oak at Nedre Fjeldstad in Gjerdrum, put at 600 to 1,000 years, is named after the folklorist who taught at the farm.",
+  "hero_tree_id": "gjd_001",
+  "oldest_tree_id": "gjd_001",
+  "question_meta": "Gjerdrum's oldest tree is Asbjørnsen's Oak at Nedre Fjeldstad, put at 600 to 1,000 years. It stands south of Ask.",
+  "question_answer": "The oldest tree in Gjerdrum is Asbjørnsen's Oak at the farm of Nedre Fjeldstad, south of Ask, put at 600 to 1,000 years. You can see it from the road Fjælstadgrenda.",
+  "question_context": "Store norske leksikon gives the trunk as 5.7 metres round at arm height and calls the oak probably 1,000 years old. Norwegian Wikipedia puts it nearer 600. Nobody has settled it, so both stand. The national register assessed the tree as not threatened. Asbjørnsen began as a tutor on Romerike in 1834, first at a farm in Sørum, then for the landowner O.J. Grinder at Fjeldstad. A walking route from Ask down Fjælstadgrenda passes close enough for a short detour to the oak.\n\nPeter Christen Asbjørnsen, the folklorist who with Jørgen Moe collected Norway's folk tales, was tutor at the farm of Nedre Fjeldstad in the 1830s. He is said to have sat under this oak to read and write, and it carries his name. Its trunk is about 5.7 metres round at arm height, by Store norske leksikon. Estimates of its age run from about 600 years to a probable 1,000. It has been protected since 1967.",
+  "faq": [
+    {
+      "q": "Why is it called Asbjørnsen's Oak?",
+      "a": "The folklorist Peter Christen Asbjørnsen was tutor at the farm in the 1830s and is said to have read and written under it."
+    },
+    {
+      "q": "Can you visit it?",
+      "a": "You can see it from the road Fjælstadgrenda, about 170 metres to the north. The farm is private."
+    }
+  ],
+  "trees": [
+    {
+      "id": "gjd_001",
+      "name": "Asbjørnsen's Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "600 to 1,000 years, sources disagree",
+      "age_min": 600,
+      "age_max": 1000,
+      "age_basis": "source",
+      "girth_cm": 570,
+      "location": {
+        "address": "Nedre Fjeldstad, Fjælstadgrenda, Gjerdrum",
+        "latitude": 60.0618062,
+        "longitude": 11.0507952,
+        "neighbourhood": "Fjellstad, south of Ask"
+      },
+      "story": "Peter Christen Asbjørnsen, the folklorist who with Jørgen Moe collected Norway's folk tales, was tutor at the farm of Nedre Fjeldstad in the 1830s. He is said to have sat under this oak to read and write, and it carries his name. Its trunk is about 5.7 metres round at arm height, by Store norske leksikon. Estimates of its age run from about 600 years to a probable 1,000. It has been protected since 1967.",
+      "how_to_recognise": "You can recognise it as the old oak southeast of the farm buildings of Nedre Fjeldstad, its trunk about 5.7 metres round. It stands about 170 metres south of the road Fjælstadgrenda.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=VV00002102",
+        "https://no.wikipedia.org/wiki/Nedre_Fjeldstad_naturminne",
+        "https://snl.no/Gjerdrum"
+      ],
+      "official_register": {
+        "name": "Norwegian nature monument, Naturbase (VV00002102)",
+        "url": "https://faktaark.naturbase.no/?id=VV00002102"
+      },
+      "access": "On farmland at Nedre Fjeldstad. Free to look at from the road Fjælstadgrenda, about 170 metres to the north; the farm itself is private.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "OpenStreetMap node",
+        "ref": "natural=tree, named Fjælstadeika; the register circle's centre is 4 m away",
+        "date": "2026-12-16"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Register (Naturbase, read through the Miljødirektoratet map service 2026-12-16): Nedre Fjeldstad naturminne, protected 3 January 1967, condition assessed not threatened (IkkeTruet), never revised. Norwegian Wikipedia: also called Fjælstadeika or Asbjørnsen-eika, stands southeast of the farmyard, about 600 years; Asbjørnsen lived at the farm as tutor 1836 to 1837 and is said to have read and written under it. SNL Gjerdrum (edited June 2026): 'antakelig 1000 år gammel', girth 5.7 m at arm height, named after Asbjørnsen, tutor there. Age disputed, both kept. A 2012 information board is mentioned in an earlier lead note. No life check newer than the register's condition field and SNL's 2026 edits; ut.no hiking route from Ask (no date) offers a short detour to 'den berømte Fjælstadeika'. No open photograph found.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

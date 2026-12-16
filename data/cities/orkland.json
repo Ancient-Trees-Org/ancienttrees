@@ -1,0 +1,59 @@
+{
+  "city": "Orkland",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Orkland in Trøndelag reaches south into the mountains of Trollheimen. In the forest of Druggudalen, at about 550 metres, grows Bjønnafurua, the pine with the biggest measured trunk in Norway since it was measured in 2014. It stands in open forest, free to walk to under Norway's right to roam. It is 15.7 metres high and 5.23 metres round. The old municipality of Meldal, where it grows, became part of Orkland in 2020.",
+  "meta_description": "Bjønnafurua in Druggudalen, Trollheimen, has the biggest measured trunk of any pine in Norway: 5.23 metres round, measured in 2014.",
+  "hero_tree_id": "okl_001",
+  "oldest_tree_id": "okl_001",
+  "question_meta": "Orkland's best-known tree is Bjønnafurua, Norway's biggest measured pine, in Druggudalen in Trollheimen.",
+  "question_answer": "Orkland's best-known tree is Bjønnafurua, the pine with the biggest measured trunk in Norway. It grows at about 550 metres in Druggudalen, in Trollheimen, and you can walk to it for free.",
+  "question_context": "Before 2014 the record belonged to Breiskartolla in Vindøldalen, in Surnadal, measured in 2008 at 10.62 cubic metres after a pine in Alta had been named Norway's biggest in a national contest the year before. The Alta pine was 4.38 metres round and Breiskartolla 4.70; Bjønnafurua, at 5.23, is thicker than either. Measuring a tree like this means the roots above ground, the trunk and the branches, with diameters taken from two sides.Morten Gåsvand, one of the two men who measured it, wrote a book on the great pines of these mountains, Furukjempene i Trollheimen.\n\nNo pine in Norway has a bigger measured trunk. Morten Gåsvand and Lars Inge Harang measured Bjønnafurua in 2014, and it took the title from Breiskartolla in Vindøldalen. Store norske leksikon puts its stem volume at 12.3 cubic metres, Norwegian Wikipedia at 14.23. It is 15.7 metres high and 5.23 metres round, and grows at about 550 metres in Druggudalen, in Trollheimen. Wikipedia gives its age as at least 800 years.",
+  "faq": [
+    {
+      "q": "How big is Bjønnafurua?",
+      "a": "15.7 metres high and 5.23 metres round, measured in 2014. Sources give its stem volume as 12.3 or 14.23 cubic metres."
+    }
+  ],
+  "trees": [
+    {
+      "id": "okl_001",
+      "name": "Bjønnafurua",
+      "species": "Scots Pine (Pinus sylvestris)",
+      "age_estimate": "at least 800 years, by one source",
+      "age_min": 800,
+      "age_max": null,
+      "age_basis": "source",
+      "girth_cm": 523,
+      "height_m": 15.7,
+      "location": {
+        "address": "Druggudalen, Trollheimen, Orkland",
+        "latitude": 62.927934,
+        "longitude": 9.639013,
+        "neighbourhood": "Druggudalen, former Meldal"
+      },
+      "story": "No pine in Norway has a bigger measured trunk. Morten Gåsvand and Lars Inge Harang measured Bjønnafurua in 2014, and it took the title from Breiskartolla in Vindøldalen. Store norske leksikon puts its stem volume at 12.3 cubic metres, Norwegian Wikipedia at 14.23. It is 15.7 metres high and 5.23 metres round, and grows at about 550 metres in Druggudalen, in Trollheimen. Wikipedia gives its age as at least 800 years.",
+      "how_to_recognise": "You can recognise it by the trunk, 5.23 metres round on a pine only 15.7 metres high. It stands at about 550 metres up in the forest of Druggudalen, in Trollheimen.",
+      "verified_sources": [
+        "https://snl.no/furu",
+        "https://no.wikipedia.org/wiki/Bjønnafurua",
+        "https://peakbook.org/peakbook-element/82574/Bj%C3%B8nnafurua.html"
+      ],
+      "access": "In open forest in Druggudalen, Trollheimen. Free to walk to under Norway's right to roam; no marked path to the tree is recorded.",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "hiking database",
+        "ref": "peakbook.org element 82574, UTM 32V 532447 6977721, 540 m",
+        "date": "2026-12-16"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "SNL 'furu': greatest measured stem volume of any pine in Norway, Bjønnafurua in Druggudalen (550 m a.s.l.) in Orkland; volume computed in 2014 as 12.3 m3; 15.7 m high, girth 5.23 m, mean diameter about 1.69 m. Norwegian Wikipedia: tree in Trollheimen in Meldal (merged into Orkland 2020), measured in 2014 as Norway's largest pine, 14.23 m3, by Morten Gåsvand and Lars Inge Harang; 'minst 800 år gammelt' (single source, kept as one). Volume disputed, both kept. Wikipedia 'Breiskartolla' (Vindøldalen, Surnadal): long measured as Norway's largest until Bjønnafurua was measured larger in 2014. Pin from peakbook.org only, so approximate. Commons photographs (CC BY-SA 4.0) are 600 px with people at the trunk; not used.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

@@ -44,8 +44,8 @@
       "lat": 60.061769,
       "lng": 11.05078,
       "place": "Gjerdrum",
-      "status": "lead",
-      "reason": "About 600 years; folklorist Peter Christen Asbjørnsen was tutor at the farm 1836-37 and is said to have read and written under it (VV00002102, protected 1967). No open photograph, no evidence it lives after the 2012 information board, access to the grove unclear."
+      "status": "published",
+      "reason": "Published 2026-12-16 as gjerdrum/gjd_001. About 600 years; folklorist Peter Christen Asbjørnsen was tutor at the farm 1836-37 and is said to have read and written under it (VV00002102, protected 1967). No open photograph, no evidence it lives after the 2012 information board, access to the grove unclear."
     },
     {
       "name": "Bjønnafurua",
@@ -53,8 +53,8 @@
       "lat": 62.927934,
       "lng": 9.639013,
       "place": "Orkland, Druggudalen",
-      "status": "lead",
-      "reason": "Greatest measured stem volume of any pine in Norway, 12.3 m3 in 2014, 5.23 m girth, 15.7 m high (snl.no/furu). Forest pin from a hiking site only; the CC BY-SA 4.0 photographs are 600 px with people around the trunk."
+      "status": "published",
+      "reason": "Published 2026-12-16 as orkland/okl_001. Greatest measured stem volume of any pine in Norway, 12.3 m3 in 2014, 5.23 m girth, 15.7 m high (snl.no/furu). Forest pin from a hiking site only; the CC BY-SA 4.0 photographs are 600 px with people around the trunk."
     },
     {
       "name": "Løvealmen, Hedrum",
@@ -98,8 +98,8 @@
       "lat": 59.594936,
       "lng": 10.209964,
       "place": "Holmestrand/Tønsberg area",
-      "status": "lead",
-      "reason": "Farmyard; not shown to be visible from the road."
+      "status": "published",
+      "reason": "Published 2026-12-16 as holmestrand/hmt_001. Farmyard; not shown to be visible from the road."
     },
     {
       "name": "Kurlandseika",

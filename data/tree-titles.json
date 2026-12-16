@@ -17999,6 +17999,16 @@
 "pt": "A grande árvore",
 "ja": "Big Tree"
 },
+"gjd_001": {
+"en": "Asbjørnsen's Oak",
+"nl": "De eik van Asbjørnsen",
+"de": "Die Eiche von Asbjørnsen",
+"fr": "Le chêne d'Asbjørnsen",
+"es": "El roble de Asbjørnsen",
+"it": "La quercia di Asbjørnsen",
+"pt": "O carvalho de Asbjørnsen",
+"ja": "Asbjørnsenのオーク"
+},
 "gla_001": {
 "en": "The Darnley Sycamore",
 "nl": "De Darnley-esdoorn",
@@ -21708,6 +21718,16 @@
 "it": "Il pioppo di Borneostraat",
 "pt": "O choupo de Borneostraat",
 "ja": "ボルネオストラートのポプラ"
+},
+"hmt_001": {
+"en": "The Gunnestad Oak",
+"nl": "De eik van Gunnestad",
+"de": "Die Eiche von Gunnestad",
+"fr": "Le chêne de Gunnestad",
+"es": "El roble de Gunnestad",
+"it": "La quercia di Gunnestad",
+"pt": "O carvalho de Gunnestad",
+"ja": "Gunnestadのオーク"
 },
 "hmy_001": {
 "en": "The Great Camphor of Kamo",
@@ -36388,6 +36408,16 @@
 "it": "L'albero sopravvissuto",
 "pt": "A árvore sobrevivente",
 "ja": "サバイバーツリー"
+},
+"okl_001": {
+"en": "Bjønnafurua",
+"nl": "Bjønnafurua, de den van Druggudalen",
+"de": "Bjønnafurua, die Kiefer im Druggudalen",
+"fr": "Bjønnafurua, le pin de Druggudalen",
+"es": "Bjønnafurua, el pino de Druggudalen",
+"it": "Bjønnafurua, il pino di Druggudalen",
+"pt": "Bjønnafurua, o pinheiro de Druggudalen",
+"ja": "Druggudalenのマツ Bjønnafurua"
 },
 "okv_001": {
 "en": "The Heritage White Oak of Bronte Creek",

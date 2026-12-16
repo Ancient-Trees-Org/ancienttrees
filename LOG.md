@@ -14,6 +14,10 @@
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
 
+## 2026-12-16 write pass: Norway's three READY leads, app first
+
+- **Three Norwegian trees in the app** (no web page, APP FIRST): Asbjørnsen's Oak at Nedre Fjeldstad, Gjerdrum (gjd_001, 600 to 1,000 years with the dispute in the story, OSM-confirmed pin, seen from Fjælstadgrenda 170 m off); the Gunnestad Oak, Sande, Holmestrand (hmt_001, 25 m, storm-damaged in 2000, register pin, seen from Gamle Sørlandske some 30 m off); Bjønnafurua, Druggudalen, Orkland (okl_001, Norway's biggest measured pine, volume 12.3 or 14.23 m3 as the sources disagree, approximate pin from peakbook). Each a new one-tree place, all flagged, none with a photograph; seven-language titles added. Yesterday's doubts answered: register condition "not threatened" for both oaks, distances to the public road measured on OSM, the pine's pin labelled approximate.
+
 ## 2026-12-16 night run (window 11:10 UTC): enrichment, Copenhagen and Oslo
 
 - **Rung 1 empty** (reader backlog clear). **Rung 2**: the scheduled iOS failure (09:47, large-text appfit, Amsterdam name overlapping the pending tag on the Collected tile) is what 518b3b51f fixes; its confirming ios.yml run was still in progress at 11:15, so not re-touched. iPhone build 51 exit rate (1 of 50) and the open Android freeze row (no test yet, cause fixes on main for build 16) need an app session, not this runner.
