@@ -75,6 +75,12 @@
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
 
+## 2026-12-16 session: build 52 checked again after the submit
+
+- **Crash proof passed, but late**: the checklist wants it before the submit and I skipped it. Debug build of 892e7e587 on the simulator with `-crash-now`: `$exception` arrived with build 52, and the address reads as CrashProbe.fire, CrashReporter.swift:65.
+- **Apple looked at once**: a phone in Cupertino (iOS 27) opened build 52 six minutes after the submit and tapped all three sign-in buttons for four minutes. Apple's button gave error 1000 ten times (usual on a phone without an Apple Account) and it never got in. The check of 1.0.7 left the same trace (one 1000, no sign-in) and was approved. On build 51, 41 phones did sign in with Apple in 14 days, and the entitlement is in archive 52. **If 1.0.8 is refused over sign-in (2.1), this is why**: give App Review a way in that needs no Apple Account.
+- ios.yml on the build commit was red for want of a Mac at GitHub again; started again.
+
 ## 2026-12-16 session: iPhone 1.0.8 (build 52) submitted to Apple
 
 - **Submitted 15:42 on Hidde's "Ja, stuur in"**, WAITING_FOR_REVIEW. He uploaded the build himself. Set through the API and read back: build 52, What's new in nine locales (drafts/whats-new-1.0.8.md), the review note's build number, phased release on. After approval the seven days start by themselves.
