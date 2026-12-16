@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-16 reader judge: Breda sequoia pin moved to where a reader put it
+
+- **Pin moved**: a reader moved the pin of the giant sequoia in Laurenspark, Breda (breda/bre_004), 5 m on the map. Our pin was approximate, so their spot replaces it. It stays approximate because the pin was placed by hand, and `pin_source` names report 1000212. The report is closed with the standard pin thank-you.
+- Nothing else was waiting: no copyright notices, queued photographs, waiting leads, tips, note checks, reader edits, open feedback or readers' words. `reader_backlog.py --unjudged` was empty at the start and at the end.
+
 ## 2026-12-16 reader judge: the reader's own photographs now on the Paris heart-leaved alder
 
 - **Photos live**: the reader who sent the heart-leaved alder in Square Saint-Lambert (paris/par_078) replied to our question by mail. They took both photographs themselves and gave permission. Their photo of the tree now leads the page, with the screenshot bars trimmed and filed as autumn turning. Their photo of the city's Paris Nature plaque is in the gallery. The lead's `photo_unused` is cleared. Feedback row 2640 is closed as handled.
