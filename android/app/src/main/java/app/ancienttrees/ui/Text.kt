@@ -244,3 +244,29 @@ fun placeholderGrey(): Color =
  */
 @Composable
 fun headlineStyle(): TextStyle = LocalTextStyle.current
+
+/**
+ * One line that takes smaller letters before it loses any: a tab or a button whose word
+ * is longer in another language ("Verzamelen", "Breng me erheen") on a small phone with
+ * big letters (the walk in Dutch and German on 16, 2026-12-16).
+ */
+@Composable
+fun FitText(
+    text: String,
+    fontSize: TextUnit,
+    modifier: Modifier = Modifier,
+    color: Color = Color.Unspecified,
+    fontWeight: FontWeight? = null,
+    fits: Boolean = true,
+    onOverflow: () -> Unit = {},
+) {
+    val scale = androidx.compose.ui.platform.LocalDensity.current.fontScale
+    var by by remember(text, fontSize, scale) { androidx.compose.runtime.mutableFloatStateOf(1f) }
+    Text(
+        text, modifier, color = color, fontSize = fontSize * by, fontWeight = fontWeight,
+        maxLines = 1, softWrap = false, overflow = TextOverflow.Ellipsis,
+        onTextLayout = {
+            if (it.hasVisualOverflow) { if (!fits) onOverflow() else if (by > 0.7f) by *= 0.94f }
+        },
+    )
+}

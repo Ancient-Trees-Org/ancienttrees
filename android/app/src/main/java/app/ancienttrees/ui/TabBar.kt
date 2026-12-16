@@ -131,7 +131,7 @@ private fun RowScope.BarItem(title: String, glyph: ImageVector, on: Boolean, rol
         // tab bar keeps its labels at their size and Google's own apps let the
         // bar grow a little; here up to 1.3 times, then it stays.
         val scale = androidx.compose.ui.platform.LocalDensity.current.fontScale
-        Text(title, fontSize = (12f * minOf(scale, 1.3f) / scale).sp,
-            fontWeight = if (on) FontWeight.SemiBold else FontWeight.Medium, color = tint, maxLines = 1)
+        FitText(title, fontSize = (12f * minOf(scale, 1.3f) / scale).sp,
+            fontWeight = if (on) FontWeight.SemiBold else FontWeight.Medium, color = tint)
     }
 }

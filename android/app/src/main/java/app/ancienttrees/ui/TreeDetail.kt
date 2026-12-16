@@ -779,22 +779,32 @@ private fun Hero(
                 .clickable(interactionSource = noTap, indication = androidx.compose.foundation.LocalIndication.current, onClick = onFullMap),
         ) {
             MapInset(tree.lat, tree.lng, side = null, height = 300.dp, modifier = Modifier.fillMaxSize())
-            Row(
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(12.dp),
-                modifier = Modifier
+            // Big letters put the button under the words: beside them a long button
+            // ("Foto toevoegen") left a column one word wide that ran behind the arrow.
+            val stacked = androidx.compose.ui.platform.LocalDensity.current.fontScale > 1.15f
+            val words: @Composable (Modifier) -> Unit = { m ->
+                Column(m, verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                    Text(stringResource(R.string.no_photo_yet), fontSize = 14.sp, fontWeight = FontWeight.SemiBold, color = brand.ink)
+                    Text(stringResource(R.string.no_photo_first), fontSize = 13.sp, color = brand.inkSoft)
+                }
+            }
+            val card: @Composable (@Composable () -> Unit) -> Unit = { inner -> Box(
+                Modifier
                     .align(Alignment.BottomCenter)
                     .padding(horizontal = 20.dp)
                     .padding(bottom = 14.dp)
                     .shadow(8.dp, RoundedCornerShape(14.dp), ambientColor = Color.Black.copy(alpha = 0.12f), spotColor = Color.Black.copy(alpha = 0.12f))
                     .background(brand.surface.copy(alpha = 0.94f), RoundedCornerShape(14.dp))
                     .padding(horizontal = 14.dp, vertical = 12.dp),
-            ) {
-                Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
-                    Text(stringResource(R.string.no_photo_yet), fontSize = 14.sp, fontWeight = FontWeight.SemiBold, color = brand.ink)
-                    Text(stringResource(R.string.no_photo_first), fontSize = 13.sp, color = brand.inkSoft)
+            ) { inner() } }
+            card {
+                if (stacked) Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                    words(Modifier.fillMaxWidth())
+                    AddPhotoButton(onAddPhoto)
+                } else Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                    words(Modifier.weight(1f))
+                    AddPhotoButton(onAddPhoto)
                 }
-                AddPhotoButton(onAddPhoto)
             }
         }
     }
@@ -1951,18 +1961,19 @@ internal fun BigButton(label: String, icon: ImageVector, modifier: Modifier = Mo
             .clip(CircleShape)
             .clickable(role = Role.Button, onClick = onClick)
             // The ripple stays inside the shape (Airbnb's line, 2026-11-10).
-            .background(brand.moss, CircleShape),
+            .background(brand.moss, CircleShape)
+            .padding(horizontal = 10.dp),
     ) {
         Icon(icon, null, tint = brand.onMoss, modifier = Modifier.size(21.dp)) // 16 semibold
         Spacer(Modifier.width(8.dp))
-        Text(
-            if (overflows && fallback != null) fallback else label,
+        val short = overflows || fallback == null || fallback == label
+        FitText(
+            if (short && fallback != null) fallback else label,
             fontSize = 16.sp,
             fontWeight = FontWeight.SemiBold,
             color = brand.onMoss,
-            maxLines = 1,
-            overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis,
-            onTextLayout = { if (!overflows && it.hasVisualOverflow) overflows = true },
+            fits = short,
+            onOverflow = { overflows = true },
         )
     }
 }
