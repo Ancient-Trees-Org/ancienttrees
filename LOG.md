@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-16 fourth attempt: shelf empty again, nothing shipped; two things for the next session
+
+- No claims stood. READY is the same two leads (Newlands Corner yew with no photo, the reader judge's; NZ Moreton Bay figs, declined). `passcheck.py --pending`: the only verified-unwritten trees are 1 in Taiwan and 1 in Wexford, under the six-candidate minimum; every other pending file is stale or collides with a live tree (ids or pins within 50 m), so there is no write pass to send.
+- iOS app scheduled CI: the newest run on main passed, the failure streak from the session-start brief is over.
+- health.py exits 1 on: **Signed-in walk failed** at 01:22 UTC (save was gone after a reload, the collect sheet offered no photograph, Settings did not show the account signed in; the previous two daily runs passed). Not reproduced here: no playwright, and a workflow dispatch is refused for this token. A session with the test account should rerun `signedin-walk.yml` and read it before calling it flaky. Also open: one app BUG row in data/code-audit.json (Perth count changing, no test yet; the Android tap-freeze waits for build 16). Web errors orange but single-page (`maplibregl is not defined`, `textContent` of null), under the 3-page bar.
+- Not touched: unsent press batches, the two Dependabot branches (merged by hand after CI), 2 unvendored photos and the 130-tree catalogue lag (both fixed by the daily photos.yml and release.py).
+
 ## 2026-12-16 third attempt: shelf still empty, nothing shipped
 
 - No claims stood. `leads.py --ready` still lists only the Newlands Corner yew (no photograph yet, the reader judge decides when it arrives) and the NZ Moreton Bay figs (declined yesterday). `prepare.py --status`: own research paused, enrich has nothing to do, `recognise.py --stuck` empty. Nothing to dispatch.
