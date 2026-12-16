@@ -633,6 +633,17 @@ def _stacked_layers(a, b, W, H):
     return full(la) and full(lb)
 
 
+def _tag_on_its_tile(tag, tile):
+    """True when `tile` is the text that names the whole tile `tag` sits on:
+    the same parent, exactly the parent's frame, the tag wholly inside it."""
+    p = tag.parent
+    return (tag.ident in ON_A_PHOTO and p is not None and tile.parent is p
+            and abs(tile.x - p.x) < SAME and abs(tile.y - p.y) < SAME
+            and abs(tile.w - p.w) < SAME and abs(tile.h - p.h) < SAME
+            and tag.x >= tile.x and tag.right <= tile.right
+            and tag.y >= tile.y and tag.bottom <= tile.bottom)
+
+
 def overlaps(screen):
     """OVERLAP: two pieces of text drawn over each other."""
     W, H = screen["w"], screen["h"]
@@ -660,6 +671,12 @@ def overlaps(screen):
             # tree page): the two paths part at two screen-sized layers, and
             # the page below is not what anybody reads.
             if _stacked_layers(a, b, W, H):
+                continue
+            # A tag on a photo tile, and the tile's own words: a collected tile
+            # is one element named after its city, the size of the whole tile,
+            # so a pill on it always lies inside "Amsterdam" (2026-12-16, red
+            # on iOS 18 twice with nothing overlapping on the screen).
+            if _tag_on_its_tile(a, b) or _tag_on_its_tile(b, a):
                 continue
             # The same words twice (a label and its accessibility copy) sit
             # on one frame; that is one piece of text, not two.

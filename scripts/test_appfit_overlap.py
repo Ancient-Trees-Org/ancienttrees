@@ -50,6 +50,21 @@ def test_the_same_words_twice_on_one_frame_are_one_text():
         "StaticText, 0x3, {{20.0, 120.0}, {260.0, 44.0}}, label: 'Miguel P.'")
 
 
+def test_a_tag_on_the_tile_it_belongs_to_is_not_an_overlap():
+    # Copied from the iOS 18 dump of 2026-12-16: the tile reads as one text.
+    assert not findings(
+        "Button, 0x2, {{20.0, 193.5}, {107.5, 143.5}}, label: 'Amsterdam, Pending'",
+        "  StaticText, 0x3, {{20.0, 193.5}, {107.5, 143.5}}, label: 'Amsterdam'",
+        "  StaticText, 0x4, {{26.0, 199.5}, {55.0, 18.0}}, identifier: 'tile-pending', label: 'Pending'")
+
+
+def test_a_tag_over_a_city_drawn_in_its_own_place_is_found():
+    assert findings(
+        "Button, 0x2, {{20.0, 193.5}, {107.5, 143.5}}, label: 'Amsterdam, Pending'",
+        "  StaticText, 0x3, {{26.0, 195.0}, {90.0, 40.0}}, label: 'Amsterdam'",
+        "  StaticText, 0x4, {{26.0, 199.5}, {55.0, 18.0}}, identifier: 'tile-pending', label: 'Pending'")
+
+
 def test_a_list_under_a_fixed_bar_is_not_an_overlap():
     # The first large-text sweep's 40 false findings: a list scrolling under
     # the floating tab bar or a pinned button.
