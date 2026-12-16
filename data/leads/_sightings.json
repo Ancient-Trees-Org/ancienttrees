@@ -20486,6 +20486,37 @@
    "seen": "2026-12-16",
    "judged": "2026-12-16",
    "published_as": "varese/var_010"
+  },
+  {
+   "sighting_id": "38842a56-90a7-4cfa-ab0f-f14ee2340021",
+   "user_id": "p_264eb67579e22a44975f68fa",
+   "mine": false,
+   "name": "City Cemetery Oak",
+   "unsure_among": null,
+   "species": "Sawtooth Oak",
+   "age": "150",
+   "girth_cm": 450,
+   "girth_hugs": null,
+   "note": "This tree is located in the Franklin City Cemetery, which was established in 1811. It’s likely that the tree was already in place at the time, but given the size of the tree and the usual life-span of this species I estimate it to be at least 150 years old.",
+   "latitude": 35.9278243509774,
+   "longitude": -86.8719752143245,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_264eb67579e22a44975f68fa/38842A56-90A7-4CFA-AB0F-F14EE2340021.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-16"
   }
  ]
 }
