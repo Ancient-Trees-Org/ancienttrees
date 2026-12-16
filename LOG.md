@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-16 third attempt: shelf still empty, nothing shipped
+
+- No claims stood. `leads.py --ready` still lists only the Newlands Corner yew (no photograph yet, the reader judge decides when it arrives) and the NZ Moreton Bay figs (declined yesterday). `prepare.py --status`: own research paused, enrich has nothing to do, `recognise.py --stuck` empty. Nothing to dispatch.
+
 ## 2026-12-16 second attempt (window 01:52): nothing shipped, shelf empty
 
 - No claims stood. `leads.py --ready` lists two: the Newlands Corner yew (a reader's GPS fix, no photograph on the server yet, the reader judge's to decide when it arrives) and the Moreton Bay figs of Albert Park (an NZ lead already declined yesterday). Every other "verified but not published" research file is stale or a duplicate of a live tree under another id. Own research is paused, so nothing to dispatch.
