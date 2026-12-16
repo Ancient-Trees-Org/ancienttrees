@@ -20612,6 +20612,51 @@
    "seen": "2026-12-16",
    "judged": "2026-12-16",
    "published_as": "london/lon_092"
+  },
+  {
+   "sighting_id": "025d5b96-661a-498c-a6b3-6b1033b3865a",
+   "user_id": "p_dd9b3b99b728a2210b311565",
+   "mine": false,
+   "name": "Heart-leaved Alder in Paris",
+   "unsure_among": null,
+   "species": "Heart-leaved Alder (Alnus cordata)",
+   "age": "Planted in 1933",
+   "girth_cm": 225,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 48.8425031636564,
+   "longitude": 2.29734751552125,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_dd9b3b99b728a2210b311565/025D5B96-661A-498C-A6B3-6B1033B3865A.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/025d5b96-661a-498c-a6b3-6b1033b3865a-extra-1.jpg"
+   ],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "near",
+    "why": "the nearest register entry is 36 m away (paris-arbres-remarquables): possibly the same tree, possibly its neighbour, so check before leaning on it",
+    "nearest": [
+     {
+      "lat": 48.842820739936954,
+      "lng": 2.297287277495279,
+      "source": "paris-arbres-remarquables",
+      "designation": "Arbre remarquable de Paris",
+      "name": "Aulne à feuilles en cœur",
+      "species": "Alnus sp.",
+      "girth_cm": 240.0,
+      "height_m": 20.0,
+      "distance_m": 35.6
+     }
+    ]
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-16"
   }
  ]
 }
