@@ -10,6 +10,21 @@ lose each other's work.
     python3 scripts/sightings_publish.py verdicts.json [more.json] [--send]
     python3 scripts/sightings_publish.py --vouched [--send]
     python3 scripts/sightings_publish.py --pins    (only the pin catch-up below)
+    python3 scripts/sightings_publish.py --compare [sighting id ...]   (sheets to look at first)
+
+THE SAME TRUNK AS THE PHOTOGRAPHS ALREADY ON THE PAGE (Hidde, 2026-12-16: "are
+you sure its the same tree the pictures dont seem to match"). A slim upright
+tree beside the Proviantgarden mulberry in Copenhagen went live as the
+mulberry, a low sprawling tree on props, because it stood 10 m from our pin and
+nobody laid the two photographs side by side. Distance says which trees are
+near, never which tree this is. So for a tree that has photographs, --compare
+writes one sheet per waiting photograph (the reader's, then each on the page)
+to out/tmp/compare/, and the verdict must also carry:
+  compared_with   the file names the sheet printed, all of them
+  same_tree_seen  trunk, habit, height and setting, new against old
+  same_tree       yes, no or cannot_tell
+"no" is refused: that is other_tree, or a hold with the question. "cannot_tell"
+(night, a crowd, a leaf or sign close-up) goes in the gallery, never the lead.
 
 PINS (2026-10-05): every accepted photograph moves its tree's pin to the
 photograph's GPS fix when our pin says approximate; see move_pin().
@@ -919,6 +934,80 @@ VERDICT_STATUS = {"approve": "published", "add": "published",
                   "strip": "published"}
 
 
+COMPARE_DIR = os.path.join(ROOT, "out", "tmp", "compare")
+COMPARE_MAX = 6
+
+
+def page_photos(entry):
+    """[(name, local file or None, url)] of the photographs on this tree's page,
+    lead first, without this sighting's own."""
+    city = load(os.path.join(ROOT, "data", "cities", f"{entry['city_slug']}.json"), {"trees": []})
+    tree = next((t for t in city.get("trees", []) if t.get("id") == entry["tree_id"]), {})
+    man = load(MANIFEST, {"photos": {}}).get("photos", {})
+    out = []
+    for x in [tree.get("photo") or {}] + list(tree.get("photos") or []):
+        url = (x or {}).get("url")
+        if not url or x.get("status") == "held" or x.get("sighting_id") == entry["sighting_id"]:
+            continue
+        path = _local_file(url)
+        if not path and url in man:
+            for w in sorted(man[url].get("widths", []), reverse=True):
+                p = os.path.join(PHOTOS, f"{man[url]['base']}-{w}.jpg")
+                if os.path.exists(p):
+                    path = p
+                    break
+        out.append((url.rsplit("/", 1)[-1], path, url))
+    return out[:COMPARE_MAX]
+
+
+def compare_sheet(entry):
+    """The reader's photograph beside those on the page, as one picture.
+    Returns (sheet path or None, page_photos)."""
+    from PIL import Image, ImageDraw, ImageOps
+    others = page_photos(entry)
+    src = os.path.join(ROOT, entry["file"])
+    if not others or not os.path.exists(src):
+        return None, others
+    tiles = [("NEW, from the reader", src)] + [(f"ON THE PAGE {i}", p) for i, (_, p, _u) in enumerate(others, 1) if p]
+    size, bar, cols = 700, 30, min(3, len(tiles))
+    rows = -(-len(tiles) // cols)
+    sheet = Image.new("RGB", (cols * size, rows * (size + bar)), "white")
+    draw = ImageDraw.Draw(sheet)
+    for i, (label, path) in enumerate(tiles):
+        x, y = (i % cols) * size, (i // cols) * (size + bar)
+        with Image.open(path) as im:
+            im = ImageOps.contain(ImageOps.exif_transpose(im).convert("RGB"), (size - 10, size - 10))
+        draw.text((x + 8, y + 8), label, fill="black")
+        sheet.paste(im, (x + 5, y + bar))
+    os.makedirs(COMPARE_DIR, exist_ok=True)
+    out = os.path.join(COMPARE_DIR, f"{entry['sighting_id']}.jpg")
+    sheet.save(out, "JPEG", quality=88)
+    return out, others
+
+
+def same_tree_problem(r, others):
+    """Why this approval may not go up, or None. `others` is page_photos()."""
+    if not others:
+        return None
+    named = r.get("compared_with") or []
+    if isinstance(named, str):
+        named = [named]
+    missing = [n for n, _p, _u in others if n not in named]
+    if missing:
+        return ("compare it with the photographs on the page first (--compare, then name them in "
+                "compared_with); not named: " + ", ".join(missing))
+    if not (r.get("same_tree_seen") or "").strip():
+        return "same_tree_seen is empty: say what trunk, habit, height and setting show, new against old"
+    same = (r.get("same_tree") or "").strip().lower()
+    if same == "no":
+        return "same_tree is 'no': the verdict is other_tree, or a hold with the photo_elsewhere question"
+    if same not in ("yes", "cannot_tell"):
+        return f"same_tree must be yes, no or cannot_tell (got {same or 'nothing'!r})"
+    if same == "cannot_tell" and r.get("verdict") == "approve":
+        return "same_tree is 'cannot_tell', which never leads a page: use strip"
+    return None
+
+
 def in_strip(entry):
     """The file name of this sighting's photograph in the tree's strip, or None.
 
@@ -1134,6 +1223,19 @@ def main():
     if "--live-first" in sys.argv:
         live_first(qdoc.get("queue", []), datetime.date.today().isoformat(), really)
         return 0
+    if "--compare" in sys.argv:
+        for e in qdoc.get("queue", []):
+            if files and e["sighting_id"] not in files:
+                continue
+            sheet, others = compare_sheet(e)
+            if not others:
+                print(f"  {e['sighting_id']} {e['tree_name'][:40]}: no photograph on the page yet")
+                continue
+            print(f"  {e['sighting_id']} {e['tree_name'][:40]}: "
+                  + (f"look at {os.path.relpath(sheet, ROOT)}" if sheet else f"file missing at {e['file']}"))
+            for n, p, u in others:
+                print(f"      {n}" + ("" if p else f"   NOT ON THE SHEET, open {u}"))
+        return 0
     if "--unstrip" in sys.argv:
         sid = sys.argv[sys.argv.index("--unstrip") + 1]
         e = next((q for q in qdoc.get("queue", []) if q["sighting_id"] == sid), None)
@@ -1224,7 +1326,15 @@ def main():
                   f"Left in the queue.")
             continue
         if not vouch:
+            problem = same_tree_problem(r, page_photos(entry))
+            if problem:
+                print(f"  REFUSED {entry['tree_id']} {entry['tree_name'][:40]}: {problem}. Left in the queue.")
+                continue
+            if (r.get("same_tree") or "").strip().lower() == "cannot_tell" and verdict == "add":
+                verdict = "strip"
             reason = f"{reason.strip()} Species seen: {seen}. Fits the description: {fits}.".strip()
+            if (r.get("same_tree_seen") or "").strip():
+                reason += f" Beside the photographs on the page: {r['same_tree_seen'].strip()}."
         # What the photograph shows, for the Seasons row: one of
         # season-seen.json's states, or nothing when it shows no season.
         look = (r.get("season_seen") or "").strip() or None

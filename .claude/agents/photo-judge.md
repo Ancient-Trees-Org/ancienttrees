@@ -52,6 +52,14 @@ lawn). Right species, wrong tree is the common failure, and this is the check
 that catches it. Write what fits in `description_seen` and give
 `description_match` (yes / no / unsure); anything but "yes" is a hold.
 
+**Then lay it beside the photographs already on the page (Hidde, 2026-12-16).**
+Run `python3 scripts/sightings_publish.py --compare`, open each sheet, and
+compare trunk, habit, height and setting. Being close to our pin is never
+evidence that it is the same tree. Give `compared_with` (the names printed),
+`same_tree_seen` and `same_tree` (yes / no / cannot_tell); the script refuses
+an approval without them. A visible conflict is "no", and the verdict is
+`other_tree` or `hold`.
+
 **Reader photographs of a tree that already has a lead: embrace them (Hidde,
 2026-11-06: "as long as its sort of the tree - we can be picky later").** If
 it is roughly this tree (species and setting fit), the verdict is `add`, so it

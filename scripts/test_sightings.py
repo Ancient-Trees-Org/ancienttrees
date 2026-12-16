@@ -181,6 +181,39 @@ class TestOneRoute(unittest.TestCase):
             os.unlink(tmp.name)
 
 
+class TestSameTree(unittest.TestCase):
+    """A photograph is laid beside those on the page before it goes up
+    (Hidde, 2026-12-16, the Copenhagen mulberry's upright neighbour)."""
+
+    OTHERS = [("lead.jpg", None, "u/lead.jpg"), ("autumn.jpg", None, "u/autumn.jpg")]
+
+    def v(self, **kw):
+        return dict({"verdict": "strip", "compared_with": ["lead.jpg", "autumn.jpg"],
+                     "same_tree_seen": "the same propped, sprawling trunk", "same_tree": "yes"}, **kw)
+
+    def test_the_mulberry_verdict_as_it_was_is_refused(self):
+        old = {"verdict": "strip", "species_seen": "bare crown", "species_match": "yes",
+               "description_seen": "10 m from our pin", "description_match": "yes"}
+        self.assertIn("compare it", pub.same_tree_problem(old, self.OTHERS))
+
+    def test_every_photograph_on_the_page_is_compared(self):
+        self.assertIn("autumn.jpg", pub.same_tree_problem(self.v(compared_with=["lead.jpg"]), self.OTHERS))
+
+    def test_no_and_nothing_are_refused_yes_passes(self):
+        self.assertIsNone(pub.same_tree_problem(self.v(), self.OTHERS))
+        self.assertIn("other_tree", pub.same_tree_problem(self.v(same_tree="no"), self.OTHERS))
+        self.assertIsNotNone(pub.same_tree_problem(self.v(same_tree=""), self.OTHERS))
+        self.assertIsNotNone(pub.same_tree_problem(self.v(same_tree_seen=" "), self.OTHERS))
+
+    def test_cannot_tell_never_leads(self):
+        self.assertIsNone(pub.same_tree_problem(self.v(same_tree="cannot_tell"), self.OTHERS))
+        self.assertIsNotNone(pub.same_tree_problem(
+            self.v(same_tree="cannot_tell", verdict="approve"), self.OTHERS))
+
+    def test_a_tree_without_photographs_asks_nothing(self):
+        self.assertIsNone(pub.same_tree_problem({"verdict": "approve"}, []))
+
+
 class TestTrimBlack(unittest.TestCase):
     """A phone screenshot of a photograph loses its black bars; a dark
     photograph stays whole (Hidde, 2026-11-19: the Fortingall yew on /visitors,

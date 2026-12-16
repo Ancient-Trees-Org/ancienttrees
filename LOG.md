@@ -1,6 +1,13 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-16 session: the Copenhagen mulberry photograph was another tree
+
+- **Why**: Hidde, looking at cop_001: "are you sure its the same tree the pictures dont seem to match". It is almost certainly not. The photograph shows a slim, upright tree of several stems; the mulberry sprawls low on props against the gable. The judge had leaned on "10 m from our confirmed pin" and described an upright tree as low and leaning.
+- **Undone**: the photograph is off the page and out of the feed (`--unstrip`), held as `doubt_location`; it stays in the reader's own collection. The photo-live mail had already gone out. The correction (`photo_elsewhere`) waits for Hidde's yes on the draft.
+- **The gate**: `sightings_publish.py --compare` lays a waiting photograph beside those on the page, and an approval is refused without `compared_with`, `same_tree_seen` and `same_tree`. "no" never publishes; "cannot_tell" goes in the gallery, never the lead. Brief, photo-judge and tests (TestSameTree) follow.
+- **Not checked**: other reader photographs approved before today were not compared again.
+
 
 **Older entries live in the archive**, moved by `scripts/archive_logs.py`, nothing deleted:
 

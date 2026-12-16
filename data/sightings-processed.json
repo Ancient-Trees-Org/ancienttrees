@@ -11802,16 +11802,13 @@
    "pin_checked": "2026-12-16"
   },
   "5499335c-a89d-4114-aee8-0b34bb11e8cf": {
-   "outcome": "added",
+   "outcome": "held",
    "date": "2026-12-16",
    "tree_id": "cop_001",
-   "city_slug": "copenhagen",
-   "file": "cop_001-the-mulberry-of-proviantgarden-5499335c.jpg",
-   "reason": "The Proviantgarden mulberry in winter, bare: a low, leaning, several-stemmed tree on the planted bed against the brick storehouse corner, taken 10 m from our confirmed pin. Belongs on the page; the summer photograph in full leaf shows the tree better, so this goes in the gallery behind it. Species s",
+   "hold": "doubt_location",
+   "reason": "Not the mulberry: an upright, slim tree of several stems with a tall open crown, at a brick corner with rectangular windows, no props and no scaffolding; the mulberry lies low on props against the gable with arched windows. Taken off the page and the feed the same day (Hidde: the pictures dont seem to match). Waits for the photo_elsewhere question.",
    "lat": 55.674246427429,
-   "lon": 12.582770338416,
-   "extras": 0,
-   "pin_checked": "2026-12-16"
+   "lon": 12.582770338416
   },
   "3bd8959a-5ec2-40ec-b6c1-c71fc977f6dd": {
    "outcome": "published",
