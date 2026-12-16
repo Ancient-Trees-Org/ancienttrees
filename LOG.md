@@ -1,6 +1,11 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-16 reader judge: the Buxted churchyard yew live (bxt_001)
+
+- **Live**: a reader sent, through the app, a photograph of the many-stemmed ancient yew in the churchyard of St Margaret the Queen, Buxted Park, East Sussex. The photo shows split, hollowing trunks around a dead stump, with a limb on a prop. The Ancient Yew Group's tree 316 matches it: a female yew just northeast of the church, 795 cm round at the ground in 2015, already painted as an old split tree in 1829. It is now buxted/bxt_001 with the reader's photograph leading. The pin is approximate because the reader placed it by hand, and it falls in the churchyard where the group puts the yew. The reader's age, about 2,000 years, is on the page as their estimate. Buxted is a new one-tree place, so it has no place page. Titles are in seven languages.
+- **Nothing else waiting**: there were no copyright notices, reports, note checks, reader edits, feedback or mailed words. `reader_backlog.py --unjudged` was empty before and after this run.
+
 ## 2026-12-16 reader judge: one note check closed, nothing else waiting
 
 - **Closed**: a visitor's note on the City Cemetery Oak in Franklin, Tennessee (fwo_003) was flagged `given` for its age estimate. The page already carries it: the cemetery's 1811 date and "at least 150 years" as a visitor's estimate. Closed `holds`, no answer.

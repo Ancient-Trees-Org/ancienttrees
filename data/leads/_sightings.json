@@ -20547,9 +20547,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-16"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-16: the many-stemmed yew from under its crown: several fluted, hollowing trunks grown apart around a pale shattered dead stump, a long limb resting on a horizontal prop, gravestones and a chest tomb behind, sunlit daylight, colour. Ancient Yew Group tree 316. Live as buxted/bxt_001 under the closed list.",
+   "seen": "2026-12-16",
+   "judged": "2026-12-16",
+   "published_as": "buxted/bxt_001"
   }
  ]
 }

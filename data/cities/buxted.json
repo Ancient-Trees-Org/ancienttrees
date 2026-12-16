@@ -1,0 +1,79 @@
+{
+  "city": "Buxted",
+  "country": "United Kingdom",
+  "status": "needs_curation",
+  "intro": "Buxted is a village in the Weald of East Sussex, just north-east of Uckfield. Its old parish church, St Margaret the Queen, stands on its own in Buxted Park: built in about 1250, it lost the village around it, demolished by 1836. Just northeast of the church grows an ancient female yew, 7.95 metres round at the ground, its five great limbs hollowing and held up on props. A painting of 1829 already shows it grown apart into more than one piece.",
+  "meta_description": "The ancient yew in the churchyard of St Margaret the Queen, Buxted Park, East Sussex: 7.95 metres round, painted in 1829, and how to find it.",
+  "question_meta": "The ancient yew in the churchyard of St Margaret the Queen, Buxted Park, East Sussex: 7.95 metres round, painted in 1829, and how to find it.",
+  "question_answer": "The oldest tree we know of in Buxted is the ancient yew just northeast of St Margaret the Queen church in Buxted Park, 7.95 metres round at the ground.",
+  "question_context": "St Margaret the Queen is Buxted's old parish church, built in about 1250 and now standing alone in Buxted Park, a short way north-east of Uckfield in the Weald of East Sussex. The village that once surrounded it was demolished by 1836. The Ancient Yew Group records one ancient yew in the churchyard, a female tree just northeast of the church. Its earliest mention is a painting of 1829, a copy of which is displayed in the church, showing the yew already grown apart into more than one piece. The group measured it 7.77 metres round at the ground in 1999, 7.82 metres in 2004 and 7.95 metres in 2015. It has five main limbs, each hollowing, and several lean far enough to rest on props. In 1897 a book on Britain's yews gave it 33 feet, a figure the Ancient Yew Group calls incorrect, which placed it for a time among the widest yews in the country. No one has published a reliable age for it; hollow yews lose the rings that would tell. The churchyard is open to the public.",
+  "faq": [
+    {
+      "q": "How old is the Buxted yew?",
+      "a": "No published age exists. A reader puts it at about 2,000 years; a painting shows it was already an old, split tree in 1829."
+    },
+    {
+      "q": "How big is it?",
+      "a": "The Ancient Yew Group measured it 7.95 metres round at the ground in March 2015."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Yes. It stands in the churchyard of St Margaret the Queen in Buxted Park, which is open to the public."
+    }
+  ],
+  "hero_tree_id": "bxt_001",
+  "oldest_tree_id": "bxt_001",
+  "trees": [
+    {
+      "id": "bxt_001",
+      "name": "The Buxted Churchyard Yew",
+      "species": "European Yew (Taxus baccata)",
+      "age_estimate": "about 2,000 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "girth_cm": 795,
+      "location": {
+        "address": "Churchyard of St Margaret the Queen, Buxted Park, Buxted, East Sussex",
+        "latitude": 50.9876814915933,
+        "longitude": 0.116222563698528,
+        "neighbourhood": "Buxted Park"
+      },
+      "story": "A painting of 1829, a copy of which is displayed in the church, already shows this yew grown apart into more than one piece. The village that surrounded St Margaret the Queen in Buxted Park was demolished by 1836; the church, built in about 1250, and its yew still stand. The female yew grows just northeast of the church, its five great limbs each hollowing, several leaning far enough to rest on props. The Ancient Yew Group measured it 7.95 metres round at the ground in 2015. In 1897 a book on Britain's yews gave it 33 feet, a figure that wrongly placed it among the widest yews in the country.",
+      "how_to_recognise": "The big yew just northeast of the church: several fluted, hollowing trunks grown apart around a pale dead stump, its long limbs resting on wooden props among the gravestones.",
+      "access": "Free. The churchyard of St Margaret the Queen in Buxted Park, which the Ancient Yew Group lists as open to the public.",
+      "verified_sources": [
+        "A reader's photograph through the app, 2026-12-16 (sighting 00e9f047-d288-4b3b-afa2-464ff77ce2b9)",
+        "https://www.ancient-yew.org/yew_trees/buxted-316/ (Ancient Yew Group, tree 316: ancient female yew just northeast of the church, 795 cm at the ground in March 2015, five hollowing main branches on props, earliest mention a painting of 1829)",
+        "https://ancient-yew.org/yew_tree_database/buxted (Ancient Yew Group site record: St Margaret the Queen, Buxted Park, public access, grid ref TQ48602303, church built about 1250)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "00e9f047-d288-4b3b-afa2-464ff77ce2b9",
+        "date": "2026-12-16"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "00e9f047-d288-4b3b-afa2-464ff77ce2b9",
+        "date": "2026-12-16",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix. It falls in the churchyard about 30 m east-northeast of the church, where the Ancient Yew Group puts the yew."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-16 reader judge: sent by a reader through the app (00e9f047-d288-4b3b-afa2-464ff77ce2b9). Photograph viewed: the many-stemmed yew from under its crown: several fluted, hollowing trunks grown apart around a pale shattered dead stump, a long limb resting on a horizontal prop, gravestones and a chest tomb behind, sunlit daylight, colour. The reader gave the name 'A tree I found' and an age of 2000. Pin hand-placed in the churchyard of St Margaret the Queen, Buxted (OSM). Ancient Yew Group tree 316: female, just NE of the church; 777 cm (1999), 782 cm (2004), 795 cm (2015) at the ground; Lowe 1897 gave 33 ft at the ground, called incorrect by the AYG; Swanton 1954 23 ft; Owen Johnson 1994 height 14 m; five main branches hollowing, six props; village around the church demolished by 1836; 1829 painting copy in the church. The photo's split trunks, dead central stump and prop fit that description. Age is the reader's estimate only.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/bxt_001-buxted-churchyard-yew.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_139f2003c3fe40387e0b67da",
+        "sighting_id": "00e9f047-d288-4b3b-afa2-464ff77ce2b9",
+        "taken_month": 11,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-16, through the app); viewed and approved on 2026-12-16: the many-stemmed yew from under its crown: several fluted, hollowing trunks grown apart around a pale shattered dead stump, a long limb resting on a horizontal prop, gravestones and a chest tomb behind, sunlit daylight, colour. Not an open licence: ask before reuse elsewhere."
+      }
+    }
+  ]
+}
