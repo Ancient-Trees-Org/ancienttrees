@@ -1,6 +1,22 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-16 night run, second attempt: still nothing to do
+
+- **Did nothing useful.** No claims standing, 0 READY leads, own research paused, nothing to enrich. Rung 2 re-read: the Seasons-tile bug is already fixed on the website (PhotoFigure data-only); iPhone and Android still open and need a simulator, so left to a session. Open bugs, the iOS schedule failure and the maplibregl web error are unchanged.
+
+## 2026-12-16 night run (19:50 UTC): nothing to do, said plainly
+
+- **Did nothing useful to the product.** prepare.py: own research is paused, 0 leads ready to write, nothing to enrich. Reader backlog: 0 unjudged, nothing over 24h.
+- **Rung 2 read, not touched**: the iOS app is red on its schedule, but main's newest run (merge of tree-page-web) was still running, so it is Hidde's open tree-page work, not a fault to chase blind. Web bug (Seasons tile opens all photos) is already fixed on the website in 15a832818; the iPhone and Android rows still do it and sit in the same tree-page work. The web error "maplibregl is not defined" is new, 1 type, not yet 3 pages, left. vendor_photos.py could not downscale hor_001 and ulh_001 (Pillow missing here); the daily photos.yml covers them.
+
+## 2026-12-16 daily publish (evening): queue empty
+
+- **Daily publish: queue empty.** Every written tree in data/research on origin/main was compared by id, name and position with data/cities: each one is live, or is off the map for a reason that is not the pace (retired as dead or double, cut as a lead, Häradseken rmg_001 without a public path, Wexford wxf_001 without a story). Nothing published by this run.
+- **Today's room was used by Norway**: 23 trees got their web pages at 16:36 (95d89b99c), so 2 of the 25 were left until about 16:36 tomorrow. /norway and /oslo/abbots-oak answer 200. No claims stood.
+- **Left for Hidde, not released**: the Lucerne linden (lzn_001) is the last tree of the 2026-12-10 batch named for a later web release. It is in the app; its own page says we cannot promise it still stands (last record 2021), so it needs a sign of life first.
+- For Hidde: the daily task "publish-held-trees-daily" can be switched off under Scheduled; new trees go straight into the app, so nothing waits for it.
+
 ## 2026-12-16 session: the new tree page, website first, iPhone and Android in the next version
 
 - **Changed on the website** (Hidde, "Ja, bouw de website"): the tree page opens with the photograph, then the name with city and country, then age, girth and height as plain facts, the species as a row, the story. Three buttons with words stay in view (Save, Take me there, Collect). Getting there carries the address, how to recognise the tree and Something's wrong; under it four nearby trees and the lists of the city and the country. On a large screen a tall photograph stands beside the facts, a wide one above them. Eight languages. What we do not know gets no box.
