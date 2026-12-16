@@ -64,8 +64,8 @@ final class ScreenDepthTests: XCTestCase {
     }
 
     func testEveryScreenBuildsOnASmallStack() {
-        check(BarPill.self)
         check(TreeDetail.self)          // the one that crashed, first
+        check(BarPill.self)
         check(ActivityBell.self)
         check(ActivityView.self)
         check(AmbassadorApplySheet.self)
