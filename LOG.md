@@ -60,6 +60,8 @@
 - **"We could not send that just now"**, why: the send-email hook refuses an address whose domain takes no mail, and both apps answered "try again in a minute", which no minute mends (asked live: 422 `undeliverable:`). They now say "That address can't receive mail.", as the website does. A second mail asked too soon threw Android back to the first step, away from the code field; it stays now. Which reason each of the four phones of build 15 had cannot be read any more (the app never kept it, and the Management API token in the env file is refused, 401); from 16 the event says `no_mail`, `too_soon`, `no_signal` or `could_not_send`.
 - **Tree titles per language were gone from the second start on** (Snapshot.kt dropped `titles`). SnapshotTest went red the day the bundled catalogue first carried them. ATS7.
 - **SignInFormWalk's hang explained**: the test tapped a send button that was out of sight while the keyboard rose. It waits until the button stands still in sight; eleven first starts of eleven.
+- **Bundle 16 is built from 431df58aa** (sha256 684f093f), not uploaded; CI run 49834962991 is green on its second attempt. The first had SignedInRoundTrip red once (a saved tree not shown after reopening); 12 of 12 on the Mac since, cause not proven.
+- **For 17**: MainActivity reads the saves once after sign-in and asks again only on My trees, so one missed read at launch shows saved trees as not saved elsewhere. Ask again on every tab.
 - **Not in 16**: the redesigned tree page. It is a design (drafts/design-2026-12-14-tree-page), built nowhere yet.
 
 ## 2026-12-16 reader judge: the Carshalton Park lawn chestnut is a tree of its own
