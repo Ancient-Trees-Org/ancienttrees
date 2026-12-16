@@ -1,0 +1,123 @@
+{
+  "bkn_001": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Mollestadeika2021.jpg",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Krg, via Wikimedia Commons",
+    "attribution_url": "https://commons.wikimedia.org/wiki/File:Mollestadeika2021.jpg",
+    "status": "approved",
+    "width": 6000,
+    "height": 3368,
+    "taken_month": 4,
+    "taken_month_basis": "file date 2021-04-14"
+  },
+  "bgl_001": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Landeeiki_Grendi_040419.jpg",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Geir Daasvatn, via Wikimedia Commons",
+    "attribution_url": "https://commons.wikimedia.org/wiki/File:Landeeiki_Grendi_040419.jpg",
+    "status": "approved",
+    "width": 2048,
+    "height": 1224,
+    "taken_month": 4,
+    "taken_month_basis": "file date 2019-04-04"
+  },
+  "rgn_001": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Hektnereika.jpg",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Hebue, via Wikimedia Commons",
+    "attribution_url": "https://commons.wikimedia.org/wiki/File:Hektnereika.jpg",
+    "status": "approved",
+    "width": 2560,
+    "height": 1920,
+    "taken_month": 9,
+    "taken_month_basis": "file date 2014-09-28"
+  },
+  "lvk_001": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Kjoseeika-medium-Fylkesmannen-i-Vestfold.jpg",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Natur og Miljø, via Wikimedia Commons",
+    "attribution_url": "https://commons.wikimedia.org/wiki/File:Kjoseeika-medium-Fylkesmannen-i-Vestfold.jpg",
+    "status": "approved",
+    "width": 1000,
+    "height": 662,
+    "taken_month": 10,
+    "taken_month_basis": "file date 2011-10-12"
+  },
+  "fdr_001": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Skjerpe-lite-Birgit-Broso.jpg",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Natur og Miljø, via Wikimedia Commons",
+    "attribution_url": "https://commons.wikimedia.org/wiki/File:Skjerpe-lite-Birgit-Broso.jpg",
+    "status": "approved",
+    "width": 1200,
+    "height": 803,
+    "taken_month": 9,
+    "taken_month_basis": "file date 2010-09-02"
+  },
+  "fdr_002": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Tor%C3%B8deika-lite-Birgit-Broso.jpg",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Natur og Miljø, via Wikimedia Commons",
+    "attribution_url": "https://commons.wikimedia.org/wiki/File:Tor%C3%B8deika-lite-Birgit-Broso.jpg",
+    "status": "approved",
+    "width": 1200,
+    "height": 803,
+    "taken_month": 9,
+    "taken_month_basis": "file date 2010-09-02"
+  },
+  "gri_001": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/The_old_oak_of_D%C3%B8mmesmoen.jpg",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Krg, via Wikimedia Commons",
+    "attribution_url": "https://commons.wikimedia.org/wiki/File:The_old_oak_of_D%C3%B8mmesmoen.jpg",
+    "status": "approved",
+    "width": 4000,
+    "height": 6000,
+    "taken_month": 5,
+    "taken_month_basis": "file date 2018-05-10"
+  },
+  "osl_008": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Abbedeika_-_Elmholtveien_3_naturminne_01.jpg",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Far min, via Wikimedia Commons",
+    "attribution_url": "https://commons.wikimedia.org/wiki/File:Abbedeika_-_Elmholtveien_3_naturminne_01.jpg",
+    "status": "approved",
+    "width": 4000,
+    "height": 2252,
+    "taken_month": 8,
+    "taken_month_basis": "file date 2022-08-08"
+  },
+  "osl_009": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Ullern_Terrasse-%C3%85sbakken_naturminne.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Far min, via Wikimedia Commons",
+    "attribution_url": "https://commons.wikimedia.org/wiki/File:Ullern_Terrasse-%C3%85sbakken_naturminne.jpg",
+    "status": "approved",
+    "width": 2252,
+    "height": 3380,
+    "taken_month": 12,
+    "taken_month_basis": "file date 2023-12-25"
+  },
+  "osl_010": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Risbakken_22_naturminne_02.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Far min, via Wikimedia Commons",
+    "attribution_url": "https://commons.wikimedia.org/wiki/File:Risbakken_22_naturminne_02.jpg",
+    "status": "approved",
+    "width": 2201,
+    "height": 3375,
+    "taken_month": 12,
+    "taken_month_basis": "file date 2023-12-28"
+  },
+  "idr_001": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Villapalen_p%C3%A5_Letnes_1.jpg",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Orland, via Wikimedia Commons",
+    "attribution_url": "https://commons.wikimedia.org/wiki/File:Villapalen_p%C3%A5_Letnes_1.jpg",
+    "status": "approved",
+    "width": 1632,
+    "height": 1224,
+    "taken_month": 8,
+    "taken_month_basis": "file date 2016-08-21"
+  }
+}

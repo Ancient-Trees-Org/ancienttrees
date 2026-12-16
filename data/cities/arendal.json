@@ -1,0 +1,64 @@
+{
+  "city": "Arendal",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Arendal is a harbour town on the south coast of Norway. Old oaks are rare along this coast, because so many were felled for timber and ships. One survived at Natvig. It is called the Natvig Oak, and it is thought to be more than 400 years old. Generations of children have climbed it. It was healthy when it was last surveyed, in March 2021.",
+  "meta_description": "The Natvig Oak in Arendal is thought to be over 400 years old. Generations of children have climbed it.",
+  "hero_tree_id": "are_001",
+  "oldest_tree_id": "are_001",
+  "question_meta": "The Natvig Oak, thought to be more than 400 years old, is Arendal's most remarkable old tree.",
+  "question_answer": "The most remarkable old tree in Arendal is the Natvig Oak, thought to be more than 400 years old. It stands at Natvig, between a small-boat harbour and the houses.",
+  "question_context": "The oak was 5.5 metres around in that survey. Its trunk is only about three and a half metres high before the limbs begin, which is what made it such a good tree to climb. Mosses and lichens grow on the trunk and along the branches. On one side there is a small-boat harbour, and on the other there are houses. Old oaks are rare on this coast after centuries of timber trade and shipbuilding, so one that has simply been left to grow wide is worth a stop.\n\nGenerations of children in Natvig have climbed this oak, and some of its branches were cut long ago for their games. The trunk is short and the limbs are long, so the crown covers about 500 square metres, nearly two tennis courts. It is thought to be more than 400 years old. A critically endangered fungus lives on it, the oak bracket, known in Norwegian as tårekjuke.",
+  "faq": [
+    {
+      "q": "Why are old oaks rare around Arendal?",
+      "a": "The timber trade and shipbuilding used up most of the oak woods."
+    },
+    {
+      "q": "What lives on the Natvig Oak?",
+      "a": "Among other things tårekjuke, a fungus that is critically endangered in Norway."
+    }
+  ],
+  "trees": [
+    {
+      "id": "are_001",
+      "name": "The Natvig Oak",
+      "species": "Sessile Oak (Quercus petraea)",
+      "age_estimate": "thought to be over 400 years",
+      "age_min": 400,
+      "girth_cm": 550,
+      "location": {
+        "address": "Natvig, Arendal",
+        "latitude": 58.418408,
+        "longitude": 8.717653,
+        "neighbourhood": "Natvig"
+      },
+      "story": "Generations of children in Natvig have climbed this oak, and some of its branches were cut long ago for their games. The trunk is short and the limbs are long, so the crown covers about 500 square metres, nearly two tennis courts. It is thought to be more than 400 years old. A critically endangered fungus lives on it, the oak bracket, known in Norwegian as tårekjuke.",
+      "how_to_recognise": "You can recognise it by the short trunk and very long, heavy limbs, with moss and lichen on the bark. It stands between the small-boat harbour and the houses at Natvig.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=BN00123119",
+        "https://no.wikipedia.org/wiki/Natvigeika"
+      ],
+      "official_register": {
+        "name": "Naturbase, large old trees (hollow oaks) (BN00123119)",
+        "url": "https://faktaark.naturbase.no/?id=BN00123119"
+      },
+      "access": "Between a small-boat harbour and a residential area. Look from the road; the ground is privately owned.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "OpenStreetMap node",
+        "ref": "natural=tree, named Natvigeika",
+        "date": "2026-12-16"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Survey of 24 March 2021: vital, 5.5 m, not visibly hollow, Inonotus dryadeus (critically endangered) recorded; branches cut long ago in connection with play and climbing. Also called a hybrid (Quercus x rosacea). Commons photographs are CC BY-SA 3.0 only, so no photograph.",
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

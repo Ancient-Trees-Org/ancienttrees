@@ -1,0 +1,65 @@
+{
+  "city": "Kvinnherad",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Kvinnherad lies on both sides of the Hardangerfjord and takes in the island of Varaldsøy. In the woods on that island grow some very old yews, the biggest of them hollow enough to crawl into. She is called Barlinda, after barlind, the Norwegian word for yew. A marked walk of about an hour there and back leads to the tree from Glebakka. Her age has been guessed at 500 to 1,000 years.",
+  "meta_description": "Barlinda on the island of Varaldsøy, Kvinnherad, is a hollow yew 5.6 metres around, on a marked walk of about an hour.",
+  "hero_tree_id": "kvd_001",
+  "oldest_tree_id": "kvd_001",
+  "question_meta": "Barlinda, a hollow yew on the island of Varaldsøy, is Kvinnherad's most remarkable old tree, guessed at 500 to 1,000 years.",
+  "question_answer": "The most remarkable old tree in Kvinnherad is Barlinda, a yew on the island of Varaldsøy. It was 5.6 metres around in 2013, and in 1929 its age was guessed at 500 to 1,000 years. A marked walk from Glebakka takes about an hour there and back.",
+  "question_context": "The conservationists who described the yews in 1929 thought they might be the largest wild ones in all of northern Europe. Yew is an evergreen that grows very slowly, in the shade of other trees. Moss covers much of the bark here. When the register's people came back in June 2013 they found the trunk partly hollow, the crown a little thin and a number of dead branches, which is normal at this age. The second yew stands a little higher up the slope.\n\nYou can crawl inside this yew. It stands in the woods on the island of Varaldsøy, in the Hardangerfjord, and it was 5.6 metres around in 2013. When conservationists described it in 1929, they called the yews here the largest in Scandinavia and guessed at 500 to 1,000 years, because an old yew grows so slowly. A smaller protected yew, 3.1 metres around, stands less than 50 metres away.",
+  "faq": [
+    {
+      "q": "How long is the walk to Barlinda?",
+      "a": "About an hour there and back, on a marked path from Glebakka."
+    },
+    {
+      "q": "Can you go inside the tree?",
+      "a": "Yes, the trunk is hollow and you can crawl in. Go gently, the tree is very old."
+    }
+  ],
+  "trees": [
+    {
+      "id": "kvd_001",
+      "name": "Barlinda, the Yew of Varaldsøy",
+      "species": "European Yew (Taxus baccata)",
+      "age_estimate": "500 to 1,000 years",
+      "age_min": 500,
+      "age_max": 1000,
+      "girth_cm": 560,
+      "height_m": 11,
+      "location": {
+        "address": "Møkjedalen, Varaldsøy, Kvinnherad",
+        "latitude": 60.130353,
+        "longitude": 6.004615,
+        "neighbourhood": "Varaldsøy"
+      },
+      "story": "You can crawl inside this yew. It stands in the woods on the island of Varaldsøy, in the Hardangerfjord, and it was 5.6 metres around in 2013. When conservationists described it in 1929, they called the yews here the largest in Scandinavia and guessed at 500 to 1,000 years, because an old yew grows so slowly. A smaller protected yew, 3.1 metres around, stands less than 50 metres away.",
+      "how_to_recognise": "You can recognise it by the partly hollow trunk, 5.6 metres around, with moss on the bark. It stands in the wood above Møkjedalen, on the marked path from Glebakka.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=VV00002133",
+        "https://www.fjordnorway.com/en/see-and-do/the-old-yew-at-varaldsoy"
+      ],
+      "official_register": {
+        "name": "Norwegian nature monument, Naturbase (VV00002133)",
+        "url": "https://faktaark.naturbase.no/?id=VV00002133"
+      },
+      "access": "A marked walk from Glebakka, about an hour there and back. Varaldsøy is an island. Free.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "OpenStreetMap node",
+        "ref": "natural=tree, named Barlinda; the register centre is 10 m away",
+        "date": "2026-12-16"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Protected 7 February 1930 with a second yew. Measured 2013: 5.6 m and 3.1 m, both partly hollow with a rather thin crown and some dead branches. A third protected yew lower in Møkjedalen was nearly dead in 2013. The fjordnorway page gives 5.4 m as diameter, which must be girth. No open photograph found.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

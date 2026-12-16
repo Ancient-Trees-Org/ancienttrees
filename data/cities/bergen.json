@@ -1,0 +1,63 @@
+{
+  "city": "Bergen",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Bergen is Norway's second city, on the west coast. South of the lake Nesttunvatnet, at the edge of a garden, stands an oak that has been protected since 1967. It is called the Tveiterås Oak, it is four metres around, and it is in good health. It stands in a private garden, but you can see it well from the lane called Grønnegrend.",
+  "meta_description": "The Tveiterås Oak in Bergen has been protected since 1967. It is four metres around and stands beside a lane in Nesttun.",
+  "hero_tree_id": "bgo_001",
+  "oldest_tree_id": "bgo_001",
+  "question_meta": "The Tveiterås Oak, four metres around and protected since 1967, is the most remarkable old tree we know in Bergen.",
+  "question_answer": "The most remarkable old tree we know in Bergen is the Tveiterås Oak, four metres around and protected since 1967. It stands at the edge of a private garden on Grønnegrend, south of Nesttunvatnet, and you can see it from the lane.",
+  "question_context": "Norway protected a number of single trees in the twentieth century, and this is one of the later ones. The register does not say why this oak was chosen, only that it is large and old. It is a sound tree, with no hollow to be seen. A survey in 2013 listed the mosses and lichens on its bark. No source we know of gives its age. Dead branches are normal on an oak of this size, and because it stands in a garden, the larger ones are taken out.\n\nIn 2014 a hen of the woods was found on this oak, a frilly mushroom that was on Norway's red list at the time. The tree itself is four metres around and in good shape, with no hollow in sight. Its crown suggests that somebody cut it back when it was younger, but nobody is sure. It has been protected since 1967, and its dead branches are taken out regularly.",
+  "faq": [
+    {
+      "q": "Can you visit the Tveiterås Oak?",
+      "a": "Look from the lane. The tree stands at the edge of a private garden."
+    },
+    {
+      "q": "How old is it?",
+      "a": "No source we know of says."
+    }
+  ],
+  "trees": [
+    {
+      "id": "bgo_001",
+      "name": "The Tveiterås Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 400,
+      "location": {
+        "address": "Grønnegrend 1, Tveiterås, Bergen",
+        "latitude": 60.32702,
+        "longitude": 5.350149,
+        "neighbourhood": "Nesttun"
+      },
+      "story": "In 2014 a hen of the woods was found on this oak, a frilly mushroom that was on Norway's red list at the time. The tree itself is four metres around and in good shape, with no hollow in sight. Its crown suggests that somebody cut it back when it was younger, but nobody is sure. It has been protected since 1967, and its dead branches are taken out regularly.",
+      "how_to_recognise": "You can recognise it by the thick, sound trunk, four metres around, at the edge of a garden. It stands at the end of Grønnegrend, south of the lake Nesttunvatnet.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=VV00002183"
+      ],
+      "official_register": {
+        "name": "Norwegian nature monument, Naturbase (VV00002183)",
+        "url": "https://faktaark.naturbase.no/?id=VV00002183"
+      },
+      "access": "At the edge of a private garden. Look from the lane and do not enter. The pin is on the lane.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "VV00002183 centre 60.327012, 5.350056; the pin is moved 5 m to the lane",
+        "date": "2026-12-16"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Protected 2 January 1967. Girth 4 m, not visibly hollow, good condition (register text after the 2013 and 2014 visits). Grifola frondosa recorded 2014, vulnerable on the 2010 red list. No open photograph found.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

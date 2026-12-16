@@ -1,0 +1,64 @@
+{
+  "city": "Ullensvang",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Ullensvang lies around the inner arms of the Hardangerfjord. At Lote, near Utne, an oak that was once named the thickest tree in Norway stands right by the fjord road. Its name is Brureika, the bride's oak, because wedding parties used to stop and drink under it. The trunk has split in two, and straps and steel keep the halves together.",
+  "meta_description": "Brureika, the Bride's Oak near Utne in Ullensvang, measured 10.8 metres around in 2007. Wedding parties drank under it.",
+  "hero_tree_id": "uvg_001",
+  "oldest_tree_id": "uvg_001",
+  "question_meta": "Brureika, the Bride's Oak at Lote near Utne, is Ullensvang's most remarkable old tree. It measured 10.8 metres around in 2007.",
+  "question_answer": "The most remarkable old tree in Ullensvang is Brureika, the Bride's Oak, at Lote near Utne. It measured 10.8 metres around in 2007 and was named the thickest tree in Norway. It stands in a farmyard right beside Fjordavegen, so look from the road.",
+  "question_context": "The fjord road passes a few metres from the trunk, so you do not have to walk far. The tree stands in somebody's farmyard, which is why the roadside is the place to look from. Its crown was still described as lush in 2022, more than a century after it was protected. Nobody has put a reliable age on it, and with a hollow trunk that will probably stay so. The title of thickest tree in Norway was about the girth of the trunk, not the height.\n\nWedding parties coming from church by boat stepped ashore here and were given a drink under the oak before they went on. That is how it got its name, Brureika, the bride's oak. In 2007 it measured 10.8 metres around and was named the thickest tree in Norway. The trunk is hollow and has split in two. Since January 2014 nylon straps and steel have held the halves together.",
+  "faq": [
+    {
+      "q": "Why is it called the Bride's Oak?",
+      "a": "Wedding parties coming from church by boat landed here and were given a drink under the tree."
+    },
+    {
+      "q": "Can you walk up to it?",
+      "a": "It stands in a farmyard. You can see it well from the road, so please stay there."
+    }
+  ],
+  "trees": [
+    {
+      "id": "uvg_001",
+      "name": "Brureika, the Bride's Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 1080,
+      "location": {
+        "address": "Fjordavegen, Lote, near Utne, Ullensvang",
+        "latitude": 60.422811,
+        "longitude": 6.542825,
+        "neighbourhood": "Lote"
+      },
+      "story": "Wedding parties coming from church by boat stepped ashore here and were given a drink under the oak before they went on. That is how it got its name, Brureika, the bride's oak. In 2007 it measured 10.8 metres around and was named the thickest tree in Norway. The trunk is hollow and has split in two. Since January 2014 nylon straps and steel have held the halves together.",
+      "how_to_recognise": "You can recognise it by the very thick, hollow trunk, split in two and braced with straps and steel. It stands in a farmyard right beside Fjordavegen at Lote, near Utne.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=VV00002135",
+        "https://no.wikipedia.org/wiki/Brureika"
+      ],
+      "official_register": {
+        "name": "Norwegian nature monument, Naturbase (VV00002135)",
+        "url": "https://faktaark.naturbase.no/?id=VV00002135"
+      },
+      "access": "In a farmyard right beside the road. Look from the roadside and do not walk into the yard.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "OpenStreetMap node",
+        "ref": "natural=tree, named Brureika; 9 m from Fjordavegen",
+        "date": "2026-12-16"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Protected May 1920. Register photographs 19 January 2015; Norwegian Wikipedia describes a lush crown as of 2022. The 2007 title was by girth. Commons photographs are CC BY-SA 3.0 only, so no photograph.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

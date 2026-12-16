@@ -1,39 +1,222 @@
 {
- "country": "Norway",
- "note": "Famous trees Commons has a category for and we do not map. Found by scripts/famous_trees.py; each one already has photographs and usually coordinates, so the expensive half of a research pass is done. Not verified by us, not published.",
- "leads": [
-  {
-   "name": "Brureika",
-   "lat": null,
-   "lng": null,
-   "photos": [
-    "https://commons.wikimedia.org/wiki/File:Brureika_001.jpg",
-    "https://commons.wikimedia.org/wiki/File:Brureika_002.jpg",
-    "https://commons.wikimedia.org/wiki/File:Brureika_003.jpg"
-   ],
-   "status": "lead"
-  },
-  {
-   "name": "Mollestadeika",
-   "lat": null,
-   "lng": null,
-   "photos": [
-    "https://commons.wikimedia.org/wiki/File:Mollestadeika.jpg",
-    "https://commons.wikimedia.org/wiki/File:Mollestadeika2021.jpg",
-    "https://commons.wikimedia.org/wiki/File:MollestadeikaINFO.jpg"
-   ],
-   "status": "lead"
-  },
-  {
-   "name": "Tordenskioldeika",
-   "lat": null,
-   "lng": null,
-   "photos": [
-    "https://commons.wikimedia.org/wiki/File:Kj%C3%B8lhalstien.JPG",
-    "https://commons.wikimedia.org/wiki/File:Tordenskioldeika_(01).JPG",
-    "https://commons.wikimedia.org/wiki/File:Tordenskioldeika_(02).JPG"
-   ],
-   "status": "lead"
-  }
- ]
+  "country": "Norway",
+  "note": "Famous trees Commons has a category for and we do not map. Found by scripts/famous_trees.py; each one already has photographs and usually coordinates, so the expensive half of a research pass is done. Not verified by us, not published.",
+  "leads": [
+    {
+      "name": "Brureika",
+      "lat": null,
+      "lng": null,
+      "photos": [
+        "https://commons.wikimedia.org/wiki/File:Brureika_001.jpg",
+        "https://commons.wikimedia.org/wiki/File:Brureika_002.jpg",
+        "https://commons.wikimedia.org/wiki/File:Brureika_003.jpg"
+      ],
+      "status": "published",
+      "reason": "Published 2026-12-16."
+    },
+    {
+      "name": "Mollestadeika",
+      "lat": null,
+      "lng": null,
+      "photos": [
+        "https://commons.wikimedia.org/wiki/File:Mollestadeika.jpg",
+        "https://commons.wikimedia.org/wiki/File:Mollestadeika2021.jpg",
+        "https://commons.wikimedia.org/wiki/File:MollestadeikaINFO.jpg"
+      ],
+      "status": "published",
+      "reason": "Published 2026-12-16."
+    },
+    {
+      "name": "Tordenskioldeika",
+      "lat": null,
+      "lng": null,
+      "photos": [
+        "https://commons.wikimedia.org/wiki/File:Kj%C3%B8lhalstien.JPG",
+        "https://commons.wikimedia.org/wiki/File:Tordenskioldeika_(01).JPG",
+        "https://commons.wikimedia.org/wiki/File:Tordenskioldeika_(02).JPG"
+      ],
+      "status": "published",
+      "reason": "Published 2026-12-16."
+    },
+    {
+      "name": "Asbjørnsens eik, Nedre Fjeldstad",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "lat": 60.061769,
+      "lng": 11.05078,
+      "place": "Gjerdrum",
+      "status": "lead",
+      "reason": "About 600 years; folklorist Peter Christen Asbjørnsen was tutor at the farm 1836-37 and is said to have read and written under it (VV00002102, protected 1967). No open photograph, no evidence it lives after the 2012 information board, access to the grove unclear."
+    },
+    {
+      "name": "Bjønnafurua",
+      "species": "Scots Pine (Pinus sylvestris)",
+      "lat": 62.927934,
+      "lng": 9.639013,
+      "place": "Orkland, Druggudalen",
+      "status": "lead",
+      "reason": "Greatest measured stem volume of any pine in Norway, 12.3 m3 in 2014, 5.23 m girth, 15.7 m high (snl.no/furu). Forest pin from a hiking site only; the CC BY-SA 4.0 photographs are 600 px with people around the trunk."
+    },
+    {
+      "name": "Løvealmen, Hedrum",
+      "species": "Wych Elm (Ulmus glabra)",
+      "lat": 59.13303,
+      "lng": 10.048839,
+      "place": "Larvik",
+      "status": "blocked",
+      "reason": "DEAD. The register (VV00002110) says August 2025: the tree is dead, most likely of Dutch elm disease."
+    },
+    {
+      "name": "Ullebergeika",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "lat": 59.028661,
+      "lng": 9.979729,
+      "place": "Larvik",
+      "status": "blocked",
+      "reason": "Tore apart in autumn 2021; the 2022 inspection found a shell of about 2 m with one small living branch (VV00002112)."
+    },
+    {
+      "name": "Brevikeika",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "lat": null,
+      "lng": null,
+      "place": "Færder",
+      "status": "lead",
+      "reason": "Stems broke in 2018 and nothing later shows what is left."
+    },
+    {
+      "name": "Kysteika",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "lat": null,
+      "lng": null,
+      "place": "Færder",
+      "status": "lead",
+      "reason": "In a private garden; not shown to be visible from the road."
+    },
+    {
+      "name": "Gunnestadeika",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "lat": 59.594936,
+      "lng": 10.209964,
+      "place": "Holmestrand/Tønsberg area",
+      "status": "lead",
+      "reason": "Farmyard; not shown to be visible from the road."
+    },
+    {
+      "name": "Kurlandseika",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "lat": null,
+      "lng": null,
+      "place": "Kurland",
+      "status": "lead",
+      "reason": "Private farmyard, alive in August 2021."
+    },
+    {
+      "name": "Bølereika",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "lat": 59.9829,
+      "lng": 10.9643,
+      "place": "Nittedal",
+      "status": "lead",
+      "reason": "Bought for 25 daler in 1871 on condition that nobody may ever fell it. No evidence found that it is alive now."
+    },
+    {
+      "name": "Råde-eika",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "lat": null,
+      "lng": null,
+      "place": "Råde",
+      "status": "lead",
+      "reason": "No coordinates found."
+    },
+    {
+      "name": "Tanumeika",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "lat": null,
+      "lng": null,
+      "place": "Tanum",
+      "status": "blocked",
+      "reason": "Dead since 2025."
+    },
+    {
+      "name": "Hjelmeseteika",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "lat": null,
+      "lng": null,
+      "place": "Gloppen",
+      "status": "blocked",
+      "reason": "A dead trunk kept at a museum."
+    },
+    {
+      "name": "Lindhøy beech",
+      "species": "European Beech (Fagus sylvatica)",
+      "lat": null,
+      "lng": null,
+      "place": "Tønsberg area",
+      "status": "blocked",
+      "reason": "Felled in 2021."
+    },
+    {
+      "name": "Slindebirken",
+      "species": "Silver Birch (Betula pendula)",
+      "lat": null,
+      "lng": null,
+      "place": "Sogndal",
+      "status": "blocked",
+      "reason": "The famous birch of the painting blew down in 1874."
+    },
+    {
+      "name": "Kongebjørka",
+      "species": "Silver Birch (Betula pendula)",
+      "lat": null,
+      "lng": null,
+      "place": "Molde",
+      "status": "blocked",
+      "reason": "The tree standing now was planted in 1992, the replacement of a replacement."
+    },
+    {
+      "name": "Nyhaugen oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "lat": null,
+      "lng": null,
+      "place": "Bergen",
+      "status": "lead",
+      "reason": "About 250 cm around, in a garage yard."
+    },
+    {
+      "name": "Rolf E. Stenersens allé 48",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "lat": null,
+      "lng": null,
+      "place": "Oslo",
+      "status": "blocked",
+      "reason": "One of the registered trees is a stump."
+    },
+    {
+      "name": "Sole, Rieber Mohns vei lime avenue",
+      "species": "Lime (Tilia)",
+      "lat": null,
+      "lng": null,
+      "place": "Bergen",
+      "status": "blocked",
+      "reason": "An avenue, not one tree."
+    },
+    {
+      "name": "Møkjedalen yew, the third one",
+      "species": "European Yew (Taxus baccata)",
+      "lat": 60.130728,
+      "lng": 6.016267,
+      "place": "Kvinnherad",
+      "status": "blocked",
+      "reason": "Protected 1930, 4 m around, but in 2013 nearly dead with only a little green at the top (VV00002134)."
+    },
+    {
+      "name": "Bergen register rest: Nylundsveien cedar, Jacob Sæthres veg, Åstveitveien, Årvollåsen, Admiral Børresens vei, Gråbrødreveien",
+      "species": "various",
+      "lat": null,
+      "lng": null,
+      "place": "Norway",
+      "status": "lead",
+      "reason": "In the register, NOT researched in the 2026-12-16 run."
+    }
+  ]
 }

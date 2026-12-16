@@ -1,0 +1,332 @@
+{
+  "horten": {
+    "city": "Horten",
+    "country": "Norway",
+    "status": "needs_curation",
+    "intro": "Horten is a harbour town on the west side of the Oslofjord. Its oldest tree is an oak at Falkensten, in the north of the town, where a naval hero is said to have moored his ship. The oak is hollow, split in two and held up by steel beams, and it still comes into leaf. The bay beside it is named after the same man, Tordenskiold. You can walk to it and look at it for free.",
+    "meta_description": "Tordenskiold's Oak in Horten is said to be 800 to 1,000 years old. A naval hero is said to have moored his ship to it.",
+    "hero_tree_id": "htn_001",
+    "oldest_tree_id": "htn_001",
+    "question_meta": "Horten's oldest tree is Tordenskiold's Oak, put at 800 to 1,000 years. It stands at Falkensten, in the north of the town.",
+    "question_answer": "The oldest tree in Horten is Tordenskiold's Oak, which local sources put at 800 to 1,000 years. It stands inside a fence near Kjølhalstien, in the north of the town, and you can see it for free.",
+    "question_context": "In 1990 a national contest for the thickest oak gave this one 10.24 metres. When all the protected trees in the county were checked in the summer of 2022, the inspector found it in poor condition and noted that it needs care, but there were leaves on it. Nobody can date a hollow trunk exactly, so the 800 to 1,000 years remains an estimate. It was protected by law in December 1921, when it was much stronger.\n\nNorway's naval hero Tordenskiold is said to have tied his ship to this oak some 300 years ago, when he careened her in the bay to work on the hull. The bay now carries his name. The trunk is hollow and has split in two, right down to the ground. Steel beams hold up what is left of the crown. In 1993 there was a plan to take the tree down, and Horten would not have it.",
+    "faq": [
+      {
+        "q": "Why is it called Tordenskiold's Oak?",
+        "a": "Peter Wessel Tordenskiold, a naval hero of the early 1700s, is said to have moored his ship to it while she was careened in the bay."
+      },
+      {
+        "q": "Can you visit it?",
+        "a": "Yes. You can look at it for free from outside the fence, near Kjølhalstien."
+      }
+    ]
+  },
+  "birkenes": {
+    "city": "Birkenes",
+    "country": "Norway",
+    "status": "needs_curation",
+    "intro": "Birkenes lies inland from Lillesand, in the south of Norway. At the farm of Vestre Mollestad stands one of the thickest oaks in the country, once fed with beer at Christmas. The trunk is hollow and more than ten metres around, and tradition gives it a thousand years. An information board stands beside it, put there for the people who come to look.",
+    "meta_description": "The Mollestad Oak in Birkenes is more than ten metres around and hollow. Tradition makes it a thousand years old.",
+    "hero_tree_id": "bkn_001",
+    "oldest_tree_id": "bkn_001",
+    "question_meta": "The Mollestad Oak is Birkenes' most remarkable tree, more than ten metres around and about a thousand years old by tradition.",
+    "question_answer": "The most remarkable old tree in Birkenes is the Mollestad Oak, more than ten metres around and hollow. Tradition puts it at about a thousand years, though at least one expert doubts it. It stands at Vestre Mollestad, with an information board beside it.",
+    "question_context": "How thick you make it depends on where you hold the tape. At half a metre above the ground it comes to 11.25 metres. In 1990 it was measured at 9.65 metres for a national contest. In recent years the tree has shown signs of giving up, so do not expect a full green crown. Look for the old trunk itself, and for the stumps where the great limbs used to be. The shipyard in Lillesand got its timber between about 1844 and 1875.\n\nAt Christmas this oak was given beer, because spirits were thought to live in it. It takes seven adults to reach around the trunk, which is hollow inside. It once had ten great limbs. In the 1800s three were sold as ship's timber to a yard in Lillesand, and another blew down in 1942. Tradition makes it a thousand years old. At least one expert doubts that.",
+    "faq": [
+      {
+        "q": "How thick is the Mollestad Oak?",
+        "a": "It measured 10.3 metres around at chest height in figures from 2007."
+      },
+      {
+        "q": "How old is it?",
+        "a": "Nobody knows. Tradition says a thousand years, and at least one expert thinks that is too much."
+      }
+    ]
+  },
+  "ullensvang": {
+    "city": "Ullensvang",
+    "country": "Norway",
+    "status": "needs_curation",
+    "intro": "Ullensvang lies around the inner arms of the Hardangerfjord. At Lote, near Utne, an oak that was once named the thickest tree in Norway stands right by the fjord road. Its name is Brureika, the bride's oak, because wedding parties used to stop and drink under it. The trunk has split in two, and straps and steel keep the halves together.",
+    "meta_description": "Brureika, the Bride's Oak near Utne in Ullensvang, measured 10.8 metres around in 2007. Wedding parties drank under it.",
+    "hero_tree_id": "uvg_001",
+    "oldest_tree_id": "uvg_001",
+    "question_meta": "Brureika, the Bride's Oak at Lote near Utne, is Ullensvang's most remarkable old tree. It measured 10.8 metres around in 2007.",
+    "question_answer": "The most remarkable old tree in Ullensvang is Brureika, the Bride's Oak, at Lote near Utne. It measured 10.8 metres around in 2007 and was named the thickest tree in Norway. It stands in a farmyard right beside Fjordavegen, so look from the road.",
+    "question_context": "The fjord road passes a few metres from the trunk, so you do not have to walk far. The tree stands in somebody's farmyard, which is why the roadside is the place to look from. Its crown was still described as lush in 2022, more than a century after it was protected. Nobody has put a reliable age on it, and with a hollow trunk that will probably stay so. The title of thickest tree in Norway was about the girth of the trunk, not the height.\n\nWedding parties coming from church by boat stepped ashore here and were given a drink under the oak before they went on. That is how it got its name, Brureika, the bride's oak. In 2007 it measured 10.8 metres around and was named the thickest tree in Norway. The trunk is hollow and has split in two. Since January 2014 nylon straps and steel have held the halves together.",
+    "faq": [
+      {
+        "q": "Why is it called the Bride's Oak?",
+        "a": "Wedding parties coming from church by boat landed here and were given a drink under the tree."
+      },
+      {
+        "q": "Can you walk up to it?",
+        "a": "It stands in a farmyard. You can see it well from the road, so please stay there."
+      }
+    ]
+  },
+  "kvinnherad": {
+    "city": "Kvinnherad",
+    "country": "Norway",
+    "status": "needs_curation",
+    "intro": "Kvinnherad lies on both sides of the Hardangerfjord and takes in the island of Varaldsøy. In the woods on that island grow some very old yews, the biggest of them hollow enough to crawl into. She is called Barlinda, after barlind, the Norwegian word for yew. A marked walk of about an hour there and back leads to the tree from Glebakka. Her age has been guessed at 500 to 1,000 years.",
+    "meta_description": "Barlinda on the island of Varaldsøy, Kvinnherad, is a hollow yew 5.6 metres around, on a marked walk of about an hour.",
+    "hero_tree_id": "kvd_001",
+    "oldest_tree_id": "kvd_001",
+    "question_meta": "Barlinda, a hollow yew on the island of Varaldsøy, is Kvinnherad's most remarkable old tree, guessed at 500 to 1,000 years.",
+    "question_answer": "The most remarkable old tree in Kvinnherad is Barlinda, a yew on the island of Varaldsøy. It was 5.6 metres around in 2013, and in 1929 its age was guessed at 500 to 1,000 years. A marked walk from Glebakka takes about an hour there and back.",
+    "question_context": "The conservationists who described the yews in 1929 thought they might be the largest wild ones in all of northern Europe. Yew is an evergreen that grows very slowly, in the shade of other trees. Moss covers much of the bark here. When the register's people came back in June 2013 they found the trunk partly hollow, the crown a little thin and a number of dead branches, which is normal at this age. The second yew stands a little higher up the slope.\n\nYou can crawl inside this yew. It stands in the woods on the island of Varaldsøy, in the Hardangerfjord, and it was 5.6 metres around in 2013. When conservationists described it in 1929, they called the yews here the largest in Scandinavia and guessed at 500 to 1,000 years, because an old yew grows so slowly. A smaller protected yew, 3.1 metres around, stands less than 50 metres away.",
+    "faq": [
+      {
+        "q": "How long is the walk to Barlinda?",
+        "a": "About an hour there and back, on a marked path from Glebakka."
+      },
+      {
+        "q": "Can you go inside the tree?",
+        "a": "Yes, the trunk is hollow and you can crawl in. Go gently, the tree is very old."
+      }
+    ]
+  },
+  "bygland": {
+    "city": "Bygland",
+    "country": "Norway",
+    "status": "needs_curation",
+    "intro": "Bygland lies in the valley of Setesdal, in the south of Norway. In Grendi an ancient oak leans beside road 9, with room for twenty-one children in its hollow trunk. People brought it food and beer, because a spirit was thought to live in it. Its age is put at anything from 600 to 1,000 years, and chains hold the trunk together. It is free to look at.",
+    "meta_description": "The Lande Oak in Grendi, Bygland, is 7.6 metres around and hollow. In 1931 twenty-one children stood inside it at once.",
+    "hero_tree_id": "bgl_001",
+    "oldest_tree_id": "bgl_001",
+    "question_meta": "The Lande Oak in Grendi is Bygland's most remarkable old tree, with estimates from 600 to 1,000 years.",
+    "question_answer": "The most remarkable old tree in Bygland is the Lande Oak in Grendi, with age estimates from 600 to 1,000 years. It stands beside road 9, about 100 metres south of Årdal church, and you can see it for free.",
+    "question_context": "In the valley the tree is known as Landeeika or Landeeiki, and it has long been a landmark. An old postcard shows a girl in the local costume in front of a trunk many times her width. A survey in October 2018 found the crown fairly vital, above a hollow trunk held by chains. One book on the forests of Agder says the tree was hurt badly when the lake, Byglandsfjord, was regulated. It is still standing, right beside the road through the valley, and passing drivers can stop for it.\n\nIn 1931, twenty-one visiting children stood inside this oak, all at the same time. People once brought it food and beer at feasts, because a spirit lived in it. The trunk is hollow, it leans, and chains hold it. It measured 7.6 metres around in 2018. Nobody can count the rings of a hollow tree, so the guesses about its age run from 600 to 1,000 years.",
+    "faq": [
+      {
+        "q": "Where is the Lande Oak?",
+        "a": "Beside road 9 in Grendi, about 100 metres south of Årdal church."
+      },
+      {
+        "q": "Why is its age so uncertain?",
+        "a": "The trunk is hollow, so there are no rings left to count."
+      }
+    ]
+  },
+  "raelingen": {
+    "city": "Rælingen",
+    "country": "Norway",
+    "status": "needs_curation",
+    "intro": "Rælingen lies just east of Oslo. Beside road 120 stands an oak that has given its name to the bus stop next to it. It is called Hektnereika, and its sign says it is about 700 years old. The trunk is broken and one great limb rests on the ground. You can see it for free from the road, close to the capital.",
+    "meta_description": "The Hektner Oak in Rælingen, about 700 years old by its sign, stands beside road 120 at the bus stop named after it.",
+    "hero_tree_id": "rgn_001",
+    "oldest_tree_id": "rgn_001",
+    "question_meta": "The Hektner Oak, about 700 years old by its sign, is Rælingen's most remarkable old tree. It stands beside road 120.",
+    "question_answer": "The most remarkable old tree in Rælingen is the Hektner Oak, about 700 years old according to its sign. It stands beside road 120, at the bus stop Hektnereika, and you can see it for free.",
+    "question_context": "The oak has been protected since November 1964. It is in poor shape, the register lists it as threatened, and the municipality's board says it is dying. So this is one to see sooner rather than later. It stands alone in a farmed field with the road on one side, which makes it easy to find and easy to photograph. The field is in use, so look from the verge rather than walking through the crop. The bus stops right there.\n\nEarly in the 1900s somebody built a summerhouse in this oak. A smallholding called Egelund stood beside it, and the roots drank from its well. The sign puts the tree at about 700 years, so it may have been young when the Black Death came. The municipality's own board calls it dying, and one great limb already rests on the ground. The bus stop next to it is named after it.",
+    "faq": [
+      {
+        "q": "How do I get to the Hektner Oak?",
+        "a": "By bus. The stop Hektnereika on road 120 is right beside it."
+      },
+      {
+        "q": "Is the tree still alive?",
+        "a": "It is in poor shape. The municipality's board calls it dying, but it has kept putting out leaves."
+      }
+    ]
+  },
+  "krodsherad": {
+    "city": "Krødsherad",
+    "country": "Norway",
+    "status": "needs_curation",
+    "intro": "Krødsherad lies along the lake Krøderen, north-west of Oslo. Its best-known tree is an oak at the old vicarage, the subject of a poem from 1855. The poem is Den gamle Mester, the old master, by Jørgen Moe, and the oak took its name from it. It has been protected since 1914. There is a lawn around it, with benches and an information board, and it is free to visit.",
+    "meta_description": "The Old Master, an oak at the old vicarage in Krødsherad, has a poem from 1855 and a concrete filling from 1926.",
+    "hero_tree_id": "krh_001",
+    "oldest_tree_id": "krh_001",
+    "question_meta": "The Old Master, an oak at the old vicarage, is Krødsherad's most remarkable tree. It is 6.6 metres around.",
+    "question_answer": "The most remarkable old tree in Krødsherad is the Old Master, an oak at the old vicarage south of Noresund. It is 6.6 metres around and was protected in 1914. It is signposted, with benches and an information board, and it is free to visit.",
+    "question_context": "The oak stands south of Noresund, signposted from the main road. It was one of the first trees in Norway to be protected by law, in December 1914. The trunk is 6.6 metres around. The stone and concrete have been inside it for a century now, and the tree has lived with them. Nobody we know of has dated it, and the filling does not make that easier. The benches on the lawn are a good place to read the poem, if you can manage some Norwegian.\n\nFew trees have both a poem and a concrete filling. The poet Jørgen Moe wrote Den gamle Mester, the old master, about this oak in 1855. In 1914 it was protected by law, the first victory of what became Norway's nature conservation society. In 1926 its hollow trunk was cleared out and filled with stone and concrete. A survey in 2014 still called it vital.",
+    "faq": [
+      {
+        "q": "Who wrote the poem about it?",
+        "a": "The poet Jørgen Moe, in 1855. The poem is called Den gamle Mester."
+      },
+      {
+        "q": "Why is there concrete inside it?",
+        "a": "In 1926 the hollow trunk was cleared out and filled with stone and concrete to support it."
+      }
+    ]
+  },
+  "larvik": {
+    "city": "Larvik",
+    "country": "Norway",
+    "status": "needs_curation",
+    "intro": "Larvik is a coastal town in Vestfold, south-west of Oslo. The county's first protected tree stands in the village of Kjose, at the very edge of the road. It is called the Kjose Oak, and it is thought to be just under 500 years old. Cars pass half a metre from the trunk. An inspector found it in good health in 2022. You can see it for free.",
+    "meta_description": "The Kjose Oak near Larvik, just under 500 years old, was the first protected nature in Vestfold, in March 1917.",
+    "hero_tree_id": "lvk_001",
+    "oldest_tree_id": "lvk_001",
+    "question_meta": "The Kjose Oak, just under 500 years old, is Larvik's most remarkable old tree. It stands beside Kjoseveien.",
+    "question_answer": "The most remarkable old tree in Larvik is the Kjose Oak, thought to be just under 500 years old. It stands beside Kjoseveien at Kroken, in the village of Kjose, and you can see it for free.",
+    "question_context": "The oak is about 20 metres high, and its crown is 19 metres across. It was looked at in the summer of 2022, when all 32 protected trees in the county were checked. Others did worse. The Ulleberg Oak, also near Larvik, tore apart in the autumn of 2021, and the great elm at Løve was found dead in August 2025. The Kjose Oak is the one to go and see. There is no pavement beside it, so mind the traffic.\n\nCars pass half a metre from this oak. In March 1917 it became the first piece of protected nature in Vestfold, and it is thought to be just under 500 years old. A hollow runs from the top of the trunk, probably all the way to the ground, so a strong wind can make it twist. An inspector who came in 2022 found it full of leaf and growing well for its age.",
+    "faq": [
+      {
+        "q": "Where is the Kjose Oak?",
+        "a": "At Kroken in Kjose, right beside Kjoseveien."
+      },
+      {
+        "q": "Is it hollow?",
+        "a": "Yes. The hollow runs from the top of the trunk, probably down to the ground."
+      }
+    ]
+  },
+  "faerder": {
+    "city": "Færder",
+    "country": "Norway",
+    "status": "needs_curation",
+    "intro": "Færder is a municipality of islands south of Tønsberg, on the west side of the Oslofjord. On Nøtterøy, the largest of them, you can see two protected oaks, one right beside a lane and one in a garden. The Skjerpe Oak is hollow and five metres around, and you can touch it from the road. The Torød Oak is a little thicker and has a crown 29 metres across. Both have been protected by law for more than sixty years.",
+    "meta_description": "Two protected oaks on Nøtterøy in Færder: the wide Torød Oak, and the hollow Skjerpe Oak right beside its lane.",
+    "hero_tree_id": "fdr_002",
+    "oldest_tree_id": "fdr_002",
+    "question_meta": "The Torød Oak on Nøtterøy, 5.5 metres around with a crown of 29 metres, is Færder's most remarkable old tree.",
+    "question_answer": "The most remarkable old tree in Færder is the Torød Oak on Nøtterøy, 5.5 metres around in 2011, with a crown 29 metres across. No source gives its age. It stands in a private garden, in view of the road.",
+    "question_context": "The Torød Oak was protected in June 1964. When it was measured in 1984 it was 24 metres high and 4.8 metres around, and by 2011 the trunk had grown to 5.5 metres. Lightning probably hit it around 2012. An inspector who came in 2022 still called it a fine tree with a wide crown, and vital.\n\nThe Skjerpe Oak has been protected since July 1956. It stands right beside Småvikveien, at the edge of the wood, and you can see it up close. It was protected together with a linden, which has since blown down. The oak is 23 metres high and hollow at the foot, where its wood turns slowly to mould and feeds hundreds of kinds of insects.\n\nBoth oaks are on the island of Nøtterøy, so you can see them on the same day. If you only have time for one, the Skjerpe Oak is the one you can walk up to. The Torød Oak you see from the road, because it stands in somebody's garden.",
+    "faq": [
+      {
+        "q": "Which oak can I walk up to?",
+        "a": "The Skjerpe Oak, right beside Småvikveien. The Torød Oak is in a private garden, so look from the road."
+      },
+      {
+        "q": "How old are they?",
+        "a": "No source we know of gives an age for either tree."
+      }
+    ]
+  },
+  "grimstad": {
+    "city": "Grimstad",
+    "country": "Norway",
+    "status": "needs_curation",
+    "intro": "Grimstad is a small town on the south coast of Norway. In the park at Dømmesmoen stands a hollow oak with a story about a master thief. The thief was Gjest Bårdsen, who is said to have hidden inside it from the sheriff. The oak has also survived a heavy snowfall and a fire. It is put at 300 to 500 years, and you can visit it for free.",
+    "meta_description": "The Dømmesmoen Oak in Grimstad is hollow and 300 to 500 years old. A master thief is said to have hidden inside.",
+    "hero_tree_id": "gri_001",
+    "oldest_tree_id": "gri_001",
+    "question_meta": "The Dømmesmoen Oak, 300 to 500 years old, is Grimstad's most remarkable old tree. It stands in Dømmesmoen park.",
+    "question_answer": "The most remarkable old tree in Grimstad is the Dømmesmoen Oak, put at 300 to 500 years. It stands above the pond in Dømmesmoen park, with footpaths around it, and it is free to visit.",
+    "question_context": "A survey in 2012 gave the trunk about six metres around, and another source says 7.2 metres, with a height of 21 metres. The oak is probably a natural cross between Norway's two native oaks, the pedunculate and the sessile. The hollow was made by a fungus called chicken of the woods, which eats the old wood in the middle and leaves the living outside alone. That is why a tree can be empty and green at the same time. Footpaths run around it, above the pond.\n\nA master thief is said to have hidden inside this oak while the sheriff looked for him. He was Gjest Bårdsen, and the trunk is hollow enough to believe it. The tree has had worse visitors. Heavy snow broke several of its biggest limbs in March 1985, and around 2000 a New Year's rocket set it on fire. It still comes into full leaf.",
+    "faq": [
+      {
+        "q": "Who was Gjest Bårdsen?",
+        "a": "A famous Norwegian thief. The story goes that he escaped the sheriff by hiding inside this oak."
+      },
+      {
+        "q": "Is it free to visit?",
+        "a": "Yes. The oak stands in a park with footpaths around it."
+      }
+    ]
+  },
+  "arendal": {
+    "city": "Arendal",
+    "country": "Norway",
+    "status": "needs_curation",
+    "intro": "Arendal is a harbour town on the south coast of Norway. Old oaks are rare along this coast, because so many were felled for timber and ships. One survived at Natvig. It is called the Natvig Oak, and it is thought to be more than 400 years old. Generations of children have climbed it. It was healthy when it was last surveyed, in March 2021.",
+    "meta_description": "The Natvig Oak in Arendal is thought to be over 400 years old. Generations of children have climbed it.",
+    "hero_tree_id": "are_001",
+    "oldest_tree_id": "are_001",
+    "question_meta": "The Natvig Oak, thought to be more than 400 years old, is Arendal's most remarkable old tree.",
+    "question_answer": "The most remarkable old tree in Arendal is the Natvig Oak, thought to be more than 400 years old. It stands at Natvig, between a small-boat harbour and the houses.",
+    "question_context": "The oak was 5.5 metres around in that survey. Its trunk is only about three and a half metres high before the limbs begin, which is what made it such a good tree to climb. Mosses and lichens grow on the trunk and along the branches. On one side there is a small-boat harbour, and on the other there are houses. Old oaks are rare on this coast after centuries of timber trade and shipbuilding, so one that has simply been left to grow wide is worth a stop.\n\nGenerations of children in Natvig have climbed this oak, and some of its branches were cut long ago for their games. The trunk is short and the limbs are long, so the crown covers about 500 square metres, nearly two tennis courts. It is thought to be more than 400 years old. A critically endangered fungus lives on it, the oak bracket, known in Norwegian as tårekjuke.",
+    "faq": [
+      {
+        "q": "Why are old oaks rare around Arendal?",
+        "a": "The timber trade and shipbuilding used up most of the oak woods."
+      },
+      {
+        "q": "What lives on the Natvig Oak?",
+        "a": "Among other things tårekjuke, a fungus that is critically endangered in Norway."
+      }
+    ]
+  },
+  "sogndal": {
+    "city": "Sogndal",
+    "country": "Norway",
+    "status": "needs_curation",
+    "intro": "Sogndal lies on the north side of the Sognefjord and includes the village of Leikanger. Right beside the main road there stands one of the biggest oaks in Norway. It is called Skrivareiki, after the magistrate's house it stands beside. It is 5.45 metres around and healthy, and said to have been planted around 1750. You can see it for free.",
+    "meta_description": "Skrivareiki in Leikanger, Sogndal, is one of the biggest oaks in Norway: 5.45 metres around, over 25 metres high.",
+    "hero_tree_id": "sog_001",
+    "oldest_tree_id": "sog_001",
+    "question_meta": "Skrivareiki, the Magistrate's Oak in Leikanger, is Sogndal's most remarkable old tree, 5.45 metres around.",
+    "question_answer": "The most remarkable old tree in Sogndal is Skrivareiki, the Magistrate's Oak, in Leikanger. It is 5.45 metres around and more than 25 metres high. It stands on a lawn right beside the main road, and you can see it for free.",
+    "question_context": "In 1985 the municipality of Leikanger, which is now part of Sogndal, was given a prize for looking after this oak. It is more than 25 metres high. There was hardly a dead branch on it when it was surveyed. The branch tips over the road have been cut back a few times, and some of the lower branches were taken off over the years. Apart from that it has been left alone, and the surveyor advised keeping it that way.\n\nThe surveyor who measured this oak expects it to stand for centuries yet. It is 5.45 metres around, one of the biggest oaks in Norway, and shows no hollow at all. A steel cable holds up the heaviest branch, the one that reaches towards the old magistrate's house. The oak takes its name from that house. It is said to have been planted in the mid 1700s, but nobody has found the proof.",
+    "faq": [
+      {
+        "q": "How old is Skrivareiki?",
+        "a": "It is said to have been planted around 1750, but no sure source has been found."
+      },
+      {
+        "q": "Where is it?",
+        "a": "At Skrivargarden in Leikanger, right beside the main road."
+      }
+    ]
+  },
+  "frogn": {
+    "city": "Frogn",
+    "country": "Norway",
+    "status": "needs_curation",
+    "intro": "Frogn lies on the east side of the Oslofjord, south of Oslo, with Drøbak as its main town. One of its oaks has been protected since 1928 and now stands on a green between the roads. People call it Sogstieika, and the green has the same name. The oak has not one trunk but a whole bundle of stems. You can walk up to it for free.",
+    "meta_description": "The Sogsti Oak in Frogn has been protected since 1928. It stands on its own patch of green beside Sogstiveien.",
+    "hero_tree_id": "frg_001",
+    "oldest_tree_id": "frg_001",
+    "question_meta": "The Sogsti Oak, protected since 1928, is the most remarkable old tree we know in Frogn.",
+    "question_answer": "The most remarkable old tree we know in Frogn is the Sogsti Oak, protected since 10 February 1928. It stands on a patch of grass where Sogstiveien meets Bjerkeveien, and you can see it for free. No source gives its age.",
+    "question_context": "The official register calls it Nordre Sogsti naturminne, after the place. A naturminne is a nature monument, usually a single tree that is protected by law. About two hundred of them are left in Norway, and the current law no longer makes new ones. This one is from the early years. The register gives no girth, no height and no age for it, only the date and the name. If you go and see it, you can easily measure it yourself. The green is open, and the road passes a few metres away. In spring the new leaves are a light yellow green. You see the bundle of stems best before the crown has filled in, when the whole shape is still open.\n\nThis oak looks like several trees at once. A bundle of stems rises from a single foot and spreads into one crown. It has been protected by law since 10 February 1928, and it stands on a small patch of grass between the roads. The patch is called Sogstieika, after the tree.",
+    "faq": [
+      {
+        "q": "How old is the Sogsti Oak?",
+        "a": "No source we know of says. It was already worth protecting in 1928."
+      },
+      {
+        "q": "Is it free to visit?",
+        "a": "Yes. It stands on a public green beside the road."
+      }
+    ]
+  },
+  "inderoy": {
+    "city": "Inderøy",
+    "country": "Norway",
+    "status": "needs_curation",
+    "intro": "Inderøy lies on the inner Trondheimsfjord, in the middle of Norway. At Letnes a wild apple tree lies where a storm put it in 1992, and goes on growing. New shoots grow from the fallen trunks and from the ground around them. While it stood, it was the northernmost wild apple in the world with the shape of a tree. It has been protected since 1924, and a path leads to it.",
+    "meta_description": "The Wild Apple of Letnes in Inderøy blew over in 1992 and kept growing. It has been protected since 1924.",
+    "hero_tree_id": "idr_001",
+    "oldest_tree_id": "idr_001",
+    "question_meta": "The Wild Apple of Letnes is Inderøy's most remarkable tree. It fell in a storm in 1992 and is still growing.",
+    "question_answer": "The most remarkable old tree in Inderøy is the Wild Apple of Letnes, which fell in a storm in 1992 and is still growing. A path along the fields at Letnes leads to it, with an information board, and it is free to visit.",
+    "question_context": "While it stood, the tree tended to flower every other year, and in May 1989 it was covered in blossom. What is left of the base is a stump of just over two metres, 2.03 metres around at the foot. The wild apple is the crab apple, with small, sour fruit. Elsewhere in the north it grows as a bush. One or more of the new shoots may well grow into a good-sized tree here. The path to it runs along the fields.\n\nThis apple tree fell over in 1992 and kept growing. Until that storm it stood about ten metres high, the northernmost wild apple in the world with the shape of a tree. Now its three great trunks lie spread out in the grass, covered in moss. New shoots rise from them and from the ground around. A deed of 1890 already mentions the tree, and it has been protected since 1924.",
+    "faq": [
+      {
+        "q": "How old is the apple tree?",
+        "a": "Nobody knows. It is mentioned in a property deed of 1890."
+      },
+      {
+        "q": "Is it the same species as a garden apple?",
+        "a": "No. It is the wild crab apple, Malus sylvestris, with small, sour fruit."
+      }
+    ]
+  },
+  "bergen": {
+    "city": "Bergen",
+    "country": "Norway",
+    "status": "needs_curation",
+    "intro": "Bergen is Norway's second city, on the west coast. South of the lake Nesttunvatnet, at the edge of a garden, stands an oak that has been protected since 1967. It is called the Tveiterås Oak, it is four metres around, and it is in good health. It stands in a private garden, but you can see it well from the lane called Grønnegrend.",
+    "meta_description": "The Tveiterås Oak in Bergen has been protected since 1967. It is four metres around and stands beside a lane in Nesttun.",
+    "hero_tree_id": "bgo_001",
+    "oldest_tree_id": "bgo_001",
+    "question_meta": "The Tveiterås Oak, four metres around and protected since 1967, is the most remarkable old tree we know in Bergen.",
+    "question_answer": "The most remarkable old tree we know in Bergen is the Tveiterås Oak, four metres around and protected since 1967. It stands at the edge of a private garden on Grønnegrend, south of Nesttunvatnet, and you can see it from the lane.",
+    "question_context": "Norway protected a number of single trees in the twentieth century, and this is one of the later ones. The register does not say why this oak was chosen, only that it is large and old. It is a sound tree, with no hollow to be seen. A survey in 2013 listed the mosses and lichens on its bark. No source we know of gives its age. Dead branches are normal on an oak of this size, and because it stands in a garden, the larger ones are taken out.\n\nIn 2014 a hen of the woods was found on this oak, a frilly mushroom that was on Norway's red list at the time. The tree itself is four metres around and in good shape, with no hollow in sight. Its crown suggests that somebody cut it back when it was younger, but nobody is sure. It has been protected since 1967, and its dead branches are taken out regularly.",
+    "faq": [
+      {
+        "q": "Can you visit the Tveiterås Oak?",
+        "a": "Look from the lane. The tree stands at the edge of a private garden."
+      },
+      {
+        "q": "How old is it?",
+        "a": "No source we know of says."
+      }
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "city": "Krødsherad",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Krødsherad lies along the lake Krøderen, north-west of Oslo. Its best-known tree is an oak at the old vicarage, the subject of a poem from 1855. The poem is Den gamle Mester, the old master, by Jørgen Moe, and the oak took its name from it. It has been protected since 1914. There is a lawn around it, with benches and an information board, and it is free to visit.",
+  "meta_description": "The Old Master, an oak at the old vicarage in Krødsherad, has a poem from 1855 and a concrete filling from 1926.",
+  "hero_tree_id": "krh_001",
+  "oldest_tree_id": "krh_001",
+  "question_meta": "The Old Master, an oak at the old vicarage, is Krødsherad's most remarkable tree. It is 6.6 metres around.",
+  "question_answer": "The most remarkable old tree in Krødsherad is the Old Master, an oak at the old vicarage south of Noresund. It is 6.6 metres around and was protected in 1914. It is signposted, with benches and an information board, and it is free to visit.",
+  "question_context": "The oak stands south of Noresund, signposted from the main road. It was one of the first trees in Norway to be protected by law, in December 1914. The trunk is 6.6 metres around. The stone and concrete have been inside it for a century now, and the tree has lived with them. Nobody we know of has dated it, and the filling does not make that easier. The benches on the lawn are a good place to read the poem, if you can manage some Norwegian.\n\nFew trees have both a poem and a concrete filling. The poet Jørgen Moe wrote Den gamle Mester, the old master, about this oak in 1855. In 1914 it was protected by law, the first victory of what became Norway's nature conservation society. In 1926 its hollow trunk was cleared out and filled with stone and concrete. A survey in 2014 still called it vital.",
+  "faq": [
+    {
+      "q": "Who wrote the poem about it?",
+      "a": "The poet Jørgen Moe, in 1855. The poem is called Den gamle Mester."
+    },
+    {
+      "q": "Why is there concrete inside it?",
+      "a": "In 1926 the hollow trunk was cleared out and filled with stone and concrete to support it."
+    }
+  ],
+  "trees": [
+    {
+      "id": "krh_001",
+      "name": "The Old Master",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 660,
+      "location": {
+        "address": "Krødsherad prestegård, south of Noresund, Krødsherad",
+        "latitude": 60.169928,
+        "longitude": 9.645465,
+        "neighbourhood": "Krødsherad prestegård"
+      },
+      "story": "Few trees have both a poem and a concrete filling. The poet Jørgen Moe wrote Den gamle Mester, the old master, about this oak in 1855. In 1914 it was protected by law, the first victory of what became Norway's nature conservation society. In 1926 its hollow trunk was cleared out and filled with stone and concrete. A survey in 2014 still called it vital.",
+      "how_to_recognise": "You can recognise it by the thick old trunk, 6.6 metres around, on a lawn with benches and an information board. It stands at Krødsherad prestegård, signposted from the main road.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=VV00002020",
+        "https://faktaark.naturbase.no/?id=BN00076902",
+        "https://no.wikipedia.org/wiki/Den_gamle_Mester"
+      ],
+      "official_register": {
+        "name": "Norwegian nature monument, Naturbase (VV00002020)",
+        "url": "https://faktaark.naturbase.no/?id=VV00002020"
+      },
+      "access": "Signposted, on a lawn with benches by the old vicarage. Free.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "OpenStreetMap node",
+        "ref": "natural=tree, named; matches a geotagged photograph",
+        "date": "2026-12-16"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Protected 3 December 1914. Girth 660 cm and vital in the 2014 survey. Norwegian name Den gamle mester. The only Commons photograph is CC BY-SA 3.0, so no photograph.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "city": "Birkenes",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Birkenes lies inland from Lillesand, in the south of Norway. At the farm of Vestre Mollestad stands one of the thickest oaks in the country, once fed with beer at Christmas. The trunk is hollow and more than ten metres around, and tradition gives it a thousand years. An information board stands beside it, put there for the people who come to look.",
+  "meta_description": "The Mollestad Oak in Birkenes is more than ten metres around and hollow. Tradition makes it a thousand years old.",
+  "hero_tree_id": "bkn_001",
+  "oldest_tree_id": "bkn_001",
+  "question_meta": "The Mollestad Oak is Birkenes' most remarkable tree, more than ten metres around and about a thousand years old by tradition.",
+  "question_answer": "The most remarkable old tree in Birkenes is the Mollestad Oak, more than ten metres around and hollow. Tradition puts it at about a thousand years, though at least one expert doubts it. It stands at Vestre Mollestad, with an information board beside it.",
+  "question_context": "How thick you make it depends on where you hold the tape. At half a metre above the ground it comes to 11.25 metres. In 1990 it was measured at 9.65 metres for a national contest. In recent years the tree has shown signs of giving up, so do not expect a full green crown. Look for the old trunk itself, and for the stumps where the great limbs used to be. The shipyard in Lillesand got its timber between about 1844 and 1875.\n\nAt Christmas this oak was given beer, because spirits were thought to live in it. It takes seven adults to reach around the trunk, which is hollow inside. It once had ten great limbs. In the 1800s three were sold as ship's timber to a yard in Lillesand, and another blew down in 1942. Tradition makes it a thousand years old. At least one expert doubts that.",
+  "faq": [
+    {
+      "q": "How thick is the Mollestad Oak?",
+      "a": "It measured 10.3 metres around at chest height in figures from 2007."
+    },
+    {
+      "q": "How old is it?",
+      "a": "Nobody knows. Tradition says a thousand years, and at least one expert thinks that is too much."
+    }
+  ],
+  "trees": [
+    {
+      "id": "bkn_001",
+      "name": "The Mollestad Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 1,000 years by tradition",
+      "girth_cm": 1030,
+      "height_m": 15,
+      "location": {
+        "address": "Vestre Mollestad, Birkenes",
+        "latitude": 58.319402,
+        "longitude": 8.190715,
+        "neighbourhood": "Mollestad"
+      },
+      "story": "At Christmas this oak was given beer, because spirits were thought to live in it. It takes seven adults to reach around the trunk, which is hollow inside. It once had ten great limbs. In the 1800s three were sold as ship's timber to a yard in Lillesand, and another blew down in 1942. Tradition makes it a thousand years old. At least one expert doubts that.",
+      "how_to_recognise": "You can recognise it by the huge hollow trunk, more than ten metres around, under a low and broken crown. It stands at Vestre Mollestad, with an information board beside it.",
+      "verified_sources": [
+        "https://www.birkenes.kommune.no/globalassets/vette-eika.pdf",
+        "https://snl.no/eik",
+        "https://no.wikipedia.org/wiki/Mollestadeika"
+      ],
+      "official_register": {
+        "name": "Birkenes municipality, the Vette-eika leaflet",
+        "url": "https://www.birkenes.kommune.no/globalassets/vette-eika.pdf"
+      },
+      "access": "Stands by the farm at Vestre Mollestad with an information board at the tree. Free; please stay off the roots.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "OpenStreetMap node",
+        "ref": "natural=tree, named Mollestadeika",
+        "date": "2026-12-16"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Girth 9.65 m in 1990, 10.3 m at 1.3 m height in the 2007 figures, 11.25 m at half a metre (SNL). About 15 m high. Also called Vette-eika. Norwegian Wikipedia says the tree shows signs of giving up in the 2020s; a press article of June 2025 still describes it standing. Photograph April 2021, bare.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Mollestadeika2021.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Krg, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Mollestadeika2021.jpg",
+        "status": "approved",
+        "width": 6000,
+        "height": 3368,
+        "taken_month": 4,
+        "taken_month_basis": "file date 2021-04-14"
+      }
+    }
+  ]
+}

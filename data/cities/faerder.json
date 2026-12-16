@@ -1,0 +1,116 @@
+{
+  "city": "Færder",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Færder is a municipality of islands south of Tønsberg, on the west side of the Oslofjord. On Nøtterøy, the largest of them, you can see two protected oaks, one right beside a lane and one in a garden. The Skjerpe Oak is hollow and five metres around, and you can touch it from the road. The Torød Oak is a little thicker and has a crown 29 metres across. Both have been protected by law for more than sixty years.",
+  "meta_description": "Two protected oaks on Nøtterøy in Færder: the wide Torød Oak, and the hollow Skjerpe Oak right beside its lane.",
+  "hero_tree_id": "fdr_002",
+  "oldest_tree_id": "fdr_002",
+  "question_meta": "The Torød Oak on Nøtterøy, 5.5 metres around with a crown of 29 metres, is Færder's most remarkable old tree.",
+  "question_answer": "The most remarkable old tree in Færder is the Torød Oak on Nøtterøy, 5.5 metres around in 2011, with a crown 29 metres across. No source gives its age. It stands in a private garden, in view of the road.",
+  "question_context": "The Torød Oak was protected in June 1964. When it was measured in 1984 it was 24 metres high and 4.8 metres around, and by 2011 the trunk had grown to 5.5 metres. Lightning probably hit it around 2012. An inspector who came in 2022 still called it a fine tree with a wide crown, and vital.\n\nThe Skjerpe Oak has been protected since July 1956. It stands right beside Småvikveien, at the edge of the wood, and you can see it up close. It was protected together with a linden, which has since blown down. The oak is 23 metres high and hollow at the foot, where its wood turns slowly to mould and feeds hundreds of kinds of insects.\n\nBoth oaks are on the island of Nøtterøy, so you can see them on the same day. If you only have time for one, the Skjerpe Oak is the one you can walk up to. The Torød Oak you see from the road, because it stands in somebody's garden.",
+  "faq": [
+    {
+      "q": "Which oak can I walk up to?",
+      "a": "The Skjerpe Oak, right beside Småvikveien. The Torød Oak is in a private garden, so look from the road."
+    },
+    {
+      "q": "How old are they?",
+      "a": "No source we know of gives an age for either tree."
+    }
+  ],
+  "trees": [
+    {
+      "id": "fdr_001",
+      "name": "The Skjerpe Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 500,
+      "height_m": 23,
+      "location": {
+        "address": "Småvikveien, Nøtterøy, Færder",
+        "latitude": 59.181941,
+        "longitude": 10.37055,
+        "neighbourhood": "Skjerpe, Nøtterøy"
+      },
+      "story": "This oak was protected in 1956 together with a linden. The linden has since blown over and lies in the wood. The oak is still there, right against the lane, five metres around and hollow. Inside a tree like this the rotting wood turns to a brown mould, and in Norway more than 500 kinds of insect cannot live without it.",
+      "how_to_recognise": "You can recognise it by the broad, hollow foot of the trunk, right against the tarmac. It stands at the edge of the wood on Småvikveien, on Nøtterøy.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=VV00002118",
+        "https://no.wikipedia.org/wiki/Skjerpe_naturminne"
+      ],
+      "official_register": {
+        "name": "Norwegian nature monument, Naturbase (VV00002118)",
+        "url": "https://faktaark.naturbase.no/?id=VV00002118"
+      },
+      "access": "Right beside a quiet lane. Free.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "VV00002118 centre, on the edge of Småvikveien",
+        "date": "2026-12-16"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Protected 30 July 1956. Girth 4.8 m in 1984, 5 m in 2011; 23 m high in 1984. Inspected 2022: moderately vital; the linden is down. Photograph September 2010.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Skjerpe-lite-Birgit-Broso.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Natur og Miljø, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Skjerpe-lite-Birgit-Broso.jpg",
+        "status": "approved",
+        "width": 1200,
+        "height": 803,
+        "taken_month": 9,
+        "taken_month_basis": "file date 2010-09-02"
+      }
+    },
+    {
+      "id": "fdr_002",
+      "name": "The Torød Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 550,
+      "height_m": 24,
+      "location": {
+        "address": "Oserødveien, Torød, Nøtterøy, Færder",
+        "latitude": 59.185287,
+        "longitude": 10.43605,
+        "neighbourhood": "Torød, Nøtterøy"
+      },
+      "story": "This oak is wider than it is tall. Its crown was put at 29 metres across in 2011, and it was 24 metres high when last measured. About six metres up, the trunk divides into nine. There is an open wound at the foot, probably from a lightning strike around 2012. An inspector who saw it in 2022 called it a fine, vital tree all the same.",
+      "how_to_recognise": "You can recognise it by the very wide crown, carried on a trunk that divides into nine about six metres up. It stands in a garden north of Torød, in view of the road.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=VV00002120",
+        "https://no.wikipedia.org/wiki/Torød_naturminne"
+      ],
+      "official_register": {
+        "name": "Norwegian nature monument, Naturbase (VV00002120)",
+        "url": "https://faktaark.naturbase.no/?id=VV00002120"
+      },
+      "access": "In a private garden. Look from the road and do not enter. The pin is on the road.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "VV00002120 centre 59.185388, 10.435989; the pin is moved 12 m to the road",
+        "date": "2026-12-16"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Protected 8 June 1964. Girth 4.8 m in 1984, 5.5 m in 2011. The lightning strike is the inspector's reading, about ten years before 2022. Photograph September 2010.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Tor%C3%B8deika-lite-Birgit-Broso.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Natur og Miljø, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Tor%C3%B8deika-lite-Birgit-Broso.jpg",
+        "status": "approved",
+        "width": 1200,
+        "height": 803,
+        "taken_month": 9,
+        "taken_month_basis": "file date 2010-09-02"
+      }
+    }
+  ]
+}

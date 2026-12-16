@@ -1,0 +1,68 @@
+{
+  "city": "Rælingen",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Rælingen lies just east of Oslo. Beside road 120 stands an oak that has given its name to the bus stop next to it. It is called Hektnereika, and its sign says it is about 700 years old. The trunk is broken and one great limb rests on the ground. You can see it for free from the road, close to the capital.",
+  "meta_description": "The Hektner Oak in Rælingen, about 700 years old by its sign, stands beside road 120 at the bus stop named after it.",
+  "hero_tree_id": "rgn_001",
+  "oldest_tree_id": "rgn_001",
+  "question_meta": "The Hektner Oak, about 700 years old by its sign, is Rælingen's most remarkable old tree. It stands beside road 120.",
+  "question_answer": "The most remarkable old tree in Rælingen is the Hektner Oak, about 700 years old according to its sign. It stands beside road 120, at the bus stop Hektnereika, and you can see it for free.",
+  "question_context": "The oak has been protected since November 1964. It is in poor shape, the register lists it as threatened, and the municipality's board says it is dying. So this is one to see sooner rather than later. It stands alone in a farmed field with the road on one side, which makes it easy to find and easy to photograph. The field is in use, so look from the verge rather than walking through the crop. The bus stops right there.\n\nEarly in the 1900s somebody built a summerhouse in this oak. A smallholding called Egelund stood beside it, and the roots drank from its well. The sign puts the tree at about 700 years, so it may have been young when the Black Death came. The municipality's own board calls it dying, and one great limb already rests on the ground. The bus stop next to it is named after it.",
+  "faq": [
+    {
+      "q": "How do I get to the Hektner Oak?",
+      "a": "By bus. The stop Hektnereika on road 120 is right beside it."
+    },
+    {
+      "q": "Is the tree still alive?",
+      "a": "It is in poor shape. The municipality's board calls it dying, but it has kept putting out leaves."
+    }
+  ],
+  "trees": [
+    {
+      "id": "rgn_001",
+      "name": "The Hektner Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 700 years, says the sign",
+      "location": {
+        "address": "Fylkesvei 120, bus stop Hektnereika, Rælingen",
+        "latitude": 59.894672,
+        "longitude": 11.09863,
+        "neighbourhood": "Hektner"
+      },
+      "story": "Early in the 1900s somebody built a summerhouse in this oak. A smallholding called Egelund stood beside it, and the roots drank from its well. The sign puts the tree at about 700 years, so it may have been young when the Black Death came. The municipality's own board calls it dying, and one great limb already rests on the ground. The bus stop next to it is named after it.",
+      "how_to_recognise": "You can recognise it by the great limb that has come down to the ground beside a short, broken trunk. It stands alone in the field by road 120, at the bus stop Hektnereika.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=VV00002099",
+        "https://no.wikipedia.org/wiki/Hektner_naturminne"
+      ],
+      "official_register": {
+        "name": "Norwegian nature monument, Naturbase (VV00002099)",
+        "url": "https://faktaark.naturbase.no/?id=VV00002099"
+      },
+      "access": "Beside road 120, free to look at from the verge. The field around it is farmed.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "OpenStreetMap node",
+        "ref": "natural=tree, named Hektnereika",
+        "date": "2026-12-16"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Protected 17 November 1964. Register: threatened, needs measures. The municipal information board (photographed on Commons) says the tree is dying. Register links a street-level image with the tree in leaf and a limb on the ground. Photograph September 2014.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Hektnereika.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Hebue, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Hektnereika.jpg",
+        "status": "approved",
+        "width": 2560,
+        "height": 1920,
+        "taken_month": 9,
+        "taken_month_basis": "file date 2014-09-28"
+      }
+    }
+  ]
+}

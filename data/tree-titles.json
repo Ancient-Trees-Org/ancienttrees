@@ -1849,6 +1849,16 @@
 "pt": "O cipreste-de-monterey do convento de Ards",
 "ja": "Ards修道院のモントレーイトスギ"
 },
+"are_001": {
+"en": "The Natvig Oak",
+"nl": "De eik van Natvig",
+"de": "Die Eiche von Natvig",
+"fr": "Le chêne de Natvig",
+"es": "El roble de Natvig",
+"it": "La quercia di Natvig",
+"pt": "O carvalho de Natvig",
+"ja": "Natvigのオーク"
+},
 "arg_001": {
 "en": "The Great Linden of Argoules",
 "nl": "De grote linde van Argoules",
@@ -4989,6 +4999,16 @@
 "pt": "A árvore do Canadá",
 "ja": "カナダの木"
 },
+"bgl_001": {
+"en": "The Lande Oak",
+"nl": "De eik van Lande",
+"de": "Die Eiche von Lande",
+"fr": "Le chêne de Lande",
+"es": "El roble de Lande",
+"it": "La quercia di Lande",
+"pt": "O carvalho de Lande",
+"ja": "Landeのオーク"
+},
 "bgm_001": {
 "en": "The Bald Cypresses of Parco Marenzi",
 "it": "I Cipressi calvi del Parco Marenzi",
@@ -5078,6 +5098,16 @@
 "es": "El alcornoque de Villa Siotto Pintor",
 "pt": "O sobreiro da Villa Siotto Pintor",
 "ja": "Villa Siotto Pintorのコルクガシ"
+},
+"bgo_001": {
+"en": "The Tveiterås Oak",
+"nl": "De eik van Tveiterås",
+"de": "Die Eiche von Tveiterås",
+"fr": "Le chêne de Tveiterås",
+"es": "El roble de Tveiterås",
+"it": "La quercia di Tveiterås",
+"pt": "O carvalho de Tveiterås",
+"ja": "Tveiteråsのオーク"
 },
 "bgy_001": {
 "en": "The Old Beech of St Ives Estate",
@@ -5538,6 +5568,16 @@
 "it": "I tigli del Kasteel Nijenrode",
 "pt": "As tílias do Kasteel Nijenrode",
 "ja": "Kasteel Nijenrodeのボダイジュ"
+},
+"bkn_001": {
+"en": "The Mollestad Oak",
+"nl": "De eik van Mollestad",
+"de": "Die Eiche von Mollestad",
+"fr": "Le chêne de Mollestad",
+"es": "El roble de Mollestad",
+"it": "La quercia di Mollestad",
+"pt": "O carvalho de Mollestad",
+"ja": "Mollestadのオーク"
 },
 "bko_001": {
 "en": "The Hollow Black Poplar of Brook",
@@ -15499,6 +15539,26 @@
 "pt": "O teixo de Farndon",
 "ja": "Farndonのイチイ"
 },
+"fdr_001": {
+"en": "The Skjerpe Oak",
+"nl": "De eik van Skjerpe",
+"de": "Die Eiche von Skjerpe",
+"fr": "Le chêne de Skjerpe",
+"es": "El roble de Skjerpe",
+"it": "La quercia di Skjerpe",
+"pt": "O carvalho de Skjerpe",
+"ja": "Skjerpeのオーク"
+},
+"fdr_002": {
+"en": "The Torød Oak",
+"nl": "De eik van Torød",
+"de": "Die Eiche von Torød",
+"fr": "Le chêne de Torød",
+"es": "El roble de Torød",
+"it": "La quercia di Torød",
+"pt": "O carvalho de Torød",
+"ja": "Torødのオーク"
+},
 "fdw_001": {
 "en": "The Sycamore by the Post Office",
 "nl": "De plataan bij het postkantoor",
@@ -16158,6 +16218,16 @@
 "it": "Il faggio dello Schönberg sopra Ebringen",
 "pt": "A faia do Schönberg acima de Ebringen",
 "ja": "Ebringenの上、Schönbergのブナ"
+},
+"frg_001": {
+"en": "The Sogsti Oak",
+"nl": "De eik van Sogsti",
+"de": "Die Eiche von Sogsti",
+"fr": "Le chêne de Sogsti",
+"es": "El roble de Sogsti",
+"it": "La quercia di Sogsti",
+"pt": "O carvalho de Sogsti",
+"ja": "Sogstiのオーク"
 },
 "fri_001": {
 "en": "The Linden of Morat",
@@ -18688,6 +18758,16 @@
 "it": "El Abuelo, il castagno della Vereda de la Estrella",
 "pt": "El Abuelo, o castanheiro da Vereda de la Estrella",
 "ja": "El Abuelo、Vereda de la Estrellaのクリ"
+},
+"gri_001": {
+"en": "The Dømmesmoen Oak",
+"nl": "De eik van Dømmesmoen",
+"de": "Die Eiche von Dømmesmoen",
+"fr": "Le chêne de Dømmesmoen",
+"es": "El roble de Dømmesmoen",
+"it": "La quercia di Dømmesmoen",
+"pt": "O carvalho de Dømmesmoen",
+"ja": "Dømmesmoenのオーク"
 },
 "grk_001": {
 "en": "Gernikako Arbola, the Tree of Gernika",
@@ -22739,6 +22819,16 @@
 "pt": "O carvalho de Kett",
 "ja": "Kettのオーク"
 },
+"htn_001": {
+"en": "Tordenskiold's Oak",
+"nl": "De eik van Tordenskiold",
+"de": "Die Tordenskiold-Eiche",
+"fr": "Le chêne de Tordenskiold",
+"es": "El roble de Tordenskiold",
+"it": "La quercia di Tordenskiold",
+"pt": "O carvalho de Tordenskiold",
+"ja": "Tordenskioldのオーク"
+},
 "hum_001": {
 "en": "The Giant Tree",
 "nl": "The Giant Tree",
@@ -22878,6 +22968,16 @@
 "it": "Jissoji no Icho",
 "pt": "Jissoji no Icho",
 "ja": "実相寺のイチョウ"
+},
+"idr_001": {
+"en": "The Wild Apple of Letnes",
+"nl": "De wilde appel van Letnes",
+"de": "Der Wildapfel von Letnes",
+"fr": "Le pommier sauvage de Letnes",
+"es": "El manzano silvestre de Letnes",
+"it": "Il melo selvatico di Letnes",
+"pt": "A macieira-brava de Letnes",
+"ja": "Letnesの野生リンゴ"
 },
 "iga_001": {
 "en": "Takakura Jinja no Shibunashigaya",
@@ -24959,6 +25059,16 @@
 "pt": "O carvalho do jardim Zechenter",
 "ja": "Zechenter庭園のオーク"
 },
+"krh_001": {
+"en": "The Old Master",
+"nl": "De oude meester",
+"de": "Der alte Meister",
+"fr": "Le vieux maître",
+"es": "El viejo maestro",
+"it": "Il vecchio maestro",
+"pt": "O velho mestre",
+"ja": "老大家のオーク"
+},
 "krm_001": {
 "en": "The Walking Tree",
 "nl": "De Walking Tree, de wandelende boom",
@@ -25188,6 +25298,16 @@
 "it": "La quercia di Gastilonys",
 "pt": "O carvalho de Gastilonys",
 "ja": "Gastilonysのオーク"
+},
+"kvd_001": {
+"en": "Barlinda, the Yew of Varaldsøy",
+"nl": "Barlinda, de taxus van Varaldsøy",
+"de": "Barlinda, die Eibe von Varaldsøy",
+"fr": "Barlinda, l'if de Varaldsøy",
+"es": "Barlinda, el tejo de Varaldsøy",
+"it": "Barlinda, il tasso di Varaldsøy",
+"pt": "Barlinda, o teixo de Varaldsøy",
+"ja": "Varaldsøyのイチイ Barlinda"
 },
 "kvm_001": {
 "en": "The Old Oak at Tolo",
@@ -29068,6 +29188,16 @@
 "it": "Il leccio accanto a White Hall",
 "pt": "A azinheira junto ao White Hall",
 "ja": "White Hallのそばのセイヨウヒイラギガシ"
+},
+"lvk_001": {
+"en": "The Kjose Oak",
+"nl": "De eik van Kjose",
+"de": "Die Eiche von Kjose",
+"fr": "Le chêne de Kjose",
+"es": "El roble de Kjose",
+"it": "La quercia di Kjose",
+"pt": "O carvalho de Kjose",
+"ja": "Kjoseのオーク"
 },
 "lvn_001": {
 "en": "The Arenbergpark Plane",
@@ -36599,6 +36729,36 @@
 "pt": "Os carvalhos da igreja de Ris",
 "ja": "Ris教会のオーク"
 },
+"osl_008": {
+"en": "The Abbot's Oak",
+"nl": "De eik van de abt",
+"de": "Die Eiche des Abts",
+"fr": "Le chêne de l'abbé",
+"es": "El roble del abad",
+"it": "La quercia dell'abate",
+"pt": "O carvalho do abade",
+"ja": "修道院長のオーク"
+},
+"osl_009": {
+"en": "The Oak of Ullern Terrasse",
+"nl": "De eik van Ullern Terrasse",
+"de": "Die Eiche an der Ullern Terrasse",
+"fr": "Le chêne d'Ullern Terrasse",
+"es": "El roble de Ullern Terrasse",
+"it": "La quercia di Ullern Terrasse",
+"pt": "O carvalho de Ullern Terrasse",
+"ja": "Ullern Terrasseのオーク"
+},
+"osl_010": {
+"en": "The Oak of Risbakken",
+"nl": "De eik van Risbakken",
+"de": "Die Eiche am Risbakken",
+"fr": "Le chêne de Risbakken",
+"es": "El roble de Risbakken",
+"it": "La quercia di Risbakken",
+"pt": "O carvalho de Risbakken",
+"ja": "Risbakkenのオーク"
+},
 "oss_001": {
 "en": "The Lime of Macharen Church",
 "nl": "De linde van de kerk van Macharen",
@@ -41549,6 +41709,16 @@
 "pt": "Os carvalhos de Unterisling",
 "ja": "Unterislingのオーク"
 },
+"rgn_001": {
+"en": "The Hektner Oak",
+"nl": "De eik van Hektner",
+"de": "Die Eiche von Hektner",
+"fr": "Le chêne de Hektner",
+"es": "El roble de Hektner",
+"it": "La quercia di Hektner",
+"pt": "O carvalho de Hektner",
+"ja": "Hektnerのオーク"
+},
 "rgs_001": {
 "en": "Moreton Bay Figs of Donnafugata Castle Park",
 "nl": "De Moreton Bay-vijgen van het kasteelpark van Donnafugata",
@@ -45908,6 +46078,16 @@
 "it": "Il pioppo grigio del Giardino dei Dottori",
 "pt": "O choupo-cinzento do Doctors' Garden",
 "ja": "医者の庭のウラジロハコヤナギ"
+},
+"sog_001": {
+"en": "Skrivareiki, the Magistrate's Oak",
+"nl": "Skrivareiki, de eik van de magistraat",
+"de": "Skrivareiki, die Eiche des Amtsrichters",
+"fr": "Skrivareiki, le chêne du magistrat",
+"es": "Skrivareiki, el roble del magistrado",
+"it": "Skrivareiki, la quercia del magistrato",
+"pt": "Skrivareiki, o carvalho do magistrado",
+"ja": "判事のオーク Skrivareiki"
 },
 "sol_001": {
 "en": "The Kaiserlinde at Schloss Burg",
@@ -50828,6 +51008,16 @@
 "it": "I platani del tribunale della Hamburgerstraat",
 "pt": "Os plátanos do tribunal da Hamburgerstraat",
 "ja": "Hamburgerstraat裁判所のプラタナス"
+},
+"uvg_001": {
+"en": "Brureika, the Bride's Oak",
+"nl": "Brureika, de bruidseik",
+"de": "Brureika, die Brauteiche",
+"fr": "Brureika, le chêne de la mariée",
+"es": "Brureika, el roble de la novia",
+"it": "Brureika, la quercia della sposa",
+"pt": "Brureika, o carvalho da noiva",
+"ja": "花嫁のオーク Brureika"
 },
 "uzp_001": {
 "en": "The Service Tree of Uzovská Panica",

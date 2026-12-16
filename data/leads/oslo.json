@@ -42,6 +42,42 @@
    "species": "Pedunculate Oak (Quercus robur)",
    "location_hint": "Husebyskogen, public free area, Oslo (Naturbase sites 2519, 2638 etc.)",
    "reason": "Public land but only 230-245 cm girth, regrown since the 1950s: not worth the walk."
+  },
+  {
+   "name": "John Colletts plass oak",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "location_hint": "59.940855, 10.730184 (Naturbase VV00002162)",
+   "reason": "Protected 1965, but no girth, age or story found in the register or BioFokus 2022-72 (2026-12-16). Good CC BY-SA 4.0 photograph on Commons: John Collets alle 6 naturminne 01.jpg, August 2023. One fact about the tree makes it ready."
+  },
+  {
+   "name": "Sognsveien 85, Sognsveien 94 and Solveien 53",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "location_hint": "Sognsveien and Solveien, Oslo (VV00002164 and others)",
+   "reason": "Protected trees with CC BY 4.0 photographs of 2023-24 on Commons, but no measurement, age or story found (2026-12-16)."
+  },
+  {
+   "name": "Havna allé 13 / Anne Maries vei 16 oak",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "location_hint": "Vinderen, Oslo",
+   "reason": "Stands behind houses, not clearly visible from a public street (2026-12-16)."
+  },
+  {
+   "name": "Eventyrveien 16 oak",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "location_hint": "Eventyrveien 16, Oslo",
+   "reason": "Young: 110 years in 1992 and just over 2 m around (2026-12-16)."
+  },
+  {
+   "name": "Ullernchausséen/Silurveien oak",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "location_hint": "Ullernchausséen at Silurveien, Oslo",
+   "reason": "In poor condition and nothing to tell (2026-12-16)."
+  },
+  {
+   "name": "Jomfrubråtveien 39 and Drammensveien 106",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "location_hint": "Oslo",
+   "reason": "Registered, but nothing found per tree (2026-12-16)."
   }
  ],
  "blocked": [

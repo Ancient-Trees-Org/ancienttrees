@@ -1,0 +1,70 @@
+{
+  "city": "Larvik",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Larvik is a coastal town in Vestfold, south-west of Oslo. The county's first protected tree stands in the village of Kjose, at the very edge of the road. It is called the Kjose Oak, and it is thought to be just under 500 years old. Cars pass half a metre from the trunk. An inspector found it in good health in 2022. You can see it for free.",
+  "meta_description": "The Kjose Oak near Larvik, just under 500 years old, was the first protected nature in Vestfold, in March 1917.",
+  "hero_tree_id": "lvk_001",
+  "oldest_tree_id": "lvk_001",
+  "question_meta": "The Kjose Oak, just under 500 years old, is Larvik's most remarkable old tree. It stands beside Kjoseveien.",
+  "question_answer": "The most remarkable old tree in Larvik is the Kjose Oak, thought to be just under 500 years old. It stands beside Kjoseveien at Kroken, in the village of Kjose, and you can see it for free.",
+  "question_context": "The oak is about 20 metres high, and its crown is 19 metres across. It was looked at in the summer of 2022, when all 32 protected trees in the county were checked. Others did worse. The Ulleberg Oak, also near Larvik, tore apart in the autumn of 2021, and the great elm at Løve was found dead in August 2025. The Kjose Oak is the one to go and see. There is no pavement beside it, so mind the traffic.\n\nCars pass half a metre from this oak. In March 1917 it became the first piece of protected nature in Vestfold, and it is thought to be just under 500 years old. A hollow runs from the top of the trunk, probably all the way to the ground, so a strong wind can make it twist. An inspector who came in 2022 found it full of leaf and growing well for its age.",
+  "faq": [
+    {
+      "q": "Where is the Kjose Oak?",
+      "a": "At Kroken in Kjose, right beside Kjoseveien."
+    },
+    {
+      "q": "Is it hollow?",
+      "a": "Yes. The hollow runs from the top of the trunk, probably down to the ground."
+    }
+  ],
+  "trees": [
+    {
+      "id": "lvk_001",
+      "name": "The Kjose Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "just under 500 years",
+      "girth_cm": 760,
+      "height_m": 20,
+      "location": {
+        "address": "Kjoseveien, Kroken, Kjose, Larvik",
+        "latitude": 59.110456,
+        "longitude": 9.914918,
+        "neighbourhood": "Kjose"
+      },
+      "story": "Cars pass half a metre from this oak. In March 1917 it became the first piece of protected nature in Vestfold, and it is thought to be just under 500 years old. A hollow runs from the top of the trunk, probably all the way to the ground, so a strong wind can make it twist. An inspector who came in 2022 found it full of leaf and growing well for its age.",
+      "how_to_recognise": "You can recognise it by the thick trunk right at the edge of the tarmac, by the crash barrier. It stands beside Kjoseveien at Kroken, in Kjose.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=VV00002156",
+        "https://no.wikipedia.org/wiki/Kroken_naturminne"
+      ],
+      "official_register": {
+        "name": "Norwegian nature monument, Naturbase (VV00002156)",
+        "url": "https://faktaark.naturbase.no/?id=VV00002156"
+      },
+      "access": "Right beside a road without a pavement. Free, but watch the traffic.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "VV00002156 centre; a geotagged photograph of the tree was taken 33 m away along the road",
+        "date": "2026-12-16"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Protected 23 March 1917. The register gives 7.6 m girth in its text and 700 cm in its measurements, 20 m high, crown 19 m. Inspected July to September 2022: vital. Photograph October 2011.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Kjoseeika-medium-Fylkesmannen-i-Vestfold.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Natur og Miljø, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Kjoseeika-medium-Fylkesmannen-i-Vestfold.jpg",
+        "status": "approved",
+        "width": 1000,
+        "height": 662,
+        "taken_month": 10,
+        "taken_month_basis": "file date 2011-10-12"
+      }
+    }
+  ]
+}

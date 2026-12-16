@@ -1,0 +1,690 @@
+[
+  {
+    "id": "htn_001",
+    "slug": "horten",
+    "name": "Tordenskiold's Oak",
+    "species": "Pedunculate Oak (Quercus robur)",
+    "age_estimate": "800 to 1,000 years by local estimate",
+    "age_min": 800,
+    "age_max": 1000,
+    "girth_cm": 1200,
+    "height_m": null,
+    "location": {
+      "address": "Kjølhalstien, off Gamleveien, Horten",
+      "latitude": 59.432597,
+      "longitude": 10.454156,
+      "neighbourhood": "Falkensten"
+    },
+    "story": "Norway's naval hero Tordenskiold is said to have tied his ship to this oak some 300 years ago, when he careened her in the bay to work on the hull. The bay now carries his name. The trunk is hollow and has split in two, right down to the ground. Steel beams hold up what is left of the crown. In 1993 there was a plan to take the tree down, and Horten would not have it.",
+    "how_to_recognise": "You can recognise it by the hollow trunk, split in two down to the ground, and the steel beams under its branches. It stands inside a fence near Kjølhalstien, off Gamleveien.",
+    "verified_sources": [
+      "https://faktaark.naturbase.no/?id=VV00002115",
+      "https://no.wikipedia.org/wiki/Tordenskioldeika"
+    ],
+    "official_register": {
+      "name": "Norwegian nature monument, Naturbase (VV00002115)",
+      "url": "https://faktaark.naturbase.no/?id=VV00002115"
+    },
+    "access": "Seen from outside the fence around the tree, near Kjølhalstien. Free.",
+    "location_precision": "confirmed",
+    "pin_source": {
+      "kind": "OpenStreetMap node",
+      "ref": "natural=tree, named; the register centre is 3 m away",
+      "date": "2026-12-16"
+    },
+    "curation_status": "flagged",
+    "verify_notes": "Protected 9 December 1921. Register (2022 inspection): poor condition, crown much reduced, trunk hollow and split to the ground, fire damage inside, steel supports. Girth over 12 m measured in 2011 a little below breast height; 10.24 m in 1990. Age is local tradition, 800 to 1,000 years. In leaf in the register photographs of summer 2022. Local Norwegian name Tordenskioldeika. Only CC BY-SA 3.0 photographs exist on Commons, so no photograph."
+  },
+  {
+    "id": "bkn_001",
+    "slug": "birkenes",
+    "name": "The Mollestad Oak",
+    "species": "Pedunculate Oak (Quercus robur)",
+    "age_estimate": "about 1,000 years by tradition",
+    "age_min": null,
+    "age_max": null,
+    "girth_cm": 1030,
+    "height_m": 15,
+    "location": {
+      "address": "Vestre Mollestad, Birkenes",
+      "latitude": 58.319402,
+      "longitude": 8.190715,
+      "neighbourhood": "Mollestad"
+    },
+    "story": "At Christmas this oak was given beer, because spirits were thought to live in it. It takes seven adults to reach around the trunk, which is hollow inside. It once had ten great limbs. In the 1800s three were sold as ship's timber to a yard in Lillesand, and another blew down in 1942. Tradition makes it a thousand years old. At least one expert doubts that.",
+    "how_to_recognise": "You can recognise it by the huge hollow trunk, more than ten metres around, under a low and broken crown. It stands at Vestre Mollestad, with an information board beside it.",
+    "verified_sources": [
+      "https://www.birkenes.kommune.no/globalassets/vette-eika.pdf",
+      "https://snl.no/eik",
+      "https://no.wikipedia.org/wiki/Mollestadeika"
+    ],
+    "official_register": {
+      "name": "Birkenes municipality, the Vette-eika leaflet",
+      "url": "https://www.birkenes.kommune.no/globalassets/vette-eika.pdf"
+    },
+    "access": "Stands by the farm at Vestre Mollestad with an information board at the tree. Free; please stay off the roots.",
+    "location_precision": "confirmed",
+    "pin_source": {
+      "kind": "OpenStreetMap node",
+      "ref": "natural=tree, named Mollestadeika",
+      "date": "2026-12-16"
+    },
+    "curation_status": "flagged",
+    "verify_notes": "Girth 9.65 m in 1990, 10.3 m at 1.3 m height in the 2007 figures, 11.25 m at half a metre (SNL). About 15 m high. Also called Vette-eika. Norwegian Wikipedia says the tree shows signs of giving up in the 2020s; a press article of June 2025 still describes it standing. Photograph April 2021, bare."
+  },
+  {
+    "id": "uvg_001",
+    "slug": "ullensvang",
+    "name": "Brureika, the Bride's Oak",
+    "species": "Pedunculate Oak (Quercus robur)",
+    "age_estimate": "not documented",
+    "age_min": null,
+    "age_max": null,
+    "girth_cm": 1080,
+    "height_m": null,
+    "location": {
+      "address": "Fjordavegen, Lote, near Utne, Ullensvang",
+      "latitude": 60.422811,
+      "longitude": 6.542825,
+      "neighbourhood": "Lote"
+    },
+    "story": "Wedding parties coming from church by boat stepped ashore here and were given a drink under the oak before they went on. That is how it got its name, Brureika, the bride's oak. In 2007 it measured 10.8 metres around and was named the thickest tree in Norway. The trunk is hollow and has split in two. Since January 2014 nylon straps and steel have held the halves together.",
+    "how_to_recognise": "You can recognise it by the very thick, hollow trunk, split in two and braced with straps and steel. It stands in a farmyard right beside Fjordavegen at Lote, near Utne.",
+    "verified_sources": [
+      "https://faktaark.naturbase.no/?id=VV00002135",
+      "https://no.wikipedia.org/wiki/Brureika"
+    ],
+    "official_register": {
+      "name": "Norwegian nature monument, Naturbase (VV00002135)",
+      "url": "https://faktaark.naturbase.no/?id=VV00002135"
+    },
+    "access": "In a farmyard right beside the road. Look from the roadside and do not walk into the yard.",
+    "location_precision": "confirmed",
+    "pin_source": {
+      "kind": "OpenStreetMap node",
+      "ref": "natural=tree, named Brureika; 9 m from Fjordavegen",
+      "date": "2026-12-16"
+    },
+    "curation_status": "flagged",
+    "verify_notes": "Protected May 1920. Register photographs 19 January 2015; Norwegian Wikipedia describes a lush crown as of 2022. The 2007 title was by girth. Commons photographs are CC BY-SA 3.0 only, so no photograph."
+  },
+  {
+    "id": "bgl_001",
+    "slug": "bygland",
+    "name": "The Lande Oak",
+    "species": "Pedunculate Oak (Quercus robur)",
+    "age_estimate": "600 to 1,000 years",
+    "age_min": 600,
+    "age_max": 1000,
+    "girth_cm": 760,
+    "height_m": null,
+    "location": {
+      "address": "Riksvei 9, Grendi, Bygland",
+      "latitude": 58.70531,
+      "longitude": 7.824626,
+      "neighbourhood": "Grendi"
+    },
+    "story": "In 1931, twenty-one visiting children stood inside this oak, all at the same time. People once brought it food and beer at feasts, because a spirit lived in it. The trunk is hollow, it leans, and chains hold it. It measured 7.6 metres around in 2018. Nobody can count the rings of a hollow tree, so the guesses about its age run from 600 to 1,000 years.",
+    "how_to_recognise": "You can recognise it by the leaning, hollow trunk, held by chains. It stands at the edge of a field beside road 9 in Grendi, about 100 metres south of Årdal church.",
+    "verified_sources": [
+      "https://faktaark.naturbase.no/?id=BN00023358",
+      "https://avtrykk.no/landeeika-landemerket-i-grendi",
+      "https://no.wikipedia.org/wiki/Landeeika"
+    ],
+    "official_register": {
+      "name": "Naturbase, large old trees (hollow oaks) (BN00023358)",
+      "url": "https://faktaark.naturbase.no/?id=BN00023358"
+    },
+    "access": "Beside road 9, free to look at. Park at the church rather than on the road.",
+    "location_precision": "confirmed",
+    "pin_source": {
+      "kind": "OpenStreetMap node",
+      "ref": "natural=tree, named Landeeika",
+      "date": "2026-12-16"
+    },
+    "curation_status": "flagged",
+    "verify_notes": "Survey of 5 October 2018: 760 cm, hollow, leaning, chained, fairly vital crown. Local names Landeeika, Landeeiki. Photograph April 2019, low evening sun, bare."
+  },
+  {
+    "id": "rgn_001",
+    "slug": "raelingen",
+    "name": "The Hektner Oak",
+    "species": "Pedunculate Oak (Quercus robur)",
+    "age_estimate": "about 700 years, says the sign",
+    "age_min": null,
+    "age_max": null,
+    "girth_cm": null,
+    "height_m": null,
+    "location": {
+      "address": "Fylkesvei 120, bus stop Hektnereika, Rælingen",
+      "latitude": 59.894672,
+      "longitude": 11.09863,
+      "neighbourhood": "Hektner"
+    },
+    "story": "Early in the 1900s somebody built a summerhouse in this oak. A smallholding called Egelund stood beside it, and the roots drank from its well. The sign puts the tree at about 700 years, so it may have been young when the Black Death came. The municipality's own board calls it dying, and one great limb already rests on the ground. The bus stop next to it is named after it.",
+    "how_to_recognise": "You can recognise it by the great limb that has come down to the ground beside a short, broken trunk. It stands alone in the field by road 120, at the bus stop Hektnereika.",
+    "verified_sources": [
+      "https://faktaark.naturbase.no/?id=VV00002099",
+      "https://no.wikipedia.org/wiki/Hektner_naturminne"
+    ],
+    "official_register": {
+      "name": "Norwegian nature monument, Naturbase (VV00002099)",
+      "url": "https://faktaark.naturbase.no/?id=VV00002099"
+    },
+    "access": "Beside road 120, free to look at from the verge. The field around it is farmed.",
+    "location_precision": "confirmed",
+    "pin_source": {
+      "kind": "OpenStreetMap node",
+      "ref": "natural=tree, named Hektnereika",
+      "date": "2026-12-16"
+    },
+    "curation_status": "flagged",
+    "verify_notes": "Protected 17 November 1964. Register: threatened, needs measures. The municipal information board (photographed on Commons) says the tree is dying. Register links a street-level image with the tree in leaf and a limb on the ground. Photograph September 2014."
+  },
+  {
+    "id": "krh_001",
+    "slug": "krodsherad",
+    "name": "The Old Master",
+    "species": "Pedunculate Oak (Quercus robur)",
+    "age_estimate": "not documented",
+    "age_min": null,
+    "age_max": null,
+    "girth_cm": 660,
+    "height_m": null,
+    "location": {
+      "address": "Krødsherad prestegård, south of Noresund, Krødsherad",
+      "latitude": 60.169928,
+      "longitude": 9.645465,
+      "neighbourhood": "Krødsherad prestegård"
+    },
+    "story": "Few trees have both a poem and a concrete filling. The poet Jørgen Moe wrote Den gamle Mester, the old master, about this oak in 1855. In 1914 it was protected by law, the first victory of what became Norway's nature conservation society. In 1926 its hollow trunk was cleared out and filled with stone and concrete. A survey in 2014 still called it vital.",
+    "how_to_recognise": "You can recognise it by the thick old trunk, 6.6 metres around, on a lawn with benches and an information board. It stands at Krødsherad prestegård, signposted from the main road.",
+    "verified_sources": [
+      "https://faktaark.naturbase.no/?id=VV00002020",
+      "https://faktaark.naturbase.no/?id=BN00076902",
+      "https://no.wikipedia.org/wiki/Den_gamle_Mester"
+    ],
+    "official_register": {
+      "name": "Norwegian nature monument, Naturbase (VV00002020)",
+      "url": "https://faktaark.naturbase.no/?id=VV00002020"
+    },
+    "access": "Signposted, on a lawn with benches by the old vicarage. Free.",
+    "location_precision": "confirmed",
+    "pin_source": {
+      "kind": "OpenStreetMap node",
+      "ref": "natural=tree, named; matches a geotagged photograph",
+      "date": "2026-12-16"
+    },
+    "curation_status": "flagged",
+    "verify_notes": "Protected 3 December 1914. Girth 660 cm and vital in the 2014 survey. Norwegian name Den gamle mester. The only Commons photograph is CC BY-SA 3.0, so no photograph."
+  },
+  {
+    "id": "lvk_001",
+    "slug": "larvik",
+    "name": "The Kjose Oak",
+    "species": "Pedunculate Oak (Quercus robur)",
+    "age_estimate": "just under 500 years",
+    "age_min": null,
+    "age_max": null,
+    "girth_cm": 760,
+    "height_m": 20,
+    "location": {
+      "address": "Kjoseveien, Kroken, Kjose, Larvik",
+      "latitude": 59.110456,
+      "longitude": 9.914918,
+      "neighbourhood": "Kjose"
+    },
+    "story": "Cars pass half a metre from this oak. In March 1917 it became the first piece of protected nature in Vestfold, and it is thought to be just under 500 years old. A hollow runs from the top of the trunk, probably all the way to the ground, so a strong wind can make it twist. An inspector who came in 2022 found it full of leaf and growing well for its age.",
+    "how_to_recognise": "You can recognise it by the thick trunk right at the edge of the tarmac, by the crash barrier. It stands beside Kjoseveien at Kroken, in Kjose.",
+    "verified_sources": [
+      "https://faktaark.naturbase.no/?id=VV00002156",
+      "https://no.wikipedia.org/wiki/Kroken_naturminne"
+    ],
+    "official_register": {
+      "name": "Norwegian nature monument, Naturbase (VV00002156)",
+      "url": "https://faktaark.naturbase.no/?id=VV00002156"
+    },
+    "access": "Right beside a road without a pavement. Free, but watch the traffic.",
+    "location_precision": "confirmed",
+    "pin_source": {
+      "kind": "official register coordinate",
+      "ref": "VV00002156 centre; a geotagged photograph of the tree was taken 33 m away along the road",
+      "date": "2026-12-16"
+    },
+    "curation_status": "flagged",
+    "verify_notes": "Protected 23 March 1917. The register gives 7.6 m girth in its text and 700 cm in its measurements, 20 m high, crown 19 m. Inspected July to September 2022: vital. Photograph October 2011."
+  },
+  {
+    "id": "fdr_001",
+    "slug": "faerder",
+    "name": "The Skjerpe Oak",
+    "species": "Pedunculate Oak (Quercus robur)",
+    "age_estimate": "not documented",
+    "age_min": null,
+    "age_max": null,
+    "girth_cm": 500,
+    "height_m": 23,
+    "location": {
+      "address": "Småvikveien, Nøtterøy, Færder",
+      "latitude": 59.181941,
+      "longitude": 10.37055,
+      "neighbourhood": "Skjerpe, Nøtterøy"
+    },
+    "story": "This oak was protected in 1956 together with a linden. The linden has since blown over and lies in the wood. The oak is still there, right against the lane, five metres around and hollow. Inside a tree like this the rotting wood turns to a brown mould, and in Norway more than 500 kinds of insect cannot live without it.",
+    "how_to_recognise": "You can recognise it by the broad, hollow foot of the trunk, right against the tarmac. It stands at the edge of the wood on Småvikveien, on Nøtterøy.",
+    "verified_sources": [
+      "https://faktaark.naturbase.no/?id=VV00002118",
+      "https://no.wikipedia.org/wiki/Skjerpe_naturminne"
+    ],
+    "official_register": {
+      "name": "Norwegian nature monument, Naturbase (VV00002118)",
+      "url": "https://faktaark.naturbase.no/?id=VV00002118"
+    },
+    "access": "Right beside a quiet lane. Free.",
+    "location_precision": "confirmed",
+    "pin_source": {
+      "kind": "official register coordinate",
+      "ref": "VV00002118 centre, on the edge of Småvikveien",
+      "date": "2026-12-16"
+    },
+    "curation_status": "flagged",
+    "verify_notes": "Protected 30 July 1956. Girth 4.8 m in 1984, 5 m in 2011; 23 m high in 1984. Inspected 2022: moderately vital; the linden is down. Photograph September 2010."
+  },
+  {
+    "id": "fdr_002",
+    "slug": "faerder",
+    "name": "The Torød Oak",
+    "species": "Pedunculate Oak (Quercus robur)",
+    "age_estimate": "not documented",
+    "age_min": null,
+    "age_max": null,
+    "girth_cm": 550,
+    "height_m": 24,
+    "location": {
+      "address": "Oserødveien, Torød, Nøtterøy, Færder",
+      "latitude": 59.185287,
+      "longitude": 10.43605,
+      "neighbourhood": "Torød, Nøtterøy"
+    },
+    "story": "This oak is wider than it is tall. Its crown was put at 29 metres across in 2011, and it was 24 metres high when last measured. About six metres up, the trunk divides into nine. There is an open wound at the foot, probably from a lightning strike around 2012. An inspector who saw it in 2022 called it a fine, vital tree all the same.",
+    "how_to_recognise": "You can recognise it by the very wide crown, carried on a trunk that divides into nine about six metres up. It stands in a garden north of Torød, in view of the road.",
+    "verified_sources": [
+      "https://faktaark.naturbase.no/?id=VV00002120",
+      "https://no.wikipedia.org/wiki/Torød_naturminne"
+    ],
+    "official_register": {
+      "name": "Norwegian nature monument, Naturbase (VV00002120)",
+      "url": "https://faktaark.naturbase.no/?id=VV00002120"
+    },
+    "access": "In a private garden. Look from the road and do not enter. The pin is on the road.",
+    "location_precision": "confirmed",
+    "pin_source": {
+      "kind": "official register coordinate",
+      "ref": "VV00002120 centre 59.185388, 10.435989; the pin is moved 12 m to the road",
+      "date": "2026-12-16"
+    },
+    "curation_status": "flagged",
+    "verify_notes": "Protected 8 June 1964. Girth 4.8 m in 1984, 5.5 m in 2011. The lightning strike is the inspector's reading, about ten years before 2022. Photograph September 2010."
+  },
+  {
+    "id": "gri_001",
+    "slug": "grimstad",
+    "name": "The Dømmesmoen Oak",
+    "species": "Pedunculate Oak (Quercus robur)",
+    "age_estimate": "300 to 500 years",
+    "age_min": 300,
+    "age_max": 500,
+    "girth_cm": 720,
+    "height_m": 21,
+    "location": {
+      "address": "Dømmesmoen park, Grimstad",
+      "latitude": 58.354086,
+      "longitude": 8.576721,
+      "neighbourhood": "Dømmesmoen"
+    },
+    "story": "A master thief is said to have hidden inside this oak while the sheriff looked for him. He was Gjest Bårdsen, and the trunk is hollow enough to believe it. The tree has had worse visitors. Heavy snow broke several of its biggest limbs in March 1985, and around 2000 a New Year's rocket set it on fire. It still comes into full leaf.",
+    "how_to_recognise": "You can recognise it by the hollow trunk, about seven metres around, with footpaths on all sides. It stands above the pond in Dømmesmoen park.",
+    "verified_sources": [
+      "https://faktaark.naturbase.no/?id=BN00088574",
+      "https://no.wikipedia.org/wiki/Dømmesmoeika",
+      "https://lokalhistoriewiki.no/wiki/Dømmesmoeika"
+    ],
+    "official_register": {
+      "name": "Naturbase, large old trees (hollow oaks) (BN00088574)",
+      "url": "https://faktaark.naturbase.no/?id=BN00088574"
+    },
+    "access": "In a park with footpaths around the tree. Free.",
+    "location_precision": "confirmed",
+    "pin_source": {
+      "kind": "OpenStreetMap node",
+      "ref": "natural=tree, named Dømmesmoeika",
+      "date": "2026-12-16"
+    },
+    "curation_status": "flagged",
+    "verify_notes": "Girth about 6 m in the 2012 survey, 7.2 m on Norwegian Wikipedia; age 300 to 400 years in the survey, about 500 on Wikipedia. Probably a cross between pedunculate and sessile oak. Photograph May 2018, before the leaves."
+  },
+  {
+    "id": "are_001",
+    "slug": "arendal",
+    "name": "The Natvig Oak",
+    "species": "Sessile Oak (Quercus petraea)",
+    "age_estimate": "thought to be over 400 years",
+    "age_min": 400,
+    "age_max": null,
+    "girth_cm": 550,
+    "height_m": null,
+    "location": {
+      "address": "Natvig, Arendal",
+      "latitude": 58.418408,
+      "longitude": 8.717653,
+      "neighbourhood": "Natvig"
+    },
+    "story": "Generations of children in Natvig have climbed this oak, and some of its branches were cut long ago for their games. The trunk is short and the limbs are long, so the crown covers about 500 square metres, nearly two tennis courts. It is thought to be more than 400 years old. A critically endangered fungus lives on it, the oak bracket, known in Norwegian as tårekjuke.",
+    "how_to_recognise": "You can recognise it by the short trunk and very long, heavy limbs, with moss and lichen on the bark. It stands between the small-boat harbour and the houses at Natvig.",
+    "verified_sources": [
+      "https://faktaark.naturbase.no/?id=BN00123119",
+      "https://no.wikipedia.org/wiki/Natvigeika"
+    ],
+    "official_register": {
+      "name": "Naturbase, large old trees (hollow oaks) (BN00123119)",
+      "url": "https://faktaark.naturbase.no/?id=BN00123119"
+    },
+    "access": "Between a small-boat harbour and a residential area. Look from the road; the ground is privately owned.",
+    "location_precision": "confirmed",
+    "pin_source": {
+      "kind": "OpenStreetMap node",
+      "ref": "natural=tree, named Natvigeika",
+      "date": "2026-12-16"
+    },
+    "curation_status": "flagged",
+    "verify_notes": "Survey of 24 March 2021: vital, 5.5 m, not visibly hollow, Inonotus dryadeus (critically endangered) recorded; branches cut long ago in connection with play and climbing. Also called a hybrid (Quercus x rosacea). Commons photographs are CC BY-SA 3.0 only, so no photograph."
+  },
+  {
+    "id": "sog_001",
+    "slug": "sogndal",
+    "name": "Skrivareiki, the Magistrate's Oak",
+    "species": "Pedunculate Oak (Quercus robur)",
+    "age_estimate": "planted around 1750, it is said",
+    "age_min": null,
+    "age_max": null,
+    "girth_cm": 545,
+    "height_m": 25,
+    "location": {
+      "address": "Sognefjordvegen, Skrivargarden, Leikanger, Sogndal",
+      "latitude": 61.185919,
+      "longitude": 6.823583,
+      "neighbourhood": "Leikanger"
+    },
+    "story": "The surveyor who measured this oak expects it to stand for centuries yet. It is 5.45 metres around, one of the biggest oaks in Norway, and shows no hollow at all. A steel cable holds up the heaviest branch, the one that reaches towards the old magistrate's house. The oak takes its name from that house. It is said to have been planted in the mid 1700s, but nobody has found the proof.",
+    "how_to_recognise": "You can recognise it by the straight, very thick trunk with deeply furrowed bark, and no other tree close by. It stands on the lawn at Skrivargarden, right beside the main road in Leikanger.",
+    "verified_sources": [
+      "https://faktaark.naturbase.no/?id=BN00070489",
+      "https://no.wikipedia.org/wiki/Skrivareiki"
+    ],
+    "official_register": {
+      "name": "Naturbase, large old trees (hollow oaks) (BN00070489)",
+      "url": "https://faktaark.naturbase.no/?id=BN00070489"
+    },
+    "access": "On a lawn right beside the main road. Free.",
+    "location_precision": "confirmed",
+    "pin_source": {
+      "kind": "OpenStreetMap node",
+      "ref": "natural=tree, named Skrivareiki; 3 m from Sognefjordvegen",
+      "date": "2026-12-16"
+    },
+    "curation_status": "flagged",
+    "verify_notes": "Surveyed 23 November 2009 and again for the 2013 county survey: 545 cm, no visible cavities, healthy and vital, largest southern limb held by a cable. Over 25 m high (Wikipedia). The planting date has no sure source. Commons photograph is CC BY 2.0, so no photograph."
+  },
+  {
+    "id": "osl_008",
+    "slug": "oslo",
+    "name": "The Abbot's Oak",
+    "species": "Pedunculate Oak (Quercus robur)",
+    "age_estimate": "not documented",
+    "age_min": null,
+    "age_max": null,
+    "girth_cm": null,
+    "height_m": null,
+    "location": {
+      "address": "Elmholtveien 3, Oslo",
+      "latitude": 59.924741,
+      "longitude": 10.66765,
+      "neighbourhood": "Ullern"
+    },
+    "story": "This oak belongs to an abbot, at least by name. It is called Abbedeika, the abbot's oak, and which abbot is a question we have not been able to answer. It has been protected by law since 9 May 1930. It grows behind a garden wall, and its crown reaches out over the street.",
+    "how_to_recognise": "You can recognise it by the wide crown above a low garden wall, next to a dark wooden house. It stands at Elmholtveien 3.",
+    "verified_sources": [
+      "https://faktaark.naturbase.no/?id=VV00002174",
+      "https://no.wikipedia.org/wiki/Elmholtveien_3_naturminne"
+    ],
+    "official_register": {
+      "name": "Norwegian nature monument, Naturbase (VV00002174)",
+      "url": "https://faktaark.naturbase.no/?id=VV00002174"
+    },
+    "access": "In a private garden. Look from the street and do not enter. The pin is on the street.",
+    "location_precision": "confirmed",
+    "pin_source": {
+      "kind": "official register coordinate",
+      "ref": "VV00002174 centre 59.924721, 10.667507; the pin is on the street in front",
+      "date": "2026-12-16"
+    },
+    "curation_status": "flagged",
+    "verify_notes": "Protected 9 May 1930 as 'En eik (Abbedeika)'. The register marks it as threatened and in acute need of measures. No girth or age found. Photograph 8 August 2022."
+  },
+  {
+    "id": "osl_009",
+    "slug": "oslo",
+    "name": "The Oak of Ullern Terrasse",
+    "species": "Pedunculate Oak (Quercus robur)",
+    "age_estimate": "over 200 years",
+    "age_min": 200,
+    "age_max": null,
+    "girth_cm": 400,
+    "height_m": null,
+    "location": {
+      "address": "Øvre Ullern terrasse, at Åsbakken, Oslo",
+      "latitude": 59.930556,
+      "longitude": 10.6501,
+      "neighbourhood": "Ullern"
+    },
+    "story": "You can walk right up to this oak, which is more than 200 years old. It is over four metres around and has been protected by law since 21 November 1959. There is no fence and no garden between you and the trunk. Come in winter too, when the bare crown shows how far it reaches over the road.",
+    "how_to_recognise": "You can recognise it by the tall trunk, over four metres around, right at the edge of the road. It stands where Øvre Ullern terrasse meets Åsbakken.",
+    "verified_sources": [
+      "https://faktaark.naturbase.no/?id=VV00002663",
+      "https://no.wikipedia.org/wiki/Ullern_Terrasse/Åsbakken_naturminne"
+    ],
+    "official_register": {
+      "name": "Norwegian nature monument, Naturbase (VV00002663)",
+      "url": "https://faktaark.naturbase.no/?id=VV00002663"
+    },
+    "access": "Right beside a residential street. Free.",
+    "location_precision": "confirmed",
+    "pin_source": {
+      "kind": "OpenStreetMap node",
+      "ref": "natural=tree, 3 m from the register centre",
+      "date": "2026-12-16"
+    },
+    "curation_status": "flagged",
+    "verify_notes": "Protected 21 November 1959. Over 200 years and more than 4 m around. The coordinate on Norwegian Wikipedia belongs to another tree. Photograph 25 December 2023, in snow."
+  },
+  {
+    "id": "osl_010",
+    "slug": "oslo",
+    "name": "The Oak of Risbakken",
+    "species": "Pedunculate Oak (Quercus robur)",
+    "age_estimate": "about 280 years",
+    "age_min": null,
+    "age_max": null,
+    "girth_cm": 524,
+    "height_m": null,
+    "location": {
+      "address": "Risbakken 22, Oslo",
+      "latitude": 59.944439,
+      "longitude": 10.699943,
+      "neighbourhood": "Ris"
+    },
+    "story": "Some of the holes in this oak have been closed with metal plates. In the summer of 2002 researchers set twelve insect traps around it and caught a string of rare species, beetles above all. The tree was put at 250 years in 1992. Thirty years later it was 5.24 metres around, and the surveyors still found it vital. It has been protected since 1958.",
+    "how_to_recognise": "You can recognise it by the narrow, slightly lopsided crown, rising above a high hedge beside a pale house. It stands in the garden of Risbakken 22.",
+    "verified_sources": [
+      "https://faktaark.naturbase.no/?id=VV00002168",
+      "https://lager.biofokus.no/biofokus-rapport/biofokusrapport2022-072.pdf",
+      "https://no.wikipedia.org/wiki/Risbakken_22_naturminne"
+    ],
+    "official_register": {
+      "name": "Norwegian nature monument, Naturbase (VV00002168)",
+      "url": "https://faktaark.naturbase.no/?id=VV00002168"
+    },
+    "access": "In a private garden. Look over the hedge from the street and do not enter. The pin is on the street.",
+    "location_precision": "confirmed",
+    "pin_source": {
+      "kind": "official register coordinate",
+      "ref": "VV00002168 centre 59.944394, 10.700192; the pin is moved 15 m to the street",
+      "date": "2026-12-16"
+    },
+    "curation_status": "flagged",
+    "verify_notes": "Protected 1 August 1958. BioFokus report 2022-72, visit of 8 March 2022: 524 cm, several cavities, vital, 250 years old in 1992 (so about 280 now). Photograph 28 December 2023."
+  },
+  {
+    "id": "bgo_001",
+    "slug": "bergen",
+    "name": "The Tveiterås Oak",
+    "species": "Pedunculate Oak (Quercus robur)",
+    "age_estimate": "not documented",
+    "age_min": null,
+    "age_max": null,
+    "girth_cm": 400,
+    "height_m": null,
+    "location": {
+      "address": "Grønnegrend 1, Tveiterås, Bergen",
+      "latitude": 60.32702,
+      "longitude": 5.350149,
+      "neighbourhood": "Nesttun"
+    },
+    "story": "In 2014 a hen of the woods was found on this oak, a frilly mushroom that was on Norway's red list at the time. The tree itself is four metres around and in good shape, with no hollow in sight. Its crown suggests that somebody cut it back when it was younger, but nobody is sure. It has been protected since 1967, and its dead branches are taken out regularly.",
+    "how_to_recognise": "You can recognise it by the thick, sound trunk, four metres around, at the edge of a garden. It stands at the end of Grønnegrend, south of the lake Nesttunvatnet.",
+    "verified_sources": [
+      "https://faktaark.naturbase.no/?id=VV00002183"
+    ],
+    "official_register": {
+      "name": "Norwegian nature monument, Naturbase (VV00002183)",
+      "url": "https://faktaark.naturbase.no/?id=VV00002183"
+    },
+    "access": "At the edge of a private garden. Look from the lane and do not enter. The pin is on the lane.",
+    "location_precision": "confirmed",
+    "pin_source": {
+      "kind": "official register coordinate",
+      "ref": "VV00002183 centre 60.327012, 5.350056; the pin is moved 5 m to the lane",
+      "date": "2026-12-16"
+    },
+    "curation_status": "flagged",
+    "verify_notes": "Protected 2 January 1967. Girth 4 m, not visibly hollow, good condition (register text after the 2013 and 2014 visits). Grifola frondosa recorded 2014, vulnerable on the 2010 red list. No open photograph found."
+  },
+  {
+    "id": "kvd_001",
+    "slug": "kvinnherad",
+    "name": "Barlinda, the Yew of Varaldsøy",
+    "species": "European Yew (Taxus baccata)",
+    "age_estimate": "500 to 1,000 years",
+    "age_min": 500,
+    "age_max": 1000,
+    "girth_cm": 560,
+    "height_m": 11,
+    "location": {
+      "address": "Møkjedalen, Varaldsøy, Kvinnherad",
+      "latitude": 60.130353,
+      "longitude": 6.004615,
+      "neighbourhood": "Varaldsøy"
+    },
+    "story": "You can crawl inside this yew. It stands in the woods on the island of Varaldsøy, in the Hardangerfjord, and it was 5.6 metres around in 2013. When conservationists described it in 1929, they called the yews here the largest in Scandinavia and guessed at 500 to 1,000 years, because an old yew grows so slowly. A smaller protected yew, 3.1 metres around, stands less than 50 metres away.",
+    "how_to_recognise": "You can recognise it by the partly hollow trunk, 5.6 metres around, with moss on the bark. It stands in the wood above Møkjedalen, on the marked path from Glebakka.",
+    "verified_sources": [
+      "https://faktaark.naturbase.no/?id=VV00002133",
+      "https://www.fjordnorway.com/en/see-and-do/the-old-yew-at-varaldsoy"
+    ],
+    "official_register": {
+      "name": "Norwegian nature monument, Naturbase (VV00002133)",
+      "url": "https://faktaark.naturbase.no/?id=VV00002133"
+    },
+    "access": "A marked walk from Glebakka, about an hour there and back. Varaldsøy is an island. Free.",
+    "location_precision": "confirmed",
+    "pin_source": {
+      "kind": "OpenStreetMap node",
+      "ref": "natural=tree, named Barlinda; the register centre is 10 m away",
+      "date": "2026-12-16"
+    },
+    "curation_status": "flagged",
+    "verify_notes": "Protected 7 February 1930 with a second yew. Measured 2013: 5.6 m and 3.1 m, both partly hollow with a rather thin crown and some dead branches. A third protected yew lower in Møkjedalen was nearly dead in 2013. The fjordnorway page gives 5.4 m as diameter, which must be girth. No open photograph found."
+  },
+  {
+    "id": "frg_001",
+    "slug": "frogn",
+    "name": "The Sogsti Oak",
+    "species": "Pedunculate Oak (Quercus robur)",
+    "age_estimate": "not documented",
+    "age_min": null,
+    "age_max": null,
+    "girth_cm": null,
+    "height_m": null,
+    "location": {
+      "address": "Sogstiveien, at Bjerkeveien, Frogn",
+      "latitude": 59.657136,
+      "longitude": 10.641659,
+      "neighbourhood": "Sogsti"
+    },
+    "story": "This oak looks like several trees at once. A bundle of stems rises from a single foot and spreads into one crown. It has been protected by law since 10 February 1928, and it stands on a small patch of grass between the roads. The patch is called Sogstieika, after the tree.",
+    "how_to_recognise": "You can recognise it by the bundle of stems rising from one foot. It stands on a patch of grass where Sogstiveien meets Bjerkeveien.",
+    "verified_sources": [
+      "https://faktaark.naturbase.no/?id=VV00002072",
+      "https://no.wikipedia.org/wiki/Nordre_Sogsti_naturminne"
+    ],
+    "official_register": {
+      "name": "Norwegian nature monument, Naturbase (VV00002072)",
+      "url": "https://faktaark.naturbase.no/?id=VV00002072"
+    },
+    "access": "On a public green beside the road. Free.",
+    "location_precision": "confirmed",
+    "pin_source": {
+      "kind": "OpenStreetMap node",
+      "ref": "the small park named Sogstieika; the register centre is at the tree, 8 m from Sogstiveien",
+      "date": "2026-12-16"
+    },
+    "curation_status": "flagged",
+    "verify_notes": "Protected 10 February 1928 as Nordre Sogsti naturminne. Street-level imagery of October 2022 shows it in place. No girth or age found, and no open photograph."
+  },
+  {
+    "id": "idr_001",
+    "slug": "inderoy",
+    "name": "The Wild Apple of Letnes",
+    "species": "Wild Apple Tree (Malus sylvestris)",
+    "age_estimate": "not documented",
+    "age_min": null,
+    "age_max": null,
+    "girth_cm": 203,
+    "height_m": null,
+    "location": {
+      "address": "Letnes, Inderøy",
+      "latitude": 63.90125,
+      "longitude": 11.122525,
+      "neighbourhood": "Letnes"
+    },
+    "story": "This apple tree fell over in 1992 and kept growing. Until that storm it stood about ten metres high, the northernmost wild apple in the world with the shape of a tree. Now its three great trunks lie spread out in the grass, covered in moss. New shoots rise from them and from the ground around. A deed of 1890 already mentions the tree, and it has been protected since 1924.",
+    "how_to_recognise": "You can recognise it by the long, mossy trunks lying on the ground, with young shoots growing up from them. It stands at the edge of the wood behind the fields at Letnes.",
+    "verified_sources": [
+      "https://faktaark.naturbase.no/?id=VV00002091",
+      "https://no.wikipedia.org/wiki/Villapalen_på_Letnes"
+    ],
+    "official_register": {
+      "name": "Norwegian nature monument, Naturbase (VV00002091)",
+      "url": "https://faktaark.naturbase.no/?id=VV00002091"
+    },
+    "access": "A path of a few hundred metres runs along the fields from Letnes, shown on the information board. Free.",
+    "location_precision": "confirmed",
+    "pin_source": {
+      "kind": "geotagged photograph",
+      "ref": "Commons, Villapalen på Letnes 2.jpg, 21 August 2016; agrees with the map on the information board",
+      "date": "2026-12-16"
+    },
+    "curation_status": "flagged",
+    "verify_notes": "Protected 1 February 1924. The register's own point lies on the farm, about 240 m south, so the geotagged photograph and the board's map are used. The 2015 board says the stump is just over two metres high and 203 cm around at the base, with living shoots from two of the trunks. The register asks for the tree's state to be checked. Photograph August 2016."
+  }
+]

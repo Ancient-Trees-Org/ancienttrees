@@ -1,0 +1,63 @@
+{
+  "city": "Frogn",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Frogn lies on the east side of the Oslofjord, south of Oslo, with Drøbak as its main town. One of its oaks has been protected since 1928 and now stands on a green between the roads. People call it Sogstieika, and the green has the same name. The oak has not one trunk but a whole bundle of stems. You can walk up to it for free.",
+  "meta_description": "The Sogsti Oak in Frogn has been protected since 1928. It stands on its own patch of green beside Sogstiveien.",
+  "hero_tree_id": "frg_001",
+  "oldest_tree_id": "frg_001",
+  "question_meta": "The Sogsti Oak, protected since 1928, is the most remarkable old tree we know in Frogn.",
+  "question_answer": "The most remarkable old tree we know in Frogn is the Sogsti Oak, protected since 10 February 1928. It stands on a patch of grass where Sogstiveien meets Bjerkeveien, and you can see it for free. No source gives its age.",
+  "question_context": "The official register calls it Nordre Sogsti naturminne, after the place. A naturminne is a nature monument, usually a single tree that is protected by law. About two hundred of them are left in Norway, and the current law no longer makes new ones. This one is from the early years. The register gives no girth, no height and no age for it, only the date and the name. If you go and see it, you can easily measure it yourself. The green is open, and the road passes a few metres away. In spring the new leaves are a light yellow green. You see the bundle of stems best before the crown has filled in, when the whole shape is still open.\n\nThis oak looks like several trees at once. A bundle of stems rises from a single foot and spreads into one crown. It has been protected by law since 10 February 1928, and it stands on a small patch of grass between the roads. The patch is called Sogstieika, after the tree.",
+  "faq": [
+    {
+      "q": "How old is the Sogsti Oak?",
+      "a": "No source we know of says. It was already worth protecting in 1928."
+    },
+    {
+      "q": "Is it free to visit?",
+      "a": "Yes. It stands on a public green beside the road."
+    }
+  ],
+  "trees": [
+    {
+      "id": "frg_001",
+      "name": "The Sogsti Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "location": {
+        "address": "Sogstiveien, at Bjerkeveien, Frogn",
+        "latitude": 59.657136,
+        "longitude": 10.641659,
+        "neighbourhood": "Sogsti"
+      },
+      "story": "This oak looks like several trees at once. A bundle of stems rises from a single foot and spreads into one crown. It has been protected by law since 10 February 1928, and it stands on a small patch of grass between the roads. The patch is called Sogstieika, after the tree.",
+      "how_to_recognise": "You can recognise it by the bundle of stems rising from one foot. It stands on a patch of grass where Sogstiveien meets Bjerkeveien.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=VV00002072",
+        "https://no.wikipedia.org/wiki/Nordre_Sogsti_naturminne"
+      ],
+      "official_register": {
+        "name": "Norwegian nature monument, Naturbase (VV00002072)",
+        "url": "https://faktaark.naturbase.no/?id=VV00002072"
+      },
+      "access": "On a public green beside the road. Free.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "OpenStreetMap node",
+        "ref": "the small park named Sogstieika; the register centre is at the tree, 8 m from Sogstiveien",
+        "date": "2026-12-16"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Protected 10 February 1928 as Nordre Sogsti naturminne. Street-level imagery of October 2022 shows it in place. No girth or age found, and no open photograph.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

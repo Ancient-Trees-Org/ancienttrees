@@ -1,0 +1,70 @@
+{
+  "city": "Bygland",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Bygland lies in the valley of Setesdal, in the south of Norway. In Grendi an ancient oak leans beside road 9, with room for twenty-one children in its hollow trunk. People brought it food and beer, because a spirit was thought to live in it. Its age is put at anything from 600 to 1,000 years, and chains hold the trunk together. It is free to look at.",
+  "meta_description": "The Lande Oak in Grendi, Bygland, is 7.6 metres around and hollow. In 1931 twenty-one children stood inside it at once.",
+  "hero_tree_id": "bgl_001",
+  "oldest_tree_id": "bgl_001",
+  "question_meta": "The Lande Oak in Grendi is Bygland's most remarkable old tree, with estimates from 600 to 1,000 years.",
+  "question_answer": "The most remarkable old tree in Bygland is the Lande Oak in Grendi, with age estimates from 600 to 1,000 years. It stands beside road 9, about 100 metres south of Årdal church, and you can see it for free.",
+  "question_context": "In the valley the tree is known as Landeeika or Landeeiki, and it has long been a landmark. An old postcard shows a girl in the local costume in front of a trunk many times her width. A survey in October 2018 found the crown fairly vital, above a hollow trunk held by chains. One book on the forests of Agder says the tree was hurt badly when the lake, Byglandsfjord, was regulated. It is still standing, right beside the road through the valley, and passing drivers can stop for it.\n\nIn 1931, twenty-one visiting children stood inside this oak, all at the same time. People once brought it food and beer at feasts, because a spirit lived in it. The trunk is hollow, it leans, and chains hold it. It measured 7.6 metres around in 2018. Nobody can count the rings of a hollow tree, so the guesses about its age run from 600 to 1,000 years.",
+  "faq": [
+    {
+      "q": "Where is the Lande Oak?",
+      "a": "Beside road 9 in Grendi, about 100 metres south of Årdal church."
+    },
+    {
+      "q": "Why is its age so uncertain?",
+      "a": "The trunk is hollow, so there are no rings left to count."
+    }
+  ],
+  "trees": [
+    {
+      "id": "bgl_001",
+      "name": "The Lande Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "600 to 1,000 years",
+      "age_min": 600,
+      "age_max": 1000,
+      "girth_cm": 760,
+      "location": {
+        "address": "Riksvei 9, Grendi, Bygland",
+        "latitude": 58.70531,
+        "longitude": 7.824626,
+        "neighbourhood": "Grendi"
+      },
+      "story": "In 1931, twenty-one visiting children stood inside this oak, all at the same time. People once brought it food and beer at feasts, because a spirit lived in it. The trunk is hollow, it leans, and chains hold it. It measured 7.6 metres around in 2018. Nobody can count the rings of a hollow tree, so the guesses about its age run from 600 to 1,000 years.",
+      "how_to_recognise": "You can recognise it by the leaning, hollow trunk, held by chains. It stands at the edge of a field beside road 9 in Grendi, about 100 metres south of Årdal church.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=BN00023358",
+        "https://avtrykk.no/landeeika-landemerket-i-grendi",
+        "https://no.wikipedia.org/wiki/Landeeika"
+      ],
+      "official_register": {
+        "name": "Naturbase, large old trees (hollow oaks) (BN00023358)",
+        "url": "https://faktaark.naturbase.no/?id=BN00023358"
+      },
+      "access": "Beside road 9, free to look at. Park at the church rather than on the road.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "OpenStreetMap node",
+        "ref": "natural=tree, named Landeeika",
+        "date": "2026-12-16"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Survey of 5 October 2018: 760 cm, hollow, leaning, chained, fairly vital crown. Local names Landeeika, Landeeiki. Photograph April 2019, low evening sun, bare.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Landeeiki_Grendi_040419.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Geir Daasvatn, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Landeeiki_Grendi_040419.jpg",
+        "status": "approved",
+        "width": 2048,
+        "height": 1224,
+        "taken_month": 4,
+        "taken_month_basis": "file date 2019-04-04"
+      }
+    }
+  ]
+}

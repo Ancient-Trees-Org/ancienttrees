@@ -17527,6 +17527,14 @@
       "tokens": 60000,
       "trees": 1,
       "note": "Estimated. Opus, the Newlands Corner yew (a reader's tip) with its place texts and titles; the Albert Park figs held, no source names one fig or its point."
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "verify",
+      "target": "norway",
+      "tokens": 903000,
+      "trees": 19,
+      "note": "No agents: verified, written and photo-judged by the session itself, so this covers verify and write. Measured from the session transcript as new input (785,000, including a rewrite after a context summary) plus output (118,000) up to the commit; cached re-reads not counted. Three times the 300,000 estimated: many register pages opened one by one in the browser."
     }
   ]
 }

@@ -1,0 +1,64 @@
+{
+  "city": "Horten",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Horten is a harbour town on the west side of the Oslofjord. Its oldest tree is an oak at Falkensten, in the north of the town, where a naval hero is said to have moored his ship. The oak is hollow, split in two and held up by steel beams, and it still comes into leaf. The bay beside it is named after the same man, Tordenskiold. You can walk to it and look at it for free.",
+  "meta_description": "Tordenskiold's Oak in Horten is said to be 800 to 1,000 years old. A naval hero is said to have moored his ship to it.",
+  "hero_tree_id": "htn_001",
+  "oldest_tree_id": "htn_001",
+  "question_meta": "Horten's oldest tree is Tordenskiold's Oak, put at 800 to 1,000 years. It stands at Falkensten, in the north of the town.",
+  "question_answer": "The oldest tree in Horten is Tordenskiold's Oak, which local sources put at 800 to 1,000 years. It stands inside a fence near Kjølhalstien, in the north of the town, and you can see it for free.",
+  "question_context": "In 1990 a national contest for the thickest oak gave this one 10.24 metres. When all the protected trees in the county were checked in the summer of 2022, the inspector found it in poor condition and noted that it needs care, but there were leaves on it. Nobody can date a hollow trunk exactly, so the 800 to 1,000 years remains an estimate. It was protected by law in December 1921, when it was much stronger.\n\nNorway's naval hero Tordenskiold is said to have tied his ship to this oak some 300 years ago, when he careened her in the bay to work on the hull. The bay now carries his name. The trunk is hollow and has split in two, right down to the ground. Steel beams hold up what is left of the crown. In 1993 there was a plan to take the tree down, and Horten would not have it.",
+  "faq": [
+    {
+      "q": "Why is it called Tordenskiold's Oak?",
+      "a": "Peter Wessel Tordenskiold, a naval hero of the early 1700s, is said to have moored his ship to it while she was careened in the bay."
+    },
+    {
+      "q": "Can you visit it?",
+      "a": "Yes. You can look at it for free from outside the fence, near Kjølhalstien."
+    }
+  ],
+  "trees": [
+    {
+      "id": "htn_001",
+      "name": "Tordenskiold's Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "800 to 1,000 years by local estimate",
+      "age_min": 800,
+      "age_max": 1000,
+      "girth_cm": 1200,
+      "location": {
+        "address": "Kjølhalstien, off Gamleveien, Horten",
+        "latitude": 59.432597,
+        "longitude": 10.454156,
+        "neighbourhood": "Falkensten"
+      },
+      "story": "Norway's naval hero Tordenskiold is said to have tied his ship to this oak some 300 years ago, when he careened her in the bay to work on the hull. The bay now carries his name. The trunk is hollow and has split in two, right down to the ground. Steel beams hold up what is left of the crown. In 1993 there was a plan to take the tree down, and Horten would not have it.",
+      "how_to_recognise": "You can recognise it by the hollow trunk, split in two down to the ground, and the steel beams under its branches. It stands inside a fence near Kjølhalstien, off Gamleveien.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=VV00002115",
+        "https://no.wikipedia.org/wiki/Tordenskioldeika"
+      ],
+      "official_register": {
+        "name": "Norwegian nature monument, Naturbase (VV00002115)",
+        "url": "https://faktaark.naturbase.no/?id=VV00002115"
+      },
+      "access": "Seen from outside the fence around the tree, near Kjølhalstien. Free.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "OpenStreetMap node",
+        "ref": "natural=tree, named; the register centre is 3 m away",
+        "date": "2026-12-16"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Protected 9 December 1921. Register (2022 inspection): poor condition, crown much reduced, trunk hollow and split to the ground, fire damage inside, steel supports. Girth over 12 m measured in 2011 a little below breast height; 10.24 m in 1990. Age is local tradition, 800 to 1,000 years. In leaf in the register photographs of summer 2022. Local Norwegian name Tordenskioldeika. Only CC BY-SA 3.0 photographs exist on Commons, so no photograph.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

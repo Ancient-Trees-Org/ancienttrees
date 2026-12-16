@@ -327,6 +327,9 @@
     "ardkinglas": [
       "Ardkinglas House"
     ],
+    "arendal": [
+      "Ārendāle"
+    ],
     "arezzo": [
       "アレッツォ",
       "Arecas",
@@ -732,6 +735,19 @@
       "Bêrgum",
       "IBergamo"
     ],
+    "bergen": [
+      "ベルゲン",
+      "Bergenas",
+      "Bergena",
+      "Björgvin",
+      "Berga",
+      "A' Bheirbhe",
+      "Bargen",
+      "Bergens",
+      "Bergn",
+      "Birgon",
+      "ma tomo Peken"
+    ],
     "berlin": [
       "Berlijn",
       "Berlino",
@@ -770,6 +786,13 @@
     ],
     "bioul": [
       "Biou"
+    ],
+    "birkenes": [
+      "Birkenes kommun",
+      "Birkenes kommune",
+      "Birkenesi vald",
+      "Birkenes kommuna",
+      "Kommun Birkenes"
     ],
     "birmingham": [
       "バーミンガム",
@@ -1115,6 +1138,14 @@
       "Busan Kóng-he̍k-chhī",
       "Pusano",
       "ma tomo Pusan"
+    ],
+    "bygland": [
+      "Byglands kommun",
+      "Bygland kommune",
+      "Bygland község",
+      "Byglandi vald",
+      "Byglands kommuna",
+      "Kommun Bygland"
     ],
     "cabeza-del-buey": [
       "Cabeça-del-Buei"
@@ -2207,6 +2238,13 @@
     "friedewald": [
       "Monte Kali"
     ],
+    "frogn": [
+      "フロン",
+      "Frogns kommun",
+      "Frogn kommune",
+      "Frogn község",
+      "Kommun Frogn"
+    ],
     "frydlant": [
       "Frýdlant v Čechách"
     ],
@@ -2562,6 +2600,9 @@
     ],
     "gresford": [
       "Gresffordd"
+    ],
+    "grimstad": [
+      "Qrimstad"
     ],
     "groningen": [
       "Groningue",
@@ -3433,6 +3474,11 @@
       "Kvams kommun",
       "Kvam herad",
       "Kommun Kvam"
+    ],
+    "kvinnherad": [
+      "Kvinnherads kommun",
+      "Kvinnherad kommune",
+      "Kommun Kvinnherad"
     ],
     "kyoto": [
       "Kioto",
@@ -6059,6 +6105,12 @@
       "Sofio",
       "Sofiya"
     ],
+    "sogndal": [
+      "Sogndals kommun",
+      "Sogndal kommune",
+      "Sogndalio savivaldybė",
+      "Kommun Sogndal"
+    ],
     "solingen": [
       "ゾーリンゲン",
       "Zolingenas",
@@ -6675,6 +6727,11 @@
     ],
     "ueki": [
       "植木町"
+    ],
+    "ullensvang": [
+      "Ullensvangs kommun",
+      "Ullensvang herad",
+      "Kommun Ullensvang"
     ],
     "ulricehamn": [
       "Ulrisehamn"
@@ -7339,6 +7396,7 @@
     "apollo-bay": "Apollo Bay",
     "aracena": "Sierra de Aracena",
     "ardkinglas": "Ardkinglas",
+    "arendal": "Arendal (town)",
     "arezzo": "Arezzo",
     "argoules": "Argoules",
     "argyroupoli": "Argyroupoli, Rethymno",
@@ -7399,6 +7457,7 @@
     "bentivoglio": "Bentivoglio, Emilia-Romagna",
     "berga-elster": "Berga, Thuringia",
     "bergamo": "Bergamo",
+    "bergen": "Bergen",
     "berlin": "Berlin",
     "bettws-newydd": "Bettws Newydd",
     "bialowieza": "Białowieża",
@@ -7407,6 +7466,7 @@
     "bilbao": "Bilbao",
     "bingley": "Bingley",
     "bioul": "Bioul",
+    "birkenes": "Birkenes Municipality",
     "birmingham": "Birmingham",
     "birmingham-alabama": "Birmingham, Alabama",
     "birr": "Birr, County Offaly",
@@ -7451,6 +7511,7 @@
     "bulat-pestivien": "Bulat-Pestivien",
     "bunratty": "Bunratty",
     "busan": "Busan",
+    "bygland": "Bygland Municipality",
     "cabeza-del-buey": "Cabeza del Buey",
     "cadiz": "Cádiz",
     "cagliari": "Cagliari",
@@ -7605,6 +7666,7 @@
     "estry": "Estry",
     "exeter": "Exeter",
     "exton": "Exton, Pennsylvania",
+    "faerder": "Færder Municipality",
     "fara-in-sabina": "Fara in Sabina",
     "farndon": "Farndon, Cheshire",
     "farnham": "Farnham",
@@ -7636,6 +7698,7 @@
     "freiburg": "Freiburg im Breisgau",
     "fribourg": "Fribourg",
     "friedewald": "Monte Kali",
+    "frogn": "Frogn",
     "frydlant": "Frýdlant",
     "fujikawaguchiko": "Fujikawaguchiko",
     "fukuoka": "Fukuoka",
@@ -7685,6 +7748,7 @@
     "great-smoky-mountains": "Great Smoky Mountains National Park",
     "grenada": "Grenada",
     "gresford": "Gresford",
+    "grimstad": "Grimstad (town)",
     "groningen": "Groningen",
     "groton": "Groton, Suffolk",
     "guaiba": "Guaíba",
@@ -7746,6 +7810,7 @@
     "horn-bremen": "International School of Bremen",
     "horni-bradlo": "Horní Bradlo",
     "horta": "Horta, Azores",
+    "horten": "Horten (town)",
     "houston": "Houston",
     "howrah": "Howrah",
     "hradek-u-susice": "Hrádek (Klatovy District)",
@@ -7762,6 +7827,7 @@
     "ilha-grande": "Ilha Grande",
     "imer": "Imer, Trentino",
     "imperia": "Imperia",
+    "inderoy": "Inderøy Municipality",
     "indianapolis": "Indianapolis",
     "inistioge": "Inistioge",
     "innimond": "Innimond",
@@ -7838,10 +7904,12 @@
     "krasnystaw": "Krasnystaw",
     "kremnica": "Kremnica",
     "krka-national-park": "Krka National Park",
+    "krodsherad": "Krødsherad",
     "ksiaz": "Książ Castle",
     "kumamoto": "Kumamoto",
     "kununurra": "Kununurra, Western Australia",
     "kvam": "Kvam Municipality",
+    "kvinnherad": "Kvinnherad Municipality",
     "kyoto": "Kyoto",
     "kyustendil": "Kyustendil",
     "la-adrada": "La Adrada",
@@ -7861,6 +7929,7 @@
     "lansing": "Lansing, Michigan",
     "lanzarote": "Lanzarote",
     "laren-gelderland": "Laren, Gelderland",
+    "larvik": "Larvik (town)",
     "las-vegas": "Las Vegas",
     "lausanne": "Lausanne",
     "le-guerno": "Le Guerno",
@@ -8150,6 +8219,7 @@
     "quito": "Quito",
     "rab": "Rab (island)",
     "radomsko": "Radomsko",
+    "raelingen": "Rælingen",
     "raesfeld": "Raesfeld",
     "rambynas": "Rambynas",
     "ramsau-am-dachstein": "Ramsau am Dachstein",
@@ -8267,6 +8337,7 @@
     "sliven": "Sliven",
     "smolyan": "Smolyan",
     "sofia": "Sofia",
+    "sogndal": "Sogndal Municipality",
     "solingen": "Solingen",
     "solon-springs": "Solon Springs, Wisconsin",
     "soreze": "Sorèze",
@@ -8371,6 +8442,7 @@
     "uda": "Uda, Nara",
     "ueda": "Ueda, Nagano",
     "ueki": "Ueki, Kumamoto",
+    "ullensvang": "Ullensvang Municipality",
     "ulricehamn": "Ulricehamn",
     "ulverston": "Ulverston",
     "unnan": "Unnan",
@@ -8535,6 +8607,7 @@
     "elleholm": "Elleholm",
     "estry": "Estry",
     "exton": "Exton, Pennsylvania",
+    "faerder": "Færder Municipality",
     "farnham": "Farnham",
     "felsomocsolad": "Felsőmocsolád",
     "florence-court": "Florence Court",
@@ -8560,6 +8633,8 @@
     "hoor": "Höör",
     "horni-bradlo": "Horní Bradlo",
     "horta": "Horta, Azores",
+    "horten": "Horten (town)",
+    "inderoy": "Inderøy Municipality",
     "ipswich": "Ipswich",
     "itchen-abbas": "Itchen Abbas",
     "jarvselja": "Järvselja",
@@ -8575,8 +8650,10 @@
     "kisantu": "Kisantu",
     "kozy": "Kozy",
     "krabi": "Krabi",
+    "krodsherad": "Krødsherad",
     "la-lande-patry": "La Lande-Patry",
     "lanercost": "Lanercost",
+    "larvik": "Larvik (town)",
     "lebec": "Lebec, California",
     "leggett": "Leggett, California",
     "liernu": "Liernu",
@@ -8638,6 +8715,7 @@
     "poynette": "Poynette, Wisconsin",
     "prety": "Préty",
     "pureora-forest-park": "Pureora Forest Park",
+    "raelingen": "Rælingen",
     "raesfeld": "Raesfeld",
     "richard-bong-state-recreation-area": "Richard Bong State Recreation Area",
     "rimov": "Římov (České Budějovice District)",

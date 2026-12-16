@@ -1,0 +1,65 @@
+{
+  "city": "Sogndal",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Sogndal lies on the north side of the Sognefjord and includes the village of Leikanger. Right beside the main road there stands one of the biggest oaks in Norway. It is called Skrivareiki, after the magistrate's house it stands beside. It is 5.45 metres around and healthy, and said to have been planted around 1750. You can see it for free.",
+  "meta_description": "Skrivareiki in Leikanger, Sogndal, is one of the biggest oaks in Norway: 5.45 metres around, over 25 metres high.",
+  "hero_tree_id": "sog_001",
+  "oldest_tree_id": "sog_001",
+  "question_meta": "Skrivareiki, the Magistrate's Oak in Leikanger, is Sogndal's most remarkable old tree, 5.45 metres around.",
+  "question_answer": "The most remarkable old tree in Sogndal is Skrivareiki, the Magistrate's Oak, in Leikanger. It is 5.45 metres around and more than 25 metres high. It stands on a lawn right beside the main road, and you can see it for free.",
+  "question_context": "In 1985 the municipality of Leikanger, which is now part of Sogndal, was given a prize for looking after this oak. It is more than 25 metres high. There was hardly a dead branch on it when it was surveyed. The branch tips over the road have been cut back a few times, and some of the lower branches were taken off over the years. Apart from that it has been left alone, and the surveyor advised keeping it that way.\n\nThe surveyor who measured this oak expects it to stand for centuries yet. It is 5.45 metres around, one of the biggest oaks in Norway, and shows no hollow at all. A steel cable holds up the heaviest branch, the one that reaches towards the old magistrate's house. The oak takes its name from that house. It is said to have been planted in the mid 1700s, but nobody has found the proof.",
+  "faq": [
+    {
+      "q": "How old is Skrivareiki?",
+      "a": "It is said to have been planted around 1750, but no sure source has been found."
+    },
+    {
+      "q": "Where is it?",
+      "a": "At Skrivargarden in Leikanger, right beside the main road."
+    }
+  ],
+  "trees": [
+    {
+      "id": "sog_001",
+      "name": "Skrivareiki, the Magistrate's Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "planted around 1750, it is said",
+      "girth_cm": 545,
+      "height_m": 25,
+      "location": {
+        "address": "Sognefjordvegen, Skrivargarden, Leikanger, Sogndal",
+        "latitude": 61.185919,
+        "longitude": 6.823583,
+        "neighbourhood": "Leikanger"
+      },
+      "story": "The surveyor who measured this oak expects it to stand for centuries yet. It is 5.45 metres around, one of the biggest oaks in Norway, and shows no hollow at all. A steel cable holds up the heaviest branch, the one that reaches towards the old magistrate's house. The oak takes its name from that house. It is said to have been planted in the mid 1700s, but nobody has found the proof.",
+      "how_to_recognise": "You can recognise it by the straight, very thick trunk with deeply furrowed bark, and no other tree close by. It stands on the lawn at Skrivargarden, right beside the main road in Leikanger.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=BN00070489",
+        "https://no.wikipedia.org/wiki/Skrivareiki"
+      ],
+      "official_register": {
+        "name": "Naturbase, large old trees (hollow oaks) (BN00070489)",
+        "url": "https://faktaark.naturbase.no/?id=BN00070489"
+      },
+      "access": "On a lawn right beside the main road. Free.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "OpenStreetMap node",
+        "ref": "natural=tree, named Skrivareiki; 3 m from Sognefjordvegen",
+        "date": "2026-12-16"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Surveyed 23 November 2009 and again for the 2013 county survey: 545 cm, no visible cavities, healthy and vital, largest southern limb held by a cable. Over 25 m high (Wikipedia). The planting date has no sure source. Commons photograph is CC BY 2.0, so no photograph.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

@@ -353,6 +353,141 @@
         "attribution": null,
         "status": "missing"
       }
+    },
+    {
+      "id": "osl_008",
+      "name": "The Abbot's Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "location": {
+        "address": "Elmholtveien 3, Oslo",
+        "latitude": 59.924741,
+        "longitude": 10.66765,
+        "neighbourhood": "Ullern"
+      },
+      "story": "This oak belongs to an abbot, at least by name. It is called Abbedeika, the abbot's oak, and which abbot is a question we have not been able to answer. It has been protected by law since 9 May 1930. It grows behind a garden wall, and its crown reaches out over the street.",
+      "how_to_recognise": "You can recognise it by the wide crown above a low garden wall, next to a dark wooden house. It stands at Elmholtveien 3.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=VV00002174",
+        "https://no.wikipedia.org/wiki/Elmholtveien_3_naturminne"
+      ],
+      "official_register": {
+        "name": "Norwegian nature monument, Naturbase (VV00002174)",
+        "url": "https://faktaark.naturbase.no/?id=VV00002174"
+      },
+      "access": "In a private garden. Look from the street and do not enter. The pin is on the street.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "VV00002174 centre 59.924721, 10.667507; the pin is on the street in front",
+        "date": "2026-12-16"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Protected 9 May 1930 as 'En eik (Abbedeika)'. The register marks it as threatened and in acute need of measures. No girth or age found. Photograph 8 August 2022.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Abbedeika_-_Elmholtveien_3_naturminne_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Far min, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Abbedeika_-_Elmholtveien_3_naturminne_01.jpg",
+        "status": "approved",
+        "width": 4000,
+        "height": 2252,
+        "taken_month": 8,
+        "taken_month_basis": "file date 2022-08-08"
+      }
+    },
+    {
+      "id": "osl_009",
+      "name": "The Oak of Ullern Terrasse",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "over 200 years",
+      "age_min": 200,
+      "girth_cm": 400,
+      "location": {
+        "address": "Øvre Ullern terrasse, at Åsbakken, Oslo",
+        "latitude": 59.930556,
+        "longitude": 10.6501,
+        "neighbourhood": "Ullern"
+      },
+      "story": "You can walk right up to this oak, which is more than 200 years old. It is over four metres around and has been protected by law since 21 November 1959. There is no fence and no garden between you and the trunk. Come in winter too, when the bare crown shows how far it reaches over the road.",
+      "how_to_recognise": "You can recognise it by the tall trunk, over four metres around, right at the edge of the road. It stands where Øvre Ullern terrasse meets Åsbakken.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=VV00002663",
+        "https://no.wikipedia.org/wiki/Ullern_Terrasse/Åsbakken_naturminne"
+      ],
+      "official_register": {
+        "name": "Norwegian nature monument, Naturbase (VV00002663)",
+        "url": "https://faktaark.naturbase.no/?id=VV00002663"
+      },
+      "access": "Right beside a residential street. Free.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "OpenStreetMap node",
+        "ref": "natural=tree, 3 m from the register centre",
+        "date": "2026-12-16"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Protected 21 November 1959. Over 200 years and more than 4 m around. The coordinate on Norwegian Wikipedia belongs to another tree. Photograph 25 December 2023, in snow.",
+      "age_max": null,
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Ullern_Terrasse-%C3%85sbakken_naturminne.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "Far min, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Ullern_Terrasse-%C3%85sbakken_naturminne.jpg",
+        "status": "approved",
+        "width": 2252,
+        "height": 3380,
+        "taken_month": 12,
+        "taken_month_basis": "file date 2023-12-25"
+      }
+    },
+    {
+      "id": "osl_010",
+      "name": "The Oak of Risbakken",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 280 years",
+      "girth_cm": 524,
+      "location": {
+        "address": "Risbakken 22, Oslo",
+        "latitude": 59.944439,
+        "longitude": 10.699943,
+        "neighbourhood": "Ris"
+      },
+      "story": "Some of the holes in this oak have been closed with metal plates. In the summer of 2002 researchers set twelve insect traps around it and caught a string of rare species, beetles above all. The tree was put at 250 years in 1992. Thirty years later it was 5.24 metres around, and the surveyors still found it vital. It has been protected since 1958.",
+      "how_to_recognise": "You can recognise it by the narrow, slightly lopsided crown, rising above a high hedge beside a pale house. It stands in the garden of Risbakken 22.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=VV00002168",
+        "https://lager.biofokus.no/biofokus-rapport/biofokusrapport2022-072.pdf",
+        "https://no.wikipedia.org/wiki/Risbakken_22_naturminne"
+      ],
+      "official_register": {
+        "name": "Norwegian nature monument, Naturbase (VV00002168)",
+        "url": "https://faktaark.naturbase.no/?id=VV00002168"
+      },
+      "access": "In a private garden. Look over the hedge from the street and do not enter. The pin is on the street.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "VV00002168 centre 59.944394, 10.700192; the pin is moved 15 m to the street",
+        "date": "2026-12-16"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Protected 1 August 1958. BioFokus report 2022-72, visit of 8 March 2022: 524 cm, several cavities, vital, 250 years old in 1992 (so about 280 now). Photograph 28 December 2023.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Risbakken_22_naturminne_02.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "Far min, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Risbakken_22_naturminne_02.jpg",
+        "status": "approved",
+        "width": 2201,
+        "height": 3375,
+        "taken_month": 12,
+        "taken_month_basis": "file date 2023-12-28"
+      }
     }
   ]
 }

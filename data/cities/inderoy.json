@@ -1,0 +1,69 @@
+{
+  "city": "Inderøy",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Inderøy lies on the inner Trondheimsfjord, in the middle of Norway. At Letnes a wild apple tree lies where a storm put it in 1992, and goes on growing. New shoots grow from the fallen trunks and from the ground around them. While it stood, it was the northernmost wild apple in the world with the shape of a tree. It has been protected since 1924, and a path leads to it.",
+  "meta_description": "The Wild Apple of Letnes in Inderøy blew over in 1992 and kept growing. It has been protected since 1924.",
+  "hero_tree_id": "idr_001",
+  "oldest_tree_id": "idr_001",
+  "question_meta": "The Wild Apple of Letnes is Inderøy's most remarkable tree. It fell in a storm in 1992 and is still growing.",
+  "question_answer": "The most remarkable old tree in Inderøy is the Wild Apple of Letnes, which fell in a storm in 1992 and is still growing. A path along the fields at Letnes leads to it, with an information board, and it is free to visit.",
+  "question_context": "While it stood, the tree tended to flower every other year, and in May 1989 it was covered in blossom. What is left of the base is a stump of just over two metres, 2.03 metres around at the foot. The wild apple is the crab apple, with small, sour fruit. Elsewhere in the north it grows as a bush. One or more of the new shoots may well grow into a good-sized tree here. The path to it runs along the fields.\n\nThis apple tree fell over in 1992 and kept growing. Until that storm it stood about ten metres high, the northernmost wild apple in the world with the shape of a tree. Now its three great trunks lie spread out in the grass, covered in moss. New shoots rise from them and from the ground around. A deed of 1890 already mentions the tree, and it has been protected since 1924.",
+  "faq": [
+    {
+      "q": "How old is the apple tree?",
+      "a": "Nobody knows. It is mentioned in a property deed of 1890."
+    },
+    {
+      "q": "Is it the same species as a garden apple?",
+      "a": "No. It is the wild crab apple, Malus sylvestris, with small, sour fruit."
+    }
+  ],
+  "trees": [
+    {
+      "id": "idr_001",
+      "name": "The Wild Apple of Letnes",
+      "species": "Wild Apple Tree (Malus sylvestris)",
+      "age_estimate": "not documented",
+      "girth_cm": 203,
+      "location": {
+        "address": "Letnes, Inderøy",
+        "latitude": 63.90125,
+        "longitude": 11.122525,
+        "neighbourhood": "Letnes"
+      },
+      "story": "This apple tree fell over in 1992 and kept growing. Until that storm it stood about ten metres high, the northernmost wild apple in the world with the shape of a tree. Now its three great trunks lie spread out in the grass, covered in moss. New shoots rise from them and from the ground around. A deed of 1890 already mentions the tree, and it has been protected since 1924.",
+      "how_to_recognise": "You can recognise it by the long, mossy trunks lying on the ground, with young shoots growing up from them. It stands at the edge of the wood behind the fields at Letnes.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=VV00002091",
+        "https://no.wikipedia.org/wiki/Villapalen_på_Letnes"
+      ],
+      "official_register": {
+        "name": "Norwegian nature monument, Naturbase (VV00002091)",
+        "url": "https://faktaark.naturbase.no/?id=VV00002091"
+      },
+      "access": "A path of a few hundred metres runs along the fields from Letnes, shown on the information board. Free.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "geotagged photograph",
+        "ref": "Commons, Villapalen på Letnes 2.jpg, 21 August 2016; agrees with the map on the information board",
+        "date": "2026-12-16"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Protected 1 February 1924. The register's own point lies on the farm, about 240 m south, so the geotagged photograph and the board's map are used. The 2015 board says the stump is just over two metres high and 203 cm around at the base, with living shoots from two of the trunks. The register asks for the tree's state to be checked. Photograph August 2016.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Villapalen_p%C3%A5_Letnes_1.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Orland, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Villapalen_p%C3%A5_Letnes_1.jpg",
+        "status": "approved",
+        "width": 1632,
+        "height": 1224,
+        "taken_month": 8,
+        "taken_month_basis": "file date 2016-08-21"
+      }
+    }
+  ]
+}

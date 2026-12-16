@@ -1,0 +1,71 @@
+{
+  "city": "Grimstad",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Grimstad is a small town on the south coast of Norway. In the park at Dømmesmoen stands a hollow oak with a story about a master thief. The thief was Gjest Bårdsen, who is said to have hidden inside it from the sheriff. The oak has also survived a heavy snowfall and a fire. It is put at 300 to 500 years, and you can visit it for free.",
+  "meta_description": "The Dømmesmoen Oak in Grimstad is hollow and 300 to 500 years old. A master thief is said to have hidden inside.",
+  "hero_tree_id": "gri_001",
+  "oldest_tree_id": "gri_001",
+  "question_meta": "The Dømmesmoen Oak, 300 to 500 years old, is Grimstad's most remarkable old tree. It stands in Dømmesmoen park.",
+  "question_answer": "The most remarkable old tree in Grimstad is the Dømmesmoen Oak, put at 300 to 500 years. It stands above the pond in Dømmesmoen park, with footpaths around it, and it is free to visit.",
+  "question_context": "A survey in 2012 gave the trunk about six metres around, and another source says 7.2 metres, with a height of 21 metres. The oak is probably a natural cross between Norway's two native oaks, the pedunculate and the sessile. The hollow was made by a fungus called chicken of the woods, which eats the old wood in the middle and leaves the living outside alone. That is why a tree can be empty and green at the same time. Footpaths run around it, above the pond.\n\nA master thief is said to have hidden inside this oak while the sheriff looked for him. He was Gjest Bårdsen, and the trunk is hollow enough to believe it. The tree has had worse visitors. Heavy snow broke several of its biggest limbs in March 1985, and around 2000 a New Year's rocket set it on fire. It still comes into full leaf.",
+  "faq": [
+    {
+      "q": "Who was Gjest Bårdsen?",
+      "a": "A famous Norwegian thief. The story goes that he escaped the sheriff by hiding inside this oak."
+    },
+    {
+      "q": "Is it free to visit?",
+      "a": "Yes. The oak stands in a park with footpaths around it."
+    }
+  ],
+  "trees": [
+    {
+      "id": "gri_001",
+      "name": "The Dømmesmoen Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "300 to 500 years",
+      "age_min": 300,
+      "age_max": 500,
+      "girth_cm": 720,
+      "height_m": 21,
+      "location": {
+        "address": "Dømmesmoen park, Grimstad",
+        "latitude": 58.354086,
+        "longitude": 8.576721,
+        "neighbourhood": "Dømmesmoen"
+      },
+      "story": "A master thief is said to have hidden inside this oak while the sheriff looked for him. He was Gjest Bårdsen, and the trunk is hollow enough to believe it. The tree has had worse visitors. Heavy snow broke several of its biggest limbs in March 1985, and around 2000 a New Year's rocket set it on fire. It still comes into full leaf.",
+      "how_to_recognise": "You can recognise it by the hollow trunk, about seven metres around, with footpaths on all sides. It stands above the pond in Dømmesmoen park.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=BN00088574",
+        "https://no.wikipedia.org/wiki/Dømmesmoeika",
+        "https://lokalhistoriewiki.no/wiki/Dømmesmoeika"
+      ],
+      "official_register": {
+        "name": "Naturbase, large old trees (hollow oaks) (BN00088574)",
+        "url": "https://faktaark.naturbase.no/?id=BN00088574"
+      },
+      "access": "In a park with footpaths around the tree. Free.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "OpenStreetMap node",
+        "ref": "natural=tree, named Dømmesmoeika",
+        "date": "2026-12-16"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Girth about 6 m in the 2012 survey, 7.2 m on Norwegian Wikipedia; age 300 to 400 years in the survey, about 500 on Wikipedia. Probably a cross between pedunculate and sessile oak. Photograph May 2018, before the leaves.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/The_old_oak_of_D%C3%B8mmesmoen.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Krg, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:The_old_oak_of_D%C3%B8mmesmoen.jpg",
+        "status": "approved",
+        "width": 4000,
+        "height": 6000,
+        "taken_month": 5,
+        "taken_month_basis": "file date 2018-05-10"
+      }
+    }
+  ]
+}

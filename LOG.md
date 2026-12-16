@@ -25,6 +25,15 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - **Six digits**: Hidde again, "waaaaay to long". Not switched: 161 people on Android typed a code in the last four days and build 15, the one in the store, refuses fewer than eight; the code on main today takes six. In the last seven days 16 people had a wrong code and 12 a short one.
 - **Idea, not built**: "Last used" on the sign-in button a person took before (Clerk and Better Auth ship it; no measured effect found). Seven days of sign-ins: Google 441, email 351, Apple 37.
 
+## 2026-12-16 session: Norway from 8 to 27 trees (Hidde: "Ja, start de run")
+
+- **New, in the app**: 19 trees, 11 with a photograph. Oslo 7 to 10 (Abbot's Oak, Ullern Terrasse, Risbakken); 15 new places: Horten, Birkenes, Ullensvang, Kvinnherad, Bygland, Rælingen, Krødsherad, Larvik, Færder (2), Grimstad, Arendal, Sogndal, Frogn, Inderøy, Bergen. Source files `data/research/norway-*.json`, builder `scripts/build_norway_2026_12_16.py`.
+- **Web pages wait for the pace**: the 29 New Zealand pages went out 2026-12-15 16:34, so 19 more the same 24 hours is past the cap of 25. After 16:34 on 12-16, add the 19 ids to `data/app-first-released.json` and deploy.
+- **The register page, not Wikipedia, says who is dead**: the protected elm at Løve (Larvik) died by August 2025; only the factsheet text at faktaark.naturbase.no/?id=VV... says so. It needs a browser (5 seconds to load); the API has names and points only.
+- **Photos**: the famous ones (Brureika, Tordenskioldeika, Den gamle mester, Natvigeika) have only CC BY-SA 3.0 pictures, so they ship without.
+- **Left**: reasons per tree in `data/leads/_famous-norway.json` and `data/leads/oslo.json`. Nearest to ready: John Colletts plass oak (photo, needs one fact), Asbjørnsens eik in Gjerdrum (needs proof it lives).
+- Cost about 903,000 tokens against 300,000 planned; no agents, the session read the register itself.
+
 ## 2026-12-16 session: where a spike came from, without Chrome
 
 - **Why**: the night search on Instagram and Facebook in Hidde's Chrome explained none of the 8 spikes it got since 12-07 (Chrome unreachable both nights). Hidde: "Yes, build 1 to 3".
