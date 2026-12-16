@@ -1,6 +1,10 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-16 night run (fourth attempt): nothing to ship
+
+- No claims, 0 READY leads, own research paused. Only 2 verified-unpublished trees exist (Taiwan 1, Wexford 1), under the six-candidate minimum for a write pass. Nothing dispatched, nothing shipped.
+
 ## 2026-12-16 night run (third attempt): nothing to ship
 
 - Pulled state: no claims standing, no READY leads, own research paused, every verified file in the open countries (Norway, Sweden, NZ) is already published. Remaining `--pending` entries are stale files or duplicates/id clashes that need hand checks, not stories. Nothing shipped.
