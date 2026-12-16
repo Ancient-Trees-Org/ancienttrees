@@ -1,6 +1,11 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-16 reader judge: a reader's photograph now leads the Ashcombe Sweet Chestnut (lon_048), the Commons lead held
+
+- **Changed**: a reader at Carshalton Park reported that the lead photo on the Ashcombe Sweet Chestnut (London, lon_048) showed a smaller tree on a road, not the Great Tree, and sent their own photograph through the app. Their photo is a massive burred veteran chestnut in open parkland, with a GPS fix about 60 m from the Great Tree's OSM point. Side by side, the two trunks do not match. The Commons photo ('Ashcombe Sweet Chestnut (3)') has no geotag, so we could not tell who was right. By the rule that the reader wins in that case, the Commons photo is held as possibly the wrong trunk and the reader's photograph now leads. The pin stays where it was: OSM and the Wikipedia list agree within 30 m. The reader's photo-live mail waits for the knock's flush. Report 1000210 contains their own words, so it was closed `holds` with no reply; the digest shows him those words.
+- **Nothing else waiting**: there were no copyright notices, note checks, reader edits, feedback, tips or mailed words. `reader_backlog.py --unjudged` was empty before and after this run.
+
 ## 2026-12-16 reader judge: the Buxted churchyard yew live (bxt_001)
 
 - **Live**: a reader sent, through the app, a photograph of the many-stemmed ancient yew in the churchyard of St Margaret the Queen, Buxted Park, East Sussex. The photo shows split, hollowing trunks around a dead stump, with a limb on a prop. The Ancient Yew Group's tree 316 matches it: a female yew just northeast of the church, 795 cm round at the ground in 2015, already painted as an old split tree in 1829. It is now buxted/bxt_001 with the reader's photograph leading. The pin is approximate because the reader placed it by hand, and it falls in the churchyard where the group puts the yew. The reader's age, about 2,000 years, is on the page as their estimate. Buxted is a new one-tree place, so it has no place page. Titles are in seven languages.
