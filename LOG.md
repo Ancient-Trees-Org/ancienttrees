@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-16 day run (third retry): same finding, nothing to ship
+
+Claims empty, 0 READY leads, no enrichment work, own research paused. health.py rung 2: the one red row is the Android bug rows already fixed in code and waiting on build 16 and the readers' confirmation, which needs the Mac and a device. Shipped nothing; no claim left behind.
+
 ## 2026-12-16 day run (second retry): checked, nothing to ship
 
 No claims standing. `leads.py --ready` is 0, `prepare.py --status` has no enrichment work, and own research is paused. The 451 "awaiting a writer" trees are stale research files whose entries are already published. health.py has one red row: the 2 open app bugs, both with tests written and waiting for the next build and a reader's confirmation. The web errors (`maplibregl is not defined`, a null `textContent`) are on 1 page and 1 report each, under the red bar, so left alone. Shipped nothing.
