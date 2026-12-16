@@ -52,4 +52,12 @@ class AccountTest {
         assertTrue(u.contains("provider=google&prompt=select_account&"))
         assertTrue(u.endsWith("redirect_to=ancienttrees%3A%2F%2Fauth-callback"))
     }
+
+    /** A used mail link is the link's fault, never "Google is not switched on" (2026-12-16). */
+    @Test fun aUsedMailLinkIsNotBlamedOnGoogle() {
+        val used = Account.fragment("error=access_denied&error_code=otp_expired&error_description=Email+link+is+invalid+or+has+expired")
+        assertEquals(Problem.LINK_USED, Account.refusal(used, "google"))
+        assertEquals(Problem.GOOGLE_OFF, Account.refusal(mapOf("error" to "access_denied"), "google"))
+        assertEquals(Problem.APPLE_OFF, Account.refusal(mapOf("error" to "access_denied"), "apple"))
+    }
 }

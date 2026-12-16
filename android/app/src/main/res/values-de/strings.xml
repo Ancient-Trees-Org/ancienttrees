@@ -44,6 +44,7 @@
     <string name="cancel">Abbrechen</string>
     <string name="problem_not_email">Das sieht nicht nach einer E-Mail-Adresse aus.</string>
     <string name="problem_send">Das ließ sich gerade nicht senden. Versuch es in einer Minute noch einmal.</string>
+    <string name="problem_no_mail">Diese Adresse kann keine Mails empfangen.</string>
     <string name="problem_link">Dieser Anmeldelink wurde schon benutzt oder ist abgelaufen. Fordere einen neuen an.</string>
     <string name="problem_google">Die Anmeldung mit Google hat nicht geklappt. Nimm vorerst deine E-Mail-Adresse.</string>
     <string name="problem_apple">Die Anmeldung mit Apple hat nicht geklappt. Nimm vorerst deine E-Mail-Adresse.</string>

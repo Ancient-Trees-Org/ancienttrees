@@ -44,6 +44,7 @@
     <string name="cancel">Annuleren</string>
     <string name="problem_not_email">Dat lijkt geen e-mailadres.</string>
     <string name="problem_send">Dat lukte nu niet. Probeer het over een minuut opnieuw.</string>
+    <string name="problem_no_mail">Dit adres kan geen mail ontvangen.</string>
     <string name="problem_link">Die inloglink is al gebruikt of verlopen. Vraag een nieuwe aan.</string>
     <string name="problem_google">Inloggen met Google lukte niet. Gebruik voorlopig je e-mail.</string>
     <string name="problem_apple">Inloggen met Apple lukte niet. Gebruik voorlopig je e-mail.</string>

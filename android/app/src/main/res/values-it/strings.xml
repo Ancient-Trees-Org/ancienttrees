@@ -44,6 +44,7 @@
     <string name="cancel">Annulla</string>
     <string name="problem_not_email">Non sembra un indirizzo email.</string>
     <string name="problem_send">Non siamo riusciti a inviarlo adesso. Riprova tra un minuto.</string>
+    <string name="problem_no_mail">Questo indirizzo non può ricevere posta.</string>
     <string name="problem_link">Quel link è già stato usato o è scaduto. Chiedine uno nuovo.</string>
     <string name="problem_google">L\'accesso con Google non ha funzionato. Per ora usa la tua email.</string>
     <string name="problem_apple">L\'accesso con Apple non ha funzionato. Per ora usa la tua email.</string>

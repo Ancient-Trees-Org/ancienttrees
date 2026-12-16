@@ -43,6 +43,7 @@
     <string name="cancel">キャンセル</string>
     <string name="problem_not_email">メールアドレスの形式が正しくないようです。</string>
     <string name="problem_send">いま送信できませんでした。1分後にもう一度お試しください。</string>
+    <string name="problem_no_mail">このアドレスはメールを受け取れません。</string>
     <string name="problem_link">このログインリンクは使用済みか、期限切れです。新しいリンクをリクエストしてください。</string>
     <string name="problem_google">Googleでログインできませんでした。今はメールをお使いください。</string>
     <string name="problem_apple">Appleでのサインインがうまくいきませんでした。今はメールをお使いください。</string>

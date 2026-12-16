@@ -68,7 +68,7 @@ class SignInWallWalk {
         assertTrue("the email step left the wall", exists("signin-wall"))
         rule.onNodeWithTag("signin-email-field").performTextInput("walk@example.org")
         rule.waitForIdle()
-        rule.onNodeWithTag("signin-email-send").performClick()
+        rule.tapInSight("signin-email-send", slow)
 
         rule.waitUntilAtLeastOneExists(hasTestTag("signin-change-address"), slow)
         assertTrue("the send never asked /auth/v1/otp", synchronized(asked) { asked.isNotEmpty() })

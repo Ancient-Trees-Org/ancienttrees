@@ -200,7 +200,7 @@ public final class Account {
     }
     /// WHICH problem, as one word for the "signin_step" event (2026-12-14,
     /// the same names Android's Problem enum sends: not_an_email,
-    /// could_not_send, code_short, code_wrong, link_used, apple_off,
+    /// could_not_send, no_mail, too_soon, no_signal, code_short, code_wrong, link_used, apple_off,
     /// google_off, plus apple_failed for Apple's own sheet). Never shown.
     public private(set) var problemKind: String?
 
@@ -470,10 +470,18 @@ public final class Account {
         var otp: [String: Any] = ["email": clean, "create_user": true]
         if let mail { otp["data"] = mail }
         let r = Supa.request("/auth/v1/otp?redirect_to=\(escaped)", body: otp)
-        guard let (_, resp) = try? await Net.data(for: r),
-              let http = resp as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
+        let answer = try? await Net.data(for: r)
+        let code = (answer?.1 as? HTTPURLResponse)?.statusCode ?? 0
+        guard (200..<300).contains(code) else {
             state = back
-            fail("could_not_send", String(localized: "We could not send that just now. Try again in a minute."))
+            // WHY no mail left (Account.kt sendProblem, 2026-12-16): an address whose domain
+            // takes no mail is told so, as on the website; no minute mends that one.
+            if let d = answer?.0, String(decoding: d, as: UTF8.self).contains("undeliverable:") {
+                fail("no_mail", String(localized: "That address can't receive mail."))
+            } else {
+                fail(code == 429 ? "too_soon" : code == 0 ? "no_signal" : "could_not_send",
+                     String(localized: "We could not send that just now. Try again in a minute."))
+            }
             return
         }
         state = .codeSent(email: clean)
@@ -540,10 +548,11 @@ public final class Account {
             // Once per hash (Android, 2026-12-13: the link arrived twice in one
             // second and the refused second spend put the sign-in back up).
             guard spentHashes.insert(hash).inserted else { return session != nil }
-            state = .working
-            problem = nil
+            if session == nil { state = .working; problem = nil }
             let r = Supa.request("/auth/v1/verify", body: ["token_hash": hash, "type": type])
             guard let parsed = await Self.send(r) else {
+                // A used link signs nobody out (Account.kt linkRefused, 2026-12-16).
+                guard session == nil else { return false }
                 state = .signedOut
                 fail("link_used", String(localized: "That sign-in link has already been used, or it has expired. Ask for a new one."))
                 return false
@@ -557,11 +566,12 @@ public final class Account {
         // on session(from:) below records having already been made once.
         let tokens = OAuth.fragment(of: url)
         guard let refresh = tokens["refresh_token"], !refresh.isEmpty else { return false }
-        state = .working
-        problem = nil
+        if session == nil { state = .working; problem = nil }
         let r = Supa.request("/auth/v1/token?grant_type=refresh_token",
                              body: ["refresh_token": refresh])
         guard let parsed = await Self.send(r) else {
+            // A used link signs nobody out (Account.kt linkRefused, 2026-12-16).
+            guard session == nil else { return false }
             state = .signedOut
             fail("link_used", String(localized: "That sign-in link has already been used, or it has expired. Ask for a new one."))
             return false

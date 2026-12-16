@@ -45,6 +45,7 @@
     <string name="cancel">Cancel</string>
     <string name="problem_not_email">That does not look like an email address.</string>
     <string name="problem_send">We could not send that just now. Try again in a minute.</string>
+    <string name="problem_no_mail">That address can\'t receive mail.</string>
     <string name="problem_link">That sign-in link has already been used, or it has expired. Ask for a new one.</string>
     <string name="problem_google">Google sign-in did not work. Use your email for now.</string>
     <string name="problem_apple">Apple sign-in did not work. Use your email for now.</string>

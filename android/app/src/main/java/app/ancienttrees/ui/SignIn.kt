@@ -142,7 +142,8 @@ private fun problemText(p: Problem): String = if (p == Problem.CODE_SHORT) strin
 else stringResource(
     when (p) {
         Problem.NOT_AN_EMAIL -> R.string.problem_not_email
-        Problem.COULD_NOT_SEND -> R.string.problem_send
+        Problem.COULD_NOT_SEND, Problem.TOO_SOON, Problem.NO_SIGNAL -> R.string.problem_send
+        Problem.NO_MAIL -> R.string.problem_no_mail
         Problem.LINK_USED -> R.string.problem_link
         Problem.GOOGLE_OFF -> R.string.problem_google
         Problem.APPLE_OFF -> R.string.problem_apple

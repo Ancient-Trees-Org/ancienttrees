@@ -44,6 +44,7 @@
     <string name="cancel">Cancelar</string>
     <string name="problem_not_email">Eso no parece una dirección de correo.</string>
     <string name="problem_send">No hemos podido enviarlo ahora. Inténtalo dentro de un minuto.</string>
+    <string name="problem_no_mail">Esa dirección no puede recibir correo.</string>
     <string name="problem_link">Ese enlace ya se ha usado o ha caducado. Pide uno nuevo.</string>
     <string name="problem_google">No se ha podido iniciar sesión con Google. Usa tu correo por ahora.</string>
     <string name="problem_apple">No se ha podido iniciar sesión con Apple. Usa tu correo por ahora.</string>
