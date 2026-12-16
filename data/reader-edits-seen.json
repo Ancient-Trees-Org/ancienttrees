@@ -99,6 +99,22 @@
     "species": null
    }
   },
+  "025d5b96-661a-498c-a6b3-6b1033b3865a": {
+   "seen_at": "2026-12-16T16:59:36",
+   "tree": "paris/par_078",
+   "values": {
+    "age": "Planted in 1933",
+    "girth_cm": 225,
+    "lat": 48.842503,
+    "lng": 2.297348,
+    "months": [
+     12
+    ],
+    "name": "Heart-leaved Alder in Paris",
+    "note": null,
+    "species": "Heart-leaved Alder (Alnus cordata)"
+   }
+  },
   "0269d848-f4e2-40db-9157-8f6f951a34c6": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "sagole/sgl_001",
