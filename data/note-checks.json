@@ -945,12 +945,9 @@
    "kinds": [
     "given"
    ],
-   "updated_at": "2026-12-15T10:54:41.174348+00:00",
-   "flagged": "2026-12-15T11:01:20",
-   "status": "closed",
-   "outcome": "holds",
-   "what": "already on the page: the tree's name and the age of about 1,800 years are in the story and fields",
-   "closed": "2026-12-15"
+   "updated_at": "2026-12-16T20:40:31.452764+00:00",
+   "flagged": "2026-12-16T20:41:13",
+   "status": "open"
   },
   "p_93268936c7d94f408d689cef|ddg_001": {
    "tree_id": "ddg_001",
