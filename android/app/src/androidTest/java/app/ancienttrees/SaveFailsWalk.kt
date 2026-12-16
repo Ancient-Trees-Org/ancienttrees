@@ -33,7 +33,8 @@ class SaveFailsWalk {
         ActivityScenario.launch<MainActivity>(intent).use {
             rule.waitUntilAtLeastOneExists(hasTestTag("tree-save"), 60_000)
             rule.onNodeWithTag("tree-save").performClick()
-            rule.waitUntilAtLeastOneExists(hasText(context.getString(R.string.note_failed)), 30_000)
+            // The first words only: the last space is a no-break one when the line wraps (Text.kt).
+            rule.waitUntilAtLeastOneExists(hasText(context.getString(R.string.note_failed).substringBefore('.'), substring = true), 30_000)
         }
     }
 }
