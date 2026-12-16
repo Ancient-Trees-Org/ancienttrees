@@ -245,6 +245,7 @@
     <string name="we_read_every_tip">すべての情報に目を通しています。</string>
     <string name="done">完了</string>
     <string name="report_needs_account">アカウントがあれば木を送れて、その後どうなったかも確認できます。</string>
+    <string name="feedback_needs_account">アカウントがあればフィードバックを送れて、返信も受け取れます。</string>
     <!-- /tree page -->
     <!-- snack -->
     <string name="snack_added">「行きたい木」に追加しました</string>

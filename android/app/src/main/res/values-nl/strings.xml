@@ -246,6 +246,7 @@
     <string name="we_read_every_tip">We lezen elke tip.</string>
     <string name="done">Klaar</string>
     <string name="report_needs_account">Met een account kun je een boom sturen en volgen wat ermee gebeurt.</string>
+    <string name="feedback_needs_account">Met een account kun je feedback sturen en krijg je antwoord van ons.</string>
     <!-- /tree page -->
     <!-- snack -->
     <string name="snack_added">Toegevoegd aan Wil ik bezoeken</string>

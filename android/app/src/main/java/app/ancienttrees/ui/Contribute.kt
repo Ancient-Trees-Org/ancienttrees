@@ -201,7 +201,7 @@ fun ContributeSheet(
                 !signedIn -> Column(group) {
                     // One element the size of its cell, as the iPhone's Form row reads
                     // (63.7 with its padding; the words alone read 31 and a 15 gap).
-                    val needs = stringResource(R.string.report_needs_account)
+                    val needs = stringResource(if (feedbackMode) R.string.feedback_needs_account else R.string.report_needs_account)
                     Box(Modifier.fillMaxWidth().semantics { contentDescription = needs }.padding(horizontal = 16.dp, vertical = 15.dp)) {
                         Text(needs, fontSize = 13.sp, color = brand.inkSoft, modifier = Modifier.clearAndSetSemantics {})
                     }

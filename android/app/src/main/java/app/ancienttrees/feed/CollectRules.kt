@@ -12,6 +12,9 @@ import kotlin.math.atan2
 import kotlin.math.cos
 
 object CollectRules {
+    /** A tree's name inside a sentence (CollectSheet.midSentence): only a leading "The " changes. */
+    fun midSentence(name: String): String = if (name.startsWith("The ")) "the " + name.drop(4) else name
+
     /**
      * Whether the place step, opened before the phone had a fix (it then shows
      * Dam square), moves to the person now: only while it is the step on

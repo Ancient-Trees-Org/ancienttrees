@@ -1196,7 +1196,8 @@ private fun ColumnScope.TickedStep(t: Tree, newFind: Boolean, pinReported: Boole
 
     SheetIconTile(if (newFind) Sym.VerifiedFill else Sym.ImageFill)
     Spacer(Modifier.height(16.dp))
-    SheetTitleText(stringResource(if (newFind) R.string.cf_you_found else R.string.cf_photo_added, t.shownName))
+    // "You found the Wilhelminalinde", as English writes it mid-sentence (CollectSheet.midSentence).
+    SheetTitleText(if (newFind) stringResource(R.string.cf_you_found, CollectRules.midSentence(t.shownName)) else stringResource(R.string.cf_photo_added, t.shownName))
     val age = CollectRules.ageNeedsOld(t.age)?.let { needs -> if (needs) stringResource(R.string.cf_age_old, t.age!!.trim()) else t.age!!.trim() }
     SheetMessageText(listOfNotNull(t.shownCommonName.ifEmpty { null }, age).joinToString(", "))
     if (pinReported) SheetFootnoteText(stringResource(R.string.cf_pin_thanks))

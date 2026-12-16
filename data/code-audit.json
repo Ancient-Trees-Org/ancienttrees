@@ -2023,7 +2023,7 @@
    "surface": "APP",
    "kind": "BUG",
    "file": "android/",
-   "summary": "Android: tapping a tree sometimes shows nothing until the app is left and reopened, then the tree's details appear; the app seems to freeze regularly (feedback 2557, app-profile, 2026-12-14). 2026-12-15: likely cause fixed in 204c20026 (whole catalogue fetched on every return filled the memory and froze the app), on main for Android build 16; the dead tap itself was never reproduced. Stays open, so no mail claims it, until build 16 is live and app_crashes.py --hangs is read.",
+   "summary": "Android: tapping a tree sometimes shows nothing until the app is left and reopened, then the tree's details appear; the app seems to freeze regularly (feedback 2557, app-profile, 2026-12-14). 2026-12-15: likely cause fixed in 204c20026 (whole catalogue fetched on every return filled the memory and froze the app), on main for Android build 16; the dead tap itself was never reproduced. Stays open, so no mail claims it, until build 16 is live and app_crashes.py --hangs is read. 2026-12-16: a second way to a dead app found, proven and fixed: a tap just after a sheet starts closing left an invisible window that took every tap (SheetGoesWalk.kt; 4 of 12 double taps on a slow emulator in build 15, 0 of 12 after). Very probably what this reader met; not certain.",
    "first_seen": "2026-12-14",
    "status": "open",
    "found_by": "reader",
@@ -2064,6 +2064,90 @@
    "test": "scripts/test_pin_dialog.py",
    "reader_line": "moving a tree's pin on the website now tells us which tree you moved",
    "fixed_in": "1efadd79e"
+  },
+  {
+   "id": "ESC-2026-12-16-android-a-tap-within-a-quarter-second-af",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "android/app/src/main/java/app/ancienttrees/ui/Sheet.kt",
+   "summary": "Android: a tap within a quarter second after a sheet starts closing left an invisible window that took every tap and Back until the app was closed",
+   "first_seen": "2026-12-16",
+   "status": "fixed",
+   "found_by": "test",
+   "test": "android/app/src/androidTest/java/app/ancienttrees/SheetGoesWalk.kt",
+   "fixed_in": "bf787440e"
+  },
+  {
+   "id": "ESC-2026-12-16-android-back-on-a-page-over-a-raised-pro",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "android/app/src/main/java/app/ancienttrees/ui/MyTrees.kt",
+   "summary": "Android: Back on a page over a raised Profile sheet did nothing, and a hidden tab could take Back",
+   "first_seen": "2026-12-16",
+   "status": "fixed",
+   "found_by": "test",
+   "test": "android/app/src/androidTest/java/app/ancienttrees/FlowWalk.kt",
+   "fixed_in": "82dbe5b04"
+  },
+  {
+   "id": "ESC-2026-12-16-android-clock-and-battery-black-on-dark-",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "android/app/src/main/java/app/ancienttrees/MainActivity.kt",
+   "summary": "Android: clock and battery black on dark when the app's appearance differs from the phone's",
+   "first_seen": "2026-12-16",
+   "status": "fixed",
+   "found_by": "test",
+   "test": "android/app/src/androidTest/java/app/ancienttrees/BarIconsWalk.kt",
+   "fixed_in": "82dbe5b04"
+  },
+  {
+   "id": "ESC-2026-12-16-android-a-save-that-did-not-reach-the-se",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "android/app/src/main/java/app/ancienttrees/MainActivity.kt",
+   "summary": "Android: a save that did not reach the server still said Added to Want to visit",
+   "first_seen": "2026-12-16",
+   "status": "fixed",
+   "found_by": "test",
+   "test": "android/app/src/androidTest/java/app/ancienttrees/SaveFailsWalk.kt",
+   "fixed_in": "bb7486ca3"
+  },
+  {
+   "id": "ESC-2026-12-16-android-tab-names-and-the-route-button-c",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "android/app/src/main/java/app/ancienttrees/ui/Text.kt",
+   "summary": "Android: tab names and the route button cut off in other languages with large text on a small phone",
+   "first_seen": "2026-12-16",
+   "status": "fixed",
+   "found_by": "test",
+   "test": "android/app/src/androidTest/java/app/ancienttrees/LongWordsWalk.kt",
+   "fixed_in": "15fb7c974"
+  },
+  {
+   "id": "ESC-2026-12-16-android-the-camera-picture-lay-over-its-",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "android/app/src/main/java/app/ancienttrees/ui/InAppCamera.kt",
+   "summary": "Android: the camera picture lay over its close button on a 16:9 phone",
+   "first_seen": "2026-12-16",
+   "status": "fixed",
+   "found_by": "test",
+   "test": "android/app/src/androidTest/java/app/ancienttrees/FlowWalk.kt",
+   "fixed_in": "bbe600f67"
+  },
+  {
+   "id": "ESC-2026-12-16-android-without-signal-profile-said-no-t",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "android/app/src/main/java/app/ancienttrees/account/MyTrees.kt",
+   "summary": "Android: without signal Profile said No trees yet over eight trees and the block list emptied",
+   "first_seen": "2026-12-16",
+   "status": "fixed",
+   "found_by": "test",
+   "test": "android/app/src/androidTest/java/app/ancienttrees/NoSignalWalk.kt",
+   "fixed_in": "fdc7c9c32"
   }
  ]
 }

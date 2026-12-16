@@ -13,6 +13,15 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-16 Android 16 through the test street: seven faults found and fixed, not released
+
+- **Why**: feedback 2557 (dead taps, freezes) and Hidde's "moeten we niet nog de hele tesstraat door?". Walked as the test account, then a small Android 11 phone (720x1280, text 1.3) and a small Android 17 one, without signal, in Dutch and German, then every screen beside its iPhone twin.
+- **The dead app is very probably found**: a tap within a quarter second after a sheet starts closing left an invisible window that took every tap and Back until the app was closed. 4 of 12 double taps on a slow emulator with the old code, 0 of 12 after; on a fast one it never came by itself. Since 5cea38939 (2026-11-10), so in build 15. 2557 stays open until 16 is live.
+- Also fixed, each with a test that fails on the old code: Back over a raised Profile sheet; a black clock on dark; a save without signal that said Added; tab names cut off in six languages at large text; the camera picture over its close button on a 16:9 phone; **a read that did not arrive treated as an empty account** ("No trees yet" over eight trees, and the block list emptied). Rows: code-audit ESC-2026-12-16-android-*.
+- `android_parity.py` passes -no-wall now: the welcome screen lay over 30 of 40 frames.
+- Emulator notes: Android_11's camera never returns a photograph (Android's own camera app neither), use Small_Phone for the camera walks. `persist.sys.locale` does not switch the language there, `settings put system system_locales nl-NL` and a reboot does.
+- Seen, not changed: in Add tree a typed description is lost when you tap beside its sheet (the iPhone does the same).
+
 ## 2026-12-16 reader judge: McMinnville's oak is the Birthing Tree
 
 - **Changed in the product**: mcm_001 in McMinnville, Tennessee, is now **The Birthing Tree**, a White Oak (Quercus alba). A reader's mail reply (2602) named it. The Tennessee Urban Forestry Council's registry confirms it (Landmark Tree 2000, 81 ft tall, 130 ft spread, given to the city in 2012), and the historical marker stands about 15 m from our GPS pin. The story, place texts, FAQ, `height_m` 25, `official_register` and the seven app titles now follow it; the reader's age of about 250 years is on the page as theirs. The old slug `great-oak-of-mcminnville` redirects (RENAMED_TREE_SLUGS in redirect-map.ts).

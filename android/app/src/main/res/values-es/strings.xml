@@ -246,6 +246,7 @@
     <string name="we_read_every_tip">Leemos todos los avisos.</string>
     <string name="done">Listo</string>
     <string name="report_needs_account">Con una cuenta puedes enviar un árbol y seguir qué pasa con él.</string>
+    <string name="feedback_needs_account">Con una cuenta puedes enviar comentarios y recibir nuestra respuesta.</string>
     <!-- /tree page -->
     <!-- snack -->
     <string name="snack_added">Añadido a Quiero visitar</string>

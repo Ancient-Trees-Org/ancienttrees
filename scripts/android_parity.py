@@ -178,7 +178,8 @@ def _android(frames, build):
         # The sweep's origin FIRST, as appsweep.py launches (ORIGIN, then the
         # frame's own), and the first -at wins on both phones: collect-away
         # stands at Dam square on the iPhone, so it does here too.
-        args = [ORIGIN, REGION] + FRAMES[name]
+        # The sign-in wall is on since 2026-12-08 and lay over 30 of 40 frames.
+        args = [ORIGIN, REGION] + ([] if "-wall" in FRAMES[name] else ["-no-wall"]) + FRAMES[name]
         # am splits --esa on commas; a comma inside one argument (-at=lat,lng)
         # is written \, and the whole list quoted for the device's shell.
         joined = ",".join(a.replace(",", "\\,") for a in args)
