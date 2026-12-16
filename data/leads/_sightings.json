@@ -20660,6 +20660,41 @@
    "judged": "2026-12-16",
    "published_as": "paris/par_078",
    "photo_unused": "waits_for_their_yes"
+  },
+  {
+   "sighting_id": "76e80f98-75f5-41e4-8580-c33b871f7e9a",
+   "user_id": "p_a94e34ccafeeffaec7bf9e05",
+   "mine": false,
+   "name": "Bald Cypress in New York",
+   "unsure_among": null,
+   "species": "Bald Cypress",
+   "age": "100 years",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "Size. A few smaller same species are nearby.",
+   "latitude": 40.7952427641253,
+   "longitude": -73.9623644188443,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_a94e34ccafeeffaec7bf9e05/76E80F98-75F5-41E4-8580-C33B871F7E9A.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/76e80f98-75f5-41e4-8580-c33b871f7e9a-extra-1.jpg",
+    "out/sightings/76e80f98-75f5-41e4-8580-c33b871f7e9a-extra-2.jpg",
+    "out/sightings/76e80f98-75f5-41e4-8580-c33b871f7e9a-extra-3.jpg"
+   ],
+   "extra_months": null,
+   "nearest_published_m": 55,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-16"
   }
  ]
 }
