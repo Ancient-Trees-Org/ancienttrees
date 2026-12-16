@@ -147,9 +147,11 @@ fun MyTreesScreen(
     onUseMyLocation: () -> Unit = {},
     /** This tab is the one in front (its map may let go in the background otherwise). */
     active: Boolean = true,
+    /** A page or another tab lies over it: Back is theirs then. */
+    covered: Boolean = false,
 ) {
     PlainText {
-        MyTreesInner(catalogue, origin, located, granted, signedIn, email, saves, mine, actions, initialSheet, initialLane, onUseMyLocation, scrollTop, active)
+        MyTreesInner(catalogue, origin, located, granted, signedIn, email, saves, mine, actions, initialSheet, initialLane, onUseMyLocation, scrollTop, active, covered)
     }
 }
 
@@ -176,6 +178,7 @@ private fun MyTreesInner(
     onUseMyLocation: () -> Unit,
     scrollTop: Int = 0,
     active: Boolean = true,
+    covered: Boolean = false,
 ) {
     val density = LocalDensity.current
     // -sheet=full opens the sheet as the page (the Polarsteps transition).
@@ -256,8 +259,10 @@ private fun MyTreesInner(
             selected = null
         }
     }
-    BackHandler(enabled = selected != null) { selected = null }
-    BackHandler(enabled = selected == null && sheet.height == SheetHeight.FULL) { sheet.height = SheetHeight.HALF }
+    // Never while a page or another tab covers it: there the first Back lowered this
+    // hidden sheet and the page stayed (the user walk on 16, 2026-12-16; MapTab's rule).
+    BackHandler(enabled = !covered && selected != null) { selected = null }
+    BackHandler(enabled = !covered && selected == null && sheet.height == SheetHeight.FULL) { sheet.height = SheetHeight.HALF }
 
     // centreOfYours and spanOfYours: the map opens on your collection, or where you are.
     // WHERE MOST OF YOUR TREES ARE, when they cannot all be in one view (Hidde, 2026-11-17:

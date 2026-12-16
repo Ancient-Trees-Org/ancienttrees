@@ -98,6 +98,14 @@ object Brand {
         @Composable get() = LocalDark.current
 }
 
+/** The clock, the battery and the navigation bar: white icons on our dark ground, dark ones on our light. */
+fun systemBarIcons(window: android.view.Window, dark: Boolean) {
+    androidx.core.view.WindowCompat.getInsetsController(window, window.decorView).apply {
+        isAppearanceLightStatusBars = !dark
+        isAppearanceLightNavigationBars = !dark
+    }
+}
+
 @Composable
 fun AncientTreesTheme(content: @Composable () -> Unit) {
     // The Appearance row in Settings (2026-11-26); System follows the phone.
@@ -111,10 +119,7 @@ fun AncientTreesTheme(content: @Composable () -> Unit) {
     if (!view.isInEditMode) {
         androidx.compose.runtime.SideEffect {
             (view.context as? android.app.Activity)?.window?.let { w ->
-                androidx.core.view.WindowCompat.getInsetsController(w, view).apply {
-                    isAppearanceLightStatusBars = !dark
-                    isAppearanceLightNavigationBars = !dark
-                }
+                systemBarIcons(w, dark)
             }
         }
     }

@@ -671,10 +671,15 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
     // the system bars' icons are set again here for the new theme.
     val darkNow = androidx.compose.foundation.isSystemInDarkTheme()
     var themeSeen by remember { mutableStateOf(darkNow) }
+    // The app's own choice (Settings, Appearance), which may differ from the phone's.
+    val appDark by androidx.compose.runtime.rememberUpdatedState(app.ancienttrees.ui.Brand.dark)
     LaunchedEffect(darkNow) {
         if (darkNow == themeSeen) return@LaunchedEffect
         themeSeen = darkNow
-        (context as? androidx.activity.ComponentActivity)?.enableEdgeToEdge()
+        (context as? androidx.activity.ComponentActivity)?.let {
+            it.enableEdgeToEdge()
+            app.ancienttrees.ui.systemBarIcons(it.window, appDark)
+        }
     }
     LaunchedEffect(nav.tab) { if (nav.tab != 0) cameFrom = null }
     androidx.activity.compose.BackHandler(enabled = nav.tab == 0 && cameFrom != null && nav.stacks[0].isEmpty()) {
@@ -693,8 +698,6 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
         @Suppress("DEPRECATION") val navColor = window.navigationBarColor
         @Suppress("DEPRECATION") val statusColor = window.statusBarColor
         val contrast = if (android.os.Build.VERSION.SDK_INT >= 29) window.isNavigationBarContrastEnforced else false
-        val lightNav = bars.isAppearanceLightNavigationBars
-        val lightStatus = bars.isAppearanceLightStatusBars
         @Suppress("DEPRECATION") run {
             window.navigationBarColor = android.graphics.Color.TRANSPARENT
             window.statusBarColor = android.graphics.Color.TRANSPARENT
@@ -708,8 +711,10 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                 window.statusBarColor = statusColor
             }
             if (android.os.Build.VERSION.SDK_INT >= 29) window.isNavigationBarContrastEnforced = contrast
-            bars.isAppearanceLightNavigationBars = lightNav
-            bars.isAppearanceLightStatusBars = lightStatus
+            // Not what was there before: that was read ahead of the theme's own answer and
+            // was the phone's, so Dark in the app on a light phone kept a black clock on a
+            // dark screen until the next theme change (the user walk on 16, 2026-12-16).
+            app.ancienttrees.ui.systemBarIcons(window, appDark)
         }
     }
     LaunchedEffect(showingCover, walled) {
@@ -1232,7 +1237,8 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                     ) {
                         MapTab(
                             catalogue = catalogue,
-                            covered = nav.stacks[0].isNotEmpty() || cameFrom != null,
+                            // Another tab in front covers it too: the map stays alive behind it.
+                            covered = nav.tab != 0 || nav.stacks[0].isNotEmpty() || cameFrom != null,
                             origin = origin,
                             located = located,
                             granted = granted,
@@ -1266,7 +1272,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                             rise = rise,
                         )
                         // The page a pin's card grows into, over the map and its chrome.
-                        app.ancienttrees.ui.TreeRiseLayer(rise, backEnabled = nav.stacks[0].isEmpty()) { tree, close -> TreePage(tree, onBack = close) }
+                        app.ancienttrees.ui.TreeRiseLayer(rise, backEnabled = nav.tab == 0 && nav.stacks[0].isEmpty()) { tree, close -> TreePage(tree, onBack = close) }
                     }
                     // Also while the catalogue loads: the other tabs' roots wait for it.
                     }
@@ -1376,6 +1382,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                                     initialLane = myLane,
                                     onUseMyLocation = { if (refused) recovering = true else askLocation() },
                                     active = nav.tab == 2,
+                                    covered = nav.tab != 2 || nav.stacks[2].isNotEmpty(),
                                     actions = app.ancienttrees.ui.MyTreesActions(
                                         openTree = { openTree(it) },
                                         openMine = { nav.push(app.ancienttrees.ui.Page.Mine(it)) },

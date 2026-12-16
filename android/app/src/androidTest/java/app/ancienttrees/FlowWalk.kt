@@ -121,6 +121,17 @@ class Walker(val rule: ComposeTestRule) {
         rule.waitForIdle()
     }
 
+    /** The menu says this tab is the one in front. */
+    fun onTab(tag: String): Boolean =
+        rule.onAllNodes(hasTestTag(tag) and androidx.compose.ui.test.isSelected()).fetchSemanticsNodes().isNotEmpty()
+
+    /** The phone's Back gesture or button, which the page's own arrow does not stand for. */
+    fun systemBack() {
+        androidx.test.platform.app.InstrumentationRegistry.getInstrumentation()
+            .sendKeyDownUpSync(android.view.KeyEvent.KEYCODE_BACK)
+        rule.waitForIdle()
+    }
+
     /** The first tree card in whatever list is on screen; on the search screen a tree among the results. */
     fun firstCard(): SemanticsNodeInteraction {
         if (exists("Back to the map")) {
@@ -217,6 +228,35 @@ class FlowWalk {
         Step("your-own-card") { tap("profile-signin") },
         Step("cancel-the-editor") { tap("Cancel") },
         Step("back-to-my-trees") { back() },
+    )
+
+    // THE PHONE'S OWN BACK, not the arrow on the page (the user walk on 16, 2026-12-16):
+    // with My trees fully up, the first Back on Activity or Settings lowered the hidden
+    // sheet behind the page and the page stayed. The arrow always worked, so no walk saw it.
+    @Test fun systemBackLeavesAPageOverAFullSheet() = walk("system-back-full-sheet", listOf("-tab=2", "-sheet=full") + signedIn,
+        Step("open-settings") { tap("Settings"); waitFor("Back") },
+        Step("the-phone-back-closes-it") {
+            systemBack()
+            rule.waitUntil(5_000) { !exists("Back") }
+            waitFor("tab-map")
+        },
+    )
+
+    // And a tab left with its sheet up or a card open keeps its Back to itself.
+    @Test fun systemBackOnAnotherTabIsThatTabs() = walk("system-back-other-tab", listOf("-tab=2", "-sheet=full") + signedIn,
+        Step("to-discover") { tap("tab-discover"); rule.waitUntil(5_000) { onTab("tab-discover") } },
+        Step("back-goes-to-the-map") {
+            systemBack()
+            rule.waitUntil(5_000) { onTab("tab-map") }
+        },
+    )
+
+    @Test fun systemBackWithACardOpenOnTheMap() = walk("system-back-map-card", listOf("-tab=0", "-select=ams_001", "-sheet=card", "-at=52.37,4.89") + signedIn,
+        Step("to-discover") { tap("tab-discover"); rule.waitUntil(5_000) { onTab("tab-discover") } },
+        Step("back-goes-to-the-map") {
+            systemBack()
+            rule.waitUntil(5_000) { onTab("tab-map") }
+        },
     )
 
     // The sheet: raising it from the header moves the sheet rather than opening something.
