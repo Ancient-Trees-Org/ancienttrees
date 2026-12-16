@@ -1372,6 +1372,22 @@
     "species": "Black Poplar"
    }
   },
+  "3bd8959a-5ec2-40ec-b6c1-c71fc977f6dd": {
+   "seen_at": "2026-12-16T11:29:11",
+   "tree": "varese/var_010",
+   "values": {
+    "age": "100",
+    "girth_cm": 600,
+    "lat": 45.841438,
+    "lng": 8.807872,
+    "months": [
+     12
+    ],
+    "name": "Cedar of Lebanon in Varese",
+    "note": null,
+    "species": "Cedar of Lebanon"
+   }
+  },
   "3c8435e1-77da-4c8d-9cb9-96184d5364fe": {
    "seen_at": "2026-12-06T04:43:43",
    "tree": "melbourne/mel_028",
