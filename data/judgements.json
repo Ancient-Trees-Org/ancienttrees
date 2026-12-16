@@ -109,6 +109,34 @@
    "agreed": null
   },
   {
+   "id": "lead:38842a56-90a7-4cfa-ab0f-f14ee2340021",
+   "seen": "2026-12-16",
+   "kind": "a tree we do not map",
+   "tree": "City Cemetery Oak",
+   "city": null,
+   "species": "Sawtooth Oak",
+   "photo": "p_264eb67579e22a44975f68fa/38842A56-90A7-4CFA-AB0F-F14EE2340021.jpg",
+   "reader_note": "This tree is located in the Franklin City Cemetery, which was established in 1811. It’s likely that the tree was already in place at the time, but given the size of the tree and the usual life-span of this species I estimate it to be at least 150 years old.",
+   "reader_girth_cm": 450,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Sawtooth Oak"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a broad old oak spreading over the graves of Franklin City Cemetery (est. 1811), the whole tree in frame, daylight. Somewhat special in its setting; hand-placed pin on the cemetery, approximate. Live as franklin-tennessee/fwo_003.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:cfad9d96-f2c7-4897-97fc-35b7b815d270",
    "seen": "2026-12-15",
    "kind": "photo of a tree we map",

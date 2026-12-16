@@ -1,6 +1,11 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-16 reader judge: the City Cemetery oak, Franklin, live (fwo_003)
+
+- **Live**: a third Franklin, Tennessee tree from the place's ambassador: a broad sawtooth oak spreading over the graves of Franklin City Cemetery (1811). Photo viewed, whole tree in daylight; hand-placed pin on the cemetery, approximate. The cemetery facts come from Wikipedia and the American Battlefield Trust. Species, girth and age are the reader's and the story says so. Intro, meta and question texts now cover three trees. Titles in seven languages.
+- **Nothing else waiting**: no copyright notices, reports, note checks, reader edits or feedback. `reader_backlog.py --unjudged` was empty before and after.
+
 ## 2026-12-16 session: the Copenhagen mulberry photograph was another tree
 
 - **Why**: Hidde, looking at cop_001: "are you sure its the same tree the pictures dont seem to match". It is almost certainly not. The photograph shows a slim, upright tree of several stems; the mulberry sprawls low on props against the gable. The judge had leaned on "10 m from our confirmed pin" and described an upright tree as low and leaning.

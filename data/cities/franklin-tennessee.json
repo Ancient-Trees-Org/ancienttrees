@@ -3,8 +3,8 @@
   "country": "United States",
   "state": "Tennessee",
   "status": "needs_curation",
-  "intro": "Franklin is a historic town in Williamson County, Middle Tennessee, a short drive south of Nashville and known for the Civil War battle fought on its edge in 1864. Two of its trees are on the Tennessee Urban Forestry Council's registry: the Wise Old Oak, a bur oak behind Franklin First United Methodist Church that the council estimates at more than 350 years, and the Osage orange in the garden at Carnton, the house that served as a field hospital in the battle. Readers sent us both.",
-  "meta_description": "Two old trees in Franklin, Tennessee: the Wise Old Oak behind Franklin First UMC and the Battle of Franklin Osage orange at Carnton, and how to find them.",
+  "intro": "Franklin is a historic town in Williamson County, Middle Tennessee, a short drive south of Nashville and known for the Civil War battle fought on its edge in 1864. The Tennessee Urban Forestry Council lists two of its trees: the Wise Old Oak, a bur oak behind Franklin First United Methodist Church estimated at more than 350 years, and the Osage orange at Carnton, a field hospital in the battle. A third, a broad oak, spreads over the City Cemetery of 1811.",
+  "meta_description": "Three old trees in Franklin, Tennessee: the Wise Old Oak at Franklin First UMC, the Osage orange at Carnton and the City Cemetery oak.",
   "hero_tree_id": "fwo_001",
   "oldest_tree_id": "fwo_001",
   "trees": [
@@ -169,11 +169,62 @@
           "season_seen": "turning"
         }
       ]
+    },
+    {
+      "id": "fwo_003",
+      "name": "The City Cemetery Oak",
+      "species": "Sawtooth Oak (Quercus acutissima)",
+      "age_estimate": "at least 150 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Franklin City Cemetery, North Margin Street between Third and Fourth Avenues North, Franklin, Tennessee",
+        "latitude": 35.9278243509774,
+        "longitude": -86.8719752143245,
+        "neighbourhood": "Downtown Franklin"
+      },
+      "story": "Franklin City Cemetery dates from 1811, when Joel Parrish deeded two acres to the town commissioners for 100 dollars, and this oak now spreads its limbs over the old graves. It is a sawtooth oak, about four and a half metres round as a visitor measured it, and at least 150 years old by a visitor's estimate. The cemetery lies three blocks northwest of the courthouse, on North Margin Street, and is looked after by the city's parks department.",
+      "how_to_recognise": "Among the gravestones: a lone broad oak whose thick, furrowed trunk splits low into many long limbs, its crown spreading far wider than it is tall, with white houses along the street behind.",
+      "access": "Free. Franklin City Cemetery is a public cemetery run by the City of Franklin's Parks Department.",
+      "verified_sources": [
+        "https://en.wikipedia.org/wiki/Franklin_City_Cemetery (Franklin City Cemetery: established 1811, when Joel Parrish deeded two acres to the town commissioners for $100; three blocks northwest of the courthouse along North Margin Street; open to the public, managed by the City of Franklin Parks Department)",
+        "https://www.battlefields.org/visit/heritage-sites/franklin-city-cemetery (American Battlefield Trust: Franklin City Cemetery, Franklin, Tennessee)",
+        "A reader's photograph of the tree among the cemetery's graves, sent through the app on 2026-12-16 (sighting 38842a56), with its name, species, age estimate and girth."
+      ],
+      "found_by_reader": {
+        "sighting_id": "38842a56-90a7-4cfa-ab0f-f14ee2340021",
+        "date": "2026-12-16"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "38842a56-90a7-4cfa-ab0f-f14ee2340021",
+        "date": "2026-12-16",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-16 reader judge: sent by a reader through the app (sighting 38842a56-90a7-4cfa-ab0f-f14ee2340021), the Franklin ambassador who also sent fwo_001 and fwo_002. Name 'City Cemetery Oak', species 'Sawtooth Oak', age '150', girth 450 cm. Photograph viewed: the whole tree in low evening sun among the gravestones of Franklin City Cemetery: a thick, furrowed trunk opening into many long limbs that spread wider than the frame, bare winter crown with a few brown leaves left, white houses along the street behind, daylight, colour. Long edge 1600 px, no overlay. Pin hand-placed, approximate; it sits on the cemetery on North Margin Street, which matches the cemetery's published location. The species is the reader's: the bare winter crown and furrowed bark fit an oak but the photograph alone cannot confirm sawtooth. Girth 450 cm is the reader's, in the story only, not in girth_cm. Their note's guess that the tree predates the 1811 cemetery is left to their note. Published under the closed list for a reader's tree (Hidde, 2026-11-17).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/fwo_003-franklin-city-cemetery-oak.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 1067,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_264eb67579e22a44975f68fa",
+        "sighting_id": "38842a56-90a7-4cfa-ab0f-f14ee2340021",
+        "note": "Photographed by a reader and sent through the app (2026-12-16); viewed and approved on 2026-12-16: the whole tree in low evening sun among the gravestones of Franklin City Cemetery: a thick, furrowed trunk opening into many long limbs that spread wider than the frame, bare winter crown with a few brown leaves left, white houses along the street behind, daylight, colour. Long edge 1600 px, no overlay. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
     }
   ],
-  "question_meta": "Two old trees in Franklin, Tennessee: the Wise Old Oak behind Franklin First UMC and the Battle of Franklin Osage orange at Carnton, and how to find them.",
+  "question_meta": "Three old trees in Franklin, Tennessee: the Wise Old Oak at Franklin First UMC, the Osage orange at Carnton and the City Cemetery oak.",
   "question_answer": "The oldest is the Wise Old Oak, a bur oak behind Franklin First United Methodist Church that the Tennessee Urban Forestry Council estimates at over 350 years. The Osage orange at Carnton, a Historic Tree on the same registry, lived through the Battle of Franklin in 1864.",
-  "question_context": "Franklin's Wise Old Oak is a bur oak on the grounds of Franklin First United Methodist Church, off a paved path behind the church's parking lot. The Tennessee Urban Forestry Council lists it on its Landmark, Historic and Heritage Tree Registry and estimates it at more than 350 years old, which would make it older than the town. The council's page says the land was part of a 1786 Revolutionary War land grant. The oak stands low beside a creek, about three kilometres from where the Battle of Franklin was fought in 1864. A reader who photographed it puts it at 250 to 300 years by their own estimate. On the other side of town, in the old garden beside Carnton House, stands an Osage orange the same council lists as a Historic Tree: close to seven feet across and about 90 feet tall. Carnton was built in 1826 and stood less than a mile behind the front on 30 November 1864, when it became a Confederate field hospital. Carnton is a museum with paid entry. Both pins on our map are approximate.",
+  "question_context": "Franklin's Wise Old Oak is a bur oak on the grounds of Franklin First United Methodist Church, off a paved path behind the church's parking lot. The Tennessee Urban Forestry Council lists it on its Landmark, Historic and Heritage Tree Registry and estimates it at more than 350 years old, which would make it older than the town. The oak stands low beside a creek, about three kilometres from where the Battle of Franklin was fought in 1864. On the other side of town, in the old garden beside Carnton House, stands an Osage orange the same council lists as a Historic Tree: close to seven feet across and about 90 feet tall. Carnton was built in 1826 and stood less than a mile behind the front on 30 November 1864, when it became a Confederate field hospital. Carnton is a museum with paid entry. In the town centre, Franklin City Cemetery, laid out in 1811 on North Margin Street, has a broad sawtooth oak spreading over its graves. The pins for the Osage orange and the cemetery oak are approximate.",
   "faq": [
     {
       "q": "Where is the Wise Old Oak in Franklin?",
