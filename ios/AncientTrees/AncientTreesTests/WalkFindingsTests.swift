@@ -80,4 +80,14 @@ final class WalkFindingsTests: XCTestCase {
         XCTAssertEqual(CollectView.placeOfYourTree(place: nil, linked: false, nearest: "Baarn", nearestKm: 0.4), "Baarn")
         XCTAssertEqual(CollectView.placeOfYourTree(place: "in Nara", linked: true, nearest: "Kyoto", nearestKm: 30), "Kyoto")
     }
+
+    // Amy's Toodyay tree was counted under Perth (85 km) in the minutes after it
+    // was published: its id was not in this phone's feed yet, so "linked" took
+    // the nearest tree of ours at any distance.
+    func testATreeThePhoneDoesNotHaveYetIsNotLinked() {
+        XCTAssertFalse(CollectView.isLinked(treeId: "tdy_001", feedHas: { _ in false }))
+        XCTAssertFalse(CollectView.isLinked(treeId: nil, feedHas: { _ in true }))
+        XCTAssertTrue(CollectView.isLinked(treeId: "tdy_001", feedHas: { $0 == "tdy_001" }))
+        XCTAssertNil(CollectView.placeOfYourTree(place: nil, linked: false, nearest: "Perth", nearestKm: 85))
+    }
 }
