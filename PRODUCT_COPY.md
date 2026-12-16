@@ -149,6 +149,15 @@ Hidde, 2026-12-14, on the line under "Added to your trees" in the mock-up for a 
 
 The first sentence said the title again in other words, and "we'll have a look" is our process told as a chore. Say what changes for the reader and on what condition, then what stays theirs.
 
+## A line under a heading does not explain the heading
+
+Hidde, 2026-12-16, on the line under Sources on the tree page: "the sentence under sources is really weird".
+
+> bad **Where the facts on this page come from. The story was written with AI from these sources, and readers who know the tree correct it.**
+> good **Our stories are written with AI, based on the sources below and input from our visitors.** (his wording, 2026-12-16)
+
+The first sentence was a fragment that said "Sources" again. One plain sentence: how it was made and from what, visitors included.
+
 ## Before it ships
 
 `python3 scripts/copycheck.py` greps every user-facing string for these tics.

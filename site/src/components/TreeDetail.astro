@@ -183,6 +183,10 @@ const seasonTiles = seasonal ? SEASONS.map((key) => {
 }) : [];
 const seasonsFilled = seasonTiles.filter((s) => s.count > 0).length;
 const leadSeason = seasonal ? seasonOfShot(photo, loc.latitude!, colourMonths(tree)) : null;
+
+// Stories that are an ambassador's own description, word for word (CLAUDE.md
+// "Stories"): the line that says AI wrote them would be false there.
+const OWN_WORDS = new Set(["tdy_001"]);
 ---
 <main class:list={["content-page", "td-page", { "td-tall": tall, "td-nophoto-page": noPhoto }]}
   style={tall ? `--td-ar:${tallAr.toFixed(4)}` : undefined}>
@@ -508,7 +512,7 @@ const leadSeason = seasonal ? seasonOfShot(photo, loc.latitude!, colourMonths(tr
       {(sources.length > 0 || register) && (
         <section class="td-section tree-sources">
           <h2>{U.sourcesHeading}</h2>
-          <p>{U.sourcesLine}</p>
+          {!OWN_WORDS.has(tree.id) && <p>{U.sourcesLine}</p>}
           <ul>
             {register && <li class="tree-sources-register">{U.labelRegister}: {register.url ? <a href={register.url} target="_blank" rel="noopener">{register.name}</a> : <span>{register.name}</span>}</li>}
             {sources.map((s) => (

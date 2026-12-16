@@ -360,7 +360,8 @@ export interface UIStrings {
   discoverMore: string;
   sourcesHeading: string;
   /** Under the Sources heading. Since 2026-10-22 it also says HOW the story
-   *  was made (written with AI, corrected by readers), the disclosure Google's
+   *  was made (written with AI, from the sources and what visitors tell us; Hidde's
+   *  own wording, 2026-12-16), the disclosure Google's
    *  content guidance asks for where a reader would wonder; the about page
    *  says the same. */
   sourcesLine: string;
@@ -936,7 +937,7 @@ const EN: UIStrings = {
   pinApproximate: "Approximate",
   discoverMore: "Discover more",
   sourcesHeading: "Sources",
-  sourcesLine: "Where the facts on this page come from. The story was written with AI from these sources, and readers who know the tree correct it.",
+  sourcesLine: "Our stories are written with AI, based on the sources below and input from our visitors.",
     howWeCheck: "How we choose and check trees",
   takeMeThere: "Take me there",
   droppedPin: "Dropped pin",
@@ -1439,7 +1440,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     pinApproximate: "Aproximada",
     discoverMore: "Descubrir más",
     sourcesHeading: "Fuentes",
-    sourcesLine: "De dónde salen los datos de esta página. La historia se escribió con IA a partir de estas fuentes, y los lectores que conocen el árbol la corrigen.",
+    sourcesLine: "Nuestras historias se escriben con IA, a partir de las fuentes de abajo y de lo que nos cuentan los visitantes.",
     howWeCheck: "Cómo elegimos y comprobamos los árboles",
     takeMeThere: "Cómo llegar",
     droppedPin: "Ubicación marcada",
@@ -1904,7 +1905,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     pinApproximate: "Approssimativa",
     discoverMore: "Scopri di più",
     sourcesHeading: "Fonti",
-    sourcesLine: "Da dove vengono i dati di questa pagina. La storia è stata scritta con l'IA a partire da queste fonti, e i lettori che conoscono l'albero la correggono.",
+    sourcesLine: "Le nostre storie sono scritte con l'IA, sulla base delle fonti qui sotto e di ciò che ci raccontano i visitatori.",
     howWeCheck: "Come scegliamo e verifichiamo gli alberi",
     takeMeThere: "Portami lì",
     droppedPin: "Segnaposto",
@@ -2369,7 +2370,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     pinApproximate: "Bij benadering",
     discoverMore: "Meer ontdekken",
     sourcesHeading: "Bronnen",
-    sourcesLine: "Waar de gegevens op deze pagina vandaan komen. Het verhaal is met AI geschreven op basis van deze bronnen, en lezers die de boom kennen verbeteren het.",
+    sourcesLine: "Onze verhalen zijn geschreven met AI, op basis van de bronnen hieronder en wat bezoekers ons vertellen.",
     howWeCheck: "Hoe we bomen kiezen en controleren",
     takeMeThere: "Breng me erheen",
     droppedPin: "Gemarkeerde plek",
@@ -2834,7 +2835,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     pinApproximate: "Ungefähr",
     discoverMore: "Mehr entdecken",
     sourcesHeading: "Quellen",
-    sourcesLine: "Woher die Angaben auf dieser Seite stammen. Die Geschichte wurde mit KI aus diesen Quellen geschrieben, und Leser, die den Baum kennen, korrigieren sie.",
+    sourcesLine: "Unsere Geschichten werden mit KI geschrieben, auf Grundlage der Quellen unten und der Hinweise unserer Besucher.",
     howWeCheck: "Wie wir Bäume auswählen und prüfen",
     takeMeThere: "Route planen",
     droppedPin: "Markierter Ort",
@@ -3299,7 +3300,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     pinApproximate: "Aproximada",
     discoverMore: "Descobrir mais",
     sourcesHeading: "Fontes",
-    sourcesLine: "De onde vêm os dados desta página. A história foi escrita com IA a partir destas fontes, e os leitores que conhecem a árvore corrigem-na.",
+    sourcesLine: "As nossas histórias são escritas com IA, com base nas fontes abaixo e no que os visitantes nos contam.",
     howWeCheck: "Como escolhemos e verificamos as árvores",
     takeMeThere: "Como chegar",
     droppedPin: "Local marcado",
@@ -3764,7 +3765,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     pinApproximate: "Approximative",
     discoverMore: "En découvrir plus",
     sourcesHeading: "Sources",
-    sourcesLine: "D’où viennent les informations de cette page. L’histoire a été écrite avec une IA à partir de ces sources, et les lecteurs qui connaissent l’arbre la corrigent.",
+    sourcesLine: "Nos histoires sont écrites avec l’IA, à partir des sources ci-dessous et de ce que nous racontent les visiteurs.",
     howWeCheck: "Comment nous choisissons et vérifions les arbres",
     takeMeThere: "M'y emmener",
     droppedPin: "Repère placé",
@@ -4228,7 +4229,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     pinApproximate: "おおよそ",
     discoverMore: "もっと見る",
     sourcesHeading: "出典",
-    sourcesLine: "このページの情報の出どころ。物語はこれらの出典をもとにAIが書き、木を知る読者が直しています。",
+    sourcesLine: "ストーリーは、下記の出典と訪れた方々からの情報をもとにAIが書いています。",
     howWeCheck: "木の選び方と確認の方法",
     takeMeThere: "ここへ行く",
     droppedPin: "ドロップされたピン",
