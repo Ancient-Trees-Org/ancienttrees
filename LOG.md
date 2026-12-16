@@ -1,6 +1,10 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-16 night run, fourth attempt: nothing to do
+
+- **Did nothing useful.** No claims, 0 READY leads. The only unwritten verified trees are taiwan (1) and wexford (1), both under the six-candidate floor; the other research files are stale or flagged duplicates and id clashes. The scheduled iOS "failures" (run 49838403840) were jobs cancelled by newer pushes, not test failures. A push-triggered iOS run was still going at the end.
+
 ## 2026-12-16 night run, third attempt: nothing to do
 
 - **Did nothing useful.** Re-read state after a 4-minute stop: no claims, 0 READY leads, own research paused, nothing to enrich. Rung 2 unchanged: iOS red needs a Mac, open app bugs need a device, the maplibregl web error is still 1 page (threshold 3).
