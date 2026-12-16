@@ -19,6 +19,10 @@ Severities: **BLOCKER** (the site is wrong or broken; runs treat as rung 2),
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-16 compliance
+
+Nothing new. No open rows. Checked this week's changes: Cloudflare in front of the site and photos from Supabase storage (both named on the privacy page, dated 10 December 2026), the sign-in code and link changes (no new data), the description field in Edit tree (public text, same as notes), Translate under a note (phone-side on iPhone; the web link is a tap that opens Google Translate with the public note), the new mailed-photo permissions (real yeses quoted), no new tables. privacycheck.py passes.
+
 ## 2026-12-16
 
 Wednesday, no Monday duties. Last 24 hours: New Zealand write pass (none publishable), 64 vendored photographs, walking routes, ambassador mail, then log and run-health commits; no site or app source changed. Read dunedin/royal-oak-of-dunedin.html, dunedin/tallest-tree-in-new-zealand.html and auckland/parnell-pohutukawa.html built: no em dashes, no banned words. Standing WARNs from 2026-12-15 (Miami baobabs "writer must not invent any", "every coordinate verified" in collections, Bryn Coed causal claim) were not re-grepped today; assume still present.
