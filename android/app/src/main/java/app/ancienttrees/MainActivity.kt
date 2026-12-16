@@ -1123,14 +1123,24 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
     // stayed in the overview; the account was read at sign-in and at most every ten
     // minutes after). The tab is where you look at what you have, so it asks the
     // server each time it comes to the front.
+    suspend fun readMine() {
+        saves.load()
+        myTrees.load(force = true)
+        // Collect.swift's task: a profile that never arrived is asked for again,
+        // and the early-adopter badge is read with the rest.
+        if (!profiles.meLoaded) profiles.load(account.session?.userId, account.fresh()?.accessToken)
+    }
     LaunchedEffect(nav.tab) {
         if (nav.tab == 2 && account.session != null) {
-            saves.load()
-            myTrees.load(force = true)
-            // Collect.swift's task: a profile that never arrived is asked for again,
-            // and the early-adopter badge is read with the rest.
+            readMine()
+            // NO SIGNAL WHEN IT OPENED: asked again while you look at it, so the trees
+            // come by themselves when the signal does (the walk on 16, 2026-12-16).
+            while ((myTrees.missed || saves.missed) && account.session != null) {
+                kotlinx.coroutines.delay(8_000)
+                val onScreen = (context as? androidx.activity.ComponentActivity)?.lifecycle?.currentState?.isAtLeast(androidx.lifecycle.Lifecycle.State.STARTED) ?: true
+                if (onScreen) readMine()
+            }
             val t = account.fresh()?.accessToken
-            if (!profiles.meLoaded) profiles.load(account.session?.userId, t)
             if (t != null && "-earlyadopter" !in launch.args && "-earlyadoptersheet" !in launch.args) {
                 app.ancienttrees.account.EarlyAdopter.status(t)?.let { st -> earlyAdopter = st.hasBadge }
             }
@@ -1402,6 +1412,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                                         followList = { f -> routes.openPeople(if (f) app.ancienttrees.ui.PeopleSource.FOLLOWERS else app.ancienttrees.ui.PeopleSource.FOLLOWING) },
                                         showMap = { nav.tab = 0 },
                                         addPhoto = { lib -> addAny(lib) },
+                                        reload = { scope.launch { readMine() } },
                                         bell = {
                                             if (mtSignedIn) app.ancienttrees.ui.ActivityBell({ account.fresh()?.accessToken }) {
                                                 nav.push(app.ancienttrees.ui.Page.Discover(app.ancienttrees.ui.DiscoverPage.Activity))

@@ -23,6 +23,9 @@
     <string name="mt_show_way">Mostrar o caminho</string>
     <string name="mt_no_trees">Ainda sem árvores</string>
     <string name="mt_no_trees_body">Podes adicionar qualquer árvore que fotografes, agora ou a partir das tuas fotos.</string>
+    <string name="mt_not_loaded">As tuas árvores não carregaram</string>
+    <string name="mt_not_loaded_body">Verifica a tua ligação e tenta de novo.</string>
+    <string name="mt_try_again">Tentar de novo</string>
     <string name="ot_gone">Essa árvore já não existe</string>
     <string name="ot_add">Adicionar</string>
     <string name="ot_add_age">Adicionar a idade</string>

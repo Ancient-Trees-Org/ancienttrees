@@ -116,6 +116,8 @@ class MyTreesActions(
     val addPhoto: (fromLibrary: Boolean) -> Unit = {},
     /** The Activity bell beside the gear (Collect.swift, Hidde 2026-11-26), signed in only. */
     val bell: @Composable () -> Unit = {},
+    /** Your trees did not load: read them again. */
+    val reload: () -> Unit = {},
 )
 
 /** CollectView.TreesLane: two lanes, not three (Hidde, 2026-08-24). */
@@ -417,7 +419,9 @@ private fun MyTreesInner(
                 ) {
                     // YOUR OWN TREES COUNT AS HAVING STARTED.
                     val nothing = visited.isEmpty() && wishlist.isEmpty() && ownTrees.isEmpty() && mine.sent.isEmpty()
-                    if (shows && nothing) Mission(catalogue, origin, located, wishlist, saves, actions)
+                    val missed = nothing && (mine.missed || saves.missed)
+                    if (shows && missed) NotLoaded(actions.reload)
+                    else if (shows && nothing) Mission(catalogue, origin, located, wishlist, saves, actions)
                     if (!shows || !nothing) {
                         LanePicker(lane) {
                             if (it != lane) frameLane(it)
@@ -958,6 +962,17 @@ private fun AddPair(actions: MyTreesActions) {
 // MARK: - day zero: a mission, not a score
 
 /** missionTitle: the distance only when we know where you are. */
+/** Your trees could not be read, which says nothing about how many there are. */
+@Composable
+private fun NotLoaded(retry: () -> Unit) {
+    val brand = Brand.colors
+    Column(Modifier.testTag("mytrees-not-loaded"), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        Text(stringResource(R.string.mt_not_loaded), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 24.sp, color = brand.ink)
+        Text(stringResource(R.string.mt_not_loaded_body), fontSize = 15.sp, color = brand.inkSoft)
+        Box(Modifier.padding(top = 6.dp)) { SheetButtonView(SheetButton(stringResource(R.string.mt_try_again), SheetKind.SECONDARY) { retry() }) }
+    }
+}
+
 @Composable
 private fun Mission(catalogue: Catalogue, origin: Here, located: Boolean, wishlist: List<Tree>, saves: Saves, actions: MyTreesActions) {
     val brand = Brand.colors

@@ -38,16 +38,21 @@ class Saves(private val account: Account) {
     private var unsaved = emptySet<String>()
     private var uncollected = emptySet<String>()
 
+    /** The last read did not arrive (MyTrees.missed). */
+    var missed by mutableStateOf(false)
+        private set
+
     suspend fun load() {
         // The stand-in has no account to read; the seeded lanes stay as they are.
         if (account.standIn) return
         val s = account.fresh() ?: run { forget(); return }
-        val saveRows = Supa.rows("/rest/v1/saves?select=tree_id,created_at", s.accessToken)
-        val visitRows = Supa.rows("/rest/v1/visited?select=tree_id,visited_at", s.accessToken)
-        val serverHearts = saveRows.mapNotNull { r ->
+        val saveRead = Supa.rowsOrNull("/rest/v1/saves?select=tree_id,created_at", s.accessToken)
+        val visitRead = Supa.rowsOrNull("/rest/v1/visited?select=tree_id,visited_at", s.accessToken)
+        missed = saveRead == null || visitRead == null
+        val serverHearts = saveRead.orEmpty().mapNotNull { r ->
             r.optString("tree_id").ifEmpty { null }?.let { it to (MyTrees.stamp(r.optString("created_at")) ?: 0L) }
         }.toMap()
-        val serverCollected = visitRows.mapNotNull { r ->
+        val serverCollected = visitRead.orEmpty().mapNotNull { r ->
             r.optString("tree_id").ifEmpty { null }?.let { it to (MyTrees.stamp(r.optString("visited_at")) ?: 0L) }
         }.toMap()
         // MERGED, NEVER REPLACED (CloudSync.merge on the iPhone): a save tapped while

@@ -22,6 +22,9 @@
     <string name="mt_show_way">道順を見る</string>
     <string name="mt_no_trees">まだ木がありません</string>
     <string name="mt_no_trees_body">撮影した木は、今でも、あとで写真からでも追加できます。</string>
+    <string name="mt_not_loaded">木を読み込めませんでした</string>
+    <string name="mt_not_loaded_body">接続を確認して、もう一度お試しください。</string>
+    <string name="mt_try_again">もう一度試す</string>
     <string name="ot_gone">その木はなくなりました</string>
     <string name="ot_add">追加</string>
     <string name="ot_add_age">樹齢を追加</string>

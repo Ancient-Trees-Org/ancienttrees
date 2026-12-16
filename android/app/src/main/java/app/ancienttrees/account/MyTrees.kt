@@ -176,6 +176,10 @@ class MyTrees(private val account: Account) {
 
     fun byId(id: String): OwnSighting? = all.firstOrNull { it.id.equals(id, ignoreCase = true) }
 
+    /** The last read did not arrive: "No trees yet" would be a guess. */
+    var missed by mutableStateOf(false)
+        private set
+
     private var loadedFor: String? = null
     private var loadedAt = 0L
 
@@ -188,20 +192,24 @@ class MyTrees(private val account: Account) {
         if (demoSeeded || account.standIn) return
         val s = account.fresh() ?: run { forget(); return }
         if (!force && loadedFor == s.userId && System.currentTimeMillis() - loadedAt < 600_000) return
-        val rows = Supa.rows("/rest/v1/sightings?select=*", s.accessToken)
+        val rows = Supa.rowsOrNull("/rest/v1/sightings?select=*", s.accessToken)
         val yours = mine(s.accessToken)
-        val taken = Supa.rows("/rest/v1/sightings?select=tree_id&added=is.true&status=eq.published&tree_id=not.is.null", s.accessToken)
-            .mapNotNull { it.str("tree_id") }.toSet()
+        val taken = Supa.rowsOrNull("/rest/v1/sightings?select=tree_id&added=is.true&status=eq.published&tree_id=not.is.null", s.accessToken)
+            ?.mapNotNull { it.str("tree_id") }?.toSet()
         // -mine-demo seeded while the server was asked: the demo stays (a slow CI
         // catalogue let this answer land on top of it, and own-tree opened nothing).
         if (demoSeeded) return
-        all = rows.mapNotNull(::parse).sortedByDescending { it.date }
-        sent = yours
-        approved = taken
+        // A READ THAT DID NOT ARRIVE CHANGES NOTHING: what was on the screen stays, and
+        // the next look asks again instead of waiting ten minutes.
+        missed = rows == null || yours == null
+        if (yours != null) sent = yours
+        if (taken != null) approved = taken
+        if (rows != null) all = rows.mapNotNull(::parse).sortedByDescending { it.date }
+        version++
+        if (missed) return
         // Your name, face, flag and counts come from account/Profiles.kt (MainActivity loads it).
         loadedFor = s.userId
         loadedAt = System.currentTimeMillis()
-        version++
     }
 
     /** Signed out: what this phone showed goes with the account. */
@@ -212,6 +220,7 @@ class MyTrees(private val account: Account) {
         approved = emptySet()
         profile = null
         loadedFor = null
+        missed = false
         version++
     }
 
@@ -493,11 +502,11 @@ class MyTrees(private val account: Account) {
      * Submission.mine: yours, newest first, one per tree. Not the rows this app
      * writes beside a sighting of its own (page "app..."): the sighting is that tree.
      */
-    private suspend fun mine(token: String): List<SentTip> {
-        val rows = Supa.rows(
+    private suspend fun mine(token: String): List<SentTip>? {
+        val rows = Supa.rowsOrNull(
             "/rest/v1/submissions?select=id,kind,city,tree,outcome,created_at,page&kind=in.(tree,city)&order=created_at.desc",
             token,
-        )
+        ) ?: return null
         val order = ArrayList<String>()
         val byKey = HashMap<String, SentTip>()
         for (r in rows) {

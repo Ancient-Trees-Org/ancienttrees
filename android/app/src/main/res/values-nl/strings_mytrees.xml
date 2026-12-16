@@ -23,6 +23,9 @@
     <string name="mt_show_way">Wijs de weg</string>
     <string name="mt_no_trees">Nog geen bomen</string>
     <string name="mt_no_trees_body">Je kunt elke boom toevoegen die je fotografeert, nu of uit je foto\'s.</string>
+    <string name="mt_not_loaded">Je bomen zijn niet geladen</string>
+    <string name="mt_not_loaded_body">Controleer je verbinding en probeer het opnieuw.</string>
+    <string name="mt_try_again">Opnieuw proberen</string>
     <string name="ot_gone">Die boom is weg</string>
     <string name="ot_add">Toevoegen</string>
     <string name="ot_add_age">Leeftijd toevoegen</string>

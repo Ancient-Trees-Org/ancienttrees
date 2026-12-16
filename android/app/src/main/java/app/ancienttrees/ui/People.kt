@@ -99,7 +99,8 @@ class Moderation {
 
     suspend fun load(me: String?, token: String?) {
         if (me == null || token == null) return
-        val rows = Supa.rows("/rest/v1/blocks?select=blocked&blocker=eq.$me", token)
+        // A read that did not arrive keeps the list: emptied, the blocked came back.
+        val rows = Supa.rowsOrNull("/rest/v1/blocks?select=blocked&blocker=eq.$me", token) ?: return
         blocked.clear()
         blocked.addAll(rows.map { it.optString("blocked") })
     }

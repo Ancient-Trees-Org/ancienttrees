@@ -78,13 +78,19 @@ object Supa {
         }
     }
 
-    suspend fun rows(path: String, token: String): List<JSONObject> {
+    suspend fun rows(path: String, token: String): List<JSONObject> = rowsOrNull(path, token).orEmpty()
+
+    /**
+     * Null when the read did not arrive, which is not the same as nothing there: without
+     * signal My trees said "No trees yet" over eight trees (the walk on 16, 2026-12-16).
+     */
+    suspend fun rowsOrNull(path: String, token: String): List<JSONObject>? {
         val r = send(path, method = "GET", token = token)
-        if (!r.ok) return emptyList()
+        if (!r.ok) return null
         return runCatching {
             val a = JSONArray(r.body)
             (0 until a.length()).map { a.getJSONObject(it) }
-        }.getOrDefault(emptyList())
+        }.getOrNull()
     }
 
     suspend fun upsert(path: String, token: String, rows: JSONArray): Boolean =
