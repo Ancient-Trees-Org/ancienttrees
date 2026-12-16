@@ -1,6 +1,11 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-16 night run (19:50 UTC): nothing to do, said plainly
+
+- **Did nothing useful to the product.** prepare.py: own research is paused, 0 leads ready to write, nothing to enrich. Reader backlog: 0 unjudged, nothing over 24h.
+- **Rung 2 read, not touched**: the iOS app is red on its schedule, but main's newest run (merge of tree-page-web) was still running, so it is Hidde's open tree-page work, not a fault to chase blind. Web bug (Seasons tile opens all photos) is already fixed on the website in 15a832818; the iPhone and Android rows still do it and sit in the same tree-page work. The web error "maplibregl is not defined" is new, 1 type, not yet 3 pages, left. vendor_photos.py could not downscale hor_001 and ulh_001 (Pillow missing here); the daily photos.yml covers them.
+
 ## 2026-12-16 daily publish (evening): queue empty
 
 - **Daily publish: queue empty.** Every written tree in data/research on origin/main was compared by id, name and position with data/cities: each one is live, or is off the map for a reason that is not the pace (retired as dead or double, cut as a lead, Häradseken rmg_001 without a public path, Wexford wxf_001 without a story). Nothing published by this run.
