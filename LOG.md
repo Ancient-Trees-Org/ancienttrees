@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-16 day run (09:11 UTC): nothing to publish, lanes empty
+
+- Rung 1: reader backlog clear; one new tree note (rub_001, Rubiana beech, Italian) read and left up, marked seen. Rung 2: health.py exits 1 only for open APP bug rows (Dutch species search, Android dead tap, Perth count), all waiting on app builds or the reader's confirmation, not fixable on this Linux runner. Web errors: two new types, one page each, below red.
+- Rungs 5 to 9: own research paused, 0 READY leads, enrich says nothing to do, `recognise.py --stuck` empty, `reader_words.py` has 3 mail sentences waiting for the sender's yes. pagegaps lists only noise (Arnold Arboretum already has its page under another name; "species not established"). Nothing written, nothing committed except this entry.
+- For Hidde: the session start said the morning package (ochtendpakket, qa, pers) was missing, and iOS has failed on its schedule three times in a row (the 2.7h-old run is green).
+
 ## 2026-12-16 write pass: the Newlands Corner yew live, Albert Park figs held
 
 - **Newlands Corner, Surrey: nyw_001, a reader's yew** (tip 2537, app GPS at the tree, so the pin is confirmed). No photograph yet, so the story says only what is known: the North Downs slope holds 129 ancient yews over 3.5 m round (Wikipedia), many over a thousand years old (Surrey Hills), Christie's car found there in December 1926, and nobody has measured this one. Access carries the Surrey Hills' ask to keep to the paths, as footfall compacts the yews' roots. One tree, so no place page; titles in seven languages. When the reader's photograph arrives, judge it and add a girth if it shows one.
