@@ -1,6 +1,13 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-16 daily publish (evening): queue empty
+
+- **Daily publish: queue empty.** Every written tree in data/research on origin/main was compared by id, name and position with data/cities: each one is live, or is off the map for a reason that is not the pace (retired as dead or double, cut as a lead, Häradseken rmg_001 without a public path, Wexford wxf_001 without a story). Nothing published by this run.
+- **Today's room was used by Norway**: 23 trees got their web pages at 16:36 (95d89b99c), so 2 of the 25 were left until about 16:36 tomorrow. /norway and /oslo/abbots-oak answer 200. No claims stood.
+- **Left for Hidde, not released**: the Lucerne linden (lzn_001) is the last tree of the 2026-12-10 batch named for a later web release. It is in the app; its own page says we cannot promise it still stands (last record 2021), so it needs a sign of life first.
+- For Hidde: the daily task "publish-held-trees-daily" can be switched off under Scheduled; new trees go straight into the app, so nothing waits for it.
+
 ## 2026-12-16 session: the new tree page, website first, iPhone and Android in the next version
 
 - **Changed on the website** (Hidde, "Ja, bouw de website"): the tree page opens with the photograph, then the name with city and country, then age, girth and height as plain facts, the species as a row, the story. Three buttons with words stay in view (Save, Take me there, Collect). Getting there carries the address, how to recognise the tree and Something's wrong; under it four nearby trees and the lists of the city and the country. On a large screen a tall photograph stands beside the facts, a wide one above them. Eight languages. What we do not know gets no box.
