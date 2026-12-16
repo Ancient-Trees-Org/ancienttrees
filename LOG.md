@@ -1,6 +1,10 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-16 night run, sixth attempt: nothing to do, checked again
+
+- No claims, 0 READY leads, 470 "awaiting a writer" are stale research files (already published), reader backlog clean. Open BUG rows are the phone halves of the Seasons tile, a Dutch species search and the Perth count, all needing a simulator and a build. iOS scheduled run 49838403840 still failed with no failing step in its log. 0 trees.
+
 ## 2026-12-16 night run, fifth attempt: nothing to do, checked
 
 - No claims, 0 READY leads, reader backlog clean. iOS scheduled run 49838403840: test and floor jobs cancelled at 15 minutes with no failing step (look passed); rerun not possible from here (workflow dispatch 403), left to night-qa. Own research paused, so nothing dispatched. 0 trees.
