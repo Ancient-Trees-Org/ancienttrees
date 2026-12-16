@@ -28,9 +28,9 @@
    "linked": 0
   },
   "press": {
-   "mailed": 373,
-   "answered": 16,
-   "only_auto": 5,
+   "mailed": 377,
+   "answered": 17,
+   "only_auto": 6,
    "linked": 0
   },
   "tourism": {
@@ -58,7 +58,7 @@
    "linked": 0
   },
   "other": {
-   "mailed": 3402,
+   "mailed": 3410,
    "answered": 172,
    "only_auto": 6,
    "linked": 2
@@ -73,13 +73,13 @@
     "linked": 0
    },
    "press": {
-    "mailed": 84,
+    "mailed": 88,
     "answered": 3,
-    "only_auto": 1,
+    "only_auto": 2,
     "linked": 0
    },
    "other": {
-    "mailed": 33,
+    "mailed": 41,
     "answered": 1,
     "only_auto": 0,
     "linked": 0
@@ -100,7 +100,7 @@
    },
    "press": {
     "mailed": 58,
-    "answered": 0,
+    "answered": 1,
     "only_auto": 0,
     "linked": 0
    },

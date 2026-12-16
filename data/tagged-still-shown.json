@@ -2,8 +2,8 @@
  "generated": "scripts/tagged_shown.py",
  "since": "2026-11-01",
  "google_data_through": "2026-12-15",
- "tagged_pages_shown": 1051,
- "impressions": 4508,
+ "tagged_pages_shown": 1058,
+ "impressions": 4522,
  "clicks": 94,
  "pages": [
   {
@@ -657,6 +657,18 @@
    "last_day": "2026-11-08"
   },
   {
+   "path": "/new-york/elms-on-the-rocks",
+   "impressions": 4,
+   "clicks": 1,
+   "days": [
+    "2026-11-02",
+    "2026-11-05",
+    "2026-12-15"
+   ],
+   "first_day": "2026-11-02",
+   "last_day": "2026-12-15"
+  },
+  {
    "path": "/seattle",
    "impressions": 4,
    "clicks": 1,
@@ -714,17 +726,6 @@
    ],
    "first_day": "2026-11-02",
    "last_day": "2026-11-09"
-  },
-  {
-   "path": "/new-york/elms-on-the-rocks",
-   "impressions": 3,
-   "clicks": 1,
-   "days": [
-    "2026-11-02",
-    "2026-11-05"
-   ],
-   "first_day": "2026-11-02",
-   "last_day": "2026-11-05"
   },
   {
    "path": "/ottawa/swamp-white-oak-of-the-north-lookout",
@@ -1545,6 +1546,21 @@
    "last_day": "2026-11-09"
   },
   {
+   "path": "/palermo/fig-of-villa-tasca",
+   "impressions": 18,
+   "clicks": 0,
+   "days": [
+    "2026-11-01",
+    "2026-11-02",
+    "2026-11-03",
+    "2026-11-04",
+    "2026-11-09",
+    "2026-12-15"
+   ],
+   "first_day": "2026-11-01",
+   "last_day": "2026-12-15"
+  },
+  {
    "path": "/prague/elm-of-ruzova-street",
    "impressions": 18,
    "clicks": 0,
@@ -1640,20 +1656,6 @@
    ],
    "first_day": "2026-11-01",
    "last_day": "2026-12-14"
-  },
-  {
-   "path": "/palermo/fig-of-villa-tasca",
-   "impressions": 17,
-   "clicks": 0,
-   "days": [
-    "2026-11-01",
-    "2026-11-02",
-    "2026-11-03",
-    "2026-11-04",
-    "2026-11-09"
-   ],
-   "first_day": "2026-11-01",
-   "last_day": "2026-11-09"
   },
   {
    "path": "/species/maple",
@@ -3788,6 +3790,18 @@
    "last_day": "2026-11-09"
   },
   {
+   "path": "/ja/kyoto/inverted-ginkgo-of-nishi-honganji",
+   "impressions": 5,
+   "clicks": 0,
+   "days": [
+    "2026-11-01",
+    "2026-12-14",
+    "2026-12-15"
+   ],
+   "first_day": "2026-11-01",
+   "last_day": "2026-12-15"
+  },
+  {
    "path": "/ja/osaka/achihayao-shrine-camphor",
    "impressions": 5,
    "clicks": 0,
@@ -4523,18 +4537,6 @@
    ],
    "first_day": "2026-11-02",
    "last_day": "2026-11-10"
-  },
-  {
-   "path": "/ja/kyoto/inverted-ginkgo-of-nishi-honganji",
-   "impressions": 4,
-   "clicks": 0,
-   "days": [
-    "2026-11-01",
-    "2026-12-14",
-    "2026-12-15"
-   ],
-   "first_day": "2026-11-01",
-   "last_day": "2026-12-15"
   },
   {
    "path": "/ja/miyazaki",
@@ -6414,6 +6416,17 @@
    "last_day": "2026-11-09"
   },
   {
+   "path": "/de/berlin/englischer-garten-wingnut",
+   "impressions": 2,
+   "clicks": 0,
+   "days": [
+    "2026-11-24",
+    "2026-12-14"
+   ],
+   "first_day": "2026-11-24",
+   "last_day": "2026-12-14"
+  },
+  {
    "path": "/de/berlin/pond-oak-of-pfaueninsel",
    "impressions": 2,
    "clicks": 0,
@@ -7171,6 +7184,17 @@
    "last_day": "2026-11-08"
   },
   {
+   "path": "/kanazawa/great-zelkova-of-shinmeigu",
+   "impressions": 2,
+   "clicks": 0,
+   "days": [
+    "2026-11-08",
+    "2026-12-15"
+   ],
+   "first_day": "2026-11-08",
+   "last_day": "2026-12-15"
+  },
+  {
    "path": "/kanazawa/tabunoki-of-hongakuji",
    "impressions": 2,
    "clicks": 0,
@@ -7309,6 +7333,16 @@
    ],
    "first_day": "2026-11-02",
    "last_day": "2026-11-10"
+  },
+  {
+   "path": "/madrid/holm-oak-of-the-trillo-roundabout",
+   "impressions": 2,
+   "clicks": 0,
+   "days": [
+    "2026-12-15"
+   ],
+   "first_day": "2026-12-15",
+   "last_day": "2026-12-15"
   },
   {
    "path": "/malaga/fig-of-the-picasso-gardens",
@@ -8035,6 +8069,17 @@
    ],
    "first_day": "2026-11-08",
    "last_day": "2026-11-08"
+  },
+  {
+   "path": "/vienna/oak-of-grimmelshausengasse",
+   "impressions": 2,
+   "clicks": 0,
+   "days": [
+    "2026-12-14",
+    "2026-12-15"
+   ],
+   "first_day": "2026-12-14",
+   "last_day": "2026-12-15"
   },
   {
    "path": "/vienna/oak-of-the-sulzwiese",
@@ -8778,16 +8823,6 @@
    "last_day": "2026-11-03"
   },
   {
-   "path": "/de/berlin/englischer-garten-wingnut",
-   "impressions": 1,
-   "clicks": 0,
-   "days": [
-    "2026-11-24"
-   ],
-   "first_day": "2026-11-24",
-   "last_day": "2026-11-24"
-  },
-  {
    "path": "/de/dresden/zerr-eiche-of-trinitatisplatz",
    "impressions": 1,
    "clicks": 0,
@@ -8976,6 +9011,16 @@
    ],
    "first_day": "2026-11-02",
    "last_day": "2026-11-02"
+  },
+  {
+   "path": "/edinburgh/sweet-chestnut-of-the-botanics",
+   "impressions": 1,
+   "clicks": 0,
+   "days": [
+    "2026-12-15"
+   ],
+   "first_day": "2026-12-15",
+   "last_day": "2026-12-15"
   },
   {
    "path": "/eindhoven",
@@ -9838,6 +9883,16 @@
    "last_day": "2026-11-01"
   },
   {
+   "path": "/ja/kagoshima/camphor-of-kyoken-park",
+   "impressions": 1,
+   "clicks": 0,
+   "days": [
+    "2026-12-15"
+   ],
+   "first_day": "2026-12-15",
+   "last_day": "2026-12-15"
+  },
+  {
    "path": "/ja/kanazawa/great-zelkova-of-shinmeigu",
    "impressions": 1,
    "clicks": 0,
@@ -9926,16 +9981,6 @@
    ],
    "first_day": "2026-11-04",
    "last_day": "2026-11-04"
-  },
-  {
-   "path": "/kanazawa/great-zelkova-of-shinmeigu",
-   "impressions": 1,
-   "clicks": 0,
-   "days": [
-    "2026-11-08"
-   ],
-   "first_day": "2026-11-08",
-   "last_day": "2026-11-08"
   },
   {
    "path": "/kauai/kanoa-banyan-tree",
@@ -10228,6 +10273,16 @@
    "last_day": "2026-11-02"
   },
   {
+   "path": "/lucca/three-trunked-ginkgo",
+   "impressions": 1,
+   "clicks": 0,
+   "days": [
+    "2026-12-15"
+   ],
+   "first_day": "2026-12-15",
+   "last_day": "2026-12-15"
+  },
+  {
    "path": "/lyon/pin-de-bunge-or-pin-de-napoleon",
    "impressions": 1,
    "clicks": 0,
@@ -10266,16 +10321,6 @@
    ],
    "first_day": "2026-11-01",
    "last_day": "2026-11-01"
-  },
-  {
-   "path": "/madrid/holm-oak-of-the-trillo-roundabout",
-   "impressions": 1,
-   "clicks": 0,
-   "days": [
-    "2026-12-15"
-   ],
-   "first_day": "2026-12-15",
-   "last_day": "2026-12-15"
   },
   {
    "path": "/madrid/strawberry-tree-of-the-plaza-de-la-lealtad",
@@ -10476,6 +10521,26 @@
    ],
    "first_day": "2026-11-09",
    "last_day": "2026-11-09"
+  },
+  {
+   "path": "/naples/plane-tree-of-the-villa-comunale",
+   "impressions": 1,
+   "clicks": 0,
+   "days": [
+    "2026-12-15"
+   ],
+   "first_day": "2026-12-15",
+   "last_day": "2026-12-15"
+  },
+  {
+   "path": "/naples/platano-of-san-severino",
+   "impressions": 1,
+   "clicks": 0,
+   "days": [
+    "2026-12-15"
+   ],
+   "first_day": "2026-12-15",
+   "last_day": "2026-12-15"
   },
   {
    "path": "/nara/enoki-of-wakamiya",
@@ -11558,6 +11623,16 @@
    "last_day": "2026-11-02"
   },
   {
+   "path": "/spokane/powerful-pine",
+   "impressions": 1,
+   "clicks": 0,
+   "days": [
+    "2026-12-15"
+   ],
+   "first_day": "2026-12-15",
+   "last_day": "2026-12-15"
+  },
+  {
    "path": "/stockholm/lyells-oak",
    "impressions": 1,
    "clicks": 0,
@@ -11666,6 +11741,16 @@
    ],
    "first_day": "2026-11-03",
    "last_day": "2026-11-03"
+  },
+  {
+   "path": "/tokyo/akiba-no-kuromatsu",
+   "impressions": 1,
+   "clicks": 0,
+   "days": [
+    "2026-12-15"
+   ],
+   "first_day": "2026-12-15",
+   "last_day": "2026-12-15"
   },
   {
    "path": "/tokyo/kaya-of-zenyo-ji",
@@ -11829,16 +11914,6 @@
   },
   {
    "path": "/vienna/founding-plane-of-rathauspark",
-   "impressions": 1,
-   "clicks": 0,
-   "days": [
-    "2026-12-14"
-   ],
-   "first_day": "2026-12-14",
-   "last_day": "2026-12-14"
-  },
-  {
-   "path": "/vienna/oak-of-grimmelshausengasse",
    "impressions": 1,
    "clicks": 0,
    "days": [

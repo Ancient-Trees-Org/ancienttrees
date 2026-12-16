@@ -29,13 +29,9 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 <!-- archive-index -->
 ## 2026-12-15 (previous UTC day)
 
-**Today: 8 tree submissions and 3 feedback reports arrived yesterday (974 submissions of every kind in all); 62 accounts were opened yesterday (2202 accounts in all).**
+**Today: 8 tree submissions and 3 feedback reports arrived yesterday (975 submissions of every kind in all); 62 accounts were opened yesterday (2215 accounts in all).**
 
-**North star: 531 people have uploaded a tree or photo of their own (+53 this week); 111 of them did it on more than one day (+17). 1030 of 5528 trees have a photograph of their own (+91 this week); 692 only a stock photo, 3806 none.**
-
-**Where did they come from?** (a country far above its normal day, and Google Alerts)
-
-- **United Kingdom: 25 new phones** (normally 8); website 2 new (normally 4). Source: the tail of 2026-12-13's spike (our own Android launch mail, wave 3: 1,874 sent on 2026-12-13 through Resend (LOG.md 2026-12-13; 437 new Android phones in two days). Chrome was unreachable for an Instagram/Facebook check; one web search found no new outlet).
+**North star: 531 people have uploaded a tree or photo of their own (+53 this week); 111 of them did it on more than one day (+17). 1030 of 5529 trees have a photograph of their own (+91 this week); 692 only a stock photo, 3807 none.**
 
 **The numbers that matter** (this week against the week before; strangers only)
 
@@ -47,14 +43,14 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 | ... from Bing | Bing | 1 | 0 |
 | Website visitors who came back | people who stay | 45 | 43 |
 | App downloads, iPhone (first-time) | people | 143 | 474 |
-| App downloads, Android (new phones) | people | 796 | 18 |
+| App downloads, Android (new phones) | people | 809 | 20 |
 | New accounts | people | 858 | 82 |
-| Phones back within 30 days | people who stay | 5 of 17 | 7 of 15 |
+| Phones back within 30 days | people who stay | 330 of 1033 | 7 of 14 |
 | Trees saved to Want to go | intent | 127 | 75 |
-| Trees collected | goal 1: stood at a tree | 123 | 111 |
+| Trees collected | goal 1: stood at a tree | 124 | 113 |
 | Readers' contributions | data: trees, photos, corrections | 176 | 177 |
 | Worth-it votes | one tap, not a contribution | 46 | 39 |
-| Shares (app and web) | word of mouth, since 10-30 | 152 | 105 |
+| Shares (app and web) | word of mouth, since 10-30 | 152 | 103 |
 | Visits from a shared link | what sharing brings | 25 | 11 |
 
 Website visitors are Google Analytics' count, so only people who accepted the cookie bar; a visitor who comes back on another browser or device counts as new, and GA cannot leave our own visits out, so read the came-back row as a direction, not a count. The 30-day row is the phones that arrived five weeks ago, so it moves slowly.
@@ -70,12 +66,12 @@ Website visitors are Google Analytics' count, so only people who accepted the co
 | 30 Nov | 616 | ... | ... | ... | ... |
 | 07 Dec | 862 | ... | ... | ... | ... |
 
-**Quality**: Web orange, iOS red, Android orange, Backup green.
+**Quality**: Web orange, iOS orange, Android red, Backup green.
 
 | | Web | iOS | Android |
 |---|---|---|---|
-| Next version | green | red: iOS build failure on main | green |
-| Live | orange: 2 new error type(s), first "ReferenceError: maplibregl is not defined" in inline; the signed-in walk failed once (signedin-walk.yml) | green | green |
+| Next version | green | green | red: Android build failure on main |
+| Live | orange: 2 new error type(s), first "ReferenceError: maplibregl is not defined" in inline | green | green |
 | Open bugs | green | orange: 1 open, 1 found by people | orange: 2 open, 2 found by people |
 
 **Plus question** (23 answers, 0 new; 11 asked to be told; 13 wrote an idea, read them with `python3 scripts/plus_answers.py`; up to two each)
@@ -88,22 +84,28 @@ Website visitors are Google Analytics' count, so only people who accepted the co
 | Something else | 7 |
 | Download offline maps | 4 |
 
-**Fixed since 3 Dec: 8.**
+**Fixed since 3 Dec: 15.**
 
 | Day | Where | What was wrong | Found by | Test |
 |---|---|---|---|---|
+| 16 Dec | Android | Android: without signal Profile said No trees yet over eight trees and the block list emptied | our test walk | yes |
+| 16 Dec | Android | Android: the camera picture lay over its close button on a 16:9 phone | our test walk | yes |
+| 16 Dec | Android | Android: tab names and the route button cut off in other languages with large text on a small phone | our test walk | yes |
+| 16 Dec | Android | Android: a save that did not reach the server still said Added to Want to visit | our test walk | yes |
+| 16 Dec | Android | Android: a tap within a quarter second after a sheet starts closing left an invisible window that took every tap and Back until the app w... | our test walk | yes |
+| 16 Dec | Android | Android: Back on a page over a raised Profile sheet did nothing, and a hidden tab could take Back | our test walk | yes |
+| 16 Dec | Android | Android: clock and battery black on dark when the app's appearance differs from the phone's | our test walk | yes |
 | 15 Dec | Web | Help us place this pin on a tree page opened Edit tree's pin dialog, so the report reached us as 'undefined (undefined)', 0 m, no city | a person | yes |
 | 15 Dec | Android | A reader's added tree vanishes from their own map and list between the judge publishing it (sighting gets tree_id, status published) and... | a person | yes |
 | 15 Dec | Web | On the map a click on the search field opened nothing: the list opened on focus only, and its late close after a blur also hit a field en... | a person | yes |
 | 14 Dec | iPhone | Feed: posts sent through the website's form or by mail (key tip-<n> or tree:<id>) had no heart; 51 of 1085 posts, on iOS, Android and the... | a person | yes |
 | 14 Dec | iPhone | A magnified photo in the full-screen viewer pans without limit until only black is left (Android the same) | a person | yes |
-| 14 Dec | iPhone | People you may know in the Feed empty for anyone following 30+: the app sent the follow list as suggested_more skip, which the server cap... | a person | yes |
-| 14 Dec | Web | People you may know missing in the web Feed grid on 4 columns: it waited for 24 photographs, the first page shows about 20, so it went in... | a person | yes |
-| 14 Dec | Android | Android build 13: swiping a tapped pin's card up pushed the tree page in from the right instead of rising it out of the card in the same... | a person | yes |
 
-**New ambassadors yesterday: 1.** roy m. (Franklin, Tennessee). Each got the mail and the badge automatically; 87 ambassadors in all (`python3 scripts/ambassador.py --list`).
+And 3 more (data/code-audit.json, data/crash-fixes.json).
 
-**Open for you** (5; everything else handled and recorded, 167 feedback in all)
+**New ambassadors yesterday: 1.** roy m. (Franklin, Tennessee). Each got the mail and the badge automatically; 83 ambassadors in all (`python3 scripts/ambassador.py --list`).
+
+**Open for you** (5; everything else handled and recorded, 168 feedback in all)
 
 | What | Why it waits | Summary |
 |---|---|---|
@@ -113,8 +115,6 @@ Website visitors are Google Analytics' count, so only people who accepted the co
 | feedback 2550 | your call | A question whether the dune pine he sent is the kind of tree we want; it is live, suggested answer with the standard definition and an ask for the path in drafts/reply-reader-2550-2026-12-14.md |
 | feedback 2588 | your call | Battle visibility line dropped from the oak's story and context (3 km off, creek level); pin kept, no spot given; photo stays spring by its bare crown; leaderboards filed in PRODUCT_TODO; reply drafted in drafts/reply-reader-2588-2026-12-15.md |
 
-Reader judge: 57 agent minutes yesterday, 300 in the last 7 days.
-
 **Day by day, the last seven days** (strangers only; visitors are Google Analytics', so only people who accepted the cookie bar; Google's newest day is still filling)
 
 *Arriving*
@@ -122,8 +122,8 @@ Reader judge: 57 agent minutes yesterday, 300 in the last 7 days.
 | | 12-09 | 12-10 | 12-11 | 12-12 | 12-13 | 12-14 | 12-15 | **7 days** |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Visitors | 9 | 18 | 18 | 20 | 38 | 27 | 18 | **148** |
-| Google clicks | 12 | 6 | 7 | 4 | 6 | 7 | 22 | **64** |
-| Bing clicks | 10 | 7 | 17 | 6 | 7 | – | – | **47** |
+| Google clicks | 12 | 6 | 7 | 4 | 6 | 7 | 32 | **74** |
+| Bing clicks | 10 | 7 | 17 | 6 | 7 | 7 | – | **54** |
 | iPhone downloads | 24 | 18 | 15 | 13 | 11 | 25 | – | **106** |
 | Android first opens | 3 | 3 | 3 | 127 | 451 | 206 | 48 | **841** |
 | New accounts | 4 | 12 | 7 | 130 | 426 | 217 | 62 | **858** |
@@ -182,6 +182,7 @@ Reader judge: 57 agent minutes yesterday, 300 in the last 7 days.
 
 **Waiting for you** (what the runs left for you since 2026-12-15)
 
+- 12-16: the session start said the morning package (ochtendpakket, qa, pers) was missing, and iOS has failed on its schedule three times in a row (the 2.7h-old run is green).
 - 12-15: the daily task "publish-held-trees-daily" can be switched off under Scheduled; new trees go straight into the app, so nothing waits for it.
 - 12-15: build number 51 to 52, the archive, a short try on his own iPhone, and the upload. ios.yml on main must be green first.
 - 12-15: the Mac night shift missed them.
@@ -221,7 +222,7 @@ Reader judge: 57 agent minutes yesterday, 300 in the last 7 days.
 | 12-15 | O | The Wise Old Oak | Franklin, Tennessee | a reader's photograph, published beside the one it had | [live](https://ancienttrees.app/franklin-tennessee/wise-old-oak) |
 | 12-15 | Y |  | ? | a reader's photograph, published | not live yet |
 | 12-15 | O | The Wise Old Oak | Franklin, Tennessee | a reader's photograph, published beside the one it had | [live](https://ancienttrees.app/franklin-tennessee/wise-old-oak) |
-| 12-16 | O | The Great Oak of McMinnville | McMinnville | a reader's photograph, published beside the one it had | [live](https://ancienttrees.app/mcminnville/great-oak-of-mcminnville) |
+| 12-16 | O | The Birthing Tree | McMinnville | a reader's photograph, published beside the one it had | [live](https://ancienttrees.app/mcminnville/birthing-tree) |
 | 12-14 | Z | lar_001 (The Dikke Boom of Verwolde) | Laren, Gelderland | a reader's feedback changed the page | - |
 | 12-15 | A1 | undefined (undefined) | - | a reader's correction changed the page | - |
 - From 23 readers: reader O 6, reader W 3, reader I 2, reader N 2, reader Q 2, reader S 2, reader A1 1, reader D 1, reader F 1, reader G 1, reader H 1, reader J 1, reader K 1, reader L 1, reader M 1, reader P 1, reader R 1, reader T 1, reader U 1, reader V 1, reader X 1, reader Y 1, reader Z 1.
@@ -254,26 +255,26 @@ Reader judge: 57 agent minutes yesterday, 300 in the last 7 days.
 
 | Opened from | Trees opened | People |
 |---|---:|---:|
-| map/pin | 3486 | 801 |
-| map | 604 | 250 |
-| unknown | 425 | 62 |
-| my-trees | 183 | 68 |
-| feed | 145 | 49 |
+| map/pin | 3523 | 803 |
+| map | 606 | 251 |
+| unknown | 427 | 63 |
+| my-trees | 190 | 69 |
+| feed | 141 | 48 |
 | feed/person | 46 | 4 |
 | profile | 35 | 5 |
-| discover/trending | 26 | 23 |
+| discover/trending | 27 | 24 |
 | discover/collection | 23 | 5 |
 | discover/visitors | 23 | 11 |
-| link | 21 | 14 |
-| discover/species | 17 | 6 |
+| link | 22 | 14 |
+| map/species | 17 | 10 |
 
 | Discover row | Taps | People |
 |---|---:|---:|
 | cities | 37 | 31 |
-| trending | 26 | 23 |
+| trending | 28 | 24 |
 | visitors | 23 | 11 |
 | records | 19 | 16 |
-| more-near-you | 15 | 7 |
+| more-near-you | 13 | 6 |
 | best | 12 | 8 |
 | lists | 7 | 3 |
 | species | 6 | 5 |
@@ -295,9 +296,9 @@ Google, the last 10 days it will give us (2-3 days behind; the newest row is sti
 | 12-12 | 4 | 39 | 10.3% | 32.2 |
 | 12-13 | 6 | 32 | 18.8% | 16.6 |
 | 12-14 | 7 | 644 | 1.1% | 7.6 |
-| 12-15 *partial* | 22 | 383 | 5.7% | 7.6 |
-| **window** | **87** | **1465** | **5.9%** | |
-- Top queries (10d): ancient trees app (i84, p1); ancient trees (i64, p7); ancient trees map (i2, p2); ancienttrees.app (i2, p1); app ancient trees (i1, p1)
+| 12-15 *partial* | 32 | 599 | 5.3% | 7.4 |
+| **window** | **97** | **1681** | **5.8%** | |
+- Top queries (10d): ancient trees app (i86, p1); ancient trees (i85, p7); ancient trees map (i2, p2); ancient trees near me (i2, p6); ancienttrees.app (i2, p1)
 **What Bing shows and sends** (last 7 days with data, Bing Webmaster Tools)
 
 | Day | Impressions | Clicks | CTR |
@@ -307,9 +308,9 @@ Google, the last 10 days it will give us (2-3 days behind; the newest row is sti
 | 12-11 | 219 | 17 | 7.8% |
 | 12-12 | 173 | 6 | 3.5% |
 | 12-13 | 178 | 7 | 3.9% |
-| 12-14 | - | - | 0.0% |
+| 12-14 | 245 | 7 | 2.9% |
 | 12-15 | - | - | 0.0% |
-| **7 days** | **1126** | **47** | **4.2%** |
+| **7 days** | **1371** | **54** | **3.9%** |
 - Week before: 1802 impressions, 56 clicks. No Bing demotion in sight.
 - Top Bing queries: oldest tree china (c8/i4, p12); ancient trees app (c7/i33, p4); ancient trees (c5/i60, p5); ancient trees app (c4/i31, p4); platane du square des batignolles (c4/i2, p1); picture of the tree in helsinki city center that was preserved (c3/i2, p4); 太閤シダレザクラ (c3/i2, p5); evelyns mulberry (c3/i1, p3)
 - Bing alone, from Bing Webmaster Tools. DuckDuckGo and Yahoo draw on the same index and publish no numbers. Bing's data lags about two days.
@@ -323,32 +324,34 @@ Google, the last 10 days it will give us (2-3 days behind; the newest row is sti
 
 | Started | Minutes | Trees | Commits | Refused | Cities |
 |---|---:|---:|---:|---:|---|
-| 12-15T01:13 | 5.7 | 1 | 6 | 0 | Franklin Tennessee +1, Melbourne |
 | 12-15T11:10 | 4.5 | 0 | 6 | 0 | - |
 | 12-15T13:10 | 2.5 | 0 | 4 | 0 | Wellington Somerset |
 | 12-15T15:10 | 6.0 | 1 | 5 | 0 | Copenhagen +1, Bradford On Avon |
 | 12-15T17:11 | 2.5 | 0 | 4 | 0 | Akaroa |
 | 12-15T19:12 | 10.0 | 3 | 6 | 0 | Christchurch +2, Waitangi +1 |
-| **6 runs** | **31** | **5** | **31** | | |
+| 12-16T01:52 | 7.5 | 0 | 6 | 0 | - |
+| 12-16T06:30 | 11.7 | 1 | 8 | 1 | Newlands Corner +1 |
+| 12-16T09:11 | 5.1 | 0 | 5 | 0 | - |
+| **8 runs** | **50** | **5** | **44** | | |
 
-- 3 of 6 produced no trees; last build that went live: 0h ago.
+- 5 of 8 produced no trees; 1 to 1 commands refused per run; last build that went live: 0h ago.
 
 **What they made**
 
-- Vendor 64 photograph file(s) onto our own domain
-- Readers told their tree or photograph is live, after the deploy
-- reader judge: winter photograph of the McMinnville oak into its gallery, report 1000209 closed
 - Record when each page last changed
-- Readers told their tree or photograph is live, after the deploy
-- reader judge: Wise Old Oak access line says the grounds are open, report 1000208 closed
-- Reader judge: Heemstede poplar live, Wise Old Oak plaque in its gallery and read
-- Reader judge: third Wise Old Oak photograph into the gallery behind the lead
-- Reader judge: second Wise Old Oak photograph leads, pin confirmed by its GPS
+- Contributor replies and ambassador invitations sent, log updated
+- Newlands Corner yew: say where it stands, not how the pin was taken
+- Newlands Corner: a reader's yew live (nyw_001, GPS at the tree); Albert Park figs held
+- iOS: test for a published tree not yet in the feed (Perth count); bug row records the test
+- iOS: a published tree the phone's feed does not carry yet is not placed by the nearest tree of ours at any distance (Perth count 13/14)
+- iOS: the Collected tile's tags stop growing at xxxLarge so the city tag no longer meets Pending at the largest text size
+- Revert "smoke: give the test the service key so its one retry of an ended test session can run"
+- smoke: give the test the service key so its one retry of an ended test session can run
 - Record when each page last changed
-- Night run log: second attempt found the shelf empty
-- Night run log: notes read, three New Zealand trees written
-- New Zealand: three trees from the READY leads (Springmead Park sequoia, Rutherford Cemetery elm, Agnes Busby's pine at Waitangi)
-- Photographs readers sent, queued for a look; vouched ones live
+- reader judge: McMinnville's oak is the Birthing Tree (state registry, marker 15 m from the pin); old slug redirects
+- Compliance review: 0 new finding(s)
+- Fresh-eyes review: 2 finding(s)
+- Log: fourth attempt, shelf empty; signed-in walk failure noted
 
 **Reader photographs in a strip, live first, not yet looked at** (1)
 
@@ -360,24 +363,24 @@ Machine: 12 chain attempts yesterday, 12 got real work time (~102 min total). De
 
 **Search work lists**
 
-- Top pages (10d): / (c51/i262); /app (c5/i37); /montreal (c3/i27); /munich (c3/i14); /nl (c2/i10)
+- Top pages (10d): / (c55/i301); /app (c5/i42); /montreal (c4/i34); /munich (c3/i14); /glasgow (c3/i4)
 - Content leads, biggest first. A lead is a query no page TITLE covers, so some are ranking problems on a page we have rather than a page to write ('vegas trees' against /las-vegas). Check before building:
     - 'non la trovo' (i3, p1)
     - 'ancienttrees.app' (i2, p1)
     - 'alte bäume in der nähe' (i2, p5)
     - 'ancestral trees' (i2, p12)
     - 'on android' (i1, p1)
+    - 'abeto tree app' (i1, p9)
     - 'acient trees' (i1, p5)
     - 'alte bäume karte' (i1, p4)
-    - 'ancienttrees' (i1, p2)
     - and 1 more
 
 **Is enriching working** (indexed tree pages, last 10 days of Google; rich = register record, a measurement and concrete access)
 
 | Indexed tree pages | Pages | With an impression | Impressions | Per page | Clicks |
 |---|---:|---:|---:|---:|---:|
-| Rich | 320 | 21 | 95 | 0.30 | 1 |
-| Not yet rich | 705 | 26 | 416 | 0.59 | 1 |
+| Rich | 320 | 25 | 107 | 0.33 | 1 |
+| Not yet rich | 705 | 29 | 507 | 0.72 | 2 |
 | Returned to Google's index in the last 7 days | 0 | 0 | 0 | 0.00 | 0 |
 
 - Google lags 2 to 3 days, so a page returned this week has had a few days at most. Compare the per-page numbers across weeks, not the totals across rows.
@@ -386,30 +389,30 @@ Machine: 12 chain attempts yesterday, 12 got real work time (~102 min total). De
 
 | City | Clicks | Impressions | CTR | Position | Normal there | Biggest query, and where it really sits |
 |---|---:|---:|---:|---:|---:|---|
-| charleston | 0 | 139 | 0.0% | 8.6 | 3.2% | angel oak (i133, p7) |
-| olympic-national-park | 0 | 122 | 0.0% | 10.1 | 2.5% | duncan cedar (i102, p7) |
-| fortingall | 0 | 111 | 0.0% | 11.8 | 1.9% | fortingall yew (i98, p8) |
-| lisbon | 1 | 69 | 1.4% | 8.3 | 3.4% | treebis lisbup (i19, p7) |
-| tenerife | 0 | 42 | 0.0% | 48.4 | 0.4% | dragon tree tenerife (i3, p55) |
-| barcelona | 1 | 39 | 2.6% | 8.4 | 3.3% | trees in barcelona (i3, p13) |
+| olympic-national-park | 0 | 159 | 0.0% | 9.3 | 2.8% | duncan cedar (i138, p7) |
+| charleston | 0 | 146 | 0.0% | 9.0 | 3.0% | angel oak (i135, p7) |
+| fortingall | 0 | 145 | 0.0% | 11.3 | 2.0% | fortingall yew (i127, p9) |
+| lisbon | 2 | 83 | 2.4% | 7.7 | 3.6% | treebis lisbup (i21, p7) |
+| tenerife | 0 | 44 | 0.0% | 46.6 | 0.4% | el drago milenario (i4, p28) |
+| barcelona | 1 | 41 | 2.4% | 8.3 | 3.3% | trees in barcelona (i3, p13) |
+| montreal | 4 | 34 | 11.8% | 10.0 | 2.5% | - |
+| paris | 1 | 30 | 3.3% | 12.0 | 1.8% | paris trees (i2, p84) |
 | malaga | 0 | 30 | 0.0% | 48.8 | 0.4% | árboles históricos de málaga (i16, p86) |
-| montreal | 3 | 27 | 11.1% | 11.4 | 2.0% | - |
+| berlin | 0 | 29 | 0.0% | 13.8 | 1.4% | berlin tree (i2, p4) |
 | munich | 5 | 27 | 18.5% | 5.0 | 7.0% | edigna (i8, p7) |
-| paris | 1 | 27 | 3.7% | 12.7 | 1.7% | paris trees (i2, p84) |
-| berlin | 0 | 24 | 0.0% | 15.5 | 1.2% | berlin tree (i2, p4) |
-| london | 0 | 23 | 0.0% | 19.3 | 0.9% | - |
-| copenhagen | 0 | 19 | 0.0% | 16.2 | 1.1% | trees in copenhagen (i3, p21) |
-| derby | 0 | 16 | 0.0% | 57.3 | 0.4% | derby boab tree (i4, p58) |
+| london | 0 | 25 | 0.0% | 18.2 | 0.9% | - |
+| copenhagen | 0 | 22 | 0.0% | 15.5 | 1.2% | trees in copenhagen (i3, p21) |
+| derby | 0 | 17 | 0.0% | 54.5 | 0.4% | derby boab tree (i4, p58) |
+| seville | 2 | 16 | 12.5% | 3.6 | 9.1% | - |
 | amsterdam | 1 | 15 | 6.7% | 32.2 | 0.4% | lomanstraat (i2, p95) |
-| seville | 2 | 13 | 15.4% | 3.7 | 8.9% | - |
-| edinburgh | 0 | 12 | 0.0% | 8.3 | 3.3% | old tree near me (i1, p11) |
+| fukuoka | 0 | 13 | 0.0% | 6.2 | 4.8% | kushida shrine ginkgo tree (i2, p8) |
+| edinburgh | 0 | 13 | 0.0% | 7.8 | 3.6% | old tree near me (i1, p11) |
+| venice | 1 | 11 | 9.1% | 13.3 | 1.5% | venice tree (i1, p7) |
 | kyoto | 1 | 11 | 9.1% | 4.3 | 7.7% | - |
-| fukuoka | 0 | 11 | 0.0% | 5.9 | 5.2% | - |
-| venice | 1 | 10 | 10.0% | 14.0 | 1.4% | venice tree (i1, p7) |
-| sources | 0 | 10 | 0.0% | 45.3 | 0.4% | - |
+| sources | 0 | 11 | 0.0% | 41.7 | 0.4% | - |
 
 - Plus 239 cities on the frozen 09-27 roster (data/depth-roster-frozen.json), biggest: singapore, bath, rome, palermo, oahu, tokyo, new-york, brussels.
-**Sign-in mail sent again** (stuck an hour or more, `scripts/signin_watch.py`): 18 people in 7 days, 4 of them got in afterwards.
+**Sign-in mail sent again** (stuck an hour or more, `scripts/signin_watch.py`): 19 people in 7 days, 4 of them got in afterwards.
 
 ## Weekly analysis 2026-12-15
 
