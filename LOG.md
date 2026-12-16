@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-16 day run (retry, later window): shelf empty, nothing written
+
+- No claims standing, 0 READY leads. The 451 "awaiting a writer" are stale files or duplicates of live trees under other ids (ids collide in bristol, cardiff, croatia-central-dalmatia). Only two genuine entries remain: lul_001 (Taiwan, story already drafted in the file, not merged) and wxf_001 (Wexford, register-only street lime, no story). Two trees are under the write-pass floor, so no agent dispatched. Own research stays paused. Nothing published.
+- For a later run: clean the stale `data/research/*-verified.json` files and fold the duplicate ids into leads, so `--pending` stops reading as work.
+
 ## 2026-12-16 day run (09:11 UTC): nothing to publish, lanes empty
 
 - Rung 1: reader backlog clear; one new tree note (rub_001, Rubiana beech, Italian) read and left up, marked seen. Rung 2: health.py exits 1 only for open APP bug rows (Dutch species search, Android dead tap, Perth count), all waiting on app builds or the reader's confirmation, not fixable on this Linux runner. Web errors: two new types, one page each, below red.
