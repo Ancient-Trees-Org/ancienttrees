@@ -2,32 +2,6 @@
  "note": "One record per night run, written by the workflow's own Run health step, never by the run. A run cannot leave this empty by giving up, which is the entire point: on 2026-08-15 four runs ended after nine minutes of a sixty minute window and left no trace at all. 'denials' counts commands the allowlist refused; it read 4 to 25 until 2026-08-15 and has returned null since, because the SDK key it reads went away. Treat a null as a broken instrument, not a zero.",
  "runs": [
   {
-   "started": "2026-10-02T23:43:16+00:00",
-   "date": "2026-10-03",
-   "run_id": "37078850191",
-   "minutes": 32.1,
-   "minutes_basis": "measured",
-   "attempts": 4,
-   "turns": 96,
-   "denials": 15,
-   "denials_source": "permission_denials: Bash(cat ; import ; ? ; ? ...), Bash(cd && curl | python3 ; ? ...), Bash(cd ; cat ; import ; for ...), Bash(cd ; cat ; import ; if ...), Bash(cd ; curl | head ; echo ...), Bash(cd ; for ; do ; timeout ...), Bash(cd ; python3 ; import ; for ...), Bash(git && git && git ; python3 ...), Bash(ls ; head), Bash(python3 ; import ; for ; if ...), Bash(python3 ; wc ; ls | grep ...), Bash(rm), Bash(sed ; python3 ; import ; for ...)",
-   "ended": "success",
-   "tokens": 561570,
-   "claims_held": [
-    "Berlin"
-   ],
-   "commits": 8,
-   "cities_touched": 1,
-   "cities": [
-    {
-     "city": "berlin",
-     "trees": 13
-    }
-   ],
-   "trees": 13,
-   "logged": true
-  },
-  {
    "started": "2026-10-03T00:48:52+00:00",
    "date": "2026-10-03",
    "run_id": "37083593323",
@@ -14562,6 +14536,47 @@
    "trees": 0,
    "logged": true,
    "other_files": 1
+  },
+  {
+   "started": "2026-12-16T11:10:39+00:00",
+   "date": "2026-12-16",
+   "run_id": "49782397792",
+   "minutes": 15.0,
+   "minutes_basis": "measured",
+   "attempts": 4,
+   "turns": 90,
+   "denials": 1,
+   "denials_source": "permission_denials: Bash(gh | .name)",
+   "ended": "success",
+   "tokens": 1263526,
+   "claims_held": [],
+   "commits": 7,
+   "cities_touched": 5,
+   "cities": [
+    {
+     "city": "gjerdrum",
+     "trees": 1
+    },
+    {
+     "city": "holmestrand",
+     "trees": 1
+    },
+    {
+     "city": "orkland",
+     "trees": 1
+    },
+    {
+     "city": "varese",
+     "trees": 1
+    },
+    {
+     "city": "oslo",
+     "trees": 0
+    }
+   ],
+   "trees": 4,
+   "logged": true,
+   "other_files": 18
   }
  ],
  "schedule_changes": [
