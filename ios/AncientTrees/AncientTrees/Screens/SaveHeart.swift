@@ -27,7 +27,8 @@ struct SaveHeart: View {
     /// replaced, down to the tap target and the colours.
     enum Look {
         case onPhoto     // over a card's picture, white on a dark scrim
-        case inBar       // in the tree page's action bar, a bordered circle
+        case inToolbar   // the tree page's top, the bare glyph on the bar's own glass
+        case pill(loud: Bool)   // the tree page's bar, with the word
         case plain       // at the end of a list row, the bare glyph (direction C)
     }
 
@@ -120,13 +121,16 @@ struct SaveHeart: View {
                 .foregroundStyle(isSaved ? Brand.moss : Brand.inkSoft)
                 .frame(width: 44, height: 44)
                 .contentShape(.rect)
-        case .inBar:
+        case .inToolbar:
             Image(systemName: isSaved ? "bookmark.fill" : "bookmark")
-                .font(.title3)
-                .foregroundStyle(isSaved ? Brand.moss : Brand.inkSoft)
-                .frame(width: 52, height: 52)
-                .background(Brand.surface, in: .circle)
-                .overlay { Circle().strokeBorder(Brand.hairline, lineWidth: 1) }
+                .font(.system(size: 17))
+                .foregroundStyle(Brand.moss)
+                .contentShape(.rect)
+        case .pill(let loud):
+            BarPill(symbol: isSaved ? "bookmark.fill" : "bookmark",
+                    words: isSaved ? String(localized: "Saved", comment: "button: this tree is in Want to visit")
+                                   : String(localized: "Save"),
+                    tone: isSaved ? .done : loud ? .loud : .plain)
         }
     }
 }
@@ -215,4 +219,54 @@ struct SnackBar: View {
             }
         }
     }
+}
+
+/// One button of the tree page's bar: a glyph and its word in a capsule.
+/// Apple's glass from iOS 26, tinted green for the loud one; a white capsule
+/// before that (Hidde, 2026-12-16; Android has the white one too).
+struct BarPill: View {
+    enum Tone { case plain, loud, done }
+    let symbol: String
+    let words: String
+    var tone: Tone = .plain
+    @Environment(\.tightBar) private var tight
+
+    var body: some View {
+        HStack(spacing: 6) {
+            Image(systemName: symbol)
+                .font(.system(size: 16, weight: .semibold))
+                .foregroundStyle(tone == .loud ? Brand.onMoss : Brand.moss)
+            Text(words)
+                .font(.subheadline.weight(.semibold))
+                .foregroundStyle(tone == .loud ? Brand.onMoss : tone == .done ? Brand.moss : Brand.ink)
+                .lineLimit(1)
+        }
+        .fixedSize()
+        .padding(.horizontal, tight ? 9 : 14)
+        .frame(maxWidth: .infinity, minHeight: 50)
+        .modifier(PillGround(tone: tone))
+        .contentShape(.capsule)
+    }
+
+    private struct PillGround: ViewModifier {
+        let tone: Tone
+        func body(content: Content) -> some View {
+            if #available(iOS 26, *) {
+                switch tone {
+                case .plain: content.glassEffect(.regular.interactive(), in: .capsule)
+                case .loud: content.glassEffect(.regular.tint(Brand.moss).interactive(), in: .capsule)
+                case .done: content.glassEffect(.regular.tint(Brand.moss.opacity(0.22)).interactive(), in: .capsule)
+                }
+            } else {
+                content
+                    .background(tone == .loud ? Brand.moss : tone == .done ? Brand.mossTint : Brand.surface, in: .capsule)
+                    .shadow(color: .black.opacity(0.14), radius: 5, y: 2)
+            }
+        }
+    }
+}
+
+/// The bar on a narrow phone: the same words, closer together.
+extension EnvironmentValues {
+    @Entry var tightBar = false
 }

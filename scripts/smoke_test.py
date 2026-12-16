@@ -1138,7 +1138,8 @@ setTimeout(function(){
             # The app's tree page since 2026-09-24: the bar is Open in the app
             # plus two circles, and the map sits in the photograph's corner.
             ('class="td-bar"', "the pinned action bar, the app's actionBar"),
-            ('class="td-open"', "Open in the app, the loud button (Hidde, 2026-09-24)"),
+            ('class="td-open', "Open in the app, the loud button (Hidde, 2026-09-24)"),
+            ('class="td-facts"', "the facts under the name (Hidde, 2026-12-16)"),
             ("save-btn", "the save heart (local, no account)"),
             ("Take me there", "directions, the primary action"),
             ("maplibregl-canvas", "map canvas (JS on this page executed)"),

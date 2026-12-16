@@ -1,34 +1,22 @@
 ---
 // THE TREE PAGE, ONE BODY FOR EIGHT LANGUAGES (2026-09-24).
 //
-// Convention: our own app's tree page, TreeDetail.swift, taken literally (Hidde,
-// 2026-09-24: "look at the design of the detail tree page of the app and
-// literally translate that to web - there are so much more not needed info on
-// the web page that can be deleted and the design of the app is better"). He
-// approved the mockup of this layout the same day, with one change of his own:
-// the big button is Open in the app, not Take me there.
+// Rebuilt 2026-12-16 (Hidde: "Ja, bouw de website"), from the design he went
+// through with us on 12-14 to 12-16. Convention: AllTrails' trail page for the
+// order and the bar of buttons with words, Airbnb for share and save beside
+// the name on a desktop (CONVENTIONS.md "The tree page: facts first, three
+// buttons with words"). The apps draw the same page.
 //
-// Top to bottom, as the app draws it: share and report above the picture; the
-// picture full bleed with the map in its corner; the name, the place and the
-// thumb; one card for age and species; the story; how to get in and how to get
-// there; Something's wrong; Discover more; and a bar pinned to the bottom.
+// One order everywhere: the picture; the name with its place and the thumb;
+// the facts we have (age, girth, height) and no box for one we do not; the
+// species; the story; notes from people who stood here; Getting there, with
+// Something's wrong as its last row; nearby trees and the lists this tree is
+// in; the sources (web only). What differs by width is where a block stands,
+// never which block: the grid in style.css (.tree-page) places them.
 //
-// What the web keeps that the app does not have, and why, so nobody tidies it
-// away: the breadcrumbs and "Trees nearby" (Contract A's internal links, which
-// are how Google finds the rest of a city), the scientific name under the
-// common one (Contract A's fact block), the address and recognition line in
-// the getting-there block (the recognition line is how somebody standing in a
-// park tells our tree from its neighbours), and the season chart on English
-// pages, which is one of the four verbs.
-//
-// What went, because it was on the web only and said nothing the page did not
-// already say: the duplicate facts list, the note under the map, the walk link,
-// the app pitch, the two help boxes at the foot, and the Sources list.
-//
-// THE SEAL CAME BACK on 2026-10-10 (Hidde: "make the collect this tree and
-// uncollect more consistent on web and app"): the same circle the app's bar
-// carries, opening the same sheet, with the same question before a tree leaves
-// your collection. The board he approved is "Collected, and the way back".
+// The internal links Contract A asks for live in the page itself: the
+// breadcrumb, city and country under the name, the species row, the park under
+// the address, the nearby trees and the two lists.
 //
 // Both tree templates build their data and hand it here, so a control added to
 // this file reaches every language by construction, which is the fault
@@ -167,6 +155,11 @@ const accessRow = !tree.paid_entry && !!p.access && !accessPlainFree;
 // alone (Villa Bellini is not "Villa Bellini · Villa Bellini").
 const parkLink = p.parkUrl && p.parkName ? { name: p.parkName, url: p.parkUrl } : null;
 const districtShown = p.district && !(parkLink && p.district.toLowerCase() === parkLink.name.toLowerCase()) ? p.district : null;
+// "Villa Borghese, Pinciano · Villa Borghese" says the park twice: when the
+// park stands beside it as a link, it leaves the district.
+const districtOnly = districtShown && parkLink
+  ? districtShown.split(/,\s*/).filter((x) => x.toLowerCase() !== parkLink.name.toLowerCase()).join(", ") || null
+  : districtShown;
 const noPhoto = !(photo && photo.url);
 const nearNotesJson = JSON.stringify((p.nearNotes ?? []).slice(0, 12));
 // THE SEASONS ROW (Hidde, 2026-10-31; CONVENTIONS.md "A tree's photographs by
@@ -441,7 +434,7 @@ const OWN_WORDS = new Set(["tdy_001"]);
           <div>
             {p.address && <span class="td-address">{p.address}</span>}
             {(districtShown || parkLink) && (
-              <span class="td-district">{districtShown}{districtShown && parkLink && " · "}{parkLink && <a href={parkLink.url}>{parkLink.name}</a>}</span>
+              <span class="td-district">{districtOnly}{districtOnly && parkLink && " · "}{parkLink && <a href={parkLink.url}>{parkLink.name}</a>}</span>
             )}
             {isApprox && <span class="td-district">{U.locApprox} <button type="button" class="td-pin-open">{U.pinShowUs}</button></span>}
           </div>
@@ -640,7 +633,7 @@ const OWN_WORDS = new Set(["tdy_001"]);
       var b = document.createElement('button');
       b.type = 'button'; b.className = 'td-more'; b.textContent = el.getAttribute('data-more') || 'Read more';
       b.addEventListener('click', function() { el.classList.add('open'); b.remove(); });
-      (el.closest('.td-access p') || el).insertAdjacentElement('afterend', b);
+      el.insertAdjacentElement('afterend', b);
     });
     // The story: collapsed only when it is clearly longer than the window
     // (about six lines), so a short story never gets a Read more.

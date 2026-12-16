@@ -18,6 +18,8 @@
 // the website says it, and a photo carries its licence and attribution so an
 // app cannot show the picture while dropping the credit the licence demands.
 import { ageShort } from "./age-short";
+import { ageFact } from "./tree-facts";
+import { ui } from "./i18n";
 import { dayTrips, type DayTrip } from "./day-trips";
 import type { CityEntry } from "./trees";
 import { peakFor, seasonKey } from "./phenology";
@@ -105,6 +107,16 @@ export interface FeedTree {
    * the app decodes an Int: one 365.8 would make Swift reject the whole trees
    * array, and every phone would quietly stop updating. */
   girth_cm: number | null;
+  /** How high it stands, in WHOLE centimetres for the same reason, beside age
+   * and girth on the tree page (Hidde, 2026-12-16). Sent only when known. */
+  height_cm?: number;
+  /** The tree page's age as a number when there are no bounds: "~400" for
+   * "about 400 years" (lib/tree-facts.ts). Sent only then. */
+  age_fact?: string;
+  /** The age in words where there is no number ("several centuries"). */
+  age_words?: string;
+  /** The address line under Getting there, as the website prints it. */
+  address?: string;
   /** Readers' Want to go saves, counts only (lib/saves.ts). The app's pin
    * order where two pins collide (TreeMap.swift pinPriority). */
   saves: number;
@@ -214,6 +226,9 @@ export function feedTrees(cities: CityEntry[]): FeedTree[] {
           const g = Number((t as any).girth_cm);
           return Number.isFinite(g) && g > 0 ? Math.round(g) : null;
         })(),
+        ...((h) => (Number.isFinite(h) && h > 0 ? { height_cm: Math.round(h * 100) } : {}))(Number((t as any).height_m)),
+        ...((f) => (!(Number((t as any).age_min) > 0) && f ? (f.label === ui("en").factYearsOld ? { age_fact: f.value } : { age_words: f.value }) : {}))(ageFact(t, ui("en"), "en")),
+        ...(loc.address ? { address: String(loc.address) } : {}),
         saves: savesOf(t.id),
         // A TREE A READER ADDED carries the sighting it came from and the
         // reader's values we last took in (lib/reader-edits.ts), so their

@@ -1,5 +1,9 @@
 # Decisions
 
+## 2026-12-16: the tree page rebuilt, website first, then iPhone, then Android
+
+Hidde asked for a tree page that does not read as "te veel", went through several rounds of drawings (12-14 to 12-16) and said "Ja, bouw de website", then asked whether iPhone and Android follow: yes, in the version after 1.0.8. What he chose and refused on the way is in CONVENTIONS.md "The tree page: facts first, three buttons with words". Refused: a map beside the photograph on a desktop ("niet nice"), glass on Android ("niet logisch"). A fact we do not have gets no box, because only one tree in three has all three. An age without bounds is shown as the number its sentence opens with (~400), the cards' own sign.
+
 ## 2026-12-16: two different trunks are two trees, whatever a reader says about ours
 
 The Ashcombe Sweet Chestnut in London showed a tree before a house; a reader at the park reported that as the wrong tree and sent a chestnut on the open lawn. The judge saw that the trunks differed, held ours first ("the reader wins when we cannot tell"), and so the same-tree check of that morning had nothing left to compare. Hidde: "de andere foto staat duidelijk in een vrij park en de ander voor n huis", "hoe kan dit", and "hoe zorgen we dat je dit beter nakijkt". Commons has nine photographs of the roadside tree under this name and Wikipedia puts it on Ashcombe Road, the other Great Tree in the park. So: a photograph we took off still counts in the comparison, and ours is replaced by another trunk only with a source that is not the reader's word. The reader's tree becomes a tree of its own. In sightings_publish.py, scripts/test_replaced_lead.py.

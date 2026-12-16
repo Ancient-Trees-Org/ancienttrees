@@ -4519,7 +4519,7 @@ button.fd-by { background: none; border: 0; font: inherit; color: inherit; curso
      a tall picture   name, photograph left, everything else beside it
      no picture       name, map across, then text left and getting there right */
 main.content-page.tree-page { display: grid; grid-template-columns: minmax(0, 1fr); align-items: start; }
-.tree-page > * { min-width: 0; }
+.tree-page > * { min-width: 0; grid-column: 1; }
 .tree-page > .td-top { grid-row: 1; }
 .tree-page > .td-hero { grid-row: 2; }
 .tree-page > .td-tools { grid-row: 2; position: relative; top: auto; right: auto; justify-self: end; margin: 10px 10px 0 0; z-index: 6; }
@@ -4554,8 +4554,10 @@ main.content-page.tree-page { display: grid; grid-template-columns: minmax(0, 1f
 /* The name, then where it is and the thumb. */
 .tree-page .td-head h1 { overflow-wrap: anywhere; }
 .tree-page .tree-place-row { margin-top: 2px; }
+.tree-page .tree-place-row .tree-place-dot { margin: 0 2px 0 8px; }
 .tree-page .tree-place a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
 .tree-page .tree-place { color: var(--ink); }
+.tree-page .worthit-inline .worthit-btn { font-family: inherit; }
 .tree-page .worthit-inline .worthit-btn svg.thumb { width: 18px; height: 18px; }
 
 /* The facts, value over label, a hairline between. */
@@ -4634,7 +4636,7 @@ a.td-species:hover b { text-decoration: underline; }
 .tree-page .tree-sources > p { margin: 0 0 4px; color: var(--ink-mid); }
 .tree-page .tree-sources ul { display: block; }
 .tree-page .tree-sources li { display: inline; padding: 0; border: 0; color: var(--ink-mid); }
-.tree-page .tree-sources li + li::before { content: " \00b7 "; }
+.tree-page .tree-sources li + li::before { content: "\00b7"; margin: 0 5px; }
 
 /* THE BAR: three buttons with words. It slides when the words do not fit. */
 .td-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none;
@@ -4654,6 +4656,10 @@ a.td-species:hover b { text-decoration: underline; }
    ever behind it. */
 body:has(.tree-page) { padding-bottom: calc(70px + env(safe-area-inset-bottom)); }
 
+@media (max-width: 400px) {
+  .td-bar { gap: 6px; padding-left: 12px; padding-right: 12px; }
+  .td-bar > .td-act, .td-bar > .heart-btn { padding: 0 10px; }
+}
 @media (max-width: 899px) {
   .td-hero .td-nophoto .photo-stage { aspect-ratio: 6 / 5; }
 }

@@ -22,7 +22,7 @@ object Snapshot {
     // not ask whose a visitor's photograph was (the round trip test had been red
     // since 11-25).
     // ATS6 (2026-11-30): sid and seen on a tree a reader added (Edit tree's Pending).
-    private const val MAGIC = 0x41545336
+    private const val MAGIC = 0x41545337
 
     fun write(file: File, key: String, version: String, trees: List<Tree>) {
         val tmp = File(file.path + ".tmp")
@@ -136,6 +136,7 @@ object Snapshot {
         for (m in t.bestMonths) writeInt(m)
         opt(t.seasonKey)
         optInt(t.girthCm)
+        optInt(t.heightCm); opt(t.ageFact); opt(t.address)
         opt(t.sid)
         writeBoolean(t.seen != null)
         t.seen?.let { s ->
@@ -183,6 +184,7 @@ object Snapshot {
             story = story, storyLatin = latin, howToRecognise = recognise, url = url,
             precision = precision, photo = photo, saves = saves, mini = mini, photos = photos,
             seasonal = seasonal, bestMonths = months, seasonKey = opt(), girthCm = optInt(),
+            heightCm = optInt(), ageFact = opt(), address = opt(),
             sid = opt(),
             seen = if (readBoolean()) {
                 val n = opt(); val sp = opt(); val a = opt(); val g = optInt()

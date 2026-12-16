@@ -98,6 +98,12 @@ data class Tree(
     val seasonKey: String? = null,
     /** Round the trunk at chest height, from a register or a plaque (girth_cm). */
     val girthCm: Int? = null,
+    /** How high it stands, in centimetres (2026-12-16); null draws no box. */
+    val heightCm: Int? = null,
+    /** The age as a number when there are no bounds, "~400" (site lib/tree-facts.ts). */
+    val ageFact: String? = null,
+    /** The address line under Getting there, the website's own. */
+    val address: String? = null,
     /** A tree a reader added: the sighting it came from, lowercased (Edit tree, 2026-11-30). */
     val sid: String? = null,
     /** The reader's values we last took in (scripts/reader_edits.py); their phone compares (Pending). */

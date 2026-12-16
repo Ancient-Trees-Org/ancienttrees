@@ -272,18 +272,27 @@ struct WorthItView: View {
             // (2026-10-21). Google Maps keeps "Suggest an edit" in place
             // after you send one, the thanks is only the confirmation.
             Button { whyOpen.toggle() } label: {
-                Text("Something's wrong")
-                    .font(.footnote.weight(.semibold))
-                    .foregroundStyle(Brand.inkSoft)
-                    .underline()
-                    .frame(minHeight: 44)
-                    .contentShape(.rect)
+                // A row like the others under Getting there (2026-12-16).
+                HStack(spacing: 12) {
+                    Image(systemName: "flag")
+                        .font(.system(size: 15, weight: .semibold))
+                        .foregroundStyle(Brand.moss)
+                        .frame(width: 22)
+                    Text("Something's wrong")
+                        .font(.subheadline)
+                        .foregroundStyle(Brand.ink)
+                    Spacer(minLength: 0)
+                    Image(systemName: "chevron.right")
+                        .font(.system(size: 13, weight: .semibold))
+                        .foregroundStyle(Brand.inkSoft.opacity(0.7))
+                        .rotationEffect(.degrees(whyOpen ? 90 : 0))
+                }
+                .frame(minHeight: 44)
+                .contentShape(.rect)
             }
             .buttonStyle(.plain)
-            // The 44-point target stays for the finger; the layout gets
-            // back what a line of footnote does not need, so the gaps
-            // above and below match the rest of the page (2026-09-27).
-            .padding(.vertical, -13)
+            // The 44-point target stays for the finger, the rhythm is the rows'.
+            .padding(.vertical, -11)
             .accessibilityIdentifier("worthit-report")
             if whyOpen {
                 Text("What's wrong? (optional)")

@@ -234,6 +234,16 @@ public struct Tree: Codable, Identifiable, Hashable, Sendable {
     /// memberwise initialiser keeps compiling at every call site and a feed
     /// that does not carry it decodes to nil.
     public var girthCm: Int? = nil
+    /// How high it stands, in centimetres (2026-12-16). Nil when unknown, and
+    /// then the tree page draws no box for it.
+    public var heightCm: Int? = nil
+    /// The age as a number when there are no bounds, "~400", decided on the
+    /// website (lib/tree-facts.ts). Nil when there is none to say.
+    public var ageFact: String? = nil
+    /// The age in words where there is no number ("several centuries").
+    public var ageWords: String? = nil
+    /// The address line under Getting there, the website's own.
+    public var address: String? = nil
     /// Readers' Want to go saves, a count the feed carries (lib/saves.ts):
     /// the map's pin order where two pins collide (MapLayers.pinPriority).
     public var saves: Int? = nil
@@ -314,6 +324,10 @@ public struct Tree: Codable, Identifiable, Hashable, Sendable {
         case citySlug = "city_slug"
         case bestTime = "best_time"
         case girthCm = "girth_cm"
+        case heightCm = "height_cm"
+        case ageFact = "age_fact"
+        case ageWords = "age_words"
+        case address
         case saves
         case sid, seen
         case dayTrip = "day_trip"

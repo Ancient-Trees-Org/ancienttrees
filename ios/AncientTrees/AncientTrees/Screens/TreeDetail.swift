@@ -139,6 +139,12 @@ struct TreeDetail: View {
     // NOTES FROM VISITORS (2026-10-24, Kit/TreeNotes.swift): the list, the
     // sheet that writes one, and the sign-in it asks for first.
     @State private var notes = TreeNotes()
+    /// More than three notes: the rest behind "All 6 notes" (2026-12-16).
+    @State private var allNotes = false
+    /// The four nearest trees of this place, worked out once when the page is
+    /// up, never in the body (5,500 distances a frame is a stutter).
+    @State private var near: [(tree: Tree, km: Double)] = []
+    @Environment(Units.self) private var units: Units?
     @State private var writingNote = false
     @State private var noteText = ""
     @State private var noteSaving = false
@@ -206,6 +212,9 @@ struct TreeDetail: View {
         Task { await Submission.offer(s, city: city, account: account, sightings: sightings) }
     }
 
+    /// How far the white page lies over the picture's foot.
+    private static let lip: CGFloat = 20
+
     var body: some View {
         ZStack(alignment: .bottom) {
             // THE PAGE AND ITS BAR ERASED AS WHOLES (2026-12-11, build 51's
@@ -262,34 +271,9 @@ struct TreeDetail: View {
                     // card's edge and the card's own inset carries the rest.
                     // The 28 still separates this whole group from the story.
                     VStack(alignment: .leading, spacing: 8) {
-                    // THE PHOTOGRAPH'S FOOTER LINE CARRIES THE ADD (Hidde,
-                    // 2026-10-25: "integrate the button better"). Google Maps'
-                    // tonal pill directly under the photographs, right-aligned
-                    // on the page's edge as the website puts it opposite the
-                    // credit; it steps aside in place while the add page shows.
-                    // On the white page itself since 2026-10-31: it hung from
-                    // the hero, and the page sliding over the photograph
-                    // (2026-10-30) cut off its lower edge. Pulled up into the
-                    // page's own 20 so the name keeps its place.
-                    if showsFooterPill {
-                        HStack(spacing: 0) {
-                            // WHO TOOK IT, opposite the add, as the website's
-                            // caption line (Hidde, 2026-11-17: "bij foto's wel
-                            // namen gaan noemen"): a public profile's name,
-                            // a tap opens the profile.
-                            if shotAt < tree.shots.count { photographerName }
-                            Spacer(minLength: 8)
-                            addPhotoRow
-                                .opacity(shotAt >= tree.shots.count ? 0 : 1)
-                                .allowsHitTesting(shotAt < tree.shots.count)
-                        }
-                        .padding(.top, -12)
-                        .padding(.bottom, -4)
-                        .task(id: tree.id + (account.session?.userId ?? "") + (pageShown ? "+" : "")) {
-                            guard pageShown else { return }
-                            await loadPhotoAuthors()
-                        }
-                    }
+                    // NOTHING BETWEEN THE PICTURE AND THE NAME (2026-12-16): Add a
+                    // photo stands on the photograph, and who took it, with the
+                    // heart, in the opened photograph (PhotoViewer).
                     // TYPE-ERASED SECTIONS (2026-12-01, build 47 crashed twice on a stranger's
                     // phone opening a tree: SIGBUS on the stack in TreeDetail.body, Swift
                     // instantiating the page's one huge nested view type). AnyView around
@@ -325,7 +309,12 @@ struct TreeDetail: View {
                     // own blue rather than gold: gold means paid-by-us
                     // everywhere in this app, and sharing it made a garden's
                     // entrance fee read as one of our own tiers (2026-08-25).
-                    AnyView(factsBlock)
+                    if mine == nil { AnyView(facts) } else { AnyView(factsBlock) }
+                    }
+                    .task(id: tree.id + (account.session?.userId ?? "") + (pageShown ? "+" : "")) {
+                        guard pageShown else { return }
+                        if near.isEmpty, mine == nil { near = nearest() }
+                        await loadPhotoAuthors()
                     }
                     // THE SEASONS ROW under the facts (Hidde, 2026-10-31: "op
                     // mobile ... zit het wel in weg" directly under the photo).
@@ -363,12 +352,7 @@ struct TreeDetail: View {
                     // getting there te veel niet interessante info om zo hoog
                     // te staan, dus omwisselen"). Same on the website.
                     if mine == nil { AnyView(notesSection) }
-                    if mine == nil, hasGettingThere { AnyView(gettingThere) }
-                    // "Something's wrong", low on the page, which is where he
-                    // asked for it (2026-09-04: "de something's wrong knop maar
-                    // wel naar beneden"). The vote that used to head this block
-                    // is now the thumb beside the place name.
-                    if mine == nil { AnyView(WorthItView(tree: tree)) }
+                    if mine == nil { AnyView(gettingThere) }
                     // The "Nobody has photographed this one" card is gone
                     // (Hidde, 2026-08-26: "die mag helemaal weg"). It was a
                     // paragraph explaining a control that now exists: the
@@ -400,7 +384,7 @@ struct TreeDetail: View {
                     // and its own facet pills, Google Maps closes a place with
                     // "More places nearby". A reading page that simply stops is
                     // a dead end, and this page had one.
-                    if mine == nil { AnyView(discoverMore) }
+                    if mine == nil { AnyView(whereNext) }
                     if let p = shownPhoto, let c = Photos.credit(p) {
                         // "Photo:" in front, as the website writes it: a bare
                         // name at the foot of a page reads as a signature, not
@@ -425,10 +409,14 @@ struct TreeDetail: View {
                     }
                     .padding(.horizontal, 20)
                     .padding(.top, 20)
+                    .frame(maxWidth: .infinity, alignment: .leading)
                     // The page's own white, rounded where it meets the picture
                     // it slides over, drawn above the hero.
                     .background(Color(.systemBackground),
-                                in: UnevenRoundedRectangle(topLeadingRadius: 16, topTrailingRadius: 16))
+                                in: UnevenRoundedRectangle(topLeadingRadius: Self.lip, topTrailingRadius: Self.lip))
+                    // Over the picture's foot from the start, so the round
+                    // corners show the photograph (2026-12-16).
+                    .padding(.top, -Self.lip)
                     .zIndex(1)
                 }
             }
@@ -566,6 +554,9 @@ struct TreeDetail: View {
                 // draw their trailing pair. Airbnb and AllTrails keep two or
                 // three small controls over a hero; three separate circles was
                 // the heaviest of all of them.
+                // The bookmark at the top too, beside Save in the bar (Hidde,
+                // 2026-12-16, AllTrails' own pair).
+                ToolbarItem(placement: .topBarTrailing) { SaveHeart(tree: tree, look: .inToolbar) }
                 ToolbarItem(placement: .topBarTrailing) {
                     Menu {
                         oursMenuItems
@@ -583,7 +574,7 @@ struct TreeDetail: View {
                         // Sized by the toolbar, not by us: see ShareTo.swift
                         // for why a hand-rolled 44 point box inside a toolbar
                         // item is what pushed these two apart.
-                        Image(systemName: "exclamationmark.bubble")
+                        Image(systemName: "ellipsis")
                             .font(.system(size: 17, weight: .semibold))
                     }
                     .accessibilityIdentifier("ours-menu")
@@ -893,7 +884,7 @@ struct TreeDetail: View {
                     // controls for one swap; the same shape both ways says
                     // "these two trade places", which is the whole idea.
                     Button { withAnimation(.easeInOut(duration: 0.22)) { showingMap = false } } label: {
-                        photoInset.padding(10)
+                        photoInset.padding(10).padding(.bottom, Self.lip)
                     }
                     .buttonStyle(.plain)
                     .accessibilityIdentifier("tree-photo-swap")
@@ -911,6 +902,7 @@ struct TreeDetail: View {
                             .frame(width: 44, height: 44)
                             .background(.regularMaterial, in: .circle)
                             .padding(10)
+                            .padding(.bottom, Self.lip)
                     }
                     .buttonStyle(.plain)
                     .accessibilityLabel("Open the full map")
@@ -1002,7 +994,6 @@ struct TreeDetail: View {
                       // system's white dots vanished.
                       .tabViewStyle(.page(indexDisplayMode: .never))
                     }
-                    .overlay(alignment: .bottom) { pageDots.padding(.bottom, 12) }
                     .clipped()
                     // Tapping the photograph opens it, which is what every
                     // photograph in every app does and what this one did not.
@@ -1028,11 +1019,28 @@ struct TreeDetail: View {
                         // tree and answers the same question. Airbnb does this
                         // exact thing with its photo and its map.
                         Button { withAnimation(.easeInOut(duration: 0.22)) { showingMap.toggle() } } label: {
-                            MapInset(lat: tree.lat, lng: tree.lng, side: 56, waits: false).padding(10)
+                            MapInset(lat: tree.lat, lng: tree.lng, side: 56, waits: false).padding(10).padding(.bottom, Self.lip)
                         }
                         .buttonStyle(.plain)
                         .accessibilityIdentifier("tree-map-swap")
                         .accessibilityLabel("Show this tree on the map")
+                    }
+                    // ADD A PHOTO ON THE PHOTOGRAPH (Hidde, 2026-12-16). It
+                    // stood here until 2026-10-31, when the page sliding over
+                    // the picture cut it off; now the page covers the whole
+                    // foot of the picture, button and all.
+                    .overlay(alignment: .bottomLeading) {
+                        // The dots take the room between the button and the
+                        // little map: centred on the picture they lay under
+                        // "Ajouter une photo" on a small phone.
+                        HStack(alignment: .bottom, spacing: 0) {
+                            addPhotoRow
+                                .opacity(shotAt >= tree.shots.count ? 0 : 1)
+                                .allowsHitTesting(shotAt < tree.shots.count)
+                            pageDots.frame(maxWidth: .infinity)
+                            Color.clear.frame(width: 60, height: 1).allowsHitTesting(false)
+                        }
+                        .padding(.horizontal, 16).padding(.bottom, 12 + Self.lip)
                     }
                     // No camera over a photograph that is already there
                     // (Hidde, 2026-10-13: "feels a bit big and takes up prime
@@ -1074,7 +1082,7 @@ struct TreeDetail: View {
                     .background(Brand.surface.opacity(0.94), in: .rect(cornerRadius: 14))
                     .shadow(color: .black.opacity(0.12), radius: 8, y: 4)
                     // On the page's own 20 point edges (appfit DRIFT).
-                    .padding(.horizontal, 20).padding(.bottom, 14)
+                    .padding(.horizontal, 20).padding(.bottom, 14 + Self.lip)
                 }
         } else {
             // Your own tree without a picture: the species mark on the muted
@@ -1088,7 +1096,7 @@ struct TreeDetail: View {
                 .accessibilityLabel("No photograph")
             .overlay(alignment: .bottomTrailing) {
                 Button { withAnimation(.easeInOut(duration: 0.22)) { showingMap.toggle() } } label: {
-                    MapInset(lat: tree.lat, lng: tree.lng, side: 56, waits: false).padding(10)
+                    MapInset(lat: tree.lat, lng: tree.lng, side: 56, waits: false).padding(10).padding(.bottom, Self.lip)
                 }
                 .buttonStyle(.plain)
                 .accessibilityIdentifier("tree-map-swap")
@@ -1101,69 +1109,103 @@ struct TreeDetail: View {
     /// park it stands in when it has one, its species, its country. Every one
     /// of these is a page Explore already offers, so nothing new is invented
     /// and nothing is a dead end.
-    @ViewBuilder private var discoverMore: some View {
-        VStack(alignment: .leading, spacing: 10) {
-            Text("Discover more")
-                .font(.brand(18, .bold, relativeTo: .headline))
-                .foregroundStyle(Brand.ink)
-            // WRAPPING, not a sideways scroll (Hidde, 2026-09-27: "de tags hebben
-            // een horizontal scroll, die hadden we bij web al gesloopt en was
-            // beter"). Same as the website's tree page.
-            FlowRow(spacing: 8) {
-                    discoverChip(tree.city, "building.2") { navigator.push = .city(tree.citySlug) }
-                    // No park chip: a tree carries no park and Route has no
-                    // park case, so the parks facet lives on the website only.
-                    // Inventing one here would mean guessing which park a set
-                    // of coordinates sits in, which is the kind of bridge
-                    // claim this project has a rule against.
-                    // The species chip moved up into the facts row on
-                    // 2026-08-26; what is left here are the wider circles.
-                    // No collections here (Hidde, 2026-10-08: "the discover
-                    // more section below tree info page should not show
-                    // collections just cities parks countries islands
-                    // provinces"). Places only: where else to go, not which
-                    // list this tree is on. Same on the website.
-                    if !tree.country.isEmpty {
-                        discoverChip(tree.country, "globe.europe.africa") {
-                            navigator.push = .country(tree.country)
+    // WHERE TO GO NEXT (2026-12-16): the four nearest trees of this place as
+    // cards, then its two lists as rows. The Discover more chips became these.
+    @ViewBuilder private var whereNext: some View {
+        let cityHasMore = catalogue.trees.contains { $0.citySlug == tree.citySlug && $0.id != tree.id }
+        let countryHasMore = !tree.country.isEmpty && tree.country != tree.city
+            && catalogue.trees.contains { $0.country == tree.country && $0.id != tree.id }
+        if cityHasMore || countryHasMore {
+            VStack(alignment: .leading, spacing: 14) {
+                if !near.isEmpty {
+                    Text("Nearby trees")
+                        .font(.brand(18, .bold, relativeTo: .headline))
+                        .foregroundStyle(Brand.ink)
+                    ScrollView(.horizontal, showsIndicators: false) {
+                        HStack(alignment: .top, spacing: 12) {
+                            ForEach(near, id: \.tree.id) { n in nearCard(n.tree, n.km) }
+                        }
+                        .padding(.horizontal, 20)
+                    }
+                    .padding(.horizontal, -20)
+                }
+                VStack(spacing: 0) {
+                    if cityHasMore {
+                        nextRow(String(localized: "Trees in \(tree.city)", comment: "row that opens a city's list of trees"), id: "tree-next-city") {
+                            next("city"); navigator.push = .city(tree.citySlug)
                         }
                     }
+                    if countryHasMore {
+                        nextRow(String(localized: "Trees in \(tree.country)", comment: "row that opens a country's list of trees"), id: "tree-next-country") {
+                            next("country"); navigator.push = .country(tree.country)
+                        }
+                    }
+                }
+                .overlay(alignment: .top) { hairline }
             }
+            .accessibilityIdentifier("tree-where-next")
         }
-        .padding(.top, 4)
     }
 
-    private func discoverChip(_ title: String, _ symbol: String,
-                              _ go: @escaping () -> Void) -> some View {
+    private func nextRow(_ title: String, id: String, _ go: @escaping () -> Void) -> some View {
         Button(action: go) {
-            HStack(spacing: 6) {
-                Image(systemName: symbol).font(.caption)
-                Text(title).font(.subheadline.weight(.medium)).lineLimit(2)
+            HStack(spacing: 12) {
+                Text(title).font(.subheadline.weight(.semibold)).foregroundStyle(Brand.ink)
                     .multilineTextAlignment(.leading)
+                Spacer(minLength: 0)
+                rowChevron
             }
-            .foregroundStyle(Brand.ink)
-            .padding(.horizontal, 14)
-            .padding(.vertical, 8)
-            .frame(minHeight: 44)
-            .background(Capsule().fill(Brand.moss.opacity(0.10)))
-            .contentShape(.capsule)
+            .frame(minHeight: 50)
+            .contentShape(.rect)
         }
         .buttonStyle(.plain)
+        .overlay(alignment: .bottom) { hairline }
+        .accessibilityIdentifier(id)
     }
 
-    /// The empty photograph, and it is deliberately QUIET (Hidde, 2026-08-26:
-    /// "deze manier van een plaatje tonen en een knop is compleet weird").
-    ///
-    /// It was a green gradient carrying white text and a floating map inset,
-    /// which is a poster where a placeholder belongs. Every reference does the
-    /// dull thing: Google Maps, Apple Maps and Yelp all show a neutral grey
-    /// panel with one small glyph, and the way to add a picture is the camera
-    /// button in the corner rather than a sentence in the middle.
-    /// How tall the hero stands: the lead's shape from the feed (3:2 for
-    /// landscape, its own up to 4:5 for the rest; heroFrame on the server),
-    /// across the page's width, stopped at 60 percent of the screen so the
-    /// name still shows on a short phone. 300 until the page is measured or
-    /// for a catalogue older than the `frame` field, which is what it was.
+    private func nearCard(_ t: Tree, _ km: Double) -> some View {
+        Button { next("nearby"); navigator.push = .tree(t.id) } label: {
+            VStack(alignment: .leading, spacing: 3) {
+                Color.clear
+                    .frame(height: 112)
+                    .overlay {
+                        if let url = t.photo?.card {
+                            TreePhoto(url: url) { Brand.surfaceMuted }
+                        } else {
+                            ZStack {
+                                Brand.surfaceMuted
+                                SpeciesMark(species: t.species, color: Brand.inkSoft.opacity(0.35)).frame(width: 40, height: 40)
+                            }
+                        }
+                    }
+                    .clipShape(.rect(cornerRadius: 12))
+                    .padding(.bottom, 4)
+                Text(t.shownName)
+                    .font(.brand(15, .bold, relativeTo: .subheadline))
+                    .foregroundStyle(Brand.ink)
+                    .lineLimit(2)
+                    .fixedSize(horizontal: false, vertical: true)
+                Text([t.shownCommonName, units?.short(km: km) ?? ""].filter { !$0.isEmpty }.joined(separator: " · "))
+                    .font(.footnote)
+                    .foregroundStyle(Brand.inkSoft)
+                    .lineLimit(2)
+            }
+            .multilineTextAlignment(.leading)
+            .frame(width: 156, alignment: .leading)
+            .contentShape(.rect)
+        }
+        .buttonStyle(.plain)
+        .accessibilityIdentifier("tree-nearby-card")
+    }
+
+    private func nearest() -> [(tree: Tree, km: Double)] {
+        catalogue.trees
+            .filter { $0.citySlug == tree.citySlug && $0.id != tree.id }
+            .map { (tree: $0, km: $0.distanceKm(from: tree.lat, tree.lng)) }
+            .sorted { $0.km < $1.km }
+            .prefix(4).map { $0 }
+    }
+
     private var heroHeight: CGFloat {
         guard pageSize.width > 0, let r = heroFrame, r > 0 else { return 300 }
         return min(pageSize.width / CGFloat(r), pageSize.height * 0.6).rounded()
@@ -1407,39 +1449,16 @@ struct TreeDetail: View {
             // has no breadcrumb above the title, as the website does, so the
             // district alone left the city unsaid. "Groenoord, Leiden", the way
             // Google Maps writes a place, the city the link.
-            if let district = Self.placeDistrict(neighbourhood: tree.neighbourhood, city: tree.city) {
-                HStack(spacing: 0) {
-                    // The comma on its own, so a cut district still reads
-                    // "Amst..., Amsterdam" and never runs into the city.
-                    Text(district)
-                        .foregroundStyle(Brand.inkSoft)
-                        .lineLimit(1)
-                        .truncationMode(.tail)
-                    Text(", ").foregroundStyle(Brand.inkSoft).fixedSize()
-                    Button { navigator.push = .city(tree.citySlug) } label: {
-                        Text(tree.city)
-                            .underline()
-                            .lineLimit(1)
-                            .frame(minHeight: 44)
-                            .contentShape(.rect)
-                    }
-                    .buttonStyle(.plain)
-                    .foregroundStyle(Brand.ink)
+            // CITY AND COUNTRY, both links (Hidde, 2026-12-16: the country "best
+            // interessant, denk ik beter dan wijk"). The district stands at
+            // the address, under Getting there.
+            HStack(spacing: 0) {
+                placeButton(tree.city) { navigator.push = .city(tree.citySlug) }
                     .layoutPriority(1)
-                    .accessibilityLabel("See every tree in \(tree.city)")
+                if !tree.country.isEmpty, tree.country != tree.city {
+                    Text(verbatim: ", ").foregroundStyle(Brand.ink)
+                    placeButton(tree.country) { navigator.push = .country(tree.country) }
                 }
-                .frame(minHeight: 44)
-            } else {
-                Button { navigator.push = .city(tree.citySlug) } label: {
-                    Text(tree.city)
-                        .underline()
-                        .lineLimit(1)
-                        .frame(minHeight: 44)
-                        .contentShape(.rect)
-                }
-                .buttonStyle(.plain)
-                .foregroundStyle(Brand.ink)
-                .accessibilityLabel("See every tree in \(tree.city)")
             }
         } else if let found = minePlace {
             // Near a city we publish, so there is a page to open.
@@ -1465,6 +1484,19 @@ struct TreeDetail: View {
     /// Further out the town the phone names stands instead, grey and not a
     /// link (was 30 km, which told a reader in Knaresborough their tree was
     /// in Ripon; Plus answer, 2026-11-22).
+    private func placeButton(_ name: String, _ go: @escaping () -> Void) -> some View {
+        Button(action: go) {
+            Text(name)
+                .underline()
+                .lineLimit(1)
+                .frame(minHeight: 44)
+                .contentShape(.rect)
+        }
+        .buttonStyle(.plain)
+        .foregroundStyle(Brand.ink)
+        .accessibilityLabel("See every tree in \(name)")
+    }
+
     private var minePlace: (name: String, slug: String)? {
         guard let m = mine else { return nil }
         var best: (tree: Tree, km: Double)?
@@ -1634,6 +1666,98 @@ struct TreeDetail: View {
     /// value on top, which works for them because every value in their row is
     /// a number; the moment one is a word that can wrap, the label has to lead
     /// or the row loses its baseline. CONVENTIONS.md carries both halves.
+    // THE FACTS WITHOUT A BOX (2026-12-16, AllTrails' trail page; CONVENTIONS.md
+    // "The tree page: facts first, three buttons with words"): value over
+    // label, a hairline between, and no place at all for what we do not know.
+    // The website draws the same row (site/src/lib/tree-facts.ts).
+    private struct Fact: Identifiable { let id: String; let value: String; let label: String }
+
+    private var factRow: [Fact] {
+        var out: [Fact] = []
+        if let n = ageNumber ?? tree.ageFact {
+            out.append(.init(id: "tree-age-fact", value: n, label: String(localized: "Years old", comment: "facts column heading above a number of years")))
+        } else if let w = tree.ageWords {
+            out.append(.init(id: "tree-age-fact", value: translation.shown(w), label: String(localized: "Age", comment: "facts column heading: the tree's age")))
+        }
+        if let cm = tree.girthCm {
+            out.append(.init(id: "tree-girth-fact", value: "\(Sightings.metres(cm)) m", label: String(localized: "Girth", comment: "facts column heading: trunk circumference")))
+        }
+        if let cm = tree.heightCm {
+            out.append(.init(id: "tree-height-fact", value: "\(Sightings.metres(cm)) m", label: String(localized: "Height", comment: "facts column heading: how high the tree stands")))
+        }
+        return out
+    }
+
+    private func factCell(_ f: Fact) -> some View {
+        VStack(alignment: .leading, spacing: 1) {
+            Text(f.value)
+                .font(.brand(21, .bold, relativeTo: .title3))
+                .foregroundStyle(Brand.ink)
+                .lineLimit(1)
+            Text(f.label)
+                .font(.footnote)
+                .foregroundStyle(Brand.inkSoft)
+                .lineLimit(1)
+        }
+        .accessibilityElement(children: .combine)
+        .accessibilityIdentifier(f.id)
+    }
+
+    private var facts: some View {
+        VStack(alignment: .leading, spacing: 0) {
+            let row = factRow
+            if !row.isEmpty {
+                ViewThatFits(in: .horizontal) {
+                    HStack(spacing: 20) {
+                        ForEach(Array(row.enumerated()), id: \.element.id) { i, f in
+                            if i > 0 { Rectangle().fill(Brand.hairline).frame(width: 1, height: 40) }
+                            factCell(f)
+                        }
+                    }
+                    VStack(alignment: .leading, spacing: 12) {
+                        ForEach(row) { factCell($0) }
+                    }
+                }
+                .padding(.top, 4)
+                .padding(.bottom, 16)
+            }
+            Button { next("species"); navigator.push = .species(tree.commonName) } label: {
+                HStack(spacing: 12) {
+                    VStack(alignment: .leading, spacing: 1) {
+                        Text(tree.shownCommonName)
+                            .font(.brand(18, .bold, relativeTo: .headline))
+                            .foregroundStyle(Brand.ink)
+                        if let latin = tree.scientificName, !latin.isEmpty {
+                            Text(latin).font(.subheadline.italic()).foregroundStyle(Brand.inkSoft)
+                        }
+                    }
+                    .multilineTextAlignment(.leading)
+                    Spacer(minLength: 0)
+                    rowChevron
+                }
+                .padding(.vertical, 12)
+                .frame(minHeight: 44)
+                .contentShape(.rect)
+            }
+            .buttonStyle(.plain)
+            .overlay(alignment: .top) { hairline }
+            .overlay(alignment: .bottom) { hairline }
+            .accessibilityIdentifier("tree-species-fact")
+            .accessibilityLabel(String(localized: "\(tree.shownCommonName), see every one of them"))
+            if tree.paidEntry { ticketBand.clipShape(.rect(cornerRadius: 12)).padding(.top, 12) }
+        }
+    }
+
+    private var rowChevron: some View {
+        Image(systemName: "chevron.right")
+            .font(.system(size: 13, weight: .semibold))
+            .foregroundStyle(Brand.inkSoft.opacity(0.7))
+            .accessibilityHidden(true)
+    }
+
+    /// Where people go from a tree page, counted per way (2026-12-16).
+    private func next(_ to: String) { Measure.event("tree_next", ["to": to]) }
+
     private var factsBlock: some View {
         VStack(alignment: .leading, spacing: 0) {
             columns
@@ -2433,7 +2557,7 @@ struct TreeDetail: View {
     /// It is the same rule the rest of this app already runs on: a tree with no
     /// photograph shows no photograph, a species with no calendar shows no
     /// calendar. An honest gap is silent.
-    @ViewBuilder private func accessLine(_ text: String, _ symbol: String) -> some View {
+    @ViewBuilder private func accessLine(_ text: String, _ symbol: String, lines: Int = 2) -> some View {
         if !text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
             // The info row Google Maps and Apple Maps draw under a place: the
             // glyph in the brand colour in a fixed column, the text at reading
@@ -2447,7 +2571,7 @@ struct TreeDetail: View {
                     .font(.system(size: 15, weight: .semibold))
                     .foregroundStyle(Brand.moss)
                     .frame(width: 22, alignment: .center)
-                ExpandableText(text: text, lines: 2)
+                ExpandableText(text: text, lines: lines)
                     .foregroundStyle(Brand.ink)
             }
         }
@@ -2463,31 +2587,65 @@ struct TreeDetail: View {
             Text("Getting there")
                 .font(.brand(18, .bold, relativeTo: .headline))
                 .foregroundStyle(Brand.ink)
-            // A FIXED COLUMN FOR THE ICONS, because two SF Symbols are two
-            // different widths and a Label puts its text straight after its
-            // own: a walking figure is narrow and a tram is wide, so these two
-            // lines started their text two points apart. Nobody can name that
-            // and everybody can see it, which is the whole reason the drift
-            // check exists.
-            accessLine(translation.shown(tree.howToRecognise), "eye")
+            addressLine
+            if tree.precision.needsWarning { pinLine }
+            accessLine(translation.shown(tree.howToRecognise), "eye", lines: 6)
             if showsAccess { accessLine(translation.shown(tree.access), "figure.walk") }
             accessLine(translation.shown(tree.transport), "tram.fill")
+            // Something's wrong is the last row here (Hidde, 2026-12-16).
+            WorthItView(tree: tree)
         }
         .font(.subheadline)
         .accessibilityIdentifier("tree-getting-there")
     }
 
-    private var hasGettingThere: Bool {
-        !tree.howToRecognise.isEmpty || showsAccess
-            || !tree.transport.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
+    /// The address, then the district and how far it is. The distance left the
+    /// route button (Hidde, 2026-12-16) and says nothing past a day's travel.
+    @ViewBuilder private var addressLine: some View {
+        let street = (tree.address ?? "").trimmingCharacters(in: .whitespacesAndNewlines)
+        let district = Self.placeDistrict(neighbourhood: tree.neighbourhood, city: tree.city) ?? ""
+        let away = kmAway.flatMap { $0 <= 100 ? units?.away(km: $0) : nil } ?? ""
+        let first = street.isEmpty ? (district.isEmpty ? tree.city : district) : street
+        let second = [street.isEmpty || street.contains(district) ? "" : district, away]
+            .filter { !$0.isEmpty }.joined(separator: " · ")
+        HStack(alignment: .firstTextBaseline, spacing: 12) {
+            rowIcon("mappin.and.ellipse")
+            VStack(alignment: .leading, spacing: 1) {
+                Text(first).foregroundStyle(Brand.ink)
+                if !second.isEmpty { Text(second).font(.footnote).foregroundStyle(Brand.inkSoft) }
+            }
+            .fixedSize(horizontal: false, vertical: true)
+        }
+        .accessibilityElement(children: .combine)
+        .accessibilityIdentifier("tree-address")
     }
 
-    /// ACCESS ONLY WHEN THERE IS SOMETHING TO MEET (Hidde, 2026-10-24: "free
-    /// public space we can leave that out, lets only say something when its
-    /// paid"). AllTrails prints "Fee required" on a trail that charges and
-    /// nothing on one that does not. "Free, public park" says nothing a
-    /// visitor must know; hours, a gate, a ticket, a view-only spot or a desk
-    /// do. The same test as the website's (TreeDetail.astro accessPlainFree).
+    private func rowIcon(_ symbol: String) -> some View {
+        Image(systemName: symbol)
+            .font(.system(size: 15, weight: .semibold))
+            .foregroundStyle(Brand.moss)
+            .frame(width: 22, alignment: .center)
+            .accessibilityHidden(true)
+    }
+
+    private var pinLine: some View {
+        Button { placing = true } label: {
+            HStack(alignment: .firstTextBaseline, spacing: 12) {
+                rowIcon("mappin.slash")
+                (Text("Approximate location. ") + Text("Show us where it is").underline().foregroundColor(Brand.moss))
+                    .foregroundStyle(Brand.ink)
+                    .multilineTextAlignment(.leading)
+                Spacer(minLength: 0)
+            }
+            .frame(minHeight: 44)
+            .contentShape(.rect)
+        }
+        .buttonStyle(.plain)
+        .padding(.vertical, -11)
+        .accessibilityIdentifier("tree-location-line")
+        .accessibilityLabel("The location is approximate. Show us where it is")
+    }
+
     private var showsAccess: Bool {
         let a = tree.access.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !a.isEmpty, !tree.paidEntry else { return false }
@@ -2521,7 +2679,8 @@ struct TreeDetail: View {
                              avatar: profiles.me?.avatar_url, initial: profiles.me?.display_name.first,
                              mine: true, noteId: pub?.note_id, answer: pub?.answer, answerDate: pub?.answerDate)
                 }
-                ForEach(here) { n in
+                let first = 3 - (notes.mine == nil ? 0 : 1)
+                ForEach(allNotes ? here : Array(here.prefix(first))) { n in
                     noteCard(body: n.body, date: n.date, name: n.author_name ?? String(localized: "A visitor", comment: "name for a person whose profile is private"),
                              avatar: n.author_avatar, initial: n.author_name?.first, mine: false,
                              onName: n.author_name == nil ? nil : { openNoteAuthor(n) },
@@ -2533,6 +2692,19 @@ struct TreeDetail: View {
                 // eventual photo or note ends up"). His words for the ask.
                 // OFFLINE SAYS SO, as the Feed does ("The feed did not load"),
                 // instead of claiming there are none (release walk 2026-11-26).
+                if !allNotes, here.count > first {
+                    Button { allNotes = true } label: {
+                        HStack(spacing: 5) {
+                            Text("All \(here.count + (notes.mine == nil ? 0 : 1)) notes", comment: "opens the rest of the visitors' notes; always more than three")
+                                .font(.subheadline.weight(.semibold)).foregroundStyle(Brand.ink)
+                            rowChevron
+                        }
+                        .frame(minHeight: 44)
+                        .contentShape(.rect)
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityIdentifier("tree-notes-all")
+                }
                 if notes.failed, here.isEmpty, notes.mine == nil {
                     Text("The notes did not load. Check your connection and come back.")
                         .font(.system(size: 14))
@@ -2540,26 +2712,19 @@ struct TreeDetail: View {
                         .fixedSize(horizontal: false, vertical: true)
                         .accessibilityIdentifier("notes-failed")
                 } else if here.isEmpty, notes.mine == nil {
-                    VStack(alignment: .leading, spacing: 4) {
-                        Image(systemName: "text.bubble")
-                            .font(.system(size: 22, weight: .regular))
-                            .foregroundStyle(Brand.inkSoft.opacity(0.45))
-                            .padding(.bottom, 6)
-                            .accessibilityHidden(true)
-                        Text("No notes yet")
-                            .font(.system(size: 16, weight: .semibold))
-                            .foregroundStyle(Brand.ink)
-                        // No neighbour's note borrowed in here any more
-                        // (Hidde, 2026-11-03: "it doesnt make sense that my
-                        // note about a certain tree shows up at another tree").
-                        Text("Did you visit the tree? Leave a note for the next visitor.")
-                            .font(.system(size: 14))
-                            .foregroundStyle(Brand.inkSoft)
-                            .fixedSize(horizontal: false, vertical: true)
-                        noteButton(onGrey: true)
-                            .padding(.top, 10)
+                    // One row, the words and the button (2026-12-16); the two
+                    // stand under each other where the letters are large.
+                    ViewThatFits(in: .horizontal) {
+                        HStack(spacing: 12) {
+                            noteAsk.frame(minWidth: 120, idealWidth: 120, maxWidth: .infinity, alignment: .leading)
+                            noteButton(onGrey: true).fixedSize()
+                        }
+                        VStack(alignment: .leading, spacing: 12) {
+                            noteAsk
+                            noteButton(onGrey: true)
+                        }
                     }
-                    .padding(.horizontal, 16).padding(.top, 20).padding(.bottom, 16)
+                    .padding(.horizontal, 16).padding(.vertical, 14)
                     .frame(maxWidth: .infinity, alignment: .leading)
                     .background(Brand.surfaceMuted, in: .rect(cornerRadius: 14))
                 } else {
@@ -2588,6 +2753,13 @@ struct TreeDetail: View {
     /// A note as a card: the face (the picture, else the initial, else the
     /// leaf for "A visitor"), the name at 13 semibold, the date in caption
     /// grey, the words at 16. Yours on the moss tint.
+    private var noteAsk: some View {
+        Text("Did you visit the tree? Leave a note for the next visitor.")
+            .font(.system(size: 15))
+            .foregroundStyle(Brand.ink)
+            .fixedSize(horizontal: false, vertical: true)
+    }
+
     private func noteCard(body: String, date: Date, name: String, avatar: String?,
                           initial: Character?, mine: Bool, onGrey: Bool = false,
                           onName: (() -> Void)? = nil, noteId: String? = nil,
@@ -2675,7 +2847,8 @@ struct TreeDetail: View {
         }
         .padding(.horizontal, 14).padding(.vertical, 12)
         .frame(maxWidth: .infinity, alignment: .leading)
-        .background(mine ? Brand.mossTint : onGrey ? Brand.surface : Brand.surfaceMuted, in: .rect(cornerRadius: 14))
+        .background(mine ? Brand.mossTint : Brand.surface, in: .rect(cornerRadius: 14))
+        .overlay { if !mine { RoundedRectangle(cornerRadius: 14).strokeBorder(Brand.hairline, lineWidth: 1) } }
     }
 
     /// A note's writer, tapped: their profile, asked again with the session
@@ -2859,10 +3032,10 @@ struct TreeDetail: View {
                     .font(.subheadline.weight(.semibold))
                     .lineLimit(1)
                     .fixedSize()
-                    .foregroundStyle(Brand.onMoss)
+                    .foregroundStyle(Brand.moss)
                     .padding(.horizontal, 14)
                     .frame(minHeight: 44)
-                    .background(Brand.moss, in: .capsule)
+                    .background(Brand.mossTint, in: .capsule)
             }
             .buttonStyle(.plain)
             .accessibilityIdentifier("tree-add-photo")
@@ -2890,42 +3063,6 @@ struct TreeDetail: View {
     /// The sender of the photograph showing, when the server names one
     /// (PhotoAuthors: a public profile only). Nothing for a licensed
     /// photograph or ours: the licence credit stays at the foot of the page.
-    @ViewBuilder private var photographerName: some View {
-        if let by = shownPhoto?.by, let a = photoAuthors[by], let name = a.author_name {
-            // The tiles' byline, written out (Hidde, 2026-11-20: "A, met
-            // boomnaam"; the website's reader-names-js): face, name, and when
-            // it was sent once the server says (photo-authors-time.sql).
-            HStack(spacing: 5) {
-                Button { openPerson(a.author_id) { await self.photoAuthorId(by) } } label: {
-                    HStack(spacing: 5) {
-                        VisitorFace(name: name, avatar: a.author_avatar)
-                        Text(name)
-                            .font(.system(size: 13, weight: .medium))
-                            .foregroundStyle(Brand.inkSoft)
-                            .lineLimit(1)
-                    }
-                    .frame(minHeight: 44)
-                    .contentShape(Rectangle())
-                }
-                .buttonStyle(.plain)
-                .accessibilityIdentifier("photo-by")
-                // Short, as on the tiles ("4h"), so the name keeps its room
-                // (Hidde, 2026-11-30: "kun je daar ook gewoon 4 hrs zetten ipv
-                // 4 hours ago zodat meer ruimte overblijft voor post naam").
-                if let when = SentAgo.short(a.published_at) {
-                    Text("· \(when)")
-                        .font(.system(size: 13))
-                        .foregroundStyle(Brand.inkSoft.opacity(0.75))
-                        .lineLimit(1)
-                        .fixedSize()
-                }
-                // The heart, beside the name (Kit/PhotoLikes.swift, 2026-11-20).
-                PhotoHeart(photoId: by.lowercased())
-            }
-        }
-    }
-
-    /// Who sent each reader's photograph on this tree, asked once per page.
     private func loadPhotoAuthors() async {
         let ids = tree.shots.compactMap(\.by)
         guard !ids.isEmpty else { return }
@@ -2958,13 +3095,6 @@ struct TreeDetail: View {
         }
     }
 
-    private var showsFooterPill: Bool {
-        !showingMap && heroOwnShot == nil && tree.photo?.full != nil
-    }
-
-    /// The report menu's items, for the bar's menu and the risen page's.
-    /// The menu on a tree you added: in the bar when pushed, on the risen
-    /// page's own row on the map (TreeRise).
     @ViewBuilder private var mineMenuItems: some View {
                     // ONE EDIT TREE (Hidde, 2026-11-30: "edit tree, en dat
                     // je dan alles kan aanpassen, in plaats van dat je alle
@@ -3067,8 +3197,9 @@ struct TreeDetail: View {
                 .buttonStyle(.plain)
                 .countsShare("tree")
                 .accessibilityLabel("Share this tree")
+                SaveHeart(tree: tree, look: .inToolbar).frame(width: 44, height: 44)
                 Menu { oursMenuItems } label: {
-                    Image(systemName: "exclamationmark.bubble")
+                    Image(systemName: "ellipsis")
                         .font(.system(size: 17, weight: .semibold))
                         .frame(width: 44, height: 44)
                         .contentShape(.rect)
@@ -3094,10 +3225,11 @@ struct TreeDetail: View {
                 // its words; the name beside it gives way and truncates.
                 .lineLimit(1)
                 .fixedSize()
-                .foregroundStyle(Brand.moss)
+                .foregroundStyle(Brand.ink)
                 .padding(.horizontal, 14)
                 .frame(height: 36)
-                .background(Brand.mossTint, in: .capsule)
+                .background(Brand.surface.opacity(0.92), in: .capsule)
+                .shadow(color: .black.opacity(0.18), radius: 3, y: 1)
                 .padding(.vertical, 4)
                 .contentShape(.rect)
                 .padding(.vertical, -4)
@@ -3200,16 +3332,6 @@ struct TreeDetail: View {
     static func staysNear(was: Bool, km: Double?) -> Bool {
         guard let d = km else { return false }
         return d <= 0.2 || (was && d <= 0.25)
-    }
-
-    private var takeMeThereLabel: String {
-        guard let d = kmAway else { return String(localized: "Take me there") }
-        if d < 1 {
-            return String(localized: "Take me there · \(Int((d * 1000 / 50).rounded() * 50)) m")
-        } else if d < 10 {
-            return String(localized: "Take me there · \(String(format: "%.1f", d)) km")
-        }
-        return String(localized: "Take me there · \(Int(d.rounded())) km")
     }
 
     private var collected: Bool { saved.isVisited(tree.id) }
@@ -3316,7 +3438,70 @@ struct TreeDetail: View {
             .overlay { Circle().strokeBorder(on ? Brand.moss : Brand.hairline, lineWidth: 1) }
     }
 
-    private var actionBar: some View {
+    // THE THREE BUTTONS WITH WORDS (Hidde, 2026-12-16; AllTrails' bar, "heel
+    // nice dat glass based design"): Save first and green, Take me there,
+    // Collect. At the tree itself Collect comes first and green, as on 10-09.
+    // Saved and collected are light green, and once collected nothing here is
+    // loud any more. Apple's glass from iOS 26; white buttons before it, as on
+    // Android. They slide where the words do not fit.
+    private func buttons(tight: Bool) -> some View {
+        let collectFirst = standingHere && !collected
+        return HStack(spacing: tight ? 6 : 8) {
+            if collectFirst { collectPill(loud: true) }
+            SaveHeart(tree: tree, look: .pill(loud: !collectFirst && !collected))
+            Button { Directions.walk(lat: tree.lat, lng: tree.lng) } label: {
+                BarPill(symbol: "arrow.turn.up.right",
+                        words: String(localized: "bar-directions", defaultValue: "Take me there", comment: "button in the tree page's bar: opens the route; the shortest natural word"))
+            }
+            .buttonStyle(.plain)
+            .accessibilityIdentifier("tree-take-me-there")
+            .accessibilityLabel("Take me there")
+            if !collectFirst { collectPill(loud: false) }
+        }
+        .environment(\.tightBar, tight)
+    }
+
+    private func collectPill(loud: Bool) -> some View {
+        Button { openCollectChoice() } label: {
+            BarPill(symbol: collected ? "checkmark.seal.fill" : "camera",
+                    words: collected ? String(localized: "Collected", comment: "button: this tree is collected")
+                                     : String(localized: "bar-collect", defaultValue: "Collect", comment: "button in the tree page's bar: collect this tree"),
+                    tone: loud ? .loud : collected ? .done : .plain)
+        }
+        .buttonStyle(.plain)
+        .accessibilityIdentifier("tree-add-photo-bar")
+        .accessibilityLabel(collected ? String(localized: "Collected", comment: "button: this tree is collected") : String(localized: "Collect this tree"))
+    }
+
+    @ViewBuilder private var actionBar: some View {
+        if mine == nil, !isDraft { floatingBar } else { ownBar }
+    }
+
+    private var floatingBar: some View {
+        ViewThatFits(in: .horizontal) {
+            buttons(tight: false).padding(.horizontal, 16)
+            buttons(tight: true).padding(.horizontal, 12)
+            ScrollView(.horizontal, showsIndicators: false) { buttons(tight: false).padding(.horizontal, 16).padding(.vertical, 8) }
+                .scrollClipDisabled()
+                .padding(.vertical, -8)
+        }
+        .padding(.top, 14)
+        .padding(.bottom, 6)
+        .frame(maxWidth: .infinity)
+        // The page fades out behind the buttons, so no half line of text
+        // stands between them.
+        .background {
+            LinearGradient(stops: [
+                .init(color: Color(.systemBackground).opacity(0), location: 0),
+                .init(color: Color(.systemBackground).opacity(0.86), location: 0.45),
+                .init(color: Color(.systemBackground), location: 1),
+            ], startPoint: .top, endPoint: .bottom)
+                .ignoresSafeArea(edges: .bottom)
+                .allowsHitTesting(false)
+        }
+    }
+
+    private var ownBar: some View {
         HStack(spacing: 10) {
             // The hand-off, and it is a REVERSAL of 2026-08-24, when this
             // button was pointed at our own walk screen because "waarom stuurt
@@ -3429,66 +3614,7 @@ struct TreeDetail: View {
                 }
                 .buttonStyle(BrandButtonStyle())
                 .accessibilityIdentifier("mine-share")
-            } else {
-                // COLLECT IS THE BIG ONE, directions the circle (Hidde,
-                // 2026-09-22 with a designer, confirmed 2026-10-09: "take me
-                // there en collect moeten omgedraaid in belangrijkheid", Take
-                // me there sends you out of the app).
-                if standingHere {
-                    Button { openCollectChoice() } label: {
-                        Label(collected ? String(localized: "Collected", comment: "button: this tree is collected") : String(localized: "Collect this tree"),
-                              systemImage: collected ? "checkmark.seal.fill" : "camera")
-                            .lineLimit(1)
-                    }
-                    .buttonStyle(BrandButtonStyle())
-                    .accessibilityIdentifier("tree-add-photo-bar")
-                } else {
-                    Button { Directions.walk(lat: tree.lat, lng: tree.lng) } label: {
-                        Label(takeMeThereLabel, systemImage: "arrow.turn.up.right")
-                            .lineLimit(1)
-                    }
-                    .buttonStyle(BrandButtonStyle())
-                    .accessibilityIdentifier("tree-take-me-there")
-                }
             }
-
-            // NO photo button here. It lived beside "Take me there" for an
-            // hour and only on trees without a picture, and Hidde was right
-            // about both halves (2026-08-26: "add a photo staat nu bij bomen
-            // die geen foto hebben, maar dat moet hetzelfde zijn als bomen die
-            // wel een foto hebben, die knop moet overal gelijk zijn"). A
-            // control that appears and disappears is a control nobody learns,
-            // and anybody may photograph any tree.
-            //
-            // It sits on the photograph instead, in the corner, always. That
-            // is the convention rather than a choice: Google Maps and Apple
-            // Maps both hang the camera on the image header of a place, in the
-            // same corner, whether the place has pictures or not.
-            // THE MAIN ACT, on every tree page (Hidde, 2026-08-26: "op alle
-            // detailpagina's moet rechts van het hartje die camera staan, want
-            // de main actie die we overal willen promoten is dat mensen foto's
-            // maken"). Same circle as the heart, same size, same border: two
-            // things you can do to a tree, drawn as two of the same control.
-            if mine == nil, !isDraft {
-                if standingHere {
-                    Button { Directions.walk(lat: tree.lat, lng: tree.lng) } label: {
-                        barCircle("arrow.turn.up.right")
-                    }
-                    .buttonStyle(.plain)
-                    .accessibilityIdentifier("tree-take-me-there")
-                    .accessibilityLabel("Take me there")
-                } else {
-                    Button { openCollectChoice() } label: {
-                        barCircle(collected ? "checkmark.seal.fill" : "camera", on: collected)
-                    }
-                    .buttonStyle(.plain)
-                    .accessibilityIdentifier("tree-add-photo-bar")
-                    .accessibilityLabel(collected ? String(localized: "Collected", comment: "button: this tree is collected") : String(localized: "Collect this tree"))
-                }
-            }
-            // NOT ON YOUR OWN TREE: a tree you added is in your collection
-            // already, so a heart on it saves it to the list it is on.
-            if mine == nil { SaveHeart(tree: tree, look: .inBar) }
         }
         // The same 20 as the page's content above it; at 16 the bar began
         // four points left of every paragraph, which is the drift the layout

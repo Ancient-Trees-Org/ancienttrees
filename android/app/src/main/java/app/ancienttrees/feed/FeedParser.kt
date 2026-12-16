@@ -297,6 +297,9 @@ object FeedParser {
             bestMonths = o.optJSONObject("best_time")?.ints("months").orEmpty(),
             seasonKey = o.text("season_key"),
             girthCm = o.number("girth_cm")?.toInt()?.takeIf { it > 0 },
+            heightCm = o.number("height_cm")?.toInt()?.takeIf { it > 0 },
+            ageFact = o.text("age_fact"),
+            address = o.text("address"),
             sid = o.text("sid"),
             seen = o.optJSONObject("seen")?.let { s ->
                 Tree.Seen(

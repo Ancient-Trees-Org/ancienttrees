@@ -29,6 +29,16 @@ written down; treat those as weaker and re-check before leaning on them.
 
 ---
 
+## The tree page: facts first, three buttons with words (2026-12-16, benchmarked 12-14 to 12-16)
+
+AllTrails' trail page (iOS from Hidde's own screenshots, and its desktop page): the photograph, the name, then the numbers as value over label, the text, and a bar at the foot with words on its buttons. Google Maps and komoot put the same three verbs (save, directions, a visit) in words. Airbnb puts share and save beside the name on a desktop. His decisions on the way:
+
+- **Order, the same everywhere**: picture, name with city and country, thumb, facts (age, girth, height; one we do not know gets no box), species, story, notes, Getting there (Something's wrong is its last row), nearby trees, "Trees in <city>" and "Trees in <country>", sources (web only).
+- **The bar**: apps Save (green), Take me there, Collect. Web on a phone Open in the app (green), Save, Collect, and Take me there stands at Getting there. Web on a desktop the apps' three, floating, staying while the page scrolls. The bookmark is at the top and in the bar on purpose.
+- **States**: saved and collected are light green with a filled glyph; once collected, Save is not the green button any more; at the tree itself (apps) Collect comes first and green.
+- **Desktop**: a wide photograph runs across the page with a small map at Getting there; a photograph taller than 5:4 stands whole at the left; without one the map runs across. A map beside the photograph was tried and refused ("niet nice").
+- **Glass** on the buttons is the iPhone's only, from iOS 26 (Apple's own material); Android and older iPhones have white buttons.
+
 ## Telling somebody a tree near them is at its best: a dated push, opt-in per place (2026-10-23, looked up)
 
 Hidde, 2026-10-22, on Season Radar as the retention hook and the paid feature

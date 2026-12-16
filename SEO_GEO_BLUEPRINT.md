@@ -1,5 +1,5 @@
 # SEO_GEO_BLUEPRINT.md — Ancient Trees
-Version 1.27 — Owner: Hidde. No page ships without conforming to this document. Changes require Hidde's explicit approval and a version bump with changelog entry (bottom of file).
+Version 1.28 — Owner: Hidde. No page ships without conforming to this document. Changes require Hidde's explicit approval and a version bump with changelog entry (bottom of file).
 
 This document has two layers with different lifespans. Layer 1 (Principles) should almost never change. Layer 2 (Page Contracts) changes rarely and only via versioning. Volatile tactics (current keyword targets, AI-citation trends, measurement results) do NOT belong here — they live in CLAUDE.md and CURATION.md.
 
@@ -81,8 +81,8 @@ a reader arriving at either wants the same thing.
 | Title (≤60 chars) | `[Tree Name]: [Age] Year Old [Species] in [City]` |
 | Meta description (≤155) | Answer + hook: what it is, why it's remarkable, one click-reason |
 | H1 | Tree name (local name in parentheses if famous) |
-| Above the fold | The app's tree page (v1.21): the photograph full bleed with the map inset in its corner (single pin), then the name, the place, and one fact card: age and species (common name, as the app shows it; girth when measured, with species on its own row). The scientific name is carried by the story and the species page. Location and access follow the story in the getting-there block. |
-| Body order | Story (what is known, longer only with a sourced story, unique) → getting there (address, recognition line, access) → "Something's wrong" → "Trees nearby" (2-3 same-city trees, as photo cards) → Discover more (city, question page, species, park, country) → Open in the app as the primary action. Report and share sit above the photograph. |
+| Above the fold | The photograph (v1.28; the map where there is none), the name, its city and country as links, the thumb, then the facts we have (age, girth, height; an unknown fact is left out, never "not recorded") and the species with its scientific name, linked to its page. Share, save and a menu (suggest an edit, report) sit on the photograph on a phone and beside the name on a desktop. |
+| Body order | Story (what is known, longer only with a sourced story, unique) → notes from visitors → getting there (address, district and park, recognition line, access, "Something's wrong") → nearby trees (up to 4 same-city trees, as photo cards) → "Trees in [City]" and "Trees in [Country]" where the list holds more than this tree → sources. Primary action: Open in the app on a phone, Save on a desktop (Download the app stands in the header). |
 | Schema | TouristAttraction (name, description, geo lat/long, isAccessibleForFree) + BreadcrumbList |
 | Internal links (min) | 4 outgoing: city page, 2-3 nearby trees, city question page |
 
@@ -329,6 +329,8 @@ The hypothesis order, checked in Search Console: (1) question pages show impress
 ---
 
 ## CHANGELOG
+
+- **v1.28 (2026-12-16):** The tree page rebuilt, approved by Hidde in session after three days of designs ("Ja, bouw de website"). Contract A's above the fold and body order follow the new page: facts first, height beside age and girth, unknown facts left out, Discover more replaced by links where they belong (species and park higher up, the city and country lists under the nearby trees). The minimum of internal links is unchanged.
 
 - **v1.27 (2026-11-09):** The nearest stop and walking time leave every page and app, approved by Hidde in session ("is dat uberhaupt echt de moeite om op te schrijven mensen gaan toch zelf wel in maps kijken", then "Ja, haal ze weg") after a Munich tree expert found both stops she checked wrong. The line was machine-written and outside verification, on 98 percent of trees. Take me there opens the route in a map app. `transport` stays in data/cities/ and is no longer shown; undo is two lines (TreeDetail.astro, app-feed.ts).
 - **v1.26 (2026-10-14):** Contract E (About) reopens in a narrow form on Hidde's instruction in session ("alleen hidde lijkt me genoeg", then "bouw"). He wrote the page himself after a tree expert answered our outreach that he could find nothing about who makes the site. First name, photograph (EXIF stripped) and the project address only; P5's Organization entity and the no-surname rule stand. qa's check_no_owner_name() allows the first name on /about and nowhere else.
