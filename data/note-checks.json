@@ -1207,7 +1207,10 @@
    ],
    "updated_at": "2026-12-16T12:14:23.133502+00:00",
    "flagged": "2026-12-16T12:16:35",
-   "status": "open"
+   "status": "closed",
+   "outcome": "holds",
+   "what": "already on the page: the cemetery's 1811 date and the at-least-150-years estimate, as a visitor's",
+   "closed": "2026-12-16"
   }
  }
 }

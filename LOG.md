@@ -1,6 +1,11 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-16 reader judge: one note check closed, nothing else waiting
+
+- **Closed**: a visitor's note on the City Cemetery Oak in Franklin, Tennessee (fwo_003) was flagged `given` for its age estimate. The page already carries it: the cemetery's 1811 date and "at least 150 years" as a visitor's estimate. Closed `holds`, no answer.
+- **Nothing else waiting**: no copyright notices, sightings, reports, reader edits, feedback, tips or mailed words. `reader_backlog.py --unjudged` was empty before and after.
+
 ## 2026-12-16 reader judge: the Tomies Wood Oak's pin back on the register point (kly_003)
 
 - **Changed**: the reader behind report 1000207 wrote back that moving the Tomies Wood Oak's pin in Killarney was a mistake and asked us to put it back. The pin is on the Heritage Trees of Ireland register point again (about 23 m from where it was moved), still approximate, and `pin_source` records the undo. Feedback 2613 is closed as handled. No mail from this run: the page changing is the answer.
