@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-16 night run (third attempt): same read, nothing to ship
+
+- No claims, 0 READY leads (the 470 "awaiting a writer" trees are stale files or duplicates of live trees), own research paused. Same three red rows as the earlier attempts, all needing a simulator or device. Nothing changed in the product.
+
 ## 2026-12-16 night run (second attempt): same read, nothing to ship
 
 - No claims standing, 0 READY leads, own research paused, enrichment empty. Rung 2 rows (iOS CI red on `tree-page-web`, native Seasons viewer, Perth count, Android dead tap) all need a simulator or device; the web Seasons fix is already live. Nothing changed in the product.
