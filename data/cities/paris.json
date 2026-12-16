@@ -2786,13 +2786,36 @@
         "note": "The register's point, 36 m from the pin the reader placed by hand in the app; same species and square, so the register settles it."
       },
       "curation_status": "flagged",
-      "verify_notes": "2026-12-16 reader judge: sent by a reader through the app (sighting 025d5b96, pin placed by hand). Two images viewed: the tree, a tall single trunk in December with yellow-green leaves still on, a school-like building behind; and the city plaque. Both are 739x1600 screenshots with black letterbox bars and no camera data, so the photographs wait for the reader's yes (doubt_photo_live, hold_reply sent); the plaque is read as a source. Plaque at its foot: 'Aulne à feuilles en cœur. Alnus cordata Loisel. Cet arbre est classé remarquable pour son ampleur et son empreinte dans le paysage. Originaire du sud de l'Europe, l'aulne à feuilles en cœur appartient à la famille des Bétulacées. Apprécié pour ses qualités ornementales, il est peu exigeant sur la qualité des sols et de croissance rapide. Son nom vernaculaire vient évidemment de ses feuilles cordiformes (en forme de cœur). Square Saint Lambert (15e). Hauteur : 18 m | Circonférence : 225 cm | Plantation : 1933'. The register gives 240 cm and 20 m; the plaque's figures are in the fields. The reader gave species Alnus cordata, planted 1933, girth 225 cm, as the plaque.",
+      "verify_notes": "2026-12-16 reader judge: sent by a reader through the app (sighting 025d5b96, pin placed by hand). Two images viewed: the tree, a tall single trunk in December with yellow-green leaves still on, a school-like building behind; and the city plaque. Both are 739x1600 screenshots with black letterbox bars and no camera data, so the photographs wait for the reader's yes (doubt_photo_live, hold_reply sent); the plaque is read as a source. Plaque at its foot: 'Aulne à feuilles en cœur. Alnus cordata Loisel. Cet arbre est classé remarquable pour son ampleur et son empreinte dans le paysage. Originaire du sud de l'Europe, l'aulne à feuilles en cœur appartient à la famille des Bétulacées. Apprécié pour ses qualités ornementales, il est peu exigeant sur la qualité des sols et de croissance rapide. Son nom vernaculaire vient évidemment de ses feuilles cordiformes (en forme de cœur). Square Saint Lambert (15e). Hauteur : 18 m | Circonférence : 225 cm | Plantation : 1933'. The register gives 240 cm and 20 m; the plaque's figures are in the fields. The reader gave species Alnus cordata, planted 1933, girth 225 cm, as the plaque. 2026-12-16 later: the reader replied by mail that they took both photographs themselves and gave permission, so their tree photograph now leads (black bars trimmed).",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/par_078-the-heart-leaved-alder-of-square-saint-lambert.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
-      }
+        "status": "approved",
+        "width": 739,
+        "height": 972,
+        "taken_month": 12,
+        "season_seen": "turning",
+        "source": "contributor",
+        "contributor_user_id": "p_dd9b3b99b728a2210b311565",
+        "sighting_id": "025d5b96-661a-498c-a6b3-6b1033b3865a",
+        "note": "Photographed by a reader and sent through the app (2026-12-16); a viewing pass approved it on 2026-12-16: the whole tall alder from its trunk to a crown still holding yellow-green leaves, the square's railings and a school building behind, December daylight and colour; the reader confirmed by mail on 2026-12-16 that they took it themselves and gave permission. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "taken_month_basis": "the photograph's own date"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/par_078-the-heart-leaved-alder-of-square-saint-lambert-025d5b96-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 739,
+          "height": 1207,
+          "source": "contributor",
+          "contributor_user_id": "p_dd9b3b99b728a2210b311565",
+          "sighting_id": "025d5b96-661a-498c-a6b3-6b1033b3865a-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-16 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     }
   ]
 }

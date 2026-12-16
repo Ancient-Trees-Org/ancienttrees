@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-16 reader judge: the reader's own photographs now on the Paris heart-leaved alder
+
+- **Photos live**: the reader who sent the heart-leaved alder in Square Saint-Lambert (paris/par_078) replied to our question by mail. They took both photographs themselves and gave permission. Their photo of the tree now leads the page, with the screenshot bars trimmed and filed as autumn turning. Their photo of the city's Paris Nature plaque is in the gallery. The lead's `photo_unused` is cleared. Feedback row 2640 is closed as handled.
+- Nothing else was waiting: no copyright notices, queued photographs, open reports, note checks or reader edits. `reader_backlog.py --unjudged` was empty at the start and at the end.
+
 ## 2026-12-16 reader judge: one note check closed, nothing else waiting
 
 - **Umay Nine Olive of Teos (sfh_001):** a note on it was flagged for a given fact (an age of about 1,800 years). It comes from the reader who added the tree, and the page already shows that age as a visitor's estimate, so it was closed `holds` with "already on the page". Nothing on the page changed.

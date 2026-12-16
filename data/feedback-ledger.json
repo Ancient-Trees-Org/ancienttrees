@@ -825,6 +825,11 @@
    "status": "bug",
    "what": "location confirmed, nothing to change; the Seasons tile opens on every photograph, so a swipe from Winter reaches the unfiled summer one, filed as a bug; FAQ idea in PRODUCT_TODO; suggested answer in drafts for Hidde"
   },
+  "2640": {
+   "date": "2026-12-16",
+   "status": "handled",
+   "what": "Reader confirmed they took both photographs and gave permission; the tree photo now leads on par_078 and the plaque photo is in its gallery"
+  },
   "405": {
    "date": "2026-11-17",
    "status": "handled",
