@@ -2,17 +2,17 @@
   "city": "Varese",
   "country": "Italy",
   "status": "needs_curation",
-  "intro": "Varese is the garden city of Lombardy, between Lake Maggiore and Lake Como, its villas and parks full of planted trees. Visitors have sent us nine: a Lebanon cedar 34 metres tall and a gold November ginkgo, both on Italy's national register; two more register cedars in the park of Villa Augusta; and on a university campus a blue-grey cedar, a pair of cedars and a copper beech. In the park of Villa Cagnola at Gazzada, just south of town, stand two more great cedars.",
-  "meta_description": "Varese's great trees: three register cedars of Lebanon, a gold November ginkgo, three trees on a university campus and two cedars at Villa Cagnola.",
-  "question_meta": "Varese's great trees: three register cedars of Lebanon, a gold November ginkgo, three trees on a university campus and two cedars at Villa Cagnola.",
-  "question_answer": "The register cedar and the ginkgo stand a few dozen metres apart in a public garden off Viale Sant'Antonio; three more trees, two cedars and a beech, grow within a short walk of each other on a university campus in south-east Varese, and these are free to see; two more register cedars stand in the public park of Villa Augusta on Via San Giusto. Two great cedars stand in the park of Villa Cagnola at Gazzada, just south of town, which is not always open.",
-  "question_context": "Varese calls itself the garden city, and its villas and public parks hold some of the finest planted trees in Lombardy. A visitor sent us two that stand a few dozen metres apart in a public garden off Viale Sant'Antonio, both on Italy's national register: a cedar of Lebanon recorded at 34 metres tall, its several trunks carrying a dark tiered crown, and a ginkgo 365 centimetres round that turns butter yellow in November. A third visitor sent the two register cedars of Lebanon in the public park of Villa Augusta, the larger 750 centimetres round and 35 metres tall; the register's board says the villa's owners shaped the park between 1911 and 1949. Another visitor added three trees on a university campus, a broad blue-grey cedar, a pair of cedars over picnic tables and a beech that turns copper in late November, and later two great cedars in the park of Villa Cagnola at Gazzada, just south of town. If you know when the older trees were planted, tell us on their pages.",
+  "intro": "Varese is the garden city of Lombardy, between Lake Maggiore and Lake Como, its villas and parks full of planted trees. Visitors have sent us ten: a Lebanon cedar 34 metres tall and a gold November ginkgo, both on Italy's national register; two more register cedars in the park of Villa Augusta; on a university campus a blue-grey cedar, a pair of cedars and a copper beech; and in Robarello a many-stemmed cedar seen over a garden wall. In the park of Villa Cagnola at Gazzada, just south of town, stand two more great cedars.",
+  "meta_description": "Varese's great trees: three register cedars of Lebanon, a gold November ginkgo, campus trees, a cedar in Robarello and two cedars at Villa Cagnola.",
+  "question_meta": "Varese's great trees: three register cedars of Lebanon, a gold November ginkgo, campus trees, a cedar in Robarello and two cedars at Villa Cagnola.",
+  "question_answer": "The register cedar and the ginkgo stand a few dozen metres apart in a public garden off Viale Sant'Antonio; three more trees, two cedars and a beech, grow within a short walk of each other on a university campus in south-east Varese, and these are free to see; two more register cedars stand in the public park of Villa Augusta on Via San Giusto; a big cedar in a private garden on Via Gabriele Rossetti in Robarello is seen from the street. Two great cedars stand in the park of Villa Cagnola at Gazzada, just south of town, which is not always open.",
+  "question_context": "Varese calls itself the garden city, and its villas and public parks hold some of the finest planted trees in Lombardy. A visitor sent us two that stand a few dozen metres apart in a public garden off Viale Sant'Antonio, both on Italy's national register: a cedar of Lebanon recorded at 34 metres tall, its several trunks carrying a dark tiered crown, and a ginkgo 365 centimetres round that turns butter yellow in November. A third visitor sent the two register cedars of Lebanon in the public park of Villa Augusta, the larger 750 centimetres round and 35 metres tall; the register's board says the villa's owners shaped the park between 1911 and 1949. Another visitor added three trees on a university campus, a broad blue-grey cedar, a pair of cedars over picnic tables and a beech that turns copper in late November, and later two great cedars in the park of Villa Cagnola at Gazzada, just south of town. In Robarello, in the north of town, a cedar about six metres round by a visitor's measure is seen over a garden wall. If you know when the older trees were planted, tell us on their pages.",
   "hero_tree_id": "var_001",
   "oldest_tree_id": "var_001",
   "faq": [
     {
       "q": "What are the monumental trees of Varese?",
-      "a": "A cedar of Lebanon 34 metres tall and a ginkgo 365 centimetres round, both listed on Italy's national register of monumental trees and standing in the same garden, two more register cedars of Lebanon in the park of Villa Augusta, and three trees a visitor sent us from a university campus: two cedars and a beech, plus two great cedars in the park of Villa Cagnola at Gazzada, just south of town."
+      "a": "A cedar of Lebanon 34 metres tall and a ginkgo 365 centimetres round, both listed on Italy's national register of monumental trees and standing in the same garden, two more register cedars of Lebanon in the park of Villa Augusta, and three trees a visitor sent us from a university campus: two cedars and a beech, a cedar seen over a garden wall in Robarello, plus two great cedars in the park of Villa Cagnola at Gazzada, just south of town."
     },
     {
       "q": "When is the ginkgo at its best?",
@@ -20,7 +20,7 @@
     },
     {
       "q": "Are they free to visit?",
-      "a": "The seven in Varese are free. Two stand in a public garden, two in the public park of Villa Augusta, and the three campus trees are best seen in campus hours. The park of Villa Cagnola at Gazzada is not always open, but a visitor says it is worth a try."
+      "a": "The eight in Varese are free to see. Two stand in a public garden, two in the public park of Villa Augusta, the three campus trees are best seen in campus hours, and the cedar on Via Gabriele Rossetti is in a private garden, seen from the street. The park of Villa Cagnola at Gazzada is not always open, but a visitor says it is worth a try."
     }
   ],
   "trees": [
@@ -593,6 +593,67 @@
       },
       "age_estimate": "about 100 years, by a visitor's estimate",
       "age_basis": "source"
+    },
+    {
+      "id": "var_010",
+      "name": "The Cedar of Via Rossetti",
+      "species": "Cedar (Cedrus sp.)",
+      "age_estimate": "about 100 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Via Gabriele Rossetti, Robarello, Varese",
+        "latitude": 45.8414383333333,
+        "longitude": 8.80787166666667,
+        "neighbourhood": "Robarello"
+      },
+      "how_to_recognise": "On Via Gabriele Rossetti: a big cedar behind a stone wall and iron railing beside a gate with stone pillars, its ivy-covered trunk splitting low into many upright stems under a broad crown.",
+      "access": "Seen from the street; the villa garden behind the wall is private.",
+      "verified_sources": [],
+      "story": "A cedar about six metres round, as a visitor measured it, in a villa garden on Via Gabriele Rossetti in Robarello, in the north of Varese. The visitor knows it as a cedar of Lebanon and puts it at about 100 years old. The garden is private, but the tree rises well above its wall and is seen from the street.",
+      "found_by_reader": {
+        "sighting_id": "3bd8959a-5ec2-40ec-b6c1-c71fc977f6dd",
+        "date": "2026-12-16"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "3bd8959a-5ec2-40ec-b6c1-c71fc977f6dd",
+        "moved_m": 0,
+        "date": "2026-12-16",
+        "note": "The pin marks where a reader stood on the street to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-16 reader judge: sent by a reader (3bd8959a-5ec2-40ec-b6c1-c71fc977f6dd, through the app). Photograph viewed: the whole cedar against a blue sky from the street, a short ivy-covered trunk splitting low into many upright stems under a broad green crown, behind a stone wall, iron railing and a gate with stone pillars, villas around it, daylight, colour; the extra shows the same tree from the street corner, its ivy-clad trunk rising above the garden wall. Long edge 1600 px, no overlay. Published under the closed list for a reader's tree (Hidde, 2026-11-17); private garden but plainly seen from the street, so live with the pin on the viewing spot (Hidde, 2026-11-17). The reader's own figures: name 'Cedar of Lebanon in Varese', species 'Cedar of Lebanon', age '100', girth 600 cm. Species left at genus as for var_003: the reader says Cedrus libani, the photographs do not settle it; the page asks. No register entry within 100 m (corroborate.py). Street from OpenStreetMap reverse lookup of the pin.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/var_010-cedar-of-via-rossetti.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_e87a99b9cb6b568d432b33b5",
+        "sighting_id": "3bd8959a-5ec2-40ec-b6c1-c71fc977f6dd",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-16, through the app); viewed and approved on 2026-12-16: the whole cedar against a blue sky from the street, a short ivy-covered trunk splitting low into many upright stems under a broad green crown, behind a stone wall, iron railing and a gate with stone pillars, villas around it, daylight, colour; the extra shows the same tree from the street corner, its ivy-clad trunk rising above the garden wall. Long edge 1600 px, no overlay. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/var_010-the-cedar-of-via-rossetti-3bd8959a-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_e87a99b9cb6b568d432b33b5",
+          "sighting_id": "3bd8959a-5ec2-40ec-b6c1-c71fc977f6dd-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-16 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     }
   ]
 }

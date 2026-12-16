@@ -14,6 +14,11 @@
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
 
+## 2026-12-16 reader judge: a cedar in Varese live
+
+- **Live**: varese/var_010, The Cedar of Via Rossetti, a reader's tree from the app. It's a big cedar with many stems in a private villa garden in Robarello, seen over its wall from the street. Pin confirmed from the photograph's GPS, which was taken on the street. Species left at genus (the reader says Lebanon). Their 6 m girth and 100 years are on the page as theirs. Their second photograph is in the gallery. Varese's intro, meta, FAQ and question texts now count ten trees; titles added in seven languages.
+- Nothing else was waiting: 0 copyright notices, 0 reports, 0 note checks, 0 reader edits, 0 unjudged feedback; `--unjudged` empty at start and end. Preflight 0 problems, qa source clean, i18ncheck clean.
+
 ## 2026-12-16 night run, later attempt: nothing left to start
 
 - No claims standing; the only READY lead is a reader's Varese cedar (3bd8959a, GPS fix, 6 m girth), which the reader judge owns and had just received. No verified-but-unwritten trees beyond Taiwan(1) and Wexford(1), too few for a pass. Own research is paused, enrich says nothing to do, recognise has nothing stuck, the open BUG rows wait on readers' confirmation.

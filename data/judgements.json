@@ -62,6 +62,53 @@
    "agreed": null
   },
   {
+   "id": "lead:3bd8959a-5ec2-40ec-b6c1-c71fc977f6dd",
+   "seen": "2026-12-16",
+   "kind": "a tree we do not map",
+   "tree": "Cedar of Lebanon in Varese",
+   "city": null,
+   "species": "Cedar of Lebanon",
+   "photo": "p_e87a99b9cb6b568d432b33b5/3BD8959A-5EC2-40EC-B6C1-C71FC977F6DD.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 600,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Cedar of Lebanon"
+   },
+   "verdict": "publish",
+   "reason": "Live as varese/var_010. Both photographs viewed: a big many-stemmed cedar behind a villa wall on Via Gabriele Rossetti, Robarello, seen from the street, daylight, colour, 1600 px, no overlay; photo GPS at the viewing spot, so confirmed pin. Private garden but plainly visible from public ground, so live with an honest access line. Species at genus, the reader's 600 cm girth and 100 years stated as theirs.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:3bd8959a-5ec2-40ec-b6c1-c71fc977f6dd",
+   "seen": "2026-12-16",
+   "kind": "photo of a tree we map",
+   "tree": "The Cedar of Via Rossetti",
+   "city": "Varese",
+   "species": "Cedar (Cedrus sp.)",
+   "photo": "out/sightings/3bd8959a-5ec2-40ec-b6c1-c71fc977f6dd.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 600,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": null,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Lead photograph of varese/var_010, the reader's own tree, viewed before it went live; their second photograph in the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:cfad9d96-f2c7-4897-97fc-35b7b815d270",
    "seen": "2026-12-15",
    "kind": "photo of a tree we map",

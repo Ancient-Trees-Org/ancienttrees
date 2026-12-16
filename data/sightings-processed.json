@@ -11814,8 +11814,15 @@
    "pin_checked": "2026-12-16"
   },
   "3bd8959a-5ec2-40ec-b6c1-c71fc977f6dd": {
-   "outcome": "lead",
-   "date": "2026-12-16"
+   "outcome": "published",
+   "date": "2026-12-16",
+   "tree_id": "var_010",
+   "city_slug": "varese",
+   "file": "var_010-cedar-of-via-rossetti.jpg",
+   "reason": "A new tree: the many-stemmed cedar on Via Gabriele Rossetti, Varese, seen from the street.",
+   "lat": 45.8414383333333,
+   "lon": 8.80787166666667,
+   "extras": 1
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

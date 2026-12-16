@@ -20481,9 +20481,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-16"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-16: the whole cedar against a blue sky from the street, a short ivy-covered trunk splitting low into many upright stems under a broad green crown, behind a stone wall, iron railing and a gate with stone pillars, villas around it, daylight, colour; the extra shows the same tree from the street corner, its ivy-clad trunk rising above the garden wall. Long edge 1600 px, no overlay. Live as varese/var_010 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-16",
+   "judged": "2026-12-16",
+   "published_as": "varese/var_010"
   }
  ]
 }
