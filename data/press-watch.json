@@ -229,6 +229,17 @@
    "web": 1,
    "web_normal": 1,
    "follows": "2026-12-13"
+  },
+  {
+   "day": "2026-12-15",
+   "country": "GB",
+   "source": null,
+   "source_url": null,
+   "app": 25,
+   "app_normal": 8,
+   "web": 2,
+   "web_normal": 4,
+   "follows": "2026-12-13"
   }
  ],
  "alerts": [

@@ -11,6 +11,7 @@ Severities: **BLOCKER** (the site is wrong or broken; runs treat as rung 2),
 
 **Older entries live in the archive**, moved by `scripts/archive_logs.py`, nothing deleted:
 
+- [2026-12](archive/REVIEW-2026-12.md)
 - [2026-11](archive/REVIEW-2026-11.md)
 - [2026-10](archive/REVIEW-2026-10.md)
 - [2026-09](archive/REVIEW-2026-09.md)
@@ -186,26 +187,4 @@ App half (iPhone SE: contribute, directions, early-adopter-sheet, early-adopter,
 - NOTE APP explore.png (Discover): the "Trending this month" rows run in two columns and the right-hand column is cut at the screen edge (ranks "4", "5", "6" half visible, photographs flush to the edge), so the list reads as clipped rather than as a second column; a session to judge.
 - NOTE APP early-adopter.png: the profile shows "0 followers 0 following" beside a flag but the test account carries both a "Paris ambassador" badge and photographs of Amsterdam; likely test data, no action.
 - contribute.png, directions.png and early-adopter-sheet.png read cleanly and agree with their screens.
-
-## 2026-12-01 compliance
-
-Nothing new. Open rows privacy-date-stale (page still says 10 November 2026) and privacy-mail-route-sentence stand, not repeated; since 11-24 all script mail goes through Resend, so the second row's sentence is closer to true and a session can close it. Checked this week's changes (people search, live Feed, Activity follows, trending, appearance): each shows only what a public profile already shows, signed-in only for people search, and the privacy page covers it.
-
-## 2026-12-01
-
-Web half: the last 24 hours were data and log commits (reader photographs at Steinway Street and Split, mail logs, run health) plus one iOS fix (heart count tap area) and App Store demo-name flags; no page template or copy changed. No em dashes in site/dist. The four WARNs of 2026-11-30 still stand in site/dist (grep today), replacements as in the 2026-11-21 entry:
-
-- WARN site/dist/miami/baobabs-of-collins-park.html, key-west/strangler-figs-of-the-key-west-cemetery.html "writer must not invent any" (public copy never narrates process).
-- WARN site/dist/explore.html "Each pin opens a tree with its age, its species, why it is worth the walk..." (twenty-fifth review).
-- WARN site/dist/contribute.html "verified against independent sources" (thirty-sixth review; false since 2026-10-12).
-- WARN site/dist/collections/ancient-oaks-of-europe.html and collections/europes-most-remarkable-yews.html "every coordinate verified" (hard rule 2).
-
-App half (iPhone SE: city, collect-away, collect-compare, collect-describe, collect-identify, collect-intro): looked at all six.
-
-- NOTE APP collect-away.png is pixel-identical to collect-intro.png (the "Add a tree" sheet over Amsterdam), so the screen named "away" is not being reached by the sweep; a session to check the sweep step, as with signin-email on 11-29.
-- NOTE APP collect-describe.png ("A tree in Amsterdam"): the top half is an empty white block where a photograph would sit, with Age, Girth and Species all "Add"; likely the sweep has no photo loaded, but a session to confirm a real photo fills that space.
-- NOTE APP collect-compare.png and collect-identify.png: "2.5 metres round" and "Nobody has established which lime it is, so tell us if you know" read as written by a person, fine; but the list row truncates the same text at "2.5..." mid-number, a session to judge.
-- NOTE APP city.png (Aachen): the Highlights card's text is cut by the tab bar ("Small-leaved Lime · 1,000 years" sits against it); likely the sweep's scroll state, not a fault.
-
----
 
