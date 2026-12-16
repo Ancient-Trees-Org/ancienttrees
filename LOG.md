@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-16 night run (second attempt): same read, nothing to ship
+
+- No claims standing, 0 READY leads, own research paused, enrichment empty. Rung 2 rows (iOS CI red on `tree-page-web`, native Seasons viewer, Perth count, Android dead tap) all need a simulator or device; the web Seasons fix is already live. Nothing changed in the product.
+
 ## 2026-12-16 night run (22:02 window): rung 2 read, nothing changed in the product
 
 - **Did nothing useful to the product.** prepare.py: shelf stocked, 0 READY leads, own research paused, enrichment says nothing to do. health.py exits 1 on three rows, none of them a night run's to fix from Linux.
