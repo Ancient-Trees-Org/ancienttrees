@@ -1372,6 +1372,22 @@
     "species": "Black Poplar"
    }
   },
+  "38842a56-90a7-4cfa-ab0f-f14ee2340021": {
+   "seen_at": "2026-12-16T11:56:47",
+   "tree": "franklin-tennessee/fwo_003",
+   "values": {
+    "age": "150",
+    "girth_cm": 450,
+    "lat": 35.927824,
+    "lng": -86.871975,
+    "months": [
+     12
+    ],
+    "name": "City Cemetery Oak",
+    "note": "4fad47c5565540f0",
+    "species": "Sawtooth Oak"
+   }
+  },
   "3bd8959a-5ec2-40ec-b6c1-c71fc977f6dd": {
    "seen_at": "2026-12-16T11:29:11",
    "tree": "varese/var_010",
