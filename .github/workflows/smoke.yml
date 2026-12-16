@@ -79,4 +79,8 @@ jobs:
           fi
 
       - name: Smoke test in headless Chrome
+        # The key lets smoke_test.py mint a second session and retry once when
+        # an overlapping push ended the first one (2026-12-16).
+        env:
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
         run: python3 scripts/smoke_test.py
