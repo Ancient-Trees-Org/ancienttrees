@@ -1,6 +1,11 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-16 reader judge: the Tisbury Yew live (tsb_001), a reader's photograph of Wiltshire's oldest tree
+
+- **Added**: a reader sent a photograph through the app of a big yew in the churchyard of St John the Baptist, Tisbury, Wiltshire. It is Ancient Yew Group tree 792, a female yew north of the church, 919 cm round near the ground (2012), which the group calls Wiltshire's oldest tree. It was photographed in 1892 with a man standing inside its hollow, and the hollow was filled with concrete in the mid-1900s. Age estimates run from over 1,000 years to Bellamy's radiocarbon figure of about 4,000. The reader's photo leads. The pin was placed by hand on the north side of the church, so it is marked approximate. Tisbury is a new one-tree place: it has its intro, FAQ and seven app titles. city_names.py could not resolve Tisbury against Wikipedia, which is only a note.
+- **Nothing else waiting**: there were no copyright notices, reports, note checks, reader edits or mailed words. `reader_backlog.py --unjudged` was empty before and after.
+
 ## 2026-12-16 night run (second attempt): Tōtara species page
 
 - **Added**: an intro for Tōtara (data/species/totara.json), the biggest species gap with a real subject: five New Zealand trees, from the Pouakani Tōtara (12.18 m round, 42.7 m tall) to Akaroa's, which the Department of Conservation says may be 2,000 years old. Written from our own five entries only. Preflight 0 problems. pagegaps still lists it, because it expects the slug `t-tara` and this one is `totara`; the site reads the slug from the file.
