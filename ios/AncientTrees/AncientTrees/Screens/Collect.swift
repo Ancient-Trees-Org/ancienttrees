@@ -196,7 +196,11 @@ struct CollectView: View {
         case .tree(let t, _): return t.city
         case .mine(let s):
             let t = nearestTree(s)
-            return Self.placeOfYourTree(place: s.place, linked: s.treeId != nil, nearest: t?.city,
+            // Linked only once this phone's feed carries the tree: before that
+            // `nearestTree` is merely the nearest of ours at any distance, and
+            // Amy's Toodyay tree was counted under Perth, 85 km off (2026-12-15).
+            let linked = Self.isLinked(treeId: s.treeId, feedHas: { catalogue.tree($0) != nil })
+            return Self.placeOfYourTree(place: s.place, linked: linked, nearest: t?.city,
                                         nearestKm: t.map { $0.distanceKm(from: s.lat, s.lng) })
         case .sent(let t): return t.city
         }
@@ -209,6 +213,11 @@ struct CollectView: View {
     /// named when you added it ("in Tortworth", "near Tortworth"), then the
     /// nearest of our places only when it is within 3 km, else none. Pure,
     /// for the test.
+    static func isLinked(treeId: String?, feedHas: (String) -> Bool) -> Bool {
+        guard let treeId else { return false }
+        return feedHas(treeId)
+    }
+
     static func placeOfYourTree(place: String?, linked: Bool, nearest: String?, nearestKm: Double?) -> String? {
         if linked { return nearest }
         if let p = place?.trimmingCharacters(in: .whitespaces), !p.isEmpty {
