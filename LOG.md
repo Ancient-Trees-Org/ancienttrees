@@ -1,6 +1,11 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-16 night run (second attempt): Tōtara species page
+
+- **Added**: an intro for Tōtara (data/species/totara.json), the biggest species gap with a real subject: five New Zealand trees, from the Pouakani Tōtara (12.18 m round, 42.7 m tall) to Akaroa's, which the Department of Conservation says may be 2,000 years old. Written from our own five entries only. Preflight 0 problems. pagegaps still lists it, because it expects the slug `t-tara` and this one is `totara`; the site reads the slug from the file.
+- **Nothing to write**: no READY leads, no claims standing, own research paused. iOS scheduled failure was appfit's tag overlap, already fixed by a later commit.
+
 ## 2026-12-16 reader judge: a reader's photograph now leads the Ashcombe Sweet Chestnut (lon_048), the Commons lead held
 
 - **Changed**: a reader at Carshalton Park reported that the lead photo on the Ashcombe Sweet Chestnut (London, lon_048) showed a smaller tree on a road, not the Great Tree, and sent their own photograph through the app. Their photo is a massive burred veteran chestnut in open parkland, with a GPS fix about 60 m from the Great Tree's OSM point. Side by side, the two trunks do not match. The Commons photo ('Ashcombe Sweet Chestnut (3)') has no geotag, so we could not tell who was right. By the rule that the reader wins in that case, the Commons photo is held as possibly the wrong trunk and the reader's photograph now leads. The pin stays where it was: OSM and the Wikipedia list agree within 30 m. The reader's photo-live mail waits for the knock's flush. Report 1000210 contains their own words, so it was closed `holds` with no reply; the digest shows him those words.
