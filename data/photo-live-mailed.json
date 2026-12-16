@@ -4750,19 +4750,15 @@
    ]
   },
   "p_43a47f94358ae2463dce6b40": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-16",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "4a0d6fdd-4e35-44da-8fdc-383ccdb4b29c",
      "tree_id": "not_001",
-     "tree_name": "Norfolk Island Pine of the Villetta Ercole",
-     "city": "Noto",
-     "city_slug": "noto",
-     "display_name": null,
-     "live": "2026-12-16"
+     "mailed": "2026-12-16"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
