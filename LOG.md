@@ -75,6 +75,13 @@
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
 
+## 2026-12-16 session: iPhone 1.0.8 (build 52) submitted to Apple
+
+- **Submitted 15:42 on Hidde's "Ja, stuur in"**, WAITING_FOR_REVIEW. He uploaded the build himself. Set through the API and read back: build 52, What's new in nine locales (drafts/whats-new-1.0.8.md), the review note's build number, phased release on. After approval the seven days start by themselves.
+- **The opener photo was already off** in 1.0.8 (six panels, the map first), as on Google Play.
+- **Two upload warnings, neither blocks**: from April 2027 Apple takes only builds made with Xcode 27 or later (this Mac has 26.6); MapLibre.framework came without a dSYM, so a crash inside the map library itself is harder to read.
+- **Watch after approval**: how many signed-out readers on 1.0.6 get through the sign-in wall, crashes on build 52, freezes (HangWatch reports them from this build). The phased release can be paused.
+
 ## 2026-12-16 session: 1.0.8 build 52 made, in Hidde's Organizer
 
 - **Archived with release.py from 921d53390** on Hidde's "Ja, maak build 52"; not uploaded, that is his. Catalogue refreshed to 5,548 trees, build number 51 to 52, symbol map in data/crash-symbols. Signature checked.
