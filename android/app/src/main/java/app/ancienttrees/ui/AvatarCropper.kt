@@ -92,6 +92,7 @@ fun AvatarCropper(image: Bitmap, onCancel: () -> Unit, onChoose: (Bitmap) -> Uni
     var oy by remember { mutableFloatStateOf(0f) }
     val bitmap = remember(image) { image.asImageBitmap() }
     Dialog(onDismissRequest = onCancel, properties = DialogProperties(usePlatformDefaultWidth = false, decorFitsSystemWindows = false)) {
+        WindowBarIcons(dark = true)
         BoxWithConstraints(Modifier.fillMaxSize().background(Color.Black).testTag("avatar-cropper")) {
             val density = LocalDensity.current
             val widthPx = with(density) { maxWidth.toPx() }

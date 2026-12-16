@@ -48,6 +48,7 @@ import androidx.compose.ui.layout.onPlaced
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.ensureActive
 import kotlinx.coroutines.launch
 
 /** Slide the sheet down, then run what closes it. */
@@ -159,12 +160,19 @@ fun AppSheet(
     LaunchedEffect(presence?.visible) {
         if (presence != null && !presence.visible) {
             hidByOwner = true
-            try {
-                sheetState.hide()
-            } catch (e: kotlinx.coroutines.CancellationException) {
-                throw e
-            } catch (_: Exception) {
-                // Refused to move: it goes anyway.
+            // A SECOND TAP BESIDE THE SHEET INTERRUPTS THIS SLIDE (the sheet's own hide
+            // takes over), which arrives here as a cancellation too. Rethrown, the sheet
+            // was never let go: an invisible window over the app that took every tap and
+            // Back (the user walk on 16, 2026-12-16). Only our own end stops us.
+            for (attempt in 1..3) {
+                try {
+                    sheetState.hide()
+                } catch (_: kotlinx.coroutines.CancellationException) {
+                    kotlin.coroutines.coroutineContext.ensureActive()
+                } catch (_: Exception) {
+                    // Refused to move: it goes anyway.
+                }
+                if (!sheetState.isVisible) break
             }
             presence.gone()
         } else if (hidByOwner) {
@@ -215,6 +223,7 @@ fun AppSheet(
         // clear and stood over the gesture bar.
         contentWindowInsets = { androidx.compose.material3.BottomSheetDefaults.windowInsets },
     ) {
+        WindowBarIcons()
         // A sheet opened from inside this one has its own owner.
         // The handle row, where Material's slot stood. A full sheet marks its top
         // for scripts/android_spacing.py, which holds it and the navigation row

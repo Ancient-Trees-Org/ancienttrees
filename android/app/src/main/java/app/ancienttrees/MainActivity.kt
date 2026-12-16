@@ -45,6 +45,7 @@ import androidx.compose.ui.unit.sp
 import androidx.compose.ui.unit.dp
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.platform.testTag
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.windowInsetsPadding
@@ -1623,6 +1624,9 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                 modifier = Modifier
                     .fillMaxSize()
                     .background(app.ancienttrees.ui.Brand.colors.ground)
+                    // A page restored under it (Settings, after Android ended the app) is
+                    // already there: a touch on this screen is not a touch on that one.
+                    .pointerInput(Unit) { awaitPointerEventScope { while (true) awaitPointerEvent().changes.forEach { it.consume() } } }
                     .testTag("launch-loading"),
             ) {
                 app.ancienttrees.ui.SpeciesMark("Pedunculate Oak", app.ancienttrees.ui.Brand.colors.moss, Modifier.size(54.dp))

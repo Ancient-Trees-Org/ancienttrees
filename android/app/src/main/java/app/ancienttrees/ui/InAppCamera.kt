@@ -212,6 +212,7 @@ private fun CameraScreen(file: File, onDone: (Boolean) -> Unit) {
         onDismissRequest = { onDone(false) },
         properties = DialogProperties(usePlatformDefaultWidth = false, decorFitsSystemWindows = false),
     ) {
+        WindowBarIcons(dark = true) // the camera is black in either appearance
         Box(
             Modifier
                 .fillMaxSize()

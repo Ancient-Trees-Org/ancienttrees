@@ -106,6 +106,25 @@ fun systemBarIcons(window: android.view.Window, dark: Boolean) {
     }
 }
 
+/**
+ * The same for a window of its own, from inside it: a sheet and a dialog start with the
+ * PHONE's icons, so Dark in the app on a light phone had a black clock over every full
+ * sheet (the user walk on 16, 2026-12-16). Material's sheet sets its own on opening,
+ * so this is said again a beat later.
+ */
+@Composable
+fun WindowBarIcons(dark: Boolean = Brand.dark) {
+    val view = androidx.compose.ui.platform.LocalView.current
+    androidx.compose.runtime.LaunchedEffect(view, dark) {
+        val window = generateSequence(view.parent) { it.parent }
+            .firstNotNullOfOrNull { (it as? androidx.compose.ui.window.DialogWindowProvider)?.window }
+            ?: (view as? androidx.compose.ui.window.DialogWindowProvider)?.window ?: return@LaunchedEffect
+        systemBarIcons(window, dark)
+        kotlinx.coroutines.delay(50)
+        systemBarIcons(window, dark)
+    }
+}
+
 @Composable
 fun AncientTreesTheme(content: @Composable () -> Unit) {
     // The Appearance row in Settings (2026-11-26); System follows the phone.

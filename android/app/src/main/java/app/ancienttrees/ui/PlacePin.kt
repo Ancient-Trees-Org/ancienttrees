@@ -43,7 +43,6 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.layout.onGloballyPositioned
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.testTag
@@ -231,16 +230,7 @@ fun PlacePinWindow(onDismiss: () -> Unit, content: @Composable () -> Unit) {
     ) {
         // The window's own status bar: dark icons on our light ground, as the app's
         // (the dialog started with white ones, and the clock vanished on the bar).
-        val view = androidx.compose.ui.platform.LocalView.current
-        val light = Brand.colors.ground.luminance() > 0.5f
-        androidx.compose.runtime.SideEffect {
-            (view.parent as? androidx.compose.ui.window.DialogWindowProvider)?.window?.let { w ->
-                androidx.core.view.WindowCompat.getInsetsController(w, view).apply {
-                    isAppearanceLightStatusBars = light
-                    isAppearanceLightNavigationBars = light
-                }
-            }
-        }
+        WindowBarIcons()
         Box(Modifier.fillMaxSize().placePinTags()) { content() }
     }
 }
