@@ -121,6 +121,12 @@
     500
    ]
   },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/309594084/large.jpg": {
+   "base": "akr_002-the-big-t-tara-of-hinewai",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/abh_001-the-bildeiche-of-albertshausen.jpg": {
    "base": "abh_001-the-bildeiche-of-albertshausen",
    "widths": [
@@ -601,6 +607,18 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/0/01/George_V_Coronation_Tree%2C_Takapuna.jpg": {
    "base": "akl_003-george-v-coronation-tree",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/156187173/large.jpeg": {
+   "base": "akl_006-the-emily-place-p-hutukawa",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/180242984/large.jpg": {
+   "base": "akl_007-the-parnell-p-hutukawa",
    "widths": [
     500
    ]
@@ -1924,6 +1942,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/bfa_001-plane-of-westbury-garden.jpg": {
+   "base": "bfa_001-plane-of-westbury-garden",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/bfa_001-the-plane-of-westbury-garden-a039e7c5-x1.jpg": {
+   "base": "bfa_001-the-plane-of-westbury-garden-a039e7c5-x1",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/7/73/%C3%81rvore_isolada_em_Santa_Tecla.jpg": {
    "base": "brg_002-the-cork-oak-of-santa-tecla",
    "widths": [
@@ -2957,6 +2987,24 @@
     500
    ]
   },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/270639791/large.jpg": {
+   "base": "chc_007-the-duke-of-edinburgh-s-wellingtonia",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/270638145/large.jpg": {
+   "base": "chc_008-the-deodar-of-the-botanic-gardens",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/499816994/large.jpg": {
+   "base": "chc_009-the-blue-gum-of-cashmere-road",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/cmd_001-black-poplar-of-san-michele-di-piave.jpg": {
    "base": "cmd_001-black-poplar-of-san-michele-di-piave",
    "widths": [
@@ -3547,6 +3595,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/cop_064-pair-at-the-edge-of-the-wood.jpg": {
+   "base": "cop_064-pair-at-the-edge-of-the-wood",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/f/f8/Houston_campsite_oak.jpg": {
    "base": "cpl_001-houston-campsite-oak",
    "widths": [
@@ -3573,6 +3627,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/1/1f/Square_Kauri_trunk_2.jpg": {
    "base": "sqk_001-square-kauri",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/244308939/large.jpg": {
+   "base": "sqk_002-the-siamese-kauri",
    "widths": [
     500
    ]
@@ -4105,6 +4165,18 @@
   },
   "https://ancienttrees.app/photos/djy_001-the-temple-ginkgo-of-dujiangyan-6bb3d492-x2.jpg": {
    "base": "djy_001-the-temple-ginkgo-of-dujiangyan-6bb3d492-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/333919209/large.jpg": {
+   "base": "dnd_001-the-royal-oak-of-dunedin",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/2735334/large.jpg": {
+   "base": "dnd_002-the-tallest-tree-in-new-zealand",
    "widths": [
     500
    ]
@@ -4960,6 +5032,42 @@
     500,
     1000,
     1280
+   ]
+  },
+  "https://ancienttrees.app/photos/fwo_001-the-wise-old-oak-c0c8f97a.jpg": {
+   "base": "fwo_001-the-wise-old-oak-c0c8f97a",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/fwo_001-wise-old-oak.jpg": {
+   "base": "fwo_001-wise-old-oak",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/fwo_001-the-wise-old-oak-96f200ef.jpg": {
+   "base": "fwo_001-the-wise-old-oak-96f200ef",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/fwo_001-the-wise-old-oak-c70f0174.jpg": {
+   "base": "fwo_001-the-wise-old-oak-c70f0174",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/fwo_002-battle-of-franklin-osage-orange.jpg": {
+   "base": "fwo_002-battle-of-franklin-osage-orange",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/fwo_002-the-battle-of-franklin-osage-orange-30ddde6f-x1.jpg": {
+   "base": "fwo_002-the-battle-of-franklin-osage-orange-30ddde6f-x1",
+   "widths": [
+    500
    ]
   },
   "https://upload.wikimedia.org/wikipedia/commons/8/84/Baum_zwischen_Wilhelm-_und_Moltkestra%C3%9Fe_in_Freiburg_mit_Stahlskulptur_von_Peter_Zimmermann.jpg": {
@@ -5837,12 +5945,24 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/a/ac/Blue_Gum_tree_in_Havelock_North_Village_Green.jpg": {
+   "base": "hln_001-the-blue-gum-of-havelock-north",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/hed_001-the-riesenlinde-zu-heede-giant-lime-of-heede.jpg": {
    "base": "hed_001-the-riesenlinde-zu-heede-giant-lime-of-heede",
    "widths": [
     500,
     1000,
     1280
+   ]
+  },
+  "https://ancienttrees.app/photos/hms_001-poplar-of-borneostraat.jpg": {
+   "base": "hms_001-poplar-of-borneostraat",
+   "widths": [
+    500
    ]
   },
   "https://ancienttrees.app/photos/hei_001-the-molkenkur-linden-a9759d2d.jpg": {
@@ -6075,8 +6195,50 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/hkg_002-the-stone-wall-trees-of-forbes-street.jpg": {
+   "base": "hkg_002-the-stone-wall-trees-of-forbes-street",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/hkg_002-the-stone-wall-trees-of-forbes-street-66c75a89-x1.jpg": {
+   "base": "hkg_002-the-stone-wall-trees-of-forbes-street-66c75a89-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/hkg_002-the-stone-wall-trees-of-forbes-street-66c75a89-x2.jpg": {
+   "base": "hkg_002-the-stone-wall-trees-of-forbes-street-66c75a89-x2",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/e/e2/Kam_Tin_Tree_House.jpg": {
    "base": "hkg_003-the-kam-tin-tree-house",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/hkg_007-the-stonewall-fig-of-ka-wai-man-road.jpg": {
+   "base": "hkg_007-the-stonewall-fig-of-ka-wai-man-road",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/hkg_007-the-stonewall-fig-of-ka-wai-man-road-202f4482-x1.jpg": {
+   "base": "hkg_007-the-stonewall-fig-of-ka-wai-man-road-202f4482-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/hkg_007-the-stonewall-fig-of-ka-wai-man-road-202f4482-x2.jpg": {
+   "base": "hkg_007-the-stonewall-fig-of-ka-wai-man-road-202f4482-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/hkg_007-the-stonewall-fig-of-ka-wai-man-road-202f4482-x3.jpg": {
+   "base": "hkg_007-the-stonewall-fig-of-ka-wai-man-road-202f4482-x3",
    "widths": [
     500
    ]
@@ -6661,6 +6823,12 @@
     500
    ]
   },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/462591651/large.jpeg": {
+   "base": "krm_001-the-walking-tree",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/kas_001-the-leaf-seed-ginkgo-of-inada-gobo.jpg": {
    "base": "kas_001-the-leaf-seed-ginkgo-of-inada-gobo",
    "widths": [
@@ -6703,6 +6871,12 @@
     500
    ]
   },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/607120729/large.jpg": {
+   "base": "kti_002-the-tuahu-kauri",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/c/c9/Jurassic_Park_trees_of_Allerton_Gardens%2C_National_Tropical_Botanical_Gardens%2C_Kauai%2C_Hawaii.jpg": {
    "base": "kau_007-the-allerton-jurassic-park-figs",
    "widths": [
@@ -6723,6 +6897,12 @@
   },
   "https://ancienttrees.app/photos/krn_001-mariam-dearit.jpg": {
    "base": "krn_001-mariam-dearit",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/0/02/NZ.oldest.fruit.tree.JPG": {
+   "base": "kke_001-the-kerikeri-pear-tree",
    "widths": [
     500
    ]
@@ -7658,6 +7838,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/d/d4/%C3%81rvore_%28Metros%C3%ADdero%29_Jardim_Te%C3%B3filo_Braga_em_Lisboa.jpg": {
    "base": "lis_017-the-pohutukawa-of-the-jardim-da-parada",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/lis_019-the-date-palm-of-the-ninth-of-april-garden.jpg": {
+   "base": "lis_019-the-date-palm-of-the-ninth-of-april-garden",
    "widths": [
     500
    ]
@@ -9096,6 +9282,12 @@
     500
    ]
   },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/245231760/large.jpg": {
+   "base": "mmt_001-the-party-tree",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/2/2d/Ka%27ahumanu_Church_Behind_Tree.jpg": {
    "base": "mau_002-the-ka-ahumanu-church-monkeypod",
    "widths": [
@@ -9128,6 +9320,12 @@
   },
   "https://ancienttrees.app/photos/mcm_001-great-oak-of-mcminnville.jpg": {
    "base": "mcm_001-great-oak-of-mcminnville",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mcm_001-the-great-oak-of-mcminnville-60f9ae3d.jpg": {
+   "base": "mcm_001-the-great-oak-of-mcminnville-60f9ae3d",
    "widths": [
     500
    ]
@@ -9315,6 +9513,12 @@
   },
   "https://ancienttrees.app/photos/mel_021-furrowed-giant-of-curtain-square-c.jpg": {
    "base": "mel_021-furrowed-giant-of-curtain-square-c",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mel_021-the-furrowed-giant-of-curtain-square-cfad9d96.jpg": {
+   "base": "mel_021-the-furrowed-giant-of-curtain-square-cfad9d96",
    "widths": [
     500
    ]
@@ -9700,6 +9904,12 @@
   },
   "https://ancienttrees.app/photos/mum_002-the-rain-trees-of-govt-gate-road-e4e4d964-x2.jpg": {
    "base": "mum_002-the-rain-trees-of-govt-gate-road-e4e4d964-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mum_003-fig-with-the-painted-roots.jpg": {
+   "base": "mum_003-fig-with-the-painted-roots",
    "widths": [
     500
    ]
@@ -10678,6 +10888,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/orc_001-the-baobab-in-the-field-at-orchha-7bc25f53.jpg": {
+   "base": "orc_001-the-baobab-in-the-field-at-orchha-7bc25f53",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/orc_001-baobab-in-the-field-at-orchha.jpg": {
    "base": "orc_001-baobab-in-the-field-at-orchha",
    "widths": [
@@ -10878,6 +11094,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/2/25/Gaur%C4%97s_%C4%85%C5%BEuolas_2021.JPG": {
    "base": "pgm_005-gaur-oak",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/9/98/Pahi_Moreton_Bay_fig.jpg": {
+   "base": "phi_001-the-great-fig-of-pahi",
    "widths": [
     500
    ]
@@ -11303,6 +11525,12 @@
     500
    ]
   },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/315995468/large.jpeg": {
+   "base": "plf_001-the-big-tree-of-peel-forest",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/6/68/Peesten_Tanzlinde-20200823-RM-153802.jpg": {
    "base": "pee_001-tanzlinde-peesten",
    "widths": [
@@ -11443,6 +11671,12 @@
   },
   "https://ancienttrees.app/photos/per_013-park-street-fig.jpg": {
    "base": "per_013-park-street-fig",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/per_014-christmas-tree-of-rosebery-street.jpg": {
+   "base": "per_014-christmas-tree-of-rosebery-street",
    "widths": [
     500
    ]
@@ -11823,6 +12057,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/9/94/D%C4%85b_Dunin_005.jpg": {
    "base": "prz_001-d-b-dunin",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/4/44/Pouakani%2C_the_famous_giant_t%C5%8Dtara.jpg": {
+   "base": "pfp_001-the-pouakani-t-tara",
    "widths": [
     500
    ]
@@ -12248,6 +12488,12 @@
   },
   "https://ancienttrees.app/photos/ank_001-the-ankerwycke-yew-e843e619-x1.jpg": {
    "base": "ank_001-the-ankerwycke-yew-e843e619-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/466661647/large.jpeg": {
+   "base": "rsl_001-the-moreton-bay-fig-of-russell",
    "widths": [
     500
    ]
@@ -13753,6 +13999,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/tok_010-the-meoto-kusu-0bdbbad2.jpg": {
+   "base": "tok_010-the-meoto-kusu-0bdbbad2",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/4/40/Meiji_Jingu_005.jpg": {
    "base": "tok_010-the-meoto-kusu",
    "widths": [
@@ -14751,6 +15003,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/vfb_001-giant-chestnut-of-rib-n.jpg": {
+   "base": "vfb_001-giant-chestnut-of-rib-n",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/9/98/VU_liepa.JPG": {
    "base": "vln_003-the-linden-of-dauk-a-courtyard",
    "widths": [
@@ -14855,6 +15113,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/0/07/Four_Sisters_kauri_tree_trunks.jpg": {
+   "base": "wai_003-the-four-sisters",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/wfd_001-horse-chestnut-of-the-coach-and-horses.jpg": {
    "base": "wfd_001-horse-chestnut-of-the-coach-and-horses",
    "widths": [
@@ -14863,6 +15127,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/f/f6/Giant_Red_Tingle_Tree%2C_Valley_of_the_Giants_Walpole_Western_Australia_314.jpg": {
    "base": "wlp_001-the-giant-tingle-tree",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/c/ca/%22The_Tree%22_Lake_Wanaka._NZ_%2824202789152%29.jpg": {
+   "base": "wnk_001-that-w-naka-tree",
    "widths": [
     500
    ]
@@ -15119,6 +15389,96 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/wsm_002-copper-beech-of-high-path.jpg": {
+   "base": "wsm_002-copper-beech-of-high-path",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/wsm_002-copper-beech-of-high-path-x1.jpg": {
+   "base": "wsm_002-copper-beech-of-high-path-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/wsm_002-copper-beech-of-high-path-x2.jpg": {
+   "base": "wsm_002-copper-beech-of-high-path-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/wsm_002-copper-beech-of-high-path-x3.jpg": {
+   "base": "wsm_002-copper-beech-of-high-path-x3",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/wsm_003-hollow-oak-of-burchills-hill.jpg": {
+   "base": "wsm_003-hollow-oak-of-burchills-hill",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/wsm_003-hollow-oak-of-burchills-hill-x1.jpg": {
+   "base": "wsm_003-hollow-oak-of-burchills-hill-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/wsm_003-hollow-oak-of-burchills-hill-x2.jpg": {
+   "base": "wsm_003-hollow-oak-of-burchills-hill-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/wsm_003-hollow-oak-of-burchills-hill-x3.jpg": {
+   "base": "wsm_003-hollow-oak-of-burchills-hill-x3",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/wsm_004-lucombe-oak-of-linden-meadow.jpg": {
+   "base": "wsm_004-lucombe-oak-of-linden-meadow",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/wsm_004-lucombe-oak-of-linden-meadow-x1.jpg": {
+   "base": "wsm_004-lucombe-oak-of-linden-meadow-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/wsm_005-old-oak-of-the-basins.jpg": {
+   "base": "wsm_005-old-oak-of-the-basins",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/wsm_005-old-oak-of-the-basins-x1.jpg": {
+   "base": "wsm_005-old-oak-of-the-basins-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/wsm_005-old-oak-of-the-basins-x2.jpg": {
+   "base": "wsm_005-old-oak-of-the-basins-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/wsm_005-old-oak-of-the-basins-x3.jpg": {
+   "base": "wsm_005-old-oak-of-the-basins-x3",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/73708283/large.jpeg": {
+   "base": "wlg_001-the-bucket-tree",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/wes_001-the-tassilolinde.jpg": {
    "base": "wes_001-the-tassilolinde",
    "widths": [
@@ -15137,6 +15497,24 @@
   },
   "https://ancienttrees.app/photos/wsh_001-chartwell-sequoia.jpg": {
    "base": "wsh_001-chartwell-sequoia",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/wsh_001-the-chartwell-sequoia-250352cb.jpg": {
+   "base": "wsh_001-the-chartwell-sequoia-250352cb",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/wsh_001-the-chartwell-sequoia-af9cdf5a.jpg": {
+   "base": "wsh_001-the-chartwell-sequoia-af9cdf5a",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/wsh_001-the-chartwell-sequoia-2b546a34.jpg": {
+   "base": "wsh_001-the-chartwell-sequoia-2b546a34",
    "widths": [
     500
    ]
@@ -15365,6 +15743,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/f/f5/%EC%96%91%ED%8F%89_%EC%9A%A9%EB%AC%B8%EC%82%AC_%EC%9D%80%ED%96%89%EB%82%98%EB%AC%B4_%285%29.jpg": {
    "base": "ymp_001-the-ginkgo-tree-of-yongmunsa-temple",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/yrp_001-great-oak-of-fishpool-valley.jpg": {
+   "base": "yrp_001-great-oak-of-fishpool-valley",
    "widths": [
     500
    ]

@@ -11,6 +11,7 @@ Severities: **BLOCKER** (the site is wrong or broken; runs treat as rung 2),
 
 **Older entries live in the archive**, moved by `scripts/archive_logs.py`, nothing deleted:
 
+- [2026-12](archive/REVIEW-2026-12.md)
 - [2026-11](archive/REVIEW-2026-11.md)
 - [2026-10](archive/REVIEW-2026-10.md)
 - [2026-09](archive/REVIEW-2026-09.md)
@@ -18,7 +19,17 @@ Severities: **BLOCKER** (the site is wrong or broken; runs treat as rung 2),
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
-## 2026-12-15 compliance
+## 2026-12-16 compliance
+
+Nothing new. No open rows. Checked this week's changes: Cloudflare in front of the site and photos from Supabase storage (both named on the privacy page, dated 10 December 2026), the sign-in code and link changes (no new data), the description field in Edit tree (public text, same as notes), Translate under a note (phone-side on iPhone; the web link is a tap that opens Google Translate with the public note), the new mailed-photo permissions (real yeses quoted), no new tables. privacycheck.py passes.
+
+## 2026-12-16
+
+Wednesday, no Monday duties. Last 24 hours: New Zealand write pass (none publishable), 64 vendored photographs, walking routes, ambassador mail, then log and run-health commits; no site or app source changed. Read dunedin/royal-oak-of-dunedin.html, dunedin/tallest-tree-in-new-zealand.html and auckland/parnell-pohutukawa.html built: no em dashes, no banned words. Standing WARNs from 2026-12-15 (Miami baobabs "writer must not invent any", "every coordinate verified" in collections, Bryn Coed causal claim) were not re-grepped today; assume still present.
+- NOTE APP tree-nophoto.png (SE): the title names two trees ("The Caucasian Wingnut and Weeping Silver Lime of Waldeckpark") but the facts card shows one age, one girth and one species (Caucasian Wingnut), so the lime has no row and the numbers read as belonging to both; a person would wonder which tree the 4.67 m is. Look only (hard rule 2, no faked precision).
+- NOTE APP tree.png / tree-nophoto.png (SE): "Add a photo" appears twice on a photo-less tree (the card and the camera button in the bottom bar), and once more as a pill on a tree with a photo; a control with two homes on one screen. Look only.
+- NOTE APP signin-wall.png, signin.png, species.png, species-pick.png: no contradiction found.
+
 
 Nothing new. No open rows. Checked this week's changes: Cloudflare in front of the site and the AI-crawler block (privacy page names it, terms say the collection is ours), photos served from the Supabase bucket (named), the mail-consent box and Email switches (privacy page updated, off until the SQL is pasted), hearts and our answers on notes and on every feed post (Activity shows only public profile names; no new data), sign-in mail link to our own /auth (no new processor), mailer fixes (batch share, malformed address; no new recipients).
 
@@ -186,26 +197,4 @@ App half (iPhone SE: contribute, directions, early-adopter-sheet, early-adopter,
 - NOTE APP explore.png (Discover): the "Trending this month" rows run in two columns and the right-hand column is cut at the screen edge (ranks "4", "5", "6" half visible, photographs flush to the edge), so the list reads as clipped rather than as a second column; a session to judge.
 - NOTE APP early-adopter.png: the profile shows "0 followers 0 following" beside a flag but the test account carries both a "Paris ambassador" badge and photographs of Amsterdam; likely test data, no action.
 - contribute.png, directions.png and early-adopter-sheet.png read cleanly and agree with their screens.
-
-## 2026-12-01 compliance
-
-Nothing new. Open rows privacy-date-stale (page still says 10 November 2026) and privacy-mail-route-sentence stand, not repeated; since 11-24 all script mail goes through Resend, so the second row's sentence is closer to true and a session can close it. Checked this week's changes (people search, live Feed, Activity follows, trending, appearance): each shows only what a public profile already shows, signed-in only for people search, and the privacy page covers it.
-
-## 2026-12-01
-
-Web half: the last 24 hours were data and log commits (reader photographs at Steinway Street and Split, mail logs, run health) plus one iOS fix (heart count tap area) and App Store demo-name flags; no page template or copy changed. No em dashes in site/dist. The four WARNs of 2026-11-30 still stand in site/dist (grep today), replacements as in the 2026-11-21 entry:
-
-- WARN site/dist/miami/baobabs-of-collins-park.html, key-west/strangler-figs-of-the-key-west-cemetery.html "writer must not invent any" (public copy never narrates process).
-- WARN site/dist/explore.html "Each pin opens a tree with its age, its species, why it is worth the walk..." (twenty-fifth review).
-- WARN site/dist/contribute.html "verified against independent sources" (thirty-sixth review; false since 2026-10-12).
-- WARN site/dist/collections/ancient-oaks-of-europe.html and collections/europes-most-remarkable-yews.html "every coordinate verified" (hard rule 2).
-
-App half (iPhone SE: city, collect-away, collect-compare, collect-describe, collect-identify, collect-intro): looked at all six.
-
-- NOTE APP collect-away.png is pixel-identical to collect-intro.png (the "Add a tree" sheet over Amsterdam), so the screen named "away" is not being reached by the sweep; a session to check the sweep step, as with signin-email on 11-29.
-- NOTE APP collect-describe.png ("A tree in Amsterdam"): the top half is an empty white block where a photograph would sit, with Age, Girth and Species all "Add"; likely the sweep has no photo loaded, but a session to confirm a real photo fills that space.
-- NOTE APP collect-compare.png and collect-identify.png: "2.5 metres round" and "Nobody has established which lime it is, so tell us if you know" read as written by a person, fine; but the list row truncates the same text at "2.5..." mid-number, a session to judge.
-- NOTE APP city.png (Aachen): the Highlights card's text is cut by the tab bar ("Small-leaved Lime · 1,000 years" sits against it); likely the sweep's scroll state, not a fault.
-
----
 

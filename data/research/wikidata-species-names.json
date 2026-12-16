@@ -3475,6 +3475,66 @@
    "マガタマノキ"
   ]
  },
+ "Angophora": {
+  "de": [
+   "Angophora"
+  ],
+  "en": [
+   "Angophora"
+  ],
+  "es": [
+   "Angophora"
+  ],
+  "fr": [
+   "Angophora"
+  ],
+  "it": [
+   "Angophora"
+  ],
+  "ja": [
+   "アンゴフォラ属"
+  ],
+  "nl": [
+   "Angophora"
+  ],
+  "pt": [
+   "Angophora"
+  ]
+ },
+ "Angophora costata": {
+  "en": [
+   "Angophora costata",
+   "Sydney red gum",
+   "rusty gum",
+   "smooth-barked apple"
+  ],
+  "es": [
+   "Angophora costata",
+   "Angophora lanceolata",
+   "Angophora lanceolata var hispida",
+   "Angophora lanceolata var. hispida",
+   "Eucalyptus apocynifolia",
+   "Melaleuca costata",
+   "Metrosideros apocynifolia",
+   "Metrosideros costata",
+   "Metrosideros lanceolata"
+  ],
+  "de": [
+   "Angophora costata"
+  ],
+  "fr": [
+   "Angophora costata"
+  ],
+  "it": [
+   "Angophora costata"
+  ],
+  "nl": [
+   "Angophora costata"
+  ],
+  "pt": [
+   "Angophora costata"
+  ]
+ },
  "Annona": {
   "fr": [
    "Annona"
@@ -12982,6 +13042,39 @@
   ],
   "pt": [
    "Dacrycarpus"
+  ]
+ },
+ "Dacrycarpus dacrydioides": {
+  "en": [
+   "Dacrycarpus dacrydioides",
+   "White Pine",
+   "kahika"
+  ],
+  "de": [
+   "Dacrycarpus dacrydioides",
+   "Kahikatea",
+   "Neuseeländische Warzeneibe"
+  ],
+  "es": [
+   "Dacrycarpus dacrydioides",
+   "Kahikatea"
+  ],
+  "ja": [
+   "スイシスギマキ",
+   "ダクリカルプス・ダクリディオイデス",
+   "ポドカルプス・ダクリディオイデス"
+  ],
+  "nl": [
+   "Dacrycarpus dacrydioides"
+  ],
+  "pt": [
+   "Dacrycarpus dacrydioides"
+  ],
+  "fr": [
+   "Dacrycarpus dacrydioides"
+  ],
+  "it": [
+   "Dacrycarpus dacrydioides"
   ]
  },
  "Dacrycarpus imbricatus": {
@@ -24685,6 +24778,58 @@
    "Nothofagus cunninghamii"
   ]
  },
+ "Nuytsia": {
+  "es": [
+   "Nuytsia"
+  ],
+  "pt": [
+   "Nuytsia"
+  ],
+  "de": [
+   "Nuytsia"
+  ],
+  "en": [
+   "Nuytsia"
+  ],
+  "fr": [
+   "Nuytsia"
+  ],
+  "it": [
+   "Nuytsia"
+  ],
+  "ja": [
+   "オーストラリアン・クリスマスツリー"
+  ],
+  "nl": [
+   "Nuytsia"
+  ]
+ },
+ "Nuytsia floribunda": {
+  "en": [
+   "Christmas Tree",
+   "Christmas tree",
+   "Nuytsia floribunda"
+  ],
+  "it": [
+   "Nuytsia floribunda",
+   "albero di Natale"
+  ],
+  "de": [
+   "Nuytsia floribunda"
+  ],
+  "es": [
+   "Nuytsia"
+  ],
+  "fr": [
+   "Nuytsia floribunda"
+  ],
+  "nl": [
+   "Nuytsia floribunda"
+  ],
+  "pt": [
+   "Nuytsia"
+  ]
+ },
  "Nyssa": {
   "en": [
    "Nyssa",
@@ -30378,6 +30523,64 @@
   ],
   "pt": [
    "Prosopis velutina"
+  ]
+ },
+ "Prumnopitys": {
+  "de": [
+   "Prumnopitys"
+  ],
+  "en": [
+   "Prumnopitys"
+  ],
+  "es": [
+   "Prumnopitys"
+  ],
+  "fr": [
+   "Prumnopitys"
+  ],
+  "it": [
+   "Prumnopitys"
+  ],
+  "nl": [
+   "Prumnopitys"
+  ],
+  "pt": [
+   "Prumnopitys"
+  ]
+ },
+ "Prumnopitys taxifolia": {
+  "en": [
+   "Black Pine",
+   "Matai",
+   "Prumnopitys taxifolia",
+   "Taxus matai",
+   "black pine",
+   "mai",
+   "matai",
+   "matai tree"
+  ],
+  "de": [
+   "Mataī",
+   "Prumnopitys taxifolia"
+  ],
+  "es": [
+   "Matai",
+   "Prumnopitys taxifolia"
+  ],
+  "fr": [
+   "Prumnopitys taxifolia"
+  ],
+  "it": [
+   "Prumnopitys taxifolia"
+  ],
+  "ja": [
+   "ニュージーランドクロマツ"
+  ],
+  "nl": [
+   "Prumnopitys taxifolia"
+  ],
+  "pt": [
+   "Prumnopitys taxifolia"
   ]
  },
  "Prunus": {
@@ -41174,6 +41377,63 @@
   ]
  },
  "Villa di": {},
+ "Vitex": {
+  "en": [
+   "Chaste-tree",
+   "Vitex"
+  ],
+  "fr": [
+   "Vitex"
+  ],
+  "de": [
+   "Vitex"
+  ],
+  "es": [
+   "Vitex"
+  ],
+  "it": [
+   "Vitex"
+  ],
+  "ja": [
+   "ハマゴウ属"
+  ],
+  "nl": [
+   "Vitex"
+  ],
+  "pt": [
+   "Vitex"
+  ]
+ },
+ "Vitex lucens": {
+  "en": [
+   "Puriri",
+   "Pūriri",
+   "Vitex lucens"
+  ],
+  "es": [
+   "Ephialis pentaphylla",
+   "Puriri",
+   "Vitex glabrata",
+   "Vitex littoralis",
+   "Vitex lucens"
+  ],
+  "de": [
+   "Puriri",
+   "Vitex lucens"
+  ],
+  "fr": [
+   "Vitex lucens"
+  ],
+  "it": [
+   "Vitex lucens"
+  ],
+  "nl": [
+   "Vitex lucens"
+  ],
+  "pt": [
+   "Vitex lucens"
+  ]
+ },
  "Vitis": {
   "en": [
    "Vitis",

@@ -70,6 +70,9 @@ const RENAMED_CITY_SLUGS: [string, string][] = [
 // A tree that gets renamed keeps its old URL resolving.
 // Mirrors RENAMED_TREE_SLUGS, build_site.py:5276.
 const RENAMED_TREE_SLUGS: [string, string, string][] = [
+  // mcm_001 (2026-12-16): a reader named it; the historical marker and the
+  // Tennessee Urban Forestry Council's registry call it the Birthing Tree.
+  ["mcminnville", "great-oak-of-mcminnville", "mcm_001"],
   // wtn_006 (2026-12-09): the reader who added it named it for the Malvern
   // Retreat House; it stands in Malvern, not Willistown.
   ["willistown", "knobbly-chestnut-oak-of-willistown", "wtn_006"],

@@ -9775,6 +9775,27 @@
    "latin": "Cerasus x kabazakura"
   },
   {
+   "common": "Kahikatea",
+   "latin": "Dacrycarpus dacrydioides",
+   "names": {
+    "en": [
+     "White Pine",
+     "kahika"
+    ],
+    "de": [
+     "Neuseeländische Warzeneibe"
+    ],
+    "ja": [
+     "スイシスギマキ",
+     "ダクリカルプス・ダクリディオイデス",
+     "ポドカルプス・ダクリディオイデス"
+    ]
+   },
+   "shown": {
+    "de": "Neuseeländische Warzeneibe"
+   }
+  },
+  {
    "common": "Kansas Hawthorn",
    "latin": "Crataegus coccinioides"
   },
@@ -11002,6 +11023,21 @@
     "nl": "Mastiekboom",
     "de": "Mastixstrauch",
     "es": "Lentisco"
+   }
+  },
+  {
+   "common": "Mataī",
+   "latin": "Prumnopitys taxifolia",
+   "names": {
+    "en": [
+     "Black Pine",
+     "Taxus matai",
+     "mai",
+     "matai tree"
+    ],
+    "ja": [
+     "ニュージーランドクロマツ"
+    ]
    }
   },
   {
@@ -14110,6 +14146,15 @@
     "nl": "Pyrenese eik",
     "de": "Pyrenäen-Eiche",
     "fr": "Chêne tauzin"
+   }
+  },
+  {
+   "common": "Pūriri",
+   "latin": "Vitex lucens",
+   "names": {
+    "es": [
+     "Ephialis pentaphylla"
+    ]
    }
   },
   {
@@ -18770,6 +18815,31 @@
    }
   },
   {
+   "common": "Western Australian Christmas Tree",
+   "latin": "Nuytsia floribunda",
+   "names": {
+    "en": [
+     "Christmas Tree"
+    ],
+    "es": [
+     "Nuytsia"
+    ],
+    "it": [
+     "albero di Natale"
+    ],
+    "fr": [
+     "Nuytsia"
+    ],
+    "pt": [
+     "Nuytsia"
+    ]
+   },
+   "shown": {
+    "fr": "Nuytsia",
+    "pt": "Nuytsia"
+   }
+  },
+  {
    "common": "Western Red Cedar",
    "latin": "Thuja plicata",
    "names": {
@@ -20403,6 +20473,23 @@
    "common": "Black Calabash",
    "latin": "Amphitecna latifolia",
    "mapped": false
+  },
+  {
+   "common": "Sydney Red Gum / Smooth-barked Apple",
+   "latin": "Angophora costata",
+   "mapped": false,
+   "names": {
+    "en": [
+     "Sydney red gum",
+     "rusty gum",
+     "smooth-barked apple"
+    ],
+    "es": [
+     "Eucalyptus apocynifolia",
+     "Metrosideros apocynifolia",
+     "Metrosideros lanceolata"
+    ]
+   }
   },
   {
    "common": "POND-APPLE",
@@ -30367,6 +30454,19 @@
     "de": "Schneeball",
     "fr": "Viorne",
     "ja": "ガマズミ属"
+   }
+  },
+  {
+   "common": "Chaste-tree",
+   "latin": "Vitex",
+   "genus": true,
+   "names": {
+    "ja": [
+     "ハマゴウ属"
+    ]
+   },
+   "shown": {
+    "ja": "ハマゴウ属"
    }
   },
   {
