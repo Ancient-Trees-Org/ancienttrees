@@ -2038,7 +2038,8 @@
    "first_seen": "2026-12-15",
    "status": "open",
    "found_by": "reader",
-   "reader_line": "the number of trees shown for a place now stays the same each time you look"
+   "reader_line": "the number of trees shown for a place now stays the same each time you look",
+   "test": "ios WalkFindingsTests.testATreeThePhoneDoesNotHaveYetIsNotLinked (a published tree not yet in the phone's feed was placed by the nearest tree of ours at any distance, Perth for Toodyay; likely cause, symptom not reproduced on a device, so left open until the reader confirms)"
   },
   {
    "id": "ESC-2026-12-15-on-the-map-a-click-on-the-search-field-o",

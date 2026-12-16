@@ -17519,6 +17519,14 @@
       "tokens": 145079,
       "trees": 29,
       "note": "Measured. Opus, 30 stories (one held back as a lead), 18 place texts, titles in 7 languages, Waipoua correction."
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "write",
+      "target": "newlands-corner",
+      "tokens": 60000,
+      "trees": 1,
+      "note": "Estimated. Opus, the Newlands Corner yew (a reader's tip) with its place texts and titles; the Albert Park figs held, no source names one fig or its point."
     }
   ]
 }

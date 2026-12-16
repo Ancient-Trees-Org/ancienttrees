@@ -44,9 +44,16 @@ struct CollectedTile: View {
             // place), and a landscape frame filling a 3:4 tile is wider than
             // the tile before the clip, which read as off-screen (appfit).
             .overlay { picture.accessibilityHidden(true) }
-            .overlay(alignment: .bottomLeading) { tag.padding(6) }
+            // The tags are chrome on a tile a third of the screen wide: at the
+            // largest text size the city's three lines met the top-left pill
+            // by 18 pt (appfit, 2026-12-16, collection-tab-full). They stop
+            // growing at xxxLarge; the tile's own label still reads in full.
+            .overlay(alignment: .bottomLeading) { tag.padding(6).dynamicTypeSize(...DynamicTypeSize.xxxLarge) }
             .overlay(alignment: .topLeading) {
-                if approved { FirstFindPill().padding(6) } else if pending { PendingPill().padding(6) }
+                Group {
+                    if approved { FirstFindPill().padding(6) } else if pending { PendingPill().padding(6) }
+                }
+                .dynamicTypeSize(...DynamicTypeSize.xxxLarge)
             }
             .clipped()
             .contentShape(.rect)
