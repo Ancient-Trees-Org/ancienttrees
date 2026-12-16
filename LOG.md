@@ -1,6 +1,10 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-16 night run, second attempt: still nothing to do
+
+- **Did nothing useful.** No claims standing, 0 READY leads, own research paused, nothing to enrich. Rung 2 re-read: the Seasons-tile bug is already fixed on the website (PhotoFigure data-only); iPhone and Android still open and need a simulator, so left to a session. Open bugs, the iOS schedule failure and the maplibregl web error are unchanged.
+
 ## 2026-12-16 night run (19:50 UTC): nothing to do, said plainly
 
 - **Did nothing useful to the product.** prepare.py: own research is paused, 0 leads ready to write, nothing to enrich. Reader backlog: 0 unjudged, nothing over 24h.
