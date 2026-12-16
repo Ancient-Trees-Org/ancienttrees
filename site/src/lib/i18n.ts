@@ -342,6 +342,13 @@ export interface UIStrings {
   /** The fact-card row naming the official register a tree is listed in (lib/official-register.ts). */
   labelRegister: string;
   labelGirth: string;
+  labelHeight: string;
+  /** The collect button on the tree page, one word beside Save (the apps' tab word). */
+  collectShort: string;
+  /** The row to the place's or the country's own list, under the nearby trees. */
+  treesIn: (place: string) => string;
+  /** Opens the rest of the notes, after the first three. */
+  notesAll: (n: number) => string;
   labelAge: string;
   labelLocation: string;
   labelAccess: string;
@@ -924,6 +931,10 @@ const EN: UIStrings = {
   labelSpecies: "Species",
   labelRegister: "In the official register",
   labelGirth: "Girth",
+  labelHeight: "Height",
+  collectShort: "Collect",
+  treesIn: (p) => `Trees in ${p}`,
+  notesAll: (n) => `All ${n} notes`,
   labelAge: "Age estimate",
   labelLocation: "Location",
   labelAccess: "Access",
@@ -1427,6 +1438,10 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     labelSpecies: "Especie",
     labelRegister: "En el registro oficial",
     labelGirth: "Perímetro",
+    labelHeight: "Altura",
+    collectShort: "Coleccionar",
+    treesIn: (p) => `Árboles de ${p}`,
+    notesAll: (n) => `Las ${n} notas`,
     labelAge: "Edad estimada",
     labelLocation: "Ubicación",
     labelAccess: "Acceso",
@@ -1892,6 +1907,10 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     labelSpecies: "Specie",
     labelRegister: "Nel registro ufficiale",
     labelGirth: "Circonferenza",
+    labelHeight: "Altezza",
+    collectShort: "Colleziona",
+    treesIn: (p) => `Alberi di ${p}`,
+    notesAll: (n) => `Tutte le ${n} note`,
     labelAge: "Età stimata",
     labelLocation: "Posizione",
     labelAccess: "Accesso",
@@ -2357,6 +2376,10 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     labelSpecies: "Soort",
     labelRegister: "In het officiële register",
     labelGirth: "Omtrek",
+    labelHeight: "Hoogte",
+    collectShort: "Verzamelen",
+    treesIn: (p) => `Bomen in ${p}`,
+    notesAll: (n) => `Alle ${n} notities`,
     labelAge: "Geschatte leeftijd",
     labelLocation: "Locatie",
     labelAccess: "Toegang",
@@ -2822,6 +2845,10 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     labelSpecies: "Art",
     labelRegister: "Im amtlichen Register",
     labelGirth: "Umfang",
+    labelHeight: "Höhe",
+    collectShort: "Sammeln",
+    treesIn: (p) => `Bäume in ${p}`,
+    notesAll: (n) => `Alle ${n} Notizen`,
     labelAge: "Geschätztes Alter",
     labelLocation: "Standort",
     labelAccess: "Zugang",
@@ -3287,6 +3314,10 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     labelSpecies: "Espécie",
     labelRegister: "No registo oficial",
     labelGirth: "Perímetro",
+    labelHeight: "Altura",
+    collectShort: "Colecionar",
+    treesIn: (p) => `Árvores de ${p}`,
+    notesAll: (n) => `Todas as ${n} notas`,
     labelAge: "Idade estimada",
     labelLocation: "Localização",
     labelAccess: "Acesso",
@@ -3752,6 +3783,10 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     labelSpecies: "Espèce",
     labelRegister: "Au registre officiel",
     labelGirth: "Circonférence",
+    labelHeight: "Hauteur",
+    collectShort: "Collectionner",
+    treesIn: (p) => `Arbres de ${p}`,
+    notesAll: (n) => `Les ${n} notes`,
     labelAge: "Âge estimé",
     labelLocation: "Emplacement",
     labelAccess: "Accès",
@@ -4216,6 +4251,10 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     labelSpecies: "樹種",
     labelRegister: "公式登録",
     labelGirth: "幹回り",
+    labelHeight: "高さ",
+    collectShort: "集める",
+    treesIn: (p) => `${p}の木`,
+    notesAll: (n) => `${n}件のメモをすべて見る`,
     labelAge: "推定樹齢",
     labelLocation: "場所",
     labelAccess: "見学",

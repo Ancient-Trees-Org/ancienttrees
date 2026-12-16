@@ -15,7 +15,7 @@
 import type { UIStrings } from "./i18n";
 
 /** Phrases that say nothing a visitor can use on a card. */
-const NO_INFO = /^(age )?(undocumented|not |undated|unknown|uncertain|long-established|mature specimen|disputed)/i;
+export const NO_AGE = /^(age )?(undocumented|not |undated|unknown|uncertain|long-established|mature specimen|disputed)/i;
 const HEDGES = ["estimated ", "roughly ", "approximately ", "around ", "about ", "over ", "at least ", "likely "];
 
 /** The first clause of an age sentence: up to the first ";", "(" or a comma
@@ -61,6 +61,6 @@ export function ageShort(tree: any, U?: Pick<UIStrings, "ageYears">, lang = "en"
   // A clause with no number says nothing on a card ("planting date never
   // recorded" sat in Barcelona's list; Hidde, 2026-11-05): the age is a number
   // or it is left out, and the tree page keeps the sentence.
-  if (!t || NO_INFO.test(t) || t.length > 24 || !/\d/.test(t)) return null;
+  if (!t || NO_AGE.test(t) || t.length > 24 || !/\d/.test(t)) return null;
   return t;
 }

@@ -81,11 +81,14 @@ interface Props {
    *  the same row in the submissions table, opened from a flag instead of a
    *  line of text. Its panel drops down under the flag. */
   part?: "vote" | "report" | "flag";
+  /** The sighting a reader's own tree came from: its owner's "Edit tree",
+   *  first in the menu, hidden until edit-tree-js.ts knows they are here. */
+  ownSid?: string | null;
   /** The page's language. Defaults to English, so every existing call site
    * keeps the words it already had. */
   lang?: string;
 }
-const { treeId, city, treeName, compact = false, part, lang = "en" } = Astro.props;
+const { treeId, city, treeName, compact = false, part, lang = "en", ownSid = null } = Astro.props;
 const U = ui(lang);
 const REASONS = [
   { reason: "dead or gone", label: U.worthDead, q: U.worthDeadQ, ph: U.worthDeadPh },
@@ -129,8 +132,8 @@ const thumbs = icon("thumbs-up", "bold", "thumb th-off") + icon("thumbs-up", "fi
         <span class="worthit-n" hidden></span>
       </button>
     )}
-    {showReport && isFlag && <button type="button" class="worthit-report tree-flag" aria-expanded="false" aria-label={U.worthReport} title={U.worthReport}><Fragment set:html={icon("flag")} /></button>}
-    {showReport && !isFlag && <button type="button" class="worthit-report" aria-expanded="false">{U.worthReport}</button>}
+    {showReport && isFlag && <button type="button" class="worthit-report tree-flag" aria-expanded="false" aria-label={U.etMore} title={U.etMore}><Fragment set:html={icon("dots-three", "bold")} /></button>}
+    {showReport && !isFlag && <button type="button" class="worthit-report worthit-line" aria-expanded="false"><Fragment set:html={icon("flag")} /><span>{U.worthReport}</span><Fragment set:html={icon("caret-right", "bold", "ic worthit-go")} /></button>}
   </div>
   {showReport && (
     <Fragment>
@@ -138,6 +141,7 @@ const thumbs = icon("thumbs-up", "bold", "thumb th-off") + icon("thumbs-up", "fi
         {/* SUGGEST AN EDIT first (Hidde, 2026-11-30: "Oké, bouw dit"; the
             Google Maps, komoot and AllTrails word). Not a report chip: it
             opens the edit form (EditTreeSheet.astro, edit-tree-js.ts). */}
+        {isFlag && ownSid && <span class="et-owner" hidden><button type="button" class="et-menu-edit" data-sid={ownSid}><Fragment set:html={icon("pencil-simple", "bold")} />{U.etEdit}</button></span>}
         {isFlag && <button type="button" class="et-suggest">{U.etSuggest}</button>}
         <span class="worthit-q">{U.worthWhatsWrong}</span>
         {/* data-reason stays ENGLISH in every language on purpose: it is the

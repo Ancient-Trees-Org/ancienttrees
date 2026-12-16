@@ -591,6 +591,8 @@ export const EDIT_TREE_JS = `
     }
     var m2 = t.closest('.et-menu');
     if (m2) m2.hidden = true;
+    var w2 = t.closest('.worthit-why');
+    if (w2) w2.hidden = true;
     var sid = t.dataset.sid;
     var opts = {};
     if (window.atOwnTreeOpts && t.closest('.own-tree')) {

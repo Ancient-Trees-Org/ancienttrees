@@ -64,21 +64,21 @@ interface Props {
   story: string;
   access: string;
   transport: string;
-  ageLabel: string;
-  ageValue: string;
-  girth?: string | null;
-  girthLabel: string;
+  /** What is known, in order: age, girth, height (lib/tree-facts.ts). */
+  facts: { label: string; value: string }[];
   recognise?: string | null;
   address?: string | null;
-  /** The district, last in the breadcrumb and plain text: there is no page
-   * for it, so it must not look like a link (lib/place-line.ts placeDistrict). */
+  /** The district, under the address and plain text: there is no page for it,
+   * so it must not look like a link (lib/place-line.ts placeDistrict). */
   district?: string | null;
-  /** First in the breadcrumb, a link when the country has a page. Null on the
-   * translated pages, which have no country pages. */
+  /** After the city under the name, a link when the country has a page. Absent
+   * on the translated pages, which have no country pages. */
   country?: string | null;
   countryUrl?: string | null;
   cityName: string;
   cityUrl: string;
+  /** False for a one-tree place: its name is text, not a link. */
+  cityHasPage: boolean;
   crumbs: [string, string | null][];
   canonical: string;
   shots: any[];
@@ -86,12 +86,13 @@ interface Props {
   /** The nearest trees of the same place, nearest first, for the borrowed
    * note under an empty notes block (tree-notes-js.ts). */
   nearNotes?: { id: string; name: string; url: string }[];
-  /** The park this tree stands in, when we publish a page about it: the one
-   * link under the title since 2026-10-24 (CONVENTIONS.md, "Under the title:
-   * the last step"). */
+  /** The park this tree stands in, when we publish a page about it: a link
+   * under the address. */
   parkName?: string | null;
   parkUrl?: string | null;
-  chips: { href: string; label: string; icon: string }[];
+  /** "Trees in Rome", "Trees in Italy", under the nearby trees: only lists
+   * that hold more than this tree. */
+  more: { href: string; label: string }[];
   seasonHtml?: string;
 }
 const p = Astro.props as Props;
@@ -176,6 +177,7 @@ const nearNotesJson = JSON.stringify((p.nearNotes ?? []).slice(0, 12));
 // Each tile's index is the photograph's place in PhotoFigure's set, so a tap
 // opens the viewer at that picture. The page decides "now" in the browser
 // (the script at the foot), so a build from last week never names the wrong one.
+const facts = p.facts;
 const seasonal = !noPhoto && isSeasonal(tree, loc.latitude);
 const seasonTiles = seasonal ? SEASONS.map((key) => {
   const idx = p.shots.map((s, i) => (s?.url && seasonOfShot(s, loc.latitude!, colourMonths(tree)) === key ? i : -1)).filter((i) => i >= 0);
@@ -188,34 +190,21 @@ const leadSeason = seasonal ? seasonOfShot(photo, loc.latitude!, colourMonths(tr
 // "Stories"): the line that says AI wrote them would be false there.
 const OWN_WORDS = new Set(["tdy_001"]);
 ---
-<main class:list={["content-page", "td-page", { "td-tall": tall, "td-nophoto-page": noPhoto }]}
+<main class:list={["content-page", "td-page", "tree-page", { "td-tall": tall, "td-nophoto-page": noPhoto, "has-seasons": seasonal }]}
   style={tall ? `--td-ar:${tallAr.toFixed(4)}` : undefined}>
-  {/* WHERE YOU ARE, a thin row, and nothing else (Hidde, 2026-09-24: the
-      white bar holding share "is logical in the app because of the back
-      button, not on the web"). AllTrails' trail page on mobile web, read the
-      same day: breadcrumbs under the header, then the photograph carrying its
-      actions as round buttons in its top-right corner. */}
+  {/* WHERE YOU ARE, a thin row (AllTrails' trail page on mobile web). */}
   <div class="td-top"><Breadcrumbs items={visibleCrumbs} /></div>
 
-  {/* THE PICTURE, full bleed, and the map in its corner (TreeDetail.swift
-      `hero`, MapInset.swift: 72 points, radius 10, a 2 point white rim). The
-      #map element is moved into the side card on a desktop by
-      tree-page-js.ts, so there is only ever one map on the page. */}
+  {/* THE PICTURE. Nothing but the photograph, the one control that asks for
+      another, and on a phone the map in its corner. #map is moved to
+      .td-side-map on a desktop by tree-page-js.ts, so the page never runs
+      two maps. */}
   <div class="td-hero">
     {photo && photo.url ? (
-      <PhotoFigure photo={photo} photos={p.shots} alt={p.name} lang={p.lang} variant="hero" addSlide
-        widths={[700, 1100, 1600]} sizes="(max-width: 900px) 100vw, 720px">
-        {/* ADD A PHOTO WHERE THE PHOTOGRAPHS ARE (Hidde, 2026-10-25: "it should
-            be somewhere where the photo already is ... you need to see that
-            multiple photos are possible"). Google Maps, read that day: a tonal
-            "+ Add photos & videos" pill directly under the photographs. Ours
-            sits on the photograph's own footer line, opposite the credit, so it
-            adds no row ("integrate the button better"); on a phone the last
-            swipe card asks too ("the grey swipe card was fine"), and the
-            footer pill steps aside while that card shows. The one AddPhoto on
-            the page; the card's button presses it. CONVENTIONS.md, "Add a photo
-            on a place that already has one". */}
-        <AddPhoto slot="caption-end" tonal treeId={tree.id} treeName={p.name} lat={loc.latitude!} lng={loc.longitude!} lang={p.lang} />
+      <PhotoFigure photo={photo} photos={p.shots} alt={p.name} lang={p.lang} variant="hero" addSlide creditOnly
+        widths={[700, 1100, 1600]} sizes={tall ? "(max-width: 900px) 100vw, 450px" : "(max-width: 900px) 100vw, 1020px"}>
+        {/* THE SWIPE CARD at the end of the photographs presses the one
+            AddPhoto on the page, the pill on the picture. */}
         <Fragment slot="add-slide">
           <span class="pa-ic" aria-hidden="true"><Fragment set:html={icon("camera", "regular")} /></span>
           <b>{U.photoAddTitle}</b>
@@ -224,17 +213,8 @@ const OWN_WORDS = new Set(["tdy_001"]);
         </Fragment>
         <Fragment slot="overlay">
           <a class="td-back" href={p.cityUrl} aria-label={U.goBack} title={U.goBack}><Fragment set:html={icon("arrow-left")} /></a>
-          <div class="td-tools">
-            <ShareButton url={p.canonical} title={p.name} label={U.share} copied={U.shareCopied} />
-            <WorthIt treeId={tree.id} city={p.cityName} treeName={p.name} part="flag" lang={p.lang} />
-            {etSeen && (
-              <div class="et-owner" hidden>
-                <button type="button" class="et-more tree-flag" aria-haspopup="menu" aria-expanded="false" aria-label={U.etMore} title={U.etMore}><Fragment set:html={icon("dots-three", "bold")} /></button>
-                <div class="et-menu" role="menu" hidden>
-                  <button type="button" role="menuitem" class="et-menu-edit" data-sid={etSeen.sid}><Fragment set:html={icon("pencil-simple", "bold")} />{U.etEdit}</button>
-                </div>
-              </div>
-            )}
+          <div class="td-addpill">
+            <AddPhoto tonal treeId={tree.id} treeName={p.name} lat={loc.latitude!} lng={loc.longitude!} lang={p.lang} />
           </div>
           <div class="td-inset"><div id="map" class="map td-map"></div></div>
           <button type="button" class="td-inset-hit" aria-label={U.showOnMap}></button>
@@ -246,34 +226,18 @@ const OWN_WORDS = new Set(["tdy_001"]);
       </PhotoFigure>
     ) : (
       <figure class="tree-noph tree-hero td-nophoto">
-        {/* NO PHOTOGRAPH: THE MAP IS THE PICTURE (Hidde, 2026-10-24, CONVENTIONS.md
-            "A tree page without a photograph: the map is the picture"). Google
-            Maps always opens a place on the map; AllTrails' preview map stands
-            alone when a trail has no photos; none of them draws an empty frame.
-            The one #map element fills the stage, non-interactive, the whole
-            stage a link to the city map on this tree; at its foot one card
-            carries the ask and the existing Add a photo control. No inset, no
-            swap button: the hero is the map. */}
+        {/* NO PHOTOGRAPH: THE MAP IS THE PICTURE (Hidde, 2026-10-24,
+            CONVENTIONS.md "A tree page without a photograph"). The ask sits on
+            it in one card, its button light green, so Save stays the one
+            green button (2026-12-16). */}
         <div class="photo-stage">
           <div class="td-inset"><div id="map" class="map td-map"></div></div>
           <a class="td-inset-hit" href={expandUrl} aria-label={U.openFullMap} title={U.openFullMap}></a>
           <a class="td-back" href={p.cityUrl} aria-label={U.goBack} title={U.goBack}><Fragment set:html={icon("arrow-left")} /></a>
-          <div class="td-tools">
-            <ShareButton url={p.canonical} title={p.name} label={U.share} copied={U.shareCopied} />
-            <WorthIt treeId={tree.id} city={p.cityName} treeName={p.name} part="flag" lang={p.lang} />
-            {etSeen && (
-              <div class="et-owner" hidden>
-                <button type="button" class="et-more tree-flag" aria-haspopup="menu" aria-expanded="false" aria-label={U.etMore} title={U.etMore}><Fragment set:html={icon("dots-three", "bold")} /></button>
-                <div class="et-menu" role="menu" hidden>
-                  <button type="button" role="menuitem" class="et-menu-edit" data-sid={etSeen.sid}><Fragment set:html={icon("pencil-simple", "bold")} />{U.etEdit}</button>
-                </div>
-              </div>
-            )}
-          </div>
           <div class="td-hero-ask">
             <div class="td-hero-ask-t"><b>{U.noPhotoYet}</b><span>{U.noPhotoAsk}</span></div>
             <div class="td-addphoto">
-              <AddPhoto treeId={tree.id} treeName={p.name} lat={loc.latitude!} lng={loc.longitude!} lang={p.lang} />
+              <AddPhoto tonal treeId={tree.id} treeName={p.name} lat={loc.latitude!} lng={loc.longitude!} lang={p.lang} />
             </div>
           </div>
         </div>
@@ -281,259 +245,231 @@ const OWN_WORDS = new Set(["tdy_001"]);
     )}
   </div>
 
-  <div class="td-grid">
-    <div class="td-body">
-      {/* ONE GROUP at 8: what this tree IS. */}
-      <div class="td-group">
-        <h1>{p.name}{(tree as any).label && <span class="tree-label">{(tree as any).label}</span>}</h1>
-        <div class="tree-place-row">
-          {/* THE LAST STEP ONLY (Hidde, 2026-10-24: "is de home portugal
-              lisbon crumble wel nodig als portugal en lisbon ook onder de
-              titel staan?"; CONVENTIONS.md "Under the title: the last step,
-              not the path again"). AllTrails, read on the Wayback copy of the
-              Muir Woods page: the crumb at the top carries the path, the line
-              under the title carries the direct holder as one link. The crumb
-              above stays (blueprint line 36). Here: the district, plain
-              because it has no page, the park as a link where a park page
-              exists, and the thumb. The 2026-10-08 country-city-district line
-              is superseded. Without a district the city stands in, so the
-              row never shows a lone thumb. */}
-          <p class="tree-place">
-            {districtShown && <span class="tree-place-district">{districtShown}</span>}
-            {!districtShown && !parkLink && <a href={p.cityUrl}>{p.cityName}</a>}
-            {districtShown && parkLink && <span class="tree-place-sep" aria-hidden="true">·</span>}
-            {parkLink && <a href={parkLink.url}>{parkLink.name}</a>}
-          </p>
-          <span class="tree-place-dot" aria-hidden="true">·</span>
-          <WorthIt treeId={tree.id} city={p.cityName} treeName={p.name} part="vote" lang={p.lang} />
-        </div>
-        {/* PENDING (SPEC.md): yours while your own row differs from what we
-            last took in; your suggestion while the judge has not closed it.
-            Hidden until the account answers (edit-tree-js.ts). */}
-        <div class="et-pending et-pending-own" hidden><b>{U.etPendingOwn}</b><span>{U.etPendingOwnSub}</span></div>
-        <div class="et-pending et-pending-suggest" hidden><b>{U.etPendingSuggest}</b><span>{U.etPendingSuggestSub}</span></div>
-        <div hidden data-et-tree data-tree={tree.id} data-name={p.name} data-city={p.cityName}
-          data-species={p.species || ""} data-age={(tree as any).age_estimate || ""}
-          data-girth={(tree as any).girth_cm || ""} data-lat={loc.latitude} data-lng={loc.longitude}
-          data-place={loc.address || ""} data-sid={etSeen?.sid || ""}
-          data-seen={etSeen ? JSON.stringify(etSeen.seen) : ""}></div>
-        <div class="tree-block">
-          <div class="tb-cols">
-            <div class="tb-col tb-age"><span>{p.ageLabel}</span><b>{p.ageValue}</b></div>
-            {p.girth ? (
-              <div class="tb-col tb-girth"><span>{p.girthLabel}</span><b>{p.girth}</b></div>
-            ) : (
-              <Fragment>
-                {p.speciesUrl ? (
-                  <a class="tb-col tb-species" href={p.speciesUrl}><span>{U.labelSpecies}</span><b><span class="tb-sp">{spCommon}{spLatin && <i class="tb-sp-latin" lang="la">{spLatin}</i>}</span><Fragment set:html={icon("caret-right", "bold", "ic fact-go")} /></b></a>
-                ) : (
-                  <div class="tb-col tb-species"><span>{U.labelSpecies}</span><b><span class="tb-sp">{spCommon}{spLatin && <i class="tb-sp-latin" lang="la">{spLatin}</i>}</span></b></div>
-                )}
-              </Fragment>
-            )}
-          </div>
-          {p.girth && p.speciesUrl && <a class="tb-row tb-species" href={p.speciesUrl}><span>{U.labelSpecies}</span><b><span class="tb-sp">{spCommon}{spLatin && <i class="tb-sp-latin" lang="la">{spLatin}</i>}</span><Fragment set:html={icon("caret-right", "bold", "ic fact-go")} /></b></a>}
-          {p.girth && !p.speciesUrl && <div class="tb-row tb-species"><span>{U.labelSpecies}</span><b><span class="tb-sp">{spCommon}{spLatin && <i class="tb-sp-latin" lang="la">{spLatin}</i>}</span></b></div>}
-          {isApprox && (
-            <p class="tb-loc tb-loc-approx">
-              <b>{U.locApprox}</b>{" "}
-              <button type="button" class="td-pin-open">{U.pinShowUs}</button>
-            </p>
-          )}
-          {tree.paid_entry && (
-            <p class="tb-ticket">
-              <Fragment set:html={icon("ticket", "fill", "ic tb-ticket-ic")} />
-              <span class="tb-ticket-txt"><b>{U.ticketNeeded}</b><span>{p.access}</span></span>
-            </p>
-          )}
-        </div>
-      </div>
+  {/* Share, save and the menu: on the photograph on a phone, beside the name
+      on a desktop. One row in the page, placed by the grid. The bookmark is
+      here and in the bar on purpose (Hidde, 2026-12-15). */}
+  <div class="td-tools">
+    <ShareButton url={p.canonical} title={p.name} label={U.share} copied={U.shareCopied} />
+    <SaveHeart treeId={tree.id} treeName={p.name} labelSave={U.cardSave} labelSaved={U.cardSaved} look="round" />
+    <WorthIt treeId={tree.id} city={p.cityName} treeName={p.name} part="flag" lang={p.lang} ownSid={etSeen?.sid ?? null} />
+  </div>
 
-      {seasonal && (
-        <section class="td-section td-seasons" data-south={loc.latitude! < 0 ? "1" : undefined}>
-          <h2>{U.seasonsHeading}<span class="td-seasons-n">{U.seasonsTally(seasonsFilled)}</span></h2>
-          <ol class="td-seasons-row">
-            {seasonTiles.map((s) => (
-              <li>
-                {s.count > 0 ? (
-                  <button type="button" class:list={["td-season", { on: s.key === leadSeason }]} data-open={s.index}
-                    aria-label={`${s.name}, ${U.photoNumber(s.index + 1, p.shots.length)}`}>
-                    <span class="td-season-tile">
-                      <img {...imgSrcset(p.shots[s.index].url, [250, 500], "(max-width: 900px) 25vw, 140px")} alt="" loading="lazy" />
-                      {s.count > 1 && <span class="td-season-count">{s.count}</span>}
-                    </span>
-                    <span class="td-season-l">{s.name}</span>
-                  </button>
-                ) : (
-                  <button type="button" class="td-season td-season-empty" data-press="addphoto-btn" data-season={s.key}
-                    aria-label={U.seasonAddAria(s.name)}>
-                    <span class="td-season-tile">
-                      <span class="td-season-plus"><Fragment set:html={icon("plus", "bold")} /></span>
-                      <span class="td-season-now"><Fragment set:html={icon("camera", "bold")} /><b>{U.seasonNow}</b></span>
-                    </span>
-                    <span class="td-season-l">{s.name}</span>
-                  </button>
-                )}
-              </li>
-            ))}
-          </ol>
-          {seasonsFilled === 4 && <p class="td-seasons-all"><Fragment set:html={icon("check", "bold")} />{U.seasonsAll}</p>}
-        </section>
-      )}
+  <div class="td-head">
+    <h1>{p.name}{(tree as any).label && <span class="tree-label">{(tree as any).label}</span>}</h1>
+    <div class="tree-place-row">
+      <p class="tree-place">
+        {p.cityHasPage ? <a href={p.cityUrl}>{p.cityName}</a> : <span>{p.cityName}</span>}{p.country && p.country !== p.cityName && <Fragment>, {p.countryUrl ? <a href={p.countryUrl}>{p.country}</a> : <span>{p.country}</span>}</Fragment>}
+      </p>
+      <span class="tree-place-dot" aria-hidden="true">·</span>
+      <WorthIt treeId={tree.id} city={p.cityName} treeName={p.name} part="vote" lang={p.lang} />
+    </div>
+    {/* PENDING (SPEC.md): yours while your own row differs from what we
+        last took in; your suggestion while the judge has not closed it.
+        Hidden until the account answers (edit-tree-js.ts). */}
+    <div class="et-pending et-pending-own" hidden><b>{U.etPendingOwn}</b><span>{U.etPendingOwnSub}</span></div>
+    <div class="et-pending et-pending-suggest" hidden><b>{U.etPendingSuggest}</b><span>{U.etPendingSuggestSub}</span></div>
+    <div hidden data-et-tree data-tree={tree.id} data-name={p.name} data-city={p.cityName}
+      data-species={p.species || ""} data-age={(tree as any).age_estimate || ""}
+      data-girth={(tree as any).girth_cm || ""} data-lat={loc.latitude} data-lng={loc.longitude}
+      data-place={loc.address || ""} data-sid={etSeen?.sid || ""}
+      data-seen={etSeen ? JSON.stringify(etSeen.seen) : ""}></div>
+  </div>
 
-      {/* YOUR PHOTOGRAPHS OF THIS TREE, under the facts, as on the app's tree
-          page (TreeDetail.swift yourPhotos). The tree's own picture stays the
-          lead, yours is yours: CONVENTIONS.md, "Your own photograph of a place
-          somebody else maps". Filled by ADD_PHOTO_JS from the account; hidden
-          for anybody with none (Hidde, 2026-10-12: "i see the original photo
-          not the photo i had taken"). */}
-      <section class="td-yours" id="td-yours" hidden data-one={U.yourPhoto} data-many={U.yourPhotos} data-more={U.photoMore} data-deleted={U.photoDeleted} data-more-icon={icon("dots-three", "bold")}>
-        <h2 class="td-yours-h"></h2>
-        <div class="td-yours-row"></div>
+  <div class="td-body">
+    {/* THE FACTS: what is known, value over label; what is not known gets no
+        box (Hidde, 2026-12-15). */}
+    {facts.length > 0 && (
+      <dl class="td-facts">
+        {facts.map((f) => <div><dt>{f.label}</dt><dd>{f.value}</dd></div>)}
+      </dl>
+    )}
+    {p.speciesUrl ? (
+      <a class="td-species" href={p.speciesUrl}><span><b>{spCommon}</b>{spLatin && <i lang="la">{spLatin}</i>}</span><Fragment set:html={icon("caret-right", "bold")} /></a>
+    ) : (
+      <div class="td-species"><span><b>{spCommon}</b>{spLatin && <i lang="la">{spLatin}</i>}</span></div>
+    )}
+    {tree.paid_entry && (
+      <p class="tb-ticket">
+        <Fragment set:html={icon("ticket", "fill", "ic tb-ticket-ic")} />
+        <span class="tb-ticket-txt"><b>{U.ticketNeeded}</b><span>{p.access}</span></span>
+      </p>
+    )}
+
+    {/* THE STORY, collapsed to about six lines with Read more (Hidde,
+        2026-10-24, lifting his 09-27 wish for the full text: "look at the
+        page holistically"). AllTrails and Google Maps both truncate the
+        description and put the practical rows before the long text. The
+        inline script at the foot collapses only a story that is really
+        longer than the window, so a short one never gets a button. */}
+    <div class="td-story-wrap">
+      <div class="prose-block td-story"><p set:html={latinHtml(p.story)} /></div>
+      <button type="button" class="td-story-more" data-more={U.readMore} data-less={U.readLess} hidden>{U.readMore}</button>
+    </div>
+    {seasonal && (
+      <section class="td-section td-seasons" data-south={loc.latitude! < 0 ? "1" : undefined}>
+        <h2>{U.seasonsHeading}<span class="td-seasons-n">{U.seasonsTally(seasonsFilled)}</span></h2>
+        <ol class="td-seasons-row">
+          {seasonTiles.map((s) => (
+            <li>
+              {s.count > 0 ? (
+                <button type="button" class:list={["td-season", { on: s.key === leadSeason }]} data-open={s.index}
+                  aria-label={`${s.name}, ${U.photoNumber(s.index + 1, p.shots.length)}`}>
+                  <span class="td-season-tile">
+                    <img {...imgSrcset(p.shots[s.index].url, [250, 500], "(max-width: 900px) 25vw, 140px")} alt="" loading="lazy" />
+                    {s.count > 1 && <span class="td-season-count">{s.count}</span>}
+                  </span>
+                  <span class="td-season-l">{s.name}</span>
+                </button>
+              ) : (
+                <button type="button" class="td-season td-season-empty" data-press="addphoto-btn" data-season={s.key}
+                  aria-label={U.seasonAddAria(s.name)}>
+                  <span class="td-season-tile">
+                    <span class="td-season-plus"><Fragment set:html={icon("plus", "bold")} /></span>
+                    <span class="td-season-now"><Fragment set:html={icon("camera", "bold")} /><b>{U.seasonNow}</b></span>
+                  </span>
+                  <span class="td-season-l">{s.name}</span>
+                </button>
+              )}
+            </li>
+          ))}
+        </ol>
+        {seasonsFilled === 4 && <p class="td-seasons-all"><Fragment set:html={icon("check", "bold")} />{U.seasonsAll}</p>}
       </section>
+    )}
 
-      {/* THE STORY, collapsed to about six lines with Read more (Hidde,
-          2026-10-24, lifting his 09-27 wish for the full text: "look at the
-          page holistically"). AllTrails and Google Maps both truncate the
-          description and put the practical rows before the long text. The
-          inline script at the foot collapses only a story that is really
-          longer than the window, so a short one never gets a button. */}
-      <div class="td-story-wrap">
-        <div class="prose-block td-story"><p set:html={latinHtml(p.story)} /></div>
-        <button type="button" class="td-story-more" data-more={U.readMore} data-less={U.readLess} hidden>{U.readMore}</button>
-      </div>
+    {/* YOUR PHOTOGRAPHS OF THIS TREE, under the facts, as on the app's tree
+        page (TreeDetail.swift yourPhotos). The tree's own picture stays the
+        lead, yours is yours: CONVENTIONS.md, "Your own photograph of a place
+        somebody else maps". Filled by ADD_PHOTO_JS from the account; hidden
+        for anybody with none (Hidde, 2026-10-12: "i see the original photo
+        not the photo i had taken"). */}
+    <section class="td-yours" id="td-yours" hidden data-one={U.yourPhoto} data-many={U.yourPhotos} data-more={U.photoMore} data-deleted={U.photoDeleted} data-more-icon={icon("dots-three", "bold")}>
+      <h2 class="td-yours-h"></h2>
+      <div class="td-yours-row"></div>
+    </section>
 
-      {/* FROM PEOPLE WHO STOOD HERE (2026-10-24; CONVENTIONS.md "Notes from
-          visitors on a tree page"): komoot's Tips, AllTrails' reviews. One
-          note per person per tree, dated, live at once, no replies or likes.
-          Filled by TREE_NOTES_JS; what is rendered here is the empty state's
-          ghost example (Apple HIG: show what the content will look like),
-          replaced by the real notes, or by the nearest tree's real note when
-          this tree has none (Airbnb). One button, the guidance inside the
-          sheet (Hidde: "the text and button dont really work together").
-          Above Getting there since 16:09 the same day (Hidde: "onder getting
-          there te veel niet interessante info om zo hoog te staan, dus
-          omwisselen"). Notes only since 2026-10-25: the photo offer moved to
-          the photographs (Google Maps, read that day, has "Add photos" under
-          the photos and "Write a review" with the reviews, never together). */}
-      <section class="td-section td-notes" id="td-notes" data-tree={tree.id} data-near={nearNotesJson}
-        data-yours={U.noteYours} data-visitor={U.noteVisitor} data-none={U.notesNone} data-translate={U.noteTranslate} data-borrowed={U.notesBorrowed}
-        data-signin-first={U.noteSignIn} data-saving={U.noteSaving} data-failed={U.noteFailed} data-add={U.noteAdd}
-        data-save={U.noteSave} data-write={U.noteWrite} data-edit-mine={U.noteEditMine} data-shown-as={U.noteShownAs("{name}")} data-shown-anon={U.noteShownAnon}
-        data-leaf-icon={icon("leaf", "fill")}>
-        <h2>{U.notesHeading}</h2>
-        {/* THE NOTES ARE IN THE HTML SINCE 2026-11-27 (Hidde: "Ja, bouw 1 en
-            2"): before, only the script filled them, so every crawler read the
-            empty card. The build writes the notes from data/build/tree-notes.json
-            (lib/notes-built.ts) in the script's own markup; the script redraws
-            from Supabase on load. The empty card waits in a template, without
-            its button, for the day the last note goes. */}
-        {notesHere.length > 0 && (
-          <div class="td-notes-body">
-            <div class="td-notes-list">
-              {notesHere.map((n) => (
-                <div class="td-note">
-                  <div class="td-note-meta">
-                    <span class="td-note-who">
-                      {n.author_name
-                        ? <span class="td-avatar">{n.author_name.trim().charAt(0).toUpperCase()}</span>
-                        : <span class="td-avatar td-avatar-anon" aria-hidden="true"><Fragment set:html={icon("leaf", "fill")} /></span>}
-                      <b>{n.author_name || U.noteVisitor}</b>
-                    </span>
-                    {n.created_at && <time datetime={n.created_at.slice(0, 10)}>{noteDay(n.created_at, p.lang)}</time>}
-                  </div>
-                  <p>{n.body}</p>
+    {/* FROM PEOPLE WHO STOOD HERE (2026-10-24; CONVENTIONS.md "Notes from
+        visitors on a tree page"): komoot's Tips, AllTrails' reviews. One
+        note per person per tree, dated, live at once, no replies or likes.
+        Filled by TREE_NOTES_JS; what is rendered here is the empty state's
+        ghost example (Apple HIG: show what the content will look like),
+        replaced by the real notes, or by the nearest tree's real note when
+        this tree has none (Airbnb). One button, the guidance inside the
+        sheet (Hidde: "the text and button dont really work together").
+        Above Getting there since 16:09 the same day (Hidde: "onder getting
+        there te veel niet interessante info om zo hoog te staan, dus
+        omwisselen"). Notes only since 2026-10-25: the photo offer moved to
+        the photographs (Google Maps, read that day, has "Add photos" under
+        the photos and "Write a review" with the reviews, never together). */}
+    <section class="td-section td-notes" id="td-notes" data-tree={tree.id} data-near={nearNotesJson}
+      data-yours={U.noteYours} data-visitor={U.noteVisitor} data-none={U.notesNone} data-translate={U.noteTranslate} data-all={U.notesAll(987654).replace("987654", "{n}")} data-borrowed={U.notesBorrowed}
+      data-signin-first={U.noteSignIn} data-saving={U.noteSaving} data-failed={U.noteFailed} data-add={U.noteAdd}
+      data-save={U.noteSave} data-write={U.noteWrite} data-edit-mine={U.noteEditMine} data-shown-as={U.noteShownAs("{name}")} data-shown-anon={U.noteShownAnon}
+      data-go-icon={icon("caret-right", "bold")} data-leaf-icon={icon("leaf", "fill")}>
+      <h2>{U.notesHeading}</h2>
+      {/* THE NOTES ARE IN THE HTML SINCE 2026-11-27 (Hidde: "Ja, bouw 1 en
+          2"): before, only the script filled them, so every crawler read the
+          empty card. The build writes the notes from data/build/tree-notes.json
+          (lib/notes-built.ts) in the script's own markup; the script redraws
+          from Supabase on load. The empty card waits in a template, without
+          its button, for the day the last note goes. */}
+      {notesHere.length > 0 && (
+        <div class="td-notes-body">
+          <div class="td-notes-list">
+            {notesHere.map((n, i) => (
+              <div class:list={["td-note", { "td-note-later": i >= 3 }]}>
+                <div class="td-note-meta">
+                  <span class="td-note-who">
+                    {n.author_name
+                      ? <span class="td-avatar">{n.author_name.trim().charAt(0).toUpperCase()}</span>
+                      : <span class="td-avatar td-avatar-anon" aria-hidden="true"><Fragment set:html={icon("leaf", "fill")} /></span>}
+                    <b>{n.author_name || U.noteVisitor}</b>
+                  </span>
+                  {n.created_at && <time datetime={n.created_at.slice(0, 10)}>{noteDay(n.created_at, p.lang)}</time>}
                 </div>
-              ))}
-            </div>
-            <template class="td-notes-ghost">
-              <div class="td-notes-empty">
-                <span class="td-notes-empty-ic" aria-hidden="true"><Fragment set:html={icon("chat-text", "regular")} /></span>
-                <p class="td-notes-empty-t">{U.notesEmptyTitle}</p>
-                <p class="td-notes-empty-s">{U.notesEmptyAsk}</p>
-                <div class="td-notes-empty-act"></div>
+                <p>{n.body}</p>
               </div>
-            </template>
+            ))}
           </div>
-        )}
-        {notesHere.length > 0 && (
-          <div class="td-notes-btns">
+          {notesHere.length > 3 && <button type="button" class="td-notes-all">{U.notesAll(notesHere.length)}<Fragment set:html={icon("caret-right", "bold")} /></button>}
+          <template class="td-notes-ghost">
+            <div class="td-notes-empty">
+              <p class="td-notes-empty-s">{U.notesEmptyAsk}</p>
+              <div class="td-notes-empty-act"></div>
+            </div>
+          </template>
+        </div>
+      )}
+      {notesHere.length > 0 && (
+        <div class="td-notes-btns">
+          <button type="button" class="addphoto-btn quiet td-note-ask" id="td-note-ask"><Fragment set:html={icon("note-pencil", "regular")} /><span class="td-note-ask-l">{U.noteWrite}</span></button>
+        </div>
+      )}
+      {notesHere.length === 0 && (
+      <div class="td-notes-body">
+        {/* EMPTY: A GREY CARD WITH THE ASK INSIDE (Hidde, 2026-10-25: "you kind
+            of want a grey card like the cards are in app when you have not
+            bookmarked a tree yet"; "the button should be where the eventual
+            photo or note ends up"). The app's empty Want to visit row on
+            Brand.surfaceMuted; Airbnb's "New · 1 review" states the fact in
+            plain words, no made-up example. The words are his: "Did you visit
+            the tree? leave a note for the next visitor." TREE_NOTES_JS keeps
+            the button in this card while the tree has no notes, and moves it
+            under the list once it has. */}
+        <div class="td-notes-empty">
+          <p class="td-notes-empty-s">{U.notesEmptyAsk}</p>
+          <div class="td-notes-empty-act">
             <button type="button" class="addphoto-btn quiet td-note-ask" id="td-note-ask"><Fragment set:html={icon("note-pencil", "regular")} /><span class="td-note-ask-l">{U.noteWrite}</span></button>
           </div>
-        )}
-        {notesHere.length === 0 && (
-        <div class="td-notes-body">
-          {/* EMPTY: A GREY CARD WITH THE ASK INSIDE (Hidde, 2026-10-25: "you kind
-              of want a grey card like the cards are in app when you have not
-              bookmarked a tree yet"; "the button should be where the eventual
-              photo or note ends up"). The app's empty Want to visit row on
-              Brand.surfaceMuted; Airbnb's "New · 1 review" states the fact in
-              plain words, no made-up example. The words are his: "Did you visit
-              the tree? leave a note for the next visitor." TREE_NOTES_JS keeps
-              the button in this card while the tree has no notes, and moves it
-              under the list once it has. */}
-          <div class="td-notes-empty">
-            <span class="td-notes-empty-ic" aria-hidden="true"><Fragment set:html={icon("chat-text", "regular")} /></span>
-            <p class="td-notes-empty-t">{U.notesEmptyTitle}</p>
-            <p class="td-notes-empty-s">{U.notesEmptyAsk}</p>
-            <div class="td-notes-empty-act">
-              <button type="button" class="addphoto-btn quiet td-note-ask" id="td-note-ask"><Fragment set:html={icon("note-pencil", "regular")} /><span class="td-note-ask-l">{U.noteWrite}</span></button>
-            </div>
+        </div>
+      </div>
+      )}
+      {notesHere.length === 0 && <div class="td-notes-btns"></div>}
+    </section>
+  </div>
+
+  {/* GETTING THERE, with the small map above it on a desktop. The address and
+      its district, how to recognise it, access only when there is something to
+      meet (accessRow above), and Something's wrong as the last row. On a phone
+      Take me there stands here, because the bar there opens the app. */}
+  <aside class="td-side">
+    {!noPhoto && <div class="td-side-map"><a class="td-side-expand" href={expandUrl} aria-label={U.openFullMap} title={U.openFullMap}><Fragment set:html={icon("arrows-out-simple")} /></a></div>}
+    <section class="td-access td-section">
+      <h2>{U.gettingThere}</h2>
+      {(p.address || districtShown || parkLink) && (
+        <div class="td-line"><Fragment set:html={icon("map-pin")} />
+          <div>
+            {p.address && <span class="td-address">{p.address}</span>}
+            {(districtShown || parkLink) && (
+              <span class="td-district">{districtShown}{districtShown && parkLink && " · "}{parkLink && <a href={parkLink.url}>{parkLink.name}</a>}</span>
+            )}
+            {isApprox && <span class="td-district">{U.locApprox} <button type="button" class="td-pin-open">{U.pinShowUs}</button></span>}
           </div>
         </div>
-        )}
-        {notesHere.length === 0 && <div class="td-notes-btns"></div>}
-      </section>
-
-      {/* GETTING THERE: ONE BLOCK WITH A HEADING, as the app draws it (Hidde,
-          2026-10-24: "the app section of getting there looks better, should
-          we get that one in web as well?"). Four rows, icon left: the address,
-          how to recognise it (its own row since today), access only when there
-          is something to meet (accessRow above). A ticket stays high in the
-          facts card. No stop or walking time: nobody checked those lines, a
-          map app knows better (Hidde, 2026-11-09, after a Munich expert found
-          two of two wrong; v1.27). Take me there is the route. */}
-      {(p.address || p.recognise || accessRow) && (
-        <section class="td-access td-section">
-          <h2>{U.gettingThere}</h2>
-          {p.address && <p><Fragment set:html={icon("map-pin")} /><span class="td-address">{p.address}</span></p>}
-          {p.recognise && <p><Fragment set:html={icon("eye")} /><span class="which-one">{p.recognise}</span></p>}
-          {accessRow && <p><Fragment set:html={icon("person-simple-walk")} /><span class="td-clamp td-clamp-2" data-more={U.readMore}>{p.access}</span></p>}
-        </section>
       )}
-
-      {p.seasonHtml && <Fragment set:html={p.seasonHtml} />}
-
-      {/* The official register lives HERE, as the first source, and not in
-          the fact card (Hidde, 2026-10-08: "they should just be on the website
-          less prominent, they are just there for Google"). It sat in the card
-          beside age and species for two days; a designation is evidence, so
-          it goes with the evidence. Gone from the app entirely. */}
-      {(sources.length > 0 || register) && (
-        <section class="td-section tree-sources">
-          <h2>{U.sourcesHeading}</h2>
-          {!OWN_WORDS.has(tree.id) && <p>{U.sourcesLine}</p>}
-          <ul>
-            {register && <li class="tree-sources-register">{U.labelRegister}: {register.url ? <a href={register.url} target="_blank" rel="noopener">{register.name}</a> : <span>{register.name}</span>}</li>}
-            {sources.map((s) => (
-              <li>{s.href ? <a href={s.href} target="_blank" rel="noopener">{s.label}</a> : <span>{s.label}</span>}</li>
-            ))}
-          </ul>
-          <p class="tree-sources-how"><a href="/sources">{U.howWeCheck}</a></p>
-        </section>
+      {!(p.address || districtShown || parkLink) && isApprox && (
+        <div class="td-line"><Fragment set:html={icon("map-pin")} /><div>{U.locApprox} <button type="button" class="td-pin-open">{U.pinShowUs}</button></div></div>
       )}
-
+      {p.recognise && <div class="td-line"><Fragment set:html={icon("eye")} /><span class="which-one">{p.recognise}</span></div>}
+      {accessRow && <div class="td-line"><Fragment set:html={icon("person-simple-walk")} /><div><span class="td-clamp td-clamp-2" data-more={U.readMore}>{p.access}</span></div></div>}
+      <a class="dir-link td-go" href={google} target="_blank" rel="noopener"><Fragment set:html={icon("arrow-bend-up-right", "bold")} />{U.takeMeThere}</a>
       <WorthIt treeId={tree.id} city={p.cityName} treeName={p.name} part="report" lang={p.lang} />
+    </section>
+  </aside>
 
-      {p.nearby.length > 0 && (
-        <section class="td-section">
-          <h2>{U.nearbyTrees}</h2>
+  <div class="td-foot">
+    {p.seasonHtml && <Fragment set:html={p.seasonHtml} />}
+
+    {(p.nearby.length > 0 || p.more.length > 0) && (
+      <section class="td-section td-nearby">
+        {p.nearby.length > 0 && <h2>{U.nearbyTrees}</h2>}
+        {p.nearby.length > 0 && (
           <div class="td-near">
             {p.nearby.map((n) => (
               <a class="td-near-card" href={n.url}>
                 <span class="td-near-ph">
                   {n.photo
-                    ? <img {...imgSrcset(n.photo, [330, 500], "200px")} alt="" loading="lazy" />
+                    ? <img {...imgSrcset(n.photo, [330, 500], "(max-width: 900px) 160px, 240px")} alt="" loading="lazy" />
                     : <Fragment set:html={icon("tree")} />}
                 </span>
                 <b>{n.name}</b>
@@ -541,49 +477,44 @@ const OWN_WORDS = new Set(["tdy_001"]);
               </a>
             ))}
           </div>
-        </section>
-      )}
-
-      <section class="td-section discover-more">
-        <h2>{U.discoverMore}</h2>
-        <div class="dm-chips">
-          {p.chips.map((c) => (
-            <a class="dm-chip" href={c.href}><Fragment set:html={icon(c.icon)} />{c.label}</a>
-          ))}
-        </div>
+        )}
+        {p.more.length > 0 && (
+          <nav class="td-more-rows" aria-label={U.discoverMore}>
+            {p.more.map((c) => <a href={c.href}>{c.label}<Fragment set:html={icon("caret-right", "bold")} /></a>)}
+          </nav>
+        )}
       </section>
-    </div>
+    )}
 
-    {/* THE SIDE CARD on a desktop holds what the phone's pinned bar holds. */}
-    <aside class="td-side">
-      <div class="td-stick">
-        <a class="td-open" href={openUrl} rel="nofollow" data-ev="app-open"><Fragment set:html={icon("device-mobile")} />{U.openInApp}</a>
-        <div class="td-sec">
-          <a class="dir-link" href={google} target="_blank" rel="noopener"><Fragment set:html={icon("arrow-bend-up-right")} />{U.takeMeThere}</a>
-          <SaveHeart treeId={tree.id} treeName={p.name} labelSave={U.cardSave} labelSaved={U.cardSaved} />
-        </div>
-        <button type="button" class="seen-btn td-collect-wide" data-tree={tree.id} data-name={p.name}
-          data-l-seen={U.seenIt} data-l-done={U.seenItDone} aria-pressed="false">
-          <Fragment set:html={sealOff} /><Fragment set:html={sealOn} /><span class="seen-text">{U.seenIt}</span>
-        </button>
-        {/* The side map's way out to the whole map, as AllTrails and Airbnb
-            put an expand control in the corner of a detail page's map
-            (Hidde, 2026-10-05: "the map is not clickable"). The phone's
-            inset already carries the same link. */}
-        <div class="td-side-map"><a class="td-side-expand" href={expandUrl} aria-label={U.openFullMap} title={U.openFullMap}><Fragment set:html={icon("arrows-out-simple")} /></a></div>
-      </div>
-    </aside>
+    {/* The official register is the first source, not a fact (Hidde,
+        2026-10-08): a designation is evidence, so it goes with the evidence. */}
+    {(sources.length > 0 || register) && (
+      <section class="td-section tree-sources">
+        <h2>{U.sourcesHeading}</h2>
+        {!OWN_WORDS.has(tree.id) && <p>{U.sourcesLine}</p>}
+        <ul>
+          {register && <li class="tree-sources-register">{U.labelRegister}: {register.url ? <a href={register.url} target="_blank" rel="noopener">{register.name}</a> : <span>{register.name}</span>}</li>}
+          {sources.map((s) => (
+            <li>{s.href ? <a href={s.href} target="_blank" rel="noopener">{s.label}</a> : <span>{s.label}</span>}</li>
+          ))}
+        </ul>
+        <p class="tree-sources-how"><a href="/sources">{U.howWeCheck}</a></p>
+      </section>
+    )}
   </div>
 
-  {/* THE BAR (actionBar): the loud button, then two 52 point circles. */}
+  {/* THE BAR. A phone: Open in the app (green), Save, Collect. A desktop: the
+      apps' three, Save (green), Take me there, Collect, floating and staying
+      while the page scrolls; Open in the app leaves there because Download the
+      app stands in the header. */}
   <div class="td-bar" aria-label={U.actions}>
-    <a class="td-open" href={openUrl} rel="nofollow" data-ev="app-open"><Fragment set:html={icon("device-mobile")} />{U.openInApp}</a>
-    <a class="dir-link td-round" href={google} target="_blank" rel="noopener" aria-label={U.takeMeThere} title={U.takeMeThere}><Fragment set:html={icon("arrow-bend-up-right")} /></a>
-    <button type="button" class="seen-btn td-round" data-tree={tree.id} data-name={p.name}
-      data-l-seen={U.seenIt} data-l-done={U.seenItDone} aria-pressed="false" title={U.seenIt}>
-      <Fragment set:html={sealOff} /><Fragment set:html={sealOn} /><span class="seen-text sr-only">{U.seenIt}</span>
+    <a class="td-open td-act" href={openUrl} rel="nofollow" data-ev="app-open"><Fragment set:html={icon("device-mobile")} />{U.openInApp}</a>
+    <SaveHeart treeId={tree.id} treeName={p.name} labelSave={U.cardSave} labelSaved={U.cardSaved} />
+    <a class="dir-link td-act" href={google} target="_blank" rel="noopener"><Fragment set:html={icon("arrow-bend-up-right", "bold")} />{U.takeMeThere}</a>
+    <button type="button" class="seen-btn td-act" data-tree={tree.id} data-name={p.name}
+      data-l-seen={U.collectShort} data-l-done={U.seenItDone} aria-pressed="false">
+      <Fragment set:html={sealOff} /><Fragment set:html={sealOn} /><span class="seen-text">{U.collectShort}</span>
     </button>
-    <SaveHeart treeId={tree.id} treeName={p.name} labelSave={U.cardSave} labelSaved={U.cardSaved} look="round" />
   </div>
 
   {/* THE COLLECT SHEET (TreeDetail.swift collectChoice): three panes, one

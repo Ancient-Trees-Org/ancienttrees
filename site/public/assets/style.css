@@ -3172,10 +3172,6 @@ svg.ic { width: 1em; height: 1em; flex: 0 0 auto; fill: currentColor; }
    Download the app beside its own Open in the app. */
 
 main.content-page.td-page { padding-top: calc(var(--header-h) + 0.75rem); padding-bottom: 2.5rem; }
-/* Room under the footer for the pinned bar, on the body rather than the main,
-   so the space sits below the last thing on the page instead of above the footer. */
-@media (max-width: 899px) { body:has(.td-page) { padding-bottom: calc(76px + env(safe-area-inset-bottom)); } }
-
 /* The top row: where you are on the left, share and report on the right, as
    the app's toolbar sits above its picture. */
 .td-top { margin: 0 0 0.6rem; }
@@ -3300,60 +3296,11 @@ div.tb-register > b { color: var(--ink); }
 
 .td-section { margin-top: 2rem; }
 .td-section h2 { font-size: 18px; font-weight: 700; margin: 0 0 10px; }
-.td-near { display: flex; gap: 10px; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
-.td-near::-webkit-scrollbar { display: none; }
-.td-near-card { flex: 0 0 180px; display: block; text-decoration: none; color: var(--ink);
-  border: 1px solid rgba(0,0,0,0.10); border-radius: 12px; overflow: hidden; background: #fff; }
-.td-near-ph { display: flex; align-items: center; justify-content: center; height: 110px; background: var(--surface); }
-.td-near-ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.td-near-ph svg.ic { width: 34px; height: 34px; color: var(--ink-light); }
-.td-near-card b { display: block; padding: 8px 10px 0; font-size: 14px; line-height: 1.3; }
-.td-near-meta { display: block; padding: 2px 10px 10px; font-size: 13px; color: var(--ink-light); }
-.td-page .dm-chip { gap: 6px; font-size: 14.5px; }
-/* Discover more wraps onto as many lines as it needs rather than scrolling
-   sideways (Hidde, 2026-09-24: "niet een slider maar onder elkaar responsive
-   stapelen"). */
-.td-page .dm-chips { flex-wrap: wrap; overflow: visible; padding-bottom: 0; }
-.td-page .dm-chip { white-space: normal; max-width: 100%; line-height: 1.25; padding-top: 0.45rem; padding-bottom: 0.45rem; }
-/* "Something's wrong" is a line of underlined footnote text in the app
-   (WorthItView), not a pill. */
-.td-page .worthit:not(.worthit-flag):not(.worthit-inline) .worthit-report {
-  background: none; border: 0; box-shadow: none; padding: 0; min-height: 44px;
-  font-size: 13.5px; font-weight: 600; color: var(--ink-mid); text-decoration: underline;
-  text-underline-offset: 3px; cursor: pointer; }
-.td-page .dm-chip svg.ic { width: 14px; height: 14px; }
-
-/* The loud button and its two circles. */
-.td-open { display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-  height: 54px; border-radius: 12px; background: var(--moss); color: #fff; font-weight: 600;
-  font-size: 16px; text-decoration: none; padding: 0 1rem; }
-.td-open:hover { background: #3f5c23; color: #fff; }
-.td-open svg.ic { width: 21px; height: 21px; }
-.td-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; display: flex; gap: 10px;
-  padding: 10px var(--gutter) calc(10px + env(safe-area-inset-bottom)); background: #fff;
-  border-top: 1px solid rgba(0,0,0,0.08); }
-.td-bar .td-open { flex: 1 1 auto; min-width: 0; }
-/* One line beside three circles since the seal joined the bar (2026-10-10):
-   at 375 the label wrapped to two. */
-.td-bar .td-open { white-space: nowrap; overflow: hidden; padding-left: 12px; padding-right: 12px; gap: 8px; }
-.td-round, .td-bar .heart-btn { flex: 0 0 auto; width: 52px; height: 52px; border-radius: 50%;
-  border: 1px solid rgba(0,0,0,0.10); background: #fff; color: var(--moss); padding: 0;
-  display: inline-flex; align-items: center; justify-content: center; font-size: 24px; }
-.td-bar .heart-btn svg.heart { width: 24px; height: 24px; }
-.td-bar .heart-btn[aria-pressed="true"] { border-color: var(--moss); }
-.td-side { display: none; }
-
 /* THE SEAL (2026-10-10): the app's bar circle for collecting, empty until the
    tree is yours, then filled on a pale green circle as the bookmark fills. */
 .seen-btn .seal-on { display: none; }
 .seen-btn[aria-pressed="true"] .seal-off { display: none; }
 .seen-btn[aria-pressed="true"] .seal-on { display: inline-block; }
-/* margin-top 0: the card margin above pushed the seal 6px below its
-   neighbours in the phone bar (Hidde, 2026-10-12). */
-.td-bar .seen-btn { cursor: pointer; margin-top: 0; }
-.td-bar .seen-btn svg.ic { width: 24px; height: 24px; }
-.td-bar .seen-btn[aria-pressed="true"] { background: var(--moss-light); border-color: var(--moss); }
-.td-collect-wide { display: none; }
 /* Visible on every tree page since 2026-10-12 (Hidde: "that option should be there", "make it consistent"): the app has Add a photo on every tree's photograph too. */
 .td-addphoto-quiet .addphoto-note { margin-top: 0.4rem; }
 
@@ -3398,72 +3345,6 @@ div.tb-register > b { color: var(--ink); }
   .td-grid { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 48px; margin-top: 1.5rem; }
   .td-group { margin-top: 0; }
   .td-page h1 { font-size: 36px; }
-  .td-bar { display: none; }
-  .td-collect-wide { display: flex; width: 100%; height: 46px; margin-top: 10px; border-radius: 12px;
-    border: 1px solid rgba(0,0,0,0.12); background: #fff; color: var(--ink); font: inherit; font-size: 15px;
-    font-weight: 600; align-items: center; justify-content: center; gap: 8px; cursor: pointer; }
-  .td-collect-wide svg.ic { width: 19px; height: 19px; color: var(--moss); }
-  .td-collect-wide[aria-pressed="true"] { background: var(--moss-light); border-color: var(--moss); }
-  .td-side { display: block; }
-  .td-stick { position: sticky; top: calc(var(--header-h) + 1.25rem); }
-  .td-stick .td-open { width: 100%; }
-  .td-sec { display: flex; gap: 10px; margin-top: 10px; }
-  .td-sec > a, .td-sec > .heart-btn { flex: 1 1 0; height: 46px; border-radius: 12px; margin: 0;
-    border: 1px solid rgba(0,0,0,0.12); background: #fff; color: var(--ink); font-size: 15px; font-weight: 600;
-    display: inline-flex; align-items: center; justify-content: center; gap: 8px; text-decoration: none; padding: 0 0.75rem; }
-  .td-sec svg.ic { width: 19px; height: 19px; color: var(--moss); }
-  .td-sec .heart-btn::after { display: none; }
-  .td-side-map { position: relative; margin-top: 14px; height: 240px; border-radius: 14px; overflow: hidden;
-    border: 1px solid rgba(0,0,0,0.10); }
-  .td-side-map .td-map, .td-side-map .td-map.maplibregl-map { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
-  .td-side-expand { position: absolute; right: 10px; top: 10px; z-index: 4; display: inline-flex;
-    width: 44px; height: 44px; border-radius: 50%; align-items: center; justify-content: center;
-    background: rgba(255,255,255,0.92); color: var(--ink); box-shadow: 0 1px 4px rgba(0,0,0,0.15); }
-  .td-side-expand svg.ic { width: 20px; height: 20px; }
-  .td-near { display: grid; grid-template-columns: repeat(3, 1fr); overflow: visible; }
-  .td-near-card { flex: none; }
-
-  /* A PORTRAIT OR SQUARE LEAD (.td-tall, TreeDetail.astro; Hidde, 2026-10-13,
-     option A). The picture stands on the left at its own shape and stays in
-     view while you read; on the right, the name and facts, then the buttons and
-     map, then the rest of the page in its usual order. Wikipedia and Unsplash
-     show a tall picture whole beside the text. The column's width comes from
-     the stored shape (--td-ar), never from the credit line under it, so the
-     buttons on the picture stay on the picture. Landscape is untouched. */
-  main.td-page.td-tall { --td-h: min(600px, calc(100vh - var(--header-h) - 10rem));
-    display: grid; grid-template-columns: min(calc(var(--td-h) * var(--td-ar)), 46%) minmax(0, 1fr);
-    column-gap: 48px; align-items: start; }
-  .td-tall > .td-top { grid-column: 1 / -1; }
-  .td-tall > .td-hero { grid-column: 1; grid-row: 2; position: sticky; top: calc(var(--header-h) + 1.25rem); }
-  .td-tall > .td-grid { grid-column: 2; grid-row: 2; display: flex; flex-direction: column; gap: 0; margin-top: 0; }
-  /* The lead only (.photo-stage): the thumbnails under it keep their 72px square
-     (Hidde, 2026-10-14: this rule reached the strip and cut a thumbnail off). */
-  .td-tall .td-hero .tree-photo.tree-hero .photo-stage img { aspect-ratio: var(--td-ar); width: 100%; height: auto; object-fit: cover; }
-  .td-tall .td-body { display: contents; }
-  .td-tall .td-body > * { order: 3; }
-  .td-tall .td-body > .td-group { order: 1; }
-  .td-tall .td-side { order: 2; margin-top: 1.5rem; }
-  .td-tall .td-stick { position: static; }
-  /* Beside a tall photo the column is narrower, so the facts take one row and
-     the three quiet buttons take one row (Hidde, 2026-10-13: "species age girth
-     can use up one line the same as the multiple buttons"). Google Maps' place
-     panel: one row of actions under the name; Airbnb: the facts on one line. */
-  .td-tall .tree-block { display: flex; flex-wrap: wrap; }
-  .td-tall .tree-block > .tb-cols { flex: 2 1 0; min-width: 0; }
-  .td-tall .tree-block > .tb-row.tb-species { flex: 1 1 0; min-width: 0; border-top: 0;
-    border-left: 1px solid rgba(0,0,0,0.10); padding: 0.8rem 1rem 0.7rem; }
-  /* In this narrow third cell the Latin name beside the common one broke the
-     common name in two ("White / Willow Salix alba", 2026-11-20); here it takes
-     its own line under the name, and the chevron stays on the name's line. */
-  .td-tall .tree-block > .tb-row.tb-species > b { align-items: baseline; }
-  .td-tall .tree-block > .tb-row.tb-species .tb-sp-latin { display: block; margin: 1px 0 0; }
-  .td-tall .tree-block > .tb-loc, .td-tall .tree-block > .tb-ticket { flex: 1 0 100%; }
-  .td-tall .td-stick { display: flex; flex-wrap: wrap; gap: 10px; }
-  .td-tall .td-stick > .td-open, .td-tall .td-stick > .td-side-map { flex: 1 0 100%; }
-  .td-tall .td-sec { display: contents; }
-  .td-tall .td-sec > a, .td-tall .td-sec > .heart-btn, .td-tall .td-collect-wide {
-    flex: 1 1 auto; width: auto; margin: 0; white-space: nowrap; }
-  .td-tall .td-side-map { margin-top: 4px; }
 }
 .tree-sources-how { font-size: 13px; margin: 0.5rem 0 0; }
 .tree-sources-how a { color: var(--ink); }
@@ -4074,11 +3955,6 @@ body:has(form.hero-search) .nav-search, body:has(form.ex-search) .nav-search { d
 .td-hero-ask .addphoto-note { font-size: 12px; margin: 4px 0 0; max-width: 11rem; text-align: right; }
 .photo-stage.has-own .td-hero-ask { position: absolute; }
 .td-nophoto .photo-stage.has-own .td-inset, .td-nophoto .photo-stage.has-own .td-inset-hit { display: none; }
-@media (min-width: 900px) {
-  .td-page.td-nophoto-page .td-side-map { display: none; }
-  .td-hero .td-nophoto .photo-stage { aspect-ratio: 16 / 7; border-radius: 16px; overflow: hidden; }
-}
-
 /* Under the title: the district plain, the park a link, the thumb. */
 .td-page .tree-place a { color: var(--moss); }
 
@@ -4633,3 +4509,213 @@ button.fd-by { background: none; border: 0; font: inherit; color: inherit; curso
 .mg-row span { font-size: 13px; color: var(--ink-mid); }
 .mg-row:hover { background: var(--surface); }
 .mg-none { margin: 0 16px; font-size: 14px; color: var(--ink-mid); }
+
+/* THE TREE PAGE, 2026-12-16 (Hidde: "Ja, bouw de website"; CONVENTIONS.md
+   "The tree page: facts first, three buttons with words"). Scoped to
+   .tree-page, because /t (a reader's own tree) shares the td- parts above.
+   One set of blocks in one order, placed by a grid:
+     a phone          photograph, name, facts, story, notes, getting there
+     a wide picture   name, photograph across, then text left and map right
+     a tall picture   name, photograph left, everything else beside it
+     no picture       name, map across, then text left and getting there right */
+main.content-page.tree-page { display: grid; grid-template-columns: minmax(0, 1fr); align-items: start; }
+.tree-page > * { min-width: 0; }
+.tree-page > .td-top { grid-row: 1; }
+.tree-page > .td-hero { grid-row: 2; }
+.tree-page > .td-tools { grid-row: 2; position: relative; top: auto; right: auto; justify-self: end; margin: 10px 10px 0 0; z-index: 6; }
+.tree-page > .td-head { grid-row: 3; margin-top: 18px; }
+.tree-page > .td-body { grid-row: 4; }
+.tree-page > .td-side { grid-row: 5; }
+.tree-page > .td-foot { grid-row: 6; }
+@media (max-width: 760px) { .tree-page > .td-tools { margin-right: calc(10px - var(--gutter)); } }
+
+/* The three discs: share, bookmark, the menu. */
+.tree-page .td-tools .heart-btn { width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; justify-content: center;
+  background: rgba(255,255,255,0.92); box-shadow: 0 1px 6px rgba(26,32,18,0.18); color: var(--moss); }
+.tree-page .td-tools .heart-btn svg.heart { width: 21px; height: 21px; }
+.tree-page .td-tools .worthit-flag { position: relative; }
+.tree-page .worthit-flag .et-menu-edit { display: flex; align-items: center; gap: 8px; width: 100%; min-height: 40px; padding: 0.3rem 0.65rem;
+  border: 0; background: none; font: inherit; font-size: 15px; font-weight: 600; color: var(--ink); cursor: pointer; text-align: left; }
+.tree-page .worthit-flag .et-menu-edit svg { width: 18px; height: 18px; color: var(--moss); }
+.tree-page .worthit-flag .et-owner:not([hidden]) + .et-suggest { display: none; }
+
+/* On the photograph: Add a photo, bottom left, its status above it. */
+.td-addpill { position: absolute; left: 10px; bottom: 10px; z-index: 3; max-width: calc(100% - 110px); }
+.td-addpill .addphoto { display: flex; flex-direction: column-reverse; align-items: flex-start; gap: 8px; margin: 0; }
+.td-addpill .addphoto-btn.tonal { min-height: 40px; height: 40px; background: rgba(255,255,255,0.92); color: var(--ink);
+  box-shadow: 0 1px 6px rgba(26,32,18,0.18); position: relative; }
+.td-addpill .addphoto-btn.tonal::after { content: ""; position: absolute; inset: -2px 0; }
+.td-addpill .addphoto-note { margin: 0; padding: 8px 12px; border-radius: 12px; background: #fff; color: var(--ink);
+  box-shadow: 0 1px 6px rgba(26,32,18,0.18); max-width: 260px; }
+.td-addpill .addphoto-note:empty { display: none; }
+.td-show-map .td-addpill, .tree-photo.at-add .td-addpill { visibility: hidden; }
+.tree-page .td-hero figcaption { font-size: 12px; }
+
+/* The name, then where it is and the thumb. */
+.tree-page .td-head h1 { overflow-wrap: anywhere; }
+.tree-page .tree-place-row { margin-top: 2px; }
+.tree-page .tree-place a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.tree-page .tree-place { color: var(--ink); }
+.tree-page .worthit-inline .worthit-btn svg.thumb { width: 18px; height: 18px; }
+
+/* The facts, value over label, a hairline between. */
+.td-facts { display: flex; margin: 10px 0 0; }
+.td-facts > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; padding-right: 22px; min-width: 0; }
+.td-facts > div + div { border-left: 1px solid var(--cream-dark); padding-left: 20px; }
+.td-facts dt { font-size: 14px; color: var(--ink-mid); line-height: 1.4; }
+.td-facts dd { margin: 0; font-size: 20px; font-weight: 700; line-height: 1.25; color: var(--ink); }
+.td-species { display: flex; align-items: center; gap: 12px; margin-top: 16px; padding: 12px 0; min-height: 44px; box-sizing: border-box;
+  border-top: 1px solid var(--cream-dark); border-bottom: 1px solid var(--cream-dark); color: var(--ink); text-decoration: none; }
+.td-species > span { flex: 1; min-width: 0; }
+.td-species b { display: block; font-size: 18px; font-weight: 700; line-height: 1.25; }
+.td-species i { display: block; font-size: 14px; line-height: 1.4; color: var(--ink-mid); }
+.td-species svg.ic { width: 15px; height: 15px; color: var(--ink-light); }
+a.td-species:hover b { text-decoration: underline; }
+.tree-page .tb-ticket { margin: 0; padding: 12px 0; border: 0; border-bottom: 1px solid var(--cream-dark); background: none; }
+
+.tree-page .td-story-wrap { margin-top: 18px; }
+.tree-page .td-story-more { margin-top: 0; min-height: 44px; text-decoration: none; }
+
+/* Notes: cards with a hairline, your own on light green and first. */
+.tree-page .td-note { background: #fff; border: 1px solid var(--cream-dark); }
+.tree-page .td-note-mine { background: var(--moss-light); border-color: var(--moss-light); }
+.tree-page .td-note-later { display: none; }
+.td-notes-all { display: flex; align-items: center; gap: 5px; min-height: 44px; margin-top: 4px; padding: 0; border: 0; background: none;
+  font: inherit; font-size: 15px; font-weight: 600; color: var(--ink); cursor: pointer; }
+.td-notes-all svg.ic { width: 14px; height: 14px; }
+.td-notes-all + .td-notes-btns, .tree-page .td-notes-all ~ .td-notes-btns { margin-top: 2px; }
+.tree-page .td-notes-empty { display: flex; align-items: center; gap: 12px; padding: 14px 16px; }
+.tree-page .td-notes-empty-s { flex: 1; margin: 0; color: var(--ink); }
+.tree-page .td-notes-empty-act { flex: none; margin: 0; }
+
+/* Getting there: rows of one shape, Something's wrong the last. */
+.tree-page .td-access.td-section { display: block; }
+.td-line { display: flex; gap: 12px; padding: 6px 0; font-size: 15px; line-height: 1.42; color: var(--ink); }
+.td-line > svg.ic { width: 20px; height: 20px; margin-top: 1px; color: var(--moss); }
+.td-line > div, .td-line > span { min-width: 0; overflow-wrap: anywhere; }
+.td-line .td-district { display: block; font-size: 14px; color: var(--ink-mid); }
+.td-line .td-district a { color: var(--moss); }
+.td-line .td-pin-open { font-size: inherit; min-height: 32px; }
+.tree-page .td-access .which-one { display: block; margin: 0; color: var(--ink); }
+.tree-page .td-line .td-more { margin: 0; min-height: 32px; font-size: 14.5px; }
+.td-go { display: flex; align-items: center; justify-content: center; gap: 8px; height: 46px; margin: 10px 0 4px; border-radius: 23px;
+  border: 1px solid var(--cream-dark); background: #fff; color: var(--ink); font-size: 15px; font-weight: 600; text-decoration: none; }
+.td-go svg.ic { width: 18px; height: 18px; color: var(--moss); }
+.tree-page .td-access .worthit { display: block; margin: 8px 0 0; border-top: 1px solid var(--cream-dark); }
+.worthit-report.worthit-line { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 48px; padding: 0; border: 0; border-radius: 0;
+  background: none; font: inherit; font-size: 15px; color: var(--ink); text-align: left; cursor: pointer; }
+.worthit-report.worthit-line > span { flex: 1; }
+.worthit-report.worthit-line svg.ic { width: 20px; height: 20px; color: var(--moss); }
+.worthit-report.worthit-line svg.worthit-go { width: 14px; height: 14px; color: var(--ink-light); }
+.worthit-report.worthit-line[aria-expanded="true"] svg.worthit-go { transform: rotate(90deg); }
+.worthit-report.worthit-line:hover { color: var(--ink); }
+.worthit-report.worthit-line:hover > span { text-decoration: underline; }
+.tree-page .td-side-map { display: none; }
+
+/* Nearby trees, then the lists this tree is in. */
+.td-near { display: flex; gap: 12px; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px;
+  margin: 0 calc(-1 * var(--gutter)); padding-left: var(--gutter); padding-right: var(--gutter); }
+.td-near::-webkit-scrollbar { display: none; }
+.td-near-card { flex: 0 0 156px; min-width: 0; display: block; text-decoration: none; color: var(--ink); }
+.td-near-ph { display: flex; align-items: center; justify-content: center; height: 112px; border-radius: 12px; overflow: hidden; background: var(--surface); }
+.td-near-ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.td-near-ph svg.ic { width: 34px; height: 34px; color: var(--ink-light); }
+.td-near-card b { display: block; margin-top: 7px; font-size: 15px; line-height: 1.25; }
+.td-near-card:hover b { text-decoration: underline; }
+.td-near-meta { display: block; margin-top: 2px; font-size: 13px; line-height: 1.35; color: var(--ink-mid); }
+.td-more-rows { display: block; margin-top: 16px; border-top: 1px solid var(--cream-dark); }
+.td-more-rows a { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 50px;
+  border-bottom: 1px solid var(--cream-dark); color: var(--ink); font-size: 15.5px; font-weight: 600; text-decoration: none; }
+.td-more-rows a:hover { text-decoration: underline; }
+.td-more-rows svg.ic { width: 14px; height: 14px; color: var(--ink-light); }
+
+/* Sources, small and on as few lines as they need. */
+.tree-page .tree-sources { margin: 2rem 0 0; font-size: 13px; line-height: 1.55; color: var(--ink-mid); }
+.tree-page .tree-sources > p { margin: 0 0 4px; color: var(--ink-mid); }
+.tree-page .tree-sources ul { display: block; }
+.tree-page .tree-sources li { display: inline; padding: 0; border: 0; color: var(--ink-mid); }
+.tree-page .tree-sources li + li::before { content: " \00b7 "; }
+
+/* THE BAR: three buttons with words. It slides when the words do not fit. */
+.td-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none;
+  padding: 10px var(--gutter) calc(10px + env(safe-area-inset-bottom)); background: #fff; border-top: 1px solid rgba(0,0,0,0.08); }
+.td-bar::-webkit-scrollbar { display: none; }
+.td-bar > .td-act, .td-bar > .heart-btn { flex: 1 0 auto; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  height: 48px; margin: 0; padding: 0 12px; border-radius: 24px; border: 1px solid var(--cream-dark); background: #fff; color: var(--ink);
+  font-family: inherit; font-size: 15px; font-weight: 600; white-space: nowrap; text-decoration: none; cursor: pointer; box-sizing: border-box; }
+.td-bar > .td-act svg.ic, .td-bar > .heart-btn svg.heart { width: 18px; height: 18px; color: var(--moss); }
+.td-bar > .td-open { background: var(--moss); border-color: var(--moss); color: #fff; }
+.td-bar > .td-open svg.ic { color: #fff; }
+.td-bar > .td-open:hover { background: #3f5c23; }
+.td-bar > .heart-btn::after, .td-bar > .seen-btn::after { display: none; }
+.td-bar > .heart-btn[aria-pressed="true"], .td-bar > .seen-btn[aria-pressed="true"] { background: #e3ecd6; border-color: #e3ecd6; color: var(--moss); }
+.td-bar > .dir-link { display: none; }
+/* Room under the footer for the bar, on the body, so nothing on the page is
+   ever behind it. */
+body:has(.tree-page) { padding-bottom: calc(70px + env(safe-area-inset-bottom)); }
+
+@media (max-width: 899px) {
+  .td-hero .td-nophoto .photo-stage { aspect-ratio: 6 / 5; }
+}
+
+@media (min-width: 900px) {
+  main.content-page.tree-page { grid-template-columns: minmax(0, 1fr) 340px; column-gap: 56px; }
+  .tree-page > .td-top, .tree-page > .td-head, .tree-page > .td-hero, .tree-page > .td-foot { grid-column: 1 / -1; }
+  .tree-page > .td-head { grid-row: 2; margin: 0; padding-right: 180px; }
+  .tree-page .td-head h1 { font-size: 38px; }
+  .tree-page > .td-tools { grid-row: 2; grid-column: 1 / -1; align-self: center; margin: 0; gap: 10px; }
+  .tree-page > .td-hero { grid-row: 3; margin-top: 12px; }
+  .tree-page > .td-body { grid-row: 4; grid-column: 1; margin-top: 28px; }
+  .tree-page > .td-side { grid-row: 4; grid-column: 2; margin-top: 28px; }
+  .tree-page > .td-foot { grid-row: 5; }
+  .tree-page .td-tools .share-btn, .tree-page .td-tools .heart-btn, .tree-page .td-tools .tree-flag { width: 46px; height: 46px;
+    background: #f0f0ec; box-shadow: none; color: var(--ink); }
+  .tree-page .td-tools svg.ic, .tree-page .td-tools .heart-btn svg.heart { color: var(--ink); }
+  .tree-page .td-tools .heart-btn[aria-pressed="true"] { background: #e3ecd6; }
+  .tree-page .td-tools .heart-btn[aria-pressed="true"] svg.heart { color: var(--moss); }
+  .tree-page .td-back { display: none; }
+  .tree-page .td-addpill { left: 14px; bottom: 14px; }
+  .tree-page .td-hero .tree-photo.tree-hero .photo-track img { aspect-ratio: auto; height: 440px; width: 100%; border-radius: 16px; }
+  .tree-page .td-hero .td-nophoto .photo-stage { aspect-ratio: auto; height: 360px; border-radius: 16px; overflow: hidden; }
+  .tree-page .td-hero-ask { left: 20px; right: auto; bottom: 20px; width: 440px; box-sizing: border-box; }
+  .td-facts { margin-top: 0; }
+  .td-facts dd { font-size: 24px; }
+  .tree-page .td-side-map { display: block; position: relative; height: 210px; margin-bottom: 20px; border-radius: 14px; overflow: hidden; }
+  .td-side-map .td-map, .td-side-map .td-map.maplibregl-map { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+  .td-side-expand { position: absolute; right: 8px; top: 8px; z-index: 4; display: inline-flex; width: 40px; height: 40px; border-radius: 50%;
+    align-items: center; justify-content: center; background: rgba(255,255,255,0.92); color: var(--ink); box-shadow: 0 1px 4px rgba(0,0,0,0.15); }
+  .td-side-expand svg.ic { width: 18px; height: 18px; }
+  .tree-page .td-access.td-section { margin-top: 0; }
+  .td-go { display: none; }
+  .td-nearby { position: relative; margin-top: 48px; }
+  .td-nearby > h2 { margin-bottom: 14px; }
+  .td-near { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; margin: 0; padding: 0; overflow: visible; }
+  .td-near-ph { height: 160px; }
+  .td-more-rows { display: flex; gap: 22px; margin: 0; border: 0; }
+  .td-nearby > h2 ~ .td-more-rows { position: absolute; right: 0; top: -10px; }
+  .td-more-rows a { min-height: 44px; gap: 5px; border: 0; font-size: 15px; }
+  .tree-page .tree-sources { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--cream-dark); font-size: 14px; }
+
+  /* A TALL OR SQUARE PICTURE: whole at the left, everything else beside it. */
+  main.content-page.tree-page.td-tall { grid-template-columns: min(450px, 44%) minmax(0, 1fr); column-gap: 48px;
+    grid-template-rows: auto auto auto 1fr auto; }
+  .tree-page.td-tall > .td-hero { grid-column: 1; grid-row: 3 / span 2; }
+  .tree-page.td-tall > .td-body { grid-column: 2; grid-row: 3; margin-top: 12px; }
+  .tree-page.td-tall > .td-side { grid-column: 2; grid-row: 4; margin-top: 30px; display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 22px; }
+  .tree-page.td-tall .td-side-map { height: auto; min-height: 190px; max-height: 260px; margin: 0; align-self: stretch; }
+  .tree-page.td-tall .td-hero .tree-photo.tree-hero .photo-track img { aspect-ratio: var(--td-ar); height: auto; }
+
+  /* The bar, floating: the apps' three buttons. */
+  .td-bar { left: 50%; right: auto; bottom: 22px; transform: translateX(-50%); padding: 8px; border: 0; border-radius: 34px;
+    box-shadow: 0 6px 26px rgba(0,0,0,0.18), 0 0 0 1px rgba(0,0,0,0.04); overflow: visible; }
+  .td-bar > .td-open { display: none; }
+  .td-bar > .dir-link { display: inline-flex; }
+  .td-bar > .td-act, .td-bar > .heart-btn { flex: none; padding: 0 20px; border: 0; background: #f0f0ec; font-size: 15.5px; }
+  .td-bar > .heart-btn[aria-pressed="false"] { background: var(--moss); color: #fff; }
+  .td-bar > .heart-btn[aria-pressed="false"] svg.heart { color: #fff; }
+  /* Collected already: nothing left to push, so Save is quiet too. */
+  .td-bar:has(.seen-btn[aria-pressed="true"]) > .heart-btn[aria-pressed="false"] { background: #f0f0ec; color: var(--ink); }
+  .td-bar:has(.seen-btn[aria-pressed="true"]) > .heart-btn[aria-pressed="false"] svg.heart { color: var(--moss); }
+  body:has(.tree-page) { padding-bottom: 0; }
+  body:has(.tree-page) footer { padding-bottom: 96px; }
+}

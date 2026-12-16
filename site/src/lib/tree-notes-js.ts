@@ -57,6 +57,13 @@ export const TREE_NOTES_JS = `
     (act || btnsBox || sec).appendChild(askBtn);
   }
   placeAsk();
+  sec.addEventListener('click', function(e) {
+    var b = e.target.closest && e.target.closest('.td-notes-all');
+    if (!b) return;
+    allOpen = true;
+    sec.querySelectorAll('.td-note-later').forEach(function(n) { n.classList.remove('td-note-later'); });
+    b.remove();
+  });
   var LOCALE = document.documentElement.lang || 'en';
   var dlg = document.getElementById('note-dlg');
   var field = document.getElementById('note-field');
@@ -66,6 +73,7 @@ export const TREE_NOTES_JS = `
   var cancelBtn = document.getElementById('note-cancel');
   var status = document.getElementById('note-status');
   var rows = [];       // every public note on this tree and its neighbours
+  var allOpen = false; // the reader asked for every note
   var gone = false;    // the function is not there yet
 
   function session() {
@@ -226,11 +234,19 @@ export const TREE_NOTES_JS = `
       here = here.filter(function(r) { return !sameNote(r, own); });
     }
     here.forEach(function(r) { list.push(card(r, false)); });
+    // Three, and the rest behind one line (Google Maps' reviews).
+    if (!allOpen) list.forEach(function(c, i) { if (i >= 3) c.className += ' td-note-later'; });
     body.innerHTML = '';
     if (list.length) {
       var ul = el('div', 'td-notes-list');
       list.forEach(function(c) { ul.appendChild(c); });
       body.appendChild(ul);
+      if (list.length > 3 && !allOpen) {
+        var more = el('button', 'td-notes-all', T('all').replace('{n}', list.length));
+        more.type = 'button';
+        more.insertAdjacentHTML('beforeend', T('go-icon'));
+        body.appendChild(more);
+      }
       placeAsk();
       if (window.atPhotoLikes && window.atPhotoLikes.load) { try { window.atPhotoLikes.load(); } catch (e) {} }
       return;

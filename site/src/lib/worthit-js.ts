@@ -330,6 +330,13 @@ export const WORTHIT_JS = `
   });
   document.addEventListener('click', function(e) {
     var btn = e.target.closest('.worthit-btn, .worthit-chip, .worthit-report');
+    // The menu under the three dots closes on a tap beside it, as menus do.
+    document.querySelectorAll('.worthit-flag').forEach(function(m) {
+      if (m.contains(e.target)) return;
+      ['.worthit-why', '.worthit-thanks', '.worthit-detail'].forEach(function(sel) { show(m, sel, false); });
+      var dots = m.querySelector('.worthit-report');
+      if (dots) dots.setAttribute('aria-expanded', 'false');
+    });
     if (!btn || btn.type === 'submit') return;
     var box = btn.closest('.worthit');
     if (!box) return;

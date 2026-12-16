@@ -16,8 +16,8 @@ import { haversineKm } from "../lib/walks";
 import { usablePhotos, thumbUrl } from "../lib/images";
 import { ADD_PHOTO_JS } from "../lib/add-photo-js";
 import { breadcrumbSchema, ldScript, SITE_SCHEMA, BASE_URL } from "../lib/schema";
-import { metaForTree, girthLabel } from "../lib/tree-copy";
-import { firstAgeClause } from "../lib/age-short";
+import { metaForTree } from "../lib/tree-copy";
+import { treeFacts } from "../lib/tree-facts";
 import { mapHead } from "../lib/map";
 import { mapPageScript } from "../lib/map-page-script";
 import { pinsAround } from "../lib/pins-around";
@@ -76,7 +76,7 @@ const here = { latitude: loc.latitude!, longitude: loc.longitude! };
 const nearby = allTrees
   .filter((t) => t.id !== tree.id)
   .sort((a, b) => kmBetween(here, { latitude: a.location.latitude!, longitude: a.location.longitude! }) - kmBetween(here, { latitude: b.location.latitude!, longitude: b.location.longitude! }))
-  .slice(0, 3);
+  .slice(0, 4);
 
 const crumbItems: [string, string | null][] = [
   [U.home, BASE_URL],
@@ -91,7 +91,6 @@ const photo = shots[0] ?? null;
 let ogImage = "";
 if (photo?.url) ogImage = `\n<meta property="og:image" content="${esc(thumbUrl(photo.url, 1200))}">`;
 
-const girth = girthLabel((tree as any).girth_cm);
 const graph = [
   ...SITE_SCHEMA,
   {
@@ -121,38 +120,28 @@ const nearbyCards = nearby.map((t) => ({
   name: tr.trees[t.id].name,
   url: `/${lang}/${cslug}/${tslugs[t.id]}`,
   photo: usablePhotos(t)[0]?.url ?? null,
-  meta: U.distanceAway(distSpanBetween(
+  meta: `${esc(String(tr.trees[t.id].species ?? "").replace(/\s*\([^)]*\)\s*$/, ""))} · ${distSpanBetween(
     { latitude: loc.latitude!, longitude: loc.longitude! },
-    { latitude: t.location.latitude!, longitude: t.location.longitude! })),
+    { latitude: t.location.latitude!, longitude: t.location.longitude! })}`,
 }));
-// The nearest three, for the borrowed note under an empty notes block.
+// The nearest few, for the borrowed note under an empty notes block.
 const nearNotes = nearbyCards.map((n) => ({ id: n.id, name: n.name, url: n.url }));
-// Names only, as the app labels its chips (2026-09-24).
-const chips = [
-  { href: `/${lang}/${cslug}`, label: tr.city, icon: "buildings" },
-  ...(cityHasQuestion ? [{ href: `/${lang}/${cslug}/${qslug}`, label: U.chipOldest, icon: "hourglass" }] : []),
+// The way on to the lists this tree is in; no country pages in translation.
+const more = [
+  ...(allTrees.length > 1 ? [{ href: `/${lang}/${cslug}`, label: U.treesIn(tr.city) }] : []),
+  ...(cityHasQuestion ? [{ href: `/${lang}/${cslug}/${qslug}`, label: U.chipOldest }] : []),
 ];
-// The bare number, and a cap on the prose fallback. Same rule as the English
-// page: the label carries the unit, and an age_estimate that runs to a
-// sentence is cut at its first clause, because everything after the comma is
-// provenance and belongs in the story (2026-09-04).
-const ageLo = typeof tree.age_min === "number" && tree.age_min > 0 ? tree.age_min : null;
-const ageHi = typeof tree.age_max === "number" && ageLo && tree.age_max > ageLo ? tree.age_max : null;
-const ageNumber = ageLo ? (ageHi ? `${ageLo}-${ageHi}` : `${ageLo}`) : null;
-const ageLabel = ageNumber ? U.factYearsOld : U.factAge;
-const ageText = firstAgeClause(x.age_estimate || "");
-const ageValue = ageNumber ?? (ageText.length > 24 ? "" : ageText) || U.unknownAge;
-
+const facts = treeFacts(tree, U, lang, x.age_estimate);
 ---
 <Base title={title} description={description} canonical={canonical} headExtra={headExtra} lang={lang}>
   <TreeDetail
     lang={lang} tree={tree} name={x.name} species={x.species} speciesUrl={null}
     story={x.story} access={x.access ?? ""} transport={x.transport ?? ""}
-    ageLabel={ageLabel} ageValue={ageValue} girth={girth} girthLabel={U.labelGirth}
+    facts={facts}
     recognise={null} address={loc.address ?? null}
     district={placeDistrict(loc.neighbourhood, tr.city)}
-    cityName={tr.city} cityUrl={`/${lang}/${cslug}`} crumbs={crumbItems} canonical={canonical}
-    nearNotes={nearNotes} shots={shots} nearby={nearbyCards} chips={chips} />
+    cityName={tr.city} cityUrl={`/${lang}/${cslug}`} cityHasPage crumbs={crumbItems} canonical={canonical}
+    nearNotes={nearNotes} shots={shots} nearby={nearbyCards} more={more} />
   <PhotoLikers lang={lang} />
   <Fragment slot="scripts" set:html={scripts} />
 </Base>
