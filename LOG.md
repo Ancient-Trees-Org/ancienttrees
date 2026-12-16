@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-16 write pass: the Newlands Corner yew live, Albert Park figs held
+
+- **Newlands Corner, Surrey: nyw_001, a reader's yew** (tip 2537, app GPS at the tree, so the pin is confirmed). No photograph yet, so the story says only what is known: the North Downs slope holds 129 ancient yews over 3.5 m round (Wikipedia), many over a thousand years old (Surrey Hills), Christie's car found there in December 1926, and nobody has measured this one. Access carries the Surrey Hills' ask to keep to the paths, as footfall compacts the yews' roots. One tree, so no place page; titles in seven languages. When the reader's photograph arrives, judge it and add a girth if it shows one.
+- **Albert Park figs, Auckland: held, not written.** The location cannot be stated honestly: no source names one fig or gives it a point, the figs spread over ~200 m, and the only written source was an unfetched search summary. Lead set to `held` so leads.py stops listing it READY; it reopens with the council's tree list or a named fig with a GPS fix.
+
 ## 2026-12-16 night run: rung 2 only, two iOS fixes, smoke retry blocked
 
 - **Smoke test red (4 signed-in lines on every overlap of pushes)**: smoke_test.py already mints a second test session and retries once, but only `if os.environ.get("SUPABASE_SERVICE_KEY")`, and smoke.yml never gives that step the key, so the retry never ran (green at 00:38, red at 23:18 and 05:58 as pushes overlapped). The one-line fix is `env: SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}` on the "Smoke test in headless Chrome" step. **The push was refused** ("refusing to allow a GitHub App to create or update workflow without `workflows` permission"), so it is reverted and not live. For Hidde: add that env to the step in .github/workflows/smoke.yml.

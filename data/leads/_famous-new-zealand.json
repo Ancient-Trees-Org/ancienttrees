@@ -294,7 +294,8 @@
       "lat": -36.8505,
       "lng": 174.7677,
       "place": "Albert Park, central Auckland",
-      "status": "lead",
+      "status": "held",
+      "rechecked": "2026-12-16 write pass: skipped again. The location cannot be stated honestly: no source names one fig or gives it a point, the figs spread over about 200 m of the park, and the only written source is a search summary that was never fetched. Held so leads.py stops offering it as READY; reopen with the council's tree list or a named fig with a GPS fix.",
       "reason": "No source found that names one fig as the largest or gives one a point. Searches only say Albert Park has several large figs, many planted in the 1880s (places.nz via search summary, not fetched); the 12 iNaturalist observations are spread over ~200 m of the park (-36.8503 to -36.8523), so no single tree is fixed. The coordinate in the brief is a guess. Related and better documented: 'Old Albert' in Devonport (fig grown from an Albert Park seedling in 1883, crown about 42 m, per a search summary) and the Monte Cecilia Park fig in Hillsborough. Needs the park's tree list (council) or a named fig with GPS before it can ship. MERGED 2026-12-15 with the duplicate row 'Moreton Bay Fig of Albert Park (the one photographed 2025-08-28)': iNaturalist 324412006 at -36.8514722217,174.767519445, a huge buttressed fig on the lawn; its photographs are CC BY-SA (Lewis) but the observation has no positional accuracy and is casual grade, and Auckland Schedule 10 has no Moreton Bay fig within 300 m of it. Still lacks a written source naming one fig, so no recognition line can say which of the park's figs it is.",
       "found": "2026-12-15",
       "photos": [

@@ -1,0 +1,61 @@
+{
+  "city": "Newlands Corner",
+  "country": "United Kingdom",
+  "status": "needs_curation",
+  "intro": "Newlands Corner is a stretch of chalk downland on the North Downs east of Guildford in Surrey, owned by the Albury Estate. Its wooded northern slope holds 129 ancient yews more than 3.5 metres round, some over 6 metres, and the Surrey Hills say many of them have stood there for over a thousand years. In December 1926 Agatha Christie's car was found at Newlands Corner, in a bush overhanging a chalk pit.",
+  "meta_description": "A yew in the ancient yew woods of Newlands Corner, on the North Downs east of Guildford, Surrey: where it stands and what is known.",
+  "question_meta": "A yew in the ancient yew woods of Newlands Corner, on the North Downs east of Guildford, Surrey: where it stands and what is known.",
+  "question_answer": "The yew stands on the wooded northern slope of Newlands Corner, on the North Downs east of Guildford in Surrey. The downland is free to walk, with a paid car park.",
+  "question_context": "Newlands Corner is chalk downland owned by the Albury Estate, on the North Downs a few kilometres east of Guildford. Its wooded northern slope holds 129 ancient yews with a girth over 3.5 metres, some over 6 metres, and the Surrey Hills say many have stood there for over a thousand years. Footfall compacts the soil around their roots, so the Surrey Hills ask visitors to keep to the paths, and a boardwalk on the Acorn Trail reaches three of the oldest trees. The Ancient Yew Group has recorded the yews here one by one: seven at the west end of the site measured 3.6 to 4.75 metres round in 2012, and a yew beside the road 6.76 metres round at the ground in 2001 and 6.96 metres in 2012, a figure its recorder said was swollen by twiggy growth. Parking charges came in at the car park in July 2018. Agatha Christie's car was found at Newlands Corner in December 1926, in a bush overhanging a chalk pit.",
+  "faq": [
+    {
+      "q": "How old are the yews at Newlands Corner?",
+      "a": "The Surrey Hills say many of them have stood there for over a thousand years. Nobody has dated this particular yew."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Yes. Newlands Corner is open downland, free to walk, with a paid car park. Keep to the paths, as footfall compacts the yews' roots."
+    }
+  ],
+  "hero_tree_id": "nyw_001",
+  "oldest_tree_id": "nyw_001",
+  "trees": [
+    {
+      "id": "nyw_001",
+      "name": "A Yew of Newlands Corner",
+      "species": "European Yew (Taxus baccata)",
+      "location": {
+        "address": "Wooded northern slope of Newlands Corner, off the A25 east of Guildford, Surrey",
+        "latitude": 51.23603,
+        "longitude": -0.51186,
+        "neighbourhood": "Newlands Corner"
+      },
+      "story": "Many of the yews on Newlands Corner have stood there for over a thousand years, by the Surrey Hills' account. The wooded northern slope of this North Downs ridge, east of Guildford, holds 129 ancient yews more than 3.5 metres round, some over 6 metres. This one grows there, at a point a visitor's GPS took at the tree. Nobody has measured or dated it yet, and if you know, tell us. In December 1926 Agatha Christie's car was found at Newlands Corner, in a bush overhanging a chalk pit.",
+      "how_to_recognise": "You can recognise it as the yew at the pin, which a visitor's GPS took at the trunk. It stands on the wooded northern slope of Newlands Corner, among many other old yews.",
+      "verified_sources": [
+        "A reader's tip through the app, 2026-12-14 (submission 2537), with a GPS fix at the tree",
+        "https://en.wikipedia.org/wiki/Newlands_Corner",
+        "https://surreyhills.org/yew/",
+        "https://www.ancient-yew.org/yew_tree_database/newlands-corner-west/"
+      ],
+      "found_by_reader": {
+        "tip": "app, 2026-12-14"
+      },
+      "access": "Free, on open downland owned by the Albury Estate, with a paid car park. The Surrey Hills ask visitors to keep to the paths, as footfall compacts the old yews' roots.",
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader's GPS fix",
+        "date": "2026-12-14",
+        "note": "The app's GPS fix taken standing at the tree (submission 2537); the app's place guess, Cranleigh, was about 10 km off."
+      },
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "verify_notes": "2026-12-16 write pass: reader's tip (submission 2537, app collect flow, GPS at the tree) with words saying the woods hold many old yews, near where Agatha Christie's car was found, with a car park, cafe and views. No photograph, so which trunk and how big are unknown; the species is the reader's (their words name yews). Wikipedia (Newlands Corner): owned by the Albury Estate, no longer managed by Surrey Wildlife Trust; 129 ancient yews with girth over 3.5 m on the northern wooded slope, some over 6 m; parking charges since July 2018; Christie's car found in a bush overhanging a chalk pit, December 1926. Surrey Hills yew project page: many trees over a thousand years old; footfall compacts the soil and damages roots; keep to designated footpaths and bridleways; boardwalk on the Acorn Trail to three of the oldest trees. Ancient Yew Group records yews on the site (Newlands Corner West, 7 trees 3.6 to 4.75 m; Newlands Corner side of road, 6.96 m in 2012 at 51.2379,-0.5088, about 300 m from this pin, so not this tree). The pin matches no Ancient Yew Group record checked. Published under the closed list for a reader's tree: GPS fix at the tree, in one of the oldest wild yew woods on record. When a photograph arrives, judge it and add girth if shown."
+    }
+  ]
+}
