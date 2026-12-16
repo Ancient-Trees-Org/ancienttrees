@@ -2168,8 +2168,10 @@
    "file": "scripts/sightings_publish.py",
    "summary": "A reader's photograph of another tree replaced the right one on the Ashcombe Sweet Chestnut, and stopped every deploy",
    "first_seen": "2026-12-16",
-   "status": "open",
-   "found_by": "hidde"
+   "status": "fixed",
+   "found_by": "hidde",
+   "test": "scripts/test_replaced_lead.py",
+   "fixed_in": "40e5a4f1c"
   }
  ]
 }
