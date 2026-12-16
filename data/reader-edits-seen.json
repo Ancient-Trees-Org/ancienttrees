@@ -4486,6 +4486,22 @@
     "species": "Tulip Tree"
    }
   },
+  "ae2ea67f-411f-4c9e-8ec4-39e83b7587d6": {
+   "seen_at": "2026-12-16T15:31:24",
+   "tree": "london/lon_092",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 51.360233,
+    "lng": -0.161772,
+    "months": [
+     12
+    ],
+    "name": "The Ashcombe Sweet Chestnut",
+    "note": null,
+    "species": null
+   }
+  },
   "aec926d6-1b2f-4e76-9d35-d3e0093203da": {
    "seen_at": "2026-12-15T09:04:57",
    "tree": "villafranca-del-bierzo/vfb_001",
