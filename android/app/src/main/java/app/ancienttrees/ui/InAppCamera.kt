@@ -302,7 +302,9 @@ private fun Viewfinder(
             RoundIcon(Sym.Close, stringResource(R.string.close), Modifier.testTag("camera-close"), onClose)
         }
         Box(Modifier.weight(1f).fillMaxWidth(), contentAlignment = Alignment.Center) {
-            AndroidView({ preview }, Modifier.fillMaxWidth().aspectRatio(3f / 4f))
+            // As wide as fits: forced to the full width, the picture grew over the close
+            // button above it and the shutter below on a 16:9 phone (2026-12-16).
+            AndroidView({ preview }, Modifier.testTag("camera-preview").aspectRatio(3f / 4f))
         }
         Box(Modifier.fillMaxWidth().navigationBarsPadding().height(132.dp), contentAlignment = Alignment.Center) {
             Shutter(enabled = bound && !busy, onClick = ::take)

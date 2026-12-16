@@ -191,7 +191,9 @@ class FlowWalk {
     private fun walk(flow: String, args: List<String>, vararg steps: Step) {
         start(args)
         // The catalogue is read before anything exists; the tab bar or a sheet means it is.
-        rule.waitUntil(walker.slow) { walker.hasAWayBack() }
+        // And the loading screen is gone: it lies over a tab bar that is already there, and
+        // since 16 it keeps a tap to itself (a person cannot see that bar yet either).
+        rule.waitUntil(walker.slow) { walker.hasAWayBack() && !walker.exists("launch-loading") }
         shoot(flow, 0, "launch")
         steps.forEachIndexed { i, step ->
             // A step that fails leaves its frame too: the picture says why.
@@ -321,7 +323,7 @@ class FlowWalk {
             Thread.sleep(250)
             i++
         }
-        rule.waitUntil(walker.slow) { walker.hasAWayBack() }
+        rule.waitUntil(walker.slow) { walker.hasAWayBack() && !walker.exists("launch-loading") }
         shoot("cold-start-taps", 1, "after-$i-taps")
     }
 
@@ -600,6 +602,16 @@ class FlowWalk {
         cameraAllowed()
         walk("camera-inside-the-app", listOf("-tab=0") + signedIn,
             Step("open-the-camera") { tap("tab-collect"); tap("add-start"); waitFor("camera-shutter") },
+            // On a 16:9 phone (720x1280, the small-phone walk on 16) the picture lay over the X.
+            Step("the-picture-leaves-the-buttons-free") {
+                fun box(id: String) = rule.onAllNodes(hasTestTag(id), useUnmergedTree = true).onFirst().fetchSemanticsNode().let {
+                    androidx.compose.ui.geometry.Rect(it.positionInWindow, androidx.compose.ui.geometry.Size(it.size.width.toFloat(), it.size.height.toFloat()))
+                }
+                val picture = box("camera-preview")
+                for (id in listOf("camera-close", "camera-shutter")) {
+                    org.junit.Assert.assertFalse("the picture lies over $id: $picture, ${box(id)}", picture.overlaps(box(id)))
+                }
+            },
             Step("shoot") { tap("camera-shutter"); waitFor("camera-retake") },
             Step("retake") { tap("camera-retake"); waitFor("camera-shutter") },
             Step("shoot-and-use") {
@@ -676,7 +688,7 @@ class FlowWalk {
      */
     @Test fun theKeyboardLeavesTheFieldInView() {
         start(listOf("-tab=1"))
-        rule.waitUntil(walker.slow) { walker.hasAWayBack() }
+        rule.waitUntil(walker.slow) { walker.hasAWayBack() && !walker.exists("launch-loading") }
         scenario!!.onActivity { a ->
             val adjust = a.window.attributes.softInputMode and android.view.WindowManager.LayoutParams.SOFT_INPUT_MASK_ADJUST
             assertTrue("the window must resize for the keyboard, not pan (AndroidManifest windowSoftInputMode)",
@@ -706,7 +718,7 @@ class FlowWalk {
      */
     @Test fun aPlaceFromDiscoverSearchKeepsTheMenu() {
         start(listOf("-tab=1"))
-        rule.waitUntil(walker.slow) { walker.hasAWayBack() }
+        rule.waitUntil(walker.slow) { walker.hasAWayBack() && !walker.exists("launch-loading") }
         walker.tap("explore-search")
         val field = androidx.compose.ui.test.hasSetTextAction()
         rule.waitUntilAtLeastOneExists(field, walker.slow)
