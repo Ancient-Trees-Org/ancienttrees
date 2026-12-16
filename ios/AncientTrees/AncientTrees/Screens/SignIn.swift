@@ -480,7 +480,9 @@ struct SignInSheet: View {
             .buttonStyle(.plain)
             .accessibilityIdentifier("signin-email")
         } else {
-            TextField("you@example.com", text: $address)
+            // A String, not a key: SwiftUI reads a key as Markdown and draws the
+            // example address as a blue link.
+            TextField(String(localized: "you@example.com"), text: $address)
                 .textContentType(.emailAddress)
                 .keyboardType(.emailAddress)
                 .textInputAutocapitalization(.never)

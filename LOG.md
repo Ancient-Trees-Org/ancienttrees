@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+
+## 2026-12-16 session: the iPhone's email field, and what else makes signing in easier
+
+- **Hidde: "ios doesnt suggest my known email adresses like android"**. The app is right: on the simulator (iOS 26) with a contact made "My Card", both its addresses came above the keyboard after two letters. Nothing came in the empty field. The iPhone takes them from your own contact card, so a phone without one offers nothing. `.autocorrectionDisabled()` was suspected and tried without: the suggestions are the same and red spelling lines come under the address, so it stays. Do not try it again.
+- **Fixed on the way**: the example address in the field was drawn as a blue link (SwiftUI reads a text key as Markdown); grey now.
+- **Six digits**: Hidde again, "waaaaay to long". Not switched: 161 people on Android typed a code in the last four days and build 15, the one in the store, refuses fewer than eight; the code on main today takes six. In the last seven days 16 people had a wrong code and 12 a short one.
+- **Idea, not built**: "Last used" on the sign-in button a person took before (Clerk and Better Auth ship it; no measured effect found). Seven days of sign-ins: Google 441, email 351, Apple 37.
 ## 2026-12-16 session: where a spike came from, without Chrome
 
 - **Why**: the night search on Instagram and Facebook in Hidde's Chrome explained none of the 8 spikes it got since 12-07 (Chrome unreachable both nights). Hidde: "Yes, build 1 to 3".
