@@ -475,11 +475,17 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
 
     // THE THREE HAPTICS (Motion.kt): selection on a save, success on a collect.
     val view = androidx.compose.ui.platform.LocalView.current
+    val notSaved = androidx.compose.ui.res.stringResource(R.string.note_failed)
+    /** The server's answer is the record: a no says so, instead of leaving "Added" standing. */
+    suspend fun toggleHeart(id: String) {
+        // Without signal the bookmark went back by itself under "Added to Want to visit",
+        // and the tree was kept nowhere (the small-phone walk on 16, 2026-12-16).
+        if (!saves.toggle(id)) snack = app.ancienttrees.ui.Snack(notSaved, icon = app.ancienttrees.ui.Sym.Info)
+    }
     fun heart(t: Tree) {
         if (signedInNow()) {
             app.ancienttrees.ui.Haptics.selection(view)
             val adding = t.id !in saves.hearts
-            scope.launch { saves.toggle(t.id) }
             snack = if (adding) {
                 app.ancienttrees.ui.Snack(addedText, onView = {
                     // A link to a tab's own list starts at its root (ContentView openWantToVisit).
@@ -491,9 +497,11 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                 // A save you can put back is not a question: removed at once, with Undo.
                 app.ancienttrees.ui.Snack(removedText, onUndo = {
                     if (t.id !in saves.hearts) app.ancienttrees.ui.Haptics.selection(view)
-                    scope.launch { if (t.id !in saves.hearts) saves.toggle(t.id) }
+                    scope.launch { if (t.id !in saves.hearts) toggleHeart(t.id) }
                 })
             }
+            // After the snack, so a quick no replaces it and never the other way round.
+            scope.launch { toggleHeart(t.id) }
         } else {
             pendingHeart = t
             asking = true
@@ -608,7 +616,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
             pendingHeart = null
             if (t.id !in saves.hearts) {
                 app.ancienttrees.ui.Haptics.selection(view)
-                saves.toggle(t.id)
+                toggleHeart(t.id)
             }
         }
         pendingCollect?.let { t ->

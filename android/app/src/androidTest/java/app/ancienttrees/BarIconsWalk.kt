@@ -67,7 +67,7 @@ class BarIconsWalk {
         try {
             // The opposite of the phone's is the one that went wrong.
             prefs.edit().putString("appearance", if (phoneDark) "light" else "dark").commit()
-            val intent = Intent(context, MainActivity::class.java).putExtra("args", arrayOf("-no-wall"))
+            val intent = Intent(context, MainActivity::class.java).putExtra("args", arrayOf("-no-wall", "-at=52.37,4.89"))
             ActivityScenario.launch<MainActivity>(intent).use { scenario ->
                 Thread.sleep(6000) // the cover stands 2.4 seconds and fades
                 scenario.onActivity { a ->

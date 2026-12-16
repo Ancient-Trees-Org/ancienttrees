@@ -597,7 +597,11 @@ private fun WhoRow(signedIn: Boolean, email: String?, mine: MyTrees, actions: My
                             .weight(1f, fill = false)
                             .layout { m, c ->
                                 val p = m.measure(c)
-                                val t = 8.dp.roundToPx()
+                                // Only the air round the words may go: two lines, or big
+                                // letters, fill the 44 and ran into the counts below
+                                // (a long name at 1.3 on a small phone, 2026-12-16).
+                                val t = if (p.height > 44.dp.roundToPx()) 0
+                                else minOf(8.dp.roundToPx(), ((44.dp.toPx() - 26.sp.toPx()) / 2).toInt()).coerceAtLeast(0)
                                 layout(p.width, (p.height - 2 * t).coerceAtLeast(0)) { p.place(0, -t) }
                             }
                             .widthIn(min = 44.dp)
@@ -664,7 +668,7 @@ private fun Count(n: Int, word: String, onClick: () -> Unit) {
         modifier = Modifier
             .layout { m, c ->
                 val p = m.measure(c)
-                val t = 12.dp.roundToPx()
+                val t = minOf(12.dp.roundToPx(), ((44.dp.toPx() - 18.sp.toPx()) / 2).toInt()).coerceAtLeast(0)
                 layout(p.width, (p.height - 2 * t).coerceAtLeast(0)) { p.place(0, -t) }
             }
             .heightIn(min = 44.dp)
