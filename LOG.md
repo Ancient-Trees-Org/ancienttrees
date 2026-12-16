@@ -1,6 +1,11 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-16 night run, third attempt: shelf checked, still empty
+
+- No claims, 0 READY leads. Every pending verified file is either stale (already published), a duplicate under another id, or an id clash; the only unpublished entries are wexford wxf_001 (register-only street pollard lime, marginal) and nothing else. Own research stays paused, so nothing was dispatched.
+- Left for a session: stale research files can be deleted; the id-clash files (bristol, cardiff, croatia-central-dalmatia) need new ids before any merge.
+
 ## 2026-12-16 night run, second attempt: nothing to ship
 
 - No claims standing, no READY leads, own research paused, so nothing to write or verify.
