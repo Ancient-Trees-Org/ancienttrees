@@ -3030,6 +3030,22 @@
     "species": "Ginkgo"
    }
   },
+  "753b3d32-ee75-48a2-be4b-c9afb66ef3d2": {
+   "seen_at": "2026-12-16T14:33:09",
+   "tree": "tisbury/tsb_001",
+   "values": {
+    "age": "4000",
+    "girth_cm": null,
+    "lat": 51.061689,
+    "lng": -2.081475,
+    "months": [
+     1
+    ],
+    "name": "European Yew",
+    "note": null,
+    "species": "European Yew"
+   }
+  },
   "7547cfa4-55b8-4f9e-acab-06372df4a337": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "linton-herefordshire/lnt_001",
