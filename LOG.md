@@ -1,6 +1,10 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-16 night run, fifth attempt: nothing to do, checked
+
+- No claims, 0 READY leads, reader backlog clean. iOS scheduled run 49838403840: test and floor jobs cancelled at 15 minutes with no failing step (look passed); rerun not possible from here (workflow dispatch 403), left to night-qa. Own research paused, so nothing dispatched. 0 trees.
+
 ## 2026-12-16 night run, fourth attempt: one enrichment pass, Utrecht beech measured
 
 - Rung 1 empty (reader_backlog clean). Rung 2: the iOS scheduled run failed with its test and floor jobs cancelled at 15 minutes (the look job passed); nothing to fix from a Linux runner, left to the Mac's night-qa. Web errors are single sightings below the red line. The open BUG rows are the Seasons tile on iPhone and Android (web half fixed 15:38 today) and two Android and iPhone rows waiting on builds, none testable here.
