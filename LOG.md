@@ -14,6 +14,13 @@
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
 
+## 2026-12-16 session: 1,000 more own stories short and factual, only trees kept out of Google
+
+- **1,000 stories rewritten, 214 to 94 words on average, 429 translations along** (Hidde: "doe nu die 1.000 bomen die niet in google staan"). The most visited own trees with a long story whose page is in data/noindex.json, 393 places, 30% of visits to our own trees. Trees of one place went to one writer, so the park's history is told once.
+- **Trees Google shows were left alone on purpose**: its return since 2026-12-14 must not be mixed up with a change of ours. Look again mid-January. About 2,570 long stories outside Google remain.
+- **Fields corrected on the way**: two "tallest/thickest in Paris" claims and one in Milan our own map contradicts; Villa Malfitano's garden is paid for both trees; Canterbury Castle is by Canterbury East; seven warnings that stood only in a story moved to access (kcy_003, abp_001, nyc_021, stu_002, bal_002, coo_001, mhf_002).
+- Left as found, worth a look when somebody is there: girth or height fields that the old story contradicted in about 60 trees (the new text uses the safer one or none).
+
 ## 2026-12-16 session: the red iOS 18 check was the check, not the app
 
 - **The "Pending" overlap never existed on the screen.** Photographed on the iPhone SE with iOS 18.6 at the normal and the very largest text: Pending top left, the city bottom left, far apart. The tags have a fixed size and do not grow. appfit saw the tile's own text, "Amsterdam", which is as large as the whole tile, and called the tag on it an overlap. Only the large-text sweep on iOS 18 judges that, twice a day, so neither a push nor the release check saw it.

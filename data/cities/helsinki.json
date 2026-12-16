@@ -40,7 +40,7 @@
         "longitude": 24.8947116,
         "neighbourhood": "Kuninkaantammi, Kaarela"
       },
-      "story": "A Swedish king is said to have knelt in the mud here and planted an acorn himself. Tradition holds that Gustav III set this oak in the ground during a visit in the late 1700s, and the district that grew up around it centuries later, Kuninkaantammi, took the tree's name rather than the other way around: king's oak first, neighbourhood second. Whether the royal hand ever touched the sapling is impossible to check now, since no contemporary record survives, only the story passed down through the area's own residents. What is measurable is the tree itself: 404 centimetres around the trunk and 20 metres tall by the city's own 2003 survey, protected as a natural monument since 1956, one of 31 such trees and formations across Helsinki. It stands where the Vantaanjoki river narrows into the Pitkäkoski rapids, on the edge of the long green corridor of Helsinki's Central Park, a spot a king or anyone else might reasonably choose to stop and admire the water. Two and a half centuries on, the oak has outlasted the kingdom that supposedly planted it: Finland left Swedish rule in 1809, a few decades after the tree, if the story holds, first broke the ground.",
+      "story": "King Gustav III of Sweden planted this oak himself, according to local tradition, on a visit in the late 1700s. Finland was still part of Sweden then, and would be until 1809. There is no written record of it, but the whole district is called Kuninkaantammi, the king's oak.\n\nThe tree is estimated at 230 to 250 years old. When the city measured it in 2003 it was 4.04 metres round and 20 metres tall. It has been protected since 1956.",
       "verified_sources": [
         "https://www.hel.fi/en/urban-environment-and-traffic/protection-of-the-environment-and-nature/nature-conservation-and-biodiversity/natural-monuments",
         "https://www.myhelsinki.fi/visit/things-to-do/helsinki-tree-facts/",
@@ -48,7 +48,7 @@
         "https://www.hel.fi/en/urban-environment-and-traffic/urban-planning-and-construction/urban-development/kuninkaantammi",
         "https://www.hel.fi/fi/kaupunkiymparisto-ja-liikenne/ympariston-ja-luonnon-suojelu/luonnonsuojelu-ja-monimuotoisuus/luonnonmuistomerkit#kuninkaan-tammi--etela-kaarela"
       ],
-      "access": "Free to see from the street. The city's natural-monuments register places the oak in the yard of a Helsinki Water (Vesilaitos) property beside Kuninkaantammenkuja, so we cannot promise the yard itself is open; the park around it is public.",
+      "access": "Free to see from the street. The city's natural-monuments register places the oak in the yard of a Helsinki Water (Vesilaitos) property beside Kuninkaantammenkuja, so the yard itself may be closed; the park around it is public.",
       "transport": "Bus 560 to the Kappatie stop, then a short walk; roughly 30 minutes from central Helsinki",
       "photo": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/KuninkaanTammi.jpg",
@@ -394,7 +394,7 @@
         "longitude": 24.955488,
         "neighbourhood": "Kaivopuisto"
       },
-      "story": "This spruce is exactly as old as the country it stands in. Consul General Rudolf Ray sowed the seed on 6 December 1917, the day the Finnish Parliament accepted the declaration of independence, and then raised the seedling privately for the next thirteen years. After he died in 1930 it was lifted, moved to Kaivopuisto and formally presented to Parliament on 13 May 1931 with full ceremony. A granite stone at its roots carries an alternative design for the national coat of arms, drawn by Ray himself.\n\nTwenty-seven years in, the war reached it. The bombing raids on Helsinki in February 1944 sent shrapnel into the trunk and broke the crown clean off. The tree regrew, slowly enough that by the early 1960s the city's foresters were expecting to lose it to stunted growth. They did not. It stands north of the Kaivohuone restaurant on Iso Puistotie, in a park that walks past it all summer without looking up.\n\nWhat it does not have is a measurement. No girth, no height, nothing published, which is an odd gap for a tree with a memorial stone and a parliamentary dedication. If you go with a tape measure, tell us what you get.",
+      "story": "Consul General Rudolf Ray sowed this spruce on 6 December 1917, the day the Finnish Parliament accepted the declaration of independence. He raised it privately until he died in 1930. In May 1931 it was moved to this park and presented to Parliament with a ceremony. The granite stone beside it shows a coat of arms for Finland that Ray had designed himself.\n\nDuring the bombing of Helsinki in February 1944, shrapnel hit the trunk and the top broke off. In the early 1960s the city's foresters still expected to lose the tree, because it was hardly growing, but it recovered.",
       "verified_sources": [
         "https://fi.wikipedia.org/wiki/Itsen%C3%A4isyyden_kuusi",
         "https://www.wikidata.org/wiki/Q18659412",
