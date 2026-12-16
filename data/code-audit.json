@@ -2160,6 +2160,16 @@
    "status": "open",
    "found_by": "reader",
    "reader_line": "a season's photographs now open on their own, so a summer photograph no longer turns up among the winter ones"
+  },
+  {
+   "id": "ESC-2026-12-16-a-reader-s-photograph-of-another-tree-re",
+   "surface": "WEB",
+   "kind": "BUG",
+   "file": "scripts/sightings_publish.py",
+   "summary": "A reader's photograph of another tree replaced the right one on the Ashcombe Sweet Chestnut, and stopped every deploy",
+   "first_seen": "2026-12-16",
+   "status": "open",
+   "found_by": "hidde"
   }
  ]
 }

@@ -1,6 +1,12 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-16 session: the Ashcombe Sweet Chestnut has its own photograph back, and the site updates again
+
+- **Changed**: lon_048 (London) shows the tree before the house again. The reader's photograph of a chestnut on the park lawn is another tree; it waits as a tree of its own for the reader judge. The page now says the tree stands on a road verge beside the park, and the pin is marked approximate: the Wikipedia point is on Ashcombe Road, the OSM node 27 m away inside the park. The house on The Park from report 1000206 is 240 m off and nothing else supports it yet.
+- **Broken, fixed**: deploys failed from 14:21 (Amsterdam) on this one swap. The reader's photograph took the old lead's file name, and the old lead's copies stayed behind because `photo_replaced` counted as "still in use". A replacing photograph now gets its own name and the old copies go. The nine other trees with a replaced photograph were compared online: all show the right picture.
+- **Checked better from now on**: a photograph we took off still counts in the same-tree comparison, and another trunk replaces ours only with a source beside the reader's word (DECISIONS.md 2026-12-16, scripts/test_replaced_lead.py in qa).
+
 ## 2026-12-16 reader judge: the Seasons tile shows every photograph, a reader's bug
 
 - **Bug found by a reader**: the Franklin, Tennessee ambassador replied (2622) that their summer photograph of the Wise Old Oak (fwo_001) "still shows up in winter". The live feed and page are right: that photograph has no month or season, and three December photographs fill Winter. But a Seasons tile opens the viewer on all of a tree's photographs ("Winter, Photograph 1 of 4"), so one swipe from Winter shows the summer photo. The web, iPhone and Android rows all work this way. The bug is filed as ESC-2026-12-16-a-tree-s-seasons-tile-opens-the-viewer-o, with a line to mail the reader once it is fixed, and feedback 2622 is closed `bug`. The run before took the month off the photo (2602) but never checked what the tile opens.
