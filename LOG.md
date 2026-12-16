@@ -1,6 +1,12 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-16 night run, second attempt: nothing to ship
+
+- No claims standing, no READY leads, own research paused, so nothing to write or verify.
+- Deploy: 15:07 failure was an orphan lon_048 -1200 photo (the reader's lead, since swapped back); qa passes locally. The 15:38 push deploy was skipped and this run cannot dispatch one (403), so the next knock or session must run deploy.yml and confirm green.
+- Web error `maplibregl is not defined` (1 page) is new and unread; open BUG rows (web, app) remain.
+
 ## 2026-12-16 night run, 15:30 window: Seasons tile opens only its own season (web)
 
 - Rung 2: the red deploy of 15:07 was the lon_048 photo swap, already mended by 40e5a4f1c (Commons lead back); later deploys were still building when I looked, none confirmed green.
