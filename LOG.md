@@ -18,6 +18,12 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 
 - **The "Pending" overlap never existed on the screen.** Photographed on the iPhone SE with iOS 18.6 at the normal and the very largest text: Pending top left, the city bottom left, far apart. The tags have a fixed size and do not grow. appfit saw the tile's own text, "Amsterdam", which is as large as the whole tile, and called the tag on it an overlap. Only the large-text sweep on iOS 18 judges that, twice a day, so neither a push nor the release check saw it.
 - **Fixed in scripts/appfit.py** (`_tag_on_its_tile`), with two tests: the real dump passes, a city drawn over the tag is still found. Last night's change to CollectedTile.swift (2dc881260) did nothing and is taken out.
+
+## 2026-12-16 session: the last quoted visitors out of the stories, and a check that keeps "a reader" out
+
+- **Six stories** (Hidde: "Ja, doe maar"): bcn_006 (with its Spanish), fwd_001 and gda_007 keep the fact without the quote; mtl_015 and cop_064 reworded; bne_023's sentence moved to its finder's own note (it was mailed for the page). wsm_001 keeps the wording the tree group mailed.
+- **preflight refuses "a reader", "wrote to us", "sent us" in the story of a visitor's tree** (wsm_001 excepted). Proven on cop_064, which the judge had published that way the evening the rule was made. Our own long stories still say it in a few dozen places; that goes when they are rewritten.
+
 ## 2026-12-16 reader judge: one photograph of the Copenhagen mulberry
 
 - **Live**: a reader's winter photograph of The Mulberry of Proviantgarden (cop_001), taken 10 m from our confirmed pin, is in its gallery (filed as bare). The summer photograph in full leaf stays the lead because it shows the tree better.

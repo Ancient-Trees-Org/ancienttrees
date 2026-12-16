@@ -1213,6 +1213,35 @@ def check_no_colon_reveal_in_an_indexed_story():
     return out
 
 
+# The one story that keeps its own wording: the Wellington tree group mailed it.
+_READER_TALK_KEEP = {"wsm_001"}
+_READER_TALK = re.compile(r"\b(?:an?|the|one|another|our|same|two|several) readers?\b|\breader's\b"
+                          r"|\b(?:wrote to|writes to|told|tells|sent|mailed|emailed) us\b", re.I)
+
+
+def check_no_reader_talk_in_a_visitors_tree():
+    """No "a reader sent us..." in the story of a tree a visitor added.
+
+    Hidde, 2026-12-15, after the Perth ambassador saw herself called a
+    'reader': the story holds facts, their words stand under it as their own
+    note. The rule was only in the briefs, and the same evening the judge
+    published cop_064 opening with "A reader sent us this pair". A fact only
+    they gave reads "as a visitor measured it".
+    """
+    out = []
+    for path in sorted(glob.glob("data/cities/*.json")):
+        with open(path, encoding="utf-8") as fh:
+            city = json.load(fh)
+        for tree in city.get("trees", []):
+            if not tree.get("found_by_reader") or tree.get("id") in _READER_TALK_KEEP:
+                continue
+            m = _READER_TALK.search(tree.get("story") or "")
+            if m:
+                out.append("%s/%s: the story says %r; tell the fact, their words are their own note under it"
+                           % (city.get("city", path), tree.get("id"), m.group(0)))
+    return out
+
+
 def check_no_invitation_to_harm_the_tree():
     """Never ask a reader to do something that damages the tree, and do not
     replace it with a warning either: just do not bring it up.
@@ -4307,6 +4336,7 @@ def main():
                 + check_every_tree_names_a_source()
                 + check_no_invitation_to_harm_the_tree()
                 + check_no_colon_reveal_in_an_indexed_story()
+                + check_no_reader_talk_in_a_visitors_tree()
                 + check_tree_name_fits_a_title()
                 + check_no_new_thin_places()
                 + check_no_null_objects()
