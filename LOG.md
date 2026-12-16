@@ -1,6 +1,18 @@
 # LOG
 
 <!-- archive-index -->
+
+**Older entries live in the archive**, moved by `scripts/archive_logs.py`, nothing deleted:
+
+- [2026-12](archive/LOG-2026-12.md)
+- [2026-11](archive/LOG-2026-11.md)
+- [2026-10](archive/LOG-2026-10.md)
+- [2026-09](archive/LOG-2026-09.md)
+- [2026-08](archive/LOG-2026-08.md)
+- [2026-07](archive/LOG-2026-07.md)
+
+So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
+<!-- archive-index -->
 ## 2026-12-16 night run, fourth attempt: nothing to do
 
 - **Did nothing useful.** No claims, 0 READY leads. The only unwritten verified trees are taiwan (1) and wexford (1), both under the six-candidate floor; the other research files are stale or flagged duplicates and id clashes. The scheduled iOS "failures" (run 49838403840) were jobs cancelled by newer pushes, not test failures. A push-triggered iOS run was still going at the end.
@@ -178,7 +190,6 @@
 - [2026-07](archive/LOG-2026-07.md)
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
-<!-- archive-index -->
 
 ## 2026-12-16 session: build 52 checked again after the submit
 
