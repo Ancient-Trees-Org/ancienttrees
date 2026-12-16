@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-16 day run (second retry): checked, nothing to ship
+
+No claims standing. `leads.py --ready` is 0, `prepare.py --status` has no enrichment work, and own research is paused. The 451 "awaiting a writer" trees are stale research files whose entries are already published. health.py has one red row: the 2 open app bugs, both with tests written and waiting for the next build and a reader's confirmation. The web errors (`maplibregl is not defined`, a null `textContent`) are on 1 page and 1 report each, under the red bar, so left alone. Shipped nothing.
+
 ## 2026-12-16 day run (retry, later window): shelf empty, nothing written
 
 - No claims standing, 0 READY leads. The 451 "awaiting a writer" are stale files or duplicates of live trees under other ids (ids collide in bristol, cardiff, croatia-central-dalmatia). Only two genuine entries remain: lul_001 (Taiwan, story already drafted in the file, not merged) and wxf_001 (Wexford, register-only street lime, no story). Two trees are under the write-pass floor, so no agent dispatched. Own research stays paused. Nothing published.
