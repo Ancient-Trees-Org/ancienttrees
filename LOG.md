@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-16 reader judge: one note check closed, nothing else waiting
+
+- **Umay Nine Olive of Teos (sfh_001):** a note on it was flagged for a given fact (an age of about 1,800 years). It comes from the reader who added the tree, and the page already shows that age as a visitor's estimate, so it was closed `holds` with "already on the page". Nothing on the page changed.
+- No photographs, new trees, reports, readers' edits, copyright notices, tips or feedback were waiting. `reader_backlog.py --unjudged` was empty at the start and the end. This run changed nothing readers can see.
+
 ## 2026-12-16 reader judge: two new Central Park trees at the Pool, a winter photo for the Osage oranges
 
 - **Live: The Bald Cypress at the Pool (nyc_147)**, sent by the reader who added the Osage oranges. All four of their photos are up, and the whole-trunk shot with its ring of cypress knees leads. The name tag on the trunk is too small to read beyond its first line, so nothing is taken from it. The pin was placed by hand, so it stays approximate.

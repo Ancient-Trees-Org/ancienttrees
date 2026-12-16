@@ -947,7 +947,10 @@
    ],
    "updated_at": "2026-12-16T20:40:31.452764+00:00",
    "flagged": "2026-12-16T20:41:13",
-   "status": "open"
+   "status": "closed",
+   "outcome": "holds",
+   "what": "already on the page: the age is shown as a visitor's estimate and the site is named; the note is the reader's own, who added the tree",
+   "closed": "2026-12-16"
   },
   "p_93268936c7d94f408d689cef|ddg_001": {
    "tree_id": "ddg_001",
