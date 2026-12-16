@@ -4,6 +4,14 @@
     "2026-12-16": [
       {
         "date": "2026-12-16",
+        "kind": "verify",
+        "target": "enrich copenhagen+oslo",
+        "tokens": 90789,
+        "trees": 1,
+        "note": "Enrichment pass on 4 trees. Closed osl_010 (Naturbase factsheet link, girth 524 cm from BioFokus 2022-72). osl_008 girth not confirmed for the protected oak, osl_009 and season gaps skipped (oak only striking in acorn season), cop_064 has no source. 9 gaps recorded as dead ends for 90 days."
+      },
+      {
+        "date": "2026-12-16",
         "kind": "write",
         "target": "new-zealand",
         "tokens": 45000,

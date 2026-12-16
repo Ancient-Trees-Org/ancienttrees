@@ -14,6 +14,12 @@
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
 
+## 2026-12-16 night run (window 11:10 UTC): enrichment, Copenhagen and Oslo
+
+- **Rung 1 empty** (reader backlog clear). **Rung 2**: the scheduled iOS failure (09:47, large-text appfit, Amsterdam name overlapping the pending tag on the Collected tile) is what 518b3b51f fixes; its confirming ios.yml run was still in progress at 11:15, so not re-touched. iPhone build 51 exit rate (1 of 50) and the open Android freeze row (no test yet, cause fixes on main for build 16) need an app session, not this runner.
+- **Enrichment**: osl_010 gets its Naturbase factsheet and a girth of 524 cm (BioFokus 2022-72, stated uncertain). osl_008, osl_009 and cop_064 had nothing a source supports; 9 gaps recorded as dead ends for 90 days. Preflight 0 problems.
+- Prepare.py's other lanes (470 awaiting a writer, 3 READY leads) were not taken: the READY leads were re-judged unpublishable yesterday.
+
 ## 2026-12-16 session: 1,000 more own stories short and factual, only trees kept out of Google
 
 - **1,000 stories rewritten, 214 to 94 words on average, 429 translations along** (Hidde: "doe nu die 1.000 bomen die niet in google staan"). The most visited own trees with a long story whose page is in data/noindex.json, 393 places, 30% of visits to our own trees. Trees of one place went to one writer, so the park's history is told once.
