@@ -137,6 +137,28 @@
    "agreed": null
   },
   {
+   "id": "sight:4a0d6fdd-4e35-44da-8fdc-383ccdb4b29c",
+   "seen": "2026-12-16",
+   "kind": "photo of a tree we map",
+   "tree": "Norfolk Island Pine of the Villetta Ercole",
+   "city": "Noto",
+   "species": "Norfolk Island Pine (Araucaria heterophylla)",
+   "photo": "out/sightings/4a0d6fdd-4e35-44da-8fdc-383ccdb4b29c.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 20,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Norfolk Island Pine (Araucaria heterophylla)"
+   },
+   "verdict": "publish",
+   "reason": "The whole Norfolk Island pine of the Villetta Ercole in daylight beside San Domenico, same trunk, monument and setting as the photograph already on the page; a reader's own photograph, so it now leads and the Commons photo moves to the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:cfad9d96-f2c7-4897-97fc-35b7b815d270",
    "seen": "2026-12-15",
    "kind": "photo of a tree we map",

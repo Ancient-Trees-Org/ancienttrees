@@ -1,6 +1,11 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-16 reader judge: a reader's photograph now leads the Noto Norfolk Island pine (not_001)
+
+- **Live**: a reader's photograph from the app of the Norfolk Island pine in the Villetta Ercole, Noto: the whole tree in daylight, with Christmas lights, beside San Domenico. Compared with the Commons photograph already on the page and it is the same tree: same trunk, same tiered crown, same bust monument and same wall behind. The reader's photo leads now and the Commons one moved to the gallery. December from the photo's own date; no season set because it is an evergreen.
+- **Nothing else waiting**: no copyright notices, reports, note checks, reader edits, feedback or tips. The 33 open leads in _sightings.json are all our own account's photographs (`mine`), never judged as readers'. `reader_backlog.py --unjudged` was empty before and after.
+
 ## 2026-12-16 reader judge: the City Cemetery oak, Franklin, live (fwo_003)
 
 - **Live**: a third Franklin, Tennessee tree from the place's ambassador: a broad sawtooth oak spreading over the graves of Franklin City Cemetery (1811). Photo viewed, whole tree in daylight; hand-placed pin on the cemetery, approximate. The cemetery facts come from Wikipedia and the American Battlefield Trust. Species, girth and age are the reader's and the story says so. Intro, meta and question texts now cover three trees. Titles in seven languages.
