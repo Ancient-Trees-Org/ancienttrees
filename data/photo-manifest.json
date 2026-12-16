@@ -1676,6 +1676,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/d/db/Mollestadeika2021.jpg": {
+   "base": "bkn_001-the-mollestad-oak",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/bmd_001-candelabra-pine-of-bloemendaal.jpg": {
    "base": "bmd_001-candelabra-pine-of-bloemendaal",
    "widths": [
@@ -2382,6 +2388,18 @@
   },
   "https://ancienttrees.app/photos/bai_005-gomero-of-plaza-san-mart-n.jpg": {
    "base": "bai_005-gomero-of-plaza-san-mart-n",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/bxt_001-buxted-churchyard-yew.jpg": {
+   "base": "bxt_001-buxted-churchyard-yew",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/c/c2/Landeeiki_Grendi_040419.jpg": {
+   "base": "bgl_001-the-lande-oak",
    "widths": [
     500
    ]
@@ -4566,6 +4584,18 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/f/f1/Skjerpe-lite-Birgit-Broso.jpg": {
+   "base": "fdr_001-the-skjerpe-oak",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/9/9f/Tor%C3%B8deika-lite-Birgit-Broso.jpg": {
+   "base": "fdr_002-the-tor-d-oak",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/5/51/2015_Olive_Tree_from_Canneto_Sabino_IT.jpg": {
    "base": "far_001-l-olivo-di-canneto-sabino",
    "widths": [
@@ -5066,6 +5096,12 @@
   },
   "https://ancienttrees.app/photos/fwo_002-the-battle-of-franklin-osage-orange-30ddde6f-x1.jpg": {
    "base": "fwo_002-the-battle-of-franklin-osage-orange-30ddde6f-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/fwo_003-franklin-city-cemetery-oak.jpg": {
+   "base": "fwo_003-franklin-city-cemetery-oak",
    "widths": [
     500
    ]
@@ -5741,6 +5777,12 @@
   },
   "https://ancienttrees.app/photos/gfd_001-gresford-yew.jpg": {
    "base": "gfd_001-gresford-yew",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/b/b0/The_old_oak_of_D%C3%B8mmesmoen.jpg": {
+   "base": "gri_001-the-d-mmesmoen-oak",
    "widths": [
     500
    ]
@@ -6455,6 +6497,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/5/5e/Imperia_-_pino_del_Qeensland_-_202109241618.jpg": {
    "base": "imp_001-the-bunya-pine-of-the-palazzo-della-provincia",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/5/59/Villapalen_p%C3%A5_Letnes_1.jpg": {
+   "base": "idr_001-the-wild-apple-of-letnes",
    "widths": [
     500
    ]
@@ -7403,6 +7451,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/e/ef/Iglesia_Nuestra_Se%C3%B1ora_de_los_Remedios_%E2%80%93_Yaiza_%E2%80%93_01.jpg": {
    "base": "lnz_001-ombu-of-yaiza-church",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/e/e3/Kjoseeika-medium-Fylkesmannen-i-Vestfold.jpg": {
+   "base": "lvk_001-the-kjose-oak",
    "widths": [
     500
    ]
@@ -8449,6 +8503,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/5/54/Ashcombe_Sweet_Chestnut_%283%29.jpg": {
    "base": "lon_048-the-ashcombe-sweet-chestnut",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/lon_092-lawn-chestnut-of-carshalton-park.jpg": {
+   "base": "lon_092-lawn-chestnut-of-carshalton-park",
    "widths": [
     500
    ]
@@ -10744,6 +10804,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/not_001-norfolk-island-pine-of-the-villetta-ercole-4a0d6fdd.jpg": {
+   "base": "not_001-norfolk-island-pine-of-the-villetta-ercole-4a0d6fdd",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/9/9e/Pino_di_Norfolk_%2836668%29.jpg": {
    "base": "not_001-norfolk-island-pine-of-the-villetta-ercole",
    "widths": [
@@ -10980,6 +11046,24 @@
   },
   "https://ancienttrees.app/photos/osl_006-willow-that-fell-and-kept-growing.jpg": {
    "base": "osl_006-willow-that-fell-and-kept-growing",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/c/cb/Abbedeika_-_Elmholtveien_3_naturminne_01.jpg": {
+   "base": "osl_008-the-abbot-s-oak",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/8/83/Ullern_Terrasse-%C3%85sbakken_naturminne.jpg": {
+   "base": "osl_009-the-oak-of-ullern-terrasse",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/6/68/Risbakken_22_naturminne_02.jpg": {
+   "base": "osl_010-the-oak-of-risbakken",
    "widths": [
     500
    ]
@@ -12075,6 +12159,12 @@
   },
   "https://ancienttrees.app/photos/uio_001-many-stemmed-pine-of-la-pradera-stems.jpg": {
    "base": "uio_001-many-stemmed-pine-of-la-pradera-stems",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/e/e3/Hektnereika.jpg": {
+   "base": "rgn_001-the-hektner-oak",
    "widths": [
     500
    ]
@@ -13927,6 +14017,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/tsb_001-tisbury-yew.jpg": {
+   "base": "tsb_001-tisbury-yew",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/0/07/Kozoji_no_Kotsubugaya._A.jpg": {
    "base": "tob_001-kozoji-no-kotsubugaya",
    "widths": [
@@ -14753,6 +14849,18 @@
   },
   "https://ancienttrees.app/photos/var_009-second-cedar-of-villa-augusta.jpg": {
    "base": "var_009-second-cedar-of-villa-augusta",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/var_010-cedar-of-via-rossetti.jpg": {
+   "base": "var_010-cedar-of-via-rossetti",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/var_010-the-cedar-of-via-rossetti-3bd8959a-x1.jpg": {
+   "base": "var_010-the-cedar-of-via-rossetti-3bd8959a-x1",
    "widths": [
     500
    ]
