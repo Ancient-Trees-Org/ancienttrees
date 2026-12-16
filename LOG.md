@@ -1,6 +1,13 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-16 night run, 15:30 window: Seasons tile opens only its own season (web)
+
+- Rung 2: the red deploy of 15:07 was the lon_048 photo swap, already mended by 40e5a4f1c (Commons lead back); later deploys were still building when I looked, none confirmed green.
+- Open bug "a Seasons tile opens the viewer on every photograph": fixed on the website (the tile hands its shot indexes to the viewer, which pages inside them and hides the "n of m" counter). Test scripts/test_season_viewer.py reads the sources; I did not render it in a browser. iPhone and Android still open on all photographs, so the escaped-bug row stays open.
+- My checkout was behind main and its two old local commits conflicted on data/reader-edits-seen.json; I branched `work` from origin/main instead (`git reset --hard` was refused).
+- Nothing else: own research is paused and there are no ready leads.
+
 ## 2026-12-16 Android 16 once more: what build 15's phones told us
 
 - **A used sign-in link put the wall over a good session** (Android 15, PostHog: two phones for certain). A link can now only add a session; a refusal while somebody is in, or while the stored token is still being checked, changes nothing. UsedLinkWalk is red on the old code. The iPhone never raised the wall for it (it looks at the session), only its state was wrong; mended too.
