@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-16 night run (window from 01:52): nothing new published, one repeat-work loop closed
+
+- **Rung 1**: no new tree notes, reader backlog empty. **Rung 2**: signed-in walk failed once (01:22, save gone after reload, Settings not showing the account). I could not rerun it: dispatch is refused (403) and Chrome's driver is missing here. The two walks before it passed, so it is unexplained, not fixed; the next scheduled run decides. Web errors: one `maplibregl is not defined` and one null `textContent`, each on one page, orange. Open app BUG rows (Dutch species names on Android and iOS, the Perth tree count, the Android dead tap) are phone code with tests that cannot run on this runner; I did not touch them.
+- **NZ write pass**: nine "READY" famous NZ leads were sent to a writer for the second day running. All nine were again declined with good reasons (no single trunk, access unknown, trail closed, no pin). That cost about 96k tokens for zero trees. Cause: `leads.py --ready` ignored a "write pass: skipped" note. It now reads that wording as a decline (`NOT_READY_MARKER`), so READY drops from 10 to 2 and the same nine are not sent again.
+- Needs a look: the claim for new-zealand needed `--country "New Zealand"`, because the country lookup returns nothing for it.
+
 ## 2026-12-16 reader judge: a winter photograph of the McMinnville oak joins its gallery
 
 - **McMinnville, the Great Oak (mcm_001)**: a second reader sent a December photograph of the tree. It shows the whole oak bare, with the long limb lying along the grass, the same as on the page. It is black and white, from a camera's monochrome mode (3:2 frame, its own date), not a screenshot. So it went into the gallery as a strip photo, and the first reader's colour photograph stays the lead. season_seen bare, taken_month 12.

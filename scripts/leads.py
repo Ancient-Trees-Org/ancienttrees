@@ -361,6 +361,7 @@ NOT_READY_MARKER = re.compile(
     r"no independent second source (?:names|found)|"
     r"needs species confirmation|"
     r"before resolving whether|"
+    r"write pass:? skipped|"
     r"held as an? (?:open )?lead)\b",
     re.I)
 COUNT_DOCTRINE_WORDS = re.compile(r"\b(?:count|quota|target|overshoot)\b", re.I)
