@@ -948,8 +948,8 @@
       "story": "The small church opposite this copper beech, the Leeuwenberghkerk, was built in the 1560s as a plague house. The tree came much later. The national tree register lists it only as a beech, without mentioning the purple leaves, and says it was planted between 1890 and 1900. That makes it roughly 126 to 136 years old.",
       "how_to_recognise": "You can recognise it as the beech that faces the small Leeuwenberghkerk church directly, distinct from the other beeches further along Servaasbolwerk. It stands on Servaasbolwerk, opposite the Leeuwenberghkerk.",
       "verify_notes": "Species named 2026-09-08 from the register's own Dutch name on the cited LRMB row (the row was already the source; an earlier pass had reduced it to the genus). Alive and inspected 2024-10-25: the Bomenstichting's own inspector rated its condition 'Redelijk' (LRMB inspection layer, entry nr 1688712).",
-      "girth_cm": null,
-      "height_m": null,
+      "girth_cm": 400,
+      "height_m": 25,
       "official_register": {
         "name": "Landelijk Register Monumentale Bomen (Bomenstichting), no. 1688712",
         "url": null

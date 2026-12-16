@@ -1,6 +1,12 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-16 night run, fourth attempt: one enrichment pass, Utrecht beech measured
+
+- Rung 1 empty (reader_backlog clean). Rung 2: the iOS scheduled run failed with its test and floor jobs cancelled at 15 minutes (the look job passed); nothing to fix from a Linux runner, left to the Mac's night-qa. Web errors are single sightings below the red line. The open BUG rows are the Seasons tile on iPhone and Android (web half fixed 15:38 today) and two Android and iPhone rows waiting on builds, none testable here.
+- Enrichment, new-york+paris+london+utrecht (4 trees): utr_026 now carries the register's girth 400 cm and height 25 m (LRMB 1688712). par_078 location_site was refused by apply for lack of a source URL, lon_092 and nyc_015 stayed open (no register entry or girth for the Carshalton chestnut; Brooklyn Botanic Garden is a garden, not a small site). I first called `enrich.py --done` before any pass, saw that was wrong, reverted it, and ran the pass; the 5 unclosed gaps are now dead ends for 90 days.
+- 0 new trees; own research paused, shelf has no READY leads.
+
 ## 2026-12-16 reader judge: a heart-leaved alder in Paris's 15th goes live
 
 - New on the map: paris/par_078, the heart-leaved alder of Square Saint-Lambert (planted 1933, 18 m, 225 cm), sent through the app. Settled by the city's remarkable-trees register (no. 111640, 36 m from the reader's hand-placed pin, same species and square) and the Paris Nature plaque in their second image, read into verify_notes. Pin on the register point, approximate. French overlay entry and seven app titles added; the Paris "58 more" counts are now 59 (English and French).
