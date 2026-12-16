@@ -20519,6 +20519,37 @@
    "seen": "2026-12-16",
    "judged": "2026-12-16",
    "published_as": "franklin-tennessee/fwo_003"
+  },
+  {
+   "sighting_id": "00e9f047-d288-4b3b-afa2-464ff77ce2b9",
+   "user_id": "p_139f2003c3fe40387e0b67da",
+   "mine": false,
+   "name": "A tree I found",
+   "unsure_among": null,
+   "species": null,
+   "age": "2000",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 50.9876814915933,
+   "longitude": 0.116222563698528,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 11,
+   "photo": "p_139f2003c3fe40387e0b67da/00E9F047-D288-4B3B-AFA2-464FF77CE2B9.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-16"
   }
  ]
 }
