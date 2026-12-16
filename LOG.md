@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-16 night run: rung 2 only, two iOS fixes, smoke retry blocked
+
+- **Smoke test red (4 signed-in lines on every overlap of pushes)**: smoke_test.py already mints a second test session and retries once, but only `if os.environ.get("SUPABASE_SERVICE_KEY")`, and smoke.yml never gives that step the key, so the retry never ran (green at 00:38, red at 23:18 and 05:58 as pushes overlapped). The one-line fix is `env: SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}` on the "Smoke test in headless Chrome" step. **The push was refused** ("refusing to allow a GitHub App to create or update workflow without `workflows` permission"), so it is reverted and not live. For Hidde: add that env to the step in .github/workflows/smoke.yml.
+- **iOS red (scheduled floor run)**: appfit found the Collected tile's city tag meeting the "Pending" pill by 18 pt at the largest text size (collection-tab-full, early-adopter). The tags now stop growing at xxxLarge (CollectedTile.swift). Not run here (no Xcode on this runner), so the next ios.yml run is the proof.
+- **Perth count 13/14 (ESC-2026-12-15)**: CollectView.cityOf treated any sighting with a tree_id as linked and placed it by the nearest tree of ours at any distance, so Amy's Toodyay tree sat under Perth (85 km) until the phone's feed carried it. Now linked only when the feed has the tree (`isLinked`, test `testATreeThePhoneDoesNotHaveYetIsNotLinked`). Likely cause, symptom not reproduced; the row stays open with the test recorded, so no "fixed" mail goes out on a guess. Home.swift (the row's file) has no code path that mixes in a reader's tree.
+- Left alone: web errors orange (two types, one page each), iPhone exit rate red for build 51 (1 of 50 phones; no crash in `app_crashes.py --open`), open Android dead-tap row (waits for build 16), Dutch species row. Own research paused, so no tree work; 2 READY leads exist (Newlands Corner yew, Albert Park figs), not written this window.
+
 ## 2026-12-16 Android 16 through the test street: seven faults found and fixed, not released
 
 - **Why**: feedback 2557 (dead taps, freezes) and Hidde's "moeten we niet nog de hele tesstraat door?". Walked as the test account, then a small Android 11 phone (720x1280, text 1.3) and a small Android 17 one, without signal, in Dutch and German, then every screen beside its iPhone twin.
