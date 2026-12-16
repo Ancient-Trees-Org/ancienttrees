@@ -20692,9 +20692,36 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-16"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-16: the whole lower trunk of a bald cypress, broad, fluted and reddish-brown, a ring of knobbly cypress knees rising from the leaf litter around it, a small black name tag on the bark, the Pool behind, overcast daylight, colour. Live as new-york/nyc_147 under the closed list.",
+   "seen": "2026-12-16",
+   "judged": "2026-12-16",
+   "published_as": "new-york/nyc_147"
+  },
+  {
+   "sighting_id": "30f38b50-f078-416c-8c98-51337c5aa30c",
+   "user_id": "p_a94e34ccafeeffaec7bf9e05",
+   "mine": false,
+   "name": "",
+   "species": "Weeping Willow",
+   "age": null,
+   "girth_cm": 350,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 40.7946277974193,
+   "longitude": -73.9621799322884,
+   "near": "New York",
+   "photo": "p_a94e34ccafeeffaec7bf9e05/30F38B50-F078-416C-8C98-51337C5AA30C.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "nearest_published_m": 17,
+   "sent_for": "nyc_146",
+   "status": "published",
+   "why": "Photograph viewed 2026-12-16: an old weeping willow on the bank of the Pool, its main trunk broken off in a splintered stump, one great limb leaning away from it and still trailing thin hanging twigs, water behind, overcast daylight, colour. Live as new-york/nyc_148 under the closed list.",
+   "seen": "2026-12-16",
+   "judged": "2026-12-16",
+   "published_as": "new-york/nyc_148"
   }
  ]
 }

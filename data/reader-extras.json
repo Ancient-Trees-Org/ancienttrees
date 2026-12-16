@@ -2153,6 +2153,26 @@
    },
    "tree": "turin/tor_003"
   },
+  "76e80f98-75f5-41e4-8580-c33b871f7e9a": {
+   "extras": {
+    "1": {
+     "date": "2026-12-16",
+     "file": "nyc_147-the-bald-cypress-at-the-pool-76e80f98-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-16",
+     "file": "nyc_147-the-bald-cypress-at-the-pool-76e80f98-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-16",
+     "file": "nyc_147-the-bald-cypress-at-the-pool-76e80f98-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "new-york/nyc_147"
+  },
   "78b88780-f090-4c13-8360-95570ebe3113": {
    "extras": {
     "1": {

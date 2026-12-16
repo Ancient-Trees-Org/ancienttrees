@@ -11862,8 +11862,27 @@
    "date": "2026-12-16"
   },
   "76e80f98-75f5-41e4-8580-c33b871f7e9a": {
-   "outcome": "lead",
-   "date": "2026-12-16"
+   "outcome": "published",
+   "date": "2026-12-16",
+   "tree_id": "nyc_147"
+  },
+  "b974d77a-1428-4ab0-94d5-76b63745b846": {
+   "outcome": "added",
+   "date": "2026-12-16",
+   "tree_id": "nyc_146",
+   "city_slug": "new-york",
+   "file": "nyc_146-the-osage-oranges-by-central-park-west-b974d77a.jpg",
+   "reason": "The same reader's closer view of the Osage oranges inside the park wall on Central Park West: a crooked tree with dark twisting limbs and furrowed reddish-brown bark, the wall and the brick apartment towers across the avenue behind. Bare, grey sky, so the daylight lead in colour stays; this one join",
+   "lat": 40.7944569484976,
+   "lon": -73.962569027178,
+   "extras": 0,
+   "pin_checked": "2026-12-16"
+  },
+  "30f38b50-f078-416c-8c98-51337c5aa30c": {
+   "outcome": "published",
+   "date": "2026-12-16",
+   "tree_id": "nyc_148",
+   "reason": "Not the Osage oranges: a big old weeping willow on the bank of the Pool, its main trunk broken off and splintered with one great leaning limb still alive, the water behind. The reader named it a weeping willow. A tree of its own."
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

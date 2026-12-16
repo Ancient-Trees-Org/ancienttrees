@@ -298,6 +298,103 @@
    "agreed": null
   },
   {
+   "id": "sight:b974d77a-1428-4ab0-94d5-76b63745b846",
+   "seen": "2026-12-16",
+   "kind": "photo of a tree we map",
+   "tree": "The Osage Oranges by Central Park West",
+   "city": "New York",
+   "species": "Osage Orange (Maclura pomifera)",
+   "photo": "out/sightings/b974d77a-1428-4ab0-94d5-76b63745b846.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 49,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Osage Orange (Maclura pomifera)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed and laid beside the page's photo: the same crooked, twisting Osage oranges inside the park wall on Central Park West, the brick towers across the avenue behind, bare in winter. Into nyc_146's gallery behind the daylight lead; the photo's fix moved the hand-placed pin 49 m.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:30f38b50-f078-416c-8c98-51337c5aa30c",
+   "seen": "2026-12-16",
+   "kind": "photo of a tree we map",
+   "tree": "The Osage Oranges by Central Park West",
+   "city": "New York",
+   "species": "Osage Orange (Maclura pomifera)",
+   "photo": "out/sightings/30f38b50-f078-416c-8c98-51337c5aa30c.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 350,
+   "match": "distance",
+   "distance_m": 17,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Osage Orange (Maclura pomifera)"
+   },
+   "verdict": "publish",
+   "reason": "other_tree: sent for the Osage oranges nyc_146, but the photograph shows a broken old weeping willow on the bank of the Pool. Not put on nyc_146; judged as a new tree and live as new-york/nyc_148.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:76e80f98-75f5-41e4-8580-c33b871f7e9a",
+   "seen": "2026-12-16",
+   "kind": "a tree we do not map",
+   "tree": "Bald Cypress in New York",
+   "city": null,
+   "species": "Bald Cypress",
+   "photo": "p_a94e34ccafeeffaec7bf9e05/76E80F98-75F5-41E4-8580-C33B871F7E9A.jpg",
+   "reader_note": "Size. A few smaller same species are nearby.",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Bald Cypress"
+   },
+   "verdict": "publish",
+   "reason": "Four photographs viewed: a broad fluted bald cypress on the bank of the Pool, ringed by cypress knees, a park name tag on the trunk. Somewhat special and plainly public; live as new-york/nyc_147, the hand-placed pin approximate, the whole-trunk photo leading and the other three in the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:30f38b50-f078-416c-8c98-51337c5aa30c",
+   "seen": "2026-12-16",
+   "kind": "a tree we do not map",
+   "tree": "",
+   "city": "New York",
+   "species": "Weeping Willow",
+   "photo": "p_a94e34ccafeeffaec7bf9e05/30F38B50-F078-416C-8C98-51337C5AA30C.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 350,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": {
+    "score": 1.326,
+    "via": "girth",
+    "note": "133% of the genus reference (264 cm, n=1, max 264)  THIN: fewer than ten records, treat as a hint"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: an old weeping willow on the Pool's bank whose main trunk is broken off in a splintered stump, one great limb living on, about 3.5 m round by the reader's measure. Stands out in its setting; live as new-york/nyc_148 with the reader's pin (approximate).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:cfad9d96-f2c7-4897-97fc-35b7b815d270",
    "seen": "2026-12-15",
    "kind": "photo of a tree we map",

@@ -13,6 +13,14 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-16 reader judge: two new Central Park trees at the Pool, a winter photo for the Osage oranges
+
+- **Live: The Bald Cypress at the Pool (nyc_147)**, sent by the reader who added the Osage oranges. All four of their photos are up, and the whole-trunk shot with its ring of cypress knees leads. The name tag on the trunk is too small to read beyond its first line, so nothing is taken from it. The pin was placed by hand, so it stays approximate.
+- **Live: The Broken Willow at the Pool (nyc_148).** It was sent as a photo of the Osage oranges nyc_146, but it shows an old weeping willow with a broken-off top (other_tree), so it is now a tree of its own. The pin is approximate, and the reader's girth of about 3.5 m is in the story as theirs.
+- **nyc_146 Osage oranges:** the same reader's winter photo is in the gallery behind the daylight lead. Laid beside the page's photo, it shows the same park wall, the same towers and the same crooked limbs. The photo's fix moved the hand-placed pin 49 m (now confirmed).
+- Central Park's park page and the New York texts count 11 and 37 trees now. Titles are in seven languages.
+- No reports, note checks, readers' edits, copyright notices or feedback were open. `reader_backlog.py --unjudged` was empty at the start and the end.
+
 ## 2026-12-16 night run, fourth attempt: nothing to do
 
 - **Did nothing useful.** No claims, 0 READY leads. The only unwritten verified trees are taiwan (1) and wexford (1), both under the six-candidate floor; the other research files are stale or flagged duplicates and id clashes. The scheduled iOS "failures" (run 49838403840) were jobs cancelled by newer pushes, not test failures. A push-triggered iOS run was still going at the end.
