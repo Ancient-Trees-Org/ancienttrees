@@ -14,6 +14,12 @@
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
 
+## 2026-12-16 night run, later attempt: nothing left to start
+
+- No claims standing; the only READY lead is a reader's Varese cedar (3bd8959a, GPS fix, 6 m girth), which the reader judge owns and had just received. No verified-but-unwritten trees beyond Taiwan(1) and Wexford(1), too few for a pass. Own research is paused, enrich says nothing to do, recognise has nothing stuck, the open BUG rows wait on readers' confirmation.
+- iOS scheduled failure is the large-text appfit overlap already fixed by 518b3b51f (a push run is building). One mail quote (bne_023 poinciana, 12 words) is season colour, not a fact, left off.
+- Shipped nothing in this attempt.
+
 ## 2026-12-16 write pass: Norway's three READY leads, app first
 
 - **Three Norwegian trees in the app** (no web page, APP FIRST): Asbjørnsen's Oak at Nedre Fjeldstad, Gjerdrum (gjd_001, 600 to 1,000 years with the dispute in the story, OSM-confirmed pin, seen from Fjælstadgrenda 170 m off); the Gunnestad Oak, Sande, Holmestrand (hmt_001, 25 m, storm-damaged in 2000, register pin, seen from Gamle Sørlandske some 30 m off); Bjønnafurua, Druggudalen, Orkland (okl_001, Norway's biggest measured pine, volume 12.3 or 14.23 m3 as the sources disagree, approximate pin from peakbook). Each a new one-tree place, all flagged, none with a photograph; seven-language titles added. Yesterday's doubts answered: register condition "not threatened" for both oaks, distances to the public road measured on OSM, the pine's pin labelled approximate.
