@@ -58,6 +58,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+
+## 2026-12-16 release check, Android: ready, 15 of 15
+
+- **Every stage green the first time**, on the app code of 03efbc6d3, from 23:28 to 01:43. Run folder `.claude/worktrees/keuring-2026-12-15/out/release-check/2026-12-15-2328-android`. The tree card that "did nothing" did not come back, though this run still had the old ButtonWalk; the crash in SlotWriter and the SignInFormWalk timeout did not come back either. Not seeing them once does not explain them.
+- **ios.yml on main was red twice for want of a Mac at GitHub**, not for a test: run 49663439570 has its test job green and its `look` job never got a runner. That job was started again.
 ## 2026-12-16 session: Android's nightly "dead tree card" was the test, not the app
 
 - **GitHub's button walk (red most nights since 12-08) tapped a tile that was not on the page.** A lazy list makes its next row ahead; the walk read that tile at 0,0 and tapped where nothing is drawn (Discover in Cadiz, label Tavira). ButtonWalk now skips tiles that are placed nowhere, and a dead button names itself and its spot. Proven on GitHub on Discover and Discover in Cadiz, signed in. This is not the reader's dead tap (2557): that row stays open.
