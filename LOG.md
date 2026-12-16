@@ -1,6 +1,10 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-16 night run (third attempt): nothing to ship
+
+- Pulled state: no claims standing, no READY leads, own research paused, every verified file in the open countries (Norway, Sweden, NZ) is already published. Remaining `--pending` entries are stale files or duplicates/id clashes that need hand checks, not stories. Nothing shipped.
+
 ## 2026-12-16 night run (second attempt): Tōtara species page
 
 - **Added**: an intro for Tōtara (data/species/totara.json), the biggest species gap with a real subject: five New Zealand trees, from the Pouakani Tōtara (12.18 m round, 42.7 m tall) to Akaroa's, which the Department of Conservation says may be 2,000 years old. Written from our own five entries only. Preflight 0 problems. pagegaps still lists it, because it expects the slug `t-tara` and this one is `totara`; the site reads the slug from the file.
