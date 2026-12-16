@@ -788,8 +788,11 @@
    },
    "verdict": "hold",
    "reason": "doubt_photo: the three photographs are phone screenshots (letterbox bars, no camera data), so the maker is unknown; a gold ginkgo by the Augusto Conti bust in a small Florence piazza, special enough, goes live on their yes. Standard mail queued.",
-   "hidde": null,
-   "agreed": null
+   "hidde": "both holds can go live if user tells us they made them tehmselves right",
+   "agreed": true,
+   "shown": [
+    "2026-12-15"
+   ]
   },
   {
    "id": "lead:cdddb1a4-5b52-4a77-8b61-102476f149f7",
@@ -816,8 +819,11 @@
    },
    "verdict": "hold",
    "reason": "doubt_photo: three phone screenshots (738x1600, letterbox bars, no camera data) of a big saucer magnolia in full bloom on a Florence crossroads verge; somewhat special, live on the reader's yes, standard mail queued",
-   "hidde": null,
-   "agreed": null
+   "hidde": "both holds can go live if user tells us they made them tehmselves right",
+   "agreed": true,
+   "shown": [
+    "2026-12-15"
+   ]
   },
   {
    "id": "sight:59520f7e-fd21-4b21-b4c9-6fabf05696f5",
@@ -958,8 +964,12 @@
    "measure": null,
    "verdict": "hold",
    "reason": "doubt_location: a sacred fig in leaf in a walled stone courtyard, pinned by hand in Lexington, Tennessee where it cannot grow; the reader is asked where it stands",
-   "hidde": null,
-   "agreed": null
+   "hidde": "the other two trees are great - what s the problem",
+   "agreed": false,
+   "shown": [
+    "2026-12-13",
+    "2026-12-14"
+   ]
   },
   {
    "id": "lead:fbc6b2cd-171d-4b1c-89e5-7d8afe75ced6",
@@ -1328,8 +1338,11 @@
    },
    "verdict": "hold",
    "reason": "no_location: app sent 0,0 as the fix and the photo has no EXIF; a striking twisted veteran on parkland, goes live once placed; standard reply asks where it stands",
-   "hidde": null,
-   "agreed": null
+   "hidde": "the other two trees are great - what s the problem",
+   "agreed": false,
+   "shown": [
+    "2026-12-14"
+   ]
   },
   {
    "id": "lead:6fb76094-d18a-4707-b539-ae0922945bd5",
@@ -1758,8 +1771,11 @@
    },
    "verdict": "hold",
    "reason": "doubt_photo: a striking looped Aleppo pine on the Citadel of Victoria, Gozo (photo GPS), but all three photographs carry the text 'ant' over the corner, and text over an image keeps it off the page (Hidde, 2026-12-10). No clean photo to lead; no mail.",
-   "hidde": null,
-   "agreed": null
+   "hidde": "the aleppo pine is. beatufiul foot of the fruit? cannot be aded/",
+   "agreed": false,
+   "shown": [
+    "2026-12-14"
+   ]
   },
   {
    "id": "lead:59ff3fdc-ac5c-45e0-b94a-4707d7cca558",
@@ -1814,8 +1830,11 @@
    },
    "verdict": "hold",
    "reason": "doubt_photo: text 'ant' laid over the photograph's corner keeps it off the page (Brimmon Oak rule); a multi-stemmed roadside black poplar south of Chesterfield, held with no mail, as this reader's Gozo pine the same day",
-   "hidde": null,
-   "agreed": null
+   "hidde": "doesnt seem rare, i say hold",
+   "agreed": true,
+   "shown": [
+    "2026-12-14"
+   ]
   },
   {
    "id": "sight:5a408805-452e-4139-8780-fdb0ba69b7dc",
@@ -1908,8 +1927,12 @@
    },
    "verdict": "hold",
    "reason": "doubt_photo: a phone screenshot (status bar, navigation bar) of the Verona ginkgo in autumn gold; plainly this tree, but a screenshot waits for its maker's yes. Collection-only sighting, no submissions row, so no mail could go.",
-   "hidde": null,
-   "agreed": null
+   "hidde": "ja gingko wachten op antwoord",
+   "agreed": true,
+   "shown": [
+    "2026-12-12",
+    "2026-12-13"
+   ]
   },
   {
    "id": "sight:9e7bb78d-da5b-4aa9-bd9a-1c6b58621386",
@@ -2659,8 +2682,12 @@
    "measure": null,
    "verdict": "hold",
    "reason": "not_special: looked at the photograph; a mid-sized planted date palm in a square's planting bed, one of several, not standing out in its setting",
-   "hidde": null,
-   "agreed": null
+   "hidde": "Op hold laten",
+   "agreed": true,
+   "shown": [
+    "2026-12-12",
+    "2026-12-13"
+   ]
   },
   {
    "id": "sight:03230d43-a938-49a8-8f37-7613dd3bc4a0",
@@ -3384,7 +3411,10 @@
    "verdict": "hold",
    "reason": "doubt_photo: sent for the Trephina ghost gum but shows a Mediterranean olive behind a kerb, with a stock or generated polish and no camera date; became a lead and is held until they say they took it. Collection-only sighting, so no mail route.",
    "hidde": null,
-   "agreed": null
+   "agreed": null,
+   "shown": [
+    "2026-12-11"
+   ]
   },
   {
    "id": "lead:b7540fe6-ae24-4b17-92e6-d357c1b92375",
