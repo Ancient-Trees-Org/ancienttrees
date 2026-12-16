@@ -70,6 +70,12 @@
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
 
+## 2026-12-16 session: 1.0.8 build 52 made, in Hidde's Organizer
+
+- **Archived with release.py from 921d53390** on Hidde's "Ja, maak build 52"; not uploaded, that is his. Catalogue refreshed to 5,548 trees, build number 51 to 52, symbol map in data/crash-symbols. Signature checked.
+- **Behind it**: release check 26 of 26 on 2026-12-15; after it only the Perth count and the grey example address changed in the app. ios.yml green on 518b3b51f (first try had no Mac at GitHub), the same suite green on this Mac (440 passed, 3 skipped), and Hidde signed in on his own iPhone with the code from a real mail.
+- **Next, Hidde**: upload, five minutes from TestFlight, submit with the phased release. After the version exists in App Store Connect and before submit: `python3 scripts/asc_screenshots.py --drop 0-hero.png` takes the opener photo off. 1.0.7 stays paused, 30 days at most.
+
 ## 2026-12-16 reader judge: a cedar in Varese live
 
 - **Live**: varese/var_010, The Cedar of Via Rossetti, a reader's tree from the app. It's a big cedar with many stems in a private villa garden in Robarello, seen over its wall from the street. Pin confirmed from the photograph's GPS, which was taken on the street. Species left at genus (the reader says Lebanon). Their 6 m girth and 100 years are on the page as theirs. Their second photograph is in the gallery. Varese's intro, meta, FAQ and question texts now count ten trees; titles added in seven languages.
