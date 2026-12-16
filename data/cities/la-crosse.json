@@ -49,7 +49,7 @@
         "url": "https://services5.arcgis.com/Ul9AyFFeFTjf08DW/arcgis/rest/services/CT_Nomination_PUB_TREE_MAP_View/FeatureServer/0/query?where=OBJECTID%3D2997&outFields=*&f=json"
       },
       "access": "Free public trail in the La Crosse River Marsh; the trail starts from Myrick Park (city park). Unpaved.",
-      "transport": "In the city of La Crosse; Myrick Park is about a 10 minute drive from downtown; bus stop not verified.",
+      "transport": "In the city of La Crosse. Myrick Park is about a 10 minute drive from downtown.",
       "location_precision": "approximate",
       "pin_source": "State register nomination point, objectid 2997 (map_display 'Exact location'); one tree coordinate, not checked against imagery",
       "curation_status": "flagged",

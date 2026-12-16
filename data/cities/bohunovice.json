@@ -27,7 +27,7 @@
       "id": "boh_001",
       "name": "Hromuv Oak",
       "species": "Pedunculate Oak (Quercus robur)",
-      "age_estimate": "300 to 450 years (disputed, see notes)",
+      "age_estimate": "300 to 450 years, sources disagree",
       "age_min": 300,
       "age_max": 450,
       "girth_cm": 630,
@@ -43,7 +43,7 @@
         "https://cs.wikipedia.org/wiki/Hrom%C5%AFv_dub (measured 2004, citing the AOPK register)",
         "https://drusop.nature.cz/ost/chrobjekty/pstromy/index.php?frame&SHOW_ONE=1&ID=12437"
       ],
-      "access": "Free, reached on foot or by bike along an unmarked dusty field track between the villages of Hlusovice and Chomoutov; no formal tourist trail. One source describes the surrounding ground loosely as private agricultural land, but no gate, fence or restriction on the tree itself was found; flagging rather than blocking.",
+      "access": "Free, reached on foot or by bike along an unmarked dusty field track between the villages of Hlusovice and Chomoutov; no formal tourist trail. The land around it may be private farmland. There is no gate or fence at the tree.",
       "transport": "No public transport to the exact spot; Bohunovice/Chomoutov area is on regional bus routes, tree is a field-track walk from the nearest stop.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
@@ -51,7 +51,7 @@
         "type": "own_place",
         "place": "Bohunovice, Czech Republic"
       },
-      "story": "Two information boards stand beside this oak and they disagree with each other. One says the tree is 300 years old, the other says 438. Nobody has settled it, and the Czech Wikipedia entry records the discrepancy rather than choosing, which is the honest position: somewhere between three hundred and four hundred and fifty years, with the boards themselves as the evidence of how loosely that is known.\n\nWhat the oak is agreed to be is a survivor. It is described as the last of the oaks planted to hold the embankments of the Velky rybnik, the Great Fishpond founded in 1577, and it stands near where the Strazna bouda, the guard cottage, used to be. The cottage is gone and so is the rest of the planting. The tree is 630 centimetres round, up from 600 when it was measured in 2004, and 27 metres tall.\n\nIt has been protected since 2005 and had tree surgery in March 2011. In 2010 it won Czech Tree of the Year and went on to represent the country in the European competition.\n\nGetting to it is deliberately unglamorous. A dusty field track runs between Hlusovice and Chomoutov, unmarked and unsignposted, walkable or better on a bike, and the oak is simply standing beside it in the fields. There is no gate and nothing to pay.",
+      "story": "Two information boards stand beside this oak. One says it is 300 years old and the other says 438, and the question has not been settled. It is said to be the last of the oaks planted to hold the banks of the Velky rybnik, a great fishpond founded in 1577.\n\nThe oak is 27 metres tall and 6.30 metres round, up from 6 metres in 2004. It has been protected since 2005. In 2010 it won Czech Tree of the Year and went on to the European competition.",
       "photo": {
         "url": null,
         "license": null,

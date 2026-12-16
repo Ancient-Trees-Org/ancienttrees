@@ -46,7 +46,7 @@
         "name": "Wisconsin DNR Champion Tree Program, public-property champions layer (state public record)",
         "url": "https://services5.arcgis.com/Ul9AyFFeFTjf08DW/arcgis/rest/services/CT_Nomination_PUB_TREE_MAP_View/FeatureServer/0/query?where=OBJECTID%3D3005&outFields=*&f=json"
       },
-      "access": "State forest grounds; the register says use the headquarters parking lot and walking paths. A vehicle admission sticker is likely required for cars (not confirmed this pass).",
+      "access": "State forest grounds. Use the headquarters parking lot and the walking paths. A vehicle admission sticker is likely required for cars.",
       "transport": "Rural, about 50 minutes by car south-west of Milwaukee, near Eagle. No public transport.",
       "location_precision": "approximate",
       "pin_source": "State register nomination point, objectid 3005 (map_display 'Exact location'); one tree coordinate, not checked against imagery",

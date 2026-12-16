@@ -41,7 +41,7 @@
         "longitude": 153.029758,
         "neighbourhood": "City Botanic Gardens"
       },
-      "story": "Moreton Bay figs do not so much grow as advance. This one holds a 23 metre crown on buttress roots that leave the trunk above knee height and run into the ground like low walls, with two metres of trunk standing behind them.\n\nIt sits on the path to Old Government House, the oldest public building in Queensland and now part of a university campus, so the tree is what you look at while walking between two versions of the same city. The record comes from the National Trust of Australia's significant tree database, which dates the planting to somewhere between 1864 and 1884, during the curatorship of Walter Hill. Hill was appointed the gardens' first curator in 1855 and spent decades planting the ground out. A twenty year window is as precise as the paperwork gets, and nobody has narrowed it since.\n\nThat one record is also the whole of the evidence. We have not found a second write-up dealing with this specimen rather than with the gardens' figs in general, so read the date and the age as the Trust's account rather than as a settled fact. The tree itself needs no defending. Good condition, no fence, no ticket, and buttresses you can put a flat hand against.",
+      "story": "The roots of this Moreton Bay fig leave the trunk above knee height and run into the ground like low walls. It is 23 metres high, and the trunk is about two metres thick.\n\nThe National Trust of Australia says it was planted between 1864 and 1884, when Walter Hill was in charge of the gardens. He became their first curator in 1855. The path beside it leads to Old Government House, the oldest public building in Queensland.",
       "verified_sources": [
         "https://trusttrees.org.au/tree/QLD/Brisbane/Brisbane_City_Botanic_Gardens_Alice_Street_4",
         "https://www.brisbane.qld.gov.au/things-to-see-and-do/council-venues-and-precincts/parks/city-botanic-gardens",
@@ -245,7 +245,7 @@
         "longitude": 153.0304219,
         "neighbourhood": "City Botanic Gardens"
       },
-      "story": "The first recorded act of gardening on this ground was a felling. In 1826 an older crows ash was cut down here to mark the spot where the Moreton Bay penal settlement would put its government garden, and the ground has been a garden ever since.\n\nThe tree standing there now is not that tree, and no record suggests any descent between them. It was planted in 1884, is 21 metres tall and a metre through the trunk, and belongs to a genus named for Matthew Flinders, who charted this coast three decades before the settlement that cleared its predecessor.\n\nCrows ash is a rainforest hardwood, sold as Australian teak, and its seed capsules are the detail worth looking down for: woody, covered in short spines, and splitting open into five parts like a carved wooden flower. They end up on the grass under the tree, which stands between the formal flower garden and the river.\n\nOne caution about the dating. A single record carries this tree, the National Trust of Australia's significant tree database, and we found no second source naming this individual, although the gardens are separately documented as holding native Flindersia of the same era. So 1884 is the Trust's date rather than a corroborated one, and the age here is stated on one authority.",
+      "story": "Brisbane's botanic gardens began with a crows ash being cut down. That was in 1826, to mark the place where the Moreton Bay penal settlement would have its government garden. This one was planted in 1884, according to the National Trust of Australia, and is 21 metres high.\n\nCrows ash is a rainforest tree with hard wood that is sold as Australian teak. Its seed capsules are woody and spiny and open into five parts, like a carved flower. The scientific name, Flindersia, honours Matthew Flinders, who charted this coast.",
       "verified_sources": [
         "https://trusttrees.org.au/tree/QLD/Brisbane/Brisbane_City_Botanic_Gardens_Alice_Street_14",
         "https://www.brisbane.qld.gov.au/things-to-see-and-do/council-venues-and-precincts/parks/city-botanic-gardens",
@@ -502,7 +502,7 @@
         "longitude": 153.029554182,
         "neighbourhood": "City Botanic Gardens"
       },
-      "story": "It was planted in 1869 to be looked at, and the staging still works. Walk in from Alice Street and it is there on your left, positioned so that arriving visitors would meet it, which is what Walter Hill intended when he put it in during his curatorship of the gardens.\n\nThis is big-leaf mahogany, the species behind most of what the world sells as mahogany. Across its native range in Central and South America it has been logged hard enough to sit under CITES protection. Here nobody has ever come for the timber, and 157 years have produced a tree 22 metres tall, a metre through the trunk and a little over three metres around.\n\nWorth knowing before you go looking, because these gardens hold two mahoganies planted eight years apart. The other is Swietenia mahagoni, a different species, planted in 1861 and standing about 400 metres away in the middle of the rainforest section. This one is the Alice Street tree, the big-leaf, near the entrance rather than deep in the planting.\n\nQueensland had been a colony in its own right for ten years when it went into the ground, and Brisbane was still a small colonial town rather than a city.\n\nThe planting date, like everything else here, comes from the National Trust of Australia's significant tree register, which recorded the tree in good condition in 2014 and is the only source we found naming it.",
+      "story": "Walter Hill, who ran these gardens, planted this mahogany in 1869 near the entrance so that visitors would see it as they came in. The date comes from the National Trust of Australia. It is now 22 metres high and a little over three metres round.\n\nBig-leaf mahogany gives most of the mahogany sold in the world. In Central and South America, where it comes from, so much has been cut that the trade is now controlled by an international treaty. A second mahogany of another species, planted in 1861, grows in the rainforest section of the gardens.",
       "verified_sources": [
         "https://www.trusttrees.org.au/tree/QLD/Brisbane/Brisbane_City_Botanic_Gardens_Alice_Street_10",
         "https://www.brisbane.qld.gov.au/things-to-see-and-do/council-venues-and-precincts/parks/city-botanic-gardens",
@@ -608,7 +608,7 @@
         "address": "Newstead Park, near Newstead House, 191A Breakfast Creek Road, Newstead QLD 4006",
         "latitude": -27.4426696,
         "longitude": 153.0461803,
-        "neighbourhood": "Newstead Park, Newstead, in the grounds near Newstead House (about 160m from the Cunningham fig published as bne_016)"
+        "neighbourhood": "Newstead Park, Newstead, in the grounds near Newstead House"
       },
       "verified_sources": [
         "https://www.abc.net.au/gardening/how-to/newstead-house/9428718",
@@ -618,8 +618,8 @@
       "transport": "Breakfast Creek Rd at Evelyn St bus stop (routes 227, 300), about 2 minutes' walk. Bowen Hills rail station about 9 minutes' walk.",
       "location_precision": "approximate",
       "curation_status": "flagged",
-      "story": "The house went up in 1846, and this tree was probably already standing. That is the entire basis for its age: Gardening Australia looked at the crows ash in the grounds of Newstead Park, judged that it predated the building, and put it at over 160 years. Nobody taped the trunk and nobody counted a ring, so read that number as a floor rather than a measurement.\n\nCrows ash is a rainforest hardwood from the Queensland coast, milled and sold as Australian teak, hard enough that it went into floorboards and railway carriages. The detail worth looking down for is the seed capsule: woody, covered in short blunt spines, splitting into five boat-shaped parts that end up scattered on the grass under the crown.\n\nIt shares the park with the tree everybody comes for, the hollowed Cunningham's fig on the entrance roundabout with a loudspeaker in the garden bed beside it, about 160 metres away. This one has no speaker and no plaque, which is why it takes more looking for.\n\nTwo honesty notes. A single organisation carries this tree, an ABC gardening segment and its companion factsheet, and nothing else we searched names it, so both the age and the identification rest on that one account. And the pin marks the house rather than the trunk, because the source places the tree in the grounds without saying where in them. If you can put us on the exact spot, tell us.",
-      "how_to_recognise": "You can recognise it by the seed capsules on the grass beneath it, woody and blunt-spined, splitting into five boat-shaped parts. It stands in the open grounds about 160 metres from the fig, with no plaque and no speaker."
+      "story": "This crows ash is probably older than Newstead House, the house in the same park, which was built in 1846. The television programme Gardening Australia thought so, and put the tree at over 160 years. Its age has not been measured.\n\nCrows ash comes from the rainforests of the Queensland coast. The wood was sold as Australian teak and used for floors and railway carriages. The seed capsules are woody with blunt spines and split into five parts shaped like little boats.",
+      "how_to_recognise": "You can recognise it by the seed capsules on the grass beneath it, woody and blunt-spined, splitting into five boat-shaped parts. It stands in the open grounds near Newstead House, with no plaque."
     },
     {
       "id": "bne_018",
@@ -861,7 +861,7 @@
       "name": "The Fig of Monier Road Park",
       "species": "Moreton Bay Fig (Ficus macrophylla)",
       "location": {
-        "address": "Monier Road Park, Darra, Brisbane (the pin marks the area; the exact spot in the park is not known yet)",
+        "address": "Monier Road Park, Darra, Brisbane",
         "latitude": -27.5568901319074,
         "longitude": 152.958663333108,
         "neighbourhood": "Darra"
@@ -869,7 +869,7 @@
       "story": "A fig in Monier Road Park in Darra, in Brisbane's south-west. It has no single trunk; roots that dropped from the branches have thickened into dozens of new stems. A visitor knows it as a Moreton Bay fig. Our pin marks the park, not the tree.",
       "how_to_recognise": "A lone fig on an open lawn whose low dome of glossy leaves is far wider than it is tall, standing on a mound of roots with dozens of stems and hanging roots fused together in place of a single trunk.",
       "verified_sources": [],
-      "access": "Free, in Monier Road Park, Darra, a public park. Our pin marks the area of the park the visitor placed it in, not the tree itself.",
+      "access": "Free, in Monier Road Park, Darra, a public park. The map position marks the area of the park, not the tree itself.",
       "curation_status": "flagged",
       "location_precision": "approximate",
       "pin_source": {

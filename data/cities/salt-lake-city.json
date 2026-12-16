@@ -174,11 +174,11 @@
         "https://en.wikipedia.org/wiki/Salt_Lake_Tabernacle",
         "https://newsroom.churchofjesuschrist.org/article/temple-square-renovation-update-february-2025"
       ],
-      "access": "Free; Temple Square grounds are open to visitors daily (grounds hours set by the owner, the church)",
+      "access": "Free; Temple Square grounds are open to visitors daily (grounds hours set by the owner, the church). The square is being renovated, with the work expected to finish by the end of 2026; the west side, where the Tabernacle stands, reopened in February 2025.",
       "transport": "Downtown; Temple Square is a short walk from the Temple Square or Gallivan Center TRAX stops",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "Utah's biggest wych elm is a European tree growing at the corner of one of the most recognisable buildings in the American West. The state's register measured it in 2019 at 25.6 metres tall, with a trunk 414 centimetres round and a crown 22.9 metres across, and ranks it first of its species in Utah. It stands at the northeast corner of the Tabernacle on Temple Square.\n\nWych elm is native to Europe, from the Scottish glens to the mountains of the east, and Dutch elm disease has taken enormous numbers of mature ones there. A trunk over four metres round, standing in a city block in the Great Basin, is a tree many European parks no longer have.\n\nThe building beside it was raised between 1864 and 1867, first used for the church's October 1867 conference and dedicated in 1875. No source we have found says when the elm was planted, so we cannot say how much of the Tabernacle's history it has stood beside.\n\nThe square has been under a long renovation centred on the Salt Lake Temple, expected to finish by the end of 2026. The whole west side of the square, where the Tabernacle stands, has been open to visitors again since February 2025, and an observation logged at this spot in September 2026 shows a tree standing there. Entry to the grounds is free.\n\nNobody has dated it. If you know, tell us.",
+      "story": "The biggest wych elm in Utah stands at the corner of the Tabernacle on Temple Square. The state measured it in 2019 at 25.6 metres tall and 4.14 metres round, with a crown 22.9 metres wide.\n\nThe species comes from Europe, where Dutch elm disease has killed huge numbers of mature elms, so many European parks no longer have one this size. When this one was planted is not recorded. The Tabernacle beside it was built between 1864 and 1867.",
       "how_to_recognise": "You can recognise it by its size, 414 centimetres round and 25.6 metres tall, with a crown about 23 metres wide. It stands at the northeast corner of the Tabernacle on Temple Square.",
       "photo": {
         "url": null,
@@ -252,11 +252,11 @@
         "https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/Big_Trees/FeatureServer/0"
       ],
       "access": "Free; Mount Olivet is a public cemetery, open in daylight",
-      "transport": "East bench; reached by car or bus, no walk time established",
+      "transport": "East bench; reached by car or bus",
       "location_precision": "approximate",
       "curation_status": "flagged",
-      "story": "Utah's champion small-leaved lime has a trunk 4.11 metres round, and its crown is almost as wide as the tree is tall.\n\nThe state's big tree register, kept by the Utah Division of Forestry, Fire and State Lands, measured it in 2016: 21.0 metres tall, with a spread of 20.7 metres. In the United States this species usually goes by littleleaf linden, and this is the largest one the register knows of in the state. It stands in Mount Olivet Cemetery, and the register marks it as open to the public.\n\nThat is where the certainty ends. The register's own record disagrees with itself: its street address points to the west side of the city, while its coordinate sits on the east bench. Our pin follows the coordinate and is approximate, and in a cemetery this size that leaves you looking among a great many trees. The register's measurements are the best guide: a lime this broad, with a trunk over four metres round, should not be easy to confuse with its neighbours.\n\nThe 2016 measurement is also the last sighting we have, so we cannot promise the tree is still standing. Nobody has dated it. If you find it, tell us where exactly it stands and how it looks, and if you know when it was planted, tell us that too. Come in July, when this species carries its small, scented flowers, later than most limes.",
-      "how_to_recognise": "You can recognise it by its size: a trunk 4.11 metres round and a crown about 20 metres across, the state champion of its species. It stands somewhere in Mount Olivet Cemetery; our pin is approximate.",
+      "story": "This is the largest small-leaved lime on Utah's list of big trees. Americans call the species littleleaf linden. When the state measured it in 2016 the trunk was 4.11 metres round, the tree was 21 metres tall and the crown was almost as wide, 20.7 metres.\n\nIt flowers in July, later than most limes, with small scented flowers.",
+      "how_to_recognise": "You can recognise it by its size: a trunk 4.11 metres round and a crown about 20 metres across, the state champion of its species. It stands in Mount Olivet Cemetery.",
       "best_time": {
         "months": [
           7
@@ -289,7 +289,7 @@
         "url": "https://utahurbanforest.org/amazing-trees/big-tree-directory/bur-oak-salt-lake-city"
       },
       "access": "Free. The International Peace Gardens in Jordan Park (city-owned) list opening 7 am to 11 pm year round on their own site; flower displays May to October. Dogs on a leash.",
-      "transport": "Jordan Park, 1000 S 900 W, roughly 3 km west-southwest of Temple Square; no rail station at the gate, check UTA bus options (not verified).",
+      "transport": "Jordan Park, 1000 S 900 W, roughly 3 km west-southwest of Temple Square. There is no rail station at the gate. Check UTA bus options.",
       "location_precision": "approximate",
       "curation_status": "flagged",
       "verify_notes": "Two state-champion oaks stand about 15 m apart in the NE corner of the gardens, folded into one entry: Bur Oak (register objectid 337: circumference 130 in = 330 cm, height 74 ft = 22.6 m, spread 86 ft, measured 2026, state champion status 1; coordinate 40.74838,-111.91955) and Northern Red Oak (objectid 106: 120 in = 305 cm, 83 ft = 25.3 m, spread 80 ft, measured 2026, state champion 1, nominated 2015; coordinate 40.74838,-111.91973). Owner of the ground: Salt Lake City. Both PUBLIC_ACCESS = Yes. Register-only, one source (US: one credible source is enough), flagged. Alive: both measured 2026; lifecheck RECENT only for the park generally (an iNaturalist hibiscus 2026-09-20 within 60 m), no observation of the oaks themselves. Pin is register-grade, not placed on a crown: approximate; the gardens are a walk-through garden so no location_site. Spread of the bur oak (86 ft, about 26 m) is wider than its height, a wide open crown. No age in any source; none invented. Jordan Park created 1918 (Wikipedia, citing slc.gov); no source ties the oaks to that date. Writer: do not claim either is the biggest in the park or older than the park. Heritage Tree = No for both. Unverified: whether the Peace Gardens' country plots have signage on the oaks.",
@@ -325,7 +325,7 @@
         "url": "https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/Big_Trees/FeatureServer/0"
       },
       "access": "Free, open campus lawn; the University of Utah campus is a designated state arboretum with a self-guided tree tour (QR placards, no ticket).",
-      "transport": "University of Utah campus, about 4 km east of Temple Square; TRAX University line serves the campus (stop and walk time not verified).",
+      "transport": "University of Utah campus, about 4 km east of Temple Square. The TRAX University line serves the campus.",
       "location_precision": "approximate",
       "curation_status": "ai_generated",
       "verify_notes": "Register row objectid 323 (owner University of Utah, PUBLIC_ACCESS = Yes): circumference 153 in = 389 cm, height 63 ft = 19.2 m, spread 97 ft = 29.6 m, measured 2026, new entry updated 2026-07, state champion status 1. Second source and ground owner: University of Utah Facilities tree tour page for Japanese Zelkova (page last updated 7/29/26) says large specimens stand in the grass area west of the William Stewart Building (Bld 6) or along the south side of Student Services Building (Bld 40), and that the tree west of the Stewart Building is on the Utah Big Tree Registry. So species, location area and register listing are two-source confirmed. Register coordinate (40.76345,-111.851186) is IDENTICAL to the Lacebark Elm row objectid 325 ('west of Crocker Science Center'), so it is a shared campus point, not a trunk fix: precision approximate, a campus is not a small site. Press search summary (not fetched, unverified) said a university piece calls it the largest of its kind in Utah and planted by botanist Walter Cottam; do not use without fetching attheu.utah.edu. Alive: measured 2026-07 area; lifecheck NONE at the pin, nothing independent. No age in sources; none invented. Cluster: the lead file also lists the Chinese Cork Oak, Mongolian Oak, Lacebark Elm, German Ash, and Port Orford Cedar register rows on the same campus within ~500 m, a walkable champion walk.",
@@ -361,7 +361,7 @@
         "url": "https://utahurbanforest.org/amazing-trees/big-tree-directory/baldcypress-murray"
       },
       "access": "Free. Murray City Park (city-owned, 296 E Murray Park Ave) is a public park with an arboretum; park listings (Apple Maps, Yelp) give roughly 6 am to 11 pm daily (not an official city statement).",
-      "transport": "Murray City Park, about 15 km south of downtown Salt Lake City by TRAX (Murray Central, roughly 1.5 km from the park, estimated, not verified).",
+      "transport": "Murray City Park, about 15 km south of downtown Salt Lake City by TRAX. Murray Central station is roughly 1.5 km from the park.",
       "location_precision": "approximate",
       "curation_status": "flagged",
       "verify_notes": "Register row objectid 121 (owner Murray City, PUBLIC_ACCESS = Yes): circumference 121 in = 307 cm, height 67 ft = 20.4 m, spread 50 ft, measured 2026, entry updated 2026-06, nominated 2015, state champion 1, not national. Register-only; Wikipedia confirms the park has an arboretum but nothing names this tree. Flagged: register only, one source. Alive: measured 2026; lifecheck RECENT 2026-07-04 only for the area (an iNaturalist observation near the pin). Pin register-grade, park arboretum is not a small site: approximate. Baldcypress is an eastern US swamp species planted in a Utah arboretum, which is the interest. No age; none invented. Murray arboretum established Arbor Day 1961 per an ActiveRain blog (not a source), do not use. Same arboretum holds register rows for Flowering Pear, Halfelm, Black Alder, Brewer Spruce, Chinese Fringetree within ~100 m (existing open leads). Borderline worth-the-walk: the smallest girth of the three, only ship if the writer needs a Murray point.",
@@ -405,7 +405,7 @@
         "url": "https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/Big_Trees/FeatureServer/0"
       },
       "access": "Free. Open University of Utah campus grounds (register PUBLIC_ACCESS = Yes; the university runs a self-guided tree tour on the same grounds). No ticket.",
-      "transport": "University of Utah campus, about 4 km east of Temple Square; a TRAX line serves the campus (stop and walk time not verified).",
+      "transport": "University of Utah campus, about 4 km east of Temple Square. A TRAX line serves the campus.",
       "location_precision": "approximate",
       "curation_status": "ai_generated",
       "verify_notes": "Register row objectid 108 (owner University of Utah, PUBLIC_ACCESS = Yes): circumference 77 in = 196 cm, height 65 ft = 19.8 m, spread 60 ft = 18.3 m, measured 2026, state champion status 1 (not national, not heritage). Ground owner's tree tour page (last updated 7/29/26): Tour page: 'Rare. Unique specimen. The tree south of the Park Building (Bld 1) is on the Utah Big Tree Registry.' Species has very thick, ridged, corky bark (tour page). Alive: lifecheck RECENT, iNaturalist observation 2026-08-24 at the pin (https://www.inaturalist.org/observations/394172141), not confirmed to be this trunk; register measured 2026-07 update. Register coordinate 40.764415,-111.848618 is a point near the described spot, not a trunk fix: approximate. No age in any source; none invented. Campus walk: Park Building south group (ash, Mongolian oak, cork oak, European hornbeam lead) lies within ~40 m; zelkova slc_008 and lacebark elm ~110 m to the south-west.",
@@ -441,7 +441,7 @@
         "url": "https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/Big_Trees/FeatureServer/0"
       },
       "access": "Free. Open University of Utah campus grounds (register PUBLIC_ACCESS = Yes; the university runs a self-guided tree tour on the same grounds). No ticket.",
-      "transport": "University of Utah campus, about 4 km east of Temple Square; a TRAX line serves the campus (stop and walk time not verified).",
+      "transport": "University of Utah campus, about 4 km east of Temple Square. A TRAX line serves the campus.",
       "location_precision": "approximate",
       "curation_status": "flagged",
       "verify_notes": "Register row objectid 42 (owner University of Utah, PUBLIC_ACCESS = Yes): circumference 100 in = 254 cm, height 54 ft = 16.5 m, spread 55 ft = 16.8 m, measured 2026, state champion status 1 (not national, not heritage). Ground owner's tree tour page (last updated 7/29/26): Tour page: 'Rare. Only specimen. The tree south of the Park Building (Bld 1) is on the Utah Big Tree Registry.' Naming conflict to flag: the register lists Fraxinus holotricha as 'German Ash'; the tour page uses the same label and says native to south-east Europe. The species is usually called Balkan or Hairy ash, so the name is the register's label. Alive: measured 2026. Register coordinate 40.764329,-111.848548 is a point near the described spot, not a trunk fix: approximate. No age in any source; none invented. Campus walk: Park Building south group (ash, Mongolian oak, cork oak, European hornbeam lead) lies within ~40 m; zelkova slc_008 and lacebark elm ~110 m to the south-west.",
@@ -477,7 +477,7 @@
         "url": "https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/Big_Trees/FeatureServer/0"
       },
       "access": "Free. Open University of Utah campus grounds (register PUBLIC_ACCESS = Yes; the university runs a self-guided tree tour on the same grounds). No ticket.",
-      "transport": "University of Utah campus, about 4 km east of Temple Square; a TRAX line serves the campus (stop and walk time not verified).",
+      "transport": "University of Utah campus, about 4 km east of Temple Square. A TRAX line serves the campus.",
       "location_precision": "approximate",
       "curation_status": "ai_generated",
       "verify_notes": "Register row objectid 102 (owner University of Utah, PUBLIC_ACCESS = Yes): circumference 60 in = 152 cm, height 43 ft = 13.1 m, spread 43 ft = 13.1 m, measured 2026, state champion status 1 (not national, not heritage). Ground owner's tree tour page (last updated 7/29/26): Tour page: 'Rare. Only specimen. The tree south of the Park Building (Bld 1) is on the Utah Big Tree Registry.' Slow growing (tour page). Modest girth (152 cm); worth the stop only as part of the Park Building group. Alive: measured 2026. Register coordinate 40.764390,-111.848852 is a point near the described spot, not a trunk fix: approximate. No age in any source; none invented. Campus walk: Park Building south group (ash, Mongolian oak, cork oak, European hornbeam lead) lies within ~40 m; zelkova slc_008 and lacebark elm ~110 m to the south-west.",
@@ -513,7 +513,7 @@
         "url": "https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/Big_Trees/FeatureServer/0"
       },
       "access": "Free. Open University of Utah campus grounds (register PUBLIC_ACCESS = Yes; the university runs a self-guided tree tour on the same grounds). No ticket.",
-      "transport": "University of Utah campus, about 4 km east of Temple Square; a TRAX line serves the campus (stop and walk time not verified).",
+      "transport": "University of Utah campus, about 4 km east of Temple Square. A TRAX line serves the campus.",
       "location_precision": "approximate",
       "curation_status": "flagged",
       "verify_notes": "Register row objectid 325 (owner University of Utah, PUBLIC_ACCESS = Yes): circumference 102 in = 259 cm, height 76 ft = 23.2 m, spread 60 ft = 18.3 m, measured 2026, state champion status 1 (not national, not heritage). Ground owner's tree tour page (last updated 7/29/26): Tour page: 'The tree west of the George Thomas Building (Bld 5) is on the Utah Big Tree Registry.' Bark exfoliates in mottled patches of gray-green, orange and brown (tour page). Location conflict: the register says west of the Crocker Science Center, the tour says west of the George Thomas Building. Register coordinate is IDENTICAL to the zelkova slc_008 (objectid 323), so it is a shared campus point; two big trees may stand within metres or the point is a placeholder. lifecheck NONE at the pin. Height 76 ft = 23.2 m is large for the species (tour page: 40 to 50 ft typical). Register coordinate 40.763450,-111.851186 is a point near the described spot, not a trunk fix: approximate. No age in any source; none invented. Campus walk: Park Building south group (ash, Mongolian oak, cork oak, European hornbeam lead) lies within ~40 m; zelkova slc_008 and lacebark elm ~110 m to the south-west.",
@@ -549,7 +549,7 @@
         "url": "https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/Big_Trees/FeatureServer/0"
       },
       "access": "Free. Open University of Utah campus grounds (register PUBLIC_ACCESS = Yes; the university runs a self-guided tree tour on the same grounds). No ticket.",
-      "transport": "University of Utah campus, about 4 km east of Temple Square; a TRAX line serves the campus (stop and walk time not verified).",
+      "transport": "University of Utah campus, about 4 km east of Temple Square. A TRAX line serves the campus.",
       "location_precision": "approximate",
       "curation_status": "flagged",
       "verify_notes": "Register row objectid 151 (owner University of Utah, PUBLIC_ACCESS = Yes): circumference 94 in = 239 cm, height 74 ft = 22.6 m, spread 51 ft = 15.5 m, measured 2018, state champion status 1 (not national, not heritage). Ground owner's tree tour page (last updated 7/29/26): Tour page lists the species as Lawson Falsecypress, 'Uncommon. Can be found west of George Thomas Building (Bld 5)', and does NOT mention the registry for this tree. Register only for this specific specimen; measured 2018 (not updated 2026), so girth and height are 8 years old. Alive: lifecheck RECENT, iNaturalist observation 2025-07-30 at the pin (https://www.inaturalist.org/observations/302362330), not confirmed to be this trunk. Evergreen, so it reads in winter when the others are bare. Register coordinate 40.763882,-111.851652 is a point near the described spot, not a trunk fix: approximate. No age in any source; none invented. Campus walk: Park Building south group (ash, Mongolian oak, cork oak, European hornbeam lead) lies within ~40 m; zelkova slc_008 and lacebark elm ~110 m to the south-west.",
@@ -585,7 +585,7 @@
         "url": "https://utahurbanforest.org/amazing-trees/big-tree-directory/halfelm-murray"
       },
       "access": "Free. Murray City Park (city-owned, 296 E Murray Park Ave) is a public park with a labelled arboretum; register PUBLIC_ACCESS = Yes. Park listings give roughly 6 am to 11 pm daily (not an official city statement).",
-      "transport": "Murray City Park, about 15 km south of downtown Salt Lake City; TRAX Murray Central about 1.5 km away (estimated, not verified).",
+      "transport": "Murray City Park, about 15 km south of downtown Salt Lake City. TRAX Murray Central is about 1.5 km away.",
       "location_precision": "approximate",
       "curation_status": "ai_generated",
       "verify_notes": "Register row (Tree ID 47, owner Murray City, public access Yes): circumference 84 in = 213 cm, height 40 ft = 12.2 m, spread 31 ft, measured 2026 by Jeran Farley, nominated 2015, entry updated 2026-06, Utah state champion, not national. Second source: Deseret News 2005-09-23 'Get to know Murray arboretum' (Larry A. Sagers, fetched): 'The most unique tree is the Halfelm, or Hemiptelea davidi. Although it is related to elm trees, it is not a true elm, so Halfelm is one word. It is native to China and Korea, and the arboretum's specimen is a near-record size for North America.' Same article: arboretum championed by Joan Hardle, dedicated as the Joan M. Hardle Memorial Arboretum in 1982, founded by the Murray Shade Tree Commission about 40 years before 2005 to show trees at mature size; maps at the parks office. Alive: measured 2026-06; lifecheck RECENT 2026-07-22 (iNaturalist near the pin, not tree-specific). Pin is the register coordinate inside the arboretum, not a small named site: approximate. No age; none invented. Twin neighbours in the arboretum within ~100 m: Flowering Pear slc_016, Black Alder slc_017, Baldcypress slc_009, Chinese Fringetree and Brewer Spruce (open leads).",
@@ -620,7 +620,7 @@
         "url": "https://utahurbanforest.org/amazing-trees/big-tree-directory/flowering-pear-murray"
       },
       "access": "Free. Murray City Park (city-owned, 296 E Murray Park Ave) is a public park with a labelled arboretum; register PUBLIC_ACCESS = Yes. Park listings give roughly 6 am to 11 pm daily (not an official city statement).",
-      "transport": "Murray City Park, about 15 km south of downtown Salt Lake City; TRAX Murray Central about 1.5 km away (estimated, not verified).",
+      "transport": "Murray City Park, about 15 km south of downtown Salt Lake City. TRAX Murray Central is about 1.5 km away.",
       "location_precision": "approximate",
       "curation_status": "flagged",
       "verify_notes": "Register row (Tree ID 97, owner Murray City, public access Yes): circumference 91 in = 231 cm, height 61 ft = 18.6 m, spread 47 ft, measured 2026 by Jeran Farley, nominated 2001, entry updated 2026-06, Utah state champion, not national. Register only plus the ground's owner (Murray City arboretum); flagged one source. Alive: measured 2026-06. Pin is the register coordinate inside the arboretum, approximate. Species name: register says Flowering Pear, scientific name Pyrus calleryana (Callery Pear). Nominated 2001, so it has been on the register for 25 years. No age. Neighbours: slc_015 Halfelm, slc_017 Black Alder, slc_009 Baldcypress.",
@@ -662,7 +662,7 @@
         "url": "https://utahurbanforest.org/amazing-trees/big-tree-directory/black-alder-murray"
       },
       "access": "Free. Murray City Park (city-owned, 296 E Murray Park Ave) is a public park with a labelled arboretum; register PUBLIC_ACCESS = Yes. Park listings give roughly 6 am to 11 pm daily (not an official city statement).",
-      "transport": "Murray City Park, about 15 km south of downtown Salt Lake City; TRAX Murray Central about 1.5 km away (estimated, not verified).",
+      "transport": "Murray City Park, about 15 km south of downtown Salt Lake City. TRAX Murray Central is about 1.5 km away.",
       "location_precision": "approximate",
       "curation_status": "flagged",
       "verify_notes": "Register row (Tree ID 158, owner Murray City, public access Y): circumference 90 in = 229 cm, height 56 ft = 17.1 m, spread 30 ft, measured and nominated 2018-10 by Jeran Farley, Utah state champion, not national. Register only; flagged one source. Alive: last measured 2018 only; no tree-level recent observation found, so alive is thin and says so. Pin is the register coordinate inside the arboretum, approximate. European species, a wetland tree, here beside the arboretum's creek per visitor reviews (not a source). No age. Neighbours: slc_015, slc_016, slc_009.",
@@ -697,7 +697,7 @@
         "url": "https://utahurbanforest.org/amazing-trees/big-tree-directory/peachleaf-willow-south-jordan"
       },
       "access": "Free. The tree stands on the Jordan River Parkway trail, owned by South Jordan City (register owner field; PUBLIC_ACCESS = Y). The city lists the trail as a public trail through South Jordan.",
-      "transport": "About 23 km south of downtown Salt Lake City; the nearest TRAX stop is South Jordan Parkway, roughly 2.5 km away (estimated, not verified); a car or bike on the trail is easier.",
+      "transport": "About 23 km south of downtown Salt Lake City. The nearest TRAX stop is South Jordan Parkway, roughly 2.5 km away. A car or bike on the trail is easier.",
       "location_precision": "approximate",
       "curation_status": "flagged",
       "verify_notes": "Register row (Tree ID 241, owner South Jordan City, public access Y): circumference 115 in = 292 cm, height 33 ft = 10.1 m, spread 52 ft (16 m), measured and nominated 2019-07 by Jeran Farley, Utah state champion, not national. Register only; flagged one source. Alive: last measured 2019; lifecheck RECENT 2024-12-30 only for the area (an iNaturalist observation near the pin, not tree-specific). The register address is a trail crossing, no sub-metre locator: approximate. Wide low crown (spread exceeds height) is the notable shape. Outlier, 23 km from the other points, a lone stop; ship only if a writer wants a Jordan River point. The city facility page (sjc.utah.gov, Jordan River Trail) confirms a public 3.5 mile trail through South Jordan; the 'about 11200 S' address and Riverfront Park location were confirmed only by search summary and the register, not a fetched page. No age.",
@@ -732,7 +732,7 @@
         "url": "https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/Big_Trees/FeatureServer/0"
       },
       "access": "Free. Open University of Utah campus grounds (register PUBLIC_ACCESS = Yes; the university runs a self-guided tree tour on the same grounds). No ticket.",
-      "transport": "University of Utah campus, about 4 km east of Temple Square; a TRAX line serves the campus (stop and walk time not verified).",
+      "transport": "University of Utah campus, about 4 km east of Temple Square. A TRAX line serves the campus.",
       "location_precision": "approximate",
       "curation_status": "flagged",
       "verify_notes": "Register (Utah Big Tree Register, state champion status 1, PUBLIC_ACCESS Yes): circumference 216 cm, height 11.9 m. Ground owner's tree tour page (fetched 2026-11-07): 'The tree in President's Circle is on the Utah Big Tree Registry'; found at the southeast part of President's Circle or south of the University Bookstore. Exfoliating trunk, white flower clusters May to June, orange-red fruit that stays on through winter (tour page). Tour page gives mature size as 15 to 25 ft, so this specimen at 39 ft is far above typical. Lifecheck RECENT: iNaturalist observation 2025-06-26 in range, not confirmed to be this exact tree. Pin is register coordinate, approximate. About 100 m from the cork oak, German ash and Mongolian oak (slc_010 to slc_012). Two sources (register plus owner), flagged because the exact trunk is not fixed. Age not documented.",
@@ -767,7 +767,7 @@
         "url": "https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/Big_Trees/FeatureServer/0"
       },
       "access": "Free. Open University of Utah campus grounds (register PUBLIC_ACCESS = Yes; the university runs a self-guided tree tour on the same grounds). No ticket.",
-      "transport": "University of Utah campus, about 4 km east of Temple Square; a TRAX line serves the campus (stop and walk time not verified).",
+      "transport": "University of Utah campus, about 4 km east of Temple Square. A TRAX line serves the campus.",
       "location_precision": "approximate",
       "curation_status": "flagged",
       "verify_notes": "Register (Utah Big Tree Register, state champion status 1, PUBLIC_ACCESS Yes): circumference 160 cm, height 8.5 m (tour page gives mature size 30 to 40 ft, may stay smaller in Utah). Ground owner's tour page (fetched 2026-11-07): 'The tree on the south of President's Circle is on the Utah Big Tree Registry'. Location conflict: register text says north of the Crocker Science Center, tour page says south of President's Circle; pin is the register coordinate, approximate. Showy red to dark pink flower panicles in May (tour page). Lifecheck OLD, so alive rests on the register 2026 measurement only; flagged. About 40 m from the Port Orford cedar and lacebark elm area (slc_013, slc_014). Age not documented.",

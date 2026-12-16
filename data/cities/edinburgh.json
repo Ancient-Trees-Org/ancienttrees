@@ -206,7 +206,7 @@
         "longitude": -3.2095,
         "neighbourhood": "Inverleith"
       },
-      "story": "This cedar has a birth certificate few trees in Scotland can match: 1826, recorded by the Royal Botanic Garden Edinburgh's own staff as one of the first trees they planted after the garden moved to its current Inverleith site. That makes it two hundred years old this year, a tidy figure for a species that in the wild can live past a thousand. Cedar of Lebanon was a fashionable statement tree for early 19th century institutions wanting to signal permanence, and RBGE's planting near the Glasshouses did exactly that: broad, flat tiered branches spreading further every decade since Waterloo was recent history. The species appears throughout the Bible as a byword for strength, cut for Solomon's Temple in the older stories, though this particular specimen's only scripture is a planting record in a Scottish institution's own archive. It has outlasted the Palm House built in 1834, watched the garden expand from its original grounds into the wider collection it is today, and will likely outlast whoever is reading this. Entry to the garden grounds is free year round. The Glasshouses nearby are shut for restoration until 2027, but the cedar needs no roof.",
+      "story": "This cedar of Lebanon was planted in 1826, according to the Royal Botanic Garden. It was one of the first trees to go in after the garden moved to Inverleith, and it is older than the Palm House, which was built in 1834.\n\nThe branches grow in broad, flat layers. In the wild the species can live more than 1,000 years.",
       "verified_sources": [
         "https://www.rbge.org.uk/collections/living-collection/living-collection-at-the-royal-botanic-garden-edinburgh/",
         "https://treecare.org.uk/Arboretums/royal-botanic-garden-edinburgh/",
@@ -576,7 +576,7 @@
         "longitude": -3.211,
         "neighbourhood": "Inverleith"
       },
-      "story": "Until 1944, the dawn redwood was known only as a fossil, a conifer botanists assumed had died out millions of years ago. Then a Chinese forestry official spotted an unfamiliar deciduous conifer growing near a village in central China, and by 1948 the find had become one of the great botanical events of the century: the Arnold Arboretum in Boston organised a seed-collecting expedition to the same valley and mailed packets of Metasequoia glyptostroboides seed to institutions worldwide, ending a species' presumed extinction in a single shipment. The Royal Botanic Garden Edinburgh was among the recipients, and five specimens grown from that original 1948 consignment still stand scattered through the garden today, sharing one accession number and one origin story. This is the one on the Chinese Hillside, a short walk from the garden's other Inverleith trees. A dawn redwood grows fast for a conifer, which is why this one is barely 75 years old and already substantial, deciduous unlike almost every relative it has, its needles turning rust orange before dropping each autumn. It is not RBGE's oldest tree by a long way. It is one of the closest things botany has to a resurrection story, planted the decade the species seemed impossible.",
+      "story": "Five trees in this garden grew from the same shipment of seed, sent in 1948. This dawn redwood is one of them. Until the 1940s the species was known only from fossils, and botanists thought it had died out millions of years ago. Then a forestry official found living trees near a village in central China. The Arnold Arboretum in Boston had seed collected there and posted it to gardens all over the world.\n\nThe tree is roughly 75 years old. It is a conifer that loses its needles in autumn, after they turn rust orange.",
       "verified_sources": [
         "https://rbge.gardenexplorer.org/taxon-11093.aspx",
         "https://www.treesandshrubsonline.org/articles/metasequoia/metasequoia-glyptostroboides/",
@@ -657,7 +657,7 @@
         "https://www.eastlothiancourier.com/news/24056690.its-sycamore-gap-1-000-year-old-ormiston-tree-vandalised/",
         "https://www.ancient-yew.org/yew_trees/ormiston-660/"
       ],
-      "access": "Free, no fees or set hours. Scotland's Yew Tree Heritage Initiative (SYTHI) records access as public. The yew stands on the former grounds of Ormiston Hall, now partly a housing development at Ormiston village; reached via a marked path off the Ormiston Hall driveway, past the hall ruins. Ancient Yew Group's 2001 site visit called it a private estate with unclear ownership and difficult to locate; SYTHI's page (which carries the precise coordinate and a current access line) supersedes that as the more recent, specific source, so this is delivered as a day-trip out of Edinburgh rather than an in-town tree.",
+      "access": "Free, no fees or set hours. Scotland's Yew Tree Heritage Initiative (SYTHI) records access as public. The yew stands on the former grounds of Ormiston Hall, now partly a housing development at Ormiston village. It is reached via a marked path off the Ormiston Hall driveway, past the hall ruins. A 2001 visit by the Ancient Yew Group called it a private estate with unclear ownership and difficult to locate. The more recent SYTHI record says access is public. It is a day trip out of Edinburgh rather than an in-town tree.",
       "transport": "No direct rail link. By car via the A6093 (Ormiston village, ~16.7km / c.25 min drive from Edinburgh centre); day bus services run from Edinburgh/Tranent to Ormiston village, then roughly 15-20 minutes on foot to the site (no specific verified route number, N113 is a night-only service to Ormiston).",
       "location_precision": "confirmed",
       "curation_status": "flagged",
@@ -936,7 +936,7 @@
         "neighbourhood": "Balgreen / Saughtonhall"
       },
       "story": "Dutch elm disease killed most of Britain's elms, and Edinburgh has fought for years to keep the ones it has. This Wheatley elm is one of the survivors, on a grass verge in the west of the city. A visitor says it is one of six along this avenue and probably the second widest in Britain.",
-      "how_to_recognise": "A tall, dense elm with a dark, ridged trunk on a grass verge at the edge of the pavement, taller than the houses beside it. It is one of six Wheatley elms along the avenue; the pin marks this one.",
+      "how_to_recognise": "A tall, dense elm with a dark, ridged trunk on a grass verge at the edge of the pavement, taller than the houses beside it. It is one of six Wheatley elms along the avenue.",
       "verified_sources": [
         "https://www.braidburnvalleypark.org.uk/wp-content/uploads/2008/02/Wheatley-Elms.pdf",
         "https://en.wikipedia.org/wiki/Guernsey_Elm",

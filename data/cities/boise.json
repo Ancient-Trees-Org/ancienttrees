@@ -48,7 +48,7 @@
       "transport": "Central Boise, walkable from downtown; Julia Davis Park also holds the Boise Art Museum, Zoo Boise and Idaho State Historical Museum",
       "location_precision": "approximate",
       "curation_status": "flagged",
-      "story": "Idaho's biggest bur oak is a tree that does not grow wild anywhere near Idaho. The species belongs to the prairies and river bottoms of the American Midwest, a thousand miles east. This one stands in Julia Davis Park in central Boise, and the University of Idaho's Big Tree Program, which keeps the state's official champion list, puts it at the top for its kind.\n\nThe measurements are 169 inches around the trunk, 429 centimetres, 54 inches through, and 105 feet tall. The height is the part worth pausing on. Bur oak on open ground is a spreading, heavy-limbed tree that puts its effort sideways, and thirty-two metres is tall for one.\n\nNobody has dated it. Champion registers record size rather than age, and bur oaks grow slowly enough that a girth figure alone will not settle the question, so this page carries no number instead of a flattering one. If you know when it went in, tell us.\n\nIt was nominated for the state list in 2008 and measured for the register's January 2014 edition, the most recent published figure we could find. The park around it also holds Zoo Boise, the Boise Art Museum and the Idaho State Historical Museum, so most people crossing it are on their way somewhere, walking past the largest tree of its species in the state.",
+      "story": "This is the biggest bur oak in Idaho, on the state champion list of the University of Idaho's Big Tree Program. The species does not grow wild anywhere near here. It comes from the prairies and river bottoms of the Midwest.\n\nThe oak is 4.29 metres round and 32 metres tall, as published in 2014. That is tall for a bur oak, because on open ground they usually grow wide. Its age is not recorded. It was nominated for the list in 2008.",
       "how_to_recognise": "You can recognise it by the trunk, 429 centimetres round with 105 feet of tree above it, and by the acorns, whose cups carry a ragged fringe around the rim. It stands in Julia Davis Park; no bur oak in Idaho is bigger.",
       "photo": {
         "url": null,
@@ -115,7 +115,7 @@
       "age_max": 15,
       "girth_cm": null,
       "location": {
-        "address": "Idaho Anne Frank Human Rights Memorial, 770 S 8th St, Boise, Idaho 83702 (also cited as 800 S 8th St by the City of Boise's own page; the memorial address is disputed between two of its own official pages, not between our sources and a third party)",
+        "address": "Idaho Anne Frank Human Rights Memorial, 770 S 8th St, Boise, Idaho 83702 (the City of Boise's own page gives 800 S 8th St)",
         "latitude": 43.61259,
         "longitude": -116.2062,
         "neighbourhood": "Near Boise State University / Boise River Greenbelt, downtown Boise"
@@ -131,7 +131,7 @@
       "transport": "Downtown Boise, near Boise State University and the Boise River Greenbelt; walkable from downtown.",
       "location_precision": "approximate",
       "curation_status": "flagged",
-      "story": "Anne Frank could see one tree from the annex, and this is its child. Chestnuts from that Amsterdam horse chestnut were raised into saplings, eleven of which were planted in the United States, one of them here. The parent, roughly 150 to 170 years old, came down in a storm in August 2010, so this graft has now outlived the tree it came from.\n\nNothing about its size or age argues for the trip. It reached Boise around October 2009 at about three feet tall and had to sit out roughly two years of quarantine in a city nursery before it could go in the ground. Nobody has published a firm planting date, so we date it loosely, somewhere between eleven and fifteen years old. If you know the year it went in, tell us.\n\nThe lineage is the whole case, and the company it keeps says what the distributors thought they were doing: the other American recipients include the White House, the 9/11 Memorial in New York and Central High School in Little Rock.\n\nIt grows on a grassy berm behind a low iron fence, ringed with pink roses, across from the plaza where a bronze Anne Frank stands at a window looking out. The memorial is free and open dawn to dusk, every day of the year.",
+      "story": "This young horse chestnut descends from the tree Anne Frank could see from the annex in Amsterdam. That tree was roughly 150 to 170 years old when it came down in a storm in August 2010. Eleven saplings raised from its chestnuts were planted in the United States, among others at the White House, the 9/11 Memorial in New York and Central High School in Little Rock.\n\nThis one arrived in Boise around October 2009, about three feet tall, or 90 centimetres. It spent roughly two years in quarantine in a city nursery before it could be planted. Across from it a bronze Anne Frank stands at a window, looking out.",
       "how_to_recognise": "You can recognise it by the low iron fence and the ring of pink roses around it, and by its size: a young chestnut, not a big one. It stands on the grassy berm across from the plaza with the bronze statue of Anne Frank at her window.",
       "photo": {
         "url": null,
@@ -156,7 +156,7 @@
       "age_max": null,
       "girth_cm": 328,
       "location": {
-        "address": "Julia Davis Park, Boise, Idaho (exact spot within the park not independently pinned this pass; same public park as the already-published boi_001 Bur Oak)",
+        "address": "Julia Davis Park, Boise, Idaho",
         "latitude": 43.6079,
         "longitude": -116.2021,
         "neighbourhood": "Julia Davis Park, central Boise"
@@ -166,11 +166,11 @@
         "https://sites.stat.washington.edu/jaw/CAW/june-2019-id-registry-big-trees.pdf (Idaho's Registry of Champion Big Trees, 13 June 2019 edition, University of Idaho Extension, page 9: identical figures -- 41in DBH, 129in circumference, 74ft, 12ft crown, 215 points, Julia Davis Park, Boise, Ada Co., ID, R. Mahoney, 1986 -- the same record still current five years after the first document checked here, i.e. not delisted as dead or removed in the intervening period)",
         "https://www.uidaho.edu/extension/forestry/big-trees (Idaho Big Tree Program's own general programme page, same institution/register; cited the same way boi_001 and boi_002 already cite it in this city's published file)"
       ],
-      "access": "Free, public city park (same park as boi_001, the Julia Davis Park Bur Oak). Also home to the Boise Art Museum, Zoo Boise and Idaho State Historical Museum.",
+      "access": "Free, public city park. Also home to the Boise Art Museum, Zoo Boise and Idaho State Historical Museum.",
       "transport": "Central Boise, walkable from downtown.",
       "location_precision": "approximate",
       "curation_status": "flagged",
-      "story": "The largest Kentucky coffeetree in Idaho grows in a city park that also holds an art museum and a zoo. It stands 74 feet tall with a trunk 328 centimetres round, and it has held the state record since a University of Idaho forester nominated it in 1986.\n\nIt is an odd thing to be champion of. The species belongs to the Midwest rather than to the high desert, and its name is literal: settlers roasted the seeds as a substitute for coffee. Raw, the seeds and pods are mildly toxic, which is why the seedless cultivars are the ones cities plant today. The register does not record which kind this one is.\n\nEverything we know about it comes from one place. The Idaho Big Tree Program printed identical figures in its 2014 and 2019 editions, five years apart: 41 inches through the trunk at chest height, 74 feet tall, 215 points. That is one register republished rather than two sources agreeing, so the entry is flagged. What the repetition does tell us is that nobody struck the tree off in between.\n\nNobody has dated it. The register gives no age for any of its cultivated trees, so the field stays empty rather than filled with a guess. If you know when it went in, tell us. It shares Julia Davis Park with the champion bur oak, which makes the two an easy pair in one walk.",
+      "story": "Settlers roasted the seeds of this species as a substitute for coffee, and that gave the Kentucky coffeetree its name. Raw, the seeds and pods are mildly toxic, so cities now mostly plant seedless kinds.\n\nThis one has been the largest in Idaho since a University of Idaho forester nominated it in 1986. It is 22.6 metres tall and 3.28 metres round. The species comes from the Midwest.",
       "how_to_recognise": "You can recognise it by its height, 74 feet, and by the trunk, 328 centimetres round: no other Kentucky coffeetree in Idaho is bigger. It stands in Julia Davis Park, the same park as the champion bur oak.",
       "photo": {
         "url": null,

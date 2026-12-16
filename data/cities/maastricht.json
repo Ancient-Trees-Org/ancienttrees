@@ -5,7 +5,7 @@
   "intro": "Maastricht's most remarkable trees sit on the edges of the things that shaped the city: a chestnut on a working farm above Amby, a grove of giant sequoias in a cemetery that has taken the city's dead since 1812, and a stand of 300-year-old oaks marking the outline of a baron's star-shaped forest garden above Kasteel Neercanne. Closer to the centre, Stadspark, one of the oldest city parks in the Netherlands, holds the country's tallest recorded plane tree alongside three beeches nearly as old as the park's own 19th-century layout.",
   "meta_description": "Maastricht's oldest trees range from a contested-age farm chestnut to 300-year-old star-forest oaks. 19 verified trees, real stories, real locations.",
   "question_answer": "Maastricht's oldest tree with a reliable date is a stand of oaks ringing the edge of Cannerbos, a star-shaped forest garden Baron Daniel Wolfgang van Dopff laid out around 1700 beside Kasteel Neercanne, making them roughly 300 years old. A farm chestnut in Amby may be close in age or even older, but its planting date is genuinely disputed and unconfirmed.",
-  "question_meta": "The 300-year-old oaks of Cannerbos, planted around a baron's 1700 star forest, are Maastricht's oldest reliably dated tree. The full 16.",
+  "question_meta": "The 300-year-old oaks of Cannerbos, planted around a baron's 1700 star forest, are Maastricht's oldest reliably dated tree. The full 15.",
   "question_context": "Maastricht's oldest-tree claim goes to whichever standard matters more, a reliable date or a possibly older but unconfirmed one. The Cannerbos oaks ring the edge of a star-shaped forest garden a baron laid out around 1700, and their roughly 300-year age is treated as trustworthy because it is tied to a single, dated landscaping event rather than a guess from girth alone. The Molenweg chestnut could plausibly be just as old or older, but its own documentation shows real disagreement: the Bomenstichting's national register estimates an 1750-1800 planting, a 2022 measurement suggested 1800 plus or minus 40 years, and a persistent local legend crediting Russian Cossacks during the 1814 siege of Maastricht has been investigated and dismissed as implausible by the tree's own researchers. Only a core sample would settle it, and none has been taken. Stadspark's three oldest beeches and its record-height plane tree are both well measured but comparatively young, 150 to 160 years old, products of the park's 19th-century expansion rather than survivors of its 17th-century linden-lined origins, none of which are known to still stand.",
   "faq": [
     {
@@ -14,7 +14,7 @@
     },
     {
       "q": "Are Maastricht's remarkable trees free to visit?",
-      "a": "15 of the 16 are free and open to the public at any time. The Molenweg chestnut stands on working farmland and is visible only from the access road."
+      "a": "14 of the 15 are free and open to the public at any time. The Molenweg chestnut stands on working farmland and is visible only from the access road."
     },
     {
       "q": "Where is the tallest plane tree in the Netherlands?",
@@ -39,7 +39,7 @@
         "longitude": 5.737959,
         "neighbourhood": "Amby"
       },
-      "story": "Nobody can say exactly when this tree was planted, and the people who study it are refreshingly honest about that. Standing beside the entrance gate of the Prickaerts family farm in Amby, this sweet chestnut has a trunk 25 metres tall and, as of a 2021 measurement, just over six metres around, up from 5.25 metres when first recorded in 1986. The national tree register estimates it was planted between 1750 and 1800; a 2022 assessment by Monumental Trees suggested 1800, plus or minus 40 years. A persistent local story credits Russian Cossack troops with planting it during the 1814 blockade of Maastricht, but researchers who looked into Cossack military behaviour during that campaign found the tale, in their own words, highly unrealistic, and no supporting evidence has ever surfaced. Only a dendrochronological core sample would settle the question with any precision, and none had been taken as of the most recent published research, part of an ongoing joint study between the Bomenstichting and Wageningen University sampling several of Maastricht's oldest trees. Until that happens, this chestnut carries its age the same way it carries its twisted, weather-beaten trunk: honestly, and without pretending to a certainty nobody has actually earned.",
+      "story": "Local people say Russian Cossacks planted this sweet chestnut in 1814, when they were blockading Maastricht. Researchers who looked into it found the story highly unrealistic, and there is no evidence for it.\n\nThe national tree register estimates that it was planted between 1750 and 1800. The website Monumental Trees said 1800 in 2022, give or take 40 years. The trunk was 5.25 metres round in 1986 and just over six metres in 2021. The tree stands at the gate of the Prickaerts family farm.",
       "verified_sources": [
         "https://amiepedia.nl/index.php/Tamme_kastanje_Molenweg_-_deel_1",
         "https://www.thuisinmaastricht.nl/actueel/artikel/reusachtige-tamme-kastanjeboom-1-van-de-oudste-bomen-van-maastricht",
@@ -62,7 +62,7 @@
         "label": "October, when the spiny husks split and the nuts fall",
         "kind": "fruit"
       },
-      "how_to_recognise": "You can recognise it by the twisted, weather-beaten trunk, just over six metres round when measured in 2021 and 25 metres tall. It stands beside the entrance gate of the Prickaerts farm in Amby, visible from the access road.",
+      "how_to_recognise": "You can recognise it by the twisted, weather-beaten trunk, just over six metres round when measured in 2021. It stands beside the entrance gate of the Prickaerts farm in Amby, visible from the access road.",
       "official_register": {
         "name": "Landelijk Register Monumentale Bomen (Bomenstichting), no. 1679950",
         "url": null
@@ -89,7 +89,7 @@
         "longitude": 5.663764,
         "neighbourhood": "Wyckerpoort"
       },
-      "story": "Some of the honour squares in Maastricht's oldest surviving cemetery were planted not with the usual yews or cypresses but with giant sequoias, a species native to a single mountain range in California and almost never found in a 19th-century Dutch burial ground. The cemetery itself has taken Maastricht's dead since 1812, making it one of the oldest municipal cemeteries in the Netherlands, and its brick chapel and the towering sequoias are what most visitors remember. The largest measures 6.85 metres around and 36.6 metres tall, roughly 150 years old, among the thickest specimens of its kind recorded anywhere in the country, though no longer the tallest: other Dutch sequoias have since overtaken it in height while it kept adding girth instead. Planting a species built to eventually reach 90 metres and outlive the Roman Empire in a graveyard designed for individual human memory is its own quiet statement, whether or not the 19th-century planners intended it that way. The cemetery, now a national heritage monument holding more than a thousand trees in total, remains open to visitors during normal hours, sequoias included.",
+      "story": "This cemetery has giant sequoias among the graves, which was very unusual for a Dutch burial ground in the 19th century. The species grows wild in one mountain range in California.\n\nThe largest is 6.85 metres round and 36.6 metres tall, and roughly 150 years old. It is among the thickest giant sequoias recorded in the Netherlands, though others have since grown taller. Maastricht has buried its dead here since 1812, and the cemetery is now a national monument with more than a thousand trees.",
       "verified_sources": [
         "https://www.bomenstichting.nl/infotheek-en-faq/informatie-over-bomen/mammoetboom.html",
         "https://nl.wikipedia.org/wiki/Algemene_Begraafplaats_Tongerseweg",
@@ -176,7 +176,7 @@
         "longitude": 5.6974494,
         "neighbourhood": "Jekerdal"
       },
-      "story": "Stadspark's own marked walking route names these three beeches, standing together partway along the Jeker, as the oldest trees in a park that otherwise holds more than 1,400 of them. At around 160 years, they date to the park's main 19th-century expansion rather than to its far older origins: Stadspark traces its beginnings to a linden planting in 1648 and a formal walking path laid out from 1706, but none of those 17th and early 18th-century originals are known to have survived into the present, so these beeches, planted as the various sub-parks along the Jeker were laid out through the 1800s, are as far back as anyone can point with confidence today. The park itself is one of the oldest continuous city parks in the Netherlands, a 10-hectare green belt running along the Jeker and the old fortification walls, now home to roughly 800 trees across some 160 species from across the world, including a ginkgo, a tulip tree, silver limes and an American yellowwood elsewhere on the same route. The three beeches remain the route's own answer to the obvious question a visitor would ask first: which of all this is the oldest.",
+      "story": "According to the park's own walking route, these three beeches are the oldest trees in Stadspark. They are about 160 years old and date from the 19th century, when the park was extended along the Jeker.\n\nThe park itself is much older. Lindens were planted here in 1648 and a walking path was laid out in 1706, but none of those early trees are known to have survived.",
       "verified_sources": [
         "https://nl.wikipedia.org/wiki/Stadspark_Maastricht",
         "https://nhgl.nl/nas/download/bestanden/wandelingen?map=natuurlijk-maastricht%2F19+Het+Stadspark&file=19+Kaart+Stadspark.pdf"
@@ -214,7 +214,7 @@
         "longitude": 5.6958237,
         "neighbourhood": "Jekerdal"
       },
-      "story": "Three plane trees grow in a row beside Van Heylerhofflaan on Stadspark's edge, planted together around 1870, and one of the three has since measured 39 metres tall, the tallest plane tree ever recorded in the Netherlands. Its two companions are barely shorter, at 37.5 and 36.5 metres, which makes the whole trio a small, accidental grove of national height records rather than a single freak specimen. None of the three is the thickest tree in Stadspark, a title that belongs to a separate, unrelated plane elsewhere in the park, a reminder that height and girth are different competitions and a tree can win one without the other. Planted during the same 19th-century wave of park-building that gave Stadspark most of its current character, this row has had roughly a century and a half of steady, undisturbed growth along a riverside strip of ground with nothing overhead to compete with for light, which is likely the plainest explanation for why it, rather than an older or more storied plane elsewhere in the country, holds the record today.",
+      "story": "One of these three planes is 39 metres tall, the tallest plane ever recorded in the Netherlands. The two beside it are almost as high, at 37.5 and 36.5 metres. They were planted together around 1870, when much of Stadspark was laid out.\n\nThe thickest plane in the park is a different tree.",
       "verified_sources": [
         "https://www.monumentaltrees.com/en/nld/limburg/maastricht/2125_stadspark/3598/"
       ],
@@ -249,7 +249,7 @@
         "longitude": 5.686959,
         "neighbourhood": "Centrum"
       },
-      "story": "This lime was planted on Keizer Karelplein to mark the birth of Princess Juliana in April 1909, the future queen who would go on to reign over the Netherlands for 32 years, and the tree still carries a small royal fence around its base. What that fence does not carry is any mention of Juliana at all: the register notes, with some evident amusement, that the ironwork skips the commemoration entirely and instead repeats a single instruction six times over, no bicycles.\n\nThe tree stands at Keizer Karelplein, one of three squares that ring the Basilica of Saint Servaas, Maastricht's oldest surviving church and the burial place of the city's first bishop. Juliana herself never had any particular connection to Maastricht beyond the timing of her birth, which was enough in 1909 for a municipality to plant a tree and forget, or simply never get around to, actually saying why. It stands in the open square today, free to see, a two minute walk from a second monumental linden on the neighbouring Vrijthof.",
+      "story": "This lime was planted for the birth of Princess Juliana in April 1909. She later reigned over the Netherlands for 32 years. The small iron fence around the tree does not mention her. What it does say, six times, is that bicycles are not allowed.\n\nThe tree is a common lime, about 17 metres tall, on one of the three squares around the Basilica of Saint Servaas.",
       "verified_sources": [
         "data/registers/netherlands-lrmb.json (nr 1679958)",
         "https://nl.wikipedia.org/wiki/Juliana_der_Nederlanden",
@@ -294,7 +294,7 @@
         "longitude": 5.687839,
         "neighbourhood": "Centrum"
       },
-      "story": "Vrijthof takes its name from the churchyard it once was, the free forecourt of the Basilica of Saint Servaas that doubled as a burial ground through the Middle Ages, before it became the wide public square that now hosts Maastricht's Christmas market and biggest outdoor terraces. Archaeological digs beneath the paving have turned up Roman infrastructure and early medieval graves, so the square's actual history runs back roughly two thousand years even though almost nothing visible on it does.\n\nThis common lime, dated by the register to around 1880 to 1890, is one of the square's more recent arrivals by that measure, standing beside what was once the rijkswacht building at the square's edge. Common lime is itself a hybrid, a natural cross between the small-leaved and large-leaved lime that was the default civic tree across Dutch and Belgian cities for centuries. It grows in the open square, free, a two minute walk from a second commemorative linden on the neighbouring Keizer Karelplein, both sharing the same historic church complex without either predating it by more than a fraction.",
+      "story": "The Vrijthof was once the churchyard of the Basilica of Saint Servaas, and people were buried here through the Middle Ages. Digs under the paving have found early medieval graves and Roman remains. Now it is the square with the Christmas market and the big café terraces.\n\nThis common lime stands beside the old guardhouse at the edge of the square. The tree register dates it to around 1880 to 1890. Common lime is a natural cross between the small-leaved and the large-leaved lime, and for centuries it was the usual town tree in the Netherlands and Belgium.",
       "verified_sources": [
         "data/registers/netherlands-lrmb.json (nr 1679959)",
         "https://nl.wikipedia.org/wiki/Vrijthof_(Maastricht)",
@@ -339,7 +339,7 @@
         "longitude": 5.692219,
         "neighbourhood": "Jekerdal"
       },
-      "story": "Maastricht's Stadspark grew westward in 1886, absorbing the ground that became Monseigneur Nolenspark and Henri Hermanspark, under the design of Lievin Rosseels, son of the Leuven landscape architect Egidius Rosseels who had laid out the park's earlier southward expansion in the 1860s. This group of black walnuts, an American species grown here for its wood and its nuts rather than any native pedigree, most likely went into the ground during that same 1886 westward push, though no record fixes the planting to a specific year.\n\nThe walnuts share the park with a run of other trees from the same expansion, weeping silver limes along the water, a pair of tulip trees, and the row of planes further along Van Heylerhofflaan that includes the tallest recorded plane in the Netherlands, all part of one coordinated late-19th-century planting scheme rather than separate additions over time. They stand in the open park, free, on ground that was still farmland or open country before Rosseels arrived to make it a park.",
+      "story": "These black walnuts are an American species, grown for both wood and nuts. They most likely date from 1886, when Lievin Rosseels extended the Maastricht park westward, though the exact year is not recorded. His father Egidius had designed the earlier extension of the 1860s. The walnuts are about 34 metres tall.",
       "verified_sources": [
         "data/registers/netherlands-lrmb.json (nr 1696516)",
         "https://nl.wikipedia.org/wiki/Stadspark_Maastricht"
@@ -371,7 +371,7 @@
         "longitude": 5.692875,
         "neighbourhood": "Jekerdal"
       },
-      "story": "Haet ende Nijt, Hate and Envy, is the pointedly named moated monument at the heart of Stadspark's western reach, and when Lievin Rosseels redesigned this stretch of the park in 1886 he deliberately removed the five-sided earthen bank that had partly enclosed it, so that the monument would sit fully surrounded by water and read more clearly from the paths around it. This group of weeping silver limes grows along that same bank, planted a little earlier, the register dates them to the 1860s, during the park's first southward expansion rather than the later westward one.\n\nWeeping silver lime is a cultivated, downward-branching form of the ordinary silver lime, its leaves silvery on the underside and prone to catching wind in a way that makes the whole canopy shimmer, a trait 19th-century park designers prized enough to plant it beside water on purpose. The trees stand in the open along the bank, free, one stop among several from the same era, the black walnuts and tulip trees a short walk further into the same park.",
+      "story": "These weeping silver limes grow along the water around Haet ende Nijt, a moated monument whose name means Hate and Envy. The tree register dates them to the 1860s. They were here before 1886, when the landscape architect Lievin Rosseels dug away an earth bank so that the monument would stand completely in the water.\n\nThe weeping silver lime is a garden form with hanging branches. The undersides of the leaves are silvery, so the whole crown shimmers in the wind, and 19th-century park designers liked to plant it.",
       "verified_sources": [
         "data/registers/netherlands-lrmb.json (nr 1696509)",
         "https://nl.wikipedia.org/wiki/Stadspark_Maastricht"
@@ -469,7 +469,7 @@
       "transport": "10-15 minute walk from Maastricht centre",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "The cultivar is named after the man who first noticed this tree comes out the wrong colour. Japanese pagoda trees leaf out green. This one opens white and gold, a habit the Dutch dendrologist Harrie van Haaren (1925-1990) was the first to describe, and the reason his name is attached to it.\n\nIts own paperwork argues about its age. The national register of monumental trees files it under a planting band of 1880 to 1890, while the history note inside that same record states flatly that it went in the ground in 1918, and an independent Dutch tree archive says 1918 as well. Two sources against one field, so read it as about 108 years old and treat the 1880s band as a slip of the pen.\n\nIt stands in the northern half of Aldenhofpark, the section laid out in 1918 by the Rosseels family of landscape architects; the western half has been an English-style landscape park since 1837. Around it, Maastricht's Stadspark green belt holds some fifteen officially designated monumental trees, and this is one of only two pagoda trees among them, listed in the register's top honour class.\n\nWhat nobody has done is put a tape around it. No girth or height is recorded anywhere we can find. If you have measured it, tell us.",
+      "story": "The leaves of this Japanese pagoda tree come out white and gold instead of green. The Dutch tree expert Harrie van Haaren (1925-1990) was the first to describe it, and the variety is named after him.\n\nIt was most likely planted in 1918, when this part of Aldenhofpark was laid out by the Rosseels family of landscape architects. That is the year in a Dutch tree archive and in the notes of the national tree register, although the register's own date field says 1880 to 1890.",
       "best_time": {
         "months": [
           5
@@ -508,7 +508,7 @@
       "transport": "10-15 minute walk from Maastricht centre",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "Two trees, ten metres apart, one stop. The Caucasian wingnut is the one that stops people: through early summer it hangs ropes of winged green seeds, the longest of them about the length of your forearm, which is not something the oaks and limes of a Dutch city park do.\n\nNeither tree stands on natural ground. Waldeckpark was laid out in 1921 on the Waldeck bastion, a piece of Maastricht's demolished fortifications, by the Haarlem landscape architect Leonard Springer, who worked in the romantic manner: a rose avenue, the old fortification ruins left standing as ornament, and specimen trees put where people would walk past them. The wingnut is recorded as part of that original scheme, and Springer planted a pair of them. Only one of the two has been located again.\n\nBeside it grows a weeping silver lime, a cultivar that builds a broad dome and then lets its outer branches hang to the ground, flashing the pale undersides of its leaves whenever the wind gets in. That one we can only find in the national monumental tree register, with no second source naming it, so it rests on thinner evidence than its neighbour. The register puts both in the 1920s, which makes them roughly a century old.\n\nThey sit at the Tongerseweg edge of the park, on city land, with no gate and nothing to pay.",
+      "story": "In early summer the Caucasian wingnut here is hung with strings of winged green seeds, the longest about the length of a forearm. Ten metres away stands a weeping silver lime, with outer branches that hang to the ground.\n\nThe park was laid out in 1921 on the Waldeck bastion, part of the demolished fortifications of Maastricht. The landscape architect Leonard Springer kept the ruins as decoration and planted two wingnuts, of which this is the only one found again. The tree register dates both the wingnut and the lime to the 1920s, so they are about a hundred years old.",
       "best_time": {
         "months": [
           6,
@@ -593,46 +593,15 @@
         "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1",
         "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1691040&outFields=*&f=json"
       ],
-      "access": "Free and open. The grounds around the spring belong to a religious institution per the register, but the site is a national monument (rijksmonument) reached through an unlocked decorative gate, visited by the public year-round, and hosts a public procession every May; the register itself marks the tree 'visitable: ja'.",
-      "transport": "In the Jekerdal valley off the Cannerweg, on the city's south-west edge near the Belgian border; about 1.6 km (roughly 20 minutes on foot along the Cannerweg/Jekerpad) from the already-published 1700 Oaks of Cannerbos (maa_003).",
+      "access": "Free and open. The grounds around the spring belong to a religious institution, but the site is a national monument (rijksmonument) reached through an unlocked decorative gate and visited by the public year-round.",
+      "transport": "In the Jekerdal valley off the Cannerweg, on the city's south-west edge near the Belgian border; about 1.6 km (roughly 20 minutes on foot along the Cannerweg/Jekerpad) from the 1700 Oaks of Cannerbos.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "The legend, recorded in the Middle Ages by Henric van Veldeke, has Saint Servatius striking the ground here with his staff on his way home from Rome, and a spring rising where it landed. A woman with a fever was said to have been cured by the water. People have been coming down to it ever since, and a procession still walks here every May.\n\nWhat you actually find at the bottom of the little stairway is nineteenth-century: a stone well under a wrought-iron canopy with a statue of the saint above it, built between 1886 and 1888 and now a national monument in its own right. The plane standing over it is dated by the national register to the planting years 1900 to 1910, roughly 120 years, so tree and stonework are near contemporaries. Whether the tree went in as part of that work, nobody recorded.\n\nThe ground belongs to a religious institution, but the gate is a decorative Louis XV affair that stands unlocked, the register marks the tree as visitable, and the site is walked by the public year round. The spring itself is less reliable than the tree: a recent visitor account found it dry.\n\nThe plane has company. Chestnuts and elder crowd the hollow, and the register lists a grove of 23 maples and horse chestnuts at the same coordinates, dated 1860 to 1870. Only the plane carries a name.",
+      "story": "According to a medieval legend, Saint Servatius struck the ground here with his staff on his way home from Rome, and a spring came up. The water is said to have cured a woman with a fever. A procession still comes here every May.\n\nThe stone well, with a statue of the saint on top, was built between 1886 and 1888 and is a national monument. The plane above it is a little younger. The tree register dates it to between 1900 and 1910, so it is roughly 120 years old. It is 26 metres tall and about 4 metres round.",
       "how_to_recognise": "You can recognise it as the one plane among the chestnuts and elder around the spring, its bark flaking into cream and olive patches. It stands over the stone well at the foot of the stairway, off the Cannerweg.",
       "height_m": 26,
       "official_register": {
         "name": "Landelijk Register Monumentale Bomen (Bomenstichting), no. 1691040",
-        "url": null
-      }
-    },
-    {
-      "id": "maa_018",
-      "name": "The Plane Trees of Mgr. Nolenspark",
-      "species": "London Plane (Platanus x acerifolia)",
-      "age_estimate": "roughly 140 years",
-      "age_min": 136,
-      "age_max": 146,
-      "girth_cm": 508,
-      "location": {
-        "address": "Monseigneur Nolenspark, along Van Heylerhofflaan, Maastricht",
-        "latitude": 50.843517,
-        "longitude": 5.692709,
-        "neighbourhood": "Mgr. Nolenspark"
-      },
-      "verified_sources": [
-        "Landelijk Register Monumentale Bomen (LRMB v2024), Bomenstichting, register nr 1696504: 'Platanengroep Mgr.Nolenspark Maastricht', 3 trees, planted band 1880-1890, owner_category gemeente, setting park, visitable ja, visible ja",
-        "https://nl.wikipedia.org/wiki/Waldeckpark and general Stadspark history (independently confirms Mgr. Nolenspark was added to the Stadspark complex from 1886 to a design by (the younger) Rosseels, matching the register's own history note that the planes 'presumably date from this period')",
-        "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1"
-      ],
-      "access": "Free. Stands in the municipally owned Mgr. Nolenspark, part of Maastricht's public Stadspark system, open at all times.",
-      "transport": "Same small cluster as the already-published Black Walnuts (maa_008), Weeping Silver Limes (maa_009) and Tulip Trees (maa_010) of Nolenspark, all within about 100 metres.",
-      "location_precision": "confirmed",
-      "curation_status": "flagged",
-      "story": "Maastricht's most famous plane tree, the tallest in the Netherlands, stands about 240 metres from these three, and nobody has ever put an age on it. This trio does have one, of a sort. The national register places them in the planting years 1880 to 1890, roughly 136 to 146 years, and its own history note says they presumably date from the 1886 expansion that carried the Stadspark westward into Mgr. Nolenspark and Henri Hermanspark. Presumably is the register's own word and it is the honest one: the expansion is documented, the year these three went into the ground is not.\n\nThree planes of one generation standing together read differently from a single record-breaker. This is a stand rather than a specimen, the kind of planting a nineteenth-century park designer made because the London plane took coal smoke, compacted soil and hard pruning better than anything else available, and because a row of them would eventually close overhead.\n\nNo source beyond the register names these three individually, which is the one thin part of their paperwork. Everything around them is better documented and closer than you would expect: the park's black walnuts, its weeping silver limes and its pair of tulip trees all stand within about a hundred metres, so the whole group is ten minutes of walking.",
-      "how_to_recognise": "You can recognise them as a group of three planes of one generation standing together, bark flaking cream and olive. They stand along Van Heylerhofflaan; the Netherlands' tallest plane is a separate tree 240 metres off.",
-      "height_m": 39,
-      "official_register": {
-        "name": "Landelijk Register Monumentale Bomen (Bomenstichting), no. 1696504",
         "url": null
       }
     },
@@ -649,7 +618,7 @@
         "longitude": 5.69123,
         "neighbourhood": "Jekerdal"
       },
-      "story": "The Dutch register that protects this tree calls it a Japanse notenboom, literally a Japanese nut tree, which is simply the ordinary Dutch name for a ginkgo and has nothing to do with what it actually is. A ginkgo is not a nut tree in any real sense. It is the sole survivor of a whole order of plants that otherwise vanished tens of millions of years ago, a living link to trees that grew alongside dinosaurs and outlasted them.\n\nThis particular specimen is comparatively young. The national monumental tree register dates it to sometime between 1910 and 1920, which puts it at around a hundred and ten years old, the municipality as its owner, and open access for visitors. A ginkgo of that age has already seen the species become one of the most planted street trees on earth, prized for surviving pollution, disease and, most famously, six specimens close to the blast at Hiroshima that leafed out again the following spring.\n\nIt stands in Monseigneur Nolenspark, in the stretch of Maastricht Stadspark that Lievin Rosseels laid out in 1886, sharing its hundred metres of ground with the park's own black walnuts, weeping silver limes and tulip trees. The register is the only source naming a ginkgo at this exact spot, so the page says that plainly rather than borrowing the measurements of two other Maastricht ginkgos documented elsewhere in the wider park. They are not this tree.",
+      "story": "The Dutch tree register calls this a Japanse notenboom, a Japanese nut tree, the everyday Dutch name for a ginkgo. It is not really a nut tree. The ginkgo is the last of a whole order of plants, and the others died out tens of millions of years ago.\n\nThe register dates this one to between 1910 and 1920, so it is about 110 years old. The species is also known for Hiroshima, where six ginkgos close to the blast put out new leaves the following spring.",
       "verified_sources": [
         "data/registers/netherlands-lrmb.json (LRMB register nr 1680867, 'Japanse notenboom', planted_band 1910-1920, setting park, owner_category gemeente, visitable ja, visible ja)",
         "https://www.floravannederland.nl/planten/japanse_notenboom",
@@ -657,7 +626,7 @@
         "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1680867&outFields=*&f=json"
       ],
       "access": "Free, open public park at any time",
-      "transport": "10-15 minute walk from Maastricht centre; same small cluster as the already-published Black Walnuts (maa_008), Weeping Silver Limes (maa_009), Tulip Trees (maa_010) and Plane Trees (maa_018) of Nolenspark, all within about 100 metres",
+      "transport": "10-15 minute walk from Maastricht centre; the Black Walnuts, Weeping Silver Limes, Tulip Trees and Plane Trees of Nolenspark are all within about 100 metres",
       "photo": {
         "url": null,
         "license": null,

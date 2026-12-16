@@ -666,7 +666,7 @@
         "longitude": 9.167894,
         "neighbourhood": "Affori, Municipio 9"
       },
-      "story": "Two plane trees grew close enough together here that they stopped being two. Their roots fused, then part of their trunks, then their crowns interlaced, and the result is catalogued by the city as one tree, Platano VTA 9595, nicknamed the Siamese. It reaches 34 metres, and the reason the city protects it has less to do with size than with occupancy. Colonies of ring-necked parakeets and starlings nest in its cavities, crows keep a nest in the crown, and until a few years ago the large hollow on the north trunk held a Great Grey Owl, a bird whose natural range is the boreal forest of Lapland and Siberia. Woodpeckers drill the trunk for the insect larvae that come with rotting heartwood, and those holes are also the clearest sign of what is happening inside: the city writes that the tree is at the end of its biological cycle, its internal decay advanced, its stability worse than it was, the heavy steel cables binding the two trunks together recently replaced. It stands 300 metres from the Pianta of Affori, in a park the Litta family laid out in the second half of the 1700s, and a visit is worth making sooner rather than later.",
+      "story": "Two plane trees grew so close together here that they became one. First the roots joined, then part of the trunks, and then the crowns grew into each other. People call it the Siamese. It is 34 metres tall.\n\nParakeets and starlings nest in its holes and crows in the crown. Until a few years ago a great grey owl lived in the large hollow, a bird that belongs in the forests of Lapland and Siberia.\n\nThe park was laid out by the Litta family in the second half of the 1700s. The tree's own age is not documented. The city says it is near the end of its life, with advanced rot inside, and steel cables hold the two trunks together.",
       "verified_sources": [
         "https://www.comune.milano.it/argomenti/ambiente-e-animali/gli-alberi-monumentali-a-milano/il-platano-siamese-di-villa-litta",
         "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/11260",
@@ -742,7 +742,7 @@
         "longitude": 9.176667,
         "neighbourhood": "Sempione"
       },
-      "story": "Parco Sempione is the most walked park in Milan, and this tree only entered the national register of monumental trees in November 2025. It stands on Viale Cervantes at 33 metres, on a trunk 3.9 metres around, one of 48 Lombard trees designated in a single announcement that took the region past 476 protected specimens.\n\nIts age is not on record. Italy's register lists girth and height and leaves the years blank, and no local survey has ever dated this one, so the two numbers on the tape are the only figures that describe it honestly: 390 centimetres around, 33 metres up. Everything past that is inference from size, and inference is the right word for it.\n\nWhere it stands is more interesting than what it measures. Viale Cervantes runs through the park between the Castello Sforzesco at one end and the Arco della Pace at the other, which makes it a route rather than a destination, and almost everyone on it is going somewhere else. The same avenue carries the Caucasian Wingnut that bends out low over the park's pond, close enough that the two are a single short walk. Between them they make this stretch the part of Sempione worth slowing down for, which is not how most people use it. It is 33 metres of reason to stop.",
+      "story": "This London plane became a national monumental tree only in November 2025, together with 47 others in Lombardy. It is 33 metres tall and 3.9 metres round. Its age is not recorded, and from its size it is estimated at 90 to 160 years.\n\nIt grows in Parco Sempione, between the Castello Sforzesco and the Arco della Pace. On the same avenue a Caucasian wingnut leans out low over the pond.",
       "verified_sources": [
         "MASAF national register, sheet 53/F205/MI/03, Milano, Viale Cervantes - Parco Sempione (Platanus acerifolia, girth 390 cm, height 33 m)",
         "https://www.lombardiaspeciale.regione.lombardia.it/wps/portal/LS/?urile=wcm:path:/lspeciale/news/2025/11-+novembre/nws-lombardia-alberi-monumentali/nws-lombardia-alberi-monumentali (Regione Lombardia press page, 18 Nov 2025, naming this plane among the same batch of 48 new entries)"
@@ -836,7 +836,7 @@
       "curation_status": "ai_generated",
       "notes": "BLOCKER of 2026-08-17 answered rather than obeyed, and the reviewer was right to raise it. It read the entry as a courtyard of a dwelling under hard rule 10's absolute home test. The premise was OUR OWN invented sentence: the first version of this story said the villa's inner courtyard is 'square, arcaded on three sides, and the hackberry stands at the centre of it', which no source says. It is a bridge claim of exactly the kind the corpus names, and as usual the join decided the LOCATION. The comune's own page describes a park and says 'e' possibile varcare il cancello per visitare il parco', it is possible to pass through the gate to visit the park, with the discretion due to an inhabited place. That is the landowner, the Comune di Milano itself, stating that visitors are admitted, which is what hard rule 10 asks for. The buildings are the home; the park is not.\n\nTwo location errors fixed in the same pass, found by reading that page in a browser session because comune.milano.it 403s every plain fetcher. The address said Via Villapizzone 9 and the comune says piazza Villapizzone 3. The pin sat 83 metres from the comune's own marker while claiming 'confirmed'; it now uses the comune's coordinate and says approximate, because that marker is the villa rather than the trunk.",
       "location_precision": "approximate",
-      "how_to_recognise": "A very wide hackberry in the villa park, crown spreading over 20 metres. The pin is the comune's own marker for the villa rather than the trunk, so expect to look once you are inside the gate.",
+      "how_to_recognise": "A very wide hackberry in the villa park, crown spreading over 20 metres. The map marker shows the villa rather than the trunk, so expect to look for the tree once you are inside the gate.",
       "official_register": {
         "name": "Elenco degli alberi monumentali d'Italia (MASAF), no. 09/F205/MI/03",
         "url": null
@@ -1006,7 +1006,7 @@
         "MASAF national register (Elenco degli alberi monumentali d'Italia), sheet 23/F205/MI/03, Viale Affori - Villa Litta Modignani, Platanus acerifolia, girth 550 cm, height 43 m",
         "MASAF national register (Elenco degli alberi monumentali d'Italia), sheet 24/F205/MI/03, Viale Affori - Villa Litta Modignani, Platanus acerifolia, girth 480 cm, height 38 m, standing about 12 m from sheet 23"
       ],
-      "access": "Free, public park (same grounds as the already-published Il Platano Siamese di Villa Litta, mil_015)",
+      "access": "Free, public park (same grounds as Il Platano Siamese di Villa Litta)",
       "transport": "8 min walk from Affori FN (M3) or Affori Centro (M3)",
       "location_precision": "approximate",
       "curation_status": "flagged",
@@ -1046,7 +1046,7 @@
         "MASAF national register (Elenco degli alberi monumentali d'Italia), sheet 14/F205/MI/03, Villa Litta - Viale Affori, Platanus acerifolia, height 28.0 m, no girth recorded, coordinate 45.516925,9.167047 (data/registers/italy-masaf.json)",
         "OpenStreetMap node 1560739754, 'la Pianta di Manzoni', at 45.5168971,9.1671044 (8 m from the MASAF sheet-14 coordinate): the name was mapped by a local contributor in 2011 (changeset 10195321), well before a second contributor added the MASAF circumference/height/source tags in 2020 (changeset 90155733), so the name predates and is independent of the government data"
       ],
-      "access": "Free, public park (same grounds as the already-published Il Platano Siamese di Villa Litta, mil_015, and I Platani di Villa Litta Modignani, mil_024)",
+      "access": "Free, public park (same grounds as Il Platano Siamese di Villa Litta and I Platani di Villa Litta Modignani)",
       "transport": "8 min walk from Affori FN (M3) or Affori Centro (M3)",
       "location_precision": "confirmed",
       "curation_status": "flagged",
@@ -1113,8 +1113,8 @@
         "MASAF national monumental-tree register, sheet 01/L677/MB/03, comune Varedo, locality Piazza della Pace, height 18 m, no girth recorded (data/registers/italy-masaf.json)",
         "https://www.in-lombardia.it/turismo-in-lombardia/monza-turismo/i-bagolari-di-varedo (official Lombardy regional tourism site, fetched directly 2026-09-16; the same article that covers mil_026, describing this tree by name on its own paragraph before reaching the hackberries)"
       ],
-      "access": "Free. Stands on the church square (piazza della chiesa) at the edge of the same public park as mil_026; the source states the whole site is freely visitable during park opening hours.",
-      "transport": "Varedo railway station (Trenord, Milano-Asso line), about 25 minutes from Milano Cadorna, then a short walk of under 10 minutes to Piazza della Pace in the town centre. Stands about 100 m from mil_026, the same walk.",
+      "access": "Free. Stands on the church square (piazza della chiesa) at the edge of the public park. The whole site is freely visitable during park opening hours.",
+      "transport": "Varedo railway station (Trenord, Milano-Asso line), about 25 minutes from Milano Cadorna, then a short walk of under 10 minutes to Piazza della Pace in the town centre.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "story": "The pods on this tree hang like beans, and it is in fact a relative of peas and beans. It is a Japanese pagoda tree, sofora in Italian, an ornamental from East Asia with leaves like a robinia's and loose white to yellow flowers. The species is rare on Italy's national list of monumental trees, but this one is on it, at 18 metres tall. How old it is has not been recorded. The four monumental hackberries of Varedo grow in the park next to it.",
@@ -1190,8 +1190,8 @@
         "MASAF national monumental-tree register, sheet 02/G686/MI/03, comune Pioltello, locality Piazza Giovanni XXIII, girth 140 cm, height 10 m (data/registers/italy-masaf.json)",
         "https://primalamartesana.it/attualita/alberi-monumentali-spicca-la-lombardia-in-martesana-ecco-dove-sono/ (local news site, fetched directly 2026-09-16, independently names a tasso at Piazza Giovanni XXIII, Pioltello, alongside the two bagolari)"
       ],
-      "access": "Free, standing in the same ordinary public square as mil_028, a few metres away.",
-      "transport": "Same journey as mil_028: Pioltello-Limito station (Trenord/Trenitalia, Milano Centrale-Venezia line), about 14 minutes from Milano Centrale, then roughly a 20 to 25 minute walk to Piazza Giovanni XXIII.",
+      "access": "Free, standing in an ordinary public square.",
+      "transport": "Pioltello-Limito station (Trenord/Trenitalia, Milano Centrale-Venezia line), about 14 minutes from Milano Centrale, then roughly a 20 to 25 minute walk to Piazza Giovanni XXIII.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "story": "This yew is only 140 centimetres round and 10 metres tall, and it is still a national monument. Yews are known for growing slowly, so a thin trunk does not mean a young tree, but this one has never been dated. Two monumental hackberries with trunks more than twice as thick grow a few metres away on the same square.",

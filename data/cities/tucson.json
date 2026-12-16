@@ -51,7 +51,7 @@
         "https://services.maps.arizona.edu/pdc/rest/services/Arboretum/MapServer/4"
       ],
       "access": "Free: on the open University of Arizona campus grounds (outdoor, no entry fee or permission needed).",
-      "transport": "Walk from the central campus around Old Main; public transport to campus not checked this pass.",
+      "transport": "Reached on foot from the central campus around Old Main.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
@@ -84,7 +84,7 @@
         "https://services.maps.arizona.edu/pdc/rest/services/Arboretum/MapServer/4"
       ],
       "access": "Free: on the open University of Arizona campus grounds (outdoor, no entry fee or permission needed).",
-      "transport": "Walk from the central campus around Old Main; public transport to campus not checked this pass.",
+      "transport": "Reached on foot from the central campus around Old Main.",
       "photo": {
         "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/719133791/original.jpg",
         "license": "CC BY 4.0",
@@ -121,7 +121,7 @@
         "https://services.maps.arizona.edu/pdc/rest/services/Arboretum/MapServer/4"
       ],
       "access": "Free: on the open University of Arizona campus grounds (outdoor, no entry fee or permission needed).",
-      "transport": "Walk from the central campus around Old Main; public transport to campus not checked this pass.",
+      "transport": "Reached on foot from the central campus around Old Main.",
       "best_time": {
         "months": [
           10,
@@ -161,7 +161,7 @@
         "https://services.maps.arizona.edu/pdc/rest/services/Arboretum/MapServer/4"
       ],
       "access": "Free: on the open University of Arizona campus grounds (outdoor, no entry fee or permission needed).",
-      "transport": "Walk from the central campus around Old Main; public transport to campus not checked this pass.",
+      "transport": "Reached on foot from the central campus around Old Main.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
@@ -192,7 +192,7 @@
         "https://services.maps.arizona.edu/pdc/rest/services/Arboretum/MapServer/4"
       ],
       "access": "Free: on the open University of Arizona campus grounds (outdoor, no entry fee or permission needed).",
-      "transport": "Walk from the central campus around Old Main; public transport to campus not checked this pass.",
+      "transport": "Reached on foot from the central campus around Old Main.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
@@ -222,7 +222,7 @@
         "https://services.maps.arizona.edu/pdc/rest/services/Arboretum/MapServer/4"
       ],
       "access": "Free: on the open University of Arizona campus grounds (outdoor, no entry fee or permission needed).",
-      "transport": "Walk from the central campus around Old Main; public transport to campus not checked this pass.",
+      "transport": "Reached on foot from the central campus around Old Main.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
@@ -255,7 +255,7 @@
         "https://tucson.com/news/local/article_29022791-7e29-5c76-8dc8-a63dc6e29eeb.html"
       ],
       "access": "Free: on the open University of Arizona campus grounds (outdoor, no entry fee or permission needed).",
-      "transport": "Walk from the central campus around Old Main; public transport to campus not checked this pass.",
+      "transport": "Reached on foot from the central campus around Old Main.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
@@ -280,14 +280,14 @@
         "neighbourhood": "University of Arizona campus"
       },
       "story": "The first African sumac planted in Tucson came from seed picked in South Africa in 1919. That is the University of Arizona Campus Arboretum's account. The seeds were collected that year, and the tree went into the ground on campus in 1928, between Maricopa and Yuma Halls. It was named a Great Tree of Arizona in 2003.\n\nAt close to a century old, it predates almost everything around it. Its species, a small evergreen from southern Africa with narrow leaves in threes, has since become a familiar shade tree in the desert Southwest; this one is where the arboretum says it began in Tucson.\n\nThere is a complication worth knowing before you go. The arboretum's own tree records hold two candidates. The state champion list names one accession, a little to the southwest; the record carrying the heritage and Great Tree flags, with an install date around 1930, is another. Our pin uses the second, because its flags match the 1928 story, but we have marked the location as approximate until someone confirms which of the two stands between Maricopa and Yuma.\n\nIf you walk over and can tell, from a label or a plaque, which trunk it is, tell us. That settles it.",
-      "how_to_recognise": "You can recognise it as the African sumac between Maricopa and Yuma Halls, a small evergreen with narrow leaves. Our pin is approximate: look for a label linking it to the 1928 planting.",
+      "how_to_recognise": "You can recognise it as the African sumac between Maricopa and Yuma Halls, a small evergreen with narrow leaves. The map position is approximate, so look for a label linking it to the 1928 planting.",
       "verified_sources": [
         "https://arboretum.arizona.edu/university-arizona-heritage-trees",
         "https://www.arboretum.arizona.edu/great-trees-arizona",
         "https://services.maps.arizona.edu/pdc/rest/services/Arboretum/MapServer/4"
       ],
       "access": "Free: on the open University of Arizona campus grounds (outdoor, no entry fee or permission needed).",
-      "transport": "Walk from the central campus around Old Main; public transport to campus not checked this pass.",
+      "transport": "Reached on foot from the central campus around Old Main.",
       "location_precision": "approximate",
       "curation_status": "flagged",
       "photo": {
@@ -320,7 +320,7 @@
         "https://services.maps.arizona.edu/pdc/rest/services/Arboretum/MapServer/4"
       ],
       "access": "Free: on the open University of Arizona campus grounds (outdoor, no entry fee or permission needed).",
-      "transport": "Walk from the central campus around Old Main; public transport to campus not checked this pass.",
+      "transport": "Reached on foot from the central campus around Old Main.",
       "location_precision": "approximate",
       "curation_status": "flagged",
       "photo": {
@@ -353,7 +353,7 @@
         "https://services.maps.arizona.edu/pdc/rest/services/Arboretum/MapServer/4"
       ],
       "access": "Free: on the open University of Arizona campus grounds (outdoor, no entry fee or permission needed).",
-      "transport": "Walk from the central campus around Old Main; public transport to campus not checked this pass.",
+      "transport": "Reached on foot from the central campus around Old Main.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
@@ -386,7 +386,7 @@
         "https://services.maps.arizona.edu/pdc/rest/services/Arboretum/MapServer/4"
       ],
       "access": "Free: on the open University of Arizona campus grounds (outdoor, no entry fee or permission needed).",
-      "transport": "Walk from the central campus around Old Main; public transport to campus not checked this pass.",
+      "transport": "Reached on foot from the central campus around Old Main.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
@@ -418,7 +418,7 @@
         "https://services.maps.arizona.edu/pdc/rest/services/Arboretum/MapServer/4"
       ],
       "access": "Free: on the open University of Arizona campus grounds (outdoor, no entry fee or permission needed).",
-      "transport": "Walk from the central campus around Old Main; public transport to campus not checked this pass.",
+      "transport": "Reached on foot from the central campus around Old Main.",
       "how_to_recognise": "You can recognise it as the largest Chinese pistache on campus, by the arboretum's ranking. It stands in the Historic District, between the Communications building and the Arizona State Museum.",
       "curation_status": "flagged",
       "story": "In 2004 this Chinese pistache made the list of Great Trees of Arizona, after something like thirty-five years on the University of Arizona campus. The Campus Arboretum says it has stood in the Historic District since the late 1960s and that it is the largest of its species on campus.\n\nThat makes it about sixty, young by the standards of most trees on this map. What earns it a place is rank rather than age. The arboretum keeps it as accession 3833, lists it among its living heritage trees, and gives it its own point on the arboretum's tree map, which is where our pin comes from. It stands in the Historic District between the Communications building and the Arizona State Museum.\n\nWhat nobody has put online is its size. The arboretum's published pages give no height, girth or crown spread for this one, so 'largest on campus' is the arboretum's ranking rather than a number you can check. If you have a tape measure and a spare minute, tell us what you find.\n\nIt is also a reasonable first stop on a walk. A few minutes east, the same heritage list holds a Sinaloan albizia and, beside the Main Library, a rock fig, both planted by Warren Jones and both ranked by the arboretum as the biggest of their kind in Tucson. The campus grounds are open and free.",
@@ -450,7 +450,7 @@
         "https://services.maps.arizona.edu/pdc/rest/services/Arboretum/MapServer/4"
       ],
       "access": "Free: on the open University of Arizona campus grounds (outdoor, no entry fee or permission needed).",
-      "transport": "Walk from the central campus around Old Main; public transport to campus not checked this pass.",
+      "transport": "Reached on foot from the central campus around Old Main.",
       "how_to_recognise": "You can recognise it as the only rock fig on campus. It stands on the southwest side of the Main Library; the calabash with fruit on its trunk is on the library's southeast side.",
       "curation_status": "flagged",
       "story": "The biggest rock fig in Tucson has no rival on the University of Arizona campus, because it is the only one there. The Campus Arboretum lists it among its heritage trees for both reasons.\n\nIts story starts in Mexico. The arboretum says it was grown from seed or a seedling collected there, raised at the university's Campus Agricultural Center, and planted in the early 1980s by Warren Jones. The rock fig, Ficus petiolaris, is a native of Baja California, and Jones had already done something similar on the other side of the same building, where a calabash tree from Mexican seed went into the ground in the 1970s. Walk around the Main Library and you pass two of his experiments with trees from south of the border.\n\nThe arboretum's tree map flags this fig as a heritage tree and an Arizona Great Tree, and it is on the arboretum's list of Arizona's magnificent trees.\n\nKeep the claim in proportion. At about forty years old this is a young tree, and nobody has published its height or the size of its trunk, so 'biggest in Tucson' is the arboretum's ranking against a species that is rarely planted here. The reason to stop is rarity rather than age. If you measure it, tell us.",
@@ -482,8 +482,8 @@
         "https://services.maps.arizona.edu/pdc/rest/services/Arboretum/MapServer/4"
       ],
       "access": "Free: on the open University of Arizona campus grounds (outdoor, no entry fee or permission needed).",
-      "transport": "Walk from the central campus around Old Main; public transport to campus not checked this pass.",
-      "how_to_recognise": "You can recognise it as the Sinaloan albizia at the arboretum's own map point in the central campus, east of the Old Main area. No building is named beside it, so walk to the pin.",
+      "transport": "Reached on foot from the central campus around Old Main.",
+      "how_to_recognise": "You can recognise it as the Sinaloan albizia at the arboretum's own map point in the central campus, east of the Old Main area. No building is named beside it, so walk to the marked spot.",
       "curation_status": "flagged",
       "story": "The Sinaloan albizia is an unusual tree for Tucson, and the University of Arizona's Campus Arboretum says this one is undoubtedly the biggest in town. Both halves of that are the arboretum's own words, on its Great Trees page.\n\nThe tree comes from further south. Albizia sinaloensis is native to southern Sonora and Sinaloa, and Felger's Trees of Sonora, quoted by the arboretum, says it can reach 20 metres there. This one went into the campus as a seedling in the mid-1970s, planted by Warren Jones, the same name the arboretum gives for the Mexican calabash and the rock fig at the Main Library.\n\nThe arboretum's tree map flags it as a Great Tree of Arizona, and it is on the list of Arizona's magnificent trees.\n\nTwo honest limits. At fifty it is not old, and nobody has published its height or girth, so how close it comes to Felger's 20 metres is something to judge by eye. And the arboretum's pages name no building beside it. Its own map point puts the tree in the central campus, east of the Old Main area, and the pin follows that point. If you find it and can measure it, tell us.",
       "photo": {

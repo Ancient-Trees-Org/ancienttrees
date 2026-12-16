@@ -46,7 +46,7 @@
         "longitude": 133.00804,
         "neighbourhood": "Omishima Island (Shimanami Kaido)"
       },
-      "story": "There is a footpath through this tree. The split and hollowed base of the camphor forms a passage about two metres wide, three metres high and seven metres long, and worshippers walked through it on their way to the inner sanctuary of Oyamazumi Shrine. The name records exactly that: Ikiki no Gomon, the gate of the living tree.\n\nHow old it is depends on who you ask, and neither answer comes from a dating method anyone can check. The standard reference work on the island says 2,000 years. The board at the tree says 3,000. What has actually been measured is the size: eleven metres around the main trunk, fifteen and a half where the trunks meet, and thirty-two metres around the exposed root mass at ground level, which is the part you walk through.\n\nIt nearly died in the Meiji era, and its own believers were the reason. Bark taken from it was used as a charm for long life, stripped away until the original trunk was failing. The tree recovered the only way a camphor can, throwing fresh growth from its own root base. That second trunk, four and a half metres round, carries the crown today while the original stands spent beside it. One organism, regrown from itself.\n\nEhime Prefecture listed it as a Natural Monument in 1951. It sits five minutes from the shrine's main hall on Omishima, free and open at any hour, a short detour off the Shimanami Kaido.",
+      "story": "A path runs straight through the base of this camphor tree. The opening is about two metres wide, three metres high and seven metres long, and worshippers walked through it on their way to the inner sanctuary of Oyamazumi Shrine. The name Ikiki no Gomon means the gate of the living tree.\n\nThe sign at the tree says it is 3,000 years old, and a standard reference book on the island says 2,000. The main trunk is eleven metres round. In the Meiji era people took its bark as a charm for long life, until the trunk was dying. New growth came up from the roots, and that second trunk, four and a half metres round, carries the crown today.",
       "verified_sources": [
         "https://ja.wikipedia.org/wiki/%E7%94%9F%E6%A8%B9%E3%81%AE%E5%BE%A1%E9%96%80",
         "https://www.city.imabari.ehime.jp/kanko/spot/?a=239"
@@ -85,17 +85,17 @@
         "https://www.oideya.gr.jp/spot-c/ohyamazumi/"
       ],
       "access": "Free, within the grounds of Oyamazumi Shrine, open daily.",
-      "transport": "On Omishima Island (Shimanami Kaido); same access as the shrine's other published tree (omi_001, Ikiki no Gomon), a few hundred metres away within the same shrine precinct.",
+      "transport": "On Omishima Island (Shimanami Kaido); same access as the Living Gate camphor (Ikiki no Gomon), a few hundred metres away within the same shrine precinct.",
       "location_precision": "approximate",
       "curation_status": "flagged",
-      "story": "Japan's first Prime Minister planted this one himself, which makes it the youngest tree of any consequence in a precinct where the others are counted in millennia.\n\nIto Hirobumi came to Oyamazumi Shrine on 22 March 1909, by tradition as a descendant of the Kono clan whose tutelary shrine this is. He put a camphor in the ground and he brushed the characters for the shrine's stone name-tablet on the same visit. Seven months later he was shot dead in Harbin.\n\nThe tree is about a metre round, which in this precinct counts as slender. Oyamazumi's grove was designated a National Natural Monument in 1951 as the oldest primeval camphor stand in Japan, and 38 named ancient camphors sit under that protection. This one is not among them and does not pretend to be. It is here for the date and the hand that planted it, not for its girth, and it is a rare thing anywhere: a tree whose first day is recorded to the morning.\n\nThat also makes it easy to walk past. No source places it more precisely than the shrine grounds, so the pin here marks the precinct rather than the trunk. Look for the young, straight camphor standing among the giants, a few hundred metres from the Living Gate. If you find it and can place it exactly, tell us.",
+      "story": "Ito Hirobumi, Japan's first prime minister, planted this camphor himself on 22 March 1909. By tradition he was a descendant of the Kono clan, and this was the clan's shrine. On the same visit he wrote the characters for the shrine's stone name tablet. Seven months later he was shot dead in Harbin.\n\nThe trunk is about a metre round, thin for this place. The shrine's grove has 38 named ancient camphors and became a national natural monument in 1951 as the oldest primeval camphor forest in Japan.",
       "photo": {
         "url": null,
         "license": null,
         "attribution": null,
         "status": "missing"
       },
-      "how_to_recognise": "You can recognise it by how slender it is, about a metre round, where the rest of the precinct's camphors are ancient. No source places it more precisely than the shrine grounds."
+      "how_to_recognise": "You can recognise it by how slender it is, about a metre round, where the rest of the precinct's camphors are ancient. It stands somewhere in the shrine grounds."
     },
     {
       "id": "omi_003",
@@ -118,8 +118,8 @@
         "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B1%B1%E7%A5%87%E7%A5%9E%E7%A4%BE",
         "https://online.bunka.go.jp/heritages/detail/217559"
       ],
-      "access": "Free, within Oyamazumi Shrine grounds, open daily (same access as omi_001/omi_002).",
-      "transport": "Same as omi_001/omi_002: Omishima Island (Shimanami Kaido); by car or bus from Imabari Station.",
+      "access": "Free, within Oyamazumi Shrine grounds, open daily.",
+      "transport": "Omishima Island (Shimanami Kaido). By car or bus from Imabari Station.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "story": "According to the shrine's tradition, Ochi-no-Mikoto planted this camphor tree himself, before the reign of Emperor Jinmu. He is the legendary ancestor of the Ochi clan. That would make the tree roughly 2,600 years old, but it is a legend, and the age has not been measured.\n\nThe trunk is eleven metres round in the Ministry of the Environment's survey of giant trees, one of the thickest camphors in the country. It belongs to the camphor grove of Oyamazumi Shrine, which has been a national natural monument since 1951, as the oldest natural camphor forest in Japan.",

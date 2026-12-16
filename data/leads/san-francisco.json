@@ -243,6 +243,40 @@
       "candidate": "San Francisco deepen pass 2026-11-24: nothing new verified, thirteenth pass on an exhausted register",
       "status": "lead",
       "reason": "Brief re-read; the nine unmined register rows were already judged (private yards, published, or earlier leads). New angle: Presidio and Golden Gate Park planted-forest search. Results only give the Presidio forest (planted from about 1886) and a Hellman Hollow cypress (removed after its trunk split, so dead); no individual trunk with girth, age or pin. Oak Woodlands grove already a lead (12th pass). Needs an individual named specimen with a measurement before another pass."
+    },
+    {
+      "id": "sfo_005",
+      "name": "The Moreton Bay Fig of St. Luke's",
+      "species": "Moreton Bay Fig (Ficus macrophylla)",
+      "age_estimate": "",
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": null,
+      "location": {
+        "address": "Valencia Street, south of Cesar Chavez Street, west side, near CPMC Mission Bernal (formerly St. Luke's Hospital), 3555 Cesar Chavez Street",
+        "latitude": 37.7478,
+        "longitude": -122.4206,
+        "neighbourhood": "Bernal Heights / Mission"
+      },
+      "verified_sources": [
+        "https://www.sfenvironment.org/landmark-tree-program (San Francisco Department of the Environment, official Landmark Tree list, fetched directly: 'Moreton Bay fig (Ficus macrophylla), 3555 Cesar Chavez Street')",
+        "http://www.sftrees.com/landmark-trees (Mike Sullivan, author of 'The Trees of San Francisco', fetched directly: 'Ficus macrophylla (Moreton Bay Fig): Valencia Street south of Cesar Chavez, west side of street near St. Luke's Hospital (very large specimen)')",
+        "https://burritojustice.com/2009/07/31/know-your-trees/ (fetched directly, corroborating: 'the huge Moreton Bay fig in front of St. Luke's on Valencia', described as protected/landmarked, with a photo of 'our Valencia Street moreton bay fig in all its glory')"
+      ],
+      "access": "Free, always visible from the public sidewalk on Valencia Street; stands on hospital grounds fronting the street rather than inside a fenced garden.",
+      "transport": "On Valencia Street at Cesar Chavez, in the Mission/Bernal Heights border; the 14, 49 and 67 Muni bus lines all pass within a couple of blocks.",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "story": "Moreton Bay figs are rare in San Francisco. They are rainforest trees from Australia, with a wide crown and roots that stand up like walls above the ground, and the summers here are cool and foggy. The grand ones are in Los Angeles, Santa Barbara and San Diego.\n\nThis one is on the city's list of landmark trees, under the address of the hospital it stands beside. Mike Sullivan, who wrote the standard book on the city's trees, calls it a very large specimen. It lost a branch around 2009.",
+      "how_to_recognise": "On Valencia Street rather than on Cesar Chavez: west side, just south of the junction, in front of the hospital. It is the wide-crowned evergreen fig, far bigger than anything else on the block.",
+      "removed": "2026-12-16",
+      "removed_reason": "Same tree as sfo_013: the one Moreton Bay fig by St. Luke's Hospital on Valencia Street."
     }
   ],
   "blocked": [

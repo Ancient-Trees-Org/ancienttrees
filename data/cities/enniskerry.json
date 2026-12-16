@@ -39,7 +39,7 @@
         "https://www.irishexaminer.com/news/arid-30612237.html"
       ],
       "access": "Paid. Powerscourt Estate's gardens are ticketed (prices not checked). The estate places the tree on its River Walk; whether that path is inside the garden ticket on a given day is not stated, so ask at the entrance.",
-      "transport": "Powerscourt Estate is beside Enniskerry village, Co. Wicklow, about 1.5 km from the house to the register point. No public transport verified; check Transport for Ireland.",
+      "transport": "Powerscourt Estate is beside Enniskerry village, Co. Wicklow. The tree is about 1.5 km from the house. Check Transport for Ireland for public transport.",
       "paid_entry": true,
       "location_precision": "approximate",
       "pin_source": "Heritage Trees of Ireland record 437, the only Douglas fir 'exceptional specimen' at Powerscourt, near the Dargle at Onagh Bridge; a plausible, unproven match for the River Walk tree.",
@@ -65,8 +65,8 @@
         "longitude": -6.18962,
         "neighbourhood": "Enniskerry"
       },
-      "story": "Giant sequoias only reached these islands in the 1850s, so no sequoia in Ireland is older than Queen Victoria's reign. Ireland's heritage tree survey listed this one at Powerscourt in 2009 as a landmark tree and an exceptional one, and gave it 100 to 150 years at the time.\n\nPowerscourt credits its giant redwoods to a planting programme of 1870. The estate does not say this trunk was part of it, and the survey band fits that date without proving it, so we leave the question open rather than borrow the year.\n\nThe species comes from the western slopes of the Sierra Nevada in California, where the biggest trees on earth by volume grow. A sequoia is easy to pick out once you know the signs. The bark is thick, red-brown and soft, almost spongy, and the trunk widens sharply towards the ground.\n\nThe gardens charge for entry and open daily. They also hold the Douglas fir the estate calls the tallest tree in Ireland, on the River Walk. One caveat worth stating plainly. The last record we have of this particular sequoia is the 2009 survey itself, with no dated sighting since. If you see it, tell us it is still there.",
-      "how_to_recognise": "You can recognise it by the thick, soft red-brown bark and a trunk that flares wide at the ground, a giant sequoia. It stands in the Powerscourt gardens, not at the waterfall, within about 100 metres of the pin.",
+      "story": "Powerscourt says it planted its giant redwoods in 1870, but does not say whether this giant sequoia is one of them. Ireland's heritage tree survey listed it in 2009 as an exceptional landmark tree and estimated it at 100 to 150 years old. The species first reached Ireland and Britain in the 1850s, so no sequoia in Ireland is older than that.\n\nThe bark is thick, red-brown and almost spongy, and the trunk widens sharply towards the ground. In California, where the species comes from, it grows into the biggest trees on earth by volume.",
+      "how_to_recognise": "You can recognise it by the thick, soft red-brown bark and a trunk that flares wide at the ground, a giant sequoia. It stands in the Powerscourt gardens, not at the waterfall.",
       "verified_sources": [
         "https://maps.biodiversityireland.ie/Dataset/27"
       ],
@@ -98,8 +98,8 @@
         "longitude": -6.20864,
         "neighbourhood": "Enniskerry"
       },
-      "story": "Ireland's heritage tree survey listed these two giant sequoias for their address. Its category for them in 2009 was \"unusual location\", a pair of Californian giants growing by Powerscourt Waterfall, in a Wicklow glen, about three kilometres south of the estate's gardens.\n\nThe register gives them 100 to 150 years at the time of the survey. That is an estimate by eye, and the estate's own history of an 1870 planting programme for its redwoods does not name these two, so we do not borrow its date. The trees stand about 30 metres apart, close enough to count as one stop.\n\nGiant sequoias come from the western Sierra Nevada, where they grow in mixed forest at altitude, and they reached Britain and Ireland only in the 1850s. Here they share a valley with a waterfall, which is a long way from home by any measure. The bark gives them away. It is thick, red-brown and soft to look at, and the trunks flare out where they meet the ground.\n\nThe waterfall is a separate site from the house and gardens, with its own entry charge, run by the Powerscourt Estate. Nobody has published a girth or height for either tree that we know of. If you see them, tell us how they look.",
-      "how_to_recognise": "You can recognise them by thick, red-brown sequoia bark and trunks that flare at the ground, two of them about 30 metres apart. They stand near Powerscourt Waterfall, within about 100 metres of the pin.",
+      "story": "Two giant sequoias from California grow near Powerscourt Waterfall, about 30 metres apart. Ireland's heritage tree survey listed them in 2009 for their unusual location and estimated them at 100 to 150 years old at the time. The species had only been brought to Ireland and Britain in the 1850s.\n\nIn the wild it grows on the western side of the Sierra Nevada.",
+      "how_to_recognise": "You can recognise them by thick, red-brown sequoia bark and trunks that flare at the ground, two of them about 30 metres apart. They stand near Powerscourt Waterfall.",
       "verified_sources": [
         "https://maps.biodiversityireland.ie/Dataset/27"
       ],

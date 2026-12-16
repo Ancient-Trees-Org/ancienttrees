@@ -31,7 +31,7 @@
       "id": "mex_001",
       "name": "El Sabino de San Juan",
       "species": "Montezuma Cypress (Taxodium mucronatum)",
-      "age_estimate": "roughly 500 years (legendary date, unverified)",
+      "age_estimate": "roughly 500 years, but the date is a legend",
       "age_min": 300,
       "age_max": 500,
       "girth_cm": 1854,
@@ -47,10 +47,10 @@
         "https://www.eluniversal.com.mx/metropoli/cdmx/cae-ahuehuete-de-500-anos-de-antiguedad-en-xochimilco/"
       ],
       "access": "Free, standing in a public plazuela (small plaza) in the barrio of San Juan, open at all times.",
-      "transport": "In central Xochimilco, within walking distance (roughly 1-1.5 km) of the Xochimilco historic centre and the Tren Ligero Xochimilco terminus; exact walk time not independently confirmed.",
+      "transport": "In central Xochimilco, within walking distance (roughly 1-1.5 km) of the Xochimilco historic centre and the Tren Ligero Xochimilco terminus.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "Eighteen and a half metres around. That is the circumference the city's environment department recorded for this ahuehuete when it wrote the tree into the new register of heritage trees in 2025, and it makes El Sabino the thickest of the twelve trees Mexico City has so far declared. Local tradition, set down by the chronicler Rodolfo Cordero Lopez, holds that Cuauhtemoc planted it in 1521 in thanks to the Xochimilca people. Nobody has ever tested that. No ring count or growth study has been published, so the round 500 years is a story the barrio tells rather than a number anyone has measured. What is documented is harder to read. In September 2018 the tree broke apart in high winds, a year after specialists from the Universidad de Chapingo had warned that it was not being properly maintained. What stands in the plazuela today is the surviving part, recorded at 24.5 metres tall and formally protected seven years after that night. The city has form here. El Sargento, the giant ahuehuete of Chapultepec that generations of Mexicans were taken to see, dried out in 1969 and is a relic now. This one is not. It stands in a small plaza in Barrio San Juan with the neighbourhood around it, which is roughly how it has survived everything else.",
+      "story": "This is the thickest of the twelve heritage trees that Mexico City has declared so far. The city measured 18.5 metres around the trunk in 2025. It is an ahuehuete, a Montezuma cypress.\n\nLocal tradition, written down by the chronicler Rodolfo Cordero López, says that Cuauhtémoc planted it in 1521 to thank the people of Xochimilco. That would make it about 500 years old, but the age has never been tested.\n\nIn September 2018 part of the tree broke off in a storm. A year earlier, specialists from the Universidad de Chapingo had warned that it was not being looked after properly. The part that is left is 24.5 metres tall, and has been protected since 2025.",
       "photo": {
         "url": null,
         "license": null,
@@ -83,10 +83,10 @@
         "https://www.jefaturadegobierno.cdmx.gob.mx/comunicacion/nota/clara-brugada-declara-patrimonio-natural-un-ahuehuete-de-700-anos-y-anuncia-plan-de-proteccion-y-conservacion-de-los-arboles-de-la-ciudad"
       ],
       "access": "Free, standing beside the Santa Catarina Martir parish/plaza in the historic barrio; publicly visible year round.",
-      "transport": "In the Barrio de Santa Catarina, Azcapotzalco; nearest Metro is Camarones (Linea 7) or El Rosario area, roughly 2 km away. Exact walk time not independently confirmed.",
+      "transport": "In the Barrio de Santa Catarina, Azcapotzalco; nearest Metro is Camarones (Linea 7) or El Rosario area, roughly 2 km away.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "The first tree Mexico City ever declared natural heritage stands behind a primary school. In June 2025 the head of government came to Barrio de Santa Catarina in Azcapotzalco, gave this ahuehuete the name El Viejo del Agua and made it the opening entry in a register of protected trees that did not exist the week before. The timing was deliberate: 2025 marked seven centuries since the founding of Tenochtitlan, and the city put the tree's age at 700 years to match. Take that figure carefully. Every outlet repeated it and none of them published how it was reached, with no ring count and no growth-rate calculation on record, so the honest range is somewhere between five and seven hundred years. The trunk is not in doubt. The city's own measurement is 13.8 metres of circumference, under a crown that reaches about 27 metres. Ahuehuete is Nahuatl for old one of the water, which is a species name rather than a claim about this specimen: Taxodium mucronatum grows where the water table is high, and Mexico City is built over a drained lake. What is certain is the company it keeps. It stands beside the parish church of Santa Catarina Martir, in the barrio that argued for its protection and got it before any other tree in the city.",
+      "story": "This was the first tree that Mexico City ever declared natural heritage, in June 2025. The head of government came to the neighbourhood and named it El Viejo del Agua, the old one of the water. That is what ahuehuete, the Nahuatl name for the Montezuma cypress, means. The species grows where there is water in the ground, and Mexico City is built on a drained lake.\n\nThe city says the tree is 700 years old, the same age as Tenochtitlan, whose founding it was celebrating that year. It has not published how it arrived at that number, and 500 to 700 years is a safer range. The trunk is 13.8 metres round and the tree is about 27 metres tall.",
       "photo": {
         "url": null,
         "license": null,
@@ -120,10 +120,10 @@
         "https://www.eluniversal.com.mx/tendencias/que-es-un-laureano-el-arbol-centenario-que-lograron-proteger-en-cdmx/"
       ],
       "access": "Free, stands on the public sidewalk at the street corner; visible and reachable at any time.",
-      "transport": "In Colonia Tlacoquemecatl del Valle, Benito Juarez, roughly 1.5 km from Metro Division del Norte (Linea 3); walk time not independently confirmed.",
+      "transport": "In Colonia Tlacoquemecatl del Valle, Benito Juarez, roughly 1.5 km from Metro Division del Norte (Linea 3).",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "A property developer wanted this tree gone, and the street would not have it. The laurel fig on the corner of Miguel Laurent and Fresas was in the way of a building project in Tlacoquemecatl del Valle, and instead of losing it the neighbours took the argument to the borough of Benito Juarez and to the city's environment department. In June 2025 the tree was declared protected, and the neighbours had already given it a name: Laureano. How old it is depends on which article you read. El Universal has published both 35 years and more than a hundred, calling it centenario in the second piece, and nobody has resolved the gap. We are not going to pick one for you. What can be measured has been: 2.8 metres of trunk circumference, 23 metres tall, and a crown close to 20 metres across, which for a street tree on a residential corner is a considerable amount of shade to be standing under. That crown is the point. It is why people who walk under it every day noticed when it was threatened, and why a fig that may not even be a century old now carries the same legal protection as ahuehuetes said to be seven hundred. Protection here followed attachment, not age.",
+      "story": "A developer wanted to remove this Indian laurel fig for a building project. The neighbours gave it a name, Laureano, and went to the borough and the city's environment department. In June 2025 it was declared a protected tree.\n\nIts age is disputed. The newspaper El Universal has written both 35 years and more than a hundred. The trunk is 2.8 metres round, and the tree is a little over 20 metres tall. Its crown is almost as wide, and shades the whole street corner.",
       "photo": {
         "url": null,
         "license": null,
@@ -266,7 +266,7 @@
       "transport": "In the historic Tacuba neighbourhood (site of the Noche Triste/Noche Victoriosa retreat route); roughly 900 m-1 km from Metro Tacuba (Linea 2 and 7 interchange).",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "The famous tree of Tacuba is a ruin, and this is the one still growing. A few streets from here, in Popotla, stands what remains of the Arbol de la Noche Triste, the ahuehuete under which Hernan Cortes is said to have wept during his retreat from Tenochtitlan in 1520. The city's own venue page for the site describes the remains as exactly that, remains. There is nothing left to walk to. Meanwhile, on a pavement corner where Marina Nacional meets Golfo de Bengala, a living ahuehuete has quietly reached a circumference of just over 10 metres. Ten metres of trunk on a street corner, with a crown 18 metres wide and 22 metres of height above it, and until June 2025 it carried no protection of any kind. It was declared an Arbol Patrimonial that month, in the same decree as the ahuehuete in Parque Espana. Nobody has dated it. The city's file records the trunk, the crown and the height and leaves the age column blank, and a girth alone is not an age without a growth rate for this species in this soil. If you know of a source that puts a number on it, we would like to see it. What can be said without hedging is that in a district known for a dead tree, this is the large old one that survived.",
+      "story": "A few streets from here are the remains of the Árbol de la Noche Triste, the tree under which Hernán Cortés is said to have wept when he retreated from Tenochtitlan in 1520. That tree is dead. This one, also an ahuehuete or Montezuma cypress, is alive on an ordinary pavement corner.\n\nIts trunk is just over 10 metres round, the crown is 18 metres wide and the tree is 22 metres tall. The age is not recorded. It had no protection until June 2025, when the city declared it a heritage tree.",
       "photo": {
         "url": null,
         "license": null,
@@ -341,7 +341,7 @@
       "transport": "In the Barrio de Santa Catarina, Coyoacan, an easy walk (roughly 700-900 m) from the Jardin Centenario / Coyoacan historic centre; nearest Metrobus is Av. Miguel Angel de Quevedo, about 1 km away.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "The river this tree is named after is not there any more. Callejon del Rio in Coyoacan follows the old course of the Rio Magdalena, one of the last rivers in Mexico City to run in the open, and the ahuehuete now stands on the median strip left behind, 5.65 metres around and 26 metres tall. Ahuehuetes are water trees. This one is left holding the line of a watercourse that has been culverted underneath it, which is as good a summary of what happened to this city's hydrology as any plaque could manage. It was declared an Arbol Patrimonial in 2025 in a pair with the ahuehuete at San Diego Churubusco. One caution about the name: the press called it the Rio Magdalena ahuehuete, the city's register lists it by its street address on Callejon del Rio in Barrio Santa Catarina, and no single document states outright that the two refer to the same trunk, though the address puts it on that river's line. No age has been recorded. This is one of the two trees on this page that make a real walk: the fresno on Avenida Francisco Sosa is about 700 metres away through the same barrio, with Coyoacan's historic centre and the Viveros a short distance further on.",
+      "story": "A river used to run past this tree. The street follows the old course of the Río Magdalena, one of the last rivers in Mexico City to flow in the open, and the water now goes through a pipe underground. The tree is on the strip in the middle of the road.\n\nIt is an ahuehuete, or Montezuma cypress, a species that grows by water. It is about 26 metres tall and 5.65 metres round, and its age is not recorded. The city declared it a heritage tree in 2025.",
       "photo": {
         "url": null,
         "license": null,

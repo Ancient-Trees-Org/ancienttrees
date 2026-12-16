@@ -46,7 +46,7 @@
       "transport": "Tram B, C, E or F, Republique stop, right at the square",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "Two ginkgos face each other across Place de la Republique, each more than 470 centimetres around, and Strasbourg tells a story about how they arrived, as a gift from the emperor of Japan to the German Kaiser. Local reporting cannot say which Kaiser, Wilhelm I or Wilhelm II, and no document has ever been produced, so the gift belongs to the city's oral tradition rather than to its archives. The setting is not in doubt. The square was built as Kaiserplatz and finished in 1887, the ceremonial heart of the Neustadt, the new German quarter laid out after the annexation of Alsace in 1871. The trees went in between then and the early 1900s. They have stood through the return to France in 1918, the German annexation of 1940, the liberation of 1944, and the raising of the war memorial at the square's centre, a mother holding two dying sons, one in French uniform and one in German. In 2021 one of the pair reached the final of France's Arbre de l'Annee and did not win, which is also the most recent dated confirmation that both are alive and healthy. Nobody has counted their rings, so their age is inferred from the square around them. Ginkgo has a reputation for surviving whatever is thrown at it. It suits this square better than whoever planted them can have known.",
+      "story": "In Strasbourg people say these two ginkgos were a gift from the emperor of Japan to the German Kaiser. There is no document to prove it, and the local press cannot say which Kaiser it was, Wilhelm I or Wilhelm II.\n\nThe square was finished in 1887 as the Kaiserplatz, in the new German quarter built after the annexation of Alsace in 1871. The trees were planted between then and the early 1900s, going by the history of the square. Each is more than 4.7 metres round. Between them is the war memorial, a mother holding her two dying sons. In 2021 one of the two ginkgos was a finalist for the French Tree of the Year.",
       "best_time": {
         "months": [
           11
@@ -92,7 +92,7 @@
       "transport": "Tram A, Schluthfeld or Rome stop, short walk; several bus lines also serve the Meinau district",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "Napoleon's spymaster bought a meadow here in 1806 and called it Meine Aue, my meadow. The name stuck to the whole district, which is why a Strasbourg suburb is called the Meinau. Charles-Louis Schulmeister, who had talked his way into the Austrian high command and fed it false information before Austerlitz, built a chateau on the ground in 1807 and 1808. Two plane trees stood at its gate. Everything else went. Schulmeister lost the estate in 1836, ruined. The chateau became a sugar refinery and was pulled down in 1873 after the city bought the land. The grounds opened as a public park in 1934 and were rebuilt into the seven hectares of Parc Schulmeister in 1971. The two planes are what is left of the entrance, still standing as a pair on the same spot. Whether they were Schulmeister's own planting or arrived with one of the later landscapings, no source says, so the pair carries no date. What is documented is the site: the city's register lists the trees, and the chateau's story is told the same way by local historians and by the park's own record. This one is a trip rather than a stop, 3.7 kilometres south of the old town and a tram ride out. Go for the story as much as for the trunks, then walk the park, which is one of the quieter big green spaces in Strasbourg.",
+      "story": "These two planes mark the gate of a chateau that belonged to Napoleon's spy. Charles-Louis Schulmeister talked his way into the Austrian high command and fed it false information before the battle of Austerlitz. In 1806 he bought a meadow here and called it Meine Aue, my meadow. The whole district is now called the Meinau.\n\nHe built his chateau in 1807 and 1808 and lost it in 1836, ruined. It became a sugar refinery and was pulled down in 1873. The grounds have been a public park since 1934. It is not recorded whether Schulmeister planted the two planes or whether they came later. They are about 34 metres tall.",
       "photo": {
         "url": null,
         "license": null,
@@ -124,11 +124,11 @@
         "https://www.strasbourg.eu/lieu/-/entity/id/684116/platane-commun-parc-du-contades",
         "https://www.alsace.eu/arbres-remarquables/arbre-remarquable/arbre-368/Platane%20remarquable%20a%20Strasbourg/ (Collectivite europeenne d'Alsace remarkable-trees register, entry 368; site itself hangs to automated fetch, now on data/fetch-blocklist.json, so this citation is via a WebSearch-extracted snippet rather than a direct read)"
       ],
-      "access": "Free, public park (Parc du Contades, Strasbourg's oldest public park, laid out from 1764)",
+      "access": "Free, public park (Parc du Contades, laid out from 1764)",
       "transport": "Tram B or E, Faubourg-de-Pierre or Broglie stop, short walk; also served by several bus lines",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "Alsace's regional register dates this plane to the 1730s, which would make it older than the park it stands in. The Parc du Contades was laid out from 1764 as a promenade for the Marshal de Contades, then military governor of Alsace, and it is Strasbourg's oldest public park. If the register is right, the tree was already thirty years old when the first paths were drawn around it. That date comes from the Collectivite europeenne d'Alsace, a body entirely separate from the city's own remarkable-tree list, which is what gives it weight. Its page could not be read directly, only through a search extract, so treat the 1730s as a strong claim rather than a settled one. The height is disputed in the ordinary way. The city says 40 metres. Other listings say 43, and one says nearly 45. Take 40 and upwards, and accept that nobody has recently gone up it with a tape. On the register's dating, this tree stood through the creation of the park around it, the Revolution that turned a marshal's promenade into public ground, the German annexation of 1871 that built the Neustadt right up against it, and two wars in which the city changed hands. It sits at the centre of the park and cannot be walked past without noticing.",
+      "story": "This plane may be older than the park around it. The regional register of Alsace dates it to the 1730s. The park was laid out from 1764, as a promenade for the Marshal de Contades, the military governor of Alsace.\n\nIt stands in the middle of the park and is very tall. The city says 40 metres, other lists say 43 and nearly 45. The trunk is 5.70 metres round. After the German annexation of 1871 a new quarter, the Neustadt, was built right up to the park.",
       "photo": {
         "url": null,
         "license": null,
@@ -164,7 +164,7 @@
       "transport": "Tram A, B, C, D, E or F, Homme de Fer or Langstross-Grand'Rue stop, short walk through the old town",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "A trunk five metres around is a park tree's measurement. This one is standing on paving in the middle of a medieval city, in a corner of the Place du marche aux poissons, where fish were sold beside the Ill for centuries before the trade moved indoors. The Grande Ile is Strasbourg's original island city and has been a UNESCO World Heritage site since 1988, the first entire city centre to be listed. Almost nothing grows large here because almost nothing has room to. Paving, cellars and the foundations of the surrounding houses leave very little soil, which is what makes a girth of over 500 centimetres the fact worth reporting about this tree. Somebody made room for it, and successive administrations have left it alone. The city's own register is the only source that describes it. No newspaper has profiled it and no association has labelled it, so a municipal listing and a measurement are what is on record, and no more than that. It works as a five-minute stop rather than a destination. The cathedral is three minutes east, the Petite France quarter about ten minutes west along the water, and the square itself has the Historical Museum on one side and the river on the other, which makes this the rare old-town tree you can photograph with something other than a wall behind it.",
+      "story": "This London plane is 5.78 metres round and grows out of the paving in the middle of the old town. Trees rarely get this big here, because cellars, paving and the foundations of the houses leave very little soil. It is about 23 metres tall, and its age is not recorded.\n\nFish was sold on this square beside the Ill for centuries. The old town, the Grande Île, became a UNESCO World Heritage site in 1988, the first time a whole city centre was listed.",
       "photo": {
         "url": null,
         "license": null,
@@ -250,11 +250,11 @@
         "https://www.strasbourg.eu/lieu/-/entity/id/684108/hetre-commun-parc-de-l-orangerie",
         "https://www.strasbourg.eu/arbres-remarquables"
       ],
-      "access": "Free, public park (Parc de l'Orangerie, Strasbourg's oldest and grandest public park, laid out in 1692)",
+      "access": "Free, public park (Parc de l'Orangerie, laid out in 1692)",
       "transport": "Tram E, Droits de l'Homme stop, short walk into the park",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "Strasbourg's oldest park is full of beeches and the register singles out one of them: more than four metres around the trunk, with a crown the city calls exceptionally well developed. In a beech that combination is unusual. A forest beech grows tall and narrow, and only spreads like this when it has had open ground and no competition for a very long time. The Parc de l'Orangerie gave it exactly that. The park was laid out in 1692 for the governor of Alsace, which makes it older than almost every French public garden that was not royal, and it was rebuilt as an English landscape park in the 1800s, the moment when planting fashion changed from avenues to single specimen trees standing alone. The pavilion at its centre carries the Empress Josephine's name. The same grounds now hold a zoo, a lake, a stork colony and the grandest green space in the city. No age has been published for this beech and no journalist has written about it, so its dimensions are all anyone has recorded. European beech has thin, smooth bark that carves easily and scars permanently, which is why the old ones in busy parks end up covered in initials. Look down as well. On a beech this size the roots run over the surface like cables.",
+      "story": "A beech in a forest grows tall and narrow. This one has had open ground around it for a very long time, and its crown is so wide that the city's tree register calls it exceptionally well developed. It is 32 metres tall and 4.17 metres round, and its roots run over the ground like cables. No age is recorded.\n\nThe Parc de l'Orangerie was laid out in 1692 for the governor of Alsace. In the nineteenth century it was redesigned as an English landscape park, with trees planted on their own instead of in avenues. The pavilion is named after the Empress Josephine, and the park has a colony of storks.",
       "photo": {
         "url": null,
         "license": null,
@@ -298,7 +298,7 @@
       "transport": "Tram B or E, Universite stop, right at the square",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "Purple-leaved beeches are a mutation that gardeners decided to keep. Copper beech is the same species as the green European beech, one that occasionally throws a seedling whose leaves carry so much red pigment that the green underneath barely shows, and the European ones descend from a handful of such accidents found in German and Swiss forests from the 1600s onward. Nurseries have propagated them ever since for exactly this job: one dark tree in a formal civic square. This one is 26 metres tall with a trunk over 330 centimetres around, among the largest specimens on the city's list. It stands on Place de l'Universite in front of the Palais Universitaire, the enormous neo-Renaissance block the German administration put up in the 1880s when it rebuilt Strasbourg's university as a showpiece of imperial science. The tree belongs to that project, in a square designed as its forecourt. Since then the university has been German, French, German again and French again, evacuated wholesale to Clermont-Ferrand during the Second World War, and put back together. The beech stayed. No age is on record, and the city's register is the only source describing it. In late spring the new leaves are almost translucent red before they darken. By high summer the crown is dense enough to leave the ground beneath it nearly bare.",
+      "story": "Copper beeches began as an accident. From the 1600s people found a few ordinary beeches with purple leaves in German and Swiss forests, and nurseries have propagated them ever since. The new leaves are almost see-through red in late spring and darken later.\n\nThis one is 26 metres tall and 3.30 metres round, one of the largest on the city's list. Its age is not recorded. It stands in front of the Palais Universitaire, which the German administration built in the 1880s. The university has since been German, French, German and French again. During the Second World War it was evacuated to Clermont-Ferrand.",
       "photo": {
         "url": null,
         "license": null,
@@ -334,7 +334,7 @@
       "transport": "Tram B or F, or bus, toward the Centre administratif / Etoile area",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "This tree has a birthday: 25 May 1996. Strasbourg planted a blue Atlas cedar that day in memory of Yitzhak Rabin, the Israeli prime minister shot dead six months earlier by an opponent of the Oslo accords, at the end of a peace rally in Tel Aviv. Ancient trees are almost always dated by estimate. This one carries a date, which makes it both the easiest age in the city to state and the youngest entry here: thirty years, planted by a municipality that wanted a living object rather than a plaque. Cedrus atlantica comes from the Atlas Mountains of Morocco and Algeria, where it reaches 40 metres. The Glauca cultivar planted here is selected for needles so grey-blue they read as metallic in flat light, and it holds them all year, so there is no season when this tree is not doing its one visual trick. The city's own register is the only source recording the memorial, which is thin for a fact this specific, though a dated planting is the kind of thing a municipality keeps rather than invents. It grows in the grounds of the Eurometropole's administrative centre rather than in a park, an unglamorous address for a memorial, and that makes one practical detail matter: the grounds follow the building's hours, weekdays and Saturday mornings. Go on a working day. The cedar is outdoors and free to walk up to.",
+      "story": "Strasbourg planted this blue Atlas cedar on 25 May 1996 in memory of Yitzhak Rabin. The Israeli prime minister had been shot dead six months earlier, at the end of a peace rally in Tel Aviv, by an opponent of the Oslo accords.\n\nThe tree is about 9 metres tall now. In the Atlas Mountains of Morocco and Algeria the species reaches 40 metres. This form was selected for its grey-blue needles, and it keeps them all year.",
       "photo": {
         "url": null,
         "license": null,
@@ -370,7 +370,7 @@
       "transport": "Tram E, Droits de l'Homme stop, short walk into the park",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "This tree is quietly making copies of itself. Its lowest branches have bent to the ground, rooted where they touch it and sent up new stems, a process called layering that turns one trunk into a small colony over a few decades. It is the same trick that keeps some ancient yews going indefinitely, and it is rare to see in a public park, because ground-level branches are usually the first thing a maintenance crew takes off. Thuja plicata comes from the Pacific Northwest, the rainforest strip running from northern California to Alaska, where it reaches 60 metres and where the coastal peoples built canoes, longhouses and woven bark clothing out of it. Almost every one in Europe was planted, most of them as hedging, which makes a full-sized specimen doing what the species does in the wild worth the few extra minutes inside the Parc de l'Orangerie. Crush a leaf spray between your fingers as you pass. Western red cedar smells strongly of pineapple, and unlike most conifer scents it stays on your hands. No age is recorded and the city's register is the only source describing it, so the layering and the dimensions are what there is. The great beech of the same park stands a few minutes away, which makes the pair a short walk rather than two separate trips.",
+      "story": "This western red cedar is turning into several trees. Its lowest branches have bent down to the ground, taken root and sent up new stems. You rarely see this in a city park, because low branches are usually cut off.\n\nThe species comes from the rainforests of the Pacific coast, from northern California to Alaska, and can reach 60 metres there. The peoples of that coast made canoes, longhouses and woven bark clothing from it. This one is 18 metres tall, and its age is not recorded. The leaves smell strongly of pineapple.",
       "photo": {
         "url": null,
         "license": null,
@@ -398,11 +398,11 @@
         "longitude": 7.77224992936931,
         "neighbourhood": "Parc de l'Orangerie"
       },
-      "story": "Strasbourg's register singles this pine out for three things, and one of them is the ivy on its trunk. The other two are shape: a crown flattened into a parasol, and a bole the register calls tortuous, notably tall and notably thick. That is broadly what a Scots pine becomes with time, shedding its lower branches and spreading what is left across the top, until a twisting bare trunk is holding up a flat green ceiling. The ivy is not the problem people assume. It is a climber rather than a parasite, rooted in the ground and using the trunk only to get up to the light. Pinus sylvestris has the widest natural range of any pine on earth, from Spain to eastern Siberia, and the city's own species note says it reaches thirty metres and can live five or six centuries. It says nothing about what this particular tree has managed, and neither does anything else we could find: the register is the only source describing it, as it is for the great beech and the layering thuja in the same park. Those two stand a few minutes away, which turns this into three listed trees on one short walk. Parc de l'Orangerie has been a garden since 1692, which is the reason trees this size are standing near the middle of a city at all.",
+      "story": "The crown of this Scots pine has flattened into a parasol, on top of a tall, twisting trunk covered in ivy. The city put it on its list of remarkable trees for its shape and for the ivy. Ivy is a climber and no parasite. It has its own roots in the ground and only uses the trunk to get up to the light.\n\nThe pine is 24 metres tall and 2.86 metres round. Its age is not recorded. According to the city, the species can live five or six centuries. Scots pine grows wild from Spain to eastern Siberia, further than any other pine.",
       "verified_sources": [
         "https://www.strasbourg.eu/lieu/-/entity/id/684124/pin-sylvestre-parc-de-l-orangerie"
       ],
-      "access": "Free, public park (Parc de l'Orangerie, Strasbourg's oldest public park, laid out in 1692)",
+      "access": "Free, public park (Parc de l'Orangerie, laid out in 1692)",
       "transport": "Tram E, Droits de l'Homme stop, short walk into the park",
       "location_precision": "confirmed",
       "curation_status": "flagged",
@@ -412,7 +412,7 @@
         "attribution": null,
         "status": "missing"
       },
-      "how_to_recognise": "You can recognise it by its crown, flattened into a parasol over a twisting trunk climbed by ivy. It stands in Parc de l'Orangerie, Strasbourg's oldest public park.",
+      "how_to_recognise": "You can recognise it by its crown, flattened into a parasol over a twisting trunk climbed by ivy. It stands in Parc de l'Orangerie.",
       "official_register": {
         "name": "Arbres remarquables de la Ville de Strasbourg (strasbourg.eu)",
         "url": "https://www.strasbourg.eu/lieu/-/entity/id/684124/pin-sylvestre-parc-de-l-orangerie"

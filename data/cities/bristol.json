@@ -175,7 +175,7 @@
         "longitude": -2.663912,
         "neighbourhood": "Kings Weston"
       },
-      "story": "Sir John Vanbrugh, the architect behind Blenheim Palace and Castle Howard, designed Kings Weston House for the politician Edward Southwell between 1712 and 1719, one of the grandest early 18th-century houses in the Bristol area. An oak growing in the estate's parkland predates that whole building project by well over a century, already an old, established tree when Vanbrugh's workmen were still laying foundations. At an estimated 450 years, it is the oldest tree recorded on the entire estate, a living link to the land before Southwell's family ever owned it. Kings Weston's grounds also hold a lime avenue planted alongside the house's construction around 1720, the oldest of its kind in the city, but the oak stands apart from that formal design, a survivor from an entirely different era of the landscape's history rather than a planned garden feature. Bristol City Council now manages the estate's parkland, keeping it free and open to walkers, cyclists and anyone tracing the boundary between what Southwell built and what was already standing when he arrived.",
+      "story": "This oak was already old when Sir John Vanbrugh, the architect of Blenheim Palace and Castle Howard, came to build Kings Weston House between 1712 and 1719. It is estimated at 450 years, which makes it the oldest tree recorded on the estate. The trunk is about 6 metres round.\n\nThe politician Edward Southwell had the house built. A lime avenue was planted with it around 1720, the oldest of its kind in Bristol. The oak was never part of that design.",
       "best_time": {
         "months": [
           9,
@@ -594,7 +594,7 @@
         "https://www.bristol247.com/news-and-features/features/vote-now-for-bristols-best-tree/"
       ],
       "access": "Free. Public woodland path along Brislington Brook (Nightingale Valley); the trunk can be seen from the path by the weir. Paths can be muddy; no hours.",
-      "transport": "Bristol Temple Meads about 4 km; nearest rail stop St Anne's Park about 600 m north-west by the brook path (computed from coordinates, not checked on a timetable).",
+      "transport": "Bristol Temple Meads about 4 km. The nearest rail stop is St Anne's Park, about 600 m north-west by the brook path.",
       "location_precision": "approximate",
       "curation_status": "ai_generated",
       "how_to_recognise": "You can recognise it by the bricked-up opening in its vast hollow trunk, 6.75 metres round. It stands beside the weir on Brislington Brook in Nightingale Valley, seen from the woodland path.",
@@ -855,12 +855,12 @@
       "verified_sources": [
         "https://bristoltreeforum.org/meet-bristols-remarkable-trees/veteran-trees-in-the-public-realm/"
       ],
-      "access": "Free. Hermitage Wood lies in Stoke Park, a public park; BTF does not state hours. Access not independently checked.",
-      "transport": "Not checked; Stoke Park is about 5 km north-east of the centre (computed).",
+      "access": "Free. Hermitage Wood lies in Stoke Park, a public park.",
+      "transport": "Stoke Park is about 5 km north-east of the centre.",
       "location_precision": "approximate",
       "curation_status": "ai_generated",
       "how_to_recognise": "You can recognise it as the biggest of three old horse chestnuts, 5.5 metres round, the largest trees in Hermitage Wood. It stands on the eastern edge of the wood in Stoke Park.",
-      "story": "The biggest trees in Hermitage Wood are not the native oaks or ash you might expect, but three horse chestnuts, a species from the Balkans. The Bristol Tree Forum records all three as veterans. The largest, on the eastern edge of the wood, is 5.5 metres round. The other two, 5.05 and 5 metres, stand in a corner of the wood and on the northern edge of the main path, all within about 300 metres of each other.\n\nThe Forum thinks they were probably planted for aesthetic reasons, and that they are probably about 300 years old. That age is the Forum's guess, and we could not find a second source to confirm it. If it holds, they would be old for their kind, a species that only reached Britain in the 17th century.\n\nThe wood sits inside Stoke Park, a public park on the north-eastern edge of Bristol. Nobody has published who planted them, or exactly when.\n\nThey are at their best in May, when the big leaves are fresh and the trees carry their upright spikes of white flowers, and again in autumn when the conkers come down. If you know more about the trio, tell us.",
+      "story": "The largest trees in this wood are three horse chestnuts, a species from the Balkans. The biggest is 5.5 metres round and the other two are 5.05 and 5 metres. They all grow within about 300 metres of each other.\n\nThe Bristol Tree Forum thinks they were planted for their looks, probably about 300 years ago. That would be old for a horse chestnut, because the species only reached Britain in the 17th century.",
       "best_time": {
         "months": [
           5

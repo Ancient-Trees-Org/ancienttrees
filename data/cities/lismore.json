@@ -37,7 +37,7 @@
         "longitude": -7.93111,
         "neighbourhood": "Lismore"
       },
-      "story": "The yew avenue at Lismore Castle was planted in 1707, by the Ancient Yew Group's record. This yew, about 250 metres away, may be two centuries older than the whole avenue, or about the same age. It depends on which end of the register's band you believe. Ireland's Heritage Trees survey recorded it on 21 September 2009 among its \"trees with character\", a maiden yew grown on a single trunk and never cut back, and estimated its age at 300 to 500 years. That band is the surveyor's judgement, not a measurement, and yews are among the hardest trees to pin down, because they hollow as they age and lose the rings that would settle it. The figure was given in 2009, so add the years since. Do not confuse the two. The avenue is a planted walk of many yews, and this is a single tree standing apart from it, which is how the register lists it. Lismore Castle's gardens open to the public in season, with paid entry, so check the dates before you go. The register gives no girth or height, and the pin is good to about a hundred metres. If you find it, tell us how it compares with the avenue.",
+      "story": "The yew avenue at Lismore Castle was planted in 1707. This single yew grows about 250 metres away from it, and it may be two centuries older or about the same age.\n\nIreland's Heritage Trees survey recorded it in September 2009 and estimated it at 300 to 500 years. Old yews are hard to date because they go hollow and lose their rings. This one has a single trunk and has never been cut back.",
       "how_to_recognise": "You can recognise it as a lone yew on one uncut trunk, dark needles all year, standing apart from the planted yew avenue about 250 metres away. It stands in the gardens of Lismore Castle.",
       "verified_sources": [
         "https://maps.biodiversityireland.ie/Dataset/27"
@@ -46,7 +46,7 @@
         "name": "Heritage Trees of Ireland (Tree Council of Ireland / Aubrey Fennell, NBDC dataset 27, CC BY 4.0)",
         "url": "https://maps.biodiversityireland.ie/Dataset/27"
       },
-      "access": "Lismore Castle gardens are open to the public for a paid entry in season (per earlier lismore pass).",
+      "access": "Lismore Castle gardens are open to the public for a paid entry in season. Check the season dates before you go.",
       "location_precision": "approximate",
       "curation_status": "flagged",
       "photo": {

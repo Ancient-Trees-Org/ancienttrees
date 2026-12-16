@@ -223,6 +223,18 @@ const CROSS_CITY_MERGED_TREE_SLUGS: [string, string, string, string][] = [
 // rather than a cleanup: check_register_says_the_tree_is_gone() in
 // scripts/preflight.py now fails on any published tree citing a status-5 row.
 const REMOVED_TREE_SLUGS: [string, string][] = [
+  // 2026-12-16, scripts/retire.py: Same register entry as maa_005, no. 1696504.
+  ["maastricht", "plane-trees-of-mgr-nolenspark"],
+  // 2026-12-16, scripts/retire.py: Same tree as tok_014: the Yogo pine of Zenyoji.
+  ["tokyo", "yogo-pine-of-zenyoji"],
+  // 2026-12-16, scripts/retire.py: Same register entry as bcn_046, no. 99400455041.
+  ["barcelona", "judas-trees-of-placa-joanic"],
+  // 2026-12-16, scripts/retire.py: Same tree as bcn_053: the only horse chestnut on the city register, planted about 1937.
+  ["barcelona", "horse-chestnut-of-placa-carles-buigas"],
+  // 2026-12-16, scripts/retire.py: Same tree as sfo_013: the one Moreton Bay fig by St. Luke's Hospital on Valencia Street.
+  ["san-francisco", "moreton-bay-fig-of-st-lukes"],
+  // 2026-12-16, scripts/retire.py: Same tree as muc_049: both carry register number ND-07039.
+  ["munich", "red-oak-of-hartmannshofer-park"],
   // 2026-12-14, scripts/retire.py: Fell in the night of 12 to 13 December 2026 (reader report 1000205; Achterhoek Nieuws, Omr
   ["laren-gelderland", "dikke-boom-of-verwolde"],
   // 2026-12-12, scripts/retire.py: the reader who sent this tree (sighting 5448d534) reported the same day, report 1000198, t

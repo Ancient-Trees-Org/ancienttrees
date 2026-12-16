@@ -189,7 +189,7 @@
         "attribution": null,
         "status": "missing"
       },
-      "how_to_recognise": "Hard. All five of Corsan's nut trees share one map pin, so expect a short hunt, and nobody has published which of the five is which. If you work it out, tell us.",
+      "how_to_recognise": "Hard. All five of Corsan's nut trees share one map pin, so expect a short hunt. It is not known which of the five is which.",
       "curation_status": "flagged",
       "location_precision": "approximate",
       "official_register": {
@@ -252,7 +252,7 @@
         "https://www.theglobeandmail.com/canada/article-this-is-the-perfect-tree-success-in-a-long-campaign-to-protect-a-250/"
       ],
       "access": "Not yet open to walk onto. The City of Toronto bought the lot to save the tree; the house is demolished (City update, September 2026) and a public parkette is planned, with construction scheduled to start spring 2027 and finish fall 2027, timeline subject to change. Until then the tree can be seen from Coral Gable Drive.",
-      "transport": "Residential Etobicoke street near the Humber River; no specific TTC bus route to the door was confirmed by this pass. Reachable by bus from Islington or Kipling stations on the Bloor-Danforth subway line.",
+      "transport": "Residential Etobicoke street near the Humber River. Reachable by bus from Islington or Kipling stations on the Bloor-Danforth subway line.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "story": "In 2020 the Toronto city council voted to buy a house and pull it down to save this oak. More than 1,300 people had given money to the campaign, which went on for years. The house is gone now, and the lot is to become a small public park.\n\nThe tree is a northern red oak, nearly five metres round and roughly 300 years old. It was already growing here when European settlers reached the Humber River in 1793, in an oak savannah along the Toronto Carrying Place, the old trail between Lake Ontario and Lake Simcoe. People here call it Zhelevo, after a Macedonian village.",
@@ -416,7 +416,7 @@
       "name": "The Low-Armed Pine near Ashbridges Bay",
       "species": "Scots Pine (Pinus sylvestris)",
       "location": {
-        "address": "Near Ashbridges Bay Park, Toronto (the pin marks the area; the exact spot is not known yet)",
+        "address": "Near Ashbridges Bay Park, Toronto. The exact spot is not known yet.",
         "latitude": 43.6589558453554,
         "longitude": -79.3061309283337,
         "neighbourhood": "The Beaches"
@@ -426,7 +426,7 @@
       "verified_sources": [
         "https://www.openstreetmap.org/?mlat=43.65896&mlon=-79.30613#map=17/43.65896/-79.30613 (OpenStreetMap: the reader's coordinate falls by Ashbridges Bay Park, Toronto)"
       ],
-      "access": "On a public lawn near Ashbridges Bay. Our pin marks the area the visitor sent it from, not the tree itself.",
+      "access": "On a public lawn near Ashbridges Bay. The map marker shows the area, not the exact tree.",
       "curation_status": "flagged",
       "location_precision": "approximate",
       "pin_source": {
@@ -537,7 +537,7 @@
         "neighbourhood": "Sunnybrook Park"
       },
       "story": "In March 2021 someone walked into Sunnybrook Park to find this cottonwood because they had read that it was one of Toronto's largest trees. They found it, photographed it with a person standing at its foot, and logged it on iNaturalist as a very tall, very large cottonwood. That is most of what anyone has written down about it.\n\nThe photograph does the rest of the arguing. Beside the person at its base, the single stem climbs many times their height before it splits into several upright leads, and the crown stands above the bare woods on the slope behind.\n\nThe ground it stands on has a past of its own. Sunnybrook Park began as Sunnybrook Farm, about 71 hectares with horse stables, which Joseph and Alice Kilgour owned from the 1890s and which passed to the City of Toronto in 1928. Whether this cottonwood was already growing then, nobody can say.\n\nWe have not found the article the observer mentions, or any measurement of the trunk. There is no sign at the tree either, so look for the biggest trunk on the wooded slope at the pin. Nobody has dated or measured it. If you know its girth, its age or that article, tell us.",
-      "how_to_recognise": "You can recognise it by its size, a single cottonwood trunk rising well above the woods around it before it splits into several upright leads. It stands in the woods of Sunnybrook Park, at the pin.",
+      "how_to_recognise": "You can recognise it by its size, a single cottonwood trunk rising well above the woods around it before it splits into several upright leads. It stands in the woods of Sunnybrook Park.",
       "verified_sources": [
         "https://www.inaturalist.org/observations/71084923",
         "https://en.wikipedia.org/wiki/Sunnybrook_Park"

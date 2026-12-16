@@ -82,7 +82,7 @@
       "age_estimate": "non datato, maturo",
       "access": "Piccolo biglietto d'ingresso, Orto Botanico ed Erbario",
       "transport": "10 minuti a piedi da Piazza Maggiore",
-      "story": "L'Orto Botanico di Bologna fa risalire la propria fondazione al 1568, quando il naturalista Ulisse Aldrovandi lo istituì come uno dei primi giardini del genere in Europa, decenni prima che il ginkgo arrivasse nel continente. Questo esemplare, una vecchia pianta femmina con un tronco di 80 cm di diametro, è venuto dopo, fra i primi ginkgo piantati in Italia una volta che la specie era entrata nella coltivazione europea nel Settecento, portata da una sacca montuosa della Cina sudorientale dove era sopravvissuta, sostanzialmente immutata, per circa 200 milioni di anni. Oggi domina la parte anteriore del giardino lungo Via Irnerio, ed è compreso nell'elenco regionale dell'Emilia-Romagna degli alberi monumentali protetti per dimensione ed età, dentro una collezione costruita soprattutto attorno alle gimnosperme, le piante che portano coni, di Europa e Asia. Ginkgo biloba resiste notoriamente alle malattie, all'inquinamento e perfino al fuoco come pochi altri alberi di questa taglia, una resistenza che questo esemplare condivide con ogni ginkgo della lista senza aver avuto bisogno di un episodio specifico per dimostrarla."
+      "story": "Questo ginkgo è fra i primi piantati in Italia, dopo che la specie arrivò in Europa nel Settecento. Veniva da una zona montuosa della Cina sudorientale, dove era sopravvissuta quasi immutata per circa 200 milioni di anni.\n\nÈ una vecchia pianta femmina con un tronco di 80 centimetri di diametro. L'anno in cui fu piantata non è registrato. Fa parte dell'elenco degli alberi monumentali protetti dell'Emilia-Romagna. Il giardino è molto più antico. Lo fondò nel 1568 il naturalista Ulisse Aldrovandi, e fu uno dei primi orti botanici d'Europa."
     },
     "bol_008": {
       "name": "Il cipresso della tomba di Carducci",
@@ -106,7 +106,7 @@
       "age_estimate": "non datata, matura",
       "access": "Gratuito, parco dell'ospedale (verificare gli orari di visita)",
       "transport": "10 minuti a piedi in salita da Porta San Mamolo",
-      "story": "Il giardino attorno all'ospedale Rizzoli si divide in due caratteri distinti, e questa canfora cresce nel più mite dei due: la parte occidentale, che mescola vecchie querce, lecci, cipressi, tigli e ippocastani in qualcosa di più simile a un bosco informale che a un giardino disegnato, all'opposto della fitta pineta di cedri e pini neri che copre il versante orientale. Cinnamomum camphora viene dall'Asia orientale ed è arrivata nei giardini istituzionali italiani con la stessa ondata ottocentesca di acclimatazione che riempì Napoli, Roma e altre città di sempreverdi importati appena diventati di moda, apprezzata per l'olio di canfora che si ricava dal legno e dalle foglie e per una chioma densa e lucida che tiene il colore per tutto l'inverno bolognese. La data esatta di impianto non è registrata, confusa nella sistemazione generale che i fondatori dell'ospedale realizzarono intorno al 1896 e non documentata albero per albero, ma condivide la stessa storia collinare del cedro dell'Himalaya di San Michele in Bosco: terreno di monastero, per poco reale, oggi sanitario, con gli alberi come unica costante attraverso ogni cambio d'uso."
+      "story": "Dal legno e dalle foglie di questo albero si ricava l'olio di canfora. La specie viene dall'Asia orientale e nell'Ottocento fu piantata in molti parchi italiani, quando erano di moda i sempreverdi arrivati da lontano. Le foglie restano lucide per tutto l'inverno bolognese.\n\nNon è registrato quando sia stata piantata questa canfora. Il parco fu sistemato intorno al 1896 dai fondatori dell'ospedale Rizzoli. Prima la collina era stata di un monastero e, per poco tempo, del re."
     },
     "bol_011": {
       "name": "Il noce cinerino dell'Orto Botanico",
@@ -142,7 +142,7 @@
     "bol_015": {
       "name": "Il ginkgo d'oro di Via de Rolandis",
       "species": "Ginkgo (Ginkgo biloba)",
-      "access": "In un cortile privato dietro un muro; si vede dalla strada, Via Giovanni Battista de Rolandis, dove sta il segnaposto.",
+      "access": "In un cortile privato dietro un muro. Si vede dalla strada, Via Giovanni Battista de Rolandis.",
       "story": "Un ginkgo in un cortile privato di Via Giovanni Battista de Rolandis, nella zona universitaria di Bologna. Si vede dalla strada, oltre il muro, al suo meglio tra fine novembre e inizio dicembre. Un altro vecchio ginkgo, iscritto nell'elenco regionale degli alberi monumentali, si trova a circa 150 metri, nell'Orto Botanico."
     },
     "bol_016": {

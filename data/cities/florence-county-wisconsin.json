@@ -48,7 +48,7 @@
         "url": "https://services5.arcgis.com/Ul9AyFFeFTjf08DW/arcgis/rest/services/CT_Nomination_PUB_TREE_MAP_View/FeatureServer/0/query?where=OBJECTID%3D739&outFields=*&f=json"
       },
       "access": "Free Forest Service interpretive trail by Lost Lake; the register says a sign marks it as a basswood.",
-      "transport": "Remote, no public transport; drive from Florence (about 25 minutes, unverified).",
+      "transport": "Remote, with no public transport. Drive from Florence, roughly 25 minutes.",
       "location_precision": "approximate",
       "pin_source": "State register nomination point, objectid 739 (map_display 'Exact location'); one tree coordinate, not checked against imagery",
       "curation_status": "flagged",

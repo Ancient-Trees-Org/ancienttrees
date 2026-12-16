@@ -323,12 +323,12 @@
         "longitude": 6.92356,
         "neighbourhood": "Erica"
       },
-      "story": "This village was made by digging peat, and the oak is about as old as the village.\n\nErica began around 1863 as a buckwheat colony on the higher sandy ground, the kind of marginal settlement people started where nothing better was available. It became a proper peat colony when the Hoogeveense Vaart, the canal, was completed in the same period, and the centre of the place shifted to sit on the water. The address of this tree still says it: Verlengde Vaart Zuidzijde, the south side of the extended canal.\n\nPeat colonies were built to strip the ground. Men cut the bog, dried it, and sent it out by barge, and when the peat was gone what was left was thin sand and a grid of canals. Almost nothing planted in that first generation survived, because there was no reason to keep it.\n\nThis oak was planted between 1870 and 1880 in a front garden, which is exactly why it did. A tree in somebody's own garden had a defender.\n\nIt is a private front garden on a canal bank. Look from the road.",
+      "story": "This oak is about as old as the village. Erica began around 1863, when people started growing buckwheat on the higher sandy ground. When the canal was finished around the same time it became a peat colony. Men cut the bog, dried the peat and shipped it out by barge, and afterwards there was only thin sand and a grid of canals.\n\nVery few trees from those first years are left. This one was planted between 1870 and 1880, according to the national tree register, in a front garden beside the canal.",
       "verified_sources": [
         "https://www.monumentalebomen.nl/",
         "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1682321&outFields=*&f=json"
       ],
-      "access": "Look from the public road, Verlengde Vaart Zuidzijde. The register lists it as visible and visitable but it stands in the front garden of a private property (owner category: private), so do not enter the garden.",
+      "access": "Look from the public road, Verlengde Vaart Zuidzijde. It stands in the front garden of a private property, so do not enter the garden.",
       "transport": "About 10 km southwest of Emmen, at Erica on the Verlengde Vaart Zuidzijde.",
       "photo": {
         "url": null,

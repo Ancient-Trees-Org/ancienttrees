@@ -105,6 +105,40 @@
       "reader_words": "There are a large number of Keyaki (Japanese Elm) trees around the shrine. This appears to be the largest.",
       "reason": "A reader's tip without a photograph or GPS fix: the pin is hand-placed in the Okunitama Shrine precinct and the reader names no single trunk a source can confirm. Missing: a photograph or GPS fix at the trunk, or a register entry for this tree. The shrine's Baba Daimon keyaki avenue is a national natural monument, worth a register check in a later pass.",
       "found": "2026-11-20"
+    },
+    {
+      "id": "tok_016",
+      "name": "The Yōgō Pine of Zenyoji",
+      "species": "Japanese Black Pine (Pinus thunbergii)",
+      "age_estimate": "over 600 years",
+      "age_min": 600,
+      "age_max": 700,
+      "girth_cm": 450,
+      "location": {
+        "address": "2-24-2 Higashi-Koiwa, Edogawa-ku, Tokyo (Zenyoji Temple grounds)",
+        "latitude": 35.72753,
+        "longitude": 139.89356,
+        "neighbourhood": "Higashi-Koiwa, Edogawa Ward"
+      },
+      "verified_sources": [
+        "https://kunishitei.bunka.go.jp/heritage/detail/401/00003727",
+        "https://www.city.edogawa.tokyo.jp/e004/kuseijoho/kohokocho/promotion/bunka/zenyoji_yogo_matsu.html",
+        "https://ja.wikipedia.org/wiki/%E5%BD%B1%E5%90%91%E3%81%AE%E3%83%9E%E3%83%84"
+      ],
+      "access": "Free. Stands on the grounds of Zenyoji Temple, open to visitors in daylight hours; no parking on site.",
+      "transport": "JR Sobu Line to Koiwa Station, then a Keisei bus toward Mizue/Kasai to the \"Edogawa Byoin-mae\" stop (4 stops), then about a 3-minute walk. Well within Tokyo.",
+      "location_precision": "confirmed",
+      "curation_status": "flagged",
+      "story": "No other pine in Japan is known to spread wider than this one. It is only about eight metres tall, but its branches cover more than 800 square metres and rest on eighty-two props. In 1980 a sumo chief referee declared it joint champion with a pine in Kagawa, after a long public argument about which was bigger.\n\nIt nearly died. A pond beside it had been filled in and the roots could not breathe, and by 2001 the tree was visibly failing. The city and the temple spent ten years on new soil and drainage, until it was declared recovered in July 2011. Two months later it became a National Natural Monument. It is a Japanese black pine, thought to be over 600 years old.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "how_to_recognise": "You can recognise it by the props, eighty-two of them holding up a canopy spreading over 800 square metres from a tree only about eight metres tall. It stands in the grounds of Zenyoji temple in Higashi-Koiwa.",
+      "removed": "2026-12-16",
+      "removed_reason": "Same tree as tok_014: the Yogo pine of Zenyoji."
     }
   ],
   "blocked": [

@@ -110,7 +110,7 @@
         "longitude": 20.97615,
         "neighbourhood": "Ochota"
       },
-      "story": "A mass grave was reportedly dug beneath this tree in August 1944, according to testimony from survivors of the transit camp that once stood around it. The poplar was already mature by then, planted in the mid-1920s in what was still open ground on Warsaw's western edge, and stood inside the barricaded defense line that Polish forces held here during the September 1939 siege of the city, growing up alongside genuine combat rather than merely outliving it at a distance. Five years later the same patch of ground became Zieleniak, a market square the Germans converted into a transit camp for tens of thousands of Ochota residents rounded up during the 1944 Warsaw Uprising, a place survivors would later describe as a site of mass killing before deportation. Remains were exhumed from beneath the poplar after the war ended. None of that history shows on the tree itself today: at roughly 25 metres tall with a 453-centimetre trunk, it was named Warsaw's Tree of the Year in 2025 and reached the national final the following year, recognised now for its size and condition rather than for what the ground beneath it once held. The Barykada Wrzesnia monument stands beside it, the closest thing the site has to an explanation.",
+      "story": "Survivors of the 1944 transit camp around this poplar said that a mass grave was dug underneath it that August. Remains were exhumed here after the war.\n\nThe tree was planted in the mid-1920s, when this was open ground on the western edge of Warsaw. During the siege of September 1939 it stood inside the barricaded Polish defence line, which the Barykada Wrzesnia monument next to it remembers. In 1944 the market square here, Zieleniak, became a camp for tens of thousands of people from Ochota who were rounded up during the Warsaw Uprising.\n\nIt is a Canadian poplar with a trunk more than four metres round. It was Warsaw's Tree of the Year in 2025 and reached the national final the year after.",
       "verified_sources": [
         "https://pl.wikipedia.org/wiki/Topola_Obro%C5%84c%C3%B3w",
         "https://zzw.waw.pl/2026/03/02/warszawska-topola-w-finale-konkursu-drzewo-roku-2026/",
@@ -127,7 +127,7 @@
       },
       "curation_status": "ai_generated",
       "location_precision": "confirmed",
-      "how_to_recognise": "You can recognise it by its trunk, 453 centimetres round, standing beside the Barykada Wrzesnia monument. It stands on ul. Grojecka, Ochota.",
+      "how_to_recognise": "You can recognise it by its trunk, more than four metres round, standing beside the Barykada Wrzesnia monument. It stands on ul. Grojecka, Ochota.",
       "official_register": {
         "name": "Centralny Rejestr Form Ochrony Przyrody (CRFOP, GDOS), no. PL.ZIPOP.1393.PP.1465011.3377",
         "url": null
@@ -148,7 +148,7 @@
         "longitude": 20.977128,
         "neighbourhood": "Wola"
       },
-      "story": "Janusz Korczak ran his orphanage from this corner for 29 years, until German soldiers marched him and roughly 200 children from the building to a train bound for Treblinka in August 1942, where all were murdered. He was offered a chance to walk away alone, by then already a well-known pediatrician and radio personality; he refused, choosing to stay with the children rather than abandon them, and that refusal is most of why his name is still known today far beyond Poland. The orphanage building itself, designed in 1911 for the Jewish charity Pomoc dla Sierot and completed the following year, is the only structure on this stretch of what was then Krochmalna Street to survive the district's wartime destruction; everything burned around it, then everything else standing was cleared after the war, leaving Korczak's building alone on ground later renamed Jaktorowska Street in 1970. The Hungarian oak growing at its corner, protected as one of Warsaw's natural monuments and formally named for Korczak, stands roughly 22 metres tall with a trunk 440 centimetres around. No record fixes exactly when it was planted, so it may or may not have already stood here while the orphanage still operated, but it has grown up beside the one building in the neighbourhood old enough to remember.",
+      "story": "Janusz Korczak, a doctor who was well known from the radio, ran a Jewish orphanage on this corner. In August 1942 German soldiers took him and about 200 of the children to a train bound for Treblinka, where all of them were murdered. He had been offered a way out for himself and refused to leave the children.\n\nThe orphanage, designed in 1911, is the only building on this stretch of the old Krochmalna Street that survived the war. The Hungarian oak beside it is named after him. It may or may not have been here in his time, because there is no record of when it was planted. It is about 22 metres tall and 4.4 metres round.",
       "verified_sources": [
         "https://pl.wikipedia.org/wiki/Pomniki_przyrody_w_Warszawie",
         "https://pl.wikipedia.org/wiki/Ulica_Jaktorowska_w_Warszawie",
@@ -196,7 +196,7 @@
         "longitude": 21.0204314,
         "neighbourhood": "Stary Mokotow"
       },
-      "story": "A pear tree is a strange choice for a memorial, which is exactly why this one has stayed interesting long after the man it supposedly honours. Walenty Ciechomski was the last soltys, the village administrator, of Mokotow before the settlement was absorbed into Warsaw, and a veteran of the failed 1863 uprising against Russian rule; his gravestone at Sluzew cemetery still identifies him by that title alone. Local tradition holds that the pear was planted in 1870 to mark his settling on this corner, and the story has been repeated long enough to earn the tree informal protected status under his name. Historians examining the claim more recently have pushed back on most of it: a pear is an unusual and impractical species to plant as a personal memorial, the tree's apparent age does not obviously match an 1870 planting, and the likelier explanation is that it simply seeded itself on the corner sometime later, with Ciechomski's name attached to it afterward rather than at the root. Nobody disputes that Ciechomski himself was real, or that he fought in an uprising that cost Poland dearly and gained it nothing immediate. What is genuinely uncertain is whether this particular tree has anything to do with him at all, and this entry says so rather than repeating the tidier version of the story.",
+      "story": "Local tradition says this pear tree was planted in 1870 to mark the arrival of Walenty Ciechomski on this corner. He was a veteran of the 1863 uprising against Russian rule and the last village administrator of Mokotow before it became part of Warsaw. His gravestone at Sluzew cemetery still gives him that title.\n\nHistorians have their doubts. A pear is an odd choice for a memorial, and the tree may not be old enough for 1870. They think it more likely that it seeded itself here later and got Ciechomski's name afterwards. It is protected as a natural monument.",
       "verified_sources": [
         "https://pl.wikipedia.org/wiki/Walenty_Ciechomski",
         "https://warszawa.naszemiasto.pl/grusza-ciechanowskiego-sprzed-130-lat-czy-zasadzil-ja/ar/c1-8265208",
@@ -241,7 +241,7 @@
         "longitude": 21.032272068224383,
         "neighbourhood": "Srodmiescie (Lazienki Krolewskie)"
       },
-      "story": "For almost two centuries, two pedunculate oaks have grown side by side in the Romantic Garden of Lazienki Krolewskie, the park Poland's last king built for himself in the 18th century. The palace museum's own page on the park's oldest trees states it plainly: both oaks measure 450 centimetres round and 28 metres tall, and both hold protected natural-monument status. That girth on a pedunculate oak points to real age, roughly two hundred years, old enough that the pair were already substantial trees when Poland was partitioned off the map of Europe entirely, decades before the country existed again to protect them. Lazienki is the most visited royal park in the country, its lake, palace and open-air theatre drawing crowds who mostly walk past two more oaks without a glance. These stand near the New Orangery, on the western side of the path called Chinska Droga, close enough together that a visitor can take in both in one stop. The garden itself is free every day, no ticket needed beyond the museum buildings and the odd ticketed pavilion, making this the easiest stop on the whole Warsaw list to fold into an ordinary afternoon in the park.",
+      "story": "These two oaks have grown side by side for almost two centuries, and they are the same size, each 4.5 metres round and 28 metres tall. The figures come from the Lazienki museum, which lists them among the oldest trees in the park.\n\nPoland's last king made Lazienki for himself in the 18th century. The oaks are in the part called the Romantic Garden, near the New Orangery, and both are protected as natural monuments.",
       "verified_sources": [
         "https://pl.wikipedia.org/wiki/Pomniki_przyrody_w_Warszawie (INSPIRE code PL.ZIPOP.1393.PP.1465011.2994, designated 1974-08-20)",
         "https://www.lazienki-krolewskie.pl/en/aktualnosci/najstarsze-drzewa-lazienek-krolewskich",
@@ -338,7 +338,7 @@
         "longitude": 21.05077825090984,
         "neighbourhood": "Ursynow"
       },
-      "story": "A black walnut, a species more at home on the eastern seaboard of North America, grows by a Polish palace named for a man who spent time in exile there. Julian Ursyn Niemcewicz, writer, playwright and a companion of Tadeusz Kosciuszko through Poland's failed 18th century uprisings, owned this estate from 1822 and built a library on it; the poet Juliusz Slowacki visited in 1830 and admired what he found. Polish Wikipedia's own article on the palace, citing Warsaw city hall's register of natural monuments, confirms the walnut by name as a protected specimen, and a 2023 photograph on Wikimedia Commons shows it still standing that year. No source dates its planting to Niemcewicz's own tenure, so this page states the naming rather than inventing a birth year to match it. The building passed through several owners after him and has belonged to Warsaw's agricultural university since 1956, its grounds closed to outsiders for decades until the terraced garden behind the palace reopened to the public in 2025, free, after nine years of local campaigning. The tree that outlasted every one of those owners is now something almost nobody who planted it could have counted on: visible again.",
+      "story": "Julian Ursyn Niemcewicz, a Polish writer and a companion of Tadeusz Kosciuszko, spent part of his life in exile in America. The tree named after him is a black walnut, a species from the east of North America. He owned this estate from 1822 and built a library here, and the poet Juliusz Slowacki came to visit in 1830. Whether the walnut was planted in his time is not known.\n\nThe palace has belonged to Warsaw's agricultural university since 1956, and for decades outsiders could not get in. The terraced garden behind it, where the walnut grows, opened to the public in 2025 after nine years of local campaigning.",
       "verified_sources": [
         "https://pl.wikipedia.org/wiki/Pomniki_przyrody_w_Warszawie (INSPIRE code PL.ZIPOP.1393.PP.1465011.3472)",
         "https://pl.wikipedia.org/wiki/Pa%C5%82ac_Krasi%C5%84skich_w_Warszawie_(Ursyn%C3%B3w) (citing Warsaw city hall's BIP register of natural monuments)",
@@ -374,7 +374,7 @@
         "longitude": 21.025444837929808,
         "neighbourhood": "Mokotow (Park Morskie Oko)"
       },
-      "story": "Five pedunculate oaks stand together near Palac Szustra, the neoclassical villa at the heart of Park Morskie Oko, registered as one natural monument in 1978. Princess Izabela Lubomirska commissioned the palace and its grounds in the 1770s, designed by the architects Szymon Boguslaw Zug and Efraim Szreger; the estate passed to Anna Potocka in 1820, and in 1845 the banker Franciszek Szuster bought it and opened the lower part of the grounds to the public as a promenade, which is where the district gets its name. The palace burned during the 1944 Warsaw Uprising and was rebuilt after the war. Warsaw's own environmental department lists a pedunculate oak next to the palace among the park's protected natural monuments, though the register gives no age or measurements for any of the five, only their 1978 designation date. Park Morskie Oko, also called Park Promenada-Morskie Oko, is one of Mokotow's most visited green spaces, its ponds and paths busy on any warm weekend, and the oaks stand a short walk from the palace steps, easy to overlook next to a building with so much of its own history on display. Nobody has measured them yet: if you know how old they are, this is the page to tell us on.",
+      "story": "The palace beside these five oaks burned in the 1944 Warsaw Uprising and was rebuilt after the war. Princess Izabela Lubomirska had it built in the 1770s by the architects Szymon Boguslaw Zug and Efraim Szreger. It is now called Palac Szustra, after the banker who bought the estate in 1845.\n\nThe five pedunculate oaks have been protected since 1978 as one natural monument.",
       "verified_sources": [
         "https://pl.wikipedia.org/wiki/Pomniki_przyrody_w_Warszawie (INSPIRE code PL.ZIPOP.1393.PP.1465011.2969, designated 1978-04-10)",
         "https://zabytek.pl/en/obiekty/warszawa-park-promenada-morskie-oko-teren-dawnego-parku-szustra"
@@ -420,7 +420,7 @@
         "longitude": 21.007381057320774,
         "neighbourhood": "Mokotow (Stary Mokotow)"
       },
-      "story": "An oak stands on Aleja Niepodleglosci, on the edge of what was once the main campus of SGGW, the Warsaw University of Life Sciences. The school received this land in 1923, carved from the old Pola Mokotowskie exercise fields, and spent the interwar years raising pavilions, a library and student housing on the site. In 1956 Warsaw swapped that land for territory further south in Ursynow, and SGGW has been based there ever since; nothing agricultural remains in Mokotow except this avenue and its name. The oak was declared a protected natural monument in 1974, by which point the university it once fronted had already left the neighbourhood behind. No source beyond the city's own register of protected trees has produced an age or a girth for it, so both stay open questions, exactly the kind a passer-by with a tape measure could close in a minute. Aleja Niepodleglosci is a wide public avenue, walked and cycled every day, with no gate anywhere near the tree and nothing to buy a ticket for. It is easy to find and, once you know which side of the street to look on, impossible to miss.",
+      "story": "This oak stands on the edge of the old campus of Warsaw's agricultural university, SGGW. The school got the land in 1923, part of the old Pola Mokotowskie exercise fields, and put up pavilions, a library and student housing. In 1956 the city swapped it for ground further south in Ursynow, where the university still is.\n\nThe tree is a pedunculate oak and has been a natural monument since 1974.",
       "verified_sources": [
         "https://pl.wikipedia.org/wiki/Pomniki_przyrody_w_Warszawie (INSPIRE code PL.ZIPOP.1393.PP.1465011.2999, designated 1974-08-20)",
         "https://www.sggw.edu.pl/uczelnia/historia/",
@@ -519,7 +519,7 @@
       "transport": "Tram or bus to Plac Na Rozdrozu, right by the garden gate on Aleje Ujazdowskie; also walkable from Metro Politechnika (M1 line)",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "A maple and an elm share one protection order at the vehicle gate of Warsaw University's Botanical Garden, designated together in 1988 rather than as two separate trees. They stand close enough to touch, sixty metres from the garden's famous 1824 ginkgo, at the entrance most visitors walk straight past on their way to the more famous specimen.\n\nAcer platanoides, the Norway maple, is common enough across the city that Warsaw plants it as an ordinary street tree; what earns this specimen its own designation is simply standing at this gate long enough to outgrow the ordinary. Ulmus laevis, the European white elm, is a rarer thing to see reach old age anywhere in Europe: Dutch elm disease has killed most mature elms on the continent since the 1970s, and a surviving specimen this size is itself a small piece of evidence about which trees a city's beetles never quite reached.\n\nBoth stand inside the garden's grounds on Aleje Ujazdowskie, so the ticket that gets a visitor to the ginkgo gets them here first.",
+      "story": "This Norway maple and European white elm stand almost close enough to touch, and in 1988 they were protected together as one natural monument. They grow at the vehicle gate of the university's botanical garden, about sixty metres from its famous ginkgo of 1824.\n\nThe maple is a common street tree in Warsaw. A big old elm is rarer, because Dutch elm disease has killed most of the mature elms in Europe since the 1970s.",
       "verify_notes": "Single official source (Polish Central Register of Nature Forms / CRFOP, kodinspire PL.ZIPOP.1393.PP.1465011.3279, gids 147450/147451, designated 1988-08-29). No independent second source found this pass. Sits ~60m from the already-published war_011 (1824 ginkgo, same garden); shipped as a distinct collectible point (a different gate, different species, its own protection order) rather than folded in, matching the corpus's established pattern of multiple separate entries within one botanical garden (e.g. Naples' Orto Botanico). Earlier pass held this back only for lacking a second source, which CLAUDE.md's 2026-08-10 ruling forbids as a publish blocker.",
       "photo": {
         "url": null,
@@ -558,7 +558,7 @@
       "transport": "Tram or bus to Plac Na Rozdrozu, right by the garden gate on Aleje Ujazdowskie; also walkable from Metro Politechnika (M1 line)",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "Two columnar oaks stand either side of the entrance nearest the garden's astronomical observatory, upright and narrow in a way ordinary pedunculate oaks never grow on their own: Quercus robur 'Fastigiata' is a cultivated form, bred to stay compact rather than spread the wide crown the species is known for. Warsaw designated the pair as protected natural monuments only in October 2024, one of the university garden's newest additions to a collection that also protects trees three centuries older.\n\nThe two are individually measured rather than treated as a single unit: one stands 19 metres tall with a trunk 335 centimetres round, the other 20 metres and 345 centimetres, close enough in size to read as a matched pair from the path but genuinely two different trees with two different numbers.\n\nThey stand about fifty metres from the garden's celebrated 1824 ginkgo, the same stop on the same visit, though a Warsaw institution's habit of taking its oldest trees seriously by cataloguing its youngest as well is the more unusual thing about them.",
+      "story": "These two oaks grow tall and narrow instead of spreading out. They are a cultivated form of the pedunculate oak, and they stand on either side of the entrance by the astronomical observatory.\n\nOne is 19 metres tall and 3.35 metres round, the other 20 metres tall and 3.45 metres round. They were made natural monuments in October 2024.",
       "verify_notes": "Single official source (Polish Central Register of Nature Forms / CRFOP, kodinspire PL.ZIPOP.1393.PP.1465011.5185, gids 237628/237629, designated 2024-10-01). No independent second source found this pass (a very recent designation). Sits ~50m from the already-published war_011; shipped as a distinct collectible point per the same reasoning as war_012 above. Earlier pass held this back only for lacking a second source and recency, neither a publish blocker under CLAUDE.md's 2026-08-10 ruling.",
       "photo": {
         "url": null,
@@ -674,7 +674,7 @@
       "transport": "Bus/tram stops on ul. Belwederska or ul. Spacerowa, roughly 5-10 min walk into the park",
       "location_precision": "approximate",
       "curation_status": "flagged",
-      "story": "Warsaw has protected this lime since 27 December 1990 and has never written down exactly where it is. The register gives its address as the corner of ul. Promenady and ul. Belwederska, which is a junction at the edge of the park rather than a place inside it, and the city's own parks department gets no closer: its guide to Park Promenada-Morskie Oko says only that a monument small-leaved lime grows near the pond. So the pin here marks the way in, not the trunk. Come in from Belwederska, keep the water on your side and look for the big lime above the bank; the hunt takes a few minutes and the park is worth them.\n\nThe ground it grows on was Princess Izabela Lubomirska's private garden in the 1770s and only became a public one in 1845, when the banker Franciszek Szuster bought the estate and opened its lower half as a promenade, which is where the district's Promenada takes its name. The lime shares the park with five protected oaks by Palac Szustra, higher up the slope.\n\nNo age and no girth have been recorded for it by anyone. Late June and July are when it pays for the walk regardless. The flowers open small and yellow-green, and the smell reaches much further than the tree looks capable of.",
+      "story": "In the 1770s the park around this lime was Princess Izabela Lubomirska's private garden. It opened to the public in 1845, when the banker Franciszek Szuster bought the estate and turned the lower half into a promenade. The street Promenada and this part of the district got their name from it.\n\nThe tree is a small-leaved lime near the pond, protected since 27 December 1990. Its age and girth are not recorded. It flowers in late June and July, small and yellow-green, and you can smell it from some way off.",
       "best_time": {
         "months": [
           6,
@@ -683,7 +683,7 @@
         "kind": "flowers",
         "label": "late June into July, when the lime flowers and the scent carries across the pond"
       },
-      "how_to_recognise": "Come in from Belwederska, keep the water beside you and look for the big lime above the bank. The register gives only the junction at the park's edge, so the trunk takes a few minutes to find.",
+      "how_to_recognise": "Come in from Belwederska, keep the water beside you and look for the big lime above the bank. Allow a few minutes to find the trunk.",
       "photo": {
         "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/657844801/medium.jpg",
         "license": "CC BY",
@@ -712,13 +712,13 @@
         "longitude": 21.01487,
         "neighbourhood": "Mokotow"
       },
-      "story": "Poland protects this tree by name and by number. It holds an entry in the national register of natural monuments, PL.ZIPOP.1393.PP.1465011.3363, granted on 10 October 2012, and it grows on a pavement corner where Madalinskiego meets Kazimierzowska, between parked cars and a pedestrian crossing.\n\nThe designation came with a survey, which is the useful part: 21 metres tall, 3.58 metres round the trunk. Populus canescens is a natural cross between white poplar and aspen, its leaves felted grey underneath and hung so loosely that the whole crown changes shade when a gust comes down the street. It also grows fast, which is why a trunk that size is not the proof of great age it would be on an oak.\n\nNobody has dated this one, and in Mokotow that gap has a particular shape. The obvious question about any big tree in this district is whether it was standing through the 1944 uprising and the demolition that followed, and none of the sources answer it. We are not going to guess. If you know when it went in, tell us.\n\nIt is a walk of five to ten minutes from the oaks of Park Morskie Oko and the old pear on Pulawska, which makes it something to add to a Mokotow afternoon rather than a trip of its own.",
+      "story": "A gust of wind changes the colour of this whole tree, because the leaves hang loosely and are felted grey underneath. It is a grey poplar, a natural cross between white poplar and aspen.\n\nWhen it was protected, on 10 October 2012, it was 21 metres tall and 3.58 metres round. Grey poplars grow fast, so a trunk that size is no proof of great age.",
       "verified_sources": [
         "https://pl.wikipedia.org/wiki/Pomniki_przyrody_w_Warszawie (Polish Wikipedia's reproduction of Warsaw's GDOS natural-monument register, entry PL.ZIPOP.1393.PP.1465011.3363, designated 2012-10-10)",
         "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1465011.3363"
       ],
       "access": "Free, on a public street corner",
-      "transport": "0.7km from war_009 and 0.5km from war_005, in the Mokotow cluster",
+      "transport": "In Mokotow, 0.7 km from the Szustra Oaks and 0.5 km from Ciechomski's Pear.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
@@ -747,7 +747,7 @@
         "longitude": 21.02458,
         "neighbourhood": "Mokotow"
       },
-      "story": "This chestnut has outlasted the government that protected it. Poland listed it as a natural monument on 28 December 1988, ten months before the Round Table talks that ended communist rule, and it has stood through everything since on an ordinary pavement corner where ulica Pulawska meets ulica Merliniego in Mokotow.\n\nAesculus hippocastanum is not native to Poland. It came from the mountains of the Balkans by way of Vienna's gardens in the sixteenth century and spread across Central Europe as a street and park tree, valued for shade rather than for age, which makes a chestnut still standing at a road junction after decades of protection worth noticing. In May its whole crown lights up with upright white flower spikes, candles rising above the leaves, visible from the traffic waiting at the corner.\n\nThe register that protects it gives no age and no girth, only the date it was designated and the coordinates of the corner. Two more searches this year turned up nothing beyond the same official listing. If you know how old this tree really is, or have ever measured its trunk, tell us; right now the record only says it has stood, protected, since before Poland's own transition away from communist rule.",
+      "story": "Poland was still a communist country when this horse chestnut was made a natural monument, on 28 December 1988. It grows on an ordinary pavement corner and flowers in May, with upright white candles above the leaves. Its age and girth are not recorded.\n\nHorse chestnuts are not native to Poland. They come from the mountains of the Balkans and spread across Central Europe in the sixteenth century by way of the gardens of Vienna, as shade trees for streets and parks.",
       "best_time": {
         "months": [
           5
@@ -760,7 +760,7 @@
         "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1465011.3271"
       ],
       "access": "Free, genuinely public street corner (Mokotow, corner of ul. Pulawska 107 and ul. Merliniego)",
-      "transport": "Mokotow cluster; roughly 0.5-0.7km from war_005, war_009 and war_017",
+      "transport": "In Mokotow, roughly 0.5 to 0.7 km from Ciechomski's Pear, the Szustra Oaks and the Grey Poplar of Madalinskiego.",
       "photo": {
         "url": null,
         "license": null,
@@ -797,7 +797,7 @@
         "https://commons.wikimedia.org/wiki/Category:Oak_Karol -> Wikidata Q72167972 (fetched directly, read the raw Wikidata infobox HTML rather than trusting a search summary): label \"Oak Karol\" / \"dąb Karol\", height (P2048) 24m, coordinates (P625) 52.26788,20.97586 (within 3m of the register point), categorised under \"Street trees in Warsaw\" and \"Natural monuments in Warsaw (trees)\""
       ],
       "access": "Free, public street tree in Żoliborz on ul. Popiełuszki; Wikimedia Commons categorises it explicitly as a \"street tree in Warsaw\". It stands near (not necessarily inside) Żłobek nr 24, a public nursery at the same street address which has its own separately-registered oak (a different, unnamed tree, kodinspire ...3078) -- the two should not be confused",
-      "transport": "Żoliborz district, roughly 4-5km north of Warsaw city centre and about 4.5km from the nearest currently-published Warsaw tree (war_003, Wola); would start a new cluster rather than join the existing one",
+      "transport": "Żoliborz district, roughly 4 to 5 km north of Warsaw city centre.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "story": "This oak has an official first name. Warsaw's register of natural monuments lists it as Karol. It is a pedunculate oak, 24 metres tall, and it grows on the pavement of ul. Popiełuszki. It has been protected since 22 October 1982. A second protected oak grows by the nursery at the same address, but that one has no name.",
@@ -840,10 +840,10 @@
         "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1465011.2969"
       ],
       "access": "Free, the park (Park Promenada-Morskie Oko / Park Morskie Oko) is open daily to the public at no charge.",
-      "transport": "Tram or bus to Dolna/Pulawska, short walk into the park; about 90m from the Szustra Oaks (war_009).",
+      "transport": "Tram or bus to Dolna/Pulawska, short walk into the park; about 90m from the Szustra Oaks.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "Warsaw's register gives this oak a date five years older than its five famous neighbours. The Szustra Oaks, a group of five pedunculate oaks registered together in 1978, stand right beside Palac Szustra in Park Morskie Oko. This one, thirty metres further east, was designated on its own in 1973, which makes it the earliest protected tree found in the whole park, and yet it has no name of its own beyond a line in a register.\n\nWhy it was split out from a group registration nobody has explained. It may simply have been protected first, alone, before somebody later decided the palace's other five oaks deserved the same status as a set. Whatever the reason, the city treats it as a genuinely separate monument, with its own designation number rather than a line inside the Szustra group's listing.\n\nNobody has measured its girth or estimated its age, only recorded that it stands and that it is protected. A photograph taken in 2022 shows it in leaf at the stated spot, thirty metres from the palace, the most recent confirmation this pass could find that the earliest-registered tree in Park Morskie Oko is still there. If you know its age or have stood beside it, tell us: the reader is the one most likely to fill in what the register left out.",
+      "story": "This oak was protected in 1973, five years before the group of five oaks next to the palace. It is not clear why it was listed by itself. It is a pedunculate oak and grows about thirty metres east of Palac Szustra.",
       "photo": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Dab_szypulkowy_pomnik_przyrody_Morskie_Oko_Warszawa_palac_Szustra.jpg",
         "license": "CC BY-SA 4.0",
@@ -890,7 +890,7 @@
       "transport": "Ochota district, near the corner of ul. Bialobrzeska and ul. Opaczewska",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "Warsaw's natural monument register measures this oak three times over. It is a multi-stemmed pedunculate oak, and the paperwork that protected it on 8 October 2001 records three girths rising from one base: 203, 164 and 180 centimetres. There is no single clean trunk here to put your arms around. What stands on the lawn is one tree behaving like a small grove, 23 metres to the top of it.\n\nIts address is a piece of municipal diplomacy. The strip of grass it grows on was named Skwer Ziemi Aniolow by the Ochota district authority, after the Budapest district Ochota is twinned with, and the district's own announcement of that naming points to the oak standing there.\n\nNobody has dated it. If you know when it went in, tell us.\n\nOne thing worth saying plainly is that the most recent dated evidence we could find of it standing is a pair of photographs from May 2015, showing a healthy multi-stemmed oak on a corner lawn matching the register's description. Nothing anywhere reports it felled or delisted since, and Quercus robur is among the hardiest trees a city can plant, so the odds are good. If you walk past the corner of Bialobrzeska and Opaczewska, we would like to hear that it is still there.",
+      "story": "Three trunks grow from one base here, and together they are a single oak. When it was protected, on 8 October 2001, they measured 203, 180 and 164 centimetres round, and the tree was 23 metres tall.\n\nThe square, Skwer Ziemi Aniolow, is named after the Budapest district that Ochota is twinned with. When the district announced the name, it mentioned the oak.",
       "how_to_recognise": "You can recognise it by the three trunks rising from one base, the thickest 203 centimetres round, carrying a crown 23 metres up. It stands on the open lawn of Skwer Ziemi Aniolow, at the corner of Bialobrzeska and Opaczewska.",
       "best_time": {
         "months": [
@@ -914,7 +914,7 @@
     {
       "id": "war_022",
       "name": "The Pear of the Wolski Family",
-      "species": "Pear (Pyrus communis / Pyrus pyraster; sources disagree, see notes)",
+      "species": "Pear (Pyrus communis or Pyrus pyraster, sources disagree)",
       "age_estimate": "documented standing since before World War II, so at least about 85 years",
       "age_min": 85,
       "age_max": null,
@@ -933,7 +933,7 @@
       "transport": "Ochota district, on the square between Grojecka and Banacha streets",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "Everything else that stood on this square is gone. The Wolski family's farmhouse garden was here, and beneath it, through the German occupation, an underground shelter known as Bunkier Krysia, where roughly forty people of Jewish origin were hidden. It was discovered in March 1944, and the family and everyone sheltering with them were murdered. The local Ochota press describes this pear as the only living witness left on the site, the oldest tree in the area, already growing during the war.\n\nThat sentence is also the only age anybody has given it. No planting date survives, so the floor is about 85 years and nobody has set a ceiling.\n\nWarsaw's city council made it a natural monument on 4 August 2024 and recorded it then as in good condition with no visible damage, a fresher check on a tree's health than most pages on this site can offer. The same year it was Ochota's finalist in the city's public Tree of the Year vote.\n\nTwo things about it are unsettled, and neither has been resolved. The council designation gives a girth of 285 centimetres and calls it a common pear, Pyrus communis. The city's green-space authority, running that same Tree of the Year vote, gives 293 centimetres and calls it a wild pear, Pyrus pyraster. One puts its height at roughly six metres, the other at nine.",
+      "story": "During the German occupation about forty Jewish people were hidden in an underground shelter here, in the garden of the Wolski family. It was known as Bunkier Krysia. In March 1944 it was discovered, and the family and everyone they were hiding were murdered.\n\nThis pear is all that is left of that garden. The local press calls it the only living witness, already growing during the war, and the oldest tree in the area. Warsaw made it a natural monument on 4 August 2024, and the same year it was Ochota's finalist in the city's Tree of the Year vote.\n\nThe council measured it at 2.85 metres round and about six metres tall and calls it a common pear. The city's parks authority says 2.93 metres, nine metres tall, and a wild pear.",
       "how_to_recognise": "You can recognise it by how low it sits, six to nine metres depending on which survey you read, on a trunk of 285 to 293 centimetres round. It is the one veteran tree on Skwer Rodziny Wolskich, near the Ochota culture centre.",
       "photo": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Grusza_na_skwerze_rodziny_wolskich_kwiecie%C5%84.jpg",
@@ -972,7 +972,7 @@
       "transport": "Rakowiec area of Ochota, Park im. Zaslawa Malickiego, near ul. Wislicka",
       "location_precision": "confirmed",
       "curation_status": "ai_generated",
-      "story": "Nearly five metres round, in a park with a playground and a pond. The white poplar at the southern end of Park im. Zaslawa Malickiego measures 498 centimetres at the trunk and runs 32 metres up, and it was made a natural monument on 30 December 1987, a quarter of a century before either of the two protected trees standing with it here.\n\nThose three are what makes this corner of Rakowiec worth the walk, with a wych elm and a silver maple within about 150 metres of the poplar, three separate designations inside one ordinary neighbourhood park. Nothing about the place announces itself. Benches, a sports field, the local cultural centre, summer events for the people in the blocks around it, and then a tree the width of a small room.\n\nThe poplar is the easiest of the three to name from across the grass. The undersides of white poplar leaves are felted white, so the whole crown turns and flickers silver whenever wind crosses the park, and the bark stays pale, marked with dark diamond shapes rather than furrowing the way the elm's does.\n\nNobody has dated it. The register records the size and the protection and stops there, so if you have seen a planting record for this park, tell us.",
+      "story": "This white poplar is nearly five metres round, 498 centimetres to be exact, and 32 metres tall. It has been protected since 30 December 1987. A wych elm and a silver maple within about 150 metres of it are protected too, which makes three natural monuments in one neighbourhood park.\n\nThe leaves are white and felted underneath, so the crown flashes silver when the wind turns them. The bark is pale with dark diamond-shaped marks.",
       "how_to_recognise": "You can recognise it by the leaves, felted white underneath so the crown flickers silver in wind, above a trunk 498 centimetres round and 32 metres tall. It stands at the southern end of the park, near the sports field.",
       "photo": {
         "url": null,
@@ -1009,7 +1009,7 @@
       "transport": "Rakowiec area of Ochota, Park im. Zaslawa Malickiego, near a bend in ul. Wislicka",
       "location_precision": "confirmed",
       "curation_status": "ai_generated",
-      "story": "Most of Europe's big elms are gone. Dutch elm disease moved through the continent in waves across the twentieth century, which is why a wych elm with a trunk over three metres round is a stranger sight in a European city than an oak twice that size. This one measures 312 centimetres and stands 28 metres tall, and Warsaw protected it as a natural monument on 10 October 2012.\n\nIt is the middle of three protected trees in one small Ochota park, by date rather than by size: the white poplar at the southern end was signed off in 1987, the silver maple by the pond in 2016. All three stand within about 150 metres of each other, which is unusually generous for a neighbourhood park with a playground in it.\n\nWych elm gives itself away in the hand. Its leaves are the largest of any European elm, rough as fine sandpaper on the upper side, and set lopsided on the stalk so that one half of the leaf base runs further down than the other. In late winter it flowers before it leafs, and the bare crown reddens with them for a few weeks before anything green appears.\n\nNobody has dated this one and the register does not try. If you know the planting history of this park, tell us.",
+      "story": "Big elms have become rare in European cities, because Dutch elm disease killed most of them during the twentieth century. This wych elm is 28 metres tall and 3.12 metres round, and it has been protected since 10 October 2012.\n\nWych elm has the largest leaves of any European elm, rough as fine sandpaper on top and lopsided where they join the stalk. In late winter the bare crown turns reddish with flowers, weeks before the leaves come out.",
       "how_to_recognise": "You can recognise it by the leaves, the biggest of any European elm, rough on top and lopsided at the base where one side runs further down the stalk. It stands near a bend in ul. Wislicka, trunk 312 centimetres round.",
       "official_register": {
         "name": "Centralny Rejestr Form Ochrony Przyrody (GDOS), pomnik przyrody",
@@ -1040,7 +1040,7 @@
       "transport": "Rakowiec area of Ochota, Park im. Zaslawa Malickiego, western shore of Staw Rakowiecki pond",
       "location_precision": "confirmed",
       "curation_status": "ai_generated",
-      "story": "The thickest of this park's three protected trees is also the shortest. The silver maple on the western shore of Staw Rakowiecki measures 502 centimetres round and stops at 17.5 metres, where the white poplar 150 metres away is four centimetres slimmer and nearly twice as tall. That squat build is what a maple does with room to spare: grown in the open with nothing crowding it, it spends on width and on heavy low limbs instead of racing anything for light.\n\nSilver maple is a North American tree, planted across European parks in the nineteenth and twentieth centuries for exactly this habit of getting large fast beside water. Its leaves are cut almost to the midrib into five sharp lobes and are pale, close to white, on the underside, so a breeze off the pond turns the whole crown two colours at once.\n\nWarsaw protected it on 22 September 2016, the last of the three designations here to be signed: the poplar in 1987, the wych elm in 2012, then this one. Three protected trees, one pond, one playground, about 150 metres of walking between the lot of them.\n\nNobody has dated it. If you know when this pond bank was planted, tell us.",
+      "story": "The thickest of the three protected trees in this park is also the shortest. This silver maple by the pond is 5.02 metres round and 17.5 metres tall. The white poplar 150 metres away is slightly thinner and nearly twice as tall.\n\nSilver maples come from North America and were planted in European parks in the nineteenth and twentieth centuries because they get big fast beside water. The leaves are almost white underneath. This one has been protected since 22 September 2016.",
       "how_to_recognise": "You can recognise it by its width against its height, 502 centimetres round but only 17.5 metres tall, with heavy limbs low over the water. It stands on the western shore of the pond, on the ul. Mariana Nowickiego side.",
       "official_register": {
         "name": "Centralny Rejestr Form Ochrony Przyrody (GDOS), pomnik przyrody",
@@ -1070,7 +1070,7 @@
       "transport": "Ochota district, Park Wielkopolski, between ul. Filtrowa and ul. Leczycka",
       "location_precision": "confirmed",
       "curation_status": "ai_generated",
-      "story": "One set of papers, two trees. When Warsaw protected the ashes of Park Wielkopolski on 31 July 1973 it wrote them up as a single natural monument: two European ashes, both 29 metres tall, one 430 centimetres round and the other 398. They stand together about 50 metres in from ul. Filtrowa, and anyone walking up to them sees a pair rather than two separate errands, which is how the register saw them as well.\n\nThe trees were protected a decade before the ground they grow on. Park Wielkopolski was laid out in 1938 to a design by Zygmunt Hellwig and Leon Danielewicz, and went onto the register of monuments in 1983; the ashes had already been protected since 1973. Nothing anywhere records when they were planted. If you have seen a planting record for this park, tell us.\n\nAsh is one of the easier trees to read out of season. The bark is smooth and grey on a young stem and finely ridged with age, the leaves are made of paired leaflets along a central rib, and the winter buds are matt black and blunt, which no other tree in this park offers.\n\nA third natural monument, a poplar of an uncertain species, stands about 85 metres away and has its own entry now (war_028). The pair of ashes is still what to walk in for.",
+      "story": "These two ashes are exactly the same height, 29 metres. One is 4.3 metres round and the other 3.98. Warsaw protected them together on 31 July 1973, ten years before the park itself was listed.\n\nThe park was laid out in 1938 to a design by Zygmunt Hellwig and Leon Danielewicz. In winter you can tell an ash by its blunt, matt black buds.",
       "how_to_recognise": "You can recognise them as a pair of the same height, 29 metres, one trunk 430 centimetres round and the other 398, with matt black buds on grey twigs in winter. They stand together about 50 metres in from ul. Filtrowa.",
       "photo": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Park_Wielkopolski_pomnikowe_jesiony.jpg",
@@ -1108,7 +1108,7 @@
       "transport": "Odolany district, Wola, between ul. Wladyslawa III Warnenczyka and the Dobra Wola estate",
       "location_precision": "confirmed",
       "curation_status": "ai_generated",
-      "story": "The neighbourhood asked for this one. In 2017, with new housing going up around them in Odolany, residents petitioned to have their black poplar protected before the ground under it could be cleared. The City of Warsaw's own page about the tree is dated 19 May that year. The Wola district board gave a positive opinion, and the council signed the designation on 4 October.\n\nWhat they kept is not one trunk but three, rising symmetrically from a shared base and measuring, at the widest point the city recorded, more than 600 centimetres round the lot of them. It reaches roughly the height of a five-storey block, which in Odolany means level with the windows of the flats it grows beside. Locally it is simply Odolanka, and the city's page calls it a symbol of the neighbourhood.\n\nBlack poplar is a floodplain species, built for wet ground and quick growth, with a heavily fissured, often burred trunk and leaves on flattened stalks that shake at almost no wind at all. It is the sound of the tree as much as the shape of it.\n\nNobody has dated it, and no one has separated those three trunks into individual measurements. If you know either, tell us. Nothing since 2017 reports it gone.",
+      "story": "In 2017, with new housing going up all around, people in Odolany petitioned the city to protect this black poplar before the ground under it was cleared. The district board backed them, and on 4 October that year it became a natural monument. They call it Odolanka, and the city's website calls it a symbol of the neighbourhood.\n\nIt has three trunks growing from one base, together more than six metres round, and it is about as tall as a five-storey block. Black poplars belong on flood plains, and their leaves rustle in almost no wind.",
       "how_to_recognise": "You can recognise it by three trunks rising symmetrically from one base, more than 600 centimetres round together, standing about as tall as a five-storey block. It grows on the grass between the street and the Dobra Wola estate.",
       "photo": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Topola_w_tle_intenso.jpg",
@@ -1132,20 +1132,20 @@
       "age_min": null,
       "age_max": null,
       "location": {
-        "address": "Park Wielkopolski (Zieleniec Wielkopolski), Ochota, about 85 m from the park's ash trees (war_026)",
+        "address": "Park Wielkopolski (Zieleniec Wielkopolski), Ochota",
         "latitude": 52.217864813179006,
         "longitude": 20.99527454762109,
         "neighbourhood": "Ochota"
       },
-      "story": "Filed in September 2019, this poplar's designation runs two lines and does not say which poplar it is. The photographer who took the only pictures anyone has of it wrote the same thing in his own caption: species unclear. It stands about 85 metres from Park Wielkopolski's two protected ashes, close enough that a visitor to one finds the other without trying, and it is the park's third natural monument rather than its first, arriving forty-six years after the ashes were designated in 1973. Nobody has measured its height or the width of its trunk, which the ashes' own paperwork records to the centimetre. What survives instead is a small set of photographs from 2019 and 2020, all that has been seen of the tree since. No source records its age, and no news of its removal has turned up either. If you know which poplar this is, or have a more recent look at it, tell us.",
+      "story": "This poplar has been a protected natural monument since September 2019, and even its listing does not say which kind of poplar it is. A photographer who recorded it around that time could not tell either.\n\nIt is the third protected tree in Park Wielkopolski. The other two are ashes, about 85 metres away, and they were listed 46 years earlier, in 1973.",
       "verified_sources": [
         "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1465011.4749",
         "https://pl.wikipedia.org/wiki/Pomniki_przyrody_w_Warszawie",
         "https://pl.wikipedia.org/wiki/Park_Wielkopolski_w_Warszawie",
         "https://commons.wikimedia.org/wiki/Category:Monumental_poplar_in_Wielkopolski_Park"
       ],
-      "access": "Free. Stands in Park Wielkopolski, the same historic public park (laid out 1938) as the already-published Ash Trees of Park Wielkopolski (war_026), open at all times.",
-      "transport": "Ochota district, Park Wielkopolski, between ul. Filtrowa and ul. Leczycka; same stop as war_026",
+      "access": "Free. Stands in Park Wielkopolski, the same historic public park (laid out 1938) as the park's two protected ashes, open at all times.",
+      "transport": "Ochota district, Park Wielkopolski, between ul. Filtrowa and ul. Leczycka; same stop as the park's ash trees",
       "photo": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Park_wielkopolski_pomnikowa_topola_2.jpg",
         "license": "CC BY-SA 4.0",
@@ -1157,7 +1157,7 @@
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
-      "how_to_recognise": "You can recognise it as the odd one out of the park's three protected trees, a poplar rather than an ash, of a species nobody has settled. It stands roughly 85 metres from the two ashes (war_026), toward ul. Leczycka.",
+      "how_to_recognise": "You can recognise it as the odd one out of the park's three protected trees, a poplar rather than an ash, of a species nobody has settled. It stands roughly 85 metres from the two ashes, toward ul. Leczycka.",
       "official_register": {
         "name": "Centralny Rejestr Form Ochrony Przyrody (CRFOP, GDOS), no. PL.ZIPOP.1393.PP.1465011.4749",
         "url": null
@@ -1177,14 +1177,14 @@
         "longitude": 20.995570523431365,
         "neighbourhood": "Ochota (Filtry Warszawskie)"
       },
-      "story": "Six stems rise from one base, and the thickest of them is not even two metres round: the register measured this yew stem by stem in 1975 and recorded 56, 51, 73, 43, 48 and 38 centimetres apiece, one tree wearing six trunks. It grows beside the pressure tower of the Warsaw Water Filters, the plant that gave the city clean water for the first time, built between 1883 and 1886 to William Lindley's design under Sokrat Starynkiewicz, the Russian-appointed mayor who pushed the project through. A bust of Starynkiewicz went up near the same tower in 1907, and the yew has carried his name since. Getting to it means booking one of the plant's own guided tours, since the grounds are a working water-treatment site rather than a park; MPWiK, which still runs it, opens it on scheduled Sundays and occasional evenings. The most recent photograph on record is from 2017, showing a healthy tree inside grounds that have been kept as a heritage site for well over a century, alongside an avenue of London planes planted with the original waterworks. No later sighting has turned up, and no report of its removal either.",
+      "story": "This yew is named after Sokrat Starynkiewicz, the Russian-appointed mayor who got Warsaw its first clean water. It grows inside the waterworks he pushed through, built between 1883 and 1886 to a design by William Lindley. His bust was put up near the same pressure tower in 1907.\n\nSix trunks grow from one base. In 1975 the thickest was 73 centimetres round and the thinnest 38.",
       "verified_sources": [
         "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1465011.3313",
         "https://pl.wikipedia.org/wiki/Pomniki_przyrody_w_Warszawie",
         "https://pl.wikipedia.org/wiki/Zespo%C5%82_Stacji_Filtr%C3%B3w_w_Warszawie",
         "https://commons.wikimedia.org/wiki/File:Cis_Starynkiewicza_Zak%C5%82ad_Wodoci%C4%85gu_Centralnego_Filtry_Warszawskie.jpg"
       ],
-      "access": "Restricted, honestly: stands inside the working MPWiK Warsaw Water Filters complex, which the public may enter only on scheduled, ticketed guided tours (summer Sunday and selected-weekday open days, plus occasional night tours), not as a free walk-in site.",
+      "access": "Restricted. It stands inside the working MPWiK Warsaw Water Filters complex, which the public may enter only on scheduled, ticketed guided tours (summer Sunday and selected-weekday open days, plus occasional night tours), not as a free walk-in site.",
       "transport": "Ochota district, ul. Koszykowa / ul. Raszynska; trams on Al. Niepodleglosci and Raszynska pass nearby",
       "photo": {
         "url": null,
@@ -1225,7 +1225,7 @@
         "https://pl.wikipedia.org/wiki/Pomniki_przyrody_w_Warszawie"
       ],
       "access": "Free; register describes it as standing in the general vicinity of ul. Biały Kamień rather than at a specific plot, consistent with an ordinary roadside/verge tree. No gate, fence or private-land note found.",
-      "transport": "Mokotów district (Sadyba/Rakowiec border area); bus along ul. Rakowiecka or ul. Wołoska then a short walk. Exact stop not verified this pass.",
+      "transport": "Mokotów district (Sadyba/Rakowiec border area). Take a bus along ul. Rakowiecka or ul. Wołoska, then walk a short way.",
       "location_precision": "approximate",
       "curation_status": "flagged",
       "story": "Poland's register of natural monuments protects this oak without saying where it is. The entry carries a species, a designation date of 2 July 2013 and a set of measurements, and for a location a cadastral parcel number. Warsaw's own fuller list gets closer without getting precise: in the vicinity of ul. Bialy Kamien, western Mokotow. Expect to do a little looking when you arrive.\n\nWhat the register does give is a trunk 306 centimetres round and a crown 20.5 metres up. Nobody has dated the tree, so that trunk is the only clock available. A circumference of 306 centimetres is a diameter near 97, and open-grown pedunculate oaks of that thickness generally run somewhere between 100 and 200 years old. The band is wide and it stays wide, because sharpening it would be invention.\n\nEven at the young end of it, this oak was already growing when the Warsaw Uprising broke out in August 1944 and Mokotow became one of the districts that held out longest. Almost nothing built around here came through that autumn intact. The oak did, and in 2013 the city wrote it into the same register that protects the great trees of Lazienki and the university botanical garden, on the strength of one thick trunk on an ordinary suburban street.\n\nIf you know when it was planted, tell us.",
@@ -1268,8 +1268,8 @@
         "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1465011.3330",
         "https://pl.wikipedia.org/wiki/Pomniki_przyrody_w_Warszawie"
       ],
-      "access": "Free; register lists it on ul. Biały Kamień with no private-plot or gate note. Treated as an ordinary street/verge tree, same as its oak neighbour (war_030).",
-      "transport": "Mokotów district (Sadyba/Rakowiec border area); bus along ul. Rakowiecka or ul. Wołoska then a short walk. Exact stop not verified this pass.",
+      "access": "Free. It stands on ul. Biały Kamień and seems to be an ordinary street or verge tree, like the oak nearby. No private plot or gate is known.",
+      "transport": "Mokotów district (Sadyba/Rakowiec border area). Take a bus along ul. Rakowiecka or ul. Wołoska, then walk a short way.",
       "location_precision": "approximate",
       "curation_status": "flagged",
       "story": "In a strong wind this tree changes colour. Silver lime carries a dense white felt on the underside of every leaf, so a gust turns a green crown pale in seconds, which is where the name comes from and how you tell it apart from the common limes lining half of Warsaw.\n\nIt is not a Polish tree by origin. Tilia tomentosa grows wild in southeastern Europe and the Balkans and arrived here as a planting choice, valued for putting up with city air and for flowering late. Warsaw protected this one on 1 October 2013, three months after the pedunculate oak 85 metres up the same street, which makes this short stretch of ul. Bialy Kamien the unlikely holder of two natural monuments.\n\nThe register gives it 20 metres of height and a trunk 274 centimetres round. No planting date exists anywhere for it. The trunk works out at a diameter near 87 centimetres, and silver lime is a reasonably fast grower, so a fair reading is somewhere between 90 and 150 years, which would have it standing well before the apartment blocks that surround it now and through the war that flattened most of what stood here then.\n\nCome in July. Silver lime flowers weeks after the common limes have finished, heavily scented, and the whole crown fills with bees.",
@@ -1311,8 +1311,8 @@
         "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1465011.4810",
         "https://pl.wikipedia.org/wiki/Pomniki_przyrody_w_Warszawie"
       ],
-      "access": "Likely open: OSM classifies 78 Wiktorska as an apartment building in Osiedle WSM Mokotów, a pre-war housing cooperative whose courtyards are traditionally open, unfenced green space rather than gated private grounds. No source explicitly confirms unrestricted pedestrian access to this specific courtyard, so flagged rather than stated as certain; a street-level check would settle it.",
-      "transport": "Mokotów, roughly 1km south of the M1 metro corridor on ul. Puławska; nearest tram/bus stop not verified this pass.",
+      "access": "Probably open. 78 Wiktorska is an apartment building in Osiedle WSM Mokotów, a pre-war housing cooperative whose courtyards are traditionally open, unfenced green space. It is not confirmed that this courtyard is open to walk into.",
+      "transport": "Mokotów, roughly 1 km south of the M1 metro line on ul. Puławska.",
       "location_precision": "approximate",
       "curation_status": "flagged",
       "story": "In June 2020 Warsaw protected two trees in this courtyard on the same day, this horse chestnut and an ash 19 metres away. They grow on an estate built between the wars by the Warsaw Housing Cooperative, with shared green space between the blocks and no private gardens.\n\nThe chestnut is 18 metres tall and 2.51 metres round. Going by the thickness of the trunk, it is roughly 80 to 110 years old. It flowers in May. By late summer the leaves of Warsaw's chestnuts often turn brown, because of a moth that reached Poland in the 1990s.",
@@ -1357,11 +1357,11 @@
         "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1465011.4811",
         "https://pl.wikipedia.org/wiki/Pomniki_przyrody_w_Warszawie"
       ],
-      "access": "Likely open: same courtyard as war_032 (the chestnut, 19m away), OSM classifies the address as an apartment building in the open-courtyard Osiedle WSM Mokotów estate rather than a gated development. Not explicitly confirmed by a source; flagged.",
-      "transport": "Mokotów, roughly 1km south of the M1 metro corridor on ul. Puławska; nearest tram/bus stop not verified this pass.",
+      "access": "In the courtyard of the Osiedle WSM Mokotów housing estate, which is laid out as open ground. Whether it is open to everyone is not confirmed.",
+      "transport": "Mokotów, roughly 1km south of the M1 metro corridor on ul. Puławska.",
       "location_precision": "approximate",
       "curation_status": "flagged",
-      "story": "The disease now killing Europe's ash trees was first noticed in Poland, in the early 1990s, and has been working through the country's ash ever since. Warsaw made this one a protected natural monument in June 2020, thirty years into that, which is the context a trunk 368 centimetres round deserves.\n\nIt is a big ash by any standard: a diameter of 117 centimetres, and the register's girth and diameter figures agree with each other to about a millimetre, which is what a real measurement looks like. It carries its 20 metres in the courtyard of Osiedle WSM Mokotow, the interwar cooperative estate on ul. Wiktorska, 19 metres from a horse chestnut protected on the same day. Two monuments, one yard, two species, measured separately.\n\nWe have put no age on it. Published growth rates for open-grown Fraxinus excelsior scatter badly, and at this thickness any single figure would be either flattery or an insult, so the field stays empty and the girth sits on file until there is a better way to read it.\n\nThe courtyard reads as shared, open ground rather than a gated development, which is how these estates were laid out, but nothing we found says so in as many words. If you know the yard, or know how old the ash is, tell us.",
+      "story": "The disease that is killing Europe's ash trees was first noticed in Poland, in the early 1990s. Warsaw made this ash a natural monument in June 2020, about thirty years later. It is a big one, 3.68 metres round and 20 metres tall.\n\nIt grows in the courtyard of an interwar cooperative housing estate, WSM Mokotow. A horse chestnut 19 metres away was protected on the same day.",
       "how_to_recognise": "You can recognise it by the compound leaves, nine to thirteen leaflets on one stalk, and by the trunk, 368 centimetres round. It stands in the courtyard at ul. Wiktorska 78, 19 metres from the yard's protected chestnut.",
       "photo": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Kasztanowiec_Wiktorska.jpg",
@@ -1397,8 +1397,8 @@
         "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1465011.4963",
         "https://pl.wikipedia.org/wiki/Pomniki_przyrody_w_Warszawie"
       ],
-      "access": "Not confirmed this pass. Register address is a street number rather than a named public site; no photo, no OSM check run for this specific building. Publish flagged; access line should say 'access not yet confirmed' rather than assume either way.",
-      "transport": "Mokotów, western side near the Rakowiec/Wierzbno border; bus along ul. Wołoska. Exact stop not verified this pass.",
+      "access": "It is not known whether the tree can be reached. The address is a street number rather than a named public site.",
+      "transport": "Mokotów, western side near the Rakowiec and Wierzbno border. Take a bus along ul. Wołoska.",
       "location_precision": "approximate",
       "curation_status": "flagged",
       "story": "Polish law protects an American tree here. Acer saccharinum grows wild in the river bottoms of eastern North America and came to European cities for its speed and for its leaves, cut nearly to the midrib and silver-white underneath, which lift and flicker in any breeze. Warsaw signed this one into the register of natural monuments on 4 January 2022, one of the newest protected trees in the city.\n\nIt stands 20 metres tall on a trunk 339 centimetres round, 108 centimetres through. We have given it no age. Silver maple is among the fastest growing maples there is and its rate swings with how wet its feet are, so converting that girth into years would describe the formula rather than the tree.\n\nNobody has written its history down either, which is what usually happens to a tree standing at a street number rather than in a park. No legend, no dated planting, no plaque we know of. What it has instead is size, in a species that normally gets felled for brittleness long before it reaches this, and a legal designation that arrived decades after the tree did.\n\nOne honest warning. The address is ul. Woloska 139 in Mokotow, and we have not confirmed whether you can walk up to the trunk or only see it from the pavement. If you get there first, tell us which it is.",
@@ -1418,7 +1418,7 @@
       "id": "war_035",
       "name": "The Black Locust of ul. Żaryna",
       "species": "Black Locust (Robinia pseudoacacia)",
-      "age_estimate": "not documented; height/girth mismatch suggests damage history, see notes",
+      "age_estimate": "not documented, size suggests past damage",
       "age_min": null,
       "age_max": null,
       "girth_cm": 160,
@@ -1433,11 +1433,11 @@
         "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1465011.3367",
         "https://pl.wikipedia.org/wiki/Pomniki_przyrody_w_Warszawie"
       ],
-      "access": "Not confirmed this pass. Street address only (no house number); likely a roadside or verge tree but not checked against OSM this pass. Flag for confirmation.",
-      "transport": "Mokotów, western side near Rakowiec; bus along ul. Wołoska or ul. Rakowiecka. Exact stop not verified this pass.",
+      "access": "On ul. Żaryna, with no house number given. Whether you can walk up to it is not confirmed.",
+      "transport": "Mokotów, western side near Rakowiec; bus along ul. Wołoska or ul. Rakowiecka.",
       "location_precision": "approximate",
       "curation_status": "flagged",
-      "story": "This tree is 160 centimetres round and five metres tall, which is the wrong shape for a black locust. The species normally runs to twenty metres or more on a trunk that thick. A short heavy stem like this usually means the crown came off at some point, to a storm or to a saw, and the tree carried on from whatever was left. The register records the two numbers and not the story behind them, so that reading is inference rather than fact.\n\nRobinia pseudoacacia is North American, named after the French royal gardener Jean Robin and planted across Europe from the seventeenth century onward for its tolerance of poor sandy ground, which Poland has in quantity. It escaped the gardens long ago and now grows half wild here, which makes it an unlikely candidate for legal protection. Warsaw protected this one anyway, on 24 September 2014, on a quiet Mokotow street with no park attached to it.\n\nWe have not dated it. Black locust grows fast, and a tree that lost its top and regrew from the stump keeps no honest record in its girth.\n\nCome in June. Locust flowers hang in white pea-flowered bunches and the scent carries far enough to find the tree with your eyes shut, which on a street like this is the most practical direction we can give you.",
+      "story": "A black locust with a trunk this thick, 1.6 metres round, would normally be twenty metres tall or more. This one is five. The top probably came off at some point, in a storm or with a saw, and the tree grew on from what was left.\n\nThe species is North American and was named after the French royal gardener Jean Robin. It came to Europe in the seventeenth century, does well on poor sandy soil and now grows half wild in Poland. Warsaw protected this one on 24 September 2014. The white flowers come in June, and you can smell them from a distance.",
       "how_to_recognise": "You can recognise it by how squat it is, a trunk 160 centimetres round carrying only five metres of tree, with the deeply ridged bark and paired thorns of a black locust. It stands on ul. Zaryna.",
       "best_time": {
         "months": [
@@ -1476,11 +1476,11 @@
         "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1465011.3364",
         "https://pl.wikipedia.org/wiki/Pomniki_przyrody_w_Warszawie"
       ],
-      "access": "Likely open: register describes it as standing near a pedestrian crossing, which points to an ordinary street/verge position rather than private land. Not independently confirmed via OSM this pass.",
-      "transport": "Mokotów; roughly 600m from ul. Puławska tram/bus corridor. Exact stop not verified this pass.",
+      "access": "Beside a pedestrian crossing, so most likely on the street side and free to reach.",
+      "transport": "Mokotów; roughly 600m from ul. Puławska tram/bus corridor.",
       "location_precision": "approximate",
       "curation_status": "flagged",
-      "story": "Warsaw declared this birch a protected natural monument on 23 December 1981, ten days after martial law was imposed across Poland. Soldiers were on the streets, the telephone lines were cut, and somebody at the city filed the paperwork to protect a tree.\n\nThe tree earns it. Betula pendula is a pioneer species, quick up and usually done inside a century, on a trunk that stays slim; a girth of 160 centimetres and a height of 18 metres is a large specimen by the standards of anything that calls itself a birch. That is also why no age appears here. Published growth rates for silver birch run all over the place, and an outlier this size would break the arithmetic in whichever direction you pushed it.\n\nIt stands near the pedestrian crossing at ul. Szczekocinska 4a in southern Mokotow, which is the whole of the address the register gives. Forty-five years of protection have kept a tree that its own species does not usually allow to get old, on a street corner where nothing else marks it out and no plaque explains why it is there.\n\nIf you know how old it is, or you remember the birch already standing before 1981, tell us. On this one the register has a date of protection and nothing else, and somebody on that street will know more.",
+      "story": "Warsaw protected this silver birch on 23 December 1981, ten days after martial law was declared in Poland, with soldiers on the streets and the telephone lines cut.\n\nIt is a big one for its kind, 160 centimetres round and 18 metres tall. Birches grow fast, stay slim and are usually gone within a century. Nobody can tell its age from the size, because growth rates for birches vary too much.",
       "how_to_recognise": "You can recognise it by the white peeling bark and thin drooping shoots, on a trunk 160 centimetres round, which is unusually heavy for a birch. It stands by the pedestrian crossing at ul. Szczekocinska 4a.",
       "photo": {
         "url": null,
@@ -1512,11 +1512,11 @@
         "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1465011.3025",
         "https://pl.wikipedia.org/wiki/Pomniki_przyrody_w_Warszawie"
       ],
-      "access": "Not confirmed this pass; the wikitext cites a separate footnote reference ({{r|bip}}, the city's own BIP records) for its measurements, suggesting an independent municipal survey beyond the bare register, which strengthens the sourcing but says nothing about access. Ul. Langiewicza is an ordinary Ochota street; treat as likely a street/courtyard tree pending confirmation.",
-      "transport": "Ochota; bus or tram along ul. Grójecka, then a short walk. Exact stop not verified this pass.",
+      "access": "Ul. Langiewicza is an ordinary street in Ochota. Whether the tree stands on the street side or in a courtyard is not confirmed.",
+      "transport": "Ochota; bus or tram along ul. Grójecka, then a short walk.",
       "location_precision": "approximate",
       "curation_status": "ai_generated",
-      "story": "A copper beech is an accident somebody kept. The purple leaf is a mutation that turns up now and then in ordinary green beech woods, and the copper beeches of European gardens descend from a handful of those chance trees, propagated by gardeners who liked the colour. This one has been under legal protection in Warsaw since 23 April 1974, more than fifty years.\n\nIt stands 26 metres tall on a trunk 320 centimetres round, and the city's own records carry the same two measurements as the national register, so the figures have been taken twice. Nobody wrote down when it was planted. At a diameter near 102 centimetres, beech of this size usually works out somewhere between 100 and 160 years, which is a band rather than a date and stays one here.\n\nEven at the young end of that band the tree was standing in August 1944, when Ochota was fought over, burnt and emptied of its people. The district was rebuilt around whatever survived, and ul. Langiewicza is one of the quiet streets that came out of that rebuilding. The beech predates the street as it now looks.\n\nGo in May. The new leaves open a deep translucent red before they harden and darken toward the bronze they hold all summer, and a beech of this height in fresh leaf is worth planning a walk around.",
+      "story": "All the copper beeches in Europe's gardens descend from a handful of chance trees. The purple leaf is a mutation that turns up now and then in ordinary beech woods, and gardeners who liked the colour kept it going.\n\nThis one is 26 metres tall and 3.2 metres round. Judging by that girth it is roughly 100 to 160 years old, so it was already here in August 1944, when Ochota was fought over, burnt and emptied of its people. It has been protected since 23 April 1974. In May the new leaves come out a clear deep red, and they darken towards bronze over the summer.",
       "how_to_recognise": "You can recognise it by the leaves, dark purple-red rather than green, on a trunk 320 centimetres round carrying 26 metres of tree. It stands at ul. Langiewicza 22 in Ochota.",
       "best_time": {
         "months": [
@@ -1555,8 +1555,8 @@
         "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1465011.5020",
         "https://pl.wikipedia.org/wiki/Pomniki_przyrody_w_Warszawie"
       ],
-      "access": "Not confirmed this pass. Street address with house number; likely a courtyard or street tree, not checked against OSM this pass.",
-      "transport": "Mokotów, near Aleja Niepodległości / the former SGGW Mokotów campus (roughly 460m from the existing published war_010 SGGW Oak). Exact stop not verified this pass.",
+      "access": "It is not known whether the tree can be reached. It has a street address with a house number and may stand in a courtyard or by the street.",
+      "transport": "Mokotów, near Aleja Niepodległości and the former SGGW Mokotów campus.",
       "location_precision": "approximate",
       "curation_status": "flagged",
       "story": "Honey locust grows thorns on its own trunk, branched like antlers and up to the length of a hand. Gleditsia triacanthos comes from the central United States, where those spines kept large animals off the bark, and it reached European streets as a tough city tree that puts up with drought, salt and bad soil. Many planted in cities are thornless selections, so do not count on finding spines on this one. Warsaw made it a protected natural monument on 9 November 2022, one of the newest entries in the city's register.\n\nIt is 18 metres tall and its trunk is 260 centimetres round. The record then repeats that same figure of 260 as the trunk's diameter, which cannot be right, since a circumference of 260 centimetres gives a diameter near 83. We have kept the girth and left the other number where we found it, and with one measurement in doubt we have not turned either into an age.\n\nThe name is about the pods. They hang long, dark and twisted, and the pulp inside is sweet enough that livestock ate it where the tree comes from. On ul. Falata in Mokotow they mostly litter the pavement in autumn, along with leaflets that turn a clean yellow before they drop. Whether you can reach the trunk or only see it, we have not confirmed.",
@@ -1591,8 +1591,8 @@
         "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1465011.5153",
         "https://pl.wikipedia.org/wiki/Pomniki_przyrody_w_Warszawie"
       ],
-      "access": "Likely visible from public ground: the wikitext's own photo caption reads 'widok z ulicy Narbutta' (view from Narbutta street), i.e. the pair was photographed FROM the public street, not from inside the courtyard. OSM classifies 52 Łowicka as an apartment building (Górny Mokotów, Osiedle Stary Mokotów area). Access line should say the pair is visible from the Łowicka/Narbutta corner; whether a visitor can walk directly up to the trunks (vs. only view them from the street) is not confirmed this pass.",
-      "transport": "Mokotów, Górny Mokotów area; bus or tram along ul. Puławska or ul. Rakowiecka, then a short walk. Exact stop not verified this pass.",
+      "access": "Likely visible from public ground. The pair can be seen from the street at the Łowicka and Narbutta corner. 52 Łowicka is an apartment building in Górny Mokotów. It is not known whether you can walk up to the trunks or only view them from the street.",
+      "transport": "Mokotów, Górny Mokotów area. Take a bus or tram along ul. Puławska or ul. Rakowiecka, then walk a short way.",
       "location_precision": "approximate",
       "curation_status": "flagged",
       "story": "Pedunculate oak spreads. These two go straight up, narrow and tight as poplars, because they are Quercus robur 'Fastigiata', a naturally occurring upright form that gardeners have propagated since the nineteenth century for exactly this shape. Warsaw protected the pair on 2 July 2013 at one address on ul. Lowicka, and measured them separately rather than as a clump: this one 22 metres tall on a trunk 270 centimetres round, its companion taller at 25 metres and slimmer at 245.\n\nThe university botanical garden has two of the same cultivar flanking an entrance about 1.7 kilometres north, and the effect is identical in both places. An oak that reads as a column instead of a canopy stops anyone who knows what an oak is supposed to look like.\n\nNobody has dated these two. Fastigiate oaks went into European gardens and streets right through the nineteenth and twentieth centuries, which is a period rather than a year, so no figure goes here.\n\nOne useful detail comes from the photograph in the city's records: it was taken from the pavement of ul. Narbutta. You can see both trees from the street corner without entering the courtyard at Lowicka 52, which matters, because whether a visitor can walk up to the trunks themselves is the one thing about this pair we have not established.",

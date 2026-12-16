@@ -47,7 +47,7 @@
         "url": "https://raw.githubusercontent.com/vanderbilt-arboretum/database/master/measured-trees.csv"
       },
       "access": "Free; Vanderbilt's campus is open to walk through (a Morton Register arboretum). Outdoors, no ticket.",
-      "transport": "WeGo Public Transit buses serve West End Avenue and 21st Avenue South at the campus edge (route numbers not verified here; check wegotransit.com).",
+      "transport": "WeGo Public Transit buses serve West End Avenue and 21st Avenue South at the campus edge. Check wegotransit.com for routes.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
@@ -81,7 +81,7 @@
         "url": "https://raw.githubusercontent.com/vanderbilt-arboretum/database/master/measured-trees.csv"
       },
       "access": "Free; Vanderbilt's campus is open to walk through (a Morton Register arboretum). Outdoors, no ticket.",
-      "transport": "WeGo Public Transit buses serve West End Avenue and 21st Avenue South at the campus edge (route numbers not verified here; check wegotransit.com).",
+      "transport": "WeGo Public Transit buses serve West End Avenue and 21st Avenue South at the campus edge. Check wegotransit.com for routes.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
@@ -115,7 +115,7 @@
         "url": "https://raw.githubusercontent.com/vanderbilt-arboretum/database/master/measured-trees.csv"
       },
       "access": "Free; Vanderbilt's campus is open to walk through (a Morton Register arboretum). Outdoors, no ticket.",
-      "transport": "WeGo Public Transit buses serve West End Avenue and 21st Avenue South at the campus edge (route numbers not verified here; check wegotransit.com).",
+      "transport": "WeGo Public Transit buses serve West End Avenue and 21st Avenue South at the campus edge. Check wegotransit.com for routes.",
       "best_time": {
         "months": [
           11
@@ -155,7 +155,7 @@
         "url": "https://raw.githubusercontent.com/vanderbilt-arboretum/database/master/measured-trees.csv"
       },
       "access": "Free; Vanderbilt's campus is open to walk through (a Morton Register arboretum). Outdoors, no ticket.",
-      "transport": "WeGo Public Transit buses serve West End Avenue and 21st Avenue South at the campus edge (route numbers not verified here; check wegotransit.com).",
+      "transport": "WeGo Public Transit buses serve West End Avenue and 21st Avenue South at the campus edge. Check wegotransit.com for routes.",
       "best_time": {
         "months": [
           5,
@@ -196,7 +196,7 @@
         "url": "https://raw.githubusercontent.com/vanderbilt-arboretum/database/master/measured-trees.csv"
       },
       "access": "Free; Vanderbilt's campus is open to walk through (a Morton Register arboretum). Outdoors, no ticket.",
-      "transport": "WeGo Public Transit buses serve West End Avenue and 21st Avenue South at the campus edge (route numbers not verified here; check wegotransit.com).",
+      "transport": "WeGo Public Transit buses serve West End Avenue and 21st Avenue South at the campus edge. Check wegotransit.com for routes.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
@@ -236,7 +236,7 @@
         "url": "https://tufc.com/project/battle-of-nashville-oak/"
       },
       "access": "Free; the monument park is a small public park (about 2.5 acres) open dawn to dusk per Nashville Sites listing (hours from a third-party city-history site; not checked against Tennessee Historical Commission).",
-      "transport": "No public transport verified; the park is on Granny White Pike about 6 miles south of downtown. WeGo service to this exact spot not verified.",
+      "transport": "The park is on Granny White Pike about 6 miles south of downtown. No public transport to this exact spot is known.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {

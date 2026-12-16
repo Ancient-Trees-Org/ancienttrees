@@ -41,7 +41,7 @@
         "name": "Norwegian nature monument, Naturbase (VV00002183)",
         "url": "https://faktaark.naturbase.no/?id=VV00002183"
       },
-      "access": "At the edge of a private garden. Look from the lane and do not enter. The pin is on the lane.",
+      "access": "At the edge of a private garden. Look from the lane and do not enter. The map position is on the lane.",
       "location_precision": "confirmed",
       "pin_source": {
         "kind": "official register coordinate",

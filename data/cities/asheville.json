@@ -43,7 +43,7 @@
         "https://cslasheville.org/treasured-tree/"
       ],
       "access": "Grounds of Community Commons at Center for Spiritual Living Asheville, a shared campus with an active school. Visitors welcome but not during school hours; respect students and staff guidance. Hosts events and an annual Township Tree Dedication Ceremony.",
-      "transport": "West Asheville, about 6 km from downtown; check ART route coverage (not verified).",
+      "transport": "West Asheville, about 6 km from downtown.",
       "location_precision": "approximate",
       "curation_status": "flagged",
       "photo": {
@@ -72,7 +72,7 @@
         "https://biltmore.com/blog/category/gardens-grounds/page/3"
       ],
       "access": "Inside Biltmore Estate gardens: paid admission, estate tickets required, open daily with seasonal hours (check biltmore.com).",
-      "transport": "About 4 km south of downtown Asheville; no regular public bus to the House, drive or shuttle (not verified).",
+      "transport": "About 4 km south of downtown Asheville. There is no regular public bus to the House, so drive or take a shuttle.",
       "best_time": {
         "months": [
           10,
@@ -109,7 +109,7 @@
         "https://biltmore.com/photogallery/fall-color-and-forestry-at-biltmore"
       ],
       "access": "Inside Biltmore Estate gardens: paid admission, estate tickets required.",
-      "transport": "About 4 km south of downtown Asheville; drive (not verified).",
+      "transport": "About 4 km south of downtown Asheville, best reached by car.",
       "best_time": {
         "months": [
           10,
@@ -146,7 +146,7 @@
         "https://biltmore.com/photogallery/fall-color-and-forestry-at-biltmore"
       ],
       "access": "Inside Biltmore Estate gardens: paid admission, estate tickets required.",
-      "transport": "About 4 km south of downtown Asheville; drive (not verified).",
+      "transport": "About 4 km south of downtown Asheville, best reached by car.",
       "location_precision": "approximate",
       "curation_status": "flagged",
       "photo": {

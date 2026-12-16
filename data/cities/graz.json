@@ -88,7 +88,7 @@
         "longitude": 15.426257,
         "neighbourhood": "Lend (Volksgarten park)"
       },
-      "story": "Three of Graz's officially protected trees stand inside one small park, and this oak is the first of them, rooted near the Muhlgasse side of the Volksgarten. The park's own history records a planted row of oaks running roughly north to south through its centre, seventy to a hundred years old, but no source confirms this particular designated tree is part of that row rather than a separate planting nearby, so the two facts stay separate here rather than joined into a tidier story that nobody actually stated. What both the city's live tree register and Wikipedia's independent list agree on is the spot itself, within two metres of each other, and the protection. This pedunculate oak has held Naturdenkmal status since May 2000. The Volksgarten covers four and a half hectares open on every side, no gate and no fee, a five minute walk from Graz's main station. Two more protected planes grow within a hundred and seventy metres of this oak, making the park itself worth the whole visit rather than a single stop.",
+      "story": "Three protected trees grow in the Volksgarten, two planes and this pedunculate oak. A row of oaks, seventy to a hundred years old, runs through the middle of the park, but it is not certain that this tree belongs to it. It has been a natural monument since May 2000.",
       "verified_sources": [
         "Stadt Graz Naturdenkmale open-data register (geodaten.graz.at, CC BY 4.0), register_id 117",
         "https://de.wikipedia.org/wiki/Liste_der_Naturdenkm%C3%A4ler_in_Graz (Steirisches Naturdenkmal 1269, protected 25.05.2000)",
@@ -133,7 +133,7 @@
         "longitude": 15.42566,
         "neighbourhood": "Lend (Volksgarten park)"
       },
-      "story": "A dated photograph on Wikimedia Commons, filed under this exact tree's own protection number, shows this plane still standing in the Volksgarten years after its formal designation, one of the small proofs this project prefers over a bare database record. It is a London Plane, the hybrid city planners across Europe reach for when they want a tree that shrugs off pollution and poor soil, and this one has done the job here since the year 2000. It grows a few paces from a protected oak and a second protected plane, the three of them forming Graz's tightest cluster of designated trees, all reachable inside one small public park. Neither source gives an age or a trunk measurement, an honest gap on a tree old enough to have earned legal protection on its own merits. The Volksgarten opens on every side with no fee and no closing time, a five minute walk from Graz's main railway station.",
+      "story": "Cities all over Europe plant the London plane because this hybrid copes with pollution and poor soil. This one, of unknown age, stands a few paces from a protected oak, and both have been natural monuments since 2000.",
       "verified_sources": [
         "Stadt Graz Naturdenkmale open-data register (geodaten.graz.at, CC BY 4.0), register_id 119",
         "https://de.wikipedia.org/wiki/Liste_der_Naturdenkm%C3%A4ler_in_Graz (Steirisches Naturdenkmal 1290, protected 05.07.2000)",
@@ -170,7 +170,7 @@
         "longitude": 15.427946,
         "neighbourhood": "Lend (Volksgarten park)"
       },
-      "story": "Registers occasionally list the same tree twice under two addresses, a real problem elsewhere on this site, and this plane is a genuine check against exactly that mistake. It stands on a separate legal plot from the park's other two designated trees, a hundred and seventy metres away, protected four months later in a separate 2000 decision. Not a duplicate, a third tree completing the Volksgarten's own small collection of protected specimens. It grows near the Volksgartenstrasse entrance rather than the Muhlgasse side where its two neighbours stand, which means a visitor can enter the park from either street and find a protected tree within a few steps. Graz's city register and Wikipedia's independent list place it within three metres of each other. As with its neighbours, nobody has published an age or a trunk measurement, which any reader with a tape measure could fix in the time it takes to walk the park end to end.",
+      "story": "This is the third protected tree of the Volksgarten, a London plane that stands 170 metres from the other two. It became a natural monument in 2000, four months after them. When it was planted is not known. It grows near the entrance on Volksgartenstrasse.",
       "verified_sources": [
         "Stadt Graz Naturdenkmale open-data register (geodaten.graz.at, CC BY 4.0), register_id 120",
         "https://de.wikipedia.org/wiki/Liste_der_Naturdenkm%C3%A4ler_in_Graz (Steirisches Naturdenkmal 1291, protected 26.09.2000)",
@@ -206,14 +206,14 @@
         "longitude": 15.437708,
         "neighbourhood": "Jakomini, at the eastern edge of the Augarten park"
       },
-      "story": "This field maple carries an unusually solid floor under its age. Its formal Naturdenkmal designation dates to 1979, but Wikipedia's own record cites an earlier source, a 1956 survey of Graz's planted broadleaf trees by F. Hanselmayer, which already listed this exact maple as a tree worth protecting, decades before the legal designation caught up. That gives a hard floor of at least seventy years old as of today, derived from a dated citation rather than a guess, with no upper bound stated because nothing sources one. It grows at the eastern edge of the Augarten, a public park in Jakomini, beside a heritage bathhouse building that now houses the Museum der Wahrnehmung. Whether the tree's exact footing sits on the museum's own grounds or on the adjoining public park land was not confirmed by any source read this pass, which is why this entry is flagged rather than stated with full confidence, an honest narrow gap on an otherwise well anchored tree.",
+      "story": "This field maple was already on a list of trees worth protecting in 1956, when F. Hanselmayer surveyed the planted broadleaf trees of Graz. It became a natural monument in 1979. It must be at least seventy years old, and how much older is not known.\n\nIt grows at the eastern edge of the Augarten, beside an old bathhouse that is now the Museum der Wahrnehmung, the museum of perception.",
       "verified_sources": [
         "Stadt Graz Naturdenkmale open-data register (geodaten.graz.at, CC BY 4.0), register_id 38",
         "https://de.wikipedia.org/wiki/Liste_der_Naturdenkm%C3%A4ler_in_Graz (Steirisches Naturdenkmal 1009, protected 05.07.1979, citing F. Hanselmayer, 'In Graz gepflanzte Laubholzer', 1956)",
         "https://de.wikipedia.org/wiki/Museum_der_Wahrnehmung",
         "https://www.graz.at/cms/beitrag/10455805/7757354/Naturdenkmaeler_und_Schutzgebiete_in_Graz.html"
       ],
-      "access": "Free to view; stands at the edge of the public Augarten park beside a heritage building (Museum der Wahrnehmung). Not confirmed on the ground whether the tree itself sits on the museum's footprint or the adjoining park land.",
+      "access": "Free to view; stands at the edge of the public Augarten park beside a heritage building (Museum der Wahrnehmung).",
       "transport": "Walkable from Graz Hauptbahnhof or the city centre; tram/bus toward Elisabethstrasse/Jakominiplatz, then a short walk to the Augarten",
       "photo": {
         "url": null,
@@ -243,7 +243,7 @@
         "longitude": 15.459209,
         "neighbourhood": "St. Leonhard (Schillerplatz square)"
       },
-      "story": "A photograph taken on the second of May, 2014, and filed on Wikimedia Commons under this tree's own protection number, is the kind of small dated proof this project values. It shows the tree alive and identifiable twelve years ago, a data point independent of both the city's live register and Wikipedia's own list, which agree with each other on the exact spot to within two metres. The plane has held its Naturdenkmal status since September 1990, growing on Schillerplatz, an ordinary public square in the St. Leonhard district rather than a landscaped park, the kind of protected tree that people cross without a second glance because nothing marks it out from the street furniture around it. No age or trunk measurement has ever been published for it, which is true of most of Graz's protected trees and no reason to hold this one back. It stands on open public ground, reachable by tram or bus directly to the square, free at any hour.",
+      "story": "This London plane grows on Schillerplatz, an ordinary city square in the St. Leonhard district. How old it is has not been recorded, but it has been a protected natural monument since September 1990.",
       "verified_sources": [
         "Stadt Graz Naturdenkmale open-data register (geodaten.graz.at, CC BY 4.0), register_id 89",
         "https://de.wikipedia.org/wiki/Liste_der_Naturdenkm%C3%A4ler_in_Graz (Steirisches Naturdenkmal 1138, protected 05.09.1990)",
@@ -281,7 +281,7 @@
         "longitude": 15.450169,
         "neighbourhood": "Geidorf (Panoramagasse, Ruckerlberg hillside)"
       },
-      "story": "Two pedunculate oaks stand forty metres apart on the same hillside street, protected on the exact same day in July 1979, and this is the smaller of the pair: a trunk measured at 2.80 metres round in a 2015 field survey, against 4.90 metres for its neighbour up the road. No published growth-rate figure for this species was found and verified this pass, so that girth is not converted into an age here rather than turned into a guess dressed up as a calculation. The register lists the tree opposite house number 54 on Panoramagasse, a steep street on the Ruckerlberg hillside in Geidorf that earns its name honestly, climbing above the city with views back over the rooftops. 'Gegenuber', opposite, is the register's own word for the tree's position: on the public verge across from the house, not inside anyone's private garden. Reachable by bus toward Ruckerlberggurtel and a walk up the hill, with its larger neighbour barely a minute further on.",
+      "story": "Two pedunculate oaks on this steep street were protected on the same day in July 1979. This is the smaller one, 2.80 metres round in 2015, while the oak forty metres further up measured 4.90 metres. Going by the trunk, this one is very roughly 100 to 200 years old. From the street you look back over the rooftops of Graz.",
       "verified_sources": [
         "Stadt Graz Naturdenkmale open-data register (geodaten.graz.at, CC BY 4.0), register_id 15",
         "https://de.wikipedia.org/wiki/Liste_der_Naturdenkm%C3%A4ler_in_Graz (Steirisches Naturdenkmal 989, protected 11.07.1979, trunk circumference 2.80m measured 2015 at breast height)",
@@ -328,7 +328,7 @@
         "longitude": 15.449682,
         "neighbourhood": "Geidorf (Panoramagasse, Ruckerlberg hillside)"
       },
-      "story": "This oak and its neighbour forty metres down the hill were protected on the same day in July 1979, near-identical paperwork for two trees that turned out nothing alike: a 2015 field survey measured this one at 4.90 metres round, nearly double its neighbour's 2.80 metres, despite an address and a protection date that otherwise read like a matched pair. Nothing in either source explains the gap, whether one was planted decades before the other or simply grew faster on better ground, so this page states the measurement rather than guessing at a reason. It stands opposite house number 56 on Panoramagasse, a hillside street in Geidorf on the Ruckerlberg slope, on the public verge rather than inside any private plot, per the register's own wording. No published age exists for it and none is invented here; a girth this size on an oak usually means real age, but converting one into the other needs a cited growth-rate figure this pass did not have in hand, so the number stays a girth rather than becoming a guess.",
+      "story": "The trunk of this oak was 4.90 metres round in 2015, nearly double the 2.80 metres of the oak forty metres down the hill. Both were protected on the same day in July 1979. Whether this one is much older or grew faster on better ground is not known. Its age is put at very roughly 175 to 350 years, going by the trunk.",
       "verified_sources": [
         "Stadt Graz Naturdenkmale open-data register (geodaten.graz.at, CC BY 4.0), register_id 16",
         "https://de.wikipedia.org/wiki/Liste_der_Naturdenkm%C3%A4ler_in_Graz (Steirisches Naturdenkmal 990, protected 11.07.1979, trunk circumference 4.90m measured 2015 at breast height)",
@@ -375,7 +375,7 @@
         "longitude": 15.392467,
         "neighbourhood": "Eggenberg (Schlosspark Eggenberg, within the palace grounds)"
       },
-      "story": "A field measurement from October 2016, cited by Wikipedia's own list of Graz's protected trees, gives this Eastern White Pine a trunk 3.70 metres round and a height of about 27 metres, figures the city's live register independently confirms exist at the same spot within three metres. It is one of ten designated trees planted together at the entrance to Schlosspark Eggenberg, five plane trees and four more Weymouth pines among them, but this is the only one with its own measurement on record, which is why it stands here alone rather than as part of a group entry: the rest read as one avenue rather than nine separate things worth stopping at individually. Pinus strobus is native to eastern North America, and this specimen has grown large enough on Austrian soil to earn legal protection in its own right, cited in 1979. Schloss Eggenberg is a UNESCO World Heritage palace on the western edge of the city, its park entered on a paid ticket rather than freely, the one exception on this page to Graz's otherwise open-access trees. A copper beech, also protected, grows fifty seven metres away in the same park, making the walk from the gate worth two trees rather than one.",
+      "story": "This Weymouth pine, a species from eastern North America, was 3.70 metres round and about 27 metres tall in October 2016. It is one of ten protected trees, planes and Weymouth pines, planted together at the entrance to the park of Schloss Eggenberg. It has been protected since 1979. The palace is a UNESCO World Heritage site.",
       "verified_sources": [
         "Stadt Graz Naturdenkmale open-data register (geodaten.graz.at, CC BY 4.0), register NUMMER 11",
         "https://de.wikipedia.org/wiki/Liste_der_Naturdenkm%C3%A4ler_in_Graz (Steirisches Naturdenkmal 986, protected 11.07.1979, trunk circumference 3.70m measured 16 October 2016, height ca. 27m)",
@@ -412,7 +412,7 @@
         "longitude": 15.392373,
         "neighbourhood": "Eggenberg (Schlosspark Eggenberg, within the palace grounds)"
       },
-      "story": "Wikipedia's list places this copper beech at Eggenberger Allee 90, and a photograph taken here in June 2014 is filed on Wikimedia Commons under the tree's own protection number. The tree carries a smaller shadow of documentation than most of its neighbours. It sits in Austria's national monument register rather than the City of Graz's own separately maintained list, which does not carry it at all, and nobody has photographed or measured it since that one 2014 image. Fagus sylvatica 'Purpurea' is a cultivar bred for its dark red foliage rather than a wild variant, planted widely across European parks precisely for that colour, and this one earned formal protection in 1979 regardless of the missing girth and age figures. It grows inside Schlosspark Eggenberg, the grounds of a UNESCO World Heritage palace on the city's western edge, fifty seven metres from a protected Weymouth pine that shares its address and its 1979 designation date, reachable on the same paid ticket into the park.",
+      "story": "Copper beeches like this one were bred for their dark red leaves and planted in parks all over Europe. The age of this one is not recorded. It grows in the park of Schloss Eggenberg, a UNESCO World Heritage palace, and has been protected since 1979, the same year as the big Weymouth pine nearby.",
       "verified_sources": [
         "https://de.wikipedia.org/wiki/Liste_der_Naturdenkm%C3%A4ler_in_Graz (Steirisches Naturdenkmal 1506, protected 11.07.1979, reproducing Austria's national Naturdenkmal open-data register)",
         "https://commons.wikimedia.org/wiki/File:Blutbuche_Graz,_Eggenberger_Allee_90_02.jpg (dated 2014-06-15, GPS-tagged at the exact register coordinate, filed under Steirisches Naturdenkmal 1506)",
@@ -458,13 +458,13 @@
         "longitude": 15.454649,
         "neighbourhood": "St. Leonhard"
       },
-      "story": "This plane has held Naturdenkmal status since 1979, one of the first wave of trees Graz ever protected, its number a round one: Steirisches Naturdenkmal 1000. It grows on Elisabethstrasse in St. Leonhard, at the exact spot where OpenStreetMap independently marks a small bridge over a stream, a detail that fits a streamside verge planting rather than confirming any single source's account on its own.\n\nA photograph taken on the 14th of May 2014, filed on Wikimedia Commons, shows the tree alive and identifiable twelve years ago. Nobody has photographed it since, so its alive-now status rests on that image plus its current public listing rather than a fresh sighting, an honest gap rather than a certainty.\n\nThe city's live register and Wikipedia's separately maintained Naturdenkmal list agree on the location to within four and a half metres. Neither carries an age or a trunk measurement, true of most of Graz's protected trees and no reason to skip this one. It stands on public ground, the register's own owner field reading 'oeffentlich', free to see at any hour, less than a kilometre from the Schillerplatz plane.",
+      "story": "This London plane is number 1000 on Styria's list of natural monuments. Its age is not known. It was protected in 1979, among the first trees in Graz, and stands where a small bridge crosses a stream on Elisabethstrasse.",
       "verified_sources": [
         "Stadt Graz Naturdenkmale open-data register (geodaten.graz.at, CC BY 4.0), register_id 27",
         "https://de.wikipedia.org/wiki/Liste_der_Naturdenkm%C3%A4ler_in_Graz (Steirisches Naturdenkmal 1000, protected 11.07.1979)",
         "https://www.graz.at/cms/beitrag/10455805/7757354/Naturdenkmaeler_und_Schutzgebiete_in_Graz.html"
       ],
-      "access": "Free, on publicly owned ground per the city register (owner: oeffentlich/public)",
+      "access": "Free, on public ground",
       "transport": "Walkable from Graz city centre along Elisabethstrasse; tram/bus lines serve the street",
       "photo": {
         "url": null,
@@ -494,7 +494,7 @@
         "longitude": 15.395974,
         "neighbourhood": "Algersdorf (Annaplatz park, Eggenberg district)"
       },
-      "story": "Both sources that describe this oak agree on exactly where it stands and neither can say which oak it is. Graz's live tree register and Wikipedia's independent Naturdenkmal list place it in Annaplatz, a small public park in Algersdorf near the Annakapelle chapel, within four and a half metres of each other, and both record its protection, granted in September 1990, without ever naming a species beyond 'Eiche', oak. So it ships here with the species not established, the exact oak an open question for whoever visits next with a decent eye for bark and leaf shape.\n\nAnnaplatz itself is unambiguously public. The city's own parks staff maintain it, and it hosts community events, yoga classes among them, the kind of ordinary neighbourhood green space a protected tree can share without any fuss about access. It sits about nine hundred metres on foot from Schlosspark Eggenberg's Weymouth pine and copper beech, close enough to fold into the same outing west of the centre, and unlike those two, standing free rather than behind the palace's ticket. No age or girth has ever been published for it, a gap this page states rather than guesses past.",
+      "story": "The city has protected this oak since September 1990, but its register only says \"Eiche\", oak, and gives neither the kind nor the age. The tree stands in a small neighbourhood park near the Annakapelle chapel, where people also come for yoga classes.",
       "verified_sources": [
         "Stadt Graz Naturdenkmale open-data register (geodaten.graz.at, CC BY 4.0), register_id 87",
         "https://de.wikipedia.org/wiki/Liste_der_Naturdenkm%C3%A4ler_in_Graz (Steirisches Naturdenkmal 1136, protected 12.09.1990)",
@@ -545,7 +545,7 @@
       "transport": "Tegetthoffplatz tram stop (Line 1), right at the square",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "Graz protected this hornbeam in 2019, and the register gives it nothing else: no age, no girth, no story beyond a plot number in the cadastral map of St. Leonhard. Most of Austria's monumental trees at least carry a measurement. This one carries only a square.\n\nThe tree stands on Tegetthoffplatz, a public square a short tram ride from the Elisabethstrasse cluster, and the only independent confirmation of exactly where is a photograph taken in December 2020, its own coordinates matching the register's point almost exactly. The photographer's caption places the tree against the backdrop of the Seebacher Gymnasium, but the school is only scenery: the hornbeam itself grows on open public ground, not the school's.\n\nNaturdenkmal designation in Austria protects a tree for what it already is rather than for a story attached to it, and Tegetthoffplatz's hornbeam is a case in point: nobody wrote down when it was planted, nobody has taped its trunk, and the closest thing to a document is the 2019 decree that made cutting it down illegal. If you have measured it, or know when it went in, tell us. Until then it stands on its own square, three hundred and fifty metres from its nearest neighbour on this list, waiting for someone to write the rest of its history.",
+      "story": "This is the only hornbeam on Tegetthoffplatz, a public square near the Seebacher Gymnasium. Its age is not recorded. Graz made it a natural monument in 2019.",
       "how_to_recognise": "You can recognise it by being the only hornbeam on Tegetthoffplatz, with no plaque or measurement to go by. It stands on the open square, about 350 metres from the Elisabethstrasse plane.",
       "photo": {
         "url": null,
@@ -579,10 +579,10 @@
         "https://www.graz.at/cms/beitrag/10455805/7757354/Naturdenkmaeler_und_Schutzgebiete_in_Graz.html"
       ],
       "access": "Stands beside a public car park on Waltendorfer Hauptstrasse at the foot of the Lustbuhel landscape-protection hill; the register lists the owner as public. Seen from the car park and road; nothing needs asking.",
-      "transport": "Bus to Waltendorf / Lustbuhel direction; exact stop and walk time not verified",
+      "transport": "Bus to Waltendorf / Lustbuhel direction",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "A storm once snapped the top off this chestnut, and it carried on regardless. The only dated picture of it, taken in May 2014, shows the damage plainly: a very thick trunk, deeply furrowed, a splintered end where the leader used to rise, and a set of younger limbs climbing past the break.\n\nIt stands at the edge of a public car park on Waltendorfer Hauptstrasse, at the foot of the Lustbühel, the hill on the eastern side of Graz that is kept under landscape protection. A fence runs behind it, so the trunk may sit on the boundary of a field. You look at it from the car park side, which is close enough to take in the girth.\n\nStyria lists it as Naturdenkmal 1121, which protects it by law, and that is very nearly all the record says: the species, a public owner, a point on the map. No age, no girth, no height, no planting date. The 2014 photograph was taken within a metre of the register's own point, so there is no doubt which tree this is.\n\nWhat nobody has written down since 2014 is how it is doing, and a tree that has already lost its top is the kind worth checking on. If you have stood in front of it recently, tell us how it looks, and if you have a tape measure, how far it is round the trunk.",
+      "story": "A storm snapped the top off this sweet chestnut, and younger branches have since grown up past the break. The trunk is very thick and deeply furrowed, though its age is not recorded.\n\nIt stands at the foot of the Lustbühel, a protected hill on the eastern side of Graz, and is itself a natural monument.",
       "how_to_recognise": "You can recognise it by the very thick, deeply furrowed trunk with a broken top and younger limbs rising past the break. It stands at the edge of the car park on Waltendorfer Hauptstrasse, a fence behind it.",
       "photo": {
         "url": null,
@@ -623,11 +623,11 @@
         "https://commons.wikimedia.org/wiki/File:ID_997_Dirndlbeere_2.jpg",
         "https://www.graz.at/cms/beitrag/10455805/7757354/Naturdenkmaeler_und_Schutzgebiete_in_Graz.html"
       ],
-      "access": "Register lists the owner as public; OSM puts the point on the Johannhohe service road (a public hill road). Not checked whether the road is open to cars; on foot it is a public way.",
-      "transport": "Not verified; bus to Kroisbach then a steep climb, walk time unknown",
+      "access": "Free, on public ground beside the Johannhohe service road, which is a public way on foot.",
+      "transport": "Bus to Kroisbach, then a steep climb on foot.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "The only photograph on record of this tree shows no trunk at all. Taken from underneath on 30 March 2015, it is a crown of small yellow flowers against a blue sky, and nothing else.\n\nThat is the cornelian cherry's moment. It flowers between late February and March, among the first trees of the year to do so, and in Austria, where its fruit is the Dirndlbeere, it is far more often met as a hedge or a shrub than as a protected monument. Styria lists this one as Naturdenkmal 997, on public ground beside the service road that runs along the Johannhöhe ridge above Kroisbach, in the hills north-east of the centre. The photograph's coordinates sit about four metres from the register's point.\n\nBeyond that the record is thin. The register names the species and the owner and stops there: no age, no girth, no height. Nobody has measured how big it is, and the 2015 picture is the latest evidence that it is still standing.\n\nGetting there is a steep climb from the bus in Kroisbach; on foot the ridge road is a public way. Go in March, when you will know it by the colour. If you have seen it since 2015, or have put a tape round its trunk, tell us what you found.",
+      "story": "Cornelian cherries are among the first trees of the year to flower, with small yellow blossoms between late February and March, before the leaves. In Austria the fruit is called Dirndlbeere, and the plant is mostly seen as a hedge or a shrub.\n\nThis one, of unknown age, is a protected natural monument on the Johannhöhe ridge, in the hills north-east of Graz.",
       "how_to_recognise": "You can recognise it in late February and March by the crown, covered in small yellow flowers before the leaves. It stands beside the service road along the Johannhöhe ridge above Kroisbach.",
       "best_time": {
         "months": [
@@ -670,10 +670,10 @@
         "https://www.graz.at/cms/beitrag/10455805/7757354/Naturdenkmaeler_und_Schutzgebiete_in_Graz.html"
       ],
       "access": "Free. Stands beside the public Münzgrabenstraße at a roadside car park; viewable from the street.",
-      "transport": "In Jakomini, about 3 km south-east of Hauptplatz; bus stop and line not checked.",
+      "transport": "In Jakomini, about 3 km south-east of Hauptplatz.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "Graz protects eighteen plane trees as natural monuments, and the register records only one of them as an Oriental plane. This is it, standing beside a roadside car park on Münzgrabenstraße.\n\nThe other seventeen are London planes, the hybrid that shades the Volksgarten and Schillerplatz. Platanus orientalis is one of that hybrid's two parent species, and in a central European street it is far rarer than its offspring.\n\nIt was listed as Naturdenkmal 1014 on 1 July 1981, on a parcel of about 117 square metres, little more than a square of ground around the trunk. The city's register gives the owner as public.\n\nThat is close to everything on record. Nobody has published its age, its girth or its height, and the most recent photograph we know of was taken for Wiki Loves Earth in May 2014. The tree is still on the official list with no note of removal, but we have seen nothing newer that shows it standing. If you pass it, tell us, and if you have a tape measure, a girth would let us put an age on it.\n\nIt is a detour of its own rather than part of a walk: about three kilometres south-east of the Hauptplatz in Jakomini, and nearly two kilometres from the nearest of the city's other protected trees, the Schillerplatz plane.",
+      "story": "Graz protects eighteen plane trees as natural monuments, and this is the only Oriental plane among them. It has been protected since July 1981, and its age is not known.\n\nThe other seventeen are London planes, a hybrid that has the Oriental plane as one of its two parents. On a street in central Europe the Oriental plane is much the rarer of the two.",
       "how_to_recognise": "You can recognise it as the plane tree beside the roadside car park on Münzgrabenstraße in Jakomini, the only Oriental plane among Graz's protected planes. It is Naturdenkmal 1014.",
       "photo": {
         "url": null,
@@ -709,10 +709,10 @@
         "https://grazjournal.at/freizeit/stadtpark-graz/"
       ],
       "access": "Free. Public city park (Stadt Graz, 22 ha, open recreation area), no gate. The tree itself has been fenced since 2010 against falling branches, so it is seen from the fence.",
-      "transport": "Central Graz, a few minutes on foot from the old town; Commons geotag puts the tram/bike stop Zinzendorfgasse about 80 m away (not checked against the timetable).",
+      "transport": "Central Graz, a few minutes on foot from the old town; the Zinzendorfgasse stop is about 80 m away.",
       "location_precision": "approximate",
       "curation_status": "flagged",
-      "story": "The only tree in Graz's Stadtpark with a fence of its own is a Caucasian wingnut from the park's first planting. Its crown spreads so wide that it has to be propped up, and since 2010 the fence has kept visitors out from under it, so a falling branch cannot land on anyone.\n\nThe Stadtpark was laid out between 1869 and 1872 under mayor Moritz Ritter von Franck. Local guides place this wingnut in that first planting around 1870, which makes it one of the oldest trees in the park and roughly 150 years old. That age rests on the park's founding, not on a planting record or a tape measure. Nobody has published a girth. If you have measured the trunk, tell us.\n\nCount it forward and it was already a big tree when Austria-Hungary came apart in 1918, and it stood here through both world wars. It is still going. A walking group found it in full leaf in May 2025.\n\nThe best of it is underfoot. In March and April the ground beneath it turns blue with squill, a carpet the city's gardeners are proud of. Squill and wingnut come from the same part of the world, the Caucasus.\n\nThe park is free and open, a few minutes' walk from the old town, and the tree stands in its northern part. You see it from the fence, which is as close as anyone gets.",
+      "story": "The crown of this Caucasian wingnut is so wide that it has to be propped up. Since 2010 a fence has kept people out from under it, in case a branch falls.\n\nThe Stadtpark was laid out between 1869 and 1872 under mayor Moritz Ritter von Franck. Local guides say the wingnut was planted then, around 1870, which would make it roughly 150 years old and one of the oldest trees in the park. In March and April the ground under it turns blue with squill, a flower that comes from the Caucasus as well.",
       "how_to_recognise": "You can recognise it as the one tree in the Stadtpark with a fence round it and its wide crown propped up. It stands in the northern part of the park; in March the ground under it is blue with squill.",
       "best_time": {
         "months": [

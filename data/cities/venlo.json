@@ -41,7 +41,7 @@
         "longitude": 6.18537,
         "neighbourhood": "Tegelen"
       },
-      "story": "The farm is nearly four centuries old and the tree is only two, which is the correct order for once.\n\nThe Gasthuishof stands close to what was the border between the duchy of Gelre and the duchy of Gulik, two of the patchwork states that made up this part of Europe before anyone drew a Netherlands or a Germany. That line is now the boundary between Venlo and Kaldenkirchen. The original farm here was timber; it was replaced by a stone building in 1654, which is when the place stopped being provisional.\n\nThe chestnut went in around 1810 to 1820, on the yard.\n\nSweet chestnut is a Roman import to northern Europe, brought for the nuts, and it is a farmyard tree for practical reasons rather than decorative ones. It produces heavily, the nuts store, and a mature tree will feed a household through a winter. Old ones develop a spiral in the bark, the ridges twisting slowly round the trunk as it grows, which is the easiest way to spot one at distance.\n\nOctober is the month. The spiny husks split on the ground and you can pick them out with your boot.",
+      "story": "The farm behind this sweet chestnut was rebuilt in stone in 1654, in place of a timber one. It stood near the border between two duchies, Gelre and Gulik. That line is now the border between the Netherlands and Germany.\n\nThe national tree register says the chestnut was planted on the yard between 1810 and 1820. It is 6.32 metres round. The Romans brought the species to northern Europe for the nuts. Farmers kept chestnuts because the nuts store well and one big tree could feed a household through a winter. On old trees like this the bark twists around the trunk in a slow spiral.",
       "verified_sources": [
         "https://www.monumentalebomen.nl/",
         "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1685561&outFields=*&f=json"
@@ -84,7 +84,7 @@
         "longitude": 6.15809,
         "neighbourhood": "Vrijbroek"
       },
-      "story": "The national register of monumental trees contains, for this tree, the testimony of an old man who walked past.\n\nIt is written down as exactly that: according to an elderly passer-by, the tree is older than 1870, and in that year it was damaged on one side by a fire, from which it recovered quickly enough. No document, no source, no name. Somebody stopped, told the surveyor a story, and the surveyor thought it worth recording rather than discarding.\n\nThat is the right call and it is worth defending, because oral memory is often the only evidence a tree has. A fire that scorched one flank in 1870 is the kind of thing a family repeats for a century and no archive ever notices. It also happens to be checkable in principle: fire damage on a chestnut leaves a permanent scar down one side where the cambium died, with the bark rolling in over the edges of the wound for decades afterwards.\n\nSo look at the trunk all the way round. If one side carries an old healed scar, an anonymous man was right and the register is better than its sources.\n\nOctober for the nuts.",
+      "story": "An elderly man who walked past once said that this sweet chestnut was already here before 1870, and that a fire damaged it on one side that year. It recovered quickly, he said. The national tree register wrote his story down, without his name. The register itself puts the tree at roughly 165 to 175 years old. The trunk is 4.16 metres round.",
       "verified_sources": [
         "https://www.monumentalebomen.nl/",
         "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1695375&outFields=*&f=json"
@@ -97,7 +97,7 @@
         "attribution": null,
         "status": "missing"
       },
-      "how_to_recognise": "A big sweet chestnut with spiralling bark. Look for an old healed scar running down one side of the trunk.",
+      "how_to_recognise": "A big sweet chestnut with spiralling bark. It is said to have been damaged on one side by a fire in 1870, so there may be an old scar.",
       "best_time": {
         "months": [
           10
@@ -127,13 +127,13 @@
         "longitude": 6.18677,
         "neighbourhood": "Arcen"
       },
-      "story": "Planted on a field named after jousting, which is a collision of two ideas about display separated by five centuries.\n\nThe Toernooiveld belongs to Kasteel Arcen, north of Venlo on the Maas. The sequoia went in between 1860 and 1870, which puts it within about fifteen years of the species arriving in Europe at all. Seed reached Britain in 1853 and the tree was an immediate sensation: enormous, foreign, from a part of California nobody had seen, and expensive. Owners of country places across Europe bought them the way they bought anything else that announced reach.\n\nThis is one of the earliest in the Netherlands, and it is now more than a century and a half into a lifespan that runs to three thousand years.\n\nThe bark is the reason to go rather than the height. It is thick, soft and fibrous, and you can push a fist into it. That is fire adaptation: in a Sierra Nevada forest the outer layer chars and insulates while the living tissue survives, which is how these trees outlast dozens of fires.\n\nThe castle gardens charge admission, so check before making the trip.",
+      "story": "The bark of this giant sequoia is thick and so soft that it gives under your fist. In California it protects the trees from forest fires. The outside chars and the living wood underneath survives.\n\nThe national tree register says it was planted between 1860 and 1870. Sequoia seed first reached Britain in 1853, so this is one of the early ones in the Netherlands. The species was new and expensive then, and owners of country estates bought it to show off. This one is 24 metres tall and 7.33 metres round, and the field it grows on, the Toernooiveld, is named after jousting.",
       "verified_sources": [
         "https://www.monumentalebomen.nl/",
         "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1689993&outFields=*&f=json",
         "https://www.kasteeltuinen.nl/nl/plan-uw-bezoek/openingstijden/"
       ],
-      "access": "Grounds of Kasteeltuinen Arcen, recorded as visitable in the national register. Paid entry (about 23.50 euro at the gate for adults per a discount site; check the garden's own price page). Open daily 10:00 to 18:00 from 28 March to 1 November 2026, closed 18 to 21 September.",
+      "access": "Grounds of Kasteeltuinen Arcen, recorded as visitable in the national register. Paid entry (about 23.50 euro at the gate for adults; check the garden's own price page). Open daily 10:00 to 18:00 from 28 March to 1 November 2026, closed 18 to 21 September.",
       "paid_entry": true,
       "transport": "About 12 km north of Venlo, at Arcen on the Lingsforterweg.",
       "photo": {
@@ -165,7 +165,7 @@
         "longitude": 6.12154,
         "neighbourhood": "Steyl"
       },
-      "story": "It stands directly beside a giant sequoia, and the pairing tells you what the monastery gardeners were doing.\n\nSteyl is a village on the Maas that became a centre of Catholic missionary orders from 1875, and the communities that settled here laid out grounds on a scale a village would never otherwise see. What they planted was not native. It was a collection: species from the Americas and Asia, arranged so that a walk through the park was also an argument about the size of the world.\n\nA catalpa and a sequoia side by side is that idea in two trees. One from the southeastern United States, one from the Sierra Nevada, planted within a decade or so of each other by people whose whole purpose was to send members abroad.\n\nThe catalpa is the more surprising of the two. It comes into leaf later than anything else, holds enormous heart-shaped leaves, then flowers in late June and early July in upright spikes of white bells marked yellow and purple in the throat. After that it hangs slender beans up to forty centimetres long, which stay on all winter.\n\nGo in the first week of July.",
+      "story": "Catholic missionary orders settled in Steyl from 1875 and filled their parks with trees from other continents. This southern catalpa, from the south-eastern United States, grows right next to a giant sequoia from California.\n\nThe national tree register says it was planted between 1890 and 1900. It comes into leaf very late. In late June and early July it has upright clusters of white flowers with yellow and purple in the throat, and after that bean-like pods up to 40 centimetres long that hang on all winter.",
       "verified_sources": [
         "https://www.monumentalebomen.nl/",
         "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1685576&outFields=*&f=json"
@@ -207,7 +207,7 @@
         "longitude": 6.12141,
         "neighbourhood": "Steyl"
       },
-      "story": "The second of the three sequoias at Steyl, and the one standing in the monastery park itself.\n\nBy the time this one was planted, between 1900 and 1910, the species had been in Europe for half a century and the novelty had worn off, which makes the choice more interesting rather than less. Somebody here wanted another one specifically, next to the catalpa, in a park that a religious community was still actively building.\n\nWhat a hundred and twenty years produces is a tree that has finished being a curiosity and started being infrastructure. A sequoia at this age is a fixed vertical in the landscape, visible from outside the grounds, and the sort of thing local people give directions by.\n\nIt is also, in the strictest sense, only just beginning. Giant sequoias run past three thousand years and the largest ones alive were already old when Rome was founded. This tree is at about four percent of that.\n\nThe cones are worth looking for on the ground. They are surprisingly small for the tree, about the size of a hen's egg, and they can stay closed and viable on the branch for twenty years, waiting for fire.",
+      "story": "A giant sequoia can live more than three thousand years, so this one has only just started. The national tree register says it was planted between 1900 and 1910, when the religious community here was still laying out its park. It is already 28 metres tall and 6.43 metres round.\n\nThe cones are only the size of a hen's egg. They can stay closed on the branch for twenty years, until a fire opens them. It is one of three giant sequoias in Steyl.",
       "verified_sources": [
         "https://www.monumentalebomen.nl/",
         "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1685577&outFields=*&f=json"
@@ -243,7 +243,7 @@
         "longitude": 6.11921,
         "neighbourhood": "Steyl"
       },
-      "story": "The street is named after the tree. That is rare enough to be the whole reason to come.\n\nStreets get named after landowners, saints, battles, queens and, in the twentieth century, after whatever the developer's theme was. Getting a street named after a species because a specimen of it is standing there requires the tree to have been the most notable thing on the site at the moment somebody had to fill in a form, and it means the tree was there first.\n\nSo the Sequoiahof at Steyl is a piece of evidence. Whoever laid out this housing worked around a giant sequoia planted between 1900 and 1910 by the religious communities that shaped this village, decided it was the defining feature, and wrote that down permanently.\n\nThat also makes it the least protected of the three sequoias here. The other two are in institutional grounds. This one is in front of a house, on a residential street, with everything that implies about roots under paving and branches near gutters.\n\nStand back on the far pavement to see the shape. Then go and push the bark, which is the same soft fibrous stuff as on the others and never stops being surprising.",
+      "story": "The street is called Sequoiahof because of this tree. The giant sequoia was here first and the houses were built around it. The national tree register says it was planted between 1900 and 1910, when religious orders were shaping the village of Steyl. It now grows in front of number 2, 27 metres tall and 4.87 metres round.",
       "verified_sources": [
         "https://www.monumentalebomen.nl/",
         "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1689219&outFields=*&f=json"
@@ -279,7 +279,7 @@
         "longitude": 6.16414,
         "neighbourhood": "Hagerhof"
       },
-      "story": "It is behind the animal paddock at a children's farm, which is the least dignified address of any tree on this page and probably the best one.\n\nThe Hagerhof was an estate before it was a kinderboerderij, and this oak is from that earlier life, planted somewhere between 1900 and 1910. Red oak was the standard choice for a country place at that date: American, fast, and reliably the reddest thing in the grounds for two weeks in late October, which native oaks never manage.\n\nThe leaves are the easy way to tell it apart. Big, with pointed lobes ending in tiny bristles, nothing like the small soft rounded lobes of a Dutch oak. The acorns are squat and broad in a shallow saucer, and they take two years to ripen rather than one.\n\nWhat makes this worth including is the traffic. Most of the trees on this site are visited by adults who came deliberately. This one has small children running past it all day, none of whom are there for the tree, some of whom will remember it anyway.\n\nLate October, when it turns.",
+      "story": "This red oak grows behind the animal paddock of a children's farm. Before that the Hagerhof was a country estate, and the oak dates from then. The national tree register says it was planted between 1900 and 1910.\n\nRed oaks come from North America and were popular on estates because they grow fast and turn red in late October, which Dutch oaks never do. The leaves have pointed lobes with tiny bristles, and the acorns take two years to ripen. This one is 25 metres tall and 4.27 metres round.",
       "verified_sources": [
         "https://www.monumentalebomen.nl/",
         "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1693997&outFields=*&f=json"

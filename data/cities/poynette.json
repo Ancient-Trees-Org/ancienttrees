@@ -47,7 +47,7 @@
         "name": "Wisconsin DNR Champion Tree Program, public-property champions layer (state public record)",
         "url": "https://services5.arcgis.com/Ul9AyFFeFTjf08DW/arcgis/rest/services/CT_Nomination_PUB_TREE_MAP_View/FeatureServer/0/query?where=OBJECTID%3D349&outFields=*&f=json"
       },
-      "access": "State (DNR) environmental education centre with a planted arboretum; visiting hours and any fee not confirmed this pass, check before going.",
+      "access": "State (DNR) environmental education centre with a planted arboretum. Check visiting hours and any fee before going.",
       "transport": "Rural, about 40 minutes by car north of Madison near Poynette; no public transport.",
       "location_precision": "approximate",
       "pin_source": "State register nomination point, objectid 349 (map_display 'Exact location'); one tree coordinate, not checked against imagery",
@@ -83,7 +83,7 @@
         "name": "Wisconsin DNR Champion Tree Program, public-property champions layer (state public record)",
         "url": "https://services5.arcgis.com/Ul9AyFFeFTjf08DW/arcgis/rest/services/CT_Nomination_PUB_TREE_MAP_View/FeatureServer/0/query?where=OBJECTID%3D2181&outFields=*&f=json"
       },
-      "access": "As pyn_001: DNR centre, hours and fee not confirmed.",
+      "access": "In the DNR environmental education centre. Check visiting hours and any fee before going.",
       "transport": "Rural, about 40 minutes by car north of Madison; no public transport.",
       "location_precision": "approximate",
       "pin_source": "State register nomination point, objectid 2181 (map_display 'Exact location'); one tree coordinate, not checked against imagery",
@@ -119,7 +119,7 @@
         "name": "Wisconsin DNR Champion Tree Program, public-property champions layer (state public record)",
         "url": "https://services5.arcgis.com/Ul9AyFFeFTjf08DW/arcgis/rest/services/CT_Nomination_PUB_TREE_MAP_View/FeatureServer/0/query?where=OBJECTID%3D2486&outFields=*&f=json"
       },
-      "access": "As pyn_001: DNR centre, hours and fee not confirmed.",
+      "access": "In the DNR environmental education centre. Check visiting hours and any fee before going.",
       "transport": "Rural, about 40 minutes by car north of Madison; no public transport.",
       "location_precision": "approximate",
       "pin_source": "State register nomination point, objectid 2486 (map_display 'Exact location'); one tree coordinate, not checked against imagery",

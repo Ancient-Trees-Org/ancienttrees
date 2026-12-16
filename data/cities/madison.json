@@ -61,7 +61,7 @@
         "url": "https://services5.arcgis.com/Ul9AyFFeFTjf08DW/arcgis/rest/services/CT_Nomination_PUB_TREE_MAP_View/FeatureServer/0/query?where=OBJECTID%3D82&outFields=*&f=json"
       },
       "access": "Free. Arboretum grounds open 4 a.m. to 10 p.m.; Visitor Center 9:30-4 weekdays, 12:30-4 weekends (arboretum.wisc.edu/visit).",
-      "transport": "Free parking at the Visitor Center lots; no bus stop verified this pass.",
+      "transport": "Free parking at the Visitor Center lots.",
       "location_precision": "approximate",
       "pin_source": "State register nomination point, objectid 82 (map_display 'Exact location'); one tree coordinate, not checked against imagery",
       "curation_status": "ai_generated",
@@ -130,7 +130,7 @@
         "url": "https://services5.arcgis.com/Ul9AyFFeFTjf08DW/arcgis/rest/services/CT_Nomination_PUB_TREE_MAP_View/FeatureServer/0/query?where=OBJECTID%3D142&outFields=*&f=json"
       },
       "access": "Free. Arboretum grounds open 4 a.m. to 10 p.m. (arboretum.wisc.edu/visit); walk in from the Visitor Center.",
-      "transport": "Free parking at the Arboretum Visitor Center; no bus stop verified this pass.",
+      "transport": "Free parking at the Arboretum Visitor Center.",
       "location_precision": "approximate",
       "pin_source": "State register nomination point, objectid 142 (map_display 'Exact location'); one tree coordinate, not checked against imagery",
       "curation_status": "ai_generated",
@@ -171,7 +171,7 @@
         "url": "https://services5.arcgis.com/Ul9AyFFeFTjf08DW/arcgis/rest/services/CT_Nomination_PUB_TREE_MAP_View/FeatureServer/0/query?where=OBJECTID%3D2759&outFields=*&f=json"
       },
       "access": "Free, open public memorial park on the UW campus (the register note says SW tree of three in the centre of the park). Not the stadium.",
-      "transport": "Campus area, many Madison Metro routes serve Regent St and Randall Ave; nearest stop not verified.",
+      "transport": "Campus area. Many Madison Metro routes serve Regent St and Randall Ave.",
       "best_time": {
         "months": [
           10
@@ -220,7 +220,7 @@
         "url": "https://services5.arcgis.com/Ul9AyFFeFTjf08DW/arcgis/rest/services/CT_Nomination_PUB_TREE_MAP_View/FeatureServer/0/query?where=OBJECTID%3D2767&outFields=*&f=json"
       },
       "access": "Free public garden on campus, open dawn to dusk every day (Allen Centennial Garden site; Travel Wisconsin lists free admission).",
-      "transport": "Campus area, Madison Metro serves Observatory Dr and Babcock Dr area; stop not verified.",
+      "transport": "Campus area. Madison Metro serves the Observatory Dr and Babcock Dr area.",
       "location_precision": "approximate",
       "pin_source": "State register nomination point, objectid 2767 (map_display 'Exact location'); one tree coordinate, not checked against imagery",
       "curation_status": "flagged",
@@ -260,7 +260,7 @@
         "url": "https://services5.arcgis.com/Ul9AyFFeFTjf08DW/arcgis/rest/services/CT_Nomination_PUB_TREE_MAP_View/FeatureServer/0/query?where=OBJECTID%3D3021&outFields=*&f=json"
       },
       "access": "View only from the public street; it stands on the city terrace in front of a private house. Do not enter the property.",
-      "transport": "Madison Metro serves the Vilas and Monroe Street area; stop not verified. Street parking.",
+      "transport": "Madison Metro serves the Vilas and Monroe Street area. Street parking.",
       "photo": {
         "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/352213109/original.jpg",
         "license": "CC BY 4.0",

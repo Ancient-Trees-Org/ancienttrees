@@ -6,7 +6,7 @@
   "intro": "Tokyo has burned to the ground more times than almost any capital on Earth: the 1657 Meireki fire, the 1868 Battle of Ueno, the 1923 earthquake, and the March 1945 firebombing each erased whole districts overnight. The city's oldest trees survived by an accident of biology as much as luck. Ginkgo bark and wood hold unusual moisture and resist igniting, which is one reason ten of these are ginkgos, scarred but alive on temple and shrine ground. The oldest dates from the Kamakura period. The newest is a hundred-year-old avenue everyone has already seen in photographs.",
   "meta_description": "Tokyo's oldest trees survived the fires that leveled the city around them. Start with the 750-year-old ginkgo at Zenpukuji, Tokyo's oldest living thing.",
   "question_answer": "The oldest tree in Tokyo is the ginkgo at Zenpukuji temple in Motoazabu, estimated at around 750 years old and a National Natural Monument since 1926. Nicknamed the Upside-Down Ginkgo for its hanging aerial roots, it stands a seven minute walk from Azabu-Juban Station.",
-  "question_meta": "Zenpukuji's 750-year-old ginkgo, the Upside-Down Ginkgo, is Tokyo's oldest tree. Its legend, exact location, and twenty-three more remarkable trees nearby.",
+  "question_meta": "Zenpukuji's 750-year-old ginkgo, the Upside-Down Ginkgo, is Tokyo's oldest tree. Its legend, exact location, and twenty-two more remarkable trees nearby.",
   "question_context": "Tokyo's claim to its oldest tree comes with more competition than most capitals. Sensoji temple in Asakusa has its own scarred ginkgo, tied by legend to the 12th century shogun Minamoto no Yoritomo and commonly cited at around 800 years old, older than Zenpukuji's tree. But that age rests entirely on oral tradition, and the tree lost its official Natural Monument status after 1945 fire damage. Zenpukuji's ginkgo carries an active national designation dating to 1926 and a growth-ring estimate that supports roughly 750 years, which is why guidebooks and Minato City's own tourism office call it Tokyo's oldest living tree while treating Sensoji's as a close, less formally verified second. Both trees share something else: they survived the same March 1945 firebombing raids that destroyed the buildings around them, because ginkgo wood resists catching fire in a way most other trees do not. Zenpukuji's tree also carries a legend of its own, said to have grown from a walking staff planted by the monk Shinran in 1229. Getting there: Azabu-Juban Station on the Namboku or Oedo line, then a seven minute walk.",
   "faq": [
     {
@@ -627,7 +627,7 @@
       "transport": "JR Sobu Line to Koiwa Station, then a bus toward Kasai/Mizue to the Edogawa Hospital Mae stop, then about a 200 metre walk",
       "location_precision": "confirmed",
       "curation_status": "ai_generated",
-      "story": "Eight metres tall, and it takes eighty-two wooden props to hold it up. The Yogo Pine at Zenyoji in Edogawa grows sideways rather than upward: the limbs split about two metres off the ground and reach roughly twenty-eight metres east to west and thirty-one north to south, covering over eight hundred square metres. It is reputed to spread wider than any other pine in Japan.\n\nIt became a National Natural Monument in September 2011, the country's top tier of protection, though Tokyo had already designated it back in 1926. It is older than the temple standing behind it. Zenyoji is traditionally dated to about 1500; the pine is said to be over six hundred years old, and a temple manuscript of 1745 already describes an old pine on the site. Nobody knows who named it. Yogo means a deity appearing briefly in worldly form.\n\nThe best story about it is an argument. For decades it contested the title of Japan's finest pine with the Okano Matsu in Kagawa, and in 1980, after a row broke out at the temple, a sumo chief referee was asked to settle the matter. He ruled the two joint yokozuna. The plaque recording that verdict still hangs under the branches. The Kagawa tree died in 1993.\n\nThis one nearly went too. A pond filled in nearby choked its roots from the 1970s on, and a ten-year soil and drainage rescue finished in July 2011, weeks before the national listing.",
+      "story": "For years this pine and the Okano Matsu in Kagawa were rivals for the title of Japan's finest pine. In 1980, after a row at the temple, a sumo chief referee was asked to decide. He made them both yokozuna, joint grand champions, and the plaque with his verdict hangs under the branches. The other tree died in 1993.\n\nThis one is a Japanese black pine only eight metres tall, but its branches reach about 28 metres one way and 31 the other, on eighty-two wooden props. It is said to be over 600 years old, older than the temple. A temple manuscript of 1745 already mentions an old pine here. Yogo means a deity that appears for a moment in worldly form.",
       "photo": {
         "url": null,
         "license": null,
@@ -683,38 +683,6 @@
       "how_to_recognise": "You can recognise it by its trunk, forking into two limbs less than two metres off the ground with a root spread of 13.5 metres. It stands in the Konpira-do precinct of Myogyoji Temple, Saitama."
     },
     {
-      "id": "tok_016",
-      "name": "The Yōgō Pine of Zenyoji",
-      "species": "Japanese Black Pine (Pinus thunbergii)",
-      "age_estimate": "over 600 years",
-      "age_min": 600,
-      "age_max": 700,
-      "girth_cm": 450,
-      "location": {
-        "address": "2-24-2 Higashi-Koiwa, Edogawa-ku, Tokyo (Zenyoji Temple grounds)",
-        "latitude": 35.72753,
-        "longitude": 139.89356,
-        "neighbourhood": "Higashi-Koiwa, Edogawa Ward"
-      },
-      "verified_sources": [
-        "https://kunishitei.bunka.go.jp/heritage/detail/401/00003727",
-        "https://www.city.edogawa.tokyo.jp/e004/kuseijoho/kohokocho/promotion/bunka/zenyoji_yogo_matsu.html",
-        "https://ja.wikipedia.org/wiki/%E5%BD%B1%E5%90%91%E3%81%AE%E3%83%9E%E3%83%84"
-      ],
-      "access": "Free. Stands on the grounds of Zenyoji Temple, open to visitors in daylight hours; no parking on site.",
-      "transport": "JR Sobu Line to Koiwa Station, then a Keisei bus toward Mizue/Kasai to the \"Edogawa Byoin-mae\" stop (4 stops), then about a 3-minute walk. Well within Tokyo.",
-      "location_precision": "confirmed",
-      "curation_status": "flagged",
-      "story": "For eleven years, from the 1970s to 1980, nobody in Japan could agree which pine had the bigger crown. This one, at Zenyoji Temple in Edogawa Ward, stands only about eight metres tall, but its branches spread over 800 square metres, the widest known canopy of any pine in the country. Its rival grew four hundred kilometres away in Shido, Kagawa, and the argument over whose spread was wider made national news until a sumo chief referee was brought in to settle it. In 1980 he ruled both trees joint champions, yokozuna, and a plaque naming them co-champions still stands under this one. The rival tree in Kagawa died in 1993.\n\nThis tree nearly went the same way. A pond beside it was filled in, the roots suffocated, and by 2001 the pine was visibly dying. The city and the temple spent a decade rebuilding the soil and drainage around it before declaring the recovery finished in July 2011. Two months later the national government upgraded its status from a Tokyo-metropolitan monument, held since 1926, to a National Natural Monument. It is thought to be over six hundred years old, older than the temple grounds it stands in, and its vast low canopy is held up today by eighty-two props, visible proof of how much weight the branches have never had to carry themselves.\n\nNobody has narrowed the age past \"600 years or more\": no source offers a tighter figure, so none is invented here.",
-      "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
-      },
-      "how_to_recognise": "You can recognise it by the props, eighty-two of them holding up a canopy spreading over 800 square metres from a tree only about eight metres tall. It stands in the grounds of Zenyoji temple in Higashi-Koiwa."
-    },
-    {
       "id": "tok_017",
       "name": "The Senbon Ginkgo of Katsushika Hachimangu",
       "species": "Ginkgo (Ginkgo biloba)",
@@ -736,10 +704,10 @@
         "https://kunishitei.bunka.go.jp/heritage/detail/401/641"
       ],
       "access": "Free. Stands in the grounds of Katsushika Hachimangu shrine, open to the public in daylight hours.",
-      "transport": "Not in Tokyo proper: it stands in Ichikawa City, Chiba, just across the Edogawa river. Motoyawata Station (JR Sobu Line or Toei Shinjuku Line), then a 5-10 minute walk. Only 6 minutes and one stop by JR Sobu Line, no transfer, from Tokyo's Koiwa Station, where the site's Yogo no Matsu pine (tok_014/tok_016) already stands about 3.4km away, well inside the same day-trip corridor.",
+      "transport": "Not in Tokyo proper: it stands in Ichikawa City, Chiba, just across the Edogawa river. Motoyawata Station (JR Sobu Line or Toei Shinjuku Line), then a 5-10 minute walk. Only 6 minutes and one stop by JR Sobu Line, no transfer, from Tokyo's Koiwa Station. The Yogo no Matsu pine near Koiwa is about 3.4 km away.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "Lightning split this ginkgo about six metres up, and the tree answered by pushing a crowd of new trunks out of its own base. Enough of them that the shrine calls it Senbon Icho, the thousand-trunk ginkgo, and enough that it is now fatter at chest height than at the ground: 10.8 metres round against 10.2 at the roots. It stands 22 metres tall. Katsushika Hachimangu, whose sacred tree it is, was founded in the Heian period, and both the shrine and the city of Ichikawa put the ginkgo at about 1,200 years, a round traditional figure rather than a planting date anyone wrote down. Japan made it a National Natural Monument on 20 February 1931, the first such designation anywhere in what is now Ichikawa.\n\nA white snake is said to live in the tree, and seeing it is supposed to bring happiness and long life. Mothers once scraped a breast-shaped swelling on the trunk hoping for milk, a habit the monument status put a stop to.\n\nIt is not, strictly, a Tokyo tree. The shrine stands in Ichikawa, Chiba, across the Edogawa river, six minutes and one stop down the Sobu Line from Koiwa and a short walk from Motoyawata station. Go in late November, when the shrine lights it up and the whole many-trunked thing turns gold.",
+      "story": "Lightning split this ginkgo about six metres up, and it grew a crowd of new trunks from its base. The shrine calls it Senbon Icho, the thousand-trunk ginkgo. It is now thicker at chest height than at the ground, 10.8 metres round against 10.2.\n\nA white snake is said to live in it, and whoever sees it will be happy and live long. Mothers used to scrape a breast-shaped swelling on the trunk in the hope of milk, until the tree became a National Natural Monument in 1931 and that had to stop.\n\nThe shrine and the city of Ichikawa both say it is about 1,200 years old, by tradition. In late November the leaves turn gold and the shrine lights it up.",
       "best_time": {
         "months": [
           11
@@ -819,7 +787,7 @@
       "transport": "3 min walk from Oji Station (JR Keihin-Tohoku line / Tokyo Metro Namboku line, north exit)",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "The air raids of 1945 took the shrine, its halls and its other old trees. The ginkgo is what is left. Oji Shrine burned on one of the nights Tokyo burned, and the large camphor that once stood here went with the buildings; this tree came through and is now the biggest living thing on the grounds at 24 metres. The Toshima clan founded the shrine in the Genko era, between 1321 and 1324, and by the shrine's own account the ginkgo went in around the time of the founding, which is where the figure of roughly 600 years comes from. That is the shrine's claim about this particular tree rather than a ring count, so read it as tradition. Tokyo made it a designated Natural Monument in 1939; the registers say March and one local account says May, which is the sort of disagreement nobody is going to settle now. Its girth is the livelier argument. The trunk measures 5.2 metres round today, while a 1924 account of the same tree records 6.36 metres, and we cannot tell which way the difference runs: dieback, a different measuring height, or a number copied wrong somewhere. Both figures stand here until somebody with a tape settles it. The shrine is one of the Tokyo Ten pilgrimage circuit, three minutes from the station.",
+      "story": "In 1945 the air raids burned down Oji Shrine, its halls and its other old trees, a large camphor among them. This ginkgo survived and is now the biggest tree here, 24 metres tall.\n\nThe Toshima clan founded the shrine between 1321 and 1324. By the shrine's own account the ginkgo was planted around that time, and its age is given as roughly 600 years. It is 5.2 metres round today, while a record from 1924 says 6.36. It has been a Natural Monument since 1939.",
       "how_to_recognise": "You can recognise it by being the one big old tree left in the precinct, 24 metres tall and a little over five metres round, where the shrine's other veterans burned in 1945.",
       "best_time": {
         "months": [
@@ -856,10 +824,10 @@
         "https://setagayadigitalmuseum.jp/collection/21723/detail/"
       ],
       "access": "Free, temple grounds open daily",
-      "transport": "Noge area, Setagaya; nearest station is a bus or ~15-20 min walk from Kaminoge Station (Tokyu Oimachi line) -- worth tightening in a later pass",
+      "transport": "In Noge, Setagaya. From Kaminoge Station (Tokyu Oimachi Line) it is a bus ride or a 15 to 20 minute walk.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "The temple arrived second. When Zenyo-ji moved to this ground from the village of Fukazawa in the Keian era, between 1648 and 1651, the account of the move describes the kaya as already a large tree. Fukazawa and Noge were farming country then; what grew up around the tree afterwards is Setagaya. Sources put its age at 700 or 800 years and nobody has narrowed it further, so neither will we. It is a nutmeg-yew, 22.6 metres tall and 5.3 metres round, and a female tree: the species carries its sexes on separate plants. What people actually remark on is the shape. Its lower branches trail down the way a willow's do, which is odd enough in a nutmeg-yew that every account of this one mentions it, and it gives a slow dark conifer a surprising amount of movement. Tokyo designated it a Natural Monument in 1964. It is a quiet stop rather than a famous one: a temple yard in a residential corner of Setagaya, no ticket, no crowd, and a tree that was already worth remarking on when the buildings beside it were new.",
+      "story": "This tree was here before the temple. When Zenyo-ji moved here from the village of Fukazawa, between 1648 and 1651, the account of the move already called it a large tree. All of this was farmland then.\n\nIt is a kaya, a Japanese nutmeg-yew, said to be 700 or 800 years old. It is a female tree, 22.6 metres tall and 5.3 metres round. The lower branches hang down like a willow's, and that is unusual for a kaya. Tokyo made it a Natural Monument in 1964.",
       "how_to_recognise": "You can recognise it by the lower branches, trailing down like a willow's, unusual enough in a nutmeg-yew that every account of the tree mentions them. It stands in the temple yard, 22.6 metres tall.",
       "photo": {
         "url": null,

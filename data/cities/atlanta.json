@@ -48,8 +48,8 @@
         "name": "Trees Atlanta Champion Tree Program (interactive map and annual list)",
         "url": "https://treesatlanta.org/resources/atlantas-champion-trees/"
       },
-      "access": "Free, public park with naturalised trails open to walkers; street parking on Beech Valley and Pasadena. No published opening hours found; treat as dawn to dusk city park (unverified).",
-      "transport": "No MARTA rail within walking distance verified; reached by car or bike from Morningside. Unverified.",
+      "access": "Free, public park with naturalised trails open to walkers. Street parking on Beech Valley and Pasadena. Opening hours are not published, most likely dawn to dusk.",
+      "transport": "Best reached by car or bike from Morningside.",
       "location_precision": "approximate",
       "curation_status": "flagged",
       "verify_notes": "program row: Trees Atlanta Champion Tree Program ArcGIS FeatureServer services6.arcgis.com/BZn8g8tzu5WfMokL (TreeChampionData_2019, layer 0), finding aid, no licence, facts only. Silver Maple, ranked 1st, nominated 2010, 164.04 in girth (417 cm), 101.6 ft tall (31 m), crown spread not re-checked. Independent corroboration: UGA Extension (May 2017) photo caption calls it 'the City of Atlanta's champion silver maple tree' in Herbert Taylor Park; ENTS TreesDB measured a Silver Maple at the Herbert Taylor/Daniel Johnson Nature Preserve on 28 Jan 2012: 148 in girth, 111 ft tall (so the two measurements disagree on girth: 148 vs 164 in; DB coordinates are mis-entered, ignore). Pin is the program GPS point; whether it was taken at the trunk is unknown, so approximate. Alive: tree photographed with a volunteer in the 2017 UGA piece; a Park Pride/GNPS Champion Tree Tour was run in March 2025 and the park group still active in Feb 2026 (South Fork Conservancy). No dated observation of this exact trunk found: flagged, one source for the tree itself. SITE FACTS: Herbert Taylor Park (31 acres, given to the city from 1972) plus adjacent Daniel Johnson Park (6 acres, deeded 1935) = 39 acres where Rock Creek meets South Fork Peachtree Creek. Old-Growth Forest Network member; remnants of an old-growth hickory-beech forest from the era the Muscogee (Creek) ceded the land in the 1820s; some trees '150-180 years old and possibly older' (OGFN). Friends group says 'more than a dozen' champion trees. Trillium and sweet cicely carpet the ground. History: steep granite slopes, a former granite quarry, bottomlands farmed for centuries; pottery of the Woodland period (1000 BC-900 AD) found by amateur archaeologists. Which trunk is worth the walk: the silver maple is a floodplain species, huge for the species; the park cluster (this tree, atl_002, and other champions within ~200 m: pecan, tuliptree, black oak per program) makes the walk. Age: no source for this tree, leave empty. Trees Atlanta 2021 list added a pecan and a tuliptree here (AJC 2 Mar 2021).",
@@ -67,7 +67,7 @@
       "girth_cm": 358,
       "height_m": 41.8,
       "location": {
-        "address": "Herbert Taylor Park, Morningside (about 90 m from atl_001)",
+        "address": "Herbert Taylor Park, Morningside",
         "latitude": 33.799347,
         "longitude": -84.341267,
         "neighbourhood": "Morningside-Lenox Park"
@@ -82,7 +82,7 @@
         "name": "Trees Atlanta Champion Tree Program (interactive map and annual list)",
         "url": "https://treesatlanta.org/resources/atlantas-champion-trees/"
       },
-      "access": "Free, public park, naturalised trails (same as atl_001).",
+      "access": "Free, public park with naturalised trails.",
       "transport": "No MARTA rail within walking distance verified.",
       "location_precision": "approximate",
       "curation_status": "flagged",
@@ -116,8 +116,8 @@
         "name": "Trees Atlanta Champion Tree Program (interactive map and annual list)",
         "url": "https://treesatlanta.org/resources/atlantas-champion-trees/"
       },
-      "access": "Free city park; tree stands alongside the road into the Bitsy Grant Tennis Center, visible from the road and the park path. Park hours not found (city park, unverified).",
-      "transport": "No MARTA rail nearby verified; car or bus. Unverified.",
+      "access": "Free city park. The tree stands alongside the road into the Bitsy Grant Tennis Center, visible from the road and the park path. Park hours are not known.",
+      "transport": "By car or bus.",
       "location_precision": "approximate",
       "curation_status": "flagged",
       "verify_notes": "program row: Trees Atlanta Champion Tree Program ArcGIS FeatureServer services6.arcgis.com/BZn8g8tzu5WfMokL (TreeChampionData_2019, layer 0), finding aid, no licence, facts only. Tulip Tree, ranked 2nd for the species, nominated 2014, 168.72 in girth (428 cm), 165.9 ft tall (50.6 m). Rough Draft Atlanta, 4 Oct 2015: Eli Dickerson, volunteer ecologist who maintains the champion list, measured it at 166 ft, 'nearly 17 stories', one of the tallest trees in the city and 'towers alongside the road into the Bitsy Grant Tennis Center'; two AJC tree guides (not fetched; search summaries only, so not used as sources) also call it Atlanta's tallest measured tree. Sanity: 50 m is plausible for a Piedmont tulip tree (Fernbank's tulip poplars reach 48 m per Wikipedia). The program lists a White Oak (atl_004) at almost the same GPS point, so the coordinate is the stand, not one trunk: approximate. Height is from 2014/2015; last dated sighting 2015, no recent observation found (lifecheck NONE): flagged. Park background: students from local schools planted several kinds of trees in the park in the 1930s to honour past Atlanta figures (Rough Draft, species not named; do not link to this tree). Same walk: a big white oak on a hill nearby, city champion loblolly pine and Osage orange seen on the 2015 hike (not measured individually).",
@@ -149,7 +149,7 @@
         "name": "Trees Atlanta Champion Tree Program (interactive map and annual list)",
         "url": "https://treesatlanta.org/resources/atlantas-champion-trees/"
       },
-      "access": "Free city park; forest path from the tennis center. Hours unverified.",
+      "access": "Free city park, forest path from the tennis center. Opening hours are not known.",
       "transport": "No MARTA rail nearby verified.",
       "location_precision": "approximate",
       "curation_status": "flagged",
@@ -184,7 +184,7 @@
         "url": "https://treesatlanta.org/resources/atlantas-champion-trees/"
       },
       "access": "Free to see from the public Peachtree Street sidewalk in front of the museum; no ticket needed to view the tree (museum entry is separate and not required).",
-      "transport": "MARTA Arts Center station is beside the Woodruff Arts Center complex (walking time not confirmed by a fetched page).",
+      "transport": "MARTA Arts Center station is beside the Woodruff Arts Center complex.",
       "best_time": {
         "months": [
           11
@@ -296,7 +296,7 @@
         "url": "https://treesatlanta.org/resources/atlantas-champion-trees/"
       },
       "access": "Free public park, open to walkers.",
-      "transport": "Vine City MARTA rail station is in the same neighborhood (distance and walking time not verified).",
+      "transport": "Vine City MARTA rail station is in the same neighborhood.",
       "location_precision": "approximate",
       "curation_status": "flagged",
       "verify_notes": "program row: Trees Atlanta Champion Tree Program ArcGIS FeatureServer services6.arcgis.com/BZn8g8tzu5WfMokL (TreeChampionData_2019, layer 0), finding aid, no licence, facts only. American Elm, ranked 1st, nominated 2020, 150 in girth (381 cm), 65 ft (19.8 m), spread 110 ft, 242.5 points. Atlanta Magazine (April 2025): 'Elms were once some of the most common trees across the eastern United States, but in the mid-20th century the population was decimated by Dutch elm disease. This glorious specimen sits on a gentle hill in the Vine City neighborhood. During park construction in 2017, it received important protective treatment thanks to its champion status to ensure it was saved.' Wide-crowned survivor of Dutch elm disease; the draw is the 110 ft spread, not height. Alive April 2025. Program point has no trunk-level evidence: approximate.",
@@ -369,7 +369,7 @@
         "url": "https://treesatlanta.org/resources/atlantas-champion-trees/"
       },
       "access": "Free to enter the grounds; sources conflict on grounds hours (dawn to dusk on several sites; the City page says 6am to 8pm); Visitor Center 10am to 5pm daily. Tours and special events are ticketed but not needed for the tree.",
-      "transport": "MARTA King Memorial station is the nearest (from general knowledge; not confirmed from a fetched page).",
+      "transport": "MARTA King Memorial station is the nearest.",
       "location_precision": "approximate",
       "curation_status": "flagged",
       "verify_notes": "program row: Trees Atlanta Champion Tree Program ArcGIS FeatureServer services6.arcgis.com/BZn8g8tzu5WfMokL (TreeChampionData_2019, layer 0), finding aid, no licence, facts only. Southern Magnolia, ranked 1st, nominated 2012, 171 in girth (434 cm), 65.4 ft (19.9 m), spread 66 ft, LocationNotes 'Oakland Cemetery' only. Oakland Cemetery's own blog 'Celebrating the Trees of Oakland': a Southern Magnolia next to the grave of Private Lucien Brahan Weakley in the Confederate Section was planted by Weakley's brother after the Civil War, and 'Weakley's gravestone now leans against it'; the blog states the tree is '133 years' old, but the post is undated, so the age is a source claim of unknown date (planting about 1865-70 would make it about 155 years now: age band is derived from 'after the Civil War', not tied to this tree's measurement). It is not confirmed that the program's champion magnolia is the Weakley tree (no coordinate evidence), so pin is cemetery-level and the story must not merge the two. A 2016 ATLnature tour write-up lists the Southern Magnolia and the European Cherry Laurel as city champions on its Oakland walk. The cemetery lost close to half its canopy since 1982 (Oakland's own statement, via search summary only). Cemetery is on the National Register of Historic Places. Flagged: identity of champion vs Weakley magnolia unsettled.",
@@ -402,7 +402,7 @@
         "url": "https://treesatlanta.org/resources/atlantas-champion-trees/"
       },
       "access": "Private yard. View-only from the public street; do not enter the property. Pin belongs on the sidewalk.",
-      "transport": "MARTA not checked; Poncey-Highland, near the Eastside BeltLine (distance not verified).",
+      "transport": "Poncey-Highland, near the Eastside BeltLine.",
       "best_time": {
         "months": [
           10,

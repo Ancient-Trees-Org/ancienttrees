@@ -286,7 +286,7 @@
         "https://moruslondinium.org/research/2023-autumn-2",
         "https://www.balliol.ox.ac.uk/visit-balliol/visitor-information"
       ],
-      "access": "Paid entry to Balliol College, 10am to 5pm or dusk, adults 6 GBP, concessions 3 GBP (college visitor page, fetched 2026-11-03); closed at times for college events, telephone 01865 277777 on the day; groups limited in term time.",
+      "access": "Paid entry to Balliol College, 10am to 5pm or dusk. Adults 6 GBP, concessions 3 GBP. The college is closed at times for events, so telephone 01865 277777 on the day. Groups are limited in term time.",
       "transport": "City centre, Broad Street; about 10 minutes' walk from Oxford railway station, 5 minutes from Carfax bus stops.",
       "location_precision": "approximate",
       "location_site": {
@@ -349,7 +349,7 @@
       },
       "verify_notes": "Owner source, fetched 2026-11-04 (parks.ox.ac.uk/trees-of-the-parks, section West Walk): 'Japanese Pagoda Tree (14302) Styphnolobium japonicum ... native to China. This tree was planted in 1888 making it one of the oldest specimens in the Parks. In 1936 its girth was recorded as 6ft 6ins (1.98m), and in 2025 we measured it at 11ft 2ins (3.43m). It produces creamy yellow flowers in July which are the source of the transparent pigment Imperial Yellow.' Owner of the ground plus a 2025 measurement (life check). One source, flagged as single-source. Pin is the lead's Parks point (51.76, -1.252), NOT the tree: the Arboretum Explorer (universityofoxford.ezyportal.com/Trees) is a JS app with no readable endpoint, Overpass timed out twice. Access and transport copied from live oxf_005 (same park). Write pass 2026-11-04.",
       "story": "The flowers of this Japanese pagoda tree are the source of a pigment called Imperial Yellow. It flowers in July, creamy yellow. The species comes from China, despite its name.\n\nThe University Parks have it in their records as planted in 1888. In 1936 the trunk was measured at six feet six inches round, and in 2025 at eleven feet two, or 3.43 metres.",
-      "how_to_recognise": "You can recognise it as the Japanese pagoda tree on West Walk, 3.43 metres round, number 14302 on the Parks' own tree list. It stands in University Parks; our pin marks the park, not the trunk.",
+      "how_to_recognise": "You can recognise it as the Japanese pagoda tree on West Walk, 3.43 metres round, number 14302 on the Parks' own tree list. It stands in University Parks.",
       "best_time": {
         "months": [
           7

@@ -152,7 +152,7 @@
         "longitude": -6.272239,
         "neighbourhood": "Glasnevin"
       },
-      "story": "A double row of yews in Ireland's national botanic garden may predate the garden itself by roughly sixty years. Thomas Tickell, a minor poet and friend of the essayist Joseph Addison, lived on this land from 1736 until his death in 1740, and is said to have planted this avenue in Addison's memory. The Dublin Society did not acquire the site to found the gardens until 1795, more than fifty years after Tickell died, a gap none of the surviving accounts explain, so treat the 1730s planting date as informed tradition rather than settled fact. What survives is real regardless of who is right: a dark, formal walk of clipped yew running through a garden otherwise built for scientific display rather than sentiment, doing exactly what a memorial avenue is supposed to do, nearly three centuries on. Whether Joseph Addison ever actually visited Glasnevin is a question the garden's own historians admit they cannot answer, but his name has outlasted the argument regardless. The National Botanic Gardens are free to enter and open every day of the year except Christmas Day.",
+      "story": "This double row of yews may be about 60 years older than the garden around it. The poet Thomas Tickell lived here from 1736 until he died in 1740. By tradition he planted the walk in memory of his friend, the essayist Joseph Addison. The Dublin Society only bought the land for a botanic garden in 1795, and none of the accounts explain the years in between.\n\nIf the tradition is right, the yews are about 280 years old. The garden's own historians say they do not know whether Addison ever came to Glasnevin.",
       "best_time": {
         "months": [
           9,
@@ -442,7 +442,7 @@
         "longitude": -6.27295,
         "neighbourhood": "Glasnevin"
       },
-      "story": "The Atlas Mountains cedar growing in Glasnevin is safer here than at home. Cedrus atlantica is native to a narrow band of mountains in Morocco and Algeria, and the IUCN now lists the species as Endangered in the wild, squeezed by drought, logging and a warming climate its native range cannot easily outrun. This specimen in the National Botanic Gardens has none of those problems, recorded by the Tree Council of Ireland's 2009 heritage survey among the garden's Exceptional Specimen Trees, likely somewhere between 120 and 165 years old by now. No second source describes this individual tree, so treat the age as a register estimate rather than a measured fact, honest as far as it goes. What the survey does record is form: a maiden tree, grown straight from seed rather than grafted, its blue green needles held in dense, upswept clusters along near-horizontal branches, the shape that made this species and its blue foliage varieties a favourite of formal Victorian planting schemes across Europe. Somewhere on a mountainside a few thousand kilometres south, its wild relatives are losing ground season by season. This one, planted decades before anyone worried about that, just keeps growing. It stands close to the Botanic Gardens' yew avenue, Addison's Walk, on the same afternoon's walk.",
+      "story": "In the wild the Atlas cedar is now an endangered species. It comes from the mountains of Morocco and Algeria, where drought, logging and a warmer climate are pushing it back.\n\nThis one was grown from seed, not grafted. In 2009 the Tree Council of Ireland listed it as one of the garden's exceptional trees and estimated it at 100 to 150 years old. Victorian gardeners across Europe liked the species for its blue-green needles and level branches.",
       "verified_sources": [
         "GBIF/National Biodiversity Data Centre, Heritage Trees of Ireland dataset (Aubrey Fennell field survey for the Tree Council of Ireland, CC BY 4.0), record_key 107, https://maps.biodiversityireland.ie/Dataset/27"
       ],
@@ -467,16 +467,16 @@
       "id": "dub_013",
       "name": "The Glasnevin Dawn Redwood",
       "species": "Dawn Redwood (Metasequoia glyptostroboides)",
-      "age_estimate": "roughly 65-115 years",
+      "age_estimate": "roughly 65 to 78 years",
       "age_min": 67,
-      "age_max": 117,
+      "age_max": 78,
       "location": {
         "address": "National Botanic Gardens, Botanic Road, Glasnevin, Dublin 9, D09 VY63",
         "latitude": 53.37401,
         "longitude": -6.27276,
         "neighbourhood": "Glasnevin"
       },
-      "story": "Until 1941, botanists knew the dawn redwood only from fossils, certain a conifer that shed its needles every winter had gone extinct millions of years earlier. Then living trees turned up in a valley in Sichuan, China, and seed from the first Western collecting expeditions went out to major botanic gardens worldwide by the late 1940s, ending the species' presumed extinction in real time rather than in a museum case. Glasnevin's specimen sits in that plausible window: the Tree Council of Ireland's 2009 heritage survey puts it at 50 to 100 years old then, which works out to roughly 65 to 115 now, consistent with descent from that original wave of seed, though no source confirms this exact tree's planting date or lineage. Metasequoia glyptostroboides is deciduous, unlike almost every other conifer, its feathery needles turning a rusty bronze each autumn before dropping, a habit that startles visitors expecting a fir or a pine to stay green all winter. It is a single-source find, register only, an honest gap rather than a padded one. Find it in the National Botanic Gardens, a short walk from Addison's Walk's yew avenue and this cluster's other exceptional specimens, one of the closest things botany has to a resurrection story growing quietly in a Dublin garden bed.",
+      "story": "Until the 1940s botanists knew the dawn redwood only from fossils and thought it had died out millions of years ago. Then living trees were found in a valley in Sichuan, China. By the late 1940s seed was on its way to botanic gardens around the world.\n\nThis one may have come from that seed, but there is no record of when it was planted. In 2009 the Tree Council of Ireland put it at 50 to 100 years old. The lower end fits the story of the seed better. It is a conifer that loses its needles every autumn, after they turn bronze.",
       "verified_sources": [
         "GBIF/National Biodiversity Data Centre, Heritage Trees of Ireland dataset (Aubrey Fennell field survey for the Tree Council of Ireland, CC BY 4.0), record_key 356, https://maps.biodiversityireland.ie/Dataset/27"
       ],
@@ -510,7 +510,7 @@
         "longitude": -6.27107,
         "neighbourhood": "Glasnevin"
       },
-      "story": "A nurseryman in County Offaly once took cuttings from this exact tree and started selling clones of it. Zelkova carpinifolia 'Glasnevin' is a named cultivar, propagated by Jan Ravensberg from material taken off this specific specimen in the National Botanic Gardens, one of the more unusual honours a single tree in Dublin has received: not just admired, but copied and put into commercial circulation under its own place name. The species itself, the Caucasian elm, comes from the mountains between the Black Sea and the Caspian, and grows into a distinctive multi-stemmed, upright vase shape rather than the single trunk most elms produce, its bark smooth grey brown until age begins to plate it. Unlike Ireland's native elms, decimated by Dutch elm disease through the twentieth century, Zelkova carpinifolia carries strong natural resistance to the fungus, part of why old specimens like this one still stand where true elms mostly do not. The Tree Council of Ireland's 2009 heritage survey puts it at 150 to 200 years old then, roughly 165 to 215 now, the oldest of the garden's newly catalogued specimens, though no source gives a firm planting date. Autumn turns it a rich copper before the leaves drop. It stands 200 metres from Addison's Walk, well within the same visit.",
+      "story": "Cuttings from this tree have been sold under the name 'Glasnevin'. A nurseryman in County Offaly, Jan Ravensberg, took them from this tree and grew a variety from it.\n\nIt is a Caucasian elm, from the mountains between the Black Sea and the Caspian, with many upright stems. Dutch elm disease killed most of Ireland's native elms in the 20th century, but this species is highly resistant. In 2009 the Tree Council of Ireland estimated the tree at 150 to 200 years old.",
       "best_time": {
         "months": [
           10,
@@ -553,7 +553,7 @@
         "longitude": -6.27275,
         "neighbourhood": "Glasnevin"
       },
-      "story": "A tree built for Louisiana swampland grows in a Dublin botanic garden, and it still remembers where it came from. Taxodium distichum, the swamp or bald cypress, is native to the flooded river bottoms of the southeastern United States, and where its roots sit in standing water it grows knobby woody projections called pneumatophores, or knees, that rise above the waterline, thought to help the tree breathe in waterlogged ground. Whether this particular Glasnevin specimen stands wet enough to show them is not confirmed by any source found, an honest gap rather than an invented detail. What the Tree Council of Ireland's 2009 heritage survey does confirm is the tree itself: one of the garden's Exceptional Specimen Trees, in the 100 to 150 year age band then, roughly 120 to 165 now. Like the dawn redwood elsewhere in this same cluster, it is a conifer that behaves like a deciduous tree, dropping its feathery needles each winter rather than holding them evergreen, a trait that confuses visitors twice in the same afternoon if they walk both trees back to back. No second source names this specific tree, so the age stands as a register estimate rather than a settled fact. It shares this corner of the National Botanic Gardens with the Atlas Cedar and Addison's Walk, all reachable on the same short walk.",
+      "story": "Bald cypresses like this one come from the swamps of the southeastern United States. There they grow woody knobs that stick up out of the water. They are called knees and are thought to help the roots breathe.\n\nThis one was among the garden's exceptional trees in a survey by the Tree Council of Ireland in 2009. It was estimated at 100 to 150 years old then. It is a conifer, but it drops its needles every winter.",
       "verified_sources": [
         "GBIF/National Biodiversity Data Centre, Heritage Trees of Ireland dataset (Aubrey Fennell field survey for the Tree Council of Ireland, CC BY 4.0), record_key 577, https://maps.biodiversityireland.ie/Dataset/27"
       ],
@@ -622,7 +622,7 @@
         "longitude": -6.27075,
         "neighbourhood": "Glasnevin"
       },
-      "story": "The bark peels away by itself here, in curling chestnut strips that show a glossy copper red layer underneath. Arbutus x andrachnoides is a naturally occurring hybrid from the Mediterranean, a cross between the familiar strawberry tree and the smooth-barked Arbutus andrachne of Greece and Cyprus, and it takes after the more dramatic parent: a colour show that has nothing to do with flowers or leaves. The Tree Council of Ireland's 2009 heritage survey lists a specimen of this hybrid among the National Botanic Gardens' Exceptional Specimen Trees, aged 100 to 150 years then, roughly 120 to 165 now. Trees and Shrubs Online photographed the same hybrid at Glasnevin in 2017; whether that is the register's tree or a second planting nearby, its pages do not say. It is at its most vivid in late summer, when the old layer has started to curl away on its own and the fresh copper underneath is at its brightest.",
+      "story": "The bark of this tree peels off by itself in curling brown strips, and underneath it is a shiny copper red. The colour is strongest in late summer.\n\nIt is a natural cross between the strawberry tree and the Greek strawberry tree. The Tree Council of Ireland listed it in 2009 as one of the exceptional trees of the gardens and estimated it at 100 to 150 years old then.",
       "verified_sources": [
         "GBIF/National Biodiversity Data Centre, Heritage Trees of Ireland dataset (Aubrey Fennell field survey for the Tree Council of Ireland, CC BY 4.0), record_key 74, https://maps.biodiversityireland.ie/Dataset/27",
         "https://www.treesandshrubsonline.org/articles/arbutus/arbutus-x-andrachnoides/"
@@ -672,7 +672,7 @@
       "location_precision": "approximate",
       "curation_status": "flagged",
       "story": "This yew was already between 300 and 500 years old when Aubrey Fennell measured it for the Tree Council of Ireland in 2009. It grows as a cluster of several stems, 5.78 metres round when measured together at 40 centimetres above the ground. The Ancient Yew Group puts it in its Ancient class.\n\nIt was an estate tree until Marlay Park opened to the public in 1975.",
-      "how_to_recognise": "You can recognise it by its several stems rising together from one base, 5.78 metres round at 40 centimetres up. It stands in Marlay Park, within about 40 metres of the pin.",
+      "how_to_recognise": "You can recognise it by its several stems rising together from one base, 5.78 metres round at 40 centimetres up. It stands in Marlay Park.",
       "photo": {
         "url": null,
         "license": null,
@@ -705,7 +705,7 @@
       "location_precision": "approximate",
       "curation_status": "flagged",
       "story": "A survey for the Tree Council of Ireland in 2009 rated this cedar of Lebanon an exceptional specimen and estimated its age at 150 to 200 years. It is recorded as a maiden, the word surveyors use for a tree that has never been coppiced or pollarded.",
-      "how_to_recognise": "You can recognise it as a cedar, an evergreen with its needles in tight tufts along the branches. It stands in Marlay Park near the pin, about half a kilometre south of the park's old yew.",
+      "how_to_recognise": "You can recognise it as a cedar, an evergreen with its needles in tight tufts along the branches. It stands in Marlay Park, about half a kilometre south of the park's old yew.",
       "photo": {
         "url": null,
         "license": null,

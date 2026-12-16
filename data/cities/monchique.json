@@ -76,7 +76,7 @@
         "name": "Quinta da Vila terrace, Parque Municipal",
         "radius_m": 50
       },
-      "story": "The tree you can see from all over Monchique did not come from these hills. It is a Norfolk Island pine, a conifer whose wild home is one small island in the South Pacific, and here it rises 36.5 metres over the terrace of the Quinta da Vila, in the village's municipal park.\n\nPortugal made it a Tree of Public Interest in 1993. The forest service measured it in 2006 at 4.1 metres round the trunk, with a crown 19 metres across, and gave its age as 150 years. That is an estimate rather than a planting record, and we have found no source that says who brought it here or when, so take it as roughly 120 to 180 years.\n\nDo not mix it up with its neighbour in the register. Monchique has a second classified araucaria, at the Quinta do Viador, which the forest service puts taller still at 44 metres. This one stands on the park terrace.\n\nThe most recent sighting we found, from May 2025, was close to the register's point but not certainly this trunk. If you have stood under it lately, tell us. The park is free and a few minutes on foot from the Sao Sebastiao square; we did not find published opening hours. Our pin is the register's coordinate, so look for the terrace and then look up.",
+      "story": "You can see this tree from all over Monchique. It is a Norfolk Island pine, a conifer that grows wild on one small island in the South Pacific. Who brought it here is not recorded.\n\nWhen the forest service measured it in 2006 it was 36.5 metres tall and 4.1 metres round, and the service estimated its age at 150 years. It has been protected since 1993. A second one in Monchique, at the Quinta do Viador, is listed as taller still, at 44 metres.",
       "how_to_recognise": "You can recognise it by its height, 36.5 metres by the register, which makes it visible from across the village. It stands on the small terrace of the Parque Municipal at the Quinta da Vila, not at the Quinta do Viador.",
       "verified_sources": [
         "https://geocatalogo.icnf.pt/metadados/arv_class.html (ICNF processo KNJ1/235, data/registers/portugal-icnf.json)",
@@ -87,7 +87,7 @@
         "name": "ICNF Arvoredo de Interesse Publico KNJ1/235",
         "url": "https://geocatalogo.icnf.pt/metadados/arv_class.html"
       },
-      "access": "Municipal park (Parque Municipal) in Monchique village; free. Opening hours not found.",
+      "access": "Municipal park (Parque Municipal) in Monchique village; free.",
       "transport": "In Monchique village, a few minutes on foot from Sao Sebastiao Square; bus from Portimao about 40 to 50 min.",
       "photo": {
         "url": null,
@@ -115,7 +115,7 @@
         "neighbourhood": "Monchique, EN 267"
       },
       "location_precision": "approximate",
-      "story": "Portugal's forest service has classified two Monchique oaks as Trees of Public Interest, and one of them grows on the edge of a national road. The species is rare enough to matter. In Portugal it grows wild only in the Serra de Monchique and the Mira basin, and it is listed there as critically endangered. Locally it goes by the town's own name, carvalho-de-monchique; botanists call it Quercus canariensis.\n\nThis one stands at kilometre 32.82 of the EN 267, the road from Monchique east towards Alferce, about a kilometre out of the centre. It was classified in 1993. When the register measured it in 2006 it stood 25 metres tall, 3.1 metres round, with a crown 23 metres wide, almost as broad as it is high. The register's age is 150 years, the same round figure it gives the town's classified plane and araucaria, so treat it as an estimate somewhere between 120 and 180.\n\nTwo things we could not settle. Nobody we found has recorded this trunk alive recently; a 2026 sighting near the register's point was not confirmed as this tree. And we did not establish a safe place to stop. It is a roadside view, and walking out from the village means walking the road itself, with no footpath. Our pin is the register's coordinate on the road line.\n\nIf you have seen it standing, tell us.",
+      "story": "In Portugal this kind of oak grows wild only in the Serra de Monchique and the Mira basin, and it is critically endangered there. It is called carvalho-de-monchique after the town. In English it is the Algerian oak.\n\nThis one, beside the road to Alferce, is one of two in Monchique that the forest service protects, and has been listed since 1993. In 2006 it was 25 metres tall and 3.1 metres round, with a crown 23 metres across. The register estimates its age at 150 years.",
       "how_to_recognise": "You can recognise it by the crown, 23 metres across on a tree 25 metres tall. It stands beside the EN 267 at kilometre 32.82, about a kilometre east of Monchique on the road to Alferce.",
       "verified_sources": [
         "https://geocatalogo.icnf.pt/metadados/arv_class.html (ICNF processo KNJ1/236, data/registers/portugal-icnf.json)",
@@ -126,8 +126,8 @@
         "name": "ICNF Arvoredo de Interesse Publico KNJ1/236",
         "url": "https://geocatalogo.icnf.pt/metadados/arv_class.html"
       },
-      "access": "Standing by a national road (EN 267); roadside view. Whether there is a safe place to stop or a public path was not established.",
-      "transport": "On the EN 267 about 1 km east of Monchique centre; walkable from the village along the road (not a footpath, flagged). Bus from Portimao to Monchique about 40 to 50 min.",
+      "access": "Standing by a national road (EN 267); roadside view. There may be no safe place to stop.",
+      "transport": "On the EN 267 about 1 km east of Monchique centre; walkable from the village along the road (there is no footpath). Bus from Portimao to Monchique about 40 to 50 min.",
       "photo": {
         "url": null,
         "license": null,

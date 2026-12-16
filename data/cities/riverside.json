@@ -45,11 +45,11 @@
         "https://en.wikipedia.org/wiki/Washington_navel_orange_tree_(Riverside,_California)",
         "https://www.wikidata.org/wiki/Q85814522"
       ],
-      "access": "Free, in a small city landmark plot at the corner of Magnolia and Arlington avenues. Since June 2019 the tree is inside a 22 ft tall insect-screen tent to keep out citrus greening disease, so it is seen through the screen (Wikipedia, 2019). Maintained by UC Riverside and the City of Riverside Parks Department.",
-      "transport": "Riverside city street corner; public transport not checked.",
+      "access": "Free, in a small city landmark plot at the corner of Magnolia and Arlington avenues. Since June 2019 the tree is inside a 22 ft tall insect-screen tent to keep out citrus greening disease, so it is seen through the screen. Maintained by UC Riverside and the City of Riverside Parks Department.",
+      "transport": "Riverside city street corner.",
       "location_precision": "confirmed",
       "curation_status": "ai_generated",
-      "story": "Riverside keeps its most famous tree in a tent. Since June 2019 the Parent Washington Navel Orange Tree has lived inside a 22-foot insect screen, put up to keep out citrus greening disease.\n\nThe tree is about 150 years old. Eliza Tibbets planted it here in 1873, one of two young trees the US Department of Agriculture sent her. The variety itself had reached the department three years earlier, in 1870, from Bahia in Brazil. It is California Historical Landmark number 20 and City of Riverside Landmark number 15.\n\nIt is not a museum piece. UC Riverside and the city's Parks Department look after it together, and in December 2025 the university reported harvest time at the tree, with the old orange in good health and still bearing.\n\nIt stands on a small landmark plot at the corner of Magnolia and Arlington avenues, free to visit at any time. You see it through the screen now, which takes some getting used to, and the photograph on this page was taken before the tent went up. The Chicago White Sox redwood in Low Park is about 400 metres away, an easy walk.",
+      "story": "Riverside keeps its most famous tree in a tent. Since June 2019 this orange tree has been inside an insect screen almost seven metres high, to protect it from citrus greening disease.\n\nEliza Tibbets planted it in 1873. It was one of two young trees the US Department of Agriculture sent her, of a navel orange that had come from Bahia in Brazil in 1870. It is a California Historical Landmark. The University of California, Riverside looks after it with the city, and in December 2025 it was healthy and still giving oranges.",
       "photo": {
         "url": null,
         "license": null,
@@ -118,14 +118,14 @@
         "https://www.wikidata.org/wiki/Q140723663"
       ],
       "access": "Free, public street frontage on Victoria Avenue (NRHP-listed 2000). Stands on a small piece of land with five other palms; a 1965 tablet marks it.",
-      "transport": "Riverside city street; public transport not checked.",
+      "transport": "Riverside city street.",
       "location_precision": "approximate",
       "location_site": {
         "name": "Roosevelt Palm plot on Victoria Avenue",
         "radius_m": 50
       },
       "curation_status": "ai_generated",
-      "story": "Theodore Roosevelt planted this palm on 7 May 1903, on a visit to Riverside. The tablet beneath it says 8 May. The local historians who checked the dates say the tablet is wrong, and the tablet has been saying it since 1965.\n\nThe Native Daughters of the Golden West put that tablet up on 27 March 1965, and its text calls the tree a Queen Victoria palm. It is a Mexican fan palm, Washingtonia robusta, as a local history site that researched the visit records. The city made it City of Riverside Landmark number 64, and it stands on Victoria Avenue, itself listed on the National Register of Historic Places in 2000.\n\nThe practical problem is that it has company. The palm shares a small piece of land near Myrtle Street with five other palms, and nothing about the trunks themselves tells you which of the six a president planted. The tablet does: the Roosevelt Palm is the one standing over it. We do not have a photograph we can be sure shows the right trunk, so if you visit, a picture that includes the tablet would help the next person.\n\nThe most recent report, from October 2025, has it still standing along Victoria Avenue. It is on the public street frontage and free to see at any hour, about three kilometres from the Parent Navel Orange Tree.",
+      "story": "President Theodore Roosevelt planted this palm on a visit to Riverside on 7 May 1903. The tablet under it says 8 May, and local historians who checked say the tablet is wrong.\n\nThe Native Daughters of the Golden West put the tablet there in 1965. It also calls the tree a Queen Victoria palm, but according to a local history site it is a Mexican fan palm. Five other palms grow on the same small plot. The president's is the one by the tablet.",
       "photo": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Roosevelt_Palm.jpg",
         "license": "CC BY-SA 4.0",

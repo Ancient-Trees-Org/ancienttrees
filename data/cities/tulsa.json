@@ -50,7 +50,7 @@
         "https://www.loc.gov/item/ok0081/"
       ],
       "access": "Free, public city/tribal park (Creek Nation Council Oak Park, 1.86 acres), open to visitors; includes an ethno-horticultural garden and Trail of Tears memorial.",
-      "transport": "Central Tulsa, Riverview neighbourhood overlooking the Arkansas River; no transit stop confirmed this pass, check current bus routes.",
+      "transport": "Central Tulsa, in the Riverview neighbourhood overlooking the Arkansas River.",
       "photo": {
         "url": null,
         "license": null,
@@ -94,7 +94,7 @@
         "name": "Oklahoma Forestry Services champion tree register (Champion_Status Yes, measured 2023-06-27)",
         "url": "https://services3.arcgis.com/yrIZ0Nv0mSGTWJsH/arcgis/rest/services/Champion_Tree_Map_View/FeatureServer/0"
       },
-      "access": "Free. Woodward Park is open to walk through daily 5am to 11pm per the Tulsa Garden Center park rules page (hours seen in a search summary of that page, not fetched; confirm). The Arboretum is a 3 acre part of the park, east of S Peoria Ave and west of S Rockford Ave, between 21st and 24th Streets. AERO bus rapid transit runs along Peoria to the park.",
+      "access": "Free. Woodward Park is open to walk through daily 5am to 11pm, according to the Tulsa Garden Center park rules page. Check the hours before you go. The Arboretum is a 3 acre part of the park, east of S Peoria Ave and west of S Rockford Ave, between 21st and 24th Streets. AERO bus rapid transit runs along Peoria to the park.",
       "best_time": {
         "months": [
           10,

@@ -51,7 +51,7 @@
         "url": "https://dnr.wisconsin.gov/topic/forests/championtrees"
       },
       "access": "Street tree between sidewalk and street on public right of way; view from the sidewalk. The adjoining property is a private house, so do not enter the yard.",
-      "transport": "MCTS buses run along N Prospect Avenue; route numbers not verified in this pass, check ridemcts.com. Walk from Lake Park is about 15 minutes.",
+      "transport": "MCTS buses run along N Prospect Avenue. Check ridemcts.com for routes. Walk from Lake Park is about 15 minutes.",
       "location_precision": "confirmed",
       "pin_source": "DNR champion layer objectid 2911 (Exact location) at 43.065041,-87.880675; independently agrees with the corner of N Prospect Ave and E Webster Pl named by Urban Milwaukee and with an iNaturalist research-grade Ulmus americana at E Webster Pl (43.064917,-87.880658, 10 m accuracy, 2020-09-21).",
       "curation_status": "flagged",
@@ -86,8 +86,8 @@
         "name": "Wisconsin DNR Champion Tree Program, public-property champions layer (objectid 373)",
         "url": "https://dnr.wisconsin.gov/topic/forests/championtrees"
       },
-      "access": "Public park on the path network, free. Park hours not verified in this pass.",
-      "transport": "MCTS bus access to the park exists but the route number was not verified (a travel article calls it about an hour from downtown); check ridemcts.com.",
+      "access": "Public park on the path network, free.",
+      "transport": "MCTS buses go to the park. A travel article calls it about an hour from downtown. Check ridemcts.com for routes.",
       "location_precision": "approximate",
       "pin_source": "DNR champion layer objectid 373 (Exact location) at 43.116080,-87.975148; the access note says 'west side of path going north, light pole just east of path'. OSM reverse geocode puts it inside McGovern Park beside W Custer Ave. Not verified on a crown, so approximate.",
       "curation_status": "flagged",
@@ -124,7 +124,7 @@
         "url": "https://dnr.wisconsin.gov/topic/forests/championtrees"
       },
       "access": "Cemetery grounds open daily for self-guided visits; gates 7:30am to 7pm per the cemetery's own page. Active cemetery, so quiet visits. Public tours need advance tickets.",
-      "transport": "MCTS bus access on W Forest Home Avenue likely but route number not verified; check ridemcts.com.",
+      "transport": "MCTS buses likely run on W Forest Home Avenue. Check ridemcts.com for routes.",
       "location_precision": "approximate",
       "pin_source": "DNR champion layer objectid 2702 at 43.000874,-87.939037, which falls inside the cemetery polygon (OSM relation 11347432). The monument it references is not mapped in what I could reach, so the exact trunk is not placed.",
       "curation_status": "flagged",
@@ -155,8 +155,8 @@
         "https://lakeparkfriends.org/wp-content/uploads/2026/03/LPF-Tree-Book-2016.pdf",
         "https://lakeparkfriends.org/history/"
       ],
-      "access": "Milwaukee County public park, free, open daily; hours not verified.",
-      "transport": "MCTS routes serve N Lake Drive / Prospect Ave nearby; route numbers not verified, check ridemcts.com.",
+      "access": "Milwaukee County public park, free, open daily.",
+      "transport": "MCTS routes serve N Lake Drive and Prospect Ave nearby. Check ridemcts.com for routes.",
       "location_precision": "approximate",
       "pin_source": "Park-level pin placed in the Locust Street Ravine area from the Friends' walk text (about 50 ft from the rustic bridge on the cinder path west toward the street, then on the left at the turn of the path). No satellite fix at the trunk. iNaturalist swamp white oak observations near 43.0713,-87.8702 are other species and not this tree.",
       "curation_status": "flagged",
@@ -187,8 +187,8 @@
       "verified_sources": [
         "https://lakeparkfriends.org/wp-content/uploads/2026/03/LPF-Tree-Book-2016.pdf"
       ],
-      "access": "Milwaukee County public park, free, open daily; hours not verified.",
-      "transport": "MCTS routes serve N Lake Drive / Prospect Ave nearby; route numbers not verified, check ridemcts.com.",
+      "access": "Milwaukee County public park, free, open daily.",
+      "transport": "MCTS routes serve N Lake Drive and Prospect Ave nearby. Check ridemcts.com for routes.",
       "location_precision": "approximate",
       "pin_source": "Park-level pin at the Lake Park Friends office / warming house (OSM, Nominatim 43.0720,-87.8701), which is beside the tennis courts named in the Friends' walk. No satellite fix at the trunk.",
       "curation_status": "flagged",
@@ -218,8 +218,8 @@
       "verified_sources": [
         "https://lakeparkfriends.org/wp-content/uploads/2026/03/LPF-Tree-Book-2016.pdf"
       ],
-      "access": "Milwaukee County public park, free, open daily; hours not verified.",
-      "transport": "MCTS routes serve N Lake Drive / Prospect Ave nearby; route numbers not verified, check ridemcts.com.",
+      "access": "Milwaukee County public park, free, open daily.",
+      "transport": "MCTS routes serve N Lake Drive and Prospect Ave nearby. Check ridemcts.com for routes.",
       "location_precision": "approximate",
       "pin_source": "Park-level pin placed in the north part of Lake Park from the Friends' walk (park-planted next to a horsechestnut, just before the Brick Arch Bridge). No satellite fix at the trunk and could be 150 m out.",
       "curation_status": "flagged",

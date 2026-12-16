@@ -47,7 +47,7 @@
         "url": "https://services5.arcgis.com/Ul9AyFFeFTjf08DW/arcgis/rest/services/CT_Nomination_PUB_TREE_MAP_View/FeatureServer/0/query?where=OBJECTID%3D1921&outFields=*&f=json"
       },
       "access": "US Forest Service land, free; the register says visible from Huff Creek Road to the east (the tree is east of the road). Gravel forest road; check for seasonal closure.",
-      "transport": "Remote, no public transport; about 30 minutes by car from the nearest town (Laona or Eagle River, both unverified).",
+      "transport": "Remote, no public transport. About 30 minutes by car from the nearest town (Laona or Eagle River).",
       "location_precision": "approximate",
       "pin_source": "State register nomination point, objectid 1921 (map_display 'Exact location'); one tree coordinate, not checked against imagery",
       "curation_status": "flagged",

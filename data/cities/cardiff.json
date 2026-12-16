@@ -68,7 +68,7 @@
       "age_max": null,
       "girth_cm": 470,
       "location": {
-        "address": "Bute Park, Cardiff (exact position within the park's 56 hectares not confirmed this pass)",
+        "address": "Bute Park, Cardiff",
         "latitude": 51.4825,
         "longitude": -3.1835,
         "neighbourhood": "Bute Park"
@@ -153,7 +153,7 @@
       "transport": "Central Cardiff, Bute Park, a short walk from Cardiff Castle and the city centre.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "Bute Park has fifty British-champion trees and more than 3,000 catalogued specimens, and this London plane earned its own designation in 2022: Glamorgan Champion, the largest of its kind recorded in the county. It stands at the south east edge of the Blackfriars site, where a medieval friary once stood before the Bute family's landscaping buried its footprint under lawn.\n\nThe tree measures 612 centimetres round and 24 metres tall. Working backward from that girth using the standard method for estimating veteran trees in Britain, its age comes out at roughly 251 years on a good growing site or 307 on an average one, which would put its planting between 1715 and 1771. Either way it predates Andrew Pettigrew, who took up his post as head gardener to the third Marquis of Bute in 1873 and planted the avenues seen in the park today; nobody has found a record of who planted this one or when.\n\nThe date range reaches back to the mid eighteenth century, when the first Marquis employed Capability Brown to landscape the Castle Green nearby, and Cardiff's own parks record says London planes near Blackfriars may date from that work. No source ties this specific tree to Brown by name, so treat the connection as circumstantial rather than settled.\n\nA blue plaque on the Champion Tree Trail marks it in the park.",
+      "story": "A medieval friary once stood where this London plane grows, at the edge of the Blackfriars site. In 2022 the tree was named Glamorgan Champion, the largest London plane recorded in the county. It is 6.12 metres round and 24 metres tall.\n\nFrom its girth it is estimated at roughly 255 to 310 years old. That makes it older than the avenues in the park, which Andrew Pettigrew planted after he became head gardener in 1873. Capability Brown landscaped the Castle Green nearby in the 18th century, and Cardiff's parks record says the planes near Blackfriars may date from that work.",
       "how_to_recognise": "You can recognise it by its girth, 612 centimetres round, and a blue Champion Tree Trail plaque naming it Glamorgan Champion. It stands at the south east edge of the Blackfriars site in Bute Park, behind the castle.",
       "photo": {
         "url": null,
@@ -188,7 +188,7 @@
         "longitude": -3.18613,
         "neighbourhood": "Bute Park"
       },
-      "story": "The wood this beech stands in was scrub on an Ordnance Survey plan of 1851. As late as 1824, Old Man's Wood did not exist at all. The beech on its eastern edge is now 34 metres tall and was measured at 4.58 metres round in 2023, up from 4.33 seven years earlier.\n\nBute Park's own tree survey tries to date it from that girth and lands on two answers. If it grew on a good flood-plain site, it started around 1845. If its ground was only average, around 1768. The earlier date would make the tree older than the wood that now surrounds it; the later one would make it roughly the wood's own age. The survey does not choose between them, and neither do we.\n\nEither way, it came up on the private grounds of Cardiff Castle, on the flood plain of the Taff, and it has kept growing through everything since, including the decades in which those grounds became a public park. Its neighbours make the walk. The Blackfriars plane, Glamorgan's champion London plane, stands about a hundred metres south, and a second big plane beside it, so the three make one short stop rather than three separate trips.\n\nThe tag on the trunk is a black plastic plate and hard to read, so do not count on it. Look up instead. At 34 metres it is easier to find by its crown than its label, and in late October that crown turns copper.",
+      "story": "This beech may be older than the wood around it. Old Man's Wood did not exist in 1824 and was still scrub on a map of 1851. The park's tree survey worked out from the girth that the beech started around 1845 if the soil is good, or around 1768 if it is average.\n\nIt is 34 metres tall and was 4.58 metres round in 2023, up from 4.33 seven years earlier. When it was young, this was still the private ground of Cardiff Castle.",
       "verified_sources": [
         "https://www.cardiffparks.org.uk/trees/bute/fagus-sylvatica.php",
         "https://www.cardiffparks.org.uk/trees/bute/index.shtml"
@@ -231,7 +231,7 @@
         "longitude": -3.18508,
         "neighbourhood": "Bute Park"
       },
-      "story": "Between 2016 and 2023 this oak put on 27 centimetres of girth, close to four centimetres a year, which is the growth of a tree nowhere near finished. It is already the champion Turkey oak of Glamorgan, named in 2023 as the largest of its kind recorded in the county, 33 metres tall and 4.13 metres round.\n\nTurkey oaks are not native here. They come from southern Europe and Asia Minor, and they grow faster than Britain's own oaks. The bark gives it away, mauve-grey and broken into squarish plates, quite unlike the deep furrows of a pedunculate oak.\n\nHow it got to Coopers Field is not on record. Andrew Pettigrew, head gardener to the third Marquess of Bute from 1873, laid out circular beds featuring Turkey oaks in this park, and it would be tidy to say this is one of his. No source says so, and the park's own survey gives the tree no age at all. If you know when it went in, tell us.\n\nWhat is certain is the setting. The oak stands at the northern end of Coopers Field by the canal side, a short walk from Cardiff Castle and the city centre. It is one of several county champions within a few minutes of each other in Bute Park, which makes an afternoon here a walk from record to record.",
+      "story": "This is the largest Turkey oak recorded in Glamorgan, named county champion in 2023. It is 33 metres tall and 4.13 metres round, and it is still growing fast. Between 2016 and 2023 it gained 27 centimetres in girth.\n\nTurkey oaks come from southern Europe and Asia Minor and grow faster than Britain's own oaks. The bark is mauve-grey and broken into squarish plates. Andrew Pettigrew, head gardener here from 1873, planted Turkey oaks in circular beds in this park, and this may be one of them.",
       "verified_sources": [
         "https://www.cardiffparks.org.uk/trees/bute/quercus-cerris.php",
         "https://www.cardiffparks.org.uk/trees/bute/index.shtml"
@@ -266,7 +266,7 @@
         "longitude": -3.18617,
         "neighbourhood": "Bute Park"
       },
-      "story": "For a few days each November this tree turns the north-east side of the Sunken Lawn gold, then drops every leaf at once. It is Glamorgan's champion ginkgo, recorded in 2015 as the largest in the county and still growing hard. Its girth went from 3.02 metres in 2015 to 3.36 metres in 2023, and it stands 22 metres tall.\n\nGinkgo is the last survivor of a family of trees that was already ancient when the dinosaurs were alive. It was wild in only a few corners of China by the time temple gardeners there and in Japan took it up, and it reached European gardens in the 18th century. Bute Park has a whole avenue of them running from the castle to the Mews. This one stands apart from that avenue, near Fishers Bridge.\n\nThe park's survey records its size but not its age, and no planting date has turned up. If you know when it went in, tell us.\n\nThe rest of the year it is easy to walk past, a tall, upright crown of fan-shaped leaves on an ordinary lawn. Come in November instead. The gold lasts a short time, and when the leaves come down they come down nearly together, leaving a yellow circle on the grass around the trunk.",
+      "story": "In November this ginkgo turns gold for a few days. Then the leaves come down almost all at once and leave a yellow circle on the grass.\n\nIt was named Glamorgan's champion ginkgo in 2015, when it was 3.02 metres round. By 2023 it was 3.36 metres, and it is 22 metres tall. Its age is not recorded. Ginkgos reached European gardens in the 18th century, after temple gardeners in China and Japan had long grown them. The park also has a whole avenue of them, from the castle to the Mews.",
       "verified_sources": [
         "https://www.cardiffparks.org.uk/trees/bute/ginkgo-biloba.php",
         "https://www.cardiffparks.org.uk/trees/bute/index.shtml"

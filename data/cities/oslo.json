@@ -375,7 +375,7 @@
         "name": "Norwegian nature monument, Naturbase (VV00002174)",
         "url": "https://faktaark.naturbase.no/?id=VV00002174"
       },
-      "access": "In a private garden. Look from the street and do not enter. The pin is on the street.",
+      "access": "In a private garden. Look from the street and do not enter.",
       "location_precision": "confirmed",
       "pin_source": {
         "kind": "official register coordinate",
@@ -466,7 +466,7 @@
         "name": "Naturminne (Naturbase, Miljødirektoratet)",
         "url": "https://faktaark.naturbase.no/?id=VV00002168"
       },
-      "access": "In a private garden. Look over the hedge from the street and do not enter. The pin is on the street.",
+      "access": "In a private garden. Look over the hedge from the street and do not enter.",
       "location_precision": "confirmed",
       "pin_source": {
         "kind": "official register coordinate",

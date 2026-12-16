@@ -33,7 +33,7 @@
         "neighbourhood": "Poco dos Ferreiros, Sao Bras de Alportel"
       },
       "location_precision": "approximate",
-      "story": "A holm oak beside a row of petrol pumps came second in Portugal's Tree of the Year vote in 2023. The Azinheira de Alportel stands on the EN 2 where it runs through São Brás de Alportel, at Poço dos Ferreiros, and 2,879 people voted for it. Only the Eucalipto de Contige drew more.\n\nThe town council, which put it forward, makes its case on company rather than size. Generations have gathered round this tree on the old road, and the council lists it as a stop on the Rota da EN2, for people driving that road. It was entered again for Tree of the Year 2025.\n\nThe state noticed it long before the voters did. Portugal's forest service classified it as a Tree of Public Interest in 1942, by the register's date; one newspaper gives 1964, which we have not confirmed. When the service measured it in 2006 it recorded 17 metres of height, a crown 26 metres across and a trunk 4.9 metres round, and put its age at about 250 years. That is an estimate, not a count of rings, so read it as somewhere between 200 and 300. Other sources give the girth as 5 metres, 4.1 metres and, in the 2024 nomination, 10 metres, probably measured lower on the trunk.\n\nIt is a roadside tree, free to see, close to the town's bus terminal. Our pin is approximate, and we have no photograph of it yet. If you stand under it, send us one.",
+      "story": "A holm oak next to a petrol station came second in Portugal's Tree of the Year vote in 2023, with 2,879 votes. Only the Eucalipto de Contige got more. It grows along the EN 2, the old road through the town, and people have been meeting under it for generations.\n\nIn 2006 the forest service measured it at 17 metres tall and 4.9 metres round, with a crown 26 metres across, and estimated its age at about 250 years. Other sources give a girth of anything from 4.1 to 10 metres. According to the official register it has been protected since 1942, though one newspaper says 1964.",
       "how_to_recognise": "You can recognise it by the sheer spread of the crown, 26 metres across, at the roadside of the EN 2. It stands beside the petrol pumps at Poço dos Ferreiros, in the centre of São Brás de Alportel.",
       "verified_sources": [
         "https://geocatalogo.icnf.pt/metadados/arv_class.html (ICNF Arvoredo de Interesse Publico, processo KNJ1/035, data/registers/portugal-icnf.json)",
@@ -45,8 +45,8 @@
         "name": "ICNF Arvoredo de Interesse Publico KNJ1/035",
         "url": "https://geocatalogo.icnf.pt/metadados/arv_class.html"
       },
-      "access": "Planted beside the EN 2 (Rua Serpa Pinto) in Sao Bras de Alportel; roadside, free, a published stop for people driving the Rota da EN2 (municipal page). Register places it next to petrol pumps at Poco dos Ferreiros.",
-      "transport": "In the town of Sao Bras de Alportel on the EN 2; an iNaturalist fix is labelled Terminal Circular (the town bus terminal) about 20 m away. Bus from Faro not established.",
+      "access": "Planted beside the EN 2 (Rua Serpa Pinto) in Sao Bras de Alportel; roadside, free, a stop on the Rota da EN2. It is next to the petrol pumps at Poco dos Ferreiros.",
+      "transport": "In the town of Sao Bras de Alportel on the EN 2, close to the town bus terminal.",
       "photo": {
         "url": null,
         "license": null,

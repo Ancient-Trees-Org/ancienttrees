@@ -526,7 +526,7 @@
         "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1"
       ],
       "access": "Paid entry, Hortus Botanicus ticket required",
-      "transport": "Tram 14, Artis stop, directly outside (same stop as the Hortus's already-published cycad)",
+      "transport": "Tram 14, Artis stop, directly outside.",
       "photo": {
         "url": null,
         "license": null,
@@ -596,7 +596,7 @@
         "longitude": 4.90851,
         "neighbourhood": "Plantage, Amsterdam-Centrum"
       },
-      "story": "Five metres of trunk in a hundred and twenty-five years is quick work. Amsterdam's register of special trees puts this plane's planting at 1900 and its girth at 500 centimetres; the Dutch Tree Foundation, surveying the same park for its own walking guide to the city's monumental trees, describes a plane here with a trunk of almost five metres. Two institutions, one measurement, no argument.\n\nLondon planes grow fast when young, and this one had good ground for it. Wertheimpark was laid out in 1812 as Amsterdam's first public park, on the edge of the Plantage, a quarter the city had set aside for gardens rather than housing over a century earlier. The park has stayed small, barely three quarters of a hectare, which packs around fifteen trees over a century old into a two minute walk.\n\nThis is the west side specimen, on the Plantage Parklaan flank, a short distance from Jan Wolkers' Auschwitz memorial of 1977: broken mirrors set into the ground so the sky comes back cracked. The plane was already forty years old when the deportations that monument answers to began.\n\nThe city files it as beschermwaardige houtopstand, its settled protected class rather than the provisional tier. That guarantees nothing about a tree's health, but it does mean somebody with a clipboard comes back.",
+      "story": "This London plane stands in Amsterdam's first public park, laid out in 1812 on the edge of the Plantage. The city had set that quarter aside for gardens more than a century earlier. The park is smaller than a hectare and has about fifteen trees over a century old.\n\nThe city's register says the plane was planted in 1900, and its trunk is already 5 metres round. Close by is Jan Wolkers' Auschwitz memorial from 1977, made of broken mirrors laid in the ground, so that the sky above it looks cracked. The tree was about forty years old when the deportations began.",
       "verified_sources": [
         "https://maps.amsterdam.nl/bomen_bijzonder/ (Gemeente Amsterdam Bijzondere Bomen register, dataset 561, register_id 346253, plant year 1900, trunk girth 500 cm, status Beschermwaardige houtopstand, owner Gemeente)",
         "https://www.bomenstichting.nl/images/Mon_bomen_Amsterdam_2021_WEB.pdf (De Bomenstichting, 'Langs monumentale bomen in het centrum van Amsterdam', 2021 edition: lists a Gewone plataan at Wertheimpark (westkant), Plantage Parklaan, described as having 'een stamomtrek van bijna vijf meter' [a trunk girth of almost five metres], matching this register entry's 500cm almost exactly)",
@@ -625,7 +625,7 @@
       "id": "ams_019",
       "name": "The Oriental Plane of Wertheimpark",
       "species": "Oriental Plane (Platanus orientalis)",
-      "age_estimate": "roughly 125 years (sources disagree, see notes)",
+      "age_estimate": "roughly 125 years, sources disagree",
       "age_min": 126,
       "age_max": 146,
       "location": {
@@ -634,7 +634,7 @@
         "longitude": 4.90845,
         "neighbourhood": "Plantage, Amsterdam-Centrum"
       },
-      "story": "In a bad summer this plane stays green while its cousins go brown. Plane anthracnose, the leaf blight that leaves common planes blotchy and half bare by August, troubles the Oriental plane much less, which is one way to pick this tree out of the group standing along Wertheimpark's water.\n\nIts age is a real disagreement rather than a rounding error. Amsterdam's register of special trees gives a planting year of 1900. The Dutch Tree Foundation's guide to the city's monumental trees dates what reads as the same tree to 1880 or 1890. Nobody has reconciled the two, so the honest answer is somewhere between 126 and 146 years old, and this page is not going to pick a winner for the sake of a tidy number.\n\nThe trunk measures 4.42 metres around. Platanus orientalis is the older half of the London plane's parentage, a species from the eastern Mediterranean and western Asia that European gardens have been planting since the sixteenth century, and its leaves are cut deeper, into narrower fingers, than the hybrid lining most Amsterdam streets. In a park this small you can stand under both within two minutes and see it.\n\nIt sits in a tight group of five or six registered trees along the water, including two Caucasian wingnuts of roughly its own age, which makes this corner of the park the densest thing of its kind in central Amsterdam.",
+      "story": "In August, when many of Amsterdam's planes have blotchy brown leaves from a disease, this one is usually still green. It is an Oriental plane, from the eastern Mediterranean and western Asia, and the disease troubles it much less. It is one of the two parents of the common London plane, with leaves cut deeper into narrower fingers.\n\nThe city's register says it was planted in 1900. The guide of the Dutch Tree Foundation gives 1880 or 1890 for what seems to be the same tree. The trunk is 4.42 metres round. Two Caucasian wingnuts of about the same age stand close by.",
       "verified_sources": [
         "https://maps.amsterdam.nl/bomen_bijzonder/ (Gemeente Amsterdam Bijzondere Bomen register, dataset 561, register_id 341852, plant year 1900, trunk girth 442 cm, status Beschermwaardige houtopstand, owner Gemeente)",
         "https://www.bomenstichting.nl/images/Mon_bomen_Amsterdam_2021_WEB.pdf plus web search of its content (De Bomenstichting, 'Langs monumentale bomen in het centrum van Amsterdam', 2021 edition): independently names an Oosterse plataan (Oriental Plane) in Wertheimpark, planted 1880-1890, and separately marks a cluster along the park's water carrying an Oosterse plataan, Gewone es, two Kaukasische vleugelnoot and a Gewone plataan, matching this register cluster's contents almost entry for entry",
@@ -777,7 +777,7 @@
       "curation_status": "flagged",
       "location_precision": "confirmed",
       "girth_cm": 251,
-      "how_to_recognise": "Just off the Kalverstraat beside the Amsterdam Museum, 2.5 metres round. Nobody has established which lime it is, so tell us if you know.",
+      "how_to_recognise": "Just off the Kalverstraat beside the Amsterdam Museum, 2.5 metres round. It is not certain which lime this is.",
       "official_register": {
         "name": "Landelijk Register Monumentale Bomen (Bomenstichting), no. 1686754",
         "url": null
@@ -894,7 +894,7 @@
         "longitude": 4.8901,
         "neighbourhood": "Weteringschans, Amsterdam-Centrum"
       },
-      "story": "Every year Amsterdam inspects this poplar and decides whether it can stay another one. It leans, visibly and considerably, out over the Weteringschans, and a trunk more than five metres round leaning towards a busy road is a question a city has to keep answering. So far the answer has been yes.\n\nThe reason it can be is under the pavement. A tree growing off vertical loads one side of its root plate far harder than the other and responds by laying down extra wood exactly where the pull is, thickening those roots into anchors. Leaning is not the same as unstable, and this one has had a century to engineer itself. The city prunes the heavy limbs on the road side to keep the load down, and inspects it annually.\n\nIt is a Canadapopulier, a cross between two other poplars that appeared in France around 1750 and was then planted across the continent for its speed. Speed is the point of the species and also the catch: poplars grow fast, get large and are not built for the long term, which makes a specimen of this girth at 116 to 126 years old worth stopping for.\n\nThe street it leans over was laid on Amsterdam's city ramparts after they were levelled between 1820 and 1840, and kept the name Schans until 1850. Free, always there, and impossible to confuse with the trees around it.",
+      "story": "Amsterdam inspects this poplar every year, because it leans far out over a busy road with a trunk 5.55 metres round. It also prunes the heavy limbs on the road side to keep the weight down. A tree that grows at an angle makes extra wood in the roots that carry the pull, so leaning does not have to mean unstable.\n\nIt is a Canadian poplar, a cross that appeared in France around 1750 and was planted all over the continent because it grows so fast. Such poplars rarely last long, and this one is thought to be 116 to 126 years old. The street follows the old city ramparts, levelled between 1820 and 1840.",
       "verified_sources": [
         "Landelijk Register Monumentale Bomen v2024 (Bomenstichting), register nr 1686110: Scheve populier Weteringschans, Amsterdam, Eerste Weteringplantsoen (Weteringschans, hoek Weteringcircuit), planting band 1900-1910, reason for protection 'monumentaal', owner gemeente, recorded as visitable",
         "Gemeente Amsterdam monumental-trees walking booklet, centre-of-town selection, supplied with written permission 2026-08-18; joined to the national register on location",
@@ -1142,7 +1142,7 @@
         "longitude": 4.824216,
         "neighbourhood": "Amstelveen"
       },
-      "story": "The trunk you are looking at carries on about two metres below your feet. When the Amsterdamse Bos was built the ground level here was raised, and the soil around this chestnut was banked up carefully, with rubble, rather than replaced.\n\nShe is called De Oude Dame van het Bos, the old lady of the forest, and she has the better claim to the ground than the forest does. The register records her planting in 1895; work on the Bos only began in 1928. In her first decades she stood in the Rietwijkeroordpolder, beside a farmhouse, in a landscape that no longer exists in any form. The polder went under the trees, the farm was pulled down, and the horse chestnut was left standing where it was, with its feet buried.\n\nThe years show on her. The register notes a possible bleeding canker on the heavy northwest limb and at the trunk itself, and a large torsion crack running through a damaged branch on the north side. It also notes that she comes into full leaf and is otherwise in good heart. In May the candles go up, white with a red fleck at the throat, and by October there are conkers in the grass.\n\nFind her at the western edge of the Grote Speelweide in Amstelveen, at the treeline near the canoe hire. Only the national register describes this one, so if you know more, tell us.",
+      "story": "About two metres of this horse chestnut's trunk are underground. When the Amsterdamse Bos was laid out, the ground here was raised, and the soil around the tree was carefully built up with rubble.\n\nPeople call it De Oude Dame van het Bos, the old lady of the forest, and it is older than the forest. The register says it was planted in 1895, beside a farmhouse in the Rietwijkeroordpolder. Work on the Bos began in 1928, and the farm was pulled down.\n\nThe trunk is 5.50 metres round. The register notes a possible bleeding disease and a large crack on the north side, but also that the tree comes into full leaf and is otherwise in good condition.",
       "best_time": {
         "months": [
           10
@@ -1185,7 +1185,7 @@
         "longitude": 4.848463,
         "neighbourhood": "Amstelveen"
       },
-      "story": "This lime went into the ground on 31 January 1938, the day Princess Beatrix was born. The register still lists it as De Beatrix linde.\n\nDutch towns marked royal births with trees as a matter of course, and this was a birth worth marking: Beatrix was the first child of Juliana, who was herself the only child of Queen Wilhelmina, and the line had been running on a single life for two generations. The baby the tree was planted for became queen in 1980 and stayed on the throne until 2013. The tree has stood on this corner the whole time, including the German occupation that sent the family into exile in London barely two years after the planting.\n\nIt has not aged as easily as she has. The register's inspectors record dead wood in the top and along the main limbs, and a flush of young shoots breaking out inside the crown, which is what a stressed lime does when it starts rebuilding itself lower down. They want the ground around the roots examined to turn things around. A street tree in trouble is almost always suffering from what is under it rather than what is above.\n\nYou will find it where two through-roads meet at the Veenendaalplein in Amstelveen, in full view, which the register notes with some approval. Nobody has recorded which lime species it is.",
+      "story": "This lime was planted for the birth of Princess Beatrix on 31 January 1938, and the register still lists it as De Beatrix linde. Dutch towns often planted a tree for a royal birth. Beatrix was the first child of Juliana, who was an only child herself, so the succession had long depended on one person. Two years later the family fled the German occupation. Beatrix was queen from 1980 to 2013.\n\nThe inspectors found dead wood in the top and a lot of young shoots inside the crown, a sign of a lime under stress. They want the soil around the roots examined. The trunk is 2.52 metres round.",
       "verified_sources": [
         "https://www.monumentalebomen.nl/",
         "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1"

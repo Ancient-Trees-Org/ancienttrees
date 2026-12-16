@@ -135,6 +135,39 @@
    },
    "removed": "2026-10-10",
    "removed_reason": "Dead or felled per the register itself: Landelijk Register Monumentale Bomen nr 1678456 carries status 5, Dood/geveld (checked 2026-10-10 against the Bomenstichting ArcGIS layer). Inspector remark: \"Aangelegd door L.Springer in 1921. Schitterende herfstkleur! De esdoorn is niet meer aanwezig (12-3-2003).\" Removed under the rule that a dead tree is never a collectible entry."
+  },
+  {
+   "id": "maa_018",
+   "name": "The Plane Trees of Mgr. Nolenspark",
+   "species": "London Plane (Platanus x acerifolia)",
+   "age_estimate": "roughly 140 years",
+   "age_min": 136,
+   "age_max": 146,
+   "girth_cm": 508,
+   "location": {
+    "address": "Monseigneur Nolenspark, along Van Heylerhofflaan, Maastricht",
+    "latitude": 50.843517,
+    "longitude": 5.692709,
+    "neighbourhood": "Mgr. Nolenspark"
+   },
+   "verified_sources": [
+    "Landelijk Register Monumentale Bomen (LRMB v2024), Bomenstichting, register nr 1696504: 'Platanengroep Mgr.Nolenspark Maastricht', 3 trees, planted band 1880-1890, owner_category gemeente, setting park, visitable ja, visible ja",
+    "https://nl.wikipedia.org/wiki/Waldeckpark and general Stadspark history (independently confirms Mgr. Nolenspark was added to the Stadspark complex from 1886 to a design by (the younger) Rosseels, matching the register's own history note that the planes 'presumably date from this period')",
+    "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1"
+   ],
+   "access": "Free. Stands in the municipally owned Mgr. Nolenspark, part of Maastricht's public Stadspark system, open at all times.",
+   "transport": "The Black Walnuts, Weeping Silver Limes and Tulip Trees of Nolenspark are all within about 100 metres.",
+   "location_precision": "confirmed",
+   "curation_status": "flagged",
+   "story": "These three London planes are roughly 140 years old. The tree register dates them to between 1880 and 1890, and adds that they presumably belong to the extension of 1886, when Stadspark grew westward.\n\nPark designers of that time liked the London plane because it could stand coal smoke, trampled soil and hard pruning better than other trees.",
+   "how_to_recognise": "You can recognise them as a group of three planes of one generation standing together, bark flaking cream and olive. They stand along Van Heylerhofflaan; the Netherlands' tallest plane is a separate tree 240 metres off.",
+   "height_m": 39,
+   "official_register": {
+    "name": "Landelijk Register Monumentale Bomen (Bomenstichting), no. 1696504",
+    "url": null
+   },
+   "removed": "2026-12-16",
+   "removed_reason": "Same register entry as maa_005, no. 1696504."
   }
  ],
  "blocked": [

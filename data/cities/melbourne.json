@@ -134,7 +134,7 @@
         "attribution": null,
         "status": "missing"
       },
-      "how_to_recognise": "You can recognise it by its thick trunk, about 5.34 metres round, one of the heaviest on this page. It stands on the Rathdowne Street side of Curtain Square, Carlton North.",
+      "how_to_recognise": "You can recognise it by its thick trunk, about 5.34 metres round. It stands on the Rathdowne Street side of Curtain Square, Carlton North.",
       "official_register": {
         "name": "City of Yarra Significant Trees register, no. 190",
         "url": null
@@ -403,9 +403,9 @@
         "neighbourhood": "Burnley"
       },
       "location_precision": "confirmed",
-      "access": "Free, open to the public. Burnley Gardens is a botanic garden on the University of Melbourne's Burnley campus: no gate charge and no ticket, though it is a working university campus as well as a garden.",
+      "access": "Free, open to the public. Burnley Gardens is a botanic garden on the University of Melbourne's Burnley campus: no gate charge and no ticket, though it is a working university campus as well as a garden. Sugar gums are known for dropping branches, so do not sit or wait under the crown.",
       "transport": "Burnley railway station (Glen Waverley/Alamein/Belgrave/Lilydale lines) is roughly a 10 minute walk; tram route 78 runs along Swan Street nearby.",
-      "story": "Burnley Gardens' best known sugar gum is a table. The heritage-listed specimen on the entrance drive, dated to about 1887, dropped limbs once too often and came down in 2008; its timber was carved and the table unveiled in 2013. This is a different tree, and this one is alive.\n\nIt stands further into the grounds, and the City of Yarra recorded it on 4 October 2012, four years after that removal: 22 metres tall, 144 centimetres of diameter at breast height, which works out at roughly 4.52 metres of girth. That 144 is a width measured across the trunk, not a tape run around it. Particularly old, outstanding size, location of landscape context, in the register's own words. The age is the band and nothing more, over a hundred years, with no year behind it.\n\nWhat says it is still standing is an iNaturalist record from September 2025, research grade, of a living Eucalyptus cladocalyx within about 25 metres of the register's point. Whether that photograph and that survey are the same trunk is inference rather than record, though nothing planted since 2008 could be this thick.\n\nSugar gums have a local reputation for shedding branches, which University of Melbourne researchers restated as recently as 2024. It is part of why an old one still upright in a public garden is worth the walk.",
+      "story": "Burnley Gardens had a more famous sugar gum on the entrance drive, planted around 1887. It kept dropping limbs and was taken down in 2008, and its wood was made into a carved table. This one is further into the grounds.\n\nWhen the City of Yarra surveyed it in 2012 it was 22 metres tall and about 4.52 metres round. The city lists it as a significant tree for its age and size, and puts it at over a hundred years old.",
       "verified_sources": [
         "City of Yarra Significant Trees register (data/registers/melbourne-yarra-significant-trees.json, ref 229): dbh 144cm, height 22m, significance 'Particularly Old, Outstanding Size, Location of Landscape Context', surveyed 2012-10-04",
         "iNaturalist observation 313237418, research grade, 2025-09-12, Eucalyptus cladocalyx (sugar gum) at -37.82679,145.01689, i.e. within about 25 metres of this register point: confirms species and continued life at essentially this exact spot as of September 2025."
@@ -588,7 +588,7 @@
         "City of Yarra Significant Trees register (data/registers/melbourne-yarra-significant-trees.json, ref 102), CC BY 4.0, surveyed dbh 138cm, height 25m, age_estimate '100+ years' as at last update 2012-09-20",
         "Victorian Heritage Database place 103220, Edinburgh Gardens (statement of significance describes the gardens' notable numbers of mature specimen trees planted since the park's 1862-64 establishment; does not name this individual tree, corroborates the park's tree-planting history rather than the specimen itself)"
       ],
-      "access": "Free, always open. Public City of Yarra park, 24 hectares, unrestricted access, the same park as the already-published Holm Oak and River Red Gum, about 0.1km from the River Red Gum.",
+      "access": "Free, always open. Public City of Yarra park of 24 hectares, with unrestricted access.",
       "transport": "Rushall railway station (Mernda line) is about a 3 minute walk from the gardens; tram route 11/112 runs along nearby St Georges Road.",
       "photo": {
         "url": "https://ancienttrees.app/photos/mel_013-the-southern-mahogany-of-edinburgh-gardens-bcdd91e7.jpg",
@@ -642,7 +642,7 @@
         "City of Yarra Significant Trees register (data/registers/melbourne-yarra-significant-trees.json, ref 206), CC BY 4.0, surveyed dbh 110cm, height 22m, age_estimate '100+ years' as at last update 2012-10-04",
         "Victorian Heritage Database place 71661, Richmond Park (National Trust citation): confirms this stretch of parkland along Yarra Boulevard has been public parkland in continuous use since 1862, heritage-listed for its historic tree collection, though it names elms, palms, sugar gums and river red gums specifically rather than this conifer"
       ],
-      "access": "Free, always open. Public parkland along Yarra Boulevard, part of Yarra Bend Park / the Boulevard Parklands (Victorian Heritage Register place 71661), the same corridor as the already-published Osage Orange (about 260m away) and River Red Gum.",
+      "access": "Free, always open. Public parkland along Yarra Boulevard, part of Yarra Bend Park and the Boulevard Parklands (Victorian Heritage Register place 71661).",
       "transport": "No tram or train stop immediately adjacent. Reachable via the Yarra River shared path or Yarra Boulevard itself; the nearest railway stations (Burnley, Victoria Park, or East Richmond) are roughly 2km away by path.",
       "photo": {
         "url": null,

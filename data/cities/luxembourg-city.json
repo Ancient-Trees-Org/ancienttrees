@@ -176,7 +176,7 @@
         "longitude": 6.12881,
         "neighbourhood": "Ville Haute"
       },
-      "story": "The state put this tree under protection and then wrote nothing else about it. It appears in the Grand Ducal regulation of 31 January 2025 as entry 129, a copper beech in Parc Pescatore, and that is the whole of the public record: no age, no girth, no height, no photograph. Its neighbours in the same park have done considerably better. The horse chestnut a short walk away has a planting year, a name, a plaque and a cage.\n\nWhat is actually there is a copper beech, the purple-leaved form of the common beech, in a city-centre park off Avenue Marie-Therese that also holds sculpture and several other listed trees. In late April and May it does the thing the form is planted for, opening its new leaves a translucent red before they darken down for the summer. By August it reads almost black against everything around it.\n\nIf you go, the two useful things to come back with are a tape measure round the trunk at chest height and a photograph. Either one would tell us more about this particular tree than the register manages, and the register is currently the only thing that knows it exists.",
+      "story": "In late April and May the new leaves of this copper beech open a see-through red. By August they are almost black. It is the purple-leaved form of the common beech, and it is on Luxembourg's list of protected remarkable trees.",
       "verified_sources": [
         "https://data.public.lu/en/datasets/arbres-remarquables/",
         "https://www.wikidata.org/wiki/Q132663935",
@@ -219,7 +219,7 @@
         "longitude": 6.124472,
         "neighbourhood": "Ville Haute"
       },
-      "story": "Until February this year there were two. A pair of giant sequoias stood 14.6 metres apart in Parc Amelie beside the monument to Grand Duchess Amalia, planted together and grown together for about a century and a half. On 28 February 2026 the larger came down. Honey fungus had worked into its roots and there was no keeping it. Its timber is to be made into benches for the park it grew in, and a young sequoia has gone into the ground where it stood.\n\nThe survivor is the smaller of the two, 27 metres tall with a trunk of 4.58 metres at the last survey, against the 32 metres and 6.15 of the one that was felled. It was reckoned at about 140 years old in 2018, which puts it close to 150 now. The pair are generally credited to the landscape architect Edouard Andre, who shaped this run of parks along the plateau, though no record names the year they went in.\n\nOne honest note about the pin. The register holds two coordinates 14.6 metres apart and never said which tree was which, so we have marked the pair rather than guess. On the ground you cannot get it wrong: one is a full-grown sequoia, the other a stump with a sapling next to it.",
+      "story": "Until February 2026 two giant sequoias stood here side by side. Honey fungus had got into the roots of the bigger one, and it came down on 28 February. Its wood is to be made into benches for this park, and a young sequoia has been planted in its place.\n\nThe one that remains is 27 metres tall and 4.58 metres round. In 2018 it was estimated at about 140 years old. The pair are generally credited to Édouard André, the landscape architect who shaped these parks, though no record gives the year of planting.",
       "verified_sources": [
         "https://data.public.lu/en/datasets/arbres-remarquables/",
         "https://lb.wikipedia.org/wiki/Sequoiaen_am_Amaliepark",
@@ -265,7 +265,7 @@
         "longitude": 6.128063,
         "neighbourhood": "Ville Haute"
       },
-      "story": "This is the one tree on this list whose age nobody has to estimate. It was planted in 1921 to mark the birth of Prince Jean on 5 January that year, and it has been called after him ever since. He went on to become Grand Duke. The tree is 105.\n\nIt stands in Parc Pescatore, a horse chestnut measuring 3.64 metres round and 23 metres tall at the last survey around the year 2000. Being named has cost it some freedom. The plaque reading Arbre du Prince Jean was once fixed to the trunk itself, which a photograph from 2002 still shows; in 2008 a metal cage went up around the trunk to protect it and the plaque moved onto the cage.\n\nThe man it commemorates kept the habit up. In 1989, for the twenty-fifth anniversary of his accession, Grand Duke Jean gave every commune in the country a young lime, so there is a whole generation of Luxembourgish limes that are the same age for the same reason.\n\nSeptember and October are when this one is worth a detour with children. Horse chestnuts drop conkers, and a mature tree over a park path drops a great many of them.",
+      "story": "This horse chestnut was planted in 1921 for the birth of Prince Jean, who was born on 5 January that year and later became Grand Duke. It is called the Arbre du Prince Jean.\n\nAround 2000 it was 3.64 metres round and 23 metres tall. In 2008 a metal cage was put around the trunk to protect it, and the name plaque moved from the bark to the cage. In 1989, when Jean had been on the throne for 25 years, he gave every commune in the country a young lime.",
       "verified_sources": [
         "https://data.public.lu/en/datasets/arbres-remarquables/",
         "https://lb.wikipedia.org/wiki/Bam_vum_Pr%C3%ABnz_Jean"
@@ -308,7 +308,7 @@
         "longitude": 6.10443,
         "neighbourhood": "Rollingergrund"
       },
-      "story": "Luxembourg's register offers half a dozen grounds for protecting a tree, and this oak was listed on exactly one of them: its shape. Not its place in the landscape, not its biology, not its dendrology, not history and not commemoration. Somebody stood in front of it, decided the form of the thing was worth keeping, and wrote down a number.\n\nThe number is 136 in the Grand Ducal regulation of 31 January 2025, and it is close to everything the public record holds. No age, no girth, no height, and no photograph anywhere we have looked, which is as thin as it gets here and arguably makes this the most interesting entry on the list. Nobody has told you what to expect.\n\nIt is also the only tree here that is properly out of town. The Bambesch is a public forest above Rollingergrund, twenty to twenty-five minutes from the centre by bus and then on foot, and it is a large wood. Our pin is the register's own point, which is forest-level rather than trunk-level, so plan on hunting for it.\n\nIf you find it, photograph it. As far as we can tell, that would be the first picture of this tree anywhere.",
+      "story": "This oak is protected for its shape alone. Luxembourg can also list a tree for its history, its biology or its place in the landscape, but here the only reason given is the form. It is a pedunculate oak of unknown age in the Bambesch, a large public forest above Rollingergrund.",
       "verified_sources": [
         "https://data.public.lu/en/datasets/arbres-remarquables/",
         "https://lb.wikipedia.org/wiki/L%C3%ABscht_vun_de_bemierkensw%C3%A4erte_Beem_zu_L%C3%ABtzebuerg",
@@ -332,7 +332,7 @@
         "label": "September to October: acorns drop, and a good mast year buries the ground in them",
         "kind": "fruit"
       },
-      "how_to_recognise": "There is nothing recorded to match it against: no age, no girth, no height and no photograph anywhere, only the register's point in the Bambesch forest and a listing for the tree's shape. Expect to hunt for it.",
+      "how_to_recognise": "An oak in the Bambesch forest, listed for its shape. Its exact spot in the wood is not recorded, so expect to hunt for it.",
       "official_register": {
         "name": "Arbres remarquables (Administration de la nature et des forets, Luxembourg), no. 136",
         "url": null
@@ -399,13 +399,13 @@
         "longitude": 6.13497,
         "neighbourhood": "Pfaffenthal"
       },
-      "story": "This is the only tree here you get to by lift. The Pfaffenthal-Kirchberg station drops you off the plateau into the lower town on the Alzette, and the sycamore is somewhere on the valley paths below the old fortress town, a short walk from the door.\n\nSomewhere is the honest word. The register gives a point, a Commons photograph and an OpenStreetMap node agree with that point to within a metre, and not one source describes how a person actually walks up to the tree. The paths down there are public and Pfaffenthal is not a big district, so you will get to it, but expect to look around. We would rather say that than send anyone down with false confidence.\n\nThe regulation lists it under two headings, landscape interest and dendrological interest, meaning it is considered worth seeing as a specimen and not only for where it stands. Age, girth and height are all blank, and no measurement of this tree appears to have been published anywhere.\n\nWhat the walk gives you regardless is the view from underneath: the lower town on the river, the plateau standing over it, and a large maple in the middle of the whole arrangement.",
+      "story": "You can take a lift down to this sycamore, from the plateau to the lower town on the Alzette. It is a large maple in the valley below the old fortress town. Luxembourg protects it for its place in the landscape and as a fine specimen of its kind.",
       "verified_sources": [
         "https://data.public.lu/en/datasets/arbres-remarquables/",
         "https://lb.wikipedia.org/wiki/L%C3%ABscht_vun_de_bemierkensw%C3%A4erte_Beem_zu_L%C3%ABtzebuerg",
         "https://data.public.lu/fr/datasets/arbres-remarquables/"
       ],
-      "access": "Free. It stands on the Pfaffenthal valley paths below the old town, which are public. We have not confirmed which path passes closest to the trunk, so expect to look around a little once you are down there.",
+      "access": "Free. It stands on the Pfaffenthal valley paths below the old town, which are public. Expect to look around a little once you are down there.",
       "transport": "Pfaffenthal-Kirchberg funicular/lift station, then a short walk",
       "photo": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Luxembourg%2C_%C3%A9rable_sycomore_remarquable_Pfaffenthal_%28103%29.jpg",
@@ -427,7 +427,7 @@
         "label": "September to October: winged seeds that spin down in pairs",
         "kind": "fruit"
       },
-      "how_to_recognise": "You can recognise it as the large maple on the valley paths below the old town, a short walk from the Pfaffenthal-Kirchberg lift. No source describes the way to it, so expect to look around.",
+      "how_to_recognise": "You can recognise it as the large maple on the valley paths below the old town, a short walk from the Pfaffenthal-Kirchberg lift.",
       "official_register": {
         "name": "Arbres remarquables (Administration de la nature et des forets, Luxembourg), no. 127",
         "url": null
@@ -452,7 +452,7 @@
         "https://www.wikidata.org/wiki/Q13103645 (structured record: species Quercus robur, named after Jean-Henri-Guillaume Krombach (Q3460050), a point-in-time value of 1875 whose exact meaning is not confirmed, see note)"
       ],
       "access": "Free, in Parc Louvigny, a public city park in Ville-Haute; open at all times, no restriction found.",
-      "transport": "Central Luxembourg City, Ville-Haute, near Villa Louvigny; walkable from the city centre, about 0.5km from the Giant Sequoia of Parc Amelie (lux_005) and the Sycamore of Hollerich (lux_008).",
+      "transport": "Central Luxembourg City, Ville-Haute, near Villa Louvigny. Walkable from the city centre, about 0.5 km from the Giant Sequoia of Parc Amelie and the Sycamore of Hollerich.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "story": "This oak is named after Jean-Henri-Guillaume Krombach, a pharmacist and botanist who lived from 1791 to 1881. The record for the tree gives the year 1875, without saying if that is when it was planted or when it was given his name. If it was planted then, Krombach was in his eighties and could have been there to see it.",
@@ -485,7 +485,7 @@
         "longitude": 6.14655,
         "neighbourhood": "Howald / Houwald forest, Hesperange"
       },
-      "story": "Two beeches in the Houwald forest have grown into each other. Where their branches rubbed, the bark wore through, and as the wounds healed the wood joined, so the two trees are now fused at the branch. Botanists call it anastomosis. English has a kinder name, a husband and wife tree.\n\nThey make an odd couple. One grows straight up into a high crown. The other leans away and carries its crown to the side. Luxembourg listed the pair among its remarkable trees for their exceptional form, in a grand-ducal regulation of January 2025.\n\nThe national book of remarkable trees measured them in 2023 at 2.79 metres round and 27.3 metres tall, without making clear whether the girth belongs to one trunk or to both. Nobody has published their age. If you know it, tell us.\n\nThey stand beside the Rue Henri Entringer in Howald, in the woodland between the Houwald forest cemetery and the water tower, a short ride south of Luxembourg City by train or bus. The wood is free and has no hours.\n\nCome in winter. With the leaves down you can follow each branch back to its own trunk and see exactly where the two crowns became one.",
+      "story": "These two beeches have grown into each other. Where their branches rubbed together the bark wore away, and when the wounds healed the wood joined. In English this is sometimes called a husband and wife tree.\n\nOne of them grows straight up and the other leans away to the side. Luxembourg listed the pair as remarkable in 2025 for their shape. In 2023 they were measured at 27.3 metres tall and 2.79 metres round, without saying whether that is one trunk or both. In winter, without leaves, you can see where the two are joined.",
       "how_to_recognise": "You can recognise them as two beeches joined at the branch, one straight with a high crown, the other leaning with its crown to the side. They stand by Rue Henri Entringer, between the cemetery and the water tower.",
       "verified_sources": [
         "https://lb.wikipedia.org/wiki/Buchen_um_Houwald",
@@ -496,7 +496,7 @@
         "name": "ANF Arbres remarquables, grand-ducal regulation of 31 Jan 2025 (register nr_id 91, section A de Hesperange, 'Buchen um Houwald')",
         "url": "https://data.public.lu/en/datasets/remarkable-trees/"
       },
-      "access": "Public woodland beside Rue Henri Entringer, between the Houwald forest cemetery and the water tower; free, no hours. Source (lb Wikipedia) places it along the road; OSM access tags not checked. Howald is a short train or bus hop from Luxembourg City (roughly 10 to 15 minutes, exact line not verified).",
+      "access": "Public woodland beside Rue Henri Entringer, between the Houwald forest cemetery and the water tower; free, no hours. Howald is a short train or bus hop from Luxembourg City (roughly 10 to 15 minutes).",
       "best_time": {
         "months": [
           12,
@@ -534,7 +534,7 @@
         "name": "St Michael's Church and the Corniche, Ville Haute",
         "radius_m": 50
       },
-      "story": "This copper beech stands on one of the oldest and most visited corners of Luxembourg City, in a garden you cannot enter. It grows behind the parish house of St Michael's Church on the Rue Sigefroi, and it is best seen from outside. Photographers catch it from the Bock rock and from the Corniche promenade, both public ground, so stand there rather than at the garden gate.\n\nThe Luxembourgish Wikipedia says it is certainly more than 100 years old, and nobody has dated it more closely. The national book of remarkable trees measured it in 2023 at 3.46 metres round and 21.2 metres tall. What makes it famous, by that account, is its imposing crown and, above all, where it stands.\n\nThe city once had a second celebrated copper beech, in the courtyard of the City History Museum. That one was taken down in 2022.\n\nCopper beech leaves open purple in spring, darken through summer and turn copper before they fall, so from spring to autumn this crown reads dark among the green ones around it.\n\nThe garden belongs to the parish house, so stay on the street and the promenade. If you find the best spot to see it from, tell us where you stood.",
+      "story": "This copper beech grows in a private garden on one of the oldest and most visited corners of Luxembourg City, behind the parish house of St Michael's Church. It is known for its broad crown and above all for where it stands.\n\nAccording to the Luxembourgish Wikipedia it is certainly more than 100 years old. In 2023 it was 3.46 metres round and 21.2 metres tall. The city had a second well-known copper beech, in the courtyard of the City History Museum, but that one was cut down in 2022.",
       "how_to_recognise": "You can recognise it by the dark purple crown rising beside St Michael's Church. It stands in the parish house garden on Rue Sigefroi; see it from the Corniche promenade or the Bock rock.",
       "verified_sources": [
         "https://lb.wikipedia.org/wiki/Bluttbuch_bei_der_M%C3%A9chelskierch",
@@ -545,7 +545,7 @@
         "name": "ANF / natur&emwelt, Les arbres remarquables du Grand-Duche de Luxembourg (2023), pp 160-161 (book; not in the 2025 grand-ducal list of 13 city trees)",
         "url": "https://lb.wikipedia.org/wiki/Bluttbuch_bei_der_M%C3%A9chelskierch"
       },
-      "access": "View-only. The beech stands in the garden of the parish house of St Michael's Church (Rue Sigefroi 14); it is photographed from the Bock rock and the Corniche promenade (public ground). Do not enter the garden. Visibility from the street not independently checked.",
+      "access": "View-only. The beech stands in the garden of the parish house of St Michael's Church (Rue Sigefroi 14); it is photographed from the Bock rock and the Corniche promenade (public ground). Do not enter the garden.",
       "location_precision": "approximate",
       "curation_status": "flagged",
       "photo": {
@@ -570,7 +570,7 @@
         "longitude": 6.13258,
         "neighbourhood": "Fentange, Hesperange"
       },
-      "story": "The roots of these two beeches lie bare above the ground in a tangle, probably uncovered when the washing place at their feet was built. The spot is the Kéibuer, a spring and old washing place near Fentange, and the pair have been on Luxembourg's inventory of remarkable trees since 2002, for their roots and for the place they stand.\n\nA 2004 book on the nature, culture and history of the commune of Hesperange put them at about 175 years old as of 2024, an estimate the Luxembourgish Wikipedia repeats. We keep it broad, at 150 to 200.\n\nTheir measurements are less tidy. Around 2000 the southern tree was 2.70 metres round and the northern one 1.48. A 2023 table gives a single girth of 3.46 metres and a height of 25.8 metres without saying which tree it describes, and that would be a big jump in 23 years. Take the 2.70 as the safer number.\n\nGetting there is part of it. From the Rue de Kockelscheuer in Fentange an asphalt path follows the Doulemerbaach stream for about 820 metres, south of the railway line to Bettembourg, to the spring. It is free and has no hours.\n\nIf you know who built the washing place, or when, tell us. It would tell us a good deal about how these roots came to see daylight.",
+      "story": "The roots of these two beeches lie bare above the ground in a tangle. They probably came to light when the old washing place at their feet was built. The spring here is called the Kéibuer.\n\nThe pair have been on Luxembourg's list of remarkable trees since 2002. A book on the commune of Hesperange puts them at about 175 years old. Around 2000 the southern one was 2.70 metres round and the northern one 1.48. A table from 2023 gives 3.46 for one of them, and a height of 25.8 metres.",
       "how_to_recognise": "You can recognise them by the roots, a bare tangle above the ground, beside the Kéibuer spring and washing place. They stand at the end of the 820 metre path along the Doulemerbaach.",
       "verified_sources": [
         "https://lb.wikipedia.org/wiki/Buchen_um_K%C3%A9ibuer",
@@ -581,7 +581,7 @@
         "name": "ANF Arbres remarquables, grand-ducal regulation of 31 Jan 2025 (register nr_id 91 'Buchen um Kéibuer', section D de Fentange; listed since 2002)",
         "url": "https://data.public.lu/en/datasets/remarkable-trees/"
       },
-      "access": "Public asphalt path from the Rue de Kockelscheuer (Fentange) along the Doulemerbaach, about 820 m one way, in the Géisselbierg area south of the Luxembourg-Bettembourg railway line. Free, no hours. Path surface and public status from lb Wikipedia only; not checked in OSM. Fentange is on the bus network south of the city (line and time not verified).",
+      "access": "Public asphalt path from the Rue de Kockelscheuer (Fentange) along the Doulemerbaach, about 820 m one way, in the Géisselbierg area south of the Luxembourg-Bettembourg railway line. Free, no hours. Fentange is on the bus network south of the city.",
       "location_precision": "approximate",
       "curation_status": "flagged",
       "photo": {
@@ -605,7 +605,7 @@
         "longitude": 6.07967,
         "neighbourhood": "Bridel, Kopstal"
       },
-      "story": "This Scots pine was on Luxembourg's very first list of remarkable trees. Ernest Faber, a forest inspector, drew up that list in 1893 and described the pine as a natural triumphal arch at the entrance to Bridel. A photograph of it from around 1910 survives in his book of 1915.\n\nThe arch is still there, lopsided. The crown leans out over the Rue Lucien Wercollier and shades the street like an umbrella, and for decades that made it a target. Lorries and buses damaged the crown, and by 2008 the tarmac ran right up to the trunk. Then the through road to Strassen was moved south, and the street became a quiet dead end.\n\nIts measurements tell the story of those years. The trunk has kept on growing, from 2.45 metres round in 1942 to 3.11 metres in 2023. The crown has gone the other way, from 14 metres tall in 1980 to 10.2 metres in 2023, cut back or broken.\n\nA tree famous enough to be listed in 1893 was already old then, so this one is more than 130 years old. Nobody has put a closer date on it. If you know one, tell us.\n\nThe pine grows on private ground. Look from the street, where its crown reaches out to meet you anyway.",
+      "story": "In 1893 the forest inspector Ernest Faber drew up Luxembourg's first list of remarkable trees, and this Scots pine was on it. He described it as a natural triumphal arch at the entrance to Bridel. It was already old then, so it is more than 130 years old now.\n\nThe crown leans over the road like an umbrella, and for decades lorries and buses damaged it. Later the through road was moved and this became a dead end. The trunk grew from 2.45 metres round in 1942 to 3.11 in 2023. The height went down from 14 metres in 1980 to 10.2 in 2023.",
       "how_to_recognise": "You can recognise it by the lopsided crown that leans out over the road like an umbrella. It stands beside Rue Lucien Wercollier near the Bridel water tower; see it from the street.",
       "verified_sources": [
         "https://lb.wikipedia.org/wiki/Kifer_um_Briddel",
@@ -616,7 +616,7 @@
         "name": "ANF Arbres remarquables, grand-ducal regulation of 31 Jan 2025 (register nr_id 110 'Kifer um Briddel', section B de Bridel; LAR 2023 p. 99)",
         "url": "https://data.public.lu/en/datasets/remarkable-trees/"
       },
-      "access": "View-only from the street. The pine is in private ownership beside the Rue Lucien Wercollier, a quiet residential cul-de-sac; its crown spreads over the road like an umbrella. Do not enter the property. Bridel is a bus ride west of the city (line and time not verified).",
+      "access": "View-only from the street. The pine is in private ownership beside the Rue Lucien Wercollier, a quiet residential cul-de-sac; its crown spreads over the road like an umbrella. Do not enter the property. Bridel is a bus ride west of the city.",
       "location_precision": "approximate",
       "curation_status": "flagged",
       "photo": {
@@ -641,7 +641,7 @@
         "longitude": 6.0825825,
         "neighbourhood": "Bridel, Kopstal"
       },
-      "story": "By one tradition, this linden was planted when Napoleon I abdicated. Luxembourg's forest service repeated the story in its 2002 book of remarkable trees, but nobody has shown it to be true, and its 2023 edition simply says the tree is more than 200 years old. We give it a broad 150 to 250.\n\nA wayside cross dated 1817 stands beside it, at the fork where the Rue Paul Binsfeld meets the Rue du Tilleul.\n\nWhat strikes you first is the shape. The trunk runs straight to the top, and the crown makes a near perfect pyramid. It was 3.86 metres round and 22 metres tall in 1980, and 3.90 metres round and 26 metres tall around 2000. It stands in the middle of a housing quarter, and that setting is part of why the country lists it.\n\nCome in June, when its scented pale yellow flowers open and the crown fills with bees.\n\nBridel makes a small walk. The lopsided Scots pine on the Rue Lucien Wercollier, which Ernest Faber called a natural triumphal arch in 1893, stands about a kilometre south. Bridel is a short bus ride west of Luxembourg City.\n\nThe linden stands on public ground, free to visit at any hour. If you know the true story of its planting, tell us.",
+      "story": "One tradition says this lime was planted when Napoleon I abdicated. Luxembourg's forest service repeated that in its 2002 book of remarkable trees, but it has never been proved. The 2023 edition only says the tree is more than 200 years old. The wayside cross beside it is dated 1817.\n\nIt is a large-leaved lime with one straight trunk and a crown shaped almost like a pyramid. Around 2000 it was 26 metres tall and 3.90 metres round. It flowers in June, and then the crown is full of bees.",
       "how_to_recognise": "You can recognise it by its near perfect pyramid crown on a trunk that runs straight to the top. It stands in the fork of Rue Paul Binsfeld and Rue du Tilleul, beside a wayside cross of 1817.",
       "verified_sources": [
         "https://lb.wikipedia.org/wiki/Lann_um_Briddel",
@@ -653,7 +653,7 @@
         "name": "ANF Arbres remarquables, grand-ducal regulation of 31 Jan 2025 (register nr_id 108, section A de Kopstal 'Lann um Briddel'; LAR 2023 pp 98-99)",
         "url": "https://data.public.lu/en/datasets/remarkable-trees/"
       },
-      "access": "Free, on public ground: it stands in the fork where Rue Paul Binsfeld meets Rue du Tilleul, in a residential quarter, with a wayside cross of 1817 beside it. Bridel is a bus ride west of Luxembourg City (line and time not verified).",
+      "access": "Free, on public ground: it stands in the fork where Rue Paul Binsfeld meets Rue du Tilleul, in a residential quarter, with a wayside cross of 1817 beside it. Bridel is a bus ride west of Luxembourg City.",
       "best_time": {
         "months": [
           6
@@ -687,7 +687,7 @@
         "name": "Englesche Gaart pocket park, Eecher Bierg",
         "radius_m": 40
       },
-      "story": "This catalpa looks less like a tree than a sculpture, and it takes steel cables and props to hold it together. The trunk splits into two big limbs, each of which splits again into two or three. The bark is scaly and swollen with bulges, and the crown has no regular shape at all. Only one side still flowers and sets fruit.\n\nIt is far from idle, though. Cavities in the old wood now house insects, birds and squirrels.\n\nThe tree grows in a small pocket park on the slope of the Eecher Bierg in Limpertsberg, known locally as the Englesche Gaart, the English garden. The garden was laid out between 1868 and 1880, when the fortress of Luxembourg was razed. Whether the catalpa went in at that time nobody knows for certain, so we leave its age open. If you know it, tell us.\n\nLuxembourg added it to its book of remarkable trees in 2023 and measured it at 2.98 metres round and 12.5 metres tall. The source names only the genus, catalpa, not the species, and the common catalpas of European parks look much alike. If you can tell which one this is, we would like to hear it.\n\nThe garden is free and open. Come in winter, when the bare limbs show the full shape, and combine it with the ginkgo on the Place Dargent, about 1.6 kilometres away.",
+      "story": "Steel cables and props hold this old catalpa up. The trunk splits into two big limbs, the bark is swollen with bulges, and only one side still flowers and sets fruit. Insects, birds and squirrels live in the holes in the old wood.\n\nThe garden is called the Englesche Gaart, the English garden, and was laid out between 1868 and 1880, when the fortress of Luxembourg was pulled down. Whether the tree was planted then is not certain. In 2023 it was 2.98 metres round and 12.5 metres tall.",
       "how_to_recognise": "You can recognise it by the trunk splitting into two big limbs, held up with steel cables and props. It stands in the Englesche Gaart pocket park on the slope of the Eecher Bierg.",
       "verified_sources": [
         "https://lb.wikipedia.org/wiki/Catalpa_am_Eecher_Bierg",
@@ -698,7 +698,7 @@
         "name": "ANF / natur&emwelt, Les arbres remarquables du Grand-Duche de Luxembourg (2023), pp 164-165; listed since 2023 (lb Wikipedia). Not found in the 2025 grand-ducal list of 13 city trees",
         "url": "https://lb.wikipedia.org/wiki/Catalpa_am_Eecher_Bierg"
       },
-      "access": "Free, public: the small pocket park nicknamed the Englesche Gaart on the slope of the Eecher Bierg. No hours stated. Source gives the genus only.",
+      "access": "Free, public: the small pocket park nicknamed the Englesche Gaart on the slope of the Eecher Bierg.",
       "best_time": {
         "months": [
           12,
@@ -736,7 +736,7 @@
         "name": "Park of Heisdorf Castle, beside the artificial spring",
         "radius_m": 50
       },
-      "story": "Locals call it the Bam vum Prenz Henri, Prince Henry's tree. Prince Henry, governor of Luxembourg from 1849, lived at Walferdange castle and came to Heisdorf to visit his friend and neighbour, the banker Leon Lippmann. By the story the Luxembourgish Wikipedia tells, drawing on A. Langini and the forest service's books, the two men often walked in the castle park and rested and talked under this pine.\n\nThe trunk was already 3.73 metres round in 1907 and had reached 5.27 metres by about 2000, when it stood 26 metres tall. In 1981 it ranked as the 12th thickest tree in the whole country, and the same article calls it the most imposing black pine in Luxembourg. It puts the pine at about 175 years, an estimate we keep broad, at 150 to 200.\n\nThe park took its present form shortly after 1910, when its owner Antoine Erpelding reshaped it and kept the old trees. An artificial spring runs past the pine into a pond, and a big pedunculate oak stands about 50 metres away.\n\nThe castle and park now belong to the Sisters of the Christian Doctrine, with a retirement home and a residence for disabled people in the grounds. The park is open to the public through the main gate on the Rue de Müllendorf. We found no opening hours, so go in daylight and go quietly. If you see the pine, a photograph would tell us how it is doing.",
+      "story": "People here call this Prince Henry's tree, the Bam vum Prenz Henri. Prince Henry became governor of Luxembourg in 1849 and often came to visit his friend, the banker Leon Lippmann. The story goes that the two walked in the castle park and sat talking under this black pine.\n\nIt is about 175 years old by estimate. The trunk was 3.73 metres round in 1907 and 5.27 around 2000, when the tree was 26 metres tall. In 1981 it was the 12th thickest tree in Luxembourg. The castle and park now belong to the Sisters of the Christian Doctrine, who have a retirement home here.",
       "how_to_recognise": "You can recognise it by the trunk, more than five metres round, beside the artificial spring that runs into the pond. It stands in the park of Heisdorf Castle, through the gate on Rue de Müllendorf.",
       "verified_sources": [
         "https://lb.wikipedia.org/wiki/Park_zu_Heeschd%C3%ABf",
@@ -746,7 +746,7 @@
         "name": "ANF Arbres remarquables, grand-ducal regulation of 31 Jan 2025 (register nr_id 203, section C de Heisdorf, Pinus nigra; LAR 2023 p. 138)",
         "url": "https://data.public.lu/en/datasets/remarkable-trees/"
       },
-      "access": "Castle park of the Sisters of the Christian Doctrine at Heisdorf, which Luxembourgish Wikipedia describes as publicly accessible; main gate on Rue de Müllendorf. No opening hours are published, so go in daylight. Heisdorf is on the Luxembourg to Ettelbruck rail line, a short ride from the city.",
+      "access": "Castle park of the Sisters of the Christian Doctrine at Heisdorf, open to the public; main gate on Rue de Müllendorf. No opening hours are published, so go in daylight. Heisdorf is on the Luxembourg to Ettelbruck rail line, a short ride from the city.",
       "location_precision": "approximate",
       "curation_status": "flagged",
       "photo": {

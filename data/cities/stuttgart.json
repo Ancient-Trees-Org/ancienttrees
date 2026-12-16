@@ -42,7 +42,7 @@
         "longitude": 9.23043,
         "neighbourhood": "Rohracker"
       },
-      "story": "The church was already three centuries old before anyone planted the tree in front of it. Rohracker's Bernhardskirche was built after 1447. The parish's own history says the lime in its garden went in around 1870, which makes it about 150 years old and comfortably the younger of the pair.\n\nStuttgart designated it a natural monument in 2003 and gave two reasons: its character, and the animals living in it. The register is a little confused about the tree and carries it twice, under two numbers at identical coordinates. The city's own ordinance settles it by naming exactly one lime at Rohrackerstraße 257, so this is one tree with two entries rather than two trees.\n\nWhat it has witnessed is not a battle or a duke, and that is rather the point. It has stood through the whole of modern Germany in a working village churchyard on Stuttgart's eastern slopes, doing the job churchyard trees have always had: making a patch of shade people sit in. The parish still describes its garden exactly that way, as somewhere to linger, with this lime as the reason it works.\n\nCome in the last week of June or the first of July. Small-leaved limes flower then, the scent carries across the whole garden, and the crown fills with enough bees to hear from the bench underneath.",
+      "story": "This lime was planted around 1870, according to the parish, in the garden of a church built after 1447. That makes it about 150 years old. People still come to sit in its shade.\n\nStuttgart made it a natural monument in 2003, for its character and for the animals that live in it. It is a small-leaved lime and flowers around the end of June. You can smell it all over the garden then, and hear the bees.",
       "verified_sources": [
         "https://www.hedelfingen-rohracker-evangelisch.de/unsere-kirchen/bernhardskirche-in-rohracker",
         "https://rips-dienste.lubw.baden-wuerttemberg.de/rips/ripsservices/apps/naturschutz/schutzgebiete/steckbrief.aspx?id=1119013000105"
@@ -168,7 +168,7 @@
         "longitude": 9.22327,
         "neighbourhood": "Bad Cannstatt"
       },
-      "story": "Three swamp trees from the American south, standing in a German spa park, protected by law for being unusual. Bald cypresses belong in the floodplains of the Mississippi and the Carolinas; Stuttgart designated this group a natural monument in June 2003 for its character and its rarity, which is the register admitting outright that these do not grow here by themselves.\n\nThey are also the conifer that breaks the rule about conifers. A bald cypress drops its needles every winter, and before it does, the whole crown turns a rust orange that nothing else in a German park does. In wet ground the roots send up woody knees around the trunk, so look down as well as up.\n\nThe Kurpark is Bad Cannstatt's spa park, and its tree stock dates largely from the nineteenth century. That stock is being renewed a few trees at a time, which is the ordinary fate of a maintained park.\n\nHere is what we cannot confirm. The most recent evidence we have that these three are standing is a photograph from May 2017, tagged with their exact register number, and nothing since names them. They are almost certainly fine, and we would rather tell you that than pretend to a fresher check. If you walk past them, tell us what you find. No age or girth has ever been published for them.",
+      "story": "These three bald cypresses come from the swamps of the American south, along the Mississippi and in the Carolinas. They are conifers that lose their needles every winter, and before that the whole crown turns rust orange. On wet ground their roots send up woody knees around the trunk.\n\nStuttgart made the group a natural monument in June 2003, for its character and rarity. Their age is not recorded, but most of the old trees in this spa park date from the nineteenth century.",
       "verified_sources": [
         "https://www.stuttgart.de/medien/ibs/3-8.pdf",
         "https://commons.wikimedia.org/wiki/File:Sumpfzypressen_im_Kurpark_Nr._81110001301.jpg",
@@ -441,10 +441,10 @@
         "https://www.wilhelma.de/en/visiting-us/information/opening-times"
       ],
       "access": "Paid entry: inside the Wilhelma zoo and botanic garden (owner and manager of the ground). Open daily from 8:15 am; closing time runs from 4:30 pm in January and February to later in spring and summer (wilhelma.de opening times). Ticket prices are on wilhelma.de. One sequoia at the grove's edge has a circular wooden platform (built 2023) so visitors can walk around and touch the trunk; the other trees are not approached, to protect roots.",
-      "transport": "Wilhelma, Bad Cannstatt; nearest stop not checked this pass.",
+      "transport": "Wilhelma, Bad Cannstatt.",
       "location_precision": "approximate",
       "curation_status": "flagged",
-      "story": "A king asked for a little seed and got a pound of it. In 1864 King Wilhelm I of Württemberg ordered giant sequoia seed from America. As the Wilhelma tells it, he asked for a lot, meaning a small lot of about 15 grams, and the Americans sent a pound. The seedlings went out to parks and woods across the kingdom, and the Wilhelma counts this grove as where that seed's story starts. Germany's largest sequoia, 57 metres tall in the Rems-Murr district, grew from the same seed.\n\nThe grove behind the main entrance holds about 70 trees, which the garden puts at about 160 years old. Its tallest measures 38.6 metres by the Wilhelma's own figure. Local newspapers have printed other numbers over the years: a tallest of 37 metres, a thickest trunk of 4.2 or 4.7 metres round, fewer trees. We carry the garden's figures and leave the girth open.\n\nThe grove has not had an easy recent run. Climate change and drought have stressed it, and the Wilhelma has laid water lines and hydrants, aerated the soil and buried moisture sensors at four depths, saying the trees do not develop optimally.\n\nSince 2023 one sequoia at the edge of the grove has a circular wooden platform round it, so you can walk all the way round and put a hand on the bark. The rest are left alone to protect their roots. Entry is paid, and the pin marks the garden rather than the grove.",
+      "story": "In 1864 King Wilhelm I of Württemberg ordered giant sequoia seed from America. As the Wilhelma tells it, he asked for a Lot, an old German measure of about 15 grams, and the Americans sent a pound. The seedlings went to parks and forests all over the kingdom. The largest sequoia in Germany, 57 metres tall, in the Rems-Murr district, grew from the same seed.\n\nThis grove has about 70 trees from that seed, around 160 years old. The tallest is 38.6 metres. Drought has weakened them, so the garden has laid water lines, loosened the soil and buried moisture sensors. Since 2023 one tree at the edge has had a round wooden platform, where visitors can touch the bark. The others are left alone to protect their roots.",
       "how_to_recognise": "You can recognise the one to visit by the circular wooden platform round its trunk, at the edge of a grove of about 70 giant sequoias. The grove stands behind the Wilhelma's main entrance.",
       "photo": {
         "url": null,
@@ -479,10 +479,10 @@
         "url": "https://ddg-web.de/rekordbaeume.html?VCardId=3801"
       },
       "access": "Paid entry: inside the Wilhelma zoo and botanic garden, by the Palmenhaus near the main entrance. Open daily from 8:15 am; closing time runs from 4:30 pm in January and February to later in spring and summer (wilhelma.de opening times). Ticket prices are on wilhelma.de.",
-      "transport": "Wilhelma, Bad Cannstatt; nearest stop not checked this pass.",
+      "transport": "Wilhelma, Bad Cannstatt.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "Two male ginkgos stand side by side at the Wilhelma's Palmenhaus, and the eastern one is the fourth-largest of its kind in Baden-Württemberg. That ranking comes from the German Dendrological Society's champion-tree list, which also puts it 15th in Germany. In August 2019 Jürgen Blümle measured its trunk at 4.58 metres round at chest height.\n\nIts age is an estimate, and the record is honest about how loose it is. It gives about 167 years, planted around 1859, then notes that it may have gone in as early as 1840. Neither date is documented for this tree, so we carry it as somewhere between about 160 and 190 years. If you know when it was planted, tell us.\n\nWhat the record is sure of is its health. When it was measured in 2019 the tree was judged fully vital, its wood undamaged.\n\nBeing male has a practical upside. Female ginkgos drop fleshy seeds in autumn that smell strongly; this pair does not. What both do is turn, usually in November, the whole crown going butter gold before the leaves come down within a day or two. That is the week to go.\n\nEntry to the Wilhelma is paid and runs to opening hours, so check before you set out. Inside, find the Palmenhaus near the main entrance and the two ginkgos beside it, and take the one on the east.",
+      "story": "This ginkgo is the fourth largest in Baden-Württemberg and the fifteenth in Germany, according to the German Dendrological Society. It was 4.58 metres round in August 2019, and healthy.\n\nThe society estimates that it was planted around 1859, and says it may have been as early as 1840. A second ginkgo grows right beside it. Both are male, so they don't drop the smelly seeds that female ginkgos do. They usually turn yellow in November and then lose all their leaves within a day or two.",
       "how_to_recognise": "You can recognise it as the eastern of the two male ginkgos standing side by side, its trunk 4.58 metres round at chest height. It stands beside the Palmenhaus near the Wilhelma's main entrance.",
       "best_time": {
         "months": [
@@ -526,7 +526,7 @@
         "name": "Naturschutzgebiet Rotwildpark Stuttgart (area protection since 1939; no per-tree register record)",
         "url": "https://www.stuttgart-tourist.de/stuttgart-entdecken/lieblingsviertel/go-west/the-wild-side-of-life-schwarz-und-rotwildpark"
       },
-      "access": "Free. Open woodland nature reserve with a public network of walking paths (city tourism board: the forest was opened to the public after the monarchy ended, many footpaths cross it); the tree stands beside the path called Pfaffeneichenweg. No ticket. Bus 92 to Solitude is the public transport the tourism board names for the area; exact walk from a stop to the tree not verified.",
+      "access": "Free. Open woodland nature reserve with a public network of walking paths. The forest was opened to the public after the monarchy ended, and many footpaths cross it. The tree stands beside the path called Pfaffeneichenweg. No ticket. Bus 92 to Solitude serves the area.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
@@ -557,7 +557,7 @@
         "https://de.wikipedia.org/wiki/Liste_markanter_und_alter_Baumexemplare_in_Baden-W%C3%BCrttemberg",
         "https://www.stuttgart-tourist.de/stuttgart-entdecken/lieblingsviertel/go-west/the-wild-side-of-life-schwarz-und-rotwildpark"
       ],
-      "access": "Free. Stands on the public track Schattenallee inside the Naturschutzgebiet Rotwildpark, a woodland opened to the public with many footpaths; bus 92 to Solitude is named for the area by the city tourism board (exact stop to the tree not verified).",
+      "access": "Free. Stands on the public track Schattenallee inside the Naturschutzgebiet Rotwildpark, a woodland open to the public with many footpaths. Bus 92 to Solitude serves the area.",
       "location_precision": "approximate",
       "curation_status": "flagged",
       "photo": {

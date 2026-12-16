@@ -146,7 +146,7 @@
       "age_estimate": "età non documentata, piantato con il parco settecentesco della villa",
       "access": "Gratuito, parco pubblico",
       "transport": "8 minuti a piedi da Affori FN (M3) o Affori Centro (M3)",
-      "story": "Due platani sono cresciuti qui abbastanza vicini da smettere di essere due. Le radici si sono saldate, poi parte dei tronchi, poi le chiome si sono intrecciate, e il risultato è catalogato dal Comune come un albero solo, Platano VTA 9595, soprannominato il Siamese. Arriva a 34 metri, e il motivo per cui il Comune lo protegge ha meno a che fare con la taglia che con chi ci abita. Colonie di parrocchetti dal collare e di storni nidificano nelle sue cavità, i corvi tengono un nido nella chioma, e fino a pochi anni fa la grande cavità del tronco nord ospitava un allocco di Lapponia, un uccello il cui areale naturale è la foresta boreale fra Lapponia e Siberia. I picchi perforano il fusto per le larve che arrivano con il durame in decomposizione, e quei fori sono anche il segno più chiaro di cosa sta succedendo dentro: il Comune scrive che l'albero è alla fine del suo ciclo biologico, con la carie interna avanzata e la stabilità peggiorata, e che i pesanti cavi d'acciaio che legano insieme i due tronchi sono stati sostituiti di recente. Sta a 300 metri dalla Pianta di Affori, in un parco che la famiglia Litta tracciò nella seconda metà del Settecento, e conviene andarci prima piuttosto che poi."
+      "story": "Due platani sono cresciuti qui così vicini da diventare uno solo. Prima si sono unite le radici, poi parte dei tronchi, e poi le chiome si sono intrecciate. Lo chiamano il Siamese. È alto 34 metri.\n\nNelle sue cavità nidificano parrocchetti e storni, e nella chioma i corvi. Fino a pochi anni fa nella cavità più grande viveva un allocco di Lapponia, un uccello delle foreste tra la Lapponia e la Siberia.\n\nIl parco fu tracciato dalla famiglia Litta nella seconda metà del Settecento. L'età dell'albero non è documentata. Il Comune scrive che è verso la fine della sua vita, con una carie interna avanzata, e cavi d'acciaio tengono insieme i due tronchi."
     },
     "mil_016": {
       "name": "Il Platano di Piazza Sant'Ambrogio",
@@ -162,7 +162,7 @@
       "age_estimate": "età non documentata, probabilmente 90-160 anni",
       "access": "Gratuito, parco pubblico (Parco Sempione, orari variabili secondo la stagione)",
       "transport": "8 minuti a piedi da Cadorna (M1/M2) o dalla fermata del tram Arco della Pace",
-      "story": "Il Parco Sempione è il parco più percorso di Milano, e questo albero è entrato nel registro nazionale degli alberi monumentali soltanto nel novembre 2025. Sta su Viale Cervantes, alto 33 metri, su un tronco di 3,9 metri di circonferenza, uno dei 48 alberi lombardi designati in un unico annuncio che ha portato la regione oltre i 476 esemplari protetti.\n\nLa sua età non risulta da nessuna parte. Il registro italiano elenca circonferenza e altezza e lascia in bianco gli anni, e nessuna indagine locale ha mai datato questo esemplare, quindi le due misure prese sul posto sono le uniche cifre che lo descrivano onestamente: 390 centimetri di circonferenza, 33 metri di altezza. Tutto il resto è deduzione dalla taglia, e deduzione è la parola giusta.\n\nDove sta è più interessante di quanto misura. Viale Cervantes attraversa il parco fra il Castello Sforzesco da una parte e l'Arco della Pace dall'altra, il che ne fa un percorso più che una destinazione, e quasi tutti quelli che ci passano stanno andando altrove. Lo stesso viale porta il noce del Caucaso che si sporge basso sopra il laghetto del parco, così vicino che i due sono una sola breve camminata. Insieme fanno di questo tratto la parte di Sempione per cui vale la pena rallentare, che non è il modo in cui la usa quasi nessuno. Sono 33 metri di motivo per fermarsi."
+      "story": "Questo platano è diventato albero monumentale d'Italia solo nel novembre 2025, insieme ad altri 47 in Lombardia. È alto 33 metri e ha 3,9 metri di circonferenza. L'età non è documentata, e dalle dimensioni si stima tra i 90 e i 160 anni.\n\nCresce nel Parco Sempione, tra il Castello Sforzesco e l'Arco della Pace. Sullo stesso viale un noce del Caucaso si sporge basso sopra il laghetto."
     },
     "mil_018": {
       "name": "Il Platano dei 34 Metri ai Giardini Montanelli",
@@ -216,7 +216,7 @@
       "name": "I Platani di Villa Litta Modignani",
       "species": "Platano comune (Platanus x acerifolia)",
       "age_estimate": "non documentata",
-      "access": "Gratuito, parco pubblico (stessi giardini del già pubblicato Platano Siamese di Villa Litta)",
+      "access": "Gratuito, parco pubblico (stessi giardini del Platano Siamese di Villa Litta)",
       "transport": "8 minuti a piedi da Affori FN (M3) o Affori Centro (M3)",
       "story": "Il registro nazionale dà al maggiore di questi due platani un'altezza di 43 metri. Un'altra versione dello stesso registro riporta cifre più basse per i platani di questo parco, quindi il dato è incerto. Il più grande ha una circonferenza di 5,5 metri, il più piccolo di 4,8, e crescono a 12 metri l'uno dall'altro. La loro età non è documentata.\n\nNel parco ci sono altri platani conosciuti. A circa 150 metri ce ne sono due cresciuti così vicini che i tronchi sono diventati uno solo. La Pianta di Affori, a 340 metri, è legata a Napoleone da una tradizione locale."
     },
@@ -240,8 +240,8 @@
       "name": "La Sofora di Varedo",
       "species": "Sofora del Giappone (Styphnolobium japonicum)",
       "age_estimate": "",
-      "access": "Gratuito. Si trova sulla piazza della chiesa, al margine dello stesso parco di mil_026; la fonte dichiara che l'intero sito è liberamente visitabile negli orari di apertura del parco.",
-      "transport": "Stazione di Varedo (Trenord, linea Milano-Asso), circa 25 minuti da Milano Cadorna, poi una breve camminata di meno di 10 minuti fino a Piazza della Pace nel centro cittadino. Si trova a circa 100 m da mil_026, la stessa camminata.",
+      "access": "Gratuito. Si trova sulla piazza della chiesa, al margine del parco pubblico. L'intero sito è liberamente visitabile negli orari di apertura del parco.",
+      "transport": "Stazione di Varedo (Trenord, linea Milano-Asso), circa 25 minuti da Milano Cadorna, poi una breve camminata di meno di 10 minuti fino a Piazza della Pace nel centro cittadino.",
       "story": "I baccelli di quest'albero pendono come fagioli, e in effetti è un parente di piselli e fagioli. È una sofora del Giappone, un albero ornamentale originario dell'Asia orientale, con foglie simili a quelle della robinia e fiori sciolti dal bianco al giallo. La specie è rara nell'elenco nazionale degli alberi monumentali, ma questa c'è, con i suoi 18 metri di altezza. L'età non è documentata. I quattro bagolari monumentali di Varedo crescono nel parco accanto."
     },
     "mil_028": {
@@ -256,8 +256,8 @@
       "name": "Il Tasso di Piazza Giovanni XXIII",
       "species": "Tasso (Taxus baccata)",
       "age_estimate": "",
-      "access": "Gratuito, si trova nella stessa piazza pubblica di mil_028, a pochi metri di distanza.",
-      "transport": "Stesso percorso di mil_028: stazione di Pioltello-Limito (Trenord/Trenitalia, linea Milano Centrale-Venezia), circa 14 minuti da Milano Centrale, poi una camminata di 20-25 minuti fino a Piazza Giovanni XXIII.",
+      "access": "Gratuito, si trova in una normale piazza pubblica.",
+      "transport": "Stazione di Pioltello-Limito (Trenord/Trenitalia, linea Milano Centrale-Venezia), circa 14 minuti da Milano Centrale, poi una camminata di 20-25 minuti fino a Piazza Giovanni XXIII.",
       "story": "Questo tasso misura solo 140 centimetri di circonferenza e 10 metri di altezza, eppure è un monumento nazionale. I tassi sono noti per crescere lentamente, quindi un tronco sottile non vuol dire un albero giovane, ma questo non è mai stato datato. A pochi metri, sulla stessa piazza, crescono due bagolari monumentali con una circonferenza più che doppia."
     },
     "mil_030": {

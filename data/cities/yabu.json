@@ -45,7 +45,7 @@
         "address": "Oya-cho Tarumi, Yabu City, Hyogo, Japan (a forest trail off the prefectural road along the Oya River, from Oya Junior High School)",
         "latitude": 35.347639,
         "longitude": 134.711056,
-        "neighbourhood": "Oya-cho, Yabu City, roughly 20 km (mountain road, no public transport route found) from Asago, which we already publish; treated as its own single-tree place rather than joined to Asago"
+        "neighbourhood": "Oya-cho, Yabu City"
       },
       "verified_sources": [
         "https://www.city.yabu.hyogo.jp/soshiki/kyoikuiinkai/shakaikyoiku/1/4/tarumi/6323.html",
@@ -53,11 +53,11 @@
         "https://www.yabu-kankou.jp/sightseeing/tarumi-sakura",
         "https://www.city.yabu.hyogo.jp/soshiki/kyoikuiinkai/shakaikyoiku/1/4/tarumi/6323.html (trunk 6.3 m at breast height, 目通り; height 13.8 m; undated)"
       ],
-      "access": "Free, on city-managed land. Reached by a roughly 15-minute walk on a forest trail from a small parking area (about 20 spaces); one-way traffic control and a temporary restroom are put in place for the blossom peak in early-to-mid April, when the site draws around 10,000 visitors. No public transport route found; a car is effectively required.",
-      "transport": "No train or bus stop found serving the site; nearest access is by car via the prefectural road along the Oya River from Oya Junior High School, then a 15-minute walk.",
+      "access": "Free, on city-managed land. Reached by a roughly 15-minute walk on a forest trail from a small parking area (about 20 spaces). One-way traffic control and a temporary restroom are put in place for the blossom peak in early to mid April, when the site draws around 10,000 visitors. A car is effectively required.",
+      "transport": "By car via the prefectural road along the Oya River from Oya Junior High School, then a 15-minute walk.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "By 1993 this cherry was barely flowering. Now around 10,000 people come each April to watch it bloom.\n\nThe decline set in from 1967 and ran for three decades, until treatment began in 1997, when the soil around the roots was improved and the tree was encouraged to throw out adventitious roots. By the city's 2020 survey it had recovered substantially. That survey measured it at 13.8 metres tall, 6.3 metres round at chest height and 7 metres at the root, which puts it among the ten oldest and thickest cherry trees recorded in Japan.\n\nIt is an Edo Higan, the long-lived species behind most of the country's ancient cherries, and a National Natural Monument since June 1951. Before the designation it was a lord's privilege. The feudal rulers of the Izushi Domain came here for their cherry-viewing, and in 1823 the domain's Confucian scholar Sakurai Sekimon named it Sensakura, the hermit's cherry. It now stands on the Silver Wagon Road, a Japan Heritage trail across Harima.\n\nIts age is tradition rather than record. The sources say only that it is said to exceed a thousand years, and nobody has counted the rings.\n\nGetting there takes a car and then a quarter of an hour on a forest trail. In blossom week the approach road runs one way and someone sets up a temporary toilet, which tells you how many people the walk is worth to.",
+      "story": "In 1993 this cherry hardly flowered any more. It had been declining since 1967. In 1997 the soil around its roots was improved and it was helped to grow new ones, and by 2020 it had largely recovered. Now around 10,000 people come to see it each April.\n\nThe lords of the Izushi Domain used to hold their cherry-viewing here. In 1823 their Confucian scholar Sakurai Sekimon named it Sensakura, the hermit's cherry.\n\nIt is an Edo Higan cherry, 13.8 metres tall and 6.3 metres round, among the ten oldest and thickest cherries recorded in Japan. It is said to be over a thousand years old. It has been a national natural monument since 1951.",
       "best_time": {
         "months": [
           4
@@ -97,11 +97,11 @@
         "https://www.yabu-kankou.jp/aboutyabu/about7",
         "https://www.city.yabu.hyogo.jp/soshiki/kyoikuiinkai/shakaikyoiku/1/4/hibari/2529.html (height about 26 m; trunk circumference about 7.35 m but height of measurement not stated, so not used as girth)"
       ],
-      "access": "Stands in the centre of the small Noza settlement. The city's history and cultural-properties office lists a contact number for visit enquiries (079-661-9042) rather than open directions, so a call ahead is worth it, though nothing found this pass indicates a gated or restricted site.",
-      "transport": "In Noza, Yabu City, Hyogo Prefecture; nearest station and walk time not established this pass.",
+      "access": "Stands in the centre of the small Noza settlement. The city's history and cultural-properties office takes visit enquiries on 079-661-9042, so call ahead.",
+      "transport": "In Noza, Yabu City, Hyogo Prefecture.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "Only four trees like this are known to exist in Japan. This Torreya's seeds spiral left, not right, a naturally occurring quirk so rare it has its own name, Hidarimakigaya, left-spiraling kaya.\n\nIt splits into two trunks about 3.7 metres up, and the split shows its age: roughly 26 metres tall, 7.35 metres round, with a root circumference of 16.5 metres and a canopy spreading 28 metres north to south. The city gives its age as roughly 800 years, a local estimate with no stated dating method behind it, so treat it as tradition rather than a measurement.\n\nIt is not fully well. The city's own record describes thinning leaf density in recent years, worst on the northern of its two trunks, where dead branches are advancing and support chains and iron braces now hold the splitting wood together. That is decline under active care, not death, and it is worth saying plainly rather than photographing around.\n\nDesignated a Hyogo Prefecture cultural property in 1938 and upgraded to a National Natural Monument in 1951, it stands in the centre of Noza, a small settlement in the Yabu hills. The city's history office lists a contact number for visit enquiries rather than open directions, worth a call ahead rather than a guarantee of an open gate.",
+      "story": "The seeds of this kaya spiral to the left instead of the right. Only four trees like it are known in Japan, and the form has its own name, Hidarimakigaya, the left-spiralling kaya.\n\nThe Japanese nutmeg-yew is roughly 26 metres tall and 7.35 metres round, and it splits into two trunks about 3.7 metres up. The city gives its age as roughly 800 years, without saying how that was worked out. Its leaves have been thinning in recent years, mostly on the northern trunk, and chains and iron braces hold the splitting wood together. It has been a national natural monument since 1951.",
       "photo": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Takinoya_no_Hidarimakigaya_G.jpg",
         "license": "CC BY-SA 4.0",
@@ -139,10 +139,10 @@
         "https://tanshin-kikin.jp/tajima/993"
       ],
       "access": "Free, within the grounds of Ashika Shrine, open to the public.",
-      "transport": "Rural Asago/Yabu border area, Hyogo Prefecture; no train or bus stop confirmed. Straight-line distance is 8.8km from Yabu's yab_002 (Takinoya no Hidarimakigaya) and 14.5km from yab_001, both closer than the 23.4km to Asago's own published tree (asg_001) in Itoi Gorge; despite the administrative address being Asago City, the geography argues for joining Yabu rather than Asago.",
+      "transport": "Rural Asago/Yabu border area, Hyogo Prefecture. About 8.8 km in a straight line from Takinoya no Hidarimakigaya.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "When it was listed in 1928 this was called the finest zelkova in Hyogo Prefecture. It has lost about a third of its height since.\n\nYashiro-no-Okeyaki grows at the foot of Mount Babayama on the grounds of Ashika Shrine. The national register measured it at designation on 24 March 1928: roughly 17.6 metres round at the roots, 12.7 where the roots become trunk, 8.1 metres at a metre and a half up, and close to 30 metres tall. Only the last of those figures moved. Typhoon damage and building work on the shrine ground hollowed the trunk out, and the tree now reaches about 20 metres. The 8.1 metre girth was taken again by a Tajima heritage survey and came back the same.\n\nIts age is put at a thousand years and some hundreds more, which is as far as anyone will commit. There is no planting record behind it, so the range stays wide here rather than being tidied into a number.\n\nIt did not get through the last century unaided. Asago carried out major restoration work in 1988 with national and prefectural money and has kept up trunk preservation since, which is why a hollow tree of this age still holds a full crown.\n\nFree, on open shrine ground in Yashiro, about nine kilometres from the spiral-grained kaya at Takinoya.",
+      "story": "When this zelkova became a protected monument in 1928 it was called the finest in Hyogo Prefecture. It was close to 30 metres tall then. Typhoon damage and building work on the shrine grounds hollowed out the trunk, and the tree is now about 20 metres tall. Asago carried out major restoration work in 1988, and it still has a full crown.\n\nThe trunk is 8.1 metres round at a metre and a half up, the same as in 1928. At the roots it was about 17.6 metres. Its age is put at a thousand years and some hundreds more, an estimate with no planting record behind it.",
       "best_time": {
         "months": [
           11
@@ -176,7 +176,7 @@
         "address": "Naka, Oya-cho, Yabu City, Hyogo Prefecture, Japan (hillside behind a former school)",
         "latitude": 35.343,
         "longitude": 134.70672,
-        "neighbourhood": "Oya-cho, Yabu City, about 0.8km from Tarumi-no-Ozakura (yab_001)"
+        "neighbourhood": "Oya-cho, Yabu City"
       },
       "verified_sources": [
         "https://bunka.nii.ac.jp/heritages/detail/202216",
@@ -184,11 +184,11 @@
         "https://online.bunka.go.jp/heritages/detail/202216 (trunk about 5 m at breast height, height about 16 m, root circumference about 7 m)",
         "https://online.bunka.go.jp/heritages/detail/202216"
       ],
-      "access": "Free, locally revered as a sacred tree; stands on a mountainside behind a former school. No confirmed parking or maintained path noted by the local tourism board, but no restriction or gate mentioned either.",
-      "transport": "Oya-cho, Yabu City, Hyogo Prefecture; no train or bus stop confirmed. Only about 0.8km from Yabu's own published Tarumi-no-Ozakura (yab_001), easily the closest joinder of this batch.",
+      "access": "Free. Locally revered as a sacred tree. It stands on a mountainside behind a former school. There may be no parking and no maintained path.",
+      "transport": "Oya-cho, Yabu City, Hyogo Prefecture. About 0.8 km from Tarumi-no-Ozakura.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "There is no shrine here, no gate and no hall. The tree is the sacred object itself.\n\nKuchioya no O-Abemaki grows on a mountainside behind a former school in Naka, in Oya, and the district has long treated it as a dwelling place of the gods rather than as decoration around a building. It is an abemaki, the oriental cork oak, a species whose bark thickens into deep corky ridges and which in Japan almost never reaches this size. The national register, which made it a Natural Monument on 9 June 1951, records 5.6 metres round, about 16 metres tall and an age near 400 years. Yabu's own tourism association publishes the same three figures and calls it a rare giant of its kind.\n\nFour centuries is long enough to outlast the institutions that grow up beneath a tree. The school it stands behind is a former school now. The oak is still there.\n\nGo prepared to walk uphill without help. There is no marked path and no confirmed parking, and nobody has put a fence or a fee between you and it. The tourism board lists it as a going concern; if you get there and find otherwise, tell us. It is 800 metres from Tarumi-no-Ozakura, which makes the pair of them one stop rather than two.",
+      "story": "People in this district have long treated this oak as a dwelling place of the gods. There is no shrine building or gate beside it, because the tree itself is sacred.\n\nIt is an oriental cork oak, with bark that grows into deep corky ridges. The species almost never gets this big in Japan. This one is 5.6 metres round and about 16 metres tall, and the national register puts its age at close to 400 years. It has been a national natural monument since 9 June 1951.",
       "photo": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Kuchioya_no_O-Abemaki_B.jpg",
         "license": "CC BY-SA 4.0",

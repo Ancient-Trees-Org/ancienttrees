@@ -1242,6 +1242,38 @@ def check_no_reader_talk_in_a_visitors_tree():
     return out
 
 
+_WORK_NOTE = re.compile(
+    r"\b[a-z]{3}_\d{3}\b|\bthis pass\b|\bnot fetched\b|\bwriter must\b|\bsee notes\b|\bOSM\b|"
+    r"\bthis session\b|\bhard rule\b|\bvia Wayback\b|\bnot (?:independently )?verified\b|"
+    r"\bunverified\b|\balready[- ]published\b|\bour (?:pin|sources)\b|\bthe pin\b(?! oak)|\btell us\b")
+
+
+def check_no_work_notes_in_visitor_info():
+    """The fields a visitor reads hold no notes to ourselves.
+
+    2026-12-16: some 1,080 access, transport and recognition lines said things
+    like "stop not verified this pass" or "400 m from ber_013". They came from
+    research notes copied into public fields. A doubt that matters to a
+    visitor is said plainly ("it is not known whether the garden is open");
+    everything else belongs in `notes`.
+    """
+    out = []
+    for path in sorted(glob.glob("data/cities/*.json")):
+        with open(path, encoding="utf-8") as fh:
+            city = json.load(fh)
+        for tree in city.get("trees", []):
+            place = tree.get("location") or {}
+            for field, text in (
+                [(k, tree.get(k)) for k in ("species", "age_estimate", "how_to_recognise", "access", "transport")]
+                + [(k, place.get(k)) for k in ("address", "neighbourhood")]
+            ):
+                m = _WORK_NOTE.search(str(text or ""))
+                if m:
+                    out.append("%s/%s: %s holds a note to ourselves (%r); visitors read this field, move it to notes"
+                               % (city.get("city", path), tree.get("id"), field, m.group(0)))
+    return out
+
+
 def check_no_invitation_to_harm_the_tree():
     """Never ask a reader to do something that damages the tree, and do not
     replace it with a warning either: just do not bring it up.
@@ -4337,6 +4369,7 @@ def main():
                 + check_no_invitation_to_harm_the_tree()
                 + check_no_colon_reveal_in_an_indexed_story()
                 + check_no_reader_talk_in_a_visitors_tree()
+                + check_no_work_notes_in_visitor_info()
                 + check_tree_name_fits_a_title()
                 + check_no_new_thin_places()
                 + check_no_null_objects()

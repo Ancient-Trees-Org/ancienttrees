@@ -41,7 +41,7 @@
         "longitude": 14.401725,
         "neighbourhood": "Piano di Sorrento (adjoining Sorrento, on the peninsula)"
       },
-      "story": "Three metres and eighteen centimetres round, and it stops at eleven metres tall. This holm oak spent its life spreading instead of climbing, on a terrace above Piano di Sorrento with the Bay of Naples in front of it and Vesuvius across the water.\n\nThe ground belonged to Giovanni Andrea De Sangro, Prince of Fondi, who built the villa in 1840. The garden around it was laid out in 1875. Italy's national monumental-tree register and the Regione Campania's own card for this oak agree on its measurements to the centimetre and put its age at roughly 150 years, which would make it a planting of that first garden or something a little later. Nobody has counted the rings, so the date stays an approximation, exactly as the register leaves it.\n\nThe villa passed to the comune, was restored in the 1990s and now holds the Georges Vallet archaeological museum, so the oak keeps company with Roman finds dug out of the peninsula. The park is free to walk.\n\nOne thing to expect: the two official records place this tree about 60 metres apart, both inside the same small park, so the pin gets you to the terrace rather than to the trunk. It is a short look around.\n\nThe tree is in Piano di Sorrento, not in Sorrento itself: one Circumvesuviana stop from Sorrento station, then ten minutes on foot.",
+      "story": "This holm oak has spread wide instead of growing tall. It is 3.18 metres round and only eleven metres high, on a terrace over the Bay of Naples, across from Vesuvius.\n\nGiovanni Andrea De Sangro, Prince of Fondi, built the villa in 1840, and the garden was laid out in 1875. Italy's national register estimates the oak at about 150 years old, so it may have been planted for that garden or a little later. The villa now belongs to the town and holds the Georges Vallet museum, with Roman finds from the peninsula.",
       "verified_sources": [
         "https://agricoltura.regione.campania.it/foreste/monum/scheda_64.html",
         "data/research/sorrento-register-candidates.json (Italy MASAF national monumental trees register, sheet 14/G568/NA/15)"
@@ -59,7 +59,7 @@
       "height_m": 11.0,
       "verify_notes": "Height 11.0 m from the italy-masaf register, matched on our own pin (0 m away).",
       "girth_cm": 318,
-      "how_to_recognise": "You can recognise it by the shape, 3.18 metres round and stopping at eleven metres, spread rather than tall. It stands on the terrace over the bay, and the two official records place it 60 metres apart.",
+      "how_to_recognise": "You can recognise it by the shape, 3.18 metres round and stopping at eleven metres, spread rather than tall. It stands on the terrace over the bay.",
       "official_register": {
         "name": "Alberi monumentali della Campania (Regione Campania)",
         "url": "https://agricoltura.regione.campania.it/foreste/monum/scheda_64.html"
@@ -78,7 +78,7 @@
         "longitude": 14.401667,
         "neighbourhood": "Piano di Sorrento (adjoining Sorrento, on the peninsula)"
       },
-      "story": "In 2014 the WWF called the pines of Villa Fondi the last of their kind left standing in the built-up area on the tufa slope of Piano di Sorrento, and objected to a plan to cut them back hard. The Soprintendenza confirmed the villa and its park trees were protected. The pruning did not happen.\n\nThis is the largest of them. It measures 4.18 metres round and twenty metres tall, carrying the flat spreading head that stone pines grow into once they have the room. The national register and the Regione Campania card give those figures identically and put the tree at around 150 years, presumably a planting of the garden laid out in 1875 around the De Sangro family's villa of 1840.\n\nIts health has been a local subject. A 2020 description of the garden mentions a big pine on the sea-facing western side, put at roughly 200 years old, attacked by bark beetles and saved by dendrosurgery. Whether that account is about this exact pine is not clear: it names a different pine species than the register does, and the garden may hold more than one old specimen. Nothing on record says the registered tree has gone.\n\nIt stands in the same free public park as the holm oak, beside the Georges Vallet archaeological museum, in Piano di Sorrento. From Sorrento it is one Circumvesuviana stop and a ten-minute walk.",
+      "story": "In 2014 there was a plan to cut back the pines of Villa Fondi hard. The WWF objected and called them the last ones left in the built-up part of this slope. The heritage authority confirmed that the trees were protected, and the pruning did not go ahead.\n\nThis stone pine is the largest of them, 4.18 metres round and 20 metres high. The national register estimates it at around 150 years, so it was probably planted with the garden of 1875. A description from 2020 tells of a big pine of about 200 years on the sea side that was saved from bark beetles, but it is not certain that this is the same tree.",
       "verified_sources": [
         "https://agricoltura.regione.campania.it/foreste/monum/scheda_29.html",
         "data/research/sorrento-register-candidates.json (Italy MASAF national monumental trees register, sheet 01/G568/NA/15)",
@@ -116,7 +116,7 @@
         "longitude": 14.418836,
         "neighbourhood": "Piano di Sorrento (adjoining Sorrento, on the peninsula)"
       },
-      "story": "The cemetery opened in 1876, and by the account the register recorded this cypress went into the ground the same year. It has stood over every burial the place has ever had.\n\nThat dating comes from local testimony rather than a document, which the Regione Campania card says openly; it calls the tree over 130 years old at its last update, which puts it near 150 now. Measured rather than remembered: 2.66 metres round and ten metres tall, figures the national register and the regional card give identically.\n\nAt that girth an Italian cypress reads as a column rather than the thin dark spire the species is usually planted as. Two more cypresses in this same cemetery are on the national register, at 2.70 and 3.25 metres round, so the thickest trunk you see here is not this one. Go by the coordinates instead, and give yourself a minute: the two official records for this tree sit about 90 metres apart inside the grounds.\n\nPiano di Sorrento's municipal cemetery is a free, everyday public place, open through the daylight hours the comune sets, which shift with the season. It is a working cemetery, so the usual quiet applies.\n\nThe walk is in Piano di Sorrento rather than Sorrento: one Circumvesuviana stop from Sorrento station, then about fifteen minutes uphill on Via Gennaro Maresca.",
+      "story": "According to local people this cypress was planted in 1876, the year the cemetery around it opened. No document proves it, and the region of Campania says only that the tree is over 130 years old.\n\nIt is a Mediterranean cypress, 2.66 metres round and ten metres high, so thick that it looks more like a column than a thin spire. Two others here are protected too, and both have a thicker trunk.",
       "verified_sources": [
         "https://agricoltura.regione.campania.it/foreste/monum/scheda_38.html",
         "data/research/sorrento-register-candidates.json (Italy MASAF national monumental trees register, sheet 05/G568/NA/15)"
@@ -153,7 +153,7 @@
         "longitude": 14.417128,
         "neighbourhood": "Piano di Sorrento (adjoining Sorrento, on the peninsula)"
       },
-      "story": "The register lists this plane as a landmark rather than a specimen: it is how you know you have reached the second-to-last bend on the climb to the cemetery. A century of shade on a steep road earns a tree that job.\n\nLocal testimony recorded by the Regione Campania puts the planting at around 1920, so roughly 105 years, and nobody holds a document proving it. What is measured rather than remembered: 2.95 metres round and ten metres tall, identical in the national register and the regional card, whose coordinates land within five metres of each other. You will not have to hunt for this one.\n\nA second plane stands beside it with a slimmer trunk, and the registered tree is the more imposing of the pair. At the last survey in 2020 its crown carried no dead stubs, which for a tree working a hot roadside on the Sorrentine peninsula is a better report than it sounds.\n\nVia Gennaro Maresca is a public street in Piano di Sorrento, the comune next door to Sorrento, not Sorrento itself: one Circumvesuviana stop from Sorrento station, then about twelve minutes on foot uphill. Keep going for a few more minutes and you reach the cemetery cypress, which makes the two of them one short climb rather than two errands.",
+      "story": "On the climb to the cemetery, this plane tree tells you that you have reached the second-to-last bend. The national register lists it as a landmark for that reason.\n\nLocal people say it was planted around 1920. It is a London plane with a trunk 2.95 metres round. A second, slimmer plane grows next to it. At the last survey, in 2020, there were no dead branch stumps in the crown.",
       "verified_sources": [
         "https://agricoltura.regione.campania.it/foreste/monum/scheda_40.html",
         "data/research/sorrento-register-candidates.json (Italy MASAF national monumental trees register, sheet 07/G568/NA/15)"
@@ -190,14 +190,14 @@
         "longitude": 14.419444,
         "neighbourhood": "Piano di Sorrento (adjoining Sorrento, on the peninsula)"
       },
-      "story": "Sorrento's other cemetery cypress measures 2.66 metres round. This one is thicker: 3.25 metres, the widest trunk the national register lists in Piano di Sorrento's Cimitero Comunale, registered as Cipresso n. 2 alongside two siblings.\n\nThe dating is the same local testimony that covers all three: verbal accounts place the planting in 1876, the year the cemetery itself opened, which the Regione Campania's own card repeats and calls over 130 years old at its last update, nearer 150 now. No document backs the year, only memory passed down with the ground.\n\nAt over three metres round, an Italian cypress this thick reads as a squat column rather than the narrow dark spire the species is usually planted as elsewhere on the peninsula. The two official surveys of this tree, the national register and the regional card, disagree by 25 to 30 metres on exactly where in the cemetery it stands, so the pin here is honestly approximate rather than exact.\n\nPiano di Sorrento's municipal cemetery is free and open through the comune's daylight hours, one Circumvesuviana stop from Sorrento station and about fifteen minutes on foot up Via Gennaro Maresca, the same walk as its two sibling cypresses.",
+      "story": "This is the thickest of the three protected cypresses in the cemetery of Piano di Sorrento, 3.25 metres round and ten metres high. The other two measure 2.66 and 2.70 metres. Mediterranean cypresses are usually thin and pointed, and this one has become a squat column.\n\nLocal people say all three were planted when the cemetery opened in 1876. There is no document to prove it. The region of Campania says over 130 years old.",
       "verified_sources": [
         "https://agricoltura.regione.campania.it/foreste/monum/scheda_65.html",
         "data/registers/italy-masaf.json (sheet 05/G568/NA/15, girth 325 cm, 40.629361/14.419611)",
         "https://agricoltura.regione.campania.it/foreste/monum/scheda_65.html (Coord GPS 40.629167, 14.419444)"
       ],
       "access": "Free, public municipal cemetery, open daily during standard daylight hours set by the Comune di Piano di Sorrento (hours vary seasonally). No permission needed to enter.",
-      "transport": "Circumvesuviana train from Sorrento station to Piano di Sorrento station, then about 15 minutes on foot uphill via Via Gennaro Maresca (same stop and walk as the already-published Cemetery Cypress, srn_003).",
+      "transport": "Circumvesuviana train from Sorrento station to Piano di Sorrento station, then about 15 minutes on foot uphill via Via Gennaro Maresca.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
@@ -209,7 +209,7 @@
       "height_m": 10.0,
       "girth_cm": 325,
       "verify_notes": "Thickest of three cypresses the national MASAF register lists in this cemetery ('Cipresso n. 2 del Cimitero comunale'), the others being the already-published srn_003 (266 cm, 'n. 1') and srn_006 (270 cm, 'n. 3'). Regione Campania's scheda_65 (directly fetched) gives the same girth (325 cm) and the same 1876 planting tradition as srn_003. MASAF coordinates 40.629361/14.419611 vs Regione Campania 40.629167/14.419444 sit 25-30 m apart, hence approximate.",
-      "how_to_recognise": "You can recognise it as the thickest cypress in the cemetery, 3.25 metres round against the others' 2.66 and 2.70, a squat column rather than a spire. The records place it 30 metres apart, so look around.",
+      "how_to_recognise": "You can recognise it as the thickest cypress in the cemetery, 3.25 metres round against the others' 2.66 and 2.70, a squat column rather than a spire.",
       "official_register": {
         "name": "Alberi monumentali della Campania (Regione Campania)",
         "url": "https://agricoltura.regione.campania.it/foreste/monum/scheda_65.html"
@@ -234,14 +234,14 @@
         "longitude": 14.419191,
         "neighbourhood": "Piano di Sorrento (adjoining Sorrento, on the peninsula)"
       },
-      "story": "Behind the cemetery's large chapel, at the gate on the main avenue, stands the third of Piano di Sorrento's registered cypresses: 2.70 metres round, a hand's width thicker than the smallest of the three and a metre short of the biggest.\n\nVerbal testimony gives all three the same birth year, 1876, when the Cimitero Comunale itself opened, a dating the Regione Campania's own tree card repeats rather than independently confirms. That makes it over 130 years old at the register's last update, closer to 150 by now, the same honest caveat that applies to its two neighbours.\n\nWhat sets this one apart, beyond its girth, is that it comes with an actual landmark: the register places it specifically at the gate on the main avenue behind the large chapel, rather than leaving a visitor to guess between three near-identical trunks. The two official surveys of its position agree within about five metres, tighter than either of its siblings manages, though the pin still reads approximate rather than confirmed.\n\nPiano di Sorrento's municipal cemetery is free, open through the comune's daylight hours, one Circumvesuviana stop from Sorrento station and about fifteen minutes uphill on Via Gennaro Maresca.",
+      "story": "Of the three old cypresses in this cemetery, this is the one at the gate on the main avenue, behind the large chapel. According to local people all three were planted in 1876, the year the cemetery opened, and the region of Campania gives the same date. It is 2.70 metres round and ten metres high.",
       "verified_sources": [
         "https://agricoltura.regione.campania.it/foreste/monum/scheda_39.html",
         "data/registers/italy-masaf.json (sheet 06/G568/NA/15, girth 270 cm, 40.628764/14.419186)",
         "https://agricoltura.regione.campania.it/foreste/monum/scheda_39.html (Coord GPS 40.628722, 14.419191; card: gate on the main avenue behind the large chapel)"
       ],
       "access": "Free, public municipal cemetery, open daily during standard daylight hours set by the Comune di Piano di Sorrento (hours vary seasonally). No permission needed to enter.",
-      "transport": "Circumvesuviana train from Sorrento station to Piano di Sorrento station, then about 15 minutes on foot uphill via Via Gennaro Maresca (same stop and walk as the already-published Cemetery Cypress, srn_003).",
+      "transport": "Circumvesuviana train from Sorrento station to Piano di Sorrento station, then about 15 minutes on foot uphill via Via Gennaro Maresca.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
@@ -279,13 +279,13 @@
         "longitude": 14.424166,
         "neighbourhood": "Vallone San Giuseppe, Piano di Sorrento"
       },
-      "story": "The streets here are named after the dirt. Via Creta means clay, and clay is what was dug out of this valley to make bricks. It is also the ground this oak has spent its whole life in.\n\nIt is a rovere, a sessile oak, 3.33 metres around the trunk according to Campania's regional card for it and 3.46 according to the national register, which is a thirteen-centimetre argument between two arms of the same state. It grew tall and straight rather than spreading, and about seven metres up the trunk divides into two main limbs. Around it stand hazels and a handful of other oaks on the steep left bank of a torrent that rises fifty metres higher, at the springs of Monte Vicalvano.\n\nThat company is a remnant rather than a wood, which is part of why one oak on a stream bank ended up on a national register at all.\n\nThe regional card calls it secolare, century-old, and offers no better number, so neither do we: over a hundred years, and nobody has said how much over. The most recent word on it is the 2008 regional survey the register was built from. Nothing suggests it has been lost, and it stands in a sheltered valley rather than on an exposed street. If you walk up from the station and find it there, we would like to hear.",
+      "story": "Clay for bricks was once dug out of this valley, and a street here is still called Via Creta, after the clay. This sessile oak grew up on that ground, on the steep bank of a stream, with hazels and a few other oaks around it.\n\nThe region of Campania says it is more than a hundred years old and does not get more precise than that. Its trunk is 3.33 metres round according to the region and 3.46 according to the national register. About seven metres up it divides into two big limbs. The whole tree is 15 metres high.",
       "how_to_recognise": "You can recognise it by the trunk, 3.33 metres round, running straight up and forking into two main limbs about seven metres above the ground. It stands among hazels on the steep left bank of the stream, just off Via Artemano.",
       "verified_sources": [
         "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/11260",
         "http://www.agricoltura.regione.campania.it/foreste/monum/scheda_46.html"
       ],
-      "access": "Free, public ground. The tree stands beside Strada Comunale/Via Artemano, an ordinary public residential road (confirmed via OpenStreetMap: highway=residential and highway=footway, no access= restriction tagged) that runs within about 20-30 metres of the tree's registered coordinate, on the edge of a small country lane above a stream valley. No gate, ticket or reception desk.",
+      "access": "Free, public ground. The tree stands beside Strada Comunale/Via Artemano, an ordinary public residential road above a stream valley. No gate, ticket or reception desk.",
       "transport": "Roughly 1.5 km, mostly uphill, from Piano di Sorrento's Circumvesuviana station; walkable in about 25-30 minutes or a short drive/taxi.",
       "photo": {
         "url": null,

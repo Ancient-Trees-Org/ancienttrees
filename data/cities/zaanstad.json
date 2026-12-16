@@ -39,7 +39,7 @@
         "longitude": 4.841375,
         "neighbourhood": "Zaandam"
       },
-      "story": "This tree's own file cannot agree with itself about its age. The register's planting band puts it in the 1880s, while the note underneath says the cemetery dates from the early twentieth century and that the copper beech was planted when the cemetery was. Nobody has reconciled the two, so the age here is a range rather than a date, and the later reading would make it younger still.\n\nWhat is not in doubt is that it was planted as one of a set. The register reckons there were once several copper beeches along the avenues of this burial ground, and five of them still stand further east, listed under a number of their own. This one has the middle of the ground to itself.\n\nA copper beech is a colour mutation of the ordinary green beech. The purple pigment masks the chlorophyll underneath, so the dark form grows a shade less vigorously than a green one and rarely wins a fight in a wood. Nurseries propagate the good ones by grafting, because seedlings are a lottery. Which is to say that almost every large copper beech you meet is somewhere a person decided to put one, and a cemetery avenue was exactly that kind of decision.\n\nYou will find it in the middle of the burial ground off the Zuiddijk in Zaandam, open in daylight. Only the national register describes this tree.",
+      "story": "Several copper beeches once lined the avenues of this cemetery. This one stands by itself in the middle, and five others are left further east.\n\nThe national tree register contradicts itself about the age. It puts the planting in the 1880s, but also says the beech was planted along with the cemetery in the early twentieth century. The trunk is 3.10 metres round.\n\nCopper beeches are a purple form of the ordinary beech. Nurseries graft the good ones, because seedlings don't reliably come out the same.",
       "best_time": {
         "months": [
           5
@@ -81,7 +81,7 @@
         "longitude": 4.823561,
         "neighbourhood": "Zaandam"
       },
-      "story": "A plane tree handles dirty air by taking its skin off. The bark comes away in irregular plates, carrying the year's soot and grime with it, which leaves the trunk mottled in olive, cream and grey and is the reason this species ended up lining the streets of every industrial city in Europe.\n\nZaandam was a good place to need that trick. The Zaan district ran first on wind and then on coal: hundreds of mills sawing timber, crushing seed for oil and grinding pigment for paint, and after them the cocoa and biscuit works whose smell still carries across the town on the right wind. The register puts this plane's planting between 1900 and 1910, which sets it down in the middle of all that.\n\nEverything around it has since changed. The register's note on the tree is really a note about its neighbours: the Zaan bank is under heavy development, and this early twentieth-century plane has outlasted those developments for well over a century now. The mills, the wharves and most of what it was planted beside have gone.\n\nPlanes are hybrids, oriental plane crossed with American sycamore, and in city terms they are close to indestructible. Cut back to stumps they come again, which is precisely why councils keep planting them. This one stands on the public square at the Westzijde; the pin marks the square rather than the trunk itself.",
+      "story": "When this plane was planted, between 1900 and 1910 according to the national tree register, the Zaan was full of industry. Hundreds of mills had sawn timber, pressed oil and ground pigment for paint here, and cocoa and biscuit factories came after them. Most of what stood around the tree has gone since.\n\nThe trunk is 3.65 metres round and the tree is 18 metres tall. Planes shed their bark in plates, and the soot goes with it. That helped make them a common street tree in Europe's industrial cities.",
       "verified_sources": [
         "https://www.monumentalebomen.nl/",
         "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1690795&outFields=*&f=json"
@@ -96,7 +96,7 @@
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
-      "how_to_recognise": "You can recognise it by bark flaking off in irregular olive, cream and grey plates. It stands on the public square at the Westzijde; the pin marks the square, not the trunk itself.",
+      "how_to_recognise": "You can recognise it by bark flaking off in irregular olive, cream and grey plates. It stands on the public square at the Westzijde.",
       "official_register": {
         "name": "Landelijk Register Monumentale Bomen (Bomenstichting), no. 1690795",
         "url": null
@@ -117,7 +117,7 @@
         "longitude": 4.772063,
         "neighbourhood": "Westzaan"
       },
-      "story": "A fungus at the foot of a tree is the last thing to appear, not the first. By the time brackets are showing at the base, the organism has usually been working through the roots and the butt of the trunk for years, and what you can see is only its fruit.\n\nThat is roughly the story the register tells here. After a century of standing quietly in the green strip of the Kerkbuurt, this horse chestnut has gone downhill sharply in the last few years, and the inspectors think the heavy fungal growth at its base is the likely reason. They are careful about it: possibly, they write, not certainly.\n\nThey put the planting at around 1925, which makes the timing tidy to the point of being irritating. It is faltering at almost exactly a hundred. A horse chestnut does not read as an ancient tree at that age, but a hundred years is a long working life for one standing in a village verge.\n\nWestzaan is a ribbon village strung along a single old road, and the Kerkbuurt is its church quarter. Nothing in the register says this tree is coming down, but one in that condition is worth going to see sooner rather than later. It still flowers white in May and it still drops conkers in autumn.\n\nThe national register is the only source that describes it, so if you know its history, tell us.",
+      "story": "This horse chestnut has gone downhill in the last few years, after about a century in the green strip of Westzaan's church quarter. The inspectors think the fungus growing heavily at its base is possibly the cause.\n\nThey estimate that it was planted around 1925. The trunk is 3.37 metres round and the tree is 18 metres tall. In May it has white flowers, and in autumn it drops conkers.",
       "verified_sources": [
         "https://www.monumentalebomen.nl/",
         "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1693432&outFields=*&f=json"

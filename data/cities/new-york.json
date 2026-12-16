@@ -250,7 +250,7 @@
         "longitude": -73.80930012,
         "neighbourhood": "Flushing, Queens"
       },
-      "story": "This linden is a leftover from a 19th century nursery business rather than a park planting, standing 75 feet north of a restroom next to Kissena Park's tennis courts on land that was once part of Samuel Bowne Parsons's commercial tree nursery. Parsons, whose family also planted Manhattan's Hangman's Elm-era Washington Square trees and much of Central Park's original stock, ran one of the era's most important import operations from this site starting in the 1870s, bringing Japanese maples to America for the first time and propagating rhododendrons at commercial scale. After Parsons died in 1906, the city absorbed part of his former grove into what became Kissena Park, and this Manchurian linden, a species native to forests spanning China, Korea and Russia's far east, is one of more than 100 imported tree varieties that trace back to the original nursery grounds still growing in the park today. It carries Great Tree status as a living fragment of Flushing's forgotten reputation as America's premier 19th century horticultural center, a history most visitors to the tennis courts beside it have no reason to suspect.",
+      "story": "Kissena Park's tennis courts lie on what used to be the tree nursery of Samuel Bowne Parsons, and this Manchurian linden is left over from it. From the 1870s Parsons ran one of the most important plant import businesses of his time here. He brought the first Japanese maples to America.\n\nAfter he died in 1906 the city made part of his land into the park. More than 100 kinds of imported trees from the nursery are said to grow there still. The linden comes from China, Korea and the far east of Russia. It is thought to be 120 to 150 years old, going by the years the nursery was active, and its trunk is about 5 metres round.",
       "verified_sources": [
         "https://www.nycgovparks.org/facilities/great-trees/50",
         "https://itsinqueens.com/intheloop-queens-is-home-to-18-new-members-of-the-great-trees-of-new-york-city-list/",
@@ -334,7 +334,7 @@
         "longitude": -74.0882007,
         "neighbourhood": "Grymes Hill, Staten Island"
       },
-      "story": "This yew is one of 144 evergreens planted in 1920 around a glacial boulder called Sugar Loaf Rock, each tree standing as a living memorial to a Staten Island resident killed in the First World War. A plaque at the boulder names every soldier the grove commemorates, making Hero Park one of the more literal war memorials in New York City: not statues or a wall of names alone, but a planted forest where each individual tree corresponds to an individual death, a practice with a documented precedent in similar WWI memorial tree plantings elsewhere in the country around the same period. European yews are exceptionally long lived and slow growing, a species choice that all but guaranteed this planting would still be standing a century later, evergreen through every winter since 1920 the way the soldiers it honors never got to see. At just over a century old it is younger than most other trees on this list, but its age is not really the point; the grove was planted to hold a specific memory in place, and a century on, it still does.",
+      "story": "In 1920 Staten Island planted 144 evergreens around a glacial boulder called Sugar Loaf Rock, one for each resident killed in the First World War. This European yew is one of them. A plaque on the boulder names all the soldiers.\n\nOther American towns planted memorial trees in the same years. Yews grow slowly and live very long, and after a century this one is 1.28 metres round.",
       "verified_sources": [
         "https://www.nycgovparks.org/facilities/great-trees/121",
         "https://www.nycgovparks.org/parks/hero-park/history",
@@ -383,7 +383,7 @@
         "longitude": -73.880341,
         "neighbourhood": "Bronx Park"
       },
-      "story": "This oak grows in the middle of the Spicebush Trail inside the Thain Family Forest, a 50 acre stretch of the New York Botanical Garden that has never been logged and represents the largest surviving remnant of the woodland that once covered most of New York City before European colonization. The Botanical Garden was deliberately sited here in 1895 specifically because this forest already existed, a decision that preserved a functioning fragment of pre-colonial Lenapehoking rather than planting a garden from scratch. At a trunk diameter over five feet, this red oak, designated a Great Tree in 2024, ranks among the largest and most accessible specimens in a forest that also holds tulip trees, sweetgums, hemlocks and beeches estimated at up to 300 years old in less visited sections. Red oaks support more moth and butterfly species as larval hosts than almost any other tree genus in the northeastern United States, more than 400 by some counts, making this single oak a small ecosystem of its own even before accounting for its age or size.",
+      "story": "The forest around this red oak has never been logged. It covers 20 hectares and is the largest piece left of the woods that grew over most of New York City before the Europeans came. The New York Botanical Garden was put here in 1895 because of it.\n\nThe oak is estimated at 150 to 200 years old and is one of the largest trees in the forest, with a trunk over 1.5 metres through. It was named a Great Tree in 2024. By some counts more than 400 kinds of moths and butterflies lay their eggs on oaks in the northeastern United States.",
       "verified_sources": [
         "https://www.nycgovparks.org/facilities/great-trees/79",
         "https://en.wikipedia.org/wiki/Thain_Family_Forest",
@@ -424,7 +424,7 @@
         "longitude": -73.89424523,
         "neighbourhood": "Van Cortlandt Park, Bronx"
       },
-      "story": "This tree grows on the east lawn of the Van Cortlandt House, built in 1748 and the oldest building still standing in the Bronx, and local tradition holds that a member of the Van Cortlandt family planted it themselves, though no source confirms exactly when. Red horse chestnuts are themselves a hybrid, a cross between the European horse chestnut and a red-flowered American buckeye species, bred for ornamental gardens rather than found in the wild, which means whoever planted this one chose it deliberately for its spring flowers rather than letting it seed in naturally. At nearly 88 feet tall with a trunk over three feet across, it has grown large enough to be one of three horse chestnuts at the house included in the NYC Parks Great Trees registry, all three now part of a Great Tree Clone Program in which cuttings are propagated and planted at new sites around the city, extending the genetic line of trees like this one even as the originals eventually age out. Van Cortlandt House operated as a Revolutionary War-era headquarters at times for both American and British forces, meaning this tree, whatever its precise age, grows on ground that has seen the city's founding conflict up close.",
+      "story": "The Van Cortlandt House, built in 1748, is the oldest building in the Bronx, and during the Revolutionary War both American and British forces used it as a headquarters. By tradition a member of the Van Cortlandt family planted this red horse chestnut on its east lawn. The year is not known, but the tree is thought to be over a century old.\n\nIt is a garden hybrid of the European horse chestnut and a red-flowered American buckeye, nearly 27 metres tall and about a metre through the trunk. It is one of three horse chestnuts at the house on the city's list of Great Trees. Cuttings from them are grown and planted elsewhere in New York.",
       "verified_sources": [
         "https://www.nycgovparks.org/facilities/great-trees?id=22",
         "https://en.wikipedia.org/wiki/Van_Cortlandt_House",
@@ -509,7 +509,7 @@
       "transport": "72nd Street (Metro B/C), 8 min walk",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "Two American elms grow straight out of exposed bedrock east of Central Park's Mall, their roots spread flat across the rock like something poured rather than planted. NYC Parks designates them as two separate Great Trees, ids 38 and 39, but they stand close enough on the same outcrop that almost nobody visits one without the other.\n\nThe rock underneath predates both trees by a margin that makes their own age beside the point. This is Manhattan schist, some of it dated by geologists at over a billion years old, exposed here by the same nineteenth century landscaping that shaped the rest of the park. The trees carry no planting record of their own, each roughly 78 feet tall, trunks gnarled from decades of finding purchase where there is barely any soil to root in.\n\nWhat they prove is less about age than persistence. An elm in open parkland can be felled by disease or storm in a season. One growing out of solid rock has already solved a harder problem, and its awkward, rock gripping shape is the visible record of that fight.\n\nThey sit a few hundred metres from the Mall's elm allee and about 600 metres from the Ramble, an easy stop on the same walk through the park's oldest plantings.",
+      "story": "These two American elms grow on bare rock. There is hardly any soil, so their roots lie spread out flat over the stone. The rock is Manhattan schist, laid bare when Central Park was landscaped in the 19th century.\n\nEach elm is about 24 metres tall, with a gnarled trunk. When they were planted is not recorded. The city lists them as two separate Great Trees.",
       "notes": "Two American elms on the same bedrock outcrop, registered separately by NYC Parks (ids 38 and 39) but folded into one entry per the register-twin rule since a visitor sees them as one destination. No planting date for either. Coordinates are the Mall's known reference point rather than a surveyed point for the outcrop itself.",
       "photo": {
         "url": null,
@@ -602,7 +602,7 @@
         "longitude": -73.9913,
         "neighbourhood": "Greenwood Heights, Brooklyn"
       },
-      "story": "Brooklyn has two Camperdown elms, and genetically they are the same tree. Every Camperdown elm alive is a graft from one contorted branch found on a Scottish estate near Dundee in the 1830s, a mutation that cannot be grown from seed, so each specimen is a cutting of a cutting of that single original. The famous one stands behind the Boathouse in Prospect Park, planted in 1872. This one grows two miles south, inside Green-Wood, where Garden Path meets Pink Avenue.\n\nNobody wrote down when it went in. New York's Great Trees register named it in 1985 and recorded the species and the corner, not a date, and no later source has supplied one. What the sources do agree on is the order: this is the younger of the two, and old enough to be counted among Green-Wood's landmark trees. A precise year would have to be invented, so there is none here.\n\nThe shape carries it anyway. Camperdowns arch their limbs downward and tangle them into one another instead of reaching up, which makes a low dome you duck into rather than stand under, dark inside even at midday. Victorian day-trippers came out to this cemetery in numbers that helped make the public case for Brooklyn's parks, and they came for exactly this: a landscape with curiosities in it. Green-Wood is free and open daily, and the R train stops at the gate.",
+      "story": "Every Camperdown elm in the world comes from one crooked branch, found on an estate near Dundee in Scotland in the 1830s. The form cannot be grown from seed, so each tree is a graft of that original. The limbs arch down and tangle into each other until they make a low, dark dome.\n\nBrooklyn has two. The famous one was planted in Prospect Park in 1872. This one, in Green-Wood Cemetery, is the younger, but the year is not recorded. In Victorian times people came to the cemetery on day trips, in such numbers that it helped make the case for public parks in Brooklyn.",
       "verified_sources": [
         "https://web.archive.org/web/2024/https://www.nycgovparks.org/facilities/great-trees/12",
         "https://yourbrooklynguide.com/green-wood-cemetery/"
@@ -634,7 +634,7 @@
         "longitude": -73.9625,
         "neighbourhood": "Prospect Heights, Brooklyn"
       },
-      "story": "The largest Kansas hawthorn in the United States grows in Brooklyn, and the species normally gives up at around twenty feet. This one reached 35, on a 20 inch trunk under a 28 foot crown, and in 1985 the American Forestry Association named it a national champion. New York State has carried it on its Big Tree Register since 2009 as one of only two champion trees in the five boroughs. None of that was the plan. Rochester's parks department sent it down as a gift in 1912, and it was planted across from the Lily Pool at the Brooklyn Botanic Garden, which had opened to the public only a year or so before. It has stood there through everything the garden has become since.\n\nCrataegus coccinioides is a hawthorn of the American Midwest, a thorny, unfashionable small tree that most visitors walk past for eleven months of the year. October is the exception, when the leaves go scarlet and orange and the branches hang with dark crimson haws.\n\nEntry to the Garden is paid. The pin here sits at the Washington Avenue gate rather than at the tree, because no survey has recorded its coordinates: walk to the Lily Pool by the conservatory and look for the small tree carrying an unreasonable amount of fruit.",
+      "story": "In 1985 this was named the largest Kansas hawthorn in the United States. The species usually stops at about 6 metres, and this one has reached 10.7. It is also one of only two trees in New York City on the state's register of champion trees.\n\nRochester's parks department gave it to the Brooklyn Botanic Garden in 1912, soon after the garden opened. The species is a small thorny tree from the Midwest. In October its leaves turn scarlet and orange and it is covered in dark crimson fruit.",
       "best_time": {
         "months": [
           10
@@ -657,9 +657,9 @@
         "status": "missing"
       },
       "curation_status": "ai_generated",
-      "location_precision": "confirmed",
+      "location_precision": "approximate",
       "paid_entry": true,
-      "how_to_recognise": "You can recognise it in October by the dark crimson haws and scarlet leaves on a small thorny tree, 35 feet up from a trunk 20 inches round. It stands across from the Lily Pool by the conservatory.",
+      "how_to_recognise": "You can recognise it in October by the dark crimson haws and scarlet leaves on a small thorny tree, 35 feet tall on a trunk 20 inches through. It stands across from the Lily Pool by the conservatory.",
       "girth_cm": 160,
       "height_m": 10.7,
       "pin_source": {
@@ -682,7 +682,7 @@
         "longitude": -73.9629,
         "neighbourhood": "Prospect Heights, Brooklyn"
       },
-      "story": "This tree came from Rome in 1922, and one of its limbs now rests on a crutch. The Caucasian wingnut on the Flatbush Avenue side of the Brooklyn Botanic Garden, just north of the Rock Garden, has grown heavy enough that the garden props and cables its lower branches to stop them tearing out of the trunk. That trunk is the argument: the Garden calls it nearly nine feet through, the city's Great Trees register measures ten, and the two figures have never been reconciled. It stands about 60 feet tall and close to as wide, with roots surfacing in long ridged patterns that run out from the base across the ground.\n\nPterocarya fraxinifolia comes from the wet forests between the Black Sea and northern Iran and reached European gardens in 1782, which is how an Italian nursery came to have one to send. The name is literal. In midsummer the tree hangs chains of small winged nutlets a foot and a half long from its branch tips, green ropes that stay up, browning, into autumn, and nothing else in the garden does anything like it. A clone of it went in near the Herb Garden in 1978, and the difference in size between the two makes the case for coming to see this one.\n\nEntry to the Garden is paid, and the pin sits at the main gate: the tree is a walk away, along the Flatbush Avenue boundary.",
+      "story": "This Caucasian wingnut came from a nursery in Rome in 1922, and its lower limbs are now so heavy that the garden holds them up with props and cables. The Brooklyn Botanic Garden says the trunk is nearly 2.7 metres through, and the city's register says 3 metres. The tree is about 18 metres tall and almost as wide.\n\nThe species grows in wet forests between the Black Sea and northern Iran. In midsummer it hangs out green chains of small winged nuts, about 45 centimetres long, and they stay on into autumn. A clone of this tree was planted near the Herb Garden in 1978.",
       "best_time": {
         "months": [
           7,
@@ -723,7 +723,7 @@
         "longitude": -73.96747,
         "neighbourhood": "Central Park, Manhattan"
       },
-      "story": "Central Park's own Conservancy calls this a single cedar of Lebanon. A blogger who found the same spot in 2016 counted several, growing together as a small grove, both describing the identical trees just inside the park's 72nd Street entrance, behind the information kiosk near Conservatory Water. Nobody has resolved the discrepancy, and this project would rather say so than guess. What both sources agree on is the plaque at the base, dedicating the planting for grandchildren, a gift from patrons Linda and Mort Janklow, and the species itself: Cedrus libani, the tree on Lebanon's flag and, in the older stories, the timber said to have built Solomon's Temple. It is evergreen where almost everything else in this part of Central Park is not, a pyramidal, blue green shape that holds its form across every season rather than only one. Its cones grow upright on the branch instead of hanging, ripening through autumn into rows that look, from a distance, like eggs balanced along each limb. No planting date survives for this grove; a 2016 estimate guesses a few decades old for Central Park's cedars generally, honest but not a measurement of this specific planting. Conservatory Water sits a five minute walk from three of this walk's other trees, the closest addition this cluster has had.",
+      "story": "A plaque at the foot of these cedars of Lebanon dedicates them to grandchildren. The cedar is the tree on Lebanon's flag, and in the old stories its timber was used to build Solomon's Temple.\n\nThe Central Park Conservancy speaks of a single tree here, while a visitor in 2016 counted several in a small grove. They are probably a few decades old, going by a 2016 guess about the park's cedars in general. They stay green all year, and the cones sit upright on the branches like rows of eggs.",
       "best_time": {
         "months": [
           9,
@@ -766,7 +766,7 @@
         "longitude": -73.9568,
         "neighbourhood": "Central Park, Manhattan"
       },
-      "story": "Most of New York's elms are gone. Dutch elm disease arrived in the 1930s and by the postwar decades had killed the overwhelming majority of the American elms that once shaded nearly every street in the city, a loss so total that Central Park's surviving giants now register as minor miracles rather than ordinary trees. This one stands at the park's East 97th Street entrance, its northernmost officially designated Great Tree, an eighty foot canopy spread wide enough to be one of the broadest in the entire register, and a trunk the tree guides describe, not unkindly, as looking like an old witch, its serpentine branches twisting rather than reaching straight up. Nobody recorded when it was planted; city records only say the 1800s, a stretch of a century or more that leaves its exact age an open question. What is documented is what it survived: the fungus that erased its species from most of the city, and, per the park's own account, the storms that have since taken out other Central Park trees around it. New York designated it a Great Tree in 1985, one of the original class, decades before the citywide relaunch that added scores more in 2024. Walk in from Fifth Avenue at 97th Street and it is the first thing waiting.",
+      "story": "Dutch elm disease reached New York in the 1930s and within a few decades had killed most of the American elms that shaded the city's streets. This one survived. Tree guides say it looks like an old witch, because of its twisting branches.\n\nCity records say only that it dates from the 1800s. It is nearly 29 metres tall with a crown about 24 metres across, one of the broadest on the city's list of Great Trees. It has been on that list since 1985 and is the northernmost Great Tree in Central Park.",
       "verified_sources": [
         "https://www.nycgovparks.org/facilities/great-trees?id=46",
         "https://untappedcities.com/2020/09/10/guide-central-park-great-trees/7/",
@@ -852,7 +852,7 @@
         "longitude": -73.9585,
         "neighbourhood": "Central Park, Manhattan"
       },
-      "story": "Everyone knows Washington's cherry trees came from Japan in 1912. Fewer know New York got a gift the same year: a planting of Yoshino cherries along the Reservoir's east side, sent alongside the 3,020 trees that went to the Tidal Basin and somehow left out of the story that made the capital famous for its blossoms. Thirty five trees stand there today, city designated as a single Great Tree entry rather than thirty five separate ones, which is the honest way to register a planting nobody experiences tree by tree. They bloom white shading to pale pink each April, usually a week or two before the Reservoir's showier Kwanzan cherries on the opposite bank, and the flowers carry a faint almond scent the plum colored Kwanzans do not. Here is the part no one advertises: Yoshino cherries rarely live past sixty years even with good care, and nothing in the historical record says whether the trees blooming today grew from the original 1912 shipment or replaced it at some point since, the way Washington's own planting has been replanted in stages for a century. So the honest claim is not that these particular trunks are old. It is that this exact stretch of path has carried the same seasonal show, on the same imported species, since Woodrow Wilson's first year in the White House.",
+      "story": "In 1912 Japan sent 3,020 cherry trees to Washington, and in the same year New York got some too. They were planted here, along the east side of the Reservoir. Thirty-five Yoshino cherries grow there now, and the city counts them as one Great Tree.\n\nWhether any of them date from 1912 is not known. Yoshino cherries rarely live past sixty, and Washington's have been replaced in stages. They flower in April, white fading to pale pink, with a faint scent of almond. The plum-coloured Kwanzan cherries across the water usually follow a week or two later.",
       "verified_sources": [
         "https://www.nycgovparks.org/facilities/great-trees/42",
         "https://untappedcities.com/2020/09/10/guide-central-park-great-trees/7/",
@@ -1022,7 +1022,7 @@
         "https://web.archive.org/web/2024/https://www.nycgovparks.org/facilities/great-trees/86"
       ],
       "access": "Free; stands in front of the United Order of Tents mansion on a large lot (almost 100 ft of frontage); viewed from the public sidewalk on MacDonough Street. The grounds themselves are the Order's.",
-      "transport": "Nearest subway: A/C at Utica Ave about 8 min walk, or G at Bedford-Nostrand Avs; about 1 km south-east of the Hattie Carthan Magnolia (nyc_021 area, Lafayette Ave).",
+      "transport": "Nearest subway: A/C at Utica Ave about 8 min walk, or G at Bedford-Nostrand Avs. About 1 km south-east of the Hattie Carthan Magnolia on Lafayette Ave.",
       "photo": {
         "url": "https://ancienttrees.app/photos/nyc_024-the-ginkgo-of-the-united-order-of-tents.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
@@ -1249,14 +1249,14 @@
         "https://forgotten-ny.com/2026/05/douglaston-sampler/"
       ],
       "access": "Free, public traffic island beside the Douglaston LIRR station; view from the pavement. The tree shares the island with a World War I memorial.",
-      "transport": "Douglaston LIRR station is directly across the street (OSM, Douglaston Station (LIRR), 41st Avenue).",
+      "transport": "Douglaston LIRR station is directly across the street on 41st Avenue.",
       "location_precision": "approximate",
       "location_site": {
         "name": "Douglaston station traffic island",
         "radius_m": 30
       },
       "curation_status": "flagged",
-      "story": "If the local historians are right, this beech on a traffic island in Douglaston is a first-generation cutting of the most famous tree Queens ever lost. The Flushing Weeping Beech, planted in 1847, became a city landmark and was declared dead in 1998. Its possible offspring is still here, across the street from the Long Island Rail Road station, sharing the island with a World War I memorial.\n\nThe cutting story is a belief, not a record. Forgotten New York calls it possibly a cutting, and the experts the Queens Chronicle asked disagree on its date. Tom Gaines, who surveyed trees for the Douglaston-Little Neck Historical Society, puts the planting between 1870 and 1880, pointing to a 1910 photograph in which the tree looks about 30 years old. Bill Sievers of the same society favours the era of the station, which was built in 1887. Dr. Kellerman argues it could be as early as 1850, because Douglas planted community trees here from 1835 to 1862. That spread makes it somewhere between about 135 and 175 years old.\n\nIt has not had an easy time. A regrade of the station in the 1960s damaged its roots, and on an island in the road it gets little water. Marooned, at least, its roots go untrodden. Gaines called it in remarkable condition, and it was still standing in photographs published in May 2026.\n\nNobody has published its girth or height. If you measure it between trains, tell us.",
+      "story": "This weeping beech may be a cutting of the most famous tree Queens has lost, the Flushing Weeping Beech, planted in 1847 and declared dead in 1998. Local historians believe so, but there is no record of it.\n\nThey also disagree on its age. Tom Gaines of the Douglaston-Little Neck Historical Society says it was planted between 1870 and 1880, because it looks about 30 years old in a photograph from 1910. Bill Sievers of the same society thinks of the years around 1887, when the station was built. A third expert says it could be as early as 1850.\n\nIt shares a traffic island with a First World War memorial. Work on the station in the 1960s damaged its roots, but Gaines called its condition remarkable.",
       "how_to_recognise": "You can recognise it by the drooping branches of a weeping beech beside the World War I memorial. It stands on the traffic island at 235th Street and 41st Avenue, across from Douglaston station.",
       "photo": {
         "url": null,
@@ -1609,7 +1609,7 @@
         "url": "https://www.nycgovparks.org/facilities/great-trees?id=60"
       },
       "access": "Grounds free, open dawn to dusk seven days a week (Snug Harbor official material via search; some buildings and the Chinese Scholar's Garden take a small fee)",
-      "transport": "Staten Island Ferry to St George, then S40 bus to Snug Harbor (route unchecked this pass)",
+      "transport": "Staten Island Ferry to St George, then S40 bus to Snug Harbor.",
       "location_precision": "confirmed",
       "curation_status": "ai_generated",
       "height_m": 20.0,
@@ -1775,7 +1775,7 @@
         "url": "https://www.nycgovparks.org/facilities/great-trees?id=34"
       },
       "access": "Free; public park, open daily.",
-      "transport": "L train to First Avenue or 6 to Astor Place, about 10 minutes' walk; check route (not verified).",
+      "transport": "L train to First Avenue or 6 to Astor Place, about 10 minutes' walk.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "story": "This elm may be older than the park it stands in. NYC Parks thinks it was already growing here before 1836, the year Peter Gerard Stuyvesant gave this land to the city. Thought to, not known to. There is no planting record, and the claim is the register's own careful wording. If it holds, the tree was here first and the square came to it. Then there is the height. Parks measured it at 108.2 feet, about 33 metres, a tall tree by any standard and a striking one to find on a square in Manhattan. The trunk is slimmer than the height suggests, 42 inches across in the 1985 survey that first put it on the Great Trees list and 44 in the city's current forestry inventory, about 3.4 metres round. That inventory files it under Ulmus minor 'Atinia', the botanist's name for the English elm, and found it in Good condition in February 2026. For a tree that may have been standing here for close to two centuries, that is a decent report. It stands just inside the western gate, on the Second Avenue side of the square, free to visit whenever the park is open. If you know more about how old it really is, tell us.",
@@ -1857,7 +1857,7 @@
         "url": "https://www.nycgovparks.org/facilities/great-trees?id=36"
       },
       "access": "Free; public park.",
-      "transport": "1 to 215th Street or A to Inwood-207th Street, a few minutes' walk; check route (not verified).",
+      "transport": "1 to 215th Street or A to Inwood-207th Street, a few minutes' walk.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "verify_notes": "Parks (1985): one of the best-known trees in the neighbourhood; 58 in diameter, 71.3 ft. Tree Map ID 5096375: forestry point dbh 58, Excellent, coordinates match. Pin confirmed by register tree-point.",
@@ -1899,7 +1899,7 @@
         "url": "https://www.nycgovparks.org/facilities/great-trees?id=14"
       },
       "access": "Free; street tree on Corlear Avenue.",
-      "transport": "1 train to 231st Street, then a walk toward Corlear Avenue; check route (not verified).",
+      "transport": "1 train to 231st Street, then a walk toward Corlear Avenue.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "story": "Close to this street corner in the Bronx, Washington's army crossed a bridge in retreat. NYC Parks puts the tree near the site of the King's Bridge, built by Frederick Philipse in 1693, and says that Washington's troops crossed it falling back after the loss of Fort Washington on 16 November 1776. The bridge is the history here; the tree is what still stands near where it was. Even the name of the tree is a small argument. Parks listed it in 1985 as an American sycamore. The city's own forestry inventory, which carries the same coordinates and the same 54 inch trunk, records it as a London plane, the hybrid of the American sycamore and the Oriental plane. We follow the inventory, and the two are close enough kin that a reader standing underneath may want to judge for themselves. Either way it is a big tree for a side street. The trunk is 54 inches across, about 4.3 metres round, and Parks measured it at 98.4 feet tall, about 30 metres. The inventory found it in Good condition in January 2024. It stands on the east side of Corlear Avenue just south of West 231st Street, a public street tree you can walk up to at any hour. Nobody has dated it. If you know when it went in, tell us.",
@@ -1932,7 +1932,7 @@
         "url": "https://www.nycgovparks.org/facilities/great-trees?id=73"
       },
       "access": "Free; park edge on Gun Hill Road opposite the Mosholu Teaching Forest.",
-      "transport": "4 train to Mosholu Parkway, a walk; check route (not verified).",
+      "transport": "4 train to Mosholu Parkway, then a walk.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "story": "Somebody may once have planted this white oak to mark where their land ended. That is what NYC Parks believes, saying it went in hundreds of years ago as a property-line marker, though Parks gives no date, no names and no deed, so take the hundreds of years as a belief rather than a measurement. Nobody has recorded whose boundary it was. The tree outlasted the line. Its trunk now measures 58 inches across, about 4.6 metres round, on the north side of Gun Hill Road at Mosholu Parkway North, where Van Cortlandt Park meets the traffic. It joined the Great Trees list in 2024, the city's roll of its most remarkable trees, and its route there is a story of its own. It was not put forward by a forester or a historian but by an artist-in-residence working with the NYC Urban Field Station. An artist picked this one out of a park full of trees. The city's forestry inventory last recorded it in April 2023 and called it Good, with coordinates that match the Parks listing. It stands at the park's edge across Gun Hill Road from the Mosholu Teaching Forest, so it is easy to reach on foot and free at any hour, no trail walking needed. Nobody has dated it. If you know anything about the old line it marked, tell us.",
@@ -1965,7 +1965,7 @@
         "url": "https://www.nycgovparks.org/facilities/great-trees?id=88"
       },
       "access": "Free; public park.",
-      "transport": "A or C to Utica Avenue, or J to Chauncey Street, a walk; check route (not verified).",
+      "transport": "A or C to Utica Avenue, or J to Chauncey Street, then a walk.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "story": "Before Saratoga Park was a park, the whole block was a circus ground, and NYC Parks thinks this red oak likely dates from those days. Likely is their word, and it is worth keeping. There is no planting record and no ring count, only a tree big enough to make the idea plausible and a block with a history odd enough to make it memorable. The more recent history is better documented. When the park was renovated in 2023, the new playground was laid out around a central corridor to protect the tree, so the design bends to the oak rather than the other way round. In 2024 Parks added it to its Great Trees list, the city's roll of its most remarkable trees. The trunk measures 54 inches across, about 4.3 metres round, and the city's forestry inventory found it in Good condition in December 2025. It stands on the south side of the path just north of the children's playground, a public park tree you can walk right up to. If you know when it was planted, tell us.",
@@ -2008,7 +2008,7 @@
         "url": "https://www.nycgovparks.org/facilities/great-trees?id=95"
       },
       "access": "Free; Parks-inventoried street tree in front of a house, seen from the sidewalk.",
-      "transport": "F or G to Ditmas Avenue or Fort Hamilton Parkway, a walk; check route (not verified).",
+      "transport": "F or G to Ditmas Avenue or Fort Hamilton Parkway, then a walk.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "verify_notes": "Parks (2024): per the nominator and family legend, a former Parks worker took a small oak sapling from Prospect Park and planted it here in 1958 (legend, one family source); 50 in diameter, the largest tree for many blocks. Age derived from that 1958 planting story. Tree Map ID 1242920: Good, updated 2026-07-31, coordinates match. Pin confirmed by register tree-point. Earlier lead worried it stands in front of a home; the inventory records it as a Parks street tree.",
@@ -2380,7 +2380,7 @@
         "url": "https://www.nycgovparks.org/facilities/great-trees?id=123"
       },
       "access": "Free, public park, open daily",
-      "transport": "Clifton SIR station about 0.9 km; 1.3 km from nyc_076 (a short walk from Alice Austen Park)",
+      "transport": "Clifton SIR station about 0.9 km.",
       "best_time": {
         "months": [
           8
@@ -2715,7 +2715,7 @@
         "name": "NYC Parks Great Trees (2024 addition, id 105)",
         "url": "https://www.nycgovparks.org/facilities/great-trees?id=105"
       },
-      "access": "Community garden; open only at posted garden hours, check before going (hours not verified)",
+      "access": "Community garden. Open only at posted garden hours, check before going.",
       "transport": "L train to 1st Av, about 12 minutes' walk",
       "location_precision": "approximate",
       "curation_status": "flagged",
@@ -3273,8 +3273,8 @@
         "name": "NYC Parks Great Trees",
         "url": "https://www.nycgovparks.org/facilities/great-trees?id=20"
       },
-      "access": "Paid entry: Wave Hill is a public garden, grounds open Tuesday to Sunday 10 AM to 4:30 PM (winter hours from 1 Nov), adults $10, students and seniors $6, free Thursdays (wavehill.org/visit, fetched 2026-11-03).",
-      "transport": "Bx7 or Bx10 bus to West 252nd Street, then a walk to the garden gate; check route (not verified).",
+      "access": "Paid entry. Wave Hill is a public garden, grounds open Tuesday to Sunday 10 AM to 4:30 PM (winter hours from 1 Nov). Adults $10, students and seniors $6, free Thursdays.",
+      "transport": "Bx7 or Bx10 bus to West 252nd Street, then a walk to the garden gate.",
       "location_precision": "approximate",
       "curation_status": "flagged",
       "photo": {
@@ -3308,8 +3308,8 @@
         "name": "NYC Parks Great Trees",
         "url": "https://www.nycgovparks.org/facilities/great-trees?id=77"
       },
-      "access": "Paid entry: New York Botanical Garden is open 10 AM to 6 PM Tuesday through Sunday and select Monday holidays. All-Garden Pass adult $35 weekdays, $39 weekends (senior or student $31 / $35, child $15 / $17). New York City residents can buy a Grounds Access Pass (adult $15, proof of residency, onsite) on Tuesday and Thursday to Sunday; grounds are free to NYC residents on Wednesdays and to all visitors 10 to 11 AM Wednesdays (nybg.org/visit/admission, fetched 2026-11-29).",
-      "transport": "Metro-North Harlem Line to Botanical Garden station or the B/D to Bedford Park Boulevard; check route (not verified).",
+      "access": "Paid entry. New York Botanical Garden is open 10 AM to 6 PM Tuesday through Sunday and select Monday holidays. All-Garden Pass adult $35 weekdays, $39 weekends (senior or student $31 / $35, child $15 / $17). New York City residents can buy a Grounds Access Pass (adult $15, proof of residency, onsite) on Tuesday and Thursday to Sunday. Grounds are free to NYC residents on Wednesdays and to all visitors 10 to 11 AM Wednesdays.",
+      "transport": "Metro-North Harlem Line to Botanical Garden station or the B/D to Bedford Park Boulevard.",
       "location_precision": "approximate",
       "curation_status": "flagged",
       "photo": {
@@ -3341,8 +3341,8 @@
         "name": "NYC Parks Great Trees",
         "url": "https://www.nycgovparks.org/facilities/great-trees?id=78"
       },
-      "access": "Paid entry: New York Botanical Garden is open 10 AM to 6 PM Tuesday through Sunday and select Monday holidays. All-Garden Pass adult $35 weekdays, $39 weekends (senior or student $31 / $35, child $15 / $17). New York City residents can buy a Grounds Access Pass (adult $15, proof of residency, onsite) on Tuesday and Thursday to Sunday; grounds are free to NYC residents on Wednesdays and to all visitors 10 to 11 AM Wednesdays (nybg.org/visit/admission, fetched 2026-11-29).",
-      "transport": "Metro-North Harlem Line to Botanical Garden station; check route (not verified).",
+      "access": "Paid entry. New York Botanical Garden is open 10 AM to 6 PM Tuesday through Sunday and on some Monday holidays. The All-Garden Pass costs $35 for adults on weekdays and $39 on weekends. Seniors and students pay $31 and $35. Children pay $15 and $17. New York City residents can buy a Grounds Access Pass for $15 (adult, proof of residency needed, bought on site) on Tuesday and Thursday to Sunday. Grounds are free to NYC residents on Wednesdays and to all visitors from 10 to 11 AM on Wednesdays. More at nybg.org/visit/admission.",
+      "transport": "Metro-North Harlem Line to Botanical Garden station.",
       "location_precision": "approximate",
       "curation_status": "flagged",
       "photo": {
@@ -3376,7 +3376,7 @@
         "url": "https://www.nycgovparks.org/facilities/great-trees?id=16"
       },
       "access": "Free; trail in Raoul Wallenberg Forest (Parks land) leaving Palisades Avenue 0.1 mile north of West 232nd Street; Parks directions: 500 ft up to the dead copper beech trunk, then 200 ft southeast. Hiking trail, uneven.",
-      "transport": "1 to 231st Street or Bx7 bus, then a walk to Palisades Avenue; check route (not verified).",
+      "transport": "1 to 231st Street or Bx7 bus, then a walk to Palisades Avenue.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
@@ -3409,7 +3409,7 @@
         "url": "https://www.nycgovparks.org/facilities/great-trees?id=69"
       },
       "access": "Free; public park path between the soccer field and the playground.",
-      "transport": "2 or 5 to Freeman Street, then a walk to Prospect Avenue; check route (not verified).",
+      "transport": "2 or 5 to Freeman Street, then a walk to Prospect Avenue.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
@@ -3442,7 +3442,7 @@
         "url": "https://www.nycgovparks.org/facilities/great-trees?id=75"
       },
       "access": "Free; public park.",
-      "transport": "1 train to 231st Street, a walk up the hill; check route (not verified).",
+      "transport": "1 train to 231st Street, then a walk up the hill.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
@@ -3475,7 +3475,7 @@
         "url": "https://www.nycgovparks.org/facilities/great-trees?id=83"
       },
       "access": "Free; Parks-inventoried street tree on the public sidewalk.",
-      "transport": "L to Graham Avenue or Grand Street, a walk; check route (not verified).",
+      "transport": "L to Graham Avenue or Grand Street, then a walk.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
@@ -3508,7 +3508,7 @@
         "url": "https://www.nycgovparks.org/facilities/great-trees?id=90"
       },
       "access": "Free; Parks-inventoried street tree on the public sidewalk.",
-      "transport": "F or G to 7th Avenue or 4th Avenue-9th Street, a walk; check route (not verified).",
+      "transport": "F or G to 7th Avenue or 4th Avenue-9th Street, then a walk.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
@@ -3541,7 +3541,7 @@
         "url": "https://www.nycgovparks.org/facilities/great-trees?id=94"
       },
       "access": "Free; Parks-inventoried street tree on the public sidewalk.",
-      "transport": "F to Avenue P or Bay Parkway, a walk; check route (not verified).",
+      "transport": "F to Avenue P or Bay Parkway, then a walk.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
@@ -3574,7 +3574,7 @@
         "url": "https://www.nycgovparks.org/facilities/great-trees?id=113"
       },
       "access": "Free; Parks-inventoried street tree on the public sidewalk.",
-      "transport": "M or R to Grand Avenue-Newtown, a walk; check route (not verified).",
+      "transport": "M or R to Grand Avenue-Newtown, then a walk.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
@@ -3607,7 +3607,7 @@
         "url": "https://www.nycgovparks.org/facilities/great-trees?id=72"
       },
       "access": "Free; Parks-inventoried street tree on the public sidewalk.",
-      "transport": "4 train to Mosholu Parkway or D to Norwood-205th Street, a walk; check route (not verified).",
+      "transport": "4 train to Mosholu Parkway or D to Norwood-205th Street, then a walk.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
@@ -3638,7 +3638,7 @@
         "url": "https://www.nycgovparks.org/facilities/great-trees?id=89"
       },
       "access": "Free; national cemetery open to visitors, listed by VA as open daily 8:00 AM to 4:30 PM (VA page via a 2013 archive snapshot, confirm).",
-      "transport": "J to Norwood Avenue, a short walk to Jamaica Avenue; check route (not verified).",
+      "transport": "J to Norwood Avenue, then a short walk to Jamaica Avenue.",
       "best_time": {
         "months": [
           10,

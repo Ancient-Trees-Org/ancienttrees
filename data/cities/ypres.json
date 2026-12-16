@@ -40,7 +40,7 @@
         "longitude": 2.924454,
         "neighbourhood": "Hollebeke (Ieper)"
       },
-      "story": "Two wars cut this oak down to nothing, and it grew back from the stump both times. It was planted around 1830, when the park around Kasteel Mahieu was laid out; the castle itself is long demolished. The First World War stripped the site bare and the tree resprouted after the armistice. In May 1940, during the British retreat to Dunkirk, it was hit again and left as a stump about the height of a man, and it resprouted a second time into the shape it holds now.\n\nPeople read that shape as a crucified figure, and they have made the reading explicit. Nails have been driven into the wood, a white ribbon tied across it to sharpen the outline, and memorial plaques added at the foot. Flanders' heritage inventory files it as a spijkerboom, a nail tree, which is a known Belgian custom. Local tradition holds that two Scottish soldiers killed in 1940 were buried here, and a simple cross marks where the grave was.\n\nNobody has aged the living wood, and nobody should. Whatever the date of the planting, what stands today is at most 85 years of regrowth off a stump.\n\nThe oak sits at the edge of a golf course, and a public foot path crosses the course and passes about twenty metres from it. You do not need to be a member, only to stay on the path and let the golfers play through.",
+      "story": "This oak was shot to pieces in both world wars and grew back both times. The First World War left nothing standing here. In May 1940, during the British retreat to Dunkirk, the tree was hit again and only a stump the height of a man was left. Everything above that has grown since.\n\nMany people see a crucified figure in the shape. They have hammered nails into the wood, as people do with nail trees in Belgium, and tied a white ribbon across it. Local tradition says two Scottish soldiers killed in 1940 were buried here, and a simple cross marks the spot. The oak was planted around 1830 in the park of Kasteel Mahieu, a castle that is now gone.",
       "best_time": {
         "months": [
           12,
@@ -53,7 +53,7 @@
       "verified_sources": [
         "https://inventaris.onroerenderfgoed.be/erfgoedobjecten/305361"
       ],
-      "access": "Free to view via the public Palingbeek provincial domain: a permissive, foot-designated path crosses the golf course itself and passes within about 20 metres of the tree (confirmed via OpenStreetMap way 907005343, tagged access=permissive, foot=designated, golf=path). Stay on the marked path and give way to golfers; the wider course beyond the path belongs to Golf & Country Club De Palingbeek (green fee required to play).",
+      "access": "Free to view via the public Palingbeek provincial domain: a permissive, foot-designated path crosses the golf course itself and passes within about 20 metres of the tree. Stay on the marked path and give way to golfers; the wider course beyond the path belongs to Golf & Country Club De Palingbeek (green fee required to play).",
       "transport": "Hollebeke, roughly 4.5 km / a 10-minute drive south of Ieper centre; the Palingbeek visitor centre car park on Vaartstraat, Zillebeke, is the usual starting point for the walk in.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
@@ -78,7 +78,7 @@
         "longitude": 2.876011,
         "neighbourhood": "Voormezele (Ieper)"
       },
-      "story": "A slab of white marble at the foot of this lime reads Vryheidsboom 1918-1968, and that inscription is the only thing dating the tree. The village set the plaque in 1968, fifty years after the armistice, and the 1918 names the year the tree belongs to rather than a day anybody wrote down. So call it roughly 105 years and leave the number loose, because no source will do better.\n\nIt stands in the churchyard of Onze-Lieve-Vrouwkerk in Voormezele, a village four kilometres southwest of Ieper, among a small crowd of things marking the same few years: a British war grave, memorial stones for the civilian and military dead, a Japanese peace pole nearby. Planting a liberty tree is an old European habit, marking a political turn with something living instead of another block of stone.\n\nIt is worth being plain about what this tree is, because in this landscape the assumption runs the other way. It did not survive the war. The church behind it was rebuilt afterwards like everything else here, and the lime went into ground the shelling had already cleared. That is exactly what makes it the oldest tree in Ypres: it starts at the moment the shelling stopped.\n\nIf you have stood under it lately, tell us how it is doing.",
+      "story": "The white marble plaque under this lime says Vryheidsboom 1918-1968, which means liberty tree. The village put it there fifty years after the armistice. The tree is thought to be about 105 years old, planted soon after the First World War, when Voormezele and its church had to be rebuilt.\n\nBeside it are a British war grave and memorial stones for the soldiers and villagers who died.",
       "verified_sources": [
         "https://inventaris.onroerenderfgoed.be/erfgoedobjecten/305358",
         "http://www.wo1.be/nl/db-items/gedenkplaat-voor-de-vrijheidsboom-te-voormezele"
@@ -108,7 +108,7 @@
         "longitude": 2.820253,
         "neighbourhood": "Vlamertinge (Ieper)"
       },
-      "story": "The peace tree on this square is not the peace tree. The original went in on 30 November 1919, behind the wayside cross on the Sixplein in front of Vlamertinge's town hall, and what grows in its place today is a young lime of no recorded age.\n\nThe 1919 planting is documented twice, which is more than most things around here manage. Flanders' heritage inventory records it, citing the newspaper De Poperinghenaar of 7 December 1919, a week after the event, and the municipal heritage trail records it separately. It was a village gesture rather than a state one: a vredesboom, a peace tree, marking Belgium's liberation, put in behind the calvary where the whole village walked past it.\n\nAt some point the first tree went. The inventory says only that the one standing now was planted comparatively recently, in the same spot, behind the same cross, and gives no date at all for the replanting. So the age here belongs to the place and not to the wood, and the honest description is a young lime holding a spot a village chose in 1919.\n\nIf you know when the replacement went in, or remember the tree before it, that is exactly the sort of thing we would like to be told.",
+      "story": "On 30 November 1919 the people of Vlamertinge planted a peace tree behind the cross on this square, to mark the liberation of Belgium. The local newspaper De Poperinghenaar wrote about it a week later.\n\nThat first tree is gone. The young lime growing here now was planted later on the same spot.",
       "verified_sources": [
         "https://inventaris.onroerenderfgoed.be/erfgoedobjecten/306476",
         "https://www.erfgoedhaltes.be/erfgoedhalte/vlamertinge"
@@ -138,12 +138,12 @@
         "longitude": 2.836544,
         "neighbourhood": "Boezinge (Ieper)"
       },
-      "story": "Three limes at a farm gate in Boezinge are cut into candelabra, and somebody is still doing the cutting. Leiboom pruning means training a tree flat and holding it to a frame year after year; leave it a decade and the shape is gone for good. These three are being kept up, which is the fact worth the detour.\n\nThey stand either side of a rustic concrete cross carrying a figure of Christ, at the hofgat, the gated entrance to a working farm on Ravestraat. Flanders' heritage inventory files them under two headings at once, welkomstboom, a tree planted to be seen by whoever is arriving, and kapelboom, a shrine tree, and both are right. This is a small roadside shrine using trees as its architecture.\n\nWhat nobody has recorded is anything else. No planting date, no girth, no age. The inventory describes the shape and the cross and stops there, which leaves this entry thin on history and unusually clear about what you actually see.\n\nYou look from the road. Ravestraat is an ordinary public road and the trees and the cross stand at the farm's frontage; the yard past the gate is private and stays that way. If anyone knows when these three went in, we would like to hear it.",
+      "story": "These three limes are trained flat, in the shape of a candelabra, and somebody has to prune them year after year to keep them that way. They grow beside a concrete cross with a figure of Christ, at the gate of a working farm.\n\nThe Flemish heritage inventory counts them as welcome trees, planted to greet whoever arrives, and also as chapel trees, because they belong to a shrine. When they were planted is not recorded.",
       "how_to_recognise": "Three limes trained flat into a candelabra frame, standing either side of a concrete cross with a figure of Christ on it, at the farm gate on Ravestraat.",
       "verified_sources": [
         "https://inventaris.onroerenderfgoed.be/erfgoedobjecten/308476"
       ],
-      "access": "Free to view from the public road. Three limes trained into candelabra shapes flank a concrete wayside cross that marks the gated entrance to a working farm on Ravestraat; OpenStreetMap confirms Ravestraat as an ordinary public road running past the site. The trees and cross stand at the farm's frontage, viewable from the roadside; the farmyard beyond the gate is private land, not open to visitors.",
+      "access": "Free to view from the public road. Three limes trained into candelabra shapes flank a concrete wayside cross that marks the gated entrance to a working farm on Ravestraat; Ravestraat is an ordinary public road. The trees and cross stand at the farm's frontage, viewable from the roadside; the farmyard beyond the gate is private land, not open to visitors.",
       "transport": "Boezinge village, roughly 4 km / a 10-minute drive north of Ieper centre, off the N369 towards Diksmuide.",
       "location_precision": "confirmed",
       "curation_status": "flagged",

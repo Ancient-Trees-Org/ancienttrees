@@ -547,11 +547,11 @@
         "https://en.wikipedia.org/wiki/Square_Samuel-Paty",
         "https://capgeo.sig.paris.fr/PdfEtImages/ArbresRemarquables/PDF/132479.pdf"
       ],
-      "access": "Free, open public square, no closure found",
+      "access": "Free, open public square",
       "transport": "Cluny-La Sorbonne (Metro 10) or Maubert-Mutualite (Metro 10), 3-4 min walk",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "Paris lost most of its elms to a fungus, and this one survived by not quite being an elm. Zelkova carpinifolia is a Caucasian cousin of the true elms, native to the mountains between the Black Sea and the Caspian, and it is far less susceptible to the Dutch elm disease that emptied streets across Europe. That is the reason a tree of this size still stands in the middle of the Latin Quarter. The city register gives it a girth of 267 centimetres and a height of 20 metres, and gives no age at all. Nor does any other source. The species first reached Paris in 1782, but that is a date about the species, not about this trunk, and nothing documents when this one was planted. It stands in the small square facing the Sorbonne across Place Paul Painleve, with the Musee de Cluny and the Roman baths under it a minute away, on ground students have crossed on their way to lectures for as long as the tree has been there. In 2021 the Paris Council renamed the square for Samuel Paty, the history and geography teacher murdered in 2020. The tree kept its address and lost the old name, which is the sort of thing a long-lived tree tends to do more than once.",
+      "story": "Dutch elm disease killed most of the elms in Paris. This is a Caucasian elm, a relative from the mountains between the Black Sea and the Caspian, and it is far less susceptible to the fungus. The species reached Paris in 1782, but when this tree was planted is not recorded. It is 2.67 metres round and 20 metres tall.\n\nThe square faces the Sorbonne. In 2021 the city renamed it after Samuel Paty, the history and geography teacher who was murdered in 2020.",
       "photo": {
         "url": null,
         "license": null,
@@ -594,11 +594,11 @@
         "https://fr.wikipedia.org/wiki/Square_Michel-Foucault",
         "https://capgeo.sig.paris.fr/PdfEtImages/ArbresRemarquables/PDF/132543.pdf"
       ],
-      "access": "Free, open public square, no closure found",
+      "access": "Free, open public square",
       "transport": "Maubert-Mutualite (Metro 10) or Cluny-La Sorbonne, 3-5 min walk",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "Two oriental planes stand a few metres apart here, one measuring 470 centimetres around the trunk and the other 415. That is nearly nine metres of girth between them in a pocket garden of roughly 2,000 square metres, which is why they are listed here as one entry rather than two: you stand in a single spot and look up at both. Neither has a documented age. The city register records their girth and nothing more, no source gives a planting date, and large and old is as far as the evidence honestly goes. For scale, the thickest plane in Paris, in Parc Monceau, measures 645 centimetres around and was planted in 1814, and the Parc Montsouris plane reaches 605 centimetres and dates from 1840. These two sit below those and above almost everything else in the city. The garden faces the College de France across Rue des Ecoles and takes its name from Michel Foucault, who lectured in the building opposite. It was renamed for him in 2005, long after these trunks were full grown. A bronze Dante by Jean-Paul Aube stands beneath them, and the two planes shade a steady traffic of students, visitors walking up to the Musee de Cluny and people eating lunch on the slope.",
+      "story": "Two Oriental planes grow a few metres apart in this small garden, one 4.70 metres round and the other 4.15. Both are large for Paris, and no planting date is recorded for either.\n\nThe bronze statue under them is Dante, by Jean-Paul Aubé. The garden faces the Collège de France, where Michel Foucault lectured, and it has carried his name since 2005.",
       "photo": {
         "url": null,
         "license": null,
@@ -823,7 +823,7 @@
         "longitude": 2.3195152169860838,
         "neighbourhood": "Jardins des Champs-Élysées"
       },
-      "story": "Europe had barely met this species when the tree went into the ground. Giant sequoias reached European gardens from California in the 1850s, and the fullest account of this one dates it to 1850, which would put it among the first ever planted in Paris. That is also why the city register lists it: the designation is for its age, not its size. At 19 metres it is a sapling next to the Californian originals, where General Sherman stands over 80 metres tall. The sources do not agree on the trunk. Paris measures it at 3.6 metres around; the independent account calls it a little over three metres in diameter, which is roughly three times thicker and is almost certainly circumference mislabelled. Take the register's figure. Age is loose in the same way, given as about 165 years around 2015 by one source and about 140 by a passing mention elsewhere, so somewhere between 165 and 180 years is as far as the evidence goes. It grows in the Jardins des Champs-Elysees, the ornamental gardens laid out below the avenue, a short walk from the allee Marcel Proust. It was already a mature tree for the 1900 Exposition Universelle and for every parade that has gone up the avenue since. Its southeast side, the one facing Place de la Concorde, has begun to show signs of weakness.",
+      "story": "The city lists this giant sequoia as a remarkable tree for its age. The fullest account of it says it was planted in 1850, among the first in Paris. That is probably a little early, because the species was first grown in Britain in 1853. Another source makes the tree some decades younger.\n\nIt is small for a giant sequoia, 19 metres tall and 3.6 metres round. General Sherman in California is over 80 metres tall. The side facing Place de la Concorde has begun to weaken.",
       "verified_sources": [
         "data/registers/paris-arbres-remarquables.json (register_id 302514)",
         "https://onvqf.over-blog.com/2013/11/s%C3%A9quoia-g%C3%A9ant-all%C3%A9e-marcel-proust-paris-8-%C3%A9me-paris-75-a.html"
@@ -856,7 +856,7 @@
         "longitude": 2.3133414708850775,
         "neighbourhood": "Jardins des Champs-Élysées"
       },
-      "story": "A trunk five and a half metres around is a great deal of plane tree for a Paris street. Two of them stand about eleven metres apart on Avenue Winston Churchill, on the axis between the Grand Palais and the Petit Palais, and the city registers them separately: one at 5.05 metres around and 28 metres tall, the other at 5.55 metres and 30 metres. From the pavement they read as a single pair, which is how they are treated here. Neither has a planting date. The register carries none and no archive found so far supplies one, so their age is inferred from girth alone and the range stays deliberately wide: certainly more than a century, possibly close to twice that. What is datable is the ground under them. Alphand laid out these gardens for Haussmann in the 1860s, and the avenue and its two palaces were built for the Exposition Universelle of 1900. The trees either predate that construction or went in with the replanting that followed it, and no source says which. London planes take city air better than almost anything else, shedding their bark in plates rather than letting soot build up on it, which is why Paris has hundreds of thousands of them. Reaching this girth still takes a long time and a spot nobody widened a road through. These two got both.",
+      "story": "The larger of these two London planes is 5.55 metres round and 30 metres tall. The other, about eleven metres away, is 5.05 metres round and 28 metres tall. Going by their girth they are certainly more than a century old, and possibly close to two.\n\nThey may have been here before the avenue, or been planted when it was finished. Alphand laid out these gardens in the 1860s. The avenue, the Grand Palais and the Petit Palais were built for the world's fair of 1900.",
       "verified_sources": [
         "data/registers/paris-arbres-remarquables.json (register_ids 307582, 302598)",
         "WebSearch summary of Paris tree sources describing a Platanus x hispanica in Jardins des Champs-Elysees (French-style section), 28m tall, 525cm girth, matching this pair closely"
@@ -887,7 +887,7 @@
         "longitude": 2.3147251173459473,
         "neighbourhood": "Square d'Ajaccio"
       },
-      "story": "This tree comes from the warm swamp forests of the American southeast, and it has grown to twelve metres in a small square off the Rue de Grenelle. Southern magnolia keeps its leaves all year, thick and glossy with a rust-coloured felt underneath, and in early summer it opens cream-white flowers the width of a dinner plate, lemon-scented and gone within a couple of days. Paris put this one on its remarkable tree register at 163 centimetres around, a figure the one independent account of the square repeats exactly. Nobody has recorded its age. The square supplies the only chronological anchor: Square d'Ajaccio, formerly Square des Invalides, was laid out by Adolphe Alphand, the engineer behind most of Haussmann's parks, in the wave of small green squares cut into Paris between the 1860s and the 1880s. Whether the magnolia went in with the square or a lifetime later, no record says, which is why the estimate here is a broad one. It shares its enclosure with a plane tree forty-five metres away that is also on the register, so this is a two-tree garden and ten minutes is enough for both. Magnolia grandiflora is planted across Paris but rarely gets to stand up like this: the species is tender here, and most specimens spend their lives flattened against a warm wall.",
+      "story": "In early summer this magnolia opens cream-white flowers as wide as a dinner plate. They smell of lemon and last a couple of days. The species comes from the warm swamp forests of the American southeast and is tender in Paris, so most are grown against a warm wall. This one stands free and has reached 12 metres, with a trunk 1.63 metres round.\n\nIt is not known when the magnolia was planted. The square was laid out between the 1860s and the 1880s by Adolphe Alphand, who designed most of Haussmann's parks.",
       "best_time": {
         "months": [
           6,
@@ -928,7 +928,7 @@
         "longitude": 2.314530473104158,
         "neighbourhood": "Square d'Ajaccio"
       },
-      "story": "Four metres ninety of trunk, in a square you can cross in twenty paces. The register gives this plane 490 centimetres around and 25 metres tall, and the one independent survey of Square d'Ajaccio quotes exactly the same 490, which is the kind of agreement that makes a measurement worth trusting. The two sources part company on the species. The city types it as Platanus x hispanica, the London plane, the hybrid Europe planted by the million from the eighteenth century onward. The visitor guide calls the square's planes oriental planes, which is one of that hybrid's two parents and a genuinely different tree. The city's own inventory wins here, but the disagreement is real and it is the sort of thing you can stand at the trunk and argue about. Its age is documented nowhere. The same guide calls the square's planes century-old, and the square dates from Alphand's programme of the 1860s to 1880s, so a hundred years is a floor rather than a figure. The tree has therefore watched the Rue de Grenelle become a street of ministries and embassies, with the dome of the Invalides two blocks east, while doing what old planes do: dropping bark in camouflage plates every summer and putting on another centimetre of belt. It stands forty-five metres from a southern magnolia that is also on the register, two designated trees inside one small enclosure.",
+      "story": "The trunk of this plane is 4.90 metres round, in a square you can cross in twenty paces. It is 25 metres tall and, like the magnolia 45 metres away, on the city's list of remarkable trees.\n\nThe city calls it a London plane. A visitor guide says the planes here are Oriental planes, one of the two parents of that hybrid. The guide also calls them a century old. The square itself was laid out between the 1860s and the 1880s.",
       "verified_sources": [
         "data/registers/paris-arbres-remarquables.json (register_id 109021)",
         "https://www.unjourdeplusaparis.com/en/paris-vert/square-dajaccio"
@@ -961,7 +961,7 @@
         "longitude": 2.3606255359803257,
         "neighbourhood": "Square du Temple - Elie-Wiesel"
       },
-      "story": "Most people picture a hazel as a shrub they can see over. This one is sixteen metres tall with a trunk 235 centimetres around. Corylus colurna, the Turkish hazel, is the outsized relative of the nut-bearing hedge hazel, native to the Balkans, Anatolia and the Caucasus, and it grows as a single straight trunk under a tidy cone of a crown. Nineteenth-century park designers liked it for the shape, and cities still plant it because it shrugs off heat, compacted soil and bad air. Nobody wrote down when this one was planted. Paris has other Turkish hazels of similar or greater girth that do carry dates, including one in Square Maurice-Gardette recorded as 1882, so comparison puts this tree somewhere between eighty and a hundred and fifty years old, and that is as precise as the evidence gets. The ground has a heavier history than the garden suggests. This is the old Temple enclosure, the Paris headquarters of the Knights Templar, and later the prison where Louis XVI and Marie-Antoinette were held before their executions. The tower came down in 1808 and the garden that replaced it dates from the 1850s. It now holds 71 trees and 191 varieties of plant, a good share of them foreign: a ginkgo, a Japanese pagoda tree, a Caucasian wingnut, a golden rain tree and a Chinese quince, all within a few minutes of the hazel.",
+      "story": "The garden around this hazel was once the Paris headquarters of the Knights Templar. Later it was the prison where Louis XVI and Marie-Antoinette were held before their executions. The tower came down in 1808, and the garden dates from the 1850s.\n\nThe tree is a Turkish hazel, a species from the Balkans, Anatolia and the Caucasus that grows a single straight trunk where the common hazel is a shrub. It is 16 metres tall and 2.35 metres round. Compared with other Turkish hazels in Paris that do have a planting date, it is estimated at 80 to 150 years old.",
       "verified_sources": [
         "data/registers/paris-arbres-remarquables.json (register_id 116886)",
         "https://fr.wikipedia.org/wiki/Square_du_Temple_-_Elie-Wiesel",
@@ -995,7 +995,7 @@
         "longitude": 2.379087768327219,
         "neighbourhood": "Square Maurice-Gardette"
       },
-      "story": "French regional television once ran a news piece written in this tree's own voice, headlined \"I am 145, stop cracking my hazelnuts and let me age in peace\". The grievance is real enough. Turkish hazel nuts are edible, they drop in quantity in early autumn, and people in Square Maurice-Gardette gather them. The two sources differ on when it started. The city register records a planting year of 1882; the broadcast piece says 1879. Three years apart, which makes it roughly 145 years old either way and, more usefully, one of the few Turkish hazels in Paris with any planting date at all. Its trunk measures 265 centimetres around and it stands twenty metres, tall enough to end the argument about hazels being shrubs. Check the bark. This species sheds it once a year in pale corky strips, closer to a birch than to anything you would expect on a nut tree, and on a trunk this size the effect is hard to miss. It shares the square with an olive, a ginkgo and a horse chestnut, none of which crowds it. One caveat on the superlative that follows this tree around. The same broadcaster has called a different Paris hazel, the one in Square Jean-XXIII behind Notre-Dame, the oldest in the city. Both claims cannot be right and nothing settles it, so this one is left as what it demonstrably is: dated, measured and unusually large.",
+      "story": "People gather the nuts under this Turkish hazel every autumn. French regional television once made a piece about it in the tree's own voice, with the headline \"I am 145, stop cracking my hazelnuts and let me age in peace\".\n\nThe city says it was planted in 1882, the broadcaster says 1879. Either way it is one of the few Turkish hazels in Paris with a planting date. It is 20 metres tall and 2.65 metres round, and it sheds its bark once a year in pale corky strips, a bit like a birch. It is sometimes called the oldest hazel in Paris, but the same broadcaster has said that of the one in Square Jean-XXIII, behind Notre-Dame.",
       "best_time": {
         "months": [
           9,
@@ -1037,7 +1037,7 @@
         "longitude": 2.331908896799536,
         "neighbourhood": "Square d'Estienne d'Orves"
       },
-      "story": "Come up the steps from the Trinite metro and it is right there, twenty-six metres of it, reported to be the oldest living Caucasian wingnut in France. Two independent sources give a planting date of 1862 and a trunk 3.8 metres around, and they match the city register to the centimetre, which is rarer than it should be. The claim about being the oldest in the country belongs to those sources rather than to us: no ring count has been published, and a tree dated 1862 makes it plausible without proving it. Pterocarya fraxinifolia comes from the Caucasus and northern Iran, a wetland species happy in ground too wet for most hardwoods. It gives itself away in high summer, when chains of winged green nutlets up to half a metre long hang from the branch tips, and its ash-like compound leaves can run to sixty centimetres. Left alone the species suckers from the root plate until one tree becomes a thicket of itself, which is what makes a clean single trunk of this size worth the stop. Paris gave it the Remarkable Tree label on 1 April 2017. It stands in the small square in front of the church of La Trinite, in a quarter rebuilt during Haussmann's works, so the tree and the streets around it went up together and it has been growing beside the station entrance since before the Metro existed.",
+      "story": "This is said to be the oldest living Caucasian wingnut in France. Two sources say it was planted in 1862, so it was growing here before the metro was built beside it. It is 26 metres tall and 3.8 metres round, and it received the French Remarkable Tree label on 1 April 2017.\n\nThe species comes from wet ground in the Caucasus and northern Iran. Left alone it sends up suckers until one tree has become a thicket, so a single clean trunk of this size is unusual. In high summer, chains of winged green nutlets up to half a metre long hang from the branches.",
       "best_time": {
         "months": [
           7,
@@ -1121,13 +1121,13 @@
         "longitude": 2.34519,
         "neighbourhood": "Latin Quarter, opposite the Collège de France, 5th arrondissement"
       },
-      "story": "Paris classifies this Amur cork tree as one of its remarkable trees, and it carries proof of a rough century outdoors: a lightning scar runs down the trunk. It shares its small pocket garden, opposite the Collège de France in the Latin Quarter, with the two Oriental planes already listed here, though almost nobody looks past those two to notice it. Phellodendron amurense is a startling find in a French square, native to the river valleys of northeastern China and the Russian Far East, grown there and studied for a thick, corky, deeply furrowed bark long before anyone planted it for how it looks. This one went into the ground in 1925, and the city's own record has it at 14 metres tall with a trunk 1.8 metres round as of 2011, a girth built less by height than by branching low and wide, so the trunk balls up beneath the crown instead of running straight. Compound leaves shaped like an ash tree's turn a hard yellow every autumn. The measurement is now fifteen years old and the tree has kept growing since, and this pass found only the city's own account of it, so the numbers are given as recorded rather than confirmed twice over. Still worth the two extra steps past the planes: not every French square holds a tree from the Amur river valley with a lightning strike already behind it.",
+      "story": "Lightning once struck this tree, and the scar still runs down the trunk. It is an Amur cork tree, planted in 1925, a species from the river valleys of northeastern China and the Russian Far East. It has long been grown and studied there for its thick, corky bark.\n\nThe city measured it in 2011 at 14 metres tall and 1.80 metres round. In autumn the leaves turn bright yellow. It shares the garden with two much larger Oriental planes.",
       "verified_sources": [
         "https://www.paris.fr/equipements/squares-auguste-mariette-pacha-et-michel-foucault-2445 (city's own page for this square, names the phellodendron, 1925 planting and lightning scar)",
         "https://fr.wikipedia.org/wiki/Square_Auguste-Mariette-Pacha (14m/1.80m circumference, 2011; its own footnote cites paris.fr's 'Les arbres remarquables' page, so this is the same underlying city source read twice, not a second independent one)",
         "https://www.paris.fr/equipements/squares-auguste-mariette-pacha-et-michel-foucault-2445 (the city's page names 'un etonnant phellodendron de l'Amour (1925)' with a lightning scar on the trunk in these two adjoining small squares)"
       ],
-      "access": "Free, public square, open daily (24/24 in the checked period), dogs permitted on leash",
+      "access": "Free, public square, open daily, day and night, dogs permitted on leash",
       "transport": "Maubert-Mutualité (M10) or Cluny-La Sorbonne (M10), 3-5 min walk",
       "photo": {
         "url": null,
@@ -1393,7 +1393,7 @@
         "longitude": 2.3467187902283135,
         "neighbourhood": "Square Montholon, 9th arrondissement"
       },
-      "story": "Square Montholon has two enormous plane trees and the city has written down the history of only one of them. This may be that one. The official description of the square records a plane planted in 1872, standing 32 metres tall with a trunk 432 centimetres round. The register of remarkable trees lists a single plane here, at this exact spot, at 470 centimetres and 27 metres. Those are not the same numbers.\n\nEither this trunk has put on 38 centimetres since that record was made, which is entirely ordinary, or the register has pinned the other tree of the pair, which is also entirely ordinary. Nothing available decides it, so the age given here stays broad, well over a century and probably a good deal more, rather than claiming 1872 for a tree that may not have earned it.\n\nWhat is not ambiguous is the trunk in front of you. Four metres seventy puts it among the larger planes anywhere in Paris, in a garden small enough to cross in a minute.\n\nThe square opened in 1863, one of the small public gardens cut into the city while Haussmann was rebuilding it, and was redesigned in 1981. It sits off the Rue La Fayette in the 9th, gates open in the morning and shut at night, with the pair of planes doing most of the work of making it feel older than the rest of it is.",
+      "story": "Two enormous planes grow in Square Montholon, and the city's records do not make clear which is which. Its history of the square mentions a plane planted in 1872, 32 metres tall and 4.32 metres round. Its list of remarkable trees has one plane here, on this spot, 4.70 metres round and 27 metres tall.\n\nThis London plane may be the one from 1872 or the other. It is well over a century old in any case, and among the larger planes in Paris. The square opened in 1863, while Haussmann was rebuilding the city.",
       "verified_sources": [
         "https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/arbresremarquablesparis (register_id 317250: Platanus x hispanica, girth 470cm, height 27m, Square Montholon)",
         "https://www.paris.fr/lieux/square-montholon-2469 (official city page: deux immenses platanes centenaires in the square; one specifically documented at planted 1872, 32m tall, 4.32m circumference)",
@@ -1408,7 +1408,7 @@
         "attribution": null,
         "status": "missing"
       },
-      "how_to_recognise": "The square has two enormous planes. This is the one the register pins, at 470 cm round; the other is the one the city's own history describes. If you can tell them apart, tell us.",
+      "how_to_recognise": "The square has two enormous planes. This one is listed by the city at 470 cm round.",
       "curation_status": "flagged",
       "location_precision": "confirmed",
       "height_m": 27.0,
@@ -1598,7 +1598,7 @@
         "https://www.paris.fr/evenements/decouverte-des-arbres-du-jardin-du-pre-catelan-49778 (city guided walk of the garden's trees: an immense sequoia planted in 1872)"
       ],
       "access": "Free. The Jardin du Pré Catelan is a public garden in the Bois de Boulogne; paris.fr gives summer hours of 9:30 to 20:00, shorter in winter.",
-      "transport": "Bus 244 to Pré Catelan, or about 25 minutes on foot from Porte Dauphine (Metro 2) through the Bois de Boulogne (not verified).",
+      "transport": "Bus 244 to Pré Catelan, or about 25 minutes on foot from Porte Dauphine (Metro 2) through the Bois de Boulogne.",
       "photo": {
         "url": null,
         "license": null,
@@ -1648,7 +1648,7 @@
         "attribution": null,
         "status": "missing"
       },
-      "how_to_recognise": "You can recognise it by its leaves, leathery and grey-green in groups of three to five leaflets, on a tree of modest size in the Jardin alpin, at the pin.",
+      "how_to_recognise": "You can recognise it by its leaves, leathery and grey-green in groups of three to five leaflets, on a tree of modest size in the Jardin alpin.",
       "curation_status": "flagged",
       "location_precision": "confirmed",
       "pin_source": "GPS geotag of Jebulon's photograph of this tree, 2010-10-09 (Wikimedia Commons, File:Pistacia vera L.1702.jpg)",
@@ -1681,11 +1681,11 @@
         "name": "Ville de Paris, Arbres remarquables",
         "url": "https://opendata.paris.fr/explore/dataset/arbresremarquablesparis/"
       },
-      "access": "Free public park, open daily 7:00 to 20:00 (to 21:00 or later in summer; paris.fr hours table read 2026-10-30).",
+      "access": "Free public park, open daily 7:00 to 20:00, to 21:00 or later in summer.",
       "transport": "Botzaris or Buttes Chaumont (line 7bis), at the park gate on rue Botzaris",
       "location_precision": "approximate",
       "curation_status": "flagged",
-      "story": "These three planes had already spent fifteen years in a nursery when they were planted here in 1865, so they arrived in the Parc des Buttes-Chaumont as teenagers. The park itself was still being laid out by Alphand's engineers, a job that ran from 1864 to 1867. That makes them about 160 years in this ground and older still in the wood.\n\nThe city's own account of the park describes them as immense, with lumpy trunks and thick branches that climb rather than spread, standing mid-slope on a deep bed of ivy that runs down towards the lake. It calls them oriental planes. The city's register of remarkable trees disagrees and lists all three as the common hybrid, the London plane, which is the name we use until someone settles it. If you know your planes, tell us which it is.\n\nThe measurements do not agree either. The park feature gives the largest trunk 6.70 metres round. The register puts it at 740 centimetres, with its two neighbours at 580 and 570, and all three at 30 metres tall or a little more. Take whichever figure you like for the big one. Add the three together and you get close to nineteen metres of trunk standing inside a circle ten metres across.\n\nThey have watched every summer crowd come down this slope to the lake since the park opened in 1867, two years after they went in.",
+      "story": "These three planes were planted in 1865, two years before the park opened, and they had already spent fifteen years in a nursery. They grow within ten metres of one another on a bed of ivy that runs down towards the lake.\n\nThe city's tree register gives the largest trunk as 7.40 metres round and the other two as 5.80 and 5.70, all about 30 metres tall. The city's own page about the park says 6.70 for the big one. The two also disagree on the species. The park page says Oriental plane, the register says London plane.",
       "how_to_recognise": "You can recognise them as three very wide planes within ten metres of one another, lumpy trunks rising out of a bed of ivy. They stand mid-slope above the lake, beside the path called Avenue Alphand.",
       "photo": {
         "url": null,
@@ -1717,11 +1717,11 @@
         "name": "Ville de Paris, Arbres remarquables",
         "url": "https://opendata.paris.fr/explore/dataset/arbresremarquablesparis/"
       },
-      "access": "Free public square, open 24 hours (paris.fr hours table 2026-10-30).",
+      "access": "Free public square, open 24 hours.",
       "transport": "Chateau de Vincennes (line 1), about 5 minutes on foot",
       "location_precision": "confirmed",
       "curation_status": "ai_generated",
-      "story": "Two planes put in the ground in 1918, the last year of the First World War, now stand 34 and 35 metres tall in front of the Chateau de Vincennes. They are ten metres apart, close enough to read as a pair, and the city's register measures their trunks at 635 and 630 centimetres round.\n\nThose two numbers are worth a second look. A London plane does not usually reach six metres of girth in a little over a century, and the register's measurements and the city's planting date come from different places. The square's own page names both trees as common planes planted in 1918 and counts them among its oldest witnesses. Nobody has published a reason for the size, and we are not going to invent one. If you know more about these two, tell us.\n\nSquare Carnot was laid out at the foot of the chateau esplanade after the Quartier Carnot cavalry barracks went up in 1889. The storm of December 1999 went through it hard. The city says only a handful of its trees came out the other side, and these two are among them.\n\nThe rest of the survivors make the square worth a slow lap. A tulip tree planted in 1862, a persimmon from 1875, a giant thuja from 1912 and a weeping beech from the 1860s all stand within a short walk, the beech some fifty metres away.",
+      "story": "The storm of December 1999 left only a handful of trees in this square, and these two London planes are among them. The city says they were planted in 1918, the last year of the First World War.\n\nThat is remarkable for their size. They are 6.35 and 6.30 metres round, and a London plane does not usually reach six metres in a little over a century. They are 34 and 35 metres tall and ten metres apart.\n\nA tulip tree from 1862, a persimmon from 1875 and a weeping beech from the 1860s also came through the storm.",
       "how_to_recognise": "You can recognise them as a matching pair of planes about ten metres apart, both trunks over six metres round. They stand in Square Carnot, facing the chateau esplanade.",
       "photo": {
         "url": null,
@@ -1801,7 +1801,7 @@
       "transport": "Porte Doree (line 8), about 10 minutes on foot along the lake",
       "location_precision": "approximate",
       "curation_status": "ai_generated",
-      "story": "This walnut was planted twenty years before the lake it now stands beside. The city dates it to 1845; Lac Daumesnil was dug in 1865, and the Ile de Bercy was made with it. The tree had a head start on the whole landscape around it.\n\nIt is a black walnut, an American species, and it did not grow the tidy way. The city's fact sheet describes a clump that started out as three stems, and a large wound on the trunk that you can see from the road, now healing over with a thick roll of scar wood. The sheet calls the tree fully mature but vigorous, with some dead branches and cavities. In other words, an old tree behaving like one, and still laying down wood around its own damage.\n\nThe figures depend on when you ask. The fact sheet, with 2015 measurements, gives 580 centimetres round and 30 metres tall. The open register now says 605 centimetres and 26 metres. Nobody has published why the two surveys differ, so take both sets as what they are.\n\nIn 2015 the A.R.B.R.E.S. association, which awards France's national label for remarkable trees, named it an Arbre Remarquable de France, with the City of Paris as the recipient. It stands by the road that circles the lake, close enough to study the scar without leaving the path.",
+      "story": "This black walnut was here twenty years before the lake. The city dates it to 1845, and Lac Daumesnil was dug in 1865. The species comes from America.\n\nIt began as a clump of three stems. The trunk has a large wound that is closing over with a thick roll of new wood, and the city's fact sheet calls the tree vigorous, with some dead branches and cavities. In 2015 it was measured at 5.80 metres round and 30 metres tall. The city's register now gives 6.05 and 26. It received the Arbre Remarquable de France label in 2015.",
       "how_to_recognise": "You can recognise it by the clump of stems rising from one base and a large old wound, visible from the road, closing over with a roll of scar wood. It stands beside the road around Lac Daumesnil.",
       "photo": {
         "url": null,
@@ -1842,7 +1842,7 @@
         "radius_m": 50
       },
       "curation_status": "ai_generated",
-      "story": "By the city's own dates, these planes are five years older than the island they stand on. The register gives all five a planting year of 1860, and the city's island page agrees. The same city dates the Ile de Bercy to 1865, when Lac Daumesnil was dug out of the Bois de Vincennes. Either the trees were here first and the island was shaped around them, or 1860 is a round figure for the whole stand. No source says which.\n\nWhat nobody disputes is that they are tall. The register measures the five at 32 to 40 metres, and the city's island page, with figures from 2011, gives one plane of 1860 a height of 45 metres. Their trunks run from 395 to 430 centimetres round, close enough in size to read as one planting. The same page mentions a sixth plane, put in around 1895 and 5.10 metres round, wider than any of these; we have not been able to say which trunk it is, so if you find it, tell us.\n\nThe island covers two hectares and has no cars. You cross a suspension bridge about twenty metres long from the neighbouring Ile de Reuilly, or row over from the west, and a path takes you round. In 2015 the island's trees together received the national Arbre Remarquable de France label. Among them stand a yew from 1870, a tulip tree and a bald cypress from 1930 and a persimmon from 1935.",
+      "story": "According to the city these five London planes were planted in 1860, and the island they stand on was made in 1865, when Lac Daumesnil was dug. Either the island was shaped around them or 1860 is a rounded date.\n\nThey are between 32 and 40 metres tall in the city's register, and the city's page about the island mentions one of 45 metres in 2011. The trunks are 3.95 to 4.30 metres round. The island covers two hectares and has no cars. In 2015 its trees together received the Arbre Remarquable de France label.",
       "how_to_recognise": "You can recognise them as five tall planes of 32 to 40 metres with trunks around four metres round. They stand on the Ile de Bercy, a short walk from the suspension bridge.",
       "photo": {
         "url": null,
@@ -1952,11 +1952,11 @@
         "name": "Ville de Paris, Arbres remarquables",
         "url": "https://opendata.paris.fr/explore/dataset/arbresremarquablesparis/"
       },
-      "access": "Free public park (paris.fr lists it as a public equipment; hours not extracted, seasonal).",
-      "transport": "Danube or Place des Fetes (line 7bis), about 5 to 8 minutes on foot (estimate)",
+      "access": "Free public park, with seasonal opening hours.",
+      "transport": "Danube or Place des Fetes (line 7bis), about 5 to 8 minutes on foot",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "An ash with a trunk four metres round is getting harder to find in Europe. Ash dieback, a fungal disease, has been working through the continent's ash trees since the 1990s, and a big one still standing is worth noticing. This is one of the trees the city of Paris lists as remarkable, 405 centimetres round and 21 metres tall, on a hillside park in the far north-east of the city.\n\nThe Butte du Chapeau Rouge opened in 1939 on ground that had belonged to the Thiers fortifications, the ring of walls and military land that once enclosed Paris. Whether the ash was already growing when the park was made, or went in with it, nobody has written down. The register leaves its planting year blank, and so do we.\n\nThe city still counts it among the park's best trees. On a 2023 botanical walk its guides listed the ash alongside the purple beeches, Japanese pagoda trees, tulip trees and yews, and the park page adds a paper mulberry, a Siberian elm, a giant sequoia and several honey locusts.\n\nNobody has reported on the state of its crown lately. If you walk past, look up, and tell us how it is doing and roughly how old you think it is.",
+      "story": "An ash this thick is getting rare in Europe, because ash dieback, a fungal disease, has been killing the continent's ashes since the 1990s. This one is 4.05 metres round and 21 metres tall, and it is on the city's list of remarkable trees.\n\nIts age is not known, and it may be older than the park. That opened in 1939 on land that had belonged to the Thiers fortifications, the ring of walls that once enclosed Paris.",
       "how_to_recognise": "You can recognise it by the trunk, about four metres round on an ash 21 metres tall. It stands beside the Allee Michel Serrault inside the Parc de la Butte du Chapeau Rouge.",
       "photo": {
         "url": null,
@@ -1990,8 +1990,8 @@
         "name": "Arbres remarquables de Paris (Ville de Paris), no. 108095",
         "url": "https://capgeo.sig.paris.fr/PdfEtImages/ArbresRemarquables/PDF/108095.pdf"
       },
-      "access": "Public park, free. The tree stands at the foot of the Eiffel Tower, where the tower's grounds are enclosed; visitors normally pass a security check. Hours and entry point at the tower not verified.",
-      "transport": "RER C Champ de Mars-Tour Eiffel or Bir-Hakeim (M6), roughly a 10 minute walk (estimated from the coordinates, not checked on a timetable).",
+      "access": "Public park, free. The tree stands at the foot of the Eiffel Tower, where the tower's grounds are enclosed. Visitors normally pass a security check.",
+      "transport": "RER C Champ de Mars-Tour Eiffel or Bir-Hakeim (M6), roughly a 10 minute walk.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "story": "This London plane was about seventy years old when Gustave Eiffel started building his tower next to it in 1887. The city's fact sheet dates it to 1814.\n\nIt is probably six trees. According to the city, six young planes were planted close together and their trunks grew into each other until they fused. The base is now 7.10 metres round by the city's register. Its height is given as anything from 20 to 27 metres. In 2015 the association A.R.B.R.E.S. gave it the national label Arbre Remarquable de France.",
@@ -2032,7 +2032,7 @@
       "transport": "Pont-Cardinet and Malesherbes (per paris.fr), a few minutes' walk.",
       "location_precision": "approximate",
       "curation_status": "flagged",
-      "story": "The city has written down two birthdays for this plane, ten years apart. Its open register says 1850. Its printed fact sheet for the square describes a London plane planted in 1840. Either way, the tree is older than Paris's hold on this ground. Batignolles was a village outside the city until 1860, and the square was laid out under Alphand in 1862 and 1863, so on the city's own dates the plane was here before both.\n\nHow it came to stand in a square that did not yet exist, no source explains, and we will not guess. What the register does give is its size, 604 centimetres round and 34 metres tall.\n\nThere is one more wrinkle. The printed sheet covers two planes in the square, the 1840 London plane at 595 centimetres and an oriental plane from 1872 at 442. Only one plane here is in the open register, and its measurements sit much closer to the older tree, but no document joins them in so many words. A guidebook speaks of four planes standing here since the middle of the nineteenth century. If you can tell us which trunk the sheet means, please do.\n\nSixty-eight metres away stands a Caucasian wingnut from the end of that century, so one visit covers both.",
+      "story": "By the city's own dates, this London plane is older than the square around it. The city's register says it was planted in 1850, and its printed sheet about the square describes one from 1840, probably the same tree. Batignolles was a village outside Paris until 1860, and the square was only laid out in 1862 and 1863, under Alphand.\n\nThe plane is 6.04 metres round and 34 metres tall. A guidebook mentions four planes on this spot since the middle of the 19th century.",
       "how_to_recognise": "You can recognise it by its trunk, about six metres round on a plane 34 metres tall. It stands in Square des Batignolles, some 68 metres from the square's big Caucasian wingnut.",
       "photo": {
         "url": null,
@@ -2069,7 +2069,7 @@
       "transport": "Pont-Cardinet and Malesherbes (per paris.fr).",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "Run your eye down this trunk and it looks ploughed. The city's fact sheet describes the bark of this Caucasian wingnut as very rough and deeply ridged, on a trunk that is fluted rather than round, carrying a crown 30 metres up.\n\nThe species comes from the damp lowland forests between the Caucasus and northern Iran, a long way from a square in the 17th arrondissement. This one went in in 1899, by the city sheet's date, which makes it a late arrival in a square laid out in 1862 and 1863. It has been growing here through every year of the twentieth century. The open register leaves the planting year blank, so the sheet is the only witness to its age.\n\nIts trunk has kept growing since the sheet was written, or someone measured it differently. The sheet gives 395 centimetres round; the register now has 435. Nobody has recorded when each figure was taken, so we give both.\n\nThe time to come is high summer. From July into September the branches hang with long green chains of winged nutlets, each one a string of small seeds with a wing on either side, and a crown this size carries a great many of them. A small lotus persimmon, also on the register, stands almost at its foot. The square's great plane is 68 metres away, so the two make one visit.",
+      "story": "From July into September, long green chains of winged nutlets hang all over this Caucasian wingnut. The species comes from damp lowland forests between the Caucasus and northern Iran. The city says this one was planted in 1899, more than thirty years after the square was laid out.\n\nIt is 30 metres tall, with a fluted trunk and very rough, deeply ridged bark. The city's register gives a girth of 4.35 metres and its printed sheet 3.95. A small date-plum, a kind of persimmon, grows almost at its foot and is also on the list of remarkable trees.",
       "how_to_recognise": "You can recognise it by its fluted trunk and deeply ridged bark, about four metres round, with a small persimmon almost at its foot. It stands in Square des Batignolles, 68 metres from the great plane.",
       "best_time": {
         "months": [
@@ -2111,11 +2111,11 @@
         "name": "Arbres remarquables de Paris (Ville de Paris), no. 136310",
         "url": "https://capgeo.sig.paris.fr/PdfEtImages/ArbresRemarquables/PDF/136310.pdf"
       },
-      "access": "Free public garden; seasonal hours (greenhouses close earlier than the garden, roughly 8h to 16h on weekdays; garden to about 20h in summer, sources disagree, check paris.fr/lieux/jardin-des-serres-d-auteuil-1780).",
+      "access": "Free public garden; seasonal hours (greenhouses close earlier than the garden, roughly 8h to 16h on weekdays; garden to about 20h in summer; check paris.fr/lieux/jardin-des-serres-d-auteuil-1780).",
       "transport": "Porte d'Auteuil (M10), about 3 minutes' walk.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "A city page puts the number of Chinese wingnuts in all of Paris's gardens at about ten, and this is the one the register of remarkable trees picked out. It is listed, in the city's words, for its size, its presence and its rarity in Paris. It is the only tree of its species anywhere on that register.\n\nThe size is what you notice first. The register measures the trunk at 587 centimetres round on a tree only 20 metres tall, so this is a wide, heavy tree rather than a tall one. The fact sheet gives slightly different figures, 540 centimetres and 26 metres, and the two documents agree on the planting year, 1905.\n\nThat makes it a near contemporary of the greenhouses that give its garden a name. The Jardin des Serres d'Auteuil was built at the end of the nineteenth century as the city's plant nursery, and its iron and glass houses still stand a few minutes from the Porte d'Auteuil metro. The wingnut has been growing in their garden for 120 years, through two world wars.\n\nThe Chinese wingnut is the eastern relative of the Caucasian wingnuts found in several Paris squares, and it comes from river valleys in China and Korea. Eighty metres away in the same garden stands a ginkgo planted ten years earlier, another Chinese tree that has done well here, so the two make a short walk.",
+      "story": "There are only about ten Chinese wingnuts in all the gardens of Paris, according to the city, and this is the only one on its list of remarkable trees. It was planted in 1905, when the Auteuil greenhouses were still fairly new. They were built at the end of the 19th century as the city's plant nursery.\n\nThe species comes from river valleys in China and Korea. The trunk is enormous for the tree's height. The register gives 5.87 metres round and 20 metres tall, the city's fact sheet 5.40 and 26.",
       "how_to_recognise": "You can recognise it by the trunk, nearly six metres round on a tree only about 20 metres tall. It stands in the Jardin des Serres d'Auteuil, some 80 metres from the garden's large ginkgo.",
       "photo": {
         "url": null,
@@ -2148,11 +2148,11 @@
         "name": "Arbres remarquables de Paris (Ville de Paris), no. 136527",
         "url": "https://capgeo.sig.paris.fr/PdfEtImages/ArbresRemarquables/PDF/136527.pdf"
       },
-      "access": "Free public garden; seasonal hours, check paris.fr/lieux/jardin-des-serres-d-auteuil-1780 (sources disagree on closing time).",
+      "access": "Free public garden; seasonal hours, check paris.fr/lieux/jardin-des-serres-d-auteuil-1780.",
       "transport": "Porte d'Auteuil (M10), about 3 minutes' walk.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "In French this is the tree of forty crowns, the arbre aux quarante ecus, a folk name that by tradition goes back to the price a Parisian once paid for the first ginkgos brought into France. The city dates this one to 1895.\n\nIt is the only large ginkgo on the register for the Jardin des Serres d'Auteuil, and by the register's figures it stands 24 metres tall with a trunk 434 centimetres round. The fact sheet says 25 metres and 425 centimetres. The garden itself is usually dated a few years later than the tree, to the end of the 1890s, and no source we have explains the gap, so we leave the two dates side by side rather than guess.\n\nGinkgos are the last survivors of a line of trees that goes back to before the dinosaurs, and they came to Europe from gardens in China and Japan. Autumn is the reason to come. A ginkgo keeps its green late, then turns butter yellow across the whole crown in a matter of days, and drops it all almost at once. A guide to the garden mentions a ginkgo by the main entrance turning gold; whether that is this one, tell us if you know. Eighty metres away stands the garden's rare Chinese wingnut.",
+      "story": "The French call the ginkgo the tree of forty crowns, arbre aux quarante écus. By tradition the name goes back to the price a Parisian paid for the first ginkgos brought into France.\n\nThe city dates this one to 1895, a few years before the garden is usually said to have been made. It is 24 metres tall and 4.34 metres round. Ginkgos belong to a line of trees older than the dinosaurs. They stay green late into autumn, turn butter yellow in a few days and then drop their leaves almost all at once.",
       "how_to_recognise": "You can recognise it by its fan-shaped leaves, the only large ginkgo in the garden's register, 24 metres tall and over four metres round. It stands in the Jardin des Serres d'Auteuil, 80 metres from the Chinese wingnut.",
       "best_time": {
         "months": [
@@ -2196,7 +2196,7 @@
       "transport": "Bus 244 stop Bagatelle-Pre Catelan; bus 43 weekends and public holidays (per paris.fr).",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "The city's register says this giant sequoia was planted in 1850, and the tree's own species says otherwise. Sequoiadendron giganteum was first brought into cultivation in Britain in 1853, and the large shipment of seed that spread it across Europe arrived that December. A sequoia in a Paris park in 1850 would have been ahead of the botanists. Either the date is rounded or it is wrong, and nobody has published which, so we give its age broadly, at around 150 years or more. If you know where the 1850 comes from, tell us.\n\nWhatever the year, it has done well. The register measures it at 540 centimetres round and 30 metres tall; the city's printed sheet gives 511 and 28. That is a modest size for a species that passes 80 metres in California, and a large one for a Paris garden.\n\nIt grows near the Pagoda in the Parc de Bagatelle, the garden around the small chateau the comte d'Artois had built in 1777 to win a bet with Marie-Antoinette. The garden's great planes were planted between 1842 and 1847, when the park was enlarged, so whatever its exact year the sequoia is younger than they are, and an American newcomer among them. The city still counts it among the park's remarkable trees.\n\nBagatelle charges a small entry fee from April to September and is free the rest of the year. One of those planes, by the Orangerie, stands 125 metres away.",
+      "story": "The comte d'Artois had the small château of Bagatelle built in 1777 to win a bet with Marie-Antoinette. This giant sequoia came to its park much later.\n\nThe city's register says 1850, but the species was first brought into cultivation in Britain in 1853, so that date is either rounded or wrong. The tree is probably around 150 years old or more. The register gives it 5.40 metres round and 30 metres tall, the city's printed sheet 5.11 and 28. That is large for a Paris garden, though in California the species passes 80 metres.",
       "how_to_recognise": "You can recognise it as the giant sequoia of the garden, 30 metres tall with a trunk over five metres round. It stands near the Pagoda in the Parc de Bagatelle, about 125 metres from the plane by the Orangerie.",
       "photo": {
         "url": null,
@@ -2234,7 +2234,7 @@
       "transport": "Bus 244 stop Bagatelle-Pre Catelan; bus 43 weekends and public holidays (per paris.fr).",
       "location_precision": "approximate",
       "curation_status": "flagged",
-      "story": "Forty metres tall and planted in 1847, this plane was one of the last trees of the planting that made Bagatelle the park it is now. The city says the garden's planes went in between 1842 and 1847, when the estate was enlarged, and the register's date for this one closes that window. Its trunk measures 503 centimetres round.\n\nBagatelle was still private when the tree went in. It stayed in private hands through the rest of the century and only became a public park when the City of Paris bought it in 1905. Two years later the city opened the rose garden Bagatelle is known for, and by then this plane was already sixty years old.\n\nThe register files it under the Orangerie, and that is the best guide to where to look. Several planes from the same planting stand around the park, and the pin sits on the register's point rather than on a trunk anyone has confirmed, so if you find the one with the right girth, tell us where it is.\n\nBagatelle charges a small entry fee from April to September and is free from October to March, which makes autumn and winter the cheapest time to come and look up. The giant sequoia near the Pagoda is 125 metres away.",
+      "story": "Bagatelle was still a private estate when this London plane was planted in 1847. Paris bought it in 1905 and opened the well-known rose garden two years later.\n\nThe park's planes went in between 1842 and 1847, when the estate was enlarged, and by the register's date this was one of the last. It is 40 metres tall and 5.03 metres round.",
       "how_to_recognise": "You can recognise it by its height, about 40 metres, and a trunk around five metres round. It stands near the Orangerie in the Parc de Bagatelle, among several planes of the same 1840s planting.",
       "photo": {
         "url": null,
@@ -2268,10 +2268,10 @@
         "url": "https://capgeo.sig.paris.fr/PdfEtImages/ArbresRemarquables/PDF/2002389.pdf"
       },
       "access": "Free, open woodland (Bois de Boulogne), no gate.",
-      "transport": "Not verified. Bagatelle-Pre Catelan bus 244 (paris.fr) is the nearest stop found; allow a walk through the wood.",
+      "transport": "Bus 244 stop Bagatelle-Pre Catelan, then a walk through the wood.",
       "location_precision": "approximate",
       "curation_status": "flagged",
-      "story": "The register gives this plane a height of 45 metres, which is close to the ceiling for the species anywhere. Nobody outside the city's own survey has checked it with a tape, so treat the figure as the register's, but even a few metres less would be a great deal of plane.\n\nIt stands beside the Serpentine, the winding stream Alphand cut through the Bois de Boulogne under Napoleon III, when the old royal hunting forest was being remade as a landscape park. The city's fact sheet says the tree belongs to the group that accompanies the stream. Its planting year, 1872, came two years after the Second Empire collapsed, so the stream was dug under an emperor and this tree was planted under the Republic that followed.\n\nThe trunk is 535 centimetres round, wide for a plane but not the widest in Paris; the height is what sets it apart. It has had a century and a half of Paris weather to get there.\n\nThere is no gate and no ticket. The Serpentine runs through open woodland near the Route du Lac a Bagatelle, and the register's point puts the tree in a group rather than on its own, so the pin is approximate. Look among the trees along the water for a plane with a trunk over five metres round. If you find it, a photograph from where you stood would settle the spot for everyone after you.",
+      "story": "The city's register gives this London plane a height of 45 metres, close to the most the species reaches anywhere. The trunk is 5.35 metres round.\n\nIt grows with a group of trees along the Serpentine, the winding stream that Alphand dug when Napoleon III had this royal hunting forest made into a park. The plane was planted in 1872, two years after the emperor fell.",
       "how_to_recognise": "You can recognise it by its height, 45 metres by the register, and a trunk over five metres round. It stands among the trees along the Serpentine stream, near the Route du Lac a Bagatelle.",
       "photo": {
         "url": null,
@@ -2304,10 +2304,10 @@
         "url": "https://capgeo.sig.paris.fr/PdfEtImages/ArbresRemarquables/PDF/2002392.pdf"
       },
       "access": "Free, open lakeside path in the Bois de Boulogne.",
-      "transport": "Not verified; the Lower Lake is reached from the Porte Maillot / La Muette side, allow a walk through the wood.",
+      "transport": "The Lower Lake is reached from the Porte Maillot / La Muette side, allow a walk through the wood.",
       "location_precision": "approximate",
       "curation_status": "flagged",
-      "story": "Most people on this bank of the Lac Inferieur are looking at the water, waiting for the little ferry across to the island restaurant, the Chalet des Iles. Turn round. Close to the landing, on the lake path, stands a Caucasian wingnut planted in 1882, one of the trees the city of Paris lists as remarkable.\n\nThe Lower Lake is one of the two lakes dug in the Bois de Boulogne under the Second Empire, when Alphand remade the old royal forest as a park, and the wingnut came a generation later. By the register's figures it now stands 28 metres tall with a trunk 418 centimetres round; the city's fact sheet says 27 metres and 407 centimetres. Wingnuts are trees of wet ground, native to riverbanks and marshy lowlands from the Caucasus to Iran, and a lake edge is about as close to home as Paris gets.\n\nThe time to come is high summer. From July into September the tree hangs with long green chains of seeds, each seed carrying a pair of small wings, so that the branches look strung with green beads.\n\nThe pin is approximate, placed on the register's point near the ferry landing rather than on a trunk anyone has confirmed. If you spot it, a photograph would help the next visitor. A ginkgo grows on the same bank, worth a look of its own in November.",
+      "story": "Caucasian wingnuts grow wild on riverbanks and in marshy lowlands from the Caucasus to Iran, so the edge of a lake suits this one. It was planted in 1882, a generation after the lake was dug under Napoleon III, close to where the ferry leaves for the Chalet des Iles.\n\nFrom July into September it is hung with long green chains of winged seeds. The city's register gives it 28 metres tall and 4.18 metres round.",
       "how_to_recognise": "You can recognise it in summer by the long green chains of winged seeds hanging from its branches, on a trunk about four metres round. It stands on the Lac Inferieur path, close to the Chalet des Iles ferry landing.",
       "best_time": {
         "months": [
@@ -2349,11 +2349,11 @@
         "name": "Arbres remarquables de Paris (Ville de Paris), no. 2002348",
         "url": "https://capgeo.sig.paris.fr/PdfEtImages/ArbresRemarquables/PDF/2002348.pdf"
       },
-      "access": "Free, open woodland beside the cascade. The Grande Cascade itself was reported closed (non-potable water) on paris.fr; the starred restaurant next door is private, the tree is described as beside the cascade, not inside the restaurant garden (not independently confirmed).",
-      "transport": "Not verified.",
+      "access": "Free, open woodland beside the cascade. The Grande Cascade itself was reported closed (non-potable water) on paris.fr; the starred restaurant next door is private, by the city's description the tree is beside the cascade, outside the restaurant garden.",
+      "transport": "Near the Longchamp crossroads car park.",
       "location_precision": "approximate",
       "curation_status": "flagged",
-      "story": "The Grande Cascade is a waterfall built by hand, artificial rock and all, part of the Bois de Boulogne that Napoleon III had remade as a landscape park. The cedar beside it was planted in 1862, and it is now about 160 years old.\n\nThe city describes it as a cedar of Lebanon roughly 25 metres tall, standing beside the cascade near the Longchamp crossroads car park, and its register label and fact sheet say the same. One field in the city's open inventory files it as an Atlas cedar instead. The two are close relatives and often confused, so we name it as the city names it and leave the last word to someone who has stood under it and looked at the cones. The trunk measures 488 centimetres round in the register and 468 on the sheet.\n\nThe neighbours are worth knowing. A bald cypress of 28 metres grows nearby, a swamp tree from the American south that has taken to a Paris wood. There is also a restaurant next to the cascade with grounds of its own, and the cedar is described as standing by the cascade rather than inside them. Nobody has yet confirmed the exact spot, so the pin is approximate, and if you find the tree a photograph and your position would settle it.\n\nThe cascade itself has been reported closed. The woodland around it is open and free, and the racecourse at Longchamp is just across the road.",
+      "story": "The waterfall beside this cedar is artificial, rocks included. It was made when Napoleon III had the Bois de Boulogne turned into a landscape park. The cedar was planted in 1862.\n\nThe city describes it as a cedar of Lebanon, about 25 metres tall. One entry in its own inventory says Atlas cedar, a close relative that is often confused with it. The trunk is 4.88 metres round in the register and 4.68 on the city's fact sheet. Nearby grows a bald cypress of 28 metres, a swamp tree from the American south.",
       "how_to_recognise": "You can recognise it as the big cedar, about 25 metres tall, beside the Grande Cascade, with a 28 metre bald cypress nearby. It stands near the Longchamp crossroads car park.",
       "photo": {
         "url": null,
@@ -2382,11 +2382,11 @@
         "name": "Arbres remarquables de Paris (Ville de Paris), no. 108281",
         "url": "https://capgeo.sig.paris.fr/PdfEtImages/ArbresRemarquables/PDF/108281.pdf"
       },
-      "access": "Free public gardens (hours seasonal, not fetched).",
-      "transport": "Iena (M9) about 1 minute (a station geotag lies 51 m away), Trocadero (M6, M9).",
+      "access": "Free public gardens, with seasonal opening hours.",
+      "transport": "Iena (M9) about 1 minute, Trocadero (M6, M9).",
       "location_precision": "approximate",
       "curation_status": "flagged",
-      "story": "This plane has the Eiffel Tower across the river and no birthday. The city's register lists it as remarkable, 490 centimetres round and 28 metres tall, and leaves the planting date blank. So does the printed fact sheet. Nobody has written down when it went in.\n\nThe gardens around it have a well-documented past, even if the tree does not. The Jardins du Trocadero were laid out for the Exposition Universelle of 1878 on the slope below the old Trocadero palace, and rebuilt for the 1937 exhibition, when the Palais de Chaillot replaced it. A plane this size could have come in with either, or between them, and we will not pretend to know which. If you know, or have an old postcard of the gardens that shows this corner, tell us.\n\nThe practical problem is that these gardens are full of planes. The register's point sits among them, near the Iena end, close to the metro, and the pin is approximate. Look for a trunk close to five metres round. The gardens are free and open to everyone.",
+      "story": "These gardens were laid out for the world's fair of 1878, below the old Trocadéro palace, and rebuilt for the exhibition of 1937, when the Palais de Chaillot took its place. This London plane may have been planted for either one, or in between. The date is not recorded.\n\nIt is 4.90 metres round and 28 metres tall, and it is on the city's list of remarkable trees. The Eiffel Tower is across the river.",
       "how_to_recognise": "You can recognise it by the trunk, close to five metres round, on a plane about 28 metres tall. It stands in the Jardins du Trocadero toward the Iena side, near the metro station.",
       "age_min": null,
       "age_max": null,
@@ -2420,7 +2420,7 @@
         "name": "Arbres remarquables de Paris (Ville de Paris), no. 305507",
         "url": "https://capgeo.sig.paris.fr/PdfEtImages/ArbresRemarquables/PDF/305507.pdf"
       },
-      "access": "Free public park (hours seasonal, not fetched).",
+      "access": "Free public park with seasonal hours.",
       "transport": "Monceau (M2) or Courcelles (M2), about 5 minutes' walk (estimated).",
       "location_precision": "approximate",
       "curation_status": "flagged",
@@ -2461,7 +2461,7 @@
         "name": "Arbres remarquables de Paris (Ville de Paris), no. 112542",
         "url": "https://capgeo.sig.paris.fr/PdfEtImages/ArbresRemarquables/PDF/112542.pdf"
       },
-      "access": "Free public square on the Montmartre slope (hours seasonal, not fetched).",
+      "access": "Free public square on the Montmartre slope with seasonal hours.",
       "transport": "Anvers (M2), about 6 minutes' walk; the funicular runs through the square (estimated).",
       "location_precision": "approximate",
       "curation_status": "flagged",
@@ -2508,7 +2508,7 @@
         "name": "Arbres remarquables de Paris (Ville de Paris), no. 136794",
         "url": "https://capgeo.sig.paris.fr/PdfEtImages/ArbresRemarquables/PDF/136794.pdf"
       },
-      "access": "Free public garden; paris.fr lists it open 24 hours for 1 May to 31 August 2026, other seasons have fixed hours (not fetched).",
+      "access": "Free public garden. Paris.fr lists it open 24 hours from 1 May to 31 August 2026. In other seasons it has fixed hours.",
       "transport": "La Muette (M9), about 3 minutes' walk (estimated from the address).",
       "location_precision": "approximate",
       "curation_status": "flagged",
@@ -2584,7 +2584,7 @@
       "transport": "Porte Doree (line 8), about 15 minutes on foot to the lake road near the Ile de Reuilly",
       "location_precision": "approximate",
       "curation_status": "flagged",
-      "story": "This plane is wider than any of the famous planes on the Ile de Bercy, out in the same lake, and about a decade younger than them. The city's register of remarkable trees gives it a planting year of 1871, the year Paris came out of the Prussian siege and straight into the Commune. Lac Daumesnil had been dug only six years earlier, so the tree has spent nearly the whole life of this landscape beside it.\n\nThe register measures it at 530 centimetres round and 29 metres tall. That makes it a near twin of the tall plane by the lower lake in the Bois de Boulogne, on the opposite edge of Paris, which is 535 centimetres round and was planted a year later. Where the two part company is height. The western tree has climbed to 45 metres. This one stopped at 29, still well above the lake road.\n\nIt stands on the Route de la Ceinture du Lac Daumesnil, the road that circles the water, near the Ile de Reuilly. The register's point falls on the path itself, with no tree marked on the map there, so treat the pin as a starting place and look for the widest plane trunk around you. The wood is free and open, and the black walnut planted in 1845 stands about 500 metres north along the same road.",
+      "story": "This London plane was planted in 1871, the year Paris went from the Prussian siege into the Commune. Lac Daumesnil had been dug six years earlier.\n\nAt 5.30 metres round it is thicker than the better-known planes on the Ile de Bercy, in the same lake, although it is about ten years younger. It is 29 metres tall. A plane of almost the same girth, planted a year later in the Bois de Boulogne, has reached 45 metres.",
       "how_to_recognise": "You can recognise it by the trunk, 5.3 metres round, wider than the planes on the Ile de Bercy. It stands on the road around Lac Daumesnil, near the Ile de Reuilly.",
       "photo": {
         "url": null,

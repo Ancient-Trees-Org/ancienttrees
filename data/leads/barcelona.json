@@ -498,6 +498,95 @@
       "status": "lead",
       "why": "A very rare broom from northern Morocco grown to a small leaning tree, propped (AMB guide 2009 names it among the garden's rarities). Botanical interest rather than size. Photograph from the Amics del Jardi Botanic (mail 2026-11-02, permission licence) kept in out/pere-2026-11-02/ on the Mac, file 'Teline osmariensis.jpg'; it is theirs to use on the page when the lead ships.",
       "found": "2026-11-03"
+    },
+    {
+      "id": "bcn_043",
+      "research_id": "bcn_022",
+      "name": "The Horse Chestnut of Placa Carles Buigas",
+      "species": "Horse Chestnut (Aesculus hippocastanum)",
+      "age_estimate": "about 89 years",
+      "age_min": 86,
+      "age_max": 91,
+      "planted": "1937",
+      "girth_cm": 190,
+      "location": {
+        "address": "Placa de Carles Buigas, 08038 Barcelona",
+        "latitude": 41.36966043273172,
+        "longitude": 2.1487269980118926,
+        "neighbourhood": "El Poble-sec, Sants-Montjuic"
+      },
+      "story": "Barcelona has more than two hundred entries on its list of protected trees, and only one is a horse chestnut. It was planted in 1937, in the middle of the Civil War. Air raids hit the city that year and the next, and there were anti-aircraft guns on the hill above this square.\n\nThe species comes from a few mountain valleys in the Balkans and likes cool, damp summers. In a hot year in a Mediterranean city the leaves go brown at the edges by August. This one has a trunk about 1.9 metres round. The tipu tree on the same square is protected too.",
+      "best_time": {
+        "months": [
+          5
+        ],
+        "kind": "flowers",
+        "label": "white candles stand upright over the whole crown"
+      },
+      "verified_sources": [
+        "https://opendata-ajuntament.barcelona.cat/data/en/dataset/arbres-interes-local"
+      ],
+      "register_ref": "Ajuntament de Barcelona, Arbres d'interes local (CC BY 4.0)",
+      "access": "Free, public square",
+      "transport": "Espanya (Metro L1/L3), 8 min walk up Avinguda Maria Cristina",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "how_to_recognise": "You can recognise it by being the only horse chestnut on the city register, on a trunk 1.9 metres round. It stands in Placa de Carles Buigas beside a tipu tree also on the register.",
+      "removed": "2026-12-16",
+      "removed_reason": "Same tree as bcn_053: the only horse chestnut on the city register, planted about 1937."
+    },
+    {
+      "id": "bcn_054",
+      "name": "The Judas Trees of Placa Joanic",
+      "species": "Judas Tree (Cercis siliquastrum)",
+      "age_estimate": "about 70 years, planted in 1956",
+      "age_min": 68,
+      "age_max": 72,
+      "best_time": {
+        "months": [
+          4
+        ],
+        "kind": "flowers",
+        "label": "the second half of April, when magenta flowers break straight out of the bark before the leaves"
+      },
+      "location": {
+        "address": "Placa Joanic (Carrer de Bruniquer 59), 08024 Barcelona",
+        "latitude": 41.4046,
+        "longitude": 2.1615,
+        "neighbourhood": "Vila de Gracia"
+      },
+      "verified_sources": [
+        "https://www.barcelona.cat/ca/que-pots-fer-a-bcn/parcs-i-jardins/arbres-interes-local/arbre-d-interes-local-arbre-de-l-amor-arbre-de-jude-pl-joanic_99400455041.html",
+        "https://ca.wikipedia.org/wiki/Arbre_de_l%27amor",
+        "https://opendata-ajuntament.barcelona.cat/data/dataset/7052709e-1087-4ef3-862a-1a6c3e9a7200"
+      ],
+      "access": "Free, public square",
+      "transport": "Joanic (Metro L4), by the square",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged",
+      "notes": "Barcelona catalogue 0118-06-96 (register_id 99400455041), catalogued 1996, planted 1956. The register lists three individual trunks under this one entry (heights 9/9/10m, girths at 1.3m of 1.65/1.25/1.45m), described as a small grove rather than a single specimen; the story treats them as one collectible ensemble per the register's own grouping. Beteve (the city broadcaster) covers this species blooming citywide each spring; not used as a tree-specific second source, only as context that the flowering display is locally well known.",
+      "location_precision": "confirmed",
+      "story": "In the second half of April these three trees turn magenta. The flowers come straight out of the bark, on the trunk as well as the branches, before there is a single leaf. The city's own television station reports on them most springs.\n\nIn Catalan this is the tree of love. The English name, Judas tree, comes from a legend that Judas hanged himself from one. These were planted in 1956 and have been protected since 1996, because the species rarely gets this big in Barcelona. The thickest trunk is 1.65 metres round.",
+      "how_to_recognise": "You can recognise them by three trunks flowering together in the second half of April, magenta straight out of the bark before a leaf shows, crowns up to ten metres and the widest trunk 1.65 metres round. They stand in Placa Joanic.",
+      "official_register": {
+        "name": "Arbres d'interès local (Ajuntament de Barcelona), no. 99400455041",
+        "url": null
+      },
+      "girth_cm": 180,
+      "height_m": 5,
+      "removed": "2026-12-16",
+      "removed_reason": "Same register entry as bcn_046, no. 99400455041."
     }
   ],
   "blocked": [

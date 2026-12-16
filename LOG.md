@@ -6,6 +6,15 @@
 - **Live**: a third Franklin, Tennessee tree from the place's ambassador: a broad sawtooth oak spreading over the graves of Franklin City Cemetery (1811). Photo viewed, whole tree in daylight; hand-placed pin on the cemetery, approximate. The cemetery facts come from Wikipedia and the American Battlefield Trust. Species, girth and age are the reader's and the story says so. Intro, meta and question texts now cover three trees. Titles in seven languages.
 - **Nothing else waiting**: no copyright notices, reports, note checks, reader edits or feedback. `reader_backlog.py --unjudged` was empty before and after.
 
+## 2026-12-16 session: the last 2,570 long stories outside Google are short, and our own notes left the visitor fields
+
+- Hidde: "doe de rest van de bomen buiten google ook". 2,570 own stories over 120 words, all kept out of Google by data/noindex.json, rewritten from their own text: 215 to 90 words on average, with 1,027 translations. With the 1,000 of 15 December and the earlier rounds, every long own story outside Google is done. Pages Google shows were not touched; look at Search Console mid-January before doing those.
+- Six pages retired because they showed a tree we already had: muc_037 (= muc_049), sfo_005 (= sfo_013), bcn_043 (= bcn_053), bcn_054 (= bcn_046), tok_016 (= tok_014), maa_018 (= maa_005). Found by comparing register numbers, girths and positions over all cities.
+- About 1,080 access, transport, recognition, age and address fields held notes to ourselves ("stop not verified this pass", "400 m from ber_013"). Cleaned in every language; preflight now refuses them (check_no_work_notes_in_visitor_info).
+- Measurements emptied because they belonged to another or a fallen tree, or could not be right: girth of ora_001, mae_002, hbi_005, hbi_006, hrl_006, utr_026; height of sdg_004, hlm_009, cas_019, utr_026. Corrected: nap_001 girth 670, nap_003 height 30, bcn_053, ages of dub_013 and brt_006, the Parma walking directions.
+- Doubtful, left as it is: girths of arn_002, fuk_007/008 (both 1667), tri_008, war_002, rom_007 (453 or 574), nol_003, got_004, nbg_010, nra_017; species of mzd_001, bud_004, szb_011; place of slc_006, tlm_002, iid_002, pri_002, hoa_001, nyc_016; lyo_008/009 and bol_010 are a collection, not one tree.
+- No recent proof the tree still stands: pot_007, pot_008, pot_015, pot_018, bjs_003, vie_052, vie_055, vie_057, vie_059, bam_006, mat_003, hga_001, klg_001 (2009), gor_002 (2009), wvh_002 (2005), men_001 (2003), fmc_001 (2012), csl_001 (2012), vbo_001 (2014), lpz_020 (2015), hst_007 (2015), lvg_009 to 011 (2015), stu_005, kun_005, hag_033 (2017), kun_002 (dying, 2026). kyw_002 and rot_017 may be felled.
+
 ## 2026-12-16 session: the Copenhagen mulberry photograph was another tree
 
 - **Why**: Hidde, looking at cop_001: "are you sure its the same tree the pictures dont seem to match". It is almost certainly not. The photograph shows a slim, upright tree of several stems; the mulberry sprawls low on props against the gable. The judge had leaned on "10 m from our confirmed pin" and described an upright tree as low and leaning.

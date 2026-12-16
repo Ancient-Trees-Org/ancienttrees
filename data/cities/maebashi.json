@@ -47,7 +47,7 @@
         "longitude": 139.055611,
         "neighbourhood": "Fujimi, Maebashi"
       },
-      "story": "Japan keeps a short list of its three greatest kaya trees, and this one earns its place by sheer girth: 8.1 metres round, a trunk that makes even its two neighbours on the list, in Saitama and Hamamatsu, look modest.\n\nThe age is genuinely contested. A 1991 government survey called it just over 300 years old. The shrine tradition on site says over 1,000. Nobody has settled it, and the honest answer is to give both figures rather than pick a favourite. What nobody disputes is the size, and a Japanese Torreya at this circumference is a rare thing on its own, superlative trio or not.\n\nA Suwa Shrine occupied this ground from 1749 until 1907, when it moved elsewhere and the Kanazawa family took over the plot. They have kept the tree as sacred ground in the century since, on land that is privately theirs, and let anyone come and look at no charge.\n\nThe National Natural Monument designation is dated 1920 by most sources, 1933 by one. 1920 is the figure the government's own heritage database uses, and the one used here.",
+      "story": "This is one of Japan's three great kaya trees, and at 8.1 metres round it is the thickest of them. The other two are in Saitama and Hamamatsu. Kaya is a conifer, also called Japanese nutmeg-yew.\n\nA government survey in 1991 put its age at just over 300 years. The tradition here says more than 1,000. From 1749 a Suwa Shrine stood on this ground. The shrine moved in 1907, and the land went to the Kanazawa family, who have looked after the tree as sacred ground ever since and let anyone come and see it.",
       "verified_sources": [
         "https://bunka.nii.ac.jp/heritages/detail/204933",
         "https://ja.wikipedia.org/wiki/%E6%A8%AA%E5%AE%A4%E3%81%AE%E5%A4%A7%E3%82%AB%E3%83%A4",
@@ -55,7 +55,7 @@
         "https://online.bunka.go.jp/heritages/detail/204933"
       ],
       "access": "Free. Stands on privately owned land (the Kanazawa family, who have held it since a Suwa Shrine on the site was relocated in 1907) but is open to the public for viewing at no charge.",
-      "transport": "In Fujimi-cho, Maebashi City, Gunma Prefecture; nearest station and walk time not established this pass.",
+      "transport": "In Fujimi-cho, Maebashi City, Gunma Prefecture.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
@@ -80,14 +80,14 @@
       "age_estimate": "second-generation tree, about 35-40 years old",
       "age_min": 35,
       "age_max": 40,
-      "girth_cm": 260,
+      "girth_cm": null,
       "location": {
         "address": "6 Kezoji-cho, Isesaki, Gunma, Japan (Kezoji temple grounds, south of the kitchen building, adjoining Kezoji Park)",
         "latitude": 36.341013,
         "longitude": 139.199622,
         "neighbourhood": "Isesaki, about 17.1 km from central Maebashi, a same-day trip"
       },
-      "story": "The tree that made this place famous is dead, and the one standing here now is its child. The original kinmokusei at Kezoji was 300 to 400 years old when the state made it a National Natural Monument on 15 June 1937, a trunk 2.6 to 2.8 metres round with a scent people said carried for kilometres the week it opened. Typhoons took it apart. The sources disagree on which storms did it, giving 1957, 1966 and 1982 between them, and by the late 1980s the trunk was dead.\n\nWhat replaced it came off the same root. Gunma Prefecture's forestry experimental station raised saplings, and around 1987 to 1988 a second-generation tree was established on the spot. The Japanese record describes shoots pushing from the surviving root base alongside propagated cuttings; the prefecture's own tourism board simply calls it a 1988 replanting. Either way the sweet osmanthus in front of you is roughly 35 to 40 years old, growing behind a low protective fence on temple ground beside Kezoji Park.\n\nIt flowers in the middle of October, later in the month than it used to, and holds the flower for three or four days. Osmanthus announces itself before you see it, which is the whole reason anyone wrote this tree down in the first place. Six designated kinmokusei survive in Japan. This is one of those sites, still carrying the name of a tree that is no longer there.",
+      "story": "The famous tree of this temple is dead, and the one that grows here now was raised from it. The old sweet osmanthus was said to be 300 to 400 years old when it became a national natural monument in 1937, and people said you could smell it for kilometres when it flowered. Typhoons broke it apart, and by the late 1980s the trunk was dead.\n\nThe forestry station of Gunma Prefecture had raised young plants, and the new tree was established around 1987 or 1988. It flowers in mid October, later than it used to, for three or four days.",
       "verified_sources": [
         "https://ja.wikipedia.org/wiki/%E8%8F%AF%E8%94%B5%E5%AF%BA%E3%81%AE%E3%82%AD%E3%83%B3%E3%83%A2%E3%82%AF%E3%82%BB%E3%82%A4",
         "https://gunma-kanko.jp/features/399",
@@ -95,7 +95,7 @@
         "https://online.bunka.go.jp/heritages/detail/190342 (目通幹圍約2.6メートル)"
       ],
       "access": "Free. Temple grounds adjoining the public Kezoji Park; the tree stands behind a protective fence but is visible and reachable without booking or permission. Accessible by bus from Isesaki Station or about 5 minutes by car from the nearby expressway interchange.",
-      "transport": "Bus from JR Isesaki Station toward Kezoji; roughly 5 minutes by car from the nearest expressway interchange. No station-to-door walk time found.",
+      "transport": "Bus from JR Isesaki Station toward Kezoji; roughly 5 minutes by car from the nearest expressway interchange.",
       "location_precision": "approximate",
       "curation_status": "flagged",
       "best_time": {

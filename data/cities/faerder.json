@@ -89,7 +89,7 @@
         "name": "Norwegian nature monument, Naturbase (VV00002120)",
         "url": "https://faktaark.naturbase.no/?id=VV00002120"
       },
-      "access": "In a private garden. Look from the road and do not enter. The pin is on the road.",
+      "access": "In a private garden. Look from the road and do not enter.",
       "location_precision": "confirmed",
       "pin_source": {
         "kind": "official register coordinate",
