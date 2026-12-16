@@ -1,6 +1,11 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-16 reader judge: the Tomies Wood Oak's pin back on the register point (kly_003)
+
+- **Changed**: the reader behind report 1000207 wrote back that moving the Tomies Wood Oak's pin in Killarney was a mistake and asked us to put it back. The pin is on the Heritage Trees of Ireland register point again (about 23 m from where it was moved), still approximate, and `pin_source` records the undo. Feedback 2613 is closed as handled. No mail from this run: the page changing is the answer.
+- **Nothing else waiting**: no copyright notices, sightings, reports, note checks, reader edits or tips. The 33 open leads in _sightings.json are our own account's photographs. `reader_words.py` still lists one mailed line for the Brisbane Corner Poinciana (bne_023). It is an opinion, not a fact, so under the 2026-12-15 story rule it stays off the story. `reader_backlog.py --unjudged` was empty before and after.
+
 ## 2026-12-16 reader judge: a reader's photograph now leads the Noto Norfolk Island pine (not_001)
 
 - **Live**: a reader's photograph from the app of the Norfolk Island pine in the Villetta Ercole, Noto: the whole tree in daylight, with Christmas lights, beside San Domenico. Compared with the Commons photograph already on the page and it is the same tree: same trunk, same tiered crown, same bust monument and same wall behind. The reader's photo leads now and the Commons one moved to the gallery. December from the photo's own date; no season set because it is an evergreen.
