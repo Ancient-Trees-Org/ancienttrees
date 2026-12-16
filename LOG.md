@@ -1,6 +1,10 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-16 night run, third attempt: nothing to do
+
+- **Did nothing useful.** Re-read state after a 4-minute stop: no claims, 0 READY leads, own research paused, nothing to enrich. Rung 2 unchanged: iOS red needs a Mac, open app bugs need a device, the maplibregl web error is still 1 page (threshold 3).
+
 ## 2026-12-16 night run, second attempt: still nothing to do
 
 - **Did nothing useful.** No claims standing, 0 READY leads, own research paused, nothing to enrich. Rung 2 re-read: the Seasons-tile bug is already fixed on the website (PhotoFigure data-only); iPhone and Android still open and need a simulator, so left to a session. Open bugs, the iOS schedule failure and the maplibregl web error are unchanged.
