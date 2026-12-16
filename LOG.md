@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-16 reader judge: McMinnville's oak is the Birthing Tree
+
+- **Changed in the product**: mcm_001 in McMinnville, Tennessee, is now **The Birthing Tree**, a White Oak (Quercus alba). A reader's mail reply (2602) named it. The Tennessee Urban Forestry Council's registry confirms it (Landmark Tree 2000, 81 ft tall, 130 ft spread, given to the city in 2012), and the historical marker stands about 15 m from our GPS pin. The story, place texts, FAQ, `height_m` 25, `official_register` and the seven app titles now follow it; the reader's age of about 250 years is on the page as theirs. The old slug `great-oak-of-mcminnville` redirects (RENAMED_TREE_SLUGS in redirect-map.ts).
+- The same mail said a summer photograph of the Wise Old Oak (fwo_001) sat under Winter. The 2026-12-15 commit 8a00bf9c4 had already taken the month off that photograph. The live feed now files it under no season; only the three December photographs sit under Winter. Feedback 2602 is closed `handled`.
+- Nothing else waited: no photographs in the queue, no readers' leads (the 33 open leads in _sightings.json are all the owner's own `mine` test sightings), no reports, note checks, edits or copyright notices. `reader_backlog.py --unjudged` was empty at the start and the end.
+
 ## 2026-12-16 fourth attempt: shelf empty again, nothing shipped; two things for the next session
 
 - No claims stood. READY is the same two leads (Newlands Corner yew with no photo, the reader judge's; NZ Moreton Bay figs, declined). `passcheck.py --pending`: the only verified-unwritten trees are 1 in Taiwan and 1 in Wexford, under the six-candidate minimum; every other pending file is stale or collides with a live tree (ids or pins within 50 m), so there is no write pass to send.

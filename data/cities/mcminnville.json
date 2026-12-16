@@ -3,42 +3,45 @@
   "country": "United States",
   "state": "Tennessee",
   "status": "needs_curation",
-  "intro": "McMinnville is a small city in the hills of Middle Tennessee, the seat of Warren County and known for its plant nurseries. A visitor passing through stopped for a great oak standing alone on a mown lawn among shops, one of its huge limbs lying along the grass, and sent us its photograph. We do not yet know which oak it is or how old; somebody local may.",
-  "meta_description": "A great spreading oak on an open lawn in McMinnville, Tennessee, one limb resting along the grass, sent to us by a visitor.",
-  "question_meta": "A great spreading oak on an open lawn in McMinnville, Tennessee, one limb resting along the grass, sent to us by a visitor.",
-  "question_answer": "The Great Oak of McMinnville stands on an open lawn beside a road in McMinnville, Warren County, Tennessee, among shops and car parks. It can be seen from the road.",
-  "question_context": "McMinnville sits on the edge of the Cumberland Plateau in Middle Tennessee, a nursery town whose fields grow trees for gardens across the country. Most of the trees here are young. This one is not. A visitor passing through photographed a great oak standing alone on a mown lawn among shops and car parks, and it is easily the oldest living thing in sight. Its trunk is enormous and grey, ringed with the healed scars of limbs it lost long ago, and its crown spreads in every direction. The striking thing is one limb that has grown out and down in a long curve until it lies along the grass, then lifts again at its tip, metres from the trunk. Oaks that grow alone in open ground often spread like this, and a limb resting on the ground can live for decades. We do not know which oak species it is, how old it is or how big round it is. Those are the questions we would like somebody local to answer. Until then the figures on its page are blank rather than guessed, and the photograph does the talking.",
+  "intro": "McMinnville is a small city in the hills of Middle Tennessee, the seat of Warren County and known for its plant nurseries. By Sparta Street stands the Birthing Tree, a white oak that settlers' trails passed under on their way south to Alabama, listed as a Landmark Tree by the Tennessee Urban Forestry Council and owned by the city since 2012.",
+  "meta_description": "The Birthing Tree in McMinnville, Tennessee: a white oak by Sparta Street that settlers' trails passed under, a Tennessee Landmark Tree since 2000.",
+  "question_meta": "The Birthing Tree in McMinnville, Tennessee: a white oak by Sparta Street that settlers' trails passed under, a Tennessee Landmark Tree since 2000.",
+  "question_answer": "The Birthing Tree is a white oak beside Sparta Street (US 70S) in McMinnville, Warren County, Tennessee, 81 feet tall with a crown 130 feet across by the Tennessee Urban Forestry Council's registry. It can be seen from the road, beside a historical marker.",
+  "question_context": "McMinnville sits on the edge of the Cumberland Plateau in Middle Tennessee, a nursery town whose fields grow trees for gardens across the country. Settlers coming from North Carolina, Kentucky and Virginia took the old trails through Knoxville, which met at Rock Island and then passed under this white oak on the way south to Alabama, so the Tennessee Urban Forestry Council writes. It became a meeting place: some travellers waited here a long time for others to catch up, others stayed for bad weather or for want of supplies, and local families tell of relatives who knew someone born at the tree during those delays. It was once said to be on the Trail of Tears, which local historians dispute. The council listed it as a Landmark Tree in 2000 and gives it 81 feet tall with a crown spread of 130 feet; several of its lower limbs are bigger than most trees, and one of them reaches down to rest along the grass. The tree stood on private land until its owners gave it to the City of McMinnville in 2012. A visitor puts its age at about 250 years.",
   "hero_tree_id": "mcm_001",
   "oldest_tree_id": "mcm_001",
   "faq": [
     {
-      "q": "What is the big tree in McMinnville?",
-      "a": "A huge spreading oak on an open lawn among shops, with one enormous limb that curves down and rests along the grass."
+      "q": "What is the Birthing Tree in McMinnville?",
+      "a": "A white oak beside Sparta Street where settlers' trails once passed; families tell of people born at it while travellers waited there. It has been a Tennessee Landmark Tree since 2000."
     },
     {
       "q": "Can I visit it?",
-      "a": "It stands on an open lawn by the road and can be seen from there. We have not confirmed who owns the lawn."
+      "a": "Yes. It stands on a lawn beside Sparta Street (US 70S), owned by the City of McMinnville since 2012, with a historical marker by the road."
     },
     {
       "q": "How old is it?",
-      "a": "We do not know yet. If you know its age or girth, tell us on the tree's page."
+      "a": "No source gives a measured age. A visitor puts it at about 250 years; the registry gives 81 feet tall with a crown 130 feet across."
     }
   ],
   "trees": [
     {
       "id": "mcm_001",
-      "name": "The Great Oak of McMinnville",
-      "species": "Oak (Quercus sp.)",
+      "name": "The Birthing Tree",
+      "species": "White Oak (Quercus alba)",
       "location": {
-        "address": "Open lawn by a road, McMinnville, Warren County, Tennessee",
+        "address": "Beside Sparta Street (US 70S), north of Vocational Technical Drive, McMinnville, Tennessee",
         "latitude": 35.69823,
         "longitude": -85.7425783333333,
         "neighbourhood": "McMinnville"
       },
       "how_to_recognise": "A massive oak alone on a mown lawn near shops, its thick trunk scarred with old branch wounds and one huge limb curving down until it rests along the grass.",
-      "access": "On an open lawn beside the road, where the visitor stood. We have not confirmed who owns the lawn; stay on the grass edge if in doubt.",
-      "story": "An old oak on a lawn among shops and car parks in McMinnville, in the hills of Middle Tennessee. One of its great limbs sweeps down, lies along the grass and lifts again at the far end.",
-      "verified_sources": [],
+      "access": "On a lawn beside Sparta Street (US 70S), by a historical marker. The City of McMinnville has owned the tree since 2012.",
+      "story": "Local families tell of relatives who knew someone born under this white oak, when travellers on the way south to Alabama waited here for others to catch up or for the weather to turn. Settlers' trails from North Carolina, Kentucky and Virginia met at Rock Island and passed beneath its branches. The Tennessee Urban Forestry Council listed it as a Landmark Tree in 2000 and gives it 81 feet (25 m) tall, with a crown 130 feet across. Its owners gave it to the City of McMinnville in 2012. A visitor puts it at about 250 years.",
+      "verified_sources": [
+        "https://tufc.com/project/birthing-tree-white-oak/ (Tennessee Urban Forestry Council, Landmark, Historic & Heritage Tree Registry: 'Birthing Tree White Oak', Quercus alba, McMinnville, Landmark Tree 2000, 81 ft tall, 130 ft crown spread, settlers' trails via Rock Island, donated to the city in 2012)",
+        "https://www.hmdb.org/m.asp?m=76028 (Historical Marker Database: 'The Birthing Tree' marker on Sparta Street (US 70S), McMinnville; marker coordinate 35.69828, -85.74242, about 15 m from our pin)"
+      ],
       "found_by_reader": {
         "sighting_id": "65e2af45-3f00-48f9-9926-93dea3e166ab",
         "date": "2026-11-23"
@@ -52,7 +55,7 @@
         "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
       },
       "curation_status": "flagged",
-      "verify_notes": "2026-11-23 reader judge: sent by a reader (65e2af45-3f00-48f9-9926-93dea3e166ab, through the app). Photograph viewed: a huge spreading oak on a mown lawn, its massive trunk and one enormous limb sweeping down to the grass, autumn leaves, commercial buildings behind, overcast daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'A tree I found', species 'None', age 'None', girth None cm. Every figure on the page not in verified_sources is stated as theirs.",
+      "verify_notes": "2026-11-23 reader judge: sent by a reader (65e2af45-3f00-48f9-9926-93dea3e166ab, through the app). Photograph viewed: a huge spreading oak on a mown lawn, its massive trunk and one enormous limb sweeping down to the grass, autumn leaves, commercial buildings behind, overcast daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'A tree I found', species 'None', age 'None', girth None cm. Every figure on the page not in verified_sources is stated as theirs. 2026-12-16 reader judge, mail reply 2602 from a reader: they name it the Birthing Tree, about 250 years. Confirmed: the Tennessee Urban Forestry Council's registry lists the Birthing Tree White Oak in McMinnville (Landmark 2000, 81 ft, 130 ft spread, given to the city 2012), and the Historical Marker Project puts its marker at 35.69828, -85.74242, about 15 m from our GPS pin; one search summary places the marker near the hospital, and the winter photograph on the page shows a hospital building behind the tree. Renamed from The Great Oak of McMinnville (old slug redirects), species set to White Oak, height 25 m from the registry, age as the reader's estimate (the marker's 'possibly over 250 years' was read only in a search summary, the marker page refused us).",
       "photo": {
         "url": "https://ancienttrees.app/photos/mcm_001-great-oak-of-mcminnville.jpg",
         "license": "Provided by a reader through Ancient Trees, all rights reserved",
@@ -82,7 +85,14 @@
           "sighting_id": "60f9ae3d-1082-4ab1-b5e0-e458670b4b0d",
           "note": "Photographed by a reader and sent through the app (2026-12-13); a viewing pass approved it on 2026-12-16: The Great Oak itself, whole, in winter: the massive scarred trunk and the long limb lying along the grass to the right, hospital building and power lines behind, as on our page. Shot in black and white (a camera's monochrome mode, 3:2 frame, its own date), so the reader's colour photograph keeps the lead and this one goes in the gallery. Species seen: bare spreading oak crown with a few kept dead leaves, thick furrowed trunk. Fits the description: a massive trunk alone on a mown lawn by a road, one huge limb curving down to rest along the grass.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
         }
-      ]
+      ],
+      "age_estimate": "about 250 years, by a reader's estimate",
+      "age_basis": "source",
+      "height_m": 25,
+      "official_register": {
+        "name": "Tennessee Landmark, Historic & Heritage Tree Registry (Tennessee Urban Forestry Council)",
+        "url": "https://tufc.com/project/birthing-tree-white-oak/"
+      }
     }
   ]
 }
