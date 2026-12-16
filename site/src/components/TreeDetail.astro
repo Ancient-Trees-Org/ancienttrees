@@ -179,7 +179,7 @@ const nearNotesJson = JSON.stringify((p.nearNotes ?? []).slice(0, 12));
 const seasonal = !noPhoto && isSeasonal(tree, loc.latitude);
 const seasonTiles = seasonal ? SEASONS.map((key) => {
   const idx = p.shots.map((s, i) => (s?.url && seasonOfShot(s, loc.latitude!, colourMonths(tree)) === key ? i : -1)).filter((i) => i >= 0);
-  return { key, name: U.seasonNames[key], index: idx[0] ?? -1, count: idx.length };
+  return { key, name: U.seasonNames[key], index: idx[0] ?? -1, count: idx.length, all: idx.join(",") };
 }) : [];
 const seasonsFilled = seasonTiles.filter((s) => s.count > 0).length;
 const leadSeason = seasonal ? seasonOfShot(photo, loc.latitude!, colourMonths(tree)) : null;
@@ -356,7 +356,7 @@ const OWN_WORDS = new Set(["tdy_001"]);
             {seasonTiles.map((s) => (
               <li>
                 {s.count > 0 ? (
-                  <button type="button" class:list={["td-season", { on: s.key === leadSeason }]} data-open={s.index}
+                  <button type="button" class:list={["td-season", { on: s.key === leadSeason }]} data-open={s.index} data-open-all={s.all}
                     aria-label={`${s.name}, ${U.photoNumber(s.index + 1, p.shots.length)}`}>
                     <span class="td-season-tile">
                       <img {...imgSrcset(p.shots[s.index].url, [250, 500], "(max-width: 900px) 25vw, 140px")} alt="" loading="lazy" />
@@ -701,7 +701,13 @@ const OWN_WORDS = new Set(["tdy_001"]);
         var b = e.target.closest && e.target.closest('[data-open]');
         if (!b) return;
         var o = document.querySelector('.td-hero figure .photo-open[data-i="' + b.getAttribute('data-open') + '"]');
-        if (o) o.click();
+        if (o) {
+          // Only this season's photographs page in the viewer (PhotoFigure).
+          var all = b.getAttribute('data-open-all');
+          if (all) o.setAttribute('data-only', all); else o.removeAttribute('data-only');
+          o.click();
+          o.removeAttribute('data-only');
+        }
       });
     }
     document.querySelectorAll('.td-clamp').forEach(function(el) {
