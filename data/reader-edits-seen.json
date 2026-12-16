@@ -19,6 +19,22 @@
     "species": "Bald Cypress"
    }
   },
+  "00e9f047-d288-4b3b-afa2-464ff77ce2b9": {
+   "seen_at": "2026-12-16T13:07:30",
+   "tree": "buxted/bxt_001",
+   "values": {
+    "age": "2000",
+    "girth_cm": null,
+    "lat": 50.987681,
+    "lng": 0.116223,
+    "months": [
+     11
+    ],
+    "name": "A tree I found",
+    "note": null,
+    "species": null
+   }
+  },
   "00fd8d2f-72a7-44c8-9d4a-7f1eb5380462": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "tilaran/tlr_001",
