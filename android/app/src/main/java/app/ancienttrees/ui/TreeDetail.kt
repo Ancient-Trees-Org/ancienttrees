@@ -2065,11 +2065,11 @@ private fun PillRow(room: Dp, modifier: Modifier = Modifier, content: @Composabl
         val words = pills.map { it.maxIntrinsicWidth(androidx.compose.ui.unit.Constraints.Infinity) }
         fun width(pad: Dp, gap: Dp, edge: Dp) = words.sum() + pills.size * 2 * pad.roundToPx() + (pills.size - 1) * gap.roundToPx() + 2 * edge.roundToPx()
         val all = room.roundToPx()
-        val tight = width(14.dp, 8.dp, 16.dp) > all && width(9.dp, 6.dp, 12.dp) <= all
+        val tight = width(14.dp, 8.dp, 20.dp) > all && width(9.dp, 6.dp, 20.dp) <= all
         val pad = (if (tight) 9.dp else 14.dp).roundToPx()
         val gap = (if (tight) 6.dp else 8.dp).roundToPx()
-        val edge = (if (tight) 12.dp else 16.dp).roundToPx()
-        val over = (all - width(if (tight) 9.dp else 14.dp, if (tight) 6.dp else 8.dp, if (tight) 12.dp else 16.dp)).coerceAtLeast(0) / pills.size
+        val edge = 20.dp.roundToPx()
+        val over = (all - width(if (tight) 9.dp else 14.dp, if (tight) 6.dp else 8.dp, 20.dp)).coerceAtLeast(0) / pills.size
         val placed = pills.mapIndexed { i, m -> m.measure(androidx.compose.ui.unit.Constraints.fixedWidth(words[i] + 2 * pad + over)) }
         val h = placed.maxOf { it.height }
         layout(placed.sumOf { it.width } + (placed.size - 1) * gap + 2 * edge, h) {
