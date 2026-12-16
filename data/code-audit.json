@@ -2149,6 +2149,17 @@
    "found_by": "test",
    "test": "android/app/src/androidTest/java/app/ancienttrees/NoSignalWalk.kt",
    "fixed_in": "fdc7c9c32"
+  },
+  {
+   "id": "ESC-2026-12-16-a-tree-s-seasons-tile-opens-the-viewer-o",
+   "surface": "WEB",
+   "kind": "BUG",
+   "file": "site/src/components/TreeDetail.astro",
+   "summary": "A tree's Seasons tile opens the viewer on all its photographs, not that season's: from Winter a swipe reaches a summer photograph that has no season (fwo_001). The iPhone and Android Seasons rows do the same.",
+   "first_seen": "2026-12-16",
+   "status": "open",
+   "found_by": "reader",
+   "reader_line": "a season's photographs now open on their own, so a summer photograph no longer turns up among the winter ones"
   }
  ]
 }

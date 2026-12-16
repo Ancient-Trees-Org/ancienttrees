@@ -1,6 +1,13 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-16 reader judge: the Seasons tile shows every photograph, a reader's bug
+
+- **Bug found by a reader**: the Franklin, Tennessee ambassador replied (2622) that their summer photograph of the Wise Old Oak (fwo_001) "still shows up in winter". The live feed and page are right: that photograph has no month or season, and three December photographs fill Winter. But a Seasons tile opens the viewer on all of a tree's photographs ("Winter, Photograph 1 of 4"), so one swipe from Winter shows the summer photo. The web, iPhone and Android rows all work this way. The bug is filed as ESC-2026-12-16-a-tree-s-seasons-tile-opens-the-viewer-o, with a line to mail the reader once it is fixed, and feedback 2622 is closed `bug`. The run before took the month off the photo (2602) but never checked what the tile opens.
+- Their question about which trees belong (notable trees like the 9/11 Survivor Tree, small champions, witness trees) and their idea of a question/FAQ area are filed under PRODUCT_TODO "Ideas from readers".
+- For Hidde: a suggested reply to the Franklin ambassador, drafts/reply-reader-2622-2026-12-16.md (your standard line on which trees fit, plus a link to the Survivor Tree, which is already live). mailcheck passes it. This runner could not read the mailbox, so read the thread before sending.
+- Nothing else waiting: no copyright notices, sightings, reports, note checks, reader edits or tips. The 33 open leads in _sightings.json are the owner's own `mine` sightings. `reader_backlog.py --unjudged` was empty at the start and the end. qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-16 reader judge: the Tisbury Yew live (tsb_001), a reader's photograph of Wiltshire's oldest tree
 
 - **Added**: a reader sent a photograph through the app of a big yew in the churchyard of St John the Baptist, Tisbury, Wiltshire. It is Ancient Yew Group tree 792, a female yew north of the church, 919 cm round near the ground (2012), which the group calls Wiltshire's oldest tree. It was photographed in 1892 with a man standing inside its hollow, and the hollow was filled with concrete in the mid-1900s. Age estimates run from over 1,000 years to Bellamy's radiocarbon figure of about 4,000. The reader's photo leads. The pin was placed by hand on the north side of the church, so it is marked approximate. Tisbury is a new one-tree place: it has its intro, FAQ and seven app titles. city_names.py could not resolve Tisbury against Wikipedia, which is only a note.

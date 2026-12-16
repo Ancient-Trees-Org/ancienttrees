@@ -819,6 +819,12 @@
    "status": "handled",
    "what": "Tomies Wood Oak (kly_003) pin returned to the register point, undoing the hand move of report 1000207 as asked"
   },
+  "2622": {
+   "bug": "ESC-2026-12-16-a-tree-s-seasons-tile-opens-the-viewer-o",
+   "date": "2026-12-16",
+   "status": "bug",
+   "what": "location confirmed, nothing to change; the Seasons tile opens on every photograph, so a swipe from Winter reaches the unfiled summer one, filed as a bug; FAQ idea in PRODUCT_TODO; suggested answer in drafts for Hidde"
+  },
   "405": {
    "date": "2026-11-17",
    "status": "handled",
