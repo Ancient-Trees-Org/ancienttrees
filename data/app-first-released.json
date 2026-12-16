@@ -1,5 +1,5 @@
 {
- "note": "App-only trees released to the website: they get their pages, under the googlebot noindex of the reader cut like any page without reader content. Read by scripts/findable.py app_only() and site/src/lib/app-first.ts. Hidde, 2026-11-06, before the Guardian and Bristol24/7 pieces, every app-only UK tree at once: \"lift limit once! this is exceptional curcumstance\". A one-off: the 25-a-day pace and APP FIRST hold for every other tree. Emptying ids takes the pages off again (each then needs a redirect, hard rule 3). Second exception, Hidde 2026-12-05, before his RTE Radio 1 Mooney Goes Wild interview: every app-only tree in the Republic of Ireland (63), \"Yes, give them pages\". Third exception, Hidde 2026-12-10, rich countries before big-name press (\"zwitserland en noorwegen en zweden doen daar is money\", \"en luxemburg\"): the new Zurich, Basel, Luxembourg City and Stockholm trees, 25, within the day's pace; Oslo and Lucerne follow on a later day. Fourth exception, Hidde 2026-12-15, before the New Zealand press mails: the 29 new New Zealand trees at once, as Ireland (\"ja\").",
+ "note": "App-only trees released to the website: they get their pages, under the googlebot noindex of the reader cut like any page without reader content. Read by scripts/findable.py app_only() and site/src/lib/app-first.ts. Hidde, 2026-11-06, before the Guardian and Bristol24/7 pieces, every app-only UK tree at once: \"lift limit once! this is exceptional curcumstance\". A one-off: the 25-a-day pace and APP FIRST hold for every other tree. Emptying ids takes the pages off again (each then needs a redirect, hard rule 3). Second exception, Hidde 2026-12-05, before his RTE Radio 1 Mooney Goes Wild interview: every app-only tree in the Republic of Ireland (63), \"Yes, give them pages\". Third exception, Hidde 2026-12-10, rich countries before big-name press (\"zwitserland en noorwegen en zweden doen daar is money\", \"en luxemburg\"): the new Zurich, Basel, Luxembourg City and Stockholm trees, 25, within the day's pace; Oslo and Lucerne follow on a later day. Fourth exception, Hidde 2026-12-15, before the New Zealand press mails: the 29 new New Zealand trees at once, as Ireland (\"ja\"). Norway, 2026-12-16 (Hidde: \"Ja, start de run\", \"doe de rest\"), under the third exception and within the pace: the 23 Norwegian trees still without a page.",
  "released": "2026-11-06",
  "ids": [
   "adl_001",
@@ -240,6 +240,29 @@
   "krm_001",
   "krm_002",
   "dnd_001",
-  "dnd_002"
+  "dnd_002",
+  "are_001",
+  "bgo_001",
+  "bkn_001",
+  "bgl_001",
+  "fdr_001",
+  "fdr_002",
+  "frg_001",
+  "gjd_001",
+  "gri_001",
+  "hmt_001",
+  "htn_001",
+  "idr_001",
+  "krh_001",
+  "kvd_001",
+  "lvk_001",
+  "okl_001",
+  "osl_007",
+  "osl_008",
+  "osl_009",
+  "osl_010",
+  "rgn_001",
+  "sog_001",
+  "uvg_001"
  ]
 }

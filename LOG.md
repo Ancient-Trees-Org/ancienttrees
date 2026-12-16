@@ -173,7 +173,7 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 ## 2026-12-16 session: Norway from 8 to 27 trees (Hidde: "Ja, start de run")
 
 - **New, in the app**: 19 trees, 11 with a photograph. Oslo 7 to 10 (Abbot's Oak, Ullern Terrasse, Risbakken); 15 new places: Horten, Birkenes, Ullensvang, Kvinnherad, Bygland, Rælingen, Krødsherad, Larvik, Færder (2), Grimstad, Arendal, Sogndal, Frogn, Inderøy, Bergen. Source files `data/research/norway-*.json`, builder `scripts/build_norway_2026_12_16.py`.
-- **Web pages wait for the pace**: the 29 New Zealand pages went out 2026-12-15 16:34, so 19 more the same 24 hours is past the cap of 25. After 16:34 on 12-16, add the 19 ids to `data/app-first-released.json` and deploy.
+- **Web pages released 2026-12-16 after 16:34**, once the 24 hours after the 29 New Zealand pages had passed: all 23 Norwegian trees still without one (these 19, the three added later the same day, and osl_007).
 - **The register page, not Wikipedia, says who is dead**: the protected elm at Løve (Larvik) died by August 2025; only the factsheet text at faktaark.naturbase.no/?id=VV... says so. It needs a browser (5 seconds to load); the API has names and points only.
 - **Photos**: the famous ones (Brureika, Tordenskioldeika, Den gamle mester, Natvigeika) have only CC BY-SA 3.0 pictures, so they ship without.
 - **Left**: reasons per tree in `data/leads/_famous-norway.json` and `data/leads/oslo.json`. Nearest to ready: John Colletts plass oak (photo, needs one fact), Asbjørnsens eik in Gjerdrum (needs proof it lives).
