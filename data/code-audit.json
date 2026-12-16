@@ -2151,6 +2151,29 @@
    "fixed_in": "fdc7c9c32"
   },
   {
+   "id": "ESC-2026-12-16-a-tree-s-seasons-tile-opens-the-viewer-o",
+   "surface": "WEB",
+   "kind": "BUG",
+   "file": "site/src/components/TreeDetail.astro",
+   "summary": "A tree's Seasons tile opens the viewer on all its photographs, not that season's: from Winter a swipe reaches a summer photograph that has no season (fwo_001). The iPhone and Android Seasons rows do the same.",
+   "first_seen": "2026-12-16",
+   "status": "open",
+   "found_by": "reader",
+   "reader_line": "a season's photographs now open on their own, so a summer photograph no longer turns up among the winter ones"
+  },
+  {
+   "id": "ESC-2026-12-16-a-reader-s-photograph-of-another-tree-re",
+   "surface": "WEB",
+   "kind": "BUG",
+   "file": "scripts/sightings_publish.py",
+   "summary": "A reader's photograph of another tree replaced the right one on the Ashcombe Sweet Chestnut, and stopped every deploy",
+   "first_seen": "2026-12-16",
+   "status": "fixed",
+   "found_by": "hidde",
+   "test": "scripts/test_replaced_lead.py",
+   "fixed_in": "40e5a4f1c"
+  },
+  {
    "id": "ESC-2026-12-16-android-a-used-sign-in-link-put-the-wall",
    "surface": "APP",
    "kind": "BUG",

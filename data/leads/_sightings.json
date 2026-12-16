@@ -20585,6 +20585,33 @@
    "seen": "2026-12-16",
    "judged": "2026-12-16",
    "published_as": "tisbury/tsb_001"
+  },
+  {
+   "sighting_id": "ae2ea67f-411f-4c9e-8ec4-39e83b7587d6",
+   "user_id": "p_1bb29631319de5c527a3cbe0",
+   "mine": false,
+   "name": "",
+   "species": "Sweet Chestnut (Castanea sativa)",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 51.3602333333333,
+   "longitude": -0.161772222222222,
+   "location_kind": "photo",
+   "near": "London",
+   "taken_month": 12,
+   "photo": "p_1bb29631319de5c527a3cbe0/AE2EA67F-411F-4C9E-8EC4-39E83B7587D6.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "nearest_published_m": 60,
+   "sent_for": "lon_048",
+   "status": "published",
+   "why": "Photograph viewed 2026-12-16: the whole veteran sweet chestnut alone on the open park lawn, a short massive burred trunk opening into wide bare limbs, fallen leaves around it, other park trees behind, overcast daylight, colour. Live as london/lon_092 under the closed list.",
+   "seen": "2026-12-16",
+   "judged": "2026-12-16",
+   "published_as": "london/lon_092"
   }
  ]
 }

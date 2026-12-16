@@ -202,8 +202,8 @@
    },
    "verdict": "publish",
    "reason": "looked at the photograph: the Carshalton Park veteran sweet chestnut, whole trunk in frame, GPS 60 m from the Great Tree point; now the lead, the Commons photo held on the same reader's report that it shows a road tree",
-   "hidde": null,
-   "agreed": null
+   "hidde": "de andere foto staat duidelijk in een vrij park en de ander voor n huis",
+   "agreed": false
   },
   {
    "id": "lead:753b3d32-ee75-48a2-be4b-c9afb66ef3d2",
@@ -230,6 +230,30 @@
    },
    "verdict": "publish",
    "reason": "Photograph viewed: the whole broad yew on the churchyard lawn north of St John the Baptist, Tisbury, daylight, colour. Ancient Yew Group tree 792 (female, 919 cm, called Wiltshire's oldest tree); hand-placed pin on the north side of the church, approximate. Live as tisbury/tsb_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:ae2ea67f-411f-4c9e-8ec4-39e83b7587d6",
+   "seen": "2026-12-16",
+   "kind": "a tree we do not map",
+   "tree": "",
+   "city": "London",
+   "species": "Sweet Chestnut (Castanea sativa)",
+   "photo": "p_1bb29631319de5c527a3cbe0/AE2EA67F-411F-4C9E-8EC4-39E83B7587D6.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Sweet Chestnut (Castanea sativa)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a massive burred veteran sweet chestnut alone on the open lawn of Carshalton Park, another trunk than lon_048 (Hidde: one in an open park, one before a house). Live as london/lon_092, pin on the photo's GPS.",
    "hidde": null,
    "agreed": null
   },

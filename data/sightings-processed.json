@@ -11846,12 +11846,11 @@
    "outcome": "published",
    "date": "2026-12-16",
    "tree_id": "lon_048",
-   "city_slug": "london",
-   "file": "lon_048-the-ashcombe-sweet-chestnut.jpg",
-   "reason": "A veteran sweet chestnut in open parkland, its huge burred trunk whole in frame, bare crown in daylight with fallen chestnut leaves around it; the reader's GPS stands about 60 m from the Great Tree's OSM point in Carshalton Park. The reader reports our Commons lead shows a smaller road tree; side by",
+   "reason": "A third veteran sweet chestnut out on the Carshalton Park lawn: not the roadside Ashcombe tree, nor the Carshalton Park Great Tree. Published on lon_048 by mistake and taken off the same day (Hidde).",
+   "published_as": "london/lon_092",
    "lat": 51.3602333333333,
    "lon": -0.161772222222222,
-   "extras": 0,
+   "taken_at": "2026-12-16",
    "pin_checked": "2026-12-16"
   },
   "753b3d32-ee75-48a2-be4b-c9afb66ef3d2": {

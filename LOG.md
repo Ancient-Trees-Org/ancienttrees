@@ -9,6 +9,24 @@
 - **SignInFormWalk's hang explained**: the test tapped a send button that was out of sight while the keyboard rose. It waits until the button stands still in sight; eleven first starts of eleven.
 - **Not in 16**: the redesigned tree page. It is a design (drafts/design-2026-12-14-tree-page), built nowhere yet.
 
+## 2026-12-16 reader judge: the Carshalton Park lawn chestnut is a tree of its own
+
+- **New tree**: london/lon_092, The Lawn Chestnut of Carshalton Park. This is the reader's photograph that was split off lon_048 this afternoon: a massive, burred veteran sweet chestnut alone on the open lawn. The pin comes from the photo's own GPS (confirmed), about 60 m from the Ashcombe tree and 100 m from the hollow Great Tree with the door. It is named as neither of them. The story says only what the sources give: the park's group of veteran chestnuts (GiGL) and the two Great Trees close by. Titles are in seven languages, and the congratulation mail goes after the deploy (tell-readers.yml).
+- Every other queue was empty: no photographs, reports, note checks, reader edits, feedback or copyright notices. `reader_backlog.py --unjudged` was empty at the start and at the end.
+
+## 2026-12-16 session: the Ashcombe Sweet Chestnut has its own photograph back, and the site updates again
+
+- **Changed**: lon_048 (London) shows the tree before the house again. The reader's photograph of a chestnut on the park lawn is another tree; it waits as a tree of its own for the reader judge. The page now says the tree stands on a road verge beside the park, and the pin is marked approximate: the Wikipedia point is on Ashcombe Road, the OSM node 27 m away inside the park. The house on The Park from report 1000206 is 240 m off and nothing else supports it yet.
+- **Broken, fixed**: deploys failed from 14:21 (Amsterdam) on this one swap. The reader's photograph took the old lead's file name, and the old lead's copies stayed behind because `photo_replaced` counted as "still in use". A replacing photograph now gets its own name and the old copies go. The nine other trees with a replaced photograph were compared online: all show the right picture.
+- **Checked better from now on**: a photograph we took off still counts in the same-tree comparison, and another trunk replaces ours only with a source beside the reader's word (DECISIONS.md 2026-12-16, scripts/test_replaced_lead.py in qa).
+
+## 2026-12-16 reader judge: the Seasons tile shows every photograph, a reader's bug
+
+- **Bug found by a reader**: the Franklin, Tennessee ambassador replied (2622) that their summer photograph of the Wise Old Oak (fwo_001) "still shows up in winter". The live feed and page are right: that photograph has no month or season, and three December photographs fill Winter. But a Seasons tile opens the viewer on all of a tree's photographs ("Winter, Photograph 1 of 4"), so one swipe from Winter shows the summer photo. The web, iPhone and Android rows all work this way. The bug is filed as ESC-2026-12-16-a-tree-s-seasons-tile-opens-the-viewer-o, with a line to mail the reader once it is fixed, and feedback 2622 is closed `bug`. The run before took the month off the photo (2602) but never checked what the tile opens.
+- Their question about which trees belong (notable trees like the 9/11 Survivor Tree, small champions, witness trees) and their idea of a question/FAQ area are filed under PRODUCT_TODO "Ideas from readers".
+- For Hidde: a suggested reply to the Franklin ambassador, drafts/reply-reader-2622-2026-12-16.md (your standard line on which trees fit, plus a link to the Survivor Tree, which is already live). mailcheck passes it. This runner could not read the mailbox, so read the thread before sending.
+- Nothing else waiting: no copyright notices, sightings, reports, note checks, reader edits or tips. The 33 open leads in _sightings.json are the owner's own `mine` sightings. `reader_backlog.py --unjudged` was empty at the start and the end. qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-16 reader judge: the Tisbury Yew live (tsb_001), a reader's photograph of Wiltshire's oldest tree
 
 - **Added**: a reader sent a photograph through the app of a big yew in the churchyard of St John the Baptist, Tisbury, Wiltshire. It is Ancient Yew Group tree 792, a female yew north of the church, 919 cm round near the ground (2012), which the group calls Wiltshire's oldest tree. It was photographed in 1892 with a man standing inside its hollow, and the hollow was filled with concrete in the mid-1900s. Age estimates run from over 1,000 years to Bellamy's radiocarbon figure of about 4,000. The reader's photo leads. The pin was placed by hand on the north side of the church, so it is marked approximate. Tisbury is a new one-tree place: it has its intro, FAQ and seven app titles. city_names.py could not resolve Tisbury against Wikipedia, which is only a note.

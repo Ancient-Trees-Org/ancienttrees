@@ -26,6 +26,16 @@ to out/tmp/compare/, and the verdict must also carry:
 "no" is refused: that is other_tree, or a hold with the question. "cannot_tell"
 (night, a crowd, a leaf or sign close-up) goes in the gallery, never the lead.
 
+A PHOTOGRAPH WE TOOK OFF STILL COUNTS (Hidde, 2026-12-16, the Ashcombe Sweet
+Chestnut, the same day: one photograph in an open park, the other before a
+house). The judge had held our own correct lead on the reader's word, so this
+check found no photograph left to compare and let a different tree through. A
+held lead and the one in photo_replaced are now on the sheet too. When the new
+photograph shows another tree than one of those, it only goes up with:
+  ours_was_wrong  {"why": what shows our photograph was the wrong tree,
+                   "sources": [at least one http link, not the reader's word]}
+Without that evidence it is other_tree, and our photograph goes back.
+
 PINS (2026-10-05): every accepted photograph moves its tree's pin to the
 photograph's GPS fix when our pin says approximate; see move_pin().
 
@@ -363,8 +373,15 @@ def url_still_used(url, cities_dir=None):
     for path in glob.glob(os.path.join(cities_dir or os.path.join(ROOT, "data", "cities"), "*.json")):
         with open(path, encoding="utf-8") as fh:
             text = fh.read()
-        if url in text or needle in text:
-            return True
+        if url not in text and needle not in text:
+            continue
+        # Shown, not merely mentioned: apply_to_city() has just written the old
+        # url into photo_replaced, so a plain text search always said "still
+        # used", the old copies stayed on disk and preflight stopped every
+        # deploy (2026-12-16, lon_048).
+        for t in json.loads(text).get("trees", []):
+            if any((x or {}).get("url") == url for x in [t.get("photo")] + list(t.get("photos") or [])):
+                return True
     return False
 
 
@@ -940,14 +957,15 @@ COMPARE_MAX = 6
 
 def page_photos(entry):
     """[(name, local file or None, url)] of the photographs on this tree's page,
-    lead first, without this sighting's own."""
+    lead first, without this sighting's own. One we took off ourselves (held, or
+    in photo_replaced) is in it too: see taken_off()."""
     city = load(os.path.join(ROOT, "data", "cities", f"{entry['city_slug']}.json"), {"trees": []})
     tree = next((t for t in city.get("trees", []) if t.get("id") == entry["tree_id"]), {})
     man = load(MANIFEST, {"photos": {}}).get("photos", {})
     out = []
-    for x in [tree.get("photo") or {}] + list(tree.get("photos") or []):
+    for x in [tree.get("photo") or {}] + list(tree.get("photos") or []) + [tree.get("photo_replaced") or {}]:
         url = (x or {}).get("url")
-        if not url or x.get("status") == "held" or x.get("sighting_id") == entry["sighting_id"]:
+        if not url or x.get("sighting_id") == entry["sighting_id"] or url in [u for _n, _p, u in out]:
             continue
         path = _local_file(url)
         if not path and url in man:
@@ -958,6 +976,17 @@ def page_photos(entry):
                     break
         out.append((url.rsplit("/", 1)[-1], path, url))
     return out[:COMPARE_MAX]
+
+
+def taken_off(entry):
+    """Names of this tree's photographs that are no longer shown (a held one,
+    or the lead that was replaced)."""
+    city = load(os.path.join(ROOT, "data", "cities", f"{entry['city_slug']}.json"), {"trees": []})
+    tree = next((t for t in city.get("trees", []) if t.get("id") == entry["tree_id"]), {})
+    shots = [tree.get("photo") or {}] + list(tree.get("photos") or [])
+    shown = {x.get("url") for x in shots if x and x.get("status") != "held"}
+    return {x["url"].rsplit("/", 1)[-1] for x in shots + [tree.get("photo_replaced") or {}]
+            if (x or {}).get("url") and x["url"] not in shown}
 
 
 def compare_sheet(entry):
@@ -985,8 +1014,9 @@ def compare_sheet(entry):
     return out, others
 
 
-def same_tree_problem(r, others):
-    """Why this approval may not go up, or None. `others` is page_photos()."""
+def same_tree_problem(r, others, off=()):
+    """Why this approval may not go up, or None. `others` is page_photos(),
+    `off` the names among them that taken_off() gives."""
     if not others:
         return None
     named = r.get("compared_with") or []
@@ -999,11 +1029,20 @@ def same_tree_problem(r, others):
     if not (r.get("same_tree_seen") or "").strip():
         return "same_tree_seen is empty: say what trunk, habit, height and setting show, new against old"
     same = (r.get("same_tree") or "").strip().lower()
+    only_off = all(n in off for n, _p, _u in others)
+    if same == "no" and only_off:
+        proof = r.get("ours_was_wrong") or {}
+        links = [s for s in (proof.get("sources") or []) if str(s).startswith("http")]
+        if (proof.get("why") or "").strip() and links:
+            return None
+        return ("it shows another tree than the photograph we took off this page, and nothing but the reader's "
+                "word says ours was wrong: give ours_was_wrong {why, sources: [http link]}, or put our "
+                "photograph back and make this other_tree")
     if same == "no":
         return "same_tree is 'no': the verdict is other_tree, or a hold with the photo_elsewhere question"
     if same not in ("yes", "cannot_tell"):
         return f"same_tree must be yes, no or cannot_tell (got {same or 'nothing'!r})"
-    if same == "cannot_tell" and r.get("verdict") == "approve":
+    if same == "cannot_tell" and r.get("verdict") == "approve" and not only_off:
         return "same_tree is 'cannot_tell', which never leads a page: use strip"
     return None
 
@@ -1326,7 +1365,7 @@ def main():
                   f"Left in the queue.")
             continue
         if not vouch:
-            problem = same_tree_problem(r, page_photos(entry))
+            problem = same_tree_problem(r, page_photos(entry), taken_off(entry))
             if problem:
                 print(f"  REFUSED {entry['tree_id']} {entry['tree_name'][:40]}: {problem}. Left in the queue.")
                 continue
@@ -1397,7 +1436,10 @@ def main():
             print(f"  KEPT    {entry['tree_id']} {entry['tree_name'][:40]}: already the lead, stays")
             continue
         stem = f"{entry['tree_id']}-{slugify(entry['tree_name'])}"
-        fname = f"{stem}-{entry['sighting_id'][:8]}.jpg" if extra else f"{stem}.jpg"
+        # THE TREE'S NAME BELONGS TO THE PHOTOGRAPH THAT HAD IT (2026-12-16,
+        # lon_048): a reader's photograph that replaced a Commons lead took the
+        # bare tree name, whose -500 and -1200 copies still showed the old one.
+        fname = f"{stem}-{entry['sighting_id'][:8]}.jpg" if extra or page_photos(entry) else f"{stem}.jpg"
         try:
             w, h = write_image(src, os.path.join(PHOTOS, fname))
         except Exception as e:

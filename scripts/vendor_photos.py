@@ -251,10 +251,14 @@ def write_manifest():
             # Tree-named widths no photograph on the tree is (an old lead that
             # left the tree, the Porto ginkgo's Commons frame): nothing may
             # show them, and preflight refuses a file nothing points at.
+            # The whole name, never its beginning: "<tree>-<sighting>.jpg" is
+            # another photograph than "<tree>.jpg" (2026-12-16, lon_048). And
+            # every copy, the build's own 250, 800 and the phone cache's 1200
+            # included, or the cached one comes back and stops the deploy.
             if tree_base not in claimed and not any(
-                    "/photos/%s" % tree_base in ((p or {}).get("url") or "")
+                    ((p or {}).get("url") or "").endswith("/photos/%s.jpg" % tree_base)
                     for p in [t.get("photo") or {}] + list(t.get("photos") or [])):
-                for w in KNOWN_WIDTHS:
+                for w in sorted(set(KNOWN_WIDTHS) | {SMALL, LARGE, PHONE}):
                     stale = os.path.join(OUT, "%s-%d.jpg" % (tree_base, w))
                     if os.path.exists(stale) and has_own_photo(t):
                         os.remove(stale)
