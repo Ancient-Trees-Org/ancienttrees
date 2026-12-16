@@ -634,7 +634,7 @@ private fun Hero(
             Box(
                 Modifier
                     .align(Alignment.BottomEnd)
-                    .padding(bottom = LIP)
+                    .padding(bottom = 2.dp + LIP, end = 10.dp)
                     .padding(10.dp)
                     .size(72.dp)
                     .shadow(4.dp, RoundedCornerShape(10.dp))
@@ -655,7 +655,7 @@ private fun Hero(
             Box(
                 Modifier
                     .align(Alignment.BottomStart)
-                    .padding(bottom = LIP)
+                    .padding(bottom = 2.dp + LIP, end = 10.dp)
                     .padding(10.dp)
                     .size(44.dp)
                     .clip(CircleShape)
@@ -708,7 +708,7 @@ private fun Hero(
             // between it and the little map, as on the iPhone.
             val onAdd = pager.currentPage >= tree.shots.size
             Row(
-                Modifier.align(Alignment.BottomStart).fillMaxWidth().padding(horizontal = 16.dp).padding(bottom = 12.dp + LIP),
+                Modifier.align(Alignment.BottomStart).fillMaxWidth().padding(horizontal = 20.dp).padding(bottom = 12.dp + LIP),
                 verticalAlignment = Alignment.Bottom,
             ) {
                 Box(Modifier.graphicsLayer { alpha = if (onAdd) 0f else 1f }) { AddPhotoPill(enabled = !onAdd, onClick = onAddPhoto) }
@@ -719,7 +719,7 @@ private fun Hero(
             Box(
                 Modifier
                     .align(Alignment.BottomEnd)
-                    .padding(bottom = LIP)
+                    .padding(bottom = 2.dp + LIP, end = 10.dp)
                     .padding(10.dp)
                     .clickable(role = Role.Button, onClick = onToggleMap)
                     .semantics { contentDescription = label },

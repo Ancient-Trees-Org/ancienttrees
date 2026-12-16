@@ -884,7 +884,7 @@ struct TreeDetail: View {
                     // controls for one swap; the same shape both ways says
                     // "these two trade places", which is the whole idea.
                     Button { withAnimation(.easeInOut(duration: 0.22)) { showingMap = false } } label: {
-                        photoInset.padding(10).padding(.bottom, Self.lip)
+                        photoInset.padding(10).padding(.trailing, 10).padding(.bottom, 2 + Self.lip)
                     }
                     .buttonStyle(.plain)
                     .accessibilityIdentifier("tree-photo-swap")
@@ -1019,7 +1019,7 @@ struct TreeDetail: View {
                         // tree and answers the same question. Airbnb does this
                         // exact thing with its photo and its map.
                         Button { withAnimation(.easeInOut(duration: 0.22)) { showingMap.toggle() } } label: {
-                            MapInset(lat: tree.lat, lng: tree.lng, side: 56, waits: false).padding(10).padding(.bottom, Self.lip)
+                            MapInset(lat: tree.lat, lng: tree.lng, side: 56, waits: false).padding(10).padding(.trailing, 10).padding(.bottom, 2 + Self.lip)
                         }
                         .buttonStyle(.plain)
                         .accessibilityIdentifier("tree-map-swap")
@@ -1040,7 +1040,7 @@ struct TreeDetail: View {
                             pageDots.frame(maxWidth: .infinity)
                             Color.clear.frame(width: 60, height: 1).allowsHitTesting(false)
                         }
-                        .padding(.horizontal, 16).padding(.bottom, 12 + Self.lip)
+                        .padding(.horizontal, 20).padding(.bottom, 12 + Self.lip)
                     }
                     // No camera over a photograph that is already there
                     // (Hidde, 2026-10-13: "feels a bit big and takes up prime
@@ -1096,7 +1096,7 @@ struct TreeDetail: View {
                 .accessibilityLabel("No photograph")
             .overlay(alignment: .bottomTrailing) {
                 Button { withAnimation(.easeInOut(duration: 0.22)) { showingMap.toggle() } } label: {
-                    MapInset(lat: tree.lat, lng: tree.lng, side: 56, waits: false).padding(10).padding(.bottom, Self.lip)
+                    MapInset(lat: tree.lat, lng: tree.lng, side: 56, waits: false).padding(10).padding(.trailing, 10).padding(.bottom, 2 + Self.lip)
                 }
                 .buttonStyle(.plain)
                 .accessibilityIdentifier("tree-map-swap")
@@ -2611,9 +2611,9 @@ struct TreeDetail: View {
                 if !second.isEmpty { Text(second).font(.footnote).foregroundStyle(Brand.inkSoft) }
             }
             .fixedSize(horizontal: false, vertical: true)
+            .accessibilityElement(children: .combine)
+            .accessibilityIdentifier("tree-address")
         }
-        .accessibilityElement(children: .combine)
-        .accessibilityIdentifier("tree-address")
     }
 
     private func rowIcon(_ symbol: String) -> some View {
@@ -3475,9 +3475,9 @@ struct TreeDetail: View {
 
     private var floatingBar: some View {
         ViewThatFits(in: .horizontal) {
-            buttons(tight: false).padding(.horizontal, 16)
-            buttons(tight: true).padding(.horizontal, 12)
-            ScrollView(.horizontal, showsIndicators: false) { buttons(tight: false).padding(.horizontal, 16).padding(.vertical, 8) }
+            buttons(tight: false).padding(.horizontal, 20)
+            buttons(tight: true).padding(.horizontal, 20)
+            ScrollView(.horizontal, showsIndicators: false) { buttons(tight: false).padding(.horizontal, 20).padding(.vertical, 8) }
                 .scrollClipDisabled()
                 .padding(.vertical, -8)
         }

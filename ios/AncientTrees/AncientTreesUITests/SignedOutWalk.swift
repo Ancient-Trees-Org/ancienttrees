@@ -82,7 +82,9 @@ final class SignedOutWalk: XCTestCase {
         let app = launch(["-tree=ams_001", "-notesdemo"])
         let b = app.descendants(matching: .any)["tree-note-ask"].firstMatch
         XCTAssertTrue(b.waitForExistence(timeout: 10), "the note button is not on the tree page")
-        app.swipeUp(); app.swipeUp()
+        // The notes stand higher on the page since 2026-12-16: two blind swipes
+        // went past the button, and tap() only ever scrolls down.
+        app.swipeUp(velocity: .slow)
         tap(app, "tree-note-ask"); expectSignIn(app, after: "tree-note-ask")
     }
 

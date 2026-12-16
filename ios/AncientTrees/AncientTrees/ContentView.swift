@@ -594,7 +594,9 @@ struct ContentView: View {
         // than dimming it, so nothing invisible is left behind.
         // Hidden while the map tab's list is down to its count bar: the map
         // takes the screen, as on Airbnb (Navigator.mapTakesScreen, build 42).
-        if showing && !(tab == 0 && (navigator.mapTakesScreen || navigator.treePageOpen)) && !navigator.searchOpen {
+        // A tree opened by a test (-tree=) is the page as readers see it, so no
+        // bar there either: it lay over the page's three buttons (2026-12-16).
+        if showing && debugTree == nil && !(tab == 0 && (navigator.mapTakesScreen || navigator.treePageOpen)) && !navigator.searchOpen {
             TabBar(selected: tab,
                    select: { tabSelection.wrappedValue = $0 },
                    collect: { openCollect() })
