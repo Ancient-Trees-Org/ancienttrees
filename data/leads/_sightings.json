@@ -20654,9 +20654,12 @@
      }
     ]
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-16"
+   "status": "published",
+   "why": "Images viewed 2026-12-16: a tall heart-leaved alder in Square Saint-Lambert and the city's Paris Nature plaque. Both are screenshots (letterbox bars, no camera data), so the tree is live on the Paris register (id 111640, 36 m off) and the plaque, the photographs waiting for the reader's yes (doubt_photo_live). Live as paris/par_078.",
+   "seen": "2026-12-16",
+   "judged": "2026-12-16",
+   "published_as": "paris/par_078",
+   "photo_unused": "waits_for_their_yes"
   }
  ]
 }

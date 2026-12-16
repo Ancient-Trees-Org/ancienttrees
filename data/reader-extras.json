@@ -83,6 +83,17 @@
    },
    "tree": "derby/der_001"
   },
+  "025d5b96-661a-498c-a6b3-6b1033b3865a": {
+   "extras": {
+    "1": {
+     "date": "2026-12-16",
+     "reason": "screenshot",
+     "verdict": "left_out",
+     "what": "the city's plaque, a screenshot with letterbox bars and no camera data; read as a source, waits for the reader's yes with their lead photo"
+    }
+   },
+   "tree": "paris/par_078"
+  },
   "03121f36-bad6-4b94-a8d8-ee78ca0103c0": {
    "extras": {
     "1": {

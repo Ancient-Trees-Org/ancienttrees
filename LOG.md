@@ -1,6 +1,12 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-16 reader judge: a heart-leaved alder in Paris's 15th goes live
+
+- New on the map: paris/par_078, the heart-leaved alder of Square Saint-Lambert (planted 1933, 18 m, 225 cm), sent through the app. Settled by the city's remarkable-trees register (no. 111640, 36 m from the reader's hand-placed pin, same species and square) and the Paris Nature plaque in their second image, read into verify_notes. Pin on the register point, approximate. French overlay entry and seven app titles added; the Paris "58 more" counts are now 59 (English and French).
+- Both images are phone screenshots (letterbox bars, no camera data), so the tree is live without them (doubt_photo_live); the standard mail asking whether they took them goes at the next knock (row 2627). Their yes puts the photo up.
+- Nothing else waited: no copyright notices, reports, note checks, reader edits or open feedback; reader_backlog --unjudged empty at start and end.
+
 ## 2026-12-16 night run, third attempt: shelf checked, still empty
 
 - No claims, 0 READY leads. Every pending verified file is either stale (already published), a duplicate under another id, or an id clash; the only unpublished entries are wexford wxf_001 (register-only street pollard lime, marginal) and nothing else. Own research stays paused, so nothing was dispatched.
