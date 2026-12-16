@@ -1,6 +1,16 @@
 {
   "note": "Token cost per agent pass, as each pass reported it. Recorded so the daily retro has something to measure instead of an impression. 'trees' is what reached data/cities, not what the pass drafted.",
   "days": {
+    "2026-12-16": [
+      {
+        "date": "2026-12-16",
+        "kind": "write",
+        "target": "new-zealand",
+        "tokens": 45000,
+        "trees": 0,
+        "note": "Write pass on Opus over the 9 READY leads in _famous-new-zealand. All 9 already carried yesterday's write-pass skip; re-checked, none publishable (no single named tree, no pin, closed tracks, unresolved access, no independent source; Darby and Joan's two sources re-read, still no size, age or viewing spot). leads.py --ready lists them as READY anyway, so passes repeat. Token count estimated."
+      }
+    ],
     "2026-12-15": [
       {
         "date": "2026-12-15",
