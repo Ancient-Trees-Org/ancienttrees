@@ -40,6 +40,28 @@
    "agreed": null
   },
   {
+   "id": "sight:5499335c-a89d-4114-aee8-0b34bb11e8cf",
+   "seen": "2026-12-16",
+   "kind": "photo of a tree we map",
+   "tree": "The Mulberry of Proviantgarden",
+   "city": "Copenhagen",
+   "species": "Black Mulberry (Morus nigra)",
+   "photo": "out/sightings/5499335c-a89d-4114-aee8-0b34bb11e8cf.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 10,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Black Mulberry (Morus nigra)"
+   },
+   "verdict": "publish",
+   "reason": "The mulberry bare in winter, 10 m from our confirmed pin; into the gallery behind the summer photograph, which shows the tree in leaf",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:cfad9d96-f2c7-4897-97fc-35b7b815d270",
    "seen": "2026-12-15",
    "kind": "photo of a tree we map",

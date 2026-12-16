@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-16 reader judge: one photograph of the Copenhagen mulberry
+
+- **Live**: a reader's winter photograph of The Mulberry of Proviantgarden (cop_001), taken 10 m from our confirmed pin, is in its gallery (filed as bare). The summer photograph in full leaf stays the lead because it shows the tree better.
+- No copyright notices, reports, note checks or edits were open. Nothing came in without a verdict (`reader_backlog.py --unjudged` was empty at the start and the end). The 33 leads in _sightings.json still at `lead` with no hold are all our own account's photographs (`mine`), so they are not readers' work.
 
 ## 2026-12-16 session: the iPhone's email field, and what else makes signing in easier
 
@@ -20,6 +24,7 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - **Fixed on the way**: the example address in the field was drawn as a blue link (SwiftUI reads a text key as Markdown); grey now.
 - **Six digits**: Hidde again, "waaaaay to long". Not switched: 161 people on Android typed a code in the last four days and build 15, the one in the store, refuses fewer than eight; the code on main today takes six. In the last seven days 16 people had a wrong code and 12 a short one.
 - **Idea, not built**: "Last used" on the sign-in button a person took before (Clerk and Better Auth ship it; no measured effect found). Seven days of sign-ins: Google 441, email 351, Apple 37.
+
 ## 2026-12-16 session: where a spike came from, without Chrome
 
 - **Why**: the night search on Instagram and Facebook in Hidde's Chrome explained none of the 8 spikes it got since 12-07 (Chrome unreachable both nights). Hidde: "Yes, build 1 to 3".
