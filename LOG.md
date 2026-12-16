@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-16 second attempt (window 01:52): nothing shipped, shelf empty
+
+- No claims stood. `leads.py --ready` lists two: the Newlands Corner yew (a reader's GPS fix, no photograph on the server yet, the reader judge's to decide when it arrives) and the Moreton Bay figs of Albert Park (an NZ lead already declined yesterday). Every other "verified but not published" research file is stale or a duplicate of a live tree under another id. Own research is paused, so nothing to dispatch.
+- Signed-in walk (failed 01:22) still unexplained: dispatch refused with 403 here, the two walks before it passed. `vendor_photos.py` could not write the 2 missing copies (Pillow missing on this runner), left to the daily photos.yml.
+- Open app BUG rows are phone code, left alone.
+
 ## 2026-12-16 night run (window from 01:52): nothing new published, one repeat-work loop closed
 
 - **Rung 1**: no new tree notes, reader backlog empty. **Rung 2**: signed-in walk failed once (01:22, save gone after reload, Settings not showing the account). I could not rerun it: dispatch is refused (403) and Chrome's driver is missing here. The two walks before it passed, so it is unexplained, not fixed; the next scheduled run decides. Web errors: one `maplibregl is not defined` and one null `textContent`, each on one page, orange. Open app BUG rows (Dutch species names on Android and iOS, the Perth tree count, the Android dead tap) are phone code with tests that cannot run on this runner; I did not touch them.
