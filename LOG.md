@@ -20,6 +20,9 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - Also fixed, each with a test that fails on the old code: Back over a raised Profile sheet; a black clock on dark; a save without signal that said Added; tab names cut off in six languages at large text; the camera picture over its close button on a 16:9 phone; **a read that did not arrive treated as an empty account** ("No trees yet" over eight trees, and the block list emptied). Rows: code-audit ESC-2026-12-16-android-*.
 - `android_parity.py` passes -no-wall now: the welcome screen lay over 30 of 40 frames.
 - Emulator notes: Android_11's camera never returns a photograph (Android's own camera app neither), use Small_Phone for the camera walks. `persist.sys.locale` does not switch the language there, `settings put system system_locales nl-NL` and a reboot does.
+- All 40 screens looked at beside the iPhone, light mode. Equalised: the feedback form's own reason to sign in, "You found the ...". Still different: no address field in "Where is it really?", no Latin name in the tree page's species cell.
+- The place step's map stayed white once in twelve openings on the slow emulator and could not be provoked again.
+- **The website's signed-in check went red by our own doing** (smoke test and signedin-walk, 02:22 and 06:58): scripts/test_session.py sets a new password each time, which ends every other session of the test account, so two tests at once log each other out. The live site passed on a rerun.
 - Seen, not changed: in Add tree a typed description is lost when you tap beside its sheet (the iPhone does the same).
 
 ## 2026-12-16 reader judge: McMinnville's oak is the Birthing Tree

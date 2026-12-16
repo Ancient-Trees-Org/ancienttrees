@@ -266,7 +266,7 @@ fun FitText(
         text, modifier, color = color, fontSize = fontSize * by, fontWeight = fontWeight,
         maxLines = 1, softWrap = false, overflow = TextOverflow.Ellipsis,
         onTextLayout = {
-            if (it.hasVisualOverflow) { if (!fits) onOverflow() else if (by > 0.7f) by *= 0.94f }
+            if (it.hasVisualOverflow) { if (!fits) onOverflow() else if (by > 0.62f) by *= 0.94f }
         },
     )
 }
