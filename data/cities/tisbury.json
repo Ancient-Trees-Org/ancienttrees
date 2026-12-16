@@ -1,0 +1,81 @@
+{
+  "city": "Tisbury",
+  "country": "United Kingdom",
+  "status": "needs_curation",
+  "intro": "Tisbury is a large village in the Vale of Wardour in south Wiltshire, about 13 miles west of Salisbury. North of its Grade I listed church of St John the Baptist grows a female yew that the Ancient Yew Group calls Wiltshire's oldest tree, 9.19 metres round near the ground. In 1892 a man was photographed standing inside its hollow trunk, later filled with concrete. Estimates of its age run from over 1,000 years to about 4,000.",
+  "meta_description": "The Tisbury Yew in the churchyard of St John the Baptist, Wiltshire: called the county's oldest tree, 9.19 metres round, and how to find it.",
+  "question_meta": "The Tisbury Yew in the churchyard of St John the Baptist, Wiltshire: called the county's oldest tree, 9.19 metres round, and how to find it.",
+  "question_answer": "The oldest tree we know of in Tisbury is the ancient female yew north of the church of St John the Baptist, which the Ancient Yew Group calls Wiltshire's oldest tree.",
+  "question_context": "St John the Baptist is Tisbury's parish church, a Grade I listed building whose oldest masonry dates from the early twelfth century, in a large village of the Vale of Wardour about 13 miles west of Salisbury. Twelve yews grow in its churchyard, and the one that matters stands to the north of the church: a female tree the Ancient Yew Group calls Wiltshire's oldest. It was written about as early as 1796. In 1892 it was photographed with a man standing inside its hollow trunk, a picture printed in Lowe's The Yew Trees of Great Britain and Ireland in 1897; in the mid-1900s that hollow was filled with concrete. Alan Mitchell measured it 945 centimetres round at five feet in 1959, and the Ancient Yew Group 919 centimetres just above the ground in 2012. Mitchell also noted how wildly the old measurements of this trunk disagree, from 11.28 metres in 1834 to 9 metres in 1924. Its age is just as uncertain: estimates run from over 1,000 years to the roughly 4,000 that David Bellamy reached with radiocarbon dating. The churchyard is open to the public. The parents of Rudyard Kipling are buried in it.",
+  "faq": [
+    {
+      "q": "How old is the Tisbury Yew?",
+      "a": "Nobody knows for certain. Estimates run from over 1,000 years to about 4,000, the figure David Bellamy reached with radiocarbon dating."
+    },
+    {
+      "q": "How big is it?",
+      "a": "The Ancient Yew Group measured it 919 centimetres round just above the ground in March 2012."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Yes. It grows north of the church of St John the Baptist in Tisbury, in a churchyard the Ancient Yew Group lists as open to the public."
+    }
+  ],
+  "hero_tree_id": "tsb_001",
+  "oldest_tree_id": "tsb_001",
+  "trees": [
+    {
+      "id": "tsb_001",
+      "name": "The Tisbury Yew",
+      "species": "European Yew (Taxus baccata)",
+      "age_estimate": "over 1,000 years; about 4,000 by David Bellamy's radiocarbon estimate",
+      "age_min": 1000,
+      "age_max": 4000,
+      "age_basis": "source",
+      "girth_cm": 919,
+      "location": {
+        "address": "Churchyard of St John the Baptist, Church Street, Tisbury, Wiltshire",
+        "latitude": 51.0616887946965,
+        "longitude": -2.08147474708633,
+        "neighbourhood": "Tisbury"
+      },
+      "story": "In 1892 a man was photographed standing inside the hollow trunk of this yew; in the mid-1900s the hollow was filled with concrete. The Ancient Yew Group calls it Wiltshire's oldest tree. It is a female yew on the north side of the church of St John the Baptist in Tisbury, 9.19 metres round just above the ground in 2012, and it was already written about in 1796. Estimates of its age run from over 1,000 years to the roughly 4,000 that David Bellamy reached with radiocarbon dating.",
+      "how_to_recognise": "The big yew on the lawn north of the church: a broad dark dome of a crown that sweeps down to the grass, a stone wall and a stone house behind it.",
+      "access": "Free. The churchyard of St John the Baptist, which the Ancient Yew Group lists as open to the public.",
+      "verified_sources": [
+        "A reader's photograph through the app, 2026-12-16 (sighting 753b3d32-ee75-48a2-be4b-c9afb66ef3d2)",
+        "https://www.ancient-yew.org/yew_trees/tisbury-792/ (Ancient Yew Group, tree 792: ancient female yew, 919 cm at 15 cm in March 2012, Mitchell 945 cm at 5 ft in 1959; earliest mention 1796; photographed in 1892 with a man in the hollow, printed in Lowe 1897; hollow filled with concrete in the mid-1900s; 'Wiltshire's oldest tree')",
+        "https://www.ancient-yew.org/yew_tree_database/tisbury/ (Ancient Yew Group site record: St John the Baptist, Tisbury, public access, grid ref ST9440929118, the yew grows to the north of the church)",
+        "https://en.wikipedia.org/wiki/List_of_superlative_trees (David Bellamy used radiocarbon dating to estimate an age of around 4,000 years for the Tisbury Yew; Alan Mitchell on its measurements, 11.28 m in 1834 to 9.0 m in 1924)",
+        "https://en.wikipedia.org/wiki/Tisbury,_Wiltshire (the largest of the churchyard's yews is over 1,000 years old; Grade I church; Kipling's parents buried there)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "753b3d32-ee75-48a2-be4b-c9afb66ef3d2",
+        "date": "2026-12-16"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "753b3d32-ee75-48a2-be4b-c9afb66ef3d2",
+        "date": "2026-12-16",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix. It falls in the churchyard on the north side of the church, where the Ancient Yew Group puts the yew."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-16 reader judge: sent by a reader through the app (753b3d32-ee75-48a2-be4b-c9afb66ef3d2). Photograph viewed: the whole yew from the churchyard lawn, a broad dark dome of a crown down to the grass, a stone wall and a stone house behind, gravestones and a laurel to the right, daylight, colour. The reader gave the name 'European Yew' and an age of 4000. Pin hand-placed on the north side of St John the Baptist, Tisbury (Commons geotags of the church within 40 m). Ancient Yew Group tree 792: female, north of the church, 919 cm at about 15 cm where 7 nails are embedded (Peter Norton, March 2012); Mitchell 1959 945 cm at 5 ft; Tim Hills 1998 about 30 ft; 1892 photo with a man in the hollow (Lowe 1897); hollow filled with concrete mid-1900s; the hollow branch nearest the church is wired to the leader; twelve yews in the churchyard. Age: Wikipedia (Tisbury) over 1,000 years; List of superlative trees, Bellamy radiocarbon about 4,000. The photo's lone broad yew north of the church fits.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/tsb_001-tisbury-yew.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "source": "contributor",
+        "contributor_user_id": "p_7f974ff13a2f7c9c6874caf9",
+        "sighting_id": "753b3d32-ee75-48a2-be4b-c9afb66ef3d2",
+        "taken_month": 1,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-16, through the app); viewed and approved on 2026-12-16: the whole yew from the churchyard lawn, a broad dark dome of a crown down to the grass, a stone wall and a stone house behind, gravestones and a laurel to the right, daylight, colour. Not an open licence: ask before reuse elsewhere."
+      }
+    }
+  ]
+}

@@ -206,6 +206,34 @@
    "agreed": null
   },
   {
+   "id": "lead:753b3d32-ee75-48a2-be4b-c9afb66ef3d2",
+   "seen": "2026-12-16",
+   "kind": "a tree we do not map",
+   "tree": "European Yew",
+   "city": null,
+   "species": "European Yew",
+   "photo": "p_7f974ff13a2f7c9c6874caf9/753B3D32-EE75-48A2-BE4B-C9AFB66EF3D2.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Yew"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the whole broad yew on the churchyard lawn north of St John the Baptist, Tisbury, daylight, colour. Ancient Yew Group tree 792 (female, 919 cm, called Wiltshire's oldest tree); hand-placed pin on the north side of the church, approximate. Live as tisbury/tsb_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:cfad9d96-f2c7-4897-97fc-35b7b815d270",
    "seen": "2026-12-15",
    "kind": "photo of a tree we map",

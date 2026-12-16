@@ -20580,9 +20580,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-16"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-16: the whole yew from the churchyard lawn, a broad dark dome of a crown down to the grass, a stone wall and a stone house behind, gravestones and a laurel to the right, daylight, colour. Ancient Yew Group tree 792 (north of the church). Live as tisbury/tsb_001 under the closed list.",
+   "seen": "2026-12-16",
+   "judged": "2026-12-16",
+   "published_as": "tisbury/tsb_001"
   }
  ]
 }
