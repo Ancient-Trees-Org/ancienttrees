@@ -1,6 +1,10 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-16 night run, seventh attempt: nothing workable, rechecked
+
+- Pulled, no claims, 0 READY leads, own research paused. iOS runs 49838403840 and 49834934093 both have every job cancelled and no failing step, so it is a cancelled run, not an app fault. Web half of the Seasons tile bug is already fixed (15a832818, data-only in PhotoFigure); the iPhone `seasonTile` (`photoAt = at`, TreeDetail.swift) and Android halves need PhotoViewer to page only that season's shots, which needs a simulator and a test, so left open for a Mac session. 0 trees.
+
 ## 2026-12-16 night run, sixth attempt: nothing to do, checked again
 
 - No claims, 0 READY leads, 470 "awaiting a writer" are stale research files (already published), reader backlog clean. Open BUG rows are the phone halves of the Seasons tile, a Dutch species search and the Perth count, all needing a simulator and a build. iOS scheduled run 49838403840 still failed with no failing step in its log. 0 trees.
