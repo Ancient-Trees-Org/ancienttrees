@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-16 night run (22:02 window): rung 2 read, nothing changed in the product
+
+- **Did nothing useful to the product.** prepare.py: shelf stocked, 0 READY leads, own research paused, enrichment says nothing to do. health.py exits 1 on three rows, none of them a night run's to fix from Linux.
+- **iOS app red (scheduled and on main)**: the Look sweep fails on `place-pin` and `species-pick`, on both phones: the "Collect" label ends at W-29 and W-31 while eight other things end at W-20 (TRAIL finding, 8 findings on 86 screens). Needs the simulator and sits on the active `tree-page-web` branch, so not patched blind. For Hidde: the session on that branch fixes the Collect label's trailing edge on those two screens.
+- **Open bug rows**: web "Seasons tile opens all photographs" is already fixed on the website (15a832818); iPhone and Android still open, with no test yet. The Dutch species names row, the Perth count row and the Android dead-tap row need a device or the reader's word.
+- Page gaps (12 species, 5 parks) left alone: they would be noindexed under the strict cut and wait behind real work.
+
 ## 2026-12-16 reader judge: Breda sequoia pin moved to where a reader put it
 
 - **Pin moved**: a reader moved the pin of the giant sequoia in Laurenspark, Breda (breda/bre_004), 5 m on the map. Our pin was approximate, so their spot replaces it. It stays approximate because the pin was placed by hand, and `pin_source` names report 1000212. The report is closed with the standard pin thank-you.
