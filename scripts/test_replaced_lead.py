@@ -55,6 +55,17 @@ def test_a_replaced_photo_is_not_in_use(root):
     assert sp.url_still_used(OURS, d), "the strip shows it"
 
 
+def test_another_trees_fix_never_moves_this_pin(root):
+    sid = "ae2ea67f-411f-4c9e-8ec4-39e83b7587d6"
+    for became, moves in (("x/x_002", False), (None, True)):
+        city(root, {"location": {"latitude": 51.3601, "longitude": -0.162614}, "location_precision": "approximate"})
+        rec = {"outcome": "published", "tree_id": "x_001", "lat": 51.360233, "lon": -0.161772}
+        if became:
+            rec["published_as"] = became
+        lines = sp.catch_up_pins({sid: rec}, "2026-12-16")
+        assert bool(lines) == moves, (became, lines)
+
+
 def test_the_old_copies_go(root):
     vp.OUT = os.path.join(root, "photos")
     os.makedirs(vp.OUT)
@@ -73,5 +84,6 @@ if __name__ == "__main__":
         sp.PHOTOS = os.path.join(root, "photos")
         test_a_photo_we_took_off_is_still_compared(root)
         test_a_replaced_photo_is_not_in_use(root)
+        test_another_trees_fix_never_moves_this_pin(root)
         test_the_old_copies_go(root)
     print("test_replaced_lead: ok")

@@ -1,6 +1,10 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-16 session: the Ashcombe Sweet Chestnut's pin back from the lawn chestnut
+
+- **Changed**: after its photograph was put right, the pin catch-up moved lon_048 60 m to the GPS fix of the chestnut on the lawn (now lon_092), because that photograph had first been sent for lon_048. The pin is back on the OSM node, marked approximate. `catch_up_pins()` now skips a photograph that was published as another tree; scripts/test_replaced_lead.py covers it.
+
 ## 2026-12-16 night run, seventh attempt: nothing workable, rechecked
 
 - Pulled, no claims, 0 READY leads, own research paused. iOS runs 49838403840 and 49834934093 both have every job cancelled and no failing step, so it is a cancelled run, not an app fault. Web half of the Seasons tile bug is already fixed (15a832818, data-only in PhotoFigure); the iPhone `seasonTile` (`photoAt = at`, TreeDetail.swift) and Android halves need PhotoViewer to page only that season's shots, which needs a simulator and a test, so left open for a Mac session. 0 trees.
