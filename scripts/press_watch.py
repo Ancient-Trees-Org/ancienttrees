@@ -19,15 +19,19 @@ that matters shows in the numbers; press that does not, he does not need to know
    into data/press-watch.json; the digest prints one block, and nothing on a
    normal day.
 
-2. THE SOURCE SEARCH (the Mac's 02:30 morning package, nacht-ochtendpakket):
-   `--status` prints the spikes of the last three days that have no source yet.
-   For each, the package searches Instagram and Facebook in Hidde's Chrome, a few
-   read-only searches in the country's language, only then (never a daily sweep:
-   an account that searches like a script every night is how we lost the Gmail),
-   and records what it found with
-       python3 scripts/press_watch.py --source 2026-12-06 IT "VD (@vdnews) carousel, 645k followers" https://www.instagram.com/p/...
-   or `--source <day> <CC> "not found"`. The comments under the post, with
-   names, go only to out/night/<date>/press.md, never the repository.
+2. WHERE IT CAME FROM, without Chrome (Hidde, 2026-12-16, "Yes, build 1 to 3";
+   the night search in his Chrome had explained none of 8 spikes):
+   a. OURSELVES FIRST. A mass mail of ours that day or the day before, or a
+      launch (`--launch`), explains a spike when it is big enough for the
+      phones that came and, for an Android mail, when the new phones are
+      Android (own_cause()). One line for all its countries; its tail gets none.
+   b. GOOGLE NEWS, one search feed per country edition a day, no login
+      (read_news()): his name or the site's address, outside English also the
+      app's name. New articles reach the digest once, and one in a spiking
+      country's edition is named beside the spike as the possible source.
+   c. Still nothing: one line with ready-made Instagram and Google searches for
+      Hidde to tap. No script and no session searches Instagram or Facebook.
+   `--source <day> <CC> "<outlet>" <url>` records what he or a session found.
 
 3. GOOGLE ALERTS AS RSS (--alerts, in the digest run): the feed addresses Hidde
    made at google.com/alerts with "Deliver to: RSS feed" live in
@@ -37,6 +41,8 @@ that matters shows in the numbers; press that does not, he does not need to know
 
     python3 scripts/press_watch.py --scan [--day YYYY-MM-DD]   compute and store spikes
     python3 scripts/press_watch.py --alerts                    read the alert feeds
+    python3 scripts/press_watch.py --news                      read Google News
+    python3 scripts/press_watch.py --launch DAY "what" [android|ios]   a launch of ours
     python3 scripts/press_watch.py --status                    spikes without a source (last 3 days)
     python3 scripts/press_watch.py --source DAY CC "what" [url]
     python3 scripts/press_watch.py --add-feed URL
@@ -63,6 +69,24 @@ SPIKE_TIMES = 3     # ... and this many times its normal day
 BASE_DAYS = 7       # the normal day is the median of this many days before
 STATUS_DAYS = 3     # how far back --status looks for spikes without a source
 KEEP_DAYS = 120     # spikes and alert items older than this leave the file
+OWN_MAILS = 100     # a batch of this many mails in a day can move the numbers
+OWN_SHARE = 0.5     # ... but never bring more new phones than this share of it
+OWN_PLATFORM = 0.7  # an Android mail explains a country whose new phones are this Android
+TAIL_SHOW = 50      # a tail smaller than this gets no line
+NEWS_DAYS = 14      # an article older than this is not news when first seen
+SENT = os.path.join(ROOT, "data", "outreach-sent.json")   # private, pulled on the runner
+
+# Google News editions, one request each a day.
+EDITIONS = {
+    "GB": "en", "US": "en", "CA": "en", "AU": "en", "NZ": "en", "IE": "en",
+    "IT": "it", "ES": "es", "PT": "pt", "FR": "fr", "BE": "fr", "DE": "de",
+    "AT": "de", "CH": "de", "NL": "nl", "SE": "sv", "NO": "no", "DK": "da",
+    "PL": "pl", "JP": "ja",
+}
+# What a post about us would say, for the search links Hidde taps.
+TAP = {"it": "app alberi", "es": "app árboles", "pt": "app árvores", "fr": "app arbres",
+       "de": "app alte bäume", "nl": "app bomen", "sv": "app träd", "no": "app trær",
+       "da": "app træer", "pl": "aplikacja drzewa", "ja": "巨木 アプリ"}
 
 COUNTRY = {
     "IT": "Italy", "ES": "Spain", "PT": "Portugal", "FR": "France", "DE": "Germany",
@@ -74,11 +98,6 @@ COUNTRY = {
     "MX": "Mexico", "BR": "Brazil", "AR": "Argentina", "ZA": "South Africa", "IN": "India",
     "SG": "Singapore", "KR": "South Korea", "TW": "Taiwan", "IL": "Israel", "TR": "Turkey",
 }
-LANGUAGE = {"IT": "Italian", "ES": "Spanish", "PT": "Portuguese", "FR": "French",
-            "DE": "German", "AT": "German", "CH": "German or French", "NL": "Dutch",
-            "BE": "Dutch or French", "DK": "Danish", "NO": "Norwegian", "SE": "Swedish",
-            "JP": "Japanese", "PL": "Polish", "BR": "Portuguese", "MX": "Spanish",
-            "AR": "Spanish"}
 
 
 def name(cc):
@@ -95,6 +114,8 @@ def load():
         st = {}
     st.setdefault("spikes", [])
     st.setdefault("alerts", [])
+    st.setdefault("news", [])
+    st.setdefault("launches", [])
     return st
 
 
@@ -103,6 +124,7 @@ def save(st, today=None):
     cut = (today - datetime.timedelta(days=KEEP_DAYS)).isoformat()
     st["spikes"] = [s for s in st["spikes"] if s.get("day", "") >= cut]
     st["alerts"] = [a for a in st["alerts"] if a.get("found", "") >= cut]
+    st["news"] = [a for a in st["news"] if a.get("found", "") >= cut]
     st["rule"] = ("Spikes of new phones per country and Google Alerts items, written by "
                   "scripts/press_watch.py (Hidde, 2026-12-07). Public facts only: a post's "
                   "outlet and address, never the people in its comments.")
@@ -176,6 +198,68 @@ def web_series(day, days=BASE_DAYS + 1):
     return out
 
 
+def android_share(day):
+    """{country: share of the day's new phones that are Android}, from PostHog."""
+    import daily_digest as dd
+    key = os.environ.get("POSTHOG_READ_KEY")
+    if not key:
+        import posthog
+        key = posthog.read_key()
+    project, why = dd._ph_project(key)
+    if not project:
+        raise RuntimeError("PostHog project unreadable: %s" % why)
+    ours, _cfg = dd._ph_ours()
+    rows = dd._posthog("""
+        SELECT c, countIf(os LIKE 'Android%%') a, count() n FROM (
+            SELECT distinct_id, min(timestamp) f,
+                   argMin(properties.$geoip_country_code, timestamp) c,
+                   argMin(toString(properties.os), timestamp) os
+            FROM events %s GROUP BY distinct_id)
+        WHERE toDate(f) = toDate('%s') AND c IS NOT NULL
+        GROUP BY c LIMIT 1000""" % (("WHERE " + ours) if ours else "", day), key, project)
+    return {str(c): a / n for c, a, n in rows if n}
+
+
+def mass_mails(day):
+    """Our mails to many people on `day` and the day before: [(batch, count)].
+    Mails Hidde sent by hand, press and one-person mails are not a wave."""
+    try:
+        with open(SENT, encoding="utf-8") as f:
+            sent = json.load(f).get("sent", [])
+    except (OSError, ValueError):
+        return []
+    d = datetime.date.fromisoformat(day)
+    days = {day, (d - datetime.timedelta(days=1)).isoformat()}
+    n = {}
+    for s in sent:
+        b = s.get("batch") or ""
+        if s.get("date") in days and not re.match(r"sent by hand|sighting-|contributor-|press-|reply-", b):
+            # Waves of one mail are one mail: android-launch-wave2-2026-12-12.
+            b = re.sub(r"(-fixup|-wave\d+|-\d{4}-\d\d-\d\d)+$", "", b)
+            n[b] = n.get(b, 0) + 1
+    return sorted(((b, c) for b, c in n.items() if c >= OWN_MAILS), key=lambda x: -x[1])
+
+
+def own_cause(day, cc, total, mails, launches, android):
+    """What we did ourselves that explains this country's spike, or None. Pure.
+    total: new phones that day in all spiking countries together."""
+    def fits(what):
+        if "android" in what.lower():
+            return android.get(cc, 0) >= OWN_PLATFORM
+        if re.search(r"ios|iphone", what.lower()):
+            return cc in android and android[cc] <= 1 - OWN_PLATFORM
+        return True
+    for batch, n in mails:
+        if total <= n * OWN_SHARE and fits(batch):
+            return "our own mail (%s, %s sent)" % (batch.replace("-", " "), format(n, ","))
+    d = datetime.date.fromisoformat(day)
+    for x in launches:
+        gap = (d - datetime.date.fromisoformat(x["day"])).days
+        if 0 <= gap <= 1 and fits("%s %s" % (x.get("platform") or "", x["what"])):
+            return "our own launch (%s)" % x["what"]
+    return None
+
+
 def scan(day):
     """Compute the spikes on `day` and store them. Returns (spikes, note)."""
     app = app_series(day)
@@ -213,6 +297,19 @@ def scan(day):
             row.pop("follows", None)
         if s.get("web_only"):
             row["web_only"] = True
+    mails = mass_mails(day)
+    if found and (mails or st["launches"]):
+        try:
+            android = android_share(day)
+        except Exception as e:
+            android, note = {}, (note + "; " if note else "") + "phone types unavailable (%s)" % str(e)[:80]
+        total = sum(s["n"] for s in found)
+        for row in st["spikes"]:
+            if row["day"] != day or (row.get("source") and not row.get("own")) or row.get("web_only"):
+                continue
+            own = own_cause(day, row["country"], total, mails, st["launches"], android)
+            if own:
+                row.update({"source": own, "source_url": None, "own": True})
     save(st)
     return found, note
 
@@ -243,6 +340,7 @@ def set_source(day, cc, what, url=None):
     if row is None:
         row = {"day": day, "country": cc}
         st["spikes"].append(row)
+    row.pop("own", None)
     row["source"] = what
     row["source_url"] = url
     row["source_found"] = datetime.date.today().isoformat()
@@ -321,37 +419,128 @@ def read_alerts(today=None):
     return new
 
 
+# ---------------------------------------------------------------- Google News
+
+def news_url(cc):
+    lang = EDITIONS[cc]
+    q = '"Hidde Burgmans" OR "ancienttrees.app"'
+    if lang != "en":    # in English the two words are any old wood
+        q += ' OR "Ancient Trees" app'
+    return "https://news.google.com/rss/search?" + urllib.parse.urlencode({
+        "q": q + " when:%dd" % NEWS_DAYS, "hl": lang if lang != "en" else "en-" + cc,
+        "gl": cc, "ceid": "%s:%s" % (cc, lang)})
+
+
+def parse_news(xml_bytes):
+    import email.utils
+    out = []
+    for e in ET.fromstring(xml_bytes).iter("item"):
+        src = (e.findtext("source") or "").strip()
+        title = _plain(e.findtext("title"))
+        if src and title.endswith(" - " + src):
+            title = title[:-len(src) - 3]
+        try:
+            pub = email.utils.parsedate_to_datetime(e.findtext("pubDate")).date().isoformat()
+        except (TypeError, ValueError):
+            pub = ""
+        out.append({"title": title, "outlet": src, "link": (e.findtext("link") or "").strip(),
+                    "published": pub})
+    return out
+
+
+def merge_news(st, cc, items, today):
+    """File one edition's articles. Returns the new ones. One article is one row
+    whatever the edition; the editions that carry it are listed on it."""
+    new = []
+    for it in items:
+        row = next((a for a in st["news"] if (a["outlet"], a["title"]) == (it["outlet"], it["title"])), None)
+        if row is None:
+            row = dict(it, found=today, editions=[])
+            st["news"].append(row)
+            new.append(row)
+        if cc not in row["editions"]:
+            row["editions"].append(cc)
+    return new
+
+
+def read_news(today=None, pause=2):
+    """One GET per edition. Returns (new articles, editions that failed)."""
+    import time
+    today = (today or datetime.date.today()).isoformat()
+    st = load()
+    new, failed = [], []
+    for cc in EDITIONS:
+        try:
+            req = urllib.request.Request(news_url(cc), headers={"User-Agent": "press-watch/1.0"})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                new += merge_news(st, cc, parse_news(r.read()), today)
+        except Exception as e:  # one edition down never hides the others
+            failed.append("%s %s" % (cc, str(e)[:40]))
+        time.sleep(pause)
+    save(st)
+    return new, failed
+
+
+def news_near(st, day, cc):
+    """Articles in this country's edition published from the day before the
+    spike to the day after it, newest first. Not two days: TGCom24 of 11-22
+    would then be named for Corriere's spike of 11-24."""
+    d = datetime.date.fromisoformat(day)
+    lo, hi = (d - datetime.timedelta(days=1)).isoformat(), (d + datetime.timedelta(days=1)).isoformat()
+    return sorted((a for a in st["news"] if cc in a["editions"] and lo <= a["published"] <= hi),
+                  key=lambda a: a["published"], reverse=True)
+
+
+def tap_links(cc):
+    words = TAP.get(EDITIONS.get(cc, "en"), "ancient trees app")
+    return "[search Instagram](https://www.instagram.com/explore/search/keyword/?%s) · [search Google](https://www.google.com/search?%s)" % (
+        urllib.parse.urlencode({"q": words}),
+        urllib.parse.urlencode({"q": '"Ancient Trees" ' + words, "tbs": "qdr:w"}))
+
+
 # ---------------------------------------------------------------- digest
 
 def block(day):
-    """The digest block for the UTC day `day`: spikes on that day and alert items
-    found since. None when there is nothing, so a normal day costs no line."""
+    """The digest block for the UTC day `day`: spikes on that day, and alert and
+    news items found since. None when there is nothing, so a normal day costs no
+    line. A small tail, and any tail of our own mail, is nothing."""
     st = load()
-    spikes = [s for s in st["spikes"] if s["day"] == day]
+    first = {(s["day"], s["country"]): s for s in st["spikes"]}
     nxt = (datetime.date.fromisoformat(day) + datetime.timedelta(days=1)).isoformat()
-    items = [a for a in st["alerts"] if a.get("found") in (day, nxt)]
-    if not spikes and not items:
-        return None
-    out = ["**Where did they come from?** (a country far above its normal day, and Google Alerts)", ""]
-    for s in sorted(spikes, key=lambda s: -(s.get("app") or 0)):
-        normal = s.get("app_normal")
+    own, lines = {}, []
+    for s in sorted((s for s in st["spikes"] if s["day"] == day), key=lambda s: -(s.get("app") or 0)):
+        src, url = s.get("source"), s.get("source_url")
+        if s.get("follows") and (not src or s.get("own")):
+            f = first.get((s["follows"], s["country"]), {})
+            if f.get("own") or s.get("own") or (s.get("app") or 0) < TAIL_SHOW:
+                continue
+            src, url = "the tail of %s's spike (%s)" % (s["follows"], f.get("source") or "source not found"), None
+        if s.get("own"):
+            own.setdefault(src, []).append("%s %d" % (name(s["country"]), s.get("app") or 0))
+            continue
         web = ""
         if s.get("web") is not None:
             web = "; website %d new (normally %s)" % (s["web"], _num(s.get("web_normal")))
-        src = s.get("source")
-        if src and s.get("source_url"):
-            src = "[%s](%s)" % (src, s["source_url"])
-        if not src and s.get("follows"):
-            first = next((p for p in st["spikes"] if p["day"] == s["follows"]
-                          and p["country"] == s["country"]), {})
-            src = "the tail of %s's spike (%s)" % (s["follows"], first.get("source") or "source not found")
-        out.append("- **%s: %d new phones** (normally %s)%s. Source: %s." % (
-            name(s["country"]), s.get("app") or 0, _num(normal), web,
-            src or "not found yet; the morning package searches Instagram and Facebook"))
-    for a in items:
-        out.append("- Google Alert: [%s](%s)%s" % (a["title"] or a["link"], a["link"],
-                                                   " (%s)" % a["published"] if a.get("published") else ""))
-    return "\n".join(out)
+        if src and not src.lower().startswith("not found"):
+            src = "Source: " + ("[%s](%s)" % (src, url) if url else src)
+        else:
+            near = news_near(st, day, s["country"])
+            src = ("Possible source: " + "; ".join("[%s, %s](%s)" % (a["outlet"], a["title"], a["link"]) for a in near[:2])
+                   if near else "No mail of ours and no news article explains it: " + tap_links(s["country"]))
+        lines.append("- **%s: %d new phones** (normally %s)%s. %s." % (
+            name(s["country"]), s.get("app") or 0, _num(s.get("app_normal")), web, src))
+    for src, where in own.items():
+        lines.append("- From %s: %s new phones." % (src, ", ".join(where)))
+    for a in st["news"]:
+        if a.get("found") in (day, nxt):
+            lines.append("- In the news: [%s](%s), %s (%s)" % (a["title"], a["link"], a["outlet"], a["published"]))
+    for a in st["alerts"]:
+        if a.get("found") in (day, nxt):
+            lines.append("- Google Alert: [%s](%s)%s" % (a["title"] or a["link"], a["link"],
+                                                         " (%s)" % a["published"] if a.get("published") else ""))
+    if not lines:
+        return None
+    return "\n".join(["**Where did they come from?** (a country far above its normal day, and articles about us)", ""] + lines)
 
 
 def status_line(day):
@@ -362,12 +551,11 @@ def status_line(day):
     st = load()
     week = (datetime.date.fromisoformat(day) - datetime.timedelta(days=6)).isoformat()
     spikes = [s for s in st["spikes"] if s.get("day", "") >= week]
-    alerts = [a for a in st["alerts"] if a.get("found", "") >= week]
-    n = len(feeds())
+    alerts = [a for a in st["alerts"] + st["news"] if a.get("found", "") >= week]
     return ("**Press and mentions:** nothing new yesterday. Watched: new phones per country (a spike is "
-            "15+ and three times a normal day) and %d Google Alert%s (\"Ancient Trees\" app, \"Hidde "
-            "Burgmans\"). Last 7 days: %d spike%s, %d alert item%s." % (
-                n, "" if n == 1 else "s", len(spikes), "" if len(spikes) == 1 else "s",
+            "15+ and three times a normal day), Google News in %d countries and %d Google Alerts. "
+            "Last 7 days: %d spike%s, %d article%s." % (
+                len(EDITIONS), len(feeds()), len(spikes), "" if len(spikes) == 1 else "s",
                 len(alerts), "" if len(alerts) == 1 else "s"))
 
 
@@ -393,9 +581,19 @@ def digest_section(today):
             read_alerts(today)
         except Exception as e:
             notes.append("alert feeds failed (%s)" % str(e)[:90])
+    try:
+        _new, failed = read_news(today)
+        if failed:
+            notes.append("Google News failed for " + ", ".join(failed))
+    except Exception as e:
+        failed = list(EDITIONS)
+        notes.append("Google News failed (%s)" % str(e)[:90])
     b = block(day)
     if notes:
         print("press_watch: " + "; ".join(notes))
+    if len(failed) > len(EDITIONS) // 2:    # silence must not read as "no articles"
+        b = (b or status_line(day)) + "\n\n**Google News could not be read** for %d of %d countries." % (
+            len(failed), len(EDITIONS))
     return b
 
 
@@ -425,6 +623,24 @@ def selftest():
     items = parse_feed(xml)
     assert items[0]["link"] == "https://example.it/a", items
     assert items[0]["title"] == "Un'app per gli alberi", items
+    # Our own mail explains a spike only when it is big enough and on the right phones.
+    wave, invites = [("android-launch", 2273)], [("android-test-invite", 200)]
+    assert own_cause("2026-12-13", "GB", 373, wave, [], {"GB": .95}).startswith("our own mail")
+    assert own_cause("2026-11-24", "IT", 437, invites, [], {"IT": .9}) is None      # Corriere, not 200 mails
+    assert own_cause("2026-11-23", "DK", 19, invites, [], {"DK": 0}) is None        # iPhones, Android mail
+    play = [{"day": "2026-12-12", "what": "Play", "platform": "android"}]
+    assert own_cause("2026-12-13", "GB", 54, [], play, {"GB": .9}).startswith("our own launch")
+    assert own_cause("2026-12-14", "GB", 54, [], play, {"GB": .9}) is None
+    rss = b"""<rss><channel><item><title>Trees a detour away - CTV News</title><link>https://n/1</link>
+      <pubDate>Sun, 29 Nov 2026 13:00:00 GMT</pubDate><source url="https://ctv">CTV News</source></item></channel></rss>"""
+    got = parse_news(rss)
+    assert got == [{"title": "Trees a detour away", "outlet": "CTV News", "link": "https://n/1",
+                    "published": "2026-11-29"}], got
+    st = {"news": []}
+    assert len(merge_news(st, "CA", got, "2026-11-30")) == 1
+    assert merge_news(st, "GB", got, "2026-12-01") == []             # one article, two editions
+    assert news_near(st, "2026-11-29", "CA") and not news_near(st, "2026-12-01", "CA")
+    assert "Ancient+Trees" not in news_url("GB") and "Ancient+Trees" in news_url("IT")
     print("press_watch selftest ok")
     return 0
 
@@ -446,9 +662,21 @@ def main(argv):
         if not rows:
             print("no spike without a source in the last %d days" % STATUS_DAYS)
         for s in rows:
-            print("%s %s %s: %s new phones (normally %s), website %s. Search Instagram and Facebook in %s."
-                  % (s["day"], s["country"], name(s["country"]), s.get("app"), _num(s.get("app_normal")),
-                     s.get("web"), LANGUAGE.get(s["country"], "the country's language and English")))
+            print("%s %s %s: %s new phones (normally %s), website %s."
+                  % (s["day"], s["country"], name(s["country"]), s.get("app"), _num(s.get("app_normal")), s.get("web")))
+        return 0
+    if "--news" in argv:
+        new, failed = read_news()
+        for a in new:
+            print("%s  %s  %s  %s" % (a["published"], a["outlet"], a["title"], ",".join(a["editions"])))
+        print("%d new article(s); %d edition(s) failed %s" % (len(new), len(failed), failed or ""))
+        return 0
+    if "--launch" in argv:
+        i = argv.index("--launch")
+        st = load()
+        st["launches"].append({"day": argv[i + 1], "what": argv[i + 2],
+                               "platform": argv[i + 3] if len(argv) > i + 3 else None})
+        save(st)
         return 0
     if "--alerts" in argv:
         for a in read_alerts():

@@ -13,6 +13,14 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-16 session: where a spike came from, without Chrome
+
+- **Why**: the night search on Instagram and Facebook in Hidde's Chrome explained none of the 8 spikes it got since 12-07 (Chrome unreachable both nights). Hidde: "Yes, build 1 to 3".
+- **Now in scripts/press_watch.py, run by the digest**: (1) our own mass mails and launches first (`own_cause()`: big enough for the phones that came, and Android mail only where the new phones are Android); (2) Google News, 20 country editions once a day, no login; (3) what is left gets one line with Instagram and Google search links for Hidde to tap. Small tails and tails of our own mail get no line. A launch of ours is recorded with `--launch DAY "what" android|ios`.
+- **Replayed on the real spikes**: all of 12-12 to 12-14 goes to the Android launch mail; TGCom24 and CTV are named by Google News; Corriere (11-24) and VD (12-06, Instagram) are not found by it and get the search links. Instagram stays the blind spot; asking new people how they found us is the proposed next step, not built.
+- Google News' robots.txt asks crawlers to stay off its search feed. We read 20 feeds a day like a feed reader. GDELT refused on rate, Bing News found 2 articles of 4.
+- The Mac's morning package (nacht-ochtendpakket) no longer opens Instagram or Facebook.
+
 ## 2026-12-16 day run (third retry): same finding, nothing to ship
 
 Claims empty, 0 READY leads, no enrichment work, own research paused. health.py rung 2: the one red row is the Android bug rows already fixed in code and waiting on build 16 and the readers' confirmation, which needs the Mac and a device. Shipped nothing; no claim left behind.

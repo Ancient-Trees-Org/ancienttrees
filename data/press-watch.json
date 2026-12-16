@@ -112,123 +112,134 @@
   {
    "day": "2026-12-12",
    "country": "GB",
-   "source": "not found (Chrome unreachable, web search empty); 52 of the 54 new phones were Android on Play launch day, so most likely Play itself plus the waitlist mail, not a post",
+   "source": "our own mail (android launch, 450 sent)",
    "source_url": null,
    "app": 54,
    "app_normal": 5,
    "web": 4,
    "web_normal": 1,
-   "source_found": "2026-12-13"
+   "source_found": "2026-12-13",
+   "own": true
   },
   {
    "day": "2026-12-13",
    "country": "GB",
-   "source": "our own Android launch mail, wave 3: 1,874 sent on 2026-12-13 through Resend (LOG.md 2026-12-13; 437 new Android phones in two days). Chrome was unreachable for an Instagram/Facebook check; one web search found no new outlet",
+   "source": "our own mail (android launch, 2,323 sent)",
    "source_url": null,
    "app": 235,
    "app_normal": 5,
    "web": 17,
    "web_normal": 1,
-   "source_found": "2026-12-14"
+   "source_found": "2026-12-14",
+   "own": true
   },
   {
    "day": "2026-12-13",
    "country": "AU",
-   "source": "our own Android launch mail, wave 3: 1,874 sent on 2026-12-13 through Resend (LOG.md 2026-12-13; 437 new Android phones in two days). Chrome was unreachable for an Instagram/Facebook check; one web search found no new outlet",
+   "source": "our own mail (android launch, 2,323 sent)",
    "source_url": null,
    "app": 30,
    "app_normal": 3,
    "web": 2,
    "web_normal": 0,
-   "source_found": "2026-12-14"
+   "source_found": "2026-12-14",
+   "own": true
   },
   {
    "day": "2026-12-13",
    "country": "US",
-   "source": "our own Android launch mail, wave 3: 1,874 sent on 2026-12-13 through Resend (LOG.md 2026-12-13; 437 new Android phones in two days). Chrome was unreachable for an Instagram/Facebook check; one web search found no new outlet",
+   "source": "our own mail (android launch, 2,323 sent)",
    "source_url": null,
    "app": 27,
    "app_normal": 7,
    "web": 2,
    "web_normal": 1,
-   "source_found": "2026-12-14"
+   "source_found": "2026-12-14",
+   "own": true
   },
   {
    "day": "2026-12-13",
    "country": "NL",
-   "source": "our own Android launch mail, wave 3: 1,874 sent on 2026-12-13 through Resend (LOG.md 2026-12-13; 437 new Android phones in two days). Chrome was unreachable for an Instagram/Facebook check; one web search found no new outlet",
+   "source": "our own mail (android launch, 2,323 sent)",
    "source_url": null,
    "app": 24,
    "app_normal": 2,
    "web": 2,
    "web_normal": 0,
-   "source_found": "2026-12-14"
+   "source_found": "2026-12-14",
+   "own": true
   },
   {
    "day": "2026-12-13",
    "country": "DE",
-   "source": "our own Android launch mail, wave 3: 1,874 sent on 2026-12-13 through Resend (LOG.md 2026-12-13; 437 new Android phones in two days). Chrome was unreachable for an Instagram/Facebook check; one web search found no new outlet",
+   "source": "our own mail (android launch, 2,323 sent)",
    "source_url": null,
    "app": 20,
    "app_normal": 1,
    "web": 1,
    "web_normal": 0,
-   "source_found": "2026-12-14"
+   "source_found": "2026-12-14",
+   "own": true
   },
   {
    "day": "2026-12-13",
    "country": "ES",
-   "source": "our own Android launch mail, wave 3: 1,874 sent on 2026-12-13 through Resend (LOG.md 2026-12-13; 437 new Android phones in two days). Chrome was unreachable for an Instagram/Facebook check; one web search found no new outlet",
+   "source": "our own mail (android launch, 2,323 sent)",
    "source_url": null,
    "app": 20,
    "app_normal": 1,
    "web": 1,
    "web_normal": 1,
-   "source_found": "2026-12-14"
+   "source_found": "2026-12-14",
+   "own": true
   },
   {
    "day": "2026-12-13",
    "country": "CA",
-   "source": "our own Android launch mail, wave 3: 1,874 sent on 2026-12-13 through Resend (LOG.md 2026-12-13; 437 new Android phones in two days). Chrome was unreachable for an Instagram/Facebook check; one web search found no new outlet",
+   "source": "our own mail (android launch, 2,323 sent)",
    "source_url": null,
    "app": 17,
    "app_normal": 1,
    "web": 1,
    "web_normal": 0,
-   "source_found": "2026-12-14"
+   "source_found": "2026-12-14",
+   "own": true
   },
   {
    "day": "2026-12-14",
    "country": "GB",
-   "source": null,
+   "source": "our own mail (android launch, 1,873 sent)",
    "source_url": null,
    "app": 86,
    "app_normal": 5,
    "web": 9,
    "web_normal": 1,
-   "follows": "2026-12-13"
+   "follows": "2026-12-13",
+   "own": true
   },
   {
    "day": "2026-12-14",
    "country": "AU",
-   "source": null,
+   "source": "our own mail (android launch, 1,873 sent)",
    "source_url": null,
    "app": 23,
    "app_normal": 3,
    "web": 3,
    "web_normal": 0,
-   "follows": "2026-12-13"
+   "follows": "2026-12-13",
+   "own": true
   },
   {
    "day": "2026-12-14",
    "country": "NL",
-   "source": null,
+   "source": "our own mail (android launch, 1,873 sent)",
    "source_url": null,
    "app": 18,
    "app_normal": 3,
    "web": 1,
    "web_normal": 1,
-   "follows": "2026-12-13"
+   "follows": "2026-12-13",
+   "own": true
   },
   {
    "day": "2026-12-15",
@@ -251,5 +262,66 @@
    "found": "2026-12-12"
   }
  ],
- "rule": "Spikes of new phones per country and Google Alerts items, written by scripts/press_watch.py (Hidde, 2026-12-07). Public facts only: a post's outlet and address, never the people in its comments."
+ "rule": "Spikes of new phones per country and Google Alerts items, written by scripts/press_watch.py (Hidde, 2026-12-07). Public facts only: a post's outlet and address, never the people in its comments.",
+ "news": [
+  {
+   "title": "Looking for an ancient tree worth a detour? There’s an app for that",
+   "outlet": "The Guardian",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTmNHVUN5Wjl0LV9BWF9teTVLUFhpTU84QllEX19odGJxSlFKcWxZYUI0SjlyYTBJSjZLaDhRX2t2SzJWVXd4MEhzbWJXQVZUZ3ZUZlMzU2E3S3lRSFJ0YVhUbDV0YlRiZzlrQzlMcWZqbkZodndGTEI2X0kycC1IdE53ZEwxZDZIRHhGclA4TTNCWFo0ZDcw?oc=5",
+   "published": "2026-11-15",
+   "found": "2026-11-15",
+   "editions": [
+    "GB",
+    "US",
+    "CA",
+    "AU",
+    "NZ",
+    "IE"
+   ]
+  },
+  {
+   "title": "The world’s remarkable trees are just a detour away",
+   "outlet": "CTV News",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQS2s4MDAtWGlvWmVOb2ZvckNXeTVTaFhScjdQUU1jSko3azdZVFJEWVVQV0tleG5Zb0lwSXE3MThpaE4wWURHRjVQZTh3OXN1TVhza3o0SF9Fa3MwcnpHVmdHNWZvWGRaUkJmSWwwZE5Wd29FNWRweUhuLVkwRUNUc0wta1FNRDBsU1UwYWxTQWlYcHM?oc=5",
+   "published": "2026-11-29",
+   "found": "2026-11-29",
+   "editions": [
+    "GB",
+    "US",
+    "CA",
+    "AU",
+    "NZ",
+    "IE"
+   ]
+  },
+  {
+   "title": "Ti interessa scovare gli alberi più belli del mondo? L'app \"Ancient Trees\" può esserti d'aiuto",
+   "outlet": "Tgcom24",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNb1pFclMxaWM0aEJ3aWlaa2J3VXB0d29McW9JeU5DWnhsckhkVDZrWTdjZU1ONnRMNEoyQjBmT1V2cE9BdUViU3Z1UWFnUEY0ZlRIUFlpa3Fub0hhSnVFWUpvWl9MbkNnTzMxbEJ4U3o4bncwVFNnYXRzcGtnRExRUzNUa2VmX3pLOC1BdVRBTXU1bzEyaDkxSC1EdlNXQkRIc18zejRPMXFlZ0FBclo0RmROanhqWGM3VXk5WnBGWFJySklMTGVHaUVRZlpJT09Gb1U4YXpRSVowbW9TUmtaVDNoQURRNmdTS3fSAWZBVV95cUxQMExxOFZTeE9zTGVtM1BQU3ppazBPaE01a2szcTlPTWxjQ0M0VXZ1cTZWR0E0V0tCc0o0YWFtMkZZVi05UHB1MkZVdGRfR3dvTDc3N2tYOURWOXVjcnFRa1NsNE9CeGc?oc=5",
+   "published": "2026-11-22",
+   "found": "2026-11-22",
+   "editions": [
+    "IT"
+   ]
+  },
+  {
+   "title": "App führt zu Frankfurts ältesten Bäumen",
+   "outlet": "fnp.de",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT29nMTJEY2I2N19jRDRaUTk3dE94dEdNekpwZzBHSXlVRHo4TlpSLTNNbHU0czBKZERkZ3NUOEt2Z3E4Vk9pSXRDVUFnYnExVlBDU3BpZTdodWotak1KbW5CWnMwWjk4OWwtT2F5Zmh6djdxZUZMZGdEWC1QOTNHbjE5TmdENVh0MjgwLURUMWhOb05zZzZHRWtldUJ5ZmFQMWRrdkcxMGk0WExUcTZyVUZR?oc=5",
+   "published": "2026-11-20",
+   "found": "2026-11-20",
+   "editions": [
+    "DE",
+    "AT",
+    "CH"
+   ]
+  }
+ ],
+ "launches": [
+  {
+   "day": "2026-12-12",
+   "what": "the Android app public on Google Play",
+   "platform": "android"
+  }
+ ]
 }
