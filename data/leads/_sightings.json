@@ -20607,9 +20607,11 @@
    "extra_files": [],
    "nearest_published_m": 60,
    "sent_for": "lon_048",
-   "status": "lead",
-   "why": "sent as a photograph of lon_048, but it shows a different tree: a massive burred sweet chestnut out on the open lawn of Carshalton Park, where lon_048 stands on a road verge before houses. It matches neither Great Tree's photographs on Commons: judge it as a new tree, pin on its own GPS.",
-   "seen": "2026-12-16"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-16: the whole veteran sweet chestnut alone on the open park lawn, a short massive burred trunk opening into wide bare limbs, fallen leaves around it, other park trees behind, overcast daylight, colour. Live as london/lon_092 under the closed list.",
+   "seen": "2026-12-16",
+   "judged": "2026-12-16",
+   "published_as": "london/lon_092"
   }
  ]
 }

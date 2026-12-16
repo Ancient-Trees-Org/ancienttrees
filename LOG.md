@@ -1,6 +1,11 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-16 reader judge: the Carshalton Park lawn chestnut is a tree of its own
+
+- **New tree**: london/lon_092, The Lawn Chestnut of Carshalton Park. This is the reader's photograph that was split off lon_048 this afternoon: a massive, burred veteran sweet chestnut alone on the open lawn. The pin comes from the photo's own GPS (confirmed), about 60 m from the Ashcombe tree and 100 m from the hollow Great Tree with the door. It is named as neither of them. The story says only what the sources give: the park's group of veteran chestnuts (GiGL) and the two Great Trees close by. Titles are in seven languages, and the congratulation mail goes after the deploy (tell-readers.yml).
+- Every other queue was empty: no photographs, reports, note checks, reader edits, feedback or copyright notices. `reader_backlog.py --unjudged` was empty at the start and at the end.
+
 ## 2026-12-16 session: the Ashcombe Sweet Chestnut has its own photograph back, and the site updates again
 
 - **Changed**: lon_048 (London) shows the tree before the house again. The reader's photograph of a chestnut on the park lawn is another tree; it waits as a tree of its own for the reader judge. The page now says the tree stands on a road verge beside the park, and the pin is marked approximate: the Wikipedia point is on Ashcombe Road, the OSM node 27 m away inside the park. The house on The Park from report 1000206 is 240 m off and nothing else supports it yet.

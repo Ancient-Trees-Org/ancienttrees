@@ -234,6 +234,30 @@
    "agreed": null
   },
   {
+   "id": "lead:ae2ea67f-411f-4c9e-8ec4-39e83b7587d6",
+   "seen": "2026-12-16",
+   "kind": "a tree we do not map",
+   "tree": "",
+   "city": "London",
+   "species": "Sweet Chestnut (Castanea sativa)",
+   "photo": "p_1bb29631319de5c527a3cbe0/AE2EA67F-411F-4C9E-8EC4-39E83B7587D6.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Sweet Chestnut (Castanea sativa)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a massive burred veteran sweet chestnut alone on the open lawn of Carshalton Park, another trunk than lon_048 (Hidde: one in an open park, one before a house). Live as london/lon_092, pin on the photo's GPS.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:cfad9d96-f2c7-4897-97fc-35b7b815d270",
    "seen": "2026-12-15",
    "kind": "photo of a tree we map",

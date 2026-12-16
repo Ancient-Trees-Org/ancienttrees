@@ -2423,6 +2423,53 @@
       }
     },
     {
+      "id": "lon_092",
+      "name": "The Lawn Chestnut of Carshalton Park",
+      "species": "Sweet Chestnut (Castanea sativa)",
+      "location": {
+        "address": "Carshalton Park, The Park, Carshalton SM5",
+        "latitude": 51.3602333333333,
+        "longitude": -0.161772222222222,
+        "neighbourhood": "Carshalton"
+      },
+      "verified_sources": [
+        "https://www.gigl.org.uk/?p=59063 (GiGL, Carshalton Park Local Wildlife Site: a collection of veteran sweet chestnut of some significance within the borough)",
+        "https://en.wikipedia.org/wiki/Great_Trees_of_London (the Ashcombe Sweet Chestnut and the Carshalton Park Sweet Chestnut, the second hollow with a wooden door after arson attempts)"
+      ],
+      "access": "Free. Out on the open lawn of Carshalton Park, a public park.",
+      "location_precision": "confirmed",
+      "curation_status": "flagged",
+      "how_to_recognise": "Out on the open grass of Carshalton Park, away from the road: a short, massive sweet chestnut trunk knotted with burrs, its limbs spreading wide from about head height.",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "ae2ea67f-411f-4c9e-8ec4-39e83b7587d6",
+        "moved_m": 0,
+        "date": "2026-12-16",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "found_by_reader": {
+        "sighting_id": "ae2ea67f-411f-4c9e-8ec4-39e83b7587d6",
+        "date": "2026-12-16"
+      },
+      "verify_notes": "2026-12-16 reader judge: sent by a reader through the app as a photograph of lon_048 (the Ashcombe Sweet Chestnut); Hidde saw it is another trunk (open park lawn, where lon_048 stands before houses) and it was split off as a lead. Photograph viewed: the whole veteran sweet chestnut alone on the open park lawn, a short massive burred trunk opening into wide bare limbs, fallen leaves around it, other park trees behind, overcast daylight, colour. Its GPS lies about 60 m east of lon_048's OSM node and about 100 m east of Wikipedia's point for the Carshalton Park Sweet Chestnut (the hollow Great Tree with the door); no wooden door shows on the side photographed, and it is not named as either Great Tree. Published under the closed list for a reader's tree.",
+      "story": "Carshalton Park keeps a whole group of veteran sweet chestnuts, which London's wildlife records count as a collection of note in the borough. This one stands on its own out on the open lawn.\n\nTwo Great Trees of London grow within about a hundred metres of it. One is the Ashcombe Sweet Chestnut by the road at the park's edge; the other is a hollow chestnut in the park whose opening is closed with a wooden door after attempts to set it alight.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/lon_092-lawn-chestnut-of-carshalton-park.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1204,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_1bb29631319de5c527a3cbe0",
+        "sighting_id": "ae2ea67f-411f-4c9e-8ec4-39e83b7587d6",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-16, through the app); viewed and approved on 2026-12-16: the whole veteran sweet chestnut alone on the open park lawn, a short massive burred trunk opening into wide bare limbs, fallen leaves around it, other park trees behind, overcast daylight, colour. Not an open licence: ask before reuse elsewhere."
+      }
+    },
+    {
       "id": "lon_049",
       "name": "The Downe Yew",
       "species": "European Yew (Taxus baccata)",
