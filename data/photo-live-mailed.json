@@ -4738,6 +4738,15 @@
      "city_slug": "franklin-tennessee",
      "display_name": null,
      "live": "2026-12-15"
+    },
+    {
+     "sighting_id": "60f9ae3d-1082-4ab1-b5e0-e458670b4b0d",
+     "tree_id": "mcm_001",
+     "tree_name": "The Great Oak of McMinnville",
+     "city": "McMinnville",
+     "city_slug": "mcminnville",
+     "display_name": null,
+     "live": "2026-12-16"
     }
    ],
    "sent": []

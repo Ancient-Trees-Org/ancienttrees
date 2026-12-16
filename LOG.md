@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-16 reader judge: a winter photograph of the McMinnville oak joins its gallery
+
+- **McMinnville, the Great Oak (mcm_001)**: a second reader sent a December photograph of the tree. It shows the whole oak bare, with the long limb lying along the grass, the same as on the page. It is black and white, from a camera's monochrome mode (3:2 frame, its own date), not a screenshot. So it went into the gallery as a strip photo, and the first reader's colour photograph stays the lead. season_seen bare, taken_month 12.
+- Report 1000209 on the same tree was the "something else" chip with no words and no detail. There was nothing to act on, so it is closed `holds` with no mail.
+- Nothing else was waiting: no copyright notices, note checks, reader edits, unjudged tips or feedback. The 33 sightings leads with no hold are still all the owner's own account (`mine`). `reader_backlog.py --unjudged` was empty at the start and at the end. preflight showed 0 problems, and qa source and i18ncheck were clean.
+
 ## 2026-12-15 reader judge: the Wise Old Oak's access line says the grounds are open
 
 - **Franklin, Tennessee, the Wise Old Oak (fwo_001)**: report 1000208 says the property has no set hours and is open to the public. The access line used to read "We have not confirmed hours". It now says, as a visitor's word, that the grounds have no set hours and are open for walking, birding and looking at trees. The report has the reader's own words, so it is general feedback: closed `holds` with no mail, and the digest shows Hidde their words. No reply draft, because the page change answers it.

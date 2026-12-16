@@ -66,7 +66,23 @@
         "note": "Photographed by a reader and sent to Ancient Trees (2026-11-23, through the app); viewed and approved on 2026-11-23: a huge spreading oak on a mown lawn, its massive trunk and one enormous limb sweeping down to the grass, autumn leaves, commercial buildings behind, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
         "taken_month": 11,
         "taken_month_basis": "the photograph's own date"
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/mcm_001-the-great-oak-of-mcminnville-60f9ae3d.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1067,
+          "taken_month": 12,
+          "season_seen": "bare",
+          "source": "contributor",
+          "contributor_user_id": "p_264eb67579e22a44975f68fa",
+          "sighting_id": "60f9ae3d-1082-4ab1-b5e0-e458670b4b0d",
+          "note": "Photographed by a reader and sent through the app (2026-12-13); a viewing pass approved it on 2026-12-16: The Great Oak itself, whole, in winter: the massive scarred trunk and the long limb lying along the grass to the right, hospital building and power lines behind, as on our page. Shot in black and white (a camera's monochrome mode, 3:2 frame, its own date), so the reader's colour photograph keeps the lead and this one goes in the gallery. Species seen: bare spreading oak crown with a few kept dead leaves, thick furrowed trunk. Fits the description: a massive trunk alone on a mown lawn by a road, one huge limb curving down to rest along the grass.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     }
   ]
 }
