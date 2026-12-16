@@ -11864,7 +11864,8 @@
   "76e80f98-75f5-41e4-8580-c33b871f7e9a": {
    "outcome": "published",
    "date": "2026-12-16",
-   "tree_id": "nyc_147"
+   "tree_id": "nyc_147",
+   "pin_checked": "2026-12-16"
   },
   "b974d77a-1428-4ab0-94d5-76b63745b846": {
    "outcome": "added",
@@ -11882,7 +11883,11 @@
    "outcome": "published",
    "date": "2026-12-16",
    "tree_id": "nyc_148",
-   "reason": "Not the Osage oranges: a big old weeping willow on the bank of the Pool, its main trunk broken off and splintered with one great leaning limb still alive, the water behind. The reader named it a weeping willow. A tree of its own."
+   "reason": "Not the Osage oranges: a big old weeping willow on the bank of the Pool, its main trunk broken off and splintered with one great leaning limb still alive, the water behind. The reader named it a weeping willow. A tree of its own.",
+   "lat": 40.7946277974193,
+   "lon": -73.9621799322884,
+   "taken_at": "2026-12-16",
+   "pin_checked": "2026-12-16"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
