@@ -168,6 +168,15 @@
     <string name="age_see_story">物語を読む</string>
     <string name="species">樹種</string>
     <string name="species_see_all">%1$sをすべて見る</string>
+    <string name="height">高さ</string>
+    <string name="tree_saved">保存済み</string>
+    <string name="tree_save_word">保存</string>
+    <string name="nearby_trees">近くの木</string>
+    <string name="trees_in">%1$sの木</string>
+    <string name="notes_all">%1$d件のメモをすべて見る</string>
+    <string name="bar_directions">経路</string>
+    <string name="bar_collect">集める</string>
+    <string name="far_away">%1$s先</string>
     <string name="girth">幹回り</string>
     <string name="girth_value">%1$s m</string>
     <string name="location_approx_short">おおよその位置です。</string>
@@ -180,7 +189,6 @@
     <string name="notes_title">ここを訪れた人から</string>
     <string name="notes_your">あなたのメモ</string>
     <string name="notes_visitor">訪問者</string>
-    <string name="notes_none">まだメモはありません</string>
     <string name="notes_none_sub">この木を訪れましたか？次に訪れる人にメモを残しましょう。</string>
     <string name="note_write">メモを書く</string>
     <string name="note_edit">メモを編集</string>
@@ -219,8 +227,6 @@
     <string name="ask_else_hint">間違っている点、または足りない点</string>
     <string name="send">送信</string>
     <string name="sending">送信中</string>
-    <string name="discover_more">もっと見る</string>
-    <string name="take_me_there_far">ここへ行く · %1$s</string>
     <string name="collect_title">%1$sを集める</string>
     <string name="share_tree">この木を共有</string>
     <string name="report_problem">問題を報告</string>

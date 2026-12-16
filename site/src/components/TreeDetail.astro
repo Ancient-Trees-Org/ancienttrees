@@ -106,7 +106,7 @@ const register = officialRegister(tree as any);
 // het zoals app"); since 2026-11-20 the scientific name follows it on the
 // same line, small and italic (Hidde: "Yes, build it", after a Gdansk
 // dendrologist missed it), in the app's tree screen too.
-const m = /^(.*?)\s*\(([^)]+)\)\s*$/.exec(p.species || "");
+const m = /^(.*?)\s*[(（]([^)）]+)[)）]\s*$/.exec(p.species || "");
 const spCommon = m ? m[1] : p.species;
 const spLatin = m ? m[2] : null;
 

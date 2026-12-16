@@ -169,6 +169,15 @@
     <string name="age_see_story">ver a história</string>
     <string name="species">Espécie</string>
     <string name="species_see_all">%1$s, ver todas</string>
+    <string name="height">Altura</string>
+    <string name="tree_saved">Guardada</string>
+    <string name="tree_save_word">Guardar</string>
+    <string name="nearby_trees">Árvores por perto</string>
+    <string name="trees_in">Árvores de %1$s</string>
+    <string name="notes_all">Todas as %1$d notas</string>
+    <string name="bar_directions">Como chegar</string>
+    <string name="bar_collect">Colecionar</string>
+    <string name="far_away">a %1$s</string>
     <string name="girth">Perímetro</string>
     <string name="girth_value">%1$s m</string>
     <string name="location_approx_short">Localização aproximada.</string>
@@ -181,7 +190,6 @@
     <string name="notes_title">De quem esteve aqui</string>
     <string name="notes_your">A tua nota</string>
     <string name="notes_visitor">Um visitante</string>
-    <string name="notes_none">Ainda sem notas</string>
     <string name="notes_none_sub">Visitaste a árvore? Deixa uma nota para o próximo visitante.</string>
     <string name="note_write">Escrever uma nota</string>
     <string name="note_edit">Editar a tua nota</string>
@@ -220,8 +228,6 @@
     <string name="ask_else_hint">O que temos mal, ou o que nos falta</string>
     <string name="send">Enviar</string>
     <string name="sending">A enviar</string>
-    <string name="discover_more">Descobrir mais</string>
-    <string name="take_me_there_far">Como chegar · %1$s</string>
     <string name="collect_title">Colecionar %1$s</string>
     <string name="share_tree">Partilhar esta árvore</string>
     <string name="report_problem">Comunicar um problema</string>

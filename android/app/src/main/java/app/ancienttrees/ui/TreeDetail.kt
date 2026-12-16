@@ -111,6 +111,7 @@ import app.ancienttrees.feed.shownName
 import app.ancienttrees.feed.SpeciesShown
 import app.ancienttrees.feed.shownCommonName
 import app.ancienttrees.account.Account
+import app.ancienttrees.account.Measure
 import app.ancienttrees.account.MyVotes
 import app.ancienttrees.account.Submission
 import app.ancienttrees.account.TreeNotes
@@ -137,6 +138,8 @@ class TreePageActions(
     val onSharePhoto: (() -> Unit)? = null,
     /** A place, a species or the tree itself on the map (until those pages are ported). */
     val onGo: (SearchHit) -> Unit,
+    /** A nearby tree, pushed on the stack you are on. */
+    val onOpenTree: ((Tree) -> Unit)? = null,
     /** Signed out: the sign-in sheet, then [then] once signed in. */
     val onNeedsSignIn: (then: () -> Unit) -> Unit,
     /** Collect from the photo library, then the flow at the photograph (CollectSheet.kt). */
@@ -208,6 +211,9 @@ private fun openPerson(
 
 /** The blue the pin's own ticket mark wears (TreeDetail.ticketBlue). */
 private val TicketBlue = Color(0.18f, 0.42f, 0.66f)
+
+/** How far the white page lies over the picture's foot (TreeDetail.swift lip). */
+private val LIP = 20.dp
 
 /** Sightings.metres: 2.4, 3.15, 6. */
 fun metres(cm: Int): String {
@@ -427,74 +433,19 @@ private fun TreeDetailInner(
                 verticalArrangement = Arrangement.spacedBy(28.dp),
                 modifier = Modifier
                     .zIndex(1f)
+                    .pull(LIP, 0.dp)
                     .fillMaxWidth()
-                    .background(brand.ground, RoundedCornerShape(topStart = 16.dp, topEnd = 16.dp))
+                    .background(brand.ground, RoundedCornerShape(topStart = LIP, topEnd = LIP))
                     .padding(horizontal = 20.dp)
                     .padding(top = 20.dp),
             ) {
+                // ONE GROUP: what this tree is. The photographer's name and heart
+                // stand in the photo viewer since 2026-12-16 (TreeDetail.swift).
                 Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    // THE PHOTOGRAPH'S FOOTER LINE CARRIES THE ADD.
-                    if (!showingMap && tree.photo != null) {
-                        Row(Modifier.fillMaxWidth().pull(12.dp, 4.dp), verticalAlignment = Alignment.CenterVertically) {
-                            // WHO TOOK IT, opposite the add (TreeDetail.photographerName, Hidde
-                            // 2026-11-17: "bij foto's wel namen gaan noemen"): a public profile's
-                            // name, a tap opens the profile. Nothing for a licensed photograph.
-                            val by = tree.shots.getOrNull(shotAt)?.by
-                            val author = by?.let { photoAuthors[it] }
-                            if (author?.authorName != null) {
-                                // Name, time and heart take the line up to the add (iOS: the
-                                // byline, then Spacer(minLength: 8)). A weighted Spacer beside
-                                // them took half the line, so face and time squeezed the name
-                                // out and only "· 1 week ago" showed (found 2026-11-25).
-                                Row(Modifier.weight(1f).padding(end = 8.dp), verticalAlignment = Alignment.CenterVertically) {
-                                // The tiles' byline written out (TreeDetail.swift, Hidde
-                                // 2026-11-20: "A, met boomnaam"): face, name, when it was sent.
-                                Row(
-                                    horizontalArrangement = Arrangement.spacedBy(5.dp),
-                                    verticalAlignment = Alignment.CenterVertically,
-                                    modifier = Modifier
-                                        .weight(1f, fill = false)
-                                        .heightIn(min = 44.dp)
-                                        .clickable(role = Role.Button) {
-                                            openPerson(scope, signedIn, author.authorId, actions) {
-                                                app.ancienttrees.account.PhotoAuthors.load(listOf(by), account.fresh()?.accessToken)[by]?.authorId
-                                            }
-                                        }
-                                        .testTag("photo-by"),
-                                ) {
-                                    VisitorFace(author.authorName, author.authorAvatar)
-                                    Text(
-                                        author.authorName,
-                                        fontSize = 13.sp,
-                                        fontWeight = FontWeight.Medium,
-                                        color = brand.inkSoft,
-                                        maxLines = 1,
-                                        overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis,
-                                        modifier = Modifier.weight(1f, fill = false),
-                                    )
-                                    SentAgo.short(author.publishedAt)?.let { w -> // short as on the tiles, room for the name (Hidde 2026-11-30)
-                                        Text("· $w", fontSize = 13.sp, color = brand.inkSoft.copy(alpha = 0.75f), maxLines = 1, softWrap = false)
-                                    }
-                                }
-                                // The heart, beside the name, outside its tap (TreeDetail.swift, 2026-11-20).
-                                PhotoHeart(by.lowercase())
-                                }
-                            } else Spacer(Modifier.weight(1f))
-                            val onAdd = shotAt >= tree.shots.count()
-                            Box(Modifier.graphicsLayer { alpha = if (onAdd) 0f else 1f }) {
-                                AddPhotoPill(enabled = !onAdd) { startAddPhoto() }
-                            }
-                        }
-                    }
                     Header(tree, votes, counts, signedIn, account, actions)
                     if (suggestionPending) SuggestionPending()
-                    FactsBlock(tree, actions, onPlace = {
-                        // THE MAP, not a form (Hidde, 2026-08-25).
-                        actions.onPlacePin?.invoke() ?: run { reportOpening = context.getString(R.string.opening_pin) }
-                    })
+                    FactsBlock(tree, actions)
                 }
-                SeasonsRow(tree, onOpen = { viewerAt = it }, onAdd = { startAddPhoto() })
-                YourPhotos(tree, actions) { ownViewerAt = it }
                 Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                     val tr = LocalTranslation.current
                     ExpandableText(
@@ -504,10 +455,13 @@ private fun TreeDetailInner(
                     )
                     TranslationLine()
                 }
+                SeasonsRow(tree, onOpen = { viewerAt = it }, onAdd = { startAddPhoto() })
+                YourPhotos(tree, actions) { ownViewerAt = it }
                 NotesSection(tree, account, signedIn, actions)
-                GettingThere(tree)
-                WorthItView(tree, account, signedIn, votes, actions)
-                DiscoverMore(tree, actions)
+                GettingThere(tree, kmAway, onPlace = {
+                    actions.onPlacePin?.invoke() ?: run { reportOpening = context.getString(R.string.opening_pin) }
+                }) { WorthItView(tree, account, signedIn, votes, actions) }
+                WhereNext(tree, actions)
                 CreditLine(tree, shotAt)
                 Spacer(Modifier.height(90.dp).navigationBarsPadding())
             }
@@ -541,6 +495,8 @@ private fun TreeDetailInner(
             tree = tree,
             onBack = actions.onBack,
             onShare = actions.onShare,
+            hearted = hearted,
+            onHeart = actions.onHeart,
             onReport = { reportOpening = it },
             onSuggest = { if (signedIn) suggesting = true else actions.onNeedsSignIn { suggesting = true } },
             onEditOwn = if (ownRow != null) ({ editingOwn = true }) else null,
@@ -549,7 +505,6 @@ private fun TreeDetailInner(
         ActionBar(
             tree = tree,
             standingHere = nearTree,
-            kmAway = kmAway,
             collected = collected,
             hearted = hearted,
             onDirections = { walkTo(context, tree.lat, tree.lng) },
@@ -679,6 +634,7 @@ private fun Hero(
             Box(
                 Modifier
                     .align(Alignment.BottomEnd)
+                    .padding(bottom = LIP)
                     .padding(10.dp)
                     .size(72.dp)
                     .shadow(4.dp, RoundedCornerShape(10.dp))
@@ -699,6 +655,7 @@ private fun Hero(
             Box(
                 Modifier
                     .align(Alignment.BottomStart)
+                    .padding(bottom = LIP)
                     .padding(10.dp)
                     .size(44.dp)
                     .clip(CircleShape)
@@ -747,11 +704,22 @@ private fun Hero(
                     AddPhotoPage(onAddPhoto)
                 }
             }
-            PageDots(count = tree.shots.size, at = pager.currentPage, modifier = Modifier.align(Alignment.BottomCenter).padding(bottom = 12.dp))
+            // ADD A PHOTO ON THE PHOTOGRAPH (Hidde, 2026-12-16), the dots in the room
+            // between it and the little map, as on the iPhone.
+            val onAdd = pager.currentPage >= tree.shots.size
+            Row(
+                Modifier.align(Alignment.BottomStart).fillMaxWidth().padding(horizontal = 16.dp).padding(bottom = 12.dp + LIP),
+                verticalAlignment = Alignment.Bottom,
+            ) {
+                Box(Modifier.graphicsLayer { alpha = if (onAdd) 0f else 1f }) { AddPhotoPill(enabled = !onAdd, onClick = onAddPhoto) }
+                Box(Modifier.weight(1f), contentAlignment = Alignment.BottomCenter) { PageDots(count = tree.shots.size, at = pager.currentPage) }
+                Spacer(Modifier.width(60.dp))
+            }
             val label = stringResource(R.string.show_on_map)
             Box(
                 Modifier
                     .align(Alignment.BottomEnd)
+                    .padding(bottom = LIP)
                     .padding(10.dp)
                     .clickable(role = Role.Button, onClick = onToggleMap)
                     .semantics { contentDescription = label },
@@ -792,7 +760,7 @@ private fun Hero(
                 Modifier
                     .align(Alignment.BottomCenter)
                     .padding(horizontal = 20.dp)
-                    .padding(bottom = 14.dp)
+                    .padding(bottom = 14.dp + LIP)
                     .shadow(8.dp, RoundedCornerShape(14.dp), ambientColor = Color.Black.copy(alpha = 0.12f), spotColor = Color.Black.copy(alpha = 0.12f))
                     .background(brand.surface.copy(alpha = 0.94f), RoundedCornerShape(14.dp))
                     .padding(horizontal = 14.dp, vertical = 12.dp),
@@ -890,13 +858,13 @@ private fun AddPhotoButton(onClick: () -> Unit) {
             .clip(CircleShape)
             .clickable(role = Role.Button, onClick = onClick)
             // The ripple stays inside the shape (Airbnb's line, 2026-11-10).
-            .background(brand.moss, CircleShape)
+            .background(brand.mossTint, CircleShape)
             .semantics { contentDescription = label }
             .padding(horizontal = 14.dp),
     ) {
         // Label("Add a photo", systemImage: "camera.fill") at .subheadline.weight(.semibold): 15 pt.
-        Icon(Sym.PhotoCameraFillSemibold, null, tint = brand.onMoss, modifier = Modifier.size(20.dp))
-        Text(stringResource(R.string.add_a_photo), fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = brand.onMoss)
+        Icon(Sym.PhotoCameraFillSemibold, null, tint = brand.moss, modifier = Modifier.size(20.dp))
+        Text(stringResource(R.string.add_a_photo), fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = brand.moss)
     }
 }
 
@@ -919,11 +887,11 @@ private fun AddPhotoPill(enabled: Boolean, onClick: () -> Unit) {
         Row(
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(6.dp),
-            modifier = Modifier.height(36.dp).background(brand.mossTint, CircleShape).padding(horizontal = 14.dp),
+            modifier = Modifier.height(36.dp).shadow(3.dp, CircleShape, ambientColor = Color.Black.copy(alpha = 0.2f), spotColor = Color.Black.copy(alpha = 0.2f)).background(brand.surface, CircleShape).padding(horizontal = 12.dp),
         ) {
             // camera at 14 semibold (addPhotoRow).
             Icon(Sym.PhotoCameraSemibold, null, tint = brand.moss, modifier = Modifier.size(19.dp))
-            Text(stringResource(R.string.add_a_photo), fontSize = 14.sp, fontWeight = FontWeight.SemiBold, color = brand.moss)
+            Text(stringResource(R.string.add_a_photo), fontSize = 14.sp, fontWeight = FontWeight.SemiBold, color = brand.ink, maxLines = 1)
         }
     }
 }
@@ -937,7 +905,7 @@ private fun AddPhotoPill(enabled: Boolean, onClick: () -> Unit) {
  */
 @Composable
 @OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
-private fun TopButtons(glassState: dev.chrisbanes.haze.HazeState?, tree: Tree, onBack: () -> Unit, onShare: () -> Unit, onReport: (String) -> Unit, onSuggest: () -> Unit, onEditOwn: (() -> Unit)? = null) {
+private fun TopButtons(glassState: dev.chrisbanes.haze.HazeState?, tree: Tree, onBack: () -> Unit, onShare: () -> Unit, hearted: Boolean, onHeart: () -> Unit, onReport: (String) -> Unit, onSuggest: () -> Unit, onEditOwn: (() -> Unit)? = null) {
     val brand = Brand.colors
     val glass = brand.ground.copy(alpha = 0.92f)
     var menu by remember { mutableStateOf(false) }
@@ -977,14 +945,23 @@ private fun TopButtons(glassState: dev.chrisbanes.haze.HazeState?, tree: Tree, o
             ) {
                 Icon(Sym.ShareSemibold, null, tint = brand.moss, modifier = Modifier.size(22.dp))
             }
-            Spacer(Modifier.width(16.dp))
+            Spacer(Modifier.width(5.dp))
+            // The bookmark at the top too, beside Save in the bar (Hidde, 2026-12-16, AllTrails' pair).
+            val save = if (hearted) stringResource(R.string.saved_tap_remove, tree.shownName) else stringResource(R.string.save_tree, tree.shownName)
+            Box(
+                Modifier.size(44.dp, 44.dp).clickable(role = Role.Button, onClick = onHeart)
+                    .semantics { contentDescription = save; selected = hearted }.testTag("tree-save-top"),
+                contentAlignment = Alignment.Center,
+            ) {
+                Icon(if (hearted) Sym.BookmarkFillSemibold else Sym.BookmarkSemibold, null, tint = brand.moss, modifier = Modifier.size(22.dp))
+            }
             val report = stringResource(R.string.report_problem)
             Box {
                 Box(
                     Modifier.size(44.dp, 44.dp).clickable(role = Role.Button) { menu = true }.semantics { contentDescription = report },
                     contentAlignment = Alignment.Center,
                 ) {
-                    Icon(Sym.FeedbackSemibold, null, tint = brand.moss, modifier = Modifier.size(22.dp))
+                    Icon(Sym.MoreVert, null, tint = brand.moss, modifier = Modifier.size(22.dp))
                 }
                 DropdownMenu(expanded = menu, onDismissRequest = { menu = false }, containerColor = brand.surface) {
                     // SUGGEST AN EDIT, first (TreeDetail.swift ours-menu-suggest, Hidde 2026-11-30);
@@ -1065,42 +1042,41 @@ private fun Header(tree: Tree, votes: MyVotes, counts: VoteCounts, signedIn: Boo
             modifier = Modifier.semantics { heading() },
         )
         // summaryLine: "District, City" (the city the link) · the thumb.
-        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            val district = placeDistrict(tree.neighbourhood, tree.city)
-            val see = stringResource(R.string.see_every_tree_in, tree.city)
-            Row(Modifier.heightIn(min = 44.dp).weight(1f, fill = false), verticalAlignment = Alignment.CenterVertically) {
-                if (district != null) {
-                    Text(
-                        district,
-                        fontSize = 15.sp,
-                        color = brand.inkSoft,
-                        maxLines = 1,
-                        overflow = TextOverflow.Ellipsis,
-                        modifier = Modifier.weight(1f, fill = false),
-                    )
-                    // The comma outside the cut (walk 1 on build 8): a long district lost it
-                    // with its tail and ran into the city, "Ayutthaya Historic…Ayutthaya".
-                    Text(", ", fontSize = 15.sp, color = brand.inkSoft, maxLines = 1)
+        // CITY AND COUNTRY, both links (Hidde, 2026-12-16: the country "best interessant,
+        // denk ik beter dan wijk"); the district stands at the address. The thumb goes
+        // under them where the letters are large.
+        @OptIn(ExperimentalLayoutApi::class)
+        FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                PlaceLink(tree.city, Modifier.testTag("tree-city")) { actions.onGo(SearchHit.City(tree.citySlug, tree.city, tree.lat, tree.lng)) }
+                if (tree.country.isNotEmpty() && tree.country != tree.city) {
+                    Text(", ", fontSize = 15.sp, color = brand.ink, maxLines = 1)
+                    PlaceLink(tree.country, Modifier.testTag("tree-country")) { actions.onGo(SearchHit.Country(tree.country)) }
                 }
-                Text(
-                    tree.city,
-                    fontSize = 15.sp,
-                    color = brand.ink,
-                    textDecoration = TextDecoration.Underline,
-                    maxLines = 1,
-                    modifier = Modifier
-                        .heightIn(min = 44.dp)
-                        .clickable(role = Role.Button, interactionSource = remember { MutableInteractionSource() }, indication = androidx.compose.foundation.LocalIndication.current) {
-                            actions.onGo(SearchHit.City(tree.citySlug, tree.city, tree.lat, tree.lng))
-                        }
-                        .semantics { contentDescription = see }
-                        .wrapCentreVertically(),
-                )
             }
-            Text("·", fontSize = 15.sp, color = brand.inkSoft)
-            WorthItButton(tree, votes, counts, signedIn, account, actions)
+            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                Text("·", fontSize = 15.sp, color = brand.inkSoft)
+                WorthItButton(tree, votes, counts, signedIn, account, actions)
+            }
         }
     }
+}
+
+@Composable
+private fun PlaceLink(name: String, modifier: Modifier = Modifier, onClick: () -> Unit) {
+    val see = stringResource(R.string.see_every_tree_in, name)
+    Text(
+        name,
+        fontSize = 15.sp,
+        color = Brand.colors.ink,
+        textDecoration = TextDecoration.Underline,
+        maxLines = 1,
+        modifier = modifier
+            .heightIn(min = 44.dp)
+            .clickable(role = Role.Button, onClick = onClick)
+            .semantics { contentDescription = see }
+            .wrapCentreVertically(),
+    )
 }
 
 /** A text in a 44 point tall box, its line centred. */
@@ -1154,23 +1130,90 @@ private fun WorthItButton(tree: Tree, votes: MyVotes, counts: VoteCounts, signed
     }
 }
 
-/** factsBlock: the two columns, the location line, the ticket band, in one bordered card. */
+/**
+ * THE FACTS WITHOUT A BOX (2026-12-16, AllTrails' trail page; TreeDetail.swift `facts`):
+ * value over label, a hairline between, and no place at all for what we do not know.
+ */
 @Composable
-private fun FactsBlock(tree: Tree, actions: TreePageActions, onPlace: () -> Unit) {
-    val brand = Brand.colors
-    val shape = RoundedCornerShape(14.dp)
-    Column(
-        Modifier
-            .fillMaxWidth()
-            .clip(shape)
-            .background(brand.surface, shape)
-            .border(1.dp, brand.hairline, shape),
-    ) {
-        Columns(tree, actions)
-        if (tree.precision == Precision.APPROXIMATE) LocationLine(onPlace)
-        if (tree.paidEntry) TicketBand(tree)
+private fun FactsBlock(tree: Tree, actions: TreePageActions) {
+    val facts = buildList {
+        val lo = tree.ageMin
+        val hi = tree.ageMax
+        val number = if (lo != null && lo > 0) (if (hi != null && hi > lo) "$lo-$hi" else "$lo") else tree.ageFact
+        val words = tree.ageWords
+        if (number != null) add(number to stringResource(R.string.years_old))
+        else if (words != null) add(translated(words) to stringResource(R.string.age))
+        tree.girthCm?.let { add(stringResource(R.string.girth_value, metres(it)) to stringResource(R.string.girth)) }
+        tree.heightCm?.let { add(stringResource(R.string.girth_value, metres(it)) to stringResource(R.string.height)) }
+    }
+    Column(Modifier.fillMaxWidth()) {
+        if (facts.isNotEmpty()) FactsRow(facts)
+        SpeciesRow(tree, actions)
+        if (tree.paidEntry) Box(Modifier.padding(top = 12.dp)) { TicketBand(tree) }
     }
 }
+
+/** Beside each other with hairlines where they fit, else under each other (ViewThatFits). */
+@Composable
+private fun FactsRow(facts: List<Pair<String, String>>) {
+    androidx.compose.ui.layout.SubcomposeLayout(Modifier.fillMaxWidth().padding(top = 4.dp, bottom = 16.dp).testTag("tree-facts")) { c ->
+        val row = subcompose("row") {
+            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(20.dp)) {
+                facts.forEachIndexed { i, f ->
+                    if (i > 0) Box(Modifier.width(1.dp).height(40.dp).background(Brand.colors.hairline))
+                    FactCell(f.first, f.second)
+                }
+            }
+        }.first()
+        val fits = row.maxIntrinsicWidth(androidx.compose.ui.unit.Constraints.Infinity) <= c.maxWidth
+        val shown = if (fits) row else subcompose("column") {
+            Column(verticalArrangement = Arrangement.spacedBy(12.dp)) { for (f in facts) FactCell(f.first, f.second) }
+        }.first()
+        val p = shown.measure(c.copy(minWidth = 0, minHeight = 0))
+        layout(c.maxWidth, p.height) { p.placeRelative(0, 0) }
+    }
+}
+
+@Composable
+private fun FactCell(value: String, label: String) {
+    Column(Modifier.semantics(mergeDescendants = true) {}, verticalArrangement = Arrangement.spacedBy(1.dp)) {
+        Text(value, fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 21.sp, lineHeight = 25.sp, color = Brand.colors.ink, maxLines = 1)
+        Text(label, fontSize = 13.sp, color = Brand.colors.inkSoft, maxLines = 1)
+    }
+}
+
+/** The species, a row between two hairlines, to every one of them. */
+@Composable
+private fun SpeciesRow(tree: Tree, actions: TreePageActions) {
+    val brand = Brand.colors
+    val label = stringResource(R.string.species_see_all, tree.shownCommonName)
+    val latin = tree.species.substringAfter('(', "").substringBefore(')').trim()
+    Hairline()
+    Row(
+        Modifier
+            .fillMaxWidth()
+            .heightIn(min = 44.dp)
+            .clickable(role = Role.Button) {
+                Measure.event("tree_next", mapOf("to" to "species"))
+                actions.onSpecies?.invoke(tree.commonName) ?: actions.onGo(SearchHit.Species(tree.commonName))
+            }
+            .semantics { contentDescription = label }
+            .testTag("tree-species-fact")
+            .padding(vertical = 12.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(12.dp),
+    ) {
+        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(1.dp)) {
+            Text(tree.shownCommonName, fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 18.sp, lineHeight = 22.sp, color = brand.ink)
+            if (latin.isNotEmpty()) Text(latin, fontSize = 15.sp, fontStyle = FontStyle.Italic, color = brand.inkSoft)
+        }
+        RowChevron()
+    }
+    Hairline()
+}
+
+@Composable
+private fun RowChevron() = Icon(Sym.ChevronRightSemibold, null, tint = Brand.colors.inkSoft.copy(alpha = 0.7f), modifier = Modifier.size(18.dp))
 
 @Composable
 internal fun Hairline() = Box(Modifier.fillMaxWidth().height(1.dp).background(Brand.colors.hairline))
@@ -1197,121 +1240,13 @@ internal fun FactValue(text: String, color: Color = Brand.colors.ink) {
     )
 }
 
-@Composable
-private fun Columns(tree: Tree, actions: TreePageActions) {
-    val brand = Brand.colors
-    val showsGirth = tree.girthCm != null
-    Column(Modifier.padding(top = 12.dp, bottom = 4.dp).padding(horizontal = 16.dp)) {
-        Row(Modifier.height(IntrinsicSize.Min)) {
-            // ageColumn: the bare number under "Years old", else the first clause under "Age".
-            val lo = tree.ageMin
-            val ageNumber = if (lo != null && lo > 0) {
-                val hi = tree.ageMax
-                if (hi != null && hi > lo) "$lo-$hi" else "$lo"
-            } else {
-                null
-            }
-            val shortAge = tree.age?.let { raw ->
-                val first = Tree.firstAgeClause(raw).ifEmpty { raw }
-                if (first.length > 24) stringResource(R.string.age_see_story) else translated(first)
-            } ?: stringResource(R.string.age_not_recorded)
-            FactColumn(
-                stringResource(if (ageNumber != null) R.string.years_old else R.string.age),
-                Modifier.weight(1f).padding(end = 16.dp),
-            ) { FactValue(ageNumber ?: shortAge) }
-            Box(Modifier.width(1.dp).height(44.dp).background(brand.hairline))
-            Box(Modifier.weight(1f).padding(start = 16.dp)) {
-                if (showsGirth) {
-                    FactColumn(stringResource(R.string.girth)) { FactValue(stringResource(R.string.girth_value, metres(tree.girthCm!!))) }
-                } else {
-                    SpeciesColumn(tree, actions)
-                }
-            }
-        }
-        if (showsGirth) {
-            Column(Modifier.fillMaxWidth().padding(top = 0.dp)) {
-                Hairline()
-                Box(Modifier.padding(top = 10.dp)) { SpeciesColumn(tree, actions) }
-            }
-        }
-    }
-}
-
-@Composable
-private fun SpeciesColumn(tree: Tree, actions: TreePageActions) {
-    val brand = Brand.colors
-    val label = stringResource(R.string.species_see_all, tree.shownCommonName)
-    Box(
-        Modifier
-            .fillMaxWidth()
-            .heightIn(min = 44.dp)
-            .clickable(role = Role.Button, interactionSource = remember { MutableInteractionSource() }, indication = androidx.compose.foundation.LocalIndication.current) {
-                actions.onSpecies?.invoke(tree.commonName) ?: actions.onGo(SearchHit.Species(tree.commonName))
-            }
-            .semantics { contentDescription = label },
-    ) {
-        FactColumn(stringResource(R.string.species)) {
-            // Common name only, and the chevron that says the species page is one tap away.
-            // HStack(spacing: 4) in Swift, but Material's chevron carries about 4 more
-            // side bearing than SF's: at 0 the visible gap is the iPhone's 8 (review row).
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                Text(
-                    tree.shownCommonName,
-                    fontFamily = BrandFace,
-                    fontWeight = FontWeight.Bold,
-                    fontSize = 19.sp,
-                    lineHeight = 23.sp,
-                    color = brand.moss,
-                    maxLines = 2,
-                    modifier = Modifier.weight(1f, fill = false),
-                )
-                Icon(Sym.ChevronRight, null, tint = brand.moss, modifier = Modifier.size(16.dp))
-            }
-        }
-    }
-}
-
-/** locationLine: only when the pin is approximate, and the ask is in it. */
-@Composable
-private fun LocationLine(onPlace: () -> Unit) {
-    val brand = Brand.colors
-    val label = stringResource(R.string.location_approx_label)
-    val lead = stringResource(R.string.location_approx_short)
-    val ask = stringResource(R.string.show_us_where)
-    // The hairline OVER the line's top, as the Swift's .overlay(alignment: .top):
-    // stacked above it, it pushed the line and the story 1 lower (android_spacing.py).
-    Box(Modifier.padding(bottom = 4.dp)) {
-        Box(
-            Modifier
-                .fillMaxWidth()
-                .heightIn(min = 44.dp)
-                .clickable(role = Role.Button, onClick = onPlace)
-                .semantics { contentDescription = label }
-                .padding(horizontal = 16.dp),
-            contentAlignment = Alignment.CenterStart,
-        ) {
-            Text(
-                buildAnnotatedString {
-                    withStyle(SpanStyle(fontWeight = FontWeight.SemiBold)) { append("$lead ") }
-                    withStyle(SpanStyle(color = brand.moss, textDecoration = TextDecoration.Underline)) { append(ask) }
-                },
-                fontSize = 13.sp,
-                lineHeight = 18.sp,
-                color = brand.ink,
-            )
-        }
-        Hairline()
-    }
-}
-
 /** ticketBand: the blue kept, standing on its own inside the block. */
 @Composable
 private fun TicketBand(tree: Tree) {
     val brand = Brand.colors
     Column {
-        Hairline()
         Row(
-            Modifier.fillMaxWidth().background(TicketBlue.copy(alpha = 0.10f)).padding(horizontal = 16.dp, vertical = 12.dp),
+            Modifier.fillMaxWidth().background(TicketBlue.copy(alpha = 0.10f), RoundedCornerShape(12.dp)).padding(horizontal = 16.dp, vertical = 12.dp),
             horizontalArrangement = Arrangement.spacedBy(10.dp),
         ) {
             Icon(Sym.ConfirmationNumberFill, null, tint = TicketBlue, modifier = Modifier.padding(top = 1.dp).size(16.dp))
@@ -1485,6 +1420,7 @@ private fun NotesSection(tree: Tree, account: Account, signedIn: Boolean, action
     val notes = remember(tree.id) { TreeNotes() }
     val scope = rememberCoroutineScope()
     var writing by remember { mutableStateOf(false) }
+    var allNotes by remember(tree.id) { mutableStateOf(false) }
     var text by remember { mutableStateOf("") }
     var saving by remember { mutableStateOf(false) }
     var failed by remember { mutableStateOf(false) }
@@ -1520,7 +1456,9 @@ private fun NotesSection(tree: Tree, account: Account, signedIn: Boolean, action
                 noteId = pub?.noteId, answer = pub?.answer, answerDate = pub?.answerDate,
             )
         }
-        for (n in here) {
+        // The first three, then "All n notes" (2026-12-16).
+        val first = if (notes.mine == null) 3 else 2
+        for (n in if (allNotes) here else here.take(first)) {
             NoteCard(
                 n.body, n.date, n.authorName ?: stringResource(R.string.notes_visitor), initial = n.authorName?.firstOrNull(), mine = false, avatar = n.authorAvatar,
                 noteId = n.noteId, answer = n.answer, answerDate = n.answerDate,
@@ -1533,21 +1471,28 @@ private fun NotesSection(tree: Tree, account: Account, signedIn: Boolean, action
                 },
             )
         }
-        if (here.isEmpty() && notes.mine == null) {
-            Column(
-                Modifier
-                    .fillMaxWidth()
-                    .background(brand.surfaceMuted, RoundedCornerShape(14.dp))
-                    .padding(horizontal = 16.dp)
-                    .padding(top = 20.dp, bottom = 16.dp),
-                verticalArrangement = Arrangement.spacedBy(4.dp),
+        if (!allNotes && here.size > first) {
+            Row(
+                Modifier.heightIn(min = 44.dp).clickable(role = Role.Button) { allNotes = true }.testTag("tree-notes-all"),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(5.dp),
             ) {
-                Icon(Sym.ChatBubble, null, tint = brand.inkSoft.copy(alpha = 0.45f), modifier = Modifier.padding(bottom = 6.dp).size(24.dp))
-                Text(stringResource(R.string.notes_none), fontSize = 16.sp, fontWeight = FontWeight.SemiBold, color = brand.ink)
-                Text(stringResource(R.string.notes_none_sub), fontSize = 14.sp, color = brand.inkSoft)
-                Box(Modifier.padding(top = 10.dp)) {
-                    NoteButton(onGrey = true, edit = false) { if (!signedIn) actions.onNeedsSignIn { open() } else open() }
-                }
+                Text(stringResource(R.string.notes_all, here.size + (if (notes.mine == null) 0 else 1)), fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = brand.ink)
+                RowChevron()
+            }
+        }
+        if (here.isEmpty() && notes.mine == null) {
+            // One row, the words and the button (2026-12-16); under each other where the letters are large.
+            val card = Modifier.fillMaxWidth().background(brand.surfaceMuted, RoundedCornerShape(14.dp)).padding(horizontal = 16.dp, vertical = 14.dp)
+            val button: @Composable () -> Unit = {
+                NoteButton(onGrey = true, edit = false) { if (!signedIn) actions.onNeedsSignIn { open() } else open() }
+            }
+            if (androidx.compose.ui.platform.LocalDensity.current.fontScale > 1.15f) Column(card, verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                Text(stringResource(R.string.notes_none_sub), fontSize = 15.sp, color = brand.ink)
+                button()
+            } else Row(card, verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                Text(stringResource(R.string.notes_none_sub), fontSize = 15.sp, color = brand.ink, modifier = Modifier.weight(1f))
+                button()
             }
         } else {
             Box(Modifier.padding(top = 2.dp)) {
@@ -1659,7 +1604,8 @@ private fun NoteCard(
     Column(
         Modifier
             .fillMaxWidth()
-            .background(if (mine) brand.mossTint else brand.surfaceMuted, RoundedCornerShape(14.dp))
+            .background(if (mine) brand.mossTint else brand.surface, RoundedCornerShape(14.dp))
+            .then(if (mine) Modifier else Modifier.border(1.dp, brand.hairline, RoundedCornerShape(14.dp)))
             .padding(horizontal = 14.dp, vertical = 12.dp),
         verticalArrangement = Arrangement.spacedBy(6.dp),
     ) {
@@ -1729,24 +1675,60 @@ private fun NoteButton(onGrey: Boolean, edit: Boolean, onClick: () -> Unit) {
 // MARK: - Getting there, something's wrong, discover more, credit
 
 @Composable
-private fun GettingThere(tree: Tree) {
+private fun GettingThere(tree: Tree, kmAway: Double?, onPlace: () -> Unit, lastRow: @Composable () -> Unit) {
     val brand = Brand.colors
-    val rows = listOfNotNull(
-        tree.howToRecognise.trim().ifEmpty { null }?.let { translated(tree.howToRecognise).trim() to Sym.Visibility },
-        tree.access.trim().takeIf { it.isNotEmpty() && !tree.paidEntry && !Tree.accessPlainFree(it) }?.let { translated(tree.access).trim() to Sym.DirectionsWalk },
-        tree.transport.trim().ifEmpty { null }?.let { translated(tree.transport).trim() to Sym.Tram },
-    )
-    if (rows.isEmpty()) return
-    Column(verticalArrangement = Arrangement.spacedBy(16.dp)) {
+    val words = TextStyle(fontSize = 15.sp, lineHeight = 20.sp, color = brand.ink)
+    val which = tree.howToRecognise.trim().ifEmpty { null }?.let { translated(tree.howToRecognise).trim() }
+    val access = tree.access.trim().takeIf { it.isNotEmpty() && !tree.paidEntry && !Tree.accessPlainFree(it) }?.let { translated(tree.access).trim() }
+    val transport = tree.transport.trim().ifEmpty { null }?.let { translated(tree.transport).trim() }
+    Column(Modifier.testTag("tree-getting-there"), verticalArrangement = Arrangement.spacedBy(16.dp)) {
         Text(stringResource(R.string.getting_there), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 18.sp, color = brand.ink, modifier = Modifier.semantics { heading() })
-        for ((text, icon) in rows) {
-            Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                Box(Modifier.width(22.dp).padding(top = 1.dp), contentAlignment = Alignment.TopCenter) {
-                    Icon(icon, null, tint = brand.moss, modifier = Modifier.size(17.dp))
-                }
-                ExpandableText(text, lines = 2, style = TextStyle(fontSize = 15.sp, lineHeight = 20.sp, color = brand.ink))
+        // The address, then the district and how far it is. The distance left the route
+        // button (Hidde, 2026-12-16) and says nothing past a day's travel.
+        val street = tree.address.orEmpty().trim()
+        val district = placeDistrict(tree.neighbourhood, tree.city).orEmpty()
+        val away = kmAway?.takeIf { it <= 100 }?.let { stringResource(R.string.far_away, farLabel(it)) }.orEmpty()
+        val second = listOf(if (street.isEmpty() || district in street) "" else district, away).filter { it.isNotEmpty() }.joinToString(" · ")
+        InfoRow(Sym.LocationOnSemibold) {
+            Column(verticalArrangement = Arrangement.spacedBy(1.dp)) {
+                Text(street.ifEmpty { district.ifEmpty { tree.city } }, style = words)
+                if (second.isNotEmpty()) Text(second, fontSize = 13.sp, color = brand.inkSoft)
             }
         }
+        if (tree.precision == Precision.APPROXIMATE) {
+            val label = stringResource(R.string.location_approx_label)
+            val lead = stringResource(R.string.location_approx_short)
+            val ask = stringResource(R.string.show_us_where)
+            Box(
+                Modifier.pull(11.dp, 11.dp).fillMaxWidth().heightIn(min = 44.dp).clickable(role = Role.Button, onClick = onPlace).semantics { contentDescription = label }.testTag("tree-location-line"),
+                contentAlignment = Alignment.CenterStart,
+            ) {
+                InfoRow(Sym.LocationOffSemibold) {
+                    Text(
+                        buildAnnotatedString {
+                            append("$lead ")
+                            withStyle(SpanStyle(color = brand.moss, textDecoration = TextDecoration.Underline)) { append(ask) }
+                        },
+                        style = words,
+                    )
+                }
+            }
+        }
+        which?.let { InfoRow(Sym.VisibilitySemibold) { ExpandableText(it, lines = 6, style = words) } }
+        access?.let { InfoRow(Sym.DirectionsWalkSemibold) { ExpandableText(it, lines = 2, style = words) } }
+        transport?.let { InfoRow(Sym.Tram) { ExpandableText(it, lines = 2, style = words) } }
+        lastRow()
+    }
+}
+
+/** A row under Getting there: the glyph in a fixed column, the words at reading size. */
+@Composable
+private fun InfoRow(icon: ImageVector, content: @Composable () -> Unit) {
+    Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+        Box(Modifier.width(22.dp).padding(top = 1.dp), contentAlignment = Alignment.TopCenter) {
+            Icon(icon, null, tint = Brand.colors.moss, modifier = Modifier.size(18.dp))
+        }
+        content()
     }
 }
 
@@ -1773,18 +1755,18 @@ private fun WorthItView(tree: Tree, account: Account, signedIn: Boolean, votes: 
         Submission.feedback(tree.city, Submission.treeField(tree.id, tree.name), "$verdict: $reason", account.fresh()?.accessToken)
     }
     Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-        Text(
-            stringResource(R.string.something_wrong),
-            fontSize = 13.sp,
-            fontWeight = FontWeight.SemiBold,
-            color = brand.inkSoft,
-            textDecoration = TextDecoration.Underline,
-            modifier = Modifier
-                .pull(13.dp, 13.dp)
-                .heightIn(min = 44.dp)
-                .clickable(role = Role.Button, interactionSource = remember { MutableInteractionSource() }, indication = androidx.compose.foundation.LocalIndication.current) { open = !open }
-                .wrapCentreVertically(),
-        )
+        Column {
+            Hairline()
+            Row(
+                Modifier.fillMaxWidth().heightIn(min = 50.dp).clickable(role = Role.Button) { open = !open }.testTag("tree-something-wrong"),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(12.dp),
+            ) {
+                Box(Modifier.width(22.dp), contentAlignment = Alignment.Center) { Icon(Sym.FlagSemibold, null, tint = brand.moss, modifier = Modifier.size(18.dp)) }
+                // No chevron: Android's lists end their rows without one (data/android-parity.json).
+                Text(stringResource(R.string.something_wrong), fontSize = 15.sp, color = brand.ink, modifier = Modifier.weight(1f))
+            }
+        }
         if (open) {
             Text(stringResource(R.string.whats_wrong), fontSize = 13.sp, fontWeight = FontWeight.SemiBold, color = brand.ink)
             FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
@@ -1871,38 +1853,76 @@ private fun SmallBordered(label: String, enabled: Boolean = true, onClick: () ->
     }
 }
 
-/** discoverMore: the city and the country, as wrapping chips. */
-@OptIn(ExperimentalLayoutApi::class)
+/**
+ * WHERE TO GO NEXT (2026-12-16; TreeDetail.swift whereNext): the four nearest trees of
+ * this place as cards, then its two lists as rows. The Discover more chips became these.
+ */
 @Composable
-private fun DiscoverMore(tree: Tree, actions: TreePageActions) {
+private fun WhereNext(tree: Tree, actions: TreePageActions) {
     val brand = Brand.colors
-    Column(Modifier.padding(top = 4.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-        Text(stringResource(R.string.discover_more), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 18.sp, color = brand.ink, modifier = Modifier.semantics { heading() })
-        FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-            DiscoverChip(tree.city, Sym.LocationCity) { actions.onGo(SearchHit.City(tree.citySlug, tree.city, tree.lat, tree.lng)) }
-            if (tree.country.isNotEmpty()) {
-                DiscoverChip(tree.country, Sym.Public) { actions.onGo(SearchHit.Country(tree.country)) }
+    val cat = actions.catalogue ?: return
+    val near = remember(tree.id, cat) {
+        cat.trees(tree.citySlug).filter { it.id != tree.id }
+            .map { it to Geo.km(tree.lat, tree.lng, it.lat, it.lng) }.sortedBy { it.second }.take(4)
+    }
+    val country = tree.country.isNotEmpty() && tree.country != tree.city && cat.byCountry[tree.country].orEmpty().any { it.id != tree.id }
+    if (near.isEmpty() && !country) return
+    fun next(to: String) = Measure.event("tree_next", mapOf("to" to to))
+    Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
+        if (near.isNotEmpty()) {
+            Text(stringResource(R.string.nearby_trees), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 18.sp, color = brand.ink, modifier = Modifier.semantics { heading() })
+            Row(
+                Modifier.bleed(20.dp).horizontalScroll(rememberScrollState()).padding(horizontal = 20.dp),
+                horizontalArrangement = Arrangement.spacedBy(12.dp),
+            ) {
+                for ((t, km) in near) NearCard(t, km) { next("nearby"); actions.onOpenTree?.invoke(t) ?: actions.onGo(SearchHit.OneTree(t)) }
+            }
+        }
+        Column {
+            Hairline()
+            if (near.isNotEmpty()) NextRow(stringResource(R.string.trees_in, tree.city), "tree-next-city") {
+                next("city"); actions.onGo(SearchHit.City(tree.citySlug, tree.city, tree.lat, tree.lng))
+            }
+            if (country) NextRow(stringResource(R.string.trees_in, tree.country), "tree-next-country") {
+                next("country"); actions.onGo(SearchHit.Country(tree.country))
             }
         }
     }
 }
 
+/** Past the page's margins, to the edges of the screen. */
+private fun Modifier.bleed(side: Dp): Modifier = layout { m, c ->
+    val extra = side.roundToPx() * 2
+    val p = m.measure(c.copy(minWidth = c.minWidth + extra, maxWidth = c.maxWidth + extra))
+    layout(p.width - extra, p.height) { p.place(-extra / 2, 0) }
+}
+
 @Composable
-private fun DiscoverChip(title: String, icon: ImageVector, onClick: () -> Unit) {
-    val brand = Brand.colors
+private fun NextRow(title: String, tag: String, onClick: () -> Unit) {
     Row(
+        Modifier.fillMaxWidth().heightIn(min = 50.dp).clickable(role = Role.Button, onClick = onClick).testTag(tag),
         verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.spacedBy(6.dp),
-        modifier = Modifier
-            .heightIn(min = 44.dp)
-            .clip(CircleShape)
-            .clickable(role = Role.Button, onClick = onClick)
-            // The ripple stays inside the shape (Airbnb's line, 2026-11-10).
-            .background(brand.moss.copy(alpha = 0.10f), CircleShape)
-            .padding(horizontal = 14.dp, vertical = 8.dp),
+        horizontalArrangement = Arrangement.spacedBy(12.dp),
     ) {
-        Icon(icon, null, tint = brand.ink, modifier = Modifier.size(14.dp))
-        Text(title, fontSize = 15.sp, fontWeight = FontWeight.Medium, color = brand.ink, maxLines = 2)
+        Text(title, fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = Brand.colors.ink, modifier = Modifier.weight(1f))
+    }
+    Hairline()
+}
+
+@Composable
+private fun NearCard(t: Tree, km: Double, onClick: () -> Unit) {
+    val brand = Brand.colors
+    Column(Modifier.width(156.dp).clickable(role = Role.Button, onClick = onClick).testTag("tree-nearby-card"), verticalArrangement = Arrangement.spacedBy(3.dp)) {
+        Box(
+            Modifier.padding(bottom = 4.dp).fillMaxWidth().height(112.dp).clip(RoundedCornerShape(12.dp)).background(brand.surfaceMuted),
+            contentAlignment = Alignment.Center,
+        ) {
+            val photo = t.photo
+            if (photo != null) RemoteImage(photo.card, null, Modifier.fillMaxSize(), fallback = { Box(Modifier.fillMaxSize().background(brand.surfaceMuted)) })
+            else SpeciesMark(t.species, brand.inkSoft.copy(alpha = 0.35f), Modifier.size(40.dp))
+        }
+        Text(t.shownName, fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 15.sp, lineHeight = 19.sp, color = brand.ink, maxLines = 2, overflow = TextOverflow.Ellipsis)
+        Text(listOf(t.shownCommonName, farLabel(km)).filter { it.isNotEmpty() }.joinToString(" · "), fontSize = 13.sp, lineHeight = 17.sp, color = brand.inkSoft, maxLines = 2, overflow = TextOverflow.Ellipsis)
     }
 }
 
@@ -1925,26 +1945,6 @@ private fun CreditLine(tree: Tree, shotAt: Int) {
 }
 
 // MARK: - The bar
-
-/** barCircle: 52, the surface, a hairline; the moss tint when it is on. */
-@Composable
-private fun BarCircle(icon: ImageVector, label: String, on: Boolean = false, tint: Color = Brand.colors.moss, tag: String = "", saved: Boolean? = null, onClick: () -> Unit) {
-    val brand = Brand.colors
-    Box(
-        Modifier
-            .testTag(tag)
-            // Saved or not, as a screen reader hears it (and the round trip reads it).
-            .then(if (saved != null) Modifier.semantics { selected = saved } else Modifier)
-            .size(52.dp)
-            .background(if (on) brand.moss.copy(alpha = 0.12f) else brand.surface, CircleShape)
-            .border(1.dp, if (on) brand.moss else brand.hairline, CircleShape)
-            .clickable(role = Role.Button, onClick = onClick)
-            .semantics { contentDescription = label },
-        contentAlignment = Alignment.Center,
-    ) {
-        Icon(icon, null, tint = tint, modifier = Modifier.size(26.dp)) // .title3, 20 point
-    }
-}
 
 /** BrandButtonStyle: the primary capsule, 48 high, as wide as the bar allows. */
 @Composable
@@ -1978,11 +1978,16 @@ internal fun BigButton(label: String, icon: ImageVector, modifier: Modifier = Mo
     }
 }
 
+/**
+ * THE THREE BUTTONS WITH WORDS (Hidde, 2026-12-16; AllTrails' bar): Save first and green,
+ * Take me there, Collect. At the tree itself Collect comes first and green. Saved and
+ * collected are light green, and once collected nothing here is loud any more. White
+ * capsules, as the iPhone before iOS 26: the glass is Apple's (data/android-parity.json).
+ */
 @Composable
 private fun ActionBar(
     tree: Tree,
     standingHere: Boolean,
-    kmAway: Double?,
     collected: Boolean,
     hearted: Boolean,
     onDirections: () -> Unit,
@@ -1990,40 +1995,86 @@ private fun ActionBar(
     onHeart: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
-    val brand = Brand.colors
-    Column(modifier.fillMaxWidth().background(brand.ground)) {
-        Box(Modifier.fillMaxWidth().height(0.5.dp).background(brand.hairline))
-        Row(
-            Modifier.fillMaxWidth().padding(horizontal = 20.dp).padding(top = 10.dp, bottom = 8.dp).navigationBarsPadding(),
-            horizontalArrangement = Arrangement.spacedBy(10.dp),
-            verticalAlignment = Alignment.CenterVertically,
-        ) {
-            val collectLabel = stringResource(if (collected) R.string.seen_it_done else R.string.seen_it)
-            val collectIcon = if (collected) Sym.VerifiedFill else Sym.PhotoCameraSemibold
-            val take = stringResource(R.string.take_me_there)
-            if (standingHere) {
-                BigButton(collectLabel, collectIcon, Modifier.weight(1f).testTag("tree-collect"), onClick = onCollect)
-                BarCircle(Sym.TurnUpRight, take, onClick = onDirections)
-            } else {
-                BigButton(
-                    if (kmAway != null) stringResource(R.string.take_me_there_far, farLabel(kmAway)) else take,
-                    Sym.TurnUpRightSemibold,
-                    Modifier.weight(1f),
-                    fallback = take,
-                    onClick = onDirections,
-                )
-                BarCircle(collectIcon, collectLabel, on = collected, tag = "tree-collect", onClick = onCollect)
+    val ground = Brand.colors.ground
+    val collectFirst = standingHere && !collected
+    val save = stringResource(if (hearted) R.string.saved_tap_remove else R.string.save_tree, tree.shownName)
+    val collectLabel = stringResource(if (collected) R.string.seen_it_done else R.string.seen_it)
+    val savePill: @Composable () -> Unit = {
+        BarPill(
+            if (hearted) Sym.BookmarkFillSemibold else Sym.BookmarkSemibold,
+            stringResource(if (hearted) R.string.tree_saved else R.string.tree_save_word),
+            if (hearted) PillTone.DONE else if (!collectFirst && !collected) PillTone.LOUD else PillTone.PLAIN,
+            Modifier.testTag("tree-save").semantics { contentDescription = save; selected = hearted }, onHeart,
+        )
+    }
+    val collectPill: @Composable () -> Unit = {
+        BarPill(
+            if (collected) Sym.VerifiedFillSemibold else Sym.PhotoCameraSemibold,
+            stringResource(if (collected) R.string.seen_it_done else R.string.bar_collect),
+            if (collected) PillTone.DONE else if (collectFirst) PillTone.LOUD else PillTone.PLAIN,
+            Modifier.testTag("tree-collect").semantics { contentDescription = collectLabel }, onCollect,
+        )
+    }
+    BoxWithConstraints(
+        // The page fades out behind the buttons, so no half line of text stands between them.
+        modifier.fillMaxWidth().background(
+            androidx.compose.ui.graphics.Brush.verticalGradient(0f to ground.copy(alpha = 0f), 0.45f to ground.copy(alpha = 0.86f), 1f to ground),
+        ).navigationBarsPadding(),
+    ) {
+        val room = maxWidth
+        Box(Modifier.horizontalScroll(rememberScrollState())) {
+            PillRow(room, Modifier.padding(top = 14.dp, bottom = 6.dp)) {
+                if (collectFirst) collectPill()
+                savePill()
+                BarPill(Sym.TurnUpRightSemibold, stringResource(R.string.bar_directions), PillTone.PLAIN, Modifier.testTag("tree-take-me-there"), onDirections)
+                if (!collectFirst) collectPill()
             }
-            // SaveHeart, inBar.
-            val save = if (hearted) stringResource(R.string.saved_tap_remove, tree.shownName) else stringResource(R.string.save_tree, tree.shownName)
-            BarCircle(
-                if (hearted) Sym.BookmarkFill else Sym.Bookmark,
-                save,
-                tint = if (hearted) brand.moss else brand.inkSoft,
-                tag = "tree-save",
-                saved = hearted,
-                onClick = onHeart,
-            )
+        }
+    }
+}
+
+private enum class PillTone { PLAIN, LOUD, DONE }
+
+/** SaveHeart.swift BarPill: a glyph and its word in a capsule; [PillRow] gives it its width. */
+@Composable
+private fun BarPill(icon: ImageVector, words: String, tone: PillTone, modifier: Modifier, onClick: () -> Unit) {
+    val brand = Brand.colors
+    val ground = when (tone) { PillTone.LOUD -> brand.moss; PillTone.DONE -> brand.mossTint; PillTone.PLAIN -> brand.surface }
+    Row(
+        modifier
+            .heightIn(min = 50.dp)
+            .shadow(5.dp, CircleShape, ambientColor = Color.Black.copy(alpha = 0.28f), spotColor = Color.Black.copy(alpha = 0.28f))
+            .clip(CircleShape)
+            .background(ground, CircleShape)
+            .clickable(role = Role.Button, onClick = onClick),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterHorizontally),
+    ) {
+        Icon(icon, null, tint = if (tone == PillTone.LOUD) brand.onMoss else brand.moss, modifier = Modifier.size(21.dp))
+        Text(
+            words, fontSize = 15.sp, fontWeight = FontWeight.SemiBold, maxLines = 1, softWrap = false,
+            color = when (tone) { PillTone.LOUD -> brand.onMoss; PillTone.DONE -> brand.moss; PillTone.PLAIN -> brand.ink },
+        )
+    }
+}
+
+/** The bar's three steps (TreeDetail.swift floatingBar): roomy, closer together, then it slides. */
+@Composable
+private fun PillRow(room: Dp, modifier: Modifier = Modifier, content: @Composable () -> Unit) {
+    androidx.compose.ui.layout.Layout(content, modifier) { pills, _ ->
+        val words = pills.map { it.maxIntrinsicWidth(androidx.compose.ui.unit.Constraints.Infinity) }
+        fun width(pad: Dp, gap: Dp, edge: Dp) = words.sum() + pills.size * 2 * pad.roundToPx() + (pills.size - 1) * gap.roundToPx() + 2 * edge.roundToPx()
+        val all = room.roundToPx()
+        val tight = width(14.dp, 8.dp, 16.dp) > all && width(9.dp, 6.dp, 12.dp) <= all
+        val pad = (if (tight) 9.dp else 14.dp).roundToPx()
+        val gap = (if (tight) 6.dp else 8.dp).roundToPx()
+        val edge = (if (tight) 12.dp else 16.dp).roundToPx()
+        val over = (all - width(if (tight) 9.dp else 14.dp, if (tight) 6.dp else 8.dp, if (tight) 12.dp else 16.dp)).coerceAtLeast(0) / pills.size
+        val placed = pills.mapIndexed { i, m -> m.measure(androidx.compose.ui.unit.Constraints.fixedWidth(words[i] + 2 * pad + over)) }
+        val h = placed.maxOf { it.height }
+        layout(placed.sumOf { it.width } + (placed.size - 1) * gap + 2 * edge, h) {
+            var x = edge
+            for (p in placed) { p.placeRelative(x, 0); x += p.width + gap }
         }
     }
 }

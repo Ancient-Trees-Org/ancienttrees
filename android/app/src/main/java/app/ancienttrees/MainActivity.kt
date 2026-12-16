@@ -1018,6 +1018,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                 onShare = { share(context, tree, "tree", "${tree.name}, ${tree.city}.") },
                 onSharePhoto = { share(context, tree, "photo", "${tree.name}, ${tree.city}.") },
                 onGo = { hit -> goOnMap(hit) },
+                onOpenTree = { openTree(it) },
                 onNeedsSignIn = { then ->
                     pendingAfterSignIn = then
                     asking = true

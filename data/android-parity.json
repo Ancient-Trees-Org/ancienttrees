@@ -260,8 +260,12 @@
   },
   "tree": {
     "status": "parity",
-    "differences": [],
+    "differences": [
+      "The three buttons at the foot (Save, Take me there, Collect) are white capsules with a soft shadow, the loud one green, where the iPhone from iOS 26 draws Apple's glass: Liquid Glass is Apple's own material, and an iPhone before iOS 26 draws the same white capsules (SaveHeart.swift BarPill). Source: developer.apple.com/documentation/technologyoverviews/liquid-glass; Hidde, 2026-12-16, asked for the glass on the iPhone and agreed it is not logical on Android.",
+      "Something's wrong and the Trees in rows end without a chevron (Android's lists, _android_forced); the species row and All notes keep theirs."
+    ],
     "notes": [
+      "2026-12-16: the page in the iPhone's new order (facts without a box, species row, story, seasons, notes, Getting there with the address and Something's wrong, Nearby trees, Trees in city and country).",
       "tree_opened goes to the iPhone's PostHog project with the same tree and near properties (account/Measure.kt, from MainActivity when a tree or a tree of your own opens), as every other Measure.swift event does.",
       "Remove from collected sits in the collect sheet under the two photo buttons, at once with Undo (the tick back on its first day), with the collected date line, as TreeDetail.uncollectWithUndo (-collectsheet opens it).",
       "The review prompt after three trees is Google Play's In-App Review (review-ask, ReviewAsk.kt): it agrees with review-ask's parity.",

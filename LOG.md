@@ -1,6 +1,13 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-16 session: the new tree page, website first, iPhone and Android in the next version
+
+- **Changed on the website** (Hidde, "Ja, bouw de website"): the tree page opens with the photograph, then the name with city and country, then age, girth and height as plain facts, the species as a row, the story. Three buttons with words stay in view (Save, Take me there, Collect). Getting there carries the address, how to recognise the tree and Something's wrong; under it four nearby trees and the lists of the city and the country. On a large screen a tall photograph stands beside the facts, a wide one above them. Eight languages. What we do not know gets no box.
+- **Built for the next app version, not uploaded**: the same page on the iPhone, its three buttons in Apple's glass from iOS 26, and on Android with white buttons (data/android-parity.json). The feed now sends the height, the address and the age as the page writes it (app-feed.ts), which app versions before this one ignore.
+- The photographer's name and the heart on a photograph moved from the page into the photo viewer on both phones. `tree_next` counts which way people go on from a tree (species, nearby, city, country).
+- Blueprint v1.28, DECISIONS.md and CONVENTIONS.md "The tree page: facts first, three buttons with words".
+
 ## 2026-12-16 session: the Ashcombe Sweet Chestnut's pin back from the lawn chestnut
 
 - **Changed**: after its photograph was put right, the pin catch-up moved lon_048 60 m to the GPS fix of the chestnut on the lawn (now lon_092), because that photograph had first been sent for lon_048. The pin is back on the OSM node, marked approximate. `catch_up_pins()` now skips a photograph that was published as another tree; scripts/test_replaced_lead.py covers it.

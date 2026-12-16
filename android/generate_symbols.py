@@ -114,6 +114,9 @@ GLYPHS = {
     "NearMeFill": ("near_me", True, 400, False),  # location.fill
     "NearMeDisabled": ("near_me_disabled", False, 400, False),  # location.slash
     "LocationOff": ("location_off", False, 400, False),  # mappin.slash
+    "LocationOnSemibold": ("location_on", False, 600, False),  # mappin.and.ellipse
+    "FlagSemibold": ("flag", False, 600, False),  # flag
+    "VisibilitySemibold": ("visibility", False, 600, False),  # eye
     "Info": ("info", False, 400, False),  # info.circle
     "Help": ("help", False, 400, False),  # questionmark.circle
     "HelpFill": ("help", True, 400, False),  # questionmark.circle.fill

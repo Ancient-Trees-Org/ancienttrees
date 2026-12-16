@@ -169,6 +169,15 @@
     <string name="age_see_story">lees het verhaal</string>
     <string name="species">Soort</string>
     <string name="species_see_all">%1$s, bekijk ze allemaal</string>
+    <string name="height">Hoogte</string>
+    <string name="tree_saved">Opgeslagen</string>
+    <string name="tree_save_word">Opslaan</string>
+    <string name="nearby_trees">Bomen in de buurt</string>
+    <string name="trees_in">Bomen in %1$s</string>
+    <string name="notes_all">Alle %1$d notities</string>
+    <string name="bar_directions">Route</string>
+    <string name="bar_collect">Verzamelen</string>
+    <string name="far_away">op %1$s</string>
     <string name="girth">Omtrek</string>
     <string name="girth_value">%1$s m</string>
     <string name="location_approx_short">Locatie bij benadering.</string>
@@ -181,7 +190,6 @@
     <string name="notes_title">Van mensen die hier stonden</string>
     <string name="notes_your">Jouw notitie</string>
     <string name="notes_visitor">Een bezoeker</string>
-    <string name="notes_none">Nog geen notities</string>
     <string name="notes_none_sub">Ben je bij de boom geweest? Laat een notitie achter voor de volgende bezoeker.</string>
     <string name="note_write">Notitie schrijven</string>
     <string name="note_edit">Je notitie bewerken</string>
@@ -220,8 +228,6 @@
     <string name="ask_else_hint">Wat we fout hebben, of wat we missen</string>
     <string name="send">Versturen</string>
     <string name="sending">Bezig met versturen</string>
-    <string name="discover_more">Meer ontdekken</string>
-    <string name="take_me_there_far">Breng me erheen · %1$s</string>
     <string name="collect_title">%1$s verzamelen</string>
     <string name="share_tree">Deze boom delen</string>
     <string name="report_problem">Een probleem melden</string>

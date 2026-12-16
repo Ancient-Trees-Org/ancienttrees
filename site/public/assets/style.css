@@ -4555,7 +4555,14 @@ main.content-page.tree-page { display: grid; grid-template-columns: minmax(0, 1f
 /* The name, then where it is and the thumb. */
 .tree-page .td-head h1 { overflow-wrap: anywhere; }
 .tree-page .tree-place-row { margin-top: 2px; }
-.tree-page .tree-place-row .tree-place-dot { margin: 0 2px 0 8px; }
+/* The dot belongs to the thumb and is clipped away at a line's start, so a long
+   place name never ends its line on a loose dot. */
+.tree-page .tree-place-row { margin-left: -20px; clip-path: inset(0 0 0 20px); }
+.tree-page .tree-place-row > .tree-place, .tree-page .tree-place-row > .worthit-inline { margin-left: 20px; }
+.tree-page .tree-place-row .tree-place-dot { display: none; }
+.tree-page .tree-place-row > .worthit-inline { position: relative; }
+.tree-page .tree-place-row > .worthit-inline::before { content: "\00b7"; position: absolute; left: -12px; top: 50%; transform: translateY(-50%); color: var(--ink-mid); }
+.tree-page .tree-place-row .worthit-inline .worthit-btn { padding-left: 0; }
 .tree-page .tree-place a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
 .tree-page .tree-place { color: var(--ink); }
 .tree-page .worthit-inline .worthit-btn { font-family: inherit; }
@@ -4662,6 +4669,13 @@ body:has(.tree-page) { padding-bottom: calc(70px + env(safe-area-inset-bottom));
   .td-bar > .td-act, .td-bar > .heart-btn { padding: 0 10px; }
 }
 @media (max-width: 899px) {
+  /* The credit line lies in the gap above the name, so a tree whose second
+     photograph needs one keeps the same space as every other. */
+  .tree-page .tree-photo.tree-hero { position: relative; margin-bottom: 0; }
+  .tree-page .tree-photo.tree-hero > figcaption { position: absolute; top: 100%; left: 16px; right: 16px; margin: 3px 0 0; text-align: right; line-height: 14px;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  /* The dots in the room between Add a photo and the little map. */
+  .tree-page .tree-photo.tree-hero .photo-dots { left: 62%; }
   .td-hero .td-nophoto .photo-stage { aspect-ratio: 6 / 5; }
 }
 

@@ -170,6 +170,15 @@
     <string name="age_see_story">see the story</string>
     <string name="species">Species</string>
     <string name="species_see_all">%1$s, see every one of them</string>
+    <string name="height">Height</string>
+    <string name="tree_saved">Saved</string>
+    <string name="tree_save_word">Save</string>
+    <string name="nearby_trees">Nearby trees</string>
+    <string name="trees_in">Trees in %1$s</string>
+    <string name="notes_all">All %1$d notes</string>
+    <string name="bar_directions">Take me there</string>
+    <string name="bar_collect">Collect</string>
+    <string name="far_away">%1$s away</string>
     <string name="girth">Girth</string>
     <string name="girth_value">%1$s m</string>
     <string name="location_approx_short">Approximate location.</string>
@@ -182,7 +191,6 @@
     <string name="notes_title">From people who stood here</string>
     <string name="notes_your">Your note</string>
     <string name="notes_visitor">A visitor</string>
-    <string name="notes_none">No notes yet</string>
     <string name="notes_none_sub">Did you visit the tree? Leave a note for the next visitor.</string>
     <string name="note_write">Write a note</string>
     <string name="note_edit">Edit your note</string>
@@ -221,8 +229,6 @@
     <string name="ask_else_hint">What we got wrong, or what we are missing</string>
     <string name="send">Send</string>
     <string name="sending">Sending</string>
-    <string name="discover_more">Discover more</string>
-    <string name="take_me_there_far">Take me there · %1$s</string>
     <string name="collect_title">Collect %1$s</string>
     <string name="share_tree">Share this tree</string>
     <string name="report_problem">Report a problem</string>

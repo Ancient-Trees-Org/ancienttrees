@@ -169,6 +169,15 @@
     <string name="age_see_story">siehe Geschichte</string>
     <string name="species">Art</string>
     <string name="species_see_all">%1$s, alle ansehen</string>
+    <string name="height">Höhe</string>
+    <string name="tree_saved">Gespeichert</string>
+    <string name="tree_save_word">Speichern</string>
+    <string name="nearby_trees">Bäume in der Nähe</string>
+    <string name="trees_in">Bäume in %1$s</string>
+    <string name="notes_all">Alle %1$d Notizen</string>
+    <string name="bar_directions">Route</string>
+    <string name="bar_collect">Sammeln</string>
+    <string name="far_away">%1$s entfernt</string>
     <string name="girth">Stammumfang</string>
     <string name="girth_value">%1$s m</string>
     <string name="location_approx_short">Ungefährer Standort.</string>
@@ -181,7 +190,6 @@
     <string name="notes_title">Von Leuten, die hier waren</string>
     <string name="notes_your">Deine Notiz</string>
     <string name="notes_visitor">Ein Besucher</string>
-    <string name="notes_none">Noch keine Notizen</string>
     <string name="notes_none_sub">Warst du beim Baum? Hinterlass eine Notiz für den nächsten Besucher.</string>
     <string name="note_write">Notiz schreiben</string>
     <string name="note_edit">Deine Notiz bearbeiten</string>
@@ -220,8 +228,6 @@
     <string name="ask_else_hint">Was bei uns falsch ist oder was uns fehlt</string>
     <string name="send">Senden</string>
     <string name="sending">Wird gesendet</string>
-    <string name="discover_more">Mehr entdecken</string>
-    <string name="take_me_there_far">Route planen · %1$s</string>
     <string name="collect_title">%1$s sammeln</string>
     <string name="share_tree">Diesen Baum teilen</string>
     <string name="report_problem">Ein Problem melden</string>

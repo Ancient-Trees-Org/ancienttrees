@@ -1105,10 +1105,6 @@ struct TreeDetail: View {
         }
     }
 
-    /// The way onward, in the reader's own widening circles: this city, the
-    /// park it stands in when it has one, its species, its country. Every one
-    /// of these is a page Explore already offers, so nothing new is invented
-    /// and nothing is a dead end.
     // WHERE TO GO NEXT (2026-12-16): the four nearest trees of this place as
     // cards, then its two lists as rows. The Discover more chips became these.
     @ViewBuilder private var whereNext: some View {
@@ -3464,13 +3460,13 @@ struct TreeDetail: View {
     private func collectPill(loud: Bool) -> some View {
         Button { openCollectChoice() } label: {
             BarPill(symbol: collected ? "checkmark.seal.fill" : "camera",
-                    words: collected ? String(localized: "Collected", comment: "button: this tree is collected")
+                    words: collected ? String(localized: "bar-collected", defaultValue: "Collected", comment: "button in the tree page's bar: this one tree is collected")
                                      : String(localized: "bar-collect", defaultValue: "Collect", comment: "button in the tree page's bar: collect this tree"),
                     tone: loud ? .loud : collected ? .done : .plain)
         }
         .buttonStyle(.plain)
         .accessibilityIdentifier("tree-add-photo-bar")
-        .accessibilityLabel(collected ? String(localized: "Collected", comment: "button: this tree is collected") : String(localized: "Collect this tree"))
+        .accessibilityLabel(collected ? String(localized: "bar-collected", defaultValue: "Collected", comment: "button in the tree page's bar: this one tree is collected") : String(localized: "Collect this tree"))
     }
 
     @ViewBuilder private var actionBar: some View {
