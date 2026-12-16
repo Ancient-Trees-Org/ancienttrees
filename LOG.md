@@ -1,6 +1,65 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-16 session: the Ashcombe Sweet Chestnut's pin back from the lawn chestnut
+
+- **Changed**: after its photograph was put right, the pin catch-up moved lon_048 60 m to the GPS fix of the chestnut on the lawn (now lon_092), because that photograph had first been sent for lon_048. The pin is back on the OSM node, marked approximate. `catch_up_pins()` now skips a photograph that was published as another tree; scripts/test_replaced_lead.py covers it.
+
+## 2026-12-16 night run, seventh attempt: nothing workable, rechecked
+
+- Pulled, no claims, 0 READY leads, own research paused. iOS runs 49838403840 and 49834934093 both have every job cancelled and no failing step, so it is a cancelled run, not an app fault. Web half of the Seasons tile bug is already fixed (15a832818, data-only in PhotoFigure); the iPhone `seasonTile` (`photoAt = at`, TreeDetail.swift) and Android halves need PhotoViewer to page only that season's shots, which needs a simulator and a test, so left open for a Mac session. 0 trees.
+
+## 2026-12-16 night run, sixth attempt: nothing to do, checked again
+
+- No claims, 0 READY leads, 470 "awaiting a writer" are stale research files (already published), reader backlog clean. Open BUG rows are the phone halves of the Seasons tile, a Dutch species search and the Perth count, all needing a simulator and a build. iOS scheduled run 49838403840 still failed with no failing step in its log. 0 trees.
+
+## 2026-12-16 night run, fifth attempt: nothing to do, checked
+
+- No claims, 0 READY leads, reader backlog clean. iOS scheduled run 49838403840: test and floor jobs cancelled at 15 minutes with no failing step (look passed); rerun not possible from here (workflow dispatch 403), left to night-qa. Own research paused, so nothing dispatched. 0 trees.
+
+## 2026-12-16 night run, fourth attempt: one enrichment pass, Utrecht beech measured
+
+- Rung 1 empty (reader_backlog clean). Rung 2: the iOS scheduled run failed with its test and floor jobs cancelled at 15 minutes (the look job passed); nothing to fix from a Linux runner, left to the Mac's night-qa. Web errors are single sightings below the red line. The open BUG rows are the Seasons tile on iPhone and Android (web half fixed 15:38 today) and two Android and iPhone rows waiting on builds, none testable here.
+- Enrichment, new-york+paris+london+utrecht (4 trees): utr_026 now carries the register's girth 400 cm and height 25 m (LRMB 1688712). par_078 location_site was refused by apply for lack of a source URL, lon_092 and nyc_015 stayed open (no register entry or girth for the Carshalton chestnut; Brooklyn Botanic Garden is a garden, not a small site). I first called `enrich.py --done` before any pass, saw that was wrong, reverted it, and ran the pass; the 5 unclosed gaps are now dead ends for 90 days.
+- 0 new trees; own research paused, shelf has no READY leads.
+
+## 2026-12-16 reader judge: a heart-leaved alder in Paris's 15th goes live
+
+- New on the map: paris/par_078, the heart-leaved alder of Square Saint-Lambert (planted 1933, 18 m, 225 cm), sent through the app. Settled by the city's remarkable-trees register (no. 111640, 36 m from the reader's hand-placed pin, same species and square) and the Paris Nature plaque in their second image, read into verify_notes. Pin on the register point, approximate. French overlay entry and seven app titles added; the Paris "58 more" counts are now 59 (English and French).
+- Both images are phone screenshots (letterbox bars, no camera data), so the tree is live without them (doubt_photo_live); the standard mail asking whether they took them goes at the next knock (row 2627). Their yes puts the photo up.
+- Nothing else waited: no copyright notices, reports, note checks, reader edits or open feedback; reader_backlog --unjudged empty at start and end.
+
+## 2026-12-16 night run, third attempt: shelf checked, still empty
+
+- No claims, 0 READY leads. Every pending verified file is either stale (already published), a duplicate under another id, or an id clash; the only unpublished entries are wexford wxf_001 (register-only street pollard lime, marginal) and nothing else. Own research stays paused, so nothing was dispatched.
+- Left for a session: stale research files can be deleted; the id-clash files (bristol, cardiff, croatia-central-dalmatia) need new ids before any merge.
+
+## 2026-12-16 night run, second attempt: nothing to ship
+
+- No claims standing, no READY leads, own research paused, so nothing to write or verify.
+- Deploy: 15:07 failure was an orphan lon_048 -1200 photo (the reader's lead, since swapped back); qa passes locally. The 15:38 push deploy was skipped and this run cannot dispatch one (403), so the next knock or session must run deploy.yml and confirm green.
+- Web error `maplibregl is not defined` (1 page) is new and unread; open BUG rows (web, app) remain.
+
+## 2026-12-16 night run, 15:30 window: Seasons tile opens only its own season (web)
+
+- Rung 2: the red deploy of 15:07 was the lon_048 photo swap, already mended by 40e5a4f1c (Commons lead back); later deploys were still building when I looked, none confirmed green.
+- Open bug "a Seasons tile opens the viewer on every photograph": fixed on the website (the tile hands its shot indexes to the viewer, which pages inside them and hides the "n of m" counter). Test scripts/test_season_viewer.py reads the sources; I did not render it in a browser. iPhone and Android still open on all photographs, so the escaped-bug row stays open.
+- My checkout was behind main and its two old local commits conflicted on data/reader-edits-seen.json; I branched `work` from origin/main instead (`git reset --hard` was refused).
+- Nothing else: own research is paused and there are no ready leads.
+
+## 2026-12-16 Android 16 once more: what build 15's phones told us
+
+- **A used sign-in link put the wall over a good session** (Android 15, PostHog: two phones for certain). A link can now only add a session; a refusal while somebody is in, or while the stored token is still being checked, changes nothing. UsedLinkWalk is red on the old code. The iPhone never raised the wall for it (it looks at the session), only its state was wrong; mended too.
+- **"We could not send that just now"**, why: the send-email hook refuses an address whose domain takes no mail, and both apps answered "try again in a minute", which no minute mends (asked live: 422 `undeliverable:`). They now say "That address can't receive mail.", as the website does. A second mail asked too soon threw Android back to the first step, away from the code field; it stays now. Which reason each of the four phones of build 15 had cannot be read any more (the app never kept it, and the Management API token in the env file is refused, 401); from 16 the event says `no_mail`, `too_soon`, `no_signal` or `could_not_send`.
+- **Tree titles per language were gone from the second start on** (Snapshot.kt dropped `titles`). SnapshotTest went red the day the bundled catalogue first carried them. ATS7.
+- **SignInFormWalk's hang explained**: the test tapped a send button that was out of sight while the keyboard rose. It waits until the button stands still in sight; eleven first starts of eleven.
+- **Not in 16**: the redesigned tree page. It is a design (drafts/design-2026-12-14-tree-page), built nowhere yet.
+
+## 2026-12-16 reader judge: the Carshalton Park lawn chestnut is a tree of its own
+
+- **New tree**: london/lon_092, The Lawn Chestnut of Carshalton Park. This is the reader's photograph that was split off lon_048 this afternoon: a massive, burred veteran sweet chestnut alone on the open lawn. The pin comes from the photo's own GPS (confirmed), about 60 m from the Ashcombe tree and 100 m from the hollow Great Tree with the door. It is named as neither of them. The story says only what the sources give: the park's group of veteran chestnuts (GiGL) and the two Great Trees close by. Titles are in seven languages, and the congratulation mail goes after the deploy (tell-readers.yml).
+- Every other queue was empty: no photographs, reports, note checks, reader edits, feedback or copyright notices. `reader_backlog.py --unjudged` was empty at the start and at the end.
+
 ## 2026-12-16 session: the Ashcombe Sweet Chestnut has its own photograph back, and the site updates again
 
 - **Changed**: lon_048 (London) shows the tree before the house again. The reader's photograph of a chestnut on the park lawn is another tree; it waits as a tree of its own for the reader judge. The page now says the tree stands on a road verge beside the park, and the pin is marked approximate: the Wikipedia point is on Ashcombe Road, the OSM node 27 m away inside the park. The house on The Park from report 1000206 is 240 m off and nothing else supports it yet.
@@ -160,7 +219,7 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 ## 2026-12-16 session: Norway from 8 to 27 trees (Hidde: "Ja, start de run")
 
 - **New, in the app**: 19 trees, 11 with a photograph. Oslo 7 to 10 (Abbot's Oak, Ullern Terrasse, Risbakken); 15 new places: Horten, Birkenes, Ullensvang, Kvinnherad, Bygland, Rælingen, Krødsherad, Larvik, Færder (2), Grimstad, Arendal, Sogndal, Frogn, Inderøy, Bergen. Source files `data/research/norway-*.json`, builder `scripts/build_norway_2026_12_16.py`.
-- **Web pages wait for the pace**: the 29 New Zealand pages went out 2026-12-15 16:34, so 19 more the same 24 hours is past the cap of 25. After 16:34 on 12-16, add the 19 ids to `data/app-first-released.json` and deploy.
+- **Web pages released 2026-12-16 after 16:34**, once the 24 hours after the 29 New Zealand pages had passed: all 23 Norwegian trees still without one (these 19, the three added later the same day, and osl_007).
 - **The register page, not Wikipedia, says who is dead**: the protected elm at Løve (Larvik) died by August 2025; only the factsheet text at faktaark.naturbase.no/?id=VV... says so. It needs a browser (5 seconds to load); the API has names and points only.
 - **Photos**: the famous ones (Brureika, Tordenskioldeika, Den gamle mester, Natvigeika) have only CC BY-SA 3.0 pictures, so they ship without.
 - **Left**: reasons per tree in `data/leads/_famous-norway.json` and `data/leads/oslo.json`. Nearest to ready: John Colletts plass oak (photo, needs one fact), Asbjørnsens eik in Gjerdrum (needs proof it lives).

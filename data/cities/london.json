@@ -2401,7 +2401,7 @@
       "curation_status": "flagged",
       "recognise": "An old sweet chestnut on a grass verge by the road, in front of houses, with a twisted, deeply grooved trunk and a long hollow near its foot.",
       "pin_source": "OSM natural=tree node 335884383 named 'Ashcombe Sweet Chestnut' (status 'Great Trees of London', start_date 'before 1700', source treesforcities.org), edited 2024-05-14",
-      "verify_notes": "One of the original 41 Great Trees of London (Trees for Cities list). OSM node tagged by a mapper from Trees for Cities: start_date 'before 1700'. GiGL Local Wildlife Site record for Carshalton Park: 'a collection of veteran sweet chestnut' of some significance within the borough. Wikipedia list gives the Ashcombe chestnut at 51.359978,-0.162281 (about 30 m from the OSM node) and a separate Great Tree 'Carshalton Park Sweet Chestnut' at 51.360458,-0.163164, about 60 m from it: Time Out 2010 says that one is around 400 years old and survived arson attempts, which is why a wooden door blocks the hollow. These are two neighbouring Great Trees; folded here as one visit, the second not separately pinned (OSM has no node for it). The door-in-the-hollow detail belongs to the Carshalton Park tree per Wikipedia; do not attribute it to the Ashcombe tree. No girth or height on any page. Alive: OSM edit May 2024 only; lifecheck NONE; flagged. Photo candidate: Wikipedia list files 'Ashcombe Sweet Chestnut (3).jpg' and 'Carshalton Sweet Chestnut (15).jpg'. Report 1000206 (2026-12-15, wrong location): a Google Maps link to 51.361897,-0.163832, at a house on The Park road, about 220 m north-west of our pin. Pin kept: the Trees for Cities OSM node (re-read 2026-12-15, unchanged) and the Wikipedia list agree within 30 m at the Ashcombe Road side the name points to; no photograph came with the report. Report 1000210 (2026-12-16): a reader at the park says the Commons lead ('Ashcombe Sweet Chestnut (3)', no geotag) shows a smaller tree on a road facing the park, and sent their own photograph (sighting ae2ea67f, GPS 51.36023,-0.16177, about 60 m east of the OSM node): a massive burred veteran chestnut in open parkland among the park's chestnut group. Side by side the two trunks do not match (Commons: a slimmer fluted trunk on a pavement verge before houses). Reader wins where we cannot tell: the Commons photo is held as possibly the wrong trunk, the reader's leads. Pin kept on the OSM and Wikipedia points, which agree within 30 m. CORRECTED 2026-12-16 (Hidde: the two photographs are clearly two trees, one in an open park, one before a house). The Commons lead is back. Wikimedia Commons holds nine photographs titled 'Ashcombe Sweet Chestnut' taken by one photographer within two minutes on 2023-06-17; the four looked at (1, 3, 6, 9) all show this roadside tree before houses. The Wikipedia list gives its site as 'Ashcombe Road, Carshalton' and the other Great Tree's as 'Carshalton Park'; its point lies 6 m from Ashcombe Road and outside the park polygon in OSM, while the OSM tree node lies inside the park. So the tree stands on a road beside the park and the pin is approximate (kept on the OSM node). Report 1000206's point, a house on The Park, is 240 m from Wikipedia's and nothing else supports it yet. The reader's photograph (sighting ae2ea67f) shows a third veteran chestnut out on the park lawn, matching neither Great Tree's Commons photographs; it is now a lead of its own.",
+      "verify_notes": "One of the original 41 Great Trees of London (Trees for Cities list). OSM node tagged by a mapper from Trees for Cities: start_date 'before 1700'. GiGL Local Wildlife Site record for Carshalton Park: 'a collection of veteran sweet chestnut' of some significance within the borough. Wikipedia list gives the Ashcombe chestnut at 51.359978,-0.162281 (about 30 m from the OSM node) and a separate Great Tree 'Carshalton Park Sweet Chestnut' at 51.360458,-0.163164, about 60 m from it: Time Out 2010 says that one is around 400 years old and survived arson attempts, which is why a wooden door blocks the hollow. These are two neighbouring Great Trees; folded here as one visit, the second not separately pinned (OSM has no node for it). The door-in-the-hollow detail belongs to the Carshalton Park tree per Wikipedia; do not attribute it to the Ashcombe tree. No girth or height on any page. Alive: OSM edit May 2024 only; lifecheck NONE; flagged. Photo candidate: Wikipedia list files 'Ashcombe Sweet Chestnut (3).jpg' and 'Carshalton Sweet Chestnut (15).jpg'. Report 1000206 (2026-12-15, wrong location): a Google Maps link to 51.361897,-0.163832, at a house on The Park road, about 220 m north-west of our pin. Pin kept: the Trees for Cities OSM node (re-read 2026-12-15, unchanged) and the Wikipedia list agree within 30 m at the Ashcombe Road side the name points to; no photograph came with the report. Report 1000210 (2026-12-16): a reader at the park says the Commons lead ('Ashcombe Sweet Chestnut (3)', no geotag) shows a smaller tree on a road facing the park, and sent their own photograph (sighting ae2ea67f, GPS 51.36023,-0.16177, about 60 m east of the OSM node): a massive burred veteran chestnut in open parkland among the park's chestnut group. Side by side the two trunks do not match (Commons: a slimmer fluted trunk on a pavement verge before houses). Reader wins where we cannot tell: the Commons photo is held as possibly the wrong trunk, the reader's leads. Pin kept on the OSM and Wikipedia points, which agree within 30 m. CORRECTED 2026-12-16 (Hidde: the two photographs are clearly two trees, one in an open park, one before a house). The Commons lead is back. Wikimedia Commons holds nine photographs titled 'Ashcombe Sweet Chestnut' taken by one photographer within two minutes on 2023-06-17; the four looked at (1, 3, 6, 9) all show this roadside tree before houses. The Wikipedia list gives its site as 'Ashcombe Road, Carshalton' and the other Great Tree's as 'Carshalton Park'; its point lies 6 m from Ashcombe Road and outside the park polygon in OSM, while the OSM tree node lies inside the park. So the tree stands on a road beside the park and the pin is approximate (kept on the OSM node). Report 1000206's point, a house on The Park, is 240 m from Wikipedia's and nothing else supports it yet. The reader's photograph (sighting ae2ea67f) shows a third veteran chestnut out on the park lawn, matching neither Great Tree's Commons photographs; it is now a lead of its own. The pin was moved to that other tree's GPS fix by the pin catch-up on 2026-12-16 and put back the same evening: the fix belongs to lon_092.",
       "photo": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Ashcombe_Sweet_Chestnut_%283%29.jpg",
         "license": "CC BY-SA 4.0",
@@ -2420,6 +2420,53 @@
         ],
         "kind": "fruit",
         "label": "October, when the spiny chestnut cases drop under the park's veteran chestnuts"
+      }
+    },
+    {
+      "id": "lon_092",
+      "name": "The Lawn Chestnut of Carshalton Park",
+      "species": "Sweet Chestnut (Castanea sativa)",
+      "location": {
+        "address": "Carshalton Park, The Park, Carshalton SM5",
+        "latitude": 51.3602333333333,
+        "longitude": -0.161772222222222,
+        "neighbourhood": "Carshalton"
+      },
+      "verified_sources": [
+        "https://www.gigl.org.uk/?p=59063 (GiGL, Carshalton Park Local Wildlife Site: a collection of veteran sweet chestnut of some significance within the borough)",
+        "https://en.wikipedia.org/wiki/Great_Trees_of_London (the Ashcombe Sweet Chestnut and the Carshalton Park Sweet Chestnut, the second hollow with a wooden door after arson attempts)"
+      ],
+      "access": "Free. Out on the open lawn of Carshalton Park, a public park.",
+      "location_precision": "confirmed",
+      "curation_status": "flagged",
+      "how_to_recognise": "Out on the open grass of Carshalton Park, away from the road: a short, massive sweet chestnut trunk knotted with burrs, its limbs spreading wide from about head height.",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "ae2ea67f-411f-4c9e-8ec4-39e83b7587d6",
+        "moved_m": 0,
+        "date": "2026-12-16",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "found_by_reader": {
+        "sighting_id": "ae2ea67f-411f-4c9e-8ec4-39e83b7587d6",
+        "date": "2026-12-16"
+      },
+      "verify_notes": "2026-12-16 reader judge: sent by a reader through the app as a photograph of lon_048 (the Ashcombe Sweet Chestnut); Hidde saw it is another trunk (open park lawn, where lon_048 stands before houses) and it was split off as a lead. Photograph viewed: the whole veteran sweet chestnut alone on the open park lawn, a short massive burred trunk opening into wide bare limbs, fallen leaves around it, other park trees behind, overcast daylight, colour. Its GPS lies about 60 m east of lon_048's OSM node and about 100 m east of Wikipedia's point for the Carshalton Park Sweet Chestnut (the hollow Great Tree with the door); no wooden door shows on the side photographed, and it is not named as either Great Tree. Published under the closed list for a reader's tree.",
+      "story": "Carshalton Park keeps a whole group of veteran sweet chestnuts, which London's wildlife records count as a collection of note in the borough. This one stands on its own out on the open lawn.\n\nTwo Great Trees of London grow within about a hundred metres of it. One is the Ashcombe Sweet Chestnut by the road at the park's edge; the other is a hollow chestnut in the park whose opening is closed with a wooden door after attempts to set it alight.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/lon_092-lawn-chestnut-of-carshalton-park.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1204,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_1bb29631319de5c527a3cbe0",
+        "sighting_id": "ae2ea67f-411f-4c9e-8ec4-39e83b7587d6",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-16, through the app); viewed and approved on 2026-12-16: the whole veteran sweet chestnut alone on the open park lawn, a short massive burred trunk opening into wide bare limbs, fallen leaves around it, other park trees behind, overcast daylight, colour. Not an open licence: ask before reuse elsewhere."
       }
     },
     {

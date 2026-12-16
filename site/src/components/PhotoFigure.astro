@@ -228,8 +228,18 @@ const sizesOf = (p: unknown) => (frame ? coverSizes(sizes, p, frame) : sizes);
     d.dataset.at = String(n);
   }
 
-  const step = (d: HTMLDialogElement, by: number) =>
+  // A Seasons tile opens the viewer on that season's photographs only
+  // (data-only on the dialog, a comma list of slide indexes); a plain
+  // thumbnail clears it. Paging then stays inside the list.
+  const step = (d: HTMLDialogElement, by: number) => {
+    const only = (d.dataset.only || "").split(",").filter(Boolean).map(Number);
+    if (only.length > 1) {
+      const at = only.indexOf(Number(d.dataset.at || 0));
+      show(d, only[(((at < 0 ? 0 : at) + by) % only.length + only.length) % only.length]);
+      return;
+    }
     show(d, Number(d.dataset.at || 0) + by);
+  };
 
   // The lead swiped on a phone: keep the dots and the credit line on
   // the picture that is showing. Scroll events do not bubble, so capture.
@@ -260,6 +270,8 @@ const sizesOf = (p: unknown) => (frame ? coverSizes(sizes, p, frame) : sizes);
         // A thumbnail opens the viewer AT ITS OWN PICTURE. Opening every
         // thumbnail on the first one is the fault that makes a strip feel
         // broken, and it is the one thing a strip must get right.
+        const only = (open as HTMLElement).dataset.only;
+        if (only) d.dataset.only = only; else delete d.dataset.only;
         show(d, Number((open as HTMLElement).dataset.i || 0));
         d.showModal();
       }

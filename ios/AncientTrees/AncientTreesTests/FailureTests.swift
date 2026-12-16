@@ -176,6 +176,37 @@ struct WithTheNetworkTakenAway {
             account.signOut()
         }
 
+        /// A used link from an old mail leaves a signed-in person signed in, and
+        /// still says so to somebody who is not (PostHog, Android build 15, 2026-12-16).
+        @Test func aUsedLinkSignsNobodyOut() async {
+            for link in ["https://ancienttrees.app/auth?token_hash=used&type=email",
+                         "https://ancienttrees.app/auth#access_token=a&refresh_token=used&type=magiclink"] {
+                Faults.reset(); defer { Faults.reset() }
+                Faults.mode = .expired
+                let signedIn = Account(restoring: session(freshness: 3600))
+                let before = signedIn.state
+                await signedIn.signInFromLink(URL(string: link)!)
+                #expect(signedIn.isSignedIn)
+                #expect(signedIn.state == before, "a used link signed the person out")
+                #expect(signedIn.problem == nil)
+
+                let out = Account(restoring: nil)
+                await out.signInFromLink(URL(string: link)!)
+                #expect(out.state == .signedOut)
+                #expect(out.problemKind == "link_used")
+            }
+        }
+
+        /// An address that takes no mail is told so, not "try again in a minute".
+        @Test func anAddressThatTakesNoMailIsToldSo() async {
+            Faults.reset(); defer { Faults.reset() }
+            Faults.stub("/auth/v1/otp", status: 422, json: ["msg": "undeliverable:"])
+            let account = Account(restoring: nil)
+            await account.sendCode(to: "walker@example.com")
+            #expect(account.state == .signedOut)
+            #expect(account.problemKind == "no_mail")
+        }
+
         /// "Send another code" failing keeps "Check your email" up: the first mail's
         /// code may still come, and the first step has nowhere to type it.
         @Test func aFailedSecondMailKeepsTheCodeStep() async {

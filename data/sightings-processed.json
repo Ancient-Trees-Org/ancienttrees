@@ -11843,12 +11843,21 @@
    "date": "2026-12-16"
   },
   "ae2ea67f-411f-4c9e-8ec4-39e83b7587d6": {
-   "outcome": "other_tree",
+   "outcome": "published",
    "date": "2026-12-16",
    "tree_id": "lon_048",
-   "reason": "A third veteran sweet chestnut out on the Carshalton Park lawn: not the roadside Ashcombe tree, nor the Carshalton Park Great Tree. Published on lon_048 by mistake and taken off the same day (Hidde)."
+   "reason": "A third veteran sweet chestnut out on the Carshalton Park lawn: not the roadside Ashcombe tree, nor the Carshalton Park Great Tree. Published on lon_048 by mistake and taken off the same day (Hidde).",
+   "published_as": "london/lon_092",
+   "lat": 51.3602333333333,
+   "lon": -0.161772222222222,
+   "taken_at": "2026-12-16",
+   "pin_checked": "2026-12-16"
   },
   "753b3d32-ee75-48a2-be4b-c9afb66ef3d2": {
+   "outcome": "published",
+   "date": "2026-12-16"
+  },
+  "025d5b96-661a-498c-a6b3-6b1033b3865a": {
    "outcome": "published",
    "date": "2026-12-16"
   }

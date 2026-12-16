@@ -20607,9 +20607,59 @@
    "extra_files": [],
    "nearest_published_m": 60,
    "sent_for": "lon_048",
-   "status": "lead",
-   "why": "sent as a photograph of lon_048, but it shows a different tree: a massive burred sweet chestnut out on the open lawn of Carshalton Park, where lon_048 stands on a road verge before houses. It matches neither Great Tree's photographs on Commons: judge it as a new tree, pin on its own GPS.",
-   "seen": "2026-12-16"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-16: the whole veteran sweet chestnut alone on the open park lawn, a short massive burred trunk opening into wide bare limbs, fallen leaves around it, other park trees behind, overcast daylight, colour. Live as london/lon_092 under the closed list.",
+   "seen": "2026-12-16",
+   "judged": "2026-12-16",
+   "published_as": "london/lon_092"
+  },
+  {
+   "sighting_id": "025d5b96-661a-498c-a6b3-6b1033b3865a",
+   "user_id": "p_dd9b3b99b728a2210b311565",
+   "mine": false,
+   "name": "Heart-leaved Alder in Paris",
+   "unsure_among": null,
+   "species": "Heart-leaved Alder (Alnus cordata)",
+   "age": "Planted in 1933",
+   "girth_cm": 225,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 48.8425031636564,
+   "longitude": 2.29734751552125,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_dd9b3b99b728a2210b311565/025D5B96-661A-498C-A6B3-6B1033B3865A.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/025d5b96-661a-498c-a6b3-6b1033b3865a-extra-1.jpg"
+   ],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "near",
+    "why": "the nearest register entry is 36 m away (paris-arbres-remarquables): possibly the same tree, possibly its neighbour, so check before leaning on it",
+    "nearest": [
+     {
+      "lat": 48.842820739936954,
+      "lng": 2.297287277495279,
+      "source": "paris-arbres-remarquables",
+      "designation": "Arbre remarquable de Paris",
+      "name": "Aulne à feuilles en cœur",
+      "species": "Alnus sp.",
+      "girth_cm": 240.0,
+      "height_m": 20.0,
+      "distance_m": 35.6
+     }
+    ]
+   },
+   "status": "published",
+   "why": "Images viewed 2026-12-16: a tall heart-leaved alder in Square Saint-Lambert and the city's Paris Nature plaque. Both are screenshots (letterbox bars, no camera data), so the tree is live on the Paris register (id 111640, 36 m off) and the plaque, the photographs waiting for the reader's yes (doubt_photo_live). Live as paris/par_078.",
+   "seen": "2026-12-16",
+   "judged": "2026-12-16",
+   "published_as": "paris/par_078",
+   "photo_unused": "waits_for_their_yes"
   }
  ]
 }

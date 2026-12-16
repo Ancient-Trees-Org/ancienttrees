@@ -2172,6 +2172,42 @@
    "found_by": "hidde",
    "test": "scripts/test_replaced_lead.py",
    "fixed_in": "40e5a4f1c"
+  },
+  {
+   "id": "ESC-2026-12-16-android-a-used-sign-in-link-put-the-wall",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "android/app/src/main/java/app/ancienttrees/account/Account.kt",
+   "summary": "Android: a used sign-in link tapped again put the sign-in wall over a good session (two phones, build 15)",
+   "first_seen": "2026-12-16",
+   "status": "fixed",
+   "found_by": "session",
+   "test": "android/app/src/androidTest/java/app/ancienttrees/UsedLinkWalk.kt",
+   "fixed_in": "c1265fc8d"
+  },
+  {
+   "id": "ESC-2026-12-16-android-an-address-that-takes-no-mail",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "android/app/src/main/java/app/ancienttrees/account/Account.kt",
+   "summary": "Apps: an address that takes no mail was told to try again in a minute; a failed second mail closed Android's code step",
+   "first_seen": "2026-12-16",
+   "status": "fixed",
+   "found_by": "session",
+   "test": "android/app/src/test/java/app/ancienttrees/account/LinkStepTest.kt",
+   "fixed_in": "c1265fc8d"
+  },
+  {
+   "id": "ESC-2026-12-16-android-translated-titles-lost",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "android/app/src/main/java/app/ancienttrees/feed/Snapshot.kt",
+   "summary": "Android: the tree titles per language were lost from the second start on",
+   "first_seen": "2026-12-16",
+   "status": "fixed",
+   "found_by": "test",
+   "test": "android/app/src/test/java/app/ancienttrees/feed/SnapshotTest.kt",
+   "fixed_in": "c1265fc8d"
   }
  ]
 }

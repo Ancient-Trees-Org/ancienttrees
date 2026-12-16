@@ -44,7 +44,7 @@ sealed class SignIn {
 }
 
 /** Problems a person can act on, as resource-free codes the screens word. */
-enum class Problem { NOT_AN_EMAIL, COULD_NOT_SEND, LINK_USED, GOOGLE_OFF, APPLE_OFF, CODE_SHORT, CODE_WRONG }
+enum class Problem { NOT_AN_EMAIL, COULD_NOT_SEND, LINK_USED, GOOGLE_OFF, APPLE_OFF, NO_MAIL, TOO_SOON, NO_SIGNAL, CODE_SHORT, CODE_WRONG }
 
 class Account(context: Context) {
     private val prefs = context.applicationContext.getSharedPreferences("auth", Context.MODE_PRIVATE)
@@ -121,6 +121,8 @@ class Account(context: Context) {
         var wait = 3_000L
         while (true) {
             val fresh = exchange(stored)
+            // A link signed somebody in while this was on its way: theirs stands.
+            if (session != null) return
             if (fresh != null) { store(fresh); return }
             session = null
             if (lastRefusal) { clear(); return }
@@ -141,12 +143,16 @@ class Account(context: Context) {
             problem = Problem.NOT_AN_EMAIL
             return
         }
+        // "Send another code" failing keeps Check your email up, as on the iPhone: the first
+        // mail's code still works. It threw a phone back to the first step when the second
+        // ask came 17 seconds after the first (PostHog, 2026-12-13; Supabase takes one a minute).
+        val from = state as? SignIn.LinkSent
         state = SignIn.Working
         problem = null
         val back = URLEncoder.encode(Supa.MAIL_RETURN, "UTF-8")
         val body = JSONObject().put("email", clean).put("create_user", true)
             .apply { if (mail != null) put("data", mail) }.toString()
-        linkStep(clean, send = { Supa.send("/auth/v1/otp?redirect_to=$back", body = body).ok }) { s, p ->
+        linkStep(clean, from, send = { sendProblem(Supa.send("/auth/v1/otp?redirect_to=$back", body = body)) }) { s, p ->
             state = s
             problem = p
             if (s is SignIn.LinkSent) Measure.signInStep("mail_sent")
@@ -291,18 +297,13 @@ class Account(context: Context) {
         // Back from the mail's link or the browser, with or without tokens (a refusal follows as a problem).
         Measure.signInStep("came_back")
         if (refresh.isNullOrEmpty()) {
-            if (f.containsKey("error") || f.containsKey("error_description")) {
-                state = SignIn.SignedOut
-                problem = if (lastProvider == "apple") Problem.APPLE_OFF else Problem.GOOGLE_OFF
-            }
+            if (f.containsKey("error") || f.containsKey("error_description")) linkRefused(refusal(f, lastProvider))
             return false
         }
-        state = SignIn.Working
-        problem = null
+        linkTried()
         val fresh = exchange(refresh)
         if (fresh == null) {
-            state = SignIn.SignedOut
-            problem = Problem.LINK_USED
+            linkRefused(Problem.LINK_USED)
             return false
         }
         store(fresh)
@@ -317,18 +318,35 @@ class Account(context: Context) {
      * handed to the app by its verified App Link, with no supabase.co hop. The
      * hash is spent here, once; a used or expired one says so as the old link did.
      */
+    // A USED LINK SIGNS NOBODY OUT (2026-12-16, PostHog, build 15: two phones signed in,
+    // then met the old mail's link again a minute later, and the wall stood over an
+    // account that was still good). A link can only add a session: while somebody is in,
+    // or the stored token is still being checked, trying one shows nothing and a refusal
+    // changes nothing. UsedLinkWalk.
+    private val mayBeIn: Boolean get() = session != null || state is SignIn.Checking
+
+    private fun linkTried() {
+        if (mayBeIn) return
+        state = SignIn.Working
+        problem = null
+    }
+
+    private fun linkRefused(why: Problem) {
+        if (mayBeIn) return
+        state = SignIn.SignedOut
+        problem = why
+    }
+
     /** Token hashes this run has already spent or is spending (in memory only). */
     private val spentHashes = mutableSetOf<String>()
 
     private suspend fun spendHash(hash: String, type: String): Boolean = withContext(NonCancellable) {
         Measure.signInStep("came_back", mapOf("method" to "email_link"))
-        state = SignIn.Working
-        problem = null
+        linkTried()
         val r = Supa.send("/auth/v1/verify", body = hashBody(hash, type))
         val fresh = if (r.ok) parse(r.body) else null
         if (fresh == null) {
-            state = SignIn.SignedOut
-            problem = Problem.LINK_USED
+            linkRefused(Problem.LINK_USED)
             return@withContext false
         }
         store(fresh)
@@ -441,6 +459,17 @@ class Account(context: Context) {
             return hash to (q["type"]?.takeIf { it.isNotBlank() } ?: "email")
         }
 
+        /**
+         * What a callback without tokens was refused for. Supabase's own mail link says
+         * error_code=otp_expired for a used or old one, which is the link's fault and never
+         * Google's (a phone that only ever used email read "Google sign-in is not switched on").
+         */
+        fun refusal(f: Map<String, String>, provider: String): Problem = when {
+            f["error_code"] == "otp_expired" -> Problem.LINK_USED
+            provider == "apple" -> Problem.APPLE_OFF
+            else -> Problem.GOOGLE_OFF
+        }
+
         /** The body POST /auth/v1/verify takes for a token hash (Supabase's verifyOtp). */
         fun hashBody(hash: String, type: String): String =
             JSONObject().put("token_hash", hash).put("type", type).toString()
@@ -459,10 +488,26 @@ class Account(context: Context) {
          */
         internal suspend fun linkStep(
             clean: String,
-            send: suspend () -> Boolean,
+            back: SignIn?,
+            send: suspend () -> Problem?,
             set: (SignIn, Problem?) -> Unit,
         ) = withContext(NonCancellable) {
-            if (send()) set(SignIn.LinkSent(clean), null) else set(SignIn.SignedOut, Problem.COULD_NOT_SEND)
+            val refused = send()
+            if (refused == null) set(SignIn.LinkSent(clean), null) else set(back ?: SignIn.SignedOut, refused)
+        }
+
+        /**
+         * Why no mail left, or null when one did (2026-12-16: four phones read "try again in
+         * a minute", one of them five times in a row, and nobody could say why). The
+         * send-email hook refuses an address whose domain takes no mail ("undeliverable:"),
+         * which no minute mends; the website has said so since 2026-11-18.
+         */
+        fun sendProblem(r: Supa.Reply): Problem? = when {
+            r.ok -> null
+            "undeliverable:" in r.body -> Problem.NO_MAIL
+            r.code == 429 -> Problem.TOO_SOON
+            r.code == 0 -> Problem.NO_SIGNAL
+            else -> Problem.COULD_NOT_SEND
         }
 
         /** The fewest digits Sign in takes (Account.swift shortestCode). The mail's code has

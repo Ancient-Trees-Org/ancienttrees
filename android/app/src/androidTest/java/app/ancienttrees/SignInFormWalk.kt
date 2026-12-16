@@ -14,6 +14,7 @@ import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.junit4.createEmptyComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performTextClearance
 import androidx.compose.ui.test.performTextInput
 import androidx.test.core.app.ActivityScenario
@@ -57,10 +58,22 @@ class SignInFormWalk {
         rule.waitUntilAtLeastOneExists(hasTestTag("signin-email-field"), slow)
         rule.onNodeWithTag("signin-email-field").performTextInput("walk@example.org")
         rule.waitForIdle()
-        rule.onNodeWithTag("signin-email-send").performClick()
+        rule.tapInSight("signin-email-send", slow)
 
-        rule.waitUntilAtLeastOneExists(hasTestTag("signin-change-address"), slow)
+        runCatching { rule.waitUntilAtLeastOneExists(hasTestTag("signin-change-address"), slow) }.onFailure { throw AssertionError(standing(), it) }
         assertTrue("the send never asked /auth/v1/otp", synchronized(asked) { asked.isNotEmpty() })
+    }
+
+    /** What was asked and what stands on the screen, for a step that never came (GitHub, 2026-12-16). */
+    private fun standing(): String {
+        val words = rule.onAllNodes(androidx.compose.ui.test.SemanticsMatcher("any") { true }, useUnmergedTree = true).fetchSemanticsNodes().mapNotNull { n ->
+            val c = n.config
+            fun <T> get(k: androidx.compose.ui.semantics.SemanticsPropertyKey<T>) = if (k in c) c[k].toString() else ""
+            (get(androidx.compose.ui.semantics.SemanticsProperties.TestTag) + " " + get(androidx.compose.ui.semantics.SemanticsProperties.EditableText) + " " +
+                get(androidx.compose.ui.semantics.SemanticsProperties.Text)).trim().ifEmpty { null }?.let { "$it @${n.boundsInWindow}" }
+        }
+        val ours = words.filter { "signin" in it || "@example" in it || "mail" in it.lowercase() }
+        return "asked $asked; on screen: " + ours.ifEmpty { listOf("no sign-in at all") + words.take(25) }.joinToString(" | ")
     }
 
     /**
@@ -90,7 +103,7 @@ class SignInFormWalk {
         rule.waitUntilAtLeastOneExists(hasTestTag("signin-email-field"), slow)
         rule.onNodeWithTag("signin-email-field").performTextInput("walk@example.org")
         rule.waitForIdle()
-        rule.onNodeWithTag("signin-email-send").performClick()
+        rule.tapInSight("signin-email-send", slow)
 
         rule.waitUntilAtLeastOneExists(hasTestTag("signin-code-field"), slow)
         rule.onNodeWithTag("signin-code-field").performTextInput("11111111")
@@ -104,4 +117,23 @@ class SignInFormWalk {
         rule.waitUntil(slow) { rule.onAllNodes(hasTestTag("signin-sheet")).fetchSemanticsNodes().isEmpty() }
         assertTrue("the code never reached /auth/v1/verify twice", synchronized(asked) { asked.size >= 2 })
     }
+}
+
+/**
+ * ONLY WHAT STANDS STILL IN SIGHT IS TAPPED, as a finger does (2026-12-16, GitHub, then one
+ * in eight first starts here): while the phone's real keyboard rises, the send button can
+ * stand below the sheet's fold on a small phone. A node out of sight has its box at 0,0,
+ * so performClick tapped the dimmed corner: the sheet closed, or nothing was sent. By hand
+ * on the same phone the button stands above the keyboard.
+ */
+@OptIn(ExperimentalTestApi::class)
+internal fun androidx.compose.ui.test.junit4.ComposeTestRule.tapInSight(tag: String, limit: Long) {
+    var last: androidx.compose.ui.geometry.Rect? = null
+    waitUntil(limit) {
+        runCatching { onNodeWithTag(tag).performScrollTo() } // the wall has nothing to scroll
+        Thread.sleep(150)
+        val now = onAllNodes(hasTestTag(tag)).fetchSemanticsNodes().firstOrNull()?.boundsInWindow
+        (now != null && now.width > 0f && now.height > 0f && now == last).also { last = now }
+    }
+    onNodeWithTag(tag).performClick()
 }

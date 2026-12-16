@@ -22,7 +22,10 @@ object Snapshot {
     // not ask whose a visitor's photograph was (the round trip test had been red
     // since 11-25).
     // ATS6 (2026-11-30): sid and seen on a tree a reader added (Edit tree's Pending).
-    private const val MAGIC = 0x41545337
+    // ATS7 (2026-12-16): titles, the tree's name per language, which ATS6 dropped, so after
+    // the first start a Dutch phone read every title in English again.
+    // ATS8 (2026-12-16): height, the age as the page writes it, and the address.
+    private const val MAGIC = 0x41545338
 
     fun write(file: File, key: String, version: String, trees: List<Tree>) {
         val tmp = File(file.path + ".tmp")
@@ -113,7 +116,10 @@ object Snapshot {
     }
 
     private fun DataOutputStream.tree(t: Tree) {
-        str(t.id); str(t.name); str(t.species); opt(t.age); opt(t.ageShort)
+        str(t.id); str(t.name)
+        writeInt(t.titles.size)
+        for ((lang, title) in t.titles) { str(lang); str(title) }
+        str(t.species); opt(t.age); opt(t.ageShort)
         optInt(t.ageMin); optInt(t.ageMax)
         writeByte(when (t.highlight) { null -> 0; false -> 1; true -> 2 })
         optInt(t.highlightRank)
@@ -136,7 +142,7 @@ object Snapshot {
         for (m in t.bestMonths) writeInt(m)
         opt(t.seasonKey)
         optInt(t.girthCm)
-        optInt(t.heightCm); opt(t.ageFact); opt(t.address)
+        optInt(t.heightCm); opt(t.ageFact); opt(t.ageWords); opt(t.address)
         opt(t.sid)
         writeBoolean(t.seen != null)
         t.seen?.let { s ->
@@ -149,6 +155,7 @@ object Snapshot {
     private fun DataInputStream.tree(): Tree {
         val id = str()
         val name = str()
+        val titles = List(readInt()) { str() to str() }.toMap()
         val species = str()
         val age = opt()
         val ageShort = opt()
@@ -177,14 +184,14 @@ object Snapshot {
         val seasonal = readBoolean()
         val months = List(readInt()) { readInt() }
         return Tree(
-            id = id, name = name, species = species, age = age, ageShort = ageShort,
+            id = id, name = name, titles = titles, species = species, age = age, ageShort = ageShort,
             ageMin = ageMin, ageMax = ageMax, highlight = highlight, highlightRank = rank,
             lat = lat, lng = lng, city = city, citySlug = citySlug, country = country,
             neighbourhood = neighbourhood, access = access, paidEntry = paid, transport = transport,
             story = story, storyLatin = latin, howToRecognise = recognise, url = url,
             precision = precision, photo = photo, saves = saves, mini = mini, photos = photos,
             seasonal = seasonal, bestMonths = months, seasonKey = opt(), girthCm = optInt(),
-            heightCm = optInt(), ageFact = opt(), address = opt(),
+            heightCm = optInt(), ageFact = opt(), ageWords = opt(), address = opt(),
             sid = opt(),
             seen = if (readBoolean()) {
                 val n = opt(); val sp = opt(); val a = opt(); val g = optInt()

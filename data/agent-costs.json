@@ -5,6 +5,14 @@
       {
         "date": "2026-12-16",
         "kind": "verify",
+        "target": "enrich new-york+paris+london+utrecht",
+        "tokens": 85580,
+        "trees": 1,
+        "note": "Enrichment pass on 4 trees. Closed utr_026 (LRMB girth 400 cm, height 25 m). par_078 location_site refused by apply (needs a source URL). lon_092 season suggestion dropped (no evidence this tree fruits well); register and measurement not found. nyc_015 pin open (garden you walk through). 5 gaps recorded as dead ends for 90 days."
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "verify",
         "target": "enrich copenhagen+oslo",
         "tokens": 90789,
         "trees": 1,

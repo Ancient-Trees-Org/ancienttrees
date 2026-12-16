@@ -608,6 +608,13 @@ def catch_up_pins(done, today):
             continue
         if rec.get("pin_checked"):
             continue
+        # Sent for one tree, published as another (2026-12-16: the Carshalton
+        # lawn chestnut's fix moved the Ashcombe's pin, 60 m away). The fix
+        # belongs to the tree it became, whose page was written with it.
+        became = (rec.get("published_as") or "").rsplit("/", 1)[-1]
+        if became and became != rec["tree_id"]:
+            rec["pin_checked"] = today
+            continue
         want[sid] = rec
     if not want:
         return lines

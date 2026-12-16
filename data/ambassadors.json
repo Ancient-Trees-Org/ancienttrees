@@ -3950,6 +3950,16 @@
         "The Buxted Churchyard Yew"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_7f974ff13a2f7c9c6874caf9",
+      "place_slug": "tisbury",
+      "place_name": "Tisbury",
+      "date": "2026-12-16",
+      "trees": [
+        "The Tisbury Yew"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [

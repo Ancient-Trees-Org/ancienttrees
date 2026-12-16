@@ -530,6 +530,7 @@ dialog.photo-view .pv-frame img {
 .pv-bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem;
   min-height: 64px; padding: 0 1rem; font-size: 12px; }
 .pv-credit { color: #cfcfcf; }
+dialog.photo-view[data-only] .pv-count { display: none; }
 .pv-full { color: #fff; text-decoration: underline; font-weight: 600;
   display: inline-flex; align-items: center; min-height: 44px; }
 .pv-close { position: absolute; top: 8px; right: 8px; width: 44px; height: 44px;
