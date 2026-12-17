@@ -28,6 +28,7 @@ import androidx.compose.material3.HorizontalDivider
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.platform.LocalContext
@@ -167,6 +168,7 @@ private fun AddressBox(onPick: (Double, Double) -> Unit, onTyping: (Boolean) -> 
     val focus = LocalFocusManager.current
     var query by remember { mutableStateOf("") }
     var typing by remember { mutableStateOf(false) }
+    val field = remember { androidx.compose.ui.focus.FocusRequester() }
     val latestTyping by rememberUpdatedState(onTyping)
     val keyboard = androidx.compose.foundation.layout.WindowInsets.isImeVisible
     LaunchedEffect(typing, keyboard) { latestTyping(typing && keyboard) }
@@ -212,7 +214,11 @@ private fun AddressBox(onPick: (Double, Double) -> Unit, onTyping: (Boolean) -> 
     ) {
         Row(
             verticalAlignment = Alignment.CenterVertically,
-            modifier = Modifier.fillMaxWidth().heightIn(min = 44.dp).padding(horizontal = 12.dp),
+            // THE WHOLE FIELD takes the tap: the text line alone is half its height, and a
+            // finger on the rim got nothing (2026-12-17).
+            modifier = Modifier.fillMaxWidth().heightIn(min = 44.dp)
+                .clickable(interactionSource = null, indication = null) { field.requestFocus() }
+                .padding(horizontal = 12.dp),
         ) {
             Icon(Sym.Search, null, tint = brand.inkSoft, modifier = Modifier.size(20.dp))
             Spacer(Modifier.width(8.dp))
@@ -228,7 +234,7 @@ private fun AddressBox(onPick: (Double, Double) -> Unit, onTyping: (Boolean) -> 
                         coordinate?.let { (la, lo) -> pick(Found(query.trim(), "", la, lo)) }
                             ?: results.firstOrNull()?.let { pick(it) }
                     }),
-                    modifier = Modifier.fillMaxWidth().onFocusChanged { typing = it.isFocused }.testTag("pin-address"),
+                    modifier = Modifier.fillMaxWidth().focusRequester(field).onFocusChanged { typing = it.isFocused }.testTag("pin-address"),
                 )
                 if (query.isEmpty()) Text(stringResource(R.string.pin_address_search), fontSize = 16.sp, color = brand.inkSoft)
             }

@@ -6,6 +6,7 @@
 - **What changed in the product (iPhone 1.0.9, Android 17):** a photo from your library that does not say where it was taken opens the map on the region around you instead of your street. While the map is that wide the button says "Zoom in to the tree" and zooms in; then "The tree is here". The field says "Search a place or address" and the line above it says to search first. Eight languages.
 - **Why:** feedback 2423 and 2438 are one reader, Android build 13, whose tree stood 50 km from her. The fix recorded for her (the late GPS fix) probably was not her problem: she had allowed location ten minutes earlier.
 - **Found while looking:** on a small Android phone the button and the arrow rode up with the keyboard and covered the search results. They now step aside while you type, also on Move the pin, on both phones.
+- **Checked:** unit tests and the new walk green on both; searched Cobham Hall and placed the pin by hand on an iPhone 17 Pro Max and a small Android phone. On Android the whole search field now takes a tap; the rim did nothing.
 
 ## 2026-12-17 session: sixteen of Hidde's own trees are live
 
