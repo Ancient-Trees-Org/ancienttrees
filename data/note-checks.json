@@ -1211,6 +1211,16 @@
    "outcome": "holds",
    "what": "already on the page: the cemetery's 1811 date and the at-least-150-years estimate, as a visitor's",
    "closed": "2026-12-16"
+  },
+  "p_f0928aeb25ec62a35e302db8|cls_003": {
+   "tree_id": "cls_003",
+   "city": "colchester",
+   "kinds": [
+    "dead"
+   ],
+   "updated_at": "2026-12-17T02:15:27.801287+00:00",
+   "flagged": "2026-12-17T02:21:17",
+   "status": "open"
   }
  }
 }
