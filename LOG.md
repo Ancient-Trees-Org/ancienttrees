@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-17 night run (00:10 window): rung 2 read, nothing to ship
+
+- Nothing changed in the product. prepare.py: 0 READY leads, own research paused, enrichment empty. health.py is red on five items, none fixable from this Linux runner.
+- Smoke (23:09 scheduled run): all four map pages missing the canvas at once (aarhus city, a tree page, explore, a country), so one shared cause, not four page faults. The hourly live-pages run with the map walk passed at 22:45 and the one smoke run before it (15:34) was green, so I am treating it as a single runner/WebGL or tile-host flake. I could not re-dispatch smoke (gh workflow run: HTTP 403), and I did not touch the test. The next scheduled smoke decides: if it is red again, reproduce against the live page first.
+- iOS app: failing on its schedule and on push (macOS runner, Xcode); needs the Mac session. iPhone exit rate RED (build 51: 1 of 50 phones, build 52: 0 of 8) and the open web and app BUG rows (both found by people) are Mac or session work too.
+
 ## 2026-12-16 night run (fourth attempt): same read, nothing to ship
 
 - Pulled, no claims, 0 READY leads. `passcheck.py --pending` lists only two real unpublished entries (taiwan 1, wexford 1); every other file is stale or flags a duplicate or id clash with a live tree (hard rule 3, left alone). Own research paused, enrichment empty. Nothing changed in the product.
