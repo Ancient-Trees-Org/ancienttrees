@@ -370,15 +370,6 @@
       "profile_public": true
     },
     {
-      "user_id": "dd95c4bd-6e88-4a48-8b99-edbf81da5291",
-      "place_slug": "geneva",
-      "place_name": "Geneva",
-      "public": true,
-      "since": "2026-11-25",
-      "display_name": "Michael H.",
-      "profile_public": true
-    },
-    {
       "user_id": "4f8f5bbc-4626-4507-9adc-afbd8c8eb4ba",
       "place_slug": "nottingham",
       "place_name": "Nottingham",
@@ -6422,7 +6413,7 @@
       "place_name": "Geneva",
       "asked": "2026-12-03",
       "kept": null,
-      "removed": null
+      "removed": "2026-12-17"
     },
     {
       "user_id": "p_f127bf781505453e3305184d",
