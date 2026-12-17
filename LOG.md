@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-17 night run, third attempt: nothing shipped
+
+No claims stood; the one READY lead is still the Bremen camellia (photograph never arrived, reader judge's). Pending verified files are all stale or id-clashing. Own research paused. Nothing published.
+
 ## 2026-12-17 night run, later attempt: nothing shipped
 
 Resolved a rebase conflict in data/reader-edits-seen.json (a timestamp only). No claims stood. The only READY lead is the Bremen camellia (reader tip 2670); its photograph still never reached the database, so it cannot be judged blind and was left to the reader judge. The other "verified, unpublished" files in `passcheck.py --pending` are stale or id-clashing, not work. Own research is paused. Nothing published.
