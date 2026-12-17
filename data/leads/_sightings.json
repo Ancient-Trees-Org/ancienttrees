@@ -20881,6 +20881,85 @@
    "seen": "2026-12-17",
    "published_as": "talbot/tal_001",
    "judged": "2026-12-17"
+  },
+  {
+   "sighting_id": "fb90e913-2733-4718-9aee-bdffee07a827",
+   "user_id": "p_dd9b3b99b728a2210b311565",
+   "mine": false,
+   "name": "Northern Catalpa in Paris",
+   "unsure_among": null,
+   "species": "Northern Catalpa",
+   "age": null,
+   "girth_cm": 200,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 48.8476243527753,
+   "longitude": 2.25331444842929,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_dd9b3b99b728a2210b311565/FB90E913-2733-4718-9AEE-BDFFEE07A827.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 42,
+   "register": {
+    "verdict": "designated",
+    "why": "a register entry sits 5 m away (paris-arbres-remarquables, Catalpa du Nord): an official body already calls this one remarkable",
+    "nearest": [
+     {
+      "lat": 48.847581850028334,
+      "lng": 2.2532779035516213,
+      "source": "paris-arbres-remarquables",
+      "designation": "Arbre remarquable de Paris",
+      "name": "Catalpa du Nord",
+      "species": "Catalpa speciosa",
+      "girth_cm": 200.0,
+      "height_m": 3.0,
+      "distance_m": 5.4
+     }
+    ]
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-17: the whole reclining catalpa from the lawn: a pale trunk and limbs lying along the grass and knotting over one another, bare branches fanning out to the right, overcast daylight, colour; the same knotted trunk as on the City of Paris register sheet 136448. Live as paris/par_079, on the City of Paris register's coordinate.",
+   "seen": "2026-12-17",
+   "judged": "2026-12-17",
+   "published_as": "paris/par_079"
+  },
+  {
+   "sighting_id": "5b6754ca-9057-4bf2-b452-73baaa0ad30b",
+   "user_id": "p_df00ba826f2865861ce97d61",
+   "mine": false,
+   "name": "Ginkgo in Granada",
+   "unsure_among": null,
+   "species": "Ginkgo",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "Set in Granada botanical garden in the city center 10 minutes from the cathedral",
+   "latitude": 37.1774368055556,
+   "longitude": -3.60197994444444,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_df00ba826f2865861ce97d61/5B6754CA-9057-4BF2-B452-73BAAA0AD30B.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 93,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "published_as": "granada/gra_003",
+   "judged": "2026-12-17",
+   "why": "2026-12-17: the Granada botanical garden's ginkgo, our gra_003 (no photograph on our page, pin approximate 93 m off at the Faculty of Law); the photo's GPS is inside the same small garden and it shows a single large old ginkgo in full gold before the faculty building. Sent to gra_003's queue.",
+   "seen": "2026-12-17",
+   "belongs_to": "gra_003"
   }
  ]
 }

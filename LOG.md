@@ -1,6 +1,14 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-17 reader judge: a reclining catalpa in Paris, and Granada's ginkgo gets its first photograph
+
+- **New on the map**: The Reclining Catalpa of the Serres d'Auteuil (paris/par_079). A reader sent it from the app with a phone fix 5 m from the City of Paris register point (Arbres remarquables no. 136448). The city classes it for its age and its lying-down habit: a trunk 200 cm round that runs along the lawn, nowhere higher than 3 m. Their photo leads and their picture of the city's sign is in the gallery. The story is from the register sheet. It is in French too, and the Paris texts now say "60 more".
+- **First photograph**: The Ginkgo of the Botanical Garden in Granada (gra_003). It came in as a new tree 93 m from our approximate pin, but it is the same garden's one great ginkgo, shown in full gold. It went on our tree through `belongs_to`, and the pin moved to the photo's fix.
+- **Fixed**: the sixteen photographs behind this morning's session trees (Hidde's own, Tokyo/Baarn/Kagoshima/Nara/Taketa/Kyoto/Fukuoka) were never marked in data/sightings-processed.json, so the intake queued them all again for a look. They are now recorded as published, each with its tree and file.
+- **Filed as a lead, not lost**: tip:2670, the camellia at the Botanika in Horn-Lehe (Bremen). Its sighting and photograph still had not reached the database after five hours, so it is in data/leads/horn-lehe.json with the photo's GPS point, verdict `lead`. If the sighting ever arrives, the intake files it again for judging.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits or feedback. `--unjudged` was empty at the start and at the end.
+
 ## 2026-12-17 session: the sign-in code, after a wrong one
 
 - **No outage** (Hidde: "is er iets mis met inloggen"). Android, five days: 168 phones typed a code, 162 got in, 142 at the first try. Of the six that did not, four look like Google's robots (US, no city), one in Brazil is unclear, one in Sheffield was probably a person using the first mail's code after asking for a second.

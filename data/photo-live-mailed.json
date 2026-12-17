@@ -4804,6 +4804,21 @@
     }
    ],
    "sent": []
+  },
+  "p_df00ba826f2865861ce97d61": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "5b6754ca-9057-4bf2-b452-73baaa0ad30b",
+     "tree_id": "gra_003",
+     "tree_name": "The Ginkgo of the Botanical Garden",
+     "city": "Granada",
+     "city_slug": "granada",
+     "display_name": null,
+     "live": "2026-12-17"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

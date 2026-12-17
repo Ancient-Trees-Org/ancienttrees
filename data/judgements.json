@@ -211,8 +211,8 @@
    "photo": null,
    "reader_note": "",
    "reader_girth_cm": null,
-   "verdict": null,
-   "reason": null,
+   "verdict": "lead",
+   "reason": "Photograph never reached the database; filed in data/leads/horn-lehe.json to be judged when the sighting arrives (not judged blind).",
    "hidde": null,
    "agreed": null
   },
@@ -235,6 +235,74 @@
    },
    "verdict": "publish",
    "reason": "A reader's photograph of the Skipinnish Oak, its first: the huge mossy burred trunk and twisting limbs among Sitka spruce, in late-May leaf. Its GPS fix agrees within metres with Wikipedia's coordinate, so the pin moved 1.8 km to it and is now confirmed.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:fb90e913-2733-4718-9aee-bdffee07a827",
+   "seen": "2026-12-17",
+   "kind": "a tree we do not map",
+   "tree": "Northern Catalpa in Paris",
+   "city": null,
+   "species": "Northern Catalpa",
+   "photo": "p_dd9b3b99b728a2210b311565/FB90E913-2733-4718-9AEE-BDFFEE07A827.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 200,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "designated",
+    "why": "a register entry sits 5 m away (paris-arbres-remarquables, Catalpa du Nord): an official body already calls this one remarkable",
+    "nearest": [
+     {
+      "lat": 48.847581850028334,
+      "lng": 2.2532779035516213,
+      "source": "paris-arbres-remarquables",
+      "designation": "Arbre remarquable de Paris",
+      "name": "Catalpa du Nord",
+      "species": "Catalpa speciosa",
+      "girth_cm": 200.0,
+      "height_m": 3.0,
+      "distance_m": 5.4
+     }
+    ]
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Northern Catalpa"
+   },
+   "verdict": "publish",
+   "reason": "not_special does not apply: a City of Paris remarkable tree (register 136448) lying along the lawn; reader's photo leads, sign photo in the gallery. Live as paris/par_079.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:5b6754ca-9057-4bf2-b452-73baaa0ad30b",
+   "seen": "2026-12-17",
+   "kind": "a tree we do not map",
+   "tree": "Ginkgo in Granada",
+   "city": null,
+   "species": "Ginkgo",
+   "photo": "p_df00ba826f2865861ce97d61/5B6754CA-9057-4BF2-B452-73BAAA0AD30B.jpg",
+   "reader_note": "Set in Granada botanical garden in the city center 10 minutes from the cathedral",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Ginkgo"
+   },
+   "verdict": "publish",
+   "reason": "Our gra_003, the botanical garden ginkgo: first photograph on its page, gold in late autumn; pin moved 93 m to the photo's fix.",
    "hidde": null,
    "agreed": null
   },
