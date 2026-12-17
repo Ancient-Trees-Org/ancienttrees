@@ -69,6 +69,9 @@ export interface PlaceMapView {
    *  data (map-view-body.ts) written into the page. */
   world?: boolean;
   inline?: unknown;
+  /** The place's own name, written on the map above the pins until you move
+   *  the map yourself (Airbnb's place label; Hidde, 2026-12-17). */
+  placeName?: string;
 }
 
 /** The tree page's small map: the trees around one tree. */
@@ -218,7 +221,27 @@ var T = atTreeMap({
   ready: function(p, c) { initPins(p, c); }
 });
 var map = T.map;
+// THE PLACE'S NAME ON THE MAP (Hidde, 2026-12-17, "Ja, bouw het", after
+// "nergens op de kaart staat Ede"): a place you searched or opened is named on
+// the map itself, above the pins, as Airbnb, Apple Maps and Google Maps do
+// (drafts/design-2026-12-17-place-name). The basemap's own label sits under
+// our pins and is often hidden by them. One label at a time; it goes when you
+// move the map yourself, as Airbnb's place label does. The app draws the
+// same (TreeMap.swift placeLabel, TreeMapView.kt placeLabel).
+var _placeLabel = null;
+function atPlaceLabel(name, c) {
+  if (_placeLabel) { _placeLabel.remove(); _placeLabel = null; }
+  if (!name || !c || !map) { return; }
+  var el = document.createElement('div');
+  el.className = 'place-label';
+  el.setAttribute('aria-hidden', 'true');
+  el.textContent = name;
+  _placeLabel = new maplibregl.Marker({element: el, anchor: 'center'}).setLngLat(c).addTo(map);
+}
 ${v.oneMap ? cityViewJs(v.lang, v.oneMap.explorePath, v.oneMap.words) : ""}
+${!v.world && v.placeName && v.home ? `atPlaceLabel(${JSON.stringify(v.placeName)}, [${(v.home[0][0] + v.home[1][0]) / 2}, ${(v.home[0][1] + v.home[1][1]) / 2}]);
+map.on('dragstart', function() { atPlaceLabel(null); });
+map.on('movestart', function(e) { if (e && e.originalEvent) { atPlaceLabel(null); } });` : ""}
 // EVERY TREE IN VIEW, the explore map's way (Hidde, 2026-11-01, zooming out
 // from Amsterdam: the neighbours' trees were missing, then every dot was a
 // whole city that opened another page). The city map is the explore map

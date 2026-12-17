@@ -291,6 +291,25 @@ struct MapTab: View {
         }
     }
 
+    /// Where the searched place's name stands on the map (TreeMap
+    /// placeLabel), while the search holds: the middle of its trees, the
+    /// middle 96 percent as the camera frames a place, so one tree far out
+    /// does not pull the name away from the place. A country with the
+    /// website's mainland box (map_focus) is named in that box's middle.
+    private var placeLabelSpot: (name: String, at: CLLocationCoordinate2D)? {
+        guard focusPlace != nil, !placeTitle.isEmpty else { return nil }
+        if case .country(let name) = focusPlace, let f = catalogue.facets.focus(country: name) {
+            return (placeTitle, CLLocationCoordinate2D(latitude: (f.sw.lat + f.ne.lat) / 2,
+                                                       longitude: (f.sw.lng + f.ne.lng) / 2))
+        }
+        let ts = placeTrees
+        guard !ts.isEmpty else { return nil }
+        let lats = ts.map(\.lat).sorted(), lngs = ts.map(\.lng).sorted()
+        let lo = Int(Double(ts.count - 1) * 0.02), hi = Int((Double(ts.count - 1) * 0.98).rounded(.up))
+        return (placeTitle, CLLocationCoordinate2D(latitude: (lats[lo] + lats[hi]) / 2,
+                                                   longitude: (lngs[lo] + lngs[hi]) / 2))
+    }
+
     /// The grey card, then the nearest tree we hold to the map's centre.
     @ViewBuilder private var emptyHere: some View {
         EmptyPlaceCard(place: placeInView)
@@ -561,6 +580,7 @@ struct MapTab: View {
                     },
                     onTapEmpty: { if dropped != nil { clearDropped() } },
                     dropped: dropped,
+                    placeLabel: placeLabelSpot,
                     recentreToken: recentreToken,
                     focus: .init(latitude: origin.lat, longitude: origin.lng),
                     // So the map can tell a fix from Dam square and retake its
@@ -1137,7 +1157,16 @@ struct MapTab: View {
              ? String(localized: "No trees in view")
              // Just the count (Hidde, 2026-10-13, chose "6 trees" over
              // "6 trees you can see"), komoot's "511 routes".
-             : (inReach == 1 ? String(localized: "\(inReach) tree") : String(localized: "\(inReach) trees")))
+             // THE PLACE IN THE COUNT WHILE THE SEARCH HOLDS (Hidde,
+             // 2026-12-17, "Ja, bouw het"): Airbnb's "Meer dan 1000 woningen
+             // in Ede" after a search, its bare count again once you move the
+             // map yourself (onUserMove ends focusPlace). The count is then
+             // the place's own trees (inReach). Same words as Android's
+             // count_in_place.
+             : !placeTitle.isEmpty
+                ? (inReach == 1 ? String(localized: "\(inReach) tree in \(placeTitle)")
+                                : String(localized: "\(inReach) trees in \(placeTitle)"))
+                : (inReach == 1 ? String(localized: "\(inReach) tree") : String(localized: "\(inReach) trees")))
             // AIRBNB'S WEIGHT AND INK (Hidde, 2026-11-30, with Airbnb's "371
             // woningen" beside it: "maak ook de tekst niet zo dik"): medium,
             // dark, not bold grey.

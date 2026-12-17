@@ -1,6 +1,13 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-17 session: after a jump to a city, the map says where you are
+
+- **Why**: Hidde on Android build 16 tapped Ede, Munich and Glasgow; the map jumped there but nowhere on it said the name, and the sheet said only "7 trees". Our pins and dots are symbol layers placed before the style's place labels, so they took the labels' room: on the iPhone Munich showed Ingolstadt and Landshut at the edges but no Munich in the middle, and his Baarn screenshot had street names but no Baarn.
+- **Reference**: Airbnb as the main one (mobile site, Ede: an "Ede" label on the map, "Woningen in Ede" in the search bar, "Meer dan 1000 woningen in Ede" over the list; after your own move it drops all three), Apple Maps (name on the map and as the sheet title), Google Maps (name and boundary on the map). Screens and mockup: drafts/design-2026-12-17-place-name. His yes, 2026-12-17: "Ja, bouw het".
+- **Changed**: the searched place's name on the map above the pins while the search holds (web atPlaceLabel in map-page-script.ts, on a city page and for a country searched on /explore; iPhone TreeMap placeLabel; Android TreeMapView placeLabel); the count strip says "62 trees in Munich" while the search holds and the bare count once you move the map (new string in seven languages: Localizable.xcstrings, plurals trees_in_place); the small dots sit under the style's place labels on both phones so a town's name wins over a dot (full pins still win). Search bar unchanged (his 2026-11-06 choice). The web's sheet already named the place. Note: Airbnb's site today drops the searched name on a move; CONVENTIONS.md 2026-11-06 described it as keeping it.
+- **Ships**: website on push; iPhone with 1.0.9 and Android with 17, together with the new tree page. Not yet seen on a phone.
+
 ## 2026-12-17 reader judge: the Wilhelmina Chestnut's first photograph, a second fig photo in Hong Kong, a Rotterdam pin
 
 - **Live**: rot_017, the Wilhelmina Chestnut of Noordereiland (Rotterdam), has its first photograph: a reader's, the whole bare chestnut beside the Hoffmanplein fountain, now its lead (filed as bare, December).

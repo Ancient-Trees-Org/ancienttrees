@@ -16,6 +16,10 @@
         <item quantity="one">1 boom</item>
         <item quantity="other">%1$d bomen</item>
     </plurals>
+    <plurals name="trees_in_place">
+        <item quantity="one">1 boom in %2$s</item>
+        <item quantity="other">%1$d bomen in %2$s</item>
+    </plurals>
     <!-- sign-in -->
     <string name="signin_title">Je bomen op elk apparaat</string>
     <string name="signin_sub">Met een account houd je wat je verzamelt en opslaat.</string>

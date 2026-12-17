@@ -186,6 +186,12 @@ fun TreeMapView(
     onTapEmpty: () -> Unit = {},
     /** The one dropped pin, MapLibre's own red marker, above every layer. */
     dropped: Here? = null,
+    /**
+     * THE PLACE'S NAME ON THE MAP (TreeMap.swift placeLabel; Hidde, 2026-12-17, "Ja,
+     * bouw het", after tapping Ede on build 16): the searched place, written above
+     * every pin until the search ends. Null draws nothing.
+     */
+    placeLabel: PlaceLabel? = null,
     /** False where the pins are only there to find your way (PinPicker): a tap on one is no question. */
     pinsAnswer: Boolean = true,
     /** A tapped pin is answered by the sheet's card, and TapWatch says so when it is not. */
@@ -224,6 +230,7 @@ fun TreeMapView(
             installLayers(style)
             style.addImage(MINE_ICON, minePinBitmap(context))
             installMine(style)
+            installPlaceLabel(style, darkStyle)
             holder.style = style
             ready = map to style
         }
@@ -321,6 +328,19 @@ fun TreeMapView(
         holder.dropped = dropped?.let {
             map.addMarker(org.maplibre.android.annotations.MarkerOptions().position(LatLng(it.lat, it.lng)))
         }
+    }
+
+    // THE PLACE'S NAME: one feature in its own source, its layer on top of every
+    // pin layer, never moved aside by them or by the style's own labels.
+    LaunchedEffect(ready, placeLabel) {
+        val style = ready?.second ?: return@LaunchedEffect
+        style.getSourceAs<GeoJsonSource>(SOURCE_PLACE)?.setGeoJson(
+            FeatureCollection.fromFeatures(
+                placeLabel?.let {
+                    listOf(Feature.fromGeometry(Point.fromLngLat(it.at.lng, it.at.lat)).apply { addStringProperty("name", it.name) })
+                }.orEmpty(),
+            ),
+        )
     }
 
     // Your trees, and each one's own photograph as its pin once it has loaded.
@@ -716,6 +736,46 @@ private fun singlePins(without: String?): Expression = Expression.all(
     Expression.neq(Expression.get(KEY_ID), Expression.literal(without ?: "")),
 )
 
+/** The searched place's name on the map (TreeMapView placeLabel). */
+data class PlaceLabel(val name: String, val at: Here)
+
+/**
+ * The place's name as a text layer above everything this map draws, in the style's
+ * own city label look (label_city in map-style.json and map-style-dark.json), and
+ * never moved aside: it neither yields to a pin nor pushes one away.
+ */
+private fun installPlaceLabel(style: Style, dark: Boolean) {
+    style.addSource(GeoJsonSource(SOURCE_PLACE, FeatureCollection.fromFeatures(emptyList<Feature>())))
+    style.addLayer(
+        SymbolLayer(LAYER_PLACE, SOURCE_PLACE).withProperties(
+            PropertyFactory.textField(Expression.get("name")),
+            PropertyFactory.textFont(arrayOf("Noto Sans Bold")),
+            PropertyFactory.textSize(17f),
+            PropertyFactory.textAllowOverlap(true),
+            PropertyFactory.textIgnorePlacement(true),
+            PropertyFactory.textAnchor(Property.TEXT_ANCHOR_CENTER),
+            PropertyFactory.textColor(if (dark) "#E6EADD" else "#26301E"),
+            PropertyFactory.textHaloColor(if (dark) "#222528" else "#F7F6F1"),
+            PropertyFactory.textHaloWidth(1.6f),
+            PropertyFactory.textHaloBlur(0.5f),
+        ),
+    )
+}
+
+/**
+ * PLACE NAMES WIN OVER THE SMALL DOTS (TreeMap.swift addFreshUnderPlaceNames; Hidde,
+ * 2026-12-17). MapLibre places the top layer's symbols first, so dots above the
+ * style's place labels took their room and Baarn's name went. Under the lowest place
+ * label a dot gives way to a town's name; the full pins stay above and still win.
+ */
+private val PLACE_NAME_LAYERS = listOf("label_other", "label_village", "label_town", "label_state",
+    "label_city", "label_city_capital")
+
+private fun addUnderPlaceNames(style: Style, layer: SymbolLayer) {
+    val lowest = PLACE_NAME_LAYERS.firstOrNull { style.getLayer(it) != null }
+    if (lowest == null) style.addLayer(layer) else style.addLayerBelow(layer, lowest)
+}
+
 private fun installLayers(style: Style) {
     style.addSource(GeoJsonSource(SOURCE, FeatureCollection.fromFeatures(emptyList<Feature>())))
 
@@ -734,13 +794,14 @@ private fun installLayers(style: Style) {
         PropertyFactory.iconAnchor(Property.ICON_ANCHOR_CENTER),
         PropertyFactory.symbolSortKey(Expression.get("pr")),
     )
-    style.addLayer(
+    addUnderPlaceNames(
+        style,
         dots(LAYER_MINI, MINI_ICON).apply {
             setFilter(Expression.eq(Expression.get("mini"), Expression.literal(true)))
             maxZoom = PinRules.FAR_ZOOM
         },
     )
-    style.addLayer(dots(LAYER_DOTS, DOT_ICON).apply { minZoom = PinRules.FAR_ZOOM })
+    addUnderPlaceNames(style, dots(LAYER_DOTS, DOT_ICON).apply { minZoom = PinRules.FAR_ZOOM })
 
     fun pins(id: String, distance: Float) = SymbolLayer(id, SOURCE).withProperties(
         PropertyFactory.iconImage(Expression.get("icon")),
@@ -965,6 +1026,8 @@ private fun symbolPath(symbol: androidx.compose.ui.graphics.vector.ImageVector):
 // MARK: your own trees (TreeMap.setMine, minePin, photoPin)
 
 private const val SOURCE_MINE = "at-mine"
+private const val SOURCE_PLACE = "at-place"
+private const val LAYER_PLACE = "at-place-name"
 private const val LAYER_MINE = "at-mine-pins"
 private const val MINE_ICON = "at-pin-mine"
 

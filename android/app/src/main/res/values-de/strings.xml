@@ -16,6 +16,10 @@
         <item quantity="one">1 Baum</item>
         <item quantity="other">%1$d Bäume</item>
     </plurals>
+    <plurals name="trees_in_place">
+        <item quantity="one">1 Baum in %2$s</item>
+        <item quantity="other">%1$d Bäume in %2$s</item>
+    </plurals>
     <!-- sign-in -->
     <string name="signin_title">Deine Bäume auf jedem Gerät</string>
     <string name="signin_sub">Mit einem Konto bleibt alles erhalten, was du sammelst und speicherst.</string>

@@ -88,6 +88,7 @@ import app.ancienttrees.feed.Here
 import app.ancienttrees.feed.Tree
 import app.ancienttrees.feed.ViewBox
 import app.ancienttrees.map.MoveRequest
+import app.ancienttrees.map.PlaceLabel
 import app.ancienttrees.map.TreeMapView
 import java.util.Calendar
 import kotlin.math.PI
@@ -341,6 +342,21 @@ fun MapTab(
         is FocusPlace.State -> p.name
         null -> ""
     }
+    // THE PLACE'S NAME ON THE MAP while the search holds (MapTab.swift
+    // placeLabelSpot; Hidde, 2026-12-17, "Ja, bouw het"): the country's mainland
+    // box when it has one, else the middle 96 percent of the place's trees.
+    val placeLabel = remember(focusPlace, placeTrees, placeTitle) {
+        val p = focusPlace ?: return@remember null
+        if (placeTitle.isEmpty()) return@remember null
+        val box = (p as? FocusPlace.Country)?.let { catalogue?.focus(it.name) }
+        if (box != null) return@remember PlaceLabel(placeTitle, Here((box.south + box.north) / 2, (box.west + box.east) / 2))
+        if (placeTrees.isEmpty()) return@remember null
+        val lats = placeTrees.map { it.lat }.sorted()
+        val lngs = placeTrees.map { it.lng }.sorted()
+        val lo = ((placeTrees.size - 1) * 0.02).toInt()
+        val hi = kotlin.math.ceil((placeTrees.size - 1) * 0.98).toInt()
+        PlaceLabel(placeTitle, Here((lats[lo] + lats[hi]) / 2, (lngs[lo] + lngs[hi]) / 2))
+    }
     val filtered = remember(trees, filters, marks.collected, marks.saved) {
         if (!filters.isOn) trees else trees.filter { filters.keeps(it, marks.collected, marks.saved) }
     }
@@ -488,6 +504,7 @@ fun MapTab(
             dot = showDot,
             recentre = recentre,
             onView = { region = it },
+            placeLabel = placeLabel,
             onUserMove = {
                 if (focusPlace != null) focusPlace = null
                 // Once per launch, as MapTab.swift does (2026-11-15).
@@ -595,7 +612,7 @@ fun MapTab(
                     if (t == null && d != null) {
                         DroppedPinHeader(d, onClose = { clearDropped() })
                     } else if (t == null) {
-                        CountStrip(inReach, fold = sheet.pageProgress, atBar = sheet.height == SheetHeight.BAR)
+                        CountStrip(inReach, fold = sheet.pageProgress, atBar = sheet.height == SheetHeight.BAR, place = placeTitle)
                     } else {
                         TreePlaceHeader(t, onShare = { onShare(t) }, onClose = { selected = null })
                     }
@@ -854,11 +871,15 @@ private fun Modifier.layoutBleed(by: androidx.compose.ui.unit.Dp): Modifier =
 
 /** The count, small and centred under the grip; its words go at full height, the strip stays. */
 @Composable
-private fun CountStrip(inReach: Int, fold: Float, atBar: Boolean = false) {
+private fun CountStrip(inReach: Int, fold: Float, atBar: Boolean = false, place: String = "") {
     // AT FULL HEIGHT THE STRIP GOES, words and room alike, folding with the sheet
     // frame by frame (Hidde, 2026-11-08, Airbnb, build 42; MapTab.swift countStrip).
     Text(
-        if (inReach == 0) stringResource(R.string.map_no_trees_in_view) else androidx.compose.ui.res.pluralStringResource(R.plurals.trees_in_view, inReach, inReach),
+        // The searched place in the count while the search holds (Airbnb's "in
+        // Ede", 2026-12-17), the bare count once you move the map yourself.
+        if (inReach == 0) stringResource(R.string.map_no_trees_in_view)
+        else if (place.isNotEmpty()) androidx.compose.ui.res.pluralStringResource(R.plurals.trees_in_place, inReach, inReach, place)
+        else androidx.compose.ui.res.pluralStringResource(R.plurals.trees_in_view, inReach, inReach),
         fontFamily = BrandFace,
         // Airbnb's weight and ink, and lower under the handle at the bar
         // (MapTab.swift countStrip; Hidde, 2026-11-30: "maak ook de tekst niet zo dik").

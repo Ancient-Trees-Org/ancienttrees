@@ -86,7 +86,9 @@ export function cityMapScript(
   lang = "en",
   /** One map (lib/one-map.ts): leaving the city turns the panel into the
    *  map's trees in view (city-view-js.ts). */
-  oneMap?: { explorePath: string; words: CityViewWords }
+  oneMap?: { explorePath: string; words: CityViewWords },
+  /** The city's name as its page heads it, written on the map (placeName). */
+  placeName = ""
 ): string {
   void otherCities;
   // The city is a place view of the one map page script (map-page-script.ts,
@@ -94,6 +96,6 @@ export function cityMapScript(
   return mapPageScript({
     lang, markers, center, zoom: 10.5,
     home: homeBounds(inTown && inTown.length >= 2 ? inTown : markers),
-    maxZoom: 13, walks, route, oneMap,
+    maxZoom: 13, walks, route, oneMap, placeName,
   });
 }

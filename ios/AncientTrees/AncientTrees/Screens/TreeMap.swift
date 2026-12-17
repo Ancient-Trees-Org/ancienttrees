@@ -81,6 +81,15 @@ struct TreeMap: UIViewRepresentable {
     var onTapEmpty: (() -> Void)? = nil
     /// The one dropped pin, drawn with the map's own marker, or nil.
     var dropped: CLLocationCoordinate2D? = nil
+    /// THE PLACE'S NAME ON THE MAP (Hidde, 2026-12-17, "Ja, bouw het", after
+    /// tapping Ede on Android build 16: "nergens op de kaart staat Ede"): the
+    /// city or country you searched, written above the pins, as Airbnb, Apple
+    /// Maps and Google Maps name a searched place on the map itself
+    /// (drafts/design-2026-12-17-place-name). The style's own label sits under
+    /// our pins and gives way to them. nil draws nothing; MapTab passes it
+    /// while the search holds, so your own move takes it away. The website's
+    /// atPlaceLabel and Android's placeLabel draw the same.
+    var placeLabel: (name: String, at: CLLocationCoordinate2D)? = nil
     /// A new token presses the map's own locate button: tapping the Map tab
     /// while on it (Hidde, 2026-11-22, "3 makes sense").
     var recentreToken: UUID? = nil
@@ -340,6 +349,7 @@ struct TreeMap: UIViewRepresentable {
         let map = container.map
         context.coordinator.parent = self
         context.coordinator.syncDropped(on: map)
+        context.coordinator.syncPlaceLabel(on: map)
         if recentreToken != context.coordinator.recentreToken {
             let first = context.coordinator.recentreToken == nil && recentreToken == nil
             context.coordinator.recentreToken = recentreToken
@@ -977,10 +987,57 @@ struct TreeMap: UIViewRepresentable {
             }
         }
 
+        /// The place's name (`placeLabel`): one annotation, like the dropped
+        /// pin, so it stands above every tree pin.
+        var placePin: MLNPointAnnotation?
+        @MainActor
+        func syncPlaceLabel(on map: MLNMapView) {
+            let want = parent.placeLabel
+            if let pin = placePin, let w = want, pin.title == w.name,
+               pin.coordinate.latitude == w.at.latitude, pin.coordinate.longitude == w.at.longitude { return }
+            if want == nil, placePin == nil { return }
+            if let pin = placePin { map.removeAnnotation(pin); placePin = nil }
+            if let w = want {
+                let pin = MLNPointAnnotation()
+                pin.coordinate = w.at
+                pin.title = w.name
+                placePin = pin
+                map.addAnnotation(pin)
+            }
+        }
+
+        /// The name in the map style's own city label colours (label_city in
+        /// map-style.json and map-style-dark.json), a halo of the map's ground
+        /// round it, never in the way of a tap on a pin under it.
+        static func placeLabelView(_ name: String) -> MLNAnnotationView {
+            let v = MLNAnnotationView(reuseIdentifier: "place-label")
+            let label = UILabel()
+            label.text = name
+            label.font = UIFont(name: "Gabarito-Bold", size: 16) ?? .systemFont(ofSize: 16, weight: .semibold)
+            label.textColor = UIColor { $0.userInterfaceStyle == .dark
+                ? UIColor(red: 0xE6 / 255, green: 0xEA / 255, blue: 0xDD / 255, alpha: 1)
+                : UIColor(red: 0x26 / 255, green: 0x30 / 255, blue: 0x1E / 255, alpha: 1) }
+            label.layer.shadowColor = UIColor { $0.userInterfaceStyle == .dark
+                ? UIColor(red: 0x22 / 255, green: 0x25 / 255, blue: 0x28 / 255, alpha: 1)
+                : UIColor(red: 0xF7 / 255, green: 0xF6 / 255, blue: 0xF1 / 255, alpha: 1) }.cgColor
+            label.layer.shadowOpacity = 1
+            label.layer.shadowRadius = 2
+            label.layer.shadowOffset = .zero
+            label.sizeToFit()
+            v.frame = label.bounds
+            v.addSubview(label)
+            v.isUserInteractionEnabled = false
+            v.isAccessibilityElement = false
+            return v
+        }
+
         /// The pin as a VIEW, so it stands above every tree pin the map
         /// draws (a drawn annotation sat under them). Apple Maps' dropped pin:
         /// a red disc with the pin glyph on a short point, from SF Symbols.
         func mapView(_ mapView: MLNMapView, viewFor annotation: MLNAnnotation) -> MLNAnnotationView? {
+            if let place = placePin, annotation === place {
+                return Self.placeLabelView(place.title ?? "")
+            }
             guard let pin = droppedPin, annotation === pin else { return nil }
             let v = MLNAnnotationView(reuseIdentifier: "dropped")
             let size: CGFloat = 40
@@ -1596,6 +1653,29 @@ enum MapLayers {
         style.addLayer(layer)
     }
 
+    /// PLACE NAMES WIN OVER THE SMALL DOTS (Hidde, 2026-12-17, "Ja, bouw het",
+    /// on Baarn and Munich with no town name on the map). MapLibre places the
+    /// symbols of the top layer first, so dots drawn above the style's place
+    /// labels took their room and the town's name went. Under the labels, a
+    /// dot gives way to a town's name instead; the full pins stay above and
+    /// still win. Where the dot rule is off every dot stays, so nothing moves.
+    /// Android (TreeMapView.kt) and the website (circle dots never collide)
+    /// keep the same order.
+    static let placeNameLayers = ["label_other", "label_village", "label_town", "label_state",
+                                  "label_city", "label_city_capital"]
+
+    private static func addFreshUnderPlaceNames(_ layer: MLNStyleLayer, on style: MLNStyle, declutter: Bool) {
+        guard declutter,
+              let lowest = placeNameLayers.lazy.compactMap({ style.layer(withIdentifier: $0) }).first else {
+            addFresh(layer, on: style)
+            return
+        }
+        if let old = style.layer(withIdentifier: layer.identifier) {
+            style.removeLayer(old)
+        }
+        style.insertLayer(layer, below: lowest)
+    }
+
     /// Points the big pin at one tree, or at none.
     static func select(_ id: String?, on style: MLNStyle) {
         let st = state(for: style)
@@ -2119,9 +2199,9 @@ enum MapLayers {
             let mini = dotLayerFor(miniLayer, image: miniImageName)
             mini.predicate = NSPredicate(format: "(at_kind == 'tree' AND mini == YES) OR at_kind == 'mine'")
             mini.maximumZoomLevel = Float(farZoom)
-            addFresh(mini, on: style)
+            addFreshUnderPlaceNames(mini, on: style, declutter: declutter)
         }
-        addFresh(dots, on: style)
+        addFreshUnderPlaceNames(dots, on: style, declutter: declutter)
 
         // THE PIN, placed by MapLibre: see pinDistance. Overlap is allowed
         // only where the dot rule is off (a tree's page, a walk, the picker).

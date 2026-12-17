@@ -17,6 +17,11 @@
         <item quantity="one">1 tree</item>
         <item quantity="other">%1$d trees</item>
     </plurals>
+    <!-- The count with the searched place while the search holds (Airbnb's "1000+ homes in Ede", 2026-12-17); MapTab.swift "%lld trees in %@". -->
+    <plurals name="trees_in_place">
+        <item quantity="one">1 tree in %2$s</item>
+        <item quantity="other">%1$d trees in %2$s</item>
+    </plurals>
     <!-- sign-in -->
     <string name="signin_title">Keep your trees on every device</string>
     <string name="signin_sub">An account keeps what you collect and save.</string>

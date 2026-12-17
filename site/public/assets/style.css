@@ -1862,6 +1862,12 @@ footer { border-top: 1px solid var(--cream-dark); }
 /* Restated after the two lines above, which have the same weight and used to
    win, so the selected pin sat at z 2 beside its neighbours (2026-11-04). */
 .pin-tree.active { z-index: 5; }
+/* The searched or opened place's name on the map (map-page-script.ts
+   atPlaceLabel, 2026-12-17): above the pins (z 2), under a chosen one (z 5),
+   in the map style's own city label colour and halo, never in the way of a tap. */
+.place-label { z-index: 4; pointer-events: none; white-space: nowrap; color: #26301E;
+  font: 600 17px/1.1 var(--sans); letter-spacing: 0.01em;
+  text-shadow: 0 0 2px #F7F6F1, 0 0 2px #F7F6F1, 0 0 4px #F7F6F1, 0 0 4px #F7F6F1; }
 .pin-tree.pin-mini svg, .pin-tree.pin-mini .pin-got, .pin-tree.pin-mini .pin-fav, .pin-tree.pin-mini .pin-ticket,
 .pin-tree.pin-mini .pin-bits { display: none; }
 /* TREES ON ONE SPOT (2026-10-15): one bubble, the explore map's cluster drawn

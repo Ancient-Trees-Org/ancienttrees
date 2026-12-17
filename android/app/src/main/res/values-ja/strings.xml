@@ -15,6 +15,9 @@
     <plurals name="trees_in_view">
         <item quantity="other">%1$d本</item>
     </plurals>
+    <plurals name="trees_in_place">
+        <item quantity="other">%2$sの木 %1$d本</item>
+    </plurals>
     <!-- sign-in -->
     <string name="signin_title">どの端末でも自分の木を見られる</string>
     <string name="signin_sub">アカウントがあれば、集めた木や保存した木が残ります。</string>

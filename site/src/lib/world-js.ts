@@ -174,6 +174,9 @@ window.atMapPlace = function(kind, key) {
     var st = window.atSheetTop ? window.atSheetTop() : null;
     if (st !== null && st < mr.bottom) { lift = Math.min(mr.bottom - st, mr.height * 0.6); }
   } catch (e) {}
+  // Its name on the map above the pins while the search holds
+  // (map-page-script.ts atPlaceLabel; Airbnb's place label).
+  atPlaceLabel(key, b.getCenter());
   var fit = { padding: {top: 100, left: 40, right: 40, bottom: 40 + lift}, maxZoom: 9 };
   _searchFit = true;
   // Before the map has loaded an animation waits for it (seconds on a
@@ -286,6 +289,7 @@ function _endSearch(clearField) {
   if (!FOCUS) { return; }
   FOCUS = null;
   _headFor(null);
+  atPlaceLabel(null);
   // Both fields that search this map: the panel's (phone) and the bar's
   // (desktop, AllTrails' way, 2026-11-22).
   if (clearField) {

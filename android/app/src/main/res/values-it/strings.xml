@@ -16,6 +16,10 @@
         <item quantity="one">1 albero</item>
         <item quantity="other">%1$d alberi</item>
     </plurals>
+    <plurals name="trees_in_place">
+        <item quantity="one">1 albero di %2$s</item>
+        <item quantity="other">%1$d alberi di %2$s</item>
+    </plurals>
     <!-- sign-in -->
     <string name="signin_title">I tuoi alberi su ogni dispositivo</string>
     <string name="signin_sub">Con un account conservi gli alberi che collezioni e salvi.</string>
