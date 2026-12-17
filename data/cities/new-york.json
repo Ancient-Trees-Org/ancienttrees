@@ -3878,8 +3878,8 @@
       "age_basis": "source",
       "location": {
         "address": "Inside the park wall along Central Park West, around West 100th Street, Central Park, New York, NY",
-        "latitude": 40.794457,
-        "longitude": -73.962569,
+        "latitude": 40.7947772329101,
+        "longitude": -73.9621615585019,
         "neighbourhood": "Central Park, Manhattan"
       },
       "story": "Two Osage oranges just inside the wall of Central Park, near West 100th Street. The species grew wild only in a small corner of Texas, Oklahoma and Arkansas, and its springy wood was prized for hunting bows. Before barbed wire, settlers planted it by the million as living hedges. In autumn it drops wrinkled green fruit as big as a grapefruit.",
@@ -3891,13 +3891,12 @@
         "date": "2026-12-11"
       },
       "curation_status": "flagged",
-      "location_precision": "confirmed",
+      "location_precision": "approximate",
       "pin_source": {
-        "kind": "reader GPS fix",
-        "sighting_id": "b974d77a-1428-4ab0-94d5-76b63745b846",
-        "moved_m": 49,
-        "date": "2026-12-16",
-        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "a0c2d721-3b5e-46da-924a-44fc64913b4d",
+        "date": "2026-12-11",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix. Back here on 2026-12-17: the GPS fix of 2026-12-16 came with a photograph that may show another tree (sighting b974d77a, held)."
       },
       "verify_notes": "2026-12-11 reader judge: sent by a reader through the app (sighting a0c2d721-3b5e-46da-924a-44fc64913b4d), named 'Osage Orange in New York', species 'Osage Orange', age 'Over 50 years', note '2 Osage orange trees .. edge of park', hand-placed pin. Photograph viewed: a stand of park-edge trees inside the low wall along Central Park West, the middle one with dark, crooked, twisting limbs, the others still holding narrow yellow-green leaves, dried meadow plants in front, apartment buildings across the avenue, blue sky, daylight, colour. Nearest tree of ours 415 m off; no register entry within 100 m and no encyclopaedia article within 300 m (corroborate: unlisted). Not our Osage orange nyc_031, which is in Marcus Garvey Park. Published under the closed list for a reader's tree; the photograph does not single out one trunk, so the recognition line leans on the species' bark, thorns and fruit. The age is theirs.",
       "photo": {
@@ -3914,23 +3913,7 @@
         "taken_month_basis": "the photograph's own date",
         "note": "Photographed by a reader and sent through the app (2026-12-11); viewed and approved on 2026-12-11: a stand of park-edge trees inside the low wall along Central Park West, the middle one with dark, crooked, twisting limbs, the others still holding narrow yellow-green leaves, dried meadow plants in front, apartment buildings across the avenue, blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
         "season_seen": "turning"
-      },
-      "photos": [
-        {
-          "url": "https://ancienttrees.app/photos/nyc_146-the-osage-oranges-by-central-park-west-b974d77a.jpg",
-          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
-          "attribution": null,
-          "status": "approved",
-          "width": 1200,
-          "height": 1600,
-          "taken_month": 12,
-          "season_seen": "bare",
-          "source": "contributor",
-          "contributor_user_id": "p_a94e34ccafeeffaec7bf9e05",
-          "sighting_id": "b974d77a-1428-4ab0-94d5-76b63745b846",
-          "note": "Photographed by a reader and sent through the app (2026-12-16); a viewing pass approved it on 2026-12-16: The same reader's closer view of the Osage oranges inside the park wall on Central Park West: a crooked tree with dark twisting limbs and furrowed reddish-brown bark, the wall and the brick apartment towers across the avenue behind. Bare, grey sky, so the daylight lead in colour stays; this one joins the gallery. Species seen: crooked, twisting dark limbs, furrowed orange-brown bark, a few last yellow leaves; bare winter crown. Fits the description: just inside the low stone park wall, crooked trees with dark twisting limbs, apartment buildings across Central Park West. Beside the photographs on the page: Same low stone wall with the brick towers of Central Park West behind it, the same crooked, twisting dark limbs in a stand of park-edge trees; ours is the wider autumn view from the meadow side, this one closer and in winter. Sent by the same reader who added the tree... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
-        }
-      ]
+      }
     },
     {
       "id": "nyc_147",

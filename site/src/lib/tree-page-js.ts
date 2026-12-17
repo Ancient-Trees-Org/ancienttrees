@@ -85,12 +85,21 @@ if (mapEl) {
       location.href = '/' + p.cs + '#tree=' + encodeURIComponent(p.id);
       return true;
     },
-    ready: function (p) { p.setData(AROUND); }
+    ready: function (p) {
+      p.setData(AROUND);
+      // The tree of this page is the chosen pin, full and moss, and its
+      // neighbours make room (tree-pins-js.ts); a tree with no pin of its
+      // own on the map keeps the plain dot (2026-12-17, pins-around.ts).
+      if (AROUND.some(function (f) { return f.properties.id === TREE_ID; })) { p.select(TREE_ID); }
+      else { ownDot(); }
+    }
   });
   map = T.map;
-  var dot = document.createElement('div');
-  dot.className = 'pin pin-dot';
-  new maplibregl.Marker({ element: dot }).setLngLat([LNG, LAT]).addTo(map);
+  function ownDot() {
+    var dot = document.createElement('div');
+    dot.className = 'pin pin-dot';
+    new maplibregl.Marker({ element: dot }).setLngLat([LNG, LAT]).addTo(map);
+  }
   map.on('load', function () { map.resize(); });
   // THE MAP AROUND IT (Hidde, 2026-11-01: "should be showing a view of the
   // actual map which you can then click"). The small map was one dot on a

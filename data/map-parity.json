@@ -661,6 +661,16 @@
    "android": "SpeciesShown.name() in feed/SpeciesSearch.kt, used by MapTab's species chip and card meta, TreeRows and MapSearch; Tree.shownName on MapTab, MapSearch, TreeMapPage",
    "status": "one-sided",
    "why": "A phone has one app language and prints in it; a web page has its language in its URL, and the pages in other languages already print their overlay's species names, so the website has nothing to follow"
+  },
+  {
+   "what": "The tree page's small map draws the page's own tree as the chosen pin, its neighbours around it",
+   "since": "2026-12-17",
+   "web": "tree-page-js.ts selects the tree in its AROUND rows (pins-around.ts keeps it, first); a dot only for a tree without a pin of its own; pagecheck TREE_VIEW_WALK checks one chosen pin",
+   "ios": "MapInset.swift draws a snapshot of the tree alone as a moss dot, no neighbours, so no other pin can be read as it",
+   "android": "MapInset.kt the same as the iPhone",
+   "status": "one-sided",
+   "owed": "",
+   "why": "Only the website's small map draws the neighbours that made the page's own dot look like the lesser tree (Hidde, 2026-12-17, the Ashcombe Sweet Chestnut)"
   }
  ]
 }

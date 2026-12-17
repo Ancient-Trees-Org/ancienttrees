@@ -2982,6 +2982,15 @@
      "city_slug": "hong-kong",
      "display_name": null,
      "live": "2026-12-15"
+    },
+    {
+     "sighting_id": "84031c2b-d4a2-4005-aaa0-384cc4f7a7a4",
+     "tree_id": "hkg_022",
+     "tree_name": "The Mountain Fig of Victoria Park",
+     "city": "Hong Kong",
+     "city_slug": "hong-kong",
+     "display_name": null,
+     "live": "2026-12-17"
     }
    ],
    "sent": [
@@ -4762,6 +4771,17 @@
      "sighting_id": "4a0d6fdd-4e35-44da-8fdc-383ccdb4b29c",
      "tree_id": "not_001",
      "mailed": "2026-12-16"
+    }
+   ]
+  },
+  "p_88c227c08e0a1f0a0515622c": {
+   "last": "2026-12-17",
+   "pending": [],
+   "sent": [
+    {
+     "sighting_id": "cb78dcb0-2ce0-4e0f-88e3-f75684c36ce9",
+     "tree_id": "rot_017",
+     "mailed": "2026-12-17"
     }
    ]
   }

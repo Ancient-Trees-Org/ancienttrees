@@ -51,7 +51,8 @@ function km(lat1: number, lng1: number, lat2: number, lng2: number) {
   return 12742 * Math.asin(Math.sqrt(a));
 }
 
-/** The trees within RADIUS_KM of a point, nearest first, the tree itself left out. */
+/** The trees within RADIUS_KM of a point, nearest first, the tree itself first
+ * of all: the page draws it as the chosen pin (2026-12-17, below). */
 export async function pinsAround(lat: number, lng: number, id: string): Promise<AroundRow[]> {
   if (!index) index = build();
   const grid = await index;
@@ -63,8 +64,11 @@ export async function pinsAround(lat: number, lng: number, id: string): Promise<
   for (let dy = -1; dy <= 1; dy++) {
     for (let dx = -wide; dx <= wide; dx++) {
       for (const row of grid.get(`${cy + dy}:${cx + dx}`) ?? []) {
-        if (row[0] === id) continue;
-        const d = km(lat, lng, row[2], row[1]);
+        // THE TREE ITSELF IS THE CHOSEN PIN, never a dot beside a neighbour's
+        // full pin (Hidde, 2026-12-17, "Ja, pas aan": on the Ashcombe Sweet
+        // Chestnut the lawn chestnut 60 m away took the pin and the page's own
+        // tree was the small dot, so the pin read as this tree).
+        const d = row[0] === id ? -1 : km(lat, lng, row[2], row[1]);
         if (d <= RADIUS_KM) found.push([d, row]);
       }
     }

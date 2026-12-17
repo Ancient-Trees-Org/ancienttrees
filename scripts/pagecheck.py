@@ -380,6 +380,8 @@ def walk(browser, base, path, embedded, size):
 # pagina ... het zijn andere views op hetzelfde script"): the small map in a
 # tree page's side card draws the trees around it as every map does, carries
 # no buttons of its own, and a tap on a neighbour opens it on its city's map.
+# The page's own tree is the chosen pin among them, never a dot beside a
+# neighbour's full pin (Hidde, 2026-12-17).
 # The Wertheimpark wingnut has four trees inside that small frame.
 TREE_VIEW_WALK = ("/amsterdam/wertheimpark-wingnut", "/amsterdam#tree=")
 
@@ -395,7 +397,7 @@ def walk_tree_view(browser, base):
             return None
         try:
             page.wait_for_function(
-                "() => document.querySelectorAll('.td-side-map .maplibregl-marker.pin-tree').length >= 2",
+                "() => document.querySelectorAll('.td-side-map .maplibregl-marker.pin-tree:not(.active)').length >= 2",
                 timeout=25000)
         except Exception:
             return ["the small map drew no trees around this one within 25 seconds"]
@@ -405,13 +407,17 @@ def walk_tree_view(browser, base):
         time.sleep(1.5)
         s = page.evaluate("""() => {
           const box = document.querySelector('.td-side-map').getBoundingClientRect();
-          const pins = Array.from(document.querySelectorAll('.td-side-map .maplibregl-marker.pin-tree')).map(m => {
+          const own = document.querySelectorAll('.td-side-map .maplibregl-marker.pin-tree.active').length;
+          const pins = Array.from(document.querySelectorAll('.td-side-map .maplibregl-marker.pin-tree:not(.active)')).map(m => {
             const b = m.getBoundingClientRect();
             return {x: b.left + b.width / 2, y: b.top + b.height / 2, pos: getComputedStyle(m).position};
           });
-          return {box: {l: box.left, t: box.top, r: box.right, b: box.bottom}, pins: pins,
+          return {box: {l: box.left, t: box.top, r: box.right, b: box.bottom}, pins: pins, own: own,
                   buttons: document.querySelectorAll('.td-side-map .maplibregl-ctrl-zoom-in, .td-side-map .maplibregl-ctrl-geolocate').length};
         }""")
+        # The page's own tree is the chosen pin (2026-12-17, the Ashcombe chestnut).
+        if s["own"] != 1:
+            bad.append("the page's own tree is not the one chosen pin on its small map (%d)" % s["own"])
         if s["buttons"]:
             bad.append("the small map carries %d map button(s); it has none" % s["buttons"])
         if any(p["pos"] != "absolute" for p in s["pins"]):

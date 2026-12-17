@@ -100,22 +100,42 @@ object SpeciesSearch {
  * English common name (hard rule 9). No name in the language prints the English.
  */
 object SpeciesShown {
-    @Volatile private var names: Map<String, String> = emptyMap()
+    @Volatile private var rows: List<SpeciesNameRow> = emptyList()
+    /** A test's language; the app always follows [language]. */
+    @Volatile private var pinned: String? = null
+    @Volatile private var cached: Pair<String, Map<String, String>>? = null
 
     /** The app's own language (its screens follow the phone, or the per-app Language setting). */
     val language: String get() = java.util.Locale.getDefault().language
 
-    /** Called once per catalogue. A species row wins over a genus of the same English name (Castanea is also "Sweet Chestnut"). */
-    fun load(rows: List<SpeciesNameRow>, language: String = this.language) {
-        if (language == "en") { names = emptyMap(); return }
+    /**
+     * Called once per catalogue. The names are picked per language when a screen asks
+     * (Hidde's Samsung, 2026-12-17): Android's per-app Language setting keeps the process,
+     * so the catalogue is not built again, and the titles turned Japanese while every
+     * species stayed in the language the app had started in.
+     */
+    fun load(rows: List<SpeciesNameRow>, language: String? = null) {
+        this.rows = rows
+        pinned = language
+        cached = null
+    }
+
+    /** A species row wins over a genus of the same English name (Castanea is also "Sweet Chestnut"). */
+    private fun names(): Map<String, String> {
+        val lang = pinned ?: language
+        cached?.let { (l, m) -> if (l == lang) return m }
         val out = HashMap<String, String>()
-        for (r in rows) if (r.isGenus) r.s[language]?.let { out[r.c] = it }
-        for (r in rows) if (!r.isGenus) r.s[language]?.let { out[r.c] = it }
-        names = out
+        if (lang != "en") {
+            val all = rows
+            for (r in all) if (r.isGenus) r.s[lang]?.let { out[r.c] = it }
+            for (r in all) if (!r.isGenus) r.s[lang]?.let { out[r.c] = it }
+        }
+        cached = lang to out
+        return out
     }
 
     /** Our English common name in, the printed name out. */
-    fun name(common: String): String = names[common] ?: common
+    fun name(common: String): String = names()[common] ?: common
 
     /** "Pedunculate Oak (Quercus robur)" in, "Zomereik (Quercus robur)" out. */
     fun species(value: String): String {

@@ -71,6 +71,65 @@
    "agreed": null
   },
   {
+   "id": "sight:cb78dcb0-2ce0-4e0f-88e3-f75684c36ce9",
+   "seen": "2026-12-17",
+   "kind": "photo of a tree we map",
+   "tree": "The Wilhelmina Chestnut of Noordereiland",
+   "city": "Rotterdam",
+   "species": "Horse Chestnut (Aesculus hippocastanum)",
+   "photo": "out/sightings/cb78dcb0-2ce0-4e0f-88e3-f75684c36ce9.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Horse Chestnut (Aesculus hippocastanum)"
+   },
+   "verdict": "publish",
+   "reason": "Looked at the photograph: the whole old horse chestnut, bare in winter, beside the Hoffmanplein fountain; the tree's first photograph, now its lead",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:84031c2b-d4a2-4005-aaa0-384cc4f7a7a4",
+   "seen": "2026-12-17",
+   "kind": "photo of a tree we map",
+   "tree": "The Mountain Fig of Victoria Park",
+   "city": "Hong Kong",
+   "species": "Council Tree (Ficus altissima)",
+   "photo": "out/sightings/84031c2b-d4a2-4005-aaa0-384cc4f7a7a4.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 4,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Council Tree (Ficus altissima)"
+   },
+   "verdict": "publish",
+   "reason": "Looked at the photograph: the whole fig with its pillar roots, tag and stone, same trunk as our lead by a blind second look too; added to the gallery",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "tip:2657",
+   "seen": "2026-12-17",
+   "kind": "a tip without a photograph",
+   "tree": "F0CCEC48-2603-4C0C-8B53-9B2C9A1E30CA",
+   "city": "",
+   "species": null,
+   "photo": null,
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "verdict": "lead",
+   "reason": "App row sent 2026-12-17 09:24 with a hand-placed pin in south Shropshire (52.52949, -2.93937), no words and no photograph or sighting on the server yet (likely still uploading). Judged from the photograph when the sighting arrives through the intake; without one it has neither a GPS fix nor a photograph to go live on.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:60f9ae3d-1082-4ab1-b5e0-e458670b4b0d",
    "seen": "2026-12-16",
    "kind": "photo of a tree we map",
@@ -369,8 +428,8 @@
    },
    "verdict": "publish",
    "reason": "Photograph viewed and laid beside the page's photo: the same crooked, twisting Osage oranges inside the park wall on Central Park West, the brick towers across the avenue behind, bare in winter. Into nyc_146's gallery behind the daylight lead; the photo's fix moved the hand-placed pin 49 m.",
-   "hidde": null,
-   "agreed": null
+   "hidde": "volgens mij heb je weer eens niet dezelfde bomen bij elkaar gezet hoe verbeteren we dit systeem",
+   "agreed": false
   },
   {
    "id": "sight:30f38b50-f078-416c-8c98-51337c5aa30c",

@@ -1,6 +1,22 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-17 reader judge: an app tree whose photograph has not arrived yet
+
+- Nothing went live this run. The one new row, tip:2657 (an app tree sent 09:24 UTC with a pin placed by hand in south Shropshire and no words), has no sighting or photograph on the server yet; the intake found nothing new. Verdict `lead`: it gets judged from the photograph when the intake files it.
+- Nothing else open: no copyright notices, queued photographs, reports, note checks, reader edits, feedback or mailed words; `reader_backlog.py --unjudged` empty at start and end. The 33 old owner-account and 2026-09 leads in _sightings.json are untouched, as before.
+
+## 2026-12-17 reader judge: the Wilhelmina Chestnut's first photograph, a second fig photo in Hong Kong, a Rotterdam pin
+
+- **Live**: rot_017, the Wilhelmina Chestnut of Noordereiland (Rotterdam), has its first photograph: a reader's, the whole bare chestnut beside the Hoffmanplein fountain, now its lead (filed as bare, December).
+- **Live**: hkg_022, the Mountain Fig of Victoria Park, a second reader's photograph of the whole fig, added to its gallery; same trunk by my look and the blind trunk-blind look (the tagged central trunk and its fan of limbs).
+- **Pin**: report 1000213 moved rot_017's approximate pin 9 m by hand; taken, kept approximate, standard pin thank-you sent.
+- Nothing else open: no copyright notices, note checks, reader edits, feedback or tips; `reader_backlog.py --unjudged` empty at start and end. The 33 old leads without a hold in data/leads/_sightings.json are owner-account and 2026-09 Nara/Kyushu rows, as before; not touched.
+
+## 2026-12-17 session: a tree page's small map shows the page's own tree as the chosen pin
+
+- **Changed** (website): on a tree page the small map drew the tree itself as a small dot and its neighbours as full pins, so on the Ashcombe Sweet Chestnut the lawn chestnut 60 m away looked like the page's tree. The page's own tree is now the chosen pin, full and moss, and the neighbours make room around it (Hidde: "Ja, pas aan"). The phones' small map shows the tree alone, so nothing to change there (data/map-parity.json). pagecheck's tree view walk checks it before every deploy.
+
 
 **Older entries live in the archive**, moved by `scripts/archive_logs.py`, nothing deleted:
 
@@ -13,6 +29,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-17 session: a reader's photo joins a tree only on the trunk itself, and a blind second look agrees
+
+Product: the winter photograph on the Osage oranges by Central Park West (nyc_146, sighting b974d77a) is off the page and held, and the pin is back where the reader first placed it (approximate), since the 49 m move came from that photo's fix. Hidde: "volgens mij heb je weer eens niet dezelfde bomen bij elkaar gezet". The judge had matched it on the wall and towers behind, which line all of Central Park West.
+
+The gate in scripts/sightings_publish.py now asks for more than filled fields: a same-trunk "yes" names an `anchor` on the tree itself (refused when it names only setting); `--compare` also writes an unlabelled blind sheet that the new `trunk-blind` agent (.claude/agents/trunk-blind.md) judges without name, place or story, and its "yes" is needed too; "cannot_tell" reaches the gallery only for a close-up, night or a crowd; a lead showing no one tree compares with nothing. Tried on this very photo: the blind look answered cannot_tell, "B1 shows a stand of trees", so the gate would have held it. reader-judge.yml may now start subagents (Task, Agent). Test scripts/test_same_trunk.py, qa `check_a_new_photo_is_the_same_trunk()`. Open: the blind agent is independent by instruction only; a direct API call would make it machine-independent and needs a key from Hidde.
+
 ## 2026-12-17 night run (06:11 window): same picture, nothing shipped
 
 Rung 2 again. Smoke's 12-16 23:09 failure is five missing map canvases at once (aarhus city, a tree page, explore, a country), so a runner WebGL flake; live page check and deploy are green. Re-dispatch still 403 for this token, so a Mac or Hidde session must re-run it. iOS still fails only the TRAIL on 'Collect', Mac work. Open WEB bug (Seasons tile): the website half is already fixed in 15a832818; the row stays open for the iPhone and Android rows. Shelf: 0 READY leads, own research paused, enrich nothing to do. No tree work, nothing committed but this entry. For Hidde: Dependabot branches astro 7.5.0 and supabase-js 2.120.0 still wait for a CI build and a hand merge.
@@ -197,6 +219,7 @@ Rung 2 applied (health.py exit 1). Smoke: the 2026-12-16 23:09 scheduled run fai
 - **SignInFormWalk's hang explained**: the test tapped a send button that was out of sight while the keyboard rose. It waits until the button stands still in sight; eleven first starts of eleven.
 - **Bundle 16 is built from 431df58aa** (sha256 684f093f), not uploaded; CI run 49834962991 is green on its second attempt. The first had SignedInRoundTrip red once (a saved tree not shown after reopening); 12 of 12 on the Mac since, cause not proven.
 - **For 17**: MainActivity reads the saves once after sign-in and asks again only on My trees, so one missed read at launch shows saved trees as not saved elsewhere. Ask again on every tab.
+- **Species names follow a language changed while the app runs** (Hidde's Samsung, 2026-12-17: Japanese titles over "European Yew", then Dutch titles over Japanese species). SpeciesShown keeps the rows and picks the names per language when asked; the per-app Language setting keeps the process, so loading once per catalogue held the start language. Fixed in 16, SpeciesSearchTest.theNamesFollowALanguageChangedWhileTheAppRuns.
 - **Not in 16**: the redesigned tree page. It is a design (drafts/design-2026-12-14-tree-page), built nowhere yet.
 
 ## 2026-12-16 reader judge: the Carshalton Park lawn chestnut is a tree of its own

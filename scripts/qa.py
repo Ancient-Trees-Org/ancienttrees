@@ -1218,6 +1218,19 @@ def check_a_replaced_lead_is_the_same_tree():
     return []
 
 
+def check_a_new_photo_is_the_same_trunk():
+    """A reader's photograph joins a tree's page only on a feature of the tree
+    itself, never its setting, and with a blind second look agreeing:
+    scripts/test_same_trunk.py (no network). 2026-12-17, nyc_146."""
+    import subprocess
+    root = Path(__file__).resolve().parent.parent
+    r = subprocess.run([sys.executable, str(root / "scripts" / "test_same_trunk.py")],
+                       capture_output=True, text=True, cwd=root, timeout=120)
+    if r.returncode:
+        return ["scripts/test_same_trunk.py fails: " + (r.stdout + r.stderr).strip()[-400:]]
+    return []
+
+
 def check_one_faulty_place_never_stops_the_site():
     """deploy.yml runs its four gates through scripts/hold_places.py, so a
     fault in one place holds that place and not the site (Hidde, 2026-12-15,
@@ -6327,6 +6340,7 @@ def main():
         check_nothing_mailed_is_lost,
         check_a_readers_lead_is_never_lost,
         check_a_replaced_lead_is_the_same_tree,
+        check_a_new_photo_is_the_same_trunk,
         check_one_faulty_place_never_stops_the_site,
         check_sign_in_buttons_never_grey_while_one_works,
         check_the_copyright_route_holds,

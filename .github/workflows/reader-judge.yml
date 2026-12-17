@@ -41,7 +41,10 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  JUDGE_ALLOWED: "Bash(git:*),Bash(python3:*),Bash(ls:*),Bash(cat:*),Bash(head:*),Bash(tail:*),Bash(wc:*),Bash(grep:*),Bash(date:*),Bash(curl:*),Bash(mkdir:*),Bash(cp:*),Read,Write,Edit,Glob,Grep,WebSearch,WebFetch"
+  JUDGE_ALLOWED: "Bash(git:*),Bash(python3:*),Bash(ls:*),Bash(cat:*),Bash(head:*),Bash(tail:*),Bash(wc:*),Bash(grep:*),Bash(date:*),Bash(curl:*),Bash(mkdir:*),Bash(cp:*),Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Task,Agent"
+  # Task/Agent: the judge hands each blind sheet to the trunk-blind agent
+  # (.claude/agents/trunk-blind.md), which sees no name, place or story; a
+  # same-trunk "yes" goes up only on its "yes" too (2026-12-17, nyc_146).
   JUDGE_DISALLOWED: "Bash(rm:*),Bash(sudo:*),Bash(gh repo:*),Bash(gh secret:*),Bash(gh auth:*),Bash(git clean:*),Bash(git reset --hard:*),Monitor"
   # Judging photographs is judgement work, which stays on Opus (CLAUDE.md
   # "Research": photo-judge runs on Opus by design).

@@ -58,7 +58,16 @@ compare trunk, habit, height and setting. Being close to our pin is never
 evidence that it is the same tree. Give `compared_with` (the names printed),
 `same_tree_seen` and `same_tree` (yes / no / cannot_tell); the script refuses
 an approval without them. A visible conflict is "no", and the verdict is
-`other_tree` or `hold`.
+`other_tree` or `hold`. **The setting is not the tree** (Hidde, 2026-12-17, the
+Osage oranges by Central Park West): a "yes" carries `anchor` {feature, in_new,
+in_old}, one thing about the tree itself (a fork, a lean, a scar, a limb) and
+where it is in each photograph; a wall, building or path is shared by many
+trees and is refused. When our photograph shows a stand of trees and no one
+tree, say `old_shows_one_tree: "no"`. Then hand the printed blind sheet, and
+only that path, to the `trunk-blind` agent; never tell it the tree, the place,
+the story or your own view. A "yes" goes up only when its answer is "yes" too.
+"cannot_tell" carries `cannot_tell_why` (close_up, night, crowd); another view
+of the whole tree that you cannot match is a hold.
 
 **Reader photographs of a tree that already has a lead: embrace them (Hidde,
 2026-11-06: "as long as its sort of the tree - we can be picky later").** If
