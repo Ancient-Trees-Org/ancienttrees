@@ -4695,15 +4695,13 @@ body:has(.tree-page) { padding-bottom: calc(70px + env(safe-area-inset-bottom));
   .tree-page > .td-tools { grid-row: 2; grid-column: 1 / -1; align-self: center; margin: 0; gap: 10px; }
   .tree-page > .td-hero { grid-row: 3; margin-top: 12px; }
   /* ONE PAIR OF COLUMNS DOWN THE PAGE (Hidde, 2026-12-17). Left the story,
-     then the tree's year; right Getting there, then the ask for a note. A real
-     note goes first ("moet die note niet veel hoger en belangrijker"). Row 5
-     takes what is left, so each column simply runs on. */
+     then the tree's year; right the notes, or the ask for one, above Getting
+     there, the phone's order ("moet die note niet veel hoger en
+     belangrijker"). Row 5 takes what is left, so each column simply runs on. */
   main.content-page.tree-page { grid-template-rows: auto auto auto auto 1fr; }
   .tree-page > .td-body { grid-row: 4 / span 2; grid-column: 1; margin-top: 28px; }
-  .tree-page > .td-side { grid-row: 4; grid-column: 2; margin-top: 28px; }
-  .tree-page > .td-notes { grid-row: 5 / span 2; grid-column: 2; margin-top: 36px; }
-  .tree-page:has(> .td-notes .td-notes-list) > .td-notes { grid-row: 4; margin-top: 28px; }
-  .tree-page:has(> .td-notes .td-notes-list) > .td-side { grid-row: 5 / span 2; margin-top: 36px; }
+  .tree-page > .td-notes { grid-row: 4; grid-column: 2; margin-top: 28px; }
+  .tree-page > .td-side { grid-row: 5 / span 2; grid-column: 2; margin-top: 36px; }
   .tree-page > .td-year { grid-row: 6; grid-column: 1; margin-top: 48px; }
   .tree-page > .td-year .season { margin: 0; }
   .tree-page > .td-year .season-plot { max-width: none; }
@@ -4753,12 +4751,12 @@ body:has(.tree-page) { padding-bottom: calc(70px + env(safe-area-inset-bottom));
   .tree-page.td-tall > .td-hero { grid-column: 1; grid-row: 3; }
   .tree-page.td-tall > .td-body { grid-column: 2; grid-row: 3; margin-top: 12px; }
   /* Under the photograph the tree's year, beside it the notes and the way
-     there; a tree without a year has those two side by side. */
+     there. A tree without a year has a short column (no seasons either), so
+     all of it stands beside the photograph. */
   .tree-page.td-tall > .td-year { grid-row: 4 / span 2; }
-  .tree-page.td-tall > .td-side, .tree-page.td-tall:has(> .td-notes .td-notes-list) > .td-notes { margin-top: 48px; }
-  .tree-page.td-tall:not(:has(> .td-year)) > .td-notes, .tree-page.td-tall:not(:has(> .td-year)) > .td-side { grid-row: 4; margin-top: 48px; }
-  .tree-page.td-tall:not(:has(> .td-year)):has(> .td-notes .td-notes-list) > .td-notes,
-  .tree-page.td-tall:not(:has(> .td-year)):not(:has(> .td-notes .td-notes-list)) > .td-side { grid-column: 1; }
+  .tree-page.td-tall > .td-notes { margin-top: 48px; }
+  .tree-page.td-tall:not(:has(> .td-year)) > .td-hero { grid-row: 3 / span 3; }
+  .tree-page.td-tall:not(:has(> .td-year)) > .td-notes { margin-top: 36px; }
   .tree-page.td-tall .tree-sources { grid-template-columns: min(450px, 44%) minmax(0, 1fr); column-gap: 48px; }
   .tree-page.td-tall .td-hero .tree-photo.tree-hero .photo-track img { aspect-ratio: var(--td-ar); height: auto; }
 
