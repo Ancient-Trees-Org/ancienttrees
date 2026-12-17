@@ -456,8 +456,13 @@ internal fun CheckYourEmail(account: Account, to: String) {
         if (!checking) {
             checking = true
             Measure.signInAsk?.put("method", "email")
+            val tried = code
             scope.launch {
-                account.verify(code, to)
+                account.verify(tried, to)
+                // A REFUSED CODE LEAVES THE FIELD EMPTY (2026-12-17, PostHog: it stayed,
+                // so every digit typed after it sent the same wrong code again, nine
+                // times in twenty seconds on one phone). A short one stays, to be finished.
+                if (account.problem == Problem.CODE_WRONG && code == tried) code = ""
                 checking = false
             }
         }
@@ -476,7 +481,8 @@ internal fun CheckYourEmail(account: Account, to: String) {
         )
         // THE WHOLE ADDRESS (SignIn.swift, 2026-11-16): a typo before the @
         // only the person can catch, if the step names where the link went.
-        val sentTo = stringResource(R.string.signin_check_sent_to, to)
+        val sentTo = stringResource(
+            if (account.mailedAgain(to)) R.string.signin_check_sent_again else R.string.signin_check_sent_to, to)
         val at = sentTo.indexOf(to)
         Text(
             buildAnnotatedString {
@@ -494,8 +500,10 @@ internal fun CheckYourEmail(account: Account, to: String) {
         value = code,
         onValueChange = { new ->
             val digits = new.filter(Char::isDigit).take(AppSwitches.codeLength)
-            code = digits
-            if (digits.length == AppSwitches.codeLength) submit()
+            // A ninth digit changes nothing, so it sends nothing.
+            val changed = digits != code
+            if (!checking) code = digits
+            if (changed && digits.length == AppSwitches.codeLength) submit()
         },
         singleLine = true,
         textStyle = sfStyle(fontSize = 22.sp, color = brand.ink).copy(

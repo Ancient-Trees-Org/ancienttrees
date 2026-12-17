@@ -105,8 +105,8 @@
       },
       "location": {
         "address": "Jardin Botanico de la Universidad de Granada, Facultad de Derecho, 18001 Granada",
-        "latitude": 37.1782,
-        "longitude": -3.6024,
+        "latitude": 37.177437,
+        "longitude": -3.60198,
         "neighbourhood": "Centro"
       },
       "story": "This was the first ginkgo in Granada, planted in 1889. The garden dates from 1840 and was laid out on the old vegetable garden of a Jesuit college. The Granada poet Elena Martín Vivaldi wrote a poem for the tree, and it hangs there next to the garden's plaque.\n\nThe plaque also says that six ginkgos survived the atomic bomb at Hiroshima, about 1.6 kilometres from the centre of the blast, and are still growing. Ginkgo leaves have hardly changed in more than 200 million years, as fossils show. These turn gold every November.",
@@ -117,15 +117,30 @@
       "access": "Free, open on university working days",
       "transport": "10 min walk from Puerta Real, city centre",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/gra_003-the-ginkgo-of-the-botanical-garden.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "turning",
+        "source": "contributor",
+        "contributor_user_id": "p_df00ba826f2865861ce97d61",
+        "sighting_id": "5b6754ca-9057-4bf2-b452-73baaa0ad30b",
+        "note": "Photographed by a reader and sent through the app (2026-12-17); a viewing pass approved it on 2026-12-17: The whole old ginkgo in full autumn gold, standing in the beds of the University of Granada's botanical garden before the yellow faculty building; daylight, colour. Our page has no photograph; the photo's GPS is inside the same small garden. Species seen: fan-shaped leaves turned butter yellow, upright crown on a dark furrowed trunk: ginkgo. Fits the description: a single large old ginkgo in the botanical garden behind the Faculty of Law, gold in late autumn, as our page and best_time describe.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
       "notes": "1889 planting date corroborated by the garden's own official page and an independent arboriculture-focused article. No usable photo found: the Commons 'Ginkgo biloba in Spain' category holds no Granada entries, and no iNaturalist observation was found near the garden's coordinates.",
-      "location_precision": "approximate",
-      "how_to_recognise": "You can recognise it by the fan-shaped leaves, uniformly gold each November, and by the plaque beside a poem written for the tree by the Granada poet Elena Martin Vivaldi. It stands in the garden behind the Faculty of Law."
+      "location_precision": "confirmed",
+      "how_to_recognise": "You can recognise it by the fan-shaped leaves, uniformly gold each November, and by the plaque beside a poem written for the tree by the Granada poet Elena Martin Vivaldi. It stands in the garden behind the Faculty of Law.",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "5b6754ca-9057-4bf2-b452-73baaa0ad30b",
+        "moved_m": 93,
+        "date": "2026-12-17",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
+      }
     },
     {
       "id": "gra_004",

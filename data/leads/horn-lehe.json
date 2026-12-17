@@ -1,0 +1,18 @@
+{
+  "leads": [
+    {
+      "name": "Common Camellia at the Botanika, reader tip #2670",
+      "species": "Common Camellia (Camellia japonica)",
+      "location": {
+        "address": "Botanika, Rhododendron-Park, Deliusweg 40, 28359 Bremen",
+        "latitude": 53.09368,
+        "longitude": 8.88516,
+        "neighbourhood": "Horn-Lehe, Bremen"
+      },
+      "reason": "Reader tree sent from the app 2026-12-17 10:58 UTC (submissions row 2670, sighting E3CBACB7), location from the photograph's own GPS; the reader calls it the oldest common camellia in the Botanika. The sighting and its photograph never reached the database (still missing after five hours), so it was not judged blind. Waiting for the photograph or a source on the Botanika's camellia; when the sighting arrives the intake files it again and it is judged under the closed list.",
+      "status": "lead",
+      "sighting_id": "e3cbacb7-0754-4b25-bae3-9dd6198c4ac5"
+    }
+  ],
+  "blocked": []
+}

@@ -92,7 +92,7 @@ const canonical = `${BASE_URL}/account`;
 
   <section id="st-sent" class="acct-card" hidden>
     <h1>Check your <em>inbox</em>.</h1>
-    <p class="acct-sub">We sent a sign-in code to <strong id="sent-to"></strong>. The link in the mail works too.</p>
+    <p class="acct-sub"><span id="sent-lead">We sent a sign-in code to</span> <strong id="sent-to"></strong>. <span id="sent-tail">The link in the mail works too.</span></p>
     <SignInCode lang="en" prefix="acct" />
     <p class="acct-actions">
       <button type="button" id="resend" class="go-btn ghost" disabled>Resend (<span id="cool">30</span>)</button>
@@ -413,7 +413,13 @@ const canonical = `${BASE_URL}/account`;
   });
   document.getElementById("change").addEventListener("click", function() { show("st-signin"); });
   document.getElementById("resend").addEventListener("click", function() {
-    if (lastEmail) sendLink(lastEmail, function() {});
+    if (lastEmail) sendLink(lastEmail, function(ok) {
+      // A second mail makes the first one's code worthless, so say which to use.
+      if (ok !== true) return;
+      document.getElementById("sent-lead").textContent = "We sent a new code to";
+      document.getElementById("sent-tail").textContent = "Use the one in the newest email.";
+      if (window.atCodeStep) window.atCodeStep("acct");
+    });
     startCooldown();
   });
   document.getElementById("re-expired").addEventListener("click", function() {

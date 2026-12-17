@@ -33,10 +33,6 @@
    "tree_id": "brn_001",
    "reason": "Duplicate of the same tree taken a minute after 22864b26, which is already approved; a tree gets one photo."
   },
-  "b425b49f-7fdc-4777-8d29-e5435f2eeacb": {
-   "outcome": "lead",
-   "date": "2026-09-07"
-  },
   "a837bea4-a793-40f5-b17d-942b3294557f": {
    "outcome": "lead",
    "date": "2026-09-07"
@@ -100,10 +96,6 @@
    "date": "2026-09-08",
    "tree_id": "brn_002",
    "reason": "Reader's own note says 'Watercypres' (dawn redwood), and the foliage (soft flat sprays, light yellow-green) and fibrous buttressed trunk are Metasequoia/Taxodium, not Sequoiadendron giganteum. Matched to brn_002 (Giant Sequoia) by distance at 21m only; the species the reader named does not match. Li"
-  },
-  "9c414769-c025-4ec6-b707-55c981c22855": {
-   "outcome": "lead",
-   "date": "2026-09-11"
   },
   "1fdb47f8-c8d9-4790-8ed3-99293cbe5b36": {
    "outcome": "rejected",
@@ -181,10 +173,6 @@
    "lon": 135.7595584,
    "pin_checked": "2026-10-05"
   },
-  "01c07566-c1a7-48ee-a9a7-c9053bb506a5": {
-   "outcome": "lead",
-   "date": "2026-09-14"
-  },
   "36593a7f-3483-4412-bf06-a1ea519bcdce": {
    "outcome": "held",
    "date": "2026-09-16",
@@ -196,10 +184,6 @@
    "date": "2026-09-16",
    "tree_id": "fuk_010",
    "reason": "Correctly the Married Ginkgos of Kushida, right species and setting. Not better or clearly complementary to the current lead photo: about 40% of the frame is a blank building wall, and the trunk/shimenawa base it does show is already visible, better exposed, in the current golden-autumn photo. Held "
-  },
-  "acd2ee12-76dd-412d-9fe0-f2f0bdefb000": {
-   "outcome": "lead",
-   "date": "2026-09-20"
   },
   "c920cf02-072d-492c-8b22-fc0495614270": {
    "outcome": "lead",
@@ -220,14 +204,6 @@
    "file": "sev_005-el-gran-capit-n.jpg",
    "reason": "GPS match at distance_m=0 from the app. Tree already carries photo status 'missing', so this is a gap-fill, not a comparison. The eucalyptus towers clearly above the surrounding palms and other trees, consistent with the 'tallest tree in Seville' story, with pale bark visible on the trunk between fo",
    "pin_checked": "2026-10-05"
-  },
-  "01d9c8b8-147f-40d5-af0c-d81857c90f91": {
-   "outcome": "lead",
-   "date": "2026-09-25"
-  },
-  "b4b65fef-1ac7-4ebd-ae21-88200be2fb81": {
-   "outcome": "lead",
-   "date": "2026-09-25"
   },
   "9f1810d8-0bbf-4220-81f7-47c9177c974a": {
    "outcome": "lead",
@@ -441,10 +417,6 @@
    "lon": -21.9478633333333,
    "pin_checked": "2026-10-05"
   },
-  "6151f7e2-9211-4c2b-8ce8-e1bf17daa3e7": {
-   "outcome": "lead",
-   "date": "2026-10-04"
-  },
   "8f4e7266-cc24-46b3-9a6d-5e8a94bba199": {
    "outcome": "rejected",
    "date": "2026-10-21",
@@ -474,26 +446,6 @@
    "lat": 48.8228727047413,
    "lon": 2.33626432208671,
    "pin_checked": "2026-10-13"
-  },
-  "7c8bec8f-b77b-415c-b4ec-a1589130c4a3": {
-   "outcome": "lead",
-   "date": "2026-10-06"
-  },
-  "a4fa2700-1d89-4bf7-8f6e-0eafa60dc4d9": {
-   "outcome": "lead",
-   "date": "2026-10-06"
-  },
-  "ae06e952-7de0-46ab-aada-af2be3d5c8ca": {
-   "outcome": "lead",
-   "date": "2026-10-06"
-  },
-  "d0d4ee1d-a0c3-4c4f-966f-ee01f7ecb592": {
-   "outcome": "lead",
-   "date": "2026-10-06"
-  },
-  "038ab20e-98e0-4335-b154-08263b494999": {
-   "outcome": "lead",
-   "date": "2026-10-06"
   },
   "322fc46b-8bed-4ea1-a971-14a894bbf367": {
    "outcome": "published",
@@ -633,10 +585,6 @@
    "tree_id": "lis_014",
    "reason": "Wrong subject: the same bleached dead trunk on a mound, backlit with lens flare. Not the living yew we describe."
   },
-  "f9336891-77a8-4a77-b859-a5940a4c5657": {
-   "outcome": "lead",
-   "date": "2026-10-18"
-  },
   "2aa7147b-3a7b-49eb-8b8a-da81f726eda1": {
    "outcome": "published",
    "date": "2026-10-21",
@@ -728,18 +676,6 @@
    "pin_checked": "2026-10-22"
   },
   "598e6c83-da01-471c-9605-c27a0f199a34": {
-   "outcome": "lead",
-   "date": "2026-10-30"
-  },
-  "b6455a29-c8b6-47ba-b3e2-8fa5a1626090": {
-   "outcome": "lead",
-   "date": "2026-10-30"
-  },
-  "f6164700-7588-470f-947b-6504bd25a3bb": {
-   "outcome": "lead",
-   "date": "2026-10-30"
-  },
-  "7c4530f7-0ee8-4011-a82c-78118e7d9845": {
    "outcome": "lead",
    "date": "2026-10-30"
   },
@@ -11953,6 +11889,154 @@
    "reason": "A huge veteran oak with a swollen, moss-covered burry trunk and long twisting limbs, standing alone among tall Sitka spruce in a plantation, in late-May daylight. Exactly what the page describes; the photo's GPS fix agrees within metres with Wikipedia's coordinate for the Skipinnish Oak. The tree ha",
    "lat": 56.9316833333333,
    "lon": -4.98659666666667,
+   "extras": 0,
+   "pin_checked": "2026-12-17"
+  },
+  "fb90e913-2733-4718-9aee-bdffee07a827": {
+   "outcome": "published",
+   "date": "2026-12-17",
+   "tree_id": "par_079",
+   "file": "par_079-serres-auteuil-reclining-catalpa.jpg",
+   "reason": "New tree paris/par_079, on the register's coordinate.",
+   "pin_checked": "2026-12-17"
+  },
+  "b425b49f-7fdc-4777-8d29-e5435f2eeacb": {
+   "outcome": "published",
+   "date": "2026-12-17",
+   "tree_id": "nra_020",
+   "file": "nra_020-nigatsu-do-propped-tree.jpg",
+   "reason": "The photograph that made this tree (Hidde's own, live on his word 2026-12-17); already its lead.",
+   "pin_checked": "2026-12-17"
+  },
+  "6151f7e2-9211-4c2b-8ce8-e1bf17daa3e7": {
+   "outcome": "published",
+   "date": "2026-12-17",
+   "tree_id": "tok_027",
+   "file": "tok_027-ushigome-third-ginkgo.jpg",
+   "reason": "The photograph that made this tree (Hidde's own, live on his word 2026-12-17); already its lead.",
+   "pin_checked": "2026-12-17"
+  },
+  "038ab20e-98e0-4335-b154-08263b494999": {
+   "outcome": "published",
+   "date": "2026-12-17",
+   "tree_id": "tok_030",
+   "file": "tok_030-jingu-gaien-burred-zelkova.jpg",
+   "reason": "The photograph that made this tree (Hidde's own, live on his word 2026-12-17); already its lead.",
+   "pin_checked": "2026-12-17"
+  },
+  "01d9c8b8-147f-40d5-af0c-d81857c90f91": {
+   "outcome": "published",
+   "date": "2026-12-17",
+   "tree_id": "kag_018",
+   "file": "kag_018-tenjin-baba-chinaberry.jpg",
+   "reason": "The photograph that made this tree (Hidde's own, live on his word 2026-12-17); already its lead.",
+   "pin_checked": "2026-12-17"
+  },
+  "9c414769-c025-4ec6-b707-55c981c22855": {
+   "outcome": "published",
+   "date": "2026-12-17",
+   "tree_id": "kyo_023",
+   "file": "kyo_023-tatsumi-daimyojin-cherry.jpg",
+   "reason": "The photograph that made this tree (Hidde's own, live on his word 2026-12-17); already its lead.",
+   "pin_checked": "2026-12-17"
+  },
+  "01c07566-c1a7-48ee-a9a7-c9053bb506a5": {
+   "outcome": "published",
+   "date": "2026-12-17",
+   "tree_id": "fuk_020",
+   "file": "fuk_020-tenjin-central-park-camphor.jpg",
+   "reason": "The photograph that made this tree (Hidde's own, live on his word 2026-12-17); already its lead.",
+   "pin_checked": "2026-12-17"
+  },
+  "acd2ee12-76dd-412d-9fe0-f2f0bdefb000": {
+   "outcome": "published",
+   "date": "2026-12-17",
+   "tree_id": "tkt_003",
+   "file": "tkt_003-oka-castle-wall-tree.jpg",
+   "reason": "The photograph that made this tree (Hidde's own, live on his word 2026-12-17); already its lead.",
+   "pin_checked": "2026-12-17"
+  },
+  "b4b65fef-1ac7-4ebd-ae21-88200be2fb81": {
+   "outcome": "published",
+   "date": "2026-12-17",
+   "tree_id": "kag_017",
+   "file": "kag_017-waterfront-park-akou.jpg",
+   "reason": "The photograph that made this tree (Hidde's own, live on his word 2026-12-17); already its lead.",
+   "pin_checked": "2026-12-17"
+  },
+  "7c8bec8f-b77b-415c-b4ec-a1589130c4a3": {
+   "outcome": "published",
+   "date": "2026-12-17",
+   "tree_id": "tok_029",
+   "file": "tok_029-tamagawa-josui-walk-ginkgo.jpg",
+   "reason": "The photograph that made this tree (Hidde's own, live on his word 2026-12-17); already its lead.",
+   "pin_checked": "2026-12-17"
+  },
+  "a4fa2700-1d89-4bf7-8f6e-0eafa60dc4d9": {
+   "outcome": "published",
+   "date": "2026-12-17",
+   "tree_id": "tok_026",
+   "file": "tok_026-shinjuku-gyoen-himalayan-cedar.jpg",
+   "reason": "The photograph that made this tree (Hidde's own, live on his word 2026-12-17); already its lead.",
+   "pin_checked": "2026-12-17"
+  },
+  "ae06e952-7de0-46ab-aada-af2be3d5c8ca": {
+   "outcome": "published",
+   "date": "2026-12-17",
+   "tree_id": "tok_028",
+   "file": "tok_028-shinjuku-gate-ginkgo.jpg",
+   "reason": "The photograph that made this tree (Hidde's own, live on his word 2026-12-17); already its lead.",
+   "pin_checked": "2026-12-17"
+  },
+  "d0d4ee1d-a0c3-4c4f-966f-ee01f7ecb592": {
+   "outcome": "published",
+   "date": "2026-12-17",
+   "tree_id": "tok_025",
+   "file": "tok_025-meiji-funeral-site-camphor.jpg",
+   "reason": "The photograph that made this tree (Hidde's own, live on his word 2026-12-17); already its lead.",
+   "pin_checked": "2026-12-17"
+  },
+  "f9336891-77a8-4a77-b859-a5940a4c5657": {
+   "outcome": "published",
+   "date": "2026-12-17",
+   "tree_id": "brn_012",
+   "file": "brn_012-eem-willow.jpg",
+   "reason": "The photograph that made this tree (Hidde's own, live on his word 2026-12-17); already its lead.",
+   "pin_checked": "2026-12-17"
+  },
+  "f6164700-7588-470f-947b-6504bd25a3bb": {
+   "outcome": "published",
+   "date": "2026-12-17",
+   "tree_id": "brn_009",
+   "file": "brn_009-wintertuin-beech.jpg",
+   "reason": "The photograph that made this tree (Hidde's own, live on his word 2026-12-17); already its lead.",
+   "pin_checked": "2026-12-17"
+  },
+  "7c4530f7-0ee8-4011-a82c-78118e7d9845": {
+   "outcome": "published",
+   "date": "2026-12-17",
+   "tree_id": "brn_010",
+   "file": "brn_010-colonnade-sweet-gum.jpg",
+   "reason": "The photograph that made this tree (Hidde's own, live on his word 2026-12-17); already its lead.",
+   "pin_checked": "2026-12-17"
+  },
+  "b6455a29-c8b6-47ba-b3e2-8fa5a1626090": {
+   "outcome": "published",
+   "date": "2026-12-17",
+   "tree_id": "brn_011",
+   "file": "brn_011-cantonspark-lawn-sweet-gum.jpg",
+   "reason": "The photograph that made this tree (Hidde's own, live on his word 2026-12-17); already its lead.",
+   "pin_checked": "2026-12-17"
+  },
+  "5b6754ca-9057-4bf2-b452-73baaa0ad30b": {
+   "outcome": "published",
+   "date": "2026-12-17",
+   "tree_id": "gra_003",
+   "city_slug": "granada",
+   "file": "gra_003-the-ginkgo-of-the-botanical-garden.jpg",
+   "reason": "The whole old ginkgo in full autumn gold, standing in the beds of the University of Granada's botanical garden before the yellow faculty building; daylight, colour. Our page has no photograph; the photo's GPS is inside the same small garden. Species seen: fan-shaped leaves turned butter yellow, upri",
+   "lat": 37.1774368055556,
+   "lon": -3.60197994444444,
    "extras": 0,
    "pin_checked": "2026-12-17"
   }

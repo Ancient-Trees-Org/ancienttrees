@@ -22,6 +22,7 @@
     <string name="signin_open_mail">Abrir o Mail</string>
     <string name="signin_again">Enviar outro código</string>
     <string name="signin_check_sent_to">Enviámos um código de início de sessão para %1$s.</string>
+    <string name="signin_check_sent_again">Enviámos um novo código para %1$s. Usa o do email mais recente.</string>
     <string name="signin_check_spam">Não o encontras? Vê na pasta de spam.</string>
     <string name="signin_suggest">Querias dizer %1$s?</string>
     <string name="signin_change">Usar outro endereço</string>
