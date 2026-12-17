@@ -9,7 +9,11 @@ name: Weekly tree mail
 on:
   schedule:
     - cron: "5,25,45 15-20 * * 5"
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      try:
+        description: "yes: gather and pick only, whatever the day; sends nothing"
+        default: "no"
 
 permissions:
   contents: write
@@ -27,13 +31,14 @@ jobs:
       - id: due
         run: |
           python3 scripts/test_weekly_mail.py
-          if python3 scripts/weekly_mail.py --due; then echo "go=yes" >> "$GITHUB_OUTPUT"; else echo "go=no" >> "$GITHUB_OUTPUT"; fi
+          if [ "${{ inputs.try }}" = "yes" ]; then echo "go=try" >> "$GITHUB_OUTPUT";
+          elif python3 scripts/weekly_mail.py --due; then echo "go=yes" >> "$GITHUB_OUTPUT"; else echo "go=no" >> "$GITHUB_OUTPUT"; fi
 
   # The eye that picks the six, outside the mail queue so no other mail waits
   # for it. When it fails the mail goes with the most hearted ones.
   pick:
     needs: due
-    if: needs.due.outputs.go == 'yes'
+    if: needs.due.outputs.go != 'no'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:

@@ -59,9 +59,9 @@ AMS = ZoneInfo("Europe/Amsterdam")
 # the feed bucket, so a mail never waits for a deploy of the site.
 HEART = "https://caimvxiyrtifilimlkqw.supabase.co/storage/v1/object/public/feed/mail/heart.png"
 
-# HIDDE'S SWITCH: the first Friday that gets the mail, "YYYY-MM-DD". None until
-# he has seen the first real mail and says go (a DECISIONS.md entry with it).
-START = None
+# HIDDE'S SWITCH: the first Friday that gets the mail, "YYYY-MM-DD" ("Ja, vanaf
+# morgen", 2026-12-17, with the line in DECISIONS.md). None stops it.
+START = "2026-12-18"
 
 HOUR = 17
 LAST_HOUR = 22          # a Friday evening later than this waits for next week
@@ -552,6 +552,11 @@ def send(D, key, day):
     dnc = {a.lower().strip() for a in load(mailer.SENT_LOG, {}).get("do_not_contact", [])}
     if not os.path.exists(mailer.SENT_LOG):
         print("weekly mail: the send log is not here (private_store.py pull first); nothing sent")
+        return 1
+    try:  # nobody gets a mail whose unsubscribe page does not open
+        fetch(SITE + "/account/unsubscribe")
+    except OSError as x:
+        print(f"weekly mail: the unsubscribe page does not open ({x}); nothing sent, the next knock tries again")
         return 1
     tokens = read_tokens(key)
     folk, mail = read_people(key, all_trees()), addresses(key)
