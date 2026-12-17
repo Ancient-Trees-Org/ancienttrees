@@ -1,6 +1,12 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-17 night run (13:10 UTC): little to take
+
+- Rung 1: nothing waiting (reader backlog empty). Rung 2: health.py red only on open app BUG rows. Closed the Dutch species-search row (ESC-2026-12-14-adding-a-tree-the-species-search-found-a) as fixed in b57b9190c: both tests exist on main. The two others stay open on purpose: the Android dead-tap row has no test and waits for build 16 and `app_crashes.py --hangs`; the Perth count row waits for the reader to confirm. A Linux runner cannot reproduce either.
+- Shelf: own research is paused; the one READY lead (horn-lehe camellia, reader tip #2670) belongs to the reader judge. Nothing written, no trees added.
+- Startup notes for Hidde: iOS app CI failed on its schedule 3 times in a row (newest 12-16) although health.py shows the last run green; 3 old branches carry unmerged work (search-town-region from today, two Dependabot bumps).
+
 ## 2026-12-17 reader judge: a southern magnolia of 1895 in the Serres d'Auteuil
 
 - **New on the map**: The Southern Magnolia of the Serres d'Auteuil (paris/par_080). The reader sent it as a photo of the Chinese wingnut (par_064), but all four of their photos show an evergreen magnolia, and one is the City of Paris plaque at its foot. The plaque covers a group of four magnolias, classed remarkable together, planted 1895, 10 m tall and 187 cm round. City register entry 136305 stands 6 m from where the reader took the photo, with the same species and 190 cm. The pin is the register's coordinate, which makes it confirmed. The story uses the plaque and the register. The plaque's text is copied into verify_notes. The lead photo is the whole tree. The trunk, a second view and the plaque are in the gallery. French overlay added, and the French Paris meta texts count 61 other trees. Titles are in all seven languages. The wingnut still has no photograph.
