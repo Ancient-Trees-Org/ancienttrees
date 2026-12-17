@@ -62,9 +62,9 @@ set search_path = public, extensions
 as $$
   select regexp_replace(regexp_replace(btrim(regexp_replace(
     translate(replace(replace(replace(
-      regexp_replace(normalize(lower(coalesce(s, '')), NFKD), U&'[\0300-\036F]', '', 'g'),
+      regexp_replace(normalize(lower(coalesce(s, '')), NFKD), '[̀-ͯ]', '', 'g'),
       'ß', 'ss'), 'æ', 'ae'), 'œ', 'oe'), 'łøđðı', 'loddi'),
-    U&'[][\s.,;:!?"''`()/_\2018\2019\02BB\02BC-]+', ' ', 'g')),
+    '[][\s.,;:!?"''`()/_‘’ʻʼ-]+', ' ', 'g')),
     '^st ', 'saint '), '^ste ', 'sainte ')
 $$;
 
