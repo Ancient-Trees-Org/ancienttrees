@@ -2,30 +2,88 @@
 // ported from ios Screens/EmptyPlace.swift.
 //
 // Google Maps and Apple Maps answer a search for any real town, whatever their
-// own data holds there. The iPhone finds the town through Apple's own
-// MKLocalSearch (localities only); Android uses the platform's own
-// android.location.Geocoder (Google's geocoder on Play phones, no extra library
-// or service, hard list 5), keeping only answers that name a locality.
+// own data holds there. The place comes from our own list (search_places,
+// supabase/search-places.sql: towns, counties, states, countries, islands, parks
+// and postcodes, in any language and with a typing error in it), the same list and
+// the same rules as the website's and the iPhone's search (Hidde, 2026-12-17:
+// "Build it into the iPhone and Android apps too"). It was the phone's own
+// android.location.Geocoder until then.
 
 package app.ancienttrees.ui
 
-import android.content.Context
-import android.location.Address
-import android.location.Geocoder
-import android.os.Build
+import app.ancienttrees.account.Supa
 import app.ancienttrees.feed.Catalogue
 import app.ancienttrees.feed.Geo
 import app.ancienttrees.feed.Tree
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.suspendCancellableCoroutine
-import kotlinx.coroutines.withContext
-import kotlinx.coroutines.withTimeoutOrNull
+import org.json.JSONArray
+import org.json.JSONObject
 import java.util.Locale
-import kotlin.coroutines.resume
 
-/** A real town the geocoder knows, which may hold none of our trees. */
-data class RealPlace(val name: String, val country: String, val lat: Double, val lng: Double) {
-    val id: String get() = "$name|$country|${(lat * 100).toInt()}|${(lng * 100).toInt()}"
+/** A place in the world, ours or not, as the list gives it. */
+data class RealPlace(
+    val name: String,
+    val country: String,
+    val lat: Double,
+    val lng: Double,
+    /** t town, r state or province, c county, k country, n island, park or known region, z postcode area. */
+    val kind: String = "t",
+    val region: String = "",
+    val zoom: Int = 11,
+    /** exact, area (with its state or country behind it), begins, code, or a guess:
+     *  close (a typing error), part (a city among other words). */
+    val how: String = "exact",
+) {
+    val id: String get() = "$kind|$name|$country|${(lat * 100).toInt()}|${(lng * 100).toInt()}"
+
+    /** "Ohio, United States": where it lies, never its own name twice. */
+    val place: String
+        get() = if (kind == "k") "" else (if (region.isEmpty() || region == name) "" else "$region, ") + country
+
+    /** How much the map shows: a town and its lanes at zoom 11, twice as wide for every step out. */
+    val span: Double get() = EmptyPlace.SPAN_METRES * Math.pow(2.0, (11 - zoom).toDouble())
+}
+
+/**
+ * What the search shows for a list of places (EmptyPlace.swift PlaceAnswer): ours
+ * among them, the rest on the map, and whether the top one is a town with no tree.
+ */
+data class PlaceAnswer(
+    val ours: List<SearchHit> = emptyList(),
+    val rest: List<RealPlace> = emptyList(),
+    /** The town the grey card is about. */
+    val card: RealPlace? = null,
+    /** The town the nearest tree is measured from. */
+    val from: RealPlace? = null,
+) {
+    val isEmpty: Boolean get() = ours.isEmpty() && rest.isEmpty()
+
+    companion object {
+        /** [oursFor] says which place of ours one stands for; [nearestKm] how far our nearest tree is from the first. */
+        fun make(found: List<RealPlace>, speciesMatch: Boolean, nearestKm: Double?, oursFor: (RealPlace) -> SearchHit?): PlaceAnswer {
+            val ours = ArrayList<SearchHit>()
+            val rest = ArrayList<RealPlace>()
+            val seen = HashSet<String>()
+            for (p in found) {
+                val o = oursFor(p)
+                if (o != null) {
+                    // "jamiaca" is Jamaica, though a guess further down is ours.
+                    if (p.how == "close" && rest.isNotEmpty()) continue
+                    if (o !in ours) ours.add(o)
+                } else if (seen.add(if (p.kind == "t") p.id else p.name + "|" + p.country)) {
+                    rest.add(p)
+                }
+            }
+            // Cedar, Linden and Olive are towns as well: the tree was meant.
+            if (speciesMatch) return PlaceAnswer(ours, rest.take(3))
+            val top = found.firstOrNull()?.takeIf { ours.isEmpty() && it.kind == "t" && it.how != "close" && it.how != "part" }
+            return PlaceAnswer(
+                ours, rest.take(maxOf(2, 5 - ours.size)),
+                // A town with one of our trees inside 5 km is not empty.
+                card = top?.takeIf { (nearestKm ?: Double.MAX_VALUE) >= 5 },
+                from = top,
+            )
+        }
+    }
 }
 
 object EmptyPlace {
@@ -33,48 +91,27 @@ object EmptyPlace {
     const val SPAN_METRES = 20_000.0
 
     /**
-     * Towns matching the query, localities only, at most five. Empty on any
-     * failure (offline, no geocoder on the phone), which the screen reads as
-     * "nothing matches", the honest thing to say when nothing came back.
+     * Places matching the query, best first. Empty on any failure (offline), which
+     * the screen reads as "nothing matches", the honest thing to say when nothing
+     * came back. Nothing typed is kept, here or on the server.
      */
-    suspend fun lookup(context: Context, query: String): List<RealPlace> {
-        if (!Geocoder.isPresent()) return emptyList()
-        val g = Geocoder(context.applicationContext, Locale.getDefault())
-        val found: List<Address> = withTimeoutOrNull(8_000) {
-            if (Build.VERSION.SDK_INT >= 33) {
-                suspendCancellableCoroutine { cont ->
-                    runCatching {
-                        g.getFromLocationName(query, 10, object : Geocoder.GeocodeListener {
-                            override fun onGeocode(addresses: MutableList<Address>) { if (cont.isActive) cont.resume(addresses) }
-                            override fun onError(errorMessage: String?) { if (cont.isActive) cont.resume(emptyList()) }
-                        })
-                    }.onFailure { if (cont.isActive) cont.resume(emptyList()) }
-                }
-            } else {
-                withContext(Dispatchers.IO) {
-                    @Suppress("DEPRECATION")
-                    runCatching { g.getFromLocationName(query, 10).orEmpty() }.getOrDefault(emptyList())
-                }
-            }
-        }.orEmpty()
-        return towns(found.map { Town(it.locality, it.countryName, it.latitude, it.longitude) })
+    suspend fun lookup(query: String): List<RealPlace> {
+        val body = JSONObject().put("q", query.take(80)).put("n", 6)
+        // Whose 72500 and whose Hackney comes first.
+        Locale.getDefault().country.takeIf { it.length == 2 }?.let { body.put("near", it) }
+        val r = Supa.send("/rest/v1/rpc/search_places", body = body.toString())
+        return if (r.ok) read(r.body) else emptyList()
     }
 
-    /** One geocoder answer, free of Android so the filter is testable. */
-    data class Town(val locality: String?, val country: String?, val lat: Double, val lng: Double)
-
-    /** Localities only, one per name and country, at most five. */
-    fun towns(found: List<Town>): List<RealPlace> {
-        val seen = HashSet<String>()
-        val out = ArrayList<RealPlace>()
-        for (a in found) {
-            val name = a.locality?.ifBlank { null } ?: continue
-            val country = a.country.orEmpty()
-            if (!seen.add("$name|$country")) continue
-            out.add(RealPlace(name, country, a.lat, a.lng))
+    fun read(json: String): List<RealPlace> = runCatching {
+        val a = JSONArray(json)
+        (0 until a.length()).map { a.getJSONObject(it) }.map {
+            RealPlace(
+                it.getString("name"), it.getString("country"), it.getDouble("lat"), it.getDouble("lng"),
+                it.getString("kind"), it.optString("region"), it.optInt("zoom", 11), it.optString("how"),
+            )
         }
-        return out.take(5)
-    }
+    }.getOrDefault(emptyList())
 
     /** The nearest tree in our catalogue to a point, and how far. */
     fun nearest(c: Catalogue, lat: Double, lng: Double): Pair<Tree, Double>? =

@@ -42,9 +42,11 @@ struct MapSearch: View {
         .first { $0.hasPrefix("-search=") }.map { String($0.dropFirst(8)) } ?? ""
     @FocusState private var focused: Bool
     @State private var lane: Lane = .top
-    /// Real towns Apple knows for the query, and which query they answer, so
+    /// The places our list knows for the query, and which query they answer, so
     /// a stale answer is never shown under a newer one (EmptyPlace.swift).
     @State private var realPlaces: [RealPlace] = []
+    /// Our nearest tree to the first of them, worked out once per answer.
+    @State private var nearestToTop: (tree: Tree, km: Double)?
     @State private var answered: String?
     @Environment(Units.self) private var units
     @Environment(Account.self) private var account
@@ -98,8 +100,9 @@ struct MapSearch: View {
         case state(String)
         case species(String)
         case tree(Tree)
-        /// A real town with none of our trees (2026-10-25).
-        case place(name: String, lat: Double, lng: Double)
+        /// A place on the map that is no page of ours (2026-10-25), and how
+        /// wide to look at it: a county needs more than a town.
+        case place(name: String, lat: Double, lng: Double, span: Double)
         /// Somebody's profile, by account id (2026-11-30).
         case person(String)
     }
@@ -144,16 +147,18 @@ struct MapSearch: View {
             guard account.isSignedIn else { return }
             await recent.load(token: await account.freshToken())
         }
-        // Apple's towns, a beat after the last keystroke so typing "Bern" is
+        // Every other place there is, a beat after the last keystroke so typing "Bern" is
         // one lookup and not four. Not asked when one of OUR places carries
-        // the name typed: "Lisbon" is ours, and Apple has nothing to add.
+        // the name typed or begins with it: "Lisbon" is ours, and there is
+        // nothing to add (search-form.ts `strong`).
         .task(id: query) {
             let q = query.trimmingCharacters(in: .whitespaces)
-            guard q.count >= 2, !oursIsNamed(q) else { realPlaces = []; answered = nil; return }
+            guard q.count >= 3, !oursBegin(q) else { realPlaces = []; answered = q.count >= 3 ? query : nil; return }
             try? await Task.sleep(for: .milliseconds(300))
             guard !Task.isCancelled else { return }
             let found = await EmptyPlace.lookup(q)
             guard !Task.isCancelled else { return }
+            nearestToTop = found.first.flatMap { EmptyPlace.nearest(in: catalogue, lat: $0.lat, lng: $0.lng) }
             realPlaces = found
             answered = query
         }
@@ -202,30 +207,63 @@ struct MapSearch: View {
         }
     }
 
-    /// The town the empty card is about, or nil for no card.
-    ///
-    /// When nothing of ours matches, Apple's first town. When some of ours
-    /// match only in passing ("Bern" finds Brno through its Albanian name
-    /// Bërno, and Oberndorf through the middle of a word), a town Apple knows
-    /// by EXACTLY the name typed still gets its card: somebody who typed a
-    /// town's whole name was asking for that town (Hidde's mockup, 2026-10-25,
-    /// is Bern). Our passing place matches are then dropped; our species and
-    /// trees stay listed under it.
-    private var cardTown: RealPlace? {
+    /// One of our places is named so, or begins so: "barce" is Barcelona,
+    /// whatever town is called Barce (Hidde, 2026-11-04).
+    private func oursBegin(_ raw: String) -> Bool {
+        let q = Self.fold(raw)
+        return oursIsNamed(raw) || biggestCities.contains { Self.fold($0.name).hasPrefix(q) }
+            || countries.contains { Self.fold($0.name).hasPrefix(q) }
+            || catalogue.facets.states.contains { $0.page != nil && Self.fold($0.name).hasPrefix(q) }
+    }
+
+    /// What the list of every place answers to this query, or nil while it has
+    /// not, or when nothing of it fits (EmptyPlace.swift PlaceAnswer).
+    private var placeAnswer: PlaceAnswer? {
         guard answered == query, !realPlaces.isEmpty else { return nil }
-        // NEVER "NO TREES" FOR A PLACE OF OURS (2026-11-04): Apple answered
-        // "CadizCadiz" with Cádiz, and the card said nothing was mapped there.
-        let towns = realPlaces.filter { !oursIsNamed($0.name) }
-        guard !towns.isEmpty else { return nil }
-        let r = ranked
-        if r.places.isEmpty && r.species.isEmpty && r.trees.isEmpty { return towns[0] }
-        let q = Self.fold(query.trimmingCharacters(in: .whitespaces))
-        // OUR PLACES FIRST WHEN THE NAME BEGINS WITH WHAT WAS TYPED (Hidde,
-        // 2026-11-04: "barce" found a town called Barce and hid Barcelona).
-        // A place that matched only in passing (Brno through Bërno) still
-        // gives way to a town typed in full, the Bern case above.
-        if r.places.contains(where: { Self.fold($0.name).hasPrefix(q) }) { return nil }
-        return towns.first { Self.fold($0.name) == q }
+        let a = PlaceAnswer.make(realPlaces, speciesMatch: !ranked.species.isEmpty,
+                                 nearestKm: nearestToTop?.km, oursFor: oursFor)
+        return a.isEmpty ? nil : a
+    }
+
+    /// The place of ours one in the list stands for: our city of that name on
+    /// that spot, our state, our country. Never "no trees" for one of ours.
+    private func oursFor(_ p: RealPlace) -> PlaceAnswer.Ours? {
+        switch p.kind {
+        case "k": return countries.contains { $0.name == p.name } ? .country(p.name) : nil
+        case "r":
+            guard p.country == "United States" else { return nil }
+            return catalogue.facets.states.contains { $0.page != nil && $0.name == p.name } ? .state(p.name) : nil
+        case "t", "n":
+            let w = Self.fold(p.name)
+            return biggestCities.first { c in
+                c.country == p.country
+                    && (Self.fold(c.name) == w || catalogue.facets.aka(city: c.slug).contains { Self.fold($0) == w })
+                    && catalogue.trees(inCity: c.slug).contains { $0.distanceKm(from: p.lat, p.lng) < 60 }
+            }.map { .city($0.slug) }
+        default: return nil
+        }
+    }
+
+    /// The row one of ours gets, the same as when our own search finds it.
+    private func placeRow(_ o: PlaceAnswer.Ours) -> Place? {
+        switch o {
+        case .city(let slug): return index.cityBySlug[slug].map(Self.cityPlace)
+        case .country(let name): return countries.first { $0.name == name }.map(countryPlace)
+        case .state(let name): return catalogue.facets.states.first { $0.name == name }.map(statePlace)
+        }
+    }
+
+    private static func cityPlace(_ c: CityRow) -> Place {
+        Place(id: "c:" + c.slug, name: c.name, sub: "\(c.country) · \(treesLabel(c.count))", icon: "building.2",
+              hit: .city(slug: c.slug, name: c.name, lat: c.lat, lng: c.lng))
+    }
+    private func countryPlace(_ c: (name: String, count: Int, cities: Int)) -> Place {
+        Place(id: "k:" + c.name, name: c.name, sub: countrySub(c), icon: "globe.europe.africa", hit: .country(c.name))
+    }
+    private func statePlace(_ st: USState) -> Place {
+        let n = st.cities.reduce(0) { $0 + catalogue.trees(inCity: $1).count }
+        return Place(id: "s:" + st.name, name: st.name, sub: "United States · \(treesLabel(n))",
+                     icon: "globe.americas", hit: .state(st.name))
     }
 
     // MARK: - the field
@@ -355,14 +393,16 @@ struct MapSearch: View {
             && (!showTrees || r.trees.isEmpty)
             && who.isEmpty
 
-        // NOTHING OF OURS, BUT A REAL TOWN (Hidde, 2026-10-25): the ask to
-        // add the first tree, the towns themselves, and the nearest tree we
-        // do hold. On Top results and Places, the lanes a town belongs in.
+        // NOTHING OF OURS BEGINS SO, BUT IT IS A PLACE (Hidde, 2026-10-25, and
+        // every place since 2026-12-17). On Top results and Places, the lanes
+        // a place belongs in. A species by that name comes first: Cedar and
+        // Linden are towns too.
         let ours = r.places.isEmpty && r.species.isEmpty && r.trees.isEmpty
         let asksForPlaces = lane == .top || lane == .places
-        let town = asksForPlaces ? cardTown : nil
-        if let town {
-            notMappedYet(town)
+        let answer = asksForPlaces ? placeAnswer : nil
+        let after = lane == .top && !r.species.isEmpty
+        if let answer, !after {
+            elsewhere(answer, shown: [])
         } else if ours && asksForPlaces && answered == query && who.isEmpty {
             // The 16 every row on this screen starts at.
             Text("Nothing matches “\(query)”. Check the spelling, or try a town nearby.")
@@ -374,7 +414,7 @@ struct MapSearch: View {
                 .font(.subheadline).foregroundStyle(Brand.inkSoft)
                 .padding(.horizontal, 16).padding(.top, 24)
         }
-        if town == nil && showPlaces && !r.places.isEmpty {
+        if (answer == nil || after) && showPlaces && !r.places.isEmpty {
             if lane == .top { head("Places") }
             ForEach(r.places, id: \.id) { p in
                 row(p.name, p.sub, p.icon) { pick(p.hit) }
@@ -386,6 +426,7 @@ struct MapSearch: View {
                 row(SpeciesShown.name(s), speciesSub(s), "leaf") { pick(.species(s)) }
             }
         }
+        if let answer, after { elsewhere(answer, shown: r.places.map(\.id)) }
         if showTrees && !r.trees.isEmpty {
             if lane == .top { head("Trees") }
             ForEach(r.trees) { t in
@@ -432,23 +473,30 @@ struct MapSearch: View {
         .accessibilityIdentifier("search-result-person")
     }
 
-    /// The grey card for the town, Apple's towns (that one first), and the
-    /// nearest tree. Our own places that matched only in passing (Brno via
-    /// "Bërno") are left out, as on the website; species and trees follow.
-    @ViewBuilder private func notMappedYet(_ top: RealPlace) -> some View {
-        EmptyPlaceCard(place: top.name)
-            .padding(.horizontal, 16).padding(.top, 18)
-        head("Places")
-        ForEach([top] + realPlaces.filter { $0 != top }) { p in
-            Button { pick(.place(name: p.name, lat: p.lat, lng: p.lng)) } label: {
+    /// The grey card when the town has no tree of ours, our own places among
+    /// the answers, the rest on the map, and the nearest tree. Our places that
+    /// matched only in passing (Brno via "Bërno") are left out, as on the
+    /// website; species and trees follow.
+    @ViewBuilder private func elsewhere(_ a: PlaceAnswer, shown: [String]) -> some View {
+        if let town = a.card {
+            EmptyPlaceCard(place: town.name)
+                .padding(.horizontal, 16).padding(.top, 18)
+        }
+        let ours = a.ours.compactMap(placeRow).filter { !shown.contains($0.id) }
+        if !(ours.isEmpty && a.rest.isEmpty) { head("Places") }
+        ForEach(ours, id: \.id) { p in
+            row(p.name, p.sub, p.icon) { pick(p.hit) }
+        }
+        ForEach(a.rest) { p in
+            Button { pick(.place(name: p.name, lat: p.lat, lng: p.lng, span: p.span)) } label: {
                 EmptyPlaceRow(name: p.name,
-                              sub: p.country.isEmpty ? String(localized: "Show on the map") : String(localized: "\(p.country) · show on the map"),
+                              sub: p.place.isEmpty ? String(localized: "Show on the map") : String(localized: "\(p.place) · show on the map"),
                               icon: "mappin.and.ellipse")
             }
             .buttonStyle(.plain)
             .accessibilityIdentifier("empty-place-town")
         }
-        if let n = EmptyPlace.nearest(in: catalogue, lat: top.lat, lng: top.lng) {
+        if let top = a.from, let n = nearestToTop {
             head("Nearest tree")
             Button { pick(.tree(n.tree)) } label: {
                 EmptyPlaceRow(name: n.tree.shownName,
@@ -495,9 +543,7 @@ struct MapSearch: View {
             catalogue.facets.aka(country: name).contains { Self.startsAWord(Self.fold($0), q) }
         }
         for c in countries where Self.fold(c.name).hasPrefix(q) || countryOther(c.name) {
-            places.append(Place(id: "k:" + c.name, name: c.name,
-                                sub: countrySub(c),
-                                icon: "globe.europe.africa", hit: .country(c.name)))
+            places.append(countryPlace(c))
         }
         // A US state answers like a country, in every language (Kalifornien,
         // Californië; Hidde 2026-12-08), where the website has its page; its
@@ -506,10 +552,7 @@ struct MapSearch: View {
             Self.fold(st.name).hasPrefix(q) || (st.aka ?? []).contains { Self.startsAWord(Self.fold($0), q) }
         }
         for st in catalogue.facets.states where st.page != nil && stateNamed(st) {
-            let n = st.cities.reduce(0) { $0 + catalogue.trees(inCity: $1).count }
-            places.append(Place(id: "s:" + st.name, name: st.name,
-                                sub: "United States · \(treesLabel(n))",
-                                icon: "globe.americas", hit: .state(st.name)))
+            places.append(statePlace(st))
         }
         for c in biggestCities {
             let n = Self.fold(c.name)
@@ -519,10 +562,7 @@ struct MapSearch: View {
             if Self.startsAWord(n, q) || Self.fold(c.country).hasPrefix(q) || n.contains(q) || other
                 || countryOther(c.country)
                 || (catalogue.facets.state(city: c.slug).map(stateNamed) ?? false) {
-                places.append(Place(id: "c:" + c.slug, name: c.name,
-                                    sub: "\(c.country) · \(treesLabel(c.count))",
-                                    icon: "building.2",
-                                    hit: .city(slug: c.slug, name: c.name, lat: c.lat, lng: c.lng)))
+                places.append(Self.cityPlace(c))
             }
         }
         // Word-start rather than string-start, so "oak" finds Holm Oak and
@@ -586,7 +626,10 @@ struct MapSearch: View {
                          sub: treesLabel(catalogue.trees(ofSpecies: s).count))
         case .tree(let t):
             return .init(kind: "tree", ref: t.id, label: t.name, sub: "\(t.commonName) · \(t.city)")
-        case .place(let name, let lat, let lng):
+        // Only a town: the account keeps a point, not how wide to look at it.
+        case .place(_, _, _, let span) where span != EmptyPlace.spanMetres:
+            return nil
+        case .place(let name, let lat, let lng, _):
             return .init(kind: "place", ref: String(format: "%.4f,%.4f", lat, lng), label: name,
                          sub: "Show on the map")
         // A person is not a search the account remembers: recent_searches
@@ -633,7 +676,7 @@ struct MapSearch: View {
                 let p = e.ref.split(separator: ",").compactMap { Double($0) }
                 guard p.count == 2 else { return nil }
                 return RecentRow(entry: e, name: e.label, sub: Text(e.sub.isEmpty || e.sub == "Show on the map" ? String(localized: "Show on the map") : e.sub),
-                                 hit: .place(name: e.label, lat: p[0], lng: p[1]))
+                                 hit: .place(name: e.label, lat: p[0], lng: p[1], span: EmptyPlace.spanMetres))
             default:
                 return nil
             }

@@ -3961,6 +3961,70 @@
         "The Ginkgo of the Botanical Garden"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_dc0896ccc090a0d74571d474",
+      "place_slug": "setubal",
+      "place_name": "Setubal",
+      "date": "2026-12-17",
+      "trees": [
+        "The Plane of Largo Doutor Francisco Soveral",
+        "The Silky Oaks of Largo Marques de Pombal",
+        "The Melaleuca That Grows Sideways",
+        "The Pepper Tree That Mended Nets",
+        "The Peruvian Pepper of the Jardim de Palhais"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_b411fdc6cd3d1a6d15f76de6",
+      "place_slug": "rome",
+      "place_name": "Rome",
+      "date": "2026-12-17",
+      "trees": [
+        "The Ginkgo of Villa Sciarra",
+        "The Himalayan Cedar of the German Institute",
+        "The Podocarp of Piazza Vittorio"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_18ab583bf11c12476cf3436d",
+      "place_slug": "geneva",
+      "place_name": "Geneva",
+      "date": "2026-12-17",
+      "trees": [
+        "The Place du Cirque Plane",
+        "The Holm Oak of Cimetière des Rois"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_46eb99793fa60c6d1e5a07ed",
+      "place_slug": "emmen",
+      "place_name": "Emmen",
+      "date": "2026-12-17",
+      "trees": [
+        "The Lime of the Noordeind",
+        "The Oak in Hunebed D42",
+        "The Oak at the Long Grave",
+        "The Copper Beech of Nieuw-Schoonebeek",
+        "The Plane of the Bonifatius Park",
+        "The Variegated Maple of Coevorden Castle"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_6f0fc411c4867f6898ab03d7",
+      "place_slug": "rome",
+      "place_name": "Rome",
+      "date": "2026-12-17",
+      "trees": [
+        "The Cedar of Celimontana",
+        "The Hackberry of the Parco degli Scipioni",
+        "The Hackberry of the Mura Latine"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
     }
   ],
   "requested": [
@@ -4789,10 +4853,24 @@
         "brn_005",
         "brn_006",
         "brn_007",
-        "brn_008"
+        "brn_008",
+        "brn_009",
+        "brn_010",
+        "brn_011",
+        "brn_012"
       ],
       "since": "2026-10-18",
-      "mailed": []
+      "mailed": [
+        {
+          "date": "2026-12-17",
+          "trees": [
+            "brn_009",
+            "brn_010",
+            "brn_011",
+            "brn_012"
+          ]
+        }
+      ]
     },
     "porto": {
       "trees": [

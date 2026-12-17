@@ -1426,6 +1426,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                                         followList = { f -> routes.openPeople(if (f) app.ancienttrees.ui.PeopleSource.FOLLOWERS else app.ancienttrees.ui.PeopleSource.FOLLOWING) },
                                         showMap = { nav.tab = 0 },
                                         addPhoto = { lib -> addAny(lib) },
+                                        addTree = { openCollect() },
                                         reload = { scope.launch { readMine() } },
                                         bell = {
                                             if (mtSignedIn) app.ancienttrees.ui.ActivityBell({ account.fresh()?.accessToken }) {

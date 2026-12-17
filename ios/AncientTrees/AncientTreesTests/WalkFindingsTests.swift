@@ -48,6 +48,12 @@ final class WalkFindingsTests: XCTestCase {
         XCTAssertNil(CollectView.laneRegion([]))
     }
 
+    // Hidde, 2026-12-17: a row of one or two collected trees ends in Add a tree.
+    func testAShortCollectedRowEndsInAddATree() {
+        XCTAssertEqual((0...3).map { CollectView.showsAddTile(collected: $0, country: nil) }, [false, true, true, false])
+        XCTAssertFalse(CollectView.showsAddTile(collected: 1, country: "Denmark"))
+    }
+
     // F8: 250 countries with no search.
     func testTheCountryListAnswersATypedName() {
         let hits = CountryList.matching("zeal").map(\.code)

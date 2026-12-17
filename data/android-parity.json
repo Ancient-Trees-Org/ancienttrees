@@ -245,7 +245,7 @@
     ],
     "notes": [
       "Recent searches read and write recent_searches on the account, as the iPhone and the website do (account/RecentSearches.kt; -recentdemo shows three rows).",
-      "A town we hold no trees in comes from Android's own Geocoder (EmptyPlace.kt) where the iPhone asks MKLocalSearch: the grey card, the towns, the nearest tree. Checked with Bern (card, Bern in Switzerland, the Linden of Morat 27 km)."
+      "Every other place comes from our own list, search_places, on both phones and the website (EmptyPlace.kt, EmptyPlace.swift, search-form.ts): towns, counties, states, countries, islands, parks and postcodes; the same rules, tested case for case in PlaceAnswerTest.kt and PlaceAnswerTests.swift."
     ],
     "spacing_allowed": [
       {

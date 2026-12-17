@@ -1,0 +1,77 @@
+package app.ancienttrees.ui
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+/**
+ * Every place there is, in the search (2026-12-17): the rules the website's search
+ * follows (site/src/lib/search-form.ts placeAnswer), and the iPhone's
+ * PlaceAnswerTests.swift, case for case.
+ */
+class PlaceAnswerTest {
+    private fun place(name: String, kind: String = "t", country: String = "United Kingdom", how: String = "exact", zoom: Int = 11) =
+        RealPlace(name, country, name.length.toDouble(), 1.0, kind, "England", zoom, how)
+
+    private fun answer(found: List<RealPlace>, species: Boolean = false, km: Double? = 14.0, ours: List<String> = emptyList()) =
+        PlaceAnswer.make(found, species, km) { if (it.name in ours) SearchHit.Country(it.name) else null }
+
+    @Test fun aTownWithoutATreeGetsTheCard() {
+        val a = answer(listOf(place("Hexham")))
+        assertEquals("Hexham", a.card?.name)
+        assertEquals("Hexham", a.from?.name)
+        assertEquals(1, a.rest.size)
+    }
+
+    @Test fun aTownWithATreeNearbyGetsNoCardButItsNearestTree() {
+        val a = answer(listOf(place("Totnes")), km = 2.0)
+        assertNull(a.card)
+        assertEquals("Totnes", a.from?.name)
+    }
+
+    @Test fun anAreaAPostcodeOrAGuessIsNeverCalledEmpty() {
+        for (p in listOf(place("Wiltshire", "c"), place("SW1A, London", "z", how = "code"), place("Isle of Skye", "n"),
+                         place("Ludlow", how = "close"), place("Paris", how = "part"))) {
+            val a = answer(listOf(p))
+            assertNull(p.name, a.card)
+            assertNull(p.name, a.from)
+            assertEquals(listOf(p), a.rest)
+        }
+    }
+
+    @Test fun oursComesFirstAndIsNeverCalledEmpty() {
+        val a = answer(listOf(place("Madrid", country = "Colombia"), place("Norwich")), ours = listOf("Norwich"))
+        assertEquals(listOf(SearchHit.Country("Norwich")), a.ours)
+        assertEquals(listOf("Madrid"), a.rest.map { it.name })
+        assertNull(a.card)
+    }
+
+    @Test fun aGuessOfOursFurtherDownStaysOut() {
+        val a = answer(listOf(place("Jamaica", "k", how = "close"), place("Germany", "k", how = "close")), ours = listOf("Germany"))
+        assertTrue(a.ours.isEmpty())
+        assertEquals(listOf("Jamaica"), a.rest.map { it.name })
+    }
+
+    @Test fun aTreeByThatNameWasMeant() {
+        val a = answer((1..6).map { place("Cedar" + "x".repeat(it)) }, species = true)
+        assertNull(a.card)
+        assertNull(a.from)
+        assertEquals(3, a.rest.size)
+    }
+
+    @Test fun theRowSaysWhereItLiesAndTheMapLooksWideEnough() {
+        assertEquals("England, United Kingdom", place("Hexham").place)
+        assertEquals("United Kingdom", place("England").place)
+        assertEquals("", place("Malaysia", "k").place)
+        assertEquals(EmptyPlace.SPAN_METRES, place("Hexham").span, 0.1)
+        assertEquals(EmptyPlace.SPAN_METRES * 4, place("Wiltshire", "c", zoom = 9).span, 0.1)
+    }
+
+    @Test fun theServersRowReads() {
+        val got = EmptyPlace.read("""[{"kind":"t","name":"Akron","region":"Ohio","country":"United States","lat":41.08,"lng":-81.51,"zoom":11,"how":"area"}]""")
+        assertEquals("Ohio, United States", got.single().place)
+        assertEquals("area", got.single().how)
+        assertTrue(EmptyPlace.read("<html>").isEmpty())
+    }
+}

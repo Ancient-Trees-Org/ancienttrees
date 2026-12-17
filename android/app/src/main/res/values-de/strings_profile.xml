@@ -58,7 +58,7 @@
     <string name="settings_sources">Quellen</string>
     <string name="settings_version">Version %1$s (%2$s)</string>
     <string name="sources_map">Die Karte</string>
-    <string name="sources_map_body">Karte © OpenFreeMap, OpenMapTiles, OpenStreetMap-Mitwirkende. Fußwege von Valhalla über FOSSGIS, auf OpenStreetMap-Daten.</string>
+    <string name="sources_map_body">Karte © OpenFreeMap, OpenMapTiles, OpenStreetMap-Mitwirkende. Fußwege von Valhalla über FOSSGIS, auf OpenStreetMap-Daten. Orte in der Suche von GeoNames, CC BY 4.0.</string>
     <string name="sources_osm">OpenStreetMap-Urheberrecht</string>
     <string name="sources_photos">Fotos</string>
     <string name="sources_photos_body">Jedes Foto trägt seinen eigenen Nachweis und eine offene Lizenz, genannt auf der Seite des Baums.</string>
