@@ -11,7 +11,8 @@
         "https://commons.wikimedia.org/wiki/File:Lulin_Sacred_Tree-02.2023-11-11.jpg",
         "https://commons.wikimedia.org/wiki/File:Lulin_Sacred_Tree-03.2023-11-11.jpg"
       ],
-      "status": "lead"
+      "status": "published",
+      "reason": "Live as lulin/lul_001."
     },
     {
       "name": "No.28 Giant Tree",
@@ -20,7 +21,8 @@
       "photos": [
         "https://commons.wikimedia.org/wiki/File:No.28_Giant_Tree_in_Alishan.jpg"
       ],
-      "status": "lead"
+      "status": "published",
+      "reason": "Live as alishan/alh_002. The a28_001 entry in data/research/taiwan-verified.json is the same tree (0 m apart, same name), so it was not written again (write pass 2026-12-17)."
     },
     {
       "name": "Xitou Giant Tree",
