@@ -1,6 +1,11 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-17 night run (GitHub), seventh attempt: nothing workable, claims clear
+
+- Pulled, no claims standing, 0 READY leads, prepare.py names only stale or id-clashing verified files (duplicates of live trees, not write work), own research paused. Open app BUG rows (Dutch species search, Perth count) are app builds, not doable here. Shipped 0 trees.
+- For Hidde: the morning package (ochtendpakket, qa, pers) is still missing.
+
 ## 2026-12-17 night run (GitHub), sixth attempt: nothing to ship, nothing workable found
 
 - Pulled, no claims standing, 0 READY leads (only 2 verified trees await a story, in Taiwan and Wexford: under the six-candidate floor for a write pass). Own research is paused, `recognise.py --stuck` and `enrich` have nothing, reader backlog is empty, health.py's only red is the Android dead-tap BUG row kept open on purpose until build 16 is live.
