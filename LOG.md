@@ -2,6 +2,14 @@
 
 <!-- archive-index -->
 
+## 2026-12-17 reader judge: no trees waiting; a double ambassador invitation fixed
+
+Nothing waited: no photographs, no new trees, no reports, no note checks, no edits, no copyright notices; `reader_backlog.py --unjudged` empty at start and end. One mail reply (2694, the Rome reader answering her ambassador invitation, neither yes nor no) closed `handled`.
+
+Breakage, fixed: two readers (Rome and Emmen) were sent the same "Your <place> trees" ambassador invitation twice, on 12-07/12-08 and again today. The first sends were in the private send log but their `invited` rows never reached data/ambassadors.json, and `ambassador.py --invite-scan` read only that file. It now also reads the send log and records the earlier send instead of mailing again (`_invited_before()`, test scripts/test_invite_once.py). The one earlier double, Paris on 2026-10-02, is old.
+
+The Brisbane poinciana's mailed sentence (bne_023) marked done in reader_words.py: it is a view about the flowering, its sender has her own note under the tree since 12-15, and the flowering months are already in our story.
+
 ## 2026-12-17 night run, eighth attempt: nothing shipped
 
 No claims stood. Same state as attempts 6 and 7: one READY lead (camellia tip 2670, declined earlier, the reader judge's), `--pending` holds only stale files and near-duplicates, own research paused. health.py is red only on the Perth tree-count bug, which is already investigated and left open until the reader confirms. Nothing published.
