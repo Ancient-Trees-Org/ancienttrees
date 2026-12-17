@@ -397,10 +397,11 @@ def walk_tree_view(browser, base):
         page.goto(base + path, wait_until="domcontentloaded", timeout=LOAD_MS)
         if not page.evaluate("() => { try { return !!document.createElement('canvas').getContext('webgl'); } catch (e) { return false; } }"):
             return None
-        # Small: the dot, and no full pin filling it.
-        page.wait_for_selector(".td-inset .pin-dot", timeout=25000)
-        if page.evaluate("() => document.querySelectorAll('.td-inset .maplibregl-marker.pin-tree').length"):
-            bad.append("the small map in the photograph's corner draws full pins; it shows one dot")
+        # Small: this tree's ordinary pin, the trees around it dots.
+        page.wait_for_selector(".td-inset .maplibregl-marker.pin-tree", timeout=25000)
+        small = page.evaluate("() => Array.from(document.querySelectorAll('.td-inset .maplibregl-marker.pin-tree')).map(m => m.classList.contains('active'))")
+        if small != [False]:
+            bad.append("the small map in the photograph's corner shows one ordinary pin, the rest dots; it has %d pin(s), %d chosen" % (len(small), sum(small)))
         page.click(".td-inset-hit")
         try:
             page.wait_for_function(

@@ -521,6 +521,7 @@ struct CollectView: View {
             // the big add a tree button here. There is already a big button in
             // the menu"). Instagram and Strava, whose tab bar carries the make
             // button, keep it off the profile; the tab bar's camera is ours.
+            // A row of one or two trees ends in a tile instead (addTile).
             // YOUR OWN TREES COUNT AS HAVING STARTED. This asked only about
             // ours, so somebody whose whole collection is trees they
             // photographed themselves was told "your first tree is 1.3 km
@@ -760,6 +761,7 @@ struct CollectView: View {
                                 .accessibilityLabel(approvedIds.contains(t.id) ? "\(t.shownName), First find" : t.shownName)
                         }
                     }
+                    if Self.showsAddTile(collected: timeline.count, country: country) { addTile }
                 }
                 .padding(.top, 2)
             }
@@ -858,6 +860,40 @@ struct CollectView: View {
             }
             .clipShape(Self.tileShape)
             .accessibilityHidden(true)
+    }
+
+    /// One or two trees, every country shown: the row still has room. None
+    /// has the page's own two buttons (mission); from three the row is full.
+    static func showsAddTile(collected: Int, country: String?) -> Bool {
+        country == nil && (1...2).contains(collected)
+    }
+
+    /// A SHORT COLLECTED ROW ENDS IN "ADD A TREE" (Hidde, 2026-12-17: "Waarom
+    /// kan ik onder my trees niet gewoon een boom toevoegen?", then "Ja, bouw
+    /// het" on the mockup). The two buttons of the empty page went with the
+    /// first tree, and the camera disc names neither adding nor the photos you
+    /// already have. The big button he took off on 2026-10-01 stays off: this
+    /// is wantGhost's tile, and it opens what the camera disc opens.
+    private var addTile: some View {
+        Brand.ink.opacity(0.06)
+            .aspectRatio(3.0 / 4.0, contentMode: .fit)
+            .overlay {
+                VStack(spacing: 8) {
+                    Image(systemName: "plus")
+                        .font(.system(size: 22, weight: .medium))
+                        .foregroundStyle(Brand.moss)
+                        .accessibilityHidden(true)
+                    Text("Add a tree")
+                        .font(.system(size: 14, weight: .semibold))
+                        .foregroundStyle(Brand.ink)
+                        .multilineTextAlignment(.center)
+                        .minimumScaleFactor(0.7)
+                }
+                .padding(8)
+            }
+            .clipShape(Self.tileShape)
+            .sheetTap { navigator.collectNearby = true }
+            .accessibilityIdentifier("mytrees-add-tile")
     }
 
     /// The line and the way to the map, under an empty or a short list.

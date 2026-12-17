@@ -2,11 +2,16 @@
 
 <!-- archive-index -->
 
-## 2026-12-17 the weekly tree mail is built, switched off
+## 2026-12-17 session: My trees, a tile to add another tree
 
-scripts/weekly_mail.py makes it from the week's new reader trees, in eight languages, with two near each person or in their country; weekly-mail.yml runs it on Fridays from 17:00 (Claude picks the six photographs, BRIEF_WEEKLY_MAIL.md) and the knock starts it when GitHub drops the cron. Every mail carries an unsubscribe link that works without signing in (/account/unsubscribe). The heart in the mail gives a heart on the tree's page, "Tell us" opens the Plus question on the Feed. Nothing has been sent.
+- **In the next iPhone and Android builds** (Hidde, on a page with one tree: "Waarom kan ik onder my trees niet gewoon een boom toevoegen?", then "Ja, bouw het" on a mockup): with one or two collected trees the row ends in an empty tile with a plus and "Add a tree". A tap opens the sheet the camera button opens, with the camera and your photos. From three trees the tile goes. The big button he took off on 2026-10-01 stays off, and the website's page keeps none (his word, 2026-10-10).
+- Looked up in CONVENTIONS.md "Adding to your own collection from the collection itself"; it corrects our older line about Strava.
+- Checked: the new walk AddTileWalk passes on an iPhone 17 Pro Max, an iPhone SE and the small Android phone (tile, German, dark on the SE, the sheet behind it, no tile at three). On the smallest Android phone the words sit behind the tab bar until you scroll; the plus shows.
+- Open bug, cause likely but not reproduced: on the screenshot's page the map stood about 1.5 km from that one tree, so no pin showed. My trees' map aims once; opened before the collection has arrived it aims at where you are and does not move when the trees come in (TreeMap.swift shouldAim, Collect.swift centreOfYours).
 
-For Hidde: paste supabase/weekly-mail.sql, then say go; START in weekly_mail.py is the first Friday.
+## 2026-12-17 the weekly tree mail is built and goes out from Friday 18 December, 17:00
+
+scripts/weekly_mail.py makes it from the week's new reader trees, in eight languages, with two near each person or in their country; weekly-mail.yml runs it on Fridays from 17:00 (Claude picks the six photographs, BRIEF_WEEKLY_MAIL.md) and the knock starts it when GitHub drops the cron. Every mail carries an unsubscribe link that works without signing in (/account/unsubscribe). The heart in the mail gives a heart on the tree's page, "Tell us" opens the Plus question on the Feed. Hidde pasted supabase/weekly-mail.sql and said go after two test mails; unsubscribing was tested on the live database with our own test account. 74 people have it on. Stop it: START = None in weekly_mail.py.
 
 ## 2026-12-17 session: a reader can add a tree's age, girth and height
 
@@ -40,7 +45,7 @@ Live on the website: the search field finds villages from 500 people, counties, 
 ## 2026-12-17 session: a visitor's note at the top of the column, the map in the photograph's corner
 
 - **Changed** (website; Hidde: "moet die note niet veel hoger en belangrijker", "de kaart kan ook altijd op deze plek blijven"): on a large screen the notes, or the ask for one, stand above Getting there; a tree without a year has story, notes and Getting there all beside its tall photograph, where half the page stood empty. The map is the small one in the photograph's corner at every width, and a press swaps it with the photograph.
-- **The small map** shows a plain dot and 1.5 km around the tree, 4:3, instead of a full pin filling 100 metres ("de pin is te groot en te pixelig - de kaart is verkeerde verhouding").
+- **The small map** shows this tree as an ordinary pin with its drawing, the trees around it as dots ("gewoon de normale size pin ... maar dat de rest dan de kleine variant is"), 1.5 km across, 4:3; on a phone, where the map is 96 wide and not 160, the pin and the dots shrink with it ("waarom is de pin op de meest rechtse zo groot"), instead of a full pin filling 100 metres ("de pin is te groot en te pixelig - de kaart is verkeerde verhouding").
 - **Sources show sources** (Hidde, on "On-site visit 2026-10-15: the tree photographed behind its fence": "is this info really relevant to show?"): our visits and how a tree reached us (a reader's photograph, tip or mail, its date and number) stay in the data and leave the page; a sign or plaque stays, without who photographed it. A tree with nothing else says "A visitor's photograph of the tree" or "Our own visit to the tree". qa `check_the_sources_never_show_our_own_notes()`.
 - Under a wide photograph the story stands open on a large screen: folded, it left a hole beside the notes.
 - **The chosen pin** on every website map is 52 px, was 51: the odd size stood on half a pixel and blurred. It stays large and green; he saw a white and a near-black one beside it.
