@@ -55,6 +55,9 @@ ISSUES = os.path.join(ROOT, "data", "weekly-mail")
 SENT = os.path.join(ROOT, "data", "outreach-weekly-mail.json")
 SITE = "https://ancienttrees.app"
 AMS = ZoneInfo("Europe/Amsterdam")
+# Phosphor's heart-bold as a PNG (Gmail shows no SVG), beside the pictures in
+# the feed bucket, so a mail never waits for a deploy of the site.
+HEART = "https://caimvxiyrtifilimlkqw.supabase.co/storage/v1/object/public/feed/mail/heart.png"
 
 # HIDDE'S SWITCH: the first Friday that gets the mail, "YYYY-MM-DD". None until
 # he has seen the first real mail and says go (a DECISIONS.md entry with it).
@@ -345,7 +348,7 @@ def grid(ts, lang, D, city_only=False):
         return (f'<td valign="top" style="padding:0 0 16px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="table-layout:fixed"><tr>'
                 f'<td width="30" style="padding:10px 0">{a}{face}{z}</td>'
                 f'<td style="{BODY}font-size:13px;line-height:24px;padding:10px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{a}{e(name)}{z}</td>'
-                f'<td width="24" align="right" style="padding:0"><a href="{e(heart)}" style="display:block;padding:12px 0"><img src="{SITE}/mail/heart.png" width="20" height="20" alt="{e(L["like"])}" style="display:block;border:0;margin-left:auto"></a></td></tr></table></td>')
+                f'<td width="24" align="right" style="padding:0"><a href="{e(heart)}" style="display:block;padding:12px 0"><img src="{HEART}" width="20" height="20" alt="{e(L["like"])}" style="display:block;border:0;margin-left:auto"></a></td></tr></table></td>')
 
     gap = '<td width="16" style="width:16px;font-size:0">&nbsp;</td>'
     for i in range(0, len(ts) - 1, 2):
@@ -661,7 +664,7 @@ def main(argv=None):
         print("test sent")
         return 0
     with open(os.path.join(OUT, f"mail-{a.lang}.html"), "w", encoding="utf-8") as fh:
-        fh.write(doc.replace(SITE + "/mail/", os.path.join(ROOT, "site", "public", "mail") + "/"))
+        fh.write(doc)
     with open(os.path.join(OUT, f"mail-{a.lang}.txt"), "w", encoding="utf-8") as fh:
         fh.write(text)
     print(f"{subject} -> out/weekly/mail-{a.lang}.html ({len(doc) // 1024} KB)")
