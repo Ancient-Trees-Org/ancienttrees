@@ -6,21 +6,19 @@
 - Resolved a LOG.md rebase conflict (kept both entries). No claims standing, 0 READY leads, own research paused. The 470 "awaiting a writer" trees in prepare.py are stale files, near-duplicates of live trees under other ids (alpujarras, cardiff, coimbra, cordoba, croatia) or ids that collide with live trees (bristol bri_013/bri_017, cardiff car_001, croatia cdl_003). Writing them would overwrite live pages, so none was written. Folding those into duplicate leads and deleting the stale research files is a clean-up a session can do.
 - For Hidde: nothing new. The Seasons viewer on both phones and crash 30C4EDEF still wait for a Mac session.
 
-<<<<<<< HEAD
 ## 2026-12-17 session: the "Pending" and "Only in your trees" cards looked at on every screen
 
 - **Looked at** (Hidde: "Ja, loop ze na"): Pending, Only in your trees and First find on the own tree page, and the Pending label on the profile's grid. iPhone SE and 17 Pro Max, one Android emulator, English plus a Dutch and a German card; the website at 375 and 1280 on the live page with a stand-in row in the browser, since no real account was used. The line on the sheet right after Save was not walked.
 - **Changed** (website): the Pending card has the clock and the same shape as the other two, as in the mock-up he approved. The phones were right already.
 - **Fixed**: a tree we turned down (`rejected`) kept saying Pending in its owner's trees, one reader's for two months; `sightings_link.py` now ends the wait for `rejected` as it did for `held`, at the next knock. A `duplicate` still says Pending: its tree is on the map, so "Only in your trees" would be untrue.
 - **Tests**: the rule per status in MyTreesTests (iPhone) and MyTreesTest (Android), the turned-down tree in test_sightings_link_held.py, and `-mine-status=checking` on both phones with a new sweep screen `own-tree-only`.
-=======
+
 ## 2026-12-17 night run (GitHub), window from 10:32 UTC: nothing shipped, nothing was left to take
 
 - Ran prepare.py (nothing to stage, own research paused, 0 READY leads), health.py (rung 2: two open BUG rows, no crash or backlog red), pagegaps (only noindexed species and park intros), recognise --stuck (none), reader_words (one 12-word mail sentence on bne_023 that adds nothing the story lacks, left).
 - The two open BUG rows are one fault, the Seasons tile opening the viewer on every photograph. The website half is fixed and tested (scripts/test_season_viewer.py passes, 15a832818); iPhone (TreeDetail.swift) and Android (TreeDetail.kt SeasonsRow, PhotoViewer takes the whole list) are still open. That needs a build and a test on a Mac, which this runner cannot do, so I did not touch it.
 - iOS crash 30C4EDEF (build 51, 12-16, exit on screen after a tab switch) still shows as unanswered in app_crashes.py --open; not looked into here, no trace beyond the tab taps.
 - For Hidde: nothing new. The Mac session should take the Seasons viewer on both phones and look at crash 30C4EDEF.
->>>>>>> 5880c2538 (LOG: night run 12-17, nothing left to take on this runner)
 
 ## 2026-12-17 night shift (Mac): tests, iPhone and Android both green on main
 
