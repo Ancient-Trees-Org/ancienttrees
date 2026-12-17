@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-17 night run: enrichment, four seasons
+
+Rung 1 was empty (the reader judge keeps up; the Bremen camellia tip waits for its photograph), rung 2 red only for an Android tap bug that waits on build 16 and the reader (no hangs reported, `app_crashes.py --hangs` empty). Own research is paused, so I took enrichment: four `best_time` lines (Central Park bald cypress, Auteuil magnolia, Granada pagoda tree, Baarn beech). The pass did no web research, so registers, measurements and pins stayed open; 24 gaps recorded as dead ends for 90 days. Preflight 0 problems. The iOS app has failed on its schedule three times; not looked at here.
+
 ## 2026-12-17 reader judge: a fourth Franklin tree
 
 A reader's chestnut oak by Eastern Flank Battlefield Park in Franklin, Tennessee, is live as franklin-tennessee/fwo_004, the Windermere Oak: a big hollow trunk under a wide crown, the pin from the photograph's own GPS, the plaque on the bark ("Chestnut Oak / Quercus Prinus") read and named as a source. It stands on private land the reader says is seen from the road, so it went live with an access line that sends people to the road (the OpenStreetMap lookup for the nearest road failed, so the pin stays on the tree). Two further photographs in its gallery; a posed evening shot left out, its trunk could not be matched to the lead. Franklin now has four trees; its intro, meta and context were rewritten to count four. Titles in seven languages. No reports, note checks, edits, feedback or copyright notices were open; `reader_backlog.py --unjudged` empty at start and end.

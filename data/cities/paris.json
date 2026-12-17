@@ -2999,7 +2999,15 @@
           "sighting_id": "8c104bc4-377a-4587-9c55-b717483d38ee-extra-3",
           "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-17 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
-      ]
+      ],
+      "best_time": {
+        "months": [
+          5,
+          6
+        ],
+        "label": "late May and June, when the huge fragrant white blooms open a few at a time",
+        "kind": "flowers"
+      }
     },
     {
       "id": "par_081",
