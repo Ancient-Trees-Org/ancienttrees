@@ -69,4 +69,13 @@ final class WebLinkTests: XCTestCase {
         XCTAssertEqual(parse("https://ancienttrees.app/profile?u=nobody"), WebLink.Target.none)
         XCTAssertEqual(parse("https://ancienttrees.app/profile"), WebLink.Target.none)
     }
+
+    func testTheWeeklyMailsHeartNamesItsPhotograph() {
+        let like = { (u: String) in WebLink.like(URLComponents(string: u)!) }
+        let tree = "https://ancienttrees.app/paris/turkey-oak-of-square-rene-le-gall"
+        XCTAssertEqual(like(tree + "?like=8F14E45F-CEEA-467F-A8F1-6E0A2B7C9D01&utm_source=weekly"), "8f14e45f-ceea-467f-a8f1-6e0a2b7c9d01")
+        XCTAssertEqual(parse(tree + "?like=8F14E45F-CEEA-467F-A8F1-6E0A2B7C9D01"), .route(.tree("par_033")))
+        XCTAssertNil(like(tree))
+        XCTAssertNil(like(tree + "?like=x),or=(1"))
+    }
 }
