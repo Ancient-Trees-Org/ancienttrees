@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-17 night run (04:10 window): rung 2 read, nothing fixable from this runner
+
+Rung 2 applied (health.py exit 1). Smoke: the 2026-12-16 23:09 scheduled run failed on missing map canvases only (aarhus city, a tree page, explore, a country), while the five scheduled runs before it passed with the same code and the hourly live page check is green; looks like a flaky WebGL start on the runner, not the page. I could not re-run it: `gh workflow run smoke.yml` is refused for this token (HTTP 403). iOS: four scheduled runs in a row fail only the "Does it line up" step, TRAIL on StaticText 'Collect' (a label running past the right edge); needs the simulator, so it is the Mac's (appfit.py). Own research is paused and prepare.py has 0 READY leads, so no tree work this window. Nothing shipped.
+
 ## 2026-12-17 reader judge: one note check closed, nothing else waiting
 
 - Note check on The Colchester Castle Sycamore (cls_003), flagged `dead`: the note's writer is the reader who added the tree, and it retells the 1985 removal and 1987 replanting from the Ancient Tree Inventory record, which the story already says. No doubt in it; closed `holds`, the tree stands.
