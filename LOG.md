@@ -1,6 +1,12 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-17 reader judge: nothing to judge yet, one camellia still on its way
+
+- Nothing changed on the site. No new photographs, no leads from strangers, no reports, no note checks, no edits, no feedback and no copyright notices were waiting. `reader_backlog.py --unjudged` was empty at the start and at the end.
+- **Waiting, not lost**: tip:2670 is a common camellia at the Botanika in Horn-Lehe (Bremen), sent from the app at 10:58 UTC. Its pin came from the photo, but neither the sighting nor the photo had reached us 20 minutes later. Without the photo it can't be judged, so it waits for the next run. If it still has no verdict after 45 minutes, `--unjudged` starts the judge again. We don't map a camellia in Bremen yet.
+- The 28 waiting leads in data/leads/_sightings.json are all from Hidde's own account, looked at earlier today and waiting for him. They are not the judge's work.
+
 ## 2026-12-17 session: our own hourly check no longer counts as a visitor's search
 
 - **"bernburg (6 times)" in the digest was us, not a reader.** Since 2026-12-15 `pagecheck.py --live` types "bernburg" (a town without trees) on the live site every hour; it also types "london" and "australia", so those counts were too high as well. Nobody needs to look for trees in Bernburg because of it.
