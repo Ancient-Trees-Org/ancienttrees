@@ -823,6 +823,22 @@
     "species": null
    }
   },
+  "2132712c-86aa-4e73-ac12-62ad743a9734": {
+   "seen_at": "2026-12-17T21:49:33",
+   "tree": "woking/wok_001",
+   "values": {
+    "age": "circa 150 years",
+    "girth_cm": null,
+    "lat": 51.314142,
+    "lng": -0.610367,
+    "months": [
+     12
+    ],
+    "name": "Giant Sequoia",
+    "note": "88979cf8402f968f",
+    "species": "Giant Sequoia"
+   }
+  },
   "2186bb95-6054-4154-b6d9-c75cb1fca187": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "la-tene/prf_002",
