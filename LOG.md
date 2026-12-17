@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-17 night run, later attempt: nothing to write
+
+- Shipped 0 trees. No claims stood. The only READY lead is a reader's camellia tip at the Botanika (Horn-Lehe, submissions row 2670): its sighting and photograph never reached the database, so it cannot be judged blind and stays a lead. Own research is paused, so nothing else was staged for a write pass.
+- iOS: the latest main run succeeded; the newest runs are queued behind macOS runners, so the "failing on schedule" line was not reproduced.
+
 ## 2026-12-17 session: My trees, a tile to add another tree
 
 - **In the next iPhone and Android builds** (Hidde, on a page with one tree: "Waarom kan ik onder my trees niet gewoon een boom toevoegen?", then "Ja, bouw het" on a mockup): with one or two collected trees the row ends in an empty tile with a plus and "Add a tree". A tap opens the sheet the camera button opens, with the camera and your photos. From three trees the tile goes. The big button he took off on 2026-10-01 stays off, and the website's page keeps none (his word, 2026-10-10).
