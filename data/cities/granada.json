@@ -495,8 +495,8 @@
       "age_basis": "source",
       "location": {
         "address": "Jardín Botánico de la Universidad de Granada, Calle Duquesa, 18001 Granada",
-        "latitude": 37.17755,
-        "longitude": -3.60215,
+        "latitude": 37.178794,
+        "longitude": -3.604716,
         "neighbourhood": "Centro"
       },
       "location_site": "Jardín Botánico de la Universidad de Granada",
@@ -523,12 +523,13 @@
         "note": "Photographed by a reader and sent through the app (2026-12-17); viewed and approved on 2026-12-17: a tall old pagoda tree in autumn yellow rising above the cactus beds of a labelled botanical garden, a fan palm and a tall pine beside it, the garden's buildings behind; daylight, colour. Their second photograph is the garden label at the foot of its trunk: 'Fabaceae / Sophora japonica L. / Sófora / E. DE ASIA'. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
       },
       "curation_status": "flagged",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "pin_source": {
-        "kind": "named site",
+        "kind": "reader GPS fix",
         "sighting_id": "ded9c0da-d5fb-4443-8bb3-aadd94bcc174",
+        "moved_m": 266,
         "date": "2026-12-17",
-        "note": "The reader named the botanical garden by the cathedral and photographed the garden's label at the trunk; the location stored in the photograph fell about 250 m north-west, on Calle Gran Capitán, outside the garden, while the same reader's ginkgo photograph the same day placed itself inside it (gra_003). The pin marks the garden."
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
       },
       "found_by_reader": {
         "sighting_id": "ded9c0da-d5fb-4443-8bb3-aadd94bcc174",

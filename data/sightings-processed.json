@@ -12045,7 +12045,11 @@
    "date": "2026-12-17",
    "tree_id": "gra_014",
    "city_slug": "granada",
-   "file": "gra_014-sophora-of-the-botanical-garden.jpg"
+   "file": "gra_014-sophora-of-the-botanical-garden.jpg",
+   "lat": 37.1787942475683,
+   "lon": -3.60471619378571,
+   "taken_at": "2026-12-17",
+   "pin_checked": "2026-12-17"
   },
   "d059be94-d370-4c8f-9232-980bf3b228e4": {
    "outcome": "published",
