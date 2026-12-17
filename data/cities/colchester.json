@@ -2,8 +2,8 @@
   "city": "Colchester",
   "country": "United Kingdom",
   "status": "needs_curation",
-  "intro": "Colchester, in Essex, has two visitors' trees on our map, a couple of hundred metres apart near Clingoe Hill in Greenstead, on the east side of the town. One is a huge pedunculate oak standing alone in open grass, its short wide trunk hollowed and burred, which the Woodland Trust's Ancient Tree Inventory knows as the Wivenhoe Whopper and measures at 9.10 metres round. The other is a cedar of Lebanon whose lowest branches spread across the ground in a wide skirt of dark needles. Both came to us as visitors' photographs.",
-  "meta_description": "Two visitors' trees near Clingoe Hill in Colchester: the Wivenhoe Whopper, a huge ancient oak, and a spreading cedar of Lebanon, and where they stand.",
+  "intro": "Colchester, in Essex, has three visitors' trees on our map. Two stand a couple of hundred metres apart near Clingoe Hill in Greenstead, on the east side of the town: a huge pedunculate oak alone in open grass, its short wide trunk hollowed and burred, which the Woodland Trust's Ancient Tree Inventory knows as the Wivenhoe Whopper and measures at 9.10 metres round, and a cedar of Lebanon whose lowest branches spread across the ground. The third grows on top of the castle in the town centre: a sycamore on the south-east tower, said to have been planted in 1815.",
+  "meta_description": "Three visitors' trees in Colchester: the Wivenhoe Whopper, a huge ancient oak, a spreading cedar of Lebanon, and the sycamore on top of the castle.",
   "hero_tree_id": "cls_001",
   "oldest_tree_id": "cls_001",
   "trees": [
@@ -173,19 +173,69 @@
         }
       ],
       "age_estimate": "about 155 years, by a visitor's estimate"
+    },
+    {
+      "id": "cls_003",
+      "name": "The Colchester Castle Sycamore",
+      "species": "Sycamore (Acer pseudoplatanus)",
+      "age_estimate": "about 210 years, said to be planted in 1815",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "girth_cm": 100,
+      "location": {
+        "address": "Colchester Castle, Castle Park, Colchester, Essex",
+        "latitude": 51.890195,
+        "longitude": 0.903046666666667,
+        "neighbourhood": "Castle Park"
+      },
+      "story": "A sycamore grows out of the top of Colchester Castle, on the south-east tower of the Norman keep, and has done for about two hundred years. The story goes that the mayor's daughter planted it to mark Napoleon's defeat at Waterloo in 1815. In 1985 it was lifted off so the walls could be repaired, and in 1987 it went back to its old place, planted again by the daughter of the mayor of the day. The Woodland Trust's Ancient Tree Inventory lists it as a notable tree, its trunk about a metre round.",
+      "how_to_recognise": "Look up at the castle's round corner tower with the domed tiled roof: the sycamore's crown rises from the top of the wall in front of the dome.",
+      "access": "Free to see from Castle Park and the castle's grounds; the tree grows high on the castle wall, out of reach.",
+      "verified_sources": [
+        "Woodland Trust Ancient Tree Inventory, tree 197595 'The Colchester Castle Sycamore': common sycamore (Acer pseudoplatanus), maiden, standing and alive, girth 1.00 m at 1.50 m, notable tree, grid reference TL9985125293, public with restricted access; its comment says it has grown on the castle's south-east tower for around 200 years, the story being that the mayor's daughter planted it to mark Waterloo in 1815, that it was removed in 1985 for repairs to the walls and put back in 1987 by the daughter of the mayor of the day (https://ati.woodlandtrust.org.uk/tree-search/tree?treeid=197595)",
+        "Photograph at the castle by a reader, sent through the app 2026-12-17 (sighting 3a1ebb25)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "3a1ebb25-d7fe-47f3-a20c-3ae4d8192d74",
+        "date": "2026-12-17"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "3a1ebb25-d7fe-47f3-a20c-3ae4d8192d74",
+        "moved_m": 0,
+        "date": "2026-12-17",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-17 reader judge: sent by a reader through the app (3a1ebb25-d7fe-47f3-a20c-3ae4d8192d74). Photograph viewed: Colchester Castle's round south-east tower with its domed tiled roof, a bare sycamore rising from the top of the wall in front of the dome, flint and Roman-brick masonry below, overcast daylight, colour. The reader's own figures: name 'Colchester Castle sycamore', species 'Sycamore', age '200'; their note pointed to the Ancient Tree Inventory record 197595, read the same day: Woodland Trust Ancient Tree Inventory, tree 197595 'The Colchester Castle Sycamore': common sycamore (Acer pseudoplatanus), maiden, standing and alive, girth 1.00 m at 1.50 m, notable tree, grid reference TL9985125293, public with restricted access; its comment says it has grown on the castle's south-east tower for around 200 years, the story being that the mayor's daughter planted it to mark Waterloo in 1815, that it was removed in 1985 for repairs to the walls and put back in 1987 by the daughter of the mayor of the day (https://ati.woodlandtrust.org.uk/tree-search/tree?treeid=197595). The same photograph came a second time as sighting 51102178-f6e3-4597-a32a-b6de7f8e5235, filed as a duplicate. Published under the closed list for a reader's tree.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/cls_003-colchester-castle-sycamore.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_f0928aeb25ec62a35e302db8",
+        "sighting_id": "3a1ebb25-d7fe-47f3-a20c-3ae4d8192d74",
+        "season_seen": "bare",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-17, through the app); viewed and approved on 2026-12-17: Colchester Castle's round south-east tower with its domed tiled roof, a bare sycamore rising from the top of the wall in front of the dome, flint and Roman-brick masonry below, overcast daylight, colour. Not an open licence: ask before reuse elsewhere."
+      }
     }
   ],
-  "question_meta": "A very large oak and a spreading cedar stand near Clingoe Hill in Colchester. Where they are and what visitors say about them.",
+  "question_meta": "A very large oak, a spreading cedar and a sycamore on top of the castle: Colchester's trees, where they are and what we know about them.",
   "question_answer": "A huge pedunculate oak (Quercus robur) stands on Clingoe Hill, Greenstead, Colchester. The Woodland Trust's Ancient Tree Inventory knows it as the Wivenhoe Whopper and records a girth of 9.10 metres; visitors put it at about 300 to 800 years old.",
-  "question_context": "Both trees on this page came to us as visitors' photographs, sent through the app. The oak stands alone in open grass on Clingoe Hill in Greenstead, on the east side of Colchester; the first visitor's own label placed it near Mistley, about ten kilometres away, so we have put it where it stands. A second visitor pointed us to its record in the Woodland Trust's Ancient Tree Inventory, where it is the Wivenhoe Whopper: an ancient pedunculate oak and lapsed pollard with a girth of 9.10 metres at 1.3 metres, which its recorder later measured more carefully at 8.57 metres. Its photographs show a rounded crown over a short trunk with deep hollows and burrs at head height. Nobody has dated it; visitors' estimates run from about 300 to about 800 years. A couple of hundred metres to the east, a visitor photographed a cedar of Lebanon whose trunk splits low into curving limbs and whose lowest branches lie along the grass. The inventory lists partial public access beside a footpath or road for the oak, so keep to the paths. If you know a tree's history, tell us on its page and it goes into this answer.",
+  "question_context": "All three trees on this page came to us as visitors' photographs, sent through the app. The oak stands alone in open grass on Clingoe Hill in Greenstead, on the east side of Colchester. A visitor pointed us to its record in the Woodland Trust's Ancient Tree Inventory, where it is the Wivenhoe Whopper: an ancient pedunculate oak and lapsed pollard with a girth of 9.10 metres at 1.3 metres, which its recorder later measured more carefully at 8.57 metres. Nobody has dated it; visitors' estimates run from about 300 to about 800 years. A couple of hundred metres to the east grows a cedar of Lebanon whose lowest branches lie along the grass. In the town centre a sycamore grows on top of Colchester Castle's south-east tower; the inventory says the mayor's daughter is said to have planted it in 1815, and that it was lifted off for repairs in 1985 and put back in 1987. The inventory lists partial public access beside a footpath or road for the oak, so keep to the paths. If you know a tree's history, tell us on its page.",
   "faq": [
     {
       "q": "Which trees are on the map in Colchester?",
-      "a": "A very large pedunculate oak (Quercus robur) on Clingoe Hill and a cedar of Lebanon (Cedrus libani) a couple of hundred metres to its east."
+      "a": "A very large pedunculate oak (Quercus robur) on Clingoe Hill, a cedar of Lebanon (Cedrus libani) a couple of hundred metres to its east, and a sycamore (Acer pseudoplatanus) growing on top of Colchester Castle."
     },
     {
       "q": "Where are they?",
-      "a": "Near Clingoe Hill, Greenstead, on the east side of Colchester."
+      "a": "The oak and the cedar are near Clingoe Hill, Greenstead, on the east side of Colchester; the sycamore is on the castle's south-east tower, in Castle Park in the town centre."
     },
     {
       "q": "How big is the oak?",

@@ -20749,9 +20749,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-17"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-17: Colchester Castle's round south-east tower with its domed tiled roof, a bare sycamore rising from the top of the wall in front of the dome, flint and Roman-brick masonry below, overcast daylight, colour. Ancient Tree Inventory record 197595 confirms it alive. Live as colchester/cls_003 under the closed list.",
+   "seen": "2026-12-17",
+   "judged": "2026-12-17",
+   "published_as": "colchester/cls_003"
   },
   {
    "sighting_id": "51102178-f6e3-4597-a32a-b6de7f8e5235",
@@ -20780,9 +20782,10 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-17"
+   "status": "duplicate",
+   "why": "2026-12-17: the same photograph as 3a1ebb25 (the Colchester Castle sycamore), sent a second time by the same account with no name or note; duplicate, the tree is live as colchester/cls_003.",
+   "seen": "2026-12-17",
+   "judged": "2026-12-17"
   }
  ]
 }

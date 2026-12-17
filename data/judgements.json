@@ -18,6 +18,59 @@
    "agreed": null
   },
   {
+   "id": "lead:3a1ebb25-d7fe-47f3-a20c-3ae4d8192d74",
+   "seen": "2026-12-17",
+   "kind": "a tree we do not map",
+   "tree": "Colchester Castle sycamore",
+   "city": null,
+   "species": "Sycamore",
+   "photo": "p_f0928aeb25ec62a35e302db8/3A1EBB25-D7FE-47F3-A20C-3AE4D8192D74.jpg",
+   "reader_note": "This Sycamore has grown on the wall started from 1815. It was removed in 1985 for a wall maintenance and was put back in 1987. The tree survives on the wall until now. (https://ati.woodlandtrust.org.uk/tree-search/tree?treeid=197595&from=3523&v=3209388&ml=map&z=13.889723859792902&googsrc=ai-uk&nwLat=51.8976066426805&nwLng=0.8916631695225021&seLat=51.87999465437238&seLng=0.9115826259082951#/)",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Sycamore"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a sycamore growing from the top of Colchester Castle's south-east tower, daylight, colour; photo GPS at the castle; Ancient Tree Inventory 197595 confirms it alive with its 1815 story. Live as colchester/cls_003.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:51102178-f6e3-4597-a32a-b6de7f8e5235",
+   "seen": "2026-12-17",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Colchester",
+   "city": null,
+   "species": null,
+   "photo": "p_f0928aeb25ec62a35e302db8/51102178-F6E3-4597-A32A-B6DE7F8E5235.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "hold",
+   "reason": "duplicate: the same photograph as 3a1ebb25 sent again by the same account, no name or note; the tree is live as colchester/cls_003.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:60f9ae3d-1082-4ab1-b5e0-e458670b4b0d",
    "seen": "2026-12-16",
    "kind": "photo of a tree we map",

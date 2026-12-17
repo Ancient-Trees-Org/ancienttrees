@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-17 reader judge: the sycamore on top of Colchester Castle is live
+
+- **New tree, colchester/cls_003, The Colchester Castle Sycamore** (sighting 3a1ebb25, through the app). The reader's photograph shows a bare sycamore growing from the top of the castle's south-east tower, with GPS from the photo itself, so the pin is confirmed. The Woodland Trust Ancient Tree Inventory (record 197595, which the reader linked) confirms it is alive and gives the story: said to be planted by the mayor's daughter for Waterloo in 1815, lifted off for wall repairs in 1985 and put back in 1987. Girth 1.00 m comes from that record. The reader's photo leads (season_seen bare), and it has titles in all seven languages. Colchester now has three trees: the intro, meta, question texts and FAQ were updated to match.
+- The same photograph arrived a second time from the same account (sighting 51102178, no name or note) and is filed as a duplicate.
+- No copyright notices, queue photographs, reports, note checks, reader edits or feedback were waiting. `reader_backlog.py --unjudged` returned 0 at start and at end.
+
 ## 2026-12-17 night run (sixth attempt): same read, nothing to ship
 
 - Pulled, no claims, 0 READY leads, own research paused. Smoke (23:09 scheduled run, map canvas missing on every map page) cannot be rerun or reproduced from Linux (403 on dispatch, no playwright); the hourly live page check is green, so it looks like a one-off. iOS red is Mac work. Nothing changed in the product.
