@@ -429,6 +429,18 @@ def centred_in_button(el, els):
                 and el.y + el.h <= b.y + b.h + 0.5
                 and abs((el.x + el.w / 2) - (b.x + b.w / 2)) <= 2.0):
             return True
+        # A GLYPH AND ITS WORD ARE CENTRED TOGETHER (2026-12-16): "Collect" in
+        # the tree page's bar ends at W-31 because the camera stands before it,
+        # and the pair sits exactly in the middle. Only what lies inside this
+        # same button counts, and the pair must be centred as strictly.
+        if b.x <= el.x and el.right <= b.right + 0.5 and b.y <= el.y and el.bottom <= b.bottom + 0.5:
+            pair = [e for e in els if e.type in ("StaticText", "Image") and e.w > 0
+                    and b.x <= e.x and e.right <= b.right + 0.5
+                    and b.y <= e.y and e.bottom <= b.bottom + 0.5]
+            if (any(e.type == "Image" for e in pair)
+                    and abs((min(e.x for e in pair) + max(e.right for e in pair)) / 2
+                            - (b.x + b.w / 2)) <= 2.0):
+                return True
     return False
 
 

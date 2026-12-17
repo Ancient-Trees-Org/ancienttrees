@@ -34,6 +34,16 @@ def drift(*rows):
     return [f for f in appfit.check(screen) if f[0] in ("DRIFT", "TRAIL")]
 
 
+def test_a_glyph_and_its_word_centred_together_are_not_a_drift():
+    # The tree page's Collect button (2026-12-16): the camera and the word as one pair.
+    button = "Button, 0x6, {{256.0, 470.0}, {103.0, 50.0}}, identifier: 'tree-add-photo-bar'"
+    glyph = "  Image, 0x7, {{269.3, 487.0}, {19.7, 15.0}}, identifier: 'camera'"
+    assert drift(button, glyph, "  StaticText, 0x8, {{297.0, 486.0}, {50.7, 18.0}}, label: 'Collect'") == []
+    # The word slid a few points to the right is still a fault.
+    off = drift(button, glyph, "  StaticText, 0x8, {{303.0, 486.0}, {52.0, 18.0}}, label: 'Collect'")
+    assert off, "a word off the middle of its button went unseen"
+
+
 def test_a_wide_photo_cropped_by_its_card_is_not_a_drift():
     got = drift(
         "Button, 0x6, {{16.0, 470.0}, {343.0, 229.0}}, identifier: 'place-card'",
