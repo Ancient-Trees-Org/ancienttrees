@@ -1,6 +1,11 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-17 night run (GitHub), second attempt: nothing shipped, again
+
+- Resolved a LOG.md rebase conflict (kept both entries). No claims standing, 0 READY leads, own research paused. The 470 "awaiting a writer" trees in prepare.py are stale files, near-duplicates of live trees under other ids (alpujarras, cardiff, coimbra, cordoba, croatia) or ids that collide with live trees (bristol bri_013/bri_017, cardiff car_001, croatia cdl_003). Writing them would overwrite live pages, so none was written. Folding those into duplicate leads and deleting the stale research files is a clean-up a session can do.
+- For Hidde: nothing new. The Seasons viewer on both phones and crash 30C4EDEF still wait for a Mac session.
+
 <<<<<<< HEAD
 ## 2026-12-17 session: the "Pending" and "Only in your trees" cards looked at on every screen
 
