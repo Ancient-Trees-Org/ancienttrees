@@ -561,6 +561,34 @@
    "agreed": null
   },
   {
+   "id": "lead:4ba5f6ff-00b2-4ff8-b1be-64c55e880098",
+   "seen": "2026-12-17",
+   "kind": "a tree we do not map",
+   "tree": "Monterey Cypress in Tauranga",
+   "city": null,
+   "species": "Monterey Cypress",
+   "photo": "p_bbdee5b7a8f38ffa1b4a1176/4BA5F6FF-00B2-4FF8-B1BE-64C55E880098.jpg",
+   "reader_note": "Located on the Bernadene Property (private property but very visable from the road). The tallest known Monterey Cypress in the World at 50.9 metres, measured in 2002 with a Laser Impulse 200 LR by R. Van Pelt. The tree is listed as BPR/0424 on the New Zealand Tree Register and is Protected under the Tauranga City Plan.",
+   "reader_girth_cm": 562,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Monterey Cypress"
+   },
+   "verdict": "publish",
+   "reason": "Both photographs viewed: the whole tall cypress over the Bernadene gate on Moffats Road, and its trunks from the fence. The NZ Tree Register (BPR/0424) confirms it: tallest known Monterey cypress, 50.9 m, planted about 1892. Private garden seen from the road, so live with the pin on the reader's viewing spot. Live as tauranga/tgr_003.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:60f9ae3d-1082-4ab1-b5e0-e458670b4b0d",
    "seen": "2026-12-16",
    "kind": "photo of a tree we map",

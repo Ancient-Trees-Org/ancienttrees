@@ -2,12 +2,16 @@
   "city": "Tauranga",
   "country": "New Zealand",
   "status": "needs_curation",
-  "intro": "Tauranga is a harbour city in the Bay of Plenty, on the North Island of New Zealand. Readers have sent us two trees here, about three kilometres apart. In Faulkner Park a bald cypress, a swamp conifer from the southern United States, rises above the tree ferns east of the main entrance. In Tutarawānanga, Yatton Park, the city's arboretum, a tall Queensland kauri stands right behind the park's sign, which its reader calls the largest of its kind in New Zealand.",
-  "meta_description": "Two trees in Tauranga from readers: a tall Queensland kauri in Yatton Park and a bald cypress above the tree ferns of Faulkner Park, and how to find both.",
-  "question_meta": "The oldest trees we map in Tauranga: a Queensland kauri in Yatton Park and a bald cypress in Faulkner Park, by readers' estimates.",
-  "question_answer": "The oldest tree we map in Tauranga is a Queensland kauri, Agathis robusta, in Tutarawānanga, Yatton Park, the city's arboretum. The reader who sent it to us puts it at about 160 years old and thinks it may be one of the park's first plantings. The other tree we map, a bald cypress in Faulkner Park, is about 80 years old by its reader's estimate. Both ages are readers' figures, not published records. Both trees are free to see in public parks.",
-  "question_context": "Both trees in Tauranga came to us from readers, with photographs, and neither has a published measurement or planting date that we know of. The Queensland kauri stands in Yatton Park, an arboretum whose Māori name, Tutarawānanga, is on the blue council sign directly in front of the tree. It is a cousin of New Zealand's own kauri, in the same genus, Agathis, but it comes from the rainforests of Queensland in Australia. Its trunk is smooth and pale and rises straight to a fan of limbs high above the path. Its reader puts it at about 160 years old and calls it the largest known in New Zealand; we state that as theirs. About three kilometres north, in Faulkner Park, a bald cypress from the swamps of the southern United States grows in damp ground east of the main entrance among tree ferns, puriri and kawakawa. Its reader puts it at about 30 metres tall and 80 years old. Unusually for a conifer it drops its needles in autumn, after turning rust-brown. We would be glad to hear from anyone who knows the history of either tree.",
+  "intro": "Tauranga is a harbour city in the Bay of Plenty, on the North Island of New Zealand, and readers have sent us three of its trees. On Moffats Road in Bethlehem, seen over the gate of a private garden, stands what the New Zealand Tree Register calls the tallest known Monterey cypress in the world, 50.9 metres high. In Faulkner Park a bald cypress rises above the tree ferns, and in Tutarawānanga, Yatton Park, the city's arboretum, a tall Queensland kauri stands right behind the park's sign.",
+  "meta_description": "Three trees in Tauranga from readers: the world's tallest known Monterey cypress, a Queensland kauri in Yatton Park and a bald cypress in Faulkner Park.",
+  "question_meta": "The oldest tree we map in Tauranga is the Bernadene macrocarpa, planted around 1892 and the tallest known Monterey cypress in the world.",
+  "question_answer": "The oldest tree we map in Tauranga is the Monterey cypress at Bernadene on Moffats Road in Bethlehem, planted around 1892 according to the New Zealand Tree Register, which also calls it the tallest known of its kind in the world at 50.9 metres. It stands in a private garden but is easily seen from the road. The Queensland kauri in Yatton Park is about 160 years old by a visitor's estimate, and the bald cypress in Faulkner Park about 80.",
+  "question_context": "All three trees we map in Tauranga came to us from readers, with photographs. The oldest with a published date is the Monterey cypress at Bernadene, on Moffats Road in Bethlehem on the city's western edge. The New Zealand Tree Register records it as planted with others around 1892 by Gordon Cummings, measured by laser at 50.9 metres in 2002 and 562 centimetres round in 1989, and names it the tallest known Monterey cypress in the world; in its home on the California coast the species usually stays between 6 and 21 metres. The garden is private, so it is seen from the road. The Queensland kauri stands in Yatton Park, an arboretum whose Māori name, Tutarawānanga, is on the blue council sign directly in front of the tree. It is a cousin of New Zealand's own kauri, in the same genus, Agathis, and its reader puts it at about 160 years old. In Faulkner Park a bald cypress from the swamps of the southern United States grows in damp ground east of the main entrance among tree ferns; its reader puts it at about 80 years old. Unusually for a conifer it drops its needles in autumn.",
   "faq": [
+    {
+      "q": "Can you visit the tallest Monterey cypress in Tauranga?",
+      "a": "It stands in the private garden of Bernadene, 168 Moffats Road, Bethlehem, so you see it from the road: the tallest dark crown behind the brick gate pillars with the Bernadene name plate."
+    },
     {
       "q": "Where is the Queensland kauri in Yatton Park?",
       "a": "Directly behind the blue Tutarawānanga - Yatton Park sign on the path: the tall, smooth, pale-grey trunk rising to a fan of pale limbs."
@@ -21,8 +25,8 @@
       "a": "In autumn, roughly April and May in New Zealand, when its needles turn rust-brown before they fall. Bald cypress is one of the few conifers that loses its leaves."
     }
   ],
-  "hero_tree_id": "tgr_001",
-  "oldest_tree_id": "tgr_002",
+  "hero_tree_id": "tgr_003",
+  "oldest_tree_id": "tgr_003",
   "trees": [
     {
       "id": "tgr_001",
@@ -136,6 +140,79 @@
         "taken_month": 12,
         "taken_month_basis": "the photograph's own date"
       }
+    },
+    {
+      "id": "tgr_003",
+      "name": "The Bernadene Macrocarpa",
+      "species": "Monterey Cypress (Cupressus macrocarpa)",
+      "age_estimate": "about 134 years, planted around 1892",
+      "age_min": 130,
+      "age_max": 140,
+      "age_basis": "source",
+      "location": {
+        "address": "Bernadene, 168 Moffats Road, Bethlehem, Tauranga (seen from the road)",
+        "latitude": -37.6990698,
+        "longitude": 176.1128777,
+        "neighbourhood": "Bethlehem"
+      },
+      "how_to_recognise": "Behind the brick gate pillars with the 'Bernadene' name plate on Moffats Road: the tallest dark conifer crown in the garden, standing far above the gum and the Norfolk pine beside the gate.",
+      "access": "Seen from Moffats Road; the garden of Bernadene is private, so stay on the road.",
+      "story": "The New Zealand Tree Register calls this the tallest known Monterey cypress in the world. A laser put it at 50.9 metres in 2002, more than twice the 6 to 21 metres the species usually reaches in its native habitat on the coast of California. It was planted with others around 1892 by Gordon Cummings, according to Great Trees of New Zealand (1984), and its trunk measured 562 centimetres round in 1989. It stands in the private garden of Bernadene on Moffats Road in Bethlehem, on the western edge of Tauranga, and is easily seen from the road.",
+      "height_m": 50.9,
+      "girth_cm": 562,
+      "official_register": {
+        "name": "New Zealand Tree Register",
+        "id": "BPR/0424",
+        "url": "https://www.treeregister.nz/tree/view/424"
+      },
+      "verified_sources": [
+        "https://www.treeregister.nz/tree/view/424 (New Zealand Tree Register, BPR/0424: Cupressus macrocarpa at 'Bernadene', 168 Moffats Road, Bethlehem, Tauranga; 'The tallest known Monterey cypress in the world (NZNTT 2009)'; height 50.90 m by Laser Impulse 200 LR, observed by R. Van Pelt 2002; girth 562 cm at 1.4 m, 1989 data; planted circa 1892 by Gordon Cummings per Burstall & Sale, Great Trees of New Zealand, 1984; tree present: yes; 'easily seen from the road'; private garden)",
+        "Reader's photographs and note, sent to Ancient Trees 2026-12-17, through the app (4ba5f6ff-00b2-4ff8-b1be-64c55e880098): the tree behind the Bernadene gate on Moffats Road"
+      ],
+      "found_by_reader": {
+        "sighting_id": "4ba5f6ff-00b2-4ff8-b1be-64c55e880098",
+        "date": "2026-12-17"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "4ba5f6ff-00b2-4ff8-b1be-64c55e880098",
+        "moved_m": 0,
+        "date": "2026-12-17",
+        "note": "The pin marks where a reader stood on Moffats Road to photograph this tree, the viewing spot for a tree in a private garden; the register's point (-37.69951, 176.11348) is about 70 m inside the garden."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-17 reader judge: sent by a reader (4ba5f6ff-00b2-4ff8-b1be-64c55e880098, through the app). Photographs viewed: the whole tall cypress from Moffats Road, its dark crown rising far above the gum, the Norfolk pine and the garden shrubs, the brick gate pillars with the 'BERNADENE' name plate and a wire fence in front, daylight, colour. A second photograph shows the tall trunks from the fence. Register entry BPR/0424 read the same day (see verified_sources); it matches the reader's figures (50.9 m, 562 cm, circa 1892, 134 years) and their note that the tree is listed and private but very visible from the road. Private land seen from public ground: ships with the pin on the viewing spot (hard rule 10). The register lists its public accessibility as 'Private-Garden' and says the best view is from the kiwifruit orchard; we do not say that orchard is open.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/tgr_003-bernadene-macrocarpa.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 900,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_bbdee5b7a8f38ffa1b4a1176",
+        "sighting_id": "4ba5f6ff-00b2-4ff8-b1be-64c55e880098",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-17, through the app); viewed and approved on 2026-12-17: the whole tall cypress from Moffats Road, its dark crown rising far above the gum, the Norfolk pine and the garden shrubs, the brick gate pillars with the 'BERNADENE' name plate and a wire fence in front, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/tgr_003-the-bernadene-macrocarpa-4ba5f6ff-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 900,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_bbdee5b7a8f38ffa1b4a1176",
+          "sighting_id": "4ba5f6ff-00b2-4ff8-b1be-64c55e880098-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-17 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     }
   ]
 }

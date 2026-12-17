@@ -21210,9 +21210,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-17"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-17: the whole tall cypress from Moffats Road, its dark crown rising far above the gum, the Norfolk pine and the garden shrubs, the brick gate pillars with the 'BERNADENE' name plate and a wire fence in front, daylight, colour. The New Zealand Tree Register (BPR/0424) confirms it. Private garden seen from the road: live with the pin on the reader's viewing spot, under the closed list.",
+   "seen": "2026-12-17",
+   "judged": "2026-12-17",
+   "published_as": "tauranga/tgr_003"
   }
  ]
 }

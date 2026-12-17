@@ -2,6 +2,12 @@
 
 <!-- archive-index -->
 
+## 2026-12-17 reader judge: the world's tallest known Monterey cypress live in Tauranga (tgr_003)
+
+New on the map: the Bernadene macrocarpa on Moffats Road, Bethlehem, Tauranga (tauranga/tgr_003). A reader sent it from the app with a GPS fix and two photographs. The New Zealand Tree Register (BPR/0424) confirms what they wrote: it calls this the tallest known Monterey cypress in the world, 50.9 m by laser in 2002, 562 cm round in 1989, planted around 1892. It stands in a private garden but is plainly seen from the road. Under hard rule 10 it ships with the pin on the reader's spot on the road, about 70 m from the register's point. Their first photograph (the crown over the Bernadene gate) leads and the second is in the gallery. Tauranga now has three trees: the intro, meta, question texts and a new FAQ were updated, and this tree is the hero and the oldest. Titles were added in seven languages. superlatives.py shows no clash for the claim.
+
+Nothing else was waiting: no copyright notices, reports, note checks, edits or feedback. `reader_backlog.py --unjudged` was empty at start and end. Preflight (0 problems after shortening the place's meta to 155), i18ncheck and qa `--source-only` are clean.
+
 ## 2026-12-17 reader judge: a young palm in Martinsicuro held, a Tauranga pin nudge closed
 
 One new tree, "Un albero a Villa Rosa" (Martinsicuro, Abruzzo, GPS fix from the photo), is held as `not_special`. The photograph, taken from a balcony at sunset, shows a young Chinese windmill palm with about two metres of trunk. It was recently planted on a grass lot beside a seafront apartment block, the same kind of ornamental palm as the row along the promenade behind it. No mail goes for this reason. It is a judgement call, so it shows on Hidde's inspect page.
