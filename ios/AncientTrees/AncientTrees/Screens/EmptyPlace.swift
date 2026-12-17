@@ -2,11 +2,14 @@
 //
 // Convention: Google Maps and Apple Maps answer a search for any real town,
 // whatever their own data holds there, and AllTrails' empty area offers the
-// nearest thing it has rather than a dead end. So search finds the town
-// through Apple's own MKLocalSearch (MapKit, no third party, filtered to
-// localities with MKAddressFilter), and where we hold nothing the answer is
-// the grey card below, the ask to add the first tree, and the nearest tree we
-// do hold. The website builds the same card from the same copy.
+// nearest thing it has rather than a dead end. So search finds the place in
+// our own list (search_places, supabase/search-places.sql: GeoNames' towns,
+// counties, states, countries, islands, parks and postcodes, in any language
+// and with a typing error in it), the same list and the same rules as the
+// website's search (site/src/lib/search-form.ts placeAnswer; Hidde, 2026-12-17:
+// "Build it into the iPhone and Android apps too"). It was Apple's MKLocalSearch
+// until then. Where we hold nothing the answer is the grey card below, the ask
+// to add the first tree, and the nearest tree we do hold.
 //
 // Spacing is copied, not set by feel: the card is the map's arrival card
 // (surfaceMuted, radius 14, padding 16, 16 in from the edges), the faint
@@ -15,15 +18,69 @@
 // row (14 between icon and words, a 24 point icon column, 56 tall).
 
 import SwiftUI
-import MapKit
 
-/// A real town Apple knows, which may hold none of our trees.
-struct RealPlace: Identifiable, Equatable {
+/// A place in the world, ours or not, as the list gives it.
+struct RealPlace: Identifiable, Equatable, Decodable {
     let name: String
+    /// t town, r state or province, c county, k country, n island, park or
+    /// known region, z postcode area.
+    var kind = "t"
+    var region = ""
     let country: String
     let lat: Double
     let lng: Double
-    var id: String { "\(name)|\(country)|\(Int(lat * 100))|\(Int(lng * 100))" }
+    var zoom = 11
+    /// exact, area (with its state or country behind it), begins, code, or a
+    /// guess: close (a typing error), part (a city among other words).
+    var how = "exact"
+    var id: String { "\(kind)|\(name)|\(country)|\(Int(lat * 100))|\(Int(lng * 100))" }
+
+    /// "Ohio, United States": where it lies, never its own name twice.
+    var place: String {
+        kind == "k" ? "" : (region.isEmpty || region == name ? "" : region + ", ") + country
+    }
+    /// How much the map shows: a town and its lanes at zoom 11, twice as wide
+    /// for every step out.
+    var span: Double { EmptyPlace.spanMetres * pow(2, Double(11 - zoom)) }
+}
+
+/// What the search shows for a list of places: ours among them, the rest on
+/// the map, and whether the top one is a town with no tree of ours.
+struct PlaceAnswer: Equatable {
+    enum Ours: Hashable { case city(String), country(String), state(String) }
+    var ours: [Ours] = []
+    var rest: [RealPlace] = []
+    /// The town the grey card is about.
+    var card: RealPlace?
+    /// The town the nearest tree is measured from.
+    var from: RealPlace?
+    var isEmpty: Bool { ours.isEmpty && rest.isEmpty }
+
+    /// `oursFor` says which place of ours one stands for; `nearestKm` how far
+    /// our nearest tree is from the first one.
+    static func make(_ found: [RealPlace], speciesMatch: Bool, nearestKm: Double?,
+                     oursFor: (RealPlace) -> Ours?) -> PlaceAnswer {
+        var a = PlaceAnswer()
+        var seen = Set<String>()
+        for p in found {
+            if let o = oursFor(p) {
+                // "jamiaca" is Jamaica, though a guess further down is ours.
+                if p.how == "close" && !a.rest.isEmpty { continue }
+                if !a.ours.contains(o) { a.ours.append(o) }
+            } else if seen.insert(p.kind == "t" ? p.id : p.name + "|" + p.country).inserted {
+                a.rest.append(p)
+            }
+        }
+        // Cedar, Linden and Olive are towns as well: the tree was meant.
+        if speciesMatch { a.rest = Array(a.rest.prefix(3)); return a }
+        if a.ours.isEmpty, let top = found.first, top.kind == "t", top.how != "close", top.how != "part" {
+            a.from = top
+            // A town with one of our trees inside 5 km is not empty.
+            if (nearestKm ?? .infinity) >= 5 { a.card = top }
+        }
+        a.rest = Array(a.rest.prefix(max(2, 5 - a.ours.count)))
+        return a
+    }
 }
 
 /// The map asked to look at a town from somewhere that is not the map
@@ -32,6 +89,7 @@ struct PlaceOnMap: Equatable {
     let name: String
     let lat: Double
     let lng: Double
+    var span = EmptyPlace.spanMetres
 }
 
 /// A search result on its way to the map tab (Navigator.searchOnMap). Each
@@ -60,28 +118,16 @@ enum EmptyPlace {
     /// Zoom 11 or so: a town and the country lanes around it.
     static let spanMetres: Double = 20_000
 
-    /// Towns matching the query, Apple's answer, localities only. Empty on
-    /// any failure (offline, throttled), which the caller reads as "nothing
-    /// matches", the honest thing to say when nothing came back.
+    /// Places matching the query, best first. Empty on any failure (offline),
+    /// which the caller reads as "nothing matches", the honest thing to say
+    /// when nothing came back. Nothing typed is kept, here or on the server.
     static func lookup(_ query: String) async -> [RealPlace] {
-        let req = MKLocalSearch.Request()
-        req.naturalLanguageQuery = query
-        req.resultTypes = .address
-        req.addressFilter = MKAddressFilter(including: [.locality])
-        guard let resp = try? await MKLocalSearch(request: req).start() else { return [] }
-        var seen = Set<String>()
-        var out: [RealPlace] = []
-        for item in resp.mapItems {
-            let pm = item.placemark
-            guard let name = pm.locality ?? item.name else { continue }
-            let country = pm.country ?? ""
-            let key = "\(name)|\(country)"
-            guard !seen.contains(key) else { continue }
-            seen.insert(key)
-            out.append(RealPlace(name: name, country: country,
-                                 lat: pm.coordinate.latitude, lng: pm.coordinate.longitude))
-        }
-        return Array(out.prefix(5))
+        var body: [String: Any] = ["q": String(query.prefix(80)), "n": 6]
+        // Whose 72500 and whose Hackney comes first.
+        if let near = Locale.current.region?.identifier { body["near"] = near }
+        guard let (data, resp) = try? await Net.data(for: Supa.request("/rest/v1/rpc/search_places", body: body)),
+              (resp as? HTTPURLResponse)?.statusCode == 200 else { return [] }
+        return (try? JSONDecoder().decode([RealPlace].self, from: data)) ?? []
     }
 
     /// The nearest tree in our catalogue to a point, and how far.
