@@ -1,6 +1,13 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-17 reader judge: the Dja Dja Wurrung Birthing Tree is live in Talbot
+
+- **New on the map**: talbot/tal_001, the river red gum outside Talbot, Victoria, where Dja Dja Wurrung women gave birth in its hollow. It came from the reader who sent the Daylesford trees. Pin from the photo's GPS (confirmed). Sources: the Victorian Heritage Database (place 70681: National Trust significant tree, girth 12.2 m, about 500 years), NITV and DJAARA 2021 (about 700 years; set alight in August 2021, survived) and the Midlands Historical Society plaque in the reader's photograph ("Aboriginal Maternity Tree"). All three of the reader's photographs are on the page, the whole tree leads. New one-tree place with no place page; its titles are in seven languages.
+- **Rejected**: a "photo" for the Fortingall Yew (for_001) was a cartoon drawing of a house, sent from the Android emulator's default location in Mountain View. It's probably a store reviewer. A typed Plus answer (plus:39) was only that reviewer's address and is closed `handled`.
+- **Left for the next run**: tip 2670, "the oldest common camellia in the Botanika" in Bremen (Horn-Lehe), sent 10:58 as an app tree. The app gave the photo's location but the photograph is not in the database yet, so the intake found nothing to fetch. It is not judged blind. When the photo arrives, the next poll judges it.
+- No open reports, note checks or reader edits. `reader_backlog.py --unjudged` is empty at start and end.
+
 ## 2026-12-17 session: Hidde's own trees stop standing on Pending
 
 - **Why 25 of his trees said Pending** (Hidde: "mijn account heeft nuop heel veel bomen pending staan"): 21 stood as `lead`, a verdict that decides nothing, and the judge skips our own account, so nobody came back to them. Six were never looked at. Four were closed as duplicates, which no script passed on.

@@ -11935,8 +11935,14 @@
    "pin_checked": "2026-12-17"
   },
   "0452b057-4b38-4ce6-bc6e-47e500dca98e": {
-   "outcome": "lead",
+   "outcome": "published",
    "date": "2026-12-17"
+  },
+  "b8699f7f-af2e-4cdf-9232-a7ccbd880317": {
+   "outcome": "rejected",
+   "date": "2026-12-17",
+   "tree_id": "for_001",
+   "reason": "wrong_subject: no tree in frame, a flat cartoon drawing of a green house (a placeholder image), sent from the Android emulator's default location in Mountain View, 8,000 km from Fortingall."
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

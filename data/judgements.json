@@ -152,6 +152,71 @@
    "agreed": null
   },
   {
+   "id": "sight:b8699f7f-af2e-4cdf-9232-a7ccbd880317",
+   "seen": "2026-12-17",
+   "kind": "photo of a tree we map",
+   "tree": "The Fortingall Yew",
+   "city": "Fortingall",
+   "species": "European Yew (Taxus baccata)",
+   "photo": "out/sightings/b8699f7f-af2e-4cdf-9232-a7ccbd880317.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 8054097,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Yew (Taxus baccata)"
+   },
+   "verdict": "hold",
+   "reason": "wrong_subject: no tree in the photograph, a cartoon drawing of a house, sent from the Android emulator's default spot in Mountain View; rejected, nothing to put on the Fortingall Yew.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:0452b057-4b38-4ce6-bc6e-47e500dca98e",
+   "seen": "2026-12-17",
+   "kind": "a tree we do not map",
+   "tree": "Dja Dja Wurrung Birthing Tree in Talbot",
+   "city": null,
+   "species": "River Red Gum",
+   "photo": "p_5ad3b6676edab0c30c98329c/0452B057-4B38-4CE6-BC6E-47E500DCA98E.jpg",
+   "reader_note": "For centuries this ancient River Red Gum provided shelter to Dja Dja Wurrung women giving birth. It is classified as a tree of state significance by the National Trust.",
+   "reader_girth_cm": 1500,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about River Red Gum"
+   },
+   "verdict": "publish",
+   "reason": "Live as talbot/tal_001: a vast hollow, fire-blackened river red gum with a Midlands Historical Society plaque at its foot, photo GPS fix, listed in the Victorian Heritage Database (place 70681); all three photographs on the page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "tip:2670",
+   "seen": "2026-12-17",
+   "kind": "a tip without a photograph",
+   "tree": "E3CBACB7-0754-4B25-BAE3-9DD6198C4AC5",
+   "city": "Horn-Lehe",
+   "species": null,
+   "photo": null,
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "verdict": null,
+   "reason": null,
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:60f9ae3d-1082-4ab1-b5e0-e458670b4b0d",
    "seen": "2026-12-16",
    "kind": "photo of a tree we map",

@@ -20861,9 +20861,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-17"
+   "status": "published",
+   "why": "a vast hollow, fire-blackened river red gum with a Midlands Historical Society plaque at its foot, photo GPS fix; the Victorian Heritage Database lists it (place 70681). Live.",
+   "seen": "2026-12-17",
+   "published_as": "talbot/tal_001",
+   "judged": "2026-12-17"
   }
  ]
 }
