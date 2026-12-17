@@ -113,7 +113,7 @@ declare
   z text;
   most int := least(greatest(coalesce(n, 6), 1), 8);
 begin
-  k := replace(replace(replace(k, '%', ''), '\', ''), '_', '');
+  k := btrim(replace(replace(k, '%', ''), '\', ''));
   if length(k) < 2 then return; end if;
   w := string_to_array(k, ' ');
   m := array_length(w, 1);
@@ -137,8 +137,9 @@ begin
     if ids is not null then why := 'code'; end if;
   end if;
 
-  -- THE NAME ITSELF, whole or begun.
-  if ids is null then
+  -- THE NAME ITSELF. Three letters are still a beginning: "san" is no town in
+  -- Mali yet.
+  if ids is null and length(k) > 3 then
     select array_agg(x.place) into ids from place_keys x where x.key = k and x.kind <> 'z';
     if ids is not null then why := 'exact'; end if;
   end if;
@@ -169,21 +170,25 @@ begin
             where x.key = tail and x.kind <> 'z' and place_in(p.code, b);
         end if;
       end if;
+      -- "houston t": the state has only just begun.
+      if ids is null and i = m - 1 and length(tail) < 3 and length(head) > 3 then
+        select array_agg(x.place) into ids from place_keys x where x.key = head and x.kind <> 'z';
+      end if;
       if ids is not null then why := 'area'; exit; end if;
     end loop;
   end if;
 
-  if ids is null and length(k) >= 3 then
+  if ids is null then
     select array_agg(s.place) into ids from (
       select x.place from place_keys x join places p on p.id = x.place
       where x.key like k || '%' and x.kind <> 'z' order by p.pop desc limit 40) s;
     if ids is not null then why := 'begins'; end if;
   end if;
 
-  -- "sussex" is East and West Sussex.
+  -- "tunbridge wells" is Royal Tunbridge Wells.
   if ids is null and length(k) >= 4 then
     select array_agg(x.place) into ids from place_keys x
-      where x.key like '% ' || k and x.kind in ('r', 'c');
+      where x.key like '% ' || k and x.kind <> 'z';
     if ids is not null then why := 'exact'; end if;
   end if;
 
@@ -191,7 +196,7 @@ begin
   if ids is null and length(k) >= 5 then
     select array_agg(s.place) into ids from (
       select x.place, levenshtein(x.key, k) as d, p.pop from place_keys x join places p on p.id = x.place
-      where x.key % k and x.kind <> 'z' and abs(length(x.key) - length(k)) <= 2
+      where x.key % k and x.kind in ('t', 'r', 'k') and abs(length(x.key) - length(k)) <= 2
         and levenshtein(x.key, k) <= case when length(k) < 7 then 1 else 2 end
         and (p.pop >= 5000 or levenshtein(x.key, k) = 1)
       order by d, p.pop desc limit 12) s;
@@ -215,6 +220,15 @@ begin
     select array_agg(x.place) into ids from place_keys x where x.kind = 'z' and x.key = any (w) and length(x.key) >= 4;
     if ids is not null then why := 'code'; end if;
   end if;
+  -- A city at the end or the start of other words ("ginkgo amsterdam").
+  if ids is null and m between 2 and 8 then
+    for i in reverse m - 1 .. 1 loop
+      select array_agg(p.id) into ids from place_keys x join places p on p.id = x.place
+        where x.key in (array_to_string(w[m - i + 1:m], ' '), array_to_string(w[1:i], ' '))
+          and length(x.key) > 3 and p.kind = 't' and p.pop >= 100000;
+      if ids is not null then why := 'part'; exit; end if;
+    end loop;
+  end if;
 
   if ids is null then return; end if;
   return query
@@ -230,7 +244,11 @@ begin
   select o.kind, o.name, o.region, o.country, o.lat, o.lng, o.zoom, why
   from one o
   order by (why = 'code' and o.code = upper(coalesce(near, ''))) desc,
-           (why = 'code' and o.code = 'US') desc, o.d nulls last, o.pop desc, o.id
+           (why = 'code' and o.code = 'US') desc, o.d nulls last,
+           -- Its own name before one it only also goes by (Huntsville was once
+           -- Twickenham).
+           (why in ('exact', 'begins') and place_key(o.name) like k || '%') desc,
+           (why = 'exact' and place_key(o.name) = k) desc, o.pop desc, o.id
   limit most;
 end $$;
 

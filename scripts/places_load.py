@@ -105,6 +105,7 @@ def build():
     first = {c[0]: c[1] for c in rows_of(os.path.join(SRC, "admin1CodesASCII.txt"))}
     second = {c[0]: (c[1], c[2]) for c in rows_of(os.path.join(SRC, "admin2Codes.txt"))}
     spots = collections.defaultdict(list)
+    size = {}
     people = collections.Counter()
     for c in rows_of(os.path.join(SRC, "cities500.zip"), "cities500.txt"):
         cc = c[8]
@@ -120,7 +121,9 @@ def build():
         also = [c[2]]
         if pop >= ALIASES_FROM:
             # Airport codes (AMS) are in there too, and are nobody's search.
-            also += [x for x in c[3].split(",") if len(x) > 2 and not re.fullmatch("[A-Z]{3,4}", x)]
+            also += [x for x in c[3].split(",") if (len(x) > 2 or ord(x[:1] or "a") > 0x2E80) and not re.fullmatch("[A-Z]{3,4}", x)]
+        for x in {key(c[1]), key(c[2])}:
+            size[cc, x] = max(pop, size.get((cc, x), 0))
         add("t", c[1], first.get(a1, ""), land[cc], a2, lat, lng, pop if c[7] != "PPLX" else pop // 10, 11, *also)
 
     def middle(code):
@@ -136,7 +139,9 @@ def build():
         cc = code.split(".")[0]
         if code in spots and cc in land:
             add("c", name, first.get(code.rsplit(".", 1)[0], ""), land[cc], code, *middle(code), plain,
-                re.sub(r" (County|Parish|Borough)$", "", name) if cc == "US" else plain)
+                re.sub(r" (County|Parish|Borough)$", "", name) if cc == "US" else
+                # "sussex" is East and West Sussex.
+                re.sub(r"^(East|West|North|South) ", "", name) if cc == "GB" else plain)
     for cc, name in land.items():
         if cc in spots:
             add("k", name, "", name, cc, *middle(cc), cc.lower(), *ALSO.get(cc, []), *names.get("names", {}).get(name, []))
@@ -148,7 +153,8 @@ def build():
     for (cc, z), at in codes.items():
         lat = sorted(x[0] for x in at)[len(at) // 2]
         lng = sorted(x[1] for x in at)[len(at) // 2]
-        near = min(at, key=lambda x: abs(x[0] - lat) + abs(x[1] - lng))
+        # Of the names under one code, the largest town's: Sydney, not Parliament House.
+        near = min(at, key=lambda x: (-size.get((cc, key(x[2])), 0), abs(x[0] - lat) + abs(x[1] - lng)))
         written = near[4] if cc not in CUT else near[4][:CUT[cc]]
         add("z", "%s, %s" % (written, near[2]), near[3], land[cc], cc, lat, lng, 0, 12, z)
     # A postcode answers to its code, not to "98106, Seattle".
@@ -174,7 +180,9 @@ WANT = [("houston texas", "Houston"), ("sydney australia", "Sydney"), ("newcastl
         ("cascais, pt", "Cascais"), ("shropshire", "Shropshire"), ("tintagel", "Tintagel"), ("kent uk", "Kent"),
         ("florida usa", "Florida"), ("australia victoria", "Victoria"), ("springfield illinois usa", "Springfield"),
         ("taos, new mexico", "Taos"), ("sw1a 1aa", "SW1A"), ("98106", "98106"), ("1012 AB", "1012"),
-        ("amaterdam", "Amsterdam"), ("capetown", "Cape Town"), ("bermuda", "Bermuda"), ("st louis", "St. Louis")]
+        ("amaterdam", "Amsterdam"), ("capetown", "Cape Town"), ("bermuda", "Bermuda"), ("st louis", "St. Louis"), ("twickenham", "Twickenham"),
+        ("sussex", "West Sussex"), ("tunbridge wells", "Royal Tunbridge Wells"), ("ginkgo amsterdam", "Amsterdam"),
+        ("houston t", "Houston"), ("東京", "Tokyo")]
 
 
 def main():
