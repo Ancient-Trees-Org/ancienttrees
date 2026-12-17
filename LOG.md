@@ -1,6 +1,14 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-17 reader judge: the Skipinnish Oak has its first photograph and a true pin
+
+- **Live**: a reader's photograph of the Skipinnish Oak (Achnacarry, ach_001, UK Tree of the Year 2024) is now its lead. It is the tree's first photograph: the huge mossy, burred trunk and twisting limbs among Sitka spruce, in May leaf. The reader gets the standard "on the page" mail.
+- **Pin moved 1.8 km**: the photo's GPS fix agrees to within about 5 m with Wikipedia's coordinate for the oak. Our approximate pin was 1.8 km to the north-west, in the wrong part of the plantation. The script stops at 300 m, so I checked the fix and moved the pin by hand. It is now `confirmed`, with `pin_source` saying why. I took "The map position is only approximate" out of the recognition line.
+- **Still waiting, not lost**: tip:2670, the camellia at the Botanika in Horn-Lehe (Bremen), sent at 10:58. Its photograph has still not reached the database, so it isn't judged blind. At 11:22 it was 24 minutes old, under the 45 minutes after which `--unjudged` wakes the judge again.
+- A photograph that `fetch_waiting_photos.py` fetched again (b425b49f, Nara) is one of Hidde's own leads, already looked at earlier today and waiting for him.
+- No reports, note checks, reader edits, feedback or copyright notices were open. `reader_backlog.py --unjudged` was empty at the start and at the end. preflight, i18ncheck and qa `--source-only` are clean.
+
 ## 2026-12-17 reader judge: nothing to judge yet, one camellia still on its way
 
 - Nothing changed on the site. No new photographs, no leads from strangers, no reports, no note checks, no edits, no feedback and no copyright notices were waiting. `reader_backlog.py --unjudged` was empty at the start and at the end.

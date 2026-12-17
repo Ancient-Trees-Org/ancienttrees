@@ -217,6 +217,28 @@
    "agreed": null
   },
   {
+   "id": "sight:eaec114c-738f-4f86-a0f5-10ddf9dac009",
+   "seen": "2026-12-17",
+   "kind": "photo of a tree we map",
+   "tree": "The Skipinnish Oak",
+   "city": "Achnacarry",
+   "species": "Sessile Oak (Quercus petraea)",
+   "photo": "out/sightings/eaec114c-738f-4f86-a0f5-10ddf9dac009.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 1828,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Sessile Oak (Quercus petraea)"
+   },
+   "verdict": "publish",
+   "reason": "A reader's photograph of the Skipinnish Oak, its first: the huge mossy burred trunk and twisting limbs among Sitka spruce, in late-May leaf. Its GPS fix agrees within metres with Wikipedia's coordinate, so the pin moved 1.8 km to it and is now confirmed.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:60f9ae3d-1082-4ab1-b5e0-e458670b4b0d",
    "seen": "2026-12-16",
    "kind": "photo of a tree we map",

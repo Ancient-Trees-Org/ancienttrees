@@ -4789,6 +4789,21 @@
      "mailed": "2026-12-17"
     }
    ]
+  },
+  "p_059130d03b77ebc67731b1b3": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "eaec114c-738f-4f86-a0f5-10ddf9dac009",
+     "tree_id": "ach_001",
+     "tree_name": "The Skipinnish Oak",
+     "city": "Achnacarry",
+     "city_slug": "achnacarry",
+     "display_name": null,
+     "live": "2026-12-17"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

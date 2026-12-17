@@ -11943,6 +11943,18 @@
    "date": "2026-12-17",
    "tree_id": "for_001",
    "reason": "wrong_subject: no tree in frame, a flat cartoon drawing of a green house (a placeholder image), sent from the Android emulator's default location in Mountain View, 8,000 km from Fortingall."
+  },
+  "eaec114c-738f-4f86-a0f5-10ddf9dac009": {
+   "outcome": "published",
+   "date": "2026-12-17",
+   "tree_id": "ach_001",
+   "city_slug": "achnacarry",
+   "file": "ach_001-the-skipinnish-oak.jpg",
+   "reason": "A huge veteran oak with a swollen, moss-covered burry trunk and long twisting limbs, standing alone among tall Sitka spruce in a plantation, in late-May daylight. Exactly what the page describes; the photo's GPS fix agrees within metres with Wikipedia's coordinate for the Skipinnish Oak. The tree ha",
+   "lat": 56.9316833333333,
+   "lon": -4.98659666666667,
+   "extras": 0,
+   "pin_checked": "2026-12-17"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
