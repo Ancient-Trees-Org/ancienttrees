@@ -423,6 +423,22 @@
     "species": "English Elm"
    }
   },
+  "0cafeb59-46ef-4db8-892e-5b62e6614262": {
+   "seen_at": "2026-12-17T13:32:16",
+   "tree": "paris/par_081",
+   "values": {
+    "age": null,
+    "girth_cm": 170,
+    "lat": 48.845857,
+    "lng": 2.253088,
+    "months": [
+     12
+    ],
+    "name": "Terebinth in Paris",
+    "note": null,
+    "species": "Terebinth"
+   }
+  },
   "0d0eb3f0-bfe3-4863-8bdf-d594e43512b8": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "mangaluru/mlr_001",
