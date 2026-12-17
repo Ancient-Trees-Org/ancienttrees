@@ -73,6 +73,11 @@
 - **Press**: 16 lists, 281 addresses, stay on hold. Hidde: "ja hou de persmails stil tot 5 januari". outreach_send.py refuses a first press mail before that day; replies still go.
 - The plan for mail, sharing and notifications: drafts/design-2026-12-17-mail-push-share/. The weekly mail itself is in its own session.
 
+## 2026-12-17 session: the tree page on a large screen, one pair of columns
+
+- **Changed** (website, large screens only; Hidde: "op groot scherm werkt het nog niet helemaal", then "het ziet er goed uit"): beside a tall photograph stand only the facts, species, story and seasons, so the empty half under the photograph is gone. Then the map with Getting there, the tree's year with the notes, and Sources with its list, each pair on the same two lines. The year's chart fills its card. The city's and country's lists stand under the nearby trees, and four neighbours without a photograph are small tiles. Phones measured the same as before.
+- CONVENTIONS.md "The tree page: facts first, three buttons with words", Desktop.
+
 ## 2026-12-17 night shift (Mac): tests, iPhone and Android both green on main
 
 - Started at 11:04 instead of 03:00, past its 06:45 stop, so no simulator or emulator was started and no code changed; this part only read the runs on GitHub. The evening list was empty.

@@ -4529,8 +4529,12 @@ main.content-page.tree-page { display: grid; grid-template-columns: minmax(0, 1f
 .tree-page > .td-tools { grid-row: 2; position: relative; top: auto; right: auto; justify-self: end; margin: 10px 10px 0 0; z-index: 6; }
 .tree-page > .td-head { grid-row: 3; margin-top: 18px; }
 .tree-page > .td-body { grid-row: 4; }
-.tree-page > .td-side { grid-row: 5; }
-.tree-page > .td-foot { grid-row: 6; }
+.tree-page > .td-notes { grid-row: 5; }
+.tree-page > .td-side { grid-row: 6; }
+.tree-page > .td-year { grid-row: 7; }
+.tree-page > .td-foot { grid-row: 8; }
+/* The year is a grid item now, so its margin no longer folds into the next. */
+.tree-page > .td-year .season { margin-bottom: 0; }
 @media (max-width: 760px) { .tree-page > .td-tools { margin-right: calc(10px - var(--gutter)); } }
 
 /* The three discs: share, bookmark, the menu. */
@@ -4691,7 +4695,17 @@ body:has(.tree-page) { padding-bottom: calc(70px + env(safe-area-inset-bottom));
   .tree-page > .td-hero { grid-row: 3; margin-top: 12px; }
   .tree-page > .td-body { grid-row: 4; grid-column: 1; margin-top: 28px; }
   .tree-page > .td-side { grid-row: 4; grid-column: 2; margin-top: 28px; }
-  .tree-page > .td-foot { grid-row: 5; }
+  /* ONE PAIR OF COLUMNS DOWN THE PAGE (Hidde, 2026-12-17): the tree's year
+     and the notes stand side by side under the story, the year in a column the
+     chart fills; with no year the notes take the width. */
+  .tree-page > .td-year { grid-row: 5; grid-column: 1; margin-top: 48px; }
+  .tree-page > .td-year .season { margin: 0; }
+  .tree-page > .td-year .season-plot { max-width: none; }
+  .tree-page > .td-notes { grid-row: 5; grid-column: 1 / -1; margin-top: 48px; }
+  .tree-page:has(> .td-year) > .td-notes { grid-column: 2; }
+  .tree-page > .td-foot { grid-row: 6; }
+  /* The four seasons end where their heading's count ends. */
+  .tree-page .td-seasons-row { max-width: none; }
   .tree-page .td-tools .share-btn, .tree-page .td-tools .heart-btn, .tree-page .td-tools .tree-flag { width: 46px; height: 46px;
     background: #f0f0ec; box-shadow: none; color: var(--ink); }
   .tree-page .td-tools svg.ic, .tree-page .td-tools .heart-btn svg.heart { color: var(--ink); }
@@ -4715,18 +4729,36 @@ body:has(.tree-page) { padding-bottom: calc(70px + env(safe-area-inset-bottom));
   .td-nearby > h2 { margin-bottom: 14px; }
   .td-near { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; margin: 0; padding: 0; overflow: visible; }
   .td-near-ph { height: 160px; }
-  .td-more-rows { display: flex; gap: 22px; margin: 0; border: 0; }
-  .td-nearby > h2 ~ .td-more-rows { position: absolute; right: 0; top: -10px; }
+  /* No neighbour has a photograph: small tiles beside the names, never a row
+     of four large empty boxes (Hidde, 2026-12-17). */
+  .td-near:not(:has(img)) .td-near-card { display: grid; grid-template-columns: 56px minmax(0, 1fr); column-gap: 12px; align-content: center; }
+  .td-near:not(:has(img)) .td-near-ph { grid-row: 1 / span 2; width: 56px; height: 56px; }
+  .td-near:not(:has(img)) .td-near-ph svg.ic { width: 24px; height: 24px; }
+  .td-near:not(:has(img)) .td-near-card b { margin-top: 0; align-self: end; }
+  .td-near:not(:has(img)) .td-near-meta { align-self: start; }
+  /* The city's and the country's lists follow the cards, from the left edge,
+     as on a phone. */
+  .td-more-rows { display: flex; gap: 28px; margin: 14px 0 0; border: 0; }
   .td-more-rows a { min-height: 44px; gap: 5px; border: 0; font-size: 15px; }
-  .tree-page .tree-sources { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--cream-dark); font-size: 14px; }
+  /* Sources on the page's own two columns: what it is at the left, the list
+     at the right, one source a line. */
+  .tree-page .tree-sources { margin-top: 48px; padding-top: 28px; border-top: 1px solid var(--cream-dark); font-size: 14px;
+    display: grid; grid-template-columns: minmax(0, 1fr) 340px; column-gap: 56px; grid-template-rows: auto auto 1fr; }
+  .tree-page .tree-sources > * { grid-column: 1; }
+  .tree-page .tree-sources > ul { grid-column: 2; grid-row: 1 / -1; }
+  .tree-page .tree-sources li { display: block; padding: 0 0 8px; }
+  .tree-page .tree-sources li + li::before { content: none; }
 
   /* A TALL OR SQUARE PICTURE: whole at the left, everything else beside it. */
-  main.content-page.tree-page.td-tall { grid-template-columns: min(450px, 44%) minmax(0, 1fr); column-gap: 48px;
-    grid-template-rows: auto auto auto 1fr auto; }
-  .tree-page.td-tall > .td-hero { grid-column: 1; grid-row: 3 / span 2; }
+  main.content-page.tree-page.td-tall { grid-template-columns: min(450px, 44%) minmax(0, 1fr); column-gap: 48px; }
+  .tree-page.td-tall > .td-hero { grid-column: 1; grid-row: 3; }
   .tree-page.td-tall > .td-body { grid-column: 2; grid-row: 3; margin-top: 12px; }
-  .tree-page.td-tall > .td-side { grid-column: 2; grid-row: 4; margin-top: 30px; display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 22px; }
-  .tree-page.td-tall .td-side-map { height: auto; min-height: 190px; max-height: 260px; margin: 0; align-self: stretch; }
+  /* Getting there leaves the text column: the map under the photograph, the
+     way there under the text, on the same two lines. */
+  .tree-page.td-tall > .td-side { grid-column: 1 / -1; grid-row: 4; margin-top: 48px; display: grid;
+    grid-template-columns: min(450px, 44%) minmax(0, 1fr); column-gap: 48px; }
+  .tree-page.td-tall .td-side-map { height: auto; min-height: 280px; margin: 0; align-self: stretch; }
+  .tree-page.td-tall .tree-sources { grid-template-columns: min(450px, 44%) minmax(0, 1fr); column-gap: 48px; }
   .tree-page.td-tall .td-hero .tree-photo.tree-hero .photo-track img { aspect-ratio: var(--td-ar); height: auto; }
 
   /* The bar, floating: the apps' three buttons. */

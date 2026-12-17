@@ -341,6 +341,10 @@ const OWN_WORDS = new Set(["tdy_001"]);
       <div class="td-yours-row"></div>
     </section>
 
+  </div>
+
+    {/* A block of its own since 2026-12-17: on a desktop it stands beside the
+        tree's year, on a phone still right under the story. */}
     {/* FROM PEOPLE WHO STOOD HERE (2026-10-24; CONVENTIONS.md "Notes from
         visitors on a tree page"): komoot's Tips, AllTrails' reviews. One
         note per person per tree, dated, live at once, no replies or likes.
@@ -419,7 +423,6 @@ const OWN_WORDS = new Set(["tdy_001"]);
       )}
       {notesHere.length === 0 && <div class="td-notes-btns"></div>}
     </section>
-  </div>
 
   {/* GETTING THERE, with the small map above it on a desktop. The address and
       its district, how to recognise it, access only when there is something to
@@ -450,9 +453,9 @@ const OWN_WORDS = new Set(["tdy_001"]);
     </section>
   </aside>
 
-  <div class="td-foot">
-    {p.seasonHtml && <Fragment set:html={p.seasonHtml} />}
+  {p.seasonHtml && <div class="td-year"><Fragment set:html={p.seasonHtml} /></div>}
 
+  <div class="td-foot">
     {(p.nearby.length > 0 || p.more.length > 0) && (
       <section class="td-section td-nearby">
         {p.nearby.length > 0 && <h2>{U.nearbyTrees}</h2>}
