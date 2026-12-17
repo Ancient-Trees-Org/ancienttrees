@@ -4221,7 +4221,7 @@ dialog.et-sheet .at-sheet-x, dialog.et-sheet .at-sheet-grab { display: none; }
 .et-cancel { justify-self: start; }
 .et-save { justify-self: end; font-weight: 700 !important; }
 .et-save:disabled { opacity: 0.45; cursor: default; }
-.et-title { margin: 0; font-size: 17px; font-weight: 700; color: var(--ink); }
+.et-head .et-title { margin: 0; font-size: 17px; line-height: 1.2; font-weight: 700; color: var(--ink); }
 .et-body { flex: 1; min-height: 0; overflow-y: auto; padding: 20px 20px 40px; display: flex; flex-direction: column; gap: 26px; }
 .et-sec[hidden], .et-body [data-own][hidden] { display: none; }
 .et-sec { display: flex; flex-direction: column; gap: 10px; }
@@ -4615,8 +4615,8 @@ a.td-species:hover b { text-decoration: underline; }
 .td-fix-row svg.ic { width: 20px; height: 20px; flex: none; color: var(--moss); }
 .td-fix-row svg.td-fix-go { width: 14px; height: 14px; color: var(--ink-light); }
 .td-fix-row:hover > span { text-decoration: underline; }
-.wrong-said { margin: 0 0 4px 32px; font-size: 14px; color: var(--moss); }
-.wrong-said[hidden] { display: none; }
+.tree-page .td-fix .wrong-said { margin: 0 0 4px 32px; font-size: 14px; color: var(--moss); }
+.td-fix .wrong-said[hidden] { display: none; }
 
 /* Nearby trees, then the lists this tree is in. */
 .td-near { display: flex; gap: 12px; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px;
