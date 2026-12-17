@@ -5,7 +5,7 @@
   "intro": "Kagoshima keeps its own list. Since 1974 the city has designated preserved trees one at a time, measured each at 1.5 metres and put a signboard at its foot, so the ages here come from a municipal register rather than from folklore. Number one is a camphor at Kagoshima Shrine. Number eight is a subtropical fig on the flank of an active volcano that the sign dates at a thousand years. Above the harbour, Shiroyama was fenced off for most of the Edo period and never cleared. An hour north stands the largest tree in Japan.",
   "meta_description": "Kagoshima's ancient trees: a thousand-year fig on Sakurajima, the cycad that gave botany its first plant sperm, and Japan's largest tree an hour north.",
   "question_answer": "The oldest tree in Kagoshima is the Akou of Yuno, a subtropical fig on the eastern flank of Sakurajima, which the city's own preserved-tree signboard dates at about 1,000 years. It stands in the hamlet of Yuno in Higashi-Sakurajima, reached by the 15-minute ferry from central Kagoshima and a local bus.",
-  "question_meta": "The Akou of Yuno on Sakurajima, about 1,000 years old, is Kagoshima's oldest tree. Where it stands, how the age is dated, and 15 more remarkable trees.",
+  "question_meta": "The Akou of Yuno on Sakurajima, about 1,000 years old, is Kagoshima's oldest tree. Where it stands, how the age is dated, and 17 more remarkable trees.",
   "question_context": "Kagoshima's ages come from an unusually concrete place. Under a 1974 ordinance the city designates individual preserved trees, records trunk circumference at 1.5 metres, height and an estimated age for each, and posts that estimate on a board at the tree. The Akou of Yuno is preserved tree number 8, and its board gives about 1,000 years, roughly three times the next oldest figure on the list. Nothing behind that number is a ring count and the city does not publish its method, so treat it as an official estimate. The Environment Ministry measured the same tree at 6.5 metres around against the city's 7.4, most likely because it recorded only the thicker of two stems that fuse a metre above the ground. If a day trip counts, an older tree stands an hour north in Aira: the Great Camphor of Kamo was already worshipped as sacred when the shrine beside it was founded in 1123. Getting to Yuno: the Sakurajima ferry runs around the clock and takes 15 minutes, then a local bus toward Higashi-Sakurajima.",
   "oldest_tree_id": "kag_009",
   "faq": [
@@ -19,7 +19,7 @@
     },
     {
       "q": "Are Kagoshima's ancient trees free to visit?",
-      "a": "Yes, all sixteen. Thirteen stand in public parks, on shrine grounds or beside a public road in the city, one is on a lane through a Sakurajima hamlet, and the two out-of-town trees, at Kamo and Kirishima, are on open shrine ground. None charges entry."
+      "a": "Yes, all eighteen. Fifteen stand in public parks, on shrine grounds or beside a public road in the city, one is on a lane through a Sakurajima hamlet, and the two out-of-town trees, at Kamo and Kirishima, are on open shrine ground. None charges entry."
     },
     {
       "q": "What is an akou tree?",
@@ -694,7 +694,9 @@
         "height": 1200,
         "taken_month": 9,
         "taken_month_basis": "the photograph's own date",
-        "season_seen": "green"
+        "season_seen": "green",
+        "source": "mine",
+        "sighting_id": "b4b65fef-1ac7-4ebd-ae21-88200be2fb81"
       },
       "how_to_recognise": "A round, dense crown on a short, folded grey trunk with wooden props, alone on the lawn by the harbour railing."
     },
@@ -729,7 +731,9 @@
         "height": 1600,
         "taken_month": 9,
         "taken_month_basis": "the photograph's own date",
-        "season_seen": "green"
+        "season_seen": "green",
+        "source": "mine",
+        "sighting_id": "01d9c8b8-147f-40d5-af0c-d81857c90f91"
       },
       "how_to_recognise": "A thick, dark trunk beside the street with a small black plate reading センダン, and a wide crown over the power lines."
     }

@@ -1,6 +1,13 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-17 session: the sixteen trees from Hidde's account get web pages
+
+- **Why they had none**: their photographs were filed as "Own photograph" without a source, so APP FIRST read them as trees without reader content. Hidde, on the card that said "Read its story in the app": "dit is een boom met ucg dus mag open". thin_pages.py's `unique_photo()` already counts our own photograph (`source: "mine"`).
+- **Changed**: the sixteen carry `source: "mine"` and their sighting id, so each has a page and may be in Google. City texts that state a number of trees count them now, English and Japanese. Taketa has two trees on the web, so it gets a place page.
+- **It had happened before** (Hidde: "maken we deze fout vaker"): five older trees, all with his own photograph (kyo_021, kyo_022, tkt_002 without a page; brn_005, tkt_001 with a page Google was told to skip). All five are marked too. None of the 683 trees without a web page held another reader's photograph.
+- **A check now holds it**: preflight `check_our_own_photograph_says_so()`, and the web rule reads `source: "mine"` as reader content (findable.py, app-first.ts). Twelve trees got their Japanese text.
+
 ## 2026-12-17 night run, fourth attempt: shelf still empty, nothing shipped
 
 - Claims: none standing. READY: only the horn-lehe camellia (reader tip #2670, the reader judge's). Own research paused, so no verify pass. recognise --stuck: nothing. Only red in health is the Perth bug row, waiting on the reader.

@@ -18,7 +18,7 @@
     },
     {
       "q": "Are Kyoto's remarkable trees free to see?",
-      "a": "Most are. Fifteen of the nineteen stand in free precincts: Kyoto Gyoen, Nashinoki Shrine, Goo Shrine, Nishi Honganji, Imakumano Shrine, Kamigamo Shrine, Maruyama Park and the Kyoto University campus. The other four stand inside temples that charge general admission, not a tree-specific fee."
+      "a": "Most are. Seventeen of the twenty-two stand in free precincts: Kyoto Gyoen, Nashinoki Shrine, Goo Shrine, Nishi Honganji, Imakumano Shrine, Kamigamo Shrine, Maruyama Park, the Kyoto University campus, the open grounds of Chion-in and the small shrine of Tatsumi Daimyojin. The other five stand inside temples and Nijo Castle, which charge general admission, not a tree-specific fee."
     },
     {
       "q": "Did any of Kyoto's remarkable trees start life as a bonsai?",
@@ -964,7 +964,9 @@
         "width": 1200,
         "height": 1600,
         "taken_month": 9,
-        "taken_month_basis": "the photograph's own date"
+        "taken_month_basis": "the photograph's own date",
+        "source": "mine",
+        "sighting_id": "a90d9031-8708-45ed-a717-7ce1678173a2"
       },
       "how_to_recognise": "A grey trunk thick with rounded burls, broken limbs at the top, and a small white Kyoto City sign headed 知恩院のムクロジ at its foot.",
       "official_register": {
@@ -1003,7 +1005,9 @@
         "width": 1200,
         "height": 1600,
         "taken_month": 9,
-        "taken_month_basis": "the photograph's own date"
+        "taken_month_basis": "the photograph's own date",
+        "source": "mine",
+        "sighting_id": "c8842af2-e25c-403a-a0a0-8f3b4e6b37a5"
       },
       "how_to_recognise": "A mossy zelkova splitting low into many stems behind a clipped hedge, a fern in its fork and a black staff-only sign at the rail."
     },
@@ -1037,7 +1041,9 @@
         "height": 1600,
         "taken_month": 9,
         "taken_month_basis": "the photograph's own date",
-        "season_seen": "green"
+        "season_seen": "green",
+        "source": "mine",
+        "sighting_id": "9c414769-c025-4ec6-b707-55c981c22855"
       },
       "how_to_recognise": "An old cherry with a short, knotted trunk inside a stone fence, right beside the torii of the small shrine."
     }

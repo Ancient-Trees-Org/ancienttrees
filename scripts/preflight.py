@@ -2122,6 +2122,23 @@ def check_a_new_tree_has_a_photograph():
     return out
 
 
+def check_our_own_photograph_says_so():
+    """Our own photograph carries `source: "mine"`, or the website and Google
+    read its tree as one nobody photographed: no page, or a page Google is
+    told to skip (21 trees by 2026-12-17; Hidde: "dit is een boom met ucg dus
+    mag open", then "maken we deze fout vaker")."""
+    out = []
+    for path in sorted(glob.glob("data/cities/*.json")):
+        with open(path, encoding="utf-8") as fh:
+            trees = json.load(fh).get("trees") or []
+        for t in trees:
+            for p in [t.get("photo") or {}] + [x or {} for x in t.get("photos") or []]:
+                if p.get("license") == "Own photograph" and p.get("source") != "mine":
+                    out.append("%s: our own photograph without source \"mine\", so the tree "
+                         "gets no web page and stays out of Google" % t.get("id"))
+    return out
+
+
 def check_own_supply_is_paused():
     """No new tree of our own while Google recovers (Hidde, 2026-10-22).
 
@@ -4404,6 +4421,7 @@ def main():
                 + check_a_published_readers_photo_is_on_the_page()
                 + check_every_further_photo_has_a_verdict()
                 + check_own_supply_is_paused()
+                + check_our_own_photograph_says_so()
                 + check_story_length()
                 + check_one_common_name_per_species()
                 + check_one_latin_name_per_common_name()

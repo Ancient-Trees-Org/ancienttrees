@@ -3,7 +3,7 @@
   "country": "Japan",
   "status": "published",
   "intro": "Japan's first capital kept its trees the way it kept its temples, as part of the religion. Nara Park is not a park in the European sense but the shared grounds of Kasuga Taisha and Todai-ji, where deer have grazed for centuries and cutting a tree needed a reason. The result is a city whose oldest living things stand in the open with rope tied around them: a camphor that has watched a thousand years of festivals, a cedar drawn as a sapling in 1309, and a hollow trunk with a bamboo growing out of the top.",
-  "meta_description": "Nara's oldest tree is a camphor of a thousand years, twelve metres round at the base. That, a cedar drawn as a sapling in 1309, and thirteen more.",
+  "meta_description": "Nara's oldest tree is a camphor of a thousand years, twelve metres round at the base. That, a cedar drawn as a sapling in 1309, and fourteen more.",
   "question_meta": "Nara's oldest tree is the thousand-year camphor of Naratsuhiko Shrine, twelve metres round at the base and a protected natural monument since 1951.",
   "question_answer": "The oldest tree in Nara is the giant camphor behind the main hall of Naratsuhiko Shrine on the old Narazaka pass road, recorded as over a thousand years old and protected as a Nara Prefecture Natural Monument since 1951. It measures 12.8 metres around at ground level and roughly thirty metres tall, forking into two great limbs about seven metres up. It is free to visit.",
   "question_context": "The age is traditional rather than measured, as it is for almost every great camphor in Japan, but the size supports it and the shrine's own founding legend puts it at twelve centuries. What makes this tree worth the fifteen minute bus ride is what happens beneath it. On the evening of the eighth of October each year the shrine performs the Okina-mai, a masked dance recognised as an Important Intangible Folk Cultural Property and one of the oldest surviving ancestors of Noh theatre, and it is danced in the camphor's shade. The tree stands on Narazaka, the pass that carried travellers into the capital from the north, so anyone arriving in Nara from Kyoto in the eighth century walked past it. The only serious rival for the title is the great cedar at Kasuga Taisha, which sources date at somewhere between eight hundred and a thousand years and which has the better documentary evidence.",
@@ -619,7 +619,9 @@
         "height": 1600,
         "taken_month": 9,
         "taken_month_basis": "the photograph's own date",
-        "season_seen": "green"
+        "season_seen": "green",
+        "source": "mine",
+        "sighting_id": "b425b49f-7fdc-4777-8d29-e5435f2eeacb"
       },
       "how_to_recognise": "A bare, twisted grey trunk held between red steel posts, beside the wooden notice board in front of Nigatsu-do."
     }

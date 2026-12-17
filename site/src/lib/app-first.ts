@@ -80,6 +80,8 @@ function load(): void {
  * a stranger's public tip. */
 export function readerSignal(t: any): boolean {
   if (t?.found_by_reader?.tip) return true;
+  // Our own photograph counts as a reader's (Hidde, 2026-12-17).
+  if ([t?.photo, ...(t?.photos ?? [])].some((p: any) => p?.source === "mine")) return true;
   const blob = JSON.stringify(t ?? {});
   return blob.includes('"sighting_id"') || blob.includes('"contributor_user_id"');
 }

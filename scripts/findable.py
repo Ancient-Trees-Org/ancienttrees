@@ -204,6 +204,10 @@ def reader_added(tree):
     blob = _json.dumps(tree)
     if (tree.get("found_by_reader") or {}).get("tip"):
         return True
+    # A photograph we took ourselves is unique to us, as a reader's is (Hidde,
+    # 2026-12-17: "dit is een boom met ucg dus mag open").
+    if any((p or {}).get("source") == "mine" for p in [tree.get("photo")] + (tree.get("photos") or [])):
+        return True
     return '"sighting_id"' in blob or '"contributor_user_id"' in blob
 
 

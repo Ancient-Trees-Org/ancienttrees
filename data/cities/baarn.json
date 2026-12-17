@@ -3,9 +3,9 @@
   "country": "Netherlands",
   "status": "needs_curation",
   "oldest_tree_id": "brn_005",
-  "intro": "Baarn is a villa village that royalty, bankers and a university all planted for their own reasons, and the trees outlasted every one of those reasons. The Cantonspark spent seven decades as a university botanical garden, so a dawn redwood, a giant sequoia and a tulip tree share a free village park. The Pekingtuin holds a red oak the village ringed in honour, Paleis Soestdijk a catalpa a 1973 storm knocked flat and a queen left lying, and the town hall lawn a plane older than the building. Seven of the eight are free.",
+  "intro": "Baarn is a villa village that royalty, bankers and a university all planted for their own reasons, and the trees outlasted every one of those reasons. The Cantonspark spent seven decades as a university botanical garden, so a dawn redwood, a giant sequoia, a tulip tree and two sweet gums share a free village park. The Pekingtuin holds a red oak the village ringed in honour, Paleis Soestdijk a catalpa a 1973 storm knocked flat and a queen left lying, and the town hall lawn a plane older than the building. Eleven of the twelve are free.",
   "meta_description": "Baarn's remarkable trees: a red oak the village ringed in honour, a university's old botanical garden, and a catalpa a storm felled and a queen kept lying.",
-  "question_meta": "Baarn's best-documented old tree is the American oak of the Pekingtuin, around 1850. Its story, and seven more remarkable trees a walk apart.",
+  "question_meta": "Baarn's best-documented old tree is the American oak of the Pekingtuin, around 1850. Its story, and eleven more remarkable trees a walk apart.",
   "question_answer": "The best-documented old tree in Baarn is the American oak of the Pekingtuin, planted around 1850, with a trunk of 5.9 metres around. The copper beech by the south pond at Kasteel Groeneveld may be older still, at an estimated 150 to 200 years, but its age is inferred from girth rather than recorded.",
   "question_context": "Baarn's trees are the residue of three different ambitions. The Pekingtuin was the garden of a vanished villa named Peking, and its red oak predates the park that formed around it; in October 2021 the municipality placed a protective ring around the trunk and invited villagers to submit inscriptions for it, which is the kind of honour most towns reserve for statues. The Cantonspark explains itself differently: from 1920 to 1987 it was Utrecht University's botanical garden, and when the university left, the exotics stayed, so a village of thirty thousand keeps a dawn redwood and a giant sequoia the way other towns keep a war memorial. Kasteel Groeneveld's tulip tree grove and copper beech belong to the estate-building era, when a good lane of trees was how you showed the neighbours you intended to stay. The ages here are honest rather than uniform: the oak's is well documented, the beech's is an estimate from girth, and each page says which is which.",
   "faq": [
@@ -19,7 +19,7 @@
     },
     {
       "q": "Are Baarn's remarkable trees free to visit?",
-      "a": "Seven of the eight are free. The Pekingtuin, the Cantonspark and the lawn in front of the town hall are public ground in the village itself, and Kasteel Groeneveld is a Staatsbosbeheer estate with open grounds. The one exception is the fallen catalpa in the grounds of Paleis Soestdijk, where the palace garden charges a small entry fee and opens Friday to Sunday."
+      "a": "Eleven of the twelve are free. The Pekingtuin, the Cantonspark and the lawn in front of the town hall are public ground in the village itself, and Kasteel Groeneveld is a Staatsbosbeheer estate with open grounds. The one exception is the fallen catalpa in the grounds of Paleis Soestdijk, where the palace garden charges a small entry fee and opens Friday to Sunday."
     },
     {
       "q": "What happened to the Kronkelbeuk in the Pekingtuin?",
@@ -274,7 +274,8 @@
         "attribution": "Ancient Trees",
         "status": "approved",
         "width": 1050,
-        "height": 1400
+        "height": 1400,
+        "source": "mine"
       },
       "curation_status": "ai_generated",
       "location_precision": "confirmed",
@@ -476,7 +477,9 @@
         "height": 1600,
         "taken_month": 10,
         "taken_month_basis": "the photograph's own date",
-        "season_seen": "turning"
+        "season_seen": "turning",
+        "source": "mine",
+        "sighting_id": "f6164700-7588-470f-947b-6504bd25a3bb"
       },
       "photos": [
         {
@@ -488,7 +491,8 @@
           "height": 1600,
           "taken_month": 10,
           "taken_month_basis": "the photograph's own date",
-          "season_seen": "turning"
+          "season_seen": "turning",
+          "source": "mine"
         }
       ],
       "how_to_recognise": "A wide beech alone on the lawn, its smooth trunk splitting into many stems, with the Wintertuin behind it.",
@@ -528,7 +532,9 @@
         "height": 1600,
         "taken_month": 10,
         "taken_month_basis": "the photograph's own date",
-        "season_seen": "turning"
+        "season_seen": "turning",
+        "source": "mine",
+        "sighting_id": "7c4530f7-0ee8-4011-a82c-78118e7d9845"
       },
       "photos": [
         {
@@ -540,7 +546,8 @@
           "height": 1600,
           "taken_month": 10,
           "taken_month_basis": "the photograph's own date",
-          "season_seen": "turning"
+          "season_seen": "turning",
+          "source": "mine"
         }
       ],
       "best_time": {
@@ -583,7 +590,9 @@
         "height": 1600,
         "taken_month": 10,
         "taken_month_basis": "the photograph's own date",
-        "season_seen": "turning"
+        "season_seen": "turning",
+        "source": "mine",
+        "sighting_id": "b6455a29-c8b6-47ba-b3e2-8fa5a1626090"
       },
       "best_time": {
         "months": [
@@ -625,7 +634,9 @@
         "height": 1600,
         "taken_month": 10,
         "taken_month_basis": "the photograph's own date",
-        "season_seen": "green"
+        "season_seen": "green",
+        "source": "mine",
+        "sighting_id": "f9336891-77a8-4a77-b859-a5940a4c5657"
       },
       "how_to_recognise": "A big pointed willow alone between the path and the water, with two trunks from one base."
     }
