@@ -354,6 +354,7 @@ struct SignInSheet: View {
                     let typing = focus != nil
                     focus = nil
                     method = "apple"
+                    holdMailYes()
                     step("provider_opened")
                     DispatchQueue.main.asyncAfter(deadline: .now() + (typing ? 0.35 : 0)) {
                         apple.start(nonce: { rawNonce = Self.nonce(); return Self.sha256(rawNonce) })
@@ -377,6 +378,7 @@ struct SignInSheet: View {
                     guard account.state != .working else { return }
                     focus = nil
                     method = "google"
+                    holdMailYes()
                     step("provider_opened")
                     Task {
                         await account.signInWithGoogle()
@@ -393,6 +395,7 @@ struct SignInSheet: View {
                 if Launch.emailSignIn { emailRoute }
             }
 
+            if mailShown { mailBox }
             problemLine
             footer
         }
@@ -427,7 +430,7 @@ struct SignInSheet: View {
         .accessibilityLabel("Back")
         .accessibilityIdentifier("signin-email-back")
     }
-    /// The mail box under the send button (MailConsent.swift), unticked.
+    /// The mail box above the terms (MailConsent.swift), unticked.
     @State private var mailYes = false
     /// The address a "Did you mean ...?" was shown for on a Send (Kit/
     /// EmailSuggest.swift). The first Send with a suggestion holds once so it
@@ -453,16 +456,15 @@ struct SignInSheet: View {
         // A tick goes two ways (MailConsent.swift): in the request, for a new
         // account, and held in memory for one that already exists.
         let mail = mailShown && mailYes ? MailConsent.signupData(words: MailConsent.boxWords) : nil
-        MailConsent.shared.pending = mail == nil ? nil : (where: "ios-signup", words: MailConsent.boxWords)
+        holdMailYes()
         Task {
             await account.sendCode(to: address, mail: mail)
             if case .codeSent = account.state { step("mail_sent") }
         }
     }
 
-    /// Once an address is typed, so nobody takes it for part of Apple or
-    /// Google; and only while the server keeps it (AppSwitches.mailConsent).
-    private var mailShown: Bool { AppSwitches.shared.mailConsent && !trimmedAddress.isEmpty }
+    /// Only while the server keeps it (AppSwitches.mailConsent).
+    private var mailShown: Bool { AppSwitches.shared.mailConsent }
 
     /// The third way in, closed until asked for.
     @ViewBuilder private var emailRoute: some View {
@@ -523,32 +525,39 @@ struct SignInSheet: View {
             }
             .buttonStyle(.plain)
             .disabled(account.state == .working || !address.contains("@"))
-
-            // WEEKLY TREE MAIL AND PRODUCT UPDATES (Hidde, 2026-12-08): unticked,
-            // under the send button and above the terms, where AllTrails puts
-            // it. iOS has no checkbox of its own; SF Symbols' square, our moss.
-            if mailShown {
-                Button { mailYes.toggle() } label: {
-                    HStack(alignment: .firstTextBaseline, spacing: 10) {
-                        Image(systemName: mailYes ? "checkmark.square.fill" : "square")
-                            .font(.system(size: 19))
-                            .foregroundStyle(mailYes ? Brand.moss : Brand.inkSoft)
-                        Text(MailConsent.boxWords)
-                            .font(.subheadline).foregroundStyle(Brand.ink)
-                            .multilineTextAlignment(.leading)
-                            .fixedSize(horizontal: false, vertical: true)
-                        Spacer(minLength: 0)
-                    }
-                    .padding(.horizontal, 6)
-                    .contentShape(.rect)
-                }
-                .buttonStyle(.plain)
-                .accessibilityAddTraits(mailYes ? .isSelected : [])
-                .accessibilityIdentifier("signin-mail")
-            }
         }
     }
 
+    /// WEEKLY TREE MAIL AND PRODUCT UPDATES (Hidde, 2026-12-08): unticked, above
+    /// the terms, where AllTrails puts it. Under every way in since 2026-12-17
+    /// ("bouw het vakje"): 530 of 928 new accounts came through Google or Apple
+    /// and never saw it. iOS has no checkbox of its own; SF Symbols' square, our moss.
+    private var mailBox: some View {
+        Button { mailYes.toggle() } label: {
+            HStack(alignment: .firstTextBaseline, spacing: 10) {
+                Image(systemName: mailYes ? "checkmark.square.fill" : "square")
+                    .font(.system(size: 19))
+                    .foregroundStyle(mailYes ? Brand.moss : Brand.inkSoft)
+                Text(MailConsent.boxWords)
+                    .font(.subheadline).foregroundStyle(Brand.ink)
+                    .multilineTextAlignment(.leading)
+                    .fixedSize(horizontal: false, vertical: true)
+                Spacer(minLength: 0)
+            }
+            .padding(.horizontal, 6)
+            .contentShape(.rect)
+        }
+        .buttonStyle(.plain)
+        .accessibilityAddTraits(mailYes ? .isSelected : [])
+        .accessibilityIdentifier("signin-mail")
+    }
+
+    /// The tick as this try leaves, whichever way in: held in memory until the
+    /// session is stored (MailConsent.recordPending). Nil when unticked, so a
+    /// tick taken off again is not a yes.
+    private func holdMailYes() {
+        MailConsent.shared.pending = mailShown && mailYes ? (where: "ios-signup", words: MailConsent.boxWords) : nil
+    }
 
     private func codeEntry(_ to: String) -> some View {
         VStack(spacing: 18) {

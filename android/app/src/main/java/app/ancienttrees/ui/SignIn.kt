@@ -241,11 +241,17 @@ internal fun Ask(
     // the first Send with a suggestion holds once, the second goes out as typed.
     var heldFor by remember { mutableStateOf<String?>(null) }
     var fieldFocused by remember { mutableStateOf(false) }
-    // The mail box under the send button (MailConsent.kt), unticked; shown once an
-    // address is typed and only while the server keeps it (AppSwitches.mailConsent).
+    // The mail box above the terms (MailConsent.kt), unticked; only while the server
+    // keeps it (AppSwitches.mailConsent).
     var mailYes by remember { mutableStateOf(false) }
     val mailWords = stringResource(R.string.mail_box)
-    val mailShown = AppSwitches.mailConsent && address.isNotBlank()
+    val mailShown = AppSwitches.mailConsent
+    // The tick as this try leaves, whichever way in, held in memory until the session
+    // is stored (MailConsent.recordPending). Null when unticked: a tick taken off
+    // again is not a yes.
+    fun holdMailYes() {
+        app.ancienttrees.account.MailConsent.pending = if (mailShown && mailYes) "android-signup" to mailWords else null
+    }
     val working = account.state is SignIn.Working
     val focus = remember { FocusRequester() }
     val focusManager = androidx.compose.ui.platform.LocalFocusManager.current
@@ -296,7 +302,7 @@ internal fun Ask(
                 }
             } else {
                 SignInPill(stringResource(R.string.signin_google), loud = true, enabled = !working, tag = "signin-google",
-                    mark = { Image(GoogleG, null, Modifier.size(18.dp)) }) { Measure.signInAsk?.put("method", "google"); account.openGoogle(context) }
+                    mark = { Image(GoogleG, null, Modifier.size(18.dp)) }) { Measure.signInAsk?.put("method", "google"); holdMailYes(); account.openGoogle(context) }
             }
             if (!emailOpen) {
                 SignInPill(stringResource(R.string.signin_email), loud = false, enabled = true, tag = "signin-email") {
@@ -319,7 +325,7 @@ internal fun Ask(
                         // A tick goes two ways (MailConsent.kt): in the request, for a new
                         // account, and held in memory for one that already exists.
                         val mail = if (mailShown && mailYes) app.ancienttrees.account.MailConsent.signupData(mailWords) else null
-                        app.ancienttrees.account.MailConsent.pending = if (mail != null) "android-signup" to mailWords else null
+                        holdMailYes()
                         scope.launch { account.sendLink(address, mail) }
                     }
                     Unit
@@ -376,25 +382,26 @@ internal fun Ask(
                     if (working) CircularProgressIndicator(color = Color.White, strokeWidth = 2.dp, modifier = Modifier.size(18.dp))
                     else Text(stringResource(R.string.signin_send), color = brand.onMoss, fontSize = 17.sp, fontWeight = FontWeight.SemiBold)
                 }
-                // WEEKLY TREE MAIL AND PRODUCT UPDATES (SignIn.swift; Hidde, 2026-12-08):
-                // unticked, under the send button, above the terms, where AllTrails puts it.
-                if (mailShown) {
-                    Row(
-                        horizontalArrangement = Arrangement.spacedBy(10.dp),
-                        verticalAlignment = Alignment.Top,
-                        modifier = Modifier.fillMaxWidth()
-                            .toggleable(value = mailYes, role = Role.Checkbox) { mailYes = it }
-                            .padding(horizontal = 6.dp, vertical = 2.dp).testTag("signin-mail"),
-                    ) {
-                        Icon(if (mailYes) Sym.CheckBox else Sym.CheckBoxBlank, null,
-                            tint = if (mailYes) brand.moss else brand.inkSoft, modifier = Modifier.size(22.dp))
-                        Text(mailWords, fontSize = 15.sp, color = brand.ink, modifier = Modifier.weight(1f))
-                    }
-                }
             }
             if (!emailOpen) {
                 SignInPill(stringResource(R.string.signin_apple), loud = false, enabled = !working, tag = "signin-apple",
-                    mark = { Icon(AppleLogo, null, Modifier.size(22.dp), tint = LocalContentColor.current) }) { Measure.signInAsk?.put("method", "apple"); account.openApple(context) }
+                    mark = { Icon(AppleLogo, null, Modifier.size(22.dp), tint = LocalContentColor.current) }) { Measure.signInAsk?.put("method", "apple"); holdMailYes(); account.openApple(context) }
+            }
+        }
+        // WEEKLY TREE MAIL AND PRODUCT UPDATES (SignIn.swift mailBox; Hidde, 2026-12-08):
+        // unticked, above the terms, where AllTrails puts it. Under every way in since
+        // 2026-12-17: Google and Apple never saw it.
+        if (mailShown) {
+            Row(
+                horizontalArrangement = Arrangement.spacedBy(10.dp),
+                verticalAlignment = Alignment.Top,
+                modifier = Modifier.fillMaxWidth()
+                    .toggleable(value = mailYes, role = Role.Checkbox) { mailYes = it }
+                    .padding(horizontal = 6.dp, vertical = 2.dp).testTag("signin-mail"),
+            ) {
+                Icon(if (mailYes) Sym.CheckBox else Sym.CheckBoxBlank, null,
+                    tint = if (mailYes) brand.moss else brand.inkSoft, modifier = Modifier.size(22.dp))
+                Text(mailWords, fontSize = 15.sp, color = brand.ink, modifier = Modifier.weight(1f))
             }
         }
         account.problem?.let { Text(problemText(it), fontSize = 13.sp, color = Color(0xFFFF3B30)) }

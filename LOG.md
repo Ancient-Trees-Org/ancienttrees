@@ -56,6 +56,14 @@
 - The two open BUG rows are one fault, the Seasons tile opening the viewer on every photograph. The website half is fixed and tested (scripts/test_season_viewer.py passes, 15a832818); iPhone (TreeDetail.swift) and Android (TreeDetail.kt SeasonsRow, PhotoViewer takes the whole list) are still open. That needs a build and a test on a Mac, which this runner cannot do, so I did not touch it.
 - iOS crash 30C4EDEF (build 51, 12-16, exit on screen after a tab switch) still shows as unanswered in app_crashes.py --open; not looked into here, no trace beyond the tab taps.
 - For Hidde: nothing new. The Mac session should take the Seasons viewer on both phones and look at crash 30C4EDEF.
+## 2026-12-17 session: the weekly mail box stands under Google, Apple and email
+
+- **What changed in the product**: "Get our weekly tree mail and product updates" now stands, unticked, under all three ways to sign in, on the website, iPhone and Android (Hidde: "bouw het vakje"). It sat on the email step alone, so 530 of 928 new accounts since 12-12 never saw it. The website has it with the next deploy; the phones with the next build after iPhone 52 and Android 16.
+- A tick is held until the session is there and recorded then (`set_mail_consent`), with the words and the place. A tick taken off again is not a yes. On Android a sign-in that closes the app in between loses the tick, since nothing is kept on the phone.
+- **Measured before**: 72 people have the weekly mail on (ours left out), 60 through Android sign-in, 3 iPhone, the rest Settings. 334 of 398 new email accounts left the box empty. No mail has been sent.
+- **Watch after the next builds**: how many get through the sign-in wall (Android 87% that week). If it falls, the box goes back to the email step.
+- **Press**: 16 lists, 281 addresses, stay on hold. My advice to Hidde is nothing new to press before 5 January; his word is not in yet.
+- The plan for mail, sharing and notifications: drafts/design-2026-12-17-mail-push-share/. The weekly mail itself is in its own session.
 
 ## 2026-12-17 night shift (Mac): tests, iPhone and Android both green on main
 

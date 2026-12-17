@@ -132,6 +132,27 @@ final class SignInWallWalk: XCTestCase {
         XCTAssertTrue(wall.exists, "the wall went")
     }
 
+    // THE MAIL BOX STANDS UNDER EVERY WAY IN, EMPTY (Hidde, 2026-12-17: "bouw het
+    // vakje"): Google and Apple never saw it while it sat on the email step alone.
+    // -mailbox turns the server's switch on. The tick stays on the email step.
+    func testTheMailBoxStandsUnderEveryWayInAndStartsEmpty() {
+        let app = launch(["-no-cover", "-mailbox"])
+        let box = app.buttons["signin-mail"]
+        XCTAssertTrue(box.waitForExistence(timeout: 30), "no mail box on the wall's first screen")
+        XCTAssertTrue(app.buttons["signin-google"].exists, "the box is not beside Google")
+        XCTAssertTrue(box.isHittable, "the mail box is off the screen")
+        XCTAssertFalse(box.isSelected, "the mail box starts ticked")
+        let shot = XCTAttachment(screenshot: app.screenshot())
+        shot.lifetime = .keepAlways
+        shot.name = "mail-box"
+        add(shot)
+        box.tap()
+        XCTAssertTrue(box.isSelected, "a tap did not tick the mail box")
+        app.buttons["signin-email"].tap()
+        XCTAssertTrue(app.textFields.firstMatch.waitForExistence(timeout: 5), "email field did not open")
+        XCTAssertTrue(box.isSelected, "the tick went on the email step")
+    }
+
     func testSignedInNeverSeesTheWall() {
         let app = launch(["-signed-in", "-no-cover"])
         _ = app.staticTexts.firstMatch.waitForExistence(timeout: 30)

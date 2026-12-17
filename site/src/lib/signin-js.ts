@@ -180,23 +180,24 @@ export const SIGNIN_JS = `
   }
 
   // THE MAIL BOX (Hidde, 2026-12-08, "Ja, bouw het"; supabase/mail-consent.sql).
-  // Shown once the email field holds something, so nobody takes it for part of
-  // Google or Apple. A tick travels two ways, because it is made before there is
-  // an account: in the sign-in request's data, which Supabase keeps on a NEW
+  // Under every way in since 2026-12-17: Google and Apple ask it too, as they
+  // leave. A tick travels two ways, because it is made before there is
+  // an account: in the email request's data, which Supabase keeps on a NEW
   // account and the database trigger records; and in the pending intent this
-  // page already keeps for the half hour a link is valid, so an EXISTING
-  // account records it on landing (landed() below). Nothing new on the device.
-  ['signin', 'acct'].forEach(function(p) {
-    var f = document.getElementById(p + '-email');
-    var row = document.getElementById(p + '-mailrow');
-    if (!f || !row) return;
-    function paint() { row.hidden = !f.value.trim(); }
-    f.addEventListener('input', paint);
-    paint();
-  });
+  // page already keeps for the half hour a link is valid, so Google, Apple and
+  // an EXISTING account record it on landing (landed() below). Nothing new on
+  // the device.
   window.atMailBox = function(p) {
     var box = document.getElementById(p + '-mail');
-    if (!box || !box.checked) return null;
+    if (!box) return null;
+    if (!box.checked) {
+      // A tick from an earlier try, taken off again, is not a yes.
+      try {
+        var was = JSON.parse(localStorage.getItem('ancienttrees_pending') || 'null');
+        if (was && was.mail) { delete was.mail; localStorage.setItem('ancienttrees_pending', JSON.stringify(was)); }
+      } catch (e) {}
+      return null;
+    }
     var words = box.parentNode.textContent.trim();
     try {
       var want = JSON.parse(localStorage.getItem('ancienttrees_pending') || 'null') || {};
@@ -347,7 +348,7 @@ export const SIGNIN_JS = `
   };
   document.addEventListener('click', function(e) {
     var g = e.target.closest('#signin-google, #acct-google');
-    if (g) { e.preventDefault(); window.atOAuth('google'); }
+    if (g) { e.preventDefault(); window.atMailBox(g.id.split('-')[0]); window.atOAuth('google'); }
     // Apple, 2026-09-12, through the identical redirect. The app signs in with
     // Apple natively and a browser has no native credential to present, so the
     // web takes the ordinary OAuth route and the only difference from Google is
@@ -355,7 +356,7 @@ export const SIGNIN_JS = `
     // this listener fires only after More options. The buttons render only where
     // APPLE_SIGNIN is on, so it is dormant rather than wrong while that is off.
     var a = e.target.closest('#signin-apple, #acct-apple');
-    if (a) { e.preventDefault(); if (${APPLE_JS}) atAppleJS(); else window.atOAuth('apple'); }
+    if (a) { e.preventDefault(); window.atMailBox(a.id.split('-')[0]); if (${APPLE_JS}) atAppleJS(); else window.atOAuth('apple'); }
   });
 
   // APPLE'S OWN SCRIPT, FOR THE NAME (2026-11-02, site-config.ts APPLE_JS).
