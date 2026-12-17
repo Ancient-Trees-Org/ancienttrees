@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-17 night run, later attempt: nothing to ship
+
+- No claims standing, READY leads 0, own research paused, enrich has nothing to do. health.py rung 2 names only work that needs a simulator or device (iOS CI timeout, Android freeze, Perth count, Seasons viewer on the phones), plus build 52's exit rate. The smoke fix of c783c1e7c is still unconfirmed (last scheduled run was skipped). The web side of the Seasons viewer already filters by season (`data-open-all` in TreeDetail.astro); no web change made.
+- For the Mac (`nacht-qa`): read the iOS run's log for the step that timed out; Seasons row viewer on iPhone and Android.
+
 ## 2026-12-17 night run (window 02:10): smoke test fixed, the rest is Mac work
 
 - Rung 2. The smoke test failed on its 23:09 schedule: every map had no canvas. The runner image moved (ubuntu-26.04, 20261129 to 20261214) and smoke_test.py started Chrome with only `--disable-gpu`, while pagecheck.py, which passes on deploy, names swiftshader. smoke_test.py now uses pagecheck's `--use-angle=swiftshader --enable-unsafe-swiftshader` flags (commit c783c1e7c). Not yet confirmed green: the workflow could not be dispatched from here (403), so the next scheduled run decides.
