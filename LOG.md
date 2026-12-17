@@ -1,6 +1,11 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-17 reader judge: an app tree whose photograph has not arrived yet
+
+- Nothing went live this run. The one new row, tip:2657 (an app tree sent 09:24 UTC with a pin placed by hand in south Shropshire and no words), has no sighting or photograph on the server yet; the intake found nothing new. Verdict `lead`: it gets judged from the photograph when the intake files it.
+- Nothing else open: no copyright notices, queued photographs, reports, note checks, reader edits, feedback or mailed words; `reader_backlog.py --unjudged` empty at start and end. The 33 old owner-account and 2026-09 leads in _sightings.json are untouched, as before.
+
 ## 2026-12-17 reader judge: the Wilhelmina Chestnut's first photograph, a second fig photo in Hong Kong, a Rotterdam pin
 
 - **Live**: rot_017, the Wilhelmina Chestnut of Noordereiland (Rotterdam), has its first photograph: a reader's, the whole bare chestnut beside the Hoffmanplein fountain, now its lead (filed as bare, December).
