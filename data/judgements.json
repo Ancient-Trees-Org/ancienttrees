@@ -379,6 +379,52 @@
    "agreed": null
   },
   {
+   "id": "sight:8c104bc4-377a-4587-9c55-b717483d38ee",
+   "seen": "2026-12-17",
+   "kind": "photo of a tree we map",
+   "tree": "The Chinese Wingnut of the Serres d'Auteuil",
+   "city": "Paris",
+   "species": "Chinese Wingnut (Pterocarya stenoptera)",
+   "photo": "out/sightings/8c104bc4-377a-4587-9c55-b717483d38ee.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 187,
+   "match": "distance",
+   "distance_m": 10,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Chinese Wingnut (Pterocarya stenoptera)"
+   },
+   "verdict": "hold",
+   "reason": "other_tree: sent for the Chinese wingnut par_064, but the photographs show a Southern Magnolia with the City of Paris plaque; judged as its own tree, live as paris/par_080.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:8c104bc4-377a-4587-9c55-b717483d38ee",
+   "seen": "2026-12-17",
+   "kind": "a tree we do not map",
+   "tree": "",
+   "city": "Paris",
+   "species": "Southern Magnolia",
+   "photo": "p_dd9b3b99b728a2210b311565/8C104BC4-377A-4587-9C55-B717483D38EE.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 187,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Southern Magnolia"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a broad evergreen southern magnolia on the lawn of the Jardin des Serres d'Auteuil, plaque and trunk in further photos, daylight, colour; City of Paris register 136305 (190 cm, 10 m) 6 m from the reader's point, plaque says planted 1895. Live as paris/par_080.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:60f9ae3d-1082-4ab1-b5e0-e458670b4b0d",
    "seen": "2026-12-16",
    "kind": "photo of a tree we map",

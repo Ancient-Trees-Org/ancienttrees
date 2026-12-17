@@ -2908,6 +2908,98 @@
           "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-17 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
       ]
+    },
+    {
+      "id": "par_080",
+      "name": "The Southern Magnolia of the Serres d'Auteuil",
+      "species": "Southern Magnolia (Magnolia grandiflora)",
+      "age_estimate": "planted in 1895, by the City of Paris plaque at its foot",
+      "age_min": 131,
+      "age_max": 131,
+      "age_basis": "source",
+      "girth_cm": 190,
+      "height_m": 10,
+      "location": {
+        "address": "Jardin des Serres d'Auteuil, 1 avenue Gordon-Bennett, 75016 Paris",
+        "latitude": 48.847281170741454,
+        "longitude": 2.2519271267791723,
+        "neighbourhood": "16th arrondissement"
+      },
+      "story": "Planted in 1895, this magnolia is one of four that the City of Paris classes as remarkable together, for the mark they leave on the landscape of the Jardin des Serres d'Auteuil.\n\nIt is a southern magnolia, a species from the south-east of the United States that keeps its glossy green leaves all winter and carries large, scented white flowers. The plaque at its foot gives it 10 metres tall and 187 centimetres round; the city's register has 190.",
+      "verified_sources": [
+        "https://capgeo.sig.paris.fr/PdfEtImages/ArbresRemarquables/PDF/136305.pdf (Ville de Paris, Arbres remarquables no. 136305: Magnolias a grandes fleurs, Magnolia grandiflora, Jardin des Serres d'Auteuil; height 10 m, girth 190 cm)",
+        "Plaque at the tree by the City of Paris (Paris Nature, 'Magnolias a grandes fleurs'), photographed by a reader 2026-12-17: an ensemble of four magnolias classed remarkable, planted 1895",
+        "Photograph at the tree by a reader, sent through the app on 2026-12-17"
+      ],
+      "official_register": {
+        "name": "Arbres remarquables de Paris (Ville de Paris), no. 136305",
+        "url": "https://capgeo.sig.paris.fr/PdfEtImages/ArbresRemarquables/PDF/136305.pdf"
+      },
+      "access": "Free public garden; seasonal hours, check paris.fr/lieux/jardin-des-serres-d-auteuil-1780.",
+      "how_to_recognise": "A broad evergreen magnolia about ten metres tall on the lawn beside the path, its stems spreading low to the grass, the City of Paris plaque 'Magnolias à grandes fleurs' at its foot.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register",
+        "sighting_id": "8c104bc4-377a-4587-9c55-b717483d38ee",
+        "date": "2026-12-17",
+        "note": "City of Paris register coordinate (no. 136305); the reader's photograph point 6 m away agrees."
+      },
+      "curation_status": "flagged",
+      "found_by_reader": {
+        "sighting_id": "8c104bc4-377a-4587-9c55-b717483d38ee",
+        "date": "2026-12-17"
+      },
+      "verify_notes": "2026-12-17 reader judge: sent by a reader through the app (8c104bc4-377a-4587-9c55-b717483d38ee) as a photograph of the Chinese wingnut par_064; it shows another tree. Photograph viewed: the whole magnolia from the path: a broad evergreen dome of glossy leaves on several stems spreading low to the lawn, overcast daylight, colour. A further photograph shows the City of Paris plaque at its foot, another the multi-stemmed trunk. Plaque at its foot by the City of Paris (Paris Nature): 'Magnolias a grandes fleurs. Magnolia grandiflora L. Cet ensemble de 4 magnolias est classe remarquable pour son son empreinte dans le paysage. Cette essence, originaire du sud-est des Etats-Unis, appartient a la famille des Magnoliacees. Les magnolias sont tres apprecies pour leurs grandes fleurs blanches parfumees et abondantes ainsi que pour leur feuillage persistant vert et brillant. Jardin des Serres d'Auteuil (16e). Hauteur : 10 m | Circonference : 187 cm | Plantation : 1895.' Register entry 136305 stands 6 m from the reader's point, same species, girth 190 cm against the plaque's 187. The reader named it Southern Magnolia, girth 187 cm (the plaque's figure).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/par_080-serres-auteuil-southern-magnolia.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_dd9b3b99b728a2210b311565",
+        "sighting_id": "8c104bc4-377a-4587-9c55-b717483d38ee",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-17, through the app); viewed and approved on 2026-12-17: the whole magnolia from the path: a broad evergreen dome of glossy leaves on several stems spreading low to the lawn, overcast daylight, colour. A further photograph shows the City of Paris plaque at its foot, another the multi-stemmed trunk. Not an open licence: ask before reuse elsewhere."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/par_080-the-southern-magnolia-of-the-serres-d-auteuil-8c104bc4-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_dd9b3b99b728a2210b311565",
+          "sighting_id": "8c104bc4-377a-4587-9c55-b717483d38ee-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-17 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/par_080-the-southern-magnolia-of-the-serres-d-auteuil-8c104bc4-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_dd9b3b99b728a2210b311565",
+          "sighting_id": "8c104bc4-377a-4587-9c55-b717483d38ee-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-17 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/par_080-the-southern-magnolia-of-the-serres-d-auteuil-8c104bc4-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "source": "contributor",
+          "contributor_user_id": "p_dd9b3b99b728a2210b311565",
+          "sighting_id": "8c104bc4-377a-4587-9c55-b717483d38ee-extra-3",
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-17 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     }
   ]
 }

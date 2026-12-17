@@ -2538,6 +2538,26 @@
    },
    "tree": "glasgow/gla_012"
   },
+  "8c104bc4-377a-4587-9c55-b717483d38ee": {
+   "extras": {
+    "1": {
+     "date": "2026-12-17",
+     "file": "par_080-the-southern-magnolia-of-the-serres-d-auteuil-8c104bc4-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-17",
+     "file": "par_080-the-southern-magnolia-of-the-serres-d-auteuil-8c104bc4-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-17",
+     "file": "par_080-the-southern-magnolia-of-the-serres-d-auteuil-8c104bc4-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "paris/par_080"
+  },
   "8c6ed139-9a7d-4fba-bf87-a4638979f07f": {
    "extras": {
     "1": {

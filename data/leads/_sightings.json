@@ -20997,6 +20997,35 @@
    "seen": "2026-12-17",
    "judged": "2026-12-17",
    "published_as": "granada/gra_014"
+  },
+  {
+   "sighting_id": "8c104bc4-377a-4587-9c55-b717483d38ee",
+   "user_id": "p_dd9b3b99b728a2210b311565",
+   "mine": false,
+   "name": "",
+   "species": "Southern Magnolia",
+   "age": null,
+   "girth_cm": 187,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 48.8472403616351,
+   "longitude": 2.25198259523316,
+   "near": "Paris",
+   "photo": "p_dd9b3b99b728a2210b311565/8C104BC4-377A-4587-9C55-B717483D38EE.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/8c104bc4-377a-4587-9c55-b717483d38ee-extra-1.jpg",
+    "out/sightings/8c104bc4-377a-4587-9c55-b717483d38ee-extra-2.jpg",
+    "out/sightings/8c104bc4-377a-4587-9c55-b717483d38ee-extra-3.jpg"
+   ],
+   "nearest_published_m": 10,
+   "sent_for": "par_064",
+   "status": "published",
+   "why": "Photograph viewed 2026-12-17: the whole magnolia from the path: a broad evergreen dome of glossy leaves on several stems spreading low to the lawn, overcast daylight, colour. A further photograph shows the City of Paris plaque at its foot, another the multi-stemmed trunk. Sent for par_064 but a different tree: City of Paris register 136305, 6 m away. Live as paris/par_080.",
+   "seen": "2026-12-17",
+   "judged": "2026-12-17",
+   "published_as": "paris/par_080"
   }
  ]
 }

@@ -1,6 +1,11 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-17 reader judge: a southern magnolia of 1895 in the Serres d'Auteuil
+
+- **New on the map**: The Southern Magnolia of the Serres d'Auteuil (paris/par_080). The reader sent it as a photo of the Chinese wingnut (par_064), but all four of their photos show an evergreen magnolia, and one is the City of Paris plaque at its foot. The plaque covers a group of four magnolias, classed remarkable together, planted 1895, 10 m tall and 187 cm round. City register entry 136305 stands 6 m from where the reader took the photo, with the same species and 190 cm. The pin is the register's coordinate, which makes it confirmed. The story uses the plaque and the register. The plaque's text is copied into verify_notes. The lead photo is the whole tree. The trunk, a second view and the plaque are in the gallery. French overlay added, and the French Paris meta texts count 61 other trees. Titles are in all seven languages. The wingnut still has no photograph.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits or feedback. `--unjudged` was empty at the start and at the end.
+
 ## 2026-12-17 reader judge: the oldest plant in Granada's botanical garden, and the Auteuil ginkgo gets its first photograph
 
 - **New on the map**: The Sophora of the Botanical Garden (granada/gra_014). The same reader who photographed Granada's ginkgo this morning sent a tall pagoda tree in autumn yellow above the garden's cactus beds, with the garden's label at its trunk. The University of Granada garden's own page says its sophora is the oldest plant there, already on a planting list of 1856, so the story is from that page. The pin is approximate, on the garden: the location stored in the photo was 250 m away on Calle Gran Capitán, outside the garden, while the reader's own words and their ginkgo photo place it inside. Spanish overlay too. Granada's English and Spanish meta texts no longer give a count ("ten", "eight more", "9"), which had gone stale.
