@@ -149,10 +149,11 @@
       "age_max": 145,
       "location": {
         "address": "Laurenspark, Ulvenhoutselaan, Breda",
-        "latitude": 51.56173,
-        "longitude": 4.79227,
+        "latitude": 51.56178,
+        "longitude": 4.792299,
         "neighbourhood": "Ginneken"
       },
+      "pin_source": "reader report 1000212, pin moved by hand on the map",
       "story": "This giant sequoia was planted in 1885, when conifers from California were in fashion on Dutch estates. The species had reached Europe in the 1850s. It is 25 metres tall and 5.70 metres round. In the Sierra Nevada these trees can live for more than two thousand years. Ginneken, the neighbourhood around it, was a separate village until it became part of Breda in the 20th century.",
       "verified_sources": [
         "https://www.monumentaltrees.com/en/nld/northbrabant/breda/252_ulvenhoutselaan/",

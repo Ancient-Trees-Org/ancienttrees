@@ -3164,13 +3164,18 @@
    ]
   },
   "p_a94e34ccafeeffaec7bf9e05": {
-   "last": "2026-11-25",
+   "last": "2026-12-16",
    "pending": [],
    "sent": [
     {
      "sighting_id": "b6555e27-0c13-4715-b4d6-45b7f2ed37c9",
      "tree_id": "ehp_001",
      "mailed": "2026-11-25"
+    },
+    {
+     "sighting_id": "b974d77a-1428-4ab0-94d5-76b63745b846",
+     "tree_id": "nyc_146",
+     "mailed": "2026-12-16"
     }
    ]
   },

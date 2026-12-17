@@ -1276,6 +1276,22 @@
     "species": "Osage Orange"
    }
   },
+  "30f38b50-f078-416c-8c98-51337c5aa30c": {
+   "seen_at": "2026-12-16T20:35:17",
+   "tree": "new-york/nyc_148",
+   "values": {
+    "age": "100 years or more",
+    "girth_cm": 350,
+    "lat": 40.794628,
+    "lng": -73.96218,
+    "months": [
+     12
+    ],
+    "name": "Weeping Willow in New York",
+    "note": null,
+    "species": "Weeping Willow"
+   }
+  },
   "313c857a-ab44-4040-8562-8d940acc213e": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "fukuoka/fuk_019",
@@ -1418,6 +1434,22 @@
     "name": "City Cemetery Oak",
     "note": "4fad47c5565540f0",
     "species": "Sawtooth Oak"
+   }
+  },
+  "3a1ebb25-d7fe-47f3-a20c-3ae4d8192d74": {
+   "seen_at": "2026-12-17T00:41:51",
+   "tree": "colchester/cls_003",
+   "values": {
+    "age": "200",
+    "girth_cm": null,
+    "lat": 51.890195,
+    "lng": 0.903047,
+    "months": [
+     12
+    ],
+    "name": "Colchester Castle sycamore",
+    "note": "97c6d136dad84c0f",
+    "species": "Sycamore"
    }
   },
   "3bd8959a-5ec2-40ec-b6c1-c71fc977f6dd": {
@@ -3076,6 +3108,22 @@
     "name": "The Linton Yew",
     "note": "e0c45565f8a34b71",
     "species": "European Yew"
+   }
+  },
+  "76e80f98-75f5-41e4-8580-c33b871f7e9a": {
+   "seen_at": "2026-12-16T20:35:17",
+   "tree": "new-york/nyc_147",
+   "values": {
+    "age": "100 years",
+    "girth_cm": null,
+    "lat": 40.795243,
+    "lng": -73.962364,
+    "months": [
+     12
+    ],
+    "name": "Bald Cypress in New York",
+    "note": "3f518eb83665c3bf",
+    "species": "Bald Cypress"
    }
   },
   "7786c79f-ef27-4746-a3e3-fa6ec5ea9911": {

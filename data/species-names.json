@@ -7855,6 +7855,43 @@
    }
   },
   {
+   "common": "Heart-leaved Alder",
+   "latin": "Alnus cordata",
+   "names": {
+    "en": [
+     "Italian Alder"
+    ],
+    "nl": [
+     "Italiaanse els",
+     "hartbladige els"
+    ],
+    "de": [
+     "Herzblättrige Erle",
+     "Italienische Erle"
+    ],
+    "es": [
+     "Aliso",
+     "Aliso de Italia",
+     "Aliso de Napoles",
+     "Aliso de hoja acorazonada"
+    ],
+    "it": [
+     "Ontano napoletano"
+    ],
+    "fr": [
+     "Aulne à feuilles en cœur",
+     "Aulne d'Italie",
+     "Aulne de Corse",
+     "Aulne à feuilles en coeur"
+    ]
+   },
+   "shown": {
+    "nl": "Hartbladige els",
+    "de": "Herzblättrige Erle",
+    "fr": "Aulne à feuilles en cœur"
+   }
+  },
+  {
    "common": "Hemsley's Whitebeam",
    "latin": "Sorbus hemsleyi"
   },
@@ -13157,7 +13194,7 @@
   },
   {
    "common": "Pear",
-   "latin": "Pyrus communis / Pyrus pyraster; sources disagree, see notes",
+   "latin": "Pyrus communis or Pyrus pyraster, sources disagree",
    "names": {
     "en": [
      "Common Pear",
@@ -20362,43 +20399,6 @@
     "de": "Regenbaum",
     "pt": "Árvore-da-chuva",
     "ja": "モンキーポッド"
-   }
-  },
-  {
-   "common": "Heart-leaved Alder",
-   "latin": "Alnus cordata",
-   "mapped": false,
-   "names": {
-    "en": [
-     "Italian Alder"
-    ],
-    "nl": [
-     "Italiaanse els",
-     "hartbladige els"
-    ],
-    "de": [
-     "Herzblättrige Erle",
-     "Italienische Erle"
-    ],
-    "es": [
-     "Aliso",
-     "Aliso de Italia",
-     "Aliso de Napoles",
-     "Aliso de hoja acorazonada"
-    ],
-    "it": [
-     "Ontano napoletano"
-    ],
-    "fr": [
-     "Aulne d'Italie",
-     "Aulne de Corse",
-     "Aulne à feuilles en coeur",
-     "Aulne à feuilles en cœur"
-    ]
-   },
-   "shown": {
-    "nl": "Hartbladige els",
-    "de": "Herzblättrige Erle"
    }
   },
   {
