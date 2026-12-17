@@ -2231,8 +2231,10 @@
    "file": "",
    "summary": "The heart in the weekly mail opened the tree in the app and gave no heart",
    "first_seen": "2026-12-17",
-   "status": "open",
-   "found_by": "hidde"
+   "status": "fixed",
+   "found_by": "hidde",
+   "test": "MailHeartWalk and WebLinkTests.testTheWeeklyMailsHeartNamesItsPhotograph (iPhone), WebLinkTest.theWeeklyMailsHeartNamesItsPhotograph (Android)",
+   "fixed_in": "f1b45a8a4"
   }
  ]
 }

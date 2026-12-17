@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-17 Weekly tree mail: the heart from the mail works on the website and in both apps' next builds
+
+Hidde found the mail's heart did nothing. On the website the page that reads it was not live yet; since 16:55 it is, checked on the live site signed in and signed out, with every link of a mail answering and unsubscribing tested. In the apps the link opened the tree and dropped the heart: fixed on iPhone and Android, signed out it asks first. iPhone proven in the simulator with a heart read back from the server; Android by unit test only. Phones get it with the next app update; until then the mail's heart opens the tree there and no more. Also: the Plus question is in every weekly mail, every link says which part was tapped, and `scripts/weekly_mail.py --report` shows what an issue did.
+
 ## 2026-12-17 the weekly tree mail is built and goes out from Friday 18 December, 17:00
 
 scripts/weekly_mail.py makes it from the week's new reader trees, in eight languages, with two near each person or in their country; weekly-mail.yml runs it on Fridays from 17:00 (Claude picks the six photographs, BRIEF_WEEKLY_MAIL.md) and the knock starts it when GitHub drops the cron. Every mail carries an unsubscribe link that works without signing in (/account/unsubscribe). The heart in the mail gives a heart on the tree's page, "Tell us" opens the Plus question on the Feed. Hidde pasted supabase/weekly-mail.sql and said go after two test mails; unsubscribing was tested on the live database with our own test account. 74 people have it on. Stop it: START = None in weekly_mail.py.
