@@ -4,9 +4,9 @@
   "face_tree_id": "par_010",
   "status": "needs_curation",
   "intro": "Paris treats its trees as part of the civic record: the city logs every one of its 200,000 street and park trees in an open register and stamps a select few as officially remarkable. Its two oldest trees are father and son, black locusts raised four centuries ago from American seed by the royal herbalist Jean Robin and his son Vespasien, and both still flower every spring. They include the city's oldest tree, its tallest, and an address that has held an elm since the Middle Ages. Every one is a metro ride away.",
-  "meta_description": "Paris logs its remarkable trees like monuments. Meet the 1601 Robinier, planted by the king's herbalist, and 60 more within a metro ride.",
+  "meta_description": "Paris logs its remarkable trees like monuments. Meet the 1601 Robinier, planted by the king's herbalist, and 62 more within a metro ride.",
   "question_answer": "The oldest tree in Paris is the Robinier of Square Rene-Viviani, a black locust planted in 1601 by the royal herbalist Jean Robin, now around 425 years old. It stands in the Latin Quarter directly opposite Notre-Dame, three minutes on foot from Saint-Michel Notre-Dame station.",
-  "question_meta": "The 1601 Robinier of Square Rene-Viviani is the oldest tree in Paris. Its story, exact location, and 60 more remarkable trees nearby.",
+  "question_meta": "The 1601 Robinier of Square Rene-Viviani is the oldest tree in Paris. Its story, exact location, and 62 more remarkable trees nearby.",
   "question_context": "Paris is unusual among capitals in that its oldest tree has a name, a planting date and a planter. Jean Robin, herbalist to Henri IV, raised the black locust from American seed and set it in the ground in 1601, nineteen years before the Mayflower sailed. It still stands in Square Rene-Viviani opposite Notre-Dame, propped by concrete and partly hidden by ivy, and it still flowers every spring. The runner-up is its own son: in 1636 Robin's son Vespasien took a cutting and planted it in the new royal medicinal garden, now the Jardin des Plantes, where it also survives. That makes the two oldest trees in Paris a documented parent and child, four centuries old and two kilometres apart. Both are black locusts, an American species that reached Europe as a handful of seeds and was named Robinia after the family. For age with grandeur rather than paperwork, the Cedar of Jussieu from 1734 is the city's third elder. Getting there: Saint-Michel Notre-Dame station, then a three minute walk along the Seine.",
   "faq": [
     {
@@ -3000,6 +3000,59 @@
           "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-17 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
       ]
+    },
+    {
+      "id": "par_081",
+      "name": "The Terebinth of the Serres d'Auteuil",
+      "species": "Terebinth (Pistacia terebinthus)",
+      "girth_cm": 170,
+      "height_m": 10,
+      "location": {
+        "address": "Jardin des Serres d'Auteuil, 1 avenue Gordon-Bennett, 75016 Paris",
+        "latitude": 48.84590426297835,
+        "longitude": 2.2530267640826374,
+        "neighbourhood": "16th arrondissement"
+      },
+      "story": "The tree that gave turpentine its name is usually a shrub of Mediterranean hillsides, and this one has grown into a tree about ten metres tall. The City of Paris classes it as remarkable for its botanical rarity and its size, calling its dimensions exceptional for a species that is traditionally far more modest.\n\nIt is a terebinth, Pistacia terebinthus, a relative of the pistachio whose sap was the first source of turpentine. Terebinths are either male or female, and this one is a female. It leans out over the lawn beside the long glasshouses of the Jardin des Serres d'Auteuil, its trunk 170 centimetres round.",
+      "verified_sources": [
+        "https://capgeo.sig.paris.fr/PdfEtImages/ArbresRemarquables/PDF/113571.pdf (Ville de Paris, Arbres remarquables no. 113571: Pistachier terebinthe, Pistacia terebinthus, Jardin des Serres d'Auteuil, classed for its botanical rarity and its size; a female tree; height 10 m, girth 170 cm)",
+        "Sign at the tree by the City of Paris (Paris Nature, 'Pistachier terebinthe'), photographed by a reader 2026-12-17",
+        "Photograph at the tree by a reader, sent through the app on 2026-12-17, location from the phone"
+      ],
+      "official_register": {
+        "name": "Arbres remarquables de Paris (Ville de Paris), no. 113571",
+        "url": "https://capgeo.sig.paris.fr/PdfEtImages/ArbresRemarquables/PDF/113571.pdf"
+      },
+      "access": "Free public garden; seasonal hours, check paris.fr/lieux/jardin-des-serres-d-auteuil-1780.",
+      "how_to_recognise": "A single leaning trunk, green with moss, under a wide crown of crooked limbs, on the lawn right beside the long glasshouse, the City of Paris sign 'Pistachier terebinthe' at its foot.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register",
+        "sighting_id": "0cafeb59-46ef-4db8-892e-5b62e6614262",
+        "date": "2026-12-17",
+        "note": "City of Paris register coordinate (no. 113571); a reader's phone fix 7 m away, at the photograph, agrees."
+      },
+      "curation_status": "flagged",
+      "found_by_reader": {
+        "sighting_id": "0cafeb59-46ef-4db8-892e-5b62e6614262",
+        "date": "2026-12-17"
+      },
+      "verify_notes": "2026-12-17 reader judge: sent by a reader through the app (0cafeb59-46ef-4db8-892e-5b62e6614262). Photograph viewed: the whole terebinth from the lawn, bare in winter: a single leaning trunk, green with moss, opening into a wide crown of crooked limbs beside the long glasshouse, the City of Paris sign 'Pistachier terebinthe' at its foot, overcast daylight, colour; the same leaning trunk beside the same glasshouse as on the City of Paris register sheet 113571. The sign in the photograph is too small to read; the register sheet it reproduces was read: 'Cet arbre est classe remarquable pour sa rarete botanique et son ampleur. [...] Fabriquee a l'origine avec sa seve, l'essence de terebenthine lui doit son nom. Cet arbre est un sujet femelle. [...] Ce sujet presente des dimensions exceptionnelles pour une espece arbustive traditionnellement plus modeste.' Hauteur 10 m, circonference 170 cm. The register's data file gives 12 m and 176 cm. The reader named it Terebinth, girth 170 cm (the sheet's figure).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/par_081-serres-auteuil-terebinth.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_dd9b3b99b728a2210b311565",
+        "sighting_id": "0cafeb59-46ef-4db8-892e-5b62e6614262",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-17, through the app); viewed and approved on 2026-12-17: the whole terebinth from the lawn, bare in winter: a single leaning trunk, green with moss, opening into a wide crown of crooked limbs beside the long glasshouse, the City of Paris sign 'Pistachier terebinthe' at its foot, overcast daylight, colour; the same leaning trunk beside the same glasshouse as on the City of Paris register sheet 113571. Not an open licence: ask before reuse elsewhere."
+      }
     }
   ]
 }

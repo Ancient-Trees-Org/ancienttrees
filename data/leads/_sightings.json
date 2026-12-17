@@ -21066,9 +21066,11 @@
      }
     ]
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-17"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-17: the whole terebinth from the lawn, bare in winter: a single leaning trunk, green with moss, opening into a wide crown of crooked limbs beside the long glasshouse, the City of Paris sign 'Pistachier terebinthe' at its foot, overcast daylight, colour; the same leaning trunk beside the same glasshouse as on the City of Paris register sheet 113571. Live as paris/par_081 on the register's coordinate.",
+   "seen": "2026-12-17",
+   "judged": "2026-12-17",
+   "published_as": "paris/par_081"
   }
  ]
 }

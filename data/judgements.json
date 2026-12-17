@@ -425,6 +425,46 @@
    "agreed": null
   },
   {
+   "id": "lead:0cafeb59-46ef-4db8-892e-5b62e6614262",
+   "seen": "2026-12-17",
+   "kind": "a tree we do not map",
+   "tree": "Terebinth in Paris",
+   "city": null,
+   "species": "Terebinth",
+   "photo": "p_dd9b3b99b728a2210b311565/0CAFEB59-46EF-4DB8-892E-5B62E6614262.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 170,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "designated",
+    "why": "a register entry sits 7 m away (paris-arbres-remarquables, Pistachier térébinthe): an official body already calls this one remarkable",
+    "nearest": [
+     {
+      "lat": 48.84590426297835,
+      "lng": 2.2530267640826374,
+      "source": "paris-arbres-remarquables",
+      "designation": "Arbre remarquable de Paris",
+      "name": "Pistachier térébinthe",
+      "species": "Pistacia terebinthus",
+      "girth_cm": 176.0,
+      "height_m": 12.0,
+      "distance_m": 6.9
+     }
+    ]
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Terebinth"
+   },
+   "verdict": "publish",
+   "reason": "Live as paris/par_081: the whole terebinth beside the Serres d'Auteuil glasshouse with the City of Paris sign at its foot, the same leaning trunk as on register sheet 113571 (classed for botanical rarity and size); register coordinate, reader's phone fix 7 m off.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:60f9ae3d-1082-4ab1-b5e0-e458670b4b0d",
    "seen": "2026-12-16",
    "kind": "photo of a tree we map",

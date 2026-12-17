@@ -12084,8 +12084,12 @@
    "pin_checked": "2026-12-17"
   },
   "0cafeb59-46ef-4db8-892e-5b62e6614262": {
-   "outcome": "lead",
-   "date": "2026-12-17"
+   "outcome": "published",
+   "date": "2026-12-17",
+   "tree_id": "par_081",
+   "file": "par_081-serres-auteuil-terebinth.jpg",
+   "reason": "New tree paris/par_081, on the register's coordinate.",
+   "pin_checked": "2026-12-17"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

@@ -1,6 +1,11 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-17 reader judge: the terebinth of the Serres d'Auteuil goes live
+
+- **New tree**: paris/par_081, The Terebinth of the Serres d'Auteuil, from the same reader who sent the catalpa and magnolia there today. Their photograph is the lead: the whole tree, bare in winter, beside the glasshouse, with the City of Paris sign at its foot. It is the same leaning trunk shown on the City of Paris register sheet 113571, which classes the tree for its botanical rarity and its size. The pin is the register's coordinate (the reader's phone fix was 7 m away, so the pin is confirmed). The text comes from the sheet. The French overlay has the tree, the titles are in seven languages, and the Paris tree counts went up (English and French).
+- Queues: no copyright notices, reports, note checks, reader edits, feedback or readers' words waiting. `reader_backlog.py --unjudged` was empty at the start and the end.
+
 ## 2026-12-17 session: the sixteen trees from Hidde's account get web pages
 
 - **Why they had none**: their photographs were filed as "Own photograph" without a source, so APP FIRST read them as trees without reader content. Hidde, on the card that said "Read its story in the app": "dit is een boom met ucg dus mag open". thin_pages.py's `unique_photo()` already counts our own photograph (`source: "mine"`).
