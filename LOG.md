@@ -10,6 +10,22 @@ In the code for the next version of each app, not in the stores yet (Hidde: "Bui
 - A county, island or country opens on the map as wide as it is, and only a town is kept in the account's recent searches.
 - Tested: PlaceAnswerTests.swift and PlaceAnswerTest.kt hold the same cases; looked at on a small and a large iPhone and on an Android phone.
 
+## 2026-12-17 night run, later attempt: nothing to write
+
+- Shipped 0 trees. No claims stood. The only READY lead is a reader's camellia tip at the Botanika (Horn-Lehe, submissions row 2670): its sighting and photograph never reached the database, so it cannot be judged blind and stays a lead. Own research is paused, so nothing else was staged for a write pass.
+- iOS: the latest main run succeeded; the newest runs are queued behind macOS runners, so the "failing on schedule" line was not reproduced.
+
+## 2026-12-17 session: My trees, a tile to add another tree
+
+- **In the next iPhone and Android builds** (Hidde, on a page with one tree: "Waarom kan ik onder my trees niet gewoon een boom toevoegen?", then "Ja, bouw het" on a mockup): with one or two collected trees the row ends in an empty tile with a plus and "Add a tree". A tap opens the sheet the camera button opens, with the camera and your photos. From three trees the tile goes. The big button he took off on 2026-10-01 stays off, and the website's page keeps none (his word, 2026-10-10).
+- Looked up in CONVENTIONS.md "Adding to your own collection from the collection itself"; it corrects our older line about Strava.
+- Checked: the new walk AddTileWalk passes on an iPhone 17 Pro Max, an iPhone SE and the small Android phone (tile, German, dark on the SE, the sheet behind it, no tile at three). On the smallest Android phone the words sit behind the tab bar until you scroll; the plus shows.
+- Open bug, cause likely but not reproduced: on the screenshot's page the map stood about 1.5 km from that one tree, so no pin showed. My trees' map aims once; opened before the collection has arrived it aims at where you are and does not move when the trees come in (TreeMap.swift shouldAim, Collect.swift centreOfYours).
+
+## 2026-12-17 night run (15:34 UTC): Tokyo enrichment, nothing else on the ladder
+
+Rung 1 belongs to the reader judge (backlog clear, nothing over 24h). Rung 2: health.py's "deploy failure" was a string of runs cancelled by newer pushes, with a deploy in progress, so there was nothing to fix; the one open app bug (Android dead tap, feedback 2557) waits on build 16 by design. Press mail is quiet until 2027-01-05. Own research is paused, so I took enrichment: Tokyo, six trees, one gap closed (tok_027 best_time November, ginkgo colour); no register or measurement found for any of the six, 18 gaps recorded as dead ends for 90 days. reader_words: one 12-word mailed sentence (Brisbane poinciana) is a visitor's opinion, left alone.
+
 ## 2026-12-17 the weekly tree mail is built and goes out from Friday 18 December, 17:00
 
 scripts/weekly_mail.py makes it from the week's new reader trees, in eight languages, with two near each person or in their country; weekly-mail.yml runs it on Fridays from 17:00 (Claude picks the six photographs, BRIEF_WEEKLY_MAIL.md) and the knock starts it when GitHub drops the cron. Every mail carries an unsubscribe link that works without signing in (/account/unsubscribe). The heart in the mail gives a heart on the tree's page, "Tell us" opens the Plus question on the Feed. Hidde pasted supabase/weekly-mail.sql and said go after two test mails; unsubscribing was tested on the live database with our own test account. 74 people have it on. Stop it: START = None in weekly_mail.py.

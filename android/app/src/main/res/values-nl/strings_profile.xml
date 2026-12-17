@@ -58,7 +58,7 @@
     <string name="settings_sources">Bronnen</string>
     <string name="settings_version">Versie %1$s (%2$s)</string>
     <string name="sources_map">De kaart</string>
-    <string name="sources_map_body">Kaart © OpenFreeMap, OpenMapTiles, OpenStreetMap-bijdragers. Wandelroutes door Valhalla via FOSSGIS, op OpenStreetMap-gegevens.</string>
+    <string name="sources_map_body">Kaart © OpenFreeMap, OpenMapTiles, OpenStreetMap-bijdragers. Wandelroutes door Valhalla via FOSSGIS, op OpenStreetMap-gegevens. Plaatsen in de zoekfunctie van GeoNames, CC BY 4.0.</string>
     <string name="sources_osm">OpenStreetMap-auteursrecht</string>
     <string name="sources_photos">Foto\'s</string>
     <string name="sources_photos_body">Elke foto heeft een eigen vermelding en open licentie, genoemd op de pagina van de boom.</string>
