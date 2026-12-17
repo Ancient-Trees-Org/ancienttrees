@@ -128,6 +128,16 @@
       "not_reproducible": "No crash or kill on record to replay; the release check's rapid tree opens and random walk passed in French the night before. A report or a second phone rings again."
     },
     {
+      "id": "ios-build51-exit-testflight-update",
+      "platform": "ios",
+      "what": "Build 51 (TestFlight), 2026-12-16: three quick tab switches, nothing for nearly seven minutes, and the next launch was build 52. Read as TestFlight replacing the running app, not proven.",
+      "signatures": [
+        {"signature": "exit on screen after tab", "builds": ["51"]}
+      ],
+      "caught_by": ["ios:walk:StressWalk"],
+      "not_reproducible": "A store update ending the app has no machine seam, and no crash or trace is on record to replay. A repeat on build 52 rings again."
+    },
+    {
       "id": "android-unexplained-early-builds",
       "platform": "android",
       "what": "Builds 1 to 3 (old app): eleven Java crashes PostHog never delivered a trace for, signed in and collecting.",
