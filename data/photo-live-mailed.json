@@ -4775,19 +4775,15 @@
    ]
   },
   "p_88c227c08e0a1f0a0515622c": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-17",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "cb78dcb0-2ce0-4e0f-88e3-f75684c36ce9",
      "tree_id": "rot_017",
-     "tree_name": "The Wilhelmina Chestnut of Noordereiland",
-     "city": "Rotterdam",
-     "city_slug": "rotterdam",
-     "display_name": null,
-     "live": "2026-12-17"
+     "mailed": "2026-12-17"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
