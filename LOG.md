@@ -1,6 +1,16 @@
 # LOG
 
 <!-- archive-index -->
+
+## 2026-12-17: the website's search finds every place
+
+Live on the website: the search field finds villages from 500 people, counties, provinces, countries, postcode areas, known islands and nature areas, a town with its state or country behind it, typing errors, and names in other languages (Sicilia, Duitsland). Asked for by Hidde ("gewoon alles zoekbaar maken", no new service, then "Yes, put it live").
+
+- Our own list from GeoNames in our own database: supabase/search-places.sql (pasted by Hidde today), filled by scripts/places_load.py (447,880 places, 747,918 names, about 155 MB, which counts if Supabase goes to the Free plan's 500 MB). Refill twice a year; `--check` asks the live list 49 known searches.
+- 667 searches that had led nowhere or to a town without trees, asked again on the live database: 612 answered, 55 not (tree names, estates, loose words). About ten rare words get a wrong guess ("feijoa" is a town in Brazil).
+- places.json and its script are gone. search-places.yml tests the SQL on a real Postgres whenever it changes.
+- Open: the iPhone and Android apps still use Apple's and the phone's own place search; they can ask the same function, in a next build.
+
 ## 2026-12-17 reader judge: one app tree near Souk Madinat filed as a lead
 
 - Nothing else was waiting: no photographs, reports, note checks, reader edits, feedback or copyright notices.
