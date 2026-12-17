@@ -146,10 +146,11 @@ function atTreePins(map, o) {
     return Boolean(window.atHasVisited && window.atHasVisited(p.id));
   }
   function keptOf(p) { return Boolean(window.atHasSaved && window.atHasSaved(p.id)); }
+  var quiet = false;       // a small map: one ordinary pin, the rest dots
   var dimmed = null;       // ids to dim (a chosen walk's others), or null
   function paint(rec) {
     var p = rec.f.properties, id = idOf(rec.f);
-    rec.el.classList.toggle('active', id === sel || id === hov);
+    rec.el.classList.toggle('active', !quiet && (id === sel || id === hov));
     rec.el.classList.toggle('pin-off', Boolean(dimmed && dimmed[id]));
     rec.el.classList.toggle('kept', keptOf(p));
     rec.el.classList.toggle('seen', seenOf(p));
@@ -246,7 +247,7 @@ function atTreePins(map, o) {
         if (want[id] || !candidate(f)) { continue; }
         var q = map.project(f.geometry.coordinates);
         if (q.x < -20 || q.y < -20 || q.x > W + 20 || q.y > H + 20) { continue; }
-        if (n < 600 && fits(q)) { put(f, q); } else { left.push([f, q]); }
+        if (!quiet && n < 600 && fits(q)) { put(f, q); } else { left.push([f, q]); }
       }
     });
     // THE DOTS, AIRBNB'S MINI-PINS: a tree whose pin did not fit is a dot only
@@ -338,6 +339,10 @@ function atTreePins(map, o) {
     },
     // The chosen tree: the pin grows and turns moss. null lets it go.
     select: function(id) { sel = id === null || id === undefined ? null : String(id); place(); },
+    // A SMALL MAP (the tree page's corner, Hidde, 2026-12-17: "gewoon de
+    // normale size pin ... met logo erin maar dat de rest dan de kleine variant
+    // is"): the chosen tree is an ordinary pin and every other tree a dot.
+    quiet: function(on) { quiet = Boolean(on); place(); },
     // The tree the list is pointing at, Airbnb's hover. null lets it go.
     hover: function(id) {
       var next = id === null || id === undefined ? null : String(id);

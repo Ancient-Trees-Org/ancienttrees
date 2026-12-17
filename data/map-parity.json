@@ -4,7 +4,7 @@
   {
    "what": "The tree page's small map in the photograph's corner",
    "since": "2026-12-17",
-   "web": "tree-page-js.ts: the corner at every width (no side map on a desktop), a plain dot, 1.5 km across, 4:3; pressed it fills the photograph's place",
+   "web": "tree-page-js.ts: the corner at every width (no side map on a desktop), an ordinary pin with its drawing and the neighbours as dots (atTreePins quiet()), 1.5 km across, 4:3; pressed it fills the photograph's place",
    "ios": "MapInset.swift: already the corner with a plain dot, 500 m across, square",
    "android": "MapInset.kt: the corner as on the iPhone",
    "status": "one-sided",
