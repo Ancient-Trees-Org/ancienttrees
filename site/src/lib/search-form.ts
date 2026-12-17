@@ -413,6 +413,8 @@ export function searchWidgetJs(lang = "en"): string {
       var o = oursFor(p), id = o ? o.kind + (o.it.u || '') : p.kind === 't' ? p.name + p.lat : p.name + p.country;
       if (seen[id]) return;
       seen[id] = 1;
+      // "jamiaca" is Jamaica, though a guess further down is a place of ours.
+      if (o && p.how === 'close' && rest.length) return;
       if (o) ours.push(o); else rest.push(p);
     });
     if (!ours.length && !rest.length) return '';
