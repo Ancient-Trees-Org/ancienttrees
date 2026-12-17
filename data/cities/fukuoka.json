@@ -858,6 +858,39 @@
         "note": "Photographed by a reader and sent through the app (2026-11-23); viewed and approved on 2026-11-23: a tall ginkgo in full gold autumn leaf rising behind and between the shrine's old wooden halls with curved copper roofs, its straight grey trunk visible at the back of the precinct, visitors and a rack of tied paper fortunes in front, blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
         "season_seen": "turning"
       }
+    },
+    {
+      "id": "fuk_020",
+      "name": "The Camphor of Tenjin Central Park",
+      "species": "Camphor Tree (Cinnamomum camphora)",
+      "location": {
+        "address": "Tenjin Central Park, Nishinakasu, Chuo-ku, Fukuoka",
+        "latitude": 33.5904416666667,
+        "longitude": 130.403655,
+        "neighbourhood": "Nishinakasu"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "own GPS fix at the tree, 2026-09-14",
+      "verified_sources": [
+        "On-site visit 2026-09-14: the tree photographed from the lawn beside the river",
+        "https://www.crossroadfukuoka.jp/spot/12307 (Fukuoka Prefecture's guide to Tenjin Central Park)"
+      ],
+      "verify_notes": "Species from the photograph (small glossy leaves, cracked bark). No source names this trunk. Published on Hidde's word, 2026-12-17.",
+      "access": "Free, public park, about five minutes' walk from Tenjin subway station",
+      "curation_status": "flagged",
+      "story": "Fukuoka was governed from this park until the prefecture's offices moved away. The offices are gone, but the old public hall with its guest house for visiting dignitaries still stands, now a protected building.\n\nThe camphor grows on the Nishinakasu side, by the Yakuin-Shinkawa river, with picnic tables in its shade.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/fuk_020-tenjin-central-park-camphor.jpg",
+        "license": "Own photograph",
+        "attribution": "Ancient Trees",
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 9,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "green"
+      },
+      "how_to_recognise": "A broad camphor that divides low into two main stems, among picnic tables beside the river railing."
     }
   ]
 }

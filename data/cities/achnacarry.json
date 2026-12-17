@@ -39,12 +39,12 @@
       "girth_cm": 800,
       "location": {
         "address": "Sitka spruce plantation, Achnacarry Estate, near Loch Arkaig, Lochaber, Scottish Highlands",
-        "latitude": 56.947153,
-        "longitude": -4.996783,
+        "latitude": 56.931683,
+        "longitude": -4.986597,
         "neighbourhood": "Achnacarry, Lochaber"
       },
       "story": "Foresters worked around this oak without knowing it was there, until a ceilidh band told them in 2009. The band, Skipinnish, was playing at an event for woodland experts nearby. One of the members mentioned a big oak his father had told him about, and the next day he took them to it. It was named after the band.\n\nThe trunk is eight metres round and the tree is estimated to be at least 400 years old. The Woodland Trust's register calls it a sessile oak, while the Tree of the Year contest calls it pedunculate. A rare lichen grows on it, the black-eyed Susan, seldom found outside western Scotland. It won UK Tree of the Year in 2024 and came seventh in Europe in 2025.",
-      "how_to_recognise": "You can recognise it as a veteran oak standing among Sitka spruce, its trunk 8 metres round. It stands in the plantation on the Achnacarry Estate. The map position is only approximate.",
+      "how_to_recognise": "You can recognise it as a veteran oak standing among Sitka spruce, its trunk 8 metres round. It stands in the plantation on the Achnacarry Estate.",
       "verified_sources": [
         "https://www.treeoftheyear.org/previous-years/2025/the-skipinnish-oak",
         "https://en.wikipedia.org/wiki/Skipinnish_Oak",
@@ -54,14 +54,28 @@
       "access": "Free, but not a park: the tree stands within a working Sitka spruce plantation on the privately owned Achnacarry Estate. Woodland Trust's Ancient Tree Inventory records its access category as 'Public - Scottish Outdoor Access', covered by Scotland's statutory right of responsible access (the Land Reform (Scotland) Act 2003 / Scottish Outdoor Access Code) rather than by an estate invitation; there is no visitor infrastructure, marked path or car park, and forestry operations (harvesting machinery, felled timber) may be present. This is a bushwhack into a commercial plantation, not a stroll.",
       "transport": "No public transport reaches Achnacarry directly; nearest railway station is Spean Bridge (West Highland Line), a few km away, then a walk/drive along the Great Glen to the estate and into the plantation. No official visitor route exists, so reaching the exact tree requires local knowledge or a GPS device.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/ach_001-the-skipinnish-oak.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 5,
+        "season_seen": "fresh_leaf",
+        "source": "contributor",
+        "contributor_user_id": "p_059130d03b77ebc67731b1b3",
+        "sighting_id": "eaec114c-738f-4f86-a0f5-10ddf9dac009",
+        "note": "Photographed by a reader and sent through the app (2026-05-27); a viewing pass approved it on 2026-12-17: A huge veteran oak with a swollen, moss-covered burry trunk and long twisting limbs, standing alone among tall Sitka spruce in a plantation, in late-May daylight. Exactly what the page describes; the photo's GPS fix agrees within metres with Wikipedia's coordinate for the Skipinnish Oak. The tree had no photograph. Species seen: lobed oak leaves in fresh light green, rugged grey-brown oak bark, broad spreading oak crown. Fits the description: a veteran oak of enormous girth standing among Sitka spruce in a plantation, as the recognition line and story say.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
-      "photos": [],
       "curation_status": "flagged",
-      "location_precision": "approximate"
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "eaec114c-738f-4f86-a0f5-10ddf9dac009",
+        "moved_m": 1828,
+        "date": "2026-12-17",
+        "note": "Moved by hand past the 300 m limit after a look: the reader's photograph shows this oak, and its fix (56.93168, -4.98660) agrees within about 5 m with Wikipedia's coordinate for the Skipinnish Oak (56.93167, -4.98667). The earlier approximate pin was 1.8 km north-west."
+      }
     }
   ]
 }

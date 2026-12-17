@@ -2257,6 +2257,16 @@
    },
    "tree": "apollo-bay/apb_001"
   },
+  "7c4530f7-0ee8-4011-a82c-78118e7d9845": {
+   "extras": {
+    "1": {
+     "date": "2026-12-17",
+     "file": "brn_010-colonnade-sweet-gum-second.jpg",
+     "verdict": "already_live"
+    }
+   },
+   "tree": "baarn/brn_010"
+  },
   "7c5a5865-9794-42a4-a6d6-0bb5bfd8f6c4": {
    "extras": {
     "1": {
@@ -3930,6 +3940,17 @@
    },
    "tree": "santalfio/sal_001"
   },
+  "d0d4ee1d-a0c3-4c4f-966f-ee01f7ecb592": {
+   "extras": {
+    "1": {
+     "date": "2026-12-17",
+     "reason": "no_tree",
+     "verdict": "left_out",
+     "what": "the site's sign only; its text is in verify_notes"
+    }
+   },
+   "tree": "tokyo/tok_025"
+  },
   "d154ad48-c150-4631-ad2c-f192da020616": {
    "extras": {
     "1": {
@@ -4878,6 +4899,16 @@
    },
    "tree": "london/lon_058"
   },
+  "f6164700-7588-470f-947b-6504bd25a3bb": {
+   "extras": {
+    "1": {
+     "date": "2026-12-17",
+     "file": "brn_009-wintertuin-beech-second.jpg",
+     "verdict": "already_live"
+    }
+   },
+   "tree": "baarn/brn_009"
+  },
   "f7766292-5fa0-4270-967c-f350519f351c": {
    "extras": {
     "1": {
@@ -4948,6 +4979,17 @@
     }
    },
    "tree": "big-bear-lake/bbl_001"
+  },
+  "f9336891-77a8-4a77-b859-a5940a4c5657": {
+   "extras": {
+    "1": {
+     "date": "2026-12-17",
+     "reason": "person",
+     "verdict": "left_out",
+     "what": "a child stands partly behind the trunk"
+    }
+   },
+   "tree": "baarn/brn_012"
   },
   "f973faab-f5c6-4c6e-a229-cafab41e9cdb": {
    "extras": {

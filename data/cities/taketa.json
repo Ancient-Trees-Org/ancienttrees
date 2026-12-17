@@ -98,6 +98,41 @@
         "taken_month_basis": "the photograph's own date"
       },
       "how_to_recognise": "A white stone torii marked 天満神社, and just past it the one big tree with a straw rope and paper streamers round its trunk."
+    },
+    {
+      "id": "tkt_003",
+      "name": "The Tree on the Wall of Oka Castle",
+      "species": "Unknown species (broadleaf, to be confirmed)",
+      "location": {
+        "address": "East Gate site, Oka Castle Ruins, 2889 Taketa, Taketa, Oita",
+        "latitude": 32.9671250555596,
+        "longitude": 131.405040904331,
+        "neighbourhood": "Oka Castle Ruins"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "own GPS fix at the tree, 2026-09-17",
+      "verified_sources": [
+        "On-site visit 2026-09-17: the tree photographed on the stone wall by the East Gate site",
+        "https://www.mlit.go.jp/tagengo-db/R5-00404.html (Japan Tourism Agency: the history of Oka Castle)",
+        "https://okajou.jp/ (opening hours and admission)"
+      ],
+      "verify_notes": "Species not settled from the photograph (small saw-edged leaves, pale flaking bark). Published on Hidde's word, 2026-12-17.",
+      "access": "Paid entry to Oka Castle Ruins: 300 yen, 150 yen for primary and junior high school pupils. Entry 9:00 to 17:00, closed 31 December to 3 January. There are stone steps on the way.",
+      "paid_entry": true,
+      "curation_status": "flagged",
+      "story": "This tree grows out of a castle wall, and its roots run down between the stones. The Nakagawa family held Oka Castle for 277 years, until it was pulled down in 1874 and only the ramparts were left.\n\nThe composer Taki Rentaro spent part of his childhood in Taketa, and the ruins inspired his best-known song, The Moon over the Ruined Castle. The tree stands by the site of the East Gate. We have not found its species named anywhere; if you know it, tell us.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/tkt_003-oka-castle-wall-tree.jpg",
+        "license": "Own photograph",
+        "attribution": "Ancient Trees",
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 9,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "green"
+      },
+      "how_to_recognise": "A many-stemmed tree on top of the stone rampart by the East Gate site, its roots coming down the face of the wall."
     }
   ]
 }

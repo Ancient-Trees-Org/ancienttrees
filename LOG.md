@@ -7,6 +7,28 @@
 - **Why:** feedback 2423 and 2438 are one reader, Android 13, whose tree stood 50 km from her. The fix recorded for her (the late GPS fix) probably was not her problem: she had allowed location ten minutes earlier.
 - **Found while looking:** on a small Android phone the button and the arrow rode up with the keyboard and covered the search results. They now step aside while you type, also on Move the pin, on both phones.
 
+## 2026-12-17 session: sixteen of Hidde's own trees are live
+
+- **New on the map**, from the photographs on his own account that stood on Pending, on his word ("als jij ze goed vindt mogen ze live"): six in Tokyo (tok_025 to tok_030), four in Baarn (brn_009 to brn_012), two in Kagoshima (kag_017, kag_018) and one each in Nara (nra_020), Taketa (tkt_003), Kyoto (kyo_023) and Fukuoka (fuk_020). Our own trees, so under APP FIRST they are in the app and pins on the web maps, without a web page of their own.
+- **Best stories**: the camphor planted where Emperor Meiji's coffin stood in 1912 (the sign in the photograph says so), the ginkgo in the school song of Ushigome Third Junior High, and the beech beside the Wintertuin in Baarn, matched to the national register (no. 1696954).
+- **The doubtful sixteenth went live too**: the name plate on its trunk reads センダン, a chinaberry.
+- **Open on the page**: the species of nra_020 and tkt_003; the pages ask. No age is given where no source has one.
+- City texts keep their numbers, which count trees with a web page. Titles are in seven languages.
+
+## 2026-12-17 reader judge: the Skipinnish Oak has its first photograph and a true pin
+
+- **Live**: a reader's photograph of the Skipinnish Oak (Achnacarry, ach_001, UK Tree of the Year 2024) is now its lead. It is the tree's first photograph: the huge mossy, burred trunk and twisting limbs among Sitka spruce, in May leaf. The reader gets the standard "on the page" mail.
+- **Pin moved 1.8 km**: the photo's GPS fix agrees to within about 5 m with Wikipedia's coordinate for the oak. Our approximate pin was 1.8 km to the north-west, in the wrong part of the plantation. The script stops at 300 m, so I checked the fix and moved the pin by hand. It is now `confirmed`, with `pin_source` saying why. I took "The map position is only approximate" out of the recognition line.
+- **Still waiting, not lost**: tip:2670, the camellia at the Botanika in Horn-Lehe (Bremen), sent at 10:58. Its photograph has still not reached the database, so it isn't judged blind. At 11:22 it was 24 minutes old, under the 45 minutes after which `--unjudged` wakes the judge again.
+- A photograph that `fetch_waiting_photos.py` fetched again (b425b49f, Nara) is one of Hidde's own leads, already looked at earlier today and waiting for him.
+- No reports, note checks, reader edits, feedback or copyright notices were open. `reader_backlog.py --unjudged` was empty at the start and at the end. preflight, i18ncheck and qa `--source-only` are clean.
+
+## 2026-12-17 reader judge: nothing to judge yet, one camellia still on its way
+
+- Nothing changed on the site. No new photographs, no leads from strangers, no reports, no note checks, no edits, no feedback and no copyright notices were waiting. `reader_backlog.py --unjudged` was empty at the start and at the end.
+- **Waiting, not lost**: tip:2670 is a common camellia at the Botanika in Horn-Lehe (Bremen), sent from the app at 10:58 UTC. Its pin came from the photo, but neither the sighting nor the photo had reached us 20 minutes later. Without the photo it can't be judged, so it waits for the next run. If it still has no verdict after 45 minutes, `--unjudged` starts the judge again. We don't map a camellia in Bremen yet.
+- The 28 waiting leads in data/leads/_sightings.json are all from Hidde's own account, looked at earlier today and waiting for him. They are not the judge's work.
+
 ## 2026-12-17 session: our own hourly check no longer counts as a visitor's search
 
 - **"bernburg (6 times)" in the digest was us, not a reader.** Since 2026-12-15 `pagecheck.py --live` types "bernburg" (a town without trees) on the live site every hour; it also types "london" and "australia", so those counts were too high as well. Nobody needs to look for trees in Bernburg because of it.

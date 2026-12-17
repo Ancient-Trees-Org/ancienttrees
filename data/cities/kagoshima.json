@@ -663,6 +663,75 @@
           "note": "Photographed by a reader and sent through the app (2026-05-15); a viewing pass approved it on 2026-12-14: A view straight up into the crown: the massive main limb snakes out level across the frame under power lines, thick with epiphytic ferns, daylight and colour. This tree, from 3 m of our pin; a view up the limb, so it goes in the gallery behind the lead that shows the whole tree over the car park. Species seen: massive fissured dark limb, evergreen crown of small glossy leaves behind the epiphytes: camphor. Fits the description: the main limb arching out level across the road, power lines running under it, as the recognition line describes.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
         }
       ]
+    },
+    {
+      "id": "kag_017",
+      "name": "The Akou of Waterfront Park",
+      "species": "Sea Fig (Ficus superba)",
+      "location": {
+        "address": "Waterfront Park, 4-4 Honko-Shinmachi, Kagoshima",
+        "latitude": 31.5933722304475,
+        "longitude": 130.563398301723,
+        "neighbourhood": "Honko-Shinmachi, Kagoshima harbour"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "own GPS fix at the tree, 2026-09-24",
+      "verified_sources": [
+        "On-site visit 2026-09-24: the tree photographed on the harbour lawn with Sakurajima behind it",
+        "http://kagoloca.jp/location/kouen/post_5.html (Waterfront Park, the lawn between the north and south piers)",
+        "https://www.fp-k.org/hanazukan/4219/ (Flower Park Kagoshima on the akou: a strangler fig that drops its leaves twice a year)"
+      ],
+      "verify_notes": "Species from the photograph (folded, fused-root trunk; long leaves in tufts at the twig ends); OpenStreetMap records other Ficus superba in the same park, 37 and 49 m away. Published on Hidde's word, 2026-12-17.",
+      "access": "Free, public park on the harbour, always open",
+      "curation_status": "flagged",
+      "story": "An akou can drop all its leaves twice a year, at no fixed time, and then put out new ones. It is a strangler fig: in the wild it often starts on another tree, sends its roots down around the trunk and in the end kills its host.\n\nThis one stands by itself on the harbour lawn, held by wooden props, with the volcano Sakurajima straight across the water. The park lies between the north and south piers, close to the Sakurajima ferry.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/kag_017-waterfront-park-akou.jpg",
+        "license": "Own photograph",
+        "attribution": "Ancient Trees",
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 9,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "green"
+      },
+      "how_to_recognise": "A round, dense crown on a short, folded grey trunk with wooden props, alone on the lawn by the harbour railing."
+    },
+    {
+      "id": "kag_018",
+      "name": "The Chinaberry of Tenjin-baba",
+      "species": "Chinaberry (Melia azedarach)",
+      "location": {
+        "address": "Tenjin-baba street, Kagoshima",
+        "latitude": 31.5887879155554,
+        "longitude": 130.54918598034,
+        "neighbourhood": "Tenjin-baba"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "own GPS fix at the tree, 2026-09-24",
+      "verified_sources": [
+        "On-site visit 2026-09-24: the tree photographed from the pavement, with its name plate on the trunk",
+        "Name plate on the trunk, read from our photograph: センダン (sendan, chinaberry)",
+        "http://burakago.seesaa.net/article/365331833.html (the name Tenjin-baba, and the wide streets called baba)",
+        "https://ja.wikipedia.org/wiki/センダン (where the chinaberry grows wild in Japan)"
+      ],
+      "verify_notes": "Plate read from our photograph 2026-12-17: センダン. Pinnate leaves agree. Published on Hidde's word, 2026-12-17.",
+      "access": "Free, beside the public street",
+      "curation_status": "flagged",
+      "story": "The street under this chinaberry is called Tenjin-baba. Baba was the name in Kagoshima's castle town for the wide streets among the samurai houses, broad enough to ride a horse along.\n\nA small plate on the trunk gives the tree's name in Japanese, sendan. It grows wild near the warm coasts of southern Japan, Kyushu among them, and is often planted along streets.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/kag_018-tenjin-baba-chinaberry.jpg",
+        "license": "Own photograph",
+        "attribution": "Ancient Trees",
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 9,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "green"
+      },
+      "how_to_recognise": "A thick, dark trunk beside the street with a small black plate reading センダン, and a wide crown over the power lines."
     }
   ]
 }

@@ -1006,6 +1006,40 @@
         "taken_month_basis": "the photograph's own date"
       },
       "how_to_recognise": "A mossy zelkova splitting low into many stems behind a clipped hedge, a fern in its fork and a black staff-only sign at the rail."
+    },
+    {
+      "id": "kyo_023",
+      "name": "The Cherry of Tatsumi Daimyojin",
+      "species": "Cherry (Prunus sp.)",
+      "location": {
+        "address": "Tatsumi Daimyojin, Motoyoshicho, Higashiyama-ku, Kyoto",
+        "latitude": 35.0056590478978,
+        "longitude": 135.774462397166,
+        "neighbourhood": "Gion Shirakawa"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "own GPS fix at the tree, 2026-09-10",
+      "verified_sources": [
+        "On-site visit 2026-09-10: the tree photographed beside the shrine's torii",
+        "https://tabi-mag.jp/ky0660/ (Tatsumi Daimyojin by the Tatsumi bridge, its name and its worshippers)",
+        "https://4travel.jp/dm_shisetsu/11291565 (visitors' accounts, with the cherries in bloom at the shrine)"
+      ],
+      "verify_notes": "Cherry from the photograph (bark and leaves); which cherry is not settled. Published on Hidde's word, 2026-12-17.",
+      "access": "Free, beside the public street; a small open shrine",
+      "curation_status": "flagged",
+      "story": "Geiko and maiko, the entertainers of Gion, come to the shrine beside this cherry to ask for skill in music and dance. Tatsumi Daimyojin is tiny, and it takes its name from the old word for southeast, because it lies in that direction from the Imperial Palace.\n\nThe cherry stands in its own stone fence next to the torii, where the Tatsumi bridge crosses the Shirakawa stream.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/kyo_023-tatsumi-daimyojin-cherry.jpg",
+        "license": "Own photograph",
+        "attribution": "Ancient Trees",
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 9,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "green"
+      },
+      "how_to_recognise": "An old cherry with a short, knotted trunk inside a stone fence, right beside the torii of the small shrine."
     }
   ],
   "oldest_tree_id": "kyo_007",
