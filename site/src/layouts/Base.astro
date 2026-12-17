@@ -496,6 +496,11 @@ at.track = function (name, detail) {
     // asking why 74% of "traffic" was NL). One hostname check removes every
     // machine visitor at the root instead of filtering them per tool.
     if (location.hostname !== "ancienttrees.app") { return; }
+    // Our own checks also walk the LIVE site (pagecheck.py --live, hourly,
+    // signedin_walk.py, photocheck.py). The word one of them types, "bernburg",
+    // led the digest's searches on 2026-12-15 and 16. An automated browser is
+    // never a visitor, as in ConsentBar.astro.
+    if (navigator.webdriver) { return; }
     if (localStorage.getItem("at_notrack") === "1") { return; }
     // The same event goes to Google Analytics when the visitor accepted its
     // cookies (ConsentBar.astro defines gtag only then), so GA's reports carry

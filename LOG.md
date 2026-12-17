@@ -1,6 +1,12 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-17 session: our own hourly check no longer counts as a visitor's search
+
+- **"bernburg (6 times)" in the digest was us, not a reader.** Since 2026-12-15 `pagecheck.py --live` types "bernburg" (a town without trees) on the live site every hour; it also types "london" and "australia", so those counts were too high as well. Nobody needs to look for trees in Bernburg because of it.
+- **Fixed at the source**: `at.track` in Base.astro skips automated browsers (`navigator.webdriver`), as the cookie bar already did. qa's `check_the_digest_never_shows_bots()` refuses a push that drops it.
+- Rows already written stay, since they cannot be told apart from a person's "london" or "australia". Expect "bernburg" once more in the next digest; after the deploy it should be gone.
+
 ## 2026-12-17 reader judge: the Dja Dja Wurrung Birthing Tree is live in Talbot
 
 - **New on the map**: talbot/tal_001, the river red gum outside Talbot, Victoria, where Dja Dja Wurrung women gave birth in its hollow. It came from the reader who sent the Daylesford trees. Pin from the photo's GPS (confirmed). Sources: the Victorian Heritage Database (place 70681: National Trust significant tree, girth 12.2 m, about 500 years), NITV and DJAARA 2021 (about 700 years; set alight in August 2021, survived) and the Midlands Historical Society plaque in the reader's photograph ("Aboriginal Maternity Tree"). All three of the reader's photographs are on the page, the whole tree leads. New one-tree place with no place page; its titles are in seven languages.

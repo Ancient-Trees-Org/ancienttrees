@@ -765,6 +765,13 @@ def check_the_digest_never_shows_bots():
             if line.startswith("|") and any(c in low for c in bad_cells):
                 out.append(f"DATA.md newest entry, line {i}: a table shows bots ({line.strip()[:70]!r}). "
                            "People only (Hidde, 2026-10-02).")
+    # At the source: our own checks walk the live site every hour, and what
+    # they typed was counted as a visitor's search ("bernburg", 2026-12-15).
+    base = root / "site" / "src" / "layouts" / "Base.astro"
+    track = re.search(r"at\.track = function.*?\n\};", base.read_text(encoding="utf-8"), re.S)
+    if not track or not re.search(r"^\s*if \(navigator\.webdriver\) \{ return; \}", track.group(0), re.M):
+        out.append("site/src/layouts/Base.astro: at.track no longer skips automated browsers "
+                   "(navigator.webdriver), so our own live checks count as visitors.")
     return out
 
 
