@@ -1,6 +1,14 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-17 session: Hidde's own trees stop standing on Pending
+
+- **Why 25 of his trees said Pending** (Hidde: "mijn account heeft nuop heel veel bomen pending staan"): 21 stood as `lead`, a verdict that decides nothing, and the judge skips our own account, so nobody came back to them. Six were never looked at. Four were closed as duplicates, which no script passed on.
+- **All 25 judged again from the photograph**: 8 held `not_special` (five photographs of four Nara trees retired on 2026-09-08, two at Aoshima, one at Kawaminami); 16 trees (17 sendings) are worth a page and wait for his word, since our own photographs never go live by themselves. Nothing was published.
+- **Two old duplicates were wrong**: b425b49f is an ancient propped trunk before Nigatsu-do, not the young Roben-sugi (nra_010); 34bc1a6d is the camphor on the site of Emperor Meiji's funeral hall, not the ginkgo avenue (tok_009).
+- **Fixed for everybody**: a duplicate names its live tree (`duplicate_of`), and `sightings_link.py` ends its Pending without publishing the second photograph. Tests: test_sightings_link_duplicate.py, preflight `check_a_duplicate_names_its_tree()`.
+- **Still open**: the judge keeps skipping our own account, so a new tree of his waits until a session looks.
+
 ## 2026-12-17 night run (GitHub), eighth attempt: nothing workable, claims clear
 
 - Pulled, no claims standing, 0 READY leads, own research paused, reader backlog empty. health.py's only red is three open APP BUG rows (Dutch species search, Android dead tap, Perth count), all waiting on app builds or the reader's confirmation, not doable from a CI runner. Shipped 0 trees.

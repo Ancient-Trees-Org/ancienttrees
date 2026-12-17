@@ -149,6 +149,7 @@ def main(argv):
                  {"tree_id": tree, "status": "published", "updated_at": now})
         fixed += 1
     print(f"sightings_link: {len(rows)} sighting(s) behind published photographs, {fixed} linked")
+    link_duplicates(dry)
     tick_collected(dry)
     mark_added(dry)
     mark_held(dry)
@@ -206,7 +207,7 @@ def drop_public_copies_of_gone_accounts(dry):
 # The judge looked and it did not go on the map. A rejected lead counts too
 # (2026-12-17: one stood on "Pending" for two months in its owner's trees,
 # because only "held" ended the wait). A duplicate does not: its tree IS on the
-# map, and "Only in your trees" would be untrue.
+# map, and "Only in your trees" would be untrue; link_duplicates() ends its wait.
 LOOKED_AT = ("held", "rejected")
 
 
@@ -223,6 +224,45 @@ def held_to_mark(leads, rows):
             if l.get("status") in LOOKED_AT and l.get("sighting_id")}
     return sorted(r["id"] for r in rows
                   if r.get("id") in held and r.get("status") in ("mine", "sent"))
+
+
+def duplicates_to_link(leads, rows, live):
+    """{sighting id: tree id} for a tree sent twice, or one already on the map
+    (Hidde, 2026-12-17: "mijn account heeft nuop heel veel bomen pending staan").
+    Its lead says `duplicate` and names the live tree in `duplicate_of`
+    ("<city>/<tree id>"). The row then belongs to that tree, so it stops saying
+    Pending, as `declined`: the second photograph is not on the page, and
+    `published` would put it in New from visitors (one of them is a screenshot).
+    `live` is the set of "<city>/<tree id>" on the map."""
+    want = {l.get("sighting_id"): l["duplicate_of"].split("/", 1)[1] for l in leads
+            if l.get("status") == "duplicate" and l.get("duplicate_of") in live}
+    return {r["id"]: want[r["id"]] for r in rows
+            if r.get("id") in want and not r.get("tree_id") and r.get("status") in ("mine", "sent")}
+
+
+def link_duplicates(dry):
+    try:
+        with open(os.path.join(ROOT, "data", "leads", "_sightings.json"), encoding="utf-8") as fh:
+            leads = json.load(fh).get("leads") or []
+    except (OSError, ValueError):
+        return
+    live = set()
+    for path in glob.glob(os.path.join(ROOT, "data", "cities", "*.json")):
+        with open(path, encoding="utf-8") as fh:
+            live.update(os.path.basename(path)[:-5] + "/" + t["id"] for t in json.load(fh).get("trees") or [])
+    ids = sorted({l["sighting_id"] for l in leads if l.get("duplicate_of")
+                  and re.fullmatch(r"[0-9a-fA-F-]{36}", l.get("sighting_id") or "")})
+    rows = []
+    for i in range(0, len(ids), 100):
+        rows += _req("/rest/v1/sightings?select=id,tree_id,status&id=in.(%s)" % ",".join(ids[i:i + 100])) or []
+    todo = duplicates_to_link(leads, rows, live)
+    for sid, tree in sorted(todo.items()):
+        print("  %s: a second sending of %s%s" % (sid[:8], tree, " (dry)" if dry else ""))
+        if not dry:
+            now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.%f+00:00")
+            _req("/rest/v1/sightings?%s" % urllib.parse.urlencode({"id": "eq." + sid}), "PATCH",
+                 {"tree_id": tree, "status": "declined", "updated_at": now})
+    print("sightings_link: %d duplicate(s), %d linked to the tree on the map" % (len(rows), len(todo)))
 
 
 def mark_held(dry):

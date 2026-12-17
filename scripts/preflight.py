@@ -1995,6 +1995,24 @@ def check_a_reader_lead_names_a_closed_reason():
     return out
 
 
+def check_a_duplicate_names_its_tree():
+    """A lead closed as a duplicate names the live tree, `duplicate_of`
+    ("<city>/<tree id>"), or `published_as` as the older ones do. Without it
+    sightings_link.py cannot tell the sender's row, and their tree says Pending
+    for good (Hidde, 2026-12-17, his own account). One sent twice before either
+    went live names the other sending instead: `duplicate_of_sighting`."""
+    with open("data/leads/_sightings.json", encoding="utf-8") as fh:
+        leads = json.load(fh).get("leads", [])
+    live = {os.path.basename(p)[:-5] + "/" + t["id"] for p in glob.glob("data/cities/*.json")
+            for t in json.load(open(p, encoding="utf-8")).get("trees") or []}
+    return ["sighting %s is closed as a duplicate without a live tree: set `duplicate_of` to "
+            "\"<city>/<tree id>\", or `duplicate_of_sighting` when the first one is not live."
+            % (l.get("sighting_id") or "?")[:12]
+            for l in leads if l.get("status") == "duplicate" and not l.get("unlinked")
+            and not l.get("duplicate_of_sighting")
+            and (l.get("duplicate_of") or l.get("published_as")) not in live]
+
+
 NOT_PUBLIC_EVIDENCE_SINCE = "2026-12-07"
 
 
@@ -4382,6 +4400,7 @@ def main():
                 + check_a_new_tree_has_a_photograph()
                 + check_a_reader_lead_names_a_closed_reason()
                 + check_not_public_names_what_shows_it()
+                + check_a_duplicate_names_its_tree()
                 + check_a_published_readers_photo_is_on_the_page()
                 + check_every_further_photo_has_a_verdict()
                 + check_own_supply_is_paused()
