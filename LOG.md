@@ -1,6 +1,11 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-17 night run (GitHub), fourth attempt: nothing shipped
+
+- No claims standing, 0 READY leads. Of the 470 "awaiting a writer" trees only one is genuinely unpublished: wxf_001 (Wexford Main Street pollard lime), a register-only record with a 100 m grid pin, no photo and no recognition line, so it is not findable and was left. Taiwan's lul_001 is already live in lulin. Nothing dispatched; own research stays paused.
+- For Hidde: nothing new.
+
 ## 2026-12-17 night run (GitHub), third attempt: nothing shipped
 
 - Removed conflict markers left in this file by an earlier rebase (both entries kept). No claims standing, 0 READY leads, own research paused, so nothing to write or dispatch. The open Seasons-tile BUG: website half already fixed (15a832818); the phones remain and need a Mac.
