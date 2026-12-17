@@ -484,8 +484,15 @@ public final class Account {
             }
             return
         }
+        mailed = (clean, mailed?.to == clean ? (mailed?.count ?? 0) + 1 : 1)
         state = .codeSent(email: clean)
     }
+
+    /// The address mails went to since the app started, and how many. A second one
+    /// to the same address makes the first one's code worthless, so "Check your
+    /// email" then says which to use (2026-12-17). In memory only.
+    private var mailed: (to: String, count: Int)?
+    public func mailedAgain(_ to: String) -> Bool { mailed.map { $0.to == to && $0.count > 1 } ?? false }
 
     /// "Use a different address" on the check-your-email step (2026-11-16):
     /// back to the address field. Only from that step; nothing is signed out,

@@ -522,13 +522,13 @@ export const SIGNIN_JS = `
     });
 
     // THE CODE FROM THE MAIL (SignInCode.astro, 2026-12-15). The last digit
-    // sends, a wrong code keeps the step and the digits, as in the apps. The
+    // sends; a wrong code keeps the step and empties the field, as in the apps. The
     // session then arrives the way Apple's and a link's do, in the fragment of
     // a reload, so the head catch and the tap they came for run unchanged.
     var cf = el('code-form');
     if (!cf) return;
     var field = el('code'), no = el('code-no'), asking = false;
-    var digits = parseInt(cf.getAttribute('data-digits'), 10) || 8;
+    var digits = parseInt(cf.getAttribute('data-digits'), 10) || 8, last = '';
     function say(text) { no.textContent = text || ''; no.hidden = !text; }
     function tryCode() {
       if (asking) return;
@@ -553,6 +553,9 @@ export const SIGNIN_JS = `
       }).catch(function() {
         asking = false;
         cf.removeAttribute('aria-busy');
+        // Left standing, every digit typed after it sent the same code again (2026-12-17).
+        field.value = last = '';
+        field.focus();
         say(cf.getAttribute('data-wrong'));
         try { at.track('signin-code', 'wrong'); } catch (e) {}
       });
@@ -561,6 +564,8 @@ export const SIGNIN_JS = `
       // Digits only: a code pasted as "1234 5678" signs in.
       var d = field.value.replace(/[^0-9]/g, '').slice(0, digits);
       if (d !== field.value) field.value = d;
+      if (d === last) return; // a digit too many changes nothing
+      last = d;
       say('');
       if (d.length === digits) tryCode();
     });
@@ -571,6 +576,7 @@ export const SIGNIN_JS = `
     var f = document.getElementById(p + '-code');
     if (!f) return;
     f.value = '';
+    f.dispatchEvent(new Event('input'));
     document.getElementById(p + '-code-no').hidden = true;
     f.focus();
   };

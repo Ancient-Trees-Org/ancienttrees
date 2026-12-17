@@ -47,6 +47,8 @@ struct SignInSheet: View {
 
     @State private var address = ""
     @State private var code = ""
+    /// The field just dropped a digit too many and stands as it was.
+    @State private var putBack = false
     @State private var rawNonce = ""
     @State private var merged: Int?
     /// For the sign-in events (2026-12-03): where the sheet was asked from,
@@ -578,7 +580,9 @@ struct SignInSheet: View {
                 // THE WHOLE ADDRESS (2026-11-16, CONVENTIONS.md "A mistyped
                 // email address"): a typo before the @ no list can catch, but
                 // the person can, if the step names where the mail went.
-                Text("We sent a sign-in code to \(Text(to).bold()).")
+                (account.mailedAgain(to)
+                    ? Text("We sent a new code to \(Text(to).bold()). Use the one in the newest email.")
+                    : Text("We sent a sign-in code to \(Text(to).bold())."))
                     .font(.subheadline).foregroundStyle(Brand.inkSoft)
                     .multilineTextAlignment(.center)
                     .fixedSize(horizontal: false, vertical: true)
@@ -602,11 +606,17 @@ struct SignInSheet: View {
                 .padding(.vertical, 14)
                 .background(Brand.surfaceMuted, in: .capsule)
                 .accessibilityIdentifier("signin-code-field")
-                .onChange(of: code) { _, new in
+                .onChange(of: code) { old, new in
                     // Digits only and no ninth: a code pasted as "1234 5678" or
                     // with a stray space signs in. The eighth digit sends.
                     let digits = String(new.filter(\.isNumber).prefix(Account.codeLength))
-                    if digits != new { code = digits; return }
+                    if digits != new {
+                        // A ninth digit put back is the same code: it sends nothing.
+                        putBack = digits == old
+                        code = digits
+                        return
+                    }
+                    if putBack { putBack = false; return }
                     if digits.count == Account.codeLength { tryCode(to) }
                 }
             // Under the field it is about, so the number pad never covers it.
@@ -669,8 +679,13 @@ struct SignInSheet: View {
     private func tryCode(_ to: String) {
         guard account.state != .working else { return }
         step("code_tried")
+        let tried = code
         Task {
-            await account.verify(code: code, email: to)
+            await account.verify(code: tried, email: to)
+            // A REFUSED CODE LEAVES THE FIELD EMPTY (2026-12-17, PostHog, Android: it
+            // stayed, so every digit typed after it sent the same wrong code again,
+            // nine times in twenty seconds). A short one stays, to be finished.
+            if account.problemKind == "code_wrong", code == tried { code = "" }
             await finishIfSignedIn()
         }
     }

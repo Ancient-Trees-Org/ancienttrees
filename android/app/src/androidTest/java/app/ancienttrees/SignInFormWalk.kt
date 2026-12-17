@@ -64,6 +64,18 @@ class SignInFormWalk {
         assertTrue("the send never asked /auth/v1/otp", synchronized(asked) { asked.isNotEmpty() })
     }
 
+    private fun codeInField(): String = rule.onNodeWithTag("signin-code-field").fetchSemanticsNode()
+        .config[androidx.compose.ui.semantics.SemanticsProperties.EditableText].text
+
+    /** A frame for the eyes, where android_walk.py pulls them from. */
+    private fun shot(name: String) {
+        Thread.sleep(800)
+        val ui = androidx.test.platform.app.InstrumentationRegistry.getInstrumentation().uiAutomation
+        for (cmd in listOf("mkdir -p /data/local/tmp/walk", "screencap -p /data/local/tmp/walk/$name.png")) {
+            android.os.ParcelFileDescriptor.AutoCloseInputStream(ui.executeShellCommand(cmd)).use { it.readBytes() }
+        }
+    }
+
     /** What was asked and what stands on the screen, for a step that never came (GitHub, 2026-12-16). */
     private fun standing(): String {
         val words = rule.onAllNodes(androidx.compose.ui.test.SemanticsMatcher("any") { true }, useUnmergedTree = true).fetchSemanticsNodes().mapNotNull { n ->
@@ -108,11 +120,22 @@ class SignInFormWalk {
         rule.waitUntilAtLeastOneExists(hasTestTag("signin-code-field"), slow)
         rule.onNodeWithTag("signin-code-field").performTextInput("11111111")
         rule.waitUntil(slow) { synchronized(asked) { asked.isNotEmpty() } }
+        // A REFUSED CODE LEAVES THE FIELD EMPTY (2026-12-17, PostHog: it stayed, and every
+        // digit typed after it sent the same wrong code again, nine times on one phone).
+        rule.waitUntil(slow) { codeInField().isEmpty() }
+        rule.onNodeWithTag("signin-code-field").performTextInput("2222222")
         rule.waitForIdle()
-        rule.onNodeWithTag("signin-code-field").assertExists()
+        assertTrue("seven digits after a wrong code sent it again", synchronized(asked) { asked.size == 1 })
+        rule.onNodeWithTag("signin-code-field").performTextClearance()
+
+        // A second mail says which code to use.
+        rule.onNode(androidx.compose.ui.test.hasText("Send another", substring = true)).performScrollTo().performClick()
+        rule.waitUntilAtLeastOneExists(androidx.compose.ui.test.hasText("newest email", substring = true), slow)
+        rule.waitUntilAtLeastOneExists(hasTestTag("signin-code-field"), slow)
+        rule.waitForIdle()
+        shot("code-second-mail")
 
         right = true
-        rule.onNodeWithTag("signin-code-field").performTextClearance()
         rule.onNodeWithTag("signin-code-field").performTextInput("12345678")
         rule.waitUntil(slow) { rule.onAllNodes(hasTestTag("signin-sheet")).fetchSemanticsNodes().isEmpty() }
         assertTrue("the code never reached /auth/v1/verify twice", synchronized(asked) { asked.size >= 2 })

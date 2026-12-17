@@ -25948,6 +25948,52 @@
         }
       }
     },
+    "We sent a new code to %@. Use the one in the newest email.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wir haben einen neuen Code an %@ geschickt. Nimm den aus der neuesten E-Mail."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hemos enviado un código nuevo a %@. Usa el del correo más reciente."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nous avons envoyé un nouveau code à %@. Utilisez celui du dernier e-mail."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abbiamo inviato un nuovo codice a %@. Usa quello dell'email più recente."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@に新しいコードを送りました。最新のメールのコードを使ってください。"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "We hebben een nieuwe code gestuurd naar %@. Gebruik de code uit de nieuwste mail."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enviámos um novo código para %@. Usa o do email mais recente."
+          }
+        }
+      }
+    },
     "We sent a sign-in code to %@.": {
       "localizations": {
         "de": {
