@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-17 night run (fifth attempt): same read, nothing to ship
+
+- Pulled, no claims, 0 READY leads, enrichment empty, own research paused. `passcheck.py --pending` shows only stale files or duplicate and id-clash flags (alpujarras, bristol, cardiff, coimbra, cordoba, croatia). I left them alone (hard rule 3). Nothing changed in the product.
+
 ## 2026-12-17 night run (later attempt): same read, nothing to ship
 
 - Pulled, no claims, 0 READY leads, enrichment empty, own research paused; passcheck --pending shows only stale files or duplicate/id-clash flags. Smoke still unrerunnable here (403); its only red was the single 23:09 run, with 11 earlier scheduled runs green.
