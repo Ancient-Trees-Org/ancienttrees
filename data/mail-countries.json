@@ -1,5 +1,5 @@
 {
-"_note": "Country names per ISO code in the eight languages, from Chrome's Intl.DisplayNames (CLDR), 2026-12-17; English as data/cities writes it. Read by scripts/weekly_mail.py.",
+"_note": "Country names per ISO code in the eight languages, from Chrome's Intl.DisplayNames (CLDR), 2026-12-17; English as data/cities writes it. Read by scripts/weekly_mail.py. \"in\" is how each language says 'in <country>' in a heading, written by hand for the countries people are in; a country without one reads 'your country'.",
 "names": {
 "AC": {
 "en": "Ascension Island",
@@ -2570,6 +2570,308 @@
 "it": "Zimbabwe",
 "pt": "Zimbábue",
 "ja": "ジンバブエ"
+}
+},
+"in": {
+"US": {
+"en": "in the United States",
+"nl": "in de Verenigde Staten",
+"de": "in den USA",
+"fr": "aux États-Unis",
+"es": "en Estados Unidos",
+"it": "negli Stati Uniti",
+"pt": "nos Estados Unidos",
+"ja": "アメリカ合衆国の"
+},
+"GB": {
+"en": "in the United Kingdom",
+"nl": "in het Verenigd Koninkrijk",
+"de": "im Vereinigten Königreich",
+"fr": "au Royaume-Uni",
+"es": "en el Reino Unido",
+"it": "nel Regno Unito",
+"pt": "no Reino Unido",
+"ja": "イギリスの"
+},
+"IE": {
+"en": "in Ireland",
+"nl": "in Ierland",
+"de": "in Irland",
+"fr": "en Irlande",
+"es": "en Irlanda",
+"it": "in Irlanda",
+"pt": "na Irlanda",
+"ja": "アイルランドの"
+},
+"JP": {
+"en": "in Japan",
+"nl": "in Japan",
+"de": "in Japan",
+"fr": "au Japon",
+"es": "en Japón",
+"it": "in Giappone",
+"pt": "no Japão",
+"ja": "日本の"
+},
+"FR": {
+"en": "in France",
+"nl": "in Frankrijk",
+"de": "in Frankreich",
+"fr": "en France",
+"es": "en Francia",
+"it": "in Francia",
+"pt": "em França",
+"ja": "フランスの"
+},
+"ES": {
+"en": "in Spain",
+"nl": "in Spanje",
+"de": "in Spanien",
+"fr": "en Espagne",
+"es": "en España",
+"it": "in Spagna",
+"pt": "em Espanha",
+"ja": "スペインの"
+},
+"PT": {
+"en": "in Portugal",
+"nl": "in Portugal",
+"de": "in Portugal",
+"fr": "au Portugal",
+"es": "en Portugal",
+"it": "in Portogallo",
+"pt": "em Portugal",
+"ja": "ポルトガルの"
+},
+"IT": {
+"en": "in Italy",
+"nl": "in Italië",
+"de": "in Italien",
+"fr": "en Italie",
+"es": "en Italia",
+"it": "in Italia",
+"pt": "em Itália",
+"ja": "イタリアの"
+},
+"DE": {
+"en": "in Germany",
+"nl": "in Duitsland",
+"de": "in Deutschland",
+"fr": "en Allemagne",
+"es": "en Alemania",
+"it": "in Germania",
+"pt": "na Alemanha",
+"ja": "ドイツの"
+},
+"NL": {
+"en": "in the Netherlands",
+"nl": "in Nederland",
+"de": "in den Niederlanden",
+"fr": "aux Pays-Bas",
+"es": "en los Países Bajos",
+"it": "nei Paesi Bassi",
+"pt": "nos Países Baixos",
+"ja": "オランダの"
+},
+"BE": {
+"en": "in Belgium",
+"nl": "in België",
+"de": "in Belgien",
+"fr": "en Belgique",
+"es": "en Bélgica",
+"it": "in Belgio",
+"pt": "na Bélgica",
+"ja": "ベルギーの"
+},
+"LU": {
+"en": "in Luxembourg",
+"nl": "in Luxemburg",
+"de": "in Luxemburg",
+"fr": "au Luxembourg",
+"es": "en Luxemburgo",
+"it": "in Lussemburgo",
+"pt": "no Luxemburgo",
+"ja": "ルクセンブルクの"
+},
+"AT": {
+"en": "in Austria",
+"nl": "in Oostenrijk",
+"de": "in Österreich",
+"fr": "en Autriche",
+"es": "en Austria",
+"it": "in Austria",
+"pt": "na Áustria",
+"ja": "オーストリアの"
+},
+"CH": {
+"en": "in Switzerland",
+"nl": "in Zwitserland",
+"de": "in der Schweiz",
+"fr": "en Suisse",
+"es": "en Suiza",
+"it": "in Svizzera",
+"pt": "na Suíça",
+"ja": "スイスの"
+},
+"DK": {
+"en": "in Denmark",
+"nl": "in Denemarken",
+"de": "in Dänemark",
+"fr": "au Danemark",
+"es": "en Dinamarca",
+"it": "in Danimarca",
+"pt": "na Dinamarca",
+"ja": "デンマークの"
+},
+"NO": {
+"en": "in Norway",
+"nl": "in Noorwegen",
+"de": "in Norwegen",
+"fr": "en Norvège",
+"es": "en Noruega",
+"it": "in Norvegia",
+"pt": "na Noruega",
+"ja": "ノルウェーの"
+},
+"SE": {
+"en": "in Sweden",
+"nl": "in Zweden",
+"de": "in Schweden",
+"fr": "en Suède",
+"es": "en Suecia",
+"it": "in Svezia",
+"pt": "na Suécia",
+"ja": "スウェーデンの"
+},
+"AU": {
+"en": "in Australia",
+"nl": "in Australië",
+"de": "in Australien",
+"fr": "en Australie",
+"es": "en Australia",
+"it": "in Australia",
+"pt": "na Austrália",
+"ja": "オーストラリアの"
+},
+"CA": {
+"en": "in Canada",
+"nl": "in Canada",
+"de": "in Kanada",
+"fr": "au Canada",
+"es": "en Canadá",
+"it": "in Canada",
+"pt": "no Canadá",
+"ja": "カナダの"
+},
+"NZ": {
+"en": "in New Zealand",
+"nl": "in Nieuw-Zeeland",
+"de": "in Neuseeland",
+"fr": "en Nouvelle-Zélande",
+"es": "en Nueva Zelanda",
+"it": "in Nuova Zelanda",
+"pt": "na Nova Zelândia",
+"ja": "ニュージーランドの"
+},
+"FI": {
+"en": "in Finland",
+"nl": "in Finland",
+"de": "in Finnland",
+"fr": "en Finlande",
+"es": "en Finlandia",
+"it": "in Finlandia",
+"pt": "na Finlândia",
+"ja": "フィンランドの"
+},
+"PL": {
+"en": "in Poland",
+"nl": "in Polen",
+"de": "in Polen",
+"fr": "en Pologne",
+"es": "en Polonia",
+"it": "in Polonia",
+"pt": "na Polónia",
+"ja": "ポーランドの"
+},
+"CZ": {
+"en": "in the Czech Republic",
+"nl": "in Tsjechië",
+"de": "in Tschechien",
+"fr": "en Tchéquie",
+"es": "en Chequia",
+"it": "in Cechia",
+"pt": "na Chéquia",
+"ja": "チェコの"
+},
+"GR": {
+"en": "in Greece",
+"nl": "in Griekenland",
+"de": "in Griechenland",
+"fr": "en Grèce",
+"es": "en Grecia",
+"it": "in Grecia",
+"pt": "na Grécia",
+"ja": "ギリシャの"
+},
+"TR": {
+"en": "in Turkey",
+"nl": "in Turkije",
+"de": "in der Türkei",
+"fr": "en Turquie",
+"es": "en Turquía",
+"it": "in Turchia",
+"pt": "na Turquia",
+"ja": "トルコの"
+},
+"HR": {
+"en": "in Croatia",
+"nl": "in Kroatië",
+"de": "in Kroatien",
+"fr": "en Croatie",
+"es": "en Croacia",
+"it": "in Croazia",
+"pt": "na Croácia",
+"ja": "クロアチアの"
+},
+"IN": {
+"en": "in India",
+"nl": "in India",
+"de": "in Indien",
+"fr": "en Inde",
+"es": "en la India",
+"it": "in India",
+"pt": "na Índia",
+"ja": "インドの"
+},
+"BR": {
+"en": "in Brazil",
+"nl": "in Brazilië",
+"de": "in Brasilien",
+"fr": "au Brésil",
+"es": "en Brasil",
+"it": "in Brasile",
+"pt": "no Brasil",
+"ja": "ブラジルの"
+},
+"MX": {
+"en": "in Mexico",
+"nl": "in Mexico",
+"de": "in Mexiko",
+"fr": "au Mexique",
+"es": "en México",
+"it": "in Messico",
+"pt": "no México",
+"ja": "メキシコの"
+},
+"ZA": {
+"en": "in South Africa",
+"nl": "in Zuid-Afrika",
+"de": "in Südafrika",
+"fr": "en Afrique du Sud",
+"es": "en Sudáfrica",
+"it": "in Sudafrica",
+"pt": "na África do Sul",
+"ja": "南アフリカの"
 }
 }
 }

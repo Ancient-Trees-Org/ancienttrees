@@ -96,7 +96,9 @@ ok("country when nothing is near", w.second_block(far, [(0, 0)], "GB", names)[0]
 ok("nothing known, no block", w.second_block(far, [], None, names) is None)
 
 # the mail, in every language
-D = dict(count=12, best=best, fit=fit, images={}, names=names, titles={})
+INN = w.load(str(ROOT / "data" / "mail-countries.json"), {})["in"]
+ok("every country is said in all eight", all(set(v) == set(w.LANGS) for v in INN.values()))
+D = dict(count=12, best=best, fit=fit, images={}, names=names, titles={}, **{"in": INN})
 for lang in w.LANGS:
     off = w.off_link("tok", lang)
     s, doc, text = w.render(D, dict(lang=lang, iso="GB", block=("country", fit[:2]), plus=True, off=off))
@@ -109,6 +111,10 @@ s, doc, text = w.render(D, dict(lang="en", iso="GB", block=None, plus=False, off
 ok("no block, no Plus when not for them", "New in" not in doc and "Plus" not in doc)
 s, doc, _ = w.render(D, dict(lang="en", iso="GB", block=("country", fit[:2]), plus=False, off="x"))
 ok("the United Kingdom", "New in the United Kingdom" in doc)
+_, doc, _ = w.render(D, dict(lang="nl", iso="NL", block=("country", fit[:2]), plus=False, off="x"))
+ok("Nieuw in Nederland", "Nieuw in Nederland<" in doc)
+_, doc, _ = w.render(D, dict(lang="nl", iso="KE", block=("country", fit[:2]), plus=False, off="x"))
+ok("a country without its words reads your country", "Nieuw in jouw land<" in doc)
 ok("a private person is a visitor and has no link", "A visitor" in doc and "u=u0" not in doc and "u=u2" not in doc)
 ok("same words for every language", all(set(w.T[l]) == set(w.T["en"]) for l in w.LANGS))
 m = w.message("a@b.c", "S", "<p>x</p>", "x", "https://x/off")

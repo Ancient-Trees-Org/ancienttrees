@@ -76,64 +76,62 @@ LANG_MARKS = (("de", "baum-mail"), ("nl", "boommail"), ("fr", "hebdomadaire"),
 
 T = {
     "en": dict(h="{n} new trees this week", sub="Added by people around the world.<br>Here are our six favourites.",
-               all="See all new trees", country="New in {c}", near="New near you",
+               all="See all new trees", named="New {c}", country="New in your country", near="New near you",
                wrong="Not your country? <a>Change it</a>", nearsub="Close to trees you saved, visited or added",
                plus="Help us decide what to build next", plusp="We're working on Ancient Trees Plus. What would you like it to do that it doesn't do yet?",
                tell="Tell us", why="You get this because you asked for our weekly tree mail.", off="Unsubscribe",
                settings="Email settings", privacy="Privacy", nl="the Netherlands", visitor="A visitor", like="Give a heart",
                pre="{a}, {b} and more"),
     "de": dict(h="{n} neue Bäume diese Woche", sub="Hinzugefügt von Menschen aus aller Welt.<br>Das sind unsere sechs Favoriten.",
-               all="Alle neuen Bäume ansehen", country="Neu in deinem Land", near="Neu in deiner Nähe",
-               wrong="{c}. Nicht dein Land? <a>Ändern</a>", nearsub="Nah an Bäumen, die du gespeichert, besucht oder hinzugefügt hast",
+               all="Alle neuen Bäume ansehen", named="Neu {c}", country="Neu in deinem Land", near="Neu in deiner Nähe",
+               wrong="Nicht dein Land? <a>Ändern</a>", nearsub="Nah an Bäumen, die du gespeichert, besucht oder hinzugefügt hast",
                plus="Hilf uns zu entscheiden, was wir als Nächstes bauen", plusp="Wir arbeiten an Ancient Trees Plus. Was soll es können, was es noch nicht kann?",
                tell="Sag es uns", why="Du bekommst diese Mail, weil du unsere wöchentliche Baum-Mail wolltest.", off="Abmelden",
                settings="E-Mail-Einstellungen", privacy="Datenschutz", nl="Niederlande", visitor="Ein Besucher", like="Ein Herz geben",
                pre="{a}, {b} und mehr"),
     "nl": dict(h="{n} nieuwe bomen deze week", sub="Toegevoegd door mensen over de hele wereld.<br>Dit zijn onze zes favorieten.",
-               all="Bekijk alle nieuwe bomen", country="Nieuw in jouw land", near="Nieuw bij jou in de buurt",
-               wrong="{c}. Niet jouw land? <a>Wijzig het</a>", nearsub="Dicht bij bomen die je hebt bewaard, bezocht of toegevoegd",
+               all="Bekijk alle nieuwe bomen", named="Nieuw {c}", country="Nieuw in jouw land", near="Nieuw bij jou in de buurt",
+               wrong="Niet jouw land? <a>Wijzig het</a>", nearsub="Dicht bij bomen die je hebt bewaard, bezocht of toegevoegd",
                plus="Help ons kiezen wat we hierna bouwen", plusp="We werken aan Ancient Trees Plus. Wat zou je willen dat het kan, wat het nu nog niet kan?",
                tell="Vertel het ons", why="Je krijgt deze mail omdat je om onze wekelijkse boommail vroeg.", off="Afmelden",
                settings="E-mailinstellingen", privacy="Privacy", nl="Nederland", visitor="Een bezoeker", like="Geef een hartje",
                pre="{a}, {b} en meer"),
     "fr": dict(h="{n} nouveaux arbres cette semaine", sub="Ajoutés par des gens du monde entier.<br>Voici nos six préférés.",
-               all="Voir tous les nouveaux arbres", country="Nouveau dans votre pays", near="Nouveau près de chez vous",
-               wrong="{c}. Ce n'est pas votre pays ? <a>Le changer</a>", nearsub="Près d'arbres que vous avez enregistrés, visités ou ajoutés",
+               all="Voir tous les nouveaux arbres", named="Nouveau {c}", country="Nouveau dans votre pays", near="Nouveau près de chez vous",
+               wrong="Ce n'est pas votre pays ? <a>Le changer</a>", nearsub="Près d'arbres que vous avez enregistrés, visités ou ajoutés",
                plus="Aidez-nous à choisir la suite", plusp="Nous préparons Ancient Trees Plus. Que voudriez-vous qu'il fasse et qu'il ne fait pas encore ?",
                tell="Dites-nous", why="Vous recevez cet e-mail parce que vous avez demandé notre e-mail hebdomadaire sur les arbres.", off="Se désabonner",
                settings="Réglages des e-mails", privacy="Confidentialité", nl="Pays-Bas", visitor="Un visiteur", like="Donner un cœur",
                pre="{a}, {b} et d'autres"),
     "es": dict(h="{n} árboles nuevos esta semana", sub="Añadidos por gente de todo el mundo.<br>Estos son nuestros seis favoritos.",
-               all="Ver todos los árboles nuevos", country="Nuevo en tu país", near="Nuevo cerca de ti",
-               wrong="{c}. ¿No es tu país? <a>Cámbialo</a>", nearsub="Cerca de árboles que guardaste, visitaste o añadiste",
+               all="Ver todos los árboles nuevos", named="Nuevo {c}", country="Nuevo en tu país", near="Nuevo cerca de ti",
+               wrong="¿No es tu país? <a>Cámbialo</a>", nearsub="Cerca de árboles que guardaste, visitaste o añadiste",
                plus="Ayúdanos a decidir qué hacer ahora", plusp="Estamos preparando Ancient Trees Plus. ¿Qué te gustaría que hiciera que todavía no hace?",
                tell="Cuéntanos", why="Recibes este correo porque pediste nuestro correo semanal de árboles.", off="Darse de baja",
                settings="Ajustes de correo", privacy="Privacidad", nl="Países Bajos", visitor="Un visitante", like="Dar un corazón",
                pre="{a}, {b} y más"),
     "it": dict(h="{n} nuovi alberi questa settimana", sub="Aggiunti da persone di tutto il mondo.<br>Ecco i nostri sei preferiti.",
-               all="Vedi tutti i nuovi alberi", country="Novità nel tuo paese", near="Novità vicino a te",
-               wrong="{c}. Non è il tuo paese? <a>Cambialo</a>", nearsub="Vicino ad alberi che hai salvato, visitato o aggiunto",
+               all="Vedi tutti i nuovi alberi", named="Novità {c}", country="Novità nel tuo paese", near="Novità vicino a te",
+               wrong="Non è il tuo paese? <a>Cambialo</a>", nearsub="Vicino ad alberi che hai salvato, visitato o aggiunto",
                plus="Aiutaci a decidere cosa fare dopo", plusp="Stiamo preparando Ancient Trees Plus. Cosa vorresti che facesse che ancora non fa?",
                tell="Diccelo", why="Ricevi questa mail perché hai chiesto la nostra mail settimanale sugli alberi.", off="Annulla l'iscrizione",
                settings="Impostazioni email", privacy="Privacy", nl="Paesi Bassi", visitor="Un visitatore", like="Dai un cuore",
                pre="{a}, {b} e altri"),
     "pt": dict(h="{n} árvores novas esta semana", sub="Adicionadas por pessoas de todo o mundo.<br>Estas são as nossas seis favoritas.",
-               all="Ver todas as árvores novas", country="Novidades no teu país", near="Novidades perto de ti",
-               wrong="{c}. Não é o teu país? <a>Altera-o</a>", nearsub="Perto de árvores que guardaste, visitaste ou adicionaste",
+               all="Ver todas as árvores novas", named="Novidades {c}", country="Novidades no teu país", near="Novidades perto de ti",
+               wrong="Não é o teu país? <a>Altera-o</a>", nearsub="Perto de árvores que guardaste, visitaste ou adicionaste",
                plus="Ajuda-nos a decidir o que fazer a seguir", plusp="Estamos a preparar o Ancient Trees Plus. O que gostavas que fizesse e ainda não faz?",
                tell="Diz-nos", why="Recebes este email porque pediste o nosso email semanal de árvores.", off="Cancelar a subscrição",
                settings="Definições de email", privacy="Privacidade", nl="Países Baixos", visitor="Um visitante", like="Dar um coração",
                pre="{a}, {b} e mais"),
     "ja": dict(h="今週の新しい木：{n}本", sub="世界中の人が追加しました。<br>私たちのお気に入りの6本です。",
-               all="新しい木をすべて見る", country="あなたの国の新しい木", near="お近くの新しい木",
-               wrong="{c}。国が違いますか？<a>変更する</a>", nearsub="保存、訪問、追加した木の近く",
+               all="新しい木をすべて見る", named="{c}新しい木", country="あなたの国の新しい木", near="お近くの新しい木",
+               wrong="国が違いますか？<a>変更する</a>", nearsub="保存、訪問、追加した木の近く",
                plus="次に何を作るか、ご意見をください", plusp="Ancient Trees Plusを準備中です。今はまだできないことで、できるようになってほしいことは何ですか？",
                tell="意見を送る", why="毎週の木のメールをご希望いただいたため、お送りしています。", off="配信停止",
                settings="メール設定", privacy="プライバシー", nl="オランダ", visitor="訪問者", like="ハートを送る",
                pre="{a}、{b}ほか"),
 }
-# English countries that take "the" in a sentence.
-THE = {"US", "GB", "NL", "PH", "CZ", "DO", "CD", "BS", "MV", "AE", "IM"}
 
 
 # ---- when ---------------------------------------------------------------------
@@ -375,11 +373,9 @@ def render(D, person):
     text += plain(D["best"]) + ["", f"{L['all']}: {SITE}{page('/feed', lang)}"]
     if person.get("block"):
         kind, ts = person["block"]
-        c = (names.get(person.get("iso") or "") or {}).get(lang, "")
-        if lang == "en" and person.get("iso") in THE:
-            c = "the " + c
-        head = L["near"] if kind == "near" else L["country"].format(c=c)
-        line = L["nearsub"] if kind == "near" else L["wrong"].format(c=c).replace("<a>", f'<a href="{e(settings)}" style="color:{MOSS}">')
+        c = (D["in"].get(person.get("iso") or "") or {}).get(lang)
+        head = L["near"] if kind == "near" else L["named"].format(c=c) if c else L["country"]
+        line = L["nearsub"] if kind == "near" else L["wrong"].replace("<a>", f'<a href="{e(settings)}" style="color:{MOSS}">')
         out += [rule % 40, f"<h2 {h2}>{e(head)}</h2>", f'<p style="margin:6px 0 24px;{sub % (14, 20)}">{line}</p>',
                 grid(ts, lang, D, city_only=kind == "country")]
         text += ["", head] + plain(ts)
@@ -508,8 +504,9 @@ def sheets(trees):
 def issue(key, upload, day, until=None):
     trees = read_week(key, until)
     best, fit, focus = choose(trees, load(os.path.join(OUT, "pick.json"), {}))
+    countries = load(os.path.join(ROOT, "data", "mail-countries.json"), {})
     return dict(day=day, count=len(trees), best=best, fit=fit, focus=focus, images={},
-                names=load(os.path.join(ROOT, "data", "mail-countries.json"), {}).get("names") or {},
+                names=countries.get("names") or {}, **{"in": countries.get("in") or {}},
                 titles=load(os.path.join(ROOT, "data", "tree-titles.json"), {}), upload=upload, key=key)
 
 
