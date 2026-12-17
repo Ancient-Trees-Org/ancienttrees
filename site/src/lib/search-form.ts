@@ -388,7 +388,7 @@ export function searchWidgetJs(lang = "en"): string {
       var s = (IDX.r || []).filter(function(x) { return x.state === p.name; })[0];
       return s ? {kind: 'state', it: s} : null;
     }
-    if (p.kind !== 't') return null;
+    if (p.kind !== 't' && p.kind !== 'n') return null;
     var c = IDX.c.filter(function(x) {
       return x.p && x.country === p.country && km(x.p[0], x.p[1], p.lat, p.lng) < 60 &&
         (norm(x.city) === w || (x.a || []).some(function(n) { return norm(n) === w; }));

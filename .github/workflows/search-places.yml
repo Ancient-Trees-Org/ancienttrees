@@ -28,9 +28,12 @@ jobs:
             supabase
             data/country-names.json
           sparse-checkout-cone-mode: false
+      - uses: actions/cache@v4
+        with: { path: out/geonames/all, key: geonames-all-2026-12 }
       - name: The GeoNames files
         run: |
-          mkdir -p out/geonames/postal
+          mkdir -p out/geonames/postal out/geonames/all
+          [ -s out/geonames/all/allCountries.zip ] || curl -fsS -m 900 --retry 3 -o out/geonames/all/allCountries.zip https://download.geonames.org/export/dump/allCountries.zip
           for f in cities500.zip admin1CodesASCII.txt admin2Codes.txt countryInfo.txt; do
             curl -fsS -m 300 --retry 3 -o out/geonames/$f https://download.geonames.org/export/dump/$f
           done

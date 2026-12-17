@@ -23,11 +23,12 @@
 create extension if not exists pg_trgm with schema extensions;
 create extension if not exists fuzzystrmatch with schema extensions;
 
--- kind: t town, r state or province, c county, k country, z postcode.
+-- kind: t town, r state or province, c county, k country, n island, park or
+-- known region (Skye, Yosemite, the Cotswolds), z postcode.
 -- code: where it lies, as GeoNames writes it (GB, GB.ENG, GB.ENG.N5).
 create table if not exists public.places (
   id int primary key,
-  kind text not null check (kind in ('t', 'r', 'c', 'k', 'z')),
+  kind text not null check (kind in ('t', 'r', 'c', 'k', 'n', 'z')),
   name text not null,
   region text not null default '',
   country text not null,
@@ -178,6 +179,12 @@ begin
     end loop;
   end if;
 
+  -- "the blue mountains": the same without its article (The Hague answered above).
+  if ids is null and k ~ '^the .{4}' then
+    return query select * from search_places(substr(k, 5), n, near);
+    return;
+  end if;
+
   if ids is null then
     select array_agg(s.place) into ids from (
       select x.place from place_keys x join places p on p.id = x.place
@@ -196,7 +203,7 @@ begin
   if ids is null and length(k) >= 5 then
     select array_agg(s.place) into ids from (
       select x.place, levenshtein(x.key, k) as d, p.pop from place_keys x join places p on p.id = x.place
-      where x.key % k and x.kind in ('t', 'r', 'k') and abs(length(x.key) - length(k)) <= 2
+      where x.key % k and x.kind in ('t', 'r', 'k', 'n') and abs(length(x.key) - length(k)) <= 2
         and levenshtein(x.key, k) <= case when length(k) < 7 then 1 else 2 end
         and (p.pop >= 5000 or levenshtein(x.key, k) = 1)
       order by d, p.pop desc limit 12) s;

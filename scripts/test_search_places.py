@@ -25,7 +25,8 @@ westwood, california|woodbridge suffolk|viginia|aberaeron|hampshire|sussex|wilts
 hackney|putney|twickenham|hexham|totnes|sidmouth|portree|llangollen|mertola|morbihan|tunbridge wells|windemere|marooc
 madriod|enfielsd|jamiaca|naaldwijjk|new zealanda|british colombia|capetown|storrington|the new forest|peak district
 koebenhavn|københavn|αιγινα|東京|london canada|berce 72500|posen mi 49776|10115|2000|ginkgo amsterdam|oak|zzzzqq|%|a_b
-houston te|sydney aus|frankfurt am main|san|saint|new|la""".replace("\n", "|").split("|")
+houston te|sydney aus|frankfurt am main|san|saint|new|la|sardegna|isle of wigh|isle of mull|long island|black forest|lake district|yellowstone
+kyushu|corfu|maui|la palma|ardennes|new forest|snowdonia|the blue mountains|orkney|channel islands|zakynthos|ameland|the hague""".replace("\n", "|").split("|")
 # Asked for with a region: the answer may never lie outside it.
 INSIDE = [("ipswich australia", "Australia"), ("kent uk", "United Kingdom"), ("boston uk", "United Kingdom"),
           ("falmouth ma", "United States"), ("london canada", "Canada"), ("somerset england", "United Kingdom"),
