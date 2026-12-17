@@ -1220,7 +1220,10 @@
    ],
    "updated_at": "2026-12-17T02:15:27.801287+00:00",
    "flagged": "2026-12-17T02:21:17",
-   "status": "open"
+   "status": "closed",
+   "outcome": "holds",
+   "what": "no doubt in it: the note retells the 1985 removal and 1987 replanting from the Ancient Tree Inventory record, already on the page; the tree stands",
+   "closed": "2026-12-17"
   }
  }
 }

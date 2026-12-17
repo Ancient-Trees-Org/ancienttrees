@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-17 reader judge: one note check closed, nothing else waiting
+
+- Note check on The Colchester Castle Sycamore (cls_003), flagged `dead`: the note's writer is the reader who added the tree, and it retells the 1985 removal and 1987 replanting from the Ancient Tree Inventory record, which the story already says. No doubt in it; closed `holds`, the tree stands.
+- Nothing else open: no copyright notices, sightings, reports, reader edits, tips or feedback. `reader_backlog.py --unjudged` was empty at start and end. The 33 leads in _sightings.json at `lead` with no hold are all our own account's photographs (`mine`), never auto-published.
+
 ## 2026-12-17 night run, fourth attempt: nothing to ship
 
 - Same state as the third attempt: no claims, READY 0, own research paused, Taiwan and Wexford hold 1 unpublished tree each (under six), recognise --stuck empty, reader backlog clear. Smoke fix c783c1e7c still unconfirmed (workflow dispatch 403 from CI). Nothing changed in the product.
