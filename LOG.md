@@ -137,6 +137,7 @@
 ## 2026-12-17 session: the weekly mail box stands under Google, Apple and email
 
 - **What changed in the product**: "Get our weekly tree mail and product updates" now stands, unticked, under all three ways to sign in, on the website, iPhone and Android (Hidde: "bouw het vakje"). It sat on the email step alone, so 530 of 928 new accounts since 12-12 never saw it. The website has it with the next deploy; the phones with the next build after iPhone 52 and Android 16.
+- Fixed the same day, before any build: the box on the iPhone was 39 points high, under Apple's 44 (found by appfit on GitHub). appfit also no longer reads the end of the wrapped Privacy link as a margin.
 - A tick is held until the session is there and recorded then (`set_mail_consent`), with the words and the place. A tick taken off again is not a yes. On Android a sign-in that closes the app in between loses the tick, since nothing is kept on the phone.
 - **Measured before**: 72 people have the weekly mail on (ours left out), 60 through Android sign-in, 3 iPhone, the rest Settings. 334 of 398 new email accounts left the box empty. No mail has been sent.
 - **Watch after the next builds**: how many get through the sign-in wall (Android 87% that week). If it falls, the box goes back to the email step.

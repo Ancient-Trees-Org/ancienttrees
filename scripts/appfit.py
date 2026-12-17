@@ -768,6 +768,11 @@ def edge_drift(screen, els, side):
         if (el.type not in INVISIBLE and el.type not in NOT_OURS and el.w > 48 and el.h > 4
                 and 0 <= e < W / 2 and not in_shelf(el)
                 and el.ident not in FLOATS_OVER_PAGES and el.ident not in ON_A_PHOTO
+                # A link inside a sentence ends where the sentence wraps, so its
+                # edge is no margin (the exemption the size loop makes too;
+                # 2026-12-17, "Privacy notice" against the mail box's words).
+                and not (el.type == "Link" and el.h < 28 * screen.get("scale", 1.0)
+                         and str(el.ident or el.label).startswith("https://ancienttrees.app/"))
                 and not inside(el, NOT_OURS, NOT_OURS_IDS) and not centred(el, W)
                 and not centred_in_button(el, els)
                 and not cropped_by_its_card(el, W)

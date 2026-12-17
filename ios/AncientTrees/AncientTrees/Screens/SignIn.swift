@@ -547,6 +547,7 @@ struct SignInSheet: View {
                 Spacer(minLength: 0)
             }
             .padding(.horizontal, 6)
+            .frame(minHeight: 44)
             .contentShape(.rect)
         }
         .buttonStyle(.plain)
