@@ -60,7 +60,7 @@ def dump_dom(chrome, url):
     """Rendered DOM after JS ran. virtual-time-budget fast-forwards timers and
     waits on in-flight fetches, so map libs and inline scripts complete."""
     out = subprocess.run(
-        [chrome, "--headless=new", "--disable-gpu", "--no-sandbox",
+        [chrome, "--headless=new", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--no-sandbox",
          "--virtual-time-budget=10000", "--dump-dom", url],
         capture_output=True, text=True, timeout=90)
     return out.stdout
@@ -401,7 +401,7 @@ def drifts_at(chrome, base, page, width):
     """Does everything in a column start on the same line? See ALIGN_HARNESS."""
     url = "%s/__align.html?w=%d&u=%s" % (base, width, page)
     out = subprocess.run(
-        [chrome, "--headless=new", "--disable-gpu", "--no-sandbox",
+        [chrome, "--headless=new", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--no-sandbox",
          "--window-size=%d,900" % (width + 60), "--virtual-time-budget=20000",
          "--dump-dom", url],
         capture_output=True, text=True, timeout=120).stdout
@@ -636,7 +636,7 @@ def every_button_asks_or_does_nothing(chrome, base, pages):
     actually has. Removing this check needs Hidde."""
     url = "%s/__everybutton.html?u=%s" % (base, ",".join(pages))
     out = subprocess.run(
-        [chrome, "--headless=new", "--disable-gpu", "--no-sandbox",
+        [chrome, "--headless=new", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--no-sandbox",
          "--window-size=420,900", "--virtual-time-budget=%d" % (60000 * len(pages)),
          "--dump-dom", url],
         capture_output=True, text=True, timeout=900).stdout
@@ -674,7 +674,7 @@ def signed_out_controls_ask(chrome, base, pages):
         url = "%s/__signedout.html?u=%s" % (base, page)
         try:
             out = subprocess.run(
-                [chrome, "--headless=new", "--disable-gpu", "--no-sandbox",
+                [chrome, "--headless=new", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--no-sandbox",
                  "--window-size=420,900", "--virtual-time-budget=12000",
                  "--dump-dom", url],
                 capture_output=True, text=True, timeout=120).stdout
@@ -730,7 +730,7 @@ def stale_session_is_refused(chrome, base, page):
     pass. Removing this check needs Hidde."""
     url = "%s/__stale.html?u=%s" % (base, page)
     out = subprocess.run(
-        [chrome, "--headless=new", "--disable-gpu", "--no-sandbox",
+        [chrome, "--headless=new", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--no-sandbox",
          "--window-size=420,900", "--virtual-time-budget=25000", "--dump-dom", url],
         capture_output=True, text=True, timeout=120).stdout
     m = re.search(r"RESULT (\{.*?\})</pre>", out, re.S)
@@ -782,7 +782,7 @@ def signed_in_save_round_trip(chrome, base, page):
     harness.write_text(SIGNEDIN_HARNESS.replace("__SESSION__", json.dumps(session)), encoding="utf-8")
     try:
         out = subprocess.run(
-            [chrome, "--headless=new", "--disable-gpu", "--no-sandbox",
+            [chrome, "--headless=new", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--no-sandbox",
              "--window-size=420,900", "--virtual-time-budget=90000", "--dump-dom",
              "%s/__signedin.html?u=%s" % (base, page)],
             capture_output=True, text=True, timeout=240).stdout
@@ -829,7 +829,7 @@ def fits_at_375(chrome, base, page):
     """
     url = "%s/__fit.html?u=%s" % (base, page)
     out = subprocess.run(
-        [chrome, "--headless=new", "--disable-gpu", "--no-sandbox",
+        [chrome, "--headless=new", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--no-sandbox",
          "--window-size=420,900", "--virtual-time-budget=15000", "--dump-dom", url],
         capture_output=True, text=True, timeout=90).stdout
     m = re.search(r"RESULT (\{.*?\})</pre>", out, re.S)
@@ -911,7 +911,7 @@ def sheet_rhythm(chrome, base, page, phone):
     """
     ua = ("Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15"
           " (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1")
-    cmd = [chrome, "--headless=new", "--disable-gpu", "--no-sandbox",
+    cmd = [chrome, "--headless=new", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--no-sandbox",
            "--window-size=430,920", "--virtual-time-budget=16000"]
     if phone:
         cmd.append("--user-agent=" + ua)
