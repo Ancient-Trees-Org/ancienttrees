@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-17 night run, later attempt: nothing shipped
+
+Resolved a rebase conflict in data/reader-edits-seen.json (a timestamp only). No claims stood. The only READY lead is the Bremen camellia (reader tip 2670); its photograph still never reached the database, so it cannot be judged blind and was left to the reader judge. The other "verified, unpublished" files in `passcheck.py --pending` are stale or id-clashing, not work. Own research is paused. Nothing published.
+
 ## 2026-12-17 night run: enrichment, four seasons
 
 Rung 1 was empty (the reader judge keeps up; the Bremen camellia tip waits for its photograph), rung 2 red only for an Android tap bug that waits on build 16 and the reader (no hangs reported, `app_crashes.py --hangs` empty). Own research is paused, so I took enrichment: four `best_time` lines (Central Park bald cypress, Auteuil magnolia, Granada pagoda tree, Baarn beech). The pass did no web research, so registers, measurements and pins stayed open; 24 gaps recorded as dead ends for 90 days. Preflight 0 problems. The iOS app has failed on its schedule three times; not looked at here.
