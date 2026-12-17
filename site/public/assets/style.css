@@ -4284,7 +4284,7 @@ dialog.at-sheet.et-photo { text-align: left; }
   padding: 6px; box-shadow: 0 8px 28px rgba(26,32,18,0.18); }
 .et-menu[hidden] { display: none; }
 .et-menu button { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 44px; padding: 0 10px;
-  border: 0; background: none; border-radius: 10px; font: inherit; font-size: 15px; color: var(--ink); cursor: pointer; text-align: left; }
+  border: 0; background: none; border-radius: 10px; font: inherit; font-size: 15px; color: var(--ink); cursor: pointer; text-align: left; white-space: nowrap; }
 .et-menu button:hover { background: var(--surface); }
 .et-menu svg { width: 18px; height: 18px; color: var(--moss); }
 .mine-card .tree-card-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
