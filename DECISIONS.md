@@ -1,5 +1,9 @@
 # Decisions
 
+## 2026-12-17: no new press mail until 5 January
+
+Hidde: "ik vraag me ook af of nu nog heel veel pers vlak voor de kerst mailen een goed idee is", "iedereen is aan het afronden", then "ja hou de persmails stil tot 5 januari". Aftenbladet had already answered with a Christmas leave. The 16 lists (281 addresses) stay on hold, and `PRESS_QUIET_UNTIL` in scripts/outreach_send.py refuses any first press mail before that day, approved or not. Replies to journalists who wrote back still go. Sourcing new lists goes on.
+
 ## 2026-12-17: the setting is not the tree, and a second judge looks blind
 
 The day after the mulberry gate went in, a reader's winter photograph went up on the Osage oranges by Central Park West (nyc_146) through it. The judge had compared, written `same_tree: yes`, and rested it on "the same low stone wall with the brick towers of Central Park West behind it" and "the same crooked, twisting dark limbs in a stand of park-edge trees", while noting itself that ours was "the wider autumn view from the meadow side, this one closer". That wall runs four kilometres; the lead itself shows a stand of trees, "the middle one". Hidde: "volgens mij heb je weer eens niet dezelfde bomen bij elkaar gezet hoe verbeteren we dit systeem", then "Ja, bouw alles".

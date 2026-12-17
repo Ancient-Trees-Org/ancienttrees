@@ -51,6 +51,17 @@ def test_office_hours_only():
     assert outreach_continue.office_hours(datetime.datetime(2026, 12, 10, 17, 0, tzinfo=utc), tz=ny)
 
 
+def test_no_first_press_mail_before_5_january():
+    from outreach_send import press_is_quiet
+    press = {"batch": "press-nl-2026-12-16", "mails": [{"group": "press"}]}
+    assert press_is_quiet(press, "2026-12-17")
+    assert press_is_quiet(press, "2027-01-04")
+    assert not press_is_quiet(press, "2027-01-05")
+    # a reply to a journalist and every other group still go
+    assert not press_is_quiet({"batch": "reply-sam", "mails": [{"group": "press", "in_reply_to": "x"}]}, "2026-12-20")
+    assert not press_is_quiet({"batch": "ambassador-android", "mails": [{"group": "ambassador"}]}, "2026-12-20")
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):

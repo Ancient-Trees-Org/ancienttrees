@@ -62,7 +62,7 @@
 - A tick is held until the session is there and recorded then (`set_mail_consent`), with the words and the place. A tick taken off again is not a yes. On Android a sign-in that closes the app in between loses the tick, since nothing is kept on the phone.
 - **Measured before**: 72 people have the weekly mail on (ours left out), 60 through Android sign-in, 3 iPhone, the rest Settings. 334 of 398 new email accounts left the box empty. No mail has been sent.
 - **Watch after the next builds**: how many get through the sign-in wall (Android 87% that week). If it falls, the box goes back to the email step.
-- **Press**: 16 lists, 281 addresses, stay on hold. My advice to Hidde is nothing new to press before 5 January; his word is not in yet.
+- **Press**: 16 lists, 281 addresses, stay on hold. Hidde: "ja hou de persmails stil tot 5 januari". outreach_send.py refuses a first press mail before that day; replies still go.
 - The plan for mail, sharing and notifications: drafts/design-2026-12-17-mail-push-share/. The weekly mail itself is in its own session.
 
 ## 2026-12-17 night shift (Mac): tests, iPhone and Android both green on main
