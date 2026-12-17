@@ -71,6 +71,50 @@
    "agreed": null
   },
   {
+   "id": "sight:cb78dcb0-2ce0-4e0f-88e3-f75684c36ce9",
+   "seen": "2026-12-17",
+   "kind": "photo of a tree we map",
+   "tree": "The Wilhelmina Chestnut of Noordereiland",
+   "city": "Rotterdam",
+   "species": "Horse Chestnut (Aesculus hippocastanum)",
+   "photo": "out/sightings/cb78dcb0-2ce0-4e0f-88e3-f75684c36ce9.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Horse Chestnut (Aesculus hippocastanum)"
+   },
+   "verdict": "publish",
+   "reason": "Looked at the photograph: the whole old horse chestnut, bare in winter, beside the Hoffmanplein fountain; the tree's first photograph, now its lead",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:84031c2b-d4a2-4005-aaa0-384cc4f7a7a4",
+   "seen": "2026-12-17",
+   "kind": "photo of a tree we map",
+   "tree": "The Mountain Fig of Victoria Park",
+   "city": "Hong Kong",
+   "species": "Council Tree (Ficus altissima)",
+   "photo": "out/sightings/84031c2b-d4a2-4005-aaa0-384cc4f7a7a4.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 4,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Council Tree (Ficus altissima)"
+   },
+   "verdict": "publish",
+   "reason": "Looked at the photograph: the whole fig with its pillar roots, tag and stone, same trunk as our lead by a blind second look too; added to the gallery",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:60f9ae3d-1082-4ab1-b5e0-e458670b4b0d",
    "seen": "2026-12-16",
    "kind": "photo of a tree we map",

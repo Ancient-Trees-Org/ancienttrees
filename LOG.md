@@ -1,6 +1,13 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-17 reader judge: the Wilhelmina Chestnut's first photograph, a second fig photo in Hong Kong, a Rotterdam pin
+
+- **Live**: rot_017, the Wilhelmina Chestnut of Noordereiland (Rotterdam), has its first photograph: a reader's, the whole bare chestnut beside the Hoffmanplein fountain, now its lead (filed as bare, December).
+- **Live**: hkg_022, the Mountain Fig of Victoria Park, a second reader's photograph of the whole fig, added to its gallery; same trunk by my look and the blind trunk-blind look (the tagged central trunk and its fan of limbs).
+- **Pin**: report 1000213 moved rot_017's approximate pin 9 m by hand; taken, kept approximate, standard pin thank-you sent.
+- Nothing else open: no copyright notices, note checks, reader edits, feedback or tips; `reader_backlog.py --unjudged` empty at start and end. The 33 old leads without a hold in data/leads/_sightings.json are owner-account and 2026-09 Nara/Kyushu rows, as before; not touched.
+
 ## 2026-12-17 session: a tree page's small map shows the page's own tree as the chosen pin
 
 - **Changed** (website): on a tree page the small map drew the tree itself as a small dot and its neighbours as full pins, so on the Ashcombe Sweet Chestnut the lawn chestnut 60 m away looked like the page's tree. The page's own tree is now the chosen pin, full and moss, and the neighbours make room around it (Hidde: "Ja, pas aan"). The phones' small map shows the tree alone, so nothing to change there (data/map-parity.json). pagecheck's tree view walk checks it before every deploy.

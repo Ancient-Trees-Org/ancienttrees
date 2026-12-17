@@ -628,8 +628,8 @@
       "height_m": 21,
       "location": {
         "address": "Burgemeester Hoffmanplein, corner of Van der Takstraat, Noordereiland, Rotterdam",
-        "latitude": 51.914017,
-        "longitude": 4.49587,
+        "latitude": 51.914,
+        "longitude": 4.496009,
         "neighbourhood": "Noordereiland"
       },
       "verified_sources": [
@@ -661,12 +661,25 @@
         "label": "late April into May, when white flower candles stand over the whole crown"
       },
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/rot_017-the-wilhelmina-chestnut-of-noordereiland.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_88c227c08e0a1f0a0515622c",
+        "sighting_id": "cb78dcb0-2ce0-4e0f-88e3-f75684c36ce9",
+        "note": "Photographed by a reader and sent through the app (2026-12-17); a viewing pass approved it on 2026-12-17: The whole old horse chestnut in winter, bare crown filling the frame, a thick fissured trunk with one long low limb reaching right, the fountain with its statue on the square behind it and brick houses on the left; overcast daylight, colour. Taken at our pin on the Burgemeester Hoffmanplein; the tree had no photograph. Species seen: horse chestnut: opposite branching with stout twigs and fat terminal buds, coarse plated bark, broad domed crown. Fits the description: a very large old chestnut, trunk near four metres round, standing beside the square's fountain with houses around: what the recognition line says (the larger chestnut, at the corner beside the fountain).. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
-      "photos": []
+      "pin_source": {
+        "kind": "reader report",
+        "report_id": 1000213,
+        "date": "2026-12-17",
+        "note": "reader report 1000213, a pin moved by hand 9 m from our approximate pin; kept approximate"
+      }
     },
     {
       "id": "rot_018",

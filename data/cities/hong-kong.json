@@ -945,20 +945,34 @@
       "curation_status": "flagged",
       "verify_notes": "2026-12-06 reader judge: sent by a reader (d41e52df-b380-4248-9b69-23c41bc49a23, through the app). Photograph viewed: the whole fig from the lawn, its trunk standing among dozens of aerial roots grown into pillars, a wide crown overhead, the round stone at its foot and bilingual park signposts on the left, daylight, colour. Stone at its foot (Chinese, read from the reader's photograph): '一九九八年香港植樹日蒙 香港特別行政區行政長官 董建華先生親臨栽植此樹 爰泐貞珉以垂永紀 香港植樹日籌備委員會謹識 一九九八年三月二十二日' (on Hong Kong Tree Planting Day 1998 the Chief Executive of the HKSAR, Mr Tung Chee-hwa, planted this tree in person; engraved in stone as a lasting record; the Hong Kong Tree Planting Day Organising Committee, 22 March 1998). Tag on the trunk: '古樹名木 高山榕 Ficus altissima Mountain Fig 古樹名木編號 Old and Valuable Tree No.: LCSD WCH/41 護養部門 Maintenance Department: 康樂及文化事務署 Leisure and Cultural Services Department'. Register hongkong-ovt entry LCSD WCH/41 (tr_no LCSD/WC/00036) sits 11 m from the reader's fix: DBH 1440 mm (girth_cm 452 = pi x DBH), height 15.2 m, crown 31 m, registered 2004, last inspected 1/2/2023, vigour high. The reader's own note was a phone translation of the stone into Danish (not published) and 'See the old plate next to.'",
       "photo": {
-        "url": "https://ancienttrees.app/photos/hkg_022-mountain-fig-of-victoria-park.jpg",
-        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "url": "https://ancienttrees.app/photos/hkg_022-the-mountain-fig-of-victoria-park-84031c2b.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
         "width": 1200,
         "height": 1600,
-        "source": "contributor",
-        "contributor_user_id": "p_83b252f779cc6037a8bb01c4",
-        "sighting_id": "d41e52df-b380-4248-9b69-23c41bc49a23",
         "taken_month": 12,
-        "taken_month_basis": "the photograph's own date",
-        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-06, through the app); viewed and approved on 2026-12-06: the whole fig from the lawn, its trunk standing among dozens of aerial roots grown into pillars, a wide crown overhead, the round stone at its foot and bilingual park signposts on the left, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        "season_seen": "green",
+        "source": "contributor",
+        "contributor_user_id": "p_4064b82aff8911752e244c2a",
+        "sighting_id": "84031c2b-d4a2-4005-aaa0-384cc4f7a7a4",
+        "note": "Photographed by a reader and sent through the app (2026-12-17); a viewing pass approved it on 2026-12-17: Another reader's photograph of the whole fig from the lawn: a wide crown over a ring of aerial roots grown into pillars, the round stone at its foot and the white tag on the main trunk; daylight, colour. Nearly the same view as our lead, taken by a different person; goes in the gallery. Species seen: banyan-type fig: glossy oval leaves, dozens of aerial roots thickened into pillar trunks, smooth grey bark. Fits the description: a fig standing in a ring of its own pillar roots, with the round stone at its foot and a white tag on one trunk, in a park lawn: the recognition line. Beside the photographs on the page: New and page photo 1 show the same tree from nearly the same spot: one main trunk just left of centre with the white tag, a dense colonnade of pillar roots spreading either side under one wide crown, the round stone at the base left of the main trunk. Photos 2 and 3 are the tag and the stone close up, both visible in the new frame.. The same trunk by: the main trunk with the white tag wired round it, rising from the middle of the colonnade of pillar roots, its two biggest limbs forking out left and right above it. A blind look agreed, by: a single central trunk that splits at about a third of the tree's height into a fan of five or six steep limbs, with a long low limb running out to the left over a curtain of prop roots.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/hkg_022-mountain-fig-of-victoria-park.jpg",
+          "license": "Provided by a reader through Ancient Trees, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_83b252f779cc6037a8bb01c4",
+          "sighting_id": "d41e52df-b380-4248-9b69-23c41bc49a23",
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date",
+          "note": "Photographed by a reader and sent to Ancient Trees (2026-12-06, through the app); viewed and approved on 2026-12-06: the whole fig from the lawn, its trunk standing among dozens of aerial roots grown into pillars, a wide crown overhead, the round stone at its foot and bilingual park signposts on the left, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        },
         {
           "url": "https://ancienttrees.app/photos/hkg_022-the-mountain-fig-of-victoria-park-d41e52df-x1.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
