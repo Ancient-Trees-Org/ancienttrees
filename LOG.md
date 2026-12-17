@@ -1,6 +1,12 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-17 reader judge: one app tree near Souk Madinat filed as a lead
+
+- Nothing else was waiting: no photographs, reports, note checks, reader edits, feedback or copyright notices.
+- **tip:2687** (app, Dubai, near Souk Madinat): `--unjudged` was empty, but `judgement.py --scan` had stubbed it as a tip without a photograph. The sender deleted the sighting before anyone judged it, and its photograph went with it. Nothing new arrived from them or from that spot, so only one line and the photograph's coordinate are left. Filed as lead `tip-2687` in data/leads/dubai.json, verdict `lead`. No mail, because they withdrew it themselves. A photograph from anyone at that spot would let it be judged.
+- `reader_backlog.py --unjudged` was empty at the start and at the end.
+
 ## 2026-12-17 session: the Google page brake reads the live site again
 
 - **What was wrong**: the brake that keeps a burst of new pages away from Google compares each build with the live sitemap, and our site answers 403 to a request with Python's default name. Both halves (thin_pages.py's release lane, qa.py's page-burst check) skipped themselves; the 12:24 build's log shows it. `gsc_inspect.py` and `ambassador.py` had the same fault.
