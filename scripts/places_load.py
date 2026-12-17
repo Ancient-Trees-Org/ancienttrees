@@ -28,7 +28,9 @@ import math
 import os
 import re
 import sys
+import time
 import unicodedata
+import urllib.error
 import urllib.request
 import zipfile
 
@@ -226,7 +228,7 @@ def build():
         twin = twin or short != k and [s for s in stands.get((w["cc"], short), []) if s[0] == "n" and near_by(s, w, 60)]
         if twin:
             pid, kind = twin[0][1], twin[0][0]
-            for x in {key(x) for x in w["also"]}:
+            for x in sorted({key(x) for x in w["also"]}):   # the same order every run, or --resume goes wrong
                 if x and len(x) <= 80 and (x, pid) not in have:
                     have.add((x, pid))
                     keys.append((x, pid, kind))
@@ -258,9 +260,31 @@ def call(method, path, body=None, secret=None, prefer="return=minimal"):
     req = urllib.request.Request(BASE + path, method=method, data=None if body is None else json.dumps(body).encode(),
                                  headers={"apikey": secret, "Authorization": "Bearer " + secret,
                                           "Content-Type": "application/json", "Prefer": prefer})
-    with urllib.request.urlopen(req, timeout=120) as r:
-        text = r.read()
-        return json.loads(text) if text else None
+    # A statement the database gave up on (its 8 seconds) was undone whole, so it
+    # can simply be asked again.
+    for wait in (5, 15, 30, 60, None):
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                text = r.read()
+                return json.loads(text) if text else None
+        except urllib.error.HTTPError as e:
+            print("  HTTP %d %s" % (e.code, e.read()[:200]), flush=True)
+            if e.code < 500 or wait is None:
+                raise
+            time.sleep(wait)
+
+
+def count(table, secret):
+    req = urllib.request.Request(BASE + "/rest/v1/%s?select=kind&limit=1" % table, headers={
+        "apikey": secret, "Authorization": "Bearer " + secret, "Prefer": "count=exact"})
+    for wait in (10, 30, 60, None):   # right after filling, counting can run out of its time
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return int(r.headers["content-range"].split("/")[1])
+        except urllib.error.HTTPError:
+            if wait is None:
+                raise
+            time.sleep(wait)
 
 
 # What must answer, and with what on top: searches that found nothing in 2026.
@@ -283,6 +307,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--csv", metavar="DIR")
     ap.add_argument("--send", action="store_true")
+    ap.add_argument("--resume", action="store_true", help="with --send: go on where a broken one stopped, same files")
     ap.add_argument("--check", action="store_true")
     a = ap.parse_args()
     if a.csv or a.send:
@@ -301,12 +326,20 @@ def main():
     import people
     secret = people.service_key()
     if a.send:
-        call("DELETE", "/rest/v1/place_keys?place=gt.0", secret=secret)
-        call("DELETE", "/rest/v1/places?id=gt.0", secret=secret)
+        if not a.resume:
+            # In steps: one statement over a million rows runs out of its time.
+            for table, col in (("place_keys", "place"), ("places", "id")):
+                for i in range(0, len(places) + 50000, 10000):
+                    call("DELETE", "/rest/v1/%s?%s=gte.%d&%s=lt.%d" % (table, col, i, col, i + 10000), secret=secret)
         for table, head, rows in (("places", P, places), ("place_keys", K, keys)):
-            for i in range(0, len(rows), 5000):
-                call("POST", "/rest/v1/" + table, [dict(zip(head, r)) for r in rows[i:i + 5000]], secret)
-            print("%s: %d rows sent" % (table, len(rows)))
+            for i in range(count(table, secret) if a.resume else 0, len(rows), 2500):
+                call("POST", "/rest/v1/" + table, [dict(zip(head, r)) for r in rows[i:i + 2500]], secret)
+                # The same database answers the app: leave it room.
+                time.sleep(0.3)
+            there = count(table, secret)
+            print("%s: %d of %d rows there" % (table, there, len(rows)))
+            if there != len(rows):
+                return 1
     bad = 0
     for q, want in WANT:
         got = call("POST", "/rest/v1/rpc/search_places", {"q": q}, secret)
