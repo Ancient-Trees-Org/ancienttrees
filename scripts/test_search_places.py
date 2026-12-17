@@ -5,6 +5,7 @@ the website in 2026 and got nothing for. No postcode of a person's own here.
 
     PGURL=postgresql://... python3 scripts/test_search_places.py [--show]
 """
+import json
 import os
 import subprocess
 import sys
@@ -33,7 +34,7 @@ INSIDE = [("ipswich australia", "Australia"), ("kent uk", "United Kingdom"), ("b
 
 def ask(q, near=None):
     lit = lambda s: "null" if s is None else "'" + s.replace("'", "''") + "'"
-    sql = "set role anon; select name || '|' || kind || '|' || region || '|' || country || '|' || how from public.search_places(%s, 4, %s)" % (lit(q), lit(near))
+    sql = "set role anon; select concat_ws('|', name, kind, region, country, how, lat, lng, zoom) from public.search_places(%s, 6, %s)" % (lit(q), lit(near))
     t = time.time()
     r = subprocess.run(["psql", URL, "-qAtX", "-v", "ON_ERROR_STOP=1", "-c", sql], capture_output=True, text=True)
     if r.returncode:
@@ -56,11 +57,16 @@ def main():
         if not got or got[0][3] != land:
             bad.append("%s near %s: %s" % (q, near, got))
     if "--show" in sys.argv:
-        slow = []
+        slow, answers = [], {}
         for q in SHOW:
             got, ms = ask(q)
             slow.append((round(ms), q))
+            answers[q] = [dict(zip(("name", "kind", "region", "country", "how", "lat", "lng", "zoom"), g)) for g in got]
             print("%-26s %4d ms  %s" % (q, ms, "; ".join("%s (%s, %s, %s) %s" % (g[0], g[1], g[2], g[3], g[4]) for g in got[:3]) or "-"))
+        # For looking at the website's list with real answers.
+        os.makedirs("out/places", exist_ok=True)
+        with open("out/places/answers.json", "w", encoding="utf-8") as fh:
+            json.dump(answers, fh, ensure_ascii=False)
         print("slowest", sorted(slow)[-6:])
     # The key the script writes is the key the function asks for.
     r = subprocess.run(["psql", URL, "-qAtX", "-c", "select name, public.place_key(name) from public.places where kind <> 'z'"],

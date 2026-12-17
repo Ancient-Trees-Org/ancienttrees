@@ -45,3 +45,6 @@ jobs:
           psql "$PGURL" -c "select pg_size_pretty(pg_total_relation_size('public.places')) places, pg_size_pretty(pg_total_relation_size('public.place_keys')) keys"
       - name: What people asked
         run: python3 scripts/test_search_places.py --show
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: answers, path: out/places/answers.json, retention-days: 7 }

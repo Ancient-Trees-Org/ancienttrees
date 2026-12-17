@@ -247,8 +247,8 @@ begin
            (why = 'code' and o.code = 'US') desc, o.d nulls last,
            -- Its own name before one it only also goes by (Huntsville was once
            -- Twickenham).
-           (why in ('exact', 'begins') and place_key(o.name) like k || '%') desc,
-           (why = 'exact' and place_key(o.name) = k) desc, o.pop desc, o.id
+           (why in ('exact', 'begins') and ' ' || place_key(o.name) like '% ' || k || '%') desc,
+           (why = 'exact' and (place_key(o.name) = k or place_key(o.name) like '% ' || k)) desc, o.pop desc, o.id
   limit most;
 end $$;
 

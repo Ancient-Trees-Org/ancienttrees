@@ -40,7 +40,9 @@ export async function GET() {
   // search box's "Start here"; absent on a page with no search traffic.
   // `st` is a US place's state, so "California" or "Kalifornien" finds its
   // places too (Hidde, 2026-12-08), the way a country finds its cities.
-  const c: { city: string; country: string; n: number; u: string; a?: string[]; v?: number; st?: string }[] = [];
+  const c: { city: string; country: string; n: number; u: string; a?: string[]; v?: number; st?: string; p?: [number, number] }[] = [];
+  // `p` is where it lies, to know our Boston from the other ones when the
+  // search's list of every place names one (search_places, 2026-12-17).
   // `i` is the tree's own id, carried since 2026-08-30 so anything holding an
   // id can resolve it to a name and a url without a second request.
   //
@@ -61,9 +63,11 @@ export async function GET() {
     // page that does not exist, and qa's app-first check fails the deploy on
     // it (2026-11-05, every deploy that afternoon).
     const shown = renderableTrees(entry);
+    const at = shown.map((x) => x.location).find((l) => l.latitude != null && l.longitude != null);
     c.push({ city: d.city, country: d.country, n: shown.length, u: entry.id,
              ...(alt && alt.length ? { a: alt } : {}), ...(v ? { v } : {}),
-             ...(d.country === "United States" && stateOf[entry.id] ? { st: stateOf[entry.id] } : {}) });
+             ...(d.country === "United States" && stateOf[entry.id] ? { st: stateOf[entry.id] } : {}),
+             ...(at ? { p: [Math.round((at.latitude as number) * 100) / 100, Math.round((at.longitude as number) * 100) / 100] as [number, number] } : {}) });
     for (const tree of shown) {
       t.push({ n: tree.name, c: d.city, u: `${entry.id}/${slugify(tree.name)}`, i: tree.id });
     }

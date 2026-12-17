@@ -4132,8 +4132,8 @@ def check_an_app_only_tree_stays_off_the_web():
             cards = json.loads((DIST / "api" / "cards.json").read_text(encoding="utf-8"))
         except (OSError, ValueError):
             cards = {}
-    web_files = ("search-index.json", "places.json") if pins_on else \
-        ("api/pins.json", "search-index.json", "places.json", "api/cards.json")
+    web_files = ("search-index.json",) if pins_on else \
+        ("api/pins.json", "search-index.json", "api/cards.json")
     web_text = ""
     for name in web_files:
         try:

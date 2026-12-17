@@ -64,7 +64,7 @@ if (!T.fromAddress && !/^#(country=|@|tree=|near$)/.test(location.hash)) {
 }
 // Arriving from a town in the search that we hold no tree for
 // (#@lat,lng,Name, search-form.ts): the map opens on that town, at the zoom a
-// town fills, and the list asks for its first tree under its name. Read after
+// town fills (a county or a country says its own, #@lat,lng,9z,Name), and the list asks for its first tree under its name. Read after
 // the timezone guess so the town wins. On a phone the town goes in the middle
 // of what the sheet leaves visible.
 function _goPlace() {
@@ -74,14 +74,14 @@ function _goPlace() {
     var st = window.atSheetTop ? window.atSheetTop() : null;
     if (st !== null && st < mr.bottom) { lift = (mr.bottom - st) / 2; }
   } catch (e) {}
-  map.easeTo({center: [PLACE.lng, PLACE.lat], zoom: 11, offset: [0, -lift], duration: 0});
+  map.easeTo({center: [PLACE.lng, PLACE.lat], zoom: PLACE.zoom || 11, offset: [0, -lift], duration: 0});
 }
 function _placeFromHash() {
-  var m = /^#@(-?[0-9.]+),(-?[0-9.]+),?(.*)$/.exec(location.hash);
+  var m = /^#@(-?[0-9.]+),(-?[0-9.]+),?(?:([0-9]+)z,)?(.*)$/.exec(location.hash);
   if (!m) { return; }
   var name = '';
-  try { name = decodeURIComponent(m[3] || ''); } catch (e) {}
-  PLACE = {lat: parseFloat(m[1]), lng: parseFloat(m[2]), name: name};
+  try { name = decodeURIComponent(m[4] || ''); } catch (e) {}
+  PLACE = {lat: parseFloat(m[1]), lng: parseFloat(m[2]), zoom: m[3] ? +m[3] : 0, name: name};
   _goPlace();
   requestAnimationFrame(_goPlace);
   try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {}
