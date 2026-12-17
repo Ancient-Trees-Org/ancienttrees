@@ -21173,8 +21173,10 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "status": "held",
+   "hold": "not_special",
+   "judged": "2026-12-17",
+   "why": "not_special: a young Chinese windmill palm (Trachycarpus fortunei), a trunk of about two metres, a recent planting on a grass lot beside a seafront apartment block, photographed from a balcony at sunset; an ordinary ornamental palm, the same as the row along the promenade behind it.",
    "seen": "2026-12-17"
   }
  ]

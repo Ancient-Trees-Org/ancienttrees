@@ -2,6 +2,14 @@
 
 <!-- archive-index -->
 
+## 2026-12-17 reader judge: a young palm in Martinsicuro held, a Tauranga pin nudge closed
+
+One new tree, "Un albero a Villa Rosa" (Martinsicuro, Abruzzo, GPS fix from the photo), is held as `not_special`. The photograph, taken from a balcony at sunset, shows a young Chinese windmill palm with about two metres of trunk. It was recently planted on a grass lot beside a seafront apartment block, the same kind of ornamental palm as the row along the promenade behind it. No mail goes for this reason. It is a judgement call, so it shows on Hidde's inspect page.
+
+One report (1000214) was a reader moving the pin of a new Tauranga tree while adding it: the app's placeholder name, 36 m off the photo's fix, and no tree of ours. It is closed `holds` with no mail, because the move belongs to their own tree, which will be judged when it arrives.
+
+Nothing else was waiting: no copyright notices, note checks, edits or feedback. `reader_backlog.py --unjudged` was empty at start and end. Preflight (0 problems) and qa `--source-only` are clean.
+
 ## 2026-12-17 reader judge: the Brookwood Country Park sequoia live (woking/wok_001)
 
 A reader's photograph of a tall giant sequoia that stands above the rest of the woods in Brookwood Country Park, Knaphill, Woking, with a GPS fix from the photo: live as a new one-tree place, Woking (`wok_001`, pin confirmed, titles in seven languages). The story holds only what Wikipedia confirms (the 46-acre park on the Basingstoke Canal; Brookwood Hospital, opened 1867, closed 1994) and the reader's own estimate of about 150 years. Their note reads like a history of the asylum grounds pasted from somewhere else, so it is kept off the tree as a note (`left` in data/reader-text-notes.json). No source in hand says the sequoia was planted with the asylum, so the page does not say so.

@@ -536,6 +536,31 @@
    "agreed": null
   },
   {
+   "id": "lead:7fc7e60e-94f6-4111-9281-8f3929d8dac2",
+   "seen": "2026-12-17",
+   "kind": "a tree we do not map",
+   "tree": "Un albero a Villa Rosa",
+   "city": null,
+   "species": null,
+   "photo": "p_bf66875cfdd2e6f640938d4a/7FC7E60E-94F6-4111-9281-8F3929D8DAC2.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "hold",
+   "reason": "not_special: a young windmill palm, a recent planting beside a seafront apartment block, the same as the promenade's row of ornamental palms",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:60f9ae3d-1082-4ab1-b5e0-e458670b4b0d",
    "seen": "2026-12-16",
    "kind": "photo of a tree we map",
