@@ -21145,6 +21145,37 @@
    "seen": "2026-12-17",
    "judged": "2026-12-17",
    "published_as": "woking/wok_001"
+  },
+  {
+   "sighting_id": "7fc7e60e-94f6-4111-9281-8f3929d8dac2",
+   "user_id": "p_bf66875cfdd2e6f640938d4a",
+   "mine": false,
+   "name": "Un albero a Villa Rosa",
+   "unsure_among": null,
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 42.8533027777778,
+   "longitude": 13.9241944444444,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_bf66875cfdd2e6f640938d4a/7FC7E60E-94F6-4111-9281-8F3929D8DAC2.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-17"
   }
  ]
 }
