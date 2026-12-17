@@ -4707,6 +4707,25 @@ Hidde, on his Samsung with build 13: after "Continue with email" Google stayed o
 
 Built on both phones (commit dfedbcdf0): once email is chosen only the field, the send button and the terms show; a back arrow brings Apple and Google again (the iPhone's sheet: opposite the cross; the wall and Android: at the head of the group, 44 to hit); Android's system back does the same. Tests: SignInWallWalk on both platforms (iOS testSignedOutMeetsOnlyTheWall, Android theEmailStepStandsAloneAndGoesBack).
 
+## A weekly mail with places in it (2026-12-17, looked up for the weekly tree mail)
+
+Asked by Hidde ("heb je onderzoek gedaan naar vergelijkbare goede weekmails"). Two real issues looked at rendered, the rest read.
+
+- **Geocaching**, the closest to ours: its weekly newsletter listed "the newest geocaches around your location" plus nearby events, from the Home Coordinates a person set on their profile (geocaching.com/blog/2014/04/help-this-blog-post-help-you-geocache/). In 2018 free members went to monthly, because over 60% of those who answered a survey wanted it less often; premium members stayed weekly, and those in Germany and France got it in their language (geocaching.com/blog/2018/05/changes-to-the-geocaching-hq-newsletter/). Dated pages: what they send today was not found, nor a picture of it.
+- **Atlas Obscura, "The Week in Wonder"** (issue of late November 2026, seen whole; drafts/design-2026-12-17-weekmail/ref-atlas-obscura-week-in-wonder.jpg): drawn from the week's reader data, with the same slots each week: most read, place of the day, top "Want to go", top "Been there". Four items, each a photograph, a title, one short sentence and its own button. The same subject line every week. Sent Sunday by one archive (emaillove.com), Monday by another (emaildesign.inboxarmy.com). Same mail for everybody as far as can be seen.
+- **Tripadvisor, "The Ticket"** (June 2026, seen whole; ref-tripadvisor-the-ticket.jpg): four items, large photograph, title, one sentence of three to nine words, a "Read more" button under each.
+- **AllTrails**, "Avoid Cyber Monday on these trails" (6 December 2026, seen whole; ref-alltrails-avoid-cyber-monday.jpg): an offer on top, then four trails in two columns, each with a photograph, name, park, one line of facts (rating, level, length, time) and its own "View trail" button; no story sentence. All four are around San Francisco, so probably picked by place, though the mail does not say so. Most of their other subject lines are offers.
+- **komoot**: a weekly mail with Highlights for your region exists (entry below); what it looks like was not found.
+- **Day**: no agreement. MailerLite's study of 2.1 million campaigns puts Friday first for opens and clicks; Omnisend's puts Tuesday first. The differences are small.
+
+What the two seen mails share: few items, one short sentence, and every item opens its own page.
+
+**How such a mail is laid out** (same day, Hidde: "please look at other mailings and how they do it it feels unconvetinal"; fifteen issues looked at as pictures, from reallygoodemails.com, saved in drafts/design-2026-12-17-mail-push-share/weekmail3/refs/):
+- **Straight rows of equal photographs**, two columns: OpenTable (six), Houzz (four), Creme (eight), Unsplash (six), "Today's Top Photos". Only Pinterest uses uneven columns. One column of large photographs: Behance, Burst, Visual Electric.
+- **Order**: logo alone on top, a title, usually one line under it, the photographs, one button to see all, a second block or a band, then a small grey footer with unsubscribe, privacy and an address. The logo stands in the middle at Houzz, Airbnb, Creme and Pinterest's trending mail, left at OpenTable, Etsy and Unsplash.
+- **Under a photograph**: the name in bold and one or two short grey lines, no story.
+- **Near you**: Houzz puts "Not the right location? Update info" right under the title.
+
 ## Asking for mail at sign-up, and turning it off later (2026-12-08, looked up for the mail consent)
 
 - **At sign-up, one unticked box** under the email step, above the terms (AllTrails' sign-up form: an unticked "send me news and offers" box under the address). Under GDPR art. 7 and the Dutch Telecommunicatiewet 11.7 a ticked box is no consent, so it starts empty and saying no costs nothing: the account is made either way.

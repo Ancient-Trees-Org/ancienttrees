@@ -2,6 +2,12 @@
 
 <!-- archive-index -->
 
+## 2026-12-17 the weekly tree mail is built, switched off
+
+scripts/weekly_mail.py makes it from the week's new reader trees, in eight languages, with two near each person or in their country; weekly-mail.yml runs it on Fridays from 17:00 (Claude picks the six photographs, BRIEF_WEEKLY_MAIL.md) and the knock starts it when GitHub drops the cron. Every mail carries an unsubscribe link that works without signing in (/account/unsubscribe). The heart in the mail gives a heart on the tree's page, "Tell us" opens the Plus question on the Feed. Nothing has been sent.
+
+For Hidde: paste supabase/weekly-mail.sql, then say go; START in weekly_mail.py is the first Friday.
+
 ## 2026-12-17: the website's search finds every place
 
 Live on the website: the search field finds villages from 500 people, counties, provinces, countries, postcode areas, known islands and nature areas, a town with its state or country behind it, typing errors, and names in other languages (Sicilia, Duitsland). Asked for by Hidde ("gewoon alles zoekbaar maken", no new service, then "Yes, put it live").

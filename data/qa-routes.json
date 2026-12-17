@@ -86,6 +86,13 @@
    "ios": "open: left on purpose (Hidde, 2026-12-08, \"alleen nuttige tests\"): FlowWalk.swift checks Sign out asks first; staying signed in on your own phone harms nobody",
    "android": "open: left on purpose (Hidde, 2026-12-08, \"alleen nuttige tests\"): FlowWalk.kt checks Sign out asks first; staying signed in on your own phone harms nobody",
    "web_why": "kept on the web: a computer is often shared, so staying signed in there is a privacy fault"
+  },
+  {
+   "route": "The weekly mail's links: unsubscribe without signing in, the heart on a photograph, the Plus question",
+   "web": "open: the mail itself is tested (scripts/test_weekly_mail.py); nothing walks its three links in a browser every day yet",
+   "web_when": "daily",
+   "ios": "open: the mail's links land on the website; a tree link opens the app by the universal link every tree page has",
+   "android": "open: the mail's links land on the website; a tree link opens the app by the link every tree page has"
   }
  ]
 }

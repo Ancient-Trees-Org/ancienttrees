@@ -1,0 +1,63 @@
+---
+// The link at the foot of the weekly tree mail (scripts/weekly_mail.py;
+// Hidde, 2026-12-17). Opening it IS the tap: the mail is off without signing
+// in, and one button turns it back on. The convention of Substack, Mailchimp
+// and OpenTable: say it is done, offer the way back, ask nothing.
+//
+// The server checks the code and writes the proof (supabase/weekly-mail.sql);
+// nothing is kept in the browser. Under /account, which the iPhone app leaves
+// to Safari (apple-app-site-association). noindex: a landing, nothing to find.
+// The words of `again` say which language a person reads (weekly_mail.lang_of),
+// so each carries that language's own name for the mail.
+import Base from "../../layouts/Base.astro";
+import { BASE_URL } from "../../lib/schema";
+import { SUPABASE_URL, SUPABASE_KEY } from "../../lib/site-config";
+
+const T = {
+  en: { h: "You're unsubscribed", p: "You won't get the weekly tree mail anymore.", again: "Turn the weekly tree mail back on", onH: "It's back on", onP: "You'll get the next weekly tree mail on Friday.", noH: "That didn't work", noP: "Try the link again, or turn the mail off yourself in Settings.", set: "Email settings", off: "Unsubscribe" },
+  de: { h: "Du bist abgemeldet", p: "Du bekommst die wöchentliche Baum-Mail nicht mehr.", again: "Wöchentliche Baum-Mail wieder einschalten", onH: "Wieder eingeschaltet", onP: "Die nächste Baum-Mail kommt am Freitag.", noH: "Das hat nicht geklappt", noP: "Öffne den Link noch einmal oder schalte die Mail in den Einstellungen selbst aus.", set: "E-Mail-Einstellungen", off: "Abmelden" },
+  nl: { h: "Je bent afgemeld", p: "Je krijgt de wekelijkse boommail niet meer.", again: "Zet de wekelijkse boommail weer aan", onH: "Hij staat weer aan", onP: "De volgende boommail komt vrijdag.", noH: "Dat lukte niet", noP: "Open de link nog een keer, of zet de mail zelf uit bij Instellingen.", set: "E-mailinstellingen", off: "Afmelden" },
+  fr: { h: "Vous êtes désabonné", p: "Vous ne recevrez plus l'e-mail hebdomadaire sur les arbres.", again: "Réactiver l'e-mail hebdomadaire", onH: "C'est réactivé", onP: "Le prochain e-mail arrive vendredi.", noH: "Cela n'a pas fonctionné", noP: "Ouvrez le lien encore une fois, ou désactivez l'e-mail dans les réglages.", set: "Réglages des e-mails", off: "Se désabonner" },
+  es: { h: "Te has dado de baja", p: "Ya no recibirás el correo semanal de árboles.", again: "Volver a activar el correo semanal", onH: "Está activado de nuevo", onP: "El próximo correo llega el viernes.", noH: "No ha funcionado", noP: "Abre el enlace otra vez o desactiva el correo en Ajustes.", set: "Ajustes de correo", off: "Darse de baja" },
+  it: { h: "Iscrizione annullata", p: "Non riceverai più la mail settimanale sugli alberi.", again: "Riattiva la mail settimanale", onH: "È di nuovo attiva", onP: "La prossima mail arriva venerdì.", noH: "Non ha funzionato", noP: "Apri di nuovo il link o disattiva la mail nelle impostazioni.", set: "Impostazioni email", off: "Annulla l'iscrizione" },
+  pt: { h: "Subscrição cancelada", p: "Já não vais receber o email semanal de árvores.", again: "Voltar a ligar o email semanal", onH: "Está ligado outra vez", onP: "O próximo email chega na sexta-feira.", noH: "Não funcionou", noP: "Abre a ligação outra vez ou desliga o email nas definições.", set: "Definições de email", off: "Cancelar a subscrição" },
+  ja: { h: "配信を停止しました", p: "毎週の木のメールは届かなくなります。", again: "毎週の木のメールを再開する", onH: "再開しました", onP: "次のメールは金曜日に届きます。", noH: "うまくいきませんでした", noP: "もう一度リンクを開くか、設定でメールをオフにしてください。", set: "メール設定", off: "配信停止" },
+};
+---
+<Base
+  title="Email"
+  description="Turn the weekly tree mail off."
+  canonical={`${BASE_URL}/account/unsubscribe`}
+  headExtra={'<meta name="robots" content="noindex, nofollow">'}
+>
+<main class="content-page" id="unsub">
+  <h1 id="unsub-h" aria-live="polite">&nbsp;</h1>
+  <div class="prose-block">
+    <p id="unsub-p"></p>
+    <p><button type="button" class="go-btn" id="unsub-on" hidden></button></p>
+    <p class="signin-fine"><a id="unsub-set" href="/account/settings">Email settings</a></p>
+  </div>
+</main>
+<script is:inline define:vars={{ T, SB: SUPABASE_URL, KEY: SUPABASE_KEY }}>
+(function () {
+  var q = new URLSearchParams(location.search), t = q.get('t') || '', l = q.get('l') || '';
+  if (!Object.prototype.hasOwnProperty.call(T, l)) l = 'en';
+  var W = T[l], $ = function (id) { return document.getElementById(id); };
+  $('unsub').lang = l;
+  $('unsub-set').textContent = W.set;
+  $('unsub-on').textContent = W.again;
+  function say(h, p, again) { $('unsub-h').textContent = h; $('unsub-p').textContent = p; $('unsub-on').hidden = !again; }
+  function turn(on) {
+    return fetch(SB + '/rest/v1/rpc/weekly_mail_by_link', {
+      method: 'POST', headers: { 'apikey': KEY, 'Authorization': 'Bearer ' + KEY, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ p_token: t, p_on: on, p_words: on ? W.again : W.off })
+    }).then(function (r) { return r.ok ? r.json() : false; }).catch(function () { return false; });
+  }
+  turn(false).then(function (ok) { if (ok === true) say(W.h, W.p, true); else say(W.noH, W.noP, false); });
+  $('unsub-on').addEventListener('click', function () {
+    $('unsub-on').disabled = true;
+    turn(true).then(function (ok) { $('unsub-on').disabled = false; if (ok === true) say(W.onH, W.onP, false); else say(W.noH, W.noP, true); });
+  });
+})();
+</script>
+</Base>

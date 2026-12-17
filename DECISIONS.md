@@ -1,5 +1,13 @@
 # Decisions
 
+## 2026-12-17: the weekly tree mail, as Hidde chose it
+
+Design `drafts/design-2026-12-17-mail-push-share/weekmail3/`: the week's number, "Added by people around the world. Here are our six favourites." (his words), six trees two a row with the person who added them and a heart, all clickable as in the Feed; "See all new trees"; two new ones near you or in your country; the Plus question; a quiet foot. Only with nobody writing anything per week (2026-12-03), so Claude picks the photographs and the script does the rest ("en jij kan hem automatisch maken en versturen vanaf nu? in verschillende talen etc?"). In each person's own language, known from the words they ticked ("we weten de taal van iemand toch?"). Defaults told to him, no objection: Friday 17:00 Dutch time, no mail in a week under six good trees, the Plus question in the month's first mail and only with product updates on. Sending waits for his word: START in scripts/weekly_mail.py, with "weekly tree mail starts <date>" written here.
+
+## 2026-12-17: the weekly tree mail stands outside the one-week rest
+
+Hidde, on the proposal that the weekly mail neither waits for other mail nor blocks it: "Ja, erbuiten". Two reasons: somebody told on Tuesday that their photograph is live would miss Friday's mail, and somebody who gets the weekly mail every Friday would never again hear that their photograph is live. The people on it asked for it themselves and leave with one tap. The rest rule holds unchanged between all other mails. Nothing is built or sent yet; the design he is choosing is drafts/design-2026-12-17-mail-push-share/weekmail3/, the layout conventions behind it are in CONVENTIONS.md "A weekly mail with places in it".
+
 ## 2026-12-17: no new press mail until 5 January
 
 Hidde: "ik vraag me ook af of nu nog heel veel pers vlak voor de kerst mailen een goed idee is", "iedereen is aan het afronden", then "ja hou de persmails stil tot 5 januari". Aftenbladet had already answered with a Christmas leave. The 16 lists (281 addresses) stay on hold, and `PRESS_QUIET_UNTIL` in scripts/outreach_send.py refuses any first press mail before that day, approved or not. Replies to journalists who wrote back still go. Sourcing new lists goes on.
