@@ -1,6 +1,11 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-17 night run (GitHub), sixth attempt: nothing to ship, nothing workable found
+
+- Pulled, no claims standing, 0 READY leads (only 2 verified trees await a story, in Taiwan and Wexford: under the six-candidate floor for a write pass). Own research is paused, `recognise.py --stuck` and `enrich` have nothing, reader backlog is empty, health.py's only red is the Android dead-tap BUG row kept open on purpose until build 16 is live.
+- Shipped 0 trees. For Hidde: the session-start brief lists the morning package (ochtendpakket, qa, pers) as missing.
+
 ## 2026-12-17 night run (GitHub), fifth attempt: closed the web Seasons-tile bug row
 
 - Rung 2: health.py's open web BUG row (a Seasons tile opened the viewer on all photographs) was already fixed on the website in 15a832818 with `scripts/test_season_viewer.py` (passes); recorded the test and the commit with escaped.py, so the web light is green. The iPhone and Android Seasons rows still open the full strip: owed to the next app build, not doable on this runner.
