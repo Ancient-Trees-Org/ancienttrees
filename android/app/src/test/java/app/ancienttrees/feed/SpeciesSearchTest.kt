@@ -69,6 +69,26 @@ class SpeciesSearchTest {
         }
     }
 
+    // A LANGUAGE CHANGED WHILE THE APP RUNS (Hidde's Samsung, 2026-12-17): the per-app
+    // Language setting keeps the process and the catalogue, and every species stayed in
+    // the language the app had started in, Japanese titles over "European Yew".
+    @Test fun theNamesFollowALanguageChangedWhileTheAppRuns() {
+        val rows = listOf(SpeciesNameRow("European Yew", "Taxus baccata", s = mapOf("nl" to "Taxus", "ja" to "ヨーロッパイチイ")))
+        val was = java.util.Locale.getDefault()
+        try {
+            SpeciesShown.load(rows)
+            java.util.Locale.setDefault(java.util.Locale("nl"))
+            assertEquals("Taxus", SpeciesShown.name("European Yew"))
+            java.util.Locale.setDefault(java.util.Locale("ja"))
+            assertEquals("ヨーロッパイチイ", SpeciesShown.name("European Yew"))
+            java.util.Locale.setDefault(java.util.Locale("en"))
+            assertEquals("European Yew", SpeciesShown.name("European Yew"))
+        } finally {
+            java.util.Locale.setDefault(was)
+            SpeciesShown.load(emptyList(), "en")
+        }
+    }
+
     @Test fun aRememberedFoldIsTheSameFold() {
         assertEquals(SpeciesSearch.fold("Liškiava"), SpeciesSearch.fold("Liškiava"))
         assertEquals("zurich", SpeciesSearch.fold("Zürich"))
