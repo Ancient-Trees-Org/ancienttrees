@@ -7401,6 +7401,25 @@
     "species": "Pine"
    }
   },
+  "f6fdbc07-a0b7-43a5-954a-851466681fa5": {
+   "seen_at": "2026-12-17T17:30:43",
+   "tree": "franklin-tennessee/fwo_004",
+   "values": {
+    "age": "200 years",
+    "girth_cm": 400,
+    "lat": 35.904542,
+    "lng": -86.86335,
+    "months": [
+     12,
+     12,
+     12,
+     12
+    ],
+    "name": "Windermere Oak",
+    "note": "01c7161ba526e026",
+    "species": "Chestnut Oak"
+   }
+  },
   "f7766292-5fa0-4270-967c-f350519f351c": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "ancient-bristlecone-pine-forest/abp_002",
