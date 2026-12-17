@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-17 night run, eighth attempt: nothing shipped
+
+No claims stood. Same state as attempts 6 and 7: one READY lead (camellia tip 2670, declined earlier, the reader judge's), `--pending` holds only stale files and near-duplicates, own research paused. health.py is red only on the Perth tree-count bug, which is already investigated and left open until the reader confirms. Nothing published.
+
 ## 2026-12-17 night run, seventh attempt: nothing shipped
 
 No claims stood. Dispatched a write pass on the one READY lead (Horn-Lehe camellia, tip 2670): declined, because the photograph never reached the database (not judged blind) and no source backs the 'oldest camellia' claim. `leads.py --ready` counts it READY although its own reason says it waits; worth teaching it to read that. `--pending` holds only stale files, id clashes and near-duplicates. Own research paused. Nothing published.
