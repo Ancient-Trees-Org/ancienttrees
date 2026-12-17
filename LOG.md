@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-17 night run, fourth attempt: nothing to ship
+
+- Same state as the third attempt: no claims, READY 0, own research paused, Taiwan and Wexford hold 1 unpublished tree each (under six), recognise --stuck empty, reader backlog clear. Smoke fix c783c1e7c still unconfirmed (workflow dispatch 403 from CI). Nothing changed in the product.
+
 ## 2026-12-17 night run, third attempt: nothing to ship
 
 - Claims: none. READY leads: 0. Verified but unpublished: 2 (taiwan, wexford), under the six-tree minimum for a write pass; the rest of passcheck --pending is stale files and id collisions. Own research paused. Smoke fix c783c1e7c still unconfirmed: the 23:09 failure (no map canvas) predates it, workflow dispatch is 403 from here. iOS timeout and app BUG rows stay with the Mac.
