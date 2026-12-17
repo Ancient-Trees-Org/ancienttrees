@@ -1,6 +1,16 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-17 HANDOVER: Android 16 is ready, not uploaded; place name waits on Hidde's yes
+
+- **Android 16 bundle**: out/play/ancient-trees-0.1.1-16.aab in the main checkout (sha256 starts 06cac35f), built from fbf226060 (species-name fix on top of 431df58aa). versionCode 16. NOT uploaded anywhere yet. Hidde walked this exact build on his Samsung (sign-in, link, saves, tabs, sheets, language switch): all fine. The cable install on his phone is upload-key signed: Play updates will not install over it until he removes the app once.
+- **CI run 50014521864 on fbf226060**: build, walk, release, buttonwalk green. spacing red on one row only, a matcher artefact: iPhone's "1" heart count on a feed photo was paired with Android's rank badge "1" on The Totteridge Yew (explore). Not an app fault; it went red because somebody gave a feed photo a heart.
+- **Play Console, the right ids**: developer 8701627533431398952, app 4972390865359145606 (package shown in the list: app.ancienttrees.android, check against app.ancienttrees.map before uploading). The links in drafts/play-console-steps.md (developer 6289749847935270102) lead to a developer chooser: wrong account for this login. Dashboard says Production: 0 apps; the closed-test tasks are done and the "request production access" form is there, unanswered as far as seen. So "send for review to everyone" first needs that request. Hidde said "wacht" before anything was changed; nothing was changed in the console.
+- **Next**: ask Hidde which track 16 goes to (closed test as 15, or production access request first), then upload the .aab in his own Chrome (never the built-in browser), Managed publishing on if production. After release: add 16 to data/android-releases.json and run android_requirements.py --apk out/play/ancient-trees-0.1.1-16.apk --record 16.
+- **Place name on the map** (session "Plaatsnaam op de kaart na een sprong"): built for web, iPhone and Android on branch place-name (6f630db97), not pushed. It waits for Hidde's own "push maar" in that session; 16's CI is finished, so it may go now. Android side not yet seen running. Ships in the apps with iPhone 1.0.9 / Android 17, with the new tree page.
+- **Open, found today**: on the iPhone simulator a jump from Ede to Munich stopped halfway (zoomed in at Freimann, list half up), also without the place-name change. Not seen on his Samsung. Needs looking at.
+- **For 17**: the saves are read once after sign-in (see 2026-12-16); Apple sign-in on Android could open as a half-height Custom Tab; Google on Android could use the native Credential Manager picker; Southern Live Oak has no Japanese name.
+
 ## 2026-12-17 reader judge: an app tree whose photograph has not arrived yet
 
 - Nothing went live this run. The one new row, tip:2657 (an app tree sent 09:24 UTC with a pin placed by hand in south Shropshire and no words), has no sighting or photograph on the server yet; the intake found nothing new. Verdict `lead`: it gets judged from the photograph when the intake files it.

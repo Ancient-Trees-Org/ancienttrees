@@ -7,9 +7,9 @@ Mac (`python3 scripts/android_release.py` maakt het .aab opnieuw). Dit begint
 pas als Google je identiteit heeft bevestigd.
 
 **Sinds 2026-11-24 het nieuwe account**: ontwikkelaar "Ancient Trees Map",
-account-id 6289749847935270102, ingelogd met het Workspace-adres op
+account-id 8701627533431398952, ingelogd met het Workspace-adres op
 ancienttrees.app
-(play.google.com/console/u/0/developers/6289749847935270102/home). De app heet
+(play.google.com/console/u/0/developers/8701627533431398952/home). De app heet
 nu `app.ancienttrees.map`; het oude account en `app.ancienttrees.android`
 zitten vast onder het uitgezette Gmail-account. Nooit beide apps tegelijk
 openbaar.
