@@ -207,6 +207,7 @@ Rung 2 applied (health.py exit 1). Smoke: the 2026-12-16 23:09 scheduled run fai
 - **SignInFormWalk's hang explained**: the test tapped a send button that was out of sight while the keyboard rose. It waits until the button stands still in sight; eleven first starts of eleven.
 - **Bundle 16 is built from 431df58aa** (sha256 684f093f), not uploaded; CI run 49834962991 is green on its second attempt. The first had SignedInRoundTrip red once (a saved tree not shown after reopening); 12 of 12 on the Mac since, cause not proven.
 - **For 17**: MainActivity reads the saves once after sign-in and asks again only on My trees, so one missed read at launch shows saved trees as not saved elsewhere. Ask again on every tab.
+- **For 17**: species names stay in the language the app started in. SpeciesShown.load runs once per catalogue, and the per-app language switch keeps the process (Hidde's Samsung, 2026-12-17: Japanese titles, "European Yew"; after a full restart Japanese). Keep the rows and pick the names per language when asked.
 - **Not in 16**: the redesigned tree page. It is a design (drafts/design-2026-12-14-tree-page), built nowhere yet.
 
 ## 2026-12-16 reader judge: the Carshalton Park lawn chestnut is a tree of its own
