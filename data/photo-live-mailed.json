@@ -4791,33 +4791,19 @@
    ]
   },
   "p_059130d03b77ebc67731b1b3": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-17",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "eaec114c-738f-4f86-a0f5-10ddf9dac009",
      "tree_id": "ach_001",
-     "tree_name": "The Skipinnish Oak",
-     "city": "Achnacarry",
-     "city_slug": "achnacarry",
-     "display_name": null,
-     "live": "2026-12-17"
+     "mailed": "2026-12-17"
     }
-   ],
-   "sent": []
+   ]
   },
   "p_df00ba826f2865861ce97d61": {
    "last": null,
-   "pending": [
-    {
-     "sighting_id": "5b6754ca-9057-4bf2-b452-73baaa0ad30b",
-     "tree_id": "gra_003",
-     "tree_name": "The Ginkgo of the Botanical Garden",
-     "city": "Granada",
-     "city_slug": "granada",
-     "display_name": null,
-     "live": "2026-12-17"
-    }
-   ],
+   "pending": [],
    "sent": []
   }
  },
