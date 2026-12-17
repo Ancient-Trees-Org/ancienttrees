@@ -79,56 +79,56 @@ T = {
                all="See all new trees", named="New {c}", country="New in your country", near="New near you",
                wrong="Not your country? <a>Change it</a>", nearsub="Close to trees you saved, visited or added",
                plus="Help us decide what to build next", plusp="We're working on Ancient Trees Plus. What would you like it to do that it doesn't do yet?",
-               tell="Tell us", why="You get this because you asked for our weekly tree mail.", off="Unsubscribe",
+               tell="Tell us", why="You signed up for our weekly tree mail.", allc="All trees {c}", map="See the map", off="Unsubscribe",
                settings="Email settings", privacy="Privacy", nl="the Netherlands", visitor="A visitor", like="Give a heart",
                pre="{a}, {b} and more"),
     "de": dict(h="{n} neue Bäume diese Woche", sub="Hinzugefügt von Menschen aus aller Welt.<br>Das sind unsere sechs Favoriten.",
                all="Alle neuen Bäume ansehen", named="Neu {c}", country="Neu in deinem Land", near="Neu in deiner Nähe",
                wrong="Nicht dein Land? <a>Ändern</a>", nearsub="Nah an Bäumen, die du gespeichert, besucht oder hinzugefügt hast",
                plus="Hilf uns zu entscheiden, was wir als Nächstes bauen", plusp="Wir arbeiten an Ancient Trees Plus. Was soll es können, was es noch nicht kann?",
-               tell="Sag es uns", why="Du bekommst diese Mail, weil du unsere wöchentliche Baum-Mail wolltest.", off="Abmelden",
+               tell="Sag es uns", why="Du hast dich für unsere wöchentliche Baum-Mail angemeldet.", allc="Alle Bäume {c}", map="Zur Karte", off="Abmelden",
                settings="E-Mail-Einstellungen", privacy="Datenschutz", nl="Niederlande", visitor="Ein Besucher", like="Ein Herz geben",
                pre="{a}, {b} und mehr"),
     "nl": dict(h="{n} nieuwe bomen deze week", sub="Toegevoegd door mensen over de hele wereld.<br>Dit zijn onze zes favorieten.",
                all="Bekijk alle nieuwe bomen", named="Nieuw {c}", country="Nieuw in jouw land", near="Nieuw bij jou in de buurt",
                wrong="Niet jouw land? <a>Wijzig het</a>", nearsub="Dicht bij bomen die je hebt bewaard, bezocht of toegevoegd",
                plus="Help ons kiezen wat we hierna bouwen", plusp="We werken aan Ancient Trees Plus. Wat zou je willen dat het kan, wat het nu nog niet kan?",
-               tell="Vertel het ons", why="Je krijgt deze mail omdat je om onze wekelijkse boommail vroeg.", off="Afmelden",
+               tell="Vertel het ons", why="Je hebt je aangemeld voor onze wekelijkse boommail.", allc="Alle bomen {c}", map="Bekijk de kaart", off="Afmelden",
                settings="E-mailinstellingen", privacy="Privacy", nl="Nederland", visitor="Een bezoeker", like="Geef een hartje",
                pre="{a}, {b} en meer"),
     "fr": dict(h="{n} nouveaux arbres cette semaine", sub="Ajoutés par des gens du monde entier.<br>Voici nos six préférés.",
                all="Voir tous les nouveaux arbres", named="Nouveau {c}", country="Nouveau dans votre pays", near="Nouveau près de chez vous",
                wrong="Ce n'est pas votre pays ? <a>Le changer</a>", nearsub="Près d'arbres que vous avez enregistrés, visités ou ajoutés",
                plus="Aidez-nous à choisir la suite", plusp="Nous préparons Ancient Trees Plus. Que voudriez-vous qu'il fasse et qu'il ne fait pas encore ?",
-               tell="Dites-nous", why="Vous recevez cet e-mail parce que vous avez demandé notre e-mail hebdomadaire sur les arbres.", off="Se désabonner",
+               tell="Dites-nous", why="Vous êtes inscrit à notre e-mail hebdomadaire sur les arbres.", allc="Tous les arbres {c}", map="Voir la carte", off="Se désabonner",
                settings="Réglages des e-mails", privacy="Confidentialité", nl="Pays-Bas", visitor="Un visiteur", like="Donner un cœur",
                pre="{a}, {b} et d'autres"),
     "es": dict(h="{n} árboles nuevos esta semana", sub="Añadidos por gente de todo el mundo.<br>Estos son nuestros seis favoritos.",
                all="Ver todos los árboles nuevos", named="Nuevo {c}", country="Nuevo en tu país", near="Nuevo cerca de ti",
                wrong="¿No es tu país? <a>Cámbialo</a>", nearsub="Cerca de árboles que guardaste, visitaste o añadiste",
                plus="Ayúdanos a decidir qué hacer ahora", plusp="Estamos preparando Ancient Trees Plus. ¿Qué te gustaría que hiciera que todavía no hace?",
-               tell="Cuéntanos", why="Recibes este correo porque pediste nuestro correo semanal de árboles.", off="Darse de baja",
+               tell="Cuéntanos", why="Te apuntaste a nuestro correo semanal de árboles.", allc="Todos los árboles {c}", map="Ver el mapa", off="Darse de baja",
                settings="Ajustes de correo", privacy="Privacidad", nl="Países Bajos", visitor="Un visitante", like="Dar un corazón",
                pre="{a}, {b} y más"),
     "it": dict(h="{n} nuovi alberi questa settimana", sub="Aggiunti da persone di tutto il mondo.<br>Ecco i nostri sei preferiti.",
                all="Vedi tutti i nuovi alberi", named="Novità {c}", country="Novità nel tuo paese", near="Novità vicino a te",
                wrong="Non è il tuo paese? <a>Cambialo</a>", nearsub="Vicino ad alberi che hai salvato, visitato o aggiunto",
                plus="Aiutaci a decidere cosa fare dopo", plusp="Stiamo preparando Ancient Trees Plus. Cosa vorresti che facesse che ancora non fa?",
-               tell="Diccelo", why="Ricevi questa mail perché hai chiesto la nostra mail settimanale sugli alberi.", off="Annulla l'iscrizione",
+               tell="Diccelo", why="Ti sei iscritto alla nostra mail settimanale sugli alberi.", allc="Tutti gli alberi {c}", map="Vedi la mappa", off="Annulla l'iscrizione",
                settings="Impostazioni email", privacy="Privacy", nl="Paesi Bassi", visitor="Un visitatore", like="Dai un cuore",
                pre="{a}, {b} e altri"),
     "pt": dict(h="{n} árvores novas esta semana", sub="Adicionadas por pessoas de todo o mundo.<br>Estas são as nossas seis favoritas.",
                all="Ver todas as árvores novas", named="Novidades {c}", country="Novidades no teu país", near="Novidades perto de ti",
                wrong="Não é o teu país? <a>Altera-o</a>", nearsub="Perto de árvores que guardaste, visitaste ou adicionaste",
                plus="Ajuda-nos a decidir o que fazer a seguir", plusp="Estamos a preparar o Ancient Trees Plus. O que gostavas que fizesse e ainda não faz?",
-               tell="Diz-nos", why="Recebes este email porque pediste o nosso email semanal de árvores.", off="Cancelar a subscrição",
+               tell="Diz-nos", why="Subscreveste o nosso email semanal de árvores.", allc="Todas as árvores {c}", map="Ver o mapa", off="Cancelar a subscrição",
                settings="Definições de email", privacy="Privacidade", nl="Países Baixos", visitor="Um visitante", like="Dar um coração",
                pre="{a}, {b} e mais"),
     "ja": dict(h="今週の新しい木：{n}本", sub="世界中の人が追加しました。<br>私たちのお気に入りの6本です。",
                all="新しい木をすべて見る", named="{c}新しい木", country="あなたの国の新しい木", near="お近くの新しい木",
                wrong="国が違いますか？<a>変更する</a>", nearsub="保存、訪問、追加した木の近く",
                plus="次に何を作るか、ご意見をください", plusp="Ancient Trees Plusを準備中です。今はまだできないことで、できるようになってほしいことは何ですか？",
-               tell="意見を送る", why="毎週の木のメールをご希望いただいたため、お送りしています。", off="配信停止",
+               tell="意見を送る", why="毎週の木のメールにご登録いただいています。", allc="{c}木をすべて見る", map="地図を見る", off="配信停止",
                settings="メール設定", privacy="プライバシー", nl="オランダ", visitor="訪問者", like="ハートを送る",
                pre="{a}、{b}ほか"),
 }
@@ -305,6 +305,13 @@ def page(path, lang):
     return path if lang == "en" else "/" + lang + path
 
 
+def country_page(names, iso):
+    """/netherlands and its like; only a country with a file in data/countries
+    has one (it exists in English alone)."""
+    slug = ((names.get(iso or "") or {}).get("en") or "").lower().replace(" ", "-")
+    return "/" + slug if slug and os.path.exists(os.path.join(ROOT, "data", "countries", slug + ".json")) else None
+
+
 def title(t, lang, titles):
     return (titles.get(t["id"]) or {}).get(lang) or t["name"]
 
@@ -379,9 +386,14 @@ def render(D, person):
         out += [rule % 40, f"<h2 {h2}>{e(head)}</h2>", f'<p style="margin:6px 0 24px;{sub % (14, 20)}">{line}</p>',
                 grid(ts, lang, D, city_only=kind == "country")]
         text += ["", head] + plain(ts)
+        more = country_page(names, person.get("iso")) if kind == "country" and c else None
+        label, path = (L["map"], page("/explore", lang)) if kind == "near" else (L["allc"].format(c=c), more)
+        if path:
+            out.append(button(label, link(path), quiet=True))
+            text += ["", f"{label}: {SITE}{path}"]
     if person.get("plus"):
         ask = link(page("/feed", lang), plus="mail")
-        out += [rule % (16 if person.get("block") else 40), f"<h2 {h2}>{e(L['plus'])}</h2>",
+        out += [rule % 40, f"<h2 {h2}>{e(L['plus'])}</h2>",
                 f'<p style="margin:8px 0 20px;{sub % (16, 24)}">{e(L["plusp"])}</p>', button(L["tell"], ask, quiet=True)]
         text += ["", L["plus"], L["plusp"], f"{L['tell']}: {ask}"]
     a = f'style="color:{SOFT};text-decoration:underline"'
