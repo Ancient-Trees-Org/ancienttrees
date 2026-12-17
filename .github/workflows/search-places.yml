@@ -41,7 +41,7 @@ jobs:
           psql "$PGURL" -v ON_ERROR_STOP=1 -c "create schema extensions; create role anon; create role authenticated; create role service_role bypassrls; grant usage on schema extensions, public to anon, authenticated, service_role"
           psql "$PGURL" -v ON_ERROR_STOP=1 -f supabase/search-places.sql
           psql "$PGURL" -v ON_ERROR_STOP=1 -f supabase/search-places.sql
-          psql "$PGURL" -v ON_ERROR_STOP=1 -c "\copy public.places from out/places/places.csv csv header" -c "\copy public.place_keys from out/places/keys.csv csv header" -c "analyze"
+          psql "$PGURL" -v ON_ERROR_STOP=1 -c "\copy public.places from out/places/places.csv with (format csv, header, force_not_null (region))" -c "\copy public.place_keys from out/places/keys.csv csv header" -c "analyze"
           psql "$PGURL" -c "select pg_size_pretty(pg_total_relation_size('public.places')) places, pg_size_pretty(pg_total_relation_size('public.place_keys')) keys"
       - name: What people asked
         run: python3 scripts/test_search_places.py --show
