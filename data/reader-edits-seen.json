@@ -1436,6 +1436,22 @@
     "species": "Sawtooth Oak"
    }
   },
+  "3a1ebb25-d7fe-47f3-a20c-3ae4d8192d74": {
+   "seen_at": "2026-12-17T00:41:51",
+   "tree": "colchester/cls_003",
+   "values": {
+    "age": "200",
+    "girth_cm": null,
+    "lat": 51.890195,
+    "lng": 0.903047,
+    "months": [
+     12
+    ],
+    "name": "Colchester Castle sycamore",
+    "note": "97c6d136dad84c0f",
+    "species": "Sycamore"
+   }
+  },
   "3bd8959a-5ec2-40ec-b6c1-c71fc977f6dd": {
    "seen_at": "2026-12-16T11:29:11",
    "tree": "varese/var_010",
