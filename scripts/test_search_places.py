@@ -52,7 +52,7 @@ def main():
         got, _ = ask(q)
         if not got or any(g[3] != land for g in got):
             bad.append("%s: not all in %s: %s" % (q, land, got))
-    for q, near, land in (("72500", "FR", "France"), ("10115", "DE", "Germany")):
+    for q, near, land in (("72500", "FR", "France"), ("10115", "DE", "Germany"), ("hackney", "GB", "United Kingdom")):
         got, _ = ask(q, near)
         if not got or got[0][3] != land:
             bad.append("%s near %s: %s" % (q, near, got))

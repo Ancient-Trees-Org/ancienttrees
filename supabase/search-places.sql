@@ -10,9 +10,9 @@
 -- visitors come from, and one function that reads what somebody typed.
 --
 --   search_places(q, n, near)   at most n rows (never more than 8), best
---                               first. `near` is a country code ("US") whose
---                               postcodes come first, since 72500 is a town in
---                               France and one in Arkansas.
+--                               first. `near` is the visitor's country ("US"),
+--                               whose places come first where a name or a
+--                               postcode is used in several.
 --
 -- Data: GeoNames (CC BY 4.0, credited on /sources), filled by
 -- scripts/places_load.py. Nothing about a person: no account, and what is
@@ -248,7 +248,9 @@ begin
            -- Its own name before one it only also goes by (Huntsville was once
            -- Twickenham).
            (why in ('exact', 'begins') and ' ' || place_key(o.name) like '% ' || k || '%') desc,
-           (why = 'exact' and (place_key(o.name) = k or place_key(o.name) like '% ' || k)) desc, o.pop desc, o.id
+           (why = 'exact' and (place_key(o.name) = k or place_key(o.name) like '% ' || k)) desc,
+           -- Hackney in London for a British visitor, not the one in Adelaide.
+           (why = 'exact' and place_in(o.code, array[upper(coalesce(near, ''))])) desc, o.pop desc, o.id
   limit most;
 end $$;
 

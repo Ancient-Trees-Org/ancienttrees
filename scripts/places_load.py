@@ -36,7 +36,7 @@ BASE = "https://caimvxiyrtifilimlkqw.supabase.co"
 
 # GeoNames' names where ours differ, so a row says what our pages say.
 COUNTRY = {"Czechia": "Czech Republic", "Türkiye": "Turkey", "Republic of Korea": "South Korea",
-           "The Netherlands": "Netherlands"}
+           "The Netherlands": "Netherlands", "Curacao": "Curaçao"}
 ALSO = {"GB": ["uk", "britain", "great britain"], "US": ["usa", "u s", "u s a", "america"],
         "NL": ["holland", "the netherlands"], "AE": ["uae"], "CZ": ["czechia"], "TR": ["turkiye"]}
 # The letters people write behind a town. GeoNames' own code is already that in
