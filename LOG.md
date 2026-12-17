@@ -9,6 +9,10 @@
 - Checked: the new walk AddTileWalk passes on an iPhone 17 Pro Max, an iPhone SE and the small Android phone (tile, German, dark on the SE, the sheet behind it, no tile at three). On the smallest Android phone the words sit behind the tab bar until you scroll; the plus shows.
 - Open bug, cause likely but not reproduced: on the screenshot's page the map stood about 1.5 km from that one tree, so no pin showed. My trees' map aims once; opened before the collection has arrived it aims at where you are and does not move when the trees come in (TreeMap.swift shouldAim, Collect.swift centreOfYours).
 
+## 2026-12-17 night run (15:34 UTC): Tokyo enrichment, nothing else on the ladder
+
+Rung 1 belongs to the reader judge (backlog clear, nothing over 24h). Rung 2: health.py's "deploy failure" was a string of runs cancelled by newer pushes, with a deploy in progress, so there was nothing to fix; the one open app bug (Android dead tap, feedback 2557) waits on build 16 by design. Press mail is quiet until 2027-01-05. Own research is paused, so I took enrichment: Tokyo, six trees, one gap closed (tok_027 best_time November, ginkgo colour); no register or measurement found for any of the six, 18 gaps recorded as dead ends for 90 days. reader_words: one 12-word mailed sentence (Brisbane poinciana) is a visitor's opinion, left alone.
+
 ## 2026-12-17 the weekly tree mail is built and goes out from Friday 18 December, 17:00
 
 scripts/weekly_mail.py makes it from the week's new reader trees, in eight languages, with two near each person or in their country; weekly-mail.yml runs it on Fridays from 17:00 (Claude picks the six photographs, BRIEF_WEEKLY_MAIL.md) and the knock starts it when GitHub drops the cron. Every mail carries an unsubscribe link that works without signing in (/account/unsubscribe). The heart in the mail gives a heart on the tree's page, "Tell us" opens the Plus question on the Feed. Hidde pasted supabase/weekly-mail.sql and said go after two test mails; unsubscribing was tested on the live database with our own test account. 74 people have it on. Stop it: START = None in weekly_mail.py.
