@@ -12,6 +12,7 @@ with places in it"). Fully automatic, nobody writes anything per week
     weekly_mail.py --render [--lang nl] [--country NL] [--plus]   a page in out/weekly/, sends nothing
     weekly_mail.py --who              counts per language and section, sends nothing
     weekly_mail.py --test-to <addr>   one real mail to one of OUR addresses
+    weekly_mail.py --report [--day 2026-12-18]   what an issue did: hearts, saves, taps, leavers
     weekly_mail.py --send             the issue; refuses before START
 
 What is in it:
@@ -201,10 +202,10 @@ def when(text):
     return datetime.datetime.strptime(text[:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=datetime.timezone.utc)
 
 
-def week(rows, trees, until, ours=lambda uid: False):
+def week(rows, trees, until, ours=lambda uid: False, days=7):
     """The week's new trees from the feed's rows, newest first: added by a
     stranger, on the map, with their photograph. One row per tree."""
-    since = until - datetime.timedelta(days=7)
+    since = until - datetime.timedelta(days=days)
     out, seen = [], set()
     for r in sorted(rows, key=lambda r: r["published_at"], reverse=True):
         at = when(r["published_at"])
@@ -218,12 +219,12 @@ def week(rows, trees, until, ours=lambda uid: False):
     return out
 
 
-def read_week(key, until=None):
+def read_week(key, until=None, days=7):
     import ours
     until = until or datetime.datetime.now(datetime.timezone.utc)
-    since = (until - datetime.timedelta(days=7)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    since = (until - datetime.timedelta(days=days)).strftime("%Y-%m-%dT%H:%M:%SZ")
     rows = api("/rest/v1/feed?select=*&kind=eq.tree&hidden=is.false&published_at=gte." + since, key) or []
-    trees = week(rows, all_trees(), until, ours.is_ours)
+    trees = week(rows, all_trees(), until, ours.is_ours, days)
     ids = ",".join({t["user"] for t in trees if t["user"]})
     prof = {p["user_id"]: p for p in (api("/rest/v1/profiles?select=user_id,display_name,avatar_url,public&user_id=in.(%s)" % ids, key) if ids else []) or []}
     hearts = {}
@@ -294,9 +295,11 @@ BODY = "font-family:Inter,'Helvetica Neue',Helvetica,Arial,sans-serif;"
 e = html.escape
 
 
-def link(path, **q):
+def link(path, spot, **q):
+    """`spot` says which part of the mail was tapped (utm_content, read by
+    --report); render() adds the issue's day as utm_campaign. Neither says who."""
     path, _, frag = path.partition("#")
-    q.update(utm_source="weekly", utm_medium="email")
+    q.update(utm_source="weekly", utm_medium="email", utm_content=spot)
     return SITE + path + ("&" if "?" in path else "?") + urllib.parse.urlencode(q) + ("#" + frag if frag else "")
 
 
@@ -322,13 +325,13 @@ def place(t, lang, names, city_only=False):
     return t["city"] if t["city"] == c else t["city"] + ("、" if lang == "ja" else ", ") + c
 
 
-def grid(ts, lang, D, city_only=False):
+def grid(ts, lang, D, spot, city_only=False):
     """Two a row, the profile in a row of its own so the hearts stand level."""
     L, rows = T[lang], []
 
     def card(t):
         n = title(t, lang, D["titles"])
-        return (f'<td class="c" width="50%" valign="top" style="padding:0"><a href="{e(link(t["url"]))}" style="color:{INK};text-decoration:none">'
+        return (f'<td class="c" width="50%" valign="top" style="padding:0"><a href="{e(link(t["url"], spot))}" style="color:{INK};text-decoration:none">'
                 f'<img src="{e(D["images"].get(t["key"], t["photo"]))}" width="252" alt="{e(n)}" style="display:block;width:100%;height:auto;border:0;border-radius:12px">'
                 f'<span class="n" style="display:block;{HEAD}font-size:16px;line-height:20px;padding-top:10px;color:{INK}">{e(n)}</span>'
                 f'<span style="display:block;{BODY}font-size:14px;line-height:20px;padding-top:2px;color:{SOFT}">{e(place(t, lang, D["names"], city_only))}</span></a></td>')
@@ -338,9 +341,9 @@ def grid(ts, lang, D, city_only=False):
         face = (f'<img src="{e(t["face"])}" width="24" height="24" alt="" style="display:block;width:24px;height:24px;border-radius:50%">'
                 if (t.get("face") or "").startswith("https://") else
                 f'<span style="display:block;width:24px;height:24px;border-radius:50%;background:#E6EDDC;color:{MOSS};text-align:center;{HEAD}font-size:12px;line-height:24px">{e(name[:1].upper())}</span>')
-        a = f'<a href="{e(link("/profile", u=t["user"]))}" style="color:{INK};text-decoration:none">' if t.get("who") and t.get("user") else "<span>"
+        a = f'<a href="{e(link("/profile", "profile", u=t["user"]))}" style="color:{INK};text-decoration:none">' if t.get("who") and t.get("user") else "<span>"
         z = "</a>" if a.startswith("<a") else "</span>"
-        heart = link(t["url"], like=t["key"])
+        heart = link(t["url"], "heart", like=t["key"])
         return (f'<td valign="top" style="padding:0 0 16px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="table-layout:fixed"><tr>'
                 f'<td width="30" style="padding:10px 0">{a}{face}{z}</td>'
                 f'<td style="{BODY}font-size:13px;line-height:24px;padding:10px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{a}{e(name)}{z}</td>'
@@ -363,17 +366,17 @@ def render(D, person):
     """(subject, html, text). D is the issue; person {lang, block, iso, plus, off}."""
     lang = person["lang"]
     L, names = T[lang], D["names"]
-    settings = link("/account/settings")
+    settings = link("/account/settings", "settings")
     h1 = L["h"].format(n=D["count"])
     two = [title(t, lang, D["titles"]) for t in D["best"][:2]]
     pre = L["pre"].format(a=two[0], b=two[1])
     h2 = f'class="h2" style="margin:0;text-wrap:balance;{HEAD}font-size:22px;line-height:27px;text-align:center;color:{INK}"'
     sub = f"{BODY}font-size:%dpx;line-height:%dpx;text-align:center;color:{SOFT}"
     rule = f'<div style="border-top:1px solid {LINE};font-size:0;line-height:0;height:0;margin:%dpx 0 40px">&nbsp;</div>'
-    out = [f'<p style="margin:0 0 20px"><a href="{e(link("/"))}"><img src="{SITE}/apple-touch-icon.png" width="48" height="48" alt="Ancient Trees" style="display:block;margin:0 auto;border:0;border-radius:12px"></a></p>',
+    out = [f'<p style="margin:0 0 20px"><a href="{e(link("/", "logo"))}"><img src="{SITE}/apple-touch-icon.png" width="48" height="48" alt="Ancient Trees" style="display:block;margin:0 auto;border:0;border-radius:12px"></a></p>',
            f'<h1 style="margin:0;text-wrap:balance;{HEAD}font-size:30px;line-height:35px;text-align:center;color:{INK}">{e(h1)}</h1>',
-           f'<p style="margin:8px 0 28px;text-wrap:balance;{sub % (16, 24)}">{L["sub"]}</p>', grid(D["best"], lang, D),
-           button(L["all"], link(page("/feed", lang)))]
+           f'<p style="margin:8px 0 28px;text-wrap:balance;{sub % (16, 24)}">{L["sub"]}</p>', grid(D["best"], lang, D, "best"),
+           button(L["all"], link(page("/feed", lang), "all"))]
     text = [h1, L["sub"], ""]
     plain = lambda ts: [f"{title(t, lang, D['titles'])}, {place(t, lang, names)}\n{SITE}{t['url']}" for t in ts]
     text += plain(D["best"]) + ["", f"{L['all']}: {SITE}{page('/feed', lang)}"]
@@ -383,15 +386,15 @@ def render(D, person):
         head = L["near"] if kind == "near" else L["named"].format(c=c) if c else L["country"]
         line = L["nearsub"] if kind == "near" else L["wrong"].replace("<a>", f'<a href="{e(settings)}" style="color:{MOSS}">')
         out += [rule % 40, f"<h2 {h2}>{e(head)}</h2>", f'<p style="margin:6px 0 24px;{sub % (14, 20)}">{line}</p>',
-                grid(ts, lang, D, city_only=kind == "country")]
+                grid(ts, lang, D, kind, city_only=kind == "country")]
         text += ["", head] + plain(ts)
         more = country_page(names, person.get("iso")) if kind == "country" and c else None
         label, path = (L["map"], page("/explore", lang)) if kind == "near" else (L["allc"].format(c=c), more)
         if path:
-            out.append(button(label, link(path), quiet=True))
+            out.append(button(label, link(path, kind + "-all"), quiet=True))
             text += ["", f"{label}: {SITE}{path}"]
     if person.get("plus"):
-        ask = link(page("/feed", lang), plus="mail")
+        ask = link(page("/feed", lang), "plus", plus="mail")
         out += [rule % 40, f"<h2 {h2}>{e(L['plus'])}</h2>",
                 f'<p style="margin:8px 0 20px;{sub % (16, 24)}">{e(L["plusp"])}</p>', button(L["tell"], ask, quiet=True)]
         text += ["", L["plus"], L["plusp"], f"{L['tell']}: {ask}"]
@@ -408,7 +411,8 @@ def render(D, person):
            f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" bgcolor="{PAGE}"><tr><td class="page" align="center" style="padding:0">'
            f'<table role="presentation" width="600" cellpadding="0" cellspacing="0" style="width:100%;max-width:600px"><tr><td class="card" bgcolor="#FFFFFF" style="background:#FFFFFF;padding:32px 20px 40px">'
            + "".join(out) + f'</td></tr><tr><td style="padding:28px 20px 48px;{BODY}font-size:13px;line-height:21px;text-align:center;color:{SOFT}">{foot}</td></tr></table></td></tr></table></body></html>')
-    return h1, doc, "\n".join(text)
+    day = "&utm_campaign=" + D["day"]
+    return h1, doc.replace("&amp;utm_content=", e(day) + "&amp;utm_content="), "\n".join(text).replace("&utm_content=", day + "&utm_content=")
 
 
 # ---- people -------------------------------------------------------------------------
@@ -581,7 +585,7 @@ def send(D, key, day):
                 continue
             brake.sent(to)
             n += 1
-            log["sent"].append({"issue": day, "user": uid, "at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")})
+            log["sent"].append({"issue": day, "user": uid, "trees": [t["id"] for t in (p["block"] or (0, []))[1]], "at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")})
             with open(SENT, "w", encoding="utf-8") as fh:
                 json.dump(log, fh, indent=1)
             if n % mail_brake.STEP == 0:
@@ -590,17 +594,79 @@ def send(D, key, day):
     if not why:
         os.makedirs(ISSUES, exist_ok=True)
         with open(issue_file(day), "w", encoding="utf-8") as fh:
-            json.dump({"new": D["count"], "best": [t["id"] for t in D["best"]], "sent": len(done) + n}, fh, indent=1)
+            json.dump({"new": D["count"], "best": [t["id"] for t in D["best"]], "keys": [t["key"] for t in D["best"]], "sent": len(done) + n}, fh, indent=1)
     return 1 if why else 0
+
+
+def ga_taps(day):
+    """{spot: sessions} from Google Analytics: only people who accepted the
+    cookie bar, and no tap that opened the app; a comparison, never a count."""
+    import ga_report
+    c = ga_report.creds()
+    if not c:
+        return None
+    rows = ga_report._report(ga_report._token(c), {
+        "dateRanges": [{"startDate": day, "endDate": "today"}],
+        "dimensions": [{"name": "sessionManualAdContent"}], "metrics": [{"name": "sessions"}],
+        "dimensionFilter": {"filter": {"fieldName": "sessionCampaignName", "stringFilter": {"value": day}}}})
+    return {r[0]: int(float(r[1])) for r in rows or []}
+
+
+def tally(sent, first, best, seen, off, plus, taps, week_end):
+    """The lines of --report, from plain rows, so the sum can be tested.
+    `seen` = {"hearts"|"saves"|"visits": [(user, tree, at)]}; only what a
+    receiver did with a tree in their own mail after it was sent counts."""
+    got = {r["user"]: (when(r["at"]), set(best) | set(r.get("trees") or [])) for r in sent}
+    lines, did, n = [], set(), max(len(got), 1)
+    for what, rows in seen.items():
+        hit = [(u, t) for u, t, at in rows if u in got and t in got[u][1] and got[u][0] <= when(at) <= week_end]
+        did |= {u for u, _ in hit}
+        in_best = sum(t in best for _, t in hit)
+        lines.append(f"{what:22s} {len(hit)} by {len({u for u, _ in hit})} people ({in_best} on the six, {len(hit) - in_best} on their own two)")
+    left = {u for u, at in off if u in got and got[u][0] <= when(at) <= week_end}
+    top = [f"mailed                 {len(got)}" + (" (the first issue)" if first else ""),
+           f"did something          {len(did)} ({len(did) / n:.0%})"]
+    out = top + lines + [f"unsubscribed           {len(left)} ({len(left) / n:.1%})", f"Plus answers           {plus}"]
+    if taps is None:
+        return out + ["taps on the website    not readable here"]
+    return out + ["taps on the website    " + (", ".join(f"{k} {v}" for k, v in sorted(taps.items(), key=lambda x: -x[1])) or "none seen")
+                  + " (cookie bar accepted only; a tap that opens the app is not in it)"]
+
+
+def report(key, day):
+    """What one issue did in the seven days after it. No open or click
+    tracking: nobody is followed, the counts are what people did with the trees."""
+    it, log = load(issue_file(day), None), load(SENT, {"sent": []})["sent"]
+    sent = [r for r in log if r["issue"] == day]
+    if not it or not sent:
+        return f"weekly mail: nothing sent for {day} on this machine (private_store.py pull first)"
+    start = min(when(r["at"]) for r in sent)
+    since = start.strftime("%Y-%m-%dT%H:%M:%SZ")
+    trees = {t["key"]: t["id"] for t in read_week(key, start + datetime.timedelta(hours=6), 8)}
+    rows = lambda path: api(path, key) or []
+    seen = {"hearts": [(r["user_id"], trees.get(r["photo_id"]), r["created_at"]) for r in rows("/rest/v1/photo_likes?select=user_id,photo_id,created_at&created_at=gte." + since)]}
+    for what, table in (("saves", "saves"), ("visits", "visited")):
+        seen[what] = [(r["user_id"], r["tree_id"], r["created_at"]) for r in rows(f"/rest/v1/{table}?select=user_id,tree_id,created_at&created_at=gte." + since)]
+    off = [(r["user_id"], r["at"]) for r in rows("/rest/v1/mail_consent_log?select=user_id,at&topic=eq.weekly&turned_on=is.false&at=gte." + since)]
+    end = start + datetime.timedelta(days=7)
+    plus = len([r for r in rows("/rest/v1/plus_answers?select=created_at&opened_from=eq.mail&created_at=gte." + since) if when(r["created_at"]) <= end])
+    try:
+        taps = ga_taps(day)
+    except Exception as x:  # noqa: BLE001  the rest of the report stands without it
+        print(f"weekly mail: Google Analytics did not answer ({type(x).__name__})")
+        taps = None
+    first = not any(r["issue"] < day for r in log)
+    return "\n".join([f"Weekly tree mail of {day}, seven days"] + tally(sent, first, it["best"], seen, off, plus, taps, end))
 
 
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    for f in ("due", "gather", "check-pick", "render", "who", "send", "plus"):
+    for f in ("due", "gather", "check-pick", "render", "report", "who", "send", "plus"):
         ap.add_argument("--" + f, action="store_true")
     ap.add_argument("--lang", default="en", choices=LANGS)
     ap.add_argument("--country", default="GB")
     ap.add_argument("--test-to")
+    ap.add_argument("--day", help="for --report: the issue, else the last one")
     a = ap.parse_args(argv)
     if a.due:
         return 0 if due() else 1
@@ -617,6 +683,9 @@ def main(argv=None):
         print("weekly mail: no SUPABASE_SERVICE_KEY here")
         return 1
     day = issue_day()
+    if a.report:
+        print(report(key, a.day or day))
+        return 0
     if a.gather:
         trees = read_week(key)
         sheets(trees)
