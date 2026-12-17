@@ -90,8 +90,11 @@ const add = `${icon("plus-circle", "bold")}<span>Add</span>`;
             <h1 id="own-name">A tree</h1>
             <p class="tree-place" id="own-place-row" hidden><span class="tree-place-district" id="own-place"></span></p>
             <!-- Pending while it waits for our look (Hidde, 2026-12-14; TreeDetail.swift mine-awaits),
-                 the page's yellow pending card. -->
-            <div class="et-pending" id="own-awaits" hidden><b>Pending</b><span>If it's worth a detour, we'll put it on the map for everyone.</span></div>
+                 one card shape with the two below it, the clock included (2026-12-17). -->
+            <div class="own-status own-wait" id="own-awaits" hidden>
+              <Fragment set:html={icon("clock-counter-clockwise")} />
+              <div><b>Pending</b><span>If it's worth a detour, we'll put it on the map for everyone.</span></div>
+            </div>
             <!-- After our look, not on the map: where it is and that it still can (Hidde, 2026-12-14). -->
             <div class="own-status own-only" id="own-only" hidden>
               <Fragment set:html={icon("tree")} />
@@ -215,8 +218,7 @@ const add = `${icon("plus-circle", "bold")}<span>Add</span>`;
     document.getElementById('own-note').textContent = note;
     document.getElementById('own-note-wrap').hidden = !note;
     document.getElementById('own-found').hidden = row.status !== 'published';
-    // Sightings.awaitsLook: only yours, not yet looked at. After our look a
-    // tree we did not take is simply yours, and nothing is said.
+    // Sightings.awaitsLook: only yours, not yet looked at.
     document.getElementById('own-awaits').hidden =
       !(!row.tree_id && (row.status === 'mine' || row.status === 'sent'));
     // Sightings.onlyYours: looked at (held or declined), not on the map.

@@ -40,6 +40,9 @@ data class LaunchArgs(val args: List<String>, val testSession: String? = null) {
     /** -mine-demo: two of your own trees, drawn, nothing sent (Sightings.seedDemo). */
     val mineDemo: Boolean get() = "-mine-demo" in args
 
+    /** -mine-status=checking: the first demo tree after our look (Sightings.seedDemo). */
+    val mineStatus: String get() = value("-mine-status") ?: "mine"
+
     /** -lane=want: My trees opens on Want to visit. */
     val laneWant: Boolean get() = "-lane=want" in args
 

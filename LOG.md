@@ -1,6 +1,13 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-17 session: the "Pending" and "Only in your trees" cards looked at on every screen
+
+- **Looked at** (Hidde: "Ja, loop ze na"): Pending, Only in your trees and First find on the own tree page, and the Pending label on the profile's grid. iPhone SE and 17 Pro Max, one Android emulator, English plus a Dutch and a German card; the website at 375 and 1280 on the live page with a stand-in row in the browser, since no real account was used. The line on the sheet right after Save was not walked.
+- **Changed** (website): the Pending card has the clock and the same shape as the other two, as in the mock-up he approved. The phones were right already.
+- **Fixed**: a tree we turned down (`rejected`) kept saying Pending in its owner's trees, one reader's for two months; `sightings_link.py` now ends the wait for `rejected` as it did for `held`, at the next knock. A `duplicate` still says Pending: its tree is on the map, so "Only in your trees" would be untrue.
+- **Tests**: the rule per status in MyTreesTests (iPhone) and MyTreesTest (Android), the turned-down tree in test_sightings_link_held.py, and `-mine-status=checking` on both phones with a new sweep screen `own-tree-only`.
+
 ## 2026-12-17 night shift (Mac): tests, iPhone and Android both green on main
 
 - Started at 11:04 instead of 03:00, past its 06:45 stop, so no simulator or emulator was started and no code changed; this part only read the runs on GitHub. The evening list was empty.

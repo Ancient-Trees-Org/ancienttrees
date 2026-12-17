@@ -203,6 +203,13 @@ def drop_public_copies_of_gone_accounts(dry):
           % (len(gone), "would go (dry)" if dry else "taken down"))
 
 
+# The judge looked and it did not go on the map. A rejected lead counts too
+# (2026-12-17: one stood on "Pending" for two months in its owner's trees,
+# because only "held" ended the wait). A duplicate does not: its tree IS on the
+# map, and "Only in your trees" would be untrue.
+LOOKED_AT = ("held", "rejected")
+
+
 def held_to_mark(leads, rows):
     """Ids of sightings the judge held as a lead whose row still says mine or
     sent. feed() (supabase/feed-live.sql) shows mine/sent/published shares as
@@ -213,7 +220,7 @@ def held_to_mark(leads, rows):
     shows checked posts only, never had it (Hidde, 2026-12-11: "ik zie geen
     palm"). A lead that later goes live is linked to published by main()."""
     held = {l.get("sighting_id") for l in leads
-            if l.get("status") == "held" and l.get("sighting_id")}
+            if l.get("status") in LOOKED_AT and l.get("sighting_id")}
     return sorted(r["id"] for r in rows
                   if r.get("id") in held and r.get("status") in ("mine", "sent"))
 
@@ -224,7 +231,7 @@ def mark_held(dry):
             leads = json.load(fh).get("leads") or []
     except (OSError, ValueError):
         return
-    ids = sorted({l.get("sighting_id") for l in leads if l.get("status") == "held"
+    ids = sorted({l.get("sighting_id") for l in leads if l.get("status") in LOOKED_AT
                   and re.fullmatch(r"[0-9a-fA-F-]{36}", l.get("sighting_id") or "")})
     rows = []
     for i in range(0, len(ids), 100):

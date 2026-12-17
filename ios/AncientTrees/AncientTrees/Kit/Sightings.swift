@@ -385,7 +385,16 @@ final class Sightings {
     /// pin, keeps its shape and reads against a map.
     private func seedDemo() {
         let args = ProcessInfo.processInfo.arguments
-        guard args.contains("-mine-demo"), all.isEmpty else { return }
+        guard args.contains("-mine-demo") else { return }
+        // -mine-status=checking: the first tree after our look, so the "Only
+        // in your trees" card can be looked at (2026-12-17: it had shipped seen
+        // in a mock-up only). Set on every launch, since the demo trees outlive
+        // one; without the argument the tree is Pending.
+        defer {
+            let raw = args.first(where: { $0.hasPrefix("-mine-status=") })?.dropFirst(13)
+            update(Self.demoIDs[0], status: raw.flatMap { Status(rawValue: String($0)) } ?? .mine)
+        }
+        guard all.isEmpty else { return }
         var lat = 52.3731, lng = 4.8922
         if let at = args.first(where: { $0.hasPrefix("-at=") })?.dropFirst(4) {
             let parts = at.split(separator: ",")

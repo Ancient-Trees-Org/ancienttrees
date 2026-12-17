@@ -288,6 +288,31 @@ struct RecordingATreeOfYourOwn {
                 "an edit waited for the next sync, or a draft left the phone: \(pushed)")
     }
 
+    /// Pending while a tree waits for our look, "Only in your trees" after a
+    /// look that did not map it, and never both or either on a tree of ours,
+    /// a draft or an unsure one (Hidde, 2026-12-14).
+    @Test func yourOwnTreeSaysWhereItStands() {
+        func tree(_ status: Sightings.Status, treeId: String? = nil, draft: Bool? = nil,
+                  unsureOf: [String]? = nil) -> Sightings.Sighting {
+            var s = Sightings.Sighting(id: UUID(), treeId: treeId, name: "The oak", note: "",
+                                       lat: -31.5, lng: 116.5)
+            s.status = status; s.draft = draft; s.unsureOf = unsureOf
+            return s
+        }
+        for status in [Sightings.Status.mine, .sent] {
+            #expect(tree(status).awaitsLook && !tree(status).onlyYours)
+        }
+        for status in [Sightings.Status.checking, .declined] {
+            #expect(!tree(status).awaitsLook && tree(status).onlyYours)
+        }
+        #expect(!tree(.published).awaitsLook && !tree(.published).onlyYours)
+        for status in [Sightings.Status.mine, .sent, .checking, .published, .declined] {
+            for s in [tree(status, treeId: "per_001"), tree(status, draft: true), tree(status, unsureOf: ["per_001"])] {
+                #expect(!s.awaitsLook && !s.onlyYours, "\(status) said something on a tree that is not simply yours")
+            }
+        }
+    }
+
     /// A library photo without a date is filed at the moment it was picked,
     /// and says so; the camera's moment and a file's own date are the
     /// photograph's (2026-11-20: a summer photo picked in November was filed
