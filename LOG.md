@@ -1,6 +1,11 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-17 night run (GitHub), eighth attempt: nothing workable, claims clear
+
+- Pulled, no claims standing, 0 READY leads, own research paused, reader backlog empty. health.py's only red is three open APP BUG rows (Dutch species search, Android dead tap, Perth count), all waiting on app builds or the reader's confirmation, not doable from a CI runner. Shipped 0 trees.
+- For Hidde: the morning package (ochtendpakket, qa, pers) is still missing.
+
 ## 2026-12-17 night run (GitHub), seventh attempt: nothing workable, claims clear
 
 - Pulled, no claims standing, 0 READY leads, prepare.py names only stale or id-clashing verified files (duplicates of live trees, not write work), own research paused. Open app BUG rows (Dutch species search, Perth count) are app builds, not doable here. Shipped 0 trees.
