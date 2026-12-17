@@ -6266,6 +6266,28 @@ def check_readers_content_is_in_the_html():
     return problems
 
 
+def check_the_sources_never_show_our_own_notes():
+    """Hidde, 2026-12-17, on "On-site visit 2026-10-15: the tree photographed
+    behind its fence" under Sources: "is this info really relevant to show?".
+    How a tree reached us stays in the data (site/src/lib/tree-sources.ts)."""
+    if not DIST.exists():
+        return []
+    note = re.compile(r"on-?site (visit|check)\b|\((sighting|submission|feedback|tip)[ -]"
+                      r"|photographed by (a|the) reader|sent by a reader|reader's (photograph|tip|note|app)", re.I)
+    out = []
+    for f in sorted((ROOT / "data" / "cities").glob("*.json")):
+        city = DIST / f.stem
+        if not city.is_dir():
+            continue
+        for page in sorted(city.glob("*/index.html")) + sorted(city.glob("*.html")):
+            m = re.search(r'<section class="td-section tree-sources".*?</section>', page.read_text("utf-8"), re.S)
+            hit = m and note.search(re.sub(r"<[^>]+>", " ", m.group(0)))
+            if hit:
+                out.append(f"{f.stem}: {page.relative_to(DIST)} shows our own note under Sources ({hit.group(0)!r}); "
+                           "extend ownNote() or withoutHandling() in site/src/lib/tree-sources.ts")
+    return out
+
+
 def check_readers_content_is_in_the_built_pages():
     """The built side of check_readers_content_is_in_the_html(): when the
     deploy fetched notes, tree pages carry them; when pages carry our own
@@ -6320,6 +6342,7 @@ def main():
         # run wrote a raw account id into _sightings.json, the push went
         # through, and every deploy failed on it for over an hour).
         check_no_reader_traces_in_the_repo,
+        check_the_sources_never_show_our_own_notes,
         check_no_daily_cap_on_reader_mail,
         # Bruce, 2026-12-04: one wrong column emptied My trees for a day.
         check_the_web_reads_columns_that_exist,

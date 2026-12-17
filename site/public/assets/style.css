@@ -4750,6 +4750,10 @@ body:has(.tree-page) { padding-bottom: calc(70px + env(safe-area-inset-bottom));
   main.content-page.tree-page.td-tall { grid-template-columns: min(450px, 44%) minmax(0, 1fr); column-gap: 48px; }
   .tree-page.td-tall > .td-hero { grid-column: 1; grid-row: 3; }
   .tree-page.td-tall > .td-body { grid-column: 2; grid-row: 3; margin-top: 12px; }
+  /* Under a wide photograph the story has its column to itself: folded, it
+     left a hole beside the notes (Barcelona's cheesewood). */
+  .tree-page:not(.td-tall) .td-story-wrap.is-collapsed .td-story { max-height: none; -webkit-mask-image: none; mask-image: none; }
+  .tree-page:not(.td-tall) .td-story-more { display: none; }
   /* Under the photograph the tree's year, beside it the notes and the way
      there. A tree without a year has a short column (no seasons either), so
      all of it stands beside the photograph. */

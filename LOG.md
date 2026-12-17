@@ -27,6 +27,8 @@ Live on the website: the search field finds villages from 500 people, counties, 
 
 - **Changed** (website; Hidde: "moet die note niet veel hoger en belangrijker", "de kaart kan ook altijd op deze plek blijven"): on a large screen the notes, or the ask for one, stand above Getting there; a tree without a year has story, notes and Getting there all beside its tall photograph, where half the page stood empty. The map is the small one in the photograph's corner at every width, and a press swaps it with the photograph.
 - **The small map** shows a plain dot and 1.5 km around the tree, 4:3, instead of a full pin filling 100 metres ("de pin is te groot en te pixelig - de kaart is verkeerde verhouding").
+- **Sources show sources** (Hidde, on "On-site visit 2026-10-15: the tree photographed behind its fence": "is this info really relevant to show?"): our visits and how a tree reached us (a reader's photograph, tip or mail, its date and number) stay in the data and leave the page; a sign or plaque stays, without who photographed it. A tree with nothing else says "A visitor's photograph of the tree" or "Our own visit to the tree". qa `check_the_sources_never_show_our_own_notes()`.
+- Under a wide photograph the story stands open on a large screen: folded, it left a hole beside the notes.
 - **The chosen pin** on every website map is 52 px, was 51: the odd size stood on half a pixel and blurred. It stays large and green; he saw a white and a near-black one beside it.
 - pagecheck.py's tree view walk presses the corner map first, then checks the same things as before.
 
