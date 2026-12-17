@@ -1,6 +1,14 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-17 session: sixteen of Hidde's own trees are live
+
+- **New on the map**, from the photographs on his own account that stood on Pending, on his word ("als jij ze goed vindt mogen ze live"): six in Tokyo (tok_025 to tok_030), four in Baarn (brn_009 to brn_012), two in Kagoshima (kag_017, kag_018) and one each in Nara (nra_020), Taketa (tkt_003), Kyoto (kyo_023) and Fukuoka (fuk_020). Our own trees, so under APP FIRST they are in the app and pins on the web maps, without a web page of their own.
+- **Best stories**: the camphor planted where Emperor Meiji's coffin stood in 1912 (the sign in the photograph says so), the ginkgo in the school song of Ushigome Third Junior High, and the beech beside the Wintertuin in Baarn, matched to the national register (no. 1696954).
+- **The doubtful sixteenth went live too**: the name plate on its trunk reads センダン, a chinaberry.
+- **Open on the page**: the species of nra_020 and tkt_003; the pages ask. No age is given where no source has one.
+- City texts keep their numbers, which count trees with a web page. Titles are in seven languages.
+
 ## 2026-12-17 reader judge: the Skipinnish Oak has its first photograph and a true pin
 
 - **Live**: a reader's photograph of the Skipinnish Oak (Achnacarry, ach_001, UK Tree of the Year 2024) is now its lead. It is the tree's first photograph: the huge mossy, burred trunk and twisting limbs among Sitka spruce, in May leaf. The reader gets the standard "on the page" mail.

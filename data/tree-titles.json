@@ -7339,6 +7339,46 @@
 "pt": "O plátano da câmara municipal",
 "ja": "市庁舎のプラタナス"
 },
+"brn_009": {
+"en": "The Beech by the Wintertuin",
+"nl": "De beuk bij de Wintertuin",
+"de": "Die Buche am Wintertuin",
+"fr": "Le hêtre du Wintertuin",
+"es": "El haya del Wintertuin",
+"it": "Il faggio del Wintertuin",
+"pt": "A faia do Wintertuin",
+"ja": "ウィンタータインのブナ"
+},
+"brn_010": {
+"en": "The Sweet Gum by the Colonnade",
+"nl": "De amberboom bij de Colonnade",
+"de": "Der Amberbaum an der Kolonnade",
+"fr": "Le copalme de la colonnade",
+"es": "El liquidámbar de la columnata",
+"it": "Il liquidambar del colonnato",
+"pt": "O liquidâmbar da colunata",
+"ja": "コロネードのモミジバフウ"
+},
+"brn_011": {
+"en": "The Sweet Gum on the Cantonspark Lawn",
+"nl": "De amberboom op het gazon van het Cantonspark",
+"de": "Der Amberbaum auf der Wiese im Cantonspark",
+"fr": "Le copalme de la pelouse du Cantonspark",
+"es": "El liquidámbar del césped del Cantonspark",
+"it": "Il liquidambar sul prato del Cantonspark",
+"pt": "O liquidâmbar do relvado do Cantonspark",
+"ja": "カントンス公園の芝生のモミジバフウ"
+},
+"brn_012": {
+"en": "The Willow on the Eem",
+"nl": "De wilg aan de Eem",
+"de": "Die Weide an der Eem",
+"fr": "Le saule de l'Eem",
+"es": "El sauce del Eem",
+"it": "Il salice sull'Eem",
+"pt": "O salgueiro do Eem",
+"ja": "エーム川のヤナギ"
+},
 "brp_001": {
 "en": "Gniewko Oak",
 "nl": "De Gniewko-eik",
@@ -17279,6 +17319,16 @@
 "it": "Il ginkgo del santuario Sakurai",
 "pt": "O ginkgo do santuário de Sakurai"
 },
+"fuk_020": {
+"en": "The Camphor of Tenjin Central Park",
+"nl": "De kamferboom van het Tenjin Central Park",
+"de": "Der Kampferbaum im Tenjin Central Park",
+"fr": "Le camphrier du Tenjin Central Park",
+"es": "El alcanforero del Tenjin Central Park",
+"it": "L'albero della canfora del Tenjin Central Park",
+"pt": "A canforeira do Tenjin Central Park",
+"ja": "天神中央公園のクスノキ"
+},
 "ful_001": {
 "en": "Old Tjikko",
 "nl": "Old Tjikko",
@@ -23939,6 +23989,26 @@
 "it": "Il canforo inclinato del parcheggio di Shiroyama",
 "pt": "A canforeira inclinada do parque de estacionamento de Shiroyama"
 },
+"kag_017": {
+"en": "The Akou of Waterfront Park",
+"nl": "De akou van het Waterfront Park",
+"de": "Der Akou im Waterfront Park",
+"fr": "L'akou du Waterfront Park",
+"es": "El akou del Waterfront Park",
+"it": "L'akou del Waterfront Park",
+"pt": "O akou do Waterfront Park",
+"ja": "ウォーターフロントパークのアコウ"
+},
+"kag_018": {
+"en": "The Chinaberry of Tenjin-baba",
+"nl": "De Chinese kralenboom van Tenjin-baba",
+"de": "Der Zedrachbaum von Tenjin-baba",
+"fr": "Le margousier de Tenjin-baba",
+"es": "El cinamomo de Tenjin-baba",
+"it": "L'albero dei rosari di Tenjin-baba",
+"pt": "O cinamomo de Tenjin-baba",
+"ja": "天神馬場のセンダン"
+},
 "kan_001": {
 "en": "The Chinquapins of Dogata",
 "ja": "堂形のシイノキ",
@@ -25638,6 +25708,16 @@
 "it": "La zelkova del castello di Nijo",
 "pt": "A zelkova do castelo de Nijo",
 "ja": "二条城のケヤキ"
+},
+"kyo_023": {
+"en": "The Cherry of Tatsumi Daimyojin",
+"nl": "De kers van Tatsumi Daimyojin",
+"de": "Die Kirsche am Tatsumi Daimyojin",
+"fr": "Le cerisier de Tatsumi Daimyojin",
+"es": "El cerezo de Tatsumi Daimyojin",
+"it": "Il ciliegio di Tatsumi Daimyojin",
+"pt": "A cerejeira de Tatsumi Daimyojin",
+"ja": "辰巳大明神の桜"
 },
 "kyw_001": {
 "en": "Firehouse Museum Mamey",
@@ -35058,6 +35138,16 @@
 "es": "El gran ginkgo del santuario Haraedo",
 "it": "Il grande ginkgo del santuario Haraedo",
 "pt": "O grande ginkgo do santuário de Haraedo"
+},
+"nra_020": {
+"en": "The Propped Tree of Nigatsu-do",
+"nl": "De gestutte boom van de Nigatsu-do",
+"de": "Der gestützte Baum am Nigatsu-do",
+"fr": "L'arbre étayé du Nigatsu-do",
+"es": "El árbol apuntalado del Nigatsu-do",
+"it": "L'albero puntellato del Nigatsu-do",
+"pt": "A árvore escorada do Nigatsu-do",
+"ja": "二月堂の支柱の古木"
 },
 "nrd_001": {
 "en": "Gerichtslinde (Neuenrade)",
@@ -48949,6 +49039,16 @@
 "pt": "A árvore do santuário de Tenman, Katakase",
 "ja": "カタカセ天満神社の木"
 },
+"tkt_003": {
+"en": "The Tree on the Wall of Oka Castle",
+"nl": "De boom op de muur van kasteel Oka",
+"de": "Der Baum auf der Mauer der Burg Oka",
+"fr": "L'arbre sur le mur du château d'Oka",
+"es": "El árbol sobre el muro del castillo de Oka",
+"it": "L'albero sul muro del castello di Oka",
+"pt": "A árvore sobre a muralha do castelo de Oka",
+"ja": "岡城跡の石垣の木"
+},
 "tku_001": {
 "en": "Kalm's Oak",
 "nl": "De eik van Kalm",
@@ -49578,6 +49678,66 @@
 "es": "La gran zelkova del acceso a Ōkunitama",
 "it": "La grande zelkova del viale dell'Ōkunitama",
 "pt": "A grande zelkova do caminho de Ōkunitama"
+},
+"tok_025": {
+"en": "The Camphor of Emperor Meiji's Funeral Site",
+"nl": "De kamferboom op de plek van keizer Meiji's uitvaart",
+"de": "Der Kampferbaum am Ort der Trauerfeier für Kaiser Meiji",
+"fr": "Le camphrier du site des funérailles de l'empereur Meiji",
+"es": "El alcanforero del lugar del funeral del emperador Meiji",
+"it": "L'albero della canfora del luogo dei funerali dell'imperatore Meiji",
+"pt": "A canforeira do local do funeral do imperador Meiji",
+"ja": "葬場殿址のクスノキ"
+},
+"tok_026": {
+"en": "The Himalayan Cedar of Shinjuku Gyoen",
+"nl": "De himalayaceder van Shinjuku Gyoen",
+"de": "Die Himalaya-Zeder im Shinjuku Gyoen",
+"fr": "Le cèdre de l'Himalaya du Shinjuku Gyoen",
+"es": "El cedro del Himalaya de Shinjuku Gyoen",
+"it": "Il cedro dell'Himalaya di Shinjuku Gyoen",
+"pt": "O cedro-do-himalaia de Shinjuku Gyoen",
+"ja": "新宿御苑のヒマラヤスギ"
+},
+"tok_027": {
+"en": "The Great Ginkgo of Ushigome Third Junior High",
+"nl": "De grote ginkgo van de Derde Middelbare School van Ushigome",
+"de": "Der große Ginkgo der Dritten Mittelschule Ushigome",
+"fr": "Le grand ginkgo du collège Ushigome n° 3",
+"es": "El gran ginkgo de la escuela secundaria Ushigome n.º 3",
+"it": "Il grande ginkgo della scuola media Ushigome n. 3",
+"pt": "O grande ginkgo da Escola Ushigome n.º 3",
+"ja": "牛込第三中学校の大銀杏"
+},
+"tok_028": {
+"en": "The Ginkgo at Shinjuku Gate",
+"nl": "De ginkgo bij de Shinjuku-poort",
+"de": "Der Ginkgo am Shinjuku-Tor",
+"fr": "Le ginkgo de la porte Shinjuku",
+"es": "El ginkgo de la puerta Shinjuku",
+"it": "Il ginkgo della porta Shinjuku",
+"pt": "O ginkgo do portão de Shinjuku",
+"ja": "新宿門のイチョウ"
+},
+"tok_029": {
+"en": "The Ginkgo of the Tamagawa Josui Walk",
+"nl": "De ginkgo aan het wandelpad langs de Tamagawa Josui",
+"de": "Der Ginkgo am Tamagawa-Josui-Weg",
+"fr": "Le ginkgo de la promenade Tamagawa Josui",
+"es": "El ginkgo del paseo Tamagawa Josui",
+"it": "Il ginkgo della passeggiata Tamagawa Josui",
+"pt": "O ginkgo do passeio Tamagawa Josui",
+"ja": "玉川上水散歩道のイチョウ"
+},
+"tok_030": {
+"en": "The Burred Zelkova of Meiji Jingu Gaien",
+"nl": "De knoestige zelkova van Meiji Jingu Gaien",
+"de": "Die knorrige Zelkove im Meiji Jingu Gaien",
+"fr": "Le zelkova noueux du Meiji Jingu Gaien",
+"es": "La zelkova nudosa de Meiji Jingu Gaien",
+"it": "La zelkova nodosa di Meiji Jingu Gaien",
+"pt": "A zelkova nodosa de Meiji Jingu Gaien",
+"ja": "明治神宮外苑のこぶケヤキ"
 },
 "tol_001": {
 "en": "The Tolpuddle Martyrs Tree",
