@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-17 night run, sixth attempt: nothing shipped
+
+No claims stood. The one READY lead is still the camellia tip (2670), the reader judge's. `--pending` holds only stale files, id clashes and near-duplicates, so there is nothing to write. Own research is paused. The iOS "schedule failures" are mostly runs cancelled by newer pushes. Nothing published.
+
 ## 2026-12-17 night run, fifth attempt (17:45 UTC): nothing shipped
 
 Rung 1 left to the reader judge (backlog green). Health red only on two open app bugs (Android dead tap, Perth count): both have their fixes on main and wait for build 16 and the readers' confirmation, so there is nothing for a run to change. One READY lead, the Bremen camellia (tip 2670), still has no photograph, so it is not judged blind. The one unused mailed sentence (Brisbane poinciana, bne_023) is already told by the page's story. pagegaps lists Tōtara as missing although data/species/totara.json exists (name-matching with the macron, worth a look). Own research paused. Nothing published.
