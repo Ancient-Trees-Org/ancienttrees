@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-17 night run, third attempt: nothing to ship
+
+- Claims: none. READY leads: 0. Verified but unpublished: 2 (taiwan, wexford), under the six-tree minimum for a write pass; the rest of passcheck --pending is stale files and id collisions. Own research paused. Smoke fix c783c1e7c still unconfirmed: the 23:09 failure (no map canvas) predates it, workflow dispatch is 403 from here. iOS timeout and app BUG rows stay with the Mac.
+
 ## 2026-12-17 night run, later attempt: nothing to ship
 
 - No claims standing, READY leads 0, own research paused, enrich has nothing to do. health.py rung 2 names only work that needs a simulator or device (iOS CI timeout, Android freeze, Perth count, Seasons viewer on the phones), plus build 52's exit rate. The smoke fix of c783c1e7c is still unconfirmed (last scheduled run was skipped). The web side of the Seasons viewer already filters by season (`data-open-all` in TreeDetail.astro); no web change made.
