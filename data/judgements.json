@@ -130,6 +130,28 @@
    "agreed": null
   },
   {
+   "id": "sight:13c9f6e8-8b9f-4188-8ad2-28ce425bea6b",
+   "seen": "2026-12-17",
+   "kind": "photo of a tree we map",
+   "tree": "Handsworth Park black poplar",
+   "city": "Birmingham",
+   "species": "Black Poplar (Populus nigra)",
+   "photo": "out/sightings/13c9f6e8-8b9f-4188-8ad2-28ce425bea6b.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 31,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Black Poplar (Populus nigra)"
+   },
+   "verdict": "publish",
+   "reason": "Looked at the photograph: the big ivy-clad black poplar in Handsworth Park in winter light, GPS 31 m from our confirmed pin, camera facing it from the south. Now the lead photograph of hwp_001, which had none.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:60f9ae3d-1082-4ab1-b5e0-e458670b4b0d",
    "seen": "2026-12-16",
    "kind": "photo of a tree we map",

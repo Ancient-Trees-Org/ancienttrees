@@ -1,6 +1,12 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-17 reader judge: Handsworth Park black poplar has its first photograph
+
+- A reader's app photograph of the Handsworth Park black poplar (Birmingham, hwp_001) is now its lead: the big ivy-clad trunk in winter light, the phone's GPS 31 m south of our confirmed pin, filed as `bare`. The page had no photograph before; the reader was mailed that it is on the page.
+- Nothing else waiting: no copyright notices, reports, note checks, reader edits or new feedback; `reader_backlog.py --unjudged` empty at start and end. The 33 old `status: "lead"` rows in _sightings.json are our own account's test photos and retired 2026-09 Nara/Kyushu leads, untouched as before.
+- For Hidde: nothing new.
+
 ## 2026-12-17 night run (GitHub), fourth attempt: nothing shipped
 
 - No claims standing, 0 READY leads. Of the 470 "awaiting a writer" trees only one is genuinely unpublished: wxf_001 (Wexford Main Street pollard lime), a register-only record with a 100 m grid pin, no photo and no recognition line, so it is not findable and was left. Taiwan's lul_001 is already live in lulin. Nothing dispatched; own research stays paused.

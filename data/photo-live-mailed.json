@@ -3775,7 +3775,17 @@
   },
   "p_08293df73d646dc2b1163407": {
    "last": "2026-12-06",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "13c9f6e8-8b9f-4188-8ad2-28ce425bea6b",
+     "tree_id": "hwp_001",
+     "tree_name": "Handsworth Park black poplar",
+     "city": "Birmingham",
+     "city_slug": "birmingham",
+     "display_name": null,
+     "live": "2026-12-17"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "fbd22ea4-4570-46a8-a4ce-51adcbd45d45",
