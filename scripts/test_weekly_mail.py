@@ -94,10 +94,19 @@ ok("nobody's country without two trees", w.second_block(far, [], "IT", names) is
 ok("country when nothing is near", w.second_block(far, [(0, 0)], "GB", names)[0] == "country")
 ok("nothing known, no block", w.second_block(far, [], None, names) is None)
 
+# what an issue did
+at = "2026-12-18T16:10:00+00:00"
+sent = [dict(user="a", at=at, trees=["t9"]), dict(user="b", at=at, trees=[])]
+out = "\n".join(w.tally(sent, True, ["t1"], {"hearts": [("a", "t1", "2026-12-18T18:00:00"), ("a", "t9", "2026-12-18T18:00:00"), ("b", "t9", "2026-12-19T18:00:00"),
+      ("b", "t1", "2026-12-18T10:00:00"), ("x", "t1", "2026-12-19T10:00:00"), ("b", "t1", "2026-12-30T10:00:00")]},
+      [("b", "2026-12-18T17:00:00"), ("x", "2026-12-18T17:00:00")], 3, {"best": 4}, w.when("2026-12-25T16:10:00")))
+ok("a heart counts once: a receiver's, on a tree of their own mail, after it, within the week", "hearts                 2 by 1 people (1 on the six, 1 on their own two)" in out, out)
+ok("leavers among receivers only", "unsubscribed           1 (50.0%)" in out and "did something          1 (50%)" in out, out)
+
 # the mail, in every language
 INN = w.load(str(ROOT / "data" / "mail-countries.json"), {})["in"]
 ok("every country is said in all eight", all(set(v) == set(w.LANGS) for v in INN.values()))
-D = dict(count=12, best=best, fit=fit, images={}, names=names, titles={}, **{"in": INN})
+D = dict(day="2026-12-18", count=12, best=best, fit=fit, images={}, names=names, titles={}, **{"in": INN})
 for lang in w.LANGS:
     off = w.off_link("tok", lang)
     s, doc, text = w.render(D, dict(lang=lang, iso="GB", block=("country", fit[:2]), plus=True, off=off))
@@ -109,6 +118,7 @@ for lang in w.LANGS:
 s, doc, text = w.render(D, dict(lang="en", iso="GB", block=None, plus=False, off="https://x/off"))
 ok("no block, no Plus when not for them", "New in" not in doc and "Plus" not in doc)
 s, doc, _ = w.render(D, dict(lang="en", iso="GB", block=("country", fit[:2]), plus=False, off="x"))
+ok("every tap says which issue and which part", all(x in doc for x in ("utm_campaign=2026-12-18&amp;utm_content=best", "utm_content=country", "utm_content=heart", "utm_content=all")) and doc.count("utm_content") == doc.count("utm_campaign"))
 ok("the United Kingdom", "New in the United Kingdom" in doc)
 ok("a private person is a visitor and has no link", "A visitor" in doc and "u=u0" not in doc and "u=u2" not in doc)
 names.update(NL={"en": "Netherlands"}, LU={"en": "Luxembourg"})
