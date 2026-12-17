@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-17 night run (06:11 window): same picture, nothing shipped
+
+Rung 2 again. Smoke's 12-16 23:09 failure is five missing map canvases at once (aarhus city, a tree page, explore, a country), so a runner WebGL flake; live page check and deploy are green. Re-dispatch still 403 for this token, so a Mac or Hidde session must re-run it. iOS still fails only the TRAIL on 'Collect', Mac work. Open WEB bug (Seasons tile): the website half is already fixed in 15a832818; the row stays open for the iPhone and Android rows. Shelf: 0 READY leads, own research paused, enrich nothing to do. No tree work, nothing committed but this entry. For Hidde: Dependabot branches astro 7.5.0 and supabase-js 2.120.0 still wait for a CI build and a hand merge.
+
 ## 2026-12-17 night run (04:10 window): rung 2 read, nothing fixable from this runner
 
 Rung 2 applied (health.py exit 1). Smoke: the 2026-12-16 23:09 scheduled run failed on missing map canvases only (aarhus city, a tree page, explore, a country), while the five scheduled runs before it passed with the same code and the hourly live page check is green; looks like a flaky WebGL start on the runner, not the page. I could not re-run it: `gh workflow run smoke.yml` is refused for this token (HTTP 403). iOS: four scheduled runs in a row fail only the "Does it line up" step, TRAIL on StaticText 'Collect' (a label running past the right edge); needs the simulator, so it is the Mac's (appfit.py). Own research is paused and prepare.py has 0 READY leads, so no tree work this window. Nothing shipped.
