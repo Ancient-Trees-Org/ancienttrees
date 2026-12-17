@@ -1,6 +1,12 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-17 session: the Google page brake reads the live site again
+
+- **What was wrong**: the brake that keeps a burst of new pages away from Google compares each build with the live sitemap, and our site answers 403 to a request with Python's default name. Both halves (thin_pages.py's release lane, qa.py's page-burst check) skipped themselves; the 12:24 build's log shows it. `gsc_inspect.py` and `ambassador.py` had the same fault.
+- **Fixed** (Hidde: "Ja, repareer de rem"): all four read through `scripts/live_site.py`. qa's `check_our_own_site_is_read_by_name()` refuses the bare form, and a brake that cannot read the site now shows as a warning on the build's own page.
+- Read against the live site: 22 new pages for Google in the next build, under the 70. The limits did not change.
+
 ## 2026-12-17 reader judge: the terebinth of the Serres d'Auteuil goes live
 
 - **New tree**: paris/par_081, The Terebinth of the Serres d'Auteuil, from the same reader who sent the catalpa and magnolia there today. Their photograph is the lead: the whole tree, bare in winter, beside the glasshouse, with the City of Paris sign at its foot. It is the same leaning trunk shown on the City of Paris register sheet 113571, which classes the tree for its botanical rarity and its size. The pin is the register's coordinate (the reader's phone fix was 7 m away, so the pin is confirmed). The text comes from the sheet. The French overlay has the tree, the titles are in seven languages, and the Paris tree counts went up (English and French).

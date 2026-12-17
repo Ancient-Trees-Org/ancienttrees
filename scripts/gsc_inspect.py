@@ -114,8 +114,8 @@ def wanted():
     (2026-10-28, Hidde asked whether a crawl request could help; it can only
     help a wanted page Google has not indexed, so this names them)."""
     try:
-        with urllib.request.urlopen(f"{BASE}/sitemap.xml", timeout=30) as r:
-            locs = re.findall(r"<loc>([^<]+)</loc>", r.read().decode("utf-8"))
+        import live_site
+        locs = sorted(live_site.sitemap_urls(timeout=30))
     except Exception as e:  # noqa: BLE001
         print(f"gsc_inspect: live sitemap unreadable ({e.__class__.__name__})")
         return []

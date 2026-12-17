@@ -4226,6 +4226,15 @@ def check_approved_photos_reach_the_feed():
     return failures
 
 
+def check_our_own_site_is_read_by_name():
+    """Our site refuses (403) a request with Python's default User-Agent, so a
+    bare urlopen of our own domain always fails, and the Google page brake
+    skipped itself on it unseen (2026-12-17). Read it through live_site.py."""
+    bare = re.compile(r"""urlopen\(\s*f?(?:["']https://ancienttrees\.app|["']\{BASE(?:_URL)?\}|BASE(?:_URL)?\s*\+)""")
+    return ["scripts/%s: urlopen of our own site without a name gets a 403; use live_site.read()" % f.name
+            for f in sorted((ROOT / "scripts").glob("*.py")) if bare.search(f.read_text(encoding="utf-8"))]
+
+
 def check_index_grows_with_the_trees():
     """The Google demotion of 2026-09-28, as a gate (Hidde, 2026-10-02: "hoe
     zorgen we dat we nooit meer deze google fout maken").
@@ -4267,11 +4276,10 @@ def check_index_grows_with_the_trees():
                    "set is back in the index. Noindex it (data/noindex.json) or ask Hidde."
                    % (len(built), trees, len(built) / trees, PAGES_PER_TREE))
     try:
-        import urllib.request
-        with urllib.request.urlopen("https://ancienttrees.app/sitemap.xml", timeout=20) as r:
-            live = set(re.findall(r"<loc>([^<]+)</loc>", r.read().decode("utf-8", "replace")))
+        import live_site
+        live = live_site.sitemap_urls()
     except Exception as e:  # the live site being down must not stop a fix to it
-        print("qa: live sitemap unreadable (%s), page-burst check skipped" % e)
+        live_site.warn("qa: live sitemap unreadable (%s), page-burst check skipped" % e)
         return out
     new = sorted(built - live)
     if live and len(new) > NEW_URLS_PER_DEPLOY:
@@ -6307,6 +6315,7 @@ def main():
         DIST = args.dist.resolve()
 
     SOURCE_ONLY = [
+        check_our_own_site_is_read_by_name,
         # Before the push, not only after the build (2026-11-17: a reader judge
         # run wrote a raw account id into _sightings.json, the push went
         # through, and every deploy failed on it for over an hour).
@@ -6641,6 +6650,7 @@ def main():
     failures += check_one_face_per_city()
     failures += check_sitemap_dates()
     failures += check_index_grows_with_the_trees()
+    failures += check_our_own_site_is_read_by_name()
     failures += check_no_name_promise(pages)
     failures += check_tree_count_claims(pages)
     failures += check_tree_photo_dimensions(pages)

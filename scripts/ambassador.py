@@ -445,8 +445,8 @@ def _tree_urls():
     if _FEED_URLS is None:
         _FEED_URLS = {}
         try:
-            with urllib.request.urlopen(BASE_URL + "/api/trees.json", timeout=30) as r:
-                d = json.load(r)
+            import live_site
+            d = json.loads(live_site.read("/api/trees.json", timeout=30))
             for t in (d.get("trees") if isinstance(d, dict) else d) or []:
                 if t.get("id") and t.get("url"):
                     _FEED_URLS[t["id"]] = t["url"]
