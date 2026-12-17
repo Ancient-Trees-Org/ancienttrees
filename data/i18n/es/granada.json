@@ -1,11 +1,11 @@
 {
  "_note": "Spanish overlay for Granada, hand-written 2026-09-10 from data/cities/granada.json, written around 'árboles singulares', the term Spain's own catalogues and Granada's own scattered research actually use, rather than a literal rendering of 'ancient trees'. Text only: every coordinate, photo, licence and pin stays in data/cities/granada.json.",
  "city": "Granada",
- "title": "Árboles singulares de Granada: 9, de la Alhambra al Realejo",
- "meta_description": "Los diez árboles más notables de Granada: el ciprés de 440 años que plantó San Juan de la Cruz, las secuoyas del Generalife, la robinia del Cuarto Real.",
+ "title": "Árboles singulares de Granada, de la Alhambra al Realejo",
+ "meta_description": "Los árboles más notables de Granada: el ciprés de 440 años que plantó San Juan de la Cruz, las secuoyas del Generalife, la robinia del Cuarto Real.",
  "intro": "Granada planta sus árboles como levanta sus jardines: detrás de una tapia, dentro de un convento, ladera arriba de un palacio. Un poeta místico plantó un ciprés con sus manos mientras era prior en el Carmen de los Mártires. Dos siglos más tarde, en la Alhambra, se midió una secuoya que resultó anterior a la descripción científica de su propia especie. Entre el bosque de la Alhambra y los cármenes del Albaicín, esta lista se apoya en la investigación dispersa sobre los árboles singulares de la ciudad, porque Granada nunca ha reunido un catálogo propio.",
  "question_title": "¿Cuál es el árbol más antiguo de Granada? Unos 440 años",
- "question_meta": "El árbol más antiguo de Granada es un ciprés de unos 440 años del Carmen de los Mártires, plantado por San Juan de la Cruz. Su historia y ocho más.",
+ "question_meta": "El árbol más antiguo de Granada es un ciprés de unos 440 años del Carmen de los Mártires, plantado por San Juan de la Cruz. Su historia y más.",
  "question_answer": "El árbol más antiguo documentado de Granada es el ciprés de San Juan de la Cruz, en el Carmen de los Mártires, plantado por el místico y poeta carmelita entre 1582 y 1588, durante los años en que fue prior allí, lo que le da unos 440 años. Crece dentro del jardín público y gratuito de la Antequeruela Alta, a un paseo corto de la Alhambra.",
  "question_context": "Granada no tiene un registro municipal de arbolado como sí lo tienen otras ciudades, así que esta lista se apoya en investigación dispersa: un reportaje de revista sobre doce árboles singulares repartidos por la ciudad, la documentación patrimonial de la propia Alhambra y el Generalife, y los registros del Jardín Botánico de la Universidad de Granada sobre sus ejemplares fundacionales. Dentro de ese conjunto, el ciprés de San Juan de la Cruz del Carmen de los Mártires es el que está datado con más precisión, gracias a una estancia documentada de seis años (1582-1588) del místico carmelita y no a una estimación más vaga. Algunas fuentes populares redondean su edad hasta los 500 años; aquí se usa la cifra más prudente y mejor documentada, la ligada al tiempo que San Juan de la Cruz pasó realmente en el convento, que aun así es anterior a las secuoyas del Generalife o al ginkgo del jardín botánico, plantaciones ambas del siglo XIX. El jardín es gratuito y está abierto al público, a un paseo corto de la Alhambra.",
  "faq": [
@@ -106,6 +106,13 @@
    "age_estimate": "Centenario, nunca datado",
    "access": "Gratuito, en el sendero público de la Vereda de la Estrella en Sierra Nevada; el camino pasa bajo el árbol a una media hora a pie (2,3 km) del inicio en el Barranco de San Juan, al que se llega por carretera desde Güéjar Sierra.",
    "story": "El camino de la Vereda de la Estrella pasa justo por debajo de este castaño, a unos dos kilómetros del río San Juan, por encima de Güéjar Sierra. La gente lo llama El Abuelo. Los mineros de las minas de la Estrella pasaban por aquí cada día, y los pastores siguen pasando con sus rebaños. En el siglo XVIII también pasaban los presos que llevaban de Granada a Almería, por la Cuesta de los Presidiarios, un kilómetro más adelante.\n\nCon las décadas el árbol ha quedado casi colgado de sus propias raíces sobre el camino, y un muro bajo de piedra evita que se caiga. La guía del parque lo llama centenario y recomienda el otoño, cuando cambian de color los castaños y los arces del camino."
+  },
+  "gra_014": {
+   "name": "La sófora del Jardín Botánico",
+   "species": "Árbol de las pagodas (Styphnolobium japonicum)",
+   "age_estimate": "más de 170 años, según el listado del jardín de 1856",
+   "access": "Gratuito, abierto en días laborables de la universidad.",
+   "story": "Esta sófora es la planta más antigua del Jardín Botánico de la Universidad de Granada, y aparece ya en un listado de las plantaciones del jardín de 1856. El jardín es de 1840 y se hizo sobre la antigua huerta de un colegio jesuita, en el centro de la ciudad.\n\nLas sóforas llegaron a Europa en el siglo XVIII como árboles de sombra para los paseos urbanos. Se reconocen por el fruto, unas vainas estranguladas entre semilla y semilla como un collar de cuentas."
   }
  }
 }

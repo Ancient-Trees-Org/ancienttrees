@@ -3,9 +3,9 @@
   "country": "Spain",
   "status": "needs_curation",
   "intro": "Granada plants its trees the way it builds its gardens: behind walls, inside monastery grounds, up palace hillsides, rarely as an afterthought. A mystic poet planted one with his own hands while awaiting canonisation of a very different kind. A tree measured decades before botanists had formally described its own species grows two centuries downhill of that. Between the Alhambra's forest and the private carmenes of the Albaicin, this list draws on the city's own scattered singular-tree research rather than any single register, because Granada, unusually for a city this documented, has never compiled one.",
-  "meta_description": "Granada's ten most remarkable trees, from a 440-year-old cypress planted by a mystic poet to Generalife sequoias older than their own species' discovery.",
+  "meta_description": "Granada's most remarkable trees, from a 440-year-old cypress planted by a mystic poet to Generalife sequoias older than their own species' discovery.",
   "question_answer": "Granada's oldest documented tree is the cypress of San Juan de la Cruz at the Carmen de los Martires, planted by the Carmelite mystic and poet between 1582 and 1588 during his time as prior there, making it roughly 440 years old. It grows inside the free public garden on Antequeruela Alta, a short walk from the Alhambra.",
-  "question_meta": "Granada's oldest tree: a 440-year-old cypress at Carmen de los Martires, planted by poet San Juan de la Cruz. Its story and eight more remarkable trees.",
+  "question_meta": "Granada's oldest tree: a 440-year-old cypress at Carmen de los Martires, planted by poet San Juan de la Cruz. Its story and more remarkable trees.",
   "question_context": "Granada has no single municipal tree register the way some cities do, so this list draws on scattered research: a magazine-published survey of twelve singular trees across the city, the Alhambra and Generalife's own heritage documentation, and the University of Granada Botanical Garden's records of its own founding-era specimens. Within that combined pool, the cypress of San Juan de la Cruz at Carmen de los Martires is the one most precisely dated, on the strength of a documented six-year residency (1582-1588) by the Carmelite mystic, rather than a vaguer estimate. Some popular sources round the tree's age up to 500 years; this site uses the more conservative, better-documented figure tied to San Juan de la Cruz's own recorded time at the convent, itself older than the Generalife's own sequoias or the botanical garden's ginkgo, both 19th century plantings by comparison. The garden is free and open to the public, a short walk from the Alhambra.",
   "faq": [
     {
@@ -484,6 +484,73 @@
         "label": "chestnuts in spiny burs, ripe in October",
         "kind": "fruit"
       }
+    },
+    {
+      "id": "gra_014",
+      "name": "The Sophora of the Botanical Garden",
+      "species": "Japanese Pagoda Tree (Styphnolobium japonicum)",
+      "age_estimate": "over 170 years, on the garden's plant list of 1856",
+      "age_min": 170,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Jardín Botánico de la Universidad de Granada, Calle Duquesa, 18001 Granada",
+        "latitude": 37.17755,
+        "longitude": -3.60215,
+        "neighbourhood": "Centro"
+      },
+      "location_site": "Jardín Botánico de la Universidad de Granada",
+      "story": "This pagoda tree is the oldest plant in the University of Granada's botanical garden, already on a list of the garden's plantings from 1856. The garden dates from 1840 and was laid out on the old vegetable garden of a Jesuit college, in the centre of the city.\n\nSophoras came to Europe in the eighteenth century as shade trees for city promenades. You can tell one by its fruit, pods pinched between the seeds like a string of beads.",
+      "verified_sources": [
+        "https://jardinbotanico.ugr.es/secciones/ejemplares-destacados (University of Granada Botanical Garden, notable specimens: the garden's sophora is the oldest plant of its plantings, already on a list of 1856)",
+        "Label at the foot of the tree by the University of Granada Botanical Garden ('Sophora japonica L. / Sófora'), photographed by a reader 2026-12-17"
+      ],
+      "access": "Free, open on university working days",
+      "how_to_recognise": "A tall pagoda tree above the garden's cactus beds, a fan palm close beside it, with the garden label 'Sophora japonica L. / Sófora' at the foot of its trunk.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/gra_014-sophora-of-the-botanical-garden.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "turning",
+        "source": "contributor",
+        "contributor_user_id": "p_df00ba826f2865861ce97d61",
+        "sighting_id": "ded9c0da-d5fb-4443-8bb3-aadd94bcc174",
+        "note": "Photographed by a reader and sent through the app (2026-12-17); viewed and approved on 2026-12-17: a tall old pagoda tree in autumn yellow rising above the cactus beds of a labelled botanical garden, a fan palm and a tall pine beside it, the garden's buildings behind; daylight, colour. Their second photograph is the garden label at the foot of its trunk: 'Fabaceae / Sophora japonica L. / Sófora / E. DE ASIA'. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "curation_status": "flagged",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "named site",
+        "sighting_id": "ded9c0da-d5fb-4443-8bb3-aadd94bcc174",
+        "date": "2026-12-17",
+        "note": "The reader named the botanical garden by the cathedral and photographed the garden's label at the trunk; the location stored in the photograph fell about 250 m north-west, on Calle Gran Capitán, outside the garden, while the same reader's ginkgo photograph the same day placed itself inside it (gra_003). The pin marks the garden."
+      },
+      "found_by_reader": {
+        "sighting_id": "ded9c0da-d5fb-4443-8bb3-aadd94bcc174",
+        "date": "2026-12-17"
+      },
+      "verify_notes": "2026-12-17 reader judge: sent by a reader through the app (ded9c0da-d5fb-4443-8bb3-aadd94bcc174). Photograph viewed: a tall old pagoda tree in autumn yellow rising above the cactus beds of a labelled botanical garden, a fan palm and a tall pine beside it, the garden's buildings behind; daylight, colour. Their second photograph is the garden label at the foot of its trunk: 'Fabaceae / Sophora japonica L. / Sófora / E. DE ASIA'. The garden's own page names a single sophora as its oldest plant, on a list of 1856; the label at this trunk names the species. Published under the closed list for a reader's tree.",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/gra_014-the-sophora-of-the-botanical-garden-ded9c0da-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_df00ba826f2865861ce97d61",
+          "sighting_id": "ded9c0da-d5fb-4443-8bb3-aadd94bcc174-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-17 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     }
   ]
 }

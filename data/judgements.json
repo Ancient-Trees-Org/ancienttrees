@@ -307,6 +307,78 @@
    "agreed": null
   },
   {
+   "id": "sight:1f609344-7ba8-4516-8e22-e37497a37d02",
+   "seen": "2026-12-17",
+   "kind": "photo of a tree we map",
+   "tree": "The Ginkgo of the Serres d'Auteuil",
+   "city": "Paris",
+   "species": "Ginkgo (Ginkgo biloba)",
+   "photo": "out/sightings/1f609344-7ba8-4516-8e22-e37497a37d02.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 2,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Ginkgo (Ginkgo biloba)"
+   },
+   "verdict": "publish",
+   "reason": "The Jardin botanique panel at par_065 (Ginkgo biloba, 22 m, planted 1895, male); in the gallery behind the trunk photo, and its facts read into the story and verify_notes.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:d059be94-d370-4c8f-9232-980bf3b228e4",
+   "seen": "2026-12-17",
+   "kind": "photo of a tree we map",
+   "tree": "The Ginkgo of the Serres d'Auteuil",
+   "city": "Paris",
+   "species": "Ginkgo (Ginkgo biloba)",
+   "photo": "out/sightings/d059be94-d370-4c8f-9232-980bf3b228e4.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Ginkgo (Ginkgo biloba)"
+   },
+   "verdict": "publish",
+   "reason": "The whole old ginkgo, bare in winter, from its foot into the crown before the garden building; GPS 0 m from our pin. Now the lead photograph of par_065, which had none.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:ded9c0da-d5fb-4443-8bb3-aadd94bcc174",
+   "seen": "2026-12-17",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Granada",
+   "city": null,
+   "species": "Japanese Pagoda Tree (Styphnolobium japonicum)",
+   "photo": "p_df00ba826f2865861ce97d61/DED9C0DA-D5FB-4443-8BB3-AADD94BCC174.jpg",
+   "reader_note": "Tred in Granada botanical garden near cathedral ",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Japanese Pagoda Tree (Styphnolobium japonicum)"
+   },
+   "verdict": "publish",
+   "reason": "A tall old sophora in autumn yellow above the cactus beds of the University of Granada's botanical garden, its label at the trunk; the garden's own page names it the oldest plant there, on a list of 1856. Live as granada/gra_014, pin approximate on the garden (photo GPS fell 250 m outside it).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:60f9ae3d-1082-4ab1-b5e0-e458670b4b0d",
    "seen": "2026-12-16",
    "kind": "photo of a tree we map",

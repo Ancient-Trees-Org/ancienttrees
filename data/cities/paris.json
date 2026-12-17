@@ -2142,7 +2142,8 @@
       },
       "verified_sources": [
         "https://capgeo.sig.paris.fr/PdfEtImages/ArbresRemarquables/PDF/136527.pdf",
-        "https://www.paris.fr/photos/13-arbres-classes-remarquables-25"
+        "https://www.paris.fr/photos/13-arbres-classes-remarquables-25",
+        "Panel 'L'arbre aux 40 écus' at the tree by the Jardin botanique de Paris (PatrimoineS!), photographed by a reader 2026-12-17"
       ],
       "official_register": {
         "name": "Arbres remarquables de Paris (Ville de Paris), no. 136527",
@@ -2152,7 +2153,7 @@
       "transport": "Porte d'Auteuil (M10), about 3 minutes' walk.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "The French call the ginkgo the tree of forty crowns, arbre aux quarante écus. By tradition the name goes back to the price a Parisian paid for the first ginkgos brought into France.\n\nThe city dates this one to 1895, a few years before the garden is usually said to have been made. It is 24 metres tall and 4.34 metres round. Ginkgos belong to a line of trees older than the dinosaurs. They stay green late into autumn, turn butter yellow in a few days and then drop their leaves almost all at once.",
+      "story": "The French call the ginkgo the tree of forty crowns, arbre aux quarante écus. By tradition the name goes back to the price a Parisian paid for the first ginkgos brought into France.\n\nThe city dates this one to 1895, a few years before the garden is usually said to have been made. It is 24 metres tall and 4.34 metres round; the botanical garden's panel at its foot says 22 metres, and calls it a young man in ginkgo terms, a male tree. Ginkgos belong to a line of trees older than the dinosaurs. They stay green late into autumn, turn butter yellow in a few days and then drop their leaves almost all at once.",
       "how_to_recognise": "You can recognise it by its fan-shaped leaves, the only large ginkgo in the garden's register, 24 metres tall and over four metres round. It stands in the Jardin des Serres d'Auteuil, 80 metres from the Chinese wingnut.",
       "best_time": {
         "months": [
@@ -2162,11 +2163,35 @@
         "label": "November, when the whole crown turns butter gold and drops within a few days"
       },
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/par_065-the-ginkgo-of-the-serres-d-auteuil.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
-      }
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_dd9b3b99b728a2210b311565",
+        "sighting_id": "d059be94-d370-4c8f-9232-980bf3b228e4",
+        "note": "Photographed by a reader and sent through the app (2026-12-17); a viewing pass approved it on 2026-12-17: The whole old ginkgo, bare in winter, from its flared foot up into the crown, before the garden's stone building in the Serres d'Auteuil; daylight, colour. Our page has no photograph; the photo's GPS is 0 m from our pin, and the same reader photographed the garden's Ginkgo biloba panel 2 m away. Species seen: bare crown with the short knobbly spur shoots all along the branches, deeply ridged grey-brown trunk: ginkgo in winter; the Jardin botanique panel beside it names Ginkgo biloba. Fits the description: a single large old ginkgo in the Jardin des Serres d'Auteuil, a thick fluted trunk and a tall crown, matching our 24 m and 4.34 m round; the panel beside it gives planted 1895, as our page says.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/par_065-the-ginkgo-of-the-serres-d-auteuil-1f609344.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "source": "contributor",
+          "contributor_user_id": "p_dd9b3b99b728a2210b311565",
+          "sighting_id": "1f609344-7ba8-4516-8e22-e37497a37d02",
+          "note": "Photographed by a reader and sent through the app (2026-12-17); a viewing pass approved it on 2026-12-17: The Jardin botanique de Paris panel 'L'arbre aux 40 écus' at this ginkgo (GPS 2 m from our pin): Ginkgo biloba, 22 m, planted 1895, a male tree. The tree's own sign, so it goes in the gallery behind the trunk photograph. Species seen: a sign, not the tree: the panel names Ginkgo biloba. Fits the description: the panel gives planted 1895, as our page says, and a height of 22 m against the city register's 24 m. Beside the photographs on the page: a sign close-up with no trunk in frame; its GPS is 2 m from the trunk photograph's and it names the species and the 1895 planting our page carries.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ],
+      "verify_notes": " 2026-12-17 reader judge: a reader photographed the Jardin botanique de Paris panel at its foot (sighting 1f609344): 'L'arbre aux 40 écus ... Ginkgo biloba ... Ce ginkgo mesure 22 m et a été planté en 1895 : c'est un jeune homme en somme, puisqu'il existe des arbres mâles - comme lui - et des arbres femelles. Au Japon, le plus âgé des ginkgos connus aurait plus de 1 200 ans !' Height 22 m on the panel against 24 m in the city register; both given in the story, height_m left at the register's."
     },
     {
       "id": "par_066",

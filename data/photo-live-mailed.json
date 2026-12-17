@@ -4805,6 +4805,30 @@
    "last": null,
    "pending": [],
    "sent": []
+  },
+  "p_dd9b3b99b728a2210b311565": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "d059be94-d370-4c8f-9232-980bf3b228e4",
+     "tree_id": "par_065",
+     "tree_name": "The Ginkgo of the Serres d'Auteuil",
+     "city": "Paris",
+     "city_slug": "paris",
+     "display_name": null,
+     "live": "2026-12-17"
+    },
+    {
+     "sighting_id": "1f609344-7ba8-4516-8e22-e37497a37d02",
+     "tree_id": "par_065",
+     "tree_name": "The Ginkgo of the Serres d'Auteuil",
+     "city": "Paris",
+     "city_slug": "paris",
+     "display_name": null,
+     "live": "2026-12-17"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

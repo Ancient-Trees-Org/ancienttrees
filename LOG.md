@@ -1,6 +1,12 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-17 reader judge: the oldest plant in Granada's botanical garden, and the Auteuil ginkgo gets its first photograph
+
+- **New on the map**: The Sophora of the Botanical Garden (granada/gra_014). The same reader who photographed Granada's ginkgo this morning sent a tall pagoda tree in autumn yellow above the garden's cactus beds, with the garden's label at its trunk. The University of Granada garden's own page says its sophora is the oldest plant there, already on a planting list of 1856, so the story is from that page. The pin is approximate, on the garden: the location stored in the photo was 250 m away on Calle Gran Capitán, outside the garden, while the reader's own words and their ginkgo photo place it inside. Spanish overlay too. Granada's English and Spanish meta texts no longer give a count ("ten", "eight more", "9"), which had gone stale.
+- **First photograph**: The Ginkgo of the Serres d'Auteuil (paris/par_065), bare in winter, its fix 0 m from our pin. The same reader's photo of the Jardin botanique panel at its foot is in the gallery. The panel's facts are now on the page, in English and French: it is a male tree, and the panel gives 22 m where the city register gives 24 m. The panel's text is copied into verify_notes.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, feedback or readers' words. `--unjudged` was empty at the start and at the end.
+
 ## 2026-12-17 session: adding an older photo no longer starts on your own street (both phones, next builds)
 
 - **What changed in the product (iPhone 1.0.9, Android 17):** a photo from your library that does not say where it was taken opens the map on the region around you instead of your street. While the map is that wide the button says "Zoom in to the tree" and zooms in; then "The tree is here". The field says "Search a place or address" and the line above it says to search first. Eight languages.

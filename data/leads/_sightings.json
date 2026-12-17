@@ -20992,9 +20992,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-17"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-17: a tall old pagoda tree in autumn yellow rising above the cactus beds of a labelled botanical garden, a fan palm and a tall pine beside it, the garden's buildings behind; daylight, colour. Their second photograph is the garden label at the foot of its trunk: 'Fabaceae / Sophora japonica L. / Sófora / E. DE ASIA'. Live as granada/gra_014; the garden's own page names its sophora the oldest plant there (1856). Pin on the garden the reader named, approximate: the photo's GPS fell 250 m outside it.",
+   "seen": "2026-12-17",
+   "judged": "2026-12-17",
+   "published_as": "granada/gra_014"
   }
  ]
 }

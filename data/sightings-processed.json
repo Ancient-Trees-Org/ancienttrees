@@ -12041,8 +12041,35 @@
    "pin_checked": "2026-12-17"
   },
   "ded9c0da-d5fb-4443-8bb3-aadd94bcc174": {
-   "outcome": "lead",
-   "date": "2026-12-17"
+   "outcome": "published",
+   "date": "2026-12-17",
+   "tree_id": "gra_014",
+   "city_slug": "granada",
+   "file": "gra_014-sophora-of-the-botanical-garden.jpg"
+  },
+  "d059be94-d370-4c8f-9232-980bf3b228e4": {
+   "outcome": "published",
+   "date": "2026-12-17",
+   "tree_id": "par_065",
+   "city_slug": "paris",
+   "file": "par_065-the-ginkgo-of-the-serres-d-auteuil.jpg",
+   "reason": "The whole old ginkgo, bare in winter, from its flared foot up into the crown, before the garden's stone building in the Serres d'Auteuil; daylight, colour. Our page has no photograph; the photo's GPS is 0 m from our pin, and the same reader photographed the garden's Ginkgo biloba panel 2 m away. Spe",
+   "lat": 48.84763639,
+   "lon": 2.25274648,
+   "extras": 0,
+   "pin_checked": "2026-12-17"
+  },
+  "1f609344-7ba8-4516-8e22-e37497a37d02": {
+   "outcome": "added",
+   "date": "2026-12-17",
+   "tree_id": "par_065",
+   "city_slug": "paris",
+   "file": "par_065-the-ginkgo-of-the-serres-d-auteuil-1f609344.jpg",
+   "reason": "The Jardin botanique de Paris panel 'L'arbre aux 40 écus' at this ginkgo (GPS 2 m from our pin): Ginkgo biloba, 22 m, planted 1895, a male tree. The tree's own sign, so it goes in the gallery behind the trunk photograph. Species seen: a sign, not the tree: the panel names Ginkgo biloba. Fits the des",
+   "lat": 48.847627102675,
+   "lon": 2.25272267880989,
+   "extras": 0,
+   "pin_checked": "2026-12-17"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
