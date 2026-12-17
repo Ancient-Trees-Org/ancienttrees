@@ -1233,7 +1233,10 @@
    ],
    "updated_at": "2026-12-17T22:49:15.85566+00:00",
    "flagged": "2026-12-17T22:50:59",
-   "status": "open"
+   "status": "closed",
+   "outcome": "holds",
+   "what": "already on the page: register number, 50.9 m laser height and the private-but-seen-from-the-road access were written in when the tree went live today",
+   "closed": "2026-12-17"
   }
  }
 }
