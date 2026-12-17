@@ -2069,8 +2069,22 @@ private fun PillRow(room: Dp, modifier: Modifier = Modifier, content: @Composabl
         val pad = (if (tight) 9.dp else 14.dp).roundToPx()
         val gap = (if (tight) 6.dp else 8.dp).roundToPx()
         val edge = 20.dp.roundToPx()
-        val over = (all - width(if (tight) 9.dp else 14.dp, if (tight) 6.dp else 8.dp, 20.dp)).coerceAtLeast(0) / pills.size
-        val placed = pills.mapIndexed { i, m -> m.measure(androidx.compose.ui.unit.Constraints.fixedWidth(words[i] + 2 * pad + over)) }
+        // EQUAL SHARES, as SwiftUI gives three .frame(maxWidth: .infinity) pills: a
+        // pill whose words need more than its share keeps what it needs, and the
+        // others share what is left (android_spacing, 2026-12-17).
+        val need = words.map { it + 2 * pad }
+        val room = (all - 2 * edge - (pills.size - 1) * gap).coerceAtLeast(need.sum())
+        val wide = BooleanArray(pills.size)
+        while (true) {
+            val rest = pills.indices.filter { !wide[it] }
+            if (rest.isEmpty()) break
+            val share = (room - pills.indices.filter { wide[it] }.sumOf { need[it] }) / rest.size
+            val grown = rest.filter { need[it] > share }
+            if (grown.isEmpty()) break
+            grown.forEach { wide[it] = true }
+        }
+        val shareLeft = pills.indices.filter { !wide[it] }.let { r -> if (r.isEmpty()) 0 else (room - pills.indices.filter { wide[it] }.sumOf { need[it] }) / r.size }
+        val placed = pills.mapIndexed { i, m -> m.measure(androidx.compose.ui.unit.Constraints.fixedWidth(if (wide[i]) need[i] else shareLeft)) }
         val h = placed.maxOf { it.height }
         layout(placed.sumOf { it.width } + (placed.size - 1) * gap + 2 * edge, h) {
             var x = edge

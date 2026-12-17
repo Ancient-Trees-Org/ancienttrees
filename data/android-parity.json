@@ -276,6 +276,37 @@
       {
         "what": "top safe area -> BackButton",
         "why": "The top row (back, menu) stands 12 under Android's status bar, at the My trees gear's height on every page, as Polarsteps does; flush against the thin bar it read too high (Hidde on his Samsung, 2026-11-17: 'ja trek optisch gelijk'; Glass.kt TopRow)."
+      },
+      {
+        "what": "square.and.arrow.up | ours-menu",
+        "why": "The iPhone joins share, bookmark and More in one glass capsule (Hidde, 2026-10-14: one capsule; Apple groups related controls on glass since iOS 26), Android draws them as the three round buttons of its TopRow (Glass.kt), as on every other Android page."
+      },
+      {
+        "what": "square.and.arrow.up right",
+        "why": "The iPhone joins share, bookmark and More in one glass capsule (Hidde, 2026-10-14: one capsule; Apple groups related controls on glass since iOS 26), Android draws them as the three round buttons of its TopRow (Glass.kt), as on every other Android page."
+      },
+      {
+        "what": "BackButton | square.and.arrow.up",
+        "why": "The iPhone joins share, bookmark and More in one glass capsule (Hidde, 2026-10-14: one capsule; Apple groups related controls on glass since iOS 26), Android draws them as the three round buttons of its TopRow (Glass.kt), as on every other Android page."
+      },
+      {
+        "what": "square.and.arrow.up left",
+        "why": "The iPhone joins share, bookmark and More in one glass capsule (Hidde, 2026-10-14: one capsule; Apple groups related controls on glass since iOS 26), Android draws them as the three round buttons of its TopRow (Glass.kt), as on every other Android page."
+      },
+      {
+        "what": "Worth the visit left",
+        "why": "The same words in the same font measure a few points apart: iOS and Android lay out text with their own engines, and the row around them is placed alike.",
+        "within": 6
+      },
+      {
+        "what": "Worth the visit right",
+        "why": "The same words in the same font measure a few points apart: iOS and Android lay out text with their own engines, and the row around them is placed alike.",
+        "within": 6
+      },
+      {
+        "what": "worthit-count right",
+        "why": "The same words in the same font measure a few points apart: iOS and Android lay out text with their own engines, and the row around them is placed alike.",
+        "within": 6
       }
     ]
   },
@@ -288,6 +319,37 @@
       {
         "what": "top safe area -> BackButton",
         "why": "The top row (back, menu) stands 12 under Android's status bar, at the My trees gear's height on every page, as Polarsteps does; flush against the thin bar it read too high (Hidde on his Samsung, 2026-11-17: 'ja trek optisch gelijk'; Glass.kt TopRow)."
+      },
+      {
+        "what": "square.and.arrow.up | ours-menu",
+        "why": "The iPhone joins share, bookmark and More in one glass capsule (Hidde, 2026-10-14: one capsule; Apple groups related controls on glass since iOS 26), Android draws them as the three round buttons of its TopRow (Glass.kt), as on every other Android page."
+      },
+      {
+        "what": "square.and.arrow.up right",
+        "why": "The iPhone joins share, bookmark and More in one glass capsule (Hidde, 2026-10-14: one capsule; Apple groups related controls on glass since iOS 26), Android draws them as the three round buttons of its TopRow (Glass.kt), as on every other Android page."
+      },
+      {
+        "what": "BackButton | square.and.arrow.up",
+        "why": "The iPhone joins share, bookmark and More in one glass capsule (Hidde, 2026-10-14: one capsule; Apple groups related controls on glass since iOS 26), Android draws them as the three round buttons of its TopRow (Glass.kt), as on every other Android page."
+      },
+      {
+        "what": "square.and.arrow.up left",
+        "why": "The iPhone joins share, bookmark and More in one glass capsule (Hidde, 2026-10-14: one capsule; Apple groups related controls on glass since iOS 26), Android draws them as the three round buttons of its TopRow (Glass.kt), as on every other Android page."
+      },
+      {
+        "what": "Worth the visit left",
+        "why": "The same words in the same font measure a few points apart: iOS and Android lay out text with their own engines, and the row around them is placed alike.",
+        "within": 6
+      },
+      {
+        "what": "Worth the visit right",
+        "why": "The same words in the same font measure a few points apart: iOS and Android lay out text with their own engines, and the row around them is placed alike.",
+        "within": 6
+      },
+      {
+        "what": "worthit-count right",
+        "why": "The same words in the same font measure a few points apart: iOS and Android lay out text with their own engines, and the row around them is placed alike.",
+        "within": 6
       }
     ]
   },
