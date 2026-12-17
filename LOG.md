@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-17 night run (window 02:10): smoke test fixed, the rest is Mac work
+
+- Rung 2. The smoke test failed on its 23:09 schedule: every map had no canvas. The runner image moved (ubuntu-26.04, 20261129 to 20261214) and smoke_test.py started Chrome with only `--disable-gpu`, while pagecheck.py, which passes on deploy, names swiftshader. smoke_test.py now uses pagecheck's `--use-angle=swiftshader --enable-unsafe-swiftshader` flags (commit c783c1e7c). Not yet confirmed green: the workflow could not be dispatched from here (403), so the next scheduled run decides.
+- iOS app (3 scheduled failures): the 23:19 run ran 1h55 and ended with no assertion line, so it looks like a timeout; the log does not say which step. It needs the simulator, so it is left for `nacht-qa` on the Mac.
+- Open BUG rows are app-side (Android freeze with no test yet, Perth count, Dutch species names, Seasons viewer in both apps). The web half of the Seasons fix was already in 15a832818; the row stays open for the phones.
+- Nothing else: 0 leads ready to write, own research paused, readers' work belongs to the reader judge (0 unjudged).
+
 ## 2026-12-17 reader judge: the sycamore on top of Colchester Castle is live
 
 - **New tree, colchester/cls_003, The Colchester Castle Sycamore** (sighting 3a1ebb25, through the app). The reader's photograph shows a bare sycamore growing from the top of the castle's south-east tower, with GPS from the photo itself, so the pin is confirmed. The Woodland Trust Ancient Tree Inventory (record 197595, which the reader linked) confirms it is alive and gives the story: said to be planted by the mayor's daughter for Waterloo in 1815, lifted off for wall repairs in 1985 and put back in 1987. Girth 1.00 m comes from that record. The reader's photo leads (season_seen bare), and it has titles in all seven languages. Colchester now has three trees: the intro, meta, question texts and FAQ were updated to match.
