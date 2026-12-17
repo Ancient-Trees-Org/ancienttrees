@@ -447,7 +447,7 @@ const OWN_WORDS = new Set(["tdy_001"]);
       {p.recognise && <div class="td-line"><Fragment set:html={icon("eye")} /><span class="which-one">{p.recognise}</span></div>}
       {accessRow && <div class="td-line"><Fragment set:html={icon("person-simple-walk")} /><div><span class="td-clamp td-clamp-2" data-more={U.readMore}>{p.access}</span></div></div>}
       <a class="dir-link td-go" href={google} target="_blank" rel="noopener"><Fragment set:html={icon("arrow-bend-up-right", "bold")} />{U.takeMeThere}</a>
-      <WorthIt treeId={tree.id} city={p.cityName} treeName={p.name} part="report" lang={p.lang} />
+      <WorthIt treeId={tree.id} city={p.cityName} treeName={p.name} part="report" lang={p.lang} ownSid={etSeen?.sid ?? null} />
     </section>
   </aside>
 
