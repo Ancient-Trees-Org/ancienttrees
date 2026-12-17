@@ -21026,6 +21026,49 @@
    "seen": "2026-12-17",
    "judged": "2026-12-17",
    "published_as": "paris/par_080"
+  },
+  {
+   "sighting_id": "0cafeb59-46ef-4db8-892e-5b62e6614262",
+   "user_id": "p_dd9b3b99b728a2210b311565",
+   "mine": false,
+   "name": "Terebinth in Paris",
+   "unsure_among": null,
+   "species": "Terebinth",
+   "age": null,
+   "girth_cm": 170,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 48.8458574448356,
+   "longitude": 2.2530884917657,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_dd9b3b99b728a2210b311565/0CAFEB59-46EF-4DB8-892E-5B62E6614262.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 165,
+   "register": {
+    "verdict": "designated",
+    "why": "a register entry sits 7 m away (paris-arbres-remarquables, Pistachier térébinthe): an official body already calls this one remarkable",
+    "nearest": [
+     {
+      "lat": 48.84590426297835,
+      "lng": 2.2530267640826374,
+      "source": "paris-arbres-remarquables",
+      "designation": "Arbre remarquable de Paris",
+      "name": "Pistachier térébinthe",
+      "species": "Pistacia terebinthus",
+      "girth_cm": 176.0,
+      "height_m": 12.0,
+      "distance_m": 6.9
+     }
+    ]
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-17"
   }
  ]
 }
