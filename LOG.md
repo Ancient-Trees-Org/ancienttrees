@@ -1,6 +1,12 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-17 night run, third attempt: shelf still empty, nothing shipped
+
+- Claims: none standing. READY: still only the horn-lehe camellia (reader tip #2670, the reader judge's). Pending trees: Wexford and Taiwan holds from the earlier write pass stand. Own research is paused, so no verify pass was dispatched.
+- Health: only red is the Perth tree-count bug row, left open on purpose until the reader confirms. One iPhone report (build 51, 2026-12-16 15:04, "exit on screen after tab", last event tab Feed) is unanswered and needs a Mac session with the trace; not diagnosable from a Linux runner.
+- For Hidde: nothing new.
+
 ## 2026-12-17 night run, second attempt: nothing publishable on the shelf
 
 - Claims: none standing. READY: one lead (horn-lehe camellia, reader tip #2670), held: its photograph never reached the database and the note is empty, so the reader judge owns it. Write pass on the three pending trees wrote none: Wexford wxf_001 has its pin in Bunclody, 37 km from Wexford town (HOLD note in verify_notes, needs a verify pass to restate the place); Taiwan a28_001 duplicates live alh_002, lul_001 already live.
