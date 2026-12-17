@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-17 night run, fifth attempt (17:45 UTC): nothing shipped
+
+Rung 1 left to the reader judge (backlog green). Health red only on two open app bugs (Android dead tap, Perth count): both have their fixes on main and wait for build 16 and the readers' confirmation, so there is nothing for a run to change. One READY lead, the Bremen camellia (tip 2670), still has no photograph, so it is not judged blind. The one unused mailed sentence (Brisbane poinciana, bne_023) is already told by the page's story. pagegaps lists Tōtara as missing although data/species/totara.json exists (name-matching with the macron, worth a look). Own research paused. Nothing published.
+
 ## 2026-12-17 night run, fourth attempt: nothing shipped
 
 No claims stood. One READY lead (the Horn-Lehe camellia, reader tip 2670), still waiting on its photograph for the reader judge. `--pending` holds only stale or id-clashing files plus one tree each in Taiwan and Wexford, under the six-candidate floor. Health is green except one open app bug (the sign-in hand-off after a heart tap), which needs the Mac. Nothing published.
