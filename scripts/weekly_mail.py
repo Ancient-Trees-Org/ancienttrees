@@ -75,56 +75,56 @@ LANG_MARKS = (("de", "baum-mail"), ("nl", "boommail"), ("fr", "hebdomadaire"),
               ("it", "settimanale"), ("es", "correo semanal"), ("pt", "mail semanal"), ("ja", "毎週"))
 
 T = {
-    "en": dict(h="{n} new trees this week", sub="Added by people around the world.<br>Here are our six favourites.",
+    "en": dict(h="{n} new trees this week", sub="Added by people around the world. Here are our six favourites.",
                all="See all new trees", named="New {c}", country="New in your country", near="New near you",
                wrong="Not your country? <a>Change it</a>", nearsub="Close to trees you saved, visited or added",
                plus="Help us decide what to build next", plusp="We're working on Ancient Trees Plus. What would you like it to do that it doesn't do yet?",
                tell="Tell us", why="You signed up for our weekly tree mail.", allc="All trees {c}", map="See the map", off="Unsubscribe",
                settings="Email settings", privacy="Privacy", nl="the Netherlands", visitor="A visitor", like="Give a heart",
                pre="{a}, {b} and more"),
-    "de": dict(h="{n} neue Bäume diese Woche", sub="Hinzugefügt von Menschen aus aller Welt.<br>Das sind unsere sechs Favoriten.",
+    "de": dict(h="{n} neue Bäume diese Woche", sub="Hinzugefügt von Menschen aus aller Welt. Das sind unsere sechs Favoriten.",
                all="Alle neuen Bäume ansehen", named="Neu {c}", country="Neu in deinem Land", near="Neu in deiner Nähe",
                wrong="Nicht dein Land? <a>Ändern</a>", nearsub="Nah an Bäumen, die du gespeichert, besucht oder hinzugefügt hast",
                plus="Hilf uns zu entscheiden, was wir als Nächstes bauen", plusp="Wir arbeiten an Ancient Trees Plus. Was soll es können, was es noch nicht kann?",
                tell="Sag es uns", why="Du hast dich für unsere wöchentliche Baum-Mail angemeldet.", allc="Alle Bäume {c}", map="Zur Karte", off="Abmelden",
                settings="E-Mail-Einstellungen", privacy="Datenschutz", nl="Niederlande", visitor="Ein Besucher", like="Ein Herz geben",
                pre="{a}, {b} und mehr"),
-    "nl": dict(h="{n} nieuwe bomen deze week", sub="Toegevoegd door mensen over de hele wereld.<br>Dit zijn onze zes favorieten.",
+    "nl": dict(h="{n} nieuwe bomen deze week", sub="Toegevoegd door mensen over de hele wereld. Dit zijn onze zes favorieten.",
                all="Bekijk alle nieuwe bomen", named="Nieuw {c}", country="Nieuw in jouw land", near="Nieuw bij jou in de buurt",
                wrong="Niet jouw land? <a>Wijzig het</a>", nearsub="Dicht bij bomen die je hebt bewaard, bezocht of toegevoegd",
                plus="Help ons kiezen wat we hierna bouwen", plusp="We werken aan Ancient Trees Plus. Wat zou je willen dat het kan, wat het nu nog niet kan?",
                tell="Vertel het ons", why="Je hebt je aangemeld voor onze wekelijkse boommail.", allc="Alle bomen {c}", map="Bekijk de kaart", off="Afmelden",
                settings="E-mailinstellingen", privacy="Privacy", nl="Nederland", visitor="Een bezoeker", like="Geef een hartje",
                pre="{a}, {b} en meer"),
-    "fr": dict(h="{n} nouveaux arbres cette semaine", sub="Ajoutés par des gens du monde entier.<br>Voici nos six préférés.",
+    "fr": dict(h="{n} nouveaux arbres cette semaine", sub="Ajoutés par des gens du monde entier. Voici nos six préférés.",
                all="Voir tous les nouveaux arbres", named="Nouveau {c}", country="Nouveau dans votre pays", near="Nouveau près de chez vous",
                wrong="Ce n'est pas votre pays ? <a>Le changer</a>", nearsub="Près d'arbres que vous avez enregistrés, visités ou ajoutés",
                plus="Aidez-nous à choisir la suite", plusp="Nous préparons Ancient Trees Plus. Que voudriez-vous qu'il fasse et qu'il ne fait pas encore ?",
                tell="Dites-nous", why="Vous êtes inscrit à notre e-mail hebdomadaire sur les arbres.", allc="Tous les arbres {c}", map="Voir la carte", off="Se désabonner",
                settings="Réglages des e-mails", privacy="Confidentialité", nl="Pays-Bas", visitor="Un visiteur", like="Donner un cœur",
                pre="{a}, {b} et d'autres"),
-    "es": dict(h="{n} árboles nuevos esta semana", sub="Añadidos por gente de todo el mundo.<br>Estos son nuestros seis favoritos.",
+    "es": dict(h="{n} árboles nuevos esta semana", sub="Añadidos por gente de todo el mundo. Estos son nuestros seis favoritos.",
                all="Ver todos los árboles nuevos", named="Nuevo {c}", country="Nuevo en tu país", near="Nuevo cerca de ti",
                wrong="¿No es tu país? <a>Cámbialo</a>", nearsub="Cerca de árboles que guardaste, visitaste o añadiste",
                plus="Ayúdanos a decidir qué hacer ahora", plusp="Estamos preparando Ancient Trees Plus. ¿Qué te gustaría que hiciera que todavía no hace?",
                tell="Cuéntanos", why="Te apuntaste a nuestro correo semanal de árboles.", allc="Todos los árboles {c}", map="Ver el mapa", off="Darse de baja",
                settings="Ajustes de correo", privacy="Privacidad", nl="Países Bajos", visitor="Un visitante", like="Dar un corazón",
                pre="{a}, {b} y más"),
-    "it": dict(h="{n} nuovi alberi questa settimana", sub="Aggiunti da persone di tutto il mondo.<br>Ecco i nostri sei preferiti.",
+    "it": dict(h="{n} nuovi alberi questa settimana", sub="Aggiunti da persone di tutto il mondo. Ecco i nostri sei preferiti.",
                all="Vedi tutti i nuovi alberi", named="Novità {c}", country="Novità nel tuo paese", near="Novità vicino a te",
                wrong="Non è il tuo paese? <a>Cambialo</a>", nearsub="Vicino ad alberi che hai salvato, visitato o aggiunto",
                plus="Aiutaci a decidere cosa fare dopo", plusp="Stiamo preparando Ancient Trees Plus. Cosa vorresti che facesse che ancora non fa?",
                tell="Diccelo", why="Ti sei iscritto alla nostra mail settimanale sugli alberi.", allc="Tutti gli alberi {c}", map="Vedi la mappa", off="Annulla l'iscrizione",
                settings="Impostazioni email", privacy="Privacy", nl="Paesi Bassi", visitor="Un visitatore", like="Dai un cuore",
                pre="{a}, {b} e altri"),
-    "pt": dict(h="{n} árvores novas esta semana", sub="Adicionadas por pessoas de todo o mundo.<br>Estas são as nossas seis favoritas.",
+    "pt": dict(h="{n} árvores novas esta semana", sub="Adicionadas por pessoas de todo o mundo. Estas são as nossas seis favoritas.",
                all="Ver todas as árvores novas", named="Novidades {c}", country="Novidades no teu país", near="Novidades perto de ti",
                wrong="Não é o teu país? <a>Altera-o</a>", nearsub="Perto de árvores que guardaste, visitaste ou adicionaste",
                plus="Ajuda-nos a decidir o que fazer a seguir", plusp="Estamos a preparar o Ancient Trees Plus. O que gostavas que fizesse e ainda não faz?",
                tell="Diz-nos", why="Subscreveste o nosso email semanal de árvores.", allc="Todas as árvores {c}", map="Ver o mapa", off="Cancelar a subscrição",
                settings="Definições de email", privacy="Privacidade", nl="Países Baixos", visitor="Um visitante", like="Dar um coração",
                pre="{a}, {b} e mais"),
-    "ja": dict(h="今週の新しい木：{n}本", sub="世界中の人が追加しました。<br>私たちのお気に入りの6本です。",
+    "ja": dict(h="今週の新しい木：{n}本", sub="世界中の人が追加しました。私たちのお気に入りの6本です。",
                all="新しい木をすべて見る", named="{c}新しい木", country="あなたの国の新しい木", near="お近くの新しい木",
                wrong="国が違いますか？<a>変更する</a>", nearsub="保存、訪問、追加した木の近く",
                plus="次に何を作るか、ご意見をください", plusp="Ancient Trees Plusを準備中です。今はまだできないことで、できるようになってほしいことは何ですか？",
@@ -368,14 +368,14 @@ def render(D, person):
     h1 = L["h"].format(n=D["count"])
     two = [title(t, lang, D["titles"]) for t in D["best"][:2]]
     pre = L["pre"].format(a=two[0], b=two[1])
-    h2 = f'class="h2" style="margin:0;{HEAD}font-size:22px;line-height:27px;text-align:center;color:{INK}"'
+    h2 = f'class="h2" style="margin:0;text-wrap:balance;{HEAD}font-size:22px;line-height:27px;text-align:center;color:{INK}"'
     sub = f"{BODY}font-size:%dpx;line-height:%dpx;text-align:center;color:{SOFT}"
     rule = f'<div style="border-top:1px solid {LINE};font-size:0;line-height:0;height:0;margin:%dpx 0 40px">&nbsp;</div>'
     out = [f'<p style="margin:0 0 20px"><a href="{e(link("/"))}"><img src="{SITE}/apple-touch-icon.png" width="48" height="48" alt="Ancient Trees" style="display:block;margin:0 auto;border:0;border-radius:12px"></a></p>',
-           f'<h1 style="margin:0;{HEAD}font-size:30px;line-height:35px;text-align:center;color:{INK}">{e(h1)}</h1>',
-           f'<p style="margin:8px 0 28px;{sub % (16, 24)}">{L["sub"]}</p>', grid(D["best"], lang, D),
+           f'<h1 style="margin:0;text-wrap:balance;{HEAD}font-size:30px;line-height:35px;text-align:center;color:{INK}">{e(h1)}</h1>',
+           f'<p style="margin:8px 0 28px;text-wrap:balance;{sub % (16, 24)}">{L["sub"]}</p>', grid(D["best"], lang, D),
            button(L["all"], link(page("/feed", lang)))]
-    text = [h1, L["sub"].replace("<br>", " "), ""]
+    text = [h1, L["sub"], ""]
     plain = lambda ts: [f"{title(t, lang, D['titles'])}, {place(t, lang, names)}\n{SITE}{t['url']}" for t in ts]
     text += plain(D["best"]) + ["", f"{L['all']}: {SITE}{page('/feed', lang)}"]
     if person.get("block"):
