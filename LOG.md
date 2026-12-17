@@ -1,6 +1,10 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-17 night run, fourth attempt: shelf still empty, nothing shipped
+
+- Claims: none standing. READY: only the horn-lehe camellia (reader tip #2670, the reader judge's). Own research paused, so no verify pass. recognise --stuck: nothing. Only red in health is the Perth bug row, waiting on the reader.
+
 ## 2026-12-17 night run, third attempt: shelf still empty, nothing shipped
 
 - Claims: none standing. READY: still only the horn-lehe camellia (reader tip #2670, the reader judge's). Pending trees: Wexford and Taiwan holds from the earlier write pass stand. Own research is paused, so no verify pass was dispatched.
