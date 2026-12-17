@@ -3712,6 +3712,22 @@
     "species": "Tuart (Eucalyptus gomphocephala)"
    }
   },
+  "8c104bc4-377a-4587-9c55-b717483d38ee": {
+   "seen_at": "2026-12-17T12:12:25",
+   "tree": "paris/par_080",
+   "values": {
+    "age": "Planted 1895",
+    "girth_cm": 187,
+    "lat": 48.84724,
+    "lng": 2.251983,
+    "months": [
+     12
+    ],
+    "name": "Southern Magnolia in Paris",
+    "note": null,
+    "species": "Southern Magnolia"
+   }
+  },
   "8c6ed139-9a7d-4fba-bf87-a4638979f07f": {
    "seen_at": "2026-12-13T13:16:28",
    "tree": "ipswich/ips_001",
