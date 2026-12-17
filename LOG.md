@@ -2,6 +2,20 @@
 
 <!-- archive-index -->
 
+## 2026-12-17 the weekly tree mail is built, switched off
+
+scripts/weekly_mail.py makes it from the week's new reader trees, in eight languages, with two near each person or in their country; weekly-mail.yml runs it on Fridays from 17:00 (Claude picks the six photographs, BRIEF_WEEKLY_MAIL.md) and the knock starts it when GitHub drops the cron. Every mail carries an unsubscribe link that works without signing in (/account/unsubscribe). The heart in the mail gives a heart on the tree's page, "Tell us" opens the Plus question on the Feed. Nothing has been sent.
+
+For Hidde: paste supabase/weekly-mail.sql, then say go; START in weekly_mail.py is the first Friday.
+
+## 2026-12-17 session: a reader can add a tree's age, girth and height
+
+- **New on the website** (Hidde: "maak een ontwerp om daar wel aan te sporen om info toe te voegen maar subtiel", then A, with "altijd alle drie aanbieden"): a tree that lacks its age, girth or height shows one small "+ Add" spot at the end of the facts, naming what is missing. It opens a sheet with all three, ours filled in, so somebody can also correct them. No "unknown" anywhere. 2,821 trees lack a height, 2,121 a girth, 878 an age.
+- It needs an account and goes the way of Suggest an edit: the reader judge checks it, the sender sees "Your suggestion is pending". Suggest an edit behind the three dots has a Height field too now.
+- Pressed in a browser signed out (asks to sign in) and with a pretend account (nothing was really sent), phone and desktop, English and Dutch.
+- Open: the iPhone and Android apps have no Add spot and no Height in Suggest an edit; next build.
+- A deploy failed at 14:44 UTC on the new corner map's own check: it tapped a tree lying under the photograph's corner button. The map was right; the check now taps one that lies free.
+
 ## 2026-12-17: the website's search finds every place
 
 Live on the website: the search field finds villages from 500 people, counties, provinces, countries, postcode areas, known islands and nature areas, a town with its state or country behind it, typing errors, and names in other languages (Sicilia, Duitsland). Asked for by Hidde ("gewoon alles zoekbaar maken", no new service, then "Yes, put it live").

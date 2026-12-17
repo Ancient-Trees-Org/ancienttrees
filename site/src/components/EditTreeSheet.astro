@@ -72,6 +72,9 @@ const months = Array.from({ length: 12 }, (_, i) => i + 1);
             <input type="text" class="et-age" maxlength="60" placeholder={U.etAgePh} autocomplete="off" /></label>
           <label class="et-field"><span>{U.etGirth}</span>
             <input type="text" class="et-girth" inputmode="decimal" placeholder={U.etGirthPh} autocomplete="off" /></label>
+          {/* One of ours only: a tree of your own has no height on its row. */}
+          <label class="et-field" data-suggest><span>{U.labelHeight}</span>
+            <input type="text" class="et-height" maxlength="20" inputmode="decimal" placeholder={U.etHeightPh} autocomplete="off" /></label>
           {/* The page's own text (Hidde, 2026-12-15: "Ja, bouw het zo"), on both
               uses, only where the page has one: sent as a suggested edit. */}
           <label class="et-field et-desc-field" hidden><span>{U.etDescription}</span>

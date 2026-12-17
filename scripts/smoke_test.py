@@ -533,7 +533,7 @@ var f = document.getElementById('f'), out = [], i = 0;
 // .seen-btn left the list that day: SeenButton.astro is included by no page.
 // It came back on 2026-10-10 as the tree page's seal, which opens the collect
 // sheet signed in and the sign-in sheet signed out.
-var SEL = ['.save-btn', '.seen-btn', '.worthit-btn', '.ambassador-apply', '.mf[data-f="fav"]', '.mf[data-f="mine"]', '.et-suggest'];
+var SEL = ['.save-btn', '.seen-btn', '.worthit-btn', '.ambassador-apply', '.mf[data-f="fav"]', '.mf[data-f="mine"]', '.et-suggest', '.td-add'];
 function next() {
   if (i >= pages.length) { document.getElementById('r').textContent = 'RESULT ' + JSON.stringify(out); return; }
   f.src = pages[i++];
@@ -1220,6 +1220,12 @@ setTimeout(function(){
         hit = [h for h in hit if "<article" in h.read_text(encoding="utf-8", errors="ignore")[:400000]]
         if hit:
             gated.append("/" + str(hit[0].relative_to(DIST)))
+    # The facts row's Add stands only on a tree with something missing.
+    if not any('class="td-add"' in (DIST / g.lstrip("/")).read_text(encoding="utf-8", errors="ignore") for g in gated):
+        adds = next((h for h in sorted((DIST / city.stem).glob("*.html")) + sorted(DIST.glob("*/*.html"))
+                     if 'class="td-add"' in h.read_text(encoding="utf-8", errors="ignore")), None)
+        if adds:
+            gated.append("/" + str(adds.relative_to(DIST)))
     asked = signed_out_controls_ask(chrome, base, gated)
     # And every button on every page type, not only the listed ones.
     sweep = list(gated)

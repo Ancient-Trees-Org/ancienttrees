@@ -37,6 +37,28 @@ export function ageFact(tree: any, U: UIStrings, lang: string, sentence?: string
   return { label: U.factAge, value: words };
 }
 
+/** WHAT THE ADD SPOT IN THE FACTS ROW NAMES (Hidde, 2026-12-17: one spot that
+ * says which of age, girth and height we do not have; never "unknown").
+ * "Age, girth and height" in the page's language. Null when we have all
+ * three. An age we know but show in no box ("planted in the 1850s") is not
+ * missing. British English for a list without the comma before "and". */
+export function missingFacts(tree: any, U: UIStrings, lang: string): string | null {
+  const out: string[] = [];
+  if (!ageKnown(tree)) out.push(U.factAge);
+  if (!girthLabel(tree?.girth_cm)) out.push(U.labelGirth);
+  if (!(Number(tree?.height_m) > 0)) out.push(U.labelHeight);
+  return out.length ? factList(out, lang) : null;
+}
+export function ageKnown(tree: any): boolean {
+  const said = String(tree?.age_estimate ?? "").trim();
+  return Number(tree?.age_min) > 0 || (!!said && !NO_AGE.test(said));
+}
+export function factList(labels: string[], lang: string): string {
+  // German keeps its nouns' capitals.
+  const words = labels.map((l, i) => (i && lang !== "de" ? l.toLocaleLowerCase(lang) : l));
+  return new Intl.ListFormat(lang === "en" ? "en-GB" : lang, { type: "conjunction" }).format(words);
+}
+
 export function treeFacts(tree: any, U: UIStrings, lang: string, ageSentence?: string | null): Fact[] {
   const out: Fact[] = [];
   const age = ageFact(tree, U, lang, ageSentence);

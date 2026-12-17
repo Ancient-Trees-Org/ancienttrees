@@ -162,6 +162,13 @@ document.addEventListener('DOMContentLoaded', function() {
     if (r.getAttribute('data-city')) city = r.getAttribute('data-city');
     track('plus-open', from); open('idea');
   });
+  // "Tell us" in the weekly mail opens /feed?plus=mail: straight to the question
+  // (scripts/weekly_mail.py, 2026-12-17). After a sign-in the thanks step wins.
+  if (new URLSearchParams(location.search).get('plus') === 'mail' && !window.atPendingPlus) {
+    var here = new URL(location.href); here.searchParams.delete('plus');
+    history.replaceState(history.state, '', here);
+    from = 'mail'; track('plus-open', from); setTimeout(function() { open('idea'); }, 0);
+  }
   // Skip while the field is empty, so leaving it is plainly allowed (Hidde,
   // 2026-11-05: "ik zou hier wel op vastlopen"); Next once something is typed.
   var next = dlg.querySelector('.plus-next');

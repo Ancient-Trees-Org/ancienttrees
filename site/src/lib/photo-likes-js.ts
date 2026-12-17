@@ -98,6 +98,7 @@ export function photoLikesJs(): string {
       call('photo_like_counts', { ids: ids }, token).then(function (rows) {
         (rows || []).forEach(function (r) { state[r.photo_id] = { n: Number(r.likes) || 0, mine: !!r.mine }; });
         ids.forEach(show);
+        fromMail(ids);
       });
     };
     var C = window.atCollection;
@@ -112,6 +113,26 @@ export function photoLikesJs(): string {
           body: JSON.stringify([{ photo_id: id }]) })
       : fetch(SB + '/rest/v1/photo_likes?photo_id=eq.' + encodeURIComponent(id), { method: 'DELETE', headers: h });
     return req.then(function (r) { return r.ok; }).catch(function () { return false; });
+  }
+  // THE HEART IN THE WEEKLY MAIL (scripts/weekly_mail.py, Hidde, 2026-12-17)
+  // opens the tree with ?like=<photo id>: arriving here is the tap, so it
+  // gives (never takes back). Signed out it asks; the address keeps the wish,
+  // so the heart is given when they come back signed in.
+  var mailed = false;
+  function fromMail(ids) {
+    var id = (new URLSearchParams(location.search).get('like') || '').toLowerCase();
+    var C = window.atCollection;
+    if (mailed || !id || ids.indexOf(id) < 0 || !C || !C.gate) return;
+    mailed = true;
+    C.gate(function (s) {
+      var u = new URL(location.href); u.searchParams.delete('like');
+      history.replaceState(history.state, '', u);
+      var was = state[id] || { n: 0, mine: false };
+      if (was.mine) return;
+      state[id] = { n: was.n + 1, mine: true };
+      show(id);
+      write(id, true, s).then(function (ok) { if (!ok) { state[id] = was; show(id); } });
+    }, function () { if (window.atOpenSignIn) window.atOpenSignIn(); });
   }
   // Who gave one: the followers list's rows (people-js.ts), a private
   // profile as "A visitor" without a link.

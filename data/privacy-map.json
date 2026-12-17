@@ -1,71 +1,204 @@
 {
   "_note": "Read by scripts/privacycheck.py. Every file in supabase/ names the phrase on site/src/pages/privacy.astro that tells a reader about it, or why it holds no personal data. Every service names itself; its name must appear on the privacy page. A new table or service joins this file and the privacy page in the same commit (compliance audit, 2026-11-10).",
   "tables": {
-    "search-places.sql": {"exempt": "holds towns, regions, countries and postcodes from GeoNames and nothing about a person; what somebody types is read by the function to answer and never stored"},
-    "stuck-signin-links.sql": {"exempt": "stores nothing; a read-only function over Supabase's own sign-in links that tells the service key which accounts never used theirs, so the same sign-in mail can be sent again"},
-    "reader-judge-trigger.sql": {"exempt": "stores nothing; on a new tree or shared photo it asks GitHub to start a workflow, and the call carries only the words reader-tree, never an id, a name or a place"},
-    "judge-clock.sql": {"exempt": "stores nothing about anyone; every ten minutes it asks GitHub to start the reader judge, and the call carries only main and poll=yes"},
-    "knock-clock.sql": {"exempt": "stores nothing about anyone; three times an hour it asks GitHub to start the knock watchdog, and the call carries only main"},
-    "digest-clock.sql": {"exempt": "stores nothing about anyone; four times a night it asks GitHub to start the daily digest, and the call carries only main and knock=true"},
-    "trending-trees.sql": {"exempt": "stores nothing; a read-only function that counts, per tree, how many different people photographed, hearted, voted for or saved it in the last 30 days, and returns tree ids and counts only, never an account, a name or a date"},
-    "PENDING.sql": {"exempt":"a copy kept on hold, never pasted; the live file it copies is mapped"},
-    "suggested-more.sql": {"exempt": "stores nothing; a read-only function that lists more public profiles with published photographs under Find people, the same fields suggested-people.sql already shows"},
-    "search-public-people.sql": {"exempt": "stores nothing; a read-only function that finds at most a few PUBLIC profiles by a word of their name (three letters or more) for the big search, a name and a picture only"},
-    "people-lookup.sql": {"exempt": "stores nothing; read-only functions that find one person by name (at least two letters, at most 25) or give names and pictures for ids already held, never a country, a date or a setting"},
-    "profiles-reopen.sql": {"exempt": "stores nothing; it puts back the read policies public-profiles.sql already set, undoing profiles-lockdown.sql"},
-    "profiles-lockdown.sql": {"exempt": "stores nothing; it narrows who may read profiles and follows (your own row; a follow between two public profiles), so less is shown, never more"},
-    "heart-every-post.sql": {"exempt": "stores nothing; my_photo_activity again, now also reading the caller's own feed posts (feed.user_id, already mapped) so a heart on a form or mail post reaches its sender"},
-    "follow-activity.sql": {"exempt": "stores nothing; a read-only function that shows you your own hearts and who follows you, from tables already mapped (profiles.sql, photo-hearts-who.sql)"},
-    "ambassadors.sql": {"phrase": "ambassador of a place"},
-    "ambassadors-anon-public-only.sql": {"exempt": "stores nothing; it narrows who may read ambassadors.sql's rows (a visitor without an account sees only public ambassadors), so less is shown, never more"},
-    "avatars-policy.sql": {"phrase": "add a picture"},
-    "contributor-reply.sql": {"phrase": "replies about what you sent us"},
-    "delete-user.sql": {"phrase": "delete option"},
-    "diagnostics.sql": {"phrase": "crashed or frozen"},
-    "girth.sql": {"exempt": "a trunk measurement on rows already covered; a fact about a tree, not a person"},
-    "like-counts.sql": {"exempt": "one public number per tree, how many people saved it; names nobody"},
-    "new-from-visitors.sql": {"phrase": "new photographs from visitors"},
-    "visitor-photos.sql": {"phrase": "new photographs from visitors"},
-    "feed.sql": {"phrase": "new photographs from visitors"},
-    "feed-live.sql": {"phrase": "new photographs from visitors"},
-    "feed-sent-time.sql": {"phrase": "new photographs from visitors"},
-    "feed-one-per-visit.sql": {"phrase": "new photographs from visitors"},
-    "feed-recent-first.sql": {"phrase": "new photographs from visitors"},
-    "reader-names.sql": {"phrase": "leads to your profile"},
-    "photo-authors-time.sql": {"phrase": "new photographs from visitors"},
-    "photo-likes.sql": {"phrase": "give a visitor's photograph a heart"},
-    "photo-hearts-who.sql": {"phrase": "who gave them"},
-    "note-hearts-answers.sql": {"phrase": "give a note a heart"},
-    "own-data.sql": {"phrase": "Suggestions, corrections and votes"},
-    "plus-answers.sql": {"phrase": "answers you give to a question"},
-    "postbox-needs-an-account.sql": {"phrase": "Suggestions, corrections and votes are made from your account"},
-    "private-files.sql": {"phrase": "private list"},
-    "profile-at-signup.sql": {"phrase": "Every account has a profile from the start"},
-    "profiles.sql": {"phrase": "Edit profile"},
-    "profile-appearance.sql": {"phrase": "whether the app shows light, dark or follows your phone"},
-    "flag-upsert-fix.sql": {"phrase": "Edit profile"},
-    "public-profiles.sql": {"phrase": "A public profile can be seen by anybody signed in"},
-    "approved-on-profiles.sql": {"phrase": "the trees you added yourself with their photograph and the spot where they stand"},
-    "profile-newest-first.sql": {"phrase": "the trees you collected and the trees you want to visit"},
-    "recent-searches.sql": {"phrase": "last picked from a search"},
-    "reports.sql": {"phrase": "A report stores who reported whom"},
-    "saves.sql": {"phrase": "the trees you save"},
-    "shared-sightings.sql": {"phrase": "anybody with the link"},
-    "shared-tree-by-link.sql": {"phrase": "anybody with the link"},
-    "sightings.sql": {"phrase": "sighting is stored with your account"},
-    "submission-photos.sql": {"phrase": "Suggestions, corrections and votes"},
-    "submission-photo-month.sql": {"phrase": "month a photograph was taken"},
-    "sighting-photo-dates.sql": {"phrase": "the month each further photograph was taken"},
-    "suggested-people.sql": {"phrase": "We may suggest a public profile"},
-    "tree-notes.sql": {"phrase": "note you write on a tree"},
-    "tree-reports.sql": {"phrase": "Suggestions, corrections and votes"},
-    "tree-votes.sql": {"phrase": "Suggestions, corrections and votes"},
-    "visited.sql": {"phrase": "the trees you collect"},
-    "vote-counts.sql": {"exempt": "public totals of votes per tree; names nobody"},
-    "walks.sql": {"phrase": "walks you make"},
-    "web-errors.sql": {"phrase": "When a script on this site fails"},
-    "wishes.sql": {"phrase": "the trees you want to visit"},
-    "mail-consent.sql": {"phrase": "Our weekly tree mail and product updates"}
+    "search-places.sql": {
+      "exempt": "holds towns, regions, countries and postcodes from GeoNames and nothing about a person; what somebody types is read by the function to answer and never stored"
+    },
+    "stuck-signin-links.sql": {
+      "exempt": "stores nothing; a read-only function over Supabase's own sign-in links that tells the service key which accounts never used theirs, so the same sign-in mail can be sent again"
+    },
+    "reader-judge-trigger.sql": {
+      "exempt": "stores nothing; on a new tree or shared photo it asks GitHub to start a workflow, and the call carries only the words reader-tree, never an id, a name or a place"
+    },
+    "judge-clock.sql": {
+      "exempt": "stores nothing about anyone; every ten minutes it asks GitHub to start the reader judge, and the call carries only main and poll=yes"
+    },
+    "knock-clock.sql": {
+      "exempt": "stores nothing about anyone; three times an hour it asks GitHub to start the knock watchdog, and the call carries only main"
+    },
+    "digest-clock.sql": {
+      "exempt": "stores nothing about anyone; four times a night it asks GitHub to start the daily digest, and the call carries only main and knock=true"
+    },
+    "trending-trees.sql": {
+      "exempt": "stores nothing; a read-only function that counts, per tree, how many different people photographed, hearted, voted for or saved it in the last 30 days, and returns tree ids and counts only, never an account, a name or a date"
+    },
+    "PENDING.sql": {
+      "exempt": "a copy kept on hold, never pasted; the live file it copies is mapped"
+    },
+    "suggested-more.sql": {
+      "exempt": "stores nothing; a read-only function that lists more public profiles with published photographs under Find people, the same fields suggested-people.sql already shows"
+    },
+    "search-public-people.sql": {
+      "exempt": "stores nothing; a read-only function that finds at most a few PUBLIC profiles by a word of their name (three letters or more) for the big search, a name and a picture only"
+    },
+    "people-lookup.sql": {
+      "exempt": "stores nothing; read-only functions that find one person by name (at least two letters, at most 25) or give names and pictures for ids already held, never a country, a date or a setting"
+    },
+    "profiles-reopen.sql": {
+      "exempt": "stores nothing; it puts back the read policies public-profiles.sql already set, undoing profiles-lockdown.sql"
+    },
+    "profiles-lockdown.sql": {
+      "exempt": "stores nothing; it narrows who may read profiles and follows (your own row; a follow between two public profiles), so less is shown, never more"
+    },
+    "heart-every-post.sql": {
+      "exempt": "stores nothing; my_photo_activity again, now also reading the caller's own feed posts (feed.user_id, already mapped) so a heart on a form or mail post reaches its sender"
+    },
+    "follow-activity.sql": {
+      "exempt": "stores nothing; a read-only function that shows you your own hearts and who follows you, from tables already mapped (profiles.sql, photo-hearts-who.sql)"
+    },
+    "ambassadors.sql": {
+      "phrase": "ambassador of a place"
+    },
+    "ambassadors-anon-public-only.sql": {
+      "exempt": "stores nothing; it narrows who may read ambassadors.sql's rows (a visitor without an account sees only public ambassadors), so less is shown, never more"
+    },
+    "avatars-policy.sql": {
+      "phrase": "add a picture"
+    },
+    "contributor-reply.sql": {
+      "phrase": "replies about what you sent us"
+    },
+    "delete-user.sql": {
+      "phrase": "delete option"
+    },
+    "diagnostics.sql": {
+      "phrase": "crashed or frozen"
+    },
+    "girth.sql": {
+      "exempt": "a trunk measurement on rows already covered; a fact about a tree, not a person"
+    },
+    "like-counts.sql": {
+      "exempt": "one public number per tree, how many people saved it; names nobody"
+    },
+    "new-from-visitors.sql": {
+      "phrase": "new photographs from visitors"
+    },
+    "visitor-photos.sql": {
+      "phrase": "new photographs from visitors"
+    },
+    "feed.sql": {
+      "phrase": "new photographs from visitors"
+    },
+    "feed-live.sql": {
+      "phrase": "new photographs from visitors"
+    },
+    "feed-sent-time.sql": {
+      "phrase": "new photographs from visitors"
+    },
+    "feed-one-per-visit.sql": {
+      "phrase": "new photographs from visitors"
+    },
+    "feed-recent-first.sql": {
+      "phrase": "new photographs from visitors"
+    },
+    "reader-names.sql": {
+      "phrase": "leads to your profile"
+    },
+    "photo-authors-time.sql": {
+      "phrase": "new photographs from visitors"
+    },
+    "photo-likes.sql": {
+      "phrase": "give a visitor's photograph a heart"
+    },
+    "photo-hearts-who.sql": {
+      "phrase": "who gave them"
+    },
+    "note-hearts-answers.sql": {
+      "phrase": "give a note a heart"
+    },
+    "own-data.sql": {
+      "phrase": "Suggestions, corrections and votes"
+    },
+    "plus-answers.sql": {
+      "phrase": "answers you give to a question"
+    },
+    "postbox-needs-an-account.sql": {
+      "phrase": "Suggestions, corrections and votes are made from your account"
+    },
+    "private-files.sql": {
+      "phrase": "private list"
+    },
+    "profile-at-signup.sql": {
+      "phrase": "Every account has a profile from the start"
+    },
+    "profiles.sql": {
+      "phrase": "Edit profile"
+    },
+    "profile-appearance.sql": {
+      "phrase": "whether the app shows light, dark or follows your phone"
+    },
+    "flag-upsert-fix.sql": {
+      "phrase": "Edit profile"
+    },
+    "public-profiles.sql": {
+      "phrase": "A public profile can be seen by anybody signed in"
+    },
+    "approved-on-profiles.sql": {
+      "phrase": "the trees you added yourself with their photograph and the spot where they stand"
+    },
+    "profile-newest-first.sql": {
+      "phrase": "the trees you collected and the trees you want to visit"
+    },
+    "recent-searches.sql": {
+      "phrase": "last picked from a search"
+    },
+    "reports.sql": {
+      "phrase": "A report stores who reported whom"
+    },
+    "saves.sql": {
+      "phrase": "the trees you save"
+    },
+    "shared-sightings.sql": {
+      "phrase": "anybody with the link"
+    },
+    "shared-tree-by-link.sql": {
+      "phrase": "anybody with the link"
+    },
+    "sightings.sql": {
+      "phrase": "sighting is stored with your account"
+    },
+    "submission-photos.sql": {
+      "phrase": "Suggestions, corrections and votes"
+    },
+    "submission-photo-month.sql": {
+      "phrase": "month a photograph was taken"
+    },
+    "sighting-photo-dates.sql": {
+      "phrase": "the month each further photograph was taken"
+    },
+    "suggested-people.sql": {
+      "phrase": "We may suggest a public profile"
+    },
+    "tree-notes.sql": {
+      "phrase": "note you write on a tree"
+    },
+    "tree-reports.sql": {
+      "phrase": "Suggestions, corrections and votes"
+    },
+    "tree-votes.sql": {
+      "phrase": "Suggestions, corrections and votes"
+    },
+    "visited.sql": {
+      "phrase": "the trees you collect"
+    },
+    "vote-counts.sql": {
+      "exempt": "public totals of votes per tree; names nobody"
+    },
+    "walks.sql": {
+      "phrase": "walks you make"
+    },
+    "web-errors.sql": {
+      "phrase": "When a script on this site fails"
+    },
+    "wishes.sql": {
+      "phrase": "the trees you want to visit"
+    },
+    "mail-consent.sql": {
+      "phrase": "Our weekly tree mail and product updates"
+    },
+    "weekly-mail.sql": {
+      "exempt": "no new table or column: the unsubscribe link of the weekly mail writes the same mail_consent and mail_consent_log rows as the switch in Settings (mail-consent.sql)"
+    }
   },
   "services": {
     "Supabase": "accounts and everything stored with them; since 2026-12-09 also the public bucket photos, which every visitor loads the photographs from (scripts/photo_bucket.py)",

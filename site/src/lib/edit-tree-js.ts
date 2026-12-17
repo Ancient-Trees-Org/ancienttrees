@@ -70,6 +70,23 @@ export const EDIT_TREE_JS = `
     return String(Math.round(cm) / 100);
   }
 
+  // "25", "25,5" and "25 m" are one tree; anything else is sent as written.
+  function heightM(v) {
+    var t = (v || '').toLowerCase().replace(',', '.').trim();
+    if (!/^[0-9]+([.][0-9]+)? *m?$/.test(t)) return null;
+    var n = Math.round(parseFloat(t) * 10) / 10;
+    return (n >= 0.5 && n <= 130) ? n : null;
+  }
+  function line(lines, k, a, b) { lines.push(k + ': ' + (a || '(none)') + ' -> ' + (b || '(none)')); }
+  // In centimetres, as the iPhone writes it (EditTree.swift SuggestEdit).
+  function cm(v) { return v && (girthCm(v) ? String(girthCm(v)) : v); }
+  function high(v) { return v && (heightM(v) ? String(heightM(v)) : v); }
+  function measureLines(lines, a, b) {
+    if (b.age !== a.age) line(lines, 'age', a.age, b.age);
+    if (b.girth !== a.girth) line(lines, 'girth_cm', cm(a.girth), cm(b.girth));
+    if (b.height !== a.height) line(lines, 'height_m', high(a.height), high(b.height));
+  }
+
   function monthShort(m, y) {
     if (!(m >= 1 && m <= 12)) return '';
     var d = new Date(2000, m - 1, 15);
@@ -116,6 +133,7 @@ export const EDIT_TREE_JS = `
       species: trim($('.et-species').value),
       age: trim($('.et-age').value),
       girth: trim($('.et-girth').value),
+      height: trim($('.et-height').value),
       note: $('.et-note').value,
       desc: trim($('.et-desc').value)
     };
@@ -132,7 +150,7 @@ export const EDIT_TREE_JS = `
   function dirty() {
     var v = values();
     return v.name !== orig.name || v.species !== orig.species || v.age !== orig.age
-      || v.girth !== orig.girth || (mode === 'own' && v.note !== orig.note) || v.desc !== orig.desc || moved();
+      || v.girth !== orig.girth || v.height !== orig.height || (mode === 'own' && v.note !== orig.note) || v.desc !== orig.desc || moved();
   }
   function status(text) {
     var el = $('.et-status');
@@ -167,6 +185,7 @@ export const EDIT_TREE_JS = `
     mode = m;
     dlg.classList.toggle('is-suggest', m === 'suggest');
     Array.prototype.forEach.call(dlg.querySelectorAll('[data-own]'), function(el) { el.hidden = m !== 'own'; });
+    Array.prototype.forEach.call(dlg.querySelectorAll('[data-suggest]'), function(el) { el.hidden = m !== 'suggest'; });
     $('.et-title').textContent = m === 'own' ? W.edit : W.suggest;
     $('.et-save').textContent = m === 'own' ? W.save : W.send;
     $('.et-save').disabled = false;
@@ -191,6 +210,7 @@ export const EDIT_TREE_JS = `
     $('.et-species').value = v.species || '';
     $('.et-age').value = v.age || '';
     $('.et-girth').value = metres(v.girth_cm);
+    $('.et-height').value = v.height_m || '';
     $('.et-note').value = v.note || '';
     $('.et-desc').value = v.desc || '';
     $('.et-desc-field').hidden = !v.desc;
@@ -395,7 +415,7 @@ export const EDIT_TREE_JS = `
     var go = function() {
       ctx = { tree: d.tree, name: d.name, city: d.city };
       row = null;
-      fill({ name: d.name, species: d.species, age: d.age, girth_cm: +d.girth || null,
+      fill({ name: d.name, species: d.species, age: d.age, girth_cm: +d.girth || null, height_m: d.height,
              lat: d.lat, lng: d.lng, place: d.place, desc: pageStory() });
       show('suggest');
     };
@@ -405,14 +425,11 @@ export const EDIT_TREE_JS = `
   }
   function sendSuggestion() {
     var v = values(), lines = [];
-    function line(k, a, b) { lines.push(k + ': ' + (a || '(none)') + ' -> ' + (b || '(none)')); }
-    if (v.name !== orig.name) line('name', orig.name, v.name);
-    if (v.species !== orig.species) line('species', orig.species, v.species);
-    if (v.age !== orig.age) line('age', orig.age, v.age);
-    // In centimetres, as the iPhone writes it (EditTree.swift SuggestEdit).
-    if (v.girth !== orig.girth) line('girth_cm', orig.girth && String(girthCm(orig.girth)), v.girth && (girthCm(v.girth) ? String(girthCm(v.girth)) : v.girth));
+    if (v.name !== orig.name) line(lines, 'name', orig.name, v.name);
+    if (v.species !== orig.species) line(lines, 'species', orig.species, v.species);
+    measureLines(lines, orig, v);
     var pin = moved();
-    if (pin) line('pin', orig.lat.toFixed(5) + ',' + orig.lng.toFixed(5), cur.lat.toFixed(5) + ',' + cur.lng.toFixed(5));
+    if (pin) line(lines, 'pin', orig.lat.toFixed(5) + ',' + orig.lng.toFixed(5), cur.lat.toFixed(5) + ',' + cur.lng.toFixed(5));
     if (v.desc !== orig.desc && v.desc) lines.push(descLine(v.desc));
     if (!lines.length) { close(); return; }
     busy = true;
@@ -423,6 +440,37 @@ export const EDIT_TREE_JS = `
       close();
       suggested();
     });
+  }
+  // THE FACTS ROW'S ADD (Hidde, 2026-12-17): age, girth and height only, what
+  // the page has filled in, sent as the same suggested edit. Who is signed in
+  // is the server's answer, asked at the press (hard rule 11).
+  function measures(el) {
+    var box = document.getElementById('fact-dlg'), d = el.dataset;
+    if (!box) return;
+    var f = box.querySelector('form'), say = box.querySelector('.et-status'), send = box.querySelector('[type=submit]');
+    var was = { age: trim(d.age), girth: metres(+d.girth || 0), height: trim(d.height) };
+    var go = function() {
+      f.elements.age.value = was.age; f.elements.girth.value = was.girth; f.elements.height.value = was.height;
+      say.hidden = true; send.disabled = false;
+      f.onsubmit = function(e) {
+        e.preventDefault();
+        if (send.disabled) return;
+        var lines = [];
+        measureLines(lines, was, { age: oneLine(f.elements.age.value), girth: trim(f.elements.girth.value), height: trim(f.elements.height.value) });
+        if (!lines.length) { box.close(); return; }
+        send.disabled = true;
+        postEdit({ tree: d.tree, name: d.name, city: d.city }, lines, false, function(ok) {
+          send.disabled = false;
+          if (!ok) { say.textContent = W.failed; say.hidden = false; return; }
+          box.close();
+          suggested();
+        });
+      };
+      box.showModal();
+    };
+    var C = window.atCollection;
+    var signIn = function() { if (window.atOpenSignIn) window.atOpenSignIn(d.name, 'feedback'); };
+    if (C && C.gate) C.gate(go, signIn); else signIn();
   }
   // The whole new text, last and under its own line, in the page's language
   // when that is not English (tree_reports.py shows it to the judge).
@@ -586,7 +634,7 @@ export const EDIT_TREE_JS = `
     if (dots) dots.setAttribute('aria-expanded', 'false');
   }
   document.addEventListener('click', function(e) {
-    var t = e.target.closest && e.target.closest('.et-more, .et-menu-edit, .et-suggest');
+    var t = e.target.closest && e.target.closest('.et-more, .et-menu-edit, .et-suggest, .td-add');
     Array.prototype.forEach.call(document.querySelectorAll('.et-menu:not([hidden])'), function(m) {
       if (t && m.parentNode.contains(t)) return;
       m.hidden = true;
@@ -594,6 +642,10 @@ export const EDIT_TREE_JS = `
       if (dots) dots.setAttribute('aria-expanded', 'false');
     });
     if (!t) return;
+    if (t.classList.contains('td-add')) {
+      measures(document.querySelector('[data-et-tree]'));
+      return;
+    }
     if (t.classList.contains('et-suggest')) {
       shut(t);
       var src = document.querySelector('[data-et-tree]');

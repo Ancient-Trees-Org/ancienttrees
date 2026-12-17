@@ -403,7 +403,7 @@ def check_no_strategy_in_workflows():
 
 
 READER_MAIL_SENDER = re.compile(
-    r"(contributor_reply|tree_approved|bug_fixed_mail|ambassador|signin_watch|signin_last_call)\.py[^\n]*--send"
+    r"(contributor_reply|tree_approved|bug_fixed_mail|ambassador|signin_watch|signin_last_call|weekly_mail)\.py[^\n]*--send"
     r"|sightings_publish\.py[^\n]*--flush-mail")
 READER_MAIL_QUEUE = "group: reader-live-mail"
 
