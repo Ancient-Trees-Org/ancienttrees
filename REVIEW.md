@@ -19,6 +19,12 @@ Severities: **BLOCKER** (the site is wrong or broken; runs treat as rung 2),
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-17
+
+Thursday, no Monday duties. Last 24 hours: reader-judge, night-run log and run-health commits, a smoke_test.py flag change, one "record when each page last changed" script change; no city data, site or app source changed. Built site: no em dashes in any html; banned words appear only inside source URLs (Connemara, Tsitsikamma, Los Angeles), not in prose.
+- WARN site/dist/collections/ancient-oaks-of-europe.html (and europes-most-remarkable-yews.html): "every coordinate verified" is still on the page, while 2018 of 5554 pins are approximate. Hard rule 2 (no faked precision). Standing since 2026-12-15, not fixed.
+- NOTE health: the session-start brief shows iOS app red on its schedule 3 runs in a row and smoke red once; already rung 2, not re-diagnosed here.
+
 ## 2026-12-16 compliance
 
 Nothing new. No open rows. Checked this week's changes: Cloudflare in front of the site and photos from Supabase storage (both named on the privacy page, dated 10 December 2026), the sign-in code and link changes (no new data), the description field in Edit tree (public text, same as notes), Translate under a note (phone-side on iPhone; the web link is a tap that opens Google Translate with the public note), the new mailed-photo permissions (real yeses quoted), no new tables. privacycheck.py passes.
