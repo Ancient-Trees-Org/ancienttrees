@@ -1,6 +1,11 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-17 night run, second attempt: nothing publishable on the shelf
+
+- Claims: none standing. READY: one lead (horn-lehe camellia, reader tip #2670), held: its photograph never reached the database and the note is empty, so the reader judge owns it. Write pass on the three pending trees wrote none: Wexford wxf_001 has its pin in Bunclody, 37 km from Wexford town (HOLD note in verify_notes, needs a verify pass to restate the place); Taiwan a28_001 duplicates live alh_002, lul_001 already live.
+- For Hidde: nothing new. The Android dead-tap and Perth count bug rows stay open on purpose.
+
 ## 2026-12-17 night run (13:10 UTC): little to take
 
 - Rung 1: nothing waiting (reader backlog empty). Rung 2: health.py red only on open app BUG rows. Closed the Dutch species-search row (ESC-2026-12-14-adding-a-tree-the-species-search-found-a) as fixed in b57b9190c: both tests exist on main. The two others stay open on purpose: the Android dead-tap row has no test and waits for build 16 and `app_crashes.py --hangs`; the Perth count row waits for the reader to confirm. A Linux runner cannot reproduce either.
