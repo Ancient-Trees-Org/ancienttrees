@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-17 reader judge: a fourth Franklin tree
+
+A reader's chestnut oak by Eastern Flank Battlefield Park in Franklin, Tennessee, is live as franklin-tennessee/fwo_004, the Windermere Oak: a big hollow trunk under a wide crown, the pin from the photograph's own GPS, the plaque on the bark ("Chestnut Oak / Quercus Prinus") read and named as a source. It stands on private land the reader says is seen from the road, so it went live with an access line that sends people to the road (the OpenStreetMap lookup for the nearest road failed, so the pin stays on the tree). Two further photographs in its gallery; a posed evening shot left out, its trunk could not be matched to the lead. Franklin now has four trees; its intro, meta and context were rewritten to count four. Titles in seven languages. No reports, note checks, edits, feedback or copyright notices were open; `reader_backlog.py --unjudged` empty at start and end.
+
 ## 2026-12-17 Weekly tree mail: the heart from the mail works on the website and in both apps' next builds
 
 Hidde found the mail's heart did nothing. On the website the page that reads it was not live yet; since 16:55 it is, checked on the live site signed in and signed out, with every link of a mail answering and unsubscribing tested. In the apps the link opened the tree and dropped the heart: fixed on iPhone and Android, signed out it asks first. iPhone proven in the simulator with a heart read back from the server; Android by unit test only. Phones get it with the next app update; until then the mail's heart opens the tree there and no more. Also: the Plus question is in every weekly mail, every link says which part was tapped, and `scripts/weekly_mail.py --report` shows what an issue did.

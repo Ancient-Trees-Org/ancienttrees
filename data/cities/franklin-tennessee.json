@@ -3,8 +3,8 @@
   "country": "United States",
   "state": "Tennessee",
   "status": "needs_curation",
-  "intro": "Franklin is a historic town in Williamson County, Middle Tennessee, a short drive south of Nashville and known for the Civil War battle fought on its edge in 1864. The Tennessee Urban Forestry Council lists two of its trees: the Wise Old Oak, a bur oak behind Franklin First United Methodist Church estimated at more than 350 years, and the Osage orange at Carnton, a field hospital in the battle. A third, a broad oak, spreads over the City Cemetery of 1811.",
-  "meta_description": "Three old trees in Franklin, Tennessee: the Wise Old Oak at Franklin First UMC, the Osage orange at Carnton and the City Cemetery oak.",
+  "intro": "Franklin is a historic town in Williamson County, Middle Tennessee, a short drive south of Nashville and known for the Civil War battle fought on its edge in 1864. The Tennessee Urban Forestry Council lists two of its trees: the Wise Old Oak, a bur oak behind Franklin First United Methodist Church estimated at more than 350 years, and the Osage orange at Carnton, a field hospital in the battle. A broad oak spreads over the City Cemetery of 1811, and a hollow chestnut oak stands by Eastern Flank Battlefield Park.",
+  "meta_description": "Four old trees in Franklin, Tennessee: the Wise Old Oak, the Osage orange at Carnton, the City Cemetery oak and a chestnut oak by the battlefield park.",
   "hero_tree_id": "fwo_001",
   "oldest_tree_id": "fwo_001",
   "trees": [
@@ -222,11 +222,93 @@
         "sighting_id": "38842a56-90a7-4cfa-ab0f-f14ee2340021",
         "note": "Photographed by a reader and sent through the app (2026-12-16); viewed and approved on 2026-12-16: the whole tree in low evening sun among the gravestones of Franklin City Cemetery: a thick, furrowed trunk opening into many long limbs that spread wider than the frame, bare winter crown with a few brown leaves left, white houses along the street behind, daylight, colour. Long edge 1600 px, no overlay. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
       }
+    },
+    {
+      "id": "fwo_004",
+      "name": "The Windermere Oak",
+      "species": "Chestnut Oak (Quercus montana)",
+      "age_estimate": "about 200 years, by a visitor's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Beside Eastern Flank Battlefield Park, Franklin, Tennessee",
+        "latitude": 35.9045416666667,
+        "longitude": -86.86335,
+        "neighbourhood": "Eastern Flank"
+      },
+      "story": "About 200 years old by a visitor's estimate and some four metres round as a visitor measured it, this chestnut oak stands on private land at the edge of Eastern Flank Battlefield Park in Franklin, a few hundred metres west of Carnton. A small plaque on its trunk names it Chestnut Oak, Quercus prinus, an older name for the species.",
+      "how_to_recognise": "Alone on a mown slope with woods behind: a short, massive trunk that opens into a dark hollow, ivy climbing through it, under a broad crown of crooked limbs; a small black plaque on the bark reads Chestnut Oak.",
+      "access": "On private land beside Eastern Flank Battlefield Park. A visitor tells us it can be seen from the road around the park; we do not know where the public ground ends, so look from the road.",
+      "verified_sources": [
+        "A reader's photographs of the tree, sent through the app on 2026-12-17 (sighting f6fdbc07), with its name, species, age estimate, girth and a note that it stands on private property, visible from the road around Eastern Flank Battlefield Park.",
+        "Plaque on the trunk (who put it up is not shown), photographed by the reader 2026-12-17: 'Chestnut Oak / Quercus Prinus'."
+      ],
+      "found_by_reader": {
+        "sighting_id": "f6fdbc07-a0b7-43a5-954a-851466681fa5",
+        "date": "2026-12-17"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "f6fdbc07-a0b7-43a5-954a-851466681fa5",
+        "moved_m": 0,
+        "date": "2026-12-17",
+        "note": "The pin is the photograph's own location; the photograph was checked to show this tree from a few metres off."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-17 reader judge: sent by a reader through the app (sighting f6fdbc07-a0b7-43a5-954a-851466681fa5), the Franklin reader who sent fwo_001 to fwo_003. Name 'Windermere Oak', species 'Chestnut Oak', age '200 years', girth 400 cm, location from the photograph's GPS. Photograph viewed: the whole lower tree and most of the crown on a mown slope: a short, massive trunk opening into a dark hollow, ivy climbing through it, crooked limbs spreading wide, bare winter crown, woods and a meadow behind, overcast daylight, colour. Long edge 1600 px, no overlay. Three more photographs: the whole tree from further off on the same slope; the tree against a blue evening sky with a person at its foot; and the plaque on the bark, read: 'Chestnut Oak / Quercus Prinus' (Quercus prinus, now Quercus montana). The reader's note says it stands on private property but is visible from the road around Eastern Flank Battlefield Park; published under the closed list (not_public only when it cannot be seen from public ground). The pin stays on the tree's GPS fix: an OpenStreetMap lookup for the nearest road failed (502), so the access line sends people to the road. Age and girth are the reader's, in the story only, not in girth_cm. No register entry within 100 m.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/fwo_004-the-windermere-oak.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_264eb67579e22a44975f68fa",
+        "sighting_id": "f6fdbc07-a0b7-43a5-954a-851466681fa5",
+        "note": "Photographed by a reader and sent through the app (2026-12-17); viewed and approved on 2026-12-17: the whole lower tree and most of the crown on a mown slope: a short, massive trunk opening into a dark hollow, ivy climbing through it, crooked limbs spreading wide, bare winter crown, woods and a meadow behind, overcast daylight, colour. Long edge 1600 px, no overlay. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/fwo_004-the-windermere-oak-f6fdbc07-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1067,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_264eb67579e22a44975f68fa",
+          "sighting_id": "f6fdbc07-a0b7-43a5-954a-851466681fa5-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-17 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/fwo_004-the-windermere-oak-f6fdbc07-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_264eb67579e22a44975f68fa",
+          "sighting_id": "f6fdbc07-a0b7-43a5-954a-851466681fa5-extra-3",
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-17 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
+        }
+      ]
     }
   ],
-  "question_meta": "Three old trees in Franklin, Tennessee: the Wise Old Oak at Franklin First UMC, the Osage orange at Carnton and the City Cemetery oak.",
+  "question_meta": "Four old trees in Franklin, Tennessee: the Wise Old Oak, the Osage orange at Carnton, the City Cemetery oak and a chestnut oak by the battlefield park.",
   "question_answer": "The oldest is the Wise Old Oak, a bur oak behind Franklin First United Methodist Church that the Tennessee Urban Forestry Council estimates at over 350 years. The Osage orange at Carnton, a Historic Tree on the same registry, lived through the Battle of Franklin in 1864.",
-  "question_context": "Franklin's Wise Old Oak is a bur oak on the grounds of Franklin First United Methodist Church, off a paved path behind the church's parking lot. The Tennessee Urban Forestry Council lists it on its Landmark, Historic and Heritage Tree Registry and estimates it at more than 350 years old, which would make it older than the town. The oak stands low beside a creek, about three kilometres from where the Battle of Franklin was fought in 1864. On the other side of town, in the old garden beside Carnton House, stands an Osage orange the same council lists as a Historic Tree: close to seven feet across and about 90 feet tall. Carnton was built in 1826 and stood less than a mile behind the front on 30 November 1864, when it became a Confederate field hospital. Carnton is a museum with paid entry. In the town centre, Franklin City Cemetery, laid out in 1811 on North Margin Street, has a broad sawtooth oak spreading over its graves. The pins for the Osage orange and the cemetery oak are approximate.",
+  "question_context": "Franklin's Wise Old Oak is a bur oak on the grounds of Franklin First United Methodist Church, off a paved path behind the church's parking lot. The Tennessee Urban Forestry Council lists it on its Landmark, Historic and Heritage Tree Registry and estimates it at more than 350 years old, which would make it older than the town. It stands low beside a creek, about three kilometres from where the Battle of Franklin was fought in 1864. In the old garden beside Carnton House stands an Osage orange the same council lists as a Historic Tree: close to seven feet across and about 90 feet tall. Carnton was built in 1826 and became a Confederate field hospital on 30 November 1864; it is a museum with paid entry. In the town centre, Franklin City Cemetery, laid out in 1811 on North Margin Street, has a broad sawtooth oak spreading over its graves. West of Carnton, a hollow chestnut oak stands on private land at the edge of Eastern Flank Battlefield Park, seen from the road around the park.",
   "faq": [
     {
       "q": "Where is the Wise Old Oak in Franklin?",

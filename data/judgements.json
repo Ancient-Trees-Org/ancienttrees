@@ -480,6 +480,34 @@
    "agreed": null
   },
   {
+   "id": "lead:f6fdbc07-a0b7-43a5-954a-851466681fa5",
+   "seen": "2026-12-17",
+   "kind": "a tree we do not map",
+   "tree": "Windermere Oak",
+   "city": null,
+   "species": "Chestnut Oak",
+   "photo": "p_264eb67579e22a44975f68fa/F6FDBC07-A0B7-43A5-954A-851466681FA5.jpg",
+   "reader_note": "This tree is on private property, but visible from the road around the Eastern Flank Battlefield Park. ",
+   "reader_girth_cm": 400,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Chestnut Oak"
+   },
+   "verdict": "publish",
+   "reason": "Live as franklin-tennessee/fwo_004. Photographs viewed: a big old hollow chestnut oak, ivy through the trunk, broad crooked crown on a mown slope; plaque on the bark read 'Chestnut Oak / Quercus Prinus'. Photo GPS fix at the tree. Private land seen from the road, per the reader: live with an honest access line, not not_public. Two further photos in the gallery; the posed evening shot left out (person, trunk not matched).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:60f9ae3d-1082-4ab1-b5e0-e458670b4b0d",
    "seen": "2026-12-16",
    "kind": "photo of a tree we map",

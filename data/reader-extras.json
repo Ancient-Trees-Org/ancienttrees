@@ -4939,6 +4939,27 @@
    },
    "tree": "baarn/brn_009"
   },
+  "f6fdbc07-a0b7-43a5-954a-851466681fa5": {
+   "extras": {
+    "1": {
+     "date": "2026-12-17",
+     "reason": "person",
+     "verdict": "left_out",
+     "what": "a person posing at the foot of a big oak against an evening sky; the trunk and limbs could not be matched to the lead's hollow, ivy-clad trunk either"
+    },
+    "2": {
+     "date": "2026-12-17",
+     "file": "fwo_004-the-windermere-oak-f6fdbc07-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-17",
+     "file": "fwo_004-the-windermere-oak-f6fdbc07-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "franklin-tennessee/fwo_004"
+  },
   "f7766292-5fa0-4270-967c-f350519f351c": {
    "extras": {
     "1": {
