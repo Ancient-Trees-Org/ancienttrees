@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-17 night run, seventh attempt: nothing shipped
+
+No claims stood. Dispatched a write pass on the one READY lead (Horn-Lehe camellia, tip 2670): declined, because the photograph never reached the database (not judged blind) and no source backs the 'oldest camellia' claim. `leads.py --ready` counts it READY although its own reason says it waits; worth teaching it to read that. `--pending` holds only stale files, id clashes and near-duplicates. Own research paused. Nothing published.
+
 ## 2026-12-17 night run, sixth attempt: nothing shipped
 
 No claims stood. The one READY lead is still the camellia tip (2670), the reader judge's. `--pending` holds only stale files, id clashes and near-duplicates, so there is nothing to write. Own research is paused. The iOS "schedule failures" are mostly runs cancelled by newer pushes. Nothing published.
