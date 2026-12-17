@@ -2,6 +2,12 @@
 
 <!-- archive-index -->
 
+## 2026-12-17 reader judge: the Brookwood Country Park sequoia live (woking/wok_001)
+
+A reader's photograph of a tall giant sequoia that stands above the rest of the woods in Brookwood Country Park, Knaphill, Woking, with a GPS fix from the photo: live as a new one-tree place, Woking (`wok_001`, pin confirmed, titles in seven languages). The story holds only what Wikipedia confirms (the 46-acre park on the Basingstoke Canal; Brookwood Hospital, opened 1867, closed 1994) and the reader's own estimate of about 150 years. Their note reads like a history of the asylum grounds pasted from somewhere else, so it is kept off the tree as a note (`left` in data/reader-text-notes.json). No source in hand says the sequoia was planted with the asylum, so the page does not say so.
+
+Nothing else was waiting: no reports, note checks, edits, feedback or copyright notices. `reader_backlog.py --unjudged` was empty at start and end; preflight, i18ncheck and qa `--source-only` are clean.
+
 ## 2026-12-17 reader judge: no trees waiting; a double ambassador invitation fixed
 
 Nothing waited: no photographs, no new trees, no reports, no note checks, no edits, no copyright notices; `reader_backlog.py --unjudged` empty at start and end. One mail reply (2694, the Rome reader answering her ambassador invitation, neither yes nor no) closed `handled`.

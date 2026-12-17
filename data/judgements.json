@@ -508,6 +508,34 @@
    "agreed": null
   },
   {
+   "id": "lead:2132712c-86aa-4e73-ac12-62ad743a9734",
+   "seen": "2026-12-17",
+   "kind": "a tree we do not map",
+   "tree": "Giant Sequoia",
+   "city": null,
+   "species": "Giant Sequoia",
+   "photo": "p_ea8f73a2e755927ac33f90a1/2132712C-86AA-4E73-AC12-62AD743A9734.jpg",
+   "reader_note": "• 1867–1880s (Victorian Asylum Landscaping): When the asylum opened in 1867, Victorian landscape designers (including Robert Lloyd, who worked on the Brookwood site) laid out the grounds to provide therapeutic green space for patients. Ornamental Victorian specimens—most notably the giant redwoods (Wellingtonias), pines, and a formal row of pollarded lime trees still visible in today's Brookwood Country Park—were planted during these early decades, alongside an extensive fruit orchard.",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Giant Sequoia"
+   },
+   "verdict": "publish",
+   "reason": "Live as woking/wok_001. Photograph viewed: a tall giant sequoia, straight red furrowed trunk and blue-green spire above bare woodland, daylight, colour, 1600 px, no overlay. Photo GPS fix in Brookwood Country Park, a free public park. Somewhat special: it stands above the whole wood. The reader's note reads as a pasted history of the asylum grounds, left off as a note; story only sourced facts plus their age estimate.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:60f9ae3d-1082-4ab1-b5e0-e458670b4b0d",
    "seen": "2026-12-16",
    "kind": "photo of a tree we map",
