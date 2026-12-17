@@ -1,6 +1,13 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-17 night shift (Mac): tests, iPhone and Android both green on main
+
+- Started at 11:04 instead of 03:00, past its 06:45 stop, so no simulator or emulator was started and no code changed; this part only read the runs on GitHub. The evening list was empty.
+- **iOS**: the TRAIL on 'Collect' (three scheduled runs red) was fixed this morning by 4c2401c0a; run 50006272011 on main passed, alignment step included. The iOS 18 job runs only on the schedule and has not run since that change.
+- **Android**: spacing was red on one row, a matcher fault in android_spacing.py fixed by 12a623ae9; run 50025680031 on main passed (buttonwalk skipped there, green in 50014521864).
+- **Smoke**: green on main in run 50027883180 after last night's missing map canvases; that cause was not looked into.
+
 ## 2026-12-17 HANDOVER: Android 16 is ready, submitted to Google at Hidde's word (12-17); place name waits on Hidde's yes
 
 - **Android 16 bundle**: out/play/ancient-trees-0.1.1-16.aab in the main checkout (sha256 starts 06cac35f), built from fbf226060 (species-name fix on top of 431df58aa). versionCode 16. Uploaded by Hidde 2026-12-17. Hidde walked this exact build on his Samsung (sign-in, link, saves, tabs, sheets, language switch): all fine. The cable install on his phone is upload-key signed: Play updates will not install over it until he removes the app once.
