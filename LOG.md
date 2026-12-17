@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-17 session: a reader's photo joins a tree only on the trunk itself, and a blind second look agrees
+
+Product: the winter photograph on the Osage oranges by Central Park West (nyc_146, sighting b974d77a) is off the page and held, and the pin is back where the reader first placed it (approximate), since the 49 m move came from that photo's fix. Hidde: "volgens mij heb je weer eens niet dezelfde bomen bij elkaar gezet". The judge had matched it on the wall and towers behind, which line all of Central Park West.
+
+The gate in scripts/sightings_publish.py now asks for more than filled fields: a same-trunk "yes" names an `anchor` on the tree itself (refused when it names only setting); `--compare` also writes an unlabelled blind sheet that the new `trunk-blind` agent (.claude/agents/trunk-blind.md) judges without name, place or story, and its "yes" is needed too; "cannot_tell" reaches the gallery only for a close-up, night or a crowd; a lead showing no one tree compares with nothing. Tried on this very photo: the blind look answered cannot_tell, "B1 shows a stand of trees", so the gate would have held it. reader-judge.yml may now start subagents (Task, Agent). Test scripts/test_same_trunk.py, qa `check_a_new_photo_is_the_same_trunk()`. Open: the blind agent is independent by instruction only; a direct API call would make it machine-independent and needs a key from Hidde.
+
 ## 2026-12-17 night run (06:11 window): same picture, nothing shipped
 
 Rung 2 again. Smoke's 12-16 23:09 failure is five missing map canvases at once (aarhus city, a tree page, explore, a country), so a runner WebGL flake; live page check and deploy are green. Re-dispatch still 403 for this token, so a Mac or Hidde session must re-run it. iOS still fails only the TRAIL on 'Collect', Mac work. Open WEB bug (Seasons tile): the website half is already fixed in 15a832818; the row stays open for the iPhone and Android rows. Shelf: 0 READY leads, own research paused, enrich nothing to do. No tree work, nothing committed but this entry. For Hidde: Dependabot branches astro 7.5.0 and supabase-js 2.120.0 still wait for a CI build and a hand merge.

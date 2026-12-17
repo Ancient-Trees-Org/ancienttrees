@@ -26,6 +26,23 @@ to out/tmp/compare/, and the verdict must also carry:
 "no" is refused: that is other_tree, or a hold with the question. "cannot_tell"
 (night, a crowd, a leaf or sign close-up) goes in the gallery, never the lead.
 
+THE SETTING IS NOT THE TREE (Hidde, 2026-12-17, the Osage oranges by Central
+Park West: "volgens mij heb je weer eens niet dezelfde bomen bij elkaar gezet").
+A stand of trees seen from the meadow and a lone crooked trunk below the wall
+went up as one tree on "the same low stone wall with the brick towers behind",
+a wall four kilometres long, by the judge that wanted it to fit. So:
+  anchor           {feature, in_new, in_old}: one thing about the tree itself
+                   (a fork, a lean, a scar, a limb) and where it is in each
+                   photograph; a wall, building or path alone is refused
+  old_shows_one_tree  "no" when the page's photograph shows no one tree to
+                   compare with: then nothing goes up, look at our lead first
+  cannot_tell_why  close_up, night or crowd; any other cannot_tell is a hold
+and a "yes" needs a BLIND LOOK: --compare also writes
+out/tmp/compare/blind/<code>.jpg (A the new one, B1.. the page's, no names),
+which goes to the trunk-blind agent (.claude/agents/trunk-blind.md) and only
+that file; it writes <code>.json beside it with its own same_tree and anchor
+{feature, in_a, in_b}. Its "yes" is needed too: anything else is a hold.
+
 A PHOTOGRAPH WE TOOK OFF STILL COUNTS (Hidde, 2026-12-16, the Ashcombe Sweet
 Chestnut, the same day: one photograph in an open park, the other before a
 house). The judge had held our own correct lead on the reader's word, so this
@@ -999,12 +1016,18 @@ def taken_off(entry):
 def compare_sheet(entry):
     """The reader's photograph beside those on the page, as one picture.
     Returns (sheet path or None, page_photos)."""
-    from PIL import Image, ImageDraw, ImageOps
     others = page_photos(entry)
     src = os.path.join(ROOT, entry["file"])
     if not others or not os.path.exists(src):
         return None, others
     tiles = [("NEW, from the reader", src)] + [(f"ON THE PAGE {i}", p) for i, (_, p, _u) in enumerate(others, 1) if p]
+    out = _sheet(tiles, os.path.join(COMPARE_DIR, f"{entry['sighting_id']}.jpg"))
+    return out, others
+
+
+def _sheet(tiles, out):
+    """[(label, path)] laid out three across into one JPEG at `out`."""
+    from PIL import Image, ImageDraw, ImageOps
     size, bar, cols = 700, 30, min(3, len(tiles))
     rows = -(-len(tiles) // cols)
     sheet = Image.new("RGB", (cols * size, rows * (size + bar)), "white")
@@ -1015,10 +1038,62 @@ def compare_sheet(entry):
             im = ImageOps.contain(ImageOps.exif_transpose(im).convert("RGB"), (size - 10, size - 10))
         draw.text((x + 8, y + 8), label, fill="black")
         sheet.paste(im, (x + 5, y + bar))
-    os.makedirs(COMPARE_DIR, exist_ok=True)
-    out = os.path.join(COMPARE_DIR, f"{entry['sighting_id']}.jpg")
+    os.makedirs(os.path.dirname(out), exist_ok=True)
     sheet.save(out, "JPEG", quality=88)
-    return out, others
+    return out
+
+
+def blind_dir():
+    """Where the blind sheets and the trunk-blind agent's answers live."""
+    return os.path.join(ROOT, "out", "tmp", "compare", "blind")
+
+# What a same-trunk "yes" may rest on (Hidde, 2026-12-17, the Osage oranges by
+# Central Park West: a stand of park-edge trees from the meadow and a lone
+# crooked trunk below the wall went up as one tree because both had "the low
+# stone wall and the brick towers behind"; that wall runs four kilometres).
+# The anchor is one thing about the tree itself, seen in both photographs.
+TRUNK_WORDS = ("trunk", "stem", "bole", "fork", "branch", "limb", "lean", "burr", "burl",
+               "scar", "hollow", "cavity", "bark", "buttress", "root", "split", "prop",
+               "knot", "wound", "girth", "crown", "lightning", "pollard", "stump", "twin",
+               "graft", "lump", "bend", "kink", "crook", "brace", "cable")
+# Frames where no trunk can be compared, the only ones that may go in the
+# gallery on "cannot_tell". Another view of the whole tree that you cannot
+# match is not one: that is a hold.
+CANNOT_TELL_WHY = ("close_up", "night", "crowd")
+
+
+def blind_code(sid):
+    """The name of a sighting's blind sheet: says nothing of tree or reader."""
+    import hashlib
+    return hashlib.sha1(("blind:" + sid).encode()).hexdigest()[:10]
+
+
+def blind_sheet(entry, others):
+    """The same photographs as compare_sheet(), labelled A (the new one) and
+    B1, B2 (the page), under a code: for the trunk-blind agent, who is told
+    nothing about the tree, its story, its place or who sent it."""
+    paths = [os.path.join(ROOT, entry["file"])] + [p for _n, p, _u in others if p]
+    if len(paths) < 2 or not os.path.exists(paths[0]):
+        return None
+    tiles = [("A", paths[0])] + [(f"B{i}", p) for i, p in enumerate(paths[1:], 1)]
+    return _sheet(tiles, os.path.join(blind_dir(), blind_code(entry["sighting_id"]) + ".jpg"))
+
+
+def blind_answer(sid):
+    """What the trunk-blind agent wrote for this sighting, or None."""
+    return load(os.path.join(blind_dir(), blind_code(sid) + ".json"), None)
+
+
+def _anchor_problem(anchor, new_key, old_key, who):
+    a = anchor if isinstance(anchor, dict) else {}
+    feature = (a.get("feature") or "").strip().lower()
+    if not feature or not (a.get(new_key) or "").strip() or not (a.get(old_key) or "").strip():
+        return (f"{who} needs anchor {{feature, {new_key}, {old_key}}}: one thing about the tree "
+                "itself and where it is in each photograph")
+    if not any(w in feature for w in TRUNK_WORDS):
+        return (f"{who}'s anchor {feature!r} names no part of the tree: a wall, a building, a path "
+                "or the skyline behind it is the setting, which many trees share")
+    return None
 
 
 def same_tree_problem(r, others, off=()):
@@ -1049,9 +1124,38 @@ def same_tree_problem(r, others, off=()):
         return "same_tree is 'no': the verdict is other_tree, or a hold with the photo_elsewhere question"
     if same not in ("yes", "cannot_tell"):
         return f"same_tree must be yes, no or cannot_tell (got {same or 'nothing'!r})"
-    if same == "cannot_tell" and r.get("verdict") == "approve" and not only_off:
-        return "same_tree is 'cannot_tell', which never leads a page: use strip"
-    return None
+    if same == "cannot_tell":
+        why = (r.get("cannot_tell_why") or "").strip().lower()
+        if why not in CANNOT_TELL_WHY:
+            return ("same_tree is 'cannot_tell' without cannot_tell_why one of " + ", ".join(CANNOT_TELL_WHY)
+                    + ": a view of the whole tree that you cannot match to ours is a hold "
+                    "(doubt_location, the photo_elsewhere question), never the gallery")
+        if r.get("verdict") == "approve" and not only_off:
+            return "same_tree is 'cannot_tell', which never leads a page: use strip"
+        return None
+    # same == "yes": an anchor of the judge's own, and the blind look agrees.
+    if (r.get("old_shows_one_tree") or "").strip().lower() == "no":
+        return ("the photograph on the page shows no one tree to compare with (old_shows_one_tree 'no'): "
+                "hold this one and look at our lead first (lead_photo.py)")
+    problem = _anchor_problem(r.get("anchor"), "in_new", "in_old", "same_tree 'yes'")
+    if problem:
+        return problem
+    sid = r.get("sighting_id") or ""
+    blind = blind_answer(sid) if sid else None
+    if not blind:
+        return (f"no blind look yet: --compare wrote out/tmp/compare/blind/{blind_code(sid)}.jpg; give only that "
+                "file to the trunk-blind agent, which writes its .json beside it")
+    b_same = (blind.get("same_tree") or "").strip().lower()
+    if (blind.get("b_shows_one_tree") or "").strip().lower() == "no":
+        return ("the blind look found no one tree in the photograph on the page to compare with: "
+                "hold this one and look at our lead first (lead_photo.py)")
+    if b_same == "no":
+        return ("the blind look sees two different trees: other_tree, or a hold with the "
+                "photo_elsewhere question")
+    if b_same != "yes":
+        return ("the blind look could not match the trunks (" + (b_same or "no answer")
+                + "): a hold with the photo_elsewhere question, never the page on one judge's yes")
+    return _anchor_problem(blind.get("anchor"), "in_a", "in_b", "the blind look")
 
 
 def in_strip(entry):
@@ -1281,6 +1385,9 @@ def main():
                   + (f"look at {os.path.relpath(sheet, ROOT)}" if sheet else f"file missing at {e['file']}"))
             for n, p, u in others:
                 print(f"      {n}" + ("" if p else f"   NOT ON THE SHEET, open {u}"))
+            blind = blind_sheet(e, others) if sheet else None
+            if blind:
+                print(f"      blind look: give the trunk-blind agent only {os.path.relpath(blind, ROOT)}")
         return 0
     if "--unstrip" in sys.argv:
         sid = sys.argv[sys.argv.index("--unstrip") + 1]
@@ -1381,6 +1488,11 @@ def main():
             reason = f"{reason.strip()} Species seen: {seen}. Fits the description: {fits}.".strip()
             if (r.get("same_tree_seen") or "").strip():
                 reason += f" Beside the photographs on the page: {r['same_tree_seen'].strip()}."
+            if isinstance(r.get("anchor"), dict) and r["anchor"].get("feature"):
+                reason += f" The same trunk by: {r['anchor']['feature'].strip()}."
+                blind = blind_answer(r.get("sighting_id") or "") or {}
+                if (blind.get("anchor") or {}).get("feature"):
+                    reason += f" A blind look agreed, by: {blind['anchor']['feature'].strip()}."
         # What the photograph shows, for the Seasons row: one of
         # season-seen.json's states, or nothing when it shows no season.
         look = (r.get("season_seen") or "").strip() or None

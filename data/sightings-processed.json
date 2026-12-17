@@ -11868,16 +11868,17 @@
    "pin_checked": "2026-12-16"
   },
   "b974d77a-1428-4ab0-94d5-76b63745b846": {
-   "outcome": "added",
+   "outcome": "held",
    "date": "2026-12-16",
    "tree_id": "nyc_146",
    "city_slug": "new-york",
    "file": "nyc_146-the-osage-oranges-by-central-park-west-b974d77a.jpg",
-   "reason": "The same reader's closer view of the Osage oranges inside the park wall on Central Park West: a crooked tree with dark twisting limbs and furrowed reddish-brown bark, the wall and the brick apartment towers across the avenue behind. Bare, grey sky, so the daylight lead in colour stays; this one join",
+   "reason": "Taken off nyc_146 on 2026-12-17 (Hidde: 'volgens mij heb je weer eens niet dezelfde bomen bij elkaar gezet'). The match rested on the wall and towers behind, which line all of Central Park West; no feature of the tree was seen in both photographs, and the lead shows a stand of trees. Held until the trunk can be matched. Was: The same reader's closer view of the Osage oranges inside the park wall on Central Park West: a crooked tree with dark twisting limbs and furrowed reddish-brown bark, the wall and the brick apartment towers across the avenue behind. Bare, grey sky, so the daylight lead in colour stays; this one join",
    "lat": 40.7944569484976,
    "lon": -73.962569027178,
    "extras": 0,
-   "pin_checked": "2026-12-16"
+   "pin_checked": "2026-12-16",
+   "held": "2026-12-17"
   },
   "30f38b50-f078-416c-8c98-51337c5aa30c": {
    "outcome": "published",
