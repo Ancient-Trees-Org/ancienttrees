@@ -764,6 +764,9 @@ export interface UIStrings {
   etAgePh: string;
   etGirth: string;
   etGirthPh: string;
+  etHeightPh: string;
+  /** Under the title of the Age, girth and height sheet. */
+  factsHint: string;
   etNote: string;
   etDescription: string;
   etNotePh: string;
@@ -1234,6 +1237,8 @@ const EN: UIStrings = {
   etAgePh: "How old is it?",
   etGirth: "Girth at chest height",
   etGirthPh: "In metres. One hug is about 1.5 m.",
+  etHeightPh: "In metres, roughly",
+  factsHint: "Fill in or correct what you know. We check it before it goes on the page.",
   etDescription: "Description",
   etNote: "What makes it special",
   etNotePh: "A story, what you saw, why it is worth the walk",
@@ -1705,6 +1710,8 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     etAgePh: "¿Cuántos años tiene?",
     etGirth: "Perímetro a la altura del pecho",
     etGirthPh: "En metros. Un abrazo equivale a unos 1,5 m.",
+    etHeightPh: "En metros, más o menos",
+    factsHint: "Añade o corrige lo que sepas. Lo revisamos antes de publicarlo.",
     etDescription: "Descripción",
     etNote: "Qué lo hace especial",
     etNotePh: "Una historia, lo que viste, por qué merece el paseo",
@@ -2174,6 +2181,8 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     etAgePh: "Quanti anni ha?",
     etGirth: "Circonferenza all'altezza del petto",
     etGirthPh: "In metri. Un abbraccio è circa 1,5 m.",
+    etHeightPh: "In metri, circa",
+    factsHint: "Aggiungi o correggi quello che sai. Lo controlliamo prima di pubblicarlo.",
     etDescription: "Descrizione",
     etNote: "Cosa lo rende speciale",
     etNotePh: "Una storia, cosa hai visto, perché vale la passeggiata",
@@ -2643,6 +2652,8 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     etAgePh: "Hoe oud is hij?",
     etGirth: "Omtrek op borsthoogte",
     etGirthPh: "In meters. Eén knuffel is ongeveer 1,5 m.",
+    etHeightPh: "In meters, ongeveer",
+    factsHint: "Vul in of verbeter wat je weet. We kijken het na voordat het op de pagina komt.",
     etDescription: "Beschrijving",
     etNote: "Wat maakt hem bijzonder",
     etNotePh: "Een verhaal, wat je zag, waarom hij de wandeling waard is",
@@ -3112,6 +3123,8 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     etAgePh: "Wie alt ist er?",
     etGirth: "Umfang in Brusthöhe",
     etGirthPh: "In Metern. Eine Umarmung entspricht etwa 1,5 m.",
+    etHeightPh: "In Metern, ungefähr",
+    factsHint: "Ergänze oder korrigiere, was du weißt. Wir prüfen es, bevor es auf der Seite steht.",
     etDescription: "Beschreibung",
     etNote: "Was ihn besonders macht",
     etNotePh: "Eine Geschichte, was du gesehen hast, warum er den Weg wert ist",
@@ -3581,6 +3594,8 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     etAgePh: "Quantos anos tem?",
     etGirth: "Perímetro à altura do peito",
     etGirthPh: "Em metros. Um abraço são cerca de 1,5 m.",
+    etHeightPh: "Em metros, mais ou menos",
+    factsHint: "Acrescenta ou corrige o que souberes. Verificamos antes de publicar.",
     etDescription: "Descrição",
     etNote: "O que a torna especial",
     etNotePh: "Uma história, o que viste, porque vale o passeio",
@@ -4050,6 +4065,8 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     etAgePh: "Quel âge a-t-il ?",
     etGirth: "Circonférence à hauteur de poitrine",
     etGirthPh: "En mètres. Une étreinte fait environ 1,5 m.",
+    etHeightPh: "En mètres, environ",
+    factsHint: "Ajoutez ou corrigez ce que vous savez. Nous vérifions avant de publier.",
     etDescription: "Description",
     etNote: "Ce qui le rend spécial",
     etNotePh: "Une histoire, ce que vous avez vu, pourquoi il vaut le détour",
@@ -4518,6 +4535,8 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     etAgePh: "樹齢はどれくらいですか？",
     etGirth: "胸の高さの幹回り",
     etGirthPh: "メートルで。ひと抱えは約1.5 mです。",
+    etHeightPh: "メートルで、おおよそ",
+    factsHint: "わかることを追加、または修正してください。確認してからページに載せます。",
     etDescription: "説明",
     etNote: "この木の特別なところ",
     etNotePh: "物語、見たこと、歩いて行く価値がある理由",

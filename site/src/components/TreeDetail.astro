@@ -30,6 +30,7 @@ import SaveHeart from "./SaveHeart.astro";
 import ShareButton from "./ShareButton.astro";
 import Sheet from "./Sheet.astro";
 import EditTreeSheet from "./EditTreeSheet.astro";
+import { ageKnown, factList, missingFacts } from "../lib/tree-facts";
 import { readerSeen } from "../lib/reader-edits";
 import { latinHtml } from "../lib/latin";
 import { imgSrcset, photoDims } from "../lib/images";
@@ -171,6 +172,7 @@ const nearNotesJson = JSON.stringify((p.nearNotes ?? []).slice(0, 12));
 // opens the viewer at that picture. The page decides "now" in the browser
 // (the script at the foot), so a build from last week never names the wrong one.
 const facts = p.facts;
+const missing = missingFacts(tree, U, p.lang);
 const seasonal = !noPhoto && isSeasonal(tree, loc.latitude);
 const seasonTiles = seasonal ? SEASONS.map((key) => {
   const idx = p.shots.map((s, i) => (s?.url && seasonOfShot(s, loc.latitude!, colourMonths(tree)) === key ? i : -1)).filter((i) => i >= 0);
@@ -261,8 +263,8 @@ const OWN_WORDS = new Set(["tdy_001"]);
     <div class="et-pending et-pending-own" hidden><b>{U.etPendingOwn}</b><span>{U.etPendingOwnSub}</span></div>
     <div class="et-pending et-pending-suggest" hidden><b>{U.etPendingSuggest}</b><span>{U.etPendingSuggestSub}</span></div>
     <div hidden data-et-tree data-tree={tree.id} data-name={p.name} data-city={p.cityName}
-      data-species={p.species || ""} data-age={(tree as any).age_estimate || ""}
-      data-girth={(tree as any).girth_cm || ""} data-lat={loc.latitude} data-lng={loc.longitude}
+      data-species={p.species || ""} data-age={ageKnown(tree) ? (tree as any).age_estimate || "" : ""}
+      data-girth={(tree as any).girth_cm || ""} data-height={(tree as any).height_m || ""} data-lat={loc.latitude} data-lng={loc.longitude}
       data-place={loc.address || ""} data-sid={etSeen?.sid || ""}
       data-seen={etSeen ? JSON.stringify(etSeen.seen) : ""}></div>
   </div>
@@ -270,10 +272,22 @@ const OWN_WORDS = new Set(["tdy_001"]);
   <div class="td-body">
     {/* THE FACTS: what is known, value over label; what is not known gets no
         box (Hidde, 2026-12-15). */}
-    {facts.length > 0 && (
-      <dl class="td-facts">
-        {facts.map((f) => <div><dt>{f.label}</dt><dd>{f.value}</dd></div>)}
-      </dl>
+    {/* WHAT IS MISSING IS AN OFFER, NOT A GAP (Hidde, 2026-12-17): one spot in
+        the same shape, "+ Add" over what we do not have. It opens all three
+        fields with what we do have filled in, for whoever knows better. */}
+    {(facts.length > 0 || missing) && (
+      <div class="td-factrow">
+        {facts.length > 0 && (
+          <dl class="td-facts">
+            {facts.map((f) => <div><dt>{f.label}</dt><dd>{f.value}</dd></div>)}
+          </dl>
+        )}
+        {missing && (
+          <button type="button" class="td-add" aria-label={`${U.etAdd}: ${missing}`}>
+            <b><Fragment set:html={icon("plus", "bold")} />{U.etAdd}</b><span>{missing}</span>
+          </button>
+        )}
+      </div>
     )}
     {p.speciesUrl ? (
       <a class="td-species" href={p.speciesUrl}><span><b>{spCommon}</b>{spLatin && <i lang="la">{spLatin}</i>}</span><Fragment set:html={icon("caret-right", "bold")} /></a>
@@ -585,6 +599,24 @@ const OWN_WORDS = new Set(["tdy_001"]);
     </div>
   </Sheet>
 
+  {/* AGE, GIRTH AND HEIGHT, always all three (Hidde, 2026-12-17: "of altijd alle
+      drie aanbieden mss is iemand niet eens met de height of age"): the small
+      door to Suggest an edit, sent the same way (edit-tree-js.ts). */}
+  {missing && (
+    <Sheet lang={p.lang} class="fact-dlg" id="fact-dlg" aria-labelledby="fact-dlg-h">
+      <form class="fact-form" novalidate>
+        <h3 class="at-sheet-h" id="fact-dlg-h">{factList([U.factAge, U.labelGirth, U.labelHeight], p.lang)}</h3>
+        <p class="at-sheet-p">{U.factsHint}</p>
+        <div class="et-fields">
+          <label class="et-field"><span>{U.etAge}</span><input type="text" name="age" maxlength="60" placeholder={U.etAgePh} autocomplete="off" /></label>
+          <label class="et-field"><span>{U.etGirth}</span><input type="text" name="girth" maxlength="20" inputmode="decimal" placeholder={U.etGirthPh} autocomplete="off" /></label>
+          <label class="et-field"><span>{U.labelHeight}</span><input type="text" name="height" maxlength="20" inputmode="decimal" placeholder={U.etHeightPh} autocomplete="off" /></label>
+        </div>
+        <p class="et-status" role="status" hidden></p>
+        <div class="at-sheet-btns"><button type="submit" class="sheet-b sheet-b--primary">{U.etSend}</button></div>
+      </form>
+    </Sheet>
+  )}
   <EditTreeSheet lang={p.lang} />
 
   {isApprox && (

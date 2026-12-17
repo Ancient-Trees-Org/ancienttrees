@@ -120,9 +120,9 @@ Then `python3 scripts/reader_edits.py --done <sighting id>`, which clears their 
 
 ## Suggested edits on our trees
 
-A report with reason **suggested edit** comes from Suggest an edit on one of our trees (Hidde, 2026-11-30, "Oké, bouw dit"; drafts/design-2026-11-30-edit-tree/SPEC.md). Its `detail` is one line per field the reader changed, old and new (`name: A -> B`, `age:`, `girth_cm:`, `species:`, `pin:`), written by the app, not their own words, so it is not general feedback and needs no draft for Hidde. Their app shows "Your suggestion is pending" until you close it, so handle it the same run:
+A report with reason **suggested edit** comes from Suggest an edit on one of our trees (Hidde, 2026-11-30, "Oké, bouw dit"; drafts/design-2026-11-30-edit-tree/SPEC.md). Its `detail` is one line per field the reader changed, old and new (`name: A -> B`, `age:`, `girth_cm:`, `height_m:`, `species:`, `pin:`), written by the app, not their own words, so it is not general feedback and needs no draft for Hidde. Their app shows "Your suggestion is pending" until you close it, so handle it the same run:
 
-- **age, girth**: a reader's measurement or age goes on the page as theirs ("by a reader's estimate"), beside any sourced one, never replacing it (CLAUDE.md "Verify").
+- **age, girth, height** (the website's "+ Add" in the facts row sends these three, since 2026-12-17): a reader's measurement or age goes on the page as theirs ("by a reader's estimate"), beside any sourced one, never replacing it (CLAUDE.md "Verify").
 - **species**: check it against the photographs; plainly right, fix the name in every language (hard rule 9); unsure, keep ours and say "Oak (Quercus sp.)" if ours was a guess.
 - **name**: a name the place or a sign uses goes in; a name the reader made up for one of our trees does not.
 - **pin**: as a wrong-location report (the coordinate is in `lat`/`lng`).
