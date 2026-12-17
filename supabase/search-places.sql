@@ -188,7 +188,9 @@ begin
   if ids is null then
     select array_agg(s.place) into ids from (
       select x.place from place_keys x join places p on p.id = x.place
-      where x.key like k || '%' and x.kind <> 'z' order by p.pop desc limit 40) s;
+      where x.key like k || '%' and x.kind <> 'z'
+      -- "san" is San Diego before it is a country's name in Vietnamese.
+      order by lower(p.name) like k || '%' desc, p.pop desc limit 40) s;
     if ids is not null then why := 'begins'; end if;
   end if;
 
@@ -252,6 +254,7 @@ begin
   from one o
   order by (why = 'code' and o.code = upper(coalesce(near, ''))) desc,
            (why = 'code' and o.code = 'US') desc, o.d nulls last,
+           case when why = 'close' then levenshtein(left(place_key(o.name), 200), k) end,
            -- Its own name before one it only also goes by (Huntsville was once
            -- Twickenham).
            (why in ('exact', 'begins') and ' ' || place_key(o.name) like '% ' || k || '%') desc,

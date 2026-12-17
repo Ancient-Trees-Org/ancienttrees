@@ -128,7 +128,7 @@ def read_all(land, first):
             called["%s.%s" % (cc, c[10])] += other_names(c[3]) + [c[1], c[2]]
         elif code != "ADM1" and (code.startswith("PCL") and code != "PCLH" or code == "TERR"):
             called[cc] += other_names(c[3])
-        if not (code in NATURE or (cc, c[1]) in NAMED) or not (cc in land or c[1] == "Channel Islands"):
+        if not (code in NATURE or code == "CST" and (cc, c[1]) in NAMED) or not (cc in land or c[1] == "Channel Islands"):
             continue
         named = NAMED.get((cc, c[1]))
         also, pop = other_names(c[3]), int(c[14] or 0)
@@ -221,6 +221,9 @@ def build():
     for w in sorted(wild, key=lambda w: -w["pop"]):
         k = key(w["name"])
         twin = [s for s in stands.get((w["cc"], k), []) if s[0] in "rc" or s[0] == "n" and near_by(s, w, 60) or near_by(s, w, 25)]
+        # The Peak District and its National Park are one place to somebody searching.
+        short = re.sub(" national park$", "", k)
+        twin = twin or short != k and [s for s in stands.get((w["cc"], short), []) if s[0] == "n" and near_by(s, w, 60)]
         if twin:
             pid, kind = twin[0][1], twin[0][0]
             for x in {key(x) for x in w["also"]}:
@@ -273,7 +276,7 @@ WANT = [("houston texas", "Houston"), ("sydney australia", "Sydney"), ("newcastl
         ("skye scotland", "Isle of Skye"), ("tenerife", "Tenerife"), ("bornholm", "Bornholm"), ("peak district", "Peak District"),
         ("the cotswolds", "Cotswolds"), ("exmoor", "Exmoor"), ("dolomiti", "Dolomites"), ("algarve", "Algarve"),
         ("veluwe", "Veluwe"), ("utrechtse heuvelrug", "Utrechtse Heuvelrug"), ("yosemite", "Yosemite"),
-        ("yakushima", "Yakushima"), ("florenz", "Florence"), ("vancouver island", "Vancouver Island")]
+        ("yakushima", "Yakushima"), ("florenz", "Florence"), ("jamiaca", "Jamaica"), ("san", "San"), ("vancouver island", "Vancouver Island")]
 
 
 def main():
