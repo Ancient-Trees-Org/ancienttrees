@@ -2,6 +2,13 @@
 
 <!-- archive-index -->
 
+## 2026-12-17 session: My trees, a tile to add another tree
+
+- **In the next iPhone and Android builds** (Hidde, on a page with one tree: "Waarom kan ik onder my trees niet gewoon een boom toevoegen?", then "Ja, bouw het" on a mockup): with one or two collected trees the row ends in an empty tile with a plus and "Add a tree". A tap opens the sheet the camera button opens, with the camera and your photos. From three trees the tile goes. The big button he took off on 2026-10-01 stays off, and the website's page keeps none (his word, 2026-10-10).
+- Looked up in CONVENTIONS.md "Adding to your own collection from the collection itself"; it corrects our older line about Strava.
+- Checked: the new walk AddTileWalk passes on an iPhone 17 Pro Max, an iPhone SE and the small Android phone (tile, German, dark on the SE, the sheet behind it, no tile at three). On the smallest Android phone the words sit behind the tab bar until you scroll; the plus shows.
+- Open bug, cause likely but not reproduced: on the screenshot's page the map stood about 1.5 km from that one tree, so no pin showed. My trees' map aims once; opened before the collection has arrived it aims at where you are and does not move when the trees come in (TreeMap.swift shouldAim, Collect.swift centreOfYours).
+
 ## 2026-12-17 the weekly tree mail is built and goes out from Friday 18 December, 17:00
 
 scripts/weekly_mail.py makes it from the week's new reader trees, in eight languages, with two near each person or in their country; weekly-mail.yml runs it on Fridays from 17:00 (Claude picks the six photographs, BRIEF_WEEKLY_MAIL.md) and the knock starts it when GitHub drops the cron. Every mail carries an unsubscribe link that works without signing in (/account/unsubscribe). The heart in the mail gives a heart on the tree's page, "Tell us" opens the Plus question on the Feed. Hidde pasted supabase/weekly-mail.sql and said go after two test mails; unsubscribing was tested on the live database with our own test account. 74 people have it on. Stop it: START = None in weekly_mail.py.
