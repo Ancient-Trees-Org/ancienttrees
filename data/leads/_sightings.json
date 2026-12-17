@@ -21071,6 +21071,45 @@
    "seen": "2026-12-17",
    "judged": "2026-12-17",
    "published_as": "paris/par_081"
+  },
+  {
+   "sighting_id": "f6fdbc07-a0b7-43a5-954a-851466681fa5",
+   "user_id": "p_264eb67579e22a44975f68fa",
+   "mine": false,
+   "name": "Windermere Oak",
+   "unsure_among": null,
+   "species": "Chestnut Oak",
+   "age": "200 years",
+   "girth_cm": 400,
+   "girth_hugs": null,
+   "note": "This tree is on private property, but visible from the road around the Eastern Flank Battlefield Park. ",
+   "latitude": 35.9045416666667,
+   "longitude": -86.86335,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_264eb67579e22a44975f68fa/F6FDBC07-A0B7-43A5-954A-851466681FA5.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/f6fdbc07-a0b7-43a5-954a-851466681fa5-extra-1.jpg",
+    "out/sightings/f6fdbc07-a0b7-43a5-954a-851466681fa5-extra-2.jpg",
+    "out/sightings/f6fdbc07-a0b7-43a5-954a-851466681fa5-extra-3.jpg"
+   ],
+   "extra_months": [
+    12,
+    12,
+    12
+   ],
+   "nearest_published_m": 400,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-17"
   }
  ]
 }
