@@ -2210,6 +2210,18 @@
    "found_by": "test",
    "test": "android/app/src/test/java/app/ancienttrees/feed/SnapshotTest.kt",
    "fixed_in": "c1265fc8d"
+  },
+  {
+   "id": "ESC-2026-12-17-a-refused-code-was-sent-again",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "android/app/src/main/java/app/ancienttrees/ui/SignIn.kt",
+   "summary": "Apps and website: a refused sign-in code stayed in the field, so every digit typed after it sent the same wrong code again",
+   "first_seen": "2026-12-17",
+   "status": "fixed",
+   "found_by": "session",
+   "test": "android/app/src/androidTest/java/app/ancienttrees/SignInFormWalk.kt",
+   "fixed_in": "75e7350b9"
   }
  ]
 }

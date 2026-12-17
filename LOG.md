@@ -1,6 +1,13 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-17 session: the sign-in code, after a wrong one
+
+- **No outage** (Hidde: "is er iets mis met inloggen"). Android, five days: 168 phones typed a code, 162 got in, 142 at the first try. Of the six that did not, four look like Google's robots (US, no city), one in Brazil is unclear, one in Sheffield was probably a person using the first mail's code after asking for a second.
+- **What changed in the product**: a refused code now empties the field. It stayed, so every digit typed after it sent the same wrong code again (nine "did not work" in twenty seconds on one phone). After a second mail, Check your email says "We sent a new code to ... Use the one in the newest email", in eight languages. Android and iPhone: next builds (Android after 16, iPhone after 52). Website: the field with the next deploy; the line only on the account page, which is the only place there with "Send another code".
+- **Tested**: SignInFormWalk and SignInWallWalk (Android), SignInWallWalk (iPhone 17 Pro Max and SE, iOS 18.6), the website's script in Chrome with a stubbed answer. On a very small Android phone (640 dp high) the number pad pushes the start of the new line off the top; "newest email" stays in sight.
+- **Build 52 so far**: 0 crashes, freezes or exits on 20 phones, day 1 of 7. Eleven of its twelve Apple sign-in errors came from Apple's own review phone.
+
 ## 2026-12-17 session: sixteen of Hidde's own trees are live
 
 - **New on the map**, from the photographs on his own account that stood on Pending, on his word ("als jij ze goed vindt mogen ze live"): six in Tokyo (tok_025 to tok_030), four in Baarn (brn_009 to brn_012), two in Kagoshima (kag_017, kag_018) and one each in Nara (nra_020), Taketa (tkt_003), Kyoto (kyo_023) and Fukuoka (fuk_020). Our own trees, so under APP FIRST they are in the app and pins on the web maps, without a web page of their own.
