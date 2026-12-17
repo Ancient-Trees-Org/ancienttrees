@@ -24,6 +24,11 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 Thursday, no Monday duties. Last 24 hours: reader-judge, night-run log and run-health commits, a smoke_test.py flag change, one "record when each page last changed" script change; no city data, site or app source changed. Built site: no em dashes in any html; banned words appear only inside source URLs (Connemara, Tsitsikamma, Los Angeles), not in prose.
 - WARN site/dist/collections/ancient-oaks-of-europe.html (and europes-most-remarkable-yews.html): "every coordinate verified" is still on the page, while 2018 of 5554 pins are approximate. Hard rule 2 (no faked precision). Standing since 2026-12-15, not fixed.
 - NOTE health: the session-start brief shows iOS app red on its schedule 3 runs in a row and smoke red once; already rung 2, not re-diagnosed here.
+- NOTE APP visitors.png (SE): "New from visitors" was captured as a header, one line of copy and a spinner on an empty page; if the sweep waited for the feed this is an empty state with no words, if not it is only a capture timing. Look only.
+- NOTE APP city.png (SE, Aachen): the sheet says "1 tree" and then, a few lines below, a section titled "The one tree" over the single row; the count is said twice. Look only.
+- NOTE APP collect-compare.png (SE): "Nobody has established which lime it is, so tell us if you know." is a sentence about our own data gap on a sheet whose one button is "This is the one"; the ask and the control do not match (a reader cannot "tell us" here). Look only.
+- NOTE APP collect-describe.png (SE): a tree being added shows a blank white block of about half the screen above "A tree in Amsterdam", with no photograph or placeholder, so the page opens on emptiness. Look only.
+- city-map-full.png and collect-away.png read fine.
 
 ## 2026-12-16 compliance
 
