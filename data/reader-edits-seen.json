@@ -7594,6 +7594,22 @@
     "species": null
    }
   },
+  "fb90e913-2733-4718-9aee-bdffee07a827": {
+   "seen_at": "2026-12-17T11:54:52",
+   "tree": "paris/par_079",
+   "values": {
+    "age": null,
+    "girth_cm": 200,
+    "lat": 48.847624,
+    "lng": 2.253314,
+    "months": [
+     12
+    ],
+    "name": "Northern Catalpa in Paris",
+    "note": "bb5c54496959cda1",
+    "species": "Northern Catalpa"
+   }
+  },
   "fbc6b2cd-171d-4b1c-89e5-7d8afe75ced6": {
    "seen_at": "2026-12-13T09:01:28",
    "tree": "jaegerspris-nordskov/jae_002",

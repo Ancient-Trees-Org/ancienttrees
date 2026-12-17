@@ -20960,6 +20960,41 @@
    "why": "2026-12-17: the Granada botanical garden's ginkgo, our gra_003 (no photograph on our page, pin approximate 93 m off at the Faculty of Law); the photo's GPS is inside the same small garden and it shows a single large old ginkgo in full gold before the faculty building. Sent to gra_003's queue.",
    "seen": "2026-12-17",
    "belongs_to": "gra_003"
+  },
+  {
+   "sighting_id": "ded9c0da-d5fb-4443-8bb3-aadd94bcc174",
+   "user_id": "p_df00ba826f2865861ce97d61",
+   "mine": false,
+   "name": "A tree in Granada",
+   "unsure_among": null,
+   "species": "Japanese Pagoda Tree (Styphnolobium japonicum)",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "Tred in Granada botanical garden near cathedral ",
+   "latitude": 37.1787942475683,
+   "longitude": -3.60471619378571,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_df00ba826f2865861ce97d61/DED9C0DA-D5FB-4443-8BB3-AADD94BCC174.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/ded9c0da-d5fb-4443-8bb3-aadd94bcc174-extra-1.jpg"
+   ],
+   "extra_months": [
+    12
+   ],
+   "nearest_published_m": 286,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-17"
   }
  ]
 }
