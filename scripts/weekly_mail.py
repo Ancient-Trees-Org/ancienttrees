@@ -20,7 +20,8 @@ What is in it:
   pick the most hearted and saved ones, so a failed agent never stops the mail;
 - two near them: within NEAR_KM of a tree they saved, visited or photographed,
   else in the country on their profile, else that block is left out;
-- the Plus question, the first Friday of a month, only with product updates on;
+- the Plus question, every week (Hidde, 2026-12-17: "gewoon elke keer"), only
+  with product updates on;
 - under MIN_TREES good trees no mail that week.
 
 Language: the words somebody ticked are kept as proof of their yes
@@ -284,11 +285,6 @@ def second_block(fit, spots, iso, names):
 def lang_of(words):
     w = (words or "").lower()
     return next((l for l, mark in LANG_MARKS if mark in w), "en")
-
-
-def plus_week(day):
-    """The first Friday of the month; every week would wear it out."""
-    return int(day[8:10]) <= 7
 
 
 # ---- the mail ---------------------------------------------------------------------
@@ -571,7 +567,7 @@ def send(D, key, day):
             if why:
                 break
             p["block"] = second_block(D["fit"], p["spots"], p["iso"], D["names"])
-            p["plus"], p["off"] = p["product"] and plus_week(day), off_link(tokens[uid], p["lang"])
+            p["plus"], p["off"] = p["product"], off_link(tokens[uid], p["lang"])
             draw_for(D, D["best"] + (p["block"][1] if p["block"] else []))
             subject, doc, text = render(D, p)
             try:

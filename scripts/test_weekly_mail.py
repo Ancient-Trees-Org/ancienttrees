@@ -39,7 +39,6 @@ ok("nothing before the first Friday", not w.due(ams(18, 17), no) and w.missed(am
 w.START = None
 ok("and never while the switch is off", w.missed(ams(19, 9), no) is None and not w.due(ams(18, 17), no))
 w.START = keep
-ok("Plus on the first Friday only", w.plus_week("2027-01-01") and not w.plus_week("2027-01-08"))
 
 # language: every sentence a person can have ticked or pressed
 said = {"de": ["Unsere wöchentliche Baum-Mail und Produktneuigkeiten erhalten", "Wöchentliche Baum-Mail"],
