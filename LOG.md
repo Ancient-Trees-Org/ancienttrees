@@ -4,7 +4,7 @@
 ## 2026-12-17 session: adding an older photo no longer starts on your own street (both phones, next builds)
 
 - **What changed in the product (iPhone 1.0.9, Android 17):** a photo from your library that does not say where it was taken opens the map on the region around you instead of your street. While the map is that wide the button says "Zoom in to the tree" and zooms in; then "The tree is here". The field says "Search a place or address" and the line above it says to search first. Eight languages.
-- **Why:** feedback 2423 and 2438 are one reader, Android 13, whose tree stood 50 km from her. The fix recorded for her (the late GPS fix) probably was not her problem: she had allowed location ten minutes earlier.
+- **Why:** feedback 2423 and 2438 are one reader, Android build 13, whose tree stood 50 km from her. The fix recorded for her (the late GPS fix) probably was not her problem: she had allowed location ten minutes earlier.
 - **Found while looking:** on a small Android phone the button and the arrow rode up with the keyboard and covered the search results. They now step aside while you type, also on Move the pin, on both phones.
 
 ## 2026-12-17 session: sixteen of Hidde's own trees are live
