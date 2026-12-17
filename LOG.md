@@ -1,6 +1,12 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-17 night run (GitHub), fifth attempt: closed the web Seasons-tile bug row
+
+- Rung 2: health.py's open web BUG row (a Seasons tile opened the viewer on all photographs) was already fixed on the website in 15a832818 with `scripts/test_season_viewer.py` (passes); recorded the test and the commit with escaped.py, so the web light is green. The iPhone and Android Seasons rows still open the full strip: owed to the next app build, not doable on this runner.
+- The remaining red is one app BUG row (Android dead tap, fixes already on main, kept open until build 16 is live and a reader confirms). Nothing else on the ladder: 0 READY leads, own research paused, no claims.
+- For Hidde: nothing new.
+
 ## 2026-12-17 reader judge: Handsworth Park black poplar has its first photograph
 
 - A reader's app photograph of the Handsworth Park black poplar (Birmingham, hwp_001) is now its lead: the big ivy-clad trunk in winter light, the phone's GPS 31 m south of our confirmed pin, filed as `bare`. The page had no photograph before; the reader was mailed that it is on the page.
