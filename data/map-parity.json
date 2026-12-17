@@ -4,12 +4,12 @@
   {
    "what": "The tree page's small map in the photograph's corner",
    "since": "2026-12-17",
-   "web": "tree-page-js.ts: the corner at every width (no side map on a desktop), an ordinary pin with its drawing and the neighbours as dots (atTreePins quiet()), 1.5 km across, 4:3; pressed it fills the photograph's place",
+   "web": "tree-page-js.ts: the corner at every width (no side map on a desktop), an ordinary pin with its drawing and the neighbours as dots (atTreePins quiet()), 1.5 km across, 4:3; on a phone (96 wide, not 160) pin 22 and dots shrink with it; pressed it fills the photograph's place",
    "ios": "MapInset.swift: already the corner with a plain dot, 500 m across, square",
    "android": "MapInset.kt: the corner as on the iPhone",
-   "status": "one-sided",
-   "owed": "",
-   "why": "The apps already had the corner and the dot; the website's map is larger and wider, because 500 m in a wood is one green square"
+   "status": "open",
+   "owed": "iPhone and Android: the ordinary pin with its drawing at the website's phone proportion (22 of 96), neighbours as dots, 1.5 km across, 4:3 (Hidde, 2026-12-17: the same proportion everywhere)",
+   "why": ""
   },
   {
    "what": "The map's search field and the heads and counts in its list are in the page's or phone's language",

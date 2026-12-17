@@ -3220,6 +3220,15 @@ main.content-page.td-page { padding-top: calc(var(--header-h) + 0.75rem); paddin
   transition: all 0.22s ease; }
 .td-inset .td-map, .td-inset .td-map.maplibregl-map { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
 .td-inset .maplibregl-ctrl-attrib { display: none; }
+/* A phone's corner map is 96 wide, a computer's 160: the pin shrinks with it
+   (22 of 96, 34 of 160), or it fills the map (Hidde, 2026-12-17: "waarom is de
+   pin op de meest rechtse zo groot"). Even sizes, so it stays sharp. The dots
+   shrink in tree-page-js.ts dress(). */
+@media (max-width: 899px) {
+  .td-page:not(.td-nophoto-page) .td-hero:not(.td-show-map) .td-inset .pin-tree { width: 22px; height: 22px; border-width: 2px; box-shadow: 0 2px 6px rgba(26,26,20,0.28); }
+  .td-page:not(.td-nophoto-page) .td-hero:not(.td-show-map) .td-inset .pin-tree > svg { width: 14px; height: 14px; }
+  .td-page:not(.td-nophoto-page) .td-hero:not(.td-show-map) .td-inset .pin-tree > span { display: none; }
+}
 .td-inset-hit { position: absolute; right: 10px; bottom: 10px; width: var(--inset-w); height: var(--inset-h);
   z-index: 3; background: transparent; border: 0; padding: 0; cursor: pointer; border-radius: 10px; }
 .td-photo-back, .td-expand { display: none; }
