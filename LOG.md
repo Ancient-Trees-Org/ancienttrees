@@ -2,6 +2,14 @@
 
 <!-- archive-index -->
 
+## 2026-12-17: both apps search every place too
+
+In the code for the next version of each app, not in the stores yet (Hidde: "Build it into the iPhone and Android apps too - right?"). Search on the iPhone and on Android asks the same list as the website, with the same rules, so "houston texas", "Sicilië", "Skye", a county, a postcode or "madriod" now answer the same on all three.
+
+- It replaces Apple's and the phone's own place search, which answered "houston texas" with nothing because it dropped towns of ours. The pin picker still uses theirs: our list has no streets.
+- A county, island or country opens on the map as wide as it is, and only a town is kept in the account's recent searches.
+- Tested: PlaceAnswerTests.swift and PlaceAnswerTest.kt hold the same cases; looked at on a small and a large iPhone and on an Android phone.
+
 ## 2026-12-17 the weekly tree mail is built and goes out from Friday 18 December, 17:00
 
 scripts/weekly_mail.py makes it from the week's new reader trees, in eight languages, with two near each person or in their country; weekly-mail.yml runs it on Fridays from 17:00 (Claude picks the six photographs, BRIEF_WEEKLY_MAIL.md) and the knock starts it when GitHub drops the cron. Every mail carries an unsubscribe link that works without signing in (/account/unsubscribe). The heart in the mail gives a heart on the tree's page, "Tell us" opens the Plus question on the Feed. Hidde pasted supabase/weekly-mail.sql and said go after two test mails; unsubscribing was tested on the live database with our own test account. 74 people have it on. Stop it: START = None in weekly_mail.py.

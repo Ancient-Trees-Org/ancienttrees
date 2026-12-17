@@ -11902,48 +11902,48 @@
         }
       }
     },
-    "Map © OpenFreeMap, OpenMapTiles, OpenStreetMap contributors. Walking routes by Valhalla via FOSSGIS, on OpenStreetMap data.": {
+    "Map © OpenFreeMap, OpenMapTiles, OpenStreetMap contributors. Walking routes by Valhalla via FOSSGIS, on OpenStreetMap data. Places in search by GeoNames, CC BY 4.0.": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Karte © OpenFreeMap, OpenMapTiles, OpenStreetMap-Mitwirkende. Fußrouten von Valhalla über FOSSGIS, auf Basis von OpenStreetMap-Daten."
+            "value": "Karte © OpenFreeMap, OpenMapTiles, OpenStreetMap-Mitwirkende. Fußrouten von Valhalla über FOSSGIS, auf Basis von OpenStreetMap-Daten. Orte in der Suche von GeoNames, CC BY 4.0."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mapa © OpenFreeMap, OpenMapTiles, colaboradores de OpenStreetMap. Rutas a pie de Valhalla vía FOSSGIS, con datos de OpenStreetMap."
+            "value": "Mapa © OpenFreeMap, OpenMapTiles, colaboradores de OpenStreetMap. Rutas a pie de Valhalla vía FOSSGIS, con datos de OpenStreetMap. Lugares del buscador de GeoNames, CC BY 4.0."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Carte © OpenFreeMap, OpenMapTiles, contributeurs OpenStreetMap. Itinéraires à pied par Valhalla via FOSSGIS, sur les données OpenStreetMap."
+            "value": "Carte © OpenFreeMap, OpenMapTiles, contributeurs OpenStreetMap. Itinéraires à pied par Valhalla via FOSSGIS, sur les données OpenStreetMap. Lieux de la recherche par GeoNames, CC BY 4.0."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mappa © OpenFreeMap, OpenMapTiles, contributori di OpenStreetMap. Percorsi a piedi di Valhalla tramite FOSSGIS, su dati OpenStreetMap."
+            "value": "Mappa © OpenFreeMap, OpenMapTiles, contributori di OpenStreetMap. Percorsi a piedi di Valhalla tramite FOSSGIS, su dati OpenStreetMap. Luoghi della ricerca da GeoNames, CC BY 4.0."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "地図 © OpenFreeMap、OpenMapTiles、OpenStreetMap の協力者。徒歩ルートは FOSSGIS 経由の Valhalla、OpenStreetMap のデータによる。"
+            "value": "地図 © OpenFreeMap、OpenMapTiles、OpenStreetMap の協力者。徒歩ルートは FOSSGIS 経由の Valhalla、OpenStreetMap のデータによる。検索の地名は GeoNames、CC BY 4.0。"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kaart © OpenFreeMap, OpenMapTiles, OpenStreetMap-bijdragers. Wandelroutes door Valhalla via FOSSGIS, op OpenStreetMap-gegevens."
+            "value": "Kaart © OpenFreeMap, OpenMapTiles, OpenStreetMap-bijdragers. Wandelroutes door Valhalla via FOSSGIS, op OpenStreetMap-gegevens. Plaatsen in de zoekfunctie van GeoNames, CC BY 4.0."
           }
         },
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mapa © OpenFreeMap, OpenMapTiles, colaboradores do OpenStreetMap. Percursos a pé pelo Valhalla via FOSSGIS, com dados do OpenStreetMap."
+            "value": "Mapa © OpenFreeMap, OpenMapTiles, colaboradores do OpenStreetMap. Percursos a pé pelo Valhalla via FOSSGIS, com dados do OpenStreetMap. Lugares da pesquisa de GeoNames, CC BY 4.0."
           }
         }
       }

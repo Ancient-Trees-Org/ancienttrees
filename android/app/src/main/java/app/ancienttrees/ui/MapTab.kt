@@ -146,8 +146,8 @@ sealed class SearchHit {
     data class State(val name: String) : SearchHit()
     data class Species(val name: String) : SearchHit()
     data class OneTree(val tree: Tree) : SearchHit()
-    /** A real town with none of our trees (EmptyPlace, 2026-10-25). */
-    data class Place(val name: String, val lat: Double, val lng: Double) : SearchHit()
+    /** A place on the map that is no page of ours (EmptyPlace, 2026-10-25), and how wide to look at it. */
+    data class Place(val name: String, val lat: Double, val lng: Double, val span: Double = EmptyPlace.SPAN_METRES) : SearchHit()
     /** Somebody's profile, by account id (2026-11-30, MapSearch.Hit.person). */
     data class Person(val userId: String) : SearchHit()
 }
@@ -456,10 +456,10 @@ fun MapTab(
                 fly(hit.tree.lat, hit.tree.lng, 1200.0)
                 selected = hit.tree
             }
-            // A real town (MapTab.showPlace): filters off, flown to at town zoom.
+            // Any place (MapTab.showPlace): filters off, flown to as wide as it is.
             is SearchHit.Place -> {
                 filters = MapFilters()
-                fly(hit.lat, hit.lng, EmptyPlace.SPAN_METRES)
+                fly(hit.lat, hit.lng, hit.span)
             }
             is SearchHit.Person -> Unit   // handled at the top
         }

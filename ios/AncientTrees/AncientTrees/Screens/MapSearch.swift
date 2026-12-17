@@ -211,7 +211,9 @@ struct MapSearch: View {
     /// whatever town is called Barce (Hidde, 2026-11-04).
     private func oursBegin(_ raw: String) -> Bool {
         let q = Self.fold(raw)
-        return oursIsNamed(raw) || ranked.places.contains { Self.fold($0.name).hasPrefix(q) }
+        return oursIsNamed(raw) || biggestCities.contains { Self.fold($0.name).hasPrefix(q) }
+            || countries.contains { Self.fold($0.name).hasPrefix(q) }
+            || catalogue.facets.states.contains { $0.page != nil && Self.fold($0.name).hasPrefix(q) }
     }
 
     /// What the list of every place answers to this query, or nil while it has

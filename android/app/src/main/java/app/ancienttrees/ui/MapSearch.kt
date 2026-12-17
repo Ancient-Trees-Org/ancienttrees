@@ -6,9 +6,8 @@
 // their name from four letters. The typed part of a name is drawn heavier.
 //
 // Recent searches (signed in, on the server: account/RecentSearches.kt) sit under
-// the empty field. A town we hold no trees in comes from the platform's own
-// Geocoder (EmptyPlace.kt) where the iPhone asks MKLocalSearch: the grey card, the
-// towns, and the nearest tree we do hold.
+// the empty field. Every other place comes from our own list (EmptyPlace.kt): the
+// grey card, the places, and the nearest tree we do hold.
 
 package app.ancienttrees.ui
 
@@ -222,7 +221,6 @@ fun MapSearch(
         }
     }
     val who = LocalSearchAccount.current
-    val context = LocalContext.current
     val scope = rememberCoroutineScope()
     val recent = remember { RecentSearches() }
     // Recent searches: the account's newest five, signed in only.
@@ -230,16 +228,21 @@ fun MapSearch(
         if (who.recentDemo) { recent.demo(demoRecent(catalogue, index)); return@LaunchedEffect }
         if (who.signedIn) recent.load(who.token())
     }
-    // The geocoder's towns, a beat after the last keystroke, and which query they
-    // answer so a stale answer is never shown under a newer one. Not asked when
-    // one of OUR places carries the name typed.
+    // Every other place there is, a beat after the last keystroke, and which query
+    // they answer so a stale answer is never shown under a newer one. Not asked
+    // when one of OUR places carries the name typed or begins with it: "barce" is
+    // Barcelona, whatever town is called Barce (search-form.ts `strong`).
     var realPlaces by remember { mutableStateOf<List<RealPlace>>(emptyList()) }
+    var nearestToTop by remember { mutableStateOf<Pair<Tree, Double>?>(null) }
     var answered by remember { mutableStateOf<String?>(null) }
     LaunchedEffect(query) {
         val q = query.trim()
-        if (q.length < 2 || oursIsNamed(catalogue, index, q)) { realPlaces = emptyList(); answered = null; return@LaunchedEffect }
+        if (q.length < 3 || oursBegin(catalogue, index, q)) {
+            realPlaces = emptyList(); answered = if (q.length < 3) null else query; return@LaunchedEffect
+        }
         delay(300)
-        val found = EmptyPlace.lookup(context, q)
+        val found = EmptyPlace.lookup(q)
+        nearestToTop = found.firstOrNull()?.let { EmptyPlace.nearest(catalogue, it.lat, it.lng) }
         realPlaces = found
         answered = query
     }
@@ -433,38 +436,53 @@ fun MapSearch(
                 val found = if (peopleFor == query) people else emptyList()
                 val whoRows = when (lane) { Lane.PEOPLE -> found; Lane.TOP -> found.take(2); else -> emptyList() }
                 val empty = (!showPlaces || r.places.isEmpty()) && (!showSpecies || r.species.isEmpty()) && (!showTrees || r.trees.isEmpty()) && whoRows.isEmpty()
-                // NOTHING OF OURS, BUT A REAL TOWN (Hidde, 2026-10-25): the ask to add
-                // the first tree, the towns, and the nearest tree we hold.
-                val town = if (showPlaces) cardTown(catalogue, index, r, query, answered, realPlaces) else null
-                if (town != null) {
-                    item {
-                        Box(Modifier.padding(horizontal = 16.dp).padding(top = 18.dp).testTag("empty-place-card")) {
-                            EmptyPlaceCard(place = town.name, onAdd = who.addTree)
-                        }
-                    }
-                    item { Head(stringResource(R.string.search_lane_places)) }
-                    for (pl in listOf(town) + realPlaces.filter { it != town }) item(key = "town-" + pl.id) {
-                        Box(Modifier.testTag("empty-place-town")) {
-                            PlainResultRow(
-                                pl.name,
-                                if (pl.country.isEmpty()) stringResource(R.string.search_show_on_map) else stringResource(R.string.search_country_show_on_map, pl.country),
-                                Sym.PinDrop,
-                                onClick = { pick(SearchHit.Place(pl.name, pl.lat, pl.lng)) },
-                            )
-                        }
-                    }
-                    EmptyPlace.nearest(catalogue, town.lat, town.lng)?.let { (t, km) ->
-                        item { Head(stringResource(R.string.search_nearest_tree)) }
+                // NOTHING OF OURS BEGINS SO, BUT IT IS A PLACE (Hidde, 2026-10-25, and
+                // every place since 2026-12-17). A species by that name comes first:
+                // Cedar and Linden are towns too.
+                val answer = if (showPlaces && answered == query && realPlaces.isNotEmpty()) {
+                    PlaceAnswer.make(realPlaces, r.species.isNotEmpty(), nearestToTop?.second) { oursFor(catalogue, index, it) }.takeIf { !it.isEmpty }
+                } else null
+                val after = lane == Lane.TOP && r.species.isNotEmpty()
+                // The card, our own places among the answers, the rest on the map, and
+                // the nearest tree (MapSearch.swift elsewhere).
+                fun elsewhere(a: PlaceAnswer, shown: List<String>) {
+                    a.card?.let { town ->
                         item {
-                            Box(Modifier.testTag("empty-place-nearest")) {
-                                PlainResultRow(t.shownName, stringResource(R.string.search_distance_from, EmptyPlace.distance(km), town.name, t.city), Sym.Park, onClick = { pick(SearchHit.OneTree(t)) })
+                            Box(Modifier.padding(horizontal = 16.dp).padding(top = 18.dp).testTag("empty-place-card")) {
+                                EmptyPlaceCard(place = town.name, onAdd = who.addTree)
                             }
                         }
                     }
+                    val mine = a.ours.mapNotNull { placeRow(res, catalogue, index, it) }.filter { it.id !in shown }
+                    if (mine.isNotEmpty() || a.rest.isNotEmpty()) item { Head(stringResource(R.string.search_lane_places)) }
+                    for (p in mine) item { ResultRow(p.name, p.sub, p.icon, query) { pick(p.hit) } }
+                    for (pl in a.rest) item(key = "town-" + pl.id) {
+                        Box(Modifier.testTag("empty-place-town")) {
+                            PlainResultRow(
+                                pl.name,
+                                if (pl.place.isEmpty()) stringResource(R.string.search_show_on_map) else stringResource(R.string.search_country_show_on_map, pl.place),
+                                Sym.PinDrop,
+                                onClick = { pick(SearchHit.Place(pl.name, pl.lat, pl.lng, pl.span)) },
+                            )
+                        }
+                    }
+                    val top = a.from
+                    val n = nearestToTop
+                    if (top != null && n != null) {
+                        item { Head(stringResource(R.string.search_nearest_tree)) }
+                        item {
+                            Box(Modifier.testTag("empty-place-nearest")) {
+                                PlainResultRow(n.first.shownName, stringResource(R.string.search_distance_from, EmptyPlace.distance(n.second), top.name, n.first.city), Sym.Park, onClick = { pick(SearchHit.OneTree(n.first)) })
+                            }
+                        }
+                    }
+                }
+                if (answer != null && !after) {
+                    elsewhere(answer, emptyList())
                 } else if (ours && showPlaces && answered == query && whoRows.isEmpty()) {
                     item { Note(stringResource(R.string.search_nothing_matches, query)) }
-                } else if (ours && showPlaces && query.trim().length >= 2) {
-                    // Asking the geocoder for towns: a spinner at once, never an empty
+                } else if (ours && showPlaces && query.trim().length >= 3) {
+                    // Asking the list of places: a spinner at once, never an empty
                     // screen for the seconds it takes (the user walk, 2026-11-17).
                     item {
                         Box(Modifier.fillMaxWidth().padding(vertical = 24.dp).testTag("search-waiting"), contentAlignment = Alignment.Center) {
@@ -474,7 +492,7 @@ fun MapSearch(
                 } else if (empty && !(ours && showPlaces)) {
                     item { Note(stringResource(R.string.search_nothing_under, stringResource(lane.label).let { if (java.util.Locale.getDefault().language == "de") it else it.lowercase() })) }
                 }
-                if (town == null && showPlaces && r.places.isNotEmpty()) {
+                if ((answer == null || after) && showPlaces && r.places.isNotEmpty()) {
                     if (lane == Lane.TOP) item { Head(stringResource(R.string.search_lane_places)) }
                     for (p in r.places) item { ResultRow(p.name, p.sub, p.icon, query) { pick(p.hit) } }
                 }
@@ -486,6 +504,7 @@ fun MapSearch(
                         }
                     }
                 }
+                if (answer != null && after) elsewhere(answer, r.places.map { it.id })
                 if (showTrees && r.trees.isNotEmpty()) {
                     if (lane == Lane.TOP) item { Head(stringResource(R.string.search_lane_trees)) }
                     for (t in r.trees) item { Box(Modifier.testTag("search-result-tree")) { ResultRow(t.shownName, "${t.shownCommonName} · ${t.city}", Sym.Park, query) { pick(SearchHit.OneTree(t)) } } }
@@ -502,6 +521,21 @@ fun MapSearch(
     }
 }
 
+private fun countryRow(res: Resources, k: CountryRow) =
+    PlaceRow("k:" + k.name, k.name, countrySub(res, k), Sym.Public, SearchHit.Country(k.name))
+private fun stateRow(res: Resources, c: Catalogue, st: app.ancienttrees.feed.USState) =
+    PlaceRow("s:" + st.name, st.name, "United States · ${treesLabel(res, st.cities.sumOf { c.trees(it).size })}", Sym.Public, SearchHit.State(st.name))
+private fun cityRow(res: Resources, city: CityRow) =
+    PlaceRow("c:" + city.slug, city.name, "${city.country} · ${treesLabel(res, city.count)}", Sym.Building, SearchHit.City(city.slug, city.name, city.lat, city.lng))
+
+/** The row one of ours gets, the same as when our own search finds it. */
+private fun placeRow(res: Resources, c: Catalogue, idx: SearchIndex, hit: SearchHit): PlaceRow? = when (hit) {
+    is SearchHit.City -> idx.cities.firstOrNull { it.slug == hit.slug }?.let { cityRow(res, it) }
+    is SearchHit.Country -> idx.countries.firstOrNull { it.name == hit.name }?.let { countryRow(res, it) }
+    is SearchHit.State -> c.states.firstOrNull { it.name == hit.name }?.let { stateRow(res, c, it) }
+    else -> null
+}
+
 private class Ranked(val places: List<PlaceRow>, val species: List<Pair<String, SpeciesHit>>, val trees: List<Tree>)
 
 private fun rank(res: Resources, c: Catalogue, idx: SearchIndex, query: String, lane: Lane, origin: Here): Ranked {
@@ -514,7 +548,7 @@ private fun rank(res: Resources, c: Catalogue, idx: SearchIndex, query: String, 
     fun countryOther(name: String) = c.countryAka(name).any { startsAWord(fold(it)) }
     for (k in idx.countries) {
         if (fold(k.name).startsWith(q) || countryOther(k.name)) {
-            places.add(PlaceRow("k:" + k.name, k.name, countrySub(res, k), Sym.Public, SearchHit.Country(k.name)))
+            places.add(countryRow(res, k))
         }
     }
     // A US state answers like a country, in every language, where the website has its
@@ -523,8 +557,7 @@ private fun rank(res: Resources, c: Catalogue, idx: SearchIndex, query: String, 
         fold(st.name).startsWith(q) || st.aka.any { startsAWord(fold(it)) }
     for (st in c.states) {
         if (st.page != null && stateNamed(st)) {
-            val n = st.cities.sumOf { c.trees(it).size }
-            places.add(PlaceRow("s:" + st.name, st.name, "United States · ${treesLabel(res, n)}", Sym.Public, SearchHit.State(st.name)))
+            places.add(stateRow(res, c, st))
         }
     }
     for (city in idx.cities) {
@@ -532,7 +565,7 @@ private fun rank(res: Resources, c: Catalogue, idx: SearchIndex, query: String, 
         val other = c.aka(city.slug).any { startsAWord(fold(it)) }
         if (startsAWord(n) || fold(city.country).startsWith(q) || n.contains(q) || other || countryOther(city.country)
             || c.state(city.slug)?.let { stateNamed(it) } == true) {
-            places.add(PlaceRow("c:" + city.slug, city.name, "${city.country} · ${treesLabel(res, city.count)}", Sym.Building, SearchHit.City(city.slug, city.name, city.lat, city.lng)))
+            places.add(cityRow(res, city))
         }
     }
     val species = c.filterSpecies(c.speciesNames, query)
@@ -655,21 +688,28 @@ private fun oursIsNamed(c: Catalogue, idx: SearchIndex, raw: String): Boolean {
     return idx.cities.any { city -> fold(city.name) == q || c.aka(city.slug).any { fold(it) == q } }
 }
 
+/** One of our places is named so, or begins so (MapSearch.swift oursBegin). */
+private fun oursBegin(c: Catalogue, idx: SearchIndex, raw: String): Boolean {
+    val q = fold(raw)
+    return oursIsNamed(c, idx, raw) || idx.cities.any { fold(it.name).startsWith(q) } ||
+        idx.countries.any { fold(it.name).startsWith(q) } || c.states.any { it.page != null && fold(it.name).startsWith(q) }
+}
+
 /**
- * The town the empty card is about, or null for no card (MapSearch.cardTown).
- * When nothing of ours matches, the geocoder's first town. When ours match only in
- * passing, a town known by EXACTLY the name typed still gets its card (Bern), unless
- * one of our places begins with what was typed (barce finds Barcelona, not Barce).
- * Never "no trees" for a place of ours.
+ * The place of ours one in the list stands for (MapSearch.swift oursFor): our city of
+ * that name on that spot, our state, our country. Never "no trees" for one of ours.
  */
-private fun cardTown(c: Catalogue, idx: SearchIndex, r: Ranked, query: String, answered: String?, real: List<RealPlace>): RealPlace? {
-    if (answered != query || real.isEmpty()) return null
-    val towns = real.filter { !oursIsNamed(c, idx, it.name) }
-    if (towns.isEmpty()) return null
-    if (r.places.isEmpty() && r.species.isEmpty() && r.trees.isEmpty()) return towns[0]
-    val q = fold(query.trim())
-    if (r.places.any { fold(it.name).startsWith(q) }) return null
-    return towns.firstOrNull { fold(it.name) == q }
+private fun oursFor(c: Catalogue, idx: SearchIndex, p: RealPlace): SearchHit? = when (p.kind) {
+    "k" -> if (idx.countries.any { it.name == p.name }) SearchHit.Country(p.name) else null
+    "r" -> if (p.country == "United States" && c.states.any { it.page != null && it.name == p.name }) SearchHit.State(p.name) else null
+    "t", "n" -> {
+        val w = fold(p.name)
+        idx.cities.firstOrNull { city ->
+            city.country == p.country && (fold(city.name) == w || c.aka(city.slug).any { fold(it) == w }) &&
+                c.trees(city.slug).any { Geo.km(p.lat, p.lng, it.lat, it.lng) < 60 }
+        }?.let { SearchHit.City(it.slug, it.name, it.lat, it.lng) }
+    }
+    else -> null
 }
 
 private fun countrySub(res: Resources?, k: CountryRow) = res?.getQuantityString(R.plurals.search_country_sub, k.cities, treesLabel(res, k.count), k.cities)
@@ -684,7 +724,8 @@ private fun entryFor(c: Catalogue, idx: SearchIndex, hit: SearchHit): RecentSear
     is SearchHit.Country -> RecentSearches.Entry("country", hit.name, hit.name, idx.countries.firstOrNull { it.name == hit.name }?.let { countrySub(null, it) }.orEmpty())
     is SearchHit.Species -> RecentSearches.Entry("species", hit.name, hit.name, treesLabel(null, c.treesOfSpecies(hit.name).size))
     is SearchHit.OneTree -> RecentSearches.Entry("tree", hit.tree.id, hit.tree.name, "${hit.tree.commonName} · ${hit.tree.city}")
-    is SearchHit.Place -> RecentSearches.Entry(
+    // Only a town: the account keeps a point, not how wide to look at it.
+    is SearchHit.Place -> if (hit.span != EmptyPlace.SPAN_METRES) null else RecentSearches.Entry(
         "place", String.format(java.util.Locale.US, "%.4f,%.4f", hit.lat, hit.lng), hit.name, "Show on the map",
     )
     // A person is not a search the account remembers (recent_searches holds places, species and trees).
