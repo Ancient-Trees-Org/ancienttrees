@@ -189,9 +189,8 @@ const OWN_WORDS = new Set(["tdy_001"]);
   <div class="td-top"><Breadcrumbs items={visibleCrumbs} /></div>
 
   {/* THE PICTURE. Nothing but the photograph, the one control that asks for
-      another, and on a phone the map in its corner. #map is moved to
-      .td-side-map on a desktop by tree-page-js.ts, so the page never runs
-      two maps. */}
+      another, and the map in its corner, at every width since 2026-12-17
+      (Hidde: "de kaart kan ook altijd op deze plek blijven"). */}
   <div class="td-hero">
     {photo && photo.url ? (
       <PhotoFigure photo={photo} photos={p.shots} alt={p.name} lang={p.lang} variant="hero" addSlide creditOnly
@@ -212,7 +211,7 @@ const OWN_WORDS = new Set(["tdy_001"]);
           <div class="td-inset"><div id="map" class="map td-map"></div></div>
           <button type="button" class="td-inset-hit" aria-label={U.showOnMap}></button>
           <button type="button" class="td-photo-back" aria-label={U.showPhoto}>
-            <img {...imgSrcset(photo.url, [250], "72px")} alt="" loading="lazy" />
+            <img {...imgSrcset(photo.url, [250], "(max-width: 899px) 96px, 160px")} alt="" loading="lazy" />
           </button>
           <a class="td-expand" href={expandUrl} aria-label={U.openFullMap} title={U.openFullMap}><Fragment set:html={icon("arrows-out-simple")} /></a>
         </Fragment>
@@ -424,12 +423,11 @@ const OWN_WORDS = new Set(["tdy_001"]);
       {notesHere.length === 0 && <div class="td-notes-btns"></div>}
     </section>
 
-  {/* GETTING THERE, with the small map above it on a desktop. The address and
+  {/* GETTING THERE. The address and
       its district, how to recognise it, access only when there is something to
       meet (accessRow above), and Something's wrong as the last row. On a phone
       Take me there stands here, because the bar there opens the app. */}
   <aside class="td-side">
-    {!noPhoto && <div class="td-side-map"><a class="td-side-expand" href={expandUrl} aria-label={U.openFullMap} title={U.openFullMap}><Fragment set:html={icon("arrows-out-simple")} /></a></div>}
     <section class="td-access td-section">
       <h2>{U.gettingThere}</h2>
       {(p.address || districtShown || parkLink) && (

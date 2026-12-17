@@ -2,6 +2,16 @@
  "_about": "Every way the maps differ between website, iPhone and Android, and what is owed. scripts/mapparity.py refuses a push that changes one platform's map without touching this file; qa check_map_parity_ledger() holds its shape. status: open (a platform owes the change), one-sided (different on purpose, with why), done. Hidde, 2026-11-20: \"niet alles moet hetzelfde maar als het kan wel\".",
  "rows": [
   {
+   "what": "The tree page's small map in the photograph's corner",
+   "since": "2026-12-17",
+   "web": "tree-page-js.ts: the corner at every width (no side map on a desktop), a plain dot, 1.5 km across, 4:3; pressed it fills the photograph's place",
+   "ios": "MapInset.swift: already the corner with a plain dot, 500 m across, square",
+   "android": "MapInset.kt: the corner as on the iPhone",
+   "status": "one-sided",
+   "owed": "",
+   "why": "The apps already had the corner and the dot; the website's map is larger and wider, because 500 m in a wood is one green square"
+  },
+  {
    "what": "The map's search field and the heads and counts in its list are in the page's or phone's language",
    "since": "2026-12-15",
    "web": "search-form.ts searchForm(..., lang) and searchWidgetJs(lang), strings in ui-strings.ts and i18n.ts",

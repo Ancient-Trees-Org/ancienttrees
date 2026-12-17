@@ -7,6 +7,13 @@
 - **Fixed** (Hidde: "Ja, repareer de rem"): all four read through `scripts/live_site.py`. qa's `check_our_own_site_is_read_by_name()` refuses the bare form, and a brake that cannot read the site now shows as a warning on the build's own page.
 - Read against the live site: 22 new pages for Google in the next build, under the 70. The limits did not change.
 
+## 2026-12-17 session: a visitor's note at the top of the column, the map in the photograph's corner
+
+- **Changed** (website; Hidde: "moet die note niet veel hoger en belangrijker", "de kaart kan ook altijd op deze plek blijven"): on a large screen a visitor's note stands above Getting there, beside the start of the story; the empty ask stands below it. The map is the small one in the photograph's corner at every width, and a press swaps it with the photograph.
+- **The small map** shows a plain dot and 1.5 km around the tree, 4:3, instead of a full pin filling 100 metres ("de pin is te groot en te pixelig - de kaart is verkeerde verhouding").
+- **The chosen pin** on every website map is 52 px, was 51: the odd size stood on half a pixel and blurred. It stays large and green; he saw a white and a near-black one beside it.
+- pagecheck.py's tree view walk presses the corner map first, then checks the same things as before.
+
 ## 2026-12-17 reader judge: the terebinth of the Serres d'Auteuil goes live
 
 - **New tree**: paris/par_081, The Terebinth of the Serres d'Auteuil, from the same reader who sent the catalpa and magnolia there today. Their photograph is the lead: the whole tree, bare in winter, beside the glasshouse, with the City of Paris sign at its foot. It is the same leaning trunk shown on the City of Paris register sheet 113571, which classes the tree for its botanical rarity and its size. The pin is the register's coordinate (the reader's phone fix was 7 m away, so the pin is confirmed). The text comes from the sheet. The French overlay has the tree, the titles are in seven languages, and the Paris tree counts went up (English and French).

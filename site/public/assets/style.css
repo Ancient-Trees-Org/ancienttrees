@@ -3213,13 +3213,14 @@ main.content-page.td-page { padding-top: calc(var(--header-h) + 0.75rem); paddin
 .td-nophoto { font-size: 14px; color: var(--ink-light); }
 .td-addphoto { text-align: center; padding: 0 5.5rem; }
 .td-hero .tree-noph-art svg { width: 84px; height: 84px; }
-.td-inset { position: absolute; right: 10px; bottom: 10px; width: 72px; height: 72px;
+.td-hero { --inset-w: 96px; --inset-h: 72px; }
+.td-inset { position: absolute; right: 10px; bottom: 10px; width: var(--inset-w); height: var(--inset-h);
   border-radius: 10px; overflow: hidden; border: 2px solid rgba(255,255,255,0.9);
   box-shadow: 0 2px 4px rgba(0,0,0,0.18); background: #EEF0E8; z-index: 2;
   transition: all 0.22s ease; }
 .td-inset .td-map, .td-inset .td-map.maplibregl-map { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
 .td-inset .maplibregl-ctrl-attrib { display: none; }
-.td-inset-hit { position: absolute; right: 10px; bottom: 10px; width: 72px; height: 72px;
+.td-inset-hit { position: absolute; right: 10px; bottom: 10px; width: var(--inset-w); height: var(--inset-h);
   z-index: 3; background: transparent; border: 0; padding: 0; cursor: pointer; border-radius: 10px; }
 .td-photo-back, .td-expand { display: none; }
 /* Swapped: the map fills the stage, the photograph takes the corner, and the
@@ -3230,10 +3231,11 @@ main.content-page.td-page { padding-top: calc(var(--header-h) + 0.75rem); paddin
 .td-show-map .td-inset .maplibregl-ctrl-top-left { top: 56px; left: 56px; }
 .td-show-map .td-inset-hit { display: none; }
 .td-show-map .td-photo-back { display: block; position: absolute; right: 10px; bottom: 10px;
-  z-index: 4; width: 72px; height: 72px; padding: 0; border-radius: 10px; overflow: hidden;
+  z-index: 4; width: var(--inset-w); height: var(--inset-h); padding: 0; border-radius: 10px; overflow: hidden;
   border: 2px solid rgba(255,255,255,0.9); box-shadow: 0 2px 4px rgba(0,0,0,0.18);
   background: var(--surface); cursor: pointer; }
 .td-photo-back img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.td-hero .tree-photo.tree-hero .td-photo-back img { aspect-ratio: auto; height: 100%; border-radius: 0; }
 .td-photo-back-art svg.ic { width: 28px; height: 28px; color: var(--ink-light); }
 .td-show-map .td-expand { display: inline-flex; position: absolute; left: 10px; bottom: 10px; z-index: 4;
   width: 44px; height: 44px; border-radius: 50%; align-items: center; justify-content: center;
@@ -3344,7 +3346,7 @@ div.tb-register > b { color: var(--ink); }
   main.content-page.td-page { max-width: var(--page-max); padding-left: var(--page-pad);
     padding-right: var(--page-pad); padding-top: calc(var(--header-h) + 1.25rem); padding-bottom: 4rem; }
   .td-hero .tree-photo.tree-hero img, .td-hero .tree-noph .photo-stage { aspect-ratio: 16 / 7; border-radius: 16px; }
-  .td-hero .td-inset, .td-hero .td-inset-hit { display: none; }
+  .td-hero { --inset-w: 160px; --inset-h: 120px; }
   .td-grid { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 48px; margin-top: 1.5rem; }
   .td-group { margin-top: 0; }
   .td-page h1 { font-size: 36px; }
@@ -4627,7 +4629,6 @@ a.td-species:hover b { text-decoration: underline; }
 .worthit-report.worthit-line[aria-expanded="true"] svg.worthit-go { transform: rotate(90deg); }
 .worthit-report.worthit-line:hover { color: var(--ink); }
 .worthit-report.worthit-line:hover > span { text-decoration: underline; }
-.tree-page .td-side-map { display: none; }
 
 /* Nearby trees, then the lists this tree is in. */
 .td-near { display: flex; gap: 12px; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px;
@@ -4693,17 +4694,20 @@ body:has(.tree-page) { padding-bottom: calc(70px + env(safe-area-inset-bottom));
   .tree-page .td-head h1 { font-size: 38px; }
   .tree-page > .td-tools { grid-row: 2; grid-column: 1 / -1; align-self: center; margin: 0; gap: 10px; }
   .tree-page > .td-hero { grid-row: 3; margin-top: 12px; }
-  .tree-page > .td-body { grid-row: 4; grid-column: 1; margin-top: 28px; }
+  /* ONE PAIR OF COLUMNS DOWN THE PAGE (Hidde, 2026-12-17). Left the story,
+     then the tree's year; right Getting there, then the ask for a note. A real
+     note goes first ("moet die note niet veel hoger en belangrijker"). Row 5
+     takes what is left, so each column simply runs on. */
+  main.content-page.tree-page { grid-template-rows: auto auto auto auto 1fr; }
+  .tree-page > .td-body { grid-row: 4 / span 2; grid-column: 1; margin-top: 28px; }
   .tree-page > .td-side { grid-row: 4; grid-column: 2; margin-top: 28px; }
-  /* ONE PAIR OF COLUMNS DOWN THE PAGE (Hidde, 2026-12-17): the tree's year
-     and the notes stand side by side under the story, the year in a column the
-     chart fills; with no year the notes take the width. */
-  .tree-page > .td-year { grid-row: 5; grid-column: 1; margin-top: 48px; }
+  .tree-page > .td-notes { grid-row: 5 / span 2; grid-column: 2; margin-top: 36px; }
+  .tree-page:has(> .td-notes .td-notes-list) > .td-notes { grid-row: 4; margin-top: 28px; }
+  .tree-page:has(> .td-notes .td-notes-list) > .td-side { grid-row: 5 / span 2; margin-top: 36px; }
+  .tree-page > .td-year { grid-row: 6; grid-column: 1; margin-top: 48px; }
   .tree-page > .td-year .season { margin: 0; }
   .tree-page > .td-year .season-plot { max-width: none; }
-  .tree-page > .td-notes { grid-row: 5; grid-column: 1 / -1; margin-top: 48px; }
-  .tree-page:has(> .td-year) > .td-notes { grid-column: 2; }
-  .tree-page > .td-foot { grid-row: 6; }
+  .tree-page > .td-foot { grid-row: 7; }
   /* The four seasons end where their heading's count ends. */
   .tree-page .td-seasons-row { max-width: none; }
   .tree-page .td-tools .share-btn, .tree-page .td-tools .heart-btn, .tree-page .td-tools .tree-flag { width: 46px; height: 46px;
@@ -4718,11 +4722,6 @@ body:has(.tree-page) { padding-bottom: calc(70px + env(safe-area-inset-bottom));
   .tree-page .td-hero-ask { left: 20px; right: auto; bottom: 20px; width: 440px; box-sizing: border-box; }
   .td-facts { margin-top: 0; }
   .td-facts dd { font-size: 24px; }
-  .tree-page .td-side-map { display: block; position: relative; height: 210px; margin-bottom: 20px; border-radius: 14px; overflow: hidden; }
-  .td-side-map .td-map, .td-side-map .td-map.maplibregl-map { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
-  .td-side-expand { position: absolute; right: 8px; top: 8px; z-index: 4; display: inline-flex; width: 40px; height: 40px; border-radius: 50%;
-    align-items: center; justify-content: center; background: rgba(255,255,255,0.92); color: var(--ink); box-shadow: 0 1px 4px rgba(0,0,0,0.15); }
-  .td-side-expand svg.ic { width: 18px; height: 18px; }
   .tree-page .td-access.td-section { margin-top: 0; }
   .td-go { display: none; }
   .td-nearby { position: relative; margin-top: 48px; }
@@ -4753,11 +4752,13 @@ body:has(.tree-page) { padding-bottom: calc(70px + env(safe-area-inset-bottom));
   main.content-page.tree-page.td-tall { grid-template-columns: min(450px, 44%) minmax(0, 1fr); column-gap: 48px; }
   .tree-page.td-tall > .td-hero { grid-column: 1; grid-row: 3; }
   .tree-page.td-tall > .td-body { grid-column: 2; grid-row: 3; margin-top: 12px; }
-  /* Getting there leaves the text column: the map under the photograph, the
-     way there under the text, on the same two lines. */
-  .tree-page.td-tall > .td-side { grid-column: 1 / -1; grid-row: 4; margin-top: 48px; display: grid;
-    grid-template-columns: min(450px, 44%) minmax(0, 1fr); column-gap: 48px; }
-  .tree-page.td-tall .td-side-map { height: auto; min-height: 280px; margin: 0; align-self: stretch; }
+  /* Under the photograph the tree's year, beside it the notes and the way
+     there; a tree without a year has those two side by side. */
+  .tree-page.td-tall > .td-year { grid-row: 4 / span 2; }
+  .tree-page.td-tall > .td-side, .tree-page.td-tall:has(> .td-notes .td-notes-list) > .td-notes { margin-top: 48px; }
+  .tree-page.td-tall:not(:has(> .td-year)) > .td-notes, .tree-page.td-tall:not(:has(> .td-year)) > .td-side { grid-row: 4; margin-top: 48px; }
+  .tree-page.td-tall:not(:has(> .td-year)):has(> .td-notes .td-notes-list) > .td-notes,
+  .tree-page.td-tall:not(:has(> .td-year)):not(:has(> .td-notes .td-notes-list)) > .td-side { grid-column: 1; }
   .tree-page.td-tall .tree-sources { grid-template-columns: min(450px, 44%) minmax(0, 1fr); column-gap: 48px; }
   .tree-page.td-tall .td-hero .tree-photo.tree-hero .photo-track img { aspect-ratio: var(--td-ar); height: auto; }
 

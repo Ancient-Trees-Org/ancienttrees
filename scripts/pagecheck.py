@@ -377,9 +377,11 @@ def walk(browser, base, path, embedded, size):
 
 # THE TREE VIEW of the one map (map-page-script.ts mapPageScript({kind:
 # "tree"}), Hidde, 2026-11-29: "zelfs voor de kleine kaart op de detail
-# pagina ... het zijn andere views op hetzelfde script"): the small map in a
-# tree page's side card draws the trees around it as every map does, carries
-# no buttons of its own, and a tap on a neighbour opens it on its city's map.
+# pagina ... het zijn andere views op hetzelfde script"): the small map in the
+# photograph's corner (every width since 2026-12-17) is a plain dot; pressed it
+# fills the photograph's place, draws the trees around it as every map does,
+# carries no buttons of its own, and a tap on a neighbour opens it on its
+# city's map.
 # The page's own tree is the chosen pin among them, never a dot beside a
 # neighbour's full pin (Hidde, 2026-12-17).
 # The Wertheimpark wingnut has four trees inside that small frame.
@@ -395,25 +397,29 @@ def walk_tree_view(browser, base):
         page.goto(base + path, wait_until="domcontentloaded", timeout=LOAD_MS)
         if not page.evaluate("() => { try { return !!document.createElement('canvas').getContext('webgl'); } catch (e) { return false; } }"):
             return None
+        # Small: the dot, and no full pin filling it.
+        page.wait_for_selector(".td-inset .pin-dot", timeout=25000)
+        if page.evaluate("() => document.querySelectorAll('.td-inset .maplibregl-marker.pin-tree').length"):
+            bad.append("the small map in the photograph's corner draws full pins; it shows one dot")
+        page.click(".td-inset-hit")
         try:
             page.wait_for_function(
-                "() => document.querySelectorAll('.td-side-map .maplibregl-marker.pin-tree:not(.active)').length >= 2",
+                "() => document.querySelectorAll('.td-inset .maplibregl-marker.pin-tree:not(.active)').length >= 2",
                 timeout=25000)
         except Exception:
             return ["the small map drew no trees around this one within 25 seconds"]
-        # The side card sits below the fold on a laptop: a click off screen
-        # lands nowhere.
-        page.evaluate("() => document.querySelector('.td-side-map').scrollIntoView({block: 'center'})")
+        # A click off screen lands nowhere.
+        page.evaluate("() => document.querySelector('.td-inset').scrollIntoView({block: 'center'})")
         time.sleep(1.5)
         s = page.evaluate("""() => {
-          const box = document.querySelector('.td-side-map').getBoundingClientRect();
-          const own = document.querySelectorAll('.td-side-map .maplibregl-marker.pin-tree.active').length;
-          const pins = Array.from(document.querySelectorAll('.td-side-map .maplibregl-marker.pin-tree:not(.active)')).map(m => {
+          const box = document.querySelector('.td-inset').getBoundingClientRect();
+          const own = document.querySelectorAll('.td-inset .maplibregl-marker.pin-tree.active').length;
+          const pins = Array.from(document.querySelectorAll('.td-inset .maplibregl-marker.pin-tree:not(.active)')).map(m => {
             const b = m.getBoundingClientRect();
             return {x: b.left + b.width / 2, y: b.top + b.height / 2, pos: getComputedStyle(m).position};
           });
           return {box: {l: box.left, t: box.top, r: box.right, b: box.bottom}, pins: pins, own: own,
-                  buttons: document.querySelectorAll('.td-side-map .maplibregl-ctrl-zoom-in, .td-side-map .maplibregl-ctrl-geolocate').length};
+                  buttons: document.querySelectorAll('.td-inset .maplibregl-ctrl-zoom-in, .td-inset .maplibregl-ctrl-geolocate').length};
         }""")
         # The page's own tree is the chosen pin (2026-12-17, the Ashcombe chestnut).
         if s["own"] != 1:

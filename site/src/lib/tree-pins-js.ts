@@ -48,8 +48,11 @@ const PIN_TICKET = icon("ticket", "fill", "pin-ticket-ic");
 // module-level `const S = PIN_SPEC` broke every deploy on 2026-11-20 ("Cannot
 // read properties of undefined (reading 'size')" while generating routes).
 function pinCss(S: typeof PIN_SPEC): string {
-  const CHOSEN = Math.round(S.size * S.chosenScale);
-  const CHOSEN_GLYPH = Math.round(S.glyph * S.chosenScale);
+  // EVEN, ALWAYS: MapLibre centres a marker by half its own size, so an odd
+  // size (51) stood on half a pixel and the chosen pin was blurred on an
+  // ordinary screen (Hidde, 2026-12-17: "ook hier lijkt de pin pixelig").
+  const CHOSEN = 2 * Math.round(S.size * S.chosenScale / 2);
+  const CHOSEN_GLYPH = 2 * Math.round(S.glyph * S.chosenScale / 2);
   // NO position HERE, EVER: a pin is a MapLibre marker, which MapLibre places
   // with position:absolute and a transform. This sheet is written into the
   // page after MapLibre's, so a position here won: on 2026-11-20 it said
