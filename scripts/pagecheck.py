@@ -416,7 +416,10 @@ def walk_tree_view(browser, base):
           const own = document.querySelectorAll('.td-inset .maplibregl-marker.pin-tree.active').length;
           const pins = Array.from(document.querySelectorAll('.td-inset .maplibregl-marker.pin-tree:not(.active)')).map(m => {
             const b = m.getBoundingClientRect();
-            return {x: b.left + b.width / 2, y: b.top + b.height / 2, pos: getComputedStyle(m).position};
+            const x = b.left + b.width / 2, y = b.top + b.height / 2;
+            // Under the photograph's corner button a pin cannot be tapped by
+            // anybody, and the walk tapped just that one (2026-12-17).
+            return {x: x, y: y, pos: getComputedStyle(m).position, free: m.contains(document.elementFromPoint(x, y))};
           });
           return {box: {l: box.left, t: box.top, r: box.right, b: box.bottom}, pins: pins, own: own,
                   buttons: document.querySelectorAll('.td-inset .maplibregl-ctrl-zoom-in, .td-inset .maplibregl-ctrl-geolocate').length};
@@ -429,7 +432,7 @@ def walk_tree_view(browser, base):
         if any(p["pos"] != "absolute" for p in s["pins"]):
             bad.append("a pin on the small map is not position:absolute")
         b = s["box"]
-        inside = [p for p in s["pins"] if b["l"] + 12 < p["x"] < b["r"] - 12 and b["t"] + 12 < p["y"] < b["b"] - 12]
+        inside = [p for p in s["pins"] if p["free"] and b["l"] + 12 < p["x"] < b["r"] - 12 and b["t"] + 12 < p["y"] < b["b"] - 12]
         if not inside:
             bad.append("no neighbour pin stands inside the small map to tap")
             return bad

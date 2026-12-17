@@ -93,6 +93,13 @@
    "web_when": "daily",
    "ios": "open: the mail's links land on the website; a tree link opens the app by the universal link every tree page has",
    "android": "open: the mail's links land on the website; a tree link opens the app by the link every tree page has"
+  },
+  {
+   "route": "Add or correct a tree's age, girth and height",
+   "web": "scripts/smoke_test.py signed_out_controls_ask()",
+   "web_when": "daily",
+   "ios": "open: the app has no Add spot in the facts row yet (website first, 2026-12-17)",
+   "android": "open: the app has no Add spot in the facts row yet (website first, 2026-12-17)"
   }
  ]
 }
