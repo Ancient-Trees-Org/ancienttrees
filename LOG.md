@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-17 night run, fourth attempt: nothing shipped
+
+No claims stood. One READY lead (the Horn-Lehe camellia, reader tip 2670), still waiting on its photograph for the reader judge. `--pending` holds only stale or id-clashing files plus one tree each in Taiwan and Wexford, under the six-candidate floor. Health is green except one open app bug (the sign-in hand-off after a heart tap), which needs the Mac. Nothing published.
+
 ## 2026-12-17 night run, third attempt: nothing shipped
 
 No claims stood; the one READY lead is still the Bremen camellia (photograph never arrived, reader judge's). Pending verified files are all stale or id-clashing. Own research paused. Nothing published.
