@@ -591,6 +591,24 @@ def north_star_html(today):
                for p, pl in places.items() if first[p] == yday.isoformat()]
         return tile("Ambassadors", vals, ("New yesterday: " + "; ".join(new)) if new else "")
 
+    def account_tile():
+        import inbox
+        # Every account a stranger opened and used, the count of the Today
+        # line (Hidde, 2026-12-17: "kun je hier ook ergens altijd het totaal
+        # aantal accounts noemen"). Unreadable is said, never left out: he
+        # asked for it to be there always.
+        try:
+            users = daily_digest._auth_users(inbox.load_key())
+            made = [u.get("created_at") or "" for u in users
+                    if daily_digest.is_counted_account(u)]
+            if not made:
+                raise ValueError("no accounts came back")
+        except Exception as e:  # noqa: BLE001
+            return ('<div class="ns-tile"><div class="ns-label">Accounts</div>'
+                    '<span class="ns-note">could not be read (%s)</span></div>'
+                    % html.escape(str(e)[:60]))
+        return tile("Accounts", [sum(1 for d in made if d < c) for c in cuts])
+
     def active_yesterday():
         # New and returning together (Hidde, 2026-12-10: "maar 3 mensen die
         # hebben gepost ... of waren er veel mensen die al hadden gepost?"):
@@ -608,7 +626,7 @@ def north_star_html(today):
              '.ns-note{display:block;font-size:12px;line-height:16px;color:#5d6457;margin-top:4px}'
              '.ns-tile svg{display:block;margin-top:8px;width:100%;height:auto}'
              '.ns-axis{display:flex;justify-content:space-between;font-size:11px;color:#5d6457;margin-top:2px}</style>')
-    return (style + '<div class="ns">'
+    return (style + '<div class="ns">' + account_tile()
             + tile("People who uploaded a tree or photo", series(0), active_yesterday())
             + tile("... and did it on more than one day", series(1)) + photo_tile()
             + ambassador_tile() + "</div>")
