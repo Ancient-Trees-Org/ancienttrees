@@ -22,6 +22,7 @@
 // there at every width.
 
 import { MAP_STYLE, MAP_CREDIT, SUPABASE_URL, SUPABASE_KEY } from "./site-config";
+import { PIN_SPEC } from "./map";
 import type { AroundRow } from "./pins-around";
 
 // THE TREE VIEW of the one map page script (map-page-script.ts
@@ -29,6 +30,7 @@ import type { AroundRow } from "./pins-around";
 export function treeViewJs(lat: number, lng: number, id = "", around: AroundRow[] = []): string {
   return `
 var LAT = ${lat}, LNG = ${lng}, TREE_ID = ${JSON.stringify(id)};
+var PIN_DOT = [${PIN_SPEC.dotRadius}, ${PIN_SPEC.dotRing}];
 // The trees around this one, written in at build (pins-around.ts).
 var AROUND = ${JSON.stringify(around)}.map(function (r) {
   return {type: 'Feature', geometry: {type: 'Point', coordinates: [r[1], r[2]]},
@@ -55,11 +57,11 @@ function interactive(on) {
     if (map[h]) { on ? map[h].enable() : map[h].disable(); }
   });
 }
-// SMALL IT IS THE APP'S STAMP (MapInset.swift), a plain dot on the tree, never
-// a full pin, which filled it (Hidde, 2026-12-17: "de pin is te groot en te
-// pixelig - de kaart is verkeerde verhouding"). 1.5 km across, not the app's
-// 500 m: in a wood 500 m is one green square. Big it is the map every page has: the
-// trees around this one and this tree as the chosen pin.
+// SMALL: this tree as an ordinary pin with its drawing, the trees around it
+// as dots (Hidde, 2026-12-17: "gewoon de normale size pin ... met logo erin
+// maar dat de rest dan de kleine variant is"; the chosen pin filled it). 1.5 km
+// across: in a wood 500 m is one green square. Big it is the map every page
+// has: full pins, this tree the chosen one.
 function big() { return noPhoto || !!(hero && hero.classList.contains('td-show-map')); }
 function zoomNow() {
   if (noPhoto) return 16;
@@ -70,8 +72,14 @@ function zoomNow() {
 var pins = null, dot = null;
 function dress() {
   if (!pins) return;
-  var full = big() && AROUND.some(function (f) { return f.properties.id === TREE_ID; });
-  pins.setData(big() ? AROUND : []);
+  var full = AROUND.some(function (f) { return f.properties.id === TREE_ID; });
+  pins.quiet(!big());
+  // On a phone's small map the dots shrink with the pin (style.css .td-inset).
+  var tiny = !big() && mapEl.clientWidth < 120;
+  map.setPaintProperty('around-dot', 'circle-radius', tiny ? 2.5 : PIN_DOT[0]);
+  map.setPaintProperty('around-dot', 'circle-stroke-width', tiny ? 1 : PIN_DOT[1]);
+  map.setPaintProperty('around-shadow', 'circle-radius', tiny ? 4.5 : PIN_DOT[0] + PIN_DOT[1] + 2);
+  pins.setData(AROUND);
   pins.select(full ? TREE_ID : null);
   if (dot) dot.style.display = full ? 'none' : '';
 }
@@ -93,8 +101,8 @@ if (mapEl) {
     ready: function (p) {
       pins = p;
       // This tree is the chosen pin on the big map, full and moss, and its
-      // neighbours make room (tree-pins-js.ts); small, or with no pin of its
-      // own on the map, it is the plain dot (2026-12-17, pins-around.ts).
+      // neighbours make room (tree-pins-js.ts); with no pin of its own on the
+      // map it is the plain dot (2026-12-17, pins-around.ts).
       dress();
     }
   });
