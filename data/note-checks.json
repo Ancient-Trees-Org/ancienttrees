@@ -1224,6 +1224,16 @@
    "outcome": "holds",
    "what": "no doubt in it: the note retells the 1985 removal and 1987 replanting from the Ancient Tree Inventory record, already on the page; the tree stands",
    "closed": "2026-12-17"
+  },
+  "p_bbdee5b7a8f38ffa1b4a1176|tgr_003": {
+   "tree_id": "tgr_003",
+   "city": "tauranga",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-12-17T22:49:15.85566+00:00",
+   "flagged": "2026-12-17T22:50:59",
+   "status": "open"
   }
  }
 }

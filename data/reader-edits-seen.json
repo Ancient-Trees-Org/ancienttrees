@@ -2096,6 +2096,23 @@
     "species": null
    }
   },
+  "4ba5f6ff-00b2-4ff8-b1be-64c55e880098": {
+   "seen_at": "2026-12-17T22:51:01",
+   "tree": "tauranga/tgr_003",
+   "values": {
+    "age": "134 years old planted circa 1892",
+    "girth_cm": 562,
+    "lat": -37.69907,
+    "lng": 176.112878,
+    "months": [
+     12,
+     12
+    ],
+    "name": "Monterey Cypress in Tauranga",
+    "note": "53283df3d46148ff",
+    "species": "Monterey Cypress"
+   }
+  },
   "4cec5259-ac92-4a7a-9c4c-9f6ddd1acd1a": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "lisbon/lis_039",
