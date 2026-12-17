@@ -1850,12 +1850,12 @@
    "surface": "APP",
    "kind": "BUG",
    "file": "ios/AncientTrees/AncientTrees/Screens/PlacePin.swift",
-   "summary": "Adding a tree, a reader found it hard to move the map to where the tree stands (sent from the profile screen, platform not given; earlier pin fixes 68e2e158b and f0f8e0c02). 2026-12-12 mail reply (feedback 2438): a reader on a Google Pixel (Android) kept trying to put an added tree on the map and could not, so their pin landed ~50 km off and they deleted the post",
+   "summary": "Adding a tree, a reader found it hard to move the map to where the tree stands (sent from the profile screen, platform not given; earlier pin fixes 68e2e158b and f0f8e0c02). 2026-12-12 mail reply (feedback 2438): a reader on a Google Pixel (Android) kept trying to put an added tree on the map and could not, so their pin landed ~50 km off and they deleted the post. Both reports are one reader, Android build 13, location allowed ten minutes before (PostHog, 2026-12-17), so the late GPS fix was probably not hers: library photos, opened on her own street with the tree 50 km off",
    "first_seen": "2026-12-12",
    "status": "fixed",
    "found_by": "reader",
    "reader_line": "when you add a tree, moving the map to the spot where it stands is now easier",
-   "test": "android/app/src/test/java/app/ancienttrees/feed/CollectRulesTest.kt aFixThatArrivesAfterTheMapWasMovedLeavesTheMapAlone (the likely cause, a late GPS fix flying the map back to the reader's own position; not reproduced as the Pixel reader described it, so her exact route is unconfirmed)",
+   "test": "android/app/src/test/java/app/ancienttrees/feed/CollectRulesTest.kt aFixThatArrivesAfterTheMapWasMovedLeavesTheMapAlone (the likely cause, a late GPS fix flying the map back to the reader's own position; not reproduced as the Pixel reader described it, so her exact route is unconfirmed); and since 2026-12-17 PinStartOpeningTest aLibraryPhotoThatDoesNotSayWhereOpensOnTheRegion (Android), PinStartTests (iOS), FlowWalk library-photo-no-place on both",
    "fixed_in": "4e3ac1adf"
   },
   {

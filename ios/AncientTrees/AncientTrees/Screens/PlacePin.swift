@@ -43,6 +43,7 @@ struct PlacePin: View {
     @State private var sent = false
     @State private var failed = false
     @State private var signingIn = false
+    @State private var typing = false
 
     /// Where the crosshair is: the middle of the map, which is the middle of the
     /// screen, which is what the pin drawn on top of it marks.
@@ -66,8 +67,9 @@ struct PlacePin: View {
                 PinPicker(start: .init(latitude: open.lat, longitude: open.lng),
                           trees: [tree],
                           spanMeters: open.metres == 400 ? 300 : open.metres,
-                          coordinate: Binding(get: { here }, set: { pin = $0 }))
-                bar
+                          coordinate: Binding(get: { here }, set: { pin = $0 }),
+                          isTyping: $typing)
+                if !typing { bar }
             }
             // The card at the bottom covers the map, so the recentre control
             // has to sit above it or it is behind a white rectangle, which is

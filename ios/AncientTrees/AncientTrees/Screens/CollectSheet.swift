@@ -136,6 +136,11 @@ struct CollectSheet: View {
     @State private var taken: Date?
     /// The crosshair while the .place stage is up.
     @State private var placing: CLLocationCoordinate2D?
+    /// The place step's map is too wide to point at one tree, so its button
+    /// zooms in first (OpenStreetMap's editor, "Zoom in to edit"; CONVENTIONS.md).
+    @State private var placeWide = false
+    @State private var placeZoomIn = 0
+    @State private var placeTyping = false
     /// How tall the sheet stands, which is a property of the STEP rather than
     /// of the flow. See presentationDetents below.
     @State private var detent: PresentationDetent = .height(210)
@@ -558,6 +563,8 @@ struct CollectSheet: View {
                 return
             }
             guard Launch.collectPlace else { return }
+            // This step is where a library photo without a place leads.
+            fromLibrary = true
             placing = .init(latitude: origin.lat, longitude: origin.lng)
             stage = .place
         }
@@ -818,8 +825,8 @@ struct CollectSheet: View {
     /// testable on a machine with no photo library to refuse.
     static func placeReason(libraryRefused: Bool) -> String {
         libraryRefused
-            ? String(localized: "We cannot read where your photograph was taken, so search an address or drag the map until the pin sits on the tree. If you allow access to your photos, we can place it for you.")
-            : String(localized: "Your photograph does not say where it was taken, so search an address or drag the map until the pin sits on the tree.")
+            ? String(localized: "We cannot read where your photograph was taken, so search for a place or address, then drag the map until the pin sits on the tree. If you allow access to your photos, we can place it for you.")
+            : String(localized: "Your photograph does not say where it was taken, so search for a place or address, then drag the map until the pin sits on the tree.")
     }
 
     private func openCamera(forSign: Bool = false) {
@@ -913,9 +920,12 @@ struct CollectSheet: View {
     /// Where the place step's map opens (PinStart): the street where you are,
     /// or with no fix your country, worked out once per catalogue and country.
     private static var openingCache: (key: String, value: (lat: Double, lng: Double, metres: Double))?
-    static func opening(origin: (lat: Double, lng: Double), catalogue: Catalogue, codes: [String?])
+    static func opening(origin: (lat: Double, lng: Double), catalogue: Catalogue, codes: [String?],
+                        elsewhere: Bool = false)
         -> (lat: Double, lng: Double, metres: Double) {
-        guard PinStart.isGuess(origin.lat, origin.lng) else { return (origin.lat, origin.lng, 400) }
+        guard PinStart.isGuess(origin.lat, origin.lng) else { 
+            return (origin.lat, origin.lng, elsewhere ? PinStart.regionMetres : PinStart.streetMetres)
+        }
         let key = "\(catalogue.version)|\(codes.map { $0 ?? "-" }.joined(separator: ","))"
         if let c = openingCache, c.key == key { return c.value }
         let value = PinStart.opening(lat: origin.lat, lng: origin.lng, known: false, codes: codes,
@@ -958,7 +968,8 @@ struct CollectSheet: View {
                 // no fix): a guess opens on the country, anything else on its street.
                 let open = Self.opening(origin: (placing?.latitude ?? origin.lat, placing?.longitude ?? origin.lng),
                                         catalogue: catalogue,
-                                        codes: [profiles.myCountry, Locale.current.region?.identifier])
+                                        codes: [profiles.myCountry, Locale.current.region?.identifier],
+                                        elsewhere: fromLibrary && droppedAt == nil)
                 PinPicker(start: .init(latitude: open.lat, longitude: open.lng),
                           trees: Self.nearby(origin: (placing?.latitude ?? origin.lat,
                                                       placing?.longitude ?? origin.lng),
@@ -966,13 +977,15 @@ struct CollectSheet: View {
                           spanMeters: open.metres,
                           coordinate: Binding(get: { placing ?? .init(latitude: open.lat,
                                                                      longitude: open.lng) },
-                                              set: { placing = $0 }))
+                                              set: { placing = $0 }),
+                          wide: $placeWide, zoomIn: placeZoomIn, isTyping: $placeTyping)
 
-                Button {
+                if !placeTyping { Button {
+                    if placeWide { placeZoomIn += 1; return }
                     guard let c = placing, let image = shot else { return }
                     settle(image, at: (c.latitude, c.longitude), fix: .placed)
                 } label: {
-                    Text("The tree is here")
+                    Text(placeWide ? "Zoom in to the tree" : "The tree is here")
                         .font(.brand(16, .bold))
                         .frame(maxWidth: .infinity).frame(height: 48)
                         .background(Brand.moss, in: .capsule)
@@ -981,7 +994,7 @@ struct CollectSheet: View {
                 .buttonStyle(.plain)
                 .padding(.horizontal, 20)
                 .padding(.bottom, 20)
-                .accessibilityIdentifier("collect-place-confirm")
+                .accessibilityIdentifier("collect-place-confirm") }
             }
         }
         .accessibilityIdentifier("collect-place")

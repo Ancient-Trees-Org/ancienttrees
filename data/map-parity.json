@@ -671,6 +671,14 @@
    "status": "one-sided",
    "owed": "",
    "why": "Only the website's small map draws the neighbours that made the page's own dot look like the lesser tree (Hidde, 2026-12-17, the Ashcombe Sweet Chestnut)"
+  },
+  {
+   "what": "A library photo that does not say where it was taken opens the place step on the region around you (100 km across), not your street; zoomed out past 3 km the button zooms in first, then places; a searched place lands on the street (feedback 2423; Hidde, 2026-12-17: \"Ja, bouw het\")",
+   "since": "2026-12-17",
+   "web": "nothing to change: the website adds no trees with a pin map of its own",
+   "ios": "PinStart.regionMetres and tooWide; PinPicker wide, zoomIn, isTyping; CollectSheet placeState",
+   "android": "PinStart.REGION_METRES and tooWide; PinPicker onWide, zoomIn, onTyping; CollectSheet PlaceStep",
+   "status": "done"
   }
  ]
 }

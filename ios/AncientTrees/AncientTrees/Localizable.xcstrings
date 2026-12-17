@@ -17936,52 +17936,6 @@
         }
       }
     },
-    "Search an address": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Adresse suchen"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Buscar una dirección"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Rechercher une adresse"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cerca un indirizzo"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "住所を検索"
-          }
-        },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Zoek een adres"
-          }
-        },
-        "pt": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pesquisar uma morada"
-          }
-        }
-      }
-    },
     "Search countries": {
       "localizations": {
         "de": {
@@ -25534,52 +25488,6 @@
         }
       }
     },
-    "We cannot read where your photograph was taken, so search an address or drag the map until the pin sits on the tree. If you allow access to your photos, we can place it for you.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wir sehen nicht, wo dein Foto aufgenommen wurde. Such eine Adresse oder verschieb die Karte, bis die Markierung auf dem Baum sitzt. Wenn du den Zugriff auf deine Fotos erlaubst, können wir ihn für dich platzieren."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No podemos leer dónde se hizo tu foto, así que busca una dirección o arrastra el mapa hasta que el marcador quede sobre el árbol. Si permites el acceso a tus fotos, podemos colocarlo por ti."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nous ne pouvons pas lire où votre photo a été prise : cherchez une adresse ou faites glisser la carte jusqu'à ce que le repère soit sur l'arbre. Si vous autorisez l'accès à vos photos, nous pouvons le placer pour vous."
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Non riusciamo a leggere dove è stata scattata la tua fotografia: cerca un indirizzo o trascina la mappa finché il segnaposto sta sull'albero. Se consenti l'accesso alle tue foto, possiamo posizionarlo noi."
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "写真に撮影場所の情報がないため、住所を検索するか、ピンが木の上に来るまで地図を動かしてください。写真へのアクセスを許可すると、自動で位置を設定できます。"
-          }
-        },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "We kunnen niet lezen waar je foto is gemaakt. Zoek een adres of sleep de kaart tot de pin op de boom staat. Geef je toegang tot je foto's, dan kunnen wij hem voor je plaatsen."
-          }
-        },
-        "pt": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Não conseguimos ler onde a tua fotografia foi tirada, por isso procura uma morada ou arrasta o mapa até o pin ficar na árvore. Se permitires o acesso às tuas fotos, podemos colocá-lo por ti."
-          }
-        }
-      }
-    },
     "We check every vote, correction and tip, and your account lets us tell you what came of it.": {
       "localizations": {
         "de": {
@@ -29955,52 +29863,6 @@
         }
       }
     },
-    "Your photograph does not say where it was taken, so search an address or drag the map until the pin sits on the tree.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Dein Foto verrät nicht, wo es aufgenommen wurde. Such eine Adresse oder verschieb die Karte, bis die Markierung auf dem Baum sitzt."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tu foto no dice dónde se hizo, así que busca una dirección o arrastra el mapa hasta que el marcador quede sobre el árbol."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Votre photo ne dit pas où elle a été prise : cherchez une adresse ou faites glisser la carte jusqu'à ce que l'épingle soit sur l'arbre."
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "La tua foto non dice dove è stata scattata, quindi cerca un indirizzo o trascina la mappa finché il segnaposto è sull'albero."
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "写真に撮影場所の情報がありません。住所を検索するか、ピンが木の上に来るまで地図を動かしてください。"
-          }
-        },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Je foto zegt niet waar hij is gemaakt. Zoek een adres of sleep de kaart tot de pin op de boom staat."
-          }
-        },
-        "pt": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "A tua foto não diz onde foi tirada, por isso procura uma morada ou arrasta o mapa até o pin ficar na árvore."
-          }
-        }
-      }
-    },
     "Your photograph goes with it. Anything you already sent us stays with us.": {
       "localizations": {
         "de": {
@@ -33926,6 +33788,190 @@
           "stringUnit": {
             "state": "translated",
             "value": "Collect"
+          }
+        }
+      }
+    },
+    "Search a place or address": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ort oder Adresse suchen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscar un lugar o una dirección"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rechercher un lieu ou une adresse"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerca un luogo o un indirizzo"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "場所や住所を検索"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zoek een plaats of adres"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pesquisar um local ou uma morada"
+          }
+        }
+      }
+    },
+    "Your photograph does not say where it was taken, so search for a place or address, then drag the map until the pin sits on the tree.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dein Foto verrät nicht, wo es aufgenommen wurde. Such einen Ort oder eine Adresse und verschieb die Karte, bis die Markierung auf dem Baum sitzt."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu foto no dice dónde se hizo, así que busca un lugar o una dirección y arrastra el mapa hasta que el marcador quede sobre el árbol."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre photo ne dit pas où elle a été prise : cherchez un lieu ou une adresse, puis faites glisser la carte jusqu'à ce que l'épingle soit sur l'arbre."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La tua foto non dice dove è stata scattata, quindi cerca un luogo o un indirizzo e trascina la mappa finché il segnaposto è sull'albero."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "写真に撮影場所の情報がありません。場所や住所を検索し、ピンが木の上に来るまで地図を動かしてください。"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Je foto zegt niet waar hij is gemaakt. Zoek een plaats of adres en sleep de kaart tot de pin op de boom staat."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A tua foto não diz onde foi tirada, por isso procura um local ou uma morada e arrasta o mapa até o pin ficar na árvore."
+          }
+        }
+      }
+    },
+    "We cannot read where your photograph was taken, so search for a place or address, then drag the map until the pin sits on the tree. If you allow access to your photos, we can place it for you.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wir sehen nicht, wo dein Foto aufgenommen wurde. Such einen Ort oder eine Adresse und verschieb die Karte, bis die Markierung auf dem Baum sitzt. Wenn du den Zugriff auf deine Fotos erlaubst, können wir ihn für dich platzieren."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No podemos leer dónde se hizo tu foto, así que busca un lugar o una dirección y arrastra el mapa hasta que el marcador quede sobre el árbol. Si permites el acceso a tus fotos, podemos colocarlo por ti."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nous ne pouvons pas lire où votre photo a été prise : cherchez un lieu ou une adresse, puis faites glisser la carte jusqu'à ce que le repère soit sur l'arbre. Si vous autorisez l'accès à vos photos, nous pouvons le placer pour vous."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Non riusciamo a leggere dove è stata scattata la tua fotografia: cerca un luogo o un indirizzo e trascina la mappa finché il segnaposto sta sull'albero. Se consenti l'accesso alle tue foto, possiamo posizionarlo noi."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "写真に撮影場所の情報がないため、場所や住所を検索し、ピンが木の上に来るまで地図を動かしてください。写真へのアクセスを許可すると、自動で位置を設定できます。"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "We kunnen niet lezen waar je foto is gemaakt. Zoek een plaats of adres en sleep de kaart tot de pin op de boom staat. Geef je toegang tot je foto's, dan kunnen wij hem voor je plaatsen."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não conseguimos ler onde a tua fotografia foi tirada, por isso procura um local ou uma morada e arrasta o mapa até o pin ficar na árvore. Se permitires o acesso às tuas fotos, podemos colocá-lo por ti."
+          }
+        }
+      }
+    },
+    "Zoom in to the tree": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zum Baum heranzoomen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acercar al árbol"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zoomer sur l'arbre"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingrandisci sull'albero"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "木まで拡大する"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zoom in op de boom"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aproximar da árvore"
           }
         }
       }

@@ -20,6 +20,14 @@ enum PinStart {
     static let streetMetres = 400.0
     /// No country to go on: Western Europe around the guess.
     static let europeMetres = 1_500_000.0
+    /// A photo from the library that does not say where (feedback 2423, 2026-12-12;
+    /// Hidde, 2026-12-17: "Ja, bouw het"): you are rarely standing at that tree. A
+    /// reader got the street she was in and her tree stood 50 km off, so the map
+    /// opens on the region around you.
+    static let regionMetres = 100_000.0
+    /// Wider than this across, a pin says which village and not which tree.
+    static let widestPinMetres = 3_000.0
+    static func tooWide(_ metres: Double) -> Bool { metres > widestPinMetres }
 
     /// True when the point is the no-fix default, not a place anybody chose.
     static func isGuess(_ lat: Double, _ lng: Double) -> Bool {
@@ -46,9 +54,9 @@ enum PinStart {
     /// for the no-fix guess, the first country in `codes` we map trees in;
     /// else Western Europe.
     static func opening(lat: Double, lng: Double, known: Bool, codes: [String?],
-                                    trees: [(lat: Double, lng: Double, country: String)])
+                                    trees: [(lat: Double, lng: Double, country: String)], elsewhere: Bool = false)
         -> (lat: Double, lng: Double, metres: Double) {
-        if known || !isGuess(lat, lng) { return (lat, lng, streetMetres) }
+        if known || !isGuess(lat, lng) { return (lat, lng, elsewhere ? regionMetres : streetMetres) }
         for code in codes {
             guard let name = countryName(code: code) else { continue }
             let here = trees.filter { $0.country == name }

@@ -12,8 +12,9 @@
     <string name="cf_discard">Abandonner</string>
     <string name="cf_keep_editing">Continuer</string>
     <string name="cf_where">Où se trouve-t-il ?</string>
-    <string name="cf_place_reason">Votre photo ne dit pas où elle a été prise : cherchez une adresse ou faites glisser la carte jusqu\'à ce que l\'épingle soit sur l\'arbre.</string>
+    <string name="cf_place_reason">Votre photo ne dit pas où elle a été prise : cherchez un lieu ou une adresse, puis faites glisser la carte jusqu\'à ce que l\'épingle soit sur l\'arbre.</string>
     <string name="cf_tree_is_here">L\'arbre est ici</string>
+    <string name="cf_zoom_to_tree">Zoomer sur l\'arbre</string>
     <string name="cf_which">Lequel est-ce ?</string>
     <string name="cf_tap_to_compare">Pas sûr ? Touchez %1$s pour comparer.</string>
     <string name="cf_blurb_yours">Vous avez déjà ajouté un arbre ici. Si c\'est le même, votre photo le rejoint.</string>
@@ -89,7 +90,7 @@
     </string-array>
     <string name="cf_your_tree_at">Ton arbre · %1$s</string>
     <string name="cf_added_title">Ajouté à tes arbres</string>
-    <string name="pin_address_search">Chercher une adresse</string>
+    <string name="pin_address_search">Rechercher un lieu ou une adresse</string>
     <string name="pin_address_none">Aucune adresse trouvée. Déplacez la carte jusqu\'à l\'endroit.</string>
     <string name="pin_address_coords">Coordonnées</string>
     <string name="pin_address_clear">Effacer</string>

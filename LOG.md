@@ -1,6 +1,12 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-17 session: adding an older photo no longer starts on your own street (both phones, next builds)
+
+- **What changed in the product (iPhone 1.0.9, Android 17):** a photo from your library that does not say where it was taken opens the map on the region around you instead of your street. While the map is that wide the button says "Zoom in to the tree" and zooms in; then "The tree is here". The field says "Search a place or address" and the line above it says to search first. Eight languages.
+- **Why:** feedback 2423 and 2438 are one reader, Android 13, whose tree stood 50 km from her. The fix recorded for her (the late GPS fix) probably was not her problem: she had allowed location ten minutes earlier.
+- **Found while looking:** on a small Android phone the button and the arrow rode up with the keyboard and covered the search results. They now step aside while you type, also on Move the pin, on both phones.
+
 ## 2026-12-17 session: our own hourly check no longer counts as a visitor's search
 
 - **"bernburg (6 times)" in the digest was us, not a reader.** Since 2026-12-15 `pagecheck.py --live` types "bernburg" (a town without trees) on the live site every hour; it also types "london" and "australia", so those counts were too high as well. Nobody needs to look for trees in Bernburg because of it.

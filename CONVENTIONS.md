@@ -957,6 +957,16 @@ Read 2026-08-28:
 - https://developer.apple.com/forums/thread/660696
 - https://help.inaturalist.org/en/support/solutions/articles/151000197162-inaturalist-next-app-permissions
 
+**The map you place it on, when the photo does not say (2026-12-17).** Somebody
+adding an older photo is rarely standing at that tree: a reader in Kent got her
+own street and her tree stood 50 km off. The map opens on the region (100 km
+across). **Reference: OpenStreetMap's iD editor**, which shows "Zoom in to edit"
+and takes no point until the map is close enough. So past 3 km across our button
+reads "Zoom in to the tree" and zooms to the spot under the pin; then it reads
+"The tree is here". iD's prompt and its minimum zoom are confirmed in
+https://lists.openstreetmap.org/pipermail/rails-dev/2024-March/030390.html ; that
+its prompt is itself the zoom button is from memory.
+
 ---
 
 ## Recording what you found, when the database may or may not know it

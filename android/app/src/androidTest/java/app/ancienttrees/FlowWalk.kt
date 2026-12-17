@@ -177,6 +177,8 @@ class FlowWalk {
     @After fun close() { scenario?.close() }
 
     /** The iPhone's launch: Amsterdam unless the flow names its own place, and the first -at wins. */
+    private fun words(id: Int): String = ApplicationProvider.getApplicationContext<android.content.Context>().getString(id)
+
     private fun start(args: List<String>, data: Uri? = null) {
         val place = if (args.any { it.startsWith("-at=") }) emptyList() else listOf("-at=52.3731,4.8922")
         val intent = Intent(ApplicationProvider.getApplicationContext(), MainActivity::class.java).apply {
@@ -668,7 +670,16 @@ class FlowWalk {
     @Test fun aLibraryPhotoWithoutAPlaceAsksWhereItStands() = walk("library-photo-no-place",
         listOf("-collect", "-collect-place") + signedIn,
         Step("asks-where-it-stands") { waitFor("Where does it stand?"); waitFor("collect-place-confirm") },
-        Step("the-tree-is-here") { tap("collect-place-confirm") },
+        // The keyboard lifted the button over the suggestions on a small phone.
+        Step("typing-clears-the-foot") {
+            tap("pin-address")
+            rule.waitUntil(slow) { !exists("collect-place-confirm") }
+            androidx.test.espresso.Espresso.closeSoftKeyboard()
+            waitFor("collect-place-confirm")
+        },
+        // It opens on the region (feedback 2423): the button zooms in first, then places.
+        Step("zoom-in-first") { waitFor(words(R.string.cf_zoom_to_tree)); tap("collect-place-confirm") },
+        Step("the-tree-is-here") { waitFor(words(R.string.cf_tree_is_here)); tap("collect-place-confirm") },
     )
 
     @Test fun aLinkFromTheWebsiteOpensItsTree() {

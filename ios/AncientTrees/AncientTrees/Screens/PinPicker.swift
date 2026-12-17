@@ -35,6 +35,14 @@ struct PinPicker: View {
     /// at four kilometres a trunk is a dot.
     var spanMeters: Double = 300
     @Binding var coordinate: CLLocationCoordinate2D
+    /// Whether the map is too wide to point at one tree (PinStart.tooWide).
+    var wide: Binding<Bool>? = nil
+    /// Presses of the button that zooms in to the spot under the pin.
+    var zoomIn = 0
+    /// True while the address is typed: what stands at the foot of the map rides
+    /// up with the keyboard and lies over the suggestions on a small phone
+    /// (2026-12-17), so the screen leaves it out until the keyboard goes.
+    var isTyping: Binding<Bool>? = nil
 
     @State private var region: MKCoordinateRegion?
     @State private var moveTo: (token: UUID, region: MKCoordinateRegion)?
@@ -43,7 +51,9 @@ struct PinPicker: View {
 
     var body: some View {
         ZStack(alignment: .top) {
+            // A finger on the map is done typing.
             TreeMap(trees: trees,
+                    onUserMove: { typing = false },
                     focus: start,
                     spanMeters: spanMeters,
                     declutter: false,
@@ -57,6 +67,13 @@ struct PinPicker: View {
         }
         .onChange(of: region?.center.latitude) { _, _ in read() }
         .onChange(of: region?.center.longitude) { _, _ in read() }
+        .onChange(of: region?.span.longitudeDelta) { _, _ in
+            guard let r = region, let wide else { return }
+            let now = PinStart.tooWide(r.span.longitudeDelta * 111_320 * cos(r.center.latitude * .pi / 180))
+            if wide.wrappedValue != now { wide.wrappedValue = now }
+        }
+        .onChange(of: typing) { _, now in isTyping?.wrappedValue = now }
+        .onChange(of: zoomIn) { _, _ in toStreet(region?.center ?? coordinate) }
         .onChange(of: search.query) { _, _ in
             if let r = region { search.completer.region = r }
             search.update()
@@ -77,7 +94,7 @@ struct PinPicker: View {
         VStack(spacing: 0) {
             HStack(spacing: 8) {
                 Image(systemName: "magnifyingglass").foregroundStyle(Brand.inkSoft)
-                TextField("Search an address", text: $search.query)
+                TextField("Search a place or address", text: $search.query)
                     .font(.system(size: 16))
                     .foregroundStyle(Brand.ink)
                     .autocorrectionDisabled()
@@ -146,7 +163,7 @@ struct PinPicker: View {
         .padding(.top, 12)
     }
 
-    /// Fly the map to the picked address at the picker's own street span, so
+    /// Fly the map to the picked address at street span, so
     /// the crosshair lands on it and the person drags the last metres.
     private func pick(_ r: MKLocalSearchCompletion) {
         typing = false
@@ -156,17 +173,22 @@ struct PinPicker: View {
             guard let item = try? await MKLocalSearch(request: .init(completion: r)).start()
                 .mapItems.first else { return }
             let c = item.placemark.coordinate
-            moveTo = (UUID(), MKCoordinateRegion(center: c, latitudinalMeters: spanMeters,
-                                                 longitudinalMeters: spanMeters))
+            toStreet(c)
             coordinate = c
         }
+    }
+
+    /// An address and the zoom button land on the street, however wide the map opened.
+    private func toStreet(_ c: CLLocationCoordinate2D) {
+        let metres = min(spanMeters, PinStart.streetMetres)
+        moveTo = (UUID(), MKCoordinateRegion(center: c, latitudinalMeters: metres,
+                                             longitudinalMeters: metres))
     }
 
     private func go(to c: CLLocationCoordinate2D) {
         typing = false
         search.results = []
-        moveTo = (UUID(), MKCoordinateRegion(center: c, latitudinalMeters: spanMeters,
-                                             longitudinalMeters: spanMeters))
+        toStreet(c)
         coordinate = c
     }
 

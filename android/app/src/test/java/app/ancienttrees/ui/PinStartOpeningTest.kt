@@ -17,6 +17,20 @@ class PinStartOpeningTest {
         assertEquals(PinStart.STREET_METRES, o.metres, 0.0)
     }
 
+    /** Feedback 2423: the street you are in, and a tree 50 km off, on a Pixel. */
+    @Test fun aLibraryPhotoThatDoesNotSayWhereOpensOnTheRegion() {
+        val o = PinStart.opening(51.16, 0.96, true, listOf("GB"), trees, elsewhere = true)
+        assertEquals(51.16, o.lat, 0.0)
+        assertEquals(PinStart.REGION_METRES, o.metres, 0.0)
+        assertTrue("a pin on a region would be kilometres off", PinStart.tooWide(o.metres))
+        assertTrue(!PinStart.tooWide(PinStart.STREET_METRES))
+    }
+
+    @Test fun theWidthOfTheScreenIsMeasured() {
+        assertEquals(400.0, PinStart.across(boxAround(51.16, 0.96, 400.0)), 5.0)
+        assertEquals(100_000.0, PinStart.across(boxAround(51.16, 0.96, 100_000.0)), 1_000.0)
+    }
+
     @Test fun noFixOpensOnTheProfilesCountry() {
         val o = PinStart.opening(g.first, g.second, false, listOf("IT", "NL"), trees)
         assertTrue("did not open over Italy", o.lat in 41.0..46.0 && o.lng in 9.0..13.0)
