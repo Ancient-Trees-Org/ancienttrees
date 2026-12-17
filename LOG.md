@@ -1,6 +1,10 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-17 session: a tree page's small map shows the page's own tree as the chosen pin
+
+- **Changed** (website): on a tree page the small map drew the tree itself as a small dot and its neighbours as full pins, so on the Ashcombe Sweet Chestnut the lawn chestnut 60 m away looked like the page's tree. The page's own tree is now the chosen pin, full and moss, and the neighbours make room around it (Hidde: "Ja, pas aan"). The phones' small map shows the tree alone, so nothing to change there (data/map-parity.json). pagecheck's tree view walk checks it before every deploy.
+
 
 **Older entries live in the archive**, moved by `scripts/archive_logs.py`, nothing deleted:
 
