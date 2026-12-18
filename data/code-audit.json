@@ -2243,9 +2243,10 @@
    "file": "ios/AncientTrees/AncientTrees/Screens/TreeMap.swift:613",
    "summary": "My trees' map stayed on where you are when your trees loaded after it, so a collected tree had no pin in view",
    "first_seen": "2026-12-18",
-   "status": "open",
+   "status": "fixed",
    "found_by": "hidde",
-   "test": "AncientTreesTests/TheMapAimsAtTheRealPlace/aimsAtYourTreesWhenTheyArriveAfterTheFirstShot"
+   "test": "AncientTreesTests/TheMapAimsAtTheRealPlace/aimsAtYourTreesWhenTheyArriveAfterTheFirstShot",
+   "fixed_in": "bc71b70b5"
   }
  ]
 }
