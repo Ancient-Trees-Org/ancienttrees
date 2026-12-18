@@ -30,6 +30,9 @@ Friday, no Monday duties. Last 24 hours: reader-judge commits (Kennett Square gi
 - WARN data/cities/denver.json dnv_001 (Shakespeare Elm): species field says "Wych Elm (Ulmus glabra)" while the story says the species is unconfirmed and to "read it as an elm". The page contradicts itself; either label the species "Elm (Ulmus sp.)" per "unknown species: publish and ask" or drop the doubt sentence. The story also ends a paragraph on what is not known (Stories rule).
 - NOTE data/species/northern-rata.json intro: "the Department of Conservation's sign gives another 13 metres around the base" is ungrammatical ("gives another" reads as a second figure); suggest "gives 13 metres around the base and 800 to 1,000 years".
 - NOTE data/species/terebinth.json intro: "sap was the first source of turpentine" is a superlative with no source named in the file; "That is why the City of Paris classes..." is a bridge claim (a shrub species being rare in tree form is not the Paris register's stated reason). Blueprint P-rules / no bridge claims.
+- NOTE APP city.png / city-map-full.png (Aachen): the one-tree place is headed "The one tree" under "1 tree"; reads as a title rather than a section label, and the place shows an "ambassador" banner and a "Plus" prompt above/below a single row. For a session, not a night run.
+- NOTE APP collect-describe.png (Amsterdam, new tree): the top half of the screen is an empty white hero above "A tree in Amsterdam", with nothing saying a photo goes there. A person sees a blank block; may be a sweep artefact (photo not loaded), worth a look by a session.
+- NOTE APP collect-compare.png / collect-identify.png: the Wilhelminalinde row says "It is not certain which lime this is" in the find-it line, yet the "This is the one" button invites a confident match; copy says "in our database" (PRODUCT_COPY register). For a session.
 - NOTE health: iOS app red on its schedule 3 runs in a row; already rung 2, not re-diagnosed.
 
 ## 2026-12-17
