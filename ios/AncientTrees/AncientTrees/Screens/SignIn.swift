@@ -785,6 +785,9 @@ struct SignInSheet: View {
             .font(.footnote).foregroundStyle(.secondary)
             .tint(brand)
             .multilineTextAlignment(.center)
+            // Takes the height its lines need at the largest text size; without
+            // it the line is squeezed under the mail box above (sweep, 2026-12-17).
+            .fixedSize(horizontal: false, vertical: true)
             .frame(maxWidth: .infinity)
     }
 
