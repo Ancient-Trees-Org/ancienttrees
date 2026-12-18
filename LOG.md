@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 night run (fourth attempt): nothing shipped
+
+- No claims standing, reader backlog 0. The only READY lead is still the Horn-Lehe camellia (reader tip 2670), whose photograph is not in the database, so the reader judge owns it. Own research is paused, so nothing was dispatched. No product change.
+
 ## 2026-12-18 night run (third attempt): nothing shipped
 
 - No claims standing. The only READY lead is the Horn-Lehe camellia (reader tip 2670). Its photograph never reached the database, so it cannot be judged blind and stays a lead for the reader judge. `reader_backlog.py --unjudged` shows nothing waiting. The 470 'awaiting a writer' are the stale or duplicate files the previous entry describes. Own research stays paused, so nothing was dispatched.
