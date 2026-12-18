@@ -2,6 +2,13 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 night run, late attempt: nothing to write
+
+Nothing shipped, and nothing on the shelf could be.
+- No claims stood. `leads.py --ready` lists one lead: the Botanika camellia in Horn-Lehe (reader tip #2670). Its photograph never reached the database, so it cannot be judged blind and stays with the reader judge.
+- Every unpublished file under data/research/ is either already live (stale) or sits within 50 m of a live tree or on a live tree's id (Bristol, Cardiff, Coimbra, Croatia, Alpujarras and others). Merging them would overwrite or duplicate live trees. Own research is paused, so no new verify pass was started.
+- For the next run: folding those duplicate and id-collision research files into leads marked duplicate is the one open housekeeping job.
+
 ## 2026-12-18 session: a photograph you share travels as a card
 
 On the website now, on iPhone and Android with their next build.
