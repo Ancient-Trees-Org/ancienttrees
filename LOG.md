@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 night run: iOS sweep overlap on the sign-in wall (rung 2), fix unverified
+
+The iOS app's scheduled run failed three times in a row. The log shows one finding: at the largest text size on the iPhone SE, the new mail tick box ("Get our weekly tree mail...") overlaps the terms line by 18 points (signin-wall screen). I gave the terms line `fixedSize(vertical: true)` in SignIn.swift so it keeps the height its text needs. A Linux runner has no simulator, so I have not seen it render. The next ios.yml run is the check. If it still fails, the container probably needs to scroll or the box needs more room. Not touched: the open Android and Perth count bugs in code-audit.json (the Perth one waits for the reader to confirm), the 18 unvendored photographs and the three stale branches. Did not run prepare.py or the supply lanes this window.
+
 ## 2026-12-17 reader judge: one note check closed, nothing else waiting
 
 No change to the product. The Tauranga reader's note on the Bernadene macrocarpa (tgr_003) was flagged as `given`. Everything in it was already on the page from this afternoon's register read: BPR/0424, the 50.9 m laser height, and that it is private but seen from the road. Closed `holds`. No copyright notices, photographs, reader trees, reports, edits, feedback or tips were waiting, and `reader_backlog.py --unjudged` was empty at both the start and the end.
