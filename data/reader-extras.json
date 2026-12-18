@@ -2910,6 +2910,27 @@
    },
    "tree": "colchester/cls_002"
   },
+  "a037b3e9-0095-40b2-a911-f5bb95983577": {
+   "extras": {
+    "1": {
+     "date": "2026-12-18",
+     "file": "bwt_001-the-galled-apple-box-of-beechworth-a037b3e9-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-18",
+     "file": "bwt_001-the-galled-apple-box-of-beechworth-a037b3e9-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-18",
+     "reason": "screenshot",
+     "verdict": "left_out",
+     "what": "a screenshot of the register's map page, not a photograph of the tree"
+    }
+   },
+   "tree": "beechworth/bwt_001"
+  },
   "a039e7c5-9e41-494e-80c0-34a237f0fa79": {
    "extras": {
     "1": {

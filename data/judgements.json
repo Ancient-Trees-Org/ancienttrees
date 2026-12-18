@@ -18,6 +18,31 @@
    "agreed": null
   },
   {
+   "id": "lead:a037b3e9-0095-40b2-a911-f5bb95983577",
+   "seen": "2026-12-18",
+   "kind": "a tree we do not map",
+   "tree": "Apple Box, But But",
+   "city": null,
+   "species": null,
+   "photo": "p_d8ef0509c358509cdfba00ba/A037B3E9-0095-40B2-A911-F5BB95983577.jpg",
+   "reader_note": "Trustees.org.au\n\nOutstanding size (scientific)\nOutstanding species (scientific)\n\nExtremely galled trunk",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Photograph viewed: a vast galled apple box on a Beechworth street corner, plaque and trunk close-up too; National Trust register lists it (state significance, ~300 years, 23 m). Live as beechworth/bwt_001, register screenshot left off.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:3a1ebb25-d7fe-47f3-a20c-3ae4d8192d74",
    "seen": "2026-12-17",
    "kind": "a tree we do not map",

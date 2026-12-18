@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 reader judge: the galled apple box of Beechworth is live
+
+New tree and new place: beechworth/bwt_001, The Galled Apple Box of Beechworth (Eucalyptus bridgesiana), sent through the app. It's an enormous galled trunk on the corner of Tanswell Street and Dowling Court in Victoria. The reader's photograph leads, with their trunk close-up and plaque photo in the gallery. Their screenshot of the register map was left off as a screenshot. The National Trust register (trusttrees.org.au) lists it at state significance: about 300 years old, 23 m tall, and horseshoes and spikes nailed into it now covered by galls. The pin is hand-placed and approximate, about 5 m from the register's point. The new place has one tree, so the page redirects to the tree. Titles in seven languages. No copyright notices, reports, note checks, reader edits or feedback were open. The unjudged list was empty at the start and the end.
+
 ## 2026-12-18 night run (fifth retry): nothing to write
 
 No product change. prepare.py ran. Rung 1 empty (nothing unjudged, backlog clean). Rung 2: health.py's only red is the open Android dead-tap row in data/code-audit.json, which waits for build 16 and has no reproduction to test. Rung 4 press mail is quiet until 2027-01-05. The one READY lead (Horn-Lehe camellia, tip 2670) still has no photograph in the database, so it cannot be judged blind and stays a lead. Own research paused, enrichment says nothing to do. 0 trees, no claims.

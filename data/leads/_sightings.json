@@ -21251,9 +21251,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-18"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-18: the whole tree from the street: a vast swollen, galled trunk on a grass verge at the corner of Tanswell Street and Dowling Court (the Dowling Ct sign beside it), a tall spreading eucalypt crown, daylight, colour. Live as beechworth/bwt_001; National Trust register entry confirms it.",
+   "seen": "2026-12-18",
+   "judged": "2026-12-18",
+   "published_as": "beechworth/bwt_001"
   }
  ]
 }
