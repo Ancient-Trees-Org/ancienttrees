@@ -20,6 +20,10 @@ import { icon } from "../lib/icons";
 interface Props {
   treeId: string;
   treeName: string;
+  /** For the share card and its line; sid is the sighting a reader's tree came from. */
+  city: string;
+  country?: string | null;
+  sid?: string | null;
   lat: number;
   lng: number;
   /** The page already shows a photograph, so this is an offer, not a gap. */
@@ -31,7 +35,7 @@ interface Props {
   tonal?: boolean;
   lang?: string;
 }
-const { treeId, treeName, lat, lng, quiet = false, tonal = false, lang = "en" } = Astro.props;
+const { treeId, treeName, city, country = null, sid = null, lat, lng, quiet = false, tonal = false, lang = "en" } = Astro.props;
 const U = ui(lang);
 ---
 <div class="addphoto" id="addphoto" data-tree-id={treeId} data-tree-name={treeName}
@@ -40,7 +44,9 @@ const U = ui(lang);
      data-msg-badfile={U.addPhotoBadFile} data-msg-thanks={U.addPhotoThanks}
      data-msg-failed={U.addPhotoFailed} data-msg-waiting={U.addPhotoWaiting}
      data-msg-onpage={U.addPhotoOnPage} data-msg-seemine={U.addPhotoSeeMine}
-     data-msg-share={U.addPhotoShare} data-msg-copied={U.shareCopied}>
+     data-msg-share={U.addPhotoShare} data-msg-copied={U.shareCopied}
+     data-share-text={U.sharePhotoText(treeName, city)} data-share-added={U.shareAddedText}
+     data-share-place={country && country !== city ? `${city}, ${country}` : city} data-sid={sid ?? ""}>
   <button type="button" id="addphoto-btn" class={tonal ? "addphoto-btn tonal" : quiet ? "addphoto-btn quiet" : "addphoto-btn"}>
     {tonal && <Fragment set:html={icon("camera", "regular")} />}<span class="addphoto-l">{U.addPhotoBtn}</span>
   </button>

@@ -281,6 +281,7 @@
     <string name="tree_your_photo_live">Tu foto está en esta página</string>
     <string name="tree_your_photo_share">Compartir tu foto</string>
     <string name="tree_your_photo_share_text">Mi foto de %1$s en %2$s está en Ancient Trees.</string>
+    <string name="tree_added_share_text">He puesto este árbol en el mapa.</string>
     <string name="catalogue_broken">Algo falla en el catálogo</string>
     <string name="catalogue_broken_sub">No se han podido leer los árboles. Cierra la app y vuelve a abrirla.</string>
     <string name="camera_retake">Repetir</string>

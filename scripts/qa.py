@@ -5020,6 +5020,40 @@ def check_the_save_on_a_photo_is_one_look():
     return problems
 
 
+def check_the_share_card_is_one_look():
+    """The picture "Share your photo" sends looks the same from the iPhone,
+    Android and the website: the numbers in data/share-card.json (the words on
+    the photograph, only the name bold, the card in the photograph's own shape
+    between 3:4 and 4:3; Hidde, 2026-12-18). The website's share-card-js.ts
+    reads the file; the apps carry the numbers as constants, compared here.
+
+    Removing this needs Hidde."""
+    spec_file = ROOT / "data" / "share-card.json"
+    if not spec_file.exists():
+        return ["data/share-card.json is missing: the one look of the share card"]
+    spec = {k: v for k, v in json.loads(spec_file.read_text()).items() if not k.startswith("_")}
+    ios = (ROOT / "ios/AncientTrees/AncientTrees/Kit/ShareCard.swift").read_text()
+    andr = (ROOT / "android/app/src/main/java/app/ancienttrees/ui/ShareCard.kt").read_text()
+    web = (ROOT / "site/src/lib/share-card-js.ts").read_text()
+    problems = []
+    if "data/share-card.json" not in web:
+        problems.append("share-card-js.ts no longer reads data/share-card.json")
+    for key, want in spec.items():
+        parts = key.split("_")
+        camel = parts[0] + "".join(p.title() for p in parts[1:])
+        for label, text, pat in (
+                ("ShareCard.swift", ios, r"static let %s(?:: CGFloat)? = ([\d.]+)" % camel),
+                ("ShareCard.kt", andr, r"const val %s = ([\d.]+)f?" % key.upper())):
+            m = re.search(pat, text)
+            if not m:
+                problems.append("%s carries no %s (data/share-card.json)" % (label, key))
+            elif float(m.group(1)) != float(want):
+                problems.append("%s draws %s %s, data/share-card.json says %s" % (label, key, m.group(1), want))
+        if "S.%s" % key not in web:
+            problems.append("share-card-js.ts does not use %s (data/share-card.json)" % key)
+    return problems
+
+
 def check_the_count_on_the_bell_is_one_look():
     """The count of new Activity rows on the bell looks the same on the
     iPhone, Android and the website: the numbers in data/new-count.json (a
@@ -6462,6 +6496,7 @@ def main():
         check_people_you_may_know_never_skips_the_follow_list,
         check_every_search_finds_a_place_in_every_language,
         check_the_save_on_a_photo_is_one_look,
+        check_the_share_card_is_one_look,
         check_the_count_on_the_bell_is_one_look,
         check_every_reader_photo_has_an_owner,
         check_every_photo_has_its_own_heart,

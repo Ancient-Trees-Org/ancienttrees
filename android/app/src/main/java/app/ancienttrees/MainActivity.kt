@@ -64,6 +64,7 @@ import app.ancienttrees.feed.CatalogueStore
 import app.ancienttrees.feed.Geo
 import app.ancienttrees.feed.Here
 import app.ancienttrees.feed.Tree
+import app.ancienttrees.feed.shownName
 import app.ancienttrees.ui.AccountSheet
 import app.ancienttrees.ui.AncientTreesTheme
 import app.ancienttrees.ui.CollectFailedSheet
@@ -198,11 +199,15 @@ private val DAM_SQUARE = Here(52.3731, 4.8922)
 /** How long the loading screen waits, once the cover has gone, before it says it is slow. */
 private const val SLOW_START_MS = 6000L
 
+/** A tree's page with the share's own tag (Kit/ShareTo.swift Shared.page). */
+private fun shareLink(t: Tree, from: String): String =
+    "https://ancienttrees.app" + t.url + (if ('?' in t.url) "&" else "?") +
+        "utm_source=share&utm_medium=app&utm_campaign=$from"
+
 private fun share(context: Context, t: Tree, from: String = "map_card", message: String? = null) {
     if (t.url.isEmpty()) return
     app.ancienttrees.account.Measure.event("share_tapped", mapOf("where" to from))
-    val link = "https://ancienttrees.app" + t.url + (if ('?' in t.url) "&" else "?") +
-        "utm_source=share&utm_medium=app&utm_campaign=$from"
+    val link = shareLink(t, from)
     val send = Intent(Intent.ACTION_SEND).apply {
         type = "text/plain"
         putExtra(Intent.EXTRA_SUBJECT, t.name)
@@ -810,7 +815,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
         }
         if (launch.collectOpen) collectStart = app.ancienttrees.ui.CollectStart()
         // The sweep's stand-ins for an account (debug builds only, nothing sent).
-        if (launch.mineDemo) myTrees.seedDemo(launch.at?.first ?: DAM_SQUARE.lat, launch.at?.second ?: DAM_SQUARE.lng, status = launch.mineStatus)
+        if (launch.mineDemo) myTrees.seedDemo(launch.at?.first ?: DAM_SQUARE.lat, launch.at?.second ?: DAM_SQUARE.lng, status = launch.mineStatus, of = launch.mineOf)
         if (launch.collectedIds.isNotEmpty() || launch.savedIds.isNotEmpty()) saves.seed(launch.collectedIds, launch.savedIds)
         launch.args.firstOrNull { it.startsWith("-approved=") }?.let { arg ->
             myTrees.demoApproved(arg.removePrefix("-approved=").split(",").filter { it.isNotEmpty() }.toSet())
@@ -1044,7 +1049,17 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                 // Your own photographs of this tree (TreeDetail.yourShots), newest first.
                 ownShots = myTrees.all.filter { it.treeId == tree.id && it.photo != null },
                 myTrees = myTrees,
-                onShareOwn = { text -> share(context, tree, "your_photo", text) },
+                // Your photograph as a card beside the link (ShareCard.kt, 2026-12-18).
+                onShareOwn = { shot, text ->
+                    app.ancienttrees.account.Measure.event("share_tapped", mapOf("where" to "your_photo"))
+                    scope.launch {
+                        app.ancienttrees.ui.ShareCard.send(
+                            context, shot.photo?.let { myTrees.photoBytes(it) }, tree.shownName,
+                            app.ancienttrees.ui.ShareCard.place(tree.city, tree.country),
+                            words = "$text ${shareLink(tree, "your_photo")}",
+                        )
+                    }
+                },
                 onDeleteOwn = { id ->
                     scope.launch { myTrees.remove(id) }
                     snack = app.ancienttrees.ui.Snack(context.getString(R.string.photo_deleted), icon = Sym.Delete)

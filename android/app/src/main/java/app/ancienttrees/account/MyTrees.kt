@@ -437,7 +437,7 @@ class MyTrees(private val account: Account) {
     /** -approved=<id,id>: Approved on the demo grid, for the sweep (Collect.swift's argument). */
     fun demoApproved(ids: Set<String>) { approved = ids }
 
-    fun seedDemo(lat: Double, lng: Double, name: String? = "test", status: String = "mine") {
+    fun seedDemo(lat: Double, lng: Double, name: String? = "test", status: String = "mine", of: String? = null) {
         if (demoSeeded) return
         demoSeeded = true
         val now = System.currentTimeMillis()
@@ -451,6 +451,12 @@ class MyTrees(private val account: Account) {
                 date = now + i,
                 demo = i,
                 status = if (i == 0) status else "mine",
+            )
+        } + (0 until if (of == null) 0 else 2).map { i ->
+            // On its page already, so "Share your photo" shows.
+            OwnSighting(
+                id = "00000000-0000-0000-0000-0000000000b$i", treeId = of, name = "Demo", lat = lat, lng = lng,
+                date = now - 86_400_000L * i, photo = "demo/$i.jpg", demo = i, status = "published",
             )
         }
         profile = MyProfile(name, null, null, 0, 0, emptyList())

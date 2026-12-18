@@ -261,6 +261,23 @@ export const ADD_PHOTO_JS = `
         // photographs: the day a contribution is on the page is the day
         // people send it (Google Local Guides). System sheet on a phone, the
         // link copied elsewhere; tagged and counted like every share.
+        // THE CARD BESIDE THE LINK (2026-12-18, share-card-js.ts): drawn now
+        // rather than on the tap, because Safari only opens its sheet from
+        // the tap itself and a download in between loses it. Only where the
+        // browser can send a picture; until it is ready the link goes alone.
+        var phone = window.matchMedia && matchMedia('(pointer: coarse)').matches;
+        var card = null;
+        var mineAdded = rows.some(function(r) { return String(r.id).toLowerCase() === (box.getAttribute('data-sid') || '-').toLowerCase(); });
+        var words = box.getAttribute(mineAdded ? 'data-share-added' : 'data-share-text') || '';
+        if (phone && navigator.canShare && window.atShareCard) sign(s.access_token, rows[0].photo, function(u) {
+          if (!u) return;
+          fetch(u).then(function(r) { if (!r.ok) throw new Error('photo'); return r.blob(); })
+            .then(function(b) { return window.atShareCard(b, treeName, box.getAttribute('data-share-place') || ''); })
+            .then(function(b) {
+              var f = new File([b], 'ancient-trees.jpg', { type: 'image/jpeg' });
+              if (navigator.canShare({ files: [f] })) card = f;
+            }).catch(function() {});
+        });
         var sb = document.createElement('button');
         sb.type = 'button';
         sb.className = 'addphoto-share';
@@ -269,8 +286,12 @@ export const ADD_PHOTO_JS = `
           var url = location.origin + location.pathname;
           if (window.at && at.shareUrl) { url = at.shareUrl(url, 'your_photo'); }
           if (window.at && at.track) { at.track('share_tapped', 'your_photo'); }
-          var phone = window.matchMedia && matchMedia('(pointer: coarse)').matches;
-          if (phone && navigator.share) { navigator.share({ title: treeName, url: url }).catch(function() {}); return; }
+          if (phone && navigator.share) {
+            var send = { title: treeName, text: words, url: url };
+            if (card) send.files = [card];
+            navigator.share(send).catch(function() {});
+            return;
+          }
           if (navigator.clipboard) navigator.clipboard.writeText(url).then(function() {
             if (window.atSnack) window.atSnack(box.getAttribute('data-msg-copied') || 'Link copied');
           }, function() {});

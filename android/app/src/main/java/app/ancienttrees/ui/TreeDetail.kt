@@ -163,7 +163,7 @@ class TreePageActions(
     val ownShots: List<app.ancienttrees.account.OwnSighting> = emptyList(),
     val myTrees: app.ancienttrees.account.MyTrees? = null,
     /** "Share your photo", once it is on the page; the message is passed in. */
-    val onShareOwn: ((String) -> Unit)? = null,
+    val onShareOwn: ((app.ancienttrees.account.OwnSighting, String) -> Unit)? = null,
     /** Delete one of your photographs of this tree (the viewer's trash); the tick stays. */
     val onDeleteOwn: ((String) -> Unit)? = null,
     /** The catalogue, for Suggest an edit's species chooser (EditTree.kt SuggestEdit). */
@@ -1369,6 +1369,7 @@ private fun YourPhotos(tree: Tree, actions: TreePageActions, onOpen: (Int) -> Un
     val shots = actions.ownShots.filter { it.photo != null }
     val mine = actions.myTrees ?: return
     if (shots.isEmpty()) return
+    val added = ownRowOf(tree.sid, mine.all) != null
     Column(Modifier.fillMaxWidth().testTag("tree-your-photos"), verticalArrangement = Arrangement.spacedBy(10.dp)) {
         Text(
             stringResource(if (shots.size == 1) R.string.tree_your_photo else R.string.tree_your_photos),
@@ -1387,8 +1388,10 @@ private fun YourPhotos(tree: Tree, actions: TreePageActions, onOpen: (Int) -> Un
         }
         val share = actions.onShareOwn
         if (shots.first().published && share != null) {
-            val text = stringResource(R.string.tree_your_photo_share_text, tree.shownName, tree.city)
-            SheetButtonView(SheetButton(stringResource(R.string.tree_your_photo_share), SheetKind.SECONDARY, icon = Sym.Share) { share(text) }, Modifier.testTag("tree-your-photo-share"))
+            // Who added the tree says so; who only photographed it says that (TreeDetail.yourPhotos).
+            val text = if (added) stringResource(R.string.tree_added_share_text)
+            else stringResource(R.string.tree_your_photo_share_text, tree.shownName, tree.city)
+            SheetButtonView(SheetButton(stringResource(R.string.tree_your_photo_share), SheetKind.SECONDARY, icon = Sym.Share) { share(shots.first(), text) }, Modifier.testTag("tree-your-photo-share"))
         }
     }
 }

@@ -11,7 +11,6 @@
 
 package app.ancienttrees.ui
 
-import android.content.Intent
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.PickVisualMediaRequest
@@ -161,6 +160,8 @@ private fun OwnTreeInner(
     // TreeDetail.geocodedPlace: too far from any city of ours, the town's own name,
     // grey and not a link (the iPhone's reverseGeocodeLocation, locality first).
     var geocoded by remember(s.lat, s.lng) { mutableStateOf<String?>(null) }
+    // Its country, for the share card's place line only.
+    var geocodedCountry by remember(s.lat, s.lng) { mutableStateOf<String?>(null) }
     LaunchedEffect(s.lat, s.lng, place == null) {
         if (place != null || geocoded != null || !android.location.Geocoder.isPresent()) return@LaunchedEffect
         val found = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) {
@@ -170,6 +171,7 @@ private fun OwnTreeInner(
             }.getOrNull()
         }
         geocoded = found?.let { it.locality ?: it.adminArea }
+        geocodedCountry = found?.countryName
         // Sightings.namePlace: a name WE made follows the town the phone names,
         // "A tree in Knaresborough", never "A tree near Ripon" (Plus answer, 2026-11-22).
         val town = found?.locality ?: return@LaunchedEffect
@@ -293,28 +295,15 @@ private fun OwnTreeInner(
                             return@launch
                         }
                         app.ancienttrees.account.Measure.event("share_tapped", mapOf("where" to "your_photo"))
-                        // THE CARD BESIDE THE LINK (Kit/ShareCard.swift, Strava): Instagram
-                        // takes the picture, Messages takes both.
-                        val card = runCatching {
-                            kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) {
-                                val photo = s.photo?.let { path -> mine.photoBytes(path) }?.let { b ->
-                                    android.graphics.BitmapFactory.decodeByteArray(b, 0, b.size)
-                                }
-                                ShareCard.file(context, ShareCard.render(context, photo, s.name, s.species, java.util.Date(s.date)))
-                            }
-                        }.getOrNull()
-                        val image = card?.let { androidx.core.content.FileProvider.getUriForFile(context, context.packageName + ".photos", it) }
-                        val send = Intent(Intent.ACTION_SEND).apply {
-                            type = if (image != null) "image/jpeg" else "text/plain"
-                            putExtra(Intent.EXTRA_SUBJECT, tree.shownName)
-                            putExtra(Intent.EXTRA_TEXT, url)
-                            if (image != null) {
-                                putExtra(Intent.EXTRA_STREAM, image)
-                                clipData = android.content.ClipData.newRawUri(null, image)
-                                addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
-                            }
-                        }
-                        context.startActivity(Intent.createChooser(send, null))
+                        // THE CARD BESIDE THE LINK (ShareCard.kt, Strava).
+                        ShareCard.send(
+                            context, s.photo?.let { path -> mine.photoBytes(path) }, s.name,
+                            // minePlaceLine: "Nara, Japan", or the species where nobody could name the place.
+                            place = place?.let { p -> ShareCard.place(p.first, catalogue.trees.firstOrNull { it.citySlug == p.second }?.country) }
+                                ?: geocoded?.let { ShareCard.place(it, geocodedCountry) }
+                                ?: s.species?.substringBefore("(")?.trim(),
+                            words = url, species = s.species, evenWithout = true,
+                        )
                     }
                 }
             }

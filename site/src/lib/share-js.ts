@@ -15,8 +15,8 @@
 // and figures drawn on them, because a bare link posted to a story shows
 // nothing. On the web we already have that in a different form, and it is the
 // og:image the page carries: paste our link into WhatsApp or Slack and the
-// tree's photograph is what unfolds. Generating a share IMAGE is an app job and
-// a separate piece of work.
+// tree's photograph is what unfolds. Only your own
+// photograph goes out as a picture of ours (share-card-js.ts, 2026-12-18).
 export const SHARE_JS = `
 <script>
 (function() {

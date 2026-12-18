@@ -147,7 +147,7 @@ def ios_stages():
               xcode("test-without-building", SMALL_OLD, only=[
                   f"{ui}/{w}" for w in ("BackKeepsPlaceWalk", "CardSwipeUpWalk", "CountryStaysWalk",
                                         "FeedRefreshWalk", "LocationAskWalk", "PersonProfileWalk",
-                                        "ShareProfileWalk", "TreeCardDragWalk", "UndoWalk",
+                                        "ShareProfileWalk", "ShareOwnPhotoWalk", "TreeCardDragWalk", "UndoWalk",
                                         "WantRemoveWalk", "AddTileWalk", "AmbassadorAskWalk",
                                         "ReviewNotReallyWalk")]), 40 * MIN,
               ["ios:walk:ReviewNotReallyWalk"]),

@@ -15,6 +15,7 @@ import { cityIsRenderable, renderableTrees, treeSlugsForCity, distSpanBetween, t
 import { haversineKm } from "../lib/walks";
 import { usablePhotos, thumbUrl } from "../lib/images";
 import { ADD_PHOTO_JS } from "../lib/add-photo-js";
+import { SHARE_CARD_JS } from "../lib/share-card-js";
 import { breadcrumbSchema, ldScript, SITE_SCHEMA, BASE_URL } from "../lib/schema";
 import { metaForTree } from "../lib/tree-copy";
 import { treeFacts } from "../lib/tree-facts";
@@ -114,7 +115,7 @@ const headExtra = mapHead() + ogImage + (fallback ? "" : "\n" + hreflangForCity(
 // now, on every page, so there is no list to forget it from.
 // VISITED_SYNC_JS came back with the seal (2026-10-10): the collect sheet.
 const scripts = mapPageScript({ kind: "tree", lat: loc.latitude!, lng: loc.longitude!, id: tree.id, around: await pinsAround(loc.latitude!, loc.longitude!, tree.id) })
-  + WORTHIT_JS + SHARE_JS + TREE_ACTIONS_JS + VISITED_SYNC_JS + DOWNSIZE_JS + ADD_PHOTO_JS + READER_NAMES_JS + TREE_NOTES_JS + EDIT_TREE_JS;
+  + WORTHIT_JS + SHARE_JS + TREE_ACTIONS_JS + VISITED_SYNC_JS + DOWNSIZE_JS + SHARE_CARD_JS + ADD_PHOTO_JS + READER_NAMES_JS + TREE_NOTES_JS + EDIT_TREE_JS;
 const nearbyCards = nearby.map((t) => ({
   id: t.id,
   name: tr.trees[t.id].name,

@@ -279,6 +279,7 @@
     <string name="tree_your_photo_live">あなたの写真がこのページに載っています</string>
     <string name="tree_your_photo_share">写真を共有</string>
     <string name="tree_your_photo_share_text">%2$sにある%1$sの写真をAncient Treesに載せました。</string>
+    <string name="tree_added_share_text">この木を地図に載せました。</string>
     <string name="catalogue_broken">データに問題があります</string>
     <string name="catalogue_broken_sub">木を読み込めませんでした。アプリを閉じてもう一度開いてください。</string>
     <string name="camera_retake">再撮影</string>

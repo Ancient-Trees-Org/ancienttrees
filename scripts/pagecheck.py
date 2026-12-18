@@ -171,6 +171,23 @@ def check(browser, base, path, size):
         }""")
         if dead:
             return "a share button does nothing when tapped (%s)" % ", ".join(dead[:3])
+        # The share card (share-card-js.ts, 2026-12-18) is drawn in the page and
+        # only for a signed-in reader, so it is drawn once here: a lying
+        # photograph gives a lying card. scripts/test_share_card_web.py tests
+        # what "Share your photo" does with it.
+        card = page.evaluate("""async () => {
+            if (!document.getElementById('addphoto')) return '';
+            if (!window.atShareCard) return 'its script is not on the page';
+            try {
+                const c = document.createElement('canvas'); c.width = 1600; c.height = 1200;
+                c.getContext('2d').fillRect(0, 0, 1600, 1200);
+                const photo = await new Promise(ok => c.toBlob(ok, 'image/jpeg'));
+                const b = await createImageBitmap(await atShareCard(photo, 'The Poplar of Borneostraat', 'Heemstede, Netherlands'));
+                return b.width === 1440 && b.height === 1080 ? '' : 'it is ' + b.width + ' by ' + b.height;
+            } catch (e) { return String(e); }
+        }""")
+        if card:
+            return "the share card is not drawn (%s)" % card
         return None
     finally:
         try:

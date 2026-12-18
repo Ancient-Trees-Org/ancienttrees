@@ -23,6 +23,13 @@
    "android": "android/app/src/androidTest/java/app/ancienttrees/ButtonWalk.kt counts the share sheet as an answer"
   },
   {
+   "route": "Share your photo sends a card beside the link",
+   "web": "scripts/test_share_card_web.py (signedin-walk.yml, daily) and scripts/pagecheck.py check(), the card drawn on a built tree page",
+   "web_when": "deploy",
+   "ios": "ios/AncientTrees/AncientTreesUITests/ShareOwnPhotoWalk.swift and AncientTreesTests/ShareCardTests.swift",
+   "android": "android/app/src/androidTest/java/app/ancienttrees/ShareOwnPhotoWalk.kt"
+  },
+  {
    "route": "The map zooms in and out and moves when dragged",
    "web": "scripts/pagecheck.py walk_map_moves()",
    "web_when": "deploy",

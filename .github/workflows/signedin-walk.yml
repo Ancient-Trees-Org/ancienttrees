@@ -38,10 +38,21 @@ jobs:
             scripts/inbox.py
             scripts/ours.py
             data/our-accounts.json
+            data/share-card.json
+            scripts/test_share_card_web.py
+            site/src/lib/add-photo-js.ts
+            site/src/lib/share-card-js.ts
+            site/public/icon-512.png
+            site/public/assets/style.css
+            site/public/assets/gabarito-latin.woff2
+            site/public/assets/gabarito-latin-ext.woff2
           sparse-checkout-cone-mode: false
 
       - name: Install the browser check
-        run: python3 -m pip install --quiet playwright==1.60.0
+        run: python3 -m pip install --quiet playwright==1.60.0 pillow
+
+      - name: Share your photo hands on the card and the link
+        run: python3 scripts/test_share_card_web.py
 
       - name: Walk the live site signed in
         env:

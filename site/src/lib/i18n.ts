@@ -520,6 +520,10 @@ export interface UIStrings {
   /** The link from the acknowledgement to where the photograph now lives. */
   addPhotoSeeMine: string;
   addPhotoShare: string;
+  /** What goes beside the share card (2026-12-18): who photographed the tree,
+   *  and who put it on the map. The apps' own two lines. */
+  sharePhotoText: (tree: string, city: string) => string;
+  shareAddedText: string;
   /** The optional second photograph when somebody adds a tree: the sign
    *  beside it, which names the species, often the age and the tree itself
    *  (Hidde, 2026-09-24). Same words as the app's describe form. */
@@ -1052,6 +1056,8 @@ const EN: UIStrings = {
   photoDeleted: "Photo deleted",
   addPhotoSeeMine: "See it in My trees",
   addPhotoShare: "Share your photo",
+  sharePhotoText: (tree, city) => `My photo of ${tree} in ${city} is on Ancient Trees.`,
+  shareAddedText: "I put this tree on the map.",
   havePhotographed: "Have you photographed this tree?",
   havePhotographedLine: "If yours shows the tree better, we can put it in place of the picture above, or beside it.",
   goNote: "The button above opens directions in your maps app.",
@@ -1561,6 +1567,8 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     photoDeleted: "Foto eliminada",
     addPhotoSeeMine: "Verla en Mis árboles",
     addPhotoShare: "Compartir tu foto",
+    sharePhotoText: (tree, city) => `Mi foto de ${tree} en ${city} está en Ancient Trees.`,
+    shareAddedText: "He puesto este árbol en el mapa.",
     havePhotographed: "¿Has fotografiado este árbol?",
     havePhotographedLine: "Si la tuya muestra mejor el \u00e1rbol, podemos ponerla en lugar de la foto de arriba, o a su lado.",
     goNote: "El botón de arriba abre las indicaciones en tu aplicación de mapas.",
@@ -2032,6 +2040,8 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     photoDeleted: "Foto eliminata",
     addPhotoSeeMine: "Vedila in I miei alberi",
     addPhotoShare: "Condividi la tua foto",
+    sharePhotoText: (tree, city) => `La mia foto di ${tree} a ${city} è su Ancient Trees.`,
+    shareAddedText: "Ho messo questo albero sulla mappa.",
     havePhotographed: "Hai fotografato questo albero?",
     havePhotographedLine: "Se la tua mostra meglio l'albero, possiamo metterla al posto della foto qui sopra, o accanto.",
     goNote: "Il pulsante qui sopra apre le indicazioni nella tua app di mappe.",
@@ -2503,6 +2513,8 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     photoDeleted: "Foto verwijderd",
     addPhotoSeeMine: "Bekijk hem bij Mijn bomen",
     addPhotoShare: "Deel je foto",
+    sharePhotoText: (tree, city) => `Mijn foto van ${tree} in ${city} staat op Ancient Trees.`,
+    shareAddedText: "Ik heb deze boom op de kaart gezet.",
     havePhotographed: "Heb je deze boom gefotografeerd?",
     havePhotographedLine: "Laat jouw foto de boom beter zien? Dan kunnen we hem in plaats van de foto hierboven zetten, of ernaast.",
     goNote: "De knop hierboven opent de route in je kaartenapp.",
@@ -2974,6 +2986,8 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     photoDeleted: "Foto gelöscht",
     addPhotoSeeMine: "In „Meine Bäume“ ansehen",
     addPhotoShare: "Dein Foto teilen",
+    sharePhotoText: (tree, city) => `Mein Foto von ${tree} in ${city} ist auf Ancient Trees.`,
+    shareAddedText: "Ich habe diesen Baum auf die Karte gebracht.",
     havePhotographed: "Hast du diesen Baum fotografiert?",
     havePhotographedLine: "Wenn deins den Baum besser zeigt, können wir es statt des Fotos oben oder daneben zeigen.",
     goNote: "Der Button oben öffnet die Route in deiner Karten-App.",
@@ -3445,6 +3459,8 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     photoDeleted: "Foto eliminada",
     addPhotoSeeMine: "Ver em «As minhas árvores»",
     addPhotoShare: "Partilhar a tua foto",
+    sharePhotoText: (tree, city) => `A minha fotografia de ${tree} em ${city} está na Ancient Trees.`,
+    shareAddedText: "Pus esta árvore no mapa.",
     havePhotographed: "Fotografaste esta árvore?",
     havePhotographedLine: "Se a tua mostrar melhor a árvore, podemos pô-la no lugar da foto acima, ou ao lado.",
     goNote: "O botão acima abre as direções na tua app de mapas.",
@@ -3916,6 +3932,8 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     photoDeleted: "Photo supprimée",
     addPhotoSeeMine: "La voir dans Mes arbres",
     addPhotoShare: "Partager votre photo",
+    sharePhotoText: (tree, city) => `Ma photo de ${tree} à ${city} est sur Ancient Trees.`,
+    shareAddedText: "J’ai mis cet arbre sur la carte.",
     havePhotographed: "Avez-vous photographié cet arbre ?",
     havePhotographedLine: "Si la v\u00f4tre montre mieux l'arbre, nous pouvons la mettre \u00e0 la place de la photo ci-dessus, ou \u00e0 c\u00f4t\u00e9.",
     goNote: "Le bouton ci-dessus ouvre l'itinéraire dans votre application de cartes.",
@@ -4386,6 +4404,8 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     photoDeleted: "写真を削除しました",
     addPhotoSeeMine: "アカウントで見る",
     addPhotoShare: "写真を共有する",
+    sharePhotoText: (tree, city) => `${city}にある${tree}の写真をAncient Treesに載せました。`,
+    shareAddedText: "この木を地図に載せました。",
     havePhotographed: "この木を撮影しましたか？",
     havePhotographedLine: "上の写真より良く撮れていれば、それに差し替えるか、並べて掲載します。",
     goNote: "上のボタンを押すと、地図アプリで経路が開きます。",

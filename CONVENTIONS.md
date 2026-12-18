@@ -2060,9 +2060,27 @@ picture is the only honest thing to send. It carries the name, the date, the
 species where you have named one, and the wordmark, which is the whole reason
 to draw a card rather than to send the bare photograph.
 
-**And the shape: 4:5 at 1080 wide**, which Instagram, WhatsApp and Messages all
-show without cropping into it. Strava also draws a 9:16 story sticker; that is a
-second size, for the day somebody asks.
+**The shape is the photograph's own, 3:4 to 4:3** (Hidde, 2026-12-18: "het ligt
+ook erg aan of de foto landscape of portrait is"; it was 4:5 always). The words
+lie on the photograph (his choice, variant A, Strava's way, over Spotify's band
+under it): the name bold, the place regular, our icon and address once at the
+foot. Numbers: data/share-card.json, qa check_the_share_card_is_one_look().
+
+**Also for a photograph on one of our trees, beside the link** (2026-12-18):
+"Share your photo" hands on the card, one line of words and the tree's page.
+
+**Who shared it, and when, looked up 2026-12-18 in real pictures.** Strava's
+photo card and its sticker: the figures and the mark, no name, no face, no date.
+Spotify's song card: title, artist, mark, nothing of the sharer. A Threads post
+in an Instagram story: the writer's picture and name on top, no date, because
+the words are the person's. A fan-made iNaturalist card: species, place, date
+and time seen, no person. Instagram itself puts the sharer's face and the time
+above every story. Not found: Letterboxd, AllTrails, komoot, Polarsteps.
+- https://www.bikeradar.com/news/now-you-can-create-custom-strava-cards-for-social-media
+- https://www.tomsguide.com/wellness/fitness/stop-screenshotting-your-runs-this-hidden-strava-feature-looks-much-cleaner-on-instagram
+- https://artists.spotify.com/blog/all-the-ways-to-share-your-songs-on-socials-from-spotify
+- https://www.socialmediatoday.com/news/threads-now-offers-simplified-sharing-to-instagram/812790/
+- https://forum.inaturalist.org/t/tool-for-sharing-inaturalist-observations/54480
 
 Read 2026-09-02:
 - https://support.strava.com/hc/en-us/articles/221089587-Sharing-Your-Strava-Activities

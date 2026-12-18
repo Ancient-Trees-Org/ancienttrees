@@ -106,13 +106,6 @@ struct TreeDetail: View {
     @State private var barHeight: CGFloat?
     /// One of YOUR photographs of this tree, full screen.
     @State private var viewingOwn: Sightings.Sighting?
-    /// The picture the share sheet hands on, drawn once when a tree of yours
-    /// is opened. Nil until then, and only ever set on your own trees: ours
-    /// have a page on the web and share that instead, from the toolbar.
-    /// The picture the share sheet hands on beside the link, drawn once when a
-    /// tree of yours is opened. Only ever set on your own trees: ours have a
-    /// page on the web and share that, from the toolbar.
-    @State private var shareImage: UIImage?
     /// Set while the page is being made, so the button says something is
     /// happening rather than looking dead on a slow connection.
     @State private var preparing = false
@@ -125,6 +118,8 @@ struct TreeDetail: View {
     /// geocoder, and never stored: there is no page to open, so this is a
     /// caption rather than a fact about the tree.
     @State private var geocodedPlace: String?
+    /// Its country, for the share card's place line only.
+    @State private var geocodedCountry: String?
     @State private var confirmingDiscard = false
     /// The name of the tree just saved, while its confirmation sheet shows.
     /// It was a "Tree saved" HUD for a second and a half (DoneHUD.swift), over
@@ -740,18 +735,6 @@ struct TreeDetail: View {
         // an open (TreeRise).
         .task(id: pageShown) {
             guard pageShown else { return }
-            // The share card, drawn once per page. Only on your own trees, and
-            // only if it has not been drawn already: this runs again when the
-            // view comes back and redrawing 1080 by 1350 pixels for nothing is
-            // the kind of waste nobody ever sees and everybody's battery pays.
-            if let m = mine, shareImage == nil {
-                let drawn = ShareCard.render(
-                    photo: sightings.image(m),
-                    name: tree.name,
-                    species: tree.species.isEmpty ? nil : tree.shownCommonName,
-                    date: m.date)
-                shareImage = drawn
-            }
             // `near`: within 25 km of the last fix this phone had, yes, no or
             // unknown, and never the fix itself (2026-10-10). It tells a first
             // visit that found a tree to walk to from one browsing Lisbon from
@@ -767,6 +750,7 @@ struct TreeDetail: View {
                 let marks = try? await CLGeocoder()
                     .reverseGeocodeLocation(CLLocation(latitude: m.lat, longitude: m.lng))
                 geocodedPlace = marks?.first?.locality ?? marks?.first?.administrativeArea
+                geocodedCountry = marks?.first?.country
                 // Kept with the tree: "A tree in Knaresborough", not "near
                 // Ripon" (Plus answer, 2026-11-22).
                 if let town = marks?.first?.locality { sightings.namePlace(m.id, town: town) }
@@ -1299,15 +1283,28 @@ struct TreeDetail: View {
                 // Google Local Guides puts a share on a contribution the day it
                 // is published, and a photograph of yours on the page of a
                 // 400-year-old oak is the one thing here people send unasked.
-                // The link is the tree's page, which now carries their picture.
-                if shots.first?.status == .published,
+                // The link is the tree's page, which now carries their picture,
+                // and since 2026-12-18 the card goes beside it (Kit/ShareCard),
+                // drawn on the tap. Who added the tree says so; who only
+                // photographed it says that.
+                if let shot = shots.first, shot.status == .published,
                    let url = Shared.page(tree.url, from: "your_photo") {
-                    ShareLink(item: url, subject: Text(tree.shownName),
-                              message: Text("My photo of \(tree.shownName) in \(tree.city) is on Ancient Trees.")) {
+                    Button {
+                        Measure.event("share_tapped", ["where": "your_photo"])
+                        let words = ownRow != nil
+                            ? String(localized: "I put this tree on the map.")
+                            : String(localized: "My photo of \(tree.shownName) in \(tree.city) is on Ancient Trees.")
+                        var items: [Any] = [words, url]
+                        if let photo = sightings.thumbnail(shot, maxPixel: 1600) {
+                            items.append(ShareCard.render(photo: photo, name: tree.shownName,
+                                                          place: ShareCard.place(tree.city, tree.country)))
+                        }
+                        shareItems = items
+                        sharing = true
+                    } label: {
                         Label("Share your photo", systemImage: "square.and.arrow.up")
                     }
                     .buttonStyle(SheetButtonStyle(kind: .secondary))
-                    .countsShare("your_photo")
                     .accessibilityIdentifier("tree-your-photo-share")
                     .padding(.top, 2)
                 }
@@ -1485,6 +1482,16 @@ struct TreeDetail: View {
         .buttonStyle(.plain)
         .foregroundStyle(Brand.ink)
         .accessibilityLabel("See every tree in \(name)")
+    }
+
+    /// "Nara, Japan" under the name on the share card of a tree of your own,
+    /// or the species where nobody could name the place.
+    private var minePlaceLine: String? {
+        if let p = minePlace {
+            return ShareCard.place(p.name, catalogue.trees.first { $0.citySlug == p.slug }?.country)
+        }
+        if let named = geocodedPlace { return ShareCard.place(named, geocodedCountry) }
+        return tree.species.isEmpty ? nil : tree.shownCommonName
     }
 
     private var minePlace: (name: String, slug: String)? {
@@ -3714,7 +3721,9 @@ struct TreeDetail: View {
                         preparing = false
                         guard let url else { shareFailed = true; return }
                         var items: [Any] = [url]
-                        if let img = shareImage { items.append(img) }
+                        items.append(ShareCard.render(
+                            photo: sightings.thumbnail(m, maxPixel: 1600), name: tree.name,
+                            place: minePlaceLine, species: tree.species))
                         shareItems = items
                         sharing = true
                     }

@@ -208,7 +208,7 @@ const OWN_WORDS = new Set(["tdy_001"]);
         <Fragment slot="overlay">
           <a class="td-back" href={p.cityUrl} aria-label={U.goBack} title={U.goBack}><Fragment set:html={icon("arrow-left")} /></a>
           <div class="td-addpill">
-            <AddPhoto tonal treeId={tree.id} treeName={p.name} lat={loc.latitude!} lng={loc.longitude!} lang={p.lang} />
+            <AddPhoto tonal treeId={tree.id} treeName={p.name} city={p.cityName} country={p.country} sid={etSeen?.sid ?? null} lat={loc.latitude!} lng={loc.longitude!} lang={p.lang} />
           </div>
           <div class="td-inset"><div id="map" class="map td-map"></div></div>
           <button type="button" class="td-inset-hit" aria-label={U.showOnMap}></button>
@@ -231,7 +231,7 @@ const OWN_WORDS = new Set(["tdy_001"]);
           <div class="td-hero-ask">
             <div class="td-hero-ask-t"><b>{U.noPhotoYet}</b><span>{U.noPhotoAsk}</span></div>
             <div class="td-addphoto">
-              <AddPhoto tonal treeId={tree.id} treeName={p.name} lat={loc.latitude!} lng={loc.longitude!} lang={p.lang} />
+              <AddPhoto tonal treeId={tree.id} treeName={p.name} city={p.cityName} country={p.country} sid={etSeen?.sid ?? null} lat={loc.latitude!} lng={loc.longitude!} lang={p.lang} />
             </div>
           </div>
         </div>

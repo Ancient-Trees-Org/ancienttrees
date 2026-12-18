@@ -430,8 +430,10 @@ final class Sightings {
         // phone that has stood under a tree.
         if let id = args.first(where: { $0.hasPrefix("-mine-of=") })?.dropFirst(9) {
             for i in 0..<2 {
-                record(treeId: String(id), name: "Demo", lat: lat, lng: lng,
-                       image: Self.stand_in(i), date: Date().addingTimeInterval(-86_400 * Double(i)))
+                let made = record(treeId: String(id), name: "Demo", lat: lat, lng: lng,
+                                  image: real ?? Self.stand_in(i), date: Date().addingTimeInterval(-86_400 * Double(i)))
+                // -mine-of-live: they are on its page, so "Share your photo" shows.
+                if args.contains("-mine-of-live") { update(made.id, status: .published) }
             }
         }
     }

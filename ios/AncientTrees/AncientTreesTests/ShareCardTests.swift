@@ -16,37 +16,65 @@ import SwiftUI
 @MainActor
 final class ShareCardTests: XCTestCase {
 
-    private func photo() -> UIImage {
-        UIGraphicsImageRenderer(size: CGSize(width: 600, height: 800)).image { ctx in
+    private func photo(_ w: CGFloat = 1200, _ h: CGFloat = 1600) -> UIImage {
+        let format = UIGraphicsImageRendererFormat()
+        format.scale = 1
+        return UIGraphicsImageRenderer(size: CGSize(width: w, height: h), format: format).image { ctx in
             UIColor(red: 0.72, green: 0.83, blue: 0.90, alpha: 1).setFill()
-            ctx.fill(CGRect(x: 0, y: 0, width: 600, height: 800))
+            ctx.fill(CGRect(x: 0, y: 0, width: w, height: h))
             UIColor(red: 0.29, green: 0.42, blue: 0.20, alpha: 1).setFill()
-            ctx.cgContext.fillEllipse(in: CGRect(x: -30, y: 60, width: 660, height: 520))
+            ctx.cgContext.fillEllipse(in: CGRect(x: w * 0.1, y: h * 0.1, width: w * 0.8, height: h * 0.7))
         }
     }
 
-    func testTheCardIsDrawnAtTheSizeItPromises() throws {
-        let card = ShareCard.render(photo: photo(), name: "The oak on my street",
-                                    species: "Pedunculate Oak", date: Date(timeIntervalSince1970: 1_756_000_000))
-        XCTAssertEqual(card.size.width, ShareCard.size.width)
-        XCTAssertEqual(card.size.height, ShareCard.size.height)
-        try write(card, "share-card.png")
+    /// THE CARD TAKES THE PHOTOGRAPH'S SHAPE (Hidde, 2026-12-18), so a lying
+    /// photograph is not cut to a standing card with the tree half gone.
+    func testTheCardTakesThePhotographsShape() throws {
+        for (w, h, cw, ch) in [(1200, 1600, 1080, 1440), (1600, 1200, 1440, 1080), (900, 900, 1080, 1080),
+                               (1080, 1920, 1080, 1440), (1920, 1080, 1440, 1080)] as [(CGFloat, CGFloat, CGFloat, CGFloat)] {
+            let card = ShareCard.render(photo: photo(w, h), name: "The Poplar of Borneostraat", place: "Heemstede, Netherlands")
+            XCTAssertEqual(card.size, CGSize(width: cw, height: ch), "\(w) by \(h)")
+            XCTAssertEqual(card.scale, 1)
+            try write(card, "share-card-\(Int(w))x\(Int(h)).png")
+        }
+    }
+
+    /// Real photographs from a folder, for a session's eyes.
+    func testTheCardOnRealPhotographs() throws {
+        guard let dir = ProcessInfo.processInfo.environment["SHARE_CARD_PHOTOS"] else { throw XCTSkip("no folder given") }
+        let names = ["The Poplar of Borneostraat", "The Fig with the Painted Roots", "The Tisbury Yew",
+                     "The Christmas Tree of Rosebery Street", "The Dragon Tree of Quinta Conde dos Arcos"]
+        for (i, name) in names.enumerated() {
+            let img = try XCTUnwrap(UIImage(contentsOfFile: dir + "/p\(i).jpg"))
+            try write(ShareCard.render(photo: img, name: name, place: "Heemstede, Netherlands"), "real-\(i).png")
+        }
     }
 
     /// A tree whose photograph has gone missing still gets a card, because a
     /// share button that works on most trees is a control nobody trusts.
     func testACardIsStillDrawnWithoutAPhotograph() throws {
-        let card = ShareCard.render(photo: nil, name: "The lime by the water",
-                                    species: nil, date: Date(timeIntervalSince1970: 1_756_000_000))
-        XCTAssertEqual(card.size.width, ShareCard.size.width)
+        let card = ShareCard.render(photo: nil, name: "The lime by the water", place: nil)
+        XCTAssertEqual(card.size, CGSize(width: 1080, height: 1440))
         try write(card, "share-card-nophoto.png")
     }
 
-    /// Not one flat colour, which is what a card renders as when the content
-    /// fails to lay out: ImageRenderer returns a picture either way.
+    func testANameNeverLeavesOneWordAlone() throws {
+        let font = try XCTUnwrap(UIFont(name: "Gabarito-Bold", size: ShareCard.nameSize))
+        XCTAssertEqual(ShareCard.balanced("The Christmas Tree of Rosebery Street", font: font, width: 952),
+                       ["The Christmas Tree", "of Rosebery Street"])
+        XCTAssertEqual(ShareCard.balanced("The Tisbury Yew", font: font, width: 952), ["The Tisbury Yew"])
+    }
+
+    func testOurIconIsInTheApp() { XCTAssertNotNil(UIImage(named: "ShareIcon")) }
+
+    func testACityThatIsItsCountryIsSaidOnce() {
+        XCTAssertEqual(ShareCard.place("Heemstede", "Netherlands"), "Heemstede, Netherlands")
+        XCTAssertEqual(ShareCard.place("Singapore", "Singapore"), "Singapore")
+    }
+
+    /// Not one flat colour, which is what a card renders as when nothing drew.
     func testTheCardIsNotBlank() throws {
-        let card = ShareCard.render(photo: photo(), name: "The oak on my street",
-                                    species: nil, date: Date())
+        let card = ShareCard.render(photo: photo(), name: "The oak on my street", place: nil)
         let cg = try XCTUnwrap(card.cgImage)
         var seen = Set<UInt32>()
         let w = cg.width, h = cg.height
