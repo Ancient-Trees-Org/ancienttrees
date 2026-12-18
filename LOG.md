@@ -15,6 +15,10 @@ Hidde checked a slideshow of the oldest trees on Earth against our map ("do we h
 - Both ask to sign in first, then open what was pressed. What is sent arrives as the same "suggested edit" the reader judge reads; no database change.
 - The feed says when a tree's age is not known (`age_missing`), so the apps do not decide that themselves. A phone with an older feed simply leaves age out of the Add line.
 - **Repaired on the way**: on the iPhone the block Getting there gave its own name to every button in it, so no test could find them. On Android the last rows under Getting there had lines the iPhone does not draw; gone. The test that guards build 47's crash looked for code that had since been renamed and was failing unseen: it runs nowhere by itself, and reads today's page again now.
+## 2026-12-18 write pass: the Botanika camellia (tip 2670) not written, nothing published
+
+leads.py lists it READY only because it fails open. It is a reader's tree whose photograph has still not reached the database (no sighting in the queue or out/sightings), and a stranger's tree is never judged blind. No written source names a camellia at the Botanika (a search found only that its glasshouses opened in 2003), so there is no sourced fact to write from either. Left as a lead for the reader judge, who files it again when the sighting arrives. No story, titles or data changed.
+
 ## 2026-12-18 night run (10:31 UTC window): nothing to write, nothing changed
 
 Walked the ladder and found no work a run may take. Changed nothing in the product or the data.
