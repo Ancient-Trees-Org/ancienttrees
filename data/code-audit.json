@@ -2243,8 +2243,10 @@
    "file": "site/src/lib/reader-names-js.ts",
    "summary": "One heart filled every photograph of the same sending: the heart used the sender's id (285 trees), website and both apps",
    "first_seen": "2026-12-18",
-   "status": "open",
-   "found_by": "hidde"
+   "status": "fixed",
+   "found_by": "hidde",
+   "test": "scripts/qa.py check_every_photo_has_its_own_heart; PhotoSetTests.testEachPhotographHasItsOwnHeart; PhotoHeartIdTest.kt",
+   "fixed_in": "3b4ebfea5"
   }
  ]
 }
