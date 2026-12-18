@@ -178,6 +178,25 @@ final class SignedOutWalk: XCTestCase {
         tap(app, "photo-like"); expectSignIn(app, after: "photo-like")
     }
 
+    func testPhotoHeartOnATreePageStandsBesideTheName() {
+        // The photographer's line between the photograph and the tree's name
+        // (TreeDetail.photographerLine; Hidde, 2026-12-18: the heart "naast de
+        // naam", never at the far end of the line).
+        let app = launch(["-tab=1", "-open=tree:ach_001"])
+        let by = app.buttons["photo-by"].firstMatch
+        XCTAssertTrue(by.waitForExistence(timeout: 40), "nobody named under the photograph")
+        let heart = app.buttons["photo-like"].firstMatch
+        XCTAssertLessThan(heart.frame.minX - by.frame.maxX, 90, "the heart left the name")
+        // The empty "Your photo here" card is nobody's photograph.
+        let photo = app.coordinate(withNormalizedOffset: CGVector(dx: 0.9, dy: 0.2))
+        photo.press(forDuration: 0.05, thenDragTo: app.coordinate(withNormalizedOffset: CGVector(dx: 0.1, dy: 0.2)))
+        XCTAssertTrue(by.waitForNonExistence(timeout: 5), "a name under the empty photo card")
+        app.coordinate(withNormalizedOffset: CGVector(dx: 0.1, dy: 0.2))
+            .press(forDuration: 0.05, thenDragTo: photo)
+        XCTAssertTrue(by.waitForExistence(timeout: 5), "the name did not come back")
+        tap(app, "photo-like"); expectSignIn(app, after: "photo-like")
+    }
+
     func testFollowOnAProfileAsks() {
         // Somebody's public profile (PersonProfile.swift, 2026-10-19): the
         // -people-demo person a1 is public, so Follow is on screen.

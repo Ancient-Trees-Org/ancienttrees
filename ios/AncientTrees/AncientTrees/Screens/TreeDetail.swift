@@ -43,6 +43,8 @@ struct TreeDetail: View {
     @State private var choosingSpecies = false
     /// Who sent each reader's photograph here, by Photo.by (PhotoAuthors).
     @State private var photoAuthors: [String: PhotoAuthors.Row] = [:]
+    /// True once the server answered, so a line nobody is named on goes away.
+    @State private var authorsAsked = false
     @Environment(Account.self) private var account
     @Environment(Nudge.self) private var nudge
     @Environment(ReviewPrompt.self) private var reviewPrompt
@@ -271,13 +273,14 @@ struct TreeDetail: View {
                     // card's edge and the card's own inset carries the rest.
                     // The 28 still separates this whole group from the story.
                     VStack(alignment: .leading, spacing: 8) {
-                    // NOTHING BETWEEN THE PICTURE AND THE NAME (2026-12-16): Add a
-                    // photo stands on the photograph, and who took it, with the
-                    // heart, in the opened photograph (PhotoViewer).
+                    // ONE LINE BETWEEN THE PICTURE AND THE NAME: who took it, with
+                    // the heart (photographerLine). Add a photo stands on the
+                    // photograph (2026-12-16).
                     // TYPE-ERASED SECTIONS (2026-12-01, build 47 crashed twice on a stranger's
                     // phone opening a tree: SIGBUS on the stack in TreeDetail.body, Swift
                     // instantiating the page's one huge nested view type). AnyView around
                     // each section keeps that type shallow. TreeDetailDepthTests.
+                    AnyView(photographerLine)
                     AnyView(header)
                     // THE CONFIRMATION, WHERE YOU LAND (Hidde, 2026-09-01: "ook
                     // krijg je geen bevestiging dat iets is opgeslagen"). It
@@ -385,23 +388,8 @@ struct TreeDetail: View {
                     // "More places nearby". A reading page that simply stops is
                     // a dead end, and this page had one.
                     if mine == nil { AnyView(whereNext) }
-                    if let p = shownPhoto, let c = Photos.credit(p) {
-                        // "Photo:" in front, as the website writes it: a bare
-                        // name at the foot of a page reads as a signature, not
-                        // a credit (Nadia, 2026-09-26: "shouldn't it say photo by").
-                        if let raw = p.creditURL, let u = URL(string: raw) {
-                            // The name links to the photographer's site when
-                            // the feed says so (credit_url), as the website does.
-                            Link("Photo: \(c)", destination: u)
-                                .font(.system(size: 10))
-                                .foregroundStyle(Brand.inkSoft.opacity(0.45))
-                                .lineLimit(1)
-                        } else {
-                            Text("Photo: \(c)")
-                                .font(.system(size: 10))
-                                .foregroundStyle(Brand.inkSoft.opacity(0.45))
-                                .lineLimit(1)
-                        }
+                    if !hasPhotographer, let p = shownPhoto, let c = Photos.credit(p) {
+                        creditText(p, c)
                     }
                     Color.clear.frame(height: 90)   // room for the pinned bar
                         // The pull down to the card listens here (TreeRise).
@@ -3056,13 +3044,79 @@ struct TreeDetail: View {
     /// website's; the 44 point touch target comes from the content shape.
     /// The footer pill shows under a photograph in the hero, not over the map
     /// or a photo of your own (the hero's own branches decide which).
-    /// The sender of the photograph showing, when the server names one
-    /// (PhotoAuthors: a public profile only). Nothing for a licensed
-    /// photograph or ours: the licence credit stays at the foot of the page.
+    /// WHO TOOK THE PHOTOGRAPH, one line between it and the tree's name: face,
+    /// name, when, and the heart right beside them (Hidde, 2026-12-18: "ik zou
+    /// alleen het hartje niet rechts uitlijnen, maar naast de naam zetten").
+    /// The line changes with the photograph showing. Beside a visitor's
+    /// photograph a licensed one carries its credit here, so a swipe never
+    /// moves the page; a tree with no visitor's photograph has no line.
+    private var hasPhotographer: Bool {
+        guard mine == nil, heroOwnShot == nil else { return false }
+        let ids = tree.shots.compactMap(\.by)
+        return authorsAsked ? ids.contains { photoAuthors[$0]?.author_name != nil } : !ids.isEmpty
+    }
+
+    private var photographerHidden: Bool { showingMap || shotAt >= max(1, tree.shots.count) }
+
+    @ViewBuilder private var photographerLine: some View {
+        if hasPhotographer {
+            HStack(spacing: 6) {
+                if let p = shownPhoto, let by = p.by, let a = photoAuthors[by], let name = a.author_name {
+                    Button { openPerson(a.author_id) { await self.photoAuthorId(by) } } label: {
+                        HStack(spacing: 8) {
+                            VisitorFace(name: name, avatar: a.author_avatar, size: 24)
+                            Text(name).font(.system(size: 14, weight: .semibold))
+                                .foregroundStyle(Brand.ink).lineLimit(1)
+                        }
+                        .frame(minHeight: 44)
+                        .contentShape(Rectangle())
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityIdentifier("photo-by")
+                    if let when = SentAgo.short(a.published_at) {
+                        Text("· \(when)").font(.system(size: 13))
+                            .foregroundStyle(Brand.inkSoft).lineLimit(1).fixedSize()
+                    }
+                    PhotoHeart(photoId: p.heartId ?? by.lowercased(), size: 18)
+                } else if let p = shownPhoto, let c = Photos.credit(p) {
+                    creditText(p, c)
+                }
+                Spacer(minLength: 16)
+            }
+            .frame(height: 24)
+            // Nobody's name under the map, or under the "Your photo here" card.
+            .opacity(photographerHidden ? 0 : 1)
+            .allowsHitTesting(!photographerHidden)
+            .accessibilityHidden(photographerHidden)
+        }
+    }
+
+    @ViewBuilder private func creditText(_ p: Photo, _ c: String) -> some View {
+        // "Photo:" in front, as the website writes it: a bare
+        // name at the foot of a page reads as a signature, not
+        // a credit (Nadia, 2026-09-26: "shouldn't it say photo by").
+        if let raw = p.creditURL, let u = URL(string: raw) {
+            // The name links to the photographer's site when
+            // the feed says so (credit_url), as the website does.
+            Link("Photo: \(c)", destination: u)
+                .font(.system(size: 10))
+                .foregroundStyle(Brand.inkSoft.opacity(0.45))
+                .lineLimit(1)
+        } else {
+            Text("Photo: \(c)")
+                .font(.system(size: 10))
+                .foregroundStyle(Brand.inkSoft.opacity(0.45))
+                .lineLimit(1)
+        }
+    }
+
+    /// Who sent each reader's photograph on this tree, asked once per page
+    /// (PhotoAuthors: a public profile only).
     private func loadPhotoAuthors() async {
         let ids = tree.shots.compactMap(\.by)
         guard !ids.isEmpty else { return }
         photoAuthors = await PhotoAuthors.load(ids: ids, token: await account.freshToken())
+        authorsAsked = true
     }
 
     private func photoAuthorId(_ by: String) async -> String? {
