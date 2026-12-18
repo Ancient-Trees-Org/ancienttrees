@@ -2820,6 +2820,16 @@
    },
    "tree": "glenmoore/gle_001"
   },
+  "9a88b1d3-724d-43f0-8df0-5873cf98d6c7": {
+   "extras": {
+    "1": {
+     "date": "2026-12-18",
+     "file": "bez_001-the-two-thousand-year-olive-of-place-gabriel-p-ri-9a88b1d3-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "beziers/bez_001"
+  },
   "9c8d024b-96ba-4a22-abea-504a5d5e4a34": {
    "extras": {
     "1": {
@@ -5334,6 +5344,29 @@
     }
    },
    "tree": "wellington-somerset/wsm_005"
+  },
+  "tip-2729": {
+   "extras": {
+    "1": {
+     "date": "2026-12-18",
+     "reason": "screenshot",
+     "verdict": "left_out",
+     "what": "a still from a film: a toy Piglet among oak leaves"
+    },
+    "2": {
+     "date": "2026-12-18",
+     "reason": "person",
+     "verdict": "left_out",
+     "what": "a film still of a man's face with a caption laid over it"
+    },
+    "3": {
+     "date": "2026-12-18",
+     "reason": "person",
+     "verdict": "left_out",
+     "what": "a film still of nursery children walking along a wall"
+    }
+   },
+   "tree": "ellesmere/ell_001"
   },
   "tip-668": {
    "extras": {

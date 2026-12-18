@@ -1,0 +1,99 @@
+{
+  "city": "Béziers",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "Béziers is an old hill town in the Hérault, in Languedoc, above the river Orb and the Canal du Midi. In the middle of its old town, on Place Gabriel Péri, the town hall square, stands an olive that the city's plaque puts at about 2,000 years old. It was brought from an abandoned olive grove in the south of Spain and now grows in a fenced bed of herbs among the café terraces.",
+  "meta_description": "The 2,000-year-old olive on Place Gabriel Péri in Béziers: where it stands, what its plaque says, and how to find it.",
+  "question_meta": "The 2,000-year-old olive on Place Gabriel Péri in Béziers: where it stands, what its plaque says, and how to find it.",
+  "question_answer": "The oldest tree we map in Béziers is the olive on Place Gabriel Péri, about 2,000 years old by the city's plaque at its foot.",
+  "question_context": "Béziers is one of the oldest towns in the south of France, set on a hill in the Hérault above the river Orb, with the Canal du Midi passing below. Its old town is a tangle of stone streets and small squares, and Place Gabriel Péri, where the town hall stands, is one of them: a paved pedestrian square lined with cafés. In a round bed planted with lavender, herbs and grasses, behind a low wooden fence, grows an olive with a deeply twisted, hollowed grey trunk. A plaque put up by the Ville de Béziers in front of it says the tree is about 2,000 years old and came from an abandoned olive grove in the south of Spain, and that since antiquity, in every religion, the olive has stood for wisdom and prosperity. Old olives moved from abandoned Spanish groves are planted in many southern towns, and their age is hard to measure because the oldest wood of the trunk rots away; the figure here is the city's. The square is open at all hours and free, and the tree is easy to see from any of the terraces around it.",
+  "faq": [
+    {
+      "q": "How old is the olive on Place Gabriel Péri?",
+      "a": "About 2,000 years, according to the plaque the city of Béziers put at its foot."
+    },
+    {
+      "q": "Where did it come from?",
+      "a": "The plaque says it was brought from an abandoned olive grove in the south of Spain."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Yes. It stands in a fenced bed on Place Gabriel Péri, a pedestrian square in the centre of Béziers, open at all hours."
+    }
+  ],
+  "hero_tree_id": "bez_001",
+  "oldest_tree_id": "bez_001",
+  "trees": [
+    {
+      "id": "bez_001",
+      "name": "The Two-Thousand-Year Olive of Place Gabriel Péri",
+      "species": "Olive (Olea europaea)",
+      "age_estimate": "about 2,000 years, by the plaque at its foot",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Place Gabriel Péri, Béziers, Hérault",
+        "latitude": 43.3425383333333,
+        "longitude": 3.21333166666667,
+        "neighbourhood": "Centre"
+      },
+      "story": "This olive was already ancient when it came to Béziers. The city's plaque at its foot puts it at about 2,000 years old and says it was brought from an abandoned olive grove in the south of Spain. It stands in a planted bed on Place Gabriel Péri, the town hall square in the middle of the old town. The plaque adds that since antiquity, in every religion, the olive has stood for wisdom and prosperity.",
+      "how_to_recognise": "A wide old olive with a deeply twisted, hollowed grey trunk, in a round fenced bed of herbs on the square, a Ville de Béziers plaque on a rusted steel post in front of it and café terraces on either side.",
+      "access": "Free. In a pedestrian square in the centre of Béziers, open at all hours; the tree stands inside a low fenced bed.",
+      "verified_sources": [
+        "Plaque at the tree by the Ville de Béziers, photographed by a reader 2026-12-18 (sighting 9a88b1d3-724d-43f0-8df0-5873cf98d6c7): about 2,000 years old, from an abandoned olive grove in the south of Spain",
+        "A reader's photograph through the app, 2026-12-18 (sighting 9a88b1d3-724d-43f0-8df0-5873cf98d6c7)",
+        "https://www.openstreetmap.org/way/946001792 (OpenStreetMap: Place Gabriel Péri, a pedestrian square in Béziers, at the pin)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "9a88b1d3-724d-43f0-8df0-5873cf98d6c7",
+        "date": "2026-12-18"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "9a88b1d3-724d-43f0-8df0-5873cf98d6c7",
+        "moved_m": 0,
+        "date": "2026-12-18",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-18 reader judge: sent by a reader through the app (9a88b1d3-724d-43f0-8df0-5873cf98d6c7). Photograph viewed: the whole old olive in its round fenced bed of herbs on a paved square, a deeply twisted, hollowed grey trunk under a wide grey-green crown hung with black olives, a Ville de Béziers plaque on a rusted steel post in front, café terraces and stone buildings behind, overcast daylight, colour. Long edge 1600 px, no overlay. Plaque at its foot, by the Ville de Béziers: 'Cet olivier, âgé d'environ 2000 ans, provient d'une oliveraie abandonnée du sud de l'Espagne. Depuis l'Antiquité, dans toutes les religions, cet arbre symbolise la sagesse et la prospérité.' The reader gave the name 'Olive', species 'Olive', age '2000'. No register entry within 100 m and no encyclopaedia article within 300 m (corroborate.py); a web search found no other account of the tree, so the age rests on the city's plaque and is stated as the plaque's. The square named from OpenStreetMap at the GPS fix.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/bez_001-the-two-thousand-year-olive-of-place-gabriel-p-ri-9a88b1d3-x1.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date, kept by the app",
+        "source": "contributor",
+        "contributor_user_id": "p_36349b7368269b111445fe76",
+        "sighting_id": "9a88b1d3-724d-43f0-8df0-5873cf98d6c7-extra-1",
+        "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-18 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+        "lead_since": {
+          "date": "2026-12-18",
+          "why": "the whole olive and its bed on the square; the first frame cut off the crown behind the plaque"
+        }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/bez_001-olive-of-place-gabriel-peri.jpg",
+          "license": "Provided by a reader through Ancient Trees, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_36349b7368269b111445fe76",
+          "sighting_id": "9a88b1d3-724d-43f0-8df0-5873cf98d6c7",
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date",
+          "note": "Photographed by a reader and sent to Ancient Trees (2026-12-18, through the app); viewed and approved on 2026-12-18: the whole old olive in its round fenced bed of herbs on a paved square, a deeply twisted, hollowed grey trunk under a wide grey-green crown hung with black olives, a Ville de Béziers plaque on a rusted steel post in front, café terraces and stone buildings behind, overcast daylight, colour. Long edge 1600 px, no overlay. Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ]
+}

@@ -144,6 +144,76 @@
    "agreed": null
   },
   {
+   "id": "lead:9a88b1d3-724d-43f0-8df0-5873cf98d6c7",
+   "seen": "2026-12-18",
+   "kind": "a tree we do not map",
+   "tree": "Olive",
+   "city": null,
+   "species": "Olive",
+   "photo": "p_36349b7368269b111445fe76/9A88B1D3-724D-43F0-8DF0-5873CF98D6C7.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Olive"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a wide old olive with a twisted hollowed trunk in a fenced bed on Place Gabriel Péri, Béziers; GPS fix at the tree; the city's plaque puts it at about 2,000 years, brought from an abandoned Spanish grove. Live as beziers/bez_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:tip-2729",
+   "seen": "2026-12-18",
+   "kind": "a tree we do not map",
+   "tree": "Winnie the Pooh Oak 'Haycorns to Ancients'",
+   "city": "Ellesmere",
+   "species": null,
+   "photo": "p_d9b2a1d66fd1f88e2711c9a1/8fc4aae8-80f4-4438-ab24-4d27d58dd627.jpg",
+   "reader_note": "This veteran oak (350 years) sits on the line of an old trackway to a long-gone brickworks. In 2008, pupils from Ellesmere Primary School walked to the oak to find the 'Haycorns' hidden there, along with Winnie the Pooh and Piglet. \nSee the BBC made film here https://www.youtube.com/watch?v=fZY4JkftxX0  https://ati.woodlandtrust.org.uk/tree-search/tree?treeid=248#/ Find it on the Ancient Tree Inventory here https://ati.woodlandtrust.org.uk/tree-search/tree?treeid=248#/",
+   "reader_girth_cm": 470,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Four images viewed: film stills with children, none of the tree, so no photograph goes up. The tree rests on Ancient Tree Inventory record 248 (veteran oak, alive, 4.70 m, roadside, public) with the tip as life check; pin from its grid reference, approximate. Live as ellesmere/ell_001 without a photograph.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:tip-2731",
+   "seen": "2026-12-18",
+   "kind": "a tree we do not map",
+   "tree": "The Aston Oak",
+   "city": "Oswestry",
+   "species": null,
+   "photo": "p_d9b2a1d66fd1f88e2711c9a1/58099920-8aed-446a-b864-32117113bcdf.jpg",
+   "reader_note": "The 8.15 metre girthed ancient oak sits in a field at private Hisland Farm. It is the largest girthed North Shropshire oak tree. After consultation with the owner, the tree was fenced off from grazing livestock. PRIVATE, but access can be gained by contacting Tree hunter Rob McBride.",
+   "reader_girth_cm": 815,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": null,
+   "verdict": "hold",
+   "reason": "not_public: photograph viewed, a huge burred oak in a snowy field; the sender says it stands on a private farm reached only by arrangement, and gives no spot. Standard mail asks whether it can be seen from a public path.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:3a1ebb25-d7fe-47f3-a20c-3ae4d8192d74",
    "seen": "2026-12-17",
    "kind": "a tree we do not map",

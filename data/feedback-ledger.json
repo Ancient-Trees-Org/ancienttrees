@@ -941,6 +941,12 @@
    "status": "handled",
    "what": "an address with no ask, nothing to do"
   },
+  "plus:40": {
+   "bug": "ESC-2026-12-18-a-reader-asked-for-zoomable-tree-photogr",
+   "date": "2026-12-18",
+   "status": "bug",
+   "what": "zoom exists in the photo viewer on both phones but was not found: bug filed; the species link idea filed in PRODUCT_TODO.md"
+  },
   "plus:9": {
    "date": "2026-11-27",
    "status": "handled",

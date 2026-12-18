@@ -21356,9 +21356,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-18"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-18: the whole old olive in its round fenced bed of herbs on a paved square, a deeply twisted, hollowed grey trunk under a wide grey-green crown hung with black olives, a Ville de Béziers plaque on a rusted steel post in front, café terraces and stone buildings behind, overcast daylight, colour. Long edge 1600 px, no overlay. Plaque read. Live as beziers/bez_001 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-18",
+   "judged": "2026-12-18",
+   "published_as": "beziers/bez_001"
   },
   {
    "sighting_id": "tip-2729",
@@ -21387,9 +21389,12 @@
    "extra_months": null,
    "nearest_published_m": null,
    "register": null,
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-18"
+   "status": "published",
+   "why": "Images viewed 2026-12-18: four stills from a BBC short film: nursery children in a line along a brick wall, a child unwrapping a gold 'haycorn', a toy Piglet in oak leaves, and a man with a caption laid over the frame. None shows the tree itself. Live without a photograph as ellesmere/ell_001 on the Ancient Tree Inventory record 248 the reader named, with their tip as the life check.",
+   "seen": "2026-12-18",
+   "judged": "2026-12-18",
+   "published_as": "ellesmere/ell_001",
+   "photo_unused": "not_a_photograph"
   },
   {
    "sighting_id": "tip-2731",
@@ -21414,9 +21419,12 @@
    "extra_months": null,
    "nearest_published_m": null,
    "register": null,
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-18"
+   "status": "held",
+   "why": "Photograph viewed 2026-12-18: a huge, burred, squat oak trunk in a snowy field, a man standing beside it for scale, daylight, colour. A tree well worth the walk, but the reader says it stands on a private farm, reached only by arrangement, and gives no spot; held not_public until somebody tells us it can be seen from a public path.",
+   "seen": "2026-12-18",
+   "judged": "2026-12-18",
+   "hold": "not_public",
+   "not_public_evidence": "the reader's own words: it stands in a field on a private farm and is reached only by arrangement"
   }
  ]
 }

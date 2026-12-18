@@ -2259,6 +2259,17 @@
    "found_by": "hidde",
    "test": "scripts/qa.py check_every_photo_has_its_own_heart; PhotoSetTests.testEachPhotographHasItsOwnHeart; PhotoHeartIdTest.kt",
    "fixed_in": "3b4ebfea5"
+  },
+  {
+   "id": "ESC-2026-12-18-a-reader-asked-for-zoomable-tree-photogr",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "ios/AncientTrees/AncientTrees/Kit/PhotoViewer.swift",
+   "summary": "A reader asked for zoomable tree photographs: pinch to zoom exists in the full-screen photo viewer on both phones, but they did not find it (Plus answer 40); the way into the viewer from a tree's photo is not discoverable enough",
+   "first_seen": "2026-12-18",
+   "status": "open",
+   "found_by": "reader",
+   "reader_line": "it is now easier to see that a tree's photograph opens full screen, where you can pinch to zoom in"
   }
  ]
 }

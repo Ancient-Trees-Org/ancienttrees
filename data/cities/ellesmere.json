@@ -1,0 +1,73 @@
+{
+  "city": "Ellesmere",
+  "country": "United Kingdom",
+  "status": "needs_curation",
+  "intro": "Ellesmere is a small market town in north Shropshire near the Welsh border, set beside the Mere, the largest of the glacial lakes that give this corner of England the name of the Shropshire Lake District. At the roadside on the western edge of the town stands an old hedgerow oak 4.7 metres round, recorded on the Woodland Trust's Ancient Tree Inventory as the Winnie the Pooh Oak, after a BBC film in which nursery children found Piglet in its branches.",
+  "meta_description": "The Winnie the Pooh Oak in Ellesmere, Shropshire: a veteran hedgerow oak 4.7 metres round, its story and where it stands.",
+  "question_meta": "The Winnie the Pooh Oak in Ellesmere, Shropshire: a veteran hedgerow oak 4.7 metres round, its story and where it stands.",
+  "question_answer": "The oldest tree we map in Ellesmere is the Winnie the Pooh Oak, a veteran hedgerow oak 4.7 metres round, about 350 years old by a visitor's estimate.",
+  "question_context": "Ellesmere is a market town in north Shropshire, a few miles from the Welsh border, built beside the Mere, the largest of a cluster of lakes and peat mosses left behind by the last ice age, which is why this corner of the county is called the Shropshire Lake District. The fields around the town are still divided by old hedges, and many of the oaks that grew up in them have outlived the hedgerows themselves. One of them stands at the roadside on Scotland Street, on the western edge of the town. The Woodland Trust's Ancient Tree Inventory records it as a veteran oak, standing and alive, 4.7 metres round at a height of 1.5 metres, on public ground by the road. Its name comes from a BBC short film made on seed-collecting day: nursery children from Ellesmere's primary school walked out to the tree, found Piglet and golden 'haycorns' hidden in its branches, measured it and took its acorns back to plant in the school garden. A visitor puts the oak at about 350 years old; no planting record is known. It is seen from the roadside, free, at any time.",
+  "faq": [
+    {
+      "q": "How old is the Winnie the Pooh Oak?",
+      "a": "About 350 years, by a visitor's estimate. No planting record is known."
+    },
+    {
+      "q": "Why is it called the Winnie the Pooh Oak?",
+      "a": "Nursery children from Ellesmere's primary school found Piglet and golden 'haycorns' hidden in its branches for a BBC short film on seed-collecting day."
+    },
+    {
+      "q": "Where is it?",
+      "a": "At the roadside on Scotland Street, on the western edge of Ellesmere in north Shropshire."
+    }
+  ],
+  "hero_tree_id": "ell_001",
+  "oldest_tree_id": "ell_001",
+  "trees": [
+    {
+      "id": "ell_001",
+      "name": "The Winnie the Pooh Oak",
+      "species": "Oak (Quercus sp.)",
+      "age_estimate": "about 350 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "girth_cm": 470,
+      "location": {
+        "address": "Roadside, Scotland Street, Ellesmere, Shropshire",
+        "latitude": 52.905721,
+        "longitude": -2.900584,
+        "neighbourhood": "Ellesmere"
+      },
+      "story": "Nursery children from Ellesmere's primary school once walked out to this oak for a BBC short film on seed-collecting day and found Piglet and golden 'haycorns' hidden in its branches; they measured the tree and took its acorns back to plant in the school garden. It is an old hedgerow oak at the roadside on the western edge of the town, 4.7 metres round at chest height, recorded as a veteran on the Woodland Trust's Ancient Tree Inventory under the name Winnie the Pooh Oak. A visitor puts it at about 350 years old.",
+      "how_to_recognise": "The big old hedgerow oak at the roadside on Scotland Street, on the western edge of Ellesmere, its trunk 4.7 metres round.",
+      "access": "Seen from the roadside on Scotland Street, on the western edge of Ellesmere. The Ancient Tree Inventory records it as public, by a road or open space.",
+      "verified_sources": [
+        "https://ati.woodlandtrust.org.uk/tree-search/tree?treeid=248 (Woodland Trust, Ancient Tree Inventory: Winnie the Pooh Oak, Ellesmere, Shropshire; oak, maiden, standing and alive, veteran tree, girth 4.70 m at 1.50 m, grid reference SJ3952634634, public, roadside or open space; the recorder's note tells of the BBC film with the school nursery, Piglet and the golden haycorns)",
+        "A reader's tip through the website, 2026-12-18 (submission 2729), naming the tree and its inventory record"
+      ],
+      "official_register": {
+        "name": "Ancient Tree Inventory (Woodland Trust), record 248",
+        "url": "https://ati.woodlandtrust.org.uk/tree-search/tree?treeid=248"
+      },
+      "found_by_reader": {
+        "sighting_id": "tip-2729",
+        "date": "2026-12-18"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "register grid reference",
+        "date": "2026-12-18",
+        "note": "Ancient Tree Inventory grid reference SJ3952634634, converted from OSGB36 to WGS84 in this run; how the recorder took it is not stated, so the pin stays approximate."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-18 reader judge: a website tip (submission 2729) with four images, viewed: four stills from a BBC short film: nursery children in a line along a brick wall, a child unwrapping a gold 'haycorn', a toy Piglet in oak leaves, and a man with a caption laid over the frame. None shows the tree itself. They are not photographs of the tree and show children, so none goes on the page (photo_unused not_a_photograph). The tree rests on the Woodland Trust's Ancient Tree Inventory record 248 (alive, standing, girth 4.70 m) and the reader's tip of 2026-12-18 as its life check. The reader gave girth 470 cm and an age of 350 years; the age is stated as theirs. The recorder's note on the inventory dates the film to an October before May 2007; the tip says 2008, so the story names no year. Scotland Street named from OpenStreetMap at the converted grid point.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

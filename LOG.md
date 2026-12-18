@@ -2,6 +2,15 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 reader judge: the Béziers olive and the Winnie the Pooh Oak in Ellesmere live, the Aston Oak held
+
+- **Béziers olive** (`beziers/bez_001`, a new one-tree place). It came through the app with a GPS fix and two photographs. The city's plaque at its foot, read from the photograph and copied into verify_notes in French, says the olive is about 2,000 years old and was brought from an abandoned grove in the south of Spain. The page gives that age as the plaque's. The second photograph was stored sideways, so it was turned upright and made the lead because it shows the whole tree on Place Gabriel Péri. The plaque shot is in the gallery.
+- **Winnie the Pooh Oak** (`ellesmere/ell_001`, a new one-tree place). It came as a website tip that named its Ancient Tree Inventory record (248: a veteran oak, alive, 4.70 m round, by the road, public). The tip's four images are stills from the BBC film with nursery children and a caption, so none goes on the page; the lead is marked `photo_unused not_a_photograph` and the further images are left out as screenshot and person. It is live without a photograph. The pin comes from the inventory's grid reference, converted to map coordinates and kept approximate; a recognition line names the roadside spot on Scotland Street. The reader's 350 years is on the page as their estimate.
+- **Aston Oak, Oswestry**: held `not_public`. The sender says it stands on a private farm, reached only by arrangement, and gives no spot. The standard mail asking whether it can be seen from a public path goes at the next knock.
+- **Plus answer 40** asked for zoomable photographs and a link to species details. Pinch to zoom exists in the photo viewer on both phones, so the reader not finding it is filed as an app bug (ESC-2026-12-18-a-reader-asked-for-zoomable-tree-photogr, rung-2 work). The species link is filed under "Ideas from readers" in PRODUCT_TODO.md.
+
+There were no reports, note checks, reader edits or copyright notices. `reader_backlog.py --unjudged` was empty at start and end. Titles are in seven languages. preflight (0 problems), i18ncheck and qa `--source-only` are clean.
+
 ## 2026-12-18 reader judge: the Ipsley Alders Marsh oak live in Redditch (redditch/rdd_001)
 
 A reader's photograph of a broad old oak in winter woodland, its trunk dividing low into great spreading limbs, with a GPS fix from the phone: live as a new one-tree place, Redditch (`rdd_001`, pin confirmed, filed as bare in December, titles in seven languages). The tree stands in Ipsley Alders Marsh, a Worcestershire Wildlife Trust reserve that is free and open dawn to dusk; the reserve facts on the page come from the Trust's own page. The reader's girth (about six metres) and age (250 to 300 years) are on the page as theirs. Species stays "Oak (Quercus sp.)" for readers to settle. Their short note becomes their own note under the tree.
