@@ -21256,6 +21256,39 @@
    "seen": "2026-12-18",
    "judged": "2026-12-18",
    "published_as": "beechworth/bwt_001"
+  },
+  {
+   "sighting_id": "52375a92-7ed5-4eb9-b103-813363ad136a",
+   "user_id": "p_3bb2d9b77f839015a3f92de9",
+   "mine": false,
+   "name": "The Ginkgo of Kennett Friends Meeting",
+   "unsure_among": null,
+   "species": "Ginkgo",
+   "age": null,
+   "girth_cm": 570,
+   "girth_hugs": null,
+   "note": "This grand ginkgo sits behind the Quaker Meetinghouse at 125 West Sickle Street in Kennett Square. Its robust trunk is covered by a velvety blanket of moss on the base of its north side.",
+   "latitude": 39.8489217829403,
+   "longitude": -75.7150116999949,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_3bb2d9b77f839015a3f92de9/52375A92-7ED5-4EB9-B103-813363AD136A.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/52375a92-7ed5-4eb9-b103-813363ad136a-extra-1.jpg"
+   ],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-18"
   }
  ]
 }
