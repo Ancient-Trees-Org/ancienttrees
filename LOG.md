@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 night run (fifth retry): nothing to write
+
+No product change. prepare.py ran. Rung 1 empty (nothing unjudged, backlog clean). Rung 2: health.py's only red is the open Android dead-tap row in data/code-audit.json, which waits for build 16 and has no reproduction to test. Rung 4 press mail is quiet until 2027-01-05. The one READY lead (Horn-Lehe camellia, tip 2670) still has no photograph in the database, so it cannot be judged blind and stays a lead. Own research paused, enrichment says nothing to do. 0 trees, no claims.
+
 ## 2026-12-18 night shift (Mac): the sign-in wall fits the small iPhone at the largest text size
 
 Product change in the app's first screen, only at the largest text sizes. The nightly iOS check failed three nights in a row: on the iPhone SE at the largest text, the tick box "Get our weekly tree mail and product updates" was drawn over the terms line. Last night's fix (427c6f5f4) did not work; I reproduced the failure on the Mac. Cause: the tick-box row was squeezed to 44 points while its words drew 129 points tall. With that fixed, the whole wall was 85 points taller than the screen, so the icon was cut off at the top and the Privacy link fell off the bottom. Now the row takes its full height. When the room is not there, the icon and the promise step down, and the buttons and the terms line always stay. At ordinary sizes it looks the same (screenshot). appfit gained an OFFSCREEN rule, which caught the second fault when no other rule did. It runs only in the large-text pass for now; its test is scripts/test_appfit_offscreen.py. Checked on the Mac (iPhone SE, iOS 18.6): appfit --large-text found 0 problems on 44 screens, and SignInWallWalk passed 7 of 7. Commit 06cbbadbd. I started a full ios.yml run by hand (50210430973) so CI confirms it before tonight's scheduled run. Still open, and not caused by this change: at that text size the three sign-in buttons read "Continue with...". Android on main is green. The evening list was empty.
