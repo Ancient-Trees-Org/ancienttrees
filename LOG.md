@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 night run (sixth attempt): still nothing to ship
+
+No product change, no claims. Same state as the earlier attempts. The Horn-Lehe camellia (tip #2670) is the only READY lead and its photograph is not in the database, so a write pass would be blind. Own research is paused. health.py's only red is the 2 open app bugs: the Perth count (code fix in, waiting for the reader) and zoom discoverability (a UX call).
+
 ## 2026-12-18 reader judge: nothing new, one verdict recorded
 
 No product change. Every list was empty: copyright notices, sightings queue, waiting leads, reports, note checks, reader edits, feedback, tips; `reader_backlog.py --unjudged` 0 at start and end. The previous run held the apptest photograph (85d68b74) but left its judgement stub without a verdict and uncommitted; it is now recorded as hold `no_location` (test data, no mail).
