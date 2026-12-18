@@ -229,9 +229,28 @@ var map = T.map;
 // move the map yourself, as Airbnb's place label does. The app draws the
 // same (TreeMap.swift placeLabel, TreeMapView.kt placeLabel).
 var _placeLabel = null;
-function atPlaceLabel(name, c) {
+// THE NAME STANDS ONCE (2026-12-18: Germany read "Germany" twice): while ours
+// shows, the basemap leaves that one name out, and gets it back when ours goes.
+var _nameHid = null, _nameWas = {};
+function _hideOwnName() {
+  var st = map.getStyle();
+  if (!st || !st.layers) { map.once('styledata', _hideOwnName); return; }
+  st.layers.forEach(function(l) {
+    if (!/^label_(other|village|town|city|country)/.test(l.id)) { return; }
+    if (!(l.id in _nameWas)) { _nameWas[l.id] = l.filter || null; }
+    var was = _nameWas[l.id], n = _nameHid;
+    // A searched country keeps the city of its name (Luxembourg).
+    if (!n || (n.country && l.id.indexOf('label_country') !== 0)) { map.setFilter(l.id, was); return; }
+    map.setFilter(l.id, ['all', was || true].concat(['name_en', 'name', 'name:${v.lang}'].map(function(k) {
+      return ['!=', ['get', k], n.name];
+    })));
+  });
+}
+function atPlaceLabel(name, c, country) {
   if (_placeLabel) { _placeLabel.remove(); _placeLabel = null; }
-  if (!name || !c || !map) { return; }
+  if (!map) { return; }
+  if (name || _nameHid) { _nameHid = name && c ? {name: name, country: country} : null; _hideOwnName(); }
+  if (!name || !c) { return; }
   var el = document.createElement('div');
   el.className = 'place-label';
   el.setAttribute('aria-hidden', 'true');

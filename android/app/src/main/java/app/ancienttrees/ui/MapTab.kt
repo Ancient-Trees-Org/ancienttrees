@@ -349,13 +349,18 @@ fun MapTab(
         val p = focusPlace ?: return@remember null
         if (placeTitle.isEmpty()) return@remember null
         val box = (p as? FocusPlace.Country)?.let { catalogue?.focus(it.name) }
-        if (box != null) return@remember PlaceLabel(placeTitle, Here((box.south + box.north) / 2, (box.west + box.east) / 2))
+        val own = when (p) {
+            is FocusPlace.Country -> PlaceLabel.COUNTRY
+            is FocusPlace.State -> PlaceLabel.STATE
+            is FocusPlace.City -> PlaceLabel.CITY
+        }
+        if (box != null) return@remember PlaceLabel(placeTitle, Here((box.south + box.north) / 2, (box.west + box.east) / 2), own)
         if (placeTrees.isEmpty()) return@remember null
         val lats = placeTrees.map { it.lat }.sorted()
         val lngs = placeTrees.map { it.lng }.sorted()
         val lo = ((placeTrees.size - 1) * 0.02).toInt()
         val hi = kotlin.math.ceil((placeTrees.size - 1) * 0.98).toInt()
-        PlaceLabel(placeTitle, Here((lats[lo] + lats[hi]) / 2, (lngs[lo] + lngs[hi]) / 2))
+        PlaceLabel(placeTitle, Here((lats[lo] + lats[hi]) / 2, (lngs[lo] + lngs[hi]) / 2), own)
     }
     val filtered = remember(trees, filters, marks.collected, marks.saved) {
         if (!filters.isOn) trees else trees.filter { filters.keeps(it, marks.collected, marks.saved) }
@@ -514,7 +519,11 @@ fun MapTab(
                 }
             },
             topCover = chromeBottom,
-            bottomCover = minOf(stopCoverage, sheet.halfPx.takeIf { it > 0 } ?: stopCoverage),
+            // The sheet's stops stand on the system bar, never less than the iPhone's 34
+            // (MapSheet homeLift): without it a place was framed 17 too low, and on a
+            // small phone its name went under the sheet (2026-12-18).
+            bottomCover = (stopCoverage + with(density) { (34.dp.toPx() - navBottom).coerceAtLeast(0f) })
+                .let { c -> minOf(c, sheet.halfPx.takeIf { it > 0 } ?: c) } + navBottom,
             moveTo = moveTo,
             quietSelect = launch.select,
             mine = if (!filters.isOn) mine else mine.filter { filters.keepsMine(it, marks.saved) },

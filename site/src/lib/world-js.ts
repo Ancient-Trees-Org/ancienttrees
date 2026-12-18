@@ -176,7 +176,7 @@ window.atMapPlace = function(kind, key) {
   } catch (e) {}
   // Its name on the map above the pins while the search holds
   // (map-page-script.ts atPlaceLabel; Airbnb's place label).
-  atPlaceLabel(key, b.getCenter());
+  atPlaceLabel(key, b.getCenter(), true);
   var fit = { padding: {top: 100, left: 40, right: 40, bottom: 40 + lift}, maxZoom: 9 };
   _searchFit = true;
   // Before the map has loaded an animation waits for it (seconds on a

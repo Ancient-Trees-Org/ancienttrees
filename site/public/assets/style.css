@@ -1866,7 +1866,7 @@ footer { border-top: 1px solid var(--cream-dark); }
    atPlaceLabel, 2026-12-17): above the pins (z 2), under a chosen one (z 5),
    in the map style's own city label colour and halo, never in the way of a tap. */
 .place-label { z-index: 4; pointer-events: none; white-space: nowrap; color: #26301E;
-  font: 600 17px/1.1 var(--sans); letter-spacing: 0.01em;
+  font: 700 16px/1.1 var(--sans);
   text-shadow: 0 0 2px #F7F6F1, 0 0 2px #F7F6F1, 0 0 4px #F7F6F1, 0 0 4px #F7F6F1; }
 .pin-tree.pin-mini svg, .pin-tree.pin-mini .pin-got, .pin-tree.pin-mini .pin-fav, .pin-tree.pin-mini .pin-ticket,
 .pin-tree.pin-mini .pin-bits { display: none; }

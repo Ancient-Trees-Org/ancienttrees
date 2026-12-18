@@ -103,6 +103,8 @@ private class MapHolder {
     var centred: String? = null
     /** Which style is on the map: dark or light, so a theme change swaps it once. */
     var styleDark: Boolean? = null
+    /** The style's own place-name filters as it came, per layer (hideOwnName). */
+    val nameFilters = HashMap<String, Expression>()
     /** When a chosen tree was let go: its card falls, and the map holds still meanwhile. */
     var releasedAt = 0L
 
@@ -218,6 +220,7 @@ fun TreeMapView(
     // for the one a theme change brings (the layers live in the style, so they go with it).
     fun applyStyle(map: MapLibreMap, darkStyle: Boolean) {
         holder.styleDark = darkStyle
+        holder.nameFilters.clear()
         map.setStyle(styleFromDisk(context, if (darkStyle) STYLE_DARK else STYLE_LIGHT)) { style ->
             // One image per shape, about fifteen, never one per species.
             // Eight per shape: every mix of ticket, saved and collected.
@@ -230,7 +233,7 @@ fun TreeMapView(
             installLayers(style)
             style.addImage(MINE_ICON, minePinBitmap(context))
             installMine(style)
-            installPlaceLabel(style, darkStyle)
+            installPlaceLabel(style)
             holder.style = style
             ready = map to style
         }
@@ -334,11 +337,11 @@ fun TreeMapView(
     // pin layer, never moved aside by them or by the style's own labels.
     LaunchedEffect(ready, placeLabel) {
         val style = ready?.second ?: return@LaunchedEffect
+        hideOwnName(style, holder, placeLabel)
+        placeLabel?.let { style.addImage(PLACE_ICON, placeNameBitmap(context, it.name, holder.styleDark == true)) }
         style.getSourceAs<GeoJsonSource>(SOURCE_PLACE)?.setGeoJson(
             FeatureCollection.fromFeatures(
-                placeLabel?.let {
-                    listOf(Feature.fromGeometry(Point.fromLngLat(it.at.lng, it.at.lat)).apply { addStringProperty("name", it.name) })
-                }.orEmpty(),
+                placeLabel?.let { listOf(Feature.fromGeometry(Point.fromLngLat(it.at.lng, it.at.lat))) }.orEmpty(),
             ),
         )
     }
@@ -736,30 +739,83 @@ private fun singlePins(without: String?): Expression = Expression.all(
     Expression.neq(Expression.get(KEY_ID), Expression.literal(without ?: "")),
 )
 
-/** The searched place's name on the map (TreeMapView placeLabel). */
-data class PlaceLabel(val name: String, val at: Here)
+/**
+ * The searched place's name on the map (TreeMapView placeLabel). [own] are the
+ * style's layers that would write the same name a second time.
+ */
+data class PlaceLabel(val name: String, val at: Here, val own: List<String>) {
+    companion object {
+        val COUNTRY = listOf("label_country_1", "label_country_2", "label_country_3")
+        val STATE = listOf("label_state")
+        // A city-state's name is its country's too (Singapore).
+        val CITY = listOf("label_other", "label_village", "label_town", "label_city", "label_city_capital") + COUNTRY
+    }
+}
 
 /**
- * The place's name as a text layer above everything this map draws, in the style's
- * own city label look (label_city in map-style.json and map-style-dark.json), and
- * never moved aside: it neither yields to a pin nor pushes one away.
+ * THE NAME STANDS ONCE (2026-12-18, the first look on Android: Germany read
+ * "Germany" twice, the style's own label under ours): while ours shows, the style
+ * leaves that one name out, and gets it back when ours goes.
  */
-private fun installPlaceLabel(style: Style, dark: Boolean) {
+private fun hideOwnName(style: Style, holder: MapHolder, label: PlaceLabel?) {
+    for (id in PlaceLabel.CITY + PlaceLabel.STATE) {
+        val layer = style.getLayer(id) as? SymbolLayer ?: continue
+        val base = holder.nameFilters.getOrPut(id) { layer.filter ?: Expression.literal(true) }
+        layer.setFilter(
+            if (label == null || id !in label.own) base
+            else Expression.all(
+                base,
+                Expression.neq(Expression.get("name_en"), Expression.literal(label.name)),
+                Expression.neq(Expression.get("name"), Expression.literal(label.name)),
+            ),
+        )
+    }
+}
+
+/**
+ * The place's name above everything this map draws, never moved aside: it neither
+ * yields to a pin nor pushes one away. Drawn as a picture because the map's own
+ * text only has the basemap's Noto letters, and the iPhone and the website write
+ * this name in Gabarito (TreeMap.swift placeLabelView, style.css .place-label).
+ */
+private fun installPlaceLabel(style: Style) {
     style.addSource(GeoJsonSource(SOURCE_PLACE, FeatureCollection.fromFeatures(emptyList<Feature>())))
     style.addLayer(
         SymbolLayer(LAYER_PLACE, SOURCE_PLACE).withProperties(
-            PropertyFactory.textField(Expression.get("name")),
-            PropertyFactory.textFont(arrayOf("Noto Sans Bold")),
-            PropertyFactory.textSize(17f),
-            PropertyFactory.textAllowOverlap(true),
-            PropertyFactory.textIgnorePlacement(true),
-            PropertyFactory.textAnchor(Property.TEXT_ANCHOR_CENTER),
-            PropertyFactory.textColor(if (dark) "#E6EADD" else "#26301E"),
-            PropertyFactory.textHaloColor(if (dark) "#222528" else "#F7F6F1"),
-            PropertyFactory.textHaloWidth(1.6f),
-            PropertyFactory.textHaloBlur(0.5f),
+            PropertyFactory.iconImage(PLACE_ICON),
+            PropertyFactory.iconAllowOverlap(true),
+            PropertyFactory.iconIgnorePlacement(true),
+            PropertyFactory.iconAnchor(Property.ICON_ANCHOR_CENTER),
         ),
     )
+}
+
+/** The name in Gabarito Bold 16, in the map style's city label colours with a halo of the map's ground. */
+private fun placeNameBitmap(context: Context, name: String, dark: Boolean): Bitmap {
+    val metrics = context.resources.displayMetrics
+    val density = metrics.density
+    val paint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+        typeface = androidx.core.content.res.ResourcesCompat.getFont(context, app.ancienttrees.R.font.gabarito_bold)
+        textSize = 16 * density
+        strokeJoin = Paint.Join.ROUND
+    }
+    val air = 4 * density
+    val line = paint.fontMetrics
+    val bitmap = Bitmap.createBitmap(
+        kotlin.math.ceil(paint.measureText(name) + 2 * air).toInt(),
+        kotlin.math.ceil(line.descent - line.ascent + 2 * air).toInt(),
+        Bitmap.Config.ARGB_8888,
+    )
+    bitmap.density = metrics.densityDpi
+    val canvas = Canvas(bitmap)
+    paint.style = Paint.Style.STROKE
+    paint.strokeWidth = 3 * density
+    paint.color = if (dark) 0xFF222528.toInt() else 0xFFF7F6F1.toInt()
+    canvas.drawText(name, air, air - line.ascent, paint)
+    paint.style = Paint.Style.FILL
+    paint.color = if (dark) 0xFFE6EADD.toInt() else 0xFF26301E.toInt()
+    canvas.drawText(name, air, air - line.ascent, paint)
+    return bitmap
 }
 
 /**
@@ -1028,6 +1084,7 @@ private fun symbolPath(symbol: androidx.compose.ui.graphics.vector.ImageVector):
 private const val SOURCE_MINE = "at-mine"
 private const val SOURCE_PLACE = "at-place"
 private const val LAYER_PLACE = "at-place-name"
+private const val PLACE_ICON = "at-place-icon"
 private const val LAYER_MINE = "at-mine-pins"
 private const val MINE_ICON = "at-pin-mine"
 

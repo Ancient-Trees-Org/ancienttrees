@@ -2,6 +2,14 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 session: after a jump to a place, the map says where you are
+
+- **Why**: Hidde on Android build 16 tapped Ede, Munich and Glasgow; the map jumped there but nowhere on it said the name, and the sheet said only "7 trees". Our pins and dots are symbol layers placed before the style's place labels, so they took the labels' room: on the iPhone Munich showed Ingolstadt and Landshut at the edges but no Munich in the middle, and his Baarn screenshot had street names but no Baarn.
+- **Reference**: Airbnb as the main one (mobile site, Ede: an "Ede" label on the map, "Woningen in Ede" in the search bar, "Meer dan 1000 woningen in Ede" over the list; after your own move it drops all three), Apple Maps (name on the map and as the sheet title), Google Maps (name and boundary on the map). Screens and mockup: drafts/design-2026-12-17-place-name. His yes, 2026-12-17: "Ja, bouw het".
+- **Changed**: the searched place's name on the map above the pins while the search holds (web atPlaceLabel in map-page-script.ts, on a city page and for a country searched on /explore; iPhone TreeMap placeLabel; Android TreeMapView placeLabel); the count strip says "62 trees in Munich" while the search holds and the bare count once you move the map (new string in seven languages: Localizable.xcstrings, plurals trees_in_place); the small dots sit under the style's place labels on both phones so a town's name wins over a dot (full pins still win). Search bar unchanged (his 2026-11-06 choice). The web's sheet already named the place. Note: Airbnb's site today drops the searched name on a move; CONVENTIONS.md 2026-11-06 described it as keeping it.
+- **Ships**: website on push; iPhone with 1.0.9 and Android with 17, together with the new tree page.
+- **Seen running on 12-18**: Android at a small (360 by 640) and a large phone size, light and dark, by typed search and by link; iPhone SE and 17 Pro in the same states. Three faults came out of it and are fixed: (1) a searched country was written twice ("Germany" from the basemap and ours), so while ours shows the basemap leaves that one name out, on all three; (2) Android framed every place about 17 points too low because the camera did not count the system bar under the sheet, which put "Munich" under the sheet on a small phone; (3) the letters differed: Android wrote the name in the map's Noto, now Gabarito Bold 16 as the iPhone and website, and the iPhone's halo is now a solid edge, so the name can be read across a dark pin.
+
 ## 2026-12-18 day run (third attempt): nothing to ship
 
 No claims stood. The one READY lead is still the reader's Horn-Lehe camellia. `passcheck.py --pending` holds only stale or id-colliding files. Own research is paused. health.py's one red is the open Android dead-tap bug row (build 16 and the reader). Nothing to dispatch and nothing changed.

@@ -89,7 +89,9 @@ struct TreeMap: UIViewRepresentable {
     /// our pins and gives way to them. nil draws nothing; MapTab passes it
     /// while the search holds, so your own move takes it away. The website's
     /// atPlaceLabel and Android's placeLabel draw the same.
-    var placeLabel: (name: String, at: CLLocationCoordinate2D)? = nil
+    /// `own` are the style's layers that would write the same name a second
+    /// time (MapLayers.cityNames and its neighbours).
+    var placeLabel: (name: String, at: CLLocationCoordinate2D, own: [String])? = nil
     /// A new token presses the map's own locate button: tapping the Map tab
     /// while on it (Hidde, 2026-11-22, "3 makes sense").
     var recentreToken: UUID? = nil
@@ -820,6 +822,8 @@ struct TreeMap: UIViewRepresentable {
                            declutter: parent.declutter)
             }
             MapLayers.install(on: style, declutter: parent.declutter)
+            nameFilters = [:]
+            MapLayers.hideOwnName(parent.placeLabel?.name, in: parent.placeLabel?.own ?? [], on: style, base: &nameFilters)
             styleReady = true
             if let p = pending {
                 pending = nil
@@ -990,12 +994,15 @@ struct TreeMap: UIViewRepresentable {
         /// The place's name (`placeLabel`): one annotation, like the dropped
         /// pin, so it stands above every tree pin.
         var placePin: MLNPointAnnotation?
+        /// The style's own place-name filters as it came, per layer.
+        var nameFilters: [String: NSPredicate] = [:]
         @MainActor
         func syncPlaceLabel(on map: MLNMapView) {
             let want = parent.placeLabel
             if let pin = placePin, let w = want, pin.title == w.name,
                pin.coordinate.latitude == w.at.latitude, pin.coordinate.longitude == w.at.longitude { return }
             if want == nil, placePin == nil { return }
+            if let style = map.style { MapLayers.hideOwnName(want?.name, in: want?.own ?? [], on: style, base: &nameFilters) }
             if let pin = placePin { map.removeAnnotation(pin); placePin = nil }
             if let w = want {
                 let pin = MLNPointAnnotation()
@@ -1011,21 +1018,30 @@ struct TreeMap: UIViewRepresentable {
         /// round it, never in the way of a tap on a pin under it.
         static func placeLabelView(_ name: String) -> MLNAnnotationView {
             let v = MLNAnnotationView(reuseIdentifier: "place-label")
-            let label = UILabel()
-            label.text = name
-            label.font = UIFont(name: "Gabarito-Bold", size: 16) ?? .systemFont(ofSize: 16, weight: .semibold)
-            label.textColor = UIColor { $0.userInterfaceStyle == .dark
+            let ink = UIColor { $0.userInterfaceStyle == .dark
                 ? UIColor(red: 0xE6 / 255, green: 0xEA / 255, blue: 0xDD / 255, alpha: 1)
                 : UIColor(red: 0x26 / 255, green: 0x30 / 255, blue: 0x1E / 255, alpha: 1) }
-            label.layer.shadowColor = UIColor { $0.userInterfaceStyle == .dark
+            let halo = UIColor { $0.userInterfaceStyle == .dark
                 ? UIColor(red: 0x22 / 255, green: 0x25 / 255, blue: 0x28 / 255, alpha: 1)
-                : UIColor(red: 0xF7 / 255, green: 0xF6 / 255, blue: 0xF1 / 255, alpha: 1) }.cgColor
-            label.layer.shadowOpacity = 1
-            label.layer.shadowRadius = 2
-            label.layer.shadowOffset = .zero
+                : UIColor(red: 0xF7 / 255, green: 0xF6 / 255, blue: 0xF1 / 255, alpha: 1) }
+            let font = UIFont(name: "Gabarito-Bold", size: 16) ?? .systemFont(ofSize: 16, weight: .semibold)
+            // The halo is the same word drawn 3 points wide underneath (a stroke
+            // is a percentage of the size, 19 of 16): a soft shadow left the
+            // letters dark on a dark pin. Android draws it the same way
+            // (TreeMapView.kt placeNameBitmap).
+            let under = UILabel(), label = UILabel()
+            under.attributedText = NSAttributedString(string: name, attributes: [
+                .font: font, .foregroundColor: halo, .strokeColor: halo, .strokeWidth: -19])
+            label.attributedText = NSAttributedString(string: name, attributes: [
+                .font: font, .foregroundColor: ink])
             label.sizeToFit()
-            v.frame = label.bounds
-            v.addSubview(label)
+            // Room for the halo, so its edge is not cut off.
+            v.frame = label.bounds.insetBy(dx: -4, dy: -4)
+            for l in [under, label] {
+                l.textAlignment = .center
+                l.frame = v.bounds
+                v.addSubview(l)
+            }
             v.isUserInteractionEnabled = false
             v.isAccessibilityElement = false
             return v
@@ -1663,6 +1679,30 @@ enum MapLayers {
     /// keep the same order.
     static let placeNameLayers = ["label_other", "label_village", "label_town", "label_state",
                                   "label_city", "label_city_capital"]
+
+    static let countryNames = ["label_country_1", "label_country_2", "label_country_3"]
+    static let stateNames = ["label_state"]
+    // A city-state's name is its country's too (Singapore).
+    static let cityNames = ["label_other", "label_village", "label_town", "label_city",
+                            "label_city_capital"] + countryNames
+
+    /// THE NAME STANDS ONCE (2026-12-18: Germany read "Germany" twice, the
+    /// style's own label under ours): while ours shows, the style leaves that
+    /// one name out, and gets it back when ours goes. Android hideOwnName and
+    /// the website's atPlaceLabel do the same.
+    static func hideOwnName(_ name: String?, in own: [String], on style: MLNStyle, base: inout [String: NSPredicate]) {
+        for id in cityNames + stateNames {
+            guard let layer = style.layer(withIdentifier: id) as? MLNSymbolStyleLayer else { continue }
+            let was = base[id] ?? layer.predicate ?? NSPredicate(value: true)
+            base[id] = was
+            if let name, own.contains(id) {
+                layer.predicate = NSCompoundPredicate(andPredicateWithSubpredicates: [
+                    was, NSPredicate(format: "name_en != %@ AND name != %@", name, name)])
+            } else {
+                layer.predicate = was
+            }
+        }
+    }
 
     private static func addFreshUnderPlaceNames(_ layer: MLNStyleLayer, on style: MLNStyle, declutter: Bool) {
         guard declutter,
