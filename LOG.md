@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 reader judge: a reader's photo of the sign at the Auteuil terebinth is in its gallery
+
+paris/par_081, the Terebinth of the Serres d'Auteuil, has a new photograph from a reader, sent through the app on 2026-12-17. It's a close-up of the City of Paris sign at the tree's foot, the same sign our lead photograph shows beside the trunk. No trunk is in the frame, so neither the first judge nor the blind look could match it to the tree. Under the close-up rule it went into the gallery behind the lead. The sign's facts were already in the story: remarkable for its rarity and size, a female tree, 10 m tall and 170 cm round. No copyright notices, reports, note checks, reader edits or feedback were open. The 12 waiting leads in data/leads/_sightings.json all come from our own account and are left for Hidde, as on 2026-12-17. The unjudged list was empty at the start and the end.
+
 ## 2026-12-18 reader judge: the Shakespeare Elm in Denver has its first photograph
 
 denver/dnv_001, the Shakespeare Elm in City Park, now has a photograph. A reader sent it through the app: the whole tree, bare in December, with its GPS fix 17 m from our inventory pin. Their second photo shows the bronze plaque at its foot and went into the gallery. We read the plaque and copied it into verify_notes: it was presented to the park by John L. Russell, Supervisor of Parks, on 23 April 1916. The story's planting date used to rest on an unsourced line in Wikipedia. It now rests on the plaque, so the age reads 110 years. The recognition line now says the plaque is set in a stone at its foot, not on the trunk. The same reader's note gave the 1916 planting and called the tree a wych elm. That note check is closed as fixed. Wych elm still has no source we could check, so the story keeps "an elm". No copyright notices, reports, reader edits, feedback or new trees were open. The unjudged list was empty at the start and the end.

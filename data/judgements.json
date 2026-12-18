@@ -65,6 +65,28 @@
    "agreed": null
   },
   {
+   "id": "sight:1d8cfdf4-7851-40cb-8acf-3c0a7f5da940",
+   "seen": "2026-12-18",
+   "kind": "photo of a tree we map",
+   "tree": "The Terebinth of the Serres d'Auteuil",
+   "city": "Paris",
+   "species": "Terebinth (Pistacia terebinthus)",
+   "photo": "out/sightings/1d8cfdf4-7851-40cb-8acf-3c0a7f5da940.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Terebinth (Pistacia terebinthus)"
+   },
+   "verdict": "publish",
+   "reason": "A close-up of the City of Paris sign at the terebinth's foot, the same sign our lead shows by the trunk; no trunk in frame (blind look: cannot tell), so it went into the gallery behind the lead. Its facts were already on the page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:3a1ebb25-d7fe-47f3-a20c-3ae4d8192d74",
    "seen": "2026-12-17",
    "kind": "a tree we do not map",
