@@ -2,6 +2,12 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 reader judge: the Poacher's Oak in Derby goes live
+
+- **New on the map**: The Poacher's Oak in Markeaton Park, Derby (derby-derbyshire/dby_001). It is a hollow veteran pedunculate oak, said to have hidden a poacher from the bailiffs when the park was private land. A reader sent it through the app. The pin comes from the photo's own GPS, so it is confirmed. Sources: the Six Streets Derby page the reader linked, and the poem board at the tree's foot put up by the University of Derby and Derby City Council. The board photo is in the gallery, marked as a sign. The age of about 500 years is the reader's estimate. The tree has titles in seven languages and city names were looked up.
+- **New place slug**: `derby-derbyshire` ("Derby, Derbyshire"), because `derby` is already Derby in Western Australia. It is a one-tree place, so it has no place page yet.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, tips or feedback. `reader_backlog.py --unjudged` was empty at the start and the end.
+
 ## 2026-12-18 reader judge: Trieste plane gets its first photograph
 
 - **On the page**: a reader's winter photograph of The Second Plane of the Giardino Pubblico (tri_028, Trieste) now leads its page. Before this it had no photograph. The photo's GPS is 4 m from our pin, the bark is plane, and the trunk and limbs fit a 5.25 m plane. Filed as `bare`, December.

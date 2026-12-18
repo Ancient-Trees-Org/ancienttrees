@@ -21491,9 +21491,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-18"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-18: the whole oak from the grass in front, a short hollow trunk split open at the front under a wide bare crown, a poem board on a white post at its foot, younger oaks behind, a bicycle and a fingertip in the foreground, bright winter daylight, colour. Long edge 1600 px, no overlay. The board at its foot reads 'Poacher's Oak'. Confirmed by Six Streets Derby and the University of Derby and Derby City Council board. Live as derby-derbyshire/dby_001 under the closed list.",
+   "seen": "2026-12-18",
+   "judged": "2026-12-18",
+   "published_as": "derby-derbyshire/dby_001"
   }
  ]
 }

@@ -1,0 +1,96 @@
+{
+  "city": "Derby, Derbyshire",
+  "country": "United Kingdom",
+  "status": "needs_curation",
+  "intro": "Derby is a city on the River Derwent in the English East Midlands. On its western edge lies Markeaton Park, and among the younger oaks on its grass stands the Poacher's Oak, a hollow veteran said to have hidden a poacher from the bailiffs when the park was still private land. A board at its foot carries a poem about it, and a visitor sent us its photograph.",
+  "meta_description": "The Poacher's Oak in Markeaton Park, Derby: a hollow veteran oak said to have hidden a poacher from the bailiffs, where it stands and what we know.",
+  "question_meta": "The Poacher's Oak in Markeaton Park, Derby: a hollow veteran oak said to have hidden a poacher from the bailiffs, where it stands and what we know.",
+  "question_answer": "The Poacher's Oak stands on the grass of Markeaton Park in Derby, a short walk from the footbridge over the A38. It is free to visit.",
+  "question_context": "The Poacher's Oak is a hollow but living veteran oak in Markeaton Park, on the western edge of Derby. Its name comes from a story told about it: when the park was still private land, a poacher is said to have hidden inside the trunk to escape the bailiffs. The trunk is still hollow, split open at the front, and above it the oak carries a wide crown of living branches. It stands on open grass among younger oaks, a short walk from the footbridge that carries the park over the A38, as the Six Streets Derby community site describes it. At its foot a board on a white post, put up by the University of Derby and Derby City Council, carries a poem written in the tree's own voice, which has it beginning its life in the reign of Henry VIII and lives through the centuries since, the Second World War included. A visitor who sent us its photograph puts it at about 500 years old. No register measurement of its girth or age is known to us, so that figure is theirs. The park is public and free, and the board makes the tree easy to find.",
+  "hero_tree_id": "dby_001",
+  "oldest_tree_id": "dby_001",
+  "faq": [
+    {
+      "q": "Where is the Poacher's Oak in Derby?",
+      "a": "In Markeaton Park, on the grass among younger oaks, a short walk from the footbridge over the A38."
+    },
+    {
+      "q": "Why is it called the Poacher's Oak?",
+      "a": "It is said that when the park was private land, a poacher hid inside its hollow trunk to escape the bailiffs."
+    },
+    {
+      "q": "Can I visit the Poacher's Oak?",
+      "a": "Yes. It stands in Markeaton Park, a public city park, free to visit."
+    }
+  ],
+  "trees": [
+    {
+      "id": "dby_001",
+      "name": "The Poacher's Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 500 years, by a visitor's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Markeaton Park, near the footbridge over the A38, Derby",
+        "latitude": 52.9319916666667,
+        "longitude": -1.50282222222222,
+        "neighbourhood": "Markeaton"
+      },
+      "story": "It is said that when Markeaton Park was still private land, a poacher hid inside this oak to escape the bailiffs, and the tree has carried his name since. Its trunk is hollow and split open at the front, but the oak lives on, a veteran among younger oaks a short walk from the footbridge over the A38.\n\nA board at its foot, put up by the University of Derby and Derby City Council, carries a poem in the tree's own voice that has it beginning its life \"as Henry VIII sat upon a golden throne\". A visitor puts it at about 500 years old.",
+      "how_to_recognise": "On open grass among younger oaks: a short, hollow trunk split open at the front under a wide crown, with a board on a white post at its foot headed \"Poacher's Oak\".",
+      "access": "Free. In Markeaton Park, a public city park.",
+      "verified_sources": [
+        "https://www.sixstreetsderby.org/news/2023/2/5/markeaton-park-poachers-oak (Six Streets Derby, 2023: the Poacher's Oak is a hollow but living veteran tree a short distance from the footbridge over the A38, surrounded by younger oaks; it is said a poacher hid inside it to evade the bailiffs when the park was private land; cited by the reader)",
+        "Board at the tree, 'Poacher's Oak', a poem with the logos of the University of Derby and Derby City Council, photographed by a reader on 2026-12-18 (sighting b355499c, further photograph 1)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "b355499c-8f12-4e97-a6c5-a698fe96b463",
+        "date": "2026-12-18"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "b355499c-8f12-4e97-a6c5-a698fe96b463",
+        "moved_m": 0,
+        "date": "2026-12-18",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-18 reader judge: sent by a reader through the app (sighting b355499c) with the photograph's own GPS in Markeaton Park, named Pedunculate Oak, age '500yrs', no girth, with a note and a link to Six Streets Derby. Photograph viewed: the whole oak from the grass in front, a short hollow trunk split open at the front under a wide bare crown, a poem board on a white post at its foot, younger oaks behind, a bicycle and a fingertip in the foreground, bright winter daylight, colour. Long edge 1600 px, no overlay. Further photograph 1 is the board at its foot: 'POACHER'S OAK', a poem with the University of Derby and Derby City Council logos; legible lines include 'I watch in silent appreciation / And wonder what is to come', 'As Henry VIII / Sat upon a Golden Throne' and a World War II verse; the rest is too small to read with certainty and is not guessed. No register entry within 100 m; no other tree of ours within 12 km. The age is the reader's; the Henry VIII line is the poem's, not a dating. Species as the reader gave it (bare in December, not checked from leaves).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/dby_001-the-poachers-oak.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1204,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_2321c482caf037b1114cb7c2",
+        "sighting_id": "b355499c-8f12-4e97-a6c5-a698fe96b463",
+        "note": "Photographed by a reader and sent through the app (2026-12-18); viewed and approved on 2026-12-18: the whole oak from the grass in front, a short hollow trunk split open at the front under a wide bare crown, a poem board on a white post at its foot, younger oaks behind, a bicycle and a fingertip in the foreground, bright winter daylight, colour. Long edge 1600 px, no overlay. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/dby_001-the-poacher-s-oak-b355499c-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1204,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_2321c482caf037b1114cb7c2",
+          "sighting_id": "b355499c-8f12-4e97-a6c5-a698fe96b463-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-18 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "sign_subject": true
+        }
+      ]
+    }
+  ]
+}

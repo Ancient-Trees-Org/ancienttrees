@@ -264,6 +264,34 @@
    "agreed": null
   },
   {
+   "id": "lead:b355499c-8f12-4e97-a6c5-a698fe96b463",
+   "seen": "2026-12-18",
+   "kind": "a tree we do not map",
+   "tree": "Pedunculate Oak",
+   "city": null,
+   "species": "Pedunculate Oak",
+   "photo": "p_2321c482caf037b1114cb7c2/B355499C-8F12-4E97-A6C5-A698FE96B463.jpg",
+   "reader_note": "Very old Oak.\nOn the Picture the poem is written about it.\nhttps://www.sixstreetsderby.org/news/2023/2/5/markeaton-park-poachers-oak",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak"
+   },
+   "verdict": "publish",
+   "reason": "The Poacher's Oak in Markeaton Park, Derby: photograph viewed, a short hollow veteran oak split open at the front under a wide crown, its own poem board at its foot, photo GPS at the tree. Named and described by Six Streets Derby and the University of Derby and Derby City Council board. Live as derby-derbyshire/dby_001 with the board in its gallery as a sign.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:3a1ebb25-d7fe-47f3-a20c-3ae4d8192d74",
    "seen": "2026-12-17",
    "kind": "a tree we do not map",
