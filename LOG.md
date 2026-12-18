@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 night run (fourth attempt): nothing to ship, nothing claimed
+
+No product change. No claims stood. `leads.py --ready` still holds only the Horn-Lehe camellia (tip #2670), whose photograph is not in the database, so a write pass would be blind. `reader_backlog.py --unjudged` shows 0. Own research is paused and every `*-verified.json` is stale or collides with a live id. health.py's only red is the 2 open app bugs (zoom discoverability, a Perth count report), which need a device or a UX call.
+
 ## 2026-12-18 night run (third attempt): same empty shelf, nothing shipped
 
 - Pulled, no claims stood. Re-checked the one READY lead (Horn-Lehe camellia, tip #2670): still no photograph in the database, `reader_backlog.py --unjudged` shows 0 waiting, so the reader judge has nothing open and a write pass would be blind. Left it for the intake.
