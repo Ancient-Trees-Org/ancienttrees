@@ -2,6 +2,12 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 night run (retry, later attempt): nothing to ship, claims clear
+
+- No claims stood. The one READY lead (Horn-Lehe camellia, tip #2670) is a false positive: its photograph never reached the database and the reader judge's verdict says "not judged blind", so a write pass correctly refused it. `leads.py --ready` should treat a lead whose reason says that as blocked.
+- Enrich, recognise `--stuck`, reader words and page gaps (no species or park page is allowed under recovery mode) are all empty. The two open app bug rows are the Perth count (waiting on the reader) and photo-zoom discoverability (UX, his call).
+- Shipped 0 trees.
+
 ## 2026-12-18 night run (19:11 window): Android dead-tap bug closed, shelf still empty
 
 - **Rung 2**: the Android "tapping a tree shows nothing until the app is reopened" row (feedback 2557) is closed as fixed. Both conditions it waited on are met: Android build 16 is live, and `app_crashes.py --hangs` shows no tap hang on it. The one hang it does show is a 6 s Google One Tap sign-in call on a single phone, which did not come back unanswered. Its test is SheetGoesWalk.kt plus the catalogue-fetch fix 204c20026.
