@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 night run (fifth attempt): still nothing to ship
+
+No product change, no claims. Same state as the earlier attempts: the Horn-Lehe camellia (tip #2670) is the only READY lead and has no photograph in the database. reader_words, recognise --stuck and enrich --next have nothing; pagegaps shows only junk species and new park pages (barred while recovery mode holds). health.py's red is the 2 open app bugs (zoom discoverability, Perth count), which need a UX call or a device. The skipped Smoke test runs are log-only pushes, not a failure.
+
 ## 2026-12-18 night run (fourth attempt): nothing to ship, nothing claimed
 
 No product change. No claims stood. `leads.py --ready` still holds only the Horn-Lehe camellia (tip #2670), whose photograph is not in the database, so a write pass would be blind. `reader_backlog.py --unjudged` shows 0. Own research is paused and every `*-verified.json` is stale or collides with a live id. health.py's only red is the 2 open app bugs (zoom discoverability, a Perth count report), which need a device or a UX call.
