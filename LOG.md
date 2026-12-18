@@ -15,7 +15,8 @@ Hidde saw a photograph with plain bands on the Elephant-Trunk Fig of Tilaran. It
 - **Without a photograph now:** tlr_001, dre_020 and gro_018. They keep their pin, story and recognition line.
 - **Not settled, left up:** one gallery photograph each at nyc_145 and edi_021 and two at llp_001; the blind second look could not tell.
 - **New:** further photographs and lead swaps need the same-tree look; bands and doubles are refused by `scripts/photo_checks.py`; a new photo rule must be run over the live pages once (data/photo-checks.json). Test: `scripts/test_photo_checks.py`.
-- **For Hidde:** Oakville (okv_001), Reelig Glen (rlg_001) and Fortingall (for_001) each show a photograph that came in with black bands, trimmed before this rule. Hold them and ask, or leave them?
+- **Distance too** (Hidde: "why not?"): the judge of the Derby boab had written "Its GPS is 80 km off, so no pin moved", because distance only ever decided about the pin. A photograph taken over 1 km from our pin now waits for a look. The live ones over that line were looked at and stay.
+- **Hidde settles what we cannot** ("use me if you cant figure it out - put them in the dd and i will help"): `scripts/ask_hidde.py` puts such photographs on the digest page, beside the page's own. The four above are in it, and the three that came in with black bars and were trimmed before this rule (Oakville okv_001, Reelig Glen rlg_001, Fortingall for_001).
 
 ## 2026-12-18 session: no more signs as cards in the Feed
 

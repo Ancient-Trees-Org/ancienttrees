@@ -1,0 +1,36 @@
+#!/usr/bin/env python3
+"""A photograph nobody can settle reaches Hidde with its pictures, and leaves
+the digest when he answered (Hidde, 2026-12-18: "put them in the dd")."""
+import json
+import os
+import sys
+import tempfile
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from PIL import Image  # noqa: E402
+
+import ask_hidde as ah  # noqa: E402
+import photo_checks as pc  # noqa: E402
+
+tmp = tempfile.mkdtemp()
+ah.ROOT, ah.LEDGER = tmp, os.path.join(tmp, "q.json")
+os.makedirs(os.path.join(tmp, "data", "cities"))
+json.dump({"trees": [{"id": "twn_001", "name": "The <Old> Oak"}]},
+          open(os.path.join(tmp, "data", "cities", "town.json"), "w"))
+files = []
+for i, c in enumerate(("red", "green")):
+    files.append(os.path.join(tmp, f"{i}.jpg"))
+    Image.new("RGB", (50, 50), c).save(files[-1])
+pc.live = lambda *a: [{"city": "town", "id": "twn_001", "n": i, "file": f, "url": f"u/{i}.jpg", "sid": f"s-{i}"}
+                      for i, f in enumerate(files)]
+assert ah.digest_html() == (0, None)
+ah.main(["--add", "town/twn_001", "s-1", "Is this the same oak as the first photograph?"])
+ah.main(["--add", "town/twn_001", "s-1", "Is this the same oak as the first photograph?"])
+n, page = ah.digest_html()
+assert n == 1 and page.count("<img") == 2 and "&lt;Old&gt;" in page
+assert ah.pictures(ah.open_questions()[0], pc.live()) == (files[1], [files[0]])
+ah.main(["--answer", "town/twn_001", "s-1", "yes, same"])
+assert ah.digest_html() == (0, None)
+show = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "show_digest.py"), encoding="utf-8").read()
+assert "ask_hidde.digest_html()" in show, "the digest page no longer shows the photographs that wait for him"
+print("test_ask_hidde: ok")

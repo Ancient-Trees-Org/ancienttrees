@@ -92,6 +92,22 @@ class PhotoChecks(unittest.TestCase):
         self.assertIsNone(pc.twin_problem(b, "town", "twn_001", rows=rows))
         self.assertIsNone(pc.twin_problem(self.file("c.jpg", scene(5)), "town", "twn_002", rows=rows))
 
+    def test_a_photograph_taken_far_from_the_pin_waits_for_a_look(self):
+        # der_001: "Its GPS is 80 km off, so no pin moved", and live all the same.
+        os.makedirs(os.path.join(self.tmp, "data", "cities"))
+        with open(os.path.join(self.tmp, "data", "cities", "derby.json"), "w") as fh:
+            json.dump({"trees": [{"id": "der_001", "location": {"latitude": -17.3507, "longitude": 123.6699},
+                                  "photo": {"url": "u", "sighting_id": "s-1"}}]}, fh)
+        with open(os.path.join(self.tmp, "data", "sightings-processed.json"), "w") as fh:
+            json.dump({"done": {"s-1": {"lat": -17.8240, "lon": 124.2339}}}, fh)
+        src = self.file("s.jpg", scene(8))
+        self.assertIn("km from our pin", pc.problem(src, "derby", "der_001", "s-1", rows=[], fix=(-17.8240, 124.2339)))
+        self.assertIsNone(pc.problem(src, "derby", "der_001", "s-1", rows=[], fix=(-17.3510, 123.6702)))
+        self.assertIsNone(pc.problem(src, "derby", "der_001", "s-1", rows=[], fix=(None, None)))
+        self.assertTrue(pc.live_problems([])[0].startswith("derby/der_001"))
+        self.ledger({}, [{"rule": "far", "photo": "s-1", "why": "the sign is in the picture"}])
+        self.assertEqual(pc.live_problems([]), [])
+
     def test_the_live_pages_are_checked_and_the_line_names_the_place(self):
         rows = pc.measured([self.row("town", "twn_001", 0, self.file("a.jpg", scene(6))),
                             self.row("town", "twn_002", 1, self.file("b.jpg", scene(6), 70)),

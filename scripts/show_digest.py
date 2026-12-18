@@ -1049,6 +1049,15 @@ def compose(md, star_html, last_look):
         rows.append('<p class="odd">%s</p>' % inline(get("urgent").split("\n")[0].replace("**", "")))
     rows.append(_row("Trees to inspect", _n(r"\((\d+) you have not looked at", get("inspect")),
                      href="http://127.0.0.1:8766/"))
+    # Photographs neither judge can settle, with the pictures (Hidde,
+    # 2026-12-18: "use me if you cant figure it out - put them in the dd").
+    try:
+        import ask_hidde
+        n_q, q_inner = ask_hidde.digest_html()
+        if n_q:
+            rows.append(_row("Photos I can't settle", n_q, inner=q_inner, odd=True))
+    except Exception as e:  # noqa: BLE001
+        rows.append(_row("Photos I can't settle", "?", inner="<p>%s</p>" % html.escape(str(e)[:120])))
     o = get("open")
     rows.append(_row("Open for you", _n(r"Open for you\*\* \((\d+);", o), inner=_table_only(o) if "|" in o else None))
     try:

@@ -15,6 +15,11 @@
    "swept": "2026-12-18",
    "what": "a further photograph or a new lead shows the tree the page is about",
    "found": "464 pages with several photographs looked at, 18 photographs off 12 trees in all, with the twins"
+  },
+  "far": {
+   "swept": "2026-12-18",
+   "what": "a photograph taken over 1 km from our pin waits for a look",
+   "found": "696 live photographs with a place of their own; 1 was another tree and came off, the rest were looked at and allowed below"
   }
  },
  "allowed": [
@@ -46,6 +51,78 @@
    "rule": "bars",
    "photo": "f2e99426-d46c-4a73-9ab9-25f92c7edf6a",
    "why": "OPEN: black bars as sent, trimmed on Hidde's word 2026-11-19; he decides whether we ask",
+   "date": "2026-12-18"
+  },
+  {
+   "rule": "far",
+   "photo": "f91bd966-db25-4276-91ce-9fb1c5806347",
+   "why": "bbl_001, 9.3 km off, looked at 2026-12-18: the rail, meadow edge and grey dead lower limbs of the Champion Lodgepole",
+   "date": "2026-12-18"
+  },
+  {
+   "rule": "far",
+   "photo": "f91bd966-db25-4276-91ce-9fb1c5806347",
+   "why": "bbl_001, 9.3 km off, looked at 2026-12-18: the rail, meadow edge and grey dead lower limbs of the Champion Lodgepole",
+   "date": "2026-12-18"
+  },
+  {
+   "rule": "far",
+   "photo": "b43d0c0b-469b-44ef-ab4b-bba2c7b8f7dc",
+   "why": "cam_011, 3.7 km off, looked at 2026-12-18: the layered plane with the ginkgo beside it, as the page describes",
+   "date": "2026-12-18"
+  },
+  {
+   "rule": "far",
+   "photo": "51f1e1b4-7a84-483c-9eb4-9d5c247dc2f2",
+   "why": "chi_003, 2.0 km off, looked at 2026-12-18: old bur oaks among the gravestones, as in the other photographs of the cemetery",
+   "date": "2026-12-18"
+  },
+  {
+   "rule": "far",
+   "photo": "fda250f8-3d69-4814-98fe-d2aa828e3ac9",
+   "why": "dnk_010, 1.4 km off, looked at 2026-12-18: multi-stemmed Scots pine as the page describes, stems splitting low",
+   "date": "2026-12-18"
+  },
+  {
+   "rule": "far",
+   "photo": "45f70545-acfd-4fa6-a770-134d272b4908",
+   "why": "ext_001, 4.8 km off, looked at 2026-12-18: the Shamona Creek oak over the creek, as in the other photographs",
+   "date": "2026-12-18"
+  },
+  {
+   "rule": "far",
+   "photo": "fd7d9144-7117-4787-95fa-41774c530290",
+   "why": "msn_001, 2.1 km off, looked at 2026-12-18: the single leader with flat tiers, same tree bare; no mismatch seen",
+   "date": "2026-12-18"
+  },
+  {
+   "rule": "far",
+   "photo": "d21fa973-8906-4f73-81f7-c7e4036c2fd2",
+   "why": "oly_004, 2.9 km off, looked at 2026-12-18: the spruce trunk from below; same build as the lead, no mismatch seen",
+   "date": "2026-12-18"
+  },
+  {
+   "rule": "far",
+   "photo": "62de8b34-5421-46c5-85c4-d9672a2f081c",
+   "why": "rom_011, 1.1 km off, looked at 2026-12-18: the deodar on the villa lawn the page describes",
+   "date": "2026-12-18"
+  },
+  {
+   "rule": "far",
+   "photo": "e7f5f503-48a4-457e-bd7d-1cedae177b2d",
+   "why": "rkm_001, 8.4 km off, looked at 2026-12-18: the Kvill Oak with its ring of stones and chain",
+   "date": "2026-12-18"
+  },
+  {
+   "rule": "far",
+   "photo": "d8b996ea-fdbf-4d4b-9db7-ceffd5957f1f",
+   "why": "wai_001, 6.8 km off, looked at 2026-12-18: Tane Mahuta from the platform, and its own sign",
+   "date": "2026-12-18"
+  },
+  {
+   "rule": "far",
+   "photo": "47a3d6a9-6da2-47dd-aea3-de69e5c34613",
+   "why": "wai_001, 6.8 km off, looked at 2026-12-18: Tane Mahuta from the platform, and its own sign",
    "date": "2026-12-18"
   }
  ]

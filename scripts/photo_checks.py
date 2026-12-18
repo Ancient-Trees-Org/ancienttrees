@@ -5,7 +5,7 @@
 went wrong?"): the page's gallery photograph carried plain bands above and
 below, a screenshot by our own rule, and its lead was the fig next door, the
 same shot that tree led with. Every step had a person or an agent who should
-have seen it; none of them was asked by a script. Two rules here, both blind
+have seen it; none of them was asked by a script. Three rules here, all blind
 to what a judge wrote:
 
   bars  plain bands along two opposite edges: a screenshot or a picture saved
@@ -13,13 +13,21 @@ to what a judge wrote:
         (BRIEF_READER_JUDGE.md "A screenshot waits for its maker's yes").
         Measured on the file as sent, BEFORE trim_black() cuts black ones off:
         that trim hid the evidence for a month.
+  far   the photograph's own place is over a kilometre from our pin. The judge
+        of a boab wrote "Its GPS is 80 km off, so no pin moved" and put it on
+        the Boab Prison Tree's page all the same: the distance was only ever a
+        question about the pin, never about the tree (Hidde, 2026-12-18, "why
+        not?"). A place can be wrong too (sent from home, a rough pin of ours),
+        so it waits for a look and is never thrown away. Further photographs
+        carry no place of their own, so this reads the main one only.
   twin  the same picture, or nearly, on two trees (or sent for two trees by
         one reader): one of the two pages is wrong. It waits until somebody
         looked at both.
 
-    python3 scripts/photo_checks.py --live              both rules over everything live (exit 1 on a hit)
+    python3 scripts/photo_checks.py --live              every rule over everything live (exit 1 on a hit)
     python3 scripts/photo_checks.py --file <image>...   the bands on these files
     python3 scripts/photo_checks.py --allow bars <photo or sighting id> "<their yes, or what the bands are>"
+    python3 scripts/photo_checks.py --allow far <sighting id> "<what in the picture shows it is this tree>"
     python3 scripts/photo_checks.py --allow twin <photo or sighting id> "<why both pages may show it>"
 
 A NEW RULE FOR PHOTOGRAPHS IS RUN ONCE OVER WHAT IS LIVE ALREADY. The
@@ -48,6 +56,9 @@ CACHE = os.path.join(ROOT, "out", "tmp", "photo-fingerprints.json")
 TWIN = 40          # of 256 bits
 FLAT = 2.2         # a row whose colours vary less than this is a band
 BAR = 0.015        # the share of the side a band must cover, on both edges
+
+
+FAR_M = 1000       # metres between the photograph's place and our pin
 
 
 class NeedsALook(ValueError):
@@ -120,8 +131,8 @@ def allowed(rule, *names):
 def allow(rule, name, why):
     import datetime
     doc = ledger()
-    if rule not in ("bars", "twin") or len(why.strip()) < 12:
-        sys.exit("photo_checks: --allow bars|twin <photo or sighting id> \"why, in a sentence\"")
+    if rule not in ("bars", "twin", "far") or len(why.strip()) < 12:
+        sys.exit("photo_checks: --allow bars|twin|far <photo or sighting id> \"why, in a sentence\"")
     key = os.path.splitext(os.path.basename(name))[0]
     doc.setdefault("allowed", []).append(
         {"rule": rule, "photo": key, "why": why.strip(), "date": datetime.date.today().isoformat()})
@@ -267,8 +278,50 @@ def _twin_words(where, f):
             "photo_checks.py --allow twin <sighting id> \"why\"")
 
 
-def problem(src, city, tree_id, sid="", user=None, names=(), rows=None):
+def metres(a_lat, a_lon, b_lat, b_lon):
+    import math
+    return math.hypot(a_lat - b_lat, (a_lon - b_lon) * math.cos(math.radians(a_lat))) * 111320
+
+
+def far_problem(city, tree_id, fix, sid=""):
+    """Why a photograph taken at `fix` (lat, lon) may not go on this tree, or None."""
+    if not fix or None in fix or allowed("far", sid):
+        return None
+    t = next((t for t in _json("data", "cities", f"{city}.json").get("trees", []) if t.get("id") == tree_id), {})
+    loc = t.get("location") or {}
+    if loc.get("latitude") is None or loc.get("longitude") is None:
+        return None
+    d = metres(loc["latitude"], loc["longitude"], *fix)
+    return None if d <= FAR_M else _far_words(d)
+
+
+def _far_words(d):
+    return (f"it was taken {d / 1000:.1f} km from our pin. Look whether this is our tree at all: another tree is "
+            "a tree of its own (other_tree); our tree with a wrong place in the file or a wrong pin: "
+            "photo_checks.py --allow far <sighting id> \"what in the picture shows it\"")
+
+
+def far_live():
+    """[(city, tree id, n, sighting id, metres)] of live photographs taken far from their pin."""
+    done, out = _json("data", "sightings-processed.json").get("done", {}), []
+    for path in sorted(glob.glob(os.path.join(ROOT, "data", "cities", "*.json"))):
+        with open(path, encoding="utf-8") as fh:
+            trees = json.load(fh).get("trees", [])
+        for t in trees:
+            loc = t.get("location") or {}
+            for n, b in enumerate([t.get("photo") or {}] + list(t.get("photos") or [])):
+                d = done.get((b or {}).get("sighting_id") or "") or {}
+                if d.get("lat") is None or d.get("lon") is None or loc.get("latitude") is None or not b.get("url"):
+                    continue
+                m = metres(loc["latitude"], loc["longitude"], d["lat"], d["lon"])
+                if m > FAR_M and not allowed("far", b["sighting_id"]):
+                    out.append((os.path.basename(path)[:-5], t["id"], n, b["sighting_id"], m))
+    return out
+
+
+def problem(src, city, tree_id, sid="", user=None, names=(), rows=None, fix=None):
     return (bar_problem(src, sid, *names)
+            or far_problem(city, tree_id, fix, sid)
             or twin_problem(src, city, tree_id, sid, user, names, rows))
 
 
@@ -292,6 +345,8 @@ def live_problems(rows=None):
             out.append(f"{a['city']}/{a['id']}: photograph {a['n']} is the same picture as {b['city']}/{b['id']} "
                        f"photograph {b['n']} ({os.path.basename(a['file'])}, {os.path.basename(b['file'])}). One "
                        "page shows the wrong tree: look, and take it off that one")
+    for city, tid, n, sid, m in far_live():
+        out.append(f"{city}/{tid}: photograph {n} ({sid[:8]}): {_far_words(m)}")
     for name, r in ledger().get("rules", {}).items():
         if not r.get("swept"):
             out.append(f"data/photo-checks.json: the photo rule '{name}' was never run over the photographs that "

@@ -1310,7 +1310,8 @@ def live_first(queue, today, really):
         # have done with a photograph of Tane Mahuta (2026-11-15 to 12-18).
         shown = photo_checks.measured(photo_checks.live()) if shown is None else shown
         wait = photo_checks.problem(src, e["city_slug"], e["tree_id"], e["sighting_id"],
-                                    e.get("user_id"), rows=shown)
+                                    e.get("user_id"), rows=shown,
+                                    fix=(e.get("latitude"), e.get("longitude")))
         if wait:
             print(f"  WAITS   {e['tree_id']} {e['tree_name'][:40]}: {wait}")
             continue
@@ -1588,7 +1589,8 @@ def main():
         if not os.path.exists(src):
             print(f"  {sid}: file missing at {entry['file']}, run sightings_inbox.py again")
             continue
-        wait = photo_checks.problem(src, entry["city_slug"], entry["tree_id"], sid, entry.get("user_id"))
+        wait = photo_checks.problem(src, entry["city_slug"], entry["tree_id"], sid, entry.get("user_id"),
+                                    fix=(entry.get("latitude"), entry.get("longitude")))
         if wait:
             print(f"  REFUSED {entry['tree_id']} {entry['tree_name'][:40]}: {wait}. Left in the queue.")
             continue

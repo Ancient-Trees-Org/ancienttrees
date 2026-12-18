@@ -1242,12 +1242,13 @@ def check_photographs_are_compared_by_a_script_too():
     """Plain bands wait for their maker's yes, one picture never stands on two
     trees, and a further photograph or a new lead is compared with the page
     first, on every route: scripts/test_photo_checks.py and
-    scripts/test_reader_extras.py (no network). Hidde, 2026-12-18, the
+    scripts/test_reader_extras.py; what neither judge can settle reaches Hidde's
+    digest: scripts/test_ask_hidde.py (no network). Hidde, 2026-12-18, the
     Elephant-Trunk Fig of Tilaran ("Yes, do it all"). Removing this needs Hidde."""
     import subprocess
     root = Path(__file__).resolve().parent.parent
     out = []
-    for name in ("test_photo_checks.py", "test_reader_extras.py"):
+    for name in ("test_photo_checks.py", "test_reader_extras.py", "test_ask_hidde.py"):
         r = subprocess.run([sys.executable, str(root / "scripts" / name)],
                            capture_output=True, text=True, cwd=root, timeout=120)
         if r.returncode:
