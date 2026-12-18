@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 night run (fourth retry): nothing to write
+
+No product change. Rung 1 empty (reader backlog clean). Rung 2: the scheduled iOS run (50155828453) failed because its floor job (iPhone SE, iOS 18.6) ran the full 2-hour step limit and was killed with exit 1, with no failing test line in the log; the push run 50190816301 (floor skipped, test still running) is the proof for the sign-in fix, and nothing can be run on this Linux runner. The one open app bug is the Android dead tap, kept open until build 16. No claims, one READY lead (Horn-Lehe camellia, no photograph yet), own research paused. 0 trees.
+
 ## 2026-12-18 night run (third retry): nothing to write
 
 No product change. No claims stood; the one READY lead is still the Horn-Lehe camellia tip #2670 (no photograph in the database, the reader judge's). Own research is paused, so no verify pass. The iOS push run carrying the sign-in fix was still running; the Android dead-tap and Perth count bugs have no reproduction. Did not touch the 18 unvendored photographs (daily photos.yml) or the three stale branches.
