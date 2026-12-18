@@ -4,6 +4,7 @@ The bug (2026-12-01): SENT lines start with two spaces, so nothing ever
 counted as sent, and an address in its week's rest did not count as waiting,
 so a batch with only rest-week addresses left was closed as sent_complete.
 """
+import json
 import os
 import sys
 
@@ -60,6 +61,37 @@ def test_no_first_press_mail_before_5_january():
     # a reply to a journalist and every other group still go
     assert not press_is_quiet({"batch": "reply-sam", "mails": [{"group": "press", "in_reply_to": "x"}]}, "2026-12-20")
     assert not press_is_quiet({"batch": "ambassador-android", "mails": [{"group": "ambassador"}]}, "2026-12-20")
+
+
+def test_only_the_named_list_passes_the_press_pause_and_on_its_day():
+    """71 Japanese mails were promised and refused, 2026-12-18."""
+    import datetime
+    from outreach_continue import verdicts
+    base = {"status": "approved_by_hidde", "approved_word": "ja", "tz": "Asia/Tokyo",
+            "mails": [{"group": "press"}]}
+    jp = dict(base, batch="press-jp", press_quiet_ok="Ja, dinsdag", send_from="2026-12-22")
+    nl = dict(base, batch="press-nl")
+
+    def why(batch, moment):
+        return verdicts([batch], datetime.datetime.fromisoformat(moment))[0][2]
+    assert why(jp, "2026-12-21T16:00+09:00")        # Monday: not yet
+    assert why(jp, "2026-12-22T07:30+09:00")        # too early in the day
+    assert why(jp, "2026-12-22T09:30+09:00") == []  # goes
+    assert why(jp, "2026-12-22T01:30+01:00") == []  # the same day read from here
+    assert "press mail" in why(nl, "2026-12-22T09:30+09:00")[0]
+    assert why(dict(jp, press_quiet_ok=" "), "2026-12-22T09:30+09:00")
+
+
+def test_the_dry_run_names_a_gate_that_would_refuse():
+    import subprocess
+    import tempfile
+    with tempfile.NamedTemporaryFile("w", suffix=".json") as f:
+        json.dump({"batch": "press-x", "status": "on_hold", "mails": []}, f)
+        f.flush()
+        out = subprocess.run([sys.executable, os.path.join(os.path.dirname(
+            os.path.abspath(__file__)), "outreach_send.py"), f.name],
+            capture_output=True, text=True).stdout
+    assert "WOULD NOT GO NOW" in out, out
 
 
 if __name__ == "__main__":

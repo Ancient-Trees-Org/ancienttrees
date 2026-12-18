@@ -8,6 +8,10 @@ Hidde liked a photo on the website and every photo that person had sent of the t
 
 For Hidde: paste supabase/heart-per-photo.sql. Until then a heart on a second or later picture counts on the page, but its photographer does not see it in Activity and it does not count for Trending.
 
+## 2026-12-18 the Japanese press mails did not go out, and what stops that happening again
+
+The session told Hidde 71 approved mails would go overnight; the Christmas press pause refused all of them. He moved them to Tuesday 22 December ("Ja, dinsdag"): an exception on those six lists only, every other press list waits until 5 January. The dry run now names every rule that would hold a list back, and `outreach_continue.py --at <moment>` says what a round at that moment would send.
+
 ## 2026-12-18 digest: old press no longer reads as news
 
 Hidde, on a VDnews article of 6 December shown under "In the news" on the 18th: "not that new right". An article published more than three days before we found it now goes on its own line, "Found late", with its publication date. Each article also stands in one digest only; the Cottesloe alert had stood in two (12-11 and 12-12). In scripts/press_watch.py, with tests in its selftest. Today's digest page picks it up when rebuilt.

@@ -43,6 +43,9 @@
     "heart-every-post.sql": {
       "exempt": "stores nothing; my_photo_activity again, now also reading the caller's own feed posts (feed.user_id, already mapped) so a heart on a form or mail post reaches its sender"
     },
+    "heart-per-photo.sql": {
+      "exempt": "stores nothing; my_photo_activity and trending_trees again, now reading a heart on the second or later photograph of one sending (photo_likes, already mapped) back to that sending"
+    },
     "follow-activity.sql": {
       "exempt": "stores nothing; a read-only function that shows you your own hearts and who follows you, from tables already mapped (profiles.sql, photo-hearts-who.sql)"
     },

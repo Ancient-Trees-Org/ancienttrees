@@ -91,7 +91,43 @@ def office_hours(now=None, tz="Europe/Amsterdam"):
     return OFFICE_START <= now.hour < OFFICE_END
 
 
+def verdicts(batches, now):
+    """[(name, mails, reasons)] for the approved batches at a given moment."""
+    from outreach_send import why_held
+    out = []
+    for batch in batches:
+        if batch.get("status") != "approved_by_hidde":
+            continue
+        tz = batch.get("tz") or "Europe/Amsterdam"
+        why = why_held(batch, now)
+        if not office_hours(now, tz):
+            why.append(f"outside daytime (08:00-17:00 {tz})")
+        if not batch.get("approved_word") and not started(batch.get("batch", "")):
+            why.append("never started and no approved_word")
+        out.append((batch.get("batch"), len(batch.get("mails") or []), why))
+    return out
+
+
+def at(moment):
+    """`--at 2026-12-22T09:30+09:00`: what a round at that moment would send.
+
+    Run it before telling Hidde when a list goes out."""
+    import datetime
+    now = datetime.datetime.fromisoformat(moment)
+    if now.tzinfo is None:
+        print("--at needs a zone, e.g. 2026-12-22T09:30+09:00")
+        return 1
+    batches = [json.load(open(p)) for p in
+               sorted(glob.glob(os.path.join(ROOT, "drafts", "batches", "*.json")))]
+    for name, n, why in verdicts(batches, now):
+        print(f"{'GOES ' if not why else 'WAITS'} {name} ({n} mails)"
+              + (": " + "; ".join(why) if why else ""))
+    return 0
+
+
 def main():
+    if "--at" in sys.argv:
+        return at(sys.argv[sys.argv.index("--at") + 1])
     really = "--send" in sys.argv
     touched = 0
     for path in sorted(glob.glob(os.path.join(ROOT, "drafts", "batches", "*.json"))):
