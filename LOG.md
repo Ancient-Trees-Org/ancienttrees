@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 reader judge: the Ruth Witness Tree reports still without detail
+
+- Nothing changed on the site. The two "something else" reports on the Ruth Witness Tree (franklin-tennessee/fwo_005, 16:13 and 16:20 UTC) still had no detail, coordinate or words at 16:32. A closed report drops off `tree_reports.py --open`, so a detail that arrives after closing would go unjudged. They stay open one more run and are closed `holds` once they are an hour old with nothing in them. reader_backlog makes them late after 24 hours anyway.
+- No copyright notices, sightings, leads, note checks, reader edits, tips or feedback were waiting. `reader_backlog.py --unjudged` read 0 at the start and the end.
+
 ## 2026-12-18 reader judge: two fresh reports on the Ruth Witness Tree left open
 
 - Nothing changed on the site. Two app reports on the Ruth Witness Tree (franklin-tennessee/fwo_005, live since today) came in at 16:13 and 16:20 UTC with the chip "something else" and no detail, coordinate or words yet. The run read them at 16:23. The app's follow-up detail may still arrive, so both stay open for the next run instead of being closed `holds` with nothing to act on. If no detail comes, the next run closes them `holds`.
