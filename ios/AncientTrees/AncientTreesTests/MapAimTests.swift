@@ -22,10 +22,23 @@ struct TheMapAimsAtTheRealPlace {
     /// The state a cold launch starts in.
     private func aim(userMoved: Bool = false, aimed: Bool = true, selecting: Bool = false,
                      coverage: CGFloat = 168, aimedCoverage: CGFloat = 168,
-                     hasFix: Bool = false, aimedWithFix: Bool = false) -> Bool {
+                     hasFix: Bool = false, aimedWithFix: Bool = false,
+                     hasTrees: Bool = false, aimedWithTrees: Bool = false) -> Bool {
         TreeMap.shouldAim(userMoved: userMoved, aimed: aimed, selecting: selecting,
                           coverage: coverage, aimedCoverage: aimedCoverage,
-                          hasFix: hasFix, aimedWithFix: aimedWithFix)
+                          hasFix: hasFix, aimedWithFix: aimedWithFix,
+                          hasTrees: hasTrees, aimedWithTrees: aimedWithTrees)
+    }
+
+    /// My trees opened before the account had answered: the list filled and the
+    /// map stayed on the streets around the phone (Hidde, 2026-12-17). Once, and
+    /// never against a finger or an open tree.
+    @Test func aimsAtYourTreesWhenTheyArriveAfterTheFirstShot() {
+        #expect(aim(hasTrees: true))
+        #expect(!aim(hasTrees: true, aimedWithTrees: true))
+        #expect(!aim(hasTrees: false, aimedWithTrees: true))
+        #expect(!aim(userMoved: true, hasTrees: true))
+        #expect(!aim(selecting: true, hasTrees: true))
     }
 
     @Test func aimsWhenItNeverHas() {

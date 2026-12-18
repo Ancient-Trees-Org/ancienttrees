@@ -612,13 +612,20 @@ struct TreeMap: UIViewRepresentable {
     /// real one. See MapAimTests.
     static func shouldAim(userMoved: Bool, aimed: Bool, selecting: Bool,
                           coverage: CGFloat, aimedCoverage: CGFloat,
-                          hasFix: Bool, aimedWithFix: Bool) -> Bool {
+                          hasFix: Bool, aimedWithFix: Bool,
+                          hasTrees: Bool = false, aimedWithTrees: Bool = false) -> Bool {
         if userMoved { return false }
         if !aimed { return true }
         // The camera belongs to the pager while a tree is open, and yanking it
         // away from the pin somebody just tapped is worse than opening wrong.
         if selecting { return false }
         if hasFix && !aimedWithFix { return true }
+        // YOUR TREES CAME IN AFTER THE FIRST SHOT (Hidde's screenshot,
+        // 2026-12-17: one collected tree in the list, and a map of the streets
+        // 1.5 km away without its pin). My trees aims at where you are while
+        // the account is still loading; once, when the trees land, it aims at
+        // them, as Android's frame does (MyTrees.kt).
+        if hasTrees && !aimedWithTrees { return true }
         return abs(coverage - aimedCoverage) > 1 && aimedCoverage <= 0
     }
 
@@ -1038,6 +1045,8 @@ struct TreeMap: UIViewRepresentable {
         /// Whether the shot on screen was taken at a real fix or at a fallback.
         /// See TreeMap.focusIsFix and shouldAim().
         var aimedWithFix = false
+        /// Whether a map that frames its trees had any when it last aimed.
+        var aimedWithTrees = false
         /// The fitBox the camera last aimed at. The feed that carries it can
         /// land after a page opens, so a box that ARRIVES re-aims once.
         var aimedFitBox: [Double]? = nil
@@ -1162,15 +1171,18 @@ struct TreeMap: UIViewRepresentable {
             let boxArrived = !userMoved && parent.fitsTrees
                 && (box != aimedFitBox || map.bounds.size != aimedSize)
                 && map.bounds.width > 1 && map.bounds.height > 1
+            let hasTrees = parent.fitsTrees && !(parent.trees.isEmpty && parent.mine.isEmpty)
             guard boxArrived || TreeMap.shouldAim(userMoved: userMoved, aimed: aimed,
                                     selecting: parent.selected != nil,
                                     coverage: coverage, aimedCoverage: aimedCoverage,
-                                    hasFix: parent.focusIsFix, aimedWithFix: aimedWithFix)
+                                    hasFix: parent.focusIsFix, aimedWithFix: aimedWithFix,
+                                    hasTrees: hasTrees, aimedWithTrees: aimedWithTrees)
             else { return }
             aimedFitBox = box
             aimedSize = map.bounds.size
             aimedCoverage = coverage
             aimedWithFix = parent.focusIsFix
+            aimedWithTrees = hasTrees
 
             // The set, when the caller asked for the set. Padding on three
             // sides for air, and the sheet's own coverage under it so nothing

@@ -2235,6 +2235,17 @@
    "found_by": "hidde",
    "test": "MailHeartWalk and WebLinkTests.testTheWeeklyMailsHeartNamesItsPhotograph (iPhone), WebLinkTest.theWeeklyMailsHeartNamesItsPhotograph (Android)",
    "fixed_in": "f1b45a8a4"
+  },
+  {
+   "id": "ESC-2026-12-18-my-trees-map-stayed-on-where-you-are-whe",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "ios/AncientTrees/AncientTrees/Screens/TreeMap.swift:613",
+   "summary": "My trees' map stayed on where you are when your trees loaded after it, so a collected tree had no pin in view",
+   "first_seen": "2026-12-18",
+   "status": "open",
+   "found_by": "hidde",
+   "test": "AncientTreesTests/TheMapAimsAtTheRealPlace/aimsAtYourTreesWhenTheyArriveAfterTheFirstShot"
   }
  ]
 }

@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 iPhone: My trees' map goes to your trees
+
+Hidde's screenshot of a one-tree collection showed the tree in the list and a map without its pin. The map took its one opening shot at the phone's location while the account was still loading, and never moved when the trees arrived. It now aims once more, at the trees, when they land; never after somebody moved the map or opened a tree. Reproduced and fixed on the iPhone simulator with trees that arrive eight seconds late (`-collected-after=8`). Android already did this by its code (MyTrees.kt `frame`); it was not run again. In the next iPhone build, nothing uploaded.
+
 ## 2026-12-18 digest: old press no longer reads as news
 
 Hidde, on a VDnews article of 6 December shown under "In the news" on the 18th: "not that new right". An article published more than three days before we found it now goes on its own line, "Found late", with its publication date. Each article also stands in one digest only; the Cottesloe alert had stood in two (12-11 and 12-12). In scripts/press_watch.py, with tests in its selftest. Today's digest page picks it up when rebuilt.
