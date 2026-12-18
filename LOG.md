@@ -2,6 +2,12 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 session: the press machine has work every night until 5 January
+
+- Hidde asked for a very big press list by 5 January. The night task ran but found nothing ready on two nights: every country waited out its 14 days. Until 5 January a country comes back after 3 days, places with 10 tree pages join, and names come before desks (BRIEF_PRESS.md, `SPRINT_UNTIL`).
+- LinkedIn: profiles are now read from a journalist's own author page first; the web search alone found almost none.
+- Nothing is sent; every list waits for his yes.
+
 ## 2026-12-18 session: the place name on the iPhone's map is no longer a button to VoiceOver
 
 The iPhone's layout check was red on main since the searched place's name went on the map ("Aarhus"). Nothing looked wrong: the map software offers every label as a button, so VoiceOver read "Aarhus, button" and the check found a button that is too small. The name looks the same and is now only words (LaidOutMapView in TreeMap.swift, with a test). Website and Android never had it as a button. Goes with the next iPhone build.
