@@ -21425,6 +21425,37 @@
    "judged": "2026-12-18",
    "hold": "not_public",
    "not_public_evidence": "the reader's own words: it stands in a field on a private farm and is reached only by arrangement"
+  },
+  {
+   "sighting_id": "6ad89bd4-e49b-4a14-8046-5d9239a08083",
+   "user_id": "p_264eb67579e22a44975f68fa",
+   "mine": false,
+   "name": "Ruth Witness Tree",
+   "unsure_among": null,
+   "species": "Chinkapin Oak",
+   "age": "340 years",
+   "girth_cm": 576,
+   "girth_hugs": null,
+   "note": "This tree is located in a small park in the High Park Hill subdivision near Arlington, TN. In 2022 the tree was saved from developers by local activists led by Ruth Osburn, for whom the tree is named. ",
+   "latitude": 35.8696671335103,
+   "longitude": -86.7021826354118,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_264eb67579e22a44975f68fa/6AD89BD4-E49B-4A14-8046-5D9239A08083.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-18"
   }
  ]
 }

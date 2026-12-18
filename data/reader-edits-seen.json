@@ -4082,6 +4082,23 @@
     "species": "Crack Willow"
    }
   },
+  "9a88b1d3-724d-43f0-8df0-5873cf98d6c7": {
+   "seen_at": "2026-12-18T12:06:14",
+   "tree": "beziers/bez_001",
+   "values": {
+    "age": "2000",
+    "girth_cm": null,
+    "lat": 43.342538,
+    "lng": 3.213332,
+    "months": [
+     12,
+     12
+    ],
+    "name": "Olive",
+    "note": null,
+    "species": "Olive"
+   }
+  },
   "9b10ae23-bba4-4af8-a9ae-95b93aba9209": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "lisbon/lis_037",
@@ -7290,6 +7307,22 @@
     ],
     "name": "The Old Oak of the Basins",
     "note": "bdc0025cade3cd7d",
+    "species": "Oak (Quercus sp.)"
+   }
+  },
+  "f0f0f0f0-0000-4000-8000-000000002729": {
+   "seen_at": "2026-12-18T12:06:14",
+   "tree": "ellesmere/ell_001",
+   "values": {
+    "age": "about 350 years, by a reader's estimate",
+    "girth_cm": 470,
+    "lat": 52.905721,
+    "lng": -2.900584,
+    "months": [
+     12
+    ],
+    "name": "The Winnie the Pooh Oak",
+    "note": "a5a734afbf5b30f8",
     "species": "Oak (Quercus sp.)"
    }
   },
