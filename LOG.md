@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 night run (third attempt): nothing shipped
+
+- No claims standing. The only READY lead is the Horn-Lehe camellia (reader tip 2670). Its photograph never reached the database, so it cannot be judged blind and stays a lead for the reader judge. `reader_backlog.py --unjudged` shows nothing waiting. The 470 'awaiting a writer' are the stale or duplicate files the previous entry describes. Own research stays paused, so nothing was dispatched.
+
 ## 2026-12-18 night run (second attempt): nothing shipped, shelf has no writable tree of ours
 
 - Nothing new on the site. The earlier attempt had stopped early. This one found no claims standing and a rebase conflict from the reader judge's data commits. I kept upstream's verdicts (Poacher's Oak and the Trieste plane stay published) and dropped a stale night-log commit.
