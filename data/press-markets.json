@@ -81,12 +81,18 @@
    "name": "Germany",
    "kind": "country",
    "population_m": 84,
-   "last_sourced": "2026-12-09",
+   "last_sourced": "2026-12-19",
    "tree_pages": 395,
    "phones_30d": 140,
    "web_30d": 24,
    "press_mails": 40,
-   "press_replies": 0
+   "press_replies": 0,
+   "history": [
+    {
+     "date": "2026-12-19",
+     "batch": "press-de-2026-12-19"
+    }
+   ]
   },
   {
    "id": "NL",
