@@ -1345,7 +1345,8 @@
           "contributor_user_id": "p_1ca91d2bab15f40502a64368",
           "sighting_id": "8bb90abb-6768-4f14-822b-a89d797061d6",
           "note": "Photographed by a reader and sent through the app (date unknown); a viewing pass approved it on 2026-10-02: The city's plaque on the trunk: planted 1894, 18 m tall and 3.60 m round in 2011. Sent through the app by the same reader as the lead photograph, minutes apart, at the tree's own coordinates. Added beside the lead on Hidde's ruling of 2026-10-02 (\"add all tree photos to the page\"). Species seen: Horse chestnut (Aesculus hippocastanum). Fits the description: hollow fluted trunk, planted 1894, 3.6 m girth, as the plaque and the entry both say.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-          "taken_month": 10
+          "taken_month": 10,
+          "sign_subject": true
         },
         {
           "url": "https://ancienttrees.app/photos/par_031-the-horse-chestnut-of-square-rene-le-gall-ca7d8605.jpg",
@@ -1358,7 +1359,8 @@
           "contributor_user_id": "p_1ca91d2bab15f40502a64368",
           "sighting_id": "ca7d8605-6a37-47ca-9b68-b7a6c1415446",
           "note": "Photographed by a reader and sent through the app (date unknown); a viewing pass approved it on 2026-10-02: The Paris Nature board at the foot of the tree, with the square's own photographs of it. Sent through the app by the same reader as the lead photograph, minutes apart, at the tree's own coordinates. Added beside the lead on Hidde's ruling of 2026-10-02 (\"add all tree photos to the page\"). Species seen: Horse chestnut (Aesculus hippocastanum). Fits the description: hollow fluted trunk, planted 1894, 3.6 m girth, as the plaque and the entry both say.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-          "taken_month": 10
+          "taken_month": 10,
+          "sign_subject": true
         },
         {
           "url": "https://ancienttrees.app/photos/par_031-the-horse-chestnut-of-square-rene-le-gall-689af5c2.jpg",
@@ -2188,7 +2190,8 @@
           "source": "contributor",
           "contributor_user_id": "p_dd9b3b99b728a2210b311565",
           "sighting_id": "1f609344-7ba8-4516-8e22-e37497a37d02",
-          "note": "Photographed by a reader and sent through the app (2026-12-17); a viewing pass approved it on 2026-12-17: The Jardin botanique de Paris panel 'L'arbre aux 40 écus' at this ginkgo (GPS 2 m from our pin): Ginkgo biloba, 22 m, planted 1895, a male tree. The tree's own sign, so it goes in the gallery behind the trunk photograph. Species seen: a sign, not the tree: the panel names Ginkgo biloba. Fits the description: the panel gives planted 1895, as our page says, and a height of 22 m against the city register's 24 m. Beside the photographs on the page: a sign close-up with no trunk in frame; its GPS is 2 m from the trunk photograph's and it names the species and the 1895 planting our page carries.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "note": "Photographed by a reader and sent through the app (2026-12-17); a viewing pass approved it on 2026-12-17: The Jardin botanique de Paris panel 'L'arbre aux 40 écus' at this ginkgo (GPS 2 m from our pin): Ginkgo biloba, 22 m, planted 1895, a male tree. The tree's own sign, so it goes in the gallery behind the trunk photograph. Species seen: a sign, not the tree: the panel names Ginkgo biloba. Fits the description: the panel gives planted 1895, as our page says, and a height of 22 m against the city register's 24 m. Beside the photographs on the page: a sign close-up with no trunk in frame; its GPS is 2 m from the trunk photograph's and it names the species and the 1895 planting our page carries.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "sign_subject": true
         }
       ],
       "verify_notes": " 2026-12-17 reader judge: a reader photographed the Jardin botanique de Paris panel at its foot (sighting 1f609344): 'L'arbre aux 40 écus ... Ginkgo biloba ... Ce ginkgo mesure 22 m et a été planté en 1895 : c'est un jeune homme en somme, puisqu'il existe des arbres mâles - comme lui - et des arbres femelles. Au Japon, le plus âgé des ginkgos connus aurait plus de 1 200 ans !' Height 22 m on the panel against 24 m in the city register; both given in the story, height_m left at the register's."
@@ -2574,7 +2577,8 @@
           "contributor_user_id": "p_593cc4c238824ef5cf0bb96c",
           "sighting_id": "de3c707e-c309-45fb-974a-1f67bd74b651",
           "note": "Photographed by a reader and sent through the app (2026-12-03); a viewing pass approved it on 2026-12-03: The Paris Nature plaque at its foot naming it Noyer du Caucase, Pterocarya fraxinifolia, classed remarkable; the trunk base behind it. Belongs in the gallery, not the lead. Species seen: plaque names Pterocarya fraxinifolia; furrowed grey wingnut bark and roots behind it. Fits the description: the city's remarkable-tree plaque at the foot of this trunk.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-          "taken_month_basis": "the photograph's own date"
+          "taken_month_basis": "the photograph's own date",
+          "sign_subject": true
         }
       ],
       "verify_notes": "2026-12-03 reader judge: a reader's photographs show the tree standing (whole tree in late-autumn leaf fall) and the plaque at its foot. Plaque at its foot: 'PARIS NATURE. Noyer du Caucase. Pterocarya fraxinifolia (Poir.) Spach. Cet arbre est classé remarquable pour son ampleur et son empreinte dans le paysage. Le noyer du Caucase est un arbre à feuilles caduques de la famille des Juglandacées ...' (the rest is cut off in the frame). Pin report 1000183 (hand-moved, 2 m): pin moved to the reader's spot, stays approximate.",
@@ -2692,7 +2696,8 @@
           "source": "contributor",
           "contributor_user_id": "p_cdc28055a82c5ea92ef49afc",
           "sighting_id": "bf32ba20-2f33-4321-808f-9456ead136e1",
-          "note": "Photographed by a reader and sent through the app (2026-11-02); a viewing pass approved it on 2026-11-23: The garden's own label on the trunk: Arbre historique, Quercus macrocarpa, planted 1811. A sign belongs in the strip. Species seen: label reads Quercus macrocarpa; deeply ridged oak bark. Fits the description: the bur oak's trunk with the Jardin des Plantes historic tree label.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "note": "Photographed by a reader and sent through the app (2026-11-02); a viewing pass approved it on 2026-11-23: The garden's own label on the trunk: Arbre historique, Quercus macrocarpa, planted 1811. A sign belongs in the strip. Species seen: label reads Quercus macrocarpa; deeply ridged oak bark. Fits the description: the bur oak's trunk with the Jardin des Plantes historic tree label.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "sign_subject": true
         }
       ],
       "age_min": 215,
@@ -2763,7 +2768,8 @@
           "source": "contributor",
           "contributor_user_id": "p_cdc28055a82c5ea92ef49afc",
           "sighting_id": "f06ad221-ad18-496b-b15a-50f61b06504c",
-          "note": "Photographed by a reader and sent through the app (2026-11-02); a viewing pass approved it on 2026-11-23: The tree's own MNHN label at its foot (Platane commun, Platanus x hispanica, planted under Buffon in 1785), beside an ivy-covered plane trunk and bared roots; belongs behind the lead in the gallery. Species seen: label names Platanus x hispanica; ivy on a plane trunk, plane leaves on the ground. Fits the description: ivy on the lower trunk, roots bared on a slope, matching the recognition line and the reader's own tree.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "note": "Photographed by a reader and sent through the app (2026-11-02); a viewing pass approved it on 2026-11-23: The tree's own MNHN label at its foot (Platane commun, Platanus x hispanica, planted under Buffon in 1785), beside an ivy-covered plane trunk and bared roots; belongs behind the lead in the gallery. Species seen: label names Platanus x hispanica; ivy on a plane trunk, plane leaves on the ground. Fits the description: ivy on the lower trunk, roots bared on a slope, matching the recognition line and the reader's own tree.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "sign_subject": true
         }
       ],
       "official_register": {
@@ -3073,7 +3079,8 @@
           "source": "contributor",
           "contributor_user_id": "p_dd9b3b99b728a2210b311565",
           "sighting_id": "1d8cfdf4-7851-40cb-8acf-3c0a7f5da940",
-          "note": "Photographed by a reader and sent through the app (2026-12-17); a viewing pass approved it on 2026-12-18: A close-up of the City of Paris 'Pistachier terebinthe' sign at the tree's foot, the same sign our lead shows beside the trunk; daylight, sharp, readable. Its facts (remarkable for rarity and size, female, 10 m, 170 cm) are already on the page. A sign close-up never leads, so it goes in the gallery. Species seen: the sign names Pistacia terebinthus; no tree in frame. Fits the description: the Paris Nature sign for the terebinth in the Jardin des Serres d'Auteuil, glasshouse behind. Beside the photographs on the page: The new photograph shows only the sign on its post over leaf litter, with the glasshouse frame behind; our lead shows the same design of sign at the foot of the leaning trunk beside the glasshouse. No trunk, habit or height is in the new frame, so the trunk cannot be matched; a blind look agreed it cannot tell... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "note": "Photographed by a reader and sent through the app (2026-12-17); a viewing pass approved it on 2026-12-18: A close-up of the City of Paris 'Pistachier terebinthe' sign at the tree's foot, the same sign our lead shows beside the trunk; daylight, sharp, readable. Its facts (remarkable for rarity and size, female, 10 m, 170 cm) are already on the page. A sign close-up never leads, so it goes in the gallery. Species seen: the sign names Pistacia terebinthus; no tree in frame. Fits the description: the Paris Nature sign for the terebinth in the Jardin des Serres d'Auteuil, glasshouse behind. Beside the photographs on the page: The new photograph shows only the sign on its post over leaf litter, with the glasshouse frame behind; our lead shows the same design of sign at the foot of the leaning trunk beside the glasshouse. No trunk, habit or height is in the new frame, so the trunk cannot be matched; a blind look agreed it cannot tell... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "sign_subject": true
         }
       ]
     }

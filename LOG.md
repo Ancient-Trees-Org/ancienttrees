@@ -2,6 +2,17 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 session: no more signs as cards in the Feed
+
+Hidde saw the board of the Auteuil terebinth as its own card in the Feed and asked for the best photograph of the tree instead, as on the tree's page. The Feed now shows, of the photographs somebody sent together, the one that leads the tree's page, and never a sign. A send with only a sign gets no card, because the alternative was another person's photograph under this person's name; the sign stays in the tree's gallery. 18 sign photographs already on the site were looked at and marked (`sign_subject`). About 30 older cards switch to the better photograph that already leads their page. Web and both apps read the same feed, so no app build is needed. The judge can no longer approve a photograph whose words name a sign without saying whether the sign is the subject. A share nobody has judged yet can still show a sign until the judge gets to it.
+
+## 2026-12-18 reader judge: the Ruth Witness Tree live near Franklin, Tennessee
+
+- **Ruth Witness Tree** (`franklin-tennessee/fwo_005`). It came through the app from the reader who sent Franklin's other four trees. It is a chinkapin oak that Ruth Osburn saved from a housing development in 2022. Their note said "Arlington, TN", but the Tennessee Urban Forestry Council's page and a news report both put it in the Highland Park subdivision of Arrington, Williamson County, about 15 km east of Franklin. The council gives about 340 years and 227 inches round, which fits the reader's 576 cm. Those figures are on the page as the council's. Their photograph leads (December, bare crown). The pin was placed by hand, so it stays approximate. The park belongs to the homeowners' association, and the access line says we do not know whether it is open to everyone. Franklin's intro, meta and question text now name five trees.
+- **Note check, Ipsley Alders Marsh Oak** (`redditch/rdd_001`): the note says it is the oldest tree in the reserve. The story now gives that claim as a visitor's.
+
+There were no reports, reader edits or copyright notices, and no photographs of our trees waiting. `reader_backlog.py --unjudged` was empty at the start and end. Titles are in seven languages. preflight (0 problems), i18ncheck and qa `--source-only` are clean.
+
 ## 2026-12-18 reader judge: the Béziers olive and the Winnie the Pooh Oak in Ellesmere live, the Aston Oak held
 
 - **Béziers olive** (`beziers/bez_001`, a new one-tree place). It came through the app with a GPS fix and two photographs. The city's plaque at its foot, read from the photograph and copied into verify_notes in French, says the olive is about 2,000 years old and was brought from an abandoned grove in the south of Spain. The page gives that age as the plaque's. The second photograph was stored sideways, so it was turned upright and made the lead because it shows the whole tree on Place Gabriel Péri. The plaque shot is in the gallery.

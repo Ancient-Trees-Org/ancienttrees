@@ -246,7 +246,8 @@ def credit_name(display_name):
     return name if name else FALLBACK_NAME
 
 
-def photo_block(entry, width, height, reason, today, fname=None, season_seen=None, people_subject=False):
+def photo_block(entry, width, height, reason, today, fname=None, season_seen=None, people_subject=False,
+                sign_subject=False):
     """The photo dict the tree gets. Pure, so it can be tested without a file."""
     # NO NAME ON IT (Hidde, 2026-09-04: "laten we niet mensen hun naam noemen,
     # laten we alleen hun fotos gebruiken als ze goed zijn, het kan mensen
@@ -288,6 +289,9 @@ def photo_block(entry, width, height, reason, today, fname=None, season_seen=Non
         # on a page with nothing else, never the lead beside a photograph of
         # the tree itself, never on the feed (Hidde, 2026-12-10).
         **({"people_subject": True} if people_subject else {}),
+        # A sign, plaque or label is the subject: the same, and the Feed shows
+        # another frame of the send or nothing (Hidde, 2026-12-18).
+        **({"sign_subject": True} if sign_subject else {}),
         "source": "contributor",
         "contributor_user_id": people.ref(entry["user_id"]),
         "sighting_id": entry["sighting_id"],
@@ -1158,6 +1162,26 @@ def same_tree_problem(r, others, off=()):
     return _anchor_problem(blind.get("anchor"), "in_a", "in_b", "the blind look")
 
 
+# A sign, plaque or label named in a verdict's words (Hidde, 2026-12-18).
+SIGN_WORD = re.compile(r"\b(sign|signs|signboard|plaque|name ?plate|label|placard|"
+                       r"(information|interpretation|interpretive|notice|paris nature) (board|panel))\b", re.I)
+
+
+def mark_subject(entry, **flags):
+    """Write people_subject / sign_subject on a photograph already on the page."""
+    flags = {k: True for k, v in flags.items() if v}
+    path = os.path.join(ROOT, "data", "cities", f"{entry['city_slug']}.json")
+    city = load(path, {"trees": []})
+    hit = [x for t in city.get("trees", []) if t.get("id") == entry["tree_id"]
+           for x in [t.get("photo") or {}] + list(t.get("photos") or [])
+           if (x or {}).get("sighting_id") == entry["sighting_id"]]
+    if flags and hit:
+        for x in hit:
+            x.update(flags)
+        save(path, city, indent=2)
+    return bool(flags and hit)
+
+
 def in_strip(entry):
     """The file name of this sighting's photograph in the tree's strip, or None.
 
@@ -1508,6 +1532,21 @@ def main():
             verdict = "strip"
             print(f"  POSED   {entry['tree_id']} {entry['tree_name'][:40]}: people as the subject, "
                   f"into the gallery behind the lead")
+        # A SIGN IS NEVER THE PICTURE OF THE TREE (Hidde, 2026-12-18): not the
+        # lead beside one, not a card in the Feed. The judge says which it is
+        # whenever the words name a sign, so it is never forgotten.
+        sign = r.get("sign_subject")
+        if sign is None and not vouch and SIGN_WORD.search(" ".join(
+                str(r.get(x) or "") for x in ("reason", "species_seen", "description_seen"))):
+            print(f"  REFUSED {entry['tree_id']} {entry['tree_name'][:40]}: your words name a sign; add "
+                  f"sign_subject true (the sign is what the photograph shows) or false (the tree is, "
+                  f"a sign is somewhere in it). Left in the queue.")
+            continue
+        sign = bool(sign)
+        if sign and verdict == "add":
+            verdict = "strip"
+            print(f"  SIGN    {entry['tree_id']} {entry['tree_name'][:40]}: a sign as the subject, "
+                  f"into the gallery behind the lead")
         if withheld(entry):
             print(f"  REFUSED {entry['tree_id']} {entry['tree_name'][:40]}: this reader asked "
                   f"for none of their photographs on the site (data/photos-withheld.json).")
@@ -1524,7 +1563,8 @@ def main():
         extra = verdict in ("add", "strip")
         if extra and in_strip(entry):
             # Already where `add` would put it (live first at the knock): the
-            # verdict only closes the entry.
+            # verdict only closes the entry, and writes what the photo shows.
+            mark_subject(entry, people_subject=posed, sign_subject=sign)
             done[sid] = {"outcome": "added", "date": today, "tree_id": entry["tree_id"],
                          "city_slug": entry["city_slug"], "file": in_strip(entry), "reason": reason[:300],
                          "lat": entry.get("latitude"), "lon": entry.get("longitude")}
@@ -1565,7 +1605,7 @@ def main():
             print(f"  {sid}: could not write the image ({e.__class__.__name__}: {str(e)[:80]})")
             continue
         block = photo_block(entry, w, h, reason, today, fname=fname, season_seen=look,
-                            people_subject=posed)
+                            people_subject=posed, sign_subject=sign)
         old_url = apply_to_city(entry, block, as_extra=verdict == "add", as_strip=verdict == "strip")
         dropped = drop_vendored(old_url) if old_url and old_url != block["url"] else 0
         done[sid] = {"outcome": "added" if extra else "published", "date": today,

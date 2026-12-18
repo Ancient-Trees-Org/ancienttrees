@@ -25,6 +25,8 @@ its own, recorded in data/reader-extras.json:
     python3 scripts/reader_extras.py --status            what waits, per tree
     python3 scripts/reader_extras.py --sheet DIR         contact sheets of what waits, to LOOK at
     python3 scripts/reader_extras.py --leave SID N REASON "what it shows"
+    python3 scripts/reader_extras.py --sign SID N        after --apply: this one shows the sign, not the tree
+                                                         (never the lead, never the Feed's picture)
     python3 scripts/reader_extras.py --apply [--only SID] publish everything that waits
     python3 scripts/reader_extras.py --check             exit 1 when a published tree's extra has no verdict
 
@@ -409,6 +411,17 @@ def main(argv):
         print(f"reader_extras: {tid} further photo {n} left out ({reason})")
         return 0
     trees = published_trees()
+    if "--sign" in argv:
+        i = argv.index("--sign")
+        sid, n = argv[i + 1], int(argv[i + 2])
+        hit = next((k for k in trees if k == sid or k.startswith(sid)), None)
+        import sightings_publish as sp
+        if not hit or not sp.mark_subject({"city_slug": trees[hit][0], "tree_id": trees[hit][1],
+                                           "sighting_id": f"{hit}-extra-{n}"}, sign_subject=True):
+            print(f"reader_extras: further photo {n} of {sid} is not on a page")
+            return 2
+        print(f"reader_extras: {trees[hit][1]} further photo {n} marked as a sign")
+        return 0
     if "--only" in argv:
         want = argv[argv.index("--only") + 1]
         trees = {k: v for k, v in trees.items() if k == want or k.startswith(want)}

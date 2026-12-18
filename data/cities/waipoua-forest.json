@@ -105,7 +105,8 @@
           "source": "contributor",
           "contributor_user_id": "p_492afbdde23d69af867aff0f",
           "sighting_id": "47a3d6a9-6da2-47dd-aea3-de69e5c34613",
-          "note": "Photographed by a reader and sent through the app (2007-09-08); a viewing pass approved it on 2026-11-15: The Department of Conservation sign at Tane Mahuta: name, the story of Tane, height 51.5 m, girth 13.8 m; daylight, sharp and readable. A gallery photo, not the lead. Species seen: The sign names Tane Mahuta, the largest living kauri. Fits the description: This tree's own sign on the boardwalk, with its dimensions.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "note": "Photographed by a reader and sent through the app (2007-09-08); a viewing pass approved it on 2026-11-15: The Department of Conservation sign at Tane Mahuta: name, the story of Tane, height 51.5 m, girth 13.8 m; daylight, sharp and readable. A gallery photo, not the lead. Species seen: The sign names Tane Mahuta, the largest living kauri. Fits the description: This tree's own sign on the boardwalk, with its dimensions.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "sign_subject": true
         },
         {
           "url": "https://ancienttrees.app/photos/wai_001-t-ne-mahuta-e494bdab.jpg",
@@ -220,7 +221,8 @@
           "source": "contributor",
           "contributor_user_id": "p_5a515e0f132d13f33cc32d58",
           "sighting_id": "403b354b-ac75-4621-9604-2f04bf862e7e",
-          "note": "Photographed by a reader and sent through the app (2025-09-12); a viewing pass approved it on 2026-11-21: Viewed 2026-11-21: the tree's own track sign, 'Te Matua Ngahere, 2nd largest kauri, 15 mins', at the start of the walk; a sign of the tree goes in the gallery (Hidde, 2026-11-15). Species seen: no trunk in frame; the sign names the tree as a kauri. Fits the description: the start of the Te Matua Ngahere walk the recognition line names.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "note": "Photographed by a reader and sent through the app (2025-09-12); a viewing pass approved it on 2026-11-21: Viewed 2026-11-21: the tree's own track sign, 'Te Matua Ngahere, 2nd largest kauri, 15 mins', at the start of the walk; a sign of the tree goes in the gallery (Hidde, 2026-11-15). Species seen: no trunk in frame; the sign names the tree as a kauri. Fits the description: the start of the Te Matua Ngahere walk the recognition line names.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "sign_subject": true
         }
       ]
     },
