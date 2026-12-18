@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 night run, restart after early stop: nothing to write
+
+No product change. No claims stood. `leads.py --ready` still lists only the Horn-Lehe camellia (reader tip #2670), whose photograph is not in the database, so it stays with the reader judge. `prepare.py --status`: own research paused, no enrichment to do. health.py is red on the iOS schedule and 2 open app bugs (dead-tap on Android, zoom discoverability): both need a simulator or device, which this runner lacks. Open housekeeping: the stale and id-colliding files in data/research/.
+
 ## 2026-12-18 night run, late attempt: nothing to write
 
 Nothing shipped, and nothing on the shelf could be.
