@@ -15,6 +15,16 @@ Hidde checked a slideshow of the oldest trees on Earth against our map ("do we h
 - Both ask to sign in first, then open what was pressed. What is sent arrives as the same "suggested edit" the reader judge reads; no database change.
 - The feed says when a tree's age is not known (`age_missing`), so the apps do not decide that themselves. A phone with an older feed simply leaves age out of the Add line.
 - **Repaired on the way**: on the iPhone the block Getting there gave its own name to every button in it, so no test could find them. On Android the last rows under Getting there had lines the iPhone does not draw; gone. The test that guards build 47's crash looked for code that had since been renamed and was failing unseen: it runs nowhere by itself, and reads today's page again now.
+## 2026-12-18 night run (10:31 UTC window): nothing to write, nothing changed
+
+Walked the ladder and found no work a run may take. Changed nothing in the product or the data.
+- **Rung 1**: reader backlog clear (`reader_backlog.py`), the reader judge ran 0.0h ago; `reader_words.py` 0 notes waiting (3 mail sentences wait for their senders' yes).
+- **Rung 2**: health.py is red on one line only: two open APP bug rows (Android dead tap after a sheet, ESC-2026-12-14; Perth count, ESC-2026-12-15). Both have their fix on main and stay open on purpose until the reader confirms or Android build 16 is live and `app_crashes.py --hangs` is read; nothing for a Linux runner to add. Every SPEED and CODE row is already fixed.
+- **Write pass**: 470 "awaiting a writer" is stale files (published, or ids already live). The one real unpublished tree is wxf_001, held on 2026-12-17: its pin is on Main Street in Bunclody, 37 km north of Wexford town, so it needs a verify pass to restate the place, and own research is paused. The reader's Botanika camellia (Bremen, tip 2670) waits for its photograph to reach the database; the judge owns it.
+- **Photos**: the one shortlist candidate (Kalaloch Redcedar) is CC BY-SA 2.0, which we no longer take.
+- **Page gaps**: only species and park intros, all behind the strict cut and invisible to Google; not worth the window.
+- Not done: no mail, no Reddit, no sourcing (press quiet until 2027-01-05).
+
 ## 2026-12-18 session: two small faults on Android's tree page
 
 On a narrow Android phone (360 wide, the most common width) "Collect" stood half off the screen and a loose dot opened the line with "Worth the visit". All three buttons now fit there in every language: closer together first, and in French, Spanish and Portuguese without their glyphs, because those words are long. Goes with the next Android build.
