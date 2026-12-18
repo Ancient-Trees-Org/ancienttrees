@@ -2598,6 +2598,43 @@
    },
    "tree": "glasgow/gla_012"
   },
+  "8a48bb52-a238-4e48-a202-314005d7d43c": {
+   "extras": {
+    "1": {
+     "date": "2026-12-18",
+     "file": "ess_001-the-ombu-of-the-essaouira-medina-8a48bb52-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-18",
+     "file": "ess_001-the-ombu-of-the-essaouira-medina-8a48bb52-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-18",
+     "file": "ess_001-the-ombu-of-the-essaouira-medina-8a48bb52-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the broad domed root flare with a dozen grey stems rising from it",
+     "in_new": "centre bottom, the dome behind the rope rail with the stems fanning up",
+     "in_old": "centre, the dome in the foreground with the stems fanning up"
+    },
+    "2": {
+     "feature": "the broad domed root flare with a dozen grey stems rising from it",
+     "in_new": "centre, the dome inside the rope rail with stems fanning up and one long limb curving right",
+     "in_old": "centre, the dome in the foreground with the stems fanning up"
+    },
+    "3": {
+     "feature": "the many grey stems fanning from one base into the crown",
+     "in_new": "the whole frame, looking up the stems under the courtyard's white walls",
+     "in_old": "upper half, the stems fanning into the crown between the white walls"
+    }
+   },
+   "tree": "essaouira/ess_001"
+  },
   "8c104bc4-377a-4587-9c55-b717483d38ee": {
    "extras": {
     "1": {

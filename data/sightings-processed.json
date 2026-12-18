@@ -12200,6 +12200,24 @@
    "date": "2026-12-18",
    "tree_id": "dby_001",
    "reason": "duplicate: the same photograph by the same reader already leads dby_001 (sighting b355499c, sent earlier the same day); pixel difference about 0.07 of 255 at 64 px, same bicycle and fingertip in frame"
+  },
+  "8a48bb52-a238-4e48-a202-314005d7d43c": {
+   "outcome": "added",
+   "date": "2026-12-18",
+   "tree_id": "ess_001",
+   "city_slug": "essaouira",
+   "file": "ess_001-the-ombu-of-the-essaouira-medina-8a48bb52.jpg",
+   "reason": "A close-up of the plaque beside the ombu (sign), the same plaque the page's gallery already shows in its bilingual form; it belongs behind the lead, never leading. Its three further photographs show the tree itself and go through reader_extras. Species seen: no tree in frame; the plaque names Phytol",
+   "lat": 31.51175,
+   "lon": -9.76663,
+   "extras": 3,
+   "pin_checked": "2026-12-18"
+  },
+  "60c8b342-cfbf-45f0-82ff-9dab64e4b3b2": {
+   "outcome": "held",
+   "date": "2026-12-18",
+   "tree_id": "bat_004",
+   "reason": "doubt_location: the photograph shows a stand of conifers with slim red-brown trunks (foliage in drooping flat sprays, more like western red cedar than redwood) beside a variegated holly, with no one trunk as big as the park's tallest tree; it cannot be matched to the Great Dell redwood and would lea"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

@@ -4852,6 +4852,21 @@
      "mailed": "2026-12-18"
     }
    ]
+  },
+  "p_2f1f0aa21bc4e048e72a1747": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "8a48bb52-a238-4e48-a202-314005d7d43c",
+     "tree_id": "ess_001",
+     "tree_name": "The Ombu of the Essaouira Medina",
+     "city": "Essaouira",
+     "city_slug": "essaouira",
+     "display_name": null,
+     "live": "2026-12-18"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

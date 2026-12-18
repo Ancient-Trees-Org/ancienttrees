@@ -342,6 +342,50 @@
    "agreed": null
   },
   {
+   "id": "sight:60c8b342-cfbf-45f0-82ff-9dab64e4b3b2",
+   "seen": "2026-12-18",
+   "kind": "photo of a tree we map",
+   "tree": "The Coast Redwood of the Great Dell",
+   "city": "Bath",
+   "species": "Coast Redwood (Sequoia sempervirens)",
+   "photo": "out/sightings/60c8b342-cfbf-45f0-82ff-9dab64e4b3b2.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Coast Redwood (Sequoia sempervirens)"
+   },
+   "verdict": "hold",
+   "reason": "doubt_location: a stand of slim cedar-like conifers beside a holly, no trunk that matches the park's tallest tree; photo_elsewhere question for a session to send",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:8a48bb52-a238-4e48-a202-314005d7d43c",
+   "seen": "2026-12-18",
+   "kind": "photo of a tree we map",
+   "tree": "The Ombu of the Essaouira Medina",
+   "city": "Essaouira",
+   "species": "Ombu (Phytolacca dioica)",
+   "photo": "out/sightings/8a48bb52-a238-4e48-a202-314005d7d43c.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 8,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Ombu (Phytolacca dioica)"
+   },
+   "verdict": "publish",
+   "reason": "plaque close-up into the gallery behind the lead (sign_subject); three photographs of the ombu itself in the gallery; the plaque's planting and 250 years now in the story",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:3a1ebb25-d7fe-47f3-a20c-3ae4d8192d74",
    "seen": "2026-12-17",
    "kind": "a tree we do not map",

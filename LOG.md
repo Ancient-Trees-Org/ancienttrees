@@ -2,6 +2,14 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 reader judge: the Essaouira ombu's plaque read, four more photos on its page; the Bath redwood photo held
+
+- **The Ombu of the Essaouira Medina** (`essaouira/ess_001`): a second reader sent four photographs. One is a close-up of the plaque by the tree, so it went in the gallery behind the lead and is marked as a sign. The other three show the tree itself, matched to the lead by its domed foot and fanning stems, and went in the gallery. The plaque had never been read. Now it has: the age is "over 250 years, by the plaque at its foot" (it had been a visitor's estimate). The story opens with the plaque's account: planted in Mogador in the reign of Sultan Sidi Mohammed Ben Abdellah. The plaque is now a source, and its text is copied into `verify_notes`. The place's question_context follows.
+- **The Coast Redwood of the Great Dell** (`bath/bat_004`, no photograph yet): an app photograph was held as `doubt_location`. It shows a group of slim conifers next to a variegated holly. Their foliage looks more like western red cedar, and no trunk is the size of the park's tallest tree. It would have led a page that has no photograph, so it was not put up.
+- For Hidde: the Bath photo was only added to the reader's own collection, so it has no submissions row and nothing mailed. The `photo_elsewhere` question is printed by `hold_reply.py 60c8b342-cfbf-45f0-82ff-9dab64e4b3b2 photo_elsewhere ...`. A session can send it to the account as a one-mail batch.
+- The two empty "something else" reports on the Ruth Witness Tree (1000217, 1000218) were still empty after more than 30 minutes, so they are closed `holds`.
+- No copyright notices, note checks, reader edits, tips or feedback were waiting. `reader_backlog.py --unjudged` read 0 at the start and the end. qa `--source-only`, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-18 reader judge: the Ruth Witness Tree reports still without detail
 
 - Nothing changed on the site. The two "something else" reports on the Ruth Witness Tree (franklin-tennessee/fwo_005, 16:13 and 16:20 UTC) still had no detail, coordinate or words at 16:32. A closed report drops off `tree_reports.py --open`, so a detail that arrives after closing would go unjudged. They stay open one more run and are closed `holds` once they are an hour old with nothing in them. reader_backlog makes them late after 24 hours anyway.
