@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 session: the Cypress of Abarkuh, our first tree in Iran
+
+Hidde checked a slideshow of the oldest trees on Earth against our map ("do we have all these trees mapped?", then "Research and add it"). Of the seven he showed, five were there already: Jaya Sri Maha Bodhi, Vouves, Jomon Sugi, Gran Abuelo and Pando. Methuselah stays off because the US Forest Service withholds its place. Missing was the Cypress of Abarkuh in Yazd Province, now abarkuh/abk_001: estimated at 4,000 to 4,500 years, 25 metres tall, photographed (CC BY-SA 4.0), pin confirmed. It is in the app feed and a pin on the web maps, with no web page of its own (APP FIRST). Mehr News reported it healthy after the summer 2025 check and Hamshahri wrote about it on 2026-12-16. Girths in the sources conflict, so that field is empty. Opening hours were not found and free entry is from 2018; the page says the year.
+
 ## 2026-12-18 session: two small faults on Android's tree page
 
 On a narrow Android phone (360 wide, the most common width) "Collect" stood half off the screen and a loose dot opened the line with "Worth the visit". All three buttons now fit there in every language: closer together first, and in French, Spanish and Portuguese without their glyphs, because those words are long. Goes with the next Android build.

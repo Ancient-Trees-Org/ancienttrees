@@ -1,0 +1,69 @@
+{
+  "city": "Abarkuh",
+  "country": "Iran",
+  "status": "needs_curation",
+  "intro": "Abarkuh is a desert town in Yazd Province, in central Iran. On its edge, in a garden of its own, stands a cypress 25 metres tall that the sign beside it puts at more than 4,000 years old. The geographer Hamdallah Mustawfi wrote about it around 1340, and legend has the prophet Zoroaster planting it. It is a national natural monument, and about 30,000 people came to see it in the first half of the Iranian year 1404, from March to September 2025.",
+  "meta_description": "The Cypress of Abarkuh in Yazd Province, Iran: 25 metres tall, estimated at 4,000 to 4,500 years old, and how to find it.",
+  "hero_tree_id": "abk_001",
+  "oldest_tree_id": "abk_001",
+  "trees": [
+    {
+      "id": "abk_001",
+      "name": "The Cypress of Abarkuh",
+      "species": "Mediterranean Cypress (Cupressus sempervirens)",
+      "age_estimate": "estimated 4,000 to 4,500 years",
+      "age_min": 4000,
+      "age_max": 4500,
+      "age_basis": "source",
+      "height_m": 25,
+      "location": {
+        "address": "Abarkuh Cypress site, Imam Hossein Square, Abarkuh, Yazd Province, Iran",
+        "latitude": 31.122583,
+        "longitude": 53.279736,
+        "neighbourhood": "Abarkuh"
+      },
+      "story": "In 2026 a 90-year-old man in Abarkuh gave this cypress its own share of water: twenty minutes every fifteen days, about 40,000 litres, from an old underground channel called the Nobadan qanat. Hamshahri, the newspaper that reported it, says the tree had never had a supply of its own before.\n\nPeople were already writing about it around 1340, when the geographer Hamdallah Mustawfi called the cypress of Abarkuh famous throughout the world. One legend says the prophet Zoroaster planted it, another says Japheth, son of Noah. The sign at the site gives its age as more than 4,000 years, and the Russian scientist Alexander Rouf estimated 4,000 to 4,500. It is 25 metres tall and has been a national natural monument since the early 2000s.",
+      "how_to_recognise": "You can recognise it by its size, 25 metres tall with a crown about 14 metres across. It stands behind a low wooden fence and a clipped hedge, in its own garden on the edge of town.",
+      "verified_sources": [
+        "Sign at the site, Department of Environment, Yazd Provincial Office: height 25 m, trunk diameter 3.14 m, canopy 14.07 m, more than 4,000 years, national natural monument of 2.3 hectares (https://commons.wikimedia.org/wiki/File:Abarkooh_Cypress_board.jpg)",
+        "https://www.hamshahrionline.ir/news/1094914",
+        "https://www.mehrnews.com/news/6679435/",
+        "https://www.kojaro.com/attraction/25955-abarkoh-cedar/",
+        "https://www.tehrantimes.com/news/526517/",
+        "https://en.wikipedia.org/wiki/Sarv-e_Abarkuh"
+      ],
+      "access": "Open to visitors. Entry was free when the Iranian travel site Kojaro described it in 2018. A fence keeps you a few metres from the trunk. Check your government's travel advice before planning a trip to Iran.",
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": "Wikidata Q245835 (31.122583, 53.279736), within about 10 m of two geotagged Commons photographs of the tree (31.122584, 53.279834 and 31.122624, 53.279749) and of the map point on kojaro.com (31.122630, 53.279845)",
+      "verify_notes": "2026-12-18 session, asked for by Hidde. Alive: Mehr News 2025-12-10 reports the summer 2025 monitoring as 'desirable and healthy'; Hamshahri 2026-12-16 says it still stands and describes the water endowment (read in Persian; the man is not named here). Age: every figure is an estimate; the sign says more than 4,000, Alexander Rouf 4,000 to 4,500 (Kojaro, Mizan), Tehran Times 4,000 to 5,000; the 7,000 to 8,000 attributed to a Japanese scientist has no reliable source by Kojaro's own words and is left out. Girth left empty because sources conflict: sign 3.14 m diameter, Wikipedia and Hamshahri 11.5 m round, Mizan 18 m round (Wikipedia: 18 m higher up around the branches). Monument date: the sign says March 2003, Mehr 1382 (2003/04), Kojaro Esfand 1382 (early 2004), so the story says early 2000s. Mustawfi: Nuzhat al-Qulub, 740 AH, through Kojaro and Mizan, not read in the original. Marco Polo's supposed mention left out, unconfirmed. No opening hours found. UNESCO tentative-list page and Encyclopaedia Iranica could not be read.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Cypress_of_Abarkuh.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Yann Forget, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Cypress_of_Abarkuh.jpg",
+        "status": "approved",
+        "width": 3096,
+        "height": 4128,
+        "note": "Viewed 2026-12-18: the whole tree fills the frame, trunk visible, daylight, colour. Geotag 31.122805, 53.279419, about 40 m from the pin."
+      }
+    }
+  ],
+  "question_meta": "The oldest tree in Abarkuh, Iran, is a cypress 25 metres tall, estimated at 4,000 to 4,500 years. Where it stands and what is known.",
+  "question_answer": "The oldest known tree in Abarkuh is the Cypress of Abarkuh, a Mediterranean cypress 25 metres tall, estimated at 4,000 to 4,500 years old. It stands in its own garden by Imam Hossein Square.",
+  "question_context": "Abarkuh, also written Abarqu, lies in the desert of Yazd Province in central Iran. Its cypress stands in a protected site of 2.3 hectares, a national natural monument looked after by the Department of Environment. The ages given for it are estimates: the sign at the site says more than 4,000 years and the Russian scientist Alexander Rouf put it at 4,000 to 4,500. Officials who checked the tree in the summer of 2025 reported it healthy. Four in ten of that year's visitors up to September came around Nowruz, the Iranian new year in March, so expect company then. The trunk is 3.14 metres through by the same sign, and the crown about 14 metres across. Water is the worry in this dry country, and in 2026 a man from the town gave the tree a regular share from the Nobadan qanat, one of the underground channels that bring water to the town.",
+  "faq": [
+    {
+      "q": "How old is the Cypress of Abarkuh?",
+      "a": "It is estimated at 4,000 to 4,500 years. The sign at the site says more than 4,000. These are estimates, not a count of its rings."
+    },
+    {
+      "q": "Where is the Cypress of Abarkuh?",
+      "a": "By Imam Hossein Square in Abarkuh, a town in Yazd Province in central Iran."
+    },
+    {
+      "q": "Can you visit the Cypress of Abarkuh?",
+      "a": "Yes, the site is open to visitors, and a fence keeps you a few metres from the trunk. Entry was free in 2018. Check your government's travel advice first."
+    }
+  ]
+}
