@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 session: the place name on the iPhone's map is no longer a button to VoiceOver
+
+The iPhone's layout check was red on main since the searched place's name went on the map ("Aarhus"). Nothing looked wrong: the map software offers every label as a button, so VoiceOver read "Aarhus, button" and the check found a button that is too small. The name looks the same and is now only words (LaidOutMapView in TreeMap.swift, with a test). Website and Android never had it as a button. Goes with the next iPhone build.
+
 ## 2026-12-18 session: 18 photographs off the wrong page, and scripts that check every photograph
 
 Hidde saw a photograph with plain bands on the Elephant-Trunk Fig of Tilaran. Its other photograph turned out to be the fig next door. Every live photograph (2,730) was then compared with all the others, every page with several photographs (464) was looked at, and 18 photographs came off 12 trees:
