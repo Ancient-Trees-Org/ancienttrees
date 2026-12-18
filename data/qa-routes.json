@@ -105,7 +105,7 @@
    "route": "Add or correct a tree's age, girth and height",
    "web": "scripts/smoke_test.py signed_out_controls_ask()",
    "web_when": "daily",
-   "ios": "ios/AncientTrees/AncientTreesUITests/SignedOutWalk.swift; what it sends is EditTreeTests.swift",
+   "ios": "ios/AncientTrees/AncientTreesUITests/SignedOutWalk.swift taps it, what it sends is EditTreeTests.swift",
    "android": "android/app/src/androidTest/java/app/ancienttrees/FlowWalk.kt opens the three fields; what they send is AddFactsTest.kt"
   }
  ]
