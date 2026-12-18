@@ -21,8 +21,8 @@ What is in it:
   pick the most hearted and saved ones, so a failed agent never stops the mail;
 - two near them: within NEAR_KM of a tree they saved, visited or photographed,
   else in the country on their profile, else that block is left out;
-- the Plus question, every week (Hidde, 2026-12-17: "gewoon elke keer"), only
-  with product updates on;
+- the Plus question, every week (Hidde, 2026-12-17: "gewoon elke keer"), to
+  everybody who gets the mail, product updates on or not (Hidde, 2026-12-18);
 - under MIN_TREES good trees no mail that week.
 
 Language: the words somebody ticked are kept as proof of their yes
@@ -571,7 +571,7 @@ def send(D, key, day):
             if why:
                 break
             p["block"] = second_block(D["fit"], p["spots"], p["iso"], D["names"])
-            p["plus"], p["off"] = p["product"], off_link(tokens[uid], p["lang"])
+            p["plus"], p["off"] = True, off_link(tokens[uid], p["lang"])
             draw_for(D, D["best"] + (p["block"][1] if p["block"] else []))
             subject, doc, text = render(D, p)
             try:
@@ -717,7 +717,7 @@ def main(argv=None):
         folk = read_people(key, all_trees())
         print(len(folk), "people", dict(collections.Counter(p["lang"] for p in folk.values())))
         kinds = collections.Counter((second_block(D["fit"], p["spots"], p["iso"], D["names"]) or ("none",))[0] for p in folk.values())
-        print("second block", dict(kinds), "product on", sum(p["product"] for p in folk.values()))
+        print("second block", dict(kinds))
         return 0
     if a.send:
         return send(D, key, day)
