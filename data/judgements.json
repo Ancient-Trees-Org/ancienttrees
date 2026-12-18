@@ -43,6 +43,28 @@
    "agreed": null
   },
   {
+   "id": "sight:dd661e63-f5c5-457c-8fa1-52591f224d17",
+   "seen": "2026-12-18",
+   "kind": "photo of a tree we map",
+   "tree": "Shakespeare Elm",
+   "city": "Denver",
+   "species": "Wych Elm (Ulmus glabra)",
+   "photo": "out/sightings/dd661e63-f5c5-457c-8fa1-52591f224d17.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 17,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Wych Elm (Ulmus glabra)"
+   },
+   "verdict": "publish",
+   "reason": "Looked at the photograph: the whole elm in City Park with the Shakespeare Elm plaque at its foot in the second frame; lead photograph on dnv_001, plaque in the gallery, plaque's 1916 date now in the story",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:3a1ebb25-d7fe-47f3-a20c-3ae4d8192d74",
    "seen": "2026-12-17",
    "kind": "a tree we do not map",

@@ -1246,7 +1246,10 @@
    ],
    "updated_at": "2026-12-18T05:40:44+00:00",
    "flagged": "2026-12-18T05:47:57",
-   "status": "open"
+   "status": "closed",
+   "outcome": "fixed",
+   "what": "planting date 23 April 1916 now on the page, confirmed by the plaque in the same reader's photograph; scion story already there; wych elm still unsourced, kept as elm",
+   "closed": "2026-12-18"
   }
  }
 }

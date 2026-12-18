@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 reader judge: the Shakespeare Elm in Denver has its first photograph
+
+denver/dnv_001, the Shakespeare Elm in City Park, now has a photograph. A reader sent it through the app: the whole tree, bare in December, with its GPS fix 17 m from our inventory pin. Their second photo shows the bronze plaque at its foot and went into the gallery. We read the plaque and copied it into verify_notes: it was presented to the park by John L. Russell, Supervisor of Parks, on 23 April 1916. The story's planting date used to rest on an unsourced line in Wikipedia. It now rests on the plaque, so the age reads 110 years. The recognition line now says the plaque is set in a stone at its foot, not on the trunk. The same reader's note gave the 1916 planting and called the tree a wych elm. That note check is closed as fixed. Wych elm still has no source we could check, so the story keeps "an elm". No copyright notices, reports, reader edits, feedback or new trees were open. The unjudged list was empty at the start and the end.
+
 ## 2026-12-18 reader judge: the galled apple box of Beechworth is live
 
 New tree and new place: beechworth/bwt_001, The Galled Apple Box of Beechworth (Eucalyptus bridgesiana), sent through the app. It's an enormous galled trunk on the corner of Tanswell Street and Dowling Court in Victoria. The reader's photograph leads, with their trunk close-up and plaque photo in the gallery. Their screenshot of the register map was left off as a screenshot. The National Trust register (trusttrees.org.au) lists it at state significance: about 300 years old, 23 m tall, and horseshoes and spikes nailed into it now covered by galls. The pin is hand-placed and approximate, about 5 m from the register's point. The new place has one tree, so the page redirects to the tree. Titles in seven languages. No copyright notices, reports, note checks, reader edits or feedback were open. The unjudged list was empty at the start and the end.
