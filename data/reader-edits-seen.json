@@ -2241,6 +2241,22 @@
     "species": "Podocarpus hallii"
    }
   },
+  "52375a92-7ed5-4eb9-b103-813363ad136a": {
+   "seen_at": "2026-12-18T06:40:48",
+   "tree": "kennett-square/kns_001",
+   "values": {
+    "age": null,
+    "girth_cm": 570,
+    "lat": 39.848922,
+    "lng": -75.715012,
+    "months": [
+     12
+    ],
+    "name": "The Ginkgo of Kennett Friends Meeting",
+    "note": "0a000950d80ef73e",
+    "species": "Ginkgo"
+   }
+  },
   "5448d534-dcde-45d8-bc09-d6c316ef2ac0": {
    "seen_at": "2026-12-12T11:07:02",
    "tree": "velletri/vlt_001",
