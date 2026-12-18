@@ -3,8 +3,8 @@
   "country": "United States",
   "state": "Tennessee",
   "status": "needs_curation",
-  "intro": "Franklin is a historic town in Williamson County, Middle Tennessee, a short drive south of Nashville and known for the Civil War battle fought on its edge in 1864. The Tennessee Urban Forestry Council lists two of its trees: the Wise Old Oak, a bur oak behind Franklin First United Methodist Church estimated at more than 350 years, and the Osage orange at Carnton, a field hospital in the battle. A broad oak spreads over the City Cemetery of 1811, and a hollow chestnut oak stands by Eastern Flank Battlefield Park.",
-  "meta_description": "Four old trees in Franklin, Tennessee: the Wise Old Oak, the Osage orange at Carnton, the City Cemetery oak and a chestnut oak by the battlefield park.",
+  "intro": "Franklin is a historic town in Williamson County, Middle Tennessee, south of Nashville, known for the Civil War battle fought on its edge in 1864. The Tennessee Urban Forestry Council lists the Wise Old Oak, a bur oak behind Franklin First United Methodist Church estimated at more than 350 years, and the Osage orange at Carnton, a field hospital in the battle. A broad oak spreads over the City Cemetery, a hollow chestnut oak stands by Eastern Flank Battlefield Park, and in Arrington to the east a 340-year-old chinkapin oak was saved from a housing development in 2022.",
+  "meta_description": "Five old trees around Franklin, Tennessee, from the Wise Old Oak and the Osage orange at Carnton to the Ruth Witness Tree in Arrington.",
   "hero_tree_id": "fwo_001",
   "oldest_tree_id": "fwo_001",
   "trees": [
@@ -304,11 +304,63 @@
           "season_seen": "bare"
         }
       ]
+    },
+    {
+      "id": "fwo_005",
+      "name": "The Ruth Witness Tree",
+      "species": "Chinkapin Oak (Quercus muehlenbergii)",
+      "age_estimate": "about 340 years, by the Tennessee Urban Forestry Council's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "girth_cm": 577,
+      "location": {
+        "address": "Small park in the Highland Park subdivision, near Wilson Pike, Arrington, Tennessee",
+        "latitude": 35.8696671335103,
+        "longitude": -86.7021826354118,
+        "neighbourhood": "Arrington"
+      },
+      "story": "In 2022 this chinkapin oak stood in the way of a new housing development in Arrington, until Ruth Osburn raised the alarm. After an arborist found it healthy, the developer moved two houses to the other side of the development and left a small grassy park around the tree, which her friends named Ruth the Witness. The Tennessee Urban Forestry Council puts it at about 340 years old, with a trunk 227 inches round and a crown 90 feet across. The oak is written into the neighbourhood's preservation standards, and its care is left to the homeowners' association.",
+      "how_to_recognise": "On open grass in a small park ringed by the black metal fences of house gardens: one short, massive trunk that forks low into great mossy limbs, slimmer trees standing either side.",
+      "access": "In a small community park in the Highland Park subdivision, Arrington, about 15 km east of Franklin. The park is kept by the homeowners' association; we do not know whether it is open to everyone, so if it is not, look from the street.",
+      "verified_sources": [
+        "https://tufc.com/project/the-ruth-witness-tree/ (Tennessee Urban Forestry Council: The Ruth Witness Tree, Chinkapin Oak, about 340 years, 227 inches in circumference, 90 foot crown, Highland Park subdivision, Arrington, saved in 2022, nominated as a Landmark Tree in 2024)",
+        "https://news.yahoo.com/ruth-person-save-ruth-340-100025150.html (Can Ruth, the person, save Ruth, the 340-year-old tree in a new housing development? The developer redrew the plans, moved two houses and surrounded the tree with a grassy park)",
+        "A reader's photograph of the tree, sent through the app on 2026-12-18 (sighting 6ad89bd4), with its name, species, age, girth and where it stands."
+      ],
+      "found_by_reader": {
+        "sighting_id": "6ad89bd4-e49b-4a14-8046-5d9239a08083",
+        "date": "2026-12-18"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "6ad89bd4-e49b-4a14-8046-5d9239a08083",
+        "date": "2026-12-18",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-18 reader judge: sent by a reader through the app (sighting 6ad89bd4-e49b-4a14-8046-5d9239a08083), the Franklin reader who sent fwo_001 to fwo_004. Name 'Ruth Witness Tree', species 'Chinkapin Oak', age '340 years', girth 576 cm; their note placed it 'near Arlington, TN', which the sources show is Arrington, Williamson County (Arlington is near Memphis; the pin is by Arrington). Photograph viewed: a massive short oak trunk forking low into great mossy limbs, standing on open grass strewn with fallen leaves, slimmer trees either side, black metal garden fences and new houses behind, a few dry leaves still hanging, bright daylight, colour. Long edge 1600 px, no overlay. The Tennessee Urban Forestry Council page gives 227 inches round (577 cm), matching the reader's 576 cm, which goes in girth_cm from the council. Pin placed by hand, so approximate. The park is the homeowners' association's; the photograph shows open grass and no gate, so it goes live with an honest access line (BRIEF_READER_JUDGE: when you cannot tell, it goes live).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/fwo_005-the-ruth-witness-tree.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 1067,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_264eb67579e22a44975f68fa",
+        "sighting_id": "6ad89bd4-e49b-4a14-8046-5d9239a08083",
+        "note": "Photographed by a reader and sent through the app (2026-12-18); viewed and approved on 2026-12-18: a massive short oak trunk forking low into great mossy limbs, standing on open grass strewn with fallen leaves, slimmer trees either side, black metal garden fences and new houses behind, a few dry leaves still hanging, bright daylight, colour. Long edge 1600 px, no overlay. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
     }
   ],
-  "question_meta": "Four old trees in Franklin, Tennessee: the Wise Old Oak, the Osage orange at Carnton, the City Cemetery oak and a chestnut oak by the battlefield park.",
+  "question_meta": "Five old trees around Franklin, Tennessee, from the Wise Old Oak and the Osage orange at Carnton to the Ruth Witness Tree in Arrington.",
   "question_answer": "The oldest is the Wise Old Oak, a bur oak behind Franklin First United Methodist Church that the Tennessee Urban Forestry Council estimates at over 350 years. The Osage orange at Carnton, a Historic Tree on the same registry, lived through the Battle of Franklin in 1864.",
-  "question_context": "Franklin's Wise Old Oak is a bur oak on the grounds of Franklin First United Methodist Church, off a paved path behind the church's parking lot. The Tennessee Urban Forestry Council lists it on its Landmark, Historic and Heritage Tree Registry and estimates it at more than 350 years old, which would make it older than the town. It stands low beside a creek, about three kilometres from where the Battle of Franklin was fought in 1864. In the old garden beside Carnton House stands an Osage orange the same council lists as a Historic Tree: close to seven feet across and about 90 feet tall. Carnton was built in 1826 and became a Confederate field hospital on 30 November 1864; it is a museum with paid entry. In the town centre, Franklin City Cemetery, laid out in 1811 on North Margin Street, has a broad sawtooth oak spreading over its graves. West of Carnton, a hollow chestnut oak stands on private land at the edge of Eastern Flank Battlefield Park, seen from the road around the park.",
+  "question_context": "Franklin's Wise Old Oak is a bur oak on the grounds of Franklin First United Methodist Church, off a paved path behind the church's parking lot. The Tennessee Urban Forestry Council lists it on its Landmark, Historic and Heritage Tree Registry and estimates it at more than 350 years old. It stands low beside a creek, about three kilometres from where the Battle of Franklin was fought in 1864. In the old garden beside Carnton House stands an Osage orange the same council lists as a Historic Tree: close to seven feet across and about 90 feet tall. Carnton was built in 1826 and became a Confederate field hospital on 30 November 1864; it is a museum with paid entry. In the town centre, Franklin City Cemetery, laid out in 1811 on North Margin Street, has a broad sawtooth oak spreading over its graves. West of Carnton, a hollow chestnut oak stands on private land at the edge of Eastern Flank Battlefield Park, seen from the road around the park. In Arrington, 15 km east, the Ruth Witness Tree, a chinkapin oak of about 340 years, was saved from a housing development in 2022.",
   "faq": [
     {
       "q": "Where is the Wise Old Oak in Franklin?",

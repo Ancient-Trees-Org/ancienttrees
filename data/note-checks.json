@@ -1259,7 +1259,10 @@
    ],
    "updated_at": "2026-12-18T11:53:08.758299+00:00",
    "flagged": "2026-12-18T12:06:11",
-   "status": "open"
+   "status": "closed",
+   "outcome": "fixed",
+   "what": "the visitor's claim that it is the oldest tree in the reserve added to the story as their word",
+   "closed": "2026-12-18"
   }
  }
 }

@@ -21453,9 +21453,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-18"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-18: a massive short oak trunk forking low into great mossy limbs, standing on open grass strewn with fallen leaves, slimmer trees either side, black metal garden fences and new houses behind, a few dry leaves still hanging, bright daylight, colour. Long edge 1600 px, no overlay. Confirmed by the Tennessee Urban Forestry Council and a news report (Arrington, not Arlington). Live as franklin-tennessee/fwo_005 under the closed list.",
+   "seen": "2026-12-18",
+   "judged": "2026-12-18",
+   "published_as": "franklin-tennessee/fwo_005"
   }
  ]
 }
