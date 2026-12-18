@@ -36,6 +36,7 @@ import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.requiredHeight
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.offset
@@ -390,10 +391,15 @@ private fun TreeDetailInner(
     val scope = rememberCoroutineScope()
     // Who sent each reader's photograph here, asked once per page and account (loadPhotoAuthors).
     var photoAuthors by remember(tree.id) { mutableStateOf<Map<String, app.ancienttrees.account.PhotoAuthors.Row>>(emptyMap()) }
+    var authorsAsked by remember(tree.id) { mutableStateOf(false) }
     LaunchedEffect(tree.id, signedIn) {
         val ids = tree.shots.mapNotNull { it.by }
         if (ids.isNotEmpty()) photoAuthors = app.ancienttrees.account.PhotoAuthors.load(ids, if (signedIn) account.fresh()?.accessToken else null)
+        authorsAsked = true
     }
+    // The line under the photograph exists only where a visitor took one of them (TreeDetail.swift hasPhotographer).
+    val hasPhotographer = actions.ownShots.none { it.photo != null && tree.photo == null } &&
+        tree.shots.mapNotNull { it.by }.let { ids -> if (authorsAsked) ids.any { photoAuthors[it]?.authorName != null } else ids.isNotEmpty() }
 
     fun startAddPhoto() = (actions.onAddPhoto ?: actions.onCollect)()
     fun openCollectChoice() {
@@ -439,9 +445,13 @@ private fun TreeDetailInner(
                     .padding(horizontal = 20.dp)
                     .padding(top = 20.dp),
             ) {
-                // ONE GROUP: what this tree is. The photographer's name and heart
-                // stand in the photo viewer since 2026-12-16 (TreeDetail.swift).
+                // ONE GROUP: who took the photograph, then what this tree is.
                 Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    if (hasPhotographer) PhotographerLine(tree, shotAt, photoAuthors, hidden = showingMap || shotAt >= tree.shots.count()) { author, by ->
+                        openPerson(scope, signedIn, author.authorId, actions) {
+                            app.ancienttrees.account.PhotoAuthors.load(listOf(by), account.fresh()?.accessToken)[by]?.authorId
+                        }
+                    }
                     Header(tree, votes, counts, signedIn, account, actions)
                     if (suggestionPending) SuggestionPending()
                     FactsBlock(tree, actions)
@@ -462,7 +472,7 @@ private fun TreeDetailInner(
                     actions.onPlacePin?.invoke() ?: run { reportOpening = context.getString(R.string.opening_pin) }
                 }) { WorthItView(tree, account, signedIn, votes, actions) }
                 WhereNext(tree, actions)
-                CreditLine(tree, shotAt)
+                if (!hasPhotographer) CreditLine(tree, shotAt)
                 Spacer(Modifier.height(90.dp).navigationBarsPadding())
             }
         }
@@ -1923,6 +1933,56 @@ private fun NearCard(t: Tree, km: Double, onClick: () -> Unit) {
         }
         Text(t.shownName, fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 15.sp, lineHeight = 19.sp, color = brand.ink, maxLines = 2, overflow = TextOverflow.Ellipsis)
         Text(listOf(t.shownCommonName, farLabel(km)).filter { it.isNotEmpty() }.joinToString(" · "), fontSize = 13.sp, lineHeight = 17.sp, color = brand.inkSoft, maxLines = 2, overflow = TextOverflow.Ellipsis)
+    }
+}
+
+/**
+ * WHO TOOK THE PHOTOGRAPH, between it and the tree's name: face, name, when, and the heart
+ * right beside them (TreeDetail.swift photographerLine; Hidde, 2026-12-18: "naast de naam
+ * zetten"). It changes with the photograph showing; a licensed one carries its credit here.
+ */
+@Composable
+private fun PhotographerLine(
+    tree: Tree,
+    shotAt: Int,
+    authors: Map<String, app.ancienttrees.account.PhotoAuthors.Row>,
+    hidden: Boolean,
+    onPerson: (app.ancienttrees.account.PhotoAuthors.Row, String) -> Unit,
+) {
+    val brand = Brand.colors
+    val shown = tree.shots.getOrNull(shotAt) ?: tree.photo
+    val by = shown?.by
+    val author = by?.let { authors[it] }
+    val name = author?.authorName
+    // 24 tall for the eye, 44 for the finger: the taps reach past the line.
+    Row(
+        Modifier.fillMaxWidth().height(24.dp).testTag("photo-line"),
+        horizontalArrangement = Arrangement.spacedBy(6.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        // Nobody's name under the map, or under the "Your photo here" card.
+        if (hidden) return@Row
+        if (author != null && name != null) {
+            Row(
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                verticalAlignment = Alignment.CenterVertically,
+                modifier = Modifier
+                    .weight(1f, fill = false)
+                    .requiredHeight(44.dp)
+                    .clickable(role = Role.Button) { onPerson(author, by) }
+                    .testTag("photo-by"),
+            ) {
+                VisitorFace(name, author.authorAvatar, size = 24)
+                Text(name, fontSize = 14.sp, fontWeight = FontWeight.SemiBold, color = brand.ink, maxLines = 1,
+                    overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f, fill = false))
+            }
+            SentAgo.short(author.publishedAt)?.let { w ->
+                Text("· $w", fontSize = 13.sp, color = brand.inkSoft, maxLines = 1, softWrap = false)
+            }
+            Box(Modifier.requiredHeight(44.dp), contentAlignment = Alignment.Center) {
+                PhotoHeart(shown.heartId ?: by.lowercase(), size = 20.dp)
+            }
+        } else CreditLine(tree, shotAt)
     }
 }
 
