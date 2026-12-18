@@ -2984,6 +2984,22 @@
     "species": "Cedar of Lebanon"
    }
   },
+  "6ad89bd4-e49b-4a14-8046-5d9239a08083": {
+   "seen_at": "2026-12-18T12:11:50",
+   "tree": "franklin-tennessee/fwo_005",
+   "values": {
+    "age": "340 years",
+    "girth_cm": 576,
+    "lat": 35.869667,
+    "lng": -86.702183,
+    "months": [
+     12
+    ],
+    "name": "Ruth Witness Tree",
+    "note": "782ce00a73923f8b",
+    "species": "Chinkapin Oak"
+   }
+  },
   "6ae2d9b6-0162-4005-9aac-c047d60cd052": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "islamorada/isl_001",
