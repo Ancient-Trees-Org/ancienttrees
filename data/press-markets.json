@@ -587,12 +587,18 @@
    "name": "New York",
    "kind": "us_state",
    "population_m": 19.6,
-   "last_sourced": "2026-12-14",
+   "last_sourced": "2026-12-19",
    "tree_pages": 43,
    "phones_30d": 53,
    "web_30d": 0,
    "press_mails": 14,
-   "press_replies": 0
+   "press_replies": 0,
+   "history": [
+    {
+     "date": "2026-12-19",
+     "batch": "press-us-ny-2026-12-19"
+    }
+   ]
   },
   {
    "id": "US-PA",
