@@ -1,6 +1,16 @@
 {
   "note": "Token cost per agent pass, as each pass reported it. Recorded so the daily retro has something to measure instead of an impression. 'trees' is what reached data/cities, not what the pass drafted.",
   "days": {
+    "2026-12-18": [
+      {
+        "date": "2026-12-18",
+        "kind": "write",
+        "target": "species intros x7",
+        "tokens": 97968,
+        "trees": 0,
+        "note": "Seven species intros (wild apple, terebinth, sawtooth oak, Port Jackson fig, northern rata, Monterey pine, lacebark elm), each from its three trees. No trees added; page gaps rung."
+      }
+    ],
     "2026-12-17": [
       {
         "date": "2026-12-17",
