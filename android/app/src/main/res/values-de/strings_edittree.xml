@@ -35,4 +35,6 @@
     <string name="et_suggest_pending_body">Er erscheint auf der Seite des Baums, sobald er freigegeben ist.</string>
     <string name="et_failed">Das hat nicht geklappt. Versuch es gleich noch einmal.</string>
     <string name="et_ours_name_prompt">Wie heißt er?</string>
+    <string name="et_height_prompt">In Metern, ungefähr</string>
+    <string name="facts_hint">Ergänze oder korrigiere, was du weißt. Wir prüfen es, bevor es auf der Seite steht.</string>
 </resources>

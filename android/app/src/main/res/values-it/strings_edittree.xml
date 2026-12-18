@@ -35,4 +35,6 @@
     <string name="et_suggest_pending_body">Compare sulla pagina dell\'albero una volta approvato.</string>
     <string name="et_failed">Non è andato a buon fine. Riprova tra poco.</string>
     <string name="et_ours_name_prompt">Come si chiama?</string>
+    <string name="et_height_prompt">In metri, circa</string>
+    <string name="facts_hint">Aggiungi o correggi quello che sai. Lo controlliamo prima di pubblicarlo.</string>
 </resources>

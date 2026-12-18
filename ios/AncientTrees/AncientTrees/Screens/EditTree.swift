@@ -426,6 +426,7 @@ struct SuggestEdit: View {
     @State private var species = ""
     @State private var age = ""
     @State private var girth = ""
+    @State private var height = ""
     @State private var story = ""
     @State private var lat = 0.0
     @State private var lng = 0.0
@@ -437,6 +438,7 @@ struct SuggestEdit: View {
     @State private var failed = false
 
     private var girthText: String { tree.girthCm.map(Sightings.metres) ?? "" }
+    private var heightText: String { tree.heightCm.map(Sightings.metres) ?? "" }
     private var moved: Bool { abs(lat - tree.lat) > 0.000001 || abs(lng - tree.lng) > 0.000001 }
 
     /// The page's text as it was changed, or nil when it was left alone or
@@ -449,27 +451,51 @@ struct SuggestEdit: View {
     /// The whole new text, last and under its own line (SPEC.md).
     nonisolated static func storyLine(_ text: String) -> String { "description:\n\(text)" }
 
+    nonisolated private static func show(_ s: String?) -> String {
+        let t = s?.trimmingCharacters(in: .whitespacesAndNewlines) ?? ""
+        return t.isEmpty ? "(none)" : t
+    }
+
+    /// "25", "25,5" and "25 m" are one tree; nil for anything else, which is
+    /// then sent as written (the website's heightM, edit-tree-js.ts).
+    nonisolated static func heightM(_ text: String) -> Double? {
+        let t = text.lowercased().replacingOccurrences(of: ",", with: ".")
+            .trimmingCharacters(in: .whitespacesAndNewlines)
+        guard t.range(of: "^[0-9]+([.][0-9]+)? *m?$", options: .regularExpression) != nil,
+              let raw = Double(t.filter { "0123456789.".contains($0) }) else { return nil }
+        let n = (raw * 10).rounded() / 10
+        return (0.5...130).contains(n) ? n : nil
+    }
+
+    /// Age, girth and height that changed: girth in centimetres and height in
+    /// metres, as the website writes them. Shared with the Add sheet.
+    nonisolated static func measureLines(tree: Tree, age: String, girth: String, height: String) -> [String] {
+        func trim(_ s: String) -> String { s.trimmingCharacters(in: .whitespacesAndNewlines) }
+        var out: [String] = []
+        if trim(age) != trim(tree.age ?? "") { out.append("age: \(show(tree.age)) -> \(show(age))") }
+        if trim(girth) != (tree.girthCm.map(Sightings.metres) ?? "") {
+            let cm = Sightings.girthCm(parsing: girth)
+            out.append("girth_cm: \(tree.girthCm.map(String.init) ?? "(none)") -> \(cm.map(String.init) ?? show(girth))")
+        }
+        let was = tree.heightCm.map(Sightings.metres)
+        if trim(height) != (was ?? "") {
+            let m = heightM(height).map { Sightings.metres(Int(($0 * 100).rounded())) }
+            out.append("height_m: \(was ?? "(none)") -> \(m ?? show(height))")
+        }
+        return out
+    }
+
     /// One line per field that changed, old and new: what the judge reads.
     nonisolated static func lines(tree: Tree, name: String, species: String, age: String,
-                                  girth: String, lat: Double, lng: Double, story: String? = nil) -> [String] {
-        func show(_ s: String?) -> String {
-            let t = s?.trimmingCharacters(in: .whitespacesAndNewlines) ?? ""
-            return t.isEmpty ? "(none)" : t
-        }
+                                  girth: String, height: String, lat: Double, lng: Double,
+                                  story: String? = nil) -> [String] {
         var out: [String] = []
         let n = Sightings.oneLine(name)
         if n != tree.name, !n.isEmpty { out.append("name: \(tree.name) -> \(n)") }
         if species.trimmingCharacters(in: .whitespaces) != tree.species.trimmingCharacters(in: .whitespaces) {
             out.append("species: \(show(tree.species)) -> \(show(species))")
         }
-        if age.trimmingCharacters(in: .whitespaces) != (tree.age ?? "").trimmingCharacters(in: .whitespaces) {
-            out.append("age: \(show(tree.age)) -> \(show(age))")
-        }
-        let was = tree.girthCm.map(Sightings.metres) ?? ""
-        if girth.trimmingCharacters(in: .whitespaces) != was {
-            let cm = Sightings.girthCm(parsing: girth)
-            out.append("girth_cm: \(tree.girthCm.map(String.init) ?? "(none)") -> \(cm.map(String.init) ?? show(girth))")
-        }
+        out += measureLines(tree: tree, age: age, girth: girth, height: height)
         if abs(lat - tree.lat) > 0.000001 || abs(lng - tree.lng) > 0.000001 {
             out.append(String(format: "pin: %.5f,%.5f -> %.5f,%.5f", tree.lat, tree.lng, lat, lng))
         }
@@ -478,7 +504,7 @@ struct SuggestEdit: View {
     }
 
     private var changes: [String] {
-        Self.lines(tree: tree, name: name, species: species, age: age, girth: girth, lat: lat, lng: lng, story: story)
+        Self.lines(tree: tree, name: name, species: species, age: age, girth: girth, height: height, lat: lat, lng: lng, story: story)
     }
 
     var body: some View {
@@ -533,6 +559,12 @@ struct SuggestEdit: View {
                                     .keyboardType(.decimalPad)
                                     .accessibilityIdentifier("suggest-girth")
                             }
+                            Divider().overlay(Brand.hairline)
+                            editField("Height") {
+                                TextField("In metres, roughly", text: $height)
+                                    .keyboardType(.decimalPad)
+                                    .accessibilityIdentifier("suggest-height")
+                            }
                             if !tree.story.isEmpty {
                                 Divider().overlay(Brand.hairline)
                                 editDescription($story, id: "suggest-description")
@@ -574,6 +606,7 @@ struct SuggestEdit: View {
             species = tree.species
             age = tree.age ?? ""
             girth = girthText
+            height = heightText
             story = tree.story
             lat = tree.lat
             lng = tree.lng
@@ -631,6 +664,105 @@ struct SuggestEdit: View {
         let r = Supa.request("/rest/v1/tree_reports", token: token, body: row, prefer: "return=minimal")
         let status = (try? await Net.data(for: r)).flatMap { ($0.1 as? HTTPURLResponse)?.statusCode }
         return status.map { (200..<300).contains($0) } ?? false
+    }
+}
+
+/// ADD WHAT THE FACTS ROW MISSES (2026-12-18, the website's sheet of 12-17):
+/// age, girth and height, always all three with ours filled in, so whoever
+/// knows better can correct one too. The small door to Suggest an edit, sent as
+/// the same row. Google Maps' "Suggest an edit" (CONVENTIONS.md, "The tree
+/// page: facts first").
+struct AddFacts: View {
+    let tree: Tree
+    let onSent: () -> Void
+
+    @Environment(Account.self) private var account
+    @Environment(\.dismiss) private var dismiss
+    @State private var age: String
+    @State private var girth: String
+    @State private var height: String
+    @State private var sending = false
+    @State private var failed = false
+
+    init(tree: Tree, onSent: @escaping () -> Void) {
+        self.tree = tree
+        self.onSent = onSent
+        _age = State(initialValue: tree.age ?? "")
+        _girth = State(initialValue: tree.girthCm.map(Sightings.metres) ?? "")
+        _height = State(initialValue: tree.heightCm.map(Sightings.metres) ?? "")
+    }
+
+    /// Age, girth and height in the order of the row.
+    nonisolated static func labels(age: Bool, girth: Bool, height: Bool) -> [String] {
+        [age ? String(localized: "Age", comment: "facts column heading: the tree's age") : nil,
+         girth ? String(localized: "Girth", comment: "facts column heading: trunk circumference") : nil,
+         height ? String(localized: "Height", comment: "facts column heading: how high the tree stands") : nil].compactMap { $0 }
+    }
+
+    /// What the Add spot names, or nil when we have all three. The age is the
+    /// feed's answer (Tree.ageMissing), never worked out here.
+    nonisolated static func missing(_ tree: Tree) -> String? {
+        let out = labels(age: tree.ageMissing == true, girth: tree.girthCm == nil, height: tree.heightCm == nil)
+        return out.isEmpty ? nil : list(out, language: Bundle.main.preferredLocalizations.first ?? "en")
+    }
+
+    /// "Age, girth and height": only the first with a capital, except in
+    /// German; British English for no comma before "and" (tree-facts.ts factList).
+    nonisolated static func list(_ labels: [String], language: String) -> String {
+        let f = ListFormatter()
+        f.locale = Locale(identifier: language.hasPrefix("en") ? "en_GB" : language)
+        let words = labels.enumerated().map { i, l in
+            i > 0 && !language.hasPrefix("de") ? l.lowercased(with: f.locale) : l
+        }
+        return f.string(from: words) ?? words.joined(separator: ", ")
+    }
+
+    var body: some View {
+        BrandSheet(
+            title: Self.list(Self.labels(age: true, girth: true, height: true),
+                             language: Bundle.main.preferredLocalizations.first ?? "en"),
+            message: String(localized: "Fill in or correct what you know. We check it before it goes on the page."),
+            buttons: [.primary(String(localized: "Send"), id: "facts-send") { send() }],
+            extra: { fields })
+    }
+
+    private var fields: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            VStack(spacing: 0) {
+                editField("Age, roughly") {
+                    TextField("How old is it?", text: $age).accessibilityIdentifier("facts-age")
+                }
+                Divider().overlay(Brand.hairline)
+                editField("Girth at chest height") {
+                    TextField("In metres. One hug is about 1.5 m.", text: $girth)
+                        .keyboardType(.decimalPad).accessibilityIdentifier("facts-girth")
+                }
+                Divider().overlay(Brand.hairline)
+                editField("Height") {
+                    TextField("In metres, roughly", text: $height)
+                        .keyboardType(.decimalPad).accessibilityIdentifier("facts-height")
+                }
+            }
+            .overlay(RoundedRectangle(cornerRadius: 16).stroke(Brand.hairline))
+            if failed {
+                Text("That did not go through. Try again in a moment.")
+                    .font(.footnote).foregroundStyle(Brand.dangerText)
+            }
+        }
+        .padding(.top, 18)
+    }
+
+    private func send() {
+        guard !sending else { return }
+        let lines = SuggestEdit.measureLines(tree: tree, age: age, girth: girth, height: height)
+        guard !lines.isEmpty else { dismiss(); return }
+        sending = true
+        failed = false
+        Task {
+            let ok = await SuggestEdit.post(tree: tree, lines: lines, at: nil, account: account)
+            sending = false
+            if ok { dismiss(); onSent() } else { failed = true }
+        }
     }
 }
 

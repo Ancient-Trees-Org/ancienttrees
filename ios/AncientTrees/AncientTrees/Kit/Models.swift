@@ -247,6 +247,9 @@ public struct Tree: Codable, Identifiable, Hashable, Sendable {
     public var ageFact: String? = nil
     /// The age in words where there is no number ("several centuries").
     public var ageWords: String? = nil
+    /// We do not know the age at all (lib/tree-facts.ts ageKnown): the facts
+    /// row's Add names it. Nil when known, or from an older feed.
+    public var ageMissing: Bool? = nil
     /// The address line under Getting there, the website's own.
     public var address: String? = nil
     /// Readers' Want to go saves, a count the feed carries (lib/saves.ts):
@@ -332,6 +335,7 @@ public struct Tree: Codable, Identifiable, Hashable, Sendable {
         case heightCm = "height_cm"
         case ageFact = "age_fact"
         case ageWords = "age_words"
+        case ageMissing = "age_missing"
         case address
         case saves
         case sid, seen

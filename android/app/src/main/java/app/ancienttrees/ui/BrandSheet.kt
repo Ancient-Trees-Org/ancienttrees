@@ -64,6 +64,8 @@ data class SheetButton(
     val tag: String? = null,
     /** SwiftUI's .disabled: dimmed and deaf, e.g. Add note with nothing typed. */
     val enabled: Boolean = true,
+    /** The sheet stays open under it: a Send that may fail (AddFacts). */
+    val stays: Boolean = false,
     val action: () -> Unit,
 )
 
@@ -206,7 +208,7 @@ fun BrandSheet(
                     verticalArrangement = Arrangement.spacedBy(12.dp),
                     modifier = Modifier.fillMaxWidth().padding(top = 22.dp),
                 ) {
-                    for (b in buttons) SheetButtonView(b.copy(action = { close(b.action) }))
+                    for (b in buttons) SheetButtonView(if (b.stays) b else b.copy(action = { close(b.action) }))
                 }
                 footnote?.let {
                     Text(

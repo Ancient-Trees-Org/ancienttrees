@@ -52,7 +52,12 @@ struct TreeDetail: View {
     /// Suggest an edit (Screens/EditTree.swift SuggestEdit), and whether this
     /// reader has a suggestion on this tree the judge has not closed yet.
     @State private var suggesting = false
-    @State private var suggestSignIn = false
+    /// The facts row's Add sheet (AddFacts), and which of the two a sign-in
+    /// was for.
+    @State private var addingFacts = false
+    private enum Suggestion: String, Identifiable { case edit, facts; var id: String { rawValue } }
+    @State private var suggestSignIn: Suggestion?
+    @State private var signedInFor: Suggestion?
     @State private var suggestionPending = false
     /// What the menu item they chose says, seeded into the report.
     @State private var reportOpening: String?
@@ -781,6 +786,7 @@ struct TreeDetail: View {
             if ProcessInfo.processInfo.arguments.contains("-speciespick") { choosingSpecies = true }
             if ProcessInfo.processInfo.arguments.contains("-edittree"), mine != nil { editingTree = true }
             if ProcessInfo.processInfo.arguments.contains("-suggestedit"), mine == nil { suggesting = true }
+            if ProcessInfo.processInfo.arguments.contains("-addfacts"), mine == nil { addingFacts = true }
             // A screen no argument can open is a screen that ships unseen, and
             // the viewer is a screen (appsweep.py says so in its own comment).
             if ProcessInfo.processInfo.arguments.contains("-photo") { showingPhoto = true }
@@ -1687,19 +1693,50 @@ struct TreeDetail: View {
         .accessibilityIdentifier(f.id)
     }
 
+    /// WHAT IS MISSING IS AN OFFER, NOT A GAP (Hidde, 2026-12-17; on the
+    /// website first): one spot in the row's own shape, "+ Add" over what we do
+    /// not have. The button reaches past its words to a finger's 44.
+    private func addCell(_ missing: String) -> some View {
+        Button { suggest(.facts) } label: {
+            VStack(alignment: .leading, spacing: 1) {
+                HStack(spacing: 5) {
+                    Image(systemName: "plus").font(.system(size: 13, weight: .bold))
+                    Text("Add").font(.system(size: 16, weight: .semibold))
+                }
+                .foregroundStyle(Brand.moss)
+                .frame(height: 25)
+                Text(missing)
+                    .font(.footnote)
+                    .foregroundStyle(Brand.inkSoft)
+                    .lineLimit(1)
+            }
+            .frame(minHeight: 44)
+            .contentShape(.rect)
+        }
+        .buttonStyle(.plain)
+        .accessibilityLabel(Text(verbatim: String(localized: "Add") + ": " + missing))
+        .accessibilityIdentifier("tree-add-facts")
+    }
+
     private var facts: some View {
         VStack(alignment: .leading, spacing: 0) {
             let row = factRow
-            if !row.isEmpty {
+            let missing = AddFacts.missing(tree)
+            if !row.isEmpty || missing != nil {
                 ViewThatFits(in: .horizontal) {
                     HStack(spacing: 20) {
                         ForEach(Array(row.enumerated()), id: \.element.id) { i, f in
                             if i > 0 { Rectangle().fill(Brand.hairline).frame(width: 1, height: 40) }
                             factCell(f)
                         }
+                        if let missing {
+                            if !row.isEmpty { Rectangle().fill(Brand.hairline).frame(width: 1, height: 40) }
+                            addCell(missing)
+                        }
                     }
                     VStack(alignment: .leading, spacing: 12) {
                         ForEach(row) { factCell($0) }
+                        if let missing { addCell(missing) }
                     }
                 }
                 .padding(.top, 4)
@@ -2425,7 +2462,13 @@ struct TreeDetail: View {
                 SuggestEdit(tree: tree, catalogue: catalogue, nearbySpecies: nearbySpecies, onSent: suggested)
                 .environment(account)
             }
-            .sheet(isPresented: $suggestSignIn, onDismiss: { if account.isSignedIn { suggesting = true } }) {
+            .sheet(isPresented: $addingFacts) {
+                AddFacts(tree: tree, onSent: suggested).environment(account)
+            }
+            .sheet(item: $suggestSignIn, onDismiss: {
+                if account.isSignedIn, let s = signedInFor { suggest(s) }
+                signedInFor = nil
+            }) { _ in
                 SignInSheet(reason: .feedback)
             }
             .task(id: account.isSignedIn) {
@@ -2435,6 +2478,16 @@ struct TreeDetail: View {
                 }
                 suggestionPending = await MyVotes.openSuggestion(tree: tree.id, token: token) ?? suggestionPending
             }
+    }
+
+    /// Every way into a suggestion asks for the account first, then opens what
+    /// was pressed.
+    private func suggest(_ what: Suggestion) {
+        guard account.isSignedIn else { signedInFor = what; suggestSignIn = what; return }
+        switch what {
+        case .edit: suggesting = true
+        case .facts: addingFacts = true
+        }
     }
 
     private func suggested() {
@@ -2561,6 +2614,12 @@ struct TreeDetail: View {
         }
     }
 
+    private var editRow: WorthItView.EditRow {
+        ownRow != nil
+            ? .init(label: "Edit tree", id: "there-edit-own") { editingTree = true }
+            : .init(label: "Suggest an edit", id: "there-suggest") { suggest(.edit) }
+    }
+
     /// GETTING THERE: ONE BLOCK WITH A HEADING, on both surfaces (Hidde,
     /// 2026-10-24: "the app section of getting there looks better, should we
     /// get that one in web as well?"; CONVENTIONS.md). The rows, icon left in
@@ -2576,10 +2635,14 @@ struct TreeDetail: View {
             accessLine(translation.shown(tree.howToRecognise), "eye", lines: 6)
             if showsAccess { accessLine(translation.shown(tree.access), "figure.walk") }
             accessLine(translation.shown(tree.transport), "tram.fill")
-            // Something's wrong is the last row here (Hidde, 2026-12-16).
-            WorthItView(tree: tree)
+            // Suggest an edit, then Something's wrong, are the last rows here
+            // (Hidde, 2026-12-16 and 2026-12-17).
+            AnyView(WorthItView(tree: tree, edit: editRow))
         }
         .font(.subheadline)
+        // A name on a plain stack is handed to everything in it, so its rows
+        // lost their own (2026-12-18, found by SignedOutWalk).
+        .accessibilityElement(children: .contain)
         .accessibilityIdentifier("tree-getting-there")
     }
 
@@ -3181,7 +3244,7 @@ struct TreeDetail: View {
             .accessibilityIdentifier("ours-menu-edit-own")
         } else {
             Button {
-                if account.isSignedIn { suggesting = true } else { suggestSignIn = true }
+                suggest(.edit)
             } label: {
                 Label("Suggest an edit", systemImage: "pencil")
             }

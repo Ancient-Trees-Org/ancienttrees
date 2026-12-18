@@ -10,8 +10,8 @@ from pathlib import Path
 
 SRC = Path(__file__).resolve().parent.parent / "ios/AncientTrees/AncientTrees/Screens/TreeDetail.swift"
 SECTIONS = ["header", "mineStatus", "suggestionCard", "factsBlock", "seasonsRow", "yourPhotos",
-            "story", "morePhotosRow", "notesSection", "gettingThere", "WorthItView(tree: tree)",
-            "discoverMore"]
+            "story", "morePhotosRow", "notesSection", "gettingThere", "WorthItView(tree: tree, edit: editRow)",
+            "whereNext", "facts", "photographerLine"]
 
 
 class TestTreeDetailDepth(unittest.TestCase):

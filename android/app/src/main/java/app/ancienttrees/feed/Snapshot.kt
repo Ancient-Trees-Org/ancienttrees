@@ -26,7 +26,8 @@ object Snapshot {
     // the first start a Dutch phone read every title in English again.
     // ATS8 (2026-12-16): height, the age as the page writes it, and the address.
     // ATS9 (2026-12-18): Photo.like, the heart of one picture.
-    private const val MAGIC = 0x41545339
+    // ATSA (2026-12-18): ageMissing, the Add spot's age.
+    private const val MAGIC = 0x41545341
 
     fun write(file: File, key: String, version: String, trees: List<Tree>) {
         val tmp = File(file.path + ".tmp")
@@ -144,7 +145,7 @@ object Snapshot {
         for (m in t.bestMonths) writeInt(m)
         opt(t.seasonKey)
         optInt(t.girthCm)
-        optInt(t.heightCm); opt(t.ageFact); opt(t.ageWords); opt(t.address)
+        optInt(t.heightCm); opt(t.ageFact); opt(t.ageWords); opt(t.address); writeBoolean(t.ageMissing)
         opt(t.sid)
         writeBoolean(t.seen != null)
         t.seen?.let { s ->
@@ -193,7 +194,7 @@ object Snapshot {
             story = story, storyLatin = latin, howToRecognise = recognise, url = url,
             precision = precision, photo = photo, saves = saves, mini = mini, photos = photos,
             seasonal = seasonal, bestMonths = months, seasonKey = opt(), girthCm = optInt(),
-            heightCm = optInt(), ageFact = opt(), ageWords = opt(), address = opt(),
+            heightCm = optInt(), ageFact = opt(), ageWords = opt(), address = opt(), ageMissing = readBoolean(),
             sid = opt(),
             seen = if (readBoolean()) {
                 val n = opt(); val sp = opt(); val a = opt(); val g = optInt()
