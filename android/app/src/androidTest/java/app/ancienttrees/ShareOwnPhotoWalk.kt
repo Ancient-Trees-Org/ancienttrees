@@ -12,7 +12,6 @@ import android.graphics.BitmapFactory
 import android.graphics.Canvas
 import android.graphics.Color
 import android.graphics.Paint
-import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.junit4.createEmptyComposeRule
 import androidx.compose.ui.test.onNodeWithTag
@@ -31,7 +30,6 @@ import org.junit.Test
 import org.junit.runner.RunWith
 
 @RunWith(AndroidJUnit4::class)
-@OptIn(ExperimentalTestApi::class)
 class ShareOwnPhotoWalk {
     @get:Rule val rule = createEmptyComposeRule()
     private val context = ApplicationProvider.getApplicationContext<Context>()
@@ -97,7 +95,11 @@ class ShareOwnPhotoWalk {
         }
         InstrumentationRegistry.getInstrumentation().addMonitor(watch)
         ActivityScenario.launch<MainActivity>(intent).use {
-            rule.waitUntilAtLeastOneExists(hasTestTag("tree-your-photo-share"), 60_000)
+            // On a slow machine the first look comes before the app has drawn
+            // anything, and Compose throws then instead of waiting (2026-12-18).
+            rule.waitUntil(60_000) {
+                runCatching { rule.onAllNodes(hasTestTag("tree-your-photo-share")).fetchSemanticsNodes().isNotEmpty() }.getOrDefault(false)
+            }
             rule.onNodeWithTag("tree-your-photo-share").performScrollTo().performClick()
             val ui = InstrumentationRegistry.getInstrumentation().uiAutomation
             val end = System.currentTimeMillis() + 15_000
