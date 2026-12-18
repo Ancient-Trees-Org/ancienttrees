@@ -83,7 +83,8 @@ class ShareOwnPhotoWalk {
     @Test
     fun share_your_photo_opens_the_share_sheet() {
         val intent = Intent(context, MainActivity::class.java)
-            .putExtra("args", arrayOf("-no-cover", "-no-wall", "-signed-in", "-mine-demo", "-mine-of=lon_001", "-open=tree:lon_001"))
+            .putExtra("args", arrayOf("-no-cover", "-no-wall", "-signed-in", "-mine-demo", "-mine-of=lon_001", "-open=tree:lon_001",
+                "-at=51.6323,-0.2002", "-no-location-ask"))
         // What is handed to the chooser, read as it starts: an open share sheet
         // alone passed on 2026-12-18 with the picture missing.
         var sent: Intent? = null
