@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 night run (third retry): nothing to write
+
+No product change. No claims stood; the one READY lead is still the Horn-Lehe camellia tip #2670 (no photograph in the database, the reader judge's). Own research is paused, so no verify pass. The iOS push run carrying the sign-in fix was still running; the Android dead-tap and Perth count bugs have no reproduction. Did not touch the 18 unvendored photographs (daily photos.yml) or the three stale branches.
+
 ## 2026-12-18 night run (second retry): still nothing to write
 
 No product change. Same picture as the first retry: no claims, the one READY lead (Horn-Lehe camellia tip #2670) still has no photograph in the database, so it was not written blind; the reader backlog is empty and sightings_inbox has nothing waiting. The failed iOS scheduled run (largest text size, sign-in terms overlap) is the one the fix below targets; its push run on main was still going, so the fix stays unverified. The one open app bug (Android dead tap) has no reproduction and waits for build 16.
