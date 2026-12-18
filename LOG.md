@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 night run (retry): nothing to write, shelf empty
+
+No product change. No claims stood. `leads.py --ready` lists one lead, the Horn-Lehe camellia tip #2670, which is a reader's tree still waiting for its photograph to reach the database (reader judge's, not a write pass). `passcheck.py --pending` holds only stale or duplicate research files, plus Wexford wxf_001, held because its pin sits in Bunclody, not Wexford town. Own research is paused, so no verify pass was started. The reader backlog was empty. The failing iOS scheduled run is covered by the sign-in fix logged above.
+
 ## 2026-12-18 night run: iOS sweep overlap on the sign-in wall (rung 2), fix unverified
 
 The iOS app's scheduled run failed three times in a row. The log shows one finding: at the largest text size on the iPhone SE, the new mail tick box ("Get our weekly tree mail...") overlaps the terms line by 18 points (signin-wall screen). I gave the terms line `fixedSize(vertical: true)` in SignIn.swift so it keeps the height its text needs. A Linux runner has no simulator, so I have not seen it render. The next ios.yml run is the check. If it still fails, the container probably needs to scroll or the box needs more room. Not touched: the open Android and Perth count bugs in code-audit.json (the Perth one waits for the reader to confirm), the 18 unvendored photographs and the three stale branches. Did not run prepare.py or the supply lanes this window.
