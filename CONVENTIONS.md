@@ -3587,7 +3587,7 @@ same dashed seal and chevron, reading "Become an ambassador" (Hidde chose
 the mockup and dropped "too"), and the sheet says "an" for "the". The
 automatic invitation (--invite-scan) went only to places nobody holds until
 2026-12-18 (Hidde: "cities can have multiple ambassadors so fix that ruling");
-since then a reader with three live trees in a held place is asked too.
+since then a reader with three live trees in any place gets the full question.
 
 **Smaller than the person (same day).** Hidde: "the second button should be
 smaller than the first one - also to give respect to the current ambassador",

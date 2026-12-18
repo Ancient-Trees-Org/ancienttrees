@@ -45,32 +45,53 @@ expect("the mail above the P.S. is unchanged",
        body.split("\nP.S.")[0] == sp.mail_for(PENDING, first=False)[1])
 expect("no seat, no P.S.", "P.S." not in sp.mail_for(PENDING, first=False)[1])
 
-# A place can have several ambassadors (Hidde, 2026-12-18: "cities can have
-# multiple ambassadors so fix that ruling").
+# Who is asked and how (Hidde, 2026-12-18): several ambassadors to a place, and
+# the full question for somebody with three trees, P.S. before or not.
+import datetime  # noqa: E402
 import tree_approved as ta  # noqa: E402
 import ambassador as amb  # noqa: E402
-import inspect  # noqa: E402
+DAY = datetime.date(2026, 12, 18)
 DOC = {"ambassadors": [{"place_slug": "copenhagen", "user_id": "somebody-else"}], "invited": []}
 ta.load = lambda path, default: DOC
 ta.people.ref = lambda u: u
 ta.people.uid = lambda u: u
-ta._CONTRIBUTIONS = {("r3", "copenhagen"): [1, 2, 3], ("r2", "copenhagen"): [1, 2]}
-expect("three trees in a place that has an ambassador: asked", ta.seat_open("r3", "copenhagen"))
-expect("two trees in a place that has an ambassador: not asked", not ta.seat_open("r2", "copenhagen"))
-expect("a place nobody holds asks as before", ta.seat_open("r2", "bilbao"))
-DOC["invited"] = [{"user_id": "r3", "place_slug": "copenhagen"}]
-expect("never asked twice for the same place", not ta.seat_open("r3", "copenhagen"))
-DOC["invited"] = [{"user_id": "r3", "place_slug": "*"}]
-expect("somebody who said no to the role is never asked", not ta.seat_open("r3", "copenhagen"))
-DOC["invited"] = []
+ta._CONTRIBUTIONS = {("r3", "copenhagen"): [1, 2, 3], ("r2", "copenhagen"): [1, 2],
+                     ("r3", "florianopolis"): [1, 2, 3, 4], ("r2", "florianopolis"): [1]}
+
+
+def kind(u, s, *invited):
+    DOC["invited"] = [dict({"user_id": u, "date": "2026-11-22"}, **i) for i in invited]
+    return ta.seat_kind(u, s, today=DAY)
+
+
+PS = {"place_slug": "florianopolis", "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"}
+FULL = {"place_slug": "florianopolis", "note": amb.INVITE_ASKED_NOTE}
+expect("three trees in a held place: the full question", kind("r3", "copenhagen") == "ask")
+expect("two trees in a held place: nothing", kind("r2", "copenhagen") is None)
+expect("first trees in an open place: the P.S.", kind("r2", "bilbao") == "ps")
+expect("Florianopolis: a P.S. does not close the full question", kind("r3", "florianopolis", PS) == "ask")
+expect("a P.S. is not repeated", kind("r2", "florianopolis", PS) is None)
+expect("the full question goes once", kind("r3", "florianopolis", PS, FULL) is None)
+expect("an older invitation counts as the full question",
+       kind("r3", "florianopolis", {"place_slug": "florianopolis"}) is None)
+expect("a no stays a no", kind("r3", "florianopolis", dict(PS, closed={"why": "no"})) is None)
+expect("a no to the role stays a no", kind("r3", "florianopolis", {"place_slug": "*"}) is None)
+expect("one full question at a time",
+       kind("r3", "copenhagen", dict(FULL, date="2026-12-17")) is None)
 DOC["ambassadors"].append({"place_slug": "paris", "user_id": "r3"})
-expect("an ambassador elsewhere is not asked in a P.S.", not ta.seat_open("r3", "copenhagen"))
-_, held_body = sp.mail_for(PENDING, first=False, seat_place="Bilbao", seat_held=True)
-expect("the P.S. never says a held place is still looking", "still looking" not in held_body)
-expect("the P.S. asks for an ambassador, not the ambassador", "be an ambassador for Bilbao" in held_body)
-held_ok, held_why = sp.mailcheck_ok(held_body)
-expect("mailcheck passes the P.S. for a held place" + ("" if held_ok else f": {held_why}"), held_ok)
-expect("--invite-scan no longer skips a held place", "slug in covered" not in inspect.getsource(amb.invite_scan))
+expect("an ambassador elsewhere is not asked", kind("r3", "florianopolis") is None)
+DOC["ambassadors"].pop()
+did, question = ta.ambassador_ask("r3", "florianopolis", "Florianópolis")
+expect("it says what they did", did == "Your photos are on the pages of four trees in Florianópolis now, more than anybody else's")
+expect("open place: our ambassador", "be our ambassador for Florianópolis" in question)
+ta._CONTRIBUTIONS[("r9", "copenhagen")] = [1, 2, 3]
+did2, question2 = ta.ambassador_ask("r3", "copenhagen", "Copenhagen")
+expect("a tie never claims the most", "anybody" not in did2)
+expect("held place: an ambassador", "be an ambassador for Copenhagen" in question2)
+_, full_body = sp.mail_for(PENDING, first=True, seat_place="Bilbao", full_ask=(did, question))
+expect("one ask in the mail: no P.S., no tree ask", "P.S." not in full_body and "another old tree" not in full_body)
+full_ok, full_why = sp.mailcheck_ok(full_body)
+expect("mailcheck passes the mail with the full question" + ("" if full_ok else f": {full_why}"), full_ok)
 
 was = sp.AMBASSADOR_PS
 sp.AMBASSADOR_PS = False

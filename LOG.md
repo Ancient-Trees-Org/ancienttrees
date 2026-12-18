@@ -4,7 +4,7 @@
 
 ## 2026-12-18 session: a place can have several ambassadors, in the mails too
 
-Readers with three live trees in a city that already has an ambassador are now asked as well (Hidde: "cities can have multiple ambassadors so fix that ruling"). Until today the mails skipped every city somebody already looked after, so some of the most active readers were never asked. The P.S. has its own words for such a city, because "still looking for an ambassador" is untrue there. The story is in DECISIONS.md.
+Readers with three live trees in a city now get a real question to become its ambassador, also where somebody already is (Hidde: "cities can have multiple ambassadors so fix that ruling", "het systeem moet beter"). Until today the most active readers got one P.S. line on their first day, or nothing at all when the city had an ambassador. A no is recorded and never asked again. The story is in DECISIONS.md.
 
 ## 2026-12-20 Taps in the weekly mail are counted (session)
 
