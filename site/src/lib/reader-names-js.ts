@@ -149,6 +149,10 @@ export const READER_NAMES_JS = `
       like.setAttribute('data-photo-like', slot.getAttribute('data-heart') || String(r.photo_id).toLowerCase());
       slot.appendChild(like);
     });
+    // No public name came back: the line gives its room back (2026-12-18).
+    document.querySelectorAll('figcaption.pc-named').forEach(function(c) {
+      if (!c.querySelector('.rn-byline')) c.classList.remove('pc-named');
+    });
     if (window.atPhotoLikes) window.atPhotoLikes.load();
   }
   function start() {

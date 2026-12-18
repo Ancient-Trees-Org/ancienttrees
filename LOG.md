@@ -23,6 +23,10 @@
 - No database change. What a reader sends arrives as before, as a "suggested edit" the reader judge reads.
 - Open: the iPhone and Android apps have the menu but not the row under Getting there; next build.
 
+## 2026-12-18 session: who took the photo, and a heart for it, back on the tree page
+
+Under the photograph on a tree's page stands who took it, when, and the heart to thank them, right beside the name (Hidde: "naast de naam zetten"). Since 16 December that waited behind a tap on the photograph. The line changes as you swipe; a photograph from an open archive shows its credit there instead. The website has it with this deploy, the iPhone and Android with their next build.
+
 ## 2026-12-18 iPhone: My trees' map goes to your trees
 
 Hidde's screenshot of a one-tree collection showed the tree in the list and a map without its pin. The map took its one opening shot at the phone's location while the account was still loading, and never moved when the trees arrived. It now aims once more, at the trees, when they land; never after somebody moved the map or opened a tree. Reproduced and fixed on the iPhone simulator with trees that arrive eight seconds late (`-collected-after=8`). Android already did this by its code (MyTrees.kt `frame`); it was not run again. In the next iPhone build, nothing uploaded.

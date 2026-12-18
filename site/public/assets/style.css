@@ -4796,3 +4796,23 @@ body:has(.tree-page) { padding-bottom: calc(70px + env(safe-area-inset-bottom));
   body:has(.tree-page) { padding-bottom: 0; }
   body:has(.tree-page) footer { padding-bottom: 96px; }
 }
+
+/* WHO TOOK THE PHOTOGRAPH, one line under it: face, name, when, and the heart
+   right beside them at every width (Hidde, 2026-12-18: "ik zou alleen het
+   hartje niet rechts uitlijnen, maar naast de naam zetten"). */
+.tree-page .tree-photo.tree-hero > figcaption.pc-named { position: static; display: flex; align-items: center; min-height: 32px;
+  margin: 8px 0 0; text-align: left; line-height: 1.3; }
+.pc-named .pc-credit { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.pc-named .rn-byline { display: flex; gap: 6px; font-size: 14px; }
+.pc-named .rn-photo { min-width: 0; min-height: 32px; display: inline-flex; align-items: center; }
+.pc-named .rn-by { gap: 8px; }
+.pc-named .nfv-av { width: 24px; height: 24px; font-size: 13px; }
+.tree-photo.tree-hero .pc-named .nfv-av img { width: 24px; height: 24px; max-width: none; aspect-ratio: auto; border-radius: 0; object-fit: cover; }
+.pc-named .rn-byline .rn-name { font-weight: 600; color: var(--ink); }
+.pc-named .nfv-when { font-size: 13px; }
+.pc-named .photo-like svg { width: 20px; height: 20px; }
+.pc-named .pl-count { font-size: 14px; }
+.td-show-map figcaption.pc-named { visibility: hidden; }
+@media (max-width: 899px) {
+  .tree-page .tree-photo.tree-hero > figcaption.pc-named { padding: 0 16px; margin-bottom: -10px; }
+}
