@@ -2278,8 +2278,10 @@
    "file": "scripts/reader_extras.py:277",
    "summary": "A screenshot and a neighbour tree's photograph stood on the Elephant-Trunk Fig of Tilaran; 17 more photographs were on a wrong page",
    "first_seen": "2026-12-18",
-   "status": "open",
-   "found_by": "hidde"
+   "status": "fixed",
+   "found_by": "hidde",
+   "test": "scripts/test_photo_checks.py",
+   "fixed_in": "697bd2f21"
   }
  ]
 }
