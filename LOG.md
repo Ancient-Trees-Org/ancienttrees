@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 night run (third attempt): same empty shelf, nothing shipped
+
+- Pulled, no claims stood. Re-checked the one READY lead (Horn-Lehe camellia, tip #2670): still no photograph in the database, `reader_backlog.py --unjudged` shows 0 waiting, so the reader judge has nothing open and a write pass would be blind. Left it for the intake.
+- Own research is paused and the other rungs are empty, so 0 trees shipped. Still open: `leads.py --ready` should skip a lead whose reason says it was not judged blind.
+
 ## 2026-12-18 night run (retry, later attempt): nothing to ship, claims clear
 
 - No claims stood. The one READY lead (Horn-Lehe camellia, tip #2670) is a false positive: its photograph never reached the database and the reader judge's verdict says "not judged blind", so a write pass correctly refused it. `leads.py --ready` should treat a lead whose reason says that as blocked.
