@@ -79,7 +79,8 @@
           "source": "contributor",
           "contributor_user_id": "p_24edc9a8bd5f07a00e0b3133",
           "sighting_id": "0b414558-8782-4832-839f-d51b2893b13a",
-          "note": "Photographed by a reader and sent through the app (2020-02-16); a viewing pass approved it on 2026-11-17: The tree's own sign in front of its trunk: Halls Totara, Podocarpus hallii, girth at chest height 8.31 m, approximate age 1000 years. Belongs on the page behind the lead, never leading it. Species seen: the sign names Halls Totara; behind it a massive trunk with peeling grey and red-brown stringy bark. Fits the description: the huge mossy trunk in wet forest behind the sign, same reader and walk as the lead photograph.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "note": "Photographed by a reader and sent through the app (2020-02-16); a viewing pass approved it on 2026-11-17: The tree's own sign in front of its trunk: Halls Totara, Podocarpus hallii, girth at chest height 8.31 m, approximate age 1000 years. Belongs on the page behind the lead, never leading it. Species seen: the sign names Halls Totara; behind it a massive trunk with peeling grey and red-brown stringy bark. Fits the description: the huge mossy trunk in wet forest behind the sign, same reader and walk as the lead photograph.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "sign_subject": true
         }
       ],
       "girth_cm": 831

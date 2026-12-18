@@ -270,8 +270,14 @@ def drop_public_copies(sightings, k):
             paths = [p for p in paths if p]
             if paths:
                 call("/storage/v1/object/shared-sightings", k, "DELETE", {"prefixes": paths})
-            # The Feed post shows the sighting's own photograph, never an extra.
-            feed = [] if extra else (call("/rest/v1/feed?select=key,photo_url&key=eq.%s" % base.lower(), k) or [])
+            # The Feed post shows the best frame of the send, so an extra can be
+            # its picture (feed_publish.best_frame, 2026-12-18), and the bucket
+            # can still hold a copy of a frame the post no longer shows.
+            own = base.lower() + ("-x%d" % extra if extra else "") + ".jpg"
+            call("/storage/v1/object/feed", k, "DELETE", {"prefixes": [own, "s/" + own, "mail/" + own]})
+            feed = call("/rest/v1/feed?select=key,photo_url&key=eq.%s" % base.lower(), k) or []
+            if extra:
+                feed = [f for f in feed if urllib.parse.unquote(f.get("photo_url") or "").endswith("/" + own)]
             for f in feed:
                 call("/rest/v1/feed?key=eq.%s" % urllib.parse.quote(f["key"]), k, "PATCH", {"hidden": True})
                 u = f.get("photo_url") or ""

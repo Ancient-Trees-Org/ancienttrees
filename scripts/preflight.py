@@ -3870,9 +3870,10 @@ def check_photo_fields_reach_the_site():
     # check_a_given_photo_records_the_yes().
     # people_subject: people posing are the subject; a stand-in lead only,
     # read by feed_publish.py to keep it off the feed (Hidde, 2026-12-10).
+    # sign_subject: the same for a sign or plaque (Hidde, 2026-12-18).
     bookkeeping = {"sighting_id", "held_reason", "caption", "commons_file",
                    "approved_by", "approved_on", "live_first_on", "permission", "taken_month_basis",
-                   "lead_since", "people_subject"}
+                   "lead_since", "people_subject", "sign_subject"}
     seen = {}
     for path in sorted(glob.glob(os.path.join("data", "cities", "*.json"))):
         with open(path, encoding="utf-8") as fh:
@@ -3889,7 +3890,8 @@ def check_photo_fields_reach_the_site():
 
 
 def check_posed_people_never_lead_over_the_tree(cities_dir=None):
-    """People posing in front of a tree (photo field `people_subject`) may lead
+    """People posing in front of a tree (photo field `people_subject`), or its
+    sign (`sign_subject`, Hidde, 2026-12-18), may lead
     a page only while no photograph of the tree itself is on file (Hidde,
     2026-12-10, Rob McBride's group shots: "mss is het prima voor nu maar als
     opvulling", "nooit als header tenzij als eerste"). Fix with
@@ -3905,14 +3907,17 @@ def check_posed_people_never_lead_over_the_tree(cities_dir=None):
         slug = os.path.splitext(os.path.basename(path))[0]
         for t in city.get("trees") or []:
             lead = t.get("photo") or {}
-            if not lead.get("people_subject"):
+            what = ("people posing in front of the tree" if lead.get("people_subject")
+                    else "the tree's sign" if lead.get("sign_subject") else None)
+            if not what:
                 continue
             better = [i for i, x in enumerate(t.get("photos") or [], 1)
-                      if x and x.get("url") and not x.get("people_subject") and is_unique(x)
+                      if x and x.get("url") and not x.get("people_subject")
+                      and not x.get("sign_subject") and is_unique(x)
                       and x.get("status") in (None, "approved")]
             if better:
-                out.append(f"FAIL {slug}/{t.get('id')}: the lead shows people posing in front of the "
-                           f"tree while gallery photograph {better[0]} shows the tree itself. Run "
+                out.append(f"FAIL {slug}/{t.get('id')}: the lead shows {what} "
+                           f"while gallery photograph {better[0]} shows the tree itself. Run "
                            f"python3 scripts/lead_photo.py --swap {slug} {t.get('id')} {better[0]} "
                            f"\"tree as the subject\".")
     return out

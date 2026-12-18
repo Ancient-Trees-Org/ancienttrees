@@ -355,7 +355,8 @@
           "source": "contributor",
           "contributor_user_id": "p_308cc43e79e474818099fff4",
           "sighting_id": "2c29b653-f9b7-4e11-8ab1-4e5c8dfb6f68-extra-2",
-          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-27 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-27 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "sign_subject": true
         }
       ]
     }

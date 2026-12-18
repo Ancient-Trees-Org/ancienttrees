@@ -42,6 +42,10 @@ def main():
     assert run(city(posed, [stock])) == [], "a reader lead is never swapped for stock"
     assert run(city(posed, [dict(tree, status="held")])) == [], "a held photo does not count"
 
+    sign = dict(READER, url="u/d.jpg", sighting_id="d", sign_subject=True)
+    assert len(run(city(sign, [tree]))) == 1, "a sign never leads over a tree photo (2026-12-18)"
+    assert run(city(sign, [posed])) == [], "nothing on file shows the tree itself"
+
     rows = feed_publish.collect(places=[("testville", city(tree, [posed]))], mine=set(), ok={})
     assert "a" not in rows and "b" in rows, rows.keys()
     rows = feed_publish.collect(places=[("testville", dict(city(posed, []), trees=[dict(

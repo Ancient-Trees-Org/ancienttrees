@@ -62,6 +62,38 @@ def test_a_commons_photo_is_not_a_readers():
     assert fp.collect(city(t), mine=set(), ok={}) == {}
 
 
+def test_a_sign_is_never_a_post():
+    # Hidde, 2026-12-18: the Auteuil terebinth's board stood in the Feed as a
+    # card of its own, beside the same reader's photograph of the tree.
+    t = tree("a_008", found_by_reader={"sighting_id": "s8"}, photo=photo("s8"),
+             photos=[photo("s9", sign_subject=True)])
+    off = {}
+    rows = fp.collect(city(t), mine=set(), ok={}, off=off)
+    assert list(rows) == ["s8"] and list(off) == ["s9"]
+
+
+def test_a_sign_sent_with_the_tree_shows_the_tree():
+    t = tree("a_009", photo=photo("z1", who="p_other"),
+             photos=[photo("s10", sign_subject=True), photo("s10-extra-1", sign_subject=True),
+                     photo("s10-extra-2")])
+    rows = fp.collect(city(t), mine=set(), ok={})
+    assert rows["s10"]["_photo"]["sighting_id"] == "s10-extra-2"
+    assert fp.picture_name("s10", rows["s10"]["_photo"]) == "s10-x2.jpg"
+
+
+def test_the_post_shows_the_pages_lead_when_it_was_sent_along():
+    t = tree("a_010", found_by_reader={"sighting_id": "s11"}, photo=photo("s11-extra-1"),
+             photos=[photo("s11")])
+    rows = fp.collect(city(t), mine=set(), ok={})
+    assert list(rows) == ["s11"] and rows["s11"]["_photo"]["sighting_id"] == "s11-extra-1"
+
+
+def test_never_another_persons_photograph_under_this_name():
+    t = tree("a_011", photo=photo("s12", who="p_a"), photos=[photo("s13", who="p_b", sign_subject=True)])
+    rows = fp.collect(city(t), mine=set(), ok={})
+    assert list(rows) == ["s12"]
+
+
 def test_a_row_waits_until_its_page_opens():
     # 2026-11-29: tiles in New from visitors led to a 404 for the twenty
     # minutes between the judge's commit and the deploy.

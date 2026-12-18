@@ -457,7 +457,8 @@
         "lead_since": {
           "date": "2026-12-06",
           "why": "Old CC 2.0/3.0 stock photo removed; a reader's photograph leads (Hidde, 2026-12-06)"
-        }
+        },
+        "sign_subject": true
       },
       "verify_notes": "2026-12-08 note check (given): a visitor's note gives three stem girths measured in 2026: 265, 225 and 209 cm, and says it is a female tree; girth_cm is now the biggest stem (was 189)."
     },
@@ -511,7 +512,8 @@
           "source": "contributor",
           "contributor_user_id": "p_fdf05702bb8b7818e0c98b4d",
           "sighting_id": "fe804fae-60b4-478c-b03f-bffecad2d999",
-          "note": "Photographed by a reader and sent through the app (2026-06-02); a viewing pass approved it on 2026-11-19: Viewed 2026-11-19: the trunk with its Pomnik Przyrody plaque and registry tag; the tree's own sign, kept behind the lead. Species seen: thuja bark. Fits the description: plaque on the trunk.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "note": "Photographed by a reader and sent through the app (2026-06-02); a viewing pass approved it on 2026-11-19: Viewed 2026-11-19: the trunk with its Pomnik Przyrody plaque and registry tag; the tree's own sign, kept behind the lead. Species seen: thuja bark. Fits the description: plaque on the trunk.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "sign_subject": true
         }
       ]
     }

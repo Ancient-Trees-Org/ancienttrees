@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 session: no more signs as cards in the Feed
+
+Hidde saw the board of the Auteuil terebinth as its own card in the Feed and asked for the best photograph of the tree instead, as on the tree's page. The Feed now shows, of the photographs somebody sent together, the one that leads the tree's page, and never a sign. A send with only a sign gets no card, because the alternative was another person's photograph under this person's name; the sign stays in the tree's gallery. 18 sign photographs already on the site were looked at and marked (`sign_subject`). About 30 older cards switch to the better photograph that already leads their page. Web and both apps read the same feed, so no app build is needed. The judge can no longer approve a photograph whose words name a sign without saying whether the sign is the subject. A share nobody has judged yet can still show a sign until the judge gets to it.
+
 ## 2026-12-18 reader judge: the Ruth Witness Tree live near Franklin, Tennessee
 
 - **Ruth Witness Tree** (`franklin-tennessee/fwo_005`). It came through the app from the reader who sent Franklin's other four trees. It is a chinkapin oak that Ruth Osburn saved from a housing development in 2022. Their note said "Arlington, TN", but the Tennessee Urban Forestry Council's page and a news report both put it in the Highland Park subdivision of Arrington, Williamson County, about 15 km east of Franklin. The council gives about 340 years and 227 inches round, which fits the reader's 576 cm. Those figures are on the page as the council's. Their photograph leads (December, bare crown). The pin was placed by hand, so it stays approximate. The park belongs to the homeowners' association, and the access line says we do not know whether it is open to everyone. Franklin's intro, meta and question text now name five trees.

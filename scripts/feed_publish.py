@@ -13,6 +13,15 @@ Reads the city files as committed, which hold only what the judge put live:
   names its outcome), so the feed shows nothing the judge has not looked at;
 * never our own accounts (data/our-accounts.json).
 
+THE PICTURE IS THE TREE, NEVER ITS SIGN (Hidde, 2026-12-18, the Auteuil
+terebinth's board as a card of its own: "nooit het bordje als foto ... maar de
+beste foto van de boom"). Of the photographs somebody sent together, the post
+shows the page's lead when it is one of them, else the main one, else the
+first that shows the tree (best_frame). A send that holds only a sign
+(`sign_subject` on the photo) or people posing (`people_subject`) is no post:
+never another person's photograph under this one's name. Its row is written
+hidden, or feed() would go on showing the unjudged share for 14 days.
+
 Each row carries the tree's name, place, pin and page, and a copy of the
 picture (800 px wide) in the public `feed` bucket, so a tile needs nothing
 from the build. A row whose photograph or tree is gone from the data (a
@@ -168,8 +177,35 @@ def trees():
     return list(out.values())
 
 
-def collect(places=None, mine=None, ok=None):
-    """{key: row} for everything that belongs in the feed today."""
+def shows_the_tree(p):
+    """False for a photograph whose subject is a sign or people posing."""
+    return not (p.get("sign_subject") or p.get("people_subject"))
+
+
+def best_frame(main, pics):
+    """The photograph that stands for what was sent with `main`, or None.
+
+    `pics` is the page's order, lead first. Only frames of the same send
+    ("<sighting id>" and "<sighting id>-extra-<n>") are candidates."""
+    sid = main.get("sighting_id")
+    frames = [p for p in pics if sid and not p.get("unlinked")
+              and (p.get("sighting_id") == sid or (p.get("sighting_id") or "").startswith(f"{sid}-extra-"))
+              and p.get("contributor_user_id") == main.get("contributor_user_id")] or [main]
+    lead_first = [p for p in frames if p is pics[0]]
+    return next((p for p in lead_first + [main] + frames if shows_the_tree(p)), None)
+
+
+def picture_name(key, photo):
+    """The file in the bucket: a further frame gets a name of its own, so a
+    cached copy of the old picture never stands in for it."""
+    m = __import__("re").search(r"-extra-(\d+)$", photo.get("sighting_id") or "")
+    return key.replace(":", "-") + (f"-x{m.group(1)}" if m else "") + ".jpg"
+
+
+def collect(places=None, mine=None, ok=None, off=None):
+    """{key: row} for everything that belongs in the feed today. `off`, a dict,
+    receives the judged sends that show no tree, for their hidden rows."""
+    off = {} if off is None else off
     mine = ours() if mine is None else mine
     ok = judged() if ok is None else ok
     rows = {}
@@ -188,14 +224,16 @@ def collect(places=None, mine=None, ok=None):
                 sid = fbr.get("sighting_id")
                 lead = next((p for p in pics if sid and p.get("sighting_id") == sid), None) \
                     or next((p for p in pics if p.get("source") == "contributor"), None)
-                if lead and lead.get("contributor_user_id") not in mine and not lead.get("people_subject"):
+                if lead and lead.get("contributor_user_id") not in mine:
                     key = sid or f"tree:{t['id']}"
-                    rows[key] = dict(base, key=key, kind="tree", sighting_id=sid,
-                                     _photo=lead, _day=fbr.get("date") or ok.get(sid)
+                    shot = best_frame(lead, pics)
+                    (rows if shot else off)[key] = dict(
+                                     base, key=key, kind="tree", sighting_id=sid,
+                                     _photo=shot or lead, _day=fbr.get("date") or ok.get(sid)
                                      or lead.get("live_first_on") or note_day(lead))
             for p in pics:
                 sid = p.get("sighting_id")
-                if p.get("source") != "contributor" or not sid or sid in rows:
+                if p.get("source") != "contributor" or not sid or sid in rows or sid in off:
                     continue
                 # One post per send, as Strava shows one activity with all its
                 # photos: a second frame ("<uuid>-extra-1") is not a post.
@@ -203,13 +241,13 @@ def collect(places=None, mine=None, ok=None):
                     continue
                 if p.get("contributor_user_id") in mine or p.get("unlinked"):
                     continue
-                # People posing in front of the tree are a stand-in on the
-                # page, never a post (Hidde, 2026-12-10: "dus niet op de feed zetten").
-                if p.get("people_subject"):
-                    continue
                 if p.get("live_first_on") and sid not in ok:
                     continue
-                rows[sid] = dict(base, key=sid, kind="photo", sighting_id=sid, _photo=p,
+                # People posing are a stand-in on the page, never a post (Hidde,
+                # 2026-12-10: "dus niet op de feed zetten"); a sign neither.
+                shot = best_frame(p, pics)
+                (rows if shot else off)[sid] = dict(
+                                 base, key=sid, kind="photo", sighting_id=sid, _photo=shot or p,
                                  _day=ok.get(sid) or p.get("live_first_on") or note_day(p))
     return rows
 
@@ -299,11 +337,12 @@ def main():
     if args.small:
         key = people.service_key()
         return backfill_small(key) if key else 0
-    rows = collect()
+    off = {}
+    rows = collect(off=off)
     kinds = {}
     for r in rows.values():
         kinds[r["kind"]] = kinds.get(r["kind"], 0) + 1
-    print(f"feed: {len(rows)} rows belong ({kinds})")
+    print(f"feed: {len(rows)} rows belong ({kinds}), {len(off)} send(s) show no tree")
     key = people.service_key()
     if args.dry or not key:
         if not key:
@@ -318,7 +357,9 @@ def main():
     new, failed, waiting = [], 0, []
     for k, r in rows.items():
         old = have.get(k)
-        if old and old.get("photo_url") and not old.get("hidden"):
+        name = picture_name(k, r["_photo"])
+        same = urllib.parse.unquote((old or {}).get("photo_url") or "").endswith("/" + name)
+        if old and same and not old.get("hidden"):
             # The link follows the tree (an app-only tree that got its page,
             # a renamed one), once the new link opens.
             if old.get("url") != r["url"] and page_is_live(r["url"]):
@@ -332,7 +373,8 @@ def main():
                 _req(f"/rest/v1/feed?key=eq.{urllib.parse.quote(k)}", key, method="PATCH",
                      body={"published_at": at_noon(day)}, headers={"Prefer": "return=minimal"})
             continue
-        if not page_is_live(r["url"]):
+        # A post already up keeps its place while only its picture changes.
+        if not (old and not old.get("hidden")) and not page_is_live(r["url"]):
             waiting.append(k)
             continue
         src = local_file(r["_photo"].get("url"))
@@ -341,8 +383,8 @@ def main():
             continue
         try:
             data, w, h = small_jpeg(src)
-            url = upload(key, f"{k.replace(':', '-')}.jpg", data)
-            upload(key, f"s/{k.replace(':', '-')}.jpg", small_copy(data))
+            url = upload(key, name, data)
+            upload(key, f"s/{name}", small_copy(data))
         except Exception as e:  # one bad file never stops the rest
             print(f"  could not upload {k}: {e}")
             failed += 1
@@ -383,6 +425,20 @@ def main():
                  headers={"Prefer": "resolution=merge-duplicates,return=minimal"})
     except urllib.error.HTTPError as e:
         print(f"feed: trees not written ({e.code}); is supabase/feed-live.sql pasted?")
+    # A judged send that shows no tree gets a hidden row: without one feed()
+    # takes it for a share nobody looked at and shows it all the same.
+    quiet = []
+    for k, r in off.items():
+        if k in have or not UUID.match(k):
+            continue
+        row = {c: r[c] for c in ("key", "kind", "tree_id", "sighting_id", "tree_name", "place",
+                                 "url", "latitude", "longitude")}
+        row.update(user_id=people.uid(r["_photo"].get("contributor_user_id")), hidden=True,
+                   published_at=at_noon(r.get("_day")) or now)
+        quiet.append(row)
+    if quiet:
+        _req("/rest/v1/feed?on_conflict=key", key, method="POST", body=quiet,
+             headers={"Prefer": "resolution=merge-duplicates,return=minimal"})
     gone = [k for k, r in have.items() if k not in rows and not r.get("hidden")]
     for k in gone:
         _req(f"/rest/v1/feed?key=eq.{urllib.parse.quote(k)}", key, method="PATCH",
