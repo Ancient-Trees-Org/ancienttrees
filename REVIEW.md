@@ -23,6 +23,15 @@ Nothing new in the code. (Pattern sweep of force unwraps, `[0]`, `!!`, GlobalSco
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-18
+
+Friday, no Monday duties. Last 24 hours: reader-judge commits (Kennett Square ginkgo, Denver Shakespeare Elm photo and plaque, Paris terebinth sign photo), seven species intros, a pagegaps fix. Built site: no em dashes or banned words in the changed pages or species files.
+- WARN site/dist/collections/ancient-oaks-of-europe.html and europes-most-remarkable-yews.html: "every coordinate verified" still on the page while about a third of pins are approximate. Hard rule 2 (faked precision). Standing since 2026-12-15, third day.
+- WARN data/cities/denver.json dnv_001 (Shakespeare Elm): species field says "Wych Elm (Ulmus glabra)" while the story says the species is unconfirmed and to "read it as an elm". The page contradicts itself; either label the species "Elm (Ulmus sp.)" per "unknown species: publish and ask" or drop the doubt sentence. The story also ends a paragraph on what is not known (Stories rule).
+- NOTE data/species/northern-rata.json intro: "the Department of Conservation's sign gives another 13 metres around the base" is ungrammatical ("gives another" reads as a second figure); suggest "gives 13 metres around the base and 800 to 1,000 years".
+- NOTE data/species/terebinth.json intro: "sap was the first source of turpentine" is a superlative with no source named in the file; "That is why the City of Paris classes..." is a bridge claim (a shrub species being rare in tree form is not the Paris register's stated reason). Blueprint P-rules / no bridge claims.
+- NOTE health: iOS app red on its schedule 3 runs in a row; already rung 2, not re-diagnosed.
+
 ## 2026-12-17
 
 Thursday, no Monday duties. Last 24 hours: reader-judge, night-run log and run-health commits, a smoke_test.py flag change, one "record when each page last changed" script change; no city data, site or app source changed. Built site: no em dashes in any html; banned words appear only inside source URLs (Connemara, Tsitsikamma, Los Angeles), not in prose.
