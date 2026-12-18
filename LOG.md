@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 reader judge: two empty reports closed, nothing else waiting
+
+- **The Ruth Witness Tree, Franklin (fwo_005)**: two "something else" reports a minute apart (1000219, 1000220) carried no detail, no coordinate and no words, on the tree a reader added today. Nothing to act on, so both closed `holds` with no mail; a detail sent later brings them back to the list.
+- Nothing else was waiting: no copyright notices, queued photos, new reader trees, tips, note checks, reader edits or feedback. `reader_backlog.py --unjudged` read 0 at the start and the end. The 12 old `lead` rows in _sightings.json are our own account's and September leads, untouched as before.
+
 ## 2026-12-18 reader judge: two mail replies acted on
 
 - **Elephant-Trunk Fig of Tilarán (tlr_001) has its photograph back**: its reader answered this afternoon's question by mail ("Yes, I took it"), so the banded photo is the lead again (bars rule allowed for 00fd8d2f, file and manifest row restored). Its two other banded photos stay off; the question only named the lead.
