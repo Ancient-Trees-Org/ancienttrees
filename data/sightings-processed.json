@@ -12224,6 +12224,12 @@
    "date": "2026-12-18",
    "tree_id": "ess_001",
    "reason": "duplicate: the same photograph is already on the page as the third further photograph of this send (ess_001 ...-8a48bb52-x3), put up in the previous run"
+  },
+  "85d68b74-0772-46d6-8d4f-3ed65f65a115": {
+   "outcome": "held",
+   "date": "2026-12-18",
+   "tree_id": "lon_001",
+   "reason": "Sent from apptest, the app's UI-test account (ours), named Demo, for the Totteridge Yew: the photograph shows a huge broadleaf evergreen, a camphor by its leaves and bark, on a grassy mound with a small wooden shrine, a stone lantern and a wooden rail fence, so another tree, not a hollow propped yew"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 reader judge: one test photo, no reader work
+
+No product change. The only waiting photograph (85d68b74) came from apptest, the app's UI-test account, named "Demo" and sent for the Totteridge Yew from the test phone's default Amsterdam point; it shows a big camphor on a shrine mound. Filed as another tree and held `no_location`, no mail, nothing published. No copyright notices, reports, note checks, reader edits, feedback or tips open; `reader_backlog.py --unjudged` 0 at start and end. The 12 leads still at `lead` in _sightings.json are all our own photographs from September and October (`mine`, never published by a run) and were left as they are.
+
 ## 2026-12-18 night run (fifth attempt): still nothing to ship
 
 No product change, no claims. Same state as the earlier attempts: the Horn-Lehe camellia (tip #2670) is the only READY lead and has no photograph in the database. reader_words, recognise --stuck and enrich --next have nothing; pagegaps shows only junk species and new park pages (barred while recovery mode holds). health.py's red is the 2 open app bugs (zoom discoverability, Perth count), which need a UX call or a device. The skipped Smoke test runs are log-only pushes, not a failure.

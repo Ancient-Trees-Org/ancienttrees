@@ -21534,6 +21534,31 @@
    "seen": "2026-12-18",
    "judged": "2026-12-18",
    "published_as": "london/lon_060"
+  },
+  {
+   "sighting_id": "85d68b74-0772-46d6-8d4f-3ed65f65a115",
+   "user_id": "p_509872fdf0d610368f037fd5",
+   "mine": true,
+   "name": "",
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 52.3731,
+   "longitude": 4.8922,
+   "near": "London",
+   "photo": "p_509872fdf0d610368f037fd5/85D68B74-0772-46D6-8D4F-3ED65F65A115.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "nearest_published_m": 358114,
+   "sent_for": "lon_001",
+   "status": "held",
+   "why": "Sent from apptest, the app's UI-test account (ours), named Demo, as the Totteridge Yew; the photograph shows a big camphor on a shrine mound with a stone lantern and a wooden rail fence, another tree. Its coordinate is the test phone's default point in central Amsterdam, not where the photograph was taken, so there is no location. Test data, never auto-published, no mail.",
+   "seen": "2026-12-18",
+   "hold": "no_location",
+   "judged": "2026-12-18"
   }
  ]
 }
