@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 reader judge: a duplicate Poacher's Oak photograph turned down
+
+- Nothing changed on the site. One app photograph of the Poacher's Oak (derby-derbyshire/dby_001) was the same file its reader sent earlier today, which already leads the page (pixel difference about 0.07 of 255, the same account; the blind look said the same). Rejected as `duplicate`, so no mail.
+- No copyright notices, reports, note checks, reader edits, tips or feedback were waiting. `reader_backlog.py --unjudged` read 0 at the start and the end. qa source checks, preflight and i18ncheck are clean.
+
 ## 2026-12-18 reader judge: one note check closed, nothing else waiting
 
 - Nothing changed on the site. The one open note check, on the Elder Oak (london/lon_060) from the reader who added it, was flagged for facts given; the age from the board, the fence and the lifted crowns are already in the story, so it closed `holds`.

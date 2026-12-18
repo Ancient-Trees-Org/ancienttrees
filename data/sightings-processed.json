@@ -12194,6 +12194,12 @@
   "51bc0fb6-9a1c-47af-97d9-69e434ac1229": {
    "outcome": "published",
    "date": "2026-12-18"
+  },
+  "bd8e95d7-4c8f-4723-a8fc-8ad58d8eab71": {
+   "outcome": "rejected",
+   "date": "2026-12-18",
+   "tree_id": "dby_001",
+   "reason": "duplicate: the same photograph by the same reader already leads dby_001 (sighting b355499c, sent earlier the same day); pixel difference about 0.07 of 255 at 64 px, same bicycle and fingertip in frame"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

@@ -320,6 +320,28 @@
    "agreed": null
   },
   {
+   "id": "sight:bd8e95d7-4c8f-4723-a8fc-8ad58d8eab71",
+   "seen": "2026-12-18",
+   "kind": "photo of a tree we map",
+   "tree": "The Poacher's Oak",
+   "city": "Derby, Derbyshire",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "photo": "out/sightings/bd8e95d7-4c8f-4723-a8fc-8ad58d8eab71.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak (Quercus robur)"
+   },
+   "verdict": "reject",
+   "reason": "duplicate: the same photograph by the same reader already leads the Poacher's Oak page; blind look agrees it is one file sent twice",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:3a1ebb25-d7fe-47f3-a20c-3ae4d8192d74",
    "seen": "2026-12-17",
    "kind": "a tree we do not map",
