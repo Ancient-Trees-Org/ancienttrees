@@ -2241,6 +2241,24 @@
     "species": "Scots Pine"
    }
   },
+  "51bc0fb6-9a1c-47af-97d9-69e434ac1229": {
+   "seen_at": "2026-12-18T15:35:23",
+   "tree": "london/lon_060",
+   "values": {
+    "age": "230",
+    "girth_cm": null,
+    "lat": 51.46633,
+    "lng": -0.245929,
+    "months": [
+     12,
+     12,
+     12
+    ],
+    "name": "The Elder Oak",
+    "note": "fcc0a2e258576d50",
+    "species": "Pedunculate Oak"
+   }
+  },
   "51d98942-7dba-4d70-9ddd-17263958dd5d": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "tuatapere/tua_001",

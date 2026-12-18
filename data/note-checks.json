@@ -1263,6 +1263,16 @@
    "outcome": "fixed",
    "what": "the visitor's claim that it is the oldest tree in the reserve added to the story as their word",
    "closed": "2026-12-18"
+  },
+  "p_7981a95e73c9bee6106e2b24|lon_060": {
+   "tree_id": "lon_060",
+   "city": "london",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-12-18T15:32:43.653377+00:00",
+   "flagged": "2026-12-18T15:35:19",
+   "status": "open"
   }
  }
 }
