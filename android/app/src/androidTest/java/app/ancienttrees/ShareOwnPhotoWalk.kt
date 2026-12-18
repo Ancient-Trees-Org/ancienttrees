@@ -42,12 +42,31 @@ class ShareOwnPhotoWalk {
         c.drawOval(w * 0.1f, h * 0.1f, w * 0.9f, h * 0.8f, Paint().apply { color = Color.rgb(74, 107, 51) })
     }
 
+    /** A frame for the walk's report (/data/local/tmp/walk, kept by android.yml). */
+    private fun keep(name: String) {
+        val ui = InstrumentationRegistry.getInstrumentation().uiAutomation
+        for (cmd in listOf("mkdir -p /data/local/tmp/walk", "screencap -p /data/local/tmp/walk/$name.png")) {
+            android.os.ParcelFileDescriptor.AutoCloseInputStream(ui.executeShellCommand(cmd)).use { it.readBytes() }
+        }
+    }
+
+    /** The drawn card itself, through the app's own files, which the shell may read. */
+    private fun see(card: Bitmap, name: String) {
+        val f = File(context.getExternalFilesDir(null), "$name.jpg")
+        f.outputStream().use { card.compress(Bitmap.CompressFormat.JPEG, 90, it) }
+        val ui = InstrumentationRegistry.getInstrumentation().uiAutomation
+        for (cmd in listOf("mkdir -p /data/local/tmp/walk", "cp ${f.path} /data/local/tmp/walk/$name.jpg")) {
+            android.os.ParcelFileDescriptor.AutoCloseInputStream(ui.executeShellCommand(cmd)).use { it.readBytes() }
+        }
+    }
+
     /** Real photographs from SHARE_CARD_PHOTOS (p0.jpg, p1.jpg), for a session's eyes; the drawn cards in the app's files. */
     @Test
     fun the_card_takes_the_photographs_shape() {
         for ((shape, want) in listOf((1200 to 1600) to (1080 to 1440), (1600 to 1200) to (1440 to 1080))) {
             val card = ShareCard.render(context, photo(shape.first, shape.second), "The Poplar of Borneostraat", "Heemstede, Netherlands")
             assertEquals(want, card.width to card.height)
+            see(card, "share-card-${card.width}x${card.height}")
             // White letters stand at the foot, so the words were drawn.
             val row = (0 until card.width).map { card.getPixel(it, card.height - 96) }
             assertTrue("no words on the card", row.count { it == Color.WHITE } > 20)
@@ -78,6 +97,8 @@ class ShareOwnPhotoWalk {
                 if (over.isNotEmpty() && over != context.packageName) break
                 Thread.sleep(300)
             }
+            Thread.sleep(2000)
+            keep("share-own-photo-sheet")
             assertTrue("tapping Share your photo opened nothing", over.isNotEmpty() && over != context.packageName)
             ui.performGlobalAction(android.accessibilityservice.AccessibilityService.GLOBAL_ACTION_BACK)
         }
