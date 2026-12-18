@@ -66,6 +66,17 @@ final class SignedOutWalk: XCTestCase {
         tap(app, "save-heart"); expectSignIn(app, after: "save-heart")
     }
 
+    func testSuggestAnEditUnderGettingThereAsks() {
+        let app = launch(["-tree=cad_001"])
+        tap(app, "there-suggest"); expectSignIn(app, after: "there-suggest")
+    }
+
+    func testAddAFactAsks() {
+        // cad_001 has no girth and no height, so its facts row offers them.
+        let app = launch(["-tree=cad_001"])
+        tap(app, "tree-add-facts"); expectSignIn(app, after: "tree-add-facts")
+    }
+
     func testVoteAsks() {
         // The tree page's own vote is WorthItButton; the thumbs pair
         // (worth-the-trip-up) lives on the payoff screen after a tick.

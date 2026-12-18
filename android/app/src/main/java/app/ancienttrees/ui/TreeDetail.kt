@@ -369,6 +369,7 @@ private fun TreeDetailInner(
     var reportOpening by remember(tree.id) { mutableStateOf<String?>(null) }
     // Suggest an edit (EditTree.kt), and whether this reader has one open on this tree.
     var suggesting by remember(tree.id) { mutableStateOf(false) }
+    var addingFacts by remember(tree.id) { mutableStateOf(false) }
     var suggestionPending by remember(tree.id) { mutableStateOf(false) }
     // YOUR TREE, ON OUR PAGE (TreeDetail.swift ownRow; Hidde, 2026-12-14, "punt 3 doe het"):
     // a tree that came from your own sighting keeps Edit tree in the menu, where
@@ -454,7 +455,7 @@ private fun TreeDetailInner(
                     }
                     Header(tree, votes, counts, signedIn, account, actions)
                     if (suggestionPending) SuggestionPending()
-                    FactsBlock(tree, actions)
+                    FactsBlock(tree, actions, onAdd = { if (signedIn) addingFacts = true else actions.onNeedsSignIn { addingFacts = true } })
                 }
                 Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                     val tr = LocalTranslation.current
@@ -470,7 +471,16 @@ private fun TreeDetailInner(
                 NotesSection(tree, account, signedIn, actions)
                 GettingThere(tree, kmAway, onPlace = {
                     actions.onPlacePin?.invoke() ?: run { reportOpening = context.getString(R.string.opening_pin) }
-                }) { WorthItView(tree, account, signedIn, votes, actions) }
+                }) {
+                    WorthItView(
+                        tree, account, signedIn, votes, actions,
+                        ownTree = ownRow != null,
+                        onEdit = {
+                            if (ownRow != null) editingOwn = true
+                            else if (signedIn) suggesting = true else actions.onNeedsSignIn { suggesting = true }
+                        },
+                    )
+                }
                 WhereNext(tree, actions)
                 if (!hasPhotographer) CreditLine(tree, shotAt)
                 Spacer(Modifier.height(90.dp).navigationBarsPadding())
@@ -558,6 +568,12 @@ private fun TreeDetailInner(
                 actions.onSuggested?.invoke()
             },
         )
+    }
+    if (addingFacts) {
+        AddFacts(tree, account, onClose = { addingFacts = false }) {
+            suggestionPending = true
+            actions.onSuggested?.invoke()
+        }
     }
     if (suggesting) {
         SuggestEdit(
@@ -1145,7 +1161,7 @@ private fun WorthItButton(tree: Tree, votes: MyVotes, counts: VoteCounts, signed
  * value over label, a hairline between, and no place at all for what we do not know.
  */
 @Composable
-private fun FactsBlock(tree: Tree, actions: TreePageActions) {
+private fun FactsBlock(tree: Tree, actions: TreePageActions, onAdd: () -> Unit) {
     val facts = buildList {
         val lo = tree.ageMin
         val hi = tree.ageMax
@@ -1157,7 +1173,13 @@ private fun FactsBlock(tree: Tree, actions: TreePageActions) {
         tree.heightCm?.let { add(stringResource(R.string.girth_value, metres(it)) to stringResource(R.string.height)) }
     }
     Column(Modifier.fillMaxWidth()) {
-        if (facts.isNotEmpty()) FactsRow(facts)
+        // WHAT IS MISSING IS AN OFFER (TreeDetail.swift addCell): "+ Add" over what we do not have.
+        val missing = buildList {
+            if (tree.ageMissing) add(stringResource(R.string.age))
+            if (tree.girthCm == null) add(stringResource(R.string.girth))
+            if (tree.heightCm == null) add(stringResource(R.string.height))
+        }
+        if (facts.isNotEmpty() || missing.isNotEmpty()) FactsRow(facts, if (missing.isEmpty()) null else factList(missing), onAdd)
         SpeciesRow(tree, actions)
         if (tree.paidEntry) Box(Modifier.padding(top = 12.dp)) { TicketBand(tree) }
     }
@@ -1165,7 +1187,7 @@ private fun FactsBlock(tree: Tree, actions: TreePageActions) {
 
 /** Beside each other with hairlines where they fit, else under each other (ViewThatFits). */
 @Composable
-private fun FactsRow(facts: List<Pair<String, String>>) {
+private fun FactsRow(facts: List<Pair<String, String>>, missing: String?, onAdd: () -> Unit) {
     androidx.compose.ui.layout.SubcomposeLayout(Modifier.fillMaxWidth().padding(top = 4.dp, bottom = 16.dp).testTag("tree-facts")) { c ->
         val row = subcompose("row") {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(20.dp)) {
@@ -1173,11 +1195,18 @@ private fun FactsRow(facts: List<Pair<String, String>>) {
                     if (i > 0) Box(Modifier.width(1.dp).height(40.dp).background(Brand.colors.hairline))
                     FactCell(f.first, f.second)
                 }
+                if (missing != null) {
+                    if (facts.isNotEmpty()) Box(Modifier.width(1.dp).height(40.dp).background(Brand.colors.hairline))
+                    AddCell(missing, onAdd)
+                }
             }
         }.first()
         val fits = row.maxIntrinsicWidth(androidx.compose.ui.unit.Constraints.Infinity) <= c.maxWidth
         val shown = if (fits) row else subcompose("column") {
-            Column(verticalArrangement = Arrangement.spacedBy(12.dp)) { for (f in facts) FactCell(f.first, f.second) }
+            Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                for (f in facts) FactCell(f.first, f.second)
+                if (missing != null) AddCell(missing, onAdd)
+            }
         }.first()
         val p = shown.measure(c.copy(minWidth = 0, minHeight = 0))
         layout(c.maxWidth, p.height) { p.placeRelative(0, 0) }
@@ -1189,6 +1218,28 @@ private fun FactCell(value: String, label: String) {
     Column(Modifier.semantics(mergeDescendants = true) {}, verticalArrangement = Arrangement.spacedBy(1.dp)) {
         Text(value, fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 21.sp, lineHeight = 25.sp, color = Brand.colors.ink, maxLines = 1)
         Text(label, fontSize = 13.sp, color = Brand.colors.inkSoft, maxLines = 1)
+    }
+}
+
+/** TreeDetail.swift addCell: the row's own shape, a button a finger can hit. */
+@Composable
+private fun AddCell(missing: String, onAdd: () -> Unit) {
+    val brand = Brand.colors
+    val add = stringResource(R.string.et_add)
+    Column(
+        Modifier
+            .heightIn(min = 44.dp)
+            .clip(RoundedCornerShape(8.dp))
+            .clickable(role = Role.Button, onClick = onAdd)
+            .semantics(mergeDescendants = true) { contentDescription = "$add: $missing" }
+            .testTag("tree-add-facts"),
+        verticalArrangement = Arrangement.spacedBy(1.dp, Alignment.CenterVertically),
+    ) {
+        Row(Modifier.height(25.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+            Icon(Sym.AddBold, null, tint = brand.moss, modifier = Modifier.size(18.dp))
+            Text(add, fontSize = 16.sp, fontWeight = FontWeight.SemiBold, color = brand.moss, maxLines = 1)
+        }
+        Text(missing, fontSize = 13.sp, color = brand.inkSoft, maxLines = 1)
     }
 }
 
@@ -1756,7 +1807,7 @@ private val ASKS = listOf(
 /** WorthItView: "Something's wrong", its six chips, and the one question after. */
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun WorthItView(tree: Tree, account: Account, signedIn: Boolean, votes: MyVotes, actions: TreePageActions) {
+private fun WorthItView(tree: Tree, account: Account, signedIn: Boolean, votes: MyVotes, actions: TreePageActions, ownTree: Boolean, onEdit: () -> Unit) {
     val brand = Brand.colors
     val scope = rememberCoroutineScope()
     var open by remember { mutableStateOf(false) }
@@ -1765,17 +1816,18 @@ private fun WorthItView(tree: Tree, account: Account, signedIn: Boolean, votes: 
         Submission.feedback(tree.city, Submission.treeField(tree.id, tree.name), "$verdict: $reason", account.fresh()?.accessToken)
     }
     Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-        Column {
-            Hairline()
-            Row(
-                Modifier.fillMaxWidth().heightIn(min = 50.dp).clickable(role = Role.Button) { open = !open }.testTag("tree-something-wrong"),
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(12.dp),
-            ) {
-                Box(Modifier.width(22.dp), contentAlignment = Alignment.Center) { Icon(Sym.FlagSemibold, null, tint = brand.moss, modifier = Modifier.size(18.dp)) }
-                // No chevron: Android's lists end their rows without one (data/android-parity.json).
-                Text(stringResource(R.string.something_wrong), fontSize = 15.sp, color = brand.ink, modifier = Modifier.weight(1f))
-            }
+        // The 44-point target stays for the finger, the rhythm is the rows' (WorthIt.swift's -11).
+        Column(
+            Modifier.layout { m, c ->
+                val pull = 11.dp.roundToPx()
+                val p = m.measure(c)
+                layout(p.width, p.height - 2 * pull) { p.place(0, -pull) }
+            },
+        ) {
+            // Suggest an edit above it (Edit tree on a tree you added), WorthIt.swift EditRow.
+            FixRow(Sym.Edit, stringResource(if (ownTree) R.string.et_menu else R.string.et_suggest),
+                if (ownTree) "there-edit-own" else "there-suggest", onEdit)
+            FixRow(Sym.FlagSemibold, stringResource(R.string.something_wrong), "tree-something-wrong") { open = !open }
         }
         if (open) {
             Text(stringResource(R.string.whats_wrong), fontSize = 13.sp, fontWeight = FontWeight.SemiBold, color = brand.ink)
@@ -1842,6 +1894,21 @@ private fun WorthItView(tree: Tree, account: Account, signedIn: Boolean, votes: 
                 }
             }
         }
+    }
+}
+
+/** One of the last rows under Getting there: the glyph in the rows' column, the words. */
+@Composable
+private fun FixRow(icon: ImageVector, label: String, tag: String, onClick: () -> Unit) {
+    val brand = Brand.colors
+    Row(
+        Modifier.fillMaxWidth().heightIn(min = 44.dp).clickable(role = Role.Button, onClick = onClick).testTag(tag),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(12.dp),
+    ) {
+        Box(Modifier.width(22.dp), contentAlignment = Alignment.Center) { Icon(icon, null, tint = brand.moss, modifier = Modifier.size(18.dp)) }
+        // No chevron: Android's lists end their rows without one (data/android-parity.json).
+        Text(label, fontSize = 15.sp, color = brand.ink, modifier = Modifier.weight(1f))
     }
 }
 

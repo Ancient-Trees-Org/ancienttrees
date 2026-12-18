@@ -87,9 +87,9 @@ final class EditTreeTests: XCTestCase {
         """
         let t = try JSONDecoder().decode(Tree.self, from: Data(json.utf8))
         XCTAssertEqual(SuggestEdit.lines(tree: t, name: t.name, species: t.species, age: "",
-                                         girth: "11", lat: t.lat, lng: t.lng), [])
+                                         girth: "11", height: "", lat: t.lat, lng: t.lng), [])
         let l = SuggestEdit.lines(tree: t, name: "The Tortworth Chestnut", species: t.species, age: "about 600",
-                                  girth: "11.5", lat: 51.6391, lng: -2.4521)
+                                  girth: "11.5", height: "", lat: 51.6391, lng: -2.4521)
         XCTAssertEqual(l, ["name: Tortworth Chestnut -> The Tortworth Chestnut",
                            "age: (none) -> about 600",
                            "girth_cm: 1100 -> 1150",
@@ -108,11 +108,47 @@ final class EditTreeTests: XCTestCase {
         """
         let t = try JSONDecoder().decode(Tree.self, from: Data(json.utf8))
         func l(_ s: String, age: String = "") -> [String] {
-            SuggestEdit.lines(tree: t, name: "x", species: "", age: age, girth: "", lat: 1, lng: 2, story: s)
+            SuggestEdit.lines(tree: t, name: "x", species: "", age: age, girth: "", height: "", lat: 1, lng: 2, story: s)
         }
         XCTAssertEqual(l("An old chestnut.\n"), [])
         XCTAssertEqual(l("  "), [])
         XCTAssertEqual(l("One.\n\nTwo.", age: "600"), ["age: (none) -> 600", "description:\nOne.\n\nTwo."])
+    }
+
+    /// Height travels in metres, girth in centimetres, and only what changed
+    /// (2026-12-18, as the website's measureLines).
+    func testAgeGirthAndHeightAreSentAsTheWebsiteSendsThem() throws {
+        let t = try tree(#""girth_cm":390,"height_cm":2550"#, age: "\"275 years\"")
+        func l(_ a: String, _ g: String, _ h: String) -> [String] {
+            SuggestEdit.measureLines(tree: t, age: a, girth: g, height: h)
+        }
+        XCTAssertEqual(l("275 years", "3.9", "25.5"), [])
+        XCTAssertEqual(l("about 300", "4", "21 m"), ["age: 275 years -> about 300", "girth_cm: 390 -> 400", "height_m: 25.5 -> 21"])
+        XCTAssertEqual(l("275 years", "3.9", "21,5"), ["height_m: 25.5 -> 21.5"])
+        XCTAssertEqual(l("275 years", "3.9", "70 ft"), ["height_m: 25.5 -> 70 ft"])
+        XCTAssertEqual(l("275 years", "3.9", ""), ["height_m: 25.5 -> (none)"])
+        XCTAssertEqual(SuggestEdit.measureLines(tree: try tree(), age: "", girth: "", height: "21"), ["height_m: (none) -> 21"])
+    }
+
+    /// The Add spot names what we do not have; the age is the feed's answer.
+    func testTheAddSpotNamesWhatIsMissing() throws {
+        XCTAssertNil(AddFacts.missing(try tree(#""girth_cm":390,"height_cm":2550"#)))
+        XCTAssertEqual(AddFacts.missing(try tree(#""girth_cm":390"#)), "Height")
+        XCTAssertEqual(AddFacts.missing(try tree()), "Girth and height")
+        XCTAssertEqual(AddFacts.missing(try tree(#""age_missing":true"#)), "Age, girth and height")
+        XCTAssertEqual(AddFacts.list(["Alter", "Stammumfang", "Höhe"], language: "de"), "Alter, Stammumfang und Höhe")
+        XCTAssertEqual(AddFacts.list(["Leeftijd", "Omtrek", "Hoogte"], language: "nl"), "Leeftijd, omtrek en hoogte")
+    }
+
+    private func tree(_ more: String = "", age: String = "null") throws -> Tree {
+        let json = """
+        {"id":"tor_001","name":"x","species":"","age":\(age),
+         "age_min":null,"age_max":null,"lat":1,"lng":2,
+         "city":"Tortworth","city_slug":"tortworth","country":"UK","neighbourhood":null,
+         "access":"","transport":null,"precision":"confirmed","best_time":null,
+         "peak":null,"story":"","how_to_recognise":null,"url":"","photo":null\(more.isEmpty ? "" : "," + more)}
+        """
+        return try JSONDecoder().decode(Tree.self, from: Data(json.utf8))
     }
 
     func testMonthNames() {

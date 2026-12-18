@@ -35,4 +35,6 @@
     <string name="et_suggest_pending_body">It shows on the tree\'s page once approved.</string>
     <string name="et_failed">That did not go through. Try again in a moment.</string>
     <string name="et_ours_name_prompt">What is it called?</string>
+    <string name="et_height_prompt">In metres, roughly</string>
+    <string name="facts_hint">Fill in or correct what you know. We check it before it goes on the page.</string>
 </resources>

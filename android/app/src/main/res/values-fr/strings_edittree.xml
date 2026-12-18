@@ -35,4 +35,6 @@
     <string name="et_suggest_pending_body">Elle apparaît sur la page de l\'arbre une fois approuvée.</string>
     <string name="et_failed">Cela n\'a pas fonctionné. Réessayez dans un instant.</string>
     <string name="et_ours_name_prompt">Comment s\'appelle-t-il ?</string>
+    <string name="et_height_prompt">En mètres, environ</string>
+    <string name="facts_hint">Ajoutez ou corrigez ce que vous savez. Nous vérifions avant de publier.</string>
 </resources>

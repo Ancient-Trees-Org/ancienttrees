@@ -67,6 +67,7 @@ final class ScreenDepthTests: XCTestCase {
         check(TreeDetail.self)          // the one that crashed, first
         check(BarPill.self)
         check(ActivityBell.self)
+        check(AddFacts.self)
         check(ActivityView.self)
         check(AmbassadorApplySheet.self)
         check(AmbassadorBadge.self)

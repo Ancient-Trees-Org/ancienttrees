@@ -301,6 +301,7 @@ object FeedParser {
             heightCm = o.number("height_cm")?.toInt()?.takeIf { it > 0 },
             ageFact = o.text("age_fact"),
             ageWords = o.text("age_words"),
+            ageMissing = o.flag("age_missing") ?: false,
             address = o.text("address"),
             sid = o.text("sid"),
             seen = o.optJSONObject("seen")?.let { s ->

@@ -102,6 +102,13 @@ class Walker(val rule: ComposeTestRule) {
         rule.waitForIdle()
     }
 
+    /** The last rows under Getting there, clear of the three buttons that lie over the page's foot. */
+    fun gettingThereRows() {
+        waitFor("there-suggest")
+        rule.onNodeWithTag("there-suggest").performScrollTo()
+        drag(0.7f, 0.4f)
+    }
+
     /** A tap at a point in fractions of the screen. */
     fun tapAt(x: Float, y: Float) {
         rule.onRoot().performTouchInput { click(androidx.compose.ui.geometry.Offset(width * x, height * y)) }
@@ -556,6 +563,32 @@ class FlowWalk {
 
     @Test fun keepingATreeAsksToSignInFirst() = walk("save-gate", listOf("-open=tree:ams_001"),
         Step("save") { tap("tree-save"); waitFor("signin-sheet") },
+    )
+
+    // Suggest an edit under Getting there, and "+ Add" in the facts row, both ask first
+    // (SignedOutWalk.swift); cad_001 has no girth and no height.
+    @Test fun suggestingAnEditAsksToSignInFirst() = walk("suggest-gate", listOf("-open=tree:cad_001"),
+        Step("the-rows") { gettingThereRows() },
+        Step("suggest") { tap("there-suggest"); waitFor("signin-sheet") },
+    )
+
+    @Test fun addingAFactAsksToSignInFirst() = walk("add-fact-gate", listOf("-open=tree:cad_001"),
+        Step("add") { tap("tree-add-facts"); waitFor("signin-sheet") },
+    )
+
+    // Signed in, each opens its own form. Nothing is sent.
+    @Test fun addingAFactOpensItsThreeFields() = walk("add-fact", listOf("-open=tree:cad_001", "-signed-in"),
+        Step("add") { tap("tree-add-facts"); waitFor("facts-age"); waitFor("facts-girth"); waitFor("facts-height"); waitFor("facts-send") },
+        Step("type-a-height") { 
+            rule.onNode(androidx.compose.ui.test.hasSetTextAction() and androidx.compose.ui.test.hasAnyAncestor(hasTestTag("facts-height"))).performTextInput("21")
+            waitFor("21")
+         },
+    )
+
+    @Test fun suggestAnEditOpensFromGettingThere() = walk("suggest-edit", listOf("-open=tree:cad_001", "-signed-in"),
+        Step("the-rows") { gettingThereRows() },
+        Step("suggest") { tap("there-suggest"); waitFor("suggest-height") },
+        Step("the-height") { rule.onNodeWithTag("suggest-height").performScrollTo() },
     )
 
     // The fake session acts signed in, as the iPhone's -signed-in does (Account.swift:207):

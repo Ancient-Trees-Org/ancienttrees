@@ -438,19 +438,40 @@ private fun EditPhotoSheet(s: OwnSighting, mine: MyTrees, extra: Int?, onClose: 
  * tree_reports row, reason "suggested edit", a line per changed field (SPEC.md).
  */
 fun suggestLines(tree: app.ancienttrees.feed.Tree, name: String, species: String, age: String,
-                 girth: String, lat: Double, lng: Double, story: String? = null): List<String> {
-    fun show(s: String?) = s?.trim().orEmpty().ifEmpty { "(none)" }
+                 girth: String, height: String, lat: Double, lng: Double, story: String? = null): List<String> {
     val out = mutableListOf<String>()
     val n = OwnSighting.oneLine(name)
     if (n != tree.name && n.isNotEmpty()) out += "name: ${tree.name} -> $n"
     if (species.trim() != tree.species.trim()) out += "species: ${show(tree.species)} -> ${show(species)}"
-    if (age.trim() != tree.age.orEmpty().trim()) out += "age: ${show(tree.age)} -> ${show(age)}"
-    val was = tree.girthCm?.let { metres(it) }.orEmpty()
-    if (girth.trim() != was) out += "girth_cm: ${tree.girthCm?.toString() ?: "(none)"} -> ${girthCm(girth)?.toString() ?: show(girth)}"
+    out += measureLines(tree, age, girth, height)
     if (kotlin.math.abs(lat - tree.lat) > 0.000001 || kotlin.math.abs(lng - tree.lng) > 0.000001) {
         out += String.format(Locale.US, "pin: %.5f,%.5f -> %.5f,%.5f", tree.lat, tree.lng, lat, lng)
     }
     story?.let { changedStory(tree.story, it) }?.let { out += storyLine(it) }
+    return out
+}
+
+private fun show(s: String?) = s?.trim().orEmpty().ifEmpty { "(none)" }
+
+/** "25", "25,5" and "25 m" are one tree; null for anything else, sent as written (SuggestEdit.heightM). */
+fun heightM(text: String): Double? {
+    val t = text.lowercase().replace(",", ".").trim()
+    if (!Regex("[0-9]+([.][0-9]+)? *m?").matches(t)) return null
+    val n = Math.round(t.filter { it in "0123456789." }.toDouble() * 10) / 10.0
+    return n.takeIf { it in 0.5..130.0 }
+}
+
+/** SuggestEdit.measureLines: age, girth (centimetres) and height (metres) that changed. Shared with the Add sheet. */
+fun measureLines(tree: app.ancienttrees.feed.Tree, age: String, girth: String, height: String): List<String> {
+    val out = mutableListOf<String>()
+    if (age.trim() != tree.age.orEmpty().trim()) out += "age: ${show(tree.age)} -> ${show(age)}"
+    if (girth.trim() != tree.girthCm?.let { metres(it) }.orEmpty()) {
+        out += "girth_cm: ${tree.girthCm?.toString() ?: "(none)"} -> ${girthCm(girth)?.toString() ?: show(girth)}"
+    }
+    val was = tree.heightCm?.let { metres(it) }
+    if (height.trim() != was.orEmpty()) {
+        out += "height_m: ${was ?: "(none)"} -> ${heightM(height)?.let { metres(Math.round(it * 100).toInt()) } ?: show(height)}"
+    }
     return out
 }
 
@@ -490,6 +511,7 @@ fun SuggestEdit(
     var species by remember { mutableStateOf(tree.species) }
     var age by remember { mutableStateOf(tree.age.orEmpty()) }
     var girth by remember { mutableStateOf(girthText) }
+    var height by remember { mutableStateOf(tree.heightCm?.let { metres(it) }.orEmpty()) }
     var story by remember { mutableStateOf(tree.story) }
     var lat by remember { mutableStateOf(tree.lat) }
     var lng by remember { mutableStateOf(tree.lng) }
@@ -498,7 +520,7 @@ fun SuggestEdit(
     var discarding by remember { mutableStateOf(false) }
     var sending by remember { mutableStateOf(false) }
     var failed by remember { mutableStateOf(false) }
-    val changes = suggestLines(tree, name, species, age, girth, lat, lng, story)
+    val changes = suggestLines(tree, name, species, age, girth, height, lat, lng, story)
 
     fun cancel() { if (changes.isEmpty()) onClose() else discarding = true }
     fun send() {
@@ -558,6 +580,9 @@ fun SuggestEdit(
                     FormField(girth, { girth = it }, stringResource(R.string.et_girth), Modifier.fillMaxWidth().testTag("suggest-girth"),
                         keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
                         placeholder = stringResource(R.string.et_girth_prompt))
+                    FormField(height, { height = it }, stringResource(R.string.height), Modifier.fillMaxWidth().testTag("suggest-height"),
+                        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
+                        placeholder = stringResource(R.string.et_height_prompt))
                     if (tree.story.isNotEmpty()) {
                         FormField(story, { story = it }, stringResource(R.string.et_description), Modifier.fillMaxWidth().testTag("suggest-description"),
                             singleLine = false, minLines = 4)
@@ -610,6 +635,71 @@ fun SuggestEdit(
         )
     }
 }
+
+/**
+ * AddFacts (EditTree.swift): age, girth and height, always all three with ours filled in,
+ * the small door to Suggest an edit and sent as the same row.
+ */
+@Composable
+fun AddFacts(tree: app.ancienttrees.feed.Tree, account: app.ancienttrees.account.Account, onClose: () -> Unit, onSent: () -> Unit) {
+    val brand = Brand.colors
+    val scope = rememberCoroutineScope()
+    var age by remember { mutableStateOf(tree.age.orEmpty()) }
+    var girth by remember { mutableStateOf(tree.girthCm?.let { metres(it) }.orEmpty()) }
+    var height by remember { mutableStateOf(tree.heightCm?.let { metres(it) }.orEmpty()) }
+    var sending by remember { mutableStateOf(false) }
+    var failed by remember { mutableStateOf(false) }
+    // What to do once the sheet has slid away (its Send stays until the server has it).
+    var leave by remember { mutableStateOf<(() -> Unit)?>(null) }
+    BrandSheet(
+        title = factList(listOf(stringResource(R.string.age), stringResource(R.string.girth), stringResource(R.string.height))),
+        message = stringResource(R.string.facts_hint),
+        onDismiss = onClose,
+        buttons = listOf(
+            // The sheet stays until the server has it: a failed send keeps what you typed.
+            SheetButton(stringResource(R.string.et_send), SheetKind.PRIMARY, tag = "facts-send", stays = true) {
+                val lines = measureLines(tree, age, girth, height)
+                if (lines.isEmpty()) leave = onClose
+                else if (!sending) {
+                    sending = true
+                    failed = false
+                    scope.launch {
+                        val ok = postSuggestion(tree, lines, null, account)
+                        sending = false
+                        if (ok) leave = { onClose(); onSent() } else failed = true
+                    }
+                }
+            },
+        ),
+    ) {
+        val close = LocalSheetClose.current
+        androidx.compose.runtime.LaunchedEffect(leave) { leave?.let { close(it) } }
+        Column(Modifier.fillMaxWidth().padding(top = 18.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
+            FormField(age, { age = it }, stringResource(R.string.et_age), Modifier.fillMaxWidth().testTag("facts-age"),
+                placeholder = stringResource(R.string.et_age_prompt))
+            FormField(girth, { girth = it }, stringResource(R.string.et_girth), Modifier.fillMaxWidth().testTag("facts-girth"),
+                keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal), placeholder = stringResource(R.string.et_girth_prompt))
+            FormField(height, { height = it }, stringResource(R.string.height), Modifier.fillMaxWidth().testTag("facts-height"),
+                keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal), placeholder = stringResource(R.string.et_height_prompt))
+            if (failed) Text(stringResource(R.string.et_failed), fontSize = 13.sp, color = brand.dangerText)
+        }
+    }
+}
+
+/** "Age, girth and height" in the app's language (AddFacts.list, the website's factList). */
+@Composable
+fun factList(labels: List<String>): String {
+    // The language the strings came out in: a phone in Swedish reads us in English.
+    val lang = androidx.compose.ui.platform.LocalConfiguration.current.locales[0].language
+        .takeIf { it in app.ancienttrees.feed.WebLink.LANGUAGES } ?: "en"
+    val words = factWords(labels, lang)
+    val locale = if (lang == "en") Locale.UK else Locale(lang)
+    return android.icu.text.ListFormatter.getInstance(locale).format(words)
+}
+
+/** Only the first keeps its capital, except in German. */
+fun factWords(labels: List<String>, lang: String): List<String> =
+    labels.mapIndexed { i, l -> if (i > 0 && lang != "de") l.lowercase(Locale(lang)) else l }
 
 /** Whether this account has a Suggest an edit on this tree the reader judge has not closed. */
 suspend fun openSuggestion(treeId: String, token: String): Boolean = runCatching {

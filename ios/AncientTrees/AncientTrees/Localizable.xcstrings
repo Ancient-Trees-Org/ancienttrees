@@ -34113,6 +34113,98 @@
           }
         }
       }
+    },
+    "In metres, roughly": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In Metern, ungefähr"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En metros, más o menos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En mètres, environ"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In metri, circa"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "メートルで、おおよそ"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In meters, ongeveer"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Em metros, mais ou menos"
+          }
+        }
+      }
+    },
+    "Fill in or correct what you know. We check it before it goes on the page.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ergänze oder korrigiere, was du weißt. Wir prüfen es, bevor es auf der Seite steht."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añade o corrige lo que sepas. Lo revisamos antes de publicarlo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajoutez ou corrigez ce que vous savez. Nous vérifions avant de publier."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aggiungi o correggi quello che sai. Lo controlliamo prima di pubblicarlo."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "わかることを追加、または修正してください。確認してからページに載せます。"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vul in of verbeter wat je weet. We kijken het na voordat het op de pagina komt."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acrescenta ou corrige o que souberes. Verificamos antes de publicar."
+          }
+        }
+      }
     }
   },
   "version": "1.0"

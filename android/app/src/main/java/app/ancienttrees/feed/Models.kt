@@ -109,6 +109,8 @@ data class Tree(
     val ageFact: String? = null,
     /** The age in words where no number is known ("Centuries old"). */
     val ageWords: String? = null,
+    /** We do not know the age at all (site lib/tree-facts.ts ageKnown): the Add spot names it. */
+    val ageMissing: Boolean = false,
     /** The address line under Getting there, the website's own. */
     val address: String? = null,
     /** A tree a reader added: the sighting it came from, lowercased (Edit tree, 2026-11-30). */

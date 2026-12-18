@@ -35,4 +35,6 @@
     <string name="et_suggest_pending_body">Het staat op de pagina van de boom zodra het is goedgekeurd.</string>
     <string name="et_failed">Dat is niet gelukt. Probeer het zo nog eens.</string>
     <string name="et_ours_name_prompt">Hoe heet hij?</string>
+    <string name="et_height_prompt">In meters, ongeveer</string>
+    <string name="facts_hint">Vul in of verbeter wat je weet. We kijken het na voordat het op de pagina komt.</string>
 </resources>

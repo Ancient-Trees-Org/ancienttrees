@@ -5,6 +5,7 @@
     "AmbassadorApplySheet": "two BrandSheet steps, the explainer and the receipt",
     "PlusQuestionSheet": "four BrandSheet steps of the Plus question: the open question, one choice, Tell me, the receipt (PlusAsk.swift, 2026-11-04)",
     "EarlyAdopterSheet": "a BrandSheet, one step: what the early-adopter badge is, shown once per account",
+    "AddFacts": "a BrandSheet, one step: age, girth and height from the facts row's Add spot (EditTree.swift, 2026-12-18)",
     "PermissionRecovery": "a BrandSheet, wrapped so three call sites share the words",
     "collectChoice": "the tree page's collect sheet, three BrandSheet states",
     "SignInSheet": "the reference the one sheet is measured from (CONVENTIONS.md, the sign-in sheet); same handle, cross, tile and button sizes, provider buttons in the providers' own colours",

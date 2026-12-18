@@ -35,4 +35,6 @@
     <string name="et_suggest_pending_body">承認されると木のページに表示されます。</string>
     <string name="et_failed">送信できませんでした。少ししてからもう一度お試しください。</string>
     <string name="et_ours_name_prompt">名前は何ですか?</string>
+    <string name="et_height_prompt">メートルで、おおよそ</string>
+    <string name="facts_hint">わかることを追加、または修正してください。確認してからページに載せます。</string>
 </resources>

@@ -2,6 +2,15 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 session: Suggest an edit and "+ Add" in both apps, with the next build
+
+- **New in the iPhone and Android apps** (Hidde: "now build it in the iPhone and Android apps too"), the same as the website has since today. Nobody has it on their phone until the next build of each.
+- A tree without an age, girth or height shows a light "+ Add" at the end of its facts row, naming what is missing. A tap opens one sheet with age, girth and height.
+- Suggest an edit stands as a row under Getting there, above Something's wrong (Edit tree on a tree you added). The form has a Height field.
+- Both ask to sign in first, then open what was pressed. What is sent arrives as the same "suggested edit" the reader judge reads; no database change.
+- The feed says when a tree's age is not known (`age_missing`), so the apps do not decide that themselves. A phone with an older feed simply leaves age out of the Add line.
+- **Repaired on the way**: on the iPhone the block Getting there gave its own name to every button in it, so no test could find them. On Android the last rows under Getting there had lines the iPhone does not draw; gone. The test that guards build 47's crash looked for code that had since been renamed and was failing unseen: it runs nowhere by itself, and reads today's page again now.
+
 ## 2026-12-18 session: after a jump to a place, the map says where you are
 
 - **Why**: Hidde on Android build 16 tapped Ede, Munich and Glasgow; the map jumped there but nowhere on it said the name, and the sheet said only "7 trees". Our pins and dots are symbol layers placed before the style's place labels, so they took the labels' room: on the iPhone Munich showed Ingolstadt and Landshut at the edges but no Munich in the middle, and his Baarn screenshot had street names but no Baarn.

@@ -18,7 +18,7 @@
 // the website says it, and a photo carries its licence and attribution so an
 // app cannot show the picture while dropping the credit the licence demands.
 import { ageShort } from "./age-short";
-import { ageFact } from "./tree-facts";
+import { ageFact, ageKnown } from "./tree-facts";
 import { ui } from "./i18n";
 import { dayTrips, type DayTrip } from "./day-trips";
 import type { CityEntry } from "./trees";
@@ -113,6 +113,11 @@ export interface FeedTree {
   /** The tree page's age as a number when there are no bounds: "~400" for
    * "about 400 years" (lib/tree-facts.ts). Sent only then. */
   age_fact?: string;
+  /** True when we do not know the age at all (lib/tree-facts.ts ageKnown), so
+   * the apps' "+ Add" spot names it beside a missing girth or height. An age we
+   * know but show in no box is not missing, which a phone cannot tell from the
+   * other fields. Sent only then (2026-12-18). */
+  age_missing?: true;
   /** The age in words where there is no number ("several centuries"). */
   age_words?: string;
   /** The address line under Getting there, as the website prints it. */
@@ -233,6 +238,7 @@ export function feedTrees(cities: CityEntry[]): FeedTree[] {
         })(),
         ...((h) => (Number.isFinite(h) && h > 0 ? { height_cm: Math.round(h * 100) } : {}))(Number((t as any).height_m)),
         ...((f) => (!(Number((t as any).age_min) > 0) && f ? (f.label === ui("en").factYearsOld ? { age_fact: f.value } : { age_words: f.value }) : {}))(ageFact(t, ui("en"), "en")),
+        ...(ageKnown(t) ? {} : { age_missing: true as const }),
         ...(loc.address ? { address: String(loc.address) } : {}),
         saves: savesOf(t.id),
         // A TREE A READER ADDED carries the sighting it came from and the

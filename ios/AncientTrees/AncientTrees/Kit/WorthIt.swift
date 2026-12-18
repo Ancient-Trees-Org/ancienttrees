@@ -222,6 +222,10 @@ final class MyVotes {
 
 struct WorthItView: View {
     let tree: Tree
+    /// The row above Something's wrong (Hidde, 2026-12-17: both stand under
+    /// Getting there): Suggest an edit, or Edit tree on a tree you added.
+    struct EditRow { let label: LocalizedStringKey; let id: String; let action: () -> Void }
+    var edit: EditRow? = nil
 
     @Environment(\.openURL) private var openURL
     @Environment(Account.self) private var account
@@ -271,29 +275,18 @@ struct WorthItView: View {
             // pin found no way to also say the tree was hard to reach
             // (2026-10-21). Google Maps keeps "Suggest an edit" in place
             // after you send one, the thanks is only the confirmation.
-            Button { whyOpen.toggle() } label: {
-                // A row like the others under Getting there (2026-12-16).
-                HStack(spacing: 12) {
-                    Image(systemName: "flag")
-                        .font(.system(size: 15, weight: .semibold))
-                        .foregroundStyle(Brand.moss)
-                        .frame(width: 22)
-                    Text("Something's wrong")
-                        .font(.subheadline)
-                        .foregroundStyle(Brand.ink)
-                    Spacer(minLength: 0)
-                    Image(systemName: "chevron.right")
-                        .font(.system(size: 13, weight: .semibold))
-                        .foregroundStyle(Brand.inkSoft.opacity(0.7))
-                        .rotationEffect(.degrees(whyOpen ? 90 : 0))
+            VStack(spacing: 0) {
+                if let edit {
+                    Button(action: edit.action) { row("pencil", edit.label) }
+                        .buttonStyle(.plain)
+                        .accessibilityIdentifier(edit.id)
                 }
-                .frame(minHeight: 44)
-                .contentShape(.rect)
+                Button { whyOpen.toggle() } label: { row("flag", "Something's wrong", open: whyOpen) }
+                    .buttonStyle(.plain)
+                    .accessibilityIdentifier("worthit-report")
             }
-            .buttonStyle(.plain)
             // The 44-point target stays for the finger, the rhythm is the rows'.
             .padding(.vertical, -11)
-            .accessibilityIdentifier("worthit-report")
             if whyOpen {
                 Text("What's wrong? (optional)")
                     .font(.footnote.weight(.semibold))
@@ -322,6 +315,26 @@ struct WorthItView: View {
         .sheet(isPresented: $signingIn) {
             SignInSheet(reason: .feedback)
         }
+    }
+
+    /// A row like the others under Getting there (2026-12-16).
+    private func row(_ symbol: String, _ label: LocalizedStringKey, open: Bool = false) -> some View {
+        HStack(spacing: 12) {
+            Image(systemName: symbol)
+                .font(.system(size: 15, weight: .semibold))
+                .foregroundStyle(Brand.moss)
+                .frame(width: 22)
+            Text(label)
+                .font(.subheadline)
+                .foregroundStyle(Brand.ink)
+            Spacer(minLength: 0)
+            Image(systemName: "chevron.right")
+                .font(.system(size: 13, weight: .semibold))
+                .foregroundStyle(Brand.inkSoft.opacity(0.7))
+                .rotationEffect(.degrees(open ? 90 : 0))
+        }
+        .frame(minHeight: 44)
+        .contentShape(.rect)
     }
 
     private var chipRow: some View {
