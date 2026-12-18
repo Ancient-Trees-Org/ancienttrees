@@ -188,6 +188,8 @@ export const treeSchema = z.object({
     date: z.string().optional(),
     tip: z.string().optional(),
     thread: z.string().optional(),
+    // The day we asked whether they took the photograph (preflight reader_found).
+    photo_waits: z.string().optional(),
   }).optional(),
 });
 

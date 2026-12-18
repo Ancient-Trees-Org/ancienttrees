@@ -27,7 +27,7 @@ def jpeg(path, shade):
     im = Image.new("RGB", (120, 90), (shade, 120, 255 - shade))
     for x in range(0, 120, 10):  # a pattern, so the hashes differ by shade and layout
         for y in range(90):
-            im.putpixel((x, y), (255 - shade, shade, 0))
+            im.putpixel(((x + y) % 120, y), (255 - shade, shade, 0))  # slanted: upright ones are bands
     if shade > 128:
         im = im.transpose(Image.FLIP_LEFT_RIGHT).rotate(90, expand=True)
     im.save(path, "JPEG")
@@ -49,6 +49,7 @@ class TestExtras(unittest.TestCase):
         lead_file = os.path.join(sp.PHOTOS, "tst_001-oak.jpg")
         jpeg(lead_file, 10)
         self.extras = []
+        rx._SHOWN.clear()
         for n, shade in ((1, 90), (2, 200)):
             p = os.path.join(rx.OUT, f"{SID}-extra-{n}.jpg")
             jpeg(p, shade)
@@ -68,12 +69,23 @@ class TestExtras(unittest.TestCase):
     def tree(self):
         return json.load(open(os.path.join(self.tmp, "data", "cities", "testville.json")))["trees"][0]
 
+    def same(self, led, n):
+        led["sightings"].setdefault(SID, {"tree": "testville/tst_001", "extras": {}}).setdefault("same", {})[str(n)] = {
+            "feature": "the fork at head height", "in_new": "left of the middle", "in_old": "right of the middle"}
+
+    def test_no_extra_goes_up_before_somebody_compared_it_with_the_lead(self):
+        # 2026-12-18: the Twisting Oak stood on the Broken Oak's page.
+        word = rx.publish_one(rx.ledger(), SID, 1, self.extras[0], 5, "testville", "tst_001", None, "x")
+        self.assertEqual(word, "waits")
+        self.assertEqual(self.tree().get("photos") or [], [])
+
     def test_a_published_tree_with_extras_is_flagged_until_each_has_a_verdict(self):
         self.assertEqual(len(rx.check()), 2)
 
     def test_every_extra_goes_in_the_gallery(self):
         led = rx.ledger()
         for n, p in enumerate(self.extras, 1):
+            self.same(led, n)
             word = rx.publish_one(led, SID, n, p, 5, "testville", "tst_001", None, "2026-11-26")
             self.assertEqual(word, "published")
         rx.save_ledger(led)
@@ -86,6 +98,7 @@ class TestExtras(unittest.TestCase):
         # The promotion branch clears the strip of the lead's own sighting id;
         # an extra's id is suffixed so it stays.
         led = rx.ledger()
+        self.same(led, 1)
         rx.publish_one(led, SID, 1, self.extras[0], None, "testville", "tst_001", None, "2026-11-26")
         sp_root = sp.ROOT
         sp.ROOT = self.tmp

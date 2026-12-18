@@ -2114,15 +2114,15 @@
    "pin_checked": "2026-11-15"
   },
   "df0d3965-9232-4870-95fe-5ec6d504830f": {
-   "outcome": "published",
+   "outcome": "rejected",
    "date": "2026-11-15",
    "tree_id": "gro_018",
    "city_slug": "groningen",
-   "file": "gro_018-the-anwb-linden-of-wilhelminakade.jpg",
-   "reason": "Large weeping linden by the water in autumn; the reader stands at the trunk for scale. Species seen: Weeping lime: pendulous crown, heart-shaped leaves. Fits the description: broad weeping crown beside a canal.",
+   "reason": "2026-12-18: taken off the page, it shows a weeping tree by the pond in the park, not the common lime on the street corner.",
    "lat": 53.219975,
    "lon": 6.55358666666667,
-   "pin_checked": "2026-11-15"
+   "pin_checked": "2026-11-15",
+   "taken_off": "2026-12-18"
   },
   "eb13d715-dd45-415b-aeb6-2a986565e5fb": {
    "outcome": "published",
@@ -2171,15 +2171,15 @@
    "reason": "Three people in the cloister; the yew trunk shows only at the top left. Wrong subject."
   },
   "ab926a56-7355-4115-aaeb-20715143d5c0": {
-   "outcome": "added",
+   "outcome": "rejected",
    "date": "2026-11-15",
    "tree_id": "wai_002",
    "city_slug": "waipoua-forest",
-   "file": "wai_002-te-matua-ngahere-ab926a56.jpg",
-   "reason": "Te Matua Ngahere rising out of the forest, a small visitor at the foot for scale. Species seen: Kauri: pale smooth mottled trunk, huge bole. Fits the description: vast pale columnar trunk in forest.",
+   "reason": "2026-12-18: taken off the page, it shows Tane Mahuta, wai_001, where the same picture stands.",
    "lat": -35.6075,
    "lon": 173.52861,
-   "pin_checked": "2026-11-15"
+   "pin_checked": "2026-11-15",
+   "taken_off": "2026-12-18"
   },
   "1306c000-ed52-40f3-ad73-c6f414c5dbff": {
    "outcome": "added",
@@ -3894,16 +3894,16 @@
    "pin_checked": "2026-11-17"
   },
   "00fd8d2f-72a7-44c8-9d4a-7f1eb5380462": {
-   "outcome": "published",
+   "outcome": "held",
    "date": "2026-11-17",
    "tree_id": "tlr_001",
    "city_slug": "tilaran",
-   "file": "tlr_001-elephant-trunk-fig-of-tilar-n.jpg",
-   "reason": "Already live as the lead photograph of the tree this reader's photograph created (tlr_001, looked at 2026-11-17). Species seen: the same photograph that is this tree's lead. Fits the description: the same photograph that is this tree's lead.",
+   "reason": "2026-12-18: taken off the page, plain bands above and below: a screenshot, waits for its maker's yes.",
    "already_lead": true,
    "lat": 10.5645460347411,
    "lon": -85.0081071938515,
-   "pin_checked": "2026-11-17"
+   "pin_checked": "2026-11-17",
+   "taken_off": "2026-12-18"
   },
   "df10cd8a-f0f4-4911-a37f-b5b4e85b7425": {
    "outcome": "published",
@@ -6848,15 +6848,15 @@
    "reason": "No pine in frame: taken 7 m from our pin, it shows cut sections of a large trunk on a mound beside a holm oak, with open sky where a 30 m pine would stand. Evidence the Great Pine is gone (with report 1000126), not a photo for its page; the tree is retired."
   },
   "86314456-dad2-4cf1-b3aa-a0b3046022fb": {
-   "outcome": "added",
+   "outcome": "rejected",
    "date": "2026-11-22",
    "tree_id": "der_001",
    "city_slug": "derby",
-   "file": "der_001-boab-prison-tree-86314456.jpg",
-   "reason": "Looked at the pixels: the whole boab from the car park, its vast swollen grey trunk and low sideways limb inside the post-and-wire fence, the small sign on its post in front, bare crown with fresh leaves, red earth and blue sky in daylight. A different, wider frame than the lead, so it goes into the",
+   "reason": "2026-12-18: taken off the page, it shows another boab, photographed 80 km from the Prison Tree by its own GPS fix.",
    "lat": -17.8239716666667,
    "lon": 124.233938333333,
-   "pin_checked": "2026-11-22"
+   "pin_checked": "2026-11-22",
+   "taken_off": "2026-12-18"
   },
   "a38920a8-bbfc-454a-ac18-bd224b2a21ec": {
    "outcome": "rejected",

@@ -24,6 +24,8 @@ on Hidde's yes (outreach_send.py, then the knock in the market's own daytime).
     python3 scripts/press_markets.py --refresh          numbers into the file
     python3 scripts/press_markets.py --next [N]         the next N markets to source
     python3 scripts/press_markets.py --done <id> <batch> [--note "..."]
+    python3 scripts/press_markets.py --known <id>       everyone already mailed or on a list there, sent or not
+    python3 scripts/press_markets.py --linkedin-missing named people without a profile whose own pages nobody read yet
     python3 scripts/press_markets.py --score            per market and per route
     python3 scripts/press_markets.py --linkedin-due     A names mailed 7+ days ago, no answer
     python3 scripts/press_markets.py --linkedin "<name>" sent|accepted|replied|declined
@@ -43,6 +45,12 @@ BATCHES = os.path.join(ROOT, "drafts", "batches")
 TREES_MIN = 20        # fewer tree pages than this: the market waits for trees first (Canada, 2026-12-11)
 RESOURCE_DAYS = 60    # a market sourced before comes back after this many days
 DEEPER_DAYS = 14      # ...or after this many, for a deeper round, once nothing else is ready
+# Hidde, 2026-12-18: "ik zou graag willen dat 5 januari en mega lijst klaar staat", after two nights that
+# found no market ready. Until that day a market comes back after 3 days and 10 tree pages are enough;
+# a round marked dry (--note "dry: ...") still waits DEEPER_DAYS. After it the numbers above hold again.
+SPRINT_UNTIL = "2027-01-05"
+SPRINT_DEEPER_DAYS = 3
+SPRINT_TREES_MIN = 10
 LINKEDIN_AFTER = 7    # days of silence before a named person gets Hidde's LinkedIn note
 OUT_OF_FOCUS = {"IL", "IN", "RU"}   # CLAUDE.md rung 5 (Africa is left out by not being seeded)
 
@@ -243,13 +251,15 @@ def refresh(doc):
 def ranked(doc, day=None):
     """Markets in the order the night task should source them, with the reason each waits."""
     day = day or today()
+    sprint = day < SPRINT_UNTIL
+    trees_min = SPRINT_TREES_MIN if sprint else TREES_MIN
     ready, waiting = [], []
     for mk in doc["markets"]:
         if mk["id"] in OUT_OF_FOCUS or mk.get("skip"):
             waiting.append((mk, mk.get("skip") or "out of focus"))
             continue
-        if mk.get("tree_pages", 0) < TREES_MIN:
-            waiting.append((mk, "trees first (%d tree pages, needs %d)" % (mk.get("tree_pages", 0), TREES_MIN)))
+        if mk.get("tree_pages", 0) < trees_min:
+            waiting.append((mk, "trees first (%d tree pages, needs %d)" % (mk.get("tree_pages", 0), trees_min)))
             continue
         last = mk.get("last_sourced")
         if last and (datetime.date.fromisoformat(day) - datetime.date.fromisoformat(last)).days < RESOURCE_DAYS:
@@ -267,7 +277,9 @@ def ranked(doc, day=None):
         last = mk.get("last_sourced")
         if not why.startswith("sourced") or not last:
             continue
-        if (datetime.date.fromisoformat(day) - datetime.date.fromisoformat(last)).days >= DEEPER_DAYS:
+        dry = ((mk.get("history") or [{}])[-1].get("note") or "").lower().startswith("dry")
+        wait = SPRINT_DEEPER_DAYS if sprint and not dry else DEEPER_DAYS
+        if (datetime.date.fromisoformat(day) - datetime.date.fromisoformat(last)).days >= wait:
             deeper.append(dict(mk, deeper=True))
     deeper.sort(key=lambda m: -(m.get("phones_30d", 0) + m.get("web_30d", 0)))
     return ready + deeper, waiting
@@ -317,6 +329,28 @@ def linkedin_search(name):
     import urllib.parse
     name = re.sub(r"\s*\(.*?\)", "", name).strip()
     return "https://www.linkedin.com/search/results/people/?keywords=" + urllib.parse.quote(name)
+
+
+def known(mid):
+    """Addresses of a market already mailed or standing in any batch, so a deeper round never repeats one."""
+    doc = load()
+    names = {mk["name"]: mk["id"] for mk in doc["markets"] if mk["kind"] == "country"}
+    idx = batch_index()
+    out = {to: (m.get("name") or "", m.get("outlet") or "", "list") for to, (k, _b, m) in idx.items() if k == mid}
+    for r in press_rows():
+        if market_of_row(r, idx, names) == mid:
+            to = (r.get("to") or "").lower()
+            out[to] = (out.get(to, ("", ""))[0], r.get("outlet") or "", "mailed")
+    return out
+
+
+def linkedin_missing():
+    """Named people without a profile link whose author page or own site was not read for one yet."""
+    log = linkedin_log()["people"]
+    return sorted((mid or "", m["name"], m.get("outlet") or "", m.get("address_source") or "", batch)
+                  for _to, (mid, batch, m) in batch_index().items()
+                  if m.get("name") and not m.get("linkedin_url") and not m.get("linkedin_pages_read")
+                  and m["name"] not in log)
 
 
 def linkedin_due(day=None):
@@ -512,6 +546,16 @@ def main(argv):
         if state not in ("sent", "accepted", "replied", "declined"):
             raise SystemExit("state is sent|accepted|replied|declined")
         print(argv[i + 1], linkedin_set(argv[i + 1], state))
+        return 0
+    if "--known" in argv:
+        for to, (name, outlet, state) in sorted(known(argv[argv.index("--known") + 1]).items()):
+            print("%-7s %s | %s | %s" % (state, to, name or "-", outlet))
+        return 0
+    if "--linkedin-missing" in argv:
+        rows = linkedin_missing()
+        for mid, name, outlet, source, batch in rows:
+            print("%-6s %s | %s | %s | %s" % (mid, name, outlet, source, batch))
+        print(len(rows), "to read")
         return 0
     if "--linkedin-due" in argv:
         for d in linkedin_due():

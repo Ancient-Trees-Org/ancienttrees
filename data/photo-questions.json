@@ -1,0 +1,61 @@
+{
+ "_note": "Photographs neither judge can settle, for Hidde (scripts/ask_hidde.py).",
+ "questions": [
+  {
+   "tree": "new-york/nyc_145",
+   "photo": "f104bd47-5f3a-47df-b794-3fa042f14dd3-extra-2",
+   "kind": "same_tree",
+   "question": "Is this the same tree as the others on its page? Neither judge could match it with certainty.",
+   "asked": "2026-12-18",
+   "answer": null
+  },
+  {
+   "tree": "edinburgh/edi_021",
+   "photo": "84cc8759-8c64-45eb-9dc6-3d0d02dae8ba-extra-1",
+   "kind": "same_tree",
+   "question": "Is this the same tree as the others on its page? Neither judge could match it with certainty.",
+   "asked": "2026-12-18",
+   "answer": null
+  },
+  {
+   "tree": "la-lande-patry/llp_001",
+   "photo": "3dfeef4f-6a2a-474a-abaa-b0594c741084-extra-1",
+   "kind": "same_tree",
+   "question": "Is this the same tree as the others on its page? Neither judge could match it with certainty.",
+   "asked": "2026-12-18",
+   "answer": null
+  },
+  {
+   "tree": "la-lande-patry/llp_001",
+   "photo": "3dfeef4f-6a2a-474a-abaa-b0594c741084-extra-2",
+   "kind": "same_tree",
+   "question": "Is this the same tree as the others on its page? Neither judge could match it with certainty.",
+   "asked": "2026-12-18",
+   "answer": null
+  },
+  {
+   "tree": "oakville/okv_001",
+   "photo": "27e529b6-7e49-4fd7-853e-6acc23a947e9",
+   "kind": "who_took_it",
+   "question": "It came in with black bars, which we trimmed. Take it down and ask its reader whether they took it, or leave it up?",
+   "asked": "2026-12-18",
+   "answer": null
+  },
+  {
+   "tree": "reelig-glen/rlg_001",
+   "photo": "691e83b3-fa05-4961-a56f-9912db89c1ac",
+   "kind": "who_took_it",
+   "question": "It came in with black bars, which we trimmed. Take it down and ask its reader whether they took it, or leave it up?",
+   "asked": "2026-12-18",
+   "answer": null
+  },
+  {
+   "tree": "fortingall/for_001",
+   "photo": "f2e99426-d46c-4a73-9ab9-25f92c7edf6a",
+   "kind": "who_took_it",
+   "question": "It came in with black bars, which we trimmed. Take it down and ask its reader whether they took it, or leave it up?",
+   "asked": "2026-12-18",
+   "answer": null
+  }
+ ]
+}

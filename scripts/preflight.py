@@ -1153,6 +1153,11 @@ def reader_found(tree):
     hand = isinstance(tree.get("pin_source"), dict) and tree["pin_source"].get("kind") in (HAND_PLACED, SENT_FOR_PIN)
     if tree.get("location_precision") != "confirmed" and not hand:
         return False
+    # Their photograph is in hand and looked at, only waiting for their word
+    # that they took it (hold_reply.py doubt_photo_live, whose mail says the tree
+    # is on the map): `photo_waits` carries the day we asked (2026-12-18, tlr_001).
+    if tree["found_by_reader"].get("photo_waits"):
+        return True
     shots = [tree.get("photo") or {}] + list(tree.get("photos") or [])
     # A photograph whose account was later deleted is `unlinked` (photo_takedown.py):
     # it was a stranger's when it was published and the picture outlives the
@@ -1942,6 +1947,16 @@ def _within_reader_grace(day):
         return False
     today = datetime.datetime.now(datetime.timezone.utc).date()
     return (today - d).days <= READER_QUEUE_GRACE_DAYS
+
+
+def check_live_photographs_pass_the_photo_checks():
+    """No photograph on a page carries a screenshot's bands, none stands on
+    two trees, and every photo rule was run once over what was live already
+    (scripts/photo_checks.py, data/photo-checks.json; Hidde, 2026-12-18, the
+    Elephant-Trunk Fig of Tilaran: 18 photographs had sat on a wrong page or
+    against the rule, unseen). Removing this needs Hidde."""
+    import photo_checks
+    return photo_checks.live_problems()
 
 
 def check_every_further_photo_has_a_verdict():
@@ -3919,7 +3934,7 @@ def check_posed_people_never_lead_over_the_tree(cities_dir=None):
                 out.append(f"FAIL {slug}/{t.get('id')}: the lead shows {what} "
                            f"while gallery photograph {better[0]} shows the tree itself. Run "
                            f"python3 scripts/lead_photo.py --swap {slug} {t.get('id')} {better[0]} "
-                           f"\"tree as the subject\".")
+                           f"\"tree as the subject\" (it asks for the same-tree look first).")
     return out
 
 
@@ -4425,6 +4440,7 @@ def main():
                 + check_a_duplicate_names_its_tree()
                 + check_a_published_readers_photo_is_on_the_page()
                 + check_every_further_photo_has_a_verdict()
+                + check_live_photographs_pass_the_photo_checks()
                 + check_own_supply_is_paused()
                 + check_our_own_photograph_says_so()
                 + check_story_length()

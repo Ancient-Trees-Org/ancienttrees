@@ -1013,6 +1013,8 @@ struct TreeMap: UIViewRepresentable {
             if let pin = placePin { map.removeAnnotation(pin); placePin = nil }
             if let w = want {
                 let pin = MLNPointAnnotation()
+                // Before it is added: the map leaves it off the VoiceOver list.
+                (map as? LaidOutMapView)?.placeName = pin
                 pin.coordinate = w.at
                 pin.title = w.name
                 placePin = pin
@@ -1050,7 +1052,8 @@ struct TreeMap: UIViewRepresentable {
                 v.addSubview(l)
             }
             v.isUserInteractionEnabled = false
-            v.isAccessibilityElement = false
+            // Off the VoiceOver list through LaidOutMapView: MapLibre's view
+            // ignores isAccessibilityElement = false.
             return v
         }
 
@@ -1458,14 +1461,37 @@ final class LaidOutMapView: MLNMapView {
     // each map screen as buttons that did nothing (ButtonWalk, CI from 2026-12-04,
     // release check 2026-12-08). The rest of MapLibre's list stays in its order.
     // MapHiddenControlsTests.
+    //
+    // AND THE SEARCHED PLACE'S NAME (2026-12-18): words on the map, nothing to
+    // tap, yet MapLibre calls every annotation a button. VoiceOver read
+    // "Aarhus, button" and appfit failed it as a control under 44 points. The
+    // search bar and "11 trees in Aarhus" already say it.
 
-    /// MapLibre's own indexes of the two controls, ascending.
+    /// The annotation that writes the searched place's name (syncPlaceLabel).
+    weak var placeName: MLNPointAnnotation?
+
+    /// MapLibre's index of that name. Its annotations come right after the
+    /// compass and the location dot, and until the name's view is drawn it
+    /// lists a stand-in that only the title tells apart.
+    private func placeNameIndex() -> Int? {
+        guard let pin = placeName else { return nil }
+        let last = min(super.accessibilityElementCount(), 2 + (annotations?.count ?? 0))
+        guard last > 1 else { return nil }
+        return (1..<last).first { i in
+            let el = super.accessibilityElement(at: i)
+            if let v = el as? MLNAnnotationView { return v.annotation === pin }
+            return (el as? UIAccessibilityElement)?.accessibilityLabel == pin.title
+        }
+    }
+
+    /// MapLibre's own indexes of what we leave out, ascending.
     private func hiddenIndexes() -> [Int] {
         var out: [Int] = []
         for control in [compassView as UIView, attributionButton as UIView] {
             let i = super.index(ofAccessibilityElement: control)
             if i != NSNotFound, i >= 0 { out.append(i) }
         }
+        if let i = placeNameIndex() { out.append(i) }
         return out.sorted()
     }
 
@@ -1484,7 +1510,7 @@ final class LaidOutMapView: MLNMapView {
         let obj = element as AnyObject
         if obj === compassView || obj === attributionButton { return NSNotFound }
         let i = super.index(ofAccessibilityElement: element)
-        guard i != NSNotFound else { return NSNotFound }
+        guard i != NSNotFound, i != placeNameIndex() else { return NSNotFound }
         return i - hiddenIndexes().filter { $0 < i }.count
     }
 }
