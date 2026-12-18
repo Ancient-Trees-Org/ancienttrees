@@ -261,6 +261,7 @@
   "tree": {
     "status": "parity",
     "differences": [
+      "At 360 wide, a width no iPhone has, the three buttons at the foot stand closer together and nearer the edge, and where the words are long (French, Spanish) they drop their glyphs, so Collect never stands half off the screen (TreeDetail.kt BAR_STEPS, wordsOnly; Hidde, 2026-12-18).",
       "The three buttons at the foot (Save, Take me there, Collect) are white capsules with a soft shadow, the loud one green, where the iPhone from iOS 26 draws Apple's glass: Liquid Glass is Apple's own material, and an iPhone before iOS 26 draws the same white capsules (SaveHeart.swift BarPill). Source: developer.apple.com/documentation/technologyoverviews/liquid-glass; Hidde, 2026-12-16, asked for the glass on the iPhone and agreed it is not logical on Android.",
       "Something's wrong and the Trees in rows end without a chevron (Android's lists, _android_forced); the species row and All notes keep theirs."
     ],

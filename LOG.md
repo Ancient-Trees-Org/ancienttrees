@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 session: two small faults on Android's tree page
+
+On a narrow Android phone (360 wide, the most common width) "Collect" stood half off the screen and a loose dot opened the line with "Worth the visit". All three buttons now fit there in every language: closer together first, and in French, Spanish and Portuguese without their glyphs, because those words are long. Goes with the next Android build.
+
 ## 2026-12-18 session: after a jump to a place, the map says where you are
 
 - **Why**: Hidde on Android build 16 tapped Ede, Munich and Glasgow; the map jumped there but nowhere on it said the name, and the sheet said only "7 trees". Our pins and dots are symbol layers placed before the style's place labels, so they took the labels' room: on the iPhone Munich showed Ingolstadt and Landshut at the edges but no Munich in the middle, and his Baarn screenshot had street names but no Baarn.
