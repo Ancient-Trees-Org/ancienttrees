@@ -222,11 +222,15 @@
    "web_30d": 9,
    "press_mails": 19,
    "press_replies": 0,
-   "last_sourced": "2026-12-15",
+   "last_sourced": "2026-12-19",
    "history": [
     {
      "date": "2026-12-12",
      "batch": "press-ie-2026-12-12"
+    },
+    {
+     "date": "2026-12-19",
+     "batch": "press-ie-2026-12-19"
     }
    ]
   },
