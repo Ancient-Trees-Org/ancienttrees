@@ -66,13 +66,9 @@ interface Props {
    *  photograph swipeable so its dots say more can come; every width gets the
    *  "caption-end" slot on the credit line, opposite the credit. */
   addSlide?: boolean;
-  /** Under the picture only a credit a licence obliges; the sender's name and
-   *  the heart wait in the opened photograph (the tree page, 2026-12-16, as
-   *  in the apps). */
-  creditOnly?: boolean;
 }
 const { photo, photos, alt, lang = "en", widths = [700, 1100, 1600],
-        sizes = "(max-width: 800px) 100vw, 760px", variant = "inline", addSlide = false, creditOnly = false } = Astro.props;
+        sizes = "(max-width: 800px) 100vw, 760px", variant = "inline", addSlide = false } = Astro.props;
 const hasCaptionEnd = Astro.slots.has("caption-end");
 const t = ui(lang);
 
@@ -113,6 +109,10 @@ const leadCredit = shots[0].credit;
 // reads from the feed). A desktop keeps the strip under the picture.
 const withAdd = variant === "hero" && addSlide;
 const swipe = variant === "hero" && (many || withAdd);
+// WHO TOOK IT, under the picture, with the heart beside the name (Hidde,
+// 2026-12-18: "naast de naam zetten"). The line has a person's height only
+// where a reader's photograph is among the ones shown.
+const named = variant === "hero" && (swipe ? shots : shots.slice(0, 1)).some((s) => s.by && !s.credit);
 // A photo wider than the hero frame is cropped by height, so on a phone it
 // needs a wider file than the screen (coverSizes, Hidde 2026-12-09).
 const frame = variant === "hero" ? heroFrame(lead) : 0;
@@ -152,13 +152,13 @@ const sizesOf = (p: unknown) => (frame ? coverSizes(sizes, p, frame) : sizes);
       a phone it changes as the lead is swiped; a licence obliges it. One
       figcaption (a figure takes one) holding a line per photograph; a blank
       line where none is owed, so a swipe never makes the page below it jump. */}
-  {((swipe ? shots.some((s) => s.credit || (s.by && !creditOnly)) : (leadCredit || (shots[0].by && !creditOnly))) || hasCaptionEnd) && (
-    <figcaption class={hasCaptionEnd ? "pc-row" : undefined}>
+  {((swipe ? shots.some((s) => s.credit || s.by) : (leadCredit || shots[0].by)) || hasCaptionEnd) && (
+    <figcaption class:list={[{ "pc-row": hasCaptionEnd, "pc-named": named }]}>
       {(swipe ? shots : shots.slice(0, 1)).map((s, i) => (
         <span class="pc-credit" data-i={i} hidden={i !== 0}>
           {s.credit && <CreditLine line={s.credit} photo={s.photo} />}
-          {!s.credit && s.by && !creditOnly && <span data-photo-by={s.by} data-heart={s.like} data-tpl={byTpl}>&nbsp;</span>}
-          {!s.credit && (!s.by || creditOnly) && <Fragment set:html="&nbsp;" />}
+          {!s.credit && s.by && <span data-photo-by={s.by} data-heart={s.like} data-tpl={byTpl}>&nbsp;</span>}
+          {!s.credit && !s.by && <Fragment set:html="&nbsp;" />}
         </span>
       ))}
       {hasCaptionEnd && <span class="pc-end"><slot name="caption-end" /></span>}
