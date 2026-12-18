@@ -289,7 +289,9 @@ private fun ActivityRow(r: ActivityStore.Row, catalogue: Catalogue, act: Discove
     if (r.isFollow) { FollowRow(r, act); return }
     val brand = Brand.colors
     val tree = r.treeId?.let { catalogue.tree(it) }
-    val shot = tree?.shots?.firstOrNull { it.sighting == r.photoId.lowercase() } ?: tree?.photo
+    // The very picture the heart is on (Activity.swift heartRow).
+    val pid = r.photoId.lowercase()
+    val shot = tree?.shots?.firstOrNull { it.like == pid } ?: tree?.shots?.firstOrNull { it.sighting == pid } ?: tree?.photo
     val visitor = stringResource(R.string.discover_a_visitor)
     val a = r.names.firstOrNull() ?: visitor
     val t = tree?.name ?: stringResource(R.string.activity_a_tree)

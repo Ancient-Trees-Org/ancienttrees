@@ -258,7 +258,7 @@ struct PhotoViewer: View {
                                 if let when = SentAgo.long(a.published_at) {
                                     Text("· \(when)").font(.subheadline).opacity(0.75)
                                 }
-                                PhotoHeart(photoId: by.lowercased(), onDark: true, size: 18)
+                                PhotoHeart(photoId: shown?.heartId ?? by.lowercased(), onDark: true, size: 18)
                             }
                             .foregroundStyle(.white.opacity(0.9))
                             .lineLimit(1)

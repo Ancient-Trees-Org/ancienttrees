@@ -142,10 +142,11 @@ export const READER_NAMES_JS = `
         w.textContent = when;
         slot.appendChild(w);
       }
-      // The heart, beside the name (lib/photo-likes-js.ts; 2026-11-20).
+      // The heart, beside the name (lib/photo-likes-js.ts; 2026-11-20). By the
+      // picture's own id, never the sending's (photoLikeIds, 2026-12-18).
       var like = document.createElement('span');
       like.className = 'nfv-like';
-      like.setAttribute('data-photo-like', String(r.photo_id).toLowerCase());
+      like.setAttribute('data-photo-like', slot.getAttribute('data-heart') || String(r.photo_id).toLowerCase());
       slot.appendChild(like);
     });
     if (window.atPhotoLikes) window.atPhotoLikes.load();

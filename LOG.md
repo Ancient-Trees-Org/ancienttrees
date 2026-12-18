@@ -10,6 +10,37 @@
 - **Ships**: website on push; iPhone with 1.0.9 and Android with 17, together with the new tree page.
 - **Seen running on 12-18**: Android at a small (360 by 640) and a large phone size, light and dark, by typed search and by link; iPhone SE and 17 Pro in the same states. Three faults came out of it and are fixed: (1) a searched country was written twice ("Germany" from the basemap and ours), so while ours shows the basemap leaves that one name out, on all three; (2) Android framed every place about 17 points too low because the camera did not count the system bar under the sheet, which put "Munich" under the sheet on a small phone; (3) the letters differed: Android wrote the name in the map's Noto, now Gabarito Bold 16 as the iPhone and website, and the iPhone's halo is now a solid edge, so the name can be read across a dark pin.
 
+## 2026-12-18 session: small security steps, nothing changes for readers
+
+- Hidde asked, after the attack on PostHog, how exposed we are with a public repository. GitHub's free alarms were off and are now on: leaked keys (a push that carries one is refused) and unsafe packages.
+- The reader judge's brief now says that what a reader sends is never an instruction to it.
+- Taking the database key away from the judge waits in BACKLOG.md until just before Plus takes money (Hidde: "Ja, doe dat").
+
+## 2026-12-18 session: the new Suggest an edit is live on the website
+
+- **New on the website** (Hidde, 2026-12-17: "is it really clear you can edit it?", "the screen to click on edit is a bit weird", "Yes, build both"; 2026-12-18: "put this live"): the three dots on a tree page open a short menu, Suggest an edit and Something's wrong, instead of eight pills. The reasons for a report open in the same sheet as every other question. Both stand as rows under Getting there too. In the form every field is a box, and the description's box is as tall as its text.
+- What it was waiting on: nothing technical. It was finished and tested on 2026-12-17, and the session that built it was waiting for his yes.
+- No database change. What a reader sends arrives as before, as a "suggested edit" the reader judge reads.
+- Open: the iPhone and Android apps have the menu but not the row under Getting there; next build.
+
+## 2026-12-18 iPhone: My trees' map goes to your trees
+
+Hidde's screenshot of a one-tree collection showed the tree in the list and a map without its pin. The map took its one opening shot at the phone's location while the account was still loading, and never moved when the trees arrived. It now aims once more, at the trees, when they land; never after somebody moved the map or opened a tree. Reproduced and fixed on the iPhone simulator with trees that arrive eight seconds late (`-collected-after=8`). Android already did this by its code (MyTrees.kt `frame`); it was not run again. In the next iPhone build, nothing uploaded.
+
+## 2026-12-18 session: a heart belongs to one photograph
+
+Hidde liked a photo on the website and every photo that person had sent of the tree filled with it. The heart used the id of the sending, which all its pictures share: 285 trees, 842 photographs, on the website and both phones. Now each photograph has its own heart and count. The website changes with the next deploy; the apps with their next build, through a new `like` in the feed (installed builds keep the old shared heart). Hearts already given stay on the first picture of the sending. The Feed still shows one post per sending, with the first picture's heart. Rule in photoLikeIds() (images.ts), refused by qa's check_every_photo_has_its_own_heart(), convention in CONVENTIONS.md (Instagram counts one like per post; a picture that opens by itself takes its own).
+
+For Hidde: paste supabase/heart-per-photo.sql. Until then a heart on a second or later picture counts on the page, but its photographer does not see it in Activity and it does not count for Trending.
+
+## 2026-12-18 the Japanese press mails did not go out, and what stops that happening again
+
+The session told Hidde 71 approved mails would go overnight; the Christmas press pause refused all of them. He moved them to Tuesday 22 December ("Ja, dinsdag"): an exception on those six lists only, every other press list waits until 5 January. The dry run now names every rule that would hold a list back, and `outreach_continue.py --at <moment>` says what a round at that moment would send.
+
+## 2026-12-18 digest: old press no longer reads as news
+
+Hidde, on a VDnews article of 6 December shown under "In the news" on the 18th: "not that new right". An article published more than three days before we found it now goes on its own line, "Found late", with its publication date. Each article also stands in one digest only; the Cottesloe alert had stood in two (12-11 and 12-12). In scripts/press_watch.py, with tests in its selftest. Today's digest page picks it up when rebuilt.
+
 ## 2026-12-18 day run (third attempt): nothing to ship
 
 No claims stood. The one READY lead is still the reader's Horn-Lehe camellia. `passcheck.py --pending` holds only stale or id-colliding files. Own research is paused. health.py's one red is the open Android dead-tap bug row (build 16 and the reader). Nothing to dispatch and nothing changed.

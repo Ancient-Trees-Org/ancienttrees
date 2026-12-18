@@ -27,7 +27,7 @@ import { colourMonths, isSeasonal, seasonOfShot, type Season } from "./seasons";
 import { miniPin } from "./map";
 import { feedTreesOf, slugify } from "./trees";
 import { treeIsAppOnly } from "./app-first";
-import { usablePhoto, usablePhotos, thumbUrl, cardUrl, hosted, photoDims, creditRequired, creditName, creditText, heroFrame, readerPhotoId } from "./images";
+import { usablePhoto, usablePhotos, thumbUrl, cardUrl, hosted, photoDims, creditRequired, creditName, creditText, heroFrame, readerPhotoId, photoLikeIds } from "./images";
 import { savesOf } from "./saves";
 import { readerSeen } from "./reader-edits";
 import { BASE_URL } from "./schema";
@@ -174,6 +174,10 @@ export interface FeedPhoto {
    * null. New from visitors shows the tile with the photograph that row is,
    * not the tree's lead (Hidde, 2026-11-15). */
   sighting: string | null;
+  /** The heart on this very picture (photoLikeIds, images.ts), null for a
+   * photograph no reader sent. `by` names the sender and is shared by every
+   * picture of one sending (2026-12-18). */
+  like: string | null;
 }
 
 export function feedTrees(cities: CityEntry[]): FeedTree[] {
@@ -188,6 +192,7 @@ export function feedTrees(cities: CityEntry[]): FeedTree[] {
       if (loc.latitude == null || loc.longitude == null) continue;
       const shots = usablePhotos(t);
       const p = shots[0] ?? null;
+      const likes = photoLikeIds(shots);
       out.push({
         id: t.id,
         name: t.name,
@@ -243,7 +248,7 @@ export function feedTrees(cities: CityEntry[]): FeedTree[] {
         // No `register`: the official register is shown on the website only,
         // in the tree's sources (Hidde, 2026-10-08: remove from the app).
         ...(trips.get(t.id) ? { day_trip: trips.get(t.id) } : {}),
-        photo: resolvePhoto(p, loc.latitude, colourMonths(t)),
+        photo: resolvePhoto(p, loc.latitude, colourMonths(t), undefined, likes[0]),
         // MORE THAN ONE PHOTOGRAPH (2026-09-12). Sent only when there IS more
         // than one, so 3000-odd single-photograph trees pay nothing for a
         // feature they do not use, and it carries the FULL set, lead first, so
@@ -257,7 +262,7 @@ export function feedTrees(cities: CityEntry[]): FeedTree[] {
         // show and how to credit it, one city wore two faces and four
         // photographs disagreed across the two surfaces.
         ...(shots.length > 1
-          ? { photos: shots.map((x) => resolvePhoto(x, loc.latitude, colourMonths(t), heroFrame(p))).filter(Boolean) }
+          ? { photos: shots.map((x, i) => resolvePhoto(x, loc.latitude, colourMonths(t), heroFrame(p), likes[i])).filter(Boolean) }
           : {}),
         ...(p?.url && isSeasonal(t, loc.latitude) ? { seasonal: true as const } : {}),
         // A mini pin when the map is zoomed out (lib/map.ts miniPin).
@@ -280,7 +285,7 @@ export function feedTrees(cities: CityEntry[]): FeedTree[] {
  *  website does the same with coverSizes. */
 const WIDER_THAN_FRAME = 1.2;
 
-function resolvePhoto(p: ReturnType<typeof usablePhoto>, lat: number, colour?: number[], frame?: number): FeedPhoto | null {
+function resolvePhoto(p: ReturnType<typeof usablePhoto>, lat: number, colour?: number[], frame?: number, like?: string | null): FeedPhoto | null {
   const dims = photoDims(p);
   const wide = !!(frame && dims.width && dims.width / dims.height / frame > WIDER_THAN_FRAME);
   return p?.url
@@ -339,6 +344,7 @@ function resolvePhoto(p: ReturnType<typeof usablePhoto>, lat: number, colour?: n
       // Whose photograph this is, asked of the server by this id (the app's
       // photo credit, Hidde 2026-11-17; supabase/reader-names.sql).
       by: readerPhotoId(p),
+      like: like ?? null,
       }
     : null;
 }

@@ -227,7 +227,9 @@ struct ActivityView: View {
 
     @ViewBuilder private func heartRow(_ r: ActivityStore.Row) -> some View {
         let tree = r.tree_id.flatMap { catalogue.tree($0) }
-        let shot = tree?.shots.first { $0.sighting == r.photo_id?.lowercased() }
+        // The very picture the heart is on; an older snapshot has no `like`.
+        let pid = r.photo_id?.lowercased()
+        let shot = tree?.shots.first { $0.like != nil && $0.like == pid } ?? tree?.shots.first { $0.sighting == pid }
         Button {
             if let t = tree { navigator.push = .tree(t.id) }
         } label: {

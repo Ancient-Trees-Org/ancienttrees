@@ -2235,6 +2235,30 @@
    "found_by": "hidde",
    "test": "MailHeartWalk and WebLinkTests.testTheWeeklyMailsHeartNamesItsPhotograph (iPhone), WebLinkTest.theWeeklyMailsHeartNamesItsPhotograph (Android)",
    "fixed_in": "f1b45a8a4"
+  },
+  {
+   "id": "ESC-2026-12-18-my-trees-map-stayed-on-where-you-are-whe",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "ios/AncientTrees/AncientTrees/Screens/TreeMap.swift:613",
+   "summary": "My trees' map stayed on where you are when your trees loaded after it, so a collected tree had no pin in view",
+   "first_seen": "2026-12-18",
+   "status": "fixed",
+   "found_by": "hidde",
+   "test": "AncientTreesTests/TheMapAimsAtTheRealPlace/aimsAtYourTreesWhenTheyArriveAfterTheFirstShot",
+   "fixed_in": "bc71b70b5"
+  },
+  {
+   "id": "ESC-2026-12-18-one-heart-filled-every-photograph-of-the",
+   "surface": "WEB",
+   "kind": "BUG",
+   "file": "site/src/lib/reader-names-js.ts",
+   "summary": "One heart filled every photograph of the same sending: the heart used the sender's id (285 trees), website and both apps",
+   "first_seen": "2026-12-18",
+   "status": "fixed",
+   "found_by": "hidde",
+   "test": "scripts/qa.py check_every_photo_has_its_own_heart; PhotoSetTests.testEachPhotographHasItsOwnHeart; PhotoHeartIdTest.kt",
+   "fixed_in": "3b4ebfea5"
   }
  ]
 }

@@ -135,8 +135,19 @@ public final class Saved {
         guard let arg = ProcessInfo.processInfo.arguments
             .first(where: { $0.hasPrefix("-collected=") }) else { return }
         let now = Date()
-        for id in arg.dropFirst(11).split(separator: ",") {
-            adopt(treeId: String(id), visitedAt: now, savedAt: now)
+        let ids = arg.dropFirst(11).split(separator: ",").map(String.init)
+        // -collected-after=<seconds>: they arrive late, as they do from a slow
+        // server, after the page has drawn without them.
+        let late = ProcessInfo.processInfo.arguments
+            .first(where: { $0.hasPrefix("-collected-after=") })
+            .flatMap { Double($0.dropFirst(17)) }
+        guard let late else {
+            for id in ids { adopt(treeId: id, visitedAt: now, savedAt: now) }
+            return
+        }
+        Task { @MainActor in
+            try? await Task.sleep(for: .seconds(late))
+            for id in ids { self.adopt(treeId: id, visitedAt: now, savedAt: now) }
         }
     }
 

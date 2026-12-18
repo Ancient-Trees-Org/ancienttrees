@@ -5,7 +5,7 @@
 //
 // Two independent actions, which is the whole point of the rebuild:
 //   the thumbs are an opinion, a toggle, complete on their own;
-//   "Something's wrong" opens fact chips and reports a problem.
+//   "Something's wrong" opens the sheet of reasons and reports a problem.
 // They are independent, so voting never blocks a correction and a correction
 // never spends the vote. Someone may love a tree and still tell us the pin is
 // wrong; the old nested version made that impossible.
@@ -95,7 +95,7 @@ export const WORTHIT_JS = `
         // forgotten everywhere, and the sign-in dialog asks (2026-10-02).
         if (r && (r.status === 401 || r.status === 403)) {
           state(tree).vote = null; state(tree).reported = false;
-          paint(box);
+          paint(box); paintSaid(box);
           if (window.atCollection && window.atCollection.forget) window.atCollection.forget();
           else { try { localStorage.removeItem('ancienttrees_session'); } catch (e) {} }
           if (window.atOpenSignIn) window.atOpenSignIn(name);
@@ -119,7 +119,7 @@ export const WORTHIT_JS = `
   var mine = {};   // tree id -> { vote, reported, detailed }
   document.addEventListener('at:signedout', function() {
     mine = {};
-    document.querySelectorAll('.worthit').forEach(function(box) { try { paint(box); } catch (e) {} });
+    document.querySelectorAll('.worthit').forEach(function(box) { try { paint(box); paintSaid(box); } catch (e) {} });
   });
   function state(tree) {
     if (!mine[tree]) mine[tree] = { vote: null, reported: false, detailed: false };
@@ -209,14 +209,23 @@ export const WORTHIT_JS = `
     });
     show(box, '.worthit-done', !!v);
   }
-  function openWhy(box, heading) {
-    var why = box.querySelector('.worthit-why');
-    if (!why) return;
-    var q = why.querySelector('.worthit-q');
-    if (q) q.textContent = heading;
-    why.hidden = false;
-    var rep = box.querySelector('.worthit-report');
-    if (rep) rep.setAttribute('aria-expanded', 'true');
+  // THE REASONS ARE A SHEET (Hidde, 2026-12-17), opened from the three dots
+  // and from the row under Getting there. It opens on the reasons every time,
+  // so a second report on the same tree is always possible.
+  function openWrong() {
+    var dlg = document.querySelector('.wrong-sheet');
+    if (!dlg || dlg.open) return;
+    show(dlg, '.worthit-why', true);
+    show(dlg, '.worthit-thanks', false);
+    show(dlg, '.worthit-detail', false);
+    if (typeof dlg.showModal === 'function') dlg.showModal(); else dlg.setAttribute('open', '');
+    dlg.scrollTop = 0;
+  }
+  // The row says we heard you, for as long as your report is on the tree.
+  function paintSaid(box) {
+    if (!box.classList.contains('wrong-box')) return;
+    var said = document.querySelector('.wrong-said');
+    if (said) said.hidden = !state(box.dataset.tree).reported;
   }
   // One tap did the reporting (Hidde, 2026-08-14: "filling in the form is
   // quite an effort while a thumb is very inviting"). What unfolds after it
@@ -233,8 +242,7 @@ export const WORTHIT_JS = `
   function reportDone(box) {
     var tree = box.dataset.tree;
     show(box, '.worthit-why', false);
-    var rep = box.querySelector('.worthit-report');
-    if (rep) rep.setAttribute('aria-expanded', 'false');
+    paintSaid(box);
     var thanks = box.querySelector('.worthit-thanks');
     if (thanks) {
       if (!thanks.dataset.orig) thanks.dataset.orig = thanks.textContent;
@@ -304,7 +312,7 @@ export const WORTHIT_JS = `
     paint(box);
     load(box).then(function() {
       paint(box);
-      if (state(box.dataset.tree).reported) reportDone(box);
+      paintSaid(box);
     });
   });
   // THE ONE DOOR (atCollection.gate, 2026-10-05): the server says whether
@@ -329,46 +337,17 @@ export const WORTHIT_JS = `
     });
   });
   document.addEventListener('click', function(e) {
-    var btn = e.target.closest('.worthit-btn, .worthit-chip, .worthit-report');
-    // The menu under the three dots closes on a tap beside it, as menus do.
-    document.querySelectorAll('.worthit-flag').forEach(function(m) {
-      if (m.contains(e.target)) return;
-      ['.worthit-why', '.worthit-thanks', '.worthit-detail'].forEach(function(sel) { show(m, sel, false); });
-      var dots = m.querySelector('.worthit-report');
-      if (dots) dots.setAttribute('aria-expanded', 'false');
-    });
-    if (!btn || btn.type === 'submit') return;
+    // Opening the reasons stays free (it is looking, not acting).
+    if (e.target.closest('.wrong-open')) { openWrong(); return; }
+    var btn = e.target.closest('.worthit-btn, .worthit-chip');
+    if (!btn) return;
     var box = btn.closest('.worthit');
     if (!box) return;
-
     // The gate: options visible to everyone, acting needs the account.
-    // Opening the why-list stays free (it is looking, not acting).
-    if (btn.classList.contains('worthit-report')) act(btn, box);
-    else gated(box, function() { act(btn, box); });
+    gated(box, function() { act(btn, box); });
   });
   function act(btn, box) {
     var tree = box.dataset.tree;
-    if (btn.classList.contains('worthit-report')) {
-      var why = box.querySelector('.worthit-why');
-      var open = why && why.hidden;
-      if (why) {
-        var q = why.querySelector('.worthit-q');
-        // Put back whatever the markup shipped, in whatever language it was.
-        if (q) {
-          if (!q.dataset.orig) q.dataset.orig = q.textContent;
-          q.textContent = q.dataset.orig;
-        }
-        why.hidden = !open;
-      }
-      // The chips replace the last report's thanks and question while open.
-      if (state(tree).reported) {
-        show(box, '.worthit-thanks', !open);
-        show(box, '.worthit-detail', !open && !state(tree).detailed);
-      }
-      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-      return;
-    }
-
     if (btn.classList.contains('worthit-btn')) {
       var st = state(tree);
       var cur = st.vote;

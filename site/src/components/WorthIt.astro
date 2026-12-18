@@ -1,6 +1,7 @@
 ---
 import { ui } from "../lib/i18n";
 import { icon } from "../lib/icons";
+import Sheet from "./Sheet.astro";
 // "Worth the visit?" — a vote, and beside it a separate way to report a problem.
 //
 // Split apart 2026-08-16 on Hidde's instruction: "je kunt een boom niet leuk
@@ -29,8 +30,15 @@ import { icon } from "../lib/icons";
 //   part="vote"    one thumb, inline beside the place, nothing else. The
 //                  pressed state IS the confirmation, which is what the script
 //                  already said; "Thanks, counted" is gone with it.
-//   part="report"  "Something's wrong" and its chips, low on the page.
-//   (no part)      both, for any page that has no place line to sit in.
+//   part="report"  "Suggest an edit" and "Something's wrong", the last rows
+//                  under Getting there, and the one sheet the reasons sit in.
+//   part="flag"    the three dots: the same two, as a menu.
+//
+// TWO ROWS, AND THE REASONS IN THE SHEET (Hidde, 2026-12-17: "the screen to
+// click on edit is a bit weird", then "Yes, build both"). The menu used to
+// draw Suggest an edit and seven reasons as eight pills. Google Maps keeps
+// "Suggest an edit", with a pencil, as the last row under a place's facts
+// (CONVENTIONS.md, "The way to that form"). One sheet serves both ways in.
 //
 // There is no thumbs-down on either surface. "Not worth it" is what a missing
 // thumb already says, and the fault chips carry every reason that is a fault.
@@ -77,10 +85,9 @@ interface Props {
   treeName: string;
   compact?: boolean;
   /** "flag" is the app's report menu in the tree page's top row
-   *  (TreeDetail.swift toolbar, exclamationmark.bubble): the same reasons and
-   *  the same row in the submissions table, opened from a flag instead of a
-   *  line of text. Its panel drops down under the flag. */
-  part?: "vote" | "report" | "flag";
+   *  (TreeDetail.swift oursMenuItems), drawn as the menu on your own tree's
+   *  page (.et-menu, opened by edit-tree-js.ts). */
+  part: "vote" | "report" | "flag";
   /** The sighting a reader's own tree came from: its owner's "Edit tree",
    *  first in the menu, hidden until edit-tree-js.ts knows they are here. */
   ownSid?: string | null;
@@ -98,72 +105,83 @@ const REASONS = [
   { reason: "on the map twice", label: U.worthTwice, q: U.worthTwiceQ, ph: U.worthTwicePh },
   { reason: "something else", label: U.worthSomethingElse, q: U.worthSomethingElseQ, ph: U.worthSomethingElsePh },
 ];
-const showVote = part !== "report" && part !== "flag";
-const showReport = part !== "vote";
-const cls = ["worthit", compact ? "worthit-compact" : "", part === "vote" ? "worthit-inline" : "",
-  part === "flag" ? "worthit-flag" : ""].filter(Boolean).join(" ");
-// Two report controls can share a page (the flag up top, the line below the
-// story), so the textarea id carries which one it belongs to.
-const isFlag = part === "flag";
-const detailId = `wd-${isFlag ? "f-" : ""}${treeId}`;
+const cls = ["worthit", compact ? "worthit-compact" : "", "worthit-inline"].filter(Boolean).join(" ");
+const detailId = `wd-${treeId}`;
 // Phosphor thumbs-up, outline and filled: the app's hand.thumbsup pair
 // (2026-09-24, no hand-drawn icons). CSS shows the filled one when voted.
 const thumbs = icon("thumbs-up", "bold", "thumb th-off") + icon("thumbs-up", "fill", "thumb th-on");
 ---
-{/* The second thanks travels on the box rather than living in
-    worthit-js.ts: a string inside the script is a string in one
-    language, and this control now renders in eight (2026-09-12). */}
-<div class={cls} data-tree={treeId} data-city={city} data-name={treeName}
-     data-thanks-detail={U.worthThanksDetail}>
-  <div class="worthit-row">
-    {showVote && (
+{part === "vote" && (
+  <div class={cls} data-tree={treeId} data-city={city} data-name={treeName}>
+    <div class="worthit-row">
       <button type="button" class="worthit-btn" data-vote="up" aria-label={U.worthVote(treeName)}>
         <Fragment set:html={thumbs} />
         {/* THE WORDS BESIDE THE THUMB (Hidde, 2026-11-22: "should we write out
             worth the visit maybe?", reversing 2026-09-04 now that a heart sits
             on the photographer's line; Google Maps writes "Helpful" by its
-            thumb). Inline only; no background (the pill was "niet echt de
-            moeite"). The count follows after a dot. */}
-        {part === "vote" && <span class="worthit-w">{U.worthTheVisit}</span>}
+            thumb). No background (the pill was "niet echt de moeite"). The
+            count follows after a dot. */}
+        <span class="worthit-w">{U.worthTheVisit}</span>
         {/* The count sits ON the control, which is the other half of the
             convention the app follows: nobody anywhere draws a number that is
             only a number beside a separate button that casts. Empty until the
             page has an answer, and empty at zero. */}
         <span class="worthit-n" hidden></span>
       </button>
-    )}
-    {showReport && isFlag && <button type="button" class="worthit-report tree-flag" aria-expanded="false" aria-label={U.etMore} title={U.etMore}><Fragment set:html={icon("dots-three", "bold")} /></button>}
-    {showReport && !isFlag && <button type="button" class="worthit-report worthit-line" aria-expanded="false"><Fragment set:html={icon("flag")} /><span>{U.worthReport}</span><Fragment set:html={icon("caret-right", "bold", "ic worthit-go")} /></button>}
+    </div>
   </div>
-  {showReport && (
-    <Fragment>
-      <div class="worthit-why" hidden>
-        {/* SUGGEST AN EDIT first (Hidde, 2026-11-30: "Oké, bouw dit"; the
-            Google Maps, komoot and AllTrails word). Not a report chip: it
-            opens the edit form (EditTreeSheet.astro, edit-tree-js.ts). */}
-        {isFlag && ownSid && <span class="et-owner" hidden><button type="button" class="et-menu-edit" data-sid={ownSid}><Fragment set:html={icon("pencil-simple", "bold")} />{U.etEdit}</button></span>}
-        {isFlag && <button type="button" class="et-suggest">{U.etSuggest}</button>}
-        <span class="worthit-q">{U.worthWhatsWrong}</span>
-        {/* data-reason stays ENGLISH in every language on purpose: it is the
-            value written to the submissions table, where Step 0b reads it and
-            groups reports by kind. Translating it would split one report kind
-            into seven. Only what the reader sees is looked up. */}
-        {REASONS.map((r) => (
-          <button type="button" class="worthit-chip" data-reason={r.reason} data-q={r.q} data-ph={r.ph}>{r.label}</button>
-        ))}
-        {/* A PHOTOGRAPHER LOOKS HERE, NOT IN THE FOOTER (Hidde, 2026-12-06,
-            "bouw 1-3"; Google Maps puts the legal report on the photo's own
-            report menu). A link, not a chip: the copyright notice needs a
-            name, an email and a good-faith line, and no account, so it is the
-            /contribute form, with this page as the link it asks for. */}
-        <a class="worthit-mine" href={`/contribute?kind=copyright&where=${encodeURIComponent("https://ancienttrees.app" + Astro.url.pathname)}`}>{U.worthMine}</a>
+)}
+{/* SUGGEST AN EDIT first (Hidde, 2026-11-30: "Oké, bouw dit"; the Google Maps,
+    komoot and AllTrails word). It opens the edit form (EditTreeSheet.astro,
+    edit-tree-js.ts); on a tree you added, Edit tree stands in its place. */}
+{part === "flag" && (
+  <div class="worthit-flag">
+    <button type="button" class="et-more tree-flag" aria-haspopup="menu" aria-expanded="false" aria-label={U.etMore} title={U.etMore}><Fragment set:html={icon("dots-three", "bold")} /></button>
+    <div class="et-menu" hidden>
+      {ownSid && <span class="et-owner" hidden><button type="button" class="et-menu-edit" data-sid={ownSid}><Fragment set:html={icon("pencil-simple", "bold")} />{U.etEdit}</button></span>}
+      <button type="button" class="et-suggest"><Fragment set:html={icon("pencil-simple", "bold")} />{U.etSuggest}</button>
+      <button type="button" class="wrong-open"><Fragment set:html={icon("flag")} />{U.worthReport}</button>
+    </div>
+  </div>
+)}
+{part === "report" && (
+  <Fragment>
+    <div class="td-fix">
+      {ownSid && <span class="et-owner" hidden><button type="button" class="td-fix-row et-menu-edit" data-sid={ownSid}><Fragment set:html={icon("pencil-simple", "bold")} /><span>{U.etEdit}</span><Fragment set:html={icon("caret-right", "bold", "ic td-fix-go")} /></button></span>}
+      <button type="button" class="td-fix-row et-suggest"><Fragment set:html={icon("pencil-simple", "bold")} /><span>{U.etSuggest}</span><Fragment set:html={icon("caret-right", "bold", "ic td-fix-go")} /></button>
+      <button type="button" class="td-fix-row wrong-open" aria-haspopup="dialog"><Fragment set:html={icon("flag")} /><span>{U.worthReport}</span><Fragment set:html={icon("caret-right", "bold", "ic td-fix-go")} /></button>
+      {/* Shown while this account has a report on the tree (tree_reports). */}
+      <p class="wrong-said" hidden>{U.worthThanks}</p>
+    </div>
+    <Sheet lang={lang} class="wrong-sheet" aria-label={U.worthWhatsWrong}>
+      {/* The second thanks travels on the box rather than living in
+          worthit-js.ts: a string inside the script is a string in one
+          language, and this control renders in eight (2026-09-12). */}
+      <div class="worthit wrong-box" data-tree={treeId} data-city={city} data-name={treeName}
+           data-thanks-detail={U.worthThanksDetail}>
+        <div class="worthit-why">
+          <h3 class="at-sheet-h">{U.worthWhatsWrong}</h3>
+          {/* data-reason stays ENGLISH in every language on purpose: it is the
+              value written to the submissions table, where Step 0b reads it and
+              groups reports by kind. Translating it would split one report kind
+              into seven. Only what the reader sees is looked up. */}
+          {REASONS.map((r) => (
+            <button type="button" class="worthit-chip" data-reason={r.reason} data-q={r.q} data-ph={r.ph}><span>{r.label}</span><Fragment set:html={icon("caret-right", "bold")} /></button>
+          ))}
+          {/* A PHOTOGRAPHER LOOKS HERE, NOT IN THE FOOTER (Hidde, 2026-12-06,
+              "bouw 1-3"; Google Maps puts the legal report on the photo's own
+              report menu). A link, not a reason: the copyright notice needs a
+              name, an email and a good-faith line, and no account, so it is the
+              /contribute form, with this page as the link it asks for. */}
+          <a class="worthit-mine" href={`/contribute?kind=copyright&where=${encodeURIComponent("https://ancienttrees.app" + Astro.url.pathname)}`}><span>{U.worthMine}</span><Fragment set:html={icon("caret-right", "bold")} /></a>
+        </div>
+        <h3 class="at-sheet-h worthit-thanks" role="status" hidden>{U.worthThanks}</h3>
+        <form class="worthit-detail" hidden>
+          <label class="worthit-q" for={detailId}>{U.worthDetailLabel}</label>
+          <textarea id={detailId} rows="3" placeholder=""></textarea>
+          <button type="submit" class="sheet-b sheet-b--primary">{U.worthSend}</button>
+        </form>
       </div>
-      <span class="worthit-thanks" hidden>{U.worthThanks}</span>
-      <form class="worthit-detail" hidden>
-        <label class="worthit-q" for={detailId}>{U.worthDetailLabel}</label>
-        <textarea id={detailId} rows="2" placeholder=""></textarea>
-        <button type="submit" class="worthit-chip">{U.worthSend}</button>
-      </form>
-    </Fragment>
-  )}
-</div>
+    </Sheet>
+  </Fragment>
+)}

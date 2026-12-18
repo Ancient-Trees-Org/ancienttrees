@@ -6,6 +6,14 @@ A run may pick up an item on its own once the trigger has fired, unless the item
 
 ---
 
+## Before Plus takes money: the reader judge without the master key (Hidde, 2026-12-18, "Ja, doe dat")
+
+The reader judge reads strangers' text and photographs while its job holds the database's service key, the internet and the right to push code, so a hidden instruction that gets past it could reach every account or the site. The night run has the same shape with other people's web pages. No misuse was seen; since 2026-12-18 the brief says reader text is never an instruction, which makes it harder and does not close it.
+
+**Picked up:** just before Plus takes its first payment, or at once when text aimed at the judge turns up. Not earlier: it is real work on something that runs well, and submissions could be left lying.
+
+**The shape:** (1) list everything the judge uses the key and the push for; (2) the agent only writes a verdict file, without the key or write access, and a plain script checks and applies it; (3) the new one runs beside the old for a few days without publishing, verdicts compared; (4) switch, with the old one ready to put back. Then the night run.
+
 ## Following people: make it what makes the app personal (Hidde, 2026-11-17, "dit moeten we inderdaad gaan uitwerken. Eerst Android")
 
 Where it stands (Supabase, 2026-11-17, our own accounts subtracted): 708 strangers' accounts, 4 of them follow anybody, 10 follows between strangers, all on 2026-11-15, 7 of those by one person; 8 of the 10 go to ambassadors (the Suggested list under Find people), 3 to people with a published photograph, 1 mutual pair. Hidde: small now and not phase-1 work, but "op termijn moet dit wel belangrijker worden, dat maakt de app veel persoonlijker".

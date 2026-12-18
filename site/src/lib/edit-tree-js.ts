@@ -192,9 +192,19 @@ export const EDIT_TREE_JS = `
     status('');
     loadSpecies();
     if (typeof dlg.showModal === 'function') dlg.showModal(); else dlg.setAttribute('open', '');
+    grow();
     $('.et-body').scrollTop = 0;
     paintMap();
   }
+  // The description's box is as tall as its text, so none of it is hidden
+  // (Hidde, 2026-12-17: six rows showed the story from its middle).
+  function grow() {
+    var ta = $('.et-desc');
+    ta.style.height = 'auto';
+    if (ta.scrollHeight) ta.style.height = (ta.scrollHeight + ta.offsetHeight - ta.clientHeight) + 'px';
+  }
+  $('.et-desc').addEventListener('input', grow);
+  window.addEventListener('resize', function() { if (dlg.open) grow(); });
   function fill(v) {
     $('.et-name').value = v.name || '';
     $('.et-species').value = v.species || '';
@@ -592,15 +602,15 @@ export const EDIT_TREE_JS = `
     var d = el.dataset;
     var ownCard = document.querySelector('.et-pending-own');
     var sugCard = document.querySelector('.et-pending-suggest');
-    var more = document.querySelector('.et-owner');
-    if (d.sid && more) {
+    var more = document.querySelectorAll('.et-owner');
+    if (d.sid && more.length) {
       fetch(SB + '/rest/v1/sightings?select=id,name,species,age,girth_cm,lat,lng&id=eq.' + encodeURIComponent(d.sid),
             { headers: headers(s) })
         .then(function(r) { return r.ok ? r.json() : null; })
         .then(function(rows) {
           var r = rows && rows[0];
           if (!r) return;
-          more.hidden = false;
+          Array.prototype.forEach.call(more, function(o) { o.hidden = false; });
           var seen = null;
           try { seen = d.seen ? JSON.parse(d.seen) : null; } catch (e) {}
           if (ownCard) ownCard.hidden = !pendingOwn(r, seen);
@@ -615,11 +625,21 @@ export const EDIT_TREE_JS = `
     }
   }
 
-  // The ⋯ menus (tree page and your cards on /account): one line, Edit tree.
+  // The ⋯ menus (tree page, your own tree's page, your cards on /account).
+  function shut(t) {
+    var m = t.closest('.et-menu');
+    if (!m) return;
+    m.hidden = true;
+    var dots = m.parentNode.querySelector('.et-more');
+    if (dots) dots.setAttribute('aria-expanded', 'false');
+  }
   document.addEventListener('click', function(e) {
     var t = e.target.closest && e.target.closest('.et-more, .et-menu-edit, .et-suggest, .td-add');
     Array.prototype.forEach.call(document.querySelectorAll('.et-menu:not([hidden])'), function(m) {
-      if (!t || !m.parentNode.contains(t)) m.hidden = true;
+      if (t && m.parentNode.contains(t)) return;
+      m.hidden = true;
+      var dots = m.parentNode.querySelector('.et-more');
+      if (dots) dots.setAttribute('aria-expanded', 'false');
     });
     if (!t) return;
     if (t.classList.contains('td-add')) {
@@ -627,11 +647,7 @@ export const EDIT_TREE_JS = `
       return;
     }
     if (t.classList.contains('et-suggest')) {
-      var flag = t.closest('.worthit');
-      var why = flag && flag.querySelector('.worthit-why');
-      if (why) why.hidden = true;
-      var rep = flag && flag.querySelector('.worthit-report');
-      if (rep) rep.setAttribute('aria-expanded', 'false');
+      shut(t);
       var src = document.querySelector('[data-et-tree]');
       if (src) suggest(src);
       return;
@@ -641,10 +657,7 @@ export const EDIT_TREE_JS = `
       if (menu) { menu.hidden = !menu.hidden; t.setAttribute('aria-expanded', menu.hidden ? 'false' : 'true'); }
       return;
     }
-    var m2 = t.closest('.et-menu');
-    if (m2) m2.hidden = true;
-    var w2 = t.closest('.worthit-why');
-    if (w2) w2.hidden = true;
+    shut(t);
     var sid = t.dataset.sid;
     var opts = {};
     if (window.atOwnTreeOpts && t.closest('.own-tree')) {
@@ -657,7 +670,7 @@ export const EDIT_TREE_JS = `
       };
     } else {
       opts.onSaved = function() { var src = document.querySelector('[data-et-tree]'); if (src) pending(src); };
-      opts.onRemoved = function() { var o = document.querySelector('.et-owner'); if (o) o.hidden = true; };
+      opts.onRemoved = function() { Array.prototype.forEach.call(document.querySelectorAll('.et-owner'), function(o) { o.hidden = true; }); };
     }
     own(sid, opts);
   });

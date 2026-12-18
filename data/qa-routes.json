@@ -95,6 +95,13 @@
    "android": "open: the mail's links land on the website; a tree link opens the app by the link every tree page has"
   },
   {
+   "route": "Suggest an edit or report something wrong on a tree, from the three dots and from Getting there",
+   "web": "scripts/smoke_test.py signed_out_controls_ask()",
+   "web_when": "daily",
+   "ios": "open: the menu has both, the row under Getting there is not there yet (website first, 2026-12-17)",
+   "android": "open: the menu has both, the row under Getting there is not there yet (website first, 2026-12-17)"
+  },
+  {
    "route": "Add or correct a tree's age, girth and height",
    "web": "scripts/smoke_test.py signed_out_controls_ask()",
    "web_when": "daily",

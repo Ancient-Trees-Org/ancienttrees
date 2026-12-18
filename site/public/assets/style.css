@@ -78,7 +78,7 @@
   --page-max: 1100px;
   --page-pad: 2.5rem;
   --content-max: 700px;
-  --ink-light: #8A8B80; --moss: #4A6B2A; --moss-light: #EDF3E3; --surface: #F7F6F1; --shadow: 0 1px 3px rgba(26,32,18,0.08), 0 4px 14px rgba(26,32,18,0.05); --gold: #D9A13F;
+  --ink-light: #8A8B80; --field-line: #BDBBB0; --moss: #4A6B2A; --moss-light: #EDF3E3; --surface: #F7F6F1; --shadow: 0 1px 3px rgba(26,32,18,0.08), 0 4px 14px rgba(26,32,18,0.05); --gold: #D9A13F;
   --serif: 'Gabarito', system-ui, sans-serif; --sans: 'Gabarito', system-ui, sans-serif;
   --hand: 'Gabarito', system-ui, sans-serif;
   --header-h: 3.5rem;
@@ -1017,7 +1017,9 @@ dialog.at-sheet .priv-step .set-foot { text-align: left; }
 .set-pic-btn { width: auto; padding: 0 18px; }
 .set-edit-label { align-self: stretch; font-family: var(--sans); font-size: 14px; font-weight: 600; color: var(--ink); margin-top: 6px; }
 .set-edit input[type="text"], .set-edit .set-edit-select { align-self: stretch; font-family: var(--sans); font-size: 16px; padding: 0 16px; height: 48px;
-  border: 1.5px solid var(--cream-dark); border-radius: 12px; background: #fff; color: var(--ink); box-sizing: border-box; }
+  border: 1.5px solid var(--field-line); border-radius: 12px; background: #fff; color: var(--ink); box-sizing: border-box; }
+.set-edit input[type="text"]:hover, .set-edit .set-edit-select:hover { border-color: var(--ink-mid); }
+.set-edit input[type="text"]:focus, .set-edit .set-edit-select:focus { outline: 2px solid var(--moss); outline-offset: -1px; border-color: var(--moss); }
 .set-edit .at-sheet-fine { align-self: stretch; margin: 0; text-align: left; }
 /* The disclosure that stands in for the app's pushed Account screen. */
 .acct-deeper > summary { min-height: 44px; display: flex; align-items: center;
@@ -2423,32 +2425,25 @@ footer { border-top: 1px solid var(--cream-dark); }
 .worthit-inline .worthit-w { font-size: 15px; font-weight: 600; color: var(--ink); white-space: nowrap; }
 .worthit-inline .worthit-n:not([hidden])::before { content: "· "; font-weight: 400; color: var(--ink-mid); }
 .worthit-inline .worthit-btn.is-on .worthit-w { color: var(--moss); }
-/* Deliberately quieter than the thumbs: reporting a fault is the rarer errand,
-   and the convention (Google Maps, AllTrails) is a plain secondary control
-   beside the opinion, never a button competing with it. */
-.worthit-report { position: relative; font-family: inherit; font-size: 12.5px; line-height: 1;
-  padding: 0.4rem 0.75rem; border: 1px solid var(--cream-dark); border-radius: 999px;
-  background: #fff; color: var(--ink-light); cursor: pointer; }
-/* Quiet by design, so it keeps its 27 points of ink and gets 44 of area. */
-.worthit-report::after { content: ""; position: absolute; left: 0; right: 0;
-  top: 50%; height: 44px; transform: translateY(-50%); }
-.worthit-report:hover { border-color: var(--moss); color: var(--moss); }
-.worthit-done, .worthit-thanks { color: var(--moss); font-weight: 700; }
-.worthit-why { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; }
-/* an explicit display beats the hidden attribute, which is exactly the bug the
-   first mobile screenshot caught: the chips showed before anybody tapped No */
-.worthit-why[hidden], .worthit-btn[hidden], .worthit-q[hidden], .worthit-done[hidden],
-.worthit-thanks[hidden], .worthit-report[hidden] { display: none; }
-.worthit-chip { font-family: inherit; font-size: 12.5px; padding: 0.3rem 0.65rem; border: 1px solid var(--cream-dark); border-radius: 999px; background: var(--cream); cursor: pointer; color: var(--ink); }
-.worthit-chip:hover { border-color: var(--moss); }
-/* "A photo here is mine": a link to the copyright form, drawn as one more chip (2026-12-06). */
-.worthit-mine { display: inline-block; font-size: 12.5px; padding: 0.3rem 0.65rem; border: 1px solid var(--cream-dark); border-radius: 999px; background: var(--cream); color: var(--ink); text-decoration: none; }
-.worthit-mine:hover { border-color: var(--moss); }
-.worthit-detail { display: flex; flex-direction: column; align-items: flex-start; gap: 0.4rem; width: 100%; max-width: 34rem; }
-.worthit-detail[hidden] { display: none; }
-.worthit-detail textarea { width: 100%; box-sizing: border-box; font: inherit; font-size: 14px; padding: 0.5rem 0.65rem; border: 1px solid var(--cream-dark); border-radius: 10px; background: #fff; color: var(--ink); resize: vertical; }
-.worthit-detail textarea:focus { outline: none; border-color: var(--moss); }
-.worthit-detail .worthit-chip { min-height: 44px; padding: 0.3rem 1rem; }
+.worthit-done { color: var(--moss); font-weight: 700; }
+.worthit-btn[hidden], .worthit-done[hidden] { display: none; }
+/* WHAT'S WRONG? (Hidde, 2026-12-17): the reasons as rows in the one sheet,
+   left-aligned, 50 tall with a hairline between, a chevron because each opens
+   its own question. */
+.worthit.wrong-box { display: block; margin: 0; color: var(--ink); }
+.wrong-box [hidden] { display: none; }
+.wrong-box .worthit-chip, .wrong-box .worthit-mine { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 50px;
+  padding: 0; border: 0; border-top: 1px solid var(--cream-dark); background: none; font: inherit; font-size: 16px; color: var(--ink);
+  text-align: left; text-decoration: none; cursor: pointer; }
+.wrong-box .at-sheet-h + .worthit-chip { border-top: 0; }
+.wrong-box .worthit-chip > span, .wrong-box .worthit-mine > span { flex: 1; min-width: 0; }
+.wrong-box .worthit-chip svg, .wrong-box .worthit-mine svg { width: 14px; height: 14px; flex: none; color: var(--ink-light); }
+.wrong-box .worthit-chip:hover > span, .wrong-box .worthit-mine:hover > span { text-decoration: underline; }
+.worthit-detail { display: flex; flex-direction: column; gap: 10px; text-align: left; }
+.worthit-detail .worthit-q { font-size: 15px; font-weight: 400; line-height: 1.4; color: var(--ink-mid); text-align: center; }
+.worthit-detail textarea { width: 100%; font: inherit; font-size: 16px; padding: 12px 16px; border: 1.5px solid var(--field-line);
+  border-radius: 12px; background: #fff; color: var(--ink); resize: vertical; }
+.worthit-detail textarea:focus { outline: 2px solid var(--moss); outline-offset: -1px; border-color: var(--moss); }
 .which-one { font-size: 13.5px; line-height: 1.5; color: var(--ink); background: var(--cream);
              border-left: 3px solid var(--moss); border-radius: 0 8px 8px 0;
              padding: 0.6rem 0.9rem; margin: 0 0 1rem; }
@@ -3198,16 +3193,6 @@ main.content-page.td-page { padding-top: calc(var(--header-h) + 0.75rem); paddin
   background: rgba(255,255,255,0.92); border: 0; box-shadow: 0 1px 6px rgba(26,32,18,0.18);
   display: inline-flex; align-items: center; justify-content: center; cursor: pointer; }
 .tree-flag svg.ic { width: 21px; height: 21px; color: var(--moss); }
-.worthit.worthit-flag { display: block; margin: 0; }
-.worthit-flag .worthit-row { gap: 0; }
-/* The reasons drop down under the flag, the way the app's menu opens. */
-.worthit-flag .worthit-why, .worthit-flag .worthit-thanks, .worthit-flag .worthit-detail {
-  position: absolute; right: 0; top: 52px; z-index: 30; width: min(20rem, calc(100vw - 2 * var(--gutter)));
-  background: #fff; border-radius: 14px; padding: 0.75rem;
-  box-shadow: 0 8px 28px rgba(26,32,18,0.18); }
-.worthit-flag .worthit-why { display: flex; flex-direction: column; align-items: stretch; gap: 0.35rem; }
-.worthit-flag .worthit-chip, .worthit-flag .worthit-mine { text-align: left; }
-.worthit-flag .worthit-thanks { display: block; font-size: 14px; }
 
 /* The hero. The stage is the photograph; everything on it is positioned
    against it, never against the credit or the strip underneath. */
@@ -4239,7 +4224,7 @@ a.city-box-row { text-decoration: none; }
    sheet, 600 wide and centred on a computer, the whole screen on a phone, with
    Cancel and Save in its head as Screens/EditTree.swift draws them. Numbers
    from the app: headings 20 bold, sections 26 apart, photo tiles 92 with 14
-   corners, the field group one card with hairlines, the map 150 tall. */
+   corners, the map 150 tall; the fields are Edit profile's boxes. */
 dialog.at-sheet.et-sheet { width: min(600px, calc(100vw - 2rem)); height: min(780px, calc(100dvh - 2rem));
   max-height: none; padding: 0; text-align: left; overflow: hidden; background: var(--surface); }
 dialog.et-sheet[open] { display: flex; flex-direction: column; }
@@ -4251,7 +4236,7 @@ dialog.et-sheet .at-sheet-x, dialog.et-sheet .at-sheet-grab { display: none; }
 .et-cancel { justify-self: start; }
 .et-save { justify-self: end; font-weight: 700 !important; }
 .et-save:disabled { opacity: 0.45; cursor: default; }
-.et-title { margin: 0; font-size: 17px; font-weight: 700; color: var(--ink); }
+.et-head .et-title { margin: 0; font-size: 17px; line-height: 1.2; font-weight: 700; color: var(--ink); }
 .et-body { flex: 1; min-height: 0; overflow-y: auto; padding: 20px 20px 40px; display: flex; flex-direction: column; gap: 26px; }
 .et-sec[hidden], .et-body [data-own][hidden] { display: none; }
 .et-sec { display: flex; flex-direction: column; gap: 10px; }
@@ -4273,13 +4258,19 @@ dialog.et-sheet .at-sheet-x, dialog.et-sheet .at-sheet-grab { display: none; }
 .et-move { display: inline-flex; align-items: center; gap: 6px; flex: none; font: inherit; font-size: 15px; font-weight: 600;
   color: var(--moss); background: none; border: 0; min-height: 44px; padding: 0; cursor: pointer; }
 .et-move svg { width: 17px; height: 17px; }
-.et-fields { background: #fff; border: 1px solid var(--cream-dark); border-radius: 16px; overflow: hidden; }
-.et-field { display: flex; flex-direction: column; gap: 2px; padding: 11px 15px; margin: 0; }
+/* A BOX PER FIELD (Hidde, 2026-12-17: "is it really clear you can edit it?"):
+   Edit profile's box (.set-edit), the label above it. One card with hairlines
+   read as facts, not as fields. */
+.et-fields { display: flex; flex-direction: column; gap: 16px; }
+.et-field { display: flex; flex-direction: column; gap: 6px; margin: 0; }
 .et-field[hidden] { display: none; }
-.et-field + .et-field { border-top: 1px solid var(--cream-dark); }
-.et-field > span { font-size: 13px; color: var(--ink-mid); }
-.et-field input, .et-field textarea { font: inherit; font-size: 16px; color: var(--ink); border: 0; padding: 0; margin: 0;
-  background: none; outline: none; width: 100%; resize: vertical; }
+.et-field > span { font-size: 14px; font-weight: 600; color: var(--ink); }
+.et-field input, .et-field textarea { font: inherit; font-size: 16px; color: var(--ink); width: 100%; height: 48px; padding: 0 16px; margin: 0;
+  border: 1.5px solid var(--field-line); border-radius: 12px; background: #fff; }
+.et-field textarea { display: block; height: auto; padding: 12px 16px; resize: vertical; }
+.et-field .et-desc { resize: none; overflow: hidden; }
+.et-field input:hover, .et-field textarea:hover { border-color: var(--ink-mid); }
+.et-field input:focus, .et-field textarea:focus { outline: 2px solid var(--moss); outline-offset: -1px; border-color: var(--moss); }
 .et-field input::placeholder, .et-field textarea::placeholder { color: var(--ink-light); }
 .et-hint { margin: 0; padding: 0 2px; font-size: 13px; color: var(--ink-mid); }
 .et-status { margin: 0; font-size: 14px; color: #B22222; }
@@ -4308,14 +4299,13 @@ dialog.at-sheet.et-photo { text-align: left; }
   padding: 6px; box-shadow: 0 8px 28px rgba(26,32,18,0.18); }
 .et-menu[hidden] { display: none; }
 .et-menu button { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 44px; padding: 0 10px;
-  border: 0; background: none; border-radius: 10px; font: inherit; font-size: 15px; color: var(--ink); cursor: pointer; text-align: left; }
+  border: 0; background: none; border-radius: 10px; font: inherit; font-size: 15px; color: var(--ink); cursor: pointer; text-align: left; white-space: nowrap; }
 .et-menu button:hover { background: var(--surface); }
 .et-menu svg { width: 18px; height: 18px; color: var(--moss); }
 .mine-card .tree-card-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
-/* Suggest an edit, the first line of the report menu. */
-.worthit-flag .et-suggest { display: flex; align-items: center; min-height: 40px; padding: 0.3rem 0.65rem; margin-bottom: 0.2rem;
-  border: 1px solid var(--cream-dark); border-radius: 999px; background: var(--moss-light); color: var(--ink);
-  font: inherit; font-size: 13.5px; font-weight: 600; cursor: pointer; text-align: left; }
+/* On a tree you added, Edit tree stands where everybody else has Suggest an edit. */
+.et-owner[hidden] { display: none; }
+.et-owner:not([hidden]) + .et-suggest { display: none; }
 /* Pending, the app's yellow status card. */
 .et-pending { display: flex; flex-direction: column; gap: 2px; margin: 0.6rem 0; padding: 12px 14px; border-radius: 14px;
   background: rgba(217,161,63,0.16); color: var(--ink); font-size: 14px; }
@@ -4559,10 +4549,6 @@ main.content-page.tree-page { display: grid; grid-template-columns: minmax(0, 1f
   background: rgba(255,255,255,0.92); box-shadow: 0 1px 6px rgba(26,32,18,0.18); color: var(--moss); }
 .tree-page .td-tools .heart-btn svg.heart { width: 21px; height: 21px; }
 .tree-page .td-tools .worthit-flag { position: relative; }
-.tree-page .worthit-flag .et-menu-edit { display: flex; align-items: center; gap: 8px; width: 100%; min-height: 40px; padding: 0.3rem 0.65rem;
-  border: 0; background: none; font: inherit; font-size: 15px; font-weight: 600; color: var(--ink); cursor: pointer; text-align: left; }
-.tree-page .worthit-flag .et-menu-edit svg { width: 18px; height: 18px; color: var(--moss); }
-.tree-page .worthit-flag .et-owner:not([hidden]) + .et-suggest { display: none; }
 
 /* On the photograph: Add a photo, bottom left, its status above it. */
 .td-addpill { position: absolute; left: 10px; bottom: 10px; z-index: 3; max-width: calc(100% - 110px); }
@@ -4636,7 +4622,7 @@ a.td-species:hover b { text-decoration: underline; }
 .tree-page .td-notes-empty-s { flex: 1; margin: 0; color: var(--ink); }
 .tree-page .td-notes-empty-act { flex: none; margin: 0; }
 
-/* Getting there: rows of one shape, Something's wrong the last. */
+/* Getting there: rows of one shape, Suggest an edit and Something's wrong the last. */
 .tree-page .td-access.td-section { display: block; }
 .td-line { display: flex; gap: 12px; padding: 6px 0; font-size: 15px; line-height: 1.42; color: var(--ink); }
 .td-line > svg.ic { width: 20px; height: 20px; margin-top: 1px; color: var(--moss); }
@@ -4649,15 +4635,17 @@ a.td-species:hover b { text-decoration: underline; }
 .td-go { display: flex; align-items: center; justify-content: center; gap: 8px; height: 46px; margin: 10px 0 4px; border-radius: 23px;
   border: 1px solid var(--cream-dark); background: #fff; color: var(--ink); font-size: 15px; font-weight: 600; text-decoration: none; }
 .td-go svg.ic { width: 18px; height: 18px; color: var(--moss); }
-.tree-page .td-access .worthit { display: block; margin: 8px 0 0; border-top: 1px solid var(--cream-dark); }
-.worthit-report.worthit-line { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 48px; padding: 0; border: 0; border-radius: 0;
-  background: none; font: inherit; font-size: 15px; color: var(--ink); text-align: left; cursor: pointer; }
-.worthit-report.worthit-line > span { flex: 1; }
-.worthit-report.worthit-line svg.ic { width: 20px; height: 20px; color: var(--moss); }
-.worthit-report.worthit-line svg.worthit-go { width: 14px; height: 14px; color: var(--ink-light); }
-.worthit-report.worthit-line[aria-expanded="true"] svg.worthit-go { transform: rotate(90deg); }
-.worthit-report.worthit-line:hover { color: var(--ink); }
-.worthit-report.worthit-line:hover > span { text-decoration: underline; }
+.td-fix { margin: 8px 0 0; }
+.td-fix .et-owner { display: block; }
+.td-fix .et-owner[hidden] { display: none; }
+.td-fix-row { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 48px; padding: 0; border: 0;
+  border-top: 1px solid var(--cream-dark); background: none; font: inherit; font-size: 15px; color: var(--ink); text-align: left; cursor: pointer; }
+.td-fix-row > span { flex: 1; min-width: 0; }
+.td-fix-row svg.ic { width: 20px; height: 20px; flex: none; color: var(--moss); }
+.td-fix-row svg.td-fix-go { width: 14px; height: 14px; color: var(--ink-light); }
+.td-fix-row:hover > span { text-decoration: underline; }
+.tree-page .td-fix .wrong-said { margin: 0 0 4px 32px; font-size: 14px; color: var(--moss); }
+.td-fix .wrong-said[hidden] { display: none; }
 
 /* Nearby trees, then the lists this tree is in. */
 .td-near { display: flex; gap: 12px; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px;
