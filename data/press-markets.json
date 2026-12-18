@@ -531,12 +531,18 @@
    "name": "California",
    "kind": "us_state",
    "population_m": 39,
-   "last_sourced": "2026-12-11",
+   "last_sourced": "2026-12-19",
    "tree_pages": 77,
    "phones_30d": 70,
    "web_30d": 0,
    "press_mails": 20,
-   "press_replies": 0
+   "press_replies": 0,
+   "history": [
+    {
+     "date": "2026-12-19",
+     "batch": "press-us-ca-2026-12-19"
+    }
+   ]
   },
   {
    "id": "US-TX",
