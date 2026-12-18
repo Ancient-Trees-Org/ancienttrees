@@ -558,8 +558,18 @@ class MyTrees(private val account: Account) {
         }.getOrDefault(false)
     }
 
+    /** -mine-of's photograph: a drawn one, so "Share your photo" has a picture to send. */
+    private fun demoBytes(): ByteArray {
+        val b = android.graphics.Bitmap.createBitmap(1200, 1600, android.graphics.Bitmap.Config.ARGB_8888)
+        val c = android.graphics.Canvas(b)
+        c.drawColor(android.graphics.Color.rgb(184, 212, 230))
+        c.drawOval(120f, 160f, 1080f, 1280f, android.graphics.Paint().apply { color = android.graphics.Color.rgb(74, 107, 51) })
+        return java.io.ByteArrayOutputStream().also { b.compress(android.graphics.Bitmap.CompressFormat.JPEG, 90, it) }.toByteArray()
+    }
+
     /** The photograph's bytes, from the private bucket with your token. */
     suspend fun photoBytes(path: String): ByteArray? {
+        if (path.startsWith("demo/")) return withContext(Dispatchers.Default) { demoBytes() }
         val s = account.fresh() ?: return null
         return withContext(Dispatchers.IO) {
             runCatching {

@@ -86,6 +86,16 @@ class ShareOwnPhotoWalk {
     fun share_your_photo_opens_the_share_sheet() {
         val intent = Intent(context, MainActivity::class.java)
             .putExtra("args", arrayOf("-no-cover", "-no-wall", "-signed-in", "-mine-demo", "-mine-of=lon_001", "-open=tree:lon_001"))
+        // What is handed to the chooser, read as it starts: an open share sheet
+        // alone passed on 2026-12-18 with the picture missing.
+        var sent: Intent? = null
+        val watch = object : android.app.Instrumentation.ActivityMonitor() {
+            override fun onStartActivity(i: Intent): android.app.Instrumentation.ActivityResult? {
+                if (i.action == Intent.ACTION_CHOOSER) @Suppress("DEPRECATION") { sent = i.getParcelableExtra(Intent.EXTRA_INTENT) }
+                return null
+            }
+        }
+        InstrumentationRegistry.getInstrumentation().addMonitor(watch)
         ActivityScenario.launch<MainActivity>(intent).use {
             rule.waitUntilAtLeastOneExists(hasTestTag("tree-your-photo-share"), 60_000)
             rule.onNodeWithTag("tree-your-photo-share").performScrollTo().performClick()
@@ -100,6 +110,13 @@ class ShareOwnPhotoWalk {
             Thread.sleep(2000)
             keep("share-own-photo-sheet")
             assertTrue("tapping Share your photo opened nothing", over.isNotEmpty() && over != context.packageName)
+            InstrumentationRegistry.getInstrumentation().removeMonitor(watch)
+            assertEquals("the card is not in what is shared", "image/jpeg", sent?.type)
+            @Suppress("DEPRECATION") val uri = sent?.getParcelableExtra<android.net.Uri>(Intent.EXTRA_STREAM)
+            val card = context.contentResolver.openInputStream(uri!!).use { BitmapFactory.decodeStream(it) }
+            assertEquals(1080 to 1440, card.width to card.height)
+            val words = sent?.getStringExtra(Intent.EXTRA_TEXT).orEmpty()
+            assertTrue("no link beside the card: $words", "https://ancienttrees.app/london/" in words)
             ui.performGlobalAction(android.accessibilityservice.AccessibilityService.GLOBAL_ACTION_BACK)
         }
     }
