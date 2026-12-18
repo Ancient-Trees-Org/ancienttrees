@@ -21496,6 +21496,43 @@
    "seen": "2026-12-18",
    "judged": "2026-12-18",
    "published_as": "derby-derbyshire/dby_001"
+  },
+  {
+   "sighting_id": "51bc0fb6-9a1c-47af-97d9-69e434ac1229",
+   "user_id": "p_7981a95e73c9bee6106e2b24",
+   "mine": false,
+   "name": "The Elder Oak",
+   "unsure_among": null,
+   "species": "Pedunculate Oak",
+   "age": "230",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "It is a veteran tree with low spreading limbs and a lot of personality. Over 200 years old. It's recently been given more protection through fences and pruning of surrounding tree canopies, to give it more light.",
+   "latitude": 51.4663301248302,
+   "longitude": -0.245928897225028,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_7981a95e73c9bee6106e2b24/51BC0FB6-9A1C-47AF-97D9-69E434AC1229.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/51bc0fb6-9a1c-47af-97d9-69e434ac1229-extra-1.jpg",
+    "out/sightings/51bc0fb6-9a1c-47af-97d9-69e434ac1229-extra-2.jpg"
+   ],
+   "extra_months": [
+    12,
+    12
+   ],
+   "nearest_published_m": 1368,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-18"
   }
  ]
 }
