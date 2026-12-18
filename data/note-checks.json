@@ -1237,6 +1237,16 @@
    "outcome": "holds",
    "what": "already on the page: register number, 50.9 m laser height and the private-but-seen-from-the-road access were written in when the tree went live today",
    "closed": "2026-12-17"
+  },
+  "p_43296b4149990a775a24a4a6|dnv_001": {
+   "tree_id": "dnv_001",
+   "city": "denver",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-12-18T05:40:44+00:00",
+   "flagged": "2026-12-18T05:47:57",
+   "status": "open"
   }
  }
 }
