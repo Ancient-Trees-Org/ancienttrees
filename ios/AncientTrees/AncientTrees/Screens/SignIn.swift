@@ -551,6 +551,11 @@ struct SignInSheet: View {
             .contentShape(.rect)
         }
         .buttonStyle(.plain)
+        // The whole row takes the height its words need. Without it the row
+        // was squeezed to 44 at the largest text size while its three lines
+        // (fixed above) drew 129 tall, over the terms line (sweep, iPhone SE,
+        // 2026-12-17; the terms line's own fixedSize did not reach this).
+        .fixedSize(horizontal: false, vertical: true)
         .accessibilityAddTraits(mailYes ? .isSelected : [])
         .accessibilityIdentifier("signin-mail")
     }
