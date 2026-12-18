@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 day run (restart after early stop): nothing to write
+
+No product change. No claims stood. `leads.py --ready` lists one lead, the Horn-Lehe camellia tip #2670, still without a photograph in the database (reader judge's, same as the earlier attempts). `passcheck.py --pending` shows only stale or id-colliding research files, nothing to merge. Own research is paused, so no verify dispatch. Not done: the failing scheduled iOS run, the Mac night shift's morning package, 18 unvendored photos.
+
 ## 2026-12-18 day run: nothing to ship, one false start on a park intro
 
 Rung 1: the reader judge owns the Bremen camellia lead (its photograph never arrived), and the unjudged list is empty. Rung 2: health.py's only red is the open Android dead-tap bug row, which waits on build 16 and a reader's word. A runner can't fix it. Own research is paused, and the one READY lead is a reader's. reader_words, recognise --stuck and enrich find nothing. I started on pagegaps' Arnold Arboretum park gap, overwrote data/parks/arnold-arboretum-boston.json by mistake and restored it from git. Nothing is committed from that. For Hidde: pagegaps.py reports "Arnold Arboretum" (9 trees, bos_030 to bos_038) as a gap, but the written page is filed under "Arnold Arboretum of Harvard University" and covers other trees. The 9 trees may build a second park page with no intro. That needs a decision on one page or two, so I left it. The other six park gaps are still unwritten.
