@@ -892,7 +892,14 @@
    "phones_30d": 2,
    "web_30d": 0,
    "press_mails": 0,
-   "press_replies": 0
+   "press_replies": 0,
+   "last_sourced": "2026-12-19",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "batch": "press-us-nv-2026-12-19"
+    }
+   ]
   },
   {
    "id": "US-IA",
