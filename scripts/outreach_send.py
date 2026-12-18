@@ -110,9 +110,38 @@ def press_is_quiet(batch, today):
     """True when this is a press batch and the quiet weeks are not over."""
     if today >= PRESS_QUIET_UNTIL:
         return False
+    # One list he lets out by name, with his words in it (Hidde, 2026-12-18,
+    # the Japanese desks on 22 December: "Ja, dinsdag"). The pause stays for
+    # every other press list.
+    if (batch.get("press_quiet_ok") or "").strip():
+        return False
     mails = batch.get("mails") or []
     return (str(batch.get("batch") or "").startswith("press")
             or any(m.get("group") == "press" and not m.get("in_reply_to") for m in mails))
+
+
+def why_held(batch, now=None):
+    """Every reason this batch would not go out at `now`, [] when it would.
+
+    ONE LIST OF GATES, read by the send, its dry run and outreach_continue.py
+    --at (2026-12-18). 71 approved Japanese mails were promised for the night
+    and refused by the press pause: the dry run skipped that gate, so it read
+    as fine. A gate that can refuse a whole batch is added here, never only in
+    main()."""
+    from zoneinfo import ZoneInfo
+    now = now or datetime.datetime.now(datetime.timezone.utc)
+    local = now.astimezone(ZoneInfo(batch.get("tz") or "Europe/Amsterdam"))
+    day = local.date().isoformat()
+    why = []
+    if press_is_quiet(batch, day):
+        why.append(f"no new press mail before {PRESS_QUIET_UNTIL} (Hidde, 2026-12-17)")
+    start = batch.get("send_from")
+    if start and day < start:
+        why.append(f"this list goes out from {start}, its own time zone")
+    if batch.get("status") != "approved_by_hidde":
+        why.append(f"batch status is {batch.get('status')!r}, sending needs "
+                   f"'approved_by_hidde': Hidde reads the texts, then the status flips")
+    return why
 
 
 def main():
@@ -151,14 +180,11 @@ def main():
     dnc = {a.lower().strip() for a in sent_log.get("do_not_contact", [])}
 
 
-    if really and press_is_quiet(batch, today):
-        print(f"REFUSED: no new press mail before {PRESS_QUIET_UNTIL} "
-              f"(Hidde, 2026-12-17). The batch stays as it is.")
-        return 1
-
-    if really and batch.get("status") != "approved_by_hidde":
-        print(f"REFUSED: batch status is {batch.get('status')!r}, sending needs "
-              f"'approved_by_hidde'. Hidde reads the texts, then the status flips.")
+    held = why_held(batch)
+    for reason in held:
+        print(f"{'REFUSED' if really else 'WOULD NOT GO NOW'}: {reason}. "
+              f"The batch stays as it is.")
+    if really and held:
         return 1
 
     creds = {k: os.environ.get(f"OUTREACH_{k}") for k in
