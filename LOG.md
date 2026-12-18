@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 night run, second attempt: nothing to write, said plainly
+
+Pulled, no claims standing. The only READY lead is the Botanika camellia (tip 2670), which has no photograph and belongs to the reader judge. Own research is paused, so no verify pass. health.py shows one red row, the Perth count bug (2026-12-15), which has a fix and waits for the reader to confirm. Reader backlog is 0. About 470 trees count as awaiting a writer, but the research files I checked are published already or twins of live trees under other ids (alpujarras, bristol, cardiff, croatia, cyprus). They need a hand-folding pass, not a write pass, and I left them alone. Shipped nothing.
+
 ## 2026-12-18 session: the Cypress of Abarkuh, our first tree in Iran
 
 Hidde checked a slideshow of the oldest trees on Earth against our map ("do we have all these trees mapped?", then "Research and add it"). Of the seven he showed, five were there already: Jaya Sri Maha Bodhi, Vouves, Jomon Sugi, Gran Abuelo and Pando. Methuselah stays off because the US Forest Service withholds its place. Missing was the Cypress of Abarkuh in Yazd Province, now abarkuh/abk_001: estimated at 4,000 to 4,500 years, 25 metres tall, photographed (CC BY-SA 4.0), pin confirmed. It is in the app feed and a pin on the web maps, with no web page of its own (APP FIRST). Mehr News reported it healthy after the summer 2025 check and Hamshahri wrote about it on 2026-12-16. Girths in the sources conflict, so that field is empty. Opening hours were not found and free entry is from 2018; the page says the year.
