@@ -1,0 +1,79 @@
+{
+  "city": "Redditch",
+  "country": "United Kingdom",
+  "status": "needs_curation",
+  "intro": "Redditch is a town in north-east Worcestershire, south of Birmingham. In its middle, between Ipsley and Winyates Green, lies Ipsley Alders Marsh, an 18 hectare nature reserve of spring-fed sedge peat kept by the Worcestershire Wildlife Trust and grazed by a few cattle; snipe feed there in winter. In the reserve's woods stands a broad old oak, about six metres round by a visitor's measure.",
+  "meta_description": "The old oak in Ipsley Alders Marsh, Redditch: a broad trunk in the reserve's woods, where it stands and how to visit.",
+  "question_meta": "The old oak in Ipsley Alders Marsh, Redditch: a broad trunk in the reserve's woods, where it stands and how to visit.",
+  "question_answer": "The oldest tree we map in Redditch is the oak in Ipsley Alders Marsh nature reserve, 250 to 300 years old by a visitor's estimate.",
+  "question_context": "Ipsley Alders Marsh is a nature reserve of 18 hectares in the middle of Redditch, in north-east Worcestershire, between the districts of Ipsley and Winyates Green. It once lay in open countryside, and the town grew up around it. Spring water rises beneath much of the site, so parts of it stay waterlogged all year, and its sedge peat is a rare habitat in the Midlands; the marsh is a Site of Special Scientific Interest, managed by the Worcestershire Wildlife Trust and grazed by a few cattle to keep the grassland varied. Around the marsh run strips of woodland, and in them stands a broad oak whose trunk divides low into great spreading limbs. A visitor measured it at about six metres round and puts it at 250 to 300 years old; we have no register entry or planting record for it yet. The reserve is open from dawn to dusk and free to enter, from Furze Lane or Alders Drive, through kissing gates kept shut for the cattle. The ground is muddy in every season, so boots are the right choice.",
+  "faq": [
+    {
+      "q": "How old is the Ipsley Alders Marsh oak?",
+      "a": "250 to 300 years, by a visitor's estimate. We have no planting record for it yet."
+    },
+    {
+      "q": "Where is it?",
+      "a": "In the woods of Ipsley Alders Marsh nature reserve, in the middle of Redditch between Ipsley and Winyates Green."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Yes. The reserve is free and open from dawn to dusk, entered from Furze Lane or Alders Drive. The paths are muddy all year."
+    }
+  ],
+  "hero_tree_id": "rdd_001",
+  "oldest_tree_id": "rdd_001",
+  "trees": [
+    {
+      "id": "rdd_001",
+      "name": "The Ipsley Alders Marsh Oak",
+      "species": "Oak (Quercus sp.)",
+      "age_estimate": "250 to 300 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Ipsley Alders Marsh nature reserve, Redditch, Worcestershire",
+        "latitude": 52.3062393425229,
+        "longitude": -1.88758803977299,
+        "neighbourhood": "Ipsley"
+      },
+      "story": "An oak about six metres round, as a visitor measured it, in the woods of Ipsley Alders Marsh, a nature reserve in the middle of Redditch. The marsh once lay in open countryside; the town grew up around it, and its 18 hectares of spring-fed sedge peat, a rare habitat in the Midlands, are now a Site of Special Scientific Interest kept by the Worcestershire Wildlife Trust. A visitor puts the oak at 250 to 300 years old.",
+      "how_to_recognise": "In the reserve's woodland: a broad dark trunk that divides low into great spreading, moss-green limbs, far wider than the slim trees around it, with holly and ivy on the ground at its foot.",
+      "access": "Free. Ipsley Alders Marsh is a Worcestershire Wildlife Trust reserve, open dawn to dusk, entered from Furze Lane or Alders Drive through kissing gates. Paths are muddy all year and cattle graze the marsh; we do not know how close the waymarked trail passes the oak.",
+      "verified_sources": [
+        "A reader's photograph through the app, 2026-12-18 (sighting 1b48c28b-a570-4689-b4b9-5b7613e23c15)",
+        "https://www.worcswildlifetrust.co.uk/nature-reserves/ipsley-alders-marsh (Worcestershire Wildlife Trust: Ipsley Alders Marsh, 18 hectares of sedge peat in the middle of Redditch, a rare habitat in the Midlands, an SSSI grazed by cattle; open dawn to dusk, access from Furze Lane or Alders Drive through kissing gates)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "1b48c28b-a570-4689-b4b9-5b7613e23c15",
+        "date": "2026-12-18"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "1b48c28b-a570-4689-b4b9-5b7613e23c15",
+        "moved_m": 0,
+        "date": "2026-12-18",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-18 reader judge: sent by a reader through the app (1b48c28b-a570-4689-b4b9-5b7613e23c15). Photograph viewed: a big old oak in bare winter woodland, seen past a slim leaning sapling: a broad dark trunk dividing low into great spreading mossy limbs, ivy and holly on the ground around it, low winter sun and blue sky, colour. Long edge 1600 px, no overlay. The reader gave the name 'Oak in Redditch', species 'Oak', age '250-300' and a girth of 600 cm; those figures are stated on the page as theirs. No register entry within 100 m (corroborate.py). The reserve facts come from the Worcestershire Wildlife Trust's page.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/rdd_001-ipsley-alders-marsh-oak.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_b39410c4b51026dbfed415ba",
+        "sighting_id": "1b48c28b-a570-4689-b4b9-5b7613e23c15",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-18, through the app); viewed and approved on 2026-12-18: a big old oak in bare winter woodland, seen past a slim leaning sapling: a broad dark trunk dividing low into great spreading mossy limbs, ivy and holly on the ground around it, low winter sun and blue sky, colour. Long edge 1600 px, no overlay. Not an open licence: ask before reuse elsewhere."
+      }
+    }
+  ]
+}

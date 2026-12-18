@@ -2,6 +2,12 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 reader judge: the Ipsley Alders Marsh oak live in Redditch (redditch/rdd_001)
+
+A reader's photograph of a broad old oak in winter woodland, its trunk dividing low into great spreading limbs, with a GPS fix from the phone: live as a new one-tree place, Redditch (`rdd_001`, pin confirmed, filed as bare in December, titles in seven languages). The tree stands in Ipsley Alders Marsh, a Worcestershire Wildlife Trust reserve that is free and open dawn to dusk; the reserve facts on the page come from the Trust's own page. The reader's girth (about six metres) and age (250 to 300 years) are on the page as theirs. Species stays "Oak (Quercus sp.)" for readers to settle. Their short note becomes their own note under the tree.
+
+Nothing else was waiting: no reports, note checks, edits, feedback or copyright notices. `reader_backlog.py --unjudged` was empty at start and end; preflight, i18ncheck and qa `--source-only` are clean.
+
 ## 2026-12-18 night run, third attempt: photographs onto our domain, nothing to write
 
 Pulled, no claims. READY is still only the Botanika camellia, which belongs to the judge. The verified pile holds no writable tree: Taiwan's Alishan 28 is a twin of a live tree, and the Wexford pollard lime is held because its pin lies in Bunclody, not Wexford town, so it needs a verify pass that own research does not allow. vendor_photos.py put 500 px copies of 19 photographs onto our own domain (one, ulh_001, could not be downscaled, so it stays). The only red row in health.py is the Perth count bug, which waits on the reader. The morning package was missing at session start and belongs to the Mac's night shift, not this run.

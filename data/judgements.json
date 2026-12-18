@@ -116,6 +116,34 @@
    "agreed": null
   },
   {
+   "id": "lead:1b48c28b-a570-4689-b4b9-5b7613e23c15",
+   "seen": "2026-12-18",
+   "kind": "a tree we do not map",
+   "tree": "Oak in Redditch",
+   "city": null,
+   "species": "Oak",
+   "photo": "p_b39410c4b51026dbfed415ba/1B48C28B-A570-4689-B4B9-5B7613E23C15.jpg",
+   "reader_note": "Oldest tree in Ipsley Alders Marsh",
+   "reader_girth_cm": 600,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Oak"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a broad old oak dividing low into great spreading limbs in bare winter woodland, phone GPS fix, in the public Ipsley Alders Marsh reserve (Worcestershire Wildlife Trust). Live as redditch/rdd_001, the reader's age and girth stated as theirs.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:3a1ebb25-d7fe-47f3-a20c-3ae4d8192d74",
    "seen": "2026-12-17",
    "kind": "a tree we do not map",
