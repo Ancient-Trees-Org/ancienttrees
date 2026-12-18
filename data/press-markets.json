@@ -7,7 +7,7 @@
    "kind": "country",
    "population_m": 69,
    "last_sourced": "2026-12-18",
-   "tree_pages": 381,
+   "tree_pages": 379,
    "phones_30d": 980,
    "web_30d": 127,
    "press_mails": 45,
@@ -115,7 +115,7 @@
    "name": "France",
    "kind": "country",
    "population_m": 68,
-   "tree_pages": 188,
+   "tree_pages": 187,
    "phones_30d": 95,
    "web_30d": 11,
    "press_mails": 1,
@@ -431,7 +431,14 @@
    "phones_30d": 10,
    "web_30d": 1,
    "press_mails": 0,
-   "press_replies": 0
+   "press_replies": 0,
+   "last_sourced": "2026-12-18",
+   "history": [
+    {
+     "date": "2026-12-18",
+     "batch": "press-mx-2026-12-19"
+    }
+   ]
   },
   {
    "id": "SG",
@@ -538,7 +545,7 @@
    "kind": "us_state",
    "population_m": 13,
    "last_sourced": "2026-12-14",
-   "tree_pages": 41,
+   "tree_pages": 40,
    "phones_30d": 16,
    "web_30d": 0,
    "press_mails": 14,
@@ -674,7 +681,7 @@
    "name": "Tennessee",
    "kind": "us_state",
    "population_m": 7.1,
-   "tree_pages": 7,
+   "tree_pages": 6,
    "phones_30d": 8,
    "web_30d": 0,
    "press_mails": 0,
