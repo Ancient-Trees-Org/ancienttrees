@@ -2,6 +2,13 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 night run (19:11 window): Android dead-tap bug closed, shelf still empty
+
+- **Rung 2**: the Android "tapping a tree shows nothing until the app is reopened" row (feedback 2557) is closed as fixed. Both conditions it waited on are met: Android build 16 is live, and `app_crashes.py --hangs` shows no tap hang on it. The one hang it does show is a 6 s Google One Tap sign-in call on a single phone, which did not come back unanswered. Its test is SheetGoesWalk.kt plus the catalogue-fetch fix 204c20026.
+- Two app bug rows stay open: the Perth tree count (waiting for the reader to confirm) and the photo-zoom discoverability ask (a UX call, so not a run's).
+- `leads.py --ready` holds only the Horn-Lehe camellia, a reader's tip that belongs to the reader judge. Own research is paused, so there was nothing to write or verify.
+- Shipped 0 trees.
+
 ## 2026-12-18 reader judge: two empty reports closed, nothing else waiting
 
 - **The Ruth Witness Tree, Franklin (fwo_005)**: two "something else" reports a minute apart (1000219, 1000220) carried no detail, no coordinate and no words, on the tree a reader added today. Nothing to act on, so both closed `holds` with no mail; a detail sent later brings them back to the list.

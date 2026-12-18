@@ -2026,9 +2026,11 @@
    "file": "android/",
    "summary": "Android: tapping a tree sometimes shows nothing until the app is left and reopened, then the tree's details appear; the app seems to freeze regularly (feedback 2557, app-profile, 2026-12-14). 2026-12-15: likely cause fixed in 204c20026 (whole catalogue fetched on every return filled the memory and froze the app), on main for Android build 16; the dead tap itself was never reproduced. Stays open, so no mail claims it, until build 16 is live and app_crashes.py --hangs is read. 2026-12-16: a second way to a dead app found, proven and fixed: a tap just after a sheet starts closing left an invisible window that took every tap (SheetGoesWalk.kt; 4 of 12 double taps on a slow emulator in build 15, 0 of 12 after). Very probably what this reader met; not certain.",
    "first_seen": "2026-12-14",
-   "status": "open",
+   "status": "fixed",
    "found_by": "reader",
-   "reader_line": "tapping a tree on Android now opens it at once, without leaving the app first"
+   "reader_line": "tapping a tree on Android now opens it at once, without leaving the app first",
+   "test": "android/app/src/androidTest/java/app/ancienttrees/SheetGoesWalk.kt (a tap just after a sheet starts closing no longer meets an invisible window; 0 of 12 on a slow emulator) plus the catalogue fetch fix 204c20026; build 16 live, app_crashes.py --hangs 2026-12-18 shows no tap hang",
+   "fixed_in": "204c20026"
   },
   {
    "id": "ESC-2026-12-15-a-reader-in-perth-sees-the-perth-tree-co",
