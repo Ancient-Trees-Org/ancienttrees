@@ -131,12 +131,12 @@
       "profile_public": true
     },
     {
-      "user_id": "9577aee4-d231-453d-9a5a-944451418721",
-      "place_slug": "adelaide",
-      "place_name": "Adelaide",
+      "user_id": "0a819e62-0180-45de-8658-cbc56ec1c35d",
+      "place_slug": "edinburgh",
+      "place_name": "Edinburgh",
       "public": true,
       "since": "2026-11-16",
-      "display_name": "Damien C.",
+      "display_name": "Ross B.",
       "profile_public": true
     },
     {
@@ -167,12 +167,12 @@
       "profile_public": true
     },
     {
-      "user_id": "0a819e62-0180-45de-8658-cbc56ec1c35d",
-      "place_slug": "edinburgh",
-      "place_name": "Edinburgh",
+      "user_id": "9577aee4-d231-453d-9a5a-944451418721",
+      "place_slug": "adelaide",
+      "place_name": "Adelaide",
       "public": true,
       "since": "2026-11-16",
-      "display_name": "Ross B.",
+      "display_name": "Damien C.",
       "profile_public": true
     },
     {
@@ -311,21 +311,21 @@
       "profile_public": true
     },
     {
-      "user_id": "965d5ffa-755e-46ab-a43b-3a5cae84f1db",
-      "place_slug": "chiang-mai",
-      "place_name": "Chiang Mai",
-      "public": true,
-      "since": "2026-11-22",
-      "display_name": "Jonardon G.",
-      "profile_public": true
-    },
-    {
       "user_id": "e9fbc8d1-1c6a-4d4f-8e5b-2b53d42a6d0b",
       "place_slug": "horn-bremen",
       "place_name": "Horn-Lehe",
       "public": true,
       "since": "2026-11-22",
       "display_name": "ElleP",
+      "profile_public": true
+    },
+    {
+      "user_id": "965d5ffa-755e-46ab-a43b-3a5cae84f1db",
+      "place_slug": "chiang-mai",
+      "place_name": "Chiang Mai",
+      "public": true,
+      "since": "2026-11-22",
+      "display_name": "Jonardon G.",
       "profile_public": true
     },
     {
@@ -376,24 +376,6 @@
       "public": true,
       "since": "2026-11-25",
       "display_name": "Roger H.",
-      "profile_public": true
-    },
-    {
-      "user_id": "21784b51-2745-473e-9829-6c35257f2043",
-      "place_slug": "new-forest",
-      "place_name": "New Forest",
-      "public": true,
-      "since": "2026-11-26",
-      "display_name": "Windinthewillowz",
-      "profile_public": true
-    },
-    {
-      "user_id": "4f5bde7a-2234-43b8-961e-e3bb5216b244",
-      "place_slug": "hobart",
-      "place_name": "Hobart",
-      "public": true,
-      "since": "2026-11-26",
-      "display_name": "Silver Beech 4146",
       "profile_public": true
     },
     {
@@ -5086,7 +5068,9 @@
         "nol_006",
         "nol_007",
         "nol_008",
-        "nol_009"
+        "nol_009",
+        "nol_010",
+        "nol_011"
       ],
       "since": "2026-11-02",
       "mailed": [
@@ -5094,6 +5078,13 @@
           "date": "2026-11-27",
           "trees": [
             "nol_009"
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "trees": [
+            "nol_010",
+            "nol_011"
           ]
         }
       ]
@@ -5223,7 +5214,11 @@
         "lon_053",
         "lon_054",
         "lon_055",
-        "lon_056"
+        "lon_056",
+        "lon_057",
+        "lon_058",
+        "lon_059",
+        "lon_092"
       ],
       "since": "2026-11-15",
       "mailed": [
@@ -5239,6 +5234,15 @@
           "date": "2026-12-02",
           "trees": [
             "lon_056"
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "trees": [
+            "lon_092",
+            "lon_057",
+            "lon_058",
+            "lon_059"
           ]
         }
       ]
@@ -5285,7 +5289,14 @@
         "mel_018",
         "mel_019",
         "mel_020",
-        "mel_021"
+        "mel_021",
+        "mel_022",
+        "mel_023",
+        "mel_024",
+        "mel_025",
+        "mel_026",
+        "mel_027",
+        "mel_028"
       ],
       "since": "2026-11-16",
       "mailed": [
@@ -5297,6 +5308,18 @@
             "mel_019",
             "mel_020",
             "mel_021"
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "trees": [
+            "mel_022",
+            "mel_023",
+            "mel_024",
+            "mel_025",
+            "mel_026",
+            "mel_027",
+            "mel_028"
           ]
         }
       ]
@@ -5311,7 +5334,10 @@
         "tro_006",
         "tro_007",
         "tro_008",
-        "tro_009"
+        "tro_009",
+        "tro_010",
+        "tro_011",
+        "tro_012"
       ],
       "since": "2026-11-16",
       "mailed": [
@@ -5326,6 +5352,14 @@
           "trees": [
             "tro_008",
             "tro_009"
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "trees": [
+            "tro_010",
+            "tro_011",
+            "tro_012"
           ]
         }
       ]
@@ -6267,10 +6301,18 @@
     },
     "denver": {
       "trees": [
-        "dnv_001"
+        "dnv_001",
+        "dnv_002"
       ],
       "since": "2026-12-02",
-      "mailed": []
+      "mailed": [
+        {
+          "date": "2026-12-18",
+          "trees": [
+            "dnv_002"
+          ]
+        }
+      ]
     },
     "humboldt-redwoods-state-park": {
       "trees": [
@@ -6519,7 +6561,7 @@
       "place_name": "New Forest",
       "asked": "2026-12-04",
       "kept": null,
-      "removed": null
+      "removed": "2026-12-18"
     },
     {
       "user_id": "p_dabd74bef1d935f48a2bb1d7",
@@ -6527,7 +6569,7 @@
       "place_name": "Hobart",
       "asked": "2026-12-04",
       "kept": null,
-      "removed": null
+      "removed": "2026-12-18"
     },
     {
       "user_id": "p_301957e27a3ccd7b6fb69a01",
