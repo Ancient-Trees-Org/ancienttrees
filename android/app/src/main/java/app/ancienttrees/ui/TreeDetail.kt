@@ -1070,9 +1070,8 @@ private fun Header(tree: Tree, votes: MyVotes, counts: VoteCounts, signedIn: Boo
         // summaryLine: "District, City" (the city the link) · the thumb.
         // CITY AND COUNTRY, both links (Hidde, 2026-12-16: the country "best interessant,
         // denk ik beter dan wijk"); the district stands at the address. The thumb goes
-        // under them where the letters are large.
-        @OptIn(ExperimentalLayoutApi::class)
-        FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        // under them where the two do not fit on one line, and the dot goes with the line.
+        PlaceAndVerdict {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 PlaceLink(tree.city, Modifier.testTag("tree-city")) { actions.onGo(SearchHit.City(tree.citySlug, tree.city, tree.lat, tree.lng)) }
                 if (tree.country.isNotEmpty() && tree.country != tree.city) {
@@ -1080,9 +1079,35 @@ private fun Header(tree: Tree, votes: MyVotes, counts: VoteCounts, signedIn: Boo
                     PlaceLink(tree.country, Modifier.testTag("tree-country")) { actions.onGo(SearchHit.Country(tree.country)) }
                 }
             }
-            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                Text("·", fontSize = 15.sp, color = brand.inkSoft)
-                WorthItButton(tree, votes, counts, signedIn, account, actions)
+            Text("·", fontSize = 15.sp, color = brand.inkSoft)
+            WorthItButton(tree, votes, counts, signedIn, account, actions)
+        }
+    }
+}
+
+/**
+ * TreeDetail.swift summaryLine (ViewThatFits): place, dot and thumb on one line, or the thumb
+ * under the place without the dot. A FlowRow kept the dot, which then opened the second line
+ * on its own (Hidde, 2026-12-18).
+ */
+@Composable
+private fun PlaceAndVerdict(content: @Composable () -> Unit) {
+    androidx.compose.ui.layout.Layout(content) { parts, limits ->
+        val loose = limits.copy(minWidth = 0, minHeight = 0)
+        val (place, dot, verdict) = parts.map { it.measure(loose) }
+        val gap = 8.dp.roundToPx()
+        val line = place.width + dot.width + verdict.width + 2 * gap
+        if (line <= limits.maxWidth) {
+            val h = maxOf(place.height, dot.height, verdict.height)
+            layout(line, h) {
+                place.placeRelative(0, (h - place.height) / 2)
+                dot.placeRelative(place.width + gap, (h - dot.height) / 2)
+                verdict.placeRelative(place.width + dot.width + 2 * gap, (h - verdict.height) / 2)
+            }
+        } else {
+            layout(maxOf(place.width, verdict.width), place.height + verdict.height) {
+                place.placeRelative(0, 0)
+                verdict.placeRelative(0, place.height)
             }
         }
     }
@@ -2126,20 +2151,23 @@ private fun ActionBar(
     val collectFirst = standingHere && !collected
     val save = stringResource(if (hearted) R.string.saved_tap_remove else R.string.save_tree, tree.shownName)
     val collectLabel = stringResource(if (collected) R.string.seen_it_done else R.string.seen_it)
-    val savePill: @Composable () -> Unit = {
+    val saveWord = stringResource(if (hearted) R.string.tree_saved else R.string.tree_save_word)
+    val walkWord = stringResource(R.string.bar_directions)
+    val collectWord = stringResource(if (collected) R.string.seen_it_done else R.string.bar_collect)
+    val savePill: @Composable (Boolean) -> Unit = { bare ->
         BarPill(
             if (hearted) Sym.BookmarkFillSemibold else Sym.BookmarkSemibold,
-            stringResource(if (hearted) R.string.tree_saved else R.string.tree_save_word),
+            saveWord,
             if (hearted) PillTone.DONE else if (!collectFirst && !collected) PillTone.LOUD else PillTone.PLAIN,
-            Modifier.testTag("tree-save").semantics { contentDescription = save; selected = hearted }, onHeart,
+            Modifier.testTag("tree-save").semantics { contentDescription = save; selected = hearted }, bare, onHeart,
         )
     }
-    val collectPill: @Composable () -> Unit = {
+    val collectPill: @Composable (Boolean) -> Unit = { bare ->
         BarPill(
             if (collected) Sym.VerifiedFillSemibold else Sym.PhotoCameraSemibold,
-            stringResource(if (collected) R.string.seen_it_done else R.string.bar_collect),
+            collectWord,
             if (collected) PillTone.DONE else if (collectFirst) PillTone.LOUD else PillTone.PLAIN,
-            Modifier.testTag("tree-collect").semantics { contentDescription = collectLabel }, onCollect,
+            Modifier.testTag("tree-collect").semantics { contentDescription = collectLabel }, bare, onCollect,
         )
     }
     BoxWithConstraints(
@@ -2149,12 +2177,13 @@ private fun ActionBar(
         ).navigationBarsPadding(),
     ) {
         val room = maxWidth
+        val bare = wordsOnly(listOf(saveWord, walkWord, collectWord), room)
         Box(Modifier.horizontalScroll(rememberScrollState())) {
             PillRow(room, Modifier.padding(top = 14.dp, bottom = 6.dp)) {
-                if (collectFirst) collectPill()
-                savePill()
-                BarPill(Sym.TurnUpRightSemibold, stringResource(R.string.bar_directions), PillTone.PLAIN, Modifier.testTag("tree-take-me-there"), onDirections)
-                if (!collectFirst) collectPill()
+                if (collectFirst) collectPill(bare)
+                savePill(bare)
+                BarPill(Sym.TurnUpRightSemibold, walkWord, PillTone.PLAIN, Modifier.testTag("tree-take-me-there"), bare, onDirections)
+                if (!collectFirst) collectPill(bare)
             }
         }
     }
@@ -2162,9 +2191,32 @@ private fun ActionBar(
 
 private enum class PillTone { PLAIN, LOUD, DONE }
 
+private val PILL_WORD = TextStyle(fontSize = 15.sp, fontWeight = FontWeight.SemiBold)
+private val PILL_GLYPH = 21.dp
+private val PILL_GAP = 6.dp
+
+/**
+ * The words without their glyphs: only where the glyphs push the last button off the screen and
+ * the words alone do fit (French and Spanish on a 360 wide phone).
+ */
+@Composable
+private fun wordsOnly(words: List<String>, room: Dp): Boolean {
+    val measurer = androidx.compose.ui.text.rememberTextMeasurer()
+    val style = androidx.compose.material3.LocalTextStyle.current.merge(PILL_WORD)
+    val density = androidx.compose.ui.platform.LocalDensity.current
+    return remember(words, room, style, density) {
+        with(density) {
+            val text = words.sumOf { measurer.measure(it, style, maxLines = 1, softWrap = false).size.width }.toDp()
+            val (pad, gap, edge) = BAR_STEPS.last()
+            val bare = text + pad * 2 * words.size + gap * (words.size - 1) + edge * 2
+            bare <= room && bare + (PILL_GLYPH + PILL_GAP) * words.size > room
+        }
+    }
+}
+
 /** SaveHeart.swift BarPill: a glyph and its word in a capsule; [PillRow] gives it its width. */
 @Composable
-private fun BarPill(icon: ImageVector, words: String, tone: PillTone, modifier: Modifier, onClick: () -> Unit) {
+private fun BarPill(icon: ImageVector, words: String, tone: PillTone, modifier: Modifier, bare: Boolean, onClick: () -> Unit) {
     val brand = Brand.colors
     val ground = when (tone) { PillTone.LOUD -> brand.moss; PillTone.DONE -> brand.mossTint; PillTone.PLAIN -> brand.surface }
     Row(
@@ -2175,27 +2227,37 @@ private fun BarPill(icon: ImageVector, words: String, tone: PillTone, modifier: 
             .background(ground, CircleShape)
             .clickable(role = Role.Button, onClick = onClick),
         verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterHorizontally),
+        horizontalArrangement = Arrangement.spacedBy(PILL_GAP, Alignment.CenterHorizontally),
     ) {
-        Icon(icon, null, tint = if (tone == PillTone.LOUD) brand.onMoss else brand.moss, modifier = Modifier.size(21.dp))
+        if (!bare) Icon(icon, null, tint = if (tone == PillTone.LOUD) brand.onMoss else brand.moss, modifier = Modifier.size(PILL_GLYPH))
         Text(
-            words, fontSize = 15.sp, fontWeight = FontWeight.SemiBold, maxLines = 1, softWrap = false,
+            words, style = androidx.compose.material3.LocalTextStyle.current.merge(PILL_WORD), maxLines = 1, softWrap = false,
             color = when (tone) { PillTone.LOUD -> brand.onMoss; PillTone.DONE -> brand.moss; PillTone.PLAIN -> brand.ink },
         )
     }
 }
 
-/** The bar's three steps (TreeDetail.swift floatingBar): roomy, closer together, then it slides. */
+/**
+ * Room inside a pill, between two, and at the screen's edge. The first two are the iPhone's
+ * (TreeDetail.swift floatingBar). The last two are for screens no iPhone has: at 360 wide, the
+ * commonest Android width, "Collect" stood half off the screen (Hidde, 2026-12-18).
+ */
+private val BAR_STEPS = listOf(
+    Triple(14.dp, 8.dp, 20.dp),
+    Triple(9.dp, 6.dp, 20.dp),
+    Triple(8.dp, 6.dp, 16.dp),
+    Triple(6.dp, 6.dp, 12.dp),
+)
+
+/** The bar takes the roomiest of [BAR_STEPS] that fits; where none does, it slides. */
 @Composable
 private fun PillRow(room: Dp, modifier: Modifier = Modifier, content: @Composable () -> Unit) {
     androidx.compose.ui.layout.Layout(content, modifier) { pills, _ ->
         val words = pills.map { it.maxIntrinsicWidth(androidx.compose.ui.unit.Constraints.Infinity) }
         fun width(pad: Dp, gap: Dp, edge: Dp) = words.sum() + pills.size * 2 * pad.roundToPx() + (pills.size - 1) * gap.roundToPx() + 2 * edge.roundToPx()
         val all = room.roundToPx()
-        val tight = width(14.dp, 8.dp, 20.dp) > all && width(9.dp, 6.dp, 20.dp) <= all
-        val pad = (if (tight) 9.dp else 14.dp).roundToPx()
-        val gap = (if (tight) 6.dp else 8.dp).roundToPx()
-        val edge = 20.dp.roundToPx()
+        val step = BAR_STEPS.firstOrNull { (p, g, e) -> width(p, g, e) <= all } ?: BAR_STEPS.first()
+        val (pad, gap, edge) = step.toList().map { it.roundToPx() }
         // EQUAL SHARES, as SwiftUI gives three .frame(maxWidth: .infinity) pills: a
         // pill whose words need more than its share keeps what it needs, and the
         // others share what is left (android_spacing, 2026-12-17).

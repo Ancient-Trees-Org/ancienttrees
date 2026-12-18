@@ -10,6 +10,9 @@
 - Both ask to sign in first, then open what was pressed. What is sent arrives as the same "suggested edit" the reader judge reads; no database change.
 - The feed says when a tree's age is not known (`age_missing`), so the apps do not decide that themselves. A phone with an older feed simply leaves age out of the Add line.
 - **Repaired on the way**: on the iPhone the block Getting there gave its own name to every button in it, so no test could find them. On Android the last rows under Getting there had lines the iPhone does not draw; gone. The test that guards build 47's crash looked for code that had since been renamed and was failing unseen: it runs nowhere by itself, and reads today's page again now.
+## 2026-12-18 session: two small faults on Android's tree page
+
+On a narrow Android phone (360 wide, the most common width) "Collect" stood half off the screen and a loose dot opened the line with "Worth the visit". All three buttons now fit there in every language: closer together first, and in French, Spanish and Portuguese without their glyphs, because those words are long. Goes with the next Android build.
 
 ## 2026-12-18 session: after a jump to a place, the map says where you are
 
