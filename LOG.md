@@ -2,6 +2,15 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 session: a photograph you share travels as a card
+
+On the website now, on iPhone and Android with their next build.
+
+- **"Share your photo" sends a picture beside the link**: your photograph with the tree's name, its place and our address on it, one line of words ("I put this tree on the map." when you added the tree, "My photo of ... is on Ancient Trees." when you added only the photograph), and the link to the tree's page. Eight languages. On a computer the button still copies the link.
+- **One look, Hidde's choice A, the words on the photograph.** The card takes the photograph's own shape, standing or lying, so no tree is squeezed. The card for a tree that has no page yet is the same card. No profile and no date on it (Hidde: "Nee, zonder"): the app it is sent in already shows both. What others do is in CONVENTIONS.md, "Sharing something you made that has no page".
+- The numbers live once in data/share-card.json; qa `check_the_share_card_is_one_look()` compares the three platforms with it. New tests: scripts/test_share_card_web.py (daily, signedin-walk.yml), ShareCardTests and ShareOwnPhotoWalk on iPhone, ShareCardTest and ShareOwnPhotoWalk on Android; pagecheck draws a card before every deploy.
+- Not tested: whether WhatsApp and Instagram keep the words and the link beside the picture. That needs a real phone.
+
 ## 2026-12-18 session: no more signs as cards in the Feed
 
 Hidde saw the board of the Auteuil terebinth as its own card in the Feed and asked for the best photograph of the tree instead, as on the tree's page. The Feed now shows, of the photographs somebody sent together, the one that leads the tree's page, and never a sign. A send with only a sign gets no card, because the alternative was another person's photograph under this person's name; the sign stays in the tree's gallery. 18 sign photographs already on the site were looked at and marked (`sign_subject`). About 30 older cards switch to the better photograph that already leads their page. Web and both apps read the same feed, so no app build is needed. The judge can no longer approve a photograph whose words name a sign without saying whether the sign is the subject. A share nobody has judged yet can still show a sign until the judge gets to it.
