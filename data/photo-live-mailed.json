@@ -4843,19 +4843,15 @@
    ]
   },
   "p_ae33526b65080ffe08c28ee5": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-18",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "be26876f-36e4-4fde-a2bb-c1a0c4b28229",
      "tree_id": "tri_028",
-     "tree_name": "The Second Plane of the Giardino Pubblico",
-     "city": "Trieste",
-     "city_slug": "trieste",
-     "display_name": null,
-     "live": "2026-12-18"
+     "mailed": "2026-12-18"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
