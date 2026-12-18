@@ -371,8 +371,8 @@ struct HomeView: View {
                 case .tree(let t): backToResults = typed; TreeSource.mark("search"); navigator.push = .tree(t.id)
                 // A town with none of our trees is a place on the MAP, where
                 // its empty card and nearest tree wait (2026-10-25).
-                case .place(let name, let lat, let lng):
-                    navigator.showPlaceOnMap = PlaceOnMap(name: name, lat: lat, lng: lng)
+                case .place(let name, let lat, let lng, let span):
+                    navigator.showPlaceOnMap = PlaceOnMap(name: name, lat: lat, lng: lng, span: span)
                 // Somebody's profile, pushed; Back returns to the results.
                 case .person(let id): backToResults = typed; navigator.push = .person(id)
                 }

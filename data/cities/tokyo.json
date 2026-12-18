@@ -1229,7 +1229,14 @@
         "source": "mine",
         "sighting_id": "6151f7e2-9211-4c2b-8ce8-e1bf17daa3e7"
       },
-      "how_to_recognise": "A very thick ginkgo in a square bed with low black posts, at the corner behind the school building."
+      "how_to_recognise": "A very thick ginkgo in a square bed with low black posts, at the corner behind the school building.",
+      "best_time": {
+        "months": [
+          11
+        ],
+        "label": "the whole crown turns butter gold, then drops in a day or two",
+        "kind": "colour"
+      }
     },
     {
       "id": "tok_028",

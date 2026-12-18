@@ -58,7 +58,7 @@
     <string name="settings_sources">Sources</string>
     <string name="settings_version">Version %1$s (%2$s)</string>
     <string name="sources_map">La carte</string>
-    <string name="sources_map_body">Carte © OpenFreeMap, OpenMapTiles, contributeurs OpenStreetMap. Itinéraires à pied par Valhalla via FOSSGIS, sur les données OpenStreetMap.</string>
+    <string name="sources_map_body">Carte © OpenFreeMap, OpenMapTiles, contributeurs OpenStreetMap. Itinéraires à pied par Valhalla via FOSSGIS, sur les données OpenStreetMap. Lieux de la recherche par GeoNames, CC BY 4.0.</string>
     <string name="sources_osm">Droits d\'auteur OpenStreetMap</string>
     <string name="sources_photos">Photographies</string>
     <string name="sources_photos_body">Chaque photographie porte son propre crédit et sa licence ouverte, indiqués sur la page de l\'arbre.</string>

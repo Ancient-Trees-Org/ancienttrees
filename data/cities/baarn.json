@@ -499,6 +499,14 @@
       "official_register": {
         "name": "Landelijk Register Monumentale Bomen (Bomenstichting), no. 1696954",
         "url": null
+      },
+      "best_time": {
+        "months": [
+          10,
+          11
+        ],
+        "label": "late October into November, when the leaves turn copper and russet",
+        "kind": "colour"
       }
     },
     {

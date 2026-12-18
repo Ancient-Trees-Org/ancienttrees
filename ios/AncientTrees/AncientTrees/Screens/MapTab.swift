@@ -1002,8 +1002,8 @@ struct MapTab: View {
                 case .tree(let t):
                     fly(to: t.lat, lng: t.lng, span: 1200)
                     selected = t
-                case .place(let name, let lat, let lng):
-                    showPlace(PlaceOnMap(name: name, lat: lat, lng: lng))
+                case .place(let name, let lat, let lng, let span):
+                    showPlace(PlaceOnMap(name: name, lat: lat, lng: lng, span: span))
                 case .person:
                     break   // handled at the top
                 }
@@ -1016,7 +1016,7 @@ struct MapTab: View {
         selected = nil
         filters = MapFilters()
         flownPlace = p
-        fly(to: p.lat, lng: p.lng, span: EmptyPlace.spanMetres)
+        fly(to: p.lat, lng: p.lng, span: p.span)
         if sheetHeight == .peek || sheetHeight == .bar { sheetHeight = .card }
     }
 

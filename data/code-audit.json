@@ -2223,6 +2223,18 @@
    "found_by": "session",
    "test": "android/app/src/androidTest/java/app/ancienttrees/SignInFormWalk.kt",
    "fixed_in": "75e7350b9"
+  },
+  {
+   "id": "ESC-2026-12-17-the-heart-in-the-weekly-mail-opened-the-",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "",
+   "summary": "The heart in the weekly mail opened the tree in the app and gave no heart",
+   "first_seen": "2026-12-17",
+   "status": "fixed",
+   "found_by": "hidde",
+   "test": "MailHeartWalk and WebLinkTests.testTheWeeklyMailsHeartNamesItsPhotograph (iPhone), WebLinkTest.theWeeklyMailsHeartNamesItsPhotograph (Android)",
+   "fixed_in": "f1b45a8a4"
   }
  ]
 }

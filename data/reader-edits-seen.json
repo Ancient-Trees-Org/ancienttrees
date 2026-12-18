@@ -823,6 +823,22 @@
     "species": null
    }
   },
+  "2132712c-86aa-4e73-ac12-62ad743a9734": {
+   "seen_at": "2026-12-17T21:49:33",
+   "tree": "woking/wok_001",
+   "values": {
+    "age": "circa 150 years",
+    "girth_cm": null,
+    "lat": 51.314142,
+    "lng": -0.610367,
+    "months": [
+     12
+    ],
+    "name": "Giant Sequoia",
+    "note": "88979cf8402f968f",
+    "species": "Giant Sequoia"
+   }
+  },
   "2186bb95-6054-4154-b6d9-c75cb1fca187": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "la-tene/prf_002",
@@ -2080,6 +2096,23 @@
     "species": null
    }
   },
+  "4ba5f6ff-00b2-4ff8-b1be-64c55e880098": {
+   "seen_at": "2026-12-17T22:51:01",
+   "tree": "tauranga/tgr_003",
+   "values": {
+    "age": "134 years old planted circa 1892",
+    "girth_cm": 562,
+    "lat": -37.69907,
+    "lng": 176.112878,
+    "months": [
+     12,
+     12
+    ],
+    "name": "Monterey Cypress in Tauranga",
+    "note": "53283df3d46148ff",
+    "species": "Monterey Cypress"
+   }
+  },
   "4cec5259-ac92-4a7a-9c4c-9f6ddd1acd1a": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "lisbon/lis_039",
@@ -2206,6 +2239,22 @@
     "name": "Podocarpus hallii",
     "note": null,
     "species": "Podocarpus hallii"
+   }
+  },
+  "52375a92-7ed5-4eb9-b103-813363ad136a": {
+   "seen_at": "2026-12-18T06:40:48",
+   "tree": "kennett-square/kns_001",
+   "values": {
+    "age": null,
+    "girth_cm": 570,
+    "lat": 39.848922,
+    "lng": -75.715012,
+    "months": [
+     12
+    ],
+    "name": "The Ginkgo of Kennett Friends Meeting",
+    "note": "0a000950d80ef73e",
+    "species": "Ginkgo"
    }
   },
   "5448d534-dcde-45d8-bc09-d6c316ef2ac0": {
@@ -4110,6 +4159,25 @@
     ],
     "name": "A tree I found",
     "note": null,
+    "species": null
+   }
+  },
+  "a037b3e9-0095-40b2-a911-f5bb95983577": {
+   "seen_at": "2026-12-18T05:32:29",
+   "tree": "beechworth/bwt_001",
+   "values": {
+    "age": "300 years approximate",
+    "girth_cm": null,
+    "lat": -36.36014,
+    "lng": 146.689654,
+    "months": [
+     10,
+     1,
+     10,
+     12
+    ],
+    "name": "Apple Box, But But",
+    "note": "7a479d3c10867d30",
     "species": null
    }
   },
@@ -7399,6 +7467,25 @@
     "name": "Pine Tree, Hadley Wood. Barnet.",
     "note": "ffec910d227a84c3",
     "species": "Pine"
+   }
+  },
+  "f6fdbc07-a0b7-43a5-954a-851466681fa5": {
+   "seen_at": "2026-12-17T17:30:43",
+   "tree": "franklin-tennessee/fwo_004",
+   "values": {
+    "age": "200 years",
+    "girth_cm": 400,
+    "lat": 35.904542,
+    "lng": -86.86335,
+    "months": [
+     12,
+     12,
+     12,
+     12
+    ],
+    "name": "Windermere Oak",
+    "note": "01c7161ba526e026",
+    "species": "Chestnut Oak"
    }
   },
   "f7766292-5fa0-4270-967c-f350519f351c": {

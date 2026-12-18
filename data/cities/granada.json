@@ -551,7 +551,15 @@
           "sighting_id": "ded9c0da-d5fb-4443-8bb3-aadd94bcc174-extra-1",
           "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-17 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
-      ]
+      ],
+      "best_time": {
+        "months": [
+          8,
+          9
+        ],
+        "label": "August and September, when cream flowers open while almost nothing else flowers",
+        "kind": "flowers"
+      }
     }
   ]
 }

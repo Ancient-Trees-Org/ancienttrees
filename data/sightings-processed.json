@@ -12090,6 +12090,59 @@
    "file": "par_081-serres-auteuil-terebinth.jpg",
    "reason": "New tree paris/par_081, on the register's coordinate.",
    "pin_checked": "2026-12-17"
+  },
+  "f6fdbc07-a0b7-43a5-954a-851466681fa5": {
+   "outcome": "published",
+   "date": "2026-12-17",
+   "tree_id": "fwo_004",
+   "city_slug": "franklin-tennessee",
+   "file": "fwo_004-the-windermere-oak.jpg",
+   "reason": "New tree franklin-tennessee/fwo_004.",
+   "pin_checked": "2026-12-17"
+  },
+  "2132712c-86aa-4e73-ac12-62ad743a9734": {
+   "outcome": "published",
+   "date": "2026-12-17"
+  },
+  "7fc7e60e-94f6-4111-9281-8f3929d8dac2": {
+   "outcome": "held",
+   "date": "2026-12-17"
+  },
+  "4ba5f6ff-00b2-4ff8-b1be-64c55e880098": {
+   "outcome": "published",
+   "date": "2026-12-17"
+  },
+  "a037b3e9-0095-40b2-a911-f5bb95983577": {
+   "outcome": "published",
+   "date": "2026-12-18"
+  },
+  "dd661e63-f5c5-457c-8fa1-52591f224d17": {
+   "outcome": "published",
+   "date": "2026-12-18",
+   "tree_id": "dnv_001",
+   "city_slug": "denver",
+   "file": "dnv_001-shakespeare-elm.jpg",
+   "reason": "The whole elm in daylight on the lawn in the southeast of City Park, a broad buttressed trunk opening into many upright limbs, bare in December; the second photograph is the bronze plaque at its foot reading SHAKESPEARE ELM, which settles that this is our tree. GPS 17 m from our inventory pin. Our p",
+   "lat": 39.7441833333333,
+   "lon": -104.941841666667,
+   "extras": 1,
+   "pin_checked": "2026-12-18"
+  },
+  "1d8cfdf4-7851-40cb-8acf-3c0a7f5da940": {
+   "outcome": "added",
+   "date": "2026-12-18",
+   "tree_id": "par_081",
+   "city_slug": "paris",
+   "file": "par_081-the-terebinth-of-the-serres-d-auteuil-1d8cfdf4.jpg",
+   "reason": "A close-up of the City of Paris 'Pistachier terebinthe' sign at the tree's foot, the same sign our lead shows beside the trunk; daylight, sharp, readable. Its facts (remarkable for rarity and size, female, 10 m, 170 cm) are already on the page. A sign close-up never leads, so it goes in the gallery.",
+   "lat": 48.8459042629784,
+   "lon": 2.25302676408264,
+   "extras": 0,
+   "pin_checked": "2026-12-18"
+  },
+  "52375a92-7ed5-4eb9-b103-813363ad136a": {
+   "outcome": "published",
+   "date": "2026-12-18"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

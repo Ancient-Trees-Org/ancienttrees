@@ -549,7 +549,20 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
         val target = app.ancienttrees.feed.WebLink.parse(uri, app.ancienttrees.feed.WebLink.Lookup.of(cat))
         when (target) {
             // Pushed on the stack you are on, as navigator.push does.
-            is app.ancienttrees.feed.LinkTarget.TreeAt -> cat.tree(target.id)?.let { app.ancienttrees.ui.TreeSource.mark("link"); openTree(it) }
+            is app.ancienttrees.feed.LinkTarget.TreeAt -> cat.tree(target.id)?.let {
+                app.ancienttrees.ui.TreeSource.mark("link"); openTree(it)
+                // The weekly mail's heart (ContentView.heartFromMail): given, never taken
+                // back; signed out it asks first, then gives.
+                app.ancienttrees.feed.WebLink.like(uri.queryParameterNames.associateWith { n -> uri.getQueryParameter(n).orEmpty() })?.let { photo ->
+                    val give = { app.ancienttrees.ui.PhotoLikes.giveAfterSignIn(photo) { account.fresh()?.accessToken } }
+                    // A cold start is still asking the server who is signed in: wait for its
+                    // answer before calling anybody signed out.
+                    val known = androidx.compose.runtime.snapshotFlow { account.state }.first { it !is SignIn.Checking }
+                    if (known is SignIn.SignedIn) give() else {
+                        signInReason = app.ancienttrees.ui.SignInReason.General; pendingAfterSignIn = give; asking = true
+                    }
+                }
+            }
             is app.ancienttrees.feed.LinkTarget.City -> cat.trees(target.slug).firstOrNull()?.let { t ->
                 goOnMap(app.ancienttrees.ui.SearchHit.City(target.slug, t.city, t.lat, t.lng))
             }

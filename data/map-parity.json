@@ -689,6 +689,14 @@
    "ios": "PinStart.regionMetres and tooWide; PinPicker wide, zoomIn, isTyping; CollectSheet placeState",
    "android": "PinStart.REGION_METRES and tooWide; PinPicker onWide, zoomIn, onTyping; CollectSheet PlaceStep",
    "status": "done"
+  },
+  {
+   "what": "A place found in search that is no page of ours (a county, an island, a postcode) opens the map as wide as the place is, not always at town size",
+   "since": "2026-12-17",
+   "web": "search-form.ts sends #@lat,lng,zoom,name to explore; world-js.ts reads it",
+   "ios": "RealPlace.span in EmptyPlace.swift, MapTab.showPlace",
+   "android": "RealPlace.span in EmptyPlace.kt, MapTab.kt take(SearchHit.Place)",
+   "status": "done"
   }
  ]
 }

@@ -18,6 +18,104 @@
    "agreed": null
   },
   {
+   "id": "lead:a037b3e9-0095-40b2-a911-f5bb95983577",
+   "seen": "2026-12-18",
+   "kind": "a tree we do not map",
+   "tree": "Apple Box, But But",
+   "city": null,
+   "species": null,
+   "photo": "p_d8ef0509c358509cdfba00ba/A037B3E9-0095-40B2-A911-F5BB95983577.jpg",
+   "reader_note": "Trustees.org.au\n\nOutstanding size (scientific)\nOutstanding species (scientific)\n\nExtremely galled trunk",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Photograph viewed: a vast galled apple box on a Beechworth street corner, plaque and trunk close-up too; National Trust register lists it (state significance, ~300 years, 23 m). Live as beechworth/bwt_001, register screenshot left off.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:dd661e63-f5c5-457c-8fa1-52591f224d17",
+   "seen": "2026-12-18",
+   "kind": "photo of a tree we map",
+   "tree": "Shakespeare Elm",
+   "city": "Denver",
+   "species": "Wych Elm (Ulmus glabra)",
+   "photo": "out/sightings/dd661e63-f5c5-457c-8fa1-52591f224d17.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 17,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Wych Elm (Ulmus glabra)"
+   },
+   "verdict": "publish",
+   "reason": "Looked at the photograph: the whole elm in City Park with the Shakespeare Elm plaque at its foot in the second frame; lead photograph on dnv_001, plaque in the gallery, plaque's 1916 date now in the story",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:1d8cfdf4-7851-40cb-8acf-3c0a7f5da940",
+   "seen": "2026-12-18",
+   "kind": "photo of a tree we map",
+   "tree": "The Terebinth of the Serres d'Auteuil",
+   "city": "Paris",
+   "species": "Terebinth (Pistacia terebinthus)",
+   "photo": "out/sightings/1d8cfdf4-7851-40cb-8acf-3c0a7f5da940.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Terebinth (Pistacia terebinthus)"
+   },
+   "verdict": "publish",
+   "reason": "A close-up of the City of Paris sign at the terebinth's foot, the same sign our lead shows by the trunk; no trunk in frame (blind look: cannot tell), so it went into the gallery behind the lead. Its facts were already on the page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:52375a92-7ed5-4eb9-b103-813363ad136a",
+   "seen": "2026-12-18",
+   "kind": "a tree we do not map",
+   "tree": "The Ginkgo of Kennett Friends Meeting",
+   "city": null,
+   "species": "Ginkgo",
+   "photo": "p_3bb2d9b77f839015a3f92de9/52375A92-7ED5-4EB9-B103-813363AD136A.jpg",
+   "reader_note": "This grand ginkgo sits behind the Quaker Meetinghouse at 125 West Sickle Street in Kennett Square. Its robust trunk is covered by a velvety blanket of moss on the base of its north side.",
+   "reader_girth_cm": 570,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": 0.86,
+    "via": "girth",
+    "note": "86% of the genus reference (663 cm, n=86, max 1520)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a massive bare ginkgo on the lawn behind the Kennett Friends Meetinghouse, reader's girth 570 cm (86% of the genus reference); trunk close-up in the gallery. Live as kennett-square/kns_001, hand-placed pin approximate.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:3a1ebb25-d7fe-47f3-a20c-3ae4d8192d74",
    "seen": "2026-12-17",
    "kind": "a tree we do not map",
@@ -476,6 +574,115 @@
    "reader_girth_cm": null,
    "verdict": "lead",
    "reason": "App tree near Souk Madinat, Dubai: the sender deleted the sighting and its photograph before judging, so only the coordinate and a line remain; filed as a lead in data/leads/dubai.json until a photograph shows it. No mail: they withdrew it themselves.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:f6fdbc07-a0b7-43a5-954a-851466681fa5",
+   "seen": "2026-12-17",
+   "kind": "a tree we do not map",
+   "tree": "Windermere Oak",
+   "city": null,
+   "species": "Chestnut Oak",
+   "photo": "p_264eb67579e22a44975f68fa/F6FDBC07-A0B7-43A5-954A-851466681FA5.jpg",
+   "reader_note": "This tree is on private property, but visible from the road around the Eastern Flank Battlefield Park. ",
+   "reader_girth_cm": 400,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Chestnut Oak"
+   },
+   "verdict": "publish",
+   "reason": "Live as franklin-tennessee/fwo_004. Photographs viewed: a big old hollow chestnut oak, ivy through the trunk, broad crooked crown on a mown slope; plaque on the bark read 'Chestnut Oak / Quercus Prinus'. Photo GPS fix at the tree. Private land seen from the road, per the reader: live with an honest access line, not not_public. Two further photos in the gallery; the posed evening shot left out (person, trunk not matched).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:2132712c-86aa-4e73-ac12-62ad743a9734",
+   "seen": "2026-12-17",
+   "kind": "a tree we do not map",
+   "tree": "Giant Sequoia",
+   "city": null,
+   "species": "Giant Sequoia",
+   "photo": "p_ea8f73a2e755927ac33f90a1/2132712C-86AA-4E73-AC12-62AD743A9734.jpg",
+   "reader_note": "• 1867–1880s (Victorian Asylum Landscaping): When the asylum opened in 1867, Victorian landscape designers (including Robert Lloyd, who worked on the Brookwood site) laid out the grounds to provide therapeutic green space for patients. Ornamental Victorian specimens—most notably the giant redwoods (Wellingtonias), pines, and a formal row of pollarded lime trees still visible in today's Brookwood Country Park—were planted during these early decades, alongside an extensive fruit orchard.",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Giant Sequoia"
+   },
+   "verdict": "publish",
+   "reason": "Live as woking/wok_001. Photograph viewed: a tall giant sequoia, straight red furrowed trunk and blue-green spire above bare woodland, daylight, colour, 1600 px, no overlay. Photo GPS fix in Brookwood Country Park, a free public park. Somewhat special: it stands above the whole wood. The reader's note reads as a pasted history of the asylum grounds, left off as a note; story only sourced facts plus their age estimate.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:7fc7e60e-94f6-4111-9281-8f3929d8dac2",
+   "seen": "2026-12-17",
+   "kind": "a tree we do not map",
+   "tree": "Un albero a Villa Rosa",
+   "city": null,
+   "species": null,
+   "photo": "p_bf66875cfdd2e6f640938d4a/7FC7E60E-94F6-4111-9281-8F3929D8DAC2.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "hold",
+   "reason": "not_special: a young windmill palm, a recent planting beside a seafront apartment block, the same as the promenade's row of ornamental palms",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:4ba5f6ff-00b2-4ff8-b1be-64c55e880098",
+   "seen": "2026-12-17",
+   "kind": "a tree we do not map",
+   "tree": "Monterey Cypress in Tauranga",
+   "city": null,
+   "species": "Monterey Cypress",
+   "photo": "p_bbdee5b7a8f38ffa1b4a1176/4BA5F6FF-00B2-4FF8-B1BE-64C55E880098.jpg",
+   "reader_note": "Located on the Bernadene Property (private property but very visable from the road). The tallest known Monterey Cypress in the World at 50.9 metres, measured in 2002 with a Laser Impulse 200 LR by R. Van Pelt. The tree is listed as BPR/0424 on the New Zealand Tree Register and is Protected under the Tauranga City Plan.",
+   "reader_girth_cm": 562,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Monterey Cypress"
+   },
+   "verdict": "publish",
+   "reason": "Both photographs viewed: the whole tall cypress over the Bernadene gate on Moffats Road, and its trunks from the fence. The NZ Tree Register (BPR/0424) confirms it: tallest known Monterey cypress, 50.9 m, planted about 1892. Private garden seen from the road, so live with the pin on the reader's viewing spot. Live as tauranga/tgr_003.",
    "hidde": null,
    "agreed": null
   },

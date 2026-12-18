@@ -23,28 +23,45 @@ struct SignInWall: View {
     @State private var emailShown = false
     @State private var codeShown = false
 
+    private var promise: some View {
+        VStack(spacing: 2) {
+            Text("Trees worth the walk,")
+                .foregroundStyle(Brand.ink)
+            Text("wherever you are.")
+                .foregroundStyle(Brand.moss)
+        }
+        .font(.brand(30, .bold, relativeTo: .title))
+        .multilineTextAlignment(.center)
+        .accessibilityElement(children: .combine)
+        .accessibilityAddTraits(.isHeader)
+    }
+
     var body: some View {
         VStack(spacing: 0) {
             if !codeShown {
-            Spacer(minLength: 24)
-            VStack(spacing: 26) {
-                AppIconTile(size: 64, radius: 15)
-                VStack(spacing: 2) {
-                    Text("Trees worth the walk,")
-                        .foregroundStyle(Brand.ink)
-                    Text("wherever you are.")
-                        .foregroundStyle(Brand.moss)
+            // WHEN THE SCREEN IS TOO SHORT, the top steps down, never the
+            // buttons or the terms: at the largest text size on an iPhone SE
+            // the wall stood 85 points taller than the screen, the icon cut
+            // off at the top and the Privacy link at the foot (sweep,
+            // 2026-12-18). The sign-in part is sized first (its priority
+            // below); the top gets what is left, centred in it as the two
+            // spacers did, and shows the most that fits: icon and promise,
+            // the promise alone, or nothing. At ordinary sizes the first.
+            ViewThatFits(in: .vertical) {
+                VStack(spacing: 26) {
+                    AppIconTile(size: 64, radius: 15)
+                    promise
                 }
-                .font(.brand(30, .bold, relativeTo: .title))
-                .multilineTextAlignment(.center)
-                .accessibilityElement(children: .combine)
-                .accessibilityAddTraits(.isHeader)
+                promise
+                Color.clear.frame(height: 0)
             }
             .padding(.horizontal, 28)
-            Spacer(minLength: 24)
+            .padding(.vertical, 24)
+            .frame(maxWidth: .infinity, maxHeight: .infinity)
             }
             SignInSheet(reason: .general, wall: true, emailShown: $emailShown, codeShown: $codeShown)
                 .frame(maxWidth: .infinity)
+                .layoutPriority(1)
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         // THE EMAIL STEP'S WAY BACK, where iOS puts back on a full screen: the

@@ -57,6 +57,16 @@ public enum WebLink {
         }
     }
 
+    /// THE HEART IN THE WEEKLY MAIL (Hidde, 2026-12-17: "het liken van een foto
+    /// vanaf de mail werkt niet"): its link is the tree's page with
+    /// ?like=<photo id>, and the tap in the mail was the heart. Only beside a
+    /// tree page, and only an id, as the website's fromMail reads it.
+    public static func like(_ comps: URLComponents) -> String? {
+        guard let v = comps.queryItems?.first(where: { $0.name == "like" })?.value,
+              let id = UUID(uuidString: v) else { return nil }
+        return id.uuidString.lowercased()
+    }
+
     /// The seven translated sites live under a prefix; the screens are the same.
     public static let languages: Set<String> = ["de", "es", "fr", "it", "nl", "pt", "ja"]
 

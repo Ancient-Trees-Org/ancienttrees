@@ -44,4 +44,11 @@ class WebLinkTest {
         assertEquals("sao-paulo", WebLink.slugify("São Paulo"))
         assertEquals("hague", WebLink.slugify("The Hague"))
     }
+
+    @Test fun theWeeklyMailsHeartNamesItsPhotograph() {
+        val id = "0F8FAD5B-D9CB-469F-A165-70867728950E"
+        assertEquals(id.lowercase(), WebLink.like(mapOf("like" to id, "utm_source" to "weekly")))
+        assertNull(WebLink.like(emptyMap()))
+        assertNull(WebLink.like(mapOf("like" to "x),or=(1")))
+    }
 }

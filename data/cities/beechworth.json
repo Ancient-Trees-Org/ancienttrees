@@ -1,0 +1,112 @@
+{
+  "city": "Beechworth",
+  "country": "Australia",
+  "status": "needs_curation",
+  "intro": "Beechworth is a gold-rush town in the hills of north-east Victoria, its granite buildings from the 1850s still lining the main streets. On a quiet street corner a short walk from the centre stands an apple box eucalypt that the National Trust lists as a tree of state significance: about 300 years old, 23 metres tall, its trunk swollen all over with galls that have grown over the horseshoes and spikes once nailed into it.",
+  "meta_description": "The galled apple box on the corner of Tanswell Street and Dowling Court in Beechworth, Victoria: about 300 years old and on the National Trust register.",
+  "hero_tree_id": "bwt_001",
+  "oldest_tree_id": "bwt_001",
+  "trees": [
+    {
+      "id": "bwt_001",
+      "name": "The Galled Apple Box of Beechworth",
+      "species": "Apple Box (Eucalyptus bridgesiana)",
+      "age_estimate": "about 300 years, by the National Trust register",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Corner of Tanswell Street and Dowling Court, Beechworth, Victoria",
+        "latitude": -36.3601396251178,
+        "longitude": 146.689653652738,
+        "neighbourhood": "Beechworth"
+      },
+      "story": "Horseshoes and steel spikes were once nailed into this tree, and the galls that cover its trunk have grown over them, says the National Trust, which lists it as a tree of state significance. It is an apple box, Eucalyptus bridgesiana, also called a but but, on the corner of Tanswell Street and Dowling Court in Beechworth. The Trust puts it at about 300 years old, two metres across the trunk and 23 metres tall when measured in 2010, and records that it may be two trees grown into one around a hollow centre. A storm in 1991 cost it several branches.",
+      "how_to_recognise": "On the grass verge at the corner of Tanswell Street and Dowling Court, beside the Dowling Ct street sign: a low trunk swollen all over with great rounded galls, a small granite stone with a metal Apple Box plate at its foot.",
+      "height_m": 23,
+      "official_register": {
+        "name": "National Trust of Australia (Victoria) Significant Tree Register (listed, significance State)",
+        "url": "https://trusttrees.org.au/tree/VIC/Beechworth/Cnr_Tanswell_Street_And_Dowling_Court"
+      },
+      "verified_sources": [
+        "https://trusttrees.org.au/tree/VIC/Beechworth/Cnr_Tanswell_Street_And_Dowling_Court (National Trust of Australia Register of Significant Trees: Apple Box, But But, Eucalyptus bridgesiana, Cnr Tanswell Street and Dowling Court, Beechworth; state significance, classified 29 Jun 2017; age approx 300 years; diameter 2 m, height 23 m measured 7 Apr 2010; condition good; access unrestricted; register map point -36.3601871, 146.6896945)",
+        "Metal plate on a stone at the tree ('Apple Box, Eucalyptus bridgesiana, Blossom to Blossom'), photographed by a reader 2026-12-18; who put it up is not stated on it"
+      ],
+      "access": "Free. On the grass verge of a street corner in town, open at all hours.",
+      "found_by_reader": {
+        "sighting_id": "a037b3e9-0095-40b2-a911-f5bb95983577",
+        "date": "2026-12-18"
+      },
+      "curation_status": "flagged",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "a037b3e9-0095-40b2-a911-f5bb95983577",
+        "date": "2026-12-18",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix. It stands about 5 m from the National Trust register's map point for the tree."
+      },
+      "verify_notes": "2026-12-18 reader judge: sent by a reader through the app (sighting a037b3e9-0095-40b2-a911-f5bb95983577), named 'Apple Box, But But', age '300 years approximate', note pointing to the National Trust register (outstanding size and species, extremely galled trunk). Photographs viewed: the whole tree from the street: a vast swollen, galled trunk on a grass verge at the corner of Tanswell Street and Dowling Court (the Dowling Ct sign beside it), a tall spreading eucalypt crown, daylight, colour. A further photo shows the trunk close; another a metal plate on a granite stone: 'Apple Box / Eucalyptus bridgesiana / Blossom to Blossom' with a cut-out bee; the fourth is a screenshot of the register's map (left off). Register page read the same day: statement of significance says a very old but but with an extremely galled trunk; history suggests a union of two trees with a cavity in the centre; steel spikes and horse shoes nailed to it were eventually covered by gall formation; severe storm damage in 1991 led to the removal of several branches. Register diameter 2 m (not a girth, so girth_cm left empty). Australia is open for research (2026-12-11).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/bwt_001-the-galled-apple-box-of-beechworth.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_d8ef0509c358509cdfba00ba",
+        "sighting_id": "a037b3e9-0095-40b2-a911-f5bb95983577",
+        "taken_month": 10,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent through the app (2026-12-18); viewed and approved on 2026-12-18: the whole tree from the street: a vast swollen, galled trunk on a grass verge at the corner of Tanswell Street and Dowling Court (the Dowling Ct sign beside it), a tall spreading eucalypt crown, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/bwt_001-the-galled-apple-box-of-beechworth-a037b3e9-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "taken_month": 1,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_d8ef0509c358509cdfba00ba",
+          "sighting_id": "a037b3e9-0095-40b2-a911-f5bb95983577-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-18 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/bwt_001-the-galled-apple-box-of-beechworth-a037b3e9-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 10,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_d8ef0509c358509cdfba00ba",
+          "sighting_id": "a037b3e9-0095-40b2-a911-f5bb95983577-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-18 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ],
+  "question_meta": "Beechworth's apple box on Tanswell Street is about 300 years old by the National Trust register: where it stands and what is known about it.",
+  "question_answer": "The Galled Apple Box of Beechworth stands on the corner of Tanswell Street and Dowling Court. The National Trust puts it at about 300 years old.",
+  "question_context": "The National Trust of Australia keeps a register of significant trees, and in Beechworth one of the trees it rates highest is an apple box, Eucalyptus bridgesiana, on the grass verge at the corner of Tanswell Street and Dowling Court. It was classified as being of state significance in 2017, for its outstanding size, its age and its place in the town. Apple box, also called but but, grows mainly on the tablelands of New South Wales and in Victoria on both sides of the Great Dividing Range. The Trust's measurement in 2010 gave it a trunk two metres across and a height of 23 metres, and it puts the age at about 300 years, which would make it older than the town by well over a century. What marks it out is the trunk. It is covered in galls, great rounded swellings of wood, and the register records that horseshoes and steel spikes once nailed into it have been swallowed by them. It may be two trees that grew together around a hollow centre. A storm in 1991 took several of its branches.It stands on public ground, free to see at any hour.",
+  "faq": [
+    {
+      "q": "How old is the apple box in Beechworth?",
+      "a": "About 300 years, by the National Trust's register of significant trees."
+    },
+    {
+      "q": "Where is the old apple box in Beechworth?",
+      "a": "On the grass verge at the corner of Tanswell Street and Dowling Court, a short walk from the town centre."
+    },
+    {
+      "q": "Can I visit The Galled Apple Box of Beechworth?",
+      "a": "Yes. It stands on a street corner, free to see at any hour."
+    }
+  ]
+}

@@ -8559,6 +8559,16 @@
 "pt": "O teixo de Broadwindsor",
 "ja": "Broadwindsorのイチイ"
 },
+"bwt_001": {
+"en": "The Galled Apple Box of Beechworth",
+"nl": "De knoestige apple box van Beechworth",
+"de": "Die knorrige Apple Box von Beechworth",
+"fr": "L'Apple Box noueux de Beechworth",
+"es": "El Apple Box nudoso de Beechworth",
+"it": "L'Apple Box nodoso di Beechworth",
+"pt": "O Apple Box nodoso de Beechworth",
+"ja": "ビーチワースのこぶだらけのアップルボックス"
+},
 "bwz_001": {
 "en": "The Great Ash of the Bison's Rib Trail",
 "nl": "De grote es van het Bizonribpad",
@@ -17399,6 +17409,16 @@
 "pt": "O carvalho do cemitério municipal",
 "ja": "市営墓地のクヌギ"
 },
+"fwo_004": {
+"en": "The Windermere Oak",
+"nl": "De Windermere-eik",
+"de": "Die Windermere-Eiche",
+"fr": "Le chêne de Windermere",
+"es": "El roble de Windermere",
+"it": "La quercia di Windermere",
+"pt": "O carvalho de Windermere",
+"ja": "ウィンダミアのオーク"
+},
 "fzz_001": {
 "en": "Minicucco di Fornazzo",
 "nl": "Minicucco di Fornazzo",
@@ -24658,6 +24678,16 @@
 "it": "L'albero alto sulla pista forestale di Kanker",
 "pt": "A árvore alta no trilho florestal de Kanker",
 "ja": "Kanker森林道の背の高い木"
+},
+"kns_001": {
+"en": "The Ginkgo of Kennett Friends Meeting",
+"nl": "De ginkgo van Kennett Friends Meeting",
+"de": "Der Ginkgo von Kennett Friends Meeting",
+"fr": "Le ginkgo de Kennett Friends Meeting",
+"es": "El ginkgo de Kennett Friends Meeting",
+"it": "Il ginkgo di Kennett Friends Meeting",
+"pt": "O ginkgo de Kennett Friends Meeting",
+"ja": "ケネット・フレンズ・ミーティングのイチョウ"
 },
 "knt_001": {
 "en": "The Mahakali Vad of Kantharpura",
@@ -48719,6 +48749,16 @@
 "pt": "O kauri-de-queensland do Yatton Park",
 "ja": "Yatton Parkのクイーンズランドカウリ"
 },
+"tgr_003": {
+"en": "The Bernadene Macrocarpa",
+"nl": "De Montereycipres van Bernadene",
+"de": "Die Monterey-Zypresse von Bernadene",
+"fr": "Le cyprès de Monterey de Bernadene",
+"es": "El ciprés de Monterrey de Bernadene",
+"it": "Il cipresso di Monterey di Bernadene",
+"pt": "O cipreste-de-monterey de Bernadene",
+"ja": "バーナディーンのモントレーイトスギ"
+},
 "tgy_001": {
 "en": "The Great Fig of Min Kyaung Monastery",
 "nl": "De grote vijgenboom van het Min Kyaung-klooster",
@@ -54458,6 +54498,16 @@
 "it": "Le querce capitozzate di Wantisden",
 "pt": "Os carvalhos podados de Wantisden",
 "ja": "Wantisdenの仕立てられたオーク"
+},
+"wok_001": {
+"en": "The Brookwood Country Park Sequoia",
+"nl": "De mammoetboom van Brookwood Country Park",
+"de": "Der Mammutbaum im Brookwood Country Park",
+"fr": "Le séquoia géant de Brookwood Country Park",
+"es": "La secuoya gigante de Brookwood Country Park",
+"it": "La sequoia gigante di Brookwood Country Park",
+"pt": "A sequoia-gigante de Brookwood Country Park",
+"ja": "ブルックウッド・カントリーパークのジャイアントセコイア"
 },
 "wol_001": {
 "en": "Woolland Yew",

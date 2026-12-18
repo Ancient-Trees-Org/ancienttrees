@@ -156,3 +156,39 @@ final class SignedInRoundTrip: XCTestCase {
         app.terminate()
     }
 }
+
+/// THE HEART IN THE WEEKLY MAIL (Hidde, 2026-12-17: "het liken van een foto
+/// vanaf de mail werkt niet"): the mail's link opens the tree in the app, and
+/// the tap in the mail was the heart.
+final class MailHeartWalk: XCTestCase {
+    private let tree = "https://ancienttrees.app/paris/turkey-oak-of-square-rene-le-gall?utm_source=weekly&like="
+
+    private func openFromMail(_ id: String, session: String?) -> XCUIApplication {
+        let app = XCUIApplication()
+        app.launchArguments = ["-no-wall", "-no-location-ask"]
+        if let session { app.launchEnvironment["AT_TEST_SESSION"] = session }
+        app.launch()
+        _ = app.staticTexts.firstMatch.waitForExistence(timeout: 30)
+        sleep(5)
+        app.open(URL(string: tree + id)!)
+        XCTAssertTrue(app.buttons["save-heart"].firstMatch.waitForExistence(timeout: 30), "the link opened no tree page")
+        return app
+    }
+
+    func testSignedOutTheMailsHeartAsksToSignIn() {
+        let app = openFromMail(UUID().uuidString, session: nil)
+        XCTAssertTrue(app.descendants(matching: .any)["signin-sheet"].waitForExistence(timeout: 15),
+                      "signed out, the mail's heart asked nothing and gave nothing")
+    }
+
+    /// AT_LIKE_ID is a made-up photograph's id, so no photographer hears of it;
+    /// whoever runs this reads the row back from photo_likes and deletes it.
+    func testSignedInTheMailsHeartIsGiven() throws {
+        let env = ProcessInfo.processInfo.environment
+        let session = env["AT_SESSION"] ?? "", id = env["AT_LIKE_ID"] ?? ""
+        try XCTSkipIf(session.isEmpty || id.isEmpty, "no test-account session or no AT_LIKE_ID to read back")
+        let app = openFromMail(id, session: session)
+        XCTAssertFalse(app.descendants(matching: .any)["signin-sheet"].waitForExistence(timeout: 8),
+                       "signed in, the mail's heart asked to sign in")
+    }
+}

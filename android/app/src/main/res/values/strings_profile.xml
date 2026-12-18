@@ -58,7 +58,7 @@
     <string name="settings_sources">Sources</string>
     <string name="settings_version">Version %1$s (%2$s)</string>
     <string name="sources_map">The map</string>
-    <string name="sources_map_body">Map © OpenFreeMap, OpenMapTiles, OpenStreetMap contributors. Walking routes by Valhalla via FOSSGIS, on OpenStreetMap data.</string>
+    <string name="sources_map_body">Map © OpenFreeMap, OpenMapTiles, OpenStreetMap contributors. Walking routes by Valhalla via FOSSGIS, on OpenStreetMap data. Places in search by GeoNames, CC BY 4.0.</string>
     <string name="sources_osm">OpenStreetMap copyright</string>
     <string name="sources_photos">Photographs</string>
     <string name="sources_photos_body">Every photograph carries its own credit and open licence, named on the tree\'s own page.</string>

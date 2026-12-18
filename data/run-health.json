@@ -2,186 +2,6 @@
  "note": "One record per night run, written by the workflow's own Run health step, never by the run. A run cannot leave this empty by giving up, which is the entire point: on 2026-08-15 four runs ended after nine minutes of a sixty minute window and left no trace at all. 'denials' counts commands the allowlist refused; it read 4 to 25 until 2026-08-15 and has returned null since, because the SDK key it reads went away. Treat a null as a broken instrument, not a zero.",
  "runs": [
   {
-   "started": "2026-10-04T02:46:26+00:00",
-   "date": "2026-10-04",
-   "run_id": "37172054875",
-   "minutes": 4.2,
-   "minutes_basis": "measured",
-   "attempts": 4,
-   "turns": 79,
-   "denials": 5,
-   "denials_source": "permission_denials: Bash(cat ; import ; ? ; E ...), Bash(for ; do | python3 ; import ...), Bash(git && git && git ; python3 ...), Bash(python3 ; import ; ? ; E ...), Bash(python3 ; import ; ? ; no ...)",
-   "ended": "success",
-   "tokens": 1801393,
-   "claims_held": [
-    "munich"
-   ],
-   "commits": 5,
-   "cities_touched": 2,
-   "cities": [
-    {
-     "city": "munich",
-     "trees": 2
-    },
-    {
-     "city": "london",
-     "trees": 1
-    }
-   ],
-   "trees": 3,
-   "logged": true
-  },
-  {
-   "started": "2026-10-04T07:33:43+00:00",
-   "date": "2026-10-04",
-   "run_id": "37186128603",
-   "minutes": 5.1,
-   "minutes_basis": "measured",
-   "attempts": 4,
-   "turns": 53,
-   "denials": 3,
-   "denials_source": "permission_denials: Bash(curl ; wc ; grep | head), Bash(python3 ; import ; ? ; a ...), Bash(python3 ; import ; ? ; for ...)",
-   "ended": "success",
-   "tokens": 699456,
-   "claims_held": [
-    "portland"
-   ],
-   "commits": 6,
-   "cities_touched": 0,
-   "cities": [],
-   "trees": 0,
-   "logged": true
-  },
-  {
-   "started": "2026-10-04T13:33:17+00:00",
-   "date": "2026-10-04",
-   "run_id": "37206001834",
-   "minutes": 6.2,
-   "minutes_basis": "measured",
-   "attempts": 4,
-   "turns": 54,
-   "denials": 5,
-   "denials_source": "permission_denials: Bash(cat ; import ; for ; ? ...), Bash(curl ; grep | head), Bash(git && git && git | tail ...), Bash(python3 ; wc)",
-   "ended": "success",
-   "tokens": 955549,
-   "claims_held": [],
-   "commits": 6,
-   "cities_touched": 0,
-   "cities": [],
-   "trees": 0,
-   "logged": true
-  },
-  {
-   "started": "2026-10-04T17:54:48+00:00",
-   "date": "2026-10-04",
-   "run_id": "37222289167",
-   "minutes": 4.6,
-   "minutes_basis": "measured",
-   "attempts": 4,
-   "turns": 82,
-   "denials": 4,
-   "denials_source": "permission_denials: Bash(cat ; import ; ? ; ? ...), Bash(git && git && git ; python3 ...), Bash(python3 ; import ; ? ; E ...), Bash(python3 ; import ; def ; if ...)",
-   "ended": "success",
-   "tokens": 2306989,
-   "claims_held": [],
-   "commits": 7,
-   "cities_touched": 0,
-   "cities": [],
-   "trees": 0,
-   "logged": true
-  },
-  {
-   "started": "2026-10-04T20:37:26+00:00",
-   "date": "2026-10-04",
-   "run_id": "37232768501",
-   "minutes": 16.8,
-   "minutes_basis": "measured",
-   "attempts": 4,
-   "turns": 48,
-   "denials": 17,
-   "denials_source": "permission_denials: Bash(cat ; if ; ? ; ? ...), Bash(cd && curl ; wc ; head), Bash(cd ; cat ; import ; for ...), Bash(cd ; for ; do ; curl ...), Bash(cd ; mkdir ; for ; do ...), Bash(cd ; mkdir ; python3 ; import ...), Bash(cd ; python3 ; import ; ? ...), Bash(cd ; python3 ; import ; for ...), Bash(cd ; rm ; python3 | tail ...), Bash(cd ; sed ; python3), Bash(curl ; wc ; head), Bash(grep | entfallen | abgestorben | aufgehoben ...), Bash(python3 ; import ; ? | ? ...), Bash(python3 ; import ; def ; hours ...), Bash(python3 | tail ; python3 ; wc ...), Bash(subshell python3 ; ? ; the ; ? ...)",
-   "ended": "success",
-   "tokens": 797240,
-   "claims_held": [
-    "frankfurt"
-   ],
-   "commits": 6,
-   "cities_touched": 1,
-   "cities": [
-    {
-     "city": "leipzig",
-     "trees": 8
-    }
-   ],
-   "trees": 8,
-   "logged": true
-  },
-  {
-   "started": "2026-10-05T00:12:00+00:00",
-   "date": "2026-10-05",
-   "run_id": "37246522066",
-   "minutes": 3.3,
-   "minutes_basis": "measured",
-   "attempts": 4,
-   "turns": 71,
-   "denials": 3,
-   "denials_source": "permission_denials: Bash(python3 ; import ; ? ; E ...), Bash(python3 ; python3 ; git ; git ...), Bash(python3 | tail ; python3 ; wc ...)",
-   "ended": "success",
-   "tokens": 795904,
-   "claims_held": [
-    "frankfurt"
-   ],
-   "commits": 6,
-   "cities_touched": 0,
-   "cities": [],
-   "trees": 0,
-   "logged": true
-  },
-  {
-   "started": "2026-10-05T00:19:21+00:00",
-   "date": "2026-10-05",
-   "run_id": "37246991854",
-   "minutes": 49.3,
-   "minutes_basis": "measured",
-   "attempts": 4,
-   "turns": 132,
-   "denials": 33,
-   "denials_source": "permission_denials: Bash(cat ; SELECT ; ? ; E ...), Bash(cat ; import ; ? ; ? ...), Bash(cd && curl ; wc ; grep ...), Bash(cd && curl | python3 ; import ...), Bash(cd && for ; do ; python3 ...), Bash(cd && python3 ; import ; it ...), Bash(cd && python3), Bash(cd && timeout | grep | ? ...), Bash(cd ; cat ; import ; for ...), Bash(cd ; for ; do ; curl ...), Bash(cd ; for ; do | python3 ...), Bash(curl ; head), Bash(curl ; python3 ; import ; ? ...), Bash(for ; do ; done), Bash(for ; do | head ; echo ...), Bash(grep | head ; python3 ; import ...), Bash(ls ; cat | head), Bash(ls ; head), Bash(ls), Bash(mkdir && cat ; import ; for ...), Bash(mkdir && cd && cat ; import ...), Bash(mkdir && cd && for ; do ...), Bash(python3 ; archive-index ; ? ; Earlier ...), Bash(python3 ; import ; ? ; ? ...), Bash(python3 ; import ; ? ; E ...), Bash(python3 | tail ; python3 ; wc ...), Bash(sed && echo), Bash(sed ; python3 | grep | cut), Bash(wc ; grep | Gleditsch | Bergulme ...)",
-   "ended": "success",
-   "tokens": 10110214,
-   "claims_held": [],
-   "commits": 24,
-   "cities_touched": 6,
-   "cities": [
-    {
-     "city": "munich",
-     "trees": 7
-    },
-    {
-     "city": "dresden",
-     "trees": 5
-    },
-    {
-     "city": "leipzig",
-     "trees": 4
-    },
-    {
-     "city": "nuremberg",
-     "trees": 2
-    },
-    {
-     "city": "san-francisco",
-     "trees": 1
-    },
-    {
-     "city": "sorrento",
-     "trees": 0
-    }
-   ],
-   "trees": 19,
-   "logged": true
-  },
-  {
    "started": "2026-10-05T05:56:48+00:00",
    "date": "2026-10-05",
    "run_id": "37269980420",
@@ -14516,6 +14336,170 @@
    "trees": 0,
    "logged": true,
    "other_files": 6
+  },
+  {
+   "started": "2026-12-17T15:34:21+00:00",
+   "date": "2026-12-17",
+   "run_id": "50088654517",
+   "minutes": 5.0,
+   "minutes_basis": "measured",
+   "attempts": 4,
+   "turns": 75,
+   "denials": 0,
+   "denials_source": "permission_denials: no names in the record",
+   "ended": "success",
+   "tokens": 597035,
+   "claims_held": [
+    "new-york"
+   ],
+   "commits": 7,
+   "cities_touched": 1,
+   "cities": [
+    {
+     "city": "tokyo",
+     "trees": 0
+    }
+   ],
+   "trees": 0,
+   "logged": true,
+   "other_files": 15
+  },
+  {
+   "started": "2026-12-17T17:30:30+00:00",
+   "date": "2026-12-17",
+   "run_id": "50114075827",
+   "minutes": 5.7,
+   "minutes_basis": "measured",
+   "attempts": 4,
+   "turns": 72,
+   "denials": 1,
+   "denials_source": "permission_denials: Bash(git)",
+   "ended": "success",
+   "tokens": 843999,
+   "claims_held": [],
+   "commits": 7,
+   "cities_touched": 4,
+   "cities": [
+    {
+     "city": "baarn",
+     "trees": 0
+    },
+    {
+     "city": "granada",
+     "trees": 0
+    },
+    {
+     "city": "new-york",
+     "trees": 0
+    },
+    {
+     "city": "paris",
+     "trees": 0
+    }
+   ],
+   "trees": 0,
+   "logged": true,
+   "other_files": 11
+  },
+  {
+   "started": "2026-12-17T17:45:48+00:00",
+   "date": "2026-12-17",
+   "run_id": "50114716083",
+   "minutes": 8.0,
+   "minutes_basis": "measured",
+   "attempts": 4,
+   "turns": 61,
+   "denials": 0,
+   "denials_source": "permission_denials: no names in the record",
+   "ended": "success",
+   "tokens": 677946,
+   "claims_held": [],
+   "commits": 5,
+   "cities_touched": 0,
+   "cities": [],
+   "trees": 0,
+   "logged": true,
+   "other_files": 1
+  },
+  {
+   "started": "2026-12-18T00:13:27+00:00",
+   "date": "2026-12-18",
+   "run_id": "50189700753",
+   "minutes": 5.2,
+   "minutes_basis": "measured",
+   "attempts": 4,
+   "turns": 72,
+   "denials": 0,
+   "denials_source": "permission_denials: no names in the record",
+   "ended": "success",
+   "tokens": 793268,
+   "claims_held": [],
+   "commits": 7,
+   "cities_touched": 0,
+   "cities": [],
+   "trees": 0,
+   "logged": true,
+   "other_files": 5
+  },
+  {
+   "started": "2026-12-18T01:12:44+00:00",
+   "date": "2026-12-18",
+   "run_id": "50198734029",
+   "minutes": 1.5,
+   "minutes_basis": "measured",
+   "attempts": 1,
+   "turns": 18,
+   "denials": 0,
+   "denials_source": "permission_denials: no names in the record",
+   "ended": "success",
+   "tokens": 1330845,
+   "claims_held": [],
+   "commits": 1,
+   "cities_touched": 0,
+   "cities": [],
+   "trees": 0,
+   "logged": true,
+   "other_files": 0
+  },
+  {
+   "started": "2026-12-18T04:31:24+00:00",
+   "date": "2026-12-18",
+   "run_id": "50224868048",
+   "minutes": 1.6,
+   "minutes_basis": "measured",
+   "attempts": 1,
+   "turns": 18,
+   "denials": 0,
+   "denials_source": "permission_denials: no names in the record",
+   "ended": "success",
+   "tokens": 1217856,
+   "claims_held": [],
+   "commits": 1,
+   "cities_touched": 0,
+   "cities": [],
+   "trees": 0,
+   "logged": true,
+   "other_files": 0
+  },
+  {
+   "started": "2026-12-18T07:42:29+00:00",
+   "date": "2026-12-18",
+   "run_id": "50249907945",
+   "minutes": 3.8,
+   "minutes_basis": "measured",
+   "attempts": 4,
+   "turns": 57,
+   "denials": 0,
+   "denials_source": "permission_denials: no names in the record",
+   "ended": "success",
+   "tokens": 688354,
+   "claims_held": [],
+   "commits": 5,
+   "cities_touched": 0,
+   "cities": [],
+   "trees": 0,
+   "logged": true,
+   "other_files": 3
   }
  ],
  "schedule_changes": [
