@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 night shift (Mac): the sign-in wall fits the small iPhone at the largest text size
+
+Product change in the app's first screen, only at the largest text sizes. The nightly iOS check failed three nights in a row: on the iPhone SE at the largest text, the tick box "Get our weekly tree mail and product updates" was drawn over the terms line. Last night's fix (427c6f5f4) did not work; I reproduced the failure on the Mac. Cause: the tick-box row was squeezed to 44 points while its words drew 129 points tall. With that fixed, the whole wall was 85 points taller than the screen, so the icon was cut off at the top and the Privacy link fell off the bottom. Now the row takes its full height. When the room is not there, the icon and the promise step down, and the buttons and the terms line always stay. At ordinary sizes it looks the same (screenshot). appfit gained an OFFSCREEN rule, which caught the second fault when no other rule did. It runs only in the large-text pass for now; its test is scripts/test_appfit_offscreen.py. Checked on the Mac (iPhone SE, iOS 18.6): appfit --large-text found 0 problems on 44 screens, and SignInWallWalk passed 7 of 7. Commit 06cbbadbd. I started a full ios.yml run by hand (50210430973) so CI confirms it before tonight's scheduled run. Still open, and not caused by this change: at that text size the three sign-in buttons read "Continue with...". Android on main is green. The evening list was empty.
+
 ## 2026-12-18 night run (fourth retry): nothing to write
 
 No product change. Rung 1 empty (reader backlog clean). Rung 2: the scheduled iOS run (50155828453) failed because its floor job (iPhone SE, iOS 18.6) ran the full 2-hour step limit and was killed with exit 1, with no failing test line in the log; the push run 50190816301 (floor skipped, test still running) is the proof for the sign-in fix, and nothing can be run on this Linux runner. The one open app bug is the Android dead tap, kept open until build 16. No claims, one READY lead (Horn-Lehe camellia, no photograph yet), own research paused. 0 trees.
