@@ -164,12 +164,45 @@ def what_they_gave(sid):
 AMBASSADORS = os.path.join(ROOT, "data", "ambassadors.json")
 
 
+# A PLACE CAN HAVE SEVERAL AMBASSADORS (Hidde, 2026-12-18: "cities can have
+# multiple ambassadors so fix that ruling"). Until then every mail skipped a
+# place somebody already held, so Copenhagen's reader with six trees was never
+# asked. The first ambassador of a place is asked as before; beside one who is
+# there already, we ask a reader with this many trees of the place to their name.
+ANOTHER_AMBASSADOR_TREES = 3
+_CONTRIBUTIONS = None
+
+
+def seat_held(slug):
+    """True when somebody already looks after this place."""
+    return any(e.get("place_slug") == slug for e in load(AMBASSADORS, {}).get("ambassadors", []))
+
+
+def trees_there(uid, slug):
+    """How many live trees of this place carry this reader's photograph."""
+    global _CONTRIBUTIONS
+    if _CONTRIBUTIONS is None:
+        import ambassador
+        _CONTRIBUTIONS = ambassador._contributions()
+    return len(_CONTRIBUTIONS.get((people.uid(uid) or uid, slug)) or [])
+
+
+def ambassador_ps(place, held):
+    """The one P.S. under the congratulation and the photo-live mail. "Still
+    looking" is untrue where somebody looks after the place already."""
+    if held:
+        return (f"\nP.S. You know {place}'s trees well. Would you like to be an ambassador for {place}, "
+                f"somebody who adds photos and keeps an eye on the list? Let us know if you're interested.\n")
+    return (f"\nP.S. {place} is still looking for an ambassador, somebody who adds "
+            f"photos and keeps an eye on the list. Let us know if you're interested.\n")
+
+
 def seat_open(uid, slug):
-    """True when this place has no ambassador and this reader was never asked
-    for it, nor asked never to be mailed (ambassador.py's own skip rules)."""
+    """True when this reader may be asked for this place: nobody holds it, or
+    somebody does and the reader has ANOTHER_AMBASSADOR_TREES trees there; and
+    they were never asked for it, nor asked never to be mailed (ambassador.py's
+    own skip rules)."""
     doc = load(AMBASSADORS, {})
-    if any(e.get("place_slug") == slug for e in doc.get("ambassadors", [])):
-        return False
     # Somebody who is already an ambassador somewhere is not asked again in a
     # P.S. (2026-11-15: Media's new ambassador added a tree in Willistown the
     # same afternoon and the draft asked them to look after Willistown too).
@@ -180,7 +213,7 @@ def seat_open(uid, slug):
     for i in doc.get("invited", []):
         if people.ref(i.get("user_id")) == ref and i.get("place_slug") in (slug, "*"):
             return False
-    return True
+    return not seat_held(slug) or trees_there(uid, slug) >= ANOTHER_AMBASSADOR_TREES
 
 
 def note_invited(uid, slug, place, tree_name,
@@ -235,7 +268,7 @@ def what_we_did(sid, tree_name=None):
     return lines
 
 
-def mail_for(name, tree, city_name, page, gave=None, seat=False, web=False, did=None):
+def mail_for(name, tree, city_name, page, gave=None, seat=False, web=False, did=None, held=False):
     """THE ASK FOLLOWS WHAT THEY GAVE (Hidde, 2026-10-20, on the Freiburg beech,
     which arrived as a photograph and a pin and nothing else: "ask if they have
     more info on the tree (age, girth, story etc) ... make that standard unless
@@ -279,8 +312,7 @@ def mail_for(name, tree, city_name, page, gave=None, seat=False, web=False, did=
     # Freiburg reader got the congratulation and a separate invitation on the
     # same day; one mail with a P.S. replaces the second.
     if seat:
-        body += (f"\nP.S. {city_name} is still looking for an ambassador, somebody who adds "
-                 f"photos and keeps an eye on the list. Let us know if you're interested.\n")
+        body += ambassador_ps(city_name, held)
     return subject, body
 
 
@@ -447,14 +479,14 @@ def main(argv):
         if len(items) == 1:
             sid, _, tree, city_name, city_slug, page = items[0]
             subject, body = mail_for(name, tree, city_name, page, what_they_gave(sid),
-                                     seat=bool(seat_at), web=sid.startswith("tip-"), did=what_we_did(sid))
+                                     seat=bool(seat_at),
+                                     held=bool(seat_at) and seat_held(seat_at[4]), web=sid.startswith("tip-"), did=what_we_did(sid))
         else:
             did = [l for it in items for l in what_we_did(it[0], it[2]["name"])]
             did.append(what_we_did("")[-1])
             subject, body = bundle_for(name, items, did=did)
             if seat_at:
-                body += (f"\nP.S. {seat_at[3]} is still looking for an ambassador, somebody who adds "
-                         f"photos and keeps an eye on the list. Let us know if you're interested.\n")
+                body += ambassador_ps(seat_at[3], seat_held(seat_at[4]))
         if send_mail(addr, subject, body, really, items[0][0]):
             for sid, _, tree, _, _, _ in items:
                 done[sid] = {"tree_id": tree["id"], "date": today}

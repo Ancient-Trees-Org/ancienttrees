@@ -764,7 +764,7 @@ def page_url(t):
     return f"{BASE_URL}/{t['city_slug']}/{page_slug(name)}"
 
 
-def mail_for(trees, first, display_name=None, seat_place=None):
+def mail_for(trees, first, display_name=None, seat_place=None, seat_held=False):
     """One mail for every photograph of one reader that went live since the
     last. `first` is their first mail from us: it carries the one ask, and a
     later mail is a thank-you only (the tree ask goes once per thread,
@@ -792,7 +792,8 @@ def mail_for(trees, first, display_name=None, seat_place=None):
            "you can add it in the app the same way.\n") if first else ""
     body = f"{hi}\n\n{said}{ask}\nThanks again,\nAncient Trees\n"
     if seat_place:
-        body += AMBASSADOR_PS_LINE.format(place=seat_place)
+        import tree_approved
+        body += tree_approved.ambassador_ps(seat_place, seat_held)
     return subject, body
 
 
@@ -807,9 +808,12 @@ def mail_for(trees, first, display_name=None, seat_place=None):
 # invitation. False sends the photo mail without it and leaves the ask to
 # --invite-scan.
 AMBASSADOR_PS = True
-AMBASSADOR_PS_LINE = ("\nP.S. {place} is still looking for an ambassador, somebody who adds "
-                      "photos and keeps an eye on the list. Let us know if you're interested.\n")
 AMBASSADOR_PS_NOTE = "asked in a P.S. under the photo-live mail (sightings_publish.py)"
+
+
+def _seat_held(slug):
+    import tree_approved
+    return tree_approved.seat_held(slug)
 
 
 def ambassador_seat(ref, pending, contributions=None, seat_open=None):
@@ -817,8 +821,8 @@ def ambassador_seat(ref, pending, contributions=None, seat_open=None):
     where the reader now has photographs on two or more trees (the bar of
     ambassador.py --invite-scan, read the same way by its _contributions())
     and the seat is open for them (tree_approved.seat_open: no ambassador
-    there, they are none anywhere, never asked for it, not on the never-mail
-    list). None when there is no such place."""
+    there, or one and the reader has three trees there; they are none anywhere,
+    never asked for it, not on the never-mail list). None when there is no such place."""
     if not AMBASSADOR_PS:
         return None
     if contributions is None:
@@ -931,7 +935,8 @@ def flush_mail(really, today):
         seat = ambassador_seat(ref, r["pending"], contributions=contributions)
         subject, body = mail_for(r["pending"], first=not r["last"],
                                  display_name=r["pending"][-1].get("display_name"),
-                                 seat_place=seat[1] if seat else None)
+                                 seat_place=seat[1] if seat else None,
+                                 seat_held=bool(seat) and _seat_held(seat[0]))
         if send_mail(addr, subject, body, really, r["pending"][0]["sighting_id"]):
             r["sent"] += [{"sighting_id": p["sighting_id"], "tree_id": p["tree_id"], "mailed": today}
                           for p in r["pending"]]

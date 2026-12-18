@@ -1,5 +1,9 @@
 # Decisions
 
+## 2026-12-18: a place can have several ambassadors, and the mails ask for them
+
+Hidde read a list of the most active readers and was surprised how many had no badge. Five of the strongest (two in Copenhagen, one each in London, Melbourne and Paris) had never been asked for the city where they are most active. The invitation dated from 2026-10-02 ("whenever someone adds something to a city we dont have a ambassador for"); on 2026-10-27 he allowed a second ambassador, the page got its button, and the mails were left behind on purpose. Nothing listed who was skipped. Hidde: "cities can have multiple ambassadors so fix that ruling". Now a reader with three live trees in a held place is asked as well, in the P.S. or the separate invitation; a place nobody holds keeps its old bar of one added or two photographed trees. Somebody who said no, or was asked for that place before, is not asked again.
+
 ## 2026-12-18: the scripts look at the photographs too, on every route
 
 Hidde found the Elephant-Trunk Fig of Tilaran with a banded screenshot in its gallery, then: "how come so many things went wrong?", "what do we have to improve on the system?", and on the four checks proposed, "Yes, do it all". Four gaps had lined up: the judge noted the bands on the further photographs and not on the main one; the further photographs (2026-11-26) and the lead swaps (2026-12-03) never went through the same-tree check that readers' photographs of our trees got; the same picture led the fig next door and nothing compared the two; and the screenshot and same-tree rules were never run over the pages already live.

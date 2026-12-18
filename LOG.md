@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 session: a place can have several ambassadors, in the mails too
+
+Readers with three live trees in a city that already has an ambassador are now asked as well (Hidde: "cities can have multiple ambassadors so fix that ruling"). Until today the mails skipped every city somebody already looked after, so some of the most active readers were never asked. The P.S. has its own words for such a city, because "still looking for an ambassador" is untrue there. The story is in DECISIONS.md.
+
 ## 2026-12-20 Taps in the weekly mail are counted (session)
 
 - Hidde: "hoezo kunnen we niet beter meten of mensen bv app opende", then "Ja, bouw het". The website counts every visit from the mail without cookies (`mail_arrived`, day and part of the mail, never who), live with the next deploy. iPhone and Android record `mail_open` with the same two facts and reach people with the next build of each; `weekly_mail.py --report` shows both, plus what those phones did in the half hour after. Mail opens stay unmeasured: that needs a tracking pixel.

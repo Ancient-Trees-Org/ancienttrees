@@ -26,8 +26,9 @@ CLAUDE.md ("Ambassadors"); this script only records the answer.
 a standard thing whenever someone adds something to a city we dont have a
 ambassador for we email this - and once they respond with more info we actually
 give them the badge"). It finds every reader whose photograph is live on a tree
-in a place with no ambassador, who has not been invited, and sends them the
-invitation once, from the Ancient Trees address the other contributor mails use.
+in a place with no ambassador, or three trees in a place that has one (Hidde,
+2026-12-18: "cities can have multiple ambassadors"), who has not been invited,
+and sends them the invitation once, from the Ancient Trees address the other contributor mails use.
 The three ambassador mails (invitation, request answer, heads-up) end with
 "Hidde" above "Ancient Trees" (Hidde, 2026-10-25: "better to end with my name;
 Hidde make it more personal"), the one exception to hard rule 4's signature;
@@ -381,7 +382,7 @@ INVITE_BODY = (
     "Thanks for collecting {count} in {place}. Your photographs of {what} are on the trees' "
     "pages now, for everybody to see:\n"
     "{links}\n\n"
-    "Would you like to be our ambassador for {place}? An ambassador adds photos, checks the facts "
+    "Would you like to be {role} for {place}? An ambassador adds photos, checks the facts "
     "and helps sharpen the list, whenever they have time, with a badge beside their name. "
     "If you'd like that, just reply to this mail.\n\n"
     "And what do you think of our {place} list, is it missing any, are some wrong?\n{listlink}\n\n"
@@ -524,7 +525,8 @@ def invite_scan(send):
         mailcheck_ok = None
     with open(FILE, encoding="utf-8") as fh:
         doc = json.load(fh)
-    covered = {e["place_slug"] for e in doc.get("ambassadors", [])}
+    import tree_approved  # the bar for a second ambassador and its reason live there
+    held = {e["place_slug"] for e in doc.get("ambassadors", [])}
     badged = {e.get("user_id") for e in doc.get("ambassadors", []) if e.get("user_id")}
     invited = doc.setdefault("invited", [])
     already = {(people.ref(i["user_id"]), i["place_slug"]) for i in invited}
@@ -535,13 +537,14 @@ def invite_scan(send):
     n = 0
     for (uid, slug), pairs in sorted(_contributions().items()):
         names = [n for n, _ in pairs]
-        if ours.is_ours(uid) or slug in covered or uid in badged or (people.ref(uid), slug) in already or people.ref(uid) in never:
+        if ours.is_ours(uid) or uid in badged or (people.ref(uid), slug) in already or people.ref(uid) in never:
             continue
         # TWO TREES BEFORE WE ASK (Hidde, 2026-10-21: "maybe we can do that if
         # someone adds more than 1 tree in a city"). One photograph is a visit;
         # two trees in one place is somebody who walks there. A reader who
         # ADDED a tree was already asked in the P.S. of tree_approved.py.
-        if len(pairs) < 2:
+        # Beside somebody who is there already, three (Hidde, 2026-12-18).
+        if len(pairs) < (tree_approved.ANOTHER_AMBASSADOR_TREES if slug in held else 2):
             continue
         place = place_name(slug)
         what, itis = _what(names)
@@ -552,7 +555,7 @@ def invite_scan(send):
         links = "\n".join(BASE_URL + urls[tid] for _, tid in pairs)
         count = _collected(uid, slug, len(pairs)) if KEY else f"{len(pairs)} trees"
         body = INVITE_BODY.format(what=what, place=place, itis=itis, links=links, count=count,
-                                  listlink=_list_link(slug))
+                                  listlink=_list_link(slug), role="an ambassador" if slug in held else "our ambassador")
         subject = INVITE_SUBJECT.format(place=place)
         if mailcheck_ok:
             ok, why = mailcheck_ok(body, app_user=True)

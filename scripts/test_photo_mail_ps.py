@@ -45,6 +45,33 @@ expect("the mail above the P.S. is unchanged",
        body.split("\nP.S.")[0] == sp.mail_for(PENDING, first=False)[1])
 expect("no seat, no P.S.", "P.S." not in sp.mail_for(PENDING, first=False)[1])
 
+# A place can have several ambassadors (Hidde, 2026-12-18: "cities can have
+# multiple ambassadors so fix that ruling").
+import tree_approved as ta  # noqa: E402
+import ambassador as amb  # noqa: E402
+import inspect  # noqa: E402
+DOC = {"ambassadors": [{"place_slug": "copenhagen", "user_id": "somebody-else"}], "invited": []}
+ta.load = lambda path, default: DOC
+ta.people.ref = lambda u: u
+ta.people.uid = lambda u: u
+ta._CONTRIBUTIONS = {("r3", "copenhagen"): [1, 2, 3], ("r2", "copenhagen"): [1, 2]}
+expect("three trees in a place that has an ambassador: asked", ta.seat_open("r3", "copenhagen"))
+expect("two trees in a place that has an ambassador: not asked", not ta.seat_open("r2", "copenhagen"))
+expect("a place nobody holds asks as before", ta.seat_open("r2", "bilbao"))
+DOC["invited"] = [{"user_id": "r3", "place_slug": "copenhagen"}]
+expect("never asked twice for the same place", not ta.seat_open("r3", "copenhagen"))
+DOC["invited"] = [{"user_id": "r3", "place_slug": "*"}]
+expect("somebody who said no to the role is never asked", not ta.seat_open("r3", "copenhagen"))
+DOC["invited"] = []
+DOC["ambassadors"].append({"place_slug": "paris", "user_id": "r3"})
+expect("an ambassador elsewhere is not asked in a P.S.", not ta.seat_open("r3", "copenhagen"))
+_, held_body = sp.mail_for(PENDING, first=False, seat_place="Bilbao", seat_held=True)
+expect("the P.S. never says a held place is still looking", "still looking" not in held_body)
+expect("the P.S. asks for an ambassador, not the ambassador", "be an ambassador for Bilbao" in held_body)
+held_ok, held_why = sp.mailcheck_ok(held_body)
+expect("mailcheck passes the P.S. for a held place" + ("" if held_ok else f": {held_why}"), held_ok)
+expect("--invite-scan no longer skips a held place", "slug in covered" not in inspect.getsource(amb.invite_scan))
+
 was = sp.AMBASSADOR_PS
 sp.AMBASSADOR_PS = False
 expect("the switch off leaves the ask to --invite-scan",

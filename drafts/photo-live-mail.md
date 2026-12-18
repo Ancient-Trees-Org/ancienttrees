@@ -36,6 +36,10 @@ Under any of these mails, once, when it takes the reader to two photographed tre
 
 P.S. Bilbao is still looking for an ambassador, somebody who adds photos and keeps an eye on the list. Let us know if you're interested.
 
+Where the place already has an ambassador, from three trees there (since 2026-12-18):
+
+P.S. You know Bilbao's trees well. Would you like to be an ambassador for Bilbao, somebody who adds photos and keeps an eye on the list? Let us know if you're interested.
+
 
 ## LATER MAIL, several photos
 
