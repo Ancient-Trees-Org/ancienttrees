@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 day run (third attempt): nothing to ship
+
+No claims stood. The one READY lead is still the reader's Horn-Lehe camellia. `passcheck.py --pending` holds only stale or id-colliding files. Own research is paused. health.py's one red is the open Android dead-tap bug row (build 16 and the reader). Nothing to dispatch and nothing changed.
+
 ## 2026-12-18 day run (restart after early stop): nothing to write
 
 No product change. No claims stood. `leads.py --ready` lists one lead, the Horn-Lehe camellia tip #2670, still without a photograph in the database (reader judge's, same as the earlier attempts). `passcheck.py --pending` shows only stale or id-colliding research files, nothing to merge. Own research is paused, so no verify dispatch. Not done: the failing scheduled iOS run, the Mac night shift's morning package, 18 unvendored photos.
