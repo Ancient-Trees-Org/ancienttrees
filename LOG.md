@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 digest: old press no longer reads as news
+
+Hidde, on a VDnews article of 6 December shown under "In the news" on the 18th: "not that new right". An article published more than three days before we found it now goes on its own line, "Found late", with its publication date. Each article also stands in one digest only; the Cottesloe alert had stood in two (12-11 and 12-12). In scripts/press_watch.py, with tests in its selftest. Today's digest page picks it up when rebuilt.
+
 ## 2026-12-18 day run (third attempt): nothing to ship
 
 No claims stood. The one READY lead is still the reader's Horn-Lehe camellia. `passcheck.py --pending` holds only stale or id-colliding files. Own research is paused. health.py's one red is the open Android dead-tap bug row (build 16 and the reader). Nothing to dispatch and nothing changed.

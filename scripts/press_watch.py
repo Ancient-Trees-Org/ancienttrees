@@ -74,6 +74,7 @@ OWN_SHARE = 0.5     # ... but never bring more new phones than this share of it
 OWN_PLATFORM = 0.7  # an Android mail explains a country whose new phones are this Android
 TAIL_SHOW = 50      # a tail smaller than this gets no line
 NEWS_DAYS = 14      # an article older than this is not news when first seen
+FRESH_DAYS = 3      # published longer ago than this when we found it: "Found late", not news
 SENT = os.path.join(ROOT, "data", "outreach-sent.json")   # private, pulled on the runner
 
 # Google News editions, one request each a day.
@@ -500,13 +501,56 @@ def tap_links(cc):
 
 # ---------------------------------------------------------------- digest
 
+def in_digest(a, day):
+    """Does this article belong in the digest of `day`? Each one stands in one
+    digest only: the Cottesloe alert stood in two (12-11 and 12-12), because the
+    digest of `day` is written the morning after."""
+    nxt = (datetime.date.fromisoformat(day) + datetime.timedelta(days=1)).isoformat()
+    return a["digest"] == day if a.get("digest") else a.get("found") in (day, nxt)
+
+
+def is_late(a):
+    """Published more than FRESH_DAYS before we found it. Without a date it counts as fresh."""
+    try:
+        gap = datetime.date.fromisoformat(a["found"]) - datetime.date.fromisoformat(a["published"])
+    except (KeyError, TypeError, ValueError):
+        return False
+    return gap.days > FRESH_DAYS
+
+
+def article_lines(st, day):
+    """Fresh articles first, then what we found late, with its date (Hidde,
+    2026-12-18, on a VDnews piece of 6 December shown as news: "not that new right")."""
+    fresh, late = [], []
+    for kind, label in (("news", "In the news"), ("alerts", "Google Alert")):
+        for a in st[kind]:
+            if not in_digest(a, day):
+                continue
+            what = "[%s](%s)" % (a["title"] or a["link"], a["link"])
+            if a.get("outlet"):
+                what += ", " + a["outlet"]
+            if is_late(a):
+                late.append("- Found late: %s (published %s)" % (what, a["published"]))
+            else:
+                fresh.append("- %s: %s%s" % (label, what, " (%s)" % a["published"] if a.get("published") else ""))
+    return fresh + late
+
+
+def mark_digested(day):
+    """Remember which digest each article stood in, so the next one leaves it out."""
+    st = load()
+    for a in st["news"] + st["alerts"]:
+        if in_digest(a, day):
+            a["digest"] = day
+    save(st)
+
+
 def block(day):
     """The digest block for the UTC day `day`: spikes on that day, and alert and
     news items found since. None when there is nothing, so a normal day costs no
     line. A small tail, and any tail of our own mail, is nothing."""
     st = load()
     first = {(s["day"], s["country"]): s for s in st["spikes"]}
-    nxt = (datetime.date.fromisoformat(day) + datetime.timedelta(days=1)).isoformat()
     own, lines = {}, []
     for s in sorted((s for s in st["spikes"] if s["day"] == day), key=lambda s: -(s.get("app") or 0)):
         src, url = s.get("source"), s.get("source_url")
@@ -531,13 +575,7 @@ def block(day):
             name(s["country"]), s.get("app") or 0, _num(s.get("app_normal")), web, src))
     for src, where in own.items():
         lines.append("- From %s: %s new phones." % (src, ", ".join(where)))
-    for a in st["news"]:
-        if a.get("found") in (day, nxt):
-            lines.append("- In the news: [%s](%s), %s (%s)" % (a["title"], a["link"], a["outlet"], a["published"]))
-    for a in st["alerts"]:
-        if a.get("found") in (day, nxt):
-            lines.append("- Google Alert: [%s](%s)%s" % (a["title"] or a["link"], a["link"],
-                                                         " (%s)" % a["published"] if a.get("published") else ""))
+    lines += article_lines(st, day)
     if not lines:
         return None
     return "\n".join(["**Where did they come from?** (a country far above its normal day, and articles about us)", ""] + lines)
@@ -589,6 +627,10 @@ def digest_section(today):
         failed = list(EDITIONS)
         notes.append("Google News failed (%s)" % str(e)[:90])
     b = block(day)
+    try:
+        mark_digested(day)
+    except Exception as e:
+        notes.append("articles not marked as shown (%s)" % str(e)[:90])
     if notes:
         print("press_watch: " + "; ".join(notes))
     if len(failed) > len(EDITIONS) // 2:    # silence must not read as "no articles"
@@ -641,6 +683,16 @@ def selftest():
     assert merge_news(st, "GB", got, "2026-12-01") == []             # one article, two editions
     assert news_near(st, "2026-11-29", "CA") and not news_near(st, "2026-12-01", "CA")
     assert "Ancient+Trees" not in news_url("GB") and "Ancient+Trees" in news_url("IT")
+    vd = {"title": "L'app", "outlet": "VDnews", "link": "https://n/2", "published": "2026-12-06", "found": "2026-12-18"}
+    new = {"title": "Trees", "outlet": "CTV", "link": "https://n/3", "published": "2026-12-15", "found": "2026-12-18"}
+    al = {"title": "Council", "link": "https://n/4", "published": "", "found": "2026-12-18"}
+    st = {"news": [vd, new], "alerts": [al]}
+    assert article_lines(st, "2026-12-17") == [
+        "- In the news: [Trees](https://n/3), CTV (2026-12-15)", "- Google Alert: [Council](https://n/4)",
+        "- Found late: [L'app](https://n/2), VDnews (published 2026-12-06)"], article_lines(st, "2026-12-17")
+    for a in (vd, new, al):
+        a["digest"] = "2026-12-17"
+    assert len(article_lines(st, "2026-12-17")) == 3 and article_lines(st, "2026-12-18") == []   # one digest each
     print("press_watch selftest ok")
     return 0
 
