@@ -2,6 +2,12 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 night run (retry): nothing to publish, shelf empty
+
+- Pulled and resolved a rebase conflict by keeping main's Essaouira ombu entries (the reader judge had already handled that sighting). Dropped the earlier attempt's log-only commit; this entry replaces it.
+- No claims standing. `leads.py --ready` holds one lead, a reader's tip (Horn-Lehe camellia), which belongs to the reader judge. Own research is paused, and the verified files are stale (already published). health.py's only red is two open APP bug rows (a zoomable-photo discoverability ask, and a Perth count and dead-tap report), both waiting on a reader's confirmation or a UX call.
+- Shipped 0 trees.
+
 ## 2026-12-18 reader judge: a repeat Essaouira ombu photo turned down as a duplicate
 
 - **The Ombu of the Essaouira Medina** (`essaouira/ess_001`): one app photograph came in, looking up into the crown from the courtyard. It is the same picture as the third gallery photograph that went up in the run before. The blind look said the same, frame for frame. It was turned down as a duplicate, so the page did not change and no mail went out.
