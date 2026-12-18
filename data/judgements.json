@@ -242,6 +242,28 @@
    "agreed": null
   },
   {
+   "id": "sight:be26876f-36e4-4fde-a2bb-c1a0c4b28229",
+   "seen": "2026-12-18",
+   "kind": "photo of a tree we map",
+   "tree": "The Second Plane of the Giardino Pubblico",
+   "city": "Trieste",
+   "species": "London Plane (Platanus x acerifolia)",
+   "photo": "out/sightings/be26876f-36e4-4fde-a2bb-c1a0c4b28229.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 4,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about London Plane (Platanus x acerifolia)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the big multi-limbed plane in the Giardino Pubblico in winter, whole tree from its foot, plane bark, GPS fix 4 m from our pin. The page had no photograph; this one now leads it.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:3a1ebb25-d7fe-47f3-a20c-3ae4d8192d74",
    "seen": "2026-12-17",
    "kind": "a tree we do not map",

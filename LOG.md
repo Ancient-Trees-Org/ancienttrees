@@ -2,6 +2,13 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 reader judge: Trieste plane gets its first photograph
+
+- **On the page**: a reader's winter photograph of The Second Plane of the Giardino Pubblico (tri_028, Trieste) now leads its page. Before this it had no photograph. The photo's GPS is 4 m from our pin, the bark is plane, and the trunk and limbs fit a 5.25 m plane. Filed as `bare`, December.
+- **Varese**: the second further photograph of the Cedar of Via Rossetti (var_010) went into its gallery. It is a view up the same many-stemmed trunk.
+- **Held**: a "Demo" photo from one of our own test accounts, sent from Amsterdam for the Totteridge Yew (lon_001). It shows a camphor in Japan, so it is not a yew and was not taken at the tree. Nothing went up and no mail was sent.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, tips or feedback. The 12 open leads in _sightings.json are our own account's old photographs, left alone as before. `reader_backlog.py --unjudged` was empty at the start and the end.
+
 ## 2026-12-18 night run, third attempt: nothing to write
 
 No product change. No claims stood. READY is still only the Horn-Lehe camellia (reader tip #2670, no photograph in the database, the reader judge's). enrich: nothing to do. Own research paused, so no verify pass. Red in health: the iOS schedule run (another session has iOS runs in flight on main and its branch, left alone) and 2 open app bugs: Perth tree count (waits on the reader) and photo zoom discoverability (UX row, Hidde's word).

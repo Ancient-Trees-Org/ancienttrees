@@ -1027,6 +1027,18 @@
      "date": "2026-12-16",
      "file": "var_010-the-cedar-of-via-rossetti-3bd8959a-x1.jpg",
      "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-18",
+     "file": "var_010-the-cedar-of-via-rossetti-3bd8959a-x2.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "2": {
+     "feature": "the many upright stems rising from one short trunk",
+     "in_new": "the stems fan out from the trunk filling the frame, seen from its foot",
+     "in_old": "the broad crown above the wall carries several leaders from low down, centre of the frame"
     }
    },
    "tree": "varese/var_010"
