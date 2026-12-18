@@ -1309,6 +1309,8 @@ struct TreeDetail: View {
                     .padding(.top, 2)
                 }
             }
+            // Contained, or the block's name lands on every button inside it.
+            .accessibilityElement(children: .contain)
             .accessibilityIdentifier("tree-your-photos")
         }
     }

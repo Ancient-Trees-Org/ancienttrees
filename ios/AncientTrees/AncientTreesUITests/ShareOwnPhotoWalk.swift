@@ -28,6 +28,11 @@ final class ShareOwnPhotoWalk: XCTestCase {
                       "tapping Share your photo opened nothing")
         sleep(2)
         keep(app, "share-own-photo-sheet")
+        // iOS offers Save Image only when a picture is in what is shared: an open
+        // sheet alone passed on Android with the card missing (2026-12-18).
+        let save = app.descendants(matching: .any).matching(NSPredicate(format: "label == 'Save Image'")).firstMatch
+        if !save.waitForExistence(timeout: 5) { app.swipeUp() }
+        XCTAssertTrue(save.waitForExistence(timeout: 5), "the card is not in what is shared")
     }
 
     private func keep(_ app: XCUIApplication, _ name: String) {
