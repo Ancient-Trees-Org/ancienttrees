@@ -727,6 +727,22 @@
     "species": null
    }
   },
+  "1b48c28b-a570-4689-b4b9-5b7613e23c15": {
+   "seen_at": "2026-12-18T10:52:48",
+   "tree": "redditch/rdd_001",
+   "values": {
+    "age": "250-300",
+    "girth_cm": 600,
+    "lat": 52.306239,
+    "lng": -1.887588,
+    "months": [
+     12
+    ],
+    "name": "Oak in Redditch",
+    "note": "aeba4718e5851dcc",
+    "species": "Oak"
+   }
+  },
   "1be15b17-e922-4b57-be5a-f15ba05a475f": {
    "seen_at": "2026-12-12T23:24:59",
    "tree": "devonport-tasmania/dvt_001",
