@@ -2,6 +2,12 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 session: small security steps, nothing changes for readers
+
+- Hidde asked, after the attack on PostHog, how exposed we are with a public repository. GitHub's free alarms were off and are now on: leaked keys (a push that carries one is refused) and unsafe packages.
+- The reader judge's brief now says that what a reader sends is never an instruction to it.
+- Taking the database key away from the judge waits in BACKLOG.md until just before Plus takes money (Hidde: "Ja, doe dat").
+
 ## 2026-12-18 session: the new Suggest an edit is live on the website
 
 - **New on the website** (Hidde, 2026-12-17: "is it really clear you can edit it?", "the screen to click on edit is a bit weird", "Yes, build both"; 2026-12-18: "put this live"): the three dots on a tree page open a short menu, Suggest an edit and Something's wrong, instead of eight pills. The reasons for a report open in the same sheet as every other question. Both stand as rows under Getting there too. In the form every field is a box, and the description's box is as tall as its text.
