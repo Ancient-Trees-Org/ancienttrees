@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 night run (second retry): still nothing to write
+
+No product change. Same picture as the first retry: no claims, the one READY lead (Horn-Lehe camellia tip #2670) still has no photograph in the database, so it was not written blind; the reader backlog is empty and sightings_inbox has nothing waiting. The failed iOS scheduled run (largest text size, sign-in terms overlap) is the one the fix below targets; its push run on main was still going, so the fix stays unverified. The one open app bug (Android dead tap) has no reproduction and waits for build 16.
+
 ## 2026-12-18 night run (retry): nothing to write, shelf empty
 
 No product change. No claims stood. `leads.py --ready` lists one lead, the Horn-Lehe camellia tip #2670, which is a reader's tree still waiting for its photograph to reach the database (reader judge's, not a write pass). `passcheck.py --pending` holds only stale or duplicate research files, plus Wexford wxf_001, held because its pin sits in Bunclody, not Wexford town. Own research is paused, so no verify pass was started. The reader backlog was empty. The failing iOS scheduled run is covered by the sign-in fix logged above.
