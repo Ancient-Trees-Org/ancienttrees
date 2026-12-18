@@ -2,6 +2,12 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 night run (second retry): shelf still empty, checked again
+
+- No claims standing; `leads.py --ready` still holds only the Horn-Lehe camellia (a reader tip whose photograph never reached the database; the reader judge's). `passcheck.py --pending`: every verified file is stale, a duplicate of a live tree, or has an id clash. The one real item, wxf_001, is held because its pin is in Bunclody, not Wexford town (one tree, below the six-candidate minimum, and own research is paused).
+- Health: the only red is two open app bug rows (an Android dead tap awaiting build 16, and the photo-zoom discoverability ask, which is a UX call for Hidde). Nothing fixable without a device.
+- Shipped 0 trees.
+
 ## 2026-12-18 night run (retry): nothing to publish, shelf empty
 
 - Pulled and resolved a rebase conflict by keeping main's Essaouira ombu entries (the reader judge had already handled that sighting). Dropped the earlier attempt's log-only commit; this entry replaces it.
