@@ -4146,6 +4146,25 @@
     "species": null
    }
   },
+  "a037b3e9-0095-40b2-a911-f5bb95983577": {
+   "seen_at": "2026-12-18T05:32:29",
+   "tree": "beechworth/bwt_001",
+   "values": {
+    "age": "300 years approximate",
+    "girth_cm": null,
+    "lat": -36.36014,
+    "lng": 146.689654,
+    "months": [
+     10,
+     1,
+     10,
+     12
+    ],
+    "name": "Apple Box, But But",
+    "note": "7a479d3c10867d30",
+    "species": null
+   }
+  },
   "a039e7c5-9e41-494e-80c0-34a237f0fa79": {
    "seen_at": "2026-12-15T13:45:38",
    "tree": "bradford-on-avon/bfa_001",
