@@ -608,6 +608,36 @@ export function readerPhotoId(p: unknown): string | null {
   return tip ? tip[1] : null;
 }
 
+/** ONE HEART PER PHOTOGRAPH (Hidde, 2026-12-18: "volgens mij moet je gewoon
+ *  een like kunnen geven op een unieke foto"; CONVENTIONS.md "One heart per
+ *  photograph, not per sending"). The
+ *  heart used readerPhotoId, which names the SENDER and is the same for every
+ *  photograph of one sending, so one tap filled the heart on all of them (285
+ *  trees, 842 photographs that day).
+ *
+ *  Takes a tree's photographs together and answers each one's own id:
+ *  - the sighting's bare id for the first picture, which is the key the Feed,
+ *    /visitors and the weekly mail use and where the hearts already given are;
+ *  - "<id>-extra-<n>" for a further one, as the data already says;
+ *  - where the data repeats one id on several pictures, the first in order
+ *    keeps it, the one feed_publish.py makes the Feed's post of, and the
+ *    others get "<id>-f-<hash of the file name>".
+ *  supabase/heart-per-photo.sql reads both endings back to the sending. The
+ *  apps get the answer in the feed (`like`), never the rule. */
+export function photoLikeIds(photos: unknown[]): (string | null)[] {
+  const raws = photos.map((p) => readerPhotoId(p)
+    ? String((p as { sighting_id?: unknown }).sighting_id).toLowerCase().trim() : null);
+  const files = photos.map((p) =>
+    String((p as { url?: unknown } | null)?.url ?? "").split(/[?#]/)[0].split("/").pop() ?? "");
+  return raws.map((raw, i) => {
+    if (!raw) return null;
+    if (raws.indexOf(raw) === i) return raw;
+    let h = 0x811c9dc5;
+    for (const c of files[i]) h = Math.imul(h ^ c.charCodeAt(0), 0x01000193) >>> 0;
+    return `${raw}-f-${h.toString(16).padStart(8, "0")}`;
+  });
+}
+
 export interface Photo {
   url?: string | null;
   license?: string | null;

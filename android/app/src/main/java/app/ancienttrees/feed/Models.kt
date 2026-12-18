@@ -32,11 +32,16 @@ data class Photo(
     /** A reader's photograph by the id the server names it by (a sightings uuid or
      *  "tip-<n>"), so the tree page can ask whose it is (PhotoAuthors). Null otherwise. */
     val by: String? = null,
+    /** The heart on this very picture (feed like, 2026-12-18); [by] is the sending's id and the
+     *  same for all its pictures. Null for a photograph no reader sent. */
+    val like: String? = null,
     /** The photograph's own size in pixels (feed width, height), so a tile on New from
      *  visitors' See all takes its shape before the picture loads. Null when unknown. */
     val width: Int? = null,
     val height: Int? = null,
 ) {
+    /** The id the heart is given on (Models.swift heartId). */
+    val heartId: String? get() = (like ?: by)?.lowercase()
     val card: String get() = thumb ?: url
     val full: String get() = hero ?: url
 
