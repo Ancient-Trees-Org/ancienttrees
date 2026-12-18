@@ -37,6 +37,9 @@ On the website now, on iPhone and Android with their next build.
 ## 2026-12-18 night run (window from 12:51 UTC): species intros, nothing else on the ladder
 - Rung 1: reader backlog is 0; the one READY lead (Horn-Lehe camellia, reader tip 2670) waits for its photograph and belongs to the reader judge. Rung 2: the iOS red is GitHub's macOS runner capacity (jobs never acquired), not code; the two open app bugs stay open on purpose (no repro yet). Own research is paused and enrich says nothing to do.
 - Page gaps: wrote species intros for Crack Willow (Helsinki, Ottawa, Wanaka) and Council Tree (Hong Kong, Sydney, Tha Maka) from their own trees. Preflight 0 problems.
+## 2026-12-18 more press and LinkedIn for the five biggest countries
+
+Hidde: "zorgen dat de lijst met relevante pers en linkedin profielen wordt aangevuld". 76 new press mails on hold (US 19, UK 19, Canada 14, Australia 12, Netherlands 12), none sent, waiting for his yes and for 5 January. 154 LinkedIn profiles, 94 of them people we did not have, Italy by LinkedIn only. Every person and address is in the private store (data/outreach-linkedin-press.json, drafts/batches/press-*-five-2026-12-18.json). Titles that refuse our fetcher were read through their public feeds or left out.
 
 ## 2026-12-18 session: the press machine has work every night until 5 January
 
