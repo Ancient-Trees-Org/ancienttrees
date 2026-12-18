@@ -2,6 +2,13 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 reader judge: Trieste plane gets its first photograph
+
+- **On the page**: a reader's winter photograph of The Second Plane of the Giardino Pubblico (tri_028, Trieste) now leads its page. Before this it had no photograph. The photo's GPS is 4 m from our pin, the bark is plane, and the trunk and limbs fit a 5.25 m plane. Filed as `bare`, December.
+- **Varese**: the second further photograph of the Cedar of Via Rossetti (var_010) went into its gallery. It is a view up the same many-stemmed trunk.
+- **Held**: a "Demo" photo from one of our own test accounts, sent from Amsterdam for the Totteridge Yew (lon_001). It shows a camphor in Japan, so it is not a yew and was not taken at the tree. Nothing went up and no mail was sent.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, tips or feedback. The 12 open leads in _sightings.json are our own account's old photographs, left alone as before. `reader_backlog.py --unjudged` was empty at the start and the end.
+
 ## 2026-12-18 night run, third attempt: nothing to write
 
 No product change. No claims stood. READY is still only the Horn-Lehe camellia (reader tip #2670, no photograph in the database, the reader judge's). enrich: nothing to do. Own research paused, so no verify pass. Red in health: the iOS schedule run (another session has iOS runs in flight on main and its branch, left alone) and 2 open app bugs: Perth tree count (waits on the reader) and photo zoom discoverability (UX row, Hidde's word).
@@ -30,6 +37,9 @@ On the website now, on iPhone and Android with their next build.
 ## 2026-12-18 night run (window from 12:51 UTC): species intros, nothing else on the ladder
 - Rung 1: reader backlog is 0; the one READY lead (Horn-Lehe camellia, reader tip 2670) waits for its photograph and belongs to the reader judge. Rung 2: the iOS red is GitHub's macOS runner capacity (jobs never acquired), not code; the two open app bugs stay open on purpose (no repro yet). Own research is paused and enrich says nothing to do.
 - Page gaps: wrote species intros for Crack Willow (Helsinki, Ottawa, Wanaka) and Council Tree (Hong Kong, Sydney, Tha Maka) from their own trees. Preflight 0 problems.
+## 2026-12-18 more press and LinkedIn for the five biggest countries
+
+Hidde: "zorgen dat de lijst met relevante pers en linkedin profielen wordt aangevuld". 76 new press mails on hold (US 19, UK 19, Canada 14, Australia 12, Netherlands 12), none sent, waiting for his yes and for 5 January. 154 LinkedIn profiles, 94 of them people we did not have, Italy by LinkedIn only. Every person and address is in the private store (data/outreach-linkedin-press.json, drafts/batches/press-*-five-2026-12-18.json). Titles that refuse our fetcher were read through their public feeds or left out.
 
 ## 2026-12-18 session: the press machine has work every night until 5 January
 

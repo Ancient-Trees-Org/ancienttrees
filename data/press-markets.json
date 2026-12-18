@@ -6,7 +6,7 @@
    "name": "United Kingdom",
    "kind": "country",
    "population_m": 69,
-   "last_sourced": "2026-12-15",
+   "last_sourced": "2026-12-18",
    "tree_pages": 381,
    "phones_30d": 980,
    "web_30d": 127,
@@ -16,6 +16,10 @@
     {
      "date": "2026-12-12",
      "batch": "press-gb-2026-12-12"
+    },
+    {
+     "date": "2026-12-18",
+     "batch": "press-gb-five-2026-12-18"
     }
    ]
   },
@@ -42,14 +46,20 @@
    "web_30d": 24,
    "press_mails": 18,
    "press_replies": 0,
-   "last_sourced": "2026-12-16"
+   "last_sourced": "2026-12-18",
+   "history": [
+    {
+     "date": "2026-12-18",
+     "batch": "press-au-five-2026-12-18"
+    }
+   ]
   },
   {
    "id": "CA",
    "name": "Canada",
    "kind": "country",
    "population_m": 41,
-   "last_sourced": "2026-12-17",
+   "last_sourced": "2026-12-18",
    "tree_pages": 67,
    "phones_30d": 189,
    "web_30d": 98,
@@ -59,6 +69,10 @@
     {
      "date": "2026-12-17",
      "batch": "press-ca-2026-12-17"
+    },
+    {
+     "date": "2026-12-18",
+     "batch": "press-ca-five-2026-12-18"
     }
    ]
   },
@@ -84,11 +98,15 @@
    "web_30d": 29,
    "press_mails": 14,
    "press_replies": 0,
-   "last_sourced": "2026-12-16",
+   "last_sourced": "2026-12-18",
    "history": [
     {
      "date": "2026-12-16",
      "batch": "press-nl-2026-12-16"
+    },
+    {
+     "date": "2026-12-18",
+     "batch": "press-nl-five-2026-12-18"
     }
    ]
   },

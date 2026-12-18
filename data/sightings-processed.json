@@ -12168,6 +12168,24 @@
    "outcome": "form_tip",
    "tip": 2729,
    "date": "2026-12-18"
+  },
+  "be26876f-36e4-4fde-a2bb-c1a0c4b28229": {
+   "outcome": "published",
+   "date": "2026-12-18",
+   "tree_id": "tri_028",
+   "city_slug": "trieste",
+   "file": "tri_028-the-second-plane-of-the-giardino-pubblico.jpg",
+   "reason": "Photograph viewed: a big multi-limbed plane in the Giardino Pubblico in winter, the whole tree from its foot up the forked limbs, path, benches and the garden's map board beside it, another big plane with a burr behind on the left. GPS fix 4 m from our pin. The page had no photograph. Species seen: ",
+   "lat": 45.6540382106397,
+   "lon": 13.78431908938,
+   "extras": 0,
+   "pin_checked": "2026-12-18"
+  },
+  "6ab27ea2-3a03-41d8-be3d-15da34029bc0": {
+   "outcome": "held",
+   "date": "2026-12-18",
+   "tree_id": "lon_001",
+   "reason": "not_theirs: sent by one of our own test accounts (named 'Demo', from Amsterdam) for the Totteridge Yew; the picture shows a huge camphor on a mound with a wooden fence and a shrine in Japan, not a yew and not taken at the tree. Nothing goes up."
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
