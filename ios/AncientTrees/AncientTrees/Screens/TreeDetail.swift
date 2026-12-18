@@ -110,8 +110,9 @@ struct TreeDetail: View {
     /// happening rather than looking dead on a slow connection.
     @State private var preparing = false
     /// What the sheet hands on, and whether it is up.
-    @State private var shareItems: [Any] = []
-    @State private var sharing = false
+    /// What goes to the share sheet, and the sheet opens because of it: with a
+    /// separate "open" switch it came up empty and stayed so (2026-12-18).
+    @State private var sharing: ShareSheet.Parcel?
     @State private var shareFailed = false
     /// The place name for a tree of your own that stands too far from any city
     /// we publish for a link to lead anywhere. Asked once, of Apple's own
@@ -651,7 +652,7 @@ struct TreeDetail: View {
                             navigator.snack = .init(text: String(localized: "Photo deleted"), symbol: "trash")
                         })
         }
-        .sheet(isPresented: $sharing) { ShareSheet(items: shareItems) }
+        .sheet(item: $sharing) { ShareSheet(items: $0.items) }
         .sheet(isPresented: $choosingCollect, onDismiss: {
             let run = afterChoice
             afterChoice = nil
@@ -1299,8 +1300,7 @@ struct TreeDetail: View {
                             items.append(ShareCard.render(photo: photo, name: tree.shownName,
                                                           place: ShareCard.place(tree.city, tree.country)))
                         }
-                        shareItems = items
-                        sharing = true
+                        sharing = .init(items: items)
                     } label: {
                         Label("Share your photo", systemImage: "square.and.arrow.up")
                     }
@@ -3726,8 +3726,7 @@ struct TreeDetail: View {
                         items.append(ShareCard.render(
                             photo: sightings.thumbnail(m, maxPixel: 1600), name: tree.name,
                             place: minePlaceLine, species: tree.species))
-                        shareItems = items
-                        sharing = true
+                        sharing = .init(items: items)
                     }
                 } label: {
                     HStack(spacing: 8) {

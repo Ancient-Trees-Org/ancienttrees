@@ -16,6 +16,13 @@ import SwiftUI
 import UIKit
 
 struct ShareSheet: UIViewControllerRepresentable {
+    /// The things to share as one value, for `.sheet(item:)`: the sheet cannot
+    /// open before they are there.
+    struct Parcel: Identifiable {
+        let id = UUID()
+        let items: [Any]
+    }
+
     let items: [Any]
 
     func makeUIViewController(context: Context) -> UIActivityViewController {
