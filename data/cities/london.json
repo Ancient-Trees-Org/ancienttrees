@@ -3255,6 +3255,92 @@
           "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-11 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
       ]
+    },
+    {
+      "id": "lon_060",
+      "name": "The Elder Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "around 230 years, by the board beside it",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Barnes Common, Barnes, London SW13",
+        "latitude": 51.4663301248302,
+        "longitude": -0.245928897225028,
+        "neighbourhood": "Barnes, South West London"
+      },
+      "story": "The Elder Oak grew up alone in open ground, long before the woodland that now surrounds it on Barnes Common, which is why its limbs reach out sideways so low. So says the board Barnes Conservation has put up beside it, which calls it one of the best-loved trees on the common and puts it at around 230 years old.\n\nYears of climbing and footfall damaged its bark, branches and roots, so it now stands inside a fence while the ground recovers, and the path that ran beneath a cracked limb has been closed. The crowns of the trees around it have been lifted to let more light reach it.",
+      "verified_sources": [
+        "Board at the tree by Barnes Conservation (www.barnescommon.org.uk), photographed by a reader on 2026-12-18: 'The Elder Oak', a veteran tree in a protected area, thought to be around 230 years old"
+      ],
+      "access": "Free. On Barnes Common, open at all hours. The tree stands inside a fence and is seen from outside it.",
+      "how_to_recognise": "A low, sprawling oak inside a fence on Barnes Common, its massive limbs reaching out sideways, with a Barnes Conservation board naming it the Elder Oak and a small chalkboard tag at its foot.",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "51bc0fb6-9a1c-47af-97d9-69e434ac1229",
+        "date": "2026-12-18",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "found_by_reader": {
+        "sighting_id": "51bc0fb6-9a1c-47af-97d9-69e434ac1229",
+        "date": "2026-12-18"
+      },
+      "verify_notes": "2026-12-18 reader judge: sent by a reader through the app (51bc0fb6-9a1c-47af-97d9-69e434ac1229). Photograph viewed: the whole low, sprawling oak in winter, bare, its massive limbs reaching sideways over a carpet of fallen leaves inside a fence, a Barnes Conservation board naming it the Elder Oak in the left foreground, daylight, colour. Board beside it by Barnes Conservation (barnescommon.org.uk), headed 'Veteran tree. Protected area. The Elder Oak. Please give this old tree room to breathe': 'The Elder Oak, thought to be around 230 years old, is one of the best-loved trees on Barnes Common and has been part of local life for generations. Many years of climbing and footfall have damaged its bark, branches and roots and compacted the soil. We have fenced the tree so the ground can recover, and closed the path that ran beneath a cracked limb. Its low, spreading branches show it grew up in open ground, long before the trees that now surround it. Those trees shade it today. We need to keep them too, so we have carried out high halo pruning, lifting their crowns to let more light reach the Elder Oak.' A small chalkboard tag at its foot reads 'Elder Oak'. The reader's own figures: name 'The Elder Oak', species 'Pedunculate Oak', age '230'. Species fits the photographs (oak leaves on the ground, oak bark and habit). Not on any register within 100 m (corroborate.py). Pin hand-placed, so approximate.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/lon_060-the-elder-oak-51bc0fb6-x2.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date, kept by the app",
+        "source": "contributor",
+        "contributor_user_id": "p_7981a95e73c9bee6106e2b24",
+        "sighting_id": "51bc0fb6-9a1c-47af-97d9-69e434ac1229-extra-2",
+        "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-18 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+        "lead_since": {
+          "date": "2026-12-18",
+          "why": "the whole tree with no board in front of it; the first frame has the Barnes Conservation board across a third of the view"
+        },
+        "season_seen": "bare"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/lon_060-elder-oak.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date",
+          "season_seen": "bare",
+          "sign_subject": false,
+          "source": "contributor",
+          "contributor_user_id": "p_7981a95e73c9bee6106e2b24",
+          "sighting_id": "51bc0fb6-9a1c-47af-97d9-69e434ac1229",
+          "note": "Photographed by a reader and sent through the app (2026-12-18); viewed and approved on 2026-12-18: the whole low, sprawling oak in winter, bare, its massive limbs reaching sideways over a carpet of fallen leaves inside a fence, a Barnes Conservation board naming it the Elder Oak in the left foreground, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/lon_060-the-elder-oak-51bc0fb6-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_7981a95e73c9bee6106e2b24",
+          "sighting_id": "51bc0fb6-9a1c-47af-97d9-69e434ac1229-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-18 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "sign_subject": true
+        }
+      ]
     }
   ]
 }

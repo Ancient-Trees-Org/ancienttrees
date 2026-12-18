@@ -292,6 +292,34 @@
    "agreed": null
   },
   {
+   "id": "lead:51bc0fb6-9a1c-47af-97d9-69e434ac1229",
+   "seen": "2026-12-18",
+   "kind": "a tree we do not map",
+   "tree": "The Elder Oak",
+   "city": null,
+   "species": "Pedunculate Oak",
+   "photo": "p_7981a95e73c9bee6106e2b24/51BC0FB6-9A1C-47AF-97D9-69E434AC1229.jpg",
+   "reader_note": "It is a veteran tree with low spreading limbs and a lot of personality. Over 200 years old. It's recently been given more protection through fences and pruning of surrounding tree canopies, to give it more light.",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a bare, sprawling veteran oak on Barnes Common with Barnes Conservation's board naming it the Elder Oak, about 230 years old. Live as london/lon_060, its board read into the story; the clearest whole-tree frame leads (blind check agreed), the board photo sits behind it in the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:3a1ebb25-d7fe-47f3-a20c-3ae4d8192d74",
    "seen": "2026-12-17",
    "kind": "a tree we do not map",

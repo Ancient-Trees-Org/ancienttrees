@@ -2,6 +2,12 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 reader judge: the Elder Oak on Barnes Common is live
+
+- New in the product: **The Elder Oak** (london/lon_060), a bare, sprawling veteran Pedunculate Oak on Barnes Common that a reader sent from the app with three photographs. The Barnes Conservation board beside it was read and used: about 230 years old, grew up in open ground, now fenced, nearby crowns lifted to give it light. The pin was placed by hand, so it is approximate.
+- Photographs: the whole-tree frame leads. I and the blind trunk check both said it is the same trunk; the swap was made with `lead_photo.py --swap`. The first frame with the board in front, and the close-up of the board (`sign_subject`), sit in the gallery. Season filed as bare and titles added in seven languages.
+- No reports, note checks, reader edits, feedback or copyright notices were open. `reader_backlog.py --unjudged` read 0 at the start and the end. qa, preflight and i18ncheck are clean.
+
 ## 2026-12-18 night run (fourth attempt): nothing shipped
 
 - No claims standing, reader backlog 0. The only READY lead is still the Horn-Lehe camellia (reader tip 2670), whose photograph is not in the database, so the reader judge owns it. Own research is paused, so nothing was dispatched. No product change.

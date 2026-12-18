@@ -1484,6 +1484,31 @@
    },
    "tree": "palma-de-mallorca/plm_001"
   },
+  "51bc0fb6-9a1c-47af-97d9-69e434ac1229": {
+   "extras": {
+    "1": {
+     "date": "2026-12-18",
+     "file": "lon_060-the-elder-oak-51bc0fb6-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-18",
+     "file": "lon_060-the-elder-oak-51bc0fb6-x2.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "cannot_tell_why": "sign"
+    },
+    "2": {
+     "feature": "the freshly torn orange wood on the big limb rising to the right of the main fork",
+     "in_new": "upper right, the limb splintered pale orange where it leaves the trunk",
+     "in_old": "right of centre, the pale orange splintered wood where the right-hand limb leaves the fork"
+    }
+   },
+   "tree": "london/lon_060"
+  },
   "51d98942-7dba-4d70-9ddd-17263958dd5d": {
    "extras": {
     "1": {
