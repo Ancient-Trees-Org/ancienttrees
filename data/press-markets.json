@@ -641,7 +641,14 @@
    "phones_30d": 10,
    "web_30d": 0,
    "press_mails": 0,
-   "press_replies": 0
+   "press_replies": 0,
+   "last_sourced": "2026-12-18",
+   "history": [
+    {
+     "date": "2026-12-18",
+     "batch": "press-us-va-2026-12-19"
+    }
+   ]
   },
   {
    "id": "US-WA",
