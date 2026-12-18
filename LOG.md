@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 reader judge: one note check closed, nothing else waiting
+
+- Nothing changed on the site. The one open note check, on the Elder Oak (london/lon_060) from the reader who added it, was flagged for facts given; the age from the board, the fence and the lifted crowns are already in the story, so it closed `holds`.
+- No copyright notices, sightings, reports, reader edits, tips or feedback were waiting. The 12 open leads in _sightings.json are our own account's old photographs, left alone as before. `reader_backlog.py --unjudged` read 0 at the start and the end. qa, preflight and i18ncheck are clean.
+
 ## 2026-12-18 reader judge: the Elder Oak on Barnes Common is live
 
 - New in the product: **The Elder Oak** (london/lon_060), a bare, sprawling veteran Pedunculate Oak on Barnes Common that a reader sent from the app with three photographs. The Barnes Conservation board beside it was read and used: about 230 years old, grew up in open ground, now fenced, nearby crowns lifted to give it light. The pin was placed by hand, so it is approximate.
