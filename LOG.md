@@ -2,6 +2,12 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 reader judge: two mail replies acted on
+
+- **Elephant-Trunk Fig of Tilarán (tlr_001) has its photograph back**: its reader answered this afternoon's question by mail ("Yes, I took it"), so the banded photo is the lead again (bars rule allowed for 00fd8d2f, file and manifest row restored). Its two other banded photos stay off; the question only named the lead.
+- **The Elder Oak, Barnes (lon_060)**: the reader's estimate of the trunk, about 1.4 to 1.5 m across (the fence stopped them measuring), is in the story as a visitor's estimate; girth_cm stays empty because it is not a measurement.
+- Nothing else was waiting: no copyright notices, queued photos, new reader trees, reports, note checks or edits. `reader_backlog.py --unjudged` was empty at the start and the end. The 12 old `lead` rows in _sightings.json are our own account's and September leads, untouched as before.
+
 ## 2026-12-18 night run (second retry): shelf still empty, checked again
 
 - No claims standing; `leads.py --ready` still holds only the Horn-Lehe camellia (a reader tip whose photograph never reached the database; the reader judge's). `passcheck.py --pending`: every verified file is stale, a duplicate of a live tree, or has an id clash. The one real item, wxf_001, is held because its pin is in Bunclody, not Wexford town (one tree, below the six-candidate minimum, and own research is paused).

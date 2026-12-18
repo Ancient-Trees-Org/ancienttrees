@@ -835,6 +835,16 @@
    "status": "handled",
    "what": "Friendly reply to a second Rome ambassador invitation: not in Rome now, may send trees later; no yes or no, nothing to change. The duplicate invitation is fixed in ambassador.py"
   },
+  "2747": {
+   "date": "2026-12-18",
+   "status": "handled",
+   "what": "reader confirmed taking the banded photo of tlr_001; back on the page as its lead, bars rule allowed"
+  },
+  "2748": {
+   "date": "2026-12-18",
+   "status": "handled",
+   "what": "trunk diameter estimate added to lon_060's story as a visitor's estimate"
+  },
   "405": {
    "date": "2026-11-17",
    "status": "handled",
