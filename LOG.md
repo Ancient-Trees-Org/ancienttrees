@@ -2,6 +2,21 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 night run, third attempt: nothing to write
+
+No product change. No claims stood. READY is still only the Horn-Lehe camellia (reader tip #2670, no photograph in the database, the reader judge's). enrich: nothing to do. Own research paused, so no verify pass. Red in health: the iOS schedule run (another session has iOS runs in flight on main and its branch, left alone) and 2 open app bugs: Perth tree count (waits on the reader) and photo zoom discoverability (UX row, Hidde's word).
+
+## 2026-12-18 night run, restart after early stop: nothing to write
+
+No product change. No claims stood. `leads.py --ready` still lists only the Horn-Lehe camellia (reader tip #2670), whose photograph is not in the database, so it stays with the reader judge. `prepare.py --status`: own research paused, no enrichment to do. health.py is red on the iOS schedule and 2 open app bugs (dead-tap on Android, zoom discoverability): both need a simulator or device, which this runner lacks. Open housekeeping: the stale and id-colliding files in data/research/.
+
+## 2026-12-18 night run, late attempt: nothing to write
+
+Nothing shipped, and nothing on the shelf could be.
+- No claims stood. `leads.py --ready` lists one lead: the Botanika camellia in Horn-Lehe (reader tip #2670). Its photograph never reached the database, so it cannot be judged blind and stays with the reader judge.
+- Every unpublished file under data/research/ is either already live (stale) or sits within 50 m of a live tree or on a live tree's id (Bristol, Cardiff, Coimbra, Croatia, Alpujarras and others). Merging them would overwrite or duplicate live trees. Own research is paused, so no new verify pass was started.
+- For the next run: folding those duplicate and id-collision research files into leads marked duplicate is the one open housekeeping job.
+
 ## 2026-12-18 session: a photograph you share travels as a card
 
 On the website now, on iPhone and Android with their next build.
@@ -11,6 +26,10 @@ On the website now, on iPhone and Android with their next build.
 - The numbers live once in data/share-card.json; qa `check_the_share_card_is_one_look()` compares the three platforms with it. New tests: scripts/test_share_card_web.py (daily, signedin-walk.yml), ShareCardTests and ShareOwnPhotoWalk on iPhone, ShareCardTest and ShareOwnPhotoWalk on Android; pagecheck draws a card before every deploy.
 - **Found by the new test and fixed: the iPhone's share sheet could open empty and stay so.** The sheet opened on its own switch, before the card was handed over. "Share this tree" on a tree of your own used the same code, so the App Store build can have it too; both are fixed in the next build.
 - Not tested: whether WhatsApp and Instagram keep the words and the link beside the picture. That needs a real phone.
+
+## 2026-12-18 night run (window from 12:51 UTC): species intros, nothing else on the ladder
+- Rung 1: reader backlog is 0; the one READY lead (Horn-Lehe camellia, reader tip 2670) waits for its photograph and belongs to the reader judge. Rung 2: the iOS red is GitHub's macOS runner capacity (jobs never acquired), not code; the two open app bugs stay open on purpose (no repro yet). Own research is paused and enrich says nothing to do.
+- Page gaps: wrote species intros for Crack Willow (Helsinki, Ottawa, Wanaka) and Council Tree (Hong Kong, Sydney, Tha Maka) from their own trees. Preflight 0 problems.
 
 ## 2026-12-18 session: the press machine has work every night until 5 January
 
