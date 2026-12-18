@@ -2,6 +2,13 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 session: the new Suggest an edit is live on the website
+
+- **New on the website** (Hidde, 2026-12-17: "is it really clear you can edit it?", "the screen to click on edit is a bit weird", "Yes, build both"; 2026-12-18: "put this live"): the three dots on a tree page open a short menu, Suggest an edit and Something's wrong, instead of eight pills. The reasons for a report open in the same sheet as every other question. Both stand as rows under Getting there too. In the form every field is a box, and the description's box is as tall as its text.
+- What it was waiting on: nothing technical. It was finished and tested on 2026-12-17, and the session that built it was waiting for his yes.
+- No database change. What a reader sends arrives as before, as a "suggested edit" the reader judge reads.
+- Open: the iPhone and Android apps have the menu but not the row under Getting there; next build.
+
 ## 2026-12-18 day run (third attempt): nothing to ship
 
 No claims stood. The one READY lead is still the reader's Horn-Lehe camellia. `passcheck.py --pending` holds only stale or id-colliding files. Own research is paused. health.py's one red is the open Android dead-tap bug row (build 16 and the reader). Nothing to dispatch and nothing changed.
