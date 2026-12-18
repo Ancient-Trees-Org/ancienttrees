@@ -645,6 +645,9 @@
     "bedomin": [
       "Bãdomino"
     ],
+    "beechworth": [
+      "Bichvort"
+    ],
     "beijing": [
       "Peking",
       "Pékin",
@@ -6402,6 +6405,9 @@
       "Districtul Takua Pa",
       "Takua Pa Kūn"
     ],
+    "talbot": [
+      "タルボ"
+    ],
     "tallahassee": [
       "タラハシー",
       "Talahasis",
@@ -7115,6 +7121,12 @@
     "wojslawice": [
       "Wojsławice"
     ],
+    "woking": [
+      "ウォキング",
+      "Vokingas",
+      "Vokinga",
+      "Borough of Woking"
+    ],
     "wolverhampton": [
       "ウルヴァーハンプトン",
       "Vulverhamptonas",
@@ -7457,6 +7469,7 @@
     "bath": "Bath, Somerset",
     "baton-rouge": "Baton Rouge, Louisiana",
     "bedomin": "Będomin",
+    "beechworth": "Beechworth",
     "beijing": "Beijing",
     "belfast": "Belfast",
     "belgrade": "Belgrade",
@@ -7886,6 +7899,7 @@
     "kawazu": "Kawazu, Shizuoka",
     "kefalonia": "Cephalonia",
     "kemble": "Kemble, Gloucestershire",
+    "kennett-square": "Kennett Square, Pennsylvania",
     "keren": "Keren, Eritrea",
     "kerikeri": "Kerikeri",
     "key-west": "Key West",
@@ -8396,6 +8410,7 @@
     "takeo": "Takeo, Saga",
     "taketa": "Taketa, Ōita",
     "takua-pa": "Takua Pa district",
+    "talbot": "Talbot",
     "tallahassee": "Tallahassee, Florida",
     "tallinn": "Tallinn",
     "tamboril": "Tamboril, Dominican Republic",
@@ -8523,6 +8538,7 @@
     "windsor": "Windsor",
     "winterswijk": "Winterswijk",
     "wojslawice": "Wojsławice",
+    "woking": "Woking",
     "wolfheze": "Wolfheze",
     "wolverhampton": "Wolverhampton",
     "woodside": "Woodside, California",
@@ -8661,6 +8677,7 @@
     "karamea": "Karamea",
     "katikati": "Katikati",
     "kemble": "Kemble, Gloucestershire",
+    "kennett-square": "Kennett Square, Pennsylvania",
     "kilmacurragh": "National Botanic Gardens, Kilmacurragh",
     "kingston-st-mary": "Kingston St Mary",
     "kisantu": "Kisantu",

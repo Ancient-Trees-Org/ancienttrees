@@ -3,7 +3,7 @@
   "country": "Japan",
   "status": "published",
   "intro": "Japan's first capital kept its trees the way it kept its temples, as part of the religion. Nara Park is not a park in the European sense but the shared grounds of Kasuga Taisha and Todai-ji, where deer have grazed for centuries and cutting a tree needed a reason. The result is a city whose oldest living things stand in the open with rope tied around them: a camphor that has watched a thousand years of festivals, a cedar drawn as a sapling in 1309, and a hollow trunk with a bamboo growing out of the top.",
-  "meta_description": "Nara's oldest tree is a camphor of a thousand years, twelve metres round at the base. That, a cedar drawn as a sapling in 1309, and thirteen more.",
+  "meta_description": "Nara's oldest tree is a camphor of a thousand years, twelve metres round at the base. That, a cedar drawn as a sapling in 1309, and fourteen more.",
   "question_meta": "Nara's oldest tree is the thousand-year camphor of Naratsuhiko Shrine, twelve metres round at the base and a protected natural monument since 1951.",
   "question_answer": "The oldest tree in Nara is the giant camphor behind the main hall of Naratsuhiko Shrine on the old Narazaka pass road, recorded as over a thousand years old and protected as a Nara Prefecture Natural Monument since 1951. It measures 12.8 metres around at ground level and roughly thirty metres tall, forking into two great limbs about seven metres up. It is free to visit.",
   "question_context": "The age is traditional rather than measured, as it is for almost every great camphor in Japan, but the size supports it and the shrine's own founding legend puts it at twelve centuries. What makes this tree worth the fifteen minute bus ride is what happens beneath it. On the evening of the eighth of October each year the shrine performs the Okina-mai, a masked dance recognised as an Important Intangible Folk Cultural Property and one of the oldest surviving ancestors of Noh theatre, and it is danced in the camphor's shade. The tree stands on Narazaka, the pass that carried travellers into the capital from the north, so anyone arriving in Nara from Kyoto in the eighth century walked past it. The only serious rival for the title is the great cedar at Kasuga Taisha, which sources date at somewhere between eight hundred and a thousand years and which has the better documentary evidence.",
@@ -588,6 +588,42 @@
       "curation_status": "flagged",
       "location_precision": "approximate",
       "notes": "Register: Environment Ministry giant-tree database (巨樹・巨木林データベース, PDL 1.0), report 47074, facility 春日大社, girth 430cm, height 25m, age band 300+ years, surveyed 2000-06-21 (so likely over 320 years by now), health shows some dieback (alive_hint true), no official designation. Second source: Kasuga Taisha's own official site (kasugataisha.or.jp/guidance/morisanpo2/, fetched via a Wayback Machine snapshot since the live page hangs on direct fetch) names and photographs 祓戸神社の大イチョウ (Great Ginkgo of Haraedo Shrine) as a specific stop on its own course between the Second Torii and Nanmon Gate, the only ginkgo named on either of its two forest-walk pages, which is what makes it safe to treat as the same tree as the register row rather than a different giant ginkgo elsewhere on the grounds. No independent girth figure was found to cross-check the register's 430cm. No coordinate in either source; the pin is the Kasuga Taisha facility point, not the trunk."
+    },
+    {
+      "id": "nra_020",
+      "name": "The Propped Tree of Nigatsu-do",
+      "species": "Unknown species (broadleaf, to be confirmed)",
+      "location": {
+        "address": "Todai-ji, Nigatsu-do precinct, 406-1 Zoshicho, Nara",
+        "latitude": 34.6887760643315,
+        "longitude": 135.843870671897,
+        "neighbourhood": "Todai-ji, Nara Park"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "own GPS fix at the tree, 2026-09-07",
+      "verified_sources": [
+        "On-site visit 2026-09-07: the tree photographed on the open ground in front of Nigatsu-do, Todai-ji",
+        "https://www.todaiji.or.jp/annual-event/shunie/ (the Shuni-e, held since 752, 1,275 times by 2026)",
+        "https://www.todaiji.or.jp/en/information/nigatsudo/ (Nigatsu-do, rebuilt in 1669)"
+      ],
+      "verify_notes": "Species not settled from the photograph (evergreen broadleaf, small leathery leaves). Not nra_010 (the young Roben-sugi, 53 m) nor nra_015 (the kaya, 66 m). Published on Hidde's word, 2026-12-17.",
+      "access": "Free; the open ground in front of Nigatsu-do has no gate or ticket",
+      "curation_status": "flagged",
+      "story": "Two red steel posts hold this old trunk upright at the foot of Nigatsu-do, one of the great halls of Todai-ji. The wood is stripped and twisted, and the crown above it is still green.\n\nNo record we found names the tree and we have not settled its species. By its leaves it is an evergreen broadleaf. If you know what it is, tell us.\n\nThe hall behind it is known for the Shuni-e, a rite of repentance held every year since 752 without a break. In 2026 it was held for the 1,275th time.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/nra_020-nigatsu-do-propped-tree.jpg",
+        "license": "Own photograph",
+        "attribution": "Ancient Trees",
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 9,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "green",
+        "source": "mine",
+        "sighting_id": "b425b49f-7fdc-4777-8d29-e5435f2eeacb"
+      },
+      "how_to_recognise": "A bare, twisted grey trunk held between red steel posts, beside the wooden notice board in front of Nigatsu-do."
     }
   ]
 }

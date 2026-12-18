@@ -1,0 +1,116 @@
+name: Weekly tree mail
+
+# Fridays from 17:00 in Amsterdam (Hidde, 2026-12-17). GitHub drops scheduled
+# runs under load, so it knocks all evening, and knock.yml (on Supabase's
+# clock) starts it too; weekly_mail.py --due says no once the week's mail went.
+# START in that script is Hidde's switch: while it is None nothing here runs
+# past the first step.
+
+on:
+  schedule:
+    - cron: "5,25,45 15-20 * * 5"
+  workflow_dispatch:
+    inputs:
+      try:
+        description: "yes: gather and pick only, whatever the day; sends nothing"
+        default: "no"
+
+permissions:
+  contents: write
+  id-token: write
+
+jobs:
+  due:
+    runs-on: ubuntu-latest
+    outputs:
+      go: ${{ steps.due.outputs.go }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - id: due
+        run: |
+          python3 scripts/test_weekly_mail.py
+          if [ "${{ inputs.try }}" = "yes" ]; then echo "go=try" >> "$GITHUB_OUTPUT";
+          elif python3 scripts/weekly_mail.py --due; then echo "go=yes" >> "$GITHUB_OUTPUT"; else echo "go=no" >> "$GITHUB_OUTPUT"; fi
+
+  # The eye that picks the six, outside the mail queue so no other mail waits
+  # for it. When it fails the mail goes with the most hearted ones.
+  pick:
+    needs: due
+    if: needs.due.outputs.go != 'no'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Contact sheets
+        env:
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+        run: |
+          pip install --quiet pillow
+          python3 scripts/weekly_mail.py --gather
+      - name: Pick
+        continue-on-error: true
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          prompt: "Follow BRIEF_WEEKLY_MAIL.md."
+          claude_args: |
+            --max-turns 30
+            --model claude-opus-5-5
+            --allowedTools "Read,Write,Bash(ls:*),Bash(python3 scripts/weekly_mail.py --check-pick)"
+      - name: Drop a pick that cannot be used
+        run: python3 scripts/weekly_mail.py --check-pick || rm -f out/weekly/pick.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pick
+          path: out/weekly/pick.json
+          if-no-files-found: ignore
+          retention-days: 7
+
+  send:
+    needs: [due, pick]
+    if: always() && needs.due.outputs.go == 'yes'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    concurrency:
+      group: reader-live-mail
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: pick
+          path: out/weekly
+      - name: Send
+        env:
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+          OUTREACH_SMTP_HOST: ${{ secrets.OUTREACH_SMTP_HOST }}
+          OUTREACH_SMTP_PORT: ${{ secrets.OUTREACH_SMTP_PORT }}
+          OUTREACH_SMTP_USER: ${{ secrets.OUTREACH_SMTP_USER }}
+          OUTREACH_SMTP_PASS: ${{ secrets.OUTREACH_SMTP_PASS }}
+          RESEND_SMTP_HOST: ${{ secrets.RESEND_SMTP_HOST }}
+          RESEND_SMTP_PASS: ${{ secrets.RESEND_SMTP_PASS }}
+          RESEND_READ_KEY: ${{ secrets.RESEND_READ_KEY }}
+          OUTREACH_FROM: ${{ secrets.OUTREACH_FROM }}
+        run: |
+          # No pull, no send: without the ledger everybody would get it twice.
+          python3 scripts/private_store.py pull
+          pip install --quiet pillow
+          code=0
+          python3 scripts/weekly_mail.py --send || code=$?
+          python3 scripts/private_store.py push
+          if [ -n "$(git status --porcelain -- data/weekly-mail)" ]; then
+            git config user.name "claude[bot]"
+            git config user.email "41898282+claude[bot]@users.noreply.github.com"
+            git add data/weekly-mail
+            git commit -q -m "Weekly tree mail sent"
+            git pull -q --rebase --autostash origin main
+            git push -q
+          fi
+          exit $code

@@ -48,8 +48,11 @@ const PIN_TICKET = icon("ticket", "fill", "pin-ticket-ic");
 // module-level `const S = PIN_SPEC` broke every deploy on 2026-11-20 ("Cannot
 // read properties of undefined (reading 'size')" while generating routes).
 function pinCss(S: typeof PIN_SPEC): string {
-  const CHOSEN = Math.round(S.size * S.chosenScale);
-  const CHOSEN_GLYPH = Math.round(S.glyph * S.chosenScale);
+  // EVEN, ALWAYS: MapLibre centres a marker by half its own size, so an odd
+  // size (51) stood on half a pixel and the chosen pin was blurred on an
+  // ordinary screen (Hidde, 2026-12-17: "ook hier lijkt de pin pixelig").
+  const CHOSEN = 2 * Math.round(S.size * S.chosenScale / 2);
+  const CHOSEN_GLYPH = 2 * Math.round(S.glyph * S.chosenScale / 2);
   // NO position HERE, EVER: a pin is a MapLibre marker, which MapLibre places
   // with position:absolute and a transform. This sheet is written into the
   // page after MapLibre's, so a position here won: on 2026-11-20 it said
@@ -143,10 +146,11 @@ function atTreePins(map, o) {
     return Boolean(window.atHasVisited && window.atHasVisited(p.id));
   }
   function keptOf(p) { return Boolean(window.atHasSaved && window.atHasSaved(p.id)); }
+  var quiet = false;       // a small map: one ordinary pin, the rest dots
   var dimmed = null;       // ids to dim (a chosen walk's others), or null
   function paint(rec) {
     var p = rec.f.properties, id = idOf(rec.f);
-    rec.el.classList.toggle('active', id === sel || id === hov);
+    rec.el.classList.toggle('active', !quiet && (id === sel || id === hov));
     rec.el.classList.toggle('pin-off', Boolean(dimmed && dimmed[id]));
     rec.el.classList.toggle('kept', keptOf(p));
     rec.el.classList.toggle('seen', seenOf(p));
@@ -243,7 +247,7 @@ function atTreePins(map, o) {
         if (want[id] || !candidate(f)) { continue; }
         var q = map.project(f.geometry.coordinates);
         if (q.x < -20 || q.y < -20 || q.x > W + 20 || q.y > H + 20) { continue; }
-        if (n < 600 && fits(q)) { put(f, q); } else { left.push([f, q]); }
+        if (!quiet && n < 600 && fits(q)) { put(f, q); } else { left.push([f, q]); }
       }
     });
     // THE DOTS, AIRBNB'S MINI-PINS: a tree whose pin did not fit is a dot only
@@ -335,6 +339,10 @@ function atTreePins(map, o) {
     },
     // The chosen tree: the pin grows and turns moss. null lets it go.
     select: function(id) { sel = id === null || id === undefined ? null : String(id); place(); },
+    // A SMALL MAP (the tree page's corner, Hidde, 2026-12-17: "gewoon de
+    // normale size pin ... met logo erin maar dat de rest dan de kleine variant
+    // is"): the chosen tree is an ordinary pin and every other tree a dot.
+    quiet: function(on) { quiet = Boolean(on); place(); },
     // The tree the list is pointing at, Airbnb's hover. null lets it go.
     hover: function(id) {
       var next = id === null || id === undefined ? null : String(id);

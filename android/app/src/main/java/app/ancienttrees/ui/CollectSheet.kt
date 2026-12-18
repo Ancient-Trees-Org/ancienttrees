@@ -513,7 +513,7 @@ fun CollectSheet(
                 shot = runCatching { context.resources.openRawResource(R.drawable.hero_1).use { it.readBytes() } }.getOrNull() ?: stand
                 stage = Stage.Identify
             }
-            launch.place -> { placing = origin; placedBlind = !located; placeMoved = false; stage = Stage.Place }
+            launch.place -> { fromLibrary = true; placing = origin; placedBlind = !located; placeMoved = false; stage = Stage.Place }
             start.shotIn != null -> resolve(start.shotIn)
             start.pickedIn != null -> Collector.downsized(start.pickedIn.raw)?.let { picked(it, start.pickedIn, start.pickedMore, start.pickedMoreMonths) }
         }
@@ -598,13 +598,16 @@ fun CollectSheet(
                     onStart = { openCamera() },
                     onLibrary = { openLibrary() },
                 )
-                Stage.Place -> PlaceStep(
+                // A late fix for a library photo reopens the map on the region around you
+                // (its start and width follow from `placing`), never on your street.
+                Stage.Place -> androidx.compose.runtime.key(if (fromLibrary) follow else 0) { PlaceStep(
                     start = (placing ?: origin).let { p ->
                         val o = PinStart.opening(p.lat, p.lng, located || start.droppedAt != null,
-                            PinStart.codes(), catalogue)
+                            PinStart.codes(), catalogue,
+                            elsewhere = fromLibrary && start.droppedAt == null)
                         Here(o.lat, o.lng)
                     },
-                    follow = follow,
+                    follow = if (fromLibrary) 0 else follow,
                     trees = trees,
                     onMove = { placing = it },
                     onUserMove = { placeMoved = true },
@@ -618,7 +621,8 @@ fun CollectSheet(
                     // in Amsterdam a reader in Italy cannot pan away from.
                     spanMetres = (placing ?: origin).let { p ->
                         PinStart.opening(p.lat, p.lng, located || start.droppedAt != null,
-                            PinStart.codes(), catalogue).metres
+                            PinStart.codes(), catalogue,
+                            elsewhere = fromLibrary && start.droppedAt == null).metres
                     },
                     onConfirm = {
                         val c = placing
@@ -626,7 +630,7 @@ fun CollectSheet(
                         if (c != null && image != null) settle(image, c, Fix.PLACED)
                     },
                     onClose = { closeTapped() },
-                )
+                ) }
                 Stage.Identify -> IdentifyStep(
                     here = here,
                     located = at != null || located,
@@ -839,6 +843,11 @@ private fun PlaceStep(
 ) {
     val brand = Brand.colors
     var recentre by remember { mutableIntStateOf(0) }
+    // ZOOMED OUT, THE BUTTON ZOOMS IN (OpenStreetMap's editor, "Zoom in to edit";
+    // CONVENTIONS.md): a pin set on a whole region is kilometres off.
+    var wide by remember { mutableStateOf(PinStart.tooWide(spanMetres)) }
+    var zoomIn by remember { mutableIntStateOf(0) }
+    var typing by remember { mutableStateOf(false) }
     Column(Modifier.fillMaxSize()) {
         CloseRow(onClose)
         Column(Modifier.padding(horizontal = 20.dp).padding(bottom = 12.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
@@ -854,12 +863,15 @@ private fun PlaceStep(
                 onUserMove = onUserMove,
                 modifier = Modifier.fillMaxSize(),
                 recentre = recentre + follow,
+                onWide = { wide = it },
+                zoomIn = zoomIn,
+                onTyping = { typing = it },
             )
             // THE LOCATE ARROW, as every TreeMap on the iPhone carries it
             // (TreeMap.showsRecentre): trailing 12, and above the confirm button
             // with the iPhone's 18 points of air (its 120 from the bottom edge
             // less the 102 the button and the home indicator take there).
-            RecentreButton(
+            if (!typing) RecentreButton(
                 onClick = { if (onLocate()) recentre++ },
                 modifier = Modifier
                     .align(Alignment.BottomEnd)
@@ -867,7 +879,7 @@ private fun PlaceStep(
                     .padding(end = 12.dp, bottom = 86.dp)
                     .testTag("map-recentre"),
             )
-            Box(
+            if (!typing) Box(
                 contentAlignment = Alignment.Center,
                 modifier = Modifier
                     .align(Alignment.BottomCenter)
@@ -877,12 +889,12 @@ private fun PlaceStep(
                     .fillMaxWidth()
                     .height(48.dp)
                     .clip(RoundedCornerShape(50))
-                    .clickable(role = Role.Button, onClick = onConfirm)
+                    .clickable(role = Role.Button) { if (wide) zoomIn++ else onConfirm() }
                     // The ripple stays inside the shape (Airbnb's line, 2026-11-10).
                     .background(brand.moss, RoundedCornerShape(50))
                     .testTag("collect-place-confirm"),
             ) {
-                Text(stringResource(R.string.cf_tree_is_here), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 16.sp, color = brand.onMoss)
+                Text(stringResource(if (wide) R.string.cf_zoom_to_tree else R.string.cf_tree_is_here), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 16.sp, color = brand.onMoss)
             }
         }
     }

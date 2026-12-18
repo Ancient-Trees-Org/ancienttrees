@@ -7,9 +7,9 @@
    "kind": "country",
    "population_m": 69,
    "last_sourced": "2026-12-15",
-   "tree_pages": 373,
-   "phones_30d": 1493,
-   "web_30d": 119,
+   "tree_pages": 377,
+   "phones_30d": 1117,
+   "web_30d": 122,
    "press_mails": 45,
    "press_replies": 0,
    "history": [
@@ -26,8 +26,8 @@
    "population_m": 59,
    "last_sourced": "2026-12-01",
    "skip": "Hidde, 2026-12-11: Italy has given its maximum; regional press not wanted, LinkedIn to big titles only",
-   "tree_pages": 464,
-   "phones_30d": 1574,
+   "tree_pages": 466,
+   "phones_30d": 1564,
    "web_30d": 166,
    "press_mails": 20,
    "press_replies": 0
@@ -38,7 +38,7 @@
    "kind": "country",
    "population_m": 27,
    "tree_pages": 133,
-   "phones_30d": 665,
+   "phones_30d": 429,
    "web_30d": 23,
    "press_mails": 18,
    "press_replies": 0,
@@ -49,12 +49,18 @@
    "name": "Canada",
    "kind": "country",
    "population_m": 41,
-   "last_sourced": "2026-12-03",
+   "last_sourced": "2026-12-17",
    "tree_pages": 67,
-   "phones_30d": 222,
+   "phones_30d": 198,
    "web_30d": 98,
    "press_mails": 10,
-   "press_replies": 0
+   "press_replies": 0,
+   "history": [
+    {
+     "date": "2026-12-17",
+     "batch": "press-ca-2026-12-17"
+    }
+   ]
   },
   {
    "id": "DE",
@@ -62,9 +68,9 @@
    "kind": "country",
    "population_m": 84,
    "last_sourced": "2026-12-09",
-   "tree_pages": 396,
-   "phones_30d": 211,
-   "web_30d": 22,
+   "tree_pages": 395,
+   "phones_30d": 170,
+   "web_30d": 23,
    "press_mails": 40,
    "press_replies": 0
   },
@@ -73,9 +79,9 @@
    "name": "Netherlands",
    "kind": "country",
    "population_m": 18,
-   "tree_pages": 571,
-   "phones_30d": 253,
-   "web_30d": 28,
+   "tree_pages": 570,
+   "phones_30d": 215,
+   "web_30d": 29,
    "press_mails": 14,
    "press_replies": 0,
    "last_sourced": "2026-12-16",
@@ -91,8 +97,8 @@
    "name": "France",
    "kind": "country",
    "population_m": 68,
-   "tree_pages": 183,
-   "phones_30d": 146,
+   "tree_pages": 184,
+   "phones_30d": 109,
    "web_30d": 11,
    "press_mails": 1,
    "press_replies": 0,
@@ -109,12 +115,18 @@
    "name": "Spain",
    "kind": "country",
    "population_m": 48,
-   "tree_pages": 331,
-   "phones_30d": 128,
-   "web_30d": 21,
+   "tree_pages": 329,
+   "phones_30d": 102,
+   "web_30d": 22,
    "press_mails": 6,
    "press_replies": 0,
-   "last_sourced": "2026-12-03"
+   "last_sourced": "2026-12-17",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "batch": "press-es-2026-12-17"
+    }
+   ]
   },
   {
    "id": "BE",
@@ -122,7 +134,7 @@
    "kind": "country",
    "population_m": 11.8,
    "tree_pages": 87,
-   "phones_30d": 121,
+   "phones_30d": 95,
    "web_30d": 7,
    "press_mails": 0,
    "press_replies": 0,
@@ -141,7 +153,7 @@
    "population_m": 9,
    "last_sourced": "2026-12-11",
    "tree_pages": 58,
-   "phones_30d": 86,
+   "phones_30d": 72,
    "web_30d": 2,
    "press_mails": 22,
    "press_replies": 0
@@ -152,7 +164,7 @@
    "kind": "country",
    "population_m": 6,
    "tree_pages": 78,
-   "phones_30d": 97,
+   "phones_30d": 80,
    "web_30d": 17,
    "press_mails": 0,
    "press_replies": 0,
@@ -170,7 +182,7 @@
    "kind": "country",
    "population_m": 5.3,
    "tree_pages": 110,
-   "phones_30d": 63,
+   "phones_30d": 51,
    "web_30d": 9,
    "press_mails": 19,
    "press_replies": 0,
@@ -189,7 +201,7 @@
    "population_m": 10.6,
    "last_sourced": "2026-12-11",
    "tree_pages": 29,
-   "phones_30d": 60,
+   "phones_30d": 42,
    "web_30d": 14,
    "press_mails": 27,
    "press_replies": 1
@@ -200,7 +212,7 @@
    "kind": "country",
    "population_m": 5.2,
    "tree_pages": 54,
-   "phones_30d": 63,
+   "phones_30d": 42,
    "web_30d": 8,
    "press_mails": 11,
    "press_replies": 0,
@@ -218,7 +230,7 @@
    "kind": "country",
    "population_m": 10.4,
    "tree_pages": 152,
-   "phones_30d": 61,
+   "phones_30d": 45,
    "web_30d": 7,
    "press_mails": 5,
    "press_replies": 0,
@@ -236,8 +248,8 @@
    "kind": "country",
    "population_m": 5.6,
    "last_sourced": "2026-12-11",
-   "tree_pages": 7,
-   "phones_30d": 43,
+   "tree_pages": 30,
+   "phones_30d": 28,
    "web_30d": 2,
    "press_mails": 17,
    "press_replies": 0
@@ -248,7 +260,7 @@
    "kind": "country",
    "population_m": 9.2,
    "tree_pages": 119,
-   "phones_30d": 25,
+   "phones_30d": 21,
    "web_30d": 3,
    "press_mails": 3,
    "press_replies": 0,
@@ -265,12 +277,12 @@
    "name": "Japan",
    "kind": "country",
    "population_m": 124,
-   "tree_pages": 337,
-   "phones_30d": 19,
+   "tree_pages": 336,
+   "phones_30d": 9,
    "web_30d": 3,
    "press_mails": 0,
    "press_replies": 0,
-   "last_sourced": "2026-12-12",
+   "last_sourced": "2026-12-17",
    "history": [
     {
      "date": "2026-12-12",
@@ -284,7 +296,7 @@
    "kind": "country",
    "population_m": 37,
    "tree_pages": 139,
-   "phones_30d": 27,
+   "phones_30d": 18,
    "web_30d": 2,
    "press_mails": 0,
    "press_replies": 0,
@@ -303,7 +315,7 @@
    "population_m": 0.67,
    "last_sourced": "2026-12-11",
    "tree_pages": 18,
-   "phones_30d": 11,
+   "phones_30d": 6,
    "web_30d": 0,
    "press_mails": 9,
    "press_replies": 0
@@ -314,7 +326,7 @@
    "kind": "country",
    "population_m": 5.6,
    "tree_pages": 14,
-   "phones_30d": 9,
+   "phones_30d": 7,
    "web_30d": 0,
    "press_mails": 0,
    "press_replies": 0
@@ -325,7 +337,7 @@
    "kind": "country",
    "population_m": 10.9,
    "tree_pages": 0,
-   "phones_30d": 11,
+   "phones_30d": 6,
    "web_30d": 2,
    "press_mails": 0,
    "press_replies": 0
@@ -336,7 +348,7 @@
    "kind": "country",
    "population_m": 9.6,
    "tree_pages": 19,
-   "phones_30d": 27,
+   "phones_30d": 13,
    "web_30d": 1,
    "press_mails": 0,
    "press_replies": 0
@@ -347,7 +359,7 @@
    "kind": "country",
    "population_m": 10.4,
    "tree_pages": 26,
-   "phones_30d": 8,
+   "phones_30d": 7,
    "web_30d": 2,
    "press_mails": 0,
    "press_replies": 0,
@@ -365,7 +377,7 @@
    "kind": "country",
    "population_m": 2.1,
    "tree_pages": 5,
-   "phones_30d": 4,
+   "phones_30d": 1,
    "web_30d": 3,
    "press_mails": 0,
    "press_replies": 0
@@ -376,7 +388,7 @@
    "kind": "country",
    "population_m": 3.9,
    "tree_pages": 14,
-   "phones_30d": 13,
+   "phones_30d": 10,
    "web_30d": 3,
    "press_mails": 0,
    "press_replies": 0
@@ -398,7 +410,7 @@
    "kind": "country",
    "population_m": 130,
    "tree_pages": 16,
-   "phones_30d": 24,
+   "phones_30d": 14,
    "web_30d": 1,
    "press_mails": 0,
    "press_replies": 0
@@ -409,7 +421,7 @@
    "kind": "country",
    "population_m": 6,
    "tree_pages": 34,
-   "phones_30d": 28,
+   "phones_30d": 18,
    "web_30d": 1,
    "press_mails": 0,
    "press_replies": 0,
@@ -427,7 +439,7 @@
    "kind": "country",
    "population_m": 63,
    "tree_pages": 3,
-   "phones_30d": 19,
+   "phones_30d": 12,
    "web_30d": 1,
    "press_mails": 0,
    "press_replies": 0
@@ -438,7 +450,7 @@
    "kind": "country",
    "population_m": 10,
    "tree_pages": 0,
-   "phones_30d": 7,
+   "phones_30d": 5,
    "web_30d": 1,
    "press_mails": 0,
    "press_replies": 0
@@ -449,7 +461,7 @@
    "kind": "country",
    "population_m": 1450,
    "tree_pages": 19,
-   "phones_30d": 76,
+   "phones_30d": 73,
    "web_30d": 4,
    "press_mails": 0,
    "press_replies": 0
@@ -460,8 +472,8 @@
    "kind": "us_state",
    "population_m": 39,
    "last_sourced": "2026-12-11",
-   "tree_pages": 78,
-   "phones_30d": 122,
+   "tree_pages": 77,
+   "phones_30d": 82,
    "web_30d": 0,
    "press_mails": 20,
    "press_replies": 0
@@ -473,7 +485,7 @@
    "population_m": 31,
    "last_sourced": "2026-12-14",
    "tree_pages": 66,
-   "phones_30d": 46,
+   "phones_30d": 30,
    "web_30d": 0,
    "press_mails": 15,
    "press_replies": 0
@@ -485,7 +497,7 @@
    "population_m": 23,
    "last_sourced": "2026-12-14",
    "tree_pages": 25,
-   "phones_30d": 33,
+   "phones_30d": 23,
    "web_30d": 0,
    "press_mails": 19,
    "press_replies": 0
@@ -496,8 +508,8 @@
    "kind": "us_state",
    "population_m": 19.6,
    "last_sourced": "2026-12-14",
-   "tree_pages": 41,
-   "phones_30d": 90,
+   "tree_pages": 43,
+   "phones_30d": 61,
    "web_30d": 0,
    "press_mails": 14,
    "press_replies": 0
@@ -509,7 +521,7 @@
    "population_m": 13,
    "last_sourced": "2026-12-14",
    "tree_pages": 40,
-   "phones_30d": 30,
+   "phones_30d": 21,
    "web_30d": 0,
    "press_mails": 14,
    "press_replies": 0
@@ -521,7 +533,7 @@
    "population_m": 12.5,
    "last_sourced": "2026-12-14",
    "tree_pages": 39,
-   "phones_30d": 27,
+   "phones_30d": 20,
    "web_30d": 0,
    "press_mails": 8,
    "press_replies": 0
@@ -532,7 +544,7 @@
    "kind": "us_state",
    "population_m": 11.8,
    "tree_pages": 6,
-   "phones_30d": 28,
+   "phones_30d": 21,
    "web_30d": 0,
    "press_mails": 0,
    "press_replies": 0
@@ -543,7 +555,7 @@
    "kind": "us_state",
    "population_m": 11,
    "tree_pages": 11,
-   "phones_30d": 23,
+   "phones_30d": 17,
    "web_30d": 0,
    "press_mails": 0,
    "press_replies": 0
@@ -554,7 +566,7 @@
    "kind": "us_state",
    "population_m": 11,
    "tree_pages": 1,
-   "phones_30d": 17,
+   "phones_30d": 11,
    "web_30d": 0,
    "press_mails": 0,
    "press_replies": 0
@@ -565,7 +577,7 @@
    "kind": "us_state",
    "population_m": 10,
    "tree_pages": 0,
-   "phones_30d": 10,
+   "phones_30d": 8,
    "web_30d": 0,
    "press_mails": 0,
    "press_replies": 0
@@ -576,7 +588,7 @@
    "kind": "us_state",
    "population_m": 9.3,
    "tree_pages": 2,
-   "phones_30d": 13,
+   "phones_30d": 11,
    "web_30d": 0,
    "press_mails": 0,
    "press_replies": 0
@@ -587,7 +599,7 @@
    "kind": "us_state",
    "population_m": 8.8,
    "tree_pages": 10,
-   "phones_30d": 28,
+   "phones_30d": 16,
    "web_30d": 0,
    "press_mails": 0,
    "press_replies": 0
@@ -598,7 +610,7 @@
    "kind": "us_state",
    "population_m": 7.9,
    "tree_pages": 48,
-   "phones_30d": 38,
+   "phones_30d": 28,
    "web_30d": 0,
    "press_mails": 0,
    "press_replies": 0,
@@ -616,7 +628,7 @@
    "kind": "us_state",
    "population_m": 7.6,
    "tree_pages": 2,
-   "phones_30d": 21,
+   "phones_30d": 15,
    "web_30d": 0,
    "press_mails": 0,
    "press_replies": 0
@@ -627,7 +639,7 @@
    "kind": "us_state",
    "population_m": 7.1,
    "tree_pages": 23,
-   "phones_30d": 36,
+   "phones_30d": 25,
    "web_30d": 0,
    "press_mails": 0,
    "press_replies": 0,
@@ -644,8 +656,8 @@
    "name": "Tennessee",
    "kind": "us_state",
    "population_m": 7.1,
-   "tree_pages": 4,
-   "phones_30d": 14,
+   "tree_pages": 5,
+   "phones_30d": 9,
    "web_30d": 0,
    "press_mails": 0,
    "press_replies": 0
@@ -656,7 +668,7 @@
    "kind": "us_state",
    "population_m": 6.9,
    "tree_pages": 1,
-   "phones_30d": 10,
+   "phones_30d": 7,
    "web_30d": 0,
    "press_mails": 0,
    "press_replies": 0
@@ -667,7 +679,7 @@
    "kind": "us_state",
    "population_m": 6.3,
    "tree_pages": 5,
-   "phones_30d": 23,
+   "phones_30d": 20,
    "web_30d": 0,
    "press_mails": 0,
    "press_replies": 0
@@ -678,7 +690,7 @@
    "kind": "us_state",
    "population_m": 6.2,
    "tree_pages": 5,
-   "phones_30d": 11,
+   "phones_30d": 8,
    "web_30d": 0,
    "press_mails": 0,
    "press_replies": 0
@@ -689,7 +701,7 @@
    "kind": "us_state",
    "population_m": 5.9,
    "tree_pages": 4,
-   "phones_30d": 13,
+   "phones_30d": 11,
    "web_30d": 0,
    "press_mails": 0,
    "press_replies": 0
@@ -700,7 +712,7 @@
    "kind": "us_state",
    "population_m": 5.9,
    "tree_pages": 1,
-   "phones_30d": 23,
+   "phones_30d": 13,
    "web_30d": 0,
    "press_mails": 0,
    "press_replies": 0
@@ -711,7 +723,7 @@
    "kind": "us_state",
    "population_m": 5.8,
    "tree_pages": 4,
-   "phones_30d": 18,
+   "phones_30d": 14,
    "web_30d": 0,
    "press_mails": 0,
    "press_replies": 0
@@ -722,7 +734,7 @@
    "kind": "us_state",
    "population_m": 5.5,
    "tree_pages": 3,
-   "phones_30d": 8,
+   "phones_30d": 5,
    "web_30d": 0,
    "press_mails": 0,
    "press_replies": 0
@@ -766,7 +778,7 @@
    "kind": "us_state",
    "population_m": 4.3,
    "tree_pages": 35,
-   "phones_30d": 25,
+   "phones_30d": 23,
    "web_30d": 0,
    "press_mails": 0,
    "press_replies": 0,
@@ -784,7 +796,7 @@
    "kind": "us_state",
    "population_m": 4.1,
    "tree_pages": 2,
-   "phones_30d": 6,
+   "phones_30d": 4,
    "web_30d": 0,
    "press_mails": 0,
    "press_replies": 0
@@ -795,7 +807,7 @@
    "kind": "us_state",
    "population_m": 3.7,
    "tree_pages": 1,
-   "phones_30d": 17,
+   "phones_30d": 9,
    "web_30d": 0,
    "press_mails": 0,
    "press_replies": 0
@@ -806,7 +818,7 @@
    "kind": "us_state",
    "population_m": 3.5,
    "tree_pages": 9,
-   "phones_30d": 4,
+   "phones_30d": 2,
    "web_30d": 0,
    "press_mails": 0,
    "press_replies": 0
@@ -817,7 +829,7 @@
    "kind": "us_state",
    "population_m": 3.3,
    "tree_pages": 11,
-   "phones_30d": 3,
+   "phones_30d": 2,
    "web_30d": 0,
    "press_mails": 0,
    "press_replies": 0
@@ -839,7 +851,7 @@
    "kind": "us_state",
    "population_m": 2.9,
    "tree_pages": 0,
-   "phones_30d": 4,
+   "phones_30d": 3,
    "web_30d": 0,
    "press_mails": 0,
    "press_replies": 0
@@ -885,7 +897,7 @@
    "kind": "us_state",
    "population_m": 1.0,
    "tree_pages": 8,
-   "phones_30d": 2,
+   "phones_30d": 1,
    "web_30d": 0,
    "press_mails": 0,
    "press_replies": 0
@@ -896,7 +908,7 @@
    "kind": "us_state",
    "population_m": 0.65,
    "tree_pages": 0,
-   "phones_30d": 6,
+   "phones_30d": 4,
    "web_30d": 0,
    "press_mails": 0,
    "press_replies": 0
@@ -907,7 +919,7 @@
    "kind": "us_state",
    "population_m": 0.7,
    "tree_pages": 35,
-   "phones_30d": 15,
+   "phones_30d": 10,
    "web_30d": 0,
    "press_mails": 0,
    "press_replies": 0,
@@ -920,5 +932,5 @@
    ]
   }
  ],
- "refreshed": "2026-12-16"
+ "refreshed": "2026-12-17"
 }

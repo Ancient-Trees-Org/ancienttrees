@@ -403,7 +403,7 @@ def check_no_strategy_in_workflows():
 
 
 READER_MAIL_SENDER = re.compile(
-    r"(contributor_reply|tree_approved|bug_fixed_mail|ambassador|signin_watch|signin_last_call)\.py[^\n]*--send"
+    r"(contributor_reply|tree_approved|bug_fixed_mail|ambassador|signin_watch|signin_last_call|weekly_mail)\.py[^\n]*--send"
     r"|sightings_publish\.py[^\n]*--flush-mail")
 READER_MAIL_QUEUE = "group: reader-live-mail"
 
@@ -765,6 +765,13 @@ def check_the_digest_never_shows_bots():
             if line.startswith("|") and any(c in low for c in bad_cells):
                 out.append(f"DATA.md newest entry, line {i}: a table shows bots ({line.strip()[:70]!r}). "
                            "People only (Hidde, 2026-10-02).")
+    # At the source: our own checks walk the live site every hour, and what
+    # they typed was counted as a visitor's search ("bernburg", 2026-12-15).
+    base = root / "site" / "src" / "layouts" / "Base.astro"
+    track = re.search(r"at\.track = function.*?\n\};", base.read_text(encoding="utf-8"), re.S)
+    if not track or not re.search(r"^\s*if \(navigator\.webdriver\) \{ return; \}", track.group(0), re.M):
+        out.append("site/src/layouts/Base.astro: at.track no longer skips automated browsers "
+                   "(navigator.webdriver), so our own live checks count as visitors.")
     return out
 
 
@@ -4125,8 +4132,8 @@ def check_an_app_only_tree_stays_off_the_web():
             cards = json.loads((DIST / "api" / "cards.json").read_text(encoding="utf-8"))
         except (OSError, ValueError):
             cards = {}
-    web_files = ("search-index.json", "places.json") if pins_on else \
-        ("api/pins.json", "search-index.json", "places.json", "api/cards.json")
+    web_files = ("search-index.json",) if pins_on else \
+        ("api/pins.json", "search-index.json", "api/cards.json")
     web_text = ""
     for name in web_files:
         try:
@@ -4219,6 +4226,15 @@ def check_approved_photos_reach_the_feed():
     return failures
 
 
+def check_our_own_site_is_read_by_name():
+    """Our site refuses (403) a request with Python's default User-Agent, so a
+    bare urlopen of our own domain always fails, and the Google page brake
+    skipped itself on it unseen (2026-12-17). Read it through live_site.py."""
+    bare = re.compile(r"""urlopen\(\s*f?(?:["']https://ancienttrees\.app|["']\{BASE(?:_URL)?\}|BASE(?:_URL)?\s*\+)""")
+    return ["scripts/%s: urlopen of our own site without a name gets a 403; use live_site.read()" % f.name
+            for f in sorted((ROOT / "scripts").glob("*.py")) if bare.search(f.read_text(encoding="utf-8"))]
+
+
 def check_index_grows_with_the_trees():
     """The Google demotion of 2026-09-28, as a gate (Hidde, 2026-10-02: "hoe
     zorgen we dat we nooit meer deze google fout maken").
@@ -4260,11 +4276,10 @@ def check_index_grows_with_the_trees():
                    "set is back in the index. Noindex it (data/noindex.json) or ask Hidde."
                    % (len(built), trees, len(built) / trees, PAGES_PER_TREE))
     try:
-        import urllib.request
-        with urllib.request.urlopen("https://ancienttrees.app/sitemap.xml", timeout=20) as r:
-            live = set(re.findall(r"<loc>([^<]+)</loc>", r.read().decode("utf-8", "replace")))
+        import live_site
+        live = live_site.sitemap_urls()
     except Exception as e:  # the live site being down must not stop a fix to it
-        print("qa: live sitemap unreadable (%s), page-burst check skipped" % e)
+        live_site.warn("qa: live sitemap unreadable (%s), page-burst check skipped" % e)
         return out
     new = sorted(built - live)
     if live and len(new) > NEW_URLS_PER_DEPLOY:
@@ -6251,6 +6266,28 @@ def check_readers_content_is_in_the_html():
     return problems
 
 
+def check_the_sources_never_show_our_own_notes():
+    """Hidde, 2026-12-17, on "On-site visit 2026-10-15: the tree photographed
+    behind its fence" under Sources: "is this info really relevant to show?".
+    How a tree reached us stays in the data (site/src/lib/tree-sources.ts)."""
+    if not DIST.exists():
+        return []
+    note = re.compile(r"on-?site (visit|check)\b|\((sighting|submission|feedback|tip)[ -]"
+                      r"|photographed by (a|the) reader|sent by a reader|reader's (photograph|tip|note|app)", re.I)
+    out = []
+    for f in sorted((ROOT / "data" / "cities").glob("*.json")):
+        city = DIST / f.stem
+        if not city.is_dir():
+            continue
+        for page in sorted(city.glob("*/index.html")) + sorted(city.glob("*.html")):
+            m = re.search(r'<section class="td-section tree-sources".*?</section>', page.read_text("utf-8"), re.S)
+            hit = m and note.search(re.sub(r"<[^>]+>", " ", m.group(0)))
+            if hit:
+                out.append(f"{f.stem}: {page.relative_to(DIST)} shows our own note under Sources ({hit.group(0)!r}); "
+                           "extend ownNote() or withoutHandling() in site/src/lib/tree-sources.ts")
+    return out
+
+
 def check_readers_content_is_in_the_built_pages():
     """The built side of check_readers_content_is_in_the_html(): when the
     deploy fetched notes, tree pages carry them; when pages carry our own
@@ -6300,10 +6337,12 @@ def main():
         DIST = args.dist.resolve()
 
     SOURCE_ONLY = [
+        check_our_own_site_is_read_by_name,
         # Before the push, not only after the build (2026-11-17: a reader judge
         # run wrote a raw account id into _sightings.json, the push went
         # through, and every deploy failed on it for over an hour).
         check_no_reader_traces_in_the_repo,
+        check_the_sources_never_show_our_own_notes,
         check_no_daily_cap_on_reader_mail,
         # Bruce, 2026-12-04: one wrong column emptied My trees for a day.
         check_the_web_reads_columns_that_exist,
@@ -6634,6 +6673,7 @@ def main():
     failures += check_one_face_per_city()
     failures += check_sitemap_dates()
     failures += check_index_grows_with_the_trees()
+    failures += check_our_own_site_is_read_by_name()
     failures += check_no_name_promise(pages)
     failures += check_tree_count_claims(pages)
     failures += check_tree_photo_dimensions(pages)

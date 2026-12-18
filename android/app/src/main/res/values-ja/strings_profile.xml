@@ -22,6 +22,7 @@
     <string name="signin_open_mail">メールを開く</string>
     <string name="signin_again">もう一度コードを送る</string>
     <string name="signin_check_sent_to">%1$s にサインインコードを送りました。</string>
+    <string name="signin_check_sent_again">%1$sに新しいコードを送りました。最新のメールのコードを使ってください。</string>
     <string name="signin_check_spam">届いていなければ、迷惑メールフォルダを確認する。</string>
     <string name="signin_suggest">もしかして %1$s?</string>
     <string name="signin_change">別のアドレスを使う</string>
@@ -57,7 +58,7 @@
     <string name="settings_sources">出典</string>
     <string name="settings_version">バージョン %1$s (%2$s)</string>
     <string name="sources_map">地図</string>
-    <string name="sources_map_body">地図 © OpenFreeMap、OpenMapTiles、OpenStreetMap の協力者。徒歩ルートは FOSSGIS 経由の Valhalla、OpenStreetMap のデータによる。</string>
+    <string name="sources_map_body">地図 © OpenFreeMap、OpenMapTiles、OpenStreetMap の協力者。徒歩ルートは FOSSGIS 経由の Valhalla、OpenStreetMap のデータによる。検索の地名は GeoNames、CC BY 4.0。</string>
     <string name="sources_osm">OpenStreetMap の著作権</string>
     <string name="sources_photos">写真</string>
     <string name="sources_photos_body">写真にはそれぞれクレジットとオープンライセンスがあり、木のページに記載しています。</string>

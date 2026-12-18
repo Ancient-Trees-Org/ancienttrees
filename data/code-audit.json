@@ -1850,12 +1850,12 @@
    "surface": "APP",
    "kind": "BUG",
    "file": "ios/AncientTrees/AncientTrees/Screens/PlacePin.swift",
-   "summary": "Adding a tree, a reader found it hard to move the map to where the tree stands (sent from the profile screen, platform not given; earlier pin fixes 68e2e158b and f0f8e0c02). 2026-12-12 mail reply (feedback 2438): a reader on a Google Pixel (Android) kept trying to put an added tree on the map and could not, so their pin landed ~50 km off and they deleted the post",
+   "summary": "Adding a tree, a reader found it hard to move the map to where the tree stands (sent from the profile screen, platform not given; earlier pin fixes 68e2e158b and f0f8e0c02). 2026-12-12 mail reply (feedback 2438): a reader on a Google Pixel (Android) kept trying to put an added tree on the map and could not, so their pin landed ~50 km off and they deleted the post. Both reports are one reader, Android build 13, location allowed ten minutes before (PostHog, 2026-12-17), so the late GPS fix was probably not hers: library photos, opened on her own street with the tree 50 km off",
    "first_seen": "2026-12-12",
    "status": "fixed",
    "found_by": "reader",
    "reader_line": "when you add a tree, moving the map to the spot where it stands is now easier",
-   "test": "android/app/src/test/java/app/ancienttrees/feed/CollectRulesTest.kt aFixThatArrivesAfterTheMapWasMovedLeavesTheMapAlone (the likely cause, a late GPS fix flying the map back to the reader's own position; not reproduced as the Pixel reader described it, so her exact route is unconfirmed)",
+   "test": "android/app/src/test/java/app/ancienttrees/feed/CollectRulesTest.kt aFixThatArrivesAfterTheMapWasMovedLeavesTheMapAlone (the likely cause, a late GPS fix flying the map back to the reader's own position; not reproduced as the Pixel reader described it, so her exact route is unconfirmed); and since 2026-12-17 PinStartOpeningTest aLibraryPhotoThatDoesNotSayWhereOpensOnTheRegion (Android), PinStartTests (iOS), FlowWalk library-photo-no-place on both",
    "fixed_in": "4e3ac1adf"
   },
   {
@@ -1941,9 +1941,10 @@
    "file": "android/app/src/main/java/app/ancienttrees/ui/SpeciesPage.kt",
    "summary": "Adding a tree: the species search found a Dutch name (zomereik) but every row printed the English species, so it looked as if Dutch names found nothing; the tree page printed the species, title and age in English too",
    "first_seen": "2026-12-14",
-   "status": "open",
+   "status": "fixed",
    "found_by": "hidde",
-   "test": "android SpeciesSearchTest.aDutchPhonePrintsAndFindsTheDutchName; ios SpeciesSearchTests.testADutchPhonePrintsAndFindsTheDutchName"
+   "test": "android SpeciesSearchTest.aDutchPhonePrintsAndFindsTheDutchName; ios SpeciesSearchTests.testADutchPhonePrintsAndFindsTheDutchName",
+   "fixed_in": "b57b9190c"
   },
   {
    "id": "ESC-2026-12-14-android-build-13-swiping-a-tapped-pin-s-",
@@ -2157,9 +2158,11 @@
    "file": "site/src/components/TreeDetail.astro",
    "summary": "A tree's Seasons tile opens the viewer on all its photographs, not that season's: from Winter a swipe reaches a summer photograph that has no season (fwo_001). The iPhone and Android Seasons rows do the same.",
    "first_seen": "2026-12-16",
-   "status": "open",
+   "status": "fixed",
    "found_by": "reader",
-   "reader_line": "a season's photographs now open on their own, so a summer photograph no longer turns up among the winter ones"
+   "reader_line": "a season's photographs now open on their own, so a summer photograph no longer turns up among the winter ones",
+   "test": "scripts/test_season_viewer.py (website; iPhone and Android Seasons rows still open the full strip)",
+   "fixed_in": "15a832818"
   },
   {
    "id": "ESC-2026-12-16-a-reader-s-photograph-of-another-tree-re",
@@ -2208,6 +2211,30 @@
    "found_by": "test",
    "test": "android/app/src/test/java/app/ancienttrees/feed/SnapshotTest.kt",
    "fixed_in": "c1265fc8d"
+  },
+  {
+   "id": "ESC-2026-12-17-a-refused-code-was-sent-again",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "android/app/src/main/java/app/ancienttrees/ui/SignIn.kt",
+   "summary": "Apps and website: a refused sign-in code stayed in the field, so every digit typed after it sent the same wrong code again",
+   "first_seen": "2026-12-17",
+   "status": "fixed",
+   "found_by": "session",
+   "test": "android/app/src/androidTest/java/app/ancienttrees/SignInFormWalk.kt",
+   "fixed_in": "75e7350b9"
+  },
+  {
+   "id": "ESC-2026-12-17-the-heart-in-the-weekly-mail-opened-the-",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "",
+   "summary": "The heart in the weekly mail opened the tree in the app and gave no heart",
+   "first_seen": "2026-12-17",
+   "status": "fixed",
+   "found_by": "hidde",
+   "test": "MailHeartWalk and WebLinkTests.testTheWeeklyMailsHeartNamesItsPhotograph (iPhone), WebLinkTest.theWeeklyMailsHeartNamesItsPhotograph (Android)",
+   "fixed_in": "f1b45a8a4"
   }
  ]
 }

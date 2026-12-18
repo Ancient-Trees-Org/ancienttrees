@@ -114,6 +114,8 @@ class MyTreesActions(
     val showMap: () -> Unit,
     /** My trees' empty state: the camera (false) or the photo library (true), no tree in mind. */
     val addPhoto: (fromLibrary: Boolean) -> Unit = {},
+    /** The Add a tree tile: the sheet the camera disc opens (navigator.collectNearby). */
+    val addTree: () -> Unit = {},
     /** The Activity bell beside the gear (Collect.swift, Hidde 2026-11-26), signed in only. */
     val bell: @Composable () -> Unit = {},
     /** Your trees did not load: read them again. */
@@ -744,7 +746,9 @@ private fun LaneContent(
                 Text(stringResource(R.string.mt_collected_empty), fontSize = 15.sp, color = brand.inkSoft, modifier = Modifier.padding(top = 4.dp))
             } else {
                 // THREE ACROSS, Instagram's profile grid, Discover's rounded tiles.
-                Grid(Modifier.padding(top = 2.dp), shown.map { item ->
+                val add: List<@Composable () -> Unit> =
+                    if (showsAddTile(timeline.size, country)) listOf { AddTile(actions.addTree) } else emptyList()
+                Grid(Modifier.padding(top = 2.dp), shown.map<TimelineItem, @Composable () -> Unit> { item ->
                     @Composable {
                         when (item) {
                             is TimelineItem.Mine -> CollectedTile(cityOf(item), Modifier.clickable { actions.openMine(item.s.id) }, pending = item.s.awaitsLook) {
@@ -757,7 +761,7 @@ private fun LaneContent(
                             }
                         }
                     }
-                })
+                } + add)
             }
         } else {
             val countries = wishlist.groupingBy { it.country }.eachCount().toList()
@@ -888,6 +892,27 @@ private fun WantGhost(modifier: Modifier = Modifier, mark: Boolean = true) {
     val brand = Brand.colors
     Box(modifier.fillMaxWidth().aspectRatio(3f / 4f).background(brand.ink.copy(alpha = 0.06f)), contentAlignment = Alignment.Center) {
         if (mark) Icon(Sym.Bookmark, null, tint = brand.inkSoft.copy(alpha = 0.6f), modifier = Modifier.size(26.dp))
+    }
+}
+
+/** showsAddTile: one or two trees, every country shown; none has the page's two buttons, from three the row is full. */
+internal fun showsAddTile(collected: Int, country: String?): Boolean = country == null && collected in 1..2
+
+/**
+ * addTile: a short Collected row ends in "Add a tree" (Hidde, 2026-12-17: "Ja, bouw
+ * het"; Collect.swift). wantGhost's tile, opening what the camera disc opens.
+ */
+@Composable
+private fun AddTile(add: () -> Unit) {
+    val brand = Brand.colors
+    Column(
+        Modifier.fillMaxWidth().aspectRatio(3f / 4f).clip(TILE).background(brand.ink.copy(alpha = 0.06f))
+            .clickable(role = Role.Button, onClick = add).testTag("mytrees-add-tile").padding(8.dp),
+        verticalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterVertically),
+        horizontalAlignment = Alignment.CenterHorizontally,
+    ) {
+        Icon(Sym.Add, null, tint = brand.moss, modifier = Modifier.size(26.dp))
+        Text(stringResource(R.string.cf_add_tree), fontSize = 14.sp, fontWeight = FontWeight.SemiBold, color = brand.ink, textAlign = TextAlign.Center)
     }
 }
 

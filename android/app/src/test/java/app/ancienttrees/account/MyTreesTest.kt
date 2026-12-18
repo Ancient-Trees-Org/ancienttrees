@@ -45,6 +45,21 @@ class MyTreesTest {
         assertEquals("no catalogue yet: nothing is guessed", listOf("mine"), ids(null))
     }
 
+    /** Pending before our look, "Only in your trees" after one that did not map it (Hidde, 2026-12-14). */
+    @Test
+    fun yourOwnTreeSaysWhereItStands() {
+        fun says(status: String, tree: String? = null, unsure: Boolean = false) =
+            OwnSighting(id = "a", treeId = tree, name = "a", lat = 0.0, lng = 0.0, date = 0L, status = status, unsure = unsure)
+                .let { it.awaitsLook to it.onlyYours }
+        for (s in listOf("mine", "sent")) assertEquals(s, true to false, says(s))
+        for (s in listOf("checking", "declined")) assertEquals(s, false to true, says(s))
+        assertEquals(false to false, says("published"))
+        for (s in listOf("mine", "sent", "checking", "published", "declined")) {
+            assertEquals("a photograph of ours: $s", false to false, says(s, tree = "per_001"))
+            assertEquals("belongs to no tree yet: $s", false to false, says(s, unsure = true))
+        }
+    }
+
     @Test
     fun theShareLinkIsTheUnlistedPageInLowerCase() {
         assertEquals("https://ancienttrees.app/t?id=00000000-0000-0000-0000-0000000000a1", MyTrees.shareUrl(MyTrees.DEMO_IDS[0]))

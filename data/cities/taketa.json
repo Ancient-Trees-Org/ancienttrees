@@ -2,10 +2,10 @@
   "city": "Taketa",
   "country": "Japan",
   "status": "needs_curation",
-  "intro": "Taketa maps one stop for now: Noike, a spring-fed park in Kuju on the Kuju plateau, opened in 1873 as one of the first public parks in Japan and named a national scenic site in 2025. Two giant cedars flank the torii at its entrance, and Japan's forest tree breeding centre lists the shrine's cedar at about 800 years old and 41 metres tall. The pond beside them is fed by two volcanic springs that stay at 12 to 13 degrees all year.",
+  "intro": "Taketa's oldest mapped trees stand at Noike, a spring-fed park in Kuju on the Kuju plateau, opened in 1873 as one of the first public parks in Japan and named a national scenic site in 2025. Two giant cedars flank the torii at its entrance, and Japan's forest tree breeding centre lists the shrine's cedar at about 800 years old and 41 metres tall. The pond beside them is fed by two volcanic springs that stay at 12 to 13 degrees all year.",
   "meta_description": "The cedars of Noike Shrine in Kuju, Taketa: a giant cedar about 800 years old and 41 m tall at the torii of a spring-fed park opened in 1873.",
-  "question_meta": "Taketa's mapped tree is the cedar of Noike Shrine in Kuju, listed at about 800 years old, 41 metres tall and 7.2 metres round.",
-  "question_answer": "The tree mapped at Taketa is the cedar of Noike Shrine, in Noike Park in Kuju. Japan's forest tree breeding centre lists it at an estimated 800 years old, 41 metres tall and 7.2 metres round. Two giant cedars flank the torii at the park entrance.",
+  "question_meta": "Taketa's oldest mapped tree is the cedar of Noike Shrine in Kuju, listed at about 800 years old, 41 metres tall and 7.2 metres round.",
+  "question_answer": "The oldest tree mapped at Taketa is the cedar of Noike Shrine, in Noike Park in Kuju. Japan's forest tree breeding centre lists it at an estimated 800 years old, 41 metres tall and 7.2 metres round. Two giant cedars flank the torii at the park entrance.",
   "question_context": "Noike was a shrine to a water deity long before it became a park. It opened as a public park in 1873, under the government decree that created Japan's first parks, and in March 2025 the national government designated it a scenic site. The park is small, about 250 metres from end to end, and a third of it is a pond fed by two springs from the volcanic Kuju plateau, which keep the water at 12 to 13 degrees in every season. Old cedars, tabu trees and Japanese andromeda grow along its banks. At the entrance a torii stands between two giant cedars. Japan's forest tree breeding centre lists the shrine's cedar at an estimated 800 years, 41 metres tall and 7.2 metres round; no second source gives an age, so the figure stays an estimate. The same centre runs a gene bank for giant trees, growing young trees from cuttings or grafts at an owner's request, and in March 2008 it returned young cedars grown from this one to the shrine. The park is free, and the drive from Bungo-Taketa Station takes about 25 minutes.",
   "hero_tree_id": "tkt_001",
   "oldest_tree_id": "tkt_001",
@@ -63,7 +63,9 @@
         "status": "approved",
         "width": 1200,
         "height": 1600,
-        "taken_month": 9
+        "taken_month": 9,
+        "source": "mine",
+        "sighting_id": "8230d205-81b7-498a-b1ca-c70bfc009b95"
       },
       "how_to_recognise": "You can recognise it as one of the two giant cedars that flank the torii at the entrance to Noike Park, with a bamboo grove beside it."
     },
@@ -95,9 +97,48 @@
         "width": 1200,
         "height": 1600,
         "taken_month": 9,
-        "taken_month_basis": "the photograph's own date"
+        "taken_month_basis": "the photograph's own date",
+        "source": "mine",
+        "sighting_id": "5d23ad5d-ee3b-449e-91bf-12956befbb8c"
       },
       "how_to_recognise": "A white stone torii marked 天満神社, and just past it the one big tree with a straw rope and paper streamers round its trunk."
+    },
+    {
+      "id": "tkt_003",
+      "name": "The Tree on the Wall of Oka Castle",
+      "species": "Unknown species (broadleaf, to be confirmed)",
+      "location": {
+        "address": "East Gate site, Oka Castle Ruins, 2889 Taketa, Taketa, Oita",
+        "latitude": 32.9671250555596,
+        "longitude": 131.405040904331,
+        "neighbourhood": "Oka Castle Ruins"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "own GPS fix at the tree, 2026-09-17",
+      "verified_sources": [
+        "On-site visit 2026-09-17: the tree photographed on the stone wall by the East Gate site",
+        "https://www.mlit.go.jp/tagengo-db/R5-00404.html (Japan Tourism Agency: the history of Oka Castle)",
+        "https://okajou.jp/ (opening hours and admission)"
+      ],
+      "verify_notes": "Species not settled from the photograph (small saw-edged leaves, pale flaking bark). Published on Hidde's word, 2026-12-17.",
+      "access": "Paid entry to Oka Castle Ruins: 300 yen, 150 yen for primary and junior high school pupils. Entry 9:00 to 17:00, closed 31 December to 3 January. There are stone steps on the way.",
+      "paid_entry": true,
+      "curation_status": "flagged",
+      "story": "This tree grows out of a castle wall, and its roots run down between the stones. The Nakagawa family held Oka Castle for 277 years, until it was pulled down in 1874 and only the ramparts were left.\n\nThe composer Taki Rentaro spent part of his childhood in Taketa, and the ruins inspired his best-known song, The Moon over the Ruined Castle. The tree stands by the site of the East Gate. We have not found its species named anywhere; if you know it, tell us.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/tkt_003-oka-castle-wall-tree.jpg",
+        "license": "Own photograph",
+        "attribution": "Ancient Trees",
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 9,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "green",
+        "source": "mine",
+        "sighting_id": "acd2ee12-76dd-412d-9fe0-f2f0bdefb000"
+      },
+      "how_to_recognise": "A many-stemmed tree on top of the stone rampart by the East Gate site, its roots coming down the face of the wall."
     }
   ]
 }

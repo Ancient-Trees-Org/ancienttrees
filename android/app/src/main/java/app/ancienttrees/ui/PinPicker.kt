@@ -14,6 +14,7 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.isImeVisible
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
@@ -27,6 +28,7 @@ import androidx.compose.material3.HorizontalDivider
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.platform.LocalContext
@@ -79,9 +81,22 @@ fun PinPicker(
     recentre: Int = 0,
     /** A finger moved the map, as opposed to a flight of ours (TreeMapView.onUserMove). */
     onUserMove: () -> Unit = {},
+    /** Told whether the map is too wide to point at one tree (PinStart.tooWide). */
+    onWide: (Boolean) -> Unit = {},
+    /** Presses of the button that zooms in to the spot under the pin. */
+    zoomIn: Int = 0,
+    /**
+     * True while the address is typed with the keyboard up: what stands at the foot
+     * of the map rides up with the keyboard and lay over the suggestions on a small
+     * phone (2026-12-17), so the screen leaves it out until the keyboard goes.
+     */
+    onTyping: (Boolean) -> Unit = {},
 ) {
     val latest by rememberUpdatedState(onMove)
     val userMoved by rememberUpdatedState(onUserMove)
+    val latestWide by rememberUpdatedState(onWide)
+    var middle by remember { mutableStateOf(start) }
+    val focus = LocalFocusManager.current
     // TreeMap.swift zoom(forMeters:): the span is laid across 375 points whatever
     // the phone, so a wider screen shows proportionally more. Fitting the span to
     // this screen's own width opened about 10 percent closer than the iPhone
@@ -89,6 +104,12 @@ fun PinPicker(
     val widthDp = androidx.compose.ui.platform.LocalConfiguration.current.screenWidthDp
     val opening = remember { MoveRequest(1L, boxAround(start.lat, start.lng, spanMetres * widthDp / 375.0)) }
     var move by remember { mutableStateOf(opening) }
+    // An address and the zoom button land on the street, however wide the map opened.
+    fun toStreet(lat: Double, lng: Double) {
+        val metres = minOf(spanMetres, PinStart.STREET_METRES)
+        move = MoveRequest(move.token + 1, boxAround(lat, lng, metres * widthDp / 375.0))
+    }
+    LaunchedEffect(zoomIn) { if (zoomIn > 0) toStreet(middle.lat, middle.lng) }
     Box(modifier) {
         TreeMapView(
             trees = trees,
@@ -99,9 +120,14 @@ fun PinPicker(
             located = true,
             dot = false,
             recentre = recentre,
-            onView = { b -> latest(Here((b.south + b.north) / 2, (b.west + b.east) / 2)) },
+            onView = { b ->
+                middle = Here((b.south + b.north) / 2, (b.west + b.east) / 2)
+                latest(middle)
+                latestWide(PinStart.tooWide(PinStart.across(b)))
+            },
             moveTo = move,
-            onUserMove = onUserMove,
+            // A finger on the map is done typing.
+            onUserMove = { focus.clearFocus(); userMoved() },
             modifier = Modifier.matchParentSize(),
         )
         // Dead centre, hanging from its point like a map pin: the tip marks the spot.
@@ -115,8 +141,9 @@ fun PinPicker(
             Box(Modifier.offset(y = (-3).dp).size(6.dp).shadow(2.dp, CircleShape).background(Brand.colors.moss, CircleShape))
         }
         AddressBox(
+            onTyping = onTyping,
             onPick = { lat, lng ->
-                move = MoveRequest(move.token + 1, boxAround(lat, lng, spanMetres * widthDp / 375.0))
+                toStreet(lat, lng)
                 latest(Here(lat, lng))
                 // An address picked is an answer too: a fix arriving later leaves it.
                 userMoved()
@@ -134,12 +161,17 @@ private data class Found(val title: String, val sub: String, val lat: Double, va
  * (PinPicker.swift addressBox: 44 tall, radius 14, 12 inside, rows 56 tall).
  */
 @Composable
-private fun AddressBox(onPick: (Double, Double) -> Unit, modifier: Modifier = Modifier) {
+@OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
+private fun AddressBox(onPick: (Double, Double) -> Unit, onTyping: (Boolean) -> Unit, modifier: Modifier = Modifier) {
     val brand = Brand.colors
     val context = LocalContext.current
     val focus = LocalFocusManager.current
     var query by remember { mutableStateOf("") }
     var typing by remember { mutableStateOf(false) }
+    val field = remember { androidx.compose.ui.focus.FocusRequester() }
+    val latestTyping by rememberUpdatedState(onTyping)
+    val keyboard = androidx.compose.foundation.layout.WindowInsets.isImeVisible
+    LaunchedEffect(typing, keyboard) { latestTyping(typing && keyboard) }
     var results by remember { mutableStateOf(emptyList<Found>()) }
     var picked by remember { mutableStateOf("") }
     // The geocoder answered for the query as it stands (PinPicker.swift answered).
@@ -182,7 +214,11 @@ private fun AddressBox(onPick: (Double, Double) -> Unit, modifier: Modifier = Mo
     ) {
         Row(
             verticalAlignment = Alignment.CenterVertically,
-            modifier = Modifier.fillMaxWidth().heightIn(min = 44.dp).padding(horizontal = 12.dp),
+            // THE WHOLE FIELD takes the tap: the text line alone is half its height, and a
+            // finger on the rim got nothing (2026-12-17).
+            modifier = Modifier.fillMaxWidth().heightIn(min = 44.dp)
+                .clickable(interactionSource = null, indication = null) { field.requestFocus() }
+                .padding(horizontal = 12.dp),
         ) {
             Icon(Sym.Search, null, tint = brand.inkSoft, modifier = Modifier.size(20.dp))
             Spacer(Modifier.width(8.dp))
@@ -198,7 +234,7 @@ private fun AddressBox(onPick: (Double, Double) -> Unit, modifier: Modifier = Mo
                         coordinate?.let { (la, lo) -> pick(Found(query.trim(), "", la, lo)) }
                             ?: results.firstOrNull()?.let { pick(it) }
                     }),
-                    modifier = Modifier.fillMaxWidth().onFocusChanged { typing = it.isFocused }.testTag("pin-address"),
+                    modifier = Modifier.fillMaxWidth().focusRequester(field).onFocusChanged { typing = it.isFocused }.testTag("pin-address"),
                 )
                 if (query.isEmpty()) Text(stringResource(R.string.pin_address_search), fontSize = 16.sp, color = brand.inkSoft)
             }

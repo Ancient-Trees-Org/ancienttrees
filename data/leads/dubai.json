@@ -40,6 +40,31 @@
    "access": "Uncertain. The tree stands in the courtyard of Local House, a restaurant inside a historic 1997-restored house; unclear whether it can be seen without dining there, which would make it paid-entry-equivalent rather than a free public tree",
    "status": "lead",
    "reason": "Single source (a tourism blog), which calls it 'the oldest buckthorn tree in Dubai' with no age, no measurement and no second source to corroborate the claim or the species. Access is unresolved: whether it stands in a semi-public heritage-house courtyard (like a museum garden) or strictly inside a paying restaurant was not settled in this pass. Fails the two-source bar outright; would need a second source (a heritage-site listing, Dubai Culture / Dubai Museum material, or an on-the-ground access check) plus an age or girth figure before it could verify."
+  },
+  {
+   "id": "tip-2687",
+   "name": "Old tree by the Souk Madinat building works",
+   "species": "",
+   "age_estimate": "",
+   "age_min": null,
+   "age_max": null,
+   "girth_cm": null,
+   "location": {
+    "address": "Near Souk Madinat Jumeirah, Umm Suqeim, Dubai",
+    "latitude": 25.12863,
+    "longitude": 55.19473,
+    "neighbourhood": "Umm Suqeim"
+   },
+   "verified_sources": [],
+   "access": "Unknown: the reader describes building works all around it",
+   "status": "lead",
+   "found_by_reader": {
+    "tip": "submission 2687 (app, 2026-12-17)"
+   },
+   "pin_source": "the reader's photograph's own location (photo since deleted by the sender)",
+   "location_kind": "photo",
+   "reason": "A reader sent it from the app as an old tree standing alone among construction near Souk Madinat. The sender deleted the sighting and its photograph before it was judged, so nothing shows the tree, its species or whether it can be reached from public ground. Needs a photograph (a new sighting from them or anyone at this spot) to be judged under the closed list.",
+   "judged": "2026-12-17"
   }
  ],
  "blocked": [

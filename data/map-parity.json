@@ -2,6 +2,16 @@
  "_about": "Every way the maps differ between website, iPhone and Android, and what is owed. scripts/mapparity.py refuses a push that changes one platform's map without touching this file; qa check_map_parity_ledger() holds its shape. status: open (a platform owes the change), one-sided (different on purpose, with why), done. Hidde, 2026-11-20: \"niet alles moet hetzelfde maar als het kan wel\".",
  "rows": [
   {
+   "what": "The tree page's small map in the photograph's corner",
+   "since": "2026-12-17",
+   "web": "tree-page-js.ts: the corner at every width (no side map on a desktop), an ordinary pin with its drawing and the neighbours as dots (atTreePins quiet()), 1.5 km across, 4:3; on a phone (96 wide, not 160) pin 22 and dots shrink with it; pressed it fills the photograph's place",
+   "ios": "MapInset.swift: already the corner with a plain dot, 500 m across, square",
+   "android": "MapInset.kt: the corner as on the iPhone",
+   "status": "open",
+   "owed": "iPhone and Android: the ordinary pin with its drawing at the website's phone proportion (22 of 96), neighbours as dots, 1.5 km across, 4:3 (Hidde, 2026-12-17: the same proportion everywhere)",
+   "why": ""
+  },
+  {
    "what": "The map's search field and the heads and counts in its list are in the page's or phone's language",
    "since": "2026-12-15",
    "web": "search-form.ts searchForm(..., lang) and searchWidgetJs(lang), strings in ui-strings.ts and i18n.ts",
@@ -671,6 +681,22 @@
    "status": "one-sided",
    "owed": "",
    "why": "Only the website's small map draws the neighbours that made the page's own dot look like the lesser tree (Hidde, 2026-12-17, the Ashcombe Sweet Chestnut)"
+  },
+  {
+   "what": "A library photo that does not say where it was taken opens the place step on the region around you (100 km across), not your street; zoomed out past 3 km the button zooms in first, then places; a searched place lands on the street (feedback 2423; Hidde, 2026-12-17: \"Ja, bouw het\")",
+   "since": "2026-12-17",
+   "web": "nothing to change: the website adds no trees with a pin map of its own",
+   "ios": "PinStart.regionMetres and tooWide; PinPicker wide, zoomIn, isTyping; CollectSheet placeState",
+   "android": "PinStart.REGION_METRES and tooWide; PinPicker onWide, zoomIn, onTyping; CollectSheet PlaceStep",
+   "status": "done"
+  },
+  {
+   "what": "A place found in search that is no page of ours (a county, an island, a postcode) opens the map as wide as the place is, not always at town size",
+   "since": "2026-12-17",
+   "web": "search-form.ts sends #@lat,lng,zoom,name to explore; world-js.ts reads it",
+   "ios": "RealPlace.span in EmptyPlace.swift, MapTab.showPlace",
+   "android": "RealPlace.span in EmptyPlace.kt, MapTab.kt take(SearchHit.Place)",
+   "status": "done"
   }
  ]
 }

@@ -318,12 +318,11 @@ def destination(t):
 def live_sitemap():
     """The urls Google is offered right now, or an empty set when the live
     site cannot be read (qa.py skips its burst check in that case too)."""
-    import urllib.request
+    import live_site
     try:
-        with urllib.request.urlopen(f"{BASE}/sitemap.xml", timeout=20) as r:
-            return set(re.findall(r"<loc>([^<]+)</loc>", r.read().decode("utf-8", "replace")))
+        return live_site.sitemap_urls()
     except Exception as e:
-        print(f"deploy guard: live sitemap unreadable ({e.__class__.__name__}), RETURN_PER_BUILD stands")
+        live_site.warn(f"deploy guard: live sitemap unreadable ({e.__class__.__name__}), RETURN_PER_BUILD stands")
         return set()
 
 

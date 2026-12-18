@@ -1,9 +1,9 @@
 {
  "generated": "scripts/tagged_shown.py",
  "since": "2026-11-01",
- "google_data_through": "2026-12-16",
- "tagged_pages_shown": 1060,
- "impressions": 4531,
+ "google_data_through": "2026-12-17",
+ "tagged_pages_shown": 1058,
+ "impressions": 4526,
  "clicks": 95,
  "pages": [
   {
@@ -206,7 +206,7 @@
   },
   {
    "path": "/seoul/banghak-dong-ginkgo",
-   "impressions": 16,
+   "impressions": 17,
    "clicks": 1,
    "days": [
     "2026-11-02",
@@ -218,10 +218,11 @@
     "2026-11-24",
     "2026-11-25",
     "2026-11-28",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "first_day": "2026-11-02",
-   "last_day": "2026-12-15"
+   "last_day": "2026-12-16"
   },
   {
    "path": "/es/barcelona/magnolia-of-the-maternity-gardens",
@@ -3302,20 +3303,6 @@
    "last_day": "2026-11-09"
   },
   {
-   "path": "/granada/ginkgo-of-the-botanical-garden",
-   "impressions": 6,
-   "clicks": 0,
-   "days": [
-    "2026-11-02",
-    "2026-11-08",
-    "2026-11-09",
-    "2026-12-02",
-    "2026-12-14"
-   ],
-   "first_day": "2026-11-02",
-   "last_day": "2026-12-14"
-  },
-  {
    "path": "/higashi-hiroshima/great-ginkgo-of-renko-ji",
    "impressions": 6,
    "clicks": 0,
@@ -3962,6 +3949,19 @@
    ],
    "first_day": "2026-11-02",
    "last_day": "2026-12-10"
+  },
+  {
+   "path": "/paris/turkish-hazel-of-square-du-temple",
+   "impressions": 5,
+   "clicks": 0,
+   "days": [
+    "2026-11-08",
+    "2026-11-22",
+    "2026-12-14",
+    "2026-12-16"
+   ],
+   "first_day": "2026-11-08",
+   "last_day": "2026-12-16"
   },
   {
    "path": "/parks/villa-borghese-rome",
@@ -4714,18 +4714,6 @@
    ],
    "first_day": "2026-11-02",
    "last_day": "2026-11-09"
-  },
-  {
-   "path": "/paris/turkish-hazel-of-square-du-temple",
-   "impressions": 4,
-   "clicks": 0,
-   "days": [
-    "2026-11-08",
-    "2026-11-22",
-    "2026-12-14"
-   ],
-   "first_day": "2026-11-08",
-   "last_day": "2026-12-14"
   },
   {
    "path": "/parks/parc-de-la-ciutadella-barcelona",
@@ -7546,6 +7534,17 @@
    "last_day": "2026-11-09"
   },
   {
+   "path": "/paris/old-hazel-of-square-maurice-gardette",
+   "impressions": 2,
+   "clicks": 0,
+   "days": [
+    "2026-11-22",
+    "2026-12-16"
+   ],
+   "first_day": "2026-11-22",
+   "last_day": "2026-12-16"
+  },
+  {
    "path": "/parks/arnold-arboretum-boston",
    "impressions": 2,
    "clicks": 0,
@@ -7778,17 +7777,6 @@
    ],
    "first_day": "2026-11-02",
    "last_day": "2026-11-09"
-  },
-  {
-   "path": "/rotterdam",
-   "impressions": 2,
-   "clicks": 0,
-   "days": [
-    "2026-11-08",
-    "2026-11-10"
-   ],
-   "first_day": "2026-11-08",
-   "last_day": "2026-11-10"
   },
   {
    "path": "/rotterdam/park-plane",
@@ -10846,16 +10834,6 @@
    ],
    "first_day": "2026-11-09",
    "last_day": "2026-11-09"
-  },
-  {
-   "path": "/paris/old-hazel-of-square-maurice-gardette",
-   "impressions": 1,
-   "clicks": 0,
-   "days": [
-    "2026-11-22"
-   ],
-   "first_day": "2026-11-22",
-   "last_day": "2026-11-22"
   },
   {
    "path": "/paris/oriental-plane-of-square-louise-michel",

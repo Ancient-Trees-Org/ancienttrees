@@ -65,8 +65,8 @@ final class SignInWallWalk: XCTestCase {
     }
 
     // THE CODE FROM THE MAIL (2026-12-15): the mail says to type it, so the step has
-    // its field. The eighth digit sends; a wrong code keeps the step and the digits,
-    // where the first step used to jump in while it was checked. Nothing leaves the
+    // its field. The eighth digit sends; a wrong code keeps the step and empties the
+    // field (2026-12-17: left standing, every next digit sent it again), where the first step used to jump in while it was checked. Nothing leaves the
     // phone: both calls are stubbed, and {} carries no session, so it reads as wrong.
     func testACodeCanBeTypedAndAWrongOneStays() {
         let app = launch(["-no-cover", "-stub=/auth/v1/otp", "-stub=/auth/v1/verify"])
@@ -81,11 +81,28 @@ final class SignInWallWalk: XCTestCase {
         XCTAssertTrue(app.keyboards.firstMatch.waitForExistence(timeout: 5), "the number pad did not come by itself")
         let go = app.buttons["signin-code-send"]
         XCTAssertTrue(go.isHittable, "Sign in is out of reach under the keyboard")
-        code.typeText("12345678")
+        code.typeText("87654321")
         let wrong = app.staticTexts.containing(NSPredicate(format: "label CONTAINS 'That code did not work'")).firstMatch
         XCTAssertTrue(wrong.waitForExistence(timeout: 10), "a wrong code said nothing")
         XCTAssertTrue(wrong.isHittable, "the number pad covers what went wrong")
-        XCTAssertEqual(code.value as? String, "12345678", "the typed digits went")
+        // An empty field reads as its own example.
+        XCTAssertEqual(code.value as? String, "12345678", "the refused code still stands in the field")
+        code.typeText("8765")
+        XCTAssertEqual(code.value as? String, "8765", "a new code cannot be typed straight after a wrong one")
+        // A second mail says which code to use.
+        let again = app.buttons["Send another code"]
+        if !again.isHittable {
+            let title = app.staticTexts["Check your email"]
+            title.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
+                .press(forDuration: 0.05, thenDragTo: title.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: -4)))
+        }
+        again.tap()
+        let newest = app.staticTexts.containing(NSPredicate(format: "label CONTAINS 'newest email'")).firstMatch
+        XCTAssertTrue(newest.waitForExistence(timeout: 10), "a second mail does not say which code to use")
+        let second = XCTAttachment(screenshot: app.screenshot())
+        second.lifetime = .keepAlways
+        second.name = "code-second-mail"
+        add(second)
         let shot = XCTAttachment(screenshot: app.screenshot())
         shot.lifetime = .keepAlways
         shot.name = "code-step"
@@ -130,6 +147,27 @@ final class SignInWallWalk: XCTestCase {
         let line = app.staticTexts.containing(NSPredicate(format: "label CONTAINS 'did not work on this phone'")).firstMatch
         XCTAssertFalse(line.waitForExistence(timeout: 3), "the wall's own Apple sheet failing showed a problem")
         XCTAssertTrue(wall.exists, "the wall went")
+    }
+
+    // THE MAIL BOX STANDS UNDER EVERY WAY IN, EMPTY (Hidde, 2026-12-17: "bouw het
+    // vakje"): Google and Apple never saw it while it sat on the email step alone.
+    // -mailbox turns the server's switch on. The tick stays on the email step.
+    func testTheMailBoxStandsUnderEveryWayInAndStartsEmpty() {
+        let app = launch(["-no-cover", "-mailbox"])
+        let box = app.buttons["signin-mail"]
+        XCTAssertTrue(box.waitForExistence(timeout: 30), "no mail box on the wall's first screen")
+        XCTAssertTrue(app.buttons["signin-google"].exists, "the box is not beside Google")
+        XCTAssertTrue(box.isHittable, "the mail box is off the screen")
+        XCTAssertFalse(box.isSelected, "the mail box starts ticked")
+        let shot = XCTAttachment(screenshot: app.screenshot())
+        shot.lifetime = .keepAlways
+        shot.name = "mail-box"
+        add(shot)
+        box.tap()
+        XCTAssertTrue(box.isSelected, "a tap did not tick the mail box")
+        app.buttons["signin-email"].tap()
+        XCTAssertTrue(app.textFields.firstMatch.waitForExistence(timeout: 5), "email field did not open")
+        XCTAssertTrue(box.isSelected, "the tick went on the email step")
     }
 
     func testSignedInNeverSeesTheWall() {

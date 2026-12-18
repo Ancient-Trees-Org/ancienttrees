@@ -1857,7 +1857,17 @@
   },
   "p_43296b4149990a775a24a4a6": {
    "last": "2026-11-24",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "dd661e63-f5c5-457c-8fa1-52591f224d17",
+     "tree_id": "dnv_001",
+     "tree_name": "Shakespeare Elm",
+     "city": "Denver",
+     "city_slug": "denver",
+     "display_name": null,
+     "live": "2026-12-18"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "ee80ee46-48b1-4e89-bc8d-23c892d50b1d",
@@ -3774,7 +3784,7 @@
    ]
   },
   "p_08293df73d646dc2b1163407": {
-   "last": "2026-12-06",
+   "last": "2026-12-17",
    "pending": [],
    "sent": [
     {
@@ -3801,6 +3811,11 @@
      "sighting_id": "cef391c4-2eb7-41de-9bcc-d1a8dfdc191f",
      "tree_id": "bos_015",
      "mailed": "2026-12-06"
+    },
+    {
+     "sighting_id": "13c9f6e8-8b9f-4188-8ad2-28ce425bea6b",
+     "tree_id": "hwp_001",
+     "mailed": "2026-12-17"
     }
    ]
   },
@@ -4775,19 +4790,57 @@
    ]
   },
   "p_88c227c08e0a1f0a0515622c": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-17",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "cb78dcb0-2ce0-4e0f-88e3-f75684c36ce9",
      "tree_id": "rot_017",
-     "tree_name": "The Wilhelmina Chestnut of Noordereiland",
-     "city": "Rotterdam",
-     "city_slug": "rotterdam",
+     "mailed": "2026-12-17"
+    }
+   ]
+  },
+  "p_059130d03b77ebc67731b1b3": {
+   "last": "2026-12-17",
+   "pending": [],
+   "sent": [
+    {
+     "sighting_id": "eaec114c-738f-4f86-a0f5-10ddf9dac009",
+     "tree_id": "ach_001",
+     "mailed": "2026-12-17"
+    }
+   ]
+  },
+  "p_df00ba826f2865861ce97d61": {
+   "last": null,
+   "pending": [],
+   "sent": []
+  },
+  "p_dd9b3b99b728a2210b311565": {
+   "last": "2026-12-17",
+   "pending": [
+    {
+     "sighting_id": "1d8cfdf4-7851-40cb-8acf-3c0a7f5da940",
+     "tree_id": "par_081",
+     "tree_name": "The Terebinth of the Serres d'Auteuil",
+     "city": "Paris",
+     "city_slug": "paris",
      "display_name": null,
-     "live": "2026-12-17"
+     "live": "2026-12-18"
     }
    ],
-   "sent": []
+   "sent": [
+    {
+     "sighting_id": "d059be94-d370-4c8f-9232-980bf3b228e4",
+     "tree_id": "par_065",
+     "mailed": "2026-12-17"
+    },
+    {
+     "sighting_id": "1f609344-7ba8-4516-8e22-e37497a37d02",
+     "tree_id": "par_065",
+     "mailed": "2026-12-17"
+    }
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {

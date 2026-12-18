@@ -148,7 +148,7 @@ def ios_stages():
                   f"{ui}/{w}" for w in ("BackKeepsPlaceWalk", "CardSwipeUpWalk", "CountryStaysWalk",
                                         "FeedRefreshWalk", "LocationAskWalk", "PersonProfileWalk",
                                         "ShareProfileWalk", "TreeCardDragWalk", "UndoWalk",
-                                        "WantRemoveWalk", "AmbassadorAskWalk",
+                                        "WantRemoveWalk", "AddTileWalk", "AmbassadorAskWalk",
                                         "ReviewNotReallyWalk")]), 40 * MIN,
               ["ios:walk:ReviewNotReallyWalk"]),
     ] + [

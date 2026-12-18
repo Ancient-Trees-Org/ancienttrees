@@ -1995,6 +1995,24 @@ def check_a_reader_lead_names_a_closed_reason():
     return out
 
 
+def check_a_duplicate_names_its_tree():
+    """A lead closed as a duplicate names the live tree, `duplicate_of`
+    ("<city>/<tree id>"), or `published_as` as the older ones do. Without it
+    sightings_link.py cannot tell the sender's row, and their tree says Pending
+    for good (Hidde, 2026-12-17, his own account). One sent twice before either
+    went live names the other sending instead: `duplicate_of_sighting`."""
+    with open("data/leads/_sightings.json", encoding="utf-8") as fh:
+        leads = json.load(fh).get("leads", [])
+    live = {os.path.basename(p)[:-5] + "/" + t["id"] for p in glob.glob("data/cities/*.json")
+            for t in json.load(open(p, encoding="utf-8")).get("trees") or []}
+    return ["sighting %s is closed as a duplicate without a live tree: set `duplicate_of` to "
+            "\"<city>/<tree id>\", or `duplicate_of_sighting` when the first one is not live."
+            % (l.get("sighting_id") or "?")[:12]
+            for l in leads if l.get("status") == "duplicate" and not l.get("unlinked")
+            and not l.get("duplicate_of_sighting")
+            and (l.get("duplicate_of") or l.get("published_as")) not in live]
+
+
 NOT_PUBLIC_EVIDENCE_SINCE = "2026-12-07"
 
 
@@ -2101,6 +2119,23 @@ def check_a_new_tree_has_a_photograph():
                        "tree of our own ships only with one (Hidde: \"we should only focus on trees "
                        "with photos\"); a reader's tree is exempt. Find a photo or keep it in data/leads/."
                        % (path, tree.get("id"), tree.get("name")))
+    return out
+
+
+def check_our_own_photograph_says_so():
+    """Our own photograph carries `source: "mine"`, or the website and Google
+    read its tree as one nobody photographed: no page, or a page Google is
+    told to skip (21 trees by 2026-12-17; Hidde: "dit is een boom met ucg dus
+    mag open", then "maken we deze fout vaker")."""
+    out = []
+    for path in sorted(glob.glob("data/cities/*.json")):
+        with open(path, encoding="utf-8") as fh:
+            trees = json.load(fh).get("trees") or []
+        for t in trees:
+            for p in [t.get("photo") or {}] + [x or {} for x in t.get("photos") or []]:
+                if p.get("license") == "Own photograph" and p.get("source") != "mine":
+                    out.append("%s: our own photograph without source \"mine\", so the tree "
+                         "gets no web page and stays out of Google" % t.get("id"))
     return out
 
 
@@ -4382,9 +4417,11 @@ def main():
                 + check_a_new_tree_has_a_photograph()
                 + check_a_reader_lead_names_a_closed_reason()
                 + check_not_public_names_what_shows_it()
+                + check_a_duplicate_names_its_tree()
                 + check_a_published_readers_photo_is_on_the_page()
                 + check_every_further_photo_has_a_verdict()
                 + check_own_supply_is_paused()
+                + check_our_own_photograph_says_so()
                 + check_story_length()
                 + check_one_common_name_per_species()
                 + check_one_latin_name_per_common_name()

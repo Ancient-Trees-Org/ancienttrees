@@ -124,6 +124,10 @@ NOT_OURS = ("Map", "TabBar", "NavigationBar", "Keyboard", "KeyboardKey",
 # identifier because the button itself carries none (2026-08-26).
 NOT_OURS_IDS = ("UIContinuousPathIntroductionView",)
 
+# What OFFSCREEN judges: words and what a person taps. Not photographs, which
+# are cropped by design, and not the containers they sit in.
+OFFSCREEN_TYPES = ("StaticText", "Button", "Link", "TextField", "SecureTextField")
+
 # THE FLOATING BAR IS IN NO PAGE'S GRID, and only the DRIFT check cares. It
 # still has to fit the screen and still has to clear 44 points; what it does
 # not have to do is start where a page's text starts, because it floats OVER
@@ -527,6 +531,24 @@ def check(screen, large=False):
                              f"ends at {el.right:.0f} on a {W:.0f} point screen, "
                              f"so {el.right - W:.0f} points are off the edge"))
 
+        # OFF THE TOP OR THE FOOT, WHERE NOTHING SCROLLS (2026-12-18). The
+        # sign-in wall at the largest text size on an iPhone SE stood 85
+        # points taller than the screen: the icon at y=-10 and the Privacy
+        # link past the bottom, and every rule above looked only sideways.
+        # Only text and controls that are partly on the screen and inside no
+        # scroll container: in a list the next line below the edge is a
+        # flick away, here it is gone.
+        if (el.type in OFFSCREEN_TYPES and el.bottom > 0
+                and not inside(el, ("ScrollView", "Table", "CollectionView"))):
+            if el.bottom > screen["h"] + SAME:
+                findings.append(("OFFSCREEN", el,
+                                 f"ends at y={el.bottom:.0f} on a {screen['h']:.0f} point "
+                                 f"screen and nothing here scrolls"))
+            elif el.y < -SAME:
+                findings.append(("OFFSCREEN", el,
+                                 f"starts at y={el.y:.0f}, above the screen, and "
+                                 f"nothing here scrolls"))
+
         # BURIED: a control that is on the screen, the right size and in the
         # right column, and that a person still cannot use because the
         # floating bar is drawn on top of it.
@@ -581,13 +603,19 @@ def check(screen, large=False):
             findings.append(("SMALL", el,
                              f"{el.w:.0f} by {el.h:.0f}, under Apple's 44 by 44"))
 
+    # OFFSCREEN judges the largest text size only for now, the run it was
+    # found and checked clean on (iPhone SE, iOS 18, 2026-12-18). At ordinary
+    # sizes a sheet at a lower detent may hold fixed content past the foot;
+    # widen it after one clean ordinary sweep on every phone.
+    if not large:
+        findings = [f for f in findings if f[0] != "OFFSCREEN"]
     findings += edge_drift(screen, els, "left")
     findings += edge_drift(screen, els, "right")
     if large:
         # At the largest text sizes alignment is not the question (a heading
         # that wraps moves by design); what breaks is words running into words
         # and off the screen. SMALL stays: a control only grows with the text.
-        findings = [f for f in findings if f[0] in ("CLIPPED", "SMALL", "BURIED")
+        findings = [f for f in findings if f[0] in ("CLIPPED", "SMALL", "BURIED", "OFFSCREEN")
                     # The terms link inside the sign-in sentence grows with
                     # the text past the 28 point line the SMALL exemption
                     # allows; it is still a line of text, not a button.
@@ -768,6 +796,11 @@ def edge_drift(screen, els, side):
         if (el.type not in INVISIBLE and el.type not in NOT_OURS and el.w > 48 and el.h > 4
                 and 0 <= e < W / 2 and not in_shelf(el)
                 and el.ident not in FLOATS_OVER_PAGES and el.ident not in ON_A_PHOTO
+                # A link inside a sentence ends where the sentence wraps, so its
+                # edge is no margin (the exemption the size loop makes too;
+                # 2026-12-17, "Privacy notice" against the mail box's words).
+                and not (el.type == "Link" and el.h < 28 * screen.get("scale", 1.0)
+                         and str(el.ident or el.label).startswith("https://ancienttrees.app/"))
                 and not inside(el, NOT_OURS, NOT_OURS_IDS) and not centred(el, W)
                 and not centred_in_button(el, els)
                 and not cropped_by_its_card(el, W)

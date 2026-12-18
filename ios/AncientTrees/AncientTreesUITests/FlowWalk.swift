@@ -217,6 +217,16 @@ final class FlowWalk: XCTestCase {
             // "Add a new tree" from the list, which nothing walked until Hidde
             // tapped it on 2026-10-15 and landed on "Thank you, that helps":
             // it has to end on the new tree's draft page, near and far.
+            // A LIBRARY PHOTO WITHOUT A PLACE (feedback 2423, 2026-12-12): the map opens
+            // on the region, the button zooms in first and only then places the tree.
+            Flow(name: "library-photo-no-place",
+                 args: ["-collect", "-collect-place", "-at=51.16,0.96"] + signedIn, steps: [
+                Step(name: "zoom-in-first") {
+                    Self.tap($0, "Zoom in to the tree")
+                    XCTAssertTrue($0.buttons["The tree is here"].waitForExistence(timeout: 10))
+                },
+                Step(name: "the-tree-is-here") { Self.tap($0, "The tree is here") },
+            ]),
             Flow(name: "add-new-tree-from-the-list",
                  // Beside the Hortus and Wertheimpark: four of ours within 80 m,
                  // so the list leads and "I'm not sure which" is there.

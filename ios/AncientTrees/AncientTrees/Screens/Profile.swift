@@ -576,7 +576,7 @@ struct ProfileView: View {
                 VStack(alignment: .leading, spacing: 18) {
                     VStack(alignment: .leading, spacing: 6) {
                         Text("The map").font(.cardTitle).foregroundStyle(Brand.ink)
-                        Text("Map © OpenFreeMap, OpenMapTiles, OpenStreetMap contributors. Walking routes by Valhalla via FOSSGIS, on OpenStreetMap data.")
+                        Text("Map © OpenFreeMap, OpenMapTiles, OpenStreetMap contributors. Walking routes by Valhalla via FOSSGIS, on OpenStreetMap data. Places in search by GeoNames, CC BY 4.0.")
                             .font(.footnote).foregroundStyle(Brand.inkSoft)
                             .fixedSize(horizontal: false, vertical: true)
                         Link("OpenStreetMap copyright",

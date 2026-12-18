@@ -31,6 +31,14 @@
   "2438": {
    "bug": "ESC-2026-12-12-adding-a-tree-a-reader-found-it-hard-to-",
    "date": "2026-12-15"
+  },
+  "2557": {
+   "bug": "ESC-2026-12-14-android-tapping-a-tree-sometimes-shows-n",
+   "skipped": "no mail needed (Hidde, 2026-12-17)"
+  },
+  "2622": {
+   "bug": "ESC-2026-12-16-a-tree-s-seasons-tile-opens-the-viewer-o",
+   "date": "2026-12-17"
   }
  }
 }

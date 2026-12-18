@@ -92,10 +92,12 @@
    "location_kind": "device",
    "photo": "p_6312cf4c9007b0fcfae9011c/B425B49F-7FDC-4777-8D29-E5435F2EEACB.jpg",
    "nearest_published_m": 53,
-   "status": "duplicate",
-   "why": "Same tree as nra_010 (Roben-sugi of Nigatsu-do), photographed seconds apart from the shot already approved as nra_010's photo. Not a new tree.",
+   "status": "published",
+   "why": "2026-12-17: live as nara/nra_020 on Hidde's word.",
    "seen": "2026-09-07",
-   "unlinked": true
+   "unlinked": true,
+   "judged": "2026-12-17",
+   "published_as": "nara/nra_020"
   },
   {
    "sighting_id": "a837bea4-a793-40f5-b17d-942b3294557f",
@@ -109,9 +111,10 @@
    "photo": "p_6312cf4c9007b0fcfae9011c/A837BEA4-A793-40F5-B17D-942B3294557F.jpg",
    "nearest_published_m": 33,
    "status": "duplicate",
-   "why": "Same tree as nra_010 (Roben-sugi of Nigatsu-do), photographed seconds apart from the shot already approved as nra_010's photo. Not a new tree.",
+   "why": "2026-12-17: same tree as b425b49f, seconds apart; not the Roben-sugi nra_010, as first written.",
    "seen": "2026-09-07",
-   "unlinked": true
+   "unlinked": true,
+   "duplicate_of_sighting": "b425b49f-7fdc-4777-8d29-e5435f2eeacb"
   },
   {
    "sighting_id": "1ccb34b2-ecda-41b1-9d34-2ec98b238ae4",
@@ -124,11 +127,13 @@
    "location_kind": "device",
    "photo": "p_6312cf4c9007b0fcfae9011c/1CCB34B2-ECDA-41B1-9D34-2EC98B238AE4.jpg",
    "nearest_published_m": 99,
-   "status": "lead",
-   "why": "Published as a Nara tree on 2026-09-07 and RETIRED 2026-09-08: no verified source existed for the tree, only the photograph. Full story and coordinate kept in data/leads/nara.json. Do not re-publish without a source that names the tree.",
+   "status": "held",
+   "why": "2026-12-17: a tall cedar with a flared foot by a small shrine near Nigatsu-do, one of many on this slope. Was live as nra_011 and retired 2026-09-08; that stands.",
    "seen": "2026-09-07",
    "unlinked": true,
-   "mine": true
+   "mine": true,
+   "hold": "not_special",
+   "judged": "2026-12-17"
   },
   {
    "sighting_id": "64685b04-4d75-4cb1-837c-17923ac69ef0",
@@ -141,11 +146,13 @@
    "location_kind": "device",
    "photo": "p_6312cf4c9007b0fcfae9011c/64685B04-4D75-4CB1-837C-17923AC69EF0.jpg",
    "nearest_published_m": 89,
-   "status": "lead",
-   "why": "Published as a Nara tree on 2026-09-07 and RETIRED 2026-09-08: no verified source existed for the tree, only the photograph. Full story and coordinate kept in data/leads/nara.json. Do not re-publish without a source that names the tree.",
+   "status": "held",
+   "why": "2026-12-17: a leaning cedar behind power lines on the Nigatsu-do approach. Was live as nra_012 and retired 2026-09-08; that stands.",
    "seen": "2026-09-07",
    "unlinked": true,
-   "mine": true
+   "mine": true,
+   "hold": "not_special",
+   "judged": "2026-12-17"
   },
   {
    "sighting_id": "3ff2072f-e865-48d3-8248-8ff507419b84",
@@ -158,11 +165,13 @@
    "location_kind": "device",
    "photo": "p_6312cf4c9007b0fcfae9011c/3FF2072F-E865-48D3-8248-8FF507419B84.jpg",
    "nearest_published_m": 337,
-   "status": "lead",
-   "why": "Published as a Nara tree on 2026-09-07 and RETIRED 2026-09-08: no verified source existed for the tree, only the photograph. Full story and coordinate kept in data/leads/nara.json. Do not re-publish without a source that names the tree.",
+   "status": "held",
+   "why": "2026-12-17: a broad camphor beside a pond pavilion in Nara Park, seen from far off. Was live as nra_013 and retired 2026-09-08 as not established as remarkable; that stands.",
    "seen": "2026-09-07",
    "unlinked": true,
-   "mine": true
+   "mine": true,
+   "hold": "not_special",
+   "judged": "2026-12-17"
   },
   {
    "sighting_id": "b7db17d2-df60-4c9d-9cb5-79de2196dc29",
@@ -192,10 +201,12 @@
    "location_kind": "device",
    "photo": "p_6312cf4c9007b0fcfae9011c/1D61E594-71C7-4620-9DE1-6CB28BF643D3.jpg",
    "nearest_published_m": 341,
-   "status": "duplicate",
-   "why": "Same tree as b7db17d2, photographed 14 seconds apart; published as nra_014 (Nara), 2026-09-07.",
+   "status": "held",
+   "why": "2026-12-17: a ginkgo on a grass bank opposite shops in Suimon-cho, Nara. Was live as nra_014 and retired 2026-09-08; that stands.",
    "seen": "2026-09-07",
-   "unlinked": true
+   "unlinked": true,
+   "hold": "not_special",
+   "judged": "2026-12-17"
   },
   {
    "sighting_id": "b6706a98-e0b8-4790-9e97-ef93ec90c711",
@@ -208,10 +219,12 @@
    "location_kind": "device",
    "photo": "p_6312cf4c9007b0fcfae9011c/B6706A98-E0B8-4790-9E97-EF93EC90C711.jpg",
    "nearest_published_m": 357,
-   "status": "duplicate",
-   "why": "Same tree as b7db17d2, photographed seconds apart; published as nra_014 (Nara), 2026-09-07.",
+   "status": "held",
+   "why": "2026-12-17: the same Suimon-cho ginkgo as 1d61e594 from the street side. Was live as nra_014 and retired 2026-09-08; that stands.",
    "seen": "2026-09-07",
-   "unlinked": true
+   "unlinked": true,
+   "hold": "not_special",
+   "judged": "2026-12-17"
   },
   {
    "sighting_id": "0c00d472-ba14-4cf4-b53d-a1d407d2c2e4",
@@ -271,10 +284,12 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "LOOKED at 2026-09-11: a gnarled veteran tree (cherry-type bark and leaf) inside a low stone fence at a shrine gate near Yasaka Shrine, Gion, with a lantern post and torii visible, evidently tended ground. No register hit within 100m and no encyclopaedia article within 300m. A real candidate, not a test shot, but needs the normal bar: identify the shrine, find a second source (shrine signage, a Kyoto monumental-tree list) and confirm species and any age before it can be a page.",
+   "status": "published",
+   "why": "2026-12-17: live as kyoto/kyo_023 on Hidde's word.",
    "seen": "2026-09-11",
-   "unlinked": true
+   "unlinked": true,
+   "judged": "2026-12-17",
+   "published_as": "kyoto/kyo_023"
   },
   {
    "sighting_id": "a90d9031-8708-45ed-a717-7ce1678173a2",
@@ -383,10 +398,12 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "LOOKED at 2026-09-16: a large, wide-crowned tree with a heavily branched, low-forking canopy (broadleaf, glossy simple leaves, coarse grey-brown bark), standing in a riverside park with stone picnic benches and a promenade railing, apartment towers behind, consistent with a park along the Naka River in central Fukuoka. Shape and bark are consistent with a camphor (Cinnamomum camphora), common as a large park specimen in Fukuoka, but not confirmed. corroborate.py finds no register entry within 100m and no encyclopaedia article on a tree within 300m: unlisted, needs the normal two-source bar from scratch. Not yet researched beyond the photo; a genuine candidate, not a test shot, but needs species confirmation, a girth or age source, and identification of the specific park before it can be a page.",
+   "status": "published",
+   "why": "2026-12-17: live as fukuoka/fuk_020 on Hidde's word.",
    "seen": "2026-09-16",
-   "unlinked": true
+   "unlinked": true,
+   "judged": "2026-12-17",
+   "published_as": "fukuoka/fuk_020"
   },
   {
    "sighting_id": "acd2ee12-76dd-412d-9fe0-f2f0bdefb000",
@@ -407,10 +424,12 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "LOOKED at 2026-09-23: a multi-stemmed broadleaf tree rooted directly into the stone rampart beside the East Gate ruins (東門跡) of Oka Castle (岡城跡) in Taketa, Oita, a nationally designated historic site (the castle behind \"Kojo no Tsuki\"). Genuinely striking, self-seeded on the ishigaki wall itself. corroborate.py finds no register entry within 100m and no encyclopaedia article about a tree here. Not yet species-identified (broadleaf, opposite branching, could be a zelkova or hackberry) and no source names this specific tree. Needs species ID and a second source before a page; the castle's own site (okajou.jp) or Taketa city's cultural-property list is the next place to check.",
+   "status": "published",
+   "why": "2026-12-17: live as taketa/tkt_003 on Hidde's word.",
    "seen": "2026-09-20",
-   "unlinked": true
+   "unlinked": true,
+   "judged": "2026-12-17",
+   "published_as": "taketa/tkt_003"
   },
   {
    "sighting_id": "5d23ad5d-ee3b-449e-91bf-12956befbb8c",
@@ -483,10 +502,12 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "LOOKED at 2026-09-23: a backlit, twin-trunked broadleaf tree in Kawaminami, Koyu district, Miyazaki, standing in semi-wild ground beside a small outbuilding roof, no shrine, plaque or tended setting visible. The reader's own name and girth (400cm) are self-reported, not a source, and \"kamfer\" (camphor) is unconfirmed from the photo alone: backlighting hides the leaves. corroborate.py finds no register entry within 100m and no encyclopaedia article. The least distinctive of this batch: no context marks it out from an ordinary roadside tree. Needs species confirmation and a real source before it is more than a lead.",
+   "status": "held",
+   "why": "2026-12-17: a many-stemmed camphor against the sun in undergrowth at Kawaminami. The 400 cm is our own measure and is not large for a camphor in Japan.",
    "seen": "2026-09-22",
-   "unlinked": true
+   "unlinked": true,
+   "hold": "not_special",
+   "judged": "2026-12-17"
   },
   {
    "sighting_id": "12168ca4-f893-4296-a444-14bd9e2c4e09",
@@ -507,11 +528,13 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "LOOKED at 2026-09-23: a wide banyan-type fig with aerial roots and a strangler-like multi-stemmed base, beside a staked young windmill palm, in landscaped grounds at Aoshima (青島), Miyazaki City, a resort islet with its own subtropical plant garden (青島亜熱帯植物園). Reads as tended, garden ground rather than a wild site (mown lawn, stroller and playground path in frame). corroborate.py finds no register entry within 100m and no encyclopaedia article. Could be a genuine garden specimen or an ordinary planting; needs the garden's own records checked before it is more than a lead.",
+   "status": "held",
+   "why": "2026-12-17: a banyan-like fig half hidden behind a young staked palm at Aoshima, no trunk to see. An ordinary park planting in this frame.",
    "seen": "2026-09-22",
    "species_basis": "genus read from the tree's own name; ask the reader which species",
-   "unlinked": true
+   "unlinked": true,
+   "hold": "not_special",
+   "judged": "2026-12-17"
   },
   {
    "sighting_id": "48129024-139c-4b61-9136-2a2bd746b52e",
@@ -532,10 +555,12 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "LOOKED at 2026-09-23: an Araucaria (likely a bunya or hoop pine) on manicured resort lawn beside a restaurant building at Aoshima, Miyazaki, 110m from 12168ca4, with landscape lighting fixtures and palms in view. Reads as a planted ornamental specimen in a maintained garden setting rather than a remarkable or ancient tree: healthy, unremarkable girth for its species, no plaque or distinguishing feature. corroborate.py finds no register entry within 100m and no encyclopaedia article. Unlikely to clear the bar; kept as a lead rather than pursued further.",
+   "status": "held",
+   "why": "2026-12-17: a well-shaped young Norfolk Island pine type on a resort lawn at Aoshima, an ornamental planting.",
    "seen": "2026-09-22",
-   "unlinked": true
+   "unlinked": true,
+   "hold": "not_special",
+   "judged": "2026-12-17"
   },
   {
    "sighting_id": "01d9c8b8-147f-40d5-af0c-d81857c90f91",
@@ -558,10 +583,12 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "LOOKED at 2026-09-25: a mature street tree on a Kagoshima road, photographed backlit against the sky beside apartment blocks and power lines. No unusual girth or crown shape visible, no plaque legible, no register entry within 100 m and nobody has written it up (corroborate.py checked). Ordinary urban shade tree rather than a candidate for the normal bar. Kept as a lead, not pursued further.",
+   "status": "published",
+   "why": "2026-12-17: live as kagoshima/kag_018 on Hidde's word.",
    "seen": "2026-09-25",
-   "unlinked": true
+   "unlinked": true,
+   "judged": "2026-12-17",
+   "published_as": "kagoshima/kag_018"
   },
   {
    "sighting_id": "b4b65fef-1ac7-4ebd-ae21-88200be2fb81",
@@ -584,10 +611,12 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "LOOKED at 2026-09-25 (duplicate shot of the same tree as 9f1810d8, taken 17 seconds apart): a single, dramatic wide-crowned tree with a swollen, buttressed trunk, standing alone on the lawn at the Kagoshima honko waterfront by the Sakurajima ferry terminal, Sakurajima volcano across the bay behind it. Genuinely striking, spectacle visible in the photograph, and it is clearly a maintained specimen (propped, set apart on its own lawn). But no register entry within 100 m and no Wikipedia or web source names it (searched in Japanese and English 2026-09-25); species reads as a kapok/silk-floss tree (Ceiba/Bombax) from the buttressed base and palmate leaves, not confirmed. Worth a proper research pass on this exact spot (honko waterfront, Sakurajima ferry terminal green) to find a park sign or municipal source before it can clear the normal bar. Kept as a lead.",
+   "status": "published",
+   "why": "2026-12-17: live as kagoshima/kag_017 on Hidde's word.",
    "seen": "2026-09-25",
-   "unlinked": true
+   "unlinked": true,
+   "judged": "2026-12-17",
+   "published_as": "kagoshima/kag_017"
   },
   {
    "sighting_id": "9f1810d8-0bbf-4220-81f7-47c9177c974a",
@@ -857,10 +886,12 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "LOOKED 2026-10-04: own sighting (mine), no girth, age or note entered, no register or write-up within 300 m, photograph file not on this runner so not judged. Nothing sets this ginkgo apart from its neighbours. Stays a lead.",
+   "status": "published",
+   "why": "2026-12-17: live as tokyo/tok_027 on Hidde's word.",
    "seen": "2026-10-04",
-   "unlinked": true
+   "unlinked": true,
+   "judged": "2026-12-17",
+   "published_as": "tokyo/tok_027"
   },
   {
    "sighting_id": "8f4e7266-cc24-46b3-9a6d-5e8a94bba199",
@@ -952,10 +983,12 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "2026-10-06 verdict: lead. Owner-account test photographs in Shinjuku (mine, never credited). No register entry within 100 m, no article within 300 m, no age or girth, nothing marking it out from its neighbours. Photograph not on disk (private bucket), so not judged against the Cadiz standard. No page until something sets it apart.",
+   "status": "published",
+   "why": "2026-12-17: live as tokyo/tok_029 on Hidde's word.",
    "seen": "2026-10-06",
-   "unlinked": true
+   "unlinked": true,
+   "judged": "2026-12-17",
+   "published_as": "tokyo/tok_029"
   },
   {
    "sighting_id": "a4fa2700-1d89-4bf7-8f6e-0eafa60dc4d9",
@@ -979,10 +1012,12 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "2026-10-06 verdict: lead. Owner-account test photographs in Shinjuku (mine, never credited). No register entry within 100 m, no article within 300 m, no age or girth, nothing marking it out from its neighbours. Photograph not on disk (private bucket), so not judged against the Cadiz standard. No page until something sets it apart.",
+   "status": "published",
+   "why": "2026-12-17: live as tokyo/tok_026 on Hidde's word.",
    "seen": "2026-10-06",
-   "unlinked": true
+   "unlinked": true,
+   "judged": "2026-12-17",
+   "published_as": "tokyo/tok_026"
   },
   {
    "sighting_id": "ae06e952-7de0-46ab-aada-af2be3d5c8ca",
@@ -1006,10 +1041,12 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "2026-10-06 verdict: lead. Owner-account test photographs in Shinjuku (mine, never credited). No register entry within 100 m, no article within 300 m, no age or girth, nothing marking it out from its neighbours. Photograph not on disk (private bucket), so not judged against the Cadiz standard. No page until something sets it apart.",
+   "status": "published",
+   "why": "2026-12-17: live as tokyo/tok_028 on Hidde's word.",
    "seen": "2026-10-06",
-   "unlinked": true
+   "unlinked": true,
+   "judged": "2026-12-17",
+   "published_as": "tokyo/tok_028"
   },
   {
    "sighting_id": "d0d4ee1d-a0c3-4c4f-966f-ee01f7ecb592",
@@ -1035,10 +1072,12 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "2026-10-06 verdict: lead. Owner-account test photographs in Shinjuku (mine, never credited). No register entry within 100 m, no article within 300 m, no age or girth, nothing marking it out from its neighbours. Photograph not on disk (private bucket), so not judged against the Cadiz standard. No page until something sets it apart.",
+   "status": "published",
+   "why": "2026-12-17: live as tokyo/tok_025 on Hidde's word.",
    "seen": "2026-10-06",
-   "unlinked": true
+   "unlinked": true,
+   "judged": "2026-12-17",
+   "published_as": "tokyo/tok_025"
   },
   {
    "sighting_id": "038ab20e-98e0-4335-b154-08263b494999",
@@ -1062,10 +1101,12 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "2026-10-06 verdict: lead. Owner-account test photographs in Shinjuku (mine, never credited). No register entry within 100 m, no article within 300 m, no age or girth, nothing marking it out from its neighbours. Photograph not on disk (private bucket), so not judged against the Cadiz standard. No page until something sets it apart.",
+   "status": "published",
+   "why": "2026-12-17: live as tokyo/tok_030 on Hidde's word.",
    "seen": "2026-10-06",
-   "unlinked": true
+   "unlinked": true,
+   "judged": "2026-12-17",
+   "published_as": "tokyo/tok_030"
   },
   {
    "sighting_id": "34bc1a6d-a58a-427c-985e-d252a97a697b",
@@ -1089,11 +1130,12 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "duplicate",
-   "why": "2026-10-20 verdict: duplicate of tok_009 (The Meiji Jingu Gaien Ginkgo Avenue, live in Tokyo). The inbox did not match it because the fix was 588 m from our approximate pin, past the 30 m match radius; Hidde asked about it in the digest. Owner-account photograph, never published.",
+   "status": "published",
+   "why": "2026-12-17: live as tokyo/tok_025 on Hidde's word.",
    "seen": "2026-10-15",
    "unlinked": true,
-   "tree_id": "tok_009"
+   "judged": "2026-12-17",
+   "published_as": "tokyo/tok_025"
   },
   {
    "sighting_id": "c86ff6bf-232a-499b-bf45-d34626073ac7",
@@ -1147,10 +1189,12 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "2026-10-18 verdict: lead. Owner-account photograph (mine, never credited), looked at: a large old willow (Salix) trunk with a second stem on a waterside bank in Baarn. No register entry within 100 m, no Wikipedia article within 300 m, no note, age or girth. Nearest tree we publish is 910 m away. Kept with its coordinate; a page needs a source or a measured girth.",
+   "status": "published",
+   "why": "2026-12-17: live as baarn/brn_012 on Hidde's word.",
    "seen": "2026-10-18",
-   "unlinked": true
+   "unlinked": true,
+   "judged": "2026-12-17",
+   "published_as": "baarn/brn_012"
   },
   {
    "sighting_id": "2aa7147b-3a7b-49eb-8b8a-da81f726eda1",
@@ -1302,9 +1346,11 @@
      }
     ]
    },
-   "status": "lead",
-   "why": "2026-10-31, photo looked at: a tall sweetgum (Liquidambar) in full autumn colour in Cantonspark. No register entry or written source for it (the tulip tree and sequoia nearby are brn_007 and brn_002). Spectacle, but no size or age to say; stays a lead. Hidde's own (mine).",
-   "seen": "2026-10-30"
+   "status": "published",
+   "why": "2026-12-17: live as baarn/brn_011 on Hidde's word.",
+   "seen": "2026-10-30",
+   "judged": "2026-12-17",
+   "published_as": "baarn/brn_011"
   },
   {
    "sighting_id": "f6164700-7588-470f-947b-6504bd25a3bb",
@@ -1343,10 +1389,12 @@
      }
     ]
    },
-   "status": "lead",
-   "why": "2026-10-31, photo looked at: a large European beech on a lawn in Cantonspark, good daylight frame. Register LRMB 1696954 'Groene beuk Cantonspark' is 56 m off and sits by the main entrance beside the wintertuin; its text names a second fine beech (430 cm) near the Heemskerklaan entrance. Which trunk this is stays open, so it waits until the register pin or a second photograph settles it. Hidde's own (mine).",
+   "status": "published",
+   "why": "2026-12-17: live as baarn/brn_009 on Hidde's word.",
    "seen": "2026-10-30",
-   "write_pass_2026_11_01": "Held as a lead by the write pass 2026-11-01: this is our own photograph (mine), not a reader's, it carries no note, and which Cantonspark beech it shows (register 1696954 by the wintertuin or the 430 cm beech near the Heemskerklaan entrance) is still open."
+   "write_pass_2026_11_01": "Held as a lead by the write pass 2026-11-01: this is our own photograph (mine), not a reader's, it carries no note, and which Cantonspark beech it shows (register 1696954 by the wintertuin or the 430 cm beech near the Heemskerklaan entrance) is still open.",
+   "judged": "2026-12-17",
+   "published_as": "baarn/brn_009"
   },
   {
    "sighting_id": "7c4530f7-0ee8-4011-a82c-78118e7d9845",
@@ -1385,9 +1433,11 @@
      }
     ]
    },
-   "status": "lead",
-   "why": "2026-10-31, photo looked at: a sweetgum (Liquidambar) in red and yellow autumn colour by the Cantonspark balustrade. No register entry or written source; stays a lead, a best_time candidate (autumn colour) if it ever gets a page. Hidde's own (mine).",
-   "seen": "2026-10-30"
+   "status": "published",
+   "why": "2026-12-17: live as baarn/brn_010 on Hidde's word.",
+   "seen": "2026-10-30",
+   "judged": "2026-12-17",
+   "published_as": "baarn/brn_010"
   },
   {
    "sighting_id": "15a3b6f1-3dd9-4ac2-bec5-bbd1c47d7613",
@@ -1779,7 +1829,8 @@
    },
    "status": "duplicate",
    "why": "duplicate 2026-11-15: the same photograph and fix as e731e63c, now lyt_001",
-   "seen": "2026-11-15"
+   "seen": "2026-11-15",
+   "duplicate_of": "lytham/lyt_001"
   },
   {
    "sighting_id": "tip-703",
@@ -2138,7 +2189,8 @@
    },
    "status": "duplicate",
    "why": "2026-11-15: A phone screenshot of the same photograph as fda250f8 (King of the Forest), from a second account; duplicate.",
-   "seen": "2026-11-15"
+   "seen": "2026-11-15",
+   "duplicate_of": "dunkeld/dnk_010"
   },
   {
    "sighting_id": "tip-717",
@@ -2847,7 +2899,8 @@
    },
    "status": "duplicate",
    "why": "2026-11-15: the same photograph as e1144bea, sent again 27 seconds later.",
-   "seen": "2026-11-15"
+   "seen": "2026-11-15",
+   "duplicate_of": "fertoujlak/fuj_001"
   },
   {
    "sighting_id": "1306c000-ed52-40f3-ad73-c6f414c5dbff",
@@ -16145,10 +16198,12 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "duplicate",
-   "why": "A second copy of website tip 703 (same note and photograph), held 2026-11-15 as tip-703; that verdict stands.",
+   "status": "held",
+   "why": "2026-12-17: second copy of tip-703, whose verdict stands: private land, no public access.",
    "seen": "2026-12-04",
-   "judged": "2026-12-04"
+   "judged": "2026-12-17",
+   "hold": "not_public",
+   "not_public_evidence": "nonington.org.uk and Kent Heritage Trees: private land in Fredville Park, not visible from public access"
   },
   {
    "sighting_id": "c79d68fa-b761-4ea7-af30-e20fe329bc12",
@@ -20785,7 +20840,457 @@
    "status": "duplicate",
    "why": "2026-12-17: the same photograph as 3a1ebb25 (the Colchester Castle sycamore), sent a second time by the same account with no name or note; duplicate, the tree is live as colchester/cls_003.",
    "seen": "2026-12-17",
+   "judged": "2026-12-17",
+   "duplicate_of": "colchester/cls_003"
+  },
+  {
+   "sighting_id": "0452b057-4b38-4ce6-bc6e-47e500dca98e",
+   "user_id": "p_5ad3b6676edab0c30c98329c",
+   "mine": false,
+   "name": "Dja Dja Wurrung Birthing Tree in Talbot",
+   "unsure_among": null,
+   "species": "River Red Gum",
+   "age": "700 years",
+   "girth_cm": 1500,
+   "girth_hugs": null,
+   "note": "For centuries this ancient River Red Gum provided shelter to Dja Dja Wurrung women giving birth. It is classified as a tree of state significance by the National Trust.",
+   "latitude": -37.1525166666667,
+   "longitude": 143.703858333333,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_5ad3b6676edab0c30c98329c/0452B057-4B38-4CE6-BC6E-47E500DCA98E.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/0452b057-4b38-4ce6-bc6e-47e500dca98e-extra-1.jpg",
+    "out/sightings/0452b057-4b38-4ce6-bc6e-47e500dca98e-extra-2.jpg"
+   ],
+   "extra_months": [
+    12,
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "a vast hollow, fire-blackened river red gum with a Midlands Historical Society plaque at its foot, photo GPS fix; the Victorian Heritage Database lists it (place 70681). Live.",
+   "seen": "2026-12-17",
+   "published_as": "talbot/tal_001",
    "judged": "2026-12-17"
+  },
+  {
+   "sighting_id": "fb90e913-2733-4718-9aee-bdffee07a827",
+   "user_id": "p_dd9b3b99b728a2210b311565",
+   "mine": false,
+   "name": "Northern Catalpa in Paris",
+   "unsure_among": null,
+   "species": "Northern Catalpa",
+   "age": null,
+   "girth_cm": 200,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 48.8476243527753,
+   "longitude": 2.25331444842929,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_dd9b3b99b728a2210b311565/FB90E913-2733-4718-9AEE-BDFFEE07A827.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 42,
+   "register": {
+    "verdict": "designated",
+    "why": "a register entry sits 5 m away (paris-arbres-remarquables, Catalpa du Nord): an official body already calls this one remarkable",
+    "nearest": [
+     {
+      "lat": 48.847581850028334,
+      "lng": 2.2532779035516213,
+      "source": "paris-arbres-remarquables",
+      "designation": "Arbre remarquable de Paris",
+      "name": "Catalpa du Nord",
+      "species": "Catalpa speciosa",
+      "girth_cm": 200.0,
+      "height_m": 3.0,
+      "distance_m": 5.4
+     }
+    ]
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-17: the whole reclining catalpa from the lawn: a pale trunk and limbs lying along the grass and knotting over one another, bare branches fanning out to the right, overcast daylight, colour; the same knotted trunk as on the City of Paris register sheet 136448. Live as paris/par_079, on the City of Paris register's coordinate.",
+   "seen": "2026-12-17",
+   "judged": "2026-12-17",
+   "published_as": "paris/par_079"
+  },
+  {
+   "sighting_id": "5b6754ca-9057-4bf2-b452-73baaa0ad30b",
+   "user_id": "p_df00ba826f2865861ce97d61",
+   "mine": false,
+   "name": "Ginkgo in Granada",
+   "unsure_among": null,
+   "species": "Ginkgo",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "Set in Granada botanical garden in the city center 10 minutes from the cathedral",
+   "latitude": 37.1774368055556,
+   "longitude": -3.60197994444444,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_df00ba826f2865861ce97d61/5B6754CA-9057-4BF2-B452-73BAAA0AD30B.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 93,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "published_as": "granada/gra_003",
+   "judged": "2026-12-17",
+   "why": "2026-12-17: the Granada botanical garden's ginkgo, our gra_003 (no photograph on our page, pin approximate 93 m off at the Faculty of Law); the photo's GPS is inside the same small garden and it shows a single large old ginkgo in full gold before the faculty building. Sent to gra_003's queue.",
+   "seen": "2026-12-17",
+   "belongs_to": "gra_003"
+  },
+  {
+   "sighting_id": "ded9c0da-d5fb-4443-8bb3-aadd94bcc174",
+   "user_id": "p_df00ba826f2865861ce97d61",
+   "mine": false,
+   "name": "A tree in Granada",
+   "unsure_among": null,
+   "species": "Japanese Pagoda Tree (Styphnolobium japonicum)",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "Tred in Granada botanical garden near cathedral ",
+   "latitude": 37.1787942475683,
+   "longitude": -3.60471619378571,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_df00ba826f2865861ce97d61/DED9C0DA-D5FB-4443-8BB3-AADD94BCC174.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/ded9c0da-d5fb-4443-8bb3-aadd94bcc174-extra-1.jpg"
+   ],
+   "extra_months": [
+    12
+   ],
+   "nearest_published_m": 286,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-17: a tall old pagoda tree in autumn yellow rising above the cactus beds of a labelled botanical garden, a fan palm and a tall pine beside it, the garden's buildings behind; daylight, colour. Their second photograph is the garden label at the foot of its trunk: 'Fabaceae / Sophora japonica L. / Sófora / E. DE ASIA'. Live as granada/gra_014; the garden's own page names its sophora the oldest plant there (1856). Pin on the garden the reader named, approximate: the photo's GPS fell 250 m outside it.",
+   "seen": "2026-12-17",
+   "judged": "2026-12-17",
+   "published_as": "granada/gra_014"
+  },
+  {
+   "sighting_id": "8c104bc4-377a-4587-9c55-b717483d38ee",
+   "user_id": "p_dd9b3b99b728a2210b311565",
+   "mine": false,
+   "name": "",
+   "species": "Southern Magnolia",
+   "age": null,
+   "girth_cm": 187,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 48.8472403616351,
+   "longitude": 2.25198259523316,
+   "near": "Paris",
+   "photo": "p_dd9b3b99b728a2210b311565/8C104BC4-377A-4587-9C55-B717483D38EE.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/8c104bc4-377a-4587-9c55-b717483d38ee-extra-1.jpg",
+    "out/sightings/8c104bc4-377a-4587-9c55-b717483d38ee-extra-2.jpg",
+    "out/sightings/8c104bc4-377a-4587-9c55-b717483d38ee-extra-3.jpg"
+   ],
+   "nearest_published_m": 10,
+   "sent_for": "par_064",
+   "status": "published",
+   "why": "Photograph viewed 2026-12-17: the whole magnolia from the path: a broad evergreen dome of glossy leaves on several stems spreading low to the lawn, overcast daylight, colour. A further photograph shows the City of Paris plaque at its foot, another the multi-stemmed trunk. Sent for par_064 but a different tree: City of Paris register 136305, 6 m away. Live as paris/par_080.",
+   "seen": "2026-12-17",
+   "judged": "2026-12-17",
+   "published_as": "paris/par_080"
+  },
+  {
+   "sighting_id": "0cafeb59-46ef-4db8-892e-5b62e6614262",
+   "user_id": "p_dd9b3b99b728a2210b311565",
+   "mine": false,
+   "name": "Terebinth in Paris",
+   "unsure_among": null,
+   "species": "Terebinth",
+   "age": null,
+   "girth_cm": 170,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 48.8458574448356,
+   "longitude": 2.2530884917657,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_dd9b3b99b728a2210b311565/0CAFEB59-46EF-4DB8-892E-5B62E6614262.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 165,
+   "register": {
+    "verdict": "designated",
+    "why": "a register entry sits 7 m away (paris-arbres-remarquables, Pistachier térébinthe): an official body already calls this one remarkable",
+    "nearest": [
+     {
+      "lat": 48.84590426297835,
+      "lng": 2.2530267640826374,
+      "source": "paris-arbres-remarquables",
+      "designation": "Arbre remarquable de Paris",
+      "name": "Pistachier térébinthe",
+      "species": "Pistacia terebinthus",
+      "girth_cm": 176.0,
+      "height_m": 12.0,
+      "distance_m": 6.9
+     }
+    ]
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-17: the whole terebinth from the lawn, bare in winter: a single leaning trunk, green with moss, opening into a wide crown of crooked limbs beside the long glasshouse, the City of Paris sign 'Pistachier terebinthe' at its foot, overcast daylight, colour; the same leaning trunk beside the same glasshouse as on the City of Paris register sheet 113571. Live as paris/par_081 on the register's coordinate.",
+   "seen": "2026-12-17",
+   "judged": "2026-12-17",
+   "published_as": "paris/par_081"
+  },
+  {
+   "sighting_id": "f6fdbc07-a0b7-43a5-954a-851466681fa5",
+   "user_id": "p_264eb67579e22a44975f68fa",
+   "mine": false,
+   "name": "Windermere Oak",
+   "unsure_among": null,
+   "species": "Chestnut Oak",
+   "age": "200 years",
+   "girth_cm": 400,
+   "girth_hugs": null,
+   "note": "This tree is on private property, but visible from the road around the Eastern Flank Battlefield Park. ",
+   "latitude": 35.9045416666667,
+   "longitude": -86.86335,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_264eb67579e22a44975f68fa/F6FDBC07-A0B7-43A5-954A-851466681FA5.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/f6fdbc07-a0b7-43a5-954a-851466681fa5-extra-1.jpg",
+    "out/sightings/f6fdbc07-a0b7-43a5-954a-851466681fa5-extra-2.jpg",
+    "out/sightings/f6fdbc07-a0b7-43a5-954a-851466681fa5-extra-3.jpg"
+   ],
+   "extra_months": [
+    12,
+    12,
+    12
+   ],
+   "nearest_published_m": 400,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-17: the whole lower tree and most of the crown on a mown slope: a short, massive trunk opening into a dark hollow, ivy climbing through it, crooked limbs spreading wide, bare winter crown, woods and a meadow behind, overcast daylight, colour. Long edge 1600 px, no overlay. A big old hollow chestnut oak, plaque on the trunk read ('Chestnut Oak / Quercus Prinus'); private land seen from the road, so live with an honest access line. Live as franklin-tennessee/fwo_004 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-17",
+   "judged": "2026-12-17",
+   "published_as": "franklin-tennessee/fwo_004"
+  },
+  {
+   "sighting_id": "2132712c-86aa-4e73-ac12-62ad743a9734",
+   "user_id": "p_ea8f73a2e755927ac33f90a1",
+   "mine": false,
+   "name": "Giant Sequoia",
+   "unsure_among": null,
+   "species": "Giant Sequoia",
+   "age": "circa 150 years",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "• 1867–1880s (Victorian Asylum Landscaping): When the asylum opened in 1867, Victorian landscape designers (including Robert Lloyd, who worked on the Brookwood site) laid out the grounds to provide therapeutic green space for patients. Ornamental Victorian specimens—most notably the giant redwoods (Wellingtonias), pines, and a formal row of pollarded lime trees still visible in today's Brookwood Country Park—were planted during these early decades, alongside an extensive fruit orchard.",
+   "latitude": 51.3141416666667,
+   "longitude": -0.610366666666667,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_ea8f73a2e755927ac33f90a1/2132712C-86AA-4E73-AC12-62AD743A9734.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-17: looking up a tall giant sequoia among bare woodland: the straight red, deeply furrowed trunk from its foot in the undergrowth to the conical blue-green crown above the oaks and birches, overcast daylight with blue sky, colour. Long edge 1600 px, no overlay. A tall giant sequoia standing well above the woodland, photo GPS fix in Brookwood Country Park, a public park. Live as woking/wok_001 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-17",
+   "judged": "2026-12-17",
+   "published_as": "woking/wok_001"
+  },
+  {
+   "sighting_id": "7fc7e60e-94f6-4111-9281-8f3929d8dac2",
+   "user_id": "p_bf66875cfdd2e6f640938d4a",
+   "mine": false,
+   "name": "Un albero a Villa Rosa",
+   "unsure_among": null,
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 42.8533027777778,
+   "longitude": 13.9241944444444,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_bf66875cfdd2e6f640938d4a/7FC7E60E-94F6-4111-9281-8F3929D8DAC2.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "held",
+   "hold": "not_special",
+   "judged": "2026-12-17",
+   "why": "not_special: a young Chinese windmill palm (Trachycarpus fortunei), a trunk of about two metres, a recent planting on a grass lot beside a seafront apartment block, photographed from a balcony at sunset; an ordinary ornamental palm, the same as the row along the promenade behind it.",
+   "seen": "2026-12-17"
+  },
+  {
+   "sighting_id": "4ba5f6ff-00b2-4ff8-b1be-64c55e880098",
+   "user_id": "p_bbdee5b7a8f38ffa1b4a1176",
+   "mine": false,
+   "name": "Monterey Cypress in Tauranga",
+   "unsure_among": null,
+   "species": "Monterey Cypress",
+   "age": "134 years old planted circa 1892",
+   "girth_cm": 562,
+   "girth_hugs": null,
+   "note": "Located on the Bernadene Property (private property but very visable from the road). The tallest known Monterey Cypress in the World at 50.9 metres, measured in 2002 with a Laser Impulse 200 LR by R. Van Pelt. The tree is listed as BPR/0424 on the New Zealand Tree Register and is Protected under the Tauranga City Plan.",
+   "latitude": -37.6990698,
+   "longitude": 176.1128777,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_bbdee5b7a8f38ffa1b4a1176/4BA5F6FF-00B2-4FF8-B1BE-64C55E880098.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/4ba5f6ff-00b2-4ff8-b1be-64c55e880098-extra-1.jpg"
+   ],
+   "extra_months": [
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-17: the whole tall cypress from Moffats Road, its dark crown rising far above the gum, the Norfolk pine and the garden shrubs, the brick gate pillars with the 'BERNADENE' name plate and a wire fence in front, daylight, colour. The New Zealand Tree Register (BPR/0424) confirms it. Private garden seen from the road: live with the pin on the reader's viewing spot, under the closed list.",
+   "seen": "2026-12-17",
+   "judged": "2026-12-17",
+   "published_as": "tauranga/tgr_003"
+  },
+  {
+   "sighting_id": "a037b3e9-0095-40b2-a911-f5bb95983577",
+   "user_id": "p_d8ef0509c358509cdfba00ba",
+   "mine": false,
+   "name": "Apple Box, But But",
+   "unsure_among": null,
+   "species": null,
+   "age": "300 years approximate",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "Trustees.org.au\n\nOutstanding size (scientific)\nOutstanding species (scientific)\n\nExtremely galled trunk",
+   "latitude": -36.3601396251178,
+   "longitude": 146.689653652738,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 10,
+   "photo": "p_d8ef0509c358509cdfba00ba/A037B3E9-0095-40B2-A911-F5BB95983577.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/a037b3e9-0095-40b2-a911-f5bb95983577-extra-1.jpg",
+    "out/sightings/a037b3e9-0095-40b2-a911-f5bb95983577-extra-2.jpg",
+    "out/sightings/a037b3e9-0095-40b2-a911-f5bb95983577-extra-3.jpg"
+   ],
+   "extra_months": [
+    1,
+    10,
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-18: the whole tree from the street: a vast swollen, galled trunk on a grass verge at the corner of Tanswell Street and Dowling Court (the Dowling Ct sign beside it), a tall spreading eucalypt crown, daylight, colour. Live as beechworth/bwt_001; National Trust register entry confirms it.",
+   "seen": "2026-12-18",
+   "judged": "2026-12-18",
+   "published_as": "beechworth/bwt_001"
+  },
+  {
+   "sighting_id": "52375a92-7ed5-4eb9-b103-813363ad136a",
+   "user_id": "p_3bb2d9b77f839015a3f92de9",
+   "mine": false,
+   "name": "The Ginkgo of Kennett Friends Meeting",
+   "unsure_among": null,
+   "species": "Ginkgo",
+   "age": null,
+   "girth_cm": 570,
+   "girth_hugs": null,
+   "note": "This grand ginkgo sits behind the Quaker Meetinghouse at 125 West Sickle Street in Kennett Square. Its robust trunk is covered by a velvety blanket of moss on the base of its north side.",
+   "latitude": 39.8489217829403,
+   "longitude": -75.7150116999949,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_3bb2d9b77f839015a3f92de9/52375A92-7ED5-4EB9-B103-813363AD136A.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/52375a92-7ed5-4eb9-b103-813363ad136a-extra-1.jpg"
+   ],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-18: the whole tree from the lawn: one massive grey trunk with ivy on it, splitting into many upright bare limbs, a snapped limb high in the fork, fallen golden leaves on the grass, blue sky, daylight, colour. Live as kennett-square/kns_001 under the closed list.",
+   "seen": "2026-12-18",
+   "judged": "2026-12-18",
+   "published_as": "kennett-square/kns_001"
   }
  ]
 }

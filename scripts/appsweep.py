@@ -315,6 +315,10 @@ def screens(sub):
         # fixed ids so this can address one.
         ("own-tree",      ["-tab=0", "-signed-in", "-mine-demo",
                            "-open=mine:00000000-0000-0000-0000-0000000000a1"], 6),
+        # The same tree after a look that did not map it, "Only in your trees"
+        # (2026-12-17: it had shipped seen in a mock-up only).
+        ("own-tree-only", ["-tab=0", "-signed-in", "-mine-demo", "-mine-status=checking",
+                           "-open=mine:00000000-0000-0000-0000-0000000000a1"], 6),
         ("photo-viewer",  ["-tab=0", f'-open=tree:{sub["tree"]}', "-photo"], 8),
         ("species-pick",  ["-tab=0", f'-open=tree:{sub["tree"]}', "-speciespick"], 8),
         # The which-maps-app question, which is a dialog and still a screen:

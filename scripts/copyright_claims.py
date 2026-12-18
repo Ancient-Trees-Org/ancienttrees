@@ -278,7 +278,7 @@ def drop_public_copies(sightings, k):
                 mark = "/object/public/feed/"
                 if mark in u:
                     name = urllib.parse.unquote(u.split(mark, 1)[1])
-                    call("/storage/v1/object/feed", k, "DELETE", {"prefixes": [name, "s/" + name]})
+                    call("/storage/v1/object/feed", k, "DELETE", {"prefixes": [name, "s/" + name, "mail/" + name]})
             print("  %s: public copies down" % sid)
         except Exception as e:  # noqa: BLE001
             print("  %s: public copies NOT down (%s), do it by hand" % (sid, e))

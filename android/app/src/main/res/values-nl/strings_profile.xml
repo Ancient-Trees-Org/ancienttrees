@@ -22,6 +22,7 @@
     <string name="signin_open_mail">Open mail</string>
     <string name="signin_again">Stuur een nieuwe code</string>
     <string name="signin_check_sent_to">We hebben een inlogcode gestuurd naar %1$s.</string>
+    <string name="signin_check_sent_again">We hebben een nieuwe code gestuurd naar %1$s. Gebruik de code uit de nieuwste mail.</string>
     <string name="signin_check_spam">Niet gevonden? Kijk in je spammap.</string>
     <string name="signin_suggest">Bedoel je %1$s?</string>
     <string name="signin_change">Ander adres gebruiken</string>
@@ -57,7 +58,7 @@
     <string name="settings_sources">Bronnen</string>
     <string name="settings_version">Versie %1$s (%2$s)</string>
     <string name="sources_map">De kaart</string>
-    <string name="sources_map_body">Kaart © OpenFreeMap, OpenMapTiles, OpenStreetMap-bijdragers. Wandelroutes door Valhalla via FOSSGIS, op OpenStreetMap-gegevens.</string>
+    <string name="sources_map_body">Kaart © OpenFreeMap, OpenMapTiles, OpenStreetMap-bijdragers. Wandelroutes door Valhalla via FOSSGIS, op OpenStreetMap-gegevens. Plaatsen in de zoekfunctie van GeoNames, CC BY 4.0.</string>
     <string name="sources_osm">OpenStreetMap-auteursrecht</string>
     <string name="sources_photos">Foto\'s</string>
     <string name="sources_photos_body">Elke foto heeft een eigen vermelding en open licentie, genoemd op de pagina van de boom.</string>

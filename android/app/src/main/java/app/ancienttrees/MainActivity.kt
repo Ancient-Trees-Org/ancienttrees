@@ -549,7 +549,20 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
         val target = app.ancienttrees.feed.WebLink.parse(uri, app.ancienttrees.feed.WebLink.Lookup.of(cat))
         when (target) {
             // Pushed on the stack you are on, as navigator.push does.
-            is app.ancienttrees.feed.LinkTarget.TreeAt -> cat.tree(target.id)?.let { app.ancienttrees.ui.TreeSource.mark("link"); openTree(it) }
+            is app.ancienttrees.feed.LinkTarget.TreeAt -> cat.tree(target.id)?.let {
+                app.ancienttrees.ui.TreeSource.mark("link"); openTree(it)
+                // The weekly mail's heart (ContentView.heartFromMail): given, never taken
+                // back; signed out it asks first, then gives.
+                app.ancienttrees.feed.WebLink.like(uri.queryParameterNames.associateWith { n -> uri.getQueryParameter(n).orEmpty() })?.let { photo ->
+                    val give = { app.ancienttrees.ui.PhotoLikes.giveAfterSignIn(photo) { account.fresh()?.accessToken } }
+                    // A cold start is still asking the server who is signed in: wait for its
+                    // answer before calling anybody signed out.
+                    val known = androidx.compose.runtime.snapshotFlow { account.state }.first { it !is SignIn.Checking }
+                    if (known is SignIn.SignedIn) give() else {
+                        signInReason = app.ancienttrees.ui.SignInReason.General; pendingAfterSignIn = give; asking = true
+                    }
+                }
+            }
             is app.ancienttrees.feed.LinkTarget.City -> cat.trees(target.slug).firstOrNull()?.let { t ->
                 goOnMap(app.ancienttrees.ui.SearchHit.City(target.slug, t.city, t.lat, t.lng))
             }
@@ -797,7 +810,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
         }
         if (launch.collectOpen) collectStart = app.ancienttrees.ui.CollectStart()
         // The sweep's stand-ins for an account (debug builds only, nothing sent).
-        if (launch.mineDemo) myTrees.seedDemo(launch.at?.first ?: DAM_SQUARE.lat, launch.at?.second ?: DAM_SQUARE.lng)
+        if (launch.mineDemo) myTrees.seedDemo(launch.at?.first ?: DAM_SQUARE.lat, launch.at?.second ?: DAM_SQUARE.lng, status = launch.mineStatus)
         if (launch.collectedIds.isNotEmpty() || launch.savedIds.isNotEmpty()) saves.seed(launch.collectedIds, launch.savedIds)
         launch.args.firstOrNull { it.startsWith("-approved=") }?.let { arg ->
             myTrees.demoApproved(arg.removePrefix("-approved=").split(",").filter { it.isNotEmpty() }.toSet())
@@ -1413,6 +1426,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                                         followList = { f -> routes.openPeople(if (f) app.ancienttrees.ui.PeopleSource.FOLLOWERS else app.ancienttrees.ui.PeopleSource.FOLLOWING) },
                                         showMap = { nav.tab = 0 },
                                         addPhoto = { lib -> addAny(lib) },
+                                        addTree = { openCollect() },
                                         reload = { scope.launch { readMine() } },
                                         bell = {
                                             if (mtSignedIn) app.ancienttrees.ui.ActivityBell({ account.fresh()?.accessToken }) {

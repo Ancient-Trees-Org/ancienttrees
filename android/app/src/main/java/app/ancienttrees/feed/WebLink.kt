@@ -48,6 +48,9 @@ object WebLink {
         }
     }
 
+    /** The weekly mail's heart, ?like=<photo id> on a tree's page (Kit/WebLink.swift like). */
+    fun like(query: Map<String, String>): String? = query["like"]?.takeIf { UUID.matches(it) }?.lowercase()
+
     /** The parts of a link this needs, so a test on the build machine needs no Android. */
     fun parse(path: String, query: Map<String, String>, fragment: String?, lookup: Lookup): LinkTarget? {
         var parts = path.split("/").filter { it.isNotEmpty() }

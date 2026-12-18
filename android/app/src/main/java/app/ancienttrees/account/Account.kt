@@ -63,6 +63,15 @@ class Account(context: Context) {
     var session: Session? = null
         private set
 
+    /**
+     * The address mails went to since the app started, and how many. A second one to the
+     * same address makes the first one's code worthless, so Check your email then says
+     * which to use (2026-12-17, PostHog: a reader asked again after 90 seconds and typed
+     * a code that no longer worked). In memory only.
+     */
+    private var mailed by mutableStateOf<Pair<String, Int>?>(null)
+    fun mailedAgain(to: String): Boolean = mailed?.let { it.first == to && it.second > 1 } == true
+
     // MARK: launch
 
     /**
@@ -155,7 +164,11 @@ class Account(context: Context) {
         linkStep(clean, from, send = { sendProblem(Supa.send("/auth/v1/otp?redirect_to=$back", body = body)) }) { s, p ->
             state = s
             problem = p
-            if (s is SignIn.LinkSent) Measure.signInStep("mail_sent")
+            // A refused second mail keeps the step up too, and sent nothing.
+            if (s is SignIn.LinkSent && p == null) {
+                mailed = clean to ((mailed?.takeIf { it.first == clean }?.second ?: 0) + 1)
+                Measure.signInStep("mail_sent")
+            }
         }
     }
 

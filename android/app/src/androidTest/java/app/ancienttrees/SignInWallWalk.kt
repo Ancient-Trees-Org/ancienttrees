@@ -11,6 +11,9 @@ package app.ancienttrees
 
 import android.content.Intent
 import androidx.compose.ui.test.ExperimentalTestApi
+import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.assertIsOff
+import androidx.compose.ui.test.assertIsOn
 import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.junit4.createEmptyComposeRule
 import androidx.compose.ui.test.onNodeWithTag
@@ -95,6 +98,22 @@ class SignInWallWalk {
         scenario?.onActivity { it.onBackPressedDispatcher.onBackPressed() }
         rule.waitUntilAtLeastOneExists(hasTestTag("signin-apple"), slow)
         assertTrue("Android's back left the wall", exists("signin-wall"))
+    }
+
+    // THE MAIL BOX STANDS UNDER EVERY WAY IN, EMPTY (Hidde, 2026-12-17: "bouw het
+    // vakje"; SignInWallWalk.swift): Google and Apple never saw it while it sat on
+    // the email step alone. A tick is held for the session whichever way is taken.
+    @Test fun theMailBoxStandsUnderEveryWayInAndStartsEmpty() {
+        app.ancienttrees.account.MailConsent.pending = null
+        launch("-mailbox")
+        rule.waitUntilAtLeastOneExists(hasTestTag("signin-mail"), slow)
+        assertTrue("the box is not beside Google", exists("signin-google"))
+        rule.onNodeWithTag("signin-mail").assertIsDisplayed().assertIsOff()
+        rule.onNodeWithTag("signin-mail").performClick()
+        rule.onNodeWithTag("signin-mail").assertIsOn()
+        rule.onNodeWithTag("signin-apple").performClick()
+        rule.waitUntil(slow) { app.ancienttrees.account.MailConsent.pending?.first == "android-signup" }
+        app.ancienttrees.account.MailConsent.pending = null
     }
 
     @Test fun signedInNeverSeesTheWall() {

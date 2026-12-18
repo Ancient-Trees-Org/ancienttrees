@@ -47,6 +47,8 @@ struct SignInSheet: View {
 
     @State private var address = ""
     @State private var code = ""
+    /// The field just dropped a digit too many and stands as it was.
+    @State private var putBack = false
     @State private var rawNonce = ""
     @State private var merged: Int?
     /// For the sign-in events (2026-12-03): where the sheet was asked from,
@@ -354,6 +356,7 @@ struct SignInSheet: View {
                     let typing = focus != nil
                     focus = nil
                     method = "apple"
+                    holdMailYes()
                     step("provider_opened")
                     DispatchQueue.main.asyncAfter(deadline: .now() + (typing ? 0.35 : 0)) {
                         apple.start(nonce: { rawNonce = Self.nonce(); return Self.sha256(rawNonce) })
@@ -377,6 +380,7 @@ struct SignInSheet: View {
                     guard account.state != .working else { return }
                     focus = nil
                     method = "google"
+                    holdMailYes()
                     step("provider_opened")
                     Task {
                         await account.signInWithGoogle()
@@ -393,6 +397,7 @@ struct SignInSheet: View {
                 if Launch.emailSignIn { emailRoute }
             }
 
+            if mailShown { mailBox }
             problemLine
             footer
         }
@@ -427,7 +432,7 @@ struct SignInSheet: View {
         .accessibilityLabel("Back")
         .accessibilityIdentifier("signin-email-back")
     }
-    /// The mail box under the send button (MailConsent.swift), unticked.
+    /// The mail box above the terms (MailConsent.swift), unticked.
     @State private var mailYes = false
     /// The address a "Did you mean ...?" was shown for on a Send (Kit/
     /// EmailSuggest.swift). The first Send with a suggestion holds once so it
@@ -453,16 +458,15 @@ struct SignInSheet: View {
         // A tick goes two ways (MailConsent.swift): in the request, for a new
         // account, and held in memory for one that already exists.
         let mail = mailShown && mailYes ? MailConsent.signupData(words: MailConsent.boxWords) : nil
-        MailConsent.shared.pending = mail == nil ? nil : (where: "ios-signup", words: MailConsent.boxWords)
+        holdMailYes()
         Task {
             await account.sendCode(to: address, mail: mail)
             if case .codeSent = account.state { step("mail_sent") }
         }
     }
 
-    /// Once an address is typed, so nobody takes it for part of Apple or
-    /// Google; and only while the server keeps it (AppSwitches.mailConsent).
-    private var mailShown: Bool { AppSwitches.shared.mailConsent && !trimmedAddress.isEmpty }
+    /// Only while the server keeps it (AppSwitches.mailConsent).
+    private var mailShown: Bool { AppSwitches.shared.mailConsent }
 
     /// The third way in, closed until asked for.
     @ViewBuilder private var emailRoute: some View {
@@ -523,32 +527,45 @@ struct SignInSheet: View {
             }
             .buttonStyle(.plain)
             .disabled(account.state == .working || !address.contains("@"))
-
-            // WEEKLY TREE MAIL AND PRODUCT UPDATES (Hidde, 2026-12-08): unticked,
-            // under the send button and above the terms, where AllTrails puts
-            // it. iOS has no checkbox of its own; SF Symbols' square, our moss.
-            if mailShown {
-                Button { mailYes.toggle() } label: {
-                    HStack(alignment: .firstTextBaseline, spacing: 10) {
-                        Image(systemName: mailYes ? "checkmark.square.fill" : "square")
-                            .font(.system(size: 19))
-                            .foregroundStyle(mailYes ? Brand.moss : Brand.inkSoft)
-                        Text(MailConsent.boxWords)
-                            .font(.subheadline).foregroundStyle(Brand.ink)
-                            .multilineTextAlignment(.leading)
-                            .fixedSize(horizontal: false, vertical: true)
-                        Spacer(minLength: 0)
-                    }
-                    .padding(.horizontal, 6)
-                    .contentShape(.rect)
-                }
-                .buttonStyle(.plain)
-                .accessibilityAddTraits(mailYes ? .isSelected : [])
-                .accessibilityIdentifier("signin-mail")
-            }
         }
     }
 
+    /// WEEKLY TREE MAIL AND PRODUCT UPDATES (Hidde, 2026-12-08): unticked, above
+    /// the terms, where AllTrails puts it. Under every way in since 2026-12-17
+    /// ("bouw het vakje"): 530 of 928 new accounts came through Google or Apple
+    /// and never saw it. iOS has no checkbox of its own; SF Symbols' square, our moss.
+    private var mailBox: some View {
+        Button { mailYes.toggle() } label: {
+            HStack(alignment: .firstTextBaseline, spacing: 10) {
+                Image(systemName: mailYes ? "checkmark.square.fill" : "square")
+                    .font(.system(size: 19))
+                    .foregroundStyle(mailYes ? Brand.moss : Brand.inkSoft)
+                Text(MailConsent.boxWords)
+                    .font(.subheadline).foregroundStyle(Brand.ink)
+                    .multilineTextAlignment(.leading)
+                    .fixedSize(horizontal: false, vertical: true)
+                Spacer(minLength: 0)
+            }
+            .padding(.horizontal, 6)
+            .frame(minHeight: 44)
+            .contentShape(.rect)
+        }
+        .buttonStyle(.plain)
+        // The whole row takes the height its words need. Without it the row
+        // was squeezed to 44 at the largest text size while its three lines
+        // (fixed above) drew 129 tall, over the terms line (sweep, iPhone SE,
+        // 2026-12-17; the terms line's own fixedSize did not reach this).
+        .fixedSize(horizontal: false, vertical: true)
+        .accessibilityAddTraits(mailYes ? .isSelected : [])
+        .accessibilityIdentifier("signin-mail")
+    }
+
+    /// The tick as this try leaves, whichever way in: held in memory until the
+    /// session is stored (MailConsent.recordPending). Nil when unticked, so a
+    /// tick taken off again is not a yes.
+    private func holdMailYes() {
+        MailConsent.shared.pending = mailShown && mailYes ? (where: "ios-signup", words: MailConsent.boxWords) : nil
+    }
 
     private func codeEntry(_ to: String) -> some View {
         VStack(spacing: 18) {
@@ -569,7 +586,9 @@ struct SignInSheet: View {
                 // THE WHOLE ADDRESS (2026-11-16, CONVENTIONS.md "A mistyped
                 // email address"): a typo before the @ no list can catch, but
                 // the person can, if the step names where the mail went.
-                Text("We sent a sign-in code to \(Text(to).bold()).")
+                (account.mailedAgain(to)
+                    ? Text("We sent a new code to \(Text(to).bold()). Use the one in the newest email.")
+                    : Text("We sent a sign-in code to \(Text(to).bold())."))
                     .font(.subheadline).foregroundStyle(Brand.inkSoft)
                     .multilineTextAlignment(.center)
                     .fixedSize(horizontal: false, vertical: true)
@@ -593,11 +612,17 @@ struct SignInSheet: View {
                 .padding(.vertical, 14)
                 .background(Brand.surfaceMuted, in: .capsule)
                 .accessibilityIdentifier("signin-code-field")
-                .onChange(of: code) { _, new in
+                .onChange(of: code) { old, new in
                     // Digits only and no ninth: a code pasted as "1234 5678" or
                     // with a stray space signs in. The eighth digit sends.
                     let digits = String(new.filter(\.isNumber).prefix(Account.codeLength))
-                    if digits != new { code = digits; return }
+                    if digits != new {
+                        // A ninth digit put back is the same code: it sends nothing.
+                        putBack = digits == old
+                        code = digits
+                        return
+                    }
+                    if putBack { putBack = false; return }
                     if digits.count == Account.codeLength { tryCode(to) }
                 }
             // Under the field it is about, so the number pad never covers it.
@@ -660,8 +685,13 @@ struct SignInSheet: View {
     private func tryCode(_ to: String) {
         guard account.state != .working else { return }
         step("code_tried")
+        let tried = code
         Task {
-            await account.verify(code: code, email: to)
+            await account.verify(code: tried, email: to)
+            // A REFUSED CODE LEAVES THE FIELD EMPTY (2026-12-17, PostHog, Android: it
+            // stayed, so every digit typed after it sent the same wrong code again,
+            // nine times in twenty seconds). A short one stays, to be finished.
+            if account.problemKind == "code_wrong", code == tried { code = "" }
             await finishIfSignedIn()
         }
     }
@@ -760,6 +790,9 @@ struct SignInSheet: View {
             .font(.footnote).foregroundStyle(.secondary)
             .tint(brand)
             .multilineTextAlignment(.center)
+            // Takes the height its lines need at the largest text size; without
+            // it the line is squeezed under the mail box above (sweep, 2026-12-17).
+            .fixedSize(horizontal: false, vertical: true)
             .frame(maxWidth: .infinity)
     }
 

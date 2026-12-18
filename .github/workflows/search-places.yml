@@ -1,0 +1,53 @@
+# The place search (supabase/search-places.sql) against a real Postgres with the
+# real list, whenever it or its loader changes. Nothing here touches the live
+# database: the SQL goes live when it is pasted there.
+name: Search places
+on:
+  push:
+    paths: ["supabase/search-places.sql", "scripts/places_load.py", "scripts/test_search_places.py", ".github/workflows/search-places.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    services:
+      db:
+        image: postgres:17
+        env: { POSTGRES_PASSWORD: test }
+        ports: ["5432:5432"]
+        options: --health-cmd pg_isready --health-interval 5s --health-retries 10
+    env:
+      PGURL: postgresql://postgres:test@localhost:5432/postgres
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            supabase
+            data/country-names.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/cache@v4
+        with: { path: out/geonames/all, key: geonames-all-2026-12 }
+      - name: The GeoNames files
+        run: |
+          mkdir -p out/geonames/postal out/geonames/all
+          [ -s out/geonames/all/allCountries.zip ] || curl -fsS -m 900 --retry 3 -o out/geonames/all/allCountries.zip https://download.geonames.org/export/dump/allCountries.zip
+          for f in cities500.zip admin1CodesASCII.txt admin2Codes.txt countryInfo.txt; do
+            curl -fsS -m 300 --retry 3 -o out/geonames/$f https://download.geonames.org/export/dump/$f
+          done
+          curl -fsS -m 300 --retry 3 -o out/geonames/postal/allCountries.zip https://download.geonames.org/export/zip/allCountries.zip
+          python3 scripts/places_load.py --csv out/places
+      - name: The database as Supabase has it, and the SQL twice
+        run: |
+          psql "$PGURL" -v ON_ERROR_STOP=1 -c "create schema extensions; create role anon; create role authenticated; create role service_role bypassrls; grant usage on schema extensions, public to anon, authenticated, service_role"
+          psql "$PGURL" -v ON_ERROR_STOP=1 -f supabase/search-places.sql
+          psql "$PGURL" -v ON_ERROR_STOP=1 -f supabase/search-places.sql
+          psql "$PGURL" -v ON_ERROR_STOP=1 -c "\copy public.places from out/places/places.csv with (format csv, header, force_not_null (region))" -c "\copy public.place_keys from out/places/keys.csv csv header" -c "analyze"
+          psql "$PGURL" -c "select pg_size_pretty(pg_total_relation_size('public.places')) places, pg_size_pretty(pg_total_relation_size('public.place_keys')) keys"
+      - name: What people asked
+        run: python3 scripts/test_search_places.py --show
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: answers, path: out/places/answers.json, retention-days: 7 }

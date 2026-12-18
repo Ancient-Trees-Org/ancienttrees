@@ -16,6 +16,14 @@ struct PinStartTests {
         #expect(o.lat == 44.84 && o.metres == PinStart.streetMetres)
     }
 
+    /// Feedback 2423: the street you are in, and a tree 50 km off.
+    @Test func aLibraryPhotoThatDoesNotSayWhereOpensOnTheRegion() {
+        let o = PinStart.opening(lat: 51.16, lng: 0.96, known: true, codes: ["GB"], trees: trees, elsewhere: true)
+        #expect(o.lat == 51.16 && o.metres == PinStart.regionMetres)
+        #expect(PinStart.tooWide(o.metres), "a pin on a region would be kilometres off")
+        #expect(!PinStart.tooWide(PinStart.streetMetres))
+    }
+
     @Test func noFixOpensOnTheProfilesCountry() {
         let o = PinStart.opening(lat: PinStart.guess.lat, lng: PinStart.guess.lng, known: false,
                                  codes: ["IT", "NL"], trees: trees)

@@ -21,8 +21,10 @@
     "longitude": 135.77446,
     "neighbourhood": "Higashiyama, roughly 600m west of kyo_005 (Weeping Cherry of Gion), near Kennin-ji / central Gion"
    },
-   "reason": "Reader submission #98 (contribute form, kind tree, app:collect), 2026-09-10: a bare GPS pin with no name, species or photo attached, 'GPS, standing at the tree'. Higashiyama is dense with temple grounds (Kennin-ji, Yasui Konpira-gu) at this longitude and no single candidate can be named from coordinates alone without over-claiming. Not enough to verify or publish. Needs a name, species or photo from the submitter before this can become a candidate.",
-   "sources": []
+   "reason": "Reader submission #98 (contribute form, kind tree, app:collect), 2026-09-10: a bare GPS pin with no name, species or photo attached, 'GPS, standing at the tree'. Higashiyama is dense with temple grounds (Kennin-ji, Yasui Konpira-gu) at this longitude and no single candidate can be named from coordinates alone without over-claiming. Not enough to verify or publish. Needs a name, species or photo from the submitter before this can become a candidate. PUBLISHED 2026-12-17 as kyoto/kyo_023: same spot, photographed.",
+   "sources": [],
+   "status": "published",
+   "published_as": "kyoto/kyo_023"
   },
   {
    "name": "Unidentified tree, Higashiyama near Maruyama Park (submission 99)",

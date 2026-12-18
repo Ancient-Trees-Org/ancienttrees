@@ -445,8 +445,8 @@ def _tree_urls():
     if _FEED_URLS is None:
         _FEED_URLS = {}
         try:
-            with urllib.request.urlopen(BASE_URL + "/api/trees.json", timeout=30) as r:
-                d = json.load(r)
+            import live_site
+            d = json.loads(live_site.read("/api/trees.json", timeout=30))
             for t in (d.get("trees") if isinstance(d, dict) else d) or []:
                 if t.get("id") and t.get("url"):
                     _FEED_URLS[t["id"]] = t["url"]
@@ -502,6 +502,19 @@ def _what(names):
     return f"{', '.join(low[:-1])} and {low[-1]}", "They are"
 
 
+def _invited_before(sent_log_path, addr, subject):
+    """True when the send log already holds this invitation to this address."""
+    try:
+        with open(sent_log_path, encoding="utf-8") as fh:
+            log = json.load(fh)
+    except Exception:
+        return False
+    addr = (addr or "").strip().lower()
+    return any(r.get("outlet") == "ambassador invitation" and r.get("subject") == subject
+               and (r.get("to") or "").strip().lower() == addr
+               for r in log.get("sent", []))
+
+
 def invite_scan(send):
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import ours
@@ -547,6 +560,15 @@ def invite_scan(send):
                 print(f"invite {uid[:8]} / {slug}: held by mailcheck\n{why}")
                 continue
         addr = _address(uid) if KEY else None
+        # The send log is the truth about what went, not our own "invited" list:
+        # on 2026-12-08 two invitations went out whose "invited" rows never reached
+        # main, and both readers got the same mail again on 2026-12-17.
+        if addr and _invited_before(sent_log_path, addr, subject):
+            invited.append({"user_id": people.ref(uid), "place_slug": slug, "place_name": place,
+                            "date": datetime.date.today().isoformat(), "trees": names,
+                            "note": "invited before; found in the send log, not sent again"})
+            print(f"invite {uid[:8]} / {slug}: already in the send log, recorded, not sent")
+            continue
         creds = {k: os.environ.get(f"OUTREACH_{k}") for k in ("SMTP_HOST", "SMTP_PORT", "SMTP_USER", "SMTP_PASS", "FROM")}
         if not send or not addr or not all(creds.values()):
             why = "dry run" if not send else ("no address" if not addr else "no mail credentials")

@@ -118,6 +118,21 @@
    },
    "tree": "london/lon_036"
   },
+  "0452b057-4b38-4ce6-bc6e-47e500dca98e": {
+   "extras": {
+    "1": {
+     "date": "2026-12-17",
+     "file": "tal_001-the-dja-dja-wurrung-birthing-tree-0452b057-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-17",
+     "file": "tal_001-the-dja-dja-wurrung-birthing-tree-0452b057-x2.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "talbot/tal_001"
+  },
   "04cf3b8e-6eef-4ed2-a40a-d4443f49dd23": {
    "extras": {
     "1": {
@@ -1330,6 +1345,16 @@
    },
    "tree": "mcgregor/mcg_001"
   },
+  "4ba5f6ff-00b2-4ff8-b1be-64c55e880098": {
+   "extras": {
+    "1": {
+     "date": "2026-12-17",
+     "file": "tgr_003-the-bernadene-macrocarpa-4ba5f6ff-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "tauranga/tgr_003"
+  },
   "4be001d1-ee21-48f8-81df-67bf1bb02d41": {
    "extras": {
     "1": {
@@ -1455,6 +1480,16 @@
     }
    },
    "tree": "tuatapere/tua_001"
+  },
+  "52375a92-7ed5-4eb9-b103-813363ad136a": {
+   "extras": {
+    "1": {
+     "date": "2026-12-18",
+     "file": "kns_001-the-ginkgo-of-kennett-friends-meeting-52375a92-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "kennett-square/kns_001"
   },
   "54dc7d2a-aaf6-4158-8784-3f3c256942a3": {
    "extras": {
@@ -2242,6 +2277,16 @@
    },
    "tree": "apollo-bay/apb_001"
   },
+  "7c4530f7-0ee8-4011-a82c-78118e7d9845": {
+   "extras": {
+    "1": {
+     "date": "2026-12-17",
+     "file": "brn_010-colonnade-sweet-gum-second.jpg",
+     "verdict": "already_live"
+    }
+   },
+   "tree": "baarn/brn_010"
+  },
   "7c5a5865-9794-42a4-a6d6-0bb5bfd8f6c4": {
    "extras": {
     "1": {
@@ -2512,6 +2557,26 @@
     }
    },
    "tree": "glasgow/gla_012"
+  },
+  "8c104bc4-377a-4587-9c55-b717483d38ee": {
+   "extras": {
+    "1": {
+     "date": "2026-12-17",
+     "file": "par_080-the-southern-magnolia-of-the-serres-d-auteuil-8c104bc4-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-17",
+     "file": "par_080-the-southern-magnolia-of-the-serres-d-auteuil-8c104bc4-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-17",
+     "file": "par_080-the-southern-magnolia-of-the-serres-d-auteuil-8c104bc4-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "paris/par_080"
   },
   "8c6ed139-9a7d-4fba-bf87-a4638979f07f": {
    "extras": {
@@ -2854,6 +2919,27 @@
     }
    },
    "tree": "colchester/cls_002"
+  },
+  "a037b3e9-0095-40b2-a911-f5bb95983577": {
+   "extras": {
+    "1": {
+     "date": "2026-12-18",
+     "file": "bwt_001-the-galled-apple-box-of-beechworth-a037b3e9-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-18",
+     "file": "bwt_001-the-galled-apple-box-of-beechworth-a037b3e9-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-18",
+     "reason": "screenshot",
+     "verdict": "left_out",
+     "what": "a screenshot of the register's map page, not a photograph of the tree"
+    }
+   },
+   "tree": "beechworth/bwt_001"
   },
   "a039e7c5-9e41-494e-80c0-34a237f0fa79": {
    "extras": {
@@ -3915,6 +4001,17 @@
    },
    "tree": "santalfio/sal_001"
   },
+  "d0d4ee1d-a0c3-4c4f-966f-ee01f7ecb592": {
+   "extras": {
+    "1": {
+     "date": "2026-12-17",
+     "reason": "no_tree",
+     "verdict": "left_out",
+     "what": "the site's sign only; its text is in verify_notes"
+    }
+   },
+   "tree": "tokyo/tok_025"
+  },
   "d154ad48-c150-4631-ad2c-f192da020616": {
    "extras": {
     "1": {
@@ -4178,6 +4275,16 @@
    },
    "tree": "doddington/ddg_001"
   },
+  "dd661e63-f5c5-457c-8fa1-52591f224d17": {
+   "extras": {
+    "1": {
+     "date": "2026-12-18",
+     "file": "dnv_001-shakespeare-elm-dd661e63-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "denver/dnv_001"
+  },
   "dd9b94e4-2439-4129-9b72-3c8c1796dc1b": {
    "extras": {
     "1": {
@@ -4223,6 +4330,16 @@
     }
    },
    "tree": "darwin/drw_001"
+  },
+  "ded9c0da-d5fb-4443-8bb3-aadd94bcc174": {
+   "extras": {
+    "1": {
+     "date": "2026-12-17",
+     "file": "gra_014-the-sophora-of-the-botanical-garden-ded9c0da-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "granada/gra_014"
   },
   "df0d3965-9232-4870-95fe-5ec6d504830f": {
    "extras": {
@@ -4863,6 +4980,37 @@
    },
    "tree": "london/lon_058"
   },
+  "f6164700-7588-470f-947b-6504bd25a3bb": {
+   "extras": {
+    "1": {
+     "date": "2026-12-17",
+     "file": "brn_009-wintertuin-beech-second.jpg",
+     "verdict": "already_live"
+    }
+   },
+   "tree": "baarn/brn_009"
+  },
+  "f6fdbc07-a0b7-43a5-954a-851466681fa5": {
+   "extras": {
+    "1": {
+     "date": "2026-12-17",
+     "reason": "person",
+     "verdict": "left_out",
+     "what": "a person posing at the foot of a big oak against an evening sky; the trunk and limbs could not be matched to the lead's hollow, ivy-clad trunk either"
+    },
+    "2": {
+     "date": "2026-12-17",
+     "file": "fwo_004-the-windermere-oak-f6fdbc07-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-17",
+     "file": "fwo_004-the-windermere-oak-f6fdbc07-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "franklin-tennessee/fwo_004"
+  },
   "f7766292-5fa0-4270-967c-f350519f351c": {
    "extras": {
     "1": {
@@ -4934,6 +5082,17 @@
    },
    "tree": "big-bear-lake/bbl_001"
   },
+  "f9336891-77a8-4a77-b859-a5940a4c5657": {
+   "extras": {
+    "1": {
+     "date": "2026-12-17",
+     "reason": "person",
+     "verdict": "left_out",
+     "what": "a child stands partly behind the trunk"
+    }
+   },
+   "tree": "baarn/brn_012"
+  },
   "f973faab-f5c6-4c6e-a229-cafab41e9cdb": {
    "extras": {
     "1": {
@@ -4958,6 +5117,16 @@
     }
    },
    "tree": "chiang-mai/cnx_003"
+  },
+  "fb90e913-2733-4718-9aee-bdffee07a827": {
+   "extras": {
+    "1": {
+     "date": "2026-12-17",
+     "file": "par_079-the-reclining-catalpa-of-the-serres-d-auteuil-fb90e913-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "tree": "paris/par_079"
   },
   "fdf8fb9e-0feb-4326-98bf-699bd2300e8c": {
    "extras": {

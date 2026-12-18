@@ -1,0 +1,111 @@
+{
+  "city": "Talbot",
+  "country": "Australia",
+  "status": "needs_curation",
+  "intro": "Talbot is a small gold-rush town in central Victoria, on the country of the Dja Dja Wurrung people. Just outside it, beside Pollocks Road, stands a river red gum in whose hollow Dja Dja Wurrung women gave birth for generations. The National Trust lists it as a significant tree, its trunk is about 12 metres round, and its age is put at 500 to 700 years. It was set alight in 2021 and survived.",
+  "meta_description": "The Dja Dja Wurrung Birthing Tree outside Talbot, Victoria: a 500 to 700 year old river red gum, sacred to its Traditional Owners. Where it stands.",
+  "hero_tree_id": "tal_001",
+  "oldest_tree_id": "tal_001",
+  "trees": [
+    {
+      "id": "tal_001",
+      "name": "The Dja Dja Wurrung Birthing Tree",
+      "species": "River Red Gum (Eucalyptus camaldulensis)",
+      "age_estimate": "about 500 to 700 years",
+      "age_min": 500,
+      "age_max": 700,
+      "age_basis": "source",
+      "location": {
+        "address": "Pollocks Road, Talbot, Victoria",
+        "latitude": -37.1525166666667,
+        "longitude": 143.703858333333,
+        "neighbourhood": "Talbot"
+      },
+      "story": "For generations Dja Dja Wurrung women gave birth sheltered in the hollow of this river red gum, and the Traditional Owners call it sacred. It stands beside Pollocks Road outside Talbot in central Victoria, its trunk about 12 metres round by the Victorian Heritage Database's measure. The database puts its age at about 500 years; the Dja Dja Wurrung Clans Aboriginal Corporation speaks of about 700. In August 2021 it was set alight, and it survived. The National Trust lists it as a significant tree, and a Midlands Historical Society plaque at its foot names it the Aboriginal Maternity Tree.",
+      "how_to_recognise": "A huge river red gum on the roadside verge whose trunk is a hollow, fire-blackened shell, pale smooth limbs rising from its rim, with a small metal plaque on a post and a timber marker at its foot.",
+      "girth_cm": 1220,
+      "verified_sources": [
+        "Victorian Heritage Database, Eucalyptus camaldulensis, Pollocks Road, Talbot (National Trust significant tree; girth 12.2 m, estimated age 500 years), vhd.heritagecouncil.vic.gov.au/places/70681",
+        "NITV, '700-year-old Birthing Tree set alight by vandals', 2021-08-09, nit.com.au/09-08-2021/2238/700-year-old-birthing-tree-set-alight-by-vandals",
+        "Dja Dja Wurrung Clans Aboriginal Corporation, media statement on the birthing tree, 2021-08-06, djadjawurrung.com.au/media-statement/",
+        "Plaque at the tree by the Midlands Historical Society, photographed by a reader 2026-12"
+      ],
+      "access": "Free, beside Pollocks Road just outside Talbot, seen from the roadside verge.",
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "0452b057-4b38-4ce6-bc6e-47e500dca98e",
+        "moved_m": 0,
+        "date": "2026-12-17",
+        "note": "The photograph's own GPS fix; the photograph was checked to show the tree."
+      },
+      "found_by_reader": {
+        "sighting_id": "0452b057-4b38-4ce6-bc6e-47e500dca98e",
+        "date": "2026-12-17"
+      },
+      "verify_notes": "2026-12-17 reader judge: sent by a reader through the app (sighting 0452b057-4b38-4ce6-bc6e-47e500dca98e) with a photo GPS fix on Pollocks Road, Talbot. Photograph viewed: a vast river red gum seen whole from the roadside verge, its short trunk a hollowed, fire-blackened shell from which pale smooth limbs rise into a wide crown, a small plaque on a post and a timber marker at its foot, paddocks with hay bales behind, blue sky, daylight, colour. Plaque at its foot (further photograph): 'ABORIGINAL MATERNITY TREE / MIDLANDS HISTORICAL SOCIETY'. Corroboration: Victorian Heritage Database place 70681 (girth 12.2 m, estimated age 500 years, National Trust significant tree); NITV and DJAARA 2021 (about 700 years, about 15 m girth, set alight August 2021, survived). The reader's 700 years and 1500 cm agree with the 2021 reporting; girth_cm takes the database's 12.2 m.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/tal_001-dja-dja-wurrung-birthing-tree.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_5ad3b6676edab0c30c98329c",
+        "sighting_id": "0452b057-4b38-4ce6-bc6e-47e500dca98e",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent through the app (2026-12-17); viewed and approved on 2026-12-17: a vast river red gum seen whole from the roadside verge, its short trunk a hollowed, fire-blackened shell from which pale smooth limbs rise into a wide crown, a small plaque on a post and a timber marker at its foot, paddocks with hay bales behind, blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/tal_001-the-dja-dja-wurrung-birthing-tree-0452b057-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_5ad3b6676edab0c30c98329c",
+          "sighting_id": "0452b057-4b38-4ce6-bc6e-47e500dca98e-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-17 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/tal_001-the-dja-dja-wurrung-birthing-tree-0452b057-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_5ad3b6676edab0c30c98329c",
+          "sighting_id": "0452b057-4b38-4ce6-bc6e-47e500dca98e-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-17 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ],
+  "question_meta": "The oldest tree near Talbot, Victoria, is the Dja Dja Wurrung Birthing Tree, a river red gum of 500 to 700 years on Pollocks Road.",
+  "question_answer": "The Dja Dja Wurrung Birthing Tree, a river red gum put at 500 to 700 years old, stands beside Pollocks Road just outside Talbot and can be seen from the roadside.",
+  "question_context": "Talbot grew up in the gold rush of the 1850s in central Victoria, on the country of the Dja Dja Wurrung people. Long before the diggings, a river red gum beside what is now Pollocks Road was a birthing place: Dja Dja Wurrung women gave birth sheltered in its hollow trunk, and the Traditional Owners call the tree sacred. The Victorian Heritage Database records it as a significant tree on the National Trust's register, with a trunk 12.2 metres round and an estimated age of 500 years; the Dja Dja Wurrung Clans Aboriginal Corporation speaks of about 700. A plaque at its foot, put up by the Midlands Historical Society, names it the Aboriginal Maternity Tree. In August 2021 the tree was set alight, police said by persons unknown, and fire crews and the corporation kept it from spreading. The trunk is now a blackened shell, but pale living limbs still rise from it into a full crown. It stands on the roadside verge, free to see.",
+  "faq": [
+    {
+      "q": "Where is the birthing tree in Talbot?",
+      "a": "Beside Pollocks Road just outside Talbot in central Victoria, on the roadside verge, free to see."
+    },
+    {
+      "q": "How old is the Dja Dja Wurrung Birthing Tree?",
+      "a": "The Victorian Heritage Database puts it at about 500 years; the Dja Dja Wurrung Clans Aboriginal Corporation speaks of about 700."
+    },
+    {
+      "q": "Did the Talbot birthing tree survive the 2021 fire?",
+      "a": "Yes. It was set alight in August 2021 and survived; living limbs still rise from its blackened trunk."
+    }
+  ]
+}

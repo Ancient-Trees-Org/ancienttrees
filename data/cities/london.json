@@ -1490,11 +1490,12 @@
           "status": "approved",
           "width": 1200,
           "height": 1600,
-          "taken_month": 11,
           "source": "contributor",
           "contributor_user_id": "p_14a30efd07d48052d438a1ea",
           "sighting_id": "1894f450-f71e-4d35-88be-6bcdcd874dfa",
-          "note": "Photographed by a reader and sent through the app (2026-11-17); a viewing pass approved it on 2026-11-17: Close-up of the mulberry's leaves on a low branch over the grass; belongs in the gallery, not as the lead. Species seen: deeply lobed, coarsely toothed, rough-surfaced leaves typical of a vigorous black mulberry shoot. Fits the description: branches running low over mown grass, as on the fallen V-shaped tree at the foot of the terrace steps; GPS fix at our pin.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "note": "Photographed by a reader and sent through the app (2026-11-17); a viewing pass approved it on 2026-11-17: Close-up of the mulberry's leaves on a low branch over the grass; belongs in the gallery, not as the lead. Species seen: deeply lobed, coarsely toothed, rough-surfaced leaves typical of a vigorous black mulberry shoot. Fits the description: branches running low over mown grass, as on the fallen V-shaped tree at the foot of the terrace steps; GPS fix at our pin.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "taken_month_basis": "not the photo's date: the app sent month 11, but the photograph shows a fresh spring leaf, as its three companions from the same reader do; filed by what it shows (season_seen), 2026-12-17",
+          "season_seen": "fresh_leaf"
         },
         {
           "url": "https://ancienttrees.app/photos/lon_030-the-gunnersbury-park-black-mulberry-ac111c30.jpg",

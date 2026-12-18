@@ -377,6 +377,13 @@ def digest_parts():
     import html as h
     rows = []
     ready = ready_batches()
+    # Over Christmas the lists wait and nothing is asked of him (Hidde,
+    # 2026-12-17); outreach_send.py refuses them until the same day.
+    from outreach_send import PRESS_QUIET_UNTIL
+    quiet = today() < PRESS_QUIET_UNTIL
+    label = ("Press lists waiting until %s" % PRESS_QUIET_UNTIL if quiet
+             else "Press lists ready for your yes")
+    ask = "Nothing to do: no new press mail before that day." if quiet else 'Say "ja" in a session to send.'
     # One table, the mail once (Hidde, 2026-12-15: "critically look at the dd":
     # sixteen samples of one text were ~190 lines). Every list sends the same
     # mail; only the greeting and the P.S. tree differ, so the table names the
@@ -398,10 +405,11 @@ def digest_parts():
         m = next((x for x in first["mails"] if x.get("name")), first["mails"][0])
         inner = ("<table><tr><th>list</th><th>mails</th><th>named</th><th>P.S. tree</th></tr>%s</table>"
                  '<details><summary style="cursor:pointer">The mail (the same for every list; name and P.S. differ), '
-                 "to %s</summary>%s</details><p>Say \"ja\" in a session to send.</p>"
-                 % ("".join(trs), h.escape(m.get("outlet") or m.get("to") or ""), pre % h.escape(m.get("body", ""))))
-    rows.append(("Press lists ready for your yes", "%d lists, %d mails" % (
-        len(ready), sum(len(d["mails"]) for _p, d in ready)) if ready else 0, inner or None, bool(ready)))
+                 "to %s</summary>%s</details><p>%s</p>"
+                 % ("".join(trs), h.escape(m.get("outlet") or m.get("to") or ""), pre % h.escape(m.get("body", "")),
+                    ask))
+    rows.append((label, "%d lists, %d mails" % (
+        len(ready), sum(len(d["mails"]) for _p, d in ready)) if ready else 0, inner or None, bool(ready) and not quiet))
 
     yday = (datetime.date.today() - datetime.timedelta(days=1)).isoformat()
     sent = [r for r in press_rows() if (r.get("date") or r.get("sent_at") or "")[:10] >= yday]

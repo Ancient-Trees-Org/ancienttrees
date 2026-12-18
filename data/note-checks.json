@@ -1224,6 +1224,32 @@
    "outcome": "holds",
    "what": "no doubt in it: the note retells the 1985 removal and 1987 replanting from the Ancient Tree Inventory record, already on the page; the tree stands",
    "closed": "2026-12-17"
+  },
+  "p_bbdee5b7a8f38ffa1b4a1176|tgr_003": {
+   "tree_id": "tgr_003",
+   "city": "tauranga",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-12-17T22:49:15.85566+00:00",
+   "flagged": "2026-12-17T22:50:59",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "already on the page: register number, 50.9 m laser height and the private-but-seen-from-the-road access were written in when the tree went live today",
+   "closed": "2026-12-17"
+  },
+  "p_43296b4149990a775a24a4a6|dnv_001": {
+   "tree_id": "dnv_001",
+   "city": "denver",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-12-18T05:40:44+00:00",
+   "flagged": "2026-12-18T05:47:57",
+   "status": "closed",
+   "outcome": "fixed",
+   "what": "planting date 23 April 1916 now on the page, confirmed by the plaque in the same reader's photograph; scion story already there; wych elm still unsourced, kept as elm",
+   "closed": "2026-12-18"
   }
  }
 }

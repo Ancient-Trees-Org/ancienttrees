@@ -1,6 +1,26 @@
 {
   "note": "Token cost per agent pass, as each pass reported it. Recorded so the daily retro has something to measure instead of an impression. 'trees' is what reached data/cities, not what the pass drafted.",
   "days": {
+    "2026-12-18": [
+      {
+        "date": "2026-12-18",
+        "kind": "write",
+        "target": "species intros x7",
+        "tokens": 97968,
+        "trees": 0,
+        "note": "Seven species intros (wild apple, terebinth, sawtooth oak, Port Jackson fig, northern rata, Monterey pine, lacebark elm), each from its three trees. No trees added; page gaps rung."
+      }
+    ],
+    "2026-12-17": [
+      {
+        "date": "2026-12-17",
+        "kind": "verify",
+        "target": "enrich tokyo",
+        "tokens": 66727,
+        "trees": 1,
+        "note": "Enrichment pass on 6 trees. Closed tok_027 (best_time November, ginkgo colour). No register record or measurement found for any of the six; 18 gaps recorded as dead ends for 90 days."
+      }
+    ],
     "2026-12-16": [
       {
         "date": "2026-12-16",
@@ -17551,6 +17571,14 @@
       "tokens": 903000,
       "trees": 19,
       "note": "No agents: verified, written and photo-judged by the session itself, so this covers verify and write. Measured from the session transcript as new input (785,000, including a rewrite after a context summary) plus output (118,000) up to the commit; cached re-reads not counted. Three times the 300,000 estimated: many register pages opened one by one in the browser."
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "photo",
+      "target": "seasons",
+      "tokens": 299000,
+      "trees": 0,
+      "note": "About 299,000, from the two agents' own reports. Two photo-judge passes recorded season_seen on 560 reader photographs. Logged late, on 2026-12-17."
     }
   ]
 }

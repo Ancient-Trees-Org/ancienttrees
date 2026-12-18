@@ -3,10 +3,10 @@
   "country": "Japan",
   "face_tree_id": "tok_023",
   "status": "needs_curation",
-  "intro": "Tokyo has burned to the ground more times than almost any capital on Earth: the 1657 Meireki fire, the 1868 Battle of Ueno, the 1923 earthquake, and the March 1945 firebombing each erased whole districts overnight. The city's oldest trees survived by an accident of biology as much as luck. Ginkgo bark and wood hold unusual moisture and resist igniting, which is one reason ten of these are ginkgos, scarred but alive on temple and shrine ground. The oldest dates from the Kamakura period. The newest is a hundred-year-old avenue everyone has already seen in photographs.",
+  "intro": "Tokyo has burned to the ground more times than almost any capital on Earth: the 1657 Meireki fire, the 1868 Battle of Ueno, the 1923 earthquake, and the March 1945 firebombing each erased whole districts overnight. The city's oldest trees survived by an accident of biology as much as luck. Ginkgo bark and wood hold unusual moisture and resist igniting, which is one reason so many of these are ginkgos, most of them scarred but alive on temple and shrine ground. The oldest dates from the Kamakura period. The newest is a hundred-year-old avenue everyone has already seen in photographs.",
   "meta_description": "Tokyo's oldest trees survived the fires that leveled the city around them. Start with the 750-year-old ginkgo at Zenpukuji, Tokyo's oldest living thing.",
   "question_answer": "The oldest tree in Tokyo is the ginkgo at Zenpukuji temple in Motoazabu, estimated at around 750 years old and a National Natural Monument since 1926. Nicknamed the Upside-Down Ginkgo for its hanging aerial roots, it stands a seven minute walk from Azabu-Juban Station.",
-  "question_meta": "Zenpukuji's 750-year-old ginkgo, the Upside-Down Ginkgo, is Tokyo's oldest tree. Its legend, exact location, and twenty-two more remarkable trees nearby.",
+  "question_meta": "Zenpukuji's 750-year-old ginkgo, the Upside-Down Ginkgo, is Tokyo's oldest tree. Its legend, exact location, and twenty-eight more remarkable trees nearby.",
   "question_context": "Tokyo's claim to its oldest tree comes with more competition than most capitals. Sensoji temple in Asakusa has its own scarred ginkgo, tied by legend to the 12th century shogun Minamoto no Yoritomo and commonly cited at around 800 years old, older than Zenpukuji's tree. But that age rests entirely on oral tradition, and the tree lost its official Natural Monument status after 1945 fire damage. Zenpukuji's ginkgo carries an active national designation dating to 1926 and a growth-ring estimate that supports roughly 750 years, which is why guidebooks and Minato City's own tourism office call it Tokyo's oldest living tree while treating Sensoji's as a close, less formally verified second. Both trees share something else: they survived the same March 1945 firebombing raids that destroyed the buildings around them, because ginkgo wood resists catching fire in a way most other trees do not. Zenpukuji's tree also carries a legend of its own, said to have grown from a walking staff planted by the monk Shinran in 1229. Getting there: Azabu-Juban Station on the Namboku or Oedo line, then a seven minute walk.",
   "faq": [
     {
@@ -1102,6 +1102,248 @@
           "season_seen": "turning"
         }
       ]
+    },
+    {
+      "id": "tok_025",
+      "name": "The Camphor of Emperor Meiji's Funeral Site",
+      "species": "Camphor Tree (Cinnamomum camphora)",
+      "location": {
+        "address": "Behind the Meiji Memorial Picture Gallery, Meiji Jingu Gaien, Shinjuku-ku, Tokyo",
+        "latitude": 35.6793844154082,
+        "longitude": 139.717207579837,
+        "neighbourhood": "Meiji Jingu Gaien"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "own GPS fix at the tree, 2026-10-06",
+      "verified_sources": [
+        "On-site visit 2026-10-15: the tree photographed behind its fence, with the stone marker and the sign",
+        "https://www.meijijingugaien.jp/walk/sight/ (葬場殿趾: the camphor on the stone platform, planted as a memorial when the monument was made)",
+        "Sign at the tree by Meiji Jingu Gaien, read from our photograph"
+      ],
+      "verify_notes": "Sign read from our photograph: 葬場殿址 明治天皇が明治四十五年(一九一二)七月三十日にお亡くなりになり、その御葬儀が九月十三日に全国民の悲しみのうちにこの場所(当時の青山練兵場)で行われました。ここがその時に御柩車が置かれた葬場殿のあとです。中央の大木はこのことを記念して植えられた楠の木です。 Published on Hidde's word, 2026-12-17.",
+      "access": "Free, public; the tree stands behind a low fence at the back of the Memorial Picture Gallery",
+      "curation_status": "flagged",
+      "story": "This camphor marks the spot where Emperor Meiji's coffin stood during his funeral. He died on 30 July 1912, and the ceremony was held here on 13 September, when the ground was still the Aoyama parade field.\n\nWhen the outer garden of Meiji Shrine was laid out, the place was kept as a memorial, with a stone platform, a stone marker and this tree in the middle. It stands directly behind the Memorial Picture Gallery.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/tok_025-meiji-funeral-site-camphor.jpg",
+        "license": "Own photograph",
+        "attribution": "Ancient Trees",
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 10,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "green",
+        "source": "mine",
+        "sighting_id": "34bc1a6d-a58a-427c-985e-d252a97a697b"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/tok_025-meiji-funeral-site-camphor-second.jpg",
+          "license": "Own photograph",
+          "attribution": "Ancient Trees",
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 10,
+          "taken_month_basis": "the photograph's own date",
+          "season_seen": "green",
+          "source": "mine"
+        }
+      ],
+      "how_to_recognise": "A wide camphor behind a low black fence at the back of the Picture Gallery, with a square stone marker beside its trunk."
+    },
+    {
+      "id": "tok_026",
+      "name": "The Himalayan Cedar of Shinjuku Gyoen",
+      "species": "Himalayan Cedar (Cedrus deodara)",
+      "location": {
+        "address": "Shinjuku Gyoen, 11 Naitomachi, Shinjuku-ku, Tokyo",
+        "latitude": 35.6879540352641,
+        "longitude": 139.707723356882,
+        "neighbourhood": "Shinjuku Gyoen"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "own GPS fix at the tree, 2026-10-06",
+      "verified_sources": [
+        "On-site visit 2026-10-06: the tree photographed whole from the lawn near Shinjuku Gate",
+        "https://fng.or.jp/shinjuku/2025/05/31/20250528_02/ (the garden's own history of its old trees: Naito family residence in the Edo period, first Himalayan cedars)",
+        "https://fng.or.jp/shinjuku/guide/ (opening hours and admission)"
+      ],
+      "verify_notes": "The garden's page names the cedars on the lawn near Shinjuku Gate as a group; it does not date this trunk, so no age is given. Published on Hidde's word, 2026-12-17.",
+      "access": "Paid entry to Shinjuku Gyoen: 500 yen, 250 yen for over-65s and students, free up to junior high school age. Open from 9:00, closing between 16:30 and 19:00 by season; closed on Mondays (the next weekday when Monday is a holiday) and 29 December to 3 January.",
+      "paid_entry": true,
+      "curation_status": "flagged",
+      "story": "Japan's Himalayan cedars began with a packet of seed from Calcutta. Around 1879 an Englishman living in Yokohama sowed the first ones, and a hundred of his seedlings are said to have been bought for this garden. In 1903 the gardeners set a thousand cuttings, and 270 took.\n\nThis one stands alone on the lawn near Shinjuku Gate, where nobody has cut its lower branches away: they still sweep almost to the grass.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/tok_026-shinjuku-gyoen-himalayan-cedar.jpg",
+        "license": "Own photograph",
+        "attribution": "Ancient Trees",
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 10,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "green",
+        "source": "mine",
+        "sighting_id": "a4fa2700-1d89-4bf7-8f6e-0eafa60dc4d9"
+      },
+      "how_to_recognise": "A broad, dark cedar alone on the lawn near Shinjuku Gate, with branches down to the grass."
+    },
+    {
+      "id": "tok_027",
+      "name": "The Great Ginkgo of Ushigome Third Junior High",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "Estimated at 400 years; another account says more than 100",
+      "age_min": 100,
+      "age_max": 400,
+      "age_basis": "source",
+      "location": {
+        "address": "Ushigome Third Junior High School, 1-3-1 Ichigaya-Kagacho, Shinjuku-ku, Tokyo",
+        "latitude": 35.6977824230448,
+        "longitude": 139.732190422516,
+        "neighbourhood": "Ichigaya-Kagacho"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "own GPS fix at the tree, 2026-10-04",
+      "verified_sources": [
+        "On-site visit 2026-10-04: the tree photographed from the paving outside its low railing",
+        "https://www.jtuc-rengo.or.jp/rengo_online/2024/02/20/2664/ (a former pupil on the school, its song and its ginkgo, with a photograph)",
+        "https://shinjuku.mypl.net/shop/00000307173/ (Shinjuku's local guide: estimated at 400 years, behind the school building)",
+        "https://www.shinjuku.ed.jp/jh-ushigome3/ (the school)"
+      ],
+      "verify_notes": "Two ages, neither with a method: an estimated 400 years (local guide) and over 100 years (a former pupil, 2024). Kept broad. Published on Hidde's word, 2026-12-17.",
+      "access": "Seen from the street: the tree stands at the corner of the school grounds. The school itself is not open to visitors.",
+      "curation_status": "flagged",
+      "story": "Every pupil of this school sings about this tree. The ginkgo is in the song of Ushigome Third Junior High and on its badge.\n\nShinjuku's local guide puts it at an estimated 400 years. A former pupil, writing in 2024, says only that it is more than a hundred. If the higher figure is right, it was here when the land held a residence of the Kaga domain, the richest of the feudal lords' domains.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/tok_027-ushigome-third-ginkgo.jpg",
+        "license": "Own photograph",
+        "attribution": "Ancient Trees",
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 10,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "green",
+        "source": "mine",
+        "sighting_id": "6151f7e2-9211-4c2b-8ce8-e1bf17daa3e7"
+      },
+      "how_to_recognise": "A very thick ginkgo in a square bed with low black posts, at the corner behind the school building.",
+      "best_time": {
+        "months": [
+          11
+        ],
+        "label": "the whole crown turns butter gold, then drops in a day or two",
+        "kind": "colour"
+      }
+    },
+    {
+      "id": "tok_028",
+      "name": "The Ginkgo at Shinjuku Gate",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "location": {
+        "address": "Shinjuku Gyoen, Shinjuku Gate, 11 Naitomachi, Shinjuku-ku, Tokyo",
+        "latitude": 35.6881313771342,
+        "longitude": 139.707738915588,
+        "neighbourhood": "Shinjuku Gyoen"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "own GPS fix at the tree, 2026-10-06",
+      "verified_sources": [
+        "On-site visit 2026-10-06: the tree photographed beside the garden map inside Shinjuku Gate",
+        "https://fng.or.jp/shinjuku/2025/05/31/20250528_02/ (the garden's own history of its old trees: Naito family residence in the Edo period, first Himalayan cedars)",
+        "https://fng.or.jp/shinjuku/guide/ (opening hours and admission)"
+      ],
+      "verify_notes": "No source dates or measures this trunk. Published on Hidde's word, 2026-12-17.",
+      "access": "Paid entry to Shinjuku Gyoen: 500 yen, 250 yen for over-65s and students, free up to junior high school age. Open from 9:00, closing between 16:30 and 19:00 by season; closed on Mondays (the next weekday when Monday is a holiday) and 29 December to 3 January. The tree is about 30 metres inside Shinjuku Gate.",
+      "paid_entry": true,
+      "curation_status": "flagged",
+      "story": "The lords of Takato, the Naito family, had a residence on this ground in the Edo period. In the Meiji years it became an imperial garden, and later a park open to everyone. This ginkgo stands just inside Shinjuku Gate, beside the board with the garden map.\n\nSeveral trees in the garden are said to go back to the Naito family. The garden's history does not say whether this ginkgo is one of them.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/tok_028-shinjuku-gate-ginkgo.jpg",
+        "license": "Own photograph",
+        "attribution": "Ancient Trees",
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 10,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "green",
+        "source": "mine",
+        "sighting_id": "ae06e952-7de0-46ab-aada-af2be3d5c8ca"
+      },
+      "how_to_recognise": "A tall ginkgo with a straight bare trunk right beside the garden map, just inside Shinjuku Gate."
+    },
+    {
+      "id": "tok_029",
+      "name": "The Ginkgo of the Tamagawa Josui Walk",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "location": {
+        "address": "Tamagawa Josui and Naito-Shinjuku Bunsui Walk, 11 Naitomachi, Shinjuku-ku, Tokyo",
+        "latitude": 35.6883354345669,
+        "longitude": 139.708991591017,
+        "neighbourhood": "North edge of Shinjuku Gyoen"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "own GPS fix at the tree, 2026-10-06",
+      "verified_sources": [
+        "On-site visit 2026-10-06: the tree photographed from the path along the north edge of Shinjuku Gyoen",
+        "https://www.city.shinjuku.lg.jp/seikatsu/file14_02_00001.html (Shinjuku City: the walk, its free zone, its hours and the history of the waterway)"
+      ],
+      "verify_notes": "Outside the garden's ticketed boundary on OpenStreetMap (way 15772074), beside the walk. No source dates or measures this trunk. Published on Hidde's word, 2026-12-17.",
+      "access": "Free: the walk lies outside the ticketed part of Shinjuku Gyoen and cannot be reached from inside it. Open from 9:00, closing between 16:30 and 19:00 by season; closed on Mondays (the next weekday when Monday is a holiday) and 29 December to 3 January.",
+      "curation_status": "flagged",
+      "story": "The path beside this ginkgo follows the water that Edo drank. From 1654 the Tamagawa Josui ran some 43 kilometres in an open channel from the Tama River to Yotsuya, just east of here, and from there the water went on into the city through pipes of stone and wood. It supplied Tokyo until about 1901.\n\nThe waterway now runs in a culvert under the road. The city laid out this walk along its old course, finished in 2012, and it is free, unlike the garden on the other side of the fence.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/tok_029-tamagawa-josui-walk-ginkgo.jpg",
+        "license": "Own photograph",
+        "attribution": "Ancient Trees",
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 10,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "green",
+        "source": "mine",
+        "sighting_id": "7c8bec8f-b77b-415c-b4ec-a1589130c4a3"
+      },
+      "how_to_recognise": "A thick, shaggy ginkgo at the edge of the path, with one long low branch reaching out over it."
+    },
+    {
+      "id": "tok_030",
+      "name": "The Burred Zelkova of Meiji Jingu Gaien",
+      "species": "Saw-leaf Zelkova (Zelkova serrata)",
+      "location": {
+        "address": "Meiji Jingu Gaien, Kasumigaokamachi, Shinjuku-ku, Tokyo",
+        "latitude": 35.6787390863183,
+        "longitude": 139.718730838665,
+        "neighbourhood": "Meiji Jingu Gaien"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "own GPS fix at the tree, 2026-10-06",
+      "verified_sources": [
+        "On-site visit 2026-10-06: the tree photographed from the path through the trees",
+        "https://www.meijijingugaien.jp/walk/sight/ (the outer garden, the old Aoyama parade field and the funeral site)"
+      ],
+      "verify_notes": "Species from the photograph (smooth grey bark with fine horizontal lines, small saw-edged leaves). No source names this trunk. Published on Hidde's word, 2026-12-17.",
+      "access": "Free, public; beside a path through the trees of the outer garden",
+      "curation_status": "flagged",
+      "story": "Halfway up the trunk of this zelkova sits a great knot of burrs, folded like a face. It stands among the trees of Meiji Jingu Gaien, the outer garden of Meiji Shrine, on ground that used to be the army's Aoyama parade field.\n\nAbout 150 metres away is the camphor on the spot where Emperor Meiji's funeral was held.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/tok_030-jingu-gaien-burred-zelkova.jpg",
+        "license": "Own photograph",
+        "attribution": "Ancient Trees",
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 10,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "green",
+        "source": "mine",
+        "sighting_id": "038ab20e-98e0-4335-b154-08263b494999"
+      },
+      "how_to_recognise": "A smooth grey trunk with a large cluster of burrs at the height where it divides into three."
     }
   ],
   "oldest_tree_id": "tok_001"

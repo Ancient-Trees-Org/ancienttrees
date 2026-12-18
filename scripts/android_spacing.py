@@ -455,16 +455,25 @@ def counted(t):
     return m.group(1).strip() if m and re.search(r"[a-z]{2}", m.group(1)) else ""
 
 
+def lone_number(t):
+    """A label that is only a number: a rank, a count of hearts, live data.
+    It says nothing about which element it is, so it never pairs one: on
+    2026-12-17 the iPhone's Trending rank "1" paired Android's one heart under
+    a visitor's new photograph at the other side of the screen, 287 apart."""
+    return bool(re.fullmatch(r"[\d.,]+", t or ""))
+
+
 def keys_ios(e):
     # A lone separator ("·") is a glyph inside a line, not a block on the page.
     t = norm(e["label"])
-    return [k for k in (("id", e["id"]), ("t", t), ("tn", counted(t))) if k[1] and re.search(r"\w", k[1])]
+    return [k for k in (("id", e["id"]), ("t", t), ("tn", counted(t)))
+            if k[1] and re.search(r"\w", k[1]) and not (k[0] != "id" and lone_number(k[1]))]
 
 
 def keys_android(n):
     t, d = norm(n["text"]), norm(n["desc"])
     return [k for k in (("id", n["id"]), ("t", t), ("t", d), ("tn", counted(t)), ("tn", counted(d)))
-            if k[1] and re.search(r"\w", k[1])]
+            if k[1] and re.search(r"\w", k[1]) and not (k[0] != "id" and lone_number(k[1]))]
 
 
 def name_of(e):

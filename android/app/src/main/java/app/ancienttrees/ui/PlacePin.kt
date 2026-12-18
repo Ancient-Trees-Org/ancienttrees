@@ -108,6 +108,7 @@ fun PlacePin(
         }
     }
 
+    var typing by remember { mutableStateOf(false) }
     Box(Modifier.fillMaxSize().background(brand.ground).testTag("place-pin")) {
         PinPicker(
             start = startAt ?: Here(tree.lat, tree.lng),
@@ -115,6 +116,7 @@ fun PlacePin(
             spanMetres = spanMetres,
             onMove = { here = it },
             recentre = recentre,
+            onTyping = { typing = it },
             modifier = Modifier.fillMaxSize(),
         )
 
@@ -141,7 +143,7 @@ fun PlacePin(
         }
 
         // The recentre control rides above the card, never behind it.
-        RecentreButton(
+        if (!typing) RecentreButton(
             onClick = { recentre++ },
             modifier = Modifier
                 .align(Alignment.BottomEnd)
@@ -149,7 +151,7 @@ fun PlacePin(
                 .padding(end = 12.dp, bottom = with(density) { barHeight.toDp() } + 12.dp),
         )
 
-        Column(
+        if (!typing) Column(
             verticalArrangement = Arrangement.spacedBy(10.dp),
             modifier = Modifier
                 .align(Alignment.BottomCenter)

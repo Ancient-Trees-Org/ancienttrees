@@ -1,0 +1,79 @@
+{
+  "city": "Woking",
+  "country": "United Kingdom",
+  "status": "needs_curation",
+  "intro": "Woking is a town in west Surrey. South of its village of Knaphill, on the north bank of the Basingstoke Canal, lies Brookwood Country Park, 46 acres of woodland and grass, and in its woods stands a giant sequoia whose red trunk and blue-green spire rise above the trees around it. Knaphill was also home to Brookwood Hospital, the county asylum opened in 1867.",
+  "meta_description": "The giant sequoia in Brookwood Country Park, Knaphill, Woking: a red-trunked spire above the woods, where it stands and how to find it.",
+  "question_meta": "The giant sequoia in Brookwood Country Park, Knaphill, Woking: a red-trunked spire above the woods, where it stands and how to find it.",
+  "question_answer": "The oldest tree we map in Woking is the giant sequoia in Brookwood Country Park at Knaphill, about 150 years old by a visitor's estimate.",
+  "question_context": "Brookwood Country Park is an 18.6 hectare (46 acre) public park south of Knaphill, on the north bank of the Basingstoke Canal, in the borough of Woking in west Surrey. In its woodland stands a giant sequoia, the Californian conifer that British estates and institutions planted widely in the second half of the nineteenth century, often under the name Wellingtonia. Its straight red trunk, deeply furrowed, carries a narrow blue-green crown above the oaks and birches around it, so it is easiest to pick out in winter when its neighbours are bare. A visitor puts it at about 150 years old; we have no measured girth or height for it yet. Knaphill was also home to Brookwood Hospital, which opened as the second Surrey county asylum on 17 June 1867 and closed in 1994, after which most of its buildings were demolished. The park is free to enter at any season.",
+  "faq": [
+    {
+      "q": "How old is the Brookwood Country Park sequoia?",
+      "a": "About 150 years, by a visitor's estimate. We have no planting record for it yet."
+    },
+    {
+      "q": "Where is it?",
+      "a": "In the woods of Brookwood Country Park, south of Knaphill in Woking, on the north bank of the Basingstoke Canal."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Yes. Brookwood Country Park is a free public park, open in daylight."
+    }
+  ],
+  "hero_tree_id": "wok_001",
+  "oldest_tree_id": "wok_001",
+  "trees": [
+    {
+      "id": "wok_001",
+      "name": "The Brookwood Country Park Sequoia",
+      "species": "Giant Sequoia (Sequoiadendron giganteum)",
+      "age_estimate": "about 150 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Brookwood Country Park, Knaphill, Woking, Surrey",
+        "latitude": 51.3141416666667,
+        "longitude": -0.610366666666667,
+        "neighbourhood": "Knaphill"
+      },
+      "story": "A giant sequoia that stands taller than the rest of the woods in Brookwood Country Park. The park covers 46 acres south of Knaphill, on the north bank of the Basingstoke Canal. Knaphill was also home to Brookwood Hospital, the Surrey county asylum that opened in 1867 and closed in 1994. The tree is about 150 years old by a visitor's estimate.",
+      "how_to_recognise": "In the wood: a straight, deeply furrowed red trunk rising far above the bare oaks and birches, under a narrow blue-green spire of a crown.",
+      "access": "Free. Brookwood Country Park is a public park, open in daylight.",
+      "verified_sources": [
+        "A reader's photograph through the app, 2026-12-17 (sighting 2132712c-86aa-4e73-ac12-62ad743a9734)",
+        "https://en.wikipedia.org/wiki/Woking (the 18.6 ha (46-acre) Brookwood Country Park, south of Knaphill, on the north bank of the Basingstoke Canal; Brookwood Hospital founded 1867, closed 1994)",
+        "https://en.wikipedia.org/wiki/Brookwood_Hospital (opened as the Brookwood Asylum at Knaphill on 17 June 1867, the second Surrey county asylum)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "2132712c-86aa-4e73-ac12-62ad743a9734",
+        "date": "2026-12-17"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "2132712c-86aa-4e73-ac12-62ad743a9734",
+        "moved_m": 0,
+        "date": "2026-12-17",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-17 reader judge: sent by a reader through the app (2132712c-86aa-4e73-ac12-62ad743a9734). Photograph viewed: looking up a tall giant sequoia among bare woodland: the straight red, deeply furrowed trunk from its foot in the undergrowth to the conical blue-green crown above the oaks and birches, overcast daylight with blue sky, colour. Long edge 1600 px, no overlay. The reader gave the name 'Giant Sequoia' and an age of 'circa 150 years'. Their note is a pasted history of the Victorian asylum grounds (Robert Lloyd, Wellingtonias, a row of pollarded limes); no source in hand says the park was the asylum's grounds or that the sequoia was planted then, so the story gives the park and the hospital as separate facts. No register entry within 100 m (corroborate.py).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/wok_001-brookwood-country-park-sequoia.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_ea8f73a2e755927ac33f90a1",
+        "sighting_id": "2132712c-86aa-4e73-ac12-62ad743a9734",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-17, through the app); viewed and approved on 2026-12-17: looking up a tall giant sequoia among bare woodland: the straight red, deeply furrowed trunk from its foot in the undergrowth to the conical blue-green crown above the oaks and birches, overcast daylight with blue sky, colour. Long edge 1600 px, no overlay. Not an open licence: ask before reuse elsewhere."
+      }
+    }
+  ]
+}

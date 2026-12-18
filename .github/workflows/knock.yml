@@ -53,6 +53,18 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: bash scripts/judge_knock.sh
 
+      # THE WEEKLY TREE MAIL on a Friday evening when its own cron was dropped
+      # (Hidde, 2026-12-17). --due says no at every other hour.
+      - name: Start the weekly tree mail when its cron was dropped
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if python3 scripts/weekly_mail.py --due; then
+            BUSY=$(gh run list -R "${{ github.repository }}" --workflow=weekly-mail.yml -L 5 --json status --jq '[.[] | select(.status != "completed")] | length')
+            [ "$BUSY" = "0" ] && gh workflow run weekly-mail.yml -R "${{ github.repository }}" || true
+          fi
+
       # Guard 0, and it is the one that keeps this from repeating 2026-07-31.
       # The knocks are free; the WINDOWS are not. Measured 2026-08-29 from the
       # rolling seven-day total in data/run-health.json: it crossed 1,000

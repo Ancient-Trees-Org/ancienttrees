@@ -30,6 +30,7 @@ import SaveHeart from "./SaveHeart.astro";
 import ShareButton from "./ShareButton.astro";
 import Sheet from "./Sheet.astro";
 import EditTreeSheet from "./EditTreeSheet.astro";
+import { ageKnown, factList, missingFacts } from "../lib/tree-facts";
 import { readerSeen } from "../lib/reader-edits";
 import { latinHtml } from "../lib/latin";
 import { imgSrcset, photoDims } from "../lib/images";
@@ -171,6 +172,7 @@ const nearNotesJson = JSON.stringify((p.nearNotes ?? []).slice(0, 12));
 // opens the viewer at that picture. The page decides "now" in the browser
 // (the script at the foot), so a build from last week never names the wrong one.
 const facts = p.facts;
+const missing = missingFacts(tree, U, p.lang);
 const seasonal = !noPhoto && isSeasonal(tree, loc.latitude);
 const seasonTiles = seasonal ? SEASONS.map((key) => {
   const idx = p.shots.map((s, i) => (s?.url && seasonOfShot(s, loc.latitude!, colourMonths(tree)) === key ? i : -1)).filter((i) => i >= 0);
@@ -189,9 +191,8 @@ const OWN_WORDS = new Set(["tdy_001"]);
   <div class="td-top"><Breadcrumbs items={visibleCrumbs} /></div>
 
   {/* THE PICTURE. Nothing but the photograph, the one control that asks for
-      another, and on a phone the map in its corner. #map is moved to
-      .td-side-map on a desktop by tree-page-js.ts, so the page never runs
-      two maps. */}
+      another, and the map in its corner, at every width since 2026-12-17
+      (Hidde: "de kaart kan ook altijd op deze plek blijven"). */}
   <div class="td-hero">
     {photo && photo.url ? (
       <PhotoFigure photo={photo} photos={p.shots} alt={p.name} lang={p.lang} variant="hero" addSlide creditOnly
@@ -212,7 +213,7 @@ const OWN_WORDS = new Set(["tdy_001"]);
           <div class="td-inset"><div id="map" class="map td-map"></div></div>
           <button type="button" class="td-inset-hit" aria-label={U.showOnMap}></button>
           <button type="button" class="td-photo-back" aria-label={U.showPhoto}>
-            <img {...imgSrcset(photo.url, [250], "72px")} alt="" loading="lazy" />
+            <img {...imgSrcset(photo.url, [250], "(max-width: 899px) 96px, 160px")} alt="" loading="lazy" />
           </button>
           <a class="td-expand" href={expandUrl} aria-label={U.openFullMap} title={U.openFullMap}><Fragment set:html={icon("arrows-out-simple")} /></a>
         </Fragment>
@@ -262,8 +263,8 @@ const OWN_WORDS = new Set(["tdy_001"]);
     <div class="et-pending et-pending-own" hidden><b>{U.etPendingOwn}</b><span>{U.etPendingOwnSub}</span></div>
     <div class="et-pending et-pending-suggest" hidden><b>{U.etPendingSuggest}</b><span>{U.etPendingSuggestSub}</span></div>
     <div hidden data-et-tree data-tree={tree.id} data-name={p.name} data-city={p.cityName}
-      data-species={p.species || ""} data-age={(tree as any).age_estimate || ""}
-      data-girth={(tree as any).girth_cm || ""} data-lat={loc.latitude} data-lng={loc.longitude}
+      data-species={p.species || ""} data-age={ageKnown(tree) ? (tree as any).age_estimate || "" : ""}
+      data-girth={(tree as any).girth_cm || ""} data-height={(tree as any).height_m || ""} data-lat={loc.latitude} data-lng={loc.longitude}
       data-place={loc.address || ""} data-sid={etSeen?.sid || ""}
       data-seen={etSeen ? JSON.stringify(etSeen.seen) : ""}></div>
   </div>
@@ -271,10 +272,22 @@ const OWN_WORDS = new Set(["tdy_001"]);
   <div class="td-body">
     {/* THE FACTS: what is known, value over label; what is not known gets no
         box (Hidde, 2026-12-15). */}
-    {facts.length > 0 && (
-      <dl class="td-facts">
-        {facts.map((f) => <div><dt>{f.label}</dt><dd>{f.value}</dd></div>)}
-      </dl>
+    {/* WHAT IS MISSING IS AN OFFER, NOT A GAP (Hidde, 2026-12-17): one spot in
+        the same shape, "+ Add" over what we do not have. It opens all three
+        fields with what we do have filled in, for whoever knows better. */}
+    {(facts.length > 0 || missing) && (
+      <div class="td-factrow">
+        {facts.length > 0 && (
+          <dl class="td-facts">
+            {facts.map((f) => <div><dt>{f.label}</dt><dd>{f.value}</dd></div>)}
+          </dl>
+        )}
+        {missing && (
+          <button type="button" class="td-add" aria-label={`${U.etAdd}: ${missing}`}>
+            <b><Fragment set:html={icon("plus", "bold")} />{U.etAdd}</b><span>{missing}</span>
+          </button>
+        )}
+      </div>
     )}
     {p.speciesUrl ? (
       <a class="td-species" href={p.speciesUrl}><span><b>{spCommon}</b>{spLatin && <i lang="la">{spLatin}</i>}</span><Fragment set:html={icon("caret-right", "bold")} /></a>
@@ -341,6 +354,10 @@ const OWN_WORDS = new Set(["tdy_001"]);
       <div class="td-yours-row"></div>
     </section>
 
+  </div>
+
+    {/* A block of its own since 2026-12-17: on a desktop it stands beside the
+        tree's year, on a phone still right under the story. */}
     {/* FROM PEOPLE WHO STOOD HERE (2026-10-24; CONVENTIONS.md "Notes from
         visitors on a tree page"): komoot's Tips, AllTrails' reviews. One
         note per person per tree, dated, live at once, no replies or likes.
@@ -419,14 +436,12 @@ const OWN_WORDS = new Set(["tdy_001"]);
       )}
       {notesHere.length === 0 && <div class="td-notes-btns"></div>}
     </section>
-  </div>
 
-  {/* GETTING THERE, with the small map above it on a desktop. The address and
+  {/* GETTING THERE. The address and
       its district, how to recognise it, access only when there is something to
       meet (accessRow above), and Something's wrong as the last row. On a phone
       Take me there stands here, because the bar there opens the app. */}
   <aside class="td-side">
-    {!noPhoto && <div class="td-side-map"><a class="td-side-expand" href={expandUrl} aria-label={U.openFullMap} title={U.openFullMap}><Fragment set:html={icon("arrows-out-simple")} /></a></div>}
     <section class="td-access td-section">
       <h2>{U.gettingThere}</h2>
       {(p.address || districtShown || parkLink) && (
@@ -450,9 +465,9 @@ const OWN_WORDS = new Set(["tdy_001"]);
     </section>
   </aside>
 
-  <div class="td-foot">
-    {p.seasonHtml && <Fragment set:html={p.seasonHtml} />}
+  {p.seasonHtml && <div class="td-year"><Fragment set:html={p.seasonHtml} /></div>}
 
+  <div class="td-foot">
     {(p.nearby.length > 0 || p.more.length > 0) && (
       <section class="td-section td-nearby">
         {p.nearby.length > 0 && <h2>{U.nearbyTrees}</h2>}
@@ -584,6 +599,24 @@ const OWN_WORDS = new Set(["tdy_001"]);
     </div>
   </Sheet>
 
+  {/* AGE, GIRTH AND HEIGHT, always all three (Hidde, 2026-12-17: "of altijd alle
+      drie aanbieden mss is iemand niet eens met de height of age"): the small
+      door to Suggest an edit, sent the same way (edit-tree-js.ts). */}
+  {missing && (
+    <Sheet lang={p.lang} class="fact-dlg" id="fact-dlg" aria-labelledby="fact-dlg-h">
+      <form class="fact-form" novalidate>
+        <h3 class="at-sheet-h" id="fact-dlg-h">{factList([U.factAge, U.labelGirth, U.labelHeight], p.lang)}</h3>
+        <p class="at-sheet-p">{U.factsHint}</p>
+        <div class="et-fields">
+          <label class="et-field"><span>{U.etAge}</span><input type="text" name="age" maxlength="60" placeholder={U.etAgePh} autocomplete="off" /></label>
+          <label class="et-field"><span>{U.etGirth}</span><input type="text" name="girth" maxlength="20" inputmode="decimal" placeholder={U.etGirthPh} autocomplete="off" /></label>
+          <label class="et-field"><span>{U.labelHeight}</span><input type="text" name="height" maxlength="20" inputmode="decimal" placeholder={U.etHeightPh} autocomplete="off" /></label>
+        </div>
+        <p class="et-status" role="status" hidden></p>
+        <div class="at-sheet-btns"><button type="submit" class="sheet-b sheet-b--primary">{U.etSend}</button></div>
+      </form>
+    </Sheet>
+  )}
   <EditTreeSheet lang={p.lang} />
 
   {isApprox && (

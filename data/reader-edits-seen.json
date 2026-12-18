@@ -181,6 +181,24 @@
     "species": "River Red Gum"
    }
   },
+  "0452b057-4b38-4ce6-bc6e-47e500dca98e": {
+   "seen_at": "2026-12-17T11:17:34",
+   "tree": "talbot/tal_001",
+   "values": {
+    "age": "700 years",
+    "girth_cm": 1500,
+    "lat": -37.152517,
+    "lng": 143.703858,
+    "months": [
+     12,
+     12,
+     12
+    ],
+    "name": "Dja Dja Wurrung Birthing Tree in Talbot",
+    "note": "95a50ee4fb83e339",
+    "species": "River Red Gum"
+   }
+  },
   "04cf3b8e-6eef-4ed2-a40a-d4443f49dd23": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "langwarrin/lwr_001",
@@ -403,6 +421,22 @@
     "name": "English Elm near Cambridge",
     "note": "9571a5f3e4358e51",
     "species": "English Elm"
+   }
+  },
+  "0cafeb59-46ef-4db8-892e-5b62e6614262": {
+   "seen_at": "2026-12-17T13:32:16",
+   "tree": "paris/par_081",
+   "values": {
+    "age": null,
+    "girth_cm": 170,
+    "lat": 48.845857,
+    "lng": 2.253088,
+    "months": [
+     12
+    ],
+    "name": "Terebinth in Paris",
+    "note": null,
+    "species": "Terebinth"
    }
   },
   "0d0eb3f0-bfe3-4863-8bdf-d594e43512b8": {
@@ -787,6 +821,22 @@
     "name": "A tree I found",
     "note": null,
     "species": null
+   }
+  },
+  "2132712c-86aa-4e73-ac12-62ad743a9734": {
+   "seen_at": "2026-12-17T21:49:33",
+   "tree": "woking/wok_001",
+   "values": {
+    "age": "circa 150 years",
+    "girth_cm": null,
+    "lat": 51.314142,
+    "lng": -0.610367,
+    "months": [
+     12
+    ],
+    "name": "Giant Sequoia",
+    "note": "88979cf8402f968f",
+    "species": "Giant Sequoia"
    }
   },
   "2186bb95-6054-4154-b6d9-c75cb1fca187": {
@@ -2046,6 +2096,23 @@
     "species": null
    }
   },
+  "4ba5f6ff-00b2-4ff8-b1be-64c55e880098": {
+   "seen_at": "2026-12-17T22:51:01",
+   "tree": "tauranga/tgr_003",
+   "values": {
+    "age": "134 years old planted circa 1892",
+    "girth_cm": 562,
+    "lat": -37.69907,
+    "lng": 176.112878,
+    "months": [
+     12,
+     12
+    ],
+    "name": "Monterey Cypress in Tauranga",
+    "note": "53283df3d46148ff",
+    "species": "Monterey Cypress"
+   }
+  },
   "4cec5259-ac92-4a7a-9c4c-9f6ddd1acd1a": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "lisbon/lis_039",
@@ -2172,6 +2239,22 @@
     "name": "Podocarpus hallii",
     "note": null,
     "species": "Podocarpus hallii"
+   }
+  },
+  "52375a92-7ed5-4eb9-b103-813363ad136a": {
+   "seen_at": "2026-12-18T06:40:48",
+   "tree": "kennett-square/kns_001",
+   "values": {
+    "age": null,
+    "girth_cm": 570,
+    "lat": 39.848922,
+    "lng": -75.715012,
+    "months": [
+     12
+    ],
+    "name": "The Ginkgo of Kennett Friends Meeting",
+    "note": "0a000950d80ef73e",
+    "species": "Ginkgo"
    }
   },
   "5448d534-dcde-45d8-bc09-d6c316ef2ac0": {
@@ -3694,6 +3777,22 @@
     "species": "Tuart (Eucalyptus gomphocephala)"
    }
   },
+  "8c104bc4-377a-4587-9c55-b717483d38ee": {
+   "seen_at": "2026-12-17T12:12:25",
+   "tree": "paris/par_080",
+   "values": {
+    "age": "Planted 1895",
+    "girth_cm": 187,
+    "lat": 48.84724,
+    "lng": 2.251983,
+    "months": [
+     12
+    ],
+    "name": "Southern Magnolia in Paris",
+    "note": null,
+    "species": "Southern Magnolia"
+   }
+  },
   "8c6ed139-9a7d-4fba-bf87-a4638979f07f": {
    "seen_at": "2026-12-13T13:16:28",
    "tree": "ipswich/ips_001",
@@ -4060,6 +4159,25 @@
     ],
     "name": "A tree I found",
     "note": null,
+    "species": null
+   }
+  },
+  "a037b3e9-0095-40b2-a911-f5bb95983577": {
+   "seen_at": "2026-12-18T05:32:29",
+   "tree": "beechworth/bwt_001",
+   "values": {
+    "age": "300 years approximate",
+    "girth_cm": null,
+    "lat": -36.36014,
+    "lng": 146.689654,
+    "months": [
+     10,
+     1,
+     10,
+     12
+    ],
+    "name": "Apple Box, But But",
+    "note": "7a479d3c10867d30",
     "species": null
    }
   },
@@ -6105,6 +6223,23 @@
     "species": "American Sycamore"
    }
   },
+  "ded9c0da-d5fb-4443-8bb3-aadd94bcc174": {
+   "seen_at": "2026-12-17T12:03:51",
+   "tree": "granada/gra_014",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 37.178794,
+    "lng": -3.604716,
+    "months": [
+     12,
+     12
+    ],
+    "name": "A tree in Granada",
+    "note": "3cb3e86e2ff3d241",
+    "species": "Japanese Pagoda Tree (Styphnolobium japonicum)"
+   }
+  },
   "df10cd8a-f0f4-4911-a37f-b5b4e85b7425": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "tilaran/tlr_002",
@@ -7334,6 +7469,25 @@
     "species": "Pine"
    }
   },
+  "f6fdbc07-a0b7-43a5-954a-851466681fa5": {
+   "seen_at": "2026-12-17T17:30:43",
+   "tree": "franklin-tennessee/fwo_004",
+   "values": {
+    "age": "200 years",
+    "girth_cm": 400,
+    "lat": 35.904542,
+    "lng": -86.86335,
+    "months": [
+     12,
+     12,
+     12,
+     12
+    ],
+    "name": "Windermere Oak",
+    "note": "01c7161ba526e026",
+    "species": "Chestnut Oak"
+   }
+  },
   "f7766292-5fa0-4270-967c-f350519f351c": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "ancient-bristlecone-pine-forest/abp_002",
@@ -7574,6 +7728,22 @@
     "name": "Ahuehuete del Jardin de San Fernando",
     "note": null,
     "species": null
+   }
+  },
+  "fb90e913-2733-4718-9aee-bdffee07a827": {
+   "seen_at": "2026-12-17T11:54:52",
+   "tree": "paris/par_079",
+   "values": {
+    "age": null,
+    "girth_cm": 200,
+    "lat": 48.847624,
+    "lng": 2.253314,
+    "months": [
+     12
+    ],
+    "name": "Northern Catalpa in Paris",
+    "note": "bb5c54496959cda1",
+    "species": "Northern Catalpa"
    }
   },
   "fbc6b2cd-171d-4b1c-89e5-7d8afe75ced6": {

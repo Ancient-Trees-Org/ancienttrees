@@ -20,6 +20,7 @@ import { BASE_URL } from "../lib/schema";
 import { icon, materialIcon } from "../lib/icons";
 import { feedPageJs } from "../lib/feed-page-js";
 import PhotoLikers from "./PhotoLikers.astro";
+import PlusAsk from "./PlusAsk.astro";
 import { TREE_ACTIONS_JS } from "../lib/tree-actions-js";
 
 interface Props {
@@ -71,4 +72,6 @@ const I = { seal: icon("seal-check", "fill", "ic"), x: icon("x", "bold", "fd-xi"
 <Fragment slot="scripts" set:html={TREE_ACTIONS_JS} />
 <Fragment set:html={feedPageJs(S, I)} />
 <PhotoLikers lang={lang} />
+{/* No row here: the weekly mail's "Tell us" opens it (?plus=mail). */}
+<PlusAsk lang={lang} city="" row={false} />
 </Base>

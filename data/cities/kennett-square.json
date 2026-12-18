@@ -1,0 +1,88 @@
+{
+  "city": "Kennett Square",
+  "country": "United States",
+  "status": "needs_curation",
+  "intro": "Kennett Square is a small borough in southern Chester County, Pennsylvania, known as the mushroom capital of the world and a short drive from Longwood Gardens. Behind the Kennett Friends Meetinghouse on West Sickle Street stands a ginkgo with a trunk about 5.7 metres round, as a visitor measured it, a big girth for its kind. Kennett Friends Meeting built that meetinghouse in 1958, in the middle of town.",
+  "meta_description": "The ginkgo behind the Kennett Friends Meetinghouse in Kennett Square, Pennsylvania: a trunk about 5.7 metres round, and how to find it.",
+  "hero_tree_id": "kns_001",
+  "oldest_tree_id": "kns_001",
+  "trees": [
+    {
+      "id": "kns_001",
+      "name": "The Ginkgo of Kennett Friends Meeting",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "location": {
+        "address": "Behind the Kennett Friends Meetinghouse, 125 West Sickle Street, Kennett Square, Pennsylvania",
+        "latitude": 39.8489217829403,
+        "longitude": -75.7150116999949,
+        "neighbourhood": "Kennett Square"
+      },
+      "story": "Its trunk is about 5.7 metres round, as a visitor measured it, a big girth for a ginkgo. The tree stands behind the Kennett Friends Meetinghouse at 125 West Sickle Street in Kennett Square, Pennsylvania, the Quaker meetinghouse built in 1958.",
+      "how_to_recognise": "On the lawn behind the meetinghouse: one massive grey trunk with ivy up one side, splitting into many upright limbs, a snapped limb stub high in the fork.",
+      "verified_sources": [
+        "https://kennettfriends.org/about/ (Kennett Friends Meeting: the main meetinghouse, in the heart of Kennett Square, built in 1958)",
+        "Photographs of the tree sent by a reader through the Ancient Trees app, 2026-12-18 (sighting 52375a92-7ed5-4eb9-b103-813363ad136a), naming the meetinghouse at 125 West Sickle Street"
+      ],
+      "access": "On the grounds behind a Quaker meetinghouse in town. We do not know the grounds' hours; go in daylight.",
+      "found_by_reader": {
+        "sighting_id": "52375a92-7ed5-4eb9-b103-813363ad136a",
+        "date": "2026-12-18"
+      },
+      "curation_status": "flagged",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "52375a92-7ed5-4eb9-b103-813363ad136a",
+        "date": "2026-12-18",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix. It falls by West Sickle Street, where the reader says the tree stands."
+      },
+      "verify_notes": "2026-12-18 reader judge: sent by a reader through the app (sighting 52375a92-7ed5-4eb9-b103-813363ad136a), named 'The Ginkgo of Kennett Friends Meeting', species 'Ginkgo', girth 570 cm by their measure, note placing it behind the Quaker meetinghouse at 125 West Sickle Street with moss on the north side of the trunk's base. Photographs viewed: the whole tree from the lawn: one massive grey trunk with ivy on it, splitting into many upright bare limbs, a snapped limb high in the fork, fallen golden leaves on the grass, blue sky, daylight, colour. A second photo shows the trunk close with a person standing beside it looking up (gallery). No register entry within 100 m (corroborate.py); no written source about the tree found; kennettfriends.org confirms the meetinghouse (built 1958). Published under the closed list for a reader's tree. The girth is the reader's and stays in the story, not girth_cm.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/kns_001-the-ginkgo-of-kennett-friends-meeting.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 900,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
+        "sighting_id": "52375a92-7ed5-4eb9-b103-813363ad136a",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "note": "Photographed by a reader and sent through the app (2026-12-18); viewed and approved on 2026-12-18: the whole tree from the lawn: one massive grey trunk with ivy on it, splitting into many upright bare limbs, a snapped limb high in the fork, fallen golden leaves on the grass, blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/kns_001-the-ginkgo-of-kennett-friends-meeting-52375a92-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1319,
+          "height": 1319,
+          "source": "contributor",
+          "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
+          "sighting_id": "52375a92-7ed5-4eb9-b103-813363ad136a-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-18 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ],
+  "question_meta": "Kennett Square's big ginkgo stands behind the Quaker meetinghouse on West Sickle Street: where it is and what is known about it.",
+  "question_answer": "The Ginkgo of Kennett Friends Meeting stands behind the Kennett Friends Meetinghouse at 125 West Sickle Street. Its trunk is about 5.7 metres round, as a visitor measured it.",
+  "question_context": "Kennett Square is a borough of a few thousand people in the south of Chester County, Pennsylvania, close to the Delaware line. It calls itself the mushroom capital of the world, and Longwood Gardens lies just outside the town to the east. Quakers settled this part of Pennsylvania early, and Kennett Friends Meeting still gathers in the town, in a meetinghouse on West Sickle Street that was built in 1958. On the lawn behind it grows a ginkgo, the tree from China that has been planted in gardens around the world for its fan-shaped leaves, which turn gold and drop almost all at once in late autumn. This one has a single massive grey trunk, about 5.7 metres round by a visitor's measure, a big girth for a ginkgo, splitting into many upright limbs. Its age is not recorded. The meetinghouse grounds are in the middle of town, a short walk from State Street; we do not know their hours, so go in daylight.",
+  "faq": [
+    {
+      "q": "Where is the big ginkgo in Kennett Square?",
+      "a": "On the lawn behind the Kennett Friends Meetinghouse, 125 West Sickle Street."
+    },
+    {
+      "q": "How big is the Kennett Friends ginkgo?",
+      "a": "Its trunk is about 5.7 metres round, as a visitor measured it."
+    },
+    {
+      "q": "Can I visit The Ginkgo of Kennett Friends Meeting?",
+      "a": "It stands on the grounds behind a Quaker meetinghouse in town. We do not know the grounds' hours, so go in daylight."
+    }
+  ]
+}

@@ -99,6 +99,22 @@ def load_sent():
                 "sent": []}
 
 
+# NO NEW PRESS MAIL OVER CHRISTMAS (Hidde, 2026-12-17: "ja hou de persmails stil
+# tot 5 januari"): desks are closing the year, and a first mail to a journalist
+# goes out once. Holds every first press mail, approved or not; a reply in a
+# thread still goes. The date passes by itself; moving it is Hidde's.
+PRESS_QUIET_UNTIL = "2027-01-05"
+
+
+def press_is_quiet(batch, today):
+    """True when this is a press batch and the quiet weeks are not over."""
+    if today >= PRESS_QUIET_UNTIL:
+        return False
+    mails = batch.get("mails") or []
+    return (str(batch.get("batch") or "").startswith("press")
+            or any(m.get("group") == "press" and not m.get("in_reply_to") for m in mails))
+
+
 def main():
     if len(sys.argv) < 2:
         print(__doc__)
@@ -134,6 +150,11 @@ def main():
     already = {s["to"].lower() for s in sent_log["sent"]}
     dnc = {a.lower().strip() for a in sent_log.get("do_not_contact", [])}
 
+
+    if really and press_is_quiet(batch, today):
+        print(f"REFUSED: no new press mail before {PRESS_QUIET_UNTIL} "
+              f"(Hidde, 2026-12-17). The batch stays as it is.")
+        return 1
 
     if really and batch.get("status") != "approved_by_hidde":
         print(f"REFUSED: batch status is {batch.get('status')!r}, sending needs "

@@ -28,9 +28,9 @@
       "id": "dnv_001",
       "name": "Shakespeare Elm",
       "species": "Wych Elm (Ulmus glabra)",
-      "age_estimate": "over a century",
-      "age_min": 100,
-      "age_max": 110,
+      "age_estimate": "presented to the park on 23 April 1916, by the plaque at its foot",
+      "age_min": 110,
+      "age_max": 111,
       "age_basis": "source",
       "location": {
         "address": "City Park, near the corner of 17th Avenue and Colorado Boulevard, Denver, CO",
@@ -38,25 +38,50 @@
         "longitude": -104.941762,
         "neighbourhood": "City Park"
       },
-      "story": "A plaque on this elm says it grew from a cutting taken from the tree at Shakespeare's grave in Stratford-upon-Avon. That is the plaque's claim, and Denver has repeated it for a century without anyone proving it. A local walking guide calls it the tree supposedly grown from a switch off Shakespeare's grave, which is about the right amount of doubt.\n\nThe planting date is better attested, though not by much. Wikipedia's history of City Park gives 23 April 1916, three hundred years to the day after Shakespeare died, though that part of the article carries no source. If that date is right, the tree is a little over 110 years old. The species is often given as wych elm, but we have not seen that on a source we could check, so read it as an elm.\n\nIt has outlasted everyone who planted it for that anniversary, and kept its plaque.\n\nFinding it takes a little work. It stands in the southeast part of City Park, close to the corner of 17th Avenue and Colorado Boulevard, just south of the park's loop path, between the path and the two roads. Our pin is on the trunk as Denver's tree inventory records it. Look for the plaque.",
-      "how_to_recognise": "You can recognise it by the plaque on the trunk about Shakespeare's grave at Stratford. It stands near the southeast corner of City Park, between the loop path and the corner of 17th Avenue and Colorado Boulevard.",
+      "story": "A bronze plaque at the foot of this elm says the scion it was grown from was taken from the tree at Shakespeare's grave in Stratford-upon-Avon. That is the plaque's claim, and Denver has repeated it for a century without anyone proving it. A local walking guide calls it the tree supposedly grown from a switch off Shakespeare's grave, which is about the right amount of doubt.\n\nThe date is on the same plaque: presented to the park by John L. Russell, Supervisor of Parks, on 23 April 1916, three hundred years to the day after Shakespeare died. That makes the tree a little over 110 years old. The species is often given as wych elm, but we have not seen that on a source we could check, so read it as an elm.\n\nIt has outlasted everyone who planted it for that anniversary, and kept its plaque.\n\nFinding it takes a little work. It stands in the southeast part of City Park, close to the corner of 17th Avenue and Colorado Boulevard, just south of the park's loop path, between the path and the two roads. Our pin is on the trunk as Denver's tree inventory records it. Look for the plaque.",
+      "how_to_recognise": "You can recognise it by the bronze Shakespeare Elm plaque set in a stone at its foot. It stands near the southeast corner of City Park, between the loop path and the corner of 17th Avenue and Colorado Boulevard.",
       "verified_sources": [
         "https://en.wikipedia.org/wiki/City_Park,_Denver",
         "https://denverbyfoot.com/city-park-urban-hiking-denver/",
-        "Denver Forestry tree inventory (GIS point for this elm), sent by a Denver reader on 2026-12-08"
+        "Denver Forestry tree inventory (GIS point for this elm), sent by a Denver reader on 2026-12-08",
+        "Plaque at the tree by Denver's parks (John L. Russell, Supervisor of Parks, 1916), photographed by a reader 2026-12-17"
       ],
       "access": "Free; public city park, always open.",
       "transport": "Bus on Colorado Blvd or 17th Ave; roughly 10 min walk from the City Park Esplanade stops.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/dnv_001-shakespeare-elm.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_43296b4149990a775a24a4a6",
+        "sighting_id": "dd661e63-f5c5-457c-8fa1-52591f224d17",
+        "note": "Photographed by a reader and sent through the app (2026-12-17); a viewing pass approved it on 2026-12-18: The whole elm in daylight on the lawn in the southeast of City Park, a broad buttressed trunk opening into many upright limbs, bare in December; the second photograph is the bronze plaque at its foot reading SHAKESPEARE ELM, which settles that this is our tree. GPS 17 m from our inventory pin. Our page had no photograph. Species seen: bare elm crown of many upright limbs with fine twiggy ends, grey ridged bark, buttressed base; leafless, consistent with an elm (Ulmus). Fits the description: a big old elm on open parkland near the loop path with cars on the roads behind, and the Shakespeare Elm plaque set in a stone at its foot, as the recognition line says.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "pin_source": "reader mail reply, feedback 2326: the elm's point in Denver Forestry's GIS tree inventory, Colorado Central State Plane (NAD83, US feet) X 3156978.26 Y 1696480.49, converted to 39.744319,-104.941762",
-      "verify_notes": "2026-12-03: a Denver reader (our ambassador) wrote by mail that the elm stands closer to the corner of 17th Ave and Colorado Blvd, just south of the footpath loop, between the path and the two roads; pin moved from 39.7475,-104.9407 to that spot, still approximate. They also call it a wych elm. 2026-12-08: the same reader sent the elm's coordinates from the GIS tree inventory they keep with Denver Forestry; converted from Colorado Central State Plane (EPSG:2232) to 39.744319,-104.941762, about 35 m from the hand-placed pin and at the spot their earlier description gave. Pin confirmed on the city's inventory point."
+      "verify_notes": "2026-12-03: a Denver reader (our ambassador) wrote by mail that the elm stands closer to the corner of 17th Ave and Colorado Blvd, just south of the footpath loop, between the path and the two roads; pin moved from 39.7475,-104.9407 to that spot, still approximate. They also call it a wych elm. 2026-12-08: the same reader sent the elm's coordinates from the GIS tree inventory they keep with Denver Forestry; converted from Colorado Central State Plane (EPSG:2232) to 39.744319,-104.941762, about 35 m from the hand-placed pin and at the spot their earlier description gave. Pin confirmed on the city's inventory point. 2026-12-18: a reader's photograph (sighting dd661e63) shows the plaque set in a stone at its foot: 'SHAKESPEARE ELM / THE SCION FROM WHICH THIS TREE WAS GROWN WAS TAKEN FROM THE TREE AT SHAKESPEARE'S GRAVE AT STRATFORD-ON-AVON / PRESENTED TO THIS PARK BY JOHN L. RUSSELL, SUPERVISOR OF PARKS / APRIL 23, 1916'. The planting date, until now only Wikipedia's unsourced line, now rests on the plaque; story and age updated. The same reader's note on the tree calls it a wych elm planted in 1916; species still unconfirmed by a source we could check.",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/dnv_001-shakespeare-elm-dd661e63-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_43296b4149990a775a24a4a6",
+          "sighting_id": "dd661e63-f5c5-457c-8fa1-52591f224d17-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-18 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     },
     {
       "id": "dnv_002",

@@ -131,11 +131,15 @@ export function searchWidgetJs(lang = "en"): string {
   var drop = form.querySelector('.ats-drop');
   var ctx = form.getAttribute('data-ctx');
   var IDX = null, loading = false, rows = [], active = -1;
-  // The towns we hold no tree for (places.json, GeoNames), fetched the first
-  // time a query matches nothing of ours. lastEmpty remembers what the visitor
-  // met, so a search that ends there is logged as a request: until 2026-10-25
-  // only a clicked result was ever recorded, and a dead end left no trace.
-  var PL = null, plLoading = false, lastEmpty = null;
+  // Every other place there is: towns, counties, states, countries, postcodes
+  // and slips of the finger (Hidde, 2026-12-17: "gewoon alles zoekbaar maken").
+  // Asked of our own database (search_places, supabase/search-places.sql) only
+  // when nothing of ours begins with what was typed; HAD keeps the answers of
+  // this page. PINS is where our trees stand, for the nearest one. lastEmpty
+  // remembers what the visitor met, so a search that ends there is logged as a
+  // request: until 2026-10-25 only a clicked result was ever recorded, and a
+  // dead end left no trace.
+  var HAD = {}, askT = null, asked = null, PINS = null, pinsAsked = null, lastEmpty = null;
   function norm(s) {
     s = s.toLowerCase();
     try { s = s.normalize('NFD').replace(/[\\u0300-\\u036f]/g, ''); } catch (e) {}
@@ -290,12 +294,35 @@ export function searchWidgetJs(lang = "en"): string {
     return out;
   }
 
-  function loadPlaces() {
-    if (PL || plLoading) return;
-    plLoading = true;
-    fetch('/places.json').then(function(r) { return r.json(); })
-      .then(function(j) { PL = j; if (document.activeElement === input) show(); })
-      .catch(function() { plLoading = false; });
+  function loadPins() {
+    if (!pinsAsked) {
+      pinsAsked = fetch('/api/pins.json').then(function(r) { return r.ok ? r.json() : []; })
+        .then(function(j) { PINS = j; }, function() { PINS = []; });
+    }
+    return pinsAsked;
+  }
+  function askPlaces(q) {
+    if (asked === q) return;
+    asked = q;
+    clearTimeout(askT);
+    var raw = input.value.trim().slice(0, 80);
+    askT = setTimeout(function() {
+      // Whose 72500 comes first: the country in the browser's own language.
+      var near = (String(navigator.language || '').split('-')[1] || '').toUpperCase();
+      var a = fetch(SB + '/rest/v1/rpc/search_places', { method: 'POST',
+        headers: { 'apikey': KEY, 'Content-Type': 'application/json' },
+        body: JSON.stringify({ q: raw, n: 6, near: near || null }) })
+        .then(function(r) { return r.ok ? r.json() : []; }, function() { return []; });
+      Promise.all([a, loadPins()]).then(function(got) {
+        HAD[q] = Array.isArray(got[0]) ? got[0] : [];
+        if (document.activeElement === input && norm(input.value.trim()) === q) show();
+      });
+    }, 180);
+  }
+  function km(a, b, c, d) {
+    var R = Math.PI / 180, h = Math.pow(Math.sin((c - a) * R / 2), 2) +
+      Math.cos(a * R) * Math.cos(c * R) * Math.pow(Math.sin((d - b) * R / 2), 2);
+    return 12742 * Math.asin(Math.sqrt(h));
   }
   function hide() {
     if (lastEmpty) { at.track('search-' + lastEmpty.kind + '-' + ctx, lastEmpty.q.slice(0, 60)); lastEmpty = null; }
@@ -349,44 +376,93 @@ export function searchWidgetJs(lang = "en"): string {
       return head + '<a class="ats-row"' + pk + rec + ' href="' + href + '"><b>' + escT(name) + '</b><span>' + sec + '</span></a>';
     }).join('');
   }
-  // A town we hold no tree for: the grey card of an empty notes section (the
-  // same ask, the same look), the towns on the map, and the nearest tree
-  // (Hidde, 2026-10-25). Only while none of our places begins with the query; a typo that is no
-  // town either gets one plain line and no card.
-  function emptyAnswer(q, res) {
-    var hits = [];
-    for (var i = 0; i < PL.p.length && hits.length < 4; i++) {
-      var p = PL.p[i];
-      if (norm(p[0]).indexOf(q) === 0 || (p[1] && norm(p[1]).indexOf(q) === 0)) hits.push(p);
+  // The row of ours a place from the list stands for: our city of that name on
+  // that spot, our state page, our country. Ours always wins over "show on map".
+  function oursFor(p) {
+    var w = norm(p.name);
+    if (p.kind === 'k') {
+      var k = IDX.k.filter(function(x) { return x.country === p.name; })[0];
+      return k ? {kind: 'country', it: k} : null;
     }
-    if (!hits.length) return '';
-    var top = hits[0], html = '';
-    // A town with one of our trees inside 5 km is not empty, whatever its name.
-    if (top[6] < 0 || top[6] >= 5) {
-      lastEmpty = {kind: 'empty', q: q};
-      html += '<div class="ats-card td-notes-empty">' +
-        '<span class="td-notes-empty-ic" aria-hidden="true">${icon("tree", "regular")}</span>' +
-        '<p class="td-notes-empty-t">' + escT(fill(STR.title, {place: top[0]})) + '</p>' +
-        '<p class="td-notes-empty-s">' + escT(STR.ask) + '</p>' +
-        '<div class="td-notes-empty-act"><a class="addphoto-btn quiet td-note-ask ats-go" data-ev="empty-place-add" href="/contribute?kind=tree&city=' +
-        encodeURIComponent(top[0]) + '">${icon("plus", "bold")}<span>' + escT(STR.add) + '</span></a></div></div>';
+    if (p.kind === 'r' && p.country === 'United States') {
+      var s = (IDX.r || []).filter(function(x) { return x.state === p.name; })[0];
+      return s ? {kind: 'state', it: s} : null;
+    }
+    if (p.kind !== 't' && p.kind !== 'n') return null;
+    var c = IDX.c.filter(function(x) {
+      return x.p && x.country === p.country && km(x.p[0], x.p[1], p.lat, p.lng) < 60 &&
+        (norm(x.city) === w || (x.a || []).some(function(n) { return norm(n) === w; }));
+    })[0];
+    return c ? {kind: 'city', it: c} : null;
+  }
+  function placeRow(p) {
+    var land = p.kind === 'k' ? '' : (p.region && p.region !== p.name ? p.region + ', ' : '') + p.country;
+    // A town and a postcode area at a town's zoom; a county or a country as
+    // far out as it needs. Only a town is kept in recent searches.
+    return row(p.name, (land ? escT(land) + ' &middot; ' : '') + escT(STR.onMap),
+               STR.explore + '#@' + p.lat + ',' + p.lng + ',' + p.zoom + 'z,' + encodeURIComponent(p.name), null,
+               p.kind === 't' ? rk('place', (+p.lat).toFixed(4) + ',' + (+p.lng).toFixed(4)) : '');
+  }
+  // What the list answers: our own places first in it, then the rest on the
+  // map. A town we hold no tree for, asked for by name, gets the grey card of an
+  // empty notes section (the same ask, the same look) and the nearest tree
+  // (Hidde, 2026-10-25). A guess at a typing error gets rows and no card.
+  function placeAnswer(q, res) {
+    var ours = [], rest = [], seen = {};
+    (HAD[q] || []).forEach(function(p) {
+      var o = oursFor(p), id = o ? o.kind + (o.it.u || '') : p.kind === 't' ? p.name + p.lat : p.name + p.country;
+      if (seen[id]) return;
+      seen[id] = 1;
+      // "jamiaca" is Jamaica, though a guess further down is a place of ours.
+      if (o && p.how === 'close' && rest.length) return;
+      if (o) ours.push(o); else rest.push(p);
+    });
+    if (!ours.length && !rest.length) return '';
+    var how = HAD[q][0].how, top = HAD[q][0], html = '', near = null, close = Infinity;
+    // Cedar, Linden and Olive are towns as well: the tree was meant.
+    if (res.some(function(r) { return r.kind === 'species'; })) {
+      return listHtml(res, null) + (ours.length ? listHtml(ours, null) : '') +
+        (rest.length ? '<div class="ats-head">' + escT(STR.places) + '</div>' + rest.slice(0, 3).map(placeRow).join('') : '');
+    }
+    if (!ours.length && top.kind === 't' && how !== 'close' && how !== 'part') {
+      var pages = {};
+      IDX.t.forEach(function(t) { pages[t.i] = t; });
+      var best = Infinity;
+      (PINS || []).forEach(function(x) {
+        if (Math.abs(x[2] - top.lat) > Math.max(1, best / 100)) return;
+        var d = km(top.lat, top.lng, x[2], x[1]);
+        if (d < close) close = d;
+        if (d < best && pages[x[0]]) { best = d; near = pages[x[0]]; }
+      });
+      if (!near) (PINS || []).forEach(function(x) {
+        var d = km(top.lat, top.lng, x[2], x[1]);
+        if (d < best && pages[x[0]]) { best = d; near = pages[x[0]]; }
+      });
+      // A town with one of our trees inside 5 km is not empty, whatever its name.
+      if (close >= 5 && PINS && PINS.length) {
+        lastEmpty = {kind: 'empty', q: q};
+        html += '<div class="ats-card td-notes-empty">' +
+          '<span class="td-notes-empty-ic" aria-hidden="true">${icon("tree", "regular")}</span>' +
+          '<p class="td-notes-empty-t">' + escT(fill(STR.title, {place: top.name})) + '</p>' +
+          '<p class="td-notes-empty-s">' + escT(STR.ask) + '</p>' +
+          '<div class="td-notes-empty-act"><a class="addphoto-btn quiet td-note-ask ats-go" data-ev="empty-place-add" href="/contribute?kind=tree&city=' +
+          encodeURIComponent(top.name) + '">${icon("plus", "bold")}<span>' + escT(STR.add) + '</span></a></div></div>';
+      }
+      best = Math.round(best);
+    }
+    if (ours.length) html += listHtml(ours.slice(0, 6), null);
+    if (rest.length) {
+      html += (ours.length ? '' : '<div class="ats-head">' + escT(STR.places) + '</div>') +
+        rest.slice(0, Math.max(2, 5 - ours.length)).map(placeRow).join('');
+    }
+    if (near) {
+      html += '<div class="ats-head">' + escT(STR.nearest) + '</div>' +
+              row(near.n, escT(fill(STR.kmFrom, {km: best, place: top.name})) + ' &middot; ' + escT(near.c), '/' + near.u,
+                  null, rk('tree', near.i));
     }
     // Our places that only contain the letters (Oberndorf for "bern") go: the
-    // visitor meant the town. Species and trees follow the nearest tree.
-    var ourOther = res.filter(function(r) { return r.kind !== 'city' && r.kind !== 'country' && r.kind !== 'state'; });
-    html += '<div class="ats-head">' + escT(STR.places) + '</div>' + hits.map(function(p) {
-      return row(p[0], escT(PL.k[p[2]]) + ' &middot; ' + escT(STR.onMap),
-                 STR.explore + '#@' + p[3] + ',' + p[4] + ',' + encodeURIComponent(p[0]), null,
-                 rk('place', (+p[3]).toFixed(4) + ',' + (+p[4]).toFixed(4)));
-    }).join('');
-    if (top[5] >= 0) {
-      var t = PL.t[top[5]];
-      var known = IDX.t.filter(function(x) { return x.u === t[2]; })[0];
-      html += '<div class="ats-head">' + escT(STR.nearest) + '</div>' +
-              row(t[0], escT(fill(STR.kmFrom, {km: top[6], place: top[0]})) + ' &middot; ' + escT(t[1]), '/' + t[2],
-                  null, known ? rk('tree', known.i) : '');
-    }
-    return html + listHtml(ourOther, null);
+    // visitor meant the town. Trees follow the nearest tree.
+    return html + listHtml(res.filter(function(r) { return r.kind === 'tree'; }), null);
   }
 
   // The zero-query state: what the dropdown shows the moment the field is
@@ -479,6 +555,8 @@ export function searchWidgetJs(lang = "en"): string {
     peopleAsk(q);
     if (!IDX) return;
     var res = results(q);
+    // "the new forest" is our New Forest; The Hague answered above already.
+    if (!res.length && /^the .{3}/.test(q)) res = results(q.slice(4));
     active = -1;
     lastEmpty = null;
     // The empty-place answer comes up when none of OUR places begins with what
@@ -502,17 +580,19 @@ export function searchWidgetJs(lang = "en"): string {
       // with "bern", and nobody typing Bern means Brno.
       return norm(r.it.city).indexOf(q) === 0 || (r.it.a && r.it.a.some(function(n) { return norm(n) === q; }));
     });
-    var html = '';
+    var html = '', waits = false;
     if (!strong && q.length >= 3) {
-      loadPlaces();
-      if (PL) html = emptyAnswer(q, res);
-    }
+      if (HAD[q]) html = placeAnswer(q, res);
+      else { askPlaces(q); waits = true; }
+    } else { asked = null; clearTimeout(askT); }
     if (!html) {
       if (!res.length) {
         // Somebody's name and nothing of ours: the people alone, no "no match".
         if (PP.rows.length) html = '';
         // Two letters match half the world's towns; wait for a third.
-        else if (q.length < 3 || !PL) { drop.hidden = true; rows = []; return; }
+        else if (q.length < 3) { drop.hidden = true; rows = []; return; }
+        // The answer is on its way: what stands there stays, and Enter waits.
+        else if (waits) { rows = []; return; }
         else {
           lastEmpty = {kind: 'none', q: q};
           html = '<div class="ats-empty">' + escT(fill(STR.none, {q: input.value.trim()})) + '</div>';

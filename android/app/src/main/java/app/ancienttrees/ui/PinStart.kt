@@ -15,6 +15,23 @@ object PinStart {
     const val STREET_METRES = 400.0
     const val COUNTRY_METRES = 1_500_000.0
 
+    /**
+     * A PHOTO FROM THE LIBRARY THAT DOES NOT SAY WHERE (feedback 2423, 2026-12-12; Hidde,
+     * 2026-12-17: "Ja, bouw het"): you are rarely standing at that tree. A reader on a Pixel
+     * got the street she was in and her tree stood 50 km off. The region around you fits both.
+     */
+    const val REGION_METRES = 100_000.0
+
+    /** Wider than this across, a pin says which village and not which tree: zoom in first. */
+    const val WIDEST_PIN_METRES = 3_000.0
+    fun tooWide(metres: Double): Boolean = metres > WIDEST_PIN_METRES
+
+    /** How wide the screen's map is, west to east, in metres. */
+    fun across(b: app.ancienttrees.feed.ViewBox): Double {
+        val deg = (b.east - b.west).let { if (it < 0) it + 360 else it }
+        return deg * 111_320.0 * Math.cos(Math.toRadians((b.south + b.north) / 2))
+    }
+
     /** True when lat/lng is the no-fix default, not a place anybody chose. */
     fun isGuess(lat: Double, lng: Double): Boolean = Geo.km(lat, lng, GUESS_LAT, GUESS_LNG) < 0.05
 
@@ -43,8 +60,8 @@ object PinStart {
      * in [codes] we map trees in (the profile's flag, then the phone's region), else on
      * Western Europe as before.
      */
-    fun opening(lat: Double, lng: Double, known: Boolean, codes: List<String?>, trees: List<Triple<Double, Double, String>>): Opening {
-        if (known || !isGuess(lat, lng)) return Opening(lat, lng, STREET_METRES)
+    fun opening(lat: Double, lng: Double, known: Boolean, codes: List<String?>, trees: List<Triple<Double, Double, String>>, elsewhere: Boolean = false): Opening {
+        if (known || !isGuess(lat, lng)) return Opening(lat, lng, if (elsewhere) REGION_METRES else STREET_METRES)
         for (code in codes) {
             val name = countryName(code) ?: continue
             val here = trees.filter { it.third == name }.map { it.first to it.second }
@@ -70,8 +87,8 @@ object PinStart {
 
     /** Cached per catalogue and countries: the catalogue holds thousands of trees. */
     private var cache: Pair<String, Opening>? = null
-    fun opening(lat: Double, lng: Double, known: Boolean, codes: List<String?>, catalogue: app.ancienttrees.feed.Catalogue): Opening {
-        if (known || !isGuess(lat, lng)) return Opening(lat, lng, STREET_METRES)
+    fun opening(lat: Double, lng: Double, known: Boolean, codes: List<String?>, catalogue: app.ancienttrees.feed.Catalogue, elsewhere: Boolean = false): Opening {
+        if (known || !isGuess(lat, lng)) return Opening(lat, lng, if (elsewhere) REGION_METRES else STREET_METRES)
         val key = "${catalogue.version}|${codes.joinToString(",")}"
         cache?.takeIf { it.first == key }?.let { return it.second }
         val o = opening(lat, lng, false, codes, catalogue.trees.map { Triple(it.lat, it.lng, it.country) })

@@ -22,6 +22,7 @@
     <string name="signin_open_mail">Abrir o Mail</string>
     <string name="signin_again">Enviar outro código</string>
     <string name="signin_check_sent_to">Enviámos um código de início de sessão para %1$s.</string>
+    <string name="signin_check_sent_again">Enviámos um novo código para %1$s. Usa o do email mais recente.</string>
     <string name="signin_check_spam">Não o encontras? Vê na pasta de spam.</string>
     <string name="signin_suggest">Querias dizer %1$s?</string>
     <string name="signin_change">Usar outro endereço</string>
@@ -57,7 +58,7 @@
     <string name="settings_sources">Fontes</string>
     <string name="settings_version">Versão %1$s (%2$s)</string>
     <string name="sources_map">O mapa</string>
-    <string name="sources_map_body">Mapa © OpenFreeMap, OpenMapTiles, colaboradores do OpenStreetMap. Percursos a pé pelo Valhalla via FOSSGIS, com dados do OpenStreetMap.</string>
+    <string name="sources_map_body">Mapa © OpenFreeMap, OpenMapTiles, colaboradores do OpenStreetMap. Percursos a pé pelo Valhalla via FOSSGIS, com dados do OpenStreetMap. Lugares da pesquisa de GeoNames, CC BY 4.0.</string>
     <string name="sources_osm">Direitos de autor do OpenStreetMap</string>
     <string name="sources_photos">Fotografias</string>
     <string name="sources_photos_body">Cada fotografia tem o seu próprio crédito e licença aberta, indicados na página da árvore.</string>

@@ -3,9 +3,9 @@
   "country": "Netherlands",
   "status": "needs_curation",
   "oldest_tree_id": "brn_005",
-  "intro": "Baarn is a villa village that royalty, bankers and a university all planted for their own reasons, and the trees outlasted every one of those reasons. The Cantonspark spent seven decades as a university botanical garden, so a dawn redwood, a giant sequoia and a tulip tree share a free village park. The Pekingtuin holds a red oak the village ringed in honour, Paleis Soestdijk a catalpa a 1973 storm knocked flat and a queen left lying, and the town hall lawn a plane older than the building. Seven of the eight are free.",
+  "intro": "Baarn is a villa village that royalty, bankers and a university all planted for their own reasons, and the trees outlasted every one of those reasons. The Cantonspark spent seven decades as a university botanical garden, so a dawn redwood, a giant sequoia, a tulip tree and two sweet gums share a free village park. The Pekingtuin holds a red oak the village ringed in honour, Paleis Soestdijk a catalpa a 1973 storm knocked flat and a queen left lying, and the town hall lawn a plane older than the building. Eleven of the twelve are free.",
   "meta_description": "Baarn's remarkable trees: a red oak the village ringed in honour, a university's old botanical garden, and a catalpa a storm felled and a queen kept lying.",
-  "question_meta": "Baarn's best-documented old tree is the American oak of the Pekingtuin, around 1850. Its story, and seven more remarkable trees a walk apart.",
+  "question_meta": "Baarn's best-documented old tree is the American oak of the Pekingtuin, around 1850. Its story, and eleven more remarkable trees a walk apart.",
   "question_answer": "The best-documented old tree in Baarn is the American oak of the Pekingtuin, planted around 1850, with a trunk of 5.9 metres around. The copper beech by the south pond at Kasteel Groeneveld may be older still, at an estimated 150 to 200 years, but its age is inferred from girth rather than recorded.",
   "question_context": "Baarn's trees are the residue of three different ambitions. The Pekingtuin was the garden of a vanished villa named Peking, and its red oak predates the park that formed around it; in October 2021 the municipality placed a protective ring around the trunk and invited villagers to submit inscriptions for it, which is the kind of honour most towns reserve for statues. The Cantonspark explains itself differently: from 1920 to 1987 it was Utrecht University's botanical garden, and when the university left, the exotics stayed, so a village of thirty thousand keeps a dawn redwood and a giant sequoia the way other towns keep a war memorial. Kasteel Groeneveld's tulip tree grove and copper beech belong to the estate-building era, when a good lane of trees was how you showed the neighbours you intended to stay. The ages here are honest rather than uniform: the oak's is well documented, the beech's is an estimate from girth, and each page says which is which.",
   "faq": [
@@ -19,7 +19,7 @@
     },
     {
       "q": "Are Baarn's remarkable trees free to visit?",
-      "a": "Seven of the eight are free. The Pekingtuin, the Cantonspark and the lawn in front of the town hall are public ground in the village itself, and Kasteel Groeneveld is a Staatsbosbeheer estate with open grounds. The one exception is the fallen catalpa in the grounds of Paleis Soestdijk, where the palace garden charges a small entry fee and opens Friday to Sunday."
+      "a": "Eleven of the twelve are free. The Pekingtuin, the Cantonspark and the lawn in front of the town hall are public ground in the village itself, and Kasteel Groeneveld is a Staatsbosbeheer estate with open grounds. The one exception is the fallen catalpa in the grounds of Paleis Soestdijk, where the palace garden charges a small entry fee and opens Friday to Sunday."
     },
     {
       "q": "What happened to the Kronkelbeuk in the Pekingtuin?",
@@ -274,7 +274,8 @@
         "attribution": "Ancient Trees",
         "status": "approved",
         "width": 1050,
-        "height": 1400
+        "height": 1400,
+        "source": "mine"
       },
       "curation_status": "ai_generated",
       "location_precision": "confirmed",
@@ -441,6 +442,211 @@
           "season_seen": "green"
         }
       ]
+    },
+    {
+      "id": "brn_009",
+      "name": "The Beech by the Wintertuin",
+      "species": "European Beech (Fagus sylvatica)",
+      "age_estimate": "roughly 106 to 116 years",
+      "age_min": 106,
+      "age_max": 116,
+      "age_basis": "source",
+      "location": {
+        "address": "Cantonspark, Abel Tasmanlaan, Baarn",
+        "latitude": 52.2087278573092,
+        "longitude": 5.29863564694245,
+        "neighbourhood": "Cantonspark"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "own GPS fix at the tree, 2026-10-30",
+      "verified_sources": [
+        "On-site visit 2026-10-30: the tree photographed whole across the lawn, and its trunk with the Wintertuin behind",
+        "netherlands-lrmb.json, no. 1696954 (the national register of monumental trees: the green beech beside the Wintertuin, planted 1910 to 1920, sound and without defects)",
+        "https://cantonspark.nl/index.php/het-park (the park's history and opening hours)"
+      ],
+      "verify_notes": "Matched to LRMB 1696954 by the Wintertuin in the photograph; the register's point is 52 m from the fix. The 430 cm in that entry is another beech, by the Heemskerklaan gate, so no girth is given. Published on Hidde's word, 2026-12-17.",
+      "access": "Free, public park, open 8:00 to 19:00 in winter and to 21:00 in summer; no dogs or bicycles",
+      "curation_status": "flagged",
+      "story": "August Janssen had so much garden that part of it lay across the road. This park was the overtuin, the garden opposite the house, of his villa Schoonoord, and he had it laid out in 1914.\n\nThe beech was planted in those first years, between 1910 and 1920, beside his Wintertuin, a glasshouse for tropical plants. The Dutch register of monumental trees calls the two together an exceptionally fine sight and the tree itself sound, without a fault.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/brn_009-wintertuin-beech.jpg",
+        "license": "Own photograph",
+        "attribution": "Ancient Trees",
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 10,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "turning",
+        "source": "mine",
+        "sighting_id": "f6164700-7588-470f-947b-6504bd25a3bb"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/brn_009-wintertuin-beech-second.jpg",
+          "license": "Own photograph",
+          "attribution": "Ancient Trees",
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 10,
+          "taken_month_basis": "the photograph's own date",
+          "season_seen": "turning",
+          "source": "mine"
+        }
+      ],
+      "how_to_recognise": "A wide beech alone on the lawn, its smooth trunk splitting into many stems, with the Wintertuin behind it.",
+      "official_register": {
+        "name": "Landelijk Register Monumentale Bomen (Bomenstichting), no. 1696954",
+        "url": null
+      },
+      "best_time": {
+        "months": [
+          10,
+          11
+        ],
+        "label": "late October into November, when the leaves turn copper and russet",
+        "kind": "colour"
+      }
+    },
+    {
+      "id": "brn_010",
+      "name": "The Sweet Gum by the Colonnade",
+      "species": "Sweet Gum (Liquidambar styraciflua)",
+      "location": {
+        "address": "Cantonspark, Abel Tasmanlaan, Baarn",
+        "latitude": 52.2081133899877,
+        "longitude": 5.29898401047824,
+        "neighbourhood": "Cantonspark"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "own GPS fix at the tree, 2026-10-30",
+      "verified_sources": [
+        "On-site visit 2026-10-30: the tree photographed in autumn colour beside the Colonnade",
+        "https://cantonspark.nl/index.php/het-park (the park's history and opening hours)",
+        "https://www.vvv.nl/nl/activiteitenkaart/detail/cantonspark--045ece32-7800-42a2-ad8c-db9c88bf341a (Janssen's garden, with the Colonnade, the Wintertuin and a tennis court)",
+        "https://en.wikipedia.org/wiki/Liquidambar_styraciflua (the name and the resin)"
+      ],
+      "verify_notes": "Species from the photograph (star-shaped leaves). No register entry for this tree. Published on Hidde's word, 2026-12-17.",
+      "access": "Free, public park, open 8:00 to 19:00 in winter and to 21:00 in summer; no dogs or bicycles",
+      "curation_status": "flagged",
+      "story": "In late October this sweet gum is red, orange and yellow at the same time. It stands next to the Colonnade, the row of columns August Janssen had built in his private garden more than a century ago.\n\nThe tree comes from North America and owes its name to the sweet-smelling resin under its bark. Its leaves look like a maple's, but they grow one by one along the twig, never in pairs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/brn_010-colonnade-sweet-gum.jpg",
+        "license": "Own photograph",
+        "attribution": "Ancient Trees",
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 10,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "turning",
+        "source": "mine",
+        "sighting_id": "7c4530f7-0ee8-4011-a82c-78118e7d9845"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/brn_010-colonnade-sweet-gum-second.jpg",
+          "license": "Own photograph",
+          "attribution": "Ancient Trees",
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 10,
+          "taken_month_basis": "the photograph's own date",
+          "season_seen": "turning",
+          "source": "mine"
+        }
+      ],
+      "best_time": {
+        "months": [
+          10,
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "late October into November, when the leaves turn red, orange and yellow"
+      },
+      "how_to_recognise": "The tree beside the columns and stone balustrade, with star-shaped leaves and a tall ridged trunk."
+    },
+    {
+      "id": "brn_011",
+      "name": "The Sweet Gum on the Cantonspark Lawn",
+      "species": "Sweet Gum (Liquidambar styraciflua)",
+      "location": {
+        "address": "Cantonspark, Abel Tasmanlaan, Baarn",
+        "latitude": 52.2088283300886,
+        "longitude": 5.29835706577198,
+        "neighbourhood": "Cantonspark"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "own GPS fix at the tree, 2026-10-30",
+      "verified_sources": [
+        "On-site visit 2026-10-30: the tree photographed whole on the lawn in autumn colour",
+        "https://cantonspark.nl/index.php/het-park (the park's history and opening hours)",
+        "https://www.vvv.nl/nl/activiteitenkaart/detail/cantonspark--045ece32-7800-42a2-ad8c-db9c88bf341a (Utrecht University's botanical garden from 1920 to 1987)"
+      ],
+      "verify_notes": "Species from the photograph (star-shaped leaves). No register entry for this tree. Published on Hidde's word, 2026-12-17.",
+      "access": "Free, public park, open 8:00 to 19:00 in winter and to 21:00 in summer; no dogs or bicycles",
+      "curation_status": "flagged",
+      "story": "From 1920 to 1987 this park was the botanical garden of Utrecht University, and when the university left, its trees stayed.\n\nThis sweet gum, a North American tree, stands on the open lawn and turns dark red in late October. A second one stands about 90 metres away, by the Colonnade.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/brn_011-cantonspark-lawn-sweet-gum.jpg",
+        "license": "Own photograph",
+        "attribution": "Ancient Trees",
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 10,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "turning",
+        "source": "mine",
+        "sighting_id": "b6455a29-c8b6-47ba-b3e2-8fa5a1626090"
+      },
+      "best_time": {
+        "months": [
+          10,
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "late October into November, when the leaves turn red, orange and yellow"
+      },
+      "how_to_recognise": "A tall, narrow sweet gum on the open lawn, dark red in late October, with a hedge of shrubs behind it."
+    },
+    {
+      "id": "brn_012",
+      "name": "The Willow on the Eem",
+      "species": "Willow (Salix sp.)",
+      "location": {
+        "address": "Netelenburchpad, on the bank of the Eem, Baarn",
+        "latitude": 52.2128194491538,
+        "longitude": 5.30935032002472,
+        "neighbourhood": "Bank of the Eem"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "own GPS fix at the tree, 2026-10-18",
+      "verified_sources": [
+        "On-site visit 2026-10-18: the tree photographed whole from the path along the river",
+        "https://nl.wikipedia.org/wiki/Eem (the river, 18 kilometres from Amersfoort to the Eemmeer, once part of the Zuiderzee)",
+        "https://www.openstreetmap.org/#map=18/52.21282/5.30935 (the Eem, the Netelenburchpad and the Grebbeliniepad)"
+      ],
+      "verify_notes": "A willow from the photograph (long narrow leaves, silvery beneath); white willow likely, not settled. Published on Hidde's word, 2026-12-17.",
+      "access": "Free; on the public walking path along the Eem",
+      "curation_status": "flagged",
+      "story": "The river beside this willow is only 18 kilometres long. The Eem begins in Amersfoort, where the streams of the Gelderse Vallei meet, and ends in the Eemmeer, which used to be part of the Zuiderzee.\n\nThe Grebbeliniepad, a long-distance walk along an old Dutch defence line, passes right under the tree on its way into Baarn.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/brn_012-eem-willow.jpg",
+        "license": "Own photograph",
+        "attribution": "Ancient Trees",
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 10,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "green",
+        "source": "mine",
+        "sighting_id": "f9336891-77a8-4a77-b859-a5940a4c5657"
+      },
+      "how_to_recognise": "A big pointed willow alone between the path and the water, with two trunks from one base."
     }
   ]
 }

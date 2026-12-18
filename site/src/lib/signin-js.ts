@@ -180,23 +180,24 @@ export const SIGNIN_JS = `
   }
 
   // THE MAIL BOX (Hidde, 2026-12-08, "Ja, bouw het"; supabase/mail-consent.sql).
-  // Shown once the email field holds something, so nobody takes it for part of
-  // Google or Apple. A tick travels two ways, because it is made before there is
-  // an account: in the sign-in request's data, which Supabase keeps on a NEW
+  // Under every way in since 2026-12-17: Google and Apple ask it too, as they
+  // leave. A tick travels two ways, because it is made before there is
+  // an account: in the email request's data, which Supabase keeps on a NEW
   // account and the database trigger records; and in the pending intent this
-  // page already keeps for the half hour a link is valid, so an EXISTING
-  // account records it on landing (landed() below). Nothing new on the device.
-  ['signin', 'acct'].forEach(function(p) {
-    var f = document.getElementById(p + '-email');
-    var row = document.getElementById(p + '-mailrow');
-    if (!f || !row) return;
-    function paint() { row.hidden = !f.value.trim(); }
-    f.addEventListener('input', paint);
-    paint();
-  });
+  // page already keeps for the half hour a link is valid, so Google, Apple and
+  // an EXISTING account record it on landing (landed() below). Nothing new on
+  // the device.
   window.atMailBox = function(p) {
     var box = document.getElementById(p + '-mail');
-    if (!box || !box.checked) return null;
+    if (!box) return null;
+    if (!box.checked) {
+      // A tick from an earlier try, taken off again, is not a yes.
+      try {
+        var was = JSON.parse(localStorage.getItem('ancienttrees_pending') || 'null');
+        if (was && was.mail) { delete was.mail; localStorage.setItem('ancienttrees_pending', JSON.stringify(was)); }
+      } catch (e) {}
+      return null;
+    }
     var words = box.parentNode.textContent.trim();
     try {
       var want = JSON.parse(localStorage.getItem('ancienttrees_pending') || 'null') || {};
@@ -347,7 +348,7 @@ export const SIGNIN_JS = `
   };
   document.addEventListener('click', function(e) {
     var g = e.target.closest('#signin-google, #acct-google');
-    if (g) { e.preventDefault(); window.atOAuth('google'); }
+    if (g) { e.preventDefault(); window.atMailBox(g.id.split('-')[0]); window.atOAuth('google'); }
     // Apple, 2026-09-12, through the identical redirect. The app signs in with
     // Apple natively and a browser has no native credential to present, so the
     // web takes the ordinary OAuth route and the only difference from Google is
@@ -355,7 +356,7 @@ export const SIGNIN_JS = `
     // this listener fires only after More options. The buttons render only where
     // APPLE_SIGNIN is on, so it is dormant rather than wrong while that is off.
     var a = e.target.closest('#signin-apple, #acct-apple');
-    if (a) { e.preventDefault(); if (${APPLE_JS}) atAppleJS(); else window.atOAuth('apple'); }
+    if (a) { e.preventDefault(); window.atMailBox(a.id.split('-')[0]); if (${APPLE_JS}) atAppleJS(); else window.atOAuth('apple'); }
   });
 
   // APPLE'S OWN SCRIPT, FOR THE NAME (2026-11-02, site-config.ts APPLE_JS).
@@ -521,13 +522,13 @@ export const SIGNIN_JS = `
     });
 
     // THE CODE FROM THE MAIL (SignInCode.astro, 2026-12-15). The last digit
-    // sends, a wrong code keeps the step and the digits, as in the apps. The
+    // sends; a wrong code keeps the step and empties the field, as in the apps. The
     // session then arrives the way Apple's and a link's do, in the fragment of
     // a reload, so the head catch and the tap they came for run unchanged.
     var cf = el('code-form');
     if (!cf) return;
     var field = el('code'), no = el('code-no'), asking = false;
-    var digits = parseInt(cf.getAttribute('data-digits'), 10) || 8;
+    var digits = parseInt(cf.getAttribute('data-digits'), 10) || 8, last = '';
     function say(text) { no.textContent = text || ''; no.hidden = !text; }
     function tryCode() {
       if (asking) return;
@@ -552,6 +553,9 @@ export const SIGNIN_JS = `
       }).catch(function() {
         asking = false;
         cf.removeAttribute('aria-busy');
+        // Left standing, every digit typed after it sent the same code again (2026-12-17).
+        field.value = last = '';
+        field.focus();
         say(cf.getAttribute('data-wrong'));
         try { at.track('signin-code', 'wrong'); } catch (e) {}
       });
@@ -560,6 +564,8 @@ export const SIGNIN_JS = `
       // Digits only: a code pasted as "1234 5678" signs in.
       var d = field.value.replace(/[^0-9]/g, '').slice(0, digits);
       if (d !== field.value) field.value = d;
+      if (d === last) return; // a digit too many changes nothing
+      last = d;
       say('');
       if (d.length === digits) tryCode();
     });
@@ -570,6 +576,7 @@ export const SIGNIN_JS = `
     var f = document.getElementById(p + '-code');
     if (!f) return;
     f.value = '';
+    f.dispatchEvent(new Event('input'));
     document.getElementById(p + '-code-no').hidden = true;
     f.focus();
   };

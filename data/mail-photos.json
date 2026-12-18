@@ -30,6 +30,11 @@
    "outcome": "live",
    "tree": "edinburgh/edi_003"
   },
+  "0da41042b83b25a8": {
+   "date": "2026-12-18",
+   "outcome": "declined",
+   "why": "Woodland Trust mail signature (logo and social icons), no tree photo"
+  },
   "1166247ce2c66b43": {
    "date": "2026-12-11",
    "outcome": "live",
@@ -49,6 +54,16 @@
    "date": "2026-12-11",
    "outcome": "declined",
    "why": "not a photo: 1999 tour brochure, used as a source in new-orleans.json"
+  },
+  "1d695521f516d8a1": {
+   "date": "2026-12-17",
+   "outcome": "declined",
+   "why": "cover of the sender's own book in their mail signature, not a tree"
+  },
+  "2116e5ca201873b3": {
+   "date": "2026-12-18",
+   "outcome": "declined",
+   "why": "Woodland Trust mail signature (logo and social icons), no tree photo"
   },
   "2499d0106ec67016": {
    "date": "2026-12-11",
@@ -80,10 +95,20 @@
    "outcome": "declined",
    "why": "logo or icon in an e-mail signature, not a photograph"
   },
+  "35267dc7f3aa5fed": {
+   "date": "2026-12-15",
+   "outcome": "declined",
+   "why": "shared in conversation, not offered for the site; a park by a school with no place given"
+  },
   "37013c701d9997cc": {
    "date": "2026-12-11",
    "outcome": "declined",
    "why": "the certificate on the tree: text read and used as a source on warlingham/wrl_001; not a photo of the tree"
+  },
+  "371fe7e4432f55f9": {
+   "date": "2026-12-15",
+   "outcome": "declined",
+   "why": "a photo of the printed list of remarkable trees, not of a tree; the list itself is worked through"
   },
   "38d056696ccb68a4": {
    "date": "2026-12-11",
@@ -104,6 +129,11 @@
    "date": "2026-12-11",
    "outcome": "declined",
    "why": "screenshot of a government page: used as a source on shanghai/sha_002; not our photo to publish"
+  },
+  "3f9e50468ba27737": {
+   "date": "2026-12-18",
+   "outcome": "declined",
+   "why": "Woodland Trust mail signature (logo and social icons), no tree photo"
   },
   "45810f384553f728": {
    "date": "2026-12-11",
@@ -139,6 +169,11 @@
    "date": "2026-12-11",
    "outcome": "live",
    "tree": "las-vegas/lvg_005"
+  },
+  "555627a697baa3c9": {
+   "date": "2026-12-18",
+   "outcome": "declined",
+   "why": "Woodland Trust mail signature (logo and social icons), no tree photo"
   },
   "581a9eb82b9e4a86": {
    "date": "2026-12-11",
@@ -235,10 +270,20 @@
    "outcome": "waiting",
    "why": "Drive link answers with a sign-in page; ask him to attach it or open the link to anyone (next reply)"
   },
+  "89d6b91223f1bd6c": {
+   "date": "2026-12-18",
+   "outcome": "declined",
+   "why": "Woodland Trust mail signature (logo and social icons), no tree photo"
+  },
   "8cc4a9f6b11af5c2": {
    "date": "2026-12-11",
    "outcome": "live",
    "tree": "new-orleans/nol_011"
+  },
+  "8cceb43e015023d7": {
+   "date": "2026-12-17",
+   "outcome": "declined",
+   "why": "cover of the magazine that carries the item about Ancient Trees, not a tree photo"
   },
   "8d158ecbba4a8163": {
    "date": "2026-12-11",
@@ -254,6 +299,11 @@
    "date": "2026-12-11",
    "outcome": "waiting",
    "why": "Drive link answers with a sign-in page; ask him to attach it or open the link to anyone (next reply)"
+  },
+  "93752ad50645e007": {
+   "date": "2026-12-18",
+   "outcome": "declined",
+   "why": "Woodland Trust mail signature (logo and social icons), no tree photo"
   },
   "942618c272e7f190": {
    "date": "2026-12-11",
@@ -305,6 +355,11 @@
    "outcome": "live",
    "tree": "edinburgh/edi_003"
   },
+  "a8446b409dcd9c83": {
+   "date": "2026-12-17",
+   "outcome": "declined",
+   "why": "scan of the magazine page that carries the item about Ancient Trees, not a tree photo"
+  },
   "b844d8a342583da2": {
    "date": "2026-12-11",
    "outcome": "live",
@@ -335,6 +390,11 @@
    "outcome": "declined",
    "why": "near-identical twin of 18B001EE, which is in edi_003's gallery"
   },
+  "c8dc2437fdeceb34": {
+   "date": "2026-12-17",
+   "outcome": "declined",
+   "why": "newspaper page with the published article about Ancient Trees; the photo in it is the newspaper's and was not offered"
+  },
   "ca7bf4aef169befe": {
    "date": "2026-12-11",
    "outcome": "waiting",
@@ -354,6 +414,11 @@
    "date": "2026-12-11",
    "outcome": "live",
    "tree": "leamington-spa/lsp_006"
+  },
+  "da191dc8077cc087": {
+   "date": "2026-12-18",
+   "outcome": "declined",
+   "why": "Woodland Trust mail signature (logo and social icons), no tree photo"
   },
   "db169df91e5ecc9e": {
    "date": "2026-12-11",
@@ -459,16 +524,6 @@
    "date": "2026-12-11",
    "outcome": "declined",
    "why": "our own WeTransfer to Inspiring News, quoted in their reply"
-  },
-  "35267dc7f3aa5fed": {
-   "date": "2026-12-15",
-   "outcome": "declined",
-   "why": "shared in conversation, not offered for the site; a park by a school with no place given"
-  },
-  "371fe7e4432f55f9": {
-   "date": "2026-12-15",
-   "outcome": "declined",
-   "why": "a photo of the printed list of remarkable trees, not of a tree; the list itself is worked through"
   }
  }
 }

@@ -4004,7 +4004,15 @@
           "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-16 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
           "season_seen": "bare"
         }
-      ]
+      ],
+      "best_time": {
+        "months": [
+          10,
+          11
+        ],
+        "label": "late October into November, when the soft needles turn copper red before the whole tree drops them",
+        "kind": "colour"
+      }
     },
     {
       "id": "nyc_148",

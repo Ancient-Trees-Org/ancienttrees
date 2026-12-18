@@ -987,6 +987,20 @@ def main():
     except Exception as e:
         unknown.append("tree titles (%s)" % str(e)[:40])
 
+    # The weekly tree mail went on Friday (Hidde, 2026-12-17); rings only once
+    # his switch START is set.
+    try:
+        import weekly_mail
+        gone = weekly_mail.missed()
+        if gone:
+            print(f"  {'Weekly tree mail':20s} {'LATE':10s} nothing went on {gone}")
+            problems.append("the weekly tree mail of %s never went (gh run list --workflow=weekly-mail.yml -L 5); "
+                            "fix why, the next one goes on Friday" % gone)
+        else:
+            print(f"  {'Weekly tree mail':20s} {'ok':10s}" + ("" if weekly_mail.START else " off, waits for Hidde"))
+    except Exception as e:
+        unknown.append("weekly tree mail (%s)" % str(e)[:40])
+
     # Every photograph or photo link a person mailed us has an outcome per
     # file (Hidde, 2026-12-11: "je foto's vergeet"). Only where the mail
     # folder exists, the Mac; CI never holds mail.

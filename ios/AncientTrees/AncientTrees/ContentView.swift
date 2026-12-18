@@ -259,9 +259,24 @@ struct ContentView: View {
         // app and goes nowhere, which the association file's exclusions make
         // rare, and qa.py's route check keeps rare.
         switch WebLink.parse(comps, lookup: WebLink.Lookup(catalogue: store.catalogue)) {
-        case .route(let route): TreeSource.mark("link"); navigator.push = route
+        case .route(let route):
+            TreeSource.mark("link"); navigator.push = route
+            if case .tree = route, let photo = WebLink.like(comps) { heartFromMail(photo) }
         case .map: tab = 0
         case .none: break
+        }
+    }
+
+    /// The weekly mail's heart: given, never taken back. A cold start may still
+    /// be restoring the session, so that is waited for (freshToken) before
+    /// anybody is called signed out; signed out it asks, then gives.
+    private func heartFromMail(_ photo: String) {
+        Task { @MainActor in
+            if await account.freshToken() != nil {
+                PhotoLikes.giveAfterSignIn(photo, account: account)
+            } else if !account.isSignedIn {
+                nudge.require(.general) { PhotoLikes.giveAfterSignIn(photo, account: account) }
+            }
         }
     }
 
