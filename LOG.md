@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 night run, third attempt: nothing to write
+
+No product change. No claims stood. READY is still only the Horn-Lehe camellia (reader tip #2670, no photograph in the database, the reader judge's). enrich: nothing to do. Own research paused, so no verify pass. Red in health: the iOS schedule run (another session has iOS runs in flight on main and its branch, left alone) and 2 open app bugs: Perth tree count (waits on the reader) and photo zoom discoverability (UX row, Hidde's word).
+
 ## 2026-12-18 night run, restart after early stop: nothing to write
 
 No product change. No claims stood. `leads.py --ready` still lists only the Horn-Lehe camellia (reader tip #2670), whose photograph is not in the database, so it stays with the reader judge. `prepare.py --status`: own research paused, no enrichment to do. health.py is red on the iOS schedule and 2 open app bugs (dead-tap on Android, zoom discoverability): both need a simulator or device, which this runner lacks. Open housekeeping: the stale and id-colliding files in data/research/.
