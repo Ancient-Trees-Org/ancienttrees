@@ -12,6 +12,10 @@ On the website now, on iPhone and Android with their next build.
 - **Found by the new test and fixed: the iPhone's share sheet could open empty and stay so.** The sheet opened on its own switch, before the card was handed over. "Share this tree" on a tree of your own used the same code, so the App Store build can have it too; both are fixed in the next build.
 - Not tested: whether WhatsApp and Instagram keep the words and the link beside the picture. That needs a real phone.
 
+## 2026-12-18 night run (window from 12:51 UTC): species intros, nothing else on the ladder
+- Rung 1: reader backlog is 0; the one READY lead (Horn-Lehe camellia, reader tip 2670) waits for its photograph and belongs to the reader judge. Rung 2: the iOS red is GitHub's macOS runner capacity (jobs never acquired), not code; the two open app bugs stay open on purpose (no repro yet). Own research is paused and enrich says nothing to do.
+- Page gaps: wrote species intros for Crack Willow (Helsinki, Ottawa, Wanaka) and Council Tree (Hong Kong, Sydney, Tha Maka) from their own trees. Preflight 0 problems.
+
 ## 2026-12-18 session: the press machine has work every night until 5 January
 
 - Hidde asked for a very big press list by 5 January. The night task ran but found nothing ready on two nights: every country waited out its 14 days. Until 5 January a country comes back after 3 days, places with 10 tree pages join, and names come before desks (BRIEF_PRESS.md, `SPRINT_UNTIL`).
