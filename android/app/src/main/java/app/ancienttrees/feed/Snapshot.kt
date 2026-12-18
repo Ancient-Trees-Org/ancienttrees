@@ -25,7 +25,8 @@ object Snapshot {
     // ATS7 (2026-12-16): titles, the tree's name per language, which ATS6 dropped, so after
     // the first start a Dutch phone read every title in English again.
     // ATS8 (2026-12-16): height, the age as the page writes it, and the address.
-    private const val MAGIC = 0x41545338
+    // ATS9 (2026-12-18): Photo.like, the heart of one picture.
+    private const val MAGIC = 0x41545339
 
     fun write(file: File, key: String, version: String, trees: List<Tree>) {
         val tmp = File(file.path + ".tmp")
@@ -93,6 +94,7 @@ object Snapshot {
         opt(p.sighting)
         optInt(p.width); optInt(p.height)
         opt(p.by)
+        opt(p.like)
     }
 
     private fun DataInputStream.photo(): Photo {
@@ -112,7 +114,7 @@ object Snapshot {
         val width = optInt()
         val height = optInt()
         return Photo(url, license, attribution, short, thumb, hero, credit, line, curl, frame, season, taken,
-            sighting = sighting, by = opt(), width = width, height = height)
+            sighting = sighting, by = opt(), like = opt(), width = width, height = height)
     }
 
     private fun DataOutputStream.tree(t: Tree) {

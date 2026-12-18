@@ -4903,6 +4903,42 @@ def check_every_reader_photo_has_an_owner():
     return []
 
 
+def check_every_photo_has_its_own_heart():
+    """A heart belongs to one photograph. Until 2026-12-18 it used the id that
+    names the SENDER, which every picture of one sending shares, so a tap on
+    one filled the heart on all of them, web and apps (285 trees; Hidde: "op
+    web zag het eruit alsof ik in een keer alles had geliket"). Reads the code
+    that places the heart, and checks in the built feed that no two pictures
+    of one tree carry the same heart (the pages use the same function).
+
+    Removing this needs Hidde."""
+    problems = []
+    for path, want in (
+        ("site/src/components/PhotoFigure.astro", "photoLikeIds(set)"),
+        ("site/src/lib/reader-names-js.ts", "getAttribute('data-heart')"),
+        ("site/src/lib/app-feed.ts", "photoLikeIds(shots)"),
+        ("ios/AncientTrees/AncientTrees/Kit/PhotoViewer.swift", "PhotoHeart(photoId: shown?.heartId"),
+        ("android/app/src/main/java/app/ancienttrees/ui/PhotoViewer.kt", "shown.heartId?.let { PhotoHeart("),
+    ):
+        if want not in (ROOT / path).read_text():
+            problems.append("%s: the heart is no longer the photograph's own (%s)" % (path, want))
+    feed = DIST / "api" / "trees.json"
+    if feed.exists():
+        doc = json.loads(feed.read_text(encoding="utf-8"))
+        hearts = 0
+        for t in (doc.get("trees", []) if isinstance(doc, dict) else doc):
+            shots = t.get("photos") or ([t["photo"]] if t.get("photo") else [])
+            ids = [s.get("like") for s in shots if s.get("like")]
+            hearts += len(ids)
+            if len(ids) != len(set(ids)):
+                problems.append("%s: two photographs share one heart in the app feed" % t.get("id"))
+            if any(s.get("by") and not s.get("like") for s in shots):
+                problems.append("%s: a reader's photograph has no heart id in the app feed" % t.get("id"))
+        if not hearts:
+            problems.append("api/trees.json: no photograph carries a heart id (`like`)")
+    return problems
+
+
 def check_the_save_on_a_photo_is_one_look():
     """The save button on a photograph looks the same on the iPhone, Android
     and the website: the numbers in data/save-on-photo.json (a white disc,
@@ -6425,6 +6461,7 @@ def main():
         check_the_save_on_a_photo_is_one_look,
         check_the_count_on_the_bell_is_one_look,
         check_every_reader_photo_has_an_owner,
+        check_every_photo_has_its_own_heart,
         check_an_age_is_never_cut_inside_a_number,
         check_one_tree_card,
         check_map_parity_ledger,

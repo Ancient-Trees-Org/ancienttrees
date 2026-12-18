@@ -701,7 +701,7 @@
   {
    "what": "My trees' map moves to your trees once when they arrive after the map has drawn (it stayed on where you are, with no pin in view)",
    "since": "2026-12-18",
-   "web": "nothing to change: the website's own profile has no map that opens on your location",
+   "web": "nothing to change: map-page-script.ts (kind mine) frames your trees when atSetMyTrees hands them over",
    "ios": "TreeMap.shouldAim hasTrees/aimedWithTrees; never after a finger or with a tree open (MapAimTests)",
    "android": "MyTrees.kt frame, remade when your trees first arrive (there since 2026-11-17, read in the code)",
    "status": "done",

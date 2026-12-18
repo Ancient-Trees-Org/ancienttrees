@@ -39,7 +39,7 @@
  * wired by hand is the one that silently missed the Spanish city page. Every
  * string comes from UIStrings so the seven translated page sets get this too.
  */
-import { imgSrcset, hosted, photoDims, creditRequired, creditText, heroFrame, coverSizes, readerPhotoId } from "../lib/images";
+import { imgSrcset, hosted, photoDims, creditRequired, creditText, heroFrame, coverSizes, readerPhotoId, photoLikeIds } from "../lib/images";
 import CreditLine from "./CreditLine.astro";
 import { icon } from "../lib/icons";
 import { ui } from "../lib/i18n";
@@ -82,6 +82,7 @@ const many = set.length > 1;
 
 /** Label and credit for one photograph, resolved here so the markup below and
  *  the viewer's bar cannot disagree about what a licence obliges. */
+const likes = photoLikeIds(set);
 const shots = set.map((p, i) => {
   const raw = creditRequired(p.license) ? creditText(p.attribution, p.license) : null;
   return {
@@ -97,6 +98,8 @@ const shots = set.map((p, i) => {
     // server knows it by; READER_NAMES_JS asks whose it is and prints the
     // name, linked to the profile, only for a public profile.
     by: !raw ? readerPhotoId(p) : null,
+    // The heart is this picture's own, the name is the sending's (2026-12-18).
+    like: likes[i],
   };
 });
 const byTpl = t.photoCredit("{name}");
@@ -154,7 +157,7 @@ const sizesOf = (p: unknown) => (frame ? coverSizes(sizes, p, frame) : sizes);
       {(swipe ? shots : shots.slice(0, 1)).map((s, i) => (
         <span class="pc-credit" data-i={i} hidden={i !== 0}>
           {s.credit && <CreditLine line={s.credit} photo={s.photo} />}
-          {!s.credit && s.by && !creditOnly && <span data-photo-by={s.by} data-tpl={byTpl}>&nbsp;</span>}
+          {!s.credit && s.by && !creditOnly && <span data-photo-by={s.by} data-heart={s.like} data-tpl={byTpl}>&nbsp;</span>}
           {!s.credit && (!s.by || creditOnly) && <Fragment set:html="&nbsp;" />}
         </span>
       ))}
@@ -199,7 +202,7 @@ const sizesOf = (p: unknown) => (frame ? coverSizes(sizes, p, frame) : sizes);
         </div>
         <div class="pv-bar">
           {s.credit && <span class="pv-credit">{s.credit}</span>}
-          {!s.credit && s.by && <span class="pv-credit" data-photo-by={s.by} data-tpl={byTpl}></span>}
+          {!s.credit && s.by && <span class="pv-credit" data-photo-by={s.by} data-heart={s.like} data-tpl={byTpl}></span>}
           {set.length > 1 && <span class="pv-count">{s.label}</span>}
           <a class="pv-full" href={hosted(s.photo.url ?? "")} target="_blank" rel="noopener">{t.photoFull}</a>
         </div>
