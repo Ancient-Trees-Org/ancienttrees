@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 reader judge: a repeat Essaouira ombu photo turned down as a duplicate
+
+- **The Ombu of the Essaouira Medina** (`essaouira/ess_001`): one app photograph came in, looking up into the crown from the courtyard. It is the same picture as the third gallery photograph that went up in the run before. The blind look said the same, frame for frame. It was turned down as a duplicate, so the page did not change and no mail went out.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, tips or feedback. The 12 open leads in _sightings.json are our own account's old photographs, left alone as before. `reader_backlog.py --unjudged` read 0 at the start and the end. qa `--source-only`, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-18 reader judge: the Essaouira ombu's plaque read, four more photos on its page; the Bath redwood photo held
 
 - **The Ombu of the Essaouira Medina** (`essaouira/ess_001`): a second reader sent four photographs. One is a close-up of the plaque by the tree, so it went in the gallery behind the lead and is marked as a sign. The other three show the tree itself, matched to the lead by its domed foot and fanning stems, and went in the gallery. The plaque had never been read. Now it has: the age is "over 250 years, by the plaque at its foot" (it had been a visitor's estimate). The story opens with the plaque's account: planted in Mogador in the reign of Sultan Sidi Mohammed Ben Abdellah. The plaque is now a source, and its text is copied into `verify_notes`. The place's question_context follows.
