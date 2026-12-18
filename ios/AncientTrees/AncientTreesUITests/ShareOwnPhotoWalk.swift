@@ -12,8 +12,13 @@ final class ShareOwnPhotoWalk: XCTestCase {
                                "-mine-demo", "-mine-photo=hero-1", "-mine-of=lon_001", "-mine-of-live", "-open=tree:lon_001"]
         app.launch()
         let button = app.buttons["tree-your-photo-share"].firstMatch
-        XCTAssertTrue(app.scrollViews.firstMatch.waitForExistence(timeout: 40), "no tree page")
-        for _ in 0..<12 where !(button.exists && button.isHittable) { app.swipeUp(velocity: .slow) }
+        XCTAssertTrue(button.waitForExistence(timeout: 60), "no Share your photo button on the page")
+        // Half a screen at a time, so a slow machine never throws past it.
+        for _ in 0..<12 where !button.isHittable || button.frame.maxY > app.frame.height * 0.8 {
+            let from = app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.7))
+            from.press(forDuration: 0.05, thenDragTo: app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.4)),
+                       withVelocity: .slow, thenHoldForDuration: 0.2)
+        }
         XCTAssertTrue(button.isHittable, "no Share your photo button")
         keep(app, "share-own-photo-button")
         button.tap()

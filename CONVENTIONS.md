@@ -2076,6 +2076,8 @@ in an Instagram story: the writer's picture and name on top, no date, because
 the words are the person's. A fan-made iNaturalist card: species, place, date
 and time seen, no person. Instagram itself puts the sharer's face and the time
 above every story. Not found: Letterboxd, AllTrails, komoot, Polarsteps.
+So ours carries neither (Hidde, the same day: "Nee, zonder"): the tree is the
+thing, and the app it is sent in already says who and when.
 - https://www.bikeradar.com/news/now-you-can-create-custom-strava-cards-for-social-media
 - https://www.tomsguide.com/wellness/fitness/stop-screenshotting-your-runs-this-hidden-strava-feature-looks-much-cleaner-on-instagram
 - https://artists.spotify.com/blog/all-the-ways-to-share-your-songs-on-socials-from-spotify
