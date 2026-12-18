@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 reader judge: two fresh reports on the Ruth Witness Tree left open
+
+- Nothing changed on the site. Two app reports on the Ruth Witness Tree (franklin-tennessee/fwo_005, live since today) came in at 16:13 and 16:20 UTC with the chip "something else" and no detail, coordinate or words yet. The run read them at 16:23. The app's follow-up detail may still arrive, so both stay open for the next run instead of being closed `holds` with nothing to act on. If no detail comes, the next run closes them `holds`.
+- No copyright notices, sightings, note checks, reader edits, tips or feedback were waiting. `reader_backlog.py --unjudged` read 0 at the start and the end.
+
 ## 2026-12-18 reader judge: a duplicate Poacher's Oak photograph turned down
 
 - Nothing changed on the site. One app photograph of the Poacher's Oak (derby-derbyshire/dby_001) was the same file its reader sent earlier today, which already leads the page (pixel difference about 0.07 of 255, the same account; the blind look said the same). Rejected as `duplicate`, so no mail.
