@@ -30,6 +30,11 @@
    "outcome": "live",
    "tree": "edinburgh/edi_003"
   },
+  "0da41042b83b25a8": {
+   "date": "2026-12-18",
+   "outcome": "declined",
+   "why": "Woodland Trust mail signature (logo and social icons), no tree photo"
+  },
   "1166247ce2c66b43": {
    "date": "2026-12-11",
    "outcome": "live",
@@ -54,6 +59,11 @@
    "date": "2026-12-17",
    "outcome": "declined",
    "why": "cover of the sender's own book in their mail signature, not a tree"
+  },
+  "2116e5ca201873b3": {
+   "date": "2026-12-18",
+   "outcome": "declined",
+   "why": "Woodland Trust mail signature (logo and social icons), no tree photo"
   },
   "2499d0106ec67016": {
    "date": "2026-12-11",
@@ -120,6 +130,11 @@
    "outcome": "declined",
    "why": "screenshot of a government page: used as a source on shanghai/sha_002; not our photo to publish"
   },
+  "3f9e50468ba27737": {
+   "date": "2026-12-18",
+   "outcome": "declined",
+   "why": "Woodland Trust mail signature (logo and social icons), no tree photo"
+  },
   "45810f384553f728": {
    "date": "2026-12-11",
    "outcome": "live",
@@ -154,6 +169,11 @@
    "date": "2026-12-11",
    "outcome": "live",
    "tree": "las-vegas/lvg_005"
+  },
+  "555627a697baa3c9": {
+   "date": "2026-12-18",
+   "outcome": "declined",
+   "why": "Woodland Trust mail signature (logo and social icons), no tree photo"
   },
   "581a9eb82b9e4a86": {
    "date": "2026-12-11",
@@ -250,6 +270,11 @@
    "outcome": "waiting",
    "why": "Drive link answers with a sign-in page; ask him to attach it or open the link to anyone (next reply)"
   },
+  "89d6b91223f1bd6c": {
+   "date": "2026-12-18",
+   "outcome": "declined",
+   "why": "Woodland Trust mail signature (logo and social icons), no tree photo"
+  },
   "8cc4a9f6b11af5c2": {
    "date": "2026-12-11",
    "outcome": "live",
@@ -274,6 +299,11 @@
    "date": "2026-12-11",
    "outcome": "waiting",
    "why": "Drive link answers with a sign-in page; ask him to attach it or open the link to anyone (next reply)"
+  },
+  "93752ad50645e007": {
+   "date": "2026-12-18",
+   "outcome": "declined",
+   "why": "Woodland Trust mail signature (logo and social icons), no tree photo"
   },
   "942618c272e7f190": {
    "date": "2026-12-11",
@@ -384,6 +414,11 @@
    "date": "2026-12-11",
    "outcome": "live",
    "tree": "leamington-spa/lsp_006"
+  },
+  "da191dc8077cc087": {
+   "date": "2026-12-18",
+   "outcome": "declined",
+   "why": "Woodland Trust mail signature (logo and social icons), no tree photo"
   },
   "db169df91e5ecc9e": {
    "date": "2026-12-11",
