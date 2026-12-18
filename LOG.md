@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 night run, third attempt: photographs onto our domain, nothing to write
+
+Pulled, no claims. READY is still only the Botanika camellia, which belongs to the judge. The verified pile holds no writable tree: Taiwan's Alishan 28 is a twin of a live tree, and the Wexford pollard lime is held because its pin lies in Bunclody, not Wexford town, so it needs a verify pass that own research does not allow. vendor_photos.py put 500 px copies of 19 photographs onto our own domain (one, ulh_001, could not be downscaled, so it stays). The only red row in health.py is the Perth count bug, which waits on the reader. The morning package was missing at session start and belongs to the Mac's night shift, not this run.
+
 ## 2026-12-18 night run, second attempt: nothing to write, said plainly
 
 Pulled, no claims standing. The only READY lead is the Botanika camellia (tip 2670), which has no photograph and belongs to the reader judge. Own research is paused, so no verify pass. health.py shows one red row, the Perth count bug (2026-12-15), which has a fix and waits for the reader to confirm. Reader backlog is 0. About 470 trees count as awaiting a writer, but the research files I checked are published already or twins of live trees under other ids (alpujarras, bristol, cardiff, croatia, cyprus). They need a hand-folding pass, not a write pass, and I left them alone. Shipped nothing.
