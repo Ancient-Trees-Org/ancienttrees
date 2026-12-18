@@ -21215,6 +21215,45 @@
    "seen": "2026-12-17",
    "judged": "2026-12-17",
    "published_as": "tauranga/tgr_003"
+  },
+  {
+   "sighting_id": "a037b3e9-0095-40b2-a911-f5bb95983577",
+   "user_id": "p_d8ef0509c358509cdfba00ba",
+   "mine": false,
+   "name": "Apple Box, But But",
+   "unsure_among": null,
+   "species": null,
+   "age": "300 years approximate",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "Trustees.org.au\n\nOutstanding size (scientific)\nOutstanding species (scientific)\n\nExtremely galled trunk",
+   "latitude": -36.3601396251178,
+   "longitude": 146.689653652738,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 10,
+   "photo": "p_d8ef0509c358509cdfba00ba/A037B3E9-0095-40B2-A911-F5BB95983577.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/a037b3e9-0095-40b2-a911-f5bb95983577-extra-1.jpg",
+    "out/sightings/a037b3e9-0095-40b2-a911-f5bb95983577-extra-2.jpg",
+    "out/sightings/a037b3e9-0095-40b2-a911-f5bb95983577-extra-3.jpg"
+   ],
+   "extra_months": [
+    1,
+    10,
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-18"
   }
  ]
 }
