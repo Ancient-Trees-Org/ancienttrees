@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 day run: nothing to ship, one false start on a park intro
+
+Rung 1: the reader judge owns the Bremen camellia lead (its photograph never arrived), and the unjudged list is empty. Rung 2: health.py's only red is the open Android dead-tap bug row, which waits on build 16 and a reader's word. A runner can't fix it. Own research is paused, and the one READY lead is a reader's. reader_words, recognise --stuck and enrich find nothing. I started on pagegaps' Arnold Arboretum park gap, overwrote data/parks/arnold-arboretum-boston.json by mistake and restored it from git. Nothing is committed from that. For Hidde: pagegaps.py reports "Arnold Arboretum" (9 trees, bos_030 to bos_038) as a gap, but the written page is filed under "Arnold Arboretum of Harvard University" and covers other trees. The 9 trees may build a second park page with no intro. That needs a decision on one page or two, so I left it. The other six park gaps are still unwritten.
+
 ## 2026-12-18 reader judge: the Kennett Friends ginkgo is live
 
 New tree and new place: kennett-square/kns_001, The Ginkgo of Kennett Friends Meeting (Ginkgo biloba), sent through the app. It's a massive bare ginkgo behind the Quaker meetinghouse on West Sickle Street in Kennett Square, Pennsylvania. The reader measured it at 570 cm round, which is 86% of the genus reference, and the story gives that figure as theirs. The reader's whole-tree photo leads, and their trunk close-up is in the gallery. The person in it is seen from behind and gives scale. Their pin was placed by hand, so it's approximate. There's no register entry and no written source on the tree. kennettfriends.org confirms the meetinghouse (built 1958). We don't know the grounds' hours, and `access` says so. Kennett Square was added to data/us-states.json (Pennsylvania). The place has one tree, so its page redirects to the tree. Titles in seven languages. No copyright notices, reports, note checks, reader edits or feedback were open. The unjudged list was empty at the start and the end.
