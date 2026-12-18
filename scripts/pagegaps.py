@@ -32,6 +32,7 @@ import json
 import os
 import re
 import sys
+import unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PARK_MIN_TREES = 5          # mirrors site/src/lib/parks.ts
@@ -59,6 +60,9 @@ PARKISH = re.compile(
 
 def slugify(name):
     s = name.split("(")[0].strip().lower().replace("'", "")
+    # "Tōtara" is the slug "totara", as the site writes it; without this the
+    # macron became a hyphen and a live page was reported as a gap (2026-12-18).
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
     s = re.sub(r"[^a-z0-9]+", "-", s)
     return s.strip("-")
 
