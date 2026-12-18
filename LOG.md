@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 reader judge: the Kennett Friends ginkgo is live
+
+New tree and new place: kennett-square/kns_001, The Ginkgo of Kennett Friends Meeting (Ginkgo biloba), sent through the app. It's a massive bare ginkgo behind the Quaker meetinghouse on West Sickle Street in Kennett Square, Pennsylvania. The reader measured it at 570 cm round, which is 86% of the genus reference, and the story gives that figure as theirs. The reader's whole-tree photo leads, and their trunk close-up is in the gallery. The person in it is seen from behind and gives scale. Their pin was placed by hand, so it's approximate. There's no register entry and no written source on the tree. kennettfriends.org confirms the meetinghouse (built 1958). We don't know the grounds' hours, and `access` says so. Kennett Square was added to data/us-states.json (Pennsylvania). The place has one tree, so its page redirects to the tree. Titles in seven languages. No copyright notices, reports, note checks, reader edits or feedback were open. The unjudged list was empty at the start and the end.
+
 ## 2026-12-18 reader judge: a reader's photo of the sign at the Auteuil terebinth is in its gallery
 
 paris/par_081, the Terebinth of the Serres d'Auteuil, has a new photograph from a reader, sent through the app on 2026-12-17. It's a close-up of the City of Paris sign at the tree's foot, the same sign our lead photograph shows beside the trunk. No trunk is in the frame, so neither the first judge nor the blind look could match it to the tree. Under the close-up rule it went into the gallery behind the lead. The sign's facts were already in the story: remarkable for its rarity and size, a female tree, 10 m tall and 170 cm round. No copyright notices, reports, note checks, reader edits or feedback were open. The 12 waiting leads in data/leads/_sightings.json all come from our own account and are left for Hidde, as on 2026-12-17. The unjudged list was empty at the start and the end.

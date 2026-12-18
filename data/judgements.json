@@ -87,6 +87,35 @@
    "agreed": null
   },
   {
+   "id": "lead:52375a92-7ed5-4eb9-b103-813363ad136a",
+   "seen": "2026-12-18",
+   "kind": "a tree we do not map",
+   "tree": "The Ginkgo of Kennett Friends Meeting",
+   "city": null,
+   "species": "Ginkgo",
+   "photo": "p_3bb2d9b77f839015a3f92de9/52375A92-7ED5-4EB9-B103-813363AD136A.jpg",
+   "reader_note": "This grand ginkgo sits behind the Quaker Meetinghouse at 125 West Sickle Street in Kennett Square. Its robust trunk is covered by a velvety blanket of moss on the base of its north side.",
+   "reader_girth_cm": 570,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": 0.86,
+    "via": "girth",
+    "note": "86% of the genus reference (663 cm, n=86, max 1520)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a massive bare ginkgo on the lawn behind the Kennett Friends Meetinghouse, reader's girth 570 cm (86% of the genus reference); trunk close-up in the gallery. Live as kennett-square/kns_001, hand-placed pin approximate.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:3a1ebb25-d7fe-47f3-a20c-3ae4d8192d74",
    "seen": "2026-12-17",
    "kind": "a tree we do not map",
