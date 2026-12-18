@@ -404,7 +404,7 @@ fun PhotoViewer(
                             SentAgo.long(author.publishedAt)?.let { w ->
                                 Text("· $w", fontSize = 15.sp, color = Color.White.copy(alpha = 0.7f), maxLines = 1, softWrap = false)
                             }
-                            shown.by?.let { PhotoHeart(it.lowercase(), onDark = true, size = 24.dp) }
+                            shown.heartId?.let { PhotoHeart(it, onDark = true, size = 24.dp) }
                         }
                     } else if (credit != null) {
                         Text(

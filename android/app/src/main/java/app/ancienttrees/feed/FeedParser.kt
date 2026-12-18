@@ -242,6 +242,7 @@ object FeedParser {
             takenMonth = o.number("taken_month")?.toInt(),
             sighting = o.text("sighting"),
             by = o.text("by"),
+            like = o.text("like"),
             width = o.number("width")?.toInt(),
             height = o.number("height")?.toInt(),
         )

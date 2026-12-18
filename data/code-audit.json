@@ -2235,6 +2235,16 @@
    "found_by": "hidde",
    "test": "MailHeartWalk and WebLinkTests.testTheWeeklyMailsHeartNamesItsPhotograph (iPhone), WebLinkTest.theWeeklyMailsHeartNamesItsPhotograph (Android)",
    "fixed_in": "f1b45a8a4"
+  },
+  {
+   "id": "ESC-2026-12-18-one-heart-filled-every-photograph-of-the",
+   "surface": "WEB",
+   "kind": "BUG",
+   "file": "site/src/lib/reader-names-js.ts",
+   "summary": "One heart filled every photograph of the same sending: the heart used the sender's id (285 trees), website and both apps",
+   "first_seen": "2026-12-18",
+   "status": "open",
+   "found_by": "hidde"
   }
  ]
 }

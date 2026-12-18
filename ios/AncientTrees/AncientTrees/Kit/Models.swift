@@ -76,9 +76,14 @@ public struct Photo: Codable, Hashable, Sendable {
     /// whose it is (PhotoAuthors, Hidde 2026-11-17). Nil for every other
     /// photograph and in an older snapshot.
     public let by: String?
+    /// The heart on this very picture (feed `like`, 2026-12-18). `by` is the
+    /// sending's id and the same for all its pictures, so a heart on one
+    /// filled them all. Nil in an older snapshot, where `by` stands in.
+    public var like: String? = nil
+    public var heartId: String? { (like ?? by)?.lowercased() }
 
     enum CodingKeys: String, CodingKey {
-        case url, license, attribution, width, height, season, sighting, by
+        case url, license, attribution, width, height, season, sighting, by, like
         case takenMonth = "taken_month"
         case thumbRaw = "thumb"
         case heroRaw = "hero"

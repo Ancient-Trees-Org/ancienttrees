@@ -58,6 +58,19 @@ final class PhotoSetTests: XCTestCase {
         XCTAssertEqual(t.photo?.url, t.shots[0].url)
     }
 
+    /// Two pictures of one sending name the same sender and have a heart each
+    /// (2026-12-18: one tap filled them all). An older snapshot has no `like`.
+    func testEachPhotographHasItsOwnHeart() throws {
+        func shot(_ n: String, _ like: String?) -> String {
+            photo(n).replacingOccurrences(of: "\"license\":\"x\"",
+                with: "\"license\":\"x\",\"by\":\"s1\"" + (like.map { ",\"like\":\"\($0)\"" } ?? ""))
+        }
+        let t = try tree(shot("a", "s1"), photos: "[\(shot("a", "s1")),\(shot("b", "s1-extra-1"))]")
+        XCTAssertEqual(t.shots.map(\.by), ["s1", "s1"])
+        XCTAssertEqual(t.shots.map(\.heartId), ["s1", "s1-extra-1"])
+        XCTAssertEqual(try tree(shot("a", nil)).photo?.heartId, "s1")
+    }
+
     /// A tree with no photograph at all shows none, rather than an empty box
     /// standing in for one.
     func testNoPhotographIsAnEmptySet() throws {
