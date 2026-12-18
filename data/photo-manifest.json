@@ -7,8 +7,20 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/e/e0/Cypress_of_Abarkuh.jpg": {
+   "base": "abk_001-the-cypress-of-abarkuh",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/1/1c/2019_Nellie_s_Tree_UK.jpg": {
    "base": "abf_001-nellie-s-tree",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/ach_001-the-skipinnish-oak.jpg": {
+   "base": "ach_001-the-skipinnish-oak",
    "widths": [
     500
    ]
@@ -740,6 +752,42 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/brn_009-wintertuin-beech.jpg": {
+   "base": "brn_009-wintertuin-beech",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/brn_009-wintertuin-beech-second.jpg": {
+   "base": "brn_009-wintertuin-beech-second",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/brn_010-colonnade-sweet-gum.jpg": {
+   "base": "brn_010-colonnade-sweet-gum",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/brn_010-colonnade-sweet-gum-second.jpg": {
+   "base": "brn_010-colonnade-sweet-gum-second",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/brn_011-cantonspark-lawn-sweet-gum.jpg": {
+   "base": "brn_011-cantonspark-lawn-sweet-gum",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/brn_012-eem-willow.jpg": {
+   "base": "brn_012-eem-willow",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/bhg_001-the-cedars-of-the-konigsflugel.jpg": {
    "base": "bhg_001-the-cedars-of-the-konigsflugel",
    "widths": [
@@ -1140,6 +1188,24 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/e/e1/2014_Wybicki_Oak_at_B%C4%99domin_PL.jpg": {
    "base": "bed_001-the-wybicki-oak-d-b-wybickiego",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/bwt_001-the-galled-apple-box-of-beechworth.jpg": {
+   "base": "bwt_001-the-galled-apple-box-of-beechworth",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/bwt_001-the-galled-apple-box-of-beechworth-a037b3e9-x1.jpg": {
+   "base": "bwt_001-the-galled-apple-box-of-beechworth-a037b3e9-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/bwt_001-the-galled-apple-box-of-beechworth-a037b3e9-x2.jpg": {
+   "base": "bwt_001-the-galled-apple-box-of-beechworth-a037b3e9-x2",
    "widths": [
     500
    ]
@@ -3865,6 +3931,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/dnv_001-shakespeare-elm.jpg": {
+   "base": "dnv_001-shakespeare-elm",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/dnv_001-shakespeare-elm-dd661e63-x1.jpg": {
+   "base": "dnv_001-shakespeare-elm-dd661e63-x1",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/dnv_002-bur-oak-of-civic-center-park.jpg": {
    "base": "dnv_002-bur-oak-of-civic-center-park",
    "widths": [
@@ -5118,6 +5196,24 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/fwo_004-the-windermere-oak.jpg": {
+   "base": "fwo_004-the-windermere-oak",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/fwo_004-the-windermere-oak-f6fdbc07-x2.jpg": {
+   "base": "fwo_004-the-windermere-oak-f6fdbc07-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/fwo_004-the-windermere-oak-f6fdbc07-x3.jpg": {
+   "base": "fwo_004-the-windermere-oak-f6fdbc07-x3",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/8/84/Baum_zwischen_Wilhelm-_und_Moltkestra%C3%9Fe_in_Freiburg_mit_Stahlskulptur_von_Peter_Zimmermann.jpg": {
    "base": "frb_002-the-sedanquartier-weeping-beech",
    "widths": [
@@ -5251,6 +5347,12 @@
   },
   "https://ancienttrees.app/photos/fuk_019-ginkgo-of-sakurai-shrine.jpg": {
    "base": "fuk_019-ginkgo-of-sakurai-shrine",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/fuk_020-tenjin-central-park-camphor.jpg": {
+   "base": "fuk_020-tenjin-central-park-camphor",
    "widths": [
     500
    ]
@@ -5757,6 +5859,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/gra_003-the-ginkgo-of-the-botanical-garden.jpg": {
+   "base": "gra_003-the-ginkgo-of-the-botanical-garden",
+   "widths": [
+    500
+   ]
+  },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/266293921/original.jpeg": {
    "base": "gra_006-the-robinia-of-cuarto-real-de-santo-domingo",
    "widths": [
@@ -5765,6 +5873,18 @@
   },
   "https://ancienttrees.app/photos/gra_013-el-abuelo-the-chestnut-of-the-vereda-de-la-estrella.jpg": {
    "base": "gra_013-el-abuelo-the-chestnut-of-the-vereda-de-la-estrella",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/gra_014-sophora-of-the-botanical-garden.jpg": {
+   "base": "gra_014-sophora-of-the-botanical-garden",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/gra_014-the-sophora-of-the-botanical-garden-ded9c0da-x1.jpg": {
+   "base": "gra_014-the-sophora-of-the-botanical-garden-ded9c0da-x1",
    "widths": [
     500
    ]
@@ -6841,6 +6961,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/kag_017-waterfront-park-akou.jpg": {
+   "base": "kag_017-waterfront-park-akou",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/kag_018-tenjin-baba-chinaberry.jpg": {
+   "base": "kag_018-tenjin-baba-chinaberry",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/kmk_007-the-tabunoki-of-hasedera.jpg": {
    "base": "kmk_007-the-tabunoki-of-hasedera",
    "widths": [
@@ -6957,6 +7089,18 @@
   },
   "https://ancienttrees.app/photos/kef_001-the-plane-of-saint-gerasimos-omala.jpg": {
    "base": "kef_001-the-plane-of-saint-gerasimos-omala",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/kns_001-the-ginkgo-of-kennett-friends-meeting.jpg": {
+   "base": "kns_001-the-ginkgo-of-kennett-friends-meeting",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/kns_001-the-ginkgo-of-kennett-friends-meeting-52375a92-x1.jpg": {
+   "base": "kns_001-the-ginkgo-of-kennett-friends-meeting-52375a92-x1",
    "widths": [
     500
    ]
@@ -7318,6 +7462,12 @@
   },
   "https://ancienttrees.app/photos/kyo_022-nijo-castle-zelkova.jpg": {
    "base": "kyo_022-nijo-castle-zelkova",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/kyo_023-tatsumi-daimyojin-cherry.jpg": {
+   "base": "kyo_023-tatsumi-daimyojin-cherry",
    "widths": [
     500
    ]
@@ -10382,6 +10532,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/nra_020-nigatsu-do-propped-tree.jpg": {
+   "base": "nra_020-nigatsu-do-propped-tree",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/nsh_006-battle-of-nashville-oak.jpg": {
    "base": "nsh_006-battle-of-nashville-oak",
    "widths": [
@@ -11591,6 +11747,18 @@
     1000
    ]
   },
+  "https://ancienttrees.app/photos/par_065-the-ginkgo-of-the-serres-d-auteuil.jpg": {
+   "base": "par_065-the-ginkgo-of-the-serres-d-auteuil",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/par_065-the-ginkgo-of-the-serres-d-auteuil-1f609344.jpg": {
+   "base": "par_065-the-ginkgo-of-the-serres-d-auteuil-1f609344",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/a/ac/Erable_sycomore_du_parc_Monceau.jpg": {
    "base": "par_073-the-sycamore-maple-of-parc-monceau",
    "widths": [
@@ -11647,6 +11815,54 @@
   },
   "https://ancienttrees.app/photos/par_078-the-heart-leaved-alder-of-square-saint-lambert-025d5b96-x1.jpg": {
    "base": "par_078-the-heart-leaved-alder-of-square-saint-lambert-025d5b96-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/par_079-serres-auteuil-reclining-catalpa.jpg": {
+   "base": "par_079-serres-auteuil-reclining-catalpa",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/par_079-the-reclining-catalpa-of-the-serres-d-auteuil-fb90e913-x1.jpg": {
+   "base": "par_079-the-reclining-catalpa-of-the-serres-d-auteuil-fb90e913-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/par_080-serres-auteuil-southern-magnolia.jpg": {
+   "base": "par_080-serres-auteuil-southern-magnolia",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/par_080-the-southern-magnolia-of-the-serres-d-auteuil-8c104bc4-x1.jpg": {
+   "base": "par_080-the-southern-magnolia-of-the-serres-d-auteuil-8c104bc4-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/par_080-the-southern-magnolia-of-the-serres-d-auteuil-8c104bc4-x2.jpg": {
+   "base": "par_080-the-southern-magnolia-of-the-serres-d-auteuil-8c104bc4-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/par_080-the-southern-magnolia-of-the-serres-d-auteuil-8c104bc4-x3.jpg": {
+   "base": "par_080-the-southern-magnolia-of-the-serres-d-auteuil-8c104bc4-x3",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/par_081-serres-auteuil-terebinth.jpg": {
+   "base": "par_081-serres-auteuil-terebinth",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/par_081-the-terebinth-of-the-serres-d-auteuil-1d8cfdf4.jpg": {
+   "base": "par_081-the-terebinth-of-the-serres-d-auteuil-1d8cfdf4",
    "widths": [
     500
    ]
@@ -13816,6 +14032,30 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/tkt_003-oka-castle-wall-tree.jpg": {
+   "base": "tkt_003-oka-castle-wall-tree",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/tal_001-dja-dja-wurrung-birthing-tree.jpg": {
+   "base": "tal_001-dja-dja-wurrung-birthing-tree",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/tal_001-the-dja-dja-wurrung-birthing-tree-0452b057-x1.jpg": {
+   "base": "tal_001-the-dja-dja-wurrung-birthing-tree-0452b057-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/tal_001-the-dja-dja-wurrung-birthing-tree-0452b057-x2.jpg": {
+   "base": "tal_001-the-dja-dja-wurrung-birthing-tree-0452b057-x2",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/8/8a/Lichgate_Oak.jpg": {
    "base": "tlh_001-lichgate-oak",
    "widths": [
@@ -13921,6 +14161,18 @@
   },
   "https://ancienttrees.app/photos/tgr_002-queensland-kauri-of-yatton-park.jpg": {
    "base": "tgr_002-queensland-kauri-of-yatton-park",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/tgr_003-bernadene-macrocarpa.jpg": {
+   "base": "tgr_003-bernadene-macrocarpa",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/tgr_003-the-bernadene-macrocarpa-4ba5f6ff-x1.jpg": {
+   "base": "tgr_003-the-bernadene-macrocarpa-4ba5f6ff-x1",
    "widths": [
     500
    ]
@@ -14235,6 +14487,48 @@
   },
   "https://ancienttrees.app/photos/tok_024-the-great-zelkova-of-the-kunitama-approach-42f66634-x3.jpg": {
    "base": "tok_024-the-great-zelkova-of-the-kunitama-approach-42f66634-x3",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/tok_025-meiji-funeral-site-camphor.jpg": {
+   "base": "tok_025-meiji-funeral-site-camphor",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/tok_025-meiji-funeral-site-camphor-second.jpg": {
+   "base": "tok_025-meiji-funeral-site-camphor-second",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/tok_026-shinjuku-gyoen-himalayan-cedar.jpg": {
+   "base": "tok_026-shinjuku-gyoen-himalayan-cedar",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/tok_027-ushigome-third-ginkgo.jpg": {
+   "base": "tok_027-ushigome-third-ginkgo",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/tok_028-shinjuku-gate-ginkgo.jpg": {
+   "base": "tok_028-shinjuku-gate-ginkgo",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/tok_029-tamagawa-josui-walk-ginkgo.jpg": {
+   "base": "tok_029-tamagawa-josui-walk-ginkgo",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/tok_030-jingu-gaien-burred-zelkova.jpg": {
+   "base": "tok_030-jingu-gaien-burred-zelkova",
    "widths": [
     500
    ]
@@ -15797,6 +16091,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/a/a3/Wi%C5%9Bniowa_pow._strzy%C5%BCowski_zesp%C3%B3%C5%82_dworski_Drzewo_Roku_D%C4%85b_szypu%C5%82kowy_Quercus_robur.jpg": {
    "base": "wis_001-d-b-j-zef",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/wok_001-brookwood-country-park-sequoia.jpg": {
+   "base": "wok_001-brookwood-country-park-sequoia",
    "widths": [
     500
    ]
