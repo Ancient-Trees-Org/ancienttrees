@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 reader judge: nothing new, one verdict recorded
+
+No product change. Every list was empty: copyright notices, sightings queue, waiting leads, reports, note checks, reader edits, feedback, tips; `reader_backlog.py --unjudged` 0 at start and end. The previous run held the apptest photograph (85d68b74) but left its judgement stub without a verdict and uncommitted; it is now recorded as hold `no_location` (test data, no mail).
+
 ## 2026-12-18 reader judge: one test photo, no reader work
 
 No product change. The only waiting photograph (85d68b74) came from apptest, the app's UI-test account, named "Demo" and sent for the Totteridge Yew from the test phone's default Amsterdam point; it shows a big camphor on a shrine mound. Filed as another tree and held `no_location`, no mail, nothing published. No copyright notices, reports, note checks, reader edits, feedback or tips open; `reader_backlog.py --unjudged` 0 at start and end. The 12 leads still at `lead` in _sightings.json are all our own photographs from September and October (`mine`, never published by a run) and were left as they are.

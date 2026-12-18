@@ -408,6 +408,27 @@
    "agreed": null
   },
   {
+   "id": "lead:85d68b74-0772-46d6-8d4f-3ed65f65a115",
+   "seen": "2026-12-18",
+   "kind": "a tree we do not map",
+   "tree": "",
+   "city": "London",
+   "species": null,
+   "photo": "p_509872fdf0d610368f037fd5/85D68B74-0772-46D6-8D4F-3ED65F65A115.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": null,
+   "verdict": "hold",
+   "reason": "no_location: sent from our own UI-test account; another tree than the Totteridge Yew, coordinate is the test phone's default point in Amsterdam. Test data, no mail.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:3a1ebb25-d7fe-47f3-a20c-3ae4d8192d74",
    "seen": "2026-12-17",
    "kind": "a tree we do not map",
