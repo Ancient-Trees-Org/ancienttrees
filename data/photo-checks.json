@@ -1,0 +1,52 @@
+{
+ "_note": "Every rule a photograph must meet, with the day it was run once over all live photographs (swept); preflight refuses a rule without that day. allowed: photographs that may pass a rule, and why. scripts/photo_checks.py.",
+ "rules": {
+  "bars": {
+   "swept": "2026-12-18",
+   "what": "plain bands along two opposite edges wait for the maker's yes",
+   "found": "1,614 readers' files measured as sent, 4 trees with bands, 1 of them cleared by its maker"
+  },
+  "twin": {
+   "swept": "2026-12-18",
+   "what": "one picture never stands on two trees",
+   "found": "7 pairs, 7 photographs taken off"
+  },
+  "same_tree": {
+   "swept": "2026-12-18",
+   "what": "a further photograph or a new lead shows the tree the page is about",
+   "found": "464 pages with several photographs looked at, 18 photographs off 12 trees in all, with the twins"
+  }
+ },
+ "allowed": [
+  {
+   "rule": "bars",
+   "photo": "025d5b96-661a-498c-a6b3-6b1033b3865a",
+   "why": "Its maker confirmed by mail on 2026-12-16 that they took it",
+   "date": "2026-12-18"
+  },
+  {
+   "rule": "bars",
+   "photo": "025d5b96-661a-498c-a6b3-6b1033b3865a-extra-1",
+   "why": "Its maker confirmed by mail on 2026-12-16 that they took the set",
+   "date": "2026-12-18"
+  },
+  {
+   "rule": "bars",
+   "photo": "27e529b6-7e49-4fd7-853e-6acc23a947e9",
+   "why": "OPEN: black bars as sent, live trimmed since before the rule; Hidde decides whether we ask",
+   "date": "2026-12-18"
+  },
+  {
+   "rule": "bars",
+   "photo": "691e83b3-fa05-4961-a56f-9912db89c1ac",
+   "why": "OPEN: black bars as sent, trimmed on Hidde's word 2026-11-19; he decides whether we ask",
+   "date": "2026-12-18"
+  },
+  {
+   "rule": "bars",
+   "photo": "f2e99426-d46c-4a73-9ab9-25f92c7edf6a",
+   "why": "OPEN: black bars as sent, trimmed on Hidde's word 2026-11-19; he decides whether we ask",
+   "date": "2026-12-18"
+  }
+ ]
+}

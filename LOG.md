@@ -2,6 +2,17 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 session: 18 photographs off the wrong page, and scripts that check every photograph
+
+Hidde saw a photograph with plain bands on the Elephant-Trunk Fig of Tilaran. Its other photograph turned out to be the fig next door. Every live photograph (2,730) was then compared with all the others, every page with several photographs (464) was looked at, and 18 photographs came off 12 trees:
+
+- **Off as another tree:** one at the Elephant-Trunk Fig (tlr_001), two at the Broken Oak of Castle Howard (cah_001), one at the Twisted Beech of the Trollskogen (thl_001), two at the Varese campus cedar (var_003), one at Te Matua Ngahere (wai_002, it was Tane Mahuta), the Schulmeisterlinde of Kaditz (dre_020, it was the Kaditzer Linde), three at the ANWB Linden in Groningen (gro_018), one at the Kisantu kapok (kis_001), two at the Meares Island cedar (mrs_001), one at an Istanbul plane (ist_004), one at the Boab Prison Tree (der_001, taken 80 km away) and one at the Baobab Plane of Penenden Heath (mdb_001).
+- **Off as a screenshot:** the banded one on tlr_001. Its reader gets the standard mail asking whether they took it.
+- **Without a photograph now:** tlr_001, dre_020 and gro_018. They keep their pin, story and recognition line.
+- **Not settled, left up:** one gallery photograph each at nyc_145 and edi_021 and two at llp_001; the blind second look could not tell.
+- **New:** further photographs and lead swaps need the same-tree look; bands and doubles are refused by `scripts/photo_checks.py`; a new photo rule must be run over the live pages once (data/photo-checks.json). Test: `scripts/test_photo_checks.py`.
+- **For Hidde:** Oakville (okv_001), Reelig Glen (rlg_001) and Fortingall (for_001) each show a photograph that came in with black bands, trimmed before this rule. Hold them and ask, or leave them?
+
 ## 2026-12-18 session: no more signs as cards in the Feed
 
 Hidde saw the board of the Auteuil terebinth as its own card in the Feed and asked for the best photograph of the tree instead, as on the tree's page. The Feed now shows, of the photographs somebody sent together, the one that leads the tree's page, and never a sign. A send with only a sign gets no card, because the alternative was another person's photograph under this person's name; the sign stays in the tree's gallery. 18 sign photographs already on the site were looked at and marked (`sign_subject`). About 30 older cards switch to the better photograph that already leads their page. Web and both apps read the same feed, so no app build is needed. The judge can no longer approve a photograph whose words name a sign without saying whether the sign is the subject. A share nobody has judged yet can still show a sign until the judge gets to it.

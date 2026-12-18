@@ -140,6 +140,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import people  # noqa: E402  account ids as codes in public files (2026-10-19)
+import photo_checks  # noqa: E402
 import ours  # noqa: E402
 import season_seen as seasons_seen  # noqa: E402  what a photo shows (2026-12-08)
 
@@ -360,7 +361,30 @@ def trim_black(im, dark=6, share=0.97, keep=0.4):
     return im.crop((left, top, right, bot))
 
 
+def trim_bands(im, keep=0.4):
+    """Plain bands of any colour on two opposite edges, cut off. Only reached
+    once their maker said yes (write_image refuses the file until then)."""
+    found = photo_checks.bars(im)
+    if not found:
+        return im
+    w, h = im.size
+    top, bottom, left, right = (x + 0.01 if x >= photo_checks.BAR else 0 for x in found)
+    if min(found[0], found[1]) < photo_checks.BAR:
+        top = bottom = 0
+    if min(found[2], found[3]) < photo_checks.BAR:
+        left = right = 0
+    if (1 - top - bottom) * (1 - left - right) < keep:
+        return im
+    return im.crop((round(left * w), round(top * h), round(w - right * w), round(h - bottom * h)))
+
+
 def write_image(src, dest):
+    """The reader's file, upright and at page size. Refuses one with plain
+    bands (photo_checks.NeedsALook): every route to a page goes through here,
+    a script written for one night included (2026-12-18, Tilaran)."""
+    problem = photo_checks.bar_problem(src, dest)
+    if problem:
+        raise photo_checks.NeedsALook(problem)
     try:
         from PIL import Image, ImageOps
     except ImportError:
@@ -372,7 +396,7 @@ def write_image(src, dest):
     im = ImageOps.exif_transpose(im)
     if im.mode not in ("RGB",):
         im = im.convert("RGB")
-    im = trim_black(im)
+    im = trim_bands(trim_black(im))
     w, h = im.size
     scale = LONG / max(w, h)
     if scale < 1:
@@ -1273,13 +1297,22 @@ def live_first(queue, today, really):
     photograph the lead through the back door. Those keep the old path and
     are judged within hours. Ours (`mine`) never go up by themselves
     (2026-09-07)."""
-    n = 0
+    n, shown = 0, None
     for e in queue:
         if (e.get("mine") or withheld(e) or not has_lead(e.get("current_photo"))
                 or in_strip(e) or is_lead(e)):
             continue
         src = os.path.join(ROOT, e["file"])
         if not os.path.exists(src):
+            continue
+        # Bands, or a picture another tree already shows: not live first. It
+        # stays in the queue for the judge, as Te Matua Ngahere's page should
+        # have done with a photograph of Tane Mahuta (2026-11-15 to 12-18).
+        shown = photo_checks.measured(photo_checks.live()) if shown is None else shown
+        wait = photo_checks.problem(src, e["city_slug"], e["tree_id"], e["sighting_id"],
+                                    e.get("user_id"), rows=shown)
+        if wait:
+            print(f"  WAITS   {e['tree_id']} {e['tree_name'][:40]}: {wait}")
             continue
         stem = f"{e['tree_id']}-{slugify(e['tree_name'])}"
         fname = f"{stem}-{e['sighting_id'][:8]}.jpg"
@@ -1554,6 +1587,10 @@ def main():
         src = os.path.join(ROOT, entry["file"])
         if not os.path.exists(src):
             print(f"  {sid}: file missing at {entry['file']}, run sightings_inbox.py again")
+            continue
+        wait = photo_checks.problem(src, entry["city_slug"], entry["tree_id"], sid, entry.get("user_id"))
+        if wait:
+            print(f"  REFUSED {entry['tree_id']} {entry['tree_name'][:40]}: {wait}. Left in the queue.")
             continue
         # A photograph already in the strip (live first) mailed them when it
         # went up; its promotion to the lead sends nothing more. queue_mail's

@@ -229,16 +229,7 @@
       },
       "girth_cm": 1030,
       "height_m": 26,
-      "photos": [
-        {
-          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/669764992/large.jpg",
-          "license": "CC BY 4.0",
-          "attribution": "Luke Padon, via iNaturalist",
-          "status": "approved",
-          "width": 768,
-          "height": 1024
-        }
-      ]
+      "verify_notes": "2026-12-18: a photograph came off this page (large.jpg): it shows a tall smooth plane inside a walled court, not the burred pollard on the street."
     },
     {
       "id": "ist_005",

@@ -28,7 +28,7 @@
         "sighting_id": "0b0d29fa-bc94-48a7-8014-4d103452c16d",
         "date": "2026-11-15"
       },
-      "verify_notes": "2026-11-15: published from a reader's app photograph and GPS fix (sighting 0b0d29fa) on Hidde's 2026-10-21 ruling that a good photograph with a GPS fix is not held. The photographs show one very thick multi-stemmed London plane in a raised ivy bed beside a gravel car park, with a floodlight on a limb. The reader gave a girth of 700 cm and an age of 250 years. The same reader's photographs had first been sent to the Ankerwycke Yew page, where they were held as the wrong tree. No register entry within 100 m and no encyclopaedia article within 300 m (scripts/corroborate.py). Ownership of the car park is not known; access says so and shows where the tree stands. The tree is clearly seen from the road verge in the photograph's background, but we could not confirm the ground is public.",
+      "verify_notes": "2026-11-15: published from a reader's app photograph and GPS fix (sighting 0b0d29fa) on Hidde's 2026-10-21 ruling that a good photograph with a GPS fix is not held. The photographs show one very thick multi-stemmed London plane in a raised ivy bed beside a gravel car park, with a floodlight on a limb. The reader gave a girth of 700 cm and an age of 250 years. The same reader's photographs had first been sent to the Ankerwycke Yew page, where they were held as the wrong tree. No register entry within 100 m and no encyclopaedia article within 300 m (scripts/corroborate.py). Ownership of the car park is not known; access says so and shows where the tree stands. The tree is clearly seen from the road verge in the photograph's background, but we could not confirm the ground is public. 2026-12-18: a photograph came off this page (e7bef8af-60a5-46a9-98a5-4f6fdec6f2b8-extra-2): it shows the second plane, beside the building.",
       "access": "The tree stands in a raised bed at the edge of a gravel car park off Ashford Road. We do not know who the car park belongs to or whether it is open to the public, so look for signs before you go in.",
       "photo": {
         "url": "https://ancienttrees.app/photos/mdb_001-the-baobab-plane-of-penenden-heath.jpg",
@@ -107,19 +107,6 @@
           "contributor_user_id": "p_48178e92fdea8f66a594fb70",
           "sighting_id": "0b0d29fa-bc94-48a7-8014-4d103452c16d-extra-3",
           "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
-          "season_seen": "green"
-        },
-        {
-          "url": "https://ancienttrees.app/photos/mdb_001-the-baobab-plane-of-penenden-heath-e7bef8af-x2.jpg",
-          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
-          "attribution": null,
-          "status": "approved",
-          "width": 1200,
-          "height": 1600,
-          "source": "contributor",
-          "contributor_user_id": "p_48178e92fdea8f66a594fb70",
-          "sighting_id": "e7bef8af-60a5-46a9-98a5-4f6fdec6f2b8-extra-2",
-          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
           "season_seen": "green"
         }
       ]

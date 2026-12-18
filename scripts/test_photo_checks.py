@@ -1,0 +1,125 @@
+#!/usr/bin/env python3
+"""The four gaps behind the Elephant-Trunk Fig of Tilaran (Hidde, 2026-12-18):
+a screenshot with plain bands went live, a lead was the fig next door, one
+picture stood on two trees, and new rules were never run over the old pages."""
+import json
+import os
+import random
+import shutil
+import sys
+import tempfile
+import unittest
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from PIL import Image, ImageFilter  # noqa: E402
+
+import lead_photo as lp  # noqa: E402
+import photo_checks as pc  # noqa: E402
+import sightings_publish as sp  # noqa: E402
+
+
+def scene(seed, size=(1200, 1600)):
+    """A picture with something everywhere, different for every seed."""
+    r = random.Random(seed)
+    im = Image.new("RGB", (24, 32))
+    im.putdata([tuple(r.randrange(256) for _ in range(3)) for _ in range(24 * 32)])
+    return im.resize(size, Image.BICUBIC).filter(ImageFilter.GaussianBlur(3))
+
+
+def banded(im, colour, share=0.1, sides=False):
+    out = im.copy()
+    w, h = im.size
+    if sides:
+        out.paste(colour, (0, 0, int(w * share), h))
+        out.paste(colour, (w - int(w * share), 0, w, h))
+    else:
+        out.paste(colour, (0, 0, w, int(h * share)))
+        out.paste(colour, (0, h - int(h * share), w, h))
+    return out
+
+
+class PhotoChecks(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp()
+        self.saved = pc.ROOT, pc.LEDGER, pc.CACHE
+        pc.ROOT = self.tmp
+        pc.LEDGER = os.path.join(self.tmp, "photo-checks.json")
+        pc.CACHE = os.path.join(self.tmp, "cache.json")
+        self.ledger({})
+
+    def tearDown(self):
+        pc.ROOT, pc.LEDGER, pc.CACHE = self.saved
+        shutil.rmtree(self.tmp)
+
+    def ledger(self, rules, allowed=()):
+        with open(pc.LEDGER, "w") as fh:
+            json.dump({"rules": rules, "allowed": list(allowed)}, fh)
+
+    def file(self, name, im, quality=90):
+        p = os.path.join(self.tmp, name)
+        im.save(p, "JPEG", quality=quality)
+        return p
+
+    def row(self, city, tid, n, path, reader=True):
+        return {"city": city, "id": tid, "n": n, "file": path, "url": "u/" + os.path.basename(path),
+                "reader": reader, "sid": None}
+
+    def test_bands_of_any_colour_are_seen_on_two_opposite_edges(self):
+        for colour in ((0, 0, 0), (255, 255, 255), (238, 180, 90)):
+            self.assertTrue(pc.bars(banded(scene(1), colour)), colour)
+            self.assertTrue(pc.bars(banded(scene(1), colour, sides=True)), colour)
+
+    def test_a_plain_sky_is_no_band(self):
+        im = scene(2)
+        im.paste((150, 190, 240), (0, 0, 1200, 500))
+        self.assertIsNone(pc.bars(im))
+        self.assertIsNone(pc.bars(scene(2)))
+
+    def test_no_route_writes_a_banded_file_until_its_maker_said_yes(self):
+        src, dest = self.file("abc.jpg", banded(scene(3), (0, 0, 0))), os.path.join(self.tmp, "out.jpg")
+        with self.assertRaises(pc.NeedsALook):
+            sp.write_image(src, dest)
+        self.assertFalse(os.path.exists(dest))
+        self.ledger({}, [{"rule": "bars", "photo": "abc", "why": "its maker said yes"}])
+        sp.write_image(src, dest)
+        self.assertIsNone(pc.bars(dest))
+
+    def test_the_same_picture_on_another_tree_is_found_after_a_resize(self):
+        a = self.file("a.jpg", scene(4))
+        b = self.file("b.jpg", scene(4).resize((375, 500)), quality=60)
+        rows = pc.measured([self.row("town", "twn_001", 0, a)])
+        self.assertIn("twn_001", pc.twin_problem(b, "town", "twn_002", rows=rows))
+        self.assertIsNone(pc.twin_problem(b, "town", "twn_001", rows=rows))
+        self.assertIsNone(pc.twin_problem(self.file("c.jpg", scene(5)), "town", "twn_002", rows=rows))
+
+    def test_the_live_pages_are_checked_and_the_line_names_the_place(self):
+        rows = pc.measured([self.row("town", "twn_001", 0, self.file("a.jpg", scene(6))),
+                            self.row("town", "twn_002", 1, self.file("b.jpg", scene(6), 70)),
+                            self.row("ville", "vil_001", 0, self.file("c.jpg", banded(scene(7), (9, 9, 9))))])
+        hits = pc.live_problems(rows)
+        self.assertEqual(len(hits), 2)
+        self.assertTrue(hits[0].startswith("ville/vil_001") and hits[1].startswith("town/twn_001"))
+
+    def test_a_rule_never_run_over_the_live_pages_is_refused(self):
+        self.ledger({"new rule": {"swept": None}})
+        self.assertIn("new rule", pc.live_problems([])[0])
+
+    def test_a_lead_is_not_swapped_without_the_same_tree_look(self):
+        new, files, answer = {"url": "u/x.jpg"}, lp._files, sp.blind_answer
+        part = ("the fork at head height", "left of the middle", "right of the middle")
+        try:
+            lp._files = lambda *a, **k: {}
+            sp.blind_answer = lambda key: None
+            self.assertIn("name a part", lp.swap_problem("town", "twn_001", new, [{}], ()))
+            self.assertIn("no blind look", lp.swap_problem("town", "twn_001", new, [{}], part))
+            sp.blind_answer = lambda key: {"same_tree": "no"}
+            self.assertIn("says no", lp.swap_problem("town", "twn_001", new, [{}], part))
+            sp.blind_answer = lambda key: {"same_tree": "yes", "anchor": {
+                "feature": "a forked trunk", "in_a": "left of the middle", "in_b": "right of the middle"}}
+            self.assertIsNone(lp.swap_problem("town", "twn_001", new, [{}], part))
+        finally:
+            lp._files, sp.blind_answer = files, answer
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -31,9 +31,10 @@
      "what": "blurred colour bars top and bottom, a shared export"
     },
     "3": {
-     "date": "2026-11-26",
-     "file": "tlr_001-the-elephant-trunk-fig-of-tilar-n-00fd8d2f-x3.jpg",
-     "verdict": "published"
+     "date": "2026-12-18",
+     "reason": "other_tree",
+     "verdict": "left_out",
+     "what": "the three figs behind the wall, which are tlr_002 and lead that page"
     }
    },
    "tree": "tilaran/tlr_001"
@@ -2536,14 +2537,16 @@
      "verdict": "published"
     },
     "2": {
-     "date": "2026-11-26",
-     "file": "var_003-the-cedar-of-the-university-campus-86a25f84-x2.jpg",
-     "verdict": "published"
+     "date": "2026-12-18",
+     "reason": "other_tree",
+     "verdict": "left_out",
+     "what": "the autumn beech, var_005, which it leads"
     },
     "3": {
-     "date": "2026-11-26",
-     "file": "var_003-the-cedar-of-the-university-campus-86a25f84-x3.jpg",
-     "verdict": "published"
+     "date": "2026-12-18",
+     "reason": "other_tree",
+     "verdict": "left_out",
+     "what": "the picnic-table cedars, var_004, which it leads"
     }
    },
    "tree": "varese/var_003"
@@ -2908,9 +2911,10 @@
   "9e9c5f14-9e15-4617-905b-61d19e0ee349": {
    "extras": {
     "1": {
-     "date": "2026-11-26",
-     "file": "kis_001-the-kapok-of-the-kisantu-botanic-garden-9e9c5f14-x1.jpg",
-     "verdict": "published"
+     "date": "2026-12-18",
+     "reason": "other_tree",
+     "verdict": "left_out",
+     "what": "a tree on stilt roots; a kapok has buttresses"
     }
    },
    "tree": "kisantu/kis_001"
@@ -3378,14 +3382,16 @@
      "what": "a visitor posing beside the trunk"
     },
     "2": {
-     "date": "2026-11-26",
-     "file": "mrs_001-a-cedar-of-the-meares-island-big-tree-trail-b41e05ce-x2.jpg",
-     "verdict": "published"
+     "date": "2026-12-18",
+     "reason": "other_tree",
+     "verdict": "left_out",
+     "what": "the torn-up roots of a fallen tree"
     },
     "3": {
-     "date": "2026-11-26",
-     "file": "mrs_001-a-cedar-of-the-meares-island-big-tree-trail-b41e05ce-x3.jpg",
-     "verdict": "published"
+     "date": "2026-12-18",
+     "reason": "other_tree",
+     "verdict": "left_out",
+     "what": "a young tree growing on an old stump"
     }
    },
    "tree": "meares-island/mrs_001"
@@ -4354,14 +4360,16 @@
   "df0d3965-9232-4870-95fe-5ec6d504830f": {
    "extras": {
     "1": {
-     "date": "2026-11-26",
-     "file": "gro_018-the-anwb-linden-of-wilhelminakade-df0d3965-x1.jpg",
-     "verdict": "published"
+     "date": "2026-12-18",
+     "reason": "other_tree",
+     "verdict": "left_out",
+     "what": "a low spreading park tree by the pond, not a street lime"
     },
     "2": {
-     "date": "2026-11-26",
-     "file": "gro_018-the-anwb-linden-of-wilhelminakade-df0d3965-x2.jpg",
-     "verdict": "published"
+     "date": "2026-12-18",
+     "reason": "other_tree",
+     "verdict": "left_out",
+     "what": "a low spreading park tree by the pond, not a street lime"
     }
    },
    "tree": "groningen/gro_018"
@@ -4519,9 +4527,10 @@
      "verdict": "already_live"
     },
     "2": {
-     "date": "2026-11-26",
-     "file": "mdb_001-the-baobab-plane-of-penenden-heath-e7bef8af-x2.jpg",
-     "verdict": "published"
+     "date": "2026-12-18",
+     "reason": "other_tree",
+     "verdict": "left_out",
+     "what": "the second plane, beside the building"
     },
     "3": {
      "date": "2026-11-26",
@@ -4947,9 +4956,10 @@
   "f1faa5f9-5750-4863-8920-2ce31bf5d01a": {
    "extras": {
     "1": {
-     "date": "2026-11-26",
-     "file": "thl_001-the-twisted-beech-of-the-trollskogen-f1faa5f9-x1.jpg",
-     "verdict": "published"
+     "date": "2026-12-18",
+     "reason": "other_tree",
+     "verdict": "left_out",
+     "what": "the hollow lime of Saulkrasti in Latvia, slk_001, which it leads"
     },
     "2": {
      "date": "2026-12-03",
@@ -5072,14 +5082,16 @@
      "verdict": "already_live"
     },
     "2": {
-     "date": "2026-11-26",
-     "file": "cah_001-the-broken-oak-of-the-castle-howard-car-park-f7d1128b-x2.jpg",
-     "verdict": "published"
+     "date": "2026-12-18",
+     "reason": "other_tree",
+     "verdict": "left_out",
+     "what": "a whole oak standing between the parked cars, not the one with the broken top"
     },
     "3": {
-     "date": "2026-11-26",
-     "file": "cah_001-the-broken-oak-of-the-castle-howard-car-park-f7d1128b-x3.jpg",
-     "verdict": "published"
+     "date": "2026-12-18",
+     "reason": "other_tree",
+     "verdict": "left_out",
+     "what": "the Twisting Oak, cah_002, which it leads"
     }
    },
    "tree": "castle-howard/cah_001"

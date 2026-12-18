@@ -31,7 +31,7 @@
         "sighting_id": "b41e05ce-7f7e-4aeb-a19e-e1c252662378",
         "date": "2026-11-17"
       },
-      "verify_notes": "2026-11-17 night run: a reader's app photograph with a GPS fix on the Big Tree Trail, Meares Island, showing a large double-trunked cedar with two people for scale. Which named tree it is was not established: the Hanging Garden Tree (about 18.3 m circumference, per tourism pages) is the trail's best known, but the photograph is not identified as it, so the entry is named for the trail and carries no age or girth. Trail details from Lonely Planet, Tourism Tofino and Tofino Hiking; management by the Tla-o-qui-aht Tribal Parks guardians. The reader's note text was generic and is not quoted. Pin is the reader's GPS fix: confirmed.",
+      "verify_notes": "2026-11-17 night run: a reader's app photograph with a GPS fix on the Big Tree Trail, Meares Island, showing a large double-trunked cedar with two people for scale. Which named tree it is was not established: the Hanging Garden Tree (about 18.3 m circumference, per tourism pages) is the trail's best known, but the photograph is not identified as it, so the entry is named for the trail and carries no age or girth. Trail details from Lonely Planet, Tourism Tofino and Tofino Hiking; management by the Tla-o-qui-aht Tribal Parks guardians. The reader's note text was generic and is not quoted. Pin is the reader's GPS fix: confirmed. 2026-12-18: a photograph came off this page (b41e05ce-7f7e-4aeb-a19e-e1c252662378-extra-2): it shows the torn-up roots of a fallen tree. 2026-12-18: a photograph came off this page (b41e05ce-7f7e-4aeb-a19e-e1c252662378-extra-3): it shows a young tree growing on an old stump.",
       "access": "Free to see from the boardwalk, but reached only by water taxi from Tofino; the trail is managed by the Tla-o-qui-aht Tribal Parks guardians, so check current rules and any fee.",
       "photo": {
         "url": "https://ancienttrees.app/photos/mrs_001-a-cedar-of-the-meares-island-big-tree-trail.jpg",
@@ -53,33 +53,7 @@
         "source": "a reader's app photograph",
         "date": "2026-11-17",
         "note": "The reader placed this pin on the map by hand in the app (its submission says so); not a GPS fix, so approximate until a fix or a sighting confirms it (session 2026-11-20; it had been labelled a GPS fix)."
-      },
-      "photos": [
-        {
-          "url": "https://ancienttrees.app/photos/mrs_001-a-cedar-of-the-meares-island-big-tree-trail-b41e05ce-x2.jpg",
-          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
-          "attribution": null,
-          "status": "approved",
-          "width": 720,
-          "height": 431,
-          "source": "contributor",
-          "contributor_user_id": "p_f127bf781505453e3305184d",
-          "sighting_id": "b41e05ce-7f7e-4aeb-a19e-e1c252662378-extra-2",
-          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
-        },
-        {
-          "url": "https://ancienttrees.app/photos/mrs_001-a-cedar-of-the-meares-island-big-tree-trail-b41e05ce-x3.jpg",
-          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
-          "attribution": null,
-          "status": "approved",
-          "width": 431,
-          "height": 720,
-          "source": "contributor",
-          "contributor_user_id": "p_f127bf781505453e3305184d",
-          "sighting_id": "b41e05ce-7f7e-4aeb-a19e-e1c252662378-extra-3",
-          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
-        }
-      ]
+      }
     }
   ],
   "question_meta": "The Big Tree Trail on Meares Island near Tofino: a boardwalk among old-growth redcedars said to be up to 1,500 years old.",

@@ -16,8 +16,20 @@ So the choice is made among the unique photographs; a stock photograph leads
 only when none of them shows the tree to recognise.
 
     python3 scripts/lead_photo.py --list               trees whose lead reads as a close-up while the gallery holds more
-    python3 scripts/lead_photo.py --swap <city> <tree id> <n> "why"
+    python3 scripts/lead_photo.py --compare <city> <tree id> <n>
+                                                       the sheet for the trunk-blind agent, gallery photo n against the rest
+    python3 scripts/lead_photo.py --swap <city> <tree id> <n> "why" "<part of the tree>" "<where in n>" "<where in the old lead>"
                                                        makes gallery photo n (1 = first) the lead; the old lead goes first in the gallery
+
+THE SAME TREE FIRST (2026-12-18, the Elephant-Trunk Fig of Tilaran): a lead
+with plain bands was swapped for "the fig roots filling the frame", which were
+the fig next door. The whole page was then about another tree. So a swap names
+a part of the tree seen in both photographs, and the trunk-blind agent, who
+sees only the --compare sheet, must agree. A lead that shows no trunk (a sign,
+a bark close-up: "sign", "close_up" or "night" in place of the part) has
+nothing to compare; then the blind look goes against the other photographs, or
+is not asked when there are none. Bands and a picture another tree
+shows are refused (photo_checks.py).
 
 --list reads the lead's own note, so it only names trees to LOOK at; the
 pixels decide (CLAUDE.md "Look at the pixels before approving").
@@ -29,6 +41,7 @@ import sys
 from datetime import date
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "scripts"))
 CITIES = os.path.join(ROOT, "data", "cities")
 
 CLOSE_UP = re.compile(r"(close-?up|detail of|the (furrowed |deep |red |purple-red )?bark of|"
@@ -57,7 +70,64 @@ def is_unique(p):
             or "used with permission" in lic)
 
 
-def swap(city, tree_id, n, why):
+NO_TRUNK = ("close_up", "sign", "night")
+
+
+def _files(city, tree_id, cities=None):
+    import photo_checks
+    return {r["n"]: r for r in photo_checks.live(cities or CITIES) if (r["city"], r["id"]) == (city, tree_id)}
+
+
+def blind_key(url):
+    return "lead:" + (url or "").rsplit("/", 1)[-1]
+
+
+def compare(city, tree_id, n):
+    """Gallery photograph n as A and the rest of the page as B, for the blind look."""
+    import sightings_publish as sp
+    rows = _files(city, tree_id)
+    if n not in rows:
+        sys.exit(f"lead_photo: {tree_id} shows no gallery photograph {n} that we hold a copy of")
+    rest = [r for k, r in sorted(rows.items()) if k != n][:5]
+    if not rest:
+        sys.exit(f"lead_photo: {tree_id} has nothing to compare it with")
+    out = sp._sheet([("A", rows[n]["file"])] + [(f"B{i}", r["file"]) for i, r in enumerate(rest, 1)],
+                    os.path.join(sp.blind_dir(), sp.blind_code(blind_key(rows[n]["url"])) + ".jpg"))
+    print(f"lead_photo: give the trunk-blind agent only {os.path.relpath(out, ROOT)}")
+    return 0
+
+
+def swap_problem(city, tree_id, new, others, anchor):
+    """Why this photograph may not lead the page, or None."""
+    import photo_checks
+    import sightings_publish as sp
+    url = new.get("url") or ""
+    f = next((r["file"] for r in _files(city, tree_id).values() if r["url"] == url), None)
+    if f:
+        wait = photo_checks.problem(f, city, tree_id, new.get("sighting_id") or "", names=(url,))
+        if wait:
+            return wait
+    if not anchor:
+        return ("name a part of the tree seen in both photographs: --swap ... \"why\" \"<part>\" "
+                "\"<where in the new>\" \"<where in the old>\", or close_up, sign or night when the old "
+                "lead shows no trunk")
+    if anchor[0] not in NO_TRUNK:
+        said = dict(zip(("feature", "in_new", "in_old"), anchor))
+        problem = sp._anchor_problem(said, "in_new", "in_old", "a swap")
+        if problem:
+            return problem
+    elif not others:
+        return None
+    blind = sp.blind_answer(blind_key(url))
+    if not blind:
+        return "no blind look yet: lead_photo.py --compare, then the trunk-blind agent on that sheet only"
+    if (blind.get("same_tree") or "").lower() != "yes":
+        return (f"the blind look says {blind.get('same_tree') or 'nothing'}: the lead stays, and a plain "
+                "'no' means one of the two photographs is on the wrong page")
+    return sp._anchor_problem(blind.get("anchor"), "in_a", "in_b", "the blind look")
+
+
+def swap(city, tree_id, n, why, anchor=()):
     path = os.path.join(CITIES, f"{city}.json")
     doc, indent = load(path)
     tree = next((t for t in doc.get("trees", []) if t.get("id") == tree_id), None)
@@ -72,6 +142,9 @@ def swap(city, tree_id, n, why):
     if is_unique(old) and not is_unique(new):
         sys.exit("lead_photo: the lead is unique to us and this one is stock; "
                  "only a unique lead keeps the page in Google (see the docstring)")
+    problem = swap_problem(city, tree_id, new, [x for x in gallery if x.get("status") in (None, "approved")], anchor)
+    if problem:
+        sys.exit(f"lead_photo: {problem}")
     new = dict(new, status="approved")
     new["lead_since"] = {"date": date.today().isoformat(), "why": why}
     tree["photo"] = new
@@ -112,8 +185,10 @@ def listing():
 def main(argv):
     if argv[:1] == ["--list"]:
         return listing()
-    if argv[:1] == ["--swap"] and len(argv) == 5:
-        return swap(argv[1], argv[2], int(argv[3]), argv[4])
+    if argv[:1] == ["--compare"] and len(argv) == 4:
+        return compare(argv[1], argv[2], int(argv[3]))
+    if argv[:1] == ["--swap"] and len(argv) >= 5:
+        return swap(argv[1], argv[2], int(argv[3]), argv[4], argv[5:8])
     print(__doc__)
     return 2
 

@@ -218,7 +218,7 @@
         "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
       },
       "curation_status": "flagged",
-      "verify_notes": "2026-11-26 reader judge: sent by a reader (86a25f84-ea89-44ef-bc1c-08815d28a3a4, through the app). Photograph viewed: the whole cedar on a campus lawn, a single dark trunk opening into upswept limbs and a broad blue-grey crown, a pale green building and parked cars behind, overcast daylight, colour; the three extras show its trunk over a carpet of copper beech leaves and the neighbouring cedars above picnic tables. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Cedar of Lebanon in Varese', species 'Cedar of Lebanon', note 'University Campus'. Species left at genus: the glaucous foliage and ascending limbs suggest Cedrus atlantica, the reader says Cedrus libani; the page asks. No register entry within 100 m. 2026-11-26 reader judge: the var_005 reader replied by mail (feedback 1707) that the campus was originally a psychiatric hospital from the early 1900s; added to the stories of var_003, var_004 and var_005 as the reader's word, paraphrased, not quoted.",
+      "verify_notes": "2026-11-26 reader judge: sent by a reader (86a25f84-ea89-44ef-bc1c-08815d28a3a4, through the app). Photograph viewed: the whole cedar on a campus lawn, a single dark trunk opening into upswept limbs and a broad blue-grey crown, a pale green building and parked cars behind, overcast daylight, colour; the three extras show its trunk over a carpet of copper beech leaves and the neighbouring cedars above picnic tables. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Cedar of Lebanon in Varese', species 'Cedar of Lebanon', note 'University Campus'. Species left at genus: the glaucous foliage and ascending limbs suggest Cedrus atlantica, the reader says Cedrus libani; the page asks. No register entry within 100 m. 2026-11-26 reader judge: the var_005 reader replied by mail (feedback 1707) that the campus was originally a psychiatric hospital from the early 1900s; added to the stories of var_003, var_004 and var_005 as the reader's word, paraphrased, not quoted. 2026-12-18: a photograph came off this page (86a25f84-ea89-44ef-bc1c-08815d28a3a4-extra-2): it shows the autumn beech, var_005, which it leads. 2026-12-18: a photograph came off this page (86a25f84-ea89-44ef-bc1c-08815d28a3a4-extra-3): it shows the picnic-table cedars, var_004, which it leads.",
       "photo": {
         "url": "https://ancienttrees.app/photos/var_003-cedar-of-the-university-campus.jpg",
         "license": "Provided by a reader through Ancient Trees, all rights reserved",
@@ -245,30 +245,6 @@
           "contributor_user_id": "p_df9da2fa289e6fdaa8b541de",
           "sighting_id": "86a25f84-ea89-44ef-bc1c-08815d28a3a4-extra-1",
           "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
-        },
-        {
-          "url": "https://ancienttrees.app/photos/var_003-the-cedar-of-the-university-campus-86a25f84-x2.jpg",
-          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
-          "attribution": null,
-          "status": "approved",
-          "width": 1200,
-          "height": 1600,
-          "source": "contributor",
-          "contributor_user_id": "p_df9da2fa289e6fdaa8b541de",
-          "sighting_id": "86a25f84-ea89-44ef-bc1c-08815d28a3a4-extra-2",
-          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
-        },
-        {
-          "url": "https://ancienttrees.app/photos/var_003-the-cedar-of-the-university-campus-86a25f84-x3.jpg",
-          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
-          "attribution": null,
-          "status": "approved",
-          "width": 1200,
-          "height": 1600,
-          "source": "contributor",
-          "contributor_user_id": "p_df9da2fa289e6fdaa8b541de",
-          "sighting_id": "86a25f84-ea89-44ef-bc1c-08815d28a3a4-extra-3",
-          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
       ]
     },

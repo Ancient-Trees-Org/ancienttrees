@@ -82,19 +82,6 @@
       },
       "photos": [
         {
-          "url": "https://ancienttrees.app/photos/der_001-boab-prison-tree-86314456.jpg",
-          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
-          "attribution": null,
-          "status": "approved",
-          "width": 1600,
-          "height": 1200,
-          "taken_month": 10,
-          "source": "contributor",
-          "contributor_user_id": "p_f87e49ff8c6e119f0836c2fb",
-          "sighting_id": "86314456-dad2-4cf1-b3aa-a0b3046022fb",
-          "note": "Photographed by a reader and sent through the app (2026-10-24); a viewing pass approved it on 2026-11-22: Looked at the pixels: the whole boab from the car park, its vast swollen grey trunk and low sideways limb inside the post-and-wire fence, the small sign on its post in front, bare crown with fresh leaves, red earth and blue sky in daylight. A different, wider frame than the lead, so it goes into the gallery. Its GPS sits about 80 km off, so it moves no pin (ours is confirmed). Species seen: swollen bottle trunk with smooth grey bark, palmate leaves on a few shoots, hanging woody nuts: a boab, Adansonia gregorii. Fits the description: huge hollow trunk ringed by a post-and-wire fence with signage beside the road, exactly as the recognition line says.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
-        },
-        {
           "url": "https://ancienttrees.app/photos/der_001-boab-prison-tree-121e99a2.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
           "attribution": null,
@@ -179,7 +166,7 @@
           "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
       ],
-      "verify_notes": "2026-11-22: reader report 1000127 (correction) says it is estimated at 1,500 years, not 500; added to the page as a reader's estimate beside the 1905 figure, no source given."
+      "verify_notes": "2026-11-22: reader report 1000127 (correction) says it is estimated at 1,500 years, not 500; added to the page as a reader's estimate beside the 1905 figure, no source given. 2026-12-18: a photograph came off this page (86314456-dad2-4cf1-b3aa-a0b3046022fb): it shows another boab, photographed 80 km from the Prison Tree by its own GPS fix."
     }
   ]
 }

@@ -2270,6 +2270,16 @@
    "status": "open",
    "found_by": "reader",
    "reader_line": "it is now easier to see that a tree's photograph opens full screen, where you can pinch to zoom in"
+  },
+  {
+   "id": "ESC-2026-12-18-a-screenshot-and-a-neighbour-tree-s-phot",
+   "surface": "WEB",
+   "kind": "BUG",
+   "file": "scripts/reader_extras.py:277",
+   "summary": "A screenshot and a neighbour tree's photograph stood on the Elephant-Trunk Fig of Tilaran; 17 more photographs were on a wrong page",
+   "first_seen": "2026-12-18",
+   "status": "open",
+   "found_by": "hidde"
   }
  ]
 }

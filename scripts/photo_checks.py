@@ -1,0 +1,322 @@
+#!/usr/bin/env python3
+"""What a machine can see in a photograph before and after it goes up.
+
+2026-12-18 (Hidde, the Elephant-Trunk Fig of Tilaran: "how come so many things
+went wrong?"): the page's gallery photograph carried plain bands above and
+below, a screenshot by our own rule, and its lead was the fig next door, the
+same shot that tree led with. Every step had a person or an agent who should
+have seen it; none of them was asked by a script. Two rules here, both blind
+to what a judge wrote:
+
+  bars  plain bands along two opposite edges: a screenshot or a picture saved
+        from somewhere else. It waits for its maker's yes
+        (BRIEF_READER_JUDGE.md "A screenshot waits for its maker's yes").
+        Measured on the file as sent, BEFORE trim_black() cuts black ones off:
+        that trim hid the evidence for a month.
+  twin  the same picture, or nearly, on two trees (or sent for two trees by
+        one reader): one of the two pages is wrong. It waits until somebody
+        looked at both.
+
+    python3 scripts/photo_checks.py --live              both rules over everything live (exit 1 on a hit)
+    python3 scripts/photo_checks.py --file <image>...   the bands on these files
+    python3 scripts/photo_checks.py --allow bars <photo or sighting id> "<their yes, or what the bands are>"
+    python3 scripts/photo_checks.py --allow twin <photo or sighting id> "<why both pages may show it>"
+
+A NEW RULE FOR PHOTOGRAPHS IS RUN ONCE OVER WHAT IS LIVE ALREADY. The
+screenshot rule came on 2026-11-26 and the same-trunk rule on 2026-12-17;
+nobody ran either over the pages, and 18 photographs sat there wrong. So every
+photo rule is a row in data/photo-checks.json with the day it was run over all
+live photographs (`swept`), and preflight refuses a row without one.
+
+The fingerprint is a difference hash of 16 by 16: the same picture differs by
+0 to 7 of 256, the nearest pair of different pictures on 2026-12-18 by 61, so
+40 is well clear of both. The bands need two opposite edges: plain sky along
+the top alone is ordinary.
+"""
+import glob
+import json
+import os
+import sys
+from concurrent.futures import ThreadPoolExecutor
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+sys.path.insert(0, HERE)
+
+LEDGER = os.path.join(ROOT, "data", "photo-checks.json")
+CACHE = os.path.join(ROOT, "out", "tmp", "photo-fingerprints.json")
+TWIN = 40          # of 256 bits
+FLAT = 2.2         # a row whose colours vary less than this is a band
+BAR = 0.015        # the share of the side a band must cover, on both edges
+
+
+class NeedsALook(ValueError):
+    """A photograph that may not be written until somebody looked."""
+
+
+def _open(src):
+    from PIL import Image, ImageOps
+    im = Image.open(src)
+    im.draft("RGB", (500, 500))
+    return ImageOps.exif_transpose(im).convert("RGB")
+
+
+def bars(src):
+    """(top, bottom, left, right) shares of the picture that are plain bands,
+    or None when no two opposite edges both carry one."""
+    from PIL import Image, ImageStat
+    im = src if hasattr(src, "size") else _open(src)
+    def run(m):
+        w, h = m.size
+        def flat(y):
+            return max(ImageStat.Stat(m.crop((2, y, w - 2, y + 1))).stddev) < FLAT
+        a = next((y for y in range(h) if not flat(y)), h)
+        b = next((y for y in range(h) if not flat(h - 1 - y)), h)
+        return a / h, b / h
+    top, bottom = run(im.resize((100, 200), Image.BILINEAR))
+    if top >= 1:      # one plain colour: no photograph, and no bands either
+        return None
+    # Turned a quarter left: the right edge is on top now.
+    right, left = run(im.rotate(90, expand=True).resize((100, 200), Image.BILINEAR))
+    if min(top, bottom) >= BAR or min(left, right) >= BAR:
+        return top, bottom, left, right
+    return None
+
+
+def fingerprint(src):
+    """256 bits that stay the same when a picture is resized or re-saved."""
+    from PIL import Image
+    im = src if hasattr(src, "size") else _open(src)
+    g = im.convert("L").resize((17, 16), Image.BILINEAR).tobytes()
+    v = 0
+    for y in range(16):
+        for x in range(16):
+            v = v << 1 | (g[y * 17 + x] > g[y * 17 + x + 1])
+    return v
+
+
+def apart(a, b):
+    return bin(a ^ b).count("1")
+
+
+def ledger():
+    try:
+        with open(LEDGER, encoding="utf-8") as fh:
+            return json.load(fh)
+    except FileNotFoundError:
+        return {"rules": {}, "allowed": []}
+
+
+def allowed(rule, *names):
+    """The ledger row that lets one of these names (a file name, a sighting
+    id, an extra's "<sid>-extra-<n>") through this rule, or None."""
+    want = {os.path.splitext(os.path.basename(str(n)))[0].lower() for n in names if n}
+    for r in ledger().get("allowed", []):
+        if r.get("rule") == rule and r.get("photo", "").lower() in want:
+            return r
+    return None
+
+
+def allow(rule, name, why):
+    import datetime
+    doc = ledger()
+    if rule not in ("bars", "twin") or len(why.strip()) < 12:
+        sys.exit("photo_checks: --allow bars|twin <photo or sighting id> \"why, in a sentence\"")
+    key = os.path.splitext(os.path.basename(name))[0]
+    doc.setdefault("allowed", []).append(
+        {"rule": rule, "photo": key, "why": why.strip(), "date": datetime.date.today().isoformat()})
+    with open(LEDGER, "w", encoding="utf-8") as fh:
+        json.dump(doc, fh, ensure_ascii=False, indent=1)
+        fh.write("\n")
+    print(f"photo_checks: {key} may pass the {rule} rule")
+    return 0
+
+
+def live(cities=None, photos=None):
+    """Every photograph shown on a page that we hold a copy of."""
+    cities = cities or os.path.join(ROOT, "data", "cities")
+    photos = photos or os.path.join(ROOT, "site", "public", "photos")
+    try:
+        with open(os.path.join(ROOT, "data", "photo-manifest.json"), encoding="utf-8") as fh:
+            man = json.load(fh)["photos"]
+    except FileNotFoundError:
+        man = {}
+    out = []
+    for path in sorted(glob.glob(os.path.join(cities, "*.json"))):
+        slug = os.path.basename(path)[:-5]
+        with open(path, encoding="utf-8") as fh:
+            trees = json.load(fh).get("trees", [])
+        for t in trees:
+            for n, b in enumerate([t.get("photo") or {}] + list(t.get("photos") or [])):
+                url = (b or {}).get("url")
+                if not url or b.get("status") not in (None, "approved", "found_needs_check"):
+                    continue
+                f = os.path.join(photos, url.rsplit("/", 1)[-1])
+                if "/photos/" not in url or url in man or not os.path.exists(f):
+                    f = next((p for p in (os.path.join(photos, f"{man[url]['base']}-{w}.jpg")
+                                          for w in sorted(man[url].get("widths", [])) if w >= 250)
+                              if os.path.exists(p)), None) if url in man else None
+                if f:
+                    out.append({"city": slug, "id": t.get("id"), "n": n, "file": f, "url": url,
+                                "reader": b.get("source") == "contributor", "sid": b.get("sighting_id")})
+    return out
+
+
+def _cached():
+    try:
+        with open(CACHE, encoding="utf-8") as fh:
+            return json.load(fh)
+    except (FileNotFoundError, ValueError):
+        return {}
+
+
+def measured(rows):
+    """The same rows with `print` (fingerprint) and, for a reader's, `bars`.
+    Kept beside the file's size, so a second run takes no time."""
+    known, new = _cached(), {}
+    def one(r):
+        st = os.stat(r["file"])
+        key = f"{os.path.basename(r['file'])}:{st.st_size}:{int(r['reader'])}"
+        if key not in known:
+            try:
+                im = _open(r["file"])
+                new[key] = [format(fingerprint(im), "x"), bars(im) if r["reader"] else None]
+            except OSError:
+                return None
+        v = known.get(key) or new[key]
+        return dict(r, print=int(v[0], 16), bars=v[1])
+    with ThreadPoolExecutor(os.cpu_count() or 4) as ex:
+        out = [r for r in ex.map(one, rows) if r]
+    if new:
+        os.makedirs(os.path.dirname(CACHE), exist_ok=True)
+        tmp = f"{CACHE}.{os.getpid()}"
+        with open(tmp, "w", encoding="utf-8") as fh:
+            json.dump(dict(known, **new), fh)
+        os.replace(tmp, CACHE)
+    return out
+
+
+def bar_problem(src, *names):
+    """Why this file may not go up as it was sent, or None."""
+    b = bars(src)
+    if not b or allowed("bars", src if isinstance(src, str) else None, *names):
+        return None
+    where = "above and below" if min(b[0], b[1]) >= BAR else "on both sides of"
+    return (f"plain bands {where} it: a screenshot or a picture saved from somewhere else. Hold it "
+            "(doubt_photo, scripts/hold_reply.py) until its maker says yes; after that yes, or when you "
+            "looked and they are part of the scene: photo_checks.py --allow bars <sighting id> \"...\"")
+
+
+def sent_by(user, sid):
+    """[(label, city/tree or None, file)] of everything else this reader sent
+    that is on this machine, from the leads and the queue."""
+    if not user:
+        return []
+    import people
+    me = user if people.is_ref(user) else people.ref(user)
+    out = []
+    done = _json("data", "sightings-processed.json").get("done", {})
+    rows = [(x, None) for x in _json("data", "leads", "_sightings.json").get("leads", [])]
+    rows += [(x, f"{x.get('city_slug')}/{x.get('tree_id')}") for x in _json("data", "sighting-queue.json").get("queue", [])]
+    for x, tree in rows:
+        who, other = x.get("user_id"), x.get("sighting_id")
+        if not who or not other or other.lower() == sid.lower():
+            continue
+        if (who if people.is_ref(who) else people.ref(who)) != me:
+            continue
+        d = done.get(other) or {}
+        tree = x.get("published_as") or (f"{d['city_slug']}/{d['tree_id']}" if d.get("city_slug") else tree)
+        for f in glob.glob(os.path.join(ROOT, "out", "sightings", f"{other}*.jpg")):
+            out.append((f"their other sending {other[:8]}", tree, f))
+    return out
+
+
+def _json(*parts):
+    try:
+        with open(os.path.join(ROOT, *parts), encoding="utf-8") as fh:
+            return json.load(fh)
+    except FileNotFoundError:
+        return {}
+
+
+def twin_problem(src, city, tree_id, sid="", user=None, names=(), rows=None):
+    """Why this picture may not go on this tree, or None: another tree already
+    shows it, or the same reader sent it for another tree."""
+    if allowed("twin", src, sid, *names):
+        return None
+    mine = fingerprint(src)
+    here = f"{city}/{tree_id}"
+    for r in (rows if rows is not None else measured(live())):
+        if f"{r['city']}/{r['id']}" != here and apart(mine, r["print"]) <= TWIN:
+            return _twin_words(f"{r['city']}/{r['id']}", r["file"])
+    for label, tree, f in sent_by(user, (sid or "").split("-extra-")[0]):
+        if tree == here:
+            continue
+        try:
+            same = apart(mine, fingerprint(f)) <= TWIN
+        except OSError:
+            continue
+        if same:
+            return _twin_words(f"{label} ({tree or 'a tree still waiting'})", f)
+    return None
+
+
+def _twin_words(where, f):
+    return (f"the same picture is at {where}: {os.path.relpath(f, ROOT)}. One of the two is the wrong tree: look "
+            "at both, put it on the right one only (the other: other_tree), or when both may show it: "
+            "photo_checks.py --allow twin <sighting id> \"why\"")
+
+
+def problem(src, city, tree_id, sid="", user=None, names=(), rows=None):
+    return (bar_problem(src, sid, *names)
+            or twin_problem(src, city, tree_id, sid, user, names, rows))
+
+
+def live_problems(rows=None):
+    """Both rules over everything that is on a page, and the rules nobody ran
+    over the pages yet. Each line starts with the place, so one faulty place
+    is held and the site goes on (hold_places.py)."""
+    rows = measured(live()) if rows is None else rows
+    out = []
+    for r in rows:
+        if r.get("bars") and not allowed("bars", r["file"], r["url"], r["sid"]):
+            out.append(f"{r['city']}/{r['id']}: photograph {r['n']} ({os.path.basename(r['file'])}) has plain "
+                       "bands along two edges, a screenshot by our rule. Take it off and ask its maker, or "
+                       "photo_checks.py --allow bars")
+    for i, a in enumerate(rows):
+        for b in rows[i + 1:]:
+            if apart(a["print"], b["print"]) > TWIN or (a["city"], a["id"]) == (b["city"], b["id"]):
+                continue
+            if allowed("twin", a["file"], a["url"], a["sid"], b["file"], b["url"], b["sid"]):
+                continue
+            out.append(f"{a['city']}/{a['id']}: photograph {a['n']} is the same picture as {b['city']}/{b['id']} "
+                       f"photograph {b['n']} ({os.path.basename(a['file'])}, {os.path.basename(b['file'])}). One "
+                       "page shows the wrong tree: look, and take it off that one")
+    for name, r in ledger().get("rules", {}).items():
+        if not r.get("swept"):
+            out.append(f"data/photo-checks.json: the photo rule '{name}' was never run over the photographs that "
+                       "are live. Run it once, fix what it finds, write the day in `swept`")
+    return out
+
+
+def main(argv):
+    if argv[:1] == ["--allow"] and len(argv) == 4:
+        return allow(argv[1], argv[2], argv[3])
+    if argv[:1] == ["--file"] and argv[1:]:
+        for f in argv[1:]:
+            b = bars(f)
+            print(f"{f}: " + ("bands " + ", ".join(f"{x:.1%}" for x in b) if b else "no bands"))
+        return 0
+    if argv[:1] == ["--live"]:
+        rows = measured(live())
+        hits = live_problems(rows)
+        for line in hits:
+            print("  " + line)
+        print(f"photo_checks: {len(rows)} live photographs, {len(hits)} to look at")
+        return 1 if hits else 0
+    print(__doc__)
+    return 2
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

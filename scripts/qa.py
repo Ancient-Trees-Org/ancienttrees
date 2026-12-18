@@ -1238,6 +1238,23 @@ def check_a_new_photo_is_the_same_trunk():
     return []
 
 
+def check_photographs_are_compared_by_a_script_too():
+    """Plain bands wait for their maker's yes, one picture never stands on two
+    trees, and a further photograph or a new lead is compared with the page
+    first, on every route: scripts/test_photo_checks.py and
+    scripts/test_reader_extras.py (no network). Hidde, 2026-12-18, the
+    Elephant-Trunk Fig of Tilaran ("Yes, do it all"). Removing this needs Hidde."""
+    import subprocess
+    root = Path(__file__).resolve().parent.parent
+    out = []
+    for name in ("test_photo_checks.py", "test_reader_extras.py"):
+        r = subprocess.run([sys.executable, str(root / "scripts" / name)],
+                           capture_output=True, text=True, cwd=root, timeout=120)
+        if r.returncode:
+            out.append("scripts/%s fails: %s" % (name, (r.stdout + r.stderr).strip()[-400:]))
+    return out
+
+
 def check_one_faulty_place_never_stops_the_site():
     """deploy.yml runs its four gates through scripts/hold_places.py, so a
     fault in one place holds that place and not the site (Hidde, 2026-12-15,
@@ -6419,6 +6436,7 @@ def main():
         check_a_readers_lead_is_never_lost,
         check_a_replaced_lead_is_the_same_tree,
         check_a_new_photo_is_the_same_trunk,
+        check_photographs_are_compared_by_a_script_too,
         check_one_faulty_place_never_stops_the_site,
         check_sign_in_buttons_never_grey_while_one_works,
         check_the_copyright_route_holds,

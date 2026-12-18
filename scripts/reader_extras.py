@@ -25,6 +25,9 @@ its own, recorded in data/reader-extras.json:
     python3 scripts/reader_extras.py --status            what waits, per tree
     python3 scripts/reader_extras.py --sheet DIR         contact sheets of what waits, to LOOK at
     python3 scripts/reader_extras.py --leave SID N REASON "what it shows"
+    python3 scripts/reader_extras.py --same SID N "the fork at head height" "where in this one" "where in the lead"
+    python3 scripts/reader_extras.py --same SID N close_up|sign|night
+                                                         it shows the same tree as the lead, and by what
     python3 scripts/reader_extras.py --sign SID N        after --apply: this one shows the sign, not the tree
                                                          (never the lead, never the Feed's picture)
     python3 scripts/reader_extras.py --apply [--only SID] publish everything that waits
@@ -36,6 +39,15 @@ ask to be shown, or a screenshot (BRIEF_READER_JUDGE.md "A screenshot waits
 for its maker's yes"). Everything else goes up: a weaker frame than the lead
 is never a reason (Hidde, 2026-11-06: "we should embrace all user generated
 content").
+
+THE SAME TREE, SAID PER PHOTOGRAPH (Hidde, 2026-12-18, "Yes, do it all"): a
+reader on a walk photographs the next tree too, and until that day
+--apply put every further photograph on the first tree's page: the Twisting
+Oak on the Broken Oak's, a Latvian lime on a Swedish beech's, twelve in all.
+So --sheet lays the lead beside each, and --apply publishes nothing without
+its --same: a part of the tree itself seen in both, or close_up, sign or night
+when no trunk can be compared. No match is --leave other_tree. A screenshot or
+a picture another tree shows is refused whatever you wrote (photo_checks.py).
 
 Needs SUPABASE_SERVICE_KEY (or ~/.ancienttrees-supabase.env) for files not
 already in out/sightings/ and for the rows' further photographs; --check and
@@ -274,6 +286,23 @@ def record(led, sid, city, tid, n, verdict, **kw):
     s["extras"][str(n)] = dict({"verdict": verdict, "date": datetime.date.today().isoformat()}, **kw)
 
 
+# A frame in which no trunk can be compared with the lead.
+NO_TRUNK = ("close_up", "sign", "night")
+
+
+def same_problem(led, sid, n):
+    """Why this further photograph may not join the lead's page yet, or None."""
+    import sightings_publish as sp
+    s = (led["sightings"].get(sid, {}).get("same") or {}).get(str(n))
+    if not s:
+        return ("nobody said it shows the same tree as the lead: look at --sheet, then --same "
+                f"{sid[:8]} {n} \"<part of the tree>\" \"<where here>\" \"<where in the lead>\", "
+                "or --leave other_tree")
+    if s.get("cannot_tell_why") in NO_TRUNK:
+        return None
+    return sp._anchor_problem(s, "in_new", "in_old", "--same")
+
+
 def publish_one(led, sid, n, path, month, city, tid, user, today, dry=False):
     """Write the file and append it to the tree's gallery. Returns a word."""
     import sightings_publish as sp
@@ -301,7 +330,15 @@ def publish_one(led, sid, n, path, month, city, tid, user, today, dry=False):
     except Exception as e:  # noqa: BLE001
         record(led, sid, city, tid, n, "left_out", reason="unreadable", what=str(e)[:80])
         return "unreadable"
+    import photo_checks
+    wait = (None if dry else same_problem(led, sid, n)) or photo_checks.problem(
+        path, city, tid, f"{sid}-extra-{n}", user, rows=shown_now())
+    if wait and not dry:
+        print(f"  WAITS   {city}/{tid} {sid[:8]} x{n}: {wait}")
+        return "waits"
     if dry:
+        if wait:
+            print(f"  LOOK    {city}/{tid} {sid[:8]} x{n}: {wait}")
         return "would_publish"
     fname = f"{tid}-{sp.slugify(t.get('name') or '')}-{sid[:8]}-x{n}.jpg"
     try:
@@ -341,6 +378,31 @@ def publish_one(led, sid, n, path, month, city, tid, user, today, dry=False):
     return "published"
 
 
+_SHOWN = {}
+
+
+def shown_now():
+    """Every live photograph with its fingerprint, read once a run."""
+    import photo_checks
+    if "rows" not in _SHOWN:
+        _SHOWN["rows"] = photo_checks.measured(photo_checks.live(os.path.join(ROOT, "data", "cities")))
+    return _SHOWN["rows"]
+
+
+def with_leads(items):
+    """Each tree's further photographs after its lead, so the look is a comparison."""
+    out, last = [], None
+    for x in items:
+        if x[0] != last:
+            lead = next((r["file"] for r in shown_now()
+                         if (r["city"], r["id"], r["n"]) == (x[4], x[5], 0)), None)
+            if lead:
+                out.append((x[0], "LEAD", lead, None, x[4], x[5], None))
+            last = x[0]
+        out.append(x)
+    return out
+
+
 def contact_sheets(items, outdir):
     from PIL import Image, ImageDraw, ImageOps
     os.makedirs(outdir, exist_ok=True)
@@ -356,7 +418,7 @@ def contact_sheets(items, outdir):
                 im = ImageOps.exif_transpose(Image.open(path)).convert("RGB")
                 im.thumbnail((cell - 6, cell - 6))
                 sheet.paste(im, (x + 3, y + 3))
-            d.text((x + 4, y + cell + 4), f"{i + j + 1} {tid} {sid[:8]} x{n}", fill="black")
+            d.text((x + 4, y + cell + 4), f"{i + j + 1} {tid} {sid[:8]} {n if n == 'LEAD' else 'x%d' % n}", fill="black")
         p = os.path.join(outdir, f"extras-{i // per + 1:02d}.jpg")
         sheet.save(p, "JPEG", quality=80)
         made.append(p)
@@ -411,6 +473,25 @@ def main(argv):
         print(f"reader_extras: {tid} further photo {n} left out ({reason})")
         return 0
     trees = published_trees()
+    if "--same" in argv:
+        i = argv.index("--same")
+        sid, n, rest = argv[i + 1], int(argv[i + 2]), argv[i + 3:]
+        hit = next((k for k in trees if k == sid or k.startswith(sid)), None)
+        if not hit:
+            print(f"reader_extras: {sid} is not a published reader's tree")
+            return 2
+        city, tid, _ = trees[hit]
+        said = ({"cannot_tell_why": rest[0]} if rest and rest[0] in NO_TRUNK
+                else dict(zip(("feature", "in_new", "in_old"), rest)))
+        s = led["sightings"].setdefault(hit, {"tree": f"{city}/{tid}", "extras": {}})
+        s.setdefault("same", {})[str(n)] = said
+        problem = same_problem(led, hit, n)
+        if problem:
+            print(f"reader_extras: {problem}")
+            return 2
+        save_ledger(led)
+        print(f"reader_extras: {tid} further photo {n} shows the same tree")
+        return 0
     if "--sign" in argv:
         i = argv.index("--sign")
         sid, n = argv[i + 1], int(argv[i + 2])
@@ -434,9 +515,10 @@ def main(argv):
         outdir = argv[argv.index("--sheet") + 1]
         have = [x for x in items if x[2] and publish_one(led, *x, today, dry=True) == "would_publish"]
         save_ledger(led)
-        for p in contact_sheets(have, outdir):
+        made = contact_sheets(with_leads(have), outdir)
+        for p in made:
             print(p)
-        print(f"reader_extras: {len(have)} further photograph(s) on {len(have) and (len(have) - 1) // 12 + 1} sheet(s); "
+        print(f"reader_extras: {len(have)} further photograph(s) on {len(made)} sheet(s); "
               f"{len(items) - len(have)} could not be fetched")
         return 0
     if "--apply" in argv:
