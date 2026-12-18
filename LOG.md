@@ -2,6 +2,12 @@
 
 <!-- archive-index -->
 
+## 2026-12-18 night run (second attempt): nothing shipped, shelf has no writable tree of ours
+
+- Nothing new on the site. The earlier attempt had stopped early. This one found no claims standing and a rebase conflict from the reader judge's data commits. I kept upstream's verdicts (Poacher's Oak and the Trieste plane stay published) and dropped a stale night-log commit.
+- `leads.py --ready` has one lead, the Horn-Lehe camellia, a reader's tip, so the reader judge owns it. The "470 awaiting a writer" in `prepare.py --status` is mostly stale `*-verified.json` files for trees already published. The rest are duplicates of live trees under other ids (Cardiff, Cyprus, Croatia, Coimbra, Cordoba, Alpujarras) or ids that would overwrite live trees (Bristol bri_013 and bri_017, Cardiff car_001, Croatia cdl_003). Writing those would break hard rule 3. Own research stays paused.
+- For the next run: cleaning up the stale and duplicate verified files (fold into leads marked duplicate, reassign ids) would make the pending count honest. I did not start it unasked.
+
 ## 2026-12-18 reader judge: the Poacher's Oak in Derby goes live
 
 - **New on the map**: The Poacher's Oak in Markeaton Park, Derby (derby-derbyshire/dby_001). It is a hollow veteran pedunculate oak, said to have hidden a poacher from the bailiffs when the park was private land. A reader sent it through the app. The pin comes from the photo's own GPS, so it is confirmed. Sources: the Six Streets Derby page the reader linked, and the poem board at the tree's foot put up by the University of Derby and Derby City Council. The board photo is in the gallery, marked as a sign. The age of about 500 years is the reader's estimate. The tree has titles in seven languages and city names were looked up.
