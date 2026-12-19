@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 session: an article about old trees in general no longer counts as news about us
+
+- The digest's "Where did they come from?" showed an Artsy exhibition of paintings as an article about us. Google matched the ordinary words "ancient trees" beside Artsy's own "Get the app". Hidde saw it was not about us.
+- `press_watch.py` now leaves an alert out when Google's snippet has "ancient trees" only in lowercase and never our name, address or Hidde's name. When the snippet does not hold the words at all, the article still shows. Tested in its selftest; the Artsy item is marked `not_us`.
+
 ## 2026-12-19 reader judge (19:46 UTC): King Oak photograph held as a screenshot; empty Ruth Witness Tree report closed
 
 - Nothing changed on the site. `reader_backlog.py --unjudged` read 0 at the start and the end. There were no copyright notices, leads, note checks, reader edits, tips or feedback.

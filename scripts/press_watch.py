@@ -384,6 +384,17 @@ def _plain(s):
         .replace("&#39;", "'").replace("&quot;", '"').strip()
 
 
+def only_the_words(title, snippet):
+    """True when an alert only says "ancient trees" as ordinary words, never as our
+    name (Hidde, 2026-12-19, an Artsy show of paintings with "ancient trees" beside
+    Artsy's own "Get the app"). Google shows the words it matched; when they are not
+    in the snippet at all we cannot tell, and the item stays."""
+    text = " ".join((title + " " + snippet).split())
+    if re.search(r"ancienttrees|burgmans", text, re.I) or re.search(r"Ancient Trees|ANCIENT TREES", text):
+        return False
+    return bool(re.search(r"ancient trees", text, re.I))
+
+
 def parse_feed(xml_bytes):
     ns = {"a": "http://www.w3.org/2005/Atom"}
     root = ET.fromstring(xml_bytes)
@@ -396,6 +407,8 @@ def parse_feed(xml_bytes):
             "link": _real_link(link.get("href", "")) if link is not None else "",
             "published": (e.findtext("a:published", default="", namespaces=ns) or "")[:10],
         })
+        if only_the_words(out[-1]["title"], _plain(e.findtext("a:content", default="", namespaces=ns))):
+            out[-1]["not_us"] = True
     return out
 
 
@@ -414,8 +427,9 @@ def read_alerts(today=None):
                 continue
             seen.update((it["id"], it["link"]))
             it["found"] = today
-            st["alerts"].append(it)
-            new.append(it)
+            st["alerts"].append(it)     # one that is not about us is kept, so it is never new again
+            if not it.get("not_us"):
+                new.append(it)
     save(st)
     return new
 
@@ -505,6 +519,8 @@ def in_digest(a, day):
     """Does this article belong in the digest of `day`? Each one stands in one
     digest only: the Cottesloe alert stood in two (12-11 and 12-12), because the
     digest of `day` is written the morning after."""
+    if a.get("not_us"):
+        return False
     nxt = (datetime.date.fromisoformat(day) + datetime.timedelta(days=1)).isoformat()
     return a["digest"] == day if a.get("digest") else a.get("found") in (day, nxt)
 
@@ -589,7 +605,7 @@ def status_line(day):
     st = load()
     week = (datetime.date.fromisoformat(day) - datetime.timedelta(days=6)).isoformat()
     spikes = [s for s in st["spikes"] if s.get("day", "") >= week]
-    alerts = [a for a in st["alerts"] + st["news"] if a.get("found", "") >= week]
+    alerts = [a for a in st["alerts"] + st["news"] if a.get("found", "") >= week and not a.get("not_us")]
     return ("**Press and mentions:** nothing new yesterday. Watched: new phones per country (a spike is "
             "15+ and three times a normal day), Google News in %d countries and %d Google Alerts. "
             "Last 7 days: %d spike%s, %d article%s." % (
@@ -665,6 +681,14 @@ def selftest():
     items = parse_feed(xml)
     assert items[0]["link"] == "https://example.it/a", items
     assert items[0]["title"] == "Un'app per gli alberi", items
+    assert "not_us" not in items[0], items
+    artsy = xml.replace(b"</entry>", b"""<content type="html">Get the &lt;b&gt;app&lt;/b&gt;, get the art. Scenes of
+      mountains, &lt;b&gt;ancient trees&lt;/b&gt;, and wildlife.</content></entry>""")
+    assert parse_feed(artsy)[0].get("not_us"), parse_feed(artsy)         # the words, not our name
+    assert "not_us" not in parse_feed(artsy.replace(b"ancient trees", b"Ancient Trees"))[0]
+    assert not in_digest({"found": "2026-12-19", "digest": "2026-12-18", "not_us": True}, "2026-12-18")
+    assert not only_the_words("Old oaks", "a walk past ancient trees, says Hidde Burgmans")
+    assert not only_the_words("Council", "three mature street trees")     # cannot tell: it stays
     # Our own mail explains a spike only when it is big enough and on the right phones.
     wave, invites = [("android-launch", 2273)], [("android-test-invite", 200)]
     assert own_cause("2026-12-13", "GB", 373, wave, [], {"GB": .95}).startswith("our own mail")

@@ -264,6 +264,7 @@
   {
    "id": "tag:google.com,2013:googlealerts/feed:8589935138775612974",
    "title": "Nie Lu: Encounters with Nature - Artsy",
+   "not_us": true,
    "link": "https://www.artsy.net/show/sailup-arts-nie-lu-encounters-with-nature/info",
    "published": "2026-12-17",
    "found": "2026-12-19",
