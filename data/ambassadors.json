@@ -379,15 +379,6 @@
       "profile_public": true
     },
     {
-      "user_id": "39e10875-e1f4-4670-911c-da409eefbd86",
-      "place_slug": "new-york",
-      "place_name": "New York",
-      "public": true,
-      "since": "2026-11-27",
-      "display_name": "Yussre E.",
-      "profile_public": true
-    },
-    {
       "user_id": "969d70c8-d8c7-4040-b9b4-dc597b51fa0e",
       "place_slug": "kyoto",
       "place_name": "Kyoto",
@@ -5461,7 +5452,21 @@
         "syd_006",
         "syd_007",
         "syd_008",
-        "syd_009"
+        "syd_009",
+        "syd_011",
+        "syd_012",
+        "syd_013",
+        "syd_014",
+        "syd_015",
+        "syd_016",
+        "syd_017",
+        "syd_018",
+        "syd_019",
+        "syd_020",
+        "syd_021",
+        "syd_022",
+        "syd_023",
+        "syd_024"
       ],
       "since": "2026-11-16",
       "mailed": [
@@ -5470,6 +5475,25 @@
           "trees": [
             "syd_008",
             "syd_009"
+          ]
+        },
+        {
+          "date": "2026-12-19",
+          "trees": [
+            "syd_011",
+            "syd_012",
+            "syd_013",
+            "syd_014",
+            "syd_015",
+            "syd_016",
+            "syd_017",
+            "syd_018",
+            "syd_019",
+            "syd_020",
+            "syd_021",
+            "syd_022",
+            "syd_023",
+            "syd_024"
           ]
         }
       ]
@@ -6641,7 +6665,7 @@
       "place_name": "New York",
       "asked": "2026-12-05",
       "kept": null,
-      "removed": null
+      "removed": "2026-12-19"
     },
     {
       "user_id": "p_9f7b25dda38d08dabcad19bf",
