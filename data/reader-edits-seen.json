@@ -858,6 +858,25 @@
     "species": "Camphor Tree"
    }
   },
+  "1fdc06a1-0c7c-41df-a550-d078b3470a54": {
+   "seen_at": "2026-12-19T23:53:46",
+   "tree": "chadds-ford/cdf_005",
+   "values": {
+    "age": null,
+    "girth_cm": 325,
+    "lat": 39.871624,
+    "lng": -75.647927,
+    "months": [
+     12,
+     12,
+     12,
+     12
+    ],
+    "name": "The Yellow Buckeye in the Cemetery of Old Kennett Friends Meeting",
+    "note": "cab0c40144e2488a",
+    "species": "Yellow Buckeye"
+   }
+  },
   "1ff6cc31-6be5-40d3-90e8-62b0a221bd07": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "nairobi/nbo_001",

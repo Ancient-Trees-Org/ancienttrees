@@ -12572,7 +12572,12 @@
    "outcome": "published",
    "date": "2026-12-19",
    "tree_id": "cdf_005",
-   "city": "chadds-ford"
+   "city": "chadds-ford",
+   "pin_checked": "2026-12-19"
+  },
+  "616123f3-8331-4417-b689-f742ff99a086": {
+   "outcome": "lead",
+   "date": "2026-12-19"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
