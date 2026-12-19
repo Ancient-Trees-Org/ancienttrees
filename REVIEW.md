@@ -7,10 +7,6 @@ corpus, and writes findings here, newest first. It never fixes anything.
 Severities: **BLOCKER** (the site is wrong or broken; runs treat as rung 2),
 **WARN** (drift or risk; rung 3), **NOTE** (worth knowing, no action forced).
 
-## 2026-12-17 code (full)
-
-Nothing new in the code. (Pattern sweep of force unwraps, `[0]`, `!!`, GlobalScope and `first()` across iPhone and Android, plus the week's diffs to sign-in, HangWatch/TapWatch, MyTrees/Saves/Supa and signin-js; every hit read and guarded. Not a line-by-line read of the whole app: TreeDetail, TreeMap and the website scripts were covered by grep and the week's diffs only.)
-
 <!-- archive-index -->
 
 **Older entries live in the archive**, moved by `scripts/archive_logs.py`, nothing deleted:
@@ -23,6 +19,10 @@ Nothing new in the code. (Pattern sweep of force unwraps, `[0]`, `!!`, GlobalSco
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-17 code (full)
+
+Nothing new in the code. (Pattern sweep of force unwraps, `[0]`, `!!`, GlobalScope and `first()` across iPhone and Android, plus the week's diffs to sign-in, HangWatch/TapWatch, MyTrees/Saves/Supa and signin-js; every hit read and guarded. Not a line-by-line read of the whole app: TreeDetail, TreeMap and the website scripts were covered by grep and the week's diffs only.)
+
 ## 2026-12-18
 
 Friday, no Monday duties. Last 24 hours: reader-judge commits (Kennett Square ginkgo, Denver Shakespeare Elm photo and plaque, Paris terebinth sign photo), seven species intros, a pagegaps fix. Built site: no em dashes or banned words in the changed pages or species files.
@@ -190,38 +190,4 @@ App half (iPhone SE: explore, feed, feedback, map-bar, map-full, map-pin): looke
 
 - NOTE APP map-pin.png: the tree sheet title for Łódź runs to three lines ("Dąb Fabrykant (the Factory Owner's Oak, also called Jagosz)") and pushes the photograph below the fold on an SE; a session to judge whether the name field should carry only the first name and move the aliases into the story. No rule broken.
 - NOTE APP map-full.png: the floating "Map" pill sits over the "Copper Beech" subtitle row in the list; a scroll moment, not a fault, unless it is meant to stay clear of rows.
-
-## 2026-12-04
-
-Web half: the last 24 hours were data, log and run-health commits plus 11 vendored photographs (Ise, Eagle Street, Navacerrada, Nol, Ranelagh); no template or copy changed. No em dashes in site/dist. The WARNs of 2026-12-03 still stand in site/dist (grep today), replacements as in the 2026-11-21 entry:
-
-- WARN site/dist/miami/baobabs-of-collins-park.html, key-west/strangler-figs-of-the-key-west-cemetery.html "writer must not invent any" (public copy never narrates process).
-- WARN site/dist/contribute.html "verified against independent sources" (false since 2026-10-12, good reader input is the source).
-- WARN site/dist/collections/ancient-oaks-of-europe.html and collections/europes-most-remarkable-yews.html "every coordinate verified" (hard rule 2; about 1,860 pins are approximate). The same sentence reaches the iPhone app's collection screen (collection.png).
-
-App half (iPhone SE: collection-tab, collection, contribute, directions, early-adopter-sheet, early-adopter): looked at all six.
-
-- WARN APP collection.png: the intro of "Europe's Ancient Oaks You Can Act..." says "every coordinate verified", the same false precision claim as the web twin above; the fix is in the collection's data/collections file, so it fixes both surfaces.
-- NOTE APP collection.png: the navigation title is cut to "Europe's Ancient Oaks You Can Act..." so a reader never sees the full name; a session to judge whether a two-line title or a shorter name is right.
-- collection-tab, contribute, directions, early-adopter-sheet and early-adopter read cleanly and agree with their screens (the "Paris ambassador" badge beside Amsterdam photographs is test data).
-
-## 2026-12-03 code (full)
-
-Nothing new in the code. Sampled, not read line by line: force unwraps, `!!`, `[0]`/`first()` on possibly empty lists, GlobalScope, timers and observers in the iPhone and Android apps, and the listeners and debounce in the website's sign-in, people and map scripts. Every hit read was guarded or intentional. Open rows still stand: CA-2026-11-29-walk1-species-empty, ESC-2026-12-01-build-47-crashed-when-opening-a-tree-pag.
-
-## 2026-12-03
-
-Web half: the last 24 hours were data and log commits only (Ise Kiyomori Camphor live, Melbourne opening hours, walking routes, mail logs, run health); no template or copy changed. No em dashes in site/dist. The WARNs of 2026-12-01 still stand in site/dist (grep today), replacements as in the 2026-11-21 entry, not repeated in full:
-
-- WARN site/dist/miami/baobabs-of-collins-park.html, key-west/strangler-figs-of-the-key-west-cemetery.html "writer must not invent any" (public copy never narrates process).
-- WARN site/dist/contribute.html "verified against independent sources" (false since 2026-10-12, good reader input is the source).
-- WARN site/dist/collections/ancient-oaks-of-europe.html and collections/europes-most-remarkable-yews.html "every coordinate verified" (hard rule 2, and 1,864 pins are approximate).
-- NOTE the session-start hook reports this review's newest finished run as FAILED (2026-12-02) and the scheduled deploy as failing once; not investigated here (a reviewer fixes nothing), rung 2 for a run: `gh run list --workflow=<file> -L 5`.
-
-App half (iPhone SE: contribute, directions, early-adopter-sheet, early-adopter, explore, feed): looked at all six.
-
-- NOTE APP feed.png: the byline under the two photographs reads "Wild Oak 2…" in sentence case and "MARGOT R." in capitals, so one list shows two name styles (the second reads as a shout); a session to check whether the display name is stored in capitals or styled so.
-- NOTE APP explore.png (Discover): the "Trending this month" rows run in two columns and the right-hand column is cut at the screen edge (ranks "4", "5", "6" half visible, photographs flush to the edge), so the list reads as clipped rather than as a second column; a session to judge.
-- NOTE APP early-adopter.png: the profile shows "0 followers 0 following" beside a flag but the test account carries both a "Paris ambassador" badge and photographs of Amsterdam; likely test data, no action.
-- contribute.png, directions.png and early-adopter-sheet.png read cleanly and agree with their screens.
 

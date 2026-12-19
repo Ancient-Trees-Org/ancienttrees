@@ -28,6 +28,13 @@
    "trees": 63
   },
   {
+   "city": "Berlin",
+   "country": "Germany",
+   "slug": "berlin",
+   "status": "published",
+   "trees": 63
+  },
+  {
    "city": "Malaga",
    "country": "Spain",
    "slug": "malaga",
@@ -36,18 +43,18 @@
    "trees": 10
   },
   {
-   "city": "Berlin",
-   "country": "Germany",
-   "slug": "berlin",
-   "status": "published",
-   "trees": 63
-  },
-  {
    "city": "Munich",
    "country": "Germany",
    "slug": "munich",
    "status": "published",
    "trees": 62
+  },
+  {
+   "city": "London",
+   "country": "United Kingdom",
+   "slug": "london",
+   "status": "published",
+   "trees": 60
   },
   {
    "city": "Montreal",
@@ -58,11 +65,11 @@
    "trees": 14
   },
   {
-   "city": "London",
-   "country": "United Kingdom",
-   "slug": "london",
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "slug": "amsterdam",
    "status": "published",
-   "trees": 59
+   "trees": 28
   },
   {
    "city": "Copenhagen",
@@ -72,25 +79,11 @@
    "trees": 64
   },
   {
-   "city": "Amsterdam",
-   "country": "Netherlands",
-   "slug": "amsterdam",
-   "status": "published",
-   "trees": 28
-  },
-  {
    "city": "Seville",
    "country": "Spain",
    "slug": "seville",
    "status": "published",
    "trees": 45
-  },
-  {
-   "city": "Venice",
-   "country": "Italy",
-   "slug": "venice",
-   "status": "published",
-   "trees": 12
   },
   {
    "city": "Kyoto",
@@ -103,6 +96,13 @@
    "caveat": "What improving Kyoto can and cannot be. Its 10 trees span 35.5 km and NOT ONE has another within 2 km, the worst spread of any city on the site (CLAUDE.md's cluster doctrine names it as the counter-example to Cadiz). So Kyoto will never be an afternoon's walk, and adding trees to the existing ten would not change that. The work that pays is a genuine walkable cluster inside one district, Higashiyama or Arashiyama, which means researching a district rather than a city and accepting that the current ten stay a scattered list beside it. Photos are nearly done already: 8 of 10, missing only the Heian Cedar of Katanami and the Emperor's Gift Cherry of Kamigamo."
   },
   {
+   "city": "Venice",
+   "country": "Italy",
+   "slug": "venice",
+   "status": "published",
+   "trees": 12
+  },
+  {
    "city": "Fukuoka",
    "country": "Japan",
    "slug": "fukuoka",
@@ -112,19 +112,19 @@
    "trees": 20
   },
   {
+   "city": "Edinburgh",
+   "country": "United Kingdom",
+   "slug": "edinburgh",
+   "status": "published",
+   "trees": 22
+  },
+  {
    "city": "Palermo",
    "country": "Italy",
    "slug": "palermo",
    "status": "published",
    "demand_views_90d": 124310,
    "trees": 27
-  },
-  {
-   "city": "Edinburgh",
-   "country": "United Kingdom",
-   "slug": "edinburgh",
-   "status": "published",
-   "trees": 22
   },
   {
    "city": "Rome",
@@ -148,6 +148,14 @@
    "slug": "new-york",
    "status": "published",
    "trees": 103
+  },
+  {
+   "city": "Bristol",
+   "country": "United Kingdom",
+   "slug": "bristol",
+   "status": "published",
+   "demand_views_90d": 163983,
+   "trees": 26
   },
   {
    "city": "Palma de Mallorca",
@@ -178,14 +186,6 @@
    "slug": "madrid",
    "status": "published",
    "trees": 19
-  },
-  {
-   "city": "Bristol",
-   "country": "United Kingdom",
-   "slug": "bristol",
-   "status": "published",
-   "demand_views_90d": 163983,
-   "trees": 26
   },
   {
    "city": "Nice",
@@ -265,14 +265,6 @@
    "status": "published",
    "demand_views_90d": 253705,
    "trees": 11
-  },
-  {
-   "city": "Granada",
-   "country": "Spain",
-   "slug": "granada",
-   "status": "published",
-   "demand_views_90d": 86361,
-   "trees": 13
   },
   {
    "city": "Geneva",
@@ -406,6 +398,14 @@
    "status": "published",
    "demand_views_90d": 206265,
    "trees": 8
+  },
+  {
+   "city": "Granada",
+   "country": "Spain",
+   "slug": "granada",
+   "status": "published",
+   "demand_views_90d": 86361,
+   "trees": 13
   },
   {
    "city": "Chicago",

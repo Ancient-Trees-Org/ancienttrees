@@ -3,9 +3,109 @@
   "autumn": 0.07,
   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/235074125/large.jpg"
  },
+ "abf_001": {
+  "autumn": 0.046,
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/2019_Nellie_s_Tree_UK.jpg"
+ },
+ "alt_001": {
+  "autumn": 0.019,
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Chene_de_Hersberg.jpg"
+ },
+ "alv_001": {
+  "autumn": 0.014,
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Ch%C3%AAne_d%27Allouville-Bellefosse_02.jpg"
+ },
+ "asi_001": {
+  "autumn": 0.023,
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Tasso-del-Conte-Pucci-%28Assisi%29.jpg"
+ },
+ "ath_002": {
+  "autumn": 0.222,
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/%CE%95%CE%9B%CE%99%CE%91_%CE%A0%CE%95%CE%99%CE%A3%CE%99%CE%A3%CE%A4%CE%A1%CE%91%CE%A4%CE%9F%CE%A5.jpg"
+ },
+ "ath_004": {
+  "autumn": 0.677,
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/A_fifteen_centuries_old%2C_olive_tree_in_Athens.jpg"
+ },
  "ath_008": {
   "autumn": 0.002,
   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/417637352/original.jpeg"
+ },
+ "aus_004": {
+  "autumn": 0.033,
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Old_Baldy_McKinney_Falls_State_Park_Texas_2022.jpg"
+ },
+ "bam_002": {
+  "autumn": 0.002,
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Eiche_s%C3%BCdwestlich_des_Kaiser-Heinrich-Gymnasiums_%28Bamberg%29_7.jpg"
+ },
+ "bed_001": {
+  "autumn": 0.064,
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/2014_Wybicki_Oak_at_B%C4%99domin_PL.jpg"
+ },
+ "bel_001": {
+  "autumn": 0.06,
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/HRAST_CVETNI_TRG_1.JPG"
+ },
+ "bel_003": {
+  "autumn": 0.226,
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Tise_u_porti_Saborne_crkve_u_Beogradu_%282%29.jpg"
+ },
+ "bel_004": {
+  "autumn": 0.16,
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Prirodni_spomenik_Stabla_u_Zemunskom_parku_2_-_Tisa_01.jpg"
+ },
+ "ber_003": {
+  "autumn": 0.0,
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Naturdenkmal_Stiel-Eiche_Forst_Grunewald_Jagen_100_2024-05-25_01.jpg"
+ },
+ "ber_004": {
+  "autumn": 0.0,
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Charlottenburg_Schlosspark_Sumpfzypresse-001.jpg"
+ },
+ "ber_008": {
+  "autumn": 0.002,
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Berlin_Friedenau_Kaisereiche_22.06.2015_12-44-49.JPG"
+ },
+ "ber_023": {
+  "autumn": 0.0,
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Von_der_Queen_1965_gepflanzte_Amerikanische_Roteiche_im_Gro%C3%9Fen_Tiergarten_in_Berlin.jpg"
+ },
+ "ber_025": {
+  "autumn": 0.034,
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Naturdenkmal_Gew%C3%B6hnliche_Eibe_Johannaplatz%2C_n%C3%B6rdlicher_Teil_2024-06-16_06.jpg"
+ },
+ "ber_027": {
+  "autumn": 0.101,
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Naturdenkmal_Gemeine_Eibe_K%C3%B6nigliche_G%C3%A4rtnerlehranstalt_Berlin_2024-11-02_03.jpg"
+ },
+ "ber_032": {
+  "autumn": 0.044,
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Naturdenkmal_Katsurabaum_K%C3%B6nigliche_G%C3%A4rtnerlehranstalt_Berlin_2024-11-02_01.jpg"
+ },
+ "ber_038": {
+  "autumn": 0.01,
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Naturdenkmal_Japanischer_Kuchenbaum_Altonaer_Stra%C3%9Fe_6%2C_schr%C3%A4g_gegen%C3%BCber_Hansabibliothek_2024-05-19_07.jpg"
+ },
+ "ber_039": {
+  "autumn": 0.0,
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Naturdenkmal_Japanischer_Kuchenbaum_Gro%C3%9Fer_Tiergarten%2C_n%C3%B6rdlich_der_Stra%C3%9Fe_des_17._Juni%2C_s%C3%BCdlich_Fauler_See_2024-05-09_09.jpg"
+ },
+ "ber_044": {
+  "autumn": 0.0,
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Naturdenkmal_Urweltmammutbaum_-_Chinesisches_Rotholz_Volkspark_Rehberge_gegen%C3%BCber_Eingang_Freilichtb%C3%BChne_Berlin-Wedding_2025-06-28_04.jpg"
+ },
+ "ber_048": {
+  "autumn": 0.044,
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Naturdenkmal_F%C3%A4cherblattbaum_Unter_den_Linden_6_S%C3%BCd_2024-05-19_08.jpg"
+ },
+ "bfs_003": {
+  "autumn": 0.007,
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/285502194/large.jpeg"
+ },
+ "brn_003": {
+  "autumn": 0.787,
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Baarn_Kasteel_Groeneveld_tulpenboom_94.JPG"
  },
  "lis_009": {
   "autumn": 0.008,

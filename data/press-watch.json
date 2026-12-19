@@ -260,6 +260,14 @@
    "link": "https://www.perthnow.com.au/news/environment/cottesloe-council-to-consider-application-to-remove-three-mature-street-trees-damaging-a-boundary-wall-c-23274017",
    "published": "2026-12-11",
    "found": "2026-12-12"
+  },
+  {
+   "id": "tag:google.com,2013:googlealerts/feed:8589935138775612974",
+   "title": "Nie Lu: Encounters with Nature - Artsy",
+   "link": "https://www.artsy.net/show/sailup-arts-nie-lu-encounters-with-nature/info",
+   "published": "2026-12-17",
+   "found": "2026-12-19",
+   "digest": "2026-12-18"
   }
  ],
  "rule": "Spikes of new phones per country and Google Alerts items, written by scripts/press_watch.py (Hidde, 2026-12-07). Public facts only: a post's outlet and address, never the people in its comments.",

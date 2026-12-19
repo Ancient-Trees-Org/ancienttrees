@@ -1,10 +1,10 @@
 {
  "generated": "scripts/tagged_shown.py",
  "since": "2026-11-01",
- "google_data_through": "2026-12-17",
+ "google_data_through": "2026-12-18",
  "tagged_pages_shown": 1058,
- "impressions": 4526,
- "clicks": 95,
+ "impressions": 4529,
+ "clicks": 96,
  "pages": [
   {
    "path": "/united-states/maryland",
@@ -70,6 +70,24 @@
    ],
    "first_day": "2026-11-02",
    "last_day": "2026-12-16"
+  },
+  {
+   "path": "/kyoto/reclining-dragon-pine",
+   "impressions": 15,
+   "clicks": 2,
+   "days": [
+    "2026-11-03",
+    "2026-11-09",
+    "2026-11-12",
+    "2026-11-14",
+    "2026-11-15",
+    "2026-11-20",
+    "2026-11-29",
+    "2026-12-14",
+    "2026-12-18"
+   ],
+   "first_day": "2026-11-03",
+   "last_day": "2026-12-18"
   },
   {
    "path": "/es/alicante",
@@ -298,23 +316,6 @@
    ],
    "first_day": "2026-11-01",
    "last_day": "2026-11-10"
-  },
-  {
-   "path": "/kyoto/reclining-dragon-pine",
-   "impressions": 13,
-   "clicks": 1,
-   "days": [
-    "2026-11-03",
-    "2026-11-09",
-    "2026-11-12",
-    "2026-11-14",
-    "2026-11-15",
-    "2026-11-20",
-    "2026-11-29",
-    "2026-12-14"
-   ],
-   "first_day": "2026-11-03",
-   "last_day": "2026-12-14"
   },
   {
    "path": "/coimbra",
@@ -3590,6 +3591,19 @@
    "last_day": "2026-11-03"
   },
   {
+   "path": "/de/dresden/oak-of-fetscherplatz",
+   "impressions": 5,
+   "clicks": 0,
+   "days": [
+    "2026-11-03",
+    "2026-11-08",
+    "2026-11-18",
+    "2026-12-17"
+   ],
+   "first_day": "2026-11-03",
+   "last_day": "2026-12-17"
+  },
+  {
    "path": "/de/graz/panoramagasse-oak-no-54",
    "impressions": 5,
    "clicks": 0,
@@ -4261,18 +4275,6 @@
    ],
    "first_day": "2026-11-03",
    "last_day": "2026-11-10"
-  },
-  {
-   "path": "/de/dresden/oak-of-fetscherplatz",
-   "impressions": 4,
-   "clicks": 0,
-   "days": [
-    "2026-11-03",
-    "2026-11-08",
-    "2026-11-18"
-   ],
-   "first_day": "2026-11-03",
-   "last_day": "2026-11-18"
   },
   {
    "path": "/de/vienna/judas-tree-of-the-altes-akh",

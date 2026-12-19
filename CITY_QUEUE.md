@@ -203,24 +203,24 @@ so qa.py fails the deploy when the table and the json disagree.
 
 | # | city | score | demand | trees | photos | walks | register | target | basis |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 1 | Charleston | 575.96 | 155,987 | 4 | 1 | - | - | 20 | measured |
-| 2 | Lisbon | 157.57 | 201,877 | 38 | 22 | 3 | 67 | 30 | measured |
+| 1 | Charleston | 579.58 | 155,987 | 4 | 1 | - | - | 20 | measured |
+| 2 | Lisbon | 155.76 | 201,877 | 38 | 22 | 3 | 67 | 30 | measured |
 | 3 | Barcelona | 85.13 | 346,477 | 58 | 24 | 6 | 179 | 60 | measured |
-| 4 | Tenerife | 79.69 | - | 9 | 6 | - | - | 30 | measured |
-| 5 | Paris | 63.39 | 524,268 | 63 | 22 | 9 | 129 | 60 | measured |
-| 6 | Malaga | 61.58 | 117,780 | 10 | 3 | 1 | - | 30 | measured |
-| 7 | Berlin | 59.77 | 412,181 | 63 | 47 | 5 | 195 | 60 | measured |
+| 4 | Tenerife | 77.88 | - | 9 | 6 | - | - | 30 | measured |
+| 5 | Paris | 65.20 | 524,268 | 63 | 22 | 9 | 129 | 60 | measured |
+| 6 | Berlin | 57.96 | 412,181 | 63 | 47 | 5 | 195 | 60 | measured |
+| 7 | Malaga | 57.96 | 117,780 | 10 | 3 | 1 | - | 30 | measured |
 | 8 | Munich | 52.52 | 224,067 | 62 | 32 | 8 | 75 | 60 | measured |
-| 9 | Montreal | 59.77 | 315,322 | 14 | 2 | 2 | - | 60 | measured |
-| 10 | London | 50.71 | 718,291 | 59 | 48 | 3 | - | 100 | measured |
-| 11 | Copenhagen | 52.52 | 218,621 | 64 | 59 | 8 | - | 30 | measured |
-| 12 | Amsterdam | 27.17 | 294,030 | 28 | 11 | 2 | 5488 | 30 | measured |
+| 9 | London | 52.52 | 718,291 | 60 | 49 | 3 | - | 100 | measured |
+| 10 | Montreal | 57.96 | 315,322 | 14 | 2 | 2 | - | 60 | measured |
+| 11 | Amsterdam | 27.17 | 294,030 | 28 | 11 | 2 | 5488 | 30 | measured |
+| 12 | Copenhagen | 50.71 | 218,621 | 64 | 59 | 8 | - | 30 | measured |
 | 13 | Seville | 30.79 | 170,545 | 45 | 9 | 2 | - | 30 | measured |
-| 14 | Venice | 21.73 | 267,527 | 12 | 4 | 2 | 4 | 30 | measured |
-| 15 | Kyoto | 23.55 | 142,353 | 22 | 14 | 3 | - | 60 | measured |
-| 16 | Fukuoka | 21.73 | 77,485 | 20 | 13 | 2 | - | 60 | measured |
-| 17 | Palermo | 14.49 | 124,310 | 27 | 12 | 3 | 38 | 30 | measured |
-| 18 | Edinburgh | 27.17 | 292,981 | 22 | 7 | 1 | - | 30 | measured |
+| 14 | Kyoto | 27.17 | 142,353 | 22 | 14 | 3 | - | 60 | measured |
+| 15 | Venice | 21.73 | 267,527 | 12 | 4 | 2 | 4 | 30 | measured |
+| 16 | Fukuoka | 23.55 | 77,485 | 20 | 13 | 2 | - | 60 | measured |
+| 17 | Edinburgh | 27.17 | 292,981 | 22 | 7 | 1 | - | 30 | measured |
+| 18 | Palermo | 12.68 | 124,310 | 27 | 12 | 3 | 38 | 30 | measured |
 | 19 | Rome | 10.87 | 358,876 | 34 | 15 | 3 | 31 | 60 | measured |
 | 20 | Turin | 10.87 | 147,456 | 12 | 11 | 2 | 30 | 30 | measured |
 | 21 | San Diego | 21.73 | 214,939 | 15 | 3 | 2 | - | 60 | measured |
@@ -228,17 +228,17 @@ so qa.py fails the deploy when the table and the json disagree.
 | 23 | Little Rock | 20.40 | - | - | - | - | - | 20 | predicted (travel demand) |
 | 24 | New York | 18.11 | 1,124,326 | 103 | 21 | 8 | - | 100 | measured |
 | 25 | Reno | 18.19 | - | - | - | - | - | 30 | predicted (travel demand) |
-| 26 | Des Moines | 18.11 | - | - | - | - | - | 20 | predicted (travel demand) |
-| 27 | Palma de Mallorca | 10.87 | 84,075 | 6 | 2 | 1 | 8 | 30 | measured |
-| 28 | Daytona Beach | 17.66 | - | - | - | - | - | 20 | predicted (travel demand) |
-| 29 | Reykjavik | 14.49 | 166,789 | 4 | 3 | 1 | - | 20 | measured |
-| 30 | Vienna | 10.87 | 283,090 | 62 | 12 | 7 | 365 | 60 | measured |
-| 31 | Huntsville | 15.35 | - | - | - | - | - | 20 | predicted (travel demand) |
-| 32 | Saratoga Springs | 15.05 | - | - | - | - | - | 10 | predicted (travel demand) |
-| 33 | West Palm Beach | 14.98 | - | - | - | - | - | 20 | predicted (travel demand) |
-| 34 | Saint Petersburg | 14.83 | - | - | - | - | - | 100 | predicted (travel demand) |
-| 35 | Madrid | 9.06 | 274,553 | 19 | 11 | 2 | - | 60 | measured |
-| 36 | Bristol | 14.49 | 163,983 | 26 | 12 | 3 | - | 30 | measured |
+| 26 | Bristol | 18.11 | 163,983 | 26 | 12 | 3 | - | 30 | measured |
+| 27 | Des Moines | 18.11 | - | - | - | - | - | 20 | predicted (travel demand) |
+| 28 | Palma de Mallorca | 10.87 | 84,075 | 6 | 2 | 1 | 8 | 30 | measured |
+| 29 | Daytona Beach | 17.66 | - | - | - | - | - | 20 | predicted (travel demand) |
+| 30 | Reykjavik | 14.49 | 166,789 | 4 | 3 | 1 | - | 20 | measured |
+| 31 | Vienna | 10.87 | 283,090 | 62 | 12 | 7 | 365 | 60 | measured |
+| 32 | Huntsville | 15.35 | - | - | - | - | - | 20 | predicted (travel demand) |
+| 33 | Saratoga Springs | 15.05 | - | - | - | - | - | 10 | predicted (travel demand) |
+| 34 | West Palm Beach | 14.98 | - | - | - | - | - | 20 | predicted (travel demand) |
+| 35 | Saint Petersburg | 14.83 | - | - | - | - | - | 100 | predicted (travel demand) |
+| 36 | Madrid | 9.06 | 274,553 | 19 | 11 | 2 | - | 60 | measured |
 | 37 | Nice | 14.49 | 136,877 | 11 | 1 | 2 | - | 30 | measured |
 | 38 | Porto | 7.24 | 120,415 | 32 | 15 | 3 | 40 | 30 | measured |
 | 39 | Oslo | 12.68 | 181,113 | 10 | 8 | 1 | - | 30 | measured |
@@ -263,33 +263,33 @@ so qa.py fails the deploy when the table and the json disagree.
 | 58 | Winnipeg | 9.21 | - | - | - | - | - | 30 | predicted (travel demand) |
 | 59 | Manchester | 9.06 | 316,438 | 5 | 1 | - | - | 30 | measured |
 | 60 | Tampere | 8.78 | - | - | - | - | - | 30 | predicted (travel demand) |
-| 61 | Granada | 5.43 | 86,361 | 13 | 5 | 2 | 4 | 20 | measured |
-| 62 | Geneva | 5.43 | 162,269 | 21 | 8 | 4 | 131 | 20 | measured |
-| 63 | Salzburg | 5.43 | 107,243 | 21 | 3 | 3 | 33 | 20 | measured |
-| 64 | Santiago de Compostela | 5.43 | 93,477 | 1 | 1 | - | - | 20 | measured |
-| 65 | Stockholm | 5.43 | 188,184 | 18 | 5 | 1 | 595 | 30 | measured |
-| 66 | Luang Prabang | 7.49 | 24,534 | - | - | - | - | 20 | predicted (travel demand) |
-| 67 | Athens | 7.24 | 235,429 | 13 | 8 | 2 | - | 30 | measured |
-| 68 | Los Angeles | 7.20 | 665,559 | 20 | 6 | 1 | - | 60 | published, never ranked (may be uncrawled) |
-| 69 | Las Vegas | 7.24 | - | 13 | 6 | 2 | - | 30 | measured |
-| 70 | Leiden | 3.62 | 33,227 | 19 | 6 | 1 | 129 | 20 | measured |
-| 71 | Naples | 3.62 | 198,913 | 35 | 7 | 4 | 46 | 30 | measured |
-| 72 | Gyeongju | 6.94 | 30,260 | - | - | - | - | 20 | predicted (travel demand) |
-| 73 | Siena | 4.62 | 57,436 | - | - | - | - | 20 | predicted (travel demand) |
-| 74 | Frankfurt | 4.51 | 150,379 | 28 | 13 | 1 | - | 30 | published, never ranked (may be uncrawled) |
-| 75 | Zagreb | 6.42 | 122,890 | - | - | - | - | 30 | predicted (travel demand) |
-| 76 | Seattle | 6.22 | 398,724 | 30 | 1 | 4 | - | 30 | published, never ranked (may be uncrawled) |
-| 77 | Bogota | 6.39 | 1,623 | - | - | - | - | 100 | predicted (travel demand) |
-| 78 | Stuttgart | 5.43 | 112,789 | 15 | 7 | 1 | - | 30 | measured |
-| 79 | Funchal | 3.77 | 174,351 | - | - | - | - | 20 | predicted (travel demand) |
-| 80 | Hawaii | 6.19 | - | 8 | - | 1 | - | 60 | published, never ranked (may be uncrawled) |
-| 81 | Dallas | 6.15 | - | 12 | 2 | 1 | - | 60 | published, never ranked (may be uncrawled) |
-| 82 | Houston | 6.11 | - | 12 | 2 | 1 | - | 60 | published, never ranked (may be uncrawled) |
-| 83 | Bari | 3.62 | 86,456 | 5 | 1 | - | 8 | 30 | measured |
-| 84 | Toronto | 5.96 | 411,011 | 12 | 3 | 1 | - | 60 | published, never ranked (may be uncrawled) |
-| 85 | San Francisco | 4.04 | 361,111 | 11 | 1 | 1 | 26 | 30 | published, never ranked (may be uncrawled) |
-| 86 | Madeira | 3.62 | - | 13 | 4 | 1 | - | 30 | measured |
-| 87 | Seoul | 5.43 | 206,265 | 8 | 3 | 1 | - | 100 | measured |
+| 61 | Geneva | 5.43 | 162,269 | 21 | 8 | 4 | 131 | 20 | measured |
+| 62 | Salzburg | 5.43 | 107,243 | 21 | 3 | 3 | 33 | 20 | measured |
+| 63 | Santiago de Compostela | 5.43 | 93,477 | 1 | 1 | - | - | 20 | measured |
+| 64 | Stockholm | 5.43 | 188,184 | 18 | 5 | 1 | 595 | 30 | measured |
+| 65 | Luang Prabang | 7.49 | 24,534 | - | - | - | - | 20 | predicted (travel demand) |
+| 66 | Athens | 7.24 | 235,429 | 13 | 8 | 2 | - | 30 | measured |
+| 67 | Los Angeles | 7.20 | 665,559 | 20 | 6 | 1 | - | 60 | published, never ranked (may be uncrawled) |
+| 68 | Las Vegas | 7.24 | - | 13 | 6 | 2 | - | 30 | measured |
+| 69 | Leiden | 3.62 | 33,227 | 19 | 6 | 1 | 129 | 20 | measured |
+| 70 | Naples | 3.62 | 198,913 | 35 | 7 | 4 | 46 | 30 | measured |
+| 71 | Gyeongju | 6.94 | 30,260 | - | - | - | - | 20 | predicted (travel demand) |
+| 72 | Siena | 4.62 | 57,436 | - | - | - | - | 20 | predicted (travel demand) |
+| 73 | Frankfurt | 4.51 | 150,379 | 28 | 13 | 1 | - | 30 | published, never ranked (may be uncrawled) |
+| 74 | Zagreb | 6.42 | 122,890 | - | - | - | - | 30 | predicted (travel demand) |
+| 75 | Seattle | 6.22 | 398,724 | 30 | 1 | 4 | - | 30 | published, never ranked (may be uncrawled) |
+| 76 | Bogota | 6.39 | 1,623 | - | - | - | - | 100 | predicted (travel demand) |
+| 77 | Stuttgart | 5.43 | 112,789 | 15 | 7 | 1 | - | 30 | measured |
+| 78 | Funchal | 3.77 | 174,351 | - | - | - | - | 20 | predicted (travel demand) |
+| 79 | Hawaii | 6.19 | - | 8 | - | 1 | - | 60 | published, never ranked (may be uncrawled) |
+| 80 | Dallas | 6.15 | - | 12 | 2 | 1 | - | 60 | published, never ranked (may be uncrawled) |
+| 81 | Houston | 6.11 | - | 12 | 2 | 1 | - | 60 | published, never ranked (may be uncrawled) |
+| 82 | Bari | 3.62 | 86,456 | 5 | 1 | - | 8 | 30 | measured |
+| 83 | Toronto | 5.96 | 411,011 | 12 | 3 | 1 | - | 60 | published, never ranked (may be uncrawled) |
+| 84 | San Francisco | 4.04 | 361,111 | 11 | 1 | 1 | 26 | 30 | published, never ranked (may be uncrawled) |
+| 85 | Madeira | 3.62 | - | 13 | 4 | 1 | - | 30 | measured |
+| 86 | Seoul | 5.43 | 206,265 | 8 | 3 | 1 | - | 100 | measured |
+| 87 | Granada | 3.62 | 86,361 | 13 | 5 | 2 | 4 | 20 | measured |
 | 88 | Yakushima | 3.62 | - | 4 | 2 | - | 1 | 10 | measured |
 | 89 | Alice Springs | 5.71 | - | - | - | - | - | 10 | predicted (travel demand) |
 | 90 | Jacksonville | 5.69 | - | 2 | - | - | - | 30 | published, never ranked (may be uncrawled) |
@@ -381,12 +381,12 @@ so qa.py fails the deploy when the table and the json disagree.
 | 176 | Corsica | 3.00 | - | - | - | - | - | 30 | predicted (travel demand) |
 | 177 | Mechelen | 2.93 | 20,707 | - | - | - | - | 20 | predicted (travel demand) |
 | 178 | Chiang Mai | 2.85 | 66,541 | 3 | 3 | - | 2 | 60 | published, never ranked (may be uncrawled) |
-| 179 | Denver | 2.91 | - | 2 | 1 | - | - | 30 | published, never ranked (may be uncrawled) |
+| 179 | Denver | 2.91 | - | 2 | 2 | - | - | 30 | published, never ranked (may be uncrawled) |
 | 180 | Nuremberg | 1.94 | 161,614 | 20 | 8 | 2 | 37 | 30 | published, never ranked (may be uncrawled) |
 | 181 | Bilbao | 1.93 | 133,133 | 4 | 4 | 1 | - | 30 | published, never ranked (may be uncrawled) |
-| 182 | Trieste | 1.43 | 117,233 | 36 | 2 | 3 | 43 | 20 | published, never ranked (may be uncrawled) |
+| 182 | Trieste | 1.43 | 117,233 | 36 | 3 | 3 | 43 | 20 | published, never ranked (may be uncrawled) |
 | 183 | San Jose | 2.85 | - | 2 | - | - | - | 60 | published, never ranked (may be uncrawled) |
-| 184 | Groningen | 1.42 | 31,401 | 17 | 5 | 2 | 76 | 20 | published, never ranked (may be uncrawled) |
+| 184 | Groningen | 1.42 | 31,401 | 17 | 4 | 2 | 76 | 20 | published, never ranked (may be uncrawled) |
 | 185 | Helsinki | 2.25 | 148,908 | 12 | 3 | 1 | 13 | 30 | published, never ranked (may be uncrawled) |
 | 186 | Poznan | 1.89 | 65,666 | 10 | - | 1 | 397 | 30 | published, never ranked (may be uncrawled) |
 | 187 | Sacramento | 2.83 | - | 2 | - | - | - | 30 | published, never ranked (may be uncrawled) |
@@ -418,7 +418,7 @@ so qa.py fails the deploy when the table and the json disagree.
 | 213 | Tallinn | 1.62 | 124,888 | 9 | 2 | 2 | 42 | 30 | published, never ranked (may be uncrawled) |
 | 214 | Vancouver | 2.37 | 351,552 | 13 | - | 1 | - | 30 | published, never ranked (may be uncrawled) |
 | 215 | Capri | 1.60 | - | - | - | - | - | 10 | predicted (travel demand) |
-| 216 | Dresden | 1.60 | 113,624 | 32 | 18 | 1 | - | 30 | published, never ranked (may be uncrawled) |
+| 216 | Dresden | 1.60 | 113,624 | 32 | 17 | 1 | - | 30 | published, never ranked (may be uncrawled) |
 | 217 | Brno | 1.58 | 63,714 | 8 | 2 | 2 | 34 | 30 | published, never ranked (may be uncrawled) |
 | 218 | Kilkenny | 1.55 | 34,550 | - | - | - | - | 10 | predicted (travel demand) |
 | 219 | Cusco | 2.35 | 87,732 | - | - | - | - | 30 | predicted (travel demand) |
