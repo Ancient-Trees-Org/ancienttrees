@@ -2,6 +2,25 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 reader judge: three Royal Botanic Garden trees in Sydney get their first photographs, and the lilly pilly turns out to be from 1828
+
+- One reader walked the Royal Botanic Garden and sent 12 photographs of three trees that had none. Each page now leads with their photograph of the whole tree:
+  - **Altissima Fig** (syd_018): the wide, low fig on its lawn.
+  - **Black Booyong** (syd_019): the tree on its plank buttresses beside the path.
+  - **Weeping Lilly Pilly** (syd_020): its two stems in the Palm Grove. Its approximate pin moved 6 m to the reader's GPS fix and is now confirmed.
+- Four close-ups went into the galleries:
+  - the fig's roots, with its label;
+  - the booyong's buttresses, with its label;
+  - the booyong's label;
+  - the lilly pilly's label.
+- **The garden's labels changed what the pages say.**
+  - The lilly pilly's label says this tree is one of several in the Palm Grove planted in 1828 from material Charles Fraser and Allan Cunningham collected on the Brisbane River. Its story used to say nobody knew whether it was one of the 1820s originals. It now opens with the label's fact, and its age is "about 198 years, planted in 1828 by the label on its trunk".
+  - The booyong's story now opens with the line on its label from Mary Burrows and gives the label's spelling of the name.
+  - The fig's story no longer calls its species identification uncertain.
+  - All three labels are copied word for word into `verify_notes`, and each label is listed as a source.
+- **Five photographs are held, and they are questions for Hidde in the digest** (`ask_hidde.py`): 2 of the fig, 2 of the booyong, 1 of the lilly pilly. I read each as the same tree as its lead. In two rounds, the blind look could not match a fork or limb between these nearer views and the wide leads, so each is held as `doubt_photo` until he answers. No mail to the reader.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits or feedback. `reader_backlog.py --unjudged` read 0 at the start and at the end. qa `--source-only`, preflight (0 problems after one fix to a sentence of mine) and i18ncheck are clean.
+
 ## 2026-12-19 reader judge: the black cherry on North Mill Road live in Kennett Square
 
 - New tree: **The Black Cherry of North Mill Road** (kennett-square/kns_002). It's a reader's tree, sent by the same person who sent today's Chadds Ford and Kennett trees. It stands alone on a farm-field bank beside a country lane north of Kennett Square, and its trunk is about 4.8 m round by their measure. Their photograph leads the page. A black-and-white shot of the same tree and a close-up of its roots are in the gallery. A Street View screenshot they included stays off (`screenshot`). The pin was placed by hand, so it is approximate, and access says it is seen from the road. Kennett Square now has two trees: its intro, meta, question text and FAQ cover both. The title is in seven languages.

@@ -64,6 +64,46 @@
    "question": "Is this autumn photograph the same weeping beech as the summer ones on the page? Same account, sent for this tree; I see the same two-stem fork and the fallen twin behind, the blind look could not tell.",
    "asked": "2026-12-19",
    "answer": null
+  },
+  {
+   "tree": "sydney/syd_018",
+   "photo": "2d7b0ad3-573f-416b-9c36-b23161d8fe9d",
+   "kind": "same_tree",
+   "question": "Is this close view up the trunk the same fig as the lead? Same visit and spot as the labelled close-up; the blind look could not match it.",
+   "asked": "2026-12-19",
+   "answer": null
+  },
+  {
+   "tree": "sydney/syd_018",
+   "photo": "9dca60d9-7cf7-449f-8013-aa280d310d78",
+   "kind": "same_tree",
+   "question": "Is this nearer view on the lawn the same fig as the lead? The trunk leans right on flared roots in both, but the blind look could not match it.",
+   "asked": "2026-12-19",
+   "answer": null
+  },
+  {
+   "tree": "sydney/syd_019",
+   "photo": "f9652e4a-4290-43ca-8bbc-726eafe809de",
+   "kind": "same_tree",
+   "question": "Is this view of trunk and limbs, base hidden by cycads, the same black booyong as the lead?",
+   "asked": "2026-12-19",
+   "answer": null
+  },
+  {
+   "tree": "sydney/syd_019",
+   "photo": "e6b3b16a-c501-46fa-9aa6-85475f8a6ba7",
+   "kind": "same_tree",
+   "question": "Is this view from the path the same black booyong as the lead? A slimmer stem stands to the right of the buttressed trunk in both.",
+   "asked": "2026-12-19",
+   "answer": null
+  },
+  {
+   "tree": "sydney/syd_020",
+   "photo": "6f990466-dc4e-4048-a5d8-2b8754be446d",
+   "kind": "same_tree",
+   "question": "Is this view up the two stems the same weeping lilly pilly as the lead? The label says several stand in the Palm Grove.",
+   "asked": "2026-12-19",
+   "answer": null
   }
  ]
 }

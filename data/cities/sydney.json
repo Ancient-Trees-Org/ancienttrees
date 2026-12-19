@@ -775,13 +775,14 @@
         "longitude": 151.21437,
         "neighbourhood": "Royal Botanic Garden Sydney"
       },
-      "story": "Its Latin name, altissima, means the tallest. This one has put its effort sideways instead. The National Register of Big Trees records this Council Tree in the Royal Botanic Garden's Middle Garden at 12 metres tall, 24 metres across the crown and 5.20 metres round the trunk. That is a big trunk for so little height, and the crown is twice as wide as the tree is high.\n\nSo come for the spread rather than the height. It is the shape, more than any record, that puts it on this map, and the register scores it 264 points for it.\n\nWhat it has lived through, nobody has written down. The garden publishes no planting date for it and we found no story attached to it, so its age is an open question. If you know when it went in, or who brought it, tell us.\n\nWhat we do know is that it is still there. A visitor photographed it in March 2025 and logged it on iNaturalist four metres from the register's map point, and a second fig was logged ten metres away the same month. Only the first was named as this species, and not by an expert, which is why our pin stays marked approximate.\n\nThe Middle Garden is a short walk from the Children's Fig and the Montezuma cypress on Farm Cove, and from the Palm Grove. Look for the fig that is far wider than it is tall.",
+      "story": "Its Latin name, altissima, means the tallest. This one has put its effort sideways instead. The National Register of Big Trees records this Council Tree in the Royal Botanic Garden's Middle Garden at 12 metres tall, 24 metres across the crown and 5.20 metres round the trunk. That is a big trunk for so little height, and the crown is twice as wide as the tree is high.\n\nSo come for the spread rather than the height. It is the shape, more than any record, that puts it on this map, and the register scores it 264 points for it.\n\nWhat it has lived through, nobody has written down. The garden publishes no planting date for it and we found no story attached to it, so its age is an open question. If you know when it went in, or who brought it, tell us.\n\nWhat we do know is that it is still there. A visitor photographed it in December 2026, with the garden's own label naming it Ficus altissima fixed to the trunk.\n\nThe Middle Garden is a short walk from the Children's Fig and the Montezuma cypress on Farm Cove, and from the Palm Grove. Look for the fig that is far wider than it is tall.",
       "how_to_recognise": "You can recognise it by its shape, a fig only 12 metres tall with a crown 24 metres across and a trunk 5.20 metres round. It stands in the Middle Garden.",
       "verified_sources": [
         "https://www.nationalregisterofbigtrees.com.au/listing_view.php?listing_id=589",
         "https://www.inaturalist.org/observations/267147406",
         "https://www.inaturalist.org/observations/266956510",
-        "https://www.inaturalist.org/observations/267147406 (GPS, 2025-03-27), agreeing within about 10 m with observation 266956510 (3 m accuracy)"
+        "https://www.inaturalist.org/observations/267147406 (GPS, 2025-03-27), agreeing within about 10 m with observation 266956510 (3 m accuracy)",
+        "Label on the trunk by the Royal Botanic Garden Sydney, photographed by a reader 2026-12-19"
       ],
       "official_register": {
         "name": "National Register of Big Trees, listing 589 (264 points; measurements only)",
@@ -796,13 +797,36 @@
         "moved_m": 6
       },
       "curation_status": "flagged",
-      "verify_notes": "REGISTER: listing 589 (264 points): girth 5.20 m, height only 12 m, crown 24 m (figures only). The height is low for the girth: a broad, low spreading crown. SECOND SOURCE: iNaturalist 2025-03-27 Ficus altissima 4 m from the register point (casual), and a second Ficus observation 2025-03-05 at 10 m. Kept approximate because only one observation names the species within 15 m and the species ID was not research grade. ALIVE: March 2025. Sits 200 m from the Port Jackson fig cluster and the holm oak (leads). AGE: none found. Flagged.",
+      "verify_notes": "REGISTER: listing 589 (264 points): girth 5.20 m, height only 12 m, crown 24 m (figures only). The height is low for the girth: a broad, low spreading crown. SECOND SOURCE: iNaturalist 2025-03-27 Ficus altissima 4 m from the register point (casual), and a second Ficus observation 2025-03-05 at 10 m. Kept approximate because only one observation names the species within 15 m and the species ID was not research grade. ALIVE: March 2025. Sits 200 m from the Port Jackson fig cluster and the holm oak (leads). AGE: none found. Flagged. LABEL (2026-12-19, reader's photograph at the tree): the garden's label on the trunk reads 'Ficus altissima', with a range line (northeastern India to southwestern China, upper Thailand, Indochina, Malaysia and the Philippines; small print, partly legible) and the family. Confirms the species.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/syd_018-altissima-fig-royal-botanic-garden.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
-      }
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "green",
+        "source": "contributor",
+        "contributor_user_id": "p_222183a8bfd1e5262ec0f187",
+        "sighting_id": "343064d3-4b58-45ff-b69b-0558f73e12f3",
+        "note": "Photographed by a reader and sent through the app (2026-12-19); a viewing pass approved it on 2026-12-19: The whole fig on the lawn of the Middle Garden in full daylight: a short leaning trunk on flared roots under a crown far wider than it is tall. Species seen: large leathery glossy ficus leaves with small orange figs along the twigs, smooth grey fig bark, root flare at the base. Fits the description: a low tree whose crown is about twice as wide as it is high, on an open lawn in the formal garden, matching the register's 12 m tall and 24 m across.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/syd_018-altissima-fig-royal-botanic-garden-1334f724.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "source": "contributor",
+          "contributor_user_id": "p_222183a8bfd1e5262ec0f187",
+          "sighting_id": "1334f724-aa3d-439c-9b44-78ac354a9d70",
+          "note": "Photographed by a reader and sent through the app (2026-12-19); a viewing pass approved it on 2026-12-19: Close view of the fig's base: smooth grey buttress roots over leaf litter, with the garden's label naming Ficus altissima fixed to the trunk. Sent in the same visit as the lead, from the same spot 6 m from our pin. Species seen: smooth pale grey fig bark, buttress and surface roots, ficus leaves above, the garden's label reading Ficus altissima. Fits the description: a very thick short trunk (the register's 5.20 m) on spreading roots, on the lawn of the formal garden. Beside the photographs on the page: a close-up of the trunk base against the lead's wide view; the label on the trunk names the register's species and the photo was taken 6 m from the register's point, but the roots are too small in the lead to match one by one.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "syd_019",
@@ -817,12 +841,13 @@
         "longitude": 151.21556,
         "neighbourhood": "Royal Botanic Garden Sydney"
       },
-      "story": "The two records of this tree call it by two different names, and neither spells the one botanists use now. The National Register of Big Trees lists it as Heritiera actinophylia. The one visitor who has logged it on iNaturalist, in January 2026, used the older name, Argyrodendron actinophyllum. Both mean the black booyong, a rainforest tree of northern New South Wales and Queensland, known for the plank buttresses that run out from the base of its trunk like fins.\n\nThis one stands in the Lower Garden of the Royal Botanic Garden. The register records it at 4.80 metres round, 19 metres tall and 24 metres across the crown, and scores it 269 points.\n\nThat is close to everything there is. We found no planting date, no garden page naming it, and no account of where it came from, so its age is a blank. The January 2026 photograph, taken six metres from the register's point, is the evidence that it still stands. If you know more about it, tell us.\n\nIt is worth the small detour because of where it is. The Children's Fig, the Montezuma cypress, the strangler fig at the Palm Grove edge and the Council Tree in the Middle Garden all stand within about 300 metres, and together they make a walk.\n\nOur pin is the register's map point. Look for the plank buttresses.",
+      "story": "The label on its trunk carries a line from Mary Burrows: \"Looking under the magic tree you can see forever.\" The same label names it Heritiera actinophylla, the black booyong or black jack, a tree of the warmer rainforests of Queensland and New South Wales north of Gloucester, mostly above 600 metres. The National Register of Big Trees spells it Heritiera actinophylia, and a visitor who logged it on iNaturalist in January 2026 used the older name, Argyrodendron actinophyllum. It is known for the plank buttresses that run out from the base of its trunk like fins.\n\nThis one stands in the Lower Garden of the Royal Botanic Garden. The register records it at 4.80 metres round, 19 metres tall and 24 metres across the crown, and scores it 269 points.\n\nThat is close to everything there is. We found no planting date, no garden page naming it, and no account of where it came from, so its age is a blank. A visitor photographed it in December 2026, buttresses, label and all. If you know more about it, tell us.\n\nIt is worth the small detour because of where it is. The Children's Fig, the Montezuma cypress, the strangler fig at the Palm Grove edge and the Council Tree in the Middle Garden all stand within about 300 metres, and together they make a walk.\n\nOur pin is the register's map point. Look for the plank buttresses.",
       "how_to_recognise": "You can recognise it by the plank buttresses running out from the base of the trunk, 4.80 metres round. It stands in the Lower Garden, close to the register's map point.",
       "verified_sources": [
         "https://www.nationalregisterofbigtrees.com.au/listing_view.php?listing_id=11",
         "https://www.inaturalist.org/observations/333694998",
-        "https://www.inaturalist.org/observations/333694998 (GPS fix, 2026-01-06, Argyrodendron actinophyllum, a synonym of Heritiera actinophylla), about 6 m from our pin"
+        "https://www.inaturalist.org/observations/333694998 (GPS fix, 2026-01-06, Argyrodendron actinophyllum, a synonym of Heritiera actinophylla), about 6 m from our pin",
+        "Label on the trunk by the Royal Botanic Garden Sydney, photographed by a reader 2026-12-19"
       ],
       "official_register": {
         "name": "National Register of Big Trees, listing 11 (269 points; measurements only)",
@@ -837,49 +862,121 @@
         "moved_m": 6
       },
       "curation_status": "flagged",
-      "verify_notes": "REGISTER: listing 11 (269 points; register spells Heritiera actinophylia): girth 4.80 m, height 19 m, crown 24 m. SECOND SOURCE: one iNaturalist observation 2026-01-06, 6 m from the point, named Argyrodendron actinophyllum (the older name of the same species), casual. A rainforest tree from northern NSW and Queensland with plank buttresses. ALIVE: January 2026. Thin: register plus one observation, hence flagged and approximate. AGE: none. Lower priority than the figs and cypress: a lead-grade tree that is delivered because a walk of RBG trees (syd_012, 016, 017, 018, 019, 020) sits within about 300 m.",
+      "verify_notes": "REGISTER: listing 11 (269 points; register spells Heritiera actinophylia): girth 4.80 m, height 19 m, crown 24 m. SECOND SOURCE: one iNaturalist observation 2026-01-06, 6 m from the point, named Argyrodendron actinophyllum (the older name of the same species), casual. A rainforest tree from northern NSW and Queensland with plank buttresses. ALIVE: January 2026. Thin: register plus one observation, hence flagged and approximate. AGE: none. Lower priority than the figs and cypress: a lead-grade tree that is delivered because a walk of RBG trees (syd_012, 016, 017, 018, 019, 020) sits within about 300 m. LABEL (2026-12-19, reader's photograph at the tree): 'Heritiera actinophylla / black booyong / black jack / Queensland, New South Wales north of Gloucester. Occurs in warmer rainforest on richer soils, mostly above 600 m altitude. Also known as Argyrodendron actinophyllum. / Family Malvaceae / 20010895' and, boxed: ''Looking under the magic tree you can see forever' - Mary Burrows'. 20010895 is the garden's number, not a date.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/syd_019-black-booyong-royal-botanic-garden.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
-      }
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "green",
+        "source": "contributor",
+        "contributor_user_id": "p_222183a8bfd1e5262ec0f187",
+        "sighting_id": "f2a530ce-04bf-4951-a52d-f820e9fa8b5c",
+        "note": "Photographed by a reader and sent through the app (2026-12-19); a viewing pass approved it on 2026-12-19: The whole black booyong beside a garden path in daylight, a tall dense crown over a reddish trunk standing on plank buttresses. Species seen: compound, palmate leaves in a dense bright crown, reddish scaly bark, broad plank buttresses at the base. Fits the description: plank buttresses running out from the base of a thick trunk under a crown much taller than the path, in the Lower Garden.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/syd_019-black-booyong-royal-botanic-garden-93041445.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "source": "contributor",
+          "contributor_user_id": "p_222183a8bfd1e5262ec0f187",
+          "sighting_id": "93041445-6e46-45b3-b4d9-e26157872697",
+          "note": "Photographed by a reader and sent through the app (2026-12-19); a viewing pass approved it on 2026-12-19: Close view of the black booyong's plank buttresses winding out over the mulch, the garden's label wired to the trunk above them. Species seen: thin wavy plank buttresses, reddish flaking bark, the garden's label for Heritiera actinophylla on the trunk. Fits the description: the plank buttresses running out from the base of the trunk that the recognition line points to. Beside the photographs on the page: a close-up of the buttresses against the lead's view from along the path; the label names the register's species, but the flanges are too small in the lead to match one by one.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/syd_019-black-booyong-royal-botanic-garden-50d68b75.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "sign_subject": true,
+          "source": "contributor",
+          "contributor_user_id": "p_222183a8bfd1e5262ec0f187",
+          "sighting_id": "50d68b75-e5be-437f-b790-97461d025237",
+          "note": "Photographed by a reader and sent through the app (2026-12-19); a viewing pass approved it on 2026-12-19: The garden's label on the trunk: Heritiera actinophylla, black booyong, black jack, with its range and the older name Argyrodendron actinophyllum. Species seen: the label reads Heritiera actinophylla, black booyong, on reddish scaly bark. Fits the description: the garden's own label for this species, the one the register names. Beside the photographs on the page: a label close-up; only bark is visible around it. The buttress photo on the page shows a label of the same shape wired to the trunk at the same height, but nothing of the trunk's shape can be compared.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "syd_020",
       "name": "Weeping Lilly Pilly, Palm Grove",
       "species": "Weeping Lilly Pilly (Waterhousea floribunda)",
-      "age_estimate": "not documented",
+      "age_estimate": "about 198 years, planted in 1828 by the label on its trunk",
       "girth_cm": 444,
       "height_m": 20,
       "location": {
         "address": "Palm Grove, Royal Botanic Garden Sydney, Sydney NSW",
-        "latitude": -33.86538056,
-        "longitude": 151.21658333,
+        "latitude": -33.865394,
+        "longitude": 151.216646,
         "neighbourhood": "Royal Botanic Garden Sydney"
       },
-      "story": "Some of the oldest trees in the Royal Botanic Garden were collected on the Brisbane River in 1824. The garden's own Palm Grove page says that Charles Fraser and Allan Cunningham gathered rainforest trees there for the experimental garden, and that many survive, weeping lilly pilly among them. The NSW State Heritage Register adds that Fraser's plantings of 1827 and 1828 still stand, including weeping lilly pillies on the eastern side of the Palm Grove.\n\nWhether this is one of them, nobody has said. This is the weeping lilly pilly the National Register of Big Trees measured in the Palm Grove, at 4.44 metres round, 20 metres tall and 20 metres across. That is a big trunk for the species, big enough to make the question worth asking, but no record we found connects this particular tree to Fraser. If you know which of the Palm Grove lilly pillies are the 1820s originals, tell us.\n\nThe grove around it is younger. Planting of the palms began in 1862, and after 2011 a roost of flying-foxes killed trees in the Palm Grove. No account mentions this tree among the losses, but we have also not found a dated photograph of it, so treat its survival as likely rather than seen.\n\nThe Children's Fig, the Montezuma cypress and the garden's other big trees are all within a few hundred metres. Our pin is the register's map point and has not been checked at the trunk.",
+      "story": "The label on this trunk says it was planted in 1828, grown from material that Charles Fraser, the garden's first superintendent, collected on the banks of the Brisbane River together with Allan Cunningham, who later ran the garden himself. It is one of several weeping lilly pillies in the Palm Grove from that planting, so it is close to 200 years old. The NSW State Heritage Register also records that Fraser's plantings of 1827 and 1828 survive, weeping lilly pillies on the eastern side of the Palm Grove among them.\n\nThe National Register of Big Trees measured it at 4.44 metres round, 20 metres tall and 20 metres across, a big trunk for the species.\n\nThe grove around it is younger. Planting of the palms began in 1862, and after 2011 a roost of flying-foxes killed trees in the Palm Grove; this one came through. The Children's Fig, the Montezuma cypress and the garden's other big trees are all within a few hundred metres.",
       "how_to_recognise": "You can recognise it as a weeping lilly pilly with a trunk 4.44 metres round, 20 metres tall. It stands in the Palm Grove, where the heritage record puts the 1820s lilly pillies on the eastern side.",
       "verified_sources": [
         "https://www.nationalregisterofbigtrees.com.au/listing_view.php?listing_id=1188",
         "https://botanicgardens.org.au/royal-botanic-garden-sydney/garden-highlights/palm-grove",
-        "https://en.wikipedia.org/wiki/Royal_Botanic_Garden,_Sydney"
+        "https://en.wikipedia.org/wiki/Royal_Botanic_Garden,_Sydney",
+        "Label on the trunk by the Royal Botanic Garden Sydney, photographed by a reader 2026-12-19"
       ],
       "official_register": {
         "name": "National Register of Big Trees, listing 1188 (257 points; measurements only)",
         "url": "https://www.nationalregisterofbigtrees.com.au/listing_view.php?listing_id=1188"
       },
       "access": "Free. Royal Botanic Garden Sydney is open daily with free entry (hours by season, closing near sunset).",
-      "location_precision": "approximate",
-      "pin_source": "National Register of Big Trees, NSW location map (point for this tree)",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "4459acc6-6214-473f-a5ab-95183faec66a",
+        "moved_m": 6,
+        "date": "2026-12-19",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
+      },
       "curation_status": "flagged",
-      "verify_notes": "REGISTER: listing 1188 (257 points): girth 4.44 m, height 20 m, crown 20 m (figures only). OWNER: the Botanic Gardens of Sydney Palm Grove page says many old rainforest trees survive from the experimental garden, naming Weeping Lillypilly (Waterhousea floribunda), Hoop Pine and Flindersia xanthoxyla, collected by Charles Fraser and Allan Cunningham at the Brisbane River in 1824. The NSW State Heritage Register text (via Wikipedia, CC BY-SA) says Fraser's plantings of 1827-28 survive and include weeping lilly pillies on the eastern side of the Palm Grove. Neither says THIS trunk is one of those: do not bridge. Nothing identifies which of the Palm Grove weeping lilly pillies is the registered one; the 4.44 m girth is big, so it could be an original, but that is a reader's question. Garden Explorer (rbgsydney.gardenexplorer.org, owner database) has no tree-level page found. ALIVE: owner pages say the species survives in the Palm Grove; no dated photo seen. Flying-fox roosting killed trees in the Palm Grove after 2011 (Wikipedia); no mention of this one. Flagged: no dated sighting of this individual. AGE empty. NOTE the Palm Grove, planted from 1862, and the 1820s rainforest trees are an easy story for the writer: state it as the owner does.",
+      "verify_notes": "REGISTER: listing 1188 (257 points): girth 4.44 m, height 20 m, crown 20 m (figures only). OWNER: the Botanic Gardens of Sydney Palm Grove page says many old rainforest trees survive from the experimental garden, naming Weeping Lillypilly (Waterhousea floribunda), Hoop Pine and Flindersia xanthoxyla, collected by Charles Fraser and Allan Cunningham at the Brisbane River in 1824. The NSW State Heritage Register text (via Wikipedia, CC BY-SA) says Fraser's plantings of 1827-28 survive and include weeping lilly pillies on the eastern side of the Palm Grove. Neither says THIS trunk is one of those: do not bridge. Nothing identifies which of the Palm Grove weeping lilly pillies is the registered one; the 4.44 m girth is big, so it could be an original, but that is a reader's question. Garden Explorer (rbgsydney.gardenexplorer.org, owner database) has no tree-level page found. ALIVE: owner pages say the species survives in the Palm Grove; no dated photo seen. Flying-fox roosting killed trees in the Palm Grove after 2011 (Wikipedia); no mention of this one. Flagged: no dated sighting of this individual. AGE empty. NOTE the Palm Grove, planted from 1862, and the 1820s rainforest trees are an easy story for the writer: state it as the owner does. LABEL (2026-12-19, reader's photograph at the tree, 6 m from the register point): 'Waterhousea floribunda / Weeping Lilly Pilly / Weeping Myrtle / Queensland and New South Wales from Mackay to the Hunter River. This tree is one of several in the Palm Grove which were planted in 1828 from material collected on the banks of the Brisbane River (Brisbane, Queensland) by Charles Fraser (first Superintendent of the Botanic Gardens: 1821-1831) together with Allan Cunningham (a later Superintendent: 1837-1838). / Family Myrtaceae / 14001'. This settles the question the story left open: the garden itself names this trunk an 1828 original. ALIVE: photographed 2026-12-19.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/syd_020-weeping-lilly-pilly-palm-grove.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
-      }
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "green",
+        "source": "contributor",
+        "contributor_user_id": "p_222183a8bfd1e5262ec0f187",
+        "sighting_id": "4459acc6-6214-473f-a5ab-95183faec66a",
+        "note": "Photographed by a reader and sent through the app (2026-12-19); a viewing pass approved it on 2026-12-19: The weeping lilly pilly from its foot among the Palm Grove's palms and understorey: a thick pale trunk splitting into two tall stems, with the garden's label on the trunk. Species seen: pale, finely flaking grey myrtle bark, a dense crown of narrow drooping leaves, the garden's label on the trunk naming Waterhousea floribunda. Fits the description: a big trunk (the register's 4.44 m) forking into two stems in the rainforest planting of the Palm Grove.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/syd_020-weeping-lilly-pilly-palm-grove-893152f3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "sign_subject": true,
+          "source": "contributor",
+          "contributor_user_id": "p_222183a8bfd1e5262ec0f187",
+          "sighting_id": "893152f3-8c87-4af2-bb85-8ed4ef9439e0",
+          "note": "Photographed by a reader and sent through the app (2026-12-19); a viewing pass approved it on 2026-12-19: The garden's label on the trunk: Waterhousea floribunda, weeping lilly pilly, planted in 1828 from material Charles Fraser and Allan Cunningham collected on the Brisbane River. Species seen: the label reads Waterhousea floribunda, Weeping Lilly Pilly, on grey flaking bark. Fits the description: the garden's label naming this tree one of the Palm Grove lilly pillies of the 1828 planting. Beside the photographs on the page: a label close-up; the lead shows a label at the same height on the trunk, but only bark is visible here.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ],
+      "age_min": 198,
+      "age_max": 198,
+      "age_basis": "source",
+      "recognise": "You can recognise it as a weeping lilly pilly with a pale trunk 4.44 metres round that splits into two tall stems, the garden's label wired to the trunk. It stands in the Palm Grove."
     },
     {
       "id": "syd_021",

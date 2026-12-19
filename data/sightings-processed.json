@@ -12369,6 +12369,120 @@
    "date": "2026-12-19",
    "tree_id": "kns_002",
    "pin_checked": "2026-12-19"
+  },
+  "343064d3-4b58-45ff-b69b-0558f73e12f3": {
+   "outcome": "published",
+   "date": "2026-12-19",
+   "tree_id": "syd_018",
+   "city_slug": "sydney",
+   "file": "syd_018-altissima-fig-royal-botanic-garden.jpg",
+   "reason": "The whole fig on the lawn of the Middle Garden in full daylight: a short leaning trunk on flared roots under a crown far wider than it is tall. Species seen: large leathery glossy ficus leaves with small orange figs along the twigs, smooth grey fig bark, root flare at the base. Fits the description:",
+   "lat": -33.8647852603198,
+   "lon": 151.214586202539,
+   "extras": 0,
+   "pin_checked": "2026-12-19"
+  },
+  "f2a530ce-04bf-4951-a52d-f820e9fa8b5c": {
+   "outcome": "published",
+   "date": "2026-12-19",
+   "tree_id": "syd_019",
+   "city_slug": "sydney",
+   "file": "syd_019-black-booyong-royal-botanic-garden.jpg",
+   "reason": "The whole black booyong beside a garden path in daylight, a tall dense crown over a reddish trunk standing on plank buttresses. Species seen: compound, palmate leaves in a dense bright crown, reddish scaly bark, broad plank buttresses at the base. Fits the description: plank buttresses running out f",
+   "lat": -33.8649607661641,
+   "lon": 151.215648675196,
+   "extras": 0,
+   "pin_checked": "2026-12-19"
+  },
+  "4459acc6-6214-473f-a5ab-95183faec66a": {
+   "outcome": "published",
+   "date": "2026-12-19",
+   "tree_id": "syd_020",
+   "city_slug": "sydney",
+   "file": "syd_020-weeping-lilly-pilly-palm-grove.jpg",
+   "reason": "The weeping lilly pilly from its foot among the Palm Grove's palms and understorey: a thick pale trunk splitting into two tall stems, with the garden's label on the trunk. Species seen: pale, finely flaking grey myrtle bark, a dense crown of narrow drooping leaves, the garden's label on the trunk na",
+   "lat": -33.8653941748213,
+   "lon": 151.21664645036,
+   "extras": 0,
+   "pin_checked": "2026-12-19"
+  },
+  "1334f724-aa3d-439c-9b44-78ac354a9d70": {
+   "outcome": "added",
+   "date": "2026-12-19",
+   "tree_id": "syd_018",
+   "city_slug": "sydney",
+   "file": "syd_018-altissima-fig-royal-botanic-garden-1334f724.jpg",
+   "reason": "Close view of the fig's base: smooth grey buttress roots over leaf litter, with the garden's label naming Ficus altissima fixed to the trunk. Sent in the same visit as the lead, from the same spot 6 m from our pin. Species seen: smooth pale grey fig bark, buttress and surface roots, ficus leaves abo",
+   "lat": -33.8646558708118,
+   "lon": 151.214431642338,
+   "extras": 0,
+   "pin_checked": "2026-12-19"
+  },
+  "93041445-6e46-45b3-b4d9-e26157872697": {
+   "outcome": "added",
+   "date": "2026-12-19",
+   "tree_id": "syd_019",
+   "city_slug": "sydney",
+   "file": "syd_019-black-booyong-royal-botanic-garden-93041445.jpg",
+   "reason": "Close view of the black booyong's plank buttresses winding out over the mulch, the garden's label wired to the trunk above them. Species seen: thin wavy plank buttresses, reddish flaking bark, the garden's label for Heritiera actinophylla on the trunk. Fits the description: the plank buttresses runn",
+   "lat": -33.8649607661641,
+   "lon": 151.215648675196,
+   "extras": 0,
+   "pin_checked": "2026-12-19"
+  },
+  "893152f3-8c87-4af2-bb85-8ed4ef9439e0": {
+   "outcome": "added",
+   "date": "2026-12-19",
+   "tree_id": "syd_020",
+   "city_slug": "sydney",
+   "file": "syd_020-weeping-lilly-pilly-palm-grove-893152f3.jpg",
+   "reason": "The garden's label on the trunk: Waterhousea floribunda, weeping lilly pilly, planted in 1828 from material Charles Fraser and Allan Cunningham collected on the Brisbane River. Species seen: the label reads Waterhousea floribunda, Weeping Lilly Pilly, on grey flaking bark. Fits the description: the ",
+   "lat": -33.8653941748213,
+   "lon": 151.21664645036,
+   "extras": 0,
+   "pin_checked": "2026-12-19"
+  },
+  "50d68b75-e5be-437f-b790-97461d025237": {
+   "outcome": "added",
+   "date": "2026-12-19",
+   "tree_id": "syd_019",
+   "city_slug": "sydney",
+   "file": "syd_019-black-booyong-royal-botanic-garden-50d68b75.jpg",
+   "reason": "The garden's label on the trunk: Heritiera actinophylla, black booyong, black jack, with its range and the older name Argyrodendron actinophyllum. Species seen: the label reads Heritiera actinophylla, black booyong, on reddish scaly bark. Fits the description: the garden's own label for this species",
+   "lat": -33.8649607661641,
+   "lon": 151.215648675196,
+   "extras": 0,
+   "pin_checked": "2026-12-19"
+  },
+  "2d7b0ad3-573f-416b-9c36-b23161d8fe9d": {
+   "outcome": "held",
+   "date": "2026-12-19",
+   "tree_id": "syd_018",
+   "reason": "doubt_photo: a close upward view of the fig's trunk and limbs, same visit and spot as the labelled close-up. I read it as the same tree, but the blind look could not match a fork or limb with the wide lead in two rounds; asked Hidde (ask_hidde.py)."
+  },
+  "9dca60d9-7cf7-449f-8013-aa280d310d78": {
+   "outcome": "held",
+   "date": "2026-12-19",
+   "tree_id": "syd_018",
+   "reason": "doubt_photo: the fig from close on its lawn, trunk leaning right on flared roots, same visit and spot as the labelled close-up. I read it as the same tree, but the blind look could not match it to the wide lead in two rounds; asked Hidde (ask_hidde.py)."
+  },
+  "f9652e4a-4290-43ca-8bbc-726eafe809de": {
+   "outcome": "held",
+   "date": "2026-12-19",
+   "tree_id": "syd_019",
+   "reason": "doubt_photo: the booyong's trunk and limbs with its base behind cycads, so the buttresses that identify it do not show. The blind look could not match it in two rounds; asked Hidde (ask_hidde.py)."
+  },
+  "e6b3b16a-c501-46fa-9aa6-85475f8a6ba7": {
+   "outcome": "held",
+   "date": "2026-12-19",
+   "tree_id": "syd_019",
+   "reason": "doubt_photo: the booyong from the path, buttressed reddish trunk with a slimmer stem beside it on the right as in the lead. I read it as the same tree, but the blind look could not match a single buttress or fork in two rounds; asked Hidde (ask_hidde.py)."
+  },
+  "6f990466-dc4e-4048-a5d8-2b8754be446d": {
+   "outcome": "held",
+   "date": "2026-12-19",
+   "tree_id": "syd_020",
+   "reason": "doubt_photo: a view up the lilly pilly's two stems among the Palm Grove understorey. The blind look could not match the stems or the hollows at the fork to the lead in two rounds, and the label says several such trees stand in the grove; asked Hidde (ask_hidde.py)."
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

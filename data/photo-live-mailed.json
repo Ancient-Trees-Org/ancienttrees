@@ -1790,7 +1790,71 @@
   },
   "p_222183a8bfd1e5262ec0f187": {
    "last": "2026-12-03",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "343064d3-4b58-45ff-b69b-0558f73e12f3",
+     "tree_id": "syd_018",
+     "tree_name": "Altissima Fig, Royal Botanic Garden",
+     "city": "Sydney",
+     "city_slug": "sydney",
+     "display_name": null,
+     "live": "2026-12-19"
+    },
+    {
+     "sighting_id": "f2a530ce-04bf-4951-a52d-f820e9fa8b5c",
+     "tree_id": "syd_019",
+     "tree_name": "Black Booyong, Royal Botanic Garden",
+     "city": "Sydney",
+     "city_slug": "sydney",
+     "display_name": null,
+     "live": "2026-12-19"
+    },
+    {
+     "sighting_id": "4459acc6-6214-473f-a5ab-95183faec66a",
+     "tree_id": "syd_020",
+     "tree_name": "Weeping Lilly Pilly, Palm Grove",
+     "city": "Sydney",
+     "city_slug": "sydney",
+     "display_name": null,
+     "live": "2026-12-19"
+    },
+    {
+     "sighting_id": "1334f724-aa3d-439c-9b44-78ac354a9d70",
+     "tree_id": "syd_018",
+     "tree_name": "Altissima Fig, Royal Botanic Garden",
+     "city": "Sydney",
+     "city_slug": "sydney",
+     "display_name": null,
+     "live": "2026-12-19"
+    },
+    {
+     "sighting_id": "93041445-6e46-45b3-b4d9-e26157872697",
+     "tree_id": "syd_019",
+     "tree_name": "Black Booyong, Royal Botanic Garden",
+     "city": "Sydney",
+     "city_slug": "sydney",
+     "display_name": null,
+     "live": "2026-12-19"
+    },
+    {
+     "sighting_id": "893152f3-8c87-4af2-bb85-8ed4ef9439e0",
+     "tree_id": "syd_020",
+     "tree_name": "Weeping Lilly Pilly, Palm Grove",
+     "city": "Sydney",
+     "city_slug": "sydney",
+     "display_name": null,
+     "live": "2026-12-19"
+    },
+    {
+     "sighting_id": "50d68b75-e5be-437f-b790-97461d025237",
+     "tree_id": "syd_019",
+     "tree_name": "Black Booyong, Royal Botanic Garden",
+     "city": "Sydney",
+     "city_slug": "sydney",
+     "display_name": null,
+     "live": "2026-12-19"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "4be001d1-ee21-48f8-81df-67bf1bb02d41",
