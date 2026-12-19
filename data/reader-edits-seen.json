@@ -423,6 +423,25 @@
     "species": "English Elm"
    }
   },
+  "0c0bcd97-24e6-4985-91ef-54cfa84ff2c0": {
+   "seen_at": "2026-12-19T12:51:56",
+   "tree": "chadds-ford/cdf_002",
+   "values": {
+    "age": null,
+    "girth_cm": 360,
+    "lat": 39.871688,
+    "lng": -75.647265,
+    "months": [
+     12,
+     12,
+     12,
+     12
+    ],
+    "name": "Eastern Hemlock at Old Kennett Meetinghouse Cemetery and Arboretum",
+    "note": "ee6ea65c23ae3572",
+    "species": "Eastern Hemlock"
+   }
+  },
   "0cafeb59-46ef-4db8-892e-5b62e6614262": {
    "seen_at": "2026-12-17T13:32:16",
    "tree": "paris/par_081",
