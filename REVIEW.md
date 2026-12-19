@@ -24,6 +24,7 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 Saturday, no Monday duties. Last 24 hours: reader-judge and press-machine commits, a digest, the iOS CI split and button-walk change; no site or copy changes of note. Sample of built pages (aachen, adare, adelaide, denver, about): no em dashes or banned words.
 - WARN site/dist/collections/ancient-oaks-of-europe.html and europes-most-remarkable-yews.html: "every coordinate verified" still on the page while about a third of pins are approximate. Hard rule 2 (faked precision). Standing since 2026-12-15, fourth day.
 - WARN data/cities/denver.json dnv_001 (Shakespeare Elm): still "Wych Elm (Ulmus glabra)" while the story doubts the species. Standing since 2026-12-18; see yesterday's entry.
+- NOTE APP collect-send-waiting.png vs collection-tab-full.png: the sheet says "2 photos added to the Wilhelminalinde" (one tree), but the Collected tab then shows two separate "Pending" tiles, both labelled Amsterdam, with generic placeholder art and no tree name. A visitor can read that as two trees collected, and the tiles do not say which tree is waiting. Possibly test-state only (the sweep's seeded data); a session should check with a real offline send. Other five screens (collect-intro, collect-place, collect-ticked, collect-voted, sheet copy) read consistently; no clipped photos, no false counts.
 
 ## 2026-12-17 code (full)
 
