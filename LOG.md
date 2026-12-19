@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 session: both new builds looked at, and the red Android share test
+
+- **Live, strangers only**: iPhone 1.0.8 (build 52) 49 phones, 0 crashes, 34 of 41 signed in at the wall; Android 16 88 phones, 0 crashes, one 6 s hang that came back, 39 of 43 signed in. Nothing asks for a pause; Apple's phased release is on day 3 of 7.
+- **The red "Share your photo" test was the test's fault, not the button's.** It scrolled the button only to the screen's foot (bottom at 640), where Collect, Save and Take me there lie over the page from 560, so the tap hit or missed them by a few pixels. ShareOwnPhotoWalk now scrolls on until the button stands above the bar and fails if it cannot. No product change. Passed twice at CI's screen size; the old test passed there too, so the red itself was not reproduced, only the overlap measured.
+
 ## 2026-12-19 session: an article about old trees in general no longer counts as news about us
 
 - The digest's "Where did they come from?" showed an Artsy exhibition of paintings as an article about us. Google matched the ordinary words "ancient trees" beside Artsy's own "Get the app". Hidde saw it was not about us.

@@ -12,11 +12,16 @@ import android.graphics.BitmapFactory
 import android.graphics.Canvas
 import android.graphics.Color
 import android.graphics.Paint
+import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.test.hasTestTag
+import androidx.compose.ui.test.isRoot
 import androidx.compose.ui.test.junit4.createEmptyComposeRule
+import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
+import androidx.compose.ui.test.performTouchInput
+import androidx.compose.ui.test.swipe
 import androidx.test.core.app.ActivityScenario
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -101,7 +106,24 @@ class ShareOwnPhotoWalk {
             rule.waitUntil(60_000) {
                 runCatching { rule.onAllNodes(hasTestTag("tree-your-photo-share")).fetchSemanticsNodes().isNotEmpty() }.getOrDefault(false)
             }
-            rule.onNodeWithTag("tree-your-photo-share").performScrollTo().performClick()
+            val button = rule.onNodeWithTag("tree-your-photo-share")
+            button.performScrollTo()
+            // SCROLLED INTO VIEW IS NOT IN THE CLEAR (CI, 2026-12-19): the page's three
+            // buttons lie over its foot, so on a small phone the tap fell on them and
+            // nothing was shared. A person scrolls on; so does the walk, slowly, so the
+            // page does not glide. What it taps must stand above the bar.
+            val bar = { rule.onNodeWithTag("tree-collect").fetchSemanticsNode().boundsInRoot.top }
+            val foot = { button.fetchSemanticsNode().boundsInRoot.bottom }
+            android.util.Log.i("ShareOwnPhotoWalk", "button foot ${foot()}, bar ${bar()}")
+            for (i in 0 until 4) {
+                if (foot() <= bar()) break
+                rule.onAllNodes(isRoot()).onFirst().performTouchInput {
+                    swipe(Offset(width / 2f, height * 0.6f), Offset(width / 2f, height * 0.4f), 1200)
+                }
+                rule.waitForIdle()
+            }
+            assertTrue("Share your photo stays under the page's buttons", foot() <= bar())
+            button.performClick()
             val ui = InstrumentationRegistry.getInstrumentation().uiAutomation
             val end = System.currentTimeMillis() + 15_000
             var over = ""
