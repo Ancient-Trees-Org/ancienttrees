@@ -1668,6 +1668,23 @@
     "species": "White Fig and Banyan Fig"
    }
   },
+  "3ffa2344-7a0d-4f35-95e6-10ea5f64928e": {
+   "seen_at": "2026-12-19T13:59:14",
+   "tree": "budapest/bud_015",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 47.526384,
+    "lng": 19.049985,
+    "months": [
+     12,
+     12
+    ],
+    "name": "London Planetree a Budapest",
+    "note": "c80e8d338b838a76",
+    "species": "London Planetree (Platanus × acerfolia)"
+   }
+  },
   "40413dcc-d238-4fba-877d-6a3ceea9b805": {
    "seen_at": "2026-12-07T07:47:22",
    "tree": "istanbul/ist_019",
@@ -6523,6 +6540,22 @@
     "name": "Olivo",
     "note": "77e948808fd689fa",
     "species": "Olea europea"
+   }
+  },
+  "e3a8490f-a98d-4057-8fc9-337d12c0132b": {
+   "seen_at": "2026-12-19T13:59:14",
+   "tree": "budapest/bud_016",
+   "values": {
+    "age": "200",
+    "girth_cm": null,
+    "lat": 47.525568,
+    "lng": 19.047584,
+    "months": [
+     12
+    ],
+    "name": "Japanese Pagoda Tree a Budapest",
+    "note": "30cc38d69f54c72d",
+    "species": "Japanese Pagoda Tree"
    }
   },
   "e40c2304-4b99-404c-90fa-f07b5f959b27": {
