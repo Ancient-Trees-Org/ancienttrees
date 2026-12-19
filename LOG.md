@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 reader judge: Waterford pin report thanked, pin kept
+
+- Waterford report 1000223 (wrong location, People's Park Fennessii Oak, wtf_001), left open by the previous run while a detail might follow: still no coordinate, grid reference or words 19 minutes on. Our pin is the Heritage Trees of Ireland register point inside People's Park, so there was nothing to move it to. I closed it with the standard pin thank-you, which claims no move. If a detail arrives later, the row opens again.
+- Nothing else waited: no photographs, no new trees, no tips, no feedback, no note checks, no reader edits and no copyright notices. reader_backlog --unjudged is empty at start and end.
+
 ## 2026-12-19 reader judge: the Children's Fig and the strangler fig in Sydney get their first photographs
 
 - The same reader went on through the Royal Botanic Garden and sent 8 more photographs of two trees that had none:
