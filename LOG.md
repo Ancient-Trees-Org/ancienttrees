@@ -15,6 +15,13 @@
 - Four further photographs are held: a whole view of the Children's Fig from another side, two base close-ups and a view up the strangler's stems. I could not find one feature to match in each pair, and the blind look said cannot_tell three times. For Hidde: four photo questions are in the digest (data/photo-questions.json). The photos stay held until he answers.
 - Waterford report 1000223 (wrong location, People's Park Fennessii Oak) **stays open**. It came in 14 minutes before this run with no detail, coordinate or words, and its "report detail" row may still follow. Our pin is the register's approximate one, so nothing can move yet. The next run takes it.
 - No open note checks, reader edits or copyright notices. reader_backlog --unjudged is empty at start and end. Twelve old `lead` rows in _sightings.json are owner-account or September photos that the inbox does not count. I left them as they are.
+## 2026-12-19 night run (22:11 UTC window): nothing to take, nothing changed
+
+- No tree or page changed. Own research is paused, nothing is ready to write, and the 470 "awaiting a writer" trees are stale files, duplicates, or trees with a held id. I did not dispatch an agent for them.
+- Rung 1: the 8 Sydney photographs (syd_012, syd_017) are the reader judge's. Nothing a reader sent is late.
+- Rung 2: health.py has one red, the app bugs. The Perth tree-count row has its test and waits for the reader to confirm. The zoomable-photographs row is a UX call and waits for Hidde.
+- Rung 4: press mail is quiet until 2027-01-05 and many batches already wait, so no sourcing.
+- No command was refused.
 
 ## 2026-12-19 reader judge: three Royal Botanic Garden trees in Sydney get their first photographs, and the lilly pilly turns out to be from 1828
 
