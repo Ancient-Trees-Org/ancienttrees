@@ -21626,6 +21626,45 @@
    "seen": "2026-12-19",
    "judged": "2026-12-19",
    "published_as": "darmstadt/dst_001"
+  },
+  {
+   "sighting_id": "0c0bcd97-24e6-4985-91ef-54cfa84ff2c0",
+   "user_id": "p_3bb2d9b77f839015a3f92de9",
+   "mine": false,
+   "name": "Eastern Hemlock at Old Kennett Meetinghouse Cemetery and Arboretum",
+   "unsure_among": null,
+   "species": "Eastern Hemlock",
+   "age": null,
+   "girth_cm": 360,
+   "girth_hugs": null,
+   "note": "This stalwart Eastern Hemlock seems to be standing up to the Hemlock woolly adelgid infestation which threatens the species in eastern North America. It sits at the northeastern edge of the old Quaker cemetery.",
+   "latitude": 39.8716879829231,
+   "longitude": -75.6472650000015,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_3bb2d9b77f839015a3f92de9/0C0BCD97-24E6-4985-91EF-54CFA84FF2C0.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/0c0bcd97-24e6-4985-91ef-54cfa84ff2c0-extra-1.jpg",
+    "out/sightings/0c0bcd97-24e6-4985-91ef-54cfa84ff2c0-extra-2.jpg",
+    "out/sightings/0c0bcd97-24e6-4985-91ef-54cfa84ff2c0-extra-3.jpg"
+   ],
+   "extra_months": [
+    12,
+    12,
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-19"
   }
  ]
 }
