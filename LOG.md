@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 night run, seventh attempt: shipped nothing, same state
+
+- Pulled, no claims standing, 0 READY leads. Pending research files are stale or duplicates of live trees; the two genuine ones (taiwan, wexford: one tree each) are below the six-candidate floor and Taiwan's sits within 50 m of a live tree. Health's only red is the same two app BUG rows (Perth count waits on the reader, zoom discoverability is a UX row for Hidde). Nothing workable.
+
 ## 2026-12-19 night run, sixth attempt: shipped nothing, same state
 
 - No claims standing, 0 READY leads, `passcheck.py --pending` lists only stale research files and duplicates of live trees (own research is paused). Health green, no red cells. The two open code-audit rows are a reader-confirmation wait and a UX row, neither a run's. Nothing workable.
