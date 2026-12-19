@@ -300,6 +300,11 @@
    "outcome": "waiting",
    "why": "Drive link answers with a sign-in page; ask him to attach it or open the link to anyone (next reply)"
   },
+  "901b79ff552881eb": {
+   "date": "2026-12-19",
+   "outcome": "declined",
+   "why": "a calendar invitation, not a photograph"
+  },
   "93752ad50645e007": {
    "date": "2026-12-18",
    "outcome": "declined",

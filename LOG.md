@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 Mac morning package: the daily digest saves itself again
+
+- **Broken and fixed**: the digest of 18 December was built twice in the night and thrown away twice. The checks before a push run three photo tests that need Pillow, and the digest workflow did not install it. It does now (data-digest.yml), and the third run landed.
+- No product change. The inbox was read and replies drafted; nothing was sent.
+
 **Older entries live in the archive**, moved by `scripts/archive_logs.py`, nothing deleted:
 
 - [2026-12](archive/LOG-2026-12.md)
