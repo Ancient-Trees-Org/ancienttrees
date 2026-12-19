@@ -11,6 +11,13 @@
 - **Margaret Island park page** now counts eight trees. Fourteen app titles were added.
 - No copyright notices, reports, note checks, reader edits or feedback were waiting. `--unjudged` read 0 at the start and the end.
 
+## 2026-12-19 night run (window 13:49): nothing to publish, short window
+
+- Nothing changed on the site. The ladder gave no work for a night run: the reader backlog is clear (two Budapest photographs and the Bremen camellia tip wait on the reader judge, which owns them), health's only red is two open app rows (the Perth count, which waits on the reader, and a UX row for the zoom hint), and own research is paused.
+- Read 4 new tree notes (none on the closed list) and marked them seen. Note checks: 0.
+- Enrichment pass london+budapest (lon_060 Elder Oak, bud_014 Meadow Walnut): the FŐKERT page carries no girth, height or age, so the 6 gaps are closed as dead ends for 90 days. Both claims released.
+- prepare.py: 3 READY leads, none writable (reader photograph or tip with no photograph yet).
+
 ## 2026-12-19 reader judge: a black walnut on Margaret Island is live
 
 - **New on the site:** The Meadow Walnut of Margaret Island (budapest/bud_014). It is a big black walnut on open lawn on the island's western side, sent through the app with the phone's GPS fix, so its pin is confirmed. Their photograph leads; it is filed as winter, bare. The age is about 200 years, by their estimate. The story covers what the park authority's sources say about the island's walnuts and nothing else.
