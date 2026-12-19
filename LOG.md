@@ -2,6 +2,13 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 night run (window from 11:31 UTC): nothing to do, nothing changed
+
+- **Did nothing useful.** Rung 1 was clear: `reader_backlog.py` and `--unjudged` both read 0. Rung 2: `health.py` was red only on "Open app bugs" (2 open). One is the Perth tree count, which already has its test and waits for the reader to confirm. The other is the photo viewer being hard to find, which is a UX call and not a run's.
+- The only READY lead is the Horn-Lehe camellia tip (#2670). Its sighting and photograph never reached the database, so the reader judge owns it and the night run left it alone.
+- `reader_words.py`, `recognise.py --stuck` and `enrich.py` had nothing. Own research is paused. The open SPEED and CODE rows are all iOS Swift work that needs the Mac's Xcode worktree and simulator, which this runner doesn't have.
+- The session-start brief says the morning package (ochtendpakket, qa, pers) is missing, and that the iOS app failed twice on its schedule. Both belong to the Mac's night shift and CI, and I did neither. The dependabot branches (astro 7.5.0, supabase-js 2.120.0) still need a hand merge from a session.
+
 ## 2026-12-19 reader judge: a fourth test photo held, nothing else waiting
 
 - **Held**: another "Demo" upload from our own test account (sighting 7e479969), sent from Amsterdam for the Totteridge Yew (lon_001). It shows the same Japanese-shrine camphor as the three before it, so it is held as `wrong_tree`. Nothing went up and no mail was sent.
