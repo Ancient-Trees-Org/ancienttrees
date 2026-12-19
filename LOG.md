@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 reader judge: an oak on the beach at Klippinge goes live
+
+- **New on the site:** The Beach Oak of Klippinge (klippinge/kli_001) is a new one-tree place on Stevns, Denmark. A reader sent it through the app with the photograph's own GPS. It is a pedunculate oak growing on the shingle beach at Køge Søhuse, by Køge Bay, in full leaf in September. An oak on the beach itself is plainly worth the walk. The pin is confirmed on the fix. The place name comes from OpenStreetMap: postcode 4672 Klippinge. No register entry or article was found, and the reader gave no age or girth, so the story says only where it stands. Its titles are in all seven languages, the place name is in city-aliases, and the photograph is filed as `green`.
+- No copyright notices, reports, note checks, reader edits or feedback were waiting. `--unjudged` read 0 at the start and at the end.
+
 ## 2026-12-19 reader judge: a twisted beech near Pfungstadt goes live
 
 - **New on the site:** The Twisted Beech of Pfungstadt (pfungstadt/pfu_001), a new one-tree place in Hesse, south of Darmstadt. A reader sent it through the app with the photograph's own GPS. It is a beech with a short mossy trunk, standing on a bank of leaves beside a lane at the edge of the woods, with bare limbs that coil in every direction. It is plainly worth the walk. The pin is confirmed on the fix. The 365 cm girth and the age of about 200 years are on the page as the visitor's. No register entry or article was found. Their second photograph, from the foot of the tree, is the same trunk and is in the gallery. The titles are in all seven languages, and the place name was looked up (city-aliases).

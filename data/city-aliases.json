@@ -4,6 +4,9 @@
   "only_real_differences": "Every pair here must be a genuine difference between the local name and current English usage. Never add an identity pair (krakow -> krakow): the build check reads a key as proof the name is wrong, so an identity pair would fail the build on a correct city. Never add an archaic exonym either. English has dropped Leghorn for Livorno and Saragossa for Zaragoza, and reviving one would be the same mistake pointing the other way.",
   "no_exonym_exists": "Most places have no separate English name and must not be given one: Bologna, Porto, Trieste, Lucca, Verona, Caserta, Palermo, Setubal, Guimaraes, Bucaco, Cordoba, Granada, Malaga, Valencia, Zaragoza, Krakow, Gdansk, Kyoto, Osaka, Helsinki, Ljubljana. Leaving these alone is correct.",
   "aliases": {
+    "klippinge": [
+      "クリッピンゲ"
+    ],
     "napoli": "naples",
     "firenze": "florence",
     "roma": "rome",
@@ -3380,6 +3383,7 @@
       "北本市",
       "Kitamoto-chhī"
     ],
+    "klippinge": "Klippinge",
     "ko-pha-ngan": [
       "Ko Pha-ngan",
       "パンガン島",

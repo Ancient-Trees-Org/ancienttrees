@@ -1,0 +1,72 @@
+{
+  "city": "Klippinge",
+  "country": "Denmark",
+  "status": "needs_curation",
+  "intro": "Klippinge is a village on Stevns, the chalk peninsula south of Copenhagen on the east coast of Zealand. North of it the farmland runs down through woods to the shore of Køge Bay at Køge Søhuse, a scatter of summer houses by the water. There, on the pebble beach itself, grows a pedunculate oak, rooted in the shingle a few steps from the sea. A visitor sent us its photograph.",
+  "meta_description": "The oak that grows on the beach at Køge Søhuse, north of Klippinge on Stevns, Denmark: rooted in the shingle by Køge Bay, and how to find it.",
+  "hero_tree_id": "kli_001",
+  "oldest_tree_id": "kli_001",
+  "trees": [
+    {
+      "id": "kli_001",
+      "name": "The Beach Oak of Klippinge",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "location": {
+        "address": "Beach at Køge Søhuse, off Sønakkevej, Klippinge, Stevns, Zealand",
+        "latitude": 55.3942616666667,
+        "longitude": 12.37007,
+        "neighbourhood": "Køge Søhuse"
+      },
+      "story": "A pedunculate oak that grows on the beach itself, rooted among the pebbles a few steps from the water of Køge Bay. It stands on the shore at Køge Søhuse, north of Klippinge on the Stevns peninsula of Zealand, where the woods come down to the sea.",
+      "how_to_recognise": "On the shingle between the woods and the sea: a lone oak with a stout grey trunk on spreading roots among the pebbles, its crooked upper limbs reaching out towards the water, timber groynes running into the sea beyond it.",
+      "verified_sources": [],
+      "access": "Free. On the open beach at Køge Søhuse, reached along the shore.",
+      "found_by_reader": {
+        "sighting_id": "0f1bd32d-a74f-4e5f-a048-4ac0af441660",
+        "date": "2026-12-19"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "0f1bd32d-a74f-4e5f-a048-4ac0af441660",
+        "moved_m": 0,
+        "date": "2026-12-19",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-19 reader judge: sent through the app (sighting 0f1bd32d-a74f-4e5f-a048-4ac0af441660) with the photograph's own GPS. Photograph viewed: the whole oak standing on a shingle beach, a stout grey trunk on spreading roots among the pebbles and a crooked crown in full green leaf, woods behind, the sea and timber groynes to the right, overcast daylight, colour. Reverse geocode (OpenStreetMap): Sønakkevej, Køge Søhuse, Stevns Municipality, postcode 4672 Klippinge. No register entry within 100 m and no article within 300 m; published under the closed list for a reader's tree: an oak growing on the beach itself is plainly worth the walk. The reader's own figures: name 'Pedunculate Oak in Klippinge', species 'Pedunculate Oak', no age, no girth. Lobed oak leaves in the photograph fit their species.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/kli_001-the-beach-oak-of-klippinge.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_a08f4af5b4315b49066afc94",
+        "sighting_id": "0f1bd32d-a74f-4e5f-a048-4ac0af441660",
+        "taken_month": 9,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "green",
+        "note": "Photographed by a reader and sent through the app (2026-12-19); viewed and approved on 2026-12-19: the whole oak standing on a shingle beach, a stout grey trunk on spreading roots among the pebbles and a crooked crown in full green leaf, woods behind, the sea and timber groynes to the right, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    }
+  ],
+  "question_meta": "The tree to see near Klippinge on Stevns: a pedunculate oak growing on the pebble beach at Køge Søhuse, by Køge Bay.",
+  "question_answer": "The tree we know near Klippinge is a pedunculate oak growing on the pebble beach at Køge Søhuse, north of the village on the shore of Køge Bay. It is free to see from the beach.",
+  "question_context": "Klippinge lies on Stevns, the peninsula that pushes out into the Baltic from the east coast of Zealand, about an hour south of Copenhagen. Stevns is best known for its chalk cliff, Stevns Klint, on the far side of the peninsula, but its northern shore is gentler: fields and small woods slope down to Køge Bay, and at Køge Søhuse a row of summer houses sits behind a narrow beach of pebbles and sand, with old timber groynes running out into the water. Oaks are common in Danish woods, but they rarely grow on the beach itself. This one does. Its trunk stands in the shingle, its roots spread among the stones a few steps from the sea, and its crooked upper limbs lean out over the water, shaped by the wind off the bay. We do not know its age or girth yet. It can be reached on foot along the shore, and it is free to see at any time of day. A visitor sent us its photograph in September, when the crown was in full leaf; if you have measured it, tell us on its page.",
+  "faq": [
+    {
+      "q": "Can I visit The Beach Oak of Klippinge?",
+      "a": "Yes. It stands on the open beach at Køge Søhuse, north of Klippinge, and is free to see from the shore."
+    },
+    {
+      "q": "Where exactly is the oak on the beach?",
+      "a": "On the shingle at Køge Søhuse, off Sønakkevej, between the woods and the water of Køge Bay."
+    },
+    {
+      "q": "How old is the Beach Oak of Klippinge?",
+      "a": "We do not know yet. No register or article gives its age; if you know it, tell us on its page."
+    }
+  ]
+}

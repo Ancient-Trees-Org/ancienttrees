@@ -404,6 +404,34 @@
    "agreed": null
   },
   {
+   "id": "lead:0f1bd32d-a74f-4e5f-a048-4ac0af441660",
+   "seen": "2026-12-19",
+   "kind": "a tree we do not map",
+   "tree": "Pedunculate Oak in Klippinge",
+   "city": null,
+   "species": "Pedunculate Oak",
+   "photo": "p_a08f4af5b4315b49066afc94/0F1BD32D-A74F-4E5F-A048-4AC0AF441660.jpg",
+   "reader_note": "Large old oak in the middle  of the beach",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a pedunculate oak growing on the shingle beach at Koge Sohuse by Koge Bay, north of Klippinge, a stout trunk among the pebbles and a crooked crown in full leaf; an oak on the beach itself is plainly special, GPS from the photo. Live as klippinge/kli_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:a037b3e9-0095-40b2-a911-f5bb95983577",
    "seen": "2026-12-18",
    "kind": "a tree we do not map",
