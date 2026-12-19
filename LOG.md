@@ -2,6 +2,14 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 night run: deploy fixed (rung 2), nothing else this window
+
+- **Breakage fixed:** every site build since the Klippinge oak went live (e3c92c94d) failed with `s.normalize is not a function`. That commit put Klippinge's Japanese name into the `aliases` block of data/city-aliases.json as a list. `aliases` must hold local spelling to English name as strings, and `checkCityNames` in city-aliases.ts throws on a list. I removed the entry and put the name into `search_names.klippinge` (now `["Klippinge", "クリッピンゲ"]`), where the other places keep theirs. Preflight reads 0 problems. The site has been stale since then, because the failing builds left the live version as it was.
+- **Not confirmed live:** pushes skip the deploy and this runner's token cannot dispatch it (HTTP 403 on `gh workflow run deploy.yml`). The next scheduled build or knock should carry the fix. If it still fails, the log line to read is the one under "generating static routes".
+- **Open, not done this window:** open app BUG rows in data/code-audit.json (2, both found by people) are red in health.py. I started no work on them.
+- **Reader work:** `reader_backlog.py` showed nothing late. Three new tree notes (Store Heddinge, Klippinge, Chadds Ford) were read and none fell under the closed list, so none was hidden. They are marked seen.
+- **Follow-up:** a script step wrote a search name into `aliases` instead of `search_names`. A preflight check that `aliases` values are strings would catch this before the deploy does.
+
 ## 2026-12-19 reader judge: three northern white cedars in the Brandywine burial ground go live
 
 - **New on the site:** The Northern White Cedar of Old Kennett Meetinghouse (chadds-ford/cdf_004). The reader who sent the hemlock and the tulip tree sent this as a photograph of the hemlock, cdf_002. Their four photographs show something else: three thick, stringy red-brown trunks in a row under one evergreen crown in the middle of the burial ground, and the tag on the trunk reads American arborvitae, Thuja occidentalis. So it became `other_tree` and then a tree of its own. It is on their hand-placed pin, kept approximate. The tag goes into verify_notes and sources, and their girth goes into the story as theirs. The whole-group photograph leads. The tagged trunk and the view from under the crown are in the gallery, and the tag photo is marked as a sign. The Chadds Ford intro names the cedars. Titles are in seven languages.
