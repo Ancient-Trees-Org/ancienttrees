@@ -506,6 +506,28 @@
    "agreed": null
   },
   {
+   "id": "sight:caf63462-5418-4b04-941f-8ae4cf2d9b00",
+   "seen": "2026-12-19",
+   "kind": "photo of a tree we map",
+   "tree": "King Oak",
+   "city": "Tullamore",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "photo": "out/sightings/caf63462-5418-4b04-941f-8ae4cf2d9b00.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak (Quercus robur)"
+   },
+   "verdict": "hold",
+   "reason": "doubt_photo: a screenshot of a phone gallery app round a summer photo of a big oak that fits the King Oak; held until its maker says it is theirs. Sent to the reader's collection only, so no submissions row to ask on.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:a037b3e9-0095-40b2-a911-f5bb95983577",
    "seen": "2026-12-18",
    "kind": "a tree we do not map",

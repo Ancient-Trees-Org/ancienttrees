@@ -2,6 +2,13 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 reader judge (19:46 UTC): King Oak photograph held as a screenshot; empty Ruth Witness Tree report closed
+
+- Nothing changed on the site. `reader_backlog.py --unjudged` read 0 at the start and the end. There were no copyright notices, leads, note checks, reader edits, tips or feedback.
+- **King Oak, Tullamore (tlm_001), sighting caf63462**: held as `doubt_photo`. The file is a screenshot of a phone's gallery app, with the status bar, the gallery buttons and a strip of thumbnails around the picture. The picture itself is a big summer oak with heavy spreading limbs, which fits the King Oak, and it would be the tree's first photograph. A screenshot waits for its maker's yes. The reader only added it to their own collection, so there is no submissions row and `hold_reply.py` sent no mail.
+- For Hidde: the King Oak photograph (sighting caf63462) looks like the reader's own gallery photo. If they send the original from the app, or tell us they took it, it can go up as the tree's first photograph.
+- **Report 1000222** on the Ruth Witness Tree (franklin-tennessee/fwo_005) was still an empty "something else" chip after 76 minutes, so it is closed `holds` with no mail. The earlier note for Hidde about this reader stands.
+
 ## 2026-12-19 reader judge (18:42 UTC): nothing to judge; the Ruth Witness Tree's empty reports are its own adder's
 
 - Nothing changed on the site. `reader_backlog.py --unjudged` read 0 at the start and the end. There were no copyright notices, sightings, leads, note checks, reader edits, tips or feedback.

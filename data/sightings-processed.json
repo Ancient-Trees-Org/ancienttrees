@@ -12351,6 +12351,12 @@
    "lon": -75.647445739614,
    "taken_at": "2026-12-18",
    "pin_checked": "2026-12-19"
+  },
+  "caf63462-5418-4b04-941f-8ae4cf2d9b00": {
+   "outcome": "held",
+   "date": "2026-12-19",
+   "tree_id": "tlm_001",
+   "reason": "doubt_photo: a screenshot of a phone's gallery app (status bar, gallery buttons and thumbnail strip round the picture), so no camera data says who took it; held until the maker says it is theirs. The picture itself shows a big summer oak with heavy spreading limbs, which fits the King Oak."
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
