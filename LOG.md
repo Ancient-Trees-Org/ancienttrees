@@ -2,6 +2,13 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 reader judge (18:42 UTC): nothing to judge; the Ruth Witness Tree's empty reports are its own adder's
+
+- Nothing changed on the site. `reader_backlog.py --unjudged` read 0 at the start and the end. There were no copyright notices, sightings, leads, note checks, reader edits, tips or feedback.
+- **Report 1000222** on the Ruth Witness Tree (franklin-tennessee/fwo_005) is still an empty "something else" chip, 12 minutes old. It stays open for an hour in case the detail follows, as with the earlier ones.
+- **A pattern:** all five empty "something else" reports on this tree (1000217 to 1000220, now 1000222) come from the same account, the reader who added the tree on 12-18. Detail does arrive on other readers' "something else" reports (1000208, 1000210), so the field works. This reader seems to want something changed on their own tree and is not getting as far as typing it. Two guesses from the page: the subdivision name (their note gives a different name from the one in the Tennessee Urban Forestry Council source we used), or the `access` line saying we do not know whether the park is open.
+- For Hidde: the adder of the Ruth Witness Tree has tapped "something else" five times over two days without typing anything. A short personal mail asking what they want changed (or pointing them to Edit tree, since it is their own tree) would settle it. No bug was filed, because they have not said anything fails.
+
 ## 2026-12-19 reader judge: nothing to judge, one report left open
 
 - `reader_backlog.py --unjudged` read 0 at the start and the end of the run. No copyright notices, sightings, leads, note checks, reader edits, feedback or new submissions were waiting.
