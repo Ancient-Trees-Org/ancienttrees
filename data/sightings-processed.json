@@ -12236,6 +12236,12 @@
    "date": "2026-12-19",
    "tree_id": "lon_001",
    "reason": "wrong_tree: a test upload named 'Demo' from our own account, sent from Amsterdam for the Totteridge Yew. The photograph shows a huge camphor on a grassy mound behind a wooden fence with a small shrine hut and a stone lantern, a Japanese shrine setting, not a yew in a London churchyard. Nothing goes "
+  },
+  "f18cdb24-b812-4fb8-baba-72aa474a82cb": {
+   "outcome": "held",
+   "date": "2026-12-19",
+   "tree_id": "lon_001",
+   "reason": "wrong_tree: a third test upload named 'Demo' from our own account (mine), sent from Amsterdam for the Totteridge Yew. The same picture as 85d68b74 and 1cdf1a66: a huge camphor on a grassy mound with a small shrine hut, a stone lantern and a wooden rail fence, not a hollow propped yew. Nothing goes up, no mail."
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

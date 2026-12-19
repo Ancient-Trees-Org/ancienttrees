@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 reader judge: a third test photo held, nothing else waiting
+
+- **Held**: another "Demo" upload from our own test account (sighting f18cdb24), sent from Amsterdam for the Totteridge Yew (lon_001). It is the same Japanese-shrine camphor as the two earlier today and yesterday, so it is held as `wrong_tree`. Nothing went up and no mail was sent.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, tips or feedback. `reader_backlog.py --unjudged` read 0 at the start and the end. qa `--source-only`, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-19 reader judge: one mail reply filed, nothing else waiting
 
 - **Handled**: the Sydney ambassador answered this morning's "New on the Sydney list" mail (14 new trees) with a short acknowledgement. There was no question or fact in it, so it was filed as handled and no mail was sent. Hidde sees their words in the digest.
