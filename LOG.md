@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 third attempt: nothing shipped
+
+- READY shelf 0, no claims, own research paused, so nothing to write or dispatch. Deploy: all pushes since the Klippinge fix were skipped and this runner still gets 403 on dispatch, so the fix is not confirmed live; the next scheduled build or knock must carry it. Still open: 2 app BUG rows in data/code-audit.json.
+
 ## 2026-12-19 write pass: Horn-Lehe camellia not written, taken off the READY shelf
 
 - **Nothing shipped.** The one READY lead, the Common Camellia at the Botanika in Horn-Lehe (reader tip #2670), cannot ship honestly yet. Its photograph has still not reached the database (`sightings_inbox.py --status`: 0 waiting), and a stranger's tree is never judged blind. A search for a written source on the Botanika's oldest camellia found nothing. The park's oldest plant on record is a Rhododendron calophytum from the 1930s.
