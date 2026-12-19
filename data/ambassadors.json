@@ -6623,6 +6623,13 @@
       ],
       "since": "2026-12-18",
       "mailed": []
+    },
+    "ellesmere": {
+      "trees": [
+        "ell_001"
+      ],
+      "since": "2026-12-19",
+      "mailed": []
     }
   },
   "keep_ask": [
