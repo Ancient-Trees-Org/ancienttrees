@@ -1617,6 +1617,25 @@
     "species": "European Yew"
    }
   },
+  "3ef31b25-455c-4054-a0d1-789d86a42dce": {
+   "seen_at": "2026-12-19T13:34:45",
+   "tree": "chadds-ford/cdf_003",
+   "values": {
+    "age": null,
+    "girth_cm": 540,
+    "lat": 39.871789,
+    "lng": -75.646582,
+    "months": [
+     12,
+     12,
+     null,
+     12
+    ],
+    "name": "Tulip Poplar in Old Kennett Meetinghouse Cemetery and Arboretum",
+    "note": "adf1793646de70f8",
+    "species": "Tulip Tree"
+   }
+  },
   "3f396716-2499-4084-8bc0-84c39d527979": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "melbourne/mel_021",
