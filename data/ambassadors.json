@@ -4067,6 +4067,16 @@
         "The Pasture Oak of Trautheim"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_2148c0446f3fa2f271c63512",
+      "place_slug": "roslin",
+      "place_name": "Roslin",
+      "date": "2026-12-19",
+      "trees": [
+        "Grandfather, the Roslin Glen Chestnut"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
