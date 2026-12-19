@@ -2903,6 +2903,43 @@
    },
    "tree": "mainau/mnu_006"
   },
+  "945d266f-9aed-42c6-93bf-8f52e3fff53c": {
+   "extras": {
+    "1": {
+     "date": "2026-12-19",
+     "file": "rom_025-the-plane-of-viale-jonio-945d266f-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-19",
+     "file": "rom_025-the-plane-of-viale-jonio-945d266f-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-19",
+     "file": "rom_025-the-plane-of-viale-jonio-945d266f-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the swollen lower trunk forking into two great limbs",
+     "in_new": "centre, fork above the bulging trunk, yellow traffic light to its right",
+     "in_old": "centre, same fork above the bulging trunk, traffic light to its right"
+    },
+    "2": {
+     "feature": "the ring-like bulges on the lower trunk and the leaning left limb",
+     "in_new": "right half, the bulging trunk with the left limb leaning up-left",
+     "in_old": "centre, the same bulging trunk below the left limb"
+    },
+    "3": {
+     "feature": "the ring-like bulges on the lower trunk and the leaning left limb",
+     "in_new": "centre, the bulging trunk with the left limb leaning up-left, traffic light behind",
+     "in_old": "centre, the same bulging trunk below the left limb"
+    }
+   },
+   "tree": "rome/rom_025"
+  },
   "94be5b76-fd13-46b8-965d-0486dd325d63": {
    "extras": {
     "1": {

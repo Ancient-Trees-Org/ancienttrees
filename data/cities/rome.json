@@ -1144,10 +1144,18 @@
       "location_precision": "confirmed",
       "curation_status": "ai_generated",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/rom_025-the-plane-of-viale-jonio.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "green",
+        "source": "contributor",
+        "contributor_user_id": "p_95eb0fbb26acf61e95cc3afe",
+        "sighting_id": "945d266f-9aed-42c6-93bf-8f52e3fff53c",
+        "note": "Photographed by a reader and sent through the app (2026-12-08); a viewing pass approved it on 2026-12-19: The whole tree in daylight: a massive swollen plane trunk on a street corner between yellow traffic lights and a zebra crossing, forking into two great limbs. Fits our pin 7 m off and the recognition line; the page had no photograph. Species seen: palmate maple-like plane leaves, flaking mottled plane bark on the limbs, broad spreading crown. Fits the description: a very thick trunk (fits 5.53 m round) standing on a main road at a junction with traffic lights, crossings and a lane marking, tall two-limbed crown. Beside the photographs on the page: no photograph on the page yet; the reader's three further pictures show the same swollen trunk with the same ring-like bulges and the same traffic light beside it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "height_m": 32.0,
       "verify_notes": "Height 32.0 m from the italy-masaf register, matched on our own pin (0 m away).",
@@ -1156,7 +1164,48 @@
       "official_register": {
         "name": "Elenco degli alberi monumentali d'Italia (MASAF), no. 17/H501/RM/12",
         "url": null
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/rom_025-the-plane-of-viale-jonio-945d266f-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_95eb0fbb26acf61e95cc3afe",
+          "sighting_id": "945d266f-9aed-42c6-93bf-8f52e3fff53c-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-19 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "green"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/rom_025-the-plane-of-viale-jonio-945d266f-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_95eb0fbb26acf61e95cc3afe",
+          "sighting_id": "945d266f-9aed-42c6-93bf-8f52e3fff53c-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-19 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "green"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/rom_025-the-plane-of-viale-jonio-945d266f-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_95eb0fbb26acf61e95cc3afe",
+          "sighting_id": "945d266f-9aed-42c6-93bf-8f52e3fff53c-extra-3",
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-19 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "green"
+        }
+      ]
     },
     {
       "id": "rom_026",

@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 reader judge: the Plane of Viale Jonio in Rome gets its first photographs
+
+- **The Plane of Viale Jonio** (rom_025), Rome's second-thickest registered plane, had no photograph. A reader sent four from the app, taken 8 December, 7 m from our pin. The lead now shows the whole tree: its swollen trunk at the traffic lights where it forks into two big limbs. The other three show the same trunk from closer, with the same bulges and the same traffic light, and are in the gallery. All are filed as green (season_seen). It is not a new tree, so it needs no new titles.
+- Nothing else waited: no copyright notices, reports, note checks, reader edits, tips, feedback or readers' words. The 12 old `lead` rows in _sightings.json are our own account's photographs, left alone as before. `reader_backlog.py --unjudged` read 0 at the start and at the end. qa `--source-only`, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-19 night run, third attempt: shipped nothing, same state as the second
 
 - Re-checked in order: no claims, `leads.py --ready` 0, pending has only taiwan (1) and wexford (1), `recognise.py --stuck` empty, health.py red only on the same two open app bug rows (Perth count awaits the reader; photo zoom is a visible UX change, Hidde's word). Own research paused. Nothing dispatched because nothing met the floor.

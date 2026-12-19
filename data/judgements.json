@@ -996,6 +996,28 @@
    "agreed": null
   },
   {
+   "id": "sight:945d266f-9aed-42c6-93bf-8f52e3fff53c",
+   "seen": "2026-12-19",
+   "kind": "photo of a tree we map",
+   "tree": "The Plane of Viale Jonio",
+   "city": "Rome",
+   "species": "London Plane (Platanus x acerifolia)",
+   "photo": "out/sightings/945d266f-9aed-42c6-93bf-8f52e3fff53c.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 7,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about London Plane (Platanus x acerifolia)"
+   },
+   "verdict": "publish",
+   "reason": "First photograph of the Plane of Viale Jonio: the whole swollen trunk at the traffic lights, 7 m from our pin; three further views of the same trunk in the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:a037b3e9-0095-40b2-a911-f5bb95983577",
    "seen": "2026-12-18",
    "kind": "a tree we do not map",
