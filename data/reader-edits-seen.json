@@ -490,6 +490,22 @@
     "species": "Boab"
    }
   },
+  "0f1bd32d-a74f-4e5f-a048-4ac0af441660": {
+   "seen_at": "2026-12-19T16:09:41",
+   "tree": "klippinge/kli_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 55.394262,
+    "lng": 12.37007,
+    "months": [
+     9
+    ],
+    "name": "Pedunculate Oak in Klippinge",
+    "note": "8ec0e4aca6d5030b",
+    "species": "Pedunculate Oak"
+   }
+  },
   "10dea691-432d-4aff-a748-0eb2ab9ca6e9": {
    "seen_at": "2026-12-14T01:00:07",
    "tree": "meadville/mdv_001",
