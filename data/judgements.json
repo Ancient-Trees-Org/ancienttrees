@@ -74,6 +74,34 @@
    "agreed": null
   },
   {
+   "id": "lead:0c0bcd97-24e6-4985-91ef-54cfa84ff2c0",
+   "seen": "2026-12-19",
+   "kind": "a tree we do not map",
+   "tree": "Eastern Hemlock at Old Kennett Meetinghouse Cemetery and Arboretum",
+   "city": null,
+   "species": "Eastern Hemlock",
+   "photo": "p_3bb2d9b77f839015a3f92de9/0C0BCD97-24E6-4985-91EF-54CFA84FF2C0.jpg",
+   "reader_note": "This stalwart Eastern Hemlock seems to be standing up to the Hemlock woolly adelgid infestation which threatens the species in eastern North America. It sits at the northeastern edge of the old Quaker cemetery.",
+   "reader_girth_cm": 360,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Eastern Hemlock"
+   },
+   "verdict": "publish",
+   "reason": "Live as chadds-ford/cdf_002. Photograph viewed: the whole big hemlock in winter light from a path in the Old Kennett Meetinghouse burial ground; further photos show its trunk with a person for scale, the long curving limbs and its species tag. Somewhat special: about 3.6 m round by the reader's measure, in the burial ground where the Battle of Brandywine began. Hand-placed pin, approximate, 110 m from the meetinghouse, which fits their note.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:a037b3e9-0095-40b2-a911-f5bb95983577",
    "seen": "2026-12-18",
    "kind": "a tree we do not map",

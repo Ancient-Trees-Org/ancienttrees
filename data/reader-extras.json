@@ -295,6 +295,41 @@
    },
    "tree": "hatley/hat_001"
   },
+  "0c0bcd97-24e6-4985-91ef-54cfa84ff2c0": {
+   "extras": {
+    "1": {
+     "date": "2026-12-19",
+     "file": "cdf_002-the-eastern-hemlock-of-old-kennett-meetinghouse-0c0bcd97-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-19",
+     "file": "cdf_002-the-eastern-hemlock-of-old-kennett-meetinghouse-0c0bcd97-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-19",
+     "file": "cdf_002-the-eastern-hemlock-of-old-kennett-meetinghouse-0c0bcd97-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the long low limb that sweeps out to the left from the trunk and curves up at its tip",
+     "in_new": "left of the trunk at about a third of the height, above the person",
+     "in_old": "left of the trunk just above the lower crown, with the Norway spruce on the right in both"
+    },
+    "2": {
+     "feature": "the long low limb curving left out of the trunk beside a big branch stub",
+     "in_new": "the limb along the left half of the frame, the stub at right centre",
+     "in_old": "the low limb left of the trunk just above the lower crown"
+    },
+    "3": {
+     "cannot_tell_why": "sign"
+    }
+   },
+   "tree": "chadds-ford/cdf_002"
+  },
   "0dc02495-3796-430f-a137-473641f7b6a7": {
    "extras": {
     "1": {

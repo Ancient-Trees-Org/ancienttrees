@@ -2,7 +2,7 @@
   "city": "Chadds Ford",
   "country": "United States",
   "status": "needs_curation",
-  "intro": "The Battle of Brandywine was fought around this sycamore on 11 September 1777, when it was already 168 years old by the reckoning of the college that later raised a seedling from its seed. It stands beside the Gideon Gilpin farmhouse, where the wounded Marquis de Lafayette had his leg dressed that day. Five and a half metres round and thirty-four metres tall, with the flaking white upper limbs American sycamores show once the leaves are down. The battlefield grounds are free to walk and the tree is a short way in.",
+  "intro": "The Battle of Brandywine was fought around the Brandywine Sycamore on 11 September 1777, when it was already 168 years old by the reckoning of the college that later raised a seedling from its seed. It stands beside the Gideon Gilpin farmhouse, where the wounded Marquis de Lafayette had his leg dressed that day, and the battlefield grounds are free to walk. About six kilometres west, in the burial ground of Old Kennett Meetinghouse where the battle's first shots were fired, stands a big eastern hemlock.",
   "meta_description": "This sycamore was already 168 years old when the Battle of Brandywine was fought around it in 1777. It still stands by the Gilpin farmhouse.",
   "question_meta": "The Brandywine Sycamore, about 400 years old, stands beside the Gideon Gilpin House at Brandywine Battlefield Park in Chadds Ford, PA.",
   "question_answer": "The oldest tree in Chadds Ford is the Brandywine Sycamore, also called the Lafayette Sycamore, an American sycamore of roughly 400 years standing beside the Gideon Gilpin House in Brandywine Battlefield Park, off Baltimore Pike. Union County College, which grew a seedling from its seed in 1997, records the parent as dating from about 1609 and measuring 220 inches around and 111 feet tall, which made it 168 years old on the day of the battle in 1777. The farmhouse it stands beside is where the Marquis de Lafayette, shot through the leg, was taken to be treated. A 1987 bicentennial marker sits at its foot. The park grounds are free to walk; the house interior is seen on timed guided tours only.",
@@ -114,6 +114,96 @@
           "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
           "sighting_id": "c0841407-ba01-4abc-8f2b-30306e6989e5-extra-2",
           "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    },
+    {
+      "id": "cdf_002",
+      "name": "The Eastern Hemlock of Old Kennett Meetinghouse",
+      "species": "Eastern Hemlock (Tsuga canadensis)",
+      "location": {
+        "address": "Old Kennett Meetinghouse burial ground, Baltimore Pike (US Route 1), Kennett Township near Chadds Ford, PA",
+        "latitude": 39.8716879829231,
+        "longitude": -75.6472650000015,
+        "neighbourhood": "Old Kennett Meetinghouse"
+      },
+      "story": "The first shots of the Battle of Brandywine were fired in the burial ground of Old Kennett Meetinghouse on 11 September 1777, and this big eastern hemlock stands at its northeastern edge. The tag on its trunk names the hemlock woolly adelgid, the insect that is killing eastern hemlocks across eastern North America, as the threat to its kind. This one is about 3.6 metres round, as a visitor measured it. The Quaker meetinghouse beside it was first built in 1710.",
+      "how_to_recognise": "At the northeastern edge of the burial ground, beside a curving paved path: a thick, straight hemlock trunk with long low limbs, a taller Norway spruce at its side, and a dark name tag on the bark.",
+      "access": "In the burial ground beside Old Kennett Meetinghouse on US Route 1, which the meeting keeps as a cemetery and arboretum. We do not know its opening hours; visit in daylight.",
+      "verified_sources": [
+        "https://en.wikipedia.org/wiki/Old_Kennett_Meetinghouse (Old Kennett Meetinghouse: Quaker meeting house first built in 1710 near Chadds Ford; the first shots of the Battle of the Brandywine were fired in the adjoining cemetery on 11 September 1777)",
+        "Tree tag on the trunk, put up by the keepers of the grounds, photographed by a reader on 2026-12-19 (Eastern hemlock, Tsuga canadensis, threatened by the woolly adelgid)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "0c0bcd97-24e6-4985-91ef-54cfa84ff2c0",
+        "date": "2026-12-19"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "0c0bcd97-24e6-4985-91ef-54cfa84ff2c0",
+        "date": "2026-12-19",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-19 reader judge: sent by a reader through the app (sighting 0c0bcd97-24e6-4985-91ef-54cfa84ff2c0), named 'Eastern Hemlock at Old Kennett Meetinghouse Cemetery and Arboretum', species 'Eastern Hemlock', girth 360 cm, a note about the woolly adelgid and where it stands; pin placed by hand, about 110 m northeast of the meetinghouse's Wikipedia coordinate, which fits the note's 'northeastern edge'. Same account as the Brandywine Sycamore's photographs (cdf_001), so plainly theirs. Photograph viewed: the whole hemlock from a paved path across the burial-ground lawn, a thick straight trunk under a tall, dense evergreen crown, a Norway spruce beside it on the right, bare woodland behind, bright winter daylight, colour. Further photographs: the trunk from the path with a person standing beside it for scale, a view up the trunk into its long curving limbs, and the tag. Tree tag on the trunk, photographed by a reader on 2026-12-19: 'EASTERN HEMLOCK / Tsuga canadensis - Nova Scotia W to WI, S to GA / Pine Family - Pinaceae / Threatened by the wooly adelgid insect'. No register entry within 100 m and no encyclopaedia article about a tree within 300 m (corroborate.py). Published under the closed list for a reader's tree (Hidde, 2026-11-17). Girth is the reader's and stays in the story.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/cdf_002-eastern-hemlock-of-old-kennett-meetinghouse.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 900,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "source": "contributor",
+        "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
+        "sighting_id": "0c0bcd97-24e6-4985-91ef-54cfa84ff2c0",
+        "note": "Photographed by a reader and sent through the app (2026-12-19); viewed and approved on 2026-12-19: the whole hemlock from a paved path across the burial-ground lawn, a thick straight trunk under a tall, dense evergreen crown, a Norway spruce beside it on the right, bare woodland behind, bright winter daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/cdf_002-the-eastern-hemlock-of-old-kennett-meetinghouse-0c0bcd97-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 900,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
+          "sighting_id": "0c0bcd97-24e6-4985-91ef-54cfa84ff2c0-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-19 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/cdf_002-the-eastern-hemlock-of-old-kennett-meetinghouse-0c0bcd97-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 900,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
+          "sighting_id": "0c0bcd97-24e6-4985-91ef-54cfa84ff2c0-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-19 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/cdf_002-the-eastern-hemlock-of-old-kennett-meetinghouse-0c0bcd97-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
+          "sighting_id": "0c0bcd97-24e6-4985-91ef-54cfa84ff2c0-extra-3",
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-19 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "sign_subject": true
         }
       ]
     }

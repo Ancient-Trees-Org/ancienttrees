@@ -2,6 +2,15 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 reader judge: the Old Kennett hemlock is live
+
+- **New on the site:** The Eastern Hemlock of Old Kennett Meetinghouse (chadds-ford/cdf_002), a big hemlock at the northeastern edge of the Quaker burial ground where the first shots of the Battle of Brandywine were fired. It was sent through the app by the same reader who photographed the Brandywine Sycamore.
+  - **Photos:** all four of their photographs are on the page. The whole tree leads. The trunk with a person for scale and the view up into the limbs are in the gallery, each matched to the lead by the long low limb. The species tag is marked as a sign.
+  - **What we used:** the tag's text is in verify_notes. Their 360 cm girth is in the story as a visitor's measure, and the meetinghouse facts come from Wikipedia.
+  - **Pin:** placed by hand, so it is approximate. It sits about 110 m from the meetinghouse, which fits their note.
+- **Chadds Ford now has two trees**, so it gets a place page. The intro was rewritten to 85 words and names both trees. Seven app titles were added.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits or feedback. `--unjudged` read 0 at the start and the end.
+
 ## 2026-12-19 night run (window from 11:31 UTC): nothing to do, nothing changed
 
 - **Did nothing useful.** Rung 1 was clear: `reader_backlog.py` and `--unjudged` both read 0. Rung 2: `health.py` was red only on "Open app bugs" (2 open). One is the Perth tree count, which already has its test and waits for the reader to confirm. The other is the photo viewer being hard to find, which is a UX call and not a run's.
