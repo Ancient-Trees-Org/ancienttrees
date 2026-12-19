@@ -21667,6 +21667,45 @@
    "seen": "2026-12-19",
    "judged": "2026-12-19",
    "published_as": "chadds-ford/cdf_002"
+  },
+  {
+   "sighting_id": "3ef31b25-455c-4054-a0d1-789d86a42dce",
+   "user_id": "p_3bb2d9b77f839015a3f92de9",
+   "mine": false,
+   "name": "Tulip Poplar in Old Kennett Meetinghouse Cemetery and Arboretum",
+   "unsure_among": null,
+   "species": "Tulip Tree",
+   "age": null,
+   "girth_cm": 540,
+   "girth_hugs": null,
+   "note": "This tulip tree towers over the Old Cemetery standing on its very edge overlooking Baltimore Pike next to a deep ravine. ",
+   "latitude": 39.8717886357258,
+   "longitude": -75.6465822822944,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_3bb2d9b77f839015a3f92de9/3EF31B25-455C-4054-A0D1-789D86A42DCE.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/3ef31b25-455c-4054-a0d1-789d86a42dce-extra-1.jpg",
+    "out/sightings/3ef31b25-455c-4054-a0d1-789d86a42dce-extra-2.jpg",
+    "out/sightings/3ef31b25-455c-4054-a0d1-789d86a42dce-extra-3.jpg"
+   ],
+   "extra_months": [
+    12,
+    null,
+    12
+   ],
+   "nearest_published_m": 59,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-19"
   }
  ]
 }
