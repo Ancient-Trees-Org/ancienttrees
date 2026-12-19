@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 reader judge: one test photo from our own account, held
+
+- The only thing waiting was a photograph from our own test account ("Demo", GPS in Amsterdam), sent against the Totteridge Yew (lon_001). It shows a big camphor on a shrine mound, not the yew, so it is held as `wrong_tree`. Our own photos are never published. Nothing on the site changed.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, tips or feedback. The 12 open leads in _sightings.json are still our own account's old photographs, left alone as before. `reader_backlog.py --unjudged` read 0 at the start and at the end. qa `--source-only`, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-19 night run, fourth attempt: nothing to ship, same findings
 
 - Pulled, no claims, 0 READY leads, prepare.py BACKUP names nothing (own research paused; the 470 "awaiting a writer" are stale or duplicate research files, not new work). Health red is still only the two open app bug rows (Perth count waits on the reader; zoom discoverability is UX, his). Code-audit has no open BUG/SPEED/CODE row a run may take. Shipped 0 trees, changed nothing.
