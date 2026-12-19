@@ -4057,6 +4057,16 @@
         "The Poacher's Oak"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_dd1630019339dc52782ff641",
+      "place_slug": "muhltal",
+      "place_name": "Mühltal",
+      "date": "2026-12-19",
+      "trees": [
+        "The Pasture Oak of Trautheim"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
