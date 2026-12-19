@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 night run, fourth attempt: nothing to ship, same findings
+
+- Pulled, no claims, 0 READY leads, prepare.py BACKUP names nothing (own research paused; the 470 "awaiting a writer" are stale or duplicate research files, not new work). Health red is still only the two open app bug rows (Perth count waits on the reader; zoom discoverability is UX, his). Code-audit has no open BUG/SPEED/CODE row a run may take. Shipped 0 trees, changed nothing.
+
 ## 2026-12-19 night run, third attempt: nothing to ship, checked again
 
 - Pulled, claims empty, 0 READY leads, `enrich.py --next` nothing, `recognise.py --stuck` 0, `pagegaps.py` only junk species ("not established", "Unknown"), `reader_words.py` 3 mail sentences waiting on the sender's yes. Photo shortlist offers one Commons CC BY-SA 2.0 candidate (Kalaloch), which the CC 4.0-only rule refuses. Health red is the same two deliberately open app bug rows. Shipped 0 trees, changed nothing.
