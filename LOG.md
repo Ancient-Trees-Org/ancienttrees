@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 night run, second attempt: nothing to ship
+
+- Pulled, claims empty, 0 READY leads, prepare.py names no workable pass (own research paused). Health: only the two red app bug rows, both deliberately open (Perth count waits on the reader; zoom discoverability is UX, his). Shipped 0 trees, changed nothing.
+
 ## 2026-12-19 night run (window from 20:11 UTC): four park intros
 
 - **Rung picked**: 9, page gaps. Readers, health and published-wrong had nothing for a run; the two red app bug rows are blocked (Perth tree count waits on the reader, pinch-to-zoom discoverability is UX and his). Own research is paused, 0 READY leads, and the 470 "awaiting a writer" are almost all stale or duplicates of live trees under other ids (passcheck --pending).
