@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 reader judge: a fourth test photo held, nothing else waiting
+
+- **Held**: another "Demo" upload from our own test account (sighting 7e479969), sent from Amsterdam for the Totteridge Yew (lon_001). It shows the same Japanese-shrine camphor as the three before it, so it is held as `wrong_tree`. Nothing went up and no mail was sent.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, tips or feedback. `reader_backlog.py --unjudged` read 0 at the start and the end. qa `--source-only`, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-19 reader judge: a reader's horse chestnut near Darmstadt is live
 
 - New tree: The Lone Horse Chestnut near Einsiedel (darmstadt/dst_001). It is an open-grown horse chestnut alone on a meadow beside a path in the woods east of Darmstadt. The reader who sent the Trautheim oak this morning sent it through the app, and the photograph is in autumn colour. The pin was placed by hand, so it is approximate, and the access line says the pin marks the area. The age is the reader's estimate. The photo is filed in autumn by what it shows. Darmstadt is a new one-tree place, so it has no place page. Titles are in all seven languages.
