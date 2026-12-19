@@ -8539,6 +8539,26 @@
 "pt": "A nogueira do prado da ilha Margarida",
 "ja": "マルギット島の草地のクロクルミ"
 },
+"bud_015": {
+"en": "The Philemon and Baucis Planes",
+"nl": "De platanen van Philemon en Baucis",
+"de": "Die Platanen von Philemon und Baucis",
+"fr": "Les platanes de Philémon et Baucis",
+"es": "Los plátanos de Filemón y Baucis",
+"it": "I platani di Filemone e Bauci",
+"pt": "Os plátanos de Filémon e Báucis",
+"ja": "フィレモンとバウキスのプラタナス"
+},
+"bud_016": {
+"en": "The Many-Trunked Pagoda Tree of Margaret Island",
+"nl": "De veelstammige honingboom van het Margaretha-eiland",
+"de": "Der vielstämmige Schnurbaum der Margareteninsel",
+"fr": "Le sophora à troncs multiples de l'île Marguerite",
+"es": "La sófora de muchos troncos de la isla Margarita",
+"it": "La sofora dai molti tronchi dell'isola Margherita",
+"pt": "A sófora de muitos troncos da ilha Margarida",
+"ja": "マルギット島の多幹のエンジュ"
+},
 "buf_001": {
 "en": "Buffalo's Oldest Tree (Franklin Street Sycamore)",
 "nl": "De oudste boom van Buffalo (de plataan van Franklin Street)",

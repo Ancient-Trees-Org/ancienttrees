@@ -1173,6 +1173,17 @@
    },
    "tree": "norfolk-island/nfk_001"
   },
+  "3ffa2344-7a0d-4f35-95e6-10ea5f64928e": {
+   "extras": {
+    "1": {
+     "date": "2026-12-19",
+     "reason": "other_tree",
+     "verdict": "left_out",
+     "what": "the black walnut's plate (bud_014), not these planes"
+    }
+   },
+   "tree": "budapest/bud_015"
+  },
   "405d389a-e777-4df3-a844-31fee2556e58": {
    "extras": {
     "1": {

@@ -597,7 +597,7 @@
         "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
       },
       "curation_status": "flagged",
-      "verify_notes": "2026-12-19 reader judge: sent by a reader (a7aa2bb4-abc7-4650-814f-e8fb25c080ef, through the app). Photograph viewed: the whole lower tree from the lawn, a dark deeply furrowed trunk dividing a few metres up into many long crooked bare limbs, an open park lawn with fallen leaves, people walking and woodland behind, overcast winter daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). Not bud_010: that walnut stands by the Franciscan ruins (OSM 47.5251, 19.0468, where our pin is), about 400 m south-east of this fix, and its crown was cut hard back in 2016; FŐKERT also lists a group of ~200-year-old walnuts by the Grand Hotel at the island's north end, which is farther still. The reader's own figures: name 'Black Walnut a Budapest', species 'Black Walnut', age '200'. The age on the page is theirs.",
+      "verify_notes": "2026-12-19 reader judge: sent by a reader (a7aa2bb4-abc7-4650-814f-e8fb25c080ef, through the app). Photograph viewed: the whole lower tree from the lawn, a dark deeply furrowed trunk dividing a few metres up into many long crooked bare limbs, an open park lawn with fallen leaves, people walking and woodland behind, overcast winter daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). Not bud_010: that walnut stands by the Franciscan ruins (OSM 47.5251, 19.0468, where our pin is), about 400 m south-east of this fix, and its crown was cut hard back in 2016; FŐKERT also lists a group of ~200-year-old walnuts by the Grand Hotel at the island's north end, which is farther still. The reader's own figures: name 'Black Walnut a Budapest', species 'Black Walnut', age '200'. The age on the page is theirs. 2026-12-19: the same reader photographed the walnut's plate (sent with sighting 3ffa2344): 'Két évszázados fekete dió, a Margit-sziget első ültetett fáinak egyike. Two centuries old Eastern black walnut, one of the first planted tree on the Margaret Island.' Series: Margaret Island botanical curiosities.",
       "photo": {
         "url": "https://ancienttrees.app/photos/bud_014-meadow-walnut-of-margaret-island.jpg",
         "license": "Provided by a reader through Ancient Trees, all rights reserved",
@@ -613,6 +613,105 @@
         "season_seen": "bare",
         "sign_subject": false,
         "note": "Photographed by a reader and sent to Ancient Trees (2026-12-19, through the app); viewed and approved on 2026-12-19: the whole lower tree from the lawn, a dark deeply furrowed trunk dividing a few metres up into many long crooked bare limbs, an open park lawn with fallen leaves, people walking and woodland behind, overcast winter daylight, colour. Not an open licence: ask before reuse elsewhere."
+      }
+    },
+    {
+      "id": "bud_015",
+      "name": "The Philemon and Baucis Planes",
+      "species": "London Plane (Platanus x acerifolia)",
+      "location": {
+        "address": "Margaret Island, eastern side, Budapest",
+        "latitude": 47.5263839,
+        "longitude": 19.0499846,
+        "neighbourhood": "Margaret Island"
+      },
+      "how_to_recognise": "Two big planes about eight metres apart behind a low wooden rail on an open lawn, one with a long limb that sweeps out sideways close to the ground.",
+      "access": "Free, in the public park of Margaret Island, open daily. A low rail keeps feet off the roots.",
+      "verified_sources": [
+        "https://www.origo.hu/belpol/2026/06/scherer-peter-emlekhely-margit-sziget (Origo, June 2026: a proposal to the Budapest city assembly for a memorial plaque or bench to the actor Péter Scherer on Margaret Island, near the plane trees he was especially fond of)",
+        "A reader's photograph at the trees with the phone's GPS fix, sent through the app on 2026-12-19"
+      ],
+      "story": "The actor Péter Scherer (1961 to 2026) called these two planes the tree of Philemon and Baucis, after the old couple in Ovid who were turned into two trees side by side, and a plaque by them now remembers him, as a visitor read it there. In 2026 Budapest's city assembly was asked for a memorial to him on Margaret Island, near the plane trees he was especially fond of.\n\nThey are two giant London planes about eight metres apart on the island's eastern side.",
+      "verify_notes": "2026-12-19 reader judge: sent by a reader (3ffa2344-7a0d-4f35-95e6-10ea5f64928e, through the app, GPS fix from the phone). Photograph viewed: two big planes side by side behind a low wooden rail. Their note gives the plaque to Péter Scherer, his name for the pair after Ovid's Philemon and Baucis, the eight metres between them and a fence by FŐKERT; these stay theirs. Origo (June 2026) confirms the proposed memorial near the island's plane trees he loved; the plaque's text is not on file. The send's second photograph is the black walnut plaque (bud_014), left off this tree. Not bud_001 or bud_005 (planes 300 to 450 m north).",
+      "found_by_reader": {
+        "sighting_id": "3ffa2344-7a0d-4f35-95e6-10ea5f64928e",
+        "date": "2026-12-19"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "3ffa2344-7a0d-4f35-95e6-10ea5f64928e",
+        "moved_m": 0,
+        "date": "2026-12-19",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/bud_015-philemon-and-baucis-planes.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_261537fda0b99ed6309d3bb1",
+        "sighting_id": "3ffa2344-7a0d-4f35-95e6-10ea5f64928e",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "sign_subject": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-19, through the app); viewed and approved on 2026-12-19: two big London planes side by side on a lawn behind a low wooden rail, pale mottled trunks and a wide bare crown, one long limb sweeping out low to the right, woodland behind, overcast winter daylight, colour. Not an open licence: ask before reuse elsewhere."
+      }
+    },
+    {
+      "id": "bud_016",
+      "name": "The Many-Trunked Pagoda Tree of Margaret Island",
+      "species": "Japanese Pagoda Tree (Styphnolobium japonicum)",
+      "age_estimate": "about 200 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Margaret Island, Lower Great Meadow near the Franciscan ruins, Budapest",
+        "latitude": 47.5255678,
+        "longitude": 19.0475837,
+        "neighbourhood": "Margaret Island"
+      },
+      "how_to_recognise": "A pagoda tree of several leaning, deeply furrowed trunks rising from one base beside a path, the thickest of them cut off flat a few metres up.",
+      "access": "Free, in the public park of Margaret Island, open daily.",
+      "verified_sources": [
+        "A reader's photograph at the tree with the phone's GPS fix, sent through the app on 2026-12-19"
+      ],
+      "story": "This Japanese pagoda tree grows as a cluster of trunks from a single base, about 200 years old by a visitor's estimate. It stands near the ruins of the Franciscan church, about 50 metres from the island's oldest yew.",
+      "verify_notes": "2026-12-19 reader judge: sent by a reader (e3a8490f-a98d-4057-8fc9-337d12c0132b, through the app, GPS fix from the phone). Photograph viewed: several furrowed trunks from one base, the thickest topped. Their figures: age 200, multi-trunk. No register entry within 100 m. Not bud_012 (the yew, 53 m off, another species).",
+      "found_by_reader": {
+        "sighting_id": "e3a8490f-a98d-4057-8fc9-337d12c0132b",
+        "date": "2026-12-19"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "e3a8490f-a98d-4057-8fc9-337d12c0132b",
+        "moved_m": 0,
+        "date": "2026-12-19",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/bud_016-many-trunked-pagoda-tree-of-margaret-island.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_261537fda0b99ed6309d3bb1",
+        "sighting_id": "e3a8490f-a98d-4057-8fc9-337d12c0132b",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "sign_subject": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-19, through the app); viewed and approved on 2026-12-19: a pagoda tree of several furrowed, leaning trunks from one base, the thickest cut off flat a few metres up, a park path and lawn with fallen leaves behind, overcast winter daylight, colour. Not an open licence: ask before reuse elsewhere."
       }
     }
   ]

@@ -158,6 +158,62 @@
    "agreed": null
   },
   {
+   "id": "lead:3ffa2344-7a0d-4f35-95e6-10ea5f64928e",
+   "seen": "2026-12-19",
+   "kind": "a tree we do not map",
+   "tree": "London Planetree a Budapest",
+   "city": null,
+   "species": "London Planetree (Platanus × acerfolia)",
+   "photo": "p_261537fda0b99ed6309d3bb1/3FFA2344-7A0D-4F35-95E6-10EA5F64928E.jpg",
+   "reader_note": "Sono in realtà due platani giganti, a circa 8 metri l'uno dall'altro. Una targa li dedica alla memoria di Péter Scherer (1961–2026), che li chiamava \"l'albero di Filemone e Bauci\". Gli ricordavano il racconto di Ovidio in cui Zeus ed Ermes, rifiutati da tutto un villaggio, vengono accolti da due anziani sposi poverissimi. Gli dei li premiano esaudendo il loro desiderio di morire insieme e li trasformano in alberi uno accanto all'altro. Il FŐKERT (il servizio del verde di Budapest) ha recintato q",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about London Planetree (Platanus × acerfolia)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: two big London planes side by side on a Margaret Island lawn, GPS fix from the phone; live as budapest/bud_015 with the memorial a news source confirms",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:e3a8490f-a98d-4057-8fc9-337d12c0132b",
+   "seen": "2026-12-19",
+   "kind": "a tree we do not map",
+   "tree": "Japanese Pagoda Tree a Budapest",
+   "city": null,
+   "species": "Japanese Pagoda Tree",
+   "photo": "p_261537fda0b99ed6309d3bb1/E3A8490F-A98D-4057-8FC9-337D12C0132B.jpg",
+   "reader_note": "Two centuries old multi-trunk Japanese pagoda tree methuselah.",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Japanese Pagoda Tree"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a many-trunked old pagoda tree near the Franciscan ruins, GPS fix from the phone; live as budapest/bud_016",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:a037b3e9-0095-40b2-a911-f5bb95983577",
    "seen": "2026-12-18",
    "kind": "a tree we do not map",

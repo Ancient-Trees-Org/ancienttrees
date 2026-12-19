@@ -2,6 +2,15 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 reader judge: two more Margaret Island trees are live
+
+- **New on the site:** The Philemon and Baucis Planes (budapest/bud_015) and The Many-Trunked Pagoda Tree of Margaret Island (budapest/bud_016). The same reader as the walnut sent both through the app, with the phone's GPS fix. Their photographs lead, filed as winter, bare.
+  - **The planes:** the reader's note names a memorial plaque to the actor Péter Scherer, who called the pair after Ovid's Philemon and Baucis; that stays their word. An Origo article (June 2026) confirms the proposed memorial near the island's planes he loved. Not bud_001 or bud_005, which stand 300 to 450 m north.
+  - **The pagoda tree:** about 200 years old, by the reader's estimate. It stands 53 m from our yew (bud_012), a different species.
+- The second photograph in the plane send is the black walnut's plate. It stays off the planes' page (`other_tree`), and its text went into bud_014's `verify_notes`.
+- **Margaret Island park page** now counts eight trees. Fourteen app titles were added.
+- No copyright notices, reports, note checks, reader edits or feedback were waiting. `--unjudged` read 0 at the start and the end.
+
 ## 2026-12-19 reader judge: a black walnut on Margaret Island is live
 
 - **New on the site:** The Meadow Walnut of Margaret Island (budapest/bud_014). It is a big black walnut on open lawn on the island's western side, sent through the app with the phone's GPS fix, so its pin is confirmed. Their photograph leads; it is filed as winter, bare. The age is about 200 years, by their estimate. The story covers what the park authority's sources say about the island's walnuts and nothing else.
