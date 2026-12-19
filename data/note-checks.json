@@ -1311,7 +1311,10 @@
    ],
    "updated_at": "2026-12-19T15:32:39.682474+00:00",
    "flagged": "2026-12-19T15:34:30",
-   "status": "open"
+   "status": "closed",
+   "outcome": "holds",
+   "what": "already on the page: the 450 to 600 year range and the pair with Grandfather",
+   "closed": "2026-12-19"
   }
  }
 }

@@ -2,6 +2,12 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 reader judge: the Copenhagen pair by the wood are named Saw-leaf Zelkovas
+
+- **Changed on the site:** The Pair at the Edge of the Wood (copenhagen/cop_064) is now Saw-leaf Zelkova (Zelkova serrata). The reader who added it suggested the name (report 1000221). Their winter photograph backs it: the bare crowns are broom-shaped, with fine upright limbs fanning out from trunks that divide low. Our entry only said "unknown broadleaf" before. The story names no species, so no text needed changing, and no overlay carries this tree. The report is closed `changed`.
+- The note check on rln_002 (Grandmother: one of a pair, 450 to 600 years) is closed `holds`. All of it is already on the page.
+- No copyright notices, new photographs, reader edits, feedback or tips were waiting. `--unjudged` read 0 at the start and at the end. The 12 `lead` rows with no hold in _sightings.json are our own account's photographs (`mine`), so they are left alone as before.
+
 ## 2026-12-19 reader judge: Grandmother, the second Roslin Glen chestnut, goes live
 
 - **New on the site:** Grandmother, the second Roslin Glen Chestnut (roslin/rln_002). Roslin now has two trees. The same reader sent it for Grandfather and said in their note which tree it was. It is the picture the last run left off rln_001 as further photograph 2, not photo 1 as that run guessed. It shows an old sweet chestnut on a bank, with several stems behind hazel and bramble. The photograph's GPS is 4 m from Grandfather. Midlothian View (2016) is the source for the pair. The girth on the sighting repeats Grandfather's, so it is not used. The intro, meta description and question context now name both trees, and the titles are in all seven languages. The Grandmother lead in data/leads/roslin.json is marked published.

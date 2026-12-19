@@ -3208,7 +3208,7 @@
     {
       "id": "cop_064",
       "name": "The Pair at the Edge of the Wood",
-      "species": "Unknown species (broadleaf, to be confirmed)",
+      "species": "Saw-leaf Zelkova (Zelkova serrata)",
       "location": {
         "address": "Meadow edge beside a wood in Copenhagen",
         "latitude": 55.64412,
@@ -3248,7 +3248,7 @@
         "sighting_id": "7f2e1555-bd1c-427f-bd62-f935e0f26870",
         "note": "Photographed by a reader and sent through the app (2026-12-14); viewed and approved on 2026-12-15: two big bare broadleaf trees a few strides apart at the edge of a wood, the left one spreading wide from a trunk that divides near the ground, the right one taller with a leaning multi-stem trunk, frosted meadow in front, a disc golf basket and a dog, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
-      "verify_notes": "2026-12-15 reader judge: sent by a reader through the app (sighting 7f2e1555-bd1c-427f-bd62-f935e0f26870, submission 2549), no name or note, location from the photograph. Photograph viewed: two big bare broadleaf trees a few strides apart at the edge of a wood, the left one spreading wide from a trunk that divides near the ground, the right one taller with a leaning multi-stem trunk, frosted meadow in front, a disc golf basket and a dog, overcast daylight, colour. Species not identifiable from a bare winter crown; no age or girth known. Nothing else invented."
+      "verify_notes": "2026-12-15 reader judge: sent by a reader through the app (sighting 7f2e1555-bd1c-427f-bd62-f935e0f26870, submission 2549), no name or note, location from the photograph. Photograph viewed: two big bare broadleaf trees a few strides apart at the edge of a wood, the left one spreading wide from a trunk that divides near the ground, the right one taller with a leaning multi-stem trunk, frosted meadow in front, a disc golf basket and a dog, overcast daylight, colour. Species not identifiable from a bare winter crown; no age or girth known. Nothing else invented. 2026-12-19 reader judge: the reader who added the tree suggested Saw-leaf Zelkova (report 1000221); the bare crowns in their photograph, many fine upright limbs fanning from trunks that divide low into a broom shape, fit Zelkova serrata, and ours was a placeholder, so the species is theirs."
     }
   ]
 }
