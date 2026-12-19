@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 reader judge: one mail reply filed, nothing else waiting
+
+- **Handled**: the Sydney ambassador answered this morning's "New on the Sydney list" mail (14 new trees) with a short acknowledgement. There was no question or fact in it, so it was filed as handled and no mail was sent. Hidde sees their words in the digest.
+- Nothing else was waiting: no copyright notices, photographs, new trees, reports, note checks, reader edits or tips. `reader_backlog.py --unjudged` read 0 at the start and the end. Only the feedback ledger and this log changed; no data under data/cities was touched.
+
 ## 2026-12-19 reader judge: one test photo held, nothing else waiting
 
 - **Held**: a second "Demo" photo from one of our own test accounts (sighting 1cdf1a66), sent from Amsterdam for the Totteridge Yew (lon_001). Like yesterday's, it shows a camphor at a Japanese shrine, not a yew, so it is held as `wrong_tree`. Nothing went up and no mail was sent.
