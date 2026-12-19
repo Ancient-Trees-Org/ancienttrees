@@ -577,12 +577,18 @@
    "name": "Texas",
    "kind": "us_state",
    "population_m": 31,
-   "last_sourced": "2026-12-14",
+   "last_sourced": "2026-12-19",
    "tree_pages": 66,
    "phones_30d": 29,
    "web_30d": 0,
    "press_mails": 15,
-   "press_replies": 0
+   "press_replies": 0,
+   "history": [
+    {
+     "date": "2026-12-19",
+     "batch": "press-us-tx-2026-12-19"
+    }
+   ]
   },
   {
    "id": "US-FL",
