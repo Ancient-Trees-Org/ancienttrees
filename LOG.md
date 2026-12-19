@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 night run, third attempt: nothing new
+
+- Nothing changed on the site. No claims standing. The one READY lead is still the Horn-Lehe camellia tip with no photograph, the reader judge's. Own research is paused, enrichment of london and budapest is closed as dead ends. Nothing to dispatch.
+
 ## 2026-12-19 night run, second attempt: nothing left on the ladder
 
 - Nothing changed in the product. No claims were standing. The one READY lead is the Horn-Lehe camellia reader tip, whose photograph never reached the database. It is the reader judge's and cannot be judged blind.
