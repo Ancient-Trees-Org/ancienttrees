@@ -3394,6 +3394,37 @@
    },
    "tree": "melbourne/mel_020"
   },
+  "ac51b6b1-b959-49fe-a4d7-601af06b6214": {
+   "extras": {
+    "1": {
+     "date": "2026-12-19",
+     "file": "kns_002-the-black-cherry-of-north-mill-road-ac51b6b1-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-19",
+     "file": "kns_002-the-black-cherry-of-north-mill-road-ac51b6b1-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-19",
+     "reason": "screenshot",
+     "verdict": "left_out",
+     "what": "a Street View screenshot of the lane in summer"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the snapped-off top of the main stem with a swelling burl low on its left side",
+     "in_new": "the jagged broken top of the dark trunk at upper left, a burl bulging from the trunk's left side halfway up",
+     "in_old": "the pale broken stub at the top of the trunk, a burl bulging from the trunk's left side above the bank"
+    },
+    "2": {
+     "cannot_tell_why": "close_up"
+    }
+   },
+   "tree": "kennett-square/kns_002"
+  },
   "ad2b3c75-3e16-463b-8c24-6067e42f14ed": {
    "extras": {
     "1": {

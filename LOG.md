@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 reader judge: the black cherry on North Mill Road live in Kennett Square
+
+- New tree: **The Black Cherry of North Mill Road** (kennett-square/kns_002). It's a reader's tree, sent by the same person who sent today's Chadds Ford and Kennett trees. It stands alone on a farm-field bank beside a country lane north of Kennett Square, and its trunk is about 4.8 m round by their measure. Their photograph leads the page. A black-and-white shot of the same tree and a close-up of its roots are in the gallery. A Street View screenshot they included stays off (`screenshot`). The pin was placed by hand, so it is approximate, and access says it is seen from the road. Kennett Square now has two trees: its intro, meta, question text and FAQ cover both. The title is in seven languages.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits or feedback. `reader_backlog.py --unjudged` read 0 at the start and at the end. qa `--source-only`, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-19 reader judge: one test photo from our own account, held
 
 - The only thing waiting was a photograph from our own test account ("Demo", GPS in Amsterdam), sent against the Totteridge Yew (lon_001). It shows a big camphor on a shrine mound, not the yew, so it is held as `wrong_tree`. Our own photos are never published. Nothing on the site changed.

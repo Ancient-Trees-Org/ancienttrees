@@ -22080,9 +22080,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-19"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-19: the whole tree beside a narrow lane on a grass bank at a field's edge: a thick, scaly grey trunk rising to a broken-off top and long bare limbs, fields and woods behind, blue sky, daylight, colour. Live as kennett-square/kns_002 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-19",
+   "judged": "2026-12-19",
+   "published_as": "kennett-square/kns_002"
   }
  ]
 }

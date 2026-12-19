@@ -2,8 +2,8 @@
   "city": "Kennett Square",
   "country": "United States",
   "status": "needs_curation",
-  "intro": "Kennett Square is a small borough in southern Chester County, Pennsylvania, known as the mushroom capital of the world and a short drive from Longwood Gardens. Behind the Kennett Friends Meetinghouse on West Sickle Street stands a ginkgo with a trunk about 5.7 metres round, as a visitor measured it, a big girth for its kind. Kennett Friends Meeting built that meetinghouse in 1958, in the middle of town.",
-  "meta_description": "The ginkgo behind the Kennett Friends Meetinghouse in Kennett Square, Pennsylvania: a trunk about 5.7 metres round, and how to find it.",
+  "intro": "Kennett Square is a small borough in southern Chester County, Pennsylvania, known as the mushroom capital of the world and a short drive from Longwood Gardens. Behind the Kennett Friends Meetinghouse on West Sickle Street stands a ginkgo with a trunk about 5.7 metres round, as a visitor measured it. North of town, on a bank beside North Mill Road, a black cherry has a trunk about 4.8 metres round, a great size for its kind.",
+  "meta_description": "Two big trees in and near Kennett Square, Pennsylvania: the ginkgo behind the Friends meetinghouse and a black cherry on North Mill Road.",
   "hero_tree_id": "kns_001",
   "oldest_tree_id": "kns_001",
   "trees": [
@@ -66,11 +66,87 @@
           "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-18 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
       ]
+    },
+    {
+      "id": "kns_002",
+      "name": "The Black Cherry of North Mill Road",
+      "species": "Black Cherry (Prunus serotina)",
+      "location": {
+        "address": "North Mill Road, a little over 500 yards south of Street Road (PA Route 926), Chester County, Pennsylvania",
+        "latitude": 39.8680795764162,
+        "longitude": -75.7388934288554,
+        "neighbourhood": "North Mill Road"
+      },
+      "story": "Its trunk is about 4.8 metres round, as a visitor measured it, a great size for a black cherry. It stands alone on the edge of a steep bank beside North Mill Road, next to a farm field, a little over 500 yards south of Street Road (Route 926), north of Kennett Square in Chester County, Pennsylvania.",
+      "how_to_recognise": "Alone on the high grass bank on the field side of the lane: a thick grey trunk of dark, blocky scales, roots bared where the bank has worn away, and a broken-off stub standing pale above the crown.",
+      "verified_sources": [
+        "Photographs of the tree sent by a reader through the Ancient Trees app, 2026-12-19 (sighting ac51b6b1-b959-49fe-a4d7-601af06b6214), placing it on North Mill Road a little over 500 yards south of PA Route 926"
+      ],
+      "access": "Beside a narrow country lane, seen from the road; the field behind it is farmland. There is no pavement, so mind the traffic.",
+      "found_by_reader": {
+        "sighting_id": "ac51b6b1-b959-49fe-a4d7-601af06b6214",
+        "date": "2026-12-19"
+      },
+      "curation_status": "flagged",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "ac51b6b1-b959-49fe-a4d7-601af06b6214",
+        "date": "2026-12-19",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix. It falls on North Mill Road about 500 yards south of Route 926, where the reader says the tree stands."
+      },
+      "verify_notes": "2026-12-19 reader judge: sent by a reader through the app (sighting ac51b6b1-b959-49fe-a4d7-601af06b6214), named 'Old and Ailing Black Cherry on North Mill Road', species 'Black Cherry', girth 480 cm by their measure, note placing it on the edge of a steep embankment a little over 500 yards south of PA Route 926, alone beside a farm field. Photographs viewed: the whole tree beside a narrow lane on a grass bank at a field's edge: a thick, scaly grey trunk rising to a broken-off top and long bare limbs, fields and woods behind, blue sky, daylight, colour. Further photographs: the same tree in a black-and-white silhouette from the lane (gallery), the root plate bared by the eroding bank (gallery, close-up), and a Street View screenshot (left off, not a photograph). Bark of blocky dark scales fits an old black cherry. No register entry within 100 m and no article within 300 m (corroborate.py). Published under the closed list for a reader's tree. The girth is the reader's and stays in the story, not girth_cm.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/kns_002-the-black-cherry-of-north-mill-road.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
+        "sighting_id": "ac51b6b1-b959-49fe-a4d7-601af06b6214",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "note": "Photographed by a reader and sent through the app (2026-12-19); viewed and approved on 2026-12-19: the whole tree beside a narrow lane on a grass bank at a field's edge: a thick, scaly grey trunk rising to a broken-off top and long bare limbs, fields and woods behind, blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/kns_002-the-black-cherry-of-north-mill-road-ac51b6b1-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
+          "sighting_id": "ac51b6b1-b959-49fe-a4d7-601af06b6214-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-19 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/kns_002-the-black-cherry-of-north-mill-road-ac51b6b1-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
+          "sighting_id": "ac51b6b1-b959-49fe-a4d7-601af06b6214-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-19 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     }
   ],
-  "question_meta": "Kennett Square's big ginkgo stands behind the Quaker meetinghouse on West Sickle Street: where it is and what is known about it.",
+  "question_meta": "Kennett Square's big trees: the ginkgo behind the Quaker meetinghouse on West Sickle Street and the black cherry on North Mill Road.",
   "question_answer": "The Ginkgo of Kennett Friends Meeting stands behind the Kennett Friends Meetinghouse at 125 West Sickle Street. Its trunk is about 5.7 metres round, as a visitor measured it.",
-  "question_context": "Kennett Square is a borough of a few thousand people in the south of Chester County, Pennsylvania, close to the Delaware line. It calls itself the mushroom capital of the world, and Longwood Gardens lies just outside the town to the east. Quakers settled this part of Pennsylvania early, and Kennett Friends Meeting still gathers in the town, in a meetinghouse on West Sickle Street that was built in 1958. On the lawn behind it grows a ginkgo, the tree from China that has been planted in gardens around the world for its fan-shaped leaves, which turn gold and drop almost all at once in late autumn. This one has a single massive grey trunk, about 5.7 metres round by a visitor's measure, a big girth for a ginkgo, splitting into many upright limbs. Its age is not recorded. The meetinghouse grounds are in the middle of town, a short walk from State Street; we do not know their hours, so go in daylight.",
+  "question_context": "Kennett Square is a borough of a few thousand people in the south of Chester County, Pennsylvania, close to the Delaware line. It calls itself the mushroom capital of the world, and Longwood Gardens lies just outside the town to the east. Quakers settled this part of Pennsylvania early, and Kennett Friends Meeting still gathers in a meetinghouse on West Sickle Street built in 1958. On the lawn behind it grows a ginkgo, the tree from China planted around the world for its fan-shaped leaves, which turn gold in late autumn. Its single grey trunk is about 5.7 metres round by a visitor's measure, a big girth for a ginkgo. North of the borough, a little over 500 yards south of Street Road on North Mill Road, a black cherry stands alone on a steep bank beside a farm field. Its trunk is about 4.8 metres round, as a visitor measured it, a great size for a black cherry, and it is seen from the lane. Neither tree's age is recorded. The meetinghouse grounds are in the middle of town; we do not know their hours, so go in daylight.",
   "faq": [
     {
       "q": "Where is the big ginkgo in Kennett Square?",
@@ -83,6 +159,10 @@
     {
       "q": "Can I visit The Ginkgo of Kennett Friends Meeting?",
       "a": "It stands on the grounds behind a Quaker meetinghouse in town. We do not know the grounds' hours, so go in daylight."
+    },
+    {
+      "q": "Where is the black cherry on North Mill Road?",
+      "a": "On a steep bank beside North Mill Road, a little over 500 yards south of Street Road (Route 926), next to a farm field north of Kennett Square."
     }
   ]
 }

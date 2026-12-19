@@ -528,6 +528,34 @@
    "agreed": null
   },
   {
+   "id": "lead:ac51b6b1-b959-49fe-a4d7-601af06b6214",
+   "seen": "2026-12-19",
+   "kind": "a tree we do not map",
+   "tree": "Old and Ailing Black Cherry on North Mill Road",
+   "city": null,
+   "species": "Black Cherry",
+   "photo": "p_3bb2d9b77f839015a3f92de9/AC51B6B1-B959-49FE-A4D7-601AF06B6214.jpg",
+   "reader_note": "This rare old and tenacious black cherry clings to the very edge of a steep embankment a little over 500 yards south of PA Route 926. It sits alone next to a farmer’s field.",
+   "reader_girth_cm": 480,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Black Cherry"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the whole old black cherry alone on a grass bank beside a narrow lane at a field's edge, scaly grey trunk, broken top, bare crown, daylight, colour. Seen from the road; 4.8 m girth by the reader's measure. Live as kennett-square/kns_002 under the closed list.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:a037b3e9-0095-40b2-a911-f5bb95983577",
    "seen": "2026-12-18",
    "kind": "a tree we do not map",

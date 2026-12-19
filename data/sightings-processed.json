@@ -12365,8 +12365,9 @@
    "reason": "wrong_tree: our own test account (mine, named Demo, GPS in Amsterdam 358 km from the pin). Photograph viewed: a huge evergreen camphor with a swollen, burred trunk on a grassy mound behind a wooden fence, a small shrine roof at its foot; not the hollow, propped, pollarded yew in St Andrew's churchya"
   },
   "ac51b6b1-b959-49fe-a4d7-601af06b6214": {
-   "outcome": "lead",
-   "date": "2026-12-19"
+   "outcome": "published",
+   "date": "2026-12-19",
+   "tree_id": "kns_002"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
