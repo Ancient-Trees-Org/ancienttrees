@@ -264,6 +264,34 @@
    "agreed": null
   },
   {
+   "id": "lead:2ff7a641-c054-467c-8c04-7ed68b45aa43",
+   "seen": "2026-12-19",
+   "kind": "a tree we do not map",
+   "tree": "Sweet Chestnut",
+   "city": null,
+   "species": "Sweet Chestnut",
+   "photo": "p_2148c0446f3fa2f271c63512/2FF7A641-C054-467C-8C04-7ED68B45AA43.jpg",
+   "reader_note": "This tree is called Grandfather, part of a pair (Grandmother is located a few meters away).\nThese two veteran trees are estimated to be between 450 and 600 years old, dating back to the era of Mary, Queen of Scots.",
+   "reader_girth_cm": 650,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Sweet Chestnut"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a veteran sweet chestnut on a huge burred foot, bare twisting limbs, photo GPS in Roslin Glen. Midlothian View 2016 names a pair of ~450-year chestnuts there on the Rosebank House site. Live as roslin/rln_001, pin on the photo's fix; two further photos left apart as other_tree (likely the partner tree).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:a037b3e9-0095-40b2-a911-f5bb95983577",
    "seen": "2026-12-18",
    "kind": "a tree we do not map",
@@ -46154,6 +46182,22 @@
    "measure": null,
    "verdict": "hold",
    "reason": "Not a tree submission. A home office window scene: blinds, a clock, headphones on the sill, trees visible only distantly through the glass. Nothing to research.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:2ff7a641-c054-467c-8c04-7ed68b45aa43",
+   "seen": "2026-12-19",
+   "kind": "photo of a tree we map",
+   "tree": "Grandfather, the Roslin Glen Chestnut",
+   "city": "Roslin",
+   "species": "Sweet Chestnut (Castanea sativa)",
+   "photo": "https://ancienttrees.app/photos/rln_001-grandfather-the-roslin-glen-chestnut.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 650,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "the lead photograph of the reader's own new tree rln_001 (looked at the photograph, 2026-12-19)",
    "hidde": null,
    "agreed": null
   }

@@ -2,6 +2,13 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 reader judge: a 450-year chestnut in Roslin Glen goes live
+
+- **New on the site:** Grandfather, the Roslin Glen Chestnut (roslin/rln_001), a new one-tree place in Midlothian. A reader sent it through the app with the photograph's own GPS. It shows a veteran sweet chestnut on a huge burred foot, with bare twisting limbs. Midlothian View (2016) confirms a pair of sweet chestnuts of about 450 years on the site of Rosebank House in Roslin Glen, listed in Heritage Trees of Scotland, and the 2016 council clearing round them. The pin is confirmed on the fix. The 650 cm girth is on the page as the visitor's. The titles are in all seven languages.
+- The reader's two further photographs are left off as `other_tree`. Neither trunk could be matched to the lead, and photo 1 is probably the partner tree ("Grandmother", a few metres away). It is filed as a lead in data/leads/roslin.json.
+- The id `rsl_001` was first written by mistake. It already belongs to Russell, NZ, so it was renamed to `rln_001` before commit. city_names.py found no Wikipedia match for Roslin (a note only).
+- No copyright notices, reports, note checks, reader edits or feedback were waiting. `--unjudged` read 0 at the start and at the end.
+
 ## 2026-12-19 reader judge: the Tree of Science has its first photograph
 
 - **New on the site:** The Tree of Science (budapest/bud_001), the 1823 plane on Margaret Island, now has a lead photograph. The same Margaret Island reader sent it through the app as a new tree ("Ancient sycamore"). It shows the whole tree in winter: a short massive trunk, long low limbs and a fence round it. The reader names the 1823 planting, as our story does, and the GPS fix stands between the water tower and the convent ruins. That makes it our tree, not a new one: `belongs_to` bud_001, queued, approved.
