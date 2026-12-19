@@ -1953,6 +1953,29 @@
    },
    "tree": "esrum/esr_001"
   },
+  "616123f3-8331-4417-b689-f742ff99a086": {
+   "extras": {
+    "1": {
+     "date": "2026-12-19",
+     "file": "rom_035-the-plane-on-via-matteo-bandello-616123f3-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-19",
+     "reason": "duplicate",
+     "verdict": "left_out",
+     "what": "the same picture as further photograph 1"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the tall trunk leaning out to the right from a kerbed bed, a slimmer plane trunk just behind it",
+     "in_new": "lower right, under the traffic light",
+     "in_old": "centre, behind the scooter, under the traffic light"
+    }
+   },
+   "tree": "rome/rom_035"
+  },
   "61bfdbeb-40d4-4654-b2f6-377c44997bf5": {
    "extras": {
     "1": {

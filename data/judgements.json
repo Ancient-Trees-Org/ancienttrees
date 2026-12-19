@@ -1046,6 +1046,57 @@
    "agreed": null
   },
   {
+   "id": "sight:b2e3d80d-5ce2-4da8-8b7b-d451363dfc50",
+   "seen": "2026-12-19",
+   "kind": "photo of a tree we map",
+   "tree": "The Plane of Westbury Garden",
+   "city": "Bradford on Avon",
+   "species": "London Plane (Platanus x acerifolia)",
+   "photo": "out/sightings/b2e3d80d-5ce2-4da8-8b7b-d451363dfc50.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 40,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about London Plane (Platanus x acerifolia)"
+   },
+   "verdict": "publish",
+   "reason": "Same plane (hooked side limb and thin middle stem match, blind look agreed), sunny winter view from the bank by the Town Bridge; in the gallery behind the river-side lead, which shows the whole tree better.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:616123f3-8331-4417-b689-f742ff99a086",
+   "seen": "2026-12-19",
+   "kind": "a tree we do not map",
+   "tree": "London Plane in Rome",
+   "city": null,
+   "species": "London Plane",
+   "photo": "p_95eb0fbb26acf61e95cc3afe/616123F3-8331-4417-B689-F742FF99A086.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 500,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": 0.977,
+    "via": "girth",
+    "note": "98% of the genus reference (512 cm, n=2, max 512)  THIN: fewer than ten records, treat as a hint"
+   },
+   "verdict": "publish",
+   "reason": "A tall leaning plane, about 5 m round by the reader, whose crown spans a junction on Via Matteo Bandello in Montesacro; photo GPS. Not rom_025 (793 m off, a squat two-limbed trunk). Live as rome/rom_035.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:a037b3e9-0095-40b2-a911-f5bb95983577",
    "seen": "2026-12-18",
    "kind": "a tree we do not map",

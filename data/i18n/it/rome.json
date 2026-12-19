@@ -5,7 +5,7 @@
  "meta_description": "I 33 alberi più notevoli di Roma: Adone, platano di 425 anni a Villa Borghese, i cedri del Libano delle ville nobiliari e una palma messicana.",
  "intro": "Le famiglie nobili romane hanno usato gli alberi come simboli di status, come usavano le ville per esporre statue. Il giardiniere del cardinale Scipione Borghese piantò nel Seicento un filare di platani orientali che i forestali considerano oggi i più vecchi alberi vivi della città; i Pamphilj e i Mattei misero un cedro del Libano per giardino di collina. Roma conta 65 alberi monumentali tutelati per legge, più di ogni altra città italiana. Questi trentatré vanno da un platano di 425 anni a una palma del deserto messicano, e tutti tranne tre si visitano gratis.",
  "question_title": "Qual è l'albero più antico di Roma? (425 anni)",
- "question_meta": "Adone, platano orientale di 425 anni a Villa Borghese, è l'albero più antico di Roma con impianto documentato. Storia, posizione e altri 32 alberi.",
+ "question_meta": "Adone, platano orientale di 425 anni a Villa Borghese, è l'albero più antico di Roma con impianto documentato. Storia, posizione e altri 33 alberi.",
  "question_answer": "L'albero più antico di Roma è Adone, un platano orientale della Valle dei Platani a Villa Borghese, piantato all'inizio del Seicento dal giardiniere del cardinale Scipione Borghese e oggi intorno ai 425 anni. Si trova dentro Villa Borghese, a pochi minuti a piedi dall'ingresso di Via Pinciana.",
  "question_context": "Roma ha una leggenda più antica. La Quercia del Tasso, sul Gianicolo, è popolarmente detta millenaria e legata al poeta Torquato Tasso, che secondo la tradizione riposò alla sua ombra prima di morire nel 1595. Nessun dendrologo l'ha mai datata, e questo sito tratta quel numero come folclore e non come un fatto. Adone non ha questo problema. Il giardiniere del cardinale Scipione Borghese, Domenico Savini da Montepulciano, piantò un filare di platani orientali nel parco di caccia privato della villa all'inizio del Seicento, e l'impianto è documentato abbastanza bene perché i forestali italiani contino i superstiti, nove degli undici originari, come gli alberi più antichi accertati della città. Adone è il più grande di loro, un gigante cavo all'ingresso di quella che oggi si chiama Valle dei Platani. Nel 2021 il giardino lo ha clonato da una sola foglia sopravvissuta, per non ripetere la sorte di una quercia vicina della stessa epoca crollata nel 2018. Come arrivarci: si entra a Villa Borghese da Via Pinciana e si seguono le indicazioni per la Valle dei Platani.",
  "faq": [
@@ -288,6 +288,12 @@
    "age_estimate": "Secolare, secondo la descrizione del Museo Nazionale Romano",
    "access": "A pagamento: si trova nel Chiostro grande del Museo Nazionale Romano alle Terme di Diocleziano (ingresso da Viale Enrico de Nicola), dentro il museo. Controlla gli orari del museo prima di andare.",
    "story": "Il museo lo chiama il cipresso di Michelangelo. A 86 anni trasformò le rovine delle Terme di Diocleziano in una chiesa, e probabilmente suggerì il disegno del chiostro dove sta l'albero; i lavori iniziarono nel 1565, l'anno dopo la sua morte. La parte bassa del tronco è un guscio cavo sorretto da un telaio di ferro, e dalla cima sale un fusto vivo. È uno dei quattro cipressi intorno alla fontana con i delfini."
+  },
+  "rom_035": {
+   "name": "Il platano di via Matteo Bandello",
+   "species": "Platano comune (Platanus x acerifolia)",
+   "access": "Gratuito, all'angolo di una strada pubblica.",
+   "story": "Questo platano è largo circa cinque metri di circonferenza, secondo la misura di un visitatore, e la sua chioma si apre sopra un incrocio trafficato all'angolo di via Matteo Bandello, a Montesacro, nel nord di Roma. A meno di un chilometro a ovest, in viale Jonio, cresce un altro grande platano, uno degli alberi monumentali registrati della città."
   }
  }
 }

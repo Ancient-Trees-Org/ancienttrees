@@ -12576,8 +12576,20 @@
    "pin_checked": "2026-12-19"
   },
   "616123f3-8331-4417-b689-f742ff99a086": {
-   "outcome": "lead",
+   "outcome": "published",
    "date": "2026-12-19"
+  },
+  "b2e3d80d-5ce2-4da8-8b7b-d451363dfc50": {
+   "outcome": "added",
+   "date": "2026-12-19",
+   "tree_id": "bfa_001",
+   "city_slug": "bradford-on-avon",
+   "file": "bfa_001-the-plane-of-westbury-garden-b2e3d80d.jpg",
+   "reason": "The same plane from the bank by the Town Bridge in bright winter sun: two massive plated stems from the base with a thinner stem between them, the right stem's long side limb hooking upward beside a street lamp, the bridge and the stone buildings behind. A good photograph; our lead, from the river s",
+   "lat": 51.346875,
+   "lon": -2.251705,
+   "extras": 0,
+   "pin_checked": "2026-12-19"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

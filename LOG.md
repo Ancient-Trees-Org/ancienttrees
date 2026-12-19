@@ -2,6 +2,12 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 reader judge: a big plane on a Rome junction, a sunny photo of the Westbury Garden plane
+
+- New tree live: **The Plane on Via Matteo Bandello** (rome/rom_035), sent through the app by the reader who photographed the Viale Jonio plane (rom_025). It is a different trunk, 793 m away: tall and leaning, where rom_025 is squat and forks low. The pin comes from the photo's GPS, and the street sign in the frame names the corner. The 5 m girth is the reader's and stays in the story as theirs. The lead photo shows the whole tree in autumn colour. One further photo went in the gallery; the other was the same file twice and stayed out. The Italian overlay has the tree and its count is now 33 others. App titles done in all seven languages.
+- A reader's sunny winter photo of **The Plane of Westbury Garden** (bradford-on-avon/bfa_001) went into the gallery behind our river-side lead. The same hooked side limb shows in both, and the blind look agreed.
+- Nothing else waited: no copyright notices, open reports, note checks, reader edits or feedback. `reader_backlog.py --unjudged` was empty at the start and the end.
+
 ## 2026-12-19 reader judge: a yellow buckeye at Old Kennett Meetinghouse
 
 - New tree live: **The Yellow Buckeye of Old Kennett Meetinghouse** (chadds-ford/cdf_005), sent through the app by the same reader who sent the hemlock, tulip tree and cedars there. The photograph shows the whole tree; the species comes from the tag on its trunk; the girth (3.25 m) is the reader's own measurement. The pin was placed by hand, so it is approximate (42 m from the cedars, which the reader says stand across the lane). Its three further photographs are in the gallery and the tag photo is marked as a sign. The Chadds Ford intro now names it (trimmed to stay under 100 words). The app titles are done in all seven languages.

@@ -1617,6 +1617,67 @@
           "note": "Photographed by a reader and sent through the app (2026-12-13); viewed and approved on 2026-12-13: the old cypress in the great cloister of the Baths of Diocletian: a hollow, split lower trunk of weathered grey wood bound with metal bands and braced by a tall steel tripod, a living stem rising from its top into a dark dense crown, younger columnar cypresses beside it, the stone fountain, the cloister's arcades and colossal animal heads behind, overcast daylight, colour. 1600 px long edge, a phone photograph, no overlay or watermark. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
         }
       ]
+    },
+    {
+      "id": "rom_035",
+      "name": "The Plane on Via Matteo Bandello",
+      "species": "London Plane (Platanus x acerifolia)",
+      "location": {
+        "address": "Corner of Via Matteo Bandello, Montesacro, 00139 Roma",
+        "latitude": 41.943855,
+        "longitude": 12.542755,
+        "neighbourhood": "Montesacro"
+      },
+      "story": "This London plane is about five metres round, as a visitor measured it, and its crown spreads over a busy junction on the corner of Via Matteo Bandello in Montesacro, north Rome. Under a kilometre to the west, on Viale Jonio, stands another big plane, one of the city's registered monumental trees.",
+      "how_to_recognise": "On the corner of Via Matteo Bandello at the traffic lights: a tall plane whose trunk leans out towards the road from a kerbed bed, its crown wider than the junction, a second plane close behind it along the pavement.",
+      "access": "Free, on a public street corner.",
+      "verified_sources": [
+        "Street sign 'Via Matteo Bandello' beside the tree, photographed by a reader on 2026-12-19"
+      ],
+      "found_by_reader": {
+        "sighting_id": "616123f3-8331-4417-b689-f742ff99a086",
+        "date": "2026-12-19"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "616123f3-8331-4417-b689-f742ff99a086",
+        "moved_m": 0,
+        "date": "2026-12-19",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-19 reader judge: sent by a reader through the app (616123f3-8331-4417-b689-f742ff99a086). Photograph viewed: the whole plane at a junction in north Rome, its tall leaning trunk rising from a kerbed bed on the corner under a broad crown in brown autumn leaf, yellow traffic lights and a Via Matteo Bandello street sign beside it, flats behind, overcast daylight, colour. Not rom_025 (the Viale Jonio plane, 793 m west, whose photograph by the same reader shows a squat swollen trunk forking low into two limbs; this one is a tall leaning trunk). No register entry within 100 m. The reader's own figures: name 'London Plane in Rome', species 'London Plane', girth 500 cm, kept in the story as theirs, not in girth_cm. Further photograph 2 is the same file as 1.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/rom_035-plane-on-via-matteo-bandello.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date, kept by the app",
+        "season_seen": "turning",
+        "source": "contributor",
+        "contributor_user_id": "p_95eb0fbb26acf61e95cc3afe",
+        "sighting_id": "616123f3-8331-4417-b689-f742ff99a086",
+        "note": "Photographed by a reader and sent through the app (2026-12-19); viewed and approved on 2026-12-19: the whole plane at a junction in north Rome, its tall leaning trunk rising from a kerbed bed on the corner under a broad crown in brown autumn leaf, yellow traffic lights and a Via Matteo Bandello street sign beside it, flats behind, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/rom_035-the-plane-on-via-matteo-bandello-616123f3-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_95eb0fbb26acf61e95cc3afe",
+          "sighting_id": "616123f3-8331-4417-b689-f742ff99a086-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-19 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "turning"
+        }
+      ]
     }
   ],
   "hero_tree_id": "rom_001"
