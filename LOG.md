@@ -2,6 +2,15 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 reader judge: the Children's Fig and the strangler fig in Sydney get their first photographs
+
+- The same reader went on through the Royal Botanic Garden and sent 8 more photographs of two trees that had none:
+  - **Children's Fig** (syd_012): their photograph of the whole fig on its lawn leads. Its approximate pin moved 37 m to the reader's GPS fix and is now confirmed. The last line of the story, which said the pin was unchecked, is gone. The garden's warning sign on the fence went into the gallery as a sign.
+  - **Strangler Fig** (syd_017): their photograph of the whole tree alone on its lawn leads, with the garden's label visible on the trunk. A close-up of that label went into the gallery. It reads *Ficus watkinsiana*, Strangling Fig, so the species is now settled at this trunk; its text is in verify_notes and the label is listed as a source.
+- Four further photographs are held: a whole view of the Children's Fig from another side, two base close-ups and a view up the strangler's stems. I could not find one feature to match in each pair, and the blind look said cannot_tell three times. For Hidde: four photo questions are in the digest (data/photo-questions.json). The photos stay held until he answers.
+- Waterford report 1000223 (wrong location, People's Park Fennessii Oak) **stays open**. It came in 14 minutes before this run with no detail, coordinate or words, and its "report detail" row may still follow. Our pin is the register's approximate one, so nothing can move yet. The next run takes it.
+- No open note checks, reader edits or copyright notices. reader_backlog --unjudged is empty at start and end. Twelve old `lead` rows in _sightings.json are owner-account or September photos that the inbox does not count. I left them as they are.
+
 ## 2026-12-19 reader judge: three Royal Botanic Garden trees in Sydney get their first photographs, and the lilly pilly turns out to be from 1828
 
 - One reader walked the Royal Botanic Garden and sent 12 photographs of three trees that had none. Each page now leads with their photograph of the whole tree:

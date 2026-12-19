@@ -12483,6 +12483,78 @@
    "date": "2026-12-19",
    "tree_id": "syd_020",
    "reason": "doubt_photo: a view up the lilly pilly's two stems among the Palm Grove understorey. The blind look could not match the stems or the hollows at the fork to the lead in two rounds, and the label says several such trees stand in the grove; asked Hidde (ask_hidde.py)."
+  },
+  "de6da583-ac58-43dd-8468-7b8cf2ec2d87": {
+   "outcome": "published",
+   "date": "2026-12-19",
+   "tree_id": "syd_012",
+   "city_slug": "sydney",
+   "file": "syd_012-children-s-fig.jpg",
+   "reason": "The whole fig on its lawn: a low, enormously broad crown on a short buttressed bole, with aerial-root pillars under the massive horizontal limbs and a low fence line behind. Best frame of the four, leads. Species seen: large leathery oval fig leaves with rusty undersides, smooth grey fig bark, buttr",
+   "lat": -33.8626786989549,
+   "lon": 151.216800637418,
+   "extras": 0,
+   "pin_checked": "2026-12-19"
+  },
+  "b85344bc-2450-439c-9d90-dba0ead9fc6b": {
+   "outcome": "published",
+   "date": "2026-12-19",
+   "tree_id": "syd_017",
+   "city_slug": "sydney",
+   "file": "syd_017-strangler-fig-royal-botanic-garden.jpg",
+   "reason": "The whole tree alone on a lawn: a fused, buttressed base under a crown wider than the tree is tall, the species label on its trunk. Leads. Species seen: glossy elliptic fig leaves, a base of fused stems and buttresses, and the garden's label on the trunk reading Ficus watkinsiana, Strangling Fig. Fi",
+   "lat": -33.8633549227251,
+   "lon": 151.216958355524,
+   "extras": 0,
+   "pin_checked": "2026-12-19"
+  },
+  "cbb070b7-6e64-4e10-b354-753bb415e47f": {
+   "outcome": "held",
+   "date": "2026-12-19",
+   "tree_id": "syd_012",
+   "reason": "Same send as the lead, a whole view of a broad Moreton Bay fig from another side. Build alike (low level limb to the right, pale leader, pillar roots) but no one feature of the tree pinned in both, and the blind look said cannot_tell. Held; asked Hidde (ask_hidde.py)."
+  },
+  "ab5c517e-e920-4fb5-b1fc-4049a453e4f5": {
+   "outcome": "held",
+   "date": "2026-12-19",
+   "tree_id": "syd_012",
+   "reason": "Close view of a fig base with a hollow in the upright stem and low limbs on root pillars; the lead shows the base too small to find that hollow, and the blind look said cannot_tell. Held; asked Hidde."
+  },
+  "f2f4409f-86f6-4374-8f67-2ff31e4c2b38": {
+   "outcome": "added",
+   "date": "2026-12-19",
+   "tree_id": "syd_012",
+   "city_slug": "sydney",
+   "file": "syd_012-children-s-fig-f2f4409f.jpg",
+   "reason": "The garden's warning sign on the fence around the tree ('For your safety please remain outside fence. This tree may drop branches without warning.'). Gallery, never the lead. Species seen: a sign on the fence rail; no tree in frame. Fits the description: the timber and wire fence the recognition lin",
+   "lat": -33.8628411877968,
+   "lon": 151.216707429174,
+   "extras": 0,
+   "pin_checked": "2026-12-19"
+  },
+  "8d8363bc-cd74-4b58-921a-b03205a8cc3a": {
+   "outcome": "held",
+   "date": "2026-12-19",
+   "tree_id": "syd_017",
+   "reason": "Close view of a fused, flanged fig base with a cut stub top right; the lead's base is small and half hidden, and the blind look said cannot_tell. Held; asked Hidde."
+  },
+  "4e3cf7ba-64f2-49ec-9537-6029345d20e9": {
+   "outcome": "held",
+   "date": "2026-12-19",
+   "tree_id": "syd_017",
+   "reason": "Looking up fused fig stems into the crown; nothing in it can be placed in the lead's whole-tree view. Held with its sibling close-up; asked Hidde."
+  },
+  "ca3d8815-c2be-4dd5-8a32-38b11aad3140": {
+   "outcome": "added",
+   "date": "2026-12-19",
+   "tree_id": "syd_017",
+   "city_slug": "sydney",
+   "file": "syd_017-strangler-fig-royal-botanic-garden-ca3d8815.jpg",
+   "reason": "The garden's species label on the trunk: Ficus watkinsiana, Strangling Fig, Family Moraceae. The lead shows a small white label on the trunk at the same height. Gallery, never the lead. Species seen: label naming Ficus watkinsiana on smooth fig bark. Fits the description: the tree's species label on",
+   "lat": -33.8633549227251,
+   "lon": 151.216958355524,
+   "extras": 0,
+   "pin_checked": "2026-12-19"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

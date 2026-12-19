@@ -557,11 +557,11 @@
       "height_m": 24,
       "location": {
         "address": "Farm Cove side, Royal Botanic Garden Sydney, Mrs Macquaries Road, Sydney NSW",
-        "latitude": -33.86283,
-        "longitude": 151.21644,
+        "latitude": -33.862679,
+        "longitude": 151.216801,
         "neighbourhood": "Royal Botanic Garden Sydney"
       },
-      "story": "This fig grows on ground that used to be harbour. The west side of Farm Cove is reclaimed land, built up from silt and sand dredged out of Circular Quay, and planting there had to wait until the salt had leached out of it.\n\nIn 1935 Walter Froggatt, writing in the Sydney Morning Herald, called it the broadest-spreading Moreton Bay fig in Sydney, never pruned, its trunk 27 feet round. The National Register of Big Trees now puts it at about 14.75 metres round and 24 metres tall, close to double the 1935 figure, though on a fig this buttressed the tape is going round roots as much as trunk.\n\nThe name came in 1983. On Arbour Day that year the pupils of Plunket Street Public School became its custodians, and for years children played in its buttresses and hanging roots. Now a green fence keeps everyone at a distance, and the leaning is done on the fence.\n\nThe age is an open question, and the garden says so. A 2009 post on the garden director's blog admitted it did not know, presuming it to be one of Charles Moore's plantings from his years in charge, 1848 to 1896. A 2010 post accepted about 1855. Froggatt, in 1935, thought it at least 80 years old. Joseph Maiden used to show it to visiting botanists.\n\nOur pin comes from the register's map and has not been checked at the trunk, so look for the fence.",
+      "story": "This fig grows on ground that used to be harbour. The west side of Farm Cove is reclaimed land, built up from silt and sand dredged out of Circular Quay, and planting there had to wait until the salt had leached out of it.\n\nIn 1935 Walter Froggatt, writing in the Sydney Morning Herald, called it the broadest-spreading Moreton Bay fig in Sydney, never pruned, its trunk 27 feet round. The National Register of Big Trees now puts it at about 14.75 metres round and 24 metres tall, close to double the 1935 figure, though on a fig this buttressed the tape is going round roots as much as trunk.\n\nThe name came in 1983. On Arbour Day that year the pupils of Plunket Street Public School became its custodians, and for years children played in its buttresses and hanging roots. Now a green fence keeps everyone at a distance, and the leaning is done on the fence.\n\nThe age is an open question, and the garden says so. A 2009 post on the garden director's blog admitted it did not know, presuming it to be one of Charles Moore's plantings from his years in charge, 1848 to 1896. A 2010 post accepted about 1855. Froggatt, in 1935, thought it at least 80 years old. Joseph Maiden used to show it to visiting botanists.",
       "how_to_recognise": "You can recognise it by the green fence around it and the low, broad crown spread over buttress roots. It stands on the west side of Farm Cove, a few metres from a tall Montezuma cypress.",
       "verified_sources": [
         "https://talkingplants.blogspot.com/2009/07/kids-fig-p4p.html",
@@ -573,16 +573,45 @@
         "url": "https://www.nationalregisterofbigtrees.com.au/listing_view.php?listing_id=347"
       },
       "access": "Free. Royal Botanic Garden Sydney is open every day with free entry; the tree is fenced, so it is seen from the fence.",
-      "location_precision": "approximate",
-      "pin_source": "National Register of Big Trees, NSW location map (point for this tree)",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "de6da583-ac58-43dd-8468-7b8cf2ec2d87",
+        "moved_m": 37,
+        "date": "2026-12-19",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
+      },
       "curation_status": "flagged",
-      "verify_notes": "SOURCES: Tim Entwisle, Royal Botanic Gardens Sydney's 'Talking Plants' blog, 8 Jul 2009 (fetched): west side of Farm Cove, enclosed by a green fence; named when Plunket Street Public School pupils became its custodians on Arbour Day 1983; children used to play in its buttress and aerial roots, now lean on the fence; 'we don't know the age', presumably one of Charles Moore's plantings (Director 1848-1896). Second post 2010-04 (fetched): Walter Froggatt, Sydney Morning Herald 1935, broadest spreading Moreton Bay fig in Sydney, trunk 27 ft round at 3 ft, shade radius 80 ft, never pruned; author accepts planting c.1855; ground is reclaimed harbour land (silt and sand dredged from Circular Quay, planting waited until the salt leached out); Joseph Maiden showed it to visiting botanists. Measurements quoted from Derek McIntosh, National Register of Big Trees: 24 m high, 14.75 m girth, 44 m crown (register is all rights reserved: figures only; listing page itself not reachable by curl, 302 and empty body twice). Girth discrepancy for the writer: 1935 27 ft (about 8.2 m) vs 14.75 m now; blog says bulk roughly doubled; buttressed mass. AGE: derived and broad: Froggatt 1935 'at least 80 years', blog c.1855, Moore era 1848-1896. Do not sharpen. ALIVE: thin; sources 2009/2010, no dated photo seen; flagged. PIN: only 'west side of Farm Cove' documented; no tree-level coordinate found (iNaturalist, Commons geosearch, Nominatim, Garden Explorer GIS all failed to name it), so the coordinate is the garden's own (Wikipedia 33 51 50 S 151 13 01 E), approximate at garden level. Recognition: green fence, low broad spreading crown with buttress roots. Central Avenue fig avenue stays blocked; this is a single named tree. Pin from the National Register of Big Trees' NSW map point for this listing (per-tree use, DECISIONS.md 2026-12-11); register measurement: girth 15.07 m, height 25 m, crown 26 m (measured 2014). Kept approximate: a nominator's point, not checked at the trunk.",
+      "verify_notes": "SOURCES: Tim Entwisle, Royal Botanic Gardens Sydney's 'Talking Plants' blog, 8 Jul 2009 (fetched): west side of Farm Cove, enclosed by a green fence; named when Plunket Street Public School pupils became its custodians on Arbour Day 1983; children used to play in its buttress and aerial roots, now lean on the fence; 'we don't know the age', presumably one of Charles Moore's plantings (Director 1848-1896). Second post 2010-04 (fetched): Walter Froggatt, Sydney Morning Herald 1935, broadest spreading Moreton Bay fig in Sydney, trunk 27 ft round at 3 ft, shade radius 80 ft, never pruned; author accepts planting c.1855; ground is reclaimed harbour land (silt and sand dredged from Circular Quay, planting waited until the salt leached out); Joseph Maiden showed it to visiting botanists. Measurements quoted from Derek McIntosh, National Register of Big Trees: 24 m high, 14.75 m girth, 44 m crown (register is all rights reserved: figures only; listing page itself not reachable by curl, 302 and empty body twice). Girth discrepancy for the writer: 1935 27 ft (about 8.2 m) vs 14.75 m now; blog says bulk roughly doubled; buttressed mass. AGE: derived and broad: Froggatt 1935 'at least 80 years', blog c.1855, Moore era 1848-1896. Do not sharpen. ALIVE: thin; sources 2009/2010, no dated photo seen; flagged. PIN: only 'west side of Farm Cove' documented; no tree-level coordinate found (iNaturalist, Commons geosearch, Nominatim, Garden Explorer GIS all failed to name it), so the coordinate is the garden's own (Wikipedia 33 51 50 S 151 13 01 E), approximate at garden level. Recognition: green fence, low broad spreading crown with buttress roots. Central Avenue fig avenue stays blocked; this is a single named tree. Pin from the National Register of Big Trees' NSW map point for this listing (per-tree use, DECISIONS.md 2026-12-11); register measurement: girth 15.07 m, height 25 m, crown 26 m (measured 2014). Kept approximate: a nominator's point, not checked at the trunk. SIGN (reader photograph f2f4409f, 2026-12-19): on the fence rail round the tree, the garden's sign: 'For your safety please remain outside fence. This tree may drop branches without warning.' Confirms the fence the recognition line names. Lead photo GPS moved the pin 37 m (confirmed).",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/syd_012-children-s-fig.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
-      }
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_222183a8bfd1e5262ec0f187",
+        "sighting_id": "de6da583-ac58-43dd-8468-7b8cf2ec2d87",
+        "note": "Photographed by a reader and sent through the app (2026-12-19); a viewing pass approved it on 2026-12-19: The whole fig on its lawn: a low, enormously broad crown on a short buttressed bole, with aerial-root pillars under the massive horizontal limbs and a low fence line behind. Best frame of the four, leads. Species seen: large leathery oval fig leaves with rusty undersides, smooth grey fig bark, buttress roots and aerial-root pillars: Moreton Bay fig. Fits the description: a low, broad crown spread far over buttress roots, limbs held up by root pillars, a fence around the mulched ground under it, on the open lawns of the Farm Cove side.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/syd_012-children-s-fig-f2f4409f.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "sign_subject": true,
+          "source": "contributor",
+          "contributor_user_id": "p_222183a8bfd1e5262ec0f187",
+          "sighting_id": "f2f4409f-86f6-4374-8f67-2ff31e4c2b38",
+          "note": "Photographed by a reader and sent through the app (2026-12-19); a viewing pass approved it on 2026-12-19: The garden's warning sign on the fence around the tree ('For your safety please remain outside fence. This tree may drop branches without warning.'). Gallery, never the lead. Species seen: a sign on the fence rail; no tree in frame. Fits the description: the timber and wire fence the recognition line names, with the garden's sign on it. Beside the photographs on the page: a sign only, no trunk to compare.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "syd_013",
@@ -739,7 +768,8 @@
         "https://www.inaturalist.org/observations/383513485",
         "https://www.inaturalist.org/observations/258009996",
         "https://www.inaturalist.org/observations/232865110",
-        "https://www.inaturalist.org/observations/383513485 (GPS, 7 m accuracy, 2026-07-21), agreeing within about 15 m with observations 258009996 and 232865110 (4 m accuracy)"
+        "https://www.inaturalist.org/observations/383513485 (GPS, 7 m accuracy, 2026-07-21), agreeing within about 15 m with observations 258009996 and 232865110 (4 m accuracy)",
+        "Species label on the trunk by the Royal Botanic Garden Sydney, photographed by a reader 2026-12-19"
       ],
       "official_register": {
         "name": "National Register of Big Trees, listing 367 (395 points; measurements only)",
@@ -754,13 +784,36 @@
         "moved_m": 10
       },
       "curation_status": "flagged",
-      "verify_notes": "REGISTER: listing 367 (395 points): girth 7.40 m, height 24 m, crown 30 m (figures only; listing page not fetched). SECOND SOURCE: iNaturalist observations naming Ficus watkinsiana at the point: 2026-07-21 (12 m away, needs_id), 2025-01-08 (22 m, casual), 2024-07-31 (28 m, casual); a Royal Botanic Gardens Victoria herbarium record lists the species as present at RBG Sydney (hortflora.rbg.vic.gov.au, no bed given). Distances above 15 m, so the point is not upgraded: approximate. ALIVE: observation July 2026. Hemi-epiphytic fig, a strangler by habit; girth is a buttressed or fused mass, stem count not given. Centennial Parklands' own 2019 piece on figs describes a Sydney strangler over a Palm Grove tank stream, but names Ficus macrophylla and F. henneana on a Melaleuca, a different tree: do not mix. AGE: none found; empty. Flagged: register plus citizen observations only; no owner page names it.",
+      "verify_notes": "REGISTER: listing 367 (395 points): girth 7.40 m, height 24 m, crown 30 m (figures only; listing page not fetched). SECOND SOURCE: iNaturalist observations naming Ficus watkinsiana at the point: 2026-07-21 (12 m away, needs_id), 2025-01-08 (22 m, casual), 2024-07-31 (28 m, casual); a Royal Botanic Gardens Victoria herbarium record lists the species as present at RBG Sydney (hortflora.rbg.vic.gov.au, no bed given). Distances above 15 m, so the point is not upgraded: approximate. ALIVE: observation July 2026. Hemi-epiphytic fig, a strangler by habit; girth is a buttressed or fused mass, stem count not given. Centennial Parklands' own 2019 piece on figs describes a Sydney strangler over a Palm Grove tank stream, but names Ficus macrophylla and F. henneana on a Melaleuca, a different tree: do not mix. AGE: none found; empty. Flagged: register plus citizen observations only; no owner page names it. LABEL (reader photograph ca3d8815, 2026-12-19): the garden's label on the trunk reads 'Ficus watkinsiana / Strangling Fig / Occurs mainly from Gympie, Qld, to near Dungog, NSW, with a disjunct population in Qld between Cairns and Townsville. It starts life as a seedling growing high on existing trees and slowly strangles them as its roots reach the ground. The fruit is edible and fairly tasty. / Family MORACEAE'. Settles the species at this trunk; the lead photo shows the label on the trunk.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/syd_017-strangler-fig-royal-botanic-garden.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
-      }
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_222183a8bfd1e5262ec0f187",
+        "sighting_id": "b85344bc-2450-439c-9d90-dba0ead9fc6b",
+        "note": "Photographed by a reader and sent through the app (2026-12-19); a viewing pass approved it on 2026-12-19: The whole tree alone on a lawn: a fused, buttressed base under a crown wider than the tree is tall, the species label on its trunk. Leads. Species seen: glossy elliptic fig leaves, a base of fused stems and buttresses, and the garden's label on the trunk reading Ficus watkinsiana, Strangling Fig. Fits the description: a buttressed, fused base under a very wide crown on an open lawn of the Lower Garden; label on the trunk.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/syd_017-strangler-fig-royal-botanic-garden-ca3d8815.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "sign_subject": true,
+          "source": "contributor",
+          "contributor_user_id": "p_222183a8bfd1e5262ec0f187",
+          "sighting_id": "ca3d8815-c2be-4dd5-8a32-38b11aad3140",
+          "note": "Photographed by a reader and sent through the app (2026-12-19); a viewing pass approved it on 2026-12-19: The garden's species label on the trunk: Ficus watkinsiana, Strangling Fig, Family Moraceae. The lead shows a small white label on the trunk at the same height. Gallery, never the lead. Species seen: label naming Ficus watkinsiana on smooth fig bark. Fits the description: the tree's species label on its trunk. Beside the photographs on the page: a label on bark, no trunk shape to compare.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "syd_018",

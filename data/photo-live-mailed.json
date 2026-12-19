@@ -1853,6 +1853,42 @@
      "city_slug": "sydney",
      "display_name": null,
      "live": "2026-12-19"
+    },
+    {
+     "sighting_id": "de6da583-ac58-43dd-8468-7b8cf2ec2d87",
+     "tree_id": "syd_012",
+     "tree_name": "Children's Fig",
+     "city": "Sydney",
+     "city_slug": "sydney",
+     "display_name": null,
+     "live": "2026-12-19"
+    },
+    {
+     "sighting_id": "b85344bc-2450-439c-9d90-dba0ead9fc6b",
+     "tree_id": "syd_017",
+     "tree_name": "Strangler Fig, Royal Botanic Garden",
+     "city": "Sydney",
+     "city_slug": "sydney",
+     "display_name": null,
+     "live": "2026-12-19"
+    },
+    {
+     "sighting_id": "f2f4409f-86f6-4374-8f67-2ff31e4c2b38",
+     "tree_id": "syd_012",
+     "tree_name": "Children's Fig",
+     "city": "Sydney",
+     "city_slug": "sydney",
+     "display_name": null,
+     "live": "2026-12-19"
+    },
+    {
+     "sighting_id": "ca3d8815-c2be-4dd5-8a32-38b11aad3140",
+     "tree_id": "syd_017",
+     "tree_name": "Strangler Fig, Royal Botanic Garden",
+     "city": "Sydney",
+     "city_slug": "sydney",
+     "display_name": null,
+     "live": "2026-12-19"
     }
    ],
    "sent": [
