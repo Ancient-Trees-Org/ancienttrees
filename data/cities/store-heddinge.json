@@ -1,0 +1,89 @@
+{
+  "city": "Store Heddinge",
+  "country": "Denmark",
+  "status": "needs_curation",
+  "intro": "Store Heddinge is the small market town at the heart of Stevns, the chalk peninsula south of Copenhagen on the east coast of Zealand. North-east of the town, farmland and small woods run down to the shore at Kulstirenden, where a path drops through the trees to the beach. Beside that path, on a steep bank, stands a European beech whose roots lie almost entirely above the ground. A visitor sent us its photograph.",
+  "meta_description": "The beech on a bank of bare roots beside the beach path at Kulstirenden, near Store Heddinge on Stevns, Denmark, and how to find it.",
+  "hero_tree_id": "shd_001",
+  "oldest_tree_id": "shd_001",
+  "trees": [
+    {
+      "id": "shd_001",
+      "name": "The Root Beech of Store Heddinge",
+      "species": "European Beech (Fagus sylvatica)",
+      "location": {
+        "address": "Slope beside the path down to the beach at Kulstirenden, Kulsti, Store Heddinge, Stevns, Zealand",
+        "latitude": 55.350945,
+        "longitude": 12.4395333333333,
+        "neighbourhood": "Kulstirenden"
+      },
+      "story": "A European beech whose roots lie almost entirely on the surface, running down the slope beside the path to the beach at Kulstirenden, on the coast of Stevns north-east of Store Heddinge.",
+      "how_to_recognise": "On the slope beside the path to the beach: a big beech whose trunk splits into two grey stems just above the ground, standing on a web of bare roots that spread down the bank.",
+      "verified_sources": [],
+      "access": "Free. Beside the public path down to the beach at Kulstirenden.",
+      "found_by_reader": {
+        "sighting_id": "a25305ba-d0cd-4a81-a418-08a4882525b7",
+        "date": "2026-12-19"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "a25305ba-d0cd-4a81-a418-08a4882525b7",
+        "moved_m": 0,
+        "date": "2026-12-19",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-19 reader judge: sent through the app (sighting a25305ba-d0cd-4a81-a418-08a4882525b7) with the photograph's own GPS. Photograph viewed: a big beech seen from below on a steep slope, its trunk splitting into two stems just above the ground and a mass of bare roots running down the slope over the leaf litter, crown in green leaf with the first yellow leaves, overcast daylight, colour. A second photograph from the foot of the tree shows the same twin trunk. Reverse geocode (OpenStreetMap): Kulsti, Kulstirenden, Store Heddinge, Stevns Municipality, postcode 4660. No register entry within 100 m and no article within 300 m; published under the closed list for a reader's tree: a beech standing on a slope of exposed roots is plainly worth the walk. The reader's own figures: name 'European Beech in Store Heddinge', species 'European Beech', no age, no girth; their note says it stands on a slope beside a walkway to the beach with most roots on the surface. Smooth grey bark and beech leaves in the photograph fit their species.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/shd_001-the-root-beech-of-store-heddinge.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_a08f4af5b4315b49066afc94",
+        "sighting_id": "a25305ba-d0cd-4a81-a418-08a4882525b7",
+        "taken_month": 9,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "green",
+        "note": "Photographed by a reader and sent through the app (2026-12-19); viewed and approved on 2026-12-19: a big beech seen from below on a steep slope, its trunk splitting into two stems just above the ground and a mass of bare roots running down the slope over the leaf litter, crown in green leaf with the first yellow leaves, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/shd_001-the-root-beech-of-store-heddinge-a25305ba-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 9,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_a08f4af5b4315b49066afc94",
+          "sighting_id": "a25305ba-d0cd-4a81-a418-08a4882525b7-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-19 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "green"
+        }
+      ]
+    }
+  ],
+  "question_meta": "The tree to see near Store Heddinge on Stevns: a European beech standing on a slope of bare roots beside the path to the beach at Kulstirenden.",
+  "question_answer": "The tree we know near Store Heddinge is a European beech beside the path down to the beach at Kulstirenden, north-east of the town, its roots spread over the surface of the slope. It is free to see from the path.",
+  "question_context": "Store Heddinge is the old market town of Stevns, the peninsula that juts out from the east coast of Zealand about an hour south of Copenhagen. Stevns is best known for its chalk cliff, Stevns Klint, south of the town, but the coast north-east of Store Heddinge is quieter: fields and small woods slope down to the water, and at Kulstirenden a path runs down through the trees to the beach. On the bank beside that path stands a European beech. Beech roots usually stay shallow, but here almost all of them lie on the surface, spreading down the slope in a web of grey ridges, and the trunk divides into two stems just above the ground. We do not know its age or girth yet. It can be reached on foot along the beach path, and it is free to see at any time of day. A visitor sent us its photograph in September, when the crown was in full leaf; if you have measured it, tell us on its page.",
+  "faq": [
+    {
+      "q": "Can I visit The Root Beech of Store Heddinge?",
+      "a": "Yes. It stands beside the public path down to the beach at Kulstirenden, north-east of Store Heddinge, and is free to see."
+    },
+    {
+      "q": "Where exactly is the beech?",
+      "a": "On the slope beside the path from Kulsti down to the beach at Kulstirenden, on the coast of Stevns."
+    },
+    {
+      "q": "How old is The Root Beech of Store Heddinge?",
+      "a": "We do not know yet. No register or article gives its age; if you know it, tell us on its page."
+    }
+  ]
+}

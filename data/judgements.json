@@ -432,6 +432,34 @@
    "agreed": null
   },
   {
+   "id": "lead:a25305ba-d0cd-4a81-a418-08a4882525b7",
+   "seen": "2026-12-19",
+   "kind": "a tree we do not map",
+   "tree": "European Beech in Store Heddinge",
+   "city": null,
+   "species": "European Beech",
+   "photo": "p_a08f4af5b4315b49066afc94/A25305BA-D0CD-4A81-A418-08A4882525B7.jpg",
+   "reader_note": "Standing on a slope on the side of a walkway towards to the beach. Most of the roots are on the surface. ",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Beech"
+   },
+   "verdict": "publish",
+   "reason": "Photo viewed: a big beech on a steep bank, twin trunk on a web of exposed roots running down the slope, beside the public path to the beach at Kulstirenden near Store Heddinge; photo's own GPS. Plainly worth the walk under the closed list. Live as store-heddinge/shd_001 with both photographs.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:a037b3e9-0095-40b2-a911-f5bb95983577",
    "seen": "2026-12-18",
    "kind": "a tree we do not map",

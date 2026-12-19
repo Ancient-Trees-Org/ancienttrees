@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 reader judge: a beech on a bank of bare roots near Store Heddinge goes live
+
+- **New on the site:** The Root Beech of Store Heddinge (store-heddinge/shd_001) is a new one-tree place on Stevns, Denmark. It was sent by the same reader as the Klippinge beach oak, through the app, with the photograph's own GPS. It is a big European beech beside the path down to the beach at Kulstirenden, with a twin trunk and almost all of its roots lying on the surface of the slope. That is plainly worth the walk. The pin is confirmed on the fix. The place name comes from OpenStreetMap (postcode 4660 Store Heddinge). No register entry or article was found, and the reader gave no age or girth. Their second photograph, from the foot of the tree, shows the same twin trunk and is in the gallery. The lead is the wider frame. Titles are in all seven languages, both photographs are filed as `green`, and city-aliases has the place.
+- No copyright notices, reports, note checks, reader edits or feedback were waiting. `--unjudged` read 0 at the start and at the end.
+
 ## 2026-12-19 reader judge: an oak on the beach at Klippinge goes live
 
 - **New on the site:** The Beach Oak of Klippinge (klippinge/kli_001) is a new one-tree place on Stevns, Denmark. A reader sent it through the app with the photograph's own GPS. It is a pedunculate oak growing on the shingle beach at Køge Søhuse, by Køge Bay, in full leaf in September. An oak on the beach itself is plainly worth the walk. The pin is confirmed on the fix. The place name comes from OpenStreetMap: postcode 4672 Klippinge. No register entry or article was found, and the reader gave no age or girth, so the story says only where it stands. Its titles are in all seven languages, the place name is in city-aliases, and the photograph is filed as `green`.
