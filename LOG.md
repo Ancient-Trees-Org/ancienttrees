@@ -2,6 +2,16 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 - Night run 2026-12-19 00:50 UTC ended without saying anything
+
+Written by the workflow's Run health step, not by the run. 0.0 minutes of its 20 minute window, 1 turns, ended clean (success). 1 commit(s), none of them a published tree.
+
+This entry exists because the run wrote none. The prompt asks every run to log even when it ships nothing, and a run that gives up is exactly the one that skips that instruction, so the count above is measured rather than reported.
+
+What each attempt said as it stopped, in its own words (secrets scrubbed):
+
+- Attempt 1: You've hit your 5-hour limit · resets 1:20am (UTC)
+
 ## 2026-12-18 night run (sixth attempt): still nothing to ship
 
 No product change, no claims. Same state as the earlier attempts. The Horn-Lehe camellia (tip #2670) is the only READY lead and its photograph is not in the database, so a write pass would be blind. Own research is paused. health.py's only red is the 2 open app bugs: the Perth count (code fix in, waiting for the reader) and zoom discoverability (a UX call).
