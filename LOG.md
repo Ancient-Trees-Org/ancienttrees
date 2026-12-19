@@ -2,6 +2,12 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 reader judge: Grandmother, the second Roslin Glen chestnut, goes live
+
+- **New on the site:** Grandmother, the second Roslin Glen Chestnut (roslin/rln_002). Roslin now has two trees. The same reader sent it for Grandfather and said in their note which tree it was. It is the picture the last run left off rln_001 as further photograph 2, not photo 1 as that run guessed. It shows an old sweet chestnut on a bank, with several stems behind hazel and bramble. The photograph's GPS is 4 m from Grandfather. Midlothian View (2016) is the source for the pair. The girth on the sighting repeats Grandfather's, so it is not used. The intro, meta description and question context now name both trees, and the titles are in all seven languages. The Grandmother lead in data/leads/roslin.json is marked published.
+- **Waiting for Hidde:** a reader's autumn photograph of the Weeping Beech of Helfenberg Park (dresden/dre_019) is held. It is the same account whose photographs lead the page. I see the same two-stem fork and the fallen twin behind it, but the blind second look could not tell, so it is in the digest through ask_hidde.py.
+- The note check on rln_001 (name, the pair, 450 to 600 years) is closed `holds`: all of it is already on the page. No copyright notices, reports, reader edits or feedback were waiting. `--unjudged` read 0 at the start and at the end.
+
 ## 2026-12-19 reader judge: a 450-year chestnut in Roslin Glen goes live
 
 - **New on the site:** Grandfather, the Roslin Glen Chestnut (roslin/rln_001), a new one-tree place in Midlothian. A reader sent it through the app with the photograph's own GPS. It shows a veteran sweet chestnut on a huge burred foot, with bare twisting limbs. Midlothian View (2016) confirms a pair of sweet chestnuts of about 450 years on the site of Rosebank House in Roslin Glen, listed in Heritage Trees of Scotland, and the 2016 council clearing round them. The pin is confirmed on the fix. The 650 cm girth is on the page as the visitor's. The titles are in all seven languages.

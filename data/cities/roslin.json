@@ -2,8 +2,8 @@
   "city": "Roslin",
   "country": "United Kingdom",
   "status": "needs_curation",
-  "intro": "Roslin is a village in Midlothian, south of Edinburgh, known for Rosslyn Chapel above the wooded glen of the North Esk. In the glen, on the site of the vanished Rosebank House, stand two sweet chestnuts about 450 years old, from the time of Mary Queen of Scots. A visitor sent us one of them from the path, its foot a great burr and its limbs twisting in every direction.",
-  "meta_description": "Grandfather, a sweet chestnut of about 450 years in Roslin Glen below Rosslyn Chapel: its story, its partner tree and how to find it.",
+  "intro": "Roslin is a village in Midlothian, south of Edinburgh, known for Rosslyn Chapel above the wooded glen of the North Esk. In the glen, on the site of the vanished Rosebank House, stand two sweet chestnuts about 450 years old, from the time of Mary Queen of Scots, known as Grandfather and Grandmother. A visitor sent us both from the path, a few metres apart.",
+  "meta_description": "Grandfather and Grandmother, two sweet chestnuts of about 450 years in Roslin Glen below Rosslyn Chapel: their story and how to find them.",
   "hero_tree_id": "rln_001",
   "oldest_tree_id": "rln_001",
   "trees": [
@@ -56,11 +56,61 @@
         "season_seen": "bare",
         "note": "Photographed by a reader and sent through the app (2026-12-19); viewed and approved on 2026-12-19: the whole veteran sweet chestnut from its huge burred foot up into a bare, twisting, many-limbed crown, fallen chestnut leaves all round, conifers and holly behind, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
       }
+    },
+    {
+      "id": "rln_002",
+      "name": "Grandmother, the second Roslin Glen Chestnut",
+      "species": "Sweet Chestnut (Castanea sativa)",
+      "age_estimate": "about 450 years",
+      "age_min": 450,
+      "age_max": 600,
+      "age_basis": "source",
+      "location": {
+        "address": "Roslin Glen, on the former site of Rosebank House, Roslin, Midlothian",
+        "latitude": 55.8564083333333,
+        "longitude": -3.15513888888889,
+        "neighbourhood": "Roslin Glen"
+      },
+      "story": "This is the other half of a pair: two sweet chestnuts that have stood a few metres apart in Roslin Glen for about 450 years, since the time of Mary Queen of Scots. They grow where Rosebank House once stood, and both are listed among the Heritage Trees of Scotland. In 2016 Midlothian Council cleared the ash and sycamore that had grown up around them, paid for by the Rosslyn Chapel Trust. Its partner, Grandfather, stands a few steps away.",
+      "how_to_recognise": "A few metres from Grandfather, on a bank among hazel and bramble: a low old chestnut whose grey limbs rise together from one broad base.",
+      "verified_sources": [
+        "https://www.midlothianview.com/?p=5460 (Midlothian View, 12 October 2016: two sweet chestnuts in Roslin Glen on the former site of Rosebank House, about 450 years old, from the time of Mary Queen of Scots, listed in Heritage Trees of Scotland; a conservation project by Midlothian Council's Land and Countryside Service, funded by Rosslyn Chapel Trust)"
+      ],
+      "access": "Free. In Roslin Glen, on the paths below Rosslyn Chapel, open in daylight.",
+      "found_by_reader": {
+        "sighting_id": "a26b8b97-6ad4-4b4b-8220-ab430e5461fe",
+        "date": "2026-12-19"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "a26b8b97-6ad4-4b4b-8220-ab430e5461fe",
+        "moved_m": 0,
+        "date": "2026-12-19",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-19 reader judge: sent through the app (sighting a26b8b97-6ad4-4b4b-8220-ab430e5461fe) for rln_001, the reader's note naming it Grandmother, the partner a few metres from Grandfather; the photograph's own GPS stands about 4 m from rln_001's pin. The same picture came earlier as further photograph 2 of sighting 2ff7a641 and was left off rln_001 as another tree. Photograph viewed: an old many-stemmed sweet chestnut on a bank, its grey limbs rising from one broad base behind bare hazel and bramble, a fallen bough across the top, holly at the left, overcast winter daylight, colour. Midlothian View (2016) names two sweet chestnuts here, about 450 years old, listed in Heritage Trees of Scotland. The name Grandmother and the 450 to 600 year range are the reader's; the girth on the sighting (650 cm) repeats Grandfather's and is not used.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/rln_002-grandmother-the-second-roslin-glen-chestnut.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 900,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_2148c0446f3fa2f271c63512",
+        "sighting_id": "a26b8b97-6ad4-4b4b-8220-ab430e5461fe",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "note": "Photographed by a reader and sent through the app (2026-12-19); viewed and approved on 2026-12-19: an old many-stemmed sweet chestnut on a bank, its grey limbs rising from one broad base behind bare hazel and bramble, a fallen bough across the top, holly at the left, overcast winter daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
     }
   ],
   "question_meta": "The oldest trees in Roslin Glen: a pair of sweet chestnuts of about 450 years on the site of Rosebank House, below Rosslyn Chapel.",
   "question_answer": "The oldest trees we know in Roslin are a pair of sweet chestnuts in Roslin Glen, about 450 years old, on the former site of Rosebank House. They are free to visit in daylight.",
-  "question_context": "Roslin Glen is the wooded gorge of the North Esk below Rosslyn Chapel, in Midlothian, a short way south of Edinburgh. Where Rosebank House once stood, two sweet chestnuts grow a few metres apart, and local accounts date them to the time of Mary Queen of Scots, about 450 years ago. A photograph taken around 1910 already shows one of them as a gnarled old tree beside the house, which has since disappeared. Both trees are listed among the Heritage Trees of Scotland, the national list of the country's notable old trees. Over the years ash and sycamore grew up around them and took their light, and in 2016 Midlothian Council's countryside rangers thinned that growth, with the Rosslyn Chapel Trust paying for the work and volunteers from the Friends of Roslin Glen and Edinburgh University students clearing the timber. The chestnut on this page stands on a huge burred foot, about six and a half metres round as a visitor measured it, its trunk splitting into several twisting limbs. Schoolchildren from Roslin come to learn from them, and walkers on the glen paths pass close by.",
+  "question_context": "Roslin Glen is the wooded gorge of the North Esk below Rosslyn Chapel, in Midlothian, a short way south of Edinburgh. Where Rosebank House once stood, two sweet chestnuts grow a few metres apart, and local accounts date them to the time of Mary Queen of Scots, about 450 years ago. A photograph taken around 1910 already shows one of them as a gnarled old tree beside the house, which has since disappeared. Both trees are listed among the Heritage Trees of Scotland, the national list of the country's notable old trees. Over the years ash and sycamore grew up around them and took their light, and in 2016 Midlothian Council's countryside rangers thinned that growth, with the Rosslyn Chapel Trust paying for the work and volunteers from the Friends of Roslin Glen and Edinburgh University students clearing the timber. Grandfather stands on a huge burred foot, about six and a half metres round as a visitor measured it, its trunk splitting into several twisting limbs; Grandmother, a few steps away, rises in several grey stems from one broad base. Schoolchildren from Roslin come to learn from them, and walkers on the glen paths pass close by.",
   "faq": [
     {
       "q": "Can I visit Grandfather, the Roslin Glen Chestnut?",

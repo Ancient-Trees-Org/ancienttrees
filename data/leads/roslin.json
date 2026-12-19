@@ -2,9 +2,10 @@
  "leads": [
   {
    "name": "Grandmother, the second Roslin Glen Chestnut",
-   "status": "lead",
+   "status": "published",
    "species": "Sweet Chestnut (Castanea sativa)",
-   "reason": "The partner of rln_001, a few metres from it on the former site of Rosebank House in Roslin Glen (Midlothian View, 12 October 2016: two sweet chestnuts, about 450 years old, listed in Heritage Trees of Scotland; the name Grandmother is the reader's of sighting 2ff7a641). The reader's further photographs 1 and 2 of 2026-12-19 may show it, but no part of either trunk could be matched or told apart for certain, so they were left off rln_001 as other_tree. Needs its own photograph with a GPS fix at it, or a reader saying which photograph it is."
+   "reason": "The partner of rln_001, a few metres from it on the former site of Rosebank House in Roslin Glen (Midlothian View, 12 October 2016: two sweet chestnuts, about 450 years old, listed in Heritage Trees of Scotland; the name Grandmother is the reader's of sighting 2ff7a641). The reader's further photographs 1 and 2 of 2026-12-19 may show it, but no part of either trunk could be matched or told apart for certain, so they were left off rln_001 as other_tree. Needs its own photograph with a GPS fix at it, or a reader saying which photograph it is. 2026-12-19: the reader named the photograph (sighting a26b8b97-6ad4-4b4b-8220-ab430e5461fe); live as rln_002.",
+   "published_as": "roslin/rln_002"
   }
  ]
 }

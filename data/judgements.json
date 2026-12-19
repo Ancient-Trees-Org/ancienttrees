@@ -292,6 +292,90 @@
    "agreed": null
   },
   {
+   "id": "sight:2ff7a641-c054-467c-8c04-7ed68b45aa43",
+   "seen": "2026-12-19",
+   "kind": "photo of a tree we map",
+   "tree": "Grandfather, the Roslin Glen Chestnut",
+   "city": "Roslin",
+   "species": "Sweet Chestnut (Castanea sativa)",
+   "photo": "https://ancienttrees.app/photos/rln_001-grandfather-the-roslin-glen-chestnut.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 650,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "the lead photograph of the reader's own new tree rln_001 (looked at the photograph, 2026-12-19)",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:a26b8b97-6ad4-4b4b-8220-ab430e5461fe",
+   "seen": "2026-12-19",
+   "kind": "photo of a tree we map",
+   "tree": "Grandfather, the Roslin Glen Chestnut",
+   "city": "Roslin",
+   "species": "Sweet Chestnut (Castanea sativa)",
+   "photo": "out/sightings/a26b8b97-6ad4-4b4b-8220-ab430e5461fe.jpg",
+   "reader_note": "This tree is Grandmother - part of a pair (Grandfather is located a few meters away).\nThese two veteran trees are estimated to be between 450 and 600 years old, dating back to the era of Mary, Queen of Scots.",
+   "reader_girth_cm": 650,
+   "match": "distance",
+   "distance_m": 5,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Sweet Chestnut (Castanea sativa)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: not Grandfather but its partner Grandmother a few metres away, as the reader's note says; sent on as a new tree and live as roslin/rln_002 with this photograph.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:d8946ba8-1e29-4cfd-8bb6-11c6fa0a9cc4",
+   "seen": "2026-12-19",
+   "kind": "photo of a tree we map",
+   "tree": "The Weeping Beech of Helfenberg Park",
+   "city": "Dresden",
+   "species": "Weeping Beech (Fagus sylvatica 'Pendula')",
+   "photo": "out/sightings/d8946ba8-1e29-4cfd-8bb6-11c6fa0a9cc4.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Weeping Beech (Fagus sylvatica 'Pendula')"
+   },
+   "verdict": "hold",
+   "reason": "Photograph viewed: a weeping beech in autumn copper with a two-stem trunk and a fallen trunk behind, sent for dre_019 by the account whose photos lead it; the blind second look could not match the trunk, so it waits for Hidde (ask_hidde.py).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:a26b8b97-6ad4-4b4b-8220-ab430e5461fe",
+   "seen": "2026-12-19",
+   "kind": "a tree we do not map",
+   "tree": "",
+   "city": "Roslin",
+   "species": "Sweet Chestnut",
+   "photo": "p_2148c0446f3fa2f271c63512/A26B8B97-6AD4-4B4B-8220-AB430E5461FE.jpg",
+   "reader_note": "This tree is Grandmother - part of a pair (Grandfather is located a few meters away).\nThese two veteran trees are estimated to be between 450 and 600 years old, dating back to the era of Mary, Queen of Scots.",
+   "reader_girth_cm": 650,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Sweet Chestnut"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a many-stemmed old sweet chestnut on a bank behind hazel and bramble, the photo's GPS 4 m from Grandfather. Live as roslin/rln_002, Grandmother, sourced by Midlothian View 2016.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:a037b3e9-0095-40b2-a911-f5bb95983577",
    "seen": "2026-12-18",
    "kind": "a tree we do not map",
@@ -46182,22 +46266,6 @@
    "measure": null,
    "verdict": "hold",
    "reason": "Not a tree submission. A home office window scene: blinds, a clock, headphones on the sill, trees visible only distantly through the glass. Nothing to research.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:2ff7a641-c054-467c-8c04-7ed68b45aa43",
-   "seen": "2026-12-19",
-   "kind": "photo of a tree we map",
-   "tree": "Grandfather, the Roslin Glen Chestnut",
-   "city": "Roslin",
-   "species": "Sweet Chestnut (Castanea sativa)",
-   "photo": "https://ancienttrees.app/photos/rln_001-grandfather-the-roslin-glen-chestnut.jpg",
-   "reader_note": "",
-   "reader_girth_cm": 650,
-   "measure": null,
-   "verdict": "publish",
-   "reason": "the lead photograph of the reader's own new tree rln_001 (looked at the photograph, 2026-12-19)",
    "hidde": null,
    "agreed": null
   }

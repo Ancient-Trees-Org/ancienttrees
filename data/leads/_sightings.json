@@ -21882,6 +21882,32 @@
    "seen": "2026-12-19",
    "judged": "2026-12-19",
    "published_as": "roslin/rln_001"
+  },
+  {
+   "sighting_id": "a26b8b97-6ad4-4b4b-8220-ab430e5461fe",
+   "user_id": "p_2148c0446f3fa2f271c63512",
+   "mine": false,
+   "name": "",
+   "species": "Sweet Chestnut",
+   "age": null,
+   "girth_cm": 650,
+   "girth_hugs": null,
+   "note": "This tree is Grandmother - part of a pair (Grandfather is located a few meters away).\nThese two veteran trees are estimated to be between 450 and 600 years old, dating back to the era of Mary, Queen of Scots.",
+   "latitude": 55.8564083333333,
+   "longitude": -3.15513888888889,
+   "near": "Roslin",
+   "photo": "p_2148c0446f3fa2f271c63512/A26B8B97-6AD4-4B4B-8220-AB430E5461FE.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "nearest_published_m": 5,
+   "sent_for": "rln_001",
+   "status": "published",
+   "why": "Photograph viewed 2026-12-19: an old many-stemmed sweet chestnut on a bank, its grey limbs rising from one broad base behind bare hazel and bramble, a fallen bough across the top, holly at the left, overcast winter daylight, colour. Live as roslin/rln_002, Grandmother, sourced by Midlothian View 2016.",
+   "seen": "2026-12-19",
+   "published_as": "roslin/rln_002",
+   "judged": "2026-12-19",
+   "location_kind": "photo"
   }
  ]
 }
