@@ -2,6 +2,12 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 second attempt: nothing shipped, shelf checked
+
+- **Shelf:** `leads.py --ready` lists one tree, the Horn-Lehe camellia (reader tip #2670). Its photograph never reached the database, so it cannot be judged blind. It stays with the reader judge. The other 470 "awaiting a writer" trees are stale research files whose trees are already live under other ids (about 60 flagged by `passcheck.py --pending`). Own research is paused, so there was nothing to claim or dispatch.
+- **Deploy:** the last real deploy run (17:47) failed; the later pushes were skipped, so the Klippinge fix is still not confirmed live. This runner cannot dispatch deploy.yml (403). The next knock should do it.
+- **Open:** 2 app BUG rows in data/code-audit.json are red in health.py. I started none of them.
+
 ## 2026-12-19 night run: deploy fixed (rung 2), nothing else this window
 
 - **Breakage fixed:** every site build since the Klippinge oak went live (e3c92c94d) failed with `s.normalize is not a function`. That commit put Klippinge's Japanese name into the `aliases` block of data/city-aliases.json as a list. `aliases` must hold local spelling to English name as strings, and `checkCityNames` in city-aliases.ts throws on a list. I removed the entry and put the name into `search_names.klippinge` (now `["Klippinge", "クリッピンゲ"]`), where the other places keep theirs. Preflight reads 0 problems. The site has been stale since then, because the failing builds left the live version as it was.
