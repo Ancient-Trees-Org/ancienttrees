@@ -22044,6 +22044,45 @@
    "seen": "2026-12-19",
    "judged": "2026-12-19",
    "published_as": "chadds-ford/cdf_004"
+  },
+  {
+   "sighting_id": "ac51b6b1-b959-49fe-a4d7-601af06b6214",
+   "user_id": "p_3bb2d9b77f839015a3f92de9",
+   "mine": false,
+   "name": "Old and Ailing Black Cherry on North Mill Road",
+   "unsure_among": null,
+   "species": "Black Cherry",
+   "age": null,
+   "girth_cm": 480,
+   "girth_hugs": null,
+   "note": "This rare old and tenacious black cherry clings to the very edge of a steep embankment a little over 500 yards south of PA Route 926. It sits alone next to a farmer’s field.",
+   "latitude": 39.8680795764162,
+   "longitude": -75.7388934288554,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_3bb2d9b77f839015a3f92de9/AC51B6B1-B959-49FE-A4D7-601AF06B6214.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/ac51b6b1-b959-49fe-a4d7-601af06b6214-extra-1.jpg",
+    "out/sightings/ac51b6b1-b959-49fe-a4d7-601af06b6214-extra-2.jpg",
+    "out/sightings/ac51b6b1-b959-49fe-a4d7-601af06b6214-extra-3.jpg"
+   ],
+   "extra_months": [
+    12,
+    12,
+    null
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-19"
   }
  ]
 }
