@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 night run, sixth attempt: shipped nothing, same state
+
+- No claims standing, 0 READY leads, `passcheck.py --pending` lists only stale research files and duplicates of live trees (own research is paused). Health green, no red cells. The two open code-audit rows are a reader-confirmation wait and a UX row, neither a run's. Nothing workable.
+
 ## 2026-12-19 night run, fifth attempt: shipped nothing, same state
 
 - Resolved a rebase conflict (sighting-queue.json took the empty queue, LOG.md kept both entries). No claims standing, 0 READY leads, the 470 "awaiting a writer" are almost all stale research files. Own research is paused; recognise --stuck and reader_words have nothing. health.py's only red is two open app BUG rows: one waits on the Perth reader's confirmation, the other (zoom discoverability) is a visible UX change and waits for Hidde.
