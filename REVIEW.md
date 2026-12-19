@@ -19,6 +19,12 @@ Severities: **BLOCKER** (the site is wrong or broken; runs treat as rung 2),
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-19
+
+Saturday, no Monday duties. Last 24 hours: reader-judge and press-machine commits, a digest, the iOS CI split and button-walk change; no site or copy changes of note. Sample of built pages (aachen, adare, adelaide, denver, about): no em dashes or banned words.
+- WARN site/dist/collections/ancient-oaks-of-europe.html and europes-most-remarkable-yews.html: "every coordinate verified" still on the page while about a third of pins are approximate. Hard rule 2 (faked precision). Standing since 2026-12-15, fourth day.
+- WARN data/cities/denver.json dnv_001 (Shakespeare Elm): still "Wych Elm (Ulmus glabra)" while the story doubts the species. Standing since 2026-12-18; see yesterday's entry.
+
 ## 2026-12-17 code (full)
 
 Nothing new in the code. (Pattern sweep of force unwraps, `[0]`, `!!`, GlobalScope and `first()` across iPhone and Android, plus the week's diffs to sign-in, HangWatch/TapWatch, MyTrees/Saves/Supa and signin-js; every hit read and guarded. Not a line-by-line read of the whole app: TreeDetail, TreeMap and the website scripts were covered by grep and the week's diffs only.)
