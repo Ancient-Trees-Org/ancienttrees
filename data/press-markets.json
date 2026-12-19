@@ -290,11 +290,15 @@
    "web_30d": 7,
    "press_mails": 5,
    "press_replies": 0,
-   "last_sourced": "2026-12-12",
+   "last_sourced": "2026-12-19",
    "history": [
     {
      "date": "2026-12-12",
      "batch": "press-pt-2026-12-12"
+    },
+    {
+     "date": "2026-12-19",
+     "batch": "press-pt-2026-12-19"
     }
    ]
   },
