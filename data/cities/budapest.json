@@ -36,8 +36,8 @@
       "age_max": 205,
       "location": {
         "address": "Margaret Island, near the water tower, between the Dominican convent ruins and Saint Michael's Chapel",
-        "latitude": 47.53028,
-        "longitude": 19.05,
+        "latitude": 47.52968,
+        "longitude": 19.050434,
         "neighbourhood": "Margaret Island"
       },
       "story": "Archduke Joseph planted this plane himself in 1823, when Margaret Island was his private garden. Two years later Count István Széchenyi founded the Hungarian Academy of Sciences. The city and the Academy have now named it the Tree of Science together.\n\nThe trunk is 6.64 metres round and the crown 55 metres across. Foresters have estimated that the crown weighs 30 to 50 tonnes. The tree grows between the 1911 water tower and the ruins of the convent where Saint Margaret of Hungary lived. Joseph turned the island from a royal hunting ground into a garden, and many of its old trees go back to him.",
@@ -50,18 +50,33 @@
       "access": "Free, open access, Margaret Island (public park, open daily)",
       "transport": "Bus 26 (the island's only bus route, from Nyugati ter) or tram 4/6 to Margit hid, budai hidfo, then a walk onto the island",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/bud_001-the-tree-of-science.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_261537fda0b99ed6309d3bb1",
+        "sighting_id": "f009e42b-6a8c-4fc1-8a0c-919f565ff73b",
+        "note": "Photographed by a reader and sent through the app (2026-12-19); a viewing pass approved it on 2026-12-19: The whole tree in daylight and colour: a short massive trunk carrying long low limbs that sweep out near the ground, a wide spreading crown, a low wooden fence round it, a park lawn deep in plane leaves. The page had no photograph; this leads. Species seen: mottled grey-cream flaking plane bark on the upper limbs, a few brown palmate plane leaves left in the crown and on the ground. Fits the description: a very large old plane with an enormous spreading crown and low limbs reaching far out, fenced as a notable tree, on Margaret Island between the water tower and the convent ruins where the reader's GPS fix stands; the reader names the 1823 planting our story gives.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
       "notes": "Planting date (1823), planter (Archduke Joseph), and measurements (664cm trunk circumference, 42m height, 55m crown per welovebudapest's dedicated 2026 article) cross-checked against pestbuda.hu's 2017 feature and a 2012 arborist blog post; minor variation between sources on exact trunk girth (six-and-a-half metres versus 664cm) and height (40m versus 42m) reflects different measurement years, not a real dispute. The 2026 'Tree of Science' naming is a joint Budapest Municipality/Hungarian Academy of Sciences initiative reported by multiple contemporary outlets.",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "how_to_recognise": "You can recognise it by the crown, 55 metres across on a trunk 6.64 metres round. It stands between the ruins of the Dominican convent and the 1911 water tower on Margaret Island.",
       "official_register": {
         "name": "FOKERT Nevezetes fak, Margitsziget (Budapest park authority notable trees)",
         "url": "https://fokert.budapestikozmuvek.hu/osplatan-platanus-x-acerifoliamargitszigeti-nevezetes-fak"
+      },
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "f009e42b-6a8c-4fc1-8a0c-919f565ff73b",
+        "moved_m": 74,
+        "date": "2026-12-19",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
       }
     },
     {

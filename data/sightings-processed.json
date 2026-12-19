@@ -12293,8 +12293,16 @@
    "pin_checked": "2026-12-19"
   },
   "f009e42b-6a8c-4fc1-8a0c-919f565ff73b": {
-   "outcome": "lead",
-   "date": "2026-12-19"
+   "outcome": "published",
+   "date": "2026-12-19",
+   "tree_id": "bud_001",
+   "city_slug": "budapest",
+   "file": "bud_001-the-tree-of-science.jpg",
+   "reason": "The whole tree in daylight and colour: a short massive trunk carrying long low limbs that sweep out near the ground, a wide spreading crown, a low wooden fence round it, a park lawn deep in plane leaves. The page had no photograph; this leads. Species seen: mottled grey-cream flaking plane bark on t",
+   "lat": 47.5296801,
+   "lon": 19.0504338,
+   "extras": 0,
+   "pin_checked": "2026-12-19"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

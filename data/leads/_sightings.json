@@ -21839,9 +21839,12 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-19"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-19: a very large plane, short massive trunk, long low limbs sweeping out near the ground, low wooden fence round it, yellow park building behind, bare winter crown. This is our Tree of Science (bud_001): planted 1823 as the reader says, the spreading 55 m crown, and their GPS fix stands between the water tower and the convent ruins, 74 m from our approximate pin. Live as the lead photograph of budapest/bud_001, pin moved to the fix.",
+   "seen": "2026-12-19",
+   "belongs_to": "bud_001",
+   "published_as": "budapest/bud_001",
+   "judged": "2026-12-19"
   }
  ]
 }

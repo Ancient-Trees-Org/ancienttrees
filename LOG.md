@@ -2,6 +2,14 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 reader judge: the Tree of Science has its first photograph
+
+- **New on the site:** The Tree of Science (budapest/bud_001), the 1823 plane on Margaret Island, now has a lead photograph. The same Margaret Island reader sent it through the app as a new tree ("Ancient sycamore"). It shows the whole tree in winter: a short massive trunk, long low limbs and a fence round it. The reader names the 1823 planting, as our story does, and the GPS fix stands between the water tower and the convent ruins. That makes it our tree, not a new one: `belongs_to` bud_001, queued, approved.
+- The pin moved 74 m from approximate to the reader's GPS fix, now confirmed. The photo is filed as December, bare.
+- There was nothing to lay it beside, because the page had no photograph before. No further photographs and no titles were needed.
+- The intake logged HTTP 400 for two tip photographs' storage paths (f73e92aa…, 122e4e27…). `judgement.py --unjudged` lists neither as waiting, and `--unjudged` read 0 at the start and at the end.
+- No copyright notices, reports, note checks, reader edits or feedback were waiting.
+
 ## 2026-12-19 reader judge: one note check closed, nothing else waiting
 
 - The note under The Philemon and Baucis Planes (budapest/bud_015) was flagged `given`. It comes from the reader who added the pair, and its facts are already on the page (plaque, name, eight metres apart, the rail by the roots). Closed `holds`, no answer.

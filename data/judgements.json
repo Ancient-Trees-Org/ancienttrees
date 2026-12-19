@@ -214,6 +214,56 @@
    "agreed": null
   },
   {
+   "id": "lead:f009e42b-6a8c-4fc1-8a0c-919f565ff73b",
+   "seen": "2026-12-19",
+   "kind": "a tree we do not map",
+   "tree": "Ancient sycamore",
+   "city": null,
+   "species": "London Plane",
+   "photo": "p_261537fda0b99ed6309d3bb1/F009E42B-6A8C-4FC1-8A0C-919F565FF73B.jpg",
+   "reader_note": "The London plane tree, planted in 1823 is deservedly called ancient sycamore",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about London Plane"
+   },
+   "verdict": "publish",
+   "reason": "Not a new tree: the photograph shows our Tree of Science (bud_001), same 1823 planting, spreading low-limbed plane, GPS between the water tower and convent ruins; went on bud_001 as its lead photo",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:f009e42b-6a8c-4fc1-8a0c-919f565ff73b",
+   "seen": "2026-12-19",
+   "kind": "photo of a tree we map",
+   "tree": "The Tree of Science",
+   "city": "Budapest",
+   "species": "London Plane (Platanus x acerifolia)",
+   "photo": "out/sightings/f009e42b-6a8c-4fc1-8a0c-919f565ff73b.jpg",
+   "reader_note": "The London plane tree, planted in 1823 is deservedly called ancient sycamore",
+   "reader_girth_cm": null,
+   "match": "belongs_to (a judge said so)",
+   "distance_m": null,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about London Plane (Platanus x acerifolia)"
+   },
+   "verdict": "publish",
+   "reason": "Lead photograph of the Tree of Science, which had none: whole tree in daylight, plane bark and leaves, fenced spreading crown; pin moved 74 m to the reader's fix",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:a037b3e9-0095-40b2-a911-f5bb95983577",
    "seen": "2026-12-18",
    "kind": "a tree we do not map",
