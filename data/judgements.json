@@ -209,7 +209,7 @@
    "register": null,
    "measure": null,
    "verdict": "hold",
-   "reason": "not_public: photograph viewed, a huge burred oak in a snowy field; the sender says it stands on a private farm reached only by arrangement, and gives no spot. Standard mail asks whether it can be seen from a public path.",
+   "reason": "no_location: photograph viewed again 2026-12-19, a huge burred oak in a snowy field. The sender's reply says it can be seen from the public highway, so not_public is lifted. No lookup places the farm it names, so the standard mail asks where it stands.",
    "hidde": null,
    "agreed": null
   },

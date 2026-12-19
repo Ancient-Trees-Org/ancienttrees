@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 reader judge: the Aston Oak can be seen from the road, now we need its spot
+
+- **Aston Oak, Oswestry** (lead `tip-2731`): the sender wrote back that it can be seen from the public highway, so the `not_public` hold is lifted. The tip still gives no spot: it has no coordinate, and neither a web search nor OpenStreetMap places the farm it names. It is now held as `no_location`, and the standard mail asking where it stands goes at the next knock. When they answer, it goes live with the pin on the roadside viewing spot. The photograph shows an enormous burred oak in snow and is worth leading the page. Their mail reply (feedback 2757) is filed as handled.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, tips or photographs. `reader_backlog.py --unjudged` read 0 at the start and the end. qa `--source-only`, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-19 reader judge: a third test photo held, nothing else waiting
 
 - **Held**: another "Demo" upload from our own test account (sighting f18cdb24), sent from Amsterdam for the Totteridge Yew (lon_001). It is the same Japanese-shrine camphor as the two earlier today and yesterday, so it is held as `wrong_tree`. Nothing went up and no mail was sent.

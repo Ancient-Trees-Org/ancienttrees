@@ -850,6 +850,11 @@
    "status": "handled",
    "what": "Sydney ambassador acknowledging the New on the Sydney list mail of 2026-12-19; no question or fact in it, nothing to act on"
   },
+  "2757": {
+   "date": "2026-12-19",
+   "status": "handled",
+   "what": "Viewable from the public road: not_public lifted; no spot found by any lookup, so held no_location and the standard mail asks where it stands"
+  },
   "405": {
    "date": "2026-11-17",
    "status": "handled",

@@ -21420,11 +21420,10 @@
    "nearest_published_m": null,
    "register": null,
    "status": "held",
-   "why": "Photograph viewed 2026-12-18: a huge, burred, squat oak trunk in a snowy field, a man standing beside it for scale, daylight, colour. A tree well worth the walk, but the reader says it stands on a private farm, reached only by arrangement, and gives no spot; held not_public until somebody tells us it can be seen from a public path.",
-   "seen": "2026-12-18",
-   "judged": "2026-12-18",
-   "hold": "not_public",
-   "not_public_evidence": "the reader's own words: it stands in a field on a private farm and is reached only by arrangement"
+   "why": "Photograph viewed again 2026-12-19: a huge, burred, squat oak trunk in a snowy field, a man standing beside it for scale, daylight, colour; well worth the walk. Held not_public on 2026-12-18; the sender's mail reply of 2026-12-19 says it can be seen from the public highway, so not_public no longer holds. Still no spot: no coordinate in the tip, and neither a web search nor OpenStreetMap places the farm it names. Held no_location; the standard mail asks where it stands, and their answer puts it live with the pin on the roadside viewing spot.",
+   "seen": "2026-12-19",
+   "judged": "2026-12-19",
+   "hold": "no_location"
   },
   {
    "sighting_id": "6ad89bd4-e49b-4a14-8046-5d9239a08083",
