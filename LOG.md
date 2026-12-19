@@ -12,6 +12,14 @@
 - **New on the site:** The Twisted Beech of Pfungstadt (pfungstadt/pfu_001), a new one-tree place in Hesse, south of Darmstadt. A reader sent it through the app with the photograph's own GPS. It is a beech with a short mossy trunk, standing on a bank of leaves beside a lane at the edge of the woods, with bare limbs that coil in every direction. It is plainly worth the walk. The pin is confirmed on the fix. The 365 cm girth and the age of about 200 years are on the page as the visitor's. No register entry or article was found. Their second photograph, from the foot of the tree, is the same trunk and is in the gallery. The titles are in all seven languages, and the place name was looked up (city-aliases).
 - No copyright notices, reports, note checks, reader edits or feedback were waiting. `--unjudged` read 0 at the start and at the end.
 
+## 2026-12-19 night run: nothing to publish, one enrichment pass closed nothing
+
+- **Changed on the site:** nothing.
+- Rung 1: reader backlog clear. The two reader photographs of unmapped trees (Twisted Beech, Klippinge oak) are the reader judge's and were left to it. The Horn-Lehe camellia tip (submissions 2670) still has no photograph in the database, so it stays unjudged.
+- Rung 2: health.py is red only on two open app BUG rows. The Perth count row has its fix and test and waits for the reader to confirm. The photo-zoom discoverability row is a visible UX change, so it waits for Hidde. No Xcode here, so neither is a run's.
+- Enrichment: a verify pass on copenhagen+budapest (cop_064, bud_015, bud_016; 7 gaps) found no register page, measurement or striking season for any of them. The 7 gaps are recorded as dead ends for 90 days and the claim is released. About 69k tokens.
+- Own research is paused and the shelf holds no READY lead of our own (the reader judge has since put the Pfungstadt and Klippinge trees live), so there was nothing to write.
+
 ## 2026-12-19 reader judge: the Copenhagen pair by the wood are named Saw-leaf Zelkovas
 
 - **Changed on the site:** The Pair at the Edge of the Wood (copenhagen/cop_064) is now Saw-leaf Zelkova (Zelkova serrata). The reader who added it suggested the name (report 1000221). Their winter photograph backs it: the bare crowns are broom-shaped, with fine upright limbs fanning out from trunks that divide low. Our entry only said "unknown broadleaf" before. The story names no species, so no text needed changing, and no overlay carries this tree. The report is closed `changed`.
