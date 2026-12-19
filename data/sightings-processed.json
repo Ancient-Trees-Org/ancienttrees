@@ -12272,8 +12272,10 @@
    "pin_checked": "2026-12-19"
   },
   "a7aa2bb4-abc7-4650-814f-e8fb25c080ef": {
-   "outcome": "lead",
-   "date": "2026-12-19"
+   "outcome": "published",
+   "date": "2026-12-19",
+   "tree_id": "bud_014",
+   "city_slug": "budapest"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

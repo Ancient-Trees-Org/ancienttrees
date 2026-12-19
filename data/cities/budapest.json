@@ -562,6 +562,58 @@
         "name": "FOKERT Nevezetes fak (Budapest park authority notable trees)",
         "url": "https://fokert.budapestikozmuvek.hu/jaszai-mari-teri-platan-xiii-keruletnevezetes-fak"
       }
+    },
+    {
+      "id": "bud_014",
+      "name": "The Meadow Walnut of Margaret Island",
+      "species": "Black Walnut (Juglans nigra)",
+      "age_estimate": "about 200 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Margaret Island, western side, Budapest",
+        "latitude": 47.5271755,
+        "longitude": 19.042359,
+        "neighbourhood": "Margaret Island"
+      },
+      "how_to_recognise": "A lone black walnut at the edge of an open lawn on the western side of Margaret Island: a dark, deeply furrowed trunk that splits a few metres up into many long, crooked limbs.",
+      "access": "Free, in the public park of Margaret Island, open daily.",
+      "verified_sources": [
+        "https://fokert.budapestikozmuvek.hu/fekete-dio-juglans-nigramargitszigeti-nevezetes-fak (FŐKERT, Margaret Island notable trees: the island's oldest black walnut, probably among the first trees planted under head gardener Károly Tost)",
+        "https://enbudapestem.hu/2023/05/03/budapest-legendas-fai-es-megfigyelesuk-a-fovaros-10-legoregebb-faja (black walnuts near the Grand Hotel, about 200 years old, planted by the first head gardener Károly Tost)"
+      ],
+      "story": "Black walnuts, a North American tree, were among the first trees planted on Margaret Island, set out under the head gardener Károly Tost in the early 1800s, and a few from that time still stand. This one grows on the island's western side, about 200 years old by a visitor's estimate. The thickest of the island's old walnuts, by the ruins of the Franciscan church, is on our map too.",
+      "age_basis": "source",
+      "found_by_reader": {
+        "sighting_id": "a7aa2bb4-abc7-4650-814f-e8fb25c080ef",
+        "date": "2026-12-19"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "a7aa2bb4-abc7-4650-814f-e8fb25c080ef",
+        "moved_m": 0,
+        "date": "2026-12-19",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-19 reader judge: sent by a reader (a7aa2bb4-abc7-4650-814f-e8fb25c080ef, through the app). Photograph viewed: the whole lower tree from the lawn, a dark deeply furrowed trunk dividing a few metres up into many long crooked bare limbs, an open park lawn with fallen leaves, people walking and woodland behind, overcast winter daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). Not bud_010: that walnut stands by the Franciscan ruins (OSM 47.5251, 19.0468, where our pin is), about 400 m south-east of this fix, and its crown was cut hard back in 2016; FŐKERT also lists a group of ~200-year-old walnuts by the Grand Hotel at the island's north end, which is farther still. The reader's own figures: name 'Black Walnut a Budapest', species 'Black Walnut', age '200'. The age on the page is theirs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/bud_014-meadow-walnut-of-margaret-island.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_261537fda0b99ed6309d3bb1",
+        "sighting_id": "a7aa2bb4-abc7-4650-814f-e8fb25c080ef",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "sign_subject": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-19, through the app); viewed and approved on 2026-12-19: the whole lower tree from the lawn, a dark deeply furrowed trunk dividing a few metres up into many long crooked bare limbs, an open park lawn with fallen leaves, people walking and woodland behind, overcast winter daylight, colour. Not an open licence: ask before reuse elsewhere."
+      }
     }
   ]
 }

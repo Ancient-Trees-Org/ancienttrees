@@ -2,6 +2,13 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 reader judge: a black walnut on Margaret Island is live
+
+- **New on the site:** The Meadow Walnut of Margaret Island (budapest/bud_014). It is a big black walnut on open lawn on the island's western side, sent through the app with the phone's GPS fix, so its pin is confirmed. Their photograph leads; it is filed as winter, bare. The age is about 200 years, by their estimate. The story covers what the park authority's sources say about the island's walnuts and nothing else.
+  - **Why not bud_010:** the reader's note matches what we say about our walnut by the Franciscan ruins. But OpenStreetMap puts those ruins exactly on bud_010's pin, about 400 m south-east of this fix. The island has other walnuts from the same planting, the Grand Hotel group included. So this is a tree of its own.
+- **Margaret Island park page** now counts six trees in its title, meta and intro. Seven app titles were added.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits or feedback. `--unjudged` read 0 at the start and the end.
+
 ## 2026-12-19 reader judge: the Old Kennett tulip tree is live
 
 - **New on the site:** The Tulip Tree of Old Kennett Meetinghouse (chadds-ford/cdf_003). It is a big tulip tree on the edge of the burial ground above Baltimore Pike, about 60 m east of the hemlock that went live earlier today. The same reader sent it through the app.

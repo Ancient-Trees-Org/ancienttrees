@@ -130,6 +130,34 @@
    "agreed": null
   },
   {
+   "id": "lead:a7aa2bb4-abc7-4650-814f-e8fb25c080ef",
+   "seen": "2026-12-19",
+   "kind": "a tree we do not map",
+   "tree": "Black Walnut a Budapest",
+   "city": null,
+   "species": "Black Walnut",
+   "photo": "p_261537fda0b99ed6309d3bb1/A7AA2BB4-ABC7-4650-814F-E8FB25C080EF.jpg",
+   "reader_note": "Two centuries old Eastern black walnut, one of the first planted tree on the Margaret Island",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Black Walnut"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a big old black walnut, its furrowed trunk dividing into many long limbs over open parkland on Margaret Island, winter daylight, with a GPS fix from the phone. Somewhat special. Not our bud_010, which stands 400 m away by the Franciscan ruins. Live as budapest/bud_014.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:a037b3e9-0095-40b2-a911-f5bb95983577",
    "seen": "2026-12-18",
    "kind": "a tree we do not map",
