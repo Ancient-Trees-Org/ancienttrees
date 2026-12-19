@@ -18,6 +18,34 @@
    "agreed": null
   },
   {
+   "id": "lead:5d7c084e-0d59-4c25-9e03-3ea433d1eb3d",
+   "seen": "2026-12-19",
+   "kind": "a tree we do not map",
+   "tree": "Pedunculate Oak",
+   "city": null,
+   "species": "Pedunculate Oak",
+   "photo": "p_dd1630019339dc52782ff641/5D7C084E-0D59-4C25-9E03-3EA433D1EB3D.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak"
+   },
+   "verdict": "publish",
+   "reason": "Two photographs viewed: an open-grown oak alone in a sloping horse pasture, broad round crown, short trunk splitting into two stems, in leaf and bare in winter, daylight, colour. Somewhat special in its setting; hand-placed pin, so approximate. Pasture fenced and whether a path passes is unknown, so live with an honest access line. Live as muhltal/mhl_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:a037b3e9-0095-40b2-a911-f5bb95983577",
    "seen": "2026-12-18",
    "kind": "a tree we do not map",

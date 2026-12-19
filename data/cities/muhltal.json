@@ -1,0 +1,88 @@
+{
+  "city": "Mühltal",
+  "country": "Germany",
+  "status": "needs_curation",
+  "intro": "Mühltal is a municipality of villages in the Modau valley just south-east of Darmstadt, in southern Hesse, where the city gives way to fields, pasture and the wooded hills of the Odenwald. On the edge of its village of Trautheim an oak stands alone in a horse pasture, with a broad round crown and a trunk that splits in two just above the ground. A visitor sent us its photographs, in full leaf and bare in winter.",
+  "meta_description": "A lone oak in a horse pasture at Trautheim in Mühltal, south-east of Darmstadt: where it stands and what we know about it.",
+  "hero_tree_id": "mhl_001",
+  "oldest_tree_id": "mhl_001",
+  "trees": [
+    {
+      "id": "mhl_001",
+      "name": "The Pasture Oak of Trautheim",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 100 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Horse pasture on the edge of Trautheim, Mühltal, Hesse",
+        "latitude": 49.8322512858744,
+        "longitude": 8.70678725428895,
+        "neighbourhood": "Trautheim"
+      },
+      "story": "This oak stands alone in a horse pasture on the edge of Trautheim, a village of Mühltal south-east of Darmstadt, and has had the field to itself long enough to grow a broad, rounded crown. Its short trunk divides into two stems just above the ground.",
+      "how_to_recognise": "Alone in a sloping horse pasture behind a wire fence: a broad, round-crowned oak whose short trunk splits into two stems just above the ground.",
+      "access": "In a fenced horse pasture on the edge of Trautheim; we do not know whether a path passes it, so look at it from outside the fence.",
+      "verified_sources": [],
+      "found_by_reader": {
+        "sighting_id": "5d7c084e-0d59-4c25-9e03-3ea433d1eb3d",
+        "date": "2026-12-19"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "5d7c084e-0d59-4c25-9e03-3ea433d1eb3d",
+        "date": "2026-12-19",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-19 reader judge: sent by a reader through the app (sighting 5d7c084e-0d59-4c25-9e03-3ea433d1eb3d), named 'Pedunculate Oak', species 'Pedunculate Oak', age '100', no girth, no note; pin placed by hand. Photographs viewed: the whole oak alone in a sloping meadow under a full green crown, its short trunk splitting into two stems near the ground, a wire fence on wooden posts in front, daylight, colour. A second photograph shows the same twin-stemmed oak bare in winter with horses in the pasture. No register entry within 100 m and no encyclopaedia article within 300 m (corroborate.py). Place from OpenStreetMap at the pin: Trautheim, Mühltal, Landkreis Darmstadt-Dieburg. Published under the closed list for a reader's tree (Hidde, 2026-11-17); whether a path passes the pasture is unknown, so it went live with an honest access line (Hidde, 2026-12-07). Age and species are the reader's.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/mhl_001-pasture-oak-of-trautheim.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1139,
+        "height": 1600,
+        "season_seen": "green",
+        "source": "contributor",
+        "contributor_user_id": "p_dd1630019339dc52782ff641",
+        "sighting_id": "5d7c084e-0d59-4c25-9e03-3ea433d1eb3d",
+        "note": "Photographed by a reader and sent through the app (2026-12-19); viewed and approved on 2026-12-19: the whole oak alone in a sloping meadow under a full green crown, its short trunk splitting into two stems near the ground, a wire fence on wooden posts in front, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/mhl_001-the-pasture-oak-of-trautheim-5d7c084e-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1046,
+          "source": "contributor",
+          "contributor_user_id": "p_dd1630019339dc52782ff641",
+          "sighting_id": "5d7c084e-0d59-4c25-9e03-3ea433d1eb3d-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-19 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
+        }
+      ]
+    }
+  ],
+  "question_meta": "The oak in a horse pasture at Trautheim in Mühltal, near Darmstadt: where it stands, how to see it and what we know about it.",
+  "question_answer": "The Pasture Oak of Trautheim stands alone in a horse pasture on the edge of Trautheim in Mühltal, south-east of Darmstadt. The pasture is fenced, so look at it from outside the fence.",
+  "question_context": "Mühltal lies in the valley of the Modau, a small river that runs down from the Odenwald towards the Rhine plain, and its villages sit just beyond the south-eastern edge of Darmstadt. Trautheim is one of them, and on its edge, in a sloping pasture where horses graze, stands a single oak. It has grown up with nothing around it to compete for light, so instead of the tall, narrow shape of a forest oak it has the shape oaks take in open country: a short trunk and a crown almost as wide as it is tall. That trunk divides into two stems just above the ground, which is the easiest way to tell it from the smaller trees along the field edges. In summer the crown is a dense green dome; in winter its bare branches fan out against the sky.The visitor who sent it to us names it a pedunculate oak and puts it at about a hundred years old. We have no measurement of its girth yet. The pasture is fenced for the horses, and we do not know whether a path passes close by, so the tree is best seen from outside the fence.",
+  "faq": [
+    {
+      "q": "Can I visit The Pasture Oak of Trautheim?",
+      "a": "It stands in a fenced horse pasture on the edge of Trautheim. Look at it from outside the fence; we do not know whether a path passes it."
+    },
+    {
+      "q": "How old is the oak at Trautheim?",
+      "a": "About 100 years, by the estimate of the visitor who sent it to us. No measurement has been published."
+    },
+    {
+      "q": "How do I recognise it?",
+      "a": "It stands alone in a sloping pasture behind a wire fence, a broad round-crowned oak whose short trunk splits into two stems just above the ground."
+    }
+  ]
+}

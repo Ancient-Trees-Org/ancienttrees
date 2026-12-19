@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 reader judge: a reader's oak near Darmstadt is live
+
+- New tree: The Pasture Oak of Trautheim (muhltal/mhl_001). It is an open-grown oak standing alone in a horse pasture at Trautheim, in Mühltal, Hesse. The reader sent it through the app with two photographs, one in leaf (the lead) and one bare in winter (in the gallery, recorded as the same tree by its twin stems). The pin was placed by hand, so it is approximate. The pasture is fenced and we could not tell whether a path passes it, so it went live with an honest access line (rule of 2026-12-07). The age is the reader's estimate. Mühltal is a new one-tree place, so it has no place page. Titles are in all seven languages, and the place names were looked up.
+- Nothing else was waiting: no copyright notices, queued photos, reports, note checks, own-tree edits or feedback. `reader_backlog.py --unjudged` was empty at the start and at the end.
+
 ## 2026-12-19 night run (third attempt): same finding, nothing shipped
 
 - No claims stood. READY is still only the Horn-Lehe camellia (photograph never arrived; `reader_backlog.py --unjudged` clean). The write shelf is stale or duplicate research files. Health red is the two open APP bug rows (Perth count awaits the reader, zoom discoverability is a UX row for Hidde). Research is paused, so no verify pass was dispatched.

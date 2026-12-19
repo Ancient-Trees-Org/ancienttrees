@@ -1671,6 +1671,23 @@
    },
    "tree": "viroflay/vir_001"
   },
+  "5d7c084e-0d59-4c25-9e03-3ea433d1eb3d": {
+   "extras": {
+    "1": {
+     "date": "2026-12-19",
+     "file": "mhl_001-the-pasture-oak-of-trautheim-5d7c084e-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "trunk splitting into two stems just above the ground",
+     "in_new": "centre, the twin stems under the bare crown",
+     "in_old": "centre, the twin reddish stems below the green crown"
+    }
+   },
+   "tree": "muhltal/mhl_001"
+  },
   "5da21af1-dfe4-4f26-87e7-9a2c12c56cf4": {
    "extras": {
     "1": {

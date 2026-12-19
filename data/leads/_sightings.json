@@ -21588,9 +21588,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-19"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-19: the whole oak alone in a sloping meadow under a full green crown, its short trunk splitting into two stems near the ground, a wire fence on wooden posts in front, daylight, colour. Somewhat special: an open-grown oak with a wide crown alone in its pasture. Live as muhltal/mhl_001 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-19",
+   "judged": "2026-12-19",
+   "published_as": "muhltal/mhl_001"
   }
  ]
 }
