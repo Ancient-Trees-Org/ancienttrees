@@ -1,0 +1,75 @@
+{
+  "city": "Darmstadt",
+  "country": "Germany",
+  "status": "needs_curation",
+  "intro": "Darmstadt is a city in southern Hesse, between the Rhine plain and the Odenwald, and its eastern side runs out into a broad belt of forest with clearings and meadows. Near Einsiedel, out in those woods, a horse chestnut stands alone on a meadow beside a path. A visitor sent us its photograph in autumn, with the crown turning yellow and orange.",
+  "meta_description": "A lone horse chestnut on a meadow near Einsiedel, east of Darmstadt: where it stands and what we know about it.",
+  "hero_tree_id": "dst_001",
+  "oldest_tree_id": "dst_001",
+  "trees": [
+    {
+      "id": "dst_001",
+      "name": "The Lone Horse Chestnut near Einsiedel",
+      "species": "Horse Chestnut (Aesculus hippocastanum)",
+      "age_estimate": "about 80 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Meadow by the Bornschneise near Einsiedel, Darmstadt-Ost, Hesse",
+        "latitude": 49.8999937504615,
+        "longitude": 8.73506975680962,
+        "neighbourhood": "Einsiedel"
+      },
+      "story": "This horse chestnut has a meadow to itself near Einsiedel, on the wooded eastern edge of Darmstadt, and with nothing crowding it has grown a wide, even crown on a short, straight trunk. A path runs past its foot.",
+      "how_to_recognise": "Alone on an open meadow beside a path: a single horse chestnut with a short, straight trunk and a broad, rounded crown, young woodland behind it.",
+      "access": "On a meadow beside a path near Einsiedel, east of Darmstadt; free to walk to. The pin marks the area, so look for the lone tree on the meadow.",
+      "verified_sources": [],
+      "found_by_reader": {
+        "sighting_id": "a286badd-3444-473a-bdf8-4f2353cd0d51",
+        "date": "2026-12-19"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "a286badd-3444-473a-bdf8-4f2353cd0d51",
+        "date": "2026-12-19",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-19 reader judge: sent by a reader through the app (sighting a286badd-3444-473a-bdf8-4f2353cd0d51), named 'Horse Chestnut', species 'Horse Chestnut', age '80', no girth, no note; pin placed by hand. Photograph viewed: the whole horse chestnut alone on a mown meadow, a short straight trunk under a wide, even crown turning yellow and orange, a leaf-strewn path passing just in front of it, young woodland behind, daylight, colour. Same phone processing as this reader's oak at Trautheim (muhltal/mhl_001), so plainly theirs. No register entry within 100 m and no encyclopaedia article within 300 m (corroborate.py). Place from OpenStreetMap at the pin: Bornschneise, near Einsiedel, Darmstadt-Ost. Published under the closed list for a reader's tree (Hidde, 2026-11-17). Age and species are the reader's; the palmate leaves in the photograph fit horse chestnut.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/dst_001-lone-horse-chestnut-near-einsiedel.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1392,
+        "height": 1600,
+        "taken_month": 11,
+        "taken_month_basis": "no date in the file; the crown is in autumn colour",
+        "season_seen": "turning",
+        "source": "contributor",
+        "contributor_user_id": "p_dd1630019339dc52782ff641",
+        "sighting_id": "a286badd-3444-473a-bdf8-4f2353cd0d51",
+        "note": "Photographed by a reader and sent through the app (2026-12-19); viewed and approved on 2026-12-19: the whole horse chestnut alone on a mown meadow, a short straight trunk under a wide, even crown turning yellow and orange, a leaf-strewn path passing just in front of it, young woodland behind, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      }
+    }
+  ],
+  "question_meta": "The lone horse chestnut near Einsiedel, east of Darmstadt: where it stands, how to see it and what we know about it.",
+  "question_answer": "The Lone Horse Chestnut near Einsiedel stands by itself on a meadow beside a path in the woods on the eastern edge of Darmstadt. It is free to walk to.",
+  "question_context": "East of Darmstadt's city centre the houses give way to a wide stretch of forest, crossed by straight rides and dotted with clearings, and Einsiedel is one of the old settlements out among the trees. Near it, on an open meadow with a path running along its edge, stands a single horse chestnut. It has grown up with no neighbours to compete with for light, so instead of reaching up thin and tall it has made the shape chestnuts take in open ground: a short, straight trunk and a broad, rounded crown that spreads almost as wide as it is high. Behind it the meadow is edged by young woodland. In spring the crown carries the white flower candles horse chestnuts are known for, and in autumn it turns yellow and orange and drops its leaves across the path. The visitor who sent it to us puts it at about eighty years old. We have no measurement of its girth yet. The pin marks the area rather than the exact spot, so look for the lone tree standing out on the meadow.",
+  "faq": [
+    {
+      "q": "Can I visit The Lone Horse Chestnut near Einsiedel?",
+      "a": "Yes. It stands on a meadow beside a path near Einsiedel, east of Darmstadt, and is free to walk to."
+    },
+    {
+      "q": "How old is the horse chestnut near Einsiedel?",
+      "a": "About 80 years, by the estimate of the visitor who sent it to us. No measurement has been published."
+    },
+    {
+      "q": "How do I recognise it?",
+      "a": "It stands alone on an open meadow beside a path, a horse chestnut with a short, straight trunk and a broad, rounded crown."
+    }
+  ]
+}

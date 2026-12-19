@@ -21621,9 +21621,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-19"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-19: the whole horse chestnut alone on a mown meadow, a short straight trunk under a wide, even crown turning yellow and orange, a leaf-strewn path passing just in front of it, young woodland behind, daylight, colour. Somewhat special: an open-grown horse chestnut with a wide crown alone on its meadow. Live as darmstadt/dst_001 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-19",
+   "judged": "2026-12-19",
+   "published_as": "darmstadt/dst_001"
   }
  ]
 }

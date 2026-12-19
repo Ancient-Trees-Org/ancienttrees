@@ -46,6 +46,34 @@
    "agreed": null
   },
   {
+   "id": "lead:a286badd-3444-473a-bdf8-4f2353cd0d51",
+   "seen": "2026-12-19",
+   "kind": "a tree we do not map",
+   "tree": "Horse Chestnut",
+   "city": null,
+   "species": "Horse Chestnut",
+   "photo": "p_dd1630019339dc52782ff641/A286BADD-3444-473A-BDF8-4F2353CD0D51.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Horse Chestnut"
+   },
+   "verdict": "publish",
+   "reason": "A horse chestnut alone on a meadow beside a path near Einsiedel, east of Darmstadt, wide even crown in autumn colour; open-grown and somewhat special. Live as darmstadt/dst_001 under the closed list, pin hand-placed so approximate.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:a037b3e9-0095-40b2-a911-f5bb95983577",
    "seen": "2026-12-18",
    "kind": "a tree we do not map",

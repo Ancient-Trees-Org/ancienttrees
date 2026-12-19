@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 reader judge: a reader's horse chestnut near Darmstadt is live
+
+- New tree: The Lone Horse Chestnut near Einsiedel (darmstadt/dst_001). It is an open-grown horse chestnut alone on a meadow beside a path in the woods east of Darmstadt. The reader who sent the Trautheim oak this morning sent it through the app, and the photograph is in autumn colour. The pin was placed by hand, so it is approximate, and the access line says the pin marks the area. The age is the reader's estimate. The photo is filed in autumn by what it shows. Darmstadt is a new one-tree place, so it has no place page. Titles are in all seven languages.
+- Nothing else was waiting: no copyright notices, queued photos, reports, note checks, own-tree edits or feedback. `reader_backlog.py --unjudged` was empty at the start and at the end. Preflight, i18ncheck and qa --source-only are clean.
+
 ## 2026-12-19 reader judge: a reader's oak near Darmstadt is live
 
 - New tree: The Pasture Oak of Trautheim (muhltal/mhl_001). It is an open-grown oak standing alone in a horse pasture at Trautheim, in Mühltal, Hesse. The reader sent it through the app with two photographs, one in leaf (the lead) and one bare in winter (in the gallery, recorded as the same tree by its twin stems). The pin was placed by hand, so it is approximate. The pasture is fenced and we could not tell whether a path passes it, so it went live with an honest access line (rule of 2026-12-07). The age is the reader's estimate. Mühltal is a new one-tree place, so it has no place page. Titles are in all seven languages, and the place names were looked up.
