@@ -21558,6 +21558,39 @@
    "seen": "2026-12-18",
    "hold": "no_location",
    "judged": "2026-12-18"
+  },
+  {
+   "sighting_id": "5d7c084e-0d59-4c25-9e03-3ea433d1eb3d",
+   "user_id": "p_dd1630019339dc52782ff641",
+   "mine": false,
+   "name": "Pedunculate Oak",
+   "unsure_among": null,
+   "species": "Pedunculate Oak",
+   "age": "100",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 49.8322512858744,
+   "longitude": 8.70678725428895,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": null,
+   "photo": "p_dd1630019339dc52782ff641/5D7C084E-0D59-4C25-9E03-3EA433D1EB3D.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/5d7c084e-0d59-4c25-9e03-3ea433d1eb3d-extra-1.jpg"
+   ],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-19"
   }
  ]
 }
