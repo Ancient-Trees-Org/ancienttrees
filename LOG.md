@@ -12,6 +12,15 @@
 - **Held**: a second "Demo" photo from one of our own test accounts (sighting 1cdf1a66), sent from Amsterdam for the Totteridge Yew (lon_001). Like yesterday's, it shows a camphor at a Japanese shrine, not a yew, so it is held as `wrong_tree`. Nothing went up and no mail was sent.
 - Nothing else was waiting: no copyright notices, reports, note checks, reader edits, tips or feedback. The 12 open leads in _sightings.json are our own account's old photographs, left alone as before. `reader_backlog.py --unjudged` read 0 at the start and the end. qa `--source-only`, preflight (0 problems) and i18ncheck are clean.
 
+## 2026-12-19 night shift (Mac): the app's nightly tests give a verdict again
+
+- **No product change.** The evening list was empty. Three nightly tests were red, and in all three the test was at fault, not the app.
+- **iPhone, every button**: red or cancelled on every run back to at least 29 November. Four buttons were called dead while the test's own pictures showed them working: the map arrow (iOS's location question was up), Terms and Rate the app (Safari was open), and "more" under a story (the page still glided after the swipe, so the tap met the top bar). ButtonWalk.swift now sees an answer outside the app and looks again once the page stands still.
+- **Android, every button**: red on 12-18. The test's clock drew a frame on a background thread while the app was drawing one, and all eleven screens after it failed. ButtonWalk.kt keeps that clock on the main thread.
+- **iOS 18**: cut off at two and a half hours with every test green and only screenshots left. The job is two jobs side by side now (ios.yml `floor` and `floor-look`); the whole run took 1 h 17.
+- Checked on the Mac for the screens concerned and on GitHub in full: runs 50429767964 (iOS), 50429771001 (Android), 50429785737 (iPhone buttons).
+- **Open**: green means every button it tapped answered, not that it tapped them all. On nine of the sixteen screens the iPhone test finds buttons it cannot reach a second time (tree cards, save marks, and the share, menu and back buttons of a tree opened on the map). It names them and does not fail. Already so before tonight.
+
 ## 2026-12-19 Mac morning package: the daily digest saves itself again
 
 - **Broken and fixed**: the digest of 18 December was built twice in the night and thrown away twice. The checks before a push run three photo tests that need Pillow, and the digest workflow did not install it. It does now (data-digest.yml), and the third run landed.
