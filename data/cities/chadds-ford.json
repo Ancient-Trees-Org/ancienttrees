@@ -123,8 +123,8 @@
       "species": "Eastern Hemlock (Tsuga canadensis)",
       "location": {
         "address": "Old Kennett Meetinghouse burial ground, Baltimore Pike (US Route 1), Kennett Township near Chadds Ford, PA",
-        "latitude": 39.8716879829231,
-        "longitude": -75.6472650000015,
+        "latitude": 39.871532,
+        "longitude": -75.647446,
         "neighbourhood": "Old Kennett Meetinghouse"
       },
       "story": "The first shots of the Battle of Brandywine were fired in the burial ground of Old Kennett Meetinghouse on 11 September 1777, and this big eastern hemlock stands at its northeastern edge. The tag on its trunk names the hemlock woolly adelgid, the insect that is killing eastern hemlocks across eastern North America, as the threat to its kind. This one is about 3.6 metres round, as a visitor measured it. The Quaker meetinghouse beside it was first built in 1710.",
@@ -138,12 +138,13 @@
         "sighting_id": "0c0bcd97-24e6-4985-91ef-54cfa84ff2c0",
         "date": "2026-12-19"
       },
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "pin_source": {
-        "kind": "reader's hand-placed pin",
-        "sighting_id": "0c0bcd97-24e6-4985-91ef-54cfa84ff2c0",
+        "kind": "reader GPS fix",
+        "sighting_id": "b572d473-0757-4aa2-b0bf-1a25c90453de",
+        "moved_m": 23,
         "date": "2026-12-19",
-        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
       },
       "curation_status": "flagged",
       "verify_notes": "2026-12-19 reader judge: sent by a reader through the app (sighting 0c0bcd97-24e6-4985-91ef-54cfa84ff2c0), named 'Eastern Hemlock at Old Kennett Meetinghouse Cemetery and Arboretum', species 'Eastern Hemlock', girth 360 cm, a note about the woolly adelgid and where it stands; pin placed by hand, about 110 m northeast of the meetinghouse's Wikipedia coordinate, which fits the note's 'northeastern edge'. Same account as the Brandywine Sycamore's photographs (cdf_001), so plainly theirs. Photograph viewed: the whole hemlock from a paved path across the burial-ground lawn, a thick straight trunk under a tall, dense evergreen crown, a Norway spruce beside it on the right, bare woodland behind, bright winter daylight, colour. Further photographs: the trunk from the path with a person standing beside it for scale, a view up the trunk into its long curving limbs, and the tag. Tree tag on the trunk, photographed by a reader on 2026-12-19: 'EASTERN HEMLOCK / Tsuga canadensis - Nova Scotia W to WI, S to GA / Pine Family - Pinaceae / Threatened by the wooly adelgid insect'. No register entry within 100 m and no encyclopaedia article about a tree within 300 m (corroborate.py). Published under the closed list for a reader's tree (Hidde, 2026-11-17). Girth is the reader's and stays in the story.",

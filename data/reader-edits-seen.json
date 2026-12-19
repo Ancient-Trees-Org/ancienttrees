@@ -5313,6 +5313,25 @@
     "species": "Pedunculate Oak"
    }
   },
+  "b572d473-0757-4aa2-b0bf-1a25c90453de": {
+   "seen_at": "2026-12-19T17:48:54",
+   "tree": "chadds-ford/cdf_004",
+   "values": {
+    "age": null,
+    "girth_cm": 180,
+    "lat": 39.871532,
+    "lng": -75.647446,
+    "months": [
+     12,
+     12,
+     12,
+     12
+    ],
+    "name": "American Arborvitae at Old Kennett Cemetery",
+    "note": "745cac998a2151eb",
+    "species": "Northern White Cedar (Thuja occidentalis)"
+   }
+  },
   "b57c3977-d5d3-4a97-a199-76433a04d573": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "peterborough/pbo_001",
