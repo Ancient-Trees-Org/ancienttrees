@@ -1582,6 +1582,23 @@
    },
    "tree": "palma-de-mallorca/plm_001"
   },
+  "5165818a-99c9-43d2-b0d8-b16d139bba71": {
+   "extras": {
+    "1": {
+     "date": "2026-12-19",
+     "file": "pfu_001-the-twisted-beech-of-pfungstadt-5165818a-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the short trunk forking into two leaning main stems, a long low limb reaching out to the right",
+     "in_new": "trunk centre, long limb running out to the right above the lane",
+     "in_old": "trunk centre-left, long low limb running right towards the sign"
+    }
+   },
+   "tree": "pfungstadt/pfu_001"
+  },
   "51bc0fb6-9a1c-47af-97d9-69e434ac1229": {
    "extras": {
     "1": {

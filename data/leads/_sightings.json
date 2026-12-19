@@ -21940,9 +21940,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-19"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-19: the whole beech from the lane, a short moss-green trunk on spreading roots and a bare crown of limbs that twist and coil in every direction, beech leaves on the bank, the woods behind, overcast winter daylight, colour. Live as pfungstadt/pfu_001 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-19",
+   "judged": "2026-12-19",
+   "published_as": "pfungstadt/pfu_001"
   }
  ]
 }

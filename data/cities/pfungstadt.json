@@ -1,0 +1,93 @@
+{
+  "city": "Pfungstadt",
+  "country": "Germany",
+  "status": "needs_curation",
+  "intro": "Pfungstadt is a town on the edge of the Hessian Ried, a short way south of Darmstadt, with the wooded slopes of the Bergstrasse rising to the east. In the woods south of the town, beside a quiet lane, stands a twisted beech, a rare form of the common beech whose limbs grow in corkscrews and zigzags instead of straight up. A visitor sent us its photograph and puts it at about 200 years old.",
+  "meta_description": "The twisted beech beside a lane in the woods south of Pfungstadt, near Darmstadt: a rare corkscrew-limbed beech, where it stands and what we know.",
+  "hero_tree_id": "pfu_001",
+  "oldest_tree_id": "pfu_001",
+  "trees": [
+    {
+      "id": "pfu_001",
+      "name": "The Twisted Beech of Pfungstadt",
+      "species": "Twisted Beech (Fagus sylvatica var. tortuosa)",
+      "age_estimate": "about 200 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Beside a lane at the edge of the woods, south of Pfungstadt, Landkreis Darmstadt-Dieburg, Hesse",
+        "latitude": 49.7796955,
+        "longitude": 8.62320399972222,
+        "neighbourhood": "Pfungstadt"
+      },
+      "story": "Twisted beeches grow their branches in corkscrews and zigzags instead of reaching straight for the light, a rare form of the common beech. This one stands at the edge of the woods south of Pfungstadt, beside a quiet lane, its trunk about 3.65 metres round and about 200 years old, as a visitor measured and judged it.",
+      "how_to_recognise": "On a bank of fallen leaves beside the lane: a lone beech whose short, moss-green trunk stands on spreading roots and breaks into limbs that twist and coil in every direction.",
+      "verified_sources": [],
+      "access": "Free. Beside a public lane at the edge of the woods, seen and reached from the road.",
+      "found_by_reader": {
+        "sighting_id": "5165818a-99c9-43d2-b0d8-b16d139bba71",
+        "date": "2026-12-19"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "5165818a-99c9-43d2-b0d8-b16d139bba71",
+        "moved_m": 0,
+        "date": "2026-12-19",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-19 reader judge: sent through the app (sighting 5165818a-99c9-43d2-b0d8-b16d139bba71) with the photograph's own GPS. Photograph viewed: the whole beech from the lane, a short moss-green trunk on spreading roots and a bare crown of limbs that twist and coil in every direction, beech leaves on the bank, the woods behind, overcast winter daylight, colour. A second photograph from its foot shows the same trunk and coiled limbs with the lane and a parked car behind. No register entry within 100 m and no article found; published under the closed list for a reader's tree. The reader's own figures: name 'Twisted Beech', species 'Twisted Beech', age '200', girth 365 cm; all stated on the page as theirs. A small triangular sign stands at the right of the first photograph, too small to read.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/pfu_001-the-twisted-beech-of-pfungstadt.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_dd1630019339dc52782ff641",
+        "sighting_id": "5165818a-99c9-43d2-b0d8-b16d139bba71",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "note": "Photographed by a reader and sent through the app (2026-12-19); viewed and approved on 2026-12-19: the whole beech from the lane, a short moss-green trunk on spreading roots and a bare crown of limbs that twist and coil in every direction, beech leaves on the bank, the woods behind, overcast winter daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/pfu_001-the-twisted-beech-of-pfungstadt-5165818a-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_dd1630019339dc52782ff641",
+          "sighting_id": "5165818a-99c9-43d2-b0d8-b16d139bba71-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-19 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
+        }
+      ]
+    }
+  ],
+  "question_meta": "The oldest tree we know in Pfungstadt: a twisted beech of about 200 years beside a lane in the woods south of the town.",
+  "question_answer": "The oldest tree we know in Pfungstadt is a twisted beech beside a lane at the edge of the woods south of the town, about 200 years old by a visitor's estimate. It is free to see from the road.",
+  "question_context": "Pfungstadt lies on the flat Hessian Ried south of Darmstadt, between the Rhine plain and the wooded hills of the Bergstrasse. South of the town the fields give way to pine and beech woods, crossed by small lanes, and beside one of them, on a bank of fallen leaves at the forest edge, stands a twisted beech. Twisted beeches are a rare form of the common beech, Fagus sylvatica: instead of growing straight towards the light, their branches turn in corkscrews, zigzags and loops, so that an old tree looks less like a beech than like a tangle of coiled rope. The best known stands of them are in the Süntel hills of Lower Saxony and at Verzy in Champagne, and single trees elsewhere are prized wherever they turn up. This one has a short, thick trunk, green with moss and standing on spreading roots, about 3.65 metres round as a visitor measured it, and the same visitor puts it at about 200 years old. It stands right beside the lane, so it can be seen from the road at any time of day. In winter the bare crown shows every twist best.",
+  "faq": [
+    {
+      "q": "Can I visit The Twisted Beech of Pfungstadt?",
+      "a": "Yes. It stands beside a public lane at the edge of the woods south of Pfungstadt and is free to see from the road."
+    },
+    {
+      "q": "What is a twisted beech?",
+      "a": "A rare form of the common beech, Fagus sylvatica, whose branches grow in corkscrews and zigzags instead of straight up."
+    },
+    {
+      "q": "How old is the Twisted Beech of Pfungstadt?",
+      "a": "About 200 years, by the estimate of the visitor who sent it to us. We have no recorded planting date."
+    }
+  ]
+}

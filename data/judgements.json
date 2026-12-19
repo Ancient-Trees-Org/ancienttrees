@@ -376,6 +376,34 @@
    "agreed": null
   },
   {
+   "id": "lead:5165818a-99c9-43d2-b0d8-b16d139bba71",
+   "seen": "2026-12-19",
+   "kind": "a tree we do not map",
+   "tree": "Twisted Beech",
+   "city": null,
+   "species": "Twisted Beech",
+   "photo": "p_dd1630019339dc52782ff641/5165818A-99C9-43D2-B0D8-B16D139BBA71.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 365,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Twisted Beech"
+   },
+   "verdict": "publish",
+   "reason": "Photographs viewed: a twisted beech at the forest edge beside a lane south of Pfungstadt, its short mossy trunk under limbs that coil in every direction; plainly special, GPS from the photo. Live as pfungstadt/pfu_001, both photographs on the page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:a037b3e9-0095-40b2-a911-f5bb95983577",
    "seen": "2026-12-18",
    "kind": "a tree we do not map",

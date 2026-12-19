@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 reader judge: a twisted beech near Pfungstadt goes live
+
+- **New on the site:** The Twisted Beech of Pfungstadt (pfungstadt/pfu_001), a new one-tree place in Hesse, south of Darmstadt. A reader sent it through the app with the photograph's own GPS. It is a beech with a short mossy trunk, standing on a bank of leaves beside a lane at the edge of the woods, with bare limbs that coil in every direction. It is plainly worth the walk. The pin is confirmed on the fix. The 365 cm girth and the age of about 200 years are on the page as the visitor's. No register entry or article was found. Their second photograph, from the foot of the tree, is the same trunk and is in the gallery. The titles are in all seven languages, and the place name was looked up (city-aliases).
+- No copyright notices, reports, note checks, reader edits or feedback were waiting. `--unjudged` read 0 at the start and at the end.
+
 ## 2026-12-19 reader judge: the Copenhagen pair by the wood are named Saw-leaf Zelkovas
 
 - **Changed on the site:** The Pair at the Edge of the Wood (copenhagen/cop_064) is now Saw-leaf Zelkova (Zelkova serrata). The reader who added it suggested the name (report 1000221). Their winter photograph backs it: the bare crowns are broom-shaped, with fine upright limbs fanning out from trunks that divide low. Our entry only said "unknown broadleaf" before. The story names no species, so no text needed changing, and no overlay carries this tree. The report is closed `changed`.
