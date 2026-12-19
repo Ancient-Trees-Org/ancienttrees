@@ -11,6 +11,8 @@
       },
       "reason": "Reader tree sent from the app 2026-12-17 10:58 UTC (submissions row 2670, sighting E3CBACB7), location from the photograph's own GPS; the reader calls it the oldest common camellia in the Botanika. The sighting and its photograph never reached the database (still missing after five hours), so it was not judged blind. Waiting for the photograph or a source on the Botanika's camellia; when the sighting arrives the intake files it again and it is judged under the closed list.",
       "status": "lead",
+      "needs_verification": true,
+      "write_pass": "2026-12-19: not written. The photograph has still not reached the database or out/sightings (sightings_inbox.py --status: 0 waiting), so the tree cannot be looked at, and a stranger's tree is never judged blind. No written source found either: a search for the Botanika's or the Rhododendron-Park's oldest camellia turned up nothing (the park's own oldest plant on record is a Rhododendron calophytum from the 1930s). With no photo, no source and an unchecked 'oldest' claim there is nothing to write. When the sighting arrives the intake files it again and the reader judge decides it under the closed list.",
       "sighting_id": "e3cbacb7-0754-4b25-bae3-9dd6198c4ac5"
     }
   ],

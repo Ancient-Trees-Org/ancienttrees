@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 write pass: Horn-Lehe camellia not written, taken off the READY shelf
+
+- **Nothing shipped.** The one READY lead, the Common Camellia at the Botanika in Horn-Lehe (reader tip #2670), cannot ship honestly yet. Its photograph has still not reached the database (`sightings_inbox.py --status`: 0 waiting), and a stranger's tree is never judged blind. A search for a written source on the Botanika's oldest camellia found nothing. The park's oldest plant on record is a Rhododendron calophytum from the 1930s.
+- **Changed:** the lead in data/leads/horn-lehe.json now carries `needs_verification` and a `write_pass` note saying why, so `leads.py --ready` reads 0 and no further pass spends tokens on it. Its status stays `lead`, so the reader judge takes it up when the sighting arrives.
+
 ## 2026-12-19 second attempt: nothing shipped, shelf checked
 
 - **Shelf:** `leads.py --ready` lists one tree, the Horn-Lehe camellia (reader tip #2670). Its photograph never reached the database, so it cannot be judged blind. It stays with the reader judge. The other 470 "awaiting a writer" trees are stale research files whose trees are already live under other ids (about 60 flagged by `passcheck.py --pending`). Own research is paused, so there was nothing to claim or dispatch.
