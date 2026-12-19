@@ -21845,6 +21845,41 @@
    "belongs_to": "bud_001",
    "published_as": "budapest/bud_001",
    "judged": "2026-12-19"
+  },
+  {
+   "sighting_id": "2ff7a641-c054-467c-8c04-7ed68b45aa43",
+   "user_id": "p_2148c0446f3fa2f271c63512",
+   "mine": false,
+   "name": "Sweet Chestnut",
+   "unsure_among": null,
+   "species": "Sweet Chestnut",
+   "age": "500",
+   "girth_cm": 650,
+   "girth_hugs": null,
+   "note": "This tree is called Grandfather, part of a pair (Grandmother is located a few meters away).\nThese two veteran trees are estimated to be between 450 and 600 years old, dating back to the era of Mary, Queen of Scots.",
+   "latitude": 55.8563805555556,
+   "longitude": -3.15508611111111,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_2148c0446f3fa2f271c63512/2FF7A641-C054-467C-8C04-7ED68B45AA43.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/2ff7a641-c054-467c-8c04-7ed68b45aa43-extra-1.jpg"
+   ],
+   "extra_months": [
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-19"
   }
  ]
 }
