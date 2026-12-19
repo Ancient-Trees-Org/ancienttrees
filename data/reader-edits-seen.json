@@ -4383,6 +4383,22 @@
     "species": "Tuart (Eucalyptus gomphocephala)"
    }
   },
+  "a286badd-3444-473a-bdf8-4f2353cd0d51": {
+   "seen_at": "2026-12-19T08:32:53",
+   "tree": "darmstadt/dst_001",
+   "values": {
+    "age": "80",
+    "girth_cm": null,
+    "lat": 49.899994,
+    "lng": 8.73507,
+    "months": [
+     12
+    ],
+    "name": "Horse Chestnut",
+    "note": null,
+    "species": "Horse Chestnut"
+   }
+  },
   "a2901909-5cbc-4a06-92fd-c80e6904d13e": {
    "seen_at": "2026-12-07T07:56:36",
    "tree": "istanbul/ist_025",
