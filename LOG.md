@@ -2,6 +2,12 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 night run: nothing for it to do, said plainly
+
+- Rung 1: no reader photographs waiting, backlog clean, no open note checks. Seven new tree notes read, none on the closed hide list, all marked seen (two carry a given fact, `lon_060` and `rdd_001`, which the scan leaves to the reader judge).
+- Rung 2: health.py's only red is two open APP bug rows. The Perth count row stays open until the reader confirms. The zoom row is a UX row and waits for Hidde. The night shift's red is the usage allowance, not breakage.
+- Own research is paused, enrichment says nothing to do, and the one READY lead (the Bremen camellia, tip 2670) waits for its photograph under the reader judge. Press batches wait on the pause until 2027-01-05. No tree written, no pass dispatched.
+
 ## 2026-12-19 reader judge: the Aston Oak can be seen from the road, now we need its spot
 
 - **Aston Oak, Oswestry** (lead `tip-2731`): the sender wrote back that it can be seen from the public highway, so the `not_public` hold is lifted. The tip still gives no spot: it has no coordinate, and neither a web search nor OpenStreetMap places the farm it names. It is now held as `no_location`, and the standard mail asking where it stands goes at the next knock. When they answer, it goes live with the pin on the roadside viewing spot. The photograph shows an enormous burred oak in snow and is worth leading the page. Their mail reply (feedback 2757) is filed as handled.
