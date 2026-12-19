@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 reader judge: nothing to judge, one report left open
+
+- `reader_backlog.py --unjudged` read 0 at the start and the end of the run. No copyright notices, sightings, leads, note checks, reader edits, feedback or new submissions were waiting.
+- **Left open:** report 1000222 on the Ruth Witness Tree (franklin-tennessee/fwo_005), a "something else" chip sent at 18:29 with no words yet. The written detail usually follows the chip, so there is nothing to act on or thank for. The next run takes it up once the words arrive, or closes it `holds` if none come.
+
 ## 2026-12-19 third attempt: nothing shipped
 
 - READY shelf 0, no claims, own research paused, so nothing to write or dispatch. Deploy: all pushes since the Klippinge fix were skipped and this runner still gets 403 on dispatch, so the fix is not confirmed live; the next scheduled build or knock must carry it. Still open: 2 app BUG rows in data/code-audit.json.
