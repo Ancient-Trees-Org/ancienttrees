@@ -4456,6 +4456,22 @@
     "species": "Tuart (Eucalyptus gomphocephala)"
    }
   },
+  "a26b8b97-6ad4-4b4b-8220-ab430e5461fe": {
+   "seen_at": "2026-12-19T15:34:32",
+   "tree": "roslin/rln_002",
+   "values": {
+    "age": "500",
+    "girth_cm": 650,
+    "lat": 55.856408,
+    "lng": -3.155139,
+    "months": [
+     12
+    ],
+    "name": "Sweet Chestnut",
+    "note": "6b0b1e73c708fea0",
+    "species": "Sweet Chestnut"
+   }
+  },
   "a286badd-3444-473a-bdf8-4f2353cd0d51": {
    "seen_at": "2026-12-19T08:32:53",
    "tree": "darmstadt/dst_001",
