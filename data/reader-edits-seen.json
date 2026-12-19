@@ -4489,6 +4489,23 @@
     "species": "Tuart (Eucalyptus gomphocephala)"
    }
   },
+  "a25305ba-d0cd-4a81-a418-08a4882525b7": {
+   "seen_at": "2026-12-19T16:26:18",
+   "tree": "store-heddinge/shd_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 55.350945,
+    "lng": 12.439533,
+    "months": [
+     9,
+     9
+    ],
+    "name": "European Beech in Store Heddinge",
+    "note": "b254af64b9d9e14c",
+    "species": "European Beech"
+   }
+  },
   "a26b8b97-6ad4-4b4b-8220-ab430e5461fe": {
    "seen_at": "2026-12-19T15:34:32",
    "tree": "roslin/rln_002",
