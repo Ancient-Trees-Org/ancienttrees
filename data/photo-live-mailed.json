@@ -4965,19 +4965,15 @@
    "sent": []
   },
   "p_95eb0fbb26acf61e95cc3afe": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-19",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "945d266f-9aed-42c6-93bf-8f52e3fff53c",
      "tree_id": "rom_025",
-     "tree_name": "The Plane of Viale Jonio",
-     "city": "Rome",
-     "city_slug": "rome",
-     "display_name": null,
-     "live": "2026-12-19"
+     "mailed": "2026-12-19"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
