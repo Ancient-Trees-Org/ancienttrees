@@ -21908,6 +21908,41 @@
    "published_as": "roslin/rln_002",
    "judged": "2026-12-19",
    "location_kind": "photo"
+  },
+  {
+   "sighting_id": "5165818a-99c9-43d2-b0d8-b16d139bba71",
+   "user_id": "p_dd1630019339dc52782ff641",
+   "mine": false,
+   "name": "Twisted Beech",
+   "unsure_among": null,
+   "species": "Twisted Beech",
+   "age": "200",
+   "girth_cm": 365,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 49.7796955,
+   "longitude": 8.62320399972222,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_dd1630019339dc52782ff641/5165818A-99C9-43D2-B0D8-B16D139BBA71.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/5165818a-99c9-43d2-b0d8-b16d139bba71-extra-1.jpg"
+   ],
+   "extra_months": [
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-19"
   }
  ]
 }
