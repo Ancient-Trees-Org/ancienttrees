@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 night run, fourth attempt: nothing new
+
+- Nothing changed on the site. No claims standing. The one READY lead is still the Horn-Lehe camellia tip, with no photograph, so it stays with the reader judge. Both open app rows are unchanged: Perth waits on the reader, and zoomable photographs is a UX question for Hidde. Own research is paused and the shelf holds under six writable trees.
+
 ## 2026-12-19 night run, third attempt: nothing new
 
 - Nothing changed on the site. No claims standing. The one READY lead is still the Horn-Lehe camellia tip with no photograph, the reader judge's. Own research is paused, enrichment of london and budapest is closed as dead ends. Nothing to dispatch.
