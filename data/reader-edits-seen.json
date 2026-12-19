@@ -4858,6 +4858,25 @@
     "species": "European Beech"
    }
   },
+  "ac51b6b1-b959-49fe-a4d7-601af06b6214": {
+   "seen_at": "2026-12-19T21:18:10",
+   "tree": "kennett-square/kns_002",
+   "values": {
+    "age": null,
+    "girth_cm": 480,
+    "lat": 39.86808,
+    "lng": -75.738893,
+    "months": [
+     12,
+     12,
+     12,
+     null
+    ],
+    "name": "Old and Ailing Black Cherry on North Mill Road",
+    "note": "e6573cda889d4b18",
+    "species": "Black Cherry"
+   }
+  },
   "acb5ff2d-7c18-4736-8f6c-ce8e2a91f04b": {
    "seen_at": "2026-12-05T19:42:02",
    "tree": "tauranga/tgr_002",
