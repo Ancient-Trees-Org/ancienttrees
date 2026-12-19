@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 night run, third attempt: shipped nothing, same state as the second
+
+- Re-checked in order: no claims, `leads.py --ready` 0, pending has only taiwan (1) and wexford (1), `recognise.py --stuck` empty, health.py red only on the same two open app bug rows (Perth count awaits the reader; photo zoom is a visible UX change, Hidde's word). Own research paused. Nothing dispatched because nothing met the floor.
+
 ## 2026-12-19 night run, second attempt: shipped nothing, nothing was workable
 
 - No claims standing. `leads.py --ready` is 0. `passcheck.py --pending`: every verified file is either stale (already published) or flagged as a duplicate within 50 m or an id clash with a live tree; the only clean ones are taiwan (1, also flagged) and wexford (1), under the six-candidate floor. Own research is paused, so no verify pass.
