@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 session: Rob McBride is ambassador for Ellesmere
+
+- His Winnie the Pooh Oak (ellesmere/ell_001) is live, and Hidde's mail of 18 December promised him the badge once the first tree was on. Granted without the standard mail; a reply to him is drafted and waits for Hidde's yes. Oswestry follows when the Aston Oak has a spot.
+
 ## 2026-12-19 session: both new builds looked at, and the red Android share test
 
 - **Live, strangers only**: iPhone 1.0.8 (build 52) 49 phones, 0 crashes, 34 of 41 signed in at the wall; Android 16 88 phones, 0 crashes, one 6 s hang that came back, 39 of 43 signed in. Nothing asks for a pause; Apple's phased release is on day 3 of 7.
