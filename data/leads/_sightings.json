@@ -21978,6 +21978,41 @@
    "seen": "2026-12-19",
    "judged": "2026-12-19",
    "published_as": "klippinge/kli_001"
+  },
+  {
+   "sighting_id": "a25305ba-d0cd-4a81-a418-08a4882525b7",
+   "user_id": "p_a08f4af5b4315b49066afc94",
+   "mine": false,
+   "name": "European Beech in Store Heddinge",
+   "unsure_among": null,
+   "species": "European Beech",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "Standing on a slope on the side of a walkway towards to the beach. Most of the roots are on the surface. ",
+   "latitude": 55.350945,
+   "longitude": 12.4395333333333,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 9,
+   "photo": "p_a08f4af5b4315b49066afc94/A25305BA-D0CD-4A81-A418-08A4882525B7.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/a25305ba-d0cd-4a81-a418-08a4882525b7-extra-1.jpg"
+   ],
+   "extra_months": [
+    9
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-19"
   }
  ]
 }
