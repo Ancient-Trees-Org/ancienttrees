@@ -4861,17 +4861,7 @@
   },
   "p_261537fda0b99ed6309d3bb1": {
    "last": null,
-   "pending": [
-    {
-     "sighting_id": "f009e42b-6a8c-4fc1-8a0c-919f565ff73b",
-     "tree_id": "bud_001",
-     "tree_name": "The Tree of Science",
-     "city": "Budapest",
-     "city_slug": "budapest",
-     "display_name": null,
-     "live": "2026-12-19"
-    }
-   ],
+   "pending": [],
    "sent": []
   }
  },
