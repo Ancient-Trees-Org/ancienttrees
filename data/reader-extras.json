@@ -1128,6 +1128,41 @@
    },
    "tree": "la-lande-patry/llp_001"
   },
+  "3ef31b25-455c-4054-a0d1-789d86a42dce": {
+   "extras": {
+    "1": {
+     "date": "2026-12-19",
+     "file": "cdf_003-the-tulip-tree-of-old-kennett-meetinghouse-3ef31b25-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-19",
+     "file": "cdf_003-the-tulip-tree-of-old-kennett-meetinghouse-3ef31b25-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-19",
+     "file": "cdf_003-the-tulip-tree-of-old-kennett-meetinghouse-3ef31b25-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the trunk that forks into two upright stems with one long limb sweeping out to the right just below the fork",
+     "in_new": "the fork at the top of the frame, the long limb running right at upper centre, bench at the foot left",
+     "in_old": "the fork above the bench at mid-height, the long limb running right toward the road sign"
+    },
+    "2": {
+     "feature": "the thick furrowed trunk whose long limb sweeps out to the right just below the fork into two stems",
+     "in_new": "the fork at the top, the limb running right above the standing person, bench at far left",
+     "in_old": "the fork above the bench at mid-height, the long limb running right toward the road sign"
+    },
+    "3": {
+     "cannot_tell_why": "sign"
+    }
+   },
+   "tree": "chadds-ford/cdf_003"
+  },
   "3fb92f89-3fec-4c52-bf64-9d8dfdcc08cf": {
    "extras": {
     "1": {

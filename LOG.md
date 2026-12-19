@@ -2,6 +2,15 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 reader judge: the Old Kennett tulip tree is live
+
+- **New on the site:** The Tulip Tree of Old Kennett Meetinghouse (chadds-ford/cdf_003). It is a big tulip tree on the edge of the burial ground above Baltimore Pike, about 60 m east of the hemlock that went live earlier today. The same reader sent it through the app.
+  - **Photos:** all four of their photographs are on the page. The whole tree leads. The trunk with its bench and the view up the trunk with a person for scale are in the gallery, each matched to the lead by the fork and the long limb to the right. The species tag is marked as a sign.
+  - **What we used:** the tag's text is in verify_notes. Their 540 cm girth is in the story as a visitor's measure.
+  - **Pin:** placed by hand, so it is approximate.
+- **Chadds Ford now has three trees.** The intro names the tulip tree too. Seven app titles were added.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits or feedback. `--unjudged` read 0 at the start and the end.
+
 ## 2026-12-19 reader judge: the Old Kennett hemlock is live
 
 - **New on the site:** The Eastern Hemlock of Old Kennett Meetinghouse (chadds-ford/cdf_002), a big hemlock at the northeastern edge of the Quaker burial ground where the first shots of the Battle of Brandywine were fired. It was sent through the app by the same reader who photographed the Brandywine Sycamore.
