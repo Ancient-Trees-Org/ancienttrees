@@ -2298,6 +2298,23 @@
     "species": "Strangler Fig"
    }
   },
+  "5165818a-99c9-43d2-b0d8-b16d139bba71": {
+   "seen_at": "2026-12-19T15:54:44",
+   "tree": "pfungstadt/pfu_001",
+   "values": {
+    "age": "200",
+    "girth_cm": 365,
+    "lat": 49.779696,
+    "lng": 8.623204,
+    "months": [
+     12,
+     12
+    ],
+    "name": "Twisted Beech",
+    "note": null,
+    "species": "Twisted Beech"
+   }
+  },
   "5198b700-e6b6-4308-b222-68570b95c2ca": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "toronto/tro_009",
