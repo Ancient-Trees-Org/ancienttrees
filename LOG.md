@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 night run, fifth attempt: shipped nothing, same state
+
+- Resolved a rebase conflict (sighting-queue.json took the empty queue, LOG.md kept both entries). No claims standing, 0 READY leads, the 470 "awaiting a writer" are almost all stale research files. Own research is paused; recognise --stuck and reader_words have nothing. health.py's only red is two open app BUG rows: one waits on the Perth reader's confirmation, the other (zoom discoverability) is a visible UX change and waits for Hidde.
+
 ## 2026-12-19 reader judge: the Plane of Viale Jonio in Rome gets its first photographs
 
 - **The Plane of Viale Jonio** (rom_025), Rome's second-thickest registered plane, had no photograph. A reader sent four from the app, taken 8 December, 7 m from our pin. The lead now shows the whole tree: its swollen trunk at the traffic lights where it forks into two big limbs. The other three show the same trunk from closer, with the same bulges and the same traffic light, and are in the gallery. All are filed as green (season_seen). It is not a new tree, so it needs no new titles.
