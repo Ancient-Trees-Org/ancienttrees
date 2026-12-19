@@ -6,6 +6,9 @@
 
 - **The Plane of Viale Jonio** (rom_025), Rome's second-thickest registered plane, had no photograph. A reader sent four from the app, taken 8 December, 7 m from our pin. The lead now shows the whole tree: its swollen trunk at the traffic lights where it forks into two big limbs. The other three show the same trunk from closer, with the same bulges and the same traffic light, and are in the gallery. All are filed as green (season_seen). It is not a new tree, so it needs no new titles.
 - Nothing else waited: no copyright notices, reports, note checks, reader edits, tips, feedback or readers' words. The 12 old `lead` rows in _sightings.json are our own account's photographs, left alone as before. `reader_backlog.py --unjudged` read 0 at the start and at the end. qa `--source-only`, preflight (0 problems) and i18ncheck are clean.
+## 2026-12-19 night run, fourth attempt (22:46 window): shipped nothing, same state
+
+- Read the 5 new tree notes (none on the closed list) and marked them seen. `reader_backlog.py` shows nothing late, so rom_025's photograph stays with the reader judge. `leads.py --ready` 0, `reader_words.py` 0 notes waiting (3 mail sentences await the sender's yes), `recognise.py --stuck` empty, enrich says nothing to do. health.py red only on the same two open app bug rows (Perth count awaits the reader; photo zoom is a visible UX change, Hidde's word). Open SPEED and CODE rows are Swift work that cannot be built or tested on this runner. Own research paused, so no verify pass.
 
 ## 2026-12-19 night run, third attempt: shipped nothing, same state as the second
 
