@@ -647,6 +647,39 @@
    },
    "tree": "florianopolis/fln_002"
   },
+  "1fdc06a1-0c7c-41df-a550-d078b3470a54": {
+   "extras": {
+    "1": {
+     "date": "2026-12-19",
+     "file": "cdf_005-the-yellow-buckeye-of-old-kennett-meetinghouse-1fdc06a1-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-19",
+     "file": "cdf_005-the-yellow-buckeye-of-old-kennett-meetinghouse-1fdc06a1-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-19",
+     "file": "cdf_005-the-yellow-buckeye-of-old-kennett-meetinghouse-1fdc06a1-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "cannot_tell_why": "close_up"
+    },
+    "2": {
+     "cannot_tell_why": "sign"
+    },
+    "3": {
+     "feature": "the fork of the trunk into several upright limbs with one long low limb to the left",
+     "in_new": "top of the frame, above the person's head",
+     "in_old": "middle of the frame, above the scaly lower trunk"
+    }
+   },
+   "tree": "chadds-ford/cdf_005"
+  },
   "2027a083-49e0-4647-bc76-cf915f483ec5": {
    "extras": {
     "1": {

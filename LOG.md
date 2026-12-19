@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 reader judge: a yellow buckeye at Old Kennett Meetinghouse
+
+- New tree live: **The Yellow Buckeye of Old Kennett Meetinghouse** (chadds-ford/cdf_005), sent through the app by the same reader who sent the hemlock, tulip tree and cedars there. The photograph shows the whole tree; the species comes from the tag on its trunk; the girth (3.25 m) is the reader's own measurement. The pin was placed by hand, so it is approximate (42 m from the cedars, which the reader says stand across the lane). Its three further photographs are in the gallery and the tag photo is marked as a sign. The Chadds Ford intro now names it (trimmed to stay under 100 words). The app titles are done in all seven languages.
+- Nothing else waited: no copyright notices, queued photographs, open reports, note checks or reader edits. `reader_backlog.py --unjudged` was empty at the start and the end.
+
 ## 2026-12-19 night run, seventh attempt: shipped nothing, same state
 
 - Pulled, no claims standing, 0 READY leads. Pending research files are stale or duplicates of live trees; the two genuine ones (taiwan, wexford: one tree each) are below the six-candidate floor and Taiwan's sits within 50 m of a live tree. Health's only red is the same two app BUG rows (Perth count waits on the reader, zoom discoverability is a UX row for Hidde). Nothing workable.

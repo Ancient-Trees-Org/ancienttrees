@@ -1018,6 +1018,34 @@
    "agreed": null
   },
   {
+   "id": "lead:1fdc06a1-0c7c-41df-a550-d078b3470a54",
+   "seen": "2026-12-19",
+   "kind": "a tree we do not map",
+   "tree": "The Yellow Buckeye in the Cemetery of Old Kennett Friends Meeting",
+   "city": null,
+   "species": "Yellow Buckeye",
+   "photo": "p_3bb2d9b77f839015a3f92de9/1FDC06A1-0C7C-41DF-A550-D078B3470A54.jpg",
+   "reader_note": "The distinctive bark of this yellow buckeye is an intriguing contrast with the elegantly sculpted bark of the North White Cedar just across the lane.",
+   "reader_girth_cm": 325,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Yellow Buckeye"
+   },
+   "verdict": "publish",
+   "reason": "Live as chadds-ford/cdf_005: the whole yellow buckeye from the lane in the Old Kennett Meetinghouse burial ground, a thick scaly trunk forking into tall limbs, 3.25 m round by the reader's measure, the species read from the tag on the trunk; hand-placed pin 42 m from the cedars it is said to face, approximate.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:a037b3e9-0095-40b2-a911-f5bb95983577",
    "seen": "2026-12-18",
    "kind": "a tree we do not map",

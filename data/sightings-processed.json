@@ -12569,8 +12569,10 @@
    "pin_checked": "2026-12-19"
   },
   "1fdc06a1-0c7c-41df-a550-d078b3470a54": {
-   "outcome": "lead",
-   "date": "2026-12-19"
+   "outcome": "published",
+   "date": "2026-12-19",
+   "tree_id": "cdf_005",
+   "city": "chadds-ford"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

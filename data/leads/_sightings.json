@@ -22121,9 +22121,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-19"
+   "status": "published",
+   "why": "Published: the whole tree from the gravel lane, a thick grey trunk of curling plate-like scales forking into several tall upright limbs under a broad bare crown, pines and bare woodland behind, bright winter daylight, colour. Tag on the trunk read: yellow buckeye, Aesculus flava.",
+   "seen": "2026-12-19",
+   "published_as": "chadds-ford/cdf_005",
+   "judged": "2026-12-19"
   }
  ]
 }
