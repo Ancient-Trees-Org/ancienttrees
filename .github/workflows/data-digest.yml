@@ -88,8 +88,10 @@ jobs:
       # JWT signing for the App Store Connect API (scripts/asc_auth.py) has
       # no stdlib path, unlike every other fetch in daily_digest.py, which
       # sticks to urllib on purpose.
-      - name: Install the one dependency App Store Connect auth needs
-        run: pip install --quiet cryptography
+      # Pillow since 2026-12-19: the pre-push hook runs photo tests that import it,
+      # and without it every push was refused and two digests were lost.
+      - name: Install what App Store Connect auth and the pre-push tests need
+        run: pip install --quiet cryptography pillow
 
       # The deploy recomputes data/noindex.json before every build but never
       # commits it, so the committed copy froze on 2026-10-09 and the digest's
