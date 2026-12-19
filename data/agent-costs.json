@@ -1,6 +1,16 @@
 {
   "note": "Token cost per agent pass, as each pass reported it. Recorded so the daily retro has something to measure instead of an impression. 'trees' is what reached data/cities, not what the pass drafted.",
   "days": {
+    "2026-12-19": [
+      {
+        "date": "2026-12-19",
+        "kind": "write",
+        "target": "park intros (melbourne, baarn, paris, leamington-spa)",
+        "tokens": 95000,
+        "trees": 0,
+        "note": "Pass's own estimate. Four park intros written; sydney and adelaide drafted and held because their trees are app-only (no web park page)."
+      }
+    ],
     "2026-12-18": [
       {
         "date": "2026-12-18",

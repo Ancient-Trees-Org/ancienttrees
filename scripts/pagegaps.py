@@ -34,6 +34,9 @@ import re
 import sys
 import unicodedata
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import park_groups  # noqa: E402
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PARK_MIN_TREES = 5          # mirrors site/src/lib/parks.ts
 SPECIES_MIN_TREES = 3       # below this a species page lists too little to be a page
@@ -123,7 +126,9 @@ def corpus():
         for t in d.get("trees") or []:
             if t.get("species"):
                 species[t["species"]] += 1
-            park_name = park_name_of(t)
+            # An app-only tree makes no web page, so it cannot fill a park page
+            # (park_groups.renderable, the rule parks.ts uses).
+            park_name = park_name_of(t) if park_groups.renderable(t) else None
             if park_name:
                 # Keyed on the file's slug, which is the city id the site
                 # uses. slugify(d["city"]) turned "Laténa" into "lat-na" and

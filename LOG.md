@@ -2,6 +2,12 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 night run (window from 20:11 UTC): four park intros
+
+- **Rung picked**: 9, page gaps. Readers, health and published-wrong had nothing for a run; the two red app bug rows are blocked (Perth tree count waits on the reader, pinch-to-zoom discoverability is UX and his). Own research is paused, 0 READY leads, and the 470 "awaiting a writer" are almost all stale or duplicates of live trees under other ids (passcheck --pending).
+- **What changed**: park pages written for Royal Botanic Gardens Victoria (Melbourne, 8 trees), Cantonspark (Baarn, 6), Jardin des Serres d'Auteuil (Paris, 5) and Jephson Gardens (Leamington Spa, 5), each from its own trees. `pagegaps.py` counted app-only trees toward a park, so it listed Sydney and Adelaide as gaps that cannot build (only 2 and 0 web trees); it now uses `park_groups.renderable`. Sydney and Adelaide drafts wait in out/tmp until their trees get web pages.
+- Not touched: Dependabot branches (a session merges those), the two unvendored photos (daily photos.yml). Press batches stay quiet until 2027-01-05.
+
 ## 2026-12-19 session: Rob McBride is ambassador for Ellesmere
 
 - His Winnie the Pooh Oak (ellesmere/ell_001) is live, and Hidde's mail of 18 December promised him the badge once the first tree was on. Granted without the standard mail; a reply to him is drafted and waits for Hidde's yes. Oswestry follows when the Aston Oak has a spot.
