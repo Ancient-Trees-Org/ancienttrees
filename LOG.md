@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 night run (third attempt): same finding, nothing shipped
+
+- No claims stood. READY is still only the Horn-Lehe camellia (photograph never arrived; `reader_backlog.py --unjudged` clean). The write shelf is stale or duplicate research files. Health red is the two open APP bug rows (Perth count awaits the reader, zoom discoverability is a UX row for Hidde). Research is paused, so no verify pass was dispatched.
+
 ## 2026-12-19 night run (later attempt): shelf still empty, nothing claimed
 
 - Pulled, no claims stood. `leads.py --ready` holds only the Horn-Lehe camellia (tip 2670), whose photograph is not in the database, so it stays with the reader judge. The 470 'awaiting a writer' trees are stale research files (already published, or id/pin duplicates of live trees); none is writable. No pass dispatched, nothing shipped.
