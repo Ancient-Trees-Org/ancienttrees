@@ -1343,6 +1343,24 @@
     "species": "Common Hackberry"
    }
   },
+  "2ff7a641-c054-467c-8c04-7ed68b45aa43": {
+   "seen_at": "2026-12-19T15:28:48",
+   "tree": "roslin/rln_001",
+   "values": {
+    "age": "500",
+    "girth_cm": 650,
+    "lat": 55.856381,
+    "lng": -3.155086,
+    "months": [
+     12,
+     12,
+     12
+    ],
+    "name": "Sweet Chestnut",
+    "note": "a864ae6a5da2d891",
+    "species": "Sweet Chestnut"
+   }
+  },
   "30ddde6f-3814-4fb6-838b-ea1664b7e60c": {
    "seen_at": "2026-12-15T17:50:48",
    "tree": "franklin-tennessee/fwo_002",
