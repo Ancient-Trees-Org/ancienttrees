@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 night run, third attempt: nothing to ship, checked again
+
+- Pulled, claims empty, 0 READY leads, `enrich.py --next` nothing, `recognise.py --stuck` 0, `pagegaps.py` only junk species ("not established", "Unknown"), `reader_words.py` 3 mail sentences waiting on the sender's yes. Photo shortlist offers one Commons CC BY-SA 2.0 candidate (Kalaloch), which the CC 4.0-only rule refuses. Health red is the same two deliberately open app bug rows. Shipped 0 trees, changed nothing.
+
 ## 2026-12-19 night run, second attempt: nothing to ship
 
 - Pulled, claims empty, 0 READY leads, prepare.py names no workable pass (own research paused). Health: only the two red app bug rows, both deliberately open (Perth count waits on the reader; zoom discoverability is UX, his). Shipped 0 trees, changed nothing.
