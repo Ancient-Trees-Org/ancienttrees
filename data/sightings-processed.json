@@ -12230,6 +12230,12 @@
    "date": "2026-12-18",
    "tree_id": "lon_001",
    "reason": "Sent from apptest, the app's UI-test account (ours), named Demo, for the Totteridge Yew: the photograph shows a huge broadleaf evergreen, a camphor by its leaves and bark, on a grassy mound with a small wooden shrine, a stone lantern and a wooden rail fence, so another tree, not a hollow propped yew"
+  },
+  "1cdf1a66-0966-4055-bff1-987e8d4f38d2": {
+   "outcome": "held",
+   "date": "2026-12-19",
+   "tree_id": "lon_001",
+   "reason": "wrong_tree: a test upload named 'Demo' from our own account, sent from Amsterdam for the Totteridge Yew. The photograph shows a huge camphor on a grassy mound behind a wooden fence with a small shrine hut and a stone lantern, a Japanese shrine setting, not a yew in a London churchyard. Nothing goes "
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

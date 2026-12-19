@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 reader judge: one test photo held, nothing else waiting
+
+- **Held**: a second "Demo" photo from one of our own test accounts (sighting 1cdf1a66), sent from Amsterdam for the Totteridge Yew (lon_001). Like yesterday's, it shows a camphor at a Japanese shrine, not a yew, so it is held as `wrong_tree`. Nothing went up and no mail was sent.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, tips or feedback. The 12 open leads in _sightings.json are our own account's old photographs, left alone as before. `reader_backlog.py --unjudged` read 0 at the start and the end. qa `--source-only`, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-19 Mac morning package: the daily digest saves itself again
 
 - **Broken and fixed**: the digest of 18 December was built twice in the night and thrown away twice. The checks before a push run three photo tests that need Pillow, and the digest workflow did not install it. It does now (data-digest.yml), and the third run landed.
