@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 night run (later attempt): shelf still empty, nothing claimed
+
+- Pulled, no claims stood. `leads.py --ready` holds only the Horn-Lehe camellia (tip 2670), whose photograph is not in the database, so it stays with the reader judge. The 470 'awaiting a writer' trees are stale research files (already published, or id/pin duplicates of live trees); none is writable. No pass dispatched, nothing shipped.
+
 ## 2026-12-19 night run: nothing for it to do, said plainly
 
 - Rung 1: no reader photographs waiting, backlog clean, no open note checks. Seven new tree notes read, none on the closed hide list, all marked seen (two carry a given fact, `lon_060` and `rdd_001`, which the scan leaves to the reader judge).
