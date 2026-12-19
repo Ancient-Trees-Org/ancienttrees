@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 reader judge: one note check closed, nothing else waiting
+
+- The note under The Philemon and Baucis Planes (budapest/bud_015) was flagged `given`. It comes from the reader who added the pair, and its facts are already on the page (plaque, name, eight metres apart, the rail by the roots). Closed `holds`, no answer.
+- No copyright notices, photographs, new leads, reports, reader edits, tips or feedback were waiting. The 12 leads without a hold in _sightings.json are our own account's photographs from September and October, which the inbox does not count. `--unjudged` read 0 at the start and at the end.
+
 ## 2026-12-19 reader judge: two more Margaret Island trees are live
 
 - **New on the site:** The Philemon and Baucis Planes (budapest/bud_015) and The Many-Trunked Pagoda Tree of Margaret Island (budapest/bud_016). The same reader as the walnut sent both through the app, with the phone's GPS fix. Their photographs lead, filed as winter, bare.
