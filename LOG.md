@@ -2,6 +2,13 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 night run, second attempt: shipped nothing, nothing was workable
+
+- No claims standing. `leads.py --ready` is 0. `passcheck.py --pending`: every verified file is either stale (already published) or flagged as a duplicate within 50 m or an id clash with a live tree; the only clean ones are taiwan (1, also flagged) and wexford (1), under the six-candidate floor. Own research is paused, so no verify pass.
+- health.py is red only on two open app bug rows: the Perth count (fix and test in, waiting for the reader) and zoomable photographs (UX, Hidde's word). Neither is a run's to close.
+- The 8 Sydney photographs are the reader judge's (rung 1), not the night run's.
+- Left for a later run: the duplicate-flagged research files (about 30) need a hand check and folding into leads marked duplicate.
+
 ## 2026-12-19 reader judge: Waterford pin report thanked, pin kept
 
 - Waterford report 1000223 (wrong location, People's Park Fennessii Oak, wtf_001), left open by the previous run while a detail might follow: still no coordinate, grid reference or words 19 minutes on. Our pin is the Heritage Trees of Ireland register point inside People's Park, so there was nothing to move it to. I closed it with the standard pin thank-you, which claims no move. If a detail arrives later, the row opens again.
