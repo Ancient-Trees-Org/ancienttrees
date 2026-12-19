@@ -3674,6 +3674,41 @@
    },
    "tree": "ragusa/rgs_001"
   },
+  "b572d473-0757-4aa2-b0bf-1a25c90453de": {
+   "extras": {
+    "1": {
+     "date": "2026-12-19",
+     "file": "cdf_004-the-northern-white-cedar-of-old-kennett-meetinghouse-b572d473-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-19",
+     "file": "cdf_004-the-northern-white-cedar-of-old-kennett-meetinghouse-b572d473-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-19",
+     "file": "cdf_004-the-northern-white-cedar-of-old-kennett-meetinghouse-b572d473-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "tagged trunk with a flared, ribbed base",
+     "in_new": "the whole frame, tag at mid-height",
+     "in_old": "the third trunk from the left, a headstone in front of it"
+    },
+    "2": {
+     "cannot_tell_why": "sign"
+    },
+    "3": {
+     "feature": "the right-hand trunk of the row of three, with its tag at mid-height",
+     "in_new": "right of the standing person, headstone in front",
+     "in_old": "the third trunk from the left, a headstone in front of it"
+    }
+   },
+   "tree": "chadds-ford/cdf_004"
+  },
   "b57c3977-d5d3-4a97-a199-76433a04d573": {
    "extras": {
     "1": {

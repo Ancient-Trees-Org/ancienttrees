@@ -460,6 +460,52 @@
    "agreed": null
   },
   {
+   "id": "sight:b572d473-0757-4aa2-b0bf-1a25c90453de",
+   "seen": "2026-12-19",
+   "kind": "photo of a tree we map",
+   "tree": "The Eastern Hemlock of Old Kennett Meetinghouse",
+   "city": "Chadds Ford",
+   "species": "Eastern Hemlock (Tsuga canadensis)",
+   "photo": "out/sightings/b572d473-0757-4aa2-b0bf-1a25c90453de.jpg",
+   "reader_note": "One in a line of 3 American Arborvitae in the center of the old cemetery. The trunk’s bark of this arborvitae has a remarkable strong vertical parallel grain.",
+   "reader_girth_cm": 180,
+   "match": "distance",
+   "distance_m": 23,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Eastern Hemlock (Tsuga canadensis)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: not cdf_002's hemlock but three northern white cedars in a row in the same burial ground, tag reads American arborvitae; went live as its own tree chadds-ford/cdf_004 with all four photographs.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:b572d473-0757-4aa2-b0bf-1a25c90453de",
+   "seen": "2026-12-19",
+   "kind": "a tree we do not map",
+   "tree": "",
+   "city": "Chadds Ford",
+   "species": "Northern White Cedar (Thuja occidentalis)",
+   "photo": "p_3bb2d9b77f839015a3f92de9/B572D473-0757-4AA2-B0BF-1A25C90453DE.jpg",
+   "reader_note": "One in a line of 3 American Arborvitae in the center of the old cemetery. The trunk’s bark of this arborvitae has a remarkable strong vertical parallel grain.",
+   "reader_girth_cm": 180,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Northern White Cedar (Thuja occidentalis)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: three thick red-brown northern white cedar trunks in a row under one evergreen crown in the Brandywine battlefield burial ground, tagged; live as chadds-ford/cdf_004, hand-placed pin kept approximate.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:a037b3e9-0095-40b2-a911-f5bb95983577",
    "seen": "2026-12-18",
    "kind": "a tree we do not map",

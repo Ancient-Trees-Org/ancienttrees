@@ -22015,6 +22015,35 @@
    "seen": "2026-12-19",
    "judged": "2026-12-19",
    "published_as": "store-heddinge/shd_001"
+  },
+  {
+   "sighting_id": "b572d473-0757-4aa2-b0bf-1a25c90453de",
+   "user_id": "p_3bb2d9b77f839015a3f92de9",
+   "mine": false,
+   "name": "",
+   "species": "Northern White Cedar (Thuja occidentalis)",
+   "age": null,
+   "girth_cm": 180,
+   "girth_hugs": null,
+   "note": "One in a line of 3 American Arborvitae in the center of the old cemetery. The trunk’s bark of this arborvitae has a remarkable strong vertical parallel grain.",
+   "latitude": 39.8715320316655,
+   "longitude": -75.647445739614,
+   "near": "Chadds Ford",
+   "photo": "p_3bb2d9b77f839015a3f92de9/B572D473-0757-4AA2-B0BF-1A25C90453DE.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/b572d473-0757-4aa2-b0bf-1a25c90453de-extra-1.jpg",
+    "out/sightings/b572d473-0757-4aa2-b0bf-1a25c90453de-extra-2.jpg",
+    "out/sightings/b572d473-0757-4aa2-b0bf-1a25c90453de-extra-3.jpg"
+   ],
+   "nearest_published_m": 23,
+   "sent_for": "cdf_002",
+   "status": "published",
+   "why": "Photograph viewed 2026-12-19: three thick red-brown trunks in a row among the graves under one tall, dense evergreen crown, headstones on the lawn in front, bright winter daylight, colour. Sent for cdf_002 but another tree; live as chadds-ford/cdf_004 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-19",
+   "judged": "2026-12-19",
+   "published_as": "chadds-ford/cdf_004"
   }
  ]
 }

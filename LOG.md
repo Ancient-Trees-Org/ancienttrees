@@ -2,6 +2,12 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 reader judge: three northern white cedars in the Brandywine burial ground go live
+
+- **New on the site:** The Northern White Cedar of Old Kennett Meetinghouse (chadds-ford/cdf_004). The reader who sent the hemlock and the tulip tree sent this as a photograph of the hemlock, cdf_002. Their four photographs show something else: three thick, stringy red-brown trunks in a row under one evergreen crown in the middle of the burial ground, and the tag on the trunk reads American arborvitae, Thuja occidentalis. So it became `other_tree` and then a tree of its own. It is on their hand-placed pin, kept approximate. The tag goes into verify_notes and sources, and their girth goes into the story as theirs. The whole-group photograph leads. The tagged trunk and the view from under the crown are in the gallery, and the tag photo is marked as a sign. The Chadds Ford intro names the cedars. Titles are in seven languages.
+- Six new tree notes were read. None fell under the closed list, and the three that give facts were already closed by an earlier run. No copyright notices, reports, open note checks, reader edits or feedback were waiting. `--unjudged` read 0 at the start and at the end.
+- The 12 `lead` rows with no hold in _sightings.json are all from September and October. Most are from our own account and earlier runs already looked at them; this run left them as they were.
+
 ## 2026-12-19 reader judge: a beech on a bank of bare roots near Store Heddinge goes live
 
 - **New on the site:** The Root Beech of Store Heddinge (store-heddinge/shd_001) is a new one-tree place on Stevns, Denmark. It was sent by the same reader as the Klippinge beach oak, through the app, with the photograph's own GPS. It is a big European beech beside the path down to the beach at Kulstirenden, with a twin trunk and almost all of its roots lying on the surface of the slope. That is plainly worth the walk. The pin is confirmed on the fix. The place name comes from OpenStreetMap (postcode 4660 Store Heddinge). No register entry or article was found, and the reader gave no age or girth. Their second photograph, from the foot of the tree, shows the same twin trunk and is in the gallery. The lead is the wider frame. Titles are in all seven languages, both photographs are filed as `green`, and city-aliases has the place.
