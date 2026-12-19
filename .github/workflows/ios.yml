@@ -130,7 +130,9 @@ jobs:
     # public. `look` builds the app again, which is the price of running them
     # in parallel and is worth it: a green verdict on the app no longer waits
     # on a screenshot sweep.
-    timeout-minutes: 75
+    #
+    # 100 since 2026-12-19, `look`'s number: a green run took 68 of the 75.
+    timeout-minutes: 100
 
     steps:
       - uses: actions/checkout@v4
@@ -600,8 +602,9 @@ jobs:
     # so Actions minutes are free, and this job runs twice a day rather than on
     # every push. The growth item is appfit at 43 minutes, which is longer than
     # the build; when it passes an hour, split THIS job the way test and look
-    # were split rather than raising the number again.
-    timeout-minutes: 150
+    # were split rather than raising the number again. It did on 2026-12-18 and
+    # is `floor-look` below now; what stays here took 72 minutes that day.
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
 
@@ -763,6 +766,92 @@ jobs:
           ")
           python3 scripts/refused.py --udid "$UDID"
 
+      - name: Keep the floor's result bundle
+        if: always() && (inputs.floor_only == '' || inputs.floor_only == null)
+        uses: actions/upload-artifact@v4
+        with:
+          name: xcresult-ios18-${{ github.run_id }}
+          path: /tmp/dd/Logs/Test/*.xcresult
+          retention-days: 7
+          if-no-files-found: ignore
+
+  # HOW IT LOOKS ON THE FLOOR, split from `floor` on 2026-12-19, as the note on
+  # that job asked once appfit passed an hour: together they ran past 150 minutes
+  # on 12-18 with every test green and only the last screenshots unfinished,
+  # which GitHub lists as "cancelled". Two runners side by side; this one builds
+  # the app itself (appfit.py does, without --no-build).
+  floor-look:
+    if: (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && (inputs.only == '' || inputs.only == null) && (inputs.floor_only == '' || inputs.floor_only == null)
+    runs-on: macos-15
+    # Measured 2026-12-18: setup 3 min, appfit 59, largest text 12, pictures 22.
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Which Xcode
+        run: |
+          NEWEST=$(ls -d /Applications/Xcode*.app 2>/dev/null | sort -V | tail -1)
+          if [ -n "$NEWEST" ]; then
+            sudo xcode-select -s "$NEWEST/Contents/Developer" || true
+          fi
+          echo "Using: $(xcode-select -p)"
+
+      # The SwiftPM cache kept between runs, so one good MapLibre download
+      # carries every later run through a GitHub outage (HTTP 504 on the
+      # release zip, 2026-11-08).
+      - name: Keep the Swift packages between runs
+        id: spm
+        uses: actions/cache/restore@v4
+        with:
+          path: ~/Library/Caches/org.swift.swiftpm
+          key: spm-${{ runner.os }}-${{ hashFiles('ios/**/Package.resolved') }}
+          restore-keys: spm-${{ runner.os }}-
+
+      # MAPLIBRE'S DOWNLOAD, ON ITS OWN AND RETRIED (2026-11-08). SwiftPM's
+      # first try failed on several runners that morning and its own retry
+      # then tripped over the half-file ("already exists in file system"), so
+      # the suite died in 24 seconds with no test run. Resolving here, cleaning
+      # between up to three tries, fills the shared SwiftPM cache every later
+      # build in this job reads.
+      - name: Fetch the packages
+        run: |
+          bash scripts/ci_fetch_packages.sh
+
+      # Saved the moment the fetch works, not at the end of the job: a job that
+      # fails later (a red test) would otherwise throw a good download away.
+      - name: Save the Swift packages
+        if: steps.spm.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: ~/Library/Caches/org.swift.swiftpm
+          key: spm-${{ runner.os }}-${{ hashFiles('ios/**/Package.resolved') }}
+
+      # Runners often already carry an older runtime from an older Xcode, and
+      # they are shared across Xcodes on one machine, so ASK BEFORE FETCHING.
+      # The download is 9 GB and takes minutes; the check takes a second.
+      - name: An iOS 18 runtime, fetched only if the runner lacks one
+        id: floor
+        run: |
+          has_18() {
+            xcrun simctl list runtimes available \
+              | grep -oE "iOS 18\.[0-9]+" | tail -1
+          }
+          V=$(has_18)
+          if [ -z "$V" ]; then
+            echo "No iOS 18 runtime here. Fetching, slow but once per runner."
+            xcodebuild -downloadPlatform iOS -buildVersion 18.6 || true
+            V=$(has_18)
+          fi
+          if [ -z "$V" ]; then
+            echo "Apple no longer offers an iOS 18 simulator runtime to this Xcode."
+            echo "Everything this runner has:"
+            xcrun simctl list runtimes
+            echo "floor=" >> "$GITHUB_OUTPUT"
+            exit 1
+          fi
+          echo "Testing the floor on $V"
+          echo "floor=$V" >> "$GITHUB_OUTPUT"
+
       - name: Does it line up on iOS 18
         if: always() && (inputs.floor_only == '' || inputs.floor_only == null)
         run: python3 scripts/appfit.py --os 18
@@ -788,11 +877,11 @@ jobs:
           retention-days: 14
           if-no-files-found: warn
 
-      - name: Keep the floor's result bundle
+      - name: Keep the floor look's result bundle
         if: always() && (inputs.floor_only == '' || inputs.floor_only == null)
         uses: actions/upload-artifact@v4
         with:
-          name: xcresult-ios18-${{ github.run_id }}
+          name: xcresult-ios18-look-${{ github.run_id }}
           path: /tmp/dd/Logs/Test/*.xcresult
           retention-days: 7
           if-no-files-found: ignore

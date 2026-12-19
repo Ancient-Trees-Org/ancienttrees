@@ -47,6 +47,7 @@ import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.runner.lifecycle.ActivityLifecycleMonitorRegistry
 import androidx.test.runner.lifecycle.Stage
+import kotlinx.coroutines.test.StandardTestDispatcher
 import org.junit.After
 import org.junit.Assert.assertTrue
 import org.junit.Rule
@@ -55,7 +56,7 @@ import org.junit.rules.Timeout
 import org.junit.runner.RunWith
 import java.util.concurrent.TimeUnit
 
-@OptIn(ExperimentalTestApi::class)
+@OptIn(ExperimentalTestApi::class, kotlinx.coroutines.ExperimentalCoroutinesApi::class)
 @RunWith(AndroidJUnit4::class)
 class ButtonWalk {
     // A HUNG WALK ENDS WITH ITS NAME, NEVER WITH THE JOB'S CLOCK (night QA, 2026-12-11):
@@ -66,7 +67,12 @@ class ButtonWalk {
     // to 52 minutes on CI; at 65 this fails with the stuck thread's stack, Gradle goes
     // on, and the job pulls the pictures (two walks, 130 minutes, inside the job's 150).
     @get:Rule(order = 0) val limit: Timeout = Timeout.builder().withTimeout(65, TimeUnit.MINUTES).withLookingForStuckThread(true).build()
-    @get:Rule(order = 1) val rule = createEmptyComposeRule()
+    // THE TEST CLOCK RUNS ON THE MAIN THREAD ONLY (night QA, 2026-12-19). The rule's
+    // own dispatcher is unconfined: work finishing on a background thread went on there,
+    // drew a frame while the main thread was drawing one ("performMeasureAndLayout called
+    // during measure layout"), and every screen after it failed (CI 2026-12-18, eleven in
+    // a row from Discover in Cadiz). A standard dispatcher queues it for the main thread.
+    @get:Rule(order = 1) val rule = createEmptyComposeRule(StandardTestDispatcher())
     private var scenario: ActivityScenario<MainActivity>? = null
 
     @After fun close() { watchdog?.interrupt(); scenario?.close() }

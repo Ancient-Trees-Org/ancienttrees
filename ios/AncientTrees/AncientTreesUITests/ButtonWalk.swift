@@ -143,6 +143,28 @@ final class ButtonWalk: XCTestCase {
         return last
     }
 
+    /// iOS's own question (location, photos) is up. It is drawn by SpringBoard,
+    /// so it is nowhere in the app's element tree.
+    private func systemAsks() -> Bool {
+        XCUIApplication(bundleIdentifier: "com.apple.springboard").alerts.firstMatch.exists
+    }
+
+    /// AN ANSWER OUTSIDE THE APP (night QA, 2026-12-19). CI called four buttons
+    /// dead whose own after-pictures showed the answer: the map's arrow with
+    /// iOS's location question over it, and Terms and Rate the app with Safari
+    /// open, which a slow runner brings up after two equal readings of our
+    /// screen. So before a button is called dead: did the system ask something
+    /// it was not asking before the tap, or did the app go to the background,
+    /// within ten seconds? The app's own screen is not read again here.
+    private func answeredOutside(_ app: XCUIApplication, askedBefore: Bool) -> Bool {
+        for _ in 0..<10 {
+            if app.state != .runningForeground { return true }
+            if !askedBefore && systemAsks() { return true }
+            sleep(1)
+        }
+        return false
+    }
+
     private struct Target: Hashable { let id: String; let label: String }
 
     private func key(_ t: Target) -> String { t.id.isEmpty ? t.label : t.id }
@@ -261,12 +283,22 @@ final class ButtonWalk: XCTestCase {
                 p = spot(app, t)
             }
             guard p != nil else { unreachable.append(key(t)); app.terminate(); continue }
-            let before = settled(app)
+            var before = settled(app)
+            // THE SWIPE GLIDES ON (night QA, 2026-12-19): the check above reads the
+            // page while it still moves, and it came to rest with the story's
+            // "more" under the top bar, where the tap met the bar. Looked at once
+            // more when it stands still.
+            if tries > 0, let q = spot(app, t), q.y < height * 0.25 {
+                let mid = app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
+                mid.press(forDuration: 0.05, thenDragTo: mid.withOffset(CGVector(dx: 0, dy: 200)))
+                before = settled(app)
+            }
             guard let at = spot(app, t) else { unreachable.append(key(t)); app.terminate(); continue }
+            let askedBefore = systemAsks()
             let shotBefore = app.screenshot()
             tap(app, at: at)
             let after = settled(app)
-            if after == before {
+            if after == before, !answeredOutside(app, askedBefore: askedBefore) {
                 dead.append(key(t))
                 // WHICH ONE AND WHERE (release check, 2026-12-09): many buttons
                 // share an identifier (every save-heart), so the name alone
