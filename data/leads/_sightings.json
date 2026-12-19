@@ -21593,6 +21593,37 @@
    "seen": "2026-12-19",
    "judged": "2026-12-19",
    "published_as": "muhltal/mhl_001"
+  },
+  {
+   "sighting_id": "a286badd-3444-473a-bdf8-4f2353cd0d51",
+   "user_id": "p_dd1630019339dc52782ff641",
+   "mine": false,
+   "name": "Horse Chestnut",
+   "unsure_among": null,
+   "species": "Horse Chestnut",
+   "age": "80",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 49.8999937504615,
+   "longitude": 8.73506975680962,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": null,
+   "photo": "p_dd1630019339dc52782ff641/A286BADD-3444-473A-BDF8-4F2353CD0D51.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-19"
   }
  ]
 }
