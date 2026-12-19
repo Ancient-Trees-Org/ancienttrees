@@ -2,6 +2,13 @@
 
 <!-- archive-index -->
 
+## 2026-12-19 night run, second attempt: nothing left on the ladder
+
+- Nothing changed in the product. No claims were standing. The one READY lead is the Horn-Lehe camellia reader tip, whose photograph never reached the database. It is the reader judge's and cannot be judged blind.
+- The shelf is empty: `passcheck.py --pending` shows only 2 unwritten verified trees (Taiwan, Wexford), under the six-candidate minimum. The rest of "awaiting a writer" is stale files of trees already live.
+- `health.py` red is only the 2 open app bugs. One waits for the Perth reader to confirm; the other (zoomable photographs hard to find) is a UX question for Hidde. No SPEED or CODE rows are open. `recognise --stuck` and `pagegaps.py` found nothing worth a page while the strict cut holds.
+- Own research is paused, so no new trees were sourced. Dependabot branches (astro 7.5.0, supabase-js 2.120.0) still wait for a hand merge.
+
 ## 2026-12-19 reader judge: two more Margaret Island trees are live
 
 - **New on the site:** The Philemon and Baucis Planes (budapest/bud_015) and The Many-Trunked Pagoda Tree of Margaret Island (budapest/bud_016). The same reader as the walnut sent both through the app, with the phone's GPS fix. Their photographs lead, filed as winter, bare.
