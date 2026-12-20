@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 (session with Hidde): no breadcrumb above a tree's name
+
+- **Changed**: the line "Home › Italy › Trieste" is gone from tree pages, every language, phone and desktop. City and country stand as links under the name. The breadcrumb in the code for Google stays, and city and country pages keep the visible one. Blueprint v1.29, CONVENTIONS.md "Under the title".
+
 ## 2026-12-20 (session with Hidde): the share button shows again for people with an ad blocker
 
 - **Changed**: Hidde saw no share button on a tree page in his Chrome, which runs Adblock Plus. The button was on the page, but its class, `share-btn`, is on Fanboy's Social and Annoyance lists, which hide social buttons on every website. It is `send-btn` now, on tree, city and map pages. Looks and behaviour are the same.

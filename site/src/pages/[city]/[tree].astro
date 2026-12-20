@@ -128,7 +128,7 @@ const age = ageToken(tree);
 const canonical = `${BASE_URL}/${cslug}/${tslug}`;
 // A place with one tree has no page of its own (lib/place-page, Hidde
 // 2026-11-05: "ja dat mag"): back and "bigger map" go to the explore map at
-// this tree, and the place name in the crumbs is text, not a link.
+// this tree, and the place name is text, not a link.
 const placePage = placeHasPage(cslug, allTrees.length);
 const cityUrl = placePage ? `/${cslug}` : exploreAt(loc.latitude!, loc.longitude!);
 
@@ -263,7 +263,7 @@ const scripts = mapPageScript({ kind: "tree", lat: loc.latitude!, lng: loc.longi
     district={district}
     country={country}
     countryUrl={countryUrl ? `/${countryPages.get(country)}` : null}
-    cityName={cityName} cityUrl={cityUrl} cityHasPage={placePage} crumbs={crumbItems} canonical={canonical}
+    cityName={cityName} cityUrl={cityUrl} cityHasPage={placePage} canonical={canonical}
     parkName={parkPage ? (parkPage.name || parkPage.park) : null}
     parkUrl={parkPage ? `/parks/${parkPage.slug}` : null}
     nearNotes={nearNotes}

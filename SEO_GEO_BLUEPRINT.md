@@ -1,5 +1,5 @@
 # SEO_GEO_BLUEPRINT.md — Ancient Trees
-Version 1.28 — Owner: Hidde. No page ships without conforming to this document. Changes require Hidde's explicit approval and a version bump with changelog entry (bottom of file).
+Version 1.29 — Owner: Hidde. No page ships without conforming to this document. Changes require Hidde's explicit approval and a version bump with changelog entry (bottom of file).
 
 This document has two layers with different lifespans. Layer 1 (Principles) should almost never change. Layer 2 (Page Contracts) changes rarely and only via versioning. Volatile tactics (current keyword targets, AI-citation trends, measurement results) do NOT belong here — they live in CLAUDE.md and CURATION.md.
 
@@ -33,7 +33,7 @@ This document has two layers with different lifespans. Layer 1 (Principles) shou
 
 - **URLs:** lowercase, hyphens, no trailing slash, no dates. Patterns are permanent — a URL never changes once published (redirects only for genuine corrections).
 - **Canonical:** every page self-canonical unless explicitly deduplicating.
-- **Breadcrumbs:** visible on page AND as BreadcrumbList schema. Path: Home > [Country] > [City] > [Tree].
+- **Breadcrumbs:** visible on page AND as BreadcrumbList schema. Path: Home > [Country] > [City] > [Tree]. On a tree page schema only (v1.29): its city and country stand as links under the name.
 - **Site-level schema on every page:** WebSite + Organization (Ancient Trees). Person schema parked per the owner-privacy rule (v1.4).
 - **OpenGraph/Twitter:** og:title (may match title tag), og:description, og:image, og:type=article. **og:image is the page's own tree photograph whenever one exists**, at 960px; the site logo is the fallback, never the default. A city page's face is its `hero_tree_id`, or the first tree with a usable photo.
 - **Every page that owns an image declares it in schema (v1.11).** The page's main entity carries `image`, largest first: the source original for a crawler, then the 960px variant. This is P4 applied to pictures, and it is the only way Google is told which image represents the page rather than guessing. Metadata may point at a larger file than the page renders; the `<img>` itself still goes through `imgSrcset` and qa.py still fails a full-resolution original in an img tag.
@@ -330,6 +330,7 @@ The hypothesis order, checked in Search Console: (1) question pages show impress
 
 ## CHANGELOG
 
+- **v1.29 (2026-12-20):** The tree page loses its visible breadcrumb, approved by Hidde in session ("ja haal het kruimelpad weg op de boompagina"). Since v1.28 the city and country stand as links under the name, so the line above it linked the same two pages again. The BreadcrumbList schema and those links stay; every other page type keeps its visible breadcrumb.
 - **v1.28 (2026-12-16):** The tree page rebuilt, approved by Hidde in session after three days of designs ("Ja, bouw de website"). Contract A's above the fold and body order follow the new page: facts first, height beside age and girth, unknown facts left out, Discover more replaced by links where they belong (species and park higher up, the city and country lists under the nearby trees). The minimum of internal links is unchanged.
 
 - **v1.27 (2026-11-09):** The nearest stop and walking time leave every page and app, approved by Hidde in session ("is dat uberhaupt echt de moeite om op te schrijven mensen gaan toch zelf wel in maps kijken", then "Ja, haal ze weg") after a Munich tree expert found both stops she checked wrong. The line was machine-written and outside verification, on 98 percent of trees. Take me there opens the route in a map app. `transport` stays in data/cities/ and is no longer shown; undo is two lines (TreeDetail.astro, app-feed.ts).

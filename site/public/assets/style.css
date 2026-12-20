@@ -3176,13 +3176,6 @@ svg.ic { width: 1em; height: 1em; flex: 0 0 auto; fill: currentColor; }
    Download the app beside its own Open in the app. */
 
 main.content-page.td-page { padding-top: calc(var(--header-h) + 0.75rem); padding-bottom: 2.5rem; }
-/* The top row: where you are on the left, share and report on the right, as
-   the app's toolbar sits above its picture. */
-.td-top { margin: 0 0 0.6rem; }
-/* Visible on a phone too, one line, the way AllTrails prints its trail path;
-   the sitewide rule hides .crumbs under 800px. */
-.td-top .crumbs { display: block; margin: 0; font-size: 13px; white-space: nowrap;
-  overflow: hidden; text-overflow: ellipsis; }
 /* Share and report ride on the photograph's top-right corner. */
 .td-tools { position: absolute; top: 10px; right: 10px; z-index: 5; display: flex; gap: 8px; }
 .td-back { position: absolute; top: 10px; left: 10px; z-index: 5; width: 44px; height: 44px;
@@ -4531,7 +4524,6 @@ button.fd-by { background: none; border: 0; font: inherit; color: inherit; curso
      no picture       name, map across, then text left and getting there right */
 main.content-page.tree-page { display: grid; grid-template-columns: minmax(0, 1fr); align-items: start; }
 .tree-page > * { min-width: 0; grid-column: 1; }
-.tree-page > .td-top { grid-row: 1; }
 .tree-page > .td-hero { grid-row: 2; }
 .tree-page > .td-tools { grid-row: 2; position: relative; top: auto; right: auto; justify-self: end; margin: 10px 10px 0 0; z-index: 6; }
 .tree-page > .td-head { grid-row: 3; margin-top: 18px; }
@@ -4542,7 +4534,11 @@ main.content-page.tree-page { display: grid; grid-template-columns: minmax(0, 1f
 .tree-page > .td-foot { grid-row: 8; }
 /* The year is a grid item now, so its margin no longer folds into the next. */
 .tree-page > .td-year .season { margin-bottom: 0; }
-@media (max-width: 760px) { .tree-page > .td-tools { margin-right: calc(10px - var(--gutter)); } }
+@media (max-width: 760px) {
+  .tree-page > .td-tools { margin-right: calc(10px - var(--gutter)); }
+  /* The picture runs edge to edge here, so it starts at the header. */
+  main.content-page.tree-page { padding-top: var(--header-h); }
+}
 
 /* The three discs: share, bookmark, the menu. */
 .tree-page .td-tools .heart-btn { width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; justify-content: center;
@@ -4705,8 +4701,8 @@ body:has(.tree-page) { padding-bottom: calc(70px + env(safe-area-inset-bottom));
 }
 
 @media (min-width: 900px) {
-  main.content-page.tree-page { grid-template-columns: minmax(0, 1fr) 340px; column-gap: 56px; }
-  .tree-page > .td-top, .tree-page > .td-head, .tree-page > .td-hero, .tree-page > .td-foot { grid-column: 1 / -1; }
+  main.content-page.tree-page { grid-template-columns: minmax(0, 1fr) 340px; column-gap: 56px; padding-top: calc(var(--header-h) + 1.5rem); }
+  .tree-page > .td-head, .tree-page > .td-hero, .tree-page > .td-foot { grid-column: 1 / -1; }
   .tree-page > .td-head { grid-row: 2; margin: 0; padding-right: 180px; }
   .tree-page .td-head h1 { font-size: 38px; }
   .tree-page > .td-tools { grid-row: 2; grid-column: 1 / -1; align-self: center; margin: 0; gap: 10px; }
