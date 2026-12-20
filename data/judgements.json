@@ -18,6 +18,34 @@
    "agreed": null
   },
   {
+   "id": "lead:68968c05-1418-4111-9c9b-55146d5ea909",
+   "seen": "2026-12-20",
+   "kind": "a tree we do not map",
+   "tree": "Harpeth Hills GC Oak",
+   "city": null,
+   "species": "Shumard Oak",
+   "photo": "p_264eb67579e22a44975f68fa/68968C05-1418-4111-9C9B-55146D5EA909.jpg",
+   "reader_note": "Standing alone near the Golf Course club house. The course is public, and the tree is about 50 yards SE of the parking area. ",
+   "reader_girth_cm": 550,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Shumard Oak"
+   },
+   "verdict": "publish",
+   "reason": "Live as nashville/nsh_009: a wide old oak standing alone by the clubhouse of the public Harpeth Hills course, forked ivy-covered trunk and five great limbs, plus a black-and-white photograph of the whole tree in the gallery. Pin placed by hand, approximate; girth and age stated as the visitor's.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:5d7c084e-0d59-4c25-9e03-3ea433d1eb3d",
    "seen": "2026-12-19",
    "kind": "a tree we do not map",

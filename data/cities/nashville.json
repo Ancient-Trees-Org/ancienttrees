@@ -2,7 +2,7 @@
   "city": "Nashville",
   "country": "United States",
   "status": "needs_curation",
-  "intro": "Nashville's most storied oak stood through a Civil War battle, and its oldest dated trees line Andrew Jackson's carriage drive, planted in 1838. Between them sits a university campus that is a registered arboretum, where five big trees make a short walk, from a ginkgo a bishop is said to have brought from Asia to a pair of oaks at one doorway. Add the two oaks that outlived William Edmondson's home in Edgehill, and these are eight trees, seven of them free to visit.",
+  "intro": "Nashville's most storied oak stood through a Civil War battle, and its oldest dated trees line Andrew Jackson's carriage drive, planted in 1838. Between them sits a university campus that is a registered arboretum, where five big trees make a short walk, from a ginkgo a bishop is said to have brought from Asia to a pair of oaks at one doorway. Add the two oaks that outlived William Edmondson's home in Edgehill and a wide lone oak by the golf course in the Warner Parks, and these are nine trees, eight of them free to visit.",
   "meta_description": "Nashville's remarkable trees, from the Battle of Nashville Oak and Andrew Jackson's 1838 cedars to a five-tree walk across Vanderbilt's arboretum.",
   "question_meta": "The oldest dated trees on Nashville's list are the Hermitage carriage drive cedars, planted in 1838. The Battle of Nashville Oak was already large in 1864.",
   "question_answer": "The oldest dated trees on this Nashville list are the six eastern red cedars along the old carriage drive at the Hermitage, Andrew Jackson's home, which the state tree register dates to an 1838 planting, about 190 years ago. The Battle of Nashville Oak may be as old or older, since the register records it as already a large tree during the battle in December 1864, but nobody has published its age.",
@@ -327,6 +327,70 @@
         "status": "missing"
       },
       "paid_entry": true
+    },
+    {
+      "id": "nsh_009",
+      "name": "The Harpeth Hills Oak",
+      "species": "Shumard Oak (Quercus shumardii)",
+      "age_estimate": "about 150 years, by a reader's estimate",
+      "age_basis": "source",
+      "location": {
+        "address": "By the clubhouse of Harpeth Hills Golf Course, Warner Parks, Nashville",
+        "latitude": 36.0562266248683,
+        "longitude": -86.8850332642653,
+        "neighbourhood": "Warner Parks"
+      },
+      "story": "This Shumard oak is about five and a half metres round, as a visitor measured it, and stands alone near the clubhouse of Harpeth Hills Golf Course, the 18-hole public course in Nashville's Warner Parks. From a short ivy-covered trunk five great limbs reach out almost level over the lawn and the path.",
+      "how_to_recognise": "About 50 yards south-east of the clubhouse car park: a lone, wide oak whose short ivy-covered trunk splits into five great limbs, beside a paved path and a chain-link fence along the course.",
+      "access": "Free. Beside the car park of a public golf course in the Warner Parks; keep off the fairways.",
+      "verified_sources": [
+        "https://en.wikipedia.org/wiki/Percy_Warner_Park (the Warner Parks hold the 18-hole Harpeth Hills Golf Course)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "68968c05-1418-4111-9c9b-55146d5ea909",
+        "date": "2026-12-20"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "68968c05-1418-4111-9c9b-55146d5ea909",
+        "date": "2026-12-20",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-20 reader judge: sent by a reader through the app (68968c05-1418-4111-9c9b-55146d5ea909). Photograph viewed: the forked trunk of a big oak in ivy, five great limbs spreading from it, a paved path and a chain-link fence before the golf course behind, bare winter crown with a few brown leaves, overcast daylight, colour. A second photograph (black and white) shows the whole tree, a broad round crown on a lawn by the course. No register entry within 100 m; no tree of ours near. The reader's own figures: name 'Harpeth Hills GC Oak', species 'Shumard Oak', age '150 years', girth 550 cm, kept as theirs (girth in the story, not girth_cm). Their note places it about 50 yards SE of the parking area and calls the course public.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/nsh_009-harpeth-hills-oak.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 1067,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date, kept by the app",
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_264eb67579e22a44975f68fa",
+        "sighting_id": "68968c05-1418-4111-9c9b-55146d5ea909",
+        "note": "Photographed by a reader and sent through the app (2026-12-20); viewed and approved on 2026-12-20: the forked trunk of a big oak in ivy, five great limbs spreading from it, a paved path and a chain-link fence before the golf course behind, bare winter crown with a few brown leaves, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/nsh_009-the-harpeth-hills-oak-68968c05-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1067,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_264eb67579e22a44975f68fa",
+          "sighting_id": "68968c05-1418-4111-9c9b-55146d5ea909-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-20 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
+        }
+      ]
     }
   ]
 }

@@ -2196,6 +2196,23 @@
    },
    "tree": "trephina-gorge/tgg_001"
   },
+  "68968c05-1418-4111-9c9b-55146d5ea909": {
+   "extras": {
+    "1": {
+     "date": "2026-12-20",
+     "file": "nsh_009-the-harpeth-hills-oak-68968c05-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the short trunk forking low into several spreading limbs",
+     "in_new": "centre, the trunk at the fence line with limbs spreading wide",
+     "in_old": "centre, the ivy-covered trunk splitting into five great limbs before the fence"
+    }
+   },
+   "tree": "nashville/nsh_009"
+  },
   "691e83b3-fa05-4961-a56f-9912db89c1ac": {
    "extras": {
     "1": {

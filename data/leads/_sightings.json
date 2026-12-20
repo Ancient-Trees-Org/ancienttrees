@@ -22194,9 +22194,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-20"
+   "status": "published",
+   "why": "Published: the forked trunk of a big oak in ivy, five great limbs spreading from it, a paved path and a chain-link fence before the golf course behind, bare winter crown with a few brown leaves, overcast daylight, colour. A wide old oak standing alone by a public golf course; pin placed by hand, so approximate.",
+   "seen": "2026-12-20",
+   "judged": "2026-12-20",
+   "published_as": "nashville/nsh_009"
   }
  ]
 }
