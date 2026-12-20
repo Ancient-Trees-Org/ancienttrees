@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 night run, second attempt: still nothing on the ladder
+
+- Pulled, no claims standing, 0 READY leads, `recognise.py --stuck`, `reader_words.py` (3 mailed sentences wait for the sender's yes) and `pagegaps.py` (species gaps are unknown species, the one park gap is a noindexed page type) all empty. Own research is paused. Health is red only on the two open app BUG rows, neither a run's (Perth count waits for the reader, photo viewer discoverability waits for Hidde). The photos-live red (kennett-square/kns_001, 489 KB card; daintree/dtr_001 blurry) is still open for a session; `feedImg()` in visitors-row-js.ts looks right, so check whether feed/s/ holds the small copy for that tree.
+
 ## 2026-12-20 night run (GitHub): nothing left on the ladder to do, nothing changed
 
 - No product change. Rung 1: one new tree note (Old Kennett red oak), harmless, marked seen; the reader judge's backlog was empty. Rung 2: health.py red only on two open app BUG rows. One (Perth tree count) waits for the reader to confirm; the other (making the full-screen photo viewer easier to find) changes what people see, so it waits for Hidde. Rung 4: press mail is paused until 2027-01-05 and about 100 batches wait, so no sourcing or drafts. Rungs 5 to 9: `prepare.py` shows 470 "awaiting a writer", but all but two are stale files of trees already live (Taiwan 1, Wexford 1, both under six, so no pass). 0 READY leads, enrich nothing to do, `recognise.py --stuck` and `reader_words.py` empty.
