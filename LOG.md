@@ -6,6 +6,12 @@
 
 - Hidde: "hoezo kunnen we niet beter meten of mensen bv app opende", then "Ja, bouw het". The website counts every visit from the mail without cookies (`mail_arrived`, day and part of the mail, never who), live with the next deploy. iPhone and Android record `mail_open` with the same two facts and reach people with the next build of each; `weekly_mail.py --report` shows both, plus what those phones did in the half hour after. Mail opens stay unmeasured: that needs a tracking pixel.
 
+## 2026-12-20 reader judge: a second, bigger eucalyptus in the Retiro live
+
+- New in the product: The Broad Eucalyptus of the Retiro (madrid/mad_020), with the reader's photograph as the lead. They sent it as a photo of the White-Trunked Eucalyptus (mad_019), but the picture shows a different tree: a broad, heavy crown and a roped-off base, where ours is one slim stem. The blind second look also said it is not the same tree. Pin approximate: the send carries no GPS kind. Madrid now has 20 trees and the Retiro 11; the FAQ, the park title, meta and intro and the Spanish overlay say so. Titles in seven languages.
+- A photo from our own UI-test account (a camphor sent as the Totteridge Yew, from the test phone's Amsterdam point) is held `no_location`, test data, no mail.
+- Nothing else waited: no copyright notices, reports, note checks, edits or feedback. `--unjudged` was empty at the start and the end.
+
 ## 2026-12-20 First weekly tree mail: numbers, and two repairs (session)
 
 - The first issue went on Friday 18 December between 17:14 and 17:20 to 75 accounts, 73 of them strangers. After two days: nobody unsubscribed, nobody did anything with a tree from their mail, two taps seen on the website (cookie bar accepted only).
