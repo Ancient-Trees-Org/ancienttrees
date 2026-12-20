@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 night run (second attempt, same window): nothing left to do
+
+- Pulled, no claims standing, `leads.py --ready` 0, `prepare.py --status` has no enrich work and own research is paused, `recognise.py --stuck` empty, `reader_words.py` 0 notes, reader backlog empty, no app crash open in 14 days (the build 48 SIGKILL was answered in the earlier attempt; health.py still shows it until the push lands).
+- Open app bug rows unchanged: Perth count waits on the reader, pinch-zoom discoverability is UX and Hidde's. Nothing published, nothing dispatched.
+
 ## 2026-12-20 night run (19:47 window): crash answered, nothing to publish
 
 - Rung 2: the build 48 crash in `BottomSheet.homeIndicatorDepth` (2026-12-20 19:40) is a SIGKILL (10/9), the OS ending the process, same shape as the 12-08 kill on this build. The getter only reads the window's safe-area inset, so no code fix; answered in data/crash-fixes.json (no cause found, a repeat rings again; a Mac session can read the termination reason). No server cause.
