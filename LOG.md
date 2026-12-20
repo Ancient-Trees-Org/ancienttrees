@@ -2,6 +2,13 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 reader judge: the Lichtensteinallee plane's winter photograph waits for Hidde (berlin/ber_058)
+
+- A reader sent a winter photograph of the Plane Tree of Lichtensteinallee from the app. It shows the whole bare tree, and their GPS fix is 7 m from the register point. Our lead is a Commons shot straight up into the canopy, so there was no trunk to compare against. I added a CC0 Commons snow photograph from the same photographer's series of this Naturdenkmal to the gallery; it shows the whole tree in winter. I read the reader's photo, our lead and the snow photo as the same trunk: a long low limb with an elbow and a pale villa behind. The blind look said "cannot tell" twice, the second time with the snow photo on its sheet. So the photo is held as `doubt_photo` and the question is in the digest (`ask_hidde.py`). If he says yes, it goes up as the lead.
+- For Hidde: one photograph question in the digest, the Berlin Lichtensteinallee plane.
+- Later, for a session: swap our upward canopy lead for the Commons snow photo (`lead_photo.py --compare`/`--swap` with the blind look). This run left it alone.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits or feedback. `reader_backlog.py --unjudged` was empty at the start and at the end.
+
 ## 2026-12-20 reader judge: first photograph of the Tiergarten giant sequoia (berlin/ber_010)
 
 - The Giant Sequoia of the Tiergarten in Berlin has its first photograph. A reader sent it from the app on an overcast December day: the whole tree, its fibrous red bark and flared base, with the register tag on the trunk. Their GPS fix is 1 m from our confirmed pin. The page had no photograph to compare it with, so it is now the lead. It is an evergreen, so it is not filed under a season. The tag is too small to read in the photograph.

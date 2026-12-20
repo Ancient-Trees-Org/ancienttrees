@@ -2557,7 +2557,18 @@
         "height": 5584,
         "taken_month": 5
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Naturdenkmal_Ahornbl%C3%A4ttrige_Platane_Gro%C3%9Fer_Tiergarten%2C_Lichtensteinallee_Ecke_Gro%C3%9Fer_Weg%2C_n%C3%B6rdlich_der_Spanischen_Botschaft_with_snow_2025-02-14_04.jpg",
+          "license": "CC0",
+          "attribution": "Leonhard Lenz, via Wikimedia Commons",
+          "status": "approved",
+          "width": 8368,
+          "height": 5584,
+          "taken_month": 2,
+          "season_seen": "snow"
+        }
+      ],
       "official_register": {
         "name": "Naturdenkmal (Land Berlin, layer schutzgebiete:a_nd), no. 1-87/B",
         "url": null

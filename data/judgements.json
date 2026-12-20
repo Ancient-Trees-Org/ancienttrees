@@ -165,6 +165,28 @@
    "agreed": null
   },
   {
+   "id": "sight:d91fe474-37bb-4f5e-9c93-9b06fb97b978",
+   "seen": "2026-12-20",
+   "kind": "photo of a tree we map",
+   "tree": "The Plane Tree of Lichtensteinallee",
+   "city": "Berlin",
+   "species": "London Plane (Platanus x acerifolia)",
+   "photo": "out/sightings/d91fe474-37bb-4f5e-9c93-9b06fb97b978.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 7,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about London Plane (Platanus x acerifolia)"
+   },
+   "verdict": "hold",
+   "reason": "doubt_photo: looks like the same trunk as the Commons snow photograph and the fix is 7 m from the register point, but the blind look could not match it against our canopy lead; asked Hidde in the digest",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:5d7c084e-0d59-4c25-9e03-3ea433d1eb3d",
    "seen": "2026-12-19",
    "kind": "a tree we do not map",
