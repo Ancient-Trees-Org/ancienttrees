@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 reader judge: the Harpeth Hills oak, Nashville
+
+- **Live: nashville/nsh_009, The Harpeth Hills Oak** (sighting 68968c05, through the app): a wide Shumard oak standing alone by the clubhouse of the public Harpeth Hills Golf Course in the Warner Parks. It has a colour lead photo of the forked, ivy-covered trunk and its five great limbs, plus the reader's black-and-white photo of the whole tree in the gallery (same tree, checked side by side). The pin was placed by hand, so it is approximate. The reader's 550 cm girth and 150-year age are on the page as theirs. Nashville's intro now says nine trees, eight of them free. Titles added in seven languages.
+- No copyright notices, reports, note checks, readers' edits, feedback or mail words were open. `reader_backlog.py --unjudged` was empty at the start and at the end.
+
 ## 2026-12-20 fourth attempt (same window): small photo copies only
 
 - Pulled, no claims, 0 READY, `enrich.py --next` empty, own research paused. Only work found: `vendor_photos.py` made 48 small copies of our own photographs (so the app's images load at the size shown) and updated the manifest. hor_001 and ulh_001 could not be downscaled (Pillow missing here); the daily photos.yml will take them. Nothing else changed. The two open app bugs are as before (Perth count waits on the reader; photo zoom is a UX row for Hidde).
