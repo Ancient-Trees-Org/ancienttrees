@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 night run, eighth attempt: nothing to take
+
+- Pulled, no claims standing, 0 READY leads, own research paused, `enrich.py --next` and `recognise.py --stuck` empty. pagegaps names only unknown-species rows and one Sydney park page (strict cut keeps it out of Google). The one red in health.py is the open Perth tree-count row, which waits for the reader to confirm the fix. Shipped 0 trees.
+
 ## 2026-12-20 reader judge: one new tree held to ask who took the photo
 
 - The Veteran Oak Tree in Eddington, Cambridge (sighting af296952): a broad veteran oak on a green among new flats, plainly worth a page. Held `doubt_photo`. The file came in at 1170 x 1157 px with no camera data, but the app sends camera photos at 1600 px, so this was a crop of a phone-width screenshot or a saved image. It also shows summer leaf in a December send. The standard mail asking whether they took it goes at the next knock (submission 2873). If they say yes, it goes live with its hand-placed pin as approximate.
