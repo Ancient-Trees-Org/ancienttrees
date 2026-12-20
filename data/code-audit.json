@@ -2305,9 +2305,10 @@
    "file": "site/src/lib/signin-js.ts",
    "summary": "A tab open for over an hour asks a signed-in person to sign in, and signing out on one device signs the account out on all",
    "first_seen": "2026-12-20",
-   "status": "open",
+   "status": "fixed",
    "found_by": "hidde",
-   "test": "scripts/pagecheck.py walk_stays_signed_in"
+   "test": "scripts/pagecheck.py walk_stays_signed_in",
+   "fixed_in": "444462605"
   },
   {
    "id": "ESC-2026-12-20-android-a-busy-server-or-a-hotel-s-wifi-",
@@ -2316,9 +2317,10 @@
    "file": "android/app/src/main/java/app/ancienttrees/account/Account.kt",
    "summary": "Android: a busy server or a hotel's wifi page signs the phone out (any 4xx counted as a refusal)",
    "first_seen": "2026-12-20",
-   "status": "open",
+   "status": "fixed",
    "found_by": "hidde",
-   "test": "android/app/src/test/java/app/ancienttrees/account/AccountTest.kt onlyTheServersOwnNoEndsASession"
+   "test": "android/app/src/test/java/app/ancienttrees/account/AccountTest.kt onlyTheServersOwnNoEndsASession",
+   "fixed_in": "444462605"
   }
  ]
 }
