@@ -2,6 +2,13 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 night run (19:47 window): crash answered, nothing to publish
+
+- Rung 2: the build 48 crash in `BottomSheet.homeIndicatorDepth` (2026-12-20 19:40) is a SIGKILL (10/9), the OS ending the process, same shape as the 12-08 kill on this build. The getter only reads the window's safe-area inset, so no code fix; answered in data/crash-fixes.json (no cause found, a repeat rings again; a Mac session can read the termination reason). No server cause.
+- The two open app bug rows stay held: Perth count waits on the reader, pinch-zoom discoverability is UX and Hidde's.
+- Rung 1: one new tree note (Faculty Glade Buckeye, "Chill secluded peaceful spot"), nothing for the closed list, marked read. Reader backlog empty.
+- Rungs 5 to 9: `leads.py --ready` 0, enrich nothing to do, `recognise.py --stuck` empty, `reader_words.py` 0 notes (3 mail sentences wait for the sender's yes), pagegaps shows 4 species and 1 park intro but no new page types are due while recovery holds. Own research is paused, so nothing was dispatched.
+
 ## 2026-12-20 session: where Android stutters, measured, nothing changed yet
 
 - **Why**: Play Console says 11.93% of Android sessions have too many frozen frames, against 1.95% at similar apps (Hidde: "Zoek het uit").
