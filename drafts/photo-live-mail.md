@@ -36,9 +36,7 @@ Under any of these mails, once, when it takes the reader to two photographed tre
 
 P.S. Bilbao is still looking for an ambassador, somebody who adds photos and keeps an eye on the list. Let us know if you're interested.
 
-From three trees in one place (since 2026-12-18) no P.S. and no tree ask, but this in the mail itself:
-
-Your photos are on the pages of four trees in Bilbao now, more than anybody else's. Would you like to be our ambassador for Bilbao? An ambassador adds photos, checks the facts and helps sharpen the list, whenever they have time, with a badge beside their name. If you'd like that, just reply to this mail.
+From three trees in one place (since 2026-12-18) no P.S. and no tree ask, but the full question in the mail itself: drafts/ambassador-mails.md, "The full question".
 
 
 ## LATER MAIL, several photos

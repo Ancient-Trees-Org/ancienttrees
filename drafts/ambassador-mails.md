@@ -198,3 +198,20 @@ place they asked for, the first one included.
 
 Ends "Hidde", like the other ambassador mails (Hidde, 2026-10-25). No App
 Store link (no link in any mail to a reader); "through the app" is enough.
+
+## The full question, from three trees in one place (2026-12-18, live on Hidde's "Zet live" of 2026-12-20)
+
+Sent once by ambassador.py --invite-scan, or as the one ask inside a "your tree is live" or "your photo is live" mail. The code holds the text: FULL_BODY in scripts/ambassador.py and ambassador_ask() in scripts/tree_approved.py. "More than anybody else's" only when true; "an ambassador" where the place has one already.
+
+Subject: Ambassador for Bilbao?
+
+Hi Anna,
+
+Your photos are on the pages of four trees in Bilbao now, more than anybody else's:
+(up to four links)
+
+Would you like to be our ambassador for Bilbao? An ambassador adds photos, checks the facts and helps sharpen the list, whenever they have time, with a badge beside their name. If you'd like that, just reply to this mail.
+
+Thanks for all of them,
+Hidde
+Ancient Trees
