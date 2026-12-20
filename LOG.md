@@ -2,6 +2,12 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 reader judge: a Melbourne oak photograph held for Hidde's eye
+
+- Nothing went live. A reader sent a fine whole-tree photograph of an English oak for The English Oak of the Abbotsford Convent (melbourne/mel_028), 38 m from the register point and matching the recognition line. Our only photograph of that tree looks straight up into the canopy and shows no single tree to compare with, and the blind second look could not tell whether they are the same tree. So it is held, and the question is in the digest (`ask_hidde.py`): if it is the same oak, it should become the main photograph.
+- For Hidde: the oak question in the digest. Our current mel_028 main photograph probably needs replacing whatever the answer, since it does not show the tree.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits or feedback. `reader_backlog.py --unjudged` was empty at the start and the end. The 12 old `lead` rows in _sightings.json are our own account's and September leads, untouched as before.
+
 ## 2026-12-20 night shift (Mac): app tests green, the website's red photo check traced to two photographs
 
 - Nothing changed in the product. The evening list was empty and the newest iOS and Android test runs on main are green, with no app code changed since, so no simulator was started. The part began at 05:47 instead of 03:00 and stopped at its time limit.
