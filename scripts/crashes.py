@@ -296,7 +296,7 @@ def group(diags, symbolicate=True):
                       if s["offset"] is not None else "(no %s frame)" % BINARY)
         s["symbol"] = symbol(s["binary"], s["uuid"], s["offset"]) if symbolicate else None
         s["fix"] = next((f for f in fixes if f.get("signature") == s["frame"]
-                         and str(f.get("build")) == s["build"]
+                         and s["build"] in [str(b) for b in (f.get("builds") or [f.get("build")])]
                          and f.get("kind", "crash") == s["kind"]), None)
         out.append(s)
     out.sort(key=lambda s: (-s["count"], s["last"]))

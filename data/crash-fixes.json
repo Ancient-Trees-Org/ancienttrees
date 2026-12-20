@@ -314,7 +314,7 @@
     },
     {
       "platform": "ios",
-      "signature": "static BottomSheet.homeIndicatorDepth.getter (BottomSheet.swift:446)",
+      "signature": "AncientTrees+0x18b020",
       "builds": [
         "48"
       ],

@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 night run (third attempt): the crash answer never matched, now does
+
+- The build 48 crash answer written earlier was keyed on the symbolicated name, but `crashes.py` matches the raw frame (`AncientTrees+0x18b020`) and the file's `build`, so health.py kept ringing after the answer. Signature fixed in data/crash-fixes.json and data/crash-replays.json; `crashes.py` now reads `builds` as well as `build`. health.py no longer rings the crash; `crash_ledger.py --check` green.
+- Shelf empty (no READY leads, 2 verified trees awaiting a writer in taiwan and wexford sit within 50 m of live trees or need no pass), own research paused. Open app bug rows unchanged (Perth count waits on the reader, pinch discoverability is Hidde's UX call). Nothing published.
+
 ## 2026-12-20 night run (second attempt, same window): nothing left to do
 
 - Pulled, no claims standing, `leads.py --ready` 0, `prepare.py --status` has no enrich work and own research is paused, `recognise.py --stuck` empty, `reader_words.py` 0 notes, reader backlog empty, no app crash open in 14 days (the build 48 SIGKILL was answered in the earlier attempt; health.py still shows it until the push lands).

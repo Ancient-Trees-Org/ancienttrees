@@ -157,7 +157,7 @@
       "id": "ios-sigkill-bottomsheet-getter",
       "platform": "ios",
       "what": "Build 48, 2026-12-20: SIGKILL (10/9) with BottomSheet.homeIndicatorDepth.getter as the nearest symbol; the getter only reads the key window's bottom safe-area inset. The operating system ended the process, same shape as the 2026-12-08 kill on this build.",
-      "signatures": [{"signature": "static BottomSheet.homeIndicatorDepth.getter (BottomSheet.swift:446)", "builds": ["48"]}],
+      "signatures": [{"signature": "AncientTrees+0x18b020", "builds": ["48"]}],
       "caught_by": ["ios:walk:StressWalk"],
       "not_reproducible": "An OS kill has no fault in our code to replay and the report carries no termination reason. A repeat on a later build rings again."
     }
