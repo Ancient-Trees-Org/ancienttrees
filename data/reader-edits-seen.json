@@ -1494,6 +1494,22 @@
     "species": null
    }
   },
+  "351a18b7-1e10-4eac-8b63-bbe2549ae9b9": {
+   "seen_at": "2026-12-20T15:26:43",
+   "tree": "bristol/bri_027",
+   "values": {
+    "age": null,
+    "girth_cm": 450,
+    "lat": 51.471683,
+    "lng": -2.554828,
+    "months": [
+     12
+    ],
+    "name": "European Beech in Bristol",
+    "note": "f9f87cf4b012277f",
+    "species": "European Beech"
+   }
+  },
   "35263410-988c-419f-9141-f49826a2f81c": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "tranekaer/tnk_001",
