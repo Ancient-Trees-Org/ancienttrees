@@ -20,6 +20,10 @@
 - The digest's photo questions now say who sent it, how long after the lead and how far from our pin (ask_hidde.py).
 - **A photograph that was not the reader's came off the Fortingall Yew**: it came in as a phone screenshot, and TinEye found the same picture on bbc.com from October 2023. The tree keeps its seven others.
 - Open: two more photographs that came in as phone screenshots (Oakville, Reelig Glen). TinEye knows neither, which proves nothing.
+## 2026-12-20 night run (11:35 UTC): checked, nothing to publish
+
+- Rung 1: reader backlog clear. Rung 2: health.py flagged the 11:07 deploy failure and 2 open app BUG rows. The log of the failed run was gone (`gh run view --log-failed`: log not found). The deploy on the newest head (50620267701) passed preflight, build, qa and the feed check; the Chrome step was still running when I stopped. The failure was most likely superseded. The open bug rows are the Perth count (waiting on the reader) and photo pinch (UX, waits on Hidde).
+- Own research is paused and prepare.py shows 0 READY leads, so no tree work. No pass dispatched, no tree added.
 
 ## 2026-12-20 session: the quality line worked through
 
