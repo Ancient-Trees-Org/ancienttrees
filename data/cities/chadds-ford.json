@@ -2,7 +2,7 @@
   "city": "Chadds Ford",
   "country": "United States",
   "status": "needs_curation",
-  "intro": "The Battle of Brandywine was fought around the Brandywine Sycamore on 11 September 1777, when it was already 168 years old by the reckoning of the college that later raised a seedling from its seed. It stands beside the Gideon Gilpin farmhouse, where the wounded Marquis de Lafayette had his leg dressed that day, and the battlefield grounds are free to walk. Six kilometres west, in the burial ground of Old Kennett Meetinghouse where the first shots were fired, stand a big eastern hemlock, a tulip tree five metres round, three northern white cedars and a yellow buckeye.",
+  "intro": "The Battle of Brandywine was fought around the Brandywine Sycamore on 11 September 1777, when it was already 168 years old by the reckoning of the college that later raised a seedling from its seed. It stands beside the Gideon Gilpin farmhouse, where the wounded Marquis de Lafayette had his leg dressed, and the battlefield grounds are free to walk. Six kilometres west, in the burial ground of Old Kennett Meetinghouse where the first shots were fired, stand a big eastern hemlock, a red oak, a tulip tree five metres round, three northern white cedars and a yellow buckeye.",
   "meta_description": "This sycamore was already 168 years old when the Battle of Brandywine was fought around it in 1777. It still stands by the Gilpin farmhouse.",
   "question_meta": "The Brandywine Sycamore, about 400 years old, stands beside the Gideon Gilpin House at Brandywine Battlefield Park in Chadds Ford, PA.",
   "question_answer": "The oldest tree in Chadds Ford is the Brandywine Sycamore, also called the Lafayette Sycamore, an American sycamore of roughly 400 years standing beside the Gideon Gilpin House in Brandywine Battlefield Park, off Baltimore Pike. Union County College, which grew a seedling from its seed in 1997, records the parent as dating from about 1609 and measuring 220 inches around and 111 feet tall, which made it 168 years old on the day of the battle in 1777. The farmhouse it stands beside is where the Marquis de Lafayette, shot through the leg, was taken to be treated. A 1987 bicentennial marker sits at its foot. The park grounds are free to walk; the house interior is seen on timed guided tours only.",
@@ -472,6 +472,84 @@
           "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
           "sighting_id": "1fdc06a1-0c7c-41df-a550-d078b3470a54-extra-3",
           "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-19 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
+        }
+      ]
+    },
+    {
+      "id": "cdf_006",
+      "name": "The Red Oak of Old Kennett Meetinghouse",
+      "species": "Northern Red Oak (Quercus rubra)",
+      "location": {
+        "address": "Old Kennett Meetinghouse burial ground, Baltimore Pike (US Route 1), Kennett Township near Chadds Ford, PA",
+        "latitude": 39.8714892534495,
+        "longitude": -75.6476846449524,
+        "neighbourhood": "Old Kennett Meetinghouse"
+      },
+      "story": "The first shots of the Battle of Brandywine were fired in this burial ground on 11 September 1777, and this red oak is about 4.9 metres round, as a visitor measured it, a big trunk for its kind. It stands among the graves of Old Kennett Meetinghouse beside the lane, near the eastern hemlock on our map. The tag on its trunk names it Quercus rubra, an oak of eastern North America and a member of the beech family. The Quaker meetinghouse beside it was first built in 1710.",
+      "how_to_recognise": "Beside the paved lane through the burial ground, near the eastern hemlock: one massive straight grey trunk with a flared base and deeply ridged bark, a small gravestone at its foot and a black name tag reading Red Oak on the bark.",
+      "access": "In the burial ground beside Old Kennett Meetinghouse on US Route 1, which the meeting keeps as a cemetery and arboretum. We do not know its opening hours; visit in daylight.",
+      "verified_sources": [
+        "https://en.wikipedia.org/wiki/Old_Kennett_Meetinghouse (Old Kennett Meetinghouse: Quaker meeting house first built in 1710 near Chadds Ford; the first shots of the Battle of the Brandywine were fired in the adjoining cemetery on 11 September 1777)",
+        "Tree tag on the trunk, put up by the keepers of the grounds, photographed by a reader on 2026-12-18 (Red oak, Quercus rubra)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "c4b9bdca-7783-42b6-8f13-0bc3448a4477",
+        "date": "2026-12-20"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "c4b9bdca-7783-42b6-8f13-0bc3448a4477",
+        "date": "2026-12-20",
+        "note": "The point the app sent with the photograph, with no record of how it was taken, so not counted as a GPS fix. It falls 21 m from the hemlock cdf_002, inside the burial ground, which fits the photograph."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-20 reader judge: sent by a reader through the app (sighting c4b9bdca-7783-42b6-8f13-0bc3448a4477) as a photograph of the eastern hemlock cdf_002, species given as 'Northern Red Oak', girth 490 cm, a note praising the tree. Judged other_tree for cdf_002 and live as its own tree. Same account as cdf_001's photographs and cdf_002 to cdf_005, so plainly theirs. Photograph viewed: the whole tree from the burial ground, one massive straight grey trunk with a flared base and ridged bark rising into a broad bare crown of upswept limbs, gravestones and the paved lane around it, a dark conifer behind on the right, bright winter daylight, colour. Further photographs: the trunk with its tag, and the lower trunk with a person beside it for scale. Tree tag on the trunk, photographed by a reader on 2026-12-18: 'RED OAK / Quercus rubra - Eastern [last word hidden by the nail] / Beech Family - Fagaceae'. No register entry within 100 m. Published under the closed list for a reader's tree (Hidde, 2026-11-17). Girth is the reader's and stays in the story.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/cdf_006-red-oak-of-old-kennett-meetinghouse.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date, kept by the app",
+        "source": "contributor",
+        "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
+        "sighting_id": "c4b9bdca-7783-42b6-8f13-0bc3448a4477",
+        "season_seen": "bare",
+        "note": "Photographed by a reader and sent through the app (2026-12-18); viewed and approved on 2026-12-20: the whole tree from the burial ground, one massive straight grey trunk with a flared base and ridged bark rising into a broad bare crown of upswept limbs, gravestones and the paved lane around it, a dark conifer behind on the right, bright winter daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/cdf_006-the-red-oak-of-old-kennett-meetinghouse-c4b9bdca-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
+          "sighting_id": "c4b9bdca-7783-42b6-8f13-0bc3448a4477-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-20 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "sign_subject": true
+        },
+        {
+          "url": "https://ancienttrees.app/photos/cdf_006-the-red-oak-of-old-kennett-meetinghouse-c4b9bdca-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 900,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
+          "sighting_id": "c4b9bdca-7783-42b6-8f13-0bc3448a4477-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-20 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
           "season_seen": "bare"
         }
       ]

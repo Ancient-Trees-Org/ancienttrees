@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 reader judge: a red oak at Old Kennett Meetinghouse
+
+- **New tree live: The Red Oak of Old Kennett Meetinghouse** (chadds-ford/cdf_006). The reader who sent the hemlock, tulip tree, cedars and buckeye there sent this one through the app as a photo of the hemlock (cdf_002). The photo shows a different tree: a bare oak with a "Red Oak, Quercus rubra" tag on its trunk. So the hemlock keeps its page, and the oak is now a tree of its own. The lead photo shows the whole tree in winter. The trunk-with-tag photo is in the gallery, marked as a sign. The view of the base is in the gallery too, after a check that it shows the same trunk. The 4.9 m girth is the reader's own measurement and the story says so. The pin is approximate because the app did not say how its point was taken; it is 21 m from the hemlock. The Chadds Ford intro now names the oak (99 words). The app title is done in all seven languages.
+- Nothing else was waiting: no copyright notices, open reports, note checks, reader edits or feedback. The 12 `lead` rows with no hold in _sightings.json are our own account's photos (`mine`), so they were left alone. `reader_backlog.py --unjudged` read 0 at the start and the end. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-20 night run, eighth attempt: nothing to ship
 
 - No claims, 0 READY leads, prepare.py shows only stale published files plus Taiwan and Wexford (1 each, not worth a pass). Own research paused. Quality line: Web red on "photographs look soft, oversized or broken" (photos-live.yml); `photocheck.py --live` cannot run here (no playwright), so it needs a session on the Mac or the daily photos workflow to name the files. iOS orange: the same two open app bug rows. Nothing published.

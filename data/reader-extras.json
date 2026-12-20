@@ -4219,6 +4219,31 @@
    },
    "tree": "valley-forge/vfg_001"
   },
+  "c4b9bdca-7783-42b6-8f13-0bc3448a4477": {
+   "extras": {
+    "1": {
+     "date": "2026-12-20",
+     "file": "cdf_006-the-red-oak-of-old-kennett-meetinghouse-c4b9bdca-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-20",
+     "file": "cdf_006-the-red-oak-of-old-kennett-meetinghouse-c4b9bdca-x2.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "cannot_tell_why": "sign"
+    },
+    "2": {
+     "feature": "the flared base of the single straight trunk, broad buttress on the left, with the small square gravestone touching it",
+     "in_new": "lower trunk, centre",
+     "in_old": "trunk base, centre of the frame"
+    }
+   },
+   "tree": "chadds-ford/cdf_006"
+  },
   "c4c911de-781d-4234-998d-c5c657a9c223": {
    "extras": {
     "1": {

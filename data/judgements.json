@@ -46,6 +46,52 @@
    "agreed": null
   },
   {
+   "id": "sight:c4b9bdca-7783-42b6-8f13-0bc3448a4477",
+   "seen": "2026-12-20",
+   "kind": "photo of a tree we map",
+   "tree": "The Eastern Hemlock of Old Kennett Meetinghouse",
+   "city": "Chadds Ford",
+   "species": "Eastern Hemlock (Tsuga canadensis)",
+   "photo": "out/sightings/c4b9bdca-7783-42b6-8f13-0bc3448a4477.jpg",
+   "reader_note": "This great red oak towers like matriarch over all the splendid trees of the cemetery arboretum of the Old Kennett Friends Meetinghouse.",
+   "reader_girth_cm": 490,
+   "match": "distance",
+   "distance_m": 21,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Eastern Hemlock (Tsuga canadensis)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a big bare red oak with a Red Oak tag, not the hemlock it was sent for (other_tree). It is now its own tree, chadds-ford/cdf_006, with this photograph as the lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:c4b9bdca-7783-42b6-8f13-0bc3448a4477",
+   "seen": "2026-12-20",
+   "kind": "a tree we do not map",
+   "tree": "",
+   "city": "Chadds Ford",
+   "species": "Northern Red Oak",
+   "photo": "p_3bb2d9b77f839015a3f92de9/C4B9BDCA-7783-42B6-8F13-0BC3448A4477.jpg",
+   "reader_note": "This great red oak towers like matriarch over all the splendid trees of the cemetery arboretum of the Old Kennett Friends Meetinghouse.",
+   "reader_girth_cm": 490,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Northern Red Oak"
+   },
+   "verdict": "publish",
+   "reason": "Live as chadds-ford/cdf_006, The Red Oak of Old Kennett Meetinghouse: the whole tree in winter, one massive straight trunk in the burial ground where the Battle of Brandywine began, a tag naming Quercus rubra, the reader's 4.9 m girth. Somewhat special, photo, placeable inside the burial ground; pin approximate.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:5d7c084e-0d59-4c25-9e03-3ea433d1eb3d",
    "seen": "2026-12-19",
    "kind": "a tree we do not map",

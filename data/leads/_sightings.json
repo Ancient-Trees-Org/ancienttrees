@@ -22199,6 +22199,34 @@
    "seen": "2026-12-20",
    "judged": "2026-12-20",
    "published_as": "nashville/nsh_009"
+  },
+  {
+   "sighting_id": "c4b9bdca-7783-42b6-8f13-0bc3448a4477",
+   "user_id": "p_3bb2d9b77f839015a3f92de9",
+   "mine": false,
+   "name": "",
+   "species": "Northern Red Oak",
+   "age": null,
+   "girth_cm": 490,
+   "girth_hugs": null,
+   "note": "This great red oak towers like matriarch over all the splendid trees of the cemetery arboretum of the Old Kennett Friends Meetinghouse.",
+   "latitude": 39.8714892534495,
+   "longitude": -75.6476846449524,
+   "near": "Chadds Ford",
+   "photo": "p_3bb2d9b77f839015a3f92de9/C4B9BDCA-7783-42B6-8F13-0BC3448A4477.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/c4b9bdca-7783-42b6-8f13-0bc3448a4477-extra-1.jpg",
+    "out/sightings/c4b9bdca-7783-42b6-8f13-0bc3448a4477-extra-2.jpg"
+   ],
+   "nearest_published_m": 21,
+   "sent_for": "cdf_002",
+   "status": "published",
+   "why": "Photograph viewed 2026-12-20: the whole tree from the burial ground, one massive straight grey trunk with a flared base and ridged bark rising into a broad bare crown of upswept limbs, gravestones and the paved lane around it, a dark conifer behind on the right, bright winter daylight, colour. Sent for cdf_002 but another tree; live as chadds-ford/cdf_006 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-20",
+   "judged": "2026-12-20",
+   "published_as": "chadds-ford/cdf_006"
   }
  ]
 }
