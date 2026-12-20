@@ -6898,6 +6898,22 @@
     "species": "Olea europea"
    }
   },
+  "e3785b1a-6b6e-4ec0-8578-387b31545900": {
+   "seen_at": "2026-12-20T21:22:26",
+   "tree": "bouillante/bou_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 16.113926,
+    "lng": -61.741241,
+    "months": [
+     12
+    ],
+    "name": "A tree in Bouillante",
+    "note": null,
+    "species": null
+   }
+  },
   "e3a8490f-a98d-4057-8fc9-337d12c0132b": {
    "seen_at": "2026-12-19T13:59:14",
    "tree": "budapest/bud_016",
