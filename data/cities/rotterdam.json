@@ -4,7 +4,7 @@
   "status": "needs_curation",
   "oldest_tree_id": "rot_001",
   "intro": "Rotterdam's old trees are survivors first and monuments second. The German bombing of May 1940 erased most of the city centre in a single night, and the soft, subsiding soil across much of the region shortens most trees' working lives regardless of what happens above ground; the city has barely 3,000 monumental trees against 600,000 total. What remains earned its place the hard way: a plane that predates the park built around it, another that survived the exact firestorm that flattened everything nearby, a coronation linden, a beech that watched the shipping elite build their street.",
-  "meta_description": "Rotterdam's oldest trees survived what the city itself often didn't: the 1940 bombing, the 1953 flood, a canal redesign. 17 verified locations.",
+  "meta_description": "Rotterdam's oldest trees survived what the city itself often didn't: the 1940 bombing, the 1953 flood, a canal redesign. 18 verified locations.",
   "question_answer": "Rotterdam's oldest tree is the Plane of het Park, standing since around 1800, before landscape architects Jan David and Louis Paul Zocher designed the park around it in 1852. At roughly 226 years old, it has survived both the 1940 bombing that destroyed much of the city centre and the 1953 flood that put het Park itself underwater.",
   "question_meta": "A plane tree older than the park around it, standing since 1800, survived the 1940 bombing and the 1953 flood. Rotterdam's oldest, plus sixteen more.",
   "question_context": "Rotterdam's tree ages tell a story most Dutch cities don't have to tell: almost everything old here either predates the 20th century's two great disasters or was planted afterward to replace what didn't survive them. The Park Plane and the Breitenbach Plane both cleared the German bombing of 14 May 1940 that flattened the historic centre a short walk from each of them, and the Park Plane cleared a second disaster besides, the 1953 flood that put much of the park underwater for weeks. That double survival is the actual basis for calling it Rotterdam's oldest confirmed tree rather than simply its most storied one; several other candidates are old enough to be plausible rivals but lack a comparably documented history reaching back before 1900. The Wilhelmina Linden and the Koningin Emmaplein Beech are both younger by a wide enough margin, planted within a few decades of each other in the 1890s, that the ranking among Rotterdam's oldest three genuinely rests on the two 19th-century-or-earlier planes rather than any of the turn-of-the-century additions.",
@@ -717,6 +717,50 @@
       },
       "photos": [],
       "verify_notes": "Register only (LRMB nr 1692083, status 3, owner religious body, visitable ja, visible onbekend, setting agrarisch). Register history: planted 1901 by gardener Voorhorst after the new Grote Kerk of Overschie was finished, assumed 5 to 7 years old then, so circa 130 years; a second specimen lost to strong westerly wind; the old medieval church burned after a lightning strike in 1899; the tree is very well visible from the public road, about six metres from the Overschiese Dorpsstraat (opposite no. 100). No independent second source found; lifecheck OLD (2021), so alive is thin and the page says so. Pin is the register coordinate, not checked on aerial imagery: approximate. Written from READY lead 'Bruine beuk Overschie' (data/leads/rotterdam.json) 2026-10-20; nearest live Rotterdam tree is rot_012 at 3.5 km, so not a duplicate."
+    },
+    {
+      "id": "rot_019",
+      "name": "The Wingnut on the Statensingel",
+      "species": "Caucasian Wingnut (Pterocarya fraxinifolia)",
+      "location": {
+        "address": "East end of the Statensingel, Blijdorp, Rotterdam-Noord",
+        "latitude": 51.9293318803033,
+        "longitude": 4.46554906259225,
+        "neighbourhood": "Blijdorp"
+      },
+      "story": "A Caucasian wingnut on the bank where the Statensingel ends in Rotterdam's Blijdorp, its heavy limbs reaching out low over the path and the water. The species comes from the riverside forests of the Caucasus and northern Iran and grows best with its roots near water, as this one has them.",
+      "how_to_recognise": "On the bank by the pond: a short, thick, furrowed trunk that splits low into many heavy limbs spreading sideways, one with an open hollow, a weeping willow and a small island in the water behind it.",
+      "access": "Free. On a public waterside path in Blijdorp.",
+      "verified_sources": [],
+      "found_by_reader": {
+        "sighting_id": "b9c62447-571e-4963-987e-54a6569653c7",
+        "date": "2026-12-20"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "b9c62447-571e-4963-987e-54a6569653c7",
+        "date": "2026-12-20",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-20 reader judge: sent by a reader through the app (b9c62447-571e-4963-987e-54a6569653c7). Photograph viewed: a big bare tree on a waterside path: a short, thick, furrowed trunk splitting low into many heavy limbs that reach out sideways over the bank, one limb with an open hollow, a few strings of old winged fruit still hanging; a pond with a small island and a weeping willow behind, 1930s brick flats across the water, overcast winter daylight, colour. Pin placed by hand; OpenStreetMap puts it at the east end of the Statensingel, Blijdorp. No register entry within 100 m (corroborate.py). Species as the reader named it; the hanging winged fruit strings and furrowed bark fit a wingnut. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Caucasian Wingnut in Rotterdam', species 'Caucasian Wingnut', no age, no girth.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/rot_019-wingnut-statensingel.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_88c227c08e0a1f0a0515622c",
+        "sighting_id": "b9c62447-571e-4963-987e-54a6569653c7",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "sign_subject": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-20, through the app); viewed and approved on 2026-12-20: a big bare tree on a waterside path: a short, thick, furrowed trunk splitting low into many heavy limbs that reach out sideways over the bank, one limb with an open hollow, a few strings of old winged fruit still hanging; a pond with a small island and a weeping willow behind, 1930s brick flats across the water, overcast winter daylight, colour. Not an open licence: ask before reuse elsewhere."
+      }
     }
   ]
 }

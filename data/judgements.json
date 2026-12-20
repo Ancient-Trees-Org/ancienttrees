@@ -187,6 +187,78 @@
    "agreed": null
   },
   {
+   "id": "sight:5c5b9ca0-9477-44cf-98da-bb0769ed1efe",
+   "seen": "2026-12-20",
+   "kind": "photo of a tree we map",
+   "tree": "The Ahuehuete of the Parterre",
+   "city": "Madrid",
+   "species": "Montezuma Cypress (Taxodium mucronatum)",
+   "photo": "out/sightings/5c5b9ca0-9477-44cf-98da-bb0769ed1efe.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 65,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Montezuma Cypress (Taxodium mucronatum)"
+   },
+   "verdict": "hold",
+   "reason": "Photograph viewed: a tall drooping evergreen crown behind clipped topiary in the Parterre; trunk hidden, so neither judge could match it to the fenced ahuehuete on the page (blind look: cannot_tell). Held; asked of Hidde in the digest (ask_hidde.py).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:c1329a9b-7599-4363-84e1-3f06679dcfa5",
+   "seen": "2026-12-20",
+   "kind": "photo of a tree we map",
+   "tree": "The Marylebone Elm",
+   "city": "London",
+   "species": "Huntingdon Elm (Ulmus x hollandica 'Vegeta')",
+   "photo": "out/sightings/c1329a9b-7599-4363-84e1-3f06679dcfa5.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 19,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Huntingdon Elm (Ulmus x hollandica 'Vegeta')"
+   },
+   "verdict": "hold",
+   "reason": "Photograph viewed: a tall bare street tree behind railings on Marylebone High Street; same setting as our lead, but no limb, fork or scar matched in both (blind look: cannot_tell). Held; asked of Hidde in the digest (ask_hidde.py).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:b9c62447-571e-4963-987e-54a6569653c7",
+   "seen": "2026-12-20",
+   "kind": "a tree we do not map",
+   "tree": "Caucasian Wingnut in Rotterdam",
+   "city": null,
+   "species": "Caucasian Wingnut",
+   "photo": "p_88c227c08e0a1f0a0515622c/B9C62447-571E-4963-987E-54A6569653C7.jpg",
+   "reader_note": "Dikke, enorm robuuste takken en een prachtig uitzicht over de plas",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Caucasian Wingnut"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a big old wingnut by the water at the east end of the Statensingel, Blijdorp, a short thick trunk splitting low into heavy limbs spreading over the bank. Somewhat special in its setting; pin placed by hand, approximate. Live as rotterdam/rot_019.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:5d7c084e-0d59-4c25-9e03-3ea433d1eb3d",
    "seen": "2026-12-19",
    "kind": "a tree we do not map",

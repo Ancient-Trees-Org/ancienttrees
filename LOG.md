@@ -2,6 +2,13 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 reader judge: a Rotterdam wingnut live, two photographs of mapped trees asked of Hidde
+
+- Live: **The Wingnut on the Statensingel** (rotterdam/rot_019), a big low-limbed Caucasian wingnut by the water at the east end of the Statensingel in Blijdorp. It is the reader's photograph, with a hand-placed pin marked approximate. Titles are in all seven languages, and the meta now says 18 locations.
+- Held: two app photographs, one for the Madrid ahuehuete (mad_001; the trunk is hidden behind topiary) and one for the Marylebone Elm (lon_014; bare winter crown from another angle). Neither my look nor the blind look could match a part of the tree, so both are in the digest via `ask_hidde.py` and stay held until he answers.
+- For Hidde: two side-by-side photo questions in the digest (Madrid ahuehuete, Marylebone Elm).
+- No copyright notices, reports, note checks, reader edits or feedback were open. `reader_backlog.py --unjudged` was empty at the start and the end.
+
 ## 2026-12-20 night run, fifth attempt (window from 10:08 UTC): nothing shipped
 
 - `prepare.py`: enrich nothing to do, 0 READY leads, own research paused. `health.py` is red only on the same two open app BUG rows: Perth count (fix and test in, waits for the reader to confirm) and photo-viewer discoverability (a visible UX change, Hidde's call). Reader backlog empty. Press stays quiet until 2027-01-05. Nothing dispatched; did nothing useful to the product.
