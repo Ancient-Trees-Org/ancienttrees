@@ -4080,6 +4080,279 @@
         "The Olympic Park Ginkgo"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_88c227c08e0a1f0a0515622c",
+      "place_slug": "rotterdam",
+      "place_name": "Rotterdam",
+      "date": "2026-12-20",
+      "trees": [
+        "The Wingnut on the Statensingel"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_2b760ccfef19d83856c999e0",
+      "place_slug": "barcelona",
+      "place_name": "Barcelona",
+      "date": "2026-12-20",
+      "trees": [
+        "The Silk Tree of the Ciutadella",
+        "The Palms of Casa de la Misericordia",
+        "The Casuarina of the Cascada",
+        "The Mexican Oak of the Ciutadella",
+        "The Osage Orange of the Ciutadella",
+        "The London Plane of the Ciutadella",
+        "The Japanese Cheesewood of the Ciutadella",
+        "The Oriental Plane of Placa de la Universitat",
+        "The Pepper Tree of Carrer Joaquim Blume",
+        "The Osage Orange of Carrer Maria Montessori",
+        "The Japanese Pagoda Tree of Carrer de la Guardia Urbana",
+        "The Roped Black Locust of the Ciutadella"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_c9d7d7122bebe14afd5b82d4",
+      "place_slug": "copenhagen",
+      "place_name": "Copenhagen",
+      "date": "2026-12-20",
+      "trees": [
+        "Skovfogedegen",
+        "The Oak on the Footpath in Birkerød",
+        "The Oak on Its Roots in Birkerød",
+        "The Village Tree by the Thatched House in Birkerød",
+        "The Copper Beech over the Pavement in Birkerød",
+        "The Twin-Stemmed Lime by Birkerød Skole",
+        "The Leaning Oak on the Birkerød School Path"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_e8dba228047f1ba460227fd8",
+      "place_slug": "london",
+      "place_name": "London",
+      "date": "2026-12-20",
+      "trees": [
+        "The Totteridge Yew",
+        "The Royal Oak",
+        "The Fulham Palace Oak",
+        "Barney the Plane",
+        "The Ravenscourt Park Baobab Plane",
+        "The Ravenscourt Park Tree of Heaven",
+        "The Windrush Square Plane"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_d42d3c9b7daed4f25e083164",
+      "place_slug": "melbourne",
+      "place_name": "Melbourne",
+      "date": "2026-12-20",
+      "trees": [
+        "The Algerian Oak of the Botanic Gardens",
+        "The Bunya Pine by the Garden Road",
+        "The Moreton Bay Fig Hung with Roots",
+        "The Bunya Pine with Branches to the Ground",
+        "The Montezuma Cypress of Fern Gully"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_bf153bcf4fc94c08df63eab0",
+      "place_slug": "naples",
+      "place_name": "Naples",
+      "date": "2026-12-20",
+      "trees": [
+        "The Camphor of the Royal Orchard",
+        "The Downy Oak of Capodimonte",
+        "The Three Black Pines of Capodimonte",
+        "The Evergreen Oak at the Orchard Gate"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_02edf756ac8c1a596232f1a1",
+      "place_slug": "florianopolis",
+      "place_name": "Florianópolis",
+      "date": "2026-12-20",
+      "trees": [
+        "The Plaque Tree on the Shore of Ribeirão da Ilha",
+        "The Fig of the Hanging Roots in Coqueiros",
+        "The Fan Palm above the Horto Trail",
+        "The Fig of Praça XV"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_da3da5a4ed100473ae2ad2cf",
+      "place_slug": "split",
+      "place_name": "Split",
+      "date": "2026-12-20",
+      "trees": [
+        "The Hajdukova Murva (Hajduk's Mulberry)",
+        "The Ginkgo of Đardin",
+        "The Black Walnut of Đardin",
+        "The Cypress of Šimun Tudor"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_a52c97c9ecd3468c7f9a998f",
+      "place_slug": "los-angeles",
+      "place_name": "Los Angeles",
+      "date": "2026-12-20",
+      "trees": [
+        "The Huntington Rose Garden Kauri",
+        "Library Park Fig",
+        "The Chinese Garden Live Oak",
+        "The Moreton Bay Fig by the White Mansion"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_2448241466ccb6b6bfbed516",
+      "place_slug": "copenhagen",
+      "place_name": "Copenhagen",
+      "date": "2026-12-20",
+      "trees": [
+        "The Weeping Beech of Assistens",
+        "The Plane Tree of Gråbrødre Torv",
+        "The Yews over the Henrichsen Grave"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_53b5a350aca5fce36f859ffc",
+      "place_slug": "istanbul",
+      "place_name": "Istanbul",
+      "date": "2026-12-20",
+      "trees": [
+        "The Taşlı Çınar",
+        "The Gülhane London Plane",
+        "The Gülhane Nettle Tree"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_f7e53d17b9a7a7c4a1afc72f",
+      "place_slug": "glasgow",
+      "place_name": "Glasgow",
+      "date": "2026-12-20",
+      "trees": [
+        "The Suffragette Oak",
+        "The Argyle Street Ash",
+        "The Red Conifer by the Pond"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_208e853a0292b8f518700a87",
+      "place_slug": "melbourne",
+      "place_name": "Melbourne",
+      "date": "2026-12-20",
+      "trees": [
+        "The Finer Holm Oak of Edinburgh Gardens",
+        "The Remnant River Red Gum of Edinburgh Gardens",
+        "The Gum by the Edinburgh Gardens Skate Bowl"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_d08befbb4870fc0971e550d1",
+      "place_slug": "mangaluru",
+      "place_name": "Mangaluru",
+      "date": "2026-12-20",
+      "trees": [
+        "The Rain Tree of Bolar",
+        "The Tree House Rain Tree of the Netravati Promenade",
+        "The Root Curtain Banyan of Bolar"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_0ff8aaa6b520db6499506ff3",
+      "place_slug": "verona",
+      "place_name": "Verona",
+      "date": "2026-12-20",
+      "trees": [
+        "The Cedar of Piazza Bra",
+        "The Ginkgo of Piazza Indipendenza",
+        "The Golden Tree by the Flagpoles"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_1930a537941dd45cebc49579",
+      "place_slug": "london",
+      "place_name": "London",
+      "date": "2026-12-20",
+      "trees": [
+        "The Marylebone Elm",
+        "The Inner Temple Mulberry",
+        "The Hollow Beech of Hampstead Heath"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_81c58c51dd7f98c91361dc6c",
+      "place_slug": "paris",
+      "place_name": "Paris",
+      "date": "2026-12-20",
+      "trees": [
+        "The Cedar of Jussieu",
+        "The Twisted Beech of Square des Arenes de Lutece",
+        "The Bur Oak by the Cuvier Gate"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_064cc750d7e96fa90046487e",
+      "place_slug": "bingley",
+      "place_name": "Bingley",
+      "date": "2026-12-20",
+      "trees": [
+        "The Old Beech of St Ives Estate",
+        "The Forked Beech of St Ives",
+        "The Atlas Cedar of St Ives"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_68e3fe2f2c08d678d123d61f",
+      "place_slug": "melbourne",
+      "place_name": "Melbourne",
+      "date": "2026-12-20",
+      "trees": [
+        "The Water Gum that Reaches Out",
+        "The Leaning Fig over the Boardwalk",
+        "The Whomping Willow Coral Tree"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_a30725b92f30d3f70303155e",
+      "place_slug": "toronto",
+      "place_name": "Toronto",
+      "date": "2026-12-20",
+      "trees": [
+        "The Dawn Redwood of Kew Gardens",
+        "The Pine of Ashbridges Bay",
+        "The Low-Armed Pine near Ashbridges Bay"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_230ca0c6269992f101ed0a8d",
+      "place_slug": "vienna",
+      "place_name": "Vienna",
+      "date": "2026-12-20",
+      "trees": [
+        "The Chestnut Avenue of the Hauptallee",
+        "The Alois-Drasche-Park Beech",
+        "The Waldmüllerpark Wingnuts"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
     }
   ],
   "requested": [
