@@ -2,6 +2,12 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 night shift (Mac): app tests green, the website's red photo check traced to two photographs
+
+- Nothing changed in the product. The evening list was empty and the newest iOS and Android test runs on main are green, with no app code changed since, so no simulator was started. The part began at 05:47 instead of 03:00 and stopped at its time limit.
+- **Still broken: photos-live.yml, red on 12-18 and 12-19.** In the 12-19 run two photographs fail. daintree/dtr_001 is blurry in the Feed: its lead is a reader's 194 by 260 pixel file, lead since 12-03 because a posing man dominates the other photo. It needs the reader's original or the 1200 by 1600 photo back in the Feed. kennett-square/kns_001 loads a 489 KB file in a small home page card on desktop; the cause is not found, start at site/src/lib/visitors-row-js.ts line 54 (the 400 px copy under feed/s/).
+- The same check skipped the London pin card on phone and desktop (not there within 10 seconds), so that photograph goes unmeasured. Not looked into.
+
 ## 2026-12-20 reader judge: a red oak at Old Kennett Meetinghouse
 
 - **New tree live: The Red Oak of Old Kennett Meetinghouse** (chadds-ford/cdf_006). The reader who sent the hemlock, tulip tree, cedars and buckeye there sent this one through the app as a photo of the hemlock (cdf_002). The photo shows a different tree: a bare oak with a "Red Oak, Quercus rubra" tag on its trunk. So the hemlock keeps its page, and the oak is now a tree of its own. The lead photo shows the whole tree in winter. The trunk-with-tag photo is in the gallery, marked as a sign. The view of the base is in the gallery too, after a check that it shows the same trunk. The 4.9 m girth is the reader's own measurement and the story says so. The pin is approximate because the app did not say how its point was taken; it is 21 m from the hemlock. The Chadds Ford intro now names the oak (99 words). The app title is done in all seven languages.
