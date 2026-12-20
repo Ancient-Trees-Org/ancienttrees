@@ -67,6 +67,19 @@ public enum WebLink {
         return id.uuidString.lowercased()
     }
 
+    /// WHICH WEEKLY MAIL, AND WHICH PART OF IT, opened the app (Hidde,
+    /// 2026-12-20, "Ja, bouw het"): the mail's links carry the issue's day and
+    /// the part tapped, never who. Nil for any other link. The website counts
+    /// the same as mail_arrived (Base.astro), Android the same as here.
+    public static func mail(_ comps: URLComponents) -> [String: String]? {
+        func q(_ n: String) -> String { comps.queryItems?.first(where: { $0.name == n })?.value ?? "" }
+        let issue = q("utm_campaign"), spot = q("utm_content")
+        guard q("utm_source") == "weekly",
+              issue.range(of: "^[0-9]{4}-[0-9]{2}-[0-9]{2}$", options: .regularExpression) != nil,
+              spot.range(of: "^[a-z-]{1,20}$", options: .regularExpression) != nil else { return nil }
+        return ["issue": issue, "spot": spot]
+    }
+
     /// The seven translated sites live under a prefix; the screens are the same.
     public static let languages: Set<String> = ["de", "es", "fr", "it", "nl", "pt", "ja"]
 

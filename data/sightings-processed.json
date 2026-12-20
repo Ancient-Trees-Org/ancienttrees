@@ -12651,6 +12651,19 @@
   "79eae424-cbc5-453d-b5ca-e174aa942e7e": {
    "outcome": "published",
    "date": "2026-12-20"
+  },
+  "401ade6e-89ac-4cce-9878-ddd5d68cfc42": {
+   "outcome": "published",
+   "date": "2026-12-20",
+   "tree_id": "mad_019",
+   "reason": "Another eucalyptus than mad_019: a massive tree with a broad heavy crown on thick spreading limbs and a roped-off base, where our page shows a slim upright trunk with a narrow crown. Blind look agrees (no). Judged as a new tree.",
+   "pin_checked": "2026-12-20"
+  },
+  "498f5f9e-9c3b-41d9-a3af-ec26a7207634": {
+   "outcome": "held",
+   "date": "2026-12-20",
+   "tree_id": "lon_001",
+   "reason": "Sent from our own UI-test account for the Totteridge Yew: the photograph shows a great camphor on a mound behind a wooden fence, not a yew; the coordinate is the test phone's default point in Amsterdam. Test data."
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

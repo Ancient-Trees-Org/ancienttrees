@@ -51,6 +51,16 @@ object WebLink {
     /** The weekly mail's heart, ?like=<photo id> on a tree's page (Kit/WebLink.swift like). */
     fun like(query: Map<String, String>): String? = query["like"]?.takeIf { UUID.matches(it) }?.lowercase()
 
+    /** Which weekly mail and which part of it opened the app, never who (Kit/WebLink.swift mail). */
+    fun mail(query: Map<String, String>): Map<String, String>? {
+        val issue = query["utm_campaign"].orEmpty()
+        val spot = query["utm_content"].orEmpty()
+        val ours = query["utm_source"] == "weekly" && ISSUE.matches(issue) && SPOT.matches(spot)
+        return if (ours) mapOf("issue" to issue, "spot" to spot) else null
+    }
+    private val ISSUE = Regex("^[0-9]{4}-[0-9]{2}-[0-9]{2}$")
+    private val SPOT = Regex("^[a-z-]{1,20}$")
+
     /** The parts of a link this needs, so a test on the build machine needs no Android. */
     fun parse(path: String, query: Map<String, String>, fragment: String?, lookup: Lookup): LinkTarget? {
         var parts = path.split("/").filter { it.isNotEmpty() }
