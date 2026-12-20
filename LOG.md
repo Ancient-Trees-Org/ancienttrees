@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 night run, fourth attempt: same result
+
+- Pulled, no claims, 0 READY, prepare.py status: enrich nothing, own research paused, stale research files only. Health red only on the two open app BUG rows (Perth count unreproduced, photo viewer discoverability a visible change), neither doable from this runner. Shipped nothing.
+
 ## 2026-12-20 night run, third attempt: same result
 
 - Re-ran the ladder: no claims, 0 READY, enrich nothing, recognise and pagegaps empty, own research paused. Health red only on the same two app BUG rows (Perth count, photo viewer discoverability), both waiting on someone else. Shipped nothing, dispatched nothing.
