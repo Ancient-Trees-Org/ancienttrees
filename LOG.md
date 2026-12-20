@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 night run, fourth attempt: same finding, nothing shipped
+
+- Pulled, no claims, 0 READY leads, `--pending` still only stale, duplicate or id-clash files (wexford and taiwan under the floor or duplicate). Also checked recognise --stuck (0), reader_words (0 notes waiting; 3 mail sentences wait for the sender's yes), pagegaps (species pages stay noindex under the strict cut; one park page, Sydney, is a new-page call for Hidde). Open app BUG rows unchanged: Perth count waits on the reader, the photo-viewer discoverability is a visible UX change for Hidde. Nothing dispatched; did nothing useful to the product.
+
 ## 2026-12-20 night run, third attempt: same finding, nothing shipped
 
 - Pulled, no claims, 0 READY leads, every `--pending` file stale or duplicate, enrich nothing to do, reader backlog empty, health's only red is the two open app BUG rows (one fixed and waiting on the Perth reader, one a visible UX change that waits for Hidde). Own research is paused, so nothing was dispatched. Did nothing useful to the product this attempt.
