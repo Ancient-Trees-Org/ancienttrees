@@ -423,6 +423,56 @@
    "agreed": null
   },
   {
+   "id": "sight:0360bfec-fc34-45f1-8119-70e2e6a097c2",
+   "seen": "2026-12-20",
+   "kind": "photo of a tree we map",
+   "tree": "Sunken Lawn Dawn Redwood, Bute Park",
+   "city": "Cardiff",
+   "species": "Dawn Redwood (Metasequoia glyptostroboides)",
+   "photo": "out/sightings/0360bfec-fc34-45f1-8119-70e2e6a097c2.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 26,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Dawn Redwood (Metasequoia glyptostroboides)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the whole dawn redwood on the Sunken Lawn, fluted buttressed trunk, rust needles in December; first photograph on the page, pin moved 26 m to the reader's fix.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:729869af-aecb-4eb1-8d34-423fb34676c9",
+   "seen": "2026-12-20",
+   "kind": "a tree we do not map",
+   "tree": "Stone Pine",
+   "city": null,
+   "species": "Stone Pine",
+   "photo": "p_43a47f94358ae2463dce6b40/729869AF-AECB-4EB1-8D34-423FB34676C9.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 1500,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Stone Pine"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a big stone pine leaning over a garden terrace in Taormina; live as taormina/tao_001, hand-placed pin approximate, access unknown and said so; the reader's 15 m girth left off as a likely slip.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:5d7c084e-0d59-4c25-9e03-3ea433d1eb3d",
    "seen": "2026-12-19",
    "kind": "a tree we do not map",

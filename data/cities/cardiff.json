@@ -432,8 +432,8 @@
       "height_m": 25,
       "location": {
         "address": "South edge of the Sunken Lawn, Bute Park, Cardiff CF10 3ER",
-        "latitude": 51.48573,
-        "longitude": -3.18592,
+        "latitude": 51.485713,
+        "longitude": -3.185548,
         "neighbourhood": "Bute Park"
       },
       "verified_sources": [
@@ -446,7 +446,7 @@
       },
       "access": "Free, open public park (Bute Park, 7:30am to 5:30pm per bute-park.com).",
       "transport": "Cardiff Queen Street about 15 minutes on foot; Cardiff Central about 20 minutes.",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "curation_status": "flagged",
       "how_to_recognise": "You can recognise it by the fluted, buttressed red-brown trunk and soft feathery needles, which turn rust-orange and drop in autumn. It stands on the south edge of the Sunken Lawn, 25 metres tall.",
       "story": "This tree belongs to a species science only met alive in 1948. The dawn redwood was known from fossils before it was described from living trees in China that year, so whoever planted this one in Bute Park did it within the last eighty years at most.\n\nIt has made good use of the time. When the park's tree survey measured it in November 2015 the trunk was 2.70 metres round. By March 2023 it was 3.22 metres, more than half a metre added in under eight years, and the crown had reached 25 metres. That same year the Tree Register listed it as a Remarkable Tree.\n\nIt stands on the south edge of the Sunken Lawn, a short walk across the grass from the Sunken Lawn ginkgo. The trunk is red-brown, fluted and buttressed at the foot, and the needles are soft and feathery. It is a conifer that behaves like an oak. In autumn the needles turn rust-orange and fall, and all winter the tree stands bare.\n\nWhat it lacks is a birthday. Nobody has recorded when it went into the ground, and the survey gives no planting date. If you know, or remember this lawn when the redwood was small, tell us.",
@@ -459,10 +459,25 @@
         "label": "late October into November, when the needles turn rust-orange before they fall"
       },
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/crd_011-sunken-lawn-dawn-redwood-bute-park.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "turning",
+        "source": "contributor",
+        "contributor_user_id": "p_cb318bef83fdb411f9c5ed2d",
+        "sighting_id": "0360bfec-fc34-45f1-8119-70e2e6a097c2",
+        "note": "Photographed by a reader and sent through the app (2026-12-20); a viewing pass approved it on 2026-12-20: The whole tree on an open lawn: one straight fluted trunk flaring into buttresses at the foot, a narrow conical crown of fine branches still holding rust-brown feathery needles in December, daylight and colour. Our page has no photograph yet; its GPS fix is 26 m from our pin. Species seen: deciduous conifer: fine feathery foliage turned rust-orange and dropping, opposite fine side branches, conical habit, red-brown fluted buttressed trunk. Fits the description: a tall conical tree standing alone on the grass of a lawn edged with other park trees, the buttressed red-brown trunk the recognition line names.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "0360bfec-fc34-45f1-8119-70e2e6a097c2",
+        "moved_m": 26,
+        "date": "2026-12-20",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
       }
     },
     {

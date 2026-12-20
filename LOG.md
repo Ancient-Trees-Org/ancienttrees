@@ -2,6 +2,12 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 reader judge: a Bute Park dawn redwood photographed, a Taormina stone pine live
+
+- **Live**: cardiff/crd_011, the Sunken Lawn Dawn Redwood in Bute Park, has its first photograph: a reader's daylight app photo of the whole tree, with its buttressed trunk and the last rust-coloured needles of December. The pin moved 26 m to the reader's GPS fix and is now confirmed. The photo brings the tree onto the web, so the Bute Park page now says "7 to Find".
+- **Live, new place**: taormina/tao_001, The Stone Pine over the Taormina Terrace, from a reader's app photograph. It shows a big umbrella pine leaning over a cobbled garden terrace with a balustrade above the sea. The reader placed the pin by hand, so it is approximate. OpenStreetMap puts the pin on the Scesa Bastione steps, about 150 m west of the public Villa Comunale park. We cannot tell whether this garden is open, so the access line says so (rule of 2026-12-07: when unsure, it goes live). The reader gave a girth of 15 m, far beyond what the photo shows, so it stays off the page and is recorded in verify_notes. The short story keeps to what we know. The tree has its seven titles. It is a one-tree place, so it gets no place page.
+- No reports, note checks, reader edits, feedback or copyright notices were waiting. `reader_backlog.py --unjudged` was empty at start and end. Preflight 0 problems, i18ncheck clean, qa source-only clean. The congratulation mail for Taormina waits for the deploy (the knock sends it).
+
 ## 2026-12-20 reader judge: the Totteridge Yew gets a whole-tree lead
 
 - **Live**: london/lon_001, the Totteridge Yew, has a reader's daylight app photograph of the whole yew in St Andrew's churchyard, taken 32 m from our pin. It now leads; the earlier lead, a person posing under the tree, moves to the gallery. Their second photo, from closer, is in the gallery too. I matched it as the same trunk by the hollow, many-stemmed trunk and the two scalloped headstones at its foot. The blind look could not see the trunk in the wide frame and said "cannot tell"; nothing spoke against the match, so it went up.

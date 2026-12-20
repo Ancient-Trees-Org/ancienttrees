@@ -5068,7 +5068,17 @@
   },
   "p_cb318bef83fdb411f9c5ed2d": {
    "last": "2026-12-20",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "0360bfec-fc34-45f1-8119-70e2e6a097c2",
+     "tree_id": "crd_011",
+     "tree_name": "Sunken Lawn Dawn Redwood, Bute Park",
+     "city": "Cardiff",
+     "city_slug": "cardiff",
+     "display_name": null,
+     "live": "2026-12-20"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "c32d2dce-0959-4761-8158-bd1bc8913fc2",

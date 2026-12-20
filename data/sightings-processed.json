@@ -12788,8 +12788,20 @@
    "pin_checked": "2026-12-20"
   },
   "729869af-aecb-4eb1-8d34-423fb34676c9": {
-   "outcome": "lead",
+   "outcome": "published",
    "date": "2026-12-20"
+  },
+  "0360bfec-fc34-45f1-8119-70e2e6a097c2": {
+   "outcome": "published",
+   "date": "2026-12-20",
+   "tree_id": "crd_011",
+   "city_slug": "cardiff",
+   "file": "crd_011-sunken-lawn-dawn-redwood-bute-park.jpg",
+   "reason": "The whole tree on an open lawn: one straight fluted trunk flaring into buttresses at the foot, a narrow conical crown of fine branches still holding rust-brown feathery needles in December, daylight and colour. Our page has no photograph yet; its GPS fix is 26 m from our pin. Species seen: deciduous",
+   "lat": 51.4857133,
+   "lon": -3.1855478,
+   "extras": 0,
+   "pin_checked": "2026-12-20"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
