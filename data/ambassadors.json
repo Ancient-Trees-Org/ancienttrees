@@ -4963,6 +4963,14 @@
       "place_name": "Overton-on-Dee",
       "date": null,
       "note": "same person as row None; answered in that thread"
+    },
+    {
+      "row": null,
+      "user_id": "p_db04c8fdd8186832a156a36a",
+      "place_slug": "seoul",
+      "place_name": "Seoul",
+      "date": "2026-12-20",
+      "note": "catch-up 2026-11-22: badge given without the mail"
     }
   ],
   "told": {
@@ -6955,6 +6963,21 @@
         "ell_001"
       ],
       "since": "2026-12-19",
+      "mailed": []
+    },
+    "seoul": {
+      "trees": [
+        "seo_001",
+        "seo_002",
+        "seo_003",
+        "seo_004",
+        "seo_005",
+        "seo_006",
+        "seo_007",
+        "seo_008",
+        "seo_009"
+      ],
+      "since": "2026-12-20",
       "mailed": []
     }
   },
