@@ -22592,6 +22592,37 @@
    "seen": "2026-12-20",
    "judged": "2026-12-20",
    "published_as": "east-hampton/ehp_007"
+  },
+  {
+   "sighting_id": "e3785b1a-6b6e-4ec0-8578-387b31545900",
+   "user_id": "p_cb631896fdf015e9b75433a4",
+   "mine": false,
+   "name": "A tree in Bouillante",
+   "unsure_among": null,
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 16.1139260979712,
+   "longitude": -61.741241199999,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_cb631896fdf015e9b75433a4/E3785B1A-6B6E-4EC0-8578-387B31545900.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-20"
   }
  ]
 }
