@@ -3385,6 +3385,22 @@
     "species": "Moreton Bay Fig (Ficus macrophylla)"
    }
   },
+  "729869af-aecb-4eb1-8d34-423fb34676c9": {
+   "seen_at": "2026-12-20T13:28:47",
+   "tree": "taormina/tao_001",
+   "values": {
+    "age": null,
+    "girth_cm": 1500,
+    "lat": 37.85158,
+    "lng": 15.286931,
+    "months": [
+     12
+    ],
+    "name": "Stone Pine",
+    "note": null,
+    "species": "Stone Pine"
+   }
+  },
   "72bb031f-c5bd-4bc8-977e-4420760280c5": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "split/spl_006",
