@@ -3606,6 +3606,12 @@ def check_species_answer_to_every_name():
         s = json.loads(index.read_text(encoding="utf-8")).get("s", [])
         if s and not any(r.get("a") for r in s):
             out.append("search-index.json: no species row carries its other names (a)")
+        # A place whose address is only a redirect to its one tree opens the
+        # map from the search, never that redirect (Hidde, 2026-12-20, Etoy).
+        for r in json.loads(index.read_text(encoding="utf-8")).get("c", []):
+            stub = DIST / ("%s.html" % r["u"])
+            if not r.get("o") and stub.exists() and "Moved: this tree" in stub.read_text(encoding="utf-8")[:3000]:
+                out.append("%s: its search row opens a redirect to its one tree, not the map (o in search-index.json)" % r["u"])
     screens = root / "ios" / "AncientTrees" / "AncientTrees" / "Screens"
     for name in ("SpeciesPicker.swift", "SpeciesChooser.swift", "MapSearch.swift", "IndexPages.swift"):
         f = screens / name

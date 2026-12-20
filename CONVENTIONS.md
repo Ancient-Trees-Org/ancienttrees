@@ -1325,6 +1325,12 @@ searching Zurich on /explore and getting a second, worse Zurich: "ik wil dat
 alles 1 en hetzelfde ... the design of the city map is good the explore map is
 not"). One city, one page; only a country frames /explore.
 
+**A place with one tree opens the map too** (Hidde, 2026-12-20, searching
+Etoy opened the tree's page: "een beetje raar"). It has no page of its own and
+its address redirects to the tree, so its search row opens /explore on the
+place with that tree on it, as the apps do (`cityHref()` in search-form.ts,
+`o` in search-index.json).
+
 **How the app's map opens on a picked place (Hidde, 2026-11-04, "Yes, build
 it", after a before-and-after of the United States, Japan and Cadiz):** Apple
 Maps and Google Maps lift their sheet to a middle stop for a picked place, with

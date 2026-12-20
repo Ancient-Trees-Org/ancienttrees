@@ -14,6 +14,10 @@
 ## 2026-12-20 night run (third attempt): nothing to publish
 
 - No claims standing. leads.py --ready: 0. passcheck --pending: only two unpublished verified trees without a duplicate or id clash (taiwan 1, wexford 1), too few for a write pass; every other file is stale or flagged duplicate. Own research paused. health.py: the deploy "failure" is the older run, the head run is pending (the rest cancelled by newer pushes). Open app BUG rows: Perth count (waits for the reader) and pinch-zoom discoverability (UX, waits for Hidde). Nothing shipped.
+## 2026-12-20 (session with Hidde): a place with one tree opens the map from the search
+
+- Searching Etoy on the website opened its tree's page, because a place with one tree has no page and its address redirects to the tree. The row now opens the map on the place with that tree on it, from every search field, recent searches included. The phones already did this.
+- Links and Google keep the redirect. qa fails a search row that points at such a redirect.
 
 ## 2026-12-20 night run (second attempt): nothing to publish
 
