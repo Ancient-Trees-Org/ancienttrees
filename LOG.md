@@ -2,6 +2,14 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 night run (15:34 window): nothing to publish, small photo copies made
+
+- Rung 1: six new tree notes read (Greenbank beech, Barnes oak, Sitio Litre dragon tree, Rotterdam wingnut, Chadds Ford red oak, Seoul ginkgo), none for the closed hide list, marked read. Note checks and the reader backlog were empty.
+- Rung 2: `health.py` is red only for two open app bugs, both deliberate holds. The Perth tree count waits for the reader to confirm the fix. The "pinch to zoom is hard to find" row is a visible UX change and waits for Hidde (it has no test yet). No SPEED, CODE or web rows are open.
+- Nothing else on the ladder had work. The shelf holds no READY lead and no enrichment, and own research is paused. The only unpublished verified trees are taiwan (1) and wexford (1). The Wexford lime's pin is in Bunclody, 37 km north of the town its name says, and it needs a verify pass that the research pause does not allow. Recognition lines, page gaps (a Sydney park page, generic species) and PRODUCT_TODO.md hold only parked items.
+- Done: `vendor_photos.py` made 33 small copies for readers' new photographs (the app's images start failing without them) and committed them. `hor_001` and `ulh_001` could not be downscaled ("is Pillow installed?"); the daily photos.yml will retry them.
+- No tool calls were refused.
+
 ## 2026-12-20 reader judge: a big beech in Greenbank Cemetery, Bristol, live; the Barnes Common woodland oak's pin moved
 
 - **Live**: bristol/bri_027, The Greenbank Cemetery Beech. It comes from one app photograph with a GPS fix from the phone, so the pin is confirmed. The photo shows a wide European beech standing alone among the graves, bare in winter, its short trunk dividing low into a great fan of limbs. There is no register entry within 100 m and no article within 300 m. The story is one sentence, with the reader's 4.5 m girth given as theirs. Their note becomes their own note on the page. Bristol now has 27 trees, and its intro and meta say so. Seven titles added, and the photo filed as bare winter in December.
