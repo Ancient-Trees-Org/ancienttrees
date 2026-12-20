@@ -19,6 +19,12 @@ Severities: **BLOCKER** (the site is wrong or broken; runs treat as rung 2),
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-20
+
+Sunday, no Monday duties. Last 24 hours: reader-judge commits (Harpeth Hills oak live in Nashville, Old Kennett red oak in Chadds Ford), night-run logs, a digest, photo copies; no site or copy source changed. Built Nashville, Chadds Ford and home: no em dashes or banned words. The new Harpeth Hills Oak page builds, its story attributes the girth to a visitor, pin honestly approximate.
+- WARN site/dist/collections/ancient-oaks-of-europe.html and europes-most-remarkable-yews.html: "every coordinate verified" still on the page, and the app's collection screen shows the same sentence (collection.png, ancient oaks). About a third of pins are approximate. Hard rule 2 (faked precision). Standing since 2026-12-15, fifth day.
+- WARN data/cities/denver.json dnv_001 (Shakespeare Elm): species still "Wych Elm (Ulmus glabra)" while the story doubts the species. Standing since 2026-12-18.
+
 ## 2026-12-19
 
 Saturday, no Monday duties. Last 24 hours: reader-judge and press-machine commits, a digest, the iOS CI split and button-walk change; no site or copy changes of note. Sample of built pages (aachen, adare, adelaide, denver, about): no em dashes or banned words.
