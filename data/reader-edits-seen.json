@@ -3577,6 +3577,22 @@
     "species": "Black Walnut"
    }
   },
+  "7d81ec3f-7b0f-4acc-902f-5ded18e04193": {
+   "seen_at": "2026-12-20T09:07:17",
+   "tree": "seoul/seo_009",
+   "values": {
+    "age": "500-600",
+    "girth_cm": 600,
+    "lat": 37.523833,
+    "lng": 127.120628,
+    "months": [
+     12
+    ],
+    "name": "Ginkgo Biloba",
+    "note": "ddde31e038c5b4b6",
+    "species": "Ginkgo"
+   }
+  },
   "7dfcce1e-c915-4665-904a-437ae50a19e3": {
    "seen_at": "2026-12-05T09:47:15",
    "tree": "london/lon_057",
