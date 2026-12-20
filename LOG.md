@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 night run (GitHub): nothing left on the ladder to do, nothing changed
+
+- No product change. Rung 1: one new tree note (Old Kennett red oak), harmless, marked seen; the reader judge's backlog was empty. Rung 2: health.py red only on two open app BUG rows. One (Perth tree count) waits for the reader to confirm; the other (making the full-screen photo viewer easier to find) changes what people see, so it waits for Hidde. Rung 4: press mail is paused until 2027-01-05 and about 100 batches wait, so no sourcing or drafts. Rungs 5 to 9: `prepare.py` shows 470 "awaiting a writer", but all but two are stale files of trees already live (Taiwan 1, Wexford 1, both under six, so no pass). 0 READY leads, enrich nothing to do, `recognise.py --stuck` and `reader_words.py` empty.
+- Own research is paused, so I did not scout or refill. No agent dispatched, no tokens spent beyond orientation. The stale `data/research/*-verified.json` files could be deleted in a tidy-up.
+
 ## 2026-12-20 reader judge: a Melbourne oak photograph held for Hidde's eye
 
 - Nothing went live. A reader sent a fine whole-tree photograph of an English oak for The English Oak of the Abbotsford Convent (melbourne/mel_028), 38 m from the register point and matching the recognition line. Our only photograph of that tree looks straight up into the canopy and shows no single tree to compare with, and the blind second look could not tell whether they are the same tree. So it is held, and the question is in the digest (`ask_hidde.py`): if it is the same oak, it should become the main photograph.
