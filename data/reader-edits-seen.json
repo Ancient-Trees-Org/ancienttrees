@@ -5547,6 +5547,22 @@
     "species": "European Yew"
    }
   },
+  "b9c62447-571e-4963-987e-54a6569653c7": {
+   "seen_at": "2026-12-20T10:30:08",
+   "tree": "rotterdam/rot_019",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 51.929332,
+    "lng": 4.465549,
+    "months": [
+     12
+    ],
+    "name": "Caucasian Wingnut in Rotterdam",
+    "note": "056d77c7e9e50002",
+    "species": "Caucasian Wingnut"
+   }
+  },
   "ba5e165e-4669-4825-b637-62b75c608652": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "savernake-forest/svk_001",
