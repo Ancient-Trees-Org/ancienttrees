@@ -137,5 +137,42 @@ class PhotoChecks(unittest.TestCase):
             lp._files, sp.blind_answer = files, answer
 
 
+class BetweenBands(unittest.TestCase):
+    """The reading behind "Did you take this photo yourself?" (2026-12-20)."""
+
+    def picture(self, w, h, box, home=None):
+        im = Image.new("RGB", (w, h))
+        n = Image.frombytes("RGB", (30, 40), random.Random(7).randbytes(3600)).resize((box[2] - box[0], box[3] - box[1]))
+        im.paste(n, box[:2])
+        if home:
+            im.paste((170, 170, 170), home)
+        return im
+
+    def test_a_screenshot_with_a_home_bar_keeps_only_the_photograph(self):
+        im = self.picture(740, 1600, (0, 306, 740, 1292), (238, 1578, 502, 1586))
+        _, top, _, bottom = pc.photo_between_bands(im)
+        self.assertAlmostEqual(top, 306 / 1600, delta=0.012)
+        self.assertAlmostEqual(bottom, 1292 / 1600, delta=0.012)
+        self.assertIsNotNone(pc.bars(im))
+
+    def test_bands_left_and_right(self):
+        left, _, right, _ = pc.photo_between_bands(self.picture(1334, 750, (167, 0, 1167, 750)))
+        self.assertAlmostEqual(left, 0.125, delta=0.012)
+        self.assertAlmostEqual(right, 0.875, delta=0.012)
+
+    def test_an_ordinary_photograph_is_not_asked(self):
+        self.assertIsNone(pc.photo_between_bands(self.picture(900, 1200, (0, 0, 900, 1200))))
+        self.assertIsNone(pc.photo_between_bands(self.picture(900, 1200, (0, 300, 900, 1200))))
+
+    def test_all_four_carry_the_same_numbers(self):
+        for f, limits in (("site/src/lib/image-downsize-js.ts", "from < 5 || H - to < 5 || to - from < 40 || bands < 10"),
+                          ("ios/AncientTrees/AncientTrees/Kit/ScreenshotBars.swift", "from >= 5, H - to >= 5, to - from >= 40, bands >= 10"),
+                          ("android/app/src/main/java/app/ancienttrees/ui/ScreenshotBars.kt", "from < 5 || lines - to < 5 || to - from < 40 || bands < 10")):
+            with open(os.path.join(pc.ROOT, f), encoding="utf-8") as fh:
+                text = fh.read()
+            self.assertIn(limits, text, f)
+            self.assertIn("worst < 1.5", text, f)
+
+
 if __name__ == "__main__":
     unittest.main()

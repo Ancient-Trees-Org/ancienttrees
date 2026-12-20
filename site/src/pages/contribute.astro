@@ -10,6 +10,7 @@ import { submitLink } from "../lib/tree-copy";
 import { byCityListOrder } from "../lib/city-order";
 import { SUPABASE_URL, SUPABASE_KEY } from "../lib/site-config";
 import { DOWNSIZE_JS } from "../lib/image-downsize-js";
+import OwnPhotoSheet from "../components/OwnPhotoSheet.astro";
 
 const canonical = `${BASE_URL}/contribute`;
 const title = fitTitle(["Become Your City's Tree Guide", "Map Your City's Ancient Trees"], canonical);
@@ -117,6 +118,8 @@ const headExtra = ldScript(graph);
     <button type="submit" class="go-btn">Send it in</button>
     <p class="sg-note" id="sg-note"></p>
   </form>
+  {/* Asked when a chosen picture looks like a screenshot. */}
+  <OwnPhotoSheet lang="en" />
   <!-- THE CONFIRMATION LIVES OUTSIDE THE FORM, because the form is what gets
        hidden. #sg-note sits inside it and is for the messages that belong
        beside the button while the form is still on screen. -->
@@ -358,18 +361,18 @@ const headExtra = ldScript(graph);
       var unread = 0;
       files.forEach(function(pf) {
         (window.atPhotoDate || function(x, cb) { cb(null); })(pf, function(taken) {
-          window.atDownsize(pf, 1600, function(blob) {
+          window.atDownsize(pf, 1600, function(blob, why) {
             if (blob && staged.photos.length < MAX_PHOTOS) {
               staged.photos.push(blob); staged.names.push(pf.name);
               staged.months.push(taken ? parseInt(taken.slice(5, 7), 10) : null);
-            } else if (!blob) { unread++; }
+            } else if (!blob && why !== 'not-theirs') { unread++; }
             if (--left === 0) {
               pfile.value = ''; show();
               if (unread) {
                 pname.textContent = (pname.textContent ? pname.textContent + '. ' : '') + 'A photo could not be read, try another.';
               }
             }
-          });
+          }, true);
         });
       });
     });

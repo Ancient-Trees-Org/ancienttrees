@@ -28,10 +28,16 @@ import androidx.activity.result.contract.ActivityResultContract
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
 import androidx.core.content.ContextCompat
+import app.ancienttrees.R
+import kotlinx.coroutines.launch
 
 class GalleryPick(private val max: Int) : ActivityResultContract<Unit, List<Uri>>() {
     override fun createIntent(context: Context, input: Unit): Intent =
@@ -61,8 +67,37 @@ fun mayReadPhotoPlace(context: Context): Boolean =
 @Composable
 fun rememberGalleryPick(max: Int, onPicked: (List<Uri>) -> Unit): () -> Unit {
     val context = LocalContext.current
-    val handler by rememberUpdatedState(onPicked)
-    var pending by androidx.compose.runtime.remember { androidx.compose.runtime.mutableStateOf<List<Uri>>(emptyList()) }
+    val onward by rememberUpdatedState(onPicked)
+    // A SCREENSHOT IS ASKED ABOUT (ScreenshotBars.kt, LibraryPicker.swift): yes takes
+    // its bands off, no leaves it out and the others go on.
+    val scope = rememberCoroutineScope()
+    var asking by remember { mutableStateOf<Pair<List<Uri>, Set<Uri>>?>(null) }
+    fun handler(uris: List<Uri>) {
+        if (uris.isEmpty()) { onward(uris); return }
+        scope.launch {
+            val shots = uris.filter { ScreenshotBars.inside(context, it) }.toSet()
+            if (shots.isEmpty()) onward(uris) else asking = uris to shots
+        }
+    }
+    fun answer(yes: Boolean) {
+        val (uris, shots) = asking ?: return
+        asking = null
+        scope.launch {
+            onward(if (yes) uris.map { if (it in shots) ScreenshotBars.trimmed(context, it) else it } else uris - shots)
+        }
+    }
+    if (asking != null) {
+        BrandSheet(
+            title = stringResource(R.string.own_photo_title),
+            message = stringResource(R.string.own_photo_body),
+            onDismiss = { answer(false) },
+            buttons = listOf(
+                SheetButton(stringResource(R.string.own_photo_yes), SheetKind.PRIMARY, tag = "own-photo-yes") { answer(true) },
+                SheetButton(stringResource(R.string.own_photo_no), tag = "own-photo-no") { answer(false) },
+            ),
+        )
+    }
+    var pending by remember { mutableStateOf<List<Uri>>(emptyList()) }
     val place = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) {
         val chosen = pending
         pending = emptyList()

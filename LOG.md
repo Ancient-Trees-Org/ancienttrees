@@ -19,6 +19,12 @@
 
 - **Changed**: the mail an ambassador gets when their list grew is now in Hidde's words: "since you're Baarn ambassador", and "What do you think of the new trees, are they worth the detour?" in place of the three tasks. One new tree gets the same question in the singular. `heads_up_body()` in ambassador.py, scripts/test_heads_up_mail.py.
 
+## 2026-12-20 (session): a screenshot is asked about while somebody adds it
+
+- **The website asks "Did you take this photo yourself?" when a chosen picture looks like a screenshot** (Hidde: "Ja, doe het"). Yes trims the black bars and the photo goes on as usual; no leaves it out. Both apps carry the same in their next build.
+- The photographs of Reelig Glen and the Heritage White Oak of Bronte Creek came off until their makers say yes. Oakville's reader gets the standard question at the next knock. Reelig Glen's has not been asked: they had mail from us on 18 and 19 December, and the week's rest holds.
+- The server's own check now also sees a screenshot with a home bar or album buttons at the edge; it had missed the Fortingall one.
+
 ## 2026-12-20 session: the stores' own crash numbers belong to every answer about a build
 
 - **Why**: Hidde doubted "0 crashes" on iPhone build 52 and Android 16, rightly. Our own count only hears from a phone that opens the app again: 17 of 69 on 52 and 43 of 135 on 16 had. 19 phones sent one "app opened" and nothing more; that share is about what earlier builds had, and none of them has come back yet. Updating store build 6 to store build 16 on an Android 17 emulator and starting it five times went fine (signed out).

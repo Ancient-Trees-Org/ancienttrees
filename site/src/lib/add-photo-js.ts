@@ -354,11 +354,15 @@ export const ADD_PHOTO_JS = `
     // The photograph's own date first, from the original file: atDownsize's
     // re-encode drops it (image-downsize-js.ts, Hidde 2026-11-19).
     (window.atPhotoDate || function(x, cb) { cb(null); })(f, function(taken) {
-    window.atDownsize(f, 1600, function(blob) {
+    window.atDownsize(f, 1600, function(blob, why) {
       if (!blob) {
         busy = false; btn.disabled = false; label.textContent = originalLabel;
-        say(msgBadFile);
-        if (collecting && window.atSnack) window.atSnack(msgBadFile);
+        from.value = '';
+        // Not theirs: they said so themselves, so nothing is sent and nothing is said.
+        var t = why === 'not-theirs' ? '' : msgBadFile;
+        say(t);
+        if (collecting && window.atSnack) { var sn = document.querySelector('.at-snack'); if (t) window.atSnack(t); else if (sn) sn.hidden = true; }
+        collecting = false;
         return;
       }
       var id = uuid();
@@ -439,7 +443,7 @@ export const ADD_PHOTO_JS = `
         if (collecting && window.atSnack) window.atSnack(msgFailed);
         collecting = false;
       });
-    });
+    }, true);
     });
   }
   file.addEventListener('change', function() { picked(file); });

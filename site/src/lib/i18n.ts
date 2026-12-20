@@ -513,6 +513,11 @@ export interface UIStrings {
   yourPhotos: string;
   /** Your own photograph's More button, and the sheet that deletes it (Google Maps: More, Delete this photo). */
   photoMore: string;
+  /** Asked before a photograph that looks like a screenshot is sent (OwnPhotoSheet.astro). */
+  ownPhotoTitle: string;
+  ownPhotoBody: string;
+  ownPhotoYes: string;
+  ownPhotoNo: string;
   photoDeleteTitle: string;
   photoDeleteBody: string;
   photoDeleteBtn: string;
@@ -1050,6 +1055,10 @@ const EN: UIStrings = {
   yourPhoto: "Your photograph",
   yourPhotos: "Your photographs",
   photoMore: "More",
+  ownPhotoTitle: "Did you take this photo yourself?",
+  ownPhotoBody: "It looks like a screenshot. We can only use photos you took yourself.",
+  ownPhotoYes: "Yes, I took it",
+  ownPhotoNo: "No",
   photoDeleteTitle: "Delete this photo?",
   photoDeleteBody: "It leaves your trees. If it is already on the tree's page, it stays there.",
   photoDeleteBtn: "Delete photo",
@@ -1561,6 +1570,10 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     yourPhoto: "Tu foto",
     yourPhotos: "Tus fotos",
     photoMore: "Más",
+    ownPhotoTitle: "¿Has hecho tú esta foto?",
+    ownPhotoBody: "Parece una captura de pantalla. Solo podemos usar fotos hechas por ti.",
+    ownPhotoYes: "Sí, la hice yo",
+    ownPhotoNo: "No",
     photoDeleteTitle: "¿Eliminar esta foto?",
     photoDeleteBody: "Se quita de tus árboles. Si ya está en la página del árbol, se queda allí.",
     photoDeleteBtn: "Eliminar foto",
@@ -2034,6 +2047,10 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     yourPhoto: "La tua foto",
     yourPhotos: "Le tue foto",
     photoMore: "Altro",
+    ownPhotoTitle: "Hai scattato tu questa foto?",
+    ownPhotoBody: "Sembra uno screenshot. Possiamo usare solo foto scattate da te.",
+    ownPhotoYes: "Sì, l'ho scattata io",
+    ownPhotoNo: "No",
     photoDeleteTitle: "Eliminare questa foto?",
     photoDeleteBody: "Viene tolta dai tuoi alberi. Se è già sulla pagina dell'albero, resta lì.",
     photoDeleteBtn: "Elimina foto",
@@ -2507,6 +2524,10 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     yourPhoto: "Jouw foto",
     yourPhotos: "Jouw foto's",
     photoMore: "Meer",
+    ownPhotoTitle: "Heb je deze foto zelf gemaakt?",
+    ownPhotoBody: "Het lijkt een schermafbeelding. We kunnen alleen foto's gebruiken die je zelf hebt gemaakt.",
+    ownPhotoYes: "Ja, zelf gemaakt",
+    ownPhotoNo: "Nee",
     photoDeleteTitle: "Deze foto verwijderen?",
     photoDeleteBody: "Hij verdwijnt uit je bomen. Staat hij al op de pagina van de boom, dan blijft hij daar.",
     photoDeleteBtn: "Foto verwijderen",
@@ -2980,6 +3001,10 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     yourPhoto: "Dein Foto",
     yourPhotos: "Deine Fotos",
     photoMore: "Mehr",
+    ownPhotoTitle: "Hast du dieses Foto selbst gemacht?",
+    ownPhotoBody: "Es sieht wie ein Screenshot aus. Wir können nur Fotos verwenden, die du selbst gemacht hast.",
+    ownPhotoYes: "Ja, selbst gemacht",
+    ownPhotoNo: "Nein",
     photoDeleteTitle: "Dieses Foto löschen?",
     photoDeleteBody: "Es verschwindet aus deinen Bäumen. Steht es schon auf der Seite des Baums, bleibt es dort.",
     photoDeleteBtn: "Foto löschen",
@@ -3453,6 +3478,10 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     yourPhoto: "A tua fotografia",
     yourPhotos: "As tuas fotografias",
     photoMore: "Mais",
+    ownPhotoTitle: "Foste tu que tiraste esta foto?",
+    ownPhotoBody: "Parece uma captura de ecrã. Só podemos usar fotos tiradas por ti.",
+    ownPhotoYes: "Sim, fui eu",
+    ownPhotoNo: "Não",
     photoDeleteTitle: "Eliminar esta foto?",
     photoDeleteBody: "Sai das tuas árvores. Se já estiver na página da árvore, fica lá.",
     photoDeleteBtn: "Eliminar foto",
@@ -3926,6 +3955,10 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     yourPhoto: "Votre photo",
     yourPhotos: "Vos photos",
     photoMore: "Plus",
+    ownPhotoTitle: "Avez-vous pris cette photo vous-même ?",
+    ownPhotoBody: "On dirait une capture d'écran. Nous ne pouvons utiliser que des photos prises par vous.",
+    ownPhotoYes: "Oui, c'est ma photo",
+    ownPhotoNo: "Non",
     photoDeleteTitle: "Supprimer cette photo ?",
     photoDeleteBody: "Elle quitte vos arbres. Si elle est déjà sur la page de l'arbre, elle y reste.",
     photoDeleteBtn: "Supprimer la photo",
@@ -4398,6 +4431,10 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     yourPhoto: "あなたの写真",
     yourPhotos: "あなたの写真",
     photoMore: "その他",
+    ownPhotoTitle: "この写真はご自身で撮影しましたか？",
+    ownPhotoBody: "スクリーンショットのようです。掲載できるのは、ご自身で撮影した写真だけです。",
+    ownPhotoYes: "はい、自分で撮りました",
+    ownPhotoNo: "いいえ",
     photoDeleteTitle: "この写真を削除しますか？",
     photoDeleteBody: "あなたの木から外れます。すでに木のページに載っている場合は、そのまま残ります。",
     photoDeleteBtn: "写真を削除",

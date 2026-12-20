@@ -107,4 +107,8 @@
     <string name="cf_unsure_card_sub">Wir finden es anhand deines Fotos heraus.</string>
     <string name="cf_tells_apart">Woran erkennt man ihn?</string>
     <string-array name="cf_count"><item>Zwei</item><item>Drei</item><item>Vier</item><item>Fünf</item></string-array>
+    <string name="own_photo_title">Hast du dieses Foto selbst gemacht?</string>
+    <string name="own_photo_body">Es sieht wie ein Screenshot aus. Wir können nur Fotos verwenden, die du selbst gemacht hast.</string>
+    <string name="own_photo_yes">Ja, selbst gemacht</string>
+    <string name="own_photo_no">Nein</string>
 </resources>

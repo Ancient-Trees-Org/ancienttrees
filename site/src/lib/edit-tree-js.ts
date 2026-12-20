@@ -360,8 +360,8 @@ export const EDIT_TREE_JS = `
     var files = (row.extra_photos || []).slice();
     if (files.length >= MAX_EXTRAS) return;
     (window.atPhotoDate || function(x, cb) { cb(null); })(f, function(taken) {
-      window.atDownsize(f, 1600, function(blob) {
-        if (!blob) { status(W.failed); return; }
+      window.atDownsize(f, 1600, function(blob, why) {
+        if (!blob) { if (why !== 'not-theirs') status(W.failed); return; }
         var used = files.map(function(p) { var m = /-extra-([0-9]+)[.]jpg$/.exec(p); return m ? +m[1] : 0; });
         var k = Math.max.apply(null, [0].concat(used)) + 1;
         var path = row.user_id + '/' + row.id + '-extra-' + k + '.jpg';
@@ -385,7 +385,7 @@ export const EDIT_TREE_JS = `
             paintPhotos();
           });
         }).catch(function() { status(W.failed); });
-      });
+      }, true);
     });
   });
 

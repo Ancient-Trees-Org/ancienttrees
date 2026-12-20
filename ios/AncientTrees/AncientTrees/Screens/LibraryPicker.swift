@@ -43,7 +43,57 @@ import PhotosUI
 import SwiftUI
 import UniformTypeIdentifiers
 
-struct LibraryPicker: UIViewControllerRepresentable {
+// A SCREENSHOT IS ASKED ABOUT (Hidde, 2026-12-20). When a chosen picture carries
+// the bands a phone draws around a photograph in its album, the picker stays and
+// the sheet asks whether they took it. Yes: the bands come off and it goes on as
+// any other. No: that picture is left out, and with nothing left the picker is
+// still there to choose another.
+struct LibraryPicker: View {
+    /// How many may be chosen at once. One for the sign, several for a tree.
+    var limit: Int = 1
+    var onPicked: (LibrarySheet.Picked?) -> Void
+    @Environment(\.dismiss) private var dismiss
+    @State private var asking: LibrarySheet.Picked?
+    @State private var showing = false
+    @State private var yes = false
+    @State private var round = 0
+
+    typealias Picked = LibrarySheet.Picked
+
+    var body: some View {
+        LibrarySheet(limit: limit) { p in
+            if let p, p.hasScreenshot {
+                asking = p
+                yes = false
+                showing = true
+            } else { finish(p) }
+        }
+        .id(round)
+        .ignoresSafeArea()
+        .sheet(isPresented: $showing, onDismiss: answered) {
+            BrandSheet(title: String(localized: "Did you take this photo yourself?"),
+                       message: String(localized: "It looks like a screenshot. We can only use photos you took yourself."),
+                       buttons: [
+                        .primary(String(localized: "Yes, I took it"), id: "own-photo-yes") { yes = true; showing = false },
+                        .secondary(String(localized: "No", comment: "answer to: did you take this photo yourself"), id: "own-photo-no") { showing = false },
+                       ])
+        }
+    }
+
+    private func answered() {
+        guard let p = asking else { return }
+        asking = nil
+        if let left = yes ? p.trimmed() : p.withoutScreenshots() { finish(left) } else { round += 1 }
+    }
+
+    private func finish(_ p: Picked?) {
+        onPicked(p)
+        dismiss()
+    }
+}
+
+/// Apple's picker itself.
+struct LibrarySheet: UIViewControllerRepresentable {
 
     struct Picked {
         var image: UIImage
@@ -59,12 +109,35 @@ struct LibraryPicker: UIViewControllerRepresentable {
         var extraDates: [Date?] = []
         /// The month each extra was taken, for `Sightings.record`.
         var extraMonths: [Int?] { extraDates.map(Sightings.month(of:)) }
+
+        var hasScreenshot: Bool { ([image] + extras).contains { ScreenshotBars.trimmed($0) != nil } }
+
+        /// After their yes: only the photograph of each.
+        func trimmed() -> Picked {
+            var p = self
+            p.image = ScreenshotBars.trimmed(image) ?? image
+            p.extras = extras.map { ScreenshotBars.trimmed($0) ?? $0 }
+            return p
+        }
+
+        /// After their no: the others, the first of them leading, or nil.
+        func withoutScreenshots() -> Picked? {
+            let dates = [taken] + extraDates
+            let kept = ([image] + extras).enumerated().filter { ScreenshotBars.trimmed($0.element) == nil }
+            guard let first = kept.first else { return nil }
+            var p = self
+            p.image = first.element
+            // The place belongs to the first one chosen; another has not told us its own.
+            if first.offset != 0 { p.coordinate = nil }
+            p.taken = first.offset < dates.count ? dates[first.offset] : nil
+            p.extras = kept.dropFirst().map(\.element)
+            p.extraDates = kept.dropFirst().map { $0.offset < dates.count ? dates[$0.offset] : nil }
+            return p
+        }
     }
 
-    /// How many may be chosen at once. One for the sign, several for a tree.
-    var limit: Int = 1
+    let limit: Int
     var onPicked: (Picked?) -> Void
-    @Environment(\.dismiss) private var dismiss
 
     func makeUIViewController(context: Context) -> PHPickerViewController {
         var config = PHPickerConfiguration(photoLibrary: .shared())
@@ -120,13 +193,12 @@ struct LibraryPicker: UIViewControllerRepresentable {
 
     final class Coordinator: NSObject, PHPickerViewControllerDelegate {
         nonisolated deinit {}  // no MainActor hop on the way out: SheetDragClock in BottomSheet.swift says why
-        let parent: LibraryPicker
-        init(_ p: LibraryPicker) { parent = p }
+        let parent: LibrarySheet
+        init(_ p: LibrarySheet) { parent = p }
 
         func picker(_ picker: PHPickerViewController, didFinishPicking results: [PHPickerResult]) {
             guard let result = results.first else {
                 parent.onPicked(nil)
-                parent.dismiss()
                 return
             }
             let rest = Array(results.dropFirst())
@@ -147,7 +219,6 @@ struct LibraryPicker: UIViewControllerRepresentable {
                 picked?.extraDates = dates
                 await MainActor.run {
                     parent.onPicked(picked)
-                    parent.dismiss()
                 }
             }
         }
