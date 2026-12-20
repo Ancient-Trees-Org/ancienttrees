@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 night run (retry attempt, 117 min left): nothing to publish
+
+- Pulled, no claims standing, `leads.py --ready` is 0, `passcheck.py --pending` lists only stale files, 50 m duplicates and id clashes (not safe to merge), plus taiwan (1) and wexford (1), both blocked as in the entry below. No write pass dispatched: nothing to write.
+- `health.py` still red only for the two deliberate bug holds (Perth count waits on the reader; zoom discoverability is UX, Hidde's). Nothing else on the ladder is open while own research is paused.
+
 ## 2026-12-20 night run (15:34 window): nothing to publish, small photo copies made
 
 - Rung 1: six new tree notes read (Greenbank beech, Barnes oak, Sitio Litre dragon tree, Rotterdam wingnut, Chadds Ford red oak, Seoul ginkgo), none for the closed hide list, marked read. Note checks and the reader backlog were empty.
