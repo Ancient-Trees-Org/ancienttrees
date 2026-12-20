@@ -2560,6 +2560,35 @@
    },
    "tree": "copenhagen/cop_052"
   },
+  "7d81ec3f-7b0f-4acc-902f-5ded18e04193": {
+   "extras": {
+    "1": {
+     "date": "2026-12-20",
+     "file": "seo_009-the-olympic-park-ginkgo-7d81ec3f-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-20",
+     "reason": "duplicate",
+     "verdict": "left_out",
+     "what": "the same file as photograph 1"
+    },
+    "3": {
+     "date": "2026-12-20",
+     "reason": "duplicate",
+     "verdict": "left_out",
+     "what": "the same file as photograph 1"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the long low limb that leaves the trunk to the right and rests on a post",
+     "in_new": "right of the trunk just above the fence, reaching to the post at the right edge",
+     "in_old": "right of the trunk behind the board, reaching to the post at the right"
+    }
+   },
+   "tree": "seoul/seo_009"
+  },
   "7dfcce1e-c915-4665-904a-437ae50a19e3": {
    "extras": {
     "1": {

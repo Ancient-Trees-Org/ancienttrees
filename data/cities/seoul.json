@@ -351,6 +351,77 @@
       },
       "girth_cm": 400,
       "height_m": 26
+    },
+    {
+      "id": "seo_009",
+      "name": "The Olympic Park Ginkgo",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "530 years when it was protected in 1968, by the plaque at its foot",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "girth_cm": 600,
+      "height_m": 17.5,
+      "location": {
+        "address": "Olympic Park, 424 Olympic-ro, Songpa-gu, Seoul (on the Mongchon Fortress path)",
+        "latitude": 37.5238333333333,
+        "longitude": 127.120627833333,
+        "neighbourhood": "Olympic Park, Songpa-gu"
+      },
+      "story": "By the board at its foot this ginkgo was already 530 years old when Songpa district made it a protected tree on 3 July 1968. It stands on the path round Mongchon Fortress, the earthen walls of an early Baekje stronghold that now lie inside Seoul's Olympic Park, and the same board gives it 17.5 metres of height and 600 centimetres of girth.",
+      "how_to_recognise": "A lone ginkgo in a low round fence by the Mongchon Fortress path, a black Protected Tree board numbered 서24-2 in front; one thick dark trunk, and a long limb reaching low to the right onto a post.",
+      "access": "Free. In Olympic Park, a public park; seen from the path, with a low fence keeping feet off its roots.",
+      "verified_sources": [
+        "Protected-tree board at the tree by the Songpa-gu Office, photographed by a reader on 2026-12-20 (보호수 서24-2: Ginkgo biloba, protected 3 July 1968, 530 years at designation, 17.5 m tall, 600 cm round, 424 Olympic-ro, Olympic Park)",
+        "https://mediahub.seoul.go.kr/archives/2007072 (Seoul Metropolitan Government, Mediahub: a walk along Mongchon Fortress in Olympic Park, the Baekje earthen fortress, with a big ginkgo designated a protected tree on the Mongchon Fortress path)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "7d81ec3f-7b0f-4acc-902f-5ded18e04193",
+        "date": "2026-12-20"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "7d81ec3f-7b0f-4acc-902f-5ded18e04193",
+        "moved_m": 0,
+        "date": "2026-12-20",
+        "note": "The pin marks where a reader stood to photograph this tree (the photograph's own location); the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-20 reader judge: sent by a reader through the app (7d81ec3f-7b0f-4acc-902f-5ded18e04193). Photograph viewed: the whole bare ginkgo from the path: one thick dark trunk splitting into upswept limbs, one long limb reaching low to the right on a post, a low round metal fence and a black Protected Tree board in front, the grassy earthen ramparts of Mongchon Fortress and park lawns behind, bright winter daylight, colour. Board in front of the tree, by the Songpa-gu Office (서울특별시 송파구청장), photographed by a reader on 2026-12-20: '보호수 Protected Tree 保护树 保護樹木. 고유번호: 서24-2. 수종: 은행나무 (Species: Ginkgo biloba). 지정일자: 1968. 7. 3. 수령: 530년 (Age: 530 yrs, as of TPO date). 수고: 17.5m. 나무둘레: 600cm. 소재지: 올림픽로 424 (올림픽공원). 관리자: 송파구청장 (Manager: Mayor of Songpa-gu).' The small print of the trilingual column is too small to read word for word; the figures above are read from the Korean column and agree with the English. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Ginkgo Biloba', species 'Ginkgo', age '500-600', girth 600 cm; the plaque gives 600 cm and 530 years at designation, and the page uses the plaque's.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/seo_009-the-olympic-park-ginkgo-7d81ec3f-x1.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_db04c8fdd8186832a156a36a",
+        "sighting_id": "7d81ec3f-7b0f-4acc-902f-5ded18e04193-extra-1",
+        "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-20 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+        "lead_since": {
+          "date": "2026-12-20",
+          "why": "the further photograph shows the whole crown and trunk, the board small at its foot; the first is cropped at the crown with the board filling the lower third"
+        },
+        "season_seen": "bare"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/seo_009-olympic-park-ginkgo.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_db04c8fdd8186832a156a36a",
+          "sighting_id": "7d81ec3f-7b0f-4acc-902f-5ded18e04193",
+          "season_seen": "bare",
+          "sign_subject": false,
+          "note": "Photographed by a reader and sent to Ancient Trees (2026-12-20, through the app); viewed and approved on 2026-12-20: the whole bare ginkgo from the path: one thick dark trunk splitting into upswept limbs, one long limb reaching low to the right on a post, a low round metal fence and a black Protected Tree board in front, the grassy earthen ramparts of Mongchon Fortress and park lawns behind, bright winter daylight, colour. Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     }
   ]
 }

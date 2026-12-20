@@ -114,6 +114,35 @@
    "agreed": null
   },
   {
+   "id": "lead:7d81ec3f-7b0f-4acc-902f-5ded18e04193",
+   "seen": "2026-12-20",
+   "kind": "a tree we do not map",
+   "tree": "Ginkgo Biloba",
+   "city": null,
+   "species": "Ginkgo",
+   "photo": "p_db04c8fdd8186832a156a36a/7D81EC3F-7B0F-4ACC-902F-5DED18E04193.jpg",
+   "reader_note": "At the top of the Olympic Park in Seoul having a great view",
+   "reader_girth_cm": 600,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": 0.905,
+    "via": "girth",
+    "note": "90% of the genus reference (663 cm, n=86, max 1520)"
+   },
+   "verdict": "publish",
+   "reason": "Photographs viewed: a whole bare ginkgo inside a low fence on the Mongchon Fortress path in Olympic Park, Seoul, with the Songpa-gu protected-tree board (서24-2: 530 years at designation in 1968, 17.5 m, 600 cm). Photo GPS fix. Live as seoul/seo_009; the reader's second photograph leads (whole tree), the first in the gallery, two duplicate files left out.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:5d7c084e-0d59-4c25-9e03-3ea433d1eb3d",
    "seen": "2026-12-19",
    "kind": "a tree we do not map",

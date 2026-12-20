@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 reader judge: the Olympic Park ginkgo in Seoul live (seoul/seo_009)
+
+- A reader's ginkgo on the Mongchon Fortress path in Seoul's Olympic Park is live, pinned by the photo's GPS. The Songpa-gu protected-tree board in the photograph is read into the page: it was 530 years old when it was protected in 1968, and it is 17.5 m tall and 600 cm round. Seoul Mediahub is the second source for the protected ginkgo on that path. The reader's whole-tree photograph leads, after the blind trunk check said yes. Their first photograph is in the gallery, and two identical files were left out as duplicates. Titles are done in seven languages.
+- Nothing else was waiting: no copyright notices, no reports, no note checks, no reader edits and no feedback. `reader_backlog.py --unjudged` was empty at the start and at the end.
+
 ## 2026-12-20 night run, fourth attempt: same result
 
 - Pulled, no claims, 0 READY, prepare.py status: enrich nothing, own research paused, stale research files only. Health red only on the two open app BUG rows (Perth count unreproduced, photo viewer discoverability a visible change), neither doable from this runner. Shipped nothing.

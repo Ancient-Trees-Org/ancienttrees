@@ -22259,9 +22259,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-20"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-20: the whole bare ginkgo from the path: one thick dark trunk splitting into upswept limbs, one long limb reaching low to the right on a post, a low round metal fence and a black Protected Tree board in front, the grassy earthen ramparts of Mongchon Fortress and park lawns behind, bright winter daylight, colour. The protected-tree board was read into verify_notes. Live as seoul/seo_009 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-20",
+   "judged": "2026-12-20",
+   "published_as": "seoul/seo_009"
   }
  ]
 }
