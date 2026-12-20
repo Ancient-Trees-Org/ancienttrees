@@ -1337,7 +1337,10 @@
    ],
    "updated_at": "2026-12-20T14:20:54.212981+00:00",
    "flagged": "2026-12-20T14:22:46",
-   "status": "open"
+   "status": "closed",
+   "outcome": "holds",
+   "what": "already on the page: the age of about 200 years is the reader's estimate in age_estimate and the story; the rest describes the tree",
+   "closed": "2026-12-20"
   }
  }
 }

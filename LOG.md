@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 reader judge: one note check closed, nothing else waiting
+
+- A note under london/lon_093 (Woodland Oak of Barnes Common) was flagged `given`. It gives an age of about 200 years, and the page already shows that as the reader's estimate. The rest of the note describes the tree, so the check was closed `holds` ("already on the page"). The note stays on the page as it is.
+- Nothing else waited: no copyright notices, photographs, reports, reader edits, tips, feedback or readers' words. The 12 old `lead` rows in _sightings.json are our own account's photographs, left alone as before. `reader_backlog.py --unjudged` read 0 at start and end. qa source-only is clean.
+
 ## 2026-12-20 reader judge: a second Barnes Common oak live
 
 - **Live**: london/lon_093, The Woodland Oak of Barnes Common, from four app photographs by the reader who sent the Elder Oak (lon_060) two days ago. It is a broad old oak beside a woodland path, about 475 m from the Elder Oak. Its ivy-wrapped trunk opens low into a wide V of great limbs, with a broken limb standing up in the fork. The reader placed the pin by hand, so it is approximate. The age, around 200 years, is the reader's estimate. Their girth of 130 cm stays off the page: it does not fit the trunk and may be a diameter, as with the Elder Oak (recorded in verify_notes). The story is short and keeps to what we know. All three further photographs went in the gallery as the same trunk (the broken limb in the fork). The whole-tree view was not swapped in as lead, because the blind look said "cannot tell". The first frame leads and shows most of the tree. Seven titles added, every photo filed as bare winter.
