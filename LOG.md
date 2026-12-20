@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 night run, fourth attempt: nothing to take
+
+- No claims, 0 READY leads, own research paused, no enrich work. Health red only on the Perth count row (waits on Hidde). Shipped 0 trees.
+
 ## 2026-12-20 night run, third attempt: nothing to take, one log repair
 
 - Re-checked the shelf: no claims, 0 READY leads, 2 truly unpublished verified trees (Taiwan, Wexford), own research paused. Health is red only on the Perth count row, which waits on Hidde's choice about the map strip. The reader photo lon_001 stays with the reader judge. Shipped 0 trees.
