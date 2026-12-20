@@ -103,6 +103,8 @@ def main():
     print(f"bundle: {dest.relative_to(ROOT)} ({dest.stat().st_size // 1024} KB), signed with the upload key")
     # Readers waiting on a fix hear it is out only once this build is listed
     # as released (scripts/bug_fixed_mail.py, Hidde 2026-11-26).
+    # Hidde, 2026-12-20: "help me herinneren t te testen". Out once he has tried it.
+    print("REMIND HIDDE to test on his phone: spread two fingers on a tree's photograph; it opens full screen, zoomed in")
     print(f"once Play has released it to testers: add {code} to \"released\" in data/android-releases.json")
     if apk:
         built = ANDROID / "app" / "build" / "outputs" / "apk" / "release" / "app-release.apk"

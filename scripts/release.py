@@ -321,6 +321,9 @@ Before you submit it (RELEASE_CHECKLIST.md, "Every build"):
     3. Tap "become an ambassador" on Discover: the sheet opens.
     4. Map: pan, tap a pin, open the tree, come back.
     5. Sign out, sign in again.
+    6. NEW, Hidde asked to be reminded (2026-12-20): open a tree, spread two
+       fingers on its photograph. It opens full screen, zoomed in. Say this to
+       him by name when you hand him the build; take it out once he has tried it.
   Anything off: escaped.py --add, and no submit.
   At submit: Version Release -> "Release update over 7-day period using phased release".""")
     # Hidde, 2026-12-16: "onthou dat voor de volgende upload". The opener photo
