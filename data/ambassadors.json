@@ -4459,6 +4459,16 @@
         "The Greenbank Cemetery Beech"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_a94e34ccafeeffaec7bf9e05",
+      "place_slug": "east-hampton",
+      "place_name": "East Hampton",
+      "date": "2026-12-20",
+      "trees": [
+        "The Stewartia on Windmill Lane"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
     }
   ],
   "requested": [
