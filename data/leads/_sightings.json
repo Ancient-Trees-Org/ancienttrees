@@ -22453,6 +22453,45 @@
    "seen": "2026-12-20",
    "judged": "2026-12-20",
    "published_as": "taormina/tao_001"
+  },
+  {
+   "sighting_id": "a6061f31-06e1-4231-bdf5-573837d20e31",
+   "user_id": "p_7981a95e73c9bee6106e2b24",
+   "mine": false,
+   "name": "Pedunculate Oak in London",
+   "unsure_among": null,
+   "species": "Pedunculate Oak",
+   "age": "195",
+   "girth_cm": 130,
+   "girth_hugs": null,
+   "note": "This big oak sits next to a path through the woods, just along from an elder oak which is now under protection of conservation. This one looks to be a similar age, around 200 years old. It has a large and spreading crown with a broken branch in the middle. It's very interesting and has lots of character.",
+   "latitude": 51.468037391329,
+   "longitude": -0.239632290220811,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_7981a95e73c9bee6106e2b24/A6061F31-06E1-4231-BDF5-573837D20E31.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/a6061f31-06e1-4231-bdf5-573837d20e31-extra-1.jpg",
+    "out/sightings/a6061f31-06e1-4231-bdf5-573837d20e31-extra-2.jpg",
+    "out/sightings/a6061f31-06e1-4231-bdf5-573837d20e31-extra-3.jpg"
+   ],
+   "extra_months": [
+    12,
+    12,
+    12
+   ],
+   "nearest_published_m": 476,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-20"
   }
  ]
 }
