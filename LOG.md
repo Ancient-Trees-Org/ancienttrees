@@ -2,10 +2,16 @@
 
 <!-- archive-index -->
 
+<<<<<<< HEAD
 ## 2026-12-20 reader judge: one more test photo from our own account, rejected
 
 - **Rejected**: another "Demo" upload for the Totteridge Yew (lon_001) from our own UI-test account, sent from Amsterdam. It is the same Japanese shrine camphor as the earlier test uploads, not the yew (wrong_subject). Nothing went up and no mail was sent.
 - No copyright notices, reports, note checks, reader edits, tips, feedback or readers' words were waiting. `reader_backlog.py --unjudged` read 0 at start and end. Preflight 0 problems, i18ncheck clean, qa source-only clean.
+=======
+## 2026-12-20 night run (22:33 UTC window): nothing useful to take
+
+- Did nothing to the product. Rung 1: one reader photograph waits (Totteridge Yew, lon_001), not late, so it stays with the reader judge. Rung 2: health.py is red only on the Perth tree-count row, which has its fix and test and stays open until the reader confirms. Own research is paused, 0 READY leads, `recognise.py --stuck` is empty, pagegaps shows only generic species and one Sydney park page (outside the strict cut, so no Google value). Outreach is quiet until 2027-01-05.
+>>>>>>> ccc69590b (LOG: night run found nothing to take)
 
 ## 2026-12-20 session: a tree's photograph can be pinched on its page
 
