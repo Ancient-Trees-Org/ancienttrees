@@ -2,6 +2,12 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 reader judge: the Coopers Field Turkey Oak gets its first photograph
+
+- **Live**: cardiff/crd_006, the Coopers Field Turkey Oak in Bute Park, now has a photograph. A reader sent a daylight app photo from the north end of Coopers Field. It shows a massive, deeply fissured oak trunk with bare crowns above it and fallen oak leaves underfoot. The tree had no photograph before, so this one leads. The pin moved 35 m to the reader's GPS fix and is now confirmed. The tree already had a web page, so the Bute Park count stays at 7.
+- **Held**: another "Demo" upload from our own UI-test account for the Totteridge Yew, sent from Amsterdam. It shows a Japanese camphor at a shrine. It is test data, so nothing went up and no mail was sent.
+- No reports, note checks, reader edits, feedback, copyright notices or new reader trees were waiting. `reader_backlog.py --unjudged` was empty at start and end. Preflight 0 problems, i18ncheck clean, qa source-only clean.
+
 ## 2026-12-20 reader judge: a Bute Park dawn redwood photographed, a Taormina stone pine live
 
 - **Live**: cardiff/crd_011, the Sunken Lawn Dawn Redwood in Bute Park, has its first photograph: a reader's daylight app photo of the whole tree, with its buttressed trunk and the last rust-coloured needles of December. The pin moved 26 m to the reader's GPS fix and is now confirmed. The photo brings the tree onto the web, so the Bute Park page now says "7 to Find".

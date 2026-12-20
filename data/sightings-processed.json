@@ -12802,6 +12802,24 @@
    "lon": -3.1855478,
    "extras": 0,
    "pin_checked": "2026-12-20"
+  },
+  "2887014e-b862-46bb-aadd-3249c9c6cc4f": {
+   "outcome": "published",
+   "date": "2026-12-20",
+   "tree_id": "crd_006",
+   "city_slug": "cardiff",
+   "file": "crd_006-coopers-field-turkey-oak-bute-park.jpg",
+   "reason": "The first photograph of this tree: a big, deeply fissured, mossy oak trunk at the north end of Coopers Field in winter daylight, the bare crowns of the field's oaks behind it and the event tents on the field to the south. Taken 35 m from our approximate pin, by the canal end the recognition line nam",
+   "lat": 51.4857902,
+   "lon": -3.1852631,
+   "extras": 0,
+   "pin_checked": "2026-12-20"
+  },
+  "aa85f463-29d1-409e-815c-2414557b1845": {
+   "outcome": "held",
+   "date": "2026-12-20",
+   "tree_id": "lon_001",
+   "reason": "wrong_tree: another 'Demo' upload from our own UI-test account (mine), sent from the test phone's default point in Amsterdam for the Totteridge Yew. The photograph shows a great camphor on a grassy mound behind a wooden fence with a small shrine hut, not a hollow propped yew. Test data, nothing goes"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

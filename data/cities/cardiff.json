@@ -227,8 +227,8 @@
       "height_m": 33,
       "location": {
         "address": "North end of Coopers Field, Bute Park, Cardiff",
-        "latitude": 51.4855,
-        "longitude": -3.18508,
+        "latitude": 51.48579,
+        "longitude": -3.185263,
         "neighbourhood": "Bute Park"
       },
       "story": "This is the largest Turkey oak recorded in Glamorgan, named county champion in 2023. It is 33 metres tall and 4.13 metres round, and it is still growing fast. Between 2016 and 2023 it gained 27 centimetres in girth.\n\nTurkey oaks come from southern Europe and Asia Minor and grow faster than Britain's own oaks. The bark is mauve-grey and broken into squarish plates. Andrew Pettigrew, head gardener here from 1873, planted Turkey oaks in circular beds in this park, and this may be one of them.",
@@ -243,13 +243,28 @@
       "access": "Free, open public park (Bute Park), open daily.",
       "transport": "Cardiff Central about 20 minutes on foot; Cardiff Queen Street a little closer.",
       "how_to_recognise": "You can recognise it by its mauve-grey bark broken into squarish plates, on a tree 33 metres tall. It stands at the north end of Coopers Field by the canal; the park's other big Turkey oak is at the Sunken Lawn.",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/crd_006-coopers-field-turkey-oak-bute-park.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_cb318bef83fdb411f9c5ed2d",
+        "sighting_id": "2887014e-b862-46bb-aadd-3249c9c6cc4f",
+        "note": "Photographed by a reader and sent through the app (2026-12-20); a viewing pass approved it on 2026-12-20: The first photograph of this tree: a big, deeply fissured, mossy oak trunk at the north end of Coopers Field in winter daylight, the bare crowns of the field's oaks behind it and the event tents on the field to the south. Taken 35 m from our approximate pin, by the canal end the recognition line names. Species seen: deeply fissured dark grey oak bark on a massive trunk, a carpet of lobed oak leaves under bare crowns. Fits the description: a very large old oak trunk at the north end of Coopers Field, crowns rising out of frame, the open field and its tents beyond.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "2887014e-b862-46bb-aadd-3249c9c6cc4f",
+        "moved_m": 35,
+        "date": "2026-12-20",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
       }
     },
     {

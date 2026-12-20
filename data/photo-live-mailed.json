@@ -5077,6 +5077,15 @@
      "city_slug": "cardiff",
      "display_name": null,
      "live": "2026-12-20"
+    },
+    {
+     "sighting_id": "2887014e-b862-46bb-aadd-3249c9c6cc4f",
+     "tree_id": "crd_006",
+     "tree_name": "Coopers Field Turkey Oak, Bute Park",
+     "city": "Cardiff",
+     "city_slug": "cardiff",
+     "display_name": null,
+     "live": "2026-12-20"
     }
    ],
    "sent": [

@@ -473,6 +473,28 @@
    "agreed": null
   },
   {
+   "id": "sight:2887014e-b862-46bb-aadd-3249c9c6cc4f",
+   "seen": "2026-12-20",
+   "kind": "photo of a tree we map",
+   "tree": "Coopers Field Turkey Oak, Bute Park",
+   "city": "Cardiff",
+   "species": "Turkey Oak (Quercus cerris)",
+   "photo": "out/sightings/2887014e-b862-46bb-aadd-3249c9c6cc4f.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 35,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Turkey Oak (Quercus cerris)"
+   },
+   "verdict": "publish",
+   "reason": "First photograph of the Coopers Field Turkey Oak: a big fissured oak trunk at the north end of Coopers Field in winter, 35 m from our approximate pin; now the lead, pin on the reader's fix.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:5d7c084e-0d59-4c25-9e03-3ea433d1eb3d",
    "seen": "2026-12-19",
    "kind": "a tree we do not map",
