@@ -24,8 +24,8 @@
     },
     {
       "user_id": "a9d4dda0-13ee-4f44-985a-c10fcc843402",
-      "place_slug": "calvos",
-      "place_name": "Calvos",
+      "place_slug": "braga",
+      "place_name": "Braga",
       "public": true,
       "since": "2026-10-28",
       "display_name": "Miguel Portugal",
@@ -33,8 +33,8 @@
     },
     {
       "user_id": "a9d4dda0-13ee-4f44-985a-c10fcc843402",
-      "place_slug": "guimaraes",
-      "place_name": "Guimaraes",
+      "place_slug": "calvos",
+      "place_name": "Calvos",
       "public": true,
       "since": "2026-10-28",
       "display_name": "Miguel Portugal",
@@ -51,8 +51,8 @@
     },
     {
       "user_id": "a9d4dda0-13ee-4f44-985a-c10fcc843402",
-      "place_slug": "braga",
-      "place_name": "Braga",
+      "place_slug": "guimaraes",
+      "place_name": "Guimaraes",
       "public": true,
       "since": "2026-10-28",
       "display_name": "Miguel Portugal",
@@ -131,12 +131,12 @@
       "profile_public": true
     },
     {
-      "user_id": "0a819e62-0180-45de-8658-cbc56ec1c35d",
-      "place_slug": "edinburgh",
-      "place_name": "Edinburgh",
+      "user_id": "003fead1-db2b-4f48-adef-4d7a14eb9a9d",
+      "place_slug": "toronto",
+      "place_name": "Toronto",
       "public": true,
       "since": "2026-11-16",
-      "display_name": "Ross B.",
+      "display_name": "Cher T.",
       "profile_public": true
     },
     {
@@ -149,21 +149,21 @@
       "profile_public": true
     },
     {
-      "user_id": "003fead1-db2b-4f48-adef-4d7a14eb9a9d",
-      "place_slug": "toronto",
-      "place_name": "Toronto",
-      "public": true,
-      "since": "2026-11-16",
-      "display_name": "Cher T.",
-      "profile_public": true
-    },
-    {
       "user_id": "88440c17-61af-4607-a533-7ff50753d1be",
       "place_slug": "colchester",
       "place_name": "Colchester",
       "public": true,
       "since": "2026-11-16",
       "display_name": "Laura T.",
+      "profile_public": true
+    },
+    {
+      "user_id": "0a819e62-0180-45de-8658-cbc56ec1c35d",
+      "place_slug": "edinburgh",
+      "place_name": "Edinburgh",
+      "public": true,
+      "since": "2026-11-16",
+      "display_name": "Ross B.",
       "profile_public": true
     },
     {
@@ -284,21 +284,21 @@
       "profile_public": true
     },
     {
-      "user_id": "288df7e0-e991-4bce-98ba-14debec1cce5",
-      "place_slug": "istanbul",
-      "place_name": "Istanbul",
-      "public": true,
-      "since": "2026-11-21",
-      "display_name": "Nick H.",
-      "profile_public": true
-    },
-    {
       "user_id": "f0b2b0c9-a691-4591-b050-e5b6e176d7e6",
       "place_slug": "castlemaine",
       "place_name": "Castlemaine",
       "public": true,
       "since": "2026-11-21",
       "display_name": "David S.",
+      "profile_public": true
+    },
+    {
+      "user_id": "288df7e0-e991-4bce-98ba-14debec1cce5",
+      "place_slug": "istanbul",
+      "place_name": "Istanbul",
+      "public": true,
+      "since": "2026-11-21",
+      "display_name": "Nick H.",
       "profile_public": true
     },
     {
@@ -311,21 +311,21 @@
       "profile_public": true
     },
     {
-      "user_id": "e9fbc8d1-1c6a-4d4f-8e5b-2b53d42a6d0b",
-      "place_slug": "horn-bremen",
-      "place_name": "Horn-Lehe",
-      "public": true,
-      "since": "2026-11-22",
-      "display_name": "ElleP",
-      "profile_public": true
-    },
-    {
       "user_id": "965d5ffa-755e-46ab-a43b-3a5cae84f1db",
       "place_slug": "chiang-mai",
       "place_name": "Chiang Mai",
       "public": true,
       "since": "2026-11-22",
       "display_name": "Jonardon G.",
+      "profile_public": true
+    },
+    {
+      "user_id": "e9fbc8d1-1c6a-4d4f-8e5b-2b53d42a6d0b",
+      "place_slug": "horn-bremen",
+      "place_name": "Horn-Lehe",
+      "public": true,
+      "since": "2026-11-22",
+      "display_name": "ElleP",
       "profile_public": true
     },
     {
@@ -406,24 +406,6 @@
       "profile_public": true
     },
     {
-      "user_id": "32d9a861-e26f-444f-b2fc-872642c1034a",
-      "place_slug": "pemberton",
-      "place_name": "Pemberton",
-      "public": true,
-      "since": "2026-11-28",
-      "display_name": "Shaily N.",
-      "profile_public": true
-    },
-    {
-      "user_id": "d47dcb36-a04d-491b-aea9-243b46578a54",
-      "place_slug": "sequoia-national-park",
-      "place_name": "Sequoia National Park",
-      "public": true,
-      "since": "2026-11-28",
-      "display_name": "Jonathan B.",
-      "profile_public": true
-    },
-    {
       "user_id": "75a59425-b80a-4839-ae0f-7f32df12ea2a",
       "place_slug": "katikati",
       "place_name": "Katikati",
@@ -433,48 +415,12 @@
       "profile_public": true
     },
     {
-      "user_id": "f36e772a-72c9-427b-b3fe-8896208135da",
-      "place_slug": "waipoua-forest",
-      "place_name": "Waipoua Forest",
-      "public": true,
-      "since": "2026-11-29",
-      "display_name": "Madeleine W.",
-      "profile_public": true
-    },
-    {
       "user_id": "fdc445e6-6212-48ef-a557-d3dafca7d8d1",
       "place_slug": "warlingham",
       "place_name": "Warlingham",
       "public": true,
       "since": "2026-11-29",
       "display_name": "Alex R.",
-      "profile_public": true
-    },
-    {
-      "user_id": "15753ca0-472e-4e2e-808d-2ae4055f1452",
-      "place_slug": "groningen",
-      "place_name": "Groningen",
-      "public": true,
-      "since": "2026-11-30",
-      "display_name": "Ricardo S.",
-      "profile_public": true
-    },
-    {
-      "user_id": "46131158-1a3f-4710-9405-e662370356fe",
-      "place_slug": "warsaw",
-      "place_name": "Warsaw",
-      "public": true,
-      "since": "2026-11-30",
-      "display_name": "Peter Kálnai",
-      "profile_public": true
-    },
-    {
-      "user_id": "aa519e2d-e072-4aff-9186-0f2e5d24984c",
-      "place_slug": "munich",
-      "place_name": "Munich",
-      "public": true,
-      "since": "2026-11-30",
-      "display_name": "Michael H.",
       "profile_public": true
     },
     {
@@ -4106,6 +4052,16 @@
         "The Lone Horse Chestnut near Einsiedel"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_95eb0fbb26acf61e95cc3afe",
+      "place_slug": "rome",
+      "place_name": "Rome",
+      "date": "2026-12-20",
+      "trees": [
+        "The Plane on Via Matteo Bandello"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
@@ -6417,10 +6373,20 @@
         "ftl_013",
         "ftl_014",
         "ftl_015",
-        "ftl_016"
+        "ftl_016",
+        "ftl_017",
+        "ftl_018"
       ],
       "since": "2026-12-01",
-      "mailed": []
+      "mailed": [
+        {
+          "date": "2026-12-20",
+          "trees": [
+            "ftl_017",
+            "ftl_018"
+          ]
+        }
+      ]
     },
     "tauranga": {
       "trees": [
@@ -6737,7 +6703,7 @@
       "place_name": "Pemberton",
       "asked": "2026-12-06",
       "kept": null,
-      "removed": null
+      "removed": "2026-12-20"
     },
     {
       "user_id": "p_697eb4a0c77311e0508c5fb0",
@@ -6745,7 +6711,7 @@
       "place_name": "Sequoia National Park",
       "asked": "2026-12-06",
       "kept": null,
-      "removed": null
+      "removed": "2026-12-20"
     },
     {
       "user_id": "p_5a515e0f132d13f33cc32d58",
@@ -6753,7 +6719,7 @@
       "place_name": "Waipoua Forest",
       "asked": "2026-12-06",
       "kept": null,
-      "removed": null
+      "removed": "2026-12-20"
     },
     {
       "user_id": "p_c7a4ca5cb6b3ec857ef912cc",
@@ -6761,7 +6727,7 @@
       "place_name": "Groningen",
       "asked": "2026-12-06",
       "kept": null,
-      "removed": null
+      "removed": "2026-12-20"
     },
     {
       "user_id": "p_3ede14c55de0e0de9b87562a",
@@ -6769,7 +6735,7 @@
       "place_name": "Warsaw",
       "asked": "2026-12-06",
       "kept": null,
-      "removed": null
+      "removed": "2026-12-20"
     },
     {
       "user_id": "p_33b43ae363d99d9b3112f7f6",
@@ -6777,7 +6743,7 @@
       "place_name": "Munich",
       "asked": "2026-12-06",
       "kept": null,
-      "removed": null
+      "removed": "2026-12-20"
     },
     {
       "user_id": "p_c35c044ba2fb9ea5470abeae",
