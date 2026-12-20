@@ -4815,6 +4815,25 @@
     "species": "Olive"
    }
   },
+  "a6061f31-06e1-4231-bdf5-573837d20e31": {
+   "seen_at": "2026-12-20T14:22:48",
+   "tree": "london/lon_093",
+   "values": {
+    "age": "195",
+    "girth_cm": 130,
+    "lat": 51.468037,
+    "lng": -0.239632,
+    "months": [
+     12,
+     12,
+     12,
+     12
+    ],
+    "name": "Pedunculate Oak in London",
+    "note": "c22d976d90a7d4cf",
+    "species": "Pedunculate Oak"
+   }
+  },
   "a64c6a5a-db8d-4168-b1e0-43f3b8caf6a2": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "washington-dc/wdc_043",
