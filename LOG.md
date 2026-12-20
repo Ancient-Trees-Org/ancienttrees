@@ -7,6 +7,10 @@
 - **Changed**: Hidde saw no share button on a tree page in his Chrome, which runs Adblock Plus. The button was on the page, but its class, `share-btn`, is on Fanboy's Social and Annoyance lists, which hide social buttons on every website. It is `send-btn` now, on tree, city and map pages. Looks and behaviour are the same.
 - **Check**: `check_no_control_wears_a_name_ad_blockers_hide()` in qa.py. All our other class names were compared with EasyList, Fanboy's Social and Annoyance and the Dutch list: only the cookie bar is on one, left as it is.
 
+## 2026-12-20 night run (fourth attempt): Seoul ginkgo enriched
+
+- Enrichment pass rome+madrid+seoul (verify agent, 7 gaps in 3 trees): seo_009 (Olympic Park Ginkgo) gets its register entry (protected tree 서24-2, list no. 209, read through the Korean Wikipedia copy of Seoul's list) and a November best_time (ginkgo.json: worth the trip). mad_020 not closed (no evidence it is the registered Retiro eucalyptus, which stands elsewhere in the park); rom_035 not searched. Remaining gaps recorded as dead ends for 90 days. Preflight 0 problems. Open app BUG rows unchanged (need a device or Hidde).
+
 ## 2026-12-20 night run (third attempt): nothing to publish
 
 - No claims standing. leads.py --ready: 0. passcheck --pending: only two unpublished verified trees without a duplicate or id clash (taiwan 1, wexford 1), too few for a write pass; every other file is stale or flagged duplicate. Own research paused. health.py: the deploy "failure" is the older run, the head run is pending (the rest cancelled by newer pushes). Open app BUG rows: Perth count (waits for the reader) and pinch-zoom discoverability (UX, waits for Hidde). Nothing shipped.

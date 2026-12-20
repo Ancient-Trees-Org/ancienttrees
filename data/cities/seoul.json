@@ -373,7 +373,8 @@
       "access": "Free. In Olympic Park, a public park; seen from the path, with a low fence keeping feet off its roots.",
       "verified_sources": [
         "Protected-tree board at the tree by the Songpa-gu Office, photographed by a reader on 2026-12-20 (보호수 서24-2: Ginkgo biloba, protected 3 July 1968, 530 years at designation, 17.5 m tall, 600 cm round, 424 Olympic-ro, Olympic Park)",
-        "https://mediahub.seoul.go.kr/archives/2007072 (Seoul Metropolitan Government, Mediahub: a walk along Mongchon Fortress in Olympic Park, the Baekje earthen fortress, with a big ginkgo designated a protected tree on the Mongchon Fortress path)"
+        "https://mediahub.seoul.go.kr/archives/2007072 (Seoul Metropolitan Government, Mediahub: a walk along Mongchon Fortress in Olympic Park, the Baekje earthen fortress, with a big ginkgo designated a protected tree on the Mongchon Fortress path)",
+        "https://ko.wikipedia.org/wiki/서울특별시의_보호수_목록"
       ],
       "found_by_reader": {
         "sighting_id": "7d81ec3f-7b0f-4acc-902f-5ded18e04193",
@@ -421,7 +422,18 @@
           "sign_subject": false,
           "note": "Photographed by a reader and sent to Ancient Trees (2026-12-20, through the app); viewed and approved on 2026-12-20: the whole bare ginkgo from the path: one thick dark trunk splitting into upswept limbs, one long limb reaching low to the right on a post, a low round metal fence and a black Protected Tree board in front, the grassy earthen ramparts of Mongchon Fortress and park lawns behind, bright winter daylight, colour. Not an open licence: ask before reuse elsewhere."
         }
-      ]
+      ],
+      "official_register": {
+        "name": "Seoul Metropolitan Government protected trees list (서울특별시 보호수), no. 서24-2",
+        "url": null
+      },
+      "best_time": {
+        "months": [
+          11
+        ],
+        "label": "the whole crown turns butter gold, then drops in a day or two",
+        "kind": "autumn colour"
+      }
     }
   ]
 }
