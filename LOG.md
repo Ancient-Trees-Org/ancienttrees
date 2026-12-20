@@ -2,6 +2,13 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 session: where Android stutters, measured, nothing changed yet
+
+- **Why**: Play Console says 11.93% of Android sessions have too many frozen frames, against 1.95% at similar apps (Hidde: "Zoek het uit").
+- **Measured** on build 16's source, shrunk as for Play, Android 17 emulator: panning the map, scrolling a tree page and Discover never held the screen for 100 ms. Every cold start did: the first frame held it 240 to 490 ms, often followed by one or two frames of 100 to 180. Opening a tree page: two of about 105 ms. A cheap phone is several times slower, so the start is the likely place for a frame over 700 ms. Not proven on a real phone.
+- **Ours in it**: HeroCover unpacks its photograph (1.3 MB, 1320 x 2868) on the main thread in the first frame; on a background thread the median first frame fell about 15% (390 to 334 ms, and 329 to 274 with code prepared ahead; six starts each, noisy). The app ships only the libraries' baseline profile, none for its own code; preparing it ahead took the median from 390 to 329. About half of the first frame is Android's own drawing start-up.
+- **Also seen, once, one phone**: 6 s freeze at the sign-in wall inside Google's account sheet call (GoogleOneTap.offer runs on the main thread).
+
 ## 2026-12-20 reader judge: the Faculty Glade Buckeye gets its first photographs
 
 - **What changed**: a reader's four photographs of the Faculty Glade Buckeye (Oakland/Berkeley, oak_004) are on its page. Until now the tree had no photograph. The lead shows the whole gnarled, hollowed trunk on the lawn by the path. Three more from the path side went to the gallery, each recorded as the same trunk. All four are filed as bare (December, `season_seen` bare).
