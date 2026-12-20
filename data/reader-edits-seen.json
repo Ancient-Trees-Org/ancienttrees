@@ -3061,6 +3061,23 @@
     "species": "Corymbia aparrerinja “Ghost Gum”"
    }
   },
+  "68968c05-1418-4111-9c9b-55146d5ea909": {
+   "seen_at": "2026-12-20T02:58:01",
+   "tree": "nashville/nsh_009",
+   "values": {
+    "age": "150 years",
+    "girth_cm": 550,
+    "lat": 36.056227,
+    "lng": -86.885033,
+    "months": [
+     12,
+     12
+    ],
+    "name": "Harpeth Hills GC Oak",
+    "note": "201eb313d3ab54a8",
+    "species": "Shumard Oak"
+   }
+  },
   "69a3368c-706a-4745-9b9c-a2a36eaeb9a5": {
    "seen_at": "2026-12-12T12:51:52",
    "tree": "santiago-de-compostela/sdc_001",
