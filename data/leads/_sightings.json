@@ -22489,9 +22489,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-20"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-20: a big oak in bare winter crown beside a woodland path, its ivy-wrapped trunk opening low into a wide V of great limbs with a shattered broken limb standing up in the middle, holly and bramble around its foot, overcast daylight, colour. Three further photographs show the same trunk: the whole tree from the path, the tree from the other side of the path, and the fork close up with an old scar on the left limb. Live as london/lon_093 under the closed list (a broad, many-limbed old oak; hand-placed pin, approximate).",
+   "seen": "2026-12-20",
+   "judged": "2026-12-20",
+   "published_as": "london/lon_093"
   }
  ]
 }

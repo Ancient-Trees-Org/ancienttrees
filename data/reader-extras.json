@@ -3522,6 +3522,43 @@
    },
    "tree": "siliqua/slq_001"
   },
+  "a6061f31-06e1-4231-bdf5-573837d20e31": {
+   "extras": {
+    "1": {
+     "date": "2026-12-20",
+     "file": "lon_093-the-woodland-oak-of-barnes-common-a6061f31-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-20",
+     "file": "lon_093-the-woodland-oak-of-barnes-common-a6061f31-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-20",
+     "file": "lon_093-the-woodland-oak-of-barnes-common-a6061f31-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the low wide V of limbs from an ivy-wrapped trunk, with the shattered broken limb standing up in the fork",
+     "in_new": "centre, the fork above the ivy at the foot of the frame",
+     "in_old": "centre, the fork above the ivy, the broken limb upright between the two big limbs"
+    },
+    "2": {
+     "feature": "the shattered broken limb standing up in the fork above the ivy-wrapped trunk",
+     "in_new": "centre right, the splintered stub between the two upright limbs",
+     "in_old": "centre, the splintered stub between the two big limbs"
+    },
+    "3": {
+     "feature": "the shattered broken limb standing up in the fork of the trunk",
+     "in_new": "centre, the splintered stub rising between the limbs above the trunk",
+     "in_old": "centre, the splintered stub between the two big limbs"
+    }
+   },
+   "tree": "london/lon_093"
+  },
   "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
    "extras": {
     "1": {

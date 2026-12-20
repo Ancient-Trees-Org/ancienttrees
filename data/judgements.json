@@ -495,6 +495,35 @@
    "agreed": null
   },
   {
+   "id": "lead:a6061f31-06e1-4231-bdf5-573837d20e31",
+   "seen": "2026-12-20",
+   "kind": "a tree we do not map",
+   "tree": "Pedunculate Oak in London",
+   "city": null,
+   "species": "Pedunculate Oak",
+   "photo": "p_7981a95e73c9bee6106e2b24/A6061F31-06E1-4231-BDF5-573837D20E31.jpg",
+   "reader_note": "This big oak sits next to a path through the woods, just along from an elder oak which is now under protection of conservation. This one looks to be a similar age, around 200 years old. It has a large and spreading crown with a broken branch in the middle. It's very interesting and has lots of character.",
+   "reader_girth_cm": 130,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": 0.332,
+    "via": "girth",
+    "note": "33% of the genus reference (392 cm, n=2, max 392)  THIN: fewer than ten records, treat as a hint"
+   },
+   "verdict": "publish",
+   "reason": "Live as london/lon_093: four photographs of one broad, many-limbed old oak beside a woodland path on Barnes Common, about 475 m from the Elder Oak the same reader sent; the trunk opens low into a wide V of great limbs with a broken limb upright in the fork. Somewhat special, a photograph, a hand-placed pin (approximate). The reader's 130 cm girth is left off the page: it does not fit the trunk and may be a diameter.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:5d7c084e-0d59-4c25-9e03-3ea433d1eb3d",
    "seen": "2026-12-19",
    "kind": "a tree we do not map",

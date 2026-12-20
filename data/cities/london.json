@@ -3381,6 +3381,100 @@
           "sign_subject": true
         }
       ]
+    },
+    {
+      "id": "lon_093",
+      "name": "The Woodland Oak of Barnes Common",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "around 200 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Woodland path, Barnes Common, Barnes, London SW13",
+        "latitude": 51.468037391329,
+        "longitude": -0.239632290220811,
+        "neighbourhood": "Barnes, South West London"
+      },
+      "story": "A big pedunculate oak beside a woodland path on Barnes Common, about 500 metres from the Elder Oak, which Barnes Conservation has fenced off to let the ground around it recover. It is around 200 years old by a visitor's estimate, close to the Elder Oak's own age by the board beside that tree.",
+      "verified_sources": [],
+      "access": "Free. Beside a woodland path on Barnes Common, open at all hours.",
+      "how_to_recognise": "Beside a woodland path: an ivy-wrapped oak trunk that opens low into a wide V of great limbs, with the shattered stump of a broken limb standing up in the middle of the fork.",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "a6061f31-06e1-4231-bdf5-573837d20e31",
+        "date": "2026-12-20",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "found_by_reader": {
+        "sighting_id": "a6061f31-06e1-4231-bdf5-573837d20e31",
+        "date": "2026-12-20"
+      },
+      "verify_notes": "2026-12-20 reader judge: sent by a reader through the app (a6061f31-06e1-4231-bdf5-573837d20e31). Photographs viewed: a big oak in bare winter crown beside a woodland path, its ivy-wrapped trunk opening low into a wide V of great limbs with a shattered broken limb standing up in the middle, holly and bramble around its foot, overcast daylight, colour. Three further photographs show the same trunk: the whole tree from the path, the tree from the other side of the path, and the fork close up with an old scar on the left limb. Published under the closed list for a reader's tree (a photograph and somewhat special: a broad, many-limbed old oak). The same account sent the Elder Oak (lon_060), about 475 m away, two days before. The reader's own figures: name 'Pedunculate Oak in London', species 'Pedunculate Oak', age '195', girth 130 cm. The girth is left off the page and out of girth_cm: 130 cm round does not fit the trunk in the photographs and may be a diameter, as the same reader gave for the Elder Oak. Species from the reader; bark and habit fit an oak, no leaves to tell robur from petraea. Not on any register within 100 m (corroborate.py). Pin hand-placed, so approximate.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/lon_093-woodland-oak-barnes-common.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1280,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date, kept by the app",
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_7981a95e73c9bee6106e2b24",
+        "sighting_id": "a6061f31-06e1-4231-bdf5-573837d20e31",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-20, through the app); viewed and approved on 2026-12-20. Not an open licence: ask before reuse elsewhere."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/lon_093-the-woodland-oak-of-barnes-common-a6061f31-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_7981a95e73c9bee6106e2b24",
+          "sighting_id": "a6061f31-06e1-4231-bdf5-573837d20e31-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-20 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/lon_093-the-woodland-oak-of-barnes-common-a6061f31-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_7981a95e73c9bee6106e2b24",
+          "sighting_id": "a6061f31-06e1-4231-bdf5-573837d20e31-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-20 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/lon_093-the-woodland-oak-of-barnes-common-a6061f31-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_7981a95e73c9bee6106e2b24",
+          "sighting_id": "a6061f31-06e1-4231-bdf5-573837d20e31-extra-3",
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-20 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
+        }
+      ]
     }
   ]
 }
