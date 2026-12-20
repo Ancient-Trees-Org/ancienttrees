@@ -22297,6 +22297,41 @@
    "seen": "2026-12-20",
    "judged": "2026-12-20",
    "published_as": "rotterdam/rot_019"
+  },
+  {
+   "sighting_id": "79eae424-cbc5-453d-b5ca-e174aa942e7e",
+   "user_id": "p_064cc750d7e96fa90046487e",
+   "mine": false,
+   "name": "Scots Pine in Etoy",
+   "unsure_among": null,
+   "species": "Scots Pine",
+   "age": "80-130",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 46.4868977924853,
+   "longitude": 6.42062710384643,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_064cc750d7e96fa90046487e/79EAE424-CBC5-453D-B5CA-E174AA942E7E.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/79eae424-cbc5-453d-b5ca-e174aa942e7e-extra-1.jpg"
+   ],
+   "extra_months": [
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-20"
   }
  ]
 }
