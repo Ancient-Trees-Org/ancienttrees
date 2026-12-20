@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 fourth attempt (same window): small photo copies only
+
+- Pulled, no claims, 0 READY, `enrich.py --next` empty, own research paused. Only work found: `vendor_photos.py` made 48 small copies of our own photographs (so the app's images load at the size shown) and updated the manifest. hor_001 and ulh_001 could not be downscaled (Pillow missing here); the daily photos.yml will take them. Nothing else changed. The two open app bugs are as before (Perth count waits on the reader; photo zoom is a UX row for Hidde).
+
 ## 2026-12-20 third attempt (same window): still nothing to ship
 
 - Re-checked in order: pull, no claims, 0 READY, `passcheck.py --pending` shows only taiwan (1) and wexford (1) unpublished (under six, not a pass), the rest stale or id clashes with live trees. Health red only on the two open app bugs (Perth count: fixed, waits on the reader; photo zoom discoverability: UX row, waits for Hidde). Own research paused. No change made.

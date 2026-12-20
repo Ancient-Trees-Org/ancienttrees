@@ -2044,6 +2044,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/bfa_001-the-plane-of-westbury-garden-b2e3d80d.jpg": {
+   "base": "bfa_001-the-plane-of-westbury-garden-b2e3d80d",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/7/73/%C3%81rvore_isolada_em_Santa_Tecla.jpg": {
    "base": "brg_002-the-cork-oak-of-santa-tecla",
    "widths": [
@@ -2446,8 +2452,32 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/bud_001-the-tree-of-science.jpg": {
+   "base": "bud_001-the-tree-of-science",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/f/ff/2017_The_most_beautiful_plane_tree_of_the_J%C3%A1szai_Mari_square_HU.jpg": {
    "base": "bud_013-the-plane-tree-of-j-szai-mari-square",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/bud_014-meadow-walnut-of-margaret-island.jpg": {
+   "base": "bud_014-meadow-walnut-of-margaret-island",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/bud_015-philemon-and-baucis-planes.jpg": {
+   "base": "bud_015-philemon-and-baucis-planes",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/bud_016-many-trunked-pagoda-tree-of-margaret-island.jpg": {
+   "base": "bud_016-many-trunked-pagoda-tree-of-margaret-island",
    "widths": [
     500
    ]
@@ -2880,6 +2910,102 @@
   },
   "https://ancienttrees.app/photos/cdf_001-the-brandywine-sycamore-lafayette-sycamore-c0841407-x2.jpg": {
    "base": "cdf_001-the-brandywine-sycamore-lafayette-sycamore-c0841407-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cdf_002-eastern-hemlock-of-old-kennett-meetinghouse.jpg": {
+   "base": "cdf_002-eastern-hemlock-of-old-kennett-meetinghouse",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cdf_002-the-eastern-hemlock-of-old-kennett-meetinghouse-0c0bcd97-x1.jpg": {
+   "base": "cdf_002-the-eastern-hemlock-of-old-kennett-meetinghouse-0c0bcd97-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cdf_002-the-eastern-hemlock-of-old-kennett-meetinghouse-0c0bcd97-x2.jpg": {
+   "base": "cdf_002-the-eastern-hemlock-of-old-kennett-meetinghouse-0c0bcd97-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cdf_002-the-eastern-hemlock-of-old-kennett-meetinghouse-0c0bcd97-x3.jpg": {
+   "base": "cdf_002-the-eastern-hemlock-of-old-kennett-meetinghouse-0c0bcd97-x3",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cdf_003-tulip-tree-of-old-kennett-meetinghouse.jpg": {
+   "base": "cdf_003-tulip-tree-of-old-kennett-meetinghouse",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cdf_003-the-tulip-tree-of-old-kennett-meetinghouse-3ef31b25-x1.jpg": {
+   "base": "cdf_003-the-tulip-tree-of-old-kennett-meetinghouse-3ef31b25-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cdf_003-the-tulip-tree-of-old-kennett-meetinghouse-3ef31b25-x2.jpg": {
+   "base": "cdf_003-the-tulip-tree-of-old-kennett-meetinghouse-3ef31b25-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cdf_003-the-tulip-tree-of-old-kennett-meetinghouse-3ef31b25-x3.jpg": {
+   "base": "cdf_003-the-tulip-tree-of-old-kennett-meetinghouse-3ef31b25-x3",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cdf_004-northern-white-cedar-of-old-kennett-meetinghouse.jpg": {
+   "base": "cdf_004-northern-white-cedar-of-old-kennett-meetinghouse",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cdf_004-the-northern-white-cedar-of-old-kennett-meetinghouse-b572d473-x1.jpg": {
+   "base": "cdf_004-the-northern-white-cedar-of-old-kennett-meetinghouse-b572d473-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cdf_004-the-northern-white-cedar-of-old-kennett-meetinghouse-b572d473-x2.jpg": {
+   "base": "cdf_004-the-northern-white-cedar-of-old-kennett-meetinghouse-b572d473-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cdf_004-the-northern-white-cedar-of-old-kennett-meetinghouse-b572d473-x3.jpg": {
+   "base": "cdf_004-the-northern-white-cedar-of-old-kennett-meetinghouse-b572d473-x3",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cdf_005-yellow-buckeye-of-old-kennett-meetinghouse.jpg": {
+   "base": "cdf_005-yellow-buckeye-of-old-kennett-meetinghouse",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cdf_005-the-yellow-buckeye-of-old-kennett-meetinghouse-1fdc06a1-x1.jpg": {
+   "base": "cdf_005-the-yellow-buckeye-of-old-kennett-meetinghouse-1fdc06a1-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cdf_005-the-yellow-buckeye-of-old-kennett-meetinghouse-1fdc06a1-x2.jpg": {
+   "base": "cdf_005-the-yellow-buckeye-of-old-kennett-meetinghouse-1fdc06a1-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cdf_005-the-yellow-buckeye-of-old-kennett-meetinghouse-1fdc06a1-x3.jpg": {
+   "base": "cdf_005-the-yellow-buckeye-of-old-kennett-meetinghouse-1fdc06a1-x3",
    "widths": [
     500
    ]
@@ -7115,6 +7241,24 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/kns_002-the-black-cherry-of-north-mill-road.jpg": {
+   "base": "kns_002-the-black-cherry-of-north-mill-road",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/kns_002-the-black-cherry-of-north-mill-road-ac51b6b1-x1.jpg": {
+   "base": "kns_002-the-black-cherry-of-north-mill-road-ac51b6b1-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/kns_002-the-black-cherry-of-north-mill-road-ac51b6b1-x2.jpg": {
+   "base": "kns_002-the-black-cherry-of-north-mill-road-ac51b6b1-x2",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/krn_001-mariam-dearit.jpg": {
    "base": "krn_001-mariam-dearit",
    "widths": [
@@ -7213,6 +7357,12 @@
   },
   "https://ancienttrees.app/photos/kis_001-kapok-of-the-kisantu-botanic-garden.jpg": {
    "base": "kis_001-kapok-of-the-kisantu-botanic-garden",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/kli_001-the-beach-oak-of-klippinge.jpg": {
+   "base": "kli_001-the-beach-oak-of-klippinge",
    "widths": [
     500
    ]
@@ -12105,6 +12255,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/pfu_001-the-twisted-beech-of-pfungstadt.jpg": {
+   "base": "pfu_001-the-twisted-beech-of-pfungstadt",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/pfu_001-the-twisted-beech-of-pfungstadt-5165818a-x1.jpg": {
+   "base": "pfu_001-the-twisted-beech-of-pfungstadt-5165818a-x1",
+   "widths": [
+    500
+   ]
+  },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/104286818/large.jpg": {
    "base": "phl_001-bartram-s-ginkgo",
    "widths": [
@@ -12746,6 +12908,30 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/rom_025-the-plane-of-viale-jonio.jpg": {
+   "base": "rom_025-the-plane-of-viale-jonio",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/rom_025-the-plane-of-viale-jonio-945d266f-x1.jpg": {
+   "base": "rom_025-the-plane-of-viale-jonio-945d266f-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/rom_025-the-plane-of-viale-jonio-945d266f-x2.jpg": {
+   "base": "rom_025-the-plane-of-viale-jonio-945d266f-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/rom_025-the-plane-of-viale-jonio-945d266f-x3.jpg": {
+   "base": "rom_025-the-plane-of-viale-jonio-945d266f-x3",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/rom_028-the-hackberry-of-the-mura-latine.jpg": {
    "base": "rom_028-the-hackberry-of-the-mura-latine",
    "widths": [
@@ -12772,6 +12958,30 @@
   },
   "https://ancienttrees.app/photos/rom_034-michelangelo-cypress-of-the-baths-of-diocletian.jpg": {
    "base": "rom_034-michelangelo-cypress-of-the-baths-of-diocletian",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/rom_035-plane-on-via-matteo-bandello.jpg": {
+   "base": "rom_035-plane-on-via-matteo-bandello",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/rom_035-the-plane-on-via-matteo-bandello-616123f3-x1.jpg": {
+   "base": "rom_035-the-plane-on-via-matteo-bandello-616123f3-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/rln_001-grandfather-the-roslin-glen-chestnut.jpg": {
+   "base": "rln_001-grandfather-the-roslin-glen-chestnut",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/rln_002-grandmother-the-second-roslin-glen-chestnut.jpg": {
+   "base": "rln_002-grandmother-the-second-roslin-glen-chestnut",
    "widths": [
     500
    ]
@@ -13808,6 +14018,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/shd_001-the-root-beech-of-store-heddinge.jpg": {
+   "base": "shd_001-the-root-beech-of-store-heddinge",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/shd_001-the-root-beech-of-store-heddinge-a25305ba-x1.jpg": {
+   "base": "shd_001-the-root-beech-of-store-heddinge-a25305ba-x1",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/stw_001-the-north-door-yews-of-st-edward-s-stow-on-the-wold-ea481510.jpg": {
    "base": "stw_001-the-north-door-yews-of-st-edward-s-stow-on-the-wold-ea481510",
    "widths": [
@@ -13994,6 +14216,72 @@
   },
   "https://ancienttrees.app/photos/syd_009-zetland-hill-s-fig.jpg": {
    "base": "syd_009-zetland-hill-s-fig",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/syd_012-children-s-fig.jpg": {
+   "base": "syd_012-children-s-fig",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/syd_012-children-s-fig-f2f4409f.jpg": {
+   "base": "syd_012-children-s-fig-f2f4409f",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/syd_017-strangler-fig-royal-botanic-garden.jpg": {
+   "base": "syd_017-strangler-fig-royal-botanic-garden",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/syd_017-strangler-fig-royal-botanic-garden-ca3d8815.jpg": {
+   "base": "syd_017-strangler-fig-royal-botanic-garden-ca3d8815",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/syd_018-altissima-fig-royal-botanic-garden.jpg": {
+   "base": "syd_018-altissima-fig-royal-botanic-garden",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/syd_018-altissima-fig-royal-botanic-garden-1334f724.jpg": {
+   "base": "syd_018-altissima-fig-royal-botanic-garden-1334f724",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/syd_019-black-booyong-royal-botanic-garden.jpg": {
+   "base": "syd_019-black-booyong-royal-botanic-garden",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/syd_019-black-booyong-royal-botanic-garden-93041445.jpg": {
+   "base": "syd_019-black-booyong-royal-botanic-garden-93041445",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/syd_019-black-booyong-royal-botanic-garden-50d68b75.jpg": {
+   "base": "syd_019-black-booyong-royal-botanic-garden-50d68b75",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/syd_020-weeping-lilly-pilly-palm-grove.jpg": {
+   "base": "syd_020-weeping-lilly-pilly-palm-grove",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/syd_020-weeping-lilly-pilly-palm-grove-893152f3.jpg": {
+   "base": "syd_020-weeping-lilly-pilly-palm-grove-893152f3",
    "widths": [
     500
    ]
