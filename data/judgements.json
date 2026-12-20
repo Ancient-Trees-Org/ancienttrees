@@ -577,6 +577,28 @@
    "agreed": null
   },
   {
+   "id": "sight:0fcb0522-5c0d-4680-8273-0b2a0ee20e27",
+   "seen": "2026-12-20",
+   "kind": "photo of a tree we map",
+   "tree": "Faculty Glade Buckeye",
+   "city": "Oakland",
+   "species": "California Buckeye (Aesculus californica)",
+   "photo": "out/sightings/0fcb0522-5c0d-4680-8273-0b2a0ee20e27.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 475,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about California Buckeye (Aesculus californica)"
+   },
+   "verdict": "publish",
+   "reason": "Lead photograph and three more of the gnarled, hollowed buckeye on the Faculty Glade lawn by the path, bare as the species is in December; first photograph of this tree. Pin moved 475 m by hand to the photograph's GPS fix on the Glade, now confirmed.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:5d7c084e-0d59-4c25-9e03-3ea433d1eb3d",
    "seen": "2026-12-19",
    "kind": "a tree we do not map",

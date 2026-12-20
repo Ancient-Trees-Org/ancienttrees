@@ -2,6 +2,12 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 reader judge: the Faculty Glade Buckeye gets its first photographs
+
+- **What changed**: a reader's four photographs of the Faculty Glade Buckeye (Oakland/Berkeley, oak_004) are on its page. Until now the tree had no photograph. The lead shows the whole gnarled, hollowed trunk on the lawn by the path. Three more from the path side went to the gallery, each recorded as the same trunk. All four are filed as bare (December, `season_seen` bare).
+- **Pin**: the photograph's GPS stands on Faculty Glade, while our approximate pin lay 475 m west of it, past the 300 m automatic limit. I looked at the photos (glade lawn, path, lamp posts, as in the recognition line) and moved the pin by hand to the fix. It is now confirmed, with a `pin_source` note saying why.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, tips or feedback. The 12 `_sightings.json` leads without a hold are still our own account's photographs from September and October. `--unjudged` read 0 at the start and at the end. qa, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-20 session: Google Play's crash numbers are read directly
 
 - **Now**: `app_crashes.py --rate` prints Google's crash and freeze share per Android build beside Apple's and ours (scripts/play_vitals.py, Play Developer Reporting API, read-only, Mac only; Hidde enabled it and signed in). Hidde: "moet jij niet direct aan die api zitten?", "Ja, zet maar op".

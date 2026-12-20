@@ -350,6 +350,43 @@
    },
    "tree": "kununurra/knx_001"
   },
+  "0fcb0522-5c0d-4680-8273-0b2a0ee20e27": {
+   "extras": {
+    "1": {
+     "date": "2026-12-20",
+     "file": "oak_004-faculty-glade-buckeye-0fcb0522-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-20",
+     "file": "oak_004-faculty-glade-buckeye-0fcb0522-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-20",
+     "file": "oak_004-faculty-glade-buckeye-0fcb0522-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the hollowed swollen trunk with a hole through its lower half",
+     "in_new": "centre, seen from the path with the rock at its foot",
+     "in_old": "centre, the same trunk seen from the lawn side with its hollow at lower left"
+    },
+    "2": {
+     "feature": "the hollowed swollen trunk under a wide crown of pale bare limbs",
+     "in_new": "centre, whole tree from the path, rock at its foot",
+     "in_old": "centre, the same trunk and pale crown from the lawn side"
+    },
+    "3": {
+     "feature": "the single leaning trunk with a hole halfway up and burls",
+     "in_new": "centre, path to its left, rock at its foot",
+     "in_old": "centre, the same leaning trunk with its hole and burls"
+    }
+   },
+   "tree": "oakland/oak_004"
+  },
   "10224fce-ab14-4205-bbe5-695592bb559b": {
    "extras": {
     "1": {

@@ -142,8 +142,8 @@
       "age_basis": "source",
       "location": {
         "address": "Faculty Glade, UC Berkeley campus, Berkeley, CA 94720",
-        "latitude": 37.873,
-        "longitude": -122.2617,
+        "latitude": 37.87187,
+        "longitude": -122.256487,
         "neighbourhood": "Berkeley"
       },
       "story": "In the 1950s a UC Berkeley tree committee wanted this buckeye cut down. One man argued against it, and the buckeye stayed. Seventy years on it is still standing in Faculty Glade, the lawn beside the Faculty Club.\n\nThe campus paper, the Berkeleyan, wrote about it in 1995 as an ancient buckeye whose trunk was a structural marvel. In 2023, when a storm damaged a buckeye at the UC Botanical Garden, the campus news service reached for this one as the comparison. An alumni guide to favourite places on campus describes an old, gnarled tree in the glade that looks dead and comes back with new growth every year, though it does not name the species.\n\nHow old it is, nobody can yet say with a source in hand. The documented floor is seventy-odd years, because it was already standing, and already argued over, in the 1950s. A planting date is sometimes repeated, but we have not been able to read it on a page that can back it up, so we leave it out. If you know where it comes from, tell us.\n\nFaculty Glade is open campus ground, free with no hours posted, about ten to twelve minutes on foot from Downtown Berkeley BART.",
@@ -155,15 +155,74 @@
       ],
       "access": "Free; open grounds of UC Berkeley, Faculty Glade is a public lawn beside the Faculty Club, no hours published.",
       "transport": "BART Downtown Berkeley station, roughly 10 to 12 minutes on foot to Faculty Glade.",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "curation_status": "flagged",
       "verify_notes": "Berkeleyan 27 Sep 1995: ancient buckeye in Faculty Glade, already standing in the 1950s when a campus tree committee wanted it removed (Robert Cockrell argued against it); trunk described as a structural marvel. UC Berkeley news 28 Mar 2023 refers to the buckeye in Faculty Glade as the comparison for the UC Botanical Garden buckeye. Alumni page (undated, recent): old gnarled tree that looks dead but returns each year with new growth (does not name species). UNVERIFIED lead: a UC CNR page (cnr.berkeley.edu/breakthroughs/wt16/the-big-picture, seen only as a search summary, page did not fetch) says planted 1882, 'seemingly deadened from the inside out but continues to bloom every spring', 'perhaps the best-loved tree on campus'; also on the 'Tall Tree Tales of Cal' campus tour. Do not use 1882 until read on the page. Alive: iNaturalist research-grade California buckeye observations at 37.8730,-122.2617 on 2019-04-26, 2024-04-27 and 2025-07-17 (cluster at Faculty Glade; I could not open the observation text to confirm it is this individual). Pin is the glade area, not the trunk.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/oak_004-faculty-glade-buckeye.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
-      }
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_69e1f1cf04e80010dc3bd761",
+        "sighting_id": "0fcb0522-5c0d-4680-8273-0b2a0ee20e27",
+        "note": "Photographed by a reader and sent through the app (2026-12-20); a viewing pass approved it on 2026-12-20: The whole tree in daylight: a squat, hollowed, gnarled buckeye trunk with a wide bare crown of pale grey branches, on a lawn beside a paved path with lamp posts and redwoods behind, which is Faculty Glade. The photograph's own GPS stands on the Glade; our approximate pin was 475 m west of it. Species seen: smooth pale grey bark on the limbs, a short swollen trunk, many crooked bare twigs; California buckeye drops its leaves in late summer and stands bare in December. Fits the description: an old, gnarled buckeye on the sloping lawn of a glade, beside a path, as the recognition line says.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "0fcb0522-5c0d-4680-8273-0b2a0ee20e27",
+        "moved_m": 475,
+        "date": "2026-12-20",
+        "note": "Moved by hand past the 300 m automatic limit: the reader's four photographs show the gnarled buckeye on the Faculty Glade lawn beside the path, and their GPS stands on the Glade; our old pin lay west of campus, away from the Glade the sources name."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/oak_004-faculty-glade-buckeye-0fcb0522-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_69e1f1cf04e80010dc3bd761",
+          "sighting_id": "0fcb0522-5c0d-4680-8273-0b2a0ee20e27-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-20 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/oak_004-faculty-glade-buckeye-0fcb0522-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_69e1f1cf04e80010dc3bd761",
+          "sighting_id": "0fcb0522-5c0d-4680-8273-0b2a0ee20e27-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-20 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/oak_004-faculty-glade-buckeye-0fcb0522-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_69e1f1cf04e80010dc3bd761",
+          "sighting_id": "0fcb0522-5c0d-4680-8273-0b2a0ee20e27-extra-3",
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-20 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     }
   ]
 }
