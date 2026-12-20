@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 night run, third attempt: nothing to take, one log repair
+
+- Re-checked the shelf: no claims, 0 READY leads, 2 truly unpublished verified trees (Taiwan, Wexford), own research paused. Health is red only on the Perth count row, which waits on Hidde's choice about the map strip. The reader photo lon_001 stays with the reader judge. Shipped 0 trees.
+- Repaired LOG.md: a merge-conflict marker pair from the last two entries was left in the file; both entries are kept.
+
 ## 2026-12-20 reader judge: one more test photo from our own account, rejected
 
 - **Rejected**: another "Demo" upload for the Totteridge Yew (lon_001) from our own UI-test account, sent from Amsterdam. It is the same Japanese shrine camphor as the earlier test uploads, not the yew (wrong_subject). Nothing went up and no mail was sent.
