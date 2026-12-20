@@ -24,6 +24,9 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 Sunday, no Monday duties. Last 24 hours: reader-judge commits (Harpeth Hills oak live in Nashville, Old Kennett red oak in Chadds Ford), night-run logs, a digest, photo copies; no site or copy source changed. Built Nashville, Chadds Ford and home: no em dashes or banned words. The new Harpeth Hills Oak page builds, its story attributes the girth to a visitor, pin honestly approximate.
 - WARN site/dist/collections/ancient-oaks-of-europe.html and europes-most-remarkable-yews.html: "every coordinate verified" still on the page, and the app's collection screen shows the same sentence (collection.png, ancient oaks). About a third of pins are approximate. Hard rule 2 (faked precision). Standing since 2026-12-15, fifth day.
 - WARN data/cities/denver.json dnv_001 (Shakespeare Elm): species still "Wych Elm (Ulmus glabra)" while the story doubts the species. Standing since 2026-12-18.
+- WARN APP collection.png (SE, Europe's Ancient Oaks): the collection intro on the phone says "every coordinate verified" (same sentence as the web finding above; fixing the collection data fixes both). Hard rule 2. For a session if it needs wording judgement.
+- NOTE APP early-adopter.png (SE): the Collected tab shows two "Pending" tiles with blank green placeholder art and no tree name, same as 2026-12-19's finding; still unclear to a reader which trees wait. Likely sweep seed data; look only.
+- Read fine: collection-tab, contribute ("Sign in to have your say"), directions, early-adopter-sheet; no clipped photos or false counts.
 
 ## 2026-12-19
 
