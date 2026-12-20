@@ -2547,17 +2547,31 @@
       "verify_notes": "Register only (Land Berlin Naturdenkmal 1-87/B, Berlin WFS schutzgebiete:a_nd; de.wikipedia Naturdenkmale Bezirk Mitte). The register holds no age, girth or height, so none recorded and the page should ask the reader for a girth. PIN CONFIRMED: the register coordinate is tree-level and a geotagged Commons photograph named for this exact register entry lies 6 m from it (second positional source; CC0 (User:GPSLeo), 2024-05-09). Alive: lifecheck.py RECENT: https://www.inaturalist.org/observations/378912005 (2026-07-02). Stands at the crossing of Lichtensteinallee and Grosser Weg, on public park ground. Register gives no age, girth or height. Several Commons photographs tagged with the register name, all within 10 m of the point.",
       "story": "The London plane may not come from London. It is a cross between the Oriental plane and the American sycamore, and probably arose by accident in the seventeenth century where the two grew side by side. One theory says that was in a London garden, another says Spain.\n\nThis one, just north of the Spanish Embassy, is 4.75 metres round and 26 metres tall. It is a protected natural monument.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Naturdenkmal_Ahornbl%C3%A4ttrige_Platane_Gro%C3%9Fer_Tiergarten%2C_Lichtensteinallee_Ecke_Gro%C3%9Fer_Weg%2C_n%C3%B6rdlich_der_Spanischen_Botschaft_2024-05-09_12.jpg",
-        "license": "CC0",
-        "attribution": "Leonhard Lenz, via Wikimedia Commons",
+        "url": "https://ancienttrees.app/photos/ber_058-the-plane-tree-of-lichtensteinallee-d91fe474.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
-        "approved_by": "viewing pass",
-        "approved_on": "2026-10-16",
-        "width": 8368,
-        "height": 5584,
-        "taken_month": 5
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_affe1f9b1869025b3271afca",
+        "sighting_id": "d91fe474-37bb-4f5e-9c93-9b06fb97b978",
+        "note": "Photographed by a reader and sent through the app (2026-12-20); a viewing pass approved it on 2026-12-20: The whole plane tree in winter with its long low limbs. Species seen: mottled plane bark, bare crown with hanging fruit balls. Fits the description: a thick single trunk with long low side limbs. Beside the photographs on the page: one thick trunk with a bowed low limb to the left and forks at the same height.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Naturdenkmal_Ahornbl%C3%A4ttrige_Platane_Gro%C3%9Fer_Tiergarten%2C_Lichtensteinallee_Ecke_Gro%C3%9Fer_Weg%2C_n%C3%B6rdlich_der_Spanischen_Botschaft_2024-05-09_12.jpg",
+          "license": "CC0",
+          "attribution": "Leonhard Lenz, via Wikimedia Commons",
+          "status": "approved",
+          "approved_by": "viewing pass",
+          "approved_on": "2026-10-16",
+          "width": 8368,
+          "height": 5584,
+          "taken_month": 5
+        },
         {
           "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Naturdenkmal_Ahornbl%C3%A4ttrige_Platane_Gro%C3%9Fer_Tiergarten%2C_Lichtensteinallee_Ecke_Gro%C3%9Fer_Weg%2C_n%C3%B6rdlich_der_Spanischen_Botschaft_with_snow_2025-02-14_04.jpg",
           "license": "CC0",

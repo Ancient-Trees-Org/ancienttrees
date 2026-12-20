@@ -7,7 +7,9 @@
    "kind": "same_tree",
    "question": "Is this the same tree as the others on its page? Neither judge could match it with certainty.",
    "asked": "2026-12-18",
-   "answer": null
+   "answer": "the elm looks the same",
+   "answered": "2026-12-20",
+   "yes": true
   },
   {
    "tree": "edinburgh/edi_021",
@@ -15,7 +17,9 @@
    "kind": "same_tree",
    "question": "Is this the same tree as the others on its page? Neither judge could match it with certainty.",
    "asked": "2026-12-18",
-   "answer": null
+   "answer": "so does the redwood",
+   "answered": "2026-12-20",
+   "yes": true
   },
   {
    "tree": "la-lande-patry/llp_001",
@@ -23,7 +27,9 @@
    "kind": "same_tree",
    "question": "Is this the same tree as the others on its page? Neither judge could match it with certainty.",
    "asked": "2026-12-18",
-   "answer": null
+   "answer": "so does the hollow yew",
+   "answered": "2026-12-20",
+   "yes": true
   },
   {
    "tree": "la-lande-patry/llp_001",
@@ -31,7 +37,9 @@
    "kind": "same_tree",
    "question": "Is this the same tree as the others on its page? Neither judge could match it with certainty.",
    "asked": "2026-12-18",
-   "answer": null
+   "answer": "so does the hollow yew",
+   "answered": "2026-12-20",
+   "yes": true
   },
   {
    "tree": "oakville/okv_001",
@@ -63,7 +71,9 @@
    "kind": "same_tree",
    "question": "Is this autumn photograph the same weeping beech as the summer ones on the page? Same account, sent for this tree; I see the same two-stem fork and the fallen twin behind, the blind look could not tell.",
    "asked": "2026-12-19",
-   "answer": null
+   "answer": "so does The Weeping Beech of Helfenberg Park",
+   "answered": "2026-12-20",
+   "yes": true
   },
   {
    "tree": "sydney/syd_018",
@@ -71,7 +81,9 @@
    "kind": "same_tree",
    "question": "Is this close view up the trunk the same fig as the lead? Same visit and spot as the labelled close-up; the blind look could not match it.",
    "asked": "2026-12-19",
-   "answer": null
+   "answer": "and Altissima Fig, Royal Botanic Garden",
+   "answered": "2026-12-20",
+   "yes": true
   },
   {
    "tree": "sydney/syd_018",
@@ -79,7 +91,9 @@
    "kind": "same_tree",
    "question": "Is this nearer view on the lawn the same fig as the lead? The trunk leans right on flared roots in both, but the blind look could not match it.",
    "asked": "2026-12-19",
-   "answer": null
+   "answer": "and Altissima Fig, Royal Botanic Garden",
+   "answered": "2026-12-20",
+   "yes": true
   },
   {
    "tree": "sydney/syd_019",
@@ -87,7 +101,9 @@
    "kind": "same_tree",
    "question": "Is this view of trunk and limbs, base hidden by cycads, the same black booyong as the lead?",
    "asked": "2026-12-19",
-   "answer": null
+   "answer": "if there is no real reason for doubt i would say put it up, unless the gps data says something contradictory",
+   "answered": "2026-12-20",
+   "yes": true
   },
   {
    "tree": "sydney/syd_019",
@@ -95,7 +111,9 @@
    "kind": "same_tree",
    "question": "Is this view from the path the same black booyong as the lead? A slimmer stem stands to the right of the buttressed trunk in both.",
    "asked": "2026-12-19",
-   "answer": null
+   "answer": "if there is no real reason for doubt i would say put it up, unless the gps data says something contradictory",
+   "answered": "2026-12-20",
+   "yes": true
   },
   {
    "tree": "sydney/syd_020",
@@ -103,7 +121,9 @@
    "kind": "same_tree",
    "question": "Is this view up the two stems the same weeping lilly pilly as the lead? The label says several stand in the Palm Grove.",
    "asked": "2026-12-19",
-   "answer": null
+   "answer": "if there is no real reason for doubt i would say put it up, unless the gps data says something contradictory",
+   "answered": "2026-12-20",
+   "yes": true
   },
   {
    "tree": "sydney/syd_012",
@@ -111,7 +131,9 @@
    "kind": "same_tree",
    "question": "Same visit as the lead photo: is this the Children's Fig from another side, or a neighbouring fig?",
    "asked": "2026-12-19",
-   "answer": null
+   "answer": "if there is no real reason for doubt i would say put it up, unless the gps data says something contradictory",
+   "answered": "2026-12-20",
+   "yes": true
   },
   {
    "tree": "sydney/syd_012",
@@ -119,7 +141,9 @@
    "kind": "same_tree",
    "question": "Same visit: is this base with the hollow stem the Children's Fig in the lead photo?",
    "asked": "2026-12-19",
-   "answer": null
+   "answer": "if there is no real reason for doubt i would say put it up, unless the gps data says something contradictory",
+   "answered": "2026-12-20",
+   "yes": true
   },
   {
    "tree": "sydney/syd_017",
@@ -127,7 +151,9 @@
    "kind": "same_tree",
    "question": "Same visit as the lead photo: is this flanged base the strangler fig with the label?",
    "asked": "2026-12-19",
-   "answer": null
+   "answer": "if there is no real reason for doubt i would say put it up, unless the gps data says something contradictory",
+   "answered": "2026-12-20",
+   "yes": true
   },
   {
    "tree": "sydney/syd_017",
@@ -135,7 +161,9 @@
    "kind": "same_tree",
    "question": "Same visit: is this view up the fused stems the strangler fig in the lead photo?",
    "asked": "2026-12-19",
-   "answer": null
+   "answer": "if there is no real reason for doubt i would say put it up, unless the gps data says something contradictory",
+   "answered": "2026-12-20",
+   "yes": true
   },
   {
    "tree": "melbourne/mel_028",
@@ -143,7 +171,9 @@
    "kind": "same_tree",
    "question": "Is this reader's whole-tree photograph the same English oak as our lead, which only looks up into the canopy? If yes, it should lead the page.",
    "asked": "2026-12-20",
-   "answer": null
+   "answer": "The English Oak of the Abbotsford Convent",
+   "answered": "2026-12-20",
+   "yes": true
   },
   {
    "tree": "berlin/ber_058",
@@ -151,7 +181,9 @@
    "kind": "same_tree",
    "question": "Is this winter photograph the Lichtensteinallee plane? To me it is the same trunk as the Commons snow photo now in its gallery (long low limb with an elbow, same villa behind) and the phone stood 7 m from the register point, but the blind look could not match it against our upward canopy lead. If yes, it goes up as the lead.",
    "asked": "2026-12-20",
-   "answer": null
+   "answer": "if there is no real reason for doubt i would say put it up, unless the gps data says something contradictory",
+   "answered": "2026-12-20",
+   "yes": true
   },
   {
    "tree": "madrid/mad_001",
@@ -159,7 +191,9 @@
    "kind": "same_tree",
    "question": "Is the tall drooping evergreen behind the topiary the fenced ahuehuete on our page? Its trunk is hidden, so neither judge could match it.",
    "asked": "2026-12-20",
-   "answer": null
+   "answer": "if there is no real reason for doubt i would say put it up, unless the gps data says something contradictory",
+   "answered": "2026-12-20",
+   "yes": true
   },
   {
    "tree": "london/lon_014",
@@ -167,7 +201,9 @@
    "kind": "same_tree",
    "question": "Is this bare tree on Marylebone High Street the same trunk as the elm in leaf on our page? Same railings and street, but no limb could be matched.",
    "asked": "2026-12-20",
-   "answer": null
+   "answer": "if there is no real reason for doubt i would say put it up, unless the gps data says something contradictory",
+   "answered": "2026-12-20",
+   "yes": true
   }
  ]
 }

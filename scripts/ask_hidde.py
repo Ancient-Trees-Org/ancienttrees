@@ -11,8 +11,11 @@ what is live stays live and what is held stays held meanwhile.
 
     python3 scripts/ask_hidde.py --add <city>/<tree id> <sighting id or file name> "<the question, in plain words>" [--kind same_tree|who_took_it]
     python3 scripts/ask_hidde.py --list
-    python3 scripts/ask_hidde.py --answer <city>/<tree id> <sighting id or file name> "<his words>"
+    python3 scripts/ask_hidde.py --answer <city>/<tree id> <sighting id or file name> "<his words>" [--yes]
 
+--yes is "it is our tree": a held photograph goes back in the queue at the next
+sightings_inbox.py. Since 2026-12-20 an unmatched trunk alone is no question
+for him either (sightings_publish.py against()): ask only on a real doubt.
 The session that hears his answer does what it says, then files it. The ledger
 (data/photo-questions.json) is public: no name, no words of a reader in it.
 """
@@ -73,12 +76,19 @@ def add(where, photo, question, kind="same_tree"):
     return 0
 
 
-def answer(where, photo, words):
+def said_yes():
+    """The sighting ids he said are our tree: held ones go back in the queue."""
+    return {q["photo"].split("-extra-")[0] for q in load()["questions"] if q.get("yes")}
+
+
+def answer(where, photo, words, yes=False):
     doc = load()
     q = next((q for q in doc["questions"] if q["tree"] == where and q["photo"] == photo and not q.get("answer")), None)
     if not q or not words.strip():
         sys.exit("ask_hidde: no such open question, or no answer given")
     q["answer"], q["answered"] = words.strip(), datetime.date.today().isoformat()
+    if yes:
+        q["yes"] = True
     save(doc)
     print(f"ask_hidde: {where} answered; {len(open_questions())} open")
     return 0
@@ -215,8 +225,8 @@ def main(argv):
         kind, argv = argv[i + 1], argv[:i] + argv[i + 2:]
     if argv[:1] == ["--add"] and len(argv) == 4:
         return add(argv[1], argv[2], argv[3], kind)
-    if argv[:1] == ["--answer"] and len(argv) == 4:
-        return answer(argv[1], argv[2], argv[3])
+    if argv[:1] == ["--answer"] and len(argv) in (4, 5) and argv[4:] in ([], ["--yes"]):
+        return answer(argv[1], argv[2], argv[3], yes=len(argv) == 5)
     if argv[:1] == ["--list"]:
         for q in open_questions():
             print(f"{q['asked']}  {q['tree']}  {q['photo']}  {q['question']}")

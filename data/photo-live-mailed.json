@@ -797,7 +797,17 @@
   },
   "p_d00d72ab54e49aca19cb8386": {
    "last": "2026-11-15",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "d8946ba8-1e29-4cfd-8bb6-11c6fa0a9cc4",
+     "tree_id": "dre_019",
+     "tree_name": "The Weeping Beech of Helfenberg Park",
+     "city": "Dresden",
+     "city_slug": "dresden",
+     "display_name": null,
+     "live": "2026-12-20"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "cfcad2b9-4ce3-49f8-bf53-a03f156c8794",
@@ -1790,7 +1800,89 @@
   },
   "p_222183a8bfd1e5262ec0f187": {
    "last": "2026-12-20",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "cbb070b7-6e64-4e10-b354-753bb415e47f",
+     "tree_id": "syd_012",
+     "tree_name": "Children's Fig",
+     "city": "Sydney",
+     "city_slug": "sydney",
+     "display_name": null,
+     "live": "2026-12-20"
+    },
+    {
+     "sighting_id": "f9652e4a-4290-43ca-8bbc-726eafe809de",
+     "tree_id": "syd_019",
+     "tree_name": "Black Booyong, Royal Botanic Garden",
+     "city": "Sydney",
+     "city_slug": "sydney",
+     "display_name": null,
+     "live": "2026-12-20"
+    },
+    {
+     "sighting_id": "8d8363bc-cd74-4b58-921a-b03205a8cc3a",
+     "tree_id": "syd_017",
+     "tree_name": "Strangler Fig, Royal Botanic Garden",
+     "city": "Sydney",
+     "city_slug": "sydney",
+     "display_name": null,
+     "live": "2026-12-20"
+    },
+    {
+     "sighting_id": "2d7b0ad3-573f-416b-9c36-b23161d8fe9d",
+     "tree_id": "syd_018",
+     "tree_name": "Altissima Fig, Royal Botanic Garden",
+     "city": "Sydney",
+     "city_slug": "sydney",
+     "display_name": null,
+     "live": "2026-12-20"
+    },
+    {
+     "sighting_id": "6f990466-dc4e-4048-a5d8-2b8754be446d",
+     "tree_id": "syd_020",
+     "tree_name": "Weeping Lilly Pilly, Palm Grove",
+     "city": "Sydney",
+     "city_slug": "sydney",
+     "display_name": null,
+     "live": "2026-12-20"
+    },
+    {
+     "sighting_id": "e6b3b16a-c501-46fa-9aa6-85475f8a6ba7",
+     "tree_id": "syd_019",
+     "tree_name": "Black Booyong, Royal Botanic Garden",
+     "city": "Sydney",
+     "city_slug": "sydney",
+     "display_name": null,
+     "live": "2026-12-20"
+    },
+    {
+     "sighting_id": "4e3cf7ba-64f2-49ec-9537-6029345d20e9",
+     "tree_id": "syd_017",
+     "tree_name": "Strangler Fig, Royal Botanic Garden",
+     "city": "Sydney",
+     "city_slug": "sydney",
+     "display_name": null,
+     "live": "2026-12-20"
+    },
+    {
+     "sighting_id": "9dca60d9-7cf7-449f-8013-aa280d310d78",
+     "tree_id": "syd_018",
+     "tree_name": "Altissima Fig, Royal Botanic Garden",
+     "city": "Sydney",
+     "city_slug": "sydney",
+     "display_name": null,
+     "live": "2026-12-20"
+    },
+    {
+     "sighting_id": "ab5c517e-e920-4fb5-b1fc-4049a453e4f5",
+     "tree_id": "syd_012",
+     "tree_name": "Children's Fig",
+     "city": "Sydney",
+     "city_slug": "sydney",
+     "display_name": null,
+     "live": "2026-12-20"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "4be001d1-ee21-48f8-81df-67bf1bb02d41",
@@ -4922,7 +5014,17 @@
   },
   "p_affe1f9b1869025b3271afca": {
    "last": "2026-12-20",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "d91fe474-37bb-4f5e-9c93-9b06fb97b978",
+     "tree_id": "ber_058",
+     "tree_name": "The Plane Tree of Lichtensteinallee",
+     "city": "Berlin",
+     "city_slug": "berlin",
+     "display_name": null,
+     "live": "2026-12-20"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "402b1dd2-8c24-427e-8e57-ca88ce7030f9",
@@ -4930,6 +5032,51 @@
      "mailed": "2026-12-20"
     }
    ]
+  },
+  "p_acc3139c313da0b5f7b664fa": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "5c5b9ca0-9477-44cf-98da-bb0769ed1efe",
+     "tree_id": "mad_001",
+     "tree_name": "The Ahuehuete of the Parterre",
+     "city": "Madrid",
+     "city_slug": "madrid",
+     "display_name": null,
+     "live": "2026-12-20"
+    }
+   ],
+   "sent": []
+  },
+  "p_c29c617c4c8fd12cb81e6f3b": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "1cc034c2-de52-4530-b2fe-da80877e39f9",
+     "tree_id": "mel_028",
+     "tree_name": "The English Oak of the Abbotsford Convent",
+     "city": "Melbourne",
+     "city_slug": "melbourne",
+     "display_name": null,
+     "live": "2026-12-20"
+    }
+   ],
+   "sent": []
+  },
+  "p_9035d4edea813c14e7765e95": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "c1329a9b-7599-4363-84e1-3f06679dcfa5",
+     "tree_id": "lon_014",
+     "tree_name": "The Marylebone Elm",
+     "city": "London",
+     "city_slug": "london",
+     "display_name": null,
+     "live": "2026-12-20"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

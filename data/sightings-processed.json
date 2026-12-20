@@ -12315,12 +12315,6 @@
    "reason": "other_tree: the reader's note names this photograph as Grandmother, the partner chestnut a few metres from Grandfather (rln_001). It is the same picture as their further photograph 2 of sighting 2ff7a641, left off rln_001 as other_tree: a many-stemmed old tree on a bank behind bramble and hazel, no ",
    "pin_checked": "2026-12-19"
   },
-  "d8946ba8-1e29-4cfd-8bb6-11c6fa0a9cc4": {
-   "outcome": "held",
-   "date": "2026-12-19",
-   "tree_id": "dre_019",
-   "reason": "doubt_photo: a weeping beech in autumn copper, trunk forking into two upright stems, a dark fallen trunk lying in the grass behind at left, sent through the app for dre_019 by the same account whose photographs lead the page. To me the two-stem fork and the fallen twin behind fit our lead, but the b"
-  },
   "5165818a-99c9-43d2-b0d8-b16d139bba71": {
    "outcome": "published",
    "date": "2026-12-19",
@@ -12454,36 +12448,6 @@
    "extras": 0,
    "pin_checked": "2026-12-19"
   },
-  "2d7b0ad3-573f-416b-9c36-b23161d8fe9d": {
-   "outcome": "held",
-   "date": "2026-12-19",
-   "tree_id": "syd_018",
-   "reason": "doubt_photo: a close upward view of the fig's trunk and limbs, same visit and spot as the labelled close-up. I read it as the same tree, but the blind look could not match a fork or limb with the wide lead in two rounds; asked Hidde (ask_hidde.py)."
-  },
-  "9dca60d9-7cf7-449f-8013-aa280d310d78": {
-   "outcome": "held",
-   "date": "2026-12-19",
-   "tree_id": "syd_018",
-   "reason": "doubt_photo: the fig from close on its lawn, trunk leaning right on flared roots, same visit and spot as the labelled close-up. I read it as the same tree, but the blind look could not match it to the wide lead in two rounds; asked Hidde (ask_hidde.py)."
-  },
-  "f9652e4a-4290-43ca-8bbc-726eafe809de": {
-   "outcome": "held",
-   "date": "2026-12-19",
-   "tree_id": "syd_019",
-   "reason": "doubt_photo: the booyong's trunk and limbs with its base behind cycads, so the buttresses that identify it do not show. The blind look could not match it in two rounds; asked Hidde (ask_hidde.py)."
-  },
-  "e6b3b16a-c501-46fa-9aa6-85475f8a6ba7": {
-   "outcome": "held",
-   "date": "2026-12-19",
-   "tree_id": "syd_019",
-   "reason": "doubt_photo: the booyong from the path, buttressed reddish trunk with a slimmer stem beside it on the right as in the lead. I read it as the same tree, but the blind look could not match a single buttress or fork in two rounds; asked Hidde (ask_hidde.py)."
-  },
-  "6f990466-dc4e-4048-a5d8-2b8754be446d": {
-   "outcome": "held",
-   "date": "2026-12-19",
-   "tree_id": "syd_020",
-   "reason": "doubt_photo: a view up the lilly pilly's two stems among the Palm Grove understorey. The blind look could not match the stems or the hollows at the fork to the lead in two rounds, and the label says several such trees stand in the grove; asked Hidde (ask_hidde.py)."
-  },
   "de6da583-ac58-43dd-8468-7b8cf2ec2d87": {
    "outcome": "published",
    "date": "2026-12-19",
@@ -12508,18 +12472,6 @@
    "extras": 0,
    "pin_checked": "2026-12-19"
   },
-  "cbb070b7-6e64-4e10-b354-753bb415e47f": {
-   "outcome": "held",
-   "date": "2026-12-19",
-   "tree_id": "syd_012",
-   "reason": "Same send as the lead, a whole view of a broad Moreton Bay fig from another side. Build alike (low level limb to the right, pale leader, pillar roots) but no one feature of the tree pinned in both, and the blind look said cannot_tell. Held; asked Hidde (ask_hidde.py)."
-  },
-  "ab5c517e-e920-4fb5-b1fc-4049a453e4f5": {
-   "outcome": "held",
-   "date": "2026-12-19",
-   "tree_id": "syd_012",
-   "reason": "Close view of a fig base with a hollow in the upright stem and low limbs on root pillars; the lead shows the base too small to find that hollow, and the blind look said cannot_tell. Held; asked Hidde."
-  },
   "f2f4409f-86f6-4374-8f67-2ff31e4c2b38": {
    "outcome": "added",
    "date": "2026-12-19",
@@ -12531,18 +12483,6 @@
    "lon": 151.216707429174,
    "extras": 0,
    "pin_checked": "2026-12-19"
-  },
-  "8d8363bc-cd74-4b58-921a-b03205a8cc3a": {
-   "outcome": "held",
-   "date": "2026-12-19",
-   "tree_id": "syd_017",
-   "reason": "Close view of a fused, flanged fig base with a cut stub top right; the lead's base is small and half hidden, and the blind look said cannot_tell. Held; asked Hidde."
-  },
-  "4e3cf7ba-64f2-49ec-9537-6029345d20e9": {
-   "outcome": "held",
-   "date": "2026-12-19",
-   "tree_id": "syd_017",
-   "reason": "Looking up fused fig stems into the crown; nothing in it can be placed in the lead's whole-tree view. Held with its sibling close-up; asked Hidde."
   },
   "ca3d8815-c2be-4dd5-8a32-38b11aad3140": {
    "outcome": "added",
@@ -12603,12 +12543,6 @@
    "published_as": "chadds-ford/cdf_006",
    "pin_checked": "2026-12-20"
   },
-  "1cc034c2-de52-4530-b2fe-da80877e39f9": {
-   "outcome": "held",
-   "date": "2026-12-20",
-   "tree_id": "mel_028",
-   "reason": "A fine whole-tree photograph of an English oak (lobed leaves, short dark trunk splitting low into sideways limbs, crown wider than tall), taken 38 m from the register point, and it fits our recognition line. But the page's only photograph looks straight up into the canopy and shows no one tree to co"
-  },
   "7d81ec3f-7b0f-4acc-902f-5ded18e04193": {
    "outcome": "published",
    "date": "2026-12-20",
@@ -12626,27 +12560,9 @@
    "extras": 0,
    "pin_checked": "2026-12-20"
   },
-  "d91fe474-37bb-4f5e-9c93-9b06fb97b978": {
-   "outcome": "held",
-   "date": "2026-12-20",
-   "tree_id": "ber_058",
-   "reason": "doubt_photo held for a second look: to me the same trunk as the Commons snow photograph of this Naturdenkmal (one thick trunk, a long low limb sweeping out sideways with an elbow, a second heavy limb the other way) and the reader's fix stands 7 m from the register point, but the blind look could not"
-  },
   "b9c62447-571e-4963-987e-54a6569653c7": {
    "outcome": "published",
    "date": "2026-12-20"
-  },
-  "5c5b9ca0-9477-44cf-98da-bb0769ed1efe": {
-   "outcome": "held",
-   "date": "2026-12-20",
-   "tree_id": "mad_001",
-   "reason": "Viewed 2026-12-20: a tall dense crown of drooping yellow-green foliage over clipped topiary in a formal garden, winter daylight; the trunk and stems are hidden behind the shrubs, so nothing on the tree itself can be matched to our fenced multi-stemmed photograph. Blind look: cannot_tell. Held and as"
-  },
-  "c1329a9b-7599-4363-84e1-3f06679dcfa5": {
-   "outcome": "held",
-   "date": "2026-12-20",
-   "tree_id": "lon_014",
-   "reason": "Viewed 2026-12-20: a tall bare street tree with one straight trunk behind railings on a high street, a brick gable and shops behind, grey daylight. Our lead shows a tree in leaf on the same kind of pavement from another angle; no fork, scar or limb can be pointed at in both. Blind look: cannot_tell."
   },
   "79eae424-cbc5-453d-b5ca-e174aa942e7e": {
    "outcome": "published",
@@ -12664,6 +12580,174 @@
    "date": "2026-12-20",
    "tree_id": "lon_001",
    "reason": "Sent from our own UI-test account for the Totteridge Yew: the photograph shows a great camphor on a mound behind a wooden fence, not a yew; the coordinate is the test phone's default point in Amsterdam. Test data."
+  },
+  "5c5b9ca0-9477-44cf-98da-bb0769ed1efe": {
+   "outcome": "added",
+   "date": "2026-12-20",
+   "tree_id": "mad_001",
+   "city_slug": "madrid",
+   "file": "mad_001-the-ahuehuete-of-the-parterre-5c5b9ca0.jpg",
+   "reason": "The whole ahuehuete over the Parterre in winter daylight. Species seen: drooping feathery yellow-green sprays of a swamp cypress. Fits the description: a tall broad ahuehuete over the clipped topiary of the Parterre. Beside the photographs on the page: the same drooping sprays and the same clipped h",
+   "lat": 40.4152587706672,
+   "lon": -3.68743122650556,
+   "extras": 0,
+   "pin_checked": "2026-12-20"
+  },
+  "1cc034c2-de52-4530-b2fe-da80877e39f9": {
+   "outcome": "added",
+   "date": "2026-12-20",
+   "tree_id": "mel_028",
+   "city_slug": "melbourne",
+   "file": "mel_028-the-english-oak-of-the-abbotsford-convent-1cc034c2.jpg",
+   "reason": "The whole oak in daylight, where the page only had a look up into its crown. Species seen: lobed oak leaves, dark ridged bark. Fits the description: a broad English oak, short trunk splitting low, crown wider than tall. Beside the photographs on the page: dark trunk splitting low into sideways limbs",
+   "lat": -37.802814,
+   "lon": 145.0027174,
+   "extras": 0,
+   "pin_checked": "2026-12-20"
+  },
+  "cbb070b7-6e64-4e10-b354-753bb415e47f": {
+   "outcome": "added",
+   "date": "2026-12-20",
+   "tree_id": "syd_012",
+   "city_slug": "sydney",
+   "file": "syd_012-children-s-fig-cbb070b7.jpg",
+   "reason": "The whole fig from another side. Species seen: Moreton Bay fig, large dark leaves, pillar roots. Fits the description: a huge low-spreading fig on root pillars. Beside the photographs on the page: same level limbs on root pillars, same pale upright stem, same fence and lawn.",
+   "lat": -33.8628411877968,
+   "lon": 151.216707429174,
+   "extras": 0,
+   "pin_checked": "2026-12-20"
+  },
+  "c1329a9b-7599-4363-84e1-3f06679dcfa5": {
+   "outcome": "added",
+   "date": "2026-12-20",
+   "tree_id": "lon_014",
+   "city_slug": "london",
+   "file": "lon_014-the-marylebone-elm-c1329a9b.jpg",
+   "reason": "The whole elm bare in winter, from across the street. Species seen: ridged bark, dense fine upswept winter twigs of an elm. Fits the description: a tall street elm on the Marylebone High Street pavement. Beside the photographs on the page: same single trunk on the pavement behind the same railings, ",
+   "lat": 51.5220201997222,
+   "lon": -0.1515648,
+   "extras": 0,
+   "pin_checked": "2026-12-20"
+  },
+  "f9652e4a-4290-43ca-8bbc-726eafe809de": {
+   "outcome": "added",
+   "date": "2026-12-20",
+   "tree_id": "syd_019",
+   "city_slug": "sydney",
+   "file": "syd_019-black-booyong-royal-botanic-garden-f9652e4a.jpg",
+   "reason": "Trunk and limbs from close by. Species seen: black booyong, reddish scaly bark, palmate leaves. Fits the description: one trunk with buttresses among cycads. Beside the photographs on the page: same reddish trunk with low limbs, cycads at the foot and the path behind.",
+   "lat": -33.8649607661641,
+   "lon": 151.215648675196,
+   "extras": 0,
+   "pin_checked": "2026-12-20"
+  },
+  "8d8363bc-cd74-4b58-921a-b03205a8cc3a": {
+   "outcome": "added",
+   "date": "2026-12-20",
+   "tree_id": "syd_017",
+   "city_slug": "sydney",
+   "file": "syd_017-strangler-fig-royal-botanic-garden-8d8363bc.jpg",
+   "reason": "The flanged base from close by. Species seen: strangler fig, smooth grey fused stems. Fits the description: fused flanged base of a strangler fig. Beside the photographs on the page: same fluted base in the same bark mulch.",
+   "lat": -33.8633549227251,
+   "lon": 151.216958355524,
+   "extras": 0,
+   "pin_checked": "2026-12-20"
+  },
+  "d91fe474-37bb-4f5e-9c93-9b06fb97b978": {
+   "outcome": "added",
+   "date": "2026-12-20",
+   "tree_id": "ber_058",
+   "city_slug": "berlin",
+   "file": "ber_058-the-plane-tree-of-lichtensteinallee-d91fe474.jpg",
+   "reason": "The whole plane tree in winter with its long low limbs. Species seen: mottled plane bark, bare crown with hanging fruit balls. Fits the description: a thick single trunk with long low side limbs. Beside the photographs on the page: one thick trunk with a bowed low limb to the left and forks at the s",
+   "lat": 52.5110447884667,
+   "lon": 13.3460306705397,
+   "extras": 0,
+   "pin_checked": "2026-12-20"
+  },
+  "2d7b0ad3-573f-416b-9c36-b23161d8fe9d": {
+   "outcome": "added",
+   "date": "2026-12-20",
+   "tree_id": "syd_018",
+   "city_slug": "sydney",
+   "file": "syd_018-altissima-fig-royal-botanic-garden-2d7b0ad3.jpg",
+   "reason": "The trunk and limbs from close by, with ripe figs. Species seen: council tree fig, smooth pale limbs, orange figs. Fits the description: a wide fig on flared roots in an open lawn. Beside the photographs on the page: same trunk on flared roots in the same round of mulch on the lawn.",
+   "lat": -33.8646558708118,
+   "lon": 151.214431642338,
+   "extras": 0,
+   "pin_checked": "2026-12-20"
+  },
+  "d8946ba8-1e29-4cfd-8bb6-11c6fa0a9cc4": {
+   "outcome": "added",
+   "date": "2026-12-20",
+   "tree_id": "dre_019",
+   "city_slug": "dresden",
+   "file": "dre_019-the-weeping-beech-of-helfenberg-park-d8946ba8.jpg",
+   "reason": "The whole tree in autumn colour. Species seen: weeping beech, copper leaves on hanging twigs, smooth grey bark. Fits the description: a weeping beech with two upright stems. Beside the photographs on the page: same two-stem trunk and the same fallen wood lying behind.",
+   "lat": 51.036222,
+   "lon": 13.863639,
+   "extras": 1,
+   "pin_checked": "2026-12-20"
+  },
+  "6f990466-dc4e-4048-a5d8-2b8754be446d": {
+   "outcome": "added",
+   "date": "2026-12-20",
+   "tree_id": "syd_020",
+   "city_slug": "sydney",
+   "file": "syd_020-weeping-lilly-pilly-palm-grove-6f990466.jpg",
+   "reason": "Looking up the two stems. Species seen: weeping lilly pilly, pale bark, narrow leaves. Fits the description: two tall pale stems in the Palm Grove. Beside the photographs on the page: same two stems joined low, a bump on the left stem and a hollow knot under the right fork.",
+   "lat": -33.8653941748213,
+   "lon": 151.21664645036,
+   "extras": 0,
+   "pin_checked": "2026-12-20"
+  },
+  "e6b3b16a-c501-46fa-9aa6-85475f8a6ba7": {
+   "outcome": "added",
+   "date": "2026-12-20",
+   "tree_id": "syd_019",
+   "city_slug": "sydney",
+   "file": "syd_019-black-booyong-royal-botanic-garden-e6b3b16a.jpg",
+   "reason": "The tree from the path. Species seen: black booyong, reddish trunk, palmate leaves. Fits the description: a broad crown on a buttressed trunk beside the path. Beside the photographs on the page: same buttressed trunk beside the same path with a slimmer stem to its right.",
+   "lat": -33.8649607661641,
+   "lon": 151.215648675196,
+   "extras": 0,
+   "pin_checked": "2026-12-20"
+  },
+  "4e3cf7ba-64f2-49ec-9537-6029345d20e9": {
+   "outcome": "added",
+   "date": "2026-12-20",
+   "tree_id": "syd_017",
+   "city_slug": "sydney",
+   "file": "syd_017-strangler-fig-royal-botanic-garden-4e3cf7ba.jpg",
+   "reason": "Looking up the fused stems. Species seen: strangler fig, smooth grey fused stems. Fits the description: fused stems rising into the crown. Beside the photographs on the page: same fused stems and the same dark water stains as at the base.",
+   "lat": -33.8633549227251,
+   "lon": 151.216958355524,
+   "extras": 0,
+   "pin_checked": "2026-12-20"
+  },
+  "9dca60d9-7cf7-449f-8013-aa280d310d78": {
+   "outcome": "added",
+   "date": "2026-12-20",
+   "tree_id": "syd_018",
+   "city_slug": "sydney",
+   "file": "syd_018-altissima-fig-royal-botanic-garden-9dca60d9.jpg",
+   "reason": "The tree from the lawn. Species seen: council tree fig, smooth pale limbs, orange figs. Fits the description: a wide fig on flared roots in an open lawn. Beside the photographs on the page: same right-leaning trunk on flared roots in the same round of mulch.",
+   "lat": -33.8646558708118,
+   "lon": 151.214431642338,
+   "extras": 0,
+   "pin_checked": "2026-12-20"
+  },
+  "ab5c517e-e920-4fb5-b1fc-4049a453e4f5": {
+   "outcome": "added",
+   "date": "2026-12-20",
+   "tree_id": "syd_012",
+   "city_slug": "sydney",
+   "file": "syd_012-children-s-fig-ab5c517e.jpg",
+   "reason": "The base and its root pillars from close by. Species seen: Moreton Bay fig, dark leaves, pillar roots. Fits the description: the wide base with low limbs resting on root pillars. Beside the photographs on the page: same low limbs on the same group of root pillars.",
+   "lat": -33.8626786989549,
+   "lon": 151.216800637418,
+   "extras": 0,
+   "pin_checked": "2026-12-20"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

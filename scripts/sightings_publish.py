@@ -36,8 +36,11 @@ a wall four kilometres long, by the judge that wanted it to fit. So:
                    photograph; a wall, building or path alone is refused
   old_shows_one_tree  "no" when the page's photograph shows no one tree to
                    compare with: then nothing goes up, look at our lead first
-  cannot_tell_why  close_up, night or crowd; any other cannot_tell is a hold
-and a "yes" needs a BLIND LOOK: --compare also writes
+  cannot_tell_why  close_up, night or crowd
+NO REAL REASON FOR DOUBT, THEN IT GOES UP (Hidde, 2026-12-20): a trunk that
+you or the blind look cannot match is no hold by itself. It holds only when a
+look says two different trees, or the photograph's own GPS speaks against it
+(against()). A "yes" still needs its anchor, and a BLIND LOOK: --compare also writes
 out/tmp/compare/blind/<code>.jpg (A the new one, B1.. the page's, no names),
 which goes to the trunk-blind agent (.claude/agents/trunk-blind.md) and only
 that file; it writes <code>.json beside it with its own same_tree and anchor
@@ -140,6 +143,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import people  # noqa: E402  account ids as codes in public files (2026-10-19)
+import ask_hidde  # noqa: E402
 import photo_checks  # noqa: E402
 import ours  # noqa: E402
 import season_seen as seasons_seen  # noqa: E402  what a photo shows (2026-12-08)
@@ -1132,9 +1136,35 @@ def _anchor_problem(anchor, new_key, old_key, who):
     return None
 
 
-def same_tree_problem(r, others, off=()):
+# How far from a confirmed pin a photograph of the whole tree is still taken.
+SAME_SPOT_M = 100
+
+
+def against(entry):
+    """What the photograph's place says against it being our tree, or None.
+
+    Hidde, 2026-12-20, on eighteen photographs neither judge could match: "if
+    there is no real reason for doubt i would say put it up ... unless the gps
+    data says something contradictory". No location of its own (our pin echoed
+    back, or none) contradicts nothing."""
+    d = entry.get("distance_m")
+    if entry.get("latitude") is None or d is None:
+        return None
+    path = os.path.join(ROOT, "data", "cities", f"{entry.get('city_slug')}.json")
+    tree = next((t for t in load(path, {}).get("trees", []) if t.get("id") == entry.get("tree_id")), {})
+    reach = READER_PIN_MAX_M if tree.get("location_precision") == "approximate" else SAME_SPOT_M
+    if d <= reach:
+        return None
+    return f"it was taken {round(d)} m from our pin, further than one tree explains ({reach} m)"
+
+
+def same_tree_problem(r, others, off=(), entry=None):
     """Why this approval may not go up, or None. `others` is page_photos(),
-    `off` the names among them that taken_off() gives."""
+    `off` the names among them that taken_off() gives. With the queue's
+    `entry`, a trunk nobody can match is no reason to hold it unless its place
+    speaks against it (against()); a "no" from either look always is."""
+    doubt = None if entry is None else against(entry)
+    unmatched_is_fine = entry is not None and not doubt
     if not others:
         return None
     named = r.get("compared_with") or []
@@ -1160,6 +1190,15 @@ def same_tree_problem(r, others, off=()):
         return "same_tree is 'no': the verdict is other_tree, or a hold with the photo_elsewhere question"
     if same not in ("yes", "cannot_tell"):
         return f"same_tree must be yes, no or cannot_tell (got {same or 'nothing'!r})"
+    if entry is not None and (r.get("sighting_id") or "") in ask_hidde.said_yes():
+        return None  # Hidde looked himself
+    if same == "cannot_tell" and unmatched_is_fine:
+        if r.get("verdict") == "approve" and not only_off:
+            return "same_tree is 'cannot_tell', which never leads a page: use strip"
+        sid = r.get("sighting_id") or ""
+        if ((blind_answer(sid) or {}).get("same_tree") or "").strip().lower() == "no":
+            return "the blind look sees two different trees: other_tree, or a hold with the photo_elsewhere question"
+        return None
     if same == "cannot_tell":
         why = (r.get("cannot_tell_why") or "").strip().lower()
         if why not in CANNOT_TELL_WHY:
@@ -1170,7 +1209,7 @@ def same_tree_problem(r, others, off=()):
             return "same_tree is 'cannot_tell', which never leads a page: use strip"
         return None
     # same == "yes": an anchor of the judge's own, and the blind look agrees.
-    if (r.get("old_shows_one_tree") or "").strip().lower() == "no":
+    if (r.get("old_shows_one_tree") or "").strip().lower() == "no" and not unmatched_is_fine:
         return ("the photograph on the page shows no one tree to compare with (old_shows_one_tree 'no'): "
                 "hold this one and look at our lead first (lead_photo.py)")
     problem = _anchor_problem(r.get("anchor"), "in_new", "in_old", "same_tree 'yes'")
@@ -1182,6 +1221,9 @@ def same_tree_problem(r, others, off=()):
         return (f"no blind look yet: --compare wrote out/tmp/compare/blind/{blind_code(sid)}.jpg; give only that "
                 "file to the trunk-blind agent, which writes its .json beside it")
     b_same = (blind.get("same_tree") or "").strip().lower()
+    if b_same != "no" and unmatched_is_fine and (
+            b_same != "yes" or (blind.get("b_shows_one_tree") or "").strip().lower() == "no"):
+        return None
     if (blind.get("b_shows_one_tree") or "").strip().lower() == "no":
         return ("the blind look found no one tree in the photograph on the page to compare with: "
                 "hold this one and look at our lead first (lead_photo.py)")
@@ -1190,7 +1232,8 @@ def same_tree_problem(r, others, off=()):
                 "photo_elsewhere question")
     if b_same != "yes":
         return ("the blind look could not match the trunks (" + (b_same or "no answer")
-                + "): a hold with the photo_elsewhere question, never the page on one judge's yes")
+                + "): a hold with the photo_elsewhere question, never the page on one judge's yes"
+                + (f"; {doubt}" if doubt else ""))
     return _anchor_problem(blind.get("anchor"), "in_a", "in_b", "the blind look")
 
 
@@ -1545,7 +1588,7 @@ def main():
                   f"Left in the queue.")
             continue
         if not vouch:
-            problem = same_tree_problem(r, page_photos(entry), taken_off(entry))
+            problem = same_tree_problem(r, page_photos(entry), taken_off(entry), entry)
             if problem:
                 print(f"  REFUSED {entry['tree_id']} {entry['tree_name'][:40]}: {problem}. Left in the queue.")
                 continue
@@ -1557,7 +1600,9 @@ def main():
             if isinstance(r.get("anchor"), dict) and r["anchor"].get("feature"):
                 reason += f" The same trunk by: {r['anchor']['feature'].strip()}."
                 blind = blind_answer(r.get("sighting_id") or "") or {}
-                if (blind.get("anchor") or {}).get("feature"):
+                if (blind.get("same_tree") or "").strip().lower() != "yes":
+                    reason += " The blind look could not tell; nothing about its place speaks against it."
+                elif (blind.get("anchor") or {}).get("feature"):
                     reason += f" A blind look agreed, by: {blind['anchor']['feature'].strip()}."
         # What the photograph shows, for the Seasons row: one of
         # season-seen.json's states, or nothing when it shows no season.

@@ -1431,20 +1431,36 @@
       "curation_status": "flagged",
       "verify_notes": "2026-12-06 reader judge: sent by a reader through the app with 'not sure which tree' among mel_003, mel_004 and mel_013, all about 1.5 km away in Clifton Hill and Fitzroy North; the photograph shows none of them. Photograph viewed: looking up the whole crown from under it, a broad dark trunk forking into great limbs, lobed oak leaves against the sky, a summer picnic in the grounds below, daylight, colour. Cropped at the bottom so the people under it, one of them facing the camera, stay off the page. The fix (-37.80280, 145.00250) stands 20 m from the City of Yarra register's English oak ref 76 and 22 m from its holm oak ref 77; the upper crown shows lobed deciduous oak leaves and a furrowed dark trunk, so ref 76. girth_cm 547 converted from the register's dbh of 174 cm (pi x d). Access from the convent's own Visit page (its footer says 10.30pm; the page body 10pm). Published under the closed list for a reader's tree (Hidde, 2026-11-17).",
       "photo": {
-        "url": "https://ancienttrees.app/photos/mel_028-english-oak-of-the-abbotsford-convent.jpg",
+        "url": "https://ancienttrees.app/photos/mel_028-the-english-oak-of-the-abbotsford-convent-1cc034c2.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
         "width": 1200,
-        "height": 1220,
-        "source": "contributor",
-        "contributor_user_id": "p_a901a8801cb80cba3182e6bc",
-        "sighting_id": "3c8435e1-77da-4c8d-9cb9-96184d5364fe",
-        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-06, through the app); viewed and approved on 2026-12-06: looking up the whole crown from under it, a broad dark trunk forking into great limbs, lobed oak leaves against the sky, a summer picnic in the grounds below, daylight, colour. Cropped at the bottom so the people under it, one of them facing the camera, stay off the page. Not an open licence: ask before reuse elsewhere.",
+        "height": 1600,
         "taken_month": 12,
-        "taken_month_basis": "the photograph's own date",
-        "season_seen": "green"
-      }
+        "season_seen": "green",
+        "source": "contributor",
+        "contributor_user_id": "p_c29c617c4c8fd12cb81e6f3b",
+        "sighting_id": "1cc034c2-de52-4530-b2fe-da80877e39f9",
+        "note": "Photographed by a reader and sent through the app (2026-12-20); a viewing pass approved it on 2026-12-20: The whole oak in daylight, where the page only had a look up into its crown. Species seen: lobed oak leaves, dark ridged bark. Fits the description: a broad English oak, short trunk splitting low, crown wider than tall. Beside the photographs on the page: dark trunk splitting low into sideways limbs in both; the page's photograph only looks up into the crown.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/mel_028-english-oak-of-the-abbotsford-convent.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1220,
+          "source": "contributor",
+          "contributor_user_id": "p_a901a8801cb80cba3182e6bc",
+          "sighting_id": "3c8435e1-77da-4c8d-9cb9-96184d5364fe",
+          "note": "Photographed by a reader and sent to Ancient Trees (2026-12-06, through the app); viewed and approved on 2026-12-06: looking up the whole crown from under it, a broad dark trunk forking into great limbs, lobed oak leaves against the sky, a summer picnic in the grounds below, daylight, colour. Cropped at the bottom so the people under it, one of them facing the camera, stay off the page. Not an open licence: ask before reuse elsewhere.",
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date",
+          "season_seen": "green"
+        }
+      ]
     }
   ]
 }

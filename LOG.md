@@ -2,6 +2,13 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 (session with Hidde): fifteen held photographs went up, and an unmatched trunk is no longer a reason to wait
+
+- **On their pages now**: five trees of the Royal Botanic Garden in Sydney (nine photographs), the weeping beech of Helfenberg (two, the whole tree in autumn), the Marylebone Elm, and as the new lead the Abbotsford Convent oak, the Lichtensteinallee plane and the ahuehuete of the Retiro. The elm in Central Park, the Redford redwood and the hollow yew of La Lande-Patry stay as they were.
+- **The rule** (Hidde: "if there is no real reason for doubt i would say put it up", "unless the gps data says something contradictory"): a trunk neither judge can match goes up; only a look that sees two different trees, or a GPS fix further from our pin than one tree explains, holds it. `against()` in sightings_publish.py, scripts/test_same_trunk.py.
+- The digest's photo questions now say who sent it, how long after the lead and how far from our pin (ask_hidde.py).
+- Open: three photographs that came in as phone screenshots (Oakville, Reelig Glen, Fortingall), whose maker we are not sure of.
+
 ## 2026-12-20 session: the quality line worked through
 
 - **Website photos**: the visitors row on the home page told the browser its 191 px tile was 320 px wide, so a laptop fetched the 800 px file (kns_001, 489 KB). It now names the tile's own size, and qa refuses the old one. In the Feed a file too small for a tile gives way to a sharp frame of the same send (`best_frame`, test added): the Daintree fig shows the reader's 1200 px photograph instead of their 194 px one. That frame has a man standing beside the tree; it carries no `people_subject`. The tree's page is unchanged.

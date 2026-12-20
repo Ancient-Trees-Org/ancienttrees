@@ -79,6 +79,26 @@ def test_cannot_tell_is_only_for_a_hidden_trunk():
     assert p and "strip" in p, p
 
 
+def test_an_unmatched_trunk_goes_up_unless_its_place_speaks_against_it():
+    """Hidde, 2026-12-20: "if there is no real reason for doubt i would say put it up"."""
+    near = {"city_slug": "x", "tree_id": "x_001", "latitude": 1.0, "longitude": 1.0, "distance_m": 38}
+    far = dict(near, distance_m=400)
+    nowhere = dict(near, latitude=None, distance_m=None)
+    blind(same_tree="cannot_tell")
+    for e in (near, nowhere):
+        assert sp.same_tree_problem(verdict(anchor=FORK), OTHERS, (), e) is None
+        assert sp.same_tree_problem(verdict(same_tree="cannot_tell", verdict="strip"), OTHERS, (), e) is None
+    for kw in ({"anchor": FORK}, {"same_tree": "cannot_tell"}):
+        assert sp.same_tree_problem(verdict(**kw), OTHERS, (), far), "400 m away speaks against it"
+    assert "never leads" in sp.same_tree_problem(verdict(same_tree="cannot_tell", verdict="approve"), OTHERS, (), near)
+    assert "setting" in sp.same_tree_problem(verdict(anchor=WALL), OTHERS, (), near), "a yes still names the tree"
+    blind(same_tree="cannot_tell", b_shows_one_tree="no")
+    assert sp.same_tree_problem(verdict(anchor=FORK), OTHERS, (), near) is None
+    blind(same_tree="no")
+    for kw in ({"anchor": FORK}, {"same_tree": "cannot_tell"}):
+        assert "two different" in sp.same_tree_problem(verdict(**kw), OTHERS, (), near), "a no stays a hold"
+
+
 def test_no_photo_on_the_page_needs_no_comparison():
     assert sp.same_tree_problem({"verdict": "approve"}, []) is None
 
@@ -91,5 +111,6 @@ if __name__ == "__main__":
         test_the_blind_look_decides_too()
         test_a_lead_that_shows_no_one_tree_compares_nothing()
         test_cannot_tell_is_only_for_a_hidden_trunk()
+        test_an_unmatched_trunk_goes_up_unless_its_place_speaks_against_it()
         test_no_photo_on_the_page_needs_no_comparison()
     print("test_same_trunk: ok")

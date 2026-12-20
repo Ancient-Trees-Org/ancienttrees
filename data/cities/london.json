@@ -755,7 +755,23 @@
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
-      "how_to_recognise": "You can recognise it by its height, more than 100 feet by the Great Trees map, and by the way it leans out over the pavement toward the road. It stands outside the Memorial Garden of Rest on Marylebone High Street."
+      "how_to_recognise": "You can recognise it by its height, more than 100 feet by the Great Trees map, and by the way it leans out over the pavement toward the road. It stands outside the Memorial Garden of Rest on Marylebone High Street.",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/lon_014-the-marylebone-elm-c1329a9b.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 900,
+          "height": 1600,
+          "taken_month": 12,
+          "season_seen": "bare",
+          "source": "contributor",
+          "contributor_user_id": "p_9035d4edea813c14e7765e95",
+          "sighting_id": "c1329a9b-7599-4363-84e1-3f06679dcfa5",
+          "note": "Photographed by a reader and sent through the app (2026-12-20); a viewing pass approved it on 2026-12-20: The whole elm bare in winter, from across the street. Species seen: ridged bark, dense fine upswept winter twigs of an elm. Fits the description: a tall street elm on the Marylebone High Street pavement. Beside the photographs on the page: same single trunk on the pavement behind the same railings, against the same windowless brick gable.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "lon_015",
