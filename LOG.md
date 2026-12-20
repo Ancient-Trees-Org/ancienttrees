@@ -2,6 +2,12 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 reader judge: a buttressed fig in Guadeloupe goes live
+
+- **Live**: bouillante/bou_001, The Buttressed Fig of Bouillante, a new one-tree place and our first tree in Guadeloupe. It was sent through the app with a photograph: a big fig whose roots run out in tall, wavy plank buttresses under a trunk of fused stems, in forest. The reader placed the pin by hand in the hills east of the town, so the pin is approximate. The access line says we do not know whether a path passes it or who owns the land. The species is left as Fig (Ficus sp.) for readers to name. The place has its intro, question texts and three FAQs, Guadeloupe has country names, and the tree has titles in all seven languages.
+- **Rejected**: a photo sent for the Totteridge Yew (lon_001) from one of our own accounts, named "Demo" and sent from Amsterdam. It shows a big broadleaf tree on a mound with a stone lantern, not the yew. It was a test (wrong_subject).
+- No copyright notices, reports, note checks, reader edits or feedback were open. `reader_backlog.py --unjudged` read 0 at start and end. Preflight 0 problems, i18ncheck clean, qa source-only clean.
+
 ## 2026-12-20 reader judge: the Bronte Creek oak gets its photograph back
 
 - **Back on the page**: oakville/okv_001, The Heritage White Oak of Bronte Creek. Its photograph came off this morning because it had arrived as a screenshot with black bars. Its maker answered our mail that they took it themselves (mail reply 2868), so it leads the page again as the bar-trimmed copy. The bars rule is allowed for that sighting, and the lead and processed list say published.

@@ -649,6 +649,31 @@
    "agreed": null
   },
   {
+   "id": "lead:e3785b1a-6b6e-4ec0-8578-387b31545900",
+   "seen": "2026-12-20",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Bouillante",
+   "city": null,
+   "species": null,
+   "photo": "p_cb631896fdf015e9b75433a4/E3785B1A-6B6E-4EC0-8578-387B31545900.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Photograph viewed 2026-12-20: a great fig with tall wavy plank roots and a trunk of fused stems in forest above Bouillante, Guadeloupe; somewhat special, photograph plus a hand-placed pin. Live as bouillante/bou_001, approximate pin, access unknown said plainly.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:5d7c084e-0d59-4c25-9e03-3ea433d1eb3d",
    "seen": "2026-12-19",
    "kind": "a tree we do not map",

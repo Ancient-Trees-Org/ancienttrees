@@ -1,0 +1,72 @@
+{
+  "city": "Bouillante",
+  "country": "Guadeloupe",
+  "status": "needs_curation",
+  "intro": "Bouillante is a town on the leeward, western coast of Basse-Terre, the mountainous half of Guadeloupe, named for the hot springs that rise along its shore. Offshore lie the Pigeon Islets; inland the ground climbs quickly into wooded hills. In those hills grows a fig whose roots run out across the forest floor in tall, wavy planks, its trunk a column of stems grown together. Its photograph was sent to us from there.",
+  "meta_description": "A great buttressed fig in the wooded hills above Bouillante, Guadeloupe: where it grows and how to recognise it.",
+  "question_meta": "The tree to see near Bouillante, Guadeloupe: a fig with tall plank roots in the wooded hills east of the town.",
+  "question_answer": "Near Bouillante, on the leeward coast of Basse-Terre in Guadeloupe, the tree to see is a big fig in the wooded hills east of the town. Its roots run out from the trunk in tall, wavy plank buttresses, and its trunk is a bundle of stems grown together.",
+  "question_context": "Bouillante lies on the western, leeward coast of Basse-Terre, the mountainous, forested half of Guadeloupe. The town takes its name from the hot springs that bubble up along its shore, and the Pigeon Islets just off the coast are one of the best-known diving spots in the Caribbean. Behind the town the land rises steeply, through wooded valleys and hills, toward the forests that cover the island's volcanic spine. This fig grows in those hills, a few kilometres east of the town. What sets it apart are its roots: they leave the trunk as high, thin planks that snake out over the leaf litter for several metres on every side, taller than a person's knee where they meet the trunk. The trunk itself is not one stem but many grown together into a single column, and ferns and other plants grow on its limbs. We do not have its girth, height or age, nor the name of the species. The pin marks the area rather than the exact trunk, and we do not know whether a path passes it or who owns the land, so ask locally before you set out.",
+  "hero_tree_id": "bou_001",
+  "oldest_tree_id": "bou_001",
+  "faq": [
+    {
+      "q": "Where is the buttressed fig of Bouillante?",
+      "a": "In the wooded hills a few kilometres east of Bouillante, on the leeward coast of Basse-Terre in Guadeloupe. The pin marks the area rather than the exact trunk."
+    },
+    {
+      "q": "Can I walk to it?",
+      "a": "We do not yet know whether a path passes it or who owns the land, so ask locally before you go."
+    },
+    {
+      "q": "How do I recognise it?",
+      "a": "Look for a fig whose roots run out several metres from the trunk as tall, wavy planks, under a trunk of many stems grown together."
+    }
+  ],
+  "trees": [
+    {
+      "id": "bou_001",
+      "name": "The Buttressed Fig of Bouillante",
+      "species": "Fig (Ficus sp.)",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Wooded hills east of Bouillante, Basse-Terre, Guadeloupe",
+        "latitude": 16.1139260979712,
+        "longitude": -61.741241199999,
+        "neighbourhood": "Bouillante"
+      },
+      "story": "In the wooded hills above Bouillante, on the leeward coast of Basse-Terre in Guadeloupe, grows a fig whose roots run out from the trunk in tall, wavy planks across the forest floor. Its trunk is a bundle of stems grown together into one column.",
+      "how_to_recognise": "A fig in the forest whose roots spread several metres from the trunk as high, wavy plank buttresses, under a trunk of many fused stems hung with ferns.",
+      "verified_sources": [],
+      "access": "In woodland in the hills east of Bouillante; we do not know whether a path passes it or who owns the land.",
+      "found_by_reader": {
+        "sighting_id": "e3785b1a-6b6e-4ec0-8578-387b31545900",
+        "date": "2026-12-20"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "e3785b1a-6b6e-4ec0-8578-387b31545900",
+        "date": "2026-12-20",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-20 reader judge: sent by a reader through the app (sighting e3785b1a-6b6e-4ec0-8578-387b31545900), name 'A tree in Bouillante', no species, age, girth or note given; pin placed by hand. Photograph viewed: the whole fig from its foot up into the crown, tall wavy plank roots running out over leaf litter on both sides, a trunk of many stems grown together, ferns and bromeliads on the limbs, tropical forest and palms around, daylight, colour. No register entry within 100 m and no encyclopaedia article within 300 m (corroborate.py). Published under the closed list for a reader's tree (Hidde, 2026-11-17); access unknown, so it goes live and readers tell us (Hidde, 2026-12-07). Species left at the genus: the leaves and the fused, buttressed trunk are a fig's; readers are asked which.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/bou_001-buttressed-fig-of-bouillante.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_cb631896fdf015e9b75433a4",
+        "sighting_id": "e3785b1a-6b6e-4ec0-8578-387b31545900",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent through the app (2026-12-20); viewed and approved on 2026-12-20: the whole fig from its foot up into the crown, tall wavy plank roots running out over leaf litter on both sides, a trunk of many stems grown together, ferns and bromeliads on the limbs, tropical forest and palms around, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    }
+  ]
+}

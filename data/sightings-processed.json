@@ -12868,8 +12868,14 @@
    "date": "2026-12-20"
   },
   "e3785b1a-6b6e-4ec0-8578-387b31545900": {
-   "outcome": "lead",
+   "outcome": "published",
    "date": "2026-12-20"
+  },
+  "ba91d042-e33a-42d1-9d32-a3a1767af3fa": {
+   "outcome": "rejected",
+   "date": "2026-12-20",
+   "tree_id": "lon_001",
+   "reason": "Our own account (mine), named 'Demo', sent from Amsterdam 358 km from the tree: a test. The photograph shows a huge broadleaf camphor-like tree on a grassy mound behind a wooden fence with a stone lantern, not the hollow propped yew of Totteridge churchyard (wrong_subject). Nothing to publish."
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
