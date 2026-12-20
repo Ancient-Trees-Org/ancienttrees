@@ -796,18 +796,8 @@
    ]
   },
   "p_d00d72ab54e49aca19cb8386": {
-   "last": "2026-11-15",
-   "pending": [
-    {
-     "sighting_id": "d8946ba8-1e29-4cfd-8bb6-11c6fa0a9cc4",
-     "tree_id": "dre_019",
-     "tree_name": "The Weeping Beech of Helfenberg Park",
-     "city": "Dresden",
-     "city_slug": "dresden",
-     "display_name": null,
-     "live": "2026-12-20"
-    }
-   ],
+   "last": "2026-12-20",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "cfcad2b9-4ce3-49f8-bf53-a03f156c8794",
@@ -818,6 +808,11 @@
      "sighting_id": "90aa5d92-64b3-439f-b2b3-a56cc8b41136",
      "tree_id": "dre_005",
      "mailed": "2026-11-15"
+    },
+    {
+     "sighting_id": "d8946ba8-1e29-4cfd-8bb6-11c6fa0a9cc4",
+     "tree_id": "dre_019",
+     "mailed": "2026-12-20"
     }
    ]
   },
@@ -5034,49 +5029,37 @@
    ]
   },
   "p_acc3139c313da0b5f7b664fa": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-20",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "5c5b9ca0-9477-44cf-98da-bb0769ed1efe",
      "tree_id": "mad_001",
-     "tree_name": "The Ahuehuete of the Parterre",
-     "city": "Madrid",
-     "city_slug": "madrid",
-     "display_name": null,
-     "live": "2026-12-20"
+     "mailed": "2026-12-20"
     }
-   ],
-   "sent": []
+   ]
   },
   "p_c29c617c4c8fd12cb81e6f3b": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-20",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "1cc034c2-de52-4530-b2fe-da80877e39f9",
      "tree_id": "mel_028",
-     "tree_name": "The English Oak of the Abbotsford Convent",
-     "city": "Melbourne",
-     "city_slug": "melbourne",
-     "display_name": null,
-     "live": "2026-12-20"
+     "mailed": "2026-12-20"
     }
-   ],
-   "sent": []
+   ]
   },
   "p_9035d4edea813c14e7765e95": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-20",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "c1329a9b-7599-4363-84e1-3f06679dcfa5",
      "tree_id": "lon_014",
-     "tree_name": "The Marylebone Elm",
-     "city": "London",
-     "city_slug": "london",
-     "display_name": null,
-     "live": "2026-12-20"
+     "mailed": "2026-12-20"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {

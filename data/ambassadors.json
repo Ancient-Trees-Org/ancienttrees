@@ -4353,6 +4353,26 @@
         "The Waldmüllerpark Wingnuts"
       ],
       "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_064cc750d7e96fa90046487e",
+      "place_slug": "etoy",
+      "place_name": "Etoy",
+      "date": "2026-12-20",
+      "trees": [
+        "The Leaning Pine of Etoy"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_acc3139c313da0b5f7b664fa",
+      "place_slug": "madrid",
+      "place_name": "Madrid",
+      "date": "2026-12-20",
+      "trees": [
+        "The Ahuehuete of the Parterre"
+      ],
+      "note": "asked in a P.S. under the photo-live mail (sightings_publish.py)"
     }
   ],
   "requested": [
