@@ -189,13 +189,13 @@ def main():
     if "--bounced" in sys.argv:
         out = [{"to": r["to"], "event": r["event"],
                 "at": r["at"].isoformat() if r["at"] else None}
-               for r in rows if r["event"] in ("bounced", "complained")]
+               for r in rows if r["event"] in ("bounced", "complained", "suppressed")]
         path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
                             "data", "outreach-bounced.json")
         with open(path, "w", encoding="utf-8") as fh:
             json.dump({"read": datetime.datetime.now(datetime.timezone.utc).isoformat(),
                        "rows": out}, fh, ensure_ascii=False, indent=1)
-        print(f"mail brake: {len(out)} bounced or complained written to data/outreach-bounced.json")
+        print(f"mail brake: {len(out)} bounced, complained or suppressed (held back by Resend after an earlier bounce) written to data/outreach-bounced.json")
     reason = judge(rows)
     print("verdict: " + (f"STOP, {reason}" if reason else "go"))
     return 1 if reason else 0

@@ -103,6 +103,9 @@ out = "\n".join(w.tally(sent, True, ["t1"], {"hearts": [("a", "t1", "2026-12-18T
 ok("a heart counts once: a receiver's, on a tree of their own mail, after it, within the week", "hearts                 2 by 1 people (1 on the six, 1 on their own two)" in out, out)
 ok("leavers among receivers only", "unsubscribed           1 (50.0%)" in out and "did something          1 (50%)" in out, out)
 
+ok("our own accounts are not a result", [r["user"] for r in w.strangers(sent, lambda u: u == "a")] == ["b"])
+ok("the knock may start the pick", 'allowed_bots: "github-actions[bot]"' in (ROOT / ".github" / "workflows" / "weekly-mail.yml").read_text())
+
 # the mail, in every language
 INN = w.load(str(ROOT / "data" / "mail-countries.json"), {})["in"]
 ok("every country is said in all eight", all(set(v) == set(w.LANGS) for v in INN.values()))

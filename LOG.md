@@ -9,6 +9,11 @@
 - **Perth 13/14**: cause found. The reader is on Android, the map's strip counts the trees in view, and their own tree in Toodyay was the only other tree within 200 km. A searched place reads "14 trees in Perth" from the next app builds; a map moved by hand still shows the bare count. The row stays open, so no "fixed" mail goes out.
 - **Zoom on photographs**: built on both phones on the branch `claude/photo-pinch` (pinch the photograph on the tree's page), with a real-gesture test on each. Not on main.
 - For Hidde: yes or no to pinching the photograph on the tree's page (branch `claude/photo-pinch`).
+## 2026-12-20 First weekly tree mail: numbers, and two repairs (session)
+
+- The first issue went on Friday 18 December between 17:14 and 17:20 to 75 accounts, 73 of them strangers. After two days: nobody unsubscribed, nobody did anything with a tree from their mail, two taps seen on the website (cookie bar accepted only).
+- Broken and fixed: the six favourites were not picked by the eye. The knock starts the run as a bot and the picking step refused it, so the six most hearted went (the fallback). `allowed_bots` in weekly-mail.yml, with a test.
+- `--report` no longer counts our own accounts; Hidde's agency account joined data/our-accounts.json. `mail_brake.py --bounced` also stores what Resend held back (suppressed).
 
 ## 2026-12-20 reader judge: a leaning pine in Etoy live
 
