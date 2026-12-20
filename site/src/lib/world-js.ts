@@ -99,7 +99,7 @@ function _headFor(name) {
   var eb = document.getElementById('ex-eyebrow');
   var intro = document.getElementById('ex-intro');
   var lede = intro && intro.querySelector('.lede');
-  var share = h1.parentNode.querySelector('.share-btn');
+  var share = h1.parentNode.querySelector('.send-btn');
   if (_headFor.world === undefined) {
     _headFor.world = { title: h1.innerHTML, eb: eb ? eb.textContent : '', crumbs: crumbs ? crumbs.innerHTML : '',
       lede: lede ? lede.textContent : '',

@@ -4866,6 +4866,32 @@ def check_one_save_button():
     return problems
 
 
+# Class names of ours that the public ad-block lists hide on every website
+# (Fanboy's Social and Annoyance, read 2026-12-20).
+BLOCKED_CLASSES = ("share-btn",)
+
+
+def check_no_control_wears_a_name_ad_blockers_hide():
+    """Hidde, 2026-12-20, on a tree page in his own Chrome: "waarom staat hier
+    geen deel knop?" The button was there; its class, share-btn, is on
+    Fanboy's Social list, which Adblock Plus and others use to hide social
+    media buttons, so every share button on the site was gone for its users.
+    Our own browsers run without a blocker and cannot see it.
+
+    Removing this needs Hidde."""
+    problems = []
+    names = re.compile(r"(?<![\w-])(%s)(?![\w-])" % "|".join(map(re.escape, BLOCKED_CLASSES)))
+    files = [f for f in (ROOT / "site" / "src").rglob("*") if f.suffix in (".astro", ".ts")]
+    files += list((ROOT / "site" / "public" / "assets").glob("*.css"))
+    for f in sorted(files):
+        for i, line in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
+            hit = names.search(line)
+            if hit:
+                problems.append("%s:%d uses the class %s, which ad blockers hide; the share button is send-btn"
+                                % (f.relative_to(ROOT), i, hit.group(1)))
+    return problems
+
+
 def check_people_you_may_know_never_skips_the_follow_list():
     """People you may know in the Feed asks suggested_more() with an empty
     `skip`. The server leaves out whom you follow itself, and since 2026-12-08
@@ -5953,7 +5979,7 @@ LANGS = ["es", "it", "nl", "de", "pt", "fr", "ja"]
 PARTS = {
     "worthit-btn": "the worth-it vote",
     "save-btn": "the save heart",
-    "share-btn": "the share button",
+    "send-btn": "the share button",
     "tree-flag": "the report flag",
     "et-suggest": "Suggest an edit",
     "wrong-open": "Something's wrong",
@@ -6516,6 +6542,7 @@ def main():
         check_a_map_is_only_built_when_it_can_be,
         check_one_tree_card_on_every_map,
         check_one_save_button,
+        check_no_control_wears_a_name_ad_blockers_hide,
         check_people_you_may_know_never_skips_the_follow_list,
         check_every_search_finds_a_place_in_every_language,
         check_the_save_on_a_photo_is_one_look,

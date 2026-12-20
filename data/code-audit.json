@@ -2285,6 +2285,16 @@
    "found_by": "hidde",
    "test": "scripts/test_photo_checks.py",
    "fixed_in": "697bd2f21"
+  },
+  {
+   "id": "ESC-2026-12-20-the-share-button-is-invisible-to-anyone-",
+   "surface": "WEB",
+   "kind": "BUG",
+   "file": "site/src/components/ShareButton.astro:22",
+   "summary": "The share button is invisible to anyone with an ad blocker that hides social buttons",
+   "first_seen": "2026-12-20",
+   "status": "open",
+   "found_by": "hidde"
   }
  ]
 }
