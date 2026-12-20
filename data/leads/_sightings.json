@@ -22522,9 +22522,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-20"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-20: looking up a massive sweet chestnut trunk, its bark twisting in spiral ridges, swollen burrs on its flanks and a stag-headed top of broken limbs with young shoots, last copper leaves on the twigs, a yew hedge and lawn behind, blue sky, daylight, colour. Live as ivy-hatch/ivh_001 under the closed list (a veteran sweet chestnut, stag-headed and burred; GPS fix from the photograph).",
+   "seen": "2026-12-20",
+   "judged": "2026-12-20",
+   "published_as": "ivy-hatch/ivh_001"
   }
  ]
 }

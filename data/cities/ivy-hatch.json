@@ -1,0 +1,74 @@
+{
+  "city": "Ivy Hatch",
+  "country": "United Kingdom",
+  "status": "needs_curation",
+  "intro": "Ivy Hatch is a hamlet in the wooded Greensand hills of west Kent, in the parish of Ightham, between Sevenoaks and Tonbridge. A visitor sent us one of its trees: an old sweet chestnut with a trunk twisted into spiral ridges and swollen with burrs, its crown a cluster of broken limbs putting out new shoots. We do not yet know its girth or age.",
+  "meta_description": "An old sweet chestnut near Ivy Hatch in Kent, sent by a visitor: where it stands and what we know about it.",
+  "hero_tree_id": "ivh_001",
+  "oldest_tree_id": "ivh_001",
+  "trees": [
+    {
+      "id": "ivh_001",
+      "name": "The Gnarled Chestnut of Ivy Hatch",
+      "species": "Sweet Chestnut (Castanea sativa)",
+      "location": {
+        "address": "Near Ivy Hatch, Ightham, Kent",
+        "latitude": 51.2607027777778,
+        "longitude": 0.268538888888889,
+        "neighbourhood": "Ivy Hatch"
+      },
+      "story": "An old sweet chestnut near Ivy Hatch, the hamlet in the Kent woods between Sevenoaks and Tonbridge, its trunk twisting upwards in the spiral ridges that old chestnuts grow into, swollen with burrs, and its top a crown of broken limbs putting out new shoots.",
+      "how_to_recognise": "A huge chestnut trunk whose bark twists in spiral ridges, with big rounded burrs on its sides and a top of broken stubs sprouting thin new shoots, beside a lawn backed by a dark yew hedge.",
+      "access": "Near Ivy Hatch in Kent, beside a lawn with a yew hedge. We do not know whether the ground it stands on is open to everyone.",
+      "verified_sources": [
+        "Sent by a visitor through the Ancient Trees app on 2026-12-20, with a photograph carrying its own location"
+      ],
+      "found_by_reader": {
+        "sighting_id": "ce63498b-4894-4669-a66c-8bd72101e3b6",
+        "date": "2026-12-20"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "ce63498b-4894-4669-a66c-8bd72101e3b6",
+        "moved_m": 0,
+        "date": "2026-12-20",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-20 reader judge: sent by a reader through the app (ce63498b-4894-4669-a66c-8bd72101e3b6). Photograph viewed: looking up a massive sweet chestnut trunk, its bark twisting in spiral ridges, swollen burrs on its flanks and a stag-headed top of broken limbs with young shoots, last copper leaves on the twigs, a yew hedge and lawn behind, blue sky, daylight, colour. Species from the spiral bark and the chestnut leaves on the twigs. Published under the closed list for a reader's tree (Hidde, 2026-11-17). No register entry within 100 m and no source found naming the tree (searched Ightham Mote veteran chestnut, nothing); the spot is about 200 m from Ightham Mote (National Trust) but no source places it there, so the page does not claim it. Access unsure, so it goes live with an honest line (Hidde, 2026-12-07). The reader gave no name, species, age or girth.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/ivh_001-gnarled-chestnut-of-ivy-hatch.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1204,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_f8a06039fffdcd3c43736c93",
+        "sighting_id": "ce63498b-4894-4669-a66c-8bd72101e3b6",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "note": "Photographed by a reader and sent through the app (2026-12-20); viewed and approved on 2026-12-20: looking up a massive sweet chestnut trunk, its bark twisting in spiral ridges, swollen burrs on its flanks and a stag-headed top of broken limbs with young shoots, last copper leaves on the twigs, a yew hedge and lawn behind, blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    }
+  ],
+  "question_meta": "An old sweet chestnut near Ivy Hatch in Kent, sent by a visitor: where it stands and what we know about it.",
+  "question_answer": "The Gnarled Chestnut of Ivy Hatch is an old sweet chestnut near the hamlet of Ivy Hatch in the parish of Ightham, Kent. It stands beside a lawn with a yew hedge; we do not yet know whether that ground is open to everyone.",
+  "question_context": "Ivy Hatch lies in the Greensand hills of west Kent, a scatter of houses among woods and orchards in the parish of Ightham, a few miles east of Sevenoaks and north of Tonbridge. Sweet chestnut, Castanea sativa, was brought to Britain long ago and has been grown in Kent for centuries, much of it as coppice for poles and fencing, but a chestnut left to grow on becomes one of the most characterful old trees in the country. As it ages its bark twists into deep spiral ridges, its trunk swells with burrs, and its crown dies back to broken limbs that keep sending out new shoots. A visitor photographed this one near Ivy Hatch in December, standing beside a lawn with a dark yew hedge behind it. It shows all of those marks of age. We do not yet know its girth, its age, who planted it, or whether the ground it stands on is open to everyone. If you know this tree, or have measured it, tell us and we will add what you know to its page.",
+  "faq": [
+    {
+      "q": "Where is the old chestnut at Ivy Hatch?",
+      "a": "Near the hamlet of Ivy Hatch in the parish of Ightham, Kent, beside a lawn with a yew hedge. Our pin marks where a visitor photographed it."
+    },
+    {
+      "q": "Can I visit the chestnut at Ivy Hatch?",
+      "a": "We do not yet know whether the ground it stands on is open to everyone. If you go, tell us what you find."
+    },
+    {
+      "q": "How old is the chestnut at Ivy Hatch?",
+      "a": "We do not know its age yet. If you know, or have measured its girth, tell us and we will add it."
+    }
+  ]
+}

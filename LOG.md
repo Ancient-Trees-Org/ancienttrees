@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 reader judge: an old sweet chestnut at Ivy Hatch, Kent, live
+
+- **Live**: ivy-hatch/ivh_001, The Gnarled Chestnut of Ivy Hatch, a new one-tree place in Kent. It comes from one app photograph, which carries its own GPS, so the pin is confirmed. The photo looks up a veteran sweet chestnut: spiral-ridged bark, big burrs and a stag-headed top putting out new shoots, with a yew hedge and lawn behind. There is no register entry within 100 m and no source names the tree. The spot is about 200 m from Ightham Mote, but no source places the tree there, so the page does not claim it. The story is short, and the access line says we do not know whether the ground is open (Hidde, 2026-12-07: unsure goes live). Seven titles added, the photo filed as bare winter, and city names resolved (Ightham). With one tree, the place gets no page of its own.
+- No reports, note checks, reader edits, feedback or copyright notices were waiting. `reader_backlog.py --unjudged` was empty at start and end. Preflight 0 problems, i18ncheck clean, qa source-only clean. The congratulation mail waits for the deploy.
+
 ## 2026-12-20 reader judge: one note check closed, nothing else waiting
 
 - A note under london/lon_093 (Woodland Oak of Barnes Common) was flagged `given`. It gives an age of about 200 years, and the page already shows that as the reader's estimate. The rest of the note describes the tree, so the check was closed `holds` ("already on the page"). The note stays on the page as it is.
