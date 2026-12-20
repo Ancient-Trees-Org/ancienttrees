@@ -3,8 +3,8 @@
   "country": "United Kingdom",
   "status": "needs_curation",
   "oldest_tree_id": "bri_001",
-  "intro": "Five of Bristol's remarkable trees stand on one walk of about two kilometres through the centre: the planes of Queen Square, a fig growing out of the harbour wall by Bristol Bridge, the city's largest black mulberry in Royal Fort Gardens, the oldest oak on Brandon Hill and a cedar 5.95 metres round in Clifton's Victoria Square. The oldest stand further out, in parkland estates the city inherited from merchant families: Ashton Court's Domesday Oak, around 700 years old, a Repton-era cedar at Blaise Castle and an oak older than Vanbrugh's house at Kings Weston. Twenty-six trees in all.",
-  "meta_description": "Twenty-six remarkable trees in Bristol: a central walk from Queen Square's planes to a Clifton cedar, plus Ashton Court's 700-year-old Domesday Oak.",
+  "intro": "Five of Bristol's remarkable trees stand on one walk of about two kilometres through the centre: the planes of Queen Square, a fig growing out of the harbour wall by Bristol Bridge, the city's largest black mulberry in Royal Fort Gardens, the oldest oak on Brandon Hill and a cedar 5.95 metres round in Clifton's Victoria Square. The oldest stand further out, in parkland estates the city inherited from merchant families: Ashton Court's Domesday Oak, around 700 years old, a Repton-era cedar at Blaise Castle and an oak older than Vanbrugh's house at Kings Weston. Twenty-seven trees in all.",
+  "meta_description": "Twenty-seven remarkable trees in Bristol: a central walk from Queen Square's planes to a Clifton cedar, plus Ashton Court's 700-year-old Domesday Oak.",
   "question_answer": "Bristol's oldest tree is the Domesday Oak in Ashton Court Estate, estimated at around 700 years old and named for the estate's mention in the 1086 Domesday Book. Its trunk has partially collapsed and is now held together with timber struts and wire, but it is still alive, one of Britain's 50 Great Trees named by the Tree Council in 2002. It stands free to visit in Ashton Court, a short bus ride from central Bristol.",
   "question_meta": "The Domesday Oak in Ashton Court, around 700 years old, is Bristol's oldest tree, still alive despite a partly collapsed, wire-supported trunk.",
   "question_context": "Ashton Court was a private deer park for centuries before Bristol City Council bought it in 1959 and opened it to the public. Its oldest surviving oak, thought to be around 700 years old, takes its name from the estate's own appearance in the Domesday Book of 1086, not from its age. At about 700 years old, it first came into leaf some two centuries after that record was made. In 2002, to mark the Queen's golden jubilee, the Tree Council selected it as one of 50 Great British Trees. Its trunk has since partially collapsed, split and settled toward the ground, and is now held upright with timber struts and steel wire. It is thinner in the canopy than it was, but still comes into leaf each year. It stands, easy to miss without signage, among Ashton Court's wider population of ancient pollard oaks, more than a hundred of them, the largest such cluster in Britain outside Windsor Great Park. In the city centre, the oldest tree on record is the oak on Brandon Hill, which the Bristol Tree Forum estimates at around 300 years, five metres round, standing just inside the park keepers' compound.",
@@ -1137,6 +1137,52 @@
         "taken_month": 11,
         "taken_month_basis": "the photograph's own date",
         "season_seen": "turning"
+      }
+    },
+    {
+      "id": "bri_027",
+      "name": "The Greenbank Cemetery Beech",
+      "species": "European Beech (Fagus sylvatica)",
+      "location": {
+        "address": "Greenbank Cemetery, Easton, Bristol",
+        "latitude": 51.4716829,
+        "longitude": -2.5548278,
+        "neighbourhood": "Easton"
+      },
+      "story": "A broad European beech among the graves of Greenbank Cemetery in east Bristol, about four and a half metres round, as a visitor measured it.",
+      "how_to_recognise": "Standing alone on open grass among the graves: a wide beech whose short, smooth grey trunk divides low into a great fan of rising limbs, holly and dark evergreen shrubs behind it.",
+      "access": "In Greenbank Cemetery, a public cemetery in east Bristol, open to walkers.",
+      "verified_sources": [
+        "Sent by a visitor through the Ancient Trees app on 2026-12-20, with a location from their phone at the tree"
+      ],
+      "found_by_reader": {
+        "sighting_id": "351a18b7-1e10-4eac-8b63-bbe2549ae9b9",
+        "date": "2026-12-20"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "351a18b7-1e10-4eac-8b63-bbe2549ae9b9",
+        "moved_m": 0,
+        "date": "2026-12-20",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-20 reader judge: sent by a reader through the app (351a18b7-1e10-4eac-8b63-bbe2549ae9b9). Photograph viewed: the whole European beech in bare winter crown, standing alone on grass among gravestones, its short smooth grey trunk dividing low into a great fan of rising limbs, a carpet of copper beech leaves round its foot, holly and evergreen shrubs behind, overcast daylight, colour. Species from the reader and the smooth grey bark, habit and fallen beech leaves. Published under the closed list for a reader's tree (Hidde, 2026-11-17): a photograph, a GPS fix, and a big spreading beech that stands out among the graves. Not on any register within 100 m, no encyclopaedia article within 300 m (corroborate.py). The reader's own figures: name 'European Beech in Bristol', species 'European Beech', girth 450 cm; the girth is in the story as theirs, not in girth_cm. A dark band round the trunk at chest height in the photograph could not be read and is not used.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/bri_027-greenbank-cemetery-beech.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_71c1197b2059daff9fc676df",
+        "sighting_id": "351a18b7-1e10-4eac-8b63-bbe2549ae9b9",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "note": "Photographed by a reader and sent through the app (2026-12-20); viewed and approved on 2026-12-20: the whole European beech in bare winter crown, standing alone on grass among gravestones, its short smooth grey trunk dividing low into a great fan of rising limbs, a carpet of copper beech leaves round its foot, holly and evergreen shrubs behind, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
       }
     }
   ]

@@ -22555,9 +22555,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-20"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-20: the whole European beech in bare winter crown, standing alone on grass among gravestones, its short smooth grey trunk dividing low into a great fan of rising limbs, a carpet of copper beech leaves round its foot, holly and evergreen shrubs behind, overcast daylight, colour. Live as bristol/bri_027 under the closed list (a big spreading beech among the graves; GPS fix from the phone).",
+   "seen": "2026-12-20",
+   "judged": "2026-12-20",
+   "published_as": "bristol/bri_027"
   }
  ]
 }

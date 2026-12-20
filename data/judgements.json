@@ -549,6 +549,34 @@
    "agreed": null
   },
   {
+   "id": "lead:351a18b7-1e10-4eac-8b63-bbe2549ae9b9",
+   "seen": "2026-12-20",
+   "kind": "a tree we do not map",
+   "tree": "European Beech in Bristol",
+   "city": null,
+   "species": "European Beech",
+   "photo": "p_71c1197b2059daff9fc676df/351A18B7-1E10-4EAC-8B63-BBE2549AE9B9.jpg",
+   "reader_note": "Greenbank beech, particularly stocky",
+   "reader_girth_cm": 450,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Beech"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a big spreading European beech alone among the graves of Greenbank Cemetery, Bristol, bare winter crown, daylight; GPS fix from the phone. Live as bristol/bri_027.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:5d7c084e-0d59-4c25-9e03-3ea433d1eb3d",
    "seen": "2026-12-19",
    "kind": "a tree we do not map",
