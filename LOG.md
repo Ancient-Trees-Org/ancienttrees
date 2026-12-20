@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 night run, fifth attempt (window from 10:08 UTC): nothing shipped
+
+- `prepare.py`: enrich nothing to do, 0 READY leads, own research paused. `health.py` is red only on the same two open app BUG rows: Perth count (fix and test in, waits for the reader to confirm) and photo-viewer discoverability (a visible UX change, Hidde's call). Reader backlog empty. Press stays quiet until 2027-01-05. Nothing dispatched; did nothing useful to the product.
+- For Hidde: the Mac's morning package (ochtendpakket, qa, pers) shows as missing at session start. This runner cannot run those tasks.
+
 ## 2026-12-20 night run, fourth attempt: same finding, nothing shipped
 
 - Pulled, no claims, 0 READY leads, `--pending` still only stale, duplicate or id-clash files (wexford and taiwan under the floor or duplicate). Also checked recognise --stuck (0), reader_words (0 notes waiting; 3 mail sentences wait for the sender's yes), pagegaps (species pages stay noindex under the strict cut; one park page, Sydney, is a new-page call for Hidde). Open app BUG rows unchanged: Perth count waits on the reader, the photo-viewer discoverability is a visible UX change for Hidde. Nothing dispatched; did nothing useful to the product.
