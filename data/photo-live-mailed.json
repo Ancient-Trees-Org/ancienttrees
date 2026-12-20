@@ -5060,6 +5060,21 @@
      "mailed": "2026-12-20"
     }
    ]
+  },
+  "p_cb318bef83fdb411f9c5ed2d": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "c32d2dce-0959-4761-8158-bd1bc8913fc2",
+     "tree_id": "crd_008",
+     "tree_name": "Bute Park Wellingtonia",
+     "city": "Cardiff",
+     "city_slug": "cardiff",
+     "display_name": null,
+     "live": "2026-12-20"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

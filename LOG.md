@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 reader judge: the Bute Park Wellingtonia gets its first photograph
+
+- **Live**: cardiff/crd_008, the Bute Park Wellingtonia, now has a photograph: a reader's daylight app photo of its red-barked trunk in the Blackweir woodland, 11 m from our pin. The tree had no photograph before, so this one leads, and the pin moved to the reader's GPS fix (now confirmed). The photo brings the tree onto the web, so the Bute Park page now counts six trees and its title says "6 to Find".
+- No other photographs, reader trees, reports, note checks, reader edits, feedback or copyright notices were waiting. `reader_backlog.py --unjudged` was empty at start and end. Preflight 0 problems, i18ncheck clean, qa source-only clean.
+
 ## 2026-12-20 reader judge: a Tenerife dragon tree live, a Seoul ambassador
 
 - **Live**: tenerife/tfe_010, The Dragon Tree of Sitio Litre in Puerto de la Cruz, from a reader's app photograph. The pin is the photo's GPS fix, which agrees with the garden's coordinate. Its plaque, photographed too and now in the gallery as a sign, gives 320 years. Spanish Wikipedia calls it the town's largest and oldest dragon tree. The Tenerife texts (English and the kept Spanish overlay) now count five trees, and the tree has its Spanish entry and seven titles.

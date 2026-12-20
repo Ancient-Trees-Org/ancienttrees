@@ -379,6 +379,28 @@
    "agreed": null
   },
   {
+   "id": "sight:c32d2dce-0959-4761-8158-bd1bc8913fc2",
+   "seen": "2026-12-20",
+   "kind": "photo of a tree we map",
+   "tree": "Bute Park Wellingtonia",
+   "city": "Cardiff",
+   "species": "Giant Sequoia (Sequoiadendron giganteum)",
+   "photo": "out/sightings/c32d2dce-0959-4761-8158-bd1bc8913fc2.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 11,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Giant Sequoia (Sequoiadendron giganteum)"
+   },
+   "verdict": "publish",
+   "reason": "A reader's daylight photograph of the red-barked giant sequoia in the Blackweir woodland, 11 m from our pin; the tree had no photograph, so it leads and the pin moved to the reader's GPS fix.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:5d7c084e-0d59-4c25-9e03-3ea433d1eb3d",
    "seen": "2026-12-19",
    "kind": "a tree we do not map",

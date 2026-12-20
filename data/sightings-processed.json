@@ -12762,6 +12762,18 @@
    "date": "2026-12-20",
    "tree_id": "lon_001",
    "reason": "wrong_tree: test data from our own UI-test account (mine, named Demo, coordinate the test phone's default point in Amsterdam, 358 km from the pin). The photograph shows a great camphor on a grassy mound behind a wooden fence with a small shrine hut, not the hollow propped yew in St Andrew's churchya"
+  },
+  "c32d2dce-0959-4761-8158-bd1bc8913fc2": {
+   "outcome": "published",
+   "date": "2026-12-20",
+   "tree_id": "crd_008",
+   "city_slug": "cardiff",
+   "file": "crd_008-bute-park-wellingtonia.jpg",
+   "reason": "A tall single-stemmed conifer with thick, fibrous red-brown bark rising straight out of woodland ivy, crown in daylight; the reader's photo stands 11 m from our pin in the Blackweir woodland and the tree had no photograph. Species seen: soft fibrous red-brown bark on a straight tapering trunk, dense",
+   "lat": 51.4940232,
+   "lon": -3.1943116,
+   "extras": 0,
+   "pin_checked": "2026-12-20"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
