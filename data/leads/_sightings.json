@@ -22162,6 +22162,41 @@
    "seen": "2026-12-19",
    "judged": "2026-12-19",
    "published_as": "rome/rom_035"
+  },
+  {
+   "sighting_id": "68968c05-1418-4111-9c9b-55146d5ea909",
+   "user_id": "p_264eb67579e22a44975f68fa",
+   "mine": false,
+   "name": "Harpeth Hills GC Oak",
+   "unsure_among": null,
+   "species": "Shumard Oak",
+   "age": "150 years",
+   "girth_cm": 550,
+   "girth_hugs": null,
+   "note": "Standing alone near the Golf Course club house. The course is public, and the tree is about 50 yards SE of the parking area. ",
+   "latitude": 36.0562266248683,
+   "longitude": -86.8850332642653,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_264eb67579e22a44975f68fa/68968C05-1418-4111-9C9B-55146D5EA909.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/68968c05-1418-4111-9c9b-55146d5ea909-extra-1.jpg"
+   ],
+   "extra_months": [
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-20"
   }
  ]
 }
