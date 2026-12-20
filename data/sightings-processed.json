@@ -12876,6 +12876,12 @@
    "date": "2026-12-20",
    "tree_id": "lon_001",
    "reason": "Our own account (mine), named 'Demo', sent from Amsterdam 358 km from the tree: a test. The photograph shows a huge broadleaf camphor-like tree on a grassy mound behind a wooden fence with a stone lantern, not the hollow propped yew of Totteridge churchyard (wrong_subject). Nothing to publish."
+  },
+  "6f9f93ae-81e2-4ba4-9f8c-5ba0ae3efca0": {
+   "outcome": "rejected",
+   "date": "2026-12-20",
+   "tree_id": "lon_001",
+   "reason": "wrong_subject: a test upload named Demo from our own account, sent from Amsterdam; it shows a broadleaf shrine tree (camphor-like) on a mound with a stone lantern and a small shrine, not the Totteridge Yew"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

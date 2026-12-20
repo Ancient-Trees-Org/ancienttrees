@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 reader judge: one more test photo from our own account, rejected
+
+- **Rejected**: another "Demo" upload for the Totteridge Yew (lon_001) from our own UI-test account, sent from Amsterdam. It is the same Japanese shrine camphor as the earlier test uploads, not the yew (wrong_subject). Nothing went up and no mail was sent.
+- No copyright notices, reports, note checks, reader edits, tips, feedback or readers' words were waiting. `reader_backlog.py --unjudged` read 0 at start and end. Preflight 0 problems, i18ncheck clean, qa source-only clean.
+
 ## 2026-12-20 session: a tree's photograph can be pinched on its page
 
 - **What changed (iPhone and Android, next build)**: spreading two fingers on the photograph at the top of a tree's page opens the full-screen viewer already zoomed in, as far as a double tap goes. A tap still opens it as before. A reader had asked for zoomable photographs; the viewer could zoom all along, but only behind a tap. Hidde said yes after seeing before and after ("ja, zet het inzoomen op main").
