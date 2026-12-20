@@ -2,48 +2,6 @@
  "note": "One record per night run, written by the workflow's own Run health step, never by the run. A run cannot leave this empty by giving up, which is the entire point: on 2026-08-15 four runs ended after nine minutes of a sixty minute window and left no trace at all. 'denials' counts commands the allowlist refused; it read 4 to 25 until 2026-08-15 and has returned null since, because the SDK key it reads went away. Treat a null as a broken instrument, not a zero.",
  "runs": [
   {
-   "started": "2026-10-09T17:00:21+00:00",
-   "date": "2026-10-09",
-   "run_id": "37963098070",
-   "minutes": 14.5,
-   "minutes_basis": "measured",
-   "attempts": 4,
-   "turns": 139,
-   "denials": 6,
-   "denials_source": "permission_denials: Bash(cd && pdftotext ; ls ; head), Bash(mkdir ; cat ; ? ; ? ...), Bash(pdftotext), Bash(python3 ; import ; de ; ? ...), Bash(python3 ; wc ; tail | head)",
-   "ended": "success",
-   "tokens": 607686,
-   "claims_held": [
-    "bath"
-   ],
-   "commits": 26,
-   "cities_touched": 5,
-   "cities": [
-    {
-     "city": "amsterdam",
-     "trees": 0
-    },
-    {
-     "city": "barcelona",
-     "trees": 0
-    },
-    {
-     "city": "lisbon",
-     "trees": 0
-    },
-    {
-     "city": "porto",
-     "trees": 0
-    },
-    {
-     "city": "seville",
-     "trees": 0
-    }
-   ],
-   "trees": 0,
-   "logged": true
-  },
-  {
    "started": "2026-10-09T22:08:00+00:00",
    "date": "2026-10-09",
    "run_id": "37997476757",
@@ -14130,6 +14088,26 @@
    "trees": 0,
    "logged": true,
    "other_files": 3
+  },
+  {
+   "started": "2026-12-20T23:03:44+00:00",
+   "date": "2026-12-20",
+   "run_id": "50691826653",
+   "minutes": 3.7,
+   "minutes_basis": "measured",
+   "attempts": 4,
+   "turns": 58,
+   "denials": 1,
+   "denials_source": "permission_denials: Bash(sed && git && git && git)",
+   "ended": "success",
+   "tokens": 657053,
+   "claims_held": [],
+   "commits": 5,
+   "cities_touched": 0,
+   "cities": [],
+   "trees": 0,
+   "logged": true,
+   "other_files": 4
   }
  ],
  "schedule_changes": [
