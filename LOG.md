@@ -2,6 +2,12 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 session: a tree's photograph can be pinched on its page
+
+- **What changed (iPhone and Android, next build)**: spreading two fingers on the photograph at the top of a tree's page opens the full-screen viewer already zoomed in, as far as a double tap goes. A tap still opens it as before. A reader had asked for zoomable photographs; the viewer could zoom all along, but only behind a tap. Hidde said yes after seeing before and after ("ja, zet het inzoomen op main").
+- **Checked**: PinchPhotoWalk on both phones reads the screen's pixels; unit tests on both; iOS and Android CI green on the merged branch (one Android spacing run differed on the Discover tab's live content and passed on its rerun). The reader's bug row is closed; bug_fixed_mail.py tells them it comes with the next app update.
+- **For Hidde: when the next app build is on your phone, open a tree and spread two fingers on its photograph** (release.py and android_release.py print this reminder).
+
 ## 2026-12-20 reader judge: a buttressed fig in Guadeloupe goes live
 
 - **Live**: bouillante/bou_001, The Buttressed Fig of Bouillante, a new one-tree place and our first tree in Guadeloupe. It was sent through the app with a photograph: a big fig whose roots run out in tall, wavy plank buttresses under a trunk of fused stems, in forest. The reader placed the pin by hand in the hills east of the town, so the pin is approximate. The access line says we do not know whether a path passes it or who owns the land. The species is left as Fig (Ficus sp.) for readers to name. The place has its intro, question texts and three FAQs, Guadeloupe has country names, and the tree has titles in all seven languages.
