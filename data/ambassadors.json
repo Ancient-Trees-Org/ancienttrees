@@ -4096,6 +4096,16 @@
         "The Beach Oak of Klippinge"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_dd1630019339dc52782ff641",
+      "place_slug": "darmstadt",
+      "place_name": "Darmstadt",
+      "date": "2026-12-20",
+      "trees": [
+        "The Lone Horse Chestnut near Einsiedel"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [

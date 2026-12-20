@@ -1789,108 +1789,8 @@
    ]
   },
   "p_222183a8bfd1e5262ec0f187": {
-   "last": "2026-12-03",
-   "pending": [
-    {
-     "sighting_id": "343064d3-4b58-45ff-b69b-0558f73e12f3",
-     "tree_id": "syd_018",
-     "tree_name": "Altissima Fig, Royal Botanic Garden",
-     "city": "Sydney",
-     "city_slug": "sydney",
-     "display_name": null,
-     "live": "2026-12-19"
-    },
-    {
-     "sighting_id": "f2a530ce-04bf-4951-a52d-f820e9fa8b5c",
-     "tree_id": "syd_019",
-     "tree_name": "Black Booyong, Royal Botanic Garden",
-     "city": "Sydney",
-     "city_slug": "sydney",
-     "display_name": null,
-     "live": "2026-12-19"
-    },
-    {
-     "sighting_id": "4459acc6-6214-473f-a5ab-95183faec66a",
-     "tree_id": "syd_020",
-     "tree_name": "Weeping Lilly Pilly, Palm Grove",
-     "city": "Sydney",
-     "city_slug": "sydney",
-     "display_name": null,
-     "live": "2026-12-19"
-    },
-    {
-     "sighting_id": "1334f724-aa3d-439c-9b44-78ac354a9d70",
-     "tree_id": "syd_018",
-     "tree_name": "Altissima Fig, Royal Botanic Garden",
-     "city": "Sydney",
-     "city_slug": "sydney",
-     "display_name": null,
-     "live": "2026-12-19"
-    },
-    {
-     "sighting_id": "93041445-6e46-45b3-b4d9-e26157872697",
-     "tree_id": "syd_019",
-     "tree_name": "Black Booyong, Royal Botanic Garden",
-     "city": "Sydney",
-     "city_slug": "sydney",
-     "display_name": null,
-     "live": "2026-12-19"
-    },
-    {
-     "sighting_id": "893152f3-8c87-4af2-bb85-8ed4ef9439e0",
-     "tree_id": "syd_020",
-     "tree_name": "Weeping Lilly Pilly, Palm Grove",
-     "city": "Sydney",
-     "city_slug": "sydney",
-     "display_name": null,
-     "live": "2026-12-19"
-    },
-    {
-     "sighting_id": "50d68b75-e5be-437f-b790-97461d025237",
-     "tree_id": "syd_019",
-     "tree_name": "Black Booyong, Royal Botanic Garden",
-     "city": "Sydney",
-     "city_slug": "sydney",
-     "display_name": null,
-     "live": "2026-12-19"
-    },
-    {
-     "sighting_id": "de6da583-ac58-43dd-8468-7b8cf2ec2d87",
-     "tree_id": "syd_012",
-     "tree_name": "Children's Fig",
-     "city": "Sydney",
-     "city_slug": "sydney",
-     "display_name": null,
-     "live": "2026-12-19"
-    },
-    {
-     "sighting_id": "b85344bc-2450-439c-9d90-dba0ead9fc6b",
-     "tree_id": "syd_017",
-     "tree_name": "Strangler Fig, Royal Botanic Garden",
-     "city": "Sydney",
-     "city_slug": "sydney",
-     "display_name": null,
-     "live": "2026-12-19"
-    },
-    {
-     "sighting_id": "f2f4409f-86f6-4374-8f67-2ff31e4c2b38",
-     "tree_id": "syd_012",
-     "tree_name": "Children's Fig",
-     "city": "Sydney",
-     "city_slug": "sydney",
-     "display_name": null,
-     "live": "2026-12-19"
-    },
-    {
-     "sighting_id": "ca3d8815-c2be-4dd5-8a32-38b11aad3140",
-     "tree_id": "syd_017",
-     "tree_name": "Strangler Fig, Royal Botanic Garden",
-     "city": "Sydney",
-     "city_slug": "sydney",
-     "display_name": null,
-     "live": "2026-12-19"
-    }
-   ],
+   "last": "2026-12-20",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "4be001d1-ee21-48f8-81df-67bf1bb02d41",
@@ -1931,6 +1831,61 @@
      "sighting_id": "e3301a06-8fd1-450d-ae0f-a349d25c28c6",
      "tree_id": "syd_008",
      "mailed": "2026-12-03"
+    },
+    {
+     "sighting_id": "343064d3-4b58-45ff-b69b-0558f73e12f3",
+     "tree_id": "syd_018",
+     "mailed": "2026-12-20"
+    },
+    {
+     "sighting_id": "f2a530ce-04bf-4951-a52d-f820e9fa8b5c",
+     "tree_id": "syd_019",
+     "mailed": "2026-12-20"
+    },
+    {
+     "sighting_id": "4459acc6-6214-473f-a5ab-95183faec66a",
+     "tree_id": "syd_020",
+     "mailed": "2026-12-20"
+    },
+    {
+     "sighting_id": "1334f724-aa3d-439c-9b44-78ac354a9d70",
+     "tree_id": "syd_018",
+     "mailed": "2026-12-20"
+    },
+    {
+     "sighting_id": "93041445-6e46-45b3-b4d9-e26157872697",
+     "tree_id": "syd_019",
+     "mailed": "2026-12-20"
+    },
+    {
+     "sighting_id": "893152f3-8c87-4af2-bb85-8ed4ef9439e0",
+     "tree_id": "syd_020",
+     "mailed": "2026-12-20"
+    },
+    {
+     "sighting_id": "50d68b75-e5be-437f-b790-97461d025237",
+     "tree_id": "syd_019",
+     "mailed": "2026-12-20"
+    },
+    {
+     "sighting_id": "de6da583-ac58-43dd-8468-7b8cf2ec2d87",
+     "tree_id": "syd_012",
+     "mailed": "2026-12-20"
+    },
+    {
+     "sighting_id": "b85344bc-2450-439c-9d90-dba0ead9fc6b",
+     "tree_id": "syd_017",
+     "mailed": "2026-12-20"
+    },
+    {
+     "sighting_id": "f2f4409f-86f6-4374-8f67-2ff31e4c2b38",
+     "tree_id": "syd_012",
+     "mailed": "2026-12-20"
+    },
+    {
+     "sighting_id": "ca3d8815-c2be-4dd5-8a32-38b11aad3140",
+     "tree_id": "syd_017",
+     "mailed": "2026-12-20"
     }
    ]
   },
@@ -4692,18 +4647,8 @@
    ]
   },
   "p_a7aaeab75e7a1cbce6cd093a": {
-   "last": "2026-12-13",
-   "pending": [
-    {
-     "sighting_id": "37a7421b-dce4-447e-b07a-18a706155db4",
-     "tree_id": "stz_007",
-     "tree_name": "Dragon Tree by the Iglesia de la Concepción",
-     "city": "Santa Cruz de Tenerife",
-     "city_slug": "santa-cruz-de-tenerife",
-     "display_name": null,
-     "live": "2026-12-13"
-    }
-   ],
+   "last": "2026-12-20",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "6f5ded32-351e-4f6a-a23f-b596041bc826",
@@ -4714,6 +4659,11 @@
      "sighting_id": "1f1d159f-835d-4bfa-b477-31e57f3a8921",
      "tree_id": "stz_006",
      "mailed": "2026-12-13"
+    },
+    {
+     "sighting_id": "37a7421b-dce4-447e-b07a-18a706155db4",
+     "tree_id": "stz_007",
+     "mailed": "2026-12-20"
     }
    ]
   },
@@ -4821,46 +4771,30 @@
    ]
   },
   "p_264eb67579e22a44975f68fa": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-20",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "c0c8f97a-483a-48f0-8e02-cd9900ceef7a",
      "tree_id": "fwo_001",
-     "tree_name": "The Wise Old Oak",
-     "city": "Franklin, Tennessee",
-     "city_slug": "franklin-tennessee",
-     "display_name": null,
-     "live": "2026-12-15"
+     "mailed": "2026-12-20"
     },
     {
      "sighting_id": "96f200ef-2ea6-4980-a27e-0a6e423fc641",
      "tree_id": "fwo_001",
-     "tree_name": "The Wise Old Oak",
-     "city": "Franklin, Tennessee",
-     "city_slug": "franklin-tennessee",
-     "display_name": null,
-     "live": "2026-12-15"
+     "mailed": "2026-12-20"
     },
     {
      "sighting_id": "c70f0174-4143-4054-87d5-364abdc9a9f9",
      "tree_id": "fwo_001",
-     "tree_name": "The Wise Old Oak",
-     "city": "Franklin, Tennessee",
-     "city_slug": "franklin-tennessee",
-     "display_name": null,
-     "live": "2026-12-15"
+     "mailed": "2026-12-20"
     },
     {
      "sighting_id": "60f9ae3d-1082-4ab1-b5e0-e458670b4b0d",
      "tree_id": "mcm_001",
-     "tree_name": "The Great Oak of McMinnville",
-     "city": "McMinnville",
-     "city_slug": "mcminnville",
-     "display_name": null,
-     "live": "2026-12-16"
+     "mailed": "2026-12-20"
     }
-   ],
-   "sent": []
+   ]
   },
   "p_daf2f06bc60dbf956025bebf": {
    "last": "2026-12-16",
@@ -4976,19 +4910,15 @@
    ]
   },
   "p_b8a9f9498ee0e37cb3d2b9f3": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-20",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "b2e3d80d-5ce2-4da8-8b7b-d451363dfc50",
      "tree_id": "bfa_001",
-     "tree_name": "The Plane of Westbury Garden",
-     "city": "Bradford on Avon",
-     "city_slug": "bradford-on-avon",
-     "display_name": null,
-     "live": "2026-12-19"
+     "mailed": "2026-12-20"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
