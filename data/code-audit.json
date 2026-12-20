@@ -2293,8 +2293,10 @@
    "file": "site/src/components/ShareButton.astro:22",
    "summary": "The share button is invisible to anyone with an ad blocker that hides social buttons",
    "first_seen": "2026-12-20",
-   "status": "open",
-   "found_by": "hidde"
+   "status": "fixed",
+   "found_by": "hidde",
+   "test": "scripts/qa.py check_no_control_wears_a_name_ad_blockers_hide",
+   "fixed_in": "1b27e38f1"
   }
  ]
 }
