@@ -599,6 +599,81 @@
    "agreed": null
   },
   {
+   "id": "sight:d9f24071-2f41-469e-94aa-10f63b82f972",
+   "seen": "2026-12-20",
+   "kind": "photo of a tree we map",
+   "tree": "The Wedgwood Scarlet Oak",
+   "city": "Seattle",
+   "species": "Scarlet Oak (Quercus coccinea)",
+   "photo": "out/sightings/d9f24071-2f41-469e-94aa-10f63b82f972.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Scarlet Oak (Quercus coccinea)"
+   },
+   "verdict": "publish",
+   "reason": "Looked at it: a big old street oak with red-brown leaves on its lower limbs at the corner of NE 77th St and 38th Ave NE, the street sign in frame, taken at our pin. First photograph of the tree, now its lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:52cebc79-9956-4ad7-a4d4-385e546e7786",
+   "seen": "2026-12-20",
+   "kind": "a tree we do not map",
+   "tree": "Stewartia in East Hampton",
+   "city": null,
+   "species": "Stewartia",
+   "photo": "p_a94e34ccafeeffaec7bf9e05/52CEBC79-9956-4AD7-A4D4-385E546E7786.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 200,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Stewartia"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a broad many-stemmed stewartia, bare, mottled stems fanning from one short trunk, in a front garden by Windmill Lane, Amagansett, seen from the road; phone GPS at the tree. A big stewartia stands out among garden trees. Live as east-hampton/ehp_007 with an access line saying the garden is private.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:e3785b1a-6b6e-4ec0-8578-387b31545900",
+   "seen": "2026-12-20",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Bouillante",
+   "city": null,
+   "species": null,
+   "photo": "p_cb631896fdf015e9b75433a4/E3785B1A-6B6E-4EC0-8578-387B31545900.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Photograph viewed 2026-12-20: a great fig with tall wavy plank roots and a trunk of fused stems in forest above Bouillante, Guadeloupe; somewhat special, photograph plus a hand-placed pin. Live as bouillante/bou_001, approximate pin, access unknown said plainly.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:5d7c084e-0d59-4c25-9e03-3ea433d1eb3d",
    "seen": "2026-12-19",
    "kind": "a tree we do not map",

@@ -6275,9 +6275,9 @@
    "reason": "held not_public: Royal Paulownia on a private-looking lawn in Springs, East Hampton; visibility from the street unknown"
   },
   "27e529b6-7e49-4fd7-853e-6acc23a947e9": {
-   "outcome": "held",
+   "outcome": "published",
    "date": "2026-12-20",
-   "reason": "2026-12-20: taken off the page (it was oakville/okv_001), a phone screenshot with black bars, waits for its maker's yes. A yes puts it back."
+   "reason": "live as oakville/okv_001; photograph back on its maker's yes (mail 2026-12-20)"
   },
   "5917dc6f-2a08-4fd5-9d2f-b981cd453cf3": {
    "outcome": "published",
@@ -12844,6 +12844,38 @@
    "lon": -122.256486666667,
    "extras": 3,
    "pin_checked": "2026-12-20"
+  },
+  "d9f24071-2f41-469e-94aa-10f63b82f972": {
+   "outcome": "published",
+   "date": "2026-12-20",
+   "tree_id": "sea_012",
+   "city_slug": "seattle",
+   "file": "sea_012-the-wedgwood-scarlet-oak.jpg",
+   "reason": "A stranger's daylight app photo of a big multi-limbed oak on a street corner, the street sign reading 77th and 38th Ave NE beside it, taken at our pin. The tree had no photograph, so this leads. Species seen: oak with deeply lobed red-brown leaves still hanging on the lower limbs, dark ridged bark, ",
+   "lat": 47.684918,
+   "lon": -122.287294,
+   "extras": 0,
+   "pin_checked": "2026-12-20"
+  },
+  "e943023b-a2bb-40d2-ad0b-48c42bce4396": {
+   "outcome": "held",
+   "date": "2026-12-20",
+   "tree_id": "lon_001",
+   "reason": "wrong_tree: another 'Demo' upload from our own UI-test account, sent from Amsterdam for the Totteridge Yew. It shows a Japanese camphor on a shrine mound, not the yew. Test data: nothing goes up, no mail."
+  },
+  "52cebc79-9956-4ad7-a4d4-385e546e7786": {
+   "outcome": "published",
+   "date": "2026-12-20"
+  },
+  "e3785b1a-6b6e-4ec0-8578-387b31545900": {
+   "outcome": "published",
+   "date": "2026-12-20"
+  },
+  "ba91d042-e33a-42d1-9d32-a3a1767af3fa": {
+   "outcome": "rejected",
+   "date": "2026-12-20",
+   "tree_id": "lon_001",
+   "reason": "Our own account (mine), named 'Demo', sent from Amsterdam 358 km from the tree: a test. The photograph shows a huge broadleaf camphor-like tree on a grassy mound behind a wooden fence with a stone lantern, not the hollow propped yew of Totteridge churchyard (wrong_subject). Nothing to publish."
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

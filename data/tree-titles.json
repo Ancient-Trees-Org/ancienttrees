@@ -6739,6 +6739,16 @@
 "pt": "A Tausendjaehrige Eiche de Boetersheim",
 "ja": "BoetersheimのTausendjaehrige Eiche"
 },
+"bou_001": {
+"en": "The Buttressed Fig of Bouillante",
+"nl": "De vijgenboom met plankwortels van Bouillante",
+"de": "Die Feige mit Brettwurzeln von Bouillante",
+"fr": "Le figuier à contreforts de Bouillante",
+"es": "La higuera de raíces tabulares de Bouillante",
+"it": "Il fico dalle radici a contrafforte di Bouillante",
+"pt": "A figueira de raízes tabulares de Bouillante",
+"ja": "ブイヤントの板根のイチジク"
+},
 "bow_001": {
 "en": "The Bowthorpe Oak",
 "nl": "De Bowthorpe-eik",
@@ -15118,6 +15128,16 @@
 "it": "La zelkova presso il parcheggio",
 "pt": "A zelkova junto ao parque de estacionamento",
 "ja": "駐車場のそばのケヤキ"
+},
+"ehp_007": {
+"en": "The Stewartia on Windmill Lane",
+"nl": "De schijncamelia aan Windmill Lane",
+"de": "Die Scheinkamelie an der Windmill Lane",
+"fr": "Le stewartia de Windmill Lane",
+"es": "La estuartia de Windmill Lane",
+"it": "La stewartia di Windmill Lane",
+"pt": "A estuártia de Windmill Lane",
+"ja": "ウィンドミル・レーンのナツツバキ"
 },
 "eic_001": {
 "en": "Körnerlinde (Eichigt)",

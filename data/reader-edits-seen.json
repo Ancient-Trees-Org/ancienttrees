@@ -2464,6 +2464,22 @@
     "species": "Ginkgo"
    }
   },
+  "52cebc79-9956-4ad7-a4d4-385e546e7786": {
+   "seen_at": "2026-12-20T20:43:41",
+   "tree": "east-hampton/ehp_007",
+   "values": {
+    "age": "70 years",
+    "girth_cm": 200,
+    "lat": 40.975929,
+    "lng": -72.145638,
+    "months": [
+     12
+    ],
+    "name": "Stewartia in East Hampton",
+    "note": null,
+    "species": "Stewartia"
+   }
+  },
   "5448d534-dcde-45d8-bc09-d6c316ef2ac0": {
    "seen_at": "2026-12-12T11:07:02",
    "tree": "velletri/vlt_001",
@@ -6880,6 +6896,22 @@
     "name": "Olivo",
     "note": "77e948808fd689fa",
     "species": "Olea europea"
+   }
+  },
+  "e3785b1a-6b6e-4ec0-8578-387b31545900": {
+   "seen_at": "2026-12-20T21:22:26",
+   "tree": "bouillante/bou_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 16.113926,
+    "lng": -61.741241,
+    "months": [
+     12
+    ],
+    "name": "A tree in Bouillante",
+    "note": null,
+    "species": null
    }
   },
   "e3a8490f-a98d-4057-8fc9-337d12c0132b": {

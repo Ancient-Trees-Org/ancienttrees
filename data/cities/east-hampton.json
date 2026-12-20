@@ -2,17 +2,17 @@
   "city": "East Hampton",
   "country": "United States",
   "status": "needs_curation",
-  "intro": "East Hampton is an old village near the eastern end of Long Island, New York. Beside Herrick Park, its green behind Newtown Lane, lie the gardens Douglas Dayton, a former village mayor, planted around his family's house, bought by the town from 2017 as the Douglas E. Dayton Arboretum. A visitor walked through it in November and sent us six of its trees, from a royal paulownia to a sourwood and a zelkova in full autumn colour.",
-  "meta_description": "Six trees of the Douglas E. Dayton Arboretum beside Herrick Park in East Hampton, New York, sent by a visitor: a paulownia, a sourwood, a zelkova and more.",
+  "intro": "East Hampton is an old village near the eastern end of Long Island, New York. Beside Herrick Park, its green behind Newtown Lane, lie the gardens Douglas Dayton, a former village mayor, planted around his family's house, bought by the town from 2017 as the Douglas E. Dayton Arboretum. A visitor sent us six of its trees, from a royal paulownia to a sourwood and a zelkova in autumn colour, and a big stewartia on Windmill Lane in Amagansett, east of the village.",
+  "meta_description": "Seven trees in East Hampton, New York, sent by a visitor: six in the Douglas E. Dayton Arboretum beside Herrick Park and a stewartia in Amagansett.",
   "hero_tree_id": "ehp_001",
   "oldest_tree_id": "ehp_001",
-  "question_meta": "Six trees in the Dayton Arboretum beside Herrick Park, East Hampton: a beech, a paulownia, a magnolia, a Sawara cypress, a sourwood and a zelkova.",
+  "question_meta": "Seven trees in East Hampton: a beech, a paulownia, a magnolia, a Sawara cypress, a sourwood, a zelkova and, in Amagansett, a stewartia.",
   "question_answer": "The Douglas E. Dayton Arboretum lies beside Herrick Park in East Hampton village, between Pleasant Lane and the park. The town owns the land; check it is open before you go.",
-  "question_context": "A visitor walked through the Douglas E. Dayton Arboretum in East Hampton this November and sent us six of its trees. The arboretum is the old garden of Douglas Dayton, a former mayor of the village, planted around his family's house at the end of Muchmore Lane and on Pleasant Lane, beside Herrick Park. The Town of East Hampton began buying the land in 2017 with community preservation money, the village manages it, and a covenant says it will always carry Dayton's name. In 2022 the village took down a screen of arborvitae between the arboretum and the park, and officials said they wanted the gardens open to the public. Many of the trees carry small black labels with their names. The visitor sent a tall royal paulownia, a Sawara cypress with a bench beneath it, an old sourwood with deeply ridged bark, a Japanese zelkova that turns orange beside the car park, a southern magnolia on the edge of the ball fields, and a broad, many-stemmed tree they named a ginkgo, which looks to us like a beech; we would like someone to settle it. We do not yet have measurements or planting dates for any of them.",
+  "question_context": "A visitor walked through the Douglas E. Dayton Arboretum in East Hampton this November and sent us six of its trees. The arboretum is the old garden of Douglas Dayton, a former mayor of the village, planted around his family's house at the end of Muchmore Lane and on Pleasant Lane, beside Herrick Park. The Town of East Hampton began buying the land in 2017 with community preservation money, the village manages it, and a covenant says it will always carry Dayton's name. In 2022 the village took down a screen of arborvitae between the arboretum and the park, and officials said they wanted the gardens open to the public. Many of the trees carry small black labels with their names. The visitor sent a tall royal paulownia, a Sawara cypress with a bench beneath it, an old sourwood, a Japanese zelkova beside the car park, a southern magnolia by the ball fields, and a broad, many-stemmed tree they named a ginkgo, which looks to us like a beech. In December they added a stewartia in a front garden on Windmill Lane in Amagansett, seen from the road.",
   "faq": [
     {
-      "q": "Where are the old trees in East Hampton village?",
-      "a": "Six of the trees visitors have sent us stand in the Douglas E. Dayton Arboretum, beside Herrick Park between Pleasant Lane and the ball fields."
+      "q": "Where are the old trees in East Hampton?",
+      "a": "Six of the trees visitors have sent us stand in the Douglas E. Dayton Arboretum, beside Herrick Park between Pleasant Lane and the ball fields. A seventh, a stewartia, stands in a front garden on Windmill Lane in Amagansett, seen from the road."
     },
     {
       "q": "Can I visit the Douglas E. Dayton Arboretum?",
@@ -405,6 +405,56 @@
           "season_seen": "turning"
         }
       ]
+    },
+    {
+      "id": "ehp_007",
+      "name": "The Stewartia on Windmill Lane",
+      "species": "Stewartia (Stewartia sp.)",
+      "age_estimate": "about 70 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Windmill Lane, Amagansett, Town of East Hampton, New York",
+        "latitude": 40.9759286710161,
+        "longitude": -72.1456379440516,
+        "neighbourhood": "Amagansett"
+      },
+      "story": "A stewartia in a front garden on Windmill Lane in Amagansett, about 70 years old by a visitor's estimate and about two metres round at the base, as a visitor measured it. Stewartias are relatives of the camellia, usually kept as small garden trees, grown for their white summer flowers and for bark that flakes away in patches of grey, cinnamon and cream.",
+      "how_to_recognise": "Beside the road: a wide tree of many smooth, mottled stems fanning out from one short trunk, in front of a tall dark hedge, with a red fire hydrant on the verge nearby.",
+      "access": "In a front garden on Windmill Lane in Amagansett, seen from the road; the garden is private.",
+      "verified_sources": [
+        "Sent by a visitor through the Ancient Trees app on 2026-12-20, with a photograph taken at the tree and the phone's own location"
+      ],
+      "found_by_reader": {
+        "sighting_id": "52cebc79-9956-4ad7-a4d4-385e546e7786",
+        "date": "2026-12-20"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "52cebc79-9956-4ad7-a4d4-385e546e7786",
+        "moved_m": 0,
+        "date": "2026-12-20",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-20 reader judge: sent by a reader through the app (52cebc79-9956-4ad7-a4d4-385e546e7786, name 'Stewartia in East Hampton', species 'Stewartia', age '70 years', girth 200 cm, no note). Photograph viewed: a broad many-stemmed tree, bare in winter, its smooth mottled stems fanning out from one short trunk into a wide crown, a tall dark hedge and the corner of a house behind, the road with a fire hydrant and a white fence at the left, low evening sun, daylight, colour. Species as the reader gave it; the flaking, mottled bark and the many stems fit a stewartia, species left open. Street address from OpenStreetMap at the pin: a house on Windmill Lane, Amagansett, so the tree stands in a front garden by the road, seen from it; house number kept off the page. Published under the closed list for a reader's tree (Hidde, 2026-11-17); a big stewartia stands out among garden trees. The reader's age and girth are stated as theirs; girth kept out of girth_cm.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/ehp_007-stewartia-on-windmill-lane.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_a94e34ccafeeffaec7bf9e05",
+        "sighting_id": "52cebc79-9956-4ad7-a4d4-385e546e7786",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "note": "Photographed by a reader and sent through the app (2026-12-20); viewed and approved on 2026-12-20: a broad many-stemmed tree, bare in winter, its smooth mottled stems fanning out from one short trunk into a wide crown, a tall dark hedge and the corner of a house behind, the road with a fire hydrant and a white fence at the left, low evening sun, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
     }
   ]
 }

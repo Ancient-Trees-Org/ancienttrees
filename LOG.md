@@ -2,6 +2,57 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 reader judge: a buttressed fig in Guadeloupe goes live
+
+- **Live**: bouillante/bou_001, The Buttressed Fig of Bouillante, a new one-tree place and our first tree in Guadeloupe. It was sent through the app with a photograph: a big fig whose roots run out in tall, wavy plank buttresses under a trunk of fused stems, in forest. The reader placed the pin by hand in the hills east of the town, so the pin is approximate. The access line says we do not know whether a path passes it or who owns the land. The species is left as Fig (Ficus sp.) for readers to name. The place has its intro, question texts and three FAQs, Guadeloupe has country names, and the tree has titles in all seven languages.
+- **Rejected**: a photo sent for the Totteridge Yew (lon_001) from one of our own accounts, named "Demo" and sent from Amsterdam. It shows a big broadleaf tree on a mound with a stone lantern, not the yew. It was a test (wrong_subject).
+- No copyright notices, reports, note checks, reader edits or feedback were open. `reader_backlog.py --unjudged` read 0 at start and end. Preflight 0 problems, i18ncheck clean, qa source-only clean.
+
+## 2026-12-20 reader judge: the Bronte Creek oak gets its photograph back
+
+- **Back on the page**: oakville/okv_001, The Heritage White Oak of Bronte Creek. Its photograph came off this morning because it had arrived as a screenshot with black bars. Its maker answered our mail that they took it themselves (mail reply 2868), so it leads the page again as the bar-trimmed copy. The bars rule is allowed for that sighting, and the lead and processed list say published.
+- No copyright notices, reports, note checks, reader edits, queued photographs or waiting leads. `reader_backlog.py --unjudged` read 0 at start and end. Preflight 0 problems, i18ncheck clean, qa source-only clean. `vendor_photos.py --manifest` also made six missing -500 copies for photos from today's earlier runs.
+
+## 2026-12-20 reader judge: a big stewartia in Amagansett goes live
+
+- **Live**: east-hampton/ehp_007, The Stewartia on Windmill Lane. It was sent through the app by the visitor who sent the six Dayton Arboretum trees. The photograph shows a broad, bare, many-stemmed stewartia with mottled stems in a front garden, taken from the road with the phone's GPS at the tree, so the pin is confirmed. The access line says it is seen from the road and the garden is private. The reader's age (about 70) and girth (about 2 m) are given as theirs. The photo is filed as bare, December. The East Hampton intro, meta, question texts and first FAQ now count seven trees, with titles in all seven languages.
+- **For Hidde**: feedback 2867. A reader cannot find a way to mark a tree visited without a photograph. That is your 2026-10-14 rule ("for now", revisit if collecting stalls), so it is closed `needs_hidde` and a suggested reply is in drafts/reply-reader-2867-2026-12-20.md.
+- No copyright notices, reports, note checks, reader edits or further photographs were waiting. `reader_backlog.py --unjudged` read 0 at start and end. Preflight 0 problems, i18ncheck clean, qa source-only clean.
+
+## 2026-12-20 reader judge: the Wedgwood Scarlet Oak gets its first photograph
+
+- **Live**: seattle/sea_012, the Wedgwood Scarlet Oak, now has a photograph. A reader sent a daylight app photo taken at our pin. It shows the big many-limbed street oak with its last red-brown leaves, and the NE 77th St / 38th Ave NE street sign is in the frame. The tree had no photograph before, so this one leads. It is filed as bare, December. The pin was already confirmed.
+- **Held**: another "Demo" upload from our own UI-test account for the Totteridge Yew (lon_001), the same Japanese shrine camphor as before, held `wrong_tree`. Nothing went up and no mail was sent.
+- No copyright notices, reports, note checks, reader edits, tips or feedback were waiting. The 12 old `lead` rows in _sightings.json are our own account's photographs, left alone as before. `reader_backlog.py --unjudged` read 0 at start and end. Preflight 0 problems, i18ncheck clean, qa source-only clean.
+
+## 2026-12-20 night run (fourth attempt): nothing to ship, checked again
+
+- Pulled, no claims standing, `leads.py --ready` 0, `prepare.py --status` has no enrich work and own research is paused. `passcheck.py --pending` lists only stale files (already published) and entries that clash with live ids or sit within 50 m of live trees (alp, bristol, cardiff, coimbra, cordoba, croatia); those need a by-hand duplicate fold, not a story. health.py: only "Open app bugs" red, both rows wait on a reader or on Hidde (Perth count, photo pinch discoverability; branch claude/photo-pinch exists). Nothing published.
+
+## 2026-12-20 night run (third attempt): the crash answer never matched, now does
+
+- The build 48 crash answer written earlier was keyed on the symbolicated name, but `crashes.py` matches the raw frame (`AncientTrees+0x18b020`) and the file's `build`, so health.py kept ringing after the answer. Signature fixed in data/crash-fixes.json and data/crash-replays.json; `crashes.py` now reads `builds` as well as `build`. health.py no longer rings the crash; `crash_ledger.py --check` green.
+- Shelf empty (no READY leads, 2 verified trees awaiting a writer in taiwan and wexford sit within 50 m of live trees or need no pass), own research paused. Open app bug rows unchanged (Perth count waits on the reader, pinch discoverability is Hidde's UX call). Nothing published.
+
+## 2026-12-20 night run (second attempt, same window): nothing left to do
+
+- Pulled, no claims standing, `leads.py --ready` 0, `prepare.py --status` has no enrich work and own research is paused, `recognise.py --stuck` empty, `reader_words.py` 0 notes, reader backlog empty, no app crash open in 14 days (the build 48 SIGKILL was answered in the earlier attempt; health.py still shows it until the push lands).
+- Open app bug rows unchanged: Perth count waits on the reader, pinch-zoom discoverability is UX and Hidde's. Nothing published, nothing dispatched.
+
+## 2026-12-20 night run (19:47 window): crash answered, nothing to publish
+
+- Rung 2: the build 48 crash in `BottomSheet.homeIndicatorDepth` (2026-12-20 19:40) is a SIGKILL (10/9), the OS ending the process, same shape as the 12-08 kill on this build. The getter only reads the window's safe-area inset, so no code fix; answered in data/crash-fixes.json (no cause found, a repeat rings again; a Mac session can read the termination reason). No server cause.
+- The two open app bug rows stay held: Perth count waits on the reader, pinch-zoom discoverability is UX and Hidde's.
+- Rung 1: one new tree note (Faculty Glade Buckeye, "Chill secluded peaceful spot"), nothing for the closed list, marked read. Reader backlog empty.
+- Rungs 5 to 9: `leads.py --ready` 0, enrich nothing to do, `recognise.py --stuck` empty, `reader_words.py` 0 notes (3 mail sentences wait for the sender's yes), pagegaps shows 4 species and 1 park intro but no new page types are due while recovery holds. Own research is paused, so nothing was dispatched.
+
+## 2026-12-20 session: where Android stutters, measured, nothing changed yet
+
+- **Why**: Play Console says 11.93% of Android sessions have too many frozen frames, against 1.95% at similar apps (Hidde: "Zoek het uit").
+- **Measured** on build 16's source, shrunk as for Play, Android 17 emulator: panning the map, scrolling a tree page and Discover never held the screen for 100 ms. Every cold start did: the first frame held it 240 to 490 ms, often followed by one or two frames of 100 to 180. Opening a tree page: two of about 105 ms. A cheap phone is several times slower, so the start is the likely place for a frame over 700 ms. Not proven on a real phone.
+- **Ours in it**: HeroCover unpacks its photograph (1.3 MB, 1320 x 2868) on the main thread in the first frame; on a background thread the median first frame fell about 15% (390 to 334 ms, and 329 to 274 with code prepared ahead; six starts each, noisy). The app ships only the libraries' baseline profile, none for its own code; preparing it ahead took the median from 390 to 329. About half of the first frame is Android's own drawing start-up.
+- **Also seen, once, one phone**: 6 s freeze at the sign-in wall inside Google's account sheet call (GoogleOneTap.offer runs on the main thread).
+
 ## 2026-12-20 reader judge: the Faculty Glade Buckeye gets its first photographs
 
 - **What changed**: a reader's four photographs of the Faculty Glade Buckeye (Oakland/Berkeley, oak_004) are on its page. Until now the tree had no photograph. The lead shows the whole gnarled, hollowed trunk on the lawn by the path. Three more from the path side went to the gallery, each recorded as the same trunk. All four are filed as bare (December, `season_seen` bare).

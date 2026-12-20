@@ -2008,6 +2008,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/bou_001-buttressed-fig-of-bouillante.jpg": {
+   "base": "bou_001-buttressed-fig-of-bouillante",
+   "widths": [
+    500
+   ]
+  },
   "https://live.staticflickr.com/65535/48749879178_93bffbd9aa_b.jpg": {
    "base": "bld_003-naropa-sycamores",
    "widths": [
@@ -4607,6 +4613,12 @@
   },
   "https://ancienttrees.app/photos/ehp_006-the-zelkova-by-the-car-park-05617476-x3.jpg": {
    "base": "ehp_006-the-zelkova-by-the-car-park-05617476-x3",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/ehp_007-stewartia-on-windmill-lane.jpg": {
+   "base": "ehp_007-stewartia-on-windmill-lane",
    "widths": [
     500
    ]
@@ -11414,6 +11426,36 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/oak_004-faculty-glade-buckeye.jpg": {
+   "base": "oak_004-faculty-glade-buckeye",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/oak_004-faculty-glade-buckeye-0fcb0522-x1.jpg": {
+   "base": "oak_004-faculty-glade-buckeye-0fcb0522-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/oak_004-faculty-glade-buckeye-0fcb0522-x2.jpg": {
+   "base": "oak_004-faculty-glade-buckeye-0fcb0522-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/oak_004-faculty-glade-buckeye-0fcb0522-x3.jpg": {
+   "base": "oak_004-faculty-glade-buckeye-0fcb0522-x3",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/okv_001-the-heritage-white-oak-of-bronte-creek.jpg": {
+   "base": "okv_001-the-heritage-white-oak-of-bronte-creek",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/5/5e/Grand_Squared_Buddhist_Pine_in_Ogi_Park_1.jpg": {
    "base": "ogi_001-kakumaki-ogi-park",
    "widths": [
@@ -13652,6 +13694,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/7/77/Sylvia_%28tree%29_in_January_2019_05.jpg": {
    "base": "sea_006-sylvia",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/sea_012-the-wedgwood-scarlet-oak.jpg": {
+   "base": "sea_012-the-wedgwood-scarlet-oak",
    "widths": [
     500
    ]
