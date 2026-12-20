@@ -106,22 +106,105 @@ def _img(path, label):
             % (base64.b64encode(buf.getvalue()).decode(), html.escape(label)))
 
 
+def _sent(tree_id):
+    """Every photograph sent for this tree, or [] without the service key.
+    Read for the page on this Mac only; nothing of it goes in the ledger."""
+    import sightings_inbox as si
+    if not si.KEY:
+        return []
+    try:
+        return si.supa("/rest/v1/sightings?select=id,user_id,lat,lng,taken_at,taken_basis,note"
+                       f"&tree_id=eq.{tree_id}") or []
+    except Exception:
+        return []
+
+
+def _gap(a, b):
+    from datetime import datetime as dt
+    try:
+        return abs((dt.fromisoformat(a["taken_at"][:19]) - dt.fromisoformat(b["taken_at"][:19])).total_seconds())
+    except (KeyError, TypeError, ValueError):
+        return None
+
+
+def facts(q, t, sent):
+    """What we know beside the picture, in plain lines (Hidde, 2026-12-20:
+    "do you know more info about location or anything just the visual is hard").
+
+    A photograph without a location of its own arrives carrying our own pin,
+    digit for digit (move_pin in sightings_publish.py): said as "no GPS", never
+    as "0 m away", unless it was taken minutes from the one that set the pin."""
+    from sightings_inbox import metres
+    loc, out = t.get("location") or {}, []
+    where = ", ".join(x for x in (loc.get("address"), loc.get("neighbourhood")) if x)
+    size = f", {t['girth_cm'] / 100:.1f} m round" if t.get("girth_cm") else ""
+    out.append(f"Our tree: {t.get('species') or 'species unknown'}{size}. {where}".strip())
+    if t.get("recognise"):
+        out.append(f"How to know it: {t['recognise']}")
+    sid, extra = q["photo"].split("-extra-")[0], "-extra-" in q["photo"]
+    lead_id = ((t.get("photo") or {}).get("sighting_id") or "").split("-extra-")[0]
+    by = {r["id"].lower(): r for r in sent}
+    me, lead = by.get(sid.lower()), by.get(lead_id.lower())
+    if not me:
+        out.append("Where it was taken: could not be looked up.")
+        return out
+    if extra and lead_id == sid:
+        out.append("Sent together with the lead photograph, by the same person, as one tree.")
+    elif lead and lead is not me:
+        gap = _gap(me, lead)
+        if me["user_id"] != lead["user_id"]:
+            out.append("Sent by somebody else than the lead photograph.")
+        elif gap is not None and gap < 3600 and me.get("taken_basis") == "photo":
+            out.append("Same person as the lead photograph, taken "
+                       + (f"{gap:.0f} seconds" if gap < 120 else f"{gap / 60:.0f} minutes") + " apart.")
+        else:
+            out.append("Same person as the lead photograph, sent at another time.")
+    if me.get("lat") is None or loc.get("latitude") is None:
+        out.append("GPS: none.")
+        return out
+    d = metres(me["lat"], me["lng"], loc["latitude"], loc["longitude"])
+    src = t.get("pin_source") or {}
+    setter = by.get((src.get("sighting_id") or "").lower())
+    near = setter and setter["user_id"] == me["user_id"] and (_gap(me, setter) or 0) < 900
+    if "hand-placed" in (src.get("kind") or ""):
+        out.append("GPS: none, the reader placed the pin on the map by hand.")
+    elif d < 0.5 and not (src.get("kind") == "reader GPS fix" and near):
+        out.append("GPS: none of its own, it carries our pin.")
+    elif d < 0.5:
+        out.append("GPS: our pin was set from this person's position here, minutes apart at most.")
+    else:
+        out.append(f"GPS: taken {d:.0f} m from our pin (a phone is often 5 to 20 m off).")
+        if lead and lead is not me and lead.get("lat") is not None:
+            e = metres(me["lat"], me["lng"], lead["lat"], lead["lng"])
+            out.append("Same GPS point as the lead photograph." if e < 0.5
+                       else f"The lead photograph was taken {e:.0f} m from where this one was.")
+    return out
+
+
 def digest_html():
     """(how many are open, the block with the pictures) for show_digest.py."""
     qs = open_questions()
     if not qs:
         return 0, None
     import photo_checks
-    rows, out = photo_checks.live(), []
+    rows, out, sent = photo_checks.live(), [], {}
     for q in qs:
         t = _tree(q["tree"]) or {}
+        tid = q["tree"].rsplit("/", 1)[-1]
+        if tid not in sent:
+            sent[tid] = _sent(tid)
+        known = "".join(f"<li>{html.escape(x)}</li>" for x in facts(q, t, sent[tid]))
+        loc = t.get("location") or {}
+        if loc.get("latitude") is not None:
+            known += ('<li><a href="https://www.google.com/maps/search/?api=1&amp;query=%s,%s" target="_blank">'
+                      'Our pin on the map</a></li>' % (loc["latitude"], loc["longitude"]))
         asked, others = pictures(q, rows)
         figs = [_img(asked, "This one")] if asked else ["<p>The photograph is not on this Mac.</p>"]
         if q["kind"] == "same_tree":
             figs += [_img(p, "On the page") for p in others]
-        out.append('<section style="margin:0 0 28px"><h3>%s</h3><p>%s</p>'
+        out.append('<section style="margin:0 0 28px"><h3>%s</h3><p>%s</p><ul>%s</ul>'
                    '<div style="display:flex;flex-wrap:wrap;gap:8px">%s</div></section>'
-                   % (html.escape(t.get("name") or q["tree"]), html.escape(q["question"]), "".join(figs)))
+                   % (html.escape(t.get("name") or q["tree"]), html.escape(q["question"]), known, "".join(figs)))
     return len(qs), "".join(out)
 
 
