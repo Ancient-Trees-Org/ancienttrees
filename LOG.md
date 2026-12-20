@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 night run (second retry): nothing to publish
+
+- Pulled, no claims, `leads.py --ready` 0, `passcheck.py --pending` only stale files, 50 m duplicates and id clashes. `prepare.py --status` enrich: nothing to do; own research paused. Reader backlog empty, health red only on the two held app bug rows (Perth count waits on the reader; zoom discoverability is UX, Hidde's). Nothing dispatched, because nothing was workable.
+
 ## 2026-12-20 night run (retry attempt, 117 min left): nothing to publish
 
 - Pulled, no claims standing, `leads.py --ready` is 0, `passcheck.py --pending` lists only stale files, 50 m duplicates and id clashes (not safe to merge), plus taiwan (1) and wexford (1), both blocked as in the entry below. No write pass dispatched: nothing to write.
