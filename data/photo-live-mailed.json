@@ -3573,18 +3573,8 @@
    ]
   },
   "p_69e1f1cf04e80010dc3bd761": {
-   "last": "2026-11-25",
-   "pending": [
-    {
-     "sighting_id": "0fcb0522-5c0d-4680-8273-0b2a0ee20e27",
-     "tree_id": "oak_004",
-     "tree_name": "Faculty Glade Buckeye",
-     "city": "Oakland",
-     "city_slug": "oakland",
-     "display_name": null,
-     "live": "2026-12-20"
-    }
-   ],
+   "last": "2026-12-20",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "45373393-9b42-4b86-904f-cb9fc689d00f",
@@ -3595,6 +3585,11 @@
      "sighting_id": "67933e44-d017-44fd-9497-68b5a39e964f",
      "tree_id": "hum_002",
      "mailed": "2026-11-25"
+    },
+    {
+     "sighting_id": "0fcb0522-5c0d-4680-8273-0b2a0ee20e27",
+     "tree_id": "oak_004",
+     "mailed": "2026-12-20"
     }
    ]
   },
