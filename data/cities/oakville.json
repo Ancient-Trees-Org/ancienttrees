@@ -33,8 +33,7 @@
       "access": "In Bronte Creek Provincial Park; the park charges a day-use fee per vehicle. The tree stands on open grass behind a low fence.",
       "found_by_reader": {
         "sighting_id": "27e529b6-7e49-4fd7-853e-6acc23a947e9",
-        "date": "2026-11-21",
-        "photo_waits": "2026-12-20"
+        "date": "2026-11-21"
       },
       "curation_status": "flagged",
       "location_precision": "approximate",
@@ -44,12 +43,21 @@
         "date": "2026-11-21",
         "note": "The reader placed this pin on the map in the app; not a GPS fix."
       },
-      "verify_notes": "2026-11-21 reader judge: sent by a reader through the app (27e529b6-7e49-4fd7-853e-6acc23a947e9), name 'Oak near Toronto', species 'Oak', age '300 years', note 'It survived centuries of development intact', pin placed by hand. Photographs viewed: the whole white oak in fresh spring leaf on a mown meadow, a split-rail fence and a blue sign in front of it, blue sky, daylight, colour; a second picture shows the park's sign in English, Anishinaabemowin and French. The sign gives the species, germination around 1685, Ontario Heritage Tree 2022, DBH 218 cm, circumference 684 cm, crown 32 m, height 19 m; girth_cm and height_m are from that sign. Park identified from the sign's Friends of Bronte Creek Park logo and the pin. Both pictures are screenshots (black side bars) of the reader's own camera roll; the sign was photographed on site in autumn, so the visit is theirs. Published under the closed list (Hidde, 2026-11-17). 2026-12-20: the photograph of 27e529b6 came off this page: a phone screenshot with black bars, waits for its maker's yes.",
+      "verify_notes": "2026-11-21 reader judge: sent by a reader through the app (27e529b6-7e49-4fd7-853e-6acc23a947e9), name 'Oak near Toronto', species 'Oak', age '300 years', note 'It survived centuries of development intact', pin placed by hand. Photographs viewed: the whole white oak in fresh spring leaf on a mown meadow, a split-rail fence and a blue sign in front of it, blue sky, daylight, colour; a second picture shows the park's sign in English, Anishinaabemowin and French. The sign gives the species, germination around 1685, Ontario Heritage Tree 2022, DBH 218 cm, circumference 684 cm, crown 32 m, height 19 m; girth_cm and height_m are from that sign. Park identified from the sign's Friends of Bronte Creek Park logo and the pin. Both pictures are screenshots (black side bars) of the reader's own camera roll; the sign was photographed on site in autumn, so the visit is theirs. Published under the closed list (Hidde, 2026-11-17). 2026-12-20: the photograph of 27e529b6 came off this page: a phone screenshot with black bars, waits for its maker's yes. 2026-12-20: its maker answered our mail that they took the photograph themselves; it is back on the page.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/okv_001-the-heritage-white-oak-of-bronte-creek.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 990,
+        "height": 750,
+        "source": "contributor",
+        "contributor_user_id": "p_8bd7bfeb4f7185d67df893e0",
+        "sighting_id": "27e529b6-7e49-4fd7-853e-6acc23a947e9",
+        "taken_month": 5,
+        "taken_month_basis": "fresh spring leaf in the photograph; the file's November date belongs to the screenshot and the autumn sign photo, not this picture",
+        "note": "Photographed by a reader and sent through the app (2026-11-21); viewed and approved on 2026-11-21: the whole white oak in fresh spring leaf on a mown meadow, a split-rail fence and a blue sign in front of it, blue sky, daylight, colour. Came in as a screenshot with black bars (trimmed); taken off 2026-12-20 and back the same day after its maker said by mail that they took it. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "season_seen": "green"
       }
     }
   ],

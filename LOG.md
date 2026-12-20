@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 reader judge: the Bronte Creek oak gets its photograph back
+
+- **Back on the page**: oakville/okv_001, The Heritage White Oak of Bronte Creek. Its photograph came off this morning because it had arrived as a screenshot with black bars. Its maker answered our mail that they took it themselves (mail reply 2868), so it leads the page again as the bar-trimmed copy. The bars rule is allowed for that sighting, and the lead and processed list say published.
+- No copyright notices, reports, note checks, reader edits, queued photographs or waiting leads. `reader_backlog.py --unjudged` read 0 at start and end. Preflight 0 problems, i18ncheck clean, qa source-only clean. `vendor_photos.py --manifest` also made six missing -500 copies for photos from today's earlier runs.
+
 ## 2026-12-20 reader judge: a big stewartia in Amagansett goes live
 
 - **Live**: east-hampton/ehp_007, The Stewartia on Windmill Lane. It was sent through the app by the visitor who sent the six Dayton Arboretum trees. The photograph shows a broad, bare, many-stemmed stewartia with mottled stems in a front garden, taken from the road with the phone's GPS at the tree, so the pin is confirmed. The access line says it is seen from the road and the garden is private. The reader's age (about 70) and girth (about 2 m) are given as theirs. The photo is filed as bare, December. The East Hampton intro, meta, question texts and first FAQ now count seven trees, with titles in all seven languages.

@@ -4611,6 +4611,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/ehp_007-stewartia-on-windmill-lane.jpg": {
+   "base": "ehp_007-stewartia-on-windmill-lane",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/edi_003-the-cammo-ash.jpg": {
    "base": "edi_003-the-cammo-ash",
    "widths": [
@@ -11414,6 +11420,36 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/oak_004-faculty-glade-buckeye.jpg": {
+   "base": "oak_004-faculty-glade-buckeye",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/oak_004-faculty-glade-buckeye-0fcb0522-x1.jpg": {
+   "base": "oak_004-faculty-glade-buckeye-0fcb0522-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/oak_004-faculty-glade-buckeye-0fcb0522-x2.jpg": {
+   "base": "oak_004-faculty-glade-buckeye-0fcb0522-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/oak_004-faculty-glade-buckeye-0fcb0522-x3.jpg": {
+   "base": "oak_004-faculty-glade-buckeye-0fcb0522-x3",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/okv_001-the-heritage-white-oak-of-bronte-creek.jpg": {
+   "base": "okv_001-the-heritage-white-oak-of-bronte-creek",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/5/5e/Grand_Squared_Buddhist_Pine_in_Ogi_Park_1.jpg": {
    "base": "ogi_001-kakumaki-ogi-park",
    "widths": [
@@ -13652,6 +13688,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/7/77/Sylvia_%28tree%29_in_January_2019_05.jpg": {
    "base": "sea_006-sylvia",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/sea_012-the-wedgwood-scarlet-oak.jpg": {
+   "base": "sea_012-the-wedgwood-scarlet-oak",
    "widths": [
     500
    ]
