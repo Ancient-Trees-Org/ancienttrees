@@ -2836,6 +2836,22 @@
     "species": "Pedunculate Oak"
    }
   },
+  "616123f3-8331-4417-b689-f742ff99a086": {
+   "seen_at": "2026-12-20T00:00:19",
+   "tree": "rome/rom_035",
+   "values": {
+    "age": null,
+    "girth_cm": 500,
+    "lat": 41.943855,
+    "lng": 12.542755,
+    "months": [
+     12
+    ],
+    "name": "London Plane in Rome",
+    "note": null,
+    "species": "London Plane"
+   }
+  },
   "61bfdbeb-40d4-4654-b2f6-377c44997bf5": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "pemberton/pem_003",
