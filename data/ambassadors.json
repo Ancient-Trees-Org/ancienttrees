@@ -4392,6 +4392,16 @@
         "The Totteridge Yew"
       ],
       "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_99937a46dea700f64376d240",
+      "place_slug": "tenerife",
+      "place_name": "Tenerife",
+      "date": "2026-12-20",
+      "trees": [
+        "The Dragon Tree of Sitio Litre"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
