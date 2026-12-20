@@ -4422,6 +4422,16 @@
         "The Gnarled Chestnut of Ivy Hatch"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_71c1197b2059daff9fc676df",
+      "place_slug": "bristol",
+      "place_name": "Bristol",
+      "date": "2026-12-20",
+      "trees": [
+        "The Greenbank Cemetery Beech"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
