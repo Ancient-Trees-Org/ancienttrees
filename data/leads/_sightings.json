@@ -22420,6 +22420,37 @@
    "seen": "2026-12-20",
    "judged": "2026-12-20",
    "published_as": "tenerife/tfe_010"
+  },
+  {
+   "sighting_id": "729869af-aecb-4eb1-8d34-423fb34676c9",
+   "user_id": "p_43a47f94358ae2463dce6b40",
+   "mine": false,
+   "name": "Stone Pine",
+   "unsure_among": null,
+   "species": "Stone Pine",
+   "age": null,
+   "girth_cm": 1500,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 37.8515802823868,
+   "longitude": 15.2869307999852,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_43a47f94358ae2463dce6b40/729869AF-AECB-4EB1-8D34-423FB34676C9.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-20"
   }
  ]
 }
