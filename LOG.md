@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 third attempt (same window): still nothing to ship
+
+- Re-checked in order: pull, no claims, 0 READY, `passcheck.py --pending` shows only taiwan (1) and wexford (1) unpublished (under six, not a pass), the rest stale or id clashes with live trees. Health red only on the two open app bugs (Perth count: fixed, waits on the reader; photo zoom discoverability: UX row, waits for Hidde). Own research paused. No change made.
+
 ## 2026-12-20 second attempt (same window): nothing to ship
 
 - Pulled, no claims standing, 0 READY leads, `enrich.py --next` empty, `recognise.py --stuck` empty, `reader_words.py` has 0 notes waiting. Verified-not-published files are stale or duplicates of live trees (hard rule 3 blocks merging). The two open app bugs are the same as the first attempt's. Own research stays paused, so no verify pass.
