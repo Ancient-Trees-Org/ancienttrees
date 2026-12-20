@@ -3497,6 +3497,23 @@
     "species": "Large-leaved Lime"
    }
   },
+  "79eae424-cbc5-453d-b5ca-e174aa942e7e": {
+   "seen_at": "2026-12-20T10:56:08",
+   "tree": "etoy/ety_001",
+   "values": {
+    "age": "80-130",
+    "girth_cm": null,
+    "lat": 46.486898,
+    "lng": 6.420627,
+    "months": [
+     12,
+     12
+    ],
+    "name": "Scots Pine in Etoy",
+    "note": null,
+    "species": "Scots Pine"
+   }
+  },
   "7ad87823-c204-4e6c-884d-1d6aa1031888": {
    "seen_at": "2026-12-13T20:58:06",
    "tree": "seferihisar/sfh_001",
