@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 second attempt (same window): nothing to ship
+
+- Pulled, no claims standing, 0 READY leads, `enrich.py --next` empty, `recognise.py --stuck` empty, `reader_words.py` has 0 notes waiting. Verified-not-published files are stale or duplicates of live trees (hard rule 3 blocks merging). The two open app bugs are the same as the first attempt's. Own research stays paused, so no verify pass.
+
 ## 2026-12-20 night run (window from 00:51 UTC): nothing to ship, nothing published
 
 - No product change. `prepare.py` stocked nothing new. `health.py` was red only on two open app bugs, and neither is a run's:
