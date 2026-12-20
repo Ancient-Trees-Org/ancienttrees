@@ -12844,6 +12844,24 @@
    "lon": -122.256486666667,
    "extras": 3,
    "pin_checked": "2026-12-20"
+  },
+  "d9f24071-2f41-469e-94aa-10f63b82f972": {
+   "outcome": "published",
+   "date": "2026-12-20",
+   "tree_id": "sea_012",
+   "city_slug": "seattle",
+   "file": "sea_012-the-wedgwood-scarlet-oak.jpg",
+   "reason": "A stranger's daylight app photo of a big multi-limbed oak on a street corner, the street sign reading 77th and 38th Ave NE beside it, taken at our pin. The tree had no photograph, so this leads. Species seen: oak with deeply lobed red-brown leaves still hanging on the lower limbs, dark ridged bark, ",
+   "lat": 47.684918,
+   "lon": -122.287294,
+   "extras": 0,
+   "pin_checked": "2026-12-20"
+  },
+  "e943023b-a2bb-40d2-ad0b-48c42bce4396": {
+   "outcome": "held",
+   "date": "2026-12-20",
+   "tree_id": "lon_001",
+   "reason": "wrong_tree: another 'Demo' upload from our own UI-test account, sent from Amsterdam for the Totteridge Yew. It shows a Japanese camphor on a shrine mound, not the yew. Test data: nothing goes up, no mail."
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

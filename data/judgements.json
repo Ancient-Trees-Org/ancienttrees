@@ -599,6 +599,28 @@
    "agreed": null
   },
   {
+   "id": "sight:d9f24071-2f41-469e-94aa-10f63b82f972",
+   "seen": "2026-12-20",
+   "kind": "photo of a tree we map",
+   "tree": "The Wedgwood Scarlet Oak",
+   "city": "Seattle",
+   "species": "Scarlet Oak (Quercus coccinea)",
+   "photo": "out/sightings/d9f24071-2f41-469e-94aa-10f63b82f972.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Scarlet Oak (Quercus coccinea)"
+   },
+   "verdict": "publish",
+   "reason": "Looked at it: a big old street oak with red-brown leaves on its lower limbs at the corner of NE 77th St and 38th Ave NE, the street sign in frame, taken at our pin. First photograph of the tree, now its lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:5d7c084e-0d59-4c25-9e03-3ea433d1eb3d",
    "seen": "2026-12-19",
    "kind": "a tree we do not map",

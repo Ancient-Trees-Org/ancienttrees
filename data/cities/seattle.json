@@ -473,10 +473,18 @@
       "access": "Free; stands in the public street right-of-way at the corner, viewable from the pavement. Do not enter adjoining private lots.",
       "transport": "Neighbourhood street in Wedgwood; bus service on 35th Ave NE about 3 blocks west",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/sea_012-the-wedgwood-scarlet-oak.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_d2c00650ecb042ec4a11152c",
+        "sighting_id": "d9f24071-2f41-469e-94aa-10f63b82f972",
+        "note": "Photographed by a reader and sent through the app (2026-12-20); a viewing pass approved it on 2026-12-20: A stranger's daylight app photo of a big multi-limbed oak on a street corner, the street sign reading 77th and 38th Ave NE beside it, taken at our pin. The tree had no photograph, so this leads. Species seen: oak with deeply lobed red-brown leaves still hanging on the lower limbs, dark ridged bark, broad spreading crown. Fits the description: a very large old street oak on the corner of NE 77th St and 38th Ave NE (the sign is in frame), many tall limbs rising from one short trunk, about the height the story gives.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",

@@ -2,6 +2,12 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 reader judge: the Wedgwood Scarlet Oak gets its first photograph
+
+- **Live**: seattle/sea_012, the Wedgwood Scarlet Oak, now has a photograph. A reader sent a daylight app photo taken at our pin. It shows the big many-limbed street oak with its last red-brown leaves, and the NE 77th St / 38th Ave NE street sign is in the frame. The tree had no photograph before, so this one leads. It is filed as bare, December. The pin was already confirmed.
+- **Held**: another "Demo" upload from our own UI-test account for the Totteridge Yew (lon_001), the same Japanese shrine camphor as before, held `wrong_tree`. Nothing went up and no mail was sent.
+- No copyright notices, reports, note checks, reader edits, tips or feedback were waiting. The 12 old `lead` rows in _sightings.json are our own account's photographs, left alone as before. `reader_backlog.py --unjudged` read 0 at start and end. Preflight 0 problems, i18ncheck clean, qa source-only clean.
+
 ## 2026-12-20 night run (fourth attempt): nothing to ship, checked again
 
 - Pulled, no claims standing, `leads.py --ready` 0, `prepare.py --status` has no enrich work and own research is paused. `passcheck.py --pending` lists only stale files (already published) and entries that clash with live ids or sit within 50 m of live trees (alp, bristol, cardiff, coimbra, cordoba, croatia); those need a by-hand duplicate fold, not a story. health.py: only "Open app bugs" red, both rows wait on a reader or on Hidde (Perth count, photo pinch discoverability; branch claude/photo-pinch exists). Nothing published.

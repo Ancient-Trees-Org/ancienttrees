@@ -5100,6 +5100,21 @@
      "mailed": "2026-12-20"
     }
    ]
+  },
+  "p_d2c00650ecb042ec4a11152c": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "d9f24071-2f41-469e-94aa-10f63b82f972",
+     "tree_id": "sea_012",
+     "tree_name": "The Wedgwood Scarlet Oak",
+     "city": "Seattle",
+     "city_slug": "seattle",
+     "display_name": null,
+     "live": "2026-12-20"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {
