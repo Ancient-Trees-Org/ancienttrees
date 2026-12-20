@@ -612,6 +612,13 @@ def ga_taps(day):
     return {r[0]: int(float(r[1])) for r in rows or []}
 
 
+def strangers(sent, ours=None):
+    """Our own accounts get the mail too, and their hearts are not a result."""
+    if ours is None:
+        from ours import is_ours as ours
+    return [r for r in sent if not ours(r["user"])]
+
+
 def tally(sent, first, best, seen, off, plus, taps, week_end):
     """The lines of --report, from plain rows, so the sum can be tested.
     `seen` = {"hearts"|"saves"|"visits": [(user, tree, at)]}; only what a
@@ -637,7 +644,7 @@ def report(key, day):
     """What one issue did in the seven days after it. No open or click
     tracking: nobody is followed, the counts are what people did with the trees."""
     it, log = load(issue_file(day), None), load(SENT, {"sent": []})["sent"]
-    sent = [r for r in log if r["issue"] == day]
+    sent = strangers([r for r in log if r["issue"] == day])
     if not it or not sent:
         return f"weekly mail: nothing sent for {day} on this machine (private_store.py pull first)"
     start = min(when(r["at"]) for r in sent)
