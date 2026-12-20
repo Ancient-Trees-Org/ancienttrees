@@ -2,6 +2,14 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 session: the quality line worked through
+
+- **Website photos**: the visitors row on the home page told the browser its 191 px tile was 320 px wide, so a laptop fetched the 800 px file (kns_001, 489 KB). It now names the tile's own size, and qa refuses the old one. In the Feed a file too small for a tile gives way to a sharp frame of the same send (`best_frame`, test added): the Daintree fig shows the reader's 1200 px photograph instead of their 194 px one. That frame has a man standing beside the tree; it carries no `people_subject`. The tree's page is unchanged.
+- **Library alerts**: all three were `css-what` 7, which svgo (through astro) still asks for, and no astro release or open Dependabot branch changes that. An npm override takes 8.1.0, the same code as an ES module. The astro and supabase-js branches fix no alert and stay open.
+- **Perth 13/14**: cause found. The reader is on Android, the map's strip counts the trees in view, and their own tree in Toodyay was the only other tree within 200 km. A searched place reads "14 trees in Perth" from the next app builds; a map moved by hand still shows the bare count. The row stays open, so no "fixed" mail goes out.
+- **Zoom on photographs**: built on both phones on the branch `claude/photo-pinch` (pinch the photograph on the tree's page), with a real-gesture test on each. Not on main.
+- For Hidde: yes or no to pinching the photograph on the tree's page (branch `claude/photo-pinch`).
+
 ## 2026-12-20 reader judge: a leaning pine in Etoy live
 
 - Live: **The Leaning Pine of Etoy** (etoy/ety_001), a new one-tree place in Vaud, Switzerland. It is a tall pine leaning out over a street corner by the village church, with its crown above the roofs. The reader's device GPS fix gives a confirmed pin. Both of their photographs are up and show the same tree (my look and the blind look both say yes). The front-lit one leads and the backlit one is in the gallery. The reader called it a Scots pine, but the upper bark is grey, not orange, so the species stays "Pine (Pinus sp.)" and the page asks. The age, 80 to 130 years, is the reader's estimate. Titles are in seven languages.
