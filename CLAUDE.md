@@ -211,6 +211,7 @@ komoot Pioneer convention: a badge per place, earned by what the person did. **A
 - LOG.md is his catch-up channel: lead with what changed in the product, keep breakage separate, say plainly when a run did nothing useful.
 
 **Design-time checks (one line each, not phases):**
+- **Needed, and is it the convention?** (Hidde, 2026-12-20) Before proposing or building anything, a check, script or measurement for ourselves included, answer three questions: what goes wrong without it, shown by evidence and not by "could"; does something we or the platform already have answer it (look there first); how do others normally solve it. No evidence, or something already does it: do not propose it. Otherwise the proposal says the answers in one or two sentences and takes the smallest version.
 - **Convention check**: for a new interaction, grep CONVENTIONS.md's `^## ` headings and read only the matching entry (never the whole 200 KB file), else look up how AllTrails, Google Maps, Airbnb, PictureThis, komoot do it, and copy it. Use official assets (Apple, Google sign-in). Never invent a control. `scripts/conventioncheck.py` (new Screens/ or components/ files name a reference).
 - **Whole-page check**: what does this displace or duplicate, and how does a visitor arrive here (qa fails orphan pages).
 - **Trio**: Product, UX (375px, honest), Tech (boring, reversible).

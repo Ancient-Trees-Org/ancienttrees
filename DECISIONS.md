@@ -1,5 +1,9 @@
 # Decisions
 
+## 2026-12-20 Every proposal first answers: is it needed, and is it the convention?
+
+Hidde doubted "0 crashes" on the new builds. The check showed that a crash only reaches us when the app is opened again, and Claude proposed a new measurement in both apps. He asked "is dat nodig en wat conventie is om te doen?". It was neither: Google's and Apple's own crash figures exist and had not been looked at. Then: "kunnen we iets in jouw hoofd bouwen dat je altijd als je wat voorstelt om te bouwen deze vraag aan jezelf stelt zodat we geen onnodige complexiteit toevoegen?". It is one line in CLAUDE.md (How to work, Design-time checks), on purpose without a script or hook.
+
 ## 2026-12-18: a place can have several ambassadors, and the mails ask for them
 
 Hidde read a list of the most active readers and was surprised how many had no badge. Five of the strongest (two in Copenhagen, one each in London, Melbourne and Paris) had never been asked for the city where they are most active. The invitation dated from 2026-10-02 ("whenever someone adds something to a city we dont have a ambassador for"); on 2026-10-27 he allowed a second ambassador, the page got its button, and the mails were left behind on purpose. Nothing listed who was skipped. Hidde: "cities can have multiple ambassadors so fix that ruling". Now a held place takes another ambassador.
