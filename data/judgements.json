@@ -401,6 +401,28 @@
    "agreed": null
   },
   {
+   "id": "sight:1b398ea6-d515-4a3c-b12f-153fedd8b045",
+   "seen": "2026-12-20",
+   "kind": "photo of a tree we map",
+   "tree": "The Totteridge Yew",
+   "city": "London",
+   "species": "European Yew (Taxus baccata)",
+   "photo": "out/sightings/1b398ea6-d515-4a3c-b12f-153fedd8b045.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 32,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Yew (Taxus baccata)"
+   },
+   "verdict": "publish",
+   "reason": "the whole yew in its churchyard, same hollow many-stemmed trunk and headstones as the page's photographs; now its lead, the posed shot to the gallery, second photo in the gallery",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:5d7c084e-0d59-4c25-9e03-3ea433d1eb3d",
    "seen": "2026-12-19",
    "kind": "a tree we do not map",

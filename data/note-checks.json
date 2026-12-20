@@ -1324,7 +1324,10 @@
    ],
    "updated_at": "2026-12-20T12:48:27.531452+00:00",
    "flagged": "2026-12-20T12:50:39",
-   "status": "open"
+   "status": "closed",
+   "outcome": "holds",
+   "what": "already on the page: the entry fee, and the garden's oldest and largest dragon tree of Puerto de la Cruz; the island-wide claim stays the note's, Icod's dragon tree is larger",
+   "closed": "2026-12-20"
   }
  }
 }

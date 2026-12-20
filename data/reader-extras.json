@@ -612,6 +612,23 @@
    },
    "tree": "santa-maria-del-tule/tul_001"
   },
+  "1b398ea6-d515-4a3c-b12f-153fedd8b045": {
+   "extras": {
+    "1": {
+     "date": "2026-12-20",
+     "file": "lon_001-the-totteridge-yew-1b398ea6-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the two scalloped headstones at the foot of the hollow trunk, with the ivy skirt to their left",
+     "in_new": "the headstones lower right, the trunk dark behind them",
+     "in_old": "the same headstones right of centre under the crown"
+    }
+   },
+   "tree": "london/lon_001"
+  },
   "1dc1c0e5-dad1-4b2c-b752-3dee805ff6f1": {
    "extras": {
     "1": {

@@ -4241,7 +4241,17 @@
   },
   "p_64c558cfea32eeed57eb5a1b": {
    "last": "2026-12-05",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "1b398ea6-d515-4a3c-b12f-153fedd8b045",
+     "tree_id": "lon_001",
+     "tree_name": "The Totteridge Yew",
+     "city": "London",
+     "city_slug": "london",
+     "display_name": null,
+     "live": "2026-12-20"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "e9916415-757b-4d0c-a276-76df57f500a3",

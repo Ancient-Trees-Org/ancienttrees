@@ -48,17 +48,16 @@
       "access": "Free, open access, churchyard",
       "transport": "15 min walk from Totteridge & Whetstone station (Northern Line)",
       "photo": {
-        "url": "https://ancienttrees.app/photos/lon_001-the-totteridge-yew-de5a4012.jpg",
+        "url": "https://ancienttrees.app/photos/lon_001-the-totteridge-yew-1b398ea6.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
         "width": 1600,
         "height": 1200,
-        "taken_month": 11,
         "source": "contributor",
-        "contributor_user_id": "p_e8dba228047f1ba460227fd8",
-        "sighting_id": "de5a4012-4b39-4c52-a609-17cfdf464496",
-        "note": "Photographed by a reader and sent through the app (2026-11-14); a viewing pass approved it on 2026-11-15: A reader standing under a big spreading yew in a churchyard, tombs and path beside it, in daylight; tagged in the app 18 m from our pin. Species seen: yew: flat dark needles in two rows, red arils, dense spreading crown. Fits the description: a large old yew in a churchyard beside graves and a path, as at St Andrew's, Totteridge.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "contributor_user_id": "p_64c558cfea32eeed57eb5a1b",
+        "sighting_id": "1b398ea6-d515-4a3c-b12f-153fedd8b045",
+        "note": "Photographed by a reader and sent through the app (date unknown); a viewing pass approved it on 2026-12-20: The whole yew in its churchyard, a broad dark crown over a hollow trunk of many stems, gravestones and a chest tomb around it, in daylight; a better lead than the posed shot, which goes to the gallery. Species seen: yew: dark flat needles in dense sprays, reddish fluted stems under the crown. Fits the description: an old churchyard yew with a hollow, many-stemmed trunk among headstones and a chest tomb, the church wall behind. Beside the photographs on the page: Same low, very broad yew with an ivy skirt on its left, the hollow red multi-stemmed trunk showing in the dark under the crown, scalloped headstones and a chest tomb at its foot as on the page's photographs 4 and 6; taken 32 m from our pin. The blind look could not see the trunk in the wide frame; nothing speaks against it.. The same trunk by: the hollow trunk of many fused reddish stems under the crown. The blind look could not tell; nothing about its place speaks against it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "ai_generated",
       "notes": "Was single-sourced to monumentaltrees.com, which CLAUDE.md's own research workflow says to use for verification only, not as a citable source; London's single most prominent claim (\"the oldest living thing in London\") stood on one non-citable link. Added exploring-london.com as a genuine independent second source, checked directly: it corroborates the age range (1,000-2,000 years), the girth (25ft, matching this entry's \"nearly eight metres\"), the tree's Great Trees of London listing, and the 2008 Conservation Foundation/Ancient Yew Group/Barnet Council survey that named it possibly London's oldest tree.",
@@ -74,6 +73,19 @@
       },
       "how_to_recognise": "You can recognise it by the hollow trunk, propped up and nearly eight metres round, cut back hard by repeated pollarding. It stands in St Andrew's churchyard at Totteridge, older by a thousand years than the church beside it.",
       "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/lon_001-the-totteridge-yew-de5a4012.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "taken_month": 11,
+          "source": "contributor",
+          "contributor_user_id": "p_e8dba228047f1ba460227fd8",
+          "sighting_id": "de5a4012-4b39-4c52-a609-17cfdf464496",
+          "note": "Photographed by a reader and sent through the app (2026-11-14); a viewing pass approved it on 2026-11-15: A reader standing under a big spreading yew in a churchyard, tombs and path beside it, in daylight; tagged in the app 18 m from our pin. Species seen: yew: flat dark needles in two rows, red arils, dense spreading crown. Fits the description: a large old yew in a churchyard beside graves and a path, as at St Andrew's, Totteridge.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        },
         {
           "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Totteridge_Yew%2C_St_Andrew%27s_church%2C_Totteridge.jpg",
           "license": "CC BY-SA 4.0",
@@ -131,6 +143,18 @@
           "contributor_user_id": "p_d7ff9c940715c607d7c78cc7",
           "sighting_id": "bb69be6b-1be3-4e93-8adb-0477f0ce1745-extra-3",
           "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/lon_001-the-totteridge-yew-1b398ea6-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_64c558cfea32eeed57eb5a1b",
+          "sighting_id": "1b398ea6-d515-4a3c-b12f-153fedd8b045-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-20 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
       ]
     },
