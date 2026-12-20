@@ -713,7 +713,7 @@
    "since": "2026-12-18",
    "web": "map-page-script.ts atPlaceLabel and _hideOwnName: on a city page and for a country searched on /explore; the panel's heading already names the place, so the count is unchanged there",
    "ios": "TreeMap.swift placeLabel, placeLabelView and MapLayers.hideOwnName; MapTab.swift placeLabelSpot and countStrip; with iPhone 1.0.9. Left off VoiceOver's list (LaidOutMapView placeName, 2026-12-18), as the website hides it (aria-hidden) and Android draws it as an image on the map",
-   "android": "TreeMapView.kt placeLabel, placeNameBitmap and hideOwnName; MapTab.kt placeLabel and CountStrip; with Android 17. The camera also counts the system bar under the sheet (bottomCover), as the iPhone's does",
+   "android": "TreeMapView.kt placeLabel, placeNameBitmap and hideOwnName; MapTab.kt placeLabel and CountStrip; with Android 17. The camera also counts the system bar under the sheet (bottomCover), as the iPhone's does. Counted by treesInReach (2026-12-20, the same sum moved into a function a test can call; nothing on screen changed), the iPhone's oursInReach",
    "status": "done"
   }
  ]
