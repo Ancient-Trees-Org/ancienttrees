@@ -47,7 +47,8 @@
    "kind": "who_took_it",
    "question": "It came in with black bars, which we trimmed. Take it down and ask its reader whether they took it, or leave it up?",
    "asked": "2026-12-18",
-   "answer": null
+   "answer": "Ja, doe het (take it down and ask its reader)",
+   "answered": "2026-12-20"
   },
   {
    "tree": "reelig-glen/rlg_001",
@@ -55,7 +56,8 @@
    "kind": "who_took_it",
    "question": "It came in with black bars, which we trimmed. Take it down and ask its reader whether they took it, or leave it up?",
    "asked": "2026-12-18",
-   "answer": null
+   "answer": "Ja, doe het (take it down and ask its reader)",
+   "answered": "2026-12-20"
   },
   {
    "tree": "fortingall/for_001",
