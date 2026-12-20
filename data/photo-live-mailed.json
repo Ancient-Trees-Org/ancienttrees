@@ -4921,19 +4921,15 @@
    ]
   },
   "p_affe1f9b1869025b3271afca": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-20",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "402b1dd2-8c24-427e-8e57-ca88ce7030f9",
      "tree_id": "ber_010",
-     "tree_name": "The Giant Sequoia of the Tiergarten",
-     "city": "Berlin",
-     "city_slug": "berlin",
-     "display_name": null,
-     "live": "2026-12-20"
+     "mailed": "2026-12-20"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
