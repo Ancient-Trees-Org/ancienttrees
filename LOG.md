@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 night run, sixth attempt: nothing to ship
+
+- No claims standing, 0 READY leads (only 2 verified-unpublished trees, Taiwan and Wexford; the rest of the 470 "awaiting a writer" are stale already-published files), `recognise.py --stuck` empty, the two open app bugs unchanged (Perth count waits on the reader, photo-zoom is a UX row). Resolved a rebase conflict in data/reader-edits-seen.json (kept the newer seen_at). Nothing published.
+
 ## 2026-12-20 night run, fifth attempt: nothing to ship
 
 - Rung 1: reader backlog empty; two new tree notes (nsh_009, cdf_005) read, both harmless, marked seen. Rung 2: the "skipped" smoke runs are push-triggered LOG commits, not a broken build; the two open app bugs are the Perth count (waits on the reader) and photo-zoom discoverability (a UX row, Hidde's). Own research is paused, 0 READY leads, `enrich.py --next` empty, `recognise.py --stuck` empty, no mailed words to place. `pagegaps.py` shows only unknown-species groups and one park page (Royal Botanic Garden Sydney), neither worth an intro. Nothing published, no commands refused.
