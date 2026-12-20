@@ -484,10 +484,17 @@
       "access": "Free, public park",
       "transport": "10 min walk from Bellevue S-Bahn station, inside the Tiergarten's Englischer Garten section",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/ber_010-the-giant-sequoia-of-the-tiergarten.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_affe1f9b1869025b3271afca",
+        "sighting_id": "402b1dd2-8c24-427e-8e57-ca88ce7030f9",
+        "note": "Photographed by a reader and sent through the app (2026-12-20); a viewing pass approved it on 2026-12-20: The whole tree in frame on an overcast December day: a tall single-stemmed conifer with deeply furrowed, fibrous red-brown bark and a flared base, a small register tag on the trunk, standing on a leaf-covered lawn behind a low railing in the park. The reader's GPS is 1 m from our confirmed pin. The page has no photograph yet, so this one leads. Species seen: thick fibrous red-brown bark in long vertical ridges, flared buttressed base, cord-like sprays of scale foliage hanging from upturned branch ends, narrow conical evergreen crown. Fits the description: the biggest conifer in sight in a parkland of bare broadleaves, on a lawn by a path with a railing, with a small tag on its trunk like a Naturdenkmal marker; matches a heavy old sequoia in the Englischer Garten.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "ai_generated",
       "notes": "Naturdenkmal 1-41/B. Planting year (1891) confirmed by the district's own Naturdenkmale page; species arrival in Europe (1853 seed import) is well-established botanical history, cited independently. Coordinates from the Wikipedia natural monuments list entry for this specific tree.",

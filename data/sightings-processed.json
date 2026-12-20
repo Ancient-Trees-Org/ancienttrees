@@ -12613,6 +12613,18 @@
    "outcome": "published",
    "date": "2026-12-20",
    "published_as": "seoul/seo_009"
+  },
+  "402b1dd2-8c24-427e-8e57-ca88ce7030f9": {
+   "outcome": "published",
+   "date": "2026-12-20",
+   "tree_id": "ber_010",
+   "city_slug": "berlin",
+   "file": "ber_010-the-giant-sequoia-of-the-tiergarten.jpg",
+   "reason": "The whole tree in frame on an overcast December day: a tall single-stemmed conifer with deeply furrowed, fibrous red-brown bark and a flared base, a small register tag on the trunk, standing on a leaf-covered lawn behind a low railing in the park. The reader's GPS is 1 m from our confirmed pin. The ",
+   "lat": 52.5163901207952,
+   "lon": 13.3462908113093,
+   "extras": 0,
+   "pin_checked": "2026-12-20"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

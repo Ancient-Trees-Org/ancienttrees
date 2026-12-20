@@ -143,6 +143,28 @@
    "agreed": null
   },
   {
+   "id": "sight:402b1dd2-8c24-427e-8e57-ca88ce7030f9",
+   "seen": "2026-12-20",
+   "kind": "photo of a tree we map",
+   "tree": "The Giant Sequoia of the Tiergarten",
+   "city": "Berlin",
+   "species": "Giant Sequoia (Sequoiadendron giganteum)",
+   "photo": "out/sightings/402b1dd2-8c24-427e-8e57-ca88ce7030f9.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 1,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Giant Sequoia (Sequoiadendron giganteum)"
+   },
+   "verdict": "publish",
+   "reason": "The whole tree in frame: fibrous red-brown bark, flared base, register tag on the trunk, GPS 1 m from our confirmed pin; first photograph on the page, now its lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:5d7c084e-0d59-4c25-9e03-3ea433d1eb3d",
    "seen": "2026-12-19",
    "kind": "a tree we do not map",

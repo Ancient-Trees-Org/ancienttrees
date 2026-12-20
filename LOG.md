@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 reader judge: first photograph of the Tiergarten giant sequoia (berlin/ber_010)
+
+- The Giant Sequoia of the Tiergarten in Berlin has its first photograph. A reader sent it from the app on an overcast December day: the whole tree, its fibrous red bark and flared base, with the register tag on the trunk. Their GPS fix is 1 m from our confirmed pin. The page had no photograph to compare it with, so it is now the lead. It is an evergreen, so it is not filed under a season. The tag is too small to read in the photograph.
+- Nothing else was waiting: no copyright notices, no reports, no note checks, no reader edits, no feedback and no further photographs. `reader_backlog.py --unjudged` was empty at the start and at the end.
+
 ## 2026-12-20 reader judge: the Olympic Park ginkgo in Seoul live (seoul/seo_009)
 
 - A reader's ginkgo on the Mongchon Fortress path in Seoul's Olympic Park is live, pinned by the photo's GPS. The Songpa-gu protected-tree board in the photograph is read into the page: it was 530 years old when it was protected in 1968, and it is 17.5 m tall and 600 cm round. Seoul Mediahub is the second source for the protected ginkgo on that path. The reader's whole-tree photograph leads, after the blind trunk check said yes. Their first photograph is in the gallery, and two identical files were left out as duplicates. Titles are done in seven languages.
