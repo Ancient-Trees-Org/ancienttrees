@@ -7,6 +7,10 @@
 - The Veteran Oak Tree in Eddington, Cambridge (sighting af296952): a broad veteran oak on a green among new flats, plainly worth a page. Held `doubt_photo`. The file came in at 1170 x 1157 px with no camera data, but the app sends camera photos at 1600 px, so this was a crop of a phone-width screenshot or a saved image. It also shows summer leaf in a December send. The standard mail asking whether they took it goes at the next knock (submission 2873). If they say yes, it goes live with its hand-placed pin as approximate.
 - Nothing else was waiting: no queued photographs, reports, note checks, reader edits, copyright notices or unjudged feedback. `reader_backlog.py --unjudged` was empty at the start and at the end.
 
+## 2026-12-20 night run, sixth attempt: nothing to take
+
+- Resolved a LOG.md rebase conflict (kept both entries). No claims, 0 READY leads, own research paused, no enrich work. Pending research files are stale or id collisions; only taiwan (1) and wexford (1) are real, under the six-tree minimum for a pass. Shipped 0 trees.
+
 ## 2026-12-20 night run, fifth attempt (23:03 UTC): nothing to take
 
 - Same state: nothing a reader sent waits (the one photo af296952 is the reader judge's, 0 trees unjudged), 1 READY lead (that photo), own research paused, no enrich work, pending research files all stale. Health red only on the Perth count row (open BUG, waits on the reader's confirmation). Shipped 0 trees.
