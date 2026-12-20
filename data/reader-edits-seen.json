@@ -1738,6 +1738,22 @@
     "species": "London Planetree (Platanus × acerfolia)"
    }
   },
+  "401ade6e-89ac-4cce-9878-ddd5d68cfc42": {
+   "seen_at": "2026-12-20T11:30:02",
+   "tree": "madrid/mad_020",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 40.410116,
+    "lng": -3.686806,
+    "months": [
+     12
+    ],
+    "name": "The White-Trunked Eucalyptus of the Retiro",
+    "note": null,
+    "species": null
+   }
+  },
   "40413dcc-d238-4fba-877d-6a3ceea9b805": {
    "seen_at": "2026-12-07T07:47:22",
    "tree": "istanbul/ist_019",
