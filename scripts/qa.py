@@ -1429,6 +1429,10 @@ def check_a_sign_in_ends_where_the_tap_was_going():
     vr = (lib / "visitors-row-js.ts").read_text(encoding="utf-8")
     if "kind: 'visitor'" not in vr or "atGoVisitor" not in vr:
         out.append("visitors-row-js.ts: a visitor's name asks for a sign-in without keeping whose profile it opens (2026-11-12)")
+    # The tile is 180 to 200 px wide; a bigger number in `sizes` makes every
+    # laptop fetch the 800 px file for it (489 KB for a 191 px tile, 2026-12-20).
+    if '400w' in vr and 'sizes="(max-width: 800px) 180px, 200px"' not in vr:
+        out.append("visitors-row-js.ts: feedImg's sizes are not the tile's own width (180 px, 200 px from 800), so the browser fetches a file too big for it")
     home = root / "ios" / "AncientTrees" / "AncientTrees" / "Screens" / "Home.swift"
     if home.exists():
         t = home.read_text(encoding="utf-8")

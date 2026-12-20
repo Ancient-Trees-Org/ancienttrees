@@ -43,6 +43,9 @@ export function visitorsRowJs(visitorWord: string, saveWord: string, savedWord: 
   // day scripts/feed_publish.py also writes a 400 px copy under feed/s/, and
   // the browser takes whichever fits the screen. A missing small copy falls
   // back to the large one.
+  // The tile is 180 to 200 px wide (.shelf-row-wide .shelf-card), as every
+  // other shelf card on this page says. This said 72vw and 320 px until
+  // 2026-12-20, so a laptop fetched the 800 px file (489 KB) for a 191 px tile.
   // NO BACKSLASHES in this function: it sits inside a TypeScript template
   // literal, which eats them, and the regex that matched feed paths reached
   // the browser as a broken one, so the whole page script failed to parse and every
@@ -54,7 +57,7 @@ export function visitorsRowJs(visitorWord: string, saveWord: string, savedWord: 
     if (s.indexOf('/object/public/feed/') < 0 || !name || name.indexOf('/') >= 0 || name.indexOf('?') >= 0)
       return '<img src="' + src + '" alt="" loading="lazy">';
     var small = esc(s.slice(0, k) + '/feed/s/' + name);
-    return '<img src="' + src + '" srcset="' + small + ' 400w, ' + src + ' 800w" sizes="(max-width: 800px) 72vw, 320px"' +
+    return '<img src="' + src + '" srcset="' + small + ' 400w, ' + src + ' 800w" sizes="(max-width: 800px) 180px, 200px"' +
       ' alt="" loading="lazy" onerror="this.onerror=null;this.removeAttribute(&quot;srcset&quot;)">';
   }
   function rpc(name, body, token) {

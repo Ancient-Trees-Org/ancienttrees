@@ -61,6 +61,10 @@ WIDTH = 800
 # A 400 px copy under feed/s/ for standard (1x) screens, which turned an 800 px
 # picture grainy in a ~190 px tile (Hidde, 2026-12-02; lib/visitors-row-js.ts feedImg).
 SMALL = 400
+# The widest a grid tile gets is 288 points (four columns in 1300, /feed on a
+# laptop); on a 2x screen a file narrower than this is stretched over twice,
+# photocheck's SOFT line (2026-12-20, a 194 px file in the Daintree).
+SHARP = 288
 UUID = __import__("re").compile(r"^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$")
 JUDGED = ("published", "added", "approve", "add", "lead")
 
@@ -192,7 +196,10 @@ def best_frame(main, pics):
               and (p.get("sighting_id") == sid or (p.get("sighting_id") or "").startswith(f"{sid}-extra-"))
               and p.get("contributor_user_id") == main.get("contributor_user_id")] or [main]
     lead_first = [p for p in frames if p is pics[0]]
-    return next((p for p in lead_first + [main] + frames if shows_the_tree(p)), None)
+    fit = [p for p in lead_first + [main] + frames if shows_the_tree(p)]
+    # A file too small for a tile gives way to a sharp frame of the same send;
+    # when it is all there is, it stays: a reader's photograph is never refused.
+    return next((p for p in fit if (p.get("width") or SHARP) >= SHARP), fit[0] if fit else None)
 
 
 def picture_name(key, photo):

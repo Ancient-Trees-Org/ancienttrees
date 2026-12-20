@@ -111,6 +111,17 @@ def test_a_row_waits_until_its_page_opens():
     fp._LIVE.clear()
 
 
+def test_a_file_too_small_for_a_tile_gives_way_to_a_sharp_frame_of_the_same_send():
+    # dtr_001, 2026-12-20: a 194 px lead stood blurred in the Feed while the
+    # same reader's 1200 px photograph of the tree was on the page.
+    tiny, big = photo("s12-extra-1", width=194), photo("s12", width=1200)
+    t = tree("a_012", found_by_reader={"sighting_id": "s12"}, photo=tiny, photos=[big])
+    assert fp.collect(city(t), mine=set(), ok={})["s12"]["_photo"] is big
+    # A sign is no way out, and a small photograph alone keeps its card.
+    t = tree("a_013", found_by_reader={"sighting_id": "s12"}, photo=tiny, photos=[dict(big, sign_subject=True)])
+    assert fp.collect(city(t), mine=set(), ok={})["s12"]["_photo"] is tiny
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):
