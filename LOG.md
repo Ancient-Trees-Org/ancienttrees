@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 night run, seventh attempt: nothing to ship
+
+- Same shelf as the sixth attempt: no claims, 0 READY leads, `enrich.py --next` and `recognise.py --stuck` empty, no mailed words to place, health red only on the two known open app bugs (Perth count, photo-zoom). Own research is paused, so nothing to dispatch. Nothing published.
+
 ## 2026-12-20 night run, sixth attempt: nothing to ship
 
 - No claims standing, 0 READY leads (only 2 verified-unpublished trees, Taiwan and Wexford; the rest of the 470 "awaiting a writer" are stale already-published files), `recognise.py --stuck` empty, the two open app bugs unchanged (Perth count waits on the reader, photo-zoom is a UX row). Resolved a rebase conflict in data/reader-edits-seen.json (kept the newer seen_at). Nothing published.
