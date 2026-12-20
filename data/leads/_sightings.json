@@ -22385,6 +22385,39 @@
    "seen": "2026-12-20",
    "hold": "no_location",
    "judged": "2026-12-20"
+  },
+  {
+   "sighting_id": "3b74d608-55a3-4a11-af20-cb62ccb359af",
+   "user_id": "p_99937a46dea700f64376d240",
+   "mine": false,
+   "name": "Dragon tree in Tenerife",
+   "unsure_among": null,
+   "species": "Dragon Tree",
+   "age": "320 years ",
+   "girth_cm": 200,
+   "girth_hugs": null,
+   "note": "It’s reputed to be the oldest and biggest dragon tree in Tenerife. It’s in the Sitio Litre orchid garden in Puerto de la Cruz (admission cost €4.75 on 20 11 26).",
+   "latitude": 28.4138616666667,
+   "longitude": -16.5446883333333,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": null,
+   "photo": "p_99937a46dea700f64376d240/3B74D608-55A3-4A11-AF20-CB62CCB359AF.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/3b74d608-55a3-4a11-af20-cb62ccb359af-extra-1.jpg"
+   ],
+   "extra_months": null,
+   "nearest_published_m": 980,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-20"
   }
  ]
 }
