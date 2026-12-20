@@ -22264,6 +22264,37 @@
    "seen": "2026-12-20",
    "judged": "2026-12-20",
    "published_as": "seoul/seo_009"
+  },
+  {
+   "sighting_id": "b9c62447-571e-4963-987e-54a6569653c7",
+   "user_id": "p_88c227c08e0a1f0a0515622c",
+   "mine": false,
+   "name": "Caucasian Wingnut in Rotterdam",
+   "unsure_among": null,
+   "species": "Caucasian Wingnut",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "Dikke, enorm robuuste takken en een prachtig uitzicht over de plas",
+   "latitude": 51.9293318803033,
+   "longitude": 4.46554906259225,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_88c227c08e0a1f0a0515622c/B9C62447-571E-4963-987E-54A6569653C7.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 663,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-20"
   }
  ]
 }
