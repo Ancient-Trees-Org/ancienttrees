@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 night run (second attempt): nothing to publish
+
+- Resolved a LOG.md rebase conflict, pushed. No claims standing. leads.py --ready: 0, own research paused, so no write or verify pass to dispatch. Deploy on head was building (the 11:07 failure predates later commits). The two open app BUG rows need a device or Hidde's word on discoverability, so left open.
+
 ## 2026-12-20 (session with Hidde): the ambassador mail about new trees asks one question
 
 - **Changed**: the mail an ambassador gets when their list grew is now in Hidde's words: "since you're Baarn ambassador", and "What do you think of the new trees, are they worth the detour?" in place of the three tasks. One new tree gets the same question in the singular. `heads_up_body()` in ambassador.py, scripts/test_heads_up_mail.py.
