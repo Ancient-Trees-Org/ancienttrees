@@ -2,46 +2,6 @@
  "note": "One record per night run, written by the workflow's own Run health step, never by the run. A run cannot leave this empty by giving up, which is the entire point: on 2026-08-15 four runs ended after nine minutes of a sixty minute window and left no trace at all. 'denials' counts commands the allowlist refused; it read 4 to 25 until 2026-08-15 and has returned null since, because the SDK key it reads went away. Treat a null as a broken instrument, not a zero.",
  "runs": [
   {
-   "started": "2026-10-08T00:06:34+00:00",
-   "date": "2026-10-08",
-   "run_id": "37705873696",
-   "minutes": 12.9,
-   "minutes_basis": "measured",
-   "attempts": 4,
-   "turns": 66,
-   "denials": 22,
-   "denials_source": "permission_denials: Bash(cat ; ? ; ? ; ? ...), Bash(cat | head ; mkdir ; for ...), Bash(cat | head ; mkdir), Bash(cd && curl ; wc), Bash(cd && for ; do ; curl ...), Bash(cd && mkdir && cd && for ...), Bash(curl ; wc), Bash(grep | grep | biglietti | tickets ...), Bash(grep | head), Bash(mkdir ; cd ; curl ; curl ...), Bash(mkdir ; cd ; for ; do ...), Bash(mkdir), Bash(python3 ; import ; ? ; ? ...), Bash(python3 ; import ; write ; for ...), Bash(python3 | tail ; git ; git ...), Bash(rm ; python3 ; archive-index ; 2026-10-08 ...), Bash(timeout ; echo ; tail)",
-   "ended": "success",
-   "tokens": 1490794,
-   "claims_held": [],
-   "commits": 13,
-   "cities_touched": 5,
-   "cities": [
-    {
-     "city": "kagoshima",
-     "trees": 0
-    },
-    {
-     "city": "nice",
-     "trees": 0
-    },
-    {
-     "city": "perth",
-     "trees": 0
-    },
-    {
-     "city": "sequoia-national-park",
-     "trees": 0
-    },
-    {
-     "city": "verona",
-     "trees": 0
-    }
-   ],
-   "trees": 0,
-   "logged": true
-  },
-  {
    "started": "2026-10-08T06:20:55+00:00",
    "date": "2026-10-08",
    "run_id": "37737050075",
@@ -14256,6 +14216,26 @@
    "trees": 0,
    "logged": true,
    "other_files": 13
+  },
+  {
+   "started": "2026-12-20T00:51:26+00:00",
+   "date": "2026-12-20",
+   "run_id": "50561344364",
+   "minutes": 6.1,
+   "minutes_basis": "measured",
+   "attempts": 4,
+   "turns": 74,
+   "denials": 0,
+   "denials_source": "permission_denials: no names in the record",
+   "ended": "success",
+   "tokens": 999750,
+   "claims_held": [],
+   "commits": 6,
+   "cities_touched": 0,
+   "cities": [],
+   "trees": 0,
+   "logged": true,
+   "other_files": 53
   }
  ],
  "schedule_changes": [
