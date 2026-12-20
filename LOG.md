@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 night run, third attempt: same finding, nothing shipped
+
+- Pulled, no claims, 0 READY leads, every `--pending` file stale or duplicate, enrich nothing to do, reader backlog empty, health's only red is the two open app BUG rows (one fixed and waiting on the Perth reader, one a visible UX change that waits for Hidde). Own research is paused, so nothing was dispatched. Did nothing useful to the product this attempt.
+
 ## 2026-12-20 night run, second attempt: still nothing to ship
 
 - Rechecked as asked: no claims standing, 0 READY leads. Every file in `passcheck.py --pending` is either stale (already published) or flagged as a duplicate of a live tree or an id clash. The only real unpublished entries are wexford (wxf_001, one tree, under the six-candidate floor) and taiwan (a28_001, a duplicate of alh_002). Own research is paused, so nothing was dispatched.
