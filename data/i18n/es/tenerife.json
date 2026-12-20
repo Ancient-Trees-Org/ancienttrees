@@ -1,17 +1,17 @@
 {
  "_note": "Spanish overlay for Tenerife, hand-written 2026-08-22 as the first step of the Spanish expansion Hidde approved. Chosen first on impressions per tree: the English page earns 82 impressions over ten days on only four trees, the best ratio of any Spanish city we hold, so it is the cheapest page on the board to put in front of a Spanish-speaking reader. Text only: every coordinate, photo, licence and walk stays in data/cities/tenerife.json.",
  "city": "Tenerife",
- "title": "Árboles singulares de Tenerife: el Drago y tres más",
- "meta_description": "Los cuatro árboles más notables de Tenerife: el Drago Milenario, imposible de datar, y los árboles nativos más alto y más grueso de España.",
- "intro": "Tenerife es una isla, y esto no es un paseo. Los árboles quedan lejos, con coche entre ellos. Dos pinos canarios que baten récords se alzan a 150 metros el uno del otro en un mirador libre sobre Vilaflor de Chasna, a 1.400 metros de altitud. El drago por el que vienen casi todos los visitantes, el Drago Milenario, está unos 25 kilómetros al norte, en Icod de los Vinos, y un ficus con columnata de raíces aéreas crece unos 20 kilómetros al este, en el jardín botánico del Puerto de la Cruz. Un día cubre estos cuatro.",
+ "title": "Árboles singulares de Tenerife: el Drago y cuatro más",
+ "meta_description": "Los árboles notables de Tenerife: el Drago Milenario, imposible de datar, los nativos más alto y más grueso de España, y el drago de Sitio Litre.",
+ "intro": "Tenerife es una isla, y esto no es un paseo. Hace falta coche entre un árbol y otro. Dos pinos canarios que baten récords se alzan a 150 metros el uno del otro en un mirador libre sobre Vilaflor de Chasna. El drago por el que vienen casi todos los visitantes, el Drago Milenario, está unos 25 kilómetros al norte, en Icod de los Vinos, y un ficus con columnata de raíces aéreas crece más al este, en el jardín botánico del Puerto de la Cruz. Cerca, el jardín de Sitio Litre guarda un drago. Un día cubre los cinco.",
  "question_title": "¿Cuál es el árbol más antiguo de Tenerife? (700 años)",
  "question_meta": "El árbol más antiguo sin discusión de Tenerife es el Pino Gordo, de 700 a 800 años, sobre Vilaflor. El famoso Drago no se puede datar.",
  "question_answer": "El árbol más antiguo de Tenerife cuya edad nadie discute es el Pino Gordo, un pino canario de unos 700 a 800 años junto a la carretera TF-21, sobre Vilaflor de Chasna. El célebre Drago Milenario de Icod de los Vinos podría ser más viejo, pero su especie no forma anillos anuales de crecimiento y no hay manera de datarlo: la ciencia actual lo sitúa entre 550 y 850 años, la tradición habla de mil o más, y ninguna de las dos cifras se puede comprobar.",
- "question_context": "La pregunta de la edad tiene en Tenerife una respuesta incómoda, porque el árbol más famoso de la isla es justamente el que nadie puede datar. El Drago Milenario de Icod de los Vinos es una Dracaena draco, y los dragos no forman anillos anuales, así que no hay sección que contar ni forma fiable de leer los años en un tronco construido de este modo. Los trabajos científicos actuales lo sitúan cerca de los 700 años, con un margen de un siglo o más en cualquier dirección. El nombre y la literatura turística dicen mil o más. Las dos cifras circulan y ninguna se puede zanjar. El Pino Gordo, sobre Vilaflor de Chasna, es el árbol más antiguo de esta lista con una estimación que nadie discute: unos 700 a 800 años, sobre un tronco de 9,36 metros de perímetro, el árbol nativo más grueso de España. Su vecino, a 150 metros por el mismo sendero corto, el Pino de las Dos Pernadas, tiene de 500 a 600 años y 56 metros de altura, el árbol nativo más alto de España. El más joven es el Gran Ficus del Puerto de la Cruz, plantado en la década de 1870. Los dos pinos no cuestan nada; el Drago y el ficus cobran entrada.",
+ "question_context": "La pregunta de la edad tiene en Tenerife una respuesta incómoda, porque el árbol más famoso de la isla es justamente el que nadie puede datar. El Drago Milenario de Icod de los Vinos es una Dracaena draco, y los dragos no forman anillos anuales, así que no hay sección que contar ni forma fiable de leer los años en un tronco construido de este modo. Los trabajos científicos actuales lo sitúan cerca de los 700 años, con un margen de un siglo o más en cualquier dirección. El nombre y la literatura turística dicen mil o más. Las dos cifras circulan y ninguna se puede zanjar. El Pino Gordo, sobre Vilaflor de Chasna, es el árbol más antiguo de esta lista con una estimación que nadie discute: unos 700 a 800 años, sobre un tronco de 9,36 metros de perímetro, el árbol nativo más grueso de España. Su vecino, a 150 metros por el mismo sendero corto, el Pino de las Dos Pernadas, tiene de 500 a 600 años y 56 metros de altura, el árbol nativo más alto de España. El más joven es el Gran Ficus del Puerto de la Cruz, plantado en la década de 1870. Los dos pinos no cuestan nada; el Drago, el ficus y el drago de Sitio Litre cobran entrada.",
  "faq": [
   {
    "q": "¿Cuál es el árbol más antiguo de Tenerife?",
-   "a": "El Pino Gordo, sobre Vilaflor de Chasna, un pino canario de unos 700 a 800 años, es el más antiguo de estos cuatro con una edad que nadie discute. El Drago Milenario de Icod de los Vinos podría ser mayor, pero los dragos no tienen anillos anuales de crecimiento, así que sus estimaciones van desde unos 550 años hasta bastante más de mil."
+   "a": "El Pino Gordo, sobre Vilaflor de Chasna, un pino canario de unos 700 a 800 años, es el más antiguo de estos cinco con una edad que nadie discute. El Drago Milenario de Icod de los Vinos podría ser mayor, pero los dragos no tienen anillos anuales de crecimiento, así que sus estimaciones van desde unos 550 años hasta bastante más de mil."
   },
   {
    "q": "¿Por qué nadie se pone de acuerdo sobre la edad del Drago Milenario?",
@@ -22,7 +22,7 @@
    "a": "En parte. El árbol se ve desde fuera del Parque del Drago, el recinto trazado a su alrededor en 1996, pero la vista completa de la copa y de la base es desde dentro, y el parque cobra entrada."
   },
   {
-   "q": "¿Hace falta coche para ver estos cuatro árboles?",
+   "q": "¿Hace falta coche para ver estos cinco árboles?",
    "a": "En la práctica sí. Los dos pinos están en un mirador señalizado de la carretera de montaña TF-21, sin autobús directo, e Icod de los Vinos y el Puerto de la Cruz son dos pueblos distintos de la costa norte, a unos 20 kilómetros uno del otro. Tres paradas en un día se hacen cómodamente en coche."
   }
  ],
@@ -59,6 +59,13 @@
    "access": "Entrada de pago al jardín botánico (unos 3 euros), abierto a diario de 09:00 a 18:00, cerrado el 1 de enero, el Viernes Santo y el 25 de diciembre.",
    "transport": "Centro del Puerto de la Cruz, accesible a pie desde el casco, con parada de guagua 'Jardín Botánico' en la misma puerta. Entre las tres paradas de la isla, el coche es la forma realista.",
    "story": "Este ficus no para de echar troncos nuevos. De sus ramas caen raíces aéreas, y las que llegan al suelo engordan hasta convertirse en columnas. Lo que empezó como un solo ficus de Moreton Bay es hoy un grupo de columnas de unos 30 metros de altura, y puedes meterte entre ellas.\n\nLo plantó en la década de 1870 Hermann Wildpret, el jardinero jefe suizo que trabajó aquí entre 1860 y 1893, así que tiene unos 150 años. Una guía dice que unos 200, pero no da fecha de plantación. Algunas fuentes dicen que es la forma de la isla de Lord Howe y no la de la Australia continental. Carlos III fundó el jardín en 1788 para acostumbrar las plantas tropicales al clima de Europa."
+  },
+  "tfe_010": {
+   "name": "El drago de Sitio Litre",
+   "species": "Drago (Dracaena draco)",
+   "age_estimate": "320 años, según la placa a su pie",
+   "access": "Entrada de pago al jardín de Sitio Litre (4,75 euros en noviembre de 2026, según pagó un visitante); horario no comprobado.",
+   "story": "Alexander von Humboldt, Marianne North y Agatha Christie fueron huéspedes de la casa en cuyo jardín crece este drago. La Wikipedia en español lo llama el drago más grande y antiguo del Puerto de la Cruz, y la placa a su pie le da 320 años.\n\nLa casa, Sitio Litre, data de 1730 y debe su nombre a Archibald Little, que compró la finca en 1774. La familia Smith fue su dueña desde 1852 hasta 1996, cuando el jardín se abrió al público. El tronco mide unos dos metros de perímetro, según lo midió un visitante."
   }
  }
 }

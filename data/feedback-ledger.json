@@ -855,6 +855,16 @@
    "status": "handled",
    "what": "Viewable from the public road: not_public lifted; no spot found by any lookup, so held no_location and the standard mail asks where it stands"
   },
+  "2845": {
+   "date": "2026-12-20",
+   "status": "needs_hidde",
+   "what": "Ambassador yes acted on: Seoul badge granted; their question about what the role lets them do has a draft answer in drafts/reply-reader-2845-2026-12-20.md"
+  },
+  "2846": {
+   "date": "2026-12-20",
+   "status": "needs_hidde",
+   "what": "Offers to measure a second oak near their London tree; nothing to place yet; draft answer in drafts/reply-reader-2846-2026-12-20.md"
+  },
   "405": {
    "date": "2026-11-17",
    "status": "handled",

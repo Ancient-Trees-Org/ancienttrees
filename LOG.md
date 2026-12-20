@@ -2,6 +2,14 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 reader judge: a Tenerife dragon tree live, a Seoul ambassador
+
+- **Live**: tenerife/tfe_010, The Dragon Tree of Sitio Litre in Puerto de la Cruz, from a reader's app photograph. The pin is the photo's GPS fix, which agrees with the garden's coordinate. Its plaque, photographed too and now in the gallery as a sign, gives 320 years. Spanish Wikipedia calls it the town's largest and oldest dragon tree. The Tenerife texts (English and the kept Spanish overlay) now count five trees, and the tree has its Spanish entry and seven titles.
+- **Held**: another "Demo" upload from our own UI-test account for the Totteridge Yew (lon_001), the same camphor picture as before. Nothing went up and no mail was sent.
+- **Ambassador**: the Seoul reader who added the Olympic Park ginkgo said yes by mail, so the Seoul badge is granted. The welcome mail could not go from this runner (no mail credentials); `ambassador.py --welcome-missing --send` on the knock sends it.
+- For Hidde: two mail replies have draft answers. drafts/reply-reader-2845-2026-12-20.md answers the new Seoul ambassador's question about what the role lets them do. drafts/reply-reader-2846-2026-12-20.md is for the London arborist, who offers to measure a second oak. An earlier unsent draft to the same person exists (reply-mike-elder-oak-2026-12-19.md), so send only one of the two.
+- No open reports, note checks or reader edits. `reader_backlog.py --unjudged` was empty at start and end. Preflight 0 problems, i18ncheck clean, qa source-only clean.
+
 ## 2026-12-20 (session with Hidde): no breadcrumb above a tree's name
 
 - **Changed**: the line "Home › Italy › Trieste" is gone from tree pages, every language, phone and desktop. City and country stand as links under the name. The breadcrumb in the code for Google stays, and city and country pages keep the visible one. Blueprint v1.29, CONVENTIONS.md "Under the title".

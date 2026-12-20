@@ -12750,8 +12750,18 @@
    "pin_checked": "2026-12-20"
   },
   "3b74d608-55a3-4a11-af20-cb62ccb359af": {
-   "outcome": "lead",
-   "date": "2026-12-20"
+   "outcome": "published",
+   "date": "2026-12-20",
+   "tree_id": "tfe_010",
+   "city_slug": "tenerife",
+   "reason": "A new tree: the Sitio Litre dragon tree in Puerto de la Cruz, live as tenerife/tfe_010.",
+   "pin_checked": "2026-12-20"
+  },
+  "e3decd13-775e-4d6e-8cfd-a5bbb1676d6b": {
+   "outcome": "held",
+   "date": "2026-12-20",
+   "tree_id": "lon_001",
+   "reason": "wrong_tree: test data from our own UI-test account (mine, named Demo, coordinate the test phone's default point in Amsterdam, 358 km from the pin). The photograph shows a great camphor on a grassy mound behind a wooden fence with a small shrine hut, not the hollow propped yew in St Andrew's churchya"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
