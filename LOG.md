@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 night run (third retry): nothing to publish
+
+- Pulled, no claims, `leads.py --ready` 0, `--pending` only stale files, duplicates and id clashes. `recognise.py --stuck` empty, `reader_words.py` 0 notes (3 mail sentences wait for the sender's yes), no open BUG/SPEED/CODE rows in data/code-audit.json, enrich nothing to do. Nothing dispatched: nothing workable while own research is paused.
+
 ## 2026-12-20 night run (second retry): nothing to publish
 
 - Pulled, no claims, `leads.py --ready` 0, `passcheck.py --pending` only stale files, 50 m duplicates and id clashes. `prepare.py --status` enrich: nothing to do; own research paused. Reader backlog empty, health red only on the two held app bug rows (Perth count waits on the reader; zoom discoverability is UX, Hidde's). Nothing dispatched, because nothing was workable.
