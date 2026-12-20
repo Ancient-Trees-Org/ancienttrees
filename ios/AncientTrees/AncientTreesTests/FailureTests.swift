@@ -84,6 +84,21 @@ struct WithTheNetworkTakenAway {
             #expect(!account.isSignedIn, "a refused refresh token left a dead session in place")
         }
 
+        /// Signing out is for the phone in your hand (Hidde, 2026-12-20: "ik moet
+        /// voor me gevoel vaak inloggen"). Without the scope Supabase ends every
+        /// session of the account, the website's and the other phone's too.
+        @Test func signingOutLeavesTheOtherDevicesSignedIn() async {
+            Faults.reset(); defer { Faults.reset() }
+            Faults.stub("/auth/v1/logout", json: [:])
+
+            await Account.revoke(session(freshness: 3600))
+
+            let sent = Faults.sent(to: "/auth/v1/logout")
+            #expect(sent.count == 1)
+            #expect(sent.allSatisfy { $0.url.contains("scope=local") },
+                    "signing out here signed the account out on every device")
+        }
+
         /// And a server having a bad ten minutes is not a verdict on your token
         /// either. A 5xx that signed people out would be the same bug as the one
         /// above, arriving through a different door.

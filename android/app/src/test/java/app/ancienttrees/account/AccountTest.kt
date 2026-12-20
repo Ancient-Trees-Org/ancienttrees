@@ -24,6 +24,17 @@ class AccountTest {
         assertNull(Account.parse("not json"))
     }
 
+    /** Only the server's own no signs somebody out (Hidde, 2026-12-20: "ik moet vaak inloggen"). */
+    @Test fun onlyTheServersOwnNoEndsASession() {
+        val no = """{"code":400,"error_code":"refresh_token_not_found","msg":"Invalid Refresh Token"}"""
+        assertTrue(Account.refused(Supa.Reply(400, no)))
+        assertTrue(Account.refused(Supa.Reply(401, no)))
+        // A busy server, a hotel's proxy, its login page, a server that is down, no signal.
+        for (code in listOf(0, 200, 403, 407, 408, 429, 500, 503))
+            assertTrue("$code", !Account.refused(Supa.Reply(code, no)))
+        assertTrue(!Account.refused(Supa.Reply(400, "<html>Log in to the wifi</html>")))
+    }
+
     @Test fun theCallbackFragmentIsRead() {
         val f = Account.fragment("access_token=a%2Bb&refresh_token=r1&expires_in=3600&type=magiclink")
         assertEquals("a+b", f["access_token"])

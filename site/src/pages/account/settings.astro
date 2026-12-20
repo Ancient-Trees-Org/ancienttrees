@@ -427,7 +427,9 @@ const crumbItems: [string, string | null][] = [
   document.getElementById("out-no").addEventListener("click", function() { shut("out-sheet"); });
   document.getElementById("out-yes").addEventListener("click", function() {
     var cur = session();
-    if (cur) fetch(SB + "/auth/v1/logout", { method: "POST",
+    // scope=local: this browser only. Supabase's default ends every session of
+    // the account, so signing out here signed the phone out too (Hidde, 2026-12-20).
+    if (cur) fetch(SB + "/auth/v1/logout?scope=local", { method: "POST",
       headers: { "apikey": KEY, "Authorization": "Bearer " + cur.access_token } }).catch(function() {});
     try { localStorage.removeItem("ancienttrees_session"); } catch (e) {}
     // Signing out takes everything off the screen, because everything lives in

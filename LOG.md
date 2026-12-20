@@ -14,6 +14,16 @@
 
 - **Changed**: the line "Home › Italy › Trieste" is gone from tree pages, every language, phone and desktop. City and country stand as links under the name. The breadcrumb in the code for Google stays, and city and country pages keep the visible one. Blueprint v1.29, CONVENTIONS.md "Under the title".
 
+## 2026-12-20 (session with Hidde): you stay signed in until you sign out
+
+- **Why**: Hidde had to sign in often. We never sign anybody out after a time, but three faults of ours asked again. Which of them he met is read from the code, not from his account.
+- **Changed, website, iPhone and Android**: signing out ends this device's session only; it ended every session of the account, so one sign-out on a test phone signed out the rest.
+- **Changed, website**: an open tab renews its session by itself, every minute in view and on coming back to it. It did so on load only, so after an hour the next tap asked to sign in. Two tabs no longer spend the same refresh token.
+- **Changed, Android**: only Supabase's own refusal signs the phone out, as on the iPhone since 2026-10-08; a busy server or a hotel's wifi page no longer does.
+- **When**: the website with this deploy; the apps with their next build.
+- **Tests**: `walk_stays_signed_in()` in pagecheck.py (before every deploy; it failed on the live pages and passed with these scripts in their place), AccountTest.kt, FailureTests.swift, qa `check_sign_out_is_for_this_device()`.
+- **Not checked**: whether Supabase has a maximum session length switched on; the management token no longer works.
+
 ## 2026-12-20 (session with Hidde): the share button shows again for people with an ad blocker
 
 - **Changed**: Hidde saw no share button on a tree page in his Chrome, which runs Adblock Plus. The button was on the page, but its class, `share-btn`, is on Fanboy's Social and Annoyance lists, which hide social buttons on every website. It is `send-btn` now, on tree, city and map pages. Looks and behaviour are the same.

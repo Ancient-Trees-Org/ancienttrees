@@ -110,6 +110,7 @@ export function visitorsPageJs(visitorWord: string, saveWord: string, savedWord:
   ${visitorTileFn()}
   var N = ${VISITORS_PAGE};
   var cards = {}, rows = [], cursor = null, done = false, busy = false, token = null;
+  document.addEventListener('at:renewed', function(e) { if (token && e.detail) token = e.detail; });
   var grid, more, end, cols = [], ncols = 0;
   function esc(t) { return String(t == null ? '' : t)
     .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }

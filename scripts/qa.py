@@ -638,12 +638,29 @@ def check_app_crashes_reach_a_person():
     return out
 
 
+def check_sign_out_is_for_this_device():
+    """Every sign-out says scope=local (Hidde, 2026-12-20: "ik moet voor me
+    gevoel vaak inloggen"). Supabase's default ends every session of the
+    account, so signing out on one phone signed the others out as well; Google
+    signs out the device in your hand and lists the others apart."""
+    out = []
+    for top, ext in (("site/src", (".ts", ".astro")), ("ios/AncientTrees/AncientTrees", (".swift",)),
+                     ("android/app/src/main", (".kt",))):
+        for f in (ROOT / top).rglob("*"):
+            if f.suffix not in ext:
+                continue
+            for n, line in enumerate(f.read_text(encoding="utf-8").split("\n"), 1):
+                if re.search(r"""["']/auth/v1/logout["']""", line):
+                    out.append(f"{f.relative_to(ROOT)}:{n} signs the account out on every device; use /auth/v1/logout?scope=local")
+    return out
+
+
 def check_a_server_blip_does_not_sign_out():
-    """refreshIfStale clears the session only on 400/401/403, never on a 429
+    """atRenew clears the session only on 400/401/403, never on a 429
     or 5xx (code-audit WEB-BUG-refresh-blip-signs-out, 2026-11-18)."""
     src = (ROOT / "site/src/lib/signin-js.ts").read_text(encoding="utf-8")
     if "r.status === 400 || r.status === 401 || r.status === 403" not in src or "'blip'" not in src:
-        return ["signin-js.ts: refreshIfStale must clear the session only on 400/401/403, so a 429 or 5xx cannot sign a visitor out"]
+        return ["signin-js.ts: atRenew must clear the session only on 400/401/403, so a 429 or 5xx cannot sign a visitor out"]
     return []
 
 
@@ -6794,6 +6811,7 @@ def main():
     failures += check_everything_sent_reaches_hidde()
     failures += check_every_site_route_is_claimed_or_excluded()
     failures += check_a_server_blip_does_not_sign_out()
+    failures += check_sign_out_is_for_this_device()
     failures += check_a_stored_session_is_verified_with_the_server()
     failures += check_run_prompt_forbids_compound_commands()
     failures += check_run_prompt_carries_no_expression()

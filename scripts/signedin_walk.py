@@ -22,9 +22,9 @@ https://ancienttrees.app, and every step is read back from the server:
                     collected tree shows it, and undoing it sticks;
   5. sign out       Settings, Sign out, yes: the session leaves the browser,
                     the bar says signed out, and a reload stays signed out.
-                    The logout request is answered here, because Supabase's
-                    logout ends every session of the account and the app's
-                    tests sign in to the same account at the same time.
+                    The logout request is answered here and must say
+                    scope=local: without it Supabase ends every session of
+                    the account, on every device (Hidde, 2026-12-20).
 
 Anything the walk saved or collected is deleted again whatever happens.
 
@@ -230,6 +230,8 @@ def step_sign_out(ctx, page, base):
     page.wait_for_timeout(1500)
     if not out:
         bad.append("sign out: the server was never told")
+    elif not all("scope=local" in u for u in out):
+        bad.append("sign out: ends the session on every device, not only here")
     if page.evaluate("() => localStorage.getItem('ancienttrees_session')"):
         bad.append("sign out: the session stayed in the browser")
     if page.evaluate("() => document.documentElement.dataset.signedIn") == "1":

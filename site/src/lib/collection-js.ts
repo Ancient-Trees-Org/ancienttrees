@@ -99,7 +99,7 @@ var CARD_CHIPS = ${JSON.stringify(CHIPS)};
   // something (the ambassador request, 2026-10-07) prints it, so "signed in"
   // is never a guess on either side of the screen.
   var who = null;
-  var waitedForRenewal = false;
+  var waiting = null;
   function renewable() {
     try {
       var s = JSON.parse(localStorage.getItem('ancienttrees_session'));
@@ -113,21 +113,23 @@ var CARD_CHIPS = ${JSON.stringify(CHIPS)};
     });
   }
   function verify() {
-    if (verified) return verified;
     // A spent token with a refresh token beside it is renewed by signin-js
-    // (window.atRefreshing), and who is signed in is decided after that answer,
-    // never before it (2026-11-17). This script can run BEFORE signin-js (a
-    // page that includes it itself: the first copy wins), so it waits for the
-    // page to be parsed, then for the renewal. Once only: a second pass decides.
-    if (!waitedForRenewal && !session() && renewable()) {
-      waitedForRenewal = true;
-      return (verified = parsed().then(function() {
-        return Promise.resolve(window.atRefreshing).catch(function() {});
-      }).then(function() {
-        verified = null;
-        return verify();
+    // (window.atRenew), and who is signed in is decided after that answer,
+    // never before it (2026-11-17). That holds for a page that has been open
+    // for an hour as much as for a fresh one (2026-12-20). This script can run
+    // BEFORE signin-js (a page that includes it itself: the first copy wins),
+    // so it waits for the page to be parsed, then for the renewal. No answer
+    // is not remembered: the next tap asks again.
+    if (waiting) return waiting;
+    if (!session() && renewable()) {
+      return (waiting = parsed().then(function() {
+        return window.atRenew ? window.atRenew() : window.atRefreshing;
+      }).catch(function() {}).then(function() {
+        waiting = null;
+        return session() ? verify() : false;
       }));
     }
+    if (verified) return verified;
     var s = session();
     if (!s) return (verified = Promise.resolve(false));
     verified = fetch(SB + '/auth/v1/user', { headers: { 'apikey': KEY, 'Authorization': 'Bearer ' + s.access_token } })
@@ -151,6 +153,8 @@ var CARD_CHIPS = ${JSON.stringify(CHIPS)};
     });
   }
   window.atGate = gate;
+  // A renewed token is a new question for the server.
+  document.addEventListener('at:renewed', function() { verified = null; confirmed = null; });
   function api(path, s, opts) {
     opts = opts || {};
     var h = { 'apikey': KEY, 'Authorization': 'Bearer ' + s.access_token };

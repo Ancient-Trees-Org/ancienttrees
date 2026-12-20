@@ -4884,3 +4884,9 @@ Hidde, with a screenshot of a My trees page holding one tree: "Waarom kan ik ond
 Hidde, on two screenshots whose makers had to be mailed: "is dat de enige manier we kunnen het niet verder automatiseren?", then "Ja, doe het". One search found no product that asks this at the moment of choosing: iNaturalist's forum ("What is the policy for photos of photos?") shows screens and photographs of screens are sent often and innocently, and says nothing of a question. So nothing was copied here; the parts are ours: the one sheet, a primary and a secondary button, words as short as the question.
 
 What it answers: about ten screenshots in five weeks, each a mail and days of waiting, and one that turned out to be the BBC's. Smallest form: only a picture with plain bands of one colour on two opposite edges is asked about (813 readers' photographs: every known screenshot, no other), yes trims the bands and sends it, no leaves it out. Nothing is stored and no outside service sees a photograph. A yes is no proof; the mail stays for what still looks doubtful. Files: OwnPhotoSheet.astro and image-downsize-js.ts, LibraryPicker.swift and Kit/ScreenshotBars.swift, GalleryPick.kt and ScreenshotBars.kt, photo_checks.py `photo_between_bands()`.
+
+## How long somebody stays signed in, and what signing out ends (2026-12-20, looked up)
+
+Hidde: "hoe snel loggen we mensen eigenlijk uit en wat is conventie". **Google** (its help pages, through search): you stay signed in until you choose sign out, and other devices are signed out one by one from a list of your devices. **Supabase** (docs, read): a session lasts indefinitely by default, and a sign-out without a scope ends every session of the account. Airbnb shows a device history; what its sign-out ends was not found.
+
+**Ours:** signed in until you sign out, on this device only (`scope=local`), on all three surfaces. No list of devices: nobody asked for one.

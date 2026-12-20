@@ -46,6 +46,7 @@ export const PEOPLE_JS = `
     return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
 
   var me = null, token = null, mode = 'search';
+  document.addEventListener('at:renewed', function(e) { if (token && e.detail) token = e.detail; });
   var following = {}, blocked = {}, isPublic = false, hasName = false;
 
   function api(method, path, body) {
