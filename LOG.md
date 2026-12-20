@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 night run, second attempt: still nothing to ship
+
+- Rechecked as asked: no claims standing, 0 READY leads. Every file in `passcheck.py --pending` is either stale (already published) or flagged as a duplicate of a live tree or an id clash. The only real unpublished entries are wexford (wxf_001, one tree, under the six-candidate floor) and taiwan (a28_001, a duplicate of alh_002). Own research is paused, so nothing was dispatched.
+- Open app bug rows are the same two as in the earlier entry. Neither can be fixed by a run.
+
 ## 2026-12-20 night run (window from 09:52 UTC): nothing to ship, no content lane had work
 
 - Did nothing useful to the product this window, and I say so plainly. `prepare.py`: enrich says nothing to do, 0 READY leads, own research paused. The 470 "awaiting a writer" trees are the held ones with no photograph or confirmed pin, so I did not merge them.
