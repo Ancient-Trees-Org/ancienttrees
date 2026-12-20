@@ -258,7 +258,9 @@ struct ContentView: View {
         // country, a species, a collection, the map. An unknown path opens the
         // app and goes nowhere, which the association file's exclusions make
         // rare, and qa.py's route check keeps rare.
-        switch WebLink.parse(comps, lookup: WebLink.Lookup(catalogue: store.catalogue)) {
+        let target = WebLink.parse(comps, lookup: WebLink.Lookup(catalogue: store.catalogue))
+        if target != .none, let mail = WebLink.mail(comps) { Measure.event("mail_open", mail) }
+        switch target {
         case .route(let route):
             TreeSource.mark("link"); navigator.push = route
             if case .tree = route, let photo = WebLink.like(comps) { heartFromMail(photo) }

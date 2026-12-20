@@ -103,6 +103,13 @@ out = "\n".join(w.tally(sent, True, ["t1"], {"hearts": [("a", "t1", "2026-12-18T
 ok("a heart counts once: a receiver's, on a tree of their own mail, after it, within the week", "hearts                 2 by 1 people (1 on the six, 1 on their own two)" in out, out)
 ok("leavers among receivers only", "unsubscribed           1 (50.0%)" in out and "did something          1 (50%)" in out, out)
 
+ok("taps per part", w.spots_line(["2026-12-25/best", "2026-12-25/all", "2026-12-25/best"]) == "3 (best 2, all 1)" and w.spots_line([]) == "0")
+app = "\n".join(w.app_lines([("p", "best", "2026-12-25T17:00:00"), ("q", "all", "2026-12-25T18:00:00")],
+                            [("p", "tree_opened", "2026-12-25T17:10:00"), ("p", "tree_opened", "2026-12-25T17:40:00"), ("p", "tree_opened", "2026-12-25T16:50:00"),
+                             ("q", "directions", "2026-12-25T18:05:00"), ("z", "tree_saved", "2026-12-25T17:05:00")]))
+ok("the app counts the half hour after the mail, on that phone", "2 (best 1, all 1) on 2 phones" in app and "1 trees opened, 0 trees saved, 1 asked" in app, app)
+for f, word in (("ios/AncientTrees/AncientTrees/ContentView.swift", "mail_open"), ("android/app/src/main/java/app/ancienttrees/MainActivity.kt", "mail_open"), ("site/src/layouts/Base.astro", "mail_arrived")):
+    ok(f"{f.split('/')[0]} counts a tap in the mail", word in (ROOT / f).read_text())
 ok("our own accounts are not a result", [r["user"] for r in w.strangers(sent, lambda u: u == "a")] == ["b"])
 ok("the knock may start the pick", 'allowed_bots: "github-actions[bot]"' in (ROOT / ".github" / "workflows" / "weekly-mail.yml").read_text())
 

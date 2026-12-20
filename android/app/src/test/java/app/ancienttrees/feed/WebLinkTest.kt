@@ -51,4 +51,12 @@ class WebLinkTest {
         assertNull(WebLink.like(emptyMap()))
         assertNull(WebLink.like(mapOf("like" to "x),or=(1")))
     }
+
+    @Test fun theWeeklyMailSaysWhichPartWasTapped() {
+        val q = mapOf("utm_source" to "weekly", "utm_content" to "country-all", "utm_campaign" to "2026-12-25")
+        assertEquals(mapOf("issue" to "2026-12-25", "spot" to "country-all"), WebLink.mail(q))
+        assertNull(WebLink.mail(q + ("utm_source" to "share")))
+        assertNull(WebLink.mail(q + ("utm_campaign" to "x")))
+        assertNull(WebLink.mail(q + ("utm_content" to "A B")))
+    }
 }

@@ -539,6 +539,13 @@ at.shareUrl = function (url, where) {
 try {
   var sq = new URLSearchParams(location.search);
   if (sq.get("utm_source") === "share") { at.track("share_arrived", (sq.get("utm_campaign") || "") + "/" + (sq.get("utm_medium") || "")); }
+  // A tap in the weekly tree mail (Hidde, 2026-12-20): the issue's day and the
+  // part tapped, never who; a reload or a step back is not a second tap. The
+  // apps count the same as mail_open (Kit/WebLink.swift mail, WebLink.kt).
+  var nav = performance.getEntriesByType("navigation")[0];
+  if (sq.get("utm_source") === "weekly" && /^\d{4}-\d\d-\d\d$/.test(sq.get("utm_campaign") || "") && /^[a-z-]{1,20}$/.test(sq.get("utm_content") || "") && (!nav || nav.type === "navigate")) {
+    at.track("mail_arrived", sq.get("utm_campaign") + "/" + sq.get("utm_content"));
+  }
 } catch (e) {}
 // Directions is the one event with no attribute to hang off: the link is an
 // outbound Google Maps URL built per tree, so the href IS the signal. Every
