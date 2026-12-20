@@ -383,7 +383,9 @@ class Account(context: Context) {
     suspend fun signOut() {
         val s = session
         clear()
-        if (s != null) Supa.send("/auth/v1/logout", token = s.accessToken)
+        // scope=local: this phone only. Supabase's default ends EVERY session of the
+        // account, the website's and the other phone's too (Hidde, 2026-12-20).
+        if (s != null) Supa.send("/auth/v1/logout?scope=local", token = s.accessToken)
     }
 
     /**
@@ -432,8 +434,7 @@ class Account(context: Context) {
             "/auth/v1/token?grant_type=refresh_token",
             body = JSONObject().put("refresh_token", refresh).toString(),
         )
-        // A refusal (4xx) means the token is dead; no answer at all is only a bad signal.
-        lastRefusal = r.code in 400..499
+        lastRefusal = refused(r)
         return if (r.ok) parse(r.body) else null
     }
 
@@ -455,6 +456,15 @@ class Account(context: Context) {
     }
 
     companion object {
+        /**
+         * ONLY THE SERVER'S OWN NO ENDS A SESSION, the iPhone's rule (Account.swift
+         * refresh(), 2026-10-08; here since 2026-12-20). Supabase refuses a refresh token
+         * with a 400 or 401 carrying JSON. A 429, a 403 or 407 from a hotel's proxy, a 408
+         * or a login page is somebody in between: the token is kept and asked again.
+         */
+        fun refused(r: Supa.Reply): Boolean =
+            (r.code == 400 || r.code == 401) && runCatching { JSONObject(r.body) }.isSuccess
+
         /**
          * The token hash and its type from the mail's own link
          * (https://ancienttrees.app/auth?token_hash=..&type=..), or null for any

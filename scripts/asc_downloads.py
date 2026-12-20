@@ -235,6 +235,29 @@ def daily_deletions(days=9):
     return {day: n for day, (_p, n) in newest.items()}
 
 
+def store_crashes(days=14):
+    """[(date, version, crashes, devices)], newest first: the crashes Apple itself
+    counted, outside our app (Hidde, 2026-12-20: "doe dit vanaf nu altijd"). Only
+    phones that share analytics, and Apple leaves out a day too small to show, so an
+    empty list is "Apple shows none", never "there were none"."""
+    token = bearer_token()
+    state = _load_state()
+    report_id = _ensure_report(token, state, _ensure_request(token, state), "App Crashes", "crash_report_id")
+    newest = {}
+    for inst in _daily_instances(token, report_id, limit=days):
+        processed = inst["attributes"].get("processingDate") or ""
+        per_day = {}
+        for row in _segment_rows(token, inst["id"]):
+            per = per_day.setdefault(_col(row, "date", default=processed), {})
+            n = per.setdefault(_col(row, "app version"), [0, 0])
+            n[0] += int(_col(row, "crashes", default="0"))
+            n[1] += int(_col(row, "unique devices", default="0"))
+        for day, per in per_day.items():
+            if day not in newest or processed > newest[day][0]:
+                newest[day] = (processed, per)
+    return [(d, v, n[0], n[1]) for d in sorted(newest, reverse=True) for v, n in sorted(newest[d][1].items())]
+
+
 def _dedupe_selftest():
     """The overlap, in miniature: two instances both carrying the 8th."""
     a = {"Date": "2026-10-08", "Counts": "1", "Download Type": "First-time download"}

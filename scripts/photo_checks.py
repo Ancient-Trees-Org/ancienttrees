@@ -91,7 +91,66 @@ def bars(src):
     right, left = run(im.rotate(90, expand=True).resize((100, 200), Image.BILINEAR))
     if min(top, bottom) >= BAR or min(left, right) >= BAR:
         return top, bottom, left, right
+    # A home bar or an album's buttons break the band at the very edge (the
+    # Fortingall screenshot, 2026-12-20, passed the reading above).
+    r = photo_between_bands(im)
+    if r:
+        return r[1], 1 - r[3], r[0], 1 - r[2]
     return None
+
+
+def photo_between_bands(im):
+    """(left, top, right, bottom) of the photograph inside a screenshot, as
+    shares, or None. Two opposite edges carry plain bands of one colour and the
+    photograph is the longest stretch between them, so an album's buttons and
+    thumbnails count as band. THE REFERENCE for the three places that ask the
+    reader before sending (Hidde, 2026-12-20): site/src/lib/image-downsize-js.ts,
+    ios Kit/ScreenshotBars.swift, android ui/ScreenshotBars.kt. Change it in all
+    four; scripts/test_photo_checks.py compares their numbers."""
+    from PIL import Image
+    W, H = 100, 200
+
+    def cut(m):
+        px = m.resize((W, H), Image.BILINEAR).tobytes()
+        flat, mean = [], []
+        for y in range(H):
+            line, means, worst = px[y * W * 3:(y + 1) * W * 3], [], 0
+            for c in range(3):
+                v = line[c + 6:-6:3]
+                a = sum(v) / len(v)
+                means.append(a)
+                worst = max(worst, sum((x - a) ** 2 for x in v) / len(v))
+            flat.append(worst < 1.5)
+            mean.append(means)
+
+        def apart(a, b):
+            return max(abs(x - y) for x, y in zip(a, b))
+        t = next((i for i in range(12) if flat[i]), None)
+        b = next((H - 1 - i for i in range(12) if flat[H - 1 - i]), None)
+        if t is None or b is None or apart(mean[t], mean[b]) >= 10:
+            return None
+        first = last = start = run = bands = 0
+        for y in range(H + 1):
+            band = y < H and flat[y] and apart(mean[y], mean[t]) < 10
+            bands += band
+            if band or y == H:
+                run += 1
+                if run == 3 or y == H:
+                    end = y - run + 1
+                    if end - start > last - first:
+                        first, last = start, end
+            else:
+                if run >= 3:
+                    start = y
+                run = 0
+        if first < 5 or H - last < 5 or last - first < 40 or bands < 10:
+            return None
+        return (first + 1) / H, (last - 1) / H
+    r = cut(im)
+    if r:
+        return 0, r[0], 1, r[1]
+    r = cut(im.transpose(Image.TRANSPOSE))
+    return (r[0], 0, r[1], 1) if r else None
 
 
 def fingerprint(src):

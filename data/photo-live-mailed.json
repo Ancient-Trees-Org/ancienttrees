@@ -796,7 +796,7 @@
    ]
   },
   "p_d00d72ab54e49aca19cb8386": {
-   "last": "2026-11-15",
+   "last": "2026-12-20",
    "pending": [],
    "sent": [
     {
@@ -808,6 +808,11 @@
      "sighting_id": "90aa5d92-64b3-439f-b2b3-a56cc8b41136",
      "tree_id": "dre_005",
      "mailed": "2026-11-15"
+    },
+    {
+     "sighting_id": "d8946ba8-1e29-4cfd-8bb6-11c6fa0a9cc4",
+     "tree_id": "dre_019",
+     "mailed": "2026-12-20"
     }
    ]
   },
@@ -1790,7 +1795,89 @@
   },
   "p_222183a8bfd1e5262ec0f187": {
    "last": "2026-12-20",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "cbb070b7-6e64-4e10-b354-753bb415e47f",
+     "tree_id": "syd_012",
+     "tree_name": "Children's Fig",
+     "city": "Sydney",
+     "city_slug": "sydney",
+     "display_name": null,
+     "live": "2026-12-20"
+    },
+    {
+     "sighting_id": "f9652e4a-4290-43ca-8bbc-726eafe809de",
+     "tree_id": "syd_019",
+     "tree_name": "Black Booyong, Royal Botanic Garden",
+     "city": "Sydney",
+     "city_slug": "sydney",
+     "display_name": null,
+     "live": "2026-12-20"
+    },
+    {
+     "sighting_id": "8d8363bc-cd74-4b58-921a-b03205a8cc3a",
+     "tree_id": "syd_017",
+     "tree_name": "Strangler Fig, Royal Botanic Garden",
+     "city": "Sydney",
+     "city_slug": "sydney",
+     "display_name": null,
+     "live": "2026-12-20"
+    },
+    {
+     "sighting_id": "2d7b0ad3-573f-416b-9c36-b23161d8fe9d",
+     "tree_id": "syd_018",
+     "tree_name": "Altissima Fig, Royal Botanic Garden",
+     "city": "Sydney",
+     "city_slug": "sydney",
+     "display_name": null,
+     "live": "2026-12-20"
+    },
+    {
+     "sighting_id": "6f990466-dc4e-4048-a5d8-2b8754be446d",
+     "tree_id": "syd_020",
+     "tree_name": "Weeping Lilly Pilly, Palm Grove",
+     "city": "Sydney",
+     "city_slug": "sydney",
+     "display_name": null,
+     "live": "2026-12-20"
+    },
+    {
+     "sighting_id": "e6b3b16a-c501-46fa-9aa6-85475f8a6ba7",
+     "tree_id": "syd_019",
+     "tree_name": "Black Booyong, Royal Botanic Garden",
+     "city": "Sydney",
+     "city_slug": "sydney",
+     "display_name": null,
+     "live": "2026-12-20"
+    },
+    {
+     "sighting_id": "4e3cf7ba-64f2-49ec-9537-6029345d20e9",
+     "tree_id": "syd_017",
+     "tree_name": "Strangler Fig, Royal Botanic Garden",
+     "city": "Sydney",
+     "city_slug": "sydney",
+     "display_name": null,
+     "live": "2026-12-20"
+    },
+    {
+     "sighting_id": "9dca60d9-7cf7-449f-8013-aa280d310d78",
+     "tree_id": "syd_018",
+     "tree_name": "Altissima Fig, Royal Botanic Garden",
+     "city": "Sydney",
+     "city_slug": "sydney",
+     "display_name": null,
+     "live": "2026-12-20"
+    },
+    {
+     "sighting_id": "ab5c517e-e920-4fb5-b1fc-4049a453e4f5",
+     "tree_id": "syd_012",
+     "tree_name": "Children's Fig",
+     "city": "Sydney",
+     "city_slug": "sydney",
+     "display_name": null,
+     "live": "2026-12-20"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "4be001d1-ee21-48f8-81df-67bf1bb02d41",
@@ -3487,7 +3574,17 @@
   },
   "p_69e1f1cf04e80010dc3bd761": {
    "last": "2026-11-25",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "0fcb0522-5c0d-4680-8273-0b2a0ee20e27",
+     "tree_id": "oak_004",
+     "tree_name": "Faculty Glade Buckeye",
+     "city": "Oakland",
+     "city_slug": "oakland",
+     "display_name": null,
+     "live": "2026-12-20"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "45373393-9b42-4b86-904f-cb9fc689d00f",
@@ -4153,13 +4250,18 @@
    ]
   },
   "p_64c558cfea32eeed57eb5a1b": {
-   "last": "2026-12-05",
+   "last": "2026-12-20",
    "pending": [],
    "sent": [
     {
      "sighting_id": "e9916415-757b-4d0c-a276-76df57f500a3",
      "tree_id": "lon_051",
      "mailed": "2026-12-05"
+    },
+    {
+     "sighting_id": "1b398ea6-d515-4a3c-b12f-153fedd8b045",
+     "tree_id": "lon_001",
+     "mailed": "2026-12-20"
     }
    ]
   },
@@ -4922,11 +5024,84 @@
   },
   "p_affe1f9b1869025b3271afca": {
    "last": "2026-12-20",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "d91fe474-37bb-4f5e-9c93-9b06fb97b978",
+     "tree_id": "ber_058",
+     "tree_name": "The Plane Tree of Lichtensteinallee",
+     "city": "Berlin",
+     "city_slug": "berlin",
+     "display_name": null,
+     "live": "2026-12-20"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "402b1dd2-8c24-427e-8e57-ca88ce7030f9",
      "tree_id": "ber_010",
+     "mailed": "2026-12-20"
+    }
+   ]
+  },
+  "p_acc3139c313da0b5f7b664fa": {
+   "last": "2026-12-20",
+   "pending": [],
+   "sent": [
+    {
+     "sighting_id": "5c5b9ca0-9477-44cf-98da-bb0769ed1efe",
+     "tree_id": "mad_001",
+     "mailed": "2026-12-20"
+    }
+   ]
+  },
+  "p_c29c617c4c8fd12cb81e6f3b": {
+   "last": "2026-12-20",
+   "pending": [],
+   "sent": [
+    {
+     "sighting_id": "1cc034c2-de52-4530-b2fe-da80877e39f9",
+     "tree_id": "mel_028",
+     "mailed": "2026-12-20"
+    }
+   ]
+  },
+  "p_9035d4edea813c14e7765e95": {
+   "last": "2026-12-20",
+   "pending": [],
+   "sent": [
+    {
+     "sighting_id": "c1329a9b-7599-4363-84e1-3f06679dcfa5",
+     "tree_id": "lon_014",
+     "mailed": "2026-12-20"
+    }
+   ]
+  },
+  "p_cb318bef83fdb411f9c5ed2d": {
+   "last": "2026-12-20",
+   "pending": [
+    {
+     "sighting_id": "0360bfec-fc34-45f1-8119-70e2e6a097c2",
+     "tree_id": "crd_011",
+     "tree_name": "Sunken Lawn Dawn Redwood, Bute Park",
+     "city": "Cardiff",
+     "city_slug": "cardiff",
+     "display_name": null,
+     "live": "2026-12-20"
+    },
+    {
+     "sighting_id": "2887014e-b862-46bb-aadd-3249c9c6cc4f",
+     "tree_id": "crd_006",
+     "tree_name": "Coopers Field Turkey Oak, Bute Park",
+     "city": "Cardiff",
+     "city_slug": "cardiff",
+     "display_name": null,
+     "live": "2026-12-20"
+    }
+   ],
+   "sent": [
+    {
+     "sighting_id": "c32d2dce-0959-4761-8158-bd1bc8913fc2",
+     "tree_id": "crd_008",
      "mailed": "2026-12-20"
     }
    ]

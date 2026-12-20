@@ -78,4 +78,13 @@ final class WebLinkTests: XCTestCase {
         XCTAssertNil(like(tree))
         XCTAssertNil(like(tree + "?like=x),or=(1"))
     }
+
+    func testTheWeeklyMailSaysWhichPartWasTapped() {
+        let mail = { (q: String) in WebLink.mail(URLComponents(string: "https://ancienttrees.app/paris?" + q)!) }
+        XCTAssertEqual(mail("utm_source=weekly&utm_medium=email&utm_content=country-all&utm_campaign=2026-12-25"),
+                       ["issue": "2026-12-25", "spot": "country-all"])
+        XCTAssertNil(mail("utm_source=share&utm_content=best&utm_campaign=2026-12-25"))
+        XCTAssertNil(mail("utm_source=weekly&utm_content=best&utm_campaign=x"))
+        XCTAssertNil(mail("utm_source=weekly&utm_content=A%20B&utm_campaign=2026-12-25"))
+    }
 }

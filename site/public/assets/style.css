@@ -2757,7 +2757,7 @@ main.content-page.has-tree-bar { padding-bottom: 5.4rem; }
   gap: 12px;
 }
 .page-head h1 { flex: 1; min-width: 0; }
-.share-btn {
+.send-btn {
   flex: none;
   width: 44px;
   height: 44px;
@@ -2772,9 +2772,9 @@ main.content-page.has-tree-bar { padding-bottom: 5.4rem; }
   cursor: pointer;
   transition: background .15s ease, border-color .15s ease;
 }
-.share-btn svg { width: 20px; height: 20px; }
-.share-btn:hover { background: #f4f6f1; }
-.share-btn.is-copied {
+.send-btn svg { width: 20px; height: 20px; }
+.send-btn:hover { background: #f4f6f1; }
+.send-btn.is-copied {
   background: #4a6b2a;
   border-color: #4a6b2a;
   color: #fff;
@@ -3169,27 +3169,20 @@ svg.ic { width: 1em; height: 1em; flex: 0 0 auto; fill: currentColor; }
 .worthit-btn svg.th-on { display: none; }
 .worthit-btn.is-on svg.th-off { display: none; }
 .worthit-btn.is-on svg.th-on { display: block; }
-.share-btn svg.ic { width: 21px; height: 21px; color: var(--moss); }
+.send-btn svg.ic { width: 21px; height: 21px; color: var(--moss); }
 
 /* The header is the same on every page (Hidde, 2026-10-10: "het lijkt mij
    conventie dat het menu altijd hetzelfde blijft"), so a tree page keeps
    Download the app beside its own Open in the app. */
 
 main.content-page.td-page { padding-top: calc(var(--header-h) + 0.75rem); padding-bottom: 2.5rem; }
-/* The top row: where you are on the left, share and report on the right, as
-   the app's toolbar sits above its picture. */
-.td-top { margin: 0 0 0.6rem; }
-/* Visible on a phone too, one line, the way AllTrails prints its trail path;
-   the sitewide rule hides .crumbs under 800px. */
-.td-top .crumbs { display: block; margin: 0; font-size: 13px; white-space: nowrap;
-  overflow: hidden; text-overflow: ellipsis; }
 /* Share and report ride on the photograph's top-right corner. */
 .td-tools { position: absolute; top: 10px; right: 10px; z-index: 5; display: flex; gap: 8px; }
 .td-back { position: absolute; top: 10px; left: 10px; z-index: 5; width: 44px; height: 44px;
   border-radius: 50%; background: rgba(255,255,255,0.92); box-shadow: 0 1px 6px rgba(26,32,18,0.18);
   display: inline-flex; align-items: center; justify-content: center; color: var(--ink); }
 .td-back svg.ic { width: 21px; height: 21px; }
-.td-tools .share-btn, .tree-flag { width: 44px; height: 44px; border-radius: 50%; margin: 0;
+.td-tools .send-btn, .tree-flag { width: 44px; height: 44px; border-radius: 50%; margin: 0;
   background: rgba(255,255,255,0.92); border: 0; box-shadow: 0 1px 6px rgba(26,32,18,0.18);
   display: inline-flex; align-items: center; justify-content: center; cursor: pointer; }
 .tree-flag svg.ic { width: 21px; height: 21px; color: var(--moss); }
@@ -3475,7 +3468,7 @@ figure.season .ph-foot { font-size: 12px; line-height: 1.5; }
    which on a one-line title left the button hanging below the name. */
 @media (max-width: 800px) {
   .sheet-grab .page-head { align-items: center; }
-  .sheet-grab .share-btn { margin-top: 0; }
+  .sheet-grab .send-btn { margin-top: 0; }
   .sheet-grab .panel-head { padding: 0.4rem var(--gutter) 0.75rem; }
   .panel[data-detent] .panel-head h1 { font-size: 1.3rem; line-height: 1.25; }
   /* THE PLACE NAME ALONE on the phone sheet, as the app's place header
@@ -4531,7 +4524,6 @@ button.fd-by { background: none; border: 0; font: inherit; color: inherit; curso
      no picture       name, map across, then text left and getting there right */
 main.content-page.tree-page { display: grid; grid-template-columns: minmax(0, 1fr); align-items: start; }
 .tree-page > * { min-width: 0; grid-column: 1; }
-.tree-page > .td-top { grid-row: 1; }
 .tree-page > .td-hero { grid-row: 2; }
 .tree-page > .td-tools { grid-row: 2; position: relative; top: auto; right: auto; justify-self: end; margin: 10px 10px 0 0; z-index: 6; }
 .tree-page > .td-head { grid-row: 3; margin-top: 18px; }
@@ -4542,7 +4534,11 @@ main.content-page.tree-page { display: grid; grid-template-columns: minmax(0, 1f
 .tree-page > .td-foot { grid-row: 8; }
 /* The year is a grid item now, so its margin no longer folds into the next. */
 .tree-page > .td-year .season { margin-bottom: 0; }
-@media (max-width: 760px) { .tree-page > .td-tools { margin-right: calc(10px - var(--gutter)); } }
+@media (max-width: 760px) {
+  .tree-page > .td-tools { margin-right: calc(10px - var(--gutter)); }
+  /* The picture runs edge to edge here, so it starts at the header. */
+  main.content-page.tree-page { padding-top: var(--header-h); }
+}
 
 /* The three discs: share, bookmark, the menu. */
 .tree-page .td-tools .heart-btn { width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; justify-content: center;
@@ -4705,8 +4701,8 @@ body:has(.tree-page) { padding-bottom: calc(70px + env(safe-area-inset-bottom));
 }
 
 @media (min-width: 900px) {
-  main.content-page.tree-page { grid-template-columns: minmax(0, 1fr) 340px; column-gap: 56px; }
-  .tree-page > .td-top, .tree-page > .td-head, .tree-page > .td-hero, .tree-page > .td-foot { grid-column: 1 / -1; }
+  main.content-page.tree-page { grid-template-columns: minmax(0, 1fr) 340px; column-gap: 56px; padding-top: calc(var(--header-h) + 1.5rem); }
+  .tree-page > .td-head, .tree-page > .td-hero, .tree-page > .td-foot { grid-column: 1 / -1; }
   .tree-page > .td-head { grid-row: 2; margin: 0; padding-right: 180px; }
   .tree-page .td-head h1 { font-size: 38px; }
   .tree-page > .td-tools { grid-row: 2; grid-column: 1 / -1; align-self: center; margin: 0; gap: 10px; }
@@ -4725,7 +4721,7 @@ body:has(.tree-page) { padding-bottom: calc(70px + env(safe-area-inset-bottom));
   .tree-page > .td-foot { grid-row: 7; }
   /* The four seasons end where their heading's count ends. */
   .tree-page .td-seasons-row { max-width: none; }
-  .tree-page .td-tools .share-btn, .tree-page .td-tools .heart-btn, .tree-page .td-tools .tree-flag { width: 46px; height: 46px;
+  .tree-page .td-tools .send-btn, .tree-page .td-tools .heart-btn, .tree-page .td-tools .tree-flag { width: 46px; height: 46px;
     background: #f0f0ec; box-shadow: none; color: var(--ink); }
   .tree-page .td-tools svg.ic, .tree-page .td-tools .heart-btn svg.heart { color: var(--ink); }
   .tree-page .td-tools .heart-btn[aria-pressed="true"] { background: #e3ecd6; }

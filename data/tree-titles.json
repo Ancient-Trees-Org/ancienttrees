@@ -7259,6 +7259,16 @@
 "pt": "A faia-púrpura de Downleaze",
 "ja": "Downleazeのムラサキブナ"
 },
+"bri_027": {
+"en": "The Greenbank Cemetery Beech",
+"nl": "De beuk van Greenbank Cemetery",
+"de": "Die Buche des Greenbank Cemetery",
+"fr": "Le hêtre du Greenbank Cemetery",
+"es": "El haya del Greenbank Cemetery",
+"it": "Il faggio del Greenbank Cemetery",
+"pt": "A faia do Greenbank Cemetery",
+"ja": "グリーンバンク墓地のブナ"
+},
 "brk_001": {
 "en": "The Cedar of Brecon Cathedral",
 "nl": "De ceder van de kathedraal van Brecon",
@@ -23849,6 +23859,16 @@
 "pt": "A yamamomo de Renchakuji",
 "ja": "蓮着寺のヤマモモ"
 },
+"ivh_001": {
+"en": "The Gnarled Chestnut of Ivy Hatch",
+"nl": "De knoestige tamme kastanje van Ivy Hatch",
+"de": "Die knorrige Edelkastanie von Ivy Hatch",
+"fr": "Le châtaignier noueux d'Ivy Hatch",
+"es": "El castaño nudoso de Ivy Hatch",
+"it": "Il castagno nodoso di Ivy Hatch",
+"pt": "O castanheiro nodoso de Ivy Hatch",
+"ja": "アイヴィー・ハッチのこぶだらけのヨーロッパグリ"
+},
 "iwk_001": {
 "en": "Nakakamado no Shidare Momiji",
 "nl": "Nakakamado no Shidare Momiji",
@@ -28329,6 +28349,16 @@
 "pt": "O castanheiro do relvado de Carshalton Park",
 "ja": "カーシャルトン・パークの芝生のヨーロッパグリ"
 },
+"lon_093": {
+"en": "The Woodland Oak of Barnes Common",
+"nl": "De boseik van Barnes Common",
+"de": "Die Waldeiche von Barnes Common",
+"fr": "Le chêne du bois de Barnes Common",
+"es": "El roble del bosque de Barnes Common",
+"it": "La farnia del bosco di Barnes Common",
+"pt": "O carvalho do bosque de Barnes Common",
+"ja": "バーンズ・コモンの森のオーク"
+},
 "lor_001": {
 "en": "Caesarsboom",
 "nl": "Caesarsboom",
@@ -30408,6 +30438,16 @@
 "it": "L'eucalipto dal tronco bianco del Retiro",
 "pt": "O eucalipto de tronco branco do Retiro",
 "ja": "Retiroの白い幹のユーカリ"
+},
+"mad_020": {
+"en": "The Broad Eucalyptus of the Retiro",
+"nl": "De brede eucalyptus van het Retiro",
+"de": "Der breite Eukalyptus im Retiro",
+"fr": "Le grand eucalyptus du Retiro",
+"es": "El eucalipto frondoso del Retiro",
+"it": "Il grande eucalipto del Retiro",
+"pt": "O grande eucalipto do Retiro",
+"ja": "レティーロ公園の大きなユーカリ"
 },
 "mae_001": {
 "en": "The Great Kaya of Yokomuro",
@@ -48749,6 +48789,16 @@
 "pt": "A árvore dos nascimentos dos Dja Dja Wurrung",
 "ja": "ジャジャ・ワルング族の出産の木"
 },
+"tao_001": {
+"en": "The Stone Pine over the Taormina Terrace",
+"nl": "De parasoldennen boven het terras van Taormina",
+"de": "Die Pinie über der Terrasse von Taormina",
+"fr": "Le pin parasol au-dessus de la terrasse de Taormina",
+"es": "El pino piñonero sobre la terraza de Taormina",
+"it": "Il pino domestico sulla terrazza di Taormina",
+"pt": "O pinheiro-manso sobre o terraço de Taormina",
+"ja": "タオルミーナのテラスに枝を広げるイタリアカサマツ"
+},
 "tar_001": {
 "en": "Te Waha o Rerekohu",
 "nl": "Te Waha o Rerekohu",
@@ -48928,6 +48978,16 @@
 "it": "Dracena della Hijuela del Botánico",
 "pt": "Dragoeiro da Hijuela del Botánico",
 "ja": "Hijuela del Botánicoのリュウケツジュ"
+},
+"tfe_010": {
+"en": "The Dragon Tree of Sitio Litre",
+"nl": "De drakenbloedboom van Sitio Litre",
+"de": "Der Drachenbaum von Sitio Litre",
+"fr": "Le dragonnier de Sitio Litre",
+"es": "El drago de Sitio Litre",
+"it": "La dracena di Sitio Litre",
+"pt": "O dragoeiro de Sitio Litre",
+"ja": "シティオ・リトレのリュウケツジュ"
 },
 "tga_001": {
 "en": "Wakidani no Tochinoki",

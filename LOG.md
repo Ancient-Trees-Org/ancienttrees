@@ -2,6 +2,182 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 reader judge: the Faculty Glade Buckeye gets its first photographs
+
+- **What changed**: a reader's four photographs of the Faculty Glade Buckeye (Oakland/Berkeley, oak_004) are on its page. Until now the tree had no photograph. The lead shows the whole gnarled, hollowed trunk on the lawn by the path. Three more from the path side went to the gallery, each recorded as the same trunk. All four are filed as bare (December, `season_seen` bare).
+- **Pin**: the photograph's GPS stands on Faculty Glade, while our approximate pin lay 475 m west of it, past the 300 m automatic limit. I looked at the photos (glade lawn, path, lamp posts, as in the recognition line) and moved the pin by hand to the fix. It is now confirmed, with a `pin_source` note saying why.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, tips or feedback. The 12 `_sightings.json` leads without a hold are still our own account's photographs from September and October. `--unjudged` read 0 at the start and at the end. qa, preflight (0 problems) and i18ncheck are clean.
+
+## 2026-12-20 session: Google Play's crash numbers are read directly
+
+- **Now**: `app_crashes.py --rate` prints Google's crash and freeze share per Android build beside Apple's and ours (scripts/play_vitals.py, Play Developer Reporting API, read-only, Mac only; Hidde enabled it and signed in). Hidde: "moet jij niet direct aan die api zitten?", "Ja, zet maar op".
+- **What it says**: 0.00% crashed and froze on builds 13, 14 and 15; no problem listed on any build. Build 16 has no numbers from Google yet (too few phones a day that share data), which is not zero.
+- **Found in Play Console**: 11.93% of sessions have too many frozen frames, against 1.95% at similar apps. No split by version or phone yet; the numbers seem to date from before build 16. Not in the API, cause unknown, nothing changed.
+
+## 2026-12-20 night run (third retry): nothing to publish
+
+- Pulled, no claims, `leads.py --ready` 0, `--pending` only stale files, duplicates and id clashes. `recognise.py --stuck` empty, `reader_words.py` 0 notes (3 mail sentences wait for the sender's yes), no open BUG/SPEED/CODE rows in data/code-audit.json, enrich nothing to do. Nothing dispatched: nothing workable while own research is paused.
+
+## 2026-12-20 night run (second retry): nothing to publish
+
+- Pulled, no claims, `leads.py --ready` 0, `passcheck.py --pending` only stale files, 50 m duplicates and id clashes. `prepare.py --status` enrich: nothing to do; own research paused. Reader backlog empty, health red only on the two held app bug rows (Perth count waits on the reader; zoom discoverability is UX, Hidde's). Nothing dispatched, because nothing was workable.
+
+## 2026-12-20 night run (retry attempt, 117 min left): nothing to publish
+
+- Pulled, no claims standing, `leads.py --ready` is 0, `passcheck.py --pending` lists only stale files, 50 m duplicates and id clashes (not safe to merge), plus taiwan (1) and wexford (1), both blocked as in the entry below. No write pass dispatched: nothing to write.
+- `health.py` still red only for the two deliberate bug holds (Perth count waits on the reader; zoom discoverability is UX, Hidde's). Nothing else on the ladder is open while own research is paused.
+
+## 2026-12-20 night run (15:34 window): nothing to publish, small photo copies made
+
+- Rung 1: six new tree notes read (Greenbank beech, Barnes oak, Sitio Litre dragon tree, Rotterdam wingnut, Chadds Ford red oak, Seoul ginkgo), none for the closed hide list, marked read. Note checks and the reader backlog were empty.
+- Rung 2: `health.py` is red only for two open app bugs, both deliberate holds. The Perth tree count waits for the reader to confirm the fix. The "pinch to zoom is hard to find" row is a visible UX change and waits for Hidde (it has no test yet). No SPEED, CODE or web rows are open.
+- Nothing else on the ladder had work. The shelf holds no READY lead and no enrichment, and own research is paused. The only unpublished verified trees are taiwan (1) and wexford (1). The Wexford lime's pin is in Bunclody, 37 km north of the town its name says, and it needs a verify pass that the research pause does not allow. Recognition lines, page gaps (a Sydney park page, generic species) and PRODUCT_TODO.md hold only parked items.
+- Done: `vendor_photos.py` made 33 small copies for readers' new photographs (the app's images start failing without them) and committed them. `hor_001` and `ulh_001` could not be downscaled ("is Pillow installed?"); the daily photos.yml will retry them.
+- No tool calls were refused.
+
+## 2026-12-20 reader judge: a big beech in Greenbank Cemetery, Bristol, live; the Barnes Common woodland oak's pin moved
+
+- **Live**: bristol/bri_027, The Greenbank Cemetery Beech. It comes from one app photograph with a GPS fix from the phone, so the pin is confirmed. The photo shows a wide European beech standing alone among the graves, bare in winter, its short trunk dividing low into a great fan of limbs. There is no register entry within 100 m and no article within 300 m. The story is one sentence, with the reader's 4.5 m girth given as theirs. Their note becomes their own note on the page. Bristol now has 27 trees, and its intro and meta say so. Seven titles added, and the photo filed as bare winter in December.
+- **Pin moved**: london/lon_093, The Woodland Oak of Barnes Common. Report 1000224 came from the account that added the tree: it stands about 50 m north-east of the Elder Oak, not about 475 m east. Since it is their own tree, their move is taken. The pin is approximate, because the Elder Oak's pin is hand-placed too, and the story's distance now matches. The report had their own words, so no standard mail went; it was closed `holds`. The tree had gone live today without a `verified_sources` line, which failed preflight. It now names the reader's app submission, as Ivy Hatch does.
+- No note checks, reader edits, feedback or copyright notices were waiting. `reader_backlog.py --unjudged` was empty at start and end. Preflight 0 problems, i18ncheck clean, qa source-only clean.
+
+## 2026-12-20 reader judge: an old sweet chestnut at Ivy Hatch, Kent, live
+
+- **Live**: ivy-hatch/ivh_001, The Gnarled Chestnut of Ivy Hatch, a new one-tree place in Kent. It comes from one app photograph, which carries its own GPS, so the pin is confirmed. The photo looks up a veteran sweet chestnut: spiral-ridged bark, big burrs and a stag-headed top putting out new shoots, with a yew hedge and lawn behind. There is no register entry within 100 m and no source names the tree. The spot is about 200 m from Ightham Mote, but no source places the tree there, so the page does not claim it. The story is short, and the access line says we do not know whether the ground is open (Hidde, 2026-12-07: unsure goes live). Seven titles added, the photo filed as bare winter, and city names resolved (Ightham). With one tree, the place gets no page of its own.
+- No reports, note checks, reader edits, feedback or copyright notices were waiting. `reader_backlog.py --unjudged` was empty at start and end. Preflight 0 problems, i18ncheck clean, qa source-only clean. The congratulation mail waits for the deploy.
+
+## 2026-12-20 reader judge: one note check closed, nothing else waiting
+
+- A note under london/lon_093 (Woodland Oak of Barnes Common) was flagged `given`. It gives an age of about 200 years, and the page already shows that as the reader's estimate. The rest of the note describes the tree, so the check was closed `holds` ("already on the page"). The note stays on the page as it is.
+- Nothing else waited: no copyright notices, photographs, reports, reader edits, tips, feedback or readers' words. The 12 old `lead` rows in _sightings.json are our own account's photographs, left alone as before. `reader_backlog.py --unjudged` read 0 at start and end. qa source-only is clean.
+
+## 2026-12-20 reader judge: a second Barnes Common oak live
+
+- **Live**: london/lon_093, The Woodland Oak of Barnes Common, from four app photographs by the reader who sent the Elder Oak (lon_060) two days ago. It is a broad old oak beside a woodland path, about 475 m from the Elder Oak. Its ivy-wrapped trunk opens low into a wide V of great limbs, with a broken limb standing up in the fork. The reader placed the pin by hand, so it is approximate. The age, around 200 years, is the reader's estimate. Their girth of 130 cm stays off the page: it does not fit the trunk and may be a diameter, as with the Elder Oak (recorded in verify_notes). The story is short and keeps to what we know. All three further photographs went in the gallery as the same trunk (the broken limb in the fork). The whole-tree view was not swapped in as lead, because the blind look said "cannot tell". The first frame leads and shows most of the tree. Seven titles added, every photo filed as bare winter.
+- No reports, note checks, reader edits, feedback or copyright notices were waiting. `reader_backlog.py --unjudged` was empty at start and end. Preflight 0 problems, i18ncheck clean, qa source-only clean. The congratulation mail waits for the deploy (the knock sends it).
+
+## 2026-12-20 reader judge: the Coopers Field Turkey Oak gets its first photograph
+
+- **Live**: cardiff/crd_006, the Coopers Field Turkey Oak in Bute Park, now has a photograph. A reader sent a daylight app photo from the north end of Coopers Field. It shows a massive, deeply fissured oak trunk with bare crowns above it and fallen oak leaves underfoot. The tree had no photograph before, so this one leads. The pin moved 35 m to the reader's GPS fix and is now confirmed. The tree already had a web page, so the Bute Park count stays at 7.
+- **Held**: another "Demo" upload from our own UI-test account for the Totteridge Yew, sent from Amsterdam. It shows a Japanese camphor at a shrine. It is test data, so nothing went up and no mail was sent.
+- No reports, note checks, reader edits, feedback, copyright notices or new reader trees were waiting. `reader_backlog.py --unjudged` was empty at start and end. Preflight 0 problems, i18ncheck clean, qa source-only clean.
+
+## 2026-12-20 reader judge: a Bute Park dawn redwood photographed, a Taormina stone pine live
+
+- **Live**: cardiff/crd_011, the Sunken Lawn Dawn Redwood in Bute Park, has its first photograph: a reader's daylight app photo of the whole tree, with its buttressed trunk and the last rust-coloured needles of December. The pin moved 26 m to the reader's GPS fix and is now confirmed. The photo brings the tree onto the web, so the Bute Park page now says "7 to Find".
+- **Live, new place**: taormina/tao_001, The Stone Pine over the Taormina Terrace, from a reader's app photograph. It shows a big umbrella pine leaning over a cobbled garden terrace with a balustrade above the sea. The reader placed the pin by hand, so it is approximate. OpenStreetMap puts the pin on the Scesa Bastione steps, about 150 m west of the public Villa Comunale park. We cannot tell whether this garden is open, so the access line says so (rule of 2026-12-07: when unsure, it goes live). The reader gave a girth of 15 m, far beyond what the photo shows, so it stays off the page and is recorded in verify_notes. The short story keeps to what we know. The tree has its seven titles. It is a one-tree place, so it gets no place page.
+- No reports, note checks, reader edits, feedback or copyright notices were waiting. `reader_backlog.py --unjudged` was empty at start and end. Preflight 0 problems, i18ncheck clean, qa source-only clean. The congratulation mail for Taormina waits for the deploy (the knock sends it).
+
+## 2026-12-20 reader judge: the Totteridge Yew gets a whole-tree lead
+
+- **Live**: london/lon_001, the Totteridge Yew, has a reader's daylight app photograph of the whole yew in St Andrew's churchyard, taken 32 m from our pin. It now leads; the earlier lead, a person posing under the tree, moves to the gallery. Their second photo, from closer, is in the gallery too. I matched it as the same trunk by the hollow, many-stemmed trunk and the two scalloped headstones at its foot. The blind look could not see the trunk in the wide frame and said "cannot tell"; nothing spoke against the match, so it went up.
+- **Note check closed**: the note on tenerife/tfe_010, Sitio Litre, closed `holds`. The entry fee and "oldest and largest dragon tree of Puerto de la Cruz" are already on the page. The note's island-wide claim stays the reader's own, since Icod's dragon tree is larger.
+- No reports, reader edits, feedback, copyright notices or new reader trees were waiting. `reader_backlog.py --unjudged` was empty at start and end. Preflight 0 problems, i18ncheck clean, qa source-only clean.
+
+## 2026-12-20 reader judge: the Bute Park Wellingtonia gets its first photograph
+
+- **Live**: cardiff/crd_008, the Bute Park Wellingtonia, now has a photograph: a reader's daylight app photo of its red-barked trunk in the Blackweir woodland, 11 m from our pin. The tree had no photograph before, so this one leads, and the pin moved to the reader's GPS fix (now confirmed). The photo brings the tree onto the web, so the Bute Park page now counts six trees and its title says "6 to Find".
+- No other photographs, reader trees, reports, note checks, reader edits, feedback or copyright notices were waiting. `reader_backlog.py --unjudged` was empty at start and end. Preflight 0 problems, i18ncheck clean, qa source-only clean.
+
+## 2026-12-20 reader judge: a Tenerife dragon tree live, a Seoul ambassador
+
+- **Live**: tenerife/tfe_010, The Dragon Tree of Sitio Litre in Puerto de la Cruz, from a reader's app photograph. The pin is the photo's GPS fix, which agrees with the garden's coordinate. Its plaque, photographed too and now in the gallery as a sign, gives 320 years. Spanish Wikipedia calls it the town's largest and oldest dragon tree. The Tenerife texts (English and the kept Spanish overlay) now count five trees, and the tree has its Spanish entry and seven titles.
+- **Held**: another "Demo" upload from our own UI-test account for the Totteridge Yew (lon_001), the same camphor picture as before. Nothing went up and no mail was sent.
+- **Ambassador**: the Seoul reader who added the Olympic Park ginkgo said yes by mail, so the Seoul badge is granted. The welcome mail could not go from this runner (no mail credentials); `ambassador.py --welcome-missing --send` on the knock sends it.
+- For Hidde: two mail replies have draft answers. drafts/reply-reader-2845-2026-12-20.md answers the new Seoul ambassador's question about what the role lets them do. drafts/reply-reader-2846-2026-12-20.md is for the London arborist, who offers to measure a second oak. An earlier unsent draft to the same person exists (reply-mike-elder-oak-2026-12-19.md), so send only one of the two.
+- No open reports, note checks or reader edits. `reader_backlog.py --unjudged` was empty at start and end. Preflight 0 problems, i18ncheck clean, qa source-only clean.
+
+## 2026-12-20 (session with Hidde): no breadcrumb above a tree's name
+
+- **Changed**: the line "Home › Italy › Trieste" is gone from tree pages, every language, phone and desktop. City and country stand as links under the name. The breadcrumb in the code for Google stays, and city and country pages keep the visible one. Blueprint v1.29, CONVENTIONS.md "Under the title".
+
+## 2026-12-20 (session with Hidde): you stay signed in until you sign out
+
+- **Why**: Hidde had to sign in often. We never sign anybody out after a time, but three faults of ours asked again. Which of them he met is read from the code, not from his account.
+- **Changed, website, iPhone and Android**: signing out ends this device's session only; it ended every session of the account, so one sign-out on a test phone signed out the rest.
+- **Changed, website**: an open tab renews its session by itself, every minute in view and on coming back to it. It did so on load only, so after an hour the next tap asked to sign in. Two tabs no longer spend the same refresh token.
+- **Changed, Android**: only Supabase's own refusal signs the phone out, as on the iPhone since 2026-10-08; a busy server or a hotel's wifi page no longer does.
+- **When**: the website with this deploy; the apps with their next build.
+- **Tests**: `walk_stays_signed_in()` in pagecheck.py (before every deploy; it failed on the live pages and passed with these scripts in their place), AccountTest.kt, FailureTests.swift, qa `check_sign_out_is_for_this_device()`.
+- **Not checked**: whether Supabase has a maximum session length switched on; the management token no longer works.
+
+## 2026-12-20 (session with Hidde): the share button shows again for people with an ad blocker
+
+- **Changed**: Hidde saw no share button on a tree page in his Chrome, which runs Adblock Plus. The button was on the page, but its class, `share-btn`, is on Fanboy's Social and Annoyance lists, which hide social buttons on every website. It is `send-btn` now, on tree, city and map pages. Looks and behaviour are the same.
+- **Check**: `check_no_control_wears_a_name_ad_blockers_hide()` in qa.py. All our other class names were compared with EasyList, Fanboy's Social and Annoyance and the Dutch list: only the cookie bar is on one, left as it is.
+
+## 2026-12-20 night run (fourth attempt): Seoul ginkgo enriched
+
+- Enrichment pass rome+madrid+seoul (verify agent, 7 gaps in 3 trees): seo_009 (Olympic Park Ginkgo) gets its register entry (protected tree 서24-2, list no. 209, read through the Korean Wikipedia copy of Seoul's list) and a November best_time (ginkgo.json: worth the trip). mad_020 not closed (no evidence it is the registered Retiro eucalyptus, which stands elsewhere in the park); rom_035 not searched. Remaining gaps recorded as dead ends for 90 days. Preflight 0 problems. Open app BUG rows unchanged (need a device or Hidde).
+
+## 2026-12-20 night run (third attempt): nothing to publish
+
+- No claims standing. leads.py --ready: 0. passcheck --pending: only two unpublished verified trees without a duplicate or id clash (taiwan 1, wexford 1), too few for a write pass; every other file is stale or flagged duplicate. Own research paused. health.py: the deploy "failure" is the older run, the head run is pending (the rest cancelled by newer pushes). Open app BUG rows: Perth count (waits for the reader) and pinch-zoom discoverability (UX, waits for Hidde). Nothing shipped.
+## 2026-12-20 (session with Hidde): a place with one tree opens the map from the search
+
+- Searching Etoy on the website opened its tree's page, because a place with one tree has no page and its address redirects to the tree. The row now opens the map on the place with that tree on it, from every search field, recent searches included. The phones already did this.
+- Links and Google keep the redirect. qa fails a search row that points at such a redirect.
+
+## 2026-12-20 night run (second attempt): nothing to publish
+
+- Resolved a LOG.md rebase conflict, pushed. No claims standing. leads.py --ready: 0, own research paused, so no write or verify pass to dispatch. Deploy on head was building (the 11:07 failure predates later commits). The two open app BUG rows need a device or Hidde's word on discoverability, so left open.
+
+## 2026-12-20 (session with Hidde): the ambassador mail about new trees asks one question
+
+- **Changed**: the mail an ambassador gets when their list grew is now in Hidde's words: "since you're Baarn ambassador", and "What do you think of the new trees, are they worth the detour?" in place of the three tasks. One new tree gets the same question in the singular. `heads_up_body()` in ambassador.py, scripts/test_heads_up_mail.py.
+
+## 2026-12-20 (session): a screenshot is asked about while somebody adds it
+
+- **The website asks "Did you take this photo yourself?" when a chosen picture looks like a screenshot** (Hidde: "Ja, doe het"). Yes trims the black bars and the photo goes on as usual; no leaves it out. Both apps carry the same in their next build.
+- The photographs of Reelig Glen and the Heritage White Oak of Bronte Creek came off until their makers say yes. Oakville's reader gets the standard question at the next knock. Reelig Glen's has not been asked: they had mail from us on 18 and 19 December, and the week's rest holds.
+- The server's own check now also sees a screenshot with a home bar or album buttons at the edge; it had missed the Fortingall one.
+
+## 2026-12-20 session: the stores' own crash numbers belong to every answer about a build
+
+- **Why**: Hidde doubted "0 crashes" on iPhone build 52 and Android 16, rightly. Our own count only hears from a phone that opens the app again: 17 of 69 on 52 and 43 of 135 on 16 had. 19 phones sent one "app opened" and nothing more; that share is about what earlier builds had, and none of them has come back yet. Updating store build 6 to store build 16 on an Android 17 emulator and starting it five times went fine (signed out).
+- **Now**: `app_crashes.py --rate` prints Apple's own crash count under ours (App Crashes report, `asc_downloads.store_crashes()`) and the Play Console vitals link. Apple shows none after 2026-12-01 (1.0.5, 14 crashes on 7 devices). Rule in CLAUDE.md, rung 2.
+- **Not read**: Play Console's Android vitals; Claude in Chrome was not connected.
+- **Rule**: every proposal first answers whether it is needed and whether it is the convention (CLAUDE.md, Design-time checks).
+
+## 2026-12-20 (session with Hidde): fifteen held photographs went up, and an unmatched trunk is no longer a reason to wait
+
+- **On their pages now**: five trees of the Royal Botanic Garden in Sydney (nine photographs), the weeping beech of Helfenberg (two, the whole tree in autumn), the Marylebone Elm, and as the new lead the Abbotsford Convent oak, the Lichtensteinallee plane and the ahuehuete of the Retiro. The elm in Central Park, the Redford redwood and the hollow yew of La Lande-Patry stay as they were.
+- **The rule** (Hidde: "if there is no real reason for doubt i would say put it up", "unless the gps data says something contradictory"): a trunk neither judge can match goes up; only a look that sees two different trees, or a GPS fix further from our pin than one tree explains, holds it. `against()` in sightings_publish.py, scripts/test_same_trunk.py.
+- The digest's photo questions now say who sent it, how long after the lead and how far from our pin (ask_hidde.py).
+- **A photograph that was not the reader's came off the Fortingall Yew**: it came in as a phone screenshot, and TinEye found the same picture on bbc.com from October 2023. The tree keeps its seven others.
+- Open: two more photographs that came in as phone screenshots (Oakville, Reelig Glen). TinEye knows neither, which proves nothing.
+## 2026-12-20 night run (11:35 UTC): checked, nothing to publish
+
+- Rung 1: reader backlog clear. Rung 2: health.py flagged the 11:07 deploy failure and 2 open app BUG rows. The log of the failed run was gone (`gh run view --log-failed`: log not found). The deploy on the newest head (50620267701) passed preflight, build, qa and the feed check; the Chrome step was still running when I stopped. The failure was most likely superseded. The open bug rows are the Perth count (waiting on the reader) and photo pinch (UX, waits on Hidde).
+- Own research is paused and prepare.py shows 0 READY leads, so no tree work. No pass dispatched, no tree added.
+
+## 2026-12-20 session: the quality line worked through
+
+- **Website photos**: the visitors row on the home page told the browser its 191 px tile was 320 px wide, so a laptop fetched the 800 px file (kns_001, 489 KB). It now names the tile's own size, and qa refuses the old one. In the Feed a file too small for a tile gives way to a sharp frame of the same send (`best_frame`, test added): the Daintree fig shows the reader's 1200 px photograph instead of their 194 px one. That frame has a man standing beside the tree; it carries no `people_subject`. The tree's page is unchanged.
+- **Library alerts**: all three were `css-what` 7, which svgo (through astro) still asks for, and no astro release or open Dependabot branch changes that. An npm override takes 8.1.0, the same code as an ES module. The astro and supabase-js branches fix no alert and stay open.
+- **Perth 13/14**: cause found. The reader is on Android, the map's strip counts the trees in view, and their own tree in Toodyay was the only other tree within 200 km. A searched place reads "14 trees in Perth" from the next app builds; a map moved by hand still shows the bare count. The row stays open, so no "fixed" mail goes out.
+- **Zoom on photographs**: built on both phones on the branch `claude/photo-pinch` (pinch the photograph on the tree's page), with a real-gesture test on each. Not on main.
+- For Hidde: yes or no to pinching the photograph on the tree's page (branch `claude/photo-pinch`).
+## 2026-12-18 session: a place can have several ambassadors, in the mails too
+
+Readers with three live trees in a city now get a real question to become its ambassador, also where somebody already is (Hidde: "cities can have multiple ambassadors so fix that ruling", "het systeem moet beter"). Until today the most active readers got one P.S. line on their first day, or nothing at all when the city had an ambassador. A no is recorded and never asked again. The story is in DECISIONS.md.
+
+## 2026-12-20 Taps in the weekly mail are counted (session)
+
+- Hidde: "hoezo kunnen we niet beter meten of mensen bv app opende", then "Ja, bouw het". The website counts every visit from the mail without cookies (`mail_arrived`, day and part of the mail, never who), live with the next deploy. iPhone and Android record `mail_open` with the same two facts and reach people with the next build of each; `weekly_mail.py --report` shows both, plus what those phones did in the half hour after. Mail opens stay unmeasured: that needs a tracking pixel.
+
+## 2026-12-20 reader judge: a second, bigger eucalyptus in the Retiro live
+
+- New in the product: The Broad Eucalyptus of the Retiro (madrid/mad_020), with the reader's photograph as the lead. They sent it as a photo of the White-Trunked Eucalyptus (mad_019), but the picture shows a different tree: a broad, heavy crown and a roped-off base, where ours is one slim stem. The blind second look also said it is not the same tree. Pin approximate: the send carries no GPS kind. Madrid now has 20 trees and the Retiro 11; the FAQ, the park title, meta and intro and the Spanish overlay say so. Titles in seven languages.
+- A photo from our own UI-test account (a camphor sent as the Totteridge Yew, from the test phone's Amsterdam point) is held `no_location`, test data, no mail.
+- Nothing else waited: no copyright notices, reports, note checks, edits or feedback. `--unjudged` was empty at the start and the end.
+
+## 2026-12-20 First weekly tree mail: numbers, and two repairs (session)
+
+- The first issue went on Friday 18 December between 17:14 and 17:20 to 75 accounts, 73 of them strangers. After two days: nobody unsubscribed, nobody did anything with a tree from their mail, two taps seen on the website (cookie bar accepted only).
+- Broken and fixed: the six favourites were not picked by the eye. The knock starts the run as a bot and the picking step refused it, so the six most hearted went (the fallback). `allowed_bots` in weekly-mail.yml, with a test.
+- `--report` no longer counts our own accounts; Hidde's agency account joined data/our-accounts.json. `mail_brake.py --bounced` also stores what Resend held back (suppressed).
+
 ## 2026-12-20 reader judge: a leaning pine in Etoy live
 
 - Live: **The Leaning Pine of Etoy** (etoy/ety_001), a new one-tree place in Vaud, Switzerland. It is a tall pine leaning out over a street corner by the village church, with its crown above the roofs. The reader's device GPS fix gives a confirmed pin. Both of their photographs are up and show the same tree (my look and the blind look both say yes). The front-lit one leads and the backlit one is in the gallery. The reader called it a Scots pine, but the upper bark is grey, not orange, so the species stays "Pine (Pinus sp.)" and the page asks. The age, 80 to 130 years, is the reader's estimate. Titles are in seven languages.

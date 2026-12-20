@@ -287,6 +287,318 @@
    "agreed": null
   },
   {
+   "id": "sight:401ade6e-89ac-4cce-9878-ddd5d68cfc42",
+   "seen": "2026-12-20",
+   "kind": "photo of a tree we map",
+   "tree": "The White-Trunked Eucalyptus of the Retiro",
+   "city": "Madrid",
+   "species": "Eucalyptus (Eucalyptus sp.)",
+   "photo": "out/sightings/401ade6e-89ac-4cce-9878-ddd5d68cfc42.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 79,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Eucalyptus (Eucalyptus sp.)"
+   },
+   "verdict": "publish",
+   "reason": "Another tree than mad_019 (blind look agrees): live as its own tree, madrid/mad_020, with this photograph as the lead",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:401ade6e-89ac-4cce-9878-ddd5d68cfc42",
+   "seen": "2026-12-20",
+   "kind": "a tree we do not map",
+   "tree": "",
+   "city": "Madrid",
+   "species": null,
+   "photo": "p_acc3139c313da0b5f7b664fa/401ADE6E-89AC-4CCE-9878-DDD5D68CFC42.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "A massive broad-crowned eucalyptus with a roped base in the Retiro, plainly special: live as madrid/mad_020, approximate pin",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:498f5f9e-9c3b-41d9-a3af-ec26a7207634",
+   "seen": "2026-12-20",
+   "kind": "a tree we do not map",
+   "tree": "",
+   "city": "London",
+   "species": null,
+   "photo": "p_509872fdf0d610368f037fd5/498F5F9E-9C3B-41D9-A3AF-EC26A7207634.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": null,
+   "verdict": "hold",
+   "reason": "no_location: sent from our own UI-test account; a camphor, not the Totteridge Yew, at the test phone's default point in Amsterdam. Test data, no mail.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:3b74d608-55a3-4a11-af20-cb62ccb359af",
+   "seen": "2026-12-20",
+   "kind": "a tree we do not map",
+   "tree": "Dragon tree in Tenerife",
+   "city": null,
+   "species": "Dragon Tree",
+   "photo": "p_99937a46dea700f64376d240/3B74D608-55A3-4A11-AF20-CB62CCB359AF.jpg",
+   "reader_note": "It’s reputed to be the oldest and biggest dragon tree in Tenerife. It’s in the Sitio Litre orchid garden in Puerto de la Cruz (admission cost €4.75 on 20 11 26).",
+   "reader_girth_cm": 200,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Dragon Tree"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a big many-branched dragon tree in the Sitio Litre garden courtyard, Puerto de la Cruz, with its plaque (320 years) photographed at the foot; GPS fix from the photograph agrees with the garden's coordinate; Spanish Wikipedia calls it the town's largest and oldest dragon tree. Live as tenerife/tfe_010.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:c32d2dce-0959-4761-8158-bd1bc8913fc2",
+   "seen": "2026-12-20",
+   "kind": "photo of a tree we map",
+   "tree": "Bute Park Wellingtonia",
+   "city": "Cardiff",
+   "species": "Giant Sequoia (Sequoiadendron giganteum)",
+   "photo": "out/sightings/c32d2dce-0959-4761-8158-bd1bc8913fc2.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 11,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Giant Sequoia (Sequoiadendron giganteum)"
+   },
+   "verdict": "publish",
+   "reason": "A reader's daylight photograph of the red-barked giant sequoia in the Blackweir woodland, 11 m from our pin; the tree had no photograph, so it leads and the pin moved to the reader's GPS fix.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:1b398ea6-d515-4a3c-b12f-153fedd8b045",
+   "seen": "2026-12-20",
+   "kind": "photo of a tree we map",
+   "tree": "The Totteridge Yew",
+   "city": "London",
+   "species": "European Yew (Taxus baccata)",
+   "photo": "out/sightings/1b398ea6-d515-4a3c-b12f-153fedd8b045.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 32,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Yew (Taxus baccata)"
+   },
+   "verdict": "publish",
+   "reason": "the whole yew in its churchyard, same hollow many-stemmed trunk and headstones as the page's photographs; now its lead, the posed shot to the gallery, second photo in the gallery",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:0360bfec-fc34-45f1-8119-70e2e6a097c2",
+   "seen": "2026-12-20",
+   "kind": "photo of a tree we map",
+   "tree": "Sunken Lawn Dawn Redwood, Bute Park",
+   "city": "Cardiff",
+   "species": "Dawn Redwood (Metasequoia glyptostroboides)",
+   "photo": "out/sightings/0360bfec-fc34-45f1-8119-70e2e6a097c2.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 26,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Dawn Redwood (Metasequoia glyptostroboides)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the whole dawn redwood on the Sunken Lawn, fluted buttressed trunk, rust needles in December; first photograph on the page, pin moved 26 m to the reader's fix.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:729869af-aecb-4eb1-8d34-423fb34676c9",
+   "seen": "2026-12-20",
+   "kind": "a tree we do not map",
+   "tree": "Stone Pine",
+   "city": null,
+   "species": "Stone Pine",
+   "photo": "p_43a47f94358ae2463dce6b40/729869AF-AECB-4EB1-8D34-423FB34676C9.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 1500,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Stone Pine"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a big stone pine leaning over a garden terrace in Taormina; live as taormina/tao_001, hand-placed pin approximate, access unknown and said so; the reader's 15 m girth left off as a likely slip.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:2887014e-b862-46bb-aadd-3249c9c6cc4f",
+   "seen": "2026-12-20",
+   "kind": "photo of a tree we map",
+   "tree": "Coopers Field Turkey Oak, Bute Park",
+   "city": "Cardiff",
+   "species": "Turkey Oak (Quercus cerris)",
+   "photo": "out/sightings/2887014e-b862-46bb-aadd-3249c9c6cc4f.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 35,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Turkey Oak (Quercus cerris)"
+   },
+   "verdict": "publish",
+   "reason": "First photograph of the Coopers Field Turkey Oak: a big fissured oak trunk at the north end of Coopers Field in winter, 35 m from our approximate pin; now the lead, pin on the reader's fix.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:a6061f31-06e1-4231-bdf5-573837d20e31",
+   "seen": "2026-12-20",
+   "kind": "a tree we do not map",
+   "tree": "Pedunculate Oak in London",
+   "city": null,
+   "species": "Pedunculate Oak",
+   "photo": "p_7981a95e73c9bee6106e2b24/A6061F31-06E1-4231-BDF5-573837D20E31.jpg",
+   "reader_note": "This big oak sits next to a path through the woods, just along from an elder oak which is now under protection of conservation. This one looks to be a similar age, around 200 years old. It has a large and spreading crown with a broken branch in the middle. It's very interesting and has lots of character.",
+   "reader_girth_cm": 130,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": 0.332,
+    "via": "girth",
+    "note": "33% of the genus reference (392 cm, n=2, max 392)  THIN: fewer than ten records, treat as a hint"
+   },
+   "verdict": "publish",
+   "reason": "Live as london/lon_093: four photographs of one broad, many-limbed old oak beside a woodland path on Barnes Common, about 475 m from the Elder Oak the same reader sent; the trunk opens low into a wide V of great limbs with a broken limb upright in the fork. Somewhat special, a photograph, a hand-placed pin (approximate). The reader's 130 cm girth is left off the page: it does not fit the trunk and may be a diameter.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:ce63498b-4894-4669-a66c-8bd72101e3b6",
+   "seen": "2026-12-20",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Ivy Hatch",
+   "city": null,
+   "species": null,
+   "photo": "p_f8a06039fffdcd3c43736c93/CE63498B-4894-4669-A66C-8BD72101E3B6.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "A veteran sweet chestnut near Ivy Hatch, Kent: spiral-ridged trunk, big burrs, stag-headed crown sprouting new shoots. GPS fix from the photograph. Live as ivy-hatch/ivh_001; access unsure, said so on the page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:351a18b7-1e10-4eac-8b63-bbe2549ae9b9",
+   "seen": "2026-12-20",
+   "kind": "a tree we do not map",
+   "tree": "European Beech in Bristol",
+   "city": null,
+   "species": "European Beech",
+   "photo": "p_71c1197b2059daff9fc676df/351A18B7-1E10-4EAC-8B63-BBE2549AE9B9.jpg",
+   "reader_note": "Greenbank beech, particularly stocky",
+   "reader_girth_cm": 450,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Beech"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a big spreading European beech alone among the graves of Greenbank Cemetery, Bristol, bare winter crown, daylight; GPS fix from the phone. Live as bristol/bri_027.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:0fcb0522-5c0d-4680-8273-0b2a0ee20e27",
+   "seen": "2026-12-20",
+   "kind": "photo of a tree we map",
+   "tree": "Faculty Glade Buckeye",
+   "city": "Oakland",
+   "species": "California Buckeye (Aesculus californica)",
+   "photo": "out/sightings/0fcb0522-5c0d-4680-8273-0b2a0ee20e27.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 475,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about California Buckeye (Aesculus californica)"
+   },
+   "verdict": "publish",
+   "reason": "Lead photograph and three more of the gnarled, hollowed buckeye on the Faculty Glade lawn by the path, bare as the species is in December; first photograph of this tree. Pin moved 475 m by hand to the photograph's GPS fix on the Glade, now confirmed.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:5d7c084e-0d59-4c25-9e03-3ea433d1eb3d",
    "seen": "2026-12-19",
    "kind": "a tree we do not map",

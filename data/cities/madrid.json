@@ -15,7 +15,7 @@
     },
     {
       "q": "Where is the best place to see old trees in Madrid?",
-      "a": "Retiro Park, which holds ten of the nineteen trees on this list, more than any other single site, including the Ahuehuete, a Himalayan cedar, a three-trunked yew and a grove of bald cypresses."
+      "a": "Retiro Park, which holds eleven of the twenty trees on this list, more than any other single site, including the Ahuehuete, a Himalayan cedar, a three-trunked yew and a grove of bald cypresses."
     },
     {
       "q": "Are Madrid's remarkable trees free to see?",
@@ -49,13 +49,17 @@
       "access": "Free, public park",
       "transport": "Retiro (Metro L2) or Puerta de Alcala, 5 min walk",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Ahuehuete_porte.JPG",
-        "license": "Public domain",
-        "attribution": "UAM Biblioteca y Archivo, Wikimedia Commons",
+        "url": "https://ancienttrees.app/photos/mad_001-the-ahuehuete-of-the-parterre-5c5b9ca0.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
-        "width": 2448,
-        "height": 3264,
-        "taken_month": 5
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_acc3139c313da0b5f7b664fa",
+        "sighting_id": "5c5b9ca0-9477-44cf-98da-bb0769ed1efe",
+        "note": "Photographed by a reader and sent through the app (2026-12-20); a viewing pass approved it on 2026-12-20: The whole ahuehuete over the Parterre in winter daylight. Species seen: drooping feathery yellow-green sprays of a swamp cypress. Fits the description: a tall broad ahuehuete over the clipped topiary of the Parterre. Beside the photographs on the page: the same drooping sprays and the same clipped hedges and cones around it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
       "notes": "Age is presented as a range because sources genuinely and substantially disagree (1633 legend vs. post-1814 estimates from city technicians), per the site's honesty standard rather than picking one figure. Coordinates corrected 2026-07-26 to the tree's own OpenStreetMap node (id 4565394685, \"Ahuehuete del Parterre\"), which independently corroborates a Comunidad de Madrid singular-tree ficha reporting near-identical coordinates (40.41564, -3.68798) for the same tree. Photo URL fixed 2026-07-28: the stored thumb path (commons/thumb/e/e4/...) 404'd, a genuine dead link caught by a site-wide approved-photo spot-check, not just a rate limit; Commons' own API gives this exact filename's real path as f/f2, fetched and viewed directly there to confirm it is still the same fenced, multi-trunked Ahuehuete before swapping the URL.",
@@ -65,7 +69,18 @@
         "name": "Catalogo Regional de Especies Amenazadas de Fauna y Flora Silvestres, categoria Arboles Singulares (Comunidad de Madrid), no. A.S. N 228",
         "url": null
       },
-      "height_m": 25
+      "height_m": 25,
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Ahuehuete_porte.JPG",
+          "license": "Public domain",
+          "attribution": "UAM Biblioteca y Archivo, Wikimedia Commons",
+          "status": "approved",
+          "width": 2448,
+          "height": 3264,
+          "taken_month": 5
+        }
+      ]
     },
     {
       "id": "mad_002",
@@ -810,6 +825,48 @@
         "taken_month": 11,
         "taken_month_basis": "the photograph's own date",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-11-26, through the app); viewed and approved on 2026-11-26: the whole tree from the lawn: a tall, pale, smooth trunk rising almost straight among dark drooping cedars beside a gravel path, a loose silvery crown of narrow leaves well above them, yellow autumn trees beyond, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    },
+    {
+      "id": "mad_020",
+      "name": "The Broad Eucalyptus of the Retiro",
+      "species": "Eucalyptus (Eucalyptus sp.)",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Parque del Retiro, southwest part near Calle de Alfonso XII, Madrid",
+        "latitude": 40.4101156151678,
+        "longitude": -3.686805669528,
+        "neighbourhood": "Retiro"
+      },
+      "how_to_recognise": "A massive eucalyptus with a broad, heavy grey-green crown on thick pale limbs, a low rope around its base, on a lawn among dark cedars and stone pines.",
+      "access": "Free, public park.",
+      "verified_sources": [],
+      "story": "A big eucalyptus in the southwest of the Retiro, its crown rising above the cedars and stone pines around it. It stands a short walk south of the slimmer white-trunked eucalyptus near the Calle de Alfonso XII.",
+      "found_by_reader": {
+        "sighting_id": "401ade6e-89ac-4cce-9878-ddd5d68cfc42",
+        "date": "2026-12-20"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "401ade6e-89ac-4cce-9878-ddd5d68cfc42",
+        "date": "2026-12-20",
+        "note": "The point the app sent with the photograph, 79 m from mad_019; how it was taken is not recorded, so not a GPS fix. The tree stands a little way off across the lawn."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-20 reader judge: sent by a reader through the app as a photograph of mad_019 (401ade6e-89ac-4cce-9878-ddd5d68cfc42). Our page and a blind second look both found another tree: mad_019 is one slim clean stem with a narrow crown, this is a massive broad-crowned tree with a roped base. Photograph viewed: the whole tree from the lawn: a massive eucalyptus with a broad, heavy grey-green crown on thick pale limbs, a low rope around its base, cedars, an olive and stone pines around it, daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/mad_020-broad-eucalyptus-of-the-retiro.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_acc3139c313da0b5f7b664fa",
+        "sighting_id": "401ade6e-89ac-4cce-9878-ddd5d68cfc42",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-20, through the app); viewed and approved on 2026-12-20: the whole tree from the lawn: a massive eucalyptus with a broad, heavy grey-green crown on thick pale limbs, a low rope around its base, cedars, an olive and stone pines around it, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
       }
     }
   ]

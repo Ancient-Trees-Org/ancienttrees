@@ -10,6 +10,11 @@ GSC_REFRESH_TOKEN). This is the same pattern for a second, read-only scope.
 Run on the Mac, once:
     python3 scripts/ga_auth.py ~/Downloads/client_secret_XXXX.json
     python3 scripts/ga_auth.py --gsc ~/Downloads/client_secret_XXXX.json
+    python3 scripts/ga_auth.py --play
+
+--play mints the token for Google Play's own crash numbers (PLAY_* in
+~/.ancienttrees-play.env; Hidde, 2026-12-20, "Ja, zet maar op"). It reuses the
+client already in ~/.ancienttrees-ga.env, so there is nothing to download.
 
 --gsc mints the Search Console token instead (GSC_* in ~/.ancienttrees-gsc.env).
 Both were redone under hidde@ancienttrees.app after Google disabled the old
@@ -42,12 +47,29 @@ GSC_SCOPE = "https://www.googleapis.com/auth/webmasters.readonly"
 GSC_OUT = Path.home() / ".ancienttrees-gsc.env"
 
 
+# Read-only by nature: this API only reports, it cannot change the app or the store.
+PLAY_SCOPE = "https://www.googleapis.com/auth/playdeveloperreporting"
+PLAY_OUT = Path.home() / ".ancienttrees-play.env"
+
+
+def saved_client():
+    """(client id, secret) from the GA file, for --play."""
+    kv = dict(l.split("=", 1) for l in OUT.read_text().splitlines() if "=" in l)
+    return kv.get("GA_CLIENT_ID", "").strip(), kv.get("GA_CLIENT_SECRET", "").strip()
+
+
 def main():
     args = sys.argv[1:]
+    if args == ["--play"]:
+        cid, csec = saved_client()
+        if not cid or not csec:
+            print("no client in %s" % OUT)
+            return 2
+        return sign_in(cid, csec, PLAY_SCOPE, PLAY_OUT, "PLAY")
     gsc = "--gsc" in args
     args = [a for a in args if a != "--gsc"]
     if len(args) != 1:
-        print("usage: python3 scripts/ga_auth.py [--gsc] <client_secret.json>")
+        print("usage: python3 scripts/ga_auth.py --play | [--gsc] <client_secret.json>")
         return 2
     scope, out, prefix = (GSC_SCOPE, GSC_OUT, "GSC") if gsc else (SCOPE, OUT, "GA")
     raw = json.loads(Path(args[0]).expanduser().read_text())
@@ -56,7 +78,10 @@ def main():
     if not cid or not csec:
         print("that file holds no client_id/client_secret; download the JSON of a Desktop app client")
         return 2
+    return sign_in(cid, csec, scope, out, prefix)
 
+
+def sign_in(cid, csec, scope, out, prefix):
     state = secrets.token_urlsafe(16)
     got = {}
 

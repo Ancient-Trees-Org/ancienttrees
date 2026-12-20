@@ -56,6 +56,9 @@ jobs:
         uses: anthropics/claude-code-action@v1
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          # knock.yml starts this run, and the action refuses a bot that is not
+          # named (2026-12-18: nobody picked, the first issue took the fallback).
+          allowed_bots: "github-actions[bot]"
           prompt: "Follow BRIEF_WEEKLY_MAIL.md."
           claude_args: |
             --max-turns 30

@@ -362,12 +362,14 @@ export function searchWidgetJs(lang = "en"): string {
       // A place row says which place it is, so the search on /explore can
       // move the map there instead of leaving it (go() below).
       var pk = r.kind === 'country' ? ' data-pk="country" data-pv="' + escT(r.it.country).replace(/"/g, '&quot;') + '"'
-             : r.kind === 'city' ? ' data-pk="city" data-pv="' + r.it.u + '"'
+             : r.kind === 'city' ? cityPk(r.it)
              : r.kind === 'tree' ? ' data-pk="tree" data-pv="' + escA(r.it.i) + '"' : '';
       // A country opens the map on that country, never its page (Hidde,
       // 2026-11-01: "interessanter om op de kaart te komen", as Airbnb does).
-      // A city still opens its page, which is itself a map with the walk.
-      var href = r.kind === 'country' ? STR.explore + '#country=' + encodeURIComponent(r.it.country) : '/' + r.it.u;
+      // A city still opens its page, which is itself a map with the walk; a
+      // place with one tree has none and opens the map (cityHref).
+      var href = r.kind === 'country' ? STR.explore + '#country=' + encodeURIComponent(r.it.country)
+        : r.kind === 'city' ? cityHref(r.it) : '/' + r.it.u;
       var key = r.kind === 'country' ? r.it.country : r.kind === 'city' ? r.it.u : r.kind === 'species' ? r.it.n : r.it.i;
       // A state opens its page and is not kept in recent searches: their
       // table takes city, country, species, tree and place only
@@ -484,8 +486,7 @@ export function searchWidgetJs(lang = "en"): string {
       var it, h;
       if (r.kind === 'city') {
         it = IDX.c.filter(function(c) { return c.u === r.key; })[0];
-        if (it) h = { n: it.city, s: treeN(it.n) + ' &middot; ' + escT(it.country), u: '/' + it.u,
-                      pk: ' data-pk="city" data-pv="' + escA(it.u) + '"' };
+        if (it) h = { n: it.city, s: treeN(it.n) + ' &middot; ' + escT(it.country), u: cityHref(it), pk: cityPk(it) };
       } else if (r.kind === 'country') {
         it = IDX.k.filter(function(k) { return k.country === r.key; })[0];
         if (it) h = { n: it.country, s: cnt(STR.nCities, it.cities) + ' &middot; ' + treeN(it.n),
@@ -506,6 +507,16 @@ export function searchWidgetJs(lang = "en"): string {
     });
     return out;
   }
+  // Where a place of ours opens. One with a single tree has no page, and its
+  // address only redirects to that tree (lib/place-page.ts), so it opens the
+  // map on the place, at the zoom a city flies to, with the tree on it (Hidde,
+  // 2026-12-20, Etoy). c.o says so (search-index.json).
+  function cityHref(c) {
+    return c.o ? STR.explore + '#@' + c.o[0].toFixed(5) + ',' + c.o[1].toFixed(5) + ',13z,' + encodeURIComponent(c.city) : '/' + c.u;
+  }
+  // A city with a page is flown to on a map (atMapPlace); one without is the
+  // link above on every page.
+  function cityPk(c) { return c.o ? '' : ' data-pk="city" data-pv="' + escA(c.u) + '"'; }
   function row(name, sub, url, cls, attrs) {
     return '<a class="ats-row' + (cls ? ' ' + cls : '') + '"' + (attrs || '') + ' href="' + url + '">' +
            '<b>' + escT(name) + '</b><span>' + sub + '</span></a>';
@@ -539,7 +550,7 @@ export function searchWidgetJs(lang = "en"): string {
     }).slice(0, 5);
     html += '<div class="ats-head">' + escT(STR.start) + '</div>';
     html += top.map(function(c) {
-      return row(c.city, treeN(c.n) + ' &middot; ' + escT(c.country), '/' + c.u,
+      return row(c.city, treeN(c.n) + ' &middot; ' + escT(c.country), cityHref(c),
                  null, rk('city', c.u));
     }).join('');
     drop.innerHTML = html;

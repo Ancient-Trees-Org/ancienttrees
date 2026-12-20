@@ -1325,6 +1325,12 @@ searching Zurich on /explore and getting a second, worse Zurich: "ik wil dat
 alles 1 en hetzelfde ... the design of the city map is good the explore map is
 not"). One city, one page; only a country frames /explore.
 
+**A place with one tree opens the map too** (Hidde, 2026-12-20, searching
+Etoy opened the tree's page: "een beetje raar"). It has no page of its own and
+its address redirects to the tree, so its search row opens /explore on the
+place with that tree on it, as the apps do (`cityHref()` in search-form.ts,
+`o` in search-index.json).
+
 **How the app's map opens on a picked place (Hidde, 2026-11-04, "Yes, build
 it", after a before-and-after of the United States, Japan and Cadiz):** Apple
 Maps and Google Maps lift their sheet to a middle stop for a picked place, with
@@ -3595,7 +3601,9 @@ community recruits more moderators beside the ones it has; only komoot keeps
 one Pioneer per region. So the open row stays under a named ambassador, the
 same dashed seal and chevron, reading "Become an ambassador" (Hidde chose
 the mockup and dropped "too"), and the sheet says "an" for "the". The
-automatic invitation (--invite-scan) still goes only to places nobody holds.
+automatic invitation (--invite-scan) went only to places nobody holds until
+2026-12-18 (Hidde: "cities can have multiple ambassadors so fix that ruling");
+since then a reader with three live trees in any place gets the full question.
 
 **Smaller than the person (same day).** Hidde: "the second button should be
 smaller than the first one - also to give respect to the current ambassador",
@@ -4230,6 +4238,8 @@ Hidde, after the cold-start research: "meer ugc toelaten en meer naar vorm 2", "
 Hidde, on the tree page mockup: "is de home portugal lisbon crumble wel nodig als portugal en lisbon ook onder de titel staan?" and "niet uit geheugen".
 
 **AllTrails, read 2026-10-24** on the Wayback copy of alltrails.com/trail/us/california/muir-woods-trail (snapshot 2026-03-09; the live site blanks our browser) and on Hidde's screenshot of alltrails.com/nl (Wandelroute Hoogtepunten Kaapse Bossen): a breadcrumb at the top with every step a link (Nederland / Utrecht / Nationaal Park Utrechtse Heuvelrug / the route; United States / California / Muir Woods National Monument / the trail). Under the title NOT the country and region again, but one line: the rating with the review count as the link to the reviews ("4,4 (744 recensies)"), the difficulty, and the direct holder as one link (the park). Then tabs (Overzicht, Omstandigheden, Recensies), then the photographs. Google Maps has no crumb and no place links under the name; Atlas Obscura prints the country as a label above the title, not a link.
+
+**Since 2026-12-20 the tree page has no breadcrumb** (Hidde: "is die breadcrumb boven nog wel nodig?", then "ja haal het kruimelpad weg op de boompagina"). City and country came back under the name on 12-16, so both stood there twice. Read that day on desktop: Tripadvisor and komoot have a breadcrumb and do not repeat the place beside the name; Atlas Obscura has both, the second not a link; Airbnb has no breadcrumb and names the place once, under the photographs. City and country pages keep theirs. The paragraph below is how it stood before.
 
 **Ours:** the crumb stays (SEO_GEO_BLUEPRINT.md line 36 asks for it visible and as schema). The row under the title drops "Portugal · Lisbon" and keeps the district, plus the park as a link where a park page exists, and the thumb. No count: AllTrails hangs it on a rating we do not show.
 - **Thumb, not stars, and the note hangs on the thumb** (Hidde, 2026-10-24: "een review van een boom tja het is niet echt te beoordelen meer dan was het het waard om te gaan"). AllTrails, Google Maps and Untappd take five stars plus text in one screen; komoot asks "Would you recommend this?" (thumb up or down) and then "Add a tip", and shows the share that recommends as the number. Ours is komoot's: the thumb above the story stays the one judgement (2026-08-14, 2026-09-04), a thumb may OFFER the note field afterwards ("One line for the next visitor?") but never requires it, and the quiet "Been here? Leave a note" under the notes works without any thumb (Hidde, same evening: "we forceren mensen niet te beoordelen"). No percentage and no count is shown, now or later ("we geven het helemaal geen percentage"); the votes are kept for the ranking only, as decided 2026-08-14.
@@ -4878,3 +4888,15 @@ The pattern: a pencil turns reading into editing, a chevron opens another screen
 Hidde, with a screenshot of a My trees page holding one tree: "Waarom kan ik onder my trees niet gewoon een boom toevoegen?" **Strava** (its help page, read): on iPhone a plus in the upper left of Home and of You, the person's own page; on Android bottom right of the Home feed only. So the 2026-10-01 line that Strava keeps it off the profile is wrong for the iPhone. **Polarsteps** and **Instagram** (search results only, the pages could not be read): a plus top right, at Instagram on the profile too. **iNaturalist's** Me screen: not described. None puts a big button there. Ours, numbers: where the source is known (14 days), 37 phones took the photograph from their photos and 11 used the camera, and a camera glyph does not name that way; 71% of the phones that recorded a tree in 60 days recorded one or two.
 
 **Ours, iPhone and Android, on his yes ("Ja, bouw het") to a mockup:** a Collected row of one or two trees ends in an empty tile with a plus and "Add a tree", the shape and wash of Want to visit's ghost tiles (Hidde, 2026-10-12). It opens the sheet the camera disc opens. None shows the page's two buttons; from three the row is full and the tile goes; with a country chosen it is not drawn. The big button stays off (2026-10-01), the camera disc stays, and the website's page keeps no add control (Hidde, 2026-10-10). Files: addTile in Collect.swift, AddTile in MyTrees.kt; AddTileWalk on both. Read the effect from sighting_recorded by phones with one or two trees.
+
+## Asking whether somebody took the photograph (2026-12-20, looked up)
+
+Hidde, on two screenshots whose makers had to be mailed: "is dat de enige manier we kunnen het niet verder automatiseren?", then "Ja, doe het". One search found no product that asks this at the moment of choosing: iNaturalist's forum ("What is the policy for photos of photos?") shows screens and photographs of screens are sent often and innocently, and says nothing of a question. So nothing was copied here; the parts are ours: the one sheet, a primary and a secondary button, words as short as the question.
+
+What it answers: about ten screenshots in five weeks, each a mail and days of waiting, and one that turned out to be the BBC's. Smallest form: only a picture with plain bands of one colour on two opposite edges is asked about (813 readers' photographs: every known screenshot, no other), yes trims the bands and sends it, no leaves it out. Nothing is stored and no outside service sees a photograph. A yes is no proof; the mail stays for what still looks doubtful. Files: OwnPhotoSheet.astro and image-downsize-js.ts, LibraryPicker.swift and Kit/ScreenshotBars.swift, GalleryPick.kt and ScreenshotBars.kt, photo_checks.py `photo_between_bands()`.
+
+## How long somebody stays signed in, and what signing out ends (2026-12-20, looked up)
+
+Hidde: "hoe snel loggen we mensen eigenlijk uit en wat is conventie". **Google** (its help pages, through search): you stay signed in until you choose sign out, and other devices are signed out one by one from a list of your devices. **Supabase** (docs, read): a session lasts indefinitely by default, and a sign-out without a scope ends every session of the account. Airbnb shows a device history; what its sign-out ends was not found.
+
+**Ours:** signed in until you sign out, on this device only (`scope=local`), on all three surfaces. No list of devices: nobody asked for one.

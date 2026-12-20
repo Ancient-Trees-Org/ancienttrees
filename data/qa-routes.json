@@ -87,6 +87,13 @@
    "android": "android/app/src/androidTest/java/app/ancienttrees/SignedInRoundTrip.kt aCollectedTreeComesOffAndUndoPutsItBack (the tick planted on the server; a test cannot take the photograph)"
   },
   {
+   "route": "Nobody signed in is asked to sign in again: an old token renews itself, a blip is no sign-out, and signing out ends this device only",
+   "web": "scripts/pagecheck.py walk_stays_signed_in()",
+   "web_when": "deploy",
+   "ios": "ios/AncientTrees/AncientTreesTests/FailureTests.swift",
+   "android": "android/app/src/test/java/app/ancienttrees/account/AccountTest.kt and scripts/qa.py check_sign_out_is_for_this_device()"
+  },
+  {
    "route": "Signing out takes the session away and stays signed out",
    "web": "scripts/signedin_walk.py step_sign_out()",
    "web_when": "daily",

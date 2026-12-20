@@ -48,17 +48,16 @@
       "access": "Free, open access, churchyard",
       "transport": "15 min walk from Totteridge & Whetstone station (Northern Line)",
       "photo": {
-        "url": "https://ancienttrees.app/photos/lon_001-the-totteridge-yew-de5a4012.jpg",
+        "url": "https://ancienttrees.app/photos/lon_001-the-totteridge-yew-1b398ea6.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
         "width": 1600,
         "height": 1200,
-        "taken_month": 11,
         "source": "contributor",
-        "contributor_user_id": "p_e8dba228047f1ba460227fd8",
-        "sighting_id": "de5a4012-4b39-4c52-a609-17cfdf464496",
-        "note": "Photographed by a reader and sent through the app (2026-11-14); a viewing pass approved it on 2026-11-15: A reader standing under a big spreading yew in a churchyard, tombs and path beside it, in daylight; tagged in the app 18 m from our pin. Species seen: yew: flat dark needles in two rows, red arils, dense spreading crown. Fits the description: a large old yew in a churchyard beside graves and a path, as at St Andrew's, Totteridge.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "contributor_user_id": "p_64c558cfea32eeed57eb5a1b",
+        "sighting_id": "1b398ea6-d515-4a3c-b12f-153fedd8b045",
+        "note": "Photographed by a reader and sent through the app (date unknown); a viewing pass approved it on 2026-12-20: The whole yew in its churchyard, a broad dark crown over a hollow trunk of many stems, gravestones and a chest tomb around it, in daylight; a better lead than the posed shot, which goes to the gallery. Species seen: yew: dark flat needles in dense sprays, reddish fluted stems under the crown. Fits the description: an old churchyard yew with a hollow, many-stemmed trunk among headstones and a chest tomb, the church wall behind. Beside the photographs on the page: Same low, very broad yew with an ivy skirt on its left, the hollow red multi-stemmed trunk showing in the dark under the crown, scalloped headstones and a chest tomb at its foot as on the page's photographs 4 and 6; taken 32 m from our pin. The blind look could not see the trunk in the wide frame; nothing speaks against it.. The same trunk by: the hollow trunk of many fused reddish stems under the crown. The blind look could not tell; nothing about its place speaks against it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "ai_generated",
       "notes": "Was single-sourced to monumentaltrees.com, which CLAUDE.md's own research workflow says to use for verification only, not as a citable source; London's single most prominent claim (\"the oldest living thing in London\") stood on one non-citable link. Added exploring-london.com as a genuine independent second source, checked directly: it corroborates the age range (1,000-2,000 years), the girth (25ft, matching this entry's \"nearly eight metres\"), the tree's Great Trees of London listing, and the 2008 Conservation Foundation/Ancient Yew Group/Barnet Council survey that named it possibly London's oldest tree.",
@@ -74,6 +73,19 @@
       },
       "how_to_recognise": "You can recognise it by the hollow trunk, propped up and nearly eight metres round, cut back hard by repeated pollarding. It stands in St Andrew's churchyard at Totteridge, older by a thousand years than the church beside it.",
       "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/lon_001-the-totteridge-yew-de5a4012.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "taken_month": 11,
+          "source": "contributor",
+          "contributor_user_id": "p_e8dba228047f1ba460227fd8",
+          "sighting_id": "de5a4012-4b39-4c52-a609-17cfdf464496",
+          "note": "Photographed by a reader and sent through the app (2026-11-14); a viewing pass approved it on 2026-11-15: A reader standing under a big spreading yew in a churchyard, tombs and path beside it, in daylight; tagged in the app 18 m from our pin. Species seen: yew: flat dark needles in two rows, red arils, dense spreading crown. Fits the description: a large old yew in a churchyard beside graves and a path, as at St Andrew's, Totteridge.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        },
         {
           "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Totteridge_Yew%2C_St_Andrew%27s_church%2C_Totteridge.jpg",
           "license": "CC BY-SA 4.0",
@@ -131,6 +143,18 @@
           "contributor_user_id": "p_d7ff9c940715c607d7c78cc7",
           "sighting_id": "bb69be6b-1be3-4e93-8adb-0477f0ce1745-extra-3",
           "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/lon_001-the-totteridge-yew-1b398ea6-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_64c558cfea32eeed57eb5a1b",
+          "sighting_id": "1b398ea6-d515-4a3c-b12f-153fedd8b045-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-20 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
       ]
     },
@@ -755,7 +779,23 @@
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
-      "how_to_recognise": "You can recognise it by its height, more than 100 feet by the Great Trees map, and by the way it leans out over the pavement toward the road. It stands outside the Memorial Garden of Rest on Marylebone High Street."
+      "how_to_recognise": "You can recognise it by its height, more than 100 feet by the Great Trees map, and by the way it leans out over the pavement toward the road. It stands outside the Memorial Garden of Rest on Marylebone High Street.",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/lon_014-the-marylebone-elm-c1329a9b.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 900,
+          "height": 1600,
+          "taken_month": 12,
+          "season_seen": "bare",
+          "source": "contributor",
+          "contributor_user_id": "p_9035d4edea813c14e7765e95",
+          "sighting_id": "c1329a9b-7599-4363-84e1-3f06679dcfa5",
+          "note": "Photographed by a reader and sent through the app (2026-12-20); a viewing pass approved it on 2026-12-20: The whole elm bare in winter, from across the street. Species seen: ridged bark, dense fine upswept winter twigs of an elm. Fits the description: a tall street elm on the Marylebone High Street pavement. Beside the photographs on the page: same single trunk on the pavement behind the same railings, against the same windowless brick gable.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "lon_015",
@@ -3339,6 +3379,102 @@
           "sighting_id": "51bc0fb6-9a1c-47af-97d9-69e434ac1229-extra-1",
           "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-18 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
           "sign_subject": true
+        }
+      ]
+    },
+    {
+      "id": "lon_093",
+      "name": "The Woodland Oak of Barnes Common",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "around 200 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Woodland path, Barnes Common, Barnes, London SW13",
+        "latitude": 51.46665,
+        "longitude": -0.2454189,
+        "neighbourhood": "Barnes, South West London"
+      },
+      "story": "A big pedunculate oak beside a woodland path on Barnes Common, about 50 metres north-east of the Elder Oak, which Barnes Conservation has fenced off to let the ground around it recover. It is around 200 years old by a visitor's estimate, close to the Elder Oak's own age by the board beside that tree.",
+      "verified_sources": [
+        "Sent by a visitor through the Ancient Trees app on 2026-12-20, with four photographs of the tree; placed by them about 50 m north-east of the Elder Oak on Barnes Common (report 1000224)"
+      ],
+      "access": "Free. Beside a woodland path on Barnes Common, open at all hours.",
+      "how_to_recognise": "Beside a woodland path: an ivy-wrapped oak trunk that opens low into a wide V of great limbs, with the shattered stump of a broken limb standing up in the middle of the fork.",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "moved by the reader who added it",
+        "report_id": 1000224,
+        "date": "2026-12-20",
+        "note": "The reader who added this tree reported it stands about 50 m north-east of the Elder Oak, on a woodland path; placed from their words, so approximate."
+      },
+      "curation_status": "flagged",
+      "found_by_reader": {
+        "sighting_id": "a6061f31-06e1-4231-bdf5-573837d20e31",
+        "date": "2026-12-20"
+      },
+      "verify_notes": "2026-12-20 reader judge: sent by a reader through the app (a6061f31-06e1-4231-bdf5-573837d20e31). Photographs viewed: a big oak in bare winter crown beside a woodland path, its ivy-wrapped trunk opening low into a wide V of great limbs with a shattered broken limb standing up in the middle, holly and bramble around its foot, overcast daylight, colour. Three further photographs show the same trunk: the whole tree from the path, the tree from the other side of the path, and the fork close up with an old scar on the left limb. Published under the closed list for a reader's tree (a photograph and somewhat special: a broad, many-limbed old oak). The same account sent the Elder Oak (lon_060), about 475 m away, two days before. The reader's own figures: name 'Pedunculate Oak in London', species 'Pedunculate Oak', age '195', girth 130 cm. The girth is left off the page and out of girth_cm: 130 cm round does not fit the trunk in the photographs and may be a diameter, as the same reader gave for the Elder Oak. Species from the reader; bark and habit fit an oak, no leaves to tell robur from petraea. Not on any register within 100 m (corroborate.py). Pin hand-placed, so approximate. 2026-12-20 reader judge: report 1000224 from the account that added the tree says the pin was wrong and the oak stands about 50 m north-east of the Elder Oak on a woodland path. Their own tree, so their move is taken: pin moved from 51.468037, -0.239632 (about 475 m east) to 50 m north-east of the Elder Oak's pin, approximate since that pin is hand-placed too; the story's distance follows.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/lon_093-woodland-oak-barnes-common.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1280,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date, kept by the app",
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_7981a95e73c9bee6106e2b24",
+        "sighting_id": "a6061f31-06e1-4231-bdf5-573837d20e31",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-20, through the app); viewed and approved on 2026-12-20. Not an open licence: ask before reuse elsewhere."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/lon_093-the-woodland-oak-of-barnes-common-a6061f31-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_7981a95e73c9bee6106e2b24",
+          "sighting_id": "a6061f31-06e1-4231-bdf5-573837d20e31-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-20 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/lon_093-the-woodland-oak-of-barnes-common-a6061f31-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_7981a95e73c9bee6106e2b24",
+          "sighting_id": "a6061f31-06e1-4231-bdf5-573837d20e31-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-20 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/lon_093-the-woodland-oak-of-barnes-common-a6061f31-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_7981a95e73c9bee6106e2b24",
+          "sighting_id": "a6061f31-06e1-4231-bdf5-573837d20e31-extra-3",
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-20 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
         }
       ]
     }

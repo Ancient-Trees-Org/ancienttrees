@@ -552,6 +552,8 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
         }
         val cat = catalogue ?: return@LaunchedEffect
         val target = app.ancienttrees.feed.WebLink.parse(uri, app.ancienttrees.feed.WebLink.Lookup.of(cat))
+        if (target != null) app.ancienttrees.feed.WebLink.mail(uri.queryParameterNames.associateWith { n -> uri.getQueryParameter(n).orEmpty() })
+            ?.let { Measure.event("mail_open", it) }
         when (target) {
             // Pushed on the stack you are on, as navigator.push does.
             is app.ancienttrees.feed.LinkTarget.TreeAt -> cat.tree(target.id)?.let {

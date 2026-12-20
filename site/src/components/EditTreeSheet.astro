@@ -31,6 +31,7 @@ interface Props { lang?: string }
 const { lang = "en" } = Astro.props as Props;
 const U = ui(lang);
 const months = Array.from({ length: 12 }, (_, i) => i + 1);
+import OwnPhotoSheet from "./OwnPhotoSheet.astro";
 ---
 <Sheet lang={lang} class="et-sheet" id="et-sheet" aria-labelledby="et-title"
   data-edit={U.etEdit} data-suggest={U.etSuggest} data-save={U.etSave} data-send={U.etSend}
@@ -127,3 +128,5 @@ const months = Array.from({ length: 12 }, (_, i) => i + 1);
     <button type="button" class="pin-send et-pin-done">{U.etPinDone}</button>
   </div>
 </dialog>
+{/* On every page where a photograph of a tree can be added. */}
+<OwnPhotoSheet lang={lang} />

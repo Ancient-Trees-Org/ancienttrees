@@ -227,8 +227,8 @@
       "height_m": 33,
       "location": {
         "address": "North end of Coopers Field, Bute Park, Cardiff",
-        "latitude": 51.4855,
-        "longitude": -3.18508,
+        "latitude": 51.48579,
+        "longitude": -3.185263,
         "neighbourhood": "Bute Park"
       },
       "story": "This is the largest Turkey oak recorded in Glamorgan, named county champion in 2023. It is 33 metres tall and 4.13 metres round, and it is still growing fast. Between 2016 and 2023 it gained 27 centimetres in girth.\n\nTurkey oaks come from southern Europe and Asia Minor and grow faster than Britain's own oaks. The bark is mauve-grey and broken into squarish plates. Andrew Pettigrew, head gardener here from 1873, planted Turkey oaks in circular beds in this park, and this may be one of them.",
@@ -243,13 +243,28 @@
       "access": "Free, open public park (Bute Park), open daily.",
       "transport": "Cardiff Central about 20 minutes on foot; Cardiff Queen Street a little closer.",
       "how_to_recognise": "You can recognise it by its mauve-grey bark broken into squarish plates, on a tree 33 metres tall. It stands at the north end of Coopers Field by the canal; the park's other big Turkey oak is at the Sunken Lawn.",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/crd_006-coopers-field-turkey-oak-bute-park.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_cb318bef83fdb411f9c5ed2d",
+        "sighting_id": "2887014e-b862-46bb-aadd-3249c9c6cc4f",
+        "note": "Photographed by a reader and sent through the app (2026-12-20); a viewing pass approved it on 2026-12-20: The first photograph of this tree: a big, deeply fissured, mossy oak trunk at the north end of Coopers Field in winter daylight, the bare crowns of the field's oaks behind it and the event tents on the field to the south. Taken 35 m from our approximate pin, by the canal end the recognition line names. Species seen: deeply fissured dark grey oak bark on a massive trunk, a carpet of lobed oak leaves under bare crowns. Fits the description: a very large old oak trunk at the north end of Coopers Field, crowns rising out of frame, the open field and its tents beyond.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "2887014e-b862-46bb-aadd-3249c9c6cc4f",
+        "moved_m": 35,
+        "date": "2026-12-20",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
       }
     },
     {
@@ -302,8 +317,8 @@
       "height_m": 25,
       "location": {
         "address": "Blackweir woodland north, Bute Park, Cardiff",
-        "latitude": 51.49407,
-        "longitude": -3.19417,
+        "latitude": 51.494023,
+        "longitude": -3.194312,
         "neighbourhood": "Bute Park"
       },
       "story": "The world's largest tree species by volume has an outpost at the quiet end of Cardiff's main park. This giant sequoia stands in the Blackweir woodland at the far northern end of Bute Park, a long walk from the castle and the crowds, and it was measured in August 2016 at 25 metres tall with a trunk 472 centimetres round.\n\nIn California's Sierra Nevada the species grows to more than 80 metres and lives for thousands of years. Britain first saw it in 1853, when seed reached the country and Victorian gardeners fell for it, naming it Wellingtonia after the Duke of Wellington, who had died the year before. Planting one became the mark of a serious garden, which is why so many British parks and country houses still have a single soft, red-barked giant somewhere in the grounds.\n\nThis one is not a record. The park's champion tree table lists it without a champion title, and its figures are a decade old, so it has had ten more growing seasons than the numbers show. What it offers is the species itself, already broad in the trunk and still young by sequoia standards, and a reason to walk the full length of Bute Park instead of stopping at the castle end. Allow about 40 minutes on foot from Cardiff Central.\n\nNo source gives a planting date or an age. If you know when it went in, tell us.",
@@ -318,14 +333,28 @@
       },
       "access": "Free, open public park; far northern end of Bute Park.",
       "transport": "Walking from Cardiff Central about 40 minutes; nearest bus stops on North Road, check locally.",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "curation_status": "flagged",
       "verify_notes": "Girth 472 cm, height 25 m measured August 2016 (10 years old figures, not re-measured). Grid ST 17194 77913 converted. Not a champion. Age not given on the page. One survey source, no recent life check, so held as a flagged candidate; lower priority than car_001. Page says nothing of when it was planted.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/crd_008-bute-park-wellingtonia.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_cb318bef83fdb411f9c5ed2d",
+        "sighting_id": "c32d2dce-0959-4761-8158-bd1bc8913fc2",
+        "note": "Photographed by a reader and sent through the app (2026-12-20); a viewing pass approved it on 2026-12-20: A tall single-stemmed conifer with thick, fibrous red-brown bark rising straight out of woodland ivy, crown in daylight; the reader's photo stands 11 m from our pin in the Blackweir woodland and the tree had no photograph. Species seen: soft fibrous red-brown bark on a straight tapering trunk, dense evergreen crown of a giant sequoia. Fits the description: one big red-barked trunk in woodland at the north end of the park, about 25 m tall, matching the recognition line.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "c32d2dce-0959-4761-8158-bd1bc8913fc2",
+        "moved_m": 11,
+        "date": "2026-12-20",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
       }
     },
     {
@@ -418,8 +447,8 @@
       "height_m": 25,
       "location": {
         "address": "South edge of the Sunken Lawn, Bute Park, Cardiff CF10 3ER",
-        "latitude": 51.48573,
-        "longitude": -3.18592,
+        "latitude": 51.485713,
+        "longitude": -3.185548,
         "neighbourhood": "Bute Park"
       },
       "verified_sources": [
@@ -432,7 +461,7 @@
       },
       "access": "Free, open public park (Bute Park, 7:30am to 5:30pm per bute-park.com).",
       "transport": "Cardiff Queen Street about 15 minutes on foot; Cardiff Central about 20 minutes.",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "curation_status": "flagged",
       "how_to_recognise": "You can recognise it by the fluted, buttressed red-brown trunk and soft feathery needles, which turn rust-orange and drop in autumn. It stands on the south edge of the Sunken Lawn, 25 metres tall.",
       "story": "This tree belongs to a species science only met alive in 1948. The dawn redwood was known from fossils before it was described from living trees in China that year, so whoever planted this one in Bute Park did it within the last eighty years at most.\n\nIt has made good use of the time. When the park's tree survey measured it in November 2015 the trunk was 2.70 metres round. By March 2023 it was 3.22 metres, more than half a metre added in under eight years, and the crown had reached 25 metres. That same year the Tree Register listed it as a Remarkable Tree.\n\nIt stands on the south edge of the Sunken Lawn, a short walk across the grass from the Sunken Lawn ginkgo. The trunk is red-brown, fluted and buttressed at the foot, and the needles are soft and feathery. It is a conifer that behaves like an oak. In autumn the needles turn rust-orange and fall, and all winter the tree stands bare.\n\nWhat it lacks is a birthday. Nobody has recorded when it went into the ground, and the survey gives no planting date. If you know, or remember this lawn when the redwood was small, tell us.",
@@ -445,10 +474,25 @@
         "label": "late October into November, when the needles turn rust-orange before they fall"
       },
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/crd_011-sunken-lawn-dawn-redwood-bute-park.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "turning",
+        "source": "contributor",
+        "contributor_user_id": "p_cb318bef83fdb411f9c5ed2d",
+        "sighting_id": "0360bfec-fc34-45f1-8119-70e2e6a097c2",
+        "note": "Photographed by a reader and sent through the app (2026-12-20); a viewing pass approved it on 2026-12-20: The whole tree on an open lawn: one straight fluted trunk flaring into buttresses at the foot, a narrow conical crown of fine branches still holding rust-brown feathery needles in December, daylight and colour. Our page has no photograph yet; its GPS fix is 26 m from our pin. Species seen: deciduous conifer: fine feathery foliage turned rust-orange and dropping, opposite fine side branches, conical habit, red-brown fluted buttressed trunk. Fits the description: a tall conical tree standing alone on the grass of a lawn edged with other park trees, the buttressed red-brown trunk the recognition line names.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "0360bfec-fc34-45f1-8119-70e2e6a097c2",
+        "moved_m": 26,
+        "date": "2026-12-20",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
       }
     },
     {

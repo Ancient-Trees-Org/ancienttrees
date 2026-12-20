@@ -1,0 +1,72 @@
+{
+  "city": "Taormina",
+  "country": "Italy",
+  "status": "needs_curation",
+  "intro": "Taormina is a hill town on the east coast of Sicily, its old centre strung along a ridge high above the Ionian Sea, with Etna to the south. Its gardens step down the slope in terraces of balustrades and cobbled paths. A visitor sent us one of their trees: a stone pine leaning out over a terrace walk near the Scesa Bastione steps.",
+  "meta_description": "A stone pine on a garden terrace in Taormina, Sicily, sent by a visitor: where it stands and what we know about it.",
+  "hero_tree_id": "tao_001",
+  "oldest_tree_id": "tao_001",
+  "trees": [
+    {
+      "id": "tao_001",
+      "name": "The Stone Pine over the Taormina Terrace",
+      "species": "Stone Pine (Pinus pinea)",
+      "location": {
+        "address": "Terraced garden by the Scesa Bastione steps, Taormina",
+        "latitude": 37.8515802823868,
+        "longitude": 15.2869307999852,
+        "neighbourhood": "Villagonia"
+      },
+      "story": "A stone pine on a garden terrace in Taormina, the hill town above the Ionian Sea on the east coast of Sicily. It stands near the Scesa Bastione steps, below the old town.",
+      "how_to_recognise": "A single stone pine whose thick trunk leans out over a pebble-mosaic terrace path, beside a balustrade set with terracotta urns, its flat umbrella crown spread over the walk.",
+      "access": "In a terraced garden near the Scesa Bastione steps in Taormina. We do not know whether the garden is open to the public.",
+      "verified_sources": [
+        "Sent by a visitor through the Ancient Trees app on 2026-12-20, with a photograph and a pin they placed on the map"
+      ],
+      "found_by_reader": {
+        "sighting_id": "729869af-aecb-4eb1-8d34-423fb34676c9",
+        "date": "2026-12-20"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "729869af-aecb-4eb1-8d34-423fb34676c9",
+        "date": "2026-12-20",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-20 reader judge: sent by a reader through the app (729869af-aecb-4eb1-8d34-423fb34676c9). Photograph viewed: one big stone pine from the foot of its leaning trunk up into a broad flat umbrella crown, over a pebble-mosaic terrace path with a balustrade and terracotta urns, cacti and palms beside it, the sea far below, blue sky, daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). Pin placed by hand; OpenStreetMap puts it on the Scesa Bastione steps, about 150 m west of the Parco Villa Comunale (Trevelyan garden), which the terrace resembles; not settled, so the access line says we do not know whether the garden is public (Hidde, 2026-12-07: unsure goes live). The reader's own figures: name 'Stone Pine', species 'Stone Pine', girth 1500 cm. That girth (15 m) is far beyond what the photograph shows for this trunk and is left off the page as a likely slip; no age given.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/tao_001-stone-pine-over-the-taormina-terrace.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_43a47f94358ae2463dce6b40",
+        "sighting_id": "729869af-aecb-4eb1-8d34-423fb34676c9",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent through the app (2026-12-20); viewed and approved on 2026-12-20: one big stone pine from the foot of its leaning trunk up into a broad flat umbrella crown, over a pebble-mosaic terrace path with a balustrade and terracotta urns, cacti and palms beside it, the sea far below, blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    }
+  ],
+  "question_meta": "A stone pine on a garden terrace in Taormina, Sicily, sent by a visitor: where it stands and what we know about it.",
+  "question_answer": "The Stone Pine over the Taormina Terrace stands in a terraced garden near the Scesa Bastione steps in Taormina. We do not yet know whether the garden is open to the public.",
+  "question_context": "Taormina sits on a ridge of Monte Tauro, some two hundred metres above the Ionian Sea on the east coast of Sicily, between Messina and Catania. Its old town runs along one main street, and below it the slope is cut into terraces of gardens, walls and stepped lanes that fall towards the bays of Mazzarò and Isola Bella. The Scesa Bastione is one of those stepped lanes. Near it, a visitor photographed a stone pine, Pinus pinea, the umbrella pine of the Mediterranean coast, growing beside a terrace walk paved in a pattern of pebbles, with a balustrade and terracotta urns along its edge and cacti and palms around it. Its trunk leans out over the path and its flat crown spreads above it. We do not yet know its age or girth, who planted it, or whether the garden it stands in is open to everyone. The pin was placed by hand on the map, so it marks the area rather than the trunk. If you know this garden, or find the tree, tell us and we will add what you know.",
+  "faq": [
+    {
+      "q": "Where is the stone pine in Taormina?",
+      "a": "In a terraced garden near the Scesa Bastione steps, below the old town of Taormina. Our pin marks the area."
+    },
+    {
+      "q": "Can I visit the stone pine in Taormina?",
+      "a": "We do not yet know whether its garden is open to the public. If you go, tell us what you find."
+    },
+    {
+      "q": "How old is the stone pine in Taormina?",
+      "a": "We do not know its age yet. If you know, tell us and we will add it."
+    }
+  ]
+}

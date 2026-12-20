@@ -18,6 +18,7 @@ CLAUDE.md ("Ambassadors"); this script only records the answer.
     python3 scripts/ambassador.py --grant-named "<Name>" <place_slug>
     python3 scripts/ambassador.py --link-address "<Name>" <place_slug> <address>
     python3 scripts/ambassador.py --invite-scan [--send]
+    python3 scripts/ambassador.py --declined <account|code> <slug|*> "why"
     python3 scripts/ambassador.py --requests [--send]
     python3 scripts/ambassador.py --asked
     python3 scripts/ambassador.py --heads-up [--send]
@@ -26,8 +27,9 @@ CLAUDE.md ("Ambassadors"); this script only records the answer.
 a standard thing whenever someone adds something to a city we dont have a
 ambassador for we email this - and once they respond with more info we actually
 give them the badge"). It finds every reader whose photograph is live on a tree
-in a place with no ambassador, who has not been invited, and sends them the
-invitation once, from the Ancient Trees address the other contributor mails use.
+in a place with no ambassador, or three trees in any place (then with the full
+question, Hidde 2026-12-18; tree_approved.seat_kind), who was not asked so before,
+and sends them the invitation once, from the Ancient Trees address the other contributor mails use.
 The three ambassador mails (invitation, request answer, heads-up) end with
 "Hidde" above "Ancient Trees" (Hidde, 2026-10-25: "better to end with my name;
 Hidde make it more personal"), the one exception to hard rule 4's signature;
@@ -86,6 +88,7 @@ would do and changes nothing.
 import datetime
 import json
 import os
+import re
 import sys
 import urllib.error
 import urllib.parse
@@ -387,6 +390,11 @@ INVITE_BODY = (
     "And what do you think of our {place} list, is it missing any, are some wrong?\n{listlink}\n\n"
     "Hidde\nAncient Trees\n"
 )
+# THE REAL QUESTION (Hidde, 2026-12-18), for somebody with three trees in one
+# place: what they did, then the question, and nothing else asked.
+FULL_SUBJECT = "Ambassador for {place}?"
+FULL_BODY = ("Hi{name},\n\n{did}:\n{links}\n\n{question}\n\nThanks for all of them,\nHidde\nAncient Trees\n")
+FULL_LINKS = 4
 # The note on an invitation that asked: it carries no ways to help in full, so
 # a yes to it still gets the "Looking after" mail (_had_ambassador_mail).
 INVITE_ASKED_NOTE = "asked in the invitation; the badge waits for their yes"
@@ -515,6 +523,27 @@ def _invited_before(sent_log_path, addr, subject):
                for r in log.get("sent", []))
 
 
+def declined(who, slug, why):
+    """Record a no, so nobody is ever asked for that place again ("*" for any
+    place). Until 2026-12-18 a no stood only in the feedback ledger's prose."""
+    with open(FILE, encoding="utf-8") as fh:
+        doc = json.load(fh)
+    ref = people.ref(who)
+    today = datetime.date.today().isoformat()
+    rows = [i for i in doc.setdefault("invited", []) if i.get("user_id") == ref and i.get("place_slug") == slug]
+    if not rows:
+        rows = [{"user_id": ref, "place_slug": slug, "place_name": slug if slug == "*" else place_name(slug),
+                 "date": today, "trees": [], "note": "never asked by us; they said no"}]
+        doc["invited"] += rows
+    for r in rows:
+        r["closed"] = {"date": today, "why": why}
+    with open(FILE, "w", encoding="utf-8") as fh:
+        json.dump(doc, fh, indent=2, ensure_ascii=False)
+        fh.write("\n")
+    print(f"declined: {ref[:10]} / {slug}, never asked for it again")
+    return 0
+
+
 def invite_scan(send):
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import ours
@@ -524,18 +553,19 @@ def invite_scan(send):
         mailcheck_ok = None
     with open(FILE, encoding="utf-8") as fh:
         doc = json.load(fh)
-    covered = {e["place_slug"] for e in doc.get("ambassadors", [])}
-    badged = {e.get("user_id") for e in doc.get("ambassadors", []) if e.get("user_id")}
+    import tree_approved  # who may be asked, and how, is decided there (seat_kind)
     invited = doc.setdefault("invited", [])
-    already = {(people.ref(i["user_id"]), i["place_slug"]) for i in invited}
-    # A person Hidde has said never to mail: an entry with place "*", matched
-    # on the first eight characters of the id (Leon, 2026-10-02).
-    never = {people.ref(i["user_id"]) for i in invited if i.get("place_slug") == "*"}
     sent_log_path = os.path.join(ROOT, "data", "outreach-sent.json")
     n = 0
-    for (uid, slug), pairs in sorted(_contributions().items()):
+    full_asked = set()
+    # The place where somebody has the most trees comes first, so that is the
+    # one the full question is about.
+    for (uid, slug), pairs in sorted(_contributions().items(), key=lambda c: (-len(c[1]), c[0])):
         names = [n for n, _ in pairs]
-        if ours.is_ours(uid) or slug in covered or uid in badged or (people.ref(uid), slug) in already or people.ref(uid) in never:
+        if ours.is_ours(uid) or uid in full_asked:
+            continue
+        kind = tree_approved.seat_kind(uid, slug, doc)
+        if not kind:
             continue
         # TWO TREES BEFORE WE ASK (Hidde, 2026-10-21: "maybe we can do that if
         # someone adds more than 1 tree in a city"). One photograph is a visit;
@@ -554,6 +584,16 @@ def invite_scan(send):
         body = INVITE_BODY.format(what=what, place=place, itis=itis, links=links, count=count,
                                   listlink=_list_link(slug))
         subject = INVITE_SUBJECT.format(place=place)
+        if kind == "ask":
+            full_asked.add(uid)
+            did, question = tree_approved.ambassador_ask(uid, slug, place)
+            first = re.sub(r"\s+\S\.$", "", tree_approved.display_name(uid) or "")
+            more = len(pairs) - FULL_LINKS
+            body = FULL_BODY.format(
+                name=f" {first}" if first else "", did=did, question=question,
+                links="\n".join(BASE_URL + urls[tid] for _, tid in pairs[:FULL_LINKS])
+                + (f"\nand {more} more" if more > 0 else ""))
+            subject = FULL_SUBJECT.format(place=place)
         if mailcheck_ok:
             ok, why = mailcheck_ok(body, app_user=True)
             if not ok:
@@ -563,7 +603,8 @@ def invite_scan(send):
         # The send log is the truth about what went, not our own "invited" list:
         # on 2026-12-08 two invitations went out whose "invited" rows never reached
         # main, and both readers got the same mail again on 2026-12-17.
-        if addr and _invited_before(sent_log_path, addr, subject):
+        if addr and (_invited_before(sent_log_path, addr, subject)
+                     or _invited_before(sent_log_path, addr, INVITE_SUBJECT.format(place=place))):
             invited.append({"user_id": people.ref(uid), "place_slug": slug, "place_name": place,
                             "date": datetime.date.today().isoformat(), "trees": names,
                             "note": "invited before; found in the send log, not sent again"})
@@ -1074,18 +1115,27 @@ def requests_scan(send):
 
 
 HEADS_UP_SUBJECT = "New on the {place} list"
+# His own words (Hidde, 2026-12-20): one question about the new trees in place of
+# the three chores that stood here (check the list, add or remove, photographs).
 HEADS_UP_BODY = (
     "Hi,\n\n"
-    "A heads-up, since you look after {place} for us: {what} joined the list since we last wrote.\n"
+    "A heads-up, since you're {place} ambassador: {what} joined the {place} list since we last wrote.\n"
     "{links}\n\n"
-    "You could really help by:\n"
-    "- checking {them} and the rest of the list\n"
-    "- telling us which trees to add or remove\n"
-    "- helping us get photographs of the trees\n\n"
+    "{question}\n\n"
     "Just reply to this mail. The full list is here:\n{listlink}\n"
     "{appline}\n"
     "Thanks again for your support,\nHidde\nAncient Trees\n"
 )
+
+
+def heads_up_body(place, names, links, listlink, appline=""):
+    """The whole mail, for one new tree or several (scripts/test_heads_up_mail.py)."""
+    one = len(names) == 1
+    return HEADS_UP_BODY.format(
+        place=place, links=links, listlink=listlink, appline=appline,
+        what=f"one new tree, {names[0]}, has" if one else f"{len(names)} new trees have",
+        question=("What do you think of the new tree, is it worth the detour?" if one
+                  else "What do you think of the new trees, are they worth the detour?"))
 
 
 def _private_addresses():
@@ -1161,9 +1211,6 @@ def heads_up(send):
             continue
         who = e.get("display_name") or (e.get("user_id") or "?")[:8]
         names = [trees[t] for t in live]
-        shown = names[:12]
-        what = (f"one new tree, {shown[0]}, has" if len(live) == 1
-                else f"{len(live)} new trees have")
         links = "\n".join(f"{trees[t]}: {BASE_URL}{urls[t]}" for t in live[:12])
         if len(live) > 12:
             links += f"\nand {len(live) - 12} more on the list"
@@ -1181,9 +1228,7 @@ def heads_up(send):
                         break
         # No App Store line in any mail to a reader (Hidde, 2026-10-19).
         no_link, appline = True, ""
-        body = HEADS_UP_BODY.format(place=place, what=what, links=links,
-                                    them="it" if len(live) == 1 else "them",
-                                    listlink=_list_link(slug), appline=appline)
+        body = heads_up_body(place, names, links, _list_link(slug), appline)
         subject = HEADS_UP_SUBJECT.format(place=place)
         if mailcheck_ok:
             # Somebody on mailcheck's own no-app list is judged as the person
@@ -1375,6 +1420,9 @@ def main(argv):
         return requests_open()
     if "--requests" in argv:
         return requests_scan("--send" in argv)
+    if "--declined" in argv:
+        i = argv.index("--declined")
+        return declined(argv[i + 1], argv[i + 2], argv[i + 3])
     if "--invite-scan" in argv:
         return invite_scan("--send" in argv)
     if "--link-address" in argv:

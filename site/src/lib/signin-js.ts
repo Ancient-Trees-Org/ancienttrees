@@ -171,7 +171,7 @@ export const SIGNIN_JS = `
   // A sign-in is rare: a stored session comes back for weeks without one, so
   // 47 of 53 accounts still had no flag two days after the sign-in fix. The
   // app already fills it on every profile load. One read per page, and a write
-  // only while the flag is empty. A spent token waits for refreshIfStale.
+  // only while the flag is empty. A spent token waits for atRenew.
   function settleIfSignedIn() {
     try {
       var s = JSON.parse(localStorage.getItem('ancienttrees_session') || 'null');
@@ -279,54 +279,97 @@ export const SIGNIN_JS = `
   // exactly that way ("im logged in saving trees but nothing is showing up"),
   // and on a second device there was nothing to show.
   //
-  // Refresh on load when the token is spent or within five minutes of it, then
-  // tell the save code to run its sync, because that code has already decided
-  // there was no session by the time this resolves.
-  (function refreshIfStale() {
-    var s = null;
-    try { s = JSON.parse(localStorage.getItem('ancienttrees_session')); } catch (e) { return; }
-    if (!s || !s.refresh_token) return;
-    if (s.expires_at > Date.now() / 1000 + 300) return;
-    // atRefreshing: the one door (collection-js verify) waits for this answer
-    // before it decides who is signed in. Without it the door ran first, saw
-    // the spent token, and kept "signed out" for the whole page: back after an
-    // hour, the bar said signed in and every save opened sign-in (2026-11-17).
-    window.atRefreshing = fetch(SB + '/auth/v1/token?grant_type=refresh_token', {
+  // Renewed on load when the token is spent or within five minutes of it, and
+  // SINCE 2026-12-20 WHILE THE PAGE STAYS OPEN TOO: every minute it is in
+  // view, and the moment somebody comes back to the tab. It ran on load only,
+  // so a tab left open for an hour asked a signed-in person to sign in at
+  // their next tap (Hidde: "ik moet voor me gevoel vaak inloggen").
+  //
+  // One tab at a time (navigator.locks), and each reads the store again once
+  // it is its turn: a refresh token works once, and a second tab spending the
+  // same one late ends the whole session.
+  var renewing = null, settled = false;
+  function storedSession() {
+    try { return JSON.parse(localStorage.getItem('ancienttrees_session')); } catch (e) { return null; }
+  }
+  function due(s) { return !!(s && s.refresh_token && !(s.expires_at > Date.now() / 1000 + 300)); }
+  function renewed() {
+    var s = storedSession();
+    // The scripts that decided before this answer existed ask again, and the
+    // ones that hold the old token take the new one.
+    try { document.dispatchEvent(new CustomEvent('at:renewed', { detail: s && s.access_token })); } catch (e) {}
+    if (settled) return;
+    settled = true;
+    // And the bar, which painted itself before this answer existed and so
+    // said Sign in to somebody who was signed in (Hidde, 2026-09-25: "in
+    // het menu staat nog steeds sign in, als ik naar mijn account ga ben
+    // ik wel ingelogd").
+    if (window.atPaintNav) window.atPaintNav(true);
+    if (window.atSyncSaves) window.atSyncSaves();
+    settleFlag();
+  }
+  function askForRenewal() {
+    var s = storedSession();
+    if (!due(s)) { if (s) renewed(); return Promise.resolve(); }
+    var stop = window.AbortController ? new AbortController() : null;
+    var timer = stop && setTimeout(function() { stop.abort(); }, 20000);
+    return fetch(SB + '/auth/v1/token?grant_type=refresh_token', {
       method: 'POST',
       headers: { 'apikey': SBK, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ refresh_token: s.refresh_token })
+      body: JSON.stringify({ refresh_token: s.refresh_token }),
+      signal: stop ? stop.signal : undefined
     }).then(function(r) {
       if (r.ok) return r.json();
       // Only 400/401/403 mean the refresh token is spent or revoked. A 429 or
-      // 5xx is a server blip: keep the session and try again next load.
+      // 5xx is a server blip: keep the session and try again in a minute.
       return (r.status === 400 || r.status === 401 || r.status === 403) ? null : 'blip';
-    })
-      .then(function(j) {
-        if (j === 'blip') return;
-        if (!j || !j.access_token) {
-          // The refresh token is spent or revoked. Clear it rather than leave
-          // a dead session that makes the site look signed in.
-          try { localStorage.removeItem('ancienttrees_session'); } catch (e) {}
-          if (window.atPaintNav) window.atPaintNav(false);
-          return;
-        }
-        try {
-          localStorage.setItem('ancienttrees_session', JSON.stringify({
-            access_token: j.access_token,
-            refresh_token: j.refresh_token || s.refresh_token,
-            expires_at: Math.floor(Date.now() / 1000) + (j.expires_in || 3600)
-          }));
-        } catch (e) {}
-        // And the bar, which painted itself before this answer existed and so
-        // said Sign in to somebody who was signed in (Hidde, 2026-09-25: "in
-        // het menu staat nog steeds sign in, als ik naar mijn account ga ben
-        // ik wel ingelogd").
-        if (window.atPaintNav) window.atPaintNav(true);
-        if (window.atSyncSaves) window.atSyncSaves();
-        settleFlag();
-      })
-      .catch(function() {});
-  })();
+    }).then(function(j) {
+      clearTimeout(timer);
+      if (j === 'blip') return;
+      var now = storedSession();
+      // Signed out while this was on its way: that stands.
+      if (!now) return;
+      // Renewed or signed in by another tab meanwhile: theirs stands.
+      if (now.refresh_token !== s.refresh_token) { renewed(); return; }
+      if (!j || !j.access_token) {
+        // The refresh token is spent or revoked. Clear it rather than leave
+        // a dead session that makes the site look signed in.
+        try { localStorage.removeItem('ancienttrees_session'); } catch (e) {}
+        if (window.atPaintNav) window.atPaintNav(false);
+        try { document.dispatchEvent(new CustomEvent('at:signedout')); } catch (e) {}
+        return;
+      }
+      try {
+        localStorage.setItem('ancienttrees_session', JSON.stringify({
+          access_token: j.access_token,
+          refresh_token: j.refresh_token || s.refresh_token,
+          expires_at: Math.floor(Date.now() / 1000) + (j.expires_in || 3600)
+        }));
+      } catch (e) {}
+      renewed();
+    });
+  }
+  // atRefreshing: the one door (collection-js verify) waits for this answer
+  // before it decides who is signed in. Without it the door ran first, saw
+  // the spent token, and kept "signed out" for the whole page: back after an
+  // hour, the bar said signed in and every save opened sign-in (2026-11-17).
+  window.atRenew = function() {
+    if (renewing) return renewing;
+    if (!due(storedSession())) return Promise.resolve();
+    var turn;
+    try {
+      turn = navigator.locks ? navigator.locks.request('ancienttrees-renew', askForRenewal) : askForRenewal();
+    } catch (e) { turn = askForRenewal(); }
+    renewing = window.atRefreshing = Promise.resolve(turn).catch(function() {}).then(function() { renewing = null; });
+    return renewing;
+  };
+  settled = !!storedSession() && !due(storedSession());
+  window.atRenew();
+  function renewInView() { if (!document.hidden) window.atRenew(); }
+  setInterval(renewInView, 60000);
+  document.addEventListener('visibilitychange', renewInView);
+  window.addEventListener('pageshow', renewInView);
+  window.addEventListener('online', renewInView);
 
   // Google, added 2026-08-20. One redirect: Supabase talks to Google, Google
   // sends the person back to Supabase, and Supabase returns them here with the

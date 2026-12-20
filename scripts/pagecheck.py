@@ -907,6 +907,108 @@ def walk_map_moves(browser, base, path):
             pass
 
 
+def _pretend_account(ctx, calls):
+    """A made-up session and a made-up Supabase: nothing leaves the machine."""
+    import json
+
+    def answer(route):
+        url = route.request.url
+        calls.append(url)
+        body = []
+        if "/auth/v1/token" in url:
+            n = sum("/auth/v1/token" in c for c in calls)
+            body = {"access_token": "new%d" % n, "refresh_token": "r%d" % n, "expires_in": 3600}
+        elif "/auth/v1/user" in url:
+            body = {"id": "00000000-0000-0000-0000-000000000000", "email": "walk@example.org"}
+        route.fulfill(status=200, content_type="application/json", body=json.dumps(body),
+                      headers={"access-control-allow-origin": "*", "access-control-allow-headers": "*",
+                               "access-control-allow-methods": "*"})
+    ctx.route("**/auth/v1/**", answer)
+    ctx.route("**/rest/v1/**", answer)
+    # Planted once: a sign-out has to be able to take it away.
+    ctx.add_init_script("""try { if (!sessionStorage.getItem('pw-planted') && !localStorage.getItem('ancienttrees_session')) {
+        localStorage.setItem('ancienttrees_session', JSON.stringify({access_token: 'old', refresh_token: 'r0',
+          expires_at: Math.floor(Date.now() / 1000) + 3600})); }
+        sessionStorage.setItem('pw-planted', '1'); } catch (e) {}""")
+
+
+def walk_stays_signed_in(browser, base):
+    """Nobody signed in is asked to sign in again (Hidde, 2026-12-20: "ik moet
+    voor me gevoel vaak inloggen"). The access token lasts an hour and was
+    renewed on load only, so a tab open for longer asked at the next tap; and
+    signing out on one device ended the session on every other."""
+    tree, bad = "/london/totteridge-yew", []
+    token = "() => (JSON.parse(localStorage.getItem('ancienttrees_session') || '{}')).access_token || ''"
+    asked = "() => { const d = document.getElementById('signin-dialog'); return !!(d && d.open); }"
+
+    def renewals(calls):
+        return sum("/auth/v1/token" in c for c in calls)
+    ctxs = []
+
+    def context():
+        ctx, calls = browser.new_context(viewport={"width": 1280, "height": 800}), []
+        ctxs.append(ctx)
+        _pretend_account(ctx, calls)
+        return ctx, calls
+
+    def opened(ctx, path, clock=False):
+        page = ctx.new_page()
+        if clock:
+            page.clock.install()
+        page.goto(base + path, wait_until="domcontentloaded", timeout=LOAD_MS)
+        page.wait_for_function("() => window.atCollection && window.atRenew", timeout=10000)
+        page.wait_for_timeout(1500)
+        return page
+    try:
+        # An hour passes with the page open and nobody touching it.
+        ctx, calls = context()
+        page = opened(ctx, tree, clock=True)
+        page.clock.fast_forward(61 * 60 * 1000)
+        page.wait_for_timeout(1500)
+        if page.evaluate(token) != "new1":
+            bad.append("a tab open for an hour did not renew its session")
+        # The tap comes before the minute's check: a laptop just opened.
+        ctx, calls = context()
+        page = opened(ctx, tree)
+        page.evaluate("""() => { const k = 'ancienttrees_session', s = JSON.parse(localStorage.getItem(k));
+            s.expires_at = 1; localStorage.setItem(k, JSON.stringify(s));
+            Array.from(document.querySelectorAll('.save-btn')).find((b) => b.offsetParent).click(); }""")
+        page.wait_for_timeout(2000)
+        if page.evaluate(asked):
+            bad.append("a save in a tab open for over an hour asked a signed-in person to sign in")
+        if not any("/rest/v1/saves" in c for c in calls):
+            bad.append("a save in a tab open for over an hour never reached the account")
+        # Two tabs wake together: the refresh token works once.
+        ctx, calls = context()
+        one, two = opened(ctx, tree), opened(ctx, tree)
+        one.evaluate("""() => { const k = 'ancienttrees_session', s = JSON.parse(localStorage.getItem(k));
+            s.expires_at = 1; localStorage.setItem(k, JSON.stringify(s)); }""")
+        for p in (one, two):
+            p.evaluate("() => { window.atRenew(); }")
+        one.wait_for_timeout(2000)
+        if renewals(calls) != 1:
+            bad.append("two open tabs spent the same refresh token %d times, which ends the session" % renewals(calls))
+        # Signing out is for this browser only.
+        ctx, calls = context()
+        page = opened(ctx, "/account/settings")
+        page.evaluate("() => { document.getElementById('signout').click(); document.getElementById('out-yes').click(); }")
+        page.wait_for_timeout(1000)
+        outs = [c for c in calls if "/auth/v1/logout" in c]
+        if not outs or not all("scope=local" in c for c in outs):
+            bad.append("signing out here signs the account out on every device (%s)" % (outs or "no logout sent"))
+        if page.evaluate(token):
+            bad.append("signing out left the session in the browser")
+        return bad
+    except Exception as e:
+        return bad + ["the walk stopped: %s" % str(e).splitlines()[0][:160]]
+    finally:
+        for ctx in ctxs:
+            try:
+                ctx.close()
+            except Exception:
+                pass
+
+
 def run_hand_walks(browser, base, failures):
     """The two walks above, each failure once more before it counts."""
     for path in BUTTON_PAGES:
@@ -932,6 +1034,14 @@ def run_hand_walks(browser, base, failures):
             print("  FAIL  map moves %-30s %s" % (path, one))
         if not what:
             print("  ok    map moves %s: +, -, wheel, drag" % path)
+    what = walk_stays_signed_in(browser, base)
+    if what:
+        what = walk_stays_signed_in(browser, base)
+    for one in what:
+        failures.append(("/london/totteridge-yew", "stays signed in", "desktop", one))
+        print("  FAIL  stays signed in: %s" % one)
+    if not what:
+        print("  ok    stays signed in: an open tab, two tabs, sign out here only")
     return browser
 
 

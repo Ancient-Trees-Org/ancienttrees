@@ -3163,6 +3163,9 @@
       "Itoshiro to‘g‘oni",
       "Itoshiro-damu"
     ],
+    "ivy-hatch": [
+      "Ightham"
+    ],
     "iwaki": [
       "いわき市",
       "Ivaki",
@@ -6494,6 +6497,13 @@
       "Tanger-Assilah",
       "Tangher"
     ],
+    "taormina": [
+      "Taormine",
+      "タオルミーナ",
+      "Tauromenium",
+      "Taormino",
+      "Taurmina"
+    ],
     "tarragona": [
       "Tarragone",
       "タラゴナ",
@@ -7919,6 +7929,7 @@
     "itchen-abbas": "Itchen Abbas",
     "ito": "Itō, Shizuoka",
     "itoshiro": "Itoshiro Dam",
+    "ivy-hatch": "Ightham",
     "iwaki": "Iwaki, Fukushima",
     "iwata": "Iwata, Shizuoka",
     "jachymov": "Jáchymov",
@@ -8473,6 +8484,7 @@
     "tandridge": "Tandridge",
     "tangier": "Tangier",
     "tangmere": "Tangmere",
+    "taormina": "Taormina",
     "tarragona": "Tarragona",
     "tasinge": "Tåsinge",
     "tata": "Tata, Hungary",

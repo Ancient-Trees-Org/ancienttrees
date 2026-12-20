@@ -51,6 +51,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import people  # noqa: E402  account ids as codes in public files (2026-10-19)
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import ask_hidde  # noqa: E402
 import corroborate  # noqa: E402
 import ours  # noqa: E402
 import photo_size  # noqa: E402  small files flagged for a look at who took them (2026-12-06)
@@ -963,6 +964,8 @@ def main():
                       or (outcome == "lead" and row.get("photo")
                           and any(l.get("sighting_id") == sid and not l.get("photo")
                                   for l in leads_doc["leads"]))
+                      # Hidde said it is this tree (ask_hidde.py --answer ... --yes).
+                      or (outcome == "held" and sid in ask_hidde.said_yes())
                       or (outcome in ("held", "rejected")
                           and (sid in v_sight or people.ref(row.get("user_id")) in v_user)))
             if not reopen:

@@ -2,7 +2,7 @@
  "_note": "Spanish overlay for Madrid, hand-written 2026-08-22. The English page takes 98 impressions and zero clicks over the window, so the Spanish title and meta description are the whole bet: they are written around 'arboles singulares', the legal category Spain and the Comunidad de Madrid actually use, rather than a literal rendering of 'ancient trees'. Text only: every coordinate, photo, licence and pin stays in data/cities/madrid.json.",
  "city": "Madrid",
  "title": "Árboles singulares de Madrid: 19, del Retiro al Prado",
- "meta_description": "Los 19 árboles más notables de Madrid, casi todos forasteros: el ahuehuete de El Retiro, un cedro del Himalaya, un olmo del Cáucaso. Dónde están y qué ver.",
+ "meta_description": "Los 20 árboles más notables de Madrid, casi todos forasteros: el ahuehuete de El Retiro, un cedro del Himalaya, un olmo del Cáucaso. Dónde están y qué ver.",
  "intro": "Los árboles más notables de Madrid son casi todos forasteros, traídos por jardineros reales que querían saber qué especies aguantaban los inviernos helados y los veranos secos de la meseta. Un ciprés mexicano ha sobrevivido a todos los árboles autóctonos del parque más famoso de la ciudad. Un cedro del Himalaya, un cedro del Atlas y un olmo del Cáucaso llevan aquí uno o dos siglos. Hasta la encina más antigua documentada, de las pocas autóctonas de la lista, creció en lo que era un coto real de caza. El Catálogo Regional de Árboles Singulares protege a la mayoría.",
  "question_title": "¿Cuál es el árbol más antiguo de Madrid? (edad discutida)",
  "question_meta": "El árbol más antiguo de Madrid es el Ahuehuete de El Retiro, un ciprés de Moctezuma: la tradición dice 1633, los técnicos municipales unos 200 años.",
@@ -15,7 +15,7 @@
   },
   {
    "q": "¿Dónde se ven mejor los árboles viejos de Madrid?",
-   "a": "En El Retiro, que reúne diez de los diecinueve árboles de esta lista, más que ningún otro sitio: el Ahuehuete, un cedro del Himalaya, un tejo de tres troncos y un grupo de cipreses calvos plantados dentro del estanque."
+   "a": "En El Retiro, que reúne once de los veinte árboles de esta lista, más que ningún otro sitio: el Ahuehuete, un cedro del Himalaya, un tejo de tres troncos y un grupo de cipreses calvos plantados dentro del estanque."
   },
   {
    "q": "¿Se pueden ver gratis los árboles singulares de Madrid?",
@@ -177,6 +177,13 @@
    "access": "Gratuito, parque público.",
    "how_to_recognise": "Un tronco alto, pálido y de corteza lisa que sube casi recto entre cedros oscuros y colgantes junto a un camino de grava, con la copa suelta y plateada muy por encima de la suya.",
    "story": "Un eucalipto alto, de tronco liso y blanco como el hueso, en la esquina suroeste del Retiro, cerca de la calle de Alfonso XII. Está entre cedros oscuros. El eucalipto azul catalogado del parque crece al norte del estanque grande."
+  },
+  "mad_020": {
+   "name": "El eucalipto frondoso del Retiro",
+   "species": "Eucalipto (Eucalyptus sp.)",
+   "access": "Gratuito, parque público.",
+   "how_to_recognise": "Un eucalipto enorme de copa ancha y pesada, verde grisácea, sobre gruesas ramas pálidas, con una cuerda baja alrededor de la base, en un césped entre cedros oscuros y pinos piñoneros.",
+   "story": "Un eucalipto grande en el suroeste del Retiro, con la copa por encima de los cedros y pinos piñoneros que lo rodean. Está a un corto paseo al sur del eucalipto de tronco blanco, más esbelto, cerca de la calle de Alfonso XII."
   }
  }
 }

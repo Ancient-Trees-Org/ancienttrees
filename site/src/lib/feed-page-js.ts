@@ -49,6 +49,7 @@ export function feedPageJs(S: FeedStrings, I: FeedIcons): string {
   var N = ${FEED_PAGE}, NEAR = ${NEAR_KM};
   var rows = [], cursor = null, done = false, busy = false, failed = false;
   var token = null, me = null, follows = null, people = null, here = null;
+  document.addEventListener('at:renewed', function(e) { if (token && e.detail) token = e.detail; });
   var chip = 'everyone', view = 'grid';
   var page, list, rail, more, end, note, cols = [], ncols = 0, shown = [];
   function esc(t) { return String(t == null ? '' : t)

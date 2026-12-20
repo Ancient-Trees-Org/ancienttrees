@@ -1628,6 +1628,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/ber_058-the-plane-tree-of-lichtensteinallee-d91fe474.jpg": {
+   "base": "ber_058-the-plane-tree-of-lichtensteinallee-d91fe474",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/f/f2/Naturdenkmal_Ahornbl%C3%A4ttrige_Platane_Gro%C3%9Fer_Tiergarten%2C_Lichtensteinallee_Ecke_Gro%C3%9Fer_Weg%2C_n%C3%B6rdlich_der_Spanischen_Botschaft_2024-05-09_12.jpg": {
    "base": "ber_058-the-plane-tree-of-lichtensteinallee",
    "widths": [
@@ -2272,6 +2278,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/bri_027-greenbank-cemetery-beech.jpg": {
+   "base": "bri_027-greenbank-cemetery-beech",
+   "widths": [
+    500
+   ]
+  },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/368957582/large.jpg": {
    "base": "brq_002-the-old-town-gate-oak",
    "widths": [
@@ -2688,6 +2700,24 @@
   },
   "https://ancienttrees.app/photos/cpn_001-roadside-oak-of-cape-neddick.jpg": {
    "base": "cpn_001-roadside-oak-of-cape-neddick",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/crd_006-coopers-field-turkey-oak-bute-park.jpg": {
+   "base": "crd_006-coopers-field-turkey-oak-bute-park",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/crd_008-bute-park-wellingtonia.jpg": {
+   "base": "crd_008-bute-park-wellingtonia",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/crd_011-sunken-lawn-dawn-redwood-bute-park.jpg": {
+   "base": "crd_011-sunken-lawn-dawn-redwood-bute-park",
    "widths": [
     500
    ]
@@ -4351,6 +4381,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/dre_019-the-weeping-beech-of-helfenberg-park-d8946ba8.jpg": {
+   "base": "dre_019-the-weeping-beech-of-helfenberg-park-d8946ba8",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/dre_019-the-weeping-beech-of-helfenberg-park-d8946ba8-x1.jpg": {
+   "base": "dre_019-the-weeping-beech-of-helfenberg-park-d8946ba8-x1",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/d/da/Naturdenkmal_Stiel-Eiche_Dorfplatz_Oberpoyritz_Dresden_01.jpg": {
    "base": "dre_024-the-village-square-oak-of-oberpoyritz",
    "widths": [
@@ -4822,6 +4864,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/ety_001-the-leaning-pine-of-etoy-79eae424-x1.jpg": {
+   "base": "ety_001-the-leaning-pine-of-etoy-79eae424-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/ety_001-leaning-pine-of-etoy.jpg": {
+   "base": "ety_001-leaning-pine-of-etoy",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/ext_001-shamona-creek-white-oak.jpg": {
    "base": "ext_001-shamona-creek-white-oak",
    "widths": [
@@ -5184,12 +5238,6 @@
   },
   "https://ancienttrees.app/photos/for_001-the-fortingall-yew-7fb05e54.jpg": {
    "base": "for_001-the-fortingall-yew-7fb05e54",
-   "widths": [
-    500
-   ]
-  },
-  "https://ancienttrees.app/photos/for_001-the-fortingall-yew-f2e99426.jpg": {
-   "base": "for_001-the-fortingall-yew-f2e99426",
    "widths": [
     500
    ]
@@ -7009,6 +7057,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/ivh_001-gnarled-chestnut-of-ivy-hatch.jpg": {
+   "base": "ivh_001-gnarled-chestnut-of-ivy-hatch",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/8/87/Nakakamado%27s_weeping_maple._C.jpg": {
    "base": "iwk_001-nakakamado-no-shidare-momiji",
    "widths": [
@@ -8439,6 +8493,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/lon_001-the-totteridge-yew-1b398ea6.jpg": {
+   "base": "lon_001-the-totteridge-yew-1b398ea6",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/lon_001-the-totteridge-yew-de5a4012.jpg": {
    "base": "lon_001-the-totteridge-yew-de5a4012",
    "widths": [
@@ -8471,6 +8531,12 @@
   },
   "https://ancienttrees.app/photos/lon_001-the-totteridge-yew-bb69be6b-x3.jpg": {
    "base": "lon_001-the-totteridge-yew-bb69be6b-x3",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/lon_001-the-totteridge-yew-1b398ea6-x1.jpg": {
+   "base": "lon_001-the-totteridge-yew-1b398ea6-x1",
    "widths": [
     500
    ]
@@ -8579,6 +8645,12 @@
   },
   "https://ancienttrees.app/photos/lon_014-the-marylebone-elm.jpg": {
    "base": "lon_014-the-marylebone-elm",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/lon_014-the-marylebone-elm-c1329a9b.jpg": {
+   "base": "lon_014-the-marylebone-elm-c1329a9b",
    "widths": [
     500
    ]
@@ -9057,6 +9129,30 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/lon_093-woodland-oak-barnes-common.jpg": {
+   "base": "lon_093-woodland-oak-barnes-common",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/lon_093-the-woodland-oak-of-barnes-common-a6061f31-x1.jpg": {
+   "base": "lon_093-the-woodland-oak-of-barnes-common-a6061f31-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/lon_093-the-woodland-oak-of-barnes-common-a6061f31-x2.jpg": {
+   "base": "lon_093-the-woodland-oak-of-barnes-common-a6061f31-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/lon_093-the-woodland-oak-of-barnes-common-a6061f31-x3.jpg": {
+   "base": "lon_093-the-woodland-oak-of-barnes-common-a6061f31-x3",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/9/9c/LAHCM_19_-_Moreton_Bay_Fig_Tree_%28Los_Angeles%2C_California%29.jpg": {
    "base": "lax_003-the-moreton-bay-fig-at-st-johns-presbyterian-chu",
    "widths": [
@@ -9321,6 +9417,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/mad_001-the-ahuehuete-of-the-parterre-5c5b9ca0.jpg": {
+   "base": "mad_001-the-ahuehuete-of-the-parterre-5c5b9ca0",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/f/f2/Ahuehuete_porte.JPG": {
    "base": "mad_001-the-ahuehuete-of-the-parterre",
    "widths": [
@@ -9389,6 +9491,12 @@
   },
   "https://ancienttrees.app/photos/mad_019-white-trunked-eucalyptus-of-the-retiro.jpg": {
    "base": "mad_019-white-trunked-eucalyptus-of-the-retiro",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mad_020-broad-eucalyptus-of-the-retiro.jpg": {
+   "base": "mad_020-broad-eucalyptus-of-the-retiro",
    "widths": [
     500
    ]
@@ -9973,6 +10081,12 @@
   },
   "https://ancienttrees.app/photos/mel_027-the-montezuma-cypress-of-fern-gully.jpg": {
    "base": "mel_027-the-montezuma-cypress-of-fern-gully",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mel_028-the-english-oak-of-the-abbotsford-convent-1cc034c2.jpg": {
+   "base": "mel_028-the-english-oak-of-the-abbotsford-convent-1cc034c2",
    "widths": [
     500
    ]
@@ -11296,12 +11410,6 @@
   },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/501853958/original.jpeg": {
    "base": "oak_002-eucalyptus-grove-uc-berkeley",
-   "widths": [
-    500
-   ]
-  },
-  "https://ancienttrees.app/photos/okv_001-the-heritage-white-oak-of-bronte-creek.jpg": {
-   "base": "okv_001-the-heritage-white-oak-of-bronte-creek",
    "widths": [
     500
    ]
@@ -12739,12 +12847,6 @@
     500
    ]
   },
-  "https://ancienttrees.app/photos/rlg_001-dughall-mor-and-the-reelig-glen-giants-691e83b3.jpg": {
-   "base": "rlg_001-dughall-mor-and-the-reelig-glen-giants-691e83b3",
-   "widths": [
-    500
-   ]
-  },
   "https://ancienttrees.app/photos/rgb_006-the-bildeiche-at-h-henhof.jpg": {
    "base": "rgb_006-the-bildeiche-at-h-henhof",
    "widths": [
@@ -13032,6 +13134,12 @@
   },
   "https://ancienttrees.app/photos/rot_017-the-wilhelmina-chestnut-of-noordereiland.jpg": {
    "base": "rot_017-the-wilhelmina-chestnut-of-noordereiland",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/rot_019-wingnut-statensingel.jpg": {
+   "base": "rot_019-wingnut-statensingel",
    "widths": [
     500
    ]
@@ -14280,6 +14388,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/syd_012-children-s-fig-cbb070b7.jpg": {
+   "base": "syd_012-children-s-fig-cbb070b7",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/syd_012-children-s-fig-ab5c517e.jpg": {
+   "base": "syd_012-children-s-fig-ab5c517e",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/syd_017-strangler-fig-royal-botanic-garden.jpg": {
    "base": "syd_017-strangler-fig-royal-botanic-garden",
    "widths": [
@@ -14292,6 +14412,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/syd_017-strangler-fig-royal-botanic-garden-8d8363bc.jpg": {
+   "base": "syd_017-strangler-fig-royal-botanic-garden-8d8363bc",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/syd_017-strangler-fig-royal-botanic-garden-4e3cf7ba.jpg": {
+   "base": "syd_017-strangler-fig-royal-botanic-garden-4e3cf7ba",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/syd_018-altissima-fig-royal-botanic-garden.jpg": {
    "base": "syd_018-altissima-fig-royal-botanic-garden",
    "widths": [
@@ -14300,6 +14432,18 @@
   },
   "https://ancienttrees.app/photos/syd_018-altissima-fig-royal-botanic-garden-1334f724.jpg": {
    "base": "syd_018-altissima-fig-royal-botanic-garden-1334f724",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/syd_018-altissima-fig-royal-botanic-garden-2d7b0ad3.jpg": {
+   "base": "syd_018-altissima-fig-royal-botanic-garden-2d7b0ad3",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/syd_018-altissima-fig-royal-botanic-garden-9dca60d9.jpg": {
+   "base": "syd_018-altissima-fig-royal-botanic-garden-9dca60d9",
    "widths": [
     500
    ]
@@ -14322,6 +14466,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/syd_019-black-booyong-royal-botanic-garden-f9652e4a.jpg": {
+   "base": "syd_019-black-booyong-royal-botanic-garden-f9652e4a",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/syd_019-black-booyong-royal-botanic-garden-e6b3b16a.jpg": {
+   "base": "syd_019-black-booyong-royal-botanic-garden-e6b3b16a",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/syd_020-weeping-lilly-pilly-palm-grove.jpg": {
    "base": "syd_020-weeping-lilly-pilly-palm-grove",
    "widths": [
@@ -14330,6 +14486,12 @@
   },
   "https://ancienttrees.app/photos/syd_020-weeping-lilly-pilly-palm-grove-893152f3.jpg": {
    "base": "syd_020-weeping-lilly-pilly-palm-grove-893152f3",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/syd_020-weeping-lilly-pilly-palm-grove-6f990466.jpg": {
+   "base": "syd_020-weeping-lilly-pilly-palm-grove-6f990466",
    "widths": [
     500
    ]
@@ -14475,6 +14637,12 @@
     1000
    ]
   },
+  "https://ancienttrees.app/photos/tao_001-stone-pine-over-the-taormina-terrace.jpg": {
+   "base": "tao_001-stone-pine-over-the-taormina-terrace",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/0/0a/Pl%C3%A0tan_de_la_Pla%C3%A7a_de_la_Riera_de_Gai%C3%A0_2.jpg": {
    "base": "tgn_001-the-plane-of-the-riera-de-gaia-square",
    "widths": [
@@ -14591,6 +14759,18 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/8/8e/At_Tenerife_2023_359.jpg": {
    "base": "tfe_006-drago-del-cristo",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/tfe_010-dragon-tree-of-sitio-litre.jpg": {
+   "base": "tfe_010-dragon-tree-of-sitio-litre",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/tfe_010-the-dragon-tree-of-sitio-litre-3b74d608-x1.jpg": {
+   "base": "tfe_010-the-dragon-tree-of-sitio-litre-3b74d608-x1",
    "widths": [
     500
    ]

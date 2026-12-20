@@ -1,0 +1,22 @@
+---
+// "Did you take this photo yourself?" Asked only when a chosen picture looks like
+// a screenshot: plain bands of one colour on two opposite edges, what a phone
+// draws around a photograph in its album (Hidde, 2026-12-20: "kunnen we het niet
+// verder automatiseren?", "Ja, doe het"). A yes trims the bands and the photograph
+// goes on as usual; anything else and it is not sent. The finding and the trimming
+// are in lib/image-downsize-js.ts. The same question in the apps:
+// Kit/ScreenshotBars.swift and ui/ScreenshotBars.kt. CONVENTIONS.md, "Asking
+// whether somebody took the photograph".
+import Sheet from "./Sheet.astro";
+import { ui } from "../lib/i18n";
+const { lang = "en" } = Astro.props as { lang?: string };
+const U = ui(lang);
+---
+<Sheet lang={lang} id="own-photo" aria-labelledby="own-photo-h">
+  <h3 class="at-sheet-h" id="own-photo-h">{U.ownPhotoTitle}</h3>
+  <p class="at-sheet-p">{U.ownPhotoBody}</p>
+  <div class="at-sheet-btns">
+    <button type="button" class="sheet-b sheet-b--primary" data-own-yes>{U.ownPhotoYes}</button>
+    <button type="button" class="sheet-b sheet-b--secondary" data-own-no>{U.ownPhotoNo}</button>
+  </div>
+</Sheet>

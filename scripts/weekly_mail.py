@@ -612,6 +612,55 @@ def ga_taps(day):
     return {r[0]: int(float(r[1])) for r in rows or []}
 
 
+def spots_line(rows):
+    """["2026-12-25/best", ...] -> "3 (best 2, all 1)"."""
+    n = {}
+    for r in rows:
+        spot = r.split("/")[-1]
+        n[spot] = n.get(spot, 0) + 1
+    return str(len(rows)) + (" (" + ", ".join(f"{k} {v}" for k, v in sorted(n.items(), key=lambda x: -x[1])) + ")" if n else "")
+
+
+THEN = {"tree_opened": "trees opened", "tree_saved": "trees saved", "directions": "asked for directions"}
+THEN_MINUTES = 30
+
+
+def app_lines(opens, acts):
+    """`opens` = [(install, spot, at)] of mail_open, `acts` = [(install, event,
+    at)]: what those phones did in the half hour after. Counts of phones and
+    taps, no names; only app versions from after 2026-12-20 send mail_open."""
+    out = ["opened in the app       " + spots_line([s for _, s, _ in opens]) + f" on {len({i for i, _, _ in opens})} phones"]
+    span = datetime.timedelta(minutes=THEN_MINUTES)
+    hit = [e for i, e, at in acts if any(i == j and when(t) <= when(at) <= when(t) + span for j, _, t in opens)]
+    return out + ["  in the half hour after " + ", ".join(f"{hit.count(k)} {v}" for k, v in THEN.items())] if opens else out
+
+
+def app_taps(day):
+    """mail_open and what followed, from PostHog (Kit/Measure.swift, Measure.kt)."""
+    import daily_digest as dd
+    import posthog
+    key = posthog.read_key()
+    project = dd._ph_project(key)[0] if key else None
+    if not project:
+        return None
+    ours = dd._ph_ours()[0]
+    window = (f"timestamp >= toDateTime('{day} 00:00:00') AND timestamp < toDateTime('{day} 00:00:00') + INTERVAL 8 DAY"
+              + (f" AND {ours}" if ours else ""))
+    mail = f"event = 'mail_open' AND properties.issue = '{day}'"
+    opens = dd._posthog(f"SELECT distinct_id, properties.spot, toString(timestamp) FROM events WHERE {mail} AND {window} LIMIT 10000", key, project)
+    names = ", ".join(f"'{k}'" for k in THEN)
+    acts = dd._posthog(f"SELECT distinct_id, event, toString(timestamp) FROM events WHERE event IN ({names}) AND {window} "
+                       f"AND distinct_id IN (SELECT distinct_id FROM events WHERE {mail}) LIMIT 50000", key, project) if opens else []
+    return opens, acts
+
+
+def strangers(sent, ours=None):
+    """Our own accounts get the mail too, and their hearts are not a result."""
+    if ours is None:
+        from ours import is_ours as ours
+    return [r for r in sent if not ours(r["user"])]
+
+
 def tally(sent, first, best, seen, off, plus, taps, week_end):
     """The lines of --report, from plain rows, so the sum can be tested.
     `seen` = {"hearts"|"saves"|"visits": [(user, tree, at)]}; only what a
@@ -637,7 +686,7 @@ def report(key, day):
     """What one issue did in the seven days after it. No open or click
     tracking: nobody is followed, the counts are what people did with the trees."""
     it, log = load(issue_file(day), None), load(SENT, {"sent": []})["sent"]
-    sent = [r for r in log if r["issue"] == day]
+    sent = strangers([r for r in log if r["issue"] == day])
     if not it or not sent:
         return f"weekly mail: nothing sent for {day} on this machine (private_store.py pull first)"
     start = min(when(r["at"]) for r in sent)
@@ -656,7 +705,14 @@ def report(key, day):
         print(f"weekly mail: Google Analytics did not answer ({type(x).__name__})")
         taps = None
     first = not any(r["issue"] < day for r in log)
-    return "\n".join([f"Weekly tree mail of {day}, seven days"] + tally(sent, first, it["best"], seen, off, plus, taps, end))
+    web = [r["detail"] for r in rows("/rest/v1/events?select=detail,created_at&name=eq.mail_arrived&detail=like." + day + "/*") if when(r["created_at"]) <= end]
+    try:
+        app = app_taps(day)
+        app = app_lines(*app) if app else ["opened in the app       not readable here"]
+    except Exception as x:  # noqa: BLE001
+        app = [f"opened in the app       PostHog did not answer ({type(x).__name__})"]
+    return "\n".join([f"Weekly tree mail of {day}, seven days"] + tally(sent, first, it["best"], seen, off, plus, taps, end)
+                     + ["arrived on the website  " + spots_line(web) + " (everybody, counted since 2026-12-21)"] + app)
 
 
 def main(argv=None):

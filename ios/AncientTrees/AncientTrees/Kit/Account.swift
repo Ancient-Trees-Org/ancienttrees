@@ -699,7 +699,11 @@ public final class Account {
     /// leaving: a failure here costs nothing they can see.
     public static func revoke(_ session: Session) async {
         guard !session.accessToken.isEmpty else { return }
-        let r = Supa.request("/auth/v1/logout", token: session.accessToken)
+        // scope=local: this phone only. Supabase's default ends EVERY session of
+        // the account, so signing out here signed the website and the other
+        // phone out within the hour (Hidde, 2026-12-20: "ik moet voor me gevoel
+        // vaak inloggen").
+        let r = Supa.request("/auth/v1/logout?scope=local", token: session.accessToken)
         _ = try? await Net.data(for: r)
     }
 

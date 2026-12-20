@@ -1,5 +1,19 @@
 # Decisions
 
+## 2026-12-20 Every proposal first answers: is it needed, and is it the convention?
+
+Hidde doubted "0 crashes" on the new builds. The check showed that a crash only reaches us when the app is opened again, and Claude proposed a new measurement in both apps. He asked "is dat nodig en wat conventie is om te doen?". It was neither: Google's and Apple's own crash figures exist and had not been looked at. Then: "kunnen we iets in jouw hoofd bouwen dat je altijd als je wat voorstelt om te bouwen deze vraag aan jezelf stelt zodat we geen onnodige complexiteit toevoegen?". It is one line in CLAUDE.md (How to work, Design-time checks), on purpose without a script or hook.
+
+## 2026-12-20: readers whose trees are spread over places are left alone
+
+Eighteen readers have three or more live trees but fewer than three in any one place. Asked whether they should get a mail asking which city they would like to look after, Hidde said: "nee die 18 mag je met rust laten". So no such mail is built or proposed again. The full question stays for three trees in one place.
+
+## 2026-12-18: a place can have several ambassadors, and the mails ask for them
+
+Hidde read a list of the most active readers and was surprised how many had no badge. Five of the strongest (two in Copenhagen, one each in London, Melbourne and Paris) had never been asked for the city where they are most active. The invitation dated from 2026-10-02 ("whenever someone adds something to a city we dont have a ambassador for"); on 2026-10-27 he allowed a second ambassador, the page got its button, and the mails were left behind on purpose. Nothing listed who was skipped. Hidde: "cities can have multiple ambassadors so fix that ruling". Now a held place takes another ambassador.
+
+The same afternoon he asked about Tathiana, who had put four trees in Florianópolis on the map and had been asked in one P.S. line on her first day: "waarom hebben we iemand die 6 fotos van een stad heeft toegeveogd niet een serieuze ask gedaan? het systeem moet beter". Measured that day: 282 readers had been asked only in the P.S. and 13 of them had a badge; the P.S. was recorded as the invitation, so nothing later ever asked again. Among the P.S. people with three or more trees 4 of 18 had a badge, with one or two trees 9 of 264: the people worth asking are the ones with several trees. So from three live trees in a place the mail carries the full question (what they did, then the question, no other ask), whether or not a P.S. went before. One full question per person in 60 days. Whether the full question gets more yeses is not known yet: of 12 separate invitations since 12-01, 2 had a badge, and most were a day old. A no is now recorded on the invitation (`--declined`); until then it stood only in prose.
+
 ## 2026-12-18: the scripts look at the photographs too, on every route
 
 Hidde found the Elephant-Trunk Fig of Tilaran with a banded screenshot in its gallery, then: "how come so many things went wrong?", "what do we have to improve on the system?", and on the four checks proposed, "Yes, do it all". Four gaps had lined up: the judge noted the bands on the further photographs and not on the main one; the further photographs (2026-11-26) and the lead swaps (2026-12-03) never went through the same-tree check that readers' photographs of our trees got; the same picture led the fig next door and nothing compared the two; and the screenshot and same-tree rules were never run over the pages already live.

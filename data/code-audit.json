@@ -2042,7 +2042,8 @@
    "status": "open",
    "found_by": "reader",
    "reader_line": "the number of trees shown for a place now stays the same each time you look",
-   "test": "ios WalkFindingsTests.testATreeThePhoneDoesNotHaveYetIsNotLinked (a published tree not yet in the phone's feed was placed by the nearest tree of ours at any distance, Perth for Toodyay; likely cause, symptom not reproduced on a device, so left open until the reader confirms)"
+   "test": "ios WalkFindingsTests.testATreeThePhoneDoesNotHaveYetIsNotLinked (a published tree not yet in the phone's feed was placed by the nearest tree of ours at any distance, Perth for Toodyay; likely cause, symptom not reproduced on a device, so left open until the reader confirms)",
+   "cause": "Found 2026-12-20: the reader is on Android and the map's strip counts the trees in view. On that day Perth had 13 trees and the only other tree within 200 km was their own in Toodyay, 72 km out, so a wider map said 14. Since 6f630db97 (on main 2026-12-17, not in a released Android build; 16 is the newest) a searched place reads '14 trees in Perth' at any zoom. A map moved by hand still shows the bare count, Hidde's choice of 2026-10-13, so the number can still change for them. Open until he says whether that is enough."
   },
   {
    "id": "ESC-2026-12-15-on-the-map-a-click-on-the-search-field-o",
@@ -2285,6 +2286,42 @@
    "found_by": "hidde",
    "test": "scripts/test_photo_checks.py",
    "fixed_in": "697bd2f21"
+  },
+  {
+   "id": "ESC-2026-12-20-the-share-button-is-invisible-to-anyone-",
+   "surface": "WEB",
+   "kind": "BUG",
+   "file": "site/src/components/ShareButton.astro:22",
+   "summary": "The share button is invisible to anyone with an ad blocker that hides social buttons",
+   "first_seen": "2026-12-20",
+   "status": "fixed",
+   "found_by": "hidde",
+   "test": "scripts/qa.py check_no_control_wears_a_name_ad_blockers_hide",
+   "fixed_in": "1b27e38f1"
+  },
+  {
+   "id": "ESC-2026-12-20-a-tab-open-for-over-an-hour-asks-a-signe",
+   "surface": "WEB",
+   "kind": "BUG",
+   "file": "site/src/lib/signin-js.ts",
+   "summary": "A tab open for over an hour asks a signed-in person to sign in, and signing out on one device signs the account out on all",
+   "first_seen": "2026-12-20",
+   "status": "fixed",
+   "found_by": "hidde",
+   "test": "scripts/pagecheck.py walk_stays_signed_in",
+   "fixed_in": "444462605"
+  },
+  {
+   "id": "ESC-2026-12-20-android-a-busy-server-or-a-hotel-s-wifi-",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "android/app/src/main/java/app/ancienttrees/account/Account.kt",
+   "summary": "Android: a busy server or a hotel's wifi page signs the phone out (any 4xx counted as a refusal)",
+   "first_seen": "2026-12-20",
+   "status": "fixed",
+   "found_by": "hidde",
+   "test": "android/app/src/test/java/app/ancienttrees/account/AccountTest.kt onlyTheServersOwnNoEndsASession",
+   "fixed_in": "444462605"
   }
  ]
 }

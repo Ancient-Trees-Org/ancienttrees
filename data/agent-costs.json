@@ -1,6 +1,16 @@
 {
   "note": "Token cost per agent pass, as each pass reported it. Recorded so the daily retro has something to measure instead of an impression. 'trees' is what reached data/cities, not what the pass drafted.",
   "days": {
+    "2026-12-20": [
+      {
+        "date": "2026-12-20",
+        "kind": "scout",
+        "target": "night run 15:34 window, ladder walk",
+        "tokens": 0,
+        "trees": 0,
+        "note": "Session work, no agent dispatched. Notes read, health checked, nothing on the ladder to write; 33 small photo copies made."
+      }
+    ],
     "2026-12-19": [
       {
         "date": "2026-12-19",

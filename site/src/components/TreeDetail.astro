@@ -15,13 +15,14 @@
 // never which block: the grid in style.css (.tree-page) places them.
 //
 // The internal links Contract A asks for live in the page itself: the
-// breadcrumb, city and country under the name, the species row, the park under
-// the address, the nearby trees and the two lists.
+// city and country under the name, the species row, the park under the address,
+// the nearby trees and the two lists. No breadcrumb above the name: it said the
+// same city and country twice (Hidde, 2026-12-20); BreadcrumbList stays in the
+// schema.
 //
 // Both tree templates build their data and hand it here, so a control added to
 // this file reaches every language by construction, which is the fault
 // check_every_language_gets_the_same_controls() in qa.py exists to catch.
-import Breadcrumbs from "./Breadcrumbs.astro";
 import PhotoFigure from "./PhotoFigure.astro";
 import { OPEN_APP_URL } from "../lib/site-config";
 import AddPhoto from "./AddPhoto.astro";
@@ -68,7 +69,6 @@ interface Props {
   cityUrl: string;
   /** False for a one-tree place: its name is text, not a link. */
   cityHasPage: boolean;
-  crumbs: [string, string | null][];
   canonical: string;
   shots: any[];
   nearby: { name: string; url: string; meta: string; photo?: string | null }[];
@@ -122,7 +122,6 @@ const google = `https://www.google.com/maps/dir/?api=1&destination=${loc.latitud
 // with its card open, as the city map does (map.ts reads #tree=, 2026-11-26).
 const expandUrl = `${p.cityUrl.split("#")[0]}#tree=${encodeURIComponent(tree.id)}`;
 const movedTemplate = U.pinMoved(987654).replace("987654", "{m}");
-const visibleCrumbs = p.crumbs.slice(0, -1);
 // A PORTRAIT OR SQUARE LEAD on a desktop stands beside the facts at its own
 // shape instead of being cut into the wide strip (Hidde, 2026-10-13, on the
 // Munch-eika: "portrait trees really come out bad on desktop"; option A of the
@@ -187,9 +186,6 @@ const OWN_WORDS = new Set(["tdy_001"]);
 ---
 <main class:list={["content-page", "td-page", "tree-page", { "td-tall": tall, "td-nophoto-page": noPhoto, "has-seasons": seasonal }]}
   style={tall ? `--td-ar:${tallAr.toFixed(4)}` : undefined}>
-  {/* WHERE YOU ARE, a thin row (AllTrails' trail page on mobile web). */}
-  <div class="td-top"><Breadcrumbs items={visibleCrumbs} /></div>
-
   {/* THE PICTURE. Nothing but the photograph, the one control that asks for
       another, and the map in its corner, at every width since 2026-12-17
       (Hidde: "de kaart kan ook altijd op deze plek blijven"). */}

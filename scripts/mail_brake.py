@@ -87,7 +87,8 @@ def fetch(key, since, get=_get):
                 return rows
             to = e.get("to") or []
             rows.append({"to": [t.lower() for t in (to if isinstance(to, list) else [to])],
-                         "event": e.get("last_event") or "", "at": at})
+                         "event": e.get("last_event") or "", "at": at,
+                         "subject": e.get("subject") or "", "id": e.get("id")})
         if not data or not page.get("has_more"):
             return rows
         after = data[-1].get("id")
@@ -189,13 +190,25 @@ def main():
     if "--bounced" in sys.argv:
         out = [{"to": r["to"], "event": r["event"],
                 "at": r["at"].isoformat() if r["at"] else None}
-               for r in rows if r["event"] in ("bounced", "complained")]
+               for r in rows if r["event"] in ("bounced", "complained", "suppressed")]
+        # What happened to mail to OUR OWN accounts, whatever it was
+        # (2026-12-20: Hidde missed the weekly mail on one of his addresses).
+        try:
+            import people
+            import weekly_mail
+            from ours import is_ours
+            own = {a.lower() for u, a in weekly_mail.addresses(people.service_key()).items() if is_ours(u)}
+            mine = [{"to": r["to"], "event": r["event"], "subject": r["subject"], "id": r["id"],
+                     "at": r["at"].isoformat() if r["at"] else None} for r in rows if set(r["to"]) & own]
+        except Exception as x:  # noqa: BLE001  the bounces are the point
+            print(f"mail brake: our own accounts not read ({type(x).__name__})")
+            mine = []
         path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
                             "data", "outreach-bounced.json")
         with open(path, "w", encoding="utf-8") as fh:
             json.dump({"read": datetime.datetime.now(datetime.timezone.utc).isoformat(),
-                       "rows": out}, fh, ensure_ascii=False, indent=1)
-        print(f"mail brake: {len(out)} bounced or complained written to data/outreach-bounced.json")
+                       "rows": out, "ours": mine}, fh, ensure_ascii=False, indent=1)
+        print(f"mail brake: {len(out)} bounced, complained or suppressed (held back by Resend after an earlier bounce) written to data/outreach-bounced.json")
     reason = judge(rows)
     print("verdict: " + (f"STOP, {reason}" if reason else "go"))
     return 1 if reason else 0

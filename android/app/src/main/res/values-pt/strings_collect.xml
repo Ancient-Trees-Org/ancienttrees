@@ -107,4 +107,8 @@
     <string name="cf_unsure_card_sub">Vamos descobrir pela tua foto.</string>
     <string name="cf_tells_apart">Algo que a distinga?</string>
     <string-array name="cf_count"><item>Duas</item><item>Três</item><item>Quatro</item><item>Cinco</item></string-array>
+    <string name="own_photo_title">Foste tu que tiraste esta foto?</string>
+    <string name="own_photo_body">Parece uma captura de ecrã. Só podemos usar fotos tiradas por ti.</string>
+    <string name="own_photo_yes">Sim, fui eu</string>
+    <string name="own_photo_no">Não</string>
 </resources>

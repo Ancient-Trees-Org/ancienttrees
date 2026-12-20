@@ -111,6 +111,7 @@ final class ScreenDepthTests: XCTestCase {
         check(HighlightCard.self)
         check(HomeView.self)
         check(IndexView.self)
+        check(LibraryPicker.self)
         check(LoadingBlock.self)
         check(LocationOffChip.self)
         check(MapInset.self)

@@ -107,4 +107,8 @@
     <string name="cf_unsure_card_sub">写真から私たちが確認します。</string>
     <string name="cf_tells_apart">見分けるための特徴は？</string>
     <string-array name="cf_count"><item>2</item><item>3</item><item>4</item><item>5</item></string-array>
+    <string name="own_photo_title">この写真はご自身で撮影しましたか？</string>
+    <string name="own_photo_body">スクリーンショットのようです。掲載できるのは、ご自身で撮影した写真だけです。</string>
+    <string name="own_photo_yes">はい、自分で撮りました</string>
+    <string name="own_photo_no">いいえ</string>
 </resources>

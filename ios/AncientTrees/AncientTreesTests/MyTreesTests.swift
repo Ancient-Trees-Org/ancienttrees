@@ -826,7 +826,7 @@ struct WhenPermissionIsRefused {
         let asset = CLLocation(latitude: 52.3731, longitude: 4.8922)
         let exif = CLLocationCoordinate2D(latitude: 41.9028, longitude: 12.4964)
 
-        let got = LibraryPicker.coordinate(assetLocation: asset, exif: exif)
+        let got = LibrarySheet.coordinate(assetLocation: asset, exif: exif)
 
         #expect(got?.latitude == 52.3731,
                 "the file's own block won over the library's record")
@@ -836,14 +836,14 @@ struct WhenPermissionIsRefused {
     /// asset cannot be read, and the file sometimes still says.
     @Test func exifAnswersWhenTheAssetCannot() {
         let exif = CLLocationCoordinate2D(latitude: 41.9028, longitude: 12.4964)
-        let got = LibraryPicker.coordinate(assetLocation: nil, exif: exif)
+        let got = LibrarySheet.coordinate(assetLocation: nil, exif: exif)
         #expect(got?.latitude == 41.9028)
     }
 
     /// And neither knowing is ordinary rather than an error. A screenshot, a
     /// download, anything through a messenger.
     @Test func nothingKnowsWhereItWasTaken() {
-        #expect(LibraryPicker.coordinate(assetLocation: nil, exif: nil) == nil)
+        #expect(LibrarySheet.coordinate(assetLocation: nil, exif: nil) == nil)
     }
 
     @Test func gpsBlockIsReadWithItsHemispheres() {
@@ -855,7 +855,7 @@ struct WhenPermissionIsRefused {
                 kCGImagePropertyGPSLongitudeRef: "E",
             ] as [CFString: Any]
         ]
-        let got = LibraryPicker.exifCoordinate(in: south)
+        let got = LibrarySheet.exifCoordinate(in: south)
         #expect(got?.latitude == -33.9249, "a southern latitude came back positive")
         #expect(got?.longitude == 18.4241)
     }
@@ -869,20 +869,20 @@ struct WhenPermissionIsRefused {
                 kCGImagePropertyGPSLongitude: 0.0,
             ] as [CFString: Any]
         ]
-        #expect(LibraryPicker.exifCoordinate(in: zeroed) == nil)
+        #expect(LibrarySheet.exifCoordinate(in: zeroed) == nil)
     }
 
     /// The Photos asset can carry the same cleared 0,0 (an imported file):
     /// it is no place either, and the EXIF fallback may still give one.
     @Test func anAssetAtNullIslandIsNotACoordinate() {
         let zero = CLLocation(latitude: 0, longitude: 0)
-        #expect(LibraryPicker.coordinate(assetLocation: zero, exif: nil) == nil)
+        #expect(LibrarySheet.coordinate(assetLocation: zero, exif: nil) == nil)
         let exif = CLLocationCoordinate2D(latitude: 51.5, longitude: -0.1)
-        #expect(LibraryPicker.coordinate(assetLocation: zero, exif: exif)?.latitude == 51.5)
+        #expect(LibrarySheet.coordinate(assetLocation: zero, exif: exif)?.latitude == 51.5)
     }
 
     @Test func noGpsBlockAtAll() {
-        #expect(LibraryPicker.exifCoordinate(in: [:]) == nil)
+        #expect(LibrarySheet.exifCoordinate(in: [:]) == nil)
     }
 
     /// The log keeps the day the photograph was taken, not the day it was
