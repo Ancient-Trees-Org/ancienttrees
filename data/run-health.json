@@ -2,36 +2,6 @@
  "note": "One record per night run, written by the workflow's own Run health step, never by the run. A run cannot leave this empty by giving up, which is the entire point: on 2026-08-15 four runs ended after nine minutes of a sixty minute window and left no trace at all. 'denials' counts commands the allowlist refused; it read 4 to 25 until 2026-08-15 and has returned null since, because the SDK key it reads went away. Treat a null as a broken instrument, not a zero.",
  "runs": [
   {
-   "started": "2026-10-09T05:34:31+00:00",
-   "date": "2026-10-09",
-   "run_id": "37889182136",
-   "minutes": 6.2,
-   "minutes_basis": "measured",
-   "attempts": 4,
-   "turns": 69,
-   "denials": 10,
-   "denials_source": "permission_denials: Bash(cat), Bash(curl ; echo ; ls ; curl ...), Bash(curl ; python3 ; import ; for ...), Bash(for ; do ; curl | sed ...), Bash(for ; do ; python3 ; import ...), Bash(python3 ; grep | ? | tail), Bash(python3 | python3 ; import ; import ...), Bash(python3 | tail ; python3 ; wc ...), Bash(rm && cat ; ? ; ? ...)",
-   "ended": "success",
-   "tokens": 1213760,
-   "claims_held": [
-    "lisbon"
-   ],
-   "commits": 7,
-   "cities_touched": 2,
-   "cities": [
-    {
-     "city": "lisbon",
-     "trees": 0
-    },
-    {
-     "city": "singapore",
-     "trees": 0
-    }
-   ],
-   "trees": 0,
-   "logged": true
-  },
-  {
    "started": "2026-10-09T17:00:21+00:00",
    "date": "2026-10-09",
    "run_id": "37963098070",
@@ -14140,6 +14110,26 @@
    "trees": 0,
    "logged": true,
    "other_files": 5
+  },
+  {
+   "started": "2026-12-20T22:33:06+00:00",
+   "date": "2026-12-20",
+   "run_id": "50688732068",
+   "minutes": 4.5,
+   "minutes_basis": "measured",
+   "attempts": 4,
+   "turns": 67,
+   "denials": 1,
+   "denials_source": "permission_denials: Bash(sed && git && git && git)",
+   "ended": "success",
+   "tokens": 713405,
+   "claims_held": [],
+   "commits": 8,
+   "cities_touched": 0,
+   "cities": [],
+   "trees": 0,
+   "logged": true,
+   "other_files": 3
   }
  ],
  "schedule_changes": [
