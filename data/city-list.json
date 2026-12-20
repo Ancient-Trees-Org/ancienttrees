@@ -28,19 +28,19 @@
    "trees": 63
   },
   {
-   "city": "Berlin",
-   "country": "Germany",
-   "slug": "berlin",
-   "status": "published",
-   "trees": 63
-  },
-  {
    "city": "Malaga",
    "country": "Spain",
    "slug": "malaga",
    "status": "published",
    "demand_views_90d": 117780,
    "trees": 10
+  },
+  {
+   "city": "Berlin",
+   "country": "Germany",
+   "slug": "berlin",
+   "status": "published",
+   "trees": 63
   },
   {
    "city": "Munich",
@@ -131,7 +131,7 @@
    "country": "Italy",
    "slug": "rome",
    "status": "published",
-   "trees": 34
+   "trees": 35
   },
   {
    "city": "Turin",
@@ -196,22 +196,6 @@
    "trees": 11
   },
   {
-   "city": "Porto",
-   "country": "Portugal",
-   "slug": "porto",
-   "status": "published",
-   "demand_views_90d": 120415,
-   "trees": 32
-  },
-  {
-   "city": "Oslo",
-   "country": "Norway",
-   "slug": "oslo",
-   "status": "published",
-   "demand_views_90d": 181113,
-   "trees": 10
-  },
-  {
    "city": "Tokyo",
    "country": "Japan",
    "slug": "tokyo",
@@ -228,6 +212,14 @@
    "trees": 12
   },
   {
+   "city": "Oslo",
+   "country": "Norway",
+   "slug": "oslo",
+   "status": "published",
+   "demand_views_90d": 181113,
+   "trees": 10
+  },
+  {
    "city": "Dublin",
    "country": "Ireland",
    "slug": "dublin",
@@ -241,6 +233,14 @@
    "status": "pending",
    "demand_views_90d": null,
    "trees": 0
+  },
+  {
+   "city": "Porto",
+   "country": "Portugal",
+   "slug": "porto",
+   "status": "published",
+   "demand_views_90d": 120415,
+   "trees": 32
   },
   {
    "city": "Sintra",
@@ -586,13 +586,6 @@
    "trees": 6
   },
   {
-   "city": "Dordrecht",
-   "country": "Netherlands",
-   "slug": "dordrecht",
-   "status": "published",
-   "trees": 17
-  },
-  {
    "city": "Eindhoven",
    "country": "Netherlands",
    "slug": "eindhoven",
@@ -868,7 +861,7 @@
    "country": "Hungary",
    "slug": "budapest",
    "status": "published",
-   "trees": 13
+   "trees": 16
   },
   {
    "city": "Tallinn",
@@ -1082,6 +1075,13 @@
    "status": "published",
    "demand_views_90d": null,
    "trees": 7
+  },
+  {
+   "city": "Dordrecht",
+   "country": "Netherlands",
+   "slug": "dordrecht",
+   "status": "published",
+   "trees": 17
   },
   {
    "city": "Thessaloniki",
@@ -1543,7 +1543,7 @@
    "slug": "chadds-ford",
    "status": "published",
    "demand_views_90d": null,
-   "trees": 1
+   "trees": 5
   },
   {
    "city": "Chapel Hill, North Carolina",

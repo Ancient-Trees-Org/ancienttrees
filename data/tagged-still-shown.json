@@ -1,9 +1,9 @@
 {
  "generated": "scripts/tagged_shown.py",
  "since": "2026-11-01",
- "google_data_through": "2026-12-18",
- "tagged_pages_shown": 1058,
- "impressions": 4529,
+ "google_data_through": "2026-12-19",
+ "tagged_pages_shown": 1057,
+ "impressions": 4520,
  "clicks": 96,
  "pages": [
   {
@@ -2362,20 +2362,6 @@
    ],
    "first_day": "2026-11-01",
    "last_day": "2026-11-03"
-  },
-  {
-   "path": "/budapest",
-   "impressions": 9,
-   "clicks": 0,
-   "days": [
-    "2026-11-01",
-    "2026-11-02",
-    "2026-11-03",
-    "2026-11-08",
-    "2026-11-22"
-   ],
-   "first_day": "2026-11-01",
-   "last_day": "2026-11-22"
   },
   {
    "path": "/cagliari/ficus-of-piazza-matteotti",

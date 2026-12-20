@@ -12217,6 +12217,45 @@
    }
   },
   {
+   "common": "Northern White Cedar",
+   "latin": "Thuja occidentalis",
+   "names": {
+    "en": [
+     "Northern Whitecedar"
+    ],
+    "nl": [
+     "Westerse levensboom"
+    ],
+    "de": [
+     "Abendländischer Lebensbaum",
+     "Gemeiner Lebensbaum"
+    ],
+    "es": [
+     "Tuja",
+     "Tuya del Canada",
+     "Tuya occidental"
+    ],
+    "it": [
+     "Tuia occidentale"
+    ],
+    "fr": [
+     "Cèdre blanc",
+     "Thuier cèdre",
+     "Thuya d'Occident",
+     "Thuya du Canada"
+    ],
+    "ja": [
+     "ニオイヒバ"
+    ]
+   },
+   "shown": {
+    "nl": "Westerse levensboom",
+    "de": "Abendländischer Lebensbaum",
+    "fr": "Thuya occidental",
+    "ja": "ニオイヒバ"
+   }
+  },
+  {
    "common": "Norway Maple",
    "latin": "Acer platanoides",
    "names": {
@@ -25235,46 +25274,6 @@
     "ja": [
      "フロリダサッチパーム"
     ]
-   }
-  },
-  {
-   "common": "Northern White Cedar",
-   "latin": "Thuja occidentalis",
-   "mapped": false,
-   "names": {
-    "en": [
-     "Northern Whitecedar"
-    ],
-    "nl": [
-     "Westerse levensboom"
-    ],
-    "de": [
-     "Abendländischer Lebensbaum",
-     "Gemeiner Lebensbaum"
-    ],
-    "es": [
-     "Tuja",
-     "Tuya del Canada",
-     "Tuya occidental"
-    ],
-    "it": [
-     "Tuia occidentale"
-    ],
-    "fr": [
-     "Cèdre blanc",
-     "Thuier cèdre",
-     "Thuya d'Occident",
-     "Thuya du Canada"
-    ],
-    "ja": [
-     "ニオイヒバ"
-    ]
-   },
-   "shown": {
-    "nl": "Westerse levensboom",
-    "de": "Abendländischer Lebensbaum",
-    "fr": "Thuya occidental",
-    "ja": "ニオイヒバ"
    }
   },
   {
