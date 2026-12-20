@@ -22625,6 +22625,37 @@
    "seen": "2026-12-20",
    "judged": "2026-12-20",
    "published_as": "bouillante/bou_001"
+  },
+  {
+   "sighting_id": "af296952-cfd2-4dc4-91da-c52dd7cd51f6",
+   "user_id": "p_a617f5fd22d772c79b1e7a0b",
+   "mine": false,
+   "name": "The Veteran Oak Tree",
+   "unsure_among": null,
+   "species": "Pedunculate Oak",
+   "age": "430",
+   "girth_cm": 626,
+   "girth_hugs": null,
+   "note": "This tree is beautiful and I see it almost every day. The Eddington estate was carefully planned around it as previously it stood on farmland. They had to take great care not to disturb its root system when building the surrounding estate. ",
+   "latitude": 52.219660518607,
+   "longitude": 0.0860378878191597,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_a617f5fd22d772c79b1e7a0b/AF296952-CFD2-4DC4-91DA-C52DD7CD51F6.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-20"
   }
  ]
 }
