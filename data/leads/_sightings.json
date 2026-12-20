@@ -22560,6 +22560,37 @@
    "seen": "2026-12-20",
    "judged": "2026-12-20",
    "published_as": "bristol/bri_027"
+  },
+  {
+   "sighting_id": "52cebc79-9956-4ad7-a4d4-385e546e7786",
+   "user_id": "p_a94e34ccafeeffaec7bf9e05",
+   "mine": false,
+   "name": "Stewartia in East Hampton",
+   "unsure_among": null,
+   "species": "Stewartia",
+   "age": "70 years",
+   "girth_cm": 200,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 40.9759286710161,
+   "longitude": -72.1456379440516,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_a94e34ccafeeffaec7bf9e05/52CEBC79-9956-4AD7-A4D4-385E546E7786.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-20"
   }
  ]
 }

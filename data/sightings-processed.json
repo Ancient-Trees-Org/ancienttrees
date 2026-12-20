@@ -12862,6 +12862,10 @@
    "date": "2026-12-20",
    "tree_id": "lon_001",
    "reason": "wrong_tree: another 'Demo' upload from our own UI-test account, sent from Amsterdam for the Totteridge Yew. It shows a Japanese camphor on a shrine mound, not the yew. Test data: nothing goes up, no mail."
+  },
+  "52cebc79-9956-4ad7-a4d4-385e546e7786": {
+   "outcome": "lead",
+   "date": "2026-12-20"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
