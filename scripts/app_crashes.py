@@ -497,8 +497,11 @@ def main():
                 print("  Apple shows none")
         except (Exception, SystemExit) as e:  # a missing key or a slow Apple never hides our own table
             print("\nApple's own count: NOT READ (%s)" % str(e)[:120])
-        print("Google's own count: NOT READ here. Look in Play Console, Android vitals, Crashes and ANRs, "
-              "in Hidde's Chrome: " + PLAY_VITALS)
+        try:
+            import play_vitals
+            print("\n" + "\n".join(play_vitals.report()))
+        except Exception as e:
+            print("\nGoogle's own count: NOT READ (%s). Look in Hidde's Chrome: %s" % (str(e)[:120], PLAY_VITALS))
         return 0
     if a.hangs:
         rows = hangs(a.days, a.all)

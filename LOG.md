@@ -2,6 +2,12 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 session: Google Play's crash numbers are read directly
+
+- **Now**: `app_crashes.py --rate` prints Google's crash and freeze share per Android build beside Apple's and ours (scripts/play_vitals.py, Play Developer Reporting API, read-only, Mac only; Hidde enabled it and signed in). Hidde: "moet jij niet direct aan die api zitten?", "Ja, zet maar op".
+- **What it says**: 0.00% crashed and froze on builds 13, 14 and 15; no problem listed on any build. Build 16 has no numbers from Google yet (too few phones a day that share data), which is not zero.
+- **Found in Play Console**: 11.93% of sessions have too many frozen frames, against 1.95% at similar apps. No split by version or phone yet; the numbers seem to date from before build 16. Not in the API, cause unknown, nothing changed.
+
 ## 2026-12-20 night run (third retry): nothing to publish
 
 - Pulled, no claims, `leads.py --ready` 0, `--pending` only stale files, duplicates and id clashes. `recognise.py --stuck` empty, `reader_words.py` 0 notes (3 mail sentences wait for the sender's yes), no open BUG/SPEED/CODE rows in data/code-audit.json, enrich nothing to do. Nothing dispatched: nothing workable while own research is paused.

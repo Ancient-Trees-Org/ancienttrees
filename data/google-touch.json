@@ -20,6 +20,7 @@
     {"script": "audience.py", "kind": "api", "where": "Search Console read (OAuth, read-only), by hand"},
     {"script": "ga_auth.py", "kind": "api", "where": "one-off OAuth setup on the Mac for GA and Search Console"},
     {"script": "ga_report.py", "kind": "api", "where": "data-digest.yml once a day: Analytics read (OAuth, read-only)"},
+    {"script": "play_vitals.py", "kind": "api", "where": "sessions on the Mac only, through app_crashes.py --rate: Google Play's crash and freeze numbers (OAuth, read-only; Hidde, 2026-12-20, 'Ja, zet maar op')"},
     {"script": "gsc_inspect.py", "kind": "api", "where": "gsc-inspect.yml, by hand only: URL Inspection (read-only)"},
     {"script": "seo_diagnose.py", "kind": "api", "where": "seo-diagnose.yml, by hand only: Search Console read"},
     {"script": "page_speed.py", "kind": "api", "where": "page-speed.yml once a day: PageSpeed API, no account"},
