@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 night run, eighth attempt: nothing to ship
+
+- No claims, 0 READY leads, prepare.py shows only stale published files plus Taiwan and Wexford (1 each, not worth a pass). Own research paused. Quality line: Web red on "photographs look soft, oversized or broken" (photos-live.yml); `photocheck.py --live` cannot run here (no playwright), so it needs a session on the Mac or the daily photos workflow to name the files. iOS orange: the same two open app bug rows. Nothing published.
+
 ## 2026-12-20 night run, seventh attempt: nothing to ship
 
 - Same shelf as the sixth attempt: no claims, 0 READY leads, `enrich.py --next` and `recognise.py --stuck` empty, no mailed words to place, health red only on the two known open app bugs (Perth count, photo-zoom). Own research is paused, so nothing to dispatch. Nothing published.
