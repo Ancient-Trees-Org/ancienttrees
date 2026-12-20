@@ -311,6 +311,13 @@
       ],
       "what": "TestFlight build 51, 2026-12-16 14:58 UTC, one iOS 27 phone (30C4EDEF): three tab switches in two seconds, then nothing for nearly seven minutes, and the next launch at 15:04:52 that reported it was already build 52 (ended_build 51, build_number 52). So TestFlight replaced the app between the two, which ends a running app without a report. No $exception and no trace. Read as the update, not a fault; not proven. A repeat on build 52 rings again.",
       "answered_at": "2026-12-17"
+    },
+    {
+      "platform": "ios",
+      "signature": "static BottomSheet.homeIndicatorDepth.getter (BottomSheet.swift:446)",
+      "build": "48",
+      "answered_at": "2026-12-20",
+      "what": "One crash (2026-12-20 19:40 UTC, store build 1.0.6 (48)): EXC_CRASH / SIGKILL (10/9), the operating system ending the process, not a fault in our code. The report's nearest symbol is a getter that only reads the key window's safeAreaInsets.bottom (no loop, no allocation), so it is where the main thread happened to be when the watchdog or memory kill came, the same shape as the 2026-12-08 SIGKILL on this build (10/9 at main). No server data row involved. Looked into 2026-12-20 from the report alone on the Linux runner (no device log, no termination reason), no cause found, no code fix; a second phone or a repeat rings again. A session on the Mac can read the termination reason (0x8badf00d versus memory)."
     }
   ]
 }
