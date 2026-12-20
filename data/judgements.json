@@ -287,6 +287,70 @@
    "agreed": null
   },
   {
+   "id": "sight:401ade6e-89ac-4cce-9878-ddd5d68cfc42",
+   "seen": "2026-12-20",
+   "kind": "photo of a tree we map",
+   "tree": "The White-Trunked Eucalyptus of the Retiro",
+   "city": "Madrid",
+   "species": "Eucalyptus (Eucalyptus sp.)",
+   "photo": "out/sightings/401ade6e-89ac-4cce-9878-ddd5d68cfc42.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 79,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Eucalyptus (Eucalyptus sp.)"
+   },
+   "verdict": "publish",
+   "reason": "Another tree than mad_019 (blind look agrees): live as its own tree, madrid/mad_020, with this photograph as the lead",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:401ade6e-89ac-4cce-9878-ddd5d68cfc42",
+   "seen": "2026-12-20",
+   "kind": "a tree we do not map",
+   "tree": "",
+   "city": "Madrid",
+   "species": null,
+   "photo": "p_acc3139c313da0b5f7b664fa/401ADE6E-89AC-4CCE-9878-DDD5D68CFC42.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "A massive broad-crowned eucalyptus with a roped base in the Retiro, plainly special: live as madrid/mad_020, approximate pin",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:498f5f9e-9c3b-41d9-a3af-ec26a7207634",
+   "seen": "2026-12-20",
+   "kind": "a tree we do not map",
+   "tree": "",
+   "city": "London",
+   "species": null,
+   "photo": "p_509872fdf0d610368f037fd5/498F5F9E-9C3B-41D9-A3AF-EC26A7207634.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": null,
+   "verdict": "hold",
+   "reason": "no_location: sent from our own UI-test account; a camphor, not the Totteridge Yew, at the test phone's default point in Amsterdam. Test data, no mail.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:5d7c084e-0d59-4c25-9e03-3ea433d1eb3d",
    "seen": "2026-12-19",
    "kind": "a tree we do not map",
