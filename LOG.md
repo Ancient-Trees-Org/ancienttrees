@@ -2,6 +2,13 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 session: the stores' own crash numbers belong to every answer about a build
+
+- **Why**: Hidde doubted "0 crashes" on iPhone build 52 and Android 16, rightly. Our own count only hears from a phone that opens the app again: 17 of 69 on 52 and 43 of 135 on 16 had. 19 phones sent one "app opened" and nothing more; that share is about what earlier builds had, and none of them has come back yet. Updating store build 6 to store build 16 on an Android 17 emulator and starting it five times went fine (signed out).
+- **Now**: `app_crashes.py --rate` prints Apple's own crash count under ours (App Crashes report, `asc_downloads.store_crashes()`) and the Play Console vitals link. Apple shows none after 2026-12-01 (1.0.5, 14 crashes on 7 devices). Rule in CLAUDE.md, rung 2.
+- **Not read**: Play Console's Android vitals; Claude in Chrome was not connected.
+- **Rule**: every proposal first answers whether it is needed and whether it is the convention (CLAUDE.md, Design-time checks).
+
 ## 2026-12-20 (session with Hidde): fifteen held photographs went up, and an unmatched trunk is no longer a reason to wait
 
 - **On their pages now**: five trees of the Royal Botanic Garden in Sydney (nine photographs), the weeping beech of Helfenberg (two, the whole tree in autumn), the Marylebone Elm, and as the new lead the Abbotsford Convent oak, the Lichtensteinallee plane and the ahuehuete of the Retiro. The elm in Central Park, the Redford redwood and the hollow yew of La Lande-Patry stay as they were.

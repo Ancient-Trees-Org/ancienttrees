@@ -304,6 +304,10 @@ RATE_MIN_PHONES = 50     # below this a percentage is one person
 RATE_RED = 0.02          # 2% of the phones that opened a build
 
 
+PLAY_VITALS = ("https://play.google.com/console/u/0/developers/6289749847935270102"
+               "/app/4975394642791101357/vitals/crashes")
+
+
 def exit_rates(days=RATE_DAYS):
     """[{build, phones, exited, rate}] per iPhone App Store build, newest
     build first, or None without a key. Our own testing is cut."""
@@ -481,6 +485,20 @@ def main():
             print("| %s | %d | %d | %.1f%% |" % (r["build"], r["phones"], r["exited"], 100 * r["rate"]))
         print("\nRed at %.0f%% with %d+ phones. Build 41 and older have no exit count (ExitWatch came with 42)."
               % (100 * RATE_RED, RATE_MIN_PHONES))
+        # OURS ONLY COUNTS A PHONE THAT OPENS THE APP AGAIN, so the stores' own
+        # numbers stand beside it, always (Hidde, 2026-12-20).
+        try:
+            import asc_downloads
+            theirs = asc_downloads.store_crashes()
+            print("\nApple's own count, newest first (phones that share analytics; small days are left out):")
+            for day, version, n, devices in theirs[:8]:
+                print("  %s  %s  %d crashes on %d device(s)" % (day, version, n, devices))
+            if not theirs:
+                print("  Apple shows none")
+        except (Exception, SystemExit) as e:  # a missing key or a slow Apple never hides our own table
+            print("\nApple's own count: NOT READ (%s)" % str(e)[:120])
+        print("Google's own count: NOT READ here. Look in Play Console, Android vitals, Crashes and ANRs, "
+              "in Hidde's Chrome: " + PLAY_VITALS)
         return 0
     if a.hangs:
         rows = hangs(a.days, a.all)
