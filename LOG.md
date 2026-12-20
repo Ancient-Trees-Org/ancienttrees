@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 night run, third attempt: same result
+
+- Re-ran the ladder: no claims, 0 READY, enrich nothing, recognise and pagegaps empty, own research paused. Health red only on the same two app BUG rows (Perth count, photo viewer discoverability), both waiting on someone else. Shipped nothing, dispatched nothing.
+
 ## 2026-12-20 night run, second attempt: still nothing on the ladder
 
 - Pulled, no claims standing, 0 READY leads, `recognise.py --stuck`, `reader_words.py` (3 mailed sentences wait for the sender's yes) and `pagegaps.py` (species gaps are unknown species, the one park gap is a noindexed page type) all empty. Own research is paused. Health is red only on the two open app BUG rows, neither a run's (Perth count waits for the reader, photo viewer discoverability waits for Hidde). The photos-live red (kennett-square/kns_001, 489 KB card; daintree/dtr_001 blurry) is still open for a session; `feedImg()` in visitors-row-js.ts looks right, so check whether feed/s/ holds the small copy for that tree.
