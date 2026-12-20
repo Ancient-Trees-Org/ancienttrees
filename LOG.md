@@ -2,6 +2,12 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 reader judge: a big stewartia in Amagansett goes live
+
+- **Live**: east-hampton/ehp_007, The Stewartia on Windmill Lane. It was sent through the app by the visitor who sent the six Dayton Arboretum trees. The photograph shows a broad, bare, many-stemmed stewartia with mottled stems in a front garden, taken from the road with the phone's GPS at the tree, so the pin is confirmed. The access line says it is seen from the road and the garden is private. The reader's age (about 70) and girth (about 2 m) are given as theirs. The photo is filed as bare, December. The East Hampton intro, meta, question texts and first FAQ now count seven trees, with titles in all seven languages.
+- **For Hidde**: feedback 2867. A reader cannot find a way to mark a tree visited without a photograph. That is your 2026-10-14 rule ("for now", revisit if collecting stalls), so it is closed `needs_hidde` and a suggested reply is in drafts/reply-reader-2867-2026-12-20.md.
+- No copyright notices, reports, note checks, reader edits or further photographs were waiting. `reader_backlog.py --unjudged` read 0 at start and end. Preflight 0 problems, i18ncheck clean, qa source-only clean.
+
 ## 2026-12-20 reader judge: the Wedgwood Scarlet Oak gets its first photograph
 
 - **Live**: seattle/sea_012, the Wedgwood Scarlet Oak, now has a photograph. A reader sent a daylight app photo taken at our pin. It shows the big many-limbed street oak with its last red-brown leaves, and the NE 77th St / 38th Ave NE street sign is in the frame. The tree had no photograph before, so this one leads. It is filed as bare, December. The pin was already confirmed.
