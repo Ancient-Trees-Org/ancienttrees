@@ -96,4 +96,38 @@ final class WalkFindingsTests: XCTestCase {
         XCTAssertTrue(CollectView.isLinked(treeId: "tdy_001", feedHas: { $0 == "tdy_001" }))
         XCTAssertNil(CollectView.placeOfYourTree(place: nil, linked: false, nearest: "Perth", nearestKm: 85))
     }
+
+    /// PERTH, 13 THEN 14 THEN 13 (a reader, 2026-12-15): the strip counts the
+    /// trees in view. The city's thirteen filled a close map, and a wider one
+    /// took in their own tree in Toodyay, 72 km out, under the same bare words.
+    /// While a search for Perth holds, the count is Perth's at any zoom (and,
+    /// since 2026-12-17, says "in Perth").
+    func testTheCountFollowsTheMapUntilAPlaceIsSearched() {
+        func tree(_ id: String, _ slug: String, _ lat: Double, _ lng: Double) -> Tree {
+            try! JSONDecoder().decode(Tree.self, from: Data("""
+            {"id":"\(id)","name":"\(id)","species":"Marri (Corymbia calophylla)","age":null,"age_min":null,"age_max":null,
+             "lat":\(lat),"lng":\(lng),"city":"\(slug)","city_slug":"\(slug)","country":"Australia","neighbourhood":null,
+             "access":"","transport":null,"precision":"confirmed","best_time":null,"peak":null,"story":"",
+             "how_to_recognise":null,"url":"","photo":null}
+            """.utf8))
+        }
+        let perth = (1...13).map { tree("per_\($0)", "perth", -31.90 - Double($0) * 0.019, 115.75 + Double($0) * 0.02) }
+        let all = perth + [tree("tdy_001", "toodyay", -31.55, 116.465)]
+        func count(_ trees: [Tree], _ span: Double) -> Int {
+            MapTab.oursInReach(trees, region: MKCoordinateRegion(center: .init(latitude: -31.95, longitude: 115.86),
+                                                                 span: .init(latitudeDelta: span, longitudeDelta: span)),
+                               focus: (-31.95, 115.86), filters: MapFilters(), month: 12, collected: [], favourites: [])
+        }
+        XCTAssertEqual(count(all, 0.6), 13)
+        XCTAssertEqual(count(all, 1.6), 14)
+        XCTAssertEqual(count(perth, 0.6), 13)
+        XCTAssertEqual(count(perth, 1.6), 13)
+    }
+
+    /// Two resting fingers open nothing; a real spread does (PinchPhotoWalk is the gesture).
+    func testAPinchOpensThePhotographOnlyWhenItSpreads() {
+        XCTAssertFalse(HeroPinch.opens(1.0))
+        XCTAssertFalse(HeroPinch.opens(0.6))
+        XCTAssertTrue(HeroPinch.opens(1.2))
+    }
 }

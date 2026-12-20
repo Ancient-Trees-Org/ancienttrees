@@ -2271,7 +2271,8 @@
    "first_seen": "2026-12-18",
    "status": "open",
    "found_by": "reader",
-   "reader_line": "it is now easier to see that a tree's photograph opens full screen, where you can pinch to zoom in"
+   "reader_line": "you can now pinch a tree's photograph on its own page to zoom in",
+   "test": "ios AncientTreesUITests/PinchPhotoWalk; android PinchPhotoWalk"
   },
   {
    "id": "ESC-2026-12-18-a-screenshot-and-a-neighbour-tree-s-phot",

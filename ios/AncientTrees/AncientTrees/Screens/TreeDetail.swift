@@ -96,6 +96,8 @@ struct TreeDetail: View {
     /// thumbnail sets its own index, because opening every thumbnail on the
     /// first picture is what makes a strip feel broken.
     @State private var photoAt = 0
+    /// The viewer was opened by a pinch on the hero, so it opens magnified.
+    @State private var photoZoomed = false
     /// Which photograph the hero is showing, swiped (Hidde, 2026-10-13, A2:
     /// the other photographs live inside the lead, Airbnb's corner count,
     /// instead of a strip between the picture and the name).
@@ -636,7 +638,8 @@ struct TreeDetail: View {
                             shareURL: mine == nil ? URL(string: "https://ancienttrees.app" + tree.url) : nil,
                             shareMessage: "\(tree.shownName), \(tree.city).",
                             // Back on the page at the picture you closed on.
-                            onPage: { i in if tree.shots.indices.contains(i) { shotAt = i } })
+                            onPage: { i in if tree.shots.indices.contains(i) { shotAt = i } },
+                            startZoomed: $photoZoomed)
             }
         }
         .fullScreenCover(item: $viewingOwn) { s in
@@ -650,7 +653,8 @@ struct TreeDetail: View {
                         onDelete: s.id == mine?.id ? nil : {
                             sightings.remove(s.id)
                             navigator.snack = .init(text: String(localized: "Photo deleted"), symbol: "trash")
-                        })
+                        },
+                        startZoomed: $photoZoomed)
         }
         .sheet(item: $sharing) { ShareSheet(items: $0.items) }
         .sheet(isPresented: $choosingCollect, onDismiss: {
@@ -820,6 +824,16 @@ struct TreeDetail: View {
         }
     }
 
+    /// The photograph the hero is showing, full screen; the add page opens nothing.
+    private func openHero(zoomed: Bool) {
+        guard shotAt < tree.shots.count else { return }
+        photoAt = shotAt
+        photoZoomed = zoomed
+        showingPhoto = true
+    }
+
+    private var ownInHero: Sightings.Sighting? { mine ?? (tree.photo == nil ? yourShots.first : nil) }
+
     @ViewBuilder private var hero: some View {
         if showingMap {
             // The swap's other face: the same box, the same corners, the map
@@ -899,7 +913,8 @@ struct TreeDetail: View {
                 // OPENS LIKE OURS DO (Hidde, 2026-10-01: "at the detail pages
                 // of a tree I found I cannot open the full image").
                 .contentShape(.rect)
-                .onTapGesture { viewingOwn = mine ?? (tree.photo == nil ? yourShots.first : nil) }
+                .onTapGesture { photoZoomed = false; viewingOwn = ownInHero }
+                .opensOnPinch { photoZoomed = true; viewingOwn = ownInHero }
                 .accessibilityAddTraits(.isButton)
                 .accessibilityIdentifier("tree-photo-open")
                 .accessibilityLabel("Open the photograph")
@@ -981,7 +996,8 @@ struct TreeDetail: View {
                     // taps meant for the story below it, which is the fault
                     // TreeCard records at the top of this file's sibling.
                     .contentShape(.rect)
-                    .onTapGesture { if shotAt < tree.shots.count { photoAt = shotAt; showingPhoto = true } }
+                    .onTapGesture { openHero(zoomed: false) }
+                    .opensOnPinch { openHero(zoomed: true) }
                     .accessibilityAddTraits(.isButton)
                     .accessibilityIdentifier("tree-photo-open")
                     .accessibilityLabel("Open the photograph")
@@ -2142,7 +2158,7 @@ struct TreeDetail: View {
         default: String(localized: "Winter")
         }
         if let at {
-            Button { photoAt = at; showingPhoto = true } label: {
+            Button { photoAt = at; photoZoomed = false; showingPhoto = true } label: {
                 VStack(spacing: 6) {
                     Color.clear
                         .aspectRatio(1, contentMode: .fit)

@@ -69,4 +69,34 @@ class WalkFindingsTest {
         assertEquals("CC BY 4.0", photo(null, "", "CC BY 4.0").credit)
         assertNotNull(photo("Jan, CC BY", null, null).credit)
     }
+
+    // PERTH, 13 THEN 14 THEN 13 (a reader on Android, 2026-12-15): the strip counts the
+    // trees in view, and a wider map took in their own tree in Toodyay, 72 km out. While a
+    // search for Perth holds, the count is Perth's at any zoom (WalkFindingsTests.swift).
+    @Test fun theCountFollowsTheMapUntilAPlaceIsSearched() {
+        fun tree(id: String, slug: String, lat: Double, lng: Double) = app.ancienttrees.feed.Tree(
+            id = id, name = id, species = "Marri (Corymbia calophylla)", age = null, ageShort = null,
+            lat = lat, lng = lng, city = slug, citySlug = slug, country = "Australia",
+            neighbourhood = "", access = "", paidEntry = false, transport = "", story = "s",
+            storyLatin = emptyList(), howToRecognise = "", url = "/$slug/$id",
+            precision = app.ancienttrees.feed.Precision.APPROXIMATE, photo = null, saves = 0, mini = false,
+        )
+        val perth = (1..13).map { tree("per_$it", "perth", -31.90 - it * 0.019, 115.75 + it * 0.02) }
+        val all = perth + tree("tdy_001", "toodyay", -31.55, 116.465)
+        fun count(trees: List<app.ancienttrees.feed.Tree>, half: Double) = treesInReach(
+            trees, app.ancienttrees.feed.ViewBox(-31.95 - half, 115.86 - half, -31.95 + half, 115.86 + half),
+            app.ancienttrees.feed.Here(-31.95, 115.86), MapFilters(), emptySet(), emptySet(),
+        )
+        assertEquals(13, count(all, 0.3))
+        assertEquals(14, count(all, 0.8))
+        assertEquals(13, count(perth, 0.3))
+        assertEquals(13, count(perth, 0.8))
+    }
+
+    // Two resting fingers open nothing; a real spread does (PinchPhotoWalk is the gesture).
+    @Test fun aPinchOpensThePhotographOnlyWhenItSpreads() {
+        assertFalse(HeroPinch.opens(1f))
+        assertFalse(HeroPinch.opens(0.6f))
+        assertTrue(HeroPinch.opens(1.2f))
+    }
 }

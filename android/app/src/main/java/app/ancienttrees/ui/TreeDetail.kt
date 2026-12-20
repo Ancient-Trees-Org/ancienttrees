@@ -366,6 +366,8 @@ private fun TreeDetailInner(
     var showingMap by remember(tree.id) { mutableStateOf(false) }
     var viewerAt by remember(tree.id) { mutableStateOf(if (openPhotoAtStart && tree.photo != null) 0 else -1) }
     var ownViewerAt by remember(tree.id) { mutableStateOf(-1) }
+    // The viewer was opened by a pinch on the hero, so it opens magnified (TreeDetail.swift photoZoomed).
+    var viewerZoomed by remember(tree.id) { mutableStateOf(false) }
     var reportOpening by remember(tree.id) { mutableStateOf<String?>(null) }
     // Suggest an edit (EditTree.kt), and whether this reader has one open on this tree.
     var suggesting by remember(tree.id) { mutableStateOf(false) }
@@ -427,13 +429,15 @@ private fun TreeDetailInner(
                     showingMap = showingMap,
                     pager = pager,
                     onToggleMap = { showingMap = !showingMap },
-                    onOpenPhoto = { viewerAt = it },
+                    onOpenPhoto = { viewerZoomed = false; viewerAt = it },
+                    onPinchPhoto = { viewerZoomed = true; viewerAt = it },
                     onFullMap = { actions.onFullMap?.invoke() ?: actions.onGo(SearchHit.OneTree(tree)) },
                     onAddPhoto = { startAddPhoto() },
                     // heroOwnShot: a tree of ours nobody else has photographed wears yours.
                     ownHero = if (tree.photo == null) actions.ownShots.firstOrNull { it.photo != null } else null,
                     myTrees = actions.myTrees,
-                    onOpenOwn = { ownViewerAt = 0 },
+                    onOpenOwn = { viewerZoomed = false; ownViewerAt = 0 },
+                    onPinchOwn = { viewerZoomed = true; ownViewerAt = 0 },
                 )
             }
             Column(
@@ -466,7 +470,7 @@ private fun TreeDetailInner(
                     )
                     TranslationLine()
                 }
-                SeasonsRow(tree, onOpen = { viewerAt = it }, onAdd = { startAddPhoto() })
+                SeasonsRow(tree, onOpen = { viewerZoomed = false; viewerAt = it }, onAdd = { startAddPhoto() })
                 YourPhotos(tree, actions) { ownViewerAt = it }
                 NotesSection(tree, account, signedIn, actions)
                 GettingThere(tree, kmAway, onPlace = {
@@ -538,6 +542,7 @@ private fun TreeDetailInner(
     val viewerScope = rememberCoroutineScope()
     if (viewerAt >= 0) PhotoViewer(tree.shots, viewerAt, authors = photoAuthors, onShare = actions.onSharePhoto,
         onPage = { i -> if (i in tree.shots.indices && i != pager.currentPage) viewerScope.launch { pager.scrollToPage(i) } },
+        startZoomed = viewerZoomed,
     ) { viewerAt = -1 }
     if (ownViewerAt >= 0) {
         val shots = actions.ownShots.filter { it.photo != null }
@@ -545,6 +550,7 @@ private fun TreeDetailInner(
             shots.mapNotNull(::ownAsPhoto),
             ownViewerAt,
             onDelete = actions.onDeleteOwn?.let { del -> { i: Int -> shots.getOrNull(i)?.let { del(it.id) } } },
+            startZoomed = viewerZoomed,
         ) { ownViewerAt = -1 }
     }
     val editMine = actions.myTrees
@@ -632,11 +638,13 @@ private fun Hero(
     pager: androidx.compose.foundation.pager.PagerState,
     onToggleMap: () -> Unit,
     onOpenPhoto: (Int) -> Unit,
+    onPinchPhoto: (Int) -> Unit,
     onFullMap: () -> Unit,
     onAddPhoto: () -> Unit,
     ownHero: app.ancienttrees.account.OwnSighting? = null,
     myTrees: app.ancienttrees.account.MyTrees? = null,
     onOpenOwn: () -> Unit = {},
+    onPinchOwn: () -> Unit = {},
 ) {
     val brand = Brand.colors
     val photo = tree.photo
@@ -706,6 +714,7 @@ private fun Hero(
                         Modifier
                             .fillMaxSize()
                             .clickable(interactionSource = noTap, indication = androidx.compose.foundation.LocalIndication.current, role = Role.Button) { onOpenPhoto(i) }
+                            .opensOnPinch(i) { onPinchPhoto(i) }
                             // A name for TalkBack: the hero was an unnamed button (2026-11-18 audit).
                             .semantics { contentDescription = openLabel },
                         // The photograph this page is about skips the queue (TreePhoto urgent).
@@ -758,6 +767,7 @@ private fun Hero(
                 .fillMaxWidth()
                 .height(heroHeight)
                 .clickable(interactionSource = noTap, indication = androidx.compose.foundation.LocalIndication.current, role = Role.Button, onClick = onOpenOwn)
+                .opensOnPinch(tree.id) { onPinchOwn() }
                 .semantics { contentDescription = ownLabel },
         ) {
             // Your own photograph, as the iPhone's heroOwnShot: opens like ours do.

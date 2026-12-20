@@ -99,6 +99,41 @@ object PanBounds {
     }
 }
 
+/**
+ * PINCH THE PHOTOGRAPH WHERE IT STANDS (a reader, 2026-12-18, asked for photographs
+ * you can zoom, while the full-screen viewer had it all along). Instagram's pinch on
+ * a photo in the feed; CONVENTIONS.md "Pinching a photograph on its page". Spreading
+ * two fingers opens the viewer, already magnified; a tap still opens it whole.
+ * PhotoViewer.swift `HeroPinch` is the same number.
+ */
+internal object HeroPinch {
+    /** Spread this far before it counts, so two resting fingers open nothing. */
+    const val OPENS_AT = 1.1f
+    fun opens(magnification: Float): Boolean = magnification >= OPENS_AT
+}
+
+/** As far as a double tap magnifies, and a pinch on the page opens. */
+private const val DOUBLE_TAP_ZOOM = 2.5f
+
+/** Runs once per pinch, the moment it counts as one (PhotoViewer.swift opensOnPinch). */
+internal fun Modifier.opensOnPinch(key: Any?, open: () -> Unit): Modifier = pointerInput(key) {
+    awaitEachGesture {
+        // Initial pass: a second finger is ours before the pager or the page scroll
+        // takes it; one finger is never touched, so a swipe and a tap stay theirs.
+        awaitFirstDown(requireUnconsumed = false, pass = androidx.compose.ui.input.pointer.PointerEventPass.Initial)
+        var spread = 1f
+        var fired = false
+        do {
+            val event = awaitPointerEvent(androidx.compose.ui.input.pointer.PointerEventPass.Initial)
+            if (event.changes.count { it.pressed } > 1 || fired) {
+                spread *= event.calculateZoom()
+                if (!fired && HeroPinch.opens(spread)) { fired = true; open() }
+                event.changes.forEach { it.consume() }
+            }
+        } while (event.changes.any { it.pressed })
+    }
+}
+
 @OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
 @Composable
 fun PhotoViewer(
@@ -115,6 +150,8 @@ fun PhotoViewer(
      *  one when the viewer closes (Kit/PhotoViewer.swift onPage; walk 2026-11-25: closed
      *  on 2 of 4, the tree page was back on 1). Apple Photos and Airbnb's gallery do. */
     onPage: ((Int) -> Unit)? = null,
+    /** Opened by a pinch on the page's own photograph: already magnified (Kit/PhotoViewer.swift startZoomed). */
+    startZoomed: Boolean = false,
     onClose: () -> Unit,
 ) {
     if (photos.isEmpty()) return
@@ -147,11 +184,11 @@ fun PhotoViewer(
         androidx.compose.runtime.LaunchedEffect(Unit) { rise.animateTo(1f, Motion.push()) }
         var at by remember { mutableIntStateOf(startAt.coerceIn(0, photos.size - 1)) }
         LaunchedEffect(at) { onPage?.invoke(at) }
-        var scale by remember { mutableFloatStateOf(1f) }
+        var scale by remember { mutableFloatStateOf(if (startZoomed) DOUBLE_TAP_ZOOM else 1f) }
         var offset by remember { mutableStateOf(Offset.Zero) }
         var dragDown by remember { mutableFloatStateOf(0f) }
         var chrome by remember { mutableStateOf(true) }
-        var wantsOriginal by remember { mutableStateOf(false) }
+        var wantsOriginal by remember { mutableStateOf(startZoomed) }
         // How far the row of pictures follows the finger sideways (PhotoViewer.swift
         // `swipe`, 2026-11-26: "Je verwacht dat het gewoon opzij swipet").
         var swipe by remember { mutableFloatStateOf(0f) }
@@ -201,7 +238,7 @@ fun PhotoViewer(
                     .pointerInput(at, photos.size) {
                         detectTapGestures(
                             onDoubleTap = {
-                                if (scale > 1f) zoomTo(1f) else { zoomTo(2.5f); wantsOriginal = true }
+                                if (scale > 1f) zoomTo(1f) else { zoomTo(DOUBLE_TAP_ZOOM); wantsOriginal = true }
                             },
                             onTap = { chrome = !chrome },
                         )
@@ -365,7 +402,8 @@ fun PhotoViewer(
                         .clickable(role = Role.Button) { close() }
                         // The ripple stays inside the shape (Airbnb's line, 2026-11-10).
                         .background(Color.Black.copy(alpha = 0.45f), CircleShape)
-                        .semantics { contentDescription = close },
+                        .semantics { contentDescription = close }
+                        .testTag("photo-close"),
                 ) {
                     Icon(Sym.Close, null, tint = Color.White, modifier = Modifier.size(20.dp))
                 }

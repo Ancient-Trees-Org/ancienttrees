@@ -67,6 +67,35 @@ enum PanBounds {
     }
 }
 
+/// PINCH THE PHOTOGRAPH WHERE IT STANDS (a reader, 2026-12-18, asked for
+/// photographs you can zoom, while the full-screen viewer had it all along:
+/// they pinched the page and nothing happened). Instagram's pinch on a photo in
+/// the feed; CONVENTIONS.md "Pinching a photograph on its page". Spreading two
+/// fingers opens the viewer, already magnified; a tap still opens it whole.
+/// Android's PhotoViewer.kt `HeroPinch` is the same number.
+enum HeroPinch {
+    /// Spread this far before it counts, so two resting fingers open nothing.
+    static let opensAt: CGFloat = 1.1
+    static func opens(_ magnification: CGFloat) -> Bool { magnification >= opensAt }
+}
+
+extension View {
+    /// Runs once per pinch, the moment it counts as one.
+    func opensOnPinch(_ open: @escaping () -> Void) -> some View { modifier(PinchToOpen(open: open)) }
+}
+
+private struct PinchToOpen: ViewModifier {
+    let open: () -> Void
+    @GestureState private var fired = false
+
+    func body(content: Content) -> some View {
+        content
+            .simultaneousGesture(MagnifyGesture(minimumScaleDelta: 0.02)
+                .updating($fired) { v, fired, _ in if HeroPinch.opens(v.magnification) { fired = true } })
+            .onChange(of: fired) { _, now in if now { open() } }
+    }
+}
+
 struct PhotoViewer: View {
     var photo: Photo? = nil
     /// The whole set, when the tree has more than one (2026-09-12). Empty means
@@ -106,6 +135,12 @@ struct PhotoViewer: View {
     /// closed on 2 of 4, the tree page was back on 1). Apple Photos and
     /// Airbnb's gallery come back to where you were.
     var onPage: ((Int) -> Void)? = nil
+    /// Opened by a pinch on the page's own photograph: already magnified, as
+    /// far as a double tap goes (HeroPinch below).
+    /// A binding, not a value: a cover's content is built before the state set in
+    /// the same breath has landed, and a plain Bool arrived as the old one
+    /// (PinchPhotoWalk, 2026-12-20).
+    var startZoomed: Binding<Bool> = .constant(false)
     @State private var confirmingDelete = false
 
     @State private var scale: CGFloat = 1
@@ -281,7 +316,10 @@ struct PhotoViewer: View {
         // measure its own controls rather than the tree page under it.
         .accessibilityElement(children: .contain)
         .accessibilityIdentifier("photo-viewer")
-        .onAppear { at = gallery.indices.contains(startAt) ? startAt : 0 }
+        .onAppear {
+            at = gallery.indices.contains(startAt) ? startAt : 0
+            if startZoomed.wrappedValue { scale = Self.doubleTapZoom; steady = scale; wantsOriginal = true }
+        }
         .onChange(of: at) { _, now in onPage?(now) }
         // The same words as the website's sheet (UIStrings photoDelete*).
         .sheet(isPresented: $confirmingDelete) {
@@ -423,9 +461,11 @@ struct PhotoViewer: View {
             }
     }
 
+    static let doubleTapZoom: CGFloat = 2.5
+
     private func doubleTap() {
         withAnimation(.easeInOut(duration: 0.2)) {
-            if scale > 1 { reset() } else { scale = 2.5; steady = 2.5; wantsOriginal = true }
+            if scale > 1 { reset() } else { scale = Self.doubleTapZoom; steady = scale; wantsOriginal = true }
         }
     }
 

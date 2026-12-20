@@ -371,11 +371,7 @@ fun MapTab(
     }
     val source = if (focusPlace == null) trees else placeTrees
     val inReach = remember(source, region, focus, filters, marks.collected, marks.saved) {
-        if (region == null) {
-            source.count { filters.keeps(it, marks.collected, marks.saved) && Geo.km(focus.lat, focus.lng, it.lat, it.lng) <= 6 }
-        } else {
-            source.count { box.contains(it.lat, it.lng) && filters.keeps(it, marks.collected, marks.saved) }
-        }
+        treesInReach(source, region, focus, filters, marks.collected, marks.saved)
     }
     val listed = remember(source, box, focus, filters, marks.collected, marks.saved) {
         val near = source
@@ -877,6 +873,15 @@ private fun Modifier.layoutBleed(by: androidx.compose.ui.unit.Dp): Modifier =
         val p = measurable.measure(constraints.copy(maxWidth = constraints.maxWidth + extra, minWidth = constraints.minWidth + extra))
         layout(constraints.maxWidth, p.height) { p.place(-by.roundToPx(), 0) }
     }
+
+/** How many of these trees the map shows; `source` is the searched place's while a search holds (MapTab.swift oursInReach). */
+internal fun treesInReach(
+    source: List<Tree>, region: ViewBox?, focus: Here, filters: MapFilters, collected: Set<String>, saved: Set<String>,
+): Int = if (region == null) {
+    source.count { filters.keeps(it, collected, saved) && Geo.km(focus.lat, focus.lng, it.lat, it.lng) <= 6 }
+} else {
+    source.count { region.contains(it.lat, it.lng) && filters.keeps(it, collected, saved) }
+}
 
 /** The count, small and centred under the grip; its words go at full height, the strip stays. */
 @Composable

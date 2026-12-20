@@ -2214,6 +2214,16 @@ problem from ours.
 
 ---
 
+## Pinching a photograph on its page (2026-12-20, looked up)
+
+A reader asked for "zoomable" tree photographs while the full-screen viewer had pinch and double tap all along, behind a tap: they pinched the page and nothing happened.
+
+- **Instagram**: pinch on a photo where it stands, in the feed, on profiles and on Explore; "Pinch to zoom" since 31 August 2016 ([announcement](https://about.instagram.com/blog/announcements/introducing-zoom-on-instagram), [TechCrunch](https://techcrunch.com/2016/08/31/instagram-now-lets-you-zoom-in-on-photos-on-ios)).
+- **AllTrails**: swipe the photos in the trail page's carousel, tap one to see it full size ([help](https://support.alltrails.com/hc/en-gb/articles/26225644800020-Photo-galleries)). No zoom sign on the photo.
+- **Airbnb and Google Maps**: not found in writing what a pinch on the page's own photo does; not claimed here.
+
+**Ours, both phones**: a tap opens the viewer, as before; spreading two fingers on the tree page's photograph opens the same viewer already magnified, as far as a double tap goes (`HeroPinch`, PhotoViewer.swift and PhotoViewer.kt). Ours does not snap back on release as Instagram's does: the viewer is the place to pan around a trunk. No icon on the photograph; its foot already carries Add a photo, the dots and the little map.
+
 ## Opening a photograph at full size (2026-09-03)
 
 **Reference: Wikipedia's Media Viewer**, and it is the closest reference we have
