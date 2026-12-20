@@ -674,6 +674,35 @@
    "agreed": null
   },
   {
+   "id": "lead:af296952-cfd2-4dc4-91da-c52dd7cd51f6",
+   "seen": "2026-12-20",
+   "kind": "a tree we do not map",
+   "tree": "The Veteran Oak Tree",
+   "city": null,
+   "species": "Pedunculate Oak",
+   "photo": "p_a617f5fd22d772c79b1e7a0b/AF296952-CFD2-4DC4-91DA-C52DD7CD51F6.jpg",
+   "reader_note": "This tree is beautiful and I see it almost every day. The Eddington estate was carefully planned around it as previously it stood on farmland. They had to take great care not to disturb its root system when building the surrounding estate. ",
+   "reader_girth_cm": 626,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": 1.597,
+    "via": "girth",
+    "note": "160% of the genus reference (392 cm, n=2, max 392)  THIN: fewer than ten records, treat as a hint"
+   },
+   "verdict": "hold",
+   "reason": "doubt_photo: a veteran oak clearly worth a page, on open ground in Eddington; the file is a 1170 px crop with no camera data where the app sends camera photos at 1600 px, so likely a screenshot or saved image. Standard mail asks whether they took it; their yes puts it live.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:5d7c084e-0d59-4c25-9e03-3ea433d1eb3d",
    "seen": "2026-12-19",
    "kind": "a tree we do not map",

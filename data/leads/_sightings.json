@@ -22653,9 +22653,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-20"
+   "status": "held",
+   "hold": "doubt_photo",
+   "why": "Photograph viewed 2026-12-20: a broad, low-crowned veteran oak in full summer leaf on a mown green among new flats, daylight, colour; plainly special and on open ground. Held doubt_photo only: the file arrived at 1170 x 1157 px with no camera data, while the app scales every camera photo to 1600 px, so the picture on the phone was a crop of an iPhone-width (1170 px) screenshot or a saved image; summer leaf under a December send agrees. The standard mail asks whether they took it themselves (hold_reply, submission 2873); their yes puts it live the same run as a reader's tree with the hand-placed pin approximate.",
+   "seen": "2026-12-20",
+   "judged": "2026-12-20"
   }
  ]
 }
