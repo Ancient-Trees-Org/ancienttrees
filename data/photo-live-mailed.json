@@ -4240,23 +4240,18 @@
    ]
   },
   "p_64c558cfea32eeed57eb5a1b": {
-   "last": "2026-12-05",
-   "pending": [
-    {
-     "sighting_id": "1b398ea6-d515-4a3c-b12f-153fedd8b045",
-     "tree_id": "lon_001",
-     "tree_name": "The Totteridge Yew",
-     "city": "London",
-     "city_slug": "london",
-     "display_name": null,
-     "live": "2026-12-20"
-    }
-   ],
+   "last": "2026-12-20",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "e9916415-757b-4d0c-a276-76df57f500a3",
      "tree_id": "lon_051",
      "mailed": "2026-12-05"
+    },
+    {
+     "sighting_id": "1b398ea6-d515-4a3c-b12f-153fedd8b045",
+     "tree_id": "lon_001",
+     "mailed": "2026-12-20"
     }
    ]
   },
@@ -5072,19 +5067,15 @@
    ]
   },
   "p_cb318bef83fdb411f9c5ed2d": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-20",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "c32d2dce-0959-4761-8158-bd1bc8913fc2",
      "tree_id": "crd_008",
-     "tree_name": "Bute Park Wellingtonia",
-     "city": "Cardiff",
-     "city_slug": "cardiff",
-     "display_name": null,
-     "live": "2026-12-20"
+     "mailed": "2026-12-20"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
