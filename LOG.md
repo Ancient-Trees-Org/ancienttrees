@@ -2,6 +2,16 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 night run (window from 00:51 UTC): nothing to ship, nothing published
+
+- No product change. `prepare.py` stocked nothing new. `health.py` was red only on two open app bugs, and neither is a run's:
+  - The Perth tree count is fixed and tested, and stays open until the reader confirms.
+  - The request for easier pinch-to-zoom on photographs is a visible UX change, which waits for Hidde.
+- Rung 1: nothing waited, backlog empty. Rung 5: own research is paused, 0 READY leads. Of 470 trees "awaiting a writer", 2 are really unpublished and both are held. `wxf_001` has a pin in Bunclody, 37 km from Wexford, and needs a verify pass to restate the place, which the pause forbids. The Taiwan entry is also held. The rest are stale files of trees already live.
+- `pagegaps.py` shows only non-species gaps ("not established", "Pine sp.") and a Royal Botanic Garden Sydney park intro, a Google-cut page type. `recognise.py --stuck` is empty. All SPEED and CODE rows in code-audit.json are fixed.
+- Nothing refused by the tool list.
+- For Hidde: none.
+
 ## 2026-12-19 reader judge: a big plane on a Rome junction, a sunny photo of the Westbury Garden plane
 
 - New tree live: **The Plane on Via Matteo Bandello** (rome/rom_035), sent through the app by the reader who photographed the Viale Jonio plane (rom_025). It is a different trunk, 793 m away: tall and leaning, where rom_025 is squat and forks low. The pin comes from the photo's GPS, and the street sign in the frame names the corner. The 5 m girth is the reader's and stays in the story as theirs. The lead photo shows the whole tree in autumn colour. One further photo went in the gallery; the other was the same file twice and stayed out. The Italian overlay has the tree and its count is now 33 others. App titles done in all seven languages.
