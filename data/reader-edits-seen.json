@@ -6211,6 +6211,22 @@
     "species": null
    }
   },
+  "ce63498b-4894-4669-a66c-8bd72101e3b6": {
+   "seen_at": "2026-12-20T15:07:41",
+   "tree": "ivy-hatch/ivh_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 51.260703,
+    "lng": 0.268539,
+    "months": [
+     12
+    ],
+    "name": "A tree in Ivy Hatch",
+    "note": null,
+    "species": null
+   }
+  },
   "ce8ed8fd-2125-4c9a-ae9a-9cc6b2ad0995": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "heidelberg/hei_010",
