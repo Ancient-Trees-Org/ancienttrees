@@ -10,7 +10,7 @@
 =======
 ## 2026-12-20 night run (22:33 UTC window): nothing useful to take
 
-- Did nothing to the product. Rung 1: one reader photograph waits (Totteridge Yew, lon_001), not late, so it stays with the reader judge. Rung 2: health.py is red only on the Perth tree-count row, which has its fix and test and stays open until the reader confirms. Own research is paused, 0 READY leads, `recognise.py --stuck` is empty, pagegaps shows only generic species and one Sydney park page (outside the strict cut, so no Google value). Outreach is quiet until 2027-01-05.
+- Second attempt in the same window also found nothing: 0 READY leads, no claims standing, and passcheck --pending shows only 2 genuinely unpublished verified trees (Taiwan, Wexford, 1 each), the rest stale or id and pin clashes with live trees, so no write pass was worth dispatching. Rung 1: one reader photograph waits (Totteridge Yew, lon_001), not late, so it stays with the reader judge. Rung 2: health.py is red only on the Perth tree-count row, which has its fix and test and stays open until the reader confirms. Own research is paused, 0 READY leads, `recognise.py --stuck` is empty, pagegaps shows only generic species and one Sydney park page (outside the strict cut, so no Google value). Outreach is quiet until 2027-01-05.
 >>>>>>> ccc69590b (LOG: night run found nothing to take)
 
 ## 2026-12-20 session: a tree's photograph can be pinched on its page
