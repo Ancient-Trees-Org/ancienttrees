@@ -2,6 +2,14 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 night run (window from 09:52 UTC): nothing to ship, no content lane had work
+
+- Did nothing useful to the product this window, and I say so plainly. `prepare.py`: enrich says nothing to do, 0 READY leads, own research paused. The 470 "awaiting a writer" trees are the held ones with no photograph or confirmed pin, so I did not merge them.
+- Rung 1: nothing waiting for the night run (reader judge ran 0.3 h ago, backlog empty). Rung 2: health.py is red only on two open app BUG rows. The Perth tree-count row has its fix and test and waits for the reader to confirm. The "pinch to zoom is hard to find" row is a visible UX change that waits for Hidde's word. Rung 4: press stays quiet until 2027-01-05 and batches wait. Rung 7: the one photo candidate is CC BY-SA 2.0, which `licence_ok()` refuses. The `recognise --stuck` and `reader_words` lists are empty.
+- `vendor_photos.py` could not make the two missing small copies (hor_001, ulh_001): "could not downscale (is Pillow installed?)". It is a runner gap, and the daily photos.yml covers it.
+- The session-start hook says the Mac's morning package (ochtendpakket, qa, pers) did not run. This GitHub runner cannot run those scheduled tasks.
+- For Hidde: the morning package is missing from the Mac's night shift.
+
 ## 2026-12-20 reader judge: the Lichtensteinallee plane's winter photograph waits for Hidde (berlin/ber_058)
 
 - A reader sent a winter photograph of the Plane Tree of Lichtensteinallee from the app. It shows the whole bare tree, and their GPS fix is 7 m from the register point. Our lead is a Commons shot straight up into the canopy, so there was no trunk to compare against. I added a CC0 Commons snow photograph from the same photographer's series of this Naturdenkmal to the gallery; it shows the whole tree in winter. I read the reader's photo, our lead and the snow photo as the same trunk: a long low limb with an elbow and a pale villa behind. The blind look said "cannot tell" twice, the second time with the snow photo on its sheet. So the photo is held as `doubt_photo` and the question is in the digest (`ask_hidde.py`). If he says yes, it goes up as the lead.
