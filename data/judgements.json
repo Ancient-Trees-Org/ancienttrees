@@ -621,6 +621,34 @@
    "agreed": null
   },
   {
+   "id": "lead:52cebc79-9956-4ad7-a4d4-385e546e7786",
+   "seen": "2026-12-20",
+   "kind": "a tree we do not map",
+   "tree": "Stewartia in East Hampton",
+   "city": null,
+   "species": "Stewartia",
+   "photo": "p_a94e34ccafeeffaec7bf9e05/52CEBC79-9956-4AD7-A4D4-385E546E7786.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 200,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Stewartia"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a broad many-stemmed stewartia, bare, mottled stems fanning from one short trunk, in a front garden by Windmill Lane, Amagansett, seen from the road; phone GPS at the tree. A big stewartia stands out among garden trees. Live as east-hampton/ehp_007 with an access line saying the garden is private.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:5d7c084e-0d59-4c25-9e03-3ea433d1eb3d",
    "seen": "2026-12-19",
    "kind": "a tree we do not map",
