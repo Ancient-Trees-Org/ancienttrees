@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 night run, fifth attempt: nothing to ship
+
+- Rung 1: reader backlog empty; two new tree notes (nsh_009, cdf_005) read, both harmless, marked seen. Rung 2: the "skipped" smoke runs are push-triggered LOG commits, not a broken build; the two open app bugs are the Perth count (waits on the reader) and photo-zoom discoverability (a UX row, Hidde's). Own research is paused, 0 READY leads, `enrich.py --next` empty, `recognise.py --stuck` empty, no mailed words to place. `pagegaps.py` shows only unknown-species groups and one park page (Royal Botanic Garden Sydney), neither worth an intro. Nothing published, no commands refused.
+
 ## 2026-12-20 reader judge: the Harpeth Hills oak, Nashville
 
 - **Live: nashville/nsh_009, The Harpeth Hills Oak** (sighting 68968c05, through the app): a wide Shumard oak standing alone by the clubhouse of the public Harpeth Hills Golf Course in the Warner Parks. It has a colour lead photo of the forked, ivy-covered trunk and its five great limbs, plus the reader's black-and-white photo of the whole tree in the gallery (same tree, checked side by side). The pin was placed by hand, so it is approximate. The reader's 550 cm girth and 150-year age are on the page as theirs. Nashville's intro now says nine trees, eight of them free. Titles added in seven languages.
