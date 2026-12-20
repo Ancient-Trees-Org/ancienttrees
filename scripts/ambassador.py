@@ -1115,18 +1115,27 @@ def requests_scan(send):
 
 
 HEADS_UP_SUBJECT = "New on the {place} list"
+# His own words (Hidde, 2026-12-20): one question about the new trees in place of
+# the three chores that stood here (check the list, add or remove, photographs).
 HEADS_UP_BODY = (
     "Hi,\n\n"
-    "A heads-up, since you look after {place} for us: {what} joined the list since we last wrote.\n"
+    "A heads-up, since you're {place} ambassador: {what} joined the {place} list since we last wrote.\n"
     "{links}\n\n"
-    "You could really help by:\n"
-    "- checking {them} and the rest of the list\n"
-    "- telling us which trees to add or remove\n"
-    "- helping us get photographs of the trees\n\n"
+    "{question}\n\n"
     "Just reply to this mail. The full list is here:\n{listlink}\n"
     "{appline}\n"
     "Thanks again for your support,\nHidde\nAncient Trees\n"
 )
+
+
+def heads_up_body(place, names, links, listlink, appline=""):
+    """The whole mail, for one new tree or several (scripts/test_heads_up_mail.py)."""
+    one = len(names) == 1
+    return HEADS_UP_BODY.format(
+        place=place, links=links, listlink=listlink, appline=appline,
+        what=f"one new tree, {names[0]}, has" if one else f"{len(names)} new trees have",
+        question=("What do you think of the new tree, is it worth the detour?" if one
+                  else "What do you think of the new trees, are they worth the detour?"))
 
 
 def _private_addresses():
@@ -1202,9 +1211,6 @@ def heads_up(send):
             continue
         who = e.get("display_name") or (e.get("user_id") or "?")[:8]
         names = [trees[t] for t in live]
-        shown = names[:12]
-        what = (f"one new tree, {shown[0]}, has" if len(live) == 1
-                else f"{len(live)} new trees have")
         links = "\n".join(f"{trees[t]}: {BASE_URL}{urls[t]}" for t in live[:12])
         if len(live) > 12:
             links += f"\nand {len(live) - 12} more on the list"
@@ -1222,9 +1228,7 @@ def heads_up(send):
                         break
         # No App Store line in any mail to a reader (Hidde, 2026-10-19).
         no_link, appline = True, ""
-        body = HEADS_UP_BODY.format(place=place, what=what, links=links,
-                                    them="it" if len(live) == 1 else "them",
-                                    listlink=_list_link(slug), appline=appline)
+        body = heads_up_body(place, names, links, _list_link(slug), appline)
         subject = HEADS_UP_SUBJECT.format(place=place)
         if mailcheck_ok:
             # Somebody on mailcheck's own no-app list is judged as the person

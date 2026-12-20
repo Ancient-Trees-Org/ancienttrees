@@ -618,6 +618,10 @@ Waste added a chestnut, El Abuelo, to their article on our trees. My reply asked
 
 Julie declined the ambassador ask because she moves next year. The draft said "I completely understand about the move". Hidde: **"we dont understand the move wtf is that"**. His "I completely understand" form answers a no or a busy, said back to that no; tacked onto news of their life it reads as nonsense. A move, a holiday, a new job: wish them well ("Good luck with the move!") and leave it.
 
+## 2026-12-20: the ambassador heads-up asks one question, never a list of chores
+
+The automatic mail about new trees said "since you look after Baarn for us" and then "You could really help by:" with three tasks (check the list, add or remove, photographs). Hidde rewrote it: "since you're Baarn ambassador", and in place of the three tasks **"What do you think of the new trees, are they worth the detour?"** Name the role they have, and ask for their opinion on the thing the mail is about. (scripts/test_heads_up_mail.py)
+
 ## 2026-12-14: a report that a tree is gone gets thanks, nothing more (Velletri, Dikke Boom)
 
 Two readers told us a tree was gone. The drafts thanked them, said it was off the map, then asked for another tree nearby, and the Velletri one also asked "if the photo showed another tree". Hidde: **"if the photo showed another tree rare vraag"** and **"bedank gewoon vraag niet om meer"**. A reader who reports a loss gets the thanks and what we did. Never an ask on top of that, and never a guess at what went wrong on their side.
