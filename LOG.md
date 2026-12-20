@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-20 reader judge: a leaning pine in Etoy live
+
+- Live: **The Leaning Pine of Etoy** (etoy/ety_001), a new one-tree place in Vaud, Switzerland. It is a tall pine leaning out over a street corner by the village church, with its crown above the roofs. The reader's device GPS fix gives a confirmed pin. Both of their photographs are up and show the same tree (my look and the blind look both say yes). The front-lit one leads and the backlit one is in the gallery. The reader called it a Scots pine, but the upper bark is grey, not orange, so the species stays "Pine (Pinus sp.)" and the page asks. The age, 80 to 130 years, is the reader's estimate. Titles are in seven languages.
+- No copyright notices, reports, note checks, reader edits or feedback were open. `reader_backlog.py --unjudged` was empty at the start and the end.
+
 ## 2026-12-20 reader judge: a Rotterdam wingnut live, two photographs of mapped trees asked of Hidde
 
 - Live: **The Wingnut on the Statensingel** (rotterdam/rot_019), a big low-limbed Caucasian wingnut by the water at the east end of the Statensingel in Blijdorp. It is the reader's photograph, with a hand-placed pin marked approximate. Titles are in all seven languages, and the meta now says 18 locations.

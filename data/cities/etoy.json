@@ -1,0 +1,95 @@
+{
+  "city": "Etoy",
+  "country": "Switzerland",
+  "status": "needs_curation",
+  "intro": "Etoy is a village in the canton of Vaud, above the north shore of Lake Geneva between Morges and Rolle. A visitor sent us one of its trees: a tall pine that leans out over a street corner near the church, its crown standing above the roofs around it. We know little more about it yet, and if you know its story, tell us on its page.",
+  "meta_description": "A tall leaning pine at a street corner in Etoy, Vaud, above Lake Geneva: where it stands and what we know so far.",
+  "question_meta": "Etoy's mapped tree is a tall pine leaning over a street corner by the church, 80 to 130 years old by a visitor's estimate.",
+  "question_answer": "The Leaning Pine of Etoy, a tall pine at a street corner by the village church, its crown above the roofs. A visitor puts it at 80 to 130 years old. It is the only tree we map here so far.",
+  "question_context": "Everything this page says about the pine comes from a visitor's photographs and the spot they sent them from. They show a tall pine with a straight, plated trunk that leans away from a pair of old stone gate pillars at a street corner, then opens into a broad, dark crown above the roofs of the houses around it. The church tower stands just behind, and the signposts at the corner point to Lausanne, Saint-Prex and Geneva. The visitor puts the tree at 80 to 130 years old. We have found no register entry or published account of it, so its age, its exact species and who planted it are open questions. The visitor named it a Scots pine; the bark high on the trunk, grey rather than the orange of a Scots pine, makes us less sure, so the page calls it a pine for now. If you know which it is, or how long it has stood at this corner, tell us on its page and we will add it.",
+  "hero_tree_id": "ety_001",
+  "oldest_tree_id": "ety_001",
+  "faq": [
+    {
+      "q": "What is the oldest tree in Etoy?",
+      "a": "The only tree we map here is a tall pine at a street corner by the church, 80 to 130 years old by a visitor's estimate."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "It stands at a street corner and is seen from the street. We do not know whether the ground at its foot is private, so look from the road."
+    },
+    {
+      "q": "What kind of pine is it?",
+      "a": "We are not sure yet. The visitor who sent it named it a Scots pine; the grey bark high on the trunk makes a black pine possible too. Tell us if you know."
+    }
+  ],
+  "trees": [
+    {
+      "id": "ety_001",
+      "name": "The Leaning Pine of Etoy",
+      "species": "Pine (Pinus sp.)",
+      "age_estimate": "80 to 130 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Street corner by the church, Etoy, canton of Vaud",
+        "latitude": 46.4868977924853,
+        "longitude": 6.42062710384643,
+        "neighbourhood": "Etoy"
+      },
+      "how_to_recognise": "A tall pine leaning out over a street corner beside two old stone gate pillars, its crown above the roofs, with signposts to Lausanne and Geneva at its foot and the church tower behind.",
+      "access": "Seen from the street corner where it stands; we do not know whether the ground at its foot is private.",
+      "story": "A lone pine that leans out over a street corner in Etoy and carries its crown higher than the roofs and the church tower beside it. Etoy is a village above the north shore of Lake Geneva, between Morges and Rolle. The tree is 80 to 130 years old by a visitor's estimate.",
+      "verified_sources": [],
+      "found_by_reader": {
+        "sighting_id": "79eae424-cbc5-453d-b5ca-e174aa942e7e",
+        "date": "2026-12-20"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "79eae424-cbc5-453d-b5ca-e174aa942e7e",
+        "moved_m": 0,
+        "date": "2026-12-20",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-20 reader judge: sent by a reader through the app (79eae424-cbc5-453d-b5ca-e174aa942e7e). Photograph viewed: a tall pine leaning out over a village street corner, its straight plated trunk rising beside old stone gate pillars to a broad dark crown well above the roofs, the church tower and signposts to Lausanne and Geneve behind, winter daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Scots Pine in Etoy', species 'Scots Pine', age '80-130'. Species kept at genus: the upper trunk and limbs look grey-brown, not the orange of a Scots pine; black pine possible. No register entry within 100 m, no article within 300 m (corroborate.py).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/ety_001-the-leaning-pine-of-etoy-79eae424-x1.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date, kept by the app",
+        "source": "contributor",
+        "contributor_user_id": "p_064cc750d7e96fa90046487e",
+        "sighting_id": "79eae424-cbc5-453d-b5ca-e174aa942e7e-extra-1",
+        "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-20 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+        "lead_since": {
+          "date": "2026-12-20",
+          "why": "the whole tree in front light and colour; the old lead is a backlit silhouette"
+        }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/ety_001-leaning-pine-of-etoy.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date",
+          "source": "contributor",
+          "contributor_user_id": "p_064cc750d7e96fa90046487e",
+          "sighting_id": "79eae424-cbc5-453d-b5ca-e174aa942e7e",
+          "note": "Photographed by a reader and sent through the app (2026-12-20); viewed and approved on 2026-12-20: a tall pine leaning out over a village street corner, its straight plated trunk rising beside old stone gate pillars to a broad dark crown well above the roofs, the church tower and signposts to Lausanne and Geneve behind, winter daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        }
+      ]
+    }
+  ]
+}

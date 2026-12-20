@@ -2490,6 +2490,23 @@
    },
    "tree": "mainau/mnu_005"
   },
+  "79eae424-cbc5-453d-b5ca-e174aa942e7e": {
+   "extras": {
+    "1": {
+     "date": "2026-12-20",
+     "file": "ety_001-the-leaning-pine-of-etoy-79eae424-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the long low limb that leaves the leaning trunk at the base of the crown and reaches out sideways, above the stone gate pillar with the Z.I. Etoy Geneve signpost",
+     "in_new": "trunk leaning right from behind the pillar with the signpost, the long limb at the crown's base reaching left",
+     "in_old": "trunk leaning left beside the pillar with the Z.I. Etoy Geneve signpost, the long limb at the crown's base reaching right"
+    }
+   },
+   "tree": "etoy/ety_001"
+  },
   "7a13092f-31be-4a43-8aa7-0f12693c611a": {
    "extras": {
     "1": {

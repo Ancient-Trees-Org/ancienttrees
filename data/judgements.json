@@ -259,6 +259,34 @@
    "agreed": null
   },
   {
+   "id": "lead:79eae424-cbc5-453d-b5ca-e174aa942e7e",
+   "seen": "2026-12-20",
+   "kind": "a tree we do not map",
+   "tree": "Scots Pine in Etoy",
+   "city": null,
+   "species": "Scots Pine",
+   "photo": "p_064cc750d7e96fa90046487e/79EAE424-CBC5-453D-B5CA-E174AA942E7E.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Scots Pine"
+   },
+   "verdict": "publish",
+   "reason": "Live as etoy/ety_001: a tall leaning pine standing out above the roofs at a village street corner in Etoy, seen from the street; device GPS fix, so a confirmed pin; two photographs of the same tree, the front-lit one leads. Species kept at genus (upper bark grey, not Scots pine orange).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:5d7c084e-0d59-4c25-9e03-3ea433d1eb3d",
    "seen": "2026-12-19",
    "kind": "a tree we do not map",
