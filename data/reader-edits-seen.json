@@ -1590,6 +1590,22 @@
     "species": "Sycamore"
    }
   },
+  "3b74d608-55a3-4a11-af20-cb62ccb359af": {
+   "seen_at": "2026-12-20T12:27:19",
+   "tree": "tenerife/tfe_010",
+   "values": {
+    "age": "320 years",
+    "girth_cm": 200,
+    "lat": 28.413862,
+    "lng": -16.544688,
+    "months": [
+     12
+    ],
+    "name": "Dragon tree in Tenerife",
+    "note": "6cee49433b254e48",
+    "species": "Dragon Tree"
+   }
+  },
   "3bd8959a-5ec2-40ec-b6c1-c71fc977f6dd": {
    "seen_at": "2026-12-16T11:29:11",
    "tree": "varese/var_010",
