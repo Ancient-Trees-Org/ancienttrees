@@ -204,6 +204,28 @@
    "agreed": null
   },
   {
+   "id": "sight:16325411-165b-4ed1-8762-8a95f820cdad",
+   "seen": "2026-12-21",
+   "kind": "photo of a tree we map",
+   "tree": "The Winnie the Pooh Oak",
+   "city": "Ellesmere",
+   "species": "Oak (Quercus sp.)",
+   "photo": "out/sightings/16325411-165b-4ed1-8762-8a95f820cdad.jpg",
+   "reader_note": "Photograph sent from this tree’s page on the website. The position on this row is the tree’s own published coordinate, not a device fix, and is not evidence about the pin. Its date is the photograph’s own date.",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Oak (Quercus sp.)"
+   },
+   "verdict": "publish",
+   "reason": "Posed photograph of two people before the broad old roadside oak; the page had no photograph, so it leads as a stand-in (people_subject) until a photograph of the tree alone comes. Live on ellesmere/ell_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:68968c05-1418-4111-9c9b-55146d5ea909",
    "seen": "2026-12-20",
    "kind": "a tree we do not map",
