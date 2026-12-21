@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-21 fourth attempt: shelf still empty, nothing shipped
+
+- Same state as the three attempts before: no claims, `leads.py --ready` 0, `passcheck.py --pending` only stale files, duplicates and id clashes. `vendor_photos.py` could not make hor_001 and ulh_001 small copies here (no Pillow on the runner); the daily photos.yml or a Mac session does it.
+- Nothing shipped.
+
 ## 2026-12-21 third attempt: shelf still empty, nothing shipped
 
 - Pulled, no claims standing, `leads.py --ready` 0. `passcheck.py --pending` lists only stale files, duplicates within 50 m of live trees and id clashes with live trees, so no write pass is safe. Reader backlog empty. Health's only red is still the Perth count row, kept open on purpose.
