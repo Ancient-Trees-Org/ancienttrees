@@ -4509,6 +4509,16 @@
         "The Søndermarken Oak"
       ],
       "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_a617f5fd22d772c79b1e7a0b",
+      "place_slug": "cambridge",
+      "place_name": "Cambridge",
+      "date": "2026-12-21",
+      "trees": [
+        "The Veteran Oak of Eddington"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
