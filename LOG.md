@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-21 night run, third attempt: same finding, nothing shipped
+
+- Pulled, no claims standing, `leads.py --ready` 0, `prepare.py --status` names no workable staged city while own research is paused. The pending list is still only stale or duplicate files. Open Perth row waits on Hidde and the reader. Shipped 0 trees; no dispatch made, because nothing was safe to write.
+
 ## 2026-12-21 night run, later attempt: nothing left to write or fix
 
 - No claims standing. `leads.py --ready` is 0. `passcheck.py --pending` lists only stale files (already published) and id clashes or duplicates within 50 m of live trees. None is safe to write, so I wrote nothing. Taiwan's one entry is also published. `enrich.py --next` is empty; own research is paused.
