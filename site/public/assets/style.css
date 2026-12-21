@@ -3956,10 +3956,11 @@ body:has(form.hero-search) .nav-search, body:has(form.ex-search) .nav-search { d
 /* Under the title: the district plain, the park a link, the thumb. */
 .td-page .tree-place a { color: var(--moss); }
 
-/* The story, collapsed to about six lines with Read more. */
+/* The story: past 150 words, five lines with Read more, as AllTrails and
+   the App Store (TreeDetail.astro storyLong): five lines of the 17px story. */
 .td-story-wrap { position: relative; margin-top: 1.75rem; }
 .td-story-wrap .td-story { margin-top: 0; }
-.td-story-wrap.is-collapsed .td-story { max-height: 9.5em; overflow: hidden;
+.td-story-wrap.is-collapsed .td-story { max-height: calc(5 * 17px * 1.55); overflow: hidden;
   -webkit-mask-image: linear-gradient(#000 70%, transparent); mask-image: linear-gradient(#000 70%, transparent); }
 .td-story-more { display: inline-block; margin-top: 6px; padding: 0; border: 0; background: none; font: inherit; font-size: 15px; font-weight: 600;
   color: var(--moss); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; min-height: 32px; }

@@ -93,6 +93,25 @@ const loc = tree.location;
 const notesHere = builtNotes(tree.id);
 const photo = p.shots[0] ?? null;
 const isApprox = locationIsApproximate(tree);
+// Read more only on a long story (Hidde, 2026-12-21: "only show it once we
+// surpass that number"). AllTrails and the App Store show five lines, then
+// "more", but their texts run 300 to 600 words, so the button hides most of
+// it. Ours run 75 to 250, and at the old six-line cut a 115-word story hid
+// four lines behind a fade. So: 150 words or fewer is shown whole (about four
+// in five trees); past that, five lines and Read more, which then hides at
+// least two thirds. Counted in words with Intl.Segmenter, so Japanese counts
+// the same way as the spaced languages (CONVENTIONS.md, Read more).
+const STORY_FOLD_WORDS = 150;
+const storyWords = (() => {
+  const t = p.story ?? "";
+  try {
+    const seg = new Intl.Segmenter(p.lang, { granularity: "word" });
+    let n = 0;
+    for (const w of seg.segment(t)) if (w.isWordLike) n++;
+    return n;
+  } catch { return t.split(/\s+/).filter(Boolean).length; }
+})();
+const storyLong = storyWords > STORY_FOLD_WORDS;
 // The per-tree sources, back on 2026-10-01 after Google's 09-28 demotion
 // (Hidde: "punt 1 klinkt als een goed idee"). They were taken off on 09-24 as
 // noise; Google's own self-assessment asks whether a page shows "clear
@@ -297,15 +316,11 @@ const OWN_WORDS = new Set(["tdy_001"]);
       </p>
     )}
 
-    {/* THE STORY, collapsed to about six lines with Read more (Hidde,
-        2026-10-24, lifting his 09-27 wish for the full text: "look at the
-        page holistically"). AllTrails and Google Maps both truncate the
-        description and put the practical rows before the long text. The
-        inline script at the foot collapses only a story that is really
-        longer than the window, so a short one never gets a button. */}
-    <div class="td-story-wrap">
+    {/* THE STORY: whole up to 150 words, past that five lines with Read
+        more (storyLong above). The inline script at the foot folds it. */}
+    <div class="td-story-wrap" data-long={storyLong ? "1" : undefined}>
       <div class="prose-block td-story"><p set:html={latinHtml(p.story)} /></div>
-      <button type="button" class="td-story-more" data-more={U.readMore} data-less={U.readLess} hidden>{U.readMore}</button>
+      {storyLong && <button type="button" class="td-story-more" data-more={U.readMore} data-less={U.readLess} hidden>{U.readMore}</button>}
     </div>
     {seasonal && (
       <section class="td-section td-seasons" data-south={loc.latitude! < 0 ? "1" : undefined}>
@@ -670,12 +685,12 @@ const OWN_WORDS = new Set(["tdy_001"]);
       b.addEventListener('click', function() { el.classList.add('open'); b.remove(); });
       el.insertAdjacentElement('afterend', b);
     });
-    // The story: collapsed only when it is clearly longer than the window
-    // (about six lines), so a short story never gets a Read more.
-    var w = document.querySelector('.td-story-wrap');
+    // The story: folded only when it is over 150 words (storyLong), so a
+    // short story never gets a Read more on any width.
+    var w = document.querySelector('.td-story-wrap[data-long]');
     if (w) {
       var st = w.querySelector('.td-story'), btn = w.querySelector('.td-story-more');
-      if (st && btn && st.scrollHeight > 240) {
+      if (st && btn) {
         w.classList.add('is-collapsed');
         btn.hidden = false;
         btn.addEventListener('click', function() {

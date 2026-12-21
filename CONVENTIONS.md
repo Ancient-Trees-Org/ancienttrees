@@ -3406,6 +3406,8 @@ Hidde: "should the option to add more than one photo also be added to all tree a
 
 **Changed 2026-10-30, the App Store's exact shape, app** (Hidde: the "Read more" button was "een beetje raar" with "een raar effect als je erop klikt"). The App Store puts "more" at the end of the last visible line over a short fade; a tap on the text opens the rest at once, and there is no "less". Ours (ExpandableText.swift, story and access lines alike): the same, with no animation (the animated line limit cross-faded the paragraph while the page slid), cut by measured height rather than a character count. The website's .td-clamp still has its button under the text.
 
+**Changed 2026-12-21, the story folds only past 150 words, website** (Hidde, on the Olive of Mouchão: the Read more "doesn't make a whole lot of sense anymore" now the stories are short). Measured in his Chrome: AllTrails' trail description and the App Store's description both clamp at 5 lines, Tripadvisor's reviews at 4, but their texts run 300 to 600 words, so "more" hides most of it. Ours run 75 to 250 (median 95), and the old six-line cut showed a 115-word story's first six lines and faded out the last four. Guidance (snook.ca, Baymard) is the same: never a Read more that reveals a few lines. So: 150 words or fewer always whole, about four in five trees; past 150, five lines and Read more, which then hides at least two thirds. Counted with Intl.Segmenter, so Japanese counts like the spaced languages. TreeDetail.astro STORY_FOLD_WORDS. The apps still fold at six lines (ExpandableText).
+
 ---
 
 ## A line of explanation on the "add" sheet? (2026-09-27)
