@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-21 reader judge: nothing from readers, another demo photo of ours rejected
+
+- No product change. The only queued photo (b9438392, sent for the Totteridge Yew lon_001) came from our own "Demo" account, with its GPS in Amsterdam. Like the earlier demo sends, it shows a camphor at a Japanese shrine, not the yew. It is rejected (`wrong_subject`) and no lead was filed.
+- Nothing else waited: no copyright notices, reports, note checks, reader edits, tips, feedback or readers' words. The 12 old own-account leads were left as before. `reader_backlog.py --unjudged` found nothing at the start or the end; qa source-only is clean.
+
 ## 2026-12-21 reader judge: the Aston Oak's sender asks for a credit line, left for Hidde
 
 - No product change this run. The one new item was a mail reply on the Aston Oak (Oswestry, osw_001). The sender asks us to add that they recorded the tree in 2008.
