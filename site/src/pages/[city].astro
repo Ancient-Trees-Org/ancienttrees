@@ -298,7 +298,7 @@ const avgLng = markers.reduce((s, m) => s + m.lng, 0) / markers.length;
 
 ---
 <Base title={title} description={description} canonical={canonical} headExtra={headExtra} footer={false}>
-  <div class="split">
+  <div class="split" data-app-city={city.id}>
     <aside class="panel" id="sheet">
       <div class="sheet-grab">
         <PlaceHead crumbs={crumbItems} eyebrow={country} lead={ui("en").heading("{c}")} name={cityName}

@@ -1009,6 +1009,49 @@ def walk_stays_signed_in(browser, base):
                 pass
 
 
+def walk_open_in_app(browser, base):
+    """On an iPhone the sheet's "Open in the app" goes to the tree that was
+    tapped, else to the page's own tree or city, else nowhere in particular
+    (Hidde, 2026-12-21: from the home page it always opened General Sherman,
+    the first card on it)."""
+    bad = []
+    ctx = browser.new_context(
+        viewport={"width": 390, "height": 844},
+        user_agent="Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 "
+                   "(KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1")
+    href = """() => { const d = document.getElementById('signin-dialog'), a = document.getElementById('signin-openapp');
+        return d && d.open && a && !a.hidden ? a.href.split('.app/open')[1] : 'no sheet'; }"""
+    save = """() => { const ids = new Set(), b = Array.from(document.querySelectorAll('.save-btn[data-tree]'))
+        .filter((x) => !ids.has(x.dataset.tree) && ids.add(x.dataset.tree))[1];
+        if (!b) return ''; b.click(); return b.dataset.tree; }"""
+    try:
+        for path, own in (("/", ""), ("/species", ""), ("/london", "?city=london"), ("/nl/amsterdam", "?city=amsterdam"),
+                          ("/london/totteridge-yew", "tree")):
+            page = ctx.new_page()
+            page.goto(base + path, wait_until="domcontentloaded", timeout=LOAD_MS)
+            page.wait_for_function("() => window.atCollection && window.atOpenSignIn", timeout=10000)
+            if own == "tree":
+                own = "?tree=" + page.evaluate("() => document.querySelector('[data-et-tree]').dataset.tree")
+            page.evaluate("() => window.atOpenSignIn()")
+            got = page.evaluate(href)
+            if got != own:
+                bad.append("%s: signing in offers the app at '%s', not '%s'" % (path, got, own))
+            if path in ("/", "/london"):
+                page.evaluate("() => document.getElementById('signin-dialog').close()")
+                page.wait_for_timeout(300)
+                tree = page.evaluate(save)
+                page.wait_for_timeout(1000)
+                got = page.evaluate(href)
+                if not tree or got != "?tree=" + tree:
+                    bad.append("%s: saving %s offers the app at '%s'" % (path, tree or "(no second card)", got))
+            page.close()
+        return bad
+    except Exception as e:
+        return bad + ["the walk stopped: %s" % str(e).splitlines()[0][:160]]
+    finally:
+        ctx.close()
+
+
 def run_hand_walks(browser, base, failures):
     """The two walks above, each failure once more before it counts."""
     for path in BUTTON_PAGES:
@@ -1042,6 +1085,14 @@ def run_hand_walks(browser, base, failures):
         print("  FAIL  stays signed in: %s" % one)
     if not what:
         print("  ok    stays signed in: an open tab, two tabs, sign out here only")
+    what = walk_open_in_app(browser, base)
+    if what:
+        what = walk_open_in_app(browser, base)
+    for one in what:
+        failures.append(("/", "open in the app", "phone", one))
+        print("  FAIL  open in the app: %s" % one)
+    if not what:
+        print("  ok    open in the app: the tapped tree, else the page's own")
     return browser
 
 

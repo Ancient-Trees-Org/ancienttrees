@@ -500,6 +500,23 @@ export const SIGNIN_JS = `
       });
   }
 
+  // WHERE "OPEN IN THE APP" LANDS: the tree that was tapped, else the tree or
+  // the city this page is about, else the app as it stands. Never a tree that
+  // merely happens to be on the page: until 2026-12-21 this took the first
+  // [data-tree] it found, so from the home page every tap opened General
+  // Sherman, the first card there (Hidde). pagecheck walk_open_in_app.
+  // Another domain, so iOS opens the app (site-config OPEN_APP_URL).
+  function appHref(want) {
+    var page = document.querySelector('[data-et-tree]');
+    var city = document.querySelector('[data-app-city]');
+    var at = location.hash.indexOf('#tree=') === 0 ? location.hash.slice(6) : '';
+    try { at = decodeURIComponent(at); } catch (e) { at = ''; }
+    var tree = (want && want.tree) || (page && page.getAttribute('data-tree')) || at;
+    return 'https://open.ancienttrees.app/open'
+      + (tree ? '?tree=' + encodeURIComponent(tree)
+        : city ? '?city=' + encodeURIComponent(city.getAttribute('data-app-city')) : '');
+  }
+
   // ONE WIRING, RUN PER SURFACE. The dialog and the account page render the
   // same panel (SignInPanel.astro) with different id prefixes, because both
   // are on /account at once and two elements cannot share an id. Everything
@@ -511,9 +528,6 @@ export const SIGNIN_JS = `
 
     // CONTINUE IN THE APP takes the loud slot on an iPhone and nowhere else,
     // demoting Google, which holds it everywhere else.
-    // The tree id rides along so the app lands on the tree the reader was
-    // standing on; it comes off the save heart, the one element already
-    // carrying it on every tree page.
     var ua = navigator.userAgent || '';
     var isIOS = /iPhone|iPad|iPod/.test(ua)
       || (ua.indexOf('Macintosh') > -1 && navigator.maxTouchPoints > 1);
@@ -521,12 +535,8 @@ export const SIGNIN_JS = `
       var open = el('openapp');
       var loud = document.querySelector('#' + p + '-google.oauth-loud');
       if (loud) { loud.classList.remove('oauth-loud'); loud.classList.add('oauth-quiet'); }
-      var t = document.querySelector('[data-tree]');
-      var slug = location.pathname.split('/').filter(Boolean)[0] || '';
-      var q = t && t.dataset.tree ? '?tree=' + encodeURIComponent(t.dataset.tree)
-            : (slug && slug !== 'account' ? '?city=' + encodeURIComponent(slug) : '');
-      // Another domain, so iOS opens the app (site-config OPEN_APP_URL).
-      open.setAttribute('href', 'https://open.ancienttrees.app/open' + q);
+      // Where it lands is decided again at every opening (atOpenSignIn).
+      open.setAttribute('href', appHref());
       open.hidden = false;
       // The rule separates continuing from signing in, so it belongs directly
       // under the app button rather than where the sign-in layout left it.
@@ -667,6 +677,8 @@ export const SIGNIN_JS = `
       }
       localStorage.setItem('ancienttrees_pending', JSON.stringify(keep));
     } catch (e) {}
+    var toApp = document.getElementById('signin-openapp');
+    if (toApp) toApp.setAttribute('href', appHref(want));
     // Name the tree that was just saved. A 'feedback' reason (the gated
     // vote/report/contribute flows) swaps both lines: nothing was saved, so the
     // save wording would be a lie. On a phone the headline is already the app

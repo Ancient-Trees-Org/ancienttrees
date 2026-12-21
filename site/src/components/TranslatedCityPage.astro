@@ -149,7 +149,7 @@ const nearby = nearbyCitiesFor(
 const cityHasQuestion = hasQuestionPage(city);
 ---
 <Base title={tr.title} description={tr.meta_description} canonical={canonical} headExtra={headExtra} footer={false} lang={lang}>
-  <div class="split">
+  <div class="split" data-app-city={cslug}>
     <aside class="panel" id="sheet">
       <div class="sheet-grab">
       <PlaceHead crumbs={[[U.citiesCrumb, `/${lang}/cities`], [tr.city, null]]} eyebrow={countryLabel}

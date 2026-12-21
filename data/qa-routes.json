@@ -2,6 +2,13 @@
  "_about": "What a person does in Ancient Trees, and which test walks it on each platform (Hidde, 2026-12-08: \"het lijkt me goed dat we app en web dezelfde quality assurance gaan geven\"). Each platform's value is a test, as a path from the repository root and then what in it, or a line starting \"open:\" that says what is missing. qa.py check_every_route_has_a_test_or_says_so() refuses a row without all three, and a test path that does not exist. 'when' says when the web's test runs: deploy (blocks the deploy, and hourly on the live site through pages-live.yml) or daily (signedin-walk.yml, smoke.yml). An open cell is a gap to close, never a reason to delete the row.",
  "rows": [
   {
+   "route": "Open in the app, from the website's sheet, lands on the tree or city the person was at",
+   "web": "scripts/pagecheck.py walk_open_in_app()",
+   "web_when": "deploy",
+   "ios": "open: the sheet's address is tested on the web; ContentView.continued(), which reads it, has no test",
+   "android": "open: the sheet shows this button on an iPhone only"
+  },
+  {
    "route": "Every page opens without crashing, hanging or a script error",
    "web": "scripts/pagecheck.py check()",
    "web_when": "deploy",

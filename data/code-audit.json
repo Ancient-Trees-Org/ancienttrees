@@ -2323,6 +2323,16 @@
    "found_by": "hidde",
    "test": "android/app/src/test/java/app/ancienttrees/account/AccountTest.kt onlyTheServersOwnNoEndsASession",
    "fixed_in": "444462605"
+  },
+  {
+   "id": "ESC-2026-12-21-on-an-iphone-the-sign-in-sheet-s-open-in",
+   "surface": "WEB",
+   "kind": "BUG",
+   "file": "site/src/lib/signin-js.ts",
+   "summary": "On an iPhone the sign-in sheet's Open in the app opened the first tree on the page (General Sherman from the home page) instead of the tree or city the person was at",
+   "first_seen": "2026-12-21",
+   "status": "open",
+   "found_by": "hidde"
   }
  ]
 }
