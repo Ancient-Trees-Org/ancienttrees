@@ -29,7 +29,8 @@ struct TreePlaceHeader: View {
     var near: String? = nil
 
     /// Species and age, the card's own line.
-    private var meta: String {
+    private var meta: String { Self.meta(tree, near: near) }
+    static func meta(_ tree: Tree, near: String?) -> String {
         var parts = [tree.shownCommonName]
         if let short = tree.shownAgeShort, !short.isEmpty {
             parts.append(short)

@@ -182,6 +182,7 @@
     <string name="bar_directions">Cómo llegar</string>
     <string name="bar_collect">Coleccionar</string>
     <string name="far_away">a %1$s</string>
+    <string name="first_tree_closer">¿Conoces un árbol especial más cerca?</string>
     <string name="girth">Perímetro</string>
     <string name="girth_value">%1$s m</string>
     <string name="location_approx_short">Ubicación aproximada.</string>

@@ -21,6 +21,8 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.offset
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -353,6 +355,8 @@ fun TreeCard(
     showHeart: Boolean = true,
     showText: Boolean = true,
     uniformTitle: Boolean = false,
+    /** Width by height of the photograph; null is the list card's 190 (TreeCard.swift photoRatio). */
+    photoRatio: Float? = null,
 ) {
     val brand = Brand.colors
     val marks = LocalTreeMarks.current
@@ -365,7 +369,7 @@ fun TreeCard(
             .border(1.dp, brand.hairline, shape)
             .clickable(interactionSource = remember { MutableInteractionSource() }, indication = androidx.compose.foundation.LocalIndication.current, onClick = onOpen),
     ) {
-        Box(Modifier.fillMaxWidth().height(190.dp).background(leafTile())) {
+        Box(Modifier.fillMaxWidth().then(if (photoRatio == null) Modifier.height(190.dp) else Modifier.aspectRatio(photoRatio)).background(leafTile())) {
             val photo = tree.photo
             if (photo != null) {
                 // The leaf tile with a white spinner until it lands (TreeCard.swift:116);
@@ -407,8 +411,63 @@ fun TreeCard(
     }
 }
 
-/** A tapped pin's card (TreePlaceBody): the TreeCard with no text, on the sheet's 16 point edges. */
+/** The words of the first tree's card, shared with the sum of its height (MapTab.firstCard). */
+internal val WHY_STYLE = androidx.compose.ui.text.TextStyle(fontSize = 16.sp, lineHeight = 21.sp, textAlign = androidx.compose.ui.text.style.TextAlign.Center)
+
+/**
+ * A tapped pin's card (TreePlaceBody): the TreeCard with no text, on the sheet's 16
+ * point edges, its photograph 3:2 as on the iPhone since 2026-12-09.
+ */
 @Composable
-fun TreePlaceBody(tree: Tree, onOpen: () -> Unit) {
-    TreeCard(tree, onOpen, Modifier.padding(horizontal = 16.dp), showText = false)
+fun TreePlaceBody(
+    tree: Tree,
+    /** The one sentence on the card that opened by itself (feed/FirstTree.kt). */
+    why: String? = null,
+    /** That tree is far: the ask for one closer by, and the add flow behind it. */
+    onAddCloser: (() -> Unit)? = null,
+    onOpen: () -> Unit,
+) {
+    val brand = Brand.colors
+    Column {
+        if (why != null) {
+            Text(
+                why,
+                style = WHY_STYLE,
+                color = brand.ink,
+                maxLines = 4,
+                overflow = TextOverflow.Ellipsis,
+                modifier = Modifier.fillMaxWidth().padding(horizontal = 24.dp).offset(y = (-4).dp).padding(bottom = 10.dp).testTag("place-why"),
+            )
+        }
+        TreeCard(
+            tree, onOpen, Modifier.padding(horizontal = 16.dp), showText = false,
+            photoRatio = if (onAddCloser == null) 3f / 2f else 370f / 206f,
+        )
+        if (onAddCloser != null) {
+            // Google Maps' "Add a missing place" row, in the empty card's own clothes (EmptyPlaceCard).
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(12.dp),
+                modifier = Modifier
+                    .padding(horizontal = 16.dp).padding(top = 12.dp)
+                    .fillMaxWidth()
+                    .background(brand.surfaceMuted, RoundedCornerShape(14.dp))
+                    .padding(start = 16.dp, end = 12.dp, top = 12.dp, bottom = 12.dp),
+            ) {
+                Text(stringResource(R.string.first_tree_closer), fontSize = 15.sp, lineHeight = 19.sp, fontWeight = FontWeight.Medium, color = brand.ink, modifier = Modifier.weight(1f))
+                Box(
+                    contentAlignment = Alignment.Center,
+                    modifier = Modifier
+                        .heightIn(min = 44.dp)
+                        .clip(RoundedCornerShape(50))
+                        .background(brand.moss)
+                        .clickable(role = androidx.compose.ui.semantics.Role.Button, onClick = onAddCloser)
+                        .padding(horizontal = 16.dp)
+                        .testTag("first-tree-add"),
+                ) {
+                    Text(stringResource(R.string.cf_add_tree), fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = brand.ground, maxLines = 1)
+                }
+            }
+        }
+    }
 }

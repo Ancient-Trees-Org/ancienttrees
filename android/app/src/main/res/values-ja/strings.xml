@@ -180,6 +180,7 @@
     <string name="bar_directions">経路</string>
     <string name="bar_collect">集める</string>
     <string name="far_away">%1$s先</string>
+    <string name="first_tree_closer">もっと近くに特別な木を知っていますか？</string>
     <string name="girth">幹回り</string>
     <string name="girth_value">%1$s m</string>
     <string name="location_approx_short">おおよその位置です。</string>

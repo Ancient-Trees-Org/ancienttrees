@@ -99,6 +99,7 @@ class SheetState(initial: SheetHeight) {
     var pageProgress by mutableFloatStateOf(0f)
     /** The full screen height in px, so riders can compute their own places. */
     var screen by mutableFloatStateOf(0f)
+    var screenWidth by mutableFloatStateOf(0f)
     /** The half stop in px, for the map's parallax. */
     var halfPx by mutableFloatStateOf(0f)
     /** The sheet's top edge in px from the top of the screen (TreeRise's card top). */
@@ -117,6 +118,11 @@ fun MapSheet(
     modifier: Modifier = Modifier,
     fullInset: Float = 0f,
     cardFits: Boolean = false,
+    /**
+     * How high the card stop is in px, past the half if need be, for the one card
+     * that holds more than a photograph (BottomSheet.swift sheetCardRoom). 0: measured.
+     */
+    cardRoom: Float = 0f,
     /** A swipe up on a tapped tree's card opens its page (BottomSheet.swift sheetCardOpen). */
     cardOpen: (() -> Unit)? = null,
     /**
@@ -191,11 +197,14 @@ fun MapSheet(
             // The fitted card counts from the floating bar's depth, which is measured
             // from the edge already (map-pin's place row within 1 of the iPhone's).
             SheetHeight.CARD ->
-                if (cardFits && contentHeight > 0) minOf(headerBottom + contentHeight + barPx, halfPts)
+                if (cardFits && cardRoom > 0) cardRoom
+                else if (cardFits && contentHeight > 0) minOf(headerBottom + contentHeight + barPx, halfPts)
                 else with(density) { SheetStops.CARD.toPx() } + homeLift
             SheetHeight.HALF -> fitHalf
             SheetHeight.FULL -> page
         }
+        // A card allowed past the half is still a card: nothing folds until it is passed.
+        val foldFrom = if (cardFits) maxOf(fitHalf, cardRoom) else fitHalf
         val target = stop(state.height)
         val latestTarget by rememberUpdatedState(target)
         // Spring to the stop whenever it changes (a release, a pin, a search).
@@ -207,8 +216,9 @@ fun MapSheet(
         SideEffect {
             state.points = h
             state.screen = total
-            state.halfPx = fitHalf
-            state.pageProgress = ((h - fitHalf) / maxOf(page - fitHalf, 1f)).coerceIn(0f, 1f)
+            state.screenWidth = constraints.maxWidth.toFloat()
+            state.halfPx = foldFrom
+            state.pageProgress = ((h - foldFrom) / maxOf(page - foldFrom, 1f)).coerceIn(0f, 1f)
             state.topPx = total - h - bottom
         }
 
@@ -248,7 +258,9 @@ fun MapSheet(
             // Locked: only down, never up.
             val settled = if (isLocked && projected > now) latestTarget else projected
             val stops = SheetHeight.entries.filter {
-                (it != SheetHeight.CARD || cardFits) && (it != SheetHeight.BAR || results)
+                (it != SheetHeight.CARD || cardFits) && (it != SheetHeight.BAR || results) &&
+                    // Above the half, a small drag down fell onto it.
+                    (it != SheetHeight.HALF || !cardFits || cardRoom <= 0)
             }
             var next = stops.minBy { abs(stop(it) - settled) }
             // A tapped tree goes with a short swipe down (Hidde, 2026-11-24: the card

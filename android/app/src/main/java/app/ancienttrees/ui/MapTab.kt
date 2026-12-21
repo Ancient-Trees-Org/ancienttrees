@@ -175,6 +175,12 @@ fun MapTab(
     launch: MapLaunch,
     showDot: Boolean,
     onUseMyLocation: () -> Unit,
+    /** The tree that opens by itself, once, after the location question (feed/FirstTree.kt). */
+    first: app.ancienttrees.feed.FirstTree.Offer? = null,
+    /** The origin is the country of the phone's clock (FirstTree.home). */
+    atHome: Boolean = false,
+    /** Nothing in front of the map: a first tree never opens behind a page, a sheet or another tab. */
+    inFront: Boolean = true,
     onNeedsSignIn: (then: () -> Unit) -> Unit,
     onOpen: (Tree) -> Unit,
     onCollect: (Tree) -> Unit,
@@ -206,6 +212,12 @@ fun MapTab(
     val marks = LocalTreeMarks.current
     val sheet = remember { SheetState(launch.sheet) }
     var selected by remember { mutableStateOf<Tree?>(null) }
+    // That tree's card while it is the one shown: its header has the distance and its
+    // body the one sentence. Another pin, or letting go, ends it (MapTab.swift opened).
+    var opened by remember { mutableStateOf<app.ancienttrees.feed.FirstTree.Offer?>(null) }
+    fun openedAs(t: Tree) = opened?.takeIf { it.tree.id == t.id }
+    var together by remember { mutableStateOf<app.ancienttrees.map.Together?>(null) }
+    LaunchedEffect(selected?.id) { if (selected?.id != opened?.tree?.id) opened = null }
     val riseScope = rememberCoroutineScope()
     // The page waits for the chosen tree; another pin or a closed card lets it go.
     LaunchedEffect(selected?.id) {
@@ -213,7 +225,8 @@ fun MapTab(
     }
     if (rise != null && selected != null) SideEffect { if (!rise.standing && rise.top == null) rise.cardTop = sheet.topPx }
     fun openCard(t: Tree) {
-        TreeSource.mark("map/pin")
+        // Counted apart from a pin somebody chose.
+        TreeSource.mark(if (openedAs(t) == null) "map/pin" else "map/first")
         if (rise == null) { onOpen(t); return }
         rise.tree = t
         rise.cardTop = sheet.topPx
@@ -494,6 +507,56 @@ fun MapTab(
     }
     val navBottom = WindowInsets.navigationBars.getBottom(density).toFloat()
 
+    // HOW HIGH THE CARD THAT OPENS BY ITSELF STANDS (MapTab.swift firstCard): its
+    // header, the sentence, the photograph at this phone's width, the ask under it when
+    // the tree is far, and the bar, with at least 120 of map left for you and the tree.
+    // Where the ask would end up behind the bar it is left out.
+    val measurer = androidx.compose.ui.text.rememberTextMeasurer()
+    val farAway = stringResource(R.string.far_away)
+    val barPx = with(density) { (TabBar.floatDepth + 8.dp).toPx() }
+    fun firstCard(o: app.ancienttrees.feed.FirstTree.Offer): Pair<Float, Boolean> = with(density) {
+        val wide = sheet.screenWidth - 32.dp.toPx()
+        fun lines(text: String, style: androidx.compose.ui.text.TextStyle, max: Int, width: Float) = measurer.measure(
+            text, style, overflow = TextOverflow.Ellipsis, maxLines = max,
+            constraints = androidx.compose.ui.unit.Constraints(maxWidth = width.toInt().coerceAtLeast(1)),
+        ).size.height.toFloat()
+        val heading = lines(o.tree.shownName, PLACE_NAME_STYLE, 3, wide - 100.dp.toPx()) +
+            lines(placeMeta(o.tree, firstNear(o, farAway)), PLACE_META_STYLE, 2, wide - 100.dp.toPx())
+        val why = o.why?.let { 10.dp.toPx() + lines(it, WHY_STYLE, 4, wide - 16.dp.toPx()) } ?: 0f
+        val top = 55.dp.toPx() + maxOf(heading, 38.dp.toPx()) + why
+        val room = sheet.screen - navBottom - chromeBottom - 120.dp.toPx()
+        val far = top + wide * 206 / 370 + 80.dp.toPx() + barPx
+        if (o.far && far <= room) far to true else minOf(top + wide * 2 / 3 + barPx, room) to false
+    }
+    val cardRoom = opened?.takeIf { it.tree.id == selected?.id }?.let { firstCard(it) }
+    // The map goes out to you and the tree, and only then does its card rise. Never over
+    // something somebody is already doing (MapTab.swift show).
+    val inFrontNow by androidx.compose.runtime.rememberUpdatedState(inFront)
+    LaunchedEffect(first) {
+        val o = first ?: return@LaunchedEffect
+        fun free() = inFrontNow && selected == null && dropped == null && !searching && focusPlace == null &&
+            !MapMoved.sent && System.currentTimeMillis() - o.at < 6_000
+        // A moment on your own place first, or the two moves read as one jump.
+        if (o.you != null) kotlinx.coroutines.delay(500)
+        if (!free()) return@LaunchedEffect
+        together = app.ancienttrees.map.Together(o.tree.id, o.you, Here(o.tree.lat, o.tree.lng), firstCard(o).first + navBottom) {
+            free().also { yes ->
+                if (yes) {
+                    opened = o
+                    selected = o.tree
+                    app.ancienttrees.account.Measure.event("first_tree", mapOf(
+                        "tree" to o.tree.id, "away" to app.ancienttrees.feed.FirstTree.band(o.km),
+                        "answer" to if (o.you == null) "denied" else "allowed",
+                    ))
+                }
+            }
+        }
+    }
+    // Wide enough for a few trees (FirstTree.span), worked out once per place.
+    val openingSpan = remember(catalogue?.version, (origin.lat * 100).toInt(), (origin.lng * 100).toInt()) {
+        app.ancienttrees.feed.FirstTree.span(origin, trees)
+    }
+
     Box(Modifier.fillMaxSize()) {
         TreeMapView(
             trees = mapTrees,
@@ -536,6 +599,9 @@ fun MapTab(
             },
             onTapEmpty = { if (dropped != null) clearDropped() },
             dropped = dropped,
+            openingSpan = openingSpan,
+            atHome = atHome,
+            together = together,
             modifier = Modifier.fillMaxSize().graphicsLayer { translationY = sheet.parallax() },
         )
 
@@ -547,7 +613,7 @@ fun MapTab(
                     recentrePlacement(
                         coverage = sheet.points,
                         visible = sheet.screen - navBottom,
-                        cardPx = SheetStops.CARD.toPx(),
+                        cardPx = maxOf(SheetStops.CARD.toPx(), cardRoom?.first ?: 0f),
                         // 120 above the iPhone's 34 home indicator: over the 24 gesture bar
                         // the 10 between them too, as the sheet's stops (MapSheet homeLift).
                         minLift = 120.dp.toPx() + (34.dp.toPx() - navBottom).coerceAtLeast(0f),
@@ -596,6 +662,7 @@ fun MapTab(
             state = sheet,
             fullInset = if (searchBottom > 0) searchBottom + with(density) { 10.dp.toPx() } else 0f,
             cardFits = selected != null,
+            cardRoom = cardRoom?.first ?: 0f,
             // A swipe up on the tapped tree's card opens it, as a tap does (2026-12-04).
             cardOpen = selected?.let { t -> { openCard(t) } },
             // The card's top as it stands NOW, read when the finger starts: the
@@ -619,7 +686,7 @@ fun MapTab(
                     } else if (t == null) {
                         CountStrip(inReach, fold = sheet.pageProgress, atBar = sheet.height == SheetHeight.BAR, place = placeTitle)
                     } else {
-                        TreePlaceHeader(t, onShare = { onShare(t) }, onClose = { selected = null })
+                        TreePlaceHeader(t, onShare = { onShare(t) }, onClose = { selected = null }, near = openedAs(t)?.let { firstNear(it, farAway) })
                     }
                     // THE IPHONE AS IT SHIPS (Hidde, 2026-11-12, "maak hem verder af"):
                     // MapTab.swift's header stacks the count or the place row and the
@@ -632,7 +699,12 @@ fun MapTab(
             val t = selected
             val d = dropped
             if (t != null) {
-                TreePlaceBody(t, onOpen = { openCard(t) })
+                TreePlaceBody(
+                    t,
+                    why = openedAs(t)?.why,
+                    onAddCloser = if (cardRoom?.second == true) onAddTree else null,
+                    onOpen = { openCard(t) },
+                )
             } else if (d != null) {
                 DroppedPinBody(d, onAdd = {
                     clearDropped()
@@ -965,16 +1037,34 @@ private fun DroppedPinBody(spot: Here, onAdd: () -> Unit) {
 /** Five decimals, about a metre: what Google's card prints. */
 private fun droppedCoords(h: Here) = String.format(java.util.Locale.ROOT, "%.5f, %.5f", h.lat, h.lng)
 
+/** "0.5 km", "op 36 km", or the place where we do not know how far it is (MapTab.swift nearLine). */
+private fun firstNear(o: app.ancienttrees.feed.FirstTree.Offer, farAway: String): String? {
+    // The name says the place already as often as not.
+    val km = o.km ?: return o.tree.city.takeIf { !o.tree.name.contains(it, ignoreCase = true) }
+    val d = if (km < 10) Geo.short(km, Units.now) else EmptyPlace.distance(km)
+    return if (o.far) String.format(farAway, d) else d
+}
+
+/** Species and age, and how far away on the card that opened by itself. */
+private fun placeMeta(tree: Tree, near: String?): String = listOfNotNull(
+    tree.shownCommonName.ifEmpty { null }, tree.shownAgeShort?.ifEmpty { null } ?: tree.cardAge,
+    // Too long for one line it breaks after a dot, never before one.
+    near?.replace(' ', '\u00A0'),
+).joinToString("\u00A0· ")
+
+private val PLACE_NAME_STYLE = androidx.compose.ui.text.TextStyle(fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 20.sp, lineHeight = 24.sp, textAlign = TextAlign.Center)
+private val PLACE_META_STYLE = androidx.compose.ui.text.TextStyle(fontSize = 15.sp, textAlign = TextAlign.Center)
+
 /** Apple Maps' place row (TreePlaceHeader): share, the name and its meta, a cross. */
 @Composable
-internal fun TreePlaceHeader(tree: Tree, onShare: () -> Unit, onClose: () -> Unit) {
+internal fun TreePlaceHeader(tree: Tree, onShare: () -> Unit, onClose: () -> Unit, near: String? = null) {
     // The tapped pin has its answer once this card has had a frame.
     LaunchedEffect(tree.id) {
         androidx.compose.runtime.withFrameNanos { }
         app.ancienttrees.account.TapWatch.answered()
     }
     val brand = Brand.colors
-    val meta = listOfNotNull(tree.shownCommonName.ifEmpty { null }, tree.shownAgeShort?.ifEmpty { null } ?: tree.cardAge).joinToString(" · ")
+    val meta = placeMeta(tree, near)
     Row(
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(12.dp),

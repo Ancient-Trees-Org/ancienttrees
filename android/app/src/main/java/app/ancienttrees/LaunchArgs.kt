@@ -97,6 +97,10 @@ data class LaunchArgs(val args: List<String>, val testSession: String? = null) {
         get() = value("-AppleLocale")?.split("_", "-")?.takeIf { it.size == 2 && it[1].length == 2 }
             ?.let { java.util.Locale(it[0], it[1]) }
 
+    /** -first=yes|no plays the answer to the location question (Kit/FirstTree.swift), -first-file=<path> its own list. */
+    val first: Boolean? get() = value("-first")?.let { it == "yes" }
+    val firstFile: String? get() = value("-first-file")
+
     /** A fixed position, as the iPhone's sweep stands in Athens without a real fix. */
     val at: Pair<Double, Double>?
         get() = value("-at")?.split(",")?.takeIf { it.size == 2 }?.let { p ->

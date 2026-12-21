@@ -184,6 +184,7 @@
     <string name="bar_directions">Take me there</string>
     <string name="bar_collect">Collect</string>
     <string name="far_away">%1$s away</string>
+    <string name="first_tree_closer">Know a special tree closer by?</string>
     <string name="girth">Girth</string>
     <string name="girth_value">%1$s m</string>
     <string name="location_approx_short">Approximate location.</string>

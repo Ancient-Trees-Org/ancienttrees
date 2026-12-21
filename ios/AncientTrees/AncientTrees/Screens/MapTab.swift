@@ -1079,7 +1079,10 @@ struct MapTab: View {
 
     /// "500 m", "op 33 km", or the place where we do not know how far it is.
     private func nearLine(_ t: Tree) -> String? {
-        guard let o = opened(t) else { return nil }
+        opened(t).flatMap(nearLine)
+    }
+    private func nearLine(_ o: FirstTree.Offer) -> String? {
+        let t = o.tree
         // The name says the place already as often as not.
         guard let km = o.km else { return t.name.localizedCaseInsensitiveContains(t.city) ? nil : t.city }
         let d = km < 10 ? units.short(km: km) : EmptyPlace.distance(km, units.unit)
@@ -1100,7 +1103,9 @@ struct MapTab: View {
         let foot = BottomSheet<EmptyView, EmptyView>.homeIndicatorDepth
         let title = min(48, lines(o.tree.shownName, .systemFont(ofSize: 20, weight: .bold), wide - 112))
         let why = o.why.map { 14 + min(110, lines($0, .preferredFont(forTextStyle: .callout), wide - 16)) } ?? 0
-        let top = 72 + title + why, bar = TabBar.floatDepth + 8
+        let meta = min(40, lines(TreePlaceHeader.meta(o.tree, near: nearLine(o)),
+                                 .preferredFont(forTextStyle: .subheadline), wide - 112))
+        let top = 54 + title + meta + why, bar = TabBar.floatDepth + 8
         let room = screen.height - foot - chromeBottom - 120
         let far = top + wide * 206 / 370 + 82 + bar
         if o.far, far <= room { return (far, true) }

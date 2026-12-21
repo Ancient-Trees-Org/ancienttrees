@@ -858,6 +858,8 @@ struct BottomSheet<Header: View, Content: View>: View {
                         // down from the list.
                         let stops = SheetHeight.allCases.filter {
                             ($0 != .card || cardFits) && ($0 != .bar || results)
+                                // Above the half, a small drag down fell onto it.
+                                && ($0 != .half || !cardFits || cardRoom <= 0)
                         }
                         var next = stops.min {
                             abs(($0 == .full ? page : stop($0)) - settled)

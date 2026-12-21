@@ -182,6 +182,7 @@
     <string name="bar_directions">Indicazioni</string>
     <string name="bar_collect">Colleziona</string>
     <string name="far_away">A %1$s</string>
+    <string name="first_tree_closer">Conosci un albero speciale più vicino?</string>
     <string name="girth">Circonferenza</string>
     <string name="girth_value">%1$s m</string>
     <string name="location_approx_short">Posizione approssimativa.</string>

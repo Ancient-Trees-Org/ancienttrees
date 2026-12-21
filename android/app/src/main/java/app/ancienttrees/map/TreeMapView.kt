@@ -101,6 +101,10 @@ private class MapHolder {
     var lastMove: Pair<(MapLibreMap) -> Unit, Long>? = null
     /** The tree the camera last went to. */
     var centred: String? = null
+    /** The look at you and one tree that is on its way (Together), and the tree it held. */
+    var together: Together? = null
+    var heldTree: String? = null
+    var aimedAtHome = false
     /** Which style is on the map: dark or light, so a theme change swaps it once. */
     var styleDark: Boolean? = null
     /** The style's own place-name filters as it came, per layer (hideOwnName). */
@@ -142,6 +146,21 @@ private val MOSS = Color.rgb(51, 89, 51)
 
 /** Somewhere to GO, with its own token so the same request is applied once (TreeMap moveTo). */
 data class MoveRequest(val token: Long, val box: ViewBox)
+
+/**
+ * YOU AND ONE TREE IN ONE LOOK (TreeMap.swift Together, feed/FirstTree.kt): out as
+ * far as it takes, with room for the card that rises after it, and [landed] once it
+ * is there: whether the tree was then chosen. That choosing leaves the camera alone.
+ */
+class Together(
+    val treeId: String,
+    /** Null when we do not know where you are: the tree alone. */
+    val you: Here?,
+    val tree: Here,
+    /** Px of the map's foot the card will cover, the system bar included. */
+    val card: Float,
+    val landed: () -> Boolean,
+)
 
 /**
  * The map tab's map, the twin of ios Screens/TreeMap.swift.
@@ -198,6 +217,10 @@ fun TreeMapView(
     pinsAnswer: Boolean = true,
     /** A tapped pin is answered by the sheet's card, and TapWatch says so when it is not. */
     cardAnswers: Boolean = false,
+    /** Metres across at the opening (FirstTree.span), and whether [origin] is the clock's country (FirstTree.home). */
+    openingSpan: Double = 4000.0,
+    atHome: Boolean = false,
+    together: Together? = null,
 ) {
     val latestView by rememberUpdatedState(onView)
     val latestUserMove by rememberUpdatedState(onUserMove)
@@ -251,7 +274,7 @@ fun TreeMapView(
             view.getMapAsync { map ->
                 map.setMinZoomPreference(PinRules.WORLD_MIN_ZOOM)
                 // A first paint on the origin, so the map never shows the Atlantic.
-                map.moveCamera(CameraUpdateFactory.newLatLngZoom(LatLng(origin.lat, origin.lng), openingZoom()))
+                map.moveCamera(CameraUpdateFactory.newLatLngZoom(LatLng(origin.lat, origin.lng), openingZoom(openingSpan)))
                 // No logo and no floating credit button, as on the iPhone (TreeMap.swift:255):
                 // it sat behind the sheet or the card on every screen that has one
                 // (review 2026-11-11: under the pin picker's card). The credit is not
@@ -274,6 +297,7 @@ fun TreeMapView(
                         // an inset change in the next four seconds must not fly the
                         // map back to where it opened (Réno-Valdieu reader, 2026-12-11).
                         holder.lastMove = null
+                        holder.together = null
                         latestUserMove()
                         // A spread stands a fixed number of points from its spot,
                         // so a pinch or a drag folds it back.
@@ -451,8 +475,10 @@ fun TreeMapView(
                 holder.releasedAt = System.currentTimeMillis()
             }
             holder.centred = null
+            holder.heldTree = null
             return@LaunchedEffect
         }
+        if (holder.heldTree != sel.id) holder.heldTree = null
         if (holder.centred == sel.id || sel.id == quietSelect) {
             holder.centred = sel.id
             return@LaunchedEffect
@@ -508,7 +534,8 @@ fun TreeMapView(
         map.moveCamera(CameraUpdateFactory.paddingTo(0.0, topPx, 0.0, bottomCover.toDouble()))
         if (holdStill) {
             map.moveCamera(CameraUpdateFactory.newLatLng(keep))
-            if (sel != null) {
+            // The tree that opened by itself was given its place before its card rose.
+            if (sel != null && holder.heldTree != sel.id) {
                 val at = map.projection.toScreenLocation(LatLng(sel.lat, sel.lng))
                 val air = 40f * mapView.resources.displayMetrics.density
                 if (PinTap.hidden(at.x, at.y, mapView.width.toFloat(), h, topPx.toFloat(), bottomCover, air)) {
@@ -533,17 +560,21 @@ fun TreeMapView(
             holder.aimed = true
             holder.aimedCoverage = bottomCover
             holder.aimedWithFix = located
-            map.moveCamera(CameraUpdateFactory.newLatLngZoom(LatLng(origin.lat, origin.lng), openingZoom()))
+            holder.aimedAtHome = atHome
+            map.moveCamera(CameraUpdateFactory.newLatLngZoom(LatLng(origin.lat, origin.lng), openingZoom(openingSpan)))
         }
     }
     // A guess turned into a fix: one more shot, unless a finger moved the map.
     LaunchedEffect(ready, located, origin) {
         val map = ready?.first ?: return@LaunchedEffect
-        if (shouldAim(holder, bottomCover, located)) {
+        // The guess became a better guess: the clock's country instead of Dam square.
+        val homeArrived = atHome && !holder.aimedAtHome && !holder.userMoved && selected == null
+        if (homeArrived || shouldAim(holder, bottomCover, located)) {
             holder.aimed = true
             holder.aimedCoverage = bottomCover
             holder.aimedWithFix = located
-            map.moveCamera(CameraUpdateFactory.newLatLngZoom(LatLng(origin.lat, origin.lng), openingZoom()))
+            holder.aimedAtHome = atHome
+            map.moveCamera(CameraUpdateFactory.newLatLngZoom(LatLng(origin.lat, origin.lng), openingZoom(openingSpan)))
             latestView(viewBox(map))
         }
     }
@@ -553,9 +584,42 @@ fun TreeMapView(
         val m = moveTo ?: return@LaunchedEffect
         // A DELIBERATE MOVE OWNS THE CAMERA, as a finger does.
         holder.userMoved = true
+        holder.together = null
         val redo: (MapLibreMap) -> Unit = { fit(it, m.box, holder, animate = true) }
         holder.lastMove = redo to System.currentTimeMillis()
         redo(map)
+    }
+
+    LaunchedEffect(ready, together) {
+        val map = ready?.first ?: return@LaunchedEffect
+        val both = together ?: return@LaunchedEffect
+        holder.userMoved = true
+        holder.lastMove = null
+        holder.together = both
+        val px = mapView.resources.displayMetrics.density
+        val shot = app.ancienttrees.feed.TogetherShot.of(
+            both.you, both.tree, (mapView.width / px).toDouble(), (mapView.height / px).toDouble(),
+            top = holder.padTop / px, bottom = holder.padBottom / px, card = (both.card / px).toDouble(),
+            widest = PinRules.WORLD_MIN_ZOOM,
+        )
+        val camera = CameraUpdateFactory.newCameraPosition(
+            org.maplibre.android.camera.CameraPosition.Builder().target(LatLng(shot.lat, shot.lng)).zoom(shot.zoom).bearing(0.0).tilt(0.0).build(),
+        )
+        fun land() {
+            if (holder.together !== both) return
+            holder.together = null
+            // Chosen by us at this very view, so nothing moves the map again.
+            holder.centred = both.treeId
+            holder.heldTree = both.treeId
+            // Somebody was quicker: the tree never opened, the list goes on.
+            if (!both.landed()) { holder.centred = null; holder.heldTree = null }
+            latestView(viewBox(map))
+        }
+        map.animateCamera(camera, shot.millis, object : MapLibreMap.CancelableCallback {
+            override fun onFinish() { land() }
+            // A new inset cut the flight short (a finger clears holder.together first).
+            override fun onCancel() { mapView.post { if (holder.together === both) { map.moveCamera(camera); land() } } }
+        })
     }
 
     // THE BLUE DOT, only once the person has said yes: switching it on is what
@@ -573,6 +637,7 @@ fun TreeMapView(
         // the last deliberate move (lastMove) and fly away from you again.
         holder.lastMove = null
         holder.userMoved = true
+        holder.together = null
         if (startLocation(map, style, context)) follow(map)
     }
 
@@ -632,8 +697,8 @@ fun zoomFor(metres: Double, latitude: Double = 52.0, width: Double = 375.0): Dou
     return (ln(perPoint * width / maxOf(metres, 1.0)) / ln(2.0)).coerceIn(1.0, 20.0)
 }
 
-/** The map tab's first look: four kilometres across. */
-private fun openingZoom() = zoomFor(4000.0)
+/** The map tab's first look: four kilometres across, wider where the trees are further (FirstTree.span). */
+private fun openingZoom(metres: Double) = zoomFor(metres)
 
 @SuppressLint("MissingPermission")
 private fun startLocation(map: MapLibreMap, style: Style, context: Context): Boolean = runCatching {

@@ -656,6 +656,11 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
     // without showing anything, after an earlier "Don't allow", opens the way to
     // Settings instead of a button that does nothing (report 2026-11-28).
     var askedFromButton by remember { mutableStateOf(false) }
+    // THE FIRST TREE (feed/FirstTree.kt; ContentView.firstTree): offered on an answer to
+    // the first open's own question, or on a yes given later from the map.
+    val firstTree = remember { app.ancienttrees.feed.FirstTree() }
+    var firstAsk by remember { mutableStateOf(false) }
+    var answered by remember { mutableStateOf<Boolean?>(launch.first) }
     val ask = rememberLauncherForActivityResult(ActivityResultContracts.RequestMultiplePermissions()) { result ->
         // The answer to the system's question, the moment it is given (ContentView's
         // locationManagerDidChangeAuthorization). Only an answer a person gave: after
@@ -665,7 +670,9 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
         val shown = System.currentTimeMillis() - askedAt > 400
         if ((yes && !granted) || (!yes && result.isNotEmpty() && shown)) {
             Measure.event("location", mapOf("answer" to if (yes) "allowed" else "denied"))
+            if (!askedFromButton && (yes || firstAsk)) answered = yes
         }
+        firstAsk = false
         granted = result.values.any { it }
         val activity = context as? Activity
         refused = !granted && activity != null &&
@@ -756,6 +763,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
         val prefs = context.getSharedPreferences("device", android.content.Context.MODE_PRIVATE)
         if (!granted && launch.at == null && "-no-location-ask" !in launch.args && !prefs.getBoolean("location_asked", false)) {
             prefs.edit().putBoolean("location_asked", true).apply()
+            firstAsk = true
             askLocation()
         }
     }
@@ -886,7 +894,20 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                 "from" to app.ancienttrees.ui.TreeSource.take(app.ancienttrees.ui.TreeSource.page(0, emptyList()))))
         }
     }
-    val origin = here ?: DAM_SQUARE
+    val appLanguage = context.resources.configuration.locales[0].language
+    LaunchedEffect(catalogue?.version, granted) {
+        val c = catalogue ?: return@LaunchedEffect
+        // While the question still has to be asked, or was refused and the map has nowhere to open.
+        if (!granted || launch.first != null) firstTree.load(c, appLanguage, launch.firstFile)
+    }
+    LaunchedEffect(answered, catalogue != null) {
+        val allowed = answered ?: return@LaunchedEffect
+        val c = catalogue ?: return@LaunchedEffect
+        if (launch.first != null) kotlinx.coroutines.delay(2000)
+        firstTree.begin(allowed, c, appLanguage, launch.firstFile) { here }
+    }
+    // The country the phone's clock stands in, else Dam square.
+    val origin = here ?: firstTree.home ?: DAM_SQUARE
     val located = here != null
     // THE PHOTOGRAPH ANDROID KILLED US OVER (Collector.rescueShot; report 1686,
     // "Not able to add trees"). Once per start, after the camera's own callback
@@ -1298,6 +1319,9 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                             showDot = granted && fixedAt == null,
                             // After a no, the recovery sheet first (PermissionRecovery.swift), then Settings.
                             onUseMyLocation = { if (refused) recovering = true else askLocation() },
+                            first = firstTree.offer,
+                            atHome = here == null && firstTree.home != null,
+                            inFront = nav.tab == 0 && nav.stacks[0].isEmpty() && cameFrom == null && !rootSheet && !walled && !showingCover,
                             onNeedsSignIn = { then ->
                                 pendingAfterSignIn = then
                                 asking = true
