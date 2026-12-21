@@ -5188,7 +5188,14 @@
         "cop_054",
         "cop_055",
         "cop_056",
-        "cop_057"
+        "cop_057",
+        "cop_058",
+        "cop_059",
+        "cop_060",
+        "cop_061",
+        "cop_062",
+        "cop_063",
+        "cop_064"
       ],
       "since": "2026-10-06",
       "mailed": [
@@ -5215,7 +5222,18 @@
             "cop_057"
           ]
         }
-      ]
+      ],
+      "owed": {
+        "mail:Hans Erik Lund": [
+          "cop_058",
+          "cop_059",
+          "cop_060",
+          "cop_061",
+          "cop_062",
+          "cop_063",
+          "cop_064"
+        ]
+      }
     },
     "florence": {
       "trees": [
@@ -5374,10 +5392,34 @@
         "sto_005",
         "sto_006",
         "sto_007",
-        "sto_008"
+        "sto_008",
+        "sto_009",
+        "sto_010",
+        "sto_011",
+        "sto_012",
+        "sto_013",
+        "sto_014",
+        "sto_016",
+        "sto_017",
+        "sto_018",
+        "sto_019"
       ],
       "since": "2026-10-06",
-      "mailed": []
+      "mailed": [],
+      "owed": {
+        "mail:Daniel Daggfeldt": [
+          "sto_009",
+          "sto_010",
+          "sto_011",
+          "sto_012",
+          "sto_013",
+          "sto_014",
+          "sto_016",
+          "sto_017",
+          "sto_018",
+          "sto_019"
+        ]
+      }
     },
     "brighton": {
       "trees": [
@@ -5613,7 +5655,12 @@
         "par_073",
         "par_074",
         "par_075",
-        "par_076"
+        "par_076",
+        "par_077",
+        "par_078",
+        "par_079",
+        "par_080",
+        "par_081"
       ],
       "since": "2026-11-02",
       "mailed": [
@@ -5623,7 +5670,16 @@
             "par_076"
           ]
         }
-      ]
+      ],
+      "owed": {
+        "p_cdc28055a82c5ea92ef49afc": [
+          "par_077",
+          "par_078",
+          "par_079",
+          "par_080",
+          "par_081"
+        ]
+      }
     },
     "new-orleans": {
       "trees": [
@@ -5785,7 +5841,9 @@
         "lon_057",
         "lon_058",
         "lon_059",
-        "lon_092"
+        "lon_060",
+        "lon_092",
+        "lon_093"
       ],
       "since": "2026-11-15",
       "mailed": [
@@ -5812,7 +5870,17 @@
             "lon_059"
           ]
         }
-      ]
+      ],
+      "owed": {
+        "p_1930a537941dd45cebc49579": [
+          "lon_060",
+          "lon_093"
+        ],
+        "p_da7895b84b01465ba109bb82": [
+          "lon_060",
+          "lon_093"
+        ]
+      }
     },
     "media-pennsylvania": {
       "trees": [
@@ -5829,10 +5897,18 @@
         "akl_002",
         "akl_003",
         "akl_004",
-        "akl_005"
+        "akl_005",
+        "akl_006",
+        "akl_007"
       ],
       "since": "2026-11-15",
-      "mailed": []
+      "mailed": [],
+      "owed": {
+        "p_4a3e8be0cafb822ba00b39d3": [
+          "akl_006",
+          "akl_007"
+        ]
+      }
     },
     "melbourne": {
       "trees": [
@@ -5863,7 +5939,8 @@
         "mel_025",
         "mel_026",
         "mel_027",
-        "mel_028"
+        "mel_028",
+        "mel_029"
       ],
       "since": "2026-11-16",
       "mailed": [
@@ -5889,7 +5966,15 @@
             "mel_028"
           ]
         }
-      ]
+      ],
+      "owed": {
+        "p_208e853a0292b8f518700a87": [
+          "mel_029"
+        ],
+        "p_b9ead67390290dbda0c4d2e0": [
+          "mel_029"
+        ]
+      }
     },
     "toronto": {
       "trees": [
@@ -5933,16 +6018,34 @@
     },
     "colchester": {
       "trees": [
-        "cls_001"
+        "cls_001",
+        "cls_002",
+        "cls_003"
       ],
       "since": "2026-11-16",
-      "mailed": []
+      "mailed": [],
+      "owed": {
+        "p_f0928aeb25ec62a35e302db8": [
+          "cls_002",
+          "cls_003"
+        ]
+      }
     },
     "adelaide": {
       "trees": [
         "ads_001",
         "ads_002",
-        "ads_003"
+        "ads_003",
+        "ads_004",
+        "ads_005",
+        "ads_006",
+        "ads_007",
+        "ads_008",
+        "ads_009",
+        "ads_010",
+        "ads_011",
+        "ads_012",
+        "ads_013"
       ],
       "since": "2026-11-16",
       "mailed": [
@@ -5952,14 +6055,42 @@
             "ads_003"
           ]
         }
-      ]
+      ],
+      "owed": {
+        "p_4c6d780bd118980f5c6e58c6": [
+          "ads_004",
+          "ads_005",
+          "ads_006",
+          "ads_007",
+          "ads_008",
+          "ads_009",
+          "ads_010",
+          "ads_011",
+          "ads_012",
+          "ads_013"
+        ]
+      }
     },
     "willistown": {
       "trees": [
-        "wtn_001"
+        "wtn_001",
+        "wtn_002",
+        "wtn_003",
+        "wtn_004",
+        "wtn_005",
+        "wtn_006"
       ],
       "since": "2026-11-16",
-      "mailed": []
+      "mailed": [],
+      "owed": {
+        "p_3bb2d9b77f839015a3f92de9": [
+          "wtn_002",
+          "wtn_003",
+          "wtn_004",
+          "wtn_005",
+          "wtn_006"
+        ]
+      }
     },
     "sydney": {
       "trees": [
@@ -6041,10 +6172,20 @@
         "bud_010",
         "bud_011",
         "bud_012",
-        "bud_013"
+        "bud_013",
+        "bud_014",
+        "bud_015",
+        "bud_016"
       ],
       "since": "2026-11-17",
-      "mailed": []
+      "mailed": [],
+      "owed": {
+        "p_a7a653264fa40e4cd5e46219": [
+          "bud_014",
+          "bud_015",
+          "bud_016"
+        ]
+      }
     },
     "gdansk": {
       "trees": [
@@ -6118,7 +6259,8 @@
         "bne_020",
         "bne_021",
         "bne_022",
-        "bne_023"
+        "bne_023",
+        "bne_024"
       ],
       "since": "2026-11-19",
       "mailed": [
@@ -6128,15 +6270,26 @@
             "bne_023"
           ]
         }
-      ]
+      ],
+      "owed": {
+        "p_48cd024c76fcb12fe2d458cc": [
+          "bne_024"
+        ]
+      }
     },
     "inistioge": {
       "trees": [
         "wds_001",
-        "wds_002"
+        "wds_002",
+        "wds_003"
       ],
       "since": "2026-11-19",
-      "mailed": []
+      "mailed": [],
+      "owed": {
+        "p_a915d9e03e385ddb1824e749": [
+          "wds_003"
+        ]
+      }
     },
     "stratford-upon-avon": {
       "trees": [
@@ -6172,18 +6325,63 @@
         "ist_011",
         "ist_012",
         "ist_013",
-        "ist_014"
+        "ist_014",
+        "ist_015",
+        "ist_016",
+        "ist_017",
+        "ist_018",
+        "ist_019",
+        "ist_020",
+        "ist_021",
+        "ist_022",
+        "ist_023",
+        "ist_024",
+        "ist_025"
       ],
       "since": "2026-11-21",
-      "mailed": []
+      "mailed": [],
+      "owed": {
+        "p_4f64496a1aa7d576bbdb483e": [
+          "ist_015",
+          "ist_016",
+          "ist_017",
+          "ist_018",
+          "ist_019",
+          "ist_020",
+          "ist_021",
+          "ist_022",
+          "ist_023",
+          "ist_024",
+          "ist_025"
+        ],
+        "p_53b5a350aca5fce36f859ffc": [
+          "ist_015",
+          "ist_016",
+          "ist_017",
+          "ist_018",
+          "ist_019",
+          "ist_020",
+          "ist_021",
+          "ist_022",
+          "ist_023",
+          "ist_024",
+          "ist_025"
+        ]
+      }
     },
     "castlemaine": {
       "trees": [
         "cmn_001",
-        "cmn_002"
+        "cmn_002",
+        "cmn_003"
       ],
       "since": "2026-11-21",
-      "mailed": []
+      "mailed": [],
+      "owed": {
+        "p_5ad3b6676edab0c30c98329c": [
+          "cmn_003"
+        ]
+      }
     },
     "leamington-spa": {
       "trees": [
@@ -6677,10 +6875,20 @@
         "kyo_017",
         "kyo_018",
         "kyo_019",
-        "kyo_020"
+        "kyo_020",
+        "kyo_021",
+        "kyo_022",
+        "kyo_023"
       ],
       "since": "2026-11-27",
-      "mailed": []
+      "mailed": [],
+      "owed": {
+        "p_9f7b25dda38d08dabcad19bf": [
+          "kyo_021",
+          "kyo_022",
+          "kyo_023"
+        ]
+      }
     },
     "powelltown": {
       "trees": [
@@ -6721,10 +6929,16 @@
     },
     "katikati": {
       "trees": [
-        "kti_001"
+        "kti_001",
+        "kti_002"
       ],
       "since": "2026-11-28",
-      "mailed": []
+      "mailed": [],
+      "owed": {
+        "p_bbdee5b7a8f38ffa1b4a1176": [
+          "kti_002"
+        ]
+      }
     },
     "waipoua-forest": {
       "trees": [
@@ -6922,10 +7136,18 @@
     },
     "tauranga": {
       "trees": [
-        "tgr_001"
+        "tgr_001",
+        "tgr_002",
+        "tgr_003"
       ],
       "since": "2026-12-02",
-      "mailed": []
+      "mailed": [],
+      "owed": {
+        "p_bbdee5b7a8f38ffa1b4a1176": [
+          "tgr_002",
+          "tgr_003"
+        ]
+      }
     },
     "denver": {
       "trees": [
@@ -7060,10 +7282,16 @@
         "nsh_005",
         "nsh_006",
         "nsh_007",
-        "nsh_008"
+        "nsh_008",
+        "nsh_009"
       ],
       "since": "2026-12-13",
-      "mailed": []
+      "mailed": [],
+      "owed": {
+        "p_72fc57ce4422e6977117aa69": [
+          "nsh_009"
+        ]
+      }
     },
     "trate": {
       "trees": [
@@ -7113,17 +7341,37 @@
         "per_009",
         "per_010",
         "per_011",
-        "per_012"
+        "per_012",
+        "per_013",
+        "per_014"
       ],
       "since": "2026-12-14",
-      "mailed": []
+      "mailed": [],
+      "owed": {
+        "p_3d179648f52a09618fc8b912": [
+          "per_013",
+          "per_014"
+        ]
+      }
     },
     "franklin-tennessee": {
       "trees": [
-        "fwo_001"
+        "fwo_001",
+        "fwo_002",
+        "fwo_003",
+        "fwo_004",
+        "fwo_005"
       ],
       "since": "2026-12-15",
-      "mailed": []
+      "mailed": [],
+      "owed": {
+        "p_264eb67579e22a44975f68fa": [
+          "fwo_002",
+          "fwo_003",
+          "fwo_004",
+          "fwo_005"
+        ]
+      }
     },
     "overton-on-dee": {
       "trees": [
