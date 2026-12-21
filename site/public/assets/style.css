@@ -268,6 +268,15 @@ html:not([data-signed-in="1"]) .nav-drop-menu .nav-yours { display: none; }
 .map-pop .tree-card .tree-card-top { padding: 14px 16px 0; margin: 0; display: flex; align-items: flex-start; gap: 8px; }
 .map-pop .tree-card .tree-name { margin: 0; flex: 1; min-width: 0; }
 .map-pop .tree-card .tree-meta { margin: 6px 0 0; padding: 0 16px; }
+/* The card that opened by itself (first-tree-js.ts): one sentence under the
+   meta line, and the ask for a tree closer by in the empty place's clothes. */
+.map-pop-near { white-space: nowrap; }
+.map-pop .map-pop-why { margin: 8px 0 0; padding: 0 16px; font-size: 15px; line-height: 1.4; color: var(--ink); }
+.map-pop .map-pop-ask { margin: 12px 16px 0; padding: 12px 12px 12px 16px; display: flex; flex-wrap: wrap; align-items: center;
+  gap: 10px 12px; background: #F2F2F2; border-radius: 14px; font-size: 14px; line-height: 1.35; font-weight: 500; color: var(--ink); cursor: default; }
+.map-pop .map-pop-ask span { flex: 1000 1 120px; min-width: 0; }
+.map-pop .map-pop-add { flex: 1 0 auto; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; padding: 0 16px;
+  border-radius: 999px; background: var(--moss); color: #fff; font-weight: 600; text-decoration: none; }
 .map-pop .tree-card-photo .tag-row { left: 16px; top: 16px; margin: 0; }
 .map-pop .tree-card .tag-row-under { margin: 10px 16px 0; padding: 0; }
 .map-pop .tree-card .heart-card, .map-pop .map-pop-close { width: 32px; height: 32px; flex: none;

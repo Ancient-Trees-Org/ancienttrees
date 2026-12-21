@@ -700,6 +700,8 @@ export interface UIStrings {
   emptyHereTitle: string;
   emptyPlaceAsk: string;
   addTree: string;
+  /** Under the first tree's card when it is far (first-tree-js.ts); the apps' own words. */
+  knowCloserTree: string;
   placeOnMap: string;
   nearestTree: string;
   kmFrom: string;
@@ -1185,6 +1187,7 @@ const EN: UIStrings = {
   emptyHereTitle: "No trees mapped here yet",
   emptyPlaceAsk: "Know an old tree here? Add the first one.",
   addTree: "Add a tree",
+  knowCloserTree: "Know a special tree closer by?",
   placeOnMap: "show on the map",
   nearestTree: "Nearest tree",
   kmFrom: "{km} km from {place}",
@@ -1350,6 +1353,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     emptyHereTitle: "Aquí aún no hay árboles en el mapa",
     emptyPlaceAsk: "¿Conoces un árbol antiguo por aquí? Añade el primero.",
     addTree: "Añadir un árbol",
+    knowCloserTree: "¿Conoces un árbol especial más cerca?",
     placeOnMap: "ver en el mapa",
     nearestTree: "Árbol más cercano",
     kmFrom: "a {km} km de {place}",
@@ -1827,6 +1831,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     emptyHereTitle: "Qui non ci sono ancora alberi sulla mappa",
     emptyPlaceAsk: "Conosci un albero antico qui? Aggiungi il primo.",
     addTree: "Aggiungi un albero",
+    knowCloserTree: "Conosci un albero speciale più vicino?",
     placeOnMap: "vedi sulla mappa",
     nearestTree: "Albero più vicino",
     kmFrom: "a {km} km da {place}",
@@ -2304,6 +2309,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     emptyHereTitle: "Hier staan nog geen bomen op de kaart",
     emptyPlaceAsk: "Ken je hier een oude boom? Voeg de eerste toe.",
     addTree: "Boom toevoegen",
+    knowCloserTree: "Ken jij een bijzondere boom dichterbij?",
     placeOnMap: "bekijk op de kaart",
     nearestTree: "Dichtstbijzijnde boom",
     kmFrom: "{km} km van {place}",
@@ -2781,6 +2787,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     emptyHereTitle: "Hier ist noch kein Baum auf der Karte",
     emptyPlaceAsk: "Kennst du hier einen alten Baum? Füge den ersten hinzu.",
     addTree: "Baum hinzufügen",
+    knowCloserTree: "Kennst du einen besonderen Baum in deiner Nähe?",
     placeOnMap: "auf der Karte anzeigen",
     nearestTree: "Nächster Baum",
     kmFrom: "{km} km von {place}",
@@ -3258,6 +3265,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     emptyHereTitle: "Ainda não há árvores no mapa aqui",
     emptyPlaceAsk: "Conheces uma árvore antiga aqui? Adiciona a primeira.",
     addTree: "Adicionar uma árvore",
+    knowCloserTree: "Conheces uma árvore especial mais perto?",
     placeOnMap: "ver no mapa",
     nearestTree: "Árvore mais próxima",
     kmFrom: "a {km} km de {place}",
@@ -3735,6 +3743,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     emptyHereTitle: "Aucun arbre encore sur la carte ici",
     emptyPlaceAsk: "Vous connaissez un vieil arbre ici ? Ajoutez le premier.",
     addTree: "Ajouter un arbre",
+    knowCloserTree: "Vous connaissez un arbre remarquable plus près ?",
     placeOnMap: "voir sur la carte",
     nearestTree: "Arbre le plus proche",
     kmFrom: "à {km} km de {place}",
@@ -4212,6 +4221,7 @@ const TABLE: Record<string, Partial<UIStrings>> = {
     emptyHereTitle: "ここにはまだ木が登録されていません",
     emptyPlaceAsk: "この辺りで古い木をご存じですか？最初の1本を追加しましょう。",
     addTree: "木を追加",
+    knowCloserTree: "もっと近くに特別な木を知っていますか？",
     placeOnMap: "地図で見る",
     nearestTree: "いちばん近い木",
     kmFrom: "{place}から{km} km",

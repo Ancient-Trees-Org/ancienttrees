@@ -35,10 +35,10 @@ function atMapCard(map, opts) {
   // How far beside the pin the card stands on a desktop: a DOM pin with its
   // drawing is wider than a circle pin.
   var gap = opts.gap || 24;
-  var el = null, at = null, openedAt = 0, panning = false;
+  var el = null, at = null, openedAt = 0, panning = false, first = null;
   function close() {
     if (!el) return;
-    el.remove(); el = null; at = null;
+    el.remove(); el = null; at = null; first = null;
     document.documentElement.style.removeProperty('--map-pop-lift');
     if (window.atSheetAway) window.atSheetAway(false);
     if (opts.onClose) opts.onClose();
@@ -47,12 +47,13 @@ function atMapCard(map, opts) {
     if (!el || !at) return;
     var p = map.project(at);
     var W = map.getContainer().clientWidth, H = map.getContainer().clientHeight;
+    // Its place first: without one the card is as wide as its words, so as high as another card.
+    if (phone.matches) { el.style.left = '16px'; }
     var w = el.offsetWidth, h = el.offsetHeight;
     if (phone.matches) {
       var mr = map.getContainer().getBoundingClientRect();
       var st = window.atSheetTop ? window.atSheetTop() : null;
       var bottom = (st !== null ? Math.min(mr.bottom, st) : mr.bottom) - mr.top;
-      el.style.left = '16px';
       el.style.top = Math.max(16, bottom - h - 16) + 'px';
       document.documentElement.style.setProperty('--map-pop-lift', (h + 12) + 'px');
       return;
@@ -63,13 +64,17 @@ function atMapCard(map, opts) {
     // its own pin (Hidde, 2026-11-20, on Kyoto at 1024 wide, where the card
     // was pushed against the left edge, over the chosen pin).
     var x, y;
-    if (p.x + gap + w <= W - 16) { x = p.x + gap; }
+    // The first tree's card stands on the side away from you (first-tree-js.ts).
+    if (first && first.side === 'left' && p.x - gap - w >= 16) { x = p.x - gap - w; }
+    else if (first && (first.side === 'above' || first.side === 'below')) { x = undefined; }
+    else if (p.x + gap + w <= W - 16) { x = p.x + gap; }
     else if (p.x - gap - w >= 16) { x = p.x - gap - w; }
     if (x !== undefined) {
       y = Math.min(Math.max(16, p.y - h / 2), H - h - 16);
     } else {
       x = Math.min(Math.max(16, p.x - w / 2), W - w - 16);
       var above = p.y - gap - h, below = p.y + gap;
+      if (first && first.side === 'below' && below + h <= H - 16) { above = -1; }
       y = above >= 16 ? above : (below + h <= H - 16 ? below : Math.max(16, H - h - 16));
       // No side has room (a pin in the middle of a small map): the map moves
       // the pin aside so the card can stand beside it, as Airbnb's map does,
@@ -89,8 +94,33 @@ function atMapCard(map, opts) {
     el.style.left = Math.max(16, x) + 'px';
     el.style.top = y + 'px';
   }
+  function firstWords(copy, f) {
+    var meta = copy.querySelector('.tree-meta');
+    if (f.near) {
+      if (!meta) {
+        meta = document.createElement('p'); meta.className = 'tree-meta';
+        (copy.querySelector('.tree-card-top') || copy).insertAdjacentElement('afterend', meta);
+      }
+      var n = document.createElement('span'); n.className = 'map-pop-near'; n.innerHTML = f.near;
+      if (meta.textContent) { meta.appendChild(document.createTextNode(' \\u00b7 ')); }
+      meta.appendChild(n);
+    }
+    if (f.why) {
+      var w = document.createElement('p'); w.className = 'map-pop-why'; w.textContent = f.why;
+      (meta || copy.querySelector('.tree-card-top') || copy).insertAdjacentElement('afterend', w);
+    }
+    if (f.ask) {
+      var row = document.createElement('div'); row.className = 'map-pop-ask';
+      var q = document.createElement('span'); q.textContent = f.ask;
+      var add = document.createElement('a'); add.textContent = f.add; add.className = 'map-pop-add';
+      add.href = '/contribute?kind=tree'; add.setAttribute('data-ev', 'first-tree-add');
+      row.appendChild(q); row.appendChild(add); copy.appendChild(row);
+    }
+  }
   // card: a .tree-card element (copied) or its markup; lngLat: [lng, lat].
-  function open(card, lngLat, href) {
+  // extra: the first tree's distance, its one sentence and the ask (first-tree-js.ts).
+  function open(card, lngLat, href, extra) {
+    first = extra || null;
     // The sheet steps away while the card is up (Airbnb), so the card stands
     // alone 16 above the bottom; a page without the hook keeps the peek.
     if (phone.matches) {
@@ -124,6 +154,7 @@ function atMapCard(map, opts) {
       im.sizes = phone.matches ? '100vw' : '320px';
     });
     el.appendChild(copy);
+    if (first) { firstWords(copy, first); }
     var x = document.createElement('button');
     x.type = 'button';
     x.className = 'map-pop-close';
@@ -145,6 +176,7 @@ function atMapCard(map, opts) {
     at = lngLat; openedAt = Date.now();
     if (window.atPaintSaves) window.atPaintSaves();
     if (window.atPaintSeen) window.atPaintSeen();
+    if (first && window.atPaintUnits) window.atPaintUnits();
     place();
     // Painting the saves and seen marks can close the card again before this
     // line (web_errors, 2026-11-20 to 11-25: "el is null" on city maps in
@@ -153,7 +185,8 @@ function atMapCard(map, opts) {
       var mr = map.getContainer().getBoundingClientRect();
       var cardTop = el.getBoundingClientRect().top - mr.top;
       var p = map.project(at);
-      if (p.y > cardTop - 48 || p.y < 48) {
+      // You and the first tree were given their places before its card opened.
+      if (!first && (p.y > cardTop - 48 || p.y < 48)) {
         map.easeTo({ center: at, duration: 600, offset: [0, Math.round(cardTop / 2 - mr.height / 2)] });
       }
     }

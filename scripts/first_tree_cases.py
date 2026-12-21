@@ -1,8 +1,8 @@
 """Writes data/first-tree-cases.json: made-up trees, places somebody stands, and
 the tree each should be shown first. The sum is worked out here on its own, so
 the three copies of it are held to the same answers: Kit/FirstTree.swift
-(FirstTreeTests.swift), FirstTree.kt (FirstTreeTest.kt) and first-tree-js.ts
-(scripts/test_first_tree.py). Run it again only when the rule changes.
+(FirstTreeTests.swift), FirstTree.kt (FirstTreeTest.kt) and firstPick() in
+first-tree-rule.ts (scripts/test_first_tree.py). Run it again only when the rule changes.
 """
 import json
 import math

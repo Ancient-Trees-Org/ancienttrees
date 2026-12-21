@@ -687,7 +687,7 @@ window.atMapPlace = function(kind, key) {
 };
 // "Where am I" is the one map's locate button now (atTreeMap), the same
 // on every map; the city page's own button went on 2026-11-20.
-${v.world ? worldJs() : ""}
+${v.world ? worldJs(v.lang) : ""}
 `);
 }
 

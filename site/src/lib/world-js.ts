@@ -16,10 +16,13 @@
 // Text inside the script's body after city-view-js.ts: it reads map, T, pins,
 // DATA, PLACES, COUNTRIES, INTROS, WORDS, FOCUS, PLACE, applyCityFilters and
 // atFlyToCity from there.
-export function worldJs(): string {
+import { firstTreeJs } from "./first-tree-js";
+
+export function worldJs(lang = "en"): string {
   return `
 // ---- THE WORLD VIEW (world-js.ts) ----
 var _geo = T.geo;
+${firstTreeJs(lang)}
 // Arriving from the search field's "Trees near me" row (#near) triggers the
 // locate control once the map is ready, so that row does what it says
 // instead of merely opening the map. The permission prompt still belongs to
@@ -28,6 +31,7 @@ var _geo = T.geo;
 // (Hidde, 2026-10-12: "er gebeurt niks").
 function _nearFromHash() {
   if (location.hash !== '#near') { return; }
+  _firstLoad(); _firstIfRefused();
   if (map.loaded()) { _geo.trigger(); }
   else { map.once('load', function() { setTimeout(function() { _geo.trigger(); }, 300); }); }
   try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {}

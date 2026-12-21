@@ -1079,6 +1079,54 @@ def walk_open_in_app(browser, base):
         ctx.close()
 
 
+def walk_first_tree(browser, base):
+    """The locate button on /explore opens the best tree nearby, once, and a
+    refusal opens the country's (first-tree-js.ts, Hidde, 2026-12-21). None:
+    no WebGL, or the feed is switched off (data/first-tree.json)."""
+    bad = []
+    card = "() => { const n = document.querySelector('.map-pop-near'); return document.querySelector('.map-pop') ? (n ? n.textContent : 'no distance') : null; }"
+    tap = "() => document.querySelector('.maplibregl-ctrl-geolocate').click()"
+    for at in ({"latitude": 52.2117, "longitude": 5.2920}, None):
+        who = "allowed" if at else "refused"
+        ctx = browser.new_context(viewport={"width": 390, "height": 844}, locale="nl-NL",
+                                  timezone_id="Europe/Amsterdam", geolocation=at, permissions=["geolocation"] if at else [])
+        page = ctx.new_page()
+        if not at:
+            page.add_init_script("navigator.geolocation.getCurrentPosition = (a, b) => setTimeout(() => b({code: 1, message: 'no'}), 50);"
+                                 "navigator.permissions.query = () => Promise.resolve({state: 'prompt', addEventListener() {}});")
+        try:
+            page.goto(base + "/explore", wait_until="domcontentloaded", timeout=LOAD_MS)
+            if not page.evaluate("() => window.atCanMap ? window.atCanMap() : !!document.createElement('canvas').getContext('webgl2')"):
+                return None
+            if not page.evaluate("() => fetch('/api/first-tree/en.json').then((r) => r.ok ? r.json() : null).then((j) => !!(j && j.trees), () => false)"):
+                return None
+            page.wait_for_selector(".maplibregl-ctrl-geolocate", timeout=20000)
+            page.wait_for_timeout(2500)
+            if page.evaluate(card) is not None:
+                bad.append("a card opened before anybody asked where they are")
+            page.evaluate(tap)
+            try:
+                page.wait_for_selector(".map-pop", timeout=15000)
+            except Exception:
+                bad.append("%s: no tree opened after the locate button" % who)
+                continue
+            near = page.evaluate(card)
+            if bool(at) != (near != "no distance"):
+                bad.append("%s: the card says '%s'" % (who, near))
+            if at:
+                page.keyboard.press("Escape")
+                page.wait_for_timeout(500)
+                page.evaluate(tap)
+                page.wait_for_timeout(3000)
+                if page.evaluate(card) is not None:
+                    bad.append("the card came back by itself after it was closed")
+        except Exception as e:
+            bad.append("%s: the walk stopped: %s" % (who, str(e).splitlines()[0][:160]))
+        finally:
+            ctx.close()
+    return bad
+
+
 def run_hand_walks(browser, base, failures):
     """The two walks above, each failure once more before it counts."""
     for path in BUTTON_PAGES:
@@ -1120,6 +1168,16 @@ def run_hand_walks(browser, base, failures):
         print("  FAIL  open in the app: %s" % one)
     if not what:
         print("  ok    open in the app: the tapped tree, else the page's own")
+    what = walk_first_tree(browser, base)
+    if what:
+        what = walk_first_tree(browser, base)
+    if what is None:
+        print("  skip  first tree: no WebGL on this machine, or it is switched off")
+    for one in what or []:
+        failures.append(("/explore", "first tree", "phone", one))
+        print("  FAIL  first tree: %s" % one)
+    if what == []:
+        print("  ok    first tree: opens once, with and without a location")
     return browser
 
 

@@ -10,7 +10,7 @@
 //
 //     the lowest (km + near) / quality wins; a tie goes to the lower id
 //
-// Kit/FirstTree.swift, FirstTree.kt and first-tree-js.ts do that division, and
+// Kit/FirstTree.swift, FirstTree.kt and firstPick() below do that division, and
 // data/first-tree-cases.json holds the answers all three must give.
 //
 // Pure on purpose, no imports: scripts/test_first_tree.py runs it with node.
@@ -75,4 +75,23 @@ export function treeForClock(all: Candidate[], code: string, city: [number, numb
     if (s < low || (s === low && best && c.id < best.id)) { best = c; low = s; }
   }
   return best?.id ?? null;
+}
+
+export interface Pick { id: string; km: number; c: [number, number] }
+
+/** The lowest (km + near) / quality; a tie goes to the lower id. The same sum as
+ * FirstTree.swift and FirstTree.kt (data/first-tree-cases.json). Plain ES5:
+ * first-tree-js.ts ships it as its own source. trees: [id, lat, lng]. */
+export function firstPick(at: [number, number], near: number, rows: Record<string, unknown[]>,
+                          trees: [string, number, number][]): Pick | null {
+  var r = Math.PI / 180, low = Infinity, best: Pick | null = null;
+  for (var i = 0; i < trees.length; i++) {
+    var t = trees[i], row = rows[t[0]], q = row ? Number(row[0]) : 0;
+    if (!(q > 0)) { continue; }
+    var a = Math.sin((t[1] - at[0]) * r / 2), b = Math.sin((t[2] - at[1]) * r / 2);
+    var km = 2 * 6371 * Math.asin(Math.min(1, Math.sqrt(a * a + Math.cos(at[0] * r) * Math.cos(t[1] * r) * b * b)));
+    var score = (km + near) / q;
+    if (score < low || (score === low && best && t[0] < best.id)) { low = score; best = { id: t[0], km: km, c: [t[2], t[1]] }; }
+  }
+  return best;
 }

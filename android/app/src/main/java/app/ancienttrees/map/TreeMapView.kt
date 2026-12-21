@@ -603,7 +603,9 @@ fun TreeMapView(
             widest = PinRules.WORLD_MIN_ZOOM,
         )
         val camera = CameraUpdateFactory.newCameraPosition(
-            org.maplibre.android.camera.CameraPosition.Builder().target(LatLng(shot.lat, shot.lng)).zoom(shot.zoom).bearing(0.0).tilt(0.0).build(),
+            // The padding named again: a position without it puts the target in the middle of the whole map.
+            org.maplibre.android.camera.CameraPosition.Builder().target(LatLng(shot.lat, shot.lng)).zoom(shot.zoom).bearing(0.0).tilt(0.0)
+                .padding(0.0, holder.padTop, 0.0, holder.padBottom).build(),
         )
         fun land() {
             if (holder.together !== both) return

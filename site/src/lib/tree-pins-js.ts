@@ -399,13 +399,14 @@ function atTreePinCard(map, pins, cardFor) {
   var C = window.atCollection;
   map.once('idle', function() { if (C && C.catalogue) C.catalogue(); });
   var asked = 0;
-  var openOne = function(p, c) {
+  // extra: what the card that opens by itself says more (first-tree-js.ts).
+  var openOne = function(p, c, extra) {
     var mine = ++asked;
     var id = p.id || '';
     pins.hover(null);
     pins.select(id);
     var own = cardFor ? cardFor(p) : null;
-    if (own) { ctl.open(own.el || own, c, own.href || null); return; }
+    if (own) { ctl.open(own.el || own, c, own.href || null, extra); return; }
     var known = C && C.catalogue ? C.catalogue() : Promise.resolve({});
     known.then(function(cards) {
       if (mine !== asked) return;
@@ -417,7 +418,7 @@ function atTreePinCard(map, pins, cardFor) {
       var saved = Boolean(window.atHasSaved && window.atHasSaved(id));
       var seen = Boolean(window.atHasVisited && window.atHasVisited(id));
       var html = C && C.card ? C.card(id, rec, saved, seen) : '';
-      if (html) { ctl.open(html, c, rec.u || null); }
+      if (html) { ctl.open(html, c, rec.u || null, extra); }
     });
   };
   openOne.close = ctl.close;
