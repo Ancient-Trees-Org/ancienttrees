@@ -1,5 +1,6 @@
 // The tree that opens by itself after the location question, and that it stays
 // away once it is let go (Kit/FirstTree.swift, Hidde, 2026-12-21).
+import CoreLocation
 import XCTest
 
 final class FirstTreeWalk: XCTestCase {
@@ -59,6 +60,25 @@ final class FirstTreeWalk: XCTestCase {
     func testAKeptLocationOpensTheClocksCountry() throws {
         let app = try launch(["-first=no"])
         XCTAssertTrue(app.buttons["place-card"].waitForExistence(timeout: 20), "no tree opened by itself")
+    }
+
+    /// The phone's own question, answered for real: a yes opens the tree near
+    /// you, a no the country's, and the next opening is the ordinary map.
+    @MainActor
+    func testTheRealQuestionOpensIt() throws {
+        XCUIDevice.shared.location = XCUILocation(location: CLLocation(latitude: 52.3731, longitude: 4.8922))
+        for answer in ["Allow While Using App", "Don’t Allow"] {
+            XCUIApplication().resetAuthorizationStatus(for: .location)
+            let app = try launch([])
+            let alert = XCUIApplication(bundleIdentifier: "com.apple.springboard").alerts.firstMatch
+            XCTAssertTrue(alert.waitForExistence(timeout: 20), "the phone did not ask")
+            XCTAssertFalse(app.buttons["place-card"].exists, "a tree opened before the answer")
+            Thread.sleep(forTimeInterval: 2)        // the alert stops moving (LocationAskWalk)
+            alert.buttons[answer].tap()
+            XCTAssertTrue(app.buttons["place-card"].waitForExistence(timeout: 20), "\(answer): no tree opened by itself")
+            app.terminate()
+            XCTAssertFalse(try launch([]).buttons["place-card"].waitForExistence(timeout: 10), "\(answer): it opened again the next time")
+        }
     }
 
     /// Nobody was asked anything: the map as it always was.
