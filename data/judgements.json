@@ -314,6 +314,35 @@
    "agreed": null
   },
   {
+   "id": "lead:5956a950-5f99-4038-b795-02402410cfab",
+   "seen": "2026-12-21",
+   "kind": "a tree we do not map",
+   "tree": "Jim Warren Park Hackberry",
+   "city": null,
+   "species": "Common Hackberry",
+   "photo": "p_264eb67579e22a44975f68fa/5956A950-5F99-4038-B795-02402410CFAB.jpg",
+   "reader_note": "Located in the playground area of the park about 30 feet from the parking area. It stands alone among the playground equipment. ",
+   "reader_girth_cm": 400,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": 0.753,
+    "via": "girth",
+    "note": "75% of the genus reference (531 cm, n=1, max 531)  THIN: fewer than ten records, treat as a hint"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a big lone hackberry with a thick fluted buttressed trunk among picnic tables in a public park playground, photo GPS at the tree, 400 cm girth by the reader. Live as franklin-tennessee/fwo_006.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:68968c05-1418-4111-9c9b-55146d5ea909",
    "seen": "2026-12-20",
    "kind": "a tree we do not map",

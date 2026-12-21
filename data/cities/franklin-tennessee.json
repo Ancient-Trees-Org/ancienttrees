@@ -3,8 +3,8 @@
   "country": "United States",
   "state": "Tennessee",
   "status": "needs_curation",
-  "intro": "Franklin is a historic town in Williamson County, Middle Tennessee, south of Nashville, known for the Civil War battle fought on its edge in 1864. The Tennessee Urban Forestry Council lists the Wise Old Oak, a bur oak behind Franklin First United Methodist Church estimated at more than 350 years, and the Osage orange at Carnton, a field hospital in the battle. A broad oak spreads over the City Cemetery, a hollow chestnut oak stands by Eastern Flank Battlefield Park, and in Arrington to the east a 340-year-old chinkapin oak was saved from a housing development in 2022.",
-  "meta_description": "Five old trees around Franklin, Tennessee, from the Wise Old Oak and the Osage orange at Carnton to the Ruth Witness Tree in Arrington.",
+  "intro": "Franklin is a historic town in Middle Tennessee, south of Nashville, known for the Civil War battle fought on its edge in 1864. The Tennessee Urban Forestry Council lists the Wise Old Oak, a bur oak behind Franklin First United Methodist Church estimated at more than 350 years, and the Osage orange at Carnton, a field hospital in the battle. A broad oak spreads over the City Cemetery, a hollow chestnut oak stands by Eastern Flank Battlefield Park, a big hackberry rises alone in Jim Warren Park, and in Arrington a 340-year-old chinkapin oak was saved from development in 2022.",
+  "meta_description": "Six old trees around Franklin, Tennessee, from the Wise Old Oak and the Osage orange at Carnton to the Ruth Witness Tree in Arrington.",
   "hero_tree_id": "fwo_001",
   "oldest_tree_id": "fwo_001",
   "trees": [
@@ -357,11 +357,61 @@
         "sighting_id": "6ad89bd4-e49b-4a14-8046-5d9239a08083",
         "note": "Photographed by a reader and sent through the app (2026-12-18); viewed and approved on 2026-12-18: a massive short oak trunk forking low into great mossy limbs, standing on open grass strewn with fallen leaves, slimmer trees either side, black metal garden fences and new houses behind, a few dry leaves still hanging, bright daylight, colour. Long edge 1600 px, no overlay. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
       }
+    },
+    {
+      "id": "fwo_006",
+      "name": "The Jim Warren Park Hackberry",
+      "species": "Common Hackberry (Celtis occidentalis)",
+      "age_estimate": "about 150 years, by a visitor's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Playground area, Jim Warren Park, Franklin, Tennessee",
+        "latitude": 35.9202466666667,
+        "longitude": -86.888755,
+        "neighbourhood": "Jim Warren Park"
+      },
+      "story": "Some four metres round as a visitor measured it, and about 150 years old by their estimate, this common hackberry stands on its own among the playground equipment of Jim Warren Park in Franklin, a few steps from the parking area.",
+      "how_to_recognise": "The big lone tree in the playground area, about ten metres from the parking: a thick, fluted trunk ringed by round picnic tables, splitting at head height into several great limbs, one reaching far out to the side.",
+      "access": "Free, in a public city park.",
+      "verified_sources": [
+        "A reader's photograph of the tree, sent through the app on 2026-12-21 (sighting 5956a950), with its name, species, age estimate, girth and a note that it stands alone in the park's playground area, about 30 feet from the parking."
+      ],
+      "found_by_reader": {
+        "sighting_id": "5956a950-5f99-4038-b795-02402410cfab",
+        "date": "2026-12-21"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "5956a950-5f99-4038-b795-02402410cfab",
+        "moved_m": 0,
+        "date": "2026-12-21",
+        "note": "The pin is the photograph's own location; the photograph was checked to show this tree from a few metres off."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-21 reader judge: sent by a reader through the app (sighting 5956a950-5f99-4038-b795-02402410cfab), the Franklin reader who sent fwo_001 to fwo_005. Name 'Jim Warren Park Hackberry', species 'Common Hackberry', age '150', girth 400 cm, location from the photograph's GPS (1.7 km from fwo_003, the nearest tree we map). Photograph viewed: the whole tree in a park in low evening sun: a thick, buttressed, fluted trunk splitting at about head height into several big limbs, one long limb reaching far out to the left, bare winter crown, picnic tables round its foot, a yellow slide and playground behind, parking and street lamps to the right, daylight, colour, no overlay. Species is the reader's; the branching fits Celtis, and sugarberry (Celtis laevigata) also grows in Middle Tennessee, so a reader may correct it. Age and girth are the reader's, in the story only, not in girth_cm. No register entry within 100 m and no encyclopaedia article within 300 m (corroborate.py). Published under the closed list for a reader's tree.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/fwo_006-the-jim-warren-park-hackberry.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_264eb67579e22a44975f68fa",
+        "sighting_id": "5956a950-5f99-4038-b795-02402410cfab",
+        "note": "Photographed by a reader and sent through the app (2026-12-21); viewed and approved on 2026-12-21: the whole tree in a park in low evening sun: a thick, buttressed, fluted trunk splitting at about head height into several big limbs, one long limb reaching far out to the left, bare winter crown, picnic tables round its foot, a yellow slide and playground behind, parking and street lamps to the right, daylight, colour, no overlay. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
     }
   ],
-  "question_meta": "Five old trees around Franklin, Tennessee, from the Wise Old Oak and the Osage orange at Carnton to the Ruth Witness Tree in Arrington.",
+  "question_meta": "Six old trees around Franklin, Tennessee, from the Wise Old Oak and the Osage orange at Carnton to the Ruth Witness Tree in Arrington.",
   "question_answer": "The oldest is the Wise Old Oak, a bur oak behind Franklin First United Methodist Church that the Tennessee Urban Forestry Council estimates at over 350 years. The Osage orange at Carnton, a Historic Tree on the same registry, lived through the Battle of Franklin in 1864.",
-  "question_context": "Franklin's Wise Old Oak is a bur oak on the grounds of Franklin First United Methodist Church, off a paved path behind the church's parking lot. The Tennessee Urban Forestry Council lists it on its Landmark, Historic and Heritage Tree Registry and estimates it at more than 350 years old. It stands low beside a creek, about three kilometres from where the Battle of Franklin was fought in 1864. In the old garden beside Carnton House stands an Osage orange the same council lists as a Historic Tree: close to seven feet across and about 90 feet tall. Carnton was built in 1826 and became a Confederate field hospital on 30 November 1864; it is a museum with paid entry. In the town centre, Franklin City Cemetery, laid out in 1811 on North Margin Street, has a broad sawtooth oak spreading over its graves. West of Carnton, a hollow chestnut oak stands on private land at the edge of Eastern Flank Battlefield Park, seen from the road around the park. In Arrington, 15 km east, the Ruth Witness Tree, a chinkapin oak of about 340 years, was saved from a housing development in 2022.",
+  "question_context": "Franklin's Wise Old Oak is a bur oak on the grounds of Franklin First United Methodist Church, off a paved path behind the church's parking lot. The Tennessee Urban Forestry Council lists it on its Landmark, Historic and Heritage Tree Registry and estimates it at more than 350 years old. It stands low beside a creek, about three kilometres from where the Battle of Franklin was fought in 1864. In the old garden beside Carnton House stands an Osage orange the same council lists as a Historic Tree: close to seven feet across and about 90 feet tall. Carnton was built in 1826 and became a Confederate field hospital on 30 November 1864; it is a museum with paid entry. Franklin City Cemetery, laid out in 1811 on North Margin Street, has a broad sawtooth oak, and in Jim Warren Park a big hackberry stands alone by the playground. West of Carnton, a hollow chestnut oak stands on private land at the edge of Eastern Flank Battlefield Park, seen from the road around the park. In Arrington, 15 km east, the Ruth Witness Tree, a chinkapin oak of about 340 years, was saved from a housing development in 2022.",
   "faq": [
     {
       "q": "Where is the Wise Old Oak in Franklin?",
