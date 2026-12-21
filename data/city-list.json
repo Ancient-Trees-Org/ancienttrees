@@ -54,7 +54,14 @@
    "country": "United Kingdom",
    "slug": "london",
    "status": "published",
-   "trees": 60
+   "trees": 61
+  },
+  {
+   "city": "Seville",
+   "country": "Spain",
+   "slug": "seville",
+   "status": "published",
+   "trees": 45
   },
   {
    "city": "Montreal",
@@ -65,25 +72,11 @@
    "trees": 14
   },
   {
-   "city": "Amsterdam",
-   "country": "Netherlands",
-   "slug": "amsterdam",
-   "status": "published",
-   "trees": 28
-  },
-  {
    "city": "Copenhagen",
    "country": "Denmark",
    "slug": "copenhagen",
    "status": "published",
    "trees": 64
-  },
-  {
-   "city": "Seville",
-   "country": "Spain",
-   "slug": "seville",
-   "status": "published",
-   "trees": 45
   },
   {
    "city": "Kyoto",
@@ -94,6 +87,13 @@
    "trees": 22,
    "promoted": "Promoted from 51 to the top of the 'next' block by Hidde on 2026-08-10, on Search Console evidence rather than on the demand proxy: /kyoto is the site's best-performing page by clicks (3 clicks on 34 impressions in the 10-day window, ahead of Lisbon's 2 on 48 and the homepage's 2 on 19). Demand ranking had it at 51 on 142,353 Wikipedia views; measured clicks beat the proxy whenever we have them.",
    "caveat": "What improving Kyoto can and cannot be. Its 10 trees span 35.5 km and NOT ONE has another within 2 km, the worst spread of any city on the site (CLAUDE.md's cluster doctrine names it as the counter-example to Cadiz). So Kyoto will never be an afternoon's walk, and adding trees to the existing ten would not change that. The work that pays is a genuine walkable cluster inside one district, Higashiyama or Arashiyama, which means researching a district rather than a city and accepting that the current ten stay a scattered list beside it. Photos are nearly done already: 8 of 10, missing only the Heian Cedar of Katanami and the Emperor's Gift Cherry of Kamigamo."
+  },
+  {
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "slug": "amsterdam",
+   "status": "published",
+   "trees": 28
   },
   {
    "city": "Venice",
@@ -143,19 +143,12 @@
    "trees": 12
   },
   {
-   "city": "New York",
-   "country": "United States",
-   "slug": "new-york",
-   "status": "published",
-   "trees": 103
-  },
-  {
    "city": "Bristol",
    "country": "United Kingdom",
    "slug": "bristol",
    "status": "published",
    "demand_views_90d": 163983,
-   "trees": 26
+   "trees": 27
   },
   {
    "city": "Palma de Mallorca",
@@ -185,7 +178,7 @@
    "country": "Spain",
    "slug": "madrid",
    "status": "published",
-   "trees": 19
+   "trees": 20
   },
   {
    "city": "Nice",
@@ -220,19 +213,19 @@
    "trees": 10
   },
   {
+   "city": "Glasgow",
+   "country": "United Kingdom",
+   "slug": "glasgow",
+   "status": "published",
+   "demand_views_90d": 253705,
+   "trees": 11
+  },
+  {
    "city": "Dublin",
    "country": "Ireland",
    "slug": "dublin",
    "status": "published",
    "trees": 20
-  },
-  {
-   "city": "Dubai",
-   "country": "United Arab Emirates",
-   "slug": "dubai",
-   "status": "pending",
-   "demand_views_90d": null,
-   "trees": 0
   },
   {
    "city": "Porto",
@@ -259,12 +252,12 @@
    "trees": 26
   },
   {
-   "city": "Glasgow",
-   "country": "United Kingdom",
-   "slug": "glasgow",
-   "status": "published",
-   "demand_views_90d": 253705,
-   "trees": 11
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "slug": "dubai",
+   "status": "pending",
+   "demand_views_90d": null,
+   "trees": 0
   },
   {
    "city": "Geneva",
@@ -298,19 +291,18 @@
    "trees": 18
   },
   {
+   "city": "New York",
+   "country": "United States",
+   "slug": "new-york",
+   "status": "published",
+   "trees": 103
+  },
+  {
    "city": "Athens",
    "country": "Greece",
    "slug": "athens",
    "status": "published",
    "trees": 13
-  },
-  {
-   "city": "Los Angeles",
-   "country": "United States",
-   "slug": "los-angeles",
-   "status": "published",
-   "demand_views_90d": null,
-   "trees": 20
   },
   {
    "city": "Leiden",
@@ -327,6 +319,14 @@
    "status": "published",
    "demand_views_90d": 198913,
    "trees": 35
+  },
+  {
+   "city": "Los Angeles",
+   "country": "United States",
+   "slug": "los-angeles",
+   "status": "published",
+   "demand_views_90d": null,
+   "trees": 20
   },
   {
    "city": "Zagreb",
@@ -353,6 +353,13 @@
    "trees": 0
   },
   {
+   "city": "Bari",
+   "country": "Italy",
+   "slug": "bari",
+   "status": "published",
+   "trees": 5
+  },
+  {
    "city": "Funchal",
    "country": "Portugal",
    "slug": "funchal",
@@ -367,13 +374,6 @@
    "status": "published",
    "demand_views_90d": null,
    "trees": 12
-  },
-  {
-   "city": "Bari",
-   "country": "Italy",
-   "slug": "bari",
-   "status": "published",
-   "trees": 5
   },
   {
    "city": "Toronto",
@@ -397,7 +397,7 @@
    "slug": "seoul",
    "status": "published",
    "demand_views_90d": 206265,
-   "trees": 8
+   "trees": 9
   },
   {
    "city": "Granada",
@@ -415,6 +415,29 @@
    "trees": 56
   },
   {
+   "city": "Leipzig",
+   "country": "Germany",
+   "slug": "leipzig",
+   "status": "published",
+   "trees": 31
+  },
+  {
+   "city": "Melbourne",
+   "country": "Australia",
+   "slug": "melbourne",
+   "status": "published",
+   "demand_views_90d": null,
+   "trees": 29
+  },
+  {
+   "city": "Singapore",
+   "country": "Singapore",
+   "slug": "singapore",
+   "status": "published",
+   "demand_views_90d": 967821,
+   "trees": 34
+  },
+  {
    "city": "Vilnius",
    "country": "Lithuania",
    "slug": "vilnius",
@@ -429,29 +452,6 @@
    "status": "pending",
    "demand_views_90d": null,
    "trees": 0
-  },
-  {
-   "city": "Leipzig",
-   "country": "Germany",
-   "slug": "leipzig",
-   "status": "published",
-   "trees": 31
-  },
-  {
-   "city": "Melbourne",
-   "country": "Australia",
-   "slug": "melbourne",
-   "status": "published",
-   "demand_views_90d": null,
-   "trees": 28
-  },
-  {
-   "city": "Singapore",
-   "country": "Singapore",
-   "slug": "singapore",
-   "status": "published",
-   "demand_views_90d": 967821,
-   "trees": 34
   },
   {
    "city": "Milan",
@@ -562,14 +562,6 @@
    "trees": 14
   },
   {
-   "city": "Kuala Lumpur",
-   "country": "Malaysia",
-   "slug": "kuala-lumpur",
-   "status": "pending",
-   "demand_views_90d": null,
-   "trees": 0
-  },
-  {
    "city": "Buenos Aires",
    "country": "Argentina",
    "slug": "buenos-aires",
@@ -578,12 +570,12 @@
    "trees": 5
   },
   {
-   "city": "Bangkok",
-   "country": "Thailand",
-   "slug": "bangkok",
-   "status": "published",
-   "demand_views_90d": 222206,
-   "trees": 6
+   "city": "Kuala Lumpur",
+   "country": "Malaysia",
+   "slug": "kuala-lumpur",
+   "status": "pending",
+   "demand_views_90d": null,
+   "trees": 0
   },
   {
    "city": "Eindhoven",
@@ -618,12 +610,20 @@
    "trees": 20
   },
   {
+   "city": "Bangkok",
+   "country": "Thailand",
+   "slug": "bangkok",
+   "status": "published",
+   "demand_views_90d": 222206,
+   "trees": 6
+  },
+  {
    "city": "Rotterdam",
    "country": "Netherlands",
    "slug": "rotterdam",
    "status": "published",
    "demand_views_90d": 104938,
-   "trees": 17
+   "trees": 18
   },
   {
    "city": "Warsaw",
@@ -715,12 +715,28 @@
    "trees": 3
   },
   {
+   "city": "Osaka",
+   "country": "Japan",
+   "slug": "osaka",
+   "status": "published",
+   "demand_views_90d": 163112,
+   "trees": 6
+  },
+  {
    "city": "Bilbao",
    "country": "Spain",
    "slug": "bilbao",
    "status": "published",
    "demand_views_90d": null,
    "trees": 4
+  },
+  {
+   "city": "Kanazawa",
+   "country": "Japan",
+   "slug": "kanazawa",
+   "status": "published",
+   "demand_views_90d": null,
+   "trees": 7
   },
   {
    "city": "Trieste",
@@ -740,6 +756,14 @@
    "trees": 17
   },
   {
+   "city": "Nagoya",
+   "country": "Japan",
+   "slug": "nagoya",
+   "status": "published",
+   "demand_views_90d": null,
+   "trees": 6
+  },
+  {
    "city": "Helsinki",
    "country": "Finland",
    "slug": "helsinki",
@@ -754,38 +778,6 @@
    "status": "published",
    "demand_views_90d": 65666,
    "trees": 10
-  },
-  {
-   "city": "Osaka",
-   "country": "Japan",
-   "slug": "osaka",
-   "status": "published",
-   "demand_views_90d": 163112,
-   "trees": 6
-  },
-  {
-   "city": "Kanazawa",
-   "country": "Japan",
-   "slug": "kanazawa",
-   "status": "published",
-   "demand_views_90d": null,
-   "trees": 7
-  },
-  {
-   "city": "Nagoya",
-   "country": "Japan",
-   "slug": "nagoya",
-   "status": "published",
-   "demand_views_90d": null,
-   "trees": 6
-  },
-  {
-   "city": "Gdansk",
-   "country": "Poland",
-   "slug": "gdansk",
-   "status": "published",
-   "demand_views_90d": 4908,
-   "trees": 11
   },
   {
    "city": "Hobart",
@@ -824,6 +816,14 @@
    "status": "published",
    "demand_views_90d": 140788,
    "trees": 14
+  },
+  {
+   "city": "Gdansk",
+   "country": "Poland",
+   "slug": "gdansk",
+   "status": "published",
+   "demand_views_90d": 4908,
+   "trees": 11
   },
   {
    "city": "Maastricht",
@@ -964,14 +964,6 @@
    "trees": 11
   },
   {
-   "city": "Wroclaw",
-   "country": "Poland",
-   "slug": "wroclaw",
-   "status": "published",
-   "demand_views_90d": 123894,
-   "trees": 5
-  },
-  {
    "city": "Sydney",
    "country": "Australia",
    "slug": "sydney",
@@ -980,20 +972,20 @@
    "trees": 23
   },
   {
+   "city": "Wroclaw",
+   "country": "Poland",
+   "slug": "wroclaw",
+   "status": "published",
+   "demand_views_90d": 123894,
+   "trees": 5
+  },
+  {
    "city": "Bucharest",
    "country": "Romania",
    "slug": "bucharest",
    "status": "published",
    "demand_views_90d": 136836,
    "trees": 4
-  },
-  {
-   "city": "Antwerp",
-   "country": "Belgium",
-   "slug": "antwerp",
-   "status": "published",
-   "demand_views_90d": 128289,
-   "trees": 10
   },
   {
    "city": "Auckland",
@@ -1140,6 +1132,14 @@
    "trees": 11
   },
   {
+   "city": "Antwerp",
+   "country": "Belgium",
+   "slug": "antwerp",
+   "status": "published",
+   "demand_views_90d": 128289,
+   "trees": 10
+  },
+  {
    "city": "Oxford",
    "country": "United Kingdom",
    "slug": "oxford",
@@ -1236,20 +1236,20 @@
    "trees": 7
   },
   {
-   "city": "Arnhem",
-   "country": "Netherlands",
-   "slug": "arnhem",
-   "status": "published",
-   "demand_views_90d": 31478,
-   "trees": 32
-  },
-  {
    "city": "Belgrade",
    "country": "Serbia",
    "slug": "belgrade",
    "status": "published",
    "demand_views_90d": 178116,
    "trees": 5
+  },
+  {
+   "city": "Arnhem",
+   "country": "Netherlands",
+   "slug": "arnhem",
+   "status": "published",
+   "demand_views_90d": 31478,
+   "trees": 32
   },
   {
    "city": "Segovia",
@@ -1543,7 +1543,7 @@
    "slug": "chadds-ford",
    "status": "published",
    "demand_views_90d": null,
-   "trees": 5
+   "trees": 6
   },
   {
    "city": "Chapel Hill, North Carolina",

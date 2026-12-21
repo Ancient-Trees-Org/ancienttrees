@@ -6154,43 +6154,42 @@
   },
   {
    "common": "Eucalyptus",
-   "latin": "Eucalyptus globulus subsp. bicostata",
+   "latin": "Eucalyptus sp.",
    "names": {
     "en": [
-     "Tasmanian blue gum",
-     "Tasmanian bluegum",
-     "blue gum",
-     "southern blue gum"
+     "gum"
     ],
     "nl": [
-     "Blauwe gomboom"
+     "Eukalyptus"
     ],
     "de": [
-     "Blauer Eukalyptus",
-     "Gemeiner Eukalyptus",
-     "Gewöhnlicher Eukalyptus",
-     "Gommier bleu"
+     "Blaugummibaum",
+     "Eukalypten"
     ],
     "es": [
-     "Eucalipto blanco",
-     "Eucalipto criollo"
+     "Aromadendrum",
+     "Ecualipto",
+     "Eucalipto",
+     "Eucaliptos"
     ],
     "it": [
-     "Eucalipto blu"
-    ],
-    "fr": [
-     "Gommier Bleu"
+     "Eucalipti",
+     "Eucalipto",
+     "Eucaliptus"
     ],
     "pt": [
-     "Eucalipto-comum",
-     "eucalipto-da-Tasmânia"
+     "Eucalipto",
+     "Eucaliptos"
     ],
     "ja": [
-     "サウザンブルーガム",
-     "ユーカリノキ",
-     "ユーカリプタス・グロブルス",
-     "ユーカリ・グロビュラス"
+     "ユーカリ",
+     "ユーカリ属"
     ]
+   },
+   "shown": {
+    "de": "Eukalypten",
+    "es": "Eucalipto",
+    "ja": "ユーカリ"
    }
   },
   {
@@ -16851,6 +16850,25 @@
    "shown": {
     "nl": "Weichselboom",
     "de": "Steinweichsel"
+   }
+  },
+  {
+   "common": "Stewartia",
+   "latin": "Stewartia sp.",
+   "names": {
+    "en": [
+     "Stuartia"
+    ],
+    "de": [
+     "Scheinkamelien"
+    ],
+    "ja": [
+     "ナツツバキ属"
+    ]
+   },
+   "shown": {
+    "de": "Scheinkamelien",
+    "ja": "ナツツバキ属"
    }
   },
   {
@@ -29890,6 +29908,23 @@
     "fr": [
      "Tulipier du Gabon"
     ]
+   }
+  },
+  {
+   "common": "Stuartia",
+   "latin": "Stewartia",
+   "genus": true,
+   "names": {
+    "de": [
+     "Scheinkamelien"
+    ],
+    "ja": [
+     "ナツツバキ属"
+    ]
+   },
+   "shown": {
+    "de": "Scheinkamelien",
+    "ja": "ナツツバキ属"
    }
   },
   {

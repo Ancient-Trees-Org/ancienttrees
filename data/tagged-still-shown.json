@@ -1,10 +1,10 @@
 {
  "generated": "scripts/tagged_shown.py",
  "since": "2026-11-01",
- "google_data_through": "2026-12-19",
- "tagged_pages_shown": 1057,
- "impressions": 4520,
- "clicks": 96,
+ "google_data_through": "2026-12-20",
+ "tagged_pages_shown": 1055,
+ "impressions": 4504,
+ "clicks": 95,
  "pages": [
   {
    "path": "/united-states/maryland",
@@ -671,18 +671,6 @@
    ],
    "first_day": "2026-11-02",
    "last_day": "2026-12-15"
-  },
-  {
-   "path": "/seattle",
-   "impressions": 4,
-   "clicks": 1,
-   "days": [
-    "2026-11-03",
-    "2026-11-09",
-    "2026-11-10"
-   ],
-   "first_day": "2026-11-03",
-   "last_day": "2026-11-10"
   },
   {
    "path": "/telgte/marienlinde-telgte",
@@ -2084,20 +2072,6 @@
    ],
    "first_day": "2026-11-01",
    "last_day": "2026-11-15"
-  },
-  {
-   "path": "/seoul",
-   "impressions": 12,
-   "clicks": 0,
-   "days": [
-    "2026-11-01",
-    "2026-11-03",
-    "2026-11-08",
-    "2026-11-09",
-    "2026-12-14"
-   ],
-   "first_day": "2026-11-01",
-   "last_day": "2026-12-14"
   },
   {
    "path": "/es/malaga/tallest-araucaria-in-the-province",
