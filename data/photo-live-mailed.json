@@ -5113,19 +5113,15 @@
    ]
   },
   "p_be126bb947b306af45801aa8": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-21",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "fcda4265-a5c1-46e4-84d1-a7831748c99b",
      "tree_id": "gir_008",
-     "tree_name": "The Plane by the Mercat del Lleó",
-     "city": "Girona",
-     "city_slug": "girona",
-     "display_name": null,
-     "live": "2026-12-21"
+     "mailed": "2026-12-21"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
