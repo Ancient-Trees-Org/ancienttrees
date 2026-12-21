@@ -6013,6 +6013,7 @@ PARTS = {
     "which-one": "the recognition line",
     "best-now-inline": "the season chip",
     "addphoto-btn": "the add-a-photo control",
+    "tp-country": "the country under the tree's name",
 }
 # A question page's slug is translated, so its twin cannot be found by path.
 QUESTION_SLUGS = {
@@ -6064,14 +6065,29 @@ def check_every_language_gets_the_same_controls():
     the control ships rather than when somebody tires of reading it. Anything
     not on that list fails the push, which is the whole point: a feature added
     to the English page tomorrow cannot quietly skip the other seven.
+
+    EVERY CLASS TOO, since 2026-12-21. The country under a tree's name was
+    missing from every translated tree page and this check stayed green,
+    because PARTS is a list somebody has to remember to extend (Hidde: "kun je
+    in de toekomst altijd dingen gelijk houden tussen talen?"). So any class
+    three or more English pages carry, and none of their twins does, fails
+    too. A known gap names its classes in lang-gaps.json (`classes`, a
+    trailing * for a family). A class on only some twins is content, not a gap.
     """
     out = []
     root = Path(__file__).resolve().parent.parent
     allow = set()
+    gap_classes = []
+
+    def classes_of(html):
+        body = re.sub(r"<(script|style)\b.*?</\1>", "", html, flags=re.S)
+        return {c for m in re.findall(r'class="([^"]+)"', body) for c in m.split()}
+    lacking, has = {}, set()
     gaps_file = root / "data" / "lang-gaps.json"
     if gaps_file.is_file():
         for e in json.loads(gaps_file.read_text(encoding="utf-8")).get("open", []):
             allow.add((e.get("part"), e.get("page_kind")))
+            gap_classes += [(c, e.get("page_kind")) for c in e.get("classes", [])]
     found = {}
     for lang in LANGS:
         lang_root = DIST / lang
@@ -6099,6 +6115,20 @@ def check_every_language_gets_the_same_controls():
                     if key in allow:
                         continue
                     found.setdefault(key, []).append(f"{lang}/{rel}")
+            tr_classes = classes_of(tr)
+            for c in classes_of(en):
+                if c in tr_classes:
+                    has.add((c, kind))
+                else:
+                    lacking.setdefault((c, kind), []).append(f"{lang}/{rel}")
+    for (c, kind), pages in sorted(lacking.items()):
+        if len(pages) < 3 or (c, kind) in has or (c, kind) in allow or (c, kind) in found:
+            continue
+        if any(k == kind and (c == g or (g.endswith("*") and c.startswith(g[:-1]))) for g, k in gap_classes):
+            continue
+        out.append('class "%s" is on the English %s page and on none of its %d translated twins, '
+                   "e.g. %s. Ship it in all seven languages or record it in data/lang-gaps.json "
+                   "(classes) with why." % (c, kind, len(pages), ", ".join(sorted(pages)[:3])))
     for (marker, kind), pages in sorted(found.items()):
         out.append("%s is on the English %s page and missing from %d translated "
                    "one(s), e.g. %s. Ship it in all seven languages or record "

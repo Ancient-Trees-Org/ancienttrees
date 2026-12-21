@@ -14,7 +14,15 @@
       "page_kind": "tree",
       "measured": "2026-09-12",
       "what": "The 'at its best right now' season chip.",
-      "why_still_open": "Needs the best_time label and the phenology moment names in seven languages. Those live per species in data/phenology and are written as English sentences, so this is translation work on the data rather than on the page."
+      "why_still_open": "Needs the best_time label and the phenology moment names in seven languages. Those live per species in data/phenology and are written as English sentences, so this is translation work on the data rather than on the page.",
+      "classes": [
+        "season*",
+        "sc-*",
+        "sn-*",
+        "ph-*",
+        "phenology",
+        "td-year"
+      ]
     }
   ]
 }

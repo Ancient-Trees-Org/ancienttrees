@@ -248,7 +248,7 @@ const OWN_WORDS = new Set(["tdy_001"]);
     <h1>{p.name}{(tree as any).label && <span class="tree-label">{(tree as any).label}</span>}</h1>
     <div class="tree-place-row">
       <p class="tree-place">
-        <a href={p.placeUrl ?? p.cityUrl}>{p.cityName}</a>{p.country && p.country !== p.cityName && <Fragment>, {p.countryUrl ? <a href={p.countryUrl}>{p.country}</a> : <span>{p.country}</span>}</Fragment>}
+        <a class="tp-city" href={p.placeUrl ?? p.cityUrl}>{p.cityName}</a>{p.country && p.country !== p.cityName && <Fragment>, {p.countryUrl ? <a class="tp-country" href={p.countryUrl}>{p.country}</a> : <span>{p.country}</span>}</Fragment>}
       </p>
       <span class="tree-place-dot" aria-hidden="true">·</span>
       <WorthIt treeId={tree.id} city={p.cityName} treeName={p.name} part="vote" lang={p.lang} />
