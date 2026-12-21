@@ -6649,6 +6649,23 @@
     "species": null
    }
   },
+  "db747e84-cda5-49a6-b109-0212ac29484c": {
+   "seen_at": "2026-12-21T00:35:44",
+   "tree": "melbourne/mel_029",
+   "values": {
+    "age": "140",
+    "girth_cm": 90,
+    "lat": -37.806563,
+    "lng": 144.971175,
+    "months": [
+     12,
+     12
+    ],
+    "name": "An Avenue of Trees in Melbourne",
+    "note": "dcf4b317a0d3a884",
+    "species": "London Plane"
+   }
+  },
   "db821ae5-9c30-4722-8d1b-d4a660ff7f07": {
    "seen_at": "2026-12-10T03:19:11",
    "tree": "taunggyi/tgy_001",
