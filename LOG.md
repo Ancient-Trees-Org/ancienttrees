@@ -2,6 +2,12 @@
 
 <!-- archive-index -->
 
+## 2026-12-21 later attempt: shelf empty, nothing shipped
+
+- No claims standing. `leads.py --ready` 0; `prepare.py --status` ready to write 0; enrich, recognise --stuck, reader_words and pagegaps (only junk species) all empty. Own research stays paused.
+- health.py's one red is the Perth count row (ESC-2026-12-15), fixed in code, kept open on purpose until the reader confirms; no machine can close it.
+- Nothing shipped.
+
 ## 2026-12-21 Christine (Toronto) tips Indigenous trail marker trees
 
 - Her mail of 15:42: collect signal or marker trees, saplings bent by Indigenous people to mark trails across North America, with an Owen Sound Sun Times article as example. Hidde answered himself at 19:30 (Gmail): a separate collection with background once we have a couple.
