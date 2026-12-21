@@ -27,6 +27,53 @@ event on the list is unaffected.
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## Weekly analysis 2026-12-21
+
+Twenty-first weekly analysis. Reads 12-14 to 12-20 against 12-07 to 12-13, from the 12-20 daily entry. Google's 12-20 row is partial, Apple's last day is 12-19, Bing's 12-20 is empty. The digest's headline table runs a day offset from the day-by-day tables (its "week before" differs from last week's scorecard), so ratios below use the day-by-day numbers where both exist.
+
+**Scorecard**
+
+| Week | Google impr. | Google clicks | CTR | Bing impr. / clicks | Visitors (GA, new) | From Google | iPhone downloads | Android new phones | New accounts | Saves | Readers' contributions |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 11-30 to 12-06 | 342 | 72 | 21% | 1,387 / 43 | 205 | 19 | 506 | 25 | 90 | 127 | 194 |
+| 12-07 to 12-13 | 373 | 43 | 12% | 1,210 / 48 (5 days) | 127 | 15 | 172 | 598 | 807 | 130 | 180 |
+| 12-14 to 12-20 | 1,677 | 55 | 3.3% | 1,335 / 48 | 63 | 12 | 103 (6 days) | 401 | 512 | 73 | 190 |
+
+Per day (12-14 to 12-20), new accounts 217 / 62 / 65 / 50 / 37 / 36 / 45; Android first opens 206 / 48 / 45 / 32 / 22 / 26 / 22; saves 16 / 8 / 4 / 18 / 10 / 6 / 11; Google impressions 644 / 700 / 189 / 29 / 41 / 52 / 22. Totals ever: 2,432 accounts, 1,050 submissions of every kind, 565 people who uploaded a tree or photo (+47). Device split and per-visit ratios are not in the entries, so none is claimed. Ratios that can be read: saves per new account 0.14 (73 on 512; 0.16 the week before, 1.4 two weeks before); trees opened per app phone-day about 3 (4,336 on 1,468); tree_visited is 618 against 36,453 tree_opened ever (1.7%).
+
+**Outreach yield** (data/mail-yield.json, mailbox read true, built 12-21; weeks keyed by the Monday of our first mail; week before last = 12-07)
+
+| Group | Mailed, week of 12-07 | Answered of those | Mailed, total | Answered, total | Rate | Linked |
+|---|---:|---:|---:|---:|---:|---:|
+| archive | 0 | 0 | 27 | 7 | 26% | 0 |
+| nature | 1 | 0 | 86 | 8 | 9% | 1 |
+| guide | 1 | 0 | 48 | 2 | 4% | 1 |
+| source | 0 | 0 | 64 | 9 | 14% | 0 |
+| press | 58 | 1 | 382 | 18 | 5% | 0 |
+| tourism | 0 | 0 | 20 | 6 | 30% | 0 |
+| garden | 0 | 0 | 97 | 11 | 11% | 0 |
+| society | 0 | 0 | 149 | 25 | 17% | 1 |
+| council | 1 | 0 | 61 | 10 | 16% | 0 |
+| other | 1,026 | 23 | 3,427 | 185 | 5% | 2 |
+
+The week of 12-07 sent 1,087 and 24 answered so far (2.2%; the week of 11-16 reached 4% with 1,275 sent, so this one may still climb). The week of 12-14 sent 152 (press 93, other 57, guide 2) with 9 answers, too young to judge. Links stay at five in all, none new since 10-24 (eight weeks). Press: 382 mails, 18 answers, 0 links; the 93 of the week of 12-14 went out before the pause until 2027-01-05.
+
+**What moved:**
+1. Android launch tail, not search, still drives the numbers: new accounts fell from 217 on 12-14 to a steady 36 to 65 a day (7 to 19 before the launch), Android first opens from 206 to about 25. Saves per account stay at 0.14, so the wave bought phones, not saves.
+2. Google impressions rose to 1,677 (373 before) but only on 12-14 to 12-16 (644 / 700 / 189 at position 7.6) and almost all brand: "ancient trees" (85 impressions, position 6, was 25 on 12-08) and "ancient trees app" (56, position 1). From 12-17 back to 22 to 52 a day, clicks 1 to 5. Clicks 55 against 43, CTR 3.3%. No tree or place query appears; 12 visitors from Google.
+3. Readers kept sending, the one steady line: contributions 190 (194 before), 78 new trees, 89 iPhone and 54 Android photos, 47 tree notes, 4 new ambassadors in one day (79 in all). 1,125 of 5,617 trees have a photograph of their own (+116).
+4. iPhone downloads 103 in six days against 172 (Italy 39 and the UK 29 of Apple's 127 over eight days; 99 of 127 from App Store search). New website visitors 63 against 127; Bing 1,335 impressions and 48 clicks against 1,676 and 64 in the digest's own comparison, with 278 more pages in its index (6,009).
+5. Return: week-2 return of phones is 12 to 14% for the weeks of 11-09 to 11-30, but 30 to 46% for the phones that uploaded in their first three days (13 to 138 phones each). Quality: iOS orange (one open bug found by a person, the Perth count), Web and Android green.
+
+**Suggestions, ranked:**
+1. **[FOR HIDDE]** Revisit "collecting needs a photograph" (decided 2026-10-14). Evidence: tree_visited is 618 against 36,453 tree_opened ever, 138 collected in the week on about 2,300 returning phones, and reader feedback 2867 asked on 12-20 to mark trees visited without a photograph. Ticking off the ones I visit is the fourth verb of the north star. A softer tick (no photo, photo stays the upgrade) would test it; the number to read is collected per returning phone.
+2. **[sessie]** Push first-session uploads. Uploaders return in week 2 at 30 to 46% against 12 to 14% for all phones, and only 13 to 138 phones per weekly cohort upload in their first three days (of 580 to 3,571). Any prompt that moves a first photo or tree is the cheapest retention lever the data shows; needs a screen-level proposal under the Convention check before building.
+3. **[FOR HIDDE]** Point outreach at the groups that answer. "Other" is 3,427 mails for 185 answers (5%) and 2 links, and the week of 12-07's 1,087 mails stand at 2.2%; archive (26% of 27), tourism (30% of 20), society (17% of 149) and council (16% of 61) answer three to six times as often, and archive photographs are what puts a page in Google. With press paused until 01-05, spend the sourcing time on those four groups.
+4. **[run]** Read the 12-14 Android cohort at day 7 now that the window has closed (PostHog): of the 512 new accounts of the week, how many opened on a second day, saved or sent a photo. It decides whether a wave 4 is worth the same mail, since 2,311 of 6,144 "phones back within 30 days" is a new base and cannot be compared with last week's 3 of 17.
+5. **[run]** Search-term gaps from the 12-20 list: allerton, chalkwell, helsingborg, milano, purmerend, radebeul, stockport, dres. Check each against data/cities, leads and register scouting (the Netherlands, Sweden, Italy and the UK are focus countries); a place with a search and no page is a lead. Also three feedback rows wait on him with drafts (2845, 2846, 2867) and 5 readers' trees to inspect, all holds; answer readers first.
+
+**Watch next week:** whether daily accounts hold at 35 to 65 and stay clear of the pre-launch 7 to 19; whether Google's "ancient trees" position 6 holds without the 12-14 to 12-16 spike; answers to the week of 12-14's 152 mails and the week of 12-07's climb past 2.2%; saves per account against 0.14.
+
 ## 2026-12-20 (previous UTC day)
 
 **Today: 13 tree submissions and 4 feedback reports arrived yesterday (1050 submissions of every kind in all); 45 accounts were opened yesterday (2432 accounts in all).**
