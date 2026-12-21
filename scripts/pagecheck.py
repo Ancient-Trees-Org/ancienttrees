@@ -1084,7 +1084,7 @@ def walk_first_tree(browser, base):
     refusal opens the country's (first-tree-js.ts, Hidde, 2026-12-21). None:
     no WebGL, or the feed is switched off (data/first-tree.json)."""
     bad = []
-    card = "() => { const n = document.querySelector('.map-pop-near'); return document.querySelector('.map-pop') ? (n ? n.textContent : 'no distance') : null; }"
+    card = "() => { const n = document.querySelector('.map-pop-near .dist'); return document.querySelector('.map-pop') ? (n ? n.textContent : 'no distance') : null; }"
     tap = "() => document.querySelector('.maplibregl-ctrl-geolocate').click()"
     for at in ({"latitude": 52.2117, "longitude": 5.2920}, None):
         who = "allowed" if at else "refused"

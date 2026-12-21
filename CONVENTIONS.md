@@ -29,6 +29,18 @@ written down; treat those as weaker and re-check before leaning on them.
 
 ---
 
+## The first tree opens by itself (2026-12-21, looked up)
+
+After the phone's location question the map goes out to you and the best tree near you, and that tree's card opens by itself, once.
+
+- **What others do.** We found no app that opens a pin on its map by itself. The nearest are Geocaching (2017, one recommended first cache for a newcomer) and komoot (a highlighted route under the map). AllTrails and Google Maps open on the map with a list. So this is a choice of Hidde's ("B: uitzoomen, en de mooiste boom gaat vanzelf open lijkt me goed", 2026-12-21, on a clickable mockup: "Ja, bouwen"), built only from parts we have: the tapped pin's own card, the empty place's ask, the locate button's zoom.
+- **When.** iPhone and Android: on the answer to the phone's own location question, never later. Website: it never asks by itself, so on the locate button or "Trees near me", once per page load. Nothing about it is stored anywhere (hard rule 11).
+- **Which tree.** The lowest (km + 3) / quality, the number sent in `/api/first-tree/<lang>.json` (site/src/lib/first-tree-rule.ts). The three clients only divide, and data/first-tree-cases.json holds them to the same answers. A refusal gets the nicest tree of the country the clock stands in, with the place instead of the distance.
+- **What the card adds.** The distance in the line under the name, and one sentence why this tree is special. Beyond 30 km "Know a special tree closer by?" with Add a tree, left out where the phone has no room for it.
+- **Letting go.** Down, the cross or a finger on the map: the ordinary map, and it does not come back.
+- **Counting.** It is its own event (`first_tree`, on the website `first-tree`) and never counts as an opened tree. Baseline: 23% of new iPhones that allowed location opened no tree in 24 hours (11 to 19 December 2026, after the sign-in wall; it was 42% before).
+- **Off switch.** `"on": false` in data/first-tree.json: no feed, and every client does nothing.
+
 ## The tree page: facts first, three buttons with words (2026-12-16, benchmarked 12-14 to 12-16)
 
 AllTrails' trail page (iOS from Hidde's own screenshots, and its desktop page): the photograph, the name, then the numbers as value over label, the text, and a bar at the foot with words on its buttons. Google Maps and komoot put the same three verbs (save, directions, a visit) in words. Airbnb puts share and save beside the name on a desktop. His decisions on the way:

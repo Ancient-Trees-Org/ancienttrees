@@ -2,6 +2,14 @@
 
 <!-- archive-index -->
 
+## 2026-12-21 The first tree opens by itself, built for iPhone, Android and the website (not live yet)
+
+- After the answer to the location question the map goes out until you and the best tree near you are both in view, and that tree's card opens: how far, one sentence why it is special, its photograph. Further than 30 km it also asks whether you know a tree closer by. Refused: the nicest tree of your country. Closed, it does not come back. On the website the same happens after a tap on the locate button or "Trees near me".
+- Later openings: the map opens wide enough that some trees are in view, instead of always four kilometres.
+- One rule in one place (site/src/lib/first-tree-rule.ts, feed /api/first-tree/), one list of answers all three must give (data/first-tree-cases.json), a walk on each of them. All first-choice photographs were looked at, 69 trees are kept out.
+- On Android the photograph on every tapped pin's card is now 3:2, as on the iPhone since 2026-12-09.
+- Not live: it waits for the early-January app version to be out and for Hidde's word.
+
 ## 2026-12-21 reader judge: the Ellesmere ambassador's text is the Winnie the Pooh Oak's story
 
 - ell_001's story is now the Ellesmere ambassador's own description, sent through Suggest an edit (report 1000225, closed `changed`). It is used word for word, with one typo fixed. It adds the BBC Shropshire reporter and the December 2021 visit with Iain Duncan Smith.

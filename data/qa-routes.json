@@ -128,6 +128,13 @@
    "web_when": "daily",
    "ios": "ios/AncientTrees/AncientTreesUITests/SignedOutWalk.swift taps it, what it sends is EditTreeTests.swift",
    "android": "android/app/src/androidTest/java/app/ancienttrees/FlowWalk.kt opens the three fields; what they send is AddFactsTest.kt"
+  },
+  {
+   "route": "Say where you are for the first time and have the best tree nearby open by itself, once",
+   "web": "scripts/pagecheck.py walk_first_tree()",
+   "web_when": "deploy",
+   "ios": "ios/AncientTrees/AncientTreesUITests/FirstTreeWalk.swift",
+   "android": "android/app/src/androidTest/java/app/ancienttrees/FirstTreeWalk.kt"
   }
  ]
 }

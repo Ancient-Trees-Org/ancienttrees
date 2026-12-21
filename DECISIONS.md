@@ -1,5 +1,9 @@
 # Decisions
 
+## 2026-12-21: the first tree opens by itself
+
+PRODUCT_TODO 22: people who allowed their location still left without opening a tree. Hidde was shown two ways: A, only zoom out until trees are in view; B, zoom out and open the card of the best tree. He chose B ("B: uitzoomen, en de mooiste boom gaat vanzelf open lijkt me goed"), confirmed it on a clickable mockup and said "Ja, bouwen", for the app version after the early-January one. The sign-in wall stays, and no trees are added per village for it. The first-choice photographs were all looked at: 69 trees are never the first (data/first-tree.json `never`), because their picture does not make somebody want to go. The rule and what other apps do: CONVENTIONS.md "The first tree opens by itself".
+
 ## 2026-12-21: a screenshot is cut to the photograph and goes up, nobody is asked
 
 A reader's photograph of the King Oak in Tullamore came as a picture of their own phone album, buttons and thumbnails round it, and the Veteran Oak of Eddington waited because its file was as wide as a phone screen and had no camera data. Hidde, on the oak: "should we force people to say they took the picture or something or are we being more strict than needed", and on the album: "obviously ask but dont wait for me to do so if its so obvious, on the other hand we could just cut it out and save the trouble, how to make a smooth system maybe the second?" So the photograph inside is cut out and goes up without a question. A photograph is held and asked about only when something shows it is somebody else's: a watermark, a name or text over it, another app or website round it, a photographed print, or the same picture found online. This replaces "a screenshot waits for its maker's yes" of 2026-11-26. The upload stays without a promise to tick, as at AllTrails, komoot and Google Maps (looked up 2026-12-06): the terms say it, and a copyright notice takes a photograph down within a day.

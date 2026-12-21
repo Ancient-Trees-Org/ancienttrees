@@ -742,6 +742,23 @@
    "android": "the same as the iPhone",
    "status": "open",
    "owed": "ios and android: the Latin instead of the English where we hold no name in the language, as the website does since 2026-12-21"
+  },
+  {
+   "what": "The first tree opens by itself: after you say where you are the map goes out to you and the best tree near you, and its card opens once with the distance, one sentence why, and far away the ask for a tree closer by",
+   "since": "2026-12-21",
+   "web": "first-tree-js.ts on the locate button and #near, once per page load; the website never asks by itself",
+   "ios": "Kit/FirstTree.swift, MapTab.swift and TreeMap.swift, on the answer to the phone's location question",
+   "android": "feed/FirstTree.kt, MapTab.kt and TreeMapView.kt: the same as the iPhone",
+   "status": "done"
+  },
+  {
+   "what": "A later opening shows a map wide enough to hold some trees, instead of always four kilometres",
+   "since": "2026-12-21",
+   "web": "/explore opens on the whole map and the locate button goes to you",
+   "ios": "TreeMap.swift opening span",
+   "android": "TreeMapView.kt openingSpan: the same as the iPhone",
+   "status": "one-sided",
+   "why": "The website's map does not open on where you are: it asks nothing by itself"
   }
  ]
 }

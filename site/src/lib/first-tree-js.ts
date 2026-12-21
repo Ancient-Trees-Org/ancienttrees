@@ -58,6 +58,11 @@ function _firstTree(at) {
   function _firstShow(pick, at, feed) {
     var f = byIdOf(pick.id), p = f.properties, far = pick.km !== null && pick.km > feed.far;
     var near = pick.km === null ? '' : _firstKm(pick.km);
+    // No distance to give: the place, unless the name says it already, as the apps do.
+    var pl = pick.km === null && PLACES[p.cs];
+    if (pl && p.name.toLowerCase().indexOf(pl.n.toLowerCase()) < 0) {
+      near = '<span>' + pl.n.replace(/&/g, '&amp;').replace(/</g, '&lt;') + '</span>';
+    }
     if (far) { near = ${JSON.stringify(U.distanceAway("{d}"))}.replace('{d}', function() { return _firstKm(pick.km); }); }
     var box = map.getContainer(), W = box.clientWidth, H = box.clientHeight;
     var phone = window.matchMedia('(max-width: 800px)').matches;
