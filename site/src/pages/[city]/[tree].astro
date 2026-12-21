@@ -30,7 +30,7 @@ import { mapPageScript } from "../../lib/map-page-script";
 import { pinsAround } from "../../lib/pins-around";
 import TreeDetail from "../../components/TreeDetail.astro";
 import { hreflangForCity, ui } from "../../lib/i18n";
-import { placeHasPage, exploreAt } from "../../lib/place-page";
+import { placeHasPage, exploreAt, townOnMap, countryOnMap } from "../../lib/place-page";
 import { placeDistrict } from "../../lib/place-line";
 
 function esc(s: string): string {
@@ -128,7 +128,7 @@ const age = ageToken(tree);
 const canonical = `${BASE_URL}/${cslug}/${tslug}`;
 // A place with one tree has no page of its own (lib/place-page, Hidde
 // 2026-11-05: "ja dat mag"): back and "bigger map" go to the explore map at
-// this tree, and the place name is text, not a link.
+// this tree, and the place name to the map of that town (townOnMap).
 const placePage = placeHasPage(cslug, allTrees.length);
 const cityUrl = placePage ? `/${cslug}` : exploreAt(loc.latitude!, loc.longitude!);
 
@@ -262,8 +262,9 @@ const scripts = mapPageScript({ kind: "tree", lat: loc.latitude!, lng: loc.longi
     recognise={tree.how_to_recognise ?? null} address={loc.address ?? null}
     district={district}
     country={country}
-    countryUrl={countryUrl ? `/${countryPages.get(country)}` : null}
-    cityName={cityName} cityUrl={cityUrl} cityHasPage={placePage} canonical={canonical}
+    countryUrl={countryUrl ? `/${countryPages.get(country)}` : countryOnMap(country)}
+    cityName={cityName} cityUrl={cityUrl}
+    placeUrl={placePage ? null : townOnMap(cityName, loc.latitude!, loc.longitude!)} canonical={canonical}
     parkName={parkPage ? (parkPage.name || parkPage.park) : null}
     parkUrl={parkPage ? `/parks/${parkPage.slug}` : null}
     nearNotes={nearNotes}

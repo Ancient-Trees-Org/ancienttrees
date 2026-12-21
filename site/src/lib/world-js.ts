@@ -121,7 +121,7 @@ function _headFor(name) {
     var tpl = W.eb.replace(/\\d[\\d.,\\u00a0\\u202f ]*\\d|\\d/, '{n}');
     var num = n;
     try { num = n.toLocaleString(document.documentElement.lang || 'en'); } catch (e) {}
-    eb.textContent = tpl.indexOf('{n}') < 0 ? '' : tpl.replace('{n}', num);
+    eb.textContent = n === 1 ? WORDS.all.one : tpl.indexOf('{n}') < 0 ? '' : tpl.replace('{n}', num);
     eb.hidden = !n || !eb.textContent;
   }
   // Home, then the country: the city page's crumbs one step up.
@@ -176,7 +176,9 @@ window.atMapPlace = function(kind, key) {
   } catch (e) {}
   // Its name on the map above the pins while the search holds
   // (map-page-script.ts atPlaceLabel; Airbnb's place label).
-  atPlaceLabel(key, b.getCenter(), true);
+  // With one tree the middle is its pin, so the name stands above it
+  // (Guadeloupe, 2026-12-21).
+  atPlaceLabel(key, b.getCenter(), true, n === 1 ? 32 : 0);
   var fit = { padding: {top: 100, left: 40, right: 40, bottom: 40 + lift}, maxZoom: 9 };
   _searchFit = true;
   // Before the map has loaded an animation waits for it (seconds on a

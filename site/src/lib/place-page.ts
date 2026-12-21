@@ -31,3 +31,16 @@ export function placeHasPage(slug: string, webTreeCount: number): boolean {
 export function exploreAt(lat: number, lng: number): string {
   return `/explore#map=15/${lat.toFixed(5)}/${lng.toFixed(5)}`;
 }
+
+// A PLACE WITHOUT A PAGE STILL OPENS (Hidde, 2026-12-21, on Bouillante,
+// Guadeloupe: "waarom niet gewoon klikbaar maken en openen op de kaart"): the
+// place line under a tree's name goes to the map where there is no page, as
+// both apps always did. The same two addresses the search uses for them
+// (search-form.ts cityHref and its country row, read by world-js.ts).
+export function townOnMap(name: string, lat: number, lng: number): string {
+  return `/explore#@${lat.toFixed(5)},${lng.toFixed(5)},13z,${encodeURIComponent(name)}`;
+}
+
+export function countryOnMap(name: string): string {
+  return `/explore#country=${encodeURIComponent(name)}`;
+}

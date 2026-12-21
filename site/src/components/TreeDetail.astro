@@ -61,14 +61,14 @@ interface Props {
   /** The district, under the address and plain text: there is no page for it,
    * so it must not look like a link (lib/place-line.ts placeDistrict). */
   district?: string | null;
-  /** After the city under the name, a link when the country has a page. Absent
-   * on the translated pages, which have no country pages. */
+  /** After the city under the name: its page, or the map on that country when
+   * it has none. Absent on the translated pages, which have no country pages. */
   country?: string | null;
   countryUrl?: string | null;
   cityName: string;
   cityUrl: string;
-  /** False for a one-tree place: its name is text, not a link. */
-  cityHasPage: boolean;
+  /** Where the place name goes when the place has no page: the map there. */
+  placeUrl?: string | null;
   canonical: string;
   shots: any[];
   nearby: { name: string; url: string; meta: string; photo?: string | null }[];
@@ -248,7 +248,7 @@ const OWN_WORDS = new Set(["tdy_001"]);
     <h1>{p.name}{(tree as any).label && <span class="tree-label">{(tree as any).label}</span>}</h1>
     <div class="tree-place-row">
       <p class="tree-place">
-        {p.cityHasPage ? <a href={p.cityUrl}>{p.cityName}</a> : <span>{p.cityName}</span>}{p.country && p.country !== p.cityName && <Fragment>, {p.countryUrl ? <a href={p.countryUrl}>{p.country}</a> : <span>{p.country}</span>}</Fragment>}
+        <a href={p.placeUrl ?? p.cityUrl}>{p.cityName}</a>{p.country && p.country !== p.cityName && <Fragment>, {p.countryUrl ? <a href={p.countryUrl}>{p.country}</a> : <span>{p.country}</span>}</Fragment>}
       </p>
       <span class="tree-place-dot" aria-hidden="true">·</span>
       <WorthIt treeId={tree.id} city={p.cityName} treeName={p.name} part="vote" lang={p.lang} />

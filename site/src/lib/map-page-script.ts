@@ -246,7 +246,8 @@ function _hideOwnName() {
     })));
   });
 }
-function atPlaceLabel(name, c, country) {
+// lift: pixels up, for a place whose middle is a pin (a country with one tree).
+function atPlaceLabel(name, c, country, lift) {
   if (_placeLabel) { _placeLabel.remove(); _placeLabel = null; }
   if (!map) { return; }
   if (name || _nameHid) { _nameHid = name && c ? {name: name, country: country} : null; _hideOwnName(); }
@@ -255,7 +256,7 @@ function atPlaceLabel(name, c, country) {
   el.className = 'place-label';
   el.setAttribute('aria-hidden', 'true');
   el.textContent = name;
-  _placeLabel = new maplibregl.Marker({element: el, anchor: 'center'}).setLngLat(c).addTo(map);
+  _placeLabel = new maplibregl.Marker({element: el, anchor: 'center', offset: [0, -(lift || 0)]}).setLngLat(c).addTo(map);
 }
 ${v.oneMap ? cityViewJs(v.lang, v.oneMap.explorePath, v.oneMap.words) : ""}
 ${!v.world && v.placeName && v.home ? `atPlaceLabel(${JSON.stringify(v.placeName)}, [${(v.home[0][0] + v.home[1][0]) / 2}, ${(v.home[0][1] + v.home[1][1]) / 2}]);

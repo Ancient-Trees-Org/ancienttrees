@@ -141,7 +141,7 @@ const facts = treeFacts(tree, U, lang, x.age_estimate);
     facts={facts}
     recognise={null} address={loc.address ?? null}
     district={placeDistrict(loc.neighbourhood, tr.city)}
-    cityName={tr.city} cityUrl={`/${lang}/${cslug}`} cityHasPage canonical={canonical}
+    cityName={tr.city} cityUrl={`/${lang}/${cslug}`} canonical={canonical}
     nearNotes={nearNotes} shots={shots} nearby={nearbyCards} more={more} />
   <PhotoLikers lang={lang} />
   <Fragment slot="scripts" set:html={scripts} />
