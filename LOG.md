@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-21 reader judge: a second photo of the Girona market plane, into its gallery
+
+- **Live in the gallery**: the reader who added the Plane by the Mercat del Lleó (gir_008) sent it again, the whole crown in copper autumn colour from across the square. Neither my look nor the blind look could match the trunk to the lead (it is small and shaded behind a stone bench), and nothing speaks against it, so it sits behind the lead, filed as autumn (December, turning).
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, tips, feedback or readers' words. The 12 old `lead` rows in _sightings.json are our own account's photographs, left alone as before. `reader_backlog.py --unjudged` read 0 at start and end. qa source-only, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-21 session: every place under a tree's name opens
 
 - **The town and country under a tree's name are always links on the website** (Hidde, on the Bouillante fig): where there is no page they open the map there, the town at town zoom, the country with all its trees. Both apps already did this.

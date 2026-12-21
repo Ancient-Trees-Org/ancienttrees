@@ -88,6 +88,28 @@
    "agreed": null
   },
   {
+   "id": "sight:fcda4265-a5c1-46e4-84d1-a7831748c99b",
+   "seen": "2026-12-21",
+   "kind": "photo of a tree we map",
+   "tree": "The Plane by the Mercat del Lleó",
+   "city": "Girona",
+   "species": "London Plane (Platanus x acerifolia)",
+   "photo": "out/sightings/fcda4265-a5c1-46e4-84d1-a7831748c99b.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about London Plane (Platanus x acerifolia)"
+   },
+   "verdict": "publish",
+   "reason": "Into gir_008's gallery behind the lead: the whole plane in autumn colour on the square, from the reader who added it; the trunk cannot be matched to the lead from this distance and nothing speaks against it.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:68968c05-1418-4111-9c9b-55146d5ea909",
    "seen": "2026-12-20",
    "kind": "a tree we do not map",

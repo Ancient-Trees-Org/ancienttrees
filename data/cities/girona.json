@@ -291,7 +291,23 @@
         "taken_month_basis": "the photograph's own date",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-11-21, through the app); viewed and approved on 2026-11-21: the whole plane from the foot of its trunk in a cobbled ring up into a wide crown just turning yellow, market vans parked around it, a tower block behind, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
         "season_seen": "turning"
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/gir_008-the-plane-by-the-mercat-del-lle-fcda4265.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 900,
+          "height": 1600,
+          "taken_month": 12,
+          "season_seen": "turning",
+          "source": "contributor",
+          "contributor_user_id": "p_be126bb947b306af45801aa8",
+          "sighting_id": "fcda4265-a5c1-46e4-84d1-a7831748c99b",
+          "note": "Photographed by a reader and sent through the app (2026-12-14); a viewing pass approved it on 2026-12-21: The whole plane in copper and gold autumn colour on the square, a tower block behind, a low stone bench in front, daylight and colour. Sent by the same reader who added this tree. Neither look can match the trunk to our lead (the trunk is small and shaded behind the bench here), and nothing speaks against it: no location of its own contradicts our pin. In the gallery behind the lead. Species seen: broad plane crown with palmate lobed leaves turning copper and yellow, pale trunk. Fits the description: a single big plane on an open paved square with bollards, tower block behind, matching the square beside the market. Beside the photographs on the page: New: whole crown from a distance, single short trunk in shade behind a raised stone bench, open paved square with bollards, tall balconied tower block behind. Old: looking up a single mottled trunk in a cobble ring that forks at about three metres into five limbs, vans parked around, a balconied tower block behind. The fork is hidden in the new one; no conflict seen, the cobble ring may stand behind the bench... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     }
   ]
 }
