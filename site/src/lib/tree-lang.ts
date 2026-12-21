@@ -40,9 +40,14 @@ function speciesMap(lang: string): Map<string, string> {
   const out = new Map<string, string>();
   // Last resort first: the Latin, right in every language (iNaturalist prints
   // it where a species has no common name in yours). A genus is "Quercus".
+  // A few species are on file twice, once under their Latin (Parrotia persica),
+  // and only that row may hold the name in this language.
+  const filedUnderLatin = new Map(speciesNameRows().filter((r) => r.s?.[lang]).map((r) => [r.c, r.s![lang]]));
   for (const genus of [true, false]) {
     for (const r of speciesNameRows()) {
-      if (Boolean(r.g) === genus && r.l) out.set(r.c, r.l.replace(/\s+spp?\.$/, ""));
+      if (Boolean(r.g) !== genus || !r.l) continue;
+      const latin = r.l.replace(/\s+spp?\.$/, "");
+      out.set(r.c, filedUnderLatin.get(latin) ?? latin);
     }
   }
   // Then what our own translated pages call it, the most used where they differ.
