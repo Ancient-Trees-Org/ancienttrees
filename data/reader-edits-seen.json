@@ -842,6 +842,22 @@
     "species": "Bur Oak"
    }
   },
+  "1dbf2014-e724-4038-94da-160bb7a19eb4": {
+   "seen_at": "2026-12-21T04:21:55",
+   "tree": "mangaluru/mlr_004",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 12.842917,
+    "lng": 74.851295,
+    "months": [
+     12
+    ],
+    "name": "A tree in Mangaluru",
+    "note": null,
+    "species": null
+   }
+  },
   "1dc1c0e5-dad1-4b2c-b752-3dee805ff6f1": {
    "seen_at": "2026-12-03T05:11:32",
    "tree": "ise/ise_001",
