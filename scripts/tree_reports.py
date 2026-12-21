@@ -277,21 +277,21 @@ def place_of(tree_id):
 
 
 def sender_of(row, key):
-    """Who a suggested edit comes from, as far as it decides what happens to a
-    description: the place's ambassador or the person who added the tree. Never
+    """Who a suggested edit comes from, as far as it decides what happens to
+    it (an ambassador's edit is taken over whole, Hidde 2026-12-21): the place's ambassador or the person who added the tree. Never
     a name or an account id."""
     tid, uid = tree_id_of(row), row.get("user_id")
     if not tid or not uid:
         return None
     slug, tree = place_of(tid)
     if slug and _req("/rest/v1/ambassadors?select=place_slug&user_id=eq.%s&place_slug=eq.%s" % (uid, slug), key):
-        return "THE AMBASSADOR OF THIS PLACE: a description is taken over word for word"
+        return "THE AMBASSADOR OF THIS PLACE: every field is taken over as written, unless clearly wrong"
     sid = (tree.get("found_by_reader") or {}).get("sighting_id")
     if sid and _req("/rest/v1/sightings?select=id&id=eq.%s&user_id=eq.%s" % (sid, uid), key):
         near = _req("/rest/v1/ambassadors?select=place_slug&user_id=eq.%s" % uid, key) or []
         if near:
-            return ("THE PERSON WHO ADDED THIS TREE, AN AMBASSADOR (%s): a description is taken over "
-                    "word for word" % ", ".join(sorted(a["place_slug"] for a in near)))
+            return ("THE PERSON WHO ADDED THIS TREE, AN AMBASSADOR (%s): every field is taken over "
+                    "as written, unless clearly wrong" % ", ".join(sorted(a["place_slug"] for a in near)))
         return "the person who added this tree"
     return None
 

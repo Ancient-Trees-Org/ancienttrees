@@ -1,5 +1,9 @@
 # Decisions
 
+## 2026-12-21: an ambassador may edit the trees in their place
+
+A new ambassador in Seoul asked for edit rights. Hidde: "al is het heel klein, ik denk dat de psychologische winst best wel groot is", and on the plan: "is wel lekker als we dit verhaal rond maken gelijk". So what an ambassador changes through Suggest an edit on a tree in their place goes on the page as they wrote it, every field, unless something is clearly wrong; everybody else's edit is judged as before. Waze's Area Managers work this way (they edit nearly everything inside their own area); komoot and Google give a badge. Taking a tree off the map stays ours. Replaces "no editing rights for ambassadors" of 2026-12-15 for whose word decides; the form stays the same one, still through the judge and a build, so nothing new had to go live and it is not instant. Until then only the description was taken over whole. **Look again when**: ambassadors edit often enough that the wait or the word "pending" bothers them; then an "Edit" button for them that shows at once, checked afterwards.
+
 ## 2026-12-20 Every proposal first answers: is it needed, and is it the convention?
 
 Hidde doubted "0 crashes" on the new builds. The check showed that a crash only reaches us when the app is opened again, and Claude proposed a new measurement in both apps. He asked "is dat nodig en wat conventie is om te doen?". It was neither: Google's and Apple's own crash figures exist and had not been looked at. Then: "kunnen we iets in jouw hoofd bouwen dat je altijd als je wat voorstelt om te bouwen deze vraag aan jezelf stelt zodat we geen onnodige complexiteit toevoegen?". It is one line in CLAUDE.md (How to work, Design-time checks), on purpose without a script or hook.
