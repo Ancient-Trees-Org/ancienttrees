@@ -5,6 +5,11 @@
    "outcome": "waiting",
    "why": "Drive link answers with a sign-in page; ask him to attach it or open the link to anyone (next reply)"
   },
+  "036c6ffc51bd0dca": {
+   "date": "2026-12-21",
+   "outcome": "declined",
+   "why": "camera data screenshot, proof that they took the oak photo, not a tree picture; the oak photo itself is live on oakville/okv_001"
+  },
   "037a26a52d33049e": {
    "date": "2026-12-11",
    "outcome": "live",

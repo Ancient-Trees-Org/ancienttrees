@@ -1,6 +1,6 @@
 {
   "_note": "Who looks after a place, written by scripts/ambassador.py --sync from the ambassadors table and never by hand. display_name appears only when the person consented to be named or their profile is public (public true, since 2026-10-28); the website prints that line and nothing else from here. An account that is deleted leaves on the next sync, which runs with photo_takedown.py on every knock.",
-  "synced": "2026-12-20T19:15Z",
+  "synced": "2026-12-21T07:57Z",
   "ambassadors": [
     {
       "user_id": "de4ed97a-01e5-42ce-83c3-28883cf6d91b",
@@ -354,13 +354,6 @@
       "profile_public": true
     },
     {
-      "user_id": "67fb8609-5c7a-4ce5-b526-6dbb6da5616b",
-      "place_slug": "glasgow",
-      "place_name": "Glasgow",
-      "public": false,
-      "since": "2026-11-24"
-    },
-    {
       "user_id": "a469dfa2-201b-4959-bc95-8aee711ade79",
       "place_slug": "girona",
       "place_name": "Girona",
@@ -368,6 +361,13 @@
       "since": "2026-11-24",
       "display_name": "Jakob G.",
       "profile_public": true
+    },
+    {
+      "user_id": "67fb8609-5c7a-4ce5-b526-6dbb6da5616b",
+      "place_slug": "glasgow",
+      "place_name": "Glasgow",
+      "public": false,
+      "since": "2026-11-24"
     },
     {
       "user_id": "4f8f5bbc-4626-4507-9adc-afbd8c8eb4ba",
@@ -604,6 +604,15 @@
       "profile_public": true
     },
     {
+      "user_id": "7fbd8d77-a4c6-4e31-82c7-7772ee5b189a",
+      "place_slug": "london",
+      "place_name": "London",
+      "public": true,
+      "since": "2026-12-20",
+      "display_name": "Joseph B.",
+      "profile_public": true
+    },
+    {
       "user_id": "43113d9c-0cc5-476c-9f2a-5c6258f90527",
       "place_slug": "seoul",
       "place_name": "Seoul",
@@ -613,12 +622,12 @@
       "profile_public": true
     },
     {
-      "user_id": "7fbd8d77-a4c6-4e31-82c7-7772ee5b189a",
-      "place_slug": "london",
-      "place_name": "London",
+      "user_id": "123d166a-78be-467a-9b43-20ce5de18da9",
+      "place_slug": "istanbul",
+      "place_name": "Istanbul",
       "public": true,
-      "since": "2026-12-20",
-      "display_name": "Joseph B.",
+      "since": "2026-12-21",
+      "display_name": "Ancient Cedar 0323",
       "profile_public": true
     },
     {
@@ -4256,7 +4265,11 @@
         "The Plane Tree of Gråbrødre Torv",
         "The Yews over the Henrichsen Grave"
       ],
-      "note": "asked in the invitation; the badge waits for their yes"
+      "note": "asked in the invitation; the badge waits for their yes",
+      "closed": {
+        "date": "2026-12-21",
+        "why": "said by mail they do not know enough about trees; offered to recommend somebody"
+      }
     },
     {
       "user_id": "p_53b5a350aca5fce36f859ffc",
@@ -5086,6 +5099,14 @@
       "place_slug": "toronto",
       "place_name": "Toronto",
       "date": "2026-12-20",
+      "note": "answered by hand: a personal reply is drafted for Hidde, the standard editor mail is not sent beside it"
+    },
+    {
+      "row": null,
+      "user_id": "p_53b5a350aca5fce36f859ffc",
+      "place_slug": "istanbul",
+      "place_name": "Istanbul",
+      "date": "2026-12-21",
       "note": "answered by hand: a personal reply is drafted for Hidde, the standard editor mail is not sent beside it"
     }
   ],
