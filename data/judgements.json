@@ -270,6 +270,50 @@
    "agreed": null
   },
   {
+   "id": "sight:f2b70397-82d8-4100-9052-4498a9ec4063",
+   "seen": "2026-12-21",
+   "kind": "photo of a tree we map",
+   "tree": "The Olive of Mouchão",
+   "city": "Mouriscas",
+   "species": "Olive (Olea europaea)",
+   "photo": "out/sightings/f2b70397-82d8-4100-9052-4498a9ec4063.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 3,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Olive (Olea europaea)"
+   },
+   "verdict": "publish",
+   "reason": "First photograph on the page: the gnarled, partly hollow olive trunk cut back at about three metres with its regrown crown, taken 3 m from our confirmed pin. Now its lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:5ab7282f-64fa-4efb-9a91-b4849cff138c",
+   "seen": "2026-12-21",
+   "kind": "photo of a tree we map",
+   "tree": "The Whistler Cork Oak (Sobreiro Assobiador)",
+   "city": "Aguas de Moura",
+   "species": "Cork Oak (Quercus suber)",
+   "photo": "out/sightings/5ab7282f-64fa-4efb-9a91-b4849cff138c.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 16,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Cork Oak (Quercus suber)"
+   },
+   "verdict": "publish",
+   "reason": "The whole cork oak on its lawn, one short reddish stripped trunk under the vast low crown, 16 m from our pin; same build as the page's photographs, blind look found no conflict. Leads, earlier photos stay in the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:68968c05-1418-4111-9c9b-55146d5ea909",
    "seen": "2026-12-20",
    "kind": "a tree we do not map",

@@ -5143,6 +5143,30 @@
      "mailed": "2026-12-21"
     }
    ]
+  },
+  "p_7ce3bd78870ecf524f6b49cd": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "f2b70397-82d8-4100-9052-4498a9ec4063",
+     "tree_id": "mou_001",
+     "tree_name": "The Olive of Mouchão",
+     "city": "Mouriscas",
+     "city_slug": "mouriscas",
+     "display_name": null,
+     "live": "2026-12-21"
+    },
+    {
+     "sighting_id": "5ab7282f-64fa-4efb-9a91-b4849cff138c",
+     "tree_id": "agm_001",
+     "tree_name": "The Whistler Cork Oak (Sobreiro Assobiador)",
+     "city": "Aguas de Moura",
+     "city_slug": "aguas-de-moura",
+     "display_name": null,
+     "live": "2026-12-21"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

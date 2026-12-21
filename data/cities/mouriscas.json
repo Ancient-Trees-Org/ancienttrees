@@ -43,7 +43,20 @@
         "url": "https://en.wikipedia.org/wiki/Olive_Tree_of_Mouch%C3%A3o"
       },
       "location_precision": "confirmed",
-      "pin_source": "OSM natural=tree node (Oliveira do Mouchão) 39.473214,-8.080941; Wikipedia coordinate 39.4732194,-8.0809472 agrees within 1 m; reader's Google Maps place also named Oliveira do Mouchão, Mouriscas"
+      "pin_source": "OSM natural=tree node (Oliveira do Mouchão) 39.473214,-8.080941; Wikipedia coordinate 39.4732194,-8.0809472 agrees within 1 m; reader's Google Maps place also named Oliveira do Mouchão, Mouriscas",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/mou_001-the-olive-of-mouch-o.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 739,
+        "height": 1600,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_7ce3bd78870ecf524f6b49cd",
+        "sighting_id": "f2b70397-82d8-4100-9052-4498a9ec4063",
+        "note": "Photographed by a reader and sent through the app (2026-12-21); a viewing pass approved it on 2026-12-21: A massive old olive in daylight from its foot: a broad, moss-covered, gnarled trunk with a hollow mid-way, cut back at about three metres where it breaks into many regrown limbs, an olive grove behind. Taken 3 m from our confirmed pin at the only tree in that small walled space; the page has no photograph, this becomes its lead. Species seen: narrow grey-green willow-like leaves on thin drooping shoots, pale grey gnarled bark: olive. Fits the description: a very broad, gnarled, partly hollow trunk that stops at about three metres and sprouts a crown of regrowth, as the recognition line describes.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      }
     }
   ],
   "faq": [

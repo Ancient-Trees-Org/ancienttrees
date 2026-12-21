@@ -54,17 +54,17 @@
       "location_precision": "confirmed",
       "curation_status": "ai_generated",
       "photo": {
-        "url": "https://ancienttrees.app/photos/agm_001-the-whistler-cork-oak-sobreiro-assobiador-45cea55f.jpg",
+        "url": "https://ancienttrees.app/photos/agm_001-the-whistler-cork-oak-sobreiro-assobiador-5ab7282f.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
         "width": 1600,
-        "height": 1200,
-        "taken_month": 11,
+        "height": 739,
+        "taken_month": 12,
         "source": "contributor",
-        "contributor_user_id": "p_dc0896ccc090a0d74571d474",
-        "sighting_id": "45cea55f-dae1-40ab-8e95-9f3dd886587e",
-        "note": "Photographed by a reader and sent through the app (2026-11-27); a viewing pass approved it on 2026-11-27: The Whistler itself: one massive cork-barked trunk under a vast spreading crown, the low post fence ringing it, the village street and houses behind; GPS 12 m from our pin. Daylight, colour, the tree fills the frame. Species seen: thick fissured cork bark on trunk and limbs, small leathery evergreen oak leaves, broad low crown. Fits the description: huge deeply fissured cork trunk under a wide spreading crown, ringed by a small fence on a lawn in the village.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "contributor_user_id": "p_7ce3bd78870ecf524f6b49cd",
+        "sighting_id": "5ab7282f-64fa-4efb-9a91-b4849cff138c",
+        "note": "Photographed by a reader and sent through the app (2026-12-21); a viewing pass approved it on 2026-12-21: The whole Whistler cork oak in daylight on its lawn: one short reddish stripped trunk under a vast low spreading crown, the village houses and the playground pergola behind. The widest view of the tree on file; it leads, the earlier photographs stay in the gallery. Species seen: deeply furrowed corky bark on the limbs, freshly stripped reddish lower trunk, small dark evergreen leaves: cork oak. Fits the description: huge fissured cork trunk under a wide spreading crown, beside a playground in the village, ringed by a low fence. Beside the photographs on the page: One short, thick, reddish stripped trunk splaying at the foot, forking into several heavy corky limbs about three metres up that spread low and wide; the same lone tree on an open lawn with white houses with orange roofs behind, in the new photo and in page photos 1 to 5. Taken 16 m from our pin.. The same trunk by: a single short trunk, reddish where the cork was stripped, flaring at the base and forking into several heavy limbs at about three metres. The blind look could not tell; nothing about its place speaks against it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "how_to_recognise": "You can recognise it by its huge, deeply fissured cork trunk (4.15m round) under a wide spreading crown, ringed by a small protective fence. It stands beside a playground and benches in the village of Aguas de Moura.",
       "fame": {
@@ -81,6 +81,19 @@
       "height_m": 19.0,
       "verify_notes": "Register number and height from Arvoredo de Interesse Público (ICNF) no. AIP15080650I (data/registers/portugal-icnf.json), matched on our pin at 3 m (register_match.py, 2026-10-12).",
       "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/agm_001-the-whistler-cork-oak-sobreiro-assobiador-45cea55f.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "taken_month": 11,
+          "source": "contributor",
+          "contributor_user_id": "p_dc0896ccc090a0d74571d474",
+          "sighting_id": "45cea55f-dae1-40ab-8e95-9f3dd886587e",
+          "note": "Photographed by a reader and sent through the app (2026-11-27); a viewing pass approved it on 2026-11-27: The Whistler itself: one massive cork-barked trunk under a vast spreading crown, the low post fence ringing it, the village street and houses behind; GPS 12 m from our pin. Daylight, colour, the tree fills the frame. Species seen: thick fissured cork bark on trunk and limbs, small leathery evergreen oak leaves, broad low crown. Fits the description: huge deeply fissured cork trunk under a wide spreading crown, ringed by a small fence on a lawn in the village.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        },
         {
           "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/2018_Whistler_cork_oak_tree_PT.jpg",
           "license": "CC BY-SA 4.0",
