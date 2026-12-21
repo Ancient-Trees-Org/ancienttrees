@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-21 20:33 run: shelf empty, nothing shipped
+
+- `prepare.py`: ready to write 0, enrich nothing to do, own research paused. `health.py` has one red, the Perth count row (ESC-2026-12-15), fixed in code and kept open until Hidde says whether the hand-moved map's bare count is enough; no run can close it. Reader backlog empty. The PRODUCT_TODO open items are his calls or visual taste.
+- Nothing shipped.
+
 ## 2026-12-21 fourth attempt: shelf still empty, nothing shipped
 
 - Same state as the three attempts before: no claims, `leads.py --ready` 0, `passcheck.py --pending` only stale files, duplicates and id clashes. `vendor_photos.py` could not make hor_001 and ulh_001 small copies here (no Pillow on the runner); the daily photos.yml or a Mac session does it.
