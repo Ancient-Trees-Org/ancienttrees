@@ -22756,9 +22756,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-21"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-21: the whole white oak at dusk on a mulched lawn, its short thick trunk under a wide crown still holding brown leaves, Bronte Road passing on the left and a second carriageway with a white rail behind, a split-rail fence in front, an orange sky low down, colour. Live as oakville/okv_002 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-21",
+   "judged": "2026-12-21",
+   "published_as": "oakville/okv_002"
   }
  ]
 }

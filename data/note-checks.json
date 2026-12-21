@@ -1350,7 +1350,10 @@
    ],
    "updated_at": "2026-12-21T13:13:13.88401+00:00",
    "flagged": "2026-12-21T13:25:22",
-   "status": "open"
+   "status": "closed",
+   "outcome": "holds",
+   "what": "already on the page: girth, north Shropshire's thickest, fenced from livestock, private ground seen from the road",
+   "closed": "2026-12-21"
   }
  }
 }

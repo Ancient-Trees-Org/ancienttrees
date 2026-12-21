@@ -176,6 +176,34 @@
    "agreed": null
   },
   {
+   "id": "lead:00f8f529-493a-4598-a1ce-6404c98aafb9",
+   "seen": "2026-12-21",
+   "kind": "a tree we do not map",
+   "tree": "Bronte White Oak",
+   "city": null,
+   "species": "White Oak",
+   "photo": "p_a30725b92f30d3f70303155e/00F8F529-493A-4598-A1CE-6404C98AAFB9.jpg",
+   "reader_note": "Bronte Road, north of QEW, curves around this white oak, but the plan was for the route to go right through where this tree still stands today.\n\nIn 2006, Halton Regional Council voted in favour of widening Bronte Road around the tree if citizens could raise $343,000 in six months. The citizen campaign was led by Joyce Burnell of Oakville.\n\nLocal people and the proceeds from a concert by Canadian singer-songwriter Sarah Harmer raised $300,000 by the deadline. Three levels of government contribute",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about White Oak"
+   },
+   "verdict": "publish",
+   "reason": "Photograph shows the whole white oak, wide crown, between Bronte Road's lanes; the road widened around it in 2006 after a citizens' campaign, heritage-designated 2010. Hand-placed pin within 20 m of Waymarking's coordinate. Live as oakville/okv_002.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:68968c05-1418-4111-9c9b-55146d5ea909",
    "seen": "2026-12-20",
    "kind": "a tree we do not map",

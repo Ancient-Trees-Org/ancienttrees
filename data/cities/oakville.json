@@ -2,8 +2,8 @@
   "city": "Oakville",
   "country": "Canada",
   "status": "needs_curation",
-  "intro": "Oakville is a town on the north shore of Lake Ontario between Toronto and Hamilton. In Bronte Creek Provincial Park, on its western edge, a white oak that likely germinated around 1685 spreads over an open meadow, one of the few trees in the region older than European settlement and an Ontario Heritage Tree since 2022. A visitor sent us its photograph.",
-  "meta_description": "The heritage white oak of Bronte Creek Provincial Park in Oakville, Ontario: about 340 years old, 684 cm round, and how to find it.",
+  "intro": "Oakville is a town on the north shore of Lake Ontario between Toronto and Hamilton, and two of its white oaks are older than the town. In Bronte Creek Provincial Park a white oak that likely germinated around 1685 spreads over an open meadow, an Ontario Heritage Tree since 2022. Two kilometres east, Bronte Road splits around a second white oak, saved in 2006 when residents raised the money to build the road around it.",
+  "meta_description": "Two old white oaks in Oakville, Ontario: the heritage oak of Bronte Creek Provincial Park and the Bronte Road oak that residents paid to keep.",
   "hero_tree_id": "okv_001",
   "oldest_tree_id": "okv_001",
   "trees": [
@@ -59,11 +59,64 @@
         "note": "Photographed by a reader and sent through the app (2026-11-21); viewed and approved on 2026-11-21: the whole white oak in fresh spring leaf on a mown meadow, a split-rail fence and a blue sign in front of it, blue sky, daylight, colour. Came in as a screenshot with black bars (trimmed); taken off 2026-12-20 and back the same day after its maker said by mail that they took it. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
         "season_seen": "green"
       }
+    },
+    {
+      "id": "okv_002",
+      "name": "The Bronte Road White Oak",
+      "species": "White Oak (Quercus alba)",
+      "age_estimate": "about 260 to 290 years (taken root in the 1730s by the town's heritage notice, the 1760s by other accounts); about 270 by a reader's estimate",
+      "age_min": 260,
+      "age_max": 295,
+      "age_basis": "source",
+      "location": {
+        "address": "1179 Bronte Road, beside the Halton Regional Centre, Oakville, Ontario",
+        "latitude": 43.4143795740038,
+        "longitude": -79.7464219624256,
+        "neighbourhood": "Halton Regional Centre"
+      },
+      "story": "When Bronte Road was widened, it was built around this white oak instead of through it. In 2006 Halton Regional Council agreed to the detour only if residents raised $343,000 by the end of the year, and a citizens' campaign led by Joyce Burnell, helped by a benefit concert by Sarah Harmer, found the money.\n\nThe oak is thought to have taken root in the 1730s or the 1760s, which makes it older than Oakville itself. In 2010 the town designated it under the Ontario Heritage Act. It stands on the east side of Bronte Road just north of the QEW, beside the Halton Regional Centre, with the road passing on both sides.",
+      "how_to_recognise": "A lone, wide-crowned white oak on a mulched lawn with Bronte Road's lanes passing on either side of it, a split-rail fence along the grass nearby.",
+      "verified_sources": [
+        "https://elgar.ca/The_Great_White_Oak.htm (campaign page: on the east side of Bronte Road just north of the Halton Regional building; Halton Regional Council voted on 21 June 2006 to widen the road around the tree if citizens raised $343,000 by December 2006; began growing around 1760; Sarah Harmer benefit concert on 5 November)",
+        "https://chch.com/chch-news/bronte-white-oaks (CHCH News: residents raised $350,000 to reroute the widened Bronte Road around the tree)",
+        "https://www.heritagetrust.on.ca/oha/details/file?id=7207 (Ontario Heritage Trust, Ontario Heritage Act register: Town of Oakville designation of the Bronte Road white oak, 1179 Bronte Road, 2010, estimated to date back to the 1730s)",
+        "https://www.waymarking.com/waymarks/WM74CT_The_Peoples_343_000_Tree_Oakville_Ontario (The People's $343,000 Tree: believed to have taken root in the 1760s; waymark at N 43 24.854 W 079 44.775, beside the Halton Regional Building)",
+        "https://www.wikidata.org/wiki/Q138506367 (Bronte white oak tree, Oakville)"
+      ],
+      "access": "Free. On the grass beside the Halton Regional Centre on Bronte Road, open ground you can walk up to.",
+      "found_by_reader": {
+        "sighting_id": "00f8f529-493a-4598-a1ce-6404c98aafb9",
+        "date": "2026-12-21"
+      },
+      "curation_status": "flagged",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "00f8f529-493a-4598-a1ce-6404c98aafb9",
+        "date": "2026-12-21",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix. It lies within 20 m of the Waymarking coordinate."
+      },
+      "verify_notes": "2026-12-21 reader judge: sent by a reader through the app (00f8f529-493a-4598-a1ce-6404c98aafb9), name 'Bronte White Oak', species 'White Oak', age '270', pin placed by hand. Photograph viewed: the whole white oak at dusk on a mulched lawn, its short thick trunk under a wide crown still holding brown leaves, Bronte Road passing on the left and a second carriageway with a white rail behind, a split-rail fence in front, an orange sky low down, colour. Published under the closed list (Hidde, 2026-11-17). The reader's note tells the 2006 road campaign; its facts were checked against the sources listed. Sources differ on the money: $343,000 asked, $345,000 or $350,000 raised by other accounts. Not the Bronte Creek oak (okv_001), which stands about 2 km west.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/okv_002-the-bronte-road-white-oak.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1179,
+        "height": 1532,
+        "source": "contributor",
+        "contributor_user_id": "p_a30725b92f30d3f70303155e",
+        "sighting_id": "00f8f529-493a-4598-a1ce-6404c98aafb9",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "turning",
+        "note": "Photographed by a reader and sent through the app (2026-12-21); viewed and approved on 2026-12-21: the whole white oak at dusk on a mulched lawn, its short thick trunk under a wide crown still holding brown leaves, Bronte Road passing on the left and a second carriageway with a white rail behind, a split-rail fence in front, an orange sky low down, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
     }
   ],
-  "question_meta": "The heritage white oak of Bronte Creek Provincial Park in Oakville, Ontario: about 340 years old, 684 cm round, and how to find it.",
+  "question_meta": "Two old white oaks in Oakville, Ontario: the heritage oak of Bronte Creek Provincial Park and the Bronte Road oak that residents paid to keep.",
   "question_answer": "The tree to see at Oakville is the Heritage White Oak of Bronte Creek, a white oak that likely germinated around 1685, on an open meadow in Bronte Creek Provincial Park.",
-  "question_context": "Bronte Creek Provincial Park lies on the western edge of Oakville, between Oakville and Burlington, on the north shore of Lake Ontario. On an open meadow in the park stands a white oak, Quercus alba, that the park's own sign says likely germinated around 1685. That makes it one of the few trees left in the region older than European settlement, and in 2022 it was recognised as an Ontario Heritage Tree. The sign gives its size as 218 centimetres across the trunk at breast height, 684 centimetres round, 19 metres tall and 32 metres across the crown, the low, wide shape a white oak takes in the open. It stood through the Head of the Lake Treaty between the Mississaugas and the British Crown in 1806, the lumber boom of the 1800s and the farms and suburbs after it. A visitor who sent us its photograph puts it at 300 years and says it survived centuries of development intact. A split-rail fence rings the roots, and the sign beside it asks how you measure the value of a tree.",
+  "question_context": "Bronte Creek Provincial Park lies on the western edge of Oakville, on the north shore of Lake Ontario. On an open meadow in the park stands a white oak, Quercus alba, that the park's own sign says likely germinated around 1685, one of the few trees left in the region older than European settlement and an Ontario Heritage Tree since 2022. The sign gives it 684 centimetres round, 19 metres tall and 32 metres across the crown, the low, wide shape a white oak takes in the open. It stood through the Head of the Lake Treaty between the Mississaugas and the British Crown in 1806 and the farms and suburbs that followed; a split-rail fence now rings its roots. Two kilometres east, on Bronte Road beside the Halton Regional Centre, stands a second white oak, thought to date from the 1730s or 1760s. In 2006 residents raised the money to widen the road around it instead of through it, and in 2010 the town designated it under the Ontario Heritage Act. Both can be seen in one afternoon.",
   "faq": [
     {
       "q": "Where is the Heritage White Oak of Bronte Creek?",
