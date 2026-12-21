@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-21 eighth attempt (20:44 window): shelf still empty, nothing shipped
+
+- health.py: only red is the open Perth tree-count app bug. Its fix and test are already in; the row stays open until the reader confirms. Reader backlog is clear. `prepare.py` has 0 ready to write and enrich has nothing to do. Own research is paused. `recognise.py --stuck` found 0 trees. `pagegaps.py` shows only non-species gaps ("species not established", "Unknown species", broad genus). No open SPEED or CODE rows in data/code-audit.json.
+- Nothing shipped. No tool call was refused.
+
 ## 2026-12-21 seventh attempt: shelf still empty, nothing shipped
 
 - Same state as the sixth: no claims, 0 READY, enrich nothing, recognise 0, reader_words 0 waiting, pagegaps only non-species gaps, no open code-audit rows. Only red: the Perth tree-count bug, left open until the reader confirms.
