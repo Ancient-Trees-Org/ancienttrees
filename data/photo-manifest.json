@@ -2668,6 +2668,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/cam_012-veteran-oak-of-eddington.jpg": {
+   "base": "cam_012-veteran-oak-of-eddington",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/can_008-grant-crescent-blue-gums.jpg": {
    "base": "can_008-grant-crescent-blue-gums",
    "widths": [
@@ -5859,6 +5865,12 @@
   },
   "https://ancienttrees.app/photos/gir_008-plane-by-the-mercat-del-lle.jpg": {
    "base": "gir_008-plane-by-the-mercat-del-lle",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/gir_008-the-plane-by-the-mercat-del-lle-fcda4265.jpg": {
+   "base": "gir_008-the-plane-by-the-mercat-del-lle-fcda4265",
    "widths": [
     500
    ]
@@ -9790,6 +9802,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/mlr_004-wall-fig-of-bolar.jpg": {
+   "base": "mlr_004-wall-fig-of-bolar",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/mra_001-millennium-tree-of-balete-park-e4e3b77d.jpg": {
    "base": "mra_001-millennium-tree-of-balete-park-e4e3b77d",
    "widths": [
@@ -10105,6 +10123,18 @@
   },
   "https://ancienttrees.app/photos/mel_028-english-oak-of-the-abbotsford-convent.jpg": {
    "base": "mel_028-english-oak-of-the-abbotsford-convent",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mel_029-the-plane-avenue-of-carlton-gardens.jpg": {
+   "base": "mel_029-the-plane-avenue-of-carlton-gardens",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mel_029-the-plane-avenue-of-carlton-gardens-db747e84-x1.jpg": {
+   "base": "mel_029-the-plane-avenue-of-carlton-gardens-db747e84-x1",
    "widths": [
     500
    ]
@@ -11626,6 +11656,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/6/68/Risbakken_22_naturminne_02.jpg": {
    "base": "osl_010-the-oak-of-risbakken",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/osw_001-aston-oak.jpg": {
+   "base": "osw_001-aston-oak",
    "widths": [
     500
    ]
@@ -15421,6 +15457,12 @@
   },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/719133791/original.jpg": {
    "base": "tus_002-engineering-cork-oak",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/tlm_001-king-oak.jpg": {
+   "base": "tlm_001-king-oak",
    "widths": [
     500
    ]
