@@ -22658,6 +22658,41 @@
    "why": "Photograph viewed 2026-12-20: a broad, low-crowned veteran oak in full summer leaf on a mown green among new flats, daylight, colour; plainly special and on open ground. Held doubt_photo only: the file arrived at 1170 x 1157 px with no camera data, while the app scales every camera photo to 1600 px, so the picture on the phone was a crop of an iPhone-width (1170 px) screenshot or a saved image; summer leaf under a December send agrees. The standard mail asks whether they took it themselves (hold_reply, submission 2873); their yes puts it live the same run as a reader's tree with the hand-placed pin approximate.",
    "seen": "2026-12-20",
    "judged": "2026-12-20"
+  },
+  {
+   "sighting_id": "db747e84-cda5-49a6-b109-0212ac29484c",
+   "user_id": "p_5ad3b6676edab0c30c98329c",
+   "mine": false,
+   "name": "An Avenue of Trees in Melbourne",
+   "unsure_among": null,
+   "species": "London Plane",
+   "age": "140",
+   "girth_cm": 90,
+   "girth_hugs": null,
+   "note": "An outstanding avenue of 36 London Plane Trees leading to the Exhibition Building in Melbourne. Registered as tees of State significance on the National Trust’s Register of Significant Trees. If you’re visiting Melbourne they’re well worth the walk.",
+   "latitude": -37.8065633333333,
+   "longitude": 144.971175,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_5ad3b6676edab0c30c98329c/DB747E84-CDA5-49A6-B109-0212AC29484C.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/db747e84-cda5-49a6-b109-0212ac29484c-extra-1.jpg"
+   ],
+   "extra_months": [
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-21"
   }
  ]
 }
