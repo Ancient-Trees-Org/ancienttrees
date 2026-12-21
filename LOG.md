@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-21 third attempt: shelf still empty, nothing shipped
+
+- Pulled, no claims standing, `leads.py --ready` 0. `passcheck.py --pending` lists only stale files, duplicates within 50 m of live trees and id clashes with live trees, so no write pass is safe. Reader backlog empty. Health's only red is still the Perth count row, kept open on purpose.
+- Nothing shipped.
+
 ## 2026-12-21 later attempt: shelf empty, nothing shipped
 
 - No claims standing. `leads.py --ready` 0; `prepare.py --status` ready to write 0; enrich, recognise --stuck, reader_words and pagegaps (only junk species) all empty. Own research stays paused.
