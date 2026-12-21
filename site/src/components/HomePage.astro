@@ -140,7 +140,7 @@ const citiesCol = rankedCities.slice(0, 10).map((p) => `<a href="${cityHref(lang
 // on this order.
 const speciesRanked = [...speciesSlugs].sort((a, b) => (speciesGroups.get(b[0]) ?? 0) - (speciesGroups.get(a[0]) ?? 0));
 const speciesCol =
-  speciesRanked.slice(0, 10).map(([cn, sl]) => `<a href="/species/${sl}" data-ev="home-dir-species" data-detail="${esc(sl)}">${esc(cn)}</a>`).join("") +
+  speciesRanked.slice(0, 10).map(([cn, sl]) => `<a href="/species/${sl}" data-ev="home-dir-species" data-detail="${esc(sl)}">${esc(speciesIn(cn, lang))}</a>`).join("") +
   `<a class="dir-morelink" href="/species">${u.homeAllSpecies(speciesSlugs.length)}</a>`;
 const collCol =
   // Seven, not ten: these titles run to 48 characters and wrap, so seven of them

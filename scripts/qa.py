@@ -6077,6 +6077,8 @@ def check_translated_cards_carry_translated_names():
             out.append(f"{len(eng)} species on the {lang} map are English, e.g. {eng[0]}: {fix}")
         page = home.read_text(encoding="utf-8", errors="ignore")
         shelf = [_html.unescape(x) for x in re.findall(r'<b>([^<]+)</b><span class="shelf-meta">', page)]
+        # The directory's tree and species columns under the shelves too.
+        shelf += [_html.unescape(x) for x in re.findall(r'data-ev="home-dir-(?:tree|species)"[^>]*>([^<]+)<', page)]
         bad = [x for x in shelf if x in stale or x in sp]
         bad += re.findall(r'<span class="shelf-meta">[^<]*\b(?:trees|years|cities)\b[^<]*', page)
         if bad:
