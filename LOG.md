@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-21 fifth attempt: shelf empty, nothing shipped
+
+- No claims, `leads.py --ready` 0, `recognise.py --stuck` 0, `pagegaps.py` only 4 tiny species gaps, `reader_words.py` 0 waiting (3 mail sentences wait for the sender's yes). `passcheck.py --pending`: only stale files and ids that clash with live trees; no safe write pass. The one red in health.py is still the Perth count row, waiting for Hidde.
+- Nothing shipped.
+
 ## 2026-12-21 20:33 run: shelf empty, nothing shipped
 
 - `prepare.py`: ready to write 0, enrich nothing to do, own research paused. `health.py` has one red, the Perth count row (ESC-2026-12-15), fixed in code and kept open until Hidde says whether the hand-moved map's bare count is enough; no run can close it. Reader backlog empty. The PRODUCT_TODO open items are his calls or visual taste.
