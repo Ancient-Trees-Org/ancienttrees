@@ -5679,6 +5679,23 @@
     "species": null
    }
   },
+  "b857f880-f788-4ef9-897e-70196eab0544": {
+   "seen_at": "2026-12-21T22:57:13",
+   "tree": "el-hierro/ehi_001",
+   "values": {
+    "age": "500",
+    "girth_cm": 350,
+    "lat": 27.748942,
+    "lng": -18.127017,
+    "months": [
+     12,
+     12
+    ],
+    "name": "Sabina de El Hierro",
+    "note": "6f419edea5a0c8bc",
+    "species": "Canary Juniper"
+   }
+  },
   "b859fb14-b1a6-4e57-9e40-1641eb16df11": {
    "seen_at": "2026-11-30T11:00:00",
    "tree": "varese/var_009",
