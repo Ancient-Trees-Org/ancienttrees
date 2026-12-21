@@ -1,6 +1,6 @@
 {
   "_note": "Who looks after a place, written by scripts/ambassador.py --sync from the ambassadors table and never by hand. display_name appears only when the person consented to be named or their profile is public (public true, since 2026-10-28); the website prints that line and nothing else from here. An account that is deleted leaves on the next sync, which runs with photo_takedown.py on every knock.",
-  "synced": "2026-12-21T07:57Z",
+  "synced": "2026-12-21T14:16Z",
   "ambassadors": [
     {
       "user_id": "de4ed97a-01e5-42ce-83c3-28883cf6d91b",
@@ -604,6 +604,15 @@
       "profile_public": true
     },
     {
+      "user_id": "43113d9c-0cc5-476c-9f2a-5c6258f90527",
+      "place_slug": "seoul",
+      "place_name": "Seoul",
+      "public": true,
+      "since": "2026-12-20",
+      "display_name": "Eazy-E",
+      "profile_public": true
+    },
+    {
       "user_id": "7fbd8d77-a4c6-4e31-82c7-7772ee5b189a",
       "place_slug": "london",
       "place_name": "London",
@@ -613,12 +622,12 @@
       "profile_public": true
     },
     {
-      "user_id": "43113d9c-0cc5-476c-9f2a-5c6258f90527",
-      "place_slug": "seoul",
-      "place_name": "Seoul",
+      "user_id": "d7f1537e-db93-458c-b5bb-fdd92fb87788",
+      "place_slug": "toronto",
+      "place_name": "Toronto",
       "public": true,
-      "since": "2026-12-20",
-      "display_name": "Eazy-E",
+      "since": "2026-12-21",
+      "display_name": "christine m.",
       "profile_public": true
     },
     {

@@ -62,7 +62,8 @@ GitHub requests a review from a CODEOWNER whenever a change touches their files
 ambassador per knock, every new tree in it, never one mail per tree, and only
 for trees whose page is already LIVE in the feed. The first knock after an
 ambassador is granted seeds a baseline of the trees already on the list and
-mails nothing; "told" in data/ambassadors.json carries it per place. An address
+mails nothing; "told" in data/ambassadors.json carries the baseline per place
+and, under "owed", what each ambassador has yet to be told. An address
 is resolved from the account, or for a mail ambassador from the keyed hash
 against the private outreach files the knock pulls; a person with neither is
 printed, never silently advanced past.
@@ -1173,6 +1174,30 @@ def _private_addresses():
     return found
 
 
+def _person(e):
+    """One key per person, never their id (the file is public). A mail
+    ambassador who signed in has two rows; both give the same key."""
+    uid = e.get("user_id") or e.get("linked_user_id")
+    return people.ref(uid) if uid else "mail:" + str(e.get("display_name"))
+
+
+def note_new_trees(rec, live, ambassadors):
+    """Write each new live tree down as owed to EVERY ambassador of the place.
+    Until 2026-12-21 the place alone remembered what was told, so the first
+    ambassador's mail used up the news for the second (Toronto). `trees` stays
+    the place's baseline; `owed` is {person: [tree ids]} until their mail went.
+    Somebody who joins later starts from the baseline."""
+    fresh = [t for t in live if t not in set(rec.get("trees") or [])]
+    owed = rec.setdefault("owed", {})
+    here = {_person(e) for e in ambassadors}
+    for who in list(owed):
+        if who not in here:
+            del owed[who]
+    for who in sorted(here) if fresh else ():
+        owed[who] = owed.get(who, []) + [t for t in fresh if t not in owed.get(who, [])]
+    rec["trees"] = sorted(set(rec.get("trees") or []) | set(fresh))
+
+
 def heads_up(send):
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     try:
@@ -1187,8 +1212,12 @@ def heads_up(send):
     sent_log_path = os.path.join(ROOT, "data", "outreach-sent.json")
     today = datetime.date.today().isoformat()
     n = 0
+    done = set()
     for e in doc.get("ambassadors", []):
-        slug = e["place_slug"]
+        slug, person = e["place_slug"], _person(e)
+        if (slug, person) in done:
+            continue
+        done.add((slug, person))
         path = os.path.join(ROOT, "data", "cities", f"{slug}.json")
         if not os.path.exists(path):
             continue
@@ -1203,14 +1232,16 @@ def heads_up(send):
             told[slug] = {"trees": sorted(trees), "since": today, "mailed": []}
             print(f"heads-up {slug}: baseline of {len(trees)} tree(s) recorded, nothing mailed")
             continue
-        known = set(rec.get("trees") or [])
-        new = [tid for tid in trees if tid not in known]
-        if not new:
+        new = [tid for tid in trees if tid not in set(rec.get("trees") or [])]
+        if not new and not (rec.get("owed") or {}).get(person):
             continue
         urls = _tree_urls()
-        live = [tid for tid in new if tid in urls]
+        if any(tid not in urls for tid in new):
+            print(f"heads-up {slug}: {sum(t not in urls for t in new)} new tree(s) not on the site yet, next knock")
+        note_new_trees(rec, [tid for tid in new if tid in urls],
+                       [x for x in doc["ambassadors"] if x["place_slug"] == slug])
+        live = [tid for tid in rec["owed"].get(person, []) if tid in trees and tid in urls]
         if not live:
-            print(f"heads-up {slug}: {len(new)} new tree(s) not on the site yet, next knock")
             continue
         who = e.get("display_name") or (e.get("user_id") or "?")[:8]
         names = [trees[t] for t in live]
@@ -1257,8 +1288,8 @@ def heads_up(send):
         except Exception as ex:
             print(f"heads-up {slug} / {who}: transport failed ({ex.__class__.__name__})")
             continue
-        rec["trees"] = sorted(known | set(live))
-        rec.setdefault("mailed", []).append({"date": today, "trees": live})
+        rec["owed"].pop(person, None)
+        rec.setdefault("mailed", []).append({"date": today, "trees": live, "to": person})
         try:
             with open(sent_log_path, encoding="utf-8") as fh:
                 log = json.load(fh)
