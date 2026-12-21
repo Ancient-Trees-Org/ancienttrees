@@ -2,6 +2,12 @@
 
 <!-- archive-index -->
 
+## 2026-12-21 night run, later attempt: nothing left to write or fix
+
+- No claims standing. `leads.py --ready` is 0. `passcheck.py --pending` lists only stale files (already published) and id clashes or duplicates within 50 m of live trees. None is safe to write, so I wrote nothing. Taiwan's one entry is also published. `enrich.py --next` is empty; own research is paused.
+- health.py's only red is the open Perth tree-count row, which has its test and waits for the reader to confirm. Shipped 0 trees.
+- Stale verified files could be deleted and the id-clash entries folded into leads as duplicates. That is housekeeping a session can do.
+
 ## 2026-12-21 night run (window from 01:11 UTC): enrichment pass found nothing closable
 
 - Rung 1: `reader_backlog.py` clean. Two new notes read (mel_029, oak_004), neither on the hide list, marked seen. Rung 2: the only red is the open Perth tree-count row, which waits for the reader to confirm the fix.
