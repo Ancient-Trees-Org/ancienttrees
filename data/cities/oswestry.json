@@ -48,6 +48,7 @@
       "access": "Private farmland: please stay on the public road, from where the tree can be seen. Going up to it needs the owner's permission.",
       "found_by_reader": {
         "sighting_id": "tip-2731",
+        "account_row": "f0f0f0f0-0000-4000-8000-000000002731",
         "date": "2026-12-21"
       },
       "location_precision": "approximate",

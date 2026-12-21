@@ -7901,6 +7901,22 @@
     "species": "Oak (Quercus sp.)"
    }
   },
+  "f0f0f0f0-0000-4000-8000-000000002731": {
+   "seen_at": "2026-12-21T12:21:47",
+   "tree": "oswestry/osw_001",
+   "values": {
+    "age": null,
+    "girth_cm": 825,
+    "lat": 52.83956,
+    "lng": -3.01296,
+    "months": [
+     12
+    ],
+    "name": "The Aston Oak",
+    "note": "85ed85f0f2d2f65b",
+    "species": "Oak (Quercus sp.)"
+   }
+  },
   "f104bd47-5f3a-47df-b794-3fa042f14dd3": {
    "seen_at": "2026-12-05T13:33:34",
    "tree": "new-york/nyc_145",
