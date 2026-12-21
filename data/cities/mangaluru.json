@@ -2,8 +2,8 @@
   "city": "Mangaluru",
   "country": "India",
   "status": "needs_curation",
-  "intro": "Mangaluru is the port city of the Karnataka coast, where the Netravati and Gurupura rivers reach the Arabian Sea. In Bolar, its riverside quarter, a visitor found three big trees a few minutes' walk apart: a giant rain tree spreading over a lane behind a garden wall, a second carrying a wooden tree house on the new riverside promenade, and between them a fig hidden in a curtain of its own aerial roots. We would like visitors to tell us more about all three.",
-  "meta_description": "Three big trees in Bolar, Mangaluru, sent by a visitor: a rain tree over a lane, one with a tree house by the river, and a fig hung with roots.",
+  "intro": "Mangaluru is the port city of the Karnataka coast, where the Netravati and Gurupura rivers reach the Arabian Sea. In Bolar, its riverside quarter, a visitor found four big trees a few minutes' walk apart: a giant rain tree spreading over a lane behind a garden wall, a second carrying a wooden tree house on the new riverside promenade, a fig hidden in a curtain of its own aerial roots, and another fig whose roots have swallowed the wall of a ruin. We would like visitors to tell us more about all four.",
+  "meta_description": "Four big trees in Bolar, Mangaluru, sent by a visitor: a rain tree over a lane, one with a tree house, a fig hung with roots and a fig gripping a ruin.",
   "hero_tree_id": "mlr_001",
   "oldest_tree_id": "mlr_001",
   "trees": [
@@ -155,19 +155,64 @@
         "taken_month_basis": "the photograph's own date",
         "note": "Photographed by a reader and sent through the app (2026-12-01); viewed and approved on 2026-12-01: looking up a fig from the leaf-strewn bank beside it: a trunk hidden inside a curtain of hanging and fused aerial roots, a broken limb resting on a root pillar, more root columns running away along the bank to the right, a lacy canopy and blue sky above, dry season daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
       }
+    },
+    {
+      "id": "mlr_004",
+      "name": "The Wall Fig of Bolar",
+      "species": "Fig (Ficus sp.)",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Ruined building in Bolar, near the Netravati, Mangaluru, Karnataka",
+        "latitude": 12.8429166666667,
+        "longitude": 74.851295,
+        "neighbourhood": "Bolar"
+      },
+      "story": "This fig has taken hold of a ruin: its roots have poured over a wall of the roofless building beside it and now grip the old blocks in a net of pale, fused cords. It stands in Bolar, the riverside quarter of Mangaluru where the Netravati reaches the sea, a few minutes' walk from the Root Curtain Banyan and the Rain Tree of Bolar.",
+      "how_to_recognise": "Beside a roofless brick ruin with empty window openings: a pale fig trunk with its roots spread across the face of one wall like a net, dry leaves deep on the ground around it.",
+      "verified_sources": [],
+      "access": "Beside a ruined building in Bolar, where the visitor stood to photograph it. We do not know who owns the ground or whether a path passes it.",
+      "found_by_reader": {
+        "sighting_id": "1dbf2014-e724-4038-94da-160bb7a19eb4",
+        "date": "2026-12-21"
+      },
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "1dbf2014-e724-4038-94da-160bb7a19eb4",
+        "moved_m": 0,
+        "date": "2026-12-21",
+        "note": "The pin is the photograph's own location; the photograph was checked to show this tree."
+      },
+      "verify_notes": "2026-12-21 reader judge: sent through the app by the reader who sent mlr_001 to mlr_003 (sighting 1dbf2014-e724-4038-94da-160bb7a19eb4), no name, species, age, girth or note; location from the photograph's own GPS. Photograph viewed: a pale fig trunk at the right with a mass of fused roots poured over the wall of a roofless brick ruin, holding the blocks in a net, window openings in the walls behind, dry leaves on the ground, dusk daylight, colour. Compared with mlr_003 (a root-curtain fig on a bank, about 230 m away): a different trunk and setting, so a new tree. Species left at the genus. corroborate: no register entry within 100 m; nearest tree of ours mlr_001, 126 m. Ground ownership unknown, so live with an honest access line (Hidde, 2026-12-07: 'we horen het wel'). Published under the closed list for a reader's tree (Hidde, 2026-11-17). India is out of focus for our own research only, never for a reader's tree.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/mlr_004-wall-fig-of-bolar.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_d08befbb4870fc0971e550d1",
+        "sighting_id": "1dbf2014-e724-4038-94da-160bb7a19eb4",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent through the app (2026-12-21); viewed and approved on 2026-12-21: a pale fig trunk at the right with a mass of fused roots poured over the wall of a roofless brick ruin, holding the blocks in a net, window openings in the walls behind, dry leaves on the ground, dusk daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
     }
   ],
-  "question_meta": "Three big trees in Bolar, Mangaluru, sent by a visitor: a rain tree over a lane, one with a tree house by the river, and a fig hung with roots.",
-  "question_answer": "Three big trees stand a few minutes apart in Bolar, Mangaluru: the Rain Tree of Bolar on a lane, seen from the street, a rain tree carrying a tree house on the public Netravati riverfront promenade, and a fig hung with aerial roots on a bank between them.",
-  "question_context": "A visitor walking in Bolar, the riverside quarter of Mangaluru on the Karnataka coast, sent us three trees. The first stands behind a garden wall on a lane, with an electricity transformer and a pair of power poles in front of it, and it dwarfs all of them: a short, very thick trunk splitting low into long, heavy limbs lined with ferns, under a wide flat umbrella of fine leaves. The garden may be private, but the whole tree is seen from the lane. The second is a few minutes' walk away on the new riverside promenade along the Netravati, free to walk, where a thick leaning trunk throws one huge limb out low towards the water and a wooden tree house with a long stair sits in its fork. Between the two, on a bank of dry leaves, stands a fig whose trunk has vanished inside a curtain of hanging and fused aerial roots, the way a banyan props itself up. The first two have the build of rain trees, Samanea saman. We have no age or girth for any of them yet.",
+  "question_meta": "Four big trees in Bolar, Mangaluru, sent by a visitor: a rain tree over a lane, one with a tree house, a fig hung with roots and a fig gripping a ruin.",
+  "question_answer": "Four big trees stand a few minutes apart in Bolar, Mangaluru: the Rain Tree of Bolar on a lane, seen from the street, a rain tree carrying a tree house on the public Netravati riverfront promenade, a fig hung with aerial roots on a bank, and a fig whose roots grip the wall of a ruin.",
+  "question_context": "A visitor walking in Bolar, the riverside quarter of Mangaluru on the Karnataka coast, sent us four trees. The first stands behind a garden wall on a lane, with an electricity transformer and a pair of power poles in front of it, and it dwarfs all of them: a short, very thick trunk splitting low into long, heavy limbs lined with ferns, under a wide flat umbrella of fine leaves. The garden may be private, but the whole tree is seen from the lane. The second is a few minutes' walk away on the new riverside promenade along the Netravati, free to walk, where a thick leaning trunk throws one huge limb out low towards the water and a wooden tree house with a long stair sits in its fork. Between the two, on a bank of dry leaves, stands a fig whose trunk has vanished inside a curtain of hanging and fused aerial roots, the way a banyan props itself up. The fourth, a fig, nets a ruin's wall in roots. The first two have the build of rain trees, Samanea saman. We have no age or girth for any of them yet.",
   "faq": [
     {
       "q": "Can I visit the big trees of Bolar?",
-      "a": "Yes. The tree on the riverside promenade is on free public ground. The Rain Tree of Bolar stands behind a garden wall that may be private, but the whole tree is seen from the public lane. The root-hung fig stands on a bank beside a path; look from the path if in doubt."
+      "a": "Yes. The tree on the riverside promenade is on free public ground. The Rain Tree of Bolar stands behind a garden wall that may be private, but the whole tree is seen from the public lane. The root-hung fig stands on a bank beside a path, and the wall fig beside a ruin whose owner we do not know; look from the path if in doubt."
     },
     {
       "q": "What kind of trees are they?",
-      "a": "Two have the build of a rain tree, Samanea saman: a massive trunk, long low limbs and a wide umbrella crown. The third is a fig propped on aerial roots, most likely a banyan. A visitor's photographs are all we have, so we ask visitors to confirm."
+      "a": "Two have the build of a rain tree, Samanea saman: a massive trunk, long low limbs and a wide umbrella crown. The other two are figs, one propped on aerial roots like a banyan, one grown over a wall. A visitor's photographs are all we have, so we ask visitors to confirm."
     },
     {
       "q": "How old are the trees of Bolar?",

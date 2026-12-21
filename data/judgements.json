@@ -47,6 +47,47 @@
    "agreed": null
   },
   {
+   "id": "lead:1dbf2014-e724-4038-94da-160bb7a19eb4",
+   "seen": "2026-12-21",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Mangaluru",
+   "city": null,
+   "species": null,
+   "photo": "p_d08befbb4870fc0971e550d1/1DBF2014-E724-4038-94DA-160BB7A19EB4.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Photograph viewed: a fig whose roots have spread over the wall of a roofless brick ruin in Bolar, striking; GPS from the photograph; a different trunk from mlr_003 (230 m, on a bank). Live as mangaluru/mlr_004.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:1dbf2014-e724-4038-94da-160bb7a19eb4",
+   "seen": "2026-12-21",
+   "kind": "photo of a tree we map",
+   "tree": "The Wall Fig of Bolar",
+   "city": "Mangaluru",
+   "species": "Fig (Ficus sp.)",
+   "photo": "p_d08befbb4870fc0971e550d1/1DBF2014-E724-4038-94DA-160BB7A19EB4.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Photograph viewed: a fig whose roots grip the wall of a roofless ruin in Bolar; the lead photograph of the new tree mangaluru/mlr_004.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:68968c05-1418-4111-9c9b-55146d5ea909",
    "seen": "2026-12-20",
    "kind": "a tree we do not map",
