@@ -4528,6 +4528,16 @@
         "The Veteran Oak of Eddington"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_0ca8823601529ea0bb172cec",
+      "place_slug": "el-hierro",
+      "place_name": "El Hierro",
+      "date": "2026-12-21",
+      "trees": [
+        "The Sabina of El Hierro"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
