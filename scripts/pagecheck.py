@@ -570,6 +570,33 @@ def walk_search_click_again(browser, base, size):
             pass
 
 
+# A PIN'S CARD ON A TRANSLATED MAP OPENS A PAGE THAT EXISTS (2026-12-21): its
+# link had no leading slash, so on /de/explore most trees opened
+# /de/<city>/<tree>, a 404. #tree= opens the card without aiming at a pin.
+def walk_translated_card(browser, base):
+    ctx = browser.new_context(viewport={"width": 1280, "height": 800})
+    page = ctx.new_page()
+    try:
+        bad = []
+        # One in a city without a German page, one in a city with one.
+        for tree in ("lis_001", "ber_001"):
+            page.goto("about:blank")
+            page.goto(base + "/de/explore#tree=" + tree, wait_until="commit", timeout=LOAD_MS)
+            page.wait_for_selector(".map-pop .tree-name a", timeout=30000)
+            href = page.evaluate("() => document.querySelector('.map-pop .tree-name a').href")
+            status = ctx.request.get(href).status
+            if status != 200:
+                bad.append("the card of %s on /de/explore opens %s, which answers %s" % (tree, href, status))
+        return bad
+    except Exception as e:
+        return ["the walk stopped: %s" % str(e).splitlines()[0][:160]]
+    finally:
+        try:
+            ctx.close()
+        except Exception:
+            pass
+
+
 # A COUNTRY PICKED IN THE SEARCH ELSEWHERE lands on /explore#country=<name>
 # (Hidde, 2026-12-07): the map stood on the timezone guess, the panel saying
 # "No trees mapped here yet", until the map had loaded (seconds on a phone).
@@ -1145,6 +1172,12 @@ def run_walk(browser, pw, base, failures):
                 print("  FAIL  a click opens the search, %s: %s" % (name, one))
         else:
             print("  ok    a click opens the search, %s" % name)
+    what = walk_translated_card(browser, base)
+    for one in what:
+        failures.append(("/de/explore", "a pin's card on a translated map", "desktop", one))
+        print("  FAIL  a pin's card on a translated map: %s" % one)
+    if not what:
+        print("  ok    a pin's card on a translated map opens a page that exists")
     what = walk_country_arrival(browser, base)
     if what:
         for one in what:

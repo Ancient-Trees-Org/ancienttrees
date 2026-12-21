@@ -11,6 +11,8 @@ import { getCollection } from "astro:content";
 import { cityIsRenderable, renderableTrees } from "./trees";
 import { speciesCommon, speciesScientific } from "./species";
 import { sciNameHtml } from "./latin";
+import { speciesIconKey } from "./species-icons";
+import { speciesIn } from "./tree-lang";
 
 export interface MapSpecies {
   list: string[];
@@ -52,4 +54,12 @@ async function build(): Promise<MapSpecies> {
       return l ? sciNameHtml(l) : "";
     }),
   };
+}
+
+/** The body of /api/map-species.json and /api/map-species/<lang>.json. icons:
+ * the drawing on each species' map pin (tree-pins-js.ts), so the city map
+ * draws its neighbours' trees with the same pin as its own. */
+export async function mapSpeciesBody(lang: string) {
+  const { list, latinHtml } = await mapSpecies();
+  return { names: list.map((s) => speciesIn(s, lang)), latin: latinHtml, icons: list.map((s) => speciesIconKey(s)) };
 }

@@ -158,7 +158,7 @@ function atMapFilters(o) {
   // [rank, the other name that answered]: 0 name, 1 Latin, 2 another name, 3 nearly.
   var spHit = function(i, q) {
     if (!q) return [0, ''];
-    var c = SPECIES[i], l = spPlain[i], other = (spNames && spNames[c]) || [], k;
+    var c = SPECIES[i], l = spPlain[i], other = (spNames && (spNames[c] || spNames[l])) || [], k;
     if (spStarts(c, q)) return [0, ''];
     if (l && spStarts(l, q)) return [1, ''];
     for (k = 0; k < other.length; k++) if (spStarts(other[k], q)) return [2, other[k]];
@@ -176,7 +176,7 @@ function atMapFilters(o) {
     if (spAnyBtn) spAnyBtn.hidden = FILTERS.sp < 0;
     if (spEmpty) spEmpty.hidden = rows.length > 0;
     spList.innerHTML = rows.map(function(row) {
-      var i = row.i, sub = (row.via ? atFiltEsc(row.via) + (SPECIES_L[i] ? ' &middot; ' : '') : '') + SPECIES_L[i];
+      var i = row.i, lat = spPlain[i] === SPECIES[i] ? '' : SPECIES_L[i], sub = (row.via ? atFiltEsc(row.via) + (lat ? ' &middot; ' : '') : '') + lat;
       return '<li><button type="button" class="sp-row" data-i="' + i + '">' +
         '<span class="sp-txt"><span class="sp-n">' + atFiltEsc(SPECIES[i]) + '</span>' +
         (sub ? '<span class="sp-sub">' + sub + '</span>' : '') + '</span>' +
@@ -189,7 +189,14 @@ function atMapFilters(o) {
     spLoading = true;
     fetch('/api/species.json').then(function(r) { return r.json(); }).then(function(j) {
       spNames = {};
-      (j.names || []).forEach(function(r) { if (r.m !== false && !r.g) spNames[r.c] = r.a || []; });
+      (j.names || []).forEach(function(r) { if (r.m !== false && !r.g) {
+        // On a translated map the row's name is that language's, or the Latin
+        // (lib/tree-lang.ts); its English name still finds it.
+        var all = (r.a || []).concat([r.c]);
+        spNames[r.c] = all;
+        if (r.l && !spNames[r.l]) spNames[r.l] = all;
+        for (var k in (r.s || {})) if (!spNames[r.s[k]]) spNames[r.s[k]] = all;
+      } });
       if (spQ.value) spRender();
     }).catch(function() { spLoading = false; });
   };

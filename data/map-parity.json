@@ -733,6 +733,15 @@
    "android": "the same as the iPhone",
    "status": "one-sided",
    "why": "The website has whole pages in seven languages with their own place names; the apps leave place names untranslated (CLAUDE.md, Every language, 2026-12-14)"
+  },
+  {
+   "what": "A tree's title and species on a map card, in the list under it and in the species filter are in the reader's language",
+   "since": "2026-12-21",
+   "web": "tree-lang.ts: the translated page's own title, else data/tree-titles.json; species from species-names.json `shown`, else what our translated pages call it, else the Latin",
+   "ios": "SpeciesSearch.swift SpeciesShown and Tree.shownName, since 2026-12-14; a species without a name in the language stays English",
+   "android": "the same as the iPhone",
+   "status": "open",
+   "owed": "ios and android: the Latin instead of the English where we hold no name in the language, as the website does since 2026-12-21"
   }
  ]
 }

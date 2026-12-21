@@ -412,7 +412,8 @@ function atTreePinCard(map, pins, cardFor) {
       var k = (id && cards[id]) || { n: p.name || '', c: p.city || '' };
       var rec = {};
       for (var key in k) { rec[key] = k[key]; }
-      if (p.url) { rec.u = p.url; }
+      // From the root: on /de/explore a bare 'berlin/x' opened /de/berlin/x.
+      if (p.url) { rec.u = /^(\\/|https?:)/.test(p.url) ? p.url : '/' + p.url; }
       var saved = Boolean(window.atHasSaved && window.atHasSaved(id));
       var seen = Boolean(window.atHasVisited && window.atHasVisited(id));
       var html = C && C.card ? C.card(id, rec, saved, seen) : '';

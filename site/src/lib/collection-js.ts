@@ -35,7 +35,7 @@
 import { SUPABASE_URL, SUPABASE_KEY } from "./site-config";
 import { treeCardJs } from "./tree-card";
 import { seasonChipHtml } from "./phenology";
-import { ui } from "./i18n";
+import { translatedLanguages, ui } from "./i18n";
 
 const EN = ui("en");
 // The season chips the card can show, by key, as the server writes them.
@@ -52,6 +52,7 @@ window.atCollection = window.atCollection || (function() {
 ${treeCardJs()}
 var CARD_WORDS = ${JSON.stringify({ save: EN.cardSave, saved: EN.cardSaved, noPhoto: EN.noPhotoYet, seen: EN.seenChip })};
 var CARD_CHIPS = ${JSON.stringify(CHIPS)};
+var CARD_APP = ${JSON.stringify(EN.readInApp)};
   var SB = '${SUPABASE_URL}', KEY = '${SUPABASE_KEY}';
   // In memory for the life of this page only. Deliberately not sessionStorage:
   // that is storage too, and the rule is the rule.
@@ -168,8 +169,14 @@ var CARD_CHIPS = ${JSON.stringify(CHIPS)};
   // browser. One request, held for this page, shared by every caller.
   function catalogue() {
     if (cardsWait) return cardsWait;
-    cardsWait = fetch('/api/cards.json')
+    // A translated page reads the cards in its own language, words and all.
+    var pl = document.documentElement.lang;
+    cardsWait = fetch(${JSON.stringify(translatedLanguages())}.indexOf(pl) !== -1 ? '/api/cards/' + pl + '.json' : '/api/cards.json')
       .then(function(r) { return r.ok ? r.json() : {}; })
+      .then(function(j) {
+        if (j._w) { for (var k in j._w.words) { CARD_WORDS[k] = j._w.words[k]; } CARD_CHIPS = j._w.chips; CARD_APP = j._w.app; delete j._w; }
+        return j;
+      })
       .catch(function() { return {}; });
     return cardsWait;
   }
@@ -206,7 +213,7 @@ var CARD_CHIPS = ${JSON.stringify(CHIPS)};
       creditHtml: c.ch || '',
       // An app-only tree (cards.json "a") has no page: the name is no link,
       // and the card says where its story is.
-      appHtml: c.a ? '<p class="tree-meta tree-app-only"><a href="/app" data-app-download>Read its story in the app</a></p>' : ''
+      appHtml: c.a ? '<p class="tree-meta tree-app-only"><a href="/app" data-app-download>' + esc(CARD_APP) + '</a></p>' : ''
     }, CARD_WORDS);
   }
 

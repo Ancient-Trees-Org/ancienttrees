@@ -16,6 +16,7 @@ import { renderableTrees, mapTrees, cityIsOnMap, treeHasPage, treeSlugsForCity }
 import { usablePhoto, thumbUrl } from "./images";
 import { placeHasPage, exploreAt } from "./place-page";
 import { cityHref, languagesForCity, cityTranslation } from "./i18n";
+import { treeNameIn } from "./tree-lang";
 
 export type VisitorCard = {
   n: string;
@@ -54,7 +55,7 @@ export async function visitorCards(lang: string): Promise<Record<string, Visitor
           if (p.width > 0 && p.height > 0) d[sid] = [p.width, p.height];
         }
       }
-      out[t.id] = { n: t.name, c: c.data.city, u: href, p: thumbUrl(ph.url, 500), s, d };
+      out[t.id] = { n: treeNameIn(t, c.id, lang), c: (lang !== "en" && cityTranslation(lang, c.id)?.city) || c.data.city, u: href, p: thumbUrl(ph.url, 500), s, d };
     }
   }
   return out;

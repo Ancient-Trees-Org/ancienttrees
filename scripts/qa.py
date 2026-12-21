@@ -6039,6 +6039,51 @@ def check_search_fields_speak_the_pages_language():
     return out
 
 
+def check_translated_cards_carry_translated_names():
+    """No English tree or species name on a translated map or homepage where we
+    hold one in that language (Hidde, 2026-12-21: "Ja, vertaal de kaartjes").
+    /de/explore read "The Fern-leaved Beech, Large-leaved Lime" while both names
+    stood in data/tree-titles.json and data/species-names.json; the parts were
+    there, so check_every_language_gets_the_same_controls() saw nothing."""
+    import html as _html
+    root = Path(__file__).resolve().parent.parent
+    titles = json.loads((root / "data" / "tree-titles.json").read_text(encoding="utf-8"))
+    names = json.loads((root / "data" / "species-names.json").read_text(encoding="utf-8"))
+    out = []
+    for lang in LANGS:
+        home = DIST / f"{lang}.html"
+        if not home.is_file():
+            continue
+        stale = {r["en"]: i for i, r in titles.items() if r.get(lang) and r[lang] != r["en"]}
+        sp = {e["common"] for k in ("genera", "species") for e in names.get(k, [])
+              if (e.get("shown") or {}).get(lang) not in (None, e["common"])}
+        fix = f"show it through site/src/lib/tree-lang.ts (treeNameIn, speciesIn)"
+        try:
+            view = json.loads((DIST / "api" / "map-view" / f"{lang}.json").read_text(encoding="utf-8"))
+            cards = json.loads((DIST / "api" / "cards" / f"{lang}.json").read_text(encoding="utf-8"))
+        except (OSError, ValueError) as e:
+            out.append(f"the {lang} map's names cannot be read: {e}")
+            continue
+        rows = {"map list": [(f["properties"]["id"], f["properties"]["name"]) for f in view["features"]],
+                "tree card": [(i, c.get("n")) for i, c in cards.items() if i != "_w"]}
+        for where, got in rows.items():
+            bad = [n for i, n in got if (titles.get(i) or {}).get("en") == n and stale.get(n)
+                   and titles[i].get(lang) not in (None, n)]
+            # A translated city page may itself keep the English name; a handful is that.
+            if len(bad) > 0.02 * max(1, len(got)):
+                out.append(f"{len(bad)} {lang} {where} names are English, e.g. {bad[0]}: {fix}")
+        eng = [n for n in view["species"] if n in sp]
+        if eng:
+            out.append(f"{len(eng)} species on the {lang} map are English, e.g. {eng[0]}: {fix}")
+        page = home.read_text(encoding="utf-8", errors="ignore")
+        shelf = [_html.unescape(x) for x in re.findall(r'<b>([^<]+)</b><span class="shelf-meta">', page)]
+        bad = [x for x in shelf if x in stale or x in sp]
+        bad += re.findall(r'<span class="shelf-meta">[^<]*\b(?:trees|years|cities)\b[^<]*', page)
+        if bad:
+            out.append(f"{len(bad)} English names or words on the {lang} homepage's shelves, e.g. {bad[0][-70:]}: {fix}")
+    return out
+
+
 def check_every_language_gets_the_same_controls():
     """A feature shipped in English must reach all seven languages.
 
@@ -6684,6 +6729,7 @@ def main():
     failures += check_every_feed_field_reaches_the_app()
     failures += check_every_language_gets_the_same_controls()
     failures += check_search_fields_speak_the_pages_language()
+    failures += check_translated_cards_carry_translated_names()
     pages = sorted(DIST.rglob("*.html"))
     if not pages:
         print(f"QA: no pages found under {DIST}, run (cd site && npx astro build) first")

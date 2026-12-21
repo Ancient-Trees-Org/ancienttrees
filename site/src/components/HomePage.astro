@@ -52,6 +52,9 @@ import { groupTreesByPark, parkGroupKey, parkPageIsAllowed, parkTitle } from "..
 import { ldScript, SITE_SCHEMA, BASE_URL } from "../lib/schema";
 import { byCityListOrderEntry } from "../lib/city-order";
 import { FAVOURITE_CITIES } from "../lib/favourites";
+import { cityLabelFor } from "../lib/view-list-data";
+import { countryInLanguage } from "../lib/countries";
+import { speciesIn, treeNameIn } from "../lib/tree-lang";
 import { SPECIES_ICONS } from "../lib/species-icons";
 import { saveButtonHtml, SAVE_ICONS } from "../lib/save-button";
 import { searchForm, searchWidgetJs } from "../lib/search-form";
@@ -66,6 +69,11 @@ const treeHref = (citySlug: string, treeSlug: string) =>
     ? `/${lang}/${citySlug}/${treeSlug}`
     : `/${citySlug}/${treeSlug}`;
 
+// Every name on this page in its own language, never a key (lib/tree-lang.ts).
+const cityLabel = cityLabelFor(lang);
+const cityName = (c: CityEntry) => cityLabel({ city: c.data.city, slug: c.id });
+const countryName = (name: string) => countryInLanguage(name, lang);
+const nCities = (n: number) => (lang === "en" ? `${n} ${n === 1 ? "city" : "cities"}` : u.searchNCities.replace("{n}", String(n)));
 function esc(s: string): string {
   return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 }
@@ -114,7 +122,7 @@ const speciesSlugs = [...qualifying].map((common) => [common, slugify(common)] a
 
 // --- Directory block (the four-column "anywhere" grid) ---
 const rankedCities = [...published].sort((a, b) => b.count - a.count);
-const citiesCol = rankedCities.slice(0, 10).map((p) => `<a href="${cityHref(lang, p.slug)}" data-ev="home-dir-city" data-detail="${esc(p.slug)}">${esc(p.city)}</a>`).join("");
+const citiesCol = rankedCities.slice(0, 10).map((p) => `<a href="${cityHref(lang, p.slug)}" data-ev="home-dir-city" data-detail="${esc(p.slug)}">${esc(cityLabel({ city: p.city, slug: p.slug }))}</a>`).join("");
 // Ten, like every other column in this block. It used to print every
 // qualifying species, which was 30 when the site had 13 species pages and
 // would have been 84 the moment the catch-up batch landed: one column three
@@ -146,7 +154,7 @@ const collCol =
 const oldest: { ageMax: number; name: string; citySlug: string; treeSlug: string }[] = [];
 for (const entry of renderable) {
   for (const t of renderableTrees(entry)) {
-    if (t.age_max) oldest.push({ ageMax: t.age_max, name: t.name, citySlug: entry.id, treeSlug: slugify(t.name) });
+    if (t.age_max) oldest.push({ ageMax: t.age_max, name: treeNameIn(t, entry.id, lang), citySlug: entry.id, treeSlug: slugify(t.name) });
   }
 }
 oldest.sort((a, b) => b.ageMax - a.ageMax);
@@ -270,14 +278,14 @@ function shelfCard(href: string, photoUrl: string, title: string, meta: string, 
 // species and parks keep shelfCard. The link and the button are siblings, so
 // a tap on the bookmark saves and does not open the tree. Painted and handled
 // by TREE_ACTIONS_JS, as SaveHeart.astro look "card".
-function treeShelfCard(t: AnyTree, href: string, photoUrl: string, meta: string, metaText: string, ev: string): string {
+function treeShelfCard(t: AnyTree, name: string, href: string, photoUrl: string, meta: string, metaText: string, ev: string): string {
   return (
     `<div class="shelf-card shelf-tree">` +
     `<a class="shelf-link" href="${href}" data-ev="${ev}" data-detail="${esc(t.id)}">` +
     `<span class="shelf-ph"><img ${cardImg(photoUrl, "(max-width: 800px) 180px, 200px")} alt="" loading="lazy"></span>` +
-    `<b>${esc(t.name)}</b>` +
+    `<b>${esc(name)}</b>` +
     `<span class="shelf-meta">${meta}</span></a>` +
-    saveButtonHtml({ id: t.id, name: t.name, save: u.cardSave, saved: u.cardSaved, url: href,
+    saveButtonHtml({ id: t.id, name, save: u.cardSave, saved: u.cardSaved, url: href,
       photo: thumbUrl(photoUrl, 500), meta: metaText, look: "card" }, SAVE_ICONS) +
     `</div>`
   );
@@ -298,11 +306,11 @@ function treeShelfCard(t: AnyTree, href: string, photoUrl: string, meta: string,
 function shortAge(t: AnyTree): string {
   const lo = t.age_min ?? 0;
   const hi = t.age_max ?? 0;
-  if (lo > 0) return hi > lo ? `${lo}-${hi} years` : `${lo} years`;
+  if (lo > 0) return u.ageYears(hi > lo ? `${lo}-${hi}` : String(lo));
   return "";
 }
 const oldestCards = renderable
-  .flatMap((c) => renderableTrees(c).map((t) => ({ t, city: c.data.city, slug: c.id })))
+  .flatMap((c) => renderableTrees(c).map((t) => ({ t, city: cityName(c), slug: c.id })))
   .filter((o) => (o.t.age_min ?? 0) > 0 && usablePhoto(o.t)?.url)
   .sort((a, b) => (b.t.age_min ?? 0) - (a.t.age_min ?? 0))
   // Ten, where the app shows twelve: every shelf on this page prints ten and
@@ -314,7 +322,7 @@ const oldestCards = renderable
   .map((o) => {
     const url = usablePhoto(o.t)!.url;
     usedPhotos.add(url);
-    return treeShelfCard(o.t, `/${o.slug}/${slugify(o.t.name)}`, url,
+    return treeShelfCard(o.t, treeNameIn(o.t, o.slug, lang), treeHref(o.slug, slugify(o.t.name)), url,
       `${shortAge(o.t)} &middot; ${esc(o.city)}`, [shortAge(o.t), o.city].filter(Boolean).join(" · "), "home-oldest");
   });
 const oldestShelf = wideShelf(u.homeOldestShelfH, "/collections/trees-older-than-400-years", u.homeOldestOfAll, oldestCards);
@@ -348,8 +356,8 @@ for (const cs of FAVOURITE_CITIES) {
   favCards.push(
     `<a class="shelf-card" href="${cityHref(lang, cs)}" data-ev="home-fav" data-detail="${esc(cs)}">` +
       `<span class="shelf-ph"><img ${cardImg(photo.url, "(max-width: 800px) 180px, 200px")} alt="" loading="lazy"></span>` +
-      `<b>${esc(e.data.city)}</b>` +
-      `<span class="shelf-meta">${esc(u.homeShelfMeta(renderableTrees(e).length, e.data.country))}</span></a>`,
+      `<b>${esc(cityName(e))}</b>` +
+      `<span class="shelf-meta">${esc(u.homeShelfMeta(renderableTrees(e).length, countryName(e.data.country)))}</span></a>`,
   );
 }
 // "See all >" on the heading's own line, the same words on every shelf: the
@@ -416,10 +424,10 @@ const countryCards = countryIntros
       if (urls.length === 4) break;
     }
     if (urls.length === 0) return null;
-    const meta = `${cities.length} ${cities.length === 1 ? "city" : "cities"} &middot; ${trees} trees`;
+    const meta = `${nCities(cities.length)} &middot; ${u.homeTreesCount(trees)}`;
     const html = urls.length === 4
-      ? `<a class="shelf-card" href="/${esc(intro.data.slug)}" data-ev="home-country" data-detail="${esc(intro.data.slug)}">${mosaic(urls)}<b>${esc(intro.data.country)}</b><span class="shelf-meta">${meta}</span></a>`
-      : shelfCard(`/${esc(intro.data.slug)}`, urls[0], intro.data.country, meta, "home-country", intro.data.slug);
+      ? `<a class="shelf-card" href="/${esc(intro.data.slug)}" data-ev="home-country" data-detail="${esc(intro.data.slug)}">${mosaic(urls)}<b>${esc(countryName(intro.data.country))}</b><span class="shelf-meta">${meta}</span></a>`
+      : shelfCard(`/${esc(intro.data.slug)}`, urls[0], countryName(intro.data.country), meta, "home-country", intro.data.slug);
     return { trees, html };
   })
   .filter((c): c is { trees: number; html: string } => c !== null)
@@ -441,7 +449,7 @@ const speciesCards = speciesSlugs
     const trees = treesBySpecies.get(common) ?? [];
     const photo = pinnedSpeciesPhoto.get(common) ?? firstPhoto(trees);
     if (!photo) return null;
-    return { n: trees.length, html: shelfCard(`/species/${slug}`, photo, common, `${trees.length} trees`, "home-species", slug) };
+    return { n: trees.length, html: shelfCard(`/species/${slug}`, photo, speciesIn(common, lang), u.homeTreesCount(trees.length), "home-species", slug) };
   })
   .filter((c): c is { n: number; html: string } => c !== null)
   .sort((x, y) => y.n - x.n)
@@ -459,7 +467,7 @@ const parkCards = [...groupTreesByPark(renderable).values()]
     const photo = firstPhoto(g.trees);
     if (!photo) return null;
     return { n: g.trees.length, html: shelfCard(`/parks/${esc(intro.data.slug)}`, photo, parkTitle(intro.data.name || intro.data.park),
-      `${g.trees.length} trees &middot; ${esc(g.city.data.city)}`, "home-park", intro.data.slug) };
+      `${u.homeTreesCount(g.trees.length)} &middot; ${esc(cityName(g.city))}`, "home-park", intro.data.slug) };
   })
   .filter((c): c is { n: number; html: string } => c !== null)
   .sort((x, y) => y.n - x.n)

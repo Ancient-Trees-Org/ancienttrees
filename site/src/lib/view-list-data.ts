@@ -9,6 +9,7 @@ import { cityIsRenderable, renderableTrees, slugify, cityIsOnMap, mapTrees, tree
 import { highlightRanks } from "./highlights";
 import { placeHasPage } from "./place-page";
 import { countryInLanguage } from "./countries";
+import { speciesIn, treeNameIn, treePathIn } from "./tree-lang";
 import { ageShort } from "./age-short";
 import { SPECIES_ICONS, speciesIconKey } from "./species-icons";
 import { speciesCommon, COUNTRY_MIN_CITIES } from "./species";
@@ -74,10 +75,10 @@ async function buildViewListData(lang: string): Promise<ViewListData> {
         geometry: { type: "Point", coordinates: [loc.longitude ?? null, loc.latitude ?? null] },
         properties: {
           id: t.id,
-          name: t.name,
-          url: treeHasPage(t) ? `${cslug}/${slugify(t.name)}` : "",
+          name: treeNameIn(t, cslug, lang),
+          url: treeHasPage(t) ? treePathIn(cslug, slugify(t.name), lang) : "",
           cs: cslug,
-          city: entry.data.city,
+          city: cityLabel({ city: entry.data.city, slug: cslug }),
           age: t.age_estimate ?? "",
           now: 0 as 0 | 1,
           pr: pinPriority(Boolean(usablePhoto(t)), savesOf(t.id)),
@@ -141,5 +142,5 @@ async function buildViewListData(lang: string): Promise<ViewListData> {
     // words, on the English map only (the overlays carry no country intros).
     if (lang === "en" && intro.data.intro) (listData.intros ??= {})[intro.data.country] = intro.data.intro;
   }
-  return { features, cityRows, speciesList, speciesLatinHtml, listData };
+  return { features, cityRows, speciesList: speciesList.map((s) => speciesIn(s, lang)), speciesLatinHtml, listData };
 }

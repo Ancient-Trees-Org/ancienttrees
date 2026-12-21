@@ -188,7 +188,7 @@ atMapFilters({
   },
   ready: function(cb) {
     if (SPECIES) { cb(); return; }
-    fetch('/api/map-species.json').then(function(r) { return r.json(); }).then(function(j) {
+    fetch('${v.lang && v.lang !== "en" ? `/api/map-species/${v.lang}.json` : "/api/map-species.json"}').then(function(r) { return r.json(); }).then(function(j) {
       SPECIES = j.names || []; SPECIES_L = j.latin || [];
       cb();
     }).catch(function() {});
@@ -292,7 +292,7 @@ function initPins(p, c) {
   pins.setData(allFeatures());
   Promise.all([
     fetch('/api/pins.json').then(function(r) { return r.json(); }),
-    fetch('/api/map-species.json').then(function(r) { return r.json(); }).catch(function() { return null; })
+    fetch('${v.lang && v.lang !== "en" ? `/api/map-species/${v.lang}.json` : "/api/map-species.json"}').then(function(r) { return r.json(); }).catch(function() { return null; })
   ]).then(function(got) {
     var rows = got[0], sp = got[1];
     if (sp) {
