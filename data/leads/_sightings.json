@@ -22728,6 +22728,37 @@
    "seen": "2026-12-21",
    "judged": "2026-12-21",
    "published_as": "mangaluru/mlr_004"
+  },
+  {
+   "sighting_id": "00f8f529-493a-4598-a1ce-6404c98aafb9",
+   "user_id": "p_a30725b92f30d3f70303155e",
+   "mine": false,
+   "name": "Bronte White Oak",
+   "unsure_among": null,
+   "species": "White Oak",
+   "age": "270",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "Bronte Road, north of QEW, curves around this white oak, but the plan was for the route to go right through where this tree still stands today.\n\nIn 2006, Halton Regional Council voted in favour of widening Bronte Road around the tree if citizens could raise $343,000 in six months. The citizen campaign was led by Joyce Burnell of Oakville.\n\nLocal people and the proceeds from a concert by Canadian singer-songwriter Sarah Harmer raised $300,000 by the deadline. Three levels of government contribute",
+   "latitude": 43.4143795740038,
+   "longitude": -79.7464219624256,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_a30725b92f30d3f70303155e/00F8F529-493A-4598-A1CE-6404C98AAFB9.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-21"
   }
  ]
 }

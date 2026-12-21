@@ -1341,6 +1341,16 @@
    "outcome": "holds",
    "what": "already on the page: the age of about 200 years is the reader's estimate in age_estimate and the story; the rest describes the tree",
    "closed": "2026-12-20"
+  },
+  "p_d9b2a1d66fd1f88e2711c9a1|osw_001": {
+   "tree_id": "osw_001",
+   "city": "oswestry",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-12-21T13:13:13.88401+00:00",
+   "flagged": "2026-12-21T13:25:22",
+   "status": "open"
   }
  }
 }
