@@ -110,6 +110,72 @@
    "agreed": null
   },
   {
+   "id": "sight:6317ae79-bb2f-444e-800a-57fadc906a26",
+   "seen": "2026-12-21",
+   "kind": "photo of a tree we map",
+   "tree": "Gija Jumulu",
+   "city": "Perth",
+   "species": "Boab (Adansonia gregorii)",
+   "photo": "out/sightings/6317ae79-bb2f-444e-800a-57fadc906a26.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 12,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Boab (Adansonia gregorii)"
+   },
+   "verdict": "publish",
+   "reason": "Gija Jumulu, the same twin-stemmed boab as our lead (blind look agrees); in the gallery behind the cleaner lead",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:170a8310-7da8-46ca-abf0-510f2419b68d",
+   "seen": "2026-12-21",
+   "kind": "photo of a tree we map",
+   "tree": "The Ada Tree",
+   "city": "Powelltown",
+   "species": "Mountain Ash (Eucalyptus regnans)",
+   "photo": "out/sightings/170a8310-7da8-46ca-abf0-510f2419b68d.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 5,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Mountain Ash (Eucalyptus regnans)"
+   },
+   "verdict": "publish",
+   "reason": "The Ada Tree seen up its trunk, 5 m from our pin; base out of frame so no feature matched, nothing against it; in the gallery",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:80a9f83f-9d25-4c25-946b-95c41688462d",
+   "seen": "2026-12-21",
+   "kind": "photo of a tree we map",
+   "tree": "The Ada Tree",
+   "city": "Powelltown",
+   "species": "Mountain Ash (Eucalyptus regnans)",
+   "photo": "out/sightings/80a9f83f-9d25-4c25-946b-95c41688462d.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 5,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Mountain Ash (Eucalyptus regnans)"
+   },
+   "verdict": "hold",
+   "reason": "duplicate: identical file to sighting 170a8310 from the same reader; rejected",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:68968c05-1418-4111-9c9b-55146d5ea909",
    "seen": "2026-12-20",
    "kind": "a tree we do not map",

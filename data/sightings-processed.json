@@ -12919,6 +12919,36 @@
    "outcome": "form_tip",
    "tip": 2731,
    "date": "2026-12-21"
+  },
+  "6317ae79-bb2f-444e-800a-57fadc906a26": {
+   "outcome": "added",
+   "date": "2026-12-21",
+   "tree_id": "per_001",
+   "city_slug": "perth",
+   "file": "per_001-gija-jumulu-6317ae79.jpg",
+   "reason": "Gija Jumulu in Kings Park in daylight, the whole tree in frame. Same twin-stemmed boab as our lead; the lead stays because it shows the tree without a bicycle against the railing, so this goes in the gallery. Species seen: swollen bottle-shaped grey trunk, bare upright branches, a boab. Fits the des",
+   "lat": -31.9622033333333,
+   "lon": 115.841155,
+   "extras": 0,
+   "pin_checked": "2026-12-21"
+  },
+  "170a8310-7da8-46ca-abf0-510f2419b68d": {
+   "outcome": "added",
+   "date": "2026-12-21",
+   "tree_id": "pwt_001",
+   "city_slug": "powelltown",
+   "file": "pwt_001-the-ada-tree-170a8310.jpg",
+   "reason": "The Ada Tree seen straight up its trunk in daylight: a huge single-stemmed mountain ash in wet forest, photographed 5 m from our pin. Neither look could match a feature because the base is out of frame, and nothing speaks against it, so it goes in the gallery. Species seen: tall single straight euca",
+   "lat": -37.8170883333333,
+   "lon": 145.858703333333,
+   "extras": 0,
+   "pin_checked": "2026-12-21"
+  },
+  "80a9f83f-9d25-4c25-946b-95c41688462d": {
+   "outcome": "rejected",
+   "date": "2026-12-21",
+   "tree_id": "pwt_001",
+   "reason": "duplicate: the very same file (identical bytes) the same reader sent as sighting 170a8310, which goes in the gallery"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
