@@ -202,8 +202,11 @@
    },
    "verdict": "hold",
    "reason": "doubt_photo: a whole-tree photo of an English oak 38 m from the register point, fits the recognition line, but our lead shows only the canopy from below and the blind look could not match a trunk; asked Hidde in the digest",
-   "hidde": null,
-   "agreed": null
+   "hidde": "looks the same: The English Oak of the Abbotsford Convent. about Photos I can't settle - if there is no real reason for doubt i would say put it up, unless the gps data says something contradictory",
+   "agreed": false,
+   "shown": [
+    "2026-12-20"
+   ]
   },
   {
    "id": "lead:7d81ec3f-7b0f-4acc-902f-5ded18e04193",
@@ -789,10 +792,13 @@
     "via": "girth",
     "note": "160% of the genus reference (392 cm, n=2, max 392)  THIN: fewer than ten records, treat as a hint"
    },
-   "verdict": "hold",
-   "reason": "doubt_photo: a veteran oak clearly worth a page, on open ground in Eddington; the file is a 1170 px crop with no camera data where the app sends camera photos at 1600 px, so likely a screenshot or saved image. Standard mail asks whether they took it; their yes puts it live.",
-   "hidde": null,
-   "agreed": null
+   "verdict": "publish",
+   "reason": "live as cambridge/cam_012: the named Eddington Oak, 6.26 m round, one of the Queen's Green Canopy's 70 ancient trees; a cropped file is no reason to hold",
+   "hidde": "The Veteran Oak Tree: should we force people to say they took the picture or something or are we being more strict than needed",
+   "agreed": false,
+   "shown": [
+    "2026-12-21"
+   ]
   },
   {
    "id": "lead:5d7c084e-0d59-4c25-9e03-3ea433d1eb3d",
@@ -1125,8 +1131,11 @@
    },
    "verdict": "hold",
    "reason": "Photograph viewed: a weeping beech in autumn copper with a two-stem trunk and a fallen trunk behind, sent for dre_019 by the account whose photos lead it; the blind second look could not match the trunk, so it waits for Hidde (ask_hidde.py).",
-   "hidde": null,
-   "agreed": null
+   "hidde": "so does The Weeping Beech of Helfenberg Park. about Photos I can't settle - if there is no real reason for doubt i would say put it up, unless the gps data says something contradictory",
+   "agreed": false,
+   "shown": [
+    "2026-12-20"
+   ]
   },
   {
    "id": "lead:a26b8b97-6ad4-4b4b-8220-ab430e5461fe",
@@ -1299,10 +1308,14 @@
     "score": null,
     "note": "nothing measurable about Pedunculate Oak (Quercus robur)"
    },
-   "verdict": "hold",
-   "reason": "doubt_photo: a screenshot of a phone gallery app round a summer photo of a big oak that fits the King Oak; held until its maker says it is theirs. Sent to the reader's collection only, so no submissions row to ask on.",
-   "hidde": null,
-   "agreed": null
+   "verdict": "publish",
+   "reason": "live as the lead of tullamore/tlm_001, cut out of the reader's own phone album",
+   "hidde": "we could just cut it out and save the trouble how to make a smooth system maybe the second?",
+   "agreed": false,
+   "shown": [
+    "2026-12-20",
+    "2026-12-21"
+   ]
   },
   {
    "id": "lead:ac51b6b1-b959-49fe-a4d7-601af06b6214",
@@ -1439,8 +1452,11 @@
    },
    "verdict": "hold",
    "reason": "doubt_photo: base hidden by cycads, the blind look could not match it; asked Hidde.",
-   "hidde": null,
-   "agreed": null
+   "hidde": "about Photos I can't settle - if there is no real reason for doubt i would say put it up, unless the gps data says something contradictory",
+   "agreed": false,
+   "shown": [
+    "2026-12-20"
+   ]
   },
   {
    "id": "sight:e6b3b16a-c501-46fa-9aa6-85475f8a6ba7",
@@ -1527,8 +1543,11 @@
    },
    "verdict": "hold",
    "reason": "doubt_photo: the blind look could not match the stems to the lead; asked Hidde.",
-   "hidde": null,
-   "agreed": null
+   "hidde": "about Photos I can't settle - if there is no real reason for doubt i would say put it up, unless the gps data says something contradictory",
+   "agreed": false,
+   "shown": [
+    "2026-12-20"
+   ]
   },
   {
    "id": "sight:1334f724-aa3d-439c-9b44-78ac354a9d70",
@@ -1571,8 +1590,11 @@
    },
    "verdict": "hold",
    "reason": "doubt_photo: the blind look could not match this trunk view to the lead; asked Hidde.",
-   "hidde": null,
-   "agreed": null
+   "hidde": "and Altissima Fig, Royal Botanic Garden. about Photos I can't settle - if there is no real reason for doubt i would say put it up, unless the gps data says something contradictory",
+   "agreed": false,
+   "shown": [
+    "2026-12-20"
+   ]
   },
   {
    "id": "sight:9dca60d9-7cf7-449f-8013-aa280d310d78",
@@ -1615,8 +1637,11 @@
    },
    "verdict": "hold",
    "reason": "syd_012: fig base close view; not matchable to the lead's small base, blind look cannot_tell; asked Hidde (photo-questions)",
-   "hidde": null,
-   "agreed": null
+   "hidde": "about Photos I can't settle - if there is no real reason for doubt i would say put it up, unless the gps data says something contradictory",
+   "agreed": false,
+   "shown": [
+    "2026-12-20"
+   ]
   },
   {
    "id": "sight:de6da583-ac58-43dd-8468-7b8cf2ec2d87",
@@ -1725,8 +1750,11 @@
    },
    "verdict": "hold",
    "reason": "syd_017: view up the fused stems; nothing placed in the lead's whole-tree view; asked Hidde (photo-questions)",
-   "hidde": null,
-   "agreed": null
+   "hidde": "about Photos I can't settle - if there is no real reason for doubt i would say put it up, unless the gps data says something contradictory",
+   "agreed": false,
+   "shown": [
+    "2026-12-20"
+   ]
   },
   {
    "id": "sight:8d8363bc-cd74-4b58-921a-b03205a8cc3a",
@@ -2064,10 +2092,15 @@
    ],
    "register": null,
    "measure": null,
-   "verdict": "hold",
-   "reason": "no_location: photograph viewed again 2026-12-19, a huge burred oak in a snowy field. The sender's reply says it can be seen from the public highway, so not_public is lifted. No lookup places the farm it names, so the standard mail asks where it stands.",
-   "hidde": null,
-   "agreed": null
+   "verdict": "publish",
+   "reason": "live as oswestry/osw_001: Ancient Tree Inventory record 2627 gives its place; pin approximate until the best roadside spot is known",
+   "hidde": "zet aston oak gewoon live en vraag om de exacte plek",
+   "agreed": false,
+   "shown": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+   ]
   },
   {
    "id": "lead:6ad89bd4-e49b-4a14-8046-5d9239a08083",
@@ -2216,8 +2249,13 @@
    },
    "verdict": "hold",
    "reason": "doubt_location: a stand of slim cedar-like conifers beside a holly, no trunk that matches the park's tallest tree; photo_elsewhere question for a session to send",
-   "hidde": null,
-   "agreed": null
+   "hidde": "de redwood weet ik ook echt niet tbh",
+   "agreed": true,
+   "shown": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+   ]
   },
   {
    "id": "sight:8a48bb52-a238-4e48-a202-314005d7d43c",
@@ -2824,8 +2862,11 @@
    "measure": null,
    "verdict": "hold",
    "reason": "not_special: a young windmill palm, a recent planting beside a seafront apartment block, the same as the promenade's row of ornamental palms",
-   "hidde": null,
-   "agreed": null
+   "hidde": "i agree on the palm not being worth the detour beautiful view though",
+   "agreed": true,
+   "shown": [
+    "2026-12-18"
+   ]
   },
   {
    "id": "lead:4ba5f6ff-00b2-4ff8-b1be-64c55e880098",

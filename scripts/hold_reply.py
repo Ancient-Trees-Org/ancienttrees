@@ -79,9 +79,9 @@ REPLIES = {
         "Thanks for your photo of {name}! We couldn't tell which tree it shows.\n\n"
         "Could you tell us which one it is, or where you stood when you took it?\n\n"
         "Thanks again,\nAncient Trees\n"),
-    # A SCREENSHOT IS ASKED ABOUT (Hidde, 2026-11-26: "screenshot zijn wel
-    # gevaarlijk toch"): no camera data, so we cannot tell who took it, and a
-    # photo goes up only with its maker's yes. Asked kindly, never accused.
+    # ASKED ONLY WHEN SOMETHING SHOWS IT IS SOMEBODY ELSE'S (Hidde, 2026-12-21):
+    # another app or site round it, a name or text over it. A screenshot of the
+    # reader's own album is cut out and goes up unasked. Asked kindly.
     "doubt_photo": (
         # Widened 2026-12-06 from "It looks like a screenshot": the same question
         # now covers a watermark, text over the image or a very small file

@@ -84,6 +84,15 @@ class PhotoChecks(unittest.TestCase):
         sp.write_image(src, dest)
         self.assertIsNone(pc.bars(dest))
 
+    def test_the_album_round_a_photograph_is_cut_off_at_the_judge_s_box(self):
+        im = Image.new("RGB", (740, 1600), (250, 250, 252))
+        im.paste(scene(7).resize((740, 960)), (0, 300))
+        im.paste((10, 120, 200), (60, 1300, 400, 1340))  # a row of thumbnails
+        src, dest = self.file("abd.jpg", im), os.path.join(self.tmp, "cut.jpg")
+        self.ledger({}, [{"rule": "bars", "photo": "abd", "why": "their own album", "crop": [0, 304, 740, 1256]}])
+        self.assertEqual(sp.write_image(src, dest), (740, 952))
+        self.assertIsNone(pc.bars(dest))
+
     def test_the_same_picture_on_another_tree_is_found_after_a_resize(self):
         a = self.file("a.jpg", scene(4))
         b = self.file("b.jpg", scene(4).resize((375, 500)), quality=60)

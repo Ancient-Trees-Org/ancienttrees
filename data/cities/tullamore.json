@@ -53,12 +53,19 @@
       "access": "Free. The tree stands just inside the main entrance to Charleville Forest demesne, whose woodland walks are open to the public year-round with no entrance fee; the castle itself is a separate paid/booked tour and not needed to reach the tree.",
       "transport": "Roughly 3 km / 40 minute walk from Tullamore town centre; no rail station in Tullamore serves the estate directly, but Tullamore has an Irish Rail station on the Dublin-Galway line.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/tlm_001-king-oak.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 738,
+        "height": 950,
+        "taken_month": 12,
+        "season_seen": "green",
+        "source": "contributor",
+        "contributor_user_id": "p_cf4d50e4f2774158fbe84cfd",
+        "sighting_id": "caf63462-5418-4b04-941f-8ae4cf2d9b00",
+        "note": "Photographed by a reader and sent through the app (2026-12-19); a viewing pass approved it on 2026-12-21: A massive old oak from below in full summer leaf: a fissured grey trunk dividing into huge spreading limbs, one of them hanging dead and split, fields behind. Cut out of the reader's own phone album (Hidde, 2026-12-21). Species seen: lobed oak leaves, deeply fissured grey bark, heavy spreading limbs. Fits the description: a very old oak with great low limbs reaching far out, the pollard shape we describe.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
-      "photos": [],
       "curation_status": "flagged",
       "location_precision": "confirmed",
       "height_m": 19

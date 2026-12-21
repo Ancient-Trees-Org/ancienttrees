@@ -9,8 +9,10 @@ have seen it; none of them was asked by a script. Three rules here, all blind
 to what a judge wrote:
 
   bars  plain bands along two opposite edges: a screenshot or a picture saved
-        from somewhere else. It waits for its maker's yes
-        (BRIEF_READER_JUDGE.md "A screenshot waits for its maker's yes").
+        from somewhere else. It waits until a judge looked: their own phone's
+        album or plain bars are cut off and it goes up, a sign of somebody
+        else's photograph is a hold (Hidde, 2026-12-21: "we could just cut it
+        out and save the trouble"; BRIEF_READER_JUDGE.md "A screenshot").
         Measured on the file as sent, BEFORE trim_black() cuts black ones off:
         that trim hid the evidence for a month.
   far   the photograph's own place is over a kilometre from our pin. The judge
@@ -26,7 +28,8 @@ to what a judge wrote:
 
     python3 scripts/photo_checks.py --live              every rule over everything live (exit 1 on a hit)
     python3 scripts/photo_checks.py --file <image>...   the bands on these files
-    python3 scripts/photo_checks.py --allow bars <photo or sighting id> "<their yes, or what the bands are>"
+    python3 scripts/photo_checks.py --allow bars <photo or sighting id> "<their yes, or what the bands are>" [--crop left,top,right,bottom]
+                       (--crop: the photograph inside the screen, in pixels of the file as sent; without it the plain bands go by themselves)
     python3 scripts/photo_checks.py --allow far <sighting id> "<what in the picture shows it is this tree>"
     python3 scripts/photo_checks.py --allow twin <photo or sighting id> "<why both pages may show it>"
 
@@ -187,14 +190,27 @@ def allowed(rule, *names):
     return None
 
 
-def allow(rule, name, why):
+def crop_of(text):
+    """[left, top, right, bottom] in pixels from "0,308,738,1262"."""
+    try:
+        box = [int(x) for x in text.split(",")]
+    except ValueError:
+        box = []
+    if len(box) != 4 or min(box) < 0 or box[2] - box[0] < 300 or box[3] - box[1] < 300:
+        sys.exit("photo_checks: --crop left,top,right,bottom in pixels, at least 300 by 300")
+    return box
+
+
+def allow(rule, name, why, crop=None):
     import datetime
     doc = ledger()
     if rule not in ("bars", "twin", "far") or len(why.strip()) < 12:
         sys.exit("photo_checks: --allow bars|twin|far <photo or sighting id> \"why, in a sentence\"")
     key = os.path.splitext(os.path.basename(name))[0]
-    doc.setdefault("allowed", []).append(
-        {"rule": rule, "photo": key, "why": why.strip(), "date": datetime.date.today().isoformat()})
+    row = {"rule": rule, "photo": key, "why": why.strip(), "date": datetime.date.today().isoformat()}
+    if crop:
+        row["crop"] = crop_of(crop)
+    doc.setdefault("allowed", []).append(row)
     with open(LEDGER, "w", encoding="utf-8") as fh:
         json.dump(doc, fh, ensure_ascii=False, indent=1)
         fh.write("\n")
@@ -272,9 +288,10 @@ def bar_problem(src, *names):
     if not b or allowed("bars", src if isinstance(src, str) else None, *names):
         return None
     where = "above and below" if min(b[0], b[1]) >= BAR else "on both sides of"
-    return (f"plain bands {where} it: a screenshot or a picture saved from somewhere else. Hold it "
-            "(doubt_photo, scripts/hold_reply.py) until its maker says yes; after that yes, or when you "
-            "looked and they are part of the scene: photo_checks.py --allow bars <sighting id> \"...\"")
+    return (f"plain bands {where} it: a screenshot. Look at it. Hold it "
+            "(doubt_photo, scripts/hold_reply.py) only when something shows it is somebody else's (a name, "
+            "likes, another app or site, text or a watermark, found online). Otherwise cut it out: "
+            "photo_checks.py --allow bars <sighting id> \"what is round it\" [--crop left,top,right,bottom]")
 
 
 def sent_by(user, sid):
@@ -416,6 +433,8 @@ def live_problems(rows=None):
 def main(argv):
     if argv[:1] == ["--allow"] and len(argv) == 4:
         return allow(argv[1], argv[2], argv[3])
+    if argv[:1] == ["--allow"] and len(argv) == 6 and argv[4] == "--crop" and argv[1] == "bars":
+        return allow(argv[1], argv[2], argv[3], argv[5])
     if argv[:1] == ["--file"] and argv[1:]:
         for f in argv[1:]:
             b = bars(f)

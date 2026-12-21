@@ -1256,7 +1256,7 @@ def check_a_new_photo_is_the_same_trunk():
 
 
 def check_photographs_are_compared_by_a_script_too():
-    """Plain bands wait for their maker's yes, one picture never stands on two
+    """Plain bands wait until a judge looked, one picture never stands on two
     trees, and a further photograph or a new lead is compared with the page
     first, on every route: scripts/test_photo_checks.py and
     scripts/test_reader_extras.py; what neither judge can settle reaches Hidde's

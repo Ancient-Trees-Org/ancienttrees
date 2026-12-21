@@ -38,7 +38,7 @@ Standard, from info@, in drafts/copyright-<claim id>.md for Hidde to send:
 
 ## What keeps the risk small before anything arrives
 
-- A reader's photograph that may not be theirs (a watermark, text over it, a screenshot, stock polish, a long edge under 1000 px) is asked about, never published on a guess (BRIEF_READER_JUDGE.md "A photograph that may not be theirs").
+- A reader's photograph that may not be theirs (a watermark, text or a name over it, another app or site round it, stock polish, found online) is asked about, never published on a guess; a screenshot of the reader's own album is cut to the photograph and goes up (Hidde, 2026-12-21) (BRIEF_READER_JUDGE.md "A photograph that may not be theirs").
 - Instagram takes only a reader's photograph with a GPS fix from the phone or the photo: our own post is outside any hosting protection.
 - A given photograph records the yes, and since 2026-12-07 who took it (`permission.maker`; qa `check_a_given_photo_records_the_yes()`). A society gives only what its photographer let it give.
 - CC BY 2.0 and 3.0 photographs (about 450) have no 30-day cure period: their credit must stay complete. The website links name, source and licence deed (since 2026-11-10).

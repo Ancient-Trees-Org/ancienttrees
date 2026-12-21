@@ -3,7 +3,7 @@
   "country": "United Kingdom",
   "status": "needs_curation",
   "oldest_tree_id": "cam_002",
-  "intro": "Cambridge's remarkable trees split between college gardens and the University Botanic Garden. The colleges hold a mulberry that grew back from its own roots after a 1795 storm, an apple grafted in 1954 from the tree behind Newton's theory of gravity, and a plane raised from seed carried home from Thermopylae. The Botanic Garden adds a redwood from the first seed shipped out of California, a one-off hybrid oak, black pines Darwin's teacher planted to look mismatched, a wingnut thicket born of an 1886 storm, a 1949 dawn redwood and a champion nut pine that survived a 2000 storm.",
+  "intro": "Most of Cambridge's remarkable trees stand in college gardens and the University Botanic Garden. The colleges hold a mulberry that grew back from its own roots after a 1795 storm, an apple grafted in 1954 from the tree behind Newton's theory of gravity, and a plane raised from seed carried home from Thermopylae. The Botanic Garden adds a redwood from the first seed shipped out of California and black pines planted by Darwin's teacher. Out in Eddington, an oak of about 430 years stands on open grass between new flats.",
   "meta_description": "Cambridge's remarkable trees: the Milton Mulberry, Trinity's Newton apple graft, Henslow's black pines and the Botanic Garden's 1949 dawn redwood.",
   "question_answer": "Cambridge's oldest tree by documented lineage is the Milton Mulberry at Christ's College, grown from the root of a tree planted in 1608 or 1609, the year after John Milton's birth, and still fruiting today despite being uprooted by a storm in 1795. It stands in the Fellows' Garden, viewable as part of a visit to Christ's College in the city centre.",
   "question_meta": "The Milton Mulberry at Christ's College, regrown from a tree planted in 1608-1609, is Cambridge's oldest tree by documented lineage, still fruiting today.",
@@ -552,6 +552,58 @@
         }
       ],
       "verify_notes": "2026-11-18 session: two readers. tip-748 (website, 2026-11-15, girth 478 cm and the college booklet) and b43d0c0b-469b-44ef-ab4b-bba2c7b8f7dc (app, 2026-11-17, pin moved twice to Emmanuel). Held 2026-11-15/17 as not_public (the college calls the Fellows' Garden private). 2026-11-18 the app reader wrote by mail that he first saw it from the street beyond the wall, then was let in at the main gate and walked the grounds up to the tree, 'not private, at least during certain hours'. Released under the closed list (visible and reachable). Facts from the college booklet (PDF, fetched 2026-11-18); the Cernuda poem in it is named nowhere on the page. Lead photo is tip-748's (shows the weeping limbs); the app photo also shows a ginkgo beside the plane. Our earlier lead data/leads/cambridge.json had 52.2012, 0.1233 (college grounds, rough); the reader's pin is used."
+    },
+    {
+      "id": "cam_012",
+      "name": "The Veteran Oak of Eddington",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 430 years",
+      "age_min": 400,
+      "age_max": 450,
+      "age_basis": "source",
+      "girth_cm": 626,
+      "location": {
+        "address": "Turing Way, Eddington, Cambridge CB3",
+        "latitude": 52.22012,
+        "longitude": 0.085928565,
+        "neighbourhood": "Eddington"
+      },
+      "story": "This oak was probably a seedling under one Queen Elizabeth and was dedicated to the next. The University of Cambridge puts its start at around 1592, in the reign of Elizabeth I, and in 2022 it was chosen as one of 70 ancient trees across the United Kingdom to mark Elizabeth II's 70 years on the throne.\n\nIt marks a parish boundary, and for most of its life it stood in the middle of the university's farm. Building work on Eddington, the new neighbourhood around it, began in 2013, with a plan drawn up to keep the tree healthy through the works and afterwards. The trunk is 6.26 metres round.",
+      "how_to_recognise": "The one big old oak on open grass by Turing Way, broad and low, with new blocks of flats around it.",
+      "verified_sources": [
+        "https://eddington-cambridge.co.uk/news-and-updates/veteran-oak-tree-at-eddington-to-be-part-of-ancient-canopy-to-celebrate-the-queens-platinum-jubilee (University of Cambridge, Eddington, 3 May 2022: about 430 years old, likely seeded or planted around 1592; parish boundary tree; centre of the university farm before construction from 2013; management plan; one of 70 Ancient Trees of the Queen's Green Canopy; at Turing Way)",
+        "https://ati.woodlandtrust.org.uk/tree-search/tree?treeid=96156 (Woodland Trust, Ancient Tree Inventory: Eddington Oak; ancient tree, alive, girth 6.26 m at 1.50 m, grid reference TL42596004, visible from public access, surveyed 19 July 2023)"
+      ],
+      "official_register": {
+        "name": "Ancient Tree Inventory (Woodland Trust), record 96156",
+        "url": "https://ati.woodlandtrust.org.uk/tree-search/tree?treeid=96156"
+      },
+      "access": "Free. On open ground by Turing Way in Eddington, seen from the public paths around it at any time.",
+      "found_by_reader": {
+        "sighting_id": "af296952-cfd2-4dc4-91da-c52dd7cd51f6",
+        "date": "2026-12-21"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "register grid reference",
+        "date": "2026-12-21",
+        "note": "Ancient Tree Inventory grid reference TL42596004 for the Eddington Oak, 52 m from the reader's hand-placed pin; how the recorder took it is not stated, so the pin stays approximate."
+      },
+      "curation_status": "flagged",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/cam_012-veteran-oak-of-eddington.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1170,
+        "height": 1157,
+        "source": "contributor",
+        "contributor_user_id": "p_a617f5fd22d772c79b1e7a0b",
+        "sighting_id": "af296952-cfd2-4dc4-91da-c52dd7cd51f6",
+        "season_seen": "green",
+        "note": "Photographed by a reader and sent through the app; viewed and approved on 2026-12-21: a broad, low-crowned oak in full summer leaf on open grass, new brick flats behind it, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "verify_notes": "2026-12-21 session: held doubt_photo on 2026-12-20 only because the file is 1170 px wide with no camera data; Hidde the same day ('are we being more strict than needed'), so a crop is no reason to hold. The reader gave pedunculate oak, 430 years and 626 cm; the university's page and the Ancient Tree Inventory give the same age and girth. The date on the photograph is the day it was sent (December) and it shows full summer leaf, so no month is stored."
     }
   ]
 }

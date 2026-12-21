@@ -367,7 +367,7 @@ def trim_black(im, dark=6, share=0.97, keep=0.4):
 
 def trim_bands(im, keep=0.4):
     """Plain bands of any colour on two opposite edges, cut off. Only reached
-    once their maker said yes (write_image refuses the file until then)."""
+    once a judge let them through (write_image refuses the file until then)."""
     found = photo_checks.bars(im)
     if not found:
         return im
@@ -400,6 +400,12 @@ def write_image(src, dest):
     im = ImageOps.exif_transpose(im)
     if im.mode not in ("RGB",):
         im = im.convert("RGB")
+    # The phone's album round the photograph (its buttons, its row of
+    # thumbnails) is no plain band: the judge who looked gives the box
+    # (photo_checks.py --allow bars ... --crop; the King Oak, 2026-12-21).
+    row = photo_checks.allowed("bars", src, dest)
+    if row and row.get("crop"):
+        im = im.crop((*row["crop"][:2], min(row["crop"][2], im.width), min(row["crop"][3], im.height)))
     im = trim_bands(trim_black(im))
     w, h = im.size
     scale = LONG / max(w, h)

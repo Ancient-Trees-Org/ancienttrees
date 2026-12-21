@@ -3,7 +3,7 @@
  "rules": {
   "bars": {
    "swept": "2026-12-18",
-   "what": "plain bands along two opposite edges wait for the maker's yes",
+   "what": "plain bands along two opposite edges wait until a judge looked: cut off, or held when they show it is somebody else's (2026-12-21)",
    "found": "1,614 readers' files measured as sent, 4 trees with bands, 1 of them cleared by its maker"
   },
   "twin": {
@@ -136,6 +136,18 @@
    "photo": "27e529b6-7e49-4fd7-853e-6acc23a947e9",
    "why": "its maker said by mail on 2026-12-20 that they took the photograph; the bars were a screenshot's and are trimmed",
    "date": "2026-12-20"
+  },
+  {
+   "rule": "bars",
+   "photo": "caf63462-5418-4b04-941f-8ae4cf2d9b00",
+   "why": "The reader's own phone album round it: buttons, clock and thumbnails; cut out on Hidde's word",
+   "date": "2026-12-21",
+   "crop": [
+    0,
+    308,
+    738,
+    1258
+   ]
   }
  ]
 }

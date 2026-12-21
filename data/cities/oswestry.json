@@ -1,0 +1,78 @@
+{
+  "city": "Oswestry",
+  "country": "United Kingdom",
+  "status": "needs_curation",
+  "intro": "Oswestry is a market town in north-west Shropshire, a few miles from the Welsh border, with the Iron Age ramparts of Old Oswestry on its northern edge. In the farmland to the south-east, at Hisland near Aston, stands one of the thickest oaks in this part of England: the Aston Oak, a pollard 8.25 metres round that the Woodland Trust lists as an ancient tree of national special interest. It grows on private land and is looked at from the public road.",
+  "meta_description": "The Aston Oak near Oswestry, Shropshire: an ancient pollard oak 8.25 metres round, its story and where it stands.",
+  "question_meta": "The Aston Oak near Oswestry, Shropshire: an ancient pollard oak 8.25 metres round, its story and where it stands.",
+  "question_answer": "The remarkable tree we map in Oswestry is the Aston Oak, an ancient pollard 8.25 metres round in a farm field at Hisland, south-east of the town. No age is recorded for it.",
+  "question_context": "Oswestry lies where the Shropshire plain meets the first hills of Wales, and the town has been fought over from both sides. Old Oswestry, the Iron Age hillfort on its northern edge, is older than either country. South-east of the town the land is flat and farmed, with small settlements such as Aston, Hisland and Maesbury between the fields. The Aston Oak stands in one of those fields. The Woodland Trust's Ancient Tree Inventory records it as a pollard: a tree that was once cut back above the reach of grazing animals, so that it grew new branches from the top of a short trunk. That trunk measured 8.25 metres round at a height of 1.5 metres, and the inventory classes the tree as ancient and as a Tree of National Special Interest. It was standing and alive at the last survey, in July 2021. No planting record or age is known. The field is private and the tree has been fenced off from the livestock, so it is a tree to look at from the public road, best in winter, when the bare branches show the whole shape of the trunk.",
+  "faq": [
+    {
+      "q": "How big is the Aston Oak?",
+      "a": "Its trunk is 8.25 metres round, measured at a height of 1.5 metres, by the Woodland Trust's Ancient Tree Inventory."
+    },
+    {
+      "q": "Can you visit the Aston Oak?",
+      "a": "You can see it from the public road. It stands on private farmland, so going up to the trunk needs the owner's permission."
+    },
+    {
+      "q": "How old is the Aston Oak?",
+      "a": "Nobody has recorded an age. The Ancient Tree Inventory classes it as an ancient tree, on its size and condition."
+    }
+  ],
+  "hero_tree_id": "osw_001",
+  "oldest_tree_id": "osw_001",
+  "trees": [
+    {
+      "id": "osw_001",
+      "name": "The Aston Oak",
+      "species": "Oak (Quercus sp.)",
+      "girth_cm": 825,
+      "location": {
+        "address": "Farmland at Hisland, Aston, Oswestry, Shropshire SY11",
+        "latitude": 52.83956,
+        "longitude": -3.01296,
+        "neighbourhood": "Hisland, Aston"
+      },
+      "story": "Eight and a quarter metres round, the trunk of this oak is thicker than any other in north Shropshire, as a visitor who records old trees tells it. The Woodland Trust's Ancient Tree Inventory lists it as an ancient pollard, still alive, and as a Tree of National Special Interest.\n\nIt stands in a farm field at Hisland, south-east of Oswestry. After a talk with the owner it was fenced off, to keep the grazing animals away from it.",
+      "how_to_recognise": "A short, enormously thick trunk covered in burrs, 8.25 metres round, standing by itself in a farm field.",
+      "verified_sources": [
+        "https://ati.woodlandtrust.org.uk/tree-search/tree?treeid=2627 (Woodland Trust, Ancient Tree Inventory: oak, pollard, standing and alive, ancient tree, Tree of National Special Interest, girth 8.25 m at 1.50 m, grid reference SJ3186427375, private, surveyed 27 July 2021)",
+        "A visitor's tip through the website (submission 2731) naming the tree and the farm, and their mail of 2026-12-19: it can be seen from the public highway"
+      ],
+      "official_register": {
+        "name": "Ancient Tree Inventory (Woodland Trust), record 2627",
+        "url": "https://ati.woodlandtrust.org.uk/tree-search/tree?treeid=2627"
+      },
+      "access": "Private farmland: please stay on the public road, from where the tree can be seen. Going up to it needs the owner's permission.",
+      "found_by_reader": {
+        "sighting_id": "tip-2731",
+        "date": "2026-12-21"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "register grid reference",
+        "date": "2026-12-21",
+        "note": "Ancient Tree Inventory grid reference SJ3186427375; the pin is on the tree in its field, and the best spot on the public road is not known yet, so it stays approximate."
+      },
+      "curation_status": "flagged",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/osw_001-aston-oak.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1280,
+        "height": 960,
+        "source": "contributor",
+        "contributor_user_id": "p_d9b2a1d66fd1f88e2711c9a1",
+        "sighting_id": "tip-2731",
+        "taken_month": 2,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "snow",
+        "note": "Photographed by a reader and sent through the website; viewed and approved on 2026-12-21: a huge, squat, burred oak trunk in a snowy field with a man standing beside it for scale, bare branches, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "verify_notes": "2026-12-21 session: Hidde: 'zet aston oak gewoon live'. Held no_location until then; the Ancient Tree Inventory's record 2627 lies at Hisland, 26 m from the grid reference the Shropshire record gives for Hisland Farm's field, was made by the same person who sent the tip, and its own picture shows the same squat, burred trunk alone in a field (looked at to compare, not used). Girth 8.25 m by the inventory, 8.15 m by the tip. Private ground, seen from the public highway by the sender's mail."
+    }
+  ]
+}

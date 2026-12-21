@@ -35,8 +35,8 @@ its own, recorded in data/reader-extras.json:
 
 Look before --apply (CLAUDE.md "never judged blind"): --sheet, then --leave
 for a photo that shows no tree, a duplicate, a recognisable person who did not
-ask to be shown, or a screenshot (BRIEF_READER_JUDGE.md "A screenshot waits
-for its maker's yes"). Everything else goes up: a weaker frame than the lead
+ask to be shown, or a screenshot of another app or site (BRIEF_READER_JUDGE.md "A screenshot
+is cut": their own album is cut off and goes up). Everything else goes up: a weaker frame than the lead
 is never a reason (Hidde, 2026-11-06: "we should embrace all user generated
 content").
 

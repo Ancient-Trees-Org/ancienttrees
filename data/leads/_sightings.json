@@ -21419,11 +21419,11 @@
    "extra_months": null,
    "nearest_published_m": null,
    "register": null,
-   "status": "held",
-   "why": "Photograph viewed again 2026-12-19: a huge, burred, squat oak trunk in a snowy field, a man standing beside it for scale, daylight, colour; well worth the walk. Held not_public on 2026-12-18; the sender's mail reply of 2026-12-19 says it can be seen from the public highway, so not_public no longer holds. Still no spot: no coordinate in the tip, and neither a web search nor OpenStreetMap places the farm it names. Held no_location; the standard mail asks where it stands, and their answer puts it live with the pin on the roadside viewing spot.",
+   "status": "published",
+   "why": "Live 2026-12-21 on Hidde's word: a huge, squat, burred oak trunk in a snowy field with a man standing beside it for scale, bare branches, daylight, colour.",
    "seen": "2026-12-19",
-   "judged": "2026-12-19",
-   "hold": "no_location"
+   "judged": "2026-12-21",
+   "published_as": "oswestry/osw_001"
   },
   {
    "sighting_id": "6ad89bd4-e49b-4a14-8046-5d9239a08083",
@@ -22641,7 +22641,7 @@
    "longitude": 0.0860378878191597,
    "location_kind": "placed",
    "near": null,
-   "taken_month": 12,
+   "taken_month": null,
    "photo": "p_a617f5fd22d772c79b1e7a0b/AF296952-CFD2-4DC4-91DA-C52DD7CD51F6.jpg",
    "sign_photo": null,
    "sign_file": null,
@@ -22653,11 +22653,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "held",
-   "hold": "doubt_photo",
-   "why": "Photograph viewed 2026-12-20: a broad, low-crowned veteran oak in full summer leaf on a mown green among new flats, daylight, colour; plainly special and on open ground. Held doubt_photo only: the file arrived at 1170 x 1157 px with no camera data, while the app scales every camera photo to 1600 px, so the picture on the phone was a crop of an iPhone-width (1170 px) screenshot or a saved image; summer leaf under a December send agrees. The standard mail asks whether they took it themselves (hold_reply, submission 2873); their yes puts it live the same run as a reader's tree with the hand-placed pin approximate.",
+   "status": "published",
+   "why": "Live 2026-12-21 on Hidde's word: a broad, low-crowned oak in full summer leaf on open grass, new brick flats behind it, daylight, colour.",
    "seen": "2026-12-20",
-   "judged": "2026-12-20"
+   "judged": "2026-12-21",
+   "published_as": "cambridge/cam_012"
   },
   {
    "sighting_id": "db747e84-cda5-49a6-b109-0212ac29484c",
