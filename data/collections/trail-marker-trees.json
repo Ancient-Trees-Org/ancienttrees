@@ -1,0 +1,25 @@
+{
+  "slug": "trail-marker-trees",
+  "title": "Trail Marker Trees: Bent by Hand to Point the Way",
+  "status": "published",
+  "meta_description": "Trees across North America that were bent as saplings and held down, so the grown tree would point to a ford, a trail or water.",
+  "intro": "Some old trees in North America grow with a sharp bend low on the trunk because somebody wanted them to. Indigenous people, the Comanche among them, tied young trees down so the grown tree would point the way to a river crossing, a trail or water. Plenty of trees bend on their own, after a storm or a fallen branch, so a bend alone proves nothing. Every tree here has been looked at by people who know marker trees: a tribal council, a city's heritage register, or marker tree experts who came to see it.",
+  "entries": [
+    {
+      "city_slug": "dallas",
+      "tree_id": "dal_010",
+      "note": "The Comanche Nation Tribal Elder Council recognised this pecan in 2013. Its trunk runs along the ground for about 7.5 metres before it turns upwards, and a Dallas arborist reads the scars on it as marks of the yucca rope that held it down. It stands by California Crossing, a shallow ford on the Elm Fork of the Trinity River used by Native Americans, settlers and Gold Rush travellers in 1849."
+    },
+    {
+      "city_slug": "fort-worth",
+      "tree_id": "ftw_027",
+      "note": "In 2014 the Texas Historic Tree Coalition took samples from this live oak, and a report was to go to tribal leaders in Oklahoma. The City of Fort Worth lists it as a marker tree, bent while young by Indigenous groups such as the Comanche. Its trunk points toward a deep bend in the Trinity River that now lies under the water of Lake Worth."
+    },
+    {
+      "city_slug": "chicago",
+      "tree_id": "chi_065",
+      "note": "The trustees of Union Ridge Cemetery say this bur oak was bent over as a sapling and held there. Trail marker tree experts and Native American visitors who came to see it judged that it was bent more than 200 years ago to point to something, though not in the way the Native Americans of this area shaped their trees. It stands among the old bur oaks of the cemetery's original section, where the first burial was in 1841."
+    }
+  ],
+  "seo_title": "Trail Marker Trees You Can Visit"
+}

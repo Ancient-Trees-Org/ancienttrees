@@ -6,7 +6,7 @@ import TreeCard from "../../components/TreeCard.astro";
 import { TREE_ACTIONS_JS } from "../../lib/tree-actions-js";
 import Breadcrumbs from "../../components/Breadcrumbs.astro";
 import { cityIsRenderable, treeSlugsForCity, type CityEntry, renderableTrees } from "../../lib/trees";
-import { rankedBands } from "../../lib/collection-rank";
+import { rankedBands, webCollectionEntries } from "../../lib/collection-rank";
 import { usablePhoto, imgSrcset } from "../../lib/images";
 import { breadcrumbSchema, ldScript, SITE_SCHEMA, BASE_URL } from "../../lib/schema";
 import { fitTitle } from "../../lib/title";
@@ -59,7 +59,7 @@ const grouped = new Map<string, typeof coll.data.entries>();
 if (!coll.data.generated) {
   // Group entries by city, preserving first-appearance order (matches
   // Python's dict insertion-order grouping, not the global city-list order).
-  for (const e of coll.data.entries) {
+  for (const e of webCollectionEntries(coll, citiesBySlug)) {
     if (!grouped.has(e.city_slug)) grouped.set(e.city_slug, []);
     grouped.get(e.city_slug)!.push(e);
   }

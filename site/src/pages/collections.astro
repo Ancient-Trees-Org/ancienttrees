@@ -11,7 +11,7 @@ import { fitTitle } from "../lib/title";
 import { byCityListOrder, exploreCities } from "../lib/city-order";
 import { isNoindexed } from "../lib/noindex";
 import { browseCard, collectionFace } from "../lib/browse-card";
-import { collectionEntries } from "../lib/collection-rank";
+import { webCollectionEntries } from "../lib/collection-rank";
 
 const allCities = (await getCollection("cities")).filter(cityIsRenderable);
 const citiesBySlug = new Map(allCities.map((c) => [c.id, c]));
@@ -29,7 +29,7 @@ const crumbItems: [string, string | null][] = [["Home", BASE_URL], ["Collections
 // collection actually holds. Reading the file's own array printed "0 trees, 0
 // cities" on four cards, under a placeholder where a photograph should be.
 const cards = collections.map((c) => {
-  const entries = collectionEntries(c, citiesBySlug);
+  const entries = webCollectionEntries(c, citiesBySlug);
   const nCities = new Set(entries.map((e) => e.city_slug)).size;
   return browseCard(
     `/collections/${c.data.slug}`,

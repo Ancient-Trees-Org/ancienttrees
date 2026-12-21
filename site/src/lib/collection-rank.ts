@@ -385,3 +385,19 @@ export function collectionEntries(
     city_slug: r.citySlug, tree_id: r.tree.id, note: r.note,
   }));
 }
+
+/**
+ * The entries a WEBSITE page can show: collectionEntries() without the trees
+ * that have no web page (app-only, ./app-first). The app feed keeps them, and
+ * filters on its own feed trees. Without this a curated collection naming an
+ * app-only tree crashed its page and printed a count the page did not show.
+ */
+export function webCollectionEntries(
+  coll: CollectionLike,
+  citiesBySlug: Map<string, CityEntry>,
+): { city_slug: string; tree_id: string; note: string }[] {
+  return collectionEntries(coll, citiesBySlug).filter((e) => {
+    const city = citiesBySlug.get(e.city_slug);
+    return !!city && renderableTrees(city).some((t) => t.id === e.tree_id);
+  });
+}
