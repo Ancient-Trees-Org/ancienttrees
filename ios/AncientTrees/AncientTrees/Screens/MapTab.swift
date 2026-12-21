@@ -1128,7 +1128,9 @@ struct MapTab: View {
         together = .init(token: o.token, treeId: o.tree.id,
                          you: o.you.map { .init(latitude: $0.lat, longitude: $0.lng) },
                          tree: .init(latitude: o.tree.lat, longitude: o.tree.lng),
-                         card: firstCard(o).height) {
+                         // Not known where you are: the "Location off" chip (44, 12 off
+                         // the sheet) stands over the map there.
+                         card: firstCard(o).height + (o.you == nil ? 56 : 0)) {
             guard free() else { return }
             opened = o
             selected = o.tree

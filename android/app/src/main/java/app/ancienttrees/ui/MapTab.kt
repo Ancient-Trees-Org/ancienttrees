@@ -539,7 +539,9 @@ fun MapTab(
         // A moment on your own place first, or the two moves read as one jump.
         if (o.you != null) kotlinx.coroutines.delay(500)
         if (!free()) return@LaunchedEffect
-        together = app.ancienttrees.map.Together(o.tree.id, o.you, Here(o.tree.lat, o.tree.lng), firstCard(o).first + navBottom) {
+        // Not known where you are: the "Location off" chip (44, 12 off the sheet) stands over the map there.
+        val chip = if (o.you == null) with(density) { 56.dp.toPx() } else 0f
+        together = app.ancienttrees.map.Together(o.tree.id, o.you, Here(o.tree.lat, o.tree.lng), firstCard(o).first + navBottom + chip) {
             free().also { yes ->
                 if (yes) {
                     opened = o

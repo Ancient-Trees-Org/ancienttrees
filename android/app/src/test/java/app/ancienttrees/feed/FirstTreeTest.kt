@@ -82,6 +82,10 @@ class FirstTreeTest {
         }
         // Next door the map stays at the streets; a tree alone stands wider.
         assertEquals(13.2, TogetherShot.of(Here(52.0, 5.0), Here(52.0, 5.0001), 402.0, height, top, bottom, card, 1.0).zoom, 0.0)
+        // A small phone: the pin (51) clear of the chips above and the "Location off" chip below, 70 apart.
+        val low = TogetherShot.of(null, Here(52.0, 5.0), 360.0, 640.0, 126.0, 80.0, 640.0 - 126 - 70, 1.0)
+        val at = 126.0 + (640.0 - 126 - 80) / 2 + (y(low.lat) - y(52.0)) * 512 * 2.0.pow(low.zoom) / (2 * PI)
+        assertTrue("$at", at in 126 + 25.5..126 + 70 - 25.5)
         assertEquals(11.0, TogetherShot.of(null, Here(52.0, 5.0), 402.0, height, top, bottom, card, 1.0).zoom, 0.0)
     }
 

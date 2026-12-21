@@ -203,7 +203,8 @@ object TogetherShot {
         val from = you ?: tree
         val stripTop = top + above
         val stripWidth = max(80.0, width - 96)
-        val stripHeight = max(40.0, height - top - card - above - below)
+        // A pin alone goes to the middle of whatever is free.
+        val stripHeight = max(if (you == null) 0.0 else 40.0, height - top - card - above - below)
         val across = kotlin.math.abs(from.lng - tree.lng) * PI / 180
         val down = kotlin.math.abs(y(from.lat) - y(tree.lat))
         val free = min(

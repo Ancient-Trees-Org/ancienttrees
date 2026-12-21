@@ -543,7 +543,8 @@ struct TreeMap: UIViewRepresentable {
         let north = both.you.map { both.tree.latitude > $0.latitude } ?? true
         let above: CGFloat = north ? 36 : 20, below: CGFloat = north && both.you != nil ? 20 : 36
         let strip = CGRect(x: 48, y: inset.top + above, width: max(80, size.width - 96),
-                           height: max(40, size.height - inset.top - both.card - above - below))
+                           // A pin alone goes to the middle of whatever is free.
+                           height: max(both.you == nil ? 0 : 40, size.height - inset.top - both.card - above - below))
         let you = both.you ?? both.tree
         let (centre, zoom) = fit(
             sw: .init(latitude: min(you.latitude, both.tree.latitude), longitude: min(you.longitude, both.tree.longitude)),
