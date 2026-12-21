@@ -412,14 +412,6 @@
       },
       "photos": [
         {
-          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446773354/large.jpeg",
-          "license": "CC0",
-          "attribution": "bobcat-otter, iNaturalist",
-          "status": "approved",
-          "width": 771,
-          "height": 1024
-        },
-        {
           "url": "https://ancienttrees.app/photos/lis_009-the-paineira-of-jardim-alfredo-keil-88be6f18.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
           "attribution": null,
@@ -552,15 +544,6 @@
           "contributor_user_id": "p_88a1eaab63985ccb12452255",
           "sighting_id": "84f56d2f-080e-4edb-981f-d9be65ead7ac",
           "note": "Photographed by a reader and sent through the app (2026-12-10); a viewing pass approved it on 2026-12-10: The whole dragon tree in daylight from the path, its forked branches and blue-green blade rosettes with fruit clusters, bench and lamp post beside it; plainly this trunk, sent 16 m from our pin. Species seen: stiff blue-green sword blades in dense rosettes at the tips of repeatedly forking smooth grey branches, orange fruit clusters: Dracaena draco. Fits the description: a trunk forking into a tight umbrella of blades among the garden's palms and shrubs, white statue behind, as the recognition line says.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Lisbon%2C_Jardim_da_Estrela%2C_Canary_Islands_dragon_tree.JPG",
-          "license": "CC BY 4.0",
-          "attribution": "Dguendel, via Wikimedia Commons",
-          "status": "approved",
-          "width": 2764,
-          "height": 1843,
-          "taken_month": 1
         }
       ]
     },
@@ -1338,15 +1321,6 @@
       "girth_cm": 475,
       "how_to_recognise": "You can recognise it by a crown nearly 14 metres across on a trunk barely 6.2 metres tall, wider than it is high. It stands in the Quinta Conde dos Arcos park in Olivais, near the old palace.",
       "photos": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Olivais_-_%C3%81rvore_isolada_em_Quinta_do_Conde_D%60Arcos_-_2025-10-15_18-55-11_001.jpeg",
-          "license": "CC BY-SA 4.0",
-          "attribution": "DiogoBaptista, via Wikimedia Commons",
-          "status": "approved",
-          "width": 4032,
-          "height": 3024,
-          "taken_month": 7
-        },
         {
           "url": "https://ancienttrees.app/photos/lis_030-the-dragon-tree-of-quinta-conde-dos-arcos-ef0d9ead.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",

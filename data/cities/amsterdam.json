@@ -120,15 +120,6 @@
       },
       "photos": [
         {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/2025_Leidsebosje%2C_Asd%2C_dikke_plataan_noord_%28A%29.jpg",
-          "license": "CC0 1.0",
-          "attribution": "Ceescamel, Wikimedia Commons",
-          "status": "approved",
-          "width": 3468,
-          "height": 4624,
-          "taken_month": 7
-        },
-        {
           "url": "https://ancienttrees.app/photos/ams_002-the-leidsebosje-planes-ecbf8b3f.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
           "attribution": null,

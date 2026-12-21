@@ -248,15 +248,6 @@
       },
       "photos": [
         {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Argyle-street-ash-tree-glasgow-tree-of-the-year.jpg",
-          "license": "CC BY-SA 4.0",
-          "attribution": "Talesfromthecanopy, via Wikimedia Commons",
-          "status": "approved",
-          "width": 4000,
-          "height": 2250,
-          "taken_month": 9
-        },
-        {
           "url": "https://ancienttrees.app/photos/gla_005-the-argyle-street-ash-c62d8c77.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
           "attribution": null,

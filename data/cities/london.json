@@ -87,15 +87,6 @@
           "note": "Photographed by a reader and sent through the app (2026-11-14); a viewing pass approved it on 2026-11-15: A reader standing under a big spreading yew in a churchyard, tombs and path beside it, in daylight; tagged in the app 18 m from our pin. Species seen: yew: flat dark needles in two rows, red arils, dense spreading crown. Fits the description: a large old yew in a churchyard beside graves and a path, as at St Andrew's, Totteridge.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
         },
         {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Totteridge_Yew%2C_St_Andrew%27s_church%2C_Totteridge.jpg",
-          "license": "CC BY-SA 4.0",
-          "attribution": "Philafrenzy, via Wikimedia Commons",
-          "status": "approved",
-          "width": 3723,
-          "height": 3438,
-          "taken_month": 7
-        },
-        {
           "url": "https://ancienttrees.app/photos/lon_001-the-totteridge-yew-bb69be6b.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
           "attribution": null,
@@ -601,15 +592,6 @@
       "location_precision": "confirmed",
       "how_to_recognise": "You can recognise it by the small Great Trees of London plaque at its foot, which calls it simply the oldest plane in London. It stands at Barn Elms, on the edge of the land beside the London Wetland Centre.",
       "photos": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Barney_of_Barn_Elms_plane_tree_2026-05-06.jpg",
-          "license": "CC BY 4.0",
-          "attribution": "Matt Brown, via Wikimedia Commons",
-          "status": "approved",
-          "width": 4032,
-          "height": 3024,
-          "taken_month": 5
-        },
         {
           "url": "https://ancienttrees.app/photos/lon_008-barney-the-plane-9c93b205.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
@@ -1329,15 +1311,6 @@
           "season_seen": "bare"
         },
         {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Brockwell_Oak_%2810%29.jpg",
-          "license": "CC BY-SA 4.0",
-          "attribution": "Hopefully Acceptable Username, via Wikimedia Commons",
-          "status": "approved",
-          "width": 4032,
-          "height": 3024,
-          "taken_month": 5
-        },
-        {
           "url": "https://ancienttrees.app/photos/lon_026-the-brockwell-oak-ad2b3c75-x1.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
           "attribution": null,
@@ -1512,17 +1485,6 @@
         "taken_month_basis": "not the photo's date: the app sent month 11, but the photograph shows spring leaf and flowers, so it was the day it was sent; filed by what it shows (season_seen), 2026-12-08"
       },
       "photos": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Gunnersbury_Park%2C_Black_Mulberry.jpg",
-          "license": "CC BY-SA 4.0",
-          "attribution": "AndyScott, via Wikimedia Commons",
-          "status": "approved",
-          "approved_by": "viewing pass",
-          "approved_on": "2026-10-16",
-          "width": 3000,
-          "height": 2250,
-          "taken_month": 6
-        },
         {
           "url": "https://ancienttrees.app/photos/lon_030-the-gunnersbury-park-black-mulberry-1894f450.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
@@ -2136,16 +2098,6 @@
         "season_seen": "turning"
       },
       "photos": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/George_Green_Sweet_Chestnut_%2811%29.jpg",
-          "license": "CC BY-SA 4.0",
-          "attribution": "Hopefully Acceptable Username",
-          "attribution_url": "https://commons.wikimedia.org/wiki/File:George_Green_Sweet_Chestnut_(11).jpg",
-          "status": "approved",
-          "width": 4032,
-          "height": 3024,
-          "taken_month": 11
-        },
         {
           "url": "https://ancienttrees.app/photos/lon_043-the-george-green-sweet-chestnuts-1acc3d6c.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",

@@ -68,17 +68,6 @@
       },
       "photos": [
         {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Ch%C3%AAne_Vierge_-_Viroflay_%28FR78%29_-_2025-05-01_-_2.jpg",
-          "license": "CC BY-SA 4.0",
-          "attribution": "Chabe01, via Wikimedia Commons",
-          "status": "approved",
-          "approved_by": "viewing pass",
-          "approved_on": "2026-10-19",
-          "width": 4284,
-          "height": 5239,
-          "taken_month": 5
-        },
-        {
           "url": "https://ancienttrees.app/photos/vir_001-ch-ne-de-la-vierge-viroflay-5c0b2a94.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
           "attribution": null,

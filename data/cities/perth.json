@@ -83,15 +83,6 @@
       },
       "photos": [
         {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Gija_Jumula.jpg",
-          "license": "CC BY-SA 4.0",
-          "attribution": "Martinvl, via Wikimedia Commons",
-          "status": "approved",
-          "width": 5184,
-          "height": 3456,
-          "taken_month": 9
-        },
-        {
           "url": "https://ancienttrees.app/photos/per_001-gija-jumulu-6317ae79.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
           "attribution": null,
