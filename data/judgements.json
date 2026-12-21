@@ -226,6 +226,50 @@
    "agreed": null
   },
   {
+   "id": "sight:2fadeb9f-0299-4ca8-9ea3-6ce75745372f",
+   "seen": "2026-12-21",
+   "kind": "photo of a tree we map",
+   "tree": "The Winnie the Pooh Oak",
+   "city": "Ellesmere",
+   "species": "Oak (Quercus sp.)",
+   "photo": "out/sightings/2fadeb9f-0299-4ca8-9ea3-6ce75745372f.jpg",
+   "reader_note": "Photograph sent from this tree’s page on the website. The position on this row is the tree’s own published coordinate, not a device fix, and is not evidence about the pin. Its date is when it was sent; the file carried none.",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Oak (Quercus sp.)"
+   },
+   "verdict": "reject",
+   "reason": "duplicate: a news-site screenshot round the same posed photograph that already leads the page",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:8dc107f6-2ec3-4d9b-8240-d2f1d14b4f60",
+   "seen": "2026-12-21",
+   "kind": "photo of a tree we map",
+   "tree": "The Winnie the Pooh Oak",
+   "city": "Ellesmere",
+   "species": "Oak (Quercus sp.)",
+   "photo": "out/sightings/8dc107f6-2ec3-4d9b-8240-d2f1d14b4f60.jpg",
+   "reader_note": "Photograph sent from this tree’s page on the website. The position on this row is the tree’s own published coordinate, not a device fix, and is not evidence about the pin. Its date is the photograph’s own date.",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Oak (Quercus sp.)"
+   },
+   "verdict": "hold",
+   "reason": "a fine autumn view of the oak; no part of the trunk can be matched to the posed lead, which it would replace, so Hidde is asked in the digest whether it is the same trunk",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:68968c05-1418-4111-9c9b-55146d5ea909",
    "seen": "2026-12-20",
    "kind": "a tree we do not map",

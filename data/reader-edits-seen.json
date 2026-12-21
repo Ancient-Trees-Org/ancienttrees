@@ -7918,14 +7918,13 @@
    }
   },
   "f0f0f0f0-0000-4000-8000-000000002729": {
-   "edit_since": "2026-12-21T14:16:25",
-   "seen_at": "2026-12-18T12:06:14",
+   "seen_at": "2026-12-21T14:18:48",
    "tree": "ellesmere/ell_001",
    "values": {
     "age": "about 350 years, by a reader's estimate",
     "girth_cm": 470,
-    "lat": 52.905721,
-    "lng": -2.900584,
+    "lat": 52.911165,
+    "lng": -2.905672,
     "months": [
      12
     ],

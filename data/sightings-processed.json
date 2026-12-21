@@ -12971,6 +12971,18 @@
    "lon": -2.900584,
    "extras": 0,
    "pin_checked": "2026-12-21"
+  },
+  "2fadeb9f-0299-4ca8-9ea3-6ce75745372f": {
+   "outcome": "rejected",
+   "date": "2026-12-21",
+   "tree_id": "ell_001",
+   "reason": "duplicate: a screenshot of a news website (headline, byline, share buttons round it) whose picture is the same posed photograph that already leads this page; nothing new of the tree."
+  },
+  "8dc107f6-2ec3-4d9b-8240-d2f1d14b4f60": {
+   "outcome": "held",
+   "date": "2026-12-21",
+   "tree_id": "ell_001",
+   "reason": "A full view of a broad oak in autumn colour on a roadside verge with a rainbow; daylight, colour, the whole tree in frame. It would lead over the posed stand-in, but neither my look nor the blind look can name a part of the trunk seen in both this photo and the page's posed lead (people hide most of"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
