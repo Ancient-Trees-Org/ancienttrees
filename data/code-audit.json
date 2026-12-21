@@ -2331,8 +2331,10 @@
    "file": "site/src/lib/signin-js.ts",
    "summary": "On an iPhone the sign-in sheet's Open in the app opened the first tree on the page (General Sherman from the home page) instead of the tree or city the person was at",
    "first_seen": "2026-12-21",
-   "status": "open",
-   "found_by": "hidde"
+   "status": "fixed",
+   "found_by": "hidde",
+   "test": "scripts/pagecheck.py walk_open_in_app",
+   "fixed_in": "9ec2c0db6"
   }
  ]
 }
