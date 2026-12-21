@@ -4852,6 +4852,23 @@
    },
    "tree": "los-angeles/lax_033"
   },
+  "db747e84-cda5-49a6-b109-0212ac29484c": {
+   "extras": {
+    "1": {
+     "date": "2026-12-21",
+     "file": "mel_029-the-plane-avenue-of-carlton-gardens-db747e84-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the row of mottled grey plane trunks",
+     "in_new": "the trunks of one row along the path, a park lamp among them",
+     "in_old": "the left-hand row along the path, a park lamp among its trunks"
+    }
+   },
+   "tree": "melbourne/mel_029"
+  },
   "db821ae5-9c30-4722-8d1b-d4a660ff7f07": {
    "extras": {
     "1": {

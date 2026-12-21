@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-21 reader judge: the plane avenue of Carlton Gardens is live in Melbourne
+
+- New: **The Plane Avenue of Carlton Gardens** (melbourne/mel_029, sighting db747e84). It went live with both of the reader's photographs. The lead photo looks down the double row of planes to the fountain and the Royal Exhibition Building. The second shows one row from the lawn. The photo's GPS fix is on the path, so the pin is confirmed. The National Trust register (trusttrees.org.au) lists the avenue: planted by the trustees 1878 to 1880, 30 m tall in 2010. The sources disagree on how many trees it has (36, 50, 26), so the page gives no number. Titles are in all seven languages, and season is set to `green` on both photos.
+- Nothing else was waiting: no queued photographs, reports, note checks, reader edits, copyright notices or unjudged feedback. `reader_backlog.py --unjudged` was empty at the start and at the end.
+
 ## 2026-12-20 night run, eighth attempt: nothing to take
 
 - Pulled, no claims standing, 0 READY leads, own research paused, `enrich.py --next` and `recognise.py --stuck` empty. pagegaps names only unknown-species rows and one Sydney park page (strict cut keeps it out of Google). The one red in health.py is the open Perth tree-count row, which waits for the reader to confirm the fix. Shipped 0 trees.

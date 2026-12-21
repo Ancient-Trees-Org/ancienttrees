@@ -1461,6 +1461,80 @@
           "season_seen": "green"
         }
       ]
+    },
+    {
+      "id": "mel_029",
+      "name": "The Plane Avenue of Carlton Gardens",
+      "species": "London Plane (Platanus x acerifolia)",
+      "age_estimate": "planted 1878 to 1880, by the National Trust register",
+      "age_min": 145,
+      "age_max": 148,
+      "age_basis": "source",
+      "location": {
+        "address": "Carlton Gardens, the north-south path from Victoria Street to the Royal Exhibition Building, Carlton VIC 3053",
+        "latitude": -37.8065633333333,
+        "longitude": 144.971175,
+        "neighbourhood": "Carlton"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "db747e84-cda5-49a6-b109-0212ac29484c",
+        "moved_m": 0,
+        "date": "2026-12-21",
+        "note": "The pin marks where a reader stood on the avenue to photograph it; the photograph was checked to show it."
+      },
+      "how_to_recognise": "The double row of tall planes on the long lawn and paths running north from Victoria Street, their crowns meeting overhead and the fountain and the dome of the Royal Exhibition Building at the far end.",
+      "access": "Free. Carlton Gardens is a public park, open at all hours.",
+      "story": "The trustees of Carlton Gardens planted this avenue of London planes between 1878 and 1880, in the same years the Royal Exhibition Building and its great fountain went up at the end of it. The National Trust's register calls it an outstanding avenue. The planes line both sides of the north-south path from Victoria Street, frame the fountain and lead the eye to the building, which is now a World Heritage site. When the Trust measured them in 2010 the trees stood about 30 metres tall.",
+      "verified_sources": [
+        "https://trusttrees.org.au/tree/VIC/Carlton/Victoria_Street (National Trust of Australia, Register of Significant Trees: avenue of London planes, Platanus x acerifolia, either side of the north-south path between Victoria Street and the Royal Exhibition Building; planted by the Trustees 1878 to 1880; height 30 m, diameter 0.9 m, measured 2010-11-21; classified 2014-07-15; access unrestricted)",
+        "https://vhd.heritagecouncil.vic.gov.au/places/71404 (Victorian Heritage Database, Platanus x acerifolia: the grand avenue of plane trees framing the Exhibition Building dome)",
+        "A reader's photograph and GPS fix, sent to Ancient Trees through the app 2026-12-21 (sighting db747e84)"
+      ],
+      "official_register": {
+        "name": "National Trust of Australia (Victoria), Register of Significant Trees",
+        "url": "https://trusttrees.org.au/tree/VIC/Carlton/Victoria_Street"
+      },
+      "height_m": 30,
+      "found_by_reader": {
+        "sighting_id": "db747e84-cda5-49a6-b109-0212ac29484c",
+        "date": "2026-12-21"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-21 reader judge: sent by a reader through the app (db747e84-cda5-49a6-b109-0212ac29484c). Photograph viewed: looking north up the lawn between two rows of tall planes, their crowns meeting overhead, the fountain and the Royal Exhibition Building at the far end, summer daylight, colour. A second photograph from the lawn beside one row goes through reader_extras. The reader's own figures: name 'An Avenue of Trees in Melbourne', species 'London Plane', age '140', girth 90 cm (matches the register's 0.9 m diameter, so not used as a girth). The count differs between sources: the Trust's statement says 36 planes, its summary box 50, the Victorian Heritage Database 26; the page gives no number. The avenue is one collectible point: the avenue is the destination, seen from the path between the rows. Published under the closed list for a reader's tree (Hidde, 2026-11-17).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/mel_029-the-plane-avenue-of-carlton-gardens.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "green",
+        "source": "contributor",
+        "contributor_user_id": "p_5ad3b6676edab0c30c98329c",
+        "sighting_id": "db747e84-cda5-49a6-b109-0212ac29484c",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-21, through the app); viewed and approved on 2026-12-21: looking north up the lawn between two rows of tall planes, their crowns meeting overhead, the fountain and the Royal Exhibition Building at the far end, summer daylight, colour. Not an open licence: ask before reuse elsewhere."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/mel_029-the-plane-avenue-of-carlton-gardens-db747e84-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_5ad3b6676edab0c30c98329c",
+          "sighting_id": "db747e84-cda5-49a6-b109-0212ac29484c-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-21 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "green"
+        }
+      ]
     }
   ]
 }
