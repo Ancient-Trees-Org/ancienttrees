@@ -35,6 +35,22 @@
     "species": null
    }
   },
+  "00f8f529-493a-4598-a1ce-6404c98aafb9": {
+   "seen_at": "2026-12-21T13:33:08",
+   "tree": "oakville/okv_002",
+   "values": {
+    "age": "270",
+    "girth_cm": null,
+    "lat": 43.41438,
+    "lng": -79.746422,
+    "months": [
+     12
+    ],
+    "name": "Bronte White Oak",
+    "note": "3cb3898fcc3ac164",
+    "species": "White Oak"
+   }
+  },
   "00fd8d2f-72a7-44c8-9d4a-7f1eb5380462": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "tilaran/tlr_001",
