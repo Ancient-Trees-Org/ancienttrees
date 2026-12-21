@@ -335,11 +335,55 @@ def reader_addresses(ids):
         return None
 
 
+def is_reply(r):
+    """Did this send answer something they wrote? In their thread
+    (in_reply_to, a "(reply)" outlet, a "Re:" subject), or a mail Hidde typed
+    himself. An automatic mail (an invitation, a
+    congratulation, a fixed-mail) is not an answer."""
+    subj = (r.get("subject") or "").strip().lower()
+    return bool(r.get("in_reply_to") or "(reply)" in (r.get("outlet") or "")
+                or subj.startswith("re:") or r.get("batch") == HAND)
+
+
+def went(rows, to, subjects, made, tags, reply):
+    """{address or "subject:...": day} for what a draft names and the log holds.
+
+    A REPLY draft counts only an answer (is_reply) or its own batch: on
+    2026-12-21 six replies drafted the day the automatic "Ambassador for
+    London?" went to the same people read as sent, and nobody had answered."""
+    out = {}
+    for r in rows:
+        if not isinstance(r, dict):
+            continue
+        day, tagged = (r.get("date") or "")[:10], str(r.get("batch") or "") in tags
+        if not tagged and (day < made or (reply and not is_reply(r))):
+            continue
+        a, s = (r.get("to") or "").lower(), norm_subject(r.get("subject"))
+        if a in to:
+            out.setdefault(a, day)
+        if s in subjects:
+            out.setdefault("subject:" + s, day)
+    return out
+
+
+def is_copy(rows, address, subject, when):
+    """Is this message in his Sent folder one the log already holds? Same
+    address, within a day (Gmail dates in UTC, the log in local time), and the
+    same subject AS WRITTEN: his own "Re: X" on the day a script sent "X" is
+    his answer, not a copy of it (2026-12-21). A logged row without a subject
+    still counts as the same mail."""
+    def flat(x):
+        return " ".join((x or "").lower().split())
+    day = datetime.date.fromisoformat(when)
+    near = {(day + datetime.timedelta(days=k)).isoformat() for k in (-1, 0, 1)}
+    return any(isinstance(r, dict) and (r.get("to") or "").lower() == address
+               and (r.get("date") or "")[:10] in near
+               and flat(r.get("subject")) in ("", flat(subject)) for r in rows)
+
+
 def reply_in_log(rows, address, made):
     """The day of a reply to `address` in the send log on or after `made`:
-    a mail in their thread (in_reply_to, a "(reply)" outlet, a "Re:" subject)
-    or a contributor reply. Automatic mails (congratulations, fixed-mails)
-    are not an answer to what they wrote, so they do not count."""
+    see is_reply()."""
     days = []
     for r in rows:
         if not isinstance(r, dict) or (r.get("to") or "").lower() != address:
@@ -347,9 +391,9 @@ def reply_in_log(rows, address, made):
         d = (r.get("date") or "")[:10]
         if d < made:
             continue
-        subj = (r.get("subject") or "").strip().lower()
-        if (r.get("in_reply_to") or "(reply)" in (r.get("outlet") or "")
-                or subj.startswith("re:") or r.get("batch") == "contributor-reply"):
+        # A contributor reply answers the submission itself, which is what a
+        # reader draft is about; to somebody's mail it is no answer (went()).
+        if is_reply(r) or r.get("batch") == "contributor-reply":
             days.append(d)
     return min(days) if days else None
 
@@ -372,8 +416,6 @@ def main():
     open_ = {k: v for k, v in drafts.items() if v.get("to") or v.get("subjects")}
     since = min([v["made"] for v in open_.values()] or [datetime.date.today().isoformat()])
 
-    seen = [((r.get("to") or "").lower(), norm_subject(r.get("subject")), (r.get("date") or "")[:10],
-             str(r.get("batch") or "")) for r in rows if isinstance(r, dict)]
     added, box = 0, None
     if "--no-mail" not in sys.argv:
         want_to = {a for v in open_.values() for a in v.get("to", [])}
@@ -391,21 +433,10 @@ def main():
                 print("(Sent folder not read: %s)" % e)
         finally:
             signal.alarm(0)
-        # Every script send through Gmail leaves a copy in Sent too, dated in
-        # UTC where the log has the local day: a copy within a day of a logged
-        # row to the same address is that row, not a second mail.
-        logged = {(a, d) for a, _, d, _ in seen}
-
-        def near(a, when):
-            day = datetime.date.fromisoformat(when)
-            return any((a, (day + datetime.timedelta(days=k)).isoformat()) in logged
-                       for k in (-1, 0, 1))
         for a, subj, when in box or []:
-            if not near(a, when):
+            if not is_copy(rows, a, subj, when):
                 rows.append({"date": when, "to": a, "outlet": "sent by hand", "subject": subj,
                              "batch": HAND})
-                logged.add((a, when))
-                seen.append((a, norm_subject(subj), when, HAND))
                 added += 1
         if added:
             with open(SENT, "w", encoding="utf-8") as fh:
@@ -436,13 +467,12 @@ def main():
             continue
         # scan() skips drafts past DAYS, whose rows then carry no tags.
         tags = set(v.get("tags") or batch_tags(os.path.join(ROOT, rel)))
-        for a, s, d, b in seen:
-            if d < made and b not in tags:
-                continue
-            if a in to and a not in sent:
-                sent[a] = d
-            if s in subjects and ("subject:" + s) not in sent:
-                sent["subject:" + s] = d
+        reply = os.path.basename(rel).startswith("reply-")
+        found = went(rows, to, subjects, made, tags, reply)
+        if reply:
+            sent.clear()  # read from the log every time, so a wrong yes does not stay
+        for k, d in found.items():
+            sent.setdefault(k, d)
         if to:
             n = sum(1 for a in to if a in sent)
             total = len(to)
