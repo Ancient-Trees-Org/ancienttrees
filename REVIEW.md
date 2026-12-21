@@ -19,7 +19,14 @@ Severities: **BLOCKER** (the site is wrong or broken; runs treat as rung 2),
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
-## 2026-12-20
+## 2026-12-21
+
+Monday (UTC): the corpus-rot audit (6) and the English copy reading (6b) were NOT done in this run; the last seven days' copy changes were not read. Last 24 hours: reader-judge commits (Wall Fig of Bolar mlr_004 live in Mangaluru), digest, night-run logs; no site or app source changed. Built Mangaluru: no em dashes or banned words; the new tree's story states no unsourced fact, pin from the photograph's GPS, access line honest.
+- WARN site/dist/collections/ancient-oaks-of-europe.html and europes-most-remarkable-yews.html: "every coordinate verified" still on the page; about a third of pins are approximate. Hard rule 2 (faked precision). Standing since 2026-12-15, sixth day.
+- WARN data/cities/denver.json dnv_001 (Shakespeare Elm): species still "Wych Elm (Ulmus glabra)" while the story doubts the species. Standing since 2026-12-18.
+- NOTE data/cities/mangaluru.json: mlr_004 `found_by_reader.date` is 2026-12-21 while the sighting was sent the same night; fine, only noting the city's status is still `needs_curation` with four reader trees and no source for any.
+- NOTE APP explore.png (SE, Discover): "Trending this month" shows ranks 1 to 3 on the left with a second column (ranks 4 to 6) clipped at the right edge, so a reader sees a photo and a stray "4", "5", "6" with no title until they scroll sideways. Titles truncate ("The Totteridge Y...", "Santa María del T..."). Look only; for a session.
+- Read fine: feed, feedback sign-in sheet, map-bar ("21 trees"), map-full, map-pin (Łódź card); no clipped photos or false counts.
 
 Sunday, no Monday duties. Last 24 hours: reader-judge commits (Harpeth Hills oak live in Nashville, Old Kennett red oak in Chadds Ford), night-run logs, a digest, photo copies; no site or copy source changed. Built Nashville, Chadds Ford and home: no em dashes or banned words. The new Harpeth Hills Oak page builds, its story attributes the girth to a visitor, pin honestly approximate.
 - WARN site/dist/collections/ancient-oaks-of-europe.html and europes-most-remarkable-yews.html: "every coordinate verified" still on the page, and the app's collection screen shows the same sentence (collection.png, ancient oaks). About a third of pins are approximate. Hard rule 2 (faked precision). Standing since 2026-12-15, fifth day.
