@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-21 night run (second attempt, same window): shelf checked, nothing to write
+
+- No claims stood. `leads.py --ready` 0; `passcheck.py --pending` shows only stale research files, id collisions with live trees (not touched, hard rule 3) and one unwritten tree each in taiwan and wexford, under the six-candidate minimum. `prepare.py --status`: enrich nothing to do, own research paused, the one queued photo (lon_001) is the reader judge's.
+- Fixed two rebase conflicts on pull (a timestamp in reader-edits-seen.json, both LOG entries kept). Nothing published.
+
 ## 2026-12-21 reader judge: nothing from readers, one demo photo of ours rejected
 
 - No reader's tree, photograph, report, note check, edit, feedback or copyright notice waited. `reader_backlog.py --unjudged` was empty at the start and the end.
