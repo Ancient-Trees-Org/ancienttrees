@@ -62,7 +62,7 @@ interface Props {
    * so it must not look like a link (lib/place-line.ts placeDistrict). */
   district?: string | null;
   /** After the city under the name: its page, or the map on that country when
-   * it has none. Absent on the translated pages, which have no country pages. */
+   * it has none (always the map on a translated page). */
   country?: string | null;
   countryUrl?: string | null;
   cityName: string;

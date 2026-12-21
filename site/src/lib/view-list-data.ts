@@ -8,6 +8,7 @@ import { getCollection } from "astro:content";
 import { cityIsRenderable, renderableTrees, slugify, cityIsOnMap, mapTrees, treeHasPage, feedTreesOf } from "./trees";
 import { highlightRanks } from "./highlights";
 import { placeHasPage } from "./place-page";
+import { countryInLanguage } from "./countries";
 import { ageShort } from "./age-short";
 import { SPECIES_ICONS, speciesIconKey } from "./species-icons";
 import { speciesCommon, COUNTRY_MIN_CITIES } from "./species";
@@ -127,6 +128,8 @@ async function buildViewListData(lang: string): Promise<ViewListData> {
       h: web > 0 && placeHasPage(e.id, web) ? cityHref(e.id) : "",
       ...(placeHasAmbassador(e.id) ? { a: 1 } : {}),
     };
+    const own = countryInLanguage(e.data.country, lang);
+    if (own !== e.data.country) (listData.countryNames ??= {})[e.data.country] = own;
   }
   const citiesPerCountry = new Map<string, number>();
   for (const e of allCities) citiesPerCountry.set(e.data.country, (citiesPerCountry.get(e.data.country) ?? 0) + 1);

@@ -17,6 +17,7 @@ export async function mapViewBody(lang: string) {
     places: listData.places,
     countries: listData.countries,
     intros: listData.intros || {},
+    countryNames: listData.countryNames || {},
     icons: listData.icons,
     speciesIcon: listData.speciesIcon,
     words: w.words,

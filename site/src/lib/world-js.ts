@@ -114,7 +114,10 @@ function _headFor(name) {
     if (share) { share.setAttribute('data-share-url', W.url); share.setAttribute('data-share-title', W.share); }
     return;
   }
-  h1.innerHTML = atPlaceTitle(String(WORDS.headIn), name);
+  // On a translated map the country in that language, on its own: 'Alte Baeume
+  // in' before Schweiz, USA or Niederlande would need its article.
+  var own = COUNTRY_NAMES[name], shown = own || name;
+  h1.innerHTML = atPlaceTitle(own ? '{c}' : String(WORDS.headIn), shown);
   if (eb) {
     var n = 0;
     DATA.features.forEach(function(f) { var pl = PLACES[f.properties.cs]; if (pl && pl.k === name) { n++; } });
@@ -127,7 +130,7 @@ function _headFor(name) {
   // Home, then the country: the city page's crumbs one step up.
   var nav = crumbs && crumbs.querySelector('nav');
   var first = nav && nav.querySelector('a');
-  if (nav && first) { nav.innerHTML = atPlaceCrumbs([[first.textContent, first.getAttribute('href')], [name, null]]); }
+  if (nav && first) { nav.innerHTML = atPlaceCrumbs([[first.textContent, first.getAttribute('href')], [shown, null]]); }
   // The country page's own intro where there is one, clamped with Read more.
   if (lede) {
     if (INTROS[name]) { lede.textContent = INTROS[name]; intro.classList.remove('is-open'); }
@@ -136,7 +139,7 @@ function _headFor(name) {
   if (share) {
     share.setAttribute('data-share-url', COUNTRIES[name] ? location.origin + COUNTRIES[name] :
       location.origin + location.pathname + '#country=' + encodeURIComponent(name));
-    share.setAttribute('data-share-title', String(WORDS.headIn).replace('{c}', name));
+    share.setAttribute('data-share-title', own || String(WORDS.headIn).replace('{c}', name));
   }
 }
 // A place picked in the search on this map moves this map (Hidde, 2026-11-01:
@@ -178,7 +181,7 @@ window.atMapPlace = function(kind, key) {
   // (map-page-script.ts atPlaceLabel; Airbnb's place label).
   // With one tree the middle is its pin, so the name stands above it
   // (Guadeloupe, 2026-12-21).
-  atPlaceLabel(key, b.getCenter(), true, n === 1 ? 32 : 0);
+  atPlaceLabel(COUNTRY_NAMES[key] || key, b.getCenter(), true, n === 1 ? 32 : 0);
   var fit = { padding: {top: 100, left: 40, right: 40, bottom: 40 + lift}, maxZoom: 9 };
   _searchFit = true;
   // Before the map has loaded an animation waits for it (seconds on a

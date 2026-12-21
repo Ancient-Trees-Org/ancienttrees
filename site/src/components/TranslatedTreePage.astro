@@ -31,6 +31,8 @@ import PhotoLikers from "./PhotoLikers.astro";
 import { hreflangForCity, QUESTION_SLUG, ui, type CityTranslation, type TreeTranslation } from "../lib/i18n";
 import { cityHasQuestionPage } from "../lib/question-page";
 import { placeDistrict } from "../lib/place-line";
+import { countryOnMap } from "../lib/place-page";
+import { countryInLanguage } from "../lib/countries";
 
 function esc(s: string): string {
   return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -141,6 +143,7 @@ const facts = treeFacts(tree, U, lang, x.age_estimate);
     facts={facts}
     recognise={null} address={loc.address ?? null}
     district={placeDistrict(loc.neighbourhood, tr.city)}
+    country={tr.country ?? countryInLanguage(city.data.country, lang)} countryUrl={countryOnMap(city.data.country, lang)}
     cityName={tr.city} cityUrl={`/${lang}/${cslug}`} canonical={canonical}
     nearNotes={nearNotes} shots={shots} nearby={nearbyCards} more={more} />
   <PhotoLikers lang={lang} />

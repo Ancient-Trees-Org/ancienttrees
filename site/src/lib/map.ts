@@ -387,6 +387,8 @@ export interface ExploreListData {
   /** A country's intro for the place head when it is searched (English
    *  pages only; data/countries, the country page's own words). */
   intros?: Record<string, string>;
+  /** On a translated map: a country's name in that language by its English one. */
+  countryNames?: Record<string, string>;
   icons: Record<string, string>;
   speciesIcon: string[];
 }

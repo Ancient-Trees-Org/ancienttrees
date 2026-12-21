@@ -724,6 +724,15 @@
    "android": "TreeMapView.kt placeLabel: the same",
    "status": "open",
    "owed": "ios and android: lift the name above the pin when the place holds one tree, with the next app build"
+  },
+  {
+   "what": "A searched country is named in the map's own language (Deutschland on /de/explore)",
+   "since": "2026-12-21",
+   "web": "world-js.ts _headFor and atPlaceLabel read countryNames (countries.ts countryInLanguage), in the head, the crumb and on the map",
+   "ios": "the country under the English name the feed carries",
+   "android": "the same as the iPhone",
+   "status": "one-sided",
+   "why": "The website has whole pages in seven languages with their own place names; the apps leave place names untranslated (CLAUDE.md, Every language, 2026-12-14)"
   }
  ]
 }

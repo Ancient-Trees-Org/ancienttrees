@@ -41,6 +41,7 @@ export function townOnMap(name: string, lat: number, lng: number): string {
   return `/explore#@${lat.toFixed(5)},${lng.toFixed(5)},13z,${encodeURIComponent(name)}`;
 }
 
-export function countryOnMap(name: string): string {
-  return `/explore#country=${encodeURIComponent(name)}`;
+/** `name` is the English one, whatever the language: the map's own key. */
+export function countryOnMap(name: string, lang = "en"): string {
+  return `${lang === "en" ? "" : `/${lang}`}/explore#country=${encodeURIComponent(name)}`;
 }

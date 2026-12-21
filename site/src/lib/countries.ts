@@ -33,6 +33,17 @@ export function countryOptions(): { code: string; name: string }[] {
     .sort((a, b) => a.name.localeCompare(b.name, "en"));
 }
 
+/** A country as a language writes it (Germany, Deutschland), from the same
+ * codes, at build time; the English name where the two do not meet. For the
+ * translated pages (Hidde, 2026-12-21: "waarom alleen engelse?"). */
+let codeOf: Map<string, string> | null = null;
+export function countryInLanguage(name: string, lang: string): string {
+  if (lang === "en") return name;
+  codeOf ??= new Map(countryOptions().map((c) => [c.name, c.code]));
+  const code = codeOf.get(name);
+  return code ? new Intl.DisplayNames([lang], { type: "region" }).of(code) ?? name : name;
+}
+
 export const flagUrl = (code: string) => `/flags/${code.toLowerCase()}.svg`;
 
 // A FLAG BY DEFAULT (Hidde, 2026-10-20: "bij polarsteps heb ik de vlag zonder

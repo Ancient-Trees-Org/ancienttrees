@@ -50,7 +50,7 @@ var VIEW = false;
 var PLACE_PATH = WORLD ? null : location.pathname;
 var VIEW_PATH = ${JSON.stringify(explorePath)};
 var VIEW_WORDS = ${JSON.stringify(words)};
-var DATA = null, SHOWN = [], FOCUS = null, PLACE = null, PLACES = {}, COUNTRIES = {}, INTROS = {};
+var DATA = null, SHOWN = [], FOCUS = null, PLACE = null, PLACES = {}, COUNTRIES = {}, INTROS = {}, COUNTRY_NAMES = {};
 var SP_ICONS = {}, WORDS = null, EMPTY = null, CHEVRON = '', BOX_IC = {};
 var _sheet = document.getElementById('sheet');
 var _sheetBody = _sheet ? _sheet.querySelector('.sheet-body') : null;
@@ -101,7 +101,7 @@ window.atMapPlace = function(kind, key) {
 // What the list knows (/api/map-view/<lang>.json, map-view-body.ts).
 function _viewApply(j) {
   DATA = { type: 'FeatureCollection', features: j.features || [] };
-  PLACES = j.places || {}; COUNTRIES = j.countries || {}; INTROS = j.intros || {};
+  PLACES = j.places || {}; COUNTRIES = j.countries || {}; INTROS = j.intros || {}; COUNTRY_NAMES = j.countryNames || {};
   SP_ICONS = j.icons || {}; WORDS = j.words; EMPTY = j.empty; CHEVRON = j.chevron || ''; BOX_IC = j.boxIc || {};
   if (!SPECIES) { SPECIES = j.species || []; SPECIES_L = j.speciesLatin || []; }
   if (!SP_IC) { SP_IC = j.speciesIcon || null; }

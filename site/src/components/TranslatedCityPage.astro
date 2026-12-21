@@ -9,6 +9,7 @@
 // Everything factual still comes from the canonical English city file. This
 // component renders it; data/i18n/<lang>/<slug>.json supplies only text, and
 // ui(lang) supplies the chrome labels with English fallback per key.
+import { countryInLanguage } from "../lib/countries";
 import { oneMapView } from "../lib/place-head";
 import TreeCard from "./TreeCard.astro";
 import { highlightsOf } from "../lib/highlights";
@@ -81,7 +82,7 @@ const canonical = fallback ? `${BASE_URL}/${cslug}` : selfUrl;
 // The overlay may name the country in its own language; the English city file
 // is the fallback, which is honest rather than wrong and shows up as one
 // English word on an otherwise translated page.
-const countryLabel = (tr as CityTranslation & { country?: string }).country ?? city.data.country;
+const countryLabel = (tr as CityTranslation & { country?: string }).country ?? countryInLanguage(city.data.country, lang);
 
 const { index: spIndex } = await mapSpecies();
 const markers: WalkMarker[] = trees.map((t, i) => ({
