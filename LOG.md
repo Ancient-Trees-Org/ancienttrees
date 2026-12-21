@@ -2,6 +2,12 @@
 
 <!-- archive-index -->
 
+## 2026-12-21 night shift (Mac): app tests green, nothing to fix
+
+- The evening list was empty. The newest iOS and Android runs on main are green (e2430fc6f), and neither app has changed since that commit. No code changed and no simulator was started.
+- Still red on main: the iOS button walk of 2026-12-20 08:18 UTC (run 50600989944). GitHub's machine timed out launching the app before any button was tapped, so it names no dead button. The walk passed later that day on a branch, but that branch did not have the stay-signed-in change (444462605). The next daily walk on main is the first to cover it.
+- The Mac slept on battery with the lid closed, so this part ran from 04:33 to after 08:14, past its 06:45 stop.
+
 ## 2026-12-21 reader judge: a fourth Bolar tree live in Mangaluru
 
 - New tree live: mangaluru/mlr_004, The Wall Fig of Bolar. A fig whose roots have spread like a net across the wall of a roofless ruin, sent through the app by the visitor who sent mlr_001 to mlr_003. The pin is the photograph's own GPS fix. Laid beside mlr_003, about 230 m off on a bank, it is a different trunk. The ground's owner is unknown, so `access` says only that. Mangaluru's intro, meta, question texts and FAQ now say four trees. Titles added in seven languages.
