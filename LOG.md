@@ -2,6 +2,10 @@
 
 <!-- archive-index -->
 
+## 2026-12-21 night run (third attempt, same window): nothing to ship
+
+- Pulled, no claims stood, `leads.py --ready` 0, `prepare.py --status`: enrich nothing, own research paused, no reader work waiting (lon_001 is our own demo photo, the judge's). health.py's one red, the open Perth count row, waits for the reader to confirm. Nothing published.
+
 ## 2026-12-21 night run (second attempt, same window): shelf checked, nothing to write
 
 - No claims stood. `leads.py --ready` 0; `passcheck.py --pending` shows only stale research files, id collisions with live trees (not touched, hard rule 3) and one unwritten tree each in taiwan and wexford, under the six-candidate minimum. `prepare.py --status`: enrich nothing to do, own research paused, the one queued photo (lon_001) is the reader judge's.
