@@ -22761,6 +22761,37 @@
    "seen": "2026-12-21",
    "judged": "2026-12-21",
    "published_as": "oakville/okv_002"
+  },
+  {
+   "sighting_id": "5956a950-5f99-4038-b795-02402410cfab",
+   "user_id": "p_264eb67579e22a44975f68fa",
+   "mine": false,
+   "name": "Jim Warren Park Hackberry",
+   "unsure_among": null,
+   "species": "Common Hackberry",
+   "age": "150",
+   "girth_cm": 400,
+   "girth_hugs": null,
+   "note": "Located in the playground area of the park about 30 feet from the parking area. It stands alone among the playground equipment. ",
+   "latitude": 35.9202466666667,
+   "longitude": -86.888755,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_264eb67579e22a44975f68fa/5956A950-5F99-4038-B795-02402410CFAB.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 1730,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-21"
   }
  ]
 }
