@@ -5124,19 +5124,15 @@
    ]
   },
   "p_cf4d50e4f2774158fbe84cfd": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-21",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "caf63462-5418-4b04-941f-8ae4cf2d9b00",
      "tree_id": "tlm_001",
-     "tree_name": "King Oak",
-     "city": "Tullamore",
-     "city_slug": "tullamore",
-     "display_name": null,
-     "live": "2026-12-21"
+     "mailed": "2026-12-21"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
