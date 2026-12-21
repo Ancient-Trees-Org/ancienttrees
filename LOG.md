@@ -10,8 +10,9 @@
 ## 2026-12-21 session: ambassadors may edit the trees in their place
 
 - **Rule, live from this push**: what an ambassador sends through Suggest an edit goes on the page as written, every field, unless clearly wrong (BRIEF_READER_JUDGE.md, tree_reports.py, DECISIONS.md). Until today only the description did. Nothing to release: the form is on the website, in iPhone 1.0.8 and Android 16. Of the five edits so far, two came from ambassadors and both went on the page.
-- In those app versions Suggest an edit sits in the menu behind the speech bubble at the top right; the next version also has it as a row under Getting there, as the website does.
-- **Waits for Hidde**: the new "Looking after" mail for new ambassadors (out/tmp/welcome.patch on the Mac) and the nine replies.
+- In those app versions Suggest an edit sits in the menu at the top right (a speech bubble, three dots from the next version); the next version also has it as a row under Getting there, as the website does.
+- **The "Looking after" mail for new ambassadors is new** (Hidde, 2026-12-21: "ok deze mail is goed en kun je klaar zetten"): owner of the list, what they can do, and two trees of their own place to look at first, picked by `first_looks()` in ambassador.py.
+- **Waits for Hidde**: the nine replies.
 
 ## 2026-12-21 night shift (Mac): app tests green, nothing to fix
 

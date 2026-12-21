@@ -651,49 +651,56 @@ def invite_scan(send):
 
 
 REQUEST_SUBJECT = "Looking after {place}"
+# WHAT THE ROLE MEANS, THEN WHERE TO LOOK (Hidde, 2026-12-21: "top, je bent het
+# nu, dat betekent dat je verantwoordelijk bent voor deze dingen, zou je hier en
+# hier naar kunnen kijken"). The edit line is true since that day
+# (BRIEF_READER_JUDGE.md "Suggested edits").
 REQUEST_BODY = (
     "Hi,\n\n"
-    "Thank you so much for offering to look after our {place} list. You are our ambassador for "
-    "{place} now, with the badge beside your name. People who know the trees on the ground are "
-    "what make these pages good. Here is the list as it stands:\n{listlink}\n\n"
-    "You could really help by:\n"
-    "- checking the list\n"
-    "- telling us which trees to add or remove\n"
-    "- helping us get photographs of the trees\n\n"
-    "Whatever you have time for is welcome. Just reply to this mail.\n\n"
-    "Thanks again for your support,\nHidde\nAncient Trees\n"
+    "Great, thank you! You're now an ambassador for {place}, with the badge beside your name.\n\n"
+    "As an ambassador, you're the owner of the {place} list: the trees on it and their stories. "
+    "Think of the list this way: if a tourist came to {place}, which trees would you want them "
+    "to visit, and which stories would you love to share?\n{listlink}\n\n"
+    "- You can edit everything about the trees on the list. Open a tree and choose \"Suggest an "
+    "edit\" from the menu at the top right, on the website or in the latest app version. Your "
+    "changes go on the page as you write them, usually the same day.\n"
+    "- You help decide which trees belong on it. Add them yourself, and mail us if one "
+    "should go.\n"
+    "- Help us get good photos of the trees.\n\n"
+    "{looks}"
+    "Whenever you have time. Just reply to this mail.\n\n"
+    "Thanks for helping out,\nHidde / Ancient Trees\n"
 )
 
 
-# A place with one tree on the web has no list to check or trim (Hidde,
-# 2026-11-22, Joanna's single oak in Leamington Spa): the two points that
-# only fit a list go, the rest is the same mail.
-REQUEST_BODY_ONE_TREE = (
-    "Hi,\n\n"
-    "Thank you so much for offering to look after our {place} list. You are our ambassador for "
-    "{place} now, with the badge beside your name. People who know the trees on the ground are "
-    "what make these pages good. Here is the list as it stands:\n{listlink}\n\n"
-    "You could really help by:\n"
-    "- telling us which trees to add\n"
-    "- helping us get photographs of the trees\n\n"
-    "Whatever you have time for is welcome. Just reply to this mail.\n\n"
-    "Thanks again for your support,\nHidde\nAncient Trees\n"
-)
+def first_looks(trees):
+    """One tree whose pin is rough and one other without a photograph."""
+    rough = next((t for t in trees if t.get("location_precision") == "approximate"), None)
+    bare = next((t for t in trees if t is not rough
+                 and (t.get("photo") or {}).get("status") != "approved"), None)
+    out = []
+    if rough:
+        out.append("- %s: is it in the right spot on the map?" % rough["name"])
+    if bare:
+        out.append("- %s: it has no photo yet." % bare["name"])
+    if not out:
+        return ""
+    return "Could you have a look at %s first?\n%s\n\n" % ("these" if len(out) > 1 else "this one", "\n".join(out))
 
 
-def _tree_count(slug):
+def _trees(slug):
     try:
         with open(os.path.join(ROOT, "data", "cities", slug + ".json"), encoding="utf-8") as fh:
-            return len(json.load(fh).get("trees") or [])
+            return json.load(fh).get("trees") or []
     except Exception:
-        return 0
+        return []
 
 
 def request_mail(slug):
     """Subject and body of the standard editor mail for one place."""
-    place = place_name(slug)
-    body = REQUEST_BODY_ONE_TREE if _tree_count(slug) < 2 else REQUEST_BODY
-    return REQUEST_SUBJECT.format(place=place), body.format(place=place, listlink=_list_link(slug))
+    place, trees = place_name(slug), _trees(slug)
+    return REQUEST_SUBJECT.format(place=place), REQUEST_BODY.format(
+        place=place, listlink=_list_link(slug), looks=first_looks(trees))
 
 
 def _had_ambassador_mail(doc, uid):
