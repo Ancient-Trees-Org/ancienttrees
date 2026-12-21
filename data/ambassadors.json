@@ -4479,6 +4479,23 @@
         "The Buttressed Fig of Bouillante"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_f1fa71dcb9e46093382f0068",
+      "place_slug": "copenhagen",
+      "place_name": "Copenhagen",
+      "date": "2026-12-21",
+      "trees": [
+        "The Husalle Lindens",
+        "The Temple Tree of Landbohøjskolens Have",
+        "The Beech by the Boat Trip",
+        "The Pedunculate Oak of Frederiksberg Have",
+        "The Fern-leaved Beech of the National Gallery",
+        "The Plane Tree of Rosenvaenget",
+        "The Catalpa of Haveselskabets Have",
+        "The Søndermarken Oak"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
     }
   ],
   "requested": [
@@ -6130,10 +6147,28 @@
     },
     "leamington-spa": {
       "trees": [
-        "lsp_001"
+        "lsp_001",
+        "lsp_002",
+        "lsp_003",
+        "lsp_004",
+        "lsp_005",
+        "lsp_006",
+        "lsp_007"
       ],
       "since": "2026-11-22",
-      "mailed": []
+      "mailed": [
+        {
+          "date": "2026-12-21",
+          "trees": [
+            "lsp_002",
+            "lsp_003",
+            "lsp_004",
+            "lsp_005",
+            "lsp_006",
+            "lsp_007"
+          ]
+        }
+      ]
     },
     "chiang-mai": {
       "trees": [
