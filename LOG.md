@@ -2,6 +2,11 @@
 
 <!-- archive-index -->
 
+## 2026-12-21 Every ambassador of a place hears about new trees
+
+- **Fixed**: the mail "New on the <place> list" reached only one ambassador per place, because the place remembered what had been told and not the person. Each ambassador now has their own list of trees still to hear about, and one whose mail is held by the week's rest gets it later. Test: scripts/test_heads_up_mail.py (two ambassadors, a refused mail, one person with two rows).
+- **Toronto has a second ambassador**: she said yes to our mail, granted on Hidde's word, no extra mail sent.
+
 ## 2026-12-21 reader judge: the Winnie the Pooh Oak gets its first photograph
 
 - Ellesmere's Winnie the Pooh Oak (ell_001), live since 2026-12-18 with no photograph, now has a reader's photo, sent from its page: two people standing in front of the broad old roadside oak by a hedge, in daylight. I checked it: the species and the setting match what we wrote. Because people are the subject, it is marked `people_subject`. It leads only until a photo of the tree on its own arrives, and the Feed leaves it out. `taken_month` is 12, from the photo's date. The pin stays approximate because the photo carries no GPS fix.
