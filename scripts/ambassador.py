@@ -674,15 +674,11 @@ REQUEST_BODY = (
 
 
 def first_looks(trees):
-    """One tree whose pin is rough and one other without a photograph."""
-    rough = next((t for t in trees if t.get("location_precision") == "approximate"), None)
-    bare = next((t for t in trees if t is not rough
-                 and (t.get("photo") or {}).get("status") != "approved"), None)
-    out = []
-    if rough:
-        out.append("- %s: is it in the right spot on the map?" % rough["name"])
-    if bare:
-        out.append("- %s: it has no photo yet." % bare["name"])
+    """Up to two trees whose pin is rough. Never a tree without a photograph:
+    asking for one tree's picture reads as pushy, asking what they know of a
+    place does not (Hidde, 2026-12-21)."""
+    out = ["- %s: is it in the right spot on the map?" % t["name"]
+           for t in trees if t.get("location_precision") == "approximate"][:2]
     if not out:
         return ""
     return "Could you have a look at %s first?\n%s\n\n" % ("these" if len(out) > 1 else "this one", "\n".join(out))
