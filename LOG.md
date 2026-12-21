@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-21 reader judge: the Sabina of El Hierro live, two Perth photos on their trees
+
+- New place, El Hierro (Spain): el-hierro/ehi_001, the Sabina of El Hierro at El Sabinar. A reader sent the wind-bent Canary juniper with the photograph's own location, plus a photo of the plaque at the tree (singular tree ASMAC 052). The plaque gives a height of 3.90 m and a girth of 3.44 m, now in the tree's fields, and its text is in verify_notes. Two web sources back it: Gobierno de Canarias and escapadarural. The age is the reader's estimate. The plaque photo is in the gallery, marked as a sign. Titles are done in all seven languages, and the place's names were looked up.
+- Perth, both photos from the same reader: per_007, the Guildford Sugar Gum, now leads with the reader's clearer photo (taken across James Street, no sun in frame), and the old lead moved to the gallery. My anchor is the swollen base with a traffic cone at its foot. The blind look said cannot_tell and saw no conflict, and the GPS is 12 m from the pin, so it went up under the 2026-12-20 rule. per_010, the Old Auction Tree, has a close-up of its burled fork in the gallery. The blind look said yes, and the fuller lead stays.
+- Nothing was waiting in copyright notices, reports, note checks, reader edits or feedback. `reader_backlog.py --unjudged` read 0 at the start and the end. Congratulation mails for ehi_001 and fwo_006 wait for the deploy.
+
 ## 2026-12-21 reader judge: one note check closed, nothing else waiting
 
 - Closed the note check on franklin-tennessee/fwo_006 as holds. The reader's note says the tree is in the playground near the parking, and the page already says so.

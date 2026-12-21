@@ -4047,6 +4047,21 @@
    },
    "tree": "adelaide/ads_003"
   },
+  "b857f880-f788-4ef9-897e-70196eab0544": {
+   "extras": {
+    "1": {
+     "date": "2026-12-21",
+     "file": "ehi_001-the-sabina-of-el-hierro-b857f880-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "cannot_tell_why": "sign"
+    }
+   },
+   "tree": "el-hierro/ehi_001"
+  },
   "b8623d92-c899-4011-87e6-a49a2ec6e4d8": {
    "extras": {
     "1": {

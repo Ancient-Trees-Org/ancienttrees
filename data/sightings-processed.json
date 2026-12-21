@@ -13019,8 +13019,34 @@
    "date": "2026-12-21"
   },
   "b857f880-f788-4ef9-897e-70196eab0544": {
-   "outcome": "lead",
-   "date": "2026-12-21"
+   "outcome": "published",
+   "date": "2026-12-21",
+   "published_as": "el-hierro/ehi_001",
+   "judged": "2026-12-21"
+  },
+  "2e2fa88c-e237-467e-aade-c9599a99af91": {
+   "outcome": "added",
+   "date": "2026-12-21",
+   "tree_id": "per_007",
+   "city_slug": "perth",
+   "file": "per_007-the-guildford-sugar-gum-2e2fa88c.jpg",
+   "reason": "The whole sugar gum from across James Street: pale smooth trunk swollen at the foot, splitting low into long limbs, behind the low red brick wall with the railway beyond, a gum either side; clearer daylight than the page's lead, with no sun in frame. Species seen: smooth pale-white eucalypt bark, op",
+   "lat": -31.8994106102331,
+   "lon": 115.967379457331,
+   "extras": 0,
+   "pin_checked": "2026-12-21"
+  },
+  "a2353d83-326d-414e-b903-4f59c7197828": {
+   "outcome": "added",
+   "date": "2026-12-21",
+   "tree_id": "per_010",
+   "city_slug": "perth",
+   "file": "per_010-the-old-auction-tree-a2353d83.jpg",
+   "reason": "The dark, gnarled and lopped lower trunk close up, breaking into pale smooth limbs, the red-brick house with the white picket fence behind; a good second view, but the page's lead shows more of the whole tree, so it goes in the gallery. Species seen: rough dark lower bark turning smooth and pale on ",
+   "lat": -31.9012145149662,
+   "lon": 115.96657770614,
+   "extras": 0,
+   "pin_checked": "2026-12-21"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

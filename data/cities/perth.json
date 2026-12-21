@@ -391,19 +391,34 @@
       },
       "verify_notes": "2026-12-10 reader judge: sent by a reader through the app (sighting 4a43a291-97a7-4c40-8bf9-c183b1f07830), named 'Sugar Gum in Guildford', species 'Sugar Gum', age '130' (theirs, in the story), no note, pin from the photograph's own location. Photograph viewed: the whole tree from across the road in bright sun: a tall pale-barked gum, its trunk splitting low into long smooth white limbs under an open, airy crown, one of a line of big gums along the street, a red brick wall and the railway car park behind; colour, daylight. Second photograph: a screenshot of a printed history page, 'Guildford's Sugar Gum Trees' (railway moved out of James Street in 1897, new plantings in James Street, around the south of Stirling Square and an avenue from Meadow Street to St Matthew's Church; 'It is believed that many of these trees are the sugar gums that stand today'; Swan Street 1902, Hill Street 1904), author not shown, so not on the page; its facts checked against inHerit and Echo News instead. Reverse geocode at the pin: 163 James Street, Guildford, matching inHerit's James Street line. inHerit says the line mixes sugar gums, flooded gums and a lemon-scented gum; the reader's sugar gum kept (smooth pale bark fits). No register entry within 100 m in our imported registers. Placed in Perth (Guildford is a Perth suburb, City of Swan) rather than a new place.",
       "photo": {
-        "url": "https://ancienttrees.app/photos/per_007-guildford-sugar-gum.jpg",
+        "url": "https://ancienttrees.app/photos/per_007-the-guildford-sugar-gum-2e2fa88c.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
         "width": 1200,
         "height": 1600,
         "taken_month": 12,
-        "taken_month_basis": "the photograph's own date",
         "source": "contributor",
-        "contributor_user_id": "p_4a3e8be0cafb822ba00b39d3",
-        "sighting_id": "4a43a291-97a7-4c40-8bf9-c183b1f07830",
-        "note": "Photographed by a reader and sent through the app (2026-12-10); viewed and approved on 2026-12-10: the whole tree from across the road in bright sun: a tall pale-barked gum, its trunk splitting low into long smooth white limbs under an open, airy crown, one of a line of big gums along the street, a red brick wall and the railway car park behind; colour, daylight. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
-      }
+        "contributor_user_id": "p_376f50f11885a8f77d2c0f12",
+        "sighting_id": "2e2fa88c-e237-467e-aade-c9599a99af91",
+        "note": "Photographed by a reader and sent through the app (2026-12-21); a viewing pass approved it on 2026-12-21: The whole sugar gum from across James Street: pale smooth trunk swollen at the foot, splitting low into long limbs, behind the low red brick wall with the railway beyond, a gum either side; clearer daylight than the page's lead, with no sun in frame. Species seen: smooth pale-white eucalypt bark, open crown of grey-green gum leaves. Fits the description: a tall pale-barked gum in a line of gums behind a low red brick wall by the railway, trunk splitting low into long limbs, as the recognition line says. Beside the photographs on the page: Both show the middle gum of three behind the same low red brick wall, a traffic cone at its left foot in both, a pale swollen base, and the trunk rising into several long upward stems; the reader's is taken from further back across the road, ours from close below looking up into the sun. GPS 12 m from our pin. The blind look could not match a trunk feature and saw no conflict.. The same trunk by: the swollen whitish base of the trunk with a traffic cone at its left foot, the trunk dividing into several upright stems above it. The blind look could not tell; nothing about its place speaks against it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/per_007-guildford-sugar-gum.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date",
+          "source": "contributor",
+          "contributor_user_id": "p_4a3e8be0cafb822ba00b39d3",
+          "sighting_id": "4a43a291-97a7-4c40-8bf9-c183b1f07830",
+          "note": "Photographed by a reader and sent through the app (2026-12-10); viewed and approved on 2026-12-10: the whole tree from across the road in bright sun: a tall pale-barked gum, its trunk splitting low into long smooth white limbs under an open, airy crown, one of a line of big gums along the street, a red brick wall and the railway car park behind; colour, daylight. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "per_008",
@@ -529,7 +544,22 @@
         "taken_month": 12,
         "taken_month_basis": "the photograph's own date",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-12-13, through the app); viewed and approved on 2026-12-13: the whole flooded gum from across the road, its dark, gnarled, lopped lower trunk opening into pale smooth limbs and a tall crown, a red-brick house with a white picket fence behind, a footpath and street signs in front, a small blue sign at its foot (too small to read), bright daylight, colour. Not an open licence: ask before reuse elsewhere."
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/per_010-the-old-auction-tree-a2353d83.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "source": "contributor",
+          "contributor_user_id": "p_376f50f11885a8f77d2c0f12",
+          "sighting_id": "a2353d83-326d-414e-b903-4f59c7197828",
+          "note": "Photographed by a reader and sent through the app (2026-12-21); a viewing pass approved it on 2026-12-21: The dark, gnarled and lopped lower trunk close up, breaking into pale smooth limbs, the red-brick house with the white picket fence behind; a good second view, but the page's lead shows more of the whole tree, so it goes in the gallery. Species seen: rough dark lower bark turning smooth and pale on the limbs, narrow drooping gum leaves. Fits the description: big gum with a dark gnarled lopped lower trunk breaking into pale limbs, red-brick house and white picket fence behind, as the recognition line says. Beside the photographs on the page: Same single eucalypt: dark burly section at the fork, a short broken stem against the base on the left, pale limbs above, the same red gabled house and white picket fence behind; ours from further back across the corner. GPS 9 m from our pin. The blind look says yes on the same features.. The same trunk by: the blackened knobbly burl column at the fork, with a short broken stem standing against the base on the left. A blind look agreed, by: a blackened, gnarled burl column where the single dark trunk splits into its main limbs, with a short broken stem standing against the base on the left.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "per_011",

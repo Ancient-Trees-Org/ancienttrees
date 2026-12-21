@@ -343,6 +343,78 @@
    "agreed": null
   },
   {
+   "id": "sight:2e2fa88c-e237-467e-aade-c9599a99af91",
+   "seen": "2026-12-21",
+   "kind": "photo of a tree we map",
+   "tree": "The Guildford Sugar Gum",
+   "city": "Perth",
+   "species": "Sugar Gum (Eucalyptus cladocalyx)",
+   "photo": "out/sightings/2e2fa88c-e237-467e-aade-c9599a99af91.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 12,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Sugar Gum (Eucalyptus cladocalyx)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the whole Guildford sugar gum from across James Street, same tree as our lead (wall, cone, swollen base); now the lead, ours in the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:a2353d83-326d-414e-b903-4f59c7197828",
+   "seen": "2026-12-21",
+   "kind": "photo of a tree we map",
+   "tree": "The Old Auction Tree",
+   "city": "Perth",
+   "species": "Flooded Gum (Eucalyptus rudis)",
+   "photo": "out/sightings/a2353d83-326d-414e-b903-4f59c7197828.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 9,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Flooded Gum (Eucalyptus rudis)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the Old Auction Tree's dark burled fork and broken stem at its foot, same tree as our lead, both looks agree; in the gallery behind the fuller lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:b857f880-f788-4ef9-897e-70196eab0544",
+   "seen": "2026-12-21",
+   "kind": "a tree we do not map",
+   "tree": "Sabina de El Hierro",
+   "city": null,
+   "species": "Canary Juniper",
+   "photo": "p_0ca8823601529ea0bb172cec/B857F880-F788-4EF9-897E-70196EAB0544.jpg",
+   "reader_note": "It’s wind-shaped form",
+   "reader_girth_cm": 350,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Canary Juniper"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the wind-bent Canary juniper of El Sabinar, El Hierro, with the photograph's own location; plaque read (ASMAC 052, 3.90 m high, 3.44 m girth). Live as el-hierro/ehi_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:68968c05-1418-4111-9c9b-55146d5ea909",
    "seen": "2026-12-20",
    "kind": "a tree we do not map",

@@ -1,0 +1,98 @@
+{
+  "city": "El Hierro",
+  "country": "Spain",
+  "status": "needs_curation",
+  "intro": "El Hierro is the smallest and most westerly of the main Canary Islands, a volcanic island in the Atlantic. On the La Dehesa plateau at its western end, at El Sabinar, the trade winds have shaped the island's junipers into twisted, leaning forms, and the Canary Islands government names the sabina as El Hierro's plant symbol. A visitor sent us the best known of them, a juniper whose trunk bends into an arch under a crown swept out to one side.",
+  "meta_description": "The wind-bent Sabina of El Hierro at El Sabinar, La Dehesa: a Canary juniper twisted by the trade winds, where it stands and what its plaque says.",
+  "hero_tree_id": "ehi_001",
+  "oldest_tree_id": "ehi_001",
+  "trees": [
+    {
+      "id": "ehi_001",
+      "name": "The Sabina of El Hierro",
+      "species": "Canary Juniper (Juniperus turbinata ssp. canariensis)",
+      "age_estimate": "about 500 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "El Sabinar, La Dehesa, Frontera, El Hierro",
+        "latitude": 27.7489416666667,
+        "longitude": -18.1270166666667,
+        "neighbourhood": "La Dehesa"
+      },
+      "story": "The trade winds have bent this Canary juniper sideways, its grey trunk twisted into an arch and its crown combed out low over the ground. It stands in El Sabinar on the La Dehesa plateau, at the western end of El Hierro, and the Canary Islands government names the sabina as the island's plant symbol. A plaque at the tree lists it as a singular tree, code ASMAC 052, chosen for its form, its age and its cultural interest, 3.90 metres high and 3.44 metres round at chest height. A visitor puts it at about 500 years old.",
+      "how_to_recognise": "The lone juniper by the El Sabinar car park: a bare grey trunk twisted into an arch you can see the sky through, its dark green crown swept out to one side, a plaque on a wooden post beside it.",
+      "verified_sources": [
+        "Plaque at the tree (Árbol singular, código ASMAC 052), photographed by a reader on 2026-12-21",
+        "https://www3.gobiernodecanarias.org/medusa/wiki/index.php?title=Sabina_Canaria (Gobierno de Canarias: the sabina is the plant symbol of El Hierro; the sabinar of La Dehesa is the most famous in the Canaries)",
+        "https://www.escapadarural.com/blog/naturaleza-de-el-sabinar-de-el-hierro/ (El Sabinar on La Dehesa, Frontera: the famous twisted sabina by the free car park, its area roped off)"
+      ],
+      "girth_cm": 344,
+      "height_m": 3.9,
+      "access": "Free. On open ground at El Sabinar, reached by an unpaved track to a free car park; the ground around the tree is roped off.",
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "b857f880-f788-4ef9-897e-70196eab0544",
+        "moved_m": 0,
+        "date": "2026-12-21",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "found_by_reader": {
+        "sighting_id": "b857f880-f788-4ef9-897e-70196eab0544",
+        "date": "2026-12-21"
+      },
+      "verify_notes": "2026-12-21 reader judge: sent by a reader through the app with the photograph's own location (sighting b857f880-f788-4ef9-897e-70196eab0544), named 'Sabina de El Hierro', species 'Canary Juniper', age '500', girth 350 cm. Photograph viewed: the whole juniper on bare red earth above the sea: a grey, twisted trunk arching like a doorway, its dark green crown swept far out to one side, daylight, colour, no overlay. Its second photograph is the plaque at the tree. Plaque at its foot, read from the reader's second photograph (cut off at the right edge): 'Árbol singular ... CÓDIGO: ASMAC 052. Nombre científico: Juniperus turbinata. Nombre común: Sabina. Nombre vernáculo: Sabina de El Hierro. Razones de la elección: Forma, edad, interés cultural. Arboleda (sí/no): No. Edad estimada (años): [cut off]. Exposición: O. Altura (m): 3,90. Superficie proyectada de copa (m2): 29. Perímetro a la altura del pecho (m): 3,44'. Height and girth are the plaque's; the age is the reader's. Published under the closed list for a reader's tree (Hidde, 2026-11-17).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/ehi_001-sabina-of-el-hierro.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "source": "contributor",
+        "contributor_user_id": "p_0ca8823601529ea0bb172cec",
+        "sighting_id": "b857f880-f788-4ef9-897e-70196eab0544",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent through the app (2026-12-21); viewed and approved on 2026-12-21: the whole juniper on bare red earth above the sea: a grey, twisted trunk arching like a doorway, its dark green crown swept far out to one side, daylight, colour, no overlay. Its second photograph is the plaque at the tree. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/ehi_001-the-sabina-of-el-hierro-b857f880-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_0ca8823601529ea0bb172cec",
+          "sighting_id": "b857f880-f788-4ef9-897e-70196eab0544-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-21 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "sign_subject": true
+        }
+      ]
+    }
+  ],
+  "question_meta": "The wind-bent Sabina of El Hierro at El Sabinar, La Dehesa: a Canary juniper twisted by the trade winds, where it stands and what its plaque says.",
+  "question_answer": "The Sabina of El Hierro stands at El Sabinar on the La Dehesa plateau, at the western end of El Hierro in the municipality of Frontera. It is free to see from the ground around it, which is roped off.",
+  "question_context": "The Sabina of El Hierro is a Canary juniper, Juniperus turbinata ssp. canariensis, standing at El Sabinar on the La Dehesa plateau at the far western end of the island, in the municipality of Frontera. The trade winds that blow across the plateau have bent it sideways: its bare grey trunk twists into an arch, and its dark green crown is combed out low over the ground on one side. The Canary Islands government names the sabina as the plant symbol of El Hierro and calls the sabinar of La Dehesa the most famous in the Canaries. A plaque at the tree lists it as a singular tree, code ASMAC 052, chosen for its form, its age and its cultural interest, and gives it 3.90 metres high and 3.44 metres round at chest height. A visitor puts it at about 500 years old; the plaque's own age is not legible in the photograph we have. An unpaved track leads to a free car park beside it, and the ground around the tree is roped off, so it is seen from outside the rope.",
+  "faq": [
+    {
+      "q": "Can I visit the Sabina of El Hierro?",
+      "a": "Yes. It stands on open ground at El Sabinar, reached by an unpaved track to a free car park. The ground around the tree is roped off."
+    },
+    {
+      "q": "Why is the Sabina of El Hierro bent?",
+      "a": "The trade winds that cross the La Dehesa plateau have shaped it, twisting its trunk into an arch and sweeping its crown out to one side."
+    },
+    {
+      "q": "How big is the Sabina of El Hierro?",
+      "a": "The plaque at the tree gives 3.90 metres high and 3.44 metres round at chest height. A visitor puts it at about 500 years old."
+    }
+  ]
+}
