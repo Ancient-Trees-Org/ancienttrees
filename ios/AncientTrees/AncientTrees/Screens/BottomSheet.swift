@@ -380,6 +380,7 @@ struct BottomSheet<Header: View, Content: View>: View {
     @Environment(\.sheetFullInset) private var fullInset
     @Environment(\.sheetLocked) private var listLocked
     @Environment(\.sheetCardFits) private var cardFits
+    @Environment(\.sheetCardRoom) private var cardRoom
     /// What a swipe up on a tapped tree's card does: open its page.
     @Environment(\.sheetCardOpen) private var cardOpen
     @Environment(\.sheetCardID) private var cardID
@@ -453,7 +454,7 @@ struct BottomSheet<Header: View, Content: View>: View {
             .safeAreaInsets.top ?? 0
     }
 
-    private static var homeIndicatorDepth: CGFloat {
+    static var homeIndicatorDepth: CGFloat {
         UIApplication.shared.connectedScenes
             .compactMap { $0 as? UIWindowScene }
             .flatMap(\.windows)
@@ -507,6 +508,9 @@ struct BottomSheet<Header: View, Content: View>: View {
                 // (Hidde, 2026-11-30: "dan moet ook juist die 6 trees kleiner en
                 // verder weg toch? we maakte hier airbnb na"). Was 44 + header + 6.
                 if s == .bar, headerHeight > 0 { return (results ? 24 : 44) + headerHeight + (results ? -7 : 6) }
+                // A height worked out beforehand: measured while it rose, the
+                // sheet stayed drawn where its spring had been (2026-12-21).
+                if s == .card, cardFits, cardRoom > 0 { return cardRoom }
                 if s == .card, cardFits, contentHeight > 0 {
                     return min(fitted, SheetHeight.half.points(in: visible))
                 }
@@ -518,7 +522,10 @@ struct BottomSheet<Header: View, Content: View>: View {
             // the chevron and the chrome over the map all follow frame by
             // frame, so the change is one movement under the finger rather than
             // a switch on release (the Polarsteps transition, 2026-10-02).
-            let halfPts = SheetHeight.half.points(in: visible)
+            // A card allowed past the half (sheetCardRoom) is still a card: from
+            // the half it folded its own grip, which moved the measure its
+            // height is worked out from.
+            let halfPts = max(SheetHeight.half.points(in: visible), cardFits ? cardRoom : 0)
             // Below a fixed field the sheet stays a card all the way up: no
             // squared corners, no chevron, no status-bar strip.
             let progress = fullInset > 0 && !results ? 0 : pageProgress
@@ -952,6 +959,7 @@ extension EnvironmentValues {
 
 /// How far from the top of the screen the full-height sheet stops, for a
 /// screen with a control fixed over the top. 0 lets the sheet become the page.
+private struct SheetCardRoomKey: EnvironmentKey { static let defaultValue: CGFloat = 0 }
 private struct SheetFullInsetKey: EnvironmentKey { static let defaultValue: CGFloat = 0 }
 /// True when there is nothing in the list, so the sheet cannot be raised.
 private struct SheetLockedKey: EnvironmentKey { static let defaultValue = false }
@@ -967,6 +975,12 @@ extension EnvironmentValues {
     var sheetCardFits: Bool {
         get { self[SheetCardFitsKey.self] }
         set { self[SheetCardFitsKey.self] = newValue }
+    }
+    /// How high the card stop is, past the half if need be, for the one card that
+    /// holds more than a photograph (the tree that opens by itself, MapTab.firstCard).
+    var sheetCardRoom: CGFloat {
+        get { self[SheetCardRoomKey.self] }
+        set { self[SheetCardRoomKey.self] = newValue }
     }
     var sheetResults: Bool {
         get { self[SheetResultsKey.self] }

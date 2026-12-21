@@ -109,6 +109,9 @@ struct TreeMap: UIViewRepresentable {
     /// city, a walk, your own collection. Those have their answer from the
     /// start and must never be re-aimed.
     var focusIsFix = false
+    /// The guess became a better guess: the clock's country instead of Dam
+    /// square (Kit/FirstTree.swift home). One more shot, as for a fix.
+    var focusIsHome = false
     /// The control that puts the map back: you in the middle, north at the top.
     ///
     /// ON BY DEFAULT since 2026-08-29, and that is the whole rule (Hidde: "die
@@ -157,6 +160,7 @@ struct TreeMap: UIViewRepresentable {
     /// (the map tab's search field and chips), so a place is framed in what
     /// is left to see. Zero where nothing floats over the map.
     @Environment(\.mapTopCover) var topCover
+    @Environment(\.sheetCardRoom) var cardRoom
 
     /// How much of this map the sheet in front of it is covering.
     private var sheetCoverage: SheetHeight? { sheetLift ?? inheritedLift }
@@ -195,6 +199,20 @@ struct TreeMap: UIViewRepresentable {
     /// been. Carries its own token so the same request cannot be applied twice
     /// and a finger can pan away from it afterwards.
     var moveTo: (token: UUID, region: MKCoordinateRegion)? = nil
+    /// YOU AND ONE TREE IN ONE LOOK (Kit/FirstTree.swift): out as far as it
+    /// takes, with room for the card that rises after it, and `landed` once it
+    /// is there. The choosing that follows leaves the camera alone.
+    struct Together {
+        let token: UUID
+        let treeId: String
+        /// Nil when we do not know where you are: the tree alone.
+        let you: CLLocationCoordinate2D?
+        let tree: CLLocationCoordinate2D
+        /// How much of the map's foot the card will cover.
+        let card: CGFloat
+        let landed: () -> Void
+    }
+    var together: Together? = nil
     @Binding var selected: Tree?
 
     func makeCoordinator() -> Coordinator { Coordinator(self) }
@@ -390,6 +408,25 @@ struct TreeMap: UIViewRepresentable {
             }
         }
 
+        if let both = together, context.coordinator.shownTogether != both.token {
+            let coordinator = context.coordinator
+            coordinator.shownTogether = both.token
+            coordinator.userMoved = true
+            coordinator.lastMove = nil
+            coordinator.flying = true
+            Self.show(both, on: map) {
+                coordinator.flying = false
+                // Chosen by us at this very view, so nothing moves the map again.
+                coordinator.centred = both.treeId
+                both.landed()
+                // Somebody was quicker: the tree never opened, the list goes on.
+                DispatchQueue.main.async {
+                    if coordinator.parent.selected == nil { coordinator.centred = nil }
+                    coordinator.mapView(map, regionDidChangeAnimated: true)
+                }
+            }
+        }
+
         // Paging through the sheet moves the map with you, which is the whole
         // point of staying on the map rather than opening a page.
         if let sel = selected, context.coordinator.centred != sel.id {
@@ -483,6 +520,46 @@ struct TreeMap: UIViewRepresentable {
         let duration = min(2.0, max(1.1, 0.8 + log10(metres / 1000) * 0.4))
         flying(true)
         map.fly(to: target, withDuration: duration) { MainActor.assumeIsolated { landed() } }
+    }
+
+    /// The camera that holds the box in `rect`, a strip of the map, while the
+    /// map's own middle is `middle` points down. Pure, for the test.
+    static func fit(sw: CLLocationCoordinate2D, ne: CLLocationCoordinate2D, in rect: CGRect,
+                    middle: CGFloat, widest: Double = 1, closest: Double) -> (centre: CLLocationCoordinate2D, zoom: Double) {
+        let (centre, free) = fit(sw: sw, ne: ne, in: rect.size)
+        let zoom = min(max(free, widest), closest)
+        // The box's middle goes to the strip's middle: the camera looks lower
+        // down the map by the points between the two.
+        let world = 512 * pow(2, zoom)
+        let y = log(tan(.pi / 4 + centre.latitude * .pi / 360)) - Double(middle - rect.midY) * 2 * .pi / world
+        let lat = (2 * atan(exp(y)) - .pi / 2) * 180 / .pi
+        return (.init(latitude: lat, longitude: centre.longitude), zoom)
+    }
+
+    @MainActor static func show(_ both: Together, on map: MLNMapView, landed: @escaping () -> Void) {
+        let size = map.bounds.size, inset = map.contentInset
+        // The strip can be as low as 120, so room for the marks themselves and
+        // no more: the dot of you is 24 across, the chosen pin 51.
+        let north = both.you.map { both.tree.latitude > $0.latitude } ?? true
+        let above: CGFloat = north ? 36 : 20, below: CGFloat = north && both.you != nil ? 20 : 36
+        let strip = CGRect(x: 48, y: inset.top + above, width: max(80, size.width - 96),
+                           height: max(40, size.height - inset.top - both.card - above - below))
+        let you = both.you ?? both.tree
+        let (centre, zoom) = fit(
+            sw: .init(latitude: min(you.latitude, both.tree.latitude), longitude: min(you.longitude, both.tree.longitude)),
+            ne: .init(latitude: max(you.latitude, both.tree.latitude), longitude: max(you.longitude, both.tree.longitude)),
+            in: strip, middle: inset.top + (size.height - inset.top - inset.bottom) / 2,
+            widest: map.minimumZoomLevel, closest: both.you == nil ? 11 : 13.2)
+        let camera = MLNMapCamera(lookingAtCenter: centre,
+                                  altitude: MLNAltitudeForZoomLevel(zoom, 0, centre.latitude, size),
+                                  pitch: 0, heading: 0)
+        // Half a second for a tree round the corner, a second and a half for one
+        // in another country.
+        let km = CLLocation(latitude: you.latitude, longitude: you.longitude)
+            .distance(from: CLLocation(latitude: both.tree.latitude, longitude: both.tree.longitude)) / 1000
+        map.fly(to: camera, withDuration: min(1.6, 0.6 + log10(max(1, km)) * 0.35)) {
+            MainActor.assumeIsolated { landed() }
+        }
     }
 
     nonisolated static func openRect(_ size: CGSize, top: CGFloat, bottom: CGFloat) -> CGRect {
@@ -603,8 +680,8 @@ struct TreeMap: UIViewRepresentable {
     }
 
     static func recentrePlacement(coverage: CGFloat,
-                                  mapHeight: CGFloat) -> (lift: CGFloat, alpha: CGFloat) {
-        let ceiling = max(SheetHeight.card.points(in: mapHeight),
+                                  mapHeight: CGFloat, room: CGFloat = 0) -> (lift: CGFloat, alpha: CGFloat) {
+        let ceiling = max(room, SheetHeight.card.points(in: mapHeight),
                           SheetHeight.half.points(in: mapHeight))
         let ride = min(coverage, ceiling)
         return (min(-(ride + 12), -120),
@@ -1121,6 +1198,7 @@ struct TreeMap: UIViewRepresentable {
         /// Whether the shot on screen was taken at a real fix or at a fallback.
         /// See TreeMap.focusIsFix and shouldAim().
         var aimedWithFix = false
+        var aimedAtHome = false
         /// Whether a map that frames its trees had any when it last aimed.
         var aimedWithTrees = false
         /// The fitBox the camera last aimed at. The feed that carries it can
@@ -1136,6 +1214,8 @@ struct TreeMap: UIViewRepresentable {
         /// A pile on one spot whose bubble was tapped, waiting for the camera
         /// to land on it before it spreads. See handleTap.
         var pendingSpread: String? = nil
+        /// The last look at you and one tree (TreeMap.together).
+        var shownTogether: UUID?
         /// A searched place is being flown to: in-between camera positions are not reported (TreeMap.go).
         var flying = false
 
@@ -1163,7 +1243,7 @@ struct TreeMap: UIViewRepresentable {
                 // frame. The content inset below deliberately stays on the stop.
                 let coverage = parent.livePoints ?? coverage
                 let place = TreeMap.recentrePlacement(coverage: coverage,
-                                                      mapHeight: map.bounds.height)
+                                                      mapHeight: map.bounds.height, room: parent.cardRoom)
                 if abs(lift.constant - place.lift) > 1 { lift.constant = place.lift }
                 if let view = recentreView, abs(view.alpha - place.alpha) > 0.01 {
                     view.alpha = place.alpha
@@ -1248,7 +1328,8 @@ struct TreeMap: UIViewRepresentable {
                 && (box != aimedFitBox || map.bounds.size != aimedSize)
                 && map.bounds.width > 1 && map.bounds.height > 1
             let hasTrees = parent.fitsTrees && !(parent.trees.isEmpty && parent.mine.isEmpty)
-            guard boxArrived || TreeMap.shouldAim(userMoved: userMoved, aimed: aimed,
+            let homeArrived = parent.focusIsHome && !aimedAtHome && !userMoved && parent.selected == nil
+            guard boxArrived || homeArrived || TreeMap.shouldAim(userMoved: userMoved, aimed: aimed,
                                     selecting: parent.selected != nil,
                                     coverage: coverage, aimedCoverage: aimedCoverage,
                                     hasFix: parent.focusIsFix, aimedWithFix: aimedWithFix,
@@ -1258,6 +1339,7 @@ struct TreeMap: UIViewRepresentable {
             aimedSize = map.bounds.size
             aimedCoverage = coverage
             aimedWithFix = parent.focusIsFix
+            aimedAtHome = parent.focusIsHome
             aimedWithTrees = hasTrees
 
             // The set, when the caller asked for the set. Padding on three

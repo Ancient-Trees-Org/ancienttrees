@@ -42,6 +42,8 @@ struct ContentView: View {
     /// rather than remembered by this phone.
     @State fileprivate var myVotes = MyVotes()
     @State private var location = LocationProvider()
+    /// The tree that opens by itself once the location question is answered.
+    @State private var firstTree = FirstTree()
     @State fileprivate var account = Account()
     @State fileprivate var nudge = Nudge()
     @State fileprivate var reviewPrompt = ReviewPrompt()
@@ -336,6 +338,8 @@ struct ContentView: View {
         // Live fix, then the last one this phone had, then Dam square as the
         // first-launch-anywhere default. See LocationProvider.remembered.
         debugOrigin ?? location.coordinate ?? LocationProvider.remembered
+            // The country the phone's clock stands in (FirstTree.home).
+            ?? firstTree.home
             ?? (lat: 52.3731, lng: 4.8922)   // Dam square
     }
 
@@ -694,7 +698,13 @@ struct ContentView: View {
                     MapTab(catalogue: cat, origin: origin,
                            located: location.coordinate != nil || debugOrigin != nil,
                            locationDenied: location.status == .denied || location.status == .restricted,
-                           onUseMyLocation: { location.request() })
+                           onUseMyLocation: { location.request() },
+                           first: firstTree.offer,
+                           atHome: debugOrigin == nil && location.coordinate == nil
+                               && LocationProvider.remembered == nil && firstTree.home != nil,
+                           inFront: tab == 0 && path(0).wrappedValue.isEmpty)
+                        .modifier(FirstTreeAsks(first: firstTree, catalogue: cat, location: location,
+                                                spot: debugOrigin))
                 }
             }
                 .tag(0)
@@ -1401,6 +1411,9 @@ final class LocationProvider: NSObject, CLLocationManagerDelegate {
     /// and allowed. They want different screens, and until now nothing could
     /// distinguish them because nothing read the status at all.
     var status: CLAuthorizationStatus
+    /// Set the moment the system's question is answered, in this run of the app
+    /// only: what the first tree waits for (Kit/FirstTree.swift).
+    private(set) var answered: Bool?
 
     /// The last fix we ever had, kept across launches.
     ///
@@ -1471,6 +1484,7 @@ final class LocationProvider: NSObject, CLLocationManagerDelegate {
         if was == .notDetermined, m.authorizationStatus != .notDetermined {
             let ok = m.authorizationStatus == .authorizedWhenInUse || m.authorizationStatus == .authorizedAlways
             Measure.event("location", ["answer": ok ? "allowed" : "denied"])
+            answered = ok
         }
         status = m.authorizationStatus
         if status == .authorizedWhenInUse || status == .authorizedAlways {

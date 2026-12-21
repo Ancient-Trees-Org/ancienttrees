@@ -38,6 +38,7 @@ struct MapWithSheet<Map: View, Header: View, Content: View, Floating: View>: Vie
     /// itself. The stop below it is a different number on purpose: see
     /// SheetVisibleHeightKey.
     @State private var livePoints: CGFloat?
+    @Environment(\.sheetCardRoom) private var cardRoom
     /// 0 at the half stop, 1 when the sheet is the page (SheetPageProgressKey).
     @State private var pageProgress: CGFloat = 0
     /// The whole screen's height, for the parallax below.
@@ -53,7 +54,7 @@ struct MapWithSheet<Map: View, Header: View, Content: View, Floating: View>: Vie
     /// landing eases.
     private var parallax: CGFloat {
         guard screenHeight > 0 else { return 0 }
-        let half = SheetHeight.half.points(in: screenHeight)
+        let half = max(SheetHeight.half.points(in: screenHeight), cardRoom)
         let live = livePoints ?? height.points(in: screenHeight)
         return -max(0, live - half) / 2
     }

@@ -34436,6 +34436,52 @@
         }
       },
       "comment": "answer to: did you take this photo yourself"
+    },
+    "Know a special tree closer by?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kennst du einen besonderen Baum in deiner Nähe?"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Conoces un árbol especial más cerca?"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vous connaissez un arbre remarquable plus près ?"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conosci un albero speciale più vicino?"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "もっと近くに特別な木を知っていますか？"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ken jij een bijzondere boom dichterbij?"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conheces uma árvore especial mais perto?"
+          }
+        }
+      }
     }
   },
   "version": "1.0"

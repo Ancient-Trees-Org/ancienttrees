@@ -25,6 +25,8 @@ import SwiftUI
 struct TreePlaceHeader: View {
     let tree: Tree
     let onClose: () -> Void
+    /// How far away, on the card that opened by itself (Kit/FirstTree.swift).
+    var near: String? = nil
 
     /// Species and age, the card's own line.
     private var meta: String {
@@ -34,7 +36,9 @@ struct TreePlaceHeader: View {
         } else if let lo = tree.ageMin, lo > 0 {
             parts.append(tree.ageMax.map { $0 > lo ? String(localized: "\(lo)-\($0) years") : String(localized: "\(lo) years") } ?? String(localized: "\(lo) years"))
         }
-        return parts.filter { !$0.isEmpty }.joined(separator: " · ")
+        // Too long for one line it breaks after a dot, never before one.
+        if let near { parts.append(near.replacingOccurrences(of: " ", with: "\u{00a0}")) }
+        return parts.filter { !$0.isEmpty }.joined(separator: "\u{00a0}· ")
     }
 
     var body: some View {
@@ -120,6 +124,8 @@ struct PinSelection: ViewModifier {
     @Binding var height: SheetHeight
     /// The card's own open, which a swipe up on the card also does.
     var open: ((Tree) -> Void)? = nil
+    /// See sheetCardRoom.
+    var room: CGFloat = 0
     @State private var before: SheetHeight?
     @Environment(\.colorScheme) private var scheme
 
@@ -127,6 +133,7 @@ struct PinSelection: ViewModifier {
         content
             // The card stop takes the tree's own height while one is chosen.
             .environment(\.sheetCardFits, selected != nil)
+            .environment(\.sheetCardRoom, room)
             .environment(\.sheetCardOpen, selected.flatMap { t in open.map { o in { o(t) } } })
             .environment(\.sheetCardID, open == nil ? nil : selected?.id)
             .onChange(of: selected) { old, new in
@@ -162,8 +169,8 @@ struct PinSelection: ViewModifier {
 
 extension View {
     func pinSelection(_ selected: Binding<Tree?>, height: Binding<SheetHeight>,
-                      open: ((Tree) -> Void)? = nil) -> some View {
-        modifier(PinSelection(selected: selected, height: height, open: open))
+                      open: ((Tree) -> Void)? = nil, room: CGFloat = 0) -> some View {
+        modifier(PinSelection(selected: selected, height: height, open: open, room: room))
     }
 }
 
@@ -173,9 +180,59 @@ struct TreePlaceBody: View {
     /// My trees (Hidde, 2026-10-20: the pin step "ook voor mijn eigen bomen").
     var ownPhoto: UIImage? = nil
     var isOwn = false
+    /// The one sentence on the card that opened by itself (Kit/FirstTree.swift).
+    var why: String? = nil
+    /// That tree is far: the ask for one closer by, and the add flow behind it.
+    var onAddCloser: (() -> Void)? = nil
     let onOpen: () -> Void
 
     var body: some View {
+        VStack(spacing: 0) {
+            if let why {
+                Text(why)
+                    .font(.callout)
+                    .foregroundStyle(Brand.ink)
+                    .multilineTextAlignment(.center)
+                    .lineLimit(4)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .dynamicTypeSize(...DynamicTypeSize.accessibility2)
+                    .frame(maxWidth: .infinity)
+                    .padding(.horizontal, 24)
+                    .padding(.top, -4)
+                    .padding(.bottom, 14)
+                    .accessibilityIdentifier("place-why")
+            }
+            card
+            if let onAddCloser { closer(onAddCloser) }
+        }
+    }
+
+    /// Google Maps' "Add a missing place" row, in the empty card's own clothes
+    /// (EmptyPlaceCard): surfaceMuted, radius 14, the same button words.
+    private func closer(_ add: @escaping () -> Void) -> some View {
+        HStack(spacing: 12) {
+            Text("Know a special tree closer by?")
+                .font(.system(size: 15, weight: .medium))
+                .foregroundStyle(Brand.ink)
+                .fixedSize(horizontal: false, vertical: true)
+                .frame(maxWidth: .infinity, alignment: .leading)
+            Text("Add a tree")
+                .font(.system(size: 15, weight: .semibold))
+                .foregroundStyle(Brand.ground)
+                .padding(.horizontal, 16).frame(minHeight: 44)
+                .background(Brand.moss, in: .capsule)
+                .fixedSize()
+                .sheetTap(add)
+                .accessibilityIdentifier("first-tree-add")
+        }
+        .dynamicTypeSize(...DynamicTypeSize.accessibility2)
+        .padding(.leading, 16).padding(.trailing, 12).padding(.vertical, 12)
+        .background(Brand.surfaceMuted, in: .rect(cornerRadius: 14))
+        .padding(.horizontal, 16)
+        .padding(.top, 12)
+    }
+
+    private var card: some View {
         // No heart on your own tree: it is in your collection already, the
         // rule the tree page keeps too.
         // A TAP, NOT A BUTTON (Hidde, 2026-11-04: "zodra ik hierover scroll,
@@ -184,7 +241,7 @@ struct TreePlaceBody: View {
         // moving under the finger; on iOS 26 that push froze the app in a
         // layout loop between the sheet and the map. tapUnlessDragged fires
         // only when the finger stayed still, as SheetLink does for the list.
-        TreeCard(tree: tree, showHeart: ownPhoto == nil && !isOwn, ownPhoto: ownPhoto, showText: false, photoRatio: 3.0 / 2.0)
+        TreeCard(tree: tree, showHeart: ownPhoto == nil && !isOwn, ownPhoto: ownPhoto, showText: false, photoRatio: onAddCloser == nil ? 3.0 / 2.0 : 370.0 / 206.0)
             .tapUnlessDragged(onOpen)
             // One element with the button trait, as SheetLink makes of a list
             // card, so VoiceOver and the UI tests still find one "place-card"

@@ -22,6 +22,19 @@ struct MapTab: View {
     /// asked", because the only way out of this one is Settings.
     var locationDenied: Bool = false
     var onUseMyLocation: () -> Void = {}
+    /// The tree that opens by itself, once, after the location question
+    /// (Kit/FirstTree.swift).
+    var first: FirstTree.Offer? = nil
+    /// The origin is the country of the phone's clock (FirstTree.home).
+    var atHome = false
+    /// The map is what is on screen: a first tree never opens behind a page or
+    /// another tab, and never later when somebody comes back.
+    var inFront = true
+    /// That tree's card while it is the one shown: its header has the distance
+    /// and its body the one sentence. Another pin, or letting go, ends it.
+    @State private var opened: FirstTree.Offer?
+    /// The camera going out to you and that tree (TreeMap.together).
+    @State private var together: TreeMap.Together?
 
     /// The recovery sheet, nil when shut. See PermissionRecovery.
     @State private var refused: Permission?
@@ -427,6 +440,8 @@ struct MapTab: View {
     private final class ViewMemo {
         nonisolated deinit {}  // no MainActor hop on the way out: SheetDragClock in BottomSheet.swift says why
         var listedKey: ViewKey?
+        var spanKey = ""
+        var span = 4000.0
         var listed: [(tree: Tree, km: Double)] = []
         var reachKey: ViewKey?
         var reach = 0
@@ -592,6 +607,7 @@ struct MapTab: View {
                     // opening shot when the phone finally answers. See
                     // TreeMap.focusIsFix.
                     focusIsFix: located,
+                    focusIsHome: atHome,
                     // ALWAYS BUILT, never added and removed (2026-09-04). It
                     // used to be dropped from the hierarchy at the full stop,
                     // and a stop only changes when a drag ENDS, so the control
@@ -600,8 +616,11 @@ struct MapTab: View {
                     // height instead, which is the same intention without the
                     // jump: by the time the sheet covers the map, it is gone.
                     showsRecentre: true,
+                    // Wide enough for a few trees (Kit/FirstTree.swift span).
+                    spanMeters: openingSpan,
                     region: $mapRegion,
                     moveTo: moveRequest,
+                    together: together,
                     selected: $selected)
                 .accessibilityIdentifier("tree-map")
                 .environment(\.mapTopCover, chromeBottom)
@@ -629,7 +648,7 @@ struct MapTab: View {
                 } else if let t = selected {
                     // Apple Maps' place row: share, name, cross. See
                     // TreePlaceSheet.swift for the measurements.
-                    TreePlaceHeader(tree: t, onClose: closePlace)
+                    TreePlaceHeader(tree: t, onClose: closePlace, near: nearLine(t))
                 }
                 // Invisible on purpose: a marker for testTappingAPinOpensItsTree
                 // to wait on, so it stops sleeping and guessing at when the
@@ -642,7 +661,8 @@ struct MapTab: View {
     /// A tapped tree's page, from its card: a tap, or a swipe up on it.
     private func openPlace(_ t: Tree) {
         let own = mine(for: t)
-        if own == nil { TreeSource.mark("map/pin") }
+        // Counted apart from a pin somebody chose (Kit/FirstTree.swift).
+        if own == nil { TreeSource.mark(opened(t) == nil ? "map/pin" : "map/first") }
         // The page grows out of the card on this map (TreeRise), yours as well
         // as ours (Hidde, 2026-12-09: "ook werkt het niet bij een zelf
         // toegevoegde boom"); pushed only if it is somehow not the one waiting
@@ -669,6 +689,8 @@ struct MapTab: View {
                     TreePlaceBody(tree: t,
                                   ownPhoto: mine(for: t).flatMap { sightings.thumbnail($0, maxPixel: 900) },
                                   isOwn: mine(for: t) != nil,
+                                  why: opened(t)?.why,
+                                  onAddCloser: opened(t).map { firstCard($0).ask } == true ? { navigator.collectNearby = true } : nil,
                                   onOpen: { openPlace(t) })
                 } else if let d = dropped {
                     DroppedPinBody(spot: d) {
@@ -836,6 +858,11 @@ struct MapTab: View {
             withAnimation(.spring(duration: 0.3)) { navigator.treePageOpen = up }
         }
         .onDisappear { navigator.treePageOpen = false }
+        .onChange(of: first?.token) { _, _ in
+            guard let o = first else { return }
+            Task { await show(o) }
+        }
+        .onChange(of: selected?.id) { _, id in if id != opened?.tree.id { opened = nil } }
         .task {
             if let id = debugSelect, let t = catalogue.tree(id) {
                 selected = t
@@ -899,7 +926,7 @@ struct MapTab: View {
         .toolbar(.hidden, for: .navigationBar)
         // A tapped pin: TreePlaceSheet.swift's PinSelection, shared with a
         // city's map and My trees.
-        .pinSelection($selected, height: $sheetHeight, open: openPlace)
+        .pinSelection($selected, height: $sheetHeight, open: openPlace, room: cardRoom)
         // TAPPING MAP WHILE ON IT: a chosen tree or pin goes, and the map comes
         // back to where you are, as its locate arrow does (Hidde, 2026-11-22).
         .onChange(of: navigator.scrollToTop?.token) { _, _ in
@@ -1043,6 +1070,76 @@ struct MapTab: View {
         flownPlace = p
         fly(to: p.lat, lng: p.lng, span: p.span)
         if sheetHeight == .peek || sheetHeight == .bar { sheetHeight = .card }
+    }
+
+    // MARK: the first tree
+
+    /// The offer behind this card, while it is the card that opened by itself.
+    private func opened(_ t: Tree) -> FirstTree.Offer? { opened?.tree.id == t.id ? opened : nil }
+
+    /// "500 m", "op 33 km", or the place where we do not know how far it is.
+    private func nearLine(_ t: Tree) -> String? {
+        guard let o = opened(t) else { return nil }
+        // The name says the place already as often as not.
+        guard let km = o.km else { return t.name.localizedCaseInsensitiveContains(t.city) ? nil : t.city }
+        let d = km < 10 ? units.short(km: km) : EmptyPlace.distance(km, units.unit)
+        return o.far ? String(localized: "\(d) away") : d
+    }
+
+    /// How high the card that opens by itself stands: its header, the sentence,
+    /// the photograph at this phone's width, the ask under it when the tree is
+    /// far, and the bar, with at least 120 points of map left for you and the
+    /// tree. Where the ask would end up behind the bar it is left out.
+    private func firstCard(_ o: FirstTree.Offer) -> (height: CGFloat, ask: Bool) {
+        let screen = UIScreen.main.bounds.size, wide = screen.width - 32
+        func lines(_ text: String, _ font: UIFont, _ width: CGFloat) -> CGFloat {
+            (text as NSString).boundingRect(with: .init(width: width, height: .infinity),
+                                            options: [.usesLineFragmentOrigin, .usesFontLeading],
+                                            attributes: [.font: font], context: nil).height
+        }
+        let foot = BottomSheet<EmptyView, EmptyView>.homeIndicatorDepth
+        let title = min(48, lines(o.tree.shownName, .systemFont(ofSize: 20, weight: .bold), wide - 112))
+        let why = o.why.map { 14 + min(110, lines($0, .preferredFont(forTextStyle: .callout), wide - 16)) } ?? 0
+        let top = 72 + title + why, bar = TabBar.floatDepth + 8
+        let room = screen.height - foot - chromeBottom - 120
+        let far = top + wide * 206 / 370 + 82 + bar
+        if o.far, far <= room { return (far, true) }
+        return (min(top + wide * 2 / 3 + bar, room), false)
+    }
+
+    private var cardRoom: CGFloat { opened.map { firstCard($0).height } ?? 0 }
+
+    /// The map goes out to you and the tree, and only then does its card rise.
+    /// Never over something somebody is already doing: a finger on the map, a
+    /// search, a tree or a pin of their own.
+    private func show(_ o: FirstTree.Offer) async {
+        func free() -> Bool {
+            inFront && selected == nil && dropped == nil && !searching && focusPlace == nil
+                && !Self.movedThisLaunch && Date().timeIntervalSince(o.at) < 6
+        }
+        // A moment on your own place first, or the two moves read as one jump.
+        if o.you != nil { try? await Task.sleep(for: .milliseconds(500)) }
+        guard free() else { return }
+        together = .init(token: o.token, treeId: o.tree.id,
+                         you: o.you.map { .init(latitude: $0.lat, longitude: $0.lng) },
+                         tree: .init(latitude: o.tree.lat, longitude: o.tree.lng),
+                         card: firstCard(o).height) {
+            guard free() else { return }
+            opened = o
+            selected = o.tree
+            Measure.event("first_tree", ["tree": o.tree.id, "away": FirstTree.band(o.km),
+                                         "answer": o.you == nil ? "denied" : "allowed"])
+        }
+    }
+
+    /// How wide the map opens (FirstTree.span), worked out once per place.
+    private var openingSpan: Double {
+        let key = "\(Int(origin.lat * 100))|\(Int(origin.lng * 100))|\(catalogue.version)"
+        if viewMemo.spanKey != key {
+            viewMemo.spanKey = key
+            viewMemo.span = FirstTree.span(around: origin, trees: catalogue.trees)
+        }
+        return viewMemo.span
     }
 
     /// The cross: the list comes back at the height it had, the pin shrinks.
@@ -1706,11 +1803,12 @@ struct MapTab: View {
 /// the sheet together and fade together under it.
 private struct RidesTheSheet<Content: View>: View {
     @Environment(\.sheetPoints) private var live
+    @Environment(\.sheetCardRoom) private var room
     @ViewBuilder var content: Content
 
     var body: some View {
         GeometryReader { g in
-            let place = TreeMap.recentrePlacement(coverage: live ?? 0, mapHeight: g.size.height)
+            let place = TreeMap.recentrePlacement(coverage: live ?? 0, mapHeight: g.size.height, room: room)
             content
                 .opacity(place.alpha)
                 .allowsHitTesting(place.alpha > 0.05)
