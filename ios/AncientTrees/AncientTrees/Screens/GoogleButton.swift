@@ -89,7 +89,7 @@ struct SignInPill<Mark: View>: View {
         // guidance keep the icon at the edge and the label on the centre line.
         Text(title)
             .font(.brand(17, .bold, relativeTo: .headline))
-            .lineLimit(1).minimumScaleFactor(0.8)
+            .lineLimit(1).minimumScaleFactor(0.5)
             .frame(maxWidth: .infinity)
             .padding(.horizontal, 50)
             .overlay(alignment: .leading) {

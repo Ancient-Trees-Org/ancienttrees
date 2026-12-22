@@ -9,8 +9,6 @@ package app.ancienttrees.ui
 // and nothing behind it; the system back leaves the app, as on any first screen.
 // Off without a release: data/app-switches.json "signin_wall": false.
 
-import androidx.compose.foundation.layout.Spacer
-import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.offset
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.foundation.Image
@@ -89,26 +87,13 @@ fun SignInWall(account: Account) {
                 .imePadding()
                 .testTag("signin-wall"),
         ) {
-            Spacer(Modifier.weight(1f).heightIn(min = 24.dp))
-            Column(
-                horizontalAlignment = Alignment.CenterHorizontally,
-                verticalArrangement = Arrangement.spacedBy(26.dp),
-                modifier = Modifier.fillMaxWidth().padding(horizontal = 28.dp),
-            ) {
-                AppIconTile(size = 64.dp, radius = 15.dp)
-                Column(
-                    horizontalAlignment = Alignment.CenterHorizontally,
-                    verticalArrangement = Arrangement.spacedBy(2.dp),
-                    modifier = Modifier.semantics(mergeDescendants = true) { heading() },
-                ) {
-                    Text(stringResource(R.string.discover_hero_1), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 30.sp, color = brand.ink, textAlign = TextAlign.Center)
-                    Text(stringResource(R.string.discover_hero_2), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 30.sp, color = brand.moss, textAlign = TextAlign.Center)
-                }
-                // What it is for, adding included (SignInWall.swift, 2026-12-22): 12 under the promise.
-                Text(stringResource(R.string.signin_wall_line), fontSize = 16.sp, color = brand.inkSoft, textAlign = TextAlign.Center,
-                    modifier = Modifier.offset(y = (-14).dp))
-            }
-            Spacer(Modifier.weight(1f).heightIn(min = 24.dp))
+            // The sign-in part is measured first; the top gets what is left, centred in it, and shows
+            // the most that fits (SignInWall.swift ViewThatFits): icon, promise and line, icon and
+            // promise, the promise alone, or nothing. The terms fell off a small phone at large text.
+            FirstThatFits(
+                Modifier.weight(1f).fillMaxWidth().padding(horizontal = 28.dp),
+                { WallTop(icon = true, line = true) }, { WallTop(icon = true, line = false) }, { WallTop(icon = false, line = false) },
+            )
             Column(
                 verticalArrangement = Arrangement.spacedBy(18.dp),
                 modifier = Modifier.fillMaxWidth().padding(horizontal = 24.dp).padding(top = 24.dp, bottom = 12.dp),
@@ -140,4 +125,35 @@ fun SignInWall(account: Account) {
             }
         }
     } }
+}
+
+@Composable
+private fun WallTop(icon: Boolean, line: Boolean) {
+    val brand = Brand.colors
+    Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(26.dp)) {
+        if (icon) AppIconTile(size = 64.dp, radius = 15.dp)
+        Column(
+            horizontalAlignment = Alignment.CenterHorizontally,
+            verticalArrangement = Arrangement.spacedBy(2.dp),
+            modifier = Modifier.semantics(mergeDescendants = true) { heading() },
+        ) {
+            Text(stringResource(R.string.discover_hero_1), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 30.sp, color = brand.ink, textAlign = TextAlign.Center)
+            Text(stringResource(R.string.discover_hero_2), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 30.sp, color = brand.moss, textAlign = TextAlign.Center)
+        }
+        // What it is for, adding included (SignInWall.swift, 2026-12-22): 12 under the promise.
+        if (line) Text(stringResource(R.string.signin_wall_line), fontSize = 16.sp, color = brand.inkSoft, textAlign = TextAlign.Center,
+            modifier = Modifier.offset(y = (-14).dp))
+    }
+}
+
+/** SwiftUI's ViewThatFits, vertically: the first of these no taller than the room, centred; nothing when none is. */
+@Composable
+private fun FirstThatFits(modifier: Modifier, vararg choices: @Composable () -> Unit) {
+    androidx.compose.ui.layout.SubcomposeLayout(modifier) { c ->
+        val free = c.copy(minWidth = 0, minHeight = 0, maxHeight = androidx.compose.ui.unit.Constraints.Infinity)
+        val fits = choices.indices.firstNotNullOfOrNull { i ->
+            subcompose(i, choices[i]).firstOrNull()?.measure(free)?.takeIf { it.height <= c.maxHeight }
+        }
+        layout(c.maxWidth, c.maxHeight) { fits?.let { it.place((c.maxWidth - it.width) / 2, (c.maxHeight - it.height) / 2) } }
+    }
 }

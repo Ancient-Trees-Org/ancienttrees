@@ -13,6 +13,14 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-22 session: adding a tree is said where people look
+
+- **Asked** by Hidde after two readers wished, as a Plus feature, for something the app already does. Four mock rounds, chosen part by part; "laten we het doorvoeren overal" (DECISIONS.md, 2026-12-22).
+- **Website and mails, live with this deploy**: Add a tree in the desktop bar (from 1001px; the menu keeps its row under that and on the phone); a "Is a tree missing?" block in the weekly mail.
+- **iPhone and Android, in the code, reach people with the next app build**: tab bar tree-with-plus and Add; a line on the first screen and a switch for the weekly mail; the Discover card in new words, higher up; the empty profile opens at full height with a sample and two buttons; switches on Android lost Material's lilac; the first screen fits at the largest text on both (the terms fell off a small Android, all three buttons read "Continue with").
+- **Welcome mail, built and OFF**: `scripts/welcome_mail.py`, `welcome-mail.yml`, `test_welcome_mail.py`. To switch on, after Hidde's yes on a test mail: set START to that moment. Nobody who signed up before START gets it.
+- **Checked**: iPhone 134 unit tests and the sign-in, tab and profile walks on an iPhone SE; Android unit tests and the sign-in walk; screens looked at in en, de, fr, dark and largest text. Not walked: the full ButtonWalk and FlowWalk of either app; the release check does those.
+
 ## 2026-12-22 session: what happens when an ambassador goes quiet
 
 - **Asked** by Hidde after a list of ambassadors by activity: 14 of the 60 with an account never added anything, and of the ten of those who got the December check-in one answered.

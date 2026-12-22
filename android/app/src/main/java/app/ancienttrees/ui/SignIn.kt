@@ -598,9 +598,11 @@ fun SignInPill(
             .testTag(tag),
         contentAlignment = Alignment.Center,
     ) {
-        Text(
-            title, fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 17.sp, color = fg, maxLines = 1,
-            modifier = Modifier.padding(horizontal = 50.dp),
+        // Shrinks before it is cut: at the largest text all three read "Continue with" (2026-12-22).
+        androidx.compose.foundation.text.BasicText(
+            title, maxLines = 1, modifier = Modifier.padding(horizontal = 50.dp),
+            style = androidx.compose.ui.text.TextStyle(fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 17.sp, color = fg),
+            autoSize = androidx.compose.foundation.text.TextAutoSize.StepBased(minFontSize = 9.sp, maxFontSize = 17.sp, stepSize = 0.5.sp),
         )
         if (mark != null) Box(Modifier.align(Alignment.CenterStart).padding(start = 22.dp).size(18.dp)) {
             CompositionLocalProvider(LocalContentColor provides fg) { mark() }
