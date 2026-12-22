@@ -4552,6 +4552,16 @@
         "date": "2026-12-22",
         "why": "said no by mail: lives elsewhere, visits only now and then"
       }
+    },
+    {
+      "user_id": "p_c2ac01f3ba84b4c76aaaf7a6",
+      "place_slug": "zaanstad",
+      "place_name": "Zaanstad",
+      "date": "2026-12-22",
+      "trees": [
+        "The Wingnut of Hoornseveld"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
