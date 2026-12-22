@@ -406,7 +406,23 @@
         "contributor_user_id": "p_264eb67579e22a44975f68fa",
         "sighting_id": "5956a950-5f99-4038-b795-02402410cfab",
         "note": "Photographed by a reader and sent through the app (2026-12-21); viewed and approved on 2026-12-21: the whole tree in a park in low evening sun: a thick, buttressed, fluted trunk splitting at about head height into several big limbs, one long limb reaching far out to the left, bare winter crown, picnic tables round its foot, a yellow slide and playground behind, parking and street lamps to the right, daylight, colour, no overlay. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/fwo_006-the-jim-warren-park-hackberry-601b6f0b.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1067,
+          "taken_month": 12,
+          "season_seen": "bare",
+          "source": "contributor",
+          "contributor_user_id": "p_264eb67579e22a44975f68fa",
+          "sighting_id": "601b6f0b-ec9a-4893-828d-eaf67bfceb3e",
+          "note": "Photographed by a reader and sent through the app (2026-12-20); a viewing pass approved it on 2026-12-22: The whole hackberry in winter, bare, among the playground and picnic tables in Jim Warren Park, in daylight. The page's lead, a closer view of the same trunk, shows the tree larger in the frame, so this one goes in the gallery. Species seen: bare broadleaf with a short flared, furrowed trunk, wide spreading crown of fine twigs, the habit of a big hackberry. Fits the description: a big lone tree in the playground area, thick trunk ringed by round picnic tables, splitting at head height into several great limbs with one reaching far out to the side. Beside the photographs on the page: Same habit in both: a short flared trunk splitting at about head height into several upright leads, with one long limb reaching out almost level to the left; the same yellow slide and round picnic tables beside it. Taken from further back and another side than the lead.. The same trunk by: the long low limb reaching out almost level to one side from the fork. The blind look could not tell; nothing about its place speaks against it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     }
   ],
   "question_meta": "Six old trees around Franklin, Tennessee, from the Wise Old Oak and the Osage orange at Carnton to the Ruth Witness Tree in Arrington.",

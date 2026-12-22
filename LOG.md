@@ -1,6 +1,12 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-22 reader judge: a second photograph of the Jim Warren Park Hackberry
+
+- **Franklin, Tennessee, The Jim Warren Park Hackberry (fwo_006)** has a second reader's photograph in its gallery. It shows the whole tree bare in winter among the playground. I compared it with the page's lead and the trunk matches: the same fork at head height and the same long low limb. The blind look said "cannot_tell". No GPS speaks against it (taken at our pin), so under the 2026-12-20 rule it goes up. The closer lead stays the lead, and the new photo is filed as `bare`.
+- Nothing else was waiting: no copyright notices, reports, note checks, edits by readers, feedback, tips or readers' words. `reader_backlog.py --unjudged` returned 0 at the start and at the end.
+- The 12 old `lead` rows in `_sightings.json` are our own account's photographs and were left alone, as before. qa source-only, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-22 reader judge: the Trillo Roundabout holm oak's first photograph
 
 - **Madrid, The Holm Oak of the Trillo Roundabout (mad_007)** now has its first photograph, a reader's. It shows the whole oak against a winter sunset on its grassy island, with roads curving round it, 14 m from our pin. It leads the page, filed under December, with no season look because the tree is evergreen. The reader was mailed.
