@@ -71,6 +71,25 @@ def test_undo_sticks():
     assert "second@example.org" not in dnc(sent)
 
 
+def test_undo_survives_the_store():
+    """push() unions lists, so a removal has to go up with replace()."""
+    import private_store as ps
+    d = pathlib.Path(tempfile.mkdtemp())
+    (d / "data").mkdir()
+    p, up = "data/outreach-sent.json", []
+    (d / p).write_text('{"do_not_contact": []}')
+    old = '{"do_not_contact": ["a@example.org"]}'
+    assert "a@example.org" in ps.merged(p, (d / p).read_text(), old)
+    keep = ps.ROOT, ps.SNAPSHOT, ps.req
+    try:
+        ps.ROOT, ps.SNAPSHOT = str(d), str(d / "snap.json")
+        ps.req = lambda path, method="GET", body=None, prefer=None: up.extend(body)
+        ps.replace([p])
+    finally:
+        ps.ROOT, ps.SNAPSHOT, ps.req = keep
+    assert up == [{"path": p, "content": '{"do_not_contact": []}'}], up
+
+
 def test_no_send_log_refuses():
     d = pathlib.Path(tempfile.mkdtemp())
     try:

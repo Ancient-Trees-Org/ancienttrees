@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-22 session: no unsubscribe button on the welcome mail
+
+- **The welcome mail has no List-Unsubscribe header anymore** (Hidde: "Ja, doe maar"). Forty-five minutes after it went on, a new reader tapped Apple Mail's Unsubscribe, which mails "unsubscribe" to info@. The inbox read put them on do_not_contact, and that also stops "your tree is live". The mail goes once, so there is nothing to stop. A written no still counts. The weekly mail keeps its own link.
+- **`opt_out.py --undo` now holds.** private_store.py push unions lists, so an address taken off came back with the push. The undo syncs first, then writes the two files with the new `private_store.replace()`.
+- That reader is off the list again.
+
 ## 2026-12-22 reader judge: the Faro de Moncloa ginkgo gets a reader's age
 
 - **Madrid, The Ginkgo below the Faro de Moncloa (mad_021)** now shows an age: about 80 years, give or take 20, by a reader's estimate (60 to 100). This came from a reader's correction, report 1000226. The page had no age before. The age is in the English page and the Spanish overlay. The report had words of their own, so no mail went out; it was closed `holds` with no draft.

@@ -37,5 +37,6 @@ for lang in w.LANGS:
     subject, doc, text = m.render(lang)
     ok(f"{lang}: whole", set(m.T[lang]) == set(m.T["en"]) and "Ancient Trees" in subject and "None" not in doc and "\u2014" not in doc + text)
     ok(f"{lang}: no App Store link", "apps.apple" not in doc and "play.google" not in doc)
+ok("no unsubscribe button on a mail that goes once", m.message("a@b.c", "en")["List-Unsubscribe"] is None)
 print("all fine" if not bad else f"{bad} wrong")
 sys.exit(1 if bad else 0)

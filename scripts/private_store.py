@@ -286,6 +286,22 @@ def push(only=None):
     print(f"private_store: pushed {len(rows)} changed file(s)")
 
 
+def replace(paths):
+    """Write these files to the store as they are here, without the merge: the
+    only way something REMOVED stays removed, since push() unions lists
+    (2026-12-22: opt_out.py --undo came back with every push). Call it right
+    after sync(), so nothing newer is overwritten."""
+    here = {p: open(os.path.join(ROOT, p), encoding="utf-8").read() for p in paths}
+    req("/rest/v1/private_files?on_conflict=path", "POST",
+        [{"path": p, "content": c} for p, c in here.items()],
+        prefer="resolution=merge-duplicates,return=minimal")
+    snap = _snapshot()
+    if snap is not None:
+        snap.update({p: _hash(c) for p, c in here.items()})
+        _save_snapshot(snap)
+    print(f"private_store: replaced {len(here)} file(s)")
+
+
 def migrated():
     """True once the files have left the repository (their patterns are in
     .gitignore); before that, nothing needs syncing."""

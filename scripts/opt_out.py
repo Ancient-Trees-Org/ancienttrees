@@ -165,9 +165,12 @@ def undo(address, sent_log=SENT_LOG, ledger=LEDGER):
 
 def main():
     if "--undo" in sys.argv:
+        import private_store
+        private_store.sync()  # the newest list first; replace() does not merge
         n = undo(sys.argv[sys.argv.index("--undo") + 1])
-        print("taken off the do-not-contact list" if n else "was not on the list",
-              "; now run: python3 scripts/private_store.py push")
+        if n:
+            private_store.replace([os.path.relpath(p, ROOT) for p in (SENT_LOG, LEDGER) if os.path.exists(p)])
+        print("taken off the do-not-contact list, here and in the store" if n else "was not on the list")
         return 0
     rows = recent(30)
     for r in rows:

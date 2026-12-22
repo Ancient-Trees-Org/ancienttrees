@@ -544,12 +544,14 @@ def draw_for(D, ts):
     D["images"].update(pictures([t for t in ts if t["key"] not in D["images"]], D["focus"], D["key"], D["upload"]))
 
 
-def message(to, subject, doc, text, off):
+def message(to, subject, doc, text, off=None):
+    """`off`: the unsubscribe address, for a mail that comes back every week."""
     m = EmailMessage()
     m["From"] = formataddr(("Ancient Trees", "info@ancienttrees.app"))
     m["To"] = to
     m["Subject"] = subject
-    m["List-Unsubscribe"] = f"<{off}>"
+    if off:
+        m["List-Unsubscribe"] = f"<{off}>"
     m.set_content(text)
     m.add_alternative(doc, subtype="html")
     return m

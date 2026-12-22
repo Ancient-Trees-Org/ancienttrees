@@ -157,8 +157,10 @@ def people_now(key, start):
 
 def message(to, lang, art=ART):
     subject, doc, text = render(lang, art)
-    m = w.message(to, subject, doc, text, "mailto:info@ancienttrees.app?subject=unsubscribe")
-    return m
+    # No unsubscribe header (Hidde, 2026-12-22): it goes once, and one tap on
+    # Apple Mail's button put a new reader on do_not_contact, which also stops
+    # "your tree is live". A written no still counts (scripts/opt_out.py).
+    return w.message(to, subject, doc, text)
 
 
 def send(key):
