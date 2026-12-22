@@ -461,6 +461,9 @@ private fun TreeDetailInner(
                     if (suggestionPending) SuggestionPending()
                     FactsBlock(tree, actions, onAdd = { if (signedIn) addingFacts = true else actions.onNeedsSignIn { addingFacts = true } })
                 }
+                // Seasons, then your photographs, above the story, as on the iPhone (Hidde, 2026-12-22).
+                SeasonsRow(tree, onOpen = { viewerZoomed = false; viewerAt = it }, onAdd = { startAddPhoto() })
+                YourPhotos(tree, actions) { ownViewerAt = it }
                 Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                     val tr = LocalTranslation.current
                     val story = if (tr?.showing == true) AnnotatedString(tr.shown(tree.story)) else storyText(tree)
@@ -471,8 +474,6 @@ private fun TreeDetailInner(
                     )
                     TranslationLine()
                 }
-                SeasonsRow(tree, onOpen = { viewerZoomed = false; viewerAt = it }, onAdd = { startAddPhoto() })
-                YourPhotos(tree, actions) { ownViewerAt = it }
                 NotesSection(tree, account, signedIn, actions)
                 GettingThere(tree, kmAway, onPlace = {
                     actions.onPlacePin?.invoke() ?: run { reportOpening = context.getString(R.string.opening_pin) }

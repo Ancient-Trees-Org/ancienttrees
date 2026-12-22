@@ -324,6 +324,7 @@ struct TreeDetail: View {
                     }
                     // THE SEASONS ROW under the facts (Hidde, 2026-10-31: "op
                     // mobile ... zit het wel in weg" directly under the photo).
+                    // Above the story on every surface (Hidde, 2026-12-22).
                     if mine == nil { AnyView(seasonsRow) }
                     // YOUR PHOTOGRAPHS OF THIS TREE, high, because they are
                     // the reason somebody who has been here opens the page

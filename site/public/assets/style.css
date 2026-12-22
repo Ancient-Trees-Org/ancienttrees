@@ -4605,6 +4605,8 @@ a.td-species:hover b { text-decoration: underline; }
 .tree-page .tb-ticket { margin: 0; padding: 12px 0; border: 0; border-bottom: 1px solid var(--cream-dark); background: none; }
 
 .tree-page .td-story-wrap { margin-top: 18px; }
+/* Under the seasons the story keeps a section's distance. */
+.tree-page .td-seasons ~ .td-story-wrap { margin-top: 2rem; }
 .tree-page .td-story-more { margin-top: 0; min-height: 44px; text-decoration: none; }
 
 /* Notes: cards with a hairline, your own on light green and first. */

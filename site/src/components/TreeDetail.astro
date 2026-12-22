@@ -316,12 +316,8 @@ const OWN_WORDS = new Set(["tdy_001"]);
       </p>
     )}
 
-    {/* THE STORY: whole up to 150 words, past that five lines with Read
-        more (storyLong above). The inline script at the foot folds it. */}
-    <div class="td-story-wrap" data-long={storyLong ? "1" : undefined}>
-      <div class="prose-block td-story"><p set:html={latinHtml(p.story)} /></div>
-      {storyLong && <button type="button" class="td-story-more" data-more={U.readMore} data-less={U.readLess} hidden>{U.readMore}</button>}
-    </div>
+    {/* THE SEASONS, then your photographs, above the story on every surface
+        (Hidde, 2026-12-22: "doe de seizoenen boven bij beide en hou gelijk"). */}
     {seasonal && (
       <section class="td-section td-seasons" data-south={loc.latitude! < 0 ? "1" : undefined}>
         <h2>{U.seasonsHeading}<span class="td-seasons-n">{U.seasonsTally(seasonsFilled)}</span></h2>
@@ -364,6 +360,13 @@ const OWN_WORDS = new Set(["tdy_001"]);
       <h2 class="td-yours-h"></h2>
       <div class="td-yours-row"></div>
     </section>
+
+    {/* THE STORY: whole up to 150 words, past that five lines with Read
+        more (storyLong above). The inline script at the foot folds it. */}
+    <div class="td-story-wrap" data-long={storyLong ? "1" : undefined}>
+      <div class="prose-block td-story"><p set:html={latinHtml(p.story)} /></div>
+      {storyLong && <button type="button" class="td-story-more" data-more={U.readMore} data-less={U.readLess} hidden>{U.readMore}</button>}
+    </div>
 
   </div>
 

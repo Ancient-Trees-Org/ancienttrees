@@ -5031,6 +5031,27 @@ def check_the_story_folds_alike():
             ) if need not in (ROOT / f).read_text()]
 
 
+def check_the_seasons_stand_above_the_story():
+    """The Seasons row, then your own photographs, then the story, on the
+    website, iPhone and Android (Hidde, 2026-12-22: "doe de seizoenen boven
+    bij beide en hou gelijk"). The iPhone had this order and the others the
+    reverse until that day."""
+    problems = []
+    for f, marks in (
+        ("site/src/components/TreeDetail.astro",
+         ('class="td-section td-seasons"', '<section class="td-yours"', '<div class="td-story-wrap"')),
+        ("ios/AncientTrees/AncientTrees/Screens/TreeDetail.swift",
+         ("AnyView(seasonsRow)", "AnyView(yourPhotos)", "AnyView(story)")),
+        ("android/app/src/main/java/app/ancienttrees/ui/TreeDetail.kt",
+         ("                SeasonsRow(tree, ", "                YourPhotos(tree, ", "StoryFold.limit(")),
+    ):
+        text = (ROOT / f).read_text()
+        at = [text.find(m) for m in marks]
+        if -1 in at or at != sorted(at):
+            problems.append("%s: the order is not seasons, your photographs, story" % f)
+    return problems
+
+
 def check_the_save_on_a_photo_is_one_look():
     """The save button on a photograph looks the same on the iPhone, Android
     and the website: the numbers in data/save-on-photo.json (a white disc,
@@ -6668,6 +6689,7 @@ def main():
         check_every_search_finds_a_place_in_every_language,
         check_the_save_on_a_photo_is_one_look,
         check_the_story_folds_alike,
+        check_the_seasons_stand_above_the_story,
         check_the_share_card_is_one_look,
         check_the_count_on_the_bell_is_one_look,
         check_every_reader_photo_has_an_owner,
