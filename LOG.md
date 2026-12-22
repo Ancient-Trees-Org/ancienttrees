@@ -21,6 +21,8 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - 164 people have a photograph with a heart from somebody else, most of them one heart. Hidde's own have none, so he does not see that part on his own page.
 - The country under Worldwide is the flag somebody picked, else the phone's region (the website: the computer's time zone). Android now also finds the region when a language is picked for this app alone.
 - Android's sheet button grows to two lines at the largest text; it cut "Sag mir, wenn es da ist".
+- **About sixty flags were drawn wrong on the iPhone** (Hidde: "de japan vlag is afgesneden"): iOS misplaces a clip path under a transform in flag-icons' SVGs, so Japan's disc was cut and the United States had no stars. All 257 are pictures now (`scripts/flag_assets.py`), and Android takes the same ones. The website's were right.
+- The quiet arrow after the three counts is back: it says the row opens.
 - The iPhone check for the previous version was red because GitHub had no Mac free ("not acquired by Runner"), not because of a test.
 
 ## 2026-12-22 session: no unsubscribe button on the welcome mail

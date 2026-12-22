@@ -83,10 +83,17 @@ fun StatsRow(host: PeopleHost, userId: String, name: String, reload: Int = 0) {
     var stats by remember(userId) { mutableStateOf(ProfileStats.cached(userId)) }
     LaunchedEffect(userId, reload) { stats = load(host, userId, fresh = reload > 1) }
     val s = stats?.takeIf { !it.isEmpty } ?: return
-    StatsNumbers(s, Modifier.clickable(role = Role.Button) {
-        Measure.event("stats-open", mapOf("whose" to if (name.isEmpty()) "mine" else "other"))
-        host.openStats(userId, name)
-    }.testTag("profile-stats-row"))
+    Row(
+        Modifier.fillMaxWidth().clickable(role = Role.Button) {
+            Measure.event("stats-open", mapOf("whose" to if (name.isEmpty()) "mine" else "other"))
+            host.openStats(userId, name)
+        }.testTag("profile-stats-row"),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        StatsNumbers(s, Modifier.weight(1f))
+        // The quiet arrow that says it opens (ProfileStatsPage.swift row).
+        Icon(Sym.ChevronRight, null, tint = Brand.colors.inkSoft.copy(alpha = 0.6f), modifier = Modifier.size(18.dp))
+    }
 }
 
 /** The row itself; the page draws it at its top, where it opens nothing. */
@@ -120,12 +127,11 @@ private fun StatsNumbers(s: ProfileStats, modifier: Modifier = Modifier) {
                 }
             }
         },
-        modifier = Modifier
+        modifier = modifier
             .fillMaxWidth()
             .heightIn(min = 44.dp)
-            .then(modifier)
             // Polarsteps' row, measured (ProfileStatsPage.swift row, 2026-12-22): 8 in from the picture,
-            // three equal columns, a hairline between them, no chevron.
+            // three equal columns, a hairline between them.
             .padding(horizontal = 8.dp),
         content = {
             // Collected first (Hidde, 2026-12-22): the one number everybody has.

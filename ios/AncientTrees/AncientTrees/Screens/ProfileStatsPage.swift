@@ -47,7 +47,13 @@ struct StatsRow: View {
     }
 
     private func row(_ s: ProfileStats) -> some View {
-        Numbers(stats: s)
+        // The quiet arrow that says it opens (Hidde, 2026-12-22: "de subtiele pijl
+        // achter de stats ... wel goed"), beside the three columns.
+        HStack(spacing: 0) {
+            Numbers(stats: s)
+            Image(systemName: "chevron.right").font(.caption.weight(.semibold))
+                .foregroundStyle(Brand.inkSoft.opacity(0.6)).accessibilityHidden(true)
+        }
             .contentShape(.rect)
             .accessibilityElement(children: .combine)
             .accessibilityAddTraits(.isButton)
@@ -62,8 +68,7 @@ struct StatsRow: View {
     /// POLARSTEPS' ROW, measured on Hidde's own profile (2026-12-22: "zou je de
     /// opzet qua fontsize en uitlijning van polarsteps kunnen jatten"): the first
     /// number 8 in from the picture above it, three equal columns, a hairline 31
-    /// tall between them with 13 after it, 17 over 13. No chevron, as there: it
-    /// took its width out of the third column only.
+    /// tall between them with 13 after it, 17 over 13.
     private func row(_ s: ProfileStats) -> some View {
         // Equal columns, and a long word ("premières trouvailles") takes what it
         // needs from the other two; at the largest text one under the other.

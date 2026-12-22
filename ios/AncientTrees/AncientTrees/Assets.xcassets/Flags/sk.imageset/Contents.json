@@ -1,15 +1,12 @@
 {
   "images": [
     {
-      "filename": "sk.svg",
+      "filename": "sk.png",
       "idiom": "universal"
     }
   ],
   "info": {
     "author": "xcode",
     "version": 1
-  },
-  "properties": {
-    "preserves-vector-representation": true
   }
 }

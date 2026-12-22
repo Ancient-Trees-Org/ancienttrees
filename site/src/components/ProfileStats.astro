@@ -29,6 +29,7 @@ const COUNTS = [
         <span class="ps-w" data-one={t.one} data-many={t.many}></span>
       </span>
     ))}
+    <Fragment set:html={icon("caret-right", "bold", "ic ps-go")} />
   </button>
 )}
 {part === "sheet" && (
@@ -71,6 +72,7 @@ const COUNTS = [
      with a 14 corner and a hairline, 28 between sections. */
   .ps-row { display: flex; align-items: center; width: 100%; min-height: 44px; margin: 12px 0 0; padding: 0 8px; border: 0; background: none; font: inherit; color: var(--ink); text-align: left; cursor: pointer; }
   .ps-row[hidden] { display: none; }
+  .ps-go { flex: none; width: 12px; height: 12px; color: var(--ink-light); }
   .ps-stat { flex: 1; min-width: 0; display: flex; flex-direction: column; box-sizing: border-box; padding-right: 6px; }
   .ps-row .ps-stat + .ps-stat { padding-left: 13px; background: linear-gradient(var(--cream-dark), var(--cream-dark)) left center / 1px 31px no-repeat; }
   .ps-n { display: flex; align-items: center; gap: 4px; }

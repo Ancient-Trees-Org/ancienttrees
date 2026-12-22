@@ -1,15 +1,12 @@
 {
   "images": [
     {
-      "filename": "tw.svg",
+      "filename": "tw.png",
       "idiom": "universal"
     }
   ],
   "info": {
     "author": "xcode",
     "version": 1
-  },
-  "properties": {
-    "preserves-vector-representation": true
   }
 }

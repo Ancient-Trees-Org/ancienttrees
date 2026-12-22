@@ -1,15 +1,12 @@
 {
   "images": [
     {
-      "filename": "hu.svg",
+      "filename": "hu.png",
       "idiom": "universal"
     }
   ],
   "info": {
     "author": "xcode",
     "version": 1
-  },
-  "properties": {
-    "preserves-vector-representation": true
   }
 }
