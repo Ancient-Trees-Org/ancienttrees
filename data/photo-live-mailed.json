@@ -4525,23 +4525,18 @@
    ]
   },
   "p_72fc57ce4422e6977117aa69": {
-   "last": "2026-12-08",
-   "pending": [
-    {
-     "sighting_id": "7eeec7b9-8afa-4eb1-bfbd-742a9e0a8e05",
-     "tree_id": "nsh_002",
-     "tree_name": "Southern Red Oak at Godchaux Hall",
-     "city": "Nashville",
-     "city_slug": "nashville",
-     "display_name": null,
-     "live": "2026-12-22"
-    }
-   ],
+   "last": "2026-12-22",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "fe19ee91-0d3d-412f-a2b3-f9d818cd6dfa",
      "tree_id": "nsh_006",
      "mailed": "2026-12-08"
+    },
+    {
+     "sighting_id": "7eeec7b9-8afa-4eb1-bfbd-742a9e0a8e05",
+     "tree_id": "nsh_002",
+     "mailed": "2026-12-22"
     }
    ]
   },
