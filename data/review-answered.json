@@ -178,8 +178,8 @@
       "at": "2026-12-12T09:12:50+00:00"
     },
     "2026-12-22": {
-      "note": "iOS app run 50925141219 failed on infrastructure: test and floor-look jobs never got a macOS runner ('job was not acquired by Runner of type hosted'); look and floor jobs passed. No code fault.",
-      "at": "2026-12-22T03:04:47+00:00"
+      "note": "iOS app run 50925141219: two jobs (test, floor-look) never got a macOS runner (hosted-runner capacity, no assertion failed); look and floor passed. Not a code fault.",
+      "at": "2026-12-22T05:14:01+00:00"
     }
   }
 }

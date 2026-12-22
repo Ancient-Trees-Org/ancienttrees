@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-22 05:11 UTC window, eighth attempt: nothing to build, one red answered
+
+Nothing changed in the product. Rung 1: reader backlog empty; one new tree note (El Hierro juniper, "its wind-shaped form") read and left up. Rung 2: health.py exit 1 on two items. The iOS app failure (run 50925141219) was hosted macOS runner capacity ("job was not acquired by Runner of type hosted"; `look` and `floor` passed, `test` and `floor-look` never started), answered with `health.py --answer`. The one open APP bug row (Perth tree count, 2026-12-15) already has its test and waits for the reader to confirm, so nothing to fix. Own research is paused: 0 READY leads, enrich says nothing to do, recognise has no stuck trees, reader_words has nothing unplaced, pagegaps lists only "unknown species" (not real pages). No trees shipped. Press drafts stay on hold until 2027-01-05. No tool call was refused.
+
 ## 2026-12-22 night window, seventh attempt: nothing to ship
 
 Pulled, no claims, `leads.py --ready` 0, `passcheck.py --pending` only stale files, duplicates and id clashes, recognise --stuck, reader_words, pagegaps (only non-species gaps) and open code-audit rows all empty. Own research is paused, so no verify pass was dispatched. Shipped nothing.
