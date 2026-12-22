@@ -395,6 +395,11 @@
    "outcome": "live",
    "tree": "las-vegas/lvg_014"
   },
+  "bfbf7d45d0479985": {
+   "date": "2026-12-22",
+   "outcome": "declined",
+   "why": "the sender's logo from the mail signature, not a tree"
+  },
   "bff64c8e26fdf135": {
    "date": "2026-12-11",
    "outcome": "declined",
