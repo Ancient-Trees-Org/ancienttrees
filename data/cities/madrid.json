@@ -3,10 +3,10 @@
   "country": "Spain",
   "face_tree_id": "mad_010",
   "status": "needs_curation",
-  "intro": "Madrid's most remarkable trees are almost all immigrants, brought in by royal gardeners testing whether foreign species could survive freezing winters and scorching, dry summers. A Mexican swamp cypress has outlasted every native tree in the city's most famous park. A Himalayan cedar, an Atlas Mountains cedar, and a Caucasus elm all found the Madrid plateau survivable enough to grow for centuries. Even the city's oldest documented holm oak, one of the few genuinely native species here, grows wild in what was once a royal hunting ground. Spain's Regional Catalogue of Singular Trees protects every one of them.",
-  "meta_description": "Madrid's remarkable trees are mostly foreign transplants: a Mexican cypress, a Himalayan cedar, a Caucasus elm. Nineteen, and where to find them.",
+  "intro": "Madrid's most remarkable trees are almost all immigrants, brought in by royal gardeners testing whether foreign species could survive freezing winters and scorching, dry summers. A Mexican swamp cypress has outlasted every native tree in the city's most famous park. A Himalayan cedar, an Atlas Mountains cedar, and a Caucasus elm all found the Madrid plateau survivable enough to grow for centuries. Even the city's oldest documented holm oak, one of the few genuinely native species here, grows wild in what was once a royal hunting ground. The region's Catalogue of Singular Trees protects most of them.",
+  "meta_description": "Madrid's remarkable trees are mostly foreign transplants: a Mexican cypress, a Himalayan cedar, a Caucasus elm. Twenty-one, and where to find them.",
   "question_answer": "Madrid's oldest tree, by most accounts, is the Ahuehuete, a Montezuma cypress in the Parterre garden of Retiro Park, though its exact age is genuinely disputed: legend and old guidebooks claim it was planted in 1633, which would make it almost 400 years old, while recent studies by city arborists suggest it may be a much younger 200 years or less. Either way it stands in the Parterre, a five minute walk from Puerta de Alcala.",
-  "question_meta": "Madrid's oldest tree is a disputed-age Mexican cypress in Retiro Park, claimed at 400 years but possibly 200. Its story and eighteen more trees.",
+  "question_meta": "Madrid's oldest tree is a disputed-age Mexican cypress in Retiro Park, claimed at 400 years but possibly 200. Its story and twenty more trees.",
   "question_context": "The Ahuehuete of the Parterre carries two irreconcilable stories about its own age. Guidebooks and the sign at its base repeat a long-standing claim that it was planted in 1633, during the creation of the Retiro as a royal hunting estate under the Count-Duke of Olivares, which would make it close to 400 years old and the oldest tree in Madrid by a wide margin. Specialists, including technicians from Madrid's own city council, are skeptical: the Parterre garden itself was laid out in 1714, replacing whatever vegetation existed before, and some estimates place the tree's planting after 1814, closer to two centuries old rather than four. Montezuma cypresses are native to Mexican wetlands and can live for millennia in the right conditions, so age alone cannot settle the question from the tree's condition. What is not disputed is the species: a swamp cypress from a country most Madrid residents have never associated with their own most famous park, thriving on the plateau for at least two centuries. Getting there: Puerta de Alcala, then a five minute walk into the Parterre garden.",
   "faq": [
     {
@@ -15,7 +15,7 @@
     },
     {
       "q": "Where is the best place to see old trees in Madrid?",
-      "a": "Retiro Park, which holds eleven of the twenty trees on this list, more than any other single site, including the Ahuehuete, a Himalayan cedar, a three-trunked yew and a grove of bald cypresses."
+      "a": "Retiro Park, which holds eleven of the twenty-one trees on this list, more than any other single site, including the Ahuehuete, a Himalayan cedar, a three-trunked yew and a grove of bald cypresses."
     },
     {
       "q": "Are Madrid's remarkable trees free to see?",
@@ -400,10 +400,17 @@
       "access": "Free, public park",
       "transport": "Moncloa (Metro L3/L6), 10 min walk",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/mad_009-the-grandfather-cedar-of-parque-del-oeste.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_4ada88f99abaf1d75c2590c1",
+        "sighting_id": "280f49f4-17ff-4e65-8b35-058ccdc89729",
+        "note": "Photographed by a reader and sent through the app (2026-12-22); a viewing pass approved it on 2026-12-22: The Grandfather Cedar itself, looking up from the lawn: one massive trunk dividing into several upswept limbs and long level branches, one sawn limb stump low on the left, the crown of blue-green needle sprays filling the frame against the sun; daylight, colour. GPS 16 m from our pin in Parque del Oeste, and the page had no photograph at all. Species seen: cedar: short needles in tufts on level, layered sprays, blue-green tint, thick grey-brown fissured bark: Atlas cedar. Fits the description: a very large old cedar alone on grass in a park, a trunk that fits 4.25 m round and a crown far above the frame, as the story and recognition line describe.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
       "notes": "No source found gives a specific planting date or precise current age for this tree; the age range given is bounded only by the species' 1840 introduction to Europe and general knowledge of Atlas cedar growth rates, stated honestly as an estimate rather than a researched figure. Coordinates corrected 2026-07-26 to a named \"Cedro del Atlas\" node in OpenStreetMap (id 10261810384), the only tree in Parque del Oeste tagged with that Spanish common name, about 300m from the previous estimate but inside the same park and consistent with the Fuente de la Salud/Ruperto Chapi area sources describe. Photo added 2026-07-29: File:Cedrus atlantica 20090311.jpg (CC BY 3.0), whose own Commons description explicitly names Cedrus atlantica, Parque del Oeste, Madrid. Downloaded and personally viewed: a genuine, correctly-identified Atlas cedar branch and needle close-up, species confirmed by the silvery-blue needle clusters. Held at found_needs_check rather than approved: the photo carries no GPS data and is a needle macro with no trunk or landmark in frame, so it cannot positively confirm this is El Abuelo specifically rather than another Atlas cedar elsewhere in the park (OSM shows only one tree named that way, which favours it being the same tree, but the photo itself can't prove it).",
@@ -867,6 +874,52 @@
         "contributor_user_id": "p_acc3139c313da0b5f7b664fa",
         "sighting_id": "401ade6e-89ac-4cce-9878-ddd5d68cfc42",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-12-20, through the app); viewed and approved on 2026-12-20: the whole tree from the lawn: a massive eucalyptus with a broad, heavy grey-green crown on thick pale limbs, a low rope around its base, cedars, an olive and stone pines around it, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    },
+    {
+      "id": "mad_021",
+      "name": "The Ginkgo below the Faro de Moncloa",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "location": {
+        "address": "Parque del Oeste, below the Faro de Moncloa, 28008 Madrid",
+        "latitude": 40.4356027,
+        "longitude": -3.72199194,
+        "neighbourhood": "Moncloa-Aravaca"
+      },
+      "story": "This ginkgo grows on the lawns of Parque del Oeste, in the shadow of the Faro de Moncloa viewing tower. Its trunk is short and gnarled and opens low into long limbs that reach out over the grass, about three metres round as a visitor measured it. Ginkgos turn butter yellow in autumn and drop their leaves almost all at once.",
+      "how_to_recognise": "A wide, low-branched ginkgo alone on the lawn with the Faro de Moncloa tower rising just behind it; in late autumn its fallen leaves lie in a yellow ring round the trunk.",
+      "access": "Free; Parque del Oeste is a public park, open daily.",
+      "verified_sources": [
+        "Sent with a photograph by a reader through the Ancient Trees app, 2026-12-22 (sighting 5000b836)"
+      ],
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "5000b836-b861-4999-9519-bd9ca7a7a40b",
+        "moved_m": 0,
+        "date": "2026-12-22",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "found_by_reader": {
+        "sighting_id": "5000b836-b861-4999-9519-bd9ca7a7a40b",
+        "date": "2026-12-22"
+      },
+      "verify_notes": "2026-12-22 reader judge: sent by a reader (5000b836-b861-4999-9519-bd9ca7a7a40b, through the app). Photograph viewed: a broad old ginkgo, bare in winter, its short gnarled trunk opening low into long limbs that reach out level over the lawn, a carpet of fallen yellow leaves round its foot, the Faro de Moncloa tower behind, storm clouds and sunlight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Ginko Biloba', species 'Ginkgo', girth 300 cm (in the story as theirs). The Faro de Moncloa stands in the photograph behind the tree.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/mad_021-ginkgo-below-the-faro-de-moncloa.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_4ada88f99abaf1d75c2590c1",
+        "sighting_id": "5000b836-b861-4999-9519-bd9ca7a7a40b",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-22, through the app); viewed and approved on 2026-12-22: a broad old ginkgo, bare in winter, its short gnarled trunk opening low into long limbs that reach out level over the lawn, a carpet of fallen yellow leaves round its foot, the Faro de Moncloa tower behind, storm clouds and sunlight, colour. Not an open licence: ask before reuse elsewhere."
       }
     }
   ]

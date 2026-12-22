@@ -84,6 +84,79 @@
    "agreed": null
   },
   {
+   "id": "sight:280f49f4-17ff-4e65-8b35-058ccdc89729",
+   "seen": "2026-12-22",
+   "kind": "photo of a tree we map",
+   "tree": "The Grandfather Cedar of Parque del Oeste",
+   "city": "Madrid",
+   "species": "Atlas Cedar (Cedrus atlantica)",
+   "photo": "out/sightings/280f49f4-17ff-4e65-8b35-058ccdc89729.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 16,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Atlas Cedar (Cedrus atlantica)"
+   },
+   "verdict": "publish",
+   "reason": "The Grandfather Cedar itself from the lawn, its massive trunk and layered blue-green sprays in daylight, GPS 16 m from our pin; the page had no photograph, so it leads.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:1ad5bd75-1571-4b87-a3f6-14f4e2c2d3c0",
+   "seen": "2026-12-22",
+   "kind": "photo of a tree we map",
+   "tree": "The Brockwell Oak",
+   "city": "London",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "photo": "out/sightings/1ad5bd75-1571-4b87-a3f6-14f4e2c2d3c0.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 2040,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak (Quercus robur)"
+   },
+   "verdict": "hold",
+   "reason": "doubt_location: a broad oak in a split-rail fence, but its location lies 2 km south of Brockwell Park and neither look could match the trunk; the reader is asked where it was taken (photo_elsewhere).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:5000b836-b861-4999-9519-bd9ca7a7a40b",
+   "seen": "2026-12-22",
+   "kind": "a tree we do not map",
+   "tree": "Ginko Biloba",
+   "city": null,
+   "species": "Ginkgo",
+   "photo": "p_4ada88f99abaf1d75c2590c1/5000B836-B861-4999-9519-BD9CA7A7A40B.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 300,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": 0.452,
+    "via": "girth",
+    "note": "45% of the genus reference (663 cm, n=86, max 1520)"
+   },
+   "verdict": "publish",
+   "reason": "A broad, low-branched old ginkgo on the lawn of Parque del Oeste below the Faro de Moncloa, gnarled trunk, yellow leaf fall round it, phone GPS fix; somewhat special, live as madrid/mad_021.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:db747e84-cda5-49a6-b109-0212ac29484c",
    "seen": "2026-12-21",
    "kind": "a tree we do not map",

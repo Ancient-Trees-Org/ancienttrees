@@ -908,7 +908,7 @@ def foreign_name(n):
         return False  # "The Plane of Mont\u00e9e Saint-S\u00e9bastien" (250 towns, 2026-12-22)
     # "Queens Giant" and "Old Baldy" are English without a tree word; "Tanzlinde" is not (seed 21).
     return bool(re.search(r"[^\x00-\x7F]|\b(?:de|der|des|di|del|van|von|an der)\b [A-Z]|^\d| no [A-Z]\w+$|"
-                          r"(?i)(?:linde|eiche|baum|boom|eik|lipa|dub|tilleul|ch[eê]ne|arbre|albero|quercia|olivo|[aá]rbol|roble|castagno)\b", n))
+                          r"(?i:linde|eiche|baum|boom|eik|lipa|dub|tilleul|ch[eê]ne|arbre|albero|quercia|olivo|[aá]rbol|roble|castagno)\b", n))
 
 
 def says(n, city):

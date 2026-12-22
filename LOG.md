@@ -1,6 +1,14 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-22 reader judge: a Madrid ginkgo and the Madrid cedar's first photograph
+
+- **Live**: a new reader's tree, The Ginkgo below the Faro de Moncloa (madrid/mad_021): a broad, low-branched old ginkgo in Parque del Oeste, the reader's photograph leads, pin on their phone's GPS fix, titles in seven languages, the Spanish page with it. Madrid's texts now count twenty-one trees (the intro no longer says the regional catalogue protects every one).
+- **Live**: the first photograph of The Grandfather Cedar of Parque del Oeste (mad_009), a reader's, taken 16 m from our pin.
+- **Held** (`doubt_location`): a reader's photo sent for The Brockwell Oak. Its location lies 2 km south of Brockwell Park, and neither look could match the trunk. The reader sent it only to their own collection (no submissions row), so no mail went. The photo_elsewhere question ("Is it the same tree, or another oak nearby? Could you tell us where you took it?") waits for a session to send it as a one-mail batch to the account's address.
+- **Breakage fixed**: `scripts/push_trees.py` `foreign_name()` put a `(?i)` flag in the middle of a regex, which Python 3.14 refuses, so test_push_trees and test_push_send failed qa. Now a scoped `(?i:...)`, same matches; both tests pass.
+- Reports, note checks, readers' edits, feedback and copyright notices: none open. `reader_backlog.py --unjudged` empty at start and end.
+
 ## 2026-12-22 session: notifications are in the code, switched off
 
 - **On Hidde's word** ("Ja, zet live"): the notifications for both apps, their sender and the settings page are on main with `"push": false` in data/app-switches.json. Nobody gets a notification and nobody is asked. The privacy page already says how they will work.

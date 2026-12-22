@@ -13083,8 +13083,29 @@
    "reason": "wrong_subject: our own account's demo send again (named Demo, GPS in Amsterdam, 358 km off): the same huge camphor on a grassy mound at a Japanese shrine, shrine hut, stone lantern and wooden fence as the earlier demo sends, not the hollow propped yew in Totteridge churchyard. Not a reader's tree, s"
   },
   "5000b836-b861-4999-9519-bd9ca7a7a40b": {
-   "outcome": "lead",
-   "date": "2026-12-22"
+   "outcome": "published",
+   "date": "2026-12-22",
+   "tree_id": "mad_021",
+   "city_slug": "madrid",
+   "file": "mad_021-ginkgo-below-the-faro-de-moncloa.jpg"
+  },
+  "280f49f4-17ff-4e65-8b35-058ccdc89729": {
+   "outcome": "published",
+   "date": "2026-12-22",
+   "tree_id": "mad_009",
+   "city_slug": "madrid",
+   "file": "mad_009-the-grandfather-cedar-of-parque-del-oeste.jpg",
+   "reason": "The Grandfather Cedar itself, looking up from the lawn: one massive trunk dividing into several upswept limbs and long level branches, one sawn limb stump low on the left, the crown of blue-green needle sprays filling the frame against the sun; daylight, colour. GPS 16 m from our pin in Parque del O",
+   "lat": 40.43509824,
+   "lon": -3.72296043,
+   "extras": 0,
+   "pin_checked": "2026-12-22"
+  },
+  "1ad5bd75-1571-4b87-a3f6-14f4e2c2d3c0": {
+   "outcome": "held",
+   "date": "2026-12-22",
+   "tree_id": "lon_026",
+   "reason": "doubt_location: a bare broad oak with a short massive trunk and broken stubs at its fork, inside a split-rail fence on a slope, sent for the Brockwell Oak; the file is turned on its side. Its location lies 2,040 m from our pin (earlier readers' fixes stood within 40 m), and neither my look nor the b"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
