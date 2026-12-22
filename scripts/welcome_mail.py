@@ -40,7 +40,8 @@ OUT = os.path.join(w.ROOT, "out", "welcome")
 
 # HIDDE'S SWITCH: the moment from which new accounts get it, ISO with a zone
 # ("2026-12-23T12:00:00+00:00"). None: nothing goes. His yes on a test mail sets it.
-START = None
+# On since then ("Zet hem aan", 2026-12-22).
+START = "2026-12-22T15:04:03+00:00"
 
 MAX_AGE = datetime.timedelta(days=2)
 ART = w.SITE + "/mail/"

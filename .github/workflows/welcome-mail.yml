@@ -3,7 +3,7 @@ name: Welcome mail
 # Once, to everybody who signed in for the first time (Hidde, 2026-12-22;
 # scripts/welcome_mail.py). Four times an hour; GitHub drops some, and a
 # welcome half an hour later is still a welcome. START in that script is
-# Hidde's switch: while it is None the first step says no and nothing runs.
+# Hidde's switch, on since 2026-12-22; None there stops it.
 
 on:
   schedule:
@@ -60,4 +60,5 @@ jobs:
           # No pull, no send: an empty log would greet everybody again.
           python3 scripts/private_store.py pull
           python3 scripts/welcome_mail.py --send || true
-          python3 scripts/private_store.py push
+          # A lost log would greet the same people again, so it tries three times.
+          python3 scripts/private_store.py push || { sleep 15; python3 scripts/private_store.py push; } || { sleep 45; python3 scripts/private_store.py push; }

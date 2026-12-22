@@ -24,7 +24,7 @@ Hidde, 2026-11-19: "geef me ook een visualisatie van alle het mailverkeer waar e
 | Moment | Subject | When | Who sends | Script |
 |---|---|---|---|---|
 | Account | Welcome to Ancient Trees | After creating an account | automatic | supabase/functions/send-email |
-| Account | Welcome to Ancient Trees (Hello, tree lover!) | Once, within about half an hour of a first successful sign-in, whatever the way in (email, Google, Apple); what it is for and how to add a tree. Off until START is set in the script (since 2026-12-22) | automatic | scripts/welcome_mail.py (welcome-mail.yml) |
+| Account | Welcome to Ancient Trees (Hello, tree lover!) | Once, within about half an hour of a first successful sign-in, whatever the way in (email, Google, Apple); what it is for and how to add a tree. On since 2026-12-22, for accounts made after that moment | automatic | scripts/welcome_mail.py (welcome-mail.yml) |
 | Account | Sign-in link or code, password reset, confirm new address | Only when they ask for it | automatic | supabase/functions/send-email |
 | Account | The same sign-in mail again, when an email sign-up never got in | An hour later; signed-only addresses once more after midnight UTC; never a third time | automatic | scripts/signin_watch.py (knock) |
 | New tree | Your tree is on Ancient Trees: <tree name> | Tree goes live; asks for what is missing (age, trunk, story); P.S. ambassador when the place has none | automatic | scripts/tree_approved.py |
