@@ -20,6 +20,15 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - **On**: Hidde approved texts and timing ("Ja, slot eraf"). Dry run on the live data: nobody today, Leuven first in early February; Pamplona and Lisbon are left to him (`quiet_by_hand`).
 - The digest gets a line on a day a badge comes off or somebody he writes to himself is due.
 
+## 2026-12-22 session: the Android app opens with a lighter first frame (for build 17)
+
+- **Why**: Play's 11.93% of sessions with too many frozen frames. Google flags a daily session once more than 0.1% of its frames take over 700 ms, and frames drawn with OpenGL are not counted. Measured on store build 16: a cold start counts 17 to 41 frames, the slow start frames among them, and eight pans of the map add none. So one slow first frame is enough to flag a visit. Likely, not proven on real phones; it is not one of Play's core vitals. Slow cold starts (over 5 s) were 0 to 0.8% on builds 13 to 15.
+- **Changed**: the cover's photograph is unpacked on its own thread before the first frame (`CoverPhoto`, ui/HeroCover.kt), the system splash waits for it a second at most, and the release carries a start profile of our own code (`android/app/src/main/baseline-prof.txt`, recorded by `scripts/android_start_profile.py`; no new dependency).
+- **Measured** on the emulator, release builds of the same commit, 12 starts each in alternating order: first frame 223 to 134 ms, slowest frame 239 to 158 ms (medians).
+- **Tested**: unit tests, and FlowWalk, SignInWallWalk and SheetGoesWalk on the debug build (39 of 39). The shrunk release was opened and recorded: splash, photograph, wall, no crash and no black flash; its tabs were not walked.
+- **Not known**: the split per build and phone. It is only in Play Console, under hidde@ancienttrees.app, which was not signed in in his Chrome. Compare the share for build 17 with 16 once 17 has been out a week.
+- `android_release_walk.py` cannot get past the sign-in wall and fails on the tabs, with and without this change.
+
 ## 2026-12-22 reader judge: a reader's second Zaandam wingnut is live
 
 - New on the map: **The Wingnut of Hoornseveld** (zaanstad/zaa_010), sent through the app (sighting 0778f333) by the reader who photographed the Talmaplein wingnut. Their July photograph from under the crown shows a big Caucasian wingnut, with a mossy leaning trunk rising from one huge low limb and hung with seed strings. It is a different trunk from zaa_006, 900 m away. The pin was placed by hand, so it is approximate (by the Brikstraat cycle path). The story gives their 200 cm girth as theirs. Titles are in seven languages. The Zaanstad intro, meta and FAQ now say five trees.

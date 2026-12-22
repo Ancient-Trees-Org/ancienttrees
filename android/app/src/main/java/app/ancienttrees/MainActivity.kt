@@ -128,6 +128,8 @@ class MainActivity : ComponentActivity() {
         app.ancienttrees.account.Unnamed.load(this)
         // The system splash, then the app's theme (themes.xml Theme.AncientTrees.Starting).
         androidx.core.splashscreen.SplashScreen.Companion.run { installSplashScreen() }
+            // Until the cover's photograph is unpacked, a second at most (CoverPhoto).
+            .setKeepOnScreenCondition { app.ancienttrees.ui.CoverPhoto.holdsSplash() }
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         // Play's "update now" screen, only below the build the server names (account/UpdateGate.kt).
@@ -142,6 +144,7 @@ class MainActivity : ComponentActivity() {
         // opened it was read then, and the restored stack already holds its page.
         link = if (savedInstanceState == null) intent?.data else null
         launch = LaunchArgs.from(intent, applicationInfo)
+        if ("-no-cover" !in launch.args) app.ancienttrees.ui.CoverPhoto.start(applicationContext)
         app.ancienttrees.ui.cameraRefusedForTest = "-camera-refused" in launch.args
         app.ancienttrees.ui.ContentTranslation.fake = "-fake-translate" in launch.args
         app.ancienttrees.account.DemoNames.on = "-demo-names" in launch.args

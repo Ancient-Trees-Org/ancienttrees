@@ -86,8 +86,10 @@ android {
     buildTypes {
         getByName("release") {
             // R8 shrinks and renames; proguard-rules.pro keeps what is found by name.
-            isMinifyEnabled = true
-            isShrinkResources = true
+            // -PstartProfile: names as written, so scripts/android_start_profile.py can record
+            // which code a start runs (src/main/baseline-prof.txt). Never what goes to Play.
+            isMinifyEnabled = !project.hasProperty("startProfile")
+            isShrinkResources = !project.hasProperty("startProfile")
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
             if (uploadKey.isNotEmpty()) signingConfig = signingConfigs.getByName("upload")
             // NO NATIVE SYMBOLS TO SHIP (2026-11-20): Play warns they are missing, but
