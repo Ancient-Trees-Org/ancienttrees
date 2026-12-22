@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-22 daily publish: queue empty
+
+- **Daily publish: queue empty.** No builder and no verified research file has reached main since the 2026-12-21 check. Every written tree in the verified files was compared with data/cities by id, position and name: all are live, some under another id, except the Tulsa English oak (tsa_003, kept out on purpose: young and unmeasured) and Häradseken (rmg_001, no public path). Neither waits for the pace. Nothing published by this run, no claims standing, preflight 0 problems.
+- For Hidde: the daily task "publish-held-trees-daily" can be switched off under Scheduled; nothing waits for it.
+
 ## 2026-12-22 The page behind a profile's numbers, after Polarsteps' Travel stats
 
 - **Order of the row**: collected, first finds, photos.
