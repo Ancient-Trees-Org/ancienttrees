@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-22 eleventh attempt: same state, nothing built
+
+No claims standing, 0 READY leads, prepare.py names no workable staged city (own research paused). Rung 2: the iOS run 50925141219 failed because its `test` and `floor-look` jobs were cancelled at 57 minutes (runner capacity, not an assertion; `look` and `floor` passed), same as the earlier attempts' answer. The one open app bug (Perth tree count) waits for the reader's confirmation. Shipped nothing.
+
 ## 2026-12-22 tenth attempt: same state
 
 Nothing changed in the product. Re-checked claims (none), READY (0), pending (only Taiwan and Wexford have one unwritten tree each, under the six-tree minimum; the rest are stale or id collisions), recognise, reader_words: all empty. No trees shipped.
