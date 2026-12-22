@@ -1323,6 +1323,37 @@
    },
    "tree": "rumskulla/rkm_001"
   },
+  "40c70a2c-9b6e-48ef-ae72-c14abab4072a": {
+   "extras": {
+    "1": {
+     "date": "2026-12-22",
+     "file": "fod_001-the-monkey-puzzles-of-the-cyril-hart-arboretum-40c70a2c-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-22",
+     "file": "fod_001-the-monkey-puzzles-of-the-cyril-hart-arboretum-40c70a2c-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-22",
+     "reason": "duplicate",
+     "verdict": "left_out",
+     "what": "the same frame as photograph 2"
+    }
+   },
+   "same": {
+    "1": {
+     "cannot_tell_why": "close_up"
+    },
+    "2": {
+     "feature": "two straight trunks standing almost touching, pale grey and bare to well above head height",
+     "in_new": "centre, the pair of trunks rising together",
+     "in_old": "centre and right, the two close trunks under the crown"
+    }
+   },
+   "tree": "forest-of-dean/fod_001"
+  },
   "412d732a-a569-428b-a51e-cd7bb7f82119": {
    "extras": {
     "1": {

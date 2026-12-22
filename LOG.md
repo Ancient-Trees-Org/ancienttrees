@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-22 reader judge: monkey puzzles in the Forest of Dean
+
+- **New on the map: The Monkey Puzzles of the Cyril Hart Arboretum** (forest-of-dean/fod_001), a reader's app tree: a tall, close group of monkey puzzles under one crown, beside a path in Forestry England's arboretum by the Speech House. The reader's photograph leads; a bark close-up and a second view of the stand from the other side are in the gallery, and a duplicate frame was left out. The reader placed the pin by hand, so it is approximate (it falls inside the arboretum on OpenStreetMap). Arboretum facts (1915, Ernest Wilson, over 200 species, free from dawn to dusk) come from Forestry England's page. New place Forest of Dean (one tree, so no place page yet); titles in seven languages; city names resolved.
+- Nothing else waited: no copyright notices, no reports, no note checks, no edits, no feedback; `reader_backlog.py --unjudged` empty at start and end. qa source-only clean, preflight 0 problems, i18ncheck clean.
+
 ## 2026-12-22 daily publish: queue empty
 
 - **Daily publish: queue empty.** No builder and no verified research file has reached main since the 2026-12-21 check. Every written tree in the verified files was compared with data/cities by id, position and name: all are live, some under another id, except the Tulsa English oak (tsa_003, kept out on purpose: young and unmeasured) and Häradseken (rmg_001, no public path). Neither waits for the pace. Nothing published by this run, no claims standing, preflight 0 problems.

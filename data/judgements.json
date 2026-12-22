@@ -223,6 +223,34 @@
    "agreed": null
   },
   {
+   "id": "lead:40c70a2c-9b6e-48ef-ae72-c14abab4072a",
+   "seen": "2026-12-22",
+   "kind": "a tree we do not map",
+   "tree": "Monkey Puzzle",
+   "city": null,
+   "species": "Monkey Puzzle",
+   "photo": "p_71169c5ba9a5dcbc0a305720/40C70A2C-9B6E-48EF-AE72-C14ABAB4072A.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Monkey Puzzle"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a tall close group of monkey puzzles under one crown in the Cyril Hart Arboretum, Forest of Dean; live as forest-of-dean/fod_001 with two further photographs, the duplicate left out.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:db747e84-cda5-49a6-b109-0212ac29484c",
    "seen": "2026-12-21",
    "kind": "a tree we do not map",

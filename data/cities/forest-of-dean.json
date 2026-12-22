@@ -1,0 +1,105 @@
+{
+  "city": "Forest of Dean",
+  "country": "United Kingdom",
+  "status": "needs_curation",
+  "intro": "The Forest of Dean is an old royal forest in west Gloucestershire, between the Severn and the Wye. At its heart, beside the Speech House, Forestry England keeps the Cyril Hart Arboretum, planted in 1915 and now home to more than 200 species, some from the seed Ernest Wilson brought back from China. A reader sent us its tall group of monkey puzzles.",
+  "meta_description": "The monkey puzzles of the Cyril Hart Arboretum in the Forest of Dean: where the tall group stands and what we know about it.",
+  "hero_tree_id": "fod_001",
+  "oldest_tree_id": "fod_001",
+  "trees": [
+    {
+      "id": "fod_001",
+      "name": "The Monkey Puzzles of the Cyril Hart Arboretum",
+      "species": "Monkey Puzzle (Araucaria araucana)",
+      "location": {
+        "address": "The Cyril Hart Arboretum, Speech House Road (B4226), Forest of Dean, Gloucestershire GL16 7EL",
+        "latitude": 51.8076778488848,
+        "longitude": -2.54755883931908,
+        "neighbourhood": "Speech House"
+      },
+      "location_site": "The Cyril Hart Arboretum",
+      "story": "The Cyril Hart Arboretum was planted in 1915 beside the Speech House in the middle of the Forest of Dean, partly with trees grown from the seed the plant hunter Ernest Wilson brought back from China. Among its more than 200 species, by Forestry England's count, stands this group of monkey puzzles, the Chilean conifer whose stiff, scaly branches hang down like ropes.\n\nSeveral tall trunks rise close together, straight and grey, and their crowns have grown into one shaggy mass above the path. We do not know when they were planted.",
+      "how_to_recognise": "Beside a grass path in the arboretum: a close group of tall monkey puzzles, their straight pale grey trunks bare to well above head height under one shaggy crown of drooping, rope-like branches.",
+      "access": "Free, in the Cyril Hart Arboretum, open every day from dawn to dusk; free parking. It may close in stormy weather.",
+      "verified_sources": [
+        "https://forestryengland.uk/the-cyril-hart-arboretum (Forestry England: established in 1915 with trees from Ernest Wilson's 1910 explorations of China, over 200 tree species, open dawn to dusk, no parking charges, near the Speech House on the B4226)",
+        "A reader's photographs through the app, 2026-12-22"
+      ],
+      "found_by_reader": {
+        "sighting_id": "40c70a2c-9b6e-48ef-ae72-c14abab4072a",
+        "date": "2026-12-22"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "40c70a2c-9b6e-48ef-ae72-c14abab4072a",
+        "date": "2026-12-22",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix. It falls inside the Cyril Hart Arboretum (OpenStreetMap)."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-22 reader judge: sent by a reader through the app (40c70a2c-9b6e-48ef-ae72-c14abab4072a), named 'Monkey Puzzle', no note, no age or girth, pin placed by hand. Photographs viewed: a tall stand of monkey puzzles from the grass below, three straight grey trunks under one shaggy crown of drooping rope-like branches, autumn colour and a felled log behind, daylight, colour. A bark close-up and two near-identical views of the same stand from the other side came with it. The pin reverse-geocodes to The Cyril Hart Arboretum, Speech House Road (OpenStreetMap). Arboretum facts from Forestry England's page. No register entry within 100 m. Published under the closed list for a reader's tree (Hidde, 2026-11-17).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/fod_001-monkey-puzzles-of-the-cyril-hart-arboretum.jpg",
+        "taken_month": 11,
+        "taken_month_basis": "the photograph's own date",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1204,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_71169c5ba9a5dcbc0a305720",
+        "sighting_id": "40c70a2c-9b6e-48ef-ae72-c14abab4072a",
+        "sign_subject": false,
+        "note": "Photographed by a reader and sent through the app (2026-12-22); viewed and approved on 2026-12-22: a tall stand of monkey puzzles from the grass below, three straight grey trunks under one shaggy crown of drooping rope-like branches, autumn colour and a felled log behind, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/fod_001-the-monkey-puzzles-of-the-cyril-hart-arboretum-40c70a2c-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 11,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_71169c5ba9a5dcbc0a305720",
+          "sighting_id": "40c70a2c-9b6e-48ef-ae72-c14abab4072a-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-22 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/fod_001-the-monkey-puzzles-of-the-cyril-hart-arboretum-40c70a2c-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 11,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_71169c5ba9a5dcbc0a305720",
+          "sighting_id": "40c70a2c-9b6e-48ef-ae72-c14abab4072a-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-22 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ],
+  "question_meta": "The monkey puzzles in the Cyril Hart Arboretum, Forest of Dean: what they are and where to find them.",
+  "question_answer": "A close group of tall monkey puzzles grows beside a grass path in the Cyril Hart Arboretum, near the Speech House in the middle of the Forest of Dean. The arboretum is free and open every day from dawn to dusk.",
+  "question_context": "The Cyril Hart Arboretum is run by Forestry England on the B4226 near the Speech House, in the centre of the Forest of Dean in Gloucestershire. It was established in 1915, partly with trees grown from what the plant hunter Ernest Wilson brought back from his 1910 explorations of China, and was first known as the Speech House Arboretum. It was later renamed after Dr Cyril Hart, who served the forest for a lifetime and was one of its Senior Verderers. Forestry England counts more than 200 tree species in it. The monkey puzzle, Araucaria araucana, is a conifer from the Andes of Chile and Argentina with stiff, overlapping scale leaves that make its branches look like ropes. In this group several straight trunks stand close together and their crowns have grown into one. We do not know when they were planted. Entry and parking are free, the arboretum is open from dawn to dusk every day, and it may close in stormy weather.",
+  "faq": [
+    {
+      "q": "Where are the monkey puzzles in the Forest of Dean?",
+      "a": "In the Cyril Hart Arboretum, beside the Speech House on the B4226, close to a grass path."
+    },
+    {
+      "q": "Is the Cyril Hart Arboretum free?",
+      "a": "Yes. Forestry England charges nothing for entry or parking, and it is open from dawn to dusk every day."
+    },
+    {
+      "q": "How old is the arboretum?",
+      "a": "It was established in 1915. We do not know when the monkey puzzles themselves were planted."
+    }
+  ]
+}

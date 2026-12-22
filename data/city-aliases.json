@@ -2172,6 +2172,18 @@
       "Kláštor Fontenay",
       "Cistercijanska opatija v Fontenayju"
     ],
+    "forest-of-dean": [
+      "Forêt de Dean",
+      "Bosque de Dean",
+      "Foresta di Dean",
+      "Floresta de Dean",
+      "Deani-erdő",
+      "Foraois Dean",
+      "Fforest y Ddena",
+      "Deango basoa",
+      "Hutan Dean",
+      "Deanskogen"
+    ],
     "foresta-umbra": [
       "Gargano",
       "Promontorio del Gargano",
@@ -7785,6 +7797,7 @@
     "fontainebleau": "Fontainebleau",
     "fonte-colombo": "Sanctuary of Greccio",
     "fontenay-abbey": "Abbey of Fontenay",
+    "forest-of-dean": "Forest of Dean",
     "foresta-umbra": "Gargano",
     "formentera": "Formentera",
     "formigine": "Formigine",
