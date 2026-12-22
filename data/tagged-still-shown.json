@@ -1,9 +1,9 @@
 {
  "generated": "scripts/tagged_shown.py",
  "since": "2026-11-01",
- "google_data_through": "2026-12-20",
+ "google_data_through": "2026-12-21",
  "tagged_pages_shown": 1055,
- "impressions": 4504,
+ "impressions": 4505,
  "clicks": 95,
  "pages": [
   {
@@ -54,6 +54,25 @@
    "last_day": "2026-11-25"
   },
   {
+   "path": "/kyoto/reclining-dragon-pine",
+   "impressions": 16,
+   "clicks": 2,
+   "days": [
+    "2026-11-03",
+    "2026-11-09",
+    "2026-11-12",
+    "2026-11-14",
+    "2026-11-15",
+    "2026-11-20",
+    "2026-11-29",
+    "2026-12-14",
+    "2026-12-18",
+    "2026-12-20"
+   ],
+   "first_day": "2026-11-03",
+   "last_day": "2026-12-20"
+  },
+  {
    "path": "/it/cagliari/ficus-of-piazza-matteotti",
    "impressions": 15,
    "clicks": 2,
@@ -70,24 +89,6 @@
    ],
    "first_day": "2026-11-02",
    "last_day": "2026-12-16"
-  },
-  {
-   "path": "/kyoto/reclining-dragon-pine",
-   "impressions": 15,
-   "clicks": 2,
-   "days": [
-    "2026-11-03",
-    "2026-11-09",
-    "2026-11-12",
-    "2026-11-14",
-    "2026-11-15",
-    "2026-11-20",
-    "2026-11-29",
-    "2026-12-14",
-    "2026-12-18"
-   ],
-   "first_day": "2026-11-03",
-   "last_day": "2026-12-18"
   },
   {
    "path": "/es/alicante",

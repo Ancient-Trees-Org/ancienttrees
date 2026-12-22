@@ -191,13 +191,33 @@
   "autumn": 0.0,
   "url": "https://www.dendron.dk/dtr/photos/Ungarsk_eg_Bispebjerg_Kirkeg%E5rd_HEL_MG_5064.JPG"
  },
+ "cor_001": {
+  "autumn": 0.036,
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Blarney_Witches_yew_tree_1.jpg"
+ },
  "cph_001": {
   "autumn": 0.007,
   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/427773301/large.jpeg"
  },
+ "crt_001": {
+  "autumn": 0.003,
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Olive_tree_of_Vouves.jpg"
+ },
  "cst_001": {
   "autumn": 0.0,
   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/456%2C_Ga%C5%A1tan_jedl%C3%BD_v_%C4%8Castej_-_poh%C4%BEad_z_juhov%C3%BDchodu.jpg"
+ },
+ "dre_018": {
+  "autumn": 0.008,
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Naturdenkmal_F%C3%BCnf_Br%C3%BCder_Oberwartha_Dresden_%282021%29_01.jpg"
+ },
+ "drn_001": {
+  "autumn": 0.0,
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Oldest_oak_tree_in_the_Netherlands.jpg"
+ },
+ "drz_001": {
+  "autumn": 0.413,
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/2021_Ancient_Oak_from_Drnava_SK.jpg"
  },
  "lis_009": {
   "autumn": 0.008,
