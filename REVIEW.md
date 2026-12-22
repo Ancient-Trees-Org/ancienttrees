@@ -19,6 +19,13 @@ Severities: **BLOCKER** (the site is wrong or broken; runs treat as rung 2),
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-22
+
+Tuesday, no Monday duties. Last 24 hours: reader-judge commits, quiet night-window logs, a digest, photo copies, and one source change (a603d4007: tree story shown whole up to 150 words, past that five lines and Read more). The change reads correctly in TreeDetail.astro (button only rendered when storyLong; script folds only `[data-long]`). Built El Hierro, Franklin, Derby, Ekero, Oswestry, Fish Lake: no em dashes or banned words.
+- WARN site/dist/collections/ancient-oaks-of-europe.html and europes-most-remarkable-yews.html: "every coordinate verified" still on the page; about a third of pins are approximate. Hard rule 2 (faked precision). Standing since 2026-12-15, seventh day; the app's collection screen carries the same sentence.
+- WARN data/cities/denver.json dnv_001 (Shakespeare Elm): species still "Wych Elm (Ulmus glabra)" while the story doubts the species. Standing since 2026-12-18.
+- Read fine (APP, SE): map (Amsterdam, "21 trees"), own-tree-only ("Only in your trees"), own-tree ("Pending"), people (Find people), photo-viewer (credit "Śryż (CC BY-SA 4.0)" shown, as the licence requires), place-pin ("Where is it really?"); no clipped photos, contradictions or false counts.
+
 ## 2026-12-21
 
 Monday (UTC): the corpus-rot audit (6) and the English copy reading (6b) were NOT done in this run; the last seven days' copy changes were not read. Last 24 hours: reader-judge commits (Wall Fig of Bolar mlr_004 live in Mangaluru), digest, night-run logs; no site or app source changed. Built Mangaluru: no em dashes or banned words; the new tree's story states no unsourced fact, pin from the photograph's GPS, access line honest.
