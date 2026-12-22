@@ -22,6 +22,7 @@ import html
 import json
 import os
 import re
+import statistics
 import sys
 import urllib.parse
 
@@ -822,9 +823,12 @@ def anomaly(text, cols, names):
     """One plain line: does the newest complete day stand out from the days
     before it? (Hidde, 2026-12-08, on Google and Bing: "openklikbaar ... maar
     ik zou wel aangeven als jij er een anomaly in ziet"). Odd means under half
-    or over double the average of the earlier days, on a base of 20 or more
-    (5 flagged Google for 6 clicks against 12, noise; Hidde 2026-12-09: "you
-    said to look at google but nothing is happening")."""
+    or over double a normal earlier day, on a base of 20 or more (5 flagged
+    Google for 6 clicks against 12, noise; Hidde 2026-12-09: "you said to look
+    at google but nothing is happening"). A normal day is the median: a three-
+    day peak of 644 and 700 impressions pulled the average up and made the
+    ordinary 39 after it read as a fall (2026-12-22). The words stand in the
+    row itself (same day: "better you say to look at google why")."""
     rows = _rows(text, cols)
     if len(rows) < 4:
         return None, "too few days to judge"
@@ -832,11 +836,14 @@ def anomaly(text, cols, names):
     odd = []
     for i, name in enumerate(names):
         before = [v[i] for _, v in rows[:-1]]
-        avg = sum(before) / len(before)
-        if avg >= 20 and (last[i] < avg / 2 or last[i] > avg * 2):
-            odd.append("%s %d on %s against %.0f a day before" % (name, last[i], day, avg))
+        normal = statistics.median(before)
+        if normal >= 20 and (last[i] < normal / 2 or last[i] > normal * 2):
+            m, d = day.split("-")
+            odd.append("%s %s: %d on %d %s, normally about %.0f" % (
+                name, "down" if last[i] < normal else "up", last[i], int(d),
+                datetime.date(2000, int(m), 1).strftime("%b"), normal))
     if odd:
-        return True, "look at this: " + "; ".join(odd)
+        return True, "; ".join(odd)
     return False, "nothing out of the ordinary (newest full day %s)" % day
 
 
@@ -1235,8 +1242,8 @@ def compose(md, star_html, last_look):
     for key, label, cols, names in (("google", "Google", (1, 2), ("clicks", "impressions")),
                                     ("bing", "Bing", (2, 1), ("clicks", "impressions"))):
         if found.get(key):
-            odd, _line = anomaly(get(key), cols, names)
-            rows.append(_row(label, "look" if odd else "normal", inner=render(get(key)), odd=bool(odd)))
+            odd, why = anomaly(get(key), cols, names)
+            rows.append(_row(label, why if odd else "normal", inner=render(get(key)), odd=bool(odd)))
     pl = get("plus")
     if pl:
         m = re.search(r"\((\d+) answers, (\d+) new", pl)
