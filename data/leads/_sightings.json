@@ -22909,6 +22909,37 @@
    "seen": "2026-12-22",
    "judged": "2026-12-22",
    "published_as": "rotterdam/rot_020"
+  },
+  {
+   "sighting_id": "5000b836-b861-4999-9519-bd9ca7a7a40b",
+   "user_id": "p_4ada88f99abaf1d75c2590c1",
+   "mine": false,
+   "name": "Ginko Biloba",
+   "unsure_among": null,
+   "species": "Ginkgo",
+   "age": null,
+   "girth_cm": 300,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 40.4356027,
+   "longitude": -3.72199194,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_4ada88f99abaf1d75c2590c1/5000B836-B861-4999-9519-BD9CA7A7A40B.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 114,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-22"
   }
  ]
 }
