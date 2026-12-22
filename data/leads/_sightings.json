@@ -22831,6 +22831,37 @@
    "seen": "2026-12-21",
    "judged": "2026-12-21",
    "published_as": "el-hierro/ehi_001"
+  },
+  {
+   "sighting_id": "0778f333-2d93-47cd-86b5-0de96aeb796c",
+   "user_id": "p_c2ac01f3ba84b4c76aaaf7a6",
+   "mine": false,
+   "name": "Wingnut in Zaandam",
+   "unsure_among": null,
+   "species": "Caucasian Wingnut",
+   "age": null,
+   "girth_cm": 200,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 52.4462292445083,
+   "longitude": 4.84117915127631,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 7,
+   "photo": "p_c2ac01f3ba84b4c76aaaf7a6/0778F333-2D93-47CD-86B5-0DE96AEB796C.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 917,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-22"
   }
  ]
 }
