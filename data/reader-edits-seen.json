@@ -263,6 +263,22 @@
     "species": "Saw-leaf Zelkova"
    }
   },
+  "0778f333-2d93-47cd-86b5-0de96aeb796c": {
+   "seen_at": "2026-12-22T11:12:49",
+   "tree": "zaanstad/zaa_010",
+   "values": {
+    "age": null,
+    "girth_cm": 200,
+    "lat": 52.446229,
+    "lng": 4.841179,
+    "months": [
+     7
+    ],
+    "name": "Wingnut in Zaandam",
+    "note": null,
+    "species": "Caucasian Wingnut"
+   }
+  },
   "094a2107-6343-4ef6-bf83-c771cebc64b3": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "mangaluru/mlr_002",
