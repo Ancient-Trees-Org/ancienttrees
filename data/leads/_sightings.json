@@ -22864,6 +22864,49 @@
    "seen": "2026-12-22",
    "judged": "2026-12-22",
    "published_as": "zaanstad/zaa_010"
+  },
+  {
+   "sighting_id": "b3dd59a4-4bb7-48e6-8ed9-8a22638e459e",
+   "user_id": "p_ee0e386614d110e0124b077e",
+   "mine": false,
+   "name": "Historisch Delfshaven boom",
+   "unsure_among": null,
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 51.908889,
+   "longitude": 4.4482315,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_ee0e386614d110e0124b077e/B3DD59A4-4BB7-48E6-8ED9-8A22638E459E.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 863,
+   "register": {
+    "verdict": "near",
+    "why": "the nearest register entry is 86 m away (netherlands-lrmb): possibly the same tree, possibly its neighbour, so check before leaning on it",
+    "nearest": [
+     {
+      "lat": 51.908441,
+      "lng": 4.449253,
+      "source": "netherlands-lrmb",
+      "designation": "",
+      "name": "Bruine beuk",
+      "species": "",
+      "girth_cm": null,
+      "height_m": null,
+      "distance_m": 86.1
+     }
+    ]
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-22"
   }
  ]
 }
