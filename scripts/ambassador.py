@@ -1490,4 +1490,8 @@ def main(argv):
 
 
 if __name__ == "__main__":
-    sys.exit(main(sys.argv) or 0)
+    code = main(sys.argv) or 0
+    if any(a in sys.argv for a in ("--grant", "--declined", "--send")):
+        import digest_state
+        digest_state.changed("ambassadors")
+    sys.exit(code)

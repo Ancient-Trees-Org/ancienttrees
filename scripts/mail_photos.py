@@ -67,6 +67,8 @@ def load(path=None):
 def save(ledger, path=None):
     p = pathlib.Path(path or LEDGER)
     p.write_text(json.dumps(ledger, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+    import digest_state  # the digest page hides and rebuilds itself (2026-12-22)
+    digest_state.changed("a mailed photo settled")
 
 
 def kind_of(data):

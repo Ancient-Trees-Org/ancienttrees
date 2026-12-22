@@ -1455,6 +1455,23 @@ def _supa_rows(path, key, timeout=30):
         start += PAGE
 
 
+def _bucket_lists(uids, key):
+    """(account, its files in the sightings bucket) for each account, eight
+    requests at a time: one after another took over a minute at 570 accounts
+    and made the digest page late (2026-12-22)."""
+    from concurrent.futures import ThreadPoolExecutor
+
+    def one(uid):
+        req = urllib.request.Request(
+            SUPA + "/storage/v1/object/list/sightings",
+            data=json.dumps({"prefix": uid + "/", "limit": 1000}).encode(), method="POST",
+            headers={"apikey": key, "Authorization": "Bearer " + key, "Content-Type": "application/json"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return uid, json.load(r)
+    with ThreadPoolExecutor(8) as pool:
+        return list(pool.map(one, list(uids)))
+
+
 def _photo_uploaded(rows, key):
     """{photo path: upload time} for the sightings' lead photographs, from the
     bucket's own file dates, one listing per account. The sightings table has
@@ -1464,13 +1481,8 @@ def _photo_uploaded(rows, key):
     for r in rows:
         if r.get("photo"):
             by_user[r["user_id"]].add(r["photo"])
-    for uid, photos in by_user.items():
-        req = urllib.request.Request(
-            SUPA + "/storage/v1/object/list/sightings",
-            data=json.dumps({"prefix": uid + "/", "limit": 1000}).encode(), method="POST",
-            headers={"apikey": key, "Authorization": "Bearer " + key, "Content-Type": "application/json"})
-        with urllib.request.urlopen(req, timeout=30) as r:
-            files = json.load(r)
+    for uid, files in _bucket_lists(by_user, key):
+        photos = by_user[uid]
         for f in files or []:
             path = uid + "/" + f.get("name", "")
             if path in photos and f.get("created_at"):
@@ -2193,7 +2205,7 @@ def fixed_section(today):
     return "\n".join(lines)
 
 
-def open_for_you_section(today):
+def open_for_you_section(today, cost_line=True):
     """Feedback and reports that need Hidde, and nothing else.
 
     Hidde, 2026-11-17: "wat ik moet zien, zijn de dingen die openstaan, waar
@@ -2226,7 +2238,7 @@ def open_for_you_section(today):
     # "ik heb liever niet dat die stopt").
     try:
         import judge_budget
-        cost = judge_budget.line(today)
+        cost = judge_budget.line(today) if cost_line else None
     except Exception:
         cost = None
     if not rows:
@@ -4382,13 +4394,8 @@ def _contributor_days(key):
             for x in r.get("extra_photos") or []:
                 want[r["user_id"]].add(x)
     out = {}
-    for uid, photos in want.items():
-        req = urllib.request.Request(
-            SUPA + "/storage/v1/object/list/sightings",
-            data=json.dumps({"prefix": uid + "/", "limit": 1000}).encode(), method="POST",
-            headers={"apikey": key, "Authorization": "Bearer " + key, "Content-Type": "application/json"})
-        with urllib.request.urlopen(req, timeout=30) as r:
-            files = json.load(r)
+    for uid, files in _bucket_lists(want, key):
+        photos = want[uid]
         days = sorted({(f.get("created_at") or "")[:10] for f in files
                        if uid + "/" + f.get("name", "") in photos and f.get("created_at")})
         if days:

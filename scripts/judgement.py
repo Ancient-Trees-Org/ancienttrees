@@ -68,6 +68,8 @@ def load():
 def save(doc):
     doc["judgements"].sort(key=lambda j: j.get("seen") or "", reverse=True)
     json.dump(doc, open(FILE, "w"), ensure_ascii=False, indent=1)
+    import digest_state  # the digest page hides and rebuilds itself (2026-12-22)
+    digest_state.changed("a verdict on a tree")
 
 
 def city_slots(slug):

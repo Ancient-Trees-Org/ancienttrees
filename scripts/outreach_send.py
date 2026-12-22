@@ -466,4 +466,6 @@ if __name__ == "__main__":
         import private_store
         if private_store.migrated():
             private_store.push()
+        import digest_state  # a sent mail leaves "ready for you" at once (2026-12-22)
+        digest_state.changed("mail sent")
     sys.exit(code)

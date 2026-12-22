@@ -387,8 +387,27 @@ h3{font-size:13px;margin:18px 0 4px;color:#5d6457;font-weight:600;text-transform
 .row>div{padding:0 4px 12px}
 .days td:nth-child(n+2):nth-child(-n+7),.days th:nth-child(n+2):nth-child(-n+7){color:#a3a89c}
 .days td:nth-child(8){font-weight:600}.odd{color:#a5481f;font-weight:600}.muted{color:#5d6457;font-weight:400;font-size:13px}.note{border-top:1px solid #ecebe4;padding:8px 0}.note p{margin:2px 0}
-</style></head><body><h1>Daily digest %(day)s</h1>
-%(body)s</body></html>"""
+[hidden]{display:none!important}#dd-wait{margin:80px auto;max-width:460px;text-align:center;font-size:17px;color:#5d6457}
+</style></head><body><p id="dd-wait">Checking that the digest is up to date.</p><div id="dd" hidden><h1>Daily digest %(day)s <span class="muted">updated %(at)s</span></h1>
+%(body)s</div>%(lock)s</body></html>"""
+
+
+# The slow parts, fetched side by side while the rest of the page is made
+# (2026-12-22: one after another a build took minutes, and he looked at the
+# old page meanwhile). job() hands out the result, or computes it.
+JOBS = {}
+
+
+def start_jobs(jobs):
+    from concurrent.futures import ThreadPoolExecutor
+    pool = ThreadPoolExecutor(len(jobs))
+    for name, fn in jobs.items():
+        JOBS[name] = pool.submit(fn)
+    pool.shutdown(wait=False)
+
+
+def job(name, fn):
+    return JOBS[name].result() if name in JOBS else fn()
 
 
 OPEN_ROW = re.compile(r"^\| feedback (\S+) \| ([^|]*) \| (.*) \|$")
@@ -431,7 +450,7 @@ def open_for_you_now(today):
     key = inbox.load_key()
     if key:
         os.environ.setdefault("SUPABASE_SERVICE_KEY", key)  # the reports are read with it
-    section = daily_digest.open_for_you_section(today)
+    section = daily_digest.open_for_you_section(today, cost_line=False)
     ids = [rid for rid, _v in feedback.for_hidde()]
     found = {}
     nums = [i for i in ids if i.isdigit()]
@@ -457,7 +476,8 @@ def fresh_answers(md):
                   # The seven days computed now, so a rule changed since the
                   # morning's entry shows today (2026-12-08: Feedback is the
                   # app's button only, mail never counts).
-                  "**Day by day": daily_digest.day_by_day_section(datetime.date.today()),
+                  "**Day by day": job(
+                      "days", lambda: daily_digest.day_by_day_section(datetime.date.today())),
                   # Only what the runs left since his last look (2026-12-08).
                   "**Waiting for you": daily_digest.waiting_for_you_section(
                       datetime.date.today(), since=seen[:10] if seen else None),
@@ -695,7 +715,7 @@ def quality_html():
     saying so, never an empty space where the line should be."""
     try:
         import quality
-        return quality.html(quality.assess(), full=True)
+        return quality.html(job("quality", quality.assess), full=True)
     except Exception as e:
         return "<p><strong>Quality</strong>: could not be drawn (%s)</p>" % html.escape(str(e)[:90])
 
@@ -1191,7 +1211,7 @@ def compose(md, star_html, last_look):
     # for iOS and Android sat at the bottom of the page).
     try:
         import quality
-        q = quality.assess()
+        q = job("quality", quality.assess)
         qrow = _row("Quality", "", inner=quality_html()).replace(
             '<b class=""></b>', '<b>%s</b>' % quality.lights(q), 1)
         bad = any(quality.overall(q, p) in ("red", "amber", "orange", "yellow") for p in quality.PLATFORMS)
@@ -1237,6 +1257,9 @@ def main():
     if "--seen" in sys.argv:
         return mark_seen()
     os.makedirs(OUT, exist_ok=True)
+    import digest_state
+    os.environ["DIGEST_BUILDING"] = "1"
+    token = digest_state.begin()
     # A page he opened counts as seen once a new one is built, so what he
     # already read or discussed never comes back (Hidde, 2026-11-19); a page
     # he never opened does not (2026-12-15, mark_seen). --keep marks nothing:
@@ -1253,6 +1276,21 @@ def main():
         print("DATA.md carries no day entry")
         return 1
     day = head.split(" ")[0]
+    import daily_digest
+    import inbox
+    import quality
+    import subprocess
+    if inbox.load_key():
+        os.environ.setdefault("SUPABASE_SERVICE_KEY", inbox.load_key())
+    # Which drafts have gone, from the send log, before "Mails ready for you".
+    subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "sent_drafts.py"), "--no-mail", "--quiet"],
+                   capture_output=True, timeout=120)
+    start_jobs({
+        "days": lambda: daily_digest.day_by_day_section(datetime.date.today()),
+        "star": lambda: north_star_html(datetime.date.fromisoformat(day) + datetime.timedelta(days=1)),
+        "quality": quality.assess,
+        "photos": lambda: subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "reader_photos.py")],
+                                         capture_output=True, text=True, timeout=900).stdout})
     md = fresh_answers(md)
     md = plus_words(md)
     # An entry written before 2026-10-19 has no block for photographs on
@@ -1288,9 +1326,7 @@ def main():
     # fotos of trees"). reader_photos.py builds photos.html beside this page.
     photos = []
     try:
-        import subprocess
-        out = subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "reader_photos.py")],
-                             capture_output=True, text=True, timeout=900).stdout
+        out = job("photos", None)
         n = int(out.split("reader photos:")[1].split()[0])
         photos = json.load(open(os.path.join(ROOT, "out", "photos", "shown.json"), encoding="utf-8"))
         md = ("**Readers' photographs you have not seen: %d.** [Open them all](http://127.0.0.1:8766/photos.html), "
@@ -1315,7 +1351,8 @@ def main():
     star_err = None
     for attempt in range(3):
         try:
-            star = north_star_html(datetime.date.fromisoformat(day) + datetime.timedelta(days=1))
+            star = (job("star", None) if attempt == 0 else
+                    north_star_html(datetime.date.fromisoformat(day) + datetime.timedelta(days=1)))
             star_err = None
             break
         except Exception as e:
@@ -1330,7 +1367,11 @@ def main():
               "Rebuild with `python3 scripts/show_digest.py --keep`.\n\n" % star_err) + md
     body = compose(md, star, last_seen())
     import looked
-    page = PAGE % {"day": html.escape(day), "body": body + looked.PAGE_JS % looked.number(now)}
+    # A hidden page is not one he has seen.
+    seen_js = (looked.PAGE_JS % looked.number(now)).replace(
+        "if(document.visibilityState!=='visible')", "if(document.visibilityState!=='visible'||document.getElementById('dd').hidden)")
+    page = PAGE % {"day": html.escape(day), "at": datetime.datetime.now().strftime("%H:%M"), "body": body + seen_js,
+                   "lock": digest_state.PAGE_JS % {"page": looked.number(now), "day": html.escape(day)}}
     try:
         pending = json.load(open(os.path.join(OUT, "sightings-pending.json"), encoding="utf-8"))
     except Exception:
@@ -1343,6 +1384,11 @@ def main():
                 f.write(page)
         except OSError as e:
             print("could not write %s (%s)" % (folder, e))
+    if digest_state.done(token, looked.number(now), day):
+        print("digest page: up to date")
+    else:
+        print("digest page: something changed during this build, so it stays hidden; "
+              "run python3 scripts/digest_state.py --refresh")
     print("digest %s: out/digest/index.html; preview: http://127.0.0.1:8766/digest.html" % day)
     print("only checking it yourself? open http://127.0.0.1:8766/digest.html?check, or it counts as seen by him")
     # Hidde, 2026-10-15, after being shown the 13th on the 15th: when he asks
@@ -1360,4 +1406,11 @@ def main():
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    try:
+        code = main()
+    except BaseException:
+        if "--seen" not in sys.argv:
+            import digest_state
+            digest_state.hide("failed")
+        raise
+    raise SystemExit(code)

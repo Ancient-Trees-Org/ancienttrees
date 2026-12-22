@@ -29,6 +29,7 @@ import os
 import urllib.error
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 
 from asc_auth import bearer_token
 
@@ -179,10 +180,13 @@ def download_rows(days=14):
     # is also the one Apple restates late arrivals into.
     global COVERED_THROUGH
     newest = {}
-    for inst in instances:
+    # Four at a time (2026-12-22): one after another held the digest page up.
+    with ThreadPoolExecutor(4) as pool:
+        fetched = list(pool.map(lambda i: _segment_rows(token, i["id"]), instances))
+    for inst, inst_rows in zip(instances, fetched):
         processed = inst["attributes"].get("processingDate") or ""
         per_day = {}
-        for row in _segment_rows(token, inst["id"]):
+        for row in inst_rows:
             seen = _col(row, "date", default="")
             if seen and (COVERED_THROUGH is None or seen > COVERED_THROUGH):
                 COVERED_THROUGH = seen
@@ -212,15 +216,19 @@ def daily_deletions(days=9):
     request_id = _ensure_request(token, state)
     report_id = _ensure_report(token, state, request_id, DELETION_REPORT, "deletion_report_id")
     newest = {}
-    for inst in _daily_instances(token, report_id, limit=days):
-        processed = inst["attributes"].get("processingDate") or ""
-        rows = None
+
+    def fetch(inst):
         for _attempt in range(3):
             try:
-                rows = _segment_rows(bearer_token(), inst["id"])
-                break
+                return _segment_rows(bearer_token(), inst["id"])
             except (urllib.error.URLError, OSError):
                 continue
+        return None
+    instances = _daily_instances(token, report_id, limit=days)
+    with ThreadPoolExecutor(4) as pool:
+        fetched = list(pool.map(fetch, instances))
+    for inst, rows in zip(instances, fetched):
+        processed = inst["attributes"].get("processingDate") or ""
         if rows is None:
             continue
         per_day = {}

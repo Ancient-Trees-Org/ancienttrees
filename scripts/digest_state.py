@@ -1,0 +1,176 @@
+#!/usr/bin/env python3
+"""Is the digest page he opens up to date? If not, it shows nothing.
+
+Hidde, 2026-12-22, after the page listed a mail as "ready" that had gone an
+hour before, and a row he had answered: "the dd needs to be up to date its my
+daily moment to see if everything is ok", and "id rather you not show than one
+that is not up to date".
+
+out/preview/digest-state.json says whether the page is current. The page reads
+it on opening and every ten seconds, and keeps its content hidden unless the
+state says fresh, for this very build, built today, about yesterday. No state,
+no answer from the server or a failed build all mean hidden.
+
+  changed("why")   a script recorded something the page shows (an answer, a
+                   sent mail): the page hides at once and a rebuild starts in
+                   the background; an open page comes back by itself
+  begin()/done()   around a build (show_digest.py). A change during the build
+                   leaves the page hidden and builds once more
+
+    python3 scripts/digest_state.py --check      up to date? exit 1 and why when not
+    python3 scripts/digest_state.py --refresh    rebuild now, again when something changed meanwhile
+
+A session runs --check before it gives him the link.
+"""
+import datetime
+import fcntl
+import hashlib
+import json
+import os
+import subprocess
+import sys
+import time
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PREVIEW = os.path.join(ROOT, "out", "preview")
+STATE = os.path.join(PREVIEW, "digest-state.json")
+CHANGED = os.path.join(ROOT, "out", "digest", "changed.json")
+LOCK = os.path.join(ROOT, "out", "digest", "refresh.lock")
+LOG = os.path.join(ROOT, "out", "digest", "refresh.log")
+INPUTS = ("DATA.md", "data/judgements.json", "data/feedback-ledger.json", "data/photo-questions.json",
+          "data/mail-photos.json", "data/ambassadors.json", "data/outreach-sent.json",
+          "data/sightings-processed.json", "data/code-audit.json", "data/crash-fixes.json")
+
+
+def _write(path, doc):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    tmp = "%s.%d" % (path, os.getpid())
+    with open(tmp, "w", encoding="utf-8") as fh:
+        json.dump(doc, fh, indent=1)
+    os.replace(tmp, path)
+
+
+def _read(path):
+    try:
+        with open(path, encoding="utf-8") as fh:
+            return json.load(fh)
+    except (OSError, ValueError):
+        return {}
+
+
+def prints():
+    """A fingerprint per file the page is made from."""
+    paths = list(INPUTS)
+    night = os.path.join(ROOT, "out", "night")
+    try:
+        days = sorted(d for d in os.listdir(night) if os.path.isfile(os.path.join(night, d, "mail.md")))
+    except OSError:
+        days = []
+    if days:
+        paths.append(os.path.join("out", "night", days[-1], "mail.md"))
+    out = {}
+    for p in paths:
+        try:
+            with open(os.path.join(ROOT, p), "rb") as fh:
+                out[p] = hashlib.sha1(fh.read()).hexdigest()[:12]
+        except OSError:
+            out[p] = "missing"
+    return out
+
+
+def hide(why):
+    _write(STATE, {"fresh": False, "why": why, "at": time.time()})
+
+
+def begin():
+    hide("refreshing")
+    return {"started": time.time(), "prints": prints()}
+
+
+def done(token, page, day):
+    """The build finished: fresh, unless something changed while it ran."""
+    if (_read(CHANGED).get("at") or 0) >= token["started"] or prints() != token["prints"]:
+        hide("refreshing")
+        return False
+    _write(STATE, {"fresh": True, "page": page, "day": day, "at": time.time(),
+                   "built": datetime.date.today().isoformat(), "prints": token["prints"]})
+    return True
+
+
+def changed(why):
+    """Never raises: recording his answer matters more than the page."""
+    if os.environ.get("CI") or os.environ.get("DIGEST_BUILDING"):
+        return
+    try:
+        if not os.path.exists(os.path.join(PREVIEW, "digest.html")):
+            return
+        _write(CHANGED, {"at": time.time(), "why": why})
+        hide("refreshing")
+        with open(LOG, "a", encoding="utf-8") as log:
+            subprocess.Popen([sys.executable, os.path.abspath(__file__), "--refresh"], cwd=ROOT,
+                             stdout=log, stderr=log, stdin=subprocess.DEVNULL, start_new_session=True)
+    except Exception as e:  # noqa: BLE001
+        print("digest page: could not start a refresh (%s)" % str(e)[:80])
+
+
+def problems():
+    s = _read(STATE)
+    if not s.get("fresh"):
+        return ["the page is hidden (%s)" % (s.get("why") or "no build on record")]
+    out = []
+    yesterday = (datetime.datetime.now(datetime.timezone.utc).date() - datetime.timedelta(days=1)).isoformat()
+    if s.get("day") != yesterday:
+        out.append("it is about %s, not %s" % (s.get("day"), yesterday))
+    if s.get("built") != datetime.date.today().isoformat():
+        out.append("it was built on %s" % s.get("built"))
+    now = prints()
+    out += ["%s changed since" % p for p in now if now[p] != (s.get("prints") or {}).get(p)]
+    return out
+
+
+def refresh(tries=4):
+    """One refresher at a time; the running one picks up later changes."""
+    os.makedirs(os.path.dirname(LOCK), exist_ok=True)
+    with open(LOCK, "w") as lock:
+        try:
+            fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except OSError:
+            print("a refresh is already running")
+            return 0
+        time.sleep(2)  # answers often come in pairs
+        for _ in range(tries):
+            code = subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "show_digest.py"), "--keep"],
+                                  cwd=ROOT).returncode
+            if code:
+                hide("failed")
+                return code
+            if not problems():
+                return 0
+        return 1
+
+
+def main():
+    if "--refresh" in sys.argv:
+        return refresh()
+    if "--check" in sys.argv:
+        bad = problems()
+        print("digest page: up to date" if not bad else "digest page NOT up to date: " + "; ".join(bad))
+        return 1 if bad else 0
+    print(__doc__)
+    return 2
+
+
+PAGE_JS = """<script>(function(){var mine='%(page)s',day='%(day)s',box=document.getElementById('dd'),msg=document.getElementById('dd-wait');
+function two(n){return (n<10?'0':'')+n}
+function show(t){box.hidden=!!t;msg.hidden=!t;if(t)msg.textContent=t}
+function look(){fetch('/digest-state.json?'+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(s){
+var n=new Date(),y=new Date(n.getTime()-864e5).toISOString().slice(0,10),today=n.getFullYear()+'-'+two(n.getMonth()+1)+'-'+two(n.getDate());
+if(!s.fresh)return show(s.why==='failed'?'The digest could not be refreshed. Type dd in Claude to build it again.':'The digest is being refreshed. It opens here by itself when it is ready.');
+if(s.page>mine)return location.reload();
+if(s.page!==mine||s.day!==y||s.built!==today)return show('No up-to-date digest yet. Type dd in Claude to build today\\u2019s.');
+show('')}).catch(function(){show('The digest could not be checked, so it is not shown. Type dd in Claude.')})}
+look();setInterval(look,10000);document.addEventListener('visibilitychange',look)})()</script>"""
+
+
+if __name__ == "__main__":
+    sys.exit(main())
