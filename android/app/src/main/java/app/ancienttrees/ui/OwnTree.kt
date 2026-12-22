@@ -260,7 +260,7 @@ private fun OwnTreeInner(
                 } else {
                     ExpandableText(
                         androidx.compose.ui.text.AnnotatedString(s.note),
-                        lines = 6,
+                        lines = remember(s.note) { StoryFold.limit(s.note) },
                         style = TextStyle(fontSize = 17.sp, lineHeight = 22.sp, color = brand.ink),
                     )
                 }

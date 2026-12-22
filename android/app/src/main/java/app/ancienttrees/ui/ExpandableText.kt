@@ -32,6 +32,32 @@ import androidx.compose.ui.layout.layout
 import androidx.compose.ui.unit.dp
 import app.ancienttrees.R
 
+/** When a tree's story folds (ios StoryFold): past 150 words, to five lines; at
+ *  150 or fewer it stands whole (Hidde, 2026-12-22). The numbers live in
+ *  data/story-fold.json; qa holds all three surfaces to them. */
+object StoryFold {
+    const val WORDS = 150
+    const val LINES = 5
+
+    /** By word boundaries, so Japanese, which has no spaces, counts like the rest. */
+    fun wordCount(text: String): Int {
+        val it = java.text.BreakIterator.getWordInstance()
+        it.setText(text)
+        var n = 0
+        var start = it.first()
+        var end = it.next()
+        while (end != java.text.BreakIterator.DONE) {
+            if ((start until end).any { i -> text[i].isLetterOrDigit() }) n++
+            start = end
+            end = it.next()
+        }
+        return n
+    }
+
+    /** The line limit for this story; no limit when it stands whole. */
+    fun limit(story: String): Int = if (wordCount(story) > WORDS) LINES else Int.MAX_VALUE
+}
+
 @Composable
 fun ExpandableText(text: AnnotatedString, lines: Int, style: TextStyle, modifier: Modifier = Modifier) {
     val brand = Brand.colors

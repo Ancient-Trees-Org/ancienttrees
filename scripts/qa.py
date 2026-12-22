@@ -5010,6 +5010,27 @@ def check_every_photo_has_its_own_heart():
     return problems
 
 
+def check_the_story_folds_alike():
+    """A tree's story folds at the same length on the website, iPhone and
+    Android: the numbers in data/story-fold.json (Hidde, 2026-12-22)."""
+    spec = json.loads((ROOT / "data" / "story-fold.json").read_text())
+    w, n = spec["words"], spec["lines"]
+    ios = "ios/AncientTrees/AncientTrees/Screens/"
+    andr = "android/app/src/main/java/app/ancienttrees/ui/"
+    return ["%s: no `%s`, so the story folds differently from data/story-fold.json" % (f, need)
+            for f, need in (
+                ("site/src/components/TreeDetail.astro", "STORY_FOLD_WORDS = %d;" % w),
+                ("site/public/assets/style.css", ".td-story { max-height: calc(%d * 17px" % n),
+                (ios + "ExpandableText.swift", "static let words = %d\n" % w),
+                (ios + "ExpandableText.swift", "static let lines = %d\n" % n),
+                (ios + "TreeDetail.swift", "StoryFold.limit(for:"),
+                (andr + "ExpandableText.kt", "const val WORDS = %d\n" % w),
+                (andr + "ExpandableText.kt", "const val LINES = %d\n" % n),
+                (andr + "TreeDetail.kt", "StoryFold.limit("),
+                (andr + "OwnTree.kt", "StoryFold.limit("),
+            ) if need not in (ROOT / f).read_text()]
+
+
 def check_the_save_on_a_photo_is_one_look():
     """The save button on a photograph looks the same on the iPhone, Android
     and the website: the numbers in data/save-on-photo.json (a white disc,
@@ -6646,6 +6667,7 @@ def main():
         check_people_you_may_know_never_skips_the_follow_list,
         check_every_search_finds_a_place_in_every_language,
         check_the_save_on_a_photo_is_one_look,
+        check_the_story_folds_alike,
         check_the_share_card_is_one_look,
         check_the_count_on_the_bell_is_one_look,
         check_every_reader_photo_has_an_owner,

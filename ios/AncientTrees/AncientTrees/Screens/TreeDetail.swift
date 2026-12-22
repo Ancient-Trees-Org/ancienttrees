@@ -2292,17 +2292,14 @@ struct TreeDetail: View {
                 blank(isUnsure ? String(localized: "Anything that tells it apart?")
                                : String(localized: "What makes this tree special?"), .story)
             } else {
-                // FOLDED TO ABOUT SIX LINES (Hidde, 2026-10-24: "look at the
-                // page holistically", lifting 2026-09-27's full text). AllTrails
-                // and Google Maps both truncate the description and put the
-                // practical rows before the long text. A short story never gets
-                // the button: the cut is by length, not by the view.
+                // WHOLE UP TO 150 WORDS, past that five lines (StoryFold;
+                // Hidde, 2026-12-22, as on the website). A short story never
+                // gets the button: the cut is by length, not by the view.
                 // The App Store's "more" (ExpandableText, 2026-10-30).
                 VStack(alignment: .leading, spacing: 10) {
-                    ExpandableText(
-                        text: translation.showing
-                            ? AttributedString(translation.shown(tree.story)) : tree.storyText,
-                        lines: 6)
+                    let words = translation.showing
+                        ? AttributedString(translation.shown(tree.story)) : tree.storyText
+                    ExpandableText(text: words, lines: StoryFold.limit(for: String(words.characters)))
                     translationLine
                 }
             }

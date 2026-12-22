@@ -463,9 +463,10 @@ private fun TreeDetailInner(
                 }
                 Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                     val tr = LocalTranslation.current
+                    val story = if (tr?.showing == true) AnnotatedString(tr.shown(tree.story)) else storyText(tree)
                     ExpandableText(
-                        if (tr?.showing == true) AnnotatedString(tr.shown(tree.story)) else storyText(tree),
-                        lines = 6,
+                        story,
+                        lines = remember(story.text) { StoryFold.limit(story.text) },
                         style = TextStyle(fontSize = 17.sp, lineHeight = 22.sp, color = brand.ink),
                     )
                     TranslationLine()

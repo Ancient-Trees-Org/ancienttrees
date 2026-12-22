@@ -21,17 +21,40 @@
 
 import SwiftUI
 
+/// When a tree's story folds: past 150 words, to five lines; at 150 or fewer it
+/// stands whole (Hidde, 2026-12-21 for the website, 2026-12-22 for both apps).
+/// A 115-word story behind "more" hid a handful of lines. The numbers live in
+/// data/story-fold.json; qa holds the website, this file and Android's to them.
+/// Words are counted by the system's word boundaries, so Japanese, which has no
+/// spaces, counts like the rest.
+enum StoryFold {
+    static let words = 150
+    static let lines = 5
+
+    static func wordCount(_ text: String) -> Int {
+        var n = 0
+        text.enumerateSubstrings(in: text.startIndex..., options: [.byWords, .substringNotRequired]) { _, _, _, _ in n += 1 }
+        return n
+    }
+
+    /// The line limit for this story, nil when it stands whole.
+    static func limit(for story: String) -> Int? {
+        wordCount(story) > words ? lines : nil
+    }
+}
+
 struct ExpandableText: View {
     /// Attributed, so the story keeps its quoted readers' words and links.
     let text: AttributedString
-    var lines: Int = 6
+    /// nil shows the text whole.
+    var lines: Int? = 6
 
-    init(text: String, lines: Int = 6) {
+    init(text: String, lines: Int? = 6) {
         self.text = AttributedString(text)
         self.lines = lines
     }
 
-    init(text: AttributedString, lines: Int = 6) {
+    init(text: AttributedString, lines: Int? = 6) {
         self.text = text
         self.lines = lines
     }
