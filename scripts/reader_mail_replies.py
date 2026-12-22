@@ -55,7 +55,7 @@ SENT = os.path.join(ROOT, "data", "outreach-sent.json")
 SEEN = os.path.join(ROOT, "data", "mail-replies-seen.json")
 DAYS = 21
 READER_OUTLETS = ("contributor", "reader (app)", "reader (resent)", "ambassador editor mail",
-                  "ambassador invitation", "ambassador heads-up")
+                  "ambassador invitation", "ambassador heads-up", "ambassador quiet")
 READER_OUTLET_PREFIXES = ("waitlist, Android",)
 # Every mail we send a reader, by the start of its subject (lower case).
 SUBJECTS = ("about what you sent us", "your tree is on ancient trees",
@@ -71,7 +71,9 @@ NEW_SUBJECTS = ("fixed, thanks to you", "opgelost, dankzij jou", "the fix is in 
                 "help us test the android app", "the android test has moved")
 # The ambassador invitation, "Your Lisbon trees", and since 2026-12-01 the ask
 # to the badges it gave unasked, "Your Lisbon badge" (ambassador.py --keep-ask).
-NEW_SUBJECT_RE = re.compile(r"^your .{1,60} (trees|badge)$")
+# Since 2026-12-22 the three mails to a quiet ambassador (ambassador_quiet.py).
+NEW_SUBJECT_RE = re.compile(r"^your .{1,60} (trees|badge)$|^the trees of .{1,120}$"
+                            r"|^still our ambassador for .{1,120}\?$|^your ambassador badge for .{1,120}$")
 NEW_SINCE = datetime.datetime(2026, 11, 30, tzinfo=datetime.timezone.utc)
 # Google Play Console's mail about a tester's private feedback or a store
 # review (alerts on since 2026-11-30). Matched loosely, because no such mail

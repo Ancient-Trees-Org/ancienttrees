@@ -403,7 +403,7 @@ def check_no_strategy_in_workflows():
 
 
 READER_MAIL_SENDER = re.compile(
-    r"(contributor_reply|tree_approved|bug_fixed_mail|ambassador|signin_watch|signin_last_call|weekly_mail)\.py[^\n]*--send"
+    r"(contributor_reply|tree_approved|bug_fixed_mail|ambassador|ambassador_quiet|signin_watch|signin_last_call|weekly_mail)\.py[^\n]*--send"
     r"|sightings_publish\.py[^\n]*--flush-mail")
 READER_MAIL_QUEUE = "group: reader-live-mail"
 
@@ -468,6 +468,7 @@ def check_reader_mail_asks_the_send_log_first():
     need = {
         "sightings_publish.py": ["sent_once.check(", "sent_once.record(", "new_tree_sightings()"],
         "ambassador.py": ["sent_once.check(addr, subject)", "sent_once.record("],
+        "ambassador_quiet.py": ["sent_once.check(addr, subject, ref)", "sent_once.record("],
         "contributor_reply.py": ["congratulated_elsewhere(r)"],
     }
     for name, parts in need.items():

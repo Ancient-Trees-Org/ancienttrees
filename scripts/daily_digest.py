@@ -2276,6 +2276,18 @@ def new_ambassadors_section(today):
             "%d ambassadors in all (`python3 scripts/ambassador.py --list`)." % (len(new), "; ".join(who), len(amb)))
 
 
+def quiet_ambassadors_line(today):
+    """Yesterday's badges that came off after 8 quiet months, and whom Hidde
+    writes to himself (scripts/ambassador_quiet.py, 2026-12-22)."""
+    try:
+        log = json.load(open(os.path.join(ROOT, "data", "ambassadors.json"), encoding="utf-8")).get("quiet_log") or []
+    except Exception:
+        return ""
+    day = (today - datetime.timedelta(days=1)).isoformat()
+    rows = ["%s (%s)" % (r["place"], r["what"]) for r in log if r.get("date") == day]
+    return "**Quiet ambassadors:** %s." % "; ".join(rows) if rows else ""
+
+
 def ambassador_requests_section(today):
     """Every open ambassador request, near the top, until the badge is granted.
 
@@ -5013,6 +5025,7 @@ def main():
 
     block(ambassador_requests_section, today)
     block(new_ambassadors_section, today)
+    block(quiet_ambassadors_line, today)
     block(open_for_you_section, today)
     # The day table stands here but is made after Search: its Google and Bing
     # rows are read from those two tables (search_clicks).

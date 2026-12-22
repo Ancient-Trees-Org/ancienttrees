@@ -10,6 +10,8 @@
      "where": "nightly.yml bounce check, only in a knock that has a sign-in mail to resend"},
     {"script": "sent_drafts.py", "kind": "mailbox", "logins_per_day": 1,
      "where": "data-digest.yml once a day; sessions by hand"},
+    {"script": "ambassador_quiet.py", "kind": "mailbox", "logins_per_day": 1,
+     "where": "nightly.yml, at most once a day and only when a mail to a quiet ambassador is due (did they mail back?)"},
     {"script": "outreach_yield.py", "kind": "mailbox", "logins_per_day": 1,
      "where": "data-digest.yml once a day"},
     {"script": "outreach_inbox.py", "kind": "mailbox", "logins_per_day": 0,

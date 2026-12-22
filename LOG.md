@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-22 session: what happens when an ambassador goes quiet
+
+- **Asked** by Hidde after a list of ambassadors by activity: 14 of the 60 with an account never added anything, and of the ten of those who got the December check-in one answered.
+- **Built**: `scripts/ambassador_quiet.py`, nightly after the heads-up: a hello at 3 months without a sign, the question at 6, a reminder a month later, the badge off a month after that (DECISIONS.md). Any sign or mail back starts the count again; a table or mailbox that cannot be read stops the run. Test: `scripts/test_ambassador_quiet.py`.
+- **Locked**: `APPROVED = False` until Hidde has read the three texts (`--texts`). Dry run on the live data: nobody today, Leuven and Pamplona first in early February; Pamplona and Lisbon are left to him (`quiet_by_hand`).
+- The digest gets a line on a day a badge comes off or somebody he writes to himself is due.
+
 ## 2026-12-22 reader judge: a reader's second Zaandam wingnut is live
 
 - New on the map: **The Wingnut of Hoornseveld** (zaanstad/zaa_010), sent through the app (sighting 0778f333) by the reader who photographed the Talmaplein wingnut. Their July photograph from under the crown shows a big Caucasian wingnut, with a mossy leaning trunk rising from one huge low limb and hung with seed strings. It is a different trunk from zaa_006, 900 m away. The pin was placed by hand, so it is approximate (by the Brikstraat cycle path). The story gives their 200 cm girth as theirs. Titles are in seven languages. The Zaanstad intro, meta and FAQ now say five trees.

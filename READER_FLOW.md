@@ -40,6 +40,7 @@ Hidde, 2026-11-19: "geef me ook een visualisatie van alle het mailverkeer waar e
 | Ambassador | P.S. "{place} is still looking for an ambassador" under Your photo(s) ... | The photo mail that takes them to two photographed trees in one place with an open seat; counts as the invitation; a yes by reply is --grant --send | automatic | scripts/sightings_publish.py |
 | Ambassador | Looking after {place} | They ask to become ambassador: questions and badge within about 15 minutes | automatic | scripts/ambassador.py --requests |
 | Ambassador | New on the {place} list | Ambassadors only: new trees in their place | automatic | scripts/ambassador.py --heads-up |
+| Ambassador | The trees of {place} / Still our ambassador for {place}? / Your ambassador badge for {place} | No sign for 3 months, 6 months, and a month after that; a month later the badge comes off. Any sign or reply starts the count again. Waits for Hidde's yes on the texts | automatic | scripts/ambassador_quiet.py |
 | Their reply | (comes back in) | Any reply to the mails above becomes a feedback row within about 15 minutes; the judge acts or it reaches Hidde | reader judge | scripts/reader_mail_replies.py |
 
 Across every mail: at most one per address in seven days, except a reply in their own thread (mailer.py); no App Store link (mailcheck.py). The templated "we received your tip" thank-you is off (`THANK_YOU = False`, Hidde 2026-10-02), so a reader hears nothing between sending and live, held or a question.
