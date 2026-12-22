@@ -4572,6 +4572,16 @@
         "The Great Tree of Historic Delfshaven"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_4ada88f99abaf1d75c2590c1",
+      "place_slug": "madrid",
+      "place_name": "Madrid",
+      "date": "2026-12-22",
+      "trees": [
+        "The Grandfather Cedar of Parque del Oeste"
+      ],
+      "note": "asked in a P.S. under the photo-live mail (sightings_publish.py)"
     }
   ],
   "requested": [

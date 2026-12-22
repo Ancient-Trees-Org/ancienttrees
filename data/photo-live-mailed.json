@@ -5157,19 +5157,15 @@
    ]
   },
   "p_4ada88f99abaf1d75c2590c1": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-22",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "280f49f4-17ff-4e65-8b35-058ccdc89729",
      "tree_id": "mad_009",
-     "tree_name": "The Grandfather Cedar of Parque del Oeste",
-     "city": "Madrid",
-     "city_slug": "madrid",
-     "display_name": null,
-     "live": "2026-12-22"
+     "mailed": "2026-12-22"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
