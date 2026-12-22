@@ -391,6 +391,58 @@ h3{font-size:13px;margin:18px 0 4px;color:#5d6457;font-weight:600;text-transform
 %(body)s</body></html>"""
 
 
+OPEN_ROW = re.compile(r"^\| feedback (\S+) \| ([^|]*) \| (.*) \|$")
+
+
+def person_words(text):
+    """What the person typed, without the quoted mail and logo under it."""
+    text = re.split(r"\n\s*_{8,}|\nFrom: |\nOn [^\n]{0,120}wrote:|\n>", "\n" + (text or ""))[0]
+    text = re.sub(r"\[cid:[^\]]*\]", "", text)
+    return re.sub(r"\s+", " ", text).strip().replace("|", "/")
+
+
+def open_with_words(section, found):
+    """The "Open for you" rows with the person's own words first and our note
+    after them. Hidde, 2026-12-22, on a row that carried only our summary: "i
+    dont understand this please give actual feedback". found: {row id: row}.
+    Local page only: DATA.md is public and keeps the summary."""
+    out = []
+    for line in section.splitlines():
+        m = OPEN_ROW.match(line)
+        if m:
+            row = found.get(m.group(1)) or {}
+            about = row.get("tree") or row.get("city") or "feedback %s" % m.group(1)
+            words = person_words(row.get("why"))
+            line = "| %s | %s | %s |" % (about.replace("|", "/"),
+                                         "“%s”" % words if words else "words not found (feedback %s)" % m.group(1),
+                                         m.group(3))
+        elif re.match(r"^\| report", line):
+            c = [x.strip() for x in line.strip("|").split("|")]
+            line = "| %s | %s | %s |" % (c[0], c[2] if len(c) > 2 else "", c[1])
+        out.append(line)
+    return "\n".join(out).replace("| What | Why it waits | Summary |", "| About | What they wrote | Our note |")
+
+
+def open_for_you_now(today):
+    """That block computed now, so a row he answered yesterday is gone."""
+    import daily_digest
+    import feedback
+    import inbox
+    key = inbox.load_key()
+    if key:
+        os.environ.setdefault("SUPABASE_SERVICE_KEY", key)  # the reports are read with it
+    section = daily_digest.open_for_you_section(today)
+    ids = [rid for rid, _v in feedback.for_hidde()]
+    found = {}
+    nums = [i for i in ids if i.isdigit()]
+    if nums and key:
+        for row in inbox.get("/rest/v1/submissions?select=id,tree,city,why&id=in.(%s)" % ",".join(nums), key) or []:
+            found[str(row["id"])] = row
+    if key and any(i.startswith("plus:") for i in ids):
+        found.update({row["id"]: row for row in feedback.plus_ideas(key)})
+    return open_with_words(section, found)
+
+
 def fresh_answers(md):
     """The two blocks his answers empty, computed now instead of read from the
     morning's entry. An answer given in a session (`judgement.py --feedback`)
@@ -409,7 +461,8 @@ def fresh_answers(md):
                   # Only what the runs left since his last look (2026-12-08).
                   "**Waiting for you": daily_digest.waiting_for_you_section(
                       datetime.date.today(), since=seen[:10] if seen else None),
-                  "**What was sent in, and what we decided": "\n".join(daily_digest.judgement_lines()).strip()}
+                  "**What was sent in, and what we decided": "\n".join(daily_digest.judgement_lines()).strip(),
+                  "**Open for you": open_for_you_now(datetime.date.today())}
     except Exception as e:
         print("fresh answers: kept the morning's blocks (%s)" % str(e)[:90])
         return md
@@ -536,11 +589,13 @@ def north_star_html(today):
                 'stroke-linejoin="round" stroke-linecap="round"/>%s</svg>'
                 % (W, H, W, H, html.escape(label), ", ".join(map(str, vals)), pts, dots))
 
-    def tile(label, vals, note=""):
+    def tile(label, vals, note="", yesterday=None):
         # vals[-2] is through yesterday, vals[-3] through the day before.
         y, w = vals[-2] - vals[-3], vals[-2] - vals[-9]
-        d = ('<span class="ns-delta%s">+%d yesterday</span>'
-             '<span class="ns-delta">+%d in 7 days</span>' % (" up" if y > 0 else "", y, w))
+        # yesterday: this tile's own lines in place of "+N yesterday".
+        d = "".join('<span class="ns-delta%s">+%d %s</span>' % (" up" if n > 0 else "", n, words)
+                    for n, words in (yesterday or [(y, "yesterday")]))
+        d += '<span class="ns-delta">+%d in 7 days</span>' % w
         return ('<div class="ns-tile"><div class="ns-label">%s</div>'
                 '<div class="ns-value">%d</div>%s%s%s'
                 '<div class="ns-axis"><span>%s</span><span>now</span></div></div>'
@@ -612,11 +667,14 @@ def north_star_html(today):
     def active_yesterday():
         # New and returning together (Hidde, 2026-12-10: "maar 3 mensen die
         # hebben gepost ... of waren er veel mensen die al hadden gepost?"):
-        # the tile's +N counts first uploads only.
+        # the tile's total counts first uploads only. Two short lines, his
+        # wording (Hidde, 2026-12-22: "+10 people uploading, +2 for the first
+        # time"), in place of "+2 yesterday" and a sentence under it.
         day = cuts[-3]
         on = [d for d in days.values() if day in d]
         fresh = sum(1 for d in on if d[0] == day)
-        return "%d people sent something yesterday, %d of them for the first time" % (len(on), fresh)
+        return [(len(on), "person uploading" if len(on) == 1 else "people uploading"),
+                (fresh, "for the first time")]
 
     style = ('<style>.ns{display:flex;gap:10px;flex-wrap:nowrap;margin:6px 0 22px}'
              '.ns-tile{background:#fff;border:1px solid #ecebe4;border-radius:14px;padding:12px 14px 8px;flex:1 1 0;min-width:0}'
@@ -627,7 +685,7 @@ def north_star_html(today):
              '.ns-tile svg{display:block;margin-top:8px;width:100%;height:auto}'
              '.ns-axis{display:flex;justify-content:space-between;font-size:11px;color:#5d6457;margin-top:2px}</style>')
     return (style + '<div class="ns">' + account_tile()
-            + tile("People who uploaded a tree or photo", series(0), active_yesterday())
+            + tile("People who uploaded a tree or photo", series(0), yesterday=active_yesterday())
             + tile("... and did it on more than one day", series(1)) + photo_tile()
             + ambassador_tile() + "</div>")
 
