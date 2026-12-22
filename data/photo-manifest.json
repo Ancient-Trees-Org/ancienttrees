@@ -4724,6 +4724,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/ehi_001-sabina-of-el-hierro.jpg": {
+   "base": "ehi_001-sabina-of-el-hierro",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/ehi_001-the-sabina-of-el-hierro-b857f880-x1.jpg": {
+   "base": "ehi_001-the-sabina-of-el-hierro-b857f880-x1",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/elh_001-elleholmseken-the-oak-of-elleholm.jpg": {
    "base": "elh_001-elleholmseken-the-oak-of-elleholm",
    "widths": [
@@ -5442,6 +5454,12 @@
   },
   "https://ancienttrees.app/photos/fwo_005-the-ruth-witness-tree.jpg": {
    "base": "fwo_005-the-ruth-witness-tree",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/fwo_006-the-jim-warren-park-hackberry.jpg": {
+   "base": "fwo_006-the-jim-warren-park-hackberry",
    "widths": [
     500
    ]
@@ -12297,6 +12315,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/per_007-the-guildford-sugar-gum-2e2fa88c.jpg": {
+   "base": "per_007-the-guildford-sugar-gum-2e2fa88c",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/per_007-guildford-sugar-gum.jpg": {
    "base": "per_007-guildford-sugar-gum",
    "widths": [
@@ -12305,6 +12329,12 @@
   },
   "https://ancienttrees.app/photos/per_010-old-auction-tree.jpg": {
    "base": "per_010-old-auction-tree",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/per_010-the-old-auction-tree-a2353d83.jpg": {
+   "base": "per_010-the-old-auction-tree-a2353d83",
    "widths": [
     500
    ]
