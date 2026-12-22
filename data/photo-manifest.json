@@ -4748,6 +4748,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/ell_001-the-winnie-the-pooh-oak-8dc107f6.jpg": {
+   "base": "ell_001-the-winnie-the-pooh-oak-8dc107f6",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/emm_001-the-lime-of-the-noordeind.jpg": {
    "base": "emm_001-the-lime-of-the-noordeind",
    "widths": [
@@ -16839,6 +16845,12 @@
   },
   "https://ancienttrees.app/photos/zaa_006-the-wingnut-of-the-talmaplein-f02bf4cd-x2.jpg": {
    "base": "zaa_006-the-wingnut-of-the-talmaplein-f02bf4cd-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/zaa_010-the-wingnut-of-hoornseveld.jpg": {
+   "base": "zaa_010-the-wingnut-of-hoornseveld",
    "widths": [
     500
    ]
