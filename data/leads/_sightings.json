@@ -22904,9 +22904,11 @@
      }
     ]
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-22"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-22: a big broad-crowned tree, bare in winter, on the far quay of Delfshaven's harbour, its dome of fine branches rising above a brick building whose arch spans the water, gabled houses and a tower block behind, barges moored in front; overcast daylight, colour. Taken from across the harbour, the tree in the middle of the frame. Live as rotterdam/rot_020 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-22",
+   "judged": "2026-12-22",
+   "published_as": "rotterdam/rot_020"
   }
  ]
 }

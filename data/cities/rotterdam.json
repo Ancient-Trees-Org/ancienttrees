@@ -4,9 +4,9 @@
   "status": "needs_curation",
   "oldest_tree_id": "rot_001",
   "intro": "Rotterdam's old trees are survivors first and monuments second. The German bombing of May 1940 erased most of the city centre in a single night, and the soft, subsiding soil across much of the region shortens most trees' working lives regardless of what happens above ground; the city has barely 3,000 monumental trees against 600,000 total. What remains earned its place the hard way: a plane that predates the park built around it, another that survived the exact firestorm that flattened everything nearby, a coronation linden, a beech that watched the shipping elite build their street.",
-  "meta_description": "Rotterdam's oldest trees survived what the city itself often didn't: the 1940 bombing, the 1953 flood, a canal redesign. 18 verified locations.",
+  "meta_description": "Rotterdam's oldest trees survived what the city itself often didn't: the 1940 bombing, the 1953 flood, a canal redesign. 19 verified locations.",
   "question_answer": "Rotterdam's oldest tree is the Plane of het Park, standing since around 1800, before landscape architects Jan David and Louis Paul Zocher designed the park around it in 1852. At roughly 226 years old, it has survived both the 1940 bombing that destroyed much of the city centre and the 1953 flood that put het Park itself underwater.",
-  "question_meta": "A plane tree older than the park around it, standing since 1800, survived the 1940 bombing and the 1953 flood. Rotterdam's oldest, plus sixteen more.",
+  "question_meta": "A plane tree older than the park around it, standing since 1800, survived the 1940 bombing and the 1953 flood. Rotterdam's oldest, plus eighteen more.",
   "question_context": "Rotterdam's tree ages tell a story most Dutch cities don't have to tell: almost everything old here either predates the 20th century's two great disasters or was planted afterward to replace what didn't survive them. The Park Plane and the Breitenbach Plane both cleared the German bombing of 14 May 1940 that flattened the historic centre a short walk from each of them, and the Park Plane cleared a second disaster besides, the 1953 flood that put much of the park underwater for weeks. That double survival is the actual basis for calling it Rotterdam's oldest confirmed tree rather than simply its most storied one; several other candidates are old enough to be plausible rivals but lack a comparably documented history reaching back before 1900. The Wilhelmina Linden and the Koningin Emmaplein Beech are both younger by a wide enough margin, planted within a few decades of each other in the 1890s, that the ranking among Rotterdam's oldest three genuinely rests on the two 19th-century-or-earlier planes rather than any of the turn-of-the-century additions.",
   "faq": [
     {
@@ -760,6 +760,52 @@
         "season_seen": "bare",
         "sign_subject": false,
         "note": "Photographed by a reader and sent to Ancient Trees (2026-12-20, through the app); viewed and approved on 2026-12-20: a big bare tree on a waterside path: a short, thick, furrowed trunk splitting low into many heavy limbs that reach out sideways over the bank, one limb with an open hollow, a few strings of old winged fruit still hanging; a pond with a small island and a weeping willow behind, 1930s brick flats across the water, overcast winter daylight, colour. Not an open licence: ask before reuse elsewhere."
+      }
+    },
+    {
+      "id": "rot_020",
+      "name": "The Great Tree of Historic Delfshaven",
+      "species": "Unknown species (broadleaf, to be confirmed)",
+      "location": {
+        "address": "Harbour quay, historic Delfshaven, Rotterdam",
+        "latitude": 51.908889,
+        "longitude": 4.4482315,
+        "neighbourhood": "Delfshaven"
+      },
+      "story": "A big broad-crowned tree on the quays of Delfshaven, the harbour Delft dug on the Maas in the fourteenth century and the place the Pilgrims sailed from in 1620. It stands among the old gabled houses that survived the bombing of Rotterdam in 1940.",
+      "how_to_recognise": "Seen across the harbour from the moored barges: a big broadleaf with a wide dome of fine branches, just right of a brick building whose low arch spans the water.",
+      "access": "Free. On the public quays of Delfshaven's harbour; it is best seen from the quay across the water.",
+      "verified_sources": [
+        "https://en.wikipedia.org/wiki/Delfshaven (Delfshaven: Delft's harbour from the late fourteenth century, the Pilgrims' port of departure in 1620, its historic centre spared in the 1940 bombing)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "b3dd59a4-4bb7-48e6-8ed9-8a22638e459e",
+        "date": "2026-12-22"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "b3dd59a4-4bb7-48e6-8ed9-8a22638e459e",
+        "moved_m": 0,
+        "date": "2026-12-22",
+        "note": "The pin marks where a reader stood to photograph this tree, across the harbour from it; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-22 reader judge: sent by a reader through the app (b3dd59a4-4bb7-48e6-8ed9-8a22638e459e). Photograph viewed: a big broad-crowned tree, bare in winter, on the far quay of Delfshaven's harbour, its dome of fine branches rising above a brick building whose arch spans the water, gabled houses and a tower block behind, barges moored in front; overcast daylight, colour. Taken from across the harbour, the tree in the middle of the frame. The phone's own location (device). corroborate.py: the nearest register entry is a copper beech (Bruine beuk, netherlands-lrmb) 86 m away at 51.908441, 4.449253, possibly this tree; not leaned on, so the species stays open. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Historisch Delfshaven boom', no species, no age, no girth.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/rot_020-great-tree-delfshaven.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_ee0e386614d110e0124b077e",
+        "sighting_id": "b3dd59a4-4bb7-48e6-8ed9-8a22638e459e",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "sign_subject": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-22, through the app); viewed and approved on 2026-12-22: a big broad-crowned tree, bare in winter, on the far quay of Delfshaven's harbour, its dome of fine branches rising above a brick building whose arch spans the water, gabled houses and a tower block behind, barges moored in front; overcast daylight, colour. Taken from across the harbour, the tree in the middle of the frame. Not an open licence: ask before reuse elsewhere."
       }
     }
   ]

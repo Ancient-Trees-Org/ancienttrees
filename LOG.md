@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-22 reader judge: a big tree on the Delfshaven harbour
+
+- **Live**: rotterdam/rot_020, The Great Tree of Historic Delfshaven: a reader's photograph from across the harbour, a wide bare crown among the gabled houses, pin on the phone's fix where they stood. Species left open (a register copper beech stands 86 m off, not leaned on); titles in seven languages; Rotterdam's meta and question meta counts now 19 (question meta had been one short already). Congratulation mail goes with tell-readers after the deploy.
+- **Rejected**: one more demo send from our own account on the Totteridge Yew (a Japanese shrine camphor, GPS in Amsterdam), as the four before it.
+- Nothing open in copyright notices, reports, note checks, readers' edits, feedback or readers' words. `reader_backlog.py --unjudged` empty at start and end.
+
 ## 2026-12-22 session: adding a tree is said where people look
 
 - **Asked** by Hidde after two readers wished, as a Plus feature, for something the app already does. Four mock rounds, chosen part by part; "laten we het doorvoeren overal" (DECISIONS.md, 2026-12-22).

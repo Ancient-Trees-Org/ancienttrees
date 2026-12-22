@@ -13071,8 +13071,16 @@
    "date": "2026-12-22"
   },
   "b3dd59a4-4bb7-48e6-8ed9-8a22638e459e": {
-   "outcome": "lead",
-   "date": "2026-12-22"
+   "outcome": "published",
+   "date": "2026-12-22",
+   "tree_id": "rot_020",
+   "pin_checked": "2026-12-22"
+  },
+  "3ef91115-f0fa-40c1-b5b9-eee99e227b8d": {
+   "outcome": "rejected",
+   "date": "2026-12-22",
+   "tree_id": "lon_001",
+   "reason": "wrong_subject: our own account's demo send again (named Demo, GPS in Amsterdam, 358 km off): the same huge camphor on a grassy mound at a Japanese shrine, shrine hut, stone lantern and wooden fence as the earlier demo sends, not the hollow propped yew in Totteridge churchyard. Not a reader's tree, s"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

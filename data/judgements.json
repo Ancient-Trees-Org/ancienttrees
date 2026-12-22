@@ -47,6 +47,43 @@
    "agreed": null
   },
   {
+   "id": "lead:b3dd59a4-4bb7-48e6-8ed9-8a22638e459e",
+   "seen": "2026-12-22",
+   "kind": "a tree we do not map",
+   "tree": "Historisch Delfshaven boom",
+   "city": null,
+   "species": null,
+   "photo": "p_ee0e386614d110e0124b077e/B3DD59A4-4BB7-48E6-8ED9-8A22638E459E.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "near",
+    "why": "the nearest register entry is 86 m away (netherlands-lrmb): possibly the same tree, possibly its neighbour, so check before leaning on it",
+    "nearest": [
+     {
+      "lat": 51.908441,
+      "lng": 4.449253,
+      "source": "netherlands-lrmb",
+      "designation": "",
+      "name": "Bruine beuk",
+      "species": "",
+      "girth_cm": null,
+      "height_m": null,
+      "distance_m": 86.1
+     }
+    ]
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Live as rotterdam/rot_020: a big broad-crowned tree bare in winter on the quay of Delfshaven's historic harbour, photographed across the water with the phone's GPS; it stands out among the gabled houses. Species open (a register copper beech 86 m off, not leaned on).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:db747e84-cda5-49a6-b109-0212ac29484c",
    "seen": "2026-12-21",
    "kind": "a tree we do not map",
