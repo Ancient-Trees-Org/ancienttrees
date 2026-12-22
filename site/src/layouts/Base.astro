@@ -294,7 +294,7 @@ const robotsName = noindexScope(Astro.url.pathname) === "google" ? "googlebot" :
           </Fragment>
         )}
         <p class="nav-group only-mobile">{t.takePart}</p>
-        <a href="/contribute" class="nav-aside nav-add"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>{t.suggestTree}</a>
+        <a href="/contribute" class="nav-aside nav-add"><span class="mi"><Fragment set:html={icon("plus-circle", "bold")} /></span>{t.suggestTree}</a>
         {/* About took Sponsor's place here on 2026-10-14 (Hidde: "replace sponsor
             this project in the menu bar with about? and put a short sponsor this
             project button underneath"). The About page now carries his own story,
