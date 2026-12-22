@@ -266,8 +266,11 @@
    },
    "verdict": "hold",
    "reason": "a fine autumn view of the oak; no part of the trunk can be matched to the posed lead, which it would replace, so Hidde is asked in the digest whether it is the same trunk",
-   "hidde": null,
-   "agreed": null
+   "hidde": "the picture of the tree should be on the site not the one of the two people",
+   "agreed": false,
+   "shown": [
+    "2026-12-22"
+   ]
   },
   {
    "id": "sight:f2b70397-82d8-4100-9052-4498a9ec4063",

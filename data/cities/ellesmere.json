@@ -64,18 +64,23 @@
       "curation_status": "flagged",
       "verify_notes": "2026-12-18 reader judge: a website tip (submission 2729) with four images, viewed: four stills from a BBC short film: nursery children in a line along a brick wall, a child unwrapping a gold 'haycorn', a toy Piglet in oak leaves, and a man with a caption laid over the frame. None shows the tree itself. They are not photographs of the tree and show children, so none goes on the page (photo_unused not_a_photograph). The tree rests on the Woodland Trust's Ancient Tree Inventory record 248 (alive, standing, girth 4.70 m) and the reader's tip of 2026-12-18 as its life check. The reader gave girth 470 cm and an age of 350 years; the age is stated as theirs. The recorder's note on the inventory dates the film to an October before May 2007; the tip says 2008, so the story names no year. Scotland Street named from OpenStreetMap at the converted grid point. 2026-12-21 reader judge: the ambassador of Ellesmere sent a new description through Suggest an edit (report 1000225); it is the story word for word, paragraphs joined and one typo ('Robr') read as 'Rob'. The December 2021 visit matches a local news report of 11 December 2021 the same account sent as a screenshot. A pin edit from the tip's account the same day (to 52.911165,-2.905672) was kept back: it lands on a housing estate road (The Hawthorns) about 690 m north-west, while the Ancient Tree Inventory's coordinate, its 2007 photograph and the readers' photographs all show the roadside verge on Scotland Street where the pin stands.",
       "photo": {
-        "url": "https://ancienttrees.app/photos/ell_001-the-winnie-the-pooh-oak.jpg",
+        "url": "https://ancienttrees.app/photos/ell_001-the-winnie-the-pooh-oak-8dc107f6.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
         "width": 1600,
         "height": 1200,
-        "taken_month": 12,
-        "people_subject": true,
+        "taken_month": 11,
         "source": "contributor",
         "contributor_user_id": "p_d9b2a1d66fd1f88e2711c9a1",
-        "sighting_id": "16325411-165b-4ed1-8762-8a95f820cdad",
-        "note": "Photographed by a reader and sent through the app (2021-12-10); a viewing pass approved it on 2026-12-21: Two people posing in front of a broad old oak trunk on a grass verge by a clipped hedge, houses and a flagpole across the road behind; daylight, colour, the trunk fills the frame between them. Posed people, so a stand-in lead until a photograph of the tree itself arrives. Sent from this tree's page, which had no photograph. Species seen: Oak: deeply ridged grey-brown bark, forked limbs, a few lobed brown oak leaves on the twigs. Fits the description: A big old roadside oak on a grass verge beside a hedge, a trunk wide enough to fit 4.7 m round, houses at the edge of a town behind.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "sighting_id": "8dc107f6-2ec3-4d9b-8240-d2f1d14b4f60",
+        "note": "Photographed by a reader and sent through the app (2015-11-06); a viewing pass approved it on 2026-12-22: The whole oak in autumn colour on a roadside verge, a rainbow behind it; daylight, colour, crown and trunk in frame. Hidde looked at both photographs and chose this one to lead, on 2026-12-22. Species seen: Oak: broad rounded crown of small lobed leaves turning gold and brown, thick short trunk with dark ridged bark. Fits the description: a big old oak on a grass verge at the roadside, a clipped hedge behind, houses at the edge of a town. Beside the photographs on the page: both show a trunk that forks low into two heavy limbs, a clipped hedge directly behind and half-timbered houses with tall chimneys beyond. The same trunk by: the low fork of the trunk into two heavy limbs. The blind look could not tell; nothing about its place speaks against it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "photo_replaced": {
+        "url": "https://ancienttrees.app/photos/ell_001-the-winnie-the-pooh-oak.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved"
       }
     }
   ]
