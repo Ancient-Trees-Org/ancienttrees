@@ -18,6 +18,10 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - One mail reply was waiting (2917): the Seoul ambassador agrees to look at the trees our "Looking after" mail named. Their badge has been in place since 2026-12-20 and nothing on the page changes yet, so it is closed `handled`. Their changes will come in through Suggest an edit.
 - Nothing else was waiting: no copyright notices, photographs, reports, note checks, reader edits, tips or readers' words. The 12 old `lead` rows in _sightings.json are photographs from our own account and were left alone as before. `reader_backlog.py --unjudged` read 0 at the start and the end. qa source-only, preflight (0 problems) and i18ncheck are clean.
 
+## 2026-12-22 night window, fifth attempt: nothing to ship
+
+Same state as the fourth. Reader backlog empty, no unjudged readers' trees. The iOS failure of 12-21 23:27 recorded as infrastructure with `health.py --answer` (run 50925141219: test and floor-look never got a macOS runner). The shelf's 470 "awaiting a writer" are duplicates of live trees or id clashes; wexford wxf_001 alone is real and held (pin is in Bunclody, 37 km off, needs a verify pass while own research is paused). recognise --stuck and pagegaps have nothing; the only open BUG row (Perth count) is fixed in code and waits on the reader. Shipped nothing; no tool call was refused.
+
 ## 2026-12-22 night window, fourth attempt: nothing to ship
 
 Same state: no claims, 0 READY, pending list is stale files and id clashes (taiwan a28_001 is a duplicate of alh_002; wexford wxf_001 alone, under the six-candidate floor). iOS 12-21 23:27 failure is runner capacity ("job was not acquired by Runner of type hosted"; test and floor-look never started, look and floor passed), not code. `gh run rerun --failed` is refused to this token (Resource not accessible by integration), so a session or the next scheduled run clears it. Perth count bug still waits on the reader.
