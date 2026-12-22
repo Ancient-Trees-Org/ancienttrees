@@ -24,6 +24,7 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - **About sixty flags were drawn wrong on the iPhone** (Hidde: "de japan vlag is afgesneden"): iOS misplaces a clip path under a transform in flag-icons' SVGs, so Japan's disc was cut and the United States had no stars. All 257 are pictures now (`scripts/flag_assets.py`), and Android takes the same ones. The website's were right.
 - The quiet arrow after the three counts is back: it says the row opens.
 - **Species still to collect are shown in grey** after yours (about 95: ten trees or more on the map). Four at first, the rest under See all. Flags get smaller from five countries; nobody public has more than seven today, so ten was looked at on a demo profile (`-people-demo -lands=10`).
+- **The site's deploy of d5c1d0d2b failed on this page** (qa check_faces_travel_to_the_app): the iPhone took a species' picture from the first tree with one. All three now show the species' own picture from the server (`catalogue.face(species:)`, `faceOfSpecies`, `lib/species-faces.ts`), grey until you have it. Run that check before a push that draws species.
 - The Leaderboards tag is light and "Tell me when it's here" is a line of text, not a green button.
 - `profile-stats.sql` was pasted that evening and checked: 162 profiles with a loved photograph and 59 ambassadors, all right.
 - The iPhone check for the previous version was red because GitHub had no Mac free ("not acquired by Runner"), not because of a test.

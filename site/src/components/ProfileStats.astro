@@ -10,9 +10,11 @@
 // drags, and the sheet must not.
 import { icon } from "../lib/icons";
 import { switchOn } from "../lib/switches";
+import { speciesFaces } from "../lib/species-faces";
 import Sheet from "./Sheet.astro";
 interface Props { part: "row" | "sheet" }
 const { part } = Astro.props as Props;
+const FACES = part === "sheet" ? JSON.stringify(await speciesFaces()).replace(/</g, "\\u003c") : "";
 const SEAL = icon("seal-check", "fill", "ic");
 // Collected first (Hidde, 2026-12-22): the one number everybody has.
 const COUNTS = [
@@ -60,6 +62,7 @@ const COUNTS = [
     <div id="ps-old" hidden><h4>Oldest trees collected</h4><div class="ps-box ps-in"></div></div>
     <div id="ps-kinds" hidden>
       <h4>Species collected <span></span></h4><ul class="ps-grid"></ul>
+      <script type="application/json" id="ps-faces" is:inline set:html={FACES}></script>
       <button type="button" class="ps-all" id="ps-all" hidden>See all</button>
     </div>
     <div id="ps-looks" hidden><h4>Ambassador</h4><ul class="ps-box ps-in"></ul></div>

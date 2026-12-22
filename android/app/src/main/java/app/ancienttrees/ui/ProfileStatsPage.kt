@@ -77,6 +77,7 @@ import app.ancienttrees.R
 import app.ancienttrees.account.DemoPeople
 import app.ancienttrees.account.Measure
 import app.ancienttrees.account.ProfileStats
+import app.ancienttrees.feed.Catalogue
 import app.ancienttrees.feed.SpeciesShown
 import app.ancienttrees.feed.Tree
 import app.ancienttrees.feed.shownName
@@ -229,7 +230,7 @@ private fun Numbers(host: PeopleHost, s: ProfileStats) {
     val missing by produceState(emptyList<ProfileStats.Kind>(), kinds) {
         value = withContext(Dispatchers.Default) { ProfileStats.missing(host.catalogue?.trees.orEmpty(), kinds) }
     }
-    SpeciesFound(kinds, missing)
+    SpeciesFound(kinds, missing, host.catalogue)
     LooksAfter(s.ambassador)
 }
 
@@ -355,7 +356,7 @@ private fun Oldest(trees: List<Tree>, open: (Tree) -> Unit) {
 }
 
 @Composable
-private fun SpeciesFound(kinds: List<ProfileStats.Kind>, missing: List<ProfileStats.Kind>) {
+private fun SpeciesFound(kinds: List<ProfileStats.Kind>, missing: List<ProfileStats.Kind>, catalogue: Catalogue?) {
     if (kinds.isEmpty()) return
     val brand = Brand.colors
     var all by remember { mutableStateOf(false) }
@@ -368,7 +369,8 @@ private fun SpeciesFound(kinds: List<ProfileStats.Kind>, missing: List<ProfileSt
         Column(Modifier.semantics(mergeDescendants = true) { if (!mine) stateDescription = notYet }, horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(6.dp)) {
             Box {
                 Box((if (mine) Modifier else Modifier.greyed()).size(68.dp).clip(CircleShape).background(brand.surfaceMuted), contentAlignment = Alignment.Center) {
-                    val photo = k.trees.firstNotNullOfOrNull { it.photo }
+                    // The species' own picture, chosen on the server (ProfileStatsPage.swift).
+                    val photo = remember(k.name) { catalogue?.faceOfSpecies(k.name)?.photo }
                     if (photo != null) RemoteImage(photo.thumb ?: photo.url, null, Modifier.fillMaxSize(), placeholder = false)
                 }
                 if (mine && k.trees.size > 1) {

@@ -106,10 +106,14 @@ export const PROFILE_STATS_JS = `
     var grey = !sp.length ? [] : kinds(Object.keys(cards).map(function(id) { return cards[id]; }).filter(function(c) {
       return /\\(/.test(c.sp || '') && !/ sp\\./.test(c.sp); }), kind).filter(function(k) {
       return k.t.length >= 10 && !have[k.n] && k.t.some(function(c) { return c.p; }); });
+    // One picture per species, the one the species wears everywhere else.
+    var faces = {};
+    try { faces = JSON.parse(el('ps-faces').textContent); } catch (e) {}
+    function face(k) { var f = cards[faces[k.n]]; return pic(f && f.p ? f : k.t.filter(function(c) { return c.p; })[0]); }
     function species(mine, rest) {
       put('ps-kinds', mine.concat(rest).map(function(k) {
-        if (!have[k.n]) return '<li class="ps-not">' + pic(k.t.filter(function(c) { return c.p; })[0]) + '<span>' + esc(k.n) + '</span><span class="ps-sr">Not collected yet</span></li>';
-        return '<li>' + pic(k.t.filter(function(c) { return c.p; })[0]) + (k.t.length > 1 ? '<em>' + k.t.length + '</em>' : '') + esc(k.n) + '</li>';
+        if (!have[k.n]) return '<li class="ps-not">' + face(k) + '<span>' + esc(k.n) + '</span><span class="ps-sr">Not collected yet</span></li>';
+        return '<li>' + face(k) + (k.t.length > 1 ? '<em>' + k.t.length + '</em>' : '') + esc(k.n) + '</li>';
       }).join(''), sp.length);
     }
     var first = sp.slice(0, 8), next = grey.slice(0, 12 - first.length);

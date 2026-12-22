@@ -305,7 +305,9 @@ struct ProfileStatsPage: View {
                 ForEach(have + grey, id: \.name) { k in
                     let mine = !greyNames.contains(k.name)
                     VStack(spacing: 6) {
-                        picture(k.trees.first { $0.photo != nil } ?? k.trees[0])
+                        // The species' own picture, chosen on the server: grey until
+                        // you have it, then the same one in colour.
+                        picture(catalogue.face(species: k.name) ?? k.trees[0])
                             .frame(width: 68, height: 68).clipShape(.circle)
                             .grayscale(mine ? 0 : 1).opacity(mine ? 1 : 0.4)
                             .overlay(alignment: .topTrailing) {
