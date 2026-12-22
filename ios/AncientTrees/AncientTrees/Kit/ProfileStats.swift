@@ -1,7 +1,7 @@
 // What somebody added, as numbers: the row on a profile and the page behind it
 // (Hidde, 2026-12-22). The counts are the server's, profile_stats()
 // (supabase/profile-stats.sql), which counts only what is live: a photograph on
-// a page, a tree we put on the map. Places, species and the oldest tree are read
+// a page, a tree we put on the map. Countries, species and the oldest are read
 // from the trees' ids and the catalogue, as the website reads them
 // (site/src/lib/profile-stats-js.ts) and Android (ProfileStats.kt).
 
@@ -10,30 +10,51 @@ import Foundation
 public struct ProfileStats: Decodable, Sendable, Hashable {
     public let found: Int
     public let photos: Int
-    /// Hearts other people gave their photographs; nothing until the server counts them.
-    public let hearts: Int?
     public let collected: Int
     /// Trees they visited or put on the map. No dates, no order.
     public let trees: [String]
+    /// The photograph of theirs with the most hearts; nothing while none has one.
+    public var popular: Popular? = nil
+
+    public struct Popular: Decodable, Hashable, Sendable {
+        public let tree: String
+        public let photo: String
+        public let hearts: Int
+    }
+
+    /// The places they look after and since when; nothing until the server says it.
+    public var ambassador: [Looks]? = nil
+
+    public struct Looks: Decodable, Hashable, Sendable {
+        public let place: String
+        /// "2026-10-18"; shown as the month and the year.
+        public let since: String
+        public var month: Date? { try? Date(since, strategy: .iso8601.year().month().day()) }
+    }
 
     /// Nothing to show yet: the profile then has no row of zeros.
     public var isEmpty: Bool { found == 0 && photos == 0 && collected == 0 }
 
-    public struct Place: Hashable, Sendable { public let name: String; public let trees: Int }
+    /// Something they collected more than one of: a country or a species.
+    public struct Kind: Hashable, Sendable { public let name: String; public let trees: [Tree] }
 
-    /// Every place, most trees first, then A to Z.
-    public static func places(_ trees: [Tree]) -> [Place] {
-        Dictionary(grouping: trees, by: \.city).map { Place(name: $0.key, trees: $0.value.count) }
-            .sorted { $0.trees != $1.trees ? $0.trees > $1.trees : $0.name < $1.name }
+    /// Most trees first, then A to Z. A tree without the fact is left out.
+    static func kinds(_ trees: [Tree], by fact: (Tree) -> String) -> [Kind] {
+        Dictionary(grouping: trees.filter { !fact($0).isEmpty }, by: fact).map { Kind(name: $0.key, trees: $0.value) }
+            .sorted { $0.trees.count != $1.trees.count ? $0.trees.count > $1.trees.count : $0.name < $1.name }
     }
-    public static func species(_ trees: [Tree]) -> Int {
-        Set(trees.filter { !$0.species.isEmpty }.map(\.commonName)).count
+    public static func countries(_ trees: [Tree]) -> [Kind] { kinds(trees) { $0.country } }
+    /// "Unknown species" is not a species somebody collected.
+    public static func species(_ trees: [Tree]) -> [Kind] {
+        kinds(trees) { $0.commonName.hasPrefix("Unknown") ? "" : $0.commonName }
     }
+
     /// The age the oldest is ranked by: the top of its range, else the bottom.
     public static func years(_ t: Tree) -> Int? { t.ageMax ?? t.ageMin }
-    public static func oldest(_ trees: [Tree]) -> Tree? {
-        trees.filter { years($0) != nil }
-            .max { (years($0) ?? 0, $1.id) < (years($1) ?? 0, $0.id) }
+    /// The three oldest, oldest first.
+    public static func oldest(_ trees: [Tree]) -> [Tree] {
+        Array(trees.filter { (years($0) ?? 0) > 0 }
+            .sorted { (years($0) ?? 0, $1.id) > (years($1) ?? 0, $0.id) }.prefix(3))
     }
 
     /// The last answer per person, in memory only, so going back to a profile

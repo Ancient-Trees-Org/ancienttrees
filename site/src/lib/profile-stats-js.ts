@@ -1,11 +1,16 @@
 // What somebody added, as numbers, on a profile (Hidde, 2026-12-22): fills the
 // row and the sheet that components/ProfileStats.astro draws. The counts are the
 // server's, profile_stats() (supabase/profile-stats.sql), never counted here;
-// places, species and the oldest tree are read from the trees' ids and
+// countries, species and the oldest trees are read from the trees' ids and
 // /api/cards.json, as the iPhone reads them (Kit/ProfileStats.swift) and Android
 // (account/ProfileStats.kt). Until that SQL is pasted the row stays hidden.
 import { SUPABASE_URL, SUPABASE_KEY } from "./site-config";
 import { icon } from "./icons";
+import { countryOptions } from "./countries";
+
+// "United Kingdom" to "gb": the flag beside a country's name, spelled our way.
+const OURS: Record<string, string> = { "Czechia": "Czech Republic", "Türkiye": "Turkey", "Congo - Kinshasa": "Democratic Republic of the Congo", "Myanmar (Burma)": "Myanmar" };
+const CODES = Object.fromEntries(countryOptions().map((c) => [OURS[c.name] ?? c.name, c.code]));
 
 const flat = (s: string) => s.replace(/\n/g, "").replace(/'/g, "");
 
@@ -13,7 +18,8 @@ export const PROFILE_STATS_JS = `
 <script>
 (function() {
   var C = window.atCollection, SB = '${SUPABASE_URL}', KEY = '${SUPABASE_KEY}';
-  var CHEV = '${flat(icon("caret-right", "bold", "ic"))}', TREE = '${flat(icon("tree", "regular", "ic"))}';
+  var CHEV = '${flat(icon("caret-right", "bold", "ic"))}', TREE = '${flat(icon("tree", "regular", "ic"))}',
+      HEART = '${flat(icon("heart", "fill", "ic"))}', SEAL = '${flat(icon("seal-check", "fill", "ic"))}', CODES = ${JSON.stringify(CODES)};
   function el(id) { return document.getElementById(id); }
   function esc(t) { return String(t == null ? '' : t).replace(/[&<>"']/g, function(c) { return '&#' + c.charCodeAt(0) + ';'; }); }
   function num(n) { return Number(n || 0).toLocaleString('en-US'); }
@@ -21,7 +27,6 @@ export const PROFILE_STATS_JS = `
   function fill(root, s) {
     root.querySelectorAll('[data-stat]').forEach(function(b) {
       var k = b.getAttribute('data-stat'), n = s[k] || 0;
-      if (k === 'hearts') b.hidden = s.hearts == null;   // nothing until the server counts them
       b.querySelector('b').textContent = num(n);
       var w = b.querySelector('[data-one]');
       w.textContent = w.getAttribute(n === 1 ? 'data-one' : 'data-many');
@@ -53,32 +58,72 @@ export const PROFILE_STATS_JS = `
       el('ps-h').textContent = name ? name + "'s trees" : 'Your trees';
       fill(dlg, s);
       if (!dlg.open) dlg.showModal();
-      onList();
-      C.catalogue().then(function(cards) { where((s.trees || []).map(function(id) { return cards[id]; }).filter(Boolean)); });
+      onList(); land();
+      C.catalogue().then(function(cards) { parts(s, cards); });
     }
   };
 
-  function where(trees) {
-    var by = {}, lands = {}, kinds = {}, old = null;
-    trees.forEach(function(c) {
-      by[c.c] = (by[c.c] || 0) + 1; lands[c.k] = 1;
-      if (common(c)) kinds[common(c)] = 1;
-      if (c.yr && (!old || c.yr > old.yr)) old = c;
-    });
-    var places = Object.keys(by).sort(function(a, b) { return by[b] - by[a] || (a < b ? -1 : 1); });
-    el('ps-where').hidden = !places.length;
-    if (!places.length) return;
-    var nl = Object.keys(lands).length;
-    el('ps-where-line').textContent = (places.length === 1 ? '1 place' : places.length + ' places') + ' · ' +
-      (nl === 1 ? '1 country' : nl + ' countries') + ' · ' + Object.keys(kinds).length + ' species';
-    el('ps-places').innerHTML = places.slice(0, 5).map(function(p) {
-      return '<li><span>' + esc(p) + '</span><i style="width:' + Math.max(8, Math.round(90 * by[p] / by[places[0]])) + 'px"></i><b>' + by[p] + '</b></li>';
-    }).join('');
-    el('ps-old').hidden = !old;
-    if (!old) return;
-    var inner = '<span class="ps-pic">' + (old.p ? '<img src="' + esc(old.p) + '" alt="" width="64" height="64" loading="lazy">' : TREE) + '</span>' +
-      '<span class="ps-old-t"><b>' + esc(old.n) + '</b><span>About ' + num(old.yr) + ' years · ' + esc(old.c) + '</span></span>' + (old.u ? CHEV : '');
-    el('ps-old-card').innerHTML = old.u ? '<a class="ps-box ps-old-a" href="' + esc(old.u) + '">' + inner + '</a>' : '<div class="ps-box ps-old-a">' + inner + '</div>';
+  // Hidde's order (2026-12-22): the counts, the leaderboard, the most loved
+  // photograph, then what you collected. A part with nothing in it stays hidden.
+  function kinds(trees, fact) {
+    var by = {};
+    trees.forEach(function(c) { var k = fact(c); if (k) (by[k] = by[k] || []).push(c); });
+    return Object.keys(by).sort(function(a, b) { return by[b].length - by[a].length || (a < b ? -1 : 1); })
+      .map(function(k) { return { n: k, t: by[k] }; });
+  }
+  function put(id, html, n) {
+    var box = el(id);
+    box.hidden = !html;
+    (box.querySelector('.ps-in') || box.querySelector('.ps-grid')).innerHTML = html;
+    var c = box.querySelector('h4 span');
+    if (c) c.textContent = n || '';
+  }
+  function pic(c) { return '<span class="ps-pic">' + (c && c.p ? '<img src="' + esc(c.p) + '" alt="" loading="lazy">' : TREE) + '</span>'; }
+  function link(c, cls, inner) { return c.u ? '<a class="' + cls + '" href="' + esc(c.u) + '">' + inner + '</a>' : '<div class="' + cls + '">' + inner + '</div>'; }
+  function month(d) { return new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' }); }
+
+  function parts(s, cards) {
+    var trees = (s.trees || []).map(function(id) { return cards[id]; }).filter(Boolean);
+    var p = s.popular, pt = p && cards[p.tree];
+    put('ps-popular', !pt ? '' : link(pt, 'ps-box ps-pop', '<img src="' + esc(p.photo) + '" alt="" loading="lazy"><span><span class="ps-t"><b>' +
+      esc(pt.n) + '</b><span>' + esc(pt.c) + '</span></span><span class="ps-h">' + HEART + num(p.hearts) + '</span></span>'));
+    var lands = kinds(trees, function(c) { return c.k; });
+    put('ps-lands', lands.map(function(l) {
+      return '<li>' + (CODES[l.n] ? '<img class="ps-flag" src="/flags/' + CODES[l.n].toLowerCase() + '.svg" alt="">' : '') + esc(l.n) + '</li>';
+    }).join(''), lands.length);
+    var old = trees.filter(function(c) { return c.yr; }).sort(function(a, b) { return b.yr - a.yr; }).slice(0, 3);
+    put('ps-old', old.map(function(c, i) {
+      return link(c, 'ps-old-a', (old.length > 1 ? '<i>' + (i + 1) + '</i>' : '') + pic(c) + '<span class="ps-t"><b>' + esc(c.n) + '</b><span>' +
+        esc([c.ag, c.c].filter(Boolean).join(' · ')) + '</span></span>' + (c.u ? CHEV : ''));
+    }).join(''));
+    var sp = kinds(trees, function(c) { var n = common(c); return /^Unknown/.test(n) ? '' : n; }), all = el('ps-all');
+    function species(list) {
+      put('ps-kinds', list.map(function(k) {
+        return '<li>' + pic(k.t.filter(function(c) { return c.p; })[0]) + (k.t.length > 1 ? '<em>' + k.t.length + '</em>' : '') + esc(k.n) + '</li>';
+      }).join(''), sp.length);
+    }
+    species(sp.slice(0, 8));
+    all.hidden = sp.length <= 8;
+    all.onclick = function() { species(sp); all.hidden = true; };
+    put('ps-looks', (s.ambassador || []).map(function(a) {
+      return '<li class="ps-looks-li">' + SEAL + '<span class="ps-t"><b>' + esc(a.place) + '</b><span>Since ' + esc(month(a.since)) + '</span></span></li>';
+    }).join(''));
+  }
+
+  // The country under Worldwide: where the computer says it is (/country.js).
+  function land() {
+    var b = el('ps-land');
+    if (!b) return;
+    function show() {
+      var code = window.atCountryGuess && window.atCountryGuess();
+      if (!code) return;
+      Object.keys(CODES).forEach(function(n) { if (CODES[n] === code) b.textContent = n; });
+      el('ps-land-flag').innerHTML = '<img src="/flags/' + code.toLowerCase() + '.svg" alt="">';
+    }
+    if (window.atCountryGuess) { show(); return; }
+    var j = document.createElement('script');
+    j.src = '/country.js'; j.onload = show;
+    document.head.appendChild(j);
   }
 
   // THE LEADERBOARD, NOT HERE YET: the press puts the account on the list the

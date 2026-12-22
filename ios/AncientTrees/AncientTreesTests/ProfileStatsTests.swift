@@ -5,22 +5,36 @@ import Testing
 @testable import AncientTrees
 
 struct ProfileStatsTests {
+    private func answer(_ json: String) throws -> ProfileStats { try JSONDecoder().decode(ProfileStats.self, from: Data(json.utf8)) }
+
     @Test func theServersAnswerDecodes() throws {
-        let s = try JSONDecoder().decode(ProfileStats.self, from: Data(#"{"found":21,"photos":77,"hearts":17,"collected":27,"trees":["a","b"]}"#.utf8))
-        #expect(s.found == 21 && s.photos == 77 && s.hearts == 17 && s.collected == 27 && s.trees == ["a", "b"])
+        let s = try answer(#"{"found":21,"photos":77,"notes":3,"popular":{"tree":"a","photo":"https://x/a.jpg","hearts":4},"ambassador":[{"place":"Baarn","since":"2026-10-18"}],"collected":27,"trees":["a","b"]}"#)
+        #expect(s.found == 21 && s.photos == 77 && s.collected == 27 && s.trees == ["a", "b"])
+        #expect(s.popular == .init(tree: "a", photo: "https://x/a.jpg", hearts: 4))
+        #expect(s.ambassador?.first?.place == "Baarn" && s.ambassador?.first?.month != nil)
         #expect(!s.isEmpty)
     }
-    /// A private profile answers null: no row, never a crash.
-    /// The server before 2026-12-22's second paste: no hearts, so no tile, never a zero.
-    @Test func anAnswerWithoutHeartsHasNone() throws {
-        let s = try JSONDecoder().decode(ProfileStats.self, from: Data(#"{"found":1,"photos":2,"notes":3,"collected":4,"trees":[]}"#.utf8))
-        #expect(s.hearts == nil)
+    /// The server before the second paste, and somebody without a heart: parts left out, never a crash.
+    @Test func anAnswerWithoutTheNewPartsStillDecodes() throws {
+        let old = try answer(#"{"found":1,"photos":2,"notes":3,"collected":4,"trees":[]}"#)
+        #expect(old.popular == nil && old.ambassador == nil)
+        let none = try answer(#"{"found":1,"photos":2,"popular":null,"ambassador":[],"collected":4,"trees":[]}"#)
+        #expect(none.popular == nil && none.ambassador == [])
     }
+    /// A private profile answers null: no row, never a crash.
     @Test func aPrivateProfileIsNoNumbers() {
-        #expect((try? JSONDecoder().decode(ProfileStats.self, from: Data("null".utf8))) == nil)
+        #expect((try? answer("null")) == nil)
     }
     @Test func nothingAddedIsNoRow() throws {
-        let s = try JSONDecoder().decode(ProfileStats.self, from: Data(#"{"found":0,"photos":0,"notes":0,"collected":0,"trees":[]}"#.utf8))
-        #expect(s.isEmpty)
+        #expect(try answer(#"{"found":0,"photos":0,"notes":0,"collected":0,"trees":[]}"#).isEmpty)
+    }
+    /// Every country we have trees in finds its flag, also where the system spells it differently.
+    @Test func aCountryFindsItsFlag() {
+        #expect(PinStart.code(country: "Netherlands") == "NL")
+        #expect(PinStart.code(country: "Czech Republic") == "CZ")
+        #expect(PinStart.code(country: "Turkey") == "TR")
+        #expect(PinStart.code(country: "Democratic Republic of the Congo") == "CD")
+        #expect(PinStart.code(country: "Myanmar") == "MM")
+        #expect(PinStart.code(country: "Atlantis") == nil)
     }
 }

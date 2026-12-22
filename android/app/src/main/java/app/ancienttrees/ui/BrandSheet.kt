@@ -21,6 +21,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.ime
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.offset
 import androidx.compose.ui.layout.layout
 import androidx.compose.foundation.layout.navigationBarsPadding
@@ -97,7 +98,8 @@ fun SheetButtonView(
         verticalAlignment = Alignment.CenterVertically,
         modifier = modifier
             .fillMaxWidth()
-            .height(if (quiet) 44.dp else 48.dp)
+            // At least: two lines at the largest text ("Sag mir, wenn es da ist") were cut (2026-12-22).
+            .heightIn(min = if (quiet) 44.dp else 48.dp)
             // The ripple stays inside the capsule (Airbnb's line, 2026-11-10).
             .clip(RoundedCornerShape(50))
             .graphicsLayer { alpha = if (b.enabled) 1f else 0.4f }
@@ -113,7 +115,8 @@ fun SheetButtonView(
             Icon(Sym.semibold(it), null, tint = fg, modifier = Modifier.size(if (quiet) 20.dp else 21.dp))
             Spacer(Modifier.width(8.dp))
         }
-        Text(b.label, color = fg, fontSize = if (quiet) 15.sp else 16.sp, fontWeight = FontWeight.SemiBold)
+        Text(b.label, color = fg, fontSize = if (quiet) 15.sp else 16.sp, fontWeight = FontWeight.SemiBold,
+            textAlign = androidx.compose.ui.text.style.TextAlign.Center, modifier = Modifier.weight(1f, fill = false).padding(horizontal = 12.dp))
     }
 }
 

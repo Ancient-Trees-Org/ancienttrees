@@ -42,12 +42,20 @@ enum PinStart {
         return aliases[name] ?? name
     }
 
+    /// The way back: "United Kingdom" to "GB", for the flag beside a country's name.
+    static func code(country: String) -> String? { codes[country] }
+    private static let codes: [String: String] = Dictionary(
+        Locale.Region.isoRegions.compactMap { r in countryName(code: r.identifier).map { ($0, r.identifier) } },
+        uniquingKeysWith: { a, _ in a })
+
     /// Where a name from the system differs from ours.
     static let aliases: [String: String] = [
         "Czechia": "Czech Republic",
         "Türkiye": "Turkey",
         "Turkiye": "Turkey",
         "United States of America": "United States",
+        "Congo - Kinshasa": "Democratic Republic of the Congo",
+        "Myanmar (Burma)": "Myanmar",
     ]
 
     /// Where a pin map opens: the point itself on a street when it is known;

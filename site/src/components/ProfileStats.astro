@@ -14,16 +14,16 @@ import Sheet from "./Sheet.astro";
 interface Props { part: "row" | "sheet" }
 const { part } = Astro.props as Props;
 const SEAL = icon("seal-check", "fill", "ic");
-const TILES = [
-  { k: "found", one: "first find", many: "first finds", sub: "New on the map", seal: true },
-  { k: "photos", one: "photo", many: "photos", sub: "On the trees' pages" },
-  { k: "hearts", one: "heart", many: "hearts", sub: "On the photos" },
-  { k: "collected", one: "collected", many: "collected", sub: "Trees visited" },
+// Collected first (Hidde, 2026-12-22): the one number everybody has.
+const COUNTS = [
+  { k: "collected", one: "collected", many: "collected" },
+  { k: "found", one: "first find", many: "first finds", seal: true },
+  { k: "photos", one: "photo", many: "photos" },
 ];
 ---
 {part === "row" && (
   <button type="button" class="ps-row" id="ps-row" aria-haspopup="dialog" hidden>
-    {TILES.filter((t) => t.k !== "hearts").map((t) => (
+    {COUNTS.map((t) => (
       <span class="ps-stat" data-stat={t.k}>
         <span class="ps-n"><b></b>{t.seal && <span class="ff-seal" set:html={SEAL} />}</span>
         <span class="ps-w" data-one={t.one} data-many={t.many}></span>
@@ -34,39 +34,41 @@ const TILES = [
 {part === "sheet" && (
   <Sheet id="ps-sheet" class="ps-sheet" aria-labelledby="ps-h">
     <h3 class="at-sheet-h" id="ps-h"></h3>
-    <div class="ps-tiles">
-      {TILES.map((t) => (
-        <div class="ps-box ps-tile" data-stat={t.k}>
+    <div class="ps-row">
+      {COUNTS.map((t) => (
+        <span class="ps-stat" data-stat={t.k}>
           <span class="ps-n"><b></b>{t.seal && <span class="ff-seal" set:html={SEAL} />}</span>
-          <span class="ps-tw" data-one={t.one} data-many={t.many}></span>
-          <span class="ps-w">{t.sub}</span>
-        </div>
+          <span class="ps-w" data-one={t.one} data-many={t.many}></span>
+        </span>
       ))}
     </div>
-    <div id="ps-where" hidden>
-      <h4>Where</h4>
-      <p class="ps-line" id="ps-where-line"></p>
-      <ul class="ps-box ps-places" id="ps-places"></ul>
-    </div>
-    <div id="ps-old" hidden>
-      <h4>Oldest tree</h4>
-      <div id="ps-old-card"></div>
-    </div>
     {switchOn("plus_ask") && (
-      <div class="ps-box ps-board">
+      <div class="ps-board">
         <div class="ps-board-h"><h4>Leaderboards</h4><span>Coming soon in Plus</span></div>
-        <p>See where you rank in your country and worldwide, with Ancient Trees Plus.</p>
+        <p>See where you rank.</p>
+        <ul class="ps-ranks">
+          <li><Fragment set:html={icon("globe-hemisphere-east", "bold", "ic")} /><b>Worldwide</b><i aria-hidden="true">#00</i></li>
+          <li><span id="ps-land-flag"><Fragment set:html={icon("flag", "bold", "ic")} /></span><b id="ps-land">Your country</b><i aria-hidden="true">#00</i></li>
+        </ul>
         <button type="button" class="sheet-b sheet-b--primary" id="ps-tell">Tell me when it's here</button>
         <p class="ps-listed" id="ps-listed" role="status" hidden><Fragment set:html={icon("check", "bold", "ic")} />You're on the list</p>
       </div>
     )}
+    <div id="ps-popular" hidden><h4>Most popular contribution</h4><div class="ps-in"></div></div>
+    <div id="ps-lands" hidden><h4>Countries visited <span></span></h4><ul class="ps-grid"></ul></div>
+    <div id="ps-old" hidden><h4>Oldest trees collected</h4><div class="ps-box ps-in"></div></div>
+    <div id="ps-kinds" hidden>
+      <h4>Species collected <span></span></h4><ul class="ps-grid"></ul>
+      <button type="button" class="ps-all" id="ps-all" hidden>See all</button>
+    </div>
+    <div id="ps-looks" hidden><h4>Ambassador</h4><ul class="ps-box ps-in"></ul></div>
   </Sheet>
 )}
 <style is:global>
   /* The numbers of ProfileStatsPage.swift: 17 in the row, set as Polarsteps
      sets it (8 in from the picture, three equal columns, a hairline between
-     them; Hidde, 2026-12-22), 28 in a tile, boxes
-     with a 14 corner and a hairline, 10 between tiles, 28 between sections. */
+     them; Hidde, 2026-12-22), boxes
+     with a 14 corner and a hairline, 28 between sections. */
   .ps-row { display: flex; align-items: center; width: 100%; min-height: 44px; margin: 12px 0 0; padding: 0 8px; border: 0; background: none; font: inherit; color: var(--ink); text-align: left; cursor: pointer; }
   .ps-row[hidden] { display: none; }
   .ps-stat { flex: 1; min-width: 0; display: flex; flex-direction: column; box-sizing: border-box; padding-right: 6px; }
@@ -74,39 +76,54 @@ const TILES = [
   .ps-n { display: flex; align-items: center; gap: 4px; }
   .ps-n b { font-size: 17px; line-height: 1.24; font-weight: 700; font-variant-numeric: tabular-nums; }
   .ps-row .ff-seal { width: 14px; height: 14px; }
-  .ps-tile .ff-seal { width: 16px; height: 16px; }
+  .ps-sheet .ps-row { margin: 0; cursor: default; }
   .ps-n .ff-seal[hidden] { display: none; }
   .ps-w { font-size: 13px; line-height: 1.3; color: var(--ink-mid); }
-  .ps-row:hover .ps-w, .ps-row:focus-visible .ps-w { text-decoration: underline; }
-  .ps-old-a > svg { width: 14px; height: 14px; flex: none; color: var(--ink-light); }
+  button.ps-row:hover .ps-w, button.ps-row:focus-visible .ps-w { text-decoration: underline; }
   dialog.ps-sheet { text-align: left; }
   dialog.ps-sheet .at-sheet-h { margin: 0 2.4rem 16px 0; overflow-wrap: anywhere; }
   .ps-sheet h4 { margin: 28px 0 0; font-size: 20px; line-height: 1.2; font-weight: 700; color: var(--ink); }
+  .ps-sheet h4 span { margin-left: 4px; color: var(--ink-mid); }
   .ps-box { border: 1px solid var(--cream-dark); border-radius: 14px; background: #fff; }
-  .ps-tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-  .ps-tile { display: flex; flex-direction: column; gap: 2px; padding: 14px; }
-  .ps-tile[hidden] { display: none; }
-  .ps-tile .ps-n b { font-size: 28px; }
-  .ps-tw { font-size: 15px; font-weight: 600; line-height: 1.3; }
-  .ps-sheet .ps-line { margin: 4px 0 12px; font-size: 15px; color: var(--ink-mid); }
-  .ps-places { list-style: none; margin: 0; padding: 0; }
-  .ps-places li { display: flex; align-items: center; gap: 12px; min-height: 46px; padding: 8px 14px; box-sizing: border-box; font-size: 15px; }
-  .ps-places li + li { border-top: 1px solid var(--cream-dark); }
-  .ps-places li span { flex: 1; min-width: 0; font-weight: 500; }
-  .ps-places li i { height: 6px; border-radius: 999px; background: var(--moss); opacity: .85; }
-  .ps-places li b { min-width: 22px; text-align: right; font-weight: 400; color: var(--ink-mid); font-variant-numeric: tabular-nums; }
-  .ps-old-a { display: flex; align-items: center; gap: 12px; margin-top: 12px; padding: 10px; color: var(--ink); text-decoration: none; }
+  .ps-in, .ps-grid { margin-top: 12px; padding: 0; list-style: none; }
+  .ps-sheet [id^="ps-"][hidden] { display: none; }
+  .ps-old-a { display: flex; align-items: center; gap: 12px; padding: 10px; color: var(--ink); text-decoration: none; }
+  .ps-old-a + .ps-old-a, .ps-looks-li + .ps-looks-li { border-top: 1px solid var(--cream-dark); }
+  .ps-old-a > i { min-width: 22px; font-size: 20px; font-style: normal; font-weight: 700; text-align: center; color: var(--moss); }
+  .ps-old-a > svg { width: 14px; height: 14px; flex: none; color: var(--ink-light); }
   .ps-pic { flex: none; display: grid; place-items: center; width: 64px; height: 64px; border-radius: 10px; overflow: hidden; background: var(--surface); color: var(--moss); }
-  .ps-pic img { width: 100%; height: 100%; object-fit: cover; }
+  .ps-pic img, .ps-pop img { width: 100%; height: 100%; object-fit: cover; }
   .ps-pic svg { width: 24px; height: 24px; }
-  .ps-old-t { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; font-size: 13px; color: var(--ink-mid); }
-  .ps-old-t b { font-size: 15px; line-height: 1.25; color: var(--ink); }
-  .ps-board { margin-top: 28px; padding: 16px; display: flex; flex-direction: column; gap: 12px; }
-  .ps-board-h { display: flex; align-items: center; gap: 8px; }
-  .ps-board-h h4 { margin: 0; }
-  .ps-board-h span { padding: 3px 8px; border-radius: 999px; background: var(--moss-light); color: var(--moss); font-size: 12px; font-weight: 600; white-space: nowrap; }
-  .ps-board p { margin: 0; font-size: 15px; line-height: 1.4; color: var(--ink-mid); }
-  .ps-board p.ps-listed { display: flex; align-items: center; gap: 6px; min-height: 44px; font-weight: 600; color: var(--moss); }
+  .ps-t { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; font-size: 13px; color: var(--ink-mid); }
+  .ps-t b { font-size: 15px; line-height: 1.25; color: var(--ink); }
+  .ps-pop { display: block; overflow: hidden; color: var(--ink); text-decoration: none; }
+  .ps-pop img { display: block; height: 220px; background: var(--surface); }
+  .ps-pop > span { display: flex; align-items: center; gap: 12px; padding: 12px 14px; }
+  .ps-pop .ps-h { display: flex; align-items: center; gap: 4px; font-size: 17px; font-weight: 700; }
+  .ps-pop svg { width: 16px; height: 16px; color: var(--moss); }
+  .ps-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px 4px; }
+  .ps-grid li { position: relative; display: flex; flex-direction: column; align-items: center; gap: 6px; min-width: 0; font-size: 12px; line-height: 1.25; text-align: center; color: var(--ink-mid); overflow-wrap: break-word; }
+  .ps-grid .ps-flag { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 1px rgba(0,0,0,.08); }
+  .ps-grid .ps-pic { width: 68px; height: 68px; border-radius: 50%; }
+  .ps-grid em { position: absolute; top: -4px; left: calc(50% + 14px); min-width: 22px; height: 22px; box-sizing: border-box; padding: 0 6px; border-radius: 11px; background: var(--moss); color: #fff; font-size: 12px; font-style: normal; font-weight: 700; line-height: 22px; box-shadow: 0 0 0 2px #fff; }
+  .ps-all { display: block; min-height: 44px; margin: 4px 0 0; padding: 0; border: 0; background: none; font: inherit; font-size: 15px; font-weight: 600; color: var(--moss); cursor: pointer; }
+  .ps-all[hidden] { display: none; }
+  .ps-looks-li { display: flex; align-items: center; gap: 12px; padding: 14px; }
+  .ps-looks-li > svg { flex: none; width: 32px; height: 32px; color: var(--moss); }
+  .ps-board { margin-top: 20px; padding: 16px; border-radius: 14px; background: var(--moss-light); display: flex; flex-direction: column; gap: 12px; }
+  .ps-board-h { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+  .ps-board-h h4 { margin: 0; font-size: 24px; }
+  .ps-board-h h4 + span { padding: 4px 10px; border-radius: 999px; background: var(--moss); color: #fff; font-size: 12px; font-weight: 600; white-space: nowrap; }
+  .ps-board p { margin: -8px 0 0; font-size: 15px; line-height: 1.4; color: var(--ink-mid); }
+  .ps-ranks { list-style: none; margin: 0; padding: 0; border-radius: 12px; background: #fff; }
+  .ps-ranks li { display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 8px 14px; box-sizing: border-box; }
+  .ps-ranks li + li { border-top: 1px solid var(--cream-dark); }
+  .ps-ranks li > svg, .ps-ranks li > span { flex: none; display: grid; place-items: center; width: 28px; height: 28px; color: var(--moss); }
+  .ps-ranks span svg { width: 24px; height: 24px; }
+  .ps-ranks img { width: 28px; height: 28px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 1px rgba(0,0,0,.08); }
+  .ps-ranks b { flex: 1; min-width: 0; font-size: 16px; font-weight: 600; }
+  .ps-ranks i { font-size: 22px; font-style: normal; font-weight: 700; color: var(--moss); filter: blur(6px); user-select: none; }
+  .ps-board p.ps-listed { display: flex; align-items: center; gap: 6px; min-height: 44px; margin: 0; font-weight: 600; color: var(--moss); }
   .ps-board p.ps-listed[hidden] { display: none; }
   .ps-listed svg { width: 16px; height: 16px; }
 </style>

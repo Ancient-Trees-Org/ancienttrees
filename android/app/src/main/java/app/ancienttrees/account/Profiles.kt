@@ -548,14 +548,16 @@ object DemoPeople {
     /** The numbers on Marieke's profile and on your own (DemoPeople.swift). */
     fun stats(args: List<String>, userId: String): ProfileStats? {
         if (!on(args) || (userId != all[0].userId && userId != Account.STAND_IN_ID)) return null
-        return ProfileStats(1, 6, 9, 4, listOf("brn_001", "brn_002", "brn_008", "brn_005", "lon_002"))
+        return ProfileStats(1, 6, 4, listOf("brn_001", "brn_002", "brn_008", "brn_005", "lon_002"),
+            ProfileStats.Popular("lon_002", "https://caimvxiyrtifilimlkqw.supabase.co/storage/v1/object/public/photos/lon_002-the-royal-oak-13cd8329-800.jpg", 4),
+            listOf(ProfileStats.Looks("Amsterdam", "2026-10-18")))
     }
 
     fun publicProfile(args: List<String>, userId: String): Profiles.PublicProfile? {
         if (!on(args) || userId != all[0].userId) return null
         return Profiles.PublicProfile(
             // A picture (2026-11-16), as DemoPeople.swift, so the sweep reaches the viewer it opens.
-            userId, "Marieke", "https://ancienttrees.app/photos/lon_002-the-royal-oak-13cd8329.jpg", "NL", "2026-09-01T10:00:00Z", 12, 4, listOf("Amsterdam"),
+            userId, "Marieke", "https://caimvxiyrtifilimlkqw.supabase.co/storage/v1/object/public/photos/lon_002-the-royal-oak-13cd8329-800.jpg", "NL", "2026-09-01T10:00:00Z", 12, 4, listOf("Amsterdam"),
             listOf("brn_001", "brn_002", "brn_008", "brn_005"), listOf("brn_003", "brn_007"),
             // One tree she added that we took in, and one of her own (2026-11-12).
             approved = listOf("brn_001"),

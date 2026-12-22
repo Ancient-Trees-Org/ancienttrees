@@ -43,8 +43,10 @@ public enum DemoPeople {
     public static func stats(_ userId: String) -> ProfileStats? {
         // The fake session's account (Account.swift, -signed-in) is all zeros.
         guard on, userId == all[0].user_id || userId == "00000000-0000-0000-0000-000000000000" else { return nil }
-        return ProfileStats(found: 1, photos: 6, hearts: 9, collected: 4,
-                            trees: ["brn_001", "brn_002", "brn_008", "brn_005", "lon_002"])
+        return ProfileStats(found: 1, photos: 6, collected: 4,
+                            trees: ["brn_001", "brn_002", "brn_008", "brn_005", "lon_002"],
+                            popular: .init(tree: "lon_002", photo: "https://caimvxiyrtifilimlkqw.supabase.co/storage/v1/object/public/photos/lon_002-the-royal-oak-13cd8329-800.jpg", hearts: 4),
+                            ambassador: [.init(place: "Amsterdam", since: "2026-10-18")])
     }
 
     /// -people-demo: Marieke's profile is public, Tom's and Sofia's private,
@@ -55,7 +57,7 @@ public enum DemoPeople {
             // A picture (2026-11-16), so the sweep reaches the full-screen
             // viewer a tap on it opens; one of our own photographs.
             user_id: userId, display_name: "Marieke",
-            avatar_url: "https://ancienttrees.app/photos/lon_002-the-royal-oak-13cd8329.jpg", country: "NL",
+            avatar_url: "https://caimvxiyrtifilimlkqw.supabase.co/storage/v1/object/public/photos/lon_002-the-royal-oak-13cd8329-800.jpg", country: "NL",
             created_at: "2026-09-01T10:00:00Z", followers: 12, following: 4,
             ambassador: ["Amsterdam"],
             visited: ["brn_001", "brn_002", "brn_008", "brn_005"],

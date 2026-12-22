@@ -38,7 +38,7 @@ final class PersonProfileWalk: XCTestCase {
         XCTAssertTrue(tell.exists, "no leaderboard card under the numbers")
         let oldest = app.descendants(matching: .any)["stats-oldest"].firstMatch
         XCTAssertTrue(oldest.exists, "no oldest tree")
-        if !oldest.isHittable { app.swipeDown() }
+        for _ in 0..<5 where !oldest.isHittable { app.swipeUp() }
         oldest.tap()
         let gone = NSPredicate(format: "exists == false")
         expectation(for: gone, evaluatedWith: app.staticTexts["stats-title"])

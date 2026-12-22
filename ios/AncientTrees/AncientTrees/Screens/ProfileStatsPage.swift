@@ -9,7 +9,8 @@
 
 import SwiftUI
 
-/// Three numbers under the name; the whole row opens the page.
+/// Three numbers under the name; the whole row opens the page. The page draws
+/// the same row at its top, where it opens nothing.
 struct StatsRow: View {
     let userId: String
     let name: String
@@ -23,7 +24,6 @@ struct StatsRow: View {
     @Environment(Profiles.self) private var profiles
     @Environment(Account.self) private var account
     @Environment(Navigator.self) private var navigator
-    @Environment(\.dynamicTypeSize) private var typeSize
     @State private var stats: ProfileStats?
 
     var body: some View {
@@ -46,6 +46,19 @@ struct StatsRow: View {
         navigator.push = .stats(userId: userId, name: name)
     }
 
+    private func row(_ s: ProfileStats) -> some View {
+        Numbers(stats: s)
+            .contentShape(.rect)
+            .accessibilityElement(children: .combine)
+            .accessibilityAddTraits(.isButton)
+            .accessibilityIdentifier("profile-stats-row")
+    }
+
+    struct Numbers: View {
+        let stats: ProfileStats
+        @Environment(\.dynamicTypeSize) private var typeSize
+        var body: some View { row(stats) }
+
     /// POLARSTEPS' ROW, measured on Hidde's own profile (2026-12-22: "zou je de
     /// opzet qua fontsize en uitlijning van polarsteps kunnen jatten"): the first
     /// number 8 in from the picture above it, three equal columns, a hairline 31
@@ -65,10 +78,6 @@ struct StatsRow: View {
         .padding(.horizontal, 8)
         .fixedSize(horizontal: false, vertical: true)
         .frame(minHeight: 44)
-        .contentShape(.rect)
-        .accessibilityElement(children: .combine)
-        .accessibilityAddTraits(.isButton)
-        .accessibilityIdentifier("profile-stats-row")
     }
 
     private func columns(_ s: ProfileStats, whole: Bool) -> some View {
@@ -76,9 +85,11 @@ struct StatsRow: View {
     }
 
     @ViewBuilder private func cells(_ s: ProfileStats, whole: Bool, stacked: Bool = false) -> some View {
-        stat(s.found, StatWords.found(s.found), first: true, seal: true, whole: whole)
+        // Collected first (Hidde, 2026-12-22: "is de volgorde 27 collected, finds,
+        // photos niet beter?"): the one number everybody has.
+        stat(s.collected, String(localized: "collected", comment: "under a number: trees collected"), first: true, whole: whole)
+        stat(s.found, StatWords.found(s.found), first: stacked, seal: true, whole: whole)
         stat(s.photos, StatWords.photos(s.photos), first: stacked, whole: whole)
-        stat(s.collected, String(localized: "collected", comment: "under a number: trees collected"), first: stacked, whole: whole)
     }
 
     private func stat(_ n: Int, _ label: String, first: Bool = false, seal: Bool = false, whole: Bool) -> some View {
@@ -99,12 +110,12 @@ struct StatsRow: View {
         }
     }
 }
+}
 
 /// The words under a number, one or more.
 enum StatWords {
     static func found(_ n: Int) -> String { n == 1 ? String(localized: "first find", comment: "under the number 1") : String(localized: "first finds", comment: "under a number") }
     static func photos(_ n: Int) -> String { n == 1 ? String(localized: "photo", comment: "under the number 1") : String(localized: "photos", comment: "under a number") }
-    static func hearts(_ n: Int) -> String { n == 1 ? String(localized: "heart", comment: "under the number 1") : String(localized: "hearts", comment: "under a number") }
 }
 
 struct ProfileStatsPage: View {
@@ -117,6 +128,8 @@ struct ProfileStatsPage: View {
     @Environment(Account.self) private var account
     @State private var stats: ProfileStats?
     @State private var loaded = false
+    @State private var allSpecies = false
+    @Environment(\.dynamicTypeSize) private var typeSize
 
     var body: some View {
         ScrollView {
@@ -144,105 +157,201 @@ struct ProfileStatsPage: View {
         loaded = true
     }
 
+    // Hidde's order (2026-12-22, beside Polarsteps' Travel stats): the counts, the
+    // leaderboard, the most loved photograph, then what you collected as
+    // collections. Never a table, and a part with nothing in it is not drawn.
     @ViewBuilder private func numbers(_ s: ProfileStats) -> some View {
         let trees = s.trees.compactMap { catalogue.tree($0) }
-        LazyVGrid(columns: [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)], spacing: 10) {
-            tile(s.found, StatWords.found(s.found), String(localized: "New on the map"), seal: true)
-            tile(s.photos, StatWords.photos(s.photos), String(localized: "On the trees' pages"))
-            if let h = s.hearts { tile(h, StatWords.hearts(h), String(localized: "On the photos")) }
-            tile(s.collected, String(localized: "collected", comment: "under a number: trees collected"), String(localized: "Trees visited"))
-        }
-        .padding(.top, 4)
-        if !trees.isEmpty { places(trees) }
-        if let t = ProfileStats.oldest(trees), let years = ProfileStats.years(t) { oldest(t, years) }
+        StatsRow.Numbers(stats: s)
         LeaderboardSoon()
+        if let p = s.popular, let t = catalogue.tree(p.tree) { popular(p, t) }
+        countries(ProfileStats.countries(trees))
+        oldest(ProfileStats.oldest(trees))
+        species(ProfileStats.species(trees))
+        ambassador(s.ambassador ?? [])
     }
 
-    private func section(_ text: LocalizedStringKey) -> some View {
-        Text(text).font(.brand(20, .bold, relativeTo: .title3)).foregroundStyle(Brand.ink)
-            .padding(.top, 16)
+    // MARK: the most loved
+
+    private func popular(_ p: ProfileStats.Popular, _ t: Tree) -> some View {
+        Group {
+            section(String(localized: "Most popular contribution"))
+            SheetLink(route: .tree(t.id)) {
+                VStack(alignment: .leading, spacing: 0) {
+                    Color.clear.frame(height: 220)
+                        .overlay { if let url = URL(string: p.photo) { TreePhoto(url: url) { Brand.surfaceMuted } } }
+                        .clipped()
+                    HStack(spacing: 12) {
+                        VStack(alignment: .leading, spacing: 2) {
+                            Text(t.shownName).font(.brand(15, .bold)).foregroundStyle(Brand.ink)
+                                .lineLimit(2).multilineTextAlignment(.leading)
+                            Text(t.city).font(.footnote).foregroundStyle(Brand.inkSoft)
+                        }
+                        Spacer(minLength: 0)
+                        HStack(spacing: 4) {
+                            Image(systemName: "heart.fill").font(.system(size: 15)).foregroundStyle(Brand.moss)
+                            Text(p.hearts, format: .number).font(.brand(17, .bold)).foregroundStyle(Brand.ink)
+                        }
+                    }
+                    .padding(.horizontal, 14).padding(.vertical, 12)
+                }
+                .clipShape(.rect(cornerRadius: 14))
+                .statsBox()
+                .contentShape(.rect)
+            }
+            .accessibilityIdentifier("stats-popular")
+        }
+    }
+
+    private func section(_ text: String, _ n: Int? = nil) -> some View {
+        (Text(text).foregroundStyle(Brand.ink)
+            + Text(verbatim: n.map { "  \($0)" } ?? "").foregroundStyle(Brand.inkSoft))
+            .font(.brand(20, .bold, relativeTo: .title3))
+            .padding(.top, 20)
             .accessibilityAddTraits(.isHeader)
     }
 
-    private func tile(_ n: Int, _ label: String, _ sub: String, seal: Bool = false) -> some View {
-        VStack(alignment: .leading, spacing: 2) {
-            HStack(spacing: 5) {
-                Text(n, format: .number).font(.brand(28, .bold, relativeTo: .title)).foregroundStyle(Brand.ink)
-                if seal, n > 0 { FirstFindSeal(size: 17) }
-            }
-            Text(label).font(.subheadline.weight(.semibold)).foregroundStyle(Brand.ink)
-            Text(sub).font(.footnote).foregroundStyle(Brand.inkSoft)
-        }
-        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
-        .padding(14)
-        .statsBox()
-        .accessibilityElement(children: .combine)
-    }
-
-    // MARK: where
-
-    @ViewBuilder private func places(_ trees: [Tree]) -> some View {
-        let all = ProfileStats.places(trees), top = all.first?.trees ?? 1
-        let kinds = ProfileStats.species(trees), lands = Set(trees.map(\.country)).count
-        section("Where")
-        Text([all.count == 1 ? String(localized: "1 place") : String(localized: "\(all.count) places"),
-              lands == 1 ? String(localized: "1 country") : String(localized: "\(lands) countries"),
-              String(localized: "\(kinds) species")].joined(separator: " · "))
-            .font(.subheadline).foregroundStyle(Brand.inkSoft)
-        VStack(spacing: 0) {
-            ForEach(Array(all.prefix(5).enumerated()), id: \.element) { i, p in
-                if i > 0 { Rectangle().fill(Brand.hairline).frame(height: 1) }
-                HStack(spacing: 12) {
-                    Text(p.name).font(.brand(15, .medium)).foregroundStyle(Brand.ink)
-                    Spacer(minLength: 8)
-                    Capsule().fill(Brand.moss.opacity(0.85))
-                        .frame(width: max(8, 90 * CGFloat(p.trees) / CGFloat(top)), height: 6)
-                        .accessibilityHidden(true)
-                    Text(p.trees, format: .number).font(.subheadline.monospacedDigit()).foregroundStyle(Brand.inkSoft)
-                        .frame(minWidth: 22, alignment: .trailing)
-                }
-                .padding(.horizontal, 14).padding(.vertical, 8).frame(minHeight: 46)
-                .accessibilityElement(children: .combine)
+    private func picture(_ t: Tree) -> some View {
+        Group {
+            if let url = t.photo?.card { TreePhoto(url: url) { Brand.surfaceMuted } } else {
+                ZStack { Brand.surfaceMuted; Image(systemName: "tree").foregroundStyle(Brand.moss.opacity(0.6)) }
             }
         }
-        .statsBox()
     }
 
     // MARK: the oldest
 
-    @ViewBuilder private func oldest(_ t: Tree, _ years: Int) -> some View {
-        section("Oldest tree")
-        SheetLink(route: .tree(t.id)) {
-            HStack(spacing: 12) {
-                Group {
-                    if let url = t.photo?.card { TreePhoto(url: url) { Brand.surfaceMuted } } else {
-                        ZStack { Brand.surfaceMuted; Image(systemName: "tree").foregroundStyle(Brand.moss.opacity(0.6)) }
+    @ViewBuilder private func oldest(_ trees: [Tree]) -> some View {
+        if !trees.isEmpty {
+            section(String(localized: "Oldest trees collected"))
+            VStack(spacing: 0) {
+                ForEach(Array(trees.enumerated()), id: \.element.id) { i, t in
+                    if i > 0 { Rectangle().fill(Brand.hairline).frame(height: 1) }
+                    SheetLink(route: .tree(t.id)) {
+                        HStack(spacing: 12) {
+                            if trees.count > 1 {
+                                Text(i + 1, format: .number).font(.brand(20, .bold)).foregroundStyle(Brand.moss).frame(minWidth: 22)
+                            }
+                            picture(t).frame(width: 64, height: 64).clipShape(.rect(cornerRadius: 10))
+                            VStack(alignment: .leading, spacing: 2) {
+                                Text(t.shownName).font(.brand(15, .bold)).foregroundStyle(Brand.ink)
+                                    .lineLimit(2).multilineTextAlignment(.leading)
+                                Text([cardAge(t), t.city].compactMap { $0 }.joined(separator: " · "))
+                                    .font(.footnote).foregroundStyle(Brand.inkSoft).multilineTextAlignment(.leading)
+                            }
+                            Spacer(minLength: 0)
+                            Image(systemName: "chevron.right").font(.caption.weight(.semibold)).foregroundStyle(Brand.inkSoft.opacity(0.6))
+                        }
+                        .padding(10)
+                        .contentShape(.rect)
                     }
+                    .accessibilityIdentifier(i == 0 ? "stats-oldest" : "stats-oldest-\(i + 1)")
                 }
-                .frame(width: 64, height: 64).clipShape(.rect(cornerRadius: 10))
-                VStack(alignment: .leading, spacing: 2) {
-                    Text(t.shownName).font(.brand(15, .bold)).foregroundStyle(Brand.ink)
-                        .lineLimit(2).multilineTextAlignment(.leading)
-                    Text("About \(years) years · \(t.city)").font(.footnote).foregroundStyle(Brand.inkSoft)
-                        .multilineTextAlignment(.leading)
-                }
-                Spacer(minLength: 0)
-                Image(systemName: "chevron.right").font(.caption.weight(.semibold)).foregroundStyle(Brand.inkSoft.opacity(0.6))
             }
-            .padding(10)
             .statsBox()
-            .contentShape(.rect)
         }
-        .accessibilityIdentifier("stats-oldest")
+    }
+
+    // MARK: collections
+
+    private var grid: [GridItem] {
+        Array(repeating: GridItem(.flexible(), spacing: 8, alignment: .top), count: typeSize.isAccessibilitySize ? 2 : 4)
+    }
+
+    private func caption(_ text: String) -> some View {
+        Text(text).font(.caption).foregroundStyle(Brand.inkSoft)
+            .lineLimit(3).minimumScaleFactor(0.8).multilineTextAlignment(.center)
+    }
+
+    /// Only where they have been, never what is missing.
+    @ViewBuilder private func countries(_ lands: [ProfileStats.Kind]) -> some View {
+        if !lands.isEmpty {
+            section(String(localized: "Countries visited"), lands.count)
+            LazyVGrid(columns: grid, alignment: .leading, spacing: 16) {
+                ForEach(lands, id: \.self) { l in
+                    let code = PinStart.code(country: l.name)
+                    VStack(spacing: 6) {
+                        CountryFlag(code: code, size: 52)
+                        caption(code.flatMap { Locale.current.localizedString(forRegionCode: $0) } ?? l.name)
+                    }
+                    .frame(maxWidth: .infinity)
+                    .accessibilityElement(children: .combine)
+                }
+            }
+        }
+    }
+
+    @ViewBuilder private func species(_ kinds: [ProfileStats.Kind]) -> some View {
+        if !kinds.isEmpty {
+            section(String(localized: "Species collected"), kinds.count)
+            LazyVGrid(columns: grid, alignment: .leading, spacing: 16) {
+                ForEach(allSpecies ? kinds : Array(kinds.prefix(8)), id: \.self) { k in
+                    VStack(spacing: 6) {
+                        picture(k.trees.first { $0.photo != nil } ?? k.trees[0])
+                            .frame(width: 68, height: 68).clipShape(.circle)
+                            .overlay(alignment: .topTrailing) {
+                                if k.trees.count > 1 {
+                                    Text(k.trees.count, format: .number).font(.brand(12, .bold)).foregroundStyle(Brand.onMoss)
+                                        .padding(.horizontal, 6).frame(minWidth: 22, minHeight: 22)
+                                        .background(Brand.moss, in: .capsule)
+                                        .padding(2).background(Brand.ground, in: .capsule)
+                                        .dynamicTypeSize(.large)
+                                        .offset(x: 6, y: -4)
+                                }
+                            }
+                        caption(SpeciesShown.name(k.name))
+                    }
+                    .frame(maxWidth: .infinity)
+                    .accessibilityElement(children: .combine)
+                }
+            }
+            if kinds.count > 8, !allSpecies {
+                Button(String(localized: "See all")) { allSpecies = true }
+                    .font(.subheadline.weight(.semibold)).foregroundStyle(Brand.moss)
+                    .frame(minHeight: 44).contentShape(.rect)
+                    .accessibilityIdentifier("stats-species-all")
+            }
+        }
+    }
+
+    // MARK: the places they look after
+
+    @ViewBuilder private func ambassador(_ places: [ProfileStats.Looks]) -> some View {
+        if !places.isEmpty {
+            section(String(localized: "Ambassador"))
+            VStack(spacing: 0) {
+                ForEach(Array(places.enumerated()), id: \.element) { i, p in
+                    if i > 0 { Rectangle().fill(Brand.hairline).frame(height: 1) }
+                    HStack(spacing: 12) {
+                        Image(systemName: "checkmark.seal.fill").font(.system(size: 28)).foregroundStyle(Brand.moss)
+                            .accessibilityHidden(true)
+                        VStack(alignment: .leading, spacing: 2) {
+                            Text(p.place).font(.brand(15, .bold)).foregroundStyle(Brand.ink)
+                            if let m = p.month {
+                                Text("Since \(m.formatted(.dateTime.month(.wide).year()))").font(.footnote).foregroundStyle(Brand.inkSoft)
+                            }
+                        }
+                        Spacer(minLength: 0)
+                    }
+                    .padding(14)
+                    .accessibilityElement(children: .combine)
+                }
+            }
+            .statsBox()
+            .accessibilityIdentifier("stats-ambassador")
+        }
     }
 }
 
 /// THE LEADERBOARD, NOT HERE YET (Hidde, 2026-12-22: "een leaderboard waar op
 /// staat coming soon under plus let us know if youre interested"). The press
 /// puts the account on the list the Plus question already keeps
-/// (plus_waitlist), so nothing new is stored. No price.
+/// (plus_waitlist), so nothing new is stored. No price. High on the page and
+/// worldwide first since the same evening ("leaderbord moet belangrijker zijn",
+/// "worldwide boven netherlands").
 struct LeaderboardSoon: View {
     @Environment(Account.self) private var account
+    @Environment(Profiles.self) private var profiles
     @State private var onList = false
     @State private var busy = false
     @State private var signingIn = false
@@ -250,16 +359,25 @@ struct LeaderboardSoon: View {
     var body: some View {
         if AppSwitches.shared.plusAsk {
             VStack(alignment: .leading, spacing: 12) {
-                HStack(alignment: .firstTextBaseline, spacing: 8) {
-                    Text("Leaderboards").font(.brand(20, .bold, relativeTo: .title3)).foregroundStyle(Brand.ink)
-                        .accessibilityAddTraits(.isHeader)
-                    Text("Coming soon in Plus").font(.caption.weight(.semibold)).foregroundStyle(Brand.moss)
-                        .padding(.horizontal, 8).padding(.vertical, 3)
-                        .background(Brand.mossTint, in: .capsule)
+                ViewThatFits(in: .horizontal) {
+                    HStack(spacing: 8) { title; Spacer(minLength: 0); soon }
+                    VStack(alignment: .leading, spacing: 8) { title; soon }
                 }
-                Text("See where you rank in your country and worldwide, with Ancient Trees Plus.")
-                    .font(.callout).foregroundStyle(Brand.inkSoft)
-                    .fixedSize(horizontal: false, vertical: true)
+                Text("See where you rank.").font(.callout).foregroundStyle(Brand.inkSoft).padding(.top, -8)
+                VStack(spacing: 0) {
+                    place(Text("Worldwide")) {
+                        Image(systemName: "globe.europe.africa").font(.system(size: 24)).foregroundStyle(Brand.moss)
+                    }
+                    Rectangle().fill(Brand.hairline).frame(height: 1)
+                    if let land, let name = Locale.current.localizedString(forRegionCode: land) {
+                        place(Text(verbatim: name)) { CountryFlag(code: land, size: 28) }
+                    } else {
+                        place(Text("Your country")) {
+                            Image(systemName: "flag").font(.system(size: 22)).foregroundStyle(Brand.moss)
+                        }
+                    }
+                }
+                .background(Brand.surface, in: .rect(cornerRadius: 12))
                 if onList {
                     Label("You're on the list", systemImage: "checkmark")
                         .font(.subheadline.weight(.semibold)).foregroundStyle(Brand.moss)
@@ -274,8 +392,8 @@ struct LeaderboardSoon: View {
             }
             .padding(16)
             .frame(maxWidth: .infinity, alignment: .leading)
-            .statsBox()
-            .padding(.top, 16)
+            .background(Brand.mossTint, in: .rect(cornerRadius: 14))
+            .padding(.top, 8)
             .sheet(isPresented: $signingIn, onDismiss: { if account.isSignedIn { press() } }) {
                 SignInSheet(reason: .feedback)
             }
@@ -284,6 +402,35 @@ struct LeaderboardSoon: View {
                 onList = await PlusAnswers.onWaitlist(token: t)
             }
         }
+    }
+
+    /// The flag they picked, else the phone's own region.
+    private var land: String? {
+        [profiles.myCountry, Locale.current.region?.identifier].compactMap { $0 }.first { CountryFlag.emoji($0) != nil }
+    }
+
+    private var title: some View {
+        Text("Leaderboards").font(.brand(24, .bold, relativeTo: .title2)).foregroundStyle(Brand.ink)
+            .accessibilityAddTraits(.isHeader)
+    }
+    private var soon: some View {
+        Text("Coming soon in Plus").font(.caption.weight(.semibold)).foregroundStyle(Brand.onMoss)
+            .lineLimit(1).fixedSize()
+            .padding(.horizontal, 10).padding(.vertical, 4)
+            .background(Brand.moss, in: .capsule)
+            .dynamicTypeSize(...DynamicTypeSize.accessibility2)
+    }
+    /// A place on a list that is not there yet: blurred, and it is no number.
+    private func place(_ name: Text, @ViewBuilder mark: () -> some View) -> some View {
+        HStack(spacing: 12) {
+            mark().frame(width: 28, height: 28).accessibilityHidden(true)
+            name.font(.brand(16, .semibold)).foregroundStyle(Brand.ink)
+            Spacer(minLength: 8)
+            Text(verbatim: "#00").font(.brand(22, .bold)).foregroundStyle(Brand.moss).blur(radius: 6)
+                .accessibilityHidden(true)
+        }
+        .padding(.horizontal, 14).padding(.vertical, 8).frame(minHeight: 56)
+        .accessibilityElement(children: .combine)
     }
 
     private func press() {

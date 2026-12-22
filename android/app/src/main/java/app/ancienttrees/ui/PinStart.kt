@@ -41,7 +41,8 @@ object PinStart {
 
     /** Where the system's English name differs from ours. */
     private val ALIASES = mapOf("Czechia" to "Czech Republic", "Türkiye" to "Turkey", "Turkiye" to "Turkey",
-        "United States of America" to "United States")
+        "United States of America" to "United States",
+        "Congo - Kinshasa" to "Democratic Republic of the Congo", "Congo (DRC)" to "Democratic Republic of the Congo", "Myanmar (Burma)" to "Myanmar")
 
     /** The English name of a region code, spelled the way our countries are. */
     fun countryName(code: String?): String? {
@@ -49,6 +50,12 @@ object PinStart {
         val name = java.util.Locale("", code.uppercase()).getDisplayCountry(java.util.Locale.ENGLISH)
         if (name.isBlank() || name.equals(code, ignoreCase = true)) return null
         return ALIASES[name] ?: name
+    }
+
+    /** The way back: "United Kingdom" to "GB", for the flag beside a country's name. */
+    fun code(country: String): String? = codes[country]
+    private val codes: Map<String, String> by lazy {
+        java.util.Locale.getISOCountries().mapNotNull { c -> countryName(c)?.let { it to c } }.toMap()
     }
 
     /** One place a pin map opens: its middle and how wide. */
@@ -106,5 +113,8 @@ object PinStart {
     fun codes(): List<String?> = listOf(profileCountry, phoneRegion())
 
     /** The phone's region setting, no permission needed (Locale's country). */
-    fun phoneRegion(): String? = java.util.Locale.getDefault().country.takeIf { it.length == 2 }
+    fun phoneRegion(context: android.content.Context? = null): String? = java.util.Locale.getDefault().country.takeIf { it.length == 2 }
+        // A language picked for this app alone ("Français") carries no region; the phone's own does.
+        ?: context?.takeIf { android.os.Build.VERSION.SDK_INT >= 33 }
+            ?.getSystemService(android.app.LocaleManager::class.java)?.systemLocales?.takeIf { !it.isEmpty }?.get(0)?.country?.takeIf { it.length == 2 }
 }

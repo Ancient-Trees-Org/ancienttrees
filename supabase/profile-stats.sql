@@ -14,12 +14,12 @@
 -- 2. profile_stats(uid): the counts, and the ids of the trees they
 --    visited or put on the map, from which each surface reads places, species
 --    and the oldest tree. Nothing public_profile() did not already show for the
---    trees; new to a visitor are the counts of photographs, notes
---    and hearts. HEARTS came the same day (Hidde: "ik zou dat misschien eerder
---    likes op"), in place of notes on the page: what other people gave their
---    photographs, never their own, matched to the photograph as
---    my_photo_activity() does (heart-per-photo.sql), so the page and Activity
---    count the same. Notes stay in the answer for builds that still read them.
+--    trees; new to a visitor are the counts of photographs and notes, since when
+--    they look after a place, and their photograph with the most HEARTS from
+--    other people ("most popular contribution", Hidde, 2026-12-22 evening, in
+--    place of a count of hearts: "9 hearts vind ik nog steeds vrij lame").
+--    Matched as my_photo_activity() does (heart-per-photo.sql). Notes stay in
+--    the answer for builds that still read them.
 --
 -- WHO MAY ASK: anybody for a public profile, and you for your own, public or
 -- not. Private and unknown both answer null. No dates.
@@ -43,15 +43,18 @@ as $$
                from public.sightings sg
                where sg.user_id = p.user_id and sg.status = 'published' and sg.tree_id is not null),
     'notes', (select count(*) from public.tree_notes n where n.user_id = p.user_id and not n.hidden),
-    'hearts', (select count(*) from public.photo_likes l
-               where l.user_id <> p.user_id
-                 and regexp_replace(l.photo_id, '-(extra-[0-9]+|f-[0-9a-f]{8})$', '') in (
-                   select sg.id::text from public.sightings sg
-                   where sg.user_id = p.user_id and sg.status = 'published' and sg.photo is not null
-                   union
-                   select f.key from public.feed f
-                   where f.user_id = p.user_id and not f.hidden
-                     and f.key !~* '^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$')),
+    -- The sending of theirs with the most hearts from other people, newest first
+    -- when two are level. A second photograph of one sending counts for it.
+    'popular', (select json_build_object('tree', f.tree_id, 'photo', f.photo_url, 'hearts', count(*))
+                from public.photo_likes l
+                join public.feed f on lower(f.key) = lower(regexp_replace(l.photo_id, '-(extra-[0-9]+|f-[0-9a-f]{8})$', ''))
+                where f.user_id = p.user_id and l.user_id <> p.user_id
+                  and not f.hidden and f.photo_url is not null and f.tree_id is not null
+                group by f.key, f.tree_id, f.photo_url, f.published_at
+                order by count(*) desc, f.published_at desc
+                limit 1),
+    'ambassador', coalesce((select json_agg(json_build_object('place', a.place_name, 'since', a.since) order by a.since, a.place_name)
+                            from public.ambassadors a where a.user_id = p.user_id), '[]'::json),
     'collected', (select count(*) from public.visited v where v.user_id = p.user_id),
     'trees', coalesce((select json_agg(t.tree_id order by t.tree_id) from (
         select v.tree_id from public.visited v where v.user_id = p.user_id

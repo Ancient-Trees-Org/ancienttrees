@@ -13,6 +13,16 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-22 The page behind a profile's numbers, after Polarsteps' Travel stats
+
+- **Order of the row**: collected, first finds, photos.
+- **The page** in Hidde's order: counts, Leaderboards (bigger, worldwide above your country, still "Coming soon in Plus"), most popular contribution, countries visited, oldest trees collected (three), species collected, ambassador since. iPhone, Android and web; every app language. The hearts count, the list of places and the four tiles are gone.
+- **Needs one paste by Hidde**: `supabase/profile-stats.sql`, for the most popular contribution and since when somebody is an ambassador. Until then those two parts are not drawn; the rest works.
+- 164 people have a photograph with a heart from somebody else, most of them one heart. Hidde's own have none, so he does not see that part on his own page.
+- The country under Worldwide is the flag somebody picked, else the phone's region (the website: the computer's time zone). Android now also finds the region when a language is picked for this app alone.
+- Android's sheet button grows to two lines at the largest text; it cut "Sag mir, wenn es da ist".
+- The iPhone check for the previous version was red because GitHub had no Mac free ("not acquired by Runner"), not because of a test.
+
 ## 2026-12-22 session: no unsubscribe button on the welcome mail
 
 - **The welcome mail has no List-Unsubscribe header anymore** (Hidde: "Ja, doe maar"). Forty-five minutes after it went on, a new reader tapped Apple Mail's Unsubscribe, which mails "unsubscribe" to info@. The inbox read put them on do_not_contact, and that also stops "your tree is live". The mail goes once, so there is nothing to stop. A written no still counts. The weekly mail keeps its own link.
