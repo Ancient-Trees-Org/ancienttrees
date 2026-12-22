@@ -5163,7 +5163,17 @@
   },
   "p_4ada88f99abaf1d75c2590c1": {
    "last": "2026-12-22",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "60037d4e-9cbb-4c48-99b8-8380cc58096e",
+     "tree_id": "mad_007",
+     "tree_name": "The Holm Oak of the Trillo Roundabout",
+     "city": "Madrid",
+     "city_slug": "madrid",
+     "display_name": null,
+     "live": "2026-12-22"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "280f49f4-17ff-4e65-8b35-058ccdc89729",

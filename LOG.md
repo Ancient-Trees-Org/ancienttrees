@@ -1,6 +1,12 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-22 reader judge: the Trillo Roundabout holm oak's first photograph
+
+- **Madrid, The Holm Oak of the Trillo Roundabout (mad_007)** now has its first photograph, a reader's. It shows the whole oak against a winter sunset on its grassy island, with roads curving round it, 14 m from our pin. It leads the page, filed under December, with no season look because the tree is evergreen. The reader was mailed.
+- Nothing else was waiting: no copyright notices, reports, note checks, edits by readers to their own trees, feedback, tips or readers' words. `reader_backlog.py --unjudged` returned 0 at the start and at the end.
+- The 12 old `lead` rows in `_sightings.json` are our own account's photographs and were left alone, as in earlier runs. qa source-only, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-22 reader judge: the Godchaux Hall oak's first photograph
 
 - **Nashville, Southern Red Oak at Godchaux Hall (nsh_002)** now has its first photograph, a reader's: the whole oak in winter on the Vanderbilt lawn beside Godchaux Hall, taken 15 m from our confirmed register pin. It leads the page, filed under December and `bare`. The reader was mailed.

@@ -179,6 +179,28 @@
    "agreed": null
   },
   {
+   "id": "sight:60037d4e-9cbb-4c48-99b8-8380cc58096e",
+   "seen": "2026-12-22",
+   "kind": "photo of a tree we map",
+   "tree": "The Holm Oak of the Trillo Roundabout",
+   "city": "Madrid",
+   "species": "Holm Oak (Quercus ilex)",
+   "photo": "out/sightings/60037d4e-9cbb-4c48-99b8-8380cc58096e.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 14,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Holm Oak (Quercus ilex)"
+   },
+   "verdict": "publish",
+   "reason": "A whole-tree photograph of the holm oak alone on the Glorieta del Trillo, roads curving round it, 14 m from our pin; the page's first photograph, now its lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:db747e84-cda5-49a6-b109-0212ac29484c",
    "seen": "2026-12-21",
    "kind": "a tree we do not map",

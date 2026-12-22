@@ -338,10 +338,17 @@
       "access": "Free, public park",
       "transport": "Casa de Campo (Metro L5/L10), 20 min walk or park shuttle",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/mad_007-the-holm-oak-of-the-trillo-roundabout.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_4ada88f99abaf1d75c2590c1",
+        "sighting_id": "60037d4e-9cbb-4c48-99b8-8380cc58096e",
+        "note": "Photographed by a reader and sent through the app (2026-12-22); a viewing pass approved it on 2026-12-22: The whole tree fills the frame against a winter sunset: one broad evergreen oak with a short thick trunk forking low into spreading limbs, standing alone on a grassy island with roads curving round it on both sides, 14 m from our pin. First photograph of this tree. Species seen: dense, small dark evergreen leaves in rounded clumps, a short stout trunk and wide irregular dome, the open holm-oak woodland of Casa de Campo behind. Fits the description: a lone big oak at the centre of a roundabout, roads passing on both sides of it, a broad crown far wider than the other trees around.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "ai_generated",
       "notes": "Pin was genuinely wrong, not just approximate: the previous coordinates, converted from a sourced DMS reading (40°24'58.2\"N 3°44'46.3\"W), sat about 600m from the tree's actual position. Corrected 2026-07-27 via an OpenStreetMap node individually named \"Encina del Trillo,\" tagged as a Comunidad de Madrid natural monument with species Quercus ilex and an 18.5m crown diameter, an exact match to this entry's own '18.5 metres across' figure. Two more nearby OSM features (a \"Glorieta del Trillo\" locality node and its own information board) corroborate the same cluster.",
