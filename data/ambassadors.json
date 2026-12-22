@@ -4582,6 +4582,16 @@
         "The Grandfather Cedar of Parque del Oeste"
       ],
       "note": "asked in a P.S. under the photo-live mail (sightings_publish.py)"
+    },
+    {
+      "user_id": "p_71169c5ba9a5dcbc0a305720",
+      "place_slug": "forest-of-dean",
+      "place_name": "Forest of Dean",
+      "date": "2026-12-22",
+      "trees": [
+        "The Monkey Puzzles of the Cyril Hart Arboretum"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
