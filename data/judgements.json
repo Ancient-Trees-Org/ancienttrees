@@ -18,6 +18,35 @@
    "agreed": null
   },
   {
+   "id": "lead:0778f333-2d93-47cd-86b5-0de96aeb796c",
+   "seen": "2026-12-22",
+   "kind": "a tree we do not map",
+   "tree": "Wingnut in Zaandam",
+   "city": null,
+   "species": "Caucasian Wingnut",
+   "photo": "p_c2ac01f3ba84b4c76aaaf7a6/0778F333-2D93-47CD-86B5-0DE96AEB796C.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 200,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": 0.749,
+    "via": "girth",
+    "note": "75% of the genus reference (267 cm, n=1, max 267)  THIN: fewer than ten records, treat as a hint"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a big Caucasian wingnut seen from its foot, a mossy leaning trunk out of a huge low limb, full summer crown hung with seed strings. A different tree from the Talmaplein wingnut 900 m away. Live as zaanstad/zaa_010 with the reader's photograph, hand-placed pin approximate.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:db747e84-cda5-49a6-b109-0212ac29484c",
    "seen": "2026-12-21",
    "kind": "a tree we do not map",

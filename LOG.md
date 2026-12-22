@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-22 reader judge: a reader's second Zaandam wingnut is live
+
+- New on the map: **The Wingnut of Hoornseveld** (zaanstad/zaa_010), sent through the app (sighting 0778f333) by the reader who photographed the Talmaplein wingnut. Their July photograph from under the crown shows a big Caucasian wingnut, with a mossy leaning trunk rising from one huge low limb and hung with seed strings. It is a different trunk from zaa_006, 900 m away. The pin was placed by hand, so it is approximate (by the Brikstraat cycle path). The story gives their 200 cm girth as theirs. Titles are in seven languages. The Zaanstad intro, meta and FAQ now say five trees.
+- Nothing else waited: no queued photo, report, note check, edit, feedback or copyright notice. `reader_backlog.py --unjudged` was empty at the start and the end.
+
 ## 2026-12-22 reader judge: nothing from readers, a third demo photo of ours rejected
 
 - No reader's tree, photograph, report, note check, edit, feedback, tip or copyright notice waited; `reader_backlog.py --unjudged` empty at start and end.
