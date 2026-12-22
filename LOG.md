@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-22 reader judge: nothing from readers, a second demo photo of ours rejected
+
+- No reader's tree, photograph, report, note check, edit, feedback, tip or copyright notice waited. `reader_backlog.py --unjudged` was empty at the start and the end.
+- The one queued photo (f9922693, sent for the Totteridge Yew lon_001) is again our own "Demo" account with GPS in Amsterdam: the same kind of shrine camphor as 33bd7f61 yesterday, not the yew. Rejected `wrong_subject`, no lead. Somebody is test-sending from the demo account; it changes nothing on the page.
+- The 12 old leads with no hold in _sightings.json are still our own account's photographs from September and October, left as before.
+
 ## 2026-12-22 reader judge: one mail reply, no trees waiting
 
 No reader's tree, photograph, report, note check or edit waited; `reader_backlog.py --unjudged` empty at start and end. One mail reply to today's Hong Kong ambassador invitation was a kind no: recorded with `ambassador.py --declined` (never asked for Hong Kong again) and feedback 2925 closed `handled`. Nothing changed on the site.

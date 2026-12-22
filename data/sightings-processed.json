@@ -13053,6 +13053,12 @@
    "lon": -2.900584,
    "extras": 0,
    "pin_checked": "2026-12-22"
+  },
+  "f9922693-1a4e-44cb-85af-697c09957b68": {
+   "outcome": "rejected",
+   "date": "2026-12-22",
+   "tree_id": "lon_001",
+   "reason": "wrong_subject: our own account's demo send again (named Demo, GPS in Amsterdam, 358 km off): a huge camphor on a grassy mound at a Japanese shrine, small shrine hut, stone lantern and wooden fence, not the hollow propped yew in Totteridge churchyard. Not a reader's tree, so no lead."
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
