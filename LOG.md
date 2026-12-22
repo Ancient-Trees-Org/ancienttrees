@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-22 reader judge: nothing from readers, a third demo photo of ours rejected
+
+- No reader's tree, photograph, report, note check, edit, feedback, tip or copyright notice waited; `reader_backlog.py --unjudged` empty at start and end.
+- The one queued photo (b4ddd899, sent for the Totteridge Yew lon_001) is the same shrine camphor from our own "Demo" account with GPS in Amsterdam, the third today. Rejected `wrong_subject` through sightings_publish.py, no lead, nothing on the page changed. Each test send from that account wakes the judge once.
+
 ## 2026-12-22 reader judge: nothing from readers, a second demo photo of ours rejected
 
 - No reader's tree, photograph, report, note check, edit, feedback, tip or copyright notice waited. `reader_backlog.py --unjudged` was empty at the start and the end.
