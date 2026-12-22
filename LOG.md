@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-22 night window, seventh attempt: nothing to ship
+
+Pulled, no claims, `leads.py --ready` 0, `passcheck.py --pending` only stale files, duplicates and id clashes, recognise --stuck, reader_words, pagegaps (only non-species gaps) and open code-audit rows all empty. Own research is paused, so no verify pass was dispatched. Shipped nothing.
+
 ## 2026-12-22 night window, sixth attempt: nothing to ship
 
 Same state as the fifth. No claims standing, `leads.py --ready` 0, `passcheck.py --pending` shows 2 unwritten trees (taiwan, wexford: under the six-tree minimum for a pass, wexford held for its pin) and the rest stale files, duplicates or id clashes. health.py rung 2 is the 12-21 iOS runner failure (already answered) and the Perth count BUG row waiting on the reader. Shipped nothing.
