@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-22 tenth attempt: same state
+
+Nothing changed in the product. Re-checked claims (none), READY (0), pending (only Taiwan and Wexford have one unwritten tree each, under the six-tree minimum; the rest are stale or id collisions), recognise, reader_words: all empty. No trees shipped.
+
 ## 2026-12-22 ninth attempt: same state, nothing to build
 
 Nothing changed in the product. No claims standing, 0 READY leads (the 470 "awaiting a writer" are stale files or id collisions with live trees, hard rule 3), own research paused, health.py still red on the iOS runner-capacity failure (already answered) and the one Perth count bug row (test exists, waits for the reader). No trees shipped.
