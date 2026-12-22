@@ -2205,6 +2205,21 @@ def fixed_section(today):
     return "\n".join(lines)
 
 
+def push_learn_section(today):
+    """One line from the tree notifications' weekly learner, only in the two days after it
+    braked, chose a form or has something for Hidde to decide (scripts/push_learn.py).
+    Nothing otherwise, and nothing while push_flags is not there yet."""
+    key = os.environ.get("SUPABASE_SERVICE_KEY")
+    if not key:
+        return None
+    try:
+        rows, _ = _supa("/rest/v1/push_flags?select=key,value,at&key=eq.note", key)
+    except Exception:  # the table is pasted with supabase/push.sql; until then, silence
+        return None
+    import push_learn
+    return push_learn.digest_line(rows, datetime.datetime.now(datetime.timezone.utc))
+
+
 def open_for_you_section(today, cost_line=True):
     """Feedback and reports that need Hidde, and nothing else.
 
@@ -5027,6 +5042,7 @@ def main():
     block(new_ambassadors_section, today)
     block(quiet_ambassadors_line, today)
     block(open_for_you_section, today)
+    block(push_learn_section, today)
     # The day table stands here but is made after Search: its Google and Bing
     # rows are read from those two tables (search_clicks).
     days_at = len(blocks)

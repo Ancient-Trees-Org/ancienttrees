@@ -137,6 +137,7 @@ final class ScreenDepthTests: XCTestCase {
         check(PlaceCircle.self)
         check(PlacePin.self)
         check(PlusQuestionSheet.self)
+        check(NotificationSettingsView.self)
         check(PlusRow.self)
         check(PlusUnderBox.self)
         check(PrivacySettingsView.self)

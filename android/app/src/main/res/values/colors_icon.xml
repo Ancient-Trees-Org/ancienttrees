@@ -2,4 +2,6 @@
 <!-- The iPhone app icon's cream (scripts/android_icon.py). -->
 <resources>
     <color name="ic_launcher_background">#F7F6F1</color>
+    <!-- Brand moss, the notification icon's tint (account/PushService.kt). -->
+    <color name="push_moss">#4A6B2A</color>
 </resources>

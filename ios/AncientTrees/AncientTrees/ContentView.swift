@@ -763,6 +763,11 @@ struct ContentView: View {
         // Account, and above the stores it trapped for everybody who tapped it
         // (nine phones, builds 48 and 51; ReviewNotReallyWalk).
         .reviewAsk(reviewPrompt)
+        .modifier(PushAsk(busy: pushWaits))
+        .modifier(PushTap(store: store, navigator: navigator))
+        .onChange(of: "\(location.status.rawValue) \(location.coordinate.map { "\(Push.rough($0))" } ?? "")", initial: true) {
+            Push.shared.here(location.coordinate, location.status)
+        }
         // Which of our trees this phone has (Sightings.yoursOnly).
         .onChange(of: store.catalogue?.version, initial: true) { _, _ in
             sightings.mapped = store.catalogue.map { Set($0.trees.map(\.id)) }
@@ -772,6 +777,14 @@ struct ContentView: View {
 
     /// No account and the wall is on: nothing but SignInWall shows.
     private var walled: Bool { AppSwitches.shared.signInWall && !account.isSignedIn }
+
+    /// Our notifications question waits for the cover, the wall, any sheet and the
+    /// location question: never two questions at once (Kit/Push.swift PushAsk).
+    private var pushWaits: Bool {
+        rootSheet != nil || showingCover || walled
+            || (location.status == .notDetermined && debugOrigin == nil
+                && !ProcessInfo.processInfo.arguments.contains("-no-location-ask"))
+    }
 
     private func askForLocationOnce() {
         let args = ProcessInfo.processInfo.arguments
@@ -1134,11 +1147,12 @@ struct ContentView: View {
         .onChange(of: account.isSignedIn) { _, now in
             Measure.signedIn = now
             Measure.account = now ? account.session?.userId : nil
-            if now { Task { await reloadTheAccount() } } else { forgetIfSignedOut() }
+            if now { Task { await reloadTheAccount(); await Push.shared.refresh(account) } }
+            else { forgetIfSignedOut(); Push.shared.signedOut() }
         }
         // A launch with no signal reads nothing; coming back to the app with
         // one tries again, once, if the profile never arrived.
-        .task { await AppSwitches.shared.refresh() }
+        .task { await AppSwitches.shared.refresh(); await Push.shared.refresh(account) }
         .onChange(of: scenePhase) { _, phase in
             // On screen or not, for the unclean-exit count (Kit/ExitWatch.swift).
             if phase == .active { ExitWatch.foreground() }
@@ -1147,7 +1161,7 @@ struct ContentView: View {
             if phase == .active { HangWatch.resume() }
             if phase == .background { HangWatch.pause() }
             // Switches from the server, at every return (Kit/AppSwitches.swift).
-            if phase == .active { Task { await AppSwitches.shared.refresh() } }
+            if phase == .active { Task { await AppSwitches.shared.refresh(); await Push.shared.refresh(account) } }
             if phase == .active, account.isSignedIn, !profiles.meLoaded {
                 Task { await reloadTheAccount() }
             }
@@ -1479,6 +1493,28 @@ final class LocationProvider: NSObject, CLLocationManagerDelegate {
     }
 
     func locationManager(_ m: CLLocationManager, didFailWithError error: Error) {}
+}
+
+/// A tapped notification, once there is a catalogue to open it in. A tree that
+/// went live after the phone's last look asks for the new list first; one it
+/// still cannot find lands on Activity rather than on nothing.
+private struct PushTap: ViewModifier {
+    let store: CatalogueStore
+    let navigator: Navigator
+
+    func body(content: Content) -> some View {
+        content.task(id: Push.shared.tapped) {
+            guard let link = Push.shared.tapped else { return }
+            // "Do you know a special tree nearby?": straight to adding one.
+            if link == "/add" { navigator.collectNearby = true; Push.shared.tapped = nil; return }
+            var to = Push.route(link, lookup: .init(catalogue: store.catalogue))
+            if to == nil { await store.refresh(); to = Push.route(link, lookup: .init(catalogue: store.catalogue)) }
+            guard !Task.isCancelled else { return }
+            TreeSource.mark("push")
+            navigator.push = to ?? .activity
+            Push.shared.tapped = nil
+        }
+    }
 }
 
 /// Every store the app has, handed to a view in one line.

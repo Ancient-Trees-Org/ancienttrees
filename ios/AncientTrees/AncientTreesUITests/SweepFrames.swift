@@ -70,6 +70,9 @@ final class SweepFrames: XCTestCase {
         // Signed in, which is a different screen: see appsweep.py for what it
         // cost to photograph only the signed-out half of it.
         ("profile-signed-in", ["-tab=2", "-settings", "-signed-in"], nil),
+        // Notifications (2026-12-17): the page in Settings and our question; -push holds the switch on.
+        ("notifications", ["-tab=2", "-settings", "-notifications", "-signed-in", "-push"], nil),
+        ("push-ask",     ["-tab=0", "-signed-in", "-push", "-pushask"], nil),
         ("tree",         ["-tab=0", "-open=tree:ath_004"], nil),
         ("tree-nophoto", ["-tab=0", "-open=tree:vln_010"], nil),
         ("city",         ["-tab=0", "-open=city:aarhus"], nil),

@@ -105,6 +105,20 @@
 			</array>
 		</dict>
 		<dict>
+			<!-- One rough place per account, rounded to about ten kilometres, for
+			     "Trees nearby" (Kit/Push.swift, supabase/push.sql). -->
+			<key>NSPrivacyCollectedDataType</key>
+			<string>NSPrivacyCollectedDataTypeCoarseLocation</string>
+			<key>NSPrivacyCollectedDataTypeLinked</key>
+			<true/>
+			<key>NSPrivacyCollectedDataTypeTracking</key>
+			<false/>
+			<key>NSPrivacyCollectedDataTypePurposes</key>
+			<array>
+				<string>NSPrivacyCollectedDataTypePurposeAppFunctionality</string>
+			</array>
+		</dict>
+		<dict>
 			<!-- The account's own id, which is what every row here hangs off and
 			     what makes deleting an account able to take all of it. Since
 			     2026-11-03 it also rides on the analytics rows (see Product

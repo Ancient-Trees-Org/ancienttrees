@@ -173,6 +173,7 @@ class SettingsHost(
     val signIn: () -> Unit,
     val editProfile: () -> Unit,
     val openPrivacy: () -> Unit,
+    val openNotifications: () -> Unit,
     val signedOut: () -> Unit,
     /** Sign in for the feedback form (SignInSheet(reason: .feedback)). */
     val signInForFeedback: () -> Unit = signIn,
@@ -310,6 +311,18 @@ private fun SettingsInner(host: SettingsHost, onBack: () -> Unit, askSignOut: Bo
                         else -> host.askLocation()
                     }
                 }
+                // NOTIFICATIONS, the phone's and the mail's on one page (Profile.swift; Hidde, 2026-12-17).
+                // The mail switches exist only once the server answered (account/MailConsent.kt).
+                LaunchedEffect(host.signedIn) {
+                    if (host.signedIn && "-mailbox" in host.args && "-signed-in" in host.args) app.ancienttrees.account.MailConsent.drawForTest()
+                    else if (host.signedIn) app.ancienttrees.account.MailConsent.load(host.account)
+                }
+                if (host.signedIn && (app.ancienttrees.account.MailConsent.weekly != null ||
+                        app.ancienttrees.account.Push.open(context))) {
+                    RowDivider(48.dp)
+                    SettingsRow(Sym.Bell, stringResource(R.string.push_title),
+                        tag = "profile-notifications") { host.openNotifications() }
+                }
                 // PRIVACY SETTINGS, only once the server has said whether the profile is public.
                 val isPublic = host.profiles.myPublic
                 if (host.signedIn && isPublic != null) {
@@ -317,29 +330,6 @@ private fun SettingsInner(host: SettingsHost, onBack: () -> Unit, askSignOut: Bo
                     SettingsRow(Sym.Lock, stringResource(R.string.privacy_settings),
                         value = stringResource(if (isPublic) R.string.privacy_public else R.string.privacy_only_me),
                         tag = "profile-privacy") { host.openPrivacy() }
-                }
-            }
-
-            // EMAIL, two switches (Profile.swift emailCard; Hidde, 2026-12-08, "Ja,
-            // bouw het"; komoot's one switch per kind of mail). Signed in, and only once
-            // the server answered (account/MailConsent.kt).
-            val mailWeekly = app.ancienttrees.account.MailConsent.weekly
-            val mailProduct = app.ancienttrees.account.MailConsent.product
-            LaunchedEffect(host.signedIn) {
-                if (host.signedIn && "-mailbox" in host.args && "-signed-in" in host.args) app.ancienttrees.account.MailConsent.drawForTest()
-                else if (host.signedIn) app.ancienttrees.account.MailConsent.load(host.account)
-            }
-            if (host.signedIn && mailWeekly != null && mailProduct != null) {
-                val weeklyWords = stringResource(R.string.mail_weekly)
-                val productWords = stringResource(R.string.mail_product)
-                Group(stringResource(R.string.settings_email)) {
-                    SwitchRow(Sym.Mail, weeklyWords, mailWeekly, "profile-mail-weekly") { on ->
-                        scope.launch { app.ancienttrees.account.MailConsent.set(host.account, weekly = on, where = "android-settings", words = weeklyWords) }
-                    }
-                    RowDivider(48.dp)
-                    SwitchRow(Sym.Campaign, productWords, mailProduct, "profile-mail-product") { on ->
-                        scope.launch { app.ancienttrees.account.MailConsent.set(host.account, product = on, where = "android-settings", words = productWords) }
-                    }
                 }
             }
 
@@ -497,7 +487,7 @@ fun Modifier.brandCard(radius: Dp = 12.dp): Modifier {
 }
 
 @Composable
-private fun Group(title: String, content: @Composable ColumnScope.() -> Unit) {
+internal fun Group(title: String, content: @Composable ColumnScope.() -> Unit) {
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
         Eyebrow(title)
         Column(Modifier.fillMaxWidth().brandCard(), content = content)
@@ -506,13 +496,13 @@ private fun Group(title: String, content: @Composable ColumnScope.() -> Unit) {
 
 /** A settings row with a switch, 48 high (PrivacySettings' Public profile row). */
 @Composable
-private fun SwitchRow(icon: ImageVector, title: String, on: Boolean, tag: String, change: (Boolean) -> Unit) {
+internal fun SwitchRow(icon: ImageVector, title: String, on: Boolean, tag: String, enabled: Boolean = true, change: (Boolean) -> Unit) {
     val brand = Brand.colors
     Row(
         horizontalArrangement = Arrangement.spacedBy(12.dp),
         verticalAlignment = Alignment.CenterVertically,
         modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)
-            .toggleable(value = on, role = Role.Switch, onValueChange = change)
+            .toggleable(value = on, enabled = enabled, role = Role.Switch, onValueChange = change)
             .padding(horizontal = 16.dp).testTag(tag),
     ) {
         Icon(icon, null, tint = brand.moss, modifier = Modifier.size(SETTINGS_GLYPH))
@@ -535,7 +525,7 @@ internal fun brandSwitch() = Brand.colors.let { brand ->
 }
 
 @Composable
-private fun RowDivider(inset: Dp) = HorizontalDivider(Modifier.padding(start = inset), thickness = 0.5.dp, color = Brand.colors.hairline)
+internal fun RowDivider(inset: Dp) = HorizontalDivider(Modifier.padding(start = inset), thickness = 0.5.dp, color = Brand.colors.hairline)
 
 /** The row glyph takes the row's .body, 17 pt, in a 20 wide frame (Profile.swift), so it draws 20 across. */
 private val SETTINGS_GLYPH = 23.dp

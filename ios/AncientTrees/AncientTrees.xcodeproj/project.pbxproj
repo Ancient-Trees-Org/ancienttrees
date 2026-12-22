@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		AT03PUSHPHOTO00000000001 /* PushPhoto.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = AT03PUSHPHOTO00000000002 /* PushPhoto.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		AT01MAPLIBRE0001BUILDFILE /* MapLibre in Frameworks */ = {isa = PBXBuildFile; productRef = AT01MAPLIBRE0003PRODUCTDEP /* MapLibre */; };
 		AT02POSTHOG00001BUILDFILE /* PostHog in Frameworks */ = {isa = PBXBuildFile; productRef = AT02POSTHOG00003PRODUCTDEP /* PostHog */; };
 /* End PBXBuildFile section */
@@ -26,12 +27,34 @@
 			remoteGlobalIDString = CB562F9B3035BE5F004F7C33;
 			remoteInfo = AncientTrees;
 		};
+		AT03PUSHPHOTO00000000003 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CB562F943035BE5F004F7C33 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AT03PUSHPHOTO00000000004;
+			remoteInfo = PushPhoto;
+		};
 /* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		AT03PUSHPHOTO00000000005 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				AT03PUSHPHOTO00000000001 /* PushPhoto.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		CB562F9C3035BE5F004F7C33 /* AncientTrees.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AncientTrees.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		CB562FA93035BE60004F7C33 /* AncientTreesTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AncientTreesTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		CB562FB33035BE60004F7C33 /* AncientTreesUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AncientTreesUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AT03PUSHPHOTO00000000002 /* PushPhoto.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = PushPhoto.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -48,6 +71,11 @@
 		CB562FB63035BE60004F7C33 /* AncientTreesUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = AncientTreesUITests;
+			sourceTree = "<group>";
+		};
+		AT03PUSHPHOTO00000000006 /* PushPhoto */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = PushPhoto;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -76,6 +104,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		AT03PUSHPHOTO00000000007 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -86,6 +121,7 @@
 				CB562FAC3035BE60004F7C33 /* AncientTreesTests */,
 				CB562FB63035BE60004F7C33 /* AncientTreesUITests */,
 				CB562F9D3035BE5F004F7C33 /* Products */,
+				AT03PUSHPHOTO00000000006 /* PushPhoto */,
 			);
 			sourceTree = "<group>";
 		};
@@ -95,6 +131,7 @@
 				CB562F9C3035BE5F004F7C33 /* AncientTrees.app */,
 				CB562FA93035BE60004F7C33 /* AncientTreesTests.xctest */,
 				CB562FB33035BE60004F7C33 /* AncientTreesUITests.xctest */,
+				AT03PUSHPHOTO00000000002 /* PushPhoto.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -109,10 +146,12 @@
 				CB562F983035BE5F004F7C33 /* Sources */,
 				CB562F993035BE5F004F7C33 /* Frameworks */,
 				CB562F9A3035BE5F004F7C33 /* Resources */,
+				AT03PUSHPHOTO00000000005 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				AT03PUSHPHOTO00000000010 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				CB562F9E3035BE5F004F7C33 /* AncientTrees */,
@@ -172,6 +211,28 @@
 			productReference = CB562FB33035BE60004F7C33 /* AncientTreesUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
+		AT03PUSHPHOTO00000000004 /* PushPhoto */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AT03PUSHPHOTO00000000011 /* Build configuration list for PBXNativeTarget "PushPhoto" */;
+			buildPhases = (
+				AT03PUSHPHOTO00000000009 /* Sources */,
+				AT03PUSHPHOTO00000000007 /* Frameworks */,
+				AT03PUSHPHOTO00000000008 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				AT03PUSHPHOTO00000000006 /* PushPhoto */,
+			);
+			name = PushPhoto;
+			packageProductDependencies = (
+			);
+			productName = PushPhoto;
+			productReference = AT03PUSHPHOTO00000000002 /* PushPhoto.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -182,6 +243,9 @@
 				LastSwiftUpdateCheck = 2660;
 				LastUpgradeCheck = 2660;
 				TargetAttributes = {
+					AT03PUSHPHOTO00000000004 = {
+						CreatedOnToolsVersion = 26.6;
+					};
 					CB562F9B3035BE5F004F7C33 = {
 						CreatedOnToolsVersion = 26.6;
 					};
@@ -223,6 +287,7 @@
 				CB562F9B3035BE5F004F7C33 /* AncientTrees */,
 				CB562FA83035BE60004F7C33 /* AncientTreesTests */,
 				CB562FB23035BE60004F7C33 /* AncientTreesUITests */,
+				AT03PUSHPHOTO00000000004 /* PushPhoto */,
 			);
 		};
 /* End PBXProject section */
@@ -243,6 +308,13 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		CB562FB13035BE60004F7C33 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AT03PUSHPHOTO00000000008 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -273,6 +345,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		AT03PUSHPHOTO00000000009 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -285,6 +364,11 @@
 			isa = PBXTargetDependency;
 			target = CB562F9B3035BE5F004F7C33 /* AncientTrees */;
 			targetProxy = CB562FB43035BE60004F7C33 /* PBXContainerItemProxy */;
+		};
+		AT03PUSHPHOTO00000000010 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AT03PUSHPHOTO00000000004 /* PushPhoto */;
+			targetProxy = AT03PUSHPHOTO00000000003 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -420,7 +504,7 @@
 				INFOPLIST_KEY_CFBundleDisplayName = "Ancient Trees";
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_NSCameraUsageDescription = "To photograph the tree you are standing in front of. Your photographs stay on this phone; if you sign in, they sync to your own account so you keep them when you change phones.";
-				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "So the map can open on the remarkable old trees closest to you. Finding your way around happens on the phone; a position is only sent when you record a tree yourself, saved with that record.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "So the map can open on the remarkable old trees closest to you. A position is only sent with a tree you record yourself and, rounded to about 10 km, for notifications about trees nearby if you turn them on.";
 				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "So every photograph you take of a tree in the app is also in your own Photos.";
 				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "To let you collect a tree from a photograph you already took, and to read where and when it was taken so the tree lands in the right place on your map. If you would rather not, you can still pick the photo and put the pin there yourself.";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
@@ -471,7 +555,7 @@
 				INFOPLIST_KEY_CFBundleDisplayName = "Ancient Trees";
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_NSCameraUsageDescription = "To photograph the tree you are standing in front of. Your photographs stay on this phone; if you sign in, they sync to your own account so you keep them when you change phones.";
-				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "So the map can open on the remarkable old trees closest to you. Finding your way around happens on the phone; a position is only sent when you record a tree yourself, saved with that record.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "So the map can open on the remarkable old trees closest to you. A position is only sent with a tree you record yourself and, rounded to about 10 km, for notifications about trees nearby if you turn them on.";
 				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "So every photograph you take of a tree in the app is also in your own Photos.";
 				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "To let you collect a tree from a photograph you already took, and to read where and when it was taken so the tree lands in the right place on your map. If you would rather not, you can still pick the photo and put the pin there yourself.";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
@@ -607,6 +691,50 @@
 			};
 			name = Release;
 		};
+		AT03PUSHPHOTO00000000012 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 52;
+				DEVELOPMENT_TEAM = 5EWWC3M8L2;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "PushPhoto-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = PushPhoto;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 1.0.8;
+				PRODUCT_BUNDLE_IDENTIFIER = app.ancienttrees.AncientTrees.PushPhoto;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		AT03PUSHPHOTO00000000013 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 52;
+				DEVELOPMENT_TEAM = 5EWWC3M8L2;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "PushPhoto-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = PushPhoto;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 1.0.8;
+				PRODUCT_BUNDLE_IDENTIFIER = app.ancienttrees.AncientTrees.PushPhoto;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -642,6 +770,15 @@
 			buildConfigurations = (
 				CB562FC43035BE60004F7C33 /* Debug */,
 				CB562FC53035BE60004F7C33 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AT03PUSHPHOTO00000000011 /* Build configuration list for PBXNativeTarget "PushPhoto" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AT03PUSHPHOTO00000000012 /* Debug */,
+				AT03PUSHPHOTO00000000013 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

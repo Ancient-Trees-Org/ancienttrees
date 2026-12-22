@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Notifications (ui/NotificationSettings.kt, account/Push.kt); the iPhone's words (Kit/Push.swift). -->
+<resources>
+    <string name="push_title">Mitteilungen</string>
+    <string name="push_yours">Deine Bäume und Fotos</string>
+    <string name="push_saved">Gespeicherte Bäume</string>
+    <string name="push_following">Folgen</string>
+    <string name="push_trees">Baumvorschläge</string>
+    <string name="push_off">Mitteilungen sind aus</string>
+    <string name="push_turn_on">Mitteilungen einschalten</string>
+    <string name="push_ask_title">Neues von deinen Bäumen</string>
+    <string name="push_ask_message">Erfahre von besonderen Bäumen in der Nähe, neuen Fotos und Likes.</string>
+    <string name="push_ask_plain">Erfahre, wenn dein Baum auf der Karte ist oder jemandem dein Foto gefällt.</string>
+    <string name="push_continue">Weiter</string>
+    <string name="push_sample_title">In deiner Nähe: die Eschersheimer Linde</string>
+    <string name="push_sample_body">Die U-Bahn macht hier eine Kurve, angeblich um sie zu verschonen.</string>
+    <string name="push_sample_own_title">Dein Baum ist auf der Karte</string>
+    <string name="push_sample_own_body">Die alte Eiche an der Kirche</string>
+    <string name="push_sample_now">jetzt</string>
+    <string name="perm_push_title">Mitteilungen in den Einstellungen einschalten</string>
+    <string name="perm_push_body">Öffne die Einstellungen und schalte Mitteilungen ein.</string>
+    <string name="perm_push_path">Einstellungen › Apps › Ancient Trees › Mitteilungen</string>
+</resources>

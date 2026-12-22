@@ -1,0 +1,108 @@
+// NOTIFICATIONS, walked (Kit/Push.swift, Hidde 2026-12-17): our question, Apple's
+// behind it, and the page in Settings with a switch per kind that moves. -push with
+// -signed-in asks the server nothing. iOS asks once per install, so a phone that
+// answered before skips Apple's question; the page then has to say On or Off right.
+import XCTest
+
+final class PushWalk: XCTestCase {
+    override func setUpWithError() throws { continueAfterFailure = false }
+
+    private let base = ["-no-wall", "-no-cover", "-no-location-ask", "-no-review-prompt", "-signed-in", "-push"]
+
+    /// The app closed, a notification tapped: its tree opens. The first version of the
+    /// delegate crashed the app on exactly this (2026-12-17).
+    func testATapOpensTheTreeFromClosed() throws {
+        let app = XCUIApplication()
+        app.launchArguments = base + ["-pushask"]
+        app.launch()
+        let yes = app.buttons["push-yes"].firstMatch
+        XCTAssertTrue(yes.waitForExistence(timeout: 20))
+        yes.tapWhenSettled()
+        let home = XCUIApplication(bundleIdentifier: "com.apple.springboard")
+        let allow = home.alerts.firstMatch.buttons["Allow"].firstMatch
+        if allow.waitForExistence(timeout: 5) { allow.tapWhenSettled() }
+        app.terminate()
+        app.launchArguments = base + ["-pushdemo"]
+        app.launch()
+        Thread.sleep(forTimeInterval: 5)  // it plans the notice with its photograph first, for 15 s from now
+        app.terminate()
+        let banner = home.descendants(matching: .any)
+            .matching(NSPredicate(format: "label CONTAINS 'The Athens olive'")).firstMatch
+        XCTAssertTrue(banner.waitForExistence(timeout: 40), "no notification came")
+        banner.tap()
+        XCTAssertTrue(app.wait(for: .runningForeground, timeout: 15), "the tap did not open the app")
+        // Started by iOS, so without our arguments: the sign-in wall or the tree, never a crash.
+        Thread.sleep(forTimeInterval: 8)
+        XCTAssertEqual(app.state, .runningForeground, "the app ended after the tap")
+    }
+
+    /// Nobody asked: the question comes by itself after signing in, once. A phone where iOS
+    /// was answered before never shows it, which is right too.
+    func testAFirstOpeningAsksByItselfOnce() throws {
+        let app = XCUIApplication()
+        app.launchArguments = base + ["-pushfirst", "-tab=0"]
+        app.launch()
+        let yes = app.buttons["push-yes"].firstMatch
+        // The name puts it first: after "Allow" in another test iOS never asks again.
+        if !yes.waitForExistence(timeout: 20) { throw XCTSkip("iOS was answered on this phone before") }
+        app.buttons["sheet-close"].firstMatch.tapWhenSettled()
+        XCTAssertTrue(yes.waitForNonExistence(timeout: 10), "the cross did not close it")
+        XCTAssertFalse(yes.waitForExistence(timeout: 6), "asked twice")
+    }
+
+    /// Refused: the button says how to turn them on, and the cross closes it.
+    func testAfterANoItSaysHow() {
+        let app = XCUIApplication()
+        app.launchArguments = base + ["-pushdenied", "-tab=2", "-settings", "-notifications", "-mailbox"]
+        app.launch()
+        let on = app.buttons["push-turn-on"].firstMatch
+        XCTAssertTrue(on.waitForExistence(timeout: 20))
+        on.tapWhenSettled()
+        let open = app.buttons["permission-open-settings"].firstMatch
+        XCTAssertTrue(open.waitForExistence(timeout: 10), "no way back")
+        XCTAssertFalse(app.buttons["permission-decline"].exists)
+        // By its label: PermissionRecovery's own identifier covers the cross's.
+        app.buttons["Close"].firstMatch.tapWhenSettled()
+        XCTAssertTrue(open.waitForNonExistence(timeout: 10), "the cross did not close it")
+    }
+
+    func testTheQuestionTurnsThemOnAndEachKindHasItsSwitch() {
+        let app = XCUIApplication()
+        app.launchArguments = base + ["-pushask"]
+        app.launch()
+        let yes = app.buttons["push-yes"].firstMatch
+        XCTAssertTrue(yes.waitForExistence(timeout: 20), "our question never came")
+        XCTAssertTrue(app.descendants(matching: .any)["push-sample"].firstMatch.exists, "no sample notification")
+        yes.tapWhenSettled()
+        XCTAssertTrue(yes.waitForNonExistence(timeout: 10), "the question stayed up after Continue")
+        let alert = XCUIApplication(bundleIdentifier: "com.apple.springboard").alerts.firstMatch
+        if alert.waitForExistence(timeout: 5) {
+            alert.buttons["Allow"].firstMatch.tapWhenSettled()
+        }
+
+        app.terminate()
+        app.launchArguments = base + ["-tab=2", "-settings", "-notifications", "-mailbox"]
+        app.launch()
+        for topic in ["yours", "saved", "following"] {
+            XCTAssertTrue(app.switches["push-\(topic)"].firstMatch.waitForExistence(timeout: 20), "no switch for \(topic)")
+        }
+        XCTAssertFalse(app.switches["push-trees"].exists, "a switch for messages this account never gets")
+        let weekly = app.switches["profile-mail-weekly"].firstMatch
+        XCTAssertTrue(weekly.exists, "the mail is not on the same page")
+        if !weekly.isHittable { app.swipeUp() }
+        XCTAssertTrue(weekly.isEnabled, "the mail must work with notifications off")
+        app.swipeDown()
+        guard !app.buttons["push-turn-on"].exists else { return }   // refused on this phone earlier
+        let s = app.switches["push-yours"].firstMatch
+        XCTAssertEqual(s.value as? String, "1")
+        s.switches.firstMatch.tap()
+        let off = XCTNSPredicateExpectation(predicate: NSPredicate(format: "value == '0'"), object: s)
+        XCTAssertEqual(XCTWaiter().wait(for: [off], timeout: 10), .completed, "the switch did not move")
+        XCTAssertEqual(app.switches["push-following"].firstMatch.value as? String, "1", "another switch moved with it")
+
+        app.terminate()
+        app.launchArguments = base + ["-tab=2", "-settings", "-notifications", "-push-trees"]
+        app.launch()
+        XCTAssertTrue(app.switches["push-trees"].firstMatch.waitForExistence(timeout: 20), "no switch for who hears about trees")
+    }
+}

@@ -1,0 +1,52 @@
+name: Send notifications
+
+# Started every fifteen minutes by Supabase's clock (supabase/push.sql
+# push-send-clock), and only once a phone is registered; GitHub's own cron drops
+# runs under load (2026-11-17). scripts/push_send.py decides who is told what, and
+# prints counts only: this log is public. A platform whose key is missing is
+# skipped. Stop: set "push" to false in data/app-switches.json: no new phones and
+# no sends, from the next quarter of an hour on main.
+
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  id-token: write  # to sign in at Google without a key
+
+# One at a time: the claim on an account is read, then written.
+concurrency:
+  group: push-send
+  cancel-in-progress: false
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      # Google lets this workflow on main in by name, no key file anywhere (its
+      # organisation policy forbids those). FCM_PROVIDER is a repository variable,
+      # no secret; empty, or refused, only Android is skipped.
+      - name: Sign in at Google
+        id: google
+        if: ${{ vars.FCM_PROVIDER != '' }}
+        continue-on-error: true
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ vars.FCM_PROVIDER }}
+          service_account: firebase-adminsdk-fbsvc@ancient-trees-515618.iam.gserviceaccount.com
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/firebase.messaging
+          create_credentials_file: false
+      - name: Send what is due
+        env:
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+          APNS_KEY: ${{ secrets.APNS_KEY }}
+          APNS_KEY_ID: ${{ secrets.APNS_KEY_ID }}
+          FCM_ACCESS_TOKEN: ${{ steps.google.outputs.access_token }}
+        run: |
+          pip install --quiet cryptography
+          python3 scripts/push_send.py --send

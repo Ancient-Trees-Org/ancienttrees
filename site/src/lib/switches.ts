@@ -11,7 +11,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { DATA } from "./data-dir";
 
-export type SwitchName = "plus_ask" | "android_review_question" | "signin_wall" | "mail_consent" | "apple_sheet";
+export type SwitchName = "plus_ask" | "android_review_question" | "signin_wall" | "mail_consent" | "apple_sheet" | "push";
 
 let cached: Record<string, unknown> | null = null;
 
@@ -26,6 +26,8 @@ function load(): Record<string, unknown> {
 }
 
 export function switchOn(name: SwitchName): boolean {
+  // The one that starts OFF: nobody is asked for notifications before they can be sent.
+  if (name === "push") return load()[name] === true;
   return load()[name] !== false;
 }
 
@@ -34,14 +36,25 @@ export function codeLength(): number {
   return load()["code_length"] === 6 ? 6 : 8;
 }
 
+/** How many accounts in a hundred have notifications, 0 to 100; ours always (supabase/push.sql push_state). */
+export function pushShare(name: "push_share" | "push_trees_share" = "push_share"): number {
+  const n = load()[name];
+  return typeof n === "number" ? Math.min(100, Math.max(0, Math.round(n))) : 0;
+}
+
 /** Every switch, for /api/version.json. */
-export function switches(): Record<SwitchName, boolean> & { code_length: number } {
+export function switches(): Record<SwitchName, boolean> & { code_length: number; push_share: number; push_trees_share: number; push_trees_langs: string[] } {
   return {
     plus_ask: switchOn("plus_ask"),
     android_review_question: switchOn("android_review_question"),
     signin_wall: switchOn("signin_wall"),
     mail_consent: switchOn("mail_consent"),
     apple_sheet: switchOn("apple_sheet"),
+    push: switchOn("push"),
+    push_share: pushShare(),
+    // Who also hears about trees to visit, and in which phone languages (scripts/push_send.py).
+    push_trees_share: pushShare("push_trees_share"),
+    push_trees_langs: (load()["push_trees_langs"] as string[] | undefined) ?? ["en"],
     // A number, not a switch: how many digits the sign-in mail's code has.
     code_length: codeLength(),
   };

@@ -82,6 +82,7 @@ Data types, each **collected, not shared**:
 | Play data type | Why it is collected | Optional? | Where in the code |
 |---|---|---|---|
 | Location > Precise location | App functionality (the place of a sighting) | Optional | sightings |
+| Location > Approximate location (from the build that carries notifications) | App functionality (one rough place, about 10 km, for "Trees nearby") | Optional | account/Push.kt, push_settings |
 | Personal info > Name | App functionality, Account management | Optional (from Google, or a tree name) | profiles |
 | Personal info > Email address | Account management, App functionality | Optional (only with an account) | Supabase auth |
 | Personal info > User IDs | Account management, Analytics | Optional | Supa.kt, Measure.kt |
@@ -95,9 +96,7 @@ Data types, each **collected, not shared**:
 Filled in Play Console as above on 2026-11-17 (Hidde).
 
 Not collected: financial info, health, messages, contacts, calendar, audio,
-files and docs, web browsing, other app info and performance (diagnostics),
-approximate location (the precise place of a sighting is the only
-location sent).
+files and docs, web browsing, other app info and performance (diagnostics).
 
 Processed ephemerally: **No** for each (they are stored).
 

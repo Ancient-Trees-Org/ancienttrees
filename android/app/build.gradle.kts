@@ -193,6 +193,11 @@ dependencies {
     implementation("androidx.camera:camera-lifecycle:$camerax")
     implementation("androidx.camera:camera-view:$camerax")
 
+    // NOTIFICATIONS (account/Push.kt; Hidde, 2026-12-17, "Ja, via Google"): Android has
+    // no other way to wake a closed app. Only the messaging library: no Analytics, no
+    // google-services plugin, and it stays asleep until res/values/firebase.xml is filled.
+    implementation("com.google.firebase:firebase-messaging:25.0.1")
+
     testImplementation("junit:junit:4.13.2")
     // The flow walk on the emulator (FlowWalk.kt), the iPhone's FlowWalk.swift.
     androidTestImplementation(composeBom)

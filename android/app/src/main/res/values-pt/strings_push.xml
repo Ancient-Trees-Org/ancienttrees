@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Notifications (ui/NotificationSettings.kt, account/Push.kt); the iPhone's words (Kit/Push.swift). -->
+<resources>
+    <string name="push_title">Notificações</string>
+    <string name="push_yours">As tuas árvores e fotos</string>
+    <string name="push_saved">Árvores guardadas</string>
+    <string name="push_following">A seguir</string>
+    <string name="push_trees">Sugestões de árvores</string>
+    <string name="push_off">As notificações estão desativadas</string>
+    <string name="push_turn_on">Ativar notificações</string>
+    <string name="push_ask_title">Novidades das tuas árvores</string>
+    <string name="push_ask_message">Fica a saber de uma árvore especial perto de ti, de uma foto nova ou de um gosto.</string>
+    <string name="push_ask_plain">Fica a saber quando a tua árvore estiver no mapa ou alguém gostar da tua foto.</string>
+    <string name="push_continue">Continuar</string>
+    <string name="push_sample_title">Perto de ti: as Oliveiras de Santo Amaro</string>
+    <string name="push_sample_body">São as árvores mais antigas de Lisboa com idade documentada.</string>
+    <string name="push_sample_own_title">A tua árvore está no mapa</string>
+    <string name="push_sample_own_body">O velho carvalho junto à igreja</string>
+    <string name="push_sample_now">agora</string>
+    <string name="perm_push_title">Ativa as notificações nas Definições</string>
+    <string name="perm_push_body">Abre as Definições e ativa as notificações.</string>
+    <string name="perm_push_path">Definições › Apps › Ancient Trees › Notificações</string>
+</resources>

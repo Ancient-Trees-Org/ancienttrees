@@ -2,6 +2,12 @@
   "_note": "Everywhere either surface keeps something, and whether it hangs under the account (so it must be on the server and reach every device) or belongs to this device. Hidde, 2026-09-11: \"alles moet cross device beschikbaar zijn wat onder je account hangt. Check of dit voor alles geldt.\" Checked by scripts/crossdevice.py, which refuses a store nobody has ruled on; it cannot tell whether the verdict is right.",
   "written": "2026-09-11",
   "stores": {
+  "push_settings": {
+   "verdict": "account",
+   "keep": true,
+   "why": "Notifications: the six switches, one rough last place (about ten kilometres, only with Trees nearby on and location allowed; Hidde, 2026-12-18), and the code Apple or Google gives each phone (tables push_settings and push_tokens, supabase/push.sql; Hidde, 2026-12-17, \"Ja, bewaar die\"). Neither app writes any of it: the switches are read from push_state() and the code is asked of the system again at every launch, so no key is written and `keep` holds this entry. Firebase's own library keeps its copy of the code on an Android phone, as iOS does itself.",
+   "off": "Signing out hands the code back (unregister_push) and tells Apple or Google to drop it; deleting the account removes both rows by the foreign key."
+  },
     "recent_searches": {
       "verdict": "account",
       "keep": true,

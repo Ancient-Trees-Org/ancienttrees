@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Notifications (ui/NotificationSettings.kt, account/Push.kt); the iPhone's words (Kit/Push.swift). -->
+<resources>
+    <string name="push_title">Notificaciones</string>
+    <string name="push_yours">Tus árboles y fotos</string>
+    <string name="push_saved">Árboles guardados</string>
+    <string name="push_following">Siguiendo</string>
+    <string name="push_trees">Sugerencias de árboles</string>
+    <string name="push_off">Las notificaciones están desactivadas</string>
+    <string name="push_turn_on">Activar notificaciones</string>
+    <string name="push_ask_title">Novedades de tus árboles</string>
+    <string name="push_ask_message">Entérate de un árbol especial cerca de ti, una foto nueva o un me gusta.</string>
+    <string name="push_ask_plain">Entérate cuando tu árbol esté en el mapa o a alguien le guste tu foto.</string>
+    <string name="push_continue">Continuar</string>
+    <string name="push_sample_title">Cerca de ti: el ahuehuete del Parterre</string>
+    <string name="push_sample_body">En Madrid lo llaman El Abuelo, y según su cartel se plantó en 1633.</string>
+    <string name="push_sample_own_title">Tu árbol está en el mapa</string>
+    <string name="push_sample_own_body">El viejo roble junto a la iglesia</string>
+    <string name="push_sample_now">ahora</string>
+    <string name="perm_push_title">Activa las notificaciones en Ajustes</string>
+    <string name="perm_push_body">Abre Ajustes y activa las notificaciones.</string>
+    <string name="perm_push_path">Ajustes › Aplicaciones › Ancient Trees › Notificaciones</string>
+</resources>

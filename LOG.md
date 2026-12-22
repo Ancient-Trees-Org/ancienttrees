@@ -1,6 +1,12 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-22 session: notifications are in the code, switched off
+
+- **On Hidde's word** ("Ja, zet live"): the notifications for both apps, their sender and the settings page are on main with `"push": false` in data/app-switches.json. Nobody gets a notification and nobody is asked. The privacy page already says how they will work.
+- **Set up**: Apple's key and the database (one real notification reached Hidde's iPhone); Google's Firebase, where only push-send.yml on main may sign in, without a key file.
+- **Still to do**: the secret APNS_KEY in GitHub (Hidde), a real notification through Google, then both apps' next version. After that our own accounts first, the social ones for everybody next, trees for a small share last.
+
 
 **Older entries live in the archive**, moved by `scripts/archive_logs.py`, nothing deleted:
 
@@ -27,6 +33,19 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - **Welcome mail, built and OFF**: `scripts/welcome_mail.py`, `welcome-mail.yml`, `test_welcome_mail.py`. To switch on, after Hidde's yes on a test mail: set START to that moment. Nobody who signed up before START gets it.
 - **Test mail** in English sent to info@ (Actions, Welcome mail, test_lang).
 - **Checked**: iPhone 134 unit tests and the sign-in, tab and profile walks on an iPhone SE; Android unit tests and the sign-in walk; screens looked at in en, de, fr, dark and largest text. Not walked: the full ButtonWalk and FlowWalk of either app; the release check does those.
+
+## 2026-12-18: trees nearby, built in both apps and switched off (branch push-notifications)
+
+- **What changed (nobody sees it yet):** everybody can hear about one tree worth a walk near them, with its photograph: after three days, then weekly, every two weeks, monthly. Where there are no trees near, the story of the nearest top tree, and once the question whether they know one. Replayed on 300 real new people with the real code.
+- **After five rounds of 100 other people each:** titles say the news when the name is long, 55 more trees have a line (313), and nobody hears a far story while a photographed tree stands near unheard.
+- **2026-12-20, five more rounds of 100 people:** all 1,102 different messages read in eight languages, 92 were wrong and are corrected, except a few wrong tree names that come from data/tree-titles.json; the changed ones read again. "Near you" now stops at 30 km. Titles that only added "an oak" read worse and were taken out again.
+- **2026-12-21:** 291 trees have a title that says what happened there, in eight languages, proofread by a second AI (156 corrections). Somebody who gave no location gets the stories of their own country, read from the phone's clock, and never "near you". Tried on 200 more people, half with no location or a rare case. Found: two Vienna and dawn redwood stories on the site contradict themselves (the king of 1538 is called emperor; 1941 and 1943).
+- **2026-12-21, evening check:** notifications can open for a small share of accounts (0 is ours alone, then 5, 25, 100). A changed tree story silences its notification. Six languages proofread once more: 196 corrections and some 55 tree names. The SQL has not run on a real database yet.
+- **313 lines in eight languages** (data/push-trees.json), written by AI and proofread per language by a second one: 7 to 15 of the first 258 and 1 to 5 of the 55 later ones were wrong per language and are corrected. No native speaker has read them.
+- **Will it work?** scripts/push_report.py: back in the app against the one in ten who get none, switches turned off, opened per kind, language and tree.
+- One rough place per account (about ten kilometres, Hidde's yes), on the privacy page and in the location question.
+- **Not checked:** delivery by Apple and Google, and so the iPhone's photo extension on a real message; both need keys that only Hidde can make.
+- **Found on the way:** some of the app's own tree titles carry the same mistakes the proofreading found (Portuguese castanheiro for a horse chestnut, Japanese イチジク for a Moreton Bay fig, a eucalyptus called mahogany). data/tree-titles.json is not changed.
 
 ## 2026-12-22 session: what happens when an ambassador goes quiet
 

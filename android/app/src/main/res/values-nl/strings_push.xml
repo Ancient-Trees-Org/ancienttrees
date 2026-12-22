@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Notifications (ui/NotificationSettings.kt, account/Push.kt); the iPhone's words (Kit/Push.swift). -->
+<resources>
+    <string name="push_title">Meldingen</string>
+    <string name="push_yours">Je bomen en foto\'s</string>
+    <string name="push_saved">Bewaarde bomen</string>
+    <string name="push_following">Volgen</string>
+    <string name="push_trees">Boomsuggesties</string>
+    <string name="push_off">Meldingen staan uit</string>
+    <string name="push_turn_on">Meldingen aanzetten</string>
+    <string name="push_ask_title">Nieuws van jouw bomen</string>
+    <string name="push_ask_message">Krijg een seintje bij een bijzondere boom in de buurt, een nieuwe foto of een like.</string>
+    <string name="push_ask_plain">Krijg een seintje als je boom op de kaart staat of iemand je foto leuk vindt.</string>
+    <string name="push_continue">Doorgaan</string>
+    <string name="push_sample_title">Bij jou in de buurt: de Postzegelboom</string>
+    <string name="push_sample_body">Onder deze kastanje ruilden verzamelaars tientallen jaren postzegels.</string>
+    <string name="push_sample_own_title">Je boom staat op de kaart</string>
+    <string name="push_sample_own_body">De oude eik bij de kerk</string>
+    <string name="push_sample_now">nu</string>
+    <string name="perm_push_title">Zet meldingen aan in Instellingen</string>
+    <string name="perm_push_body">Open Instellingen en zet meldingen aan.</string>
+    <string name="perm_push_path">Instellingen › Apps › Ancient Trees › Meldingen</string>
+</resources>

@@ -178,14 +178,15 @@ fun DraftTree(
     if (saved != null) {
         OwnTree(savedId!!, saved, catalogue, onBack = onDiscard, onCity = { slug, n -> onCity?.invoke(slug, n) })
         savedName?.let { n ->
+            val done = { savedName = null }
             BrandSheet(
                 icon = Sym.VerifiedFill,
                 // The name under the title, not in it: "You added A tree in
                 // Amsterdam" reads wrong. No "with your photograph".
                 title = stringResource(R.string.cf_added_title),
                 message = n,
-                onDismiss = { savedName = null },
-                buttons = listOf(SheetButton(stringResource(R.string.cf_done), SheetKind.PRIMARY, tag = "saved-done") { savedName = null }),
+                onDismiss = done,
+                buttons = listOf(SheetButton(stringResource(R.string.cf_done), SheetKind.PRIMARY, tag = "saved-done", action = done)),
                 // What happens next (TreeDetail.swift saved-next; Hidde, 2026-12-14).
                 extra = {
                     Text(

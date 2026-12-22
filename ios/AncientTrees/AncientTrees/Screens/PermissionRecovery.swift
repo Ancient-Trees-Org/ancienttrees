@@ -39,6 +39,7 @@ enum Permission: String, Identifiable {
     case location
     case camera
     case photos
+    case notifications
 
     var id: String { rawValue }
 
@@ -48,6 +49,7 @@ enum Permission: String, Identifiable {
         case .location: return String(localized: "Ancient Trees works best with your location turned on")
         case .camera:   return String(localized: "Ancient Trees needs the camera to photograph a tree")
         case .photos:   return String(localized: "Ancient Trees needs your photos to place a tree on the map")
+        case .notifications: return String(localized: "Turn on notifications in Settings")
         }
     }
 
@@ -60,6 +62,9 @@ enum Permission: String, Identifiable {
             return String(localized: "You can photograph the tree in front of you and add it to your collection. You can still pick a photograph you already took.")
         case .photos:
             return String(localized: "We can read where and when a photograph was taken, so the tree lands in the right place. You can still place the pin yourself.")
+        // iOS's own words for the switch (Signal names it too, CONVENTIONS.md "After a no").
+        case .notifications:
+            return String(localized: "Open Settings and turn on “Allow Notifications”.", comment: "Allow Notifications: exactly as iOS names the switch in your language")
         }
     }
 
@@ -71,11 +76,14 @@ enum Permission: String, Identifiable {
     /// obvious second button. Apple's rule that the second button is a real
     /// named choice is better served by naming the route than by naming the
     /// refusal.
-    var decline: String {
+    /// None for notifications: the cross closes it, as our question does (Hidde,
+    /// 2026-12-18, on "Keep notifications off": "deze titel begrijp ik niet").
+    var decline: String? {
         switch self {
         case .location: return String(localized: "Keep location off")
         case .camera:   return String(localized: "Choose a photo instead")
         case .photos:   return String(localized: "Keep photos off")
+        case .notifications: return nil
         }
     }
 
@@ -85,6 +93,7 @@ enum Permission: String, Identifiable {
         case .location: return String(localized: "Settings › Apps › Ancient Trees › Location")
         case .camera:   return String(localized: "Settings › Apps › Ancient Trees › Camera")
         case .photos:   return String(localized: "Settings › Apps › Ancient Trees › Photos")
+        case .notifications: return String(localized: "Settings › Apps › Ancient Trees › Notifications")
         }
     }
 
@@ -93,6 +102,7 @@ enum Permission: String, Identifiable {
         case .location: return "permission-recovery-location"
         case .camera:   return "permission-recovery-camera"
         case .photos:   return "permission-recovery-photos"
+        case .notifications: return "permission-recovery-notifications"
         }
     }
 }
@@ -111,6 +121,7 @@ struct PermissionRecovery: View {
         case .location: "location"
         case .camera: "camera"
         case .photos: "photo.on.rectangle"
+        case .notifications: "bell"
         }
     }
 
@@ -121,13 +132,13 @@ struct PermissionRecovery: View {
             message: permission.body,
             buttons: [
                 .primary(String(localized: "Open Settings"), id: "permission-open-settings") {
-                    if let u = URL(string: UIApplication.openSettingsURLString) {
+                    if let u = URL(string: permission == .notifications
+                        ? UIApplication.openNotificationSettingsURLString : UIApplication.openSettingsURLString) {
                         UIApplication.shared.open(u)
                     }
                     dismiss()
                 },
-                .quiet(permission.decline, id: "permission-decline") { dismiss(); onDecline?() },
-            ],
+            ] + (permission.decline.map { [.quiet($0, id: "permission-decline") { dismiss(); onDecline?() }] } ?? []),
             // The path, under the buttons. Small, secondary, and present
             // whether or not Settings happens to land on our page.
             footnote: permission.path)

@@ -1,0 +1,237 @@
+// Settings > Notifications (Screens/NotificationSettings.swift) and our one question
+// before Android's (PushAsk in Kit/Push.swift).
+//
+// The phone's and the mail's on one page (Hidde, 2026-12-17), as komoot, Strava and Airbnb
+// have them (CONVENTIONS.md "Asking for notifications, and which ones to send"). Off on the
+// phone: one card on top with the way on, its switches dimmed, the mail's never.
+
+package app.ancienttrees.ui
+
+import android.content.Context
+import android.content.Intent
+import android.provider.Settings
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.Image
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableLongStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.alpha
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.compose.LifecycleEventEffect
+import app.ancienttrees.R
+import app.ancienttrees.account.Account
+import app.ancienttrees.account.MailConsent
+import app.ancienttrees.account.Measure
+import app.ancienttrees.account.Push
+import kotlinx.coroutines.launch
+
+/** The language the app runs in, two letters, for the words our server sends. */
+private fun pushLang(context: Context): String = context.resources.configuration.locales[0].language
+
+/**
+ * Android's question, or [onRefused] when Android will not ask: before Android 13
+ * there is no question, and after a second no it answers by itself within milliseconds
+ * (MainActivity's location question reads it the same way).
+ */
+@Composable
+private fun rememberPushPermission(account: Account, onRefused: () -> Unit): () -> Unit {
+    val context = LocalContext.current
+    val scope = rememberCoroutineScope()
+    var askedAt by remember { mutableLongStateOf(0L) }
+    val ask = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { yes ->
+        val shown = System.currentTimeMillis() - askedAt > 400
+        Push.look(context)
+        if (yes || shown) Measure.event("push-allowed", mapOf("yes" to if (yes) "yes" else "no"))
+        if (yes) scope.launch { Push.register(context, account, pushLang(context)) }
+        else if (!shown) onRefused()
+    }
+    return {
+        askedAt = System.currentTimeMillis()
+        val p = Push.permission
+        if (p != null && !Push.fakedDenied) ask.launch(p) else onRefused()
+    }
+}
+
+internal fun openPushSettings(context: Context) {
+    runCatching {
+        context.startActivity(Intent(Settings.ACTION_APP_NOTIFICATION_SETTINGS)
+            .putExtra(Settings.EXTRA_APP_PACKAGE, context.packageName).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+    }
+}
+
+@Composable
+fun NotificationSettingsScreen(account: Account, onBack: () -> Unit) = PlainText {
+    val brand = Brand.colors
+    val scope = rememberCoroutineScope()
+    var refused by remember { mutableStateOf(false) }
+    val turnOn = rememberPushPermission(account) { refused = true }
+    if (refused) PermissionRecovery(Permission.NOTIFICATIONS, onDismiss = { refused = false })
+    val usable = Push.allowed && Push.on != null
+    Column(Modifier.fillMaxSize().background(brand.ground).testTag("notifications")) {
+        PushedBar(stringResource(R.string.push_title), onBack)
+        Column(
+            verticalArrangement = Arrangement.spacedBy(18.dp),
+            modifier = Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).padding(horizontal = 16.dp).padding(top = 6.dp),
+        ) {
+            // Only where notifications can arrive: the switch on and Firebase in the build.
+            val context = LocalContext.current
+            val phone = Push.open(context)
+            if (phone && !Push.allowed) {
+                Column(Modifier.fillMaxWidth().brandCard().padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                    Text(stringResource(R.string.push_off), fontFamily = BrandFace, fontWeight = FontWeight.Bold,
+                        fontSize = 19.sp, color = brand.ink)
+                    Text(promise(), fontSize = 16.sp, color = brand.inkSoft)
+                    SheetButtonView(SheetButton(stringResource(R.string.push_turn_on), SheetKind.PRIMARY, tag = "push-turn-on") { turnOn() })
+                }
+            }
+            if (phone) {
+                val topics = Push.topics(context)
+                Column(Modifier.fillMaxWidth().alpha(if (Push.allowed) 1f else 0.5f).brandCard()) {
+                    for (t in topics) {
+                        if (t != topics.first()) RowDivider(48.dp)
+                        SwitchRow(glyph(t), stringResource(t.title), Push.isOn(t), "push-" + t.id, enabled = usable) { v ->
+                            scope.launch { Push.set(context, account, t, v) }
+                        }
+                    }
+                }
+            }
+            MailSwitches(account)
+            Spacer(Modifier.navigationBarsPadding().height(24.dp))
+        }
+    }
+}
+
+/** EMAIL, two switches (NotificationSettings.swift emailCard; Hidde, 2026-12-08, "Ja,
+ *  bouw het"), only once the server answered (account/MailConsent.kt). */
+@Composable
+private fun MailSwitches(account: Account) {
+    val scope = rememberCoroutineScope()
+    val weekly = MailConsent.weekly ?: return
+    val product = MailConsent.product ?: return
+    val weeklyWords = stringResource(R.string.mail_weekly)
+    val productWords = stringResource(R.string.mail_product)
+    Group(stringResource(R.string.settings_email)) {
+        SwitchRow(Sym.Mail, weeklyWords, weekly, "profile-mail-weekly") { on ->
+            scope.launch { MailConsent.set(account, weekly = on, where = "android-settings", words = weeklyWords) }
+        }
+        RowDivider(48.dp)
+        SwitchRow(Sym.Campaign, productWords, product, "profile-mail-product") { on ->
+            scope.launch { MailConsent.set(account, product = on, where = "android-settings", words = productWords) }
+        }
+    }
+}
+
+private fun glyph(t: Push.Topic) = when (t) {
+    Push.Topic.YOURS -> Sym.Favorite
+    Push.Topic.SAVED -> Sym.Bookmark
+    Push.Topic.FOLLOWING -> Sym.Group
+    Push.Topic.TREES -> Sym.Park
+}
+
+/** What a yes brings (Push.swift promise): only what this account gets. */
+@Composable
+private fun promise(): String =
+    stringResource(if (Push.trees(LocalContext.current)) R.string.push_ask_message else R.string.push_ask_plain)
+
+/**
+ * At the root: the account's answer kept current, and our question once nothing else is
+ * on screen. On a phone before Android 13 notifications are already on, so nothing is asked.
+ */
+@Composable
+fun PushHost(account: Account, signedIn: Boolean, signedOut: Boolean, busy: Boolean, args: List<String>) {
+    val context = LocalContext.current
+    val scope = rememberCoroutineScope()
+    if (!AppSwitches.push) return
+    // Before anything is drawn: the question reads them.
+    remember(args) {
+        Push.faked = "-push" in args && "-signed-in" in args
+        Push.fakedFirst = "-pushfirst" in args
+        Push.fakedDenied = "-pushdenied" in args
+        Push.fakedTrees = "-push-trees" in args
+    }
+    LaunchedEffect(signedIn, signedOut) {
+        Push.look(context)
+        if (signedIn) Push.refresh(context, account, pushLang(context))
+        else if (signedOut) Push.signedOut(context)
+    }
+    LifecycleEventEffect(Lifecycle.Event.ON_RESUME) {
+        Push.look(context)
+        if (signedIn) scope.launch { Push.refresh(context, account, pushLang(context)) }
+    }
+    var asking by remember { mutableStateOf("-pushask" in args) }
+    val ready = !busy && signedIn && Push.open(context) && Push.mayAsk && !Push.allowed && Push.permission != null
+    LaunchedEffect(ready) {
+        if (!ready) return@LaunchedEffect
+        // The map first; a sheet opened meanwhile cancels this (Kit/Push.swift PushAsk).
+        kotlinx.coroutines.delay(1500)
+        asking = true
+    }
+    val allow = rememberPushPermission(account) {}
+    if (!asking) return
+    LaunchedEffect(Unit) { Push.asked(account) }
+    BrandSheet(
+        icon = Sym.Bell,
+        title = stringResource(R.string.push_ask_title),
+        message = promise(),
+        onDismiss = { asking = false },
+        buttons = listOf(
+            SheetButton(stringResource(R.string.push_continue), SheetKind.PRIMARY, tag = "push-yes") { asking = false; allow() },
+        ),
+    ) { PushSample() }
+}
+
+/** What one looks like (Kit/Push.swift PushSample); push_send.py's "near" and "near_by". */
+@Composable
+private fun PushSample() {
+    val brand = Brand.colors
+    val trees = Push.trees(LocalContext.current)
+    Row(
+        horizontalArrangement = Arrangement.spacedBy(12.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        modifier = Modifier.fillMaxWidth().padding(top = 18.dp)
+            .background(brand.creamDark, RoundedCornerShape(18.dp)).padding(12.dp)
+            .semantics(mergeDescendants = true) {}.testTag("push-sample"),
+    ) {
+        Image(painterResource(R.drawable.app_icon), null, Modifier.size(38.dp).clip(RoundedCornerShape(9.dp)))
+        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+            Row {
+                Text(stringResource(if (trees) R.string.push_sample_title else R.string.push_sample_own_title), fontSize = 15.sp, fontWeight = FontWeight.SemiBold,
+                    color = brand.ink, modifier = Modifier.weight(1f).alignByBaseline())
+                Text(stringResource(R.string.push_sample_now), fontSize = 12.sp, color = brand.inkSoft,
+                    modifier = Modifier.padding(start = 8.dp).alignByBaseline())
+            }
+            Text(stringResource(if (trees) R.string.push_sample_body else R.string.push_sample_own_body), fontSize = 14.sp, color = brand.ink)
+        }
+    }
+}

@@ -316,6 +316,17 @@ object AppSwitches {
     /** mail_consent: the mail box on the email step (account/MailConsent.kt); the one switch that starts OFF. */
     var mailConsent by mutableStateOf(false)
         private set
+    /** push: notifications (account/Push.kt); starts OFF, as on the iPhone (AppSwitches.swift). */
+    var push by mutableStateOf(false)
+        private set
+    /** push_share: how many accounts in a hundred have them; which ones: Push.open. */
+    var pushShare by mutableStateOf(0)
+        private set
+    /** push_trees_share, push_trees_langs: who also hears about trees to visit (Push.trees). */
+    var pushTreesShare by mutableStateOf(0)
+        private set
+    var pushTreesLangs by mutableStateOf(setOf("en"))
+        private set
     /** code_length: how many digits the sign-in mail's code has (AppSwitches.swift codeLength). */
     var codeLength by mutableStateOf(8)
         private set
@@ -337,6 +348,7 @@ object AppSwitches {
     /** -plusoff draws the app as a switched-off feed would. */
     suspend fun refresh(args: List<String>) {
         if ("-mailbox" in args) mailConsent = true
+        if ("-push" in args) push = true
         if ("-plusoff" in args) {
             plusAsk = false
             return
@@ -357,6 +369,10 @@ object AppSwitches {
         reviewQuestion = s.optBoolean("android_review_question", true)
         signInWall = s.optBoolean("signin_wall", true)
         codeLength = codeLength(s.optInt("code_length", 8))
+        pushShare = s.optInt("push_share", 0)
+        pushTreesShare = s.optInt("push_trees_share", 0)
+        pushTreesLangs = s.optJSONArray("push_trees_langs")?.let { a -> (0 until a.length()).map { a.getString(it) }.toSet() } ?: setOf("en")
+        push = "-push" in args || s.optBoolean("push", false)
         mailConsent = "-mailbox" in args || s.optBoolean("mail_consent", false)
     }
 }

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Notifications (ui/NotificationSettings.kt, account/Push.kt); the iPhone's words (Kit/Push.swift). -->
+<resources>
+    <string name="push_title">通知</string>
+    <string name="push_yours">あなたの木と写真</string>
+    <string name="push_saved">保存した木</string>
+    <string name="push_following">フォロー中</string>
+    <string name="push_trees">おすすめの木</string>
+    <string name="push_off">通知はオフです</string>
+    <string name="push_turn_on">通知をオンにする</string>
+    <string name="push_ask_title">あなたの木のお知らせ</string>
+    <string name="push_ask_message">近くの特別な木、新しい写真、いいねをお知らせします。</string>
+    <string name="push_ask_plain">あなたの木が地図に載ったときや、写真にいいねがついたときにお知らせします。</string>
+    <string name="push_continue">続ける</string>
+    <string name="push_sample_title">近くの木：芝東照宮の大イチョウ</string>
+    <string name="push_sample_body">1641年、三代将軍の徳川家光が自ら植えたと伝えられています。</string>
+    <string name="push_sample_own_title">あなたの木が地図に載りました</string>
+    <string name="push_sample_own_body">神社の大きなクスノキ</string>
+    <string name="push_sample_now">今</string>
+    <string name="perm_push_title">設定で通知をオンにする</string>
+    <string name="perm_push_body">設定を開き、通知をオンにしてください。</string>
+    <string name="perm_push_path">設定 › アプリ › Ancient Trees › 通知</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- tree_mark without its ground, in one colour: the shape Android wants in the status bar. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <path android:fillColor="#FFFFFF" android:pathData="M29.4,30h5.2v28h-5.2z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M9,26a23,15.5 0,1 0,46 0a23,15.5 0,1 0,-46 0z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M8.2,25a10.8,10.8 0,1 0,21.6 0a10.8,10.8 0,1 0,-21.6 0z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M34.2,25a10.8,10.8 0,1 0,21.6 0a10.8,10.8 0,1 0,-21.6 0z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M20.8,14.5a11.2,11.2 0,1 0,22.4 0a11.2,11.2 0,1 0,-22.4 0z" />
+</vector>

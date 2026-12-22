@@ -318,6 +318,16 @@ belongs in Helpful Details or nowhere.
 - NO: "Hi Angie, the Doerner Fir from your article is on our map too."
 - YES: "Hi Angie, I found you through the article about the Doerner Fir fire."
 
+**the preview shows the most tempting news, a new tree near you, not an update on one you know** (added 2026-12-17)
+
+- NO: "Sanne fotografeerde een boom die je bewaarde"
+- YES: "Nieuwe boom bij Utrecht / Sanne fotografeerde de Bisschopseik"
+
+**says we know where the person is, instead of where the tree stands (notifications)** (added 2026-12-21)
+
+- NO: "Bij jou in de buurt. Kom je er eens langs?"
+- YES: "In Assen. Kom je er eens langs?"
+
 ## What to do instead, in order
 
 1. **First sentence: the reader or the world, never us and never the market.**

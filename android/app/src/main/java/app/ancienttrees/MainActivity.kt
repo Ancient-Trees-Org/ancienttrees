@@ -143,6 +143,7 @@ class MainActivity : ComponentActivity() {
         // Back after Android ended the app (savedInstanceState): the link that first
         // opened it was read then, and the restored stack already holds its page.
         link = if (savedInstanceState == null) intent?.data else null
+        if (savedInstanceState == null) readPush(intent)
         launch = LaunchArgs.from(intent, applicationInfo)
         if ("-no-cover" !in launch.args) app.ancienttrees.ui.CoverPhoto.start(applicationContext)
         app.ancienttrees.ui.cameraRefusedForTest = "-camera-refused" in launch.args
@@ -187,9 +188,19 @@ class MainActivity : ComponentActivity() {
     /** The parity script's arguments; a start that lands on a running copy brings them here. */
     private var launch by mutableStateOf(LaunchArgs.NONE)
 
+    /** A tapped notification (account/PushService.kt): opened once the catalogue is there. */
+    private fun readPush(intent: Intent?) {
+        val to = intent?.getStringExtra(app.ancienttrees.account.Push.LINK) ?: return
+        app.ancienttrees.account.Push.tapped = to
+        app.ancienttrees.account.Measure.event("push-opened", 
+            (app.ancienttrees.account.Push.ABOUT.associateWith { intent.getStringExtra("push_$it").orEmpty() } +
+                ("kind" to intent.getStringExtra(app.ancienttrees.account.Push.KIND).orEmpty())).filterValues { it.isNotEmpty() })
+    }
+
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
         link = intent.data
+        readPush(intent)
         LaunchArgs.from(intent, applicationInfo).takeIf { it.args.isNotEmpty() }?.let {
             it.locale?.let { l -> java.util.Locale.setDefault(l) }
             launch = it
@@ -596,6 +607,26 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
         }
         onLinkRead()
     }
+    // A TAPPED NOTIFICATION (ContentView's PushTap). A tree that went live after this
+    // phone's last look asks for the new list first; one it still cannot find lands on Activity.
+    LaunchedEffect(app.ancienttrees.account.Push.tapped, catalogue != null) {
+        val to = app.ancienttrees.account.Push.tapped ?: return@LaunchedEffect
+        var cat = catalogue ?: return@LaunchedEffect
+        fun at() = app.ancienttrees.account.Push.route(to, app.ancienttrees.feed.WebLink.Lookup.of(cat))
+            .takeIf { it !is app.ancienttrees.account.Push.To.TreeAt || cat.tree(it.id) != null }
+        var found = at()
+        if (found == null) store.refresh(cat.version)?.let { cat = it; catalogue = it; found = at() }
+        when (val f = found) {
+            is app.ancienttrees.account.Push.To.TreeAt -> cat.tree(f.id)?.let { app.ancienttrees.ui.TreeSource.mark("push"); openTree(it) }
+            is app.ancienttrees.account.Push.To.CityAt -> cat.trees(f.slug).first().let { t ->
+                goOnMap(app.ancienttrees.ui.SearchHit.City(f.slug, t.city, t.lat, t.lng))
+            }
+            app.ancienttrees.account.Push.To.Add -> openCollect()
+            app.ancienttrees.account.Push.To.Visitors -> nav.push(app.ancienttrees.ui.Page.Discover(app.ancienttrees.ui.DiscoverPage.Visitors))
+            else -> nav.push(app.ancienttrees.ui.Page.Discover(app.ancienttrees.ui.DiscoverPage.Activity))
+        }
+        app.ancienttrees.account.Push.tapped = null
+    }
     // "You are signed in", after the person signed in on the sheet (not after a
     // quiet restore at launch): ContentView's onChange(of: isSignedIn).
     LaunchedEffect(signedIn) {
@@ -655,11 +686,14 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
     var granted by remember { mutableStateOf(locationGranted(context)) }
     var refused by remember { mutableStateOf(false) }
     var askedAt by remember { mutableLongStateOf(0L) }
+    // Android's location question is up: our notifications question waits (ui/PushHost).
+    var locating by remember { mutableStateOf(false) }
     // Asked from a button (the add flow's locate arrow): an answer Android gave
     // without showing anything, after an earlier "Don't allow", opens the way to
     // Settings instead of a button that does nothing (report 2026-11-28).
     var askedFromButton by remember { mutableStateOf(false) }
     val ask = rememberLauncherForActivityResult(ActivityResultContracts.RequestMultiplePermissions()) { result ->
+        locating = false
         // The answer to the system's question, the moment it is given (ContentView's
         // locationManagerDidChangeAuthorization). Only an answer a person gave: after
         // a second no Android refuses without showing anything, within a few
@@ -677,6 +711,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
         askedFromButton = false
     }
     fun askLocation() {
+        locating = true
         askedAt = System.currentTimeMillis()
         ask.launch(LOCATION)
     }
@@ -861,6 +896,9 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
     // Dam square, the iPhone's first-launch-anywhere default (ContentView.origin).
     val fix = rememberFix(granted && fixedAt == null)
     LaunchedEffect(fix) { fix?.let { here = it } }
+    LaunchedEffect(granted, fix?.let { app.ancienttrees.account.Push.rough(it.lat, it.lng) }) {
+        app.ancienttrees.account.Push.here(context, account, granted, fix?.let { it.lat to it.lng })
+    }
     // A TREE OPENED (TreeDetail.swift's .task): `near` is within 25 km of the last
     // fix, yes, no or unknown, never the fix itself; a tree of your own is "own".
     fun nearOf(lat: Double, lng: Double): String =
@@ -989,6 +1027,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
         signIn = { asking = true },
         editProfile = { routes.editProfile = true },
         openPrivacy = { routes.openPrivacy() },
+        openNotifications = { routes.openNotifications() },
         signedOut = { routes.clear() },
         signInForFeedback = { signInReason = app.ancienttrees.ui.SignInReason.Feedback; asking = true },
         args = launch.args,
@@ -1709,6 +1748,11 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
         ) { app.ancienttrees.ui.SignInWall(account) }
         // The root's two questions (ContentView.swift): which maps app, and the review ask.
         app.ancienttrees.ui.DirectionsAskHost()
+        app.ancienttrees.ui.PushHost(
+            account, signedIn,
+            signedOut = account.state !is SignIn.SignedIn && account.state !is SignIn.Checking,
+            busy = collectStart != null || asking || walled || showingCover || locating, args = launch.args,
+        )
         app.ancienttrees.ui.ReviewAskHost(review, launch.args) { feedbackFromReview = true }
         app.ancienttrees.ui.LingeringIf(feedbackFromReview) {
             app.ancienttrees.ui.ContributeSheet(

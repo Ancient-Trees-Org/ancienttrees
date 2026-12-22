@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Notifications (ui/NotificationSettings.kt, account/Push.kt); the iPhone's words (Kit/Push.swift). -->
+<resources>
+    <string name="push_title">Notifications</string>
+    <string name="push_yours">Your trees and photos</string>
+    <string name="push_saved">Saved trees</string>
+    <string name="push_following">Following</string>
+    <string name="push_trees">Tree suggestions</string>
+    <string name="push_off">Notifications are off</string>
+    <string name="push_turn_on">Turn on notifications</string>
+    <string name="push_ask_title">News about your trees</string>
+    <string name="push_ask_message">Hear about a special tree near you, a new photo or a like.</string>
+    <string name="push_ask_plain">Hear when your tree is on the map, or when somebody likes your photo.</string>
+    <string name="push_continue">Continue</string>
+    <string name="push_sample_title">Most elms died. This one didn\'t</string>
+    <string name="push_sample_body">The Lewisham Elm, in London. Have you seen it?</string>
+    <string name="push_sample_own_title">Your tree is on the map</string>
+    <string name="push_sample_own_body">The old oak by the church</string>
+    <string name="push_sample_now">now</string>
+    <string name="perm_push_title">Turn on notifications in Settings</string>
+    <string name="perm_push_body">Open Settings and turn on notifications.</string>
+    <string name="perm_push_path">Settings › Apps › Ancient Trees › Notifications</string>
+</resources>

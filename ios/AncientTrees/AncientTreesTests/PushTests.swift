@@ -1,0 +1,67 @@
+// Where a tapped notification goes, and what the app reads from push_state().
+import XCTest
+@testable import AncientTrees
+
+final class PushTests: XCTestCase {
+    private let lookup = WebLink.Lookup(treeId: { $0 == "/lisbon/the-weeping-cedar" ? "lis_001" : nil },
+                                        isCity: { $0 == "lisbon" }, countryName: { _ in nil }, speciesName: { _ in nil })
+
+    func testATapOpensWhatItIsAbout() {
+        XCTAssertEqual(Push.route("/lisbon/the-weeping-cedar", lookup: lookup), .tree("lis_001"))
+        XCTAssertEqual(Push.route("/activity", lookup: lookup), .activity)
+        XCTAssertEqual(Push.route("/visitors", lookup: lookup), .visitors)
+        // An app-only tree: the city map with its card on the web, its page here.
+        XCTAssertEqual(Push.route("/lisbon#tree=lis_044", lookup: lookup), .tree("lis_044"))
+    }
+
+    /// A tree the phone has not heard of is nil, never its city: the app then
+    /// asks for the new list, and only then falls back to Activity.
+    func testAnUnknownTreeIsNotItsCity() {
+        XCTAssertNil(Push.route("/lisbon/brand-new-oak", lookup: lookup))
+        XCTAssertNil(Push.route("", lookup: lookup))
+        // Several new trees at once name their place.
+        XCTAssertEqual(Push.route("/lisbon", lookup: lookup), .city("lisbon"))
+    }
+
+    /// About ten kilometres, also south and west.
+    func testOnlyARoughPlaceLeavesThePhone() {
+        let a = Push.rough((52.21234, 5.28765)), b = Push.rough((-33.86882, -70.66931))
+        XCTAssertEqual([a.lat, a.lng, b.lat, b.lng], [52.2, 5.3, -33.9, -70.7])
+    }
+
+    func testTheServersAnswer() {
+        let got = Push.parse(["tree_live": true, "reactions": false, "ask": true])
+        XCTAssertEqual(got.on, [.tree_live: true, .reactions: false, .followers: true, .following: true,
+                                .saved_photo: true, .nearby: true])
+        XCTAssertTrue(got.ask)
+        XCTAssertFalse(Push.parse([:]).ask, "silence is not leave to ask")
+    }
+
+    /// Four switches for six columns: none forgotten, none twice.
+    func testEveryKindHasOneSwitch() {
+        XCTAssertEqual(Push.Topic.allCases.flatMap(\.kinds).map(\.rawValue).sorted(), Push.Kind.allCases.map(\.rawValue).sorted())
+    }
+
+    /// "Tree suggestions" only for who gets them (push_send.py hears_trees, held_out, tree_langs).
+    func testOnlyWhoHearsAboutTreesSeesTheirSwitch() {
+        XCTAssertTrue(Push.hearsTrees(-1, held: false, share: 0, langs: ["en"], lang: "en-GB"))
+        XCTAssertTrue(Push.hearsTrees(9, held: false, share: 10, langs: ["en"], lang: "en"))
+        XCTAssertFalse(Push.hearsTrees(10, held: false, share: 10, langs: ["en"], lang: "en"))
+        XCTAssertFalse(Push.hearsTrees(9, held: true, share: 10, langs: ["en"], lang: "en"))
+        XCTAssertFalse(Push.hearsTrees(9, held: false, share: 10, langs: ["en"], lang: "nl"))
+        XCTAssertFalse(Push.hearsTrees(100, held: false, share: 100, langs: ["en"], lang: "en"), "not known yet")
+        XCTAssertTrue(Push.parse(["held": true]).held)
+        XCTAssertFalse(Push.parse([:]).held)
+    }
+
+    /// Opened for a few first: ours at 0, nobody before the server gave a number.
+    func testAShareOfAccounts() {
+        XCTAssertEqual(Push.parse(["bucket": 7]).bucket, 7)
+        XCTAssertTrue(Push.within(-1, 0))
+        XCTAssertFalse(Push.within(0, 0))
+        XCTAssertTrue(Push.within(4, 5))
+        XCTAssertFalse(Push.within(5, 5))
+        XCTAssertTrue(Push.within(99, 100))
+        XCTAssertFalse(Push.within(Push.parse([:]).bucket, 100))
+    }
+}

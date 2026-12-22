@@ -28,6 +28,10 @@ class ProfileRoutes(args: List<String>, private val nav: Nav) {
             if (nav.top != Page.Settings) nav.push(Page.Settings)
             nav.push(Page.Privacy)
         }
+        if ("-notifications" in args) {
+            if (nav.top != Page.Settings) nav.push(Page.Settings)
+            nav.push(Page.Notifications)
+        }
         if ("-people" in args) nav.push(Page.People(PeopleSource.SEARCH))
         // Your own two lists with their search field (2026-11-30; ContentView's -open=following:me).
         if ("-open=following:me" in args) nav.push(Page.People(PeopleSource.FOLLOWING))
@@ -39,6 +43,7 @@ class ProfileRoutes(args: List<String>, private val nav: Nav) {
     val showing: Boolean get() = nav.top?.isProfile == true
     fun openSettings() = nav.push(Page.Settings)
     fun openPrivacy() = nav.push(Page.Privacy)
+    fun openNotifications() = nav.push(Page.Notifications)
     fun openPeople(source: PeopleSource, owner: String? = null) = nav.push(Page.People(source, owner))
     /** Who is signed in, the server's session (set by MainActivity). */
     var me: () -> String? = { null }
@@ -70,6 +75,7 @@ fun ProfilePageScreen(page: Page, routes: ProfileRoutes, settings: SettingsHost,
             editName = { routes.editProfile = true },
             openPerson = { routes.openPersonAsOthers(it) },
         )
+        Page.Notifications -> NotificationSettingsScreen(settings.account, onBack = { routes.back() })
         is Page.People -> FindPeopleScreen(people, page.source, page.owner, onBack = { routes.back() })
         is Page.Person -> PersonProfileScreen(people, page.userId, onBack = { routes.back() })
         else -> Unit

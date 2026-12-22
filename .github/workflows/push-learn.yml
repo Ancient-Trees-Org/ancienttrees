@@ -1,0 +1,35 @@
+name: Learn from tree notifications
+
+# Weekly, Monday morning: scripts/push_learn.py reads counts only (push_sent, the
+# taps in PostHog, the switches) and may brake tree messages for everybody or move
+# the better form to 9 in 10. It never raises the share of accounts, the rhythm,
+# the texts or a language: those it proposes in one line in the digest. This log
+# is public: it prints counts and its one line, nothing per person.
+# A dropped run (GitHub's cron under load) waits for the next week; nothing breaks.
+
+on:
+  schedule:
+    - cron: "17 6 * * 1"
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: push-send
+  cancel-in-progress: false
+
+jobs:
+  learn:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Measure and act
+        env:
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+          POSTHOG_READ_KEY: ${{ secrets.POSTHOG_READ_KEY }}
+        run: |
+          python3 scripts/push_learn.py

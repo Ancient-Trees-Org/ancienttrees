@@ -10,6 +10,9 @@ import UIKit
 
 @main
 struct AncientTreesApp: App {
+    /// Apple's device token and a tapped notification (Kit/Push.swift).
+    @UIApplicationDelegateAdaptor(PushDelegate.self) private var pushDelegate
+
     /// Somewhere for photographs to live, set before the first request rather
     /// than on the first view. It is two object allocations and cannot hang,
     /// which is the whole reason anything else was moved out of here.

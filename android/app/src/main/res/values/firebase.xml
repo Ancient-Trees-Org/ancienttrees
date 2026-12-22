@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The Firebase project that delivers notifications (Hidde, 2026-12-17: "Ja, via
+     Google"). The four values its console shows for app.ancienttrees.map; they are in
+     every Android app that uses Firebase and are no secret. Empty: no Firebase at all,
+     and the app never offers notifications (account/Push.kt `available`). -->
+<resources>
+    <string name="google_app_id" translatable="false">1:879744331150:android:cb45226f220671f3cac8df</string>
+    <string name="gcm_defaultSenderId" translatable="false">879744331150</string>
+    <string name="google_api_key" translatable="false">AIzaSyBO8Hgbbmz6O6c4x-FUarE527dfit1NAtA</string>
+    <string name="project_id" translatable="false">ancient-trees-515618</string>
+</resources>

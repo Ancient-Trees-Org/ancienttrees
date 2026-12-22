@@ -53,6 +53,7 @@ object TreeSource {
         }
         Page.Settings -> "settings"
         Page.Privacy -> "privacy"
+        Page.Notifications -> "notifications"
     }
 
     /** The tab's name as the iPhone writes it (ContentView.treePage). */

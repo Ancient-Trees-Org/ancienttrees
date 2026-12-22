@@ -71,6 +71,7 @@ facts the manifest states, so the two cannot drift:
 | Crash Data | Yes | **No** | No | App Functionality |
 | Performance Data | Yes | **No** | No | App Functionality |
 | Precise Location | Yes | Yes | No | App Functionality |
+| Coarse Location (from the build that carries notifications: one rough place for "Trees nearby") | Yes | Yes | No | App Functionality |
 
 **The last two rows of this table were wrong until 2026-08-28 and are the
 reason to distrust a table that nobody re-reads.** They said location is never
@@ -87,7 +88,8 @@ the sightings bucket is private and no policy anywhere lets one account read
 another's. **Precise Location** is the coordinate saved WITH a tree you record,
 not a stream: one per tree, at the moment you record it, and only once you have
 signed in. The map's own reading of where you are, which opens it on the trees
-near you, is still never sent and is still not declared.
+near you, is not sent, except rounded to about ten kilometres for "Trees nearby"
+(supabase/push.sql, Hidde 2026-12-18): that is the **Coarse Location** row.
 
 Two answers that are easy to get wrong and both matter: **Tracking is No
 everywhere**, because nothing here is shared with a data broker or joined to

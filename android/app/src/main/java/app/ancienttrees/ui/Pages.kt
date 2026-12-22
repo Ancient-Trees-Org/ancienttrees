@@ -65,11 +65,12 @@ sealed class Page {
     data class Discover(val page: DiscoverPage) : Page()
     data object Settings : Page()
     data object Privacy : Page()
+    data object Notifications : Page()
     /** owner: whose list; null is yours (People.swift owner, 2026-11-22). */
     data class People(val source: PeopleSource, val owner: String? = null) : Page()
     data class Person(val userId: String) : Page()
 
-    val isProfile: Boolean get() = this is Settings || this is Privacy || this is People || this is Person
+    val isProfile: Boolean get() = this is Settings || this is Privacy || this is Notifications || this is People || this is Person
 }
 
 /** One push. Its own identity, so the same tree pushed twice is two pages. */
@@ -139,6 +140,7 @@ internal fun encodePage(p: Page): String? = when (p) {
     is Page.TreeMap -> "treemap$PART_SEP${p.id}"
     is Page.Settings -> "settings"
     is Page.Privacy -> "privacy"
+    is Page.Notifications -> "notifications"
     is Page.Person -> "person$PART_SEP${p.userId}"
     is Page.People -> "people$PART_SEP${p.source.name}$PART_SEP${p.owner.orEmpty()}"
     is Page.Discover -> when (val d = p.page) {
@@ -161,6 +163,7 @@ internal fun decodePage(s: String): Page? {
         "treemap" -> arg.takeIf { it.isNotEmpty() }?.let { Page.TreeMap(it) }
         "settings" -> Page.Settings
         "privacy" -> Page.Privacy
+        "notifications" -> Page.Notifications
         "person" -> arg.takeIf { it.isNotEmpty() }?.let { Page.Person(it) }
         "people" -> runCatching { PeopleSource.valueOf(arg) }.getOrNull()
             ?.let { Page.People(it, parts.getOrNull(2)?.takeIf { o -> o.isNotEmpty() }) }

@@ -55,43 +55,43 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Damit die Karte bei den bemerkenswerten alten Bäumen in deiner Nähe öffnet. Die Orientierung geschieht auf dem Telefon; ein Standort wird nur gesendet, wenn du selbst einen Baum erfasst, und mit diesem Eintrag gespeichert."
+            "value": "Damit die Karte bei den bemerkenswerten alten Bäumen in deiner Nähe öffnet. Ein Standort wird nur gesendet, wenn du selbst einen Baum erfasst, und auf etwa 10 km gerundet für Mitteilungen über Bäume in der Nähe, wenn du sie einschaltest."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Para que el mapa se abra en los árboles antiguos notables más cercanos a ti. Orientarte ocurre en el teléfono; solo se envía una posición cuando registras tú un árbol, guardada con ese registro."
+            "value": "Para que el mapa se abra en los árboles antiguos notables más cercanos a ti. Solo se envía una posición cuando registras tú un árbol y, redondeada a unos 10 km, para las notificaciones sobre árboles cercanos si las activas."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pour que la carte s'ouvre sur les vieux arbres remarquables les plus proches de toi. L'orientation se fait sur le téléphone ; une position n'est envoyée que lorsque tu enregistres toi-même un arbre, avec cet enregistrement."
+            "value": "Pour que la carte s'ouvre sur les vieux arbres remarquables les plus proches de toi. Une position n'est envoyée que lorsque tu enregistres toi-même un arbre et, arrondie à environ 10 km, pour les notifications sur les arbres à proximité si tu les actives."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Perché la mappa si apra sugli alberi antichi straordinari più vicini a te. L'orientamento avviene sul telefono; una posizione viene inviata solo quando registri tu un albero, salvata con quella registrazione."
+            "value": "Perché la mappa si apra sugli alberi antichi straordinari più vicini a te. Una posizione viene inviata solo quando registri tu un albero e, arrotondata a circa 10 km, per le notifiche sugli alberi nelle vicinanze se le attivi."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "近くにある見事な古木から地図を開くために使います。道案内は端末の中で行われ、位置情報は自分で木を記録したときだけ、その記録と一緒に送信されます。"
+            "value": "近くにある見事な古木から地図を開くために使います。位置情報が送信されるのは、自分で木を記録したときと、近くの木の通知をオンにした場合だけです。通知用の位置は約10km単位に丸められます。"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zodat de kaart opent bij de bijzondere oude bomen het dichtst bij jou. De weg vinden gebeurt op de telefoon; een positie wordt alleen verstuurd als je zelf een boom vastlegt, en wordt bij die boom bewaard."
+            "value": "Zodat de kaart opent bij de bijzondere oude bomen het dichtst bij jou. Een positie wordt alleen verstuurd als je zelf een boom vastlegt en, afgerond op zo'n 10 km, voor meldingen over bomen in de buurt als je die aanzet."
           }
         },
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "Para que o mapa abra nas árvores antigas notáveis mais perto de ti. A orientação acontece no telemóvel; uma posição só é enviada quando registas tu uma árvore, guardada com esse registo."
+            "value": "Para que o mapa abra nas árvores antigas notáveis mais perto de ti. Uma posição só é enviada quando registas tu uma árvore e, arredondada a cerca de 10 km, para as notificações sobre árvores por perto, se as ativares."
           }
         }
       }

@@ -46,6 +46,18 @@ public final class AppSwitches {
     /// table that keeps it exists (supabase/mail-consent.sql). -mailbox shows it.
     public private(set) var mailConsent = ProcessInfo.processInfo.arguments.contains("-mailbox")
 
+    /// NOTIFICATIONS (Kit/Push.swift): OFF until the feed says `"push": true`,
+    /// because nobody may be asked before the table and Apple's key are there
+    /// (supabase/push.sql). -push shows them.
+    private(set) var push = Push.forced
+    /// push_share: how many accounts in a hundred have them, 0 to 100 (Hidde, 2026-12-21:
+    /// "kunnen we voor kleine percentages openzetten"). Which ones: Push.open.
+    private(set) var pushShare = 0
+    /// push_trees_share and push_trees_langs: who also hears about trees to visit, and so
+    /// sees "Tree suggestions" (Hidde, 2026-12-22: "deze boom dingen eerst testen"; Push.trees).
+    private(set) var pushTreesShare = 0
+    private(set) var pushTreesLangs = ["en"]
+
     /// How many digits the code in the sign-in mail has ("code_length" in the feed):
     /// the one at which the field sends by itself. Eight until the feed says six.
     public private(set) var codeLength = 8
@@ -77,6 +89,10 @@ public final class AppSwitches {
               let s = j["switches"] as? [String: Any] else { return }
         plusAsk = (s["plus_ask"] as? Bool) ?? true
         mailConsent = ProcessInfo.processInfo.arguments.contains("-mailbox") || ((s["mail_consent"] as? Bool) ?? false)
+        push = Push.forced || ((s["push"] as? Bool) ?? false)
+        pushShare = (s["push_share"] as? Int) ?? 0
+        pushTreesShare = (s["push_trees_share"] as? Int) ?? 0
+        pushTreesLangs = (s["push_trees_langs"] as? [String]) ?? ["en"]
         codeLength = Self.codeLength(feed: s["code_length"])
         appleSheet = Self.appleSheet(feed: s["apple_sheet"], args: ProcessInfo.processInfo.arguments)
         if Self.wallForced {

@@ -80,7 +80,9 @@ struct ProfileView: View {
     @State private var editingProfile = false
     /// Privacy settings, pushed from its row (-privacy opens it for the sweep).
     @State private var showingPrivacy = false
-    /// The Email group's two switches (Kit/MailConsent.swift).
+    /// Notifications, pushed from its row (-notifications opens it for the sweep).
+    @State private var showingNotifications = false
+    /// Whether the mail switches exist for this account (Kit/MailConsent.swift).
     private var mail: MailConsent { MailConsent.shared }
     /// Same debug scaffolding as -contribute and -feedback: the sweep cannot
     /// tap, so every screen needs an argument or it ships unlooked-at.
@@ -108,7 +110,6 @@ struct ProfileView: View {
                 // any app that HAS an upgrade; ours is a promise, and a promise
                 // belongs in a settings row.
                 settingsCard
-                emailCard
                 helpCard
                 aboutCard
                 accountCard
@@ -120,7 +121,7 @@ struct ProfileView: View {
             .padding(.horizontal, 16).padding(.top, 6)
         }
         .brandGround()
-        // The Email group asks the server each time Settings opens or the
+        // The mail switches ask the server each time Settings opens or the
         // account changes; signed out it forgets what it held.
         .task(id: account.isSignedIn) { await mail.load(account) }
         // A BAR, so there is a way back (Hidde, 2026-08-26: "als je op
@@ -138,6 +139,14 @@ struct ProfileView: View {
         // source scan, scripts/test_pushed_pages_get_stores.py, 2026-12-06.
         .navigationDestination(isPresented: $showingPrivacy) {
             PrivacySettingsView()
+                .environment(saved).environment(account).environment(navigator)
+                .environment(units).environment(appearance).environment(moderation)
+                .environment(sightings).environment(profiles)
+                .environment(\.locationState, location)
+        }
+        .launchSheet("-notifications", isPresented: $showingNotifications)
+        .navigationDestination(isPresented: $showingNotifications) {
+            NotificationSettingsView()
                 .environment(saved).environment(account).environment(navigator)
                 .environment(units).environment(appearance).environment(moderation)
                 .environment(sightings).environment(profiles)
@@ -377,6 +386,27 @@ struct ProfileView: View {
                 }
                 .buttonStyle(.plain)
                 .accessibilityIdentifier("profile-location")
+                // NOTIFICATIONS, the phone's and the mail's on one page (Hidde,
+                // 2026-12-17: "een notificatie knop ... waar zowel al deze instellingen
+                // als de mail in staat"; komoot, Strava and Airbnb;
+                // NotificationSettings.swift). No On or Off here: one of the two can be
+                // off while the other is on.
+                if account.isSignedIn, Push.shared.open || mail.weekly != nil {
+                    Divider().padding(.leading, 48)
+                    Button { showingNotifications = true } label: {
+                        HStack(spacing: 12) {
+                            Image(systemName: "bell").frame(width: 20).foregroundStyle(Brand.moss)
+                            Text("Notifications").font(.callout).foregroundStyle(Brand.ink)
+                            Spacer()
+                            Image(systemName: "chevron.right")
+                                .font(.caption2).foregroundStyle(Brand.inkSoft)
+                        }
+                        .padding(.horizontal, 16).frame(height: 48)
+                        .contentShape(.rect)
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityIdentifier("profile-notifications")
+                }
                 // PRIVACY SETTINGS, one row among the others with its own
                 // screen (PrivacySettings.swift), as AllTrails keeps it
                 // (Hidde, 2026-10-19). Only once the server has said whether
@@ -415,45 +445,6 @@ struct ProfileView: View {
             }
             .brandCard()
         }
-    }
-
-    // MARK: - email
-
-    /// EMAIL, two switches (Hidde, 2026-12-08, "Ja, bouw het"; komoot's
-    /// Settings > Notifications, one switch per kind of mail). Both start off;
-    /// the box at sign-up turns both on (MailConsent.swift). Only signed in, and
-    /// only once the server answered, so a database without the table costs the
-    /// group and nothing else.
-    @ViewBuilder private var emailCard: some View {
-        if account.isSignedIn, let weekly = mail.weekly, let product = mail.product {
-            VStack(alignment: .leading, spacing: 8) {
-                Text("Email").font(.eyebrow).textCase(.uppercase)
-                    .foregroundStyle(Brand.inkSoft).tracking(0.8)
-                VStack(spacing: 0) {
-                    mailRow(String(localized: "Weekly tree mail"), "envelope", on: weekly, id: "profile-mail-weekly") { on in
-                        Task { await mail.set(weekly: on, where: "ios-settings", words: String(localized: "Weekly tree mail"), account: account) }
-                    }
-                    Divider().padding(.leading, 48)
-                    mailRow(String(localized: "Product updates"), "megaphone", on: product, id: "profile-mail-product") { on in
-                        Task { await mail.set(product: on, where: "ios-settings", words: String(localized: "Product updates"), account: account) }
-                    }
-                }
-                .brandCard()
-            }
-        }
-    }
-
-    private func mailRow(_ title: String, _ symbol: String, on: Bool, id: String,
-                         change: @escaping (Bool) -> Void) -> some View {
-        Toggle(isOn: Binding(get: { on }, set: change)) {
-            HStack(spacing: 12) {
-                Image(systemName: symbol).frame(width: 20).foregroundStyle(Brand.moss)
-                Text(title).font(.callout).foregroundStyle(Brand.ink)
-            }
-        }
-        .tint(Brand.moss)
-        .padding(.horizontal, 16).frame(height: 48)
-        .accessibilityIdentifier(id)
     }
 
     // MARK: - help

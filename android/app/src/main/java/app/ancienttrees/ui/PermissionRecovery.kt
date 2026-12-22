@@ -18,7 +18,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import app.ancienttrees.R
 
-enum class Permission { LOCATION, CAMERA, PHOTOS }
+enum class Permission { LOCATION, CAMERA, PHOTOS, NOTIFICATIONS }
 
 @Composable
 fun PermissionRecovery(permission: Permission, onDismiss: () -> Unit, onDecline: (() -> Unit)? = null) {
@@ -27,25 +27,30 @@ fun PermissionRecovery(permission: Permission, onDismiss: () -> Unit, onDecline:
         Permission.LOCATION -> listOf(R.string.perm_loc_title, R.string.perm_loc_body, R.string.perm_loc_decline, R.string.perm_loc_path)
         Permission.CAMERA -> listOf(R.string.perm_cam_title, R.string.perm_cam_body, R.string.perm_cam_decline, R.string.perm_cam_path)
         Permission.PHOTOS -> listOf(R.string.perm_photos_title, R.string.perm_photos_body, R.string.perm_photos_decline, R.string.perm_photos_path)
+        // No second button, as on the iPhone (Hidde, 2026-12-18): swipe it away.
+        Permission.NOTIFICATIONS -> listOf(R.string.perm_push_title, R.string.perm_push_body, null, R.string.perm_push_path)
     }
     BrandSheet(
-        title = stringResource(title),
-        message = stringResource(body),
+        title = stringResource(title!!),
+        message = stringResource(body!!),
         icon = when (permission) {
             Permission.LOCATION -> Sym.NearMe
             Permission.CAMERA -> Sym.PhotoCamera
             Permission.PHOTOS -> Sym.Image
+            Permission.NOTIFICATIONS -> Sym.Bell
         },
-        footnote = stringResource(path),
+        footnote = stringResource(path!!),
         onDismiss = onDismiss,
-        buttons = listOf(
-            SheetButton(stringResource(R.string.perm_open_settings), SheetKind.PRIMARY) {
-                openAppSettings(context)
+        buttons = listOfNotNull(
+            SheetButton(stringResource(R.string.perm_open_settings), SheetKind.PRIMARY, tag = "permission-open-settings") {
+                if (permission == Permission.NOTIFICATIONS) openPushSettings(context) else openAppSettings(context)
                 onDismiss()
             },
-            SheetButton(stringResource(decline), SheetKind.QUIET) {
-                onDismiss()
-                onDecline?.invoke()
+            decline?.let {
+                SheetButton(stringResource(it), SheetKind.QUIET) {
+                    onDismiss()
+                    onDecline?.invoke()
+                }
             },
         ),
     )

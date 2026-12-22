@@ -1,6 +1,9 @@
 {
   "_note": "Read by scripts/privacycheck.py. Every file in supabase/ names the phrase on site/src/pages/privacy.astro that tells a reader about it, or why it holds no personal data. Every service names itself; its name must appear on the privacy page. A new table or service joins this file and the privacy page in the same commit (compliance audit, 2026-11-10).",
   "tables": {
+    "push.sql": {
+      "phrase": "the code Apple or Google gives your phone"
+    },
     "search-places.sql": {
       "exempt": "holds towns, regions, countries and postcodes from GeoNames and nothing about a person; what somebody types is read by the function to answer and never stored"
     },
@@ -206,8 +209,8 @@
   "services": {
     "Supabase": "accounts and everything stored with them; since 2026-12-09 also the public bucket photos, which every visitor loads the photographs from (scripts/photo_bucket.py)",
     "PostHog": "app use and app crash reports (Kit/CrashReporter.swift, account/CrashReporter.kt, since 2026-11-16); free plan, events kept one year (Hidde, 2026-11-10); a paid plan changes the retention and the privacy page with it",
-    "Google": "Analytics after consent, sign-in with Google, the mail inbox; the on-device translation model on Android (ML Kit, 2026-12-04), which may send Google anonymous performance figures, never the text",
-    "Apple": "sign-in with Apple, MetricKit crash reports",
+    "Google": "Analytics after consent, sign-in with Google, the mail inbox; the on-device translation model on Android (ML Kit, 2026-12-04), which may send Google anonymous performance figures, never the text; delivers notifications on Android (Firebase Cloud Messaging, only its messaging library, no Analytics; Hidde, 2026-12-17, \"Ja, via Google\")",
+    "Apple": "sign-in with Apple, MetricKit crash reports; delivers notifications on iPhone (APNs)",
     "Resend": "outgoing mail (scripts/mailer.py)",
     "ImprovMX": "forwarding info@ to the inbox",
     "GitHub": "site hosting (GitHub Pages) and the encrypted weekly backup (db-backup.yml)",

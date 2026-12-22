@@ -295,6 +295,9 @@ def screens(sub):
         # unseen, and the half nobody looks at is the half with the account in
         # it.
         ("profile-signed-in", ["-tab=2", "-settings", "-signed-in", "-ambassador=Paris"], 6),
+        # Notifications (2026-12-17): the page in Settings and our question.
+        ("notifications", ["-tab=2", "-settings", "-notifications", "-signed-in", "-push", "-push-trees", "-mailbox"], 6),
+        ("push-ask",      ["-tab=0", "-signed-in", "-push", "-pushask"], 6),
         ("tree",          ["-tab=0", f'-open=tree:{sub["tree"]}'], 6),
         ("tree-nophoto",  ["-tab=0", f'-open=tree:{sub["tree_nophoto"]}'], 5),
         # A city opens on its map since 2026-10-17, so "city" is the map page

@@ -1194,6 +1194,25 @@ def check_ambassador_requests_reach_hidde():
     return []
 
 
+def check_notifications_say_what_is_true():
+    """A notification cannot be taken back, so what sends them is tested on every
+    push (Hidde, 2026-12-21: "gaan we echt gekke dingen doen"): the caps, the
+    quiet night, the switch, who is told what (scripts/test_push_send.py), the
+    choice and the words in eight languages (scripts/test_push_trees.py), and
+    each tree's lines. No network. Removing this check needs Hidde."""
+    import subprocess
+    root = Path(__file__).resolve().parent.parent
+    out = []
+    for t in ("test_push_send.py", "test_push_trees.py", "test_push_learn.py"):  # the last: the brake (2026-12-21)
+        r = subprocess.run([sys.executable, str(root / "scripts" / t)], capture_output=True,
+                           text=True, cwd=root, timeout=120)
+        if r.returncode:
+            out.append("scripts/%s fails: %s" % (t, (r.stdout + r.stderr).strip().splitlines()[-1:]))
+    sys.path.insert(0, str(root / "scripts"))
+    import push_trees
+    return out + push_trees.faults()
+
+
 def check_nothing_mailed_is_lost():
     """What people mail us is never lost: every mailed photo gets an outcome
     per file, and their newest mail is not counted as answered by a reply of
@@ -6641,6 +6660,7 @@ def main():
         check_the_privacy_page_names_what_we_store,
         check_a_given_photo_records_the_yes,
         check_nothing_mailed_is_lost,
+        check_notifications_say_what_is_true,
         check_a_readers_lead_is_never_lost,
         check_a_replaced_lead_is_the_same_tree,
         check_a_new_photo_is_the_same_trunk,

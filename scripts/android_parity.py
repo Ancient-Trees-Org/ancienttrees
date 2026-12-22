@@ -65,7 +65,7 @@ PORTED = ["map", "map-full", "map-bar", "map-pin", "search", "tree", "tree-nopho
           "profile-edit", "signin-email", "refused", "people", "early-adopter", "early-adopter-sheet",
           "collect-intro", "collect-away", "collect-place", "collect-identify", "collect-ticked", "collect-voted",
           "collect-compare", "collect-describe", "city", "city-map-full", "place-pin", "species", "collection", "visitors", "species-pick",
-          "directions", "review-ask", "contribute", "feedback"]
+          "directions", "review-ask", "contribute", "feedback", "notifications", "push-ask"]
 
 
 def run(cmd, **kw):
