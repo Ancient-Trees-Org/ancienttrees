@@ -2429,6 +2429,22 @@
     "species": "Strangler Fig"
    }
   },
+  "5000b836-b861-4999-9519-bd9ca7a7a40b": {
+   "seen_at": "2026-12-22T15:27:31",
+   "tree": "madrid/mad_021",
+   "values": {
+    "age": null,
+    "girth_cm": 300,
+    "lat": 40.435603,
+    "lng": -3.721992,
+    "months": [
+     12
+    ],
+    "name": "Ginko Biloba",
+    "note": null,
+    "species": "Ginkgo"
+   }
+  },
   "5165818a-99c9-43d2-b0d8-b16d139bba71": {
    "seen_at": "2026-12-19T15:54:44",
    "tree": "pfungstadt/pfu_001",
