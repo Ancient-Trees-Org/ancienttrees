@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-22 night window, fourth attempt: nothing to ship
+
+Same state: no claims, 0 READY, pending list is stale files and id clashes (taiwan a28_001 is a duplicate of alh_002; wexford wxf_001 alone, under the six-candidate floor). iOS 12-21 23:27 failure is runner capacity ("job was not acquired by Runner of type hosted"; test and floor-look never started, look and floor passed), not code. `gh run rerun --failed` is refused to this token (Resource not accessible by integration), so a session or the next scheduled run clears it. Perth count bug still waits on the reader.
+
 ## 2026-12-22 night window, third attempt: nothing new
 
 Same findings as the second attempt (no claims, 0 READY, stale research files only, iOS 12-21 run cancelled not failed, Perth bug waits on the reader). Shipped nothing.
