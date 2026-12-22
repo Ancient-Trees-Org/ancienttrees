@@ -21,4 +21,5 @@
     <string name="board_body">Vê em que lugar estás.</string>
     <string name="board_world">No mundo</string>
     <string name="board_country">O teu país</string>
+    <string name="stats_not_yet">Ainda não coletada</string>
 </resources>

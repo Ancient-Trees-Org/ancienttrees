@@ -51,7 +51,7 @@ const COUNTS = [
           <li><Fragment set:html={icon("globe-hemisphere-east", "bold", "ic")} /><b>Worldwide</b><i aria-hidden="true">#00</i></li>
           <li><span id="ps-land-flag"><Fragment set:html={icon("flag", "bold", "ic")} /></span><b id="ps-land">Your country</b><i aria-hidden="true">#00</i></li>
         </ul>
-        <button type="button" class="sheet-b sheet-b--primary" id="ps-tell">Tell me when it's here</button>
+        <button type="button" class="ps-all" id="ps-tell">Tell me when it's here</button>
         <p class="ps-listed" id="ps-listed" role="status" hidden><Fragment set:html={icon("check", "bold", "ic")} />You're on the list</p>
       </div>
     )}
@@ -107,15 +107,22 @@ const COUNTS = [
   .ps-grid li { position: relative; display: flex; flex-direction: column; align-items: center; gap: 6px; min-width: 0; font-size: 12px; line-height: 1.25; text-align: center; color: var(--ink-mid); overflow-wrap: break-word; }
   .ps-grid .ps-flag { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 1px rgba(0,0,0,.08); }
   .ps-grid .ps-pic { width: 68px; height: 68px; border-radius: 50%; }
+  .ps-five { grid-template-columns: repeat(5, minmax(0, 1fr)); row-gap: 12px; }
+  .ps-five li { font-size: 11px; }
+  .ps-five .ps-flag { width: 44px; height: 44px; }
+  .ps-tiny .ps-flag { width: 36px; height: 36px; }
+  .ps-not .ps-pic { filter: grayscale(1); opacity: .4; }
+  .ps-not > span:nth-child(2) { opacity: .7; }
+  .ps-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   .ps-grid em { position: absolute; top: -4px; left: calc(50% + 14px); min-width: 22px; height: 22px; box-sizing: border-box; padding: 0 6px; border-radius: 11px; background: var(--moss); color: #fff; font-size: 12px; font-style: normal; font-weight: 700; line-height: 22px; box-shadow: 0 0 0 2px #fff; }
-  .ps-all { display: block; min-height: 44px; margin: 4px 0 0; padding: 0; border: 0; background: none; font: inherit; font-size: 15px; font-weight: 600; color: var(--moss); cursor: pointer; }
+  .ps-all { display: block; min-height: 44px; margin: 4px 0 0; padding: 0; border: 0; background: none; font: inherit; font-size: 15px; text-align: left; font-weight: 600; color: var(--moss); cursor: pointer; }
   .ps-all[hidden] { display: none; }
   .ps-looks-li { display: flex; align-items: center; gap: 12px; padding: 14px; }
   .ps-looks-li > svg { flex: none; width: 32px; height: 32px; color: var(--moss); }
   .ps-board { margin-top: 20px; padding: 16px; border-radius: 14px; background: var(--moss-light); display: flex; flex-direction: column; gap: 12px; }
-  .ps-board-h { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+  .ps-board-h { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
   .ps-board-h h4 { margin: 0; font-size: 24px; }
-  .ps-board-h h4 + span { padding: 4px 10px; border-radius: 999px; background: var(--moss); color: #fff; font-size: 12px; font-weight: 600; white-space: nowrap; }
+  .ps-board-h h4 + span { padding: 4px 10px; border-radius: 999px; background: #fff; color: var(--moss); font-size: 12px; font-weight: 600; white-space: nowrap; }
   .ps-board p { margin: -8px 0 0; font-size: 15px; line-height: 1.4; color: var(--ink-mid); }
   .ps-ranks { list-style: none; margin: 0; padding: 0; border-radius: 12px; background: #fff; }
   .ps-ranks li { display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 8px 14px; box-sizing: border-box; }
@@ -127,5 +134,6 @@ const COUNTS = [
   .ps-ranks i { font-size: 22px; font-style: normal; font-weight: 700; color: var(--moss); filter: blur(6px); user-select: none; }
   .ps-board p.ps-listed { display: flex; align-items: center; gap: 6px; min-height: 44px; margin: 0; font-weight: 600; color: var(--moss); }
   .ps-board p.ps-listed[hidden] { display: none; }
+  .ps-board .ps-all { margin: 0; align-self: flex-start; }
   .ps-listed svg { width: 16px; height: 16px; }
 </style>

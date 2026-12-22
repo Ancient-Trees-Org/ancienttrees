@@ -37,4 +37,18 @@ struct ProfileStatsTests {
         #expect(PinStart.code(country: "Myanmar") == "MM")
         #expect(PinStart.code(country: "Atlantis") == nil)
     }
+    /// The grey species: common ones you do not have, most common first; never a
+    /// genus alone, never one without a photograph anywhere.
+    @Test @MainActor func theSpeciesStillToCollect() async throws {
+        let store = CatalogueStore()
+        await store.loadBundled()
+        let all = try #require(store.catalogue).trees
+        let oak = try #require(all.first { $0.commonName == "Pedunculate Oak" })
+        let grey = ProfileStats.missing(all, collected: ProfileStats.species([oak]))
+        let names = grey.map(\.name)
+        #expect(names.count > 40 && names.count < 250)
+        #expect(names.first == "London Plane" && !names.contains("Pedunculate Oak"))
+        #expect(!names.contains("Oak") && !names.contains("Mixed species") && !names.contains { $0.hasPrefix("Unknown") })
+        #expect(grey.allSatisfy { $0.trees.count >= 10 && $0.trees.contains { $0.photo != nil } })
+    }
 }

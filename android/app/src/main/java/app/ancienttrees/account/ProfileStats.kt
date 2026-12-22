@@ -46,7 +46,16 @@ data class ProfileStats(
                 .sortedWith(compareByDescending<Kind> { it.trees.size }.thenBy { it.name })
         fun countries(trees: List<Tree>): List<Kind> = kinds(trees) { it.country }
         /** "Unknown species" is not a species somebody collected. */
-        fun species(trees: List<Tree>): List<Kind> = kinds(trees) { if (it.commonName.startsWith("Unknown")) "" else it.commonName }
+        fun species(trees: List<Tree>): List<Kind> = kinds(trees) { if (it.commonName.startsWith("Unknown") || it.commonName == "Mixed species") "" else it.commonName }
+        /**
+         * The species still to collect, drawn grey, most common first: ten trees or
+         * more on the map, one with a photograph, never a genus alone (ProfileStats.swift missing).
+         */
+        fun missing(all: List<Tree>, collected: List<Kind>): List<Kind> {
+            val have = collected.map { it.name }.toSet()
+            return species(all.filter { "(" in it.species && " sp." !in it.species })
+                .filter { k -> k.trees.size >= 10 && k.name !in have && k.trees.any { it.photo != null } }
+        }
 
         /** The age the oldest is ranked by: the top of its range, else the bottom. */
         fun years(t: Tree): Int? = t.ageMax ?: t.ageMin

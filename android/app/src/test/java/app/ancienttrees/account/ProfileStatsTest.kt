@@ -29,4 +29,21 @@ class ProfileStatsTest {
         assertEquals("TR", app.ancienttrees.ui.PinStart.code("Turkey"))
         assertNull(app.ancienttrees.ui.PinStart.code("Atlantis"))
     }
+    private fun trees(n: Int, species: String, photo: Boolean = true) = (0 until n).map {
+        app.ancienttrees.feed.Tree(
+            id = "$species$it", name = "t", species = species, age = null, ageShort = null,
+            lat = 0.0, lng = 0.0, city = "C", citySlug = "c", country = "N",
+            neighbourhood = "", access = "", paidEntry = false, transport = "", story = "s",
+            storyLatin = emptyList(), howToRecognise = "", url = "/c/$it", precision = app.ancienttrees.feed.Precision.APPROXIMATE,
+            photo = if (photo) app.ancienttrees.feed.Photo("u", null, null, null, null, null, null, null, null, null) else null,
+            saves = 0, mini = false,
+        )
+    }
+    /** The grey species: common ones you do not have, most common first (ProfileStatsTests.swift). */
+    @Test fun theSpeciesStillToCollect() {
+        val oak = trees(20, "Pedunculate Oak (Quercus robur)")
+        val all = oak + trees(11, "European Yew (Taxus baccata)") + trees(15, "London Plane (Platanus x hispanica)") +
+            trees(30, "Oak (Quercus sp.)") + trees(9, "Ginkgo (Ginkgo biloba)") + trees(12, "Lime (Tilia cordata)", photo = false)
+        assertEquals(listOf("London Plane", "European Yew"), ProfileStats.missing(all, ProfileStats.species(oak.take(1))).map { it.name })
+    }
 }

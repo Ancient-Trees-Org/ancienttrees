@@ -21,4 +21,5 @@
     <string name="board_body">Découvrez votre rang.</string>
     <string name="board_world">Dans le monde</string>
     <string name="board_country">Votre pays</string>
+    <string name="stats_not_yet">Pas encore collectionné</string>
 </resources>

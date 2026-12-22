@@ -43,8 +43,10 @@ public enum DemoPeople {
     public static func stats(_ userId: String) -> ProfileStats? {
         // The fake session's account (Account.swift, -signed-in) is all zeros.
         guard on, userId == all[0].user_id || userId == "00000000-0000-0000-0000-000000000000" else { return nil }
+        // -lands=10: that many countries, for the size of the flags.
+        let lands = ProcessInfo.processInfo.arguments.first { $0.hasPrefix("-lands=") }.flatMap { Int($0.dropFirst(7)) }
         return ProfileStats(found: 1, photos: 6, collected: 4,
-                            trees: ["brn_001", "brn_002", "brn_008", "brn_005", "lon_002"],
+                            trees: lands.map { Array(["ame_008", "lon_002", "abh_001", "alv_001", "ant_001", "arz_001", "asg_001", "bcn_003", "agm_001", "abq_001", "seo_001", "rey_001", "cre_001", "csg_001"].prefix($0)) } ?? ["brn_001", "brn_002", "brn_008", "brn_005", "lon_002"],
                             popular: .init(tree: "lon_002", photo: "https://caimvxiyrtifilimlkqw.supabase.co/storage/v1/object/public/photos/lon_002-the-royal-oak-13cd8329-800.jpg", hearts: 4),
                             ambassador: [.init(place: "Amsterdam", since: "2026-10-18")])
     }

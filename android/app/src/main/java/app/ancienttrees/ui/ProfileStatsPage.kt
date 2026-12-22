@@ -9,13 +9,16 @@ import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -26,47 +29,62 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
+import androidx.compose.material3.LocalTextStyle
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
-import androidx.compose.ui.layout.Layout
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.BlurredEdgeTreatment
+import androidx.compose.ui.draw.alpha
+import androidx.compose.ui.draw.blur
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.drawWithCache
+import androidx.compose.ui.geometry.toRect
+import androidx.compose.ui.graphics.ColorFilter
+import androidx.compose.ui.graphics.ColorMatrix
+import androidx.compose.ui.graphics.Paint
+import androidx.compose.ui.graphics.drawscope.drawIntoCanvas
+import androidx.compose.ui.layout.Layout
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.stateDescription
+import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.rememberTextMeasurer
+import androidx.compose.ui.text.style.Hyphens
+import androidx.compose.ui.text.style.LineBreak
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.text.withStyle
+import androidx.compose.ui.unit.Constraints
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import app.ancienttrees.R
 import app.ancienttrees.account.DemoPeople
 import app.ancienttrees.account.Measure
 import app.ancienttrees.account.ProfileStats
+import app.ancienttrees.feed.SpeciesShown
 import app.ancienttrees.feed.Tree
 import app.ancienttrees.feed.shownName
-import kotlinx.coroutines.launch
 import java.text.NumberFormat
-import androidx.compose.foundation.layout.FlowRow
-import androidx.compose.foundation.layout.offset
-import androidx.compose.ui.draw.BlurredEdgeTreatment
-import androidx.compose.ui.draw.blur
-import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.platform.LocalDensity
-import androidx.compose.ui.semantics.clearAndSetSemantics
-import androidx.compose.ui.text.SpanStyle
-import androidx.compose.ui.text.buildAnnotatedString
-import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.text.withStyle
-import app.ancienttrees.feed.SpeciesShown
 import java.util.Locale
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
 private suspend fun load(host: PeopleHost, userId: String, fresh: Boolean): ProfileStats? =
     // The sweep's fake session must not be renewed: that signs it out.
@@ -207,7 +225,11 @@ private fun Numbers(host: PeopleHost, s: ProfileStats) {
     s.popular?.let { p -> host.catalogue?.tree(p.tree)?.let { t -> PopularPhoto(p, t) { host.openTree(t) } } }
     Countries(ProfileStats.countries(trees))
     Oldest(ProfileStats.oldest(trees)) { host.openTree(it) }
-    SpeciesFound(ProfileStats.species(trees))
+    val kinds = remember(trees) { ProfileStats.species(trees) }
+    val missing by produceState(emptyList<ProfileStats.Kind>(), kinds) {
+        value = withContext(Dispatchers.Default) { ProfileStats.missing(host.catalogue?.trees.orEmpty(), kinds) }
+    }
+    SpeciesFound(kinds, missing)
     LooksAfter(s.ambassador)
 }
 
@@ -250,11 +272,11 @@ private fun PopularPhoto(p: ProfileStats.Popular, t: Tree, open: () -> Unit) {
 
 /** Four beside each other, two at the largest text. */
 @Composable
-private fun <T> CollectionGrid(items: List<T>, cell: @Composable (T) -> Unit) {
-    val across = if (LocalDensity.current.fontScale >= 1.6f) 2 else 4
-    Column(verticalArrangement = Arrangement.spacedBy(16.dp)) {
+private fun <T> CollectionGrid(items: List<T>, columns: Int = 4, cell: @Composable (T) -> Unit) {
+    val across = if (LocalDensity.current.fontScale >= 1.6f) 2 else columns
+    Column(verticalArrangement = Arrangement.spacedBy(if (columns > 4) 12.dp else 16.dp)) {
         items.chunked(across).forEach { row ->
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            Row(horizontalArrangement = Arrangement.spacedBy(if (columns > 4) 4.dp else 8.dp)) {
                 row.forEach { Box(Modifier.weight(1f), contentAlignment = Alignment.TopCenter) { cell(it) } }
                 repeat(across - row.size) { Box(Modifier.weight(1f)) }
             }
@@ -262,19 +284,45 @@ private fun <T> CollectionGrid(items: List<T>, cell: @Composable (T) -> Unit) {
     }
 }
 
+/** SwiftUI's .grayscale(1).opacity(0.4). */
+private fun Modifier.greyed(): Modifier = drawWithCache {
+    val paint = Paint().apply { colorFilter = ColorFilter.colorMatrix(ColorMatrix().apply { setToSaturation(0f) }); alpha = 0.4f }
+    onDrawWithContent {
+        drawIntoCanvas { c -> c.saveLayer(size.toRect(), paint); drawContent(); c.restore() }
+    }
+}
+
 @Composable
-private fun Caption(text: String) =
-    Text(text, fontSize = 12.sp, lineHeight = 15.sp, color = Brand.colors.inkSoft, textAlign = TextAlign.Center, maxLines = 3, overflow = TextOverflow.Ellipsis)
+private fun Caption(text: String) = BoxWithConstraints(contentAlignment = Alignment.TopCenter) {
+    // A long word breaks at a syllable, as on the iPhone ("Mammoet-boom"); where the
+    // phone has no syllables for the language it gets smaller, never cut anywhere.
+    val measure = rememberTextMeasurer()
+    val room = constraints.maxWidth
+    val style = LocalTextStyle.current.merge(TextStyle(fontSize = 12.sp, lineHeight = 15.sp, textAlign = TextAlign.Center,
+        hyphens = Hyphens.Auto, lineBreak = LineBreak.Paragraph))
+    val fit = remember(text, room, style) {
+        val cut = text.split(' ').any { w ->
+            val l = measure.measure(w, style, constraints = Constraints(maxWidth = room))
+            // Two lines without a hyphen drawn at the first one's end is a plain cut.
+            l.lineCount > 1 && l.getLineEnd(0).let { e -> !l.multiParagraph.getLineRight(0).let { r -> r > l.getHorizontalPosition(e - 1, true) + measure.measure(w.substring(e - 1, e), style).size.width + 1 } }
+        }
+        val widest = text.split(' ').maxOf { measure.measure(it, style, softWrap = false).size.width }
+        // A little too wide gets smaller rather than "Niederlan-de".
+        if (widest > room && (cut || widest < room * 1.2f)) (room.toFloat() / widest * 0.98f).coerceAtLeast(0.6f) else 1f
+    }
+    Text(text, style = style, fontSize = 12.sp * fit, color = Brand.colors.inkSoft, maxLines = 3, overflow = TextOverflow.Ellipsis)
+}
 
 /** Only where they have been, never what is missing. */
 @Composable
 private fun Countries(lands: List<ProfileStats.Kind>) {
     if (lands.isEmpty()) return
     SectionTitle(stringResource(R.string.stats_countries), lands.size)
-    CollectionGrid(lands) { l ->
+    // Smaller as there are more (ProfileStatsPage.swift countries).
+    CollectionGrid(lands, if (lands.size > 4) 5 else 4) { l ->
         val code = PinStart.code(l.name)
         Column(Modifier.semantics(mergeDescendants = true) {}, horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(6.dp)) {
-            CountryFlag(code, 52)
+            CountryFlag(code, if (lands.size > 10) 36 else if (lands.size > 4) 44 else 52)
             Caption(code?.let { Locale("", it).getDisplayCountry(Locale.getDefault()) } ?: l.name)
         }
     }
@@ -307,19 +355,23 @@ private fun Oldest(trees: List<Tree>, open: (Tree) -> Unit) {
 }
 
 @Composable
-private fun SpeciesFound(kinds: List<ProfileStats.Kind>) {
+private fun SpeciesFound(kinds: List<ProfileStats.Kind>, missing: List<ProfileStats.Kind>) {
     if (kinds.isEmpty()) return
     val brand = Brand.colors
     var all by remember { mutableStateOf(false) }
     SectionTitle(stringResource(R.string.stats_species), kinds.size)
-    CollectionGrid(if (all) kinds else kinds.take(8)) { k ->
-        Column(Modifier.semantics(mergeDescendants = true) {}, horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(6.dp)) {
+    // Yours in colour, then the ones still to collect in grey (Hidde, 2026-12-22).
+    val have = if (all) kinds else kinds.take(8)
+    val grey = if (all) missing else missing.take(12 - have.size)
+    val notYet = stringResource(R.string.stats_not_yet)
+    CollectionGrid(have.map { it to true } + grey.map { it to false }) { (k, mine) ->
+        Column(Modifier.semantics(mergeDescendants = true) { if (!mine) stateDescription = notYet }, horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(6.dp)) {
             Box {
-                Box(Modifier.size(68.dp).clip(CircleShape).background(brand.surfaceMuted), contentAlignment = Alignment.Center) {
+                Box((if (mine) Modifier else Modifier.greyed()).size(68.dp).clip(CircleShape).background(brand.surfaceMuted), contentAlignment = Alignment.Center) {
                     val photo = k.trees.firstNotNullOfOrNull { it.photo }
                     if (photo != null) RemoteImage(photo.thumb ?: photo.url, null, Modifier.fillMaxSize(), placeholder = false)
                 }
-                if (k.trees.size > 1) {
+                if (mine && k.trees.size > 1) {
                     Box(
                         Modifier.align(Alignment.TopEnd).offset(x = 6.dp, y = (-4).dp).background(brand.ground, CircleShape).padding(2.dp)
                             .background(brand.moss, CircleShape).heightIn(min = 22.dp).widthIn(min = 22.dp).padding(horizontal = 6.dp),
@@ -327,10 +379,10 @@ private fun SpeciesFound(kinds: List<ProfileStats.Kind>) {
                     ) { Text("${k.trees.size}", fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 12.sp, lineHeight = 14.sp, color = brand.onMoss) }
                 }
             }
-            Caption(SpeciesShown.name(k.name))
+            Box(Modifier.alpha(if (mine) 1f else 0.7f)) { Caption(SpeciesShown.name(k.name)) }
         }
     }
-    if (kinds.size > 8 && !all) {
+    if (!all && kinds.size + missing.size > have.size + grey.size) {
         Box(Modifier.heightIn(min = 44.dp).clickable(role = Role.Button) { all = true }.testTag("stats-species-all"), contentAlignment = Alignment.CenterStart) {
             Text(stringResource(R.string.stats_see_all), fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = brand.moss)
         }
@@ -397,11 +449,11 @@ private fun LeaderboardSoon(host: PeopleHost) {
     // The flag they picked, else the phone's own region.
     val land = listOfNotNull(host.profiles.myCountry, PinStart.phoneRegion(LocalContext.current)).firstOrNull { flagEmoji(it) != null }
     Column(Modifier.padding(top = 8.dp).fillMaxWidth().background(brand.mossTint, RoundedCornerShape(14.dp)).padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-        FlowRow(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalArrangement = Arrangement.spacedBy(8.dp), itemVerticalAlignment = Alignment.CenterVertically) {
+        FlowRow(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp), verticalArrangement = Arrangement.spacedBy(8.dp), itemVerticalAlignment = Alignment.CenterVertically) {
             Text(stringResource(R.string.board_title), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 24.sp, color = brand.ink,
                 modifier = Modifier.semantics { heading() })
-            Text(stringResource(R.string.board_soon), fontSize = 12.sp, fontWeight = FontWeight.SemiBold, color = brand.onMoss,
-                modifier = Modifier.background(brand.moss, CircleShape).padding(horizontal = 10.dp, vertical = 4.dp))
+            Text(stringResource(R.string.board_soon), fontFamily = BrandFace, fontSize = 12.sp, fontWeight = FontWeight.SemiBold, color = brand.moss,
+                modifier = Modifier.background(brand.surface, CircleShape).padding(horizontal = 10.dp, vertical = 4.dp))
         }
         Text(stringResource(R.string.board_body), fontSize = 16.sp, color = brand.inkSoft, modifier = Modifier.offset(y = (-8).dp))
         // Worldwide first (Hidde, 2026-12-22: "worldwide boven netherlands").
@@ -417,10 +469,12 @@ private fun LeaderboardSoon(host: PeopleHost) {
                 Text(stringResource(R.string.plus_listed), fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = brand.moss)
             }
         } else {
-            SheetButtonView(SheetButton(stringResource(R.string.board_tell), SheetKind.PRIMARY) {
-                if (busy) return@SheetButton
+            // A quiet line, as "See all" (ProfileStatsPage.swift).
+            Box(Modifier.heightIn(min = 44.dp).clickable(enabled = !busy, role = Role.Button) {
                 if (host.userId == null) { wanting = true; host.signIn(SignInReason.Feedback) } else join()
-            }, Modifier.testTag("leaderboard-tellme"))
+            }.testTag("leaderboard-tellme"), contentAlignment = Alignment.CenterStart) {
+                Text(stringResource(R.string.board_tell), fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = brand.moss)
+            }
         }
     }
 }

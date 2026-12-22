@@ -21,4 +21,5 @@
     <string name="board_body">あなたの順位を確認できます。</string>
     <string name="board_world">世界</string>
     <string name="board_country">あなたの国</string>
+    <string name="stats_not_yet">まだ集めていません</string>
 </resources>

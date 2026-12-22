@@ -46,7 +46,16 @@ public struct ProfileStats: Decodable, Sendable, Hashable {
     public static func countries(_ trees: [Tree]) -> [Kind] { kinds(trees) { $0.country } }
     /// "Unknown species" is not a species somebody collected.
     public static func species(_ trees: [Tree]) -> [Kind] {
-        kinds(trees) { $0.commonName.hasPrefix("Unknown") ? "" : $0.commonName }
+        kinds(trees) { $0.commonName.hasPrefix("Unknown") || $0.commonName == "Mixed species" ? "" : $0.commonName }
+    }
+    /// The species still to collect, drawn grey (Hidde, 2026-12-22), most common
+    /// first. Only what somebody can come across: ten trees or more on the map,
+    /// one with a photograph. The map names 750, half of them one single tree,
+    /// and a genus alone ("Oak (Quercus sp.)") is no species to look for.
+    public static func missing(_ all: [Tree], collected: [Kind]) -> [Kind] {
+        let have = Set(collected.map(\.name))
+        return species(all.filter { $0.species.contains("(") && !$0.species.contains(" sp.") })
+            .filter { $0.trees.count >= 10 && !have.contains($0.name) && $0.trees.contains { $0.photo != nil } }
     }
 
     /// The age the oldest is ranked by: the top of its range, else the bottom.

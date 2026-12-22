@@ -134,6 +134,8 @@ struct ProfileStatsPage: View {
     @State private var stats: ProfileStats?
     @State private var loaded = false
     @State private var allSpecies = false
+    /// Worked out once: it reads every tree on the map.
+    @State private var missing: [ProfileStats.Kind] = []
     @Environment(\.dynamicTypeSize) private var typeSize
 
     var body: some View {
@@ -160,6 +162,10 @@ struct ProfileStatsPage: View {
     private func load(fresh: Bool) async {
         stats = await ProfileStats.load(userId, fresh: fresh, profiles: profiles, account: account)
         loaded = true
+        if let s = stats, missing.isEmpty {
+            let all = catalogue.trees, have = ProfileStats.species(s.trees.compactMap { catalogue.tree($0) })
+            missing = await Task.detached { ProfileStats.missing(all, collected: have) }.value
+        }
     }
 
     // Hidde's order (2026-12-22, beside Polarsteps' Travel stats): the counts, the
@@ -259,8 +265,9 @@ struct ProfileStatsPage: View {
 
     // MARK: collections
 
-    private var grid: [GridItem] {
-        Array(repeating: GridItem(.flexible(), spacing: 8, alignment: .top), count: typeSize.isAccessibilitySize ? 2 : 4)
+    private var grid: [GridItem] { grid(4) }
+    private func grid(_ across: Int) -> [GridItem] {
+        Array(repeating: GridItem(.flexible(), spacing: across > 4 ? 4 : 8, alignment: .top), count: typeSize.isAccessibilitySize ? 2 : across)
     }
 
     private func caption(_ text: String) -> some View {
@@ -272,11 +279,13 @@ struct ProfileStatsPage: View {
     @ViewBuilder private func countries(_ lands: [ProfileStats.Kind]) -> some View {
         if !lands.isEmpty {
             section(String(localized: "Countries visited"), lands.count)
-            LazyVGrid(columns: grid, alignment: .leading, spacing: 16) {
+            // Smaller as there are more (Hidde, 2026-12-22): 52 up to four, 44 up
+            // to ten, five in a row, then 36.
+            LazyVGrid(columns: grid(lands.count > 4 ? 5 : 4), alignment: .leading, spacing: lands.count > 4 ? 12 : 16) {
                 ForEach(lands, id: \.self) { l in
                     let code = PinStart.code(country: l.name)
                     VStack(spacing: 6) {
-                        CountryFlag(code: code, size: 52)
+                        CountryFlag(code: code, size: lands.count > 10 ? 36 : lands.count > 4 ? 44 : 52)
                         caption(code.flatMap { Locale.current.localizedString(forRegionCode: $0) } ?? l.name)
                     }
                     .frame(maxWidth: .infinity)
@@ -288,14 +297,19 @@ struct ProfileStatsPage: View {
 
     @ViewBuilder private func species(_ kinds: [ProfileStats.Kind]) -> some View {
         if !kinds.isEmpty {
+            let have = allSpecies ? kinds : Array(kinds.prefix(8))
+            let grey = allSpecies ? missing : Array(missing.prefix(12 - have.count))
+            let greyNames = Set(grey.map(\.name))
             section(String(localized: "Species collected"), kinds.count)
             LazyVGrid(columns: grid, alignment: .leading, spacing: 16) {
-                ForEach(allSpecies ? kinds : Array(kinds.prefix(8)), id: \.self) { k in
+                ForEach(have + grey, id: \.name) { k in
+                    let mine = !greyNames.contains(k.name)
                     VStack(spacing: 6) {
                         picture(k.trees.first { $0.photo != nil } ?? k.trees[0])
                             .frame(width: 68, height: 68).clipShape(.circle)
+                            .grayscale(mine ? 0 : 1).opacity(mine ? 1 : 0.4)
                             .overlay(alignment: .topTrailing) {
-                                if k.trees.count > 1 {
+                                if mine, k.trees.count > 1 {
                                     Text(k.trees.count, format: .number).font(.brand(12, .bold)).foregroundStyle(Brand.onMoss)
                                         .padding(.horizontal, 6).frame(minWidth: 22, minHeight: 22)
                                         .background(Brand.moss, in: .capsule)
@@ -304,13 +318,14 @@ struct ProfileStatsPage: View {
                                         .offset(x: 6, y: -4)
                                 }
                             }
-                        caption(SpeciesShown.name(k.name))
+                        caption(SpeciesShown.name(k.name)).opacity(mine ? 1 : 0.7)
                     }
                     .frame(maxWidth: .infinity)
                     .accessibilityElement(children: .combine)
+                    .accessibilityValue(mine ? "" : String(localized: "Not collected yet"))
                 }
             }
-            if kinds.count > 8, !allSpecies {
+            if !allSpecies, kinds.count + missing.count > have.count + grey.count {
                 Button(String(localized: "See all")) { allSpecies = true }
                     .font(.subheadline.weight(.semibold)).foregroundStyle(Brand.moss)
                     .frame(minHeight: 44).contentShape(.rect)
@@ -365,7 +380,7 @@ struct LeaderboardSoon: View {
         if AppSwitches.shared.plusAsk {
             VStack(alignment: .leading, spacing: 12) {
                 ViewThatFits(in: .horizontal) {
-                    HStack(spacing: 8) { title; Spacer(minLength: 0); soon }
+                    HStack(spacing: 10) { title; soon }
                     VStack(alignment: .leading, spacing: 8) { title; soon }
                 }
                 Text("See where you rank.").font(.callout).foregroundStyle(Brand.inkSoft).padding(.top, -8)
@@ -389,8 +404,12 @@ struct LeaderboardSoon: View {
                         .frame(minHeight: 44)
                         .accessibilityIdentifier("leaderboard-listed")
                 } else {
+                    // A quiet line, as "See all" (Hidde, 2026-12-22: the green
+                    // button was "te heftig"); the answer takes its place.
                     Button(String(localized: "Tell me when it's here")) { press() }
-                        .buttonStyle(SheetButtonStyle(kind: .primary))
+                        .font(.subheadline.weight(.semibold)).foregroundStyle(Brand.moss)
+                        .multilineTextAlignment(.leading)
+                        .frame(minHeight: 44).contentShape(.rect)
                         .disabled(busy)
                         .accessibilityIdentifier("leaderboard-tellme")
                 }
@@ -419,10 +438,12 @@ struct LeaderboardSoon: View {
             .accessibilityAddTraits(.isHeader)
     }
     private var soon: some View {
-        Text("Coming soon in Plus").font(.caption.weight(.semibold)).foregroundStyle(Brand.onMoss)
+        // White on the green box, as light as the website's was (Hidde, 2026-12-22:
+        // "de tag in web ziet er chiller uit").
+        Text("Coming soon in Plus").font(.brand(12, .semibold, relativeTo: .caption)).foregroundStyle(Brand.moss)
             .lineLimit(1).fixedSize()
             .padding(.horizontal, 10).padding(.vertical, 4)
-            .background(Brand.moss, in: .capsule)
+            .background(Brand.surface, in: .capsule)
             .dynamicTypeSize(...DynamicTypeSize.accessibility2)
     }
     /// A place on a list that is not there yet: blurred, and it is no number.

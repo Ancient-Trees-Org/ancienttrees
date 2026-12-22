@@ -91,20 +91,31 @@ export const PROFILE_STATS_JS = `
     put('ps-lands', lands.map(function(l) {
       return '<li>' + (CODES[l.n] ? '<img class="ps-flag" src="/flags/' + CODES[l.n].toLowerCase() + '.svg" alt="">' : '') + esc(l.n) + '</li>';
     }).join(''), lands.length);
+    // Smaller as there are more (ProfileStatsPage.swift countries).
+    el('ps-lands').querySelector('.ps-grid').className = 'ps-grid' + (lands.length > 10 ? ' ps-five ps-tiny' : lands.length > 4 ? ' ps-five' : '');
     var old = trees.filter(function(c) { return c.yr; }).sort(function(a, b) { return b.yr - a.yr; }).slice(0, 3);
     put('ps-old', old.map(function(c, i) {
       return link(c, 'ps-old-a', (old.length > 1 ? '<i>' + (i + 1) + '</i>' : '') + pic(c) + '<span class="ps-t"><b>' + esc(c.n) + '</b><span>' +
         esc([c.ag, c.c].filter(Boolean).join(' · ')) + '</span></span>' + (c.u ? CHEV : ''));
     }).join(''));
-    var sp = kinds(trees, function(c) { var n = common(c); return /^Unknown/.test(n) ? '' : n; }), all = el('ps-all');
-    function species(list) {
-      put('ps-kinds', list.map(function(k) {
+    function kind(c) { var n = common(c); return /^Unknown|^Mixed species$/.test(n) ? '' : n; }
+    var sp = kinds(trees, kind), all = el('ps-all'), have = {};
+    sp.forEach(function(k) { have[k.n] = 1; });
+    // The ones still to collect, grey, most common first: ten trees or more on the
+    // map, one with a photograph, never a genus alone (ProfileStats.swift missing).
+    var grey = !sp.length ? [] : kinds(Object.keys(cards).map(function(id) { return cards[id]; }).filter(function(c) {
+      return /\\(/.test(c.sp || '') && !/ sp\\./.test(c.sp); }), kind).filter(function(k) {
+      return k.t.length >= 10 && !have[k.n] && k.t.some(function(c) { return c.p; }); });
+    function species(mine, rest) {
+      put('ps-kinds', mine.concat(rest).map(function(k) {
+        if (!have[k.n]) return '<li class="ps-not">' + pic(k.t.filter(function(c) { return c.p; })[0]) + '<span>' + esc(k.n) + '</span><span class="ps-sr">Not collected yet</span></li>';
         return '<li>' + pic(k.t.filter(function(c) { return c.p; })[0]) + (k.t.length > 1 ? '<em>' + k.t.length + '</em>' : '') + esc(k.n) + '</li>';
       }).join(''), sp.length);
     }
-    species(sp.slice(0, 8));
-    all.hidden = sp.length <= 8;
-    all.onclick = function() { species(sp); all.hidden = true; };
+    var first = sp.slice(0, 8), next = grey.slice(0, 12 - first.length);
+    species(first, next);
+    all.hidden = sp.length + grey.length <= first.length + next.length;
+    all.onclick = function() { species(sp, grey); all.hidden = true; };
     put('ps-looks', (s.ambassador || []).map(function(a) {
       return '<li class="ps-looks-li">' + SEAL + '<span class="ps-t"><b>' + esc(a.place) + '</b><span>Since ' + esc(month(a.since)) + '</span></span></li>';
     }).join(''));

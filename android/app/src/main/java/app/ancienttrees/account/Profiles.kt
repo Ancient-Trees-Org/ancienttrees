@@ -548,7 +548,9 @@ object DemoPeople {
     /** The numbers on Marieke's profile and on your own (DemoPeople.swift). */
     fun stats(args: List<String>, userId: String): ProfileStats? {
         if (!on(args) || (userId != all[0].userId && userId != Account.STAND_IN_ID)) return null
-        return ProfileStats(1, 6, 4, listOf("brn_001", "brn_002", "brn_008", "brn_005", "lon_002"),
+        // -lands=10: that many countries, for the size of the flags.
+        val lands = args.firstOrNull { it.startsWith("-lands=") }?.drop(7)?.toIntOrNull()
+        return ProfileStats(1, 6, 4, lands?.let { listOf("ame_008", "lon_002", "abh_001", "alv_001", "ant_001", "arz_001", "asg_001", "bcn_003", "agm_001", "abq_001", "seo_001", "rey_001", "cre_001", "csg_001").take(it) } ?: listOf("brn_001", "brn_002", "brn_008", "brn_005", "lon_002"),
             ProfileStats.Popular("lon_002", "https://caimvxiyrtifilimlkqw.supabase.co/storage/v1/object/public/photos/lon_002-the-royal-oak-13cd8329-800.jpg", 4),
             listOf(ProfileStats.Looks("Amsterdam", "2026-10-18")))
     }
