@@ -1003,6 +1003,11 @@ struct CollectView: View {
     @ViewBuilder private var whoYouAre: some View {
         VStack(alignment: .leading, spacing: 12) {
             whoRow
+            // What you added, as numbers (Hidde, 2026-12-22), the row every
+            // profile has. In the sheet's header, so a tap, not a Button.
+            if account.isSignedIn, let me = account.session?.userId {
+                StatsRow(userId: me, name: "", inSheetHeader: true, gap: 12)
+            }
             // YOUR TAGS ON THEIR OWN ROW, under the whole header and level
             // with the page's left edge (Hidde, 2026-10-16: "the alignment is
             // pretty bad" about tags above the name; then option 1 of five:

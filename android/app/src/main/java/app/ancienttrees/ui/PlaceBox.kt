@@ -396,6 +396,10 @@ object PlusAnswers {
         Supa.send("/rest/v1/plus_answers", token = null, body = body.toString(), prefer = "return=minimal")
     }
 
+    /** Whether this account is on the list already, asked of the server. */
+    suspend fun onWaitlist(token: String): Boolean =
+        Supa.rows("/rest/v1/plus_waitlist?select=user_id", token).isNotEmpty()
+
     suspend fun joinWaitlist(token: String): Boolean =
         Supa.send("/rest/v1/plus_waitlist", token = token, body = "{}", prefer = "resolution=ignore-duplicates,return=minimal").ok
 }

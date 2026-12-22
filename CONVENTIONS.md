@@ -29,6 +29,16 @@ written down; treat those as weaker and re-check before leaning on them.
 
 ---
 
+## What somebody added, as counts on a profile (2026-12-22, looked up 12-21)
+
+**What they do.** Google Maps' Local Guides profile shows contributions as plain counts under the name (reviews, photos, places added), and a tap opens them. Reddit prints karma as one quiet number under a name. iNaturalist puts observations, species and identifications in one row on a profile. Polarsteps shows countries and trips and no ranking at all. None of them interrupts anybody with it.
+
+**What we do.** One row of three counts under the name, first finds, photos and collected, on every profile, yours and somebody else's; the whole row opens one page: the four counts (notes too), where the trees stand, the oldest of them, and a card that says leaderboards are coming with Ancient Trees Plus. No points, no level, no rank. A profile with nothing added shows no row, never a row of zeros. The counts are what is live on the map, counted by the server (`profile_stats()`); a photograph we did not put up does not count.
+
+Badges are kept for later (Hidde, 2026-12-22: "zullen we anders badges voor later bewaren maar al wel de stats live gaan zetten").
+
+Built: Screens/ProfileStatsPage.swift, ui/ProfileStatsPage.kt, components/ProfileStats.astro.
+
 ## The tree page: facts first, three buttons with words (2026-12-16, benchmarked 12-14 to 12-16)
 
 AllTrails' trail page (iOS from Hidde's own screenshots, and its desktop page): the photograph, the name, then the numbers as value over label, the text, and a bar at the foot with words on its buttons. Google Maps and komoot put the same three verbs (save, directions, a visit) in words. Airbnb puts share and save beside the name on a desktop. His decisions on the way:

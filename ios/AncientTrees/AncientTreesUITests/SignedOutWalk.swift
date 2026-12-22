@@ -215,6 +215,16 @@ final class SignedOutWalk: XCTestCase {
         tap(app, "person-profile-follow"); expectSignIn(app, after: "person-profile-follow")
     }
 
+    func testTheLeaderboardCardAsks() {
+        // The leaderboard that is coming (ProfileStatsPage.swift, 2026-12-22):
+        // telling us you want it needs an account to tell you back.
+        let app = launch(["-tab=0", "-people-demo", "-open=stats:00000000-0000-0000-0000-0000000000a1"])
+        let tell = app.buttons["leaderboard-tellme"]
+        XCTAssertTrue(app.staticTexts["stats-title"].waitForExistence(timeout: 30), "the numbers did not open")
+        for _ in 0..<4 where !(tell.exists && tell.isHittable) { app.swipeUp() }
+        tap(app, "leaderboard-tellme"); expectSignIn(app, after: "leaderboard-tellme")
+    }
+
     func testContributeAsks() {
         // The form opens sign-in by itself for anybody without an account.
         // -contribute is read by the profile screen (Profile.swift), which is

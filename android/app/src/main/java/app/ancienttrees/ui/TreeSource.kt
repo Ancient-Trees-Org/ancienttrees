@@ -44,6 +44,7 @@ object TreeSource {
         is Page.Species -> "species"
         is Page.TreeMap -> "treeMap"
         is Page.Person -> "person"
+        is Page.Stats -> "stats"
         is Page.People -> "people"
         is Page.Discover -> when (p.page) {
             is DiscoverPage.Collection -> "collection"

@@ -29,6 +29,8 @@ import { SHEET_JS } from "../lib/sheet-js";
 import { EARLY_ADOPTER_UNTIL } from "../lib/early-adopter";
 import { ui } from "../lib/i18n";
 import Sheet from "../components/Sheet.astro";
+import ProfileStats from "../components/ProfileStats.astro";
+import { PROFILE_STATS_JS } from "../lib/profile-stats-js";
 
 const canonical = `${BASE_URL}/profile`;
 const SEAL = icon("seal-check", "fill", "ic").replace(/\n/g, "").replace(/'/g, "");
@@ -67,6 +69,7 @@ const t = ui("en");
           Not on your own profile; signed out, it asks you to sign in. */}
       <button type="button" class="pp-more" id="pp-more" aria-label="More" hidden><Fragment set:html={icon("dots-three", "bold")} /></button>
     </div>
+    <ProfileStats part="row" />
     <div class="profile-badges">
       <p class="profile-ambassador" id="pp-ambassador" hidden></p>
       <p class="profile-early" id="pp-early" hidden><Fragment set:html={icon("sparkle", "fill", "ic")} /><span>Early adopter</span></p>
@@ -107,6 +110,7 @@ const t = ui("en");
     <h3 class="at-sheet-h" id="pp-people-h"></h3>
     <ul class="people-list pl-list" id="pp-people-list" data-anon={t.noteVisitor}></ul>
   </Sheet>
+  <ProfileStats part="sheet" />
   <Sheet id="pp-mod">
     <h3 class="at-sheet-h" id="pp-mod-h"></h3>
     <p class="at-sheet-p" id="pp-mod-p">Blocking hides them from you, and neither of you follows the other any more.</p>
@@ -147,7 +151,7 @@ const t = ui("en");
   button.profile-avatar { border: 0; padding: 0; cursor: zoom-in; }
   button.profile-avatar:focus-visible { outline: 3px solid var(--moss); outline-offset: 2px; }
 </style>
-<Fragment slot="scripts" set:html={TREE_ACTIONS_JS + mapPageScript({ kind: "mine" }) + SHEET_JS + `
+<Fragment slot="scripts" set:html={TREE_ACTIONS_JS + mapPageScript({ kind: "mine" }) + SHEET_JS + PROFILE_STATS_JS + `
 <script>
 (function() {
   var C = window.atCollection;
@@ -226,6 +230,7 @@ const t = ui("en");
       amb.hidden = false;
     }
     if (p.created_at && (!UNTIL || p.created_at < UNTIL)) el("pp-early").hidden = false;
+    if (window.atProfileStats) window.atProfileStats(p.user_id, p.display_name);
     follow(p);
     people(p.user_id);
     moderate(p);

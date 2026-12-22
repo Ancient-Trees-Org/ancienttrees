@@ -32,6 +32,8 @@ import { TREE_ACTIONS_JS } from "../lib/tree-actions-js";
 import SignInPanel from "../components/SignInPanel.astro";
 import SignInCode from "../components/SignInCode.astro";
 import Sheet from "../components/Sheet.astro";
+import ProfileStats from "../components/ProfileStats.astro";
+import { PROFILE_STATS_JS } from "../lib/profile-stats-js";
 import ProfileEditor from "../components/ProfileEditor.astro";
 import { PROFILE_EDITOR_JS } from "../lib/profile-editor-js";
 import { DOWNSIZE_JS } from "../lib/image-downsize-js";
@@ -136,6 +138,8 @@ const canonical = `${BASE_URL}/account`;
         <svg viewBox="0 0 24 24" aria-hidden="true" width="22" height="22"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M19.4 13.5a7.6 7.6 0 0 0 0-3l1.7-1.3-2-3.4-2 .8a7.6 7.6 0 0 0-2.6-1.5L14.2 3H9.8l-.3 2.1a7.6 7.6 0 0 0-2.6 1.5l-2-.8-2 3.4 1.7 1.3a7.6 7.6 0 0 0 0 3L2.9 14.8l2 3.4 2-.8a7.6 7.6 0 0 0 2.6 1.5l.3 2.1h4.4l.3-2.1a7.6 7.6 0 0 0 2.6-1.5l2 .8 2-3.4z"/></svg>
       </a>
     </div>
+    {/* What you added, as numbers (2026-12-22), the row every profile has. */}
+    <ProfileStats part="row" />
     {/* YOUR BADGES ON THEIR OWN ROW under the header, level with the page's
         left edge, as the app draws them (Collect.swift whoYouAre, Hidde
         2026-10-16: "the alignment is pretty bad"). Ambassador first; the
@@ -266,11 +270,12 @@ const canonical = `${BASE_URL}/account`;
        switch in account settings and apply it to web and app alike. -->
   </div>
   </aside>
+  <ProfileStats part="sheet" />
   <div class="stage">
     <div id="map" class="map"></div>
   </div>
 </div>
-<Fragment slot="scripts" set:html={TREE_ACTIONS_JS + mapPageScript({ kind: "mine" }) + COUNTRY_JS + DOWNSIZE_JS + AVATAR_CROP_JS + PROFILE_JS + PROFILE_EDITOR_JS + MY_TREES_JS + SHEET_JS + PEOPLE_JS + EDIT_TREE_JS + `
+<Fragment slot="scripts" set:html={TREE_ACTIONS_JS + mapPageScript({ kind: "mine" }) + COUNTRY_JS + DOWNSIZE_JS + AVATAR_CROP_JS + PROFILE_STATS_JS + PROFILE_JS + PROFILE_EDITOR_JS + MY_TREES_JS + SHEET_JS + PEOPLE_JS + EDIT_TREE_JS + `
 <script>
 // YOUR PHOTO, NAME AND FLAG open Edit profile (components/ProfileEditor.astro),
 // and a save there repaints them here without a reload.

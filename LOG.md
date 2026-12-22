@@ -9,6 +9,13 @@
 - **Breakage fixed**: `scripts/push_trees.py` `foreign_name()` put a `(?i)` flag in the middle of a regex, which Python 3.14 refuses, so test_push_trees and test_push_send failed qa. Now a scoped `(?i:...)`, same matches; both tests pass.
 - Reports, note checks, readers' edits, feedback and copyright notices: none open. `reader_backlog.py --unjudged` empty at start and end.
 
+## 2026-12-22 session: what somebody added, as numbers on their profile
+
+- **New on every profile**, yours and somebody else's: first finds, photos and collected in one row under the name. A tap opens the page behind it: notes too, where the trees stand, the oldest one, and a card that says leaderboards are coming soon with Ancient Trees Plus, with a button to say you want it. No badges, points, ranks or price.
+- **Where**: the website with this deploy; both apps in the code, so with each app's next version.
+- **Needs the database first**: until supabase/profile-stats.sql is pasted the row stays hidden everywhere and nothing else changes.
+- **For Hidde**: paste supabase/profile-stats.sql in the Supabase SQL editor.
+
 ## 2026-12-22 session: notifications are in the code, switched off
 
 - **On Hidde's word** ("Ja, zet live"): the notifications for both apps, their sender and the settings page are on main with `"push": false` in data/app-switches.json. Nobody gets a notification and nobody is asked. The privacy page already says how they will work.

@@ -315,6 +315,16 @@ class Profiles(private val args: List<String> = emptyList()) {
     }
 
     /**
+     * What somebody added, as numbers (supabase/profile-stats.sql). Null for a
+     * private profile that is not yours, for no signal, and until that file is pasted.
+     */
+    suspend fun stats(userId: String, token: String?): ProfileStats? {
+        DemoPeople.stats(args, userId)?.let { return it }
+        val r = Supa.send("/rest/v1/rpc/profile_stats", token = token, body = JSONObject().put("uid", userId).toString())
+        return if (r.ok) ProfileStats.parse(r.body) else null
+    }
+
+    /**
      * Our trees YOU added that we took into the map, for Approved on your own
      * grid (Profiles.myApproved on the iPhone). Empty until the SQL is pasted.
      */
@@ -534,6 +544,12 @@ object DemoPeople {
         Suggested(all[0], "Utrecht", 4, false),
         Suggested(all[1], "Baarn", 2, false),
     )
+
+    /** The numbers on Marieke's profile and on your own (DemoPeople.swift). */
+    fun stats(args: List<String>, userId: String): ProfileStats? {
+        if (!on(args) || (userId != all[0].userId && userId != Account.STAND_IN_ID)) return null
+        return ProfileStats(1, 6, 2, 4, listOf("brn_001", "brn_002", "brn_008", "brn_005", "lon_002"))
+    }
 
     fun publicProfile(args: List<String>, userId: String): Profiles.PublicProfile? {
         if (!on(args) || userId != all[0].userId) return null

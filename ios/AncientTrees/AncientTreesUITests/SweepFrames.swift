@@ -81,6 +81,8 @@ final class SweepFrames: XCTestCase {
         ("collection",   ["-tab=0", "-open=collection:ancient-oaks-of-europe"], nil),
         // Every photograph visitors sent, Discover's See all (2026-11-18).
         ("visitors",     ["-tab=1", "-open=visitors:all"], "visitor-photos"),
+        // The numbers behind a profile's row (2026-12-22).
+        ("stats",        ["-tab=0", "-people-demo", "-open=stats:00000000-0000-0000-0000-0000000000a1"], "stats-title"),
         // The Feed tab (2026-11-26), from the server's feed().
         ("feed",         ["-tab=4"], "feed"),
         ("place-pin",    ["-tab=0", "-open=tree:ath_004", "-placepin"], nil),

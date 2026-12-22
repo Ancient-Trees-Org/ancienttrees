@@ -39,6 +39,14 @@ public enum DemoPeople {
         .init(profile: all[1], reason: SuggestedPeople.reason(photographed: 2, in: "Baarn"), ambassador: false),
     ]
 
+    /// -people-demo: the numbers on Marieke's profile and on your own.
+    public static func stats(_ userId: String) -> ProfileStats? {
+        // The fake session's account (Account.swift, -signed-in) is all zeros.
+        guard on, userId == all[0].user_id || userId == "00000000-0000-0000-0000-000000000000" else { return nil }
+        return ProfileStats(found: 1, photos: 6, notes: 2, collected: 4,
+                            trees: ["brn_001", "brn_002", "brn_008", "brn_005", "lon_002"])
+    }
+
     /// -people-demo: Marieke's profile is public, Tom's and Sofia's private,
     /// so the sweep photographs both faces of a profile (2026-10-19).
     public static func publicProfile(_ userId: String) -> Profiles.PublicProfile? {

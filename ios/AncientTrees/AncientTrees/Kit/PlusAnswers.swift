@@ -38,6 +38,11 @@ public enum PlusAnswers {
         await Supa.post("/rest/v1/plus_answers", token: nil, body: body, prefer: "return=minimal")
     }
 
+    /// Whether this account is on the list already, asked of the server.
+    public static func onWaitlist(token: String) async -> Bool {
+        !(await Supa.rows("/rest/v1/plus_waitlist?select=user_id", token: token)).isEmpty
+    }
+
     /// "Tell me": this account on the list, once. A second press from another
     /// device is the same answer, so a duplicate is ignored rather than refused.
     public static func joinWaitlist(token: String) async -> Bool {

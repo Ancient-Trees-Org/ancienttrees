@@ -140,6 +140,8 @@ class PeopleHost(
     val openPerson: (String) -> Unit,
     /** Somebody else's followers (true) or following, from the counts on their profile. */
     val openFollowList: (String, Boolean) -> Unit = { _, _ -> },
+    /** The numbers behind the row on a profile (ProfileStatsPage.kt). */
+    val openStats: (userId: String, name: String) -> Unit = { _, _ -> },
     /** Find people, from the person-with-a-plus on your own Following list. */
     val findPeople: () -> Unit = {},
     val openTree: (Tree) -> Unit,
@@ -725,6 +727,8 @@ private fun PersonInner(host: PeopleHost, userId: String, onBack: () -> Unit) {
     var lane by remember { mutableStateOf(0) }
     var viewingAvatar by remember { mutableStateOf(false) }
     var acting by remember { mutableStateOf<Profiles.Profile?>(null) }
+    // Goes up with every load, so the numbers are asked for again with it.
+    var loads by remember { mutableStateOf(0) }
 
     suspend fun reload() {
         val token = if (demo) null else host.account.fresh()?.accessToken
@@ -736,6 +740,7 @@ private fun PersonInner(host: PeopleHost, userId: String, onBack: () -> Unit) {
                 ?: DemoPeople.all.firstOrNull { it.userId == userId }?.displayName
         }
         loaded = true
+        loads++
         if (p != null) early = EarlyAdopter.has(p.createdAt)
         val me = host.userId
         if (me != null && me != userId && !demo) following = userId in host.profiles.followingIds(me, token)
@@ -804,6 +809,7 @@ private fun PersonInner(host: PeopleHost, userId: String, onBack: () -> Unit) {
             }
             val p = profile
             if (p != null) {
+                StatsRow(host, userId, p.displayName, loads)
                 if (p.ambassador.isNotEmpty() || early) {
                     Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
                         AmbassadorBadge(p.ambassador.map { Profiles.Ambassador(p.userId, it.lowercase(), it, true) }, size = 13,

@@ -62,6 +62,8 @@ final class ButtonWalk: XCTestCase {
         ("collection",    ["-tab=0", "-open=collection:ancient-oaks-of-europe"]),
         // Every photograph visitors sent, Discover's See all (2026-11-18).
         ("visitors",      ["-tab=1", "-open=visitors:all"]),
+        // The numbers behind a profile's row (2026-12-22).
+        ("stats",         ["-tab=2", "-people-demo", "-open=stats:00000000-0000-0000-0000-0000000000a1"]),
     ]
 
     /// Words in a button's identifier or label that mean it must not be

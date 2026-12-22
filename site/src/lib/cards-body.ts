@@ -106,6 +106,9 @@ export async function cardsBody(lang: string): Promise<Record<string, unknown>> 
         // The card's own meta line is the common name and this short age
         // (TreeCard.astro); "m" stays the longer line /saved prints.
         ...(age ? { ag: age } : {}),
+        // The age a profile's oldest tree is ranked by (profile-stats-js.ts), the
+        // apps' own: the top of its range, else the bottom. "ag" is words.
+        ...(tree.age_max ?? tree.age_min ? { yr: tree.age_max ?? tree.age_min } : {}),
         ...(tree.best_time?.months?.length ? { bt: tree.best_time.months, ...(seasonKey(tree) ? { sk: seasonKey(tree) } : {}) } : {}),
       };
     }

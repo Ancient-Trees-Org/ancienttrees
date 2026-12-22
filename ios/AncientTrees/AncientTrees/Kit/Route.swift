@@ -69,6 +69,10 @@ public enum Route: Hashable {
     /// profile (Hidde, 2026-11-22, "4 ja"; AllTrails: "Click the number next to
     /// 'Followers'", support.alltrails.com 360019244871). The same list screen.
     case followListOf(userId: String, followers: Bool)
+    /// THE NUMBERS BEHIND THE ROW ON A PROFILE, yours or somebody else's
+    /// (Hidde, 2026-12-22): Screens/ProfileStatsPage.swift. The name is for the
+    /// title; empty on your own.
+    case stats(userId: String, name: String)
     /// EVERY PHOTOGRAPH VISITORS SENT, the See all behind Discover's "New
     /// from visitors" (Hidde, 2026-11-18), the app's twin of the website's
     /// /visitors: Screens/VisitorPhotos.swift.

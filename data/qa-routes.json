@@ -108,7 +108,13 @@
    "android": "open: left on purpose (Hidde, 2026-12-08, \"alleen nuttige tests\"): FlowWalk.kt checks Sign out asks first; staying signed in on your own phone harms nobody",
    "web_why": "kept on the web: a computer is often shared, so staying signed in there is a privacy fault"
   },
-    {"route": "Notifications: the question, the switches (Tree suggestions only for who gets them), and a tap that opens the tree", "web": "open: the website has no notifications; the apps only", "web_when": "daily", "ios": "ios/AncientTrees/AncientTreesUITests/PushWalk.swift (the question and the switches); the tap is AncientTreesTests/PushTests.swift", "android": "android/app/src/androidTest/java/app/ancienttrees/PushWalk.kt"},
+  {
+   "route": "Notifications: the question, the switches (Tree suggestions only for who gets them), and a tap that opens the tree",
+   "web": "open: the website has no notifications; the apps only",
+   "web_when": "daily",
+   "ios": "ios/AncientTrees/AncientTreesUITests/PushWalk.swift (the question and the switches); the tap is AncientTreesTests/PushTests.swift",
+   "android": "android/app/src/androidTest/java/app/ancienttrees/PushWalk.kt"
+  },
   {
    "route": "The weekly mail's links: unsubscribe without signing in, the heart on a photograph, the Plus question",
    "web": "open: the mail itself is tested (scripts/test_weekly_mail.py); nothing walks its three links in a browser every day yet",
@@ -129,6 +135,13 @@
    "web_when": "daily",
    "ios": "ios/AncientTrees/AncientTreesUITests/SignedOutWalk.swift taps it, what it sends is EditTreeTests.swift",
    "android": "android/app/src/androidTest/java/app/ancienttrees/FlowWalk.kt opens the three fields; what they send is AddFactsTest.kt"
+  },
+  {
+   "route": "The numbers on a profile open their page, and the leaderboard card asks you to sign in",
+   "web": "open: the row needs supabase/profile-stats.sql, which is not pasted yet; then pagecheck.py's tap on every button on /profile",
+   "web_when": "deploy",
+   "ios": "ios/AncientTrees/AncientTreesUITests/PersonProfileWalk.swift testTheNumbersOpenTheirPage",
+   "android": "open: looked at by hand on the emulator (2026-12-22); no walk taps it yet"
   }
  ]
 }

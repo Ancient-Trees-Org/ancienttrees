@@ -1005,8 +1005,20 @@
       }
     ]
   },
-  "notifications": {"status": "parity", "differences": ["Before Android 13 the system has no question, so notifications are on until somebody turns them off (forced; developer.android.com/develop/ui/views/notifications/notification-permission). After a refusal Turn on explains the way (PermissionRecovery) from the first no on iPhone and once Android will not ask again there, because iOS asks once and Android up to twice. The iPhone's sheet names Apple's switch \"Allow Notifications\"; Android's says turn on notifications, because phone makers name that switch differently. The photograph in a notification: iOS fetches it in an extension of the app and shows it small, large on a long press; Android draws it as the large icon and the big picture (developer.android.com/develop/ui/views/notifications/expanded)."], "owner": null},
-  "push-ask": {"status": "parity", "differences": ["No cross: a docked short sheet on Android closes by swipe, back or a tap beside it, as every BrandSheet there does (ui/BrandSheet.kt SheetCloseButton, m3.material.io/components/bottom-sheets)."], "owner": null},
+  "notifications": {
+    "status": "parity",
+    "differences": [
+      "Before Android 13 the system has no question, so notifications are on until somebody turns them off (forced; developer.android.com/develop/ui/views/notifications/notification-permission). After a refusal Turn on explains the way (PermissionRecovery) from the first no on iPhone and once Android will not ask again there, because iOS asks once and Android up to twice. The iPhone's sheet names Apple's switch \"Allow Notifications\"; Android's says turn on notifications, because phone makers name that switch differently. The photograph in a notification: iOS fetches it in an extension of the app and shows it small, large on a long press; Android draws it as the large icon and the big picture (developer.android.com/develop/ui/views/notifications/expanded)."
+    ],
+    "owner": null
+  },
+  "push-ask": {
+    "status": "parity",
+    "differences": [
+      "No cross: a docked short sheet on Android closes by swipe, back or a tap beside it, as every BrandSheet there does (ui/BrandSheet.kt SheetCloseButton, m3.material.io/components/bottom-sheets)."
+    ],
+    "owner": null
+  },
   "review-ask": {
     "status": "parity",
     "differences": [],
@@ -1340,5 +1352,12 @@
     "differences": [
       "New iOS frame 2026-12-03: the payoff with its photographs waiting for a connection (-collect-send=waiting). See collect-ticked."
     ]
+  },
+  "stats": {
+    "status": "parity",
+    "differences": [
+      "ProfileStatsPage.kt from Screens/ProfileStatsPage.swift: the row of three counts under the name on both profiles, the four tiles, the places, the oldest tree and the leaderboard card. The back arrow in the bar, the ripple and the chevron are Android's (forced)."
+    ],
+    "owner": null
   }
 }

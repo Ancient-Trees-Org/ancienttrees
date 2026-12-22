@@ -120,6 +120,8 @@ class MyTreesActions(
     val addTree: () -> Unit = {},
     /** The Activity bell beside the gear (Collect.swift, Hidde 2026-11-26), signed in only. */
     val bell: @Composable () -> Unit = {},
+    /** What you added, as numbers, under your name (ProfileStatsPage.kt), signed in only. */
+    val stats: @Composable () -> Unit = {},
     /** Your trees did not load: read them again. */
     val reload: () -> Unit = {},
 )
@@ -520,6 +522,7 @@ private fun WhoYouAre(signedIn: Boolean, email: String?, mine: MyTrees, actions:
     // YOUR TAGS ON THEIR OWN ROW, under the whole header (Collect.swift whoYouAre, spacing 12).
     Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
         WhoRow(signedIn, email, mine, actions, p)
+        if (signedIn) actions.stats()
         val places = p?.myPlaces.orEmpty()
         val early = header?.earlyAdopter == true
         if (signedIn && (places.isNotEmpty() || early)) {

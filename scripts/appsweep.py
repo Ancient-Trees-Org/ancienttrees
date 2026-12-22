@@ -308,6 +308,8 @@ def screens(sub):
         ("collection",    ["-tab=0", f'-open=collection:{sub["collection"]}'], 5),
         # Every photograph visitors sent, Discover's See all (2026-11-18).
         ("visitors",      ["-tab=1", "-open=visitors:all"], 6),
+        # The numbers behind a profile's row (2026-12-22).
+        ("stats",         ["-tab=0", "-people-demo", "-open=stats:00000000-0000-0000-0000-0000000000a1"], 6),
         # The Feed tab (2026-11-26), every post from the server's feed().
         ("feed",          ["-tab=4"], 6),
         ("place-pin",     ["-tab=0", f'-open=tree:{sub["tree"]}', "-placepin"], 8),

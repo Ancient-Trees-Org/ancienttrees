@@ -49,3 +49,5 @@ lowercased
 Earlier
 I'm
 screenshot
+leaderboards
+worldwide

@@ -24,6 +24,27 @@ final class PersonProfileWalk: XCTestCase {
         XCTAssertTrue(name.exists, "a tap on the name left the profile")
     }
 
+    /// The numbers under the name open the page behind them, and its oldest
+    /// tree opens that tree (Hidde, 2026-12-22: "als je op die getallen klikt,
+    /// dat je dan op die pagina komt?").
+    func testTheNumbersOpenTheirPage() {
+        let app = launch()
+        let row = app.descendants(matching: .any)["profile-stats-row"].firstMatch
+        XCTAssertTrue(row.waitForExistence(timeout: 30), "no numbers on the demo profile")
+        row.tap()
+        XCTAssertTrue(app.staticTexts["stats-title"].waitForExistence(timeout: 10), "the numbers opened nothing")
+        let tell = app.buttons["leaderboard-tellme"]
+        for _ in 0..<4 where !(tell.exists && tell.isHittable) { app.swipeUp() }
+        XCTAssertTrue(tell.exists, "no leaderboard card under the numbers")
+        let oldest = app.descendants(matching: .any)["stats-oldest"].firstMatch
+        XCTAssertTrue(oldest.exists, "no oldest tree")
+        if !oldest.isHittable { app.swipeDown() }
+        oldest.tap()
+        let gone = NSPredicate(format: "exists == false")
+        expectation(for: gone, evaluatedWith: app.staticTexts["stats-title"])
+        waitForExpectations(timeout: 10)
+    }
+
     func testTheAmbassadorBadgeOpensThePlace() {
         let app = launch()
         let badge = app.descendants(matching: .any)["ambassador-badge"].firstMatch

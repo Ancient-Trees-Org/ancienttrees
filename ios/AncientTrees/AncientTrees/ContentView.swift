@@ -187,6 +187,9 @@ struct ContentView: View {
         // Somebody else's profile (2026-10-19); with -people-demo, the a1
         // demo person is public and a2 is private.
         case "person": return .person(value)
+        // The numbers behind a profile's row (2026-12-22), Marieke's:
+        // -open=stats:00000000-0000-0000-0000-0000000000a1.
+        case "stats": return .stats(userId: value, name: DemoPeople.all.first { $0.user_id == value }?.display_name ?? "")
         // Every photograph visitors sent, Discover's See all (2026-11-18):
         // -open=visitors:all.
         case "visitors": return .visitors
@@ -544,6 +547,8 @@ struct ContentView: View {
             PeopleView(source: followers ? .followers : .following, catalogue: cat)
         case .followListOf(let id, let followers):
             PeopleView(source: followers ? .followers : .following, owner: id, catalogue: cat)
+        case .stats(let id, let name):
+            ProfileStatsPage(userId: id, name: name, catalogue: cat)
         case .visitors:
             VisitorPhotosView(catalogue: cat)
         case .feedPost(let p):

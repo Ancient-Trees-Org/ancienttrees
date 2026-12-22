@@ -1,0 +1,108 @@
+---
+// What somebody added, as numbers: the row under the name on a profile and the
+// sheet it opens (Hidde, 2026-12-22). On /profile and /account, the same one.
+//
+// Reference: Google Maps' Local Guides profile (contributions as counts, a tap
+// opens them) and Reddit's karma under a name; CONVENTIONS.md "What somebody
+// added, as counts on a profile". The app draws the same at
+// Screens/ProfileStatsPage.swift. lib/profile-stats-js.ts fills it.
+// Two parts, because the row stands in the page's own header, which a phone
+// drags, and the sheet must not.
+import { icon } from "../lib/icons";
+import { switchOn } from "../lib/switches";
+import Sheet from "./Sheet.astro";
+interface Props { part: "row" | "sheet" }
+const { part } = Astro.props as Props;
+const SEAL = icon("seal-check", "fill", "ic");
+const TILES = [
+  { k: "found", one: "first find", many: "first finds", sub: "New on the map", seal: true },
+  { k: "photos", one: "photo", many: "photos", sub: "On the trees' pages" },
+  { k: "notes", one: "note", many: "notes", sub: "Written on trees" },
+  { k: "collected", one: "collected", many: "collected", sub: "Trees visited" },
+];
+---
+{part === "row" && (
+  <button type="button" class="ps-row" id="ps-row" aria-haspopup="dialog" hidden>
+    {TILES.filter((t) => t.k !== "notes").map((t) => (
+      <span class="ps-stat" data-stat={t.k}>
+        <span class="ps-n"><b></b>{t.seal && <span class="ff-seal" set:html={SEAL} />}</span>
+        <span class="ps-w" data-one={t.one} data-many={t.many}></span>
+      </span>
+    ))}
+    <Fragment set:html={icon("caret-right", "bold", "ic ps-chev")} />
+  </button>
+)}
+{part === "sheet" && (
+  <Sheet id="ps-sheet" class="ps-sheet" aria-labelledby="ps-h">
+    <h3 class="at-sheet-h" id="ps-h"></h3>
+    <div class="ps-tiles">
+      {TILES.map((t) => (
+        <div class="ps-box ps-tile" data-stat={t.k}>
+          <span class="ps-n"><b></b>{t.seal && <span class="ff-seal" set:html={SEAL} />}</span>
+          <span class="ps-tw" data-one={t.one} data-many={t.many}></span>
+          <span class="ps-w">{t.sub}</span>
+        </div>
+      ))}
+    </div>
+    <div id="ps-where" hidden>
+      <h4>Where</h4>
+      <p class="ps-line" id="ps-where-line"></p>
+      <ul class="ps-box ps-places" id="ps-places"></ul>
+    </div>
+    <div id="ps-old" hidden>
+      <h4>Oldest tree</h4>
+      <div id="ps-old-card"></div>
+    </div>
+    {switchOn("plus_ask") && (
+      <div class="ps-box ps-board">
+        <div class="ps-board-h"><h4>Leaderboards</h4><span>Coming soon</span></div>
+        <p>See where you rank in your country and worldwide, with Ancient Trees Plus.</p>
+        <button type="button" class="sheet-b sheet-b--primary" id="ps-tell">Tell me when it's here</button>
+        <p class="ps-listed" id="ps-listed" role="status" hidden><Fragment set:html={icon("check", "bold", "ic")} />You're on the list</p>
+      </div>
+    )}
+  </Sheet>
+)}
+<style is:global>
+  /* The numbers of ProfileStatsPage.swift: 22 in the row, 28 in a tile, boxes
+     with a 14 corner and a hairline, 10 between tiles, 28 between sections. */
+  .ps-row { display: flex; align-items: center; width: 100%; min-height: 44px; margin: 12px 0 0; padding: 0; border: 0; background: none; font: inherit; color: var(--ink); text-align: left; cursor: pointer; }
+  .ps-row[hidden] { display: none; }
+  .ps-stat { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 1px; }
+  .ps-n { display: flex; align-items: center; gap: 4px; }
+  .ps-n b { font-size: 22px; line-height: 1.15; font-weight: 700; font-variant-numeric: tabular-nums; }
+  .ps-row .ff-seal, .ps-tile .ff-seal { width: 16px; height: 16px; }
+  .ps-n .ff-seal[hidden] { display: none; }
+  .ps-w { font-size: 13px; line-height: 1.3; color: var(--ink-mid); }
+  .ps-row:hover .ps-w, .ps-row:focus-visible .ps-w { text-decoration: underline; }
+  .ps-row .ps-chev, .ps-old-a > svg { width: 14px; height: 14px; flex: none; color: var(--ink-light); }
+  dialog.ps-sheet { text-align: left; }
+  dialog.ps-sheet .at-sheet-h { margin: 0 2.4rem 16px 0; overflow-wrap: anywhere; }
+  .ps-sheet h4 { margin: 28px 0 0; font-size: 20px; line-height: 1.2; font-weight: 700; color: var(--ink); }
+  .ps-box { border: 1px solid var(--cream-dark); border-radius: 14px; background: #fff; }
+  .ps-tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .ps-tile { display: flex; flex-direction: column; gap: 2px; padding: 14px; }
+  .ps-tile .ps-n b { font-size: 28px; }
+  .ps-tw { font-size: 15px; font-weight: 600; line-height: 1.3; }
+  .ps-sheet .ps-line { margin: 4px 0 12px; font-size: 15px; color: var(--ink-mid); }
+  .ps-places { list-style: none; margin: 0; padding: 0; }
+  .ps-places li { display: flex; align-items: center; gap: 12px; min-height: 46px; padding: 8px 14px; box-sizing: border-box; font-size: 15px; }
+  .ps-places li + li { border-top: 1px solid var(--cream-dark); }
+  .ps-places li span { flex: 1; min-width: 0; font-weight: 500; }
+  .ps-places li i { height: 6px; border-radius: 999px; background: var(--moss); opacity: .85; }
+  .ps-places li b { min-width: 22px; text-align: right; font-weight: 400; color: var(--ink-mid); font-variant-numeric: tabular-nums; }
+  .ps-old-a { display: flex; align-items: center; gap: 12px; margin-top: 12px; padding: 10px; color: var(--ink); text-decoration: none; }
+  .ps-pic { flex: none; display: grid; place-items: center; width: 64px; height: 64px; border-radius: 10px; overflow: hidden; background: var(--surface); color: var(--moss); }
+  .ps-pic img { width: 100%; height: 100%; object-fit: cover; }
+  .ps-pic svg { width: 24px; height: 24px; }
+  .ps-old-t { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; font-size: 13px; color: var(--ink-mid); }
+  .ps-old-t b { font-size: 15px; line-height: 1.25; color: var(--ink); }
+  .ps-board { margin-top: 28px; padding: 16px; display: flex; flex-direction: column; gap: 12px; }
+  .ps-board-h { display: flex; align-items: center; gap: 8px; }
+  .ps-board-h h4 { margin: 0; }
+  .ps-board-h span { padding: 3px 8px; border-radius: 999px; background: var(--moss-light); color: var(--moss); font-size: 12px; font-weight: 600; white-space: nowrap; }
+  .ps-board p { margin: 0; font-size: 15px; line-height: 1.4; color: var(--ink-mid); }
+  .ps-board p.ps-listed { display: flex; align-items: center; gap: 6px; min-height: 44px; font-weight: 600; color: var(--moss); }
+  .ps-board p.ps-listed[hidden] { display: none; }
+  .ps-listed svg { width: 16px; height: 16px; }
+</style>

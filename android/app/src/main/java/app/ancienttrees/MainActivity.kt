@@ -1045,6 +1045,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
         editName = { routes.editProfile = true },
         openPerson = { routes.openPerson(it) },
         openFollowList = { id, followers -> routes.openPeople(if (followers) app.ancienttrees.ui.PeopleSource.FOLLOWERS else app.ancienttrees.ui.PeopleSource.FOLLOWING, id) },
+        openStats = { id, name -> routes.openStats(id, name) },
         findPeople = { routes.openPeople(app.ancienttrees.ui.PeopleSource.SEARCH) },
         openTree = { openTree(it) },
         openPlace = { slug, name ->
@@ -1487,6 +1488,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                                         addPhoto = { lib -> addAny(lib) },
                                         addTree = { openCollect() },
                                         reload = { scope.launch { readMine() } },
+                                        stats = { myId?.let { app.ancienttrees.ui.StatsRow(peopleHost, it, "") } },
                                         bell = {
                                             if (mtSignedIn) app.ancienttrees.ui.ActivityBell({ account.fresh()?.accessToken }) {
                                                 nav.push(app.ancienttrees.ui.Page.Discover(app.ancienttrees.ui.DiscoverPage.Activity))

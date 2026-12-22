@@ -40,6 +40,9 @@ struct PersonProfileView: View {
     /// Who the Report / Block menu is about (PersonActions, People.swift).
     @State private var acting: Profiles.Profile?
 
+    /// Goes up with every load, so the numbers are asked for again with it.
+    @State private var loads = 0
+
     private static let tileShape = RoundedRectangle(cornerRadius: 12, style: .continuous)
 
     var body: some View {
@@ -47,6 +50,7 @@ struct PersonProfileView: View {
             VStack(alignment: .leading, spacing: 16) {
                 header
                 if let p = profile {
+                    StatsRow(userId: userId, name: p.display_name, reload: loads)
                     if !p.ambassador.isEmpty || earlyAdopter {
                         ViewThatFits(in: .horizontal) {
                             HStack(spacing: 6) { tags(p) }
@@ -314,6 +318,7 @@ struct PersonProfileView: View {
                 ?? DemoPeople.all.first(where: { $0.user_id == userId })?.display_name
         }
         loaded = true
+        loads += 1
         if let p { earlyAdopter = await EarlyAdopter.has(createdAt: p.created_at) }
         if let me = account.session?.userId, me != userId, !DemoPeople.on {
             following = await profiles.followingIds(of: me, token: token).contains(userId)

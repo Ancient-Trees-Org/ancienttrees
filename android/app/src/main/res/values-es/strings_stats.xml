@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The numbers on a profile and the page behind them (ProfileStatsPage.swift), the iPhone's words. -->
+<resources>
+    <string name="stats_found_one">primer hallazgo</string>
+    <string name="stats_found_other">primeros hallazgos</string>
+    <string name="stats_photo_one">foto</string>
+    <string name="stats_photo_other">fotos</string>
+    <string name="stats_note_one">nota</string>
+    <string name="stats_note_other">notas</string>
+    <string name="stats_collected">coleccionados</string>
+    <string name="stats_title">Árboles de %1$s</string>
+    <string name="stats_found_sub">Nuevos en el mapa</string>
+    <string name="stats_photos_sub">En las páginas de los árboles</string>
+    <string name="stats_notes_sub">Escritas sobre árboles</string>
+    <string name="stats_collected_sub">Árboles visitados</string>
+    <string name="stats_where">Dónde</string>
+    <string name="stats_places_one">1 lugar</string>
+    <string name="stats_places_other">%1$d lugares</string>
+    <string name="stats_countries_one">1 país</string>
+    <string name="stats_countries_other">%1$d países</string>
+    <string name="stats_species">Especies: %1$d</string>
+    <string name="stats_oldest">El árbol más antiguo</string>
+    <string name="stats_oldest_line">Unos %1$d años · %2$s</string>
+    <string name="stats_failed">No podemos mostrar esto ahora mismo.</string>
+    <string name="board_title">Clasificaciones</string>
+    <string name="board_soon">Próximamente</string>
+    <string name="board_body">Mira en qué puesto estás en tu país y en el mundo, con Ancient Trees Plus.</string>
+    <string name="board_tell">Avísame cuando esté</string>
+</resources>

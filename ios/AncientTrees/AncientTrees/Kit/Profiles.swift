@@ -576,6 +576,17 @@ public final class Profiles {
         return try? JSONDecoder().decode(PublicProfile.self, from: data)
     }
 
+    /// What somebody added, as numbers (Kit/ProfileStats.swift). Nil for a
+    /// private profile that is not yours, for no signal, and until
+    /// supabase/profile-stats.sql is pasted: the row then stays away.
+    public func stats(_ userId: String, token: String?) async -> ProfileStats? {
+        if let demo = DemoPeople.stats(userId) { return demo }
+        guard let data = try? await send(request("rpc/profile_stats", "POST", token: token,
+                                                 body: try? JSONEncoder().encode(["uid": userId])))
+        else { return nil }
+        return try? JSONDecoder().decode(ProfileStats.self, from: data)
+    }
+
     /// Our trees YOU added that we took into the map, for the Approved
     /// capsule on your own grid: the same rows public_profile() reads for a
     /// visitor (sightings.added, written by scripts/sightings_link.py), read

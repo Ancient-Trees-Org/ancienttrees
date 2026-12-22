@@ -204,6 +204,9 @@
     },
     "weekly-mail.sql": {
       "exempt": "no new table or column: the unsubscribe link of the weekly mail writes the same mail_consent and mail_consent_log rows as the switch in Settings (mail-consent.sql)"
+    },
+    "profile-stats.sql": {
+      "phrase": "how many trees, photographs and notes you added"
     }
   },
   "services": {

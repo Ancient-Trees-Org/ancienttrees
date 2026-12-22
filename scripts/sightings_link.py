@@ -152,6 +152,7 @@ def main(argv):
     link_duplicates(dry)
     tick_collected(dry)
     mark_added(dry)
+    mark_photos_live(dry)
     mark_held(dry)
     drop_public_copies_of_gone_accounts(dry)
     return 0
@@ -310,6 +311,60 @@ def mark_added(dry):
         _req("/rest/v1/sightings?%s" % q, "PATCH", {"added": True})
     print("sightings_link: %d reader-found tree(s), %d marked added%s"
           % (len(rows), len(todo), " (dry)" if dry else ""))
+
+
+def photos_live(cities):
+    """{sighting id: how many photographs of that sending stand on a page}, for
+    the photo count on a profile (supabase/profile-stats.sql). A photograph that
+    came through the website's form ("tip-692") counts on the row the form tip
+    became, when it has one. A sending that is linked but shows no photograph is 0."""
+    n = {}
+    for city in cities:
+        for t in city.get("trees") or []:
+            rows = reader_rows(t)
+            for sid in rows:
+                n.setdefault(sid, 0)
+            account_row = sighting_row_id((t.get("found_by_reader") or {}).get("account_row"))
+            for p in [t.get("photo") or {}] + [p for p in (t.get("photos") or []) if p]:
+                if p.get("source") != "contributor":
+                    continue
+                sid = sighting_row_id(p.get("sighting_id"))
+                if not sid and str(p.get("sighting_id") or "").startswith("tip-"):
+                    sid = account_row
+                if sid:
+                    n[sid] = n.get(sid, 0) + 1
+    return n
+
+
+def photos_to_mark(want, rows):
+    """{count: [ids]} for the published rows whose photos_live is not what the
+    pages show. A published row no page names shows none."""
+    todo = {}
+    for r in rows:
+        n = want.get(r["id"], 0)
+        if r.get("photos_live") != n:
+            todo.setdefault(n, []).append(r["id"])
+    return todo
+
+
+def mark_photos_live(dry):
+    cities = []
+    for path in sorted(glob.glob(os.path.join(ROOT, "data", "cities", "*.json"))):
+        with open(path, encoding="utf-8") as fh:
+            cities.append(json.load(fh))
+    try:
+        rows = _req("/rest/v1/sightings?select=id,photos_live&status=eq.published&tree_id=not.is.null") or []
+    except urllib.error.HTTPError as e:
+        print("sightings_link: live photographs not counted (HTTP %s; supabase/profile-stats.sql is FOR HIDDE)" % e.code)
+        return
+    todo = photos_to_mark(photos_live(cities), rows)
+    if not dry:
+        for n, ids in sorted(todo.items()):
+            for i in range(0, len(ids), 100):
+                q = urllib.parse.urlencode({"id": "in.(%s)" % ",".join(ids[i:i + 100])})
+                _req("/rest/v1/sightings?%s" % q, "PATCH", {"photos_live": n})
+    print("sightings_link: %d published sending(s), %d live photo count(s) written%s"
+          % (len(rows), sum(map(len, todo.values())), " (dry)" if dry else ""))
 
 
 def tick_collected(dry):

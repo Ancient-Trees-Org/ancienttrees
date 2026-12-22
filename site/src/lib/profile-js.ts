@@ -91,6 +91,7 @@ export const PROFILE_JS = `
             amb.hidden = false;
           }).catch(function() {});
         early(token, u);
+        if (window.atProfileStats) window.atProfileStats(u.id, '', token);
         // YOUR FLAG (profiles.country, 2026-10-16), read on its own so a
         // database without the column yet costs the flag and never the name.
         // Unchosen, it is the country you appear to be in (countries.ts).

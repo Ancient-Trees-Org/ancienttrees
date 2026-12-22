@@ -40,6 +40,13 @@ class ProfileRoutes(args: List<String>, private val nav: Nav) {
         args.firstOrNull { it.startsWith("-open=person:") }?.let { nav.push(Page.Person(it.removePrefix("-open=person:"))) }
     }
 
+    init {
+        // -open=stats:<id>: the numbers behind a profile's row (ContentView's -open=stats:).
+        args.firstOrNull { it.startsWith("-open=stats:") }?.removePrefix("-open=stats:")?.let { id ->
+            nav.push(Page.Stats(id, app.ancienttrees.account.DemoPeople.all.firstOrNull { it.userId == id }?.displayName.orEmpty()))
+        }
+    }
+
     val showing: Boolean get() = nav.top?.isProfile == true
     fun openSettings() = nav.push(Page.Settings)
     fun openPrivacy() = nav.push(Page.Privacy)
@@ -59,6 +66,7 @@ class ProfileRoutes(args: List<String>, private val nav: Nav) {
     }
     /** Your own profile as others see it: Privacy settings' "See your public profile" only. */
     fun openPersonAsOthers(userId: String) = nav.push(Page.Person(userId))
+    fun openStats(userId: String, name: String) = nav.push(Page.Stats(userId, name))
     fun back() = nav.pop()
     /** Signed out: no profile page stays open on any tab. */
     fun clear() = nav.removeAll { it.isProfile }
@@ -78,6 +86,7 @@ fun ProfilePageScreen(page: Page, routes: ProfileRoutes, settings: SettingsHost,
         Page.Notifications -> NotificationSettingsScreen(settings.account, onBack = { routes.back() })
         is Page.People -> FindPeopleScreen(people, page.source, page.owner, onBack = { routes.back() })
         is Page.Person -> PersonProfileScreen(people, page.userId, onBack = { routes.back() })
+        is Page.Stats -> ProfileStatsScreen(people, page.userId, page.name, onBack = { routes.back() })
         else -> Unit
     }
 }
