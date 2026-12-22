@@ -1,6 +1,12 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-22 reader judge: the Godchaux Hall oak's first photograph
+
+- **Nashville, Southern Red Oak at Godchaux Hall (nsh_002)** now has its first photograph, a reader's: the whole oak in winter on the Vanderbilt lawn beside Godchaux Hall, taken 15 m from our confirmed register pin. It leads the page, filed under December and `bare`. The reader was mailed.
+- Nothing else was waiting: no copyright notices, reports, note checks, edits by readers to their own trees, feedback or tips. `reader_backlog.py --unjudged` returned 0 at the start and at the end.
+- The 12 leads in `_sightings.json` still marked `lead` with no hold are all from the owner's account (`mine`), and none has a file on disk. These are not readers' trees, so I left them.
+
 ## 2026-12-22 session: the numbers on a profile, set as Polarsteps sets them
 
 - **The row** (first finds, photos, collected) copies Polarsteps' countries, followers and following, measured on Hidde's own profile: 17 over 13, 8 in from the picture, equal columns with a hairline, no chevron. A long word takes the room it needs, and at the largest text the three stand one under the other. iPhone, Android and web.

@@ -157,6 +157,28 @@
    "agreed": null
   },
   {
+   "id": "sight:7eeec7b9-8afa-4eb1-bfbd-742a9e0a8e05",
+   "seen": "2026-12-22",
+   "kind": "photo of a tree we map",
+   "tree": "Southern Red Oak at Godchaux Hall",
+   "city": "Nashville",
+   "species": "Southern Red Oak (Quercus falcata)",
+   "photo": "out/sightings/7eeec7b9-8afa-4eb1-bfbd-742a9e0a8e05.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 15,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Southern Red Oak (Quercus falcata)"
+   },
+   "verdict": "publish",
+   "reason": "The whole oak in winter between Godchaux Hall's gothic brick front and a tall modern block, lobed oak leaves underfoot; GPS 15 m from our confirmed register pin; the page had no photograph, now it leads.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:db747e84-cda5-49a6-b109-0212ac29484c",
    "seen": "2026-12-21",
    "kind": "a tree we do not map",

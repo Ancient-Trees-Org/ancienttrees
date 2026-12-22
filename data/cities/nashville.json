@@ -85,10 +85,18 @@
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/nsh_002-southern-red-oak-at-godchaux-hall.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_72fc57ce4422e6977117aa69",
+        "sighting_id": "7eeec7b9-8afa-4eb1-bfbd-742a9e0a8e05",
+        "note": "Photographed by a reader and sent through the app (2026-12-22); a viewing pass approved it on 2026-12-22: The whole oak in winter, standing alone on a leaf-covered lawn between a tall pale modern block and a collegiate-gothic brick hall with an arched stone entrance; one straight thick trunk opening into wide, low horizontal limbs. Daylight, colour, fills the frame. The reader's GPS is 15 m from our confirmed register pin. Our page has no photograph yet. Species seen: deeply furrowed grey oak bark, oak branching, brown deeply lobed oak leaves on the ground and a few still hanging. Fits the description: a single big-trunked oak with a very wide spreading crown, next to Godchaux Hall's gothic brick front on the Vanderbilt campus.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       }
     },
     {
