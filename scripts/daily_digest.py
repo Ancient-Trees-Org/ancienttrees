@@ -2277,7 +2277,7 @@ def new_ambassadors_section(today):
 
 
 def quiet_ambassadors_line(today):
-    """Yesterday's badges that came off after 8 quiet months, and whom Hidde
+    """Yesterday's badges that came off after a quiet year, and whom Hidde
     writes to himself (scripts/ambassador_quiet.py, 2026-12-22)."""
     try:
         log = json.load(open(os.path.join(ROOT, "data", "ambassadors.json"), encoding="utf-8")).get("quiet_log") or []

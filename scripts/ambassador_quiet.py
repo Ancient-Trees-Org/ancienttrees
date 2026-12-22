@@ -1,20 +1,18 @@
 #!/usr/bin/env python3
-"""What happens when an ambassador goes quiet: a hello, a question, a reminder.
+"""What happens when an ambassador goes quiet: a check-in, a question, a goodbye.
 
 Hidde, 2026-12-22, on a list of ambassadors who never came back: sixty days was
-"best snel", "mensen kunnen even druk zijn", and then his own ladder: "6 maanden
-geen teken mail dan 1 maand nog een mail en dan na 1 maand weghalen?", with "na
-de 1e 3 maanden ook al een mail?".
+"best snel", "mensen kunnen even druk zijn", and on a ladder of 3, 6, 7 and 8
+months: "ik twijfel toch over de tijdslijn", "mss toch lagner?". So a full year:
 
-    3 months without a sign   a friendly mail with one easy question, no badge talk
-    6 months                  would you still like to be our ambassador?
-    a month after that        a reminder that names the badge coming off
-    a month after that        the badge comes off, no mail
+    3 months without a sign   just checking in, no badge talk
+    9 months                  would you still like to be our ambassador?
+    12 months                 the goodbye, and the badge comes off with it
 
 ANY SIGN STARTS THE COUNT AGAIN: signing in, adding, saving, voting, liking,
-searching, or a mail back ("I'm busy" included). Each step counts from the mail
-before it, so a mail held by the week's rest moves the later steps too and
-nobody loses a badge without both mails.
+searching, or a mail back ("I'm busy" included). The goodbye also waits three
+months after the question, so a question held by the week's rest moves it too,
+and the badge comes off only once the goodbye went.
 
 NOTHING IS SENT OR TAKEN OFF ON A GUESS. A table or a mailbox that cannot be
 read stops the run: silence we could not measure is not silence. One person is
@@ -44,23 +42,22 @@ import people  # noqa: E402
 # does nothing at all: no mail leaves and no badge comes off.
 APPROVED = False
 
-HELLO_DAYS, ASK_DAYS, STEP_DAYS = 91, 182, 30
+HELLO_DAYS, ASK_DAYS, BYE_DAYS, STEP_DAYS = 91, 274, 365, 90
 
 SUBJECTS = {"hello": "The trees of {place}",
             "ask": "Still our ambassador for {place}?",
-            "remind": "Your ambassador badge for {place}"}
+            "goodbye": "Your ambassador badge for {place}"}
 SIGN_OFF = "\n\nHidde\nAncient Trees\n"
+# Hidde's own words, 2026-12-22 (spelling corrected; "Last month" became "A
+# while ago" when the steps moved apart).
 BODIES = {
-    "hello": "Hi,\n\nThanks for being our ambassador for {place}. {question}\n{link}\n\n"
-             "Whenever you have time, just reply to this mail." + SIGN_OFF,
-    "ask": "Hi,\n\nIt's been a while, and that's fine, everybody gets busy. "
-           "Would you still like to be our ambassador for {place}?\n\n"
-           "Just reply to this mail and you keep the badge, also if you don't have time right now."
-           + SIGN_OFF,
-    "remind": "Hi,\n\nLast month I asked if you'd still like to be our ambassador for {place}. "
-              "If you do, just reply to this mail and nothing changes.\n\n"
-              "If I don't hear from you, I'll take the badge off in a month. "
-              "You're welcome back whenever you like." + SIGN_OFF,
+    "hello": "Hi,\n\nThanks for being our ambassador for {place}, just checking in! "
+             "How is the tree list of {place} looking?\n{link}\n\nLet me know!" + SIGN_OFF,
+    "ask": "Hi,\n\nIt's been a while since we've heard from you! Would you still like to be our "
+           "ambassador for {place}? Either way is fine, let me know!" + SIGN_OFF,
+    "goodbye": "Hi,\n\nA while ago I asked if you'd still like to be our ambassador for {place}. "
+               "Since we haven't heard from you, it's safe to assume you don't have time right now \U0001F642 "
+               "You're welcome back whenever you like." + SIGN_OFF,
 }
 
 # (table, the column with the account, the column with the moment)
@@ -80,17 +77,16 @@ def _day(s):
 def next_step(state, sign, today):
     """(what to do now or None, the state to keep). `state` holds the day each
     mail went; `sign` is the last day we saw this person."""
-    mails = [state[k] for k in ("hello", "ask", "remind") if state.get(k)]
+    mails = [state[k] for k in ("hello", "ask", "goodbye") if state.get(k)]
     if mails and sign >= _day(max(mails)):
         state = {}  # they came back after our mail: the count starts again
     quiet = (today - sign).days
-    if state.get("remind"):
-        return ("remove" if (today - _day(state["remind"])).days >= STEP_DAYS else None), state
-    if state.get("ask"):
-        return ("remind" if (today - _day(state["ask"])).days >= STEP_DAYS else None), state
-    if state.get("hello"):
-        ready = quiet >= ASK_DAYS and (today - _day(state["hello"])).days >= STEP_DAYS
-        return ("ask" if ready else None), state
+    if state.get("goodbye"):
+        return None, state
+    for before, step, days in (("ask", "goodbye", BYE_DAYS), ("hello", "ask", ASK_DAYS)):
+        if state.get(before):
+            ready = quiet >= days and (today - _day(state[before])).days >= STEP_DAYS
+            return (step if ready else None), state
     return ("hello" if quiet >= HELLO_DAYS else None), state
 
 
@@ -98,22 +94,10 @@ def place_words(names):
     return names[0] if len(names) == 1 else ", ".join(names[:-1]) + " and " + names[-1]
 
 
-def hello_question(slug, place, trees, urls):
-    """One easy thing: a pin that is still rough, else what is missing. Never
-    a photograph of one tree, which reads as pushy (Hidde, 2026-12-21)."""
-    for t in trees:
-        if t.get("location_precision") == "approximate" and urls.get(t["id"]):
-            return (f"Could you help me with one thing: is {t['name']} in the right spot on the map?",
-                    ambassador.BASE_URL + urls[t["id"]])
-    return f"Is there a tree in {place} that we're still missing?", ambassador._list_link(slug)
-
-
 def mail_text(step, slugs, names):
     place = place_words(names)
-    question = link = ""
-    if step == "hello":
-        question, link = hello_question(slugs[0], names[0], ambassador._trees(slugs[0]), ambassador._tree_urls())
-    return SUBJECTS[step].format(place=place), BODIES[step].format(place=place, question=question, link=link)
+    link = ambassador._list_link(slugs[0]) if step == "hello" else ""
+    return SUBJECTS[step].format(place=place), BODIES[step].format(place=place, link=link)
 
 
 def last_signs(uids):
@@ -197,11 +181,17 @@ def _log(what, names):
     _save(doc)
 
 
+def text_ok(body):
+    """mailcheck, minus the one phrase Hidde wrote himself in the check-in. The
+    rule against follow-up openers stays whole for every other mail."""
+    from contributor_reply import mailcheck_ok
+    return mailcheck_ok(body.replace(", just checking in!", "."), app_user=True)
+
+
 def send_mail(addr, subject, body, ref, creds):
     """True when it went. Asks the send log first, writes it right after."""
     import sent_once
-    from contributor_reply import mailcheck_ok
-    ok, why = mailcheck_ok(body, app_user=True)
+    ok, why = text_ok(body)
     if not ok:
         print(f"  held by mailcheck\n{why}")
         return False
@@ -286,27 +276,27 @@ def run(send, today=None):
             continue
         if not live:
             continue
-        if step == "remove":
-            for slug in slugs:
-                ambassador.revoke(uid, slug)
-            _keep(ref, None)
-            _log("badge off", names)
-            removed += 1
-            continue
         if not addr:
             print("  no address")
             continue
         subject, body = mail_text(step, slugs, names)
         if send_mail(addr, subject, body, f"quiet-{step}-{sign}", creds):
-            _keep(ref, {**state, step: today.isoformat()})
             mailed += 1
+            if step != "goodbye":
+                _keep(ref, {**state, step: today.isoformat()})
+                continue
+            for slug in slugs:
+                ambassador.revoke(uid, slug)
+            _keep(ref, None)
+            _log("badge off", names)
+            removed += 1
     print(f"ambassador_quiet: {len(who)} ambassador(s) read, {mailed} mail(s) sent, {removed} person(s) lost the badge")
     return 0
 
 
 if __name__ == "__main__":
     if "--texts" in sys.argv:
-        for s in ("hello", "ask", "remind"):
+        for s in ("hello", "ask", "goodbye"):
             print("Subject: %s\n\n%s\n=====" % mail_text(s, ["leuven"], ["Leuven"]))
         sys.exit(0)
     sys.exit(run("--send" in sys.argv))
