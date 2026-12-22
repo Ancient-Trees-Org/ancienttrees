@@ -1013,7 +1013,7 @@ private fun AddButton(title: String, icon: androidx.compose.ui.graphics.vector.I
             .clickable(role = Role.Button, onClick = tap)
             .padding(horizontal = 18.dp)
             .testTag(tag),
-        horizontalArrangement = Arrangement.spacedBy(8.dp),
+        horizontalArrangement = Arrangement.spacedBy(11.5.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Icon(icon, null, tint = brand.ink, modifier = Modifier.size(20.dp))

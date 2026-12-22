@@ -1,5 +1,5 @@
 {
-"_source": "SweepFrames dump, 2026-12-08, iPhone 17 Pro; tree and tree-nophoto 2026-12-16",
+"_source": "SweepFrames dump, 2026-12-08, iPhone 17 Pro; tree and tree-nophoto 2026-12-16; signin-wall, explore and both collection-tab 2026-12-22",
 "_safe": [
 62.0,
 34.0
@@ -2095,7 +2095,7 @@
 {
 "t": "Button",
 "id": "tree-card",
-"label": "Leipzig",
+"label": "Glastonbury",
 "y": 228.0,
 "h": 160.0,
 "x": 16.0,
@@ -2105,7 +2105,7 @@
 {
 "t": "Button",
 "id": "save-heart",
-"label": "Save The Starkeiche of Rosental",
+"label": "Save The Glastonbury Thorn",
 "y": 234.0,
 "h": 44.0,
 "x": 86.0,
@@ -2115,7 +2115,7 @@
 {
 "t": "Button",
 "id": "tree-card",
-"label": "Glastonbury",
+"label": "Fortingall",
 "y": 228.0,
 "h": 160.0,
 "x": 148.0,
@@ -2125,7 +2125,7 @@
 {
 "t": "Button",
 "id": "save-heart",
-"label": "Save The Glastonbury Thorn",
+"label": "Save The Fortingall Yew",
 "y": 234.0,
 "h": 44.0,
 "x": 218.0,
@@ -2135,7 +2135,7 @@
 {
 "t": "Button",
 "id": "tree-card",
-"label": "Jægerspris Nordskov",
+"label": "Ferrara",
 "y": 228.0,
 "h": 160.0,
 "x": 280.0,
@@ -2145,7 +2145,7 @@
 {
 "t": "Button",
 "id": "save-heart",
-"label": "Save Kongeegen (the King Oak)",
+"label": "Save The Ginkgo of the Biblioteca Ariostea",
 "y": 234.0,
 "h": 44.0,
 "x": 350.0,
@@ -2225,7 +2225,7 @@
 {
 "t": "Button",
 "id": "",
-"label": "2. The Ada Tree, Powelltown",
+"label": "2. El Árbol del Tule, Santa María del Tule",
 "y": 527.3,
 "h": 60.0,
 "x": 16.0,
@@ -2245,27 +2245,27 @@
 {
 "t": "StaticText",
 "id": "",
-"label": "The Ada Tree",
+"label": "El Árbol del Tule",
 "y": 537.7,
 "h": 19.3,
 "x": 109.0,
-"w": 93.0,
+"w": 115.7,
 "s": "0"
 },
 {
 "t": "StaticText",
 "id": "",
-"label": "Powelltown",
+"label": "Santa María del Tule",
 "y": 559.0,
 "h": 18.0,
 "x": 109.0,
-"w": 77.3,
+"w": 138.7,
 "s": "0"
 },
 {
 "t": "Button",
 "id": "",
-"label": "More for The Ada Tree",
+"label": "More for El Árbol del Tule",
 "y": 535.3,
 "h": 44.0,
 "x": 286.0,
@@ -2285,7 +2285,7 @@
 {
 "t": "Button",
 "id": "",
-"label": "3. El Árbol del Tule, Santa María del Tule",
+"label": "3. The Ada Tree, Powelltown",
 "y": 599.3,
 "h": 60.0,
 "x": 16.0,
@@ -2305,27 +2305,27 @@
 {
 "t": "StaticText",
 "id": "",
-"label": "El Árbol del Tule",
+"label": "The Ada Tree",
 "y": 609.7,
 "h": 19.3,
 "x": 109.0,
-"w": 115.7,
+"w": 93.0,
 "s": "0"
 },
 {
 "t": "StaticText",
 "id": "",
-"label": "Santa María del Tule",
+"label": "Powelltown",
 "y": 631.0,
 "h": 18.0,
 "x": 109.0,
-"w": 138.7,
+"w": 77.3,
 "s": "0"
 },
 {
 "t": "Button",
 "id": "",
-"label": "More for El Árbol del Tule",
+"label": "More for The Ada Tree",
 "y": 607.3,
 "h": 44.0,
 "x": 286.0,
@@ -2385,7 +2385,7 @@
 {
 "t": "Button",
 "id": "visitor-tile",
-"label": "Bryn Coed Preserve",
+"label": "Zaanstad",
 "y": 726.7,
 "h": 160.0,
 "x": 16.0,
@@ -2395,7 +2395,7 @@
 {
 "t": "Button",
 "id": "save-heart",
-"label": "Save The White Oak of Bryn Coed",
+"label": "Save The Wingnut of Hoornseveld",
 "y": 732.7,
 "h": 44.0,
 "x": 86.0,
@@ -2405,17 +2405,17 @@
 {
 "t": "StaticText",
 "id": "",
-"label": "The White Oak of Bryn Coed",
+"label": "The Wingnut of Hoornseveld",
 "y": 893.7,
 "h": 33.7,
 "x": 16.0,
-"w": 113.0,
+"w": 101.0,
 "s": "0"
 },
 {
 "t": "Button",
 "id": "visitor-name",
-"label": "JOEY R., open profile",
+"label": "Wild Cedar 8002, open profile",
 "y": 933.7,
 "h": 44.0,
 "x": 16.0,
@@ -2425,21 +2425,31 @@
 {
 "t": "StaticText",
 "id": "",
-"label": "JOEY R.",
-"y": 934.5,
-"h": 14.3,
-"x": 37.0,
-"w": 42.0,
+"label": "W",
+"y": 936.2,
+"h": 11.0,
+"x": 19.3,
+"w": 9.3,
 "s": "0"
 },
 {
 "t": "StaticText",
 "id": "",
-"label": "· 1h",
+"label": "Wild Cedar 8002",
 "y": 934.5,
 "h": 14.3,
-"x": 84.0,
-"w": 19.7,
+"x": 37.0,
+"w": 36.3,
+"s": "0"
+},
+{
+"t": "StaticText",
+"id": "",
+"label": "· 3h",
+"y": 934.5,
+"h": 14.3,
+"x": 78.3,
+"w": 21.7,
 "s": "0"
 },
 {
@@ -2455,7 +2465,7 @@
 {
 "t": "Button",
 "id": "visitor-tile",
-"label": "Denver",
+"label": "Perth",
 "y": 726.7,
 "h": 160.0,
 "x": 148.0,
@@ -2465,7 +2475,7 @@
 {
 "t": "Button",
 "id": "save-heart",
-"label": "Save The Bur Oak of Civic Center Park",
+"label": "Save The Guildford Sugar Gum",
 "y": 732.7,
 "h": 44.0,
 "x": 218.0,
@@ -2475,17 +2485,17 @@
 {
 "t": "StaticText",
 "id": "",
-"label": "The Bur Oak of Civic Center Park",
+"label": "The Guildford Sugar Gum",
 "y": 893.7,
 "h": 33.7,
 "x": 148.0,
-"w": 109.0,
+"w": 89.0,
 "s": "0"
 },
 {
 "t": "Button",
 "id": "visitor-name",
-"label": "AJ Petterson, open profile",
+"label": "Evergreen Yew 7187, open profile",
 "y": 933.7,
 "h": 44.0,
 "x": 148.0,
@@ -2495,31 +2505,31 @@
 {
 "t": "StaticText",
 "id": "",
-"label": "A",
+"label": "E",
 "y": 936.2,
 "h": 11.0,
-"x": 152.5,
-"w": 7.0,
+"x": 153.0,
+"w": 6.0,
 "s": "0"
 },
 {
 "t": "StaticText",
 "id": "",
-"label": "AJ Petterson",
+"label": "Evergreen Yew 7187",
 "y": 934.5,
 "h": 14.3,
 "x": 169.0,
-"w": 43.3,
+"w": 35.7,
 "s": "0"
 },
 {
 "t": "StaticText",
 "id": "",
-"label": "· 6h",
+"label": "· 15h",
 "y": 934.5,
 "h": 14.3,
-"x": 217.3,
-"w": 21.7,
+"x": 209.7,
+"w": 27.0,
 "s": "0"
 },
 {
@@ -2535,7 +2545,7 @@
 {
 "t": "Button",
 "id": "visitor-tile",
-"label": "Ciudad Victoria",
+"label": "El Hierro",
 "y": 726.7,
 "h": 160.0,
 "x": 280.0,
@@ -2545,7 +2555,7 @@
 {
 "t": "Button",
 "id": "save-heart",
-"label": "Save The Great Trunk of Paseo Méndez",
+"label": "Save The Sabina of El Hierro",
 "y": 732.7,
 "h": 44.0,
 "x": 350.0,
@@ -2555,27 +2565,27 @@
 {
 "t": "StaticText",
 "id": "",
-"label": "The Great Trunk of Paseo Méndez",
+"label": "The Sabina of El Hierro",
 "y": 893.7,
 "h": 33.7,
 "x": 280.0,
-"w": 120.0,
+"w": 88.0,
 "s": "0"
 },
 {
 "t": "Button",
 "id": "visitor-name",
-"label": "Carolina V., open profile",
+"label": "Anna LenaH, open profile",
 "y": 933.7,
 "h": 44.0,
 "x": 280.0,
-"w": 92.0,
+"w": 64.0,
 "s": "0"
 },
 {
 "t": "StaticText",
 "id": "",
-"label": "C",
+"label": "A",
 "y": 936.2,
 "h": 11.0,
 "x": 284.5,
@@ -2585,578 +2595,58 @@
 {
 "t": "StaticText",
 "id": "",
-"label": "Carolina V.",
+"label": "Anna LenaH",
 "y": 934.5,
 "h": 14.3,
 "x": 301.0,
-"w": 37.7,
+"w": 10.3,
 "s": "0"
 },
 {
 "t": "StaticText",
 "id": "",
-"label": "· 11h",
+"label": "· 15h",
 "y": 934.5,
 "h": 14.3,
-"x": 343.7,
-"w": 25.3,
-"s": "0"
-},
-{
-"t": "StaticText",
-"id": "",
-"label": "Our favourite tree cities",
-"y": 979.7,
-"h": 25.3,
-"x": 16.0,
-"w": 223.3,
+"x": 316.3,
+"w": 27.0,
 "s": "0"
 },
 {
 "t": "Button",
-"id": "",
-"label": "See all",
-"y": 973.3,
+"id": "photo-like",
+"label": "Like this photo",
+"y": 919.7,
 "h": 44.0,
-"x": 328.0,
-"w": 58.0,
-"s": "0"
-},
-{
-"t": "StaticText",
-"id": "",
-"label": "See all",
-"y": 986.3,
-"h": 18.0,
-"x": 328.0,
-"w": 47.0,
-"s": "0"
-},
-{
-"t": "Image",
-"id": "chevron.right",
-"label": "Forward",
-"y": 990.7,
-"h": 9.3,
-"x": 380.0,
-"w": 5.3,
-"s": "0"
-},
-{
-"t": "Button",
-"id": "",
-"label": "Amsterdam, 28 trees",
-"y": 1017.0,
-"h": 120.0,
-"x": 16.0,
-"w": 172.0,
-"s": "0"
-},
-{
-"t": "StaticText",
-"id": "",
-"label": "Amsterdam",
-"y": 1093.3,
-"h": 19.3,
-"x": 26.0,
-"w": 82.3,
-"s": "0"
-},
-{
-"t": "StaticText",
-"id": "",
-"label": "28 trees",
-"y": 1113.7,
-"h": 13.3,
-"x": 26.0,
-"w": 43.7,
-"s": "0"
-},
-{
-"t": "Button",
-"id": "",
-"label": "Barcelona, 60 trees",
-"y": 1017.0,
-"h": 120.0,
-"x": 200.0,
-"w": 172.0,
-"s": "0"
-},
-{
-"t": "StaticText",
-"id": "",
-"label": "Barcelona",
-"y": 1093.3,
-"h": 19.3,
-"x": 210.0,
-"w": 70.0,
-"s": "0"
-},
-{
-"t": "StaticText",
-"id": "",
-"label": "60 trees",
-"y": 1113.7,
-"h": 13.3,
-"x": 210.0,
-"w": 44.0,
-"s": "0"
-},
-{
-"t": "Button",
-"id": "ambassador-wanted",
-"label": "Amsterdam is looking for an ambassador",
-"y": 1171.0,
-"h": 44.0,
-"x": 16.0,
-"w": 370.0,
-"s": "0"
-},
-{
-"t": "Image",
-"id": "checkmark.seal",
-"label": "Verified",
-"y": 1185.0,
-"h": 16.3,
-"x": 24.0,
-"w": 16.3,
-"s": "0"
-},
-{
-"t": "StaticText",
-"id": "",
-"label": "Amsterdam is looking for an ambassador",
-"y": 1184.5,
-"h": 17.0,
-"x": 58.0,
-"w": 281.7,
-"s": "0"
-},
-{
-"t": "Image",
-"id": "chevron.right",
-"label": "Forward",
-"y": 1187.7,
-"h": 10.7,
-"x": 379.0,
-"w": 6.3,
-"s": "0"
-},
-{
-"t": "StaticText",
-"id": "",
-"label": "Lists with an opinion",
-"y": 1245.0,
-"h": 25.3,
-"x": 16.0,
-"w": 192.3,
-"s": "0"
-},
-{
-"t": "Button",
-"id": "",
-"label": "Oldest · 3,000-3,400 years",
-"y": 1282.3,
-"h": 160.0,
-"x": 16.0,
-"w": 120.0,
-"s": "0"
-},
-{
-"t": "Button",
-"id": "",
-"label": "Thickest · 42 m",
-"y": 1282.3,
-"h": 160.0,
-"x": 148.0,
-"w": 120.0,
-"s": "0"
-},
-{
-"t": "Button",
-"id": "",
-"label": "Tallest",
-"y": 1282.3,
-"h": 160.0,
-"x": 280.0,
-"w": 120.0,
-"s": "0"
-},
-{
-"t": "StaticText",
-"id": "",
-"label": "Want to visit",
-"y": 1472.3,
-"h": 25.3,
-"x": 16.0,
-"w": 121.3,
-"s": "0"
-},
-{
-"t": "StaticText",
-"id": "",
-"label": "Sign in to keep a list of trees you want to visit.",
-"y": 1681.7,
-"h": 18.0,
-"x": 16.0,
-"w": 312.7,
-"s": "0"
-},
-{
-"t": "Button",
-"id": "discover-want-signin",
-"label": "Sign in",
-"y": 1711.7,
-"h": 48.0,
-"x": 16.0,
-"w": 370.0,
-"s": "0"
-},
-{
-"t": "StaticText",
-"id": "",
-"label": "Tree countries",
-"y": 1789.7,
-"h": 25.3,
-"x": 16.0,
-"w": 133.3,
-"s": "0"
-},
-{
-"t": "Button",
-"id": "",
-"label": "See all",
-"y": 1783.3,
-"h": 44.0,
-"x": 328.0,
-"w": 58.0,
-"s": "0"
-},
-{
-"t": "StaticText",
-"id": "",
-"label": "See all",
-"y": 1796.3,
-"h": 18.0,
-"x": 328.0,
-"w": 47.0,
-"s": "0"
-},
-{
-"t": "Image",
-"id": "chevron.right",
-"label": "Forward",
-"y": 1800.7,
-"h": 9.3,
-"x": 380.0,
-"w": 5.3,
-"s": "0"
-},
-{
-"t": "Button",
-"id": "",
-"label": "United States, 950 trees",
-"y": 1827.0,
-"h": 120.0,
-"x": 16.0,
-"w": 172.0,
-"s": "0"
-},
-{
-"t": "StaticText",
-"id": "",
-"label": "United States",
-"y": 1903.3,
-"h": 19.3,
-"x": 26.0,
-"w": 97.0,
-"s": "0"
-},
-{
-"t": "StaticText",
-"id": "",
-"label": "950 trees",
-"y": 1923.7,
-"h": 13.3,
-"x": 26.0,
-"w": 51.0,
-"s": "0"
-},
-{
-"t": "Button",
-"id": "",
-"label": "Netherlands, 569 trees",
-"y": 1827.0,
-"h": 120.0,
-"x": 200.0,
-"w": 172.0,
-"s": "0"
-},
-{
-"t": "StaticText",
-"id": "",
-"label": "Netherlands",
-"y": 1903.3,
-"h": 19.3,
-"x": 210.0,
-"w": 87.0,
-"s": "0"
-},
-{
-"t": "StaticText",
-"id": "",
-"label": "569 trees",
-"y": 1923.7,
-"h": 13.3,
-"x": 210.0,
-"w": 51.0,
-"s": "0"
-},
-{
-"t": "StaticText",
-"id": "",
-"label": "By species",
-"y": 1981.0,
-"h": 25.3,
-"x": 16.0,
-"w": 98.3,
-"s": "0"
-},
-{
-"t": "Button",
-"id": "",
-"label": "See all",
-"y": 1974.7,
-"h": 44.0,
-"x": 328.0,
-"w": 58.0,
-"s": "0"
-},
-{
-"t": "StaticText",
-"id": "",
-"label": "See all",
-"y": 1987.7,
-"h": 18.0,
-"x": 328.0,
-"w": 47.0,
-"s": "0"
-},
-{
-"t": "Image",
-"id": "chevron.right",
-"label": "Forward",
-"y": 1992.0,
-"h": 9.3,
-"x": 380.0,
-"w": 5.3,
-"s": "0"
-},
-{
-"t": "Button",
-"id": "",
-"label": "Pedunculate Oak, 439",
-"y": 2018.3,
-"h": 44.0,
-"x": 16.0,
-"w": 197.3,
-"s": "0"
-},
-{
-"t": "StaticText",
-"id": "",
-"label": "Pedunculate Oak",
-"y": 2031.8,
-"h": 17.0,
-"x": 63.0,
-"w": 105.7,
-"s": "0"
-},
-{
-"t": "StaticText",
-"id": "",
-"label": "439",
-"y": 2032.5,
-"h": 15.7,
-"x": 176.7,
-"w": 24.7,
-"s": "0"
-},
-{
-"t": "Button",
-"id": "",
-"label": "Ginkgo, 139",
-"y": 2018.3,
-"h": 44.0,
-"x": 221.3,
-"w": 135.7,
-"s": "0"
-},
-{
-"t": "StaticText",
-"id": "",
-"label": "Ginkgo",
-"y": 2031.8,
-"h": 17.0,
-"x": 268.3,
+"x": 337.0,
 "w": 44.0,
 "s": "0"
 },
 {
 "t": "StaticText",
 "id": "",
-"label": "139",
-"y": 2032.5,
-"h": 15.7,
-"x": 320.3,
-"w": 24.7,
-"s": "0"
-},
-{
-"t": "Button",
-"id": "",
-"label": "London Plane, 327",
-"y": 2070.3,
-"h": 44.0,
-"x": 16.0,
-"w": 175.3,
-"s": "0"
-},
-{
-"t": "StaticText",
-"id": "",
-"label": "London Plane",
-"y": 2083.8,
-"h": 17.0,
-"x": 63.0,
-"w": 83.7,
-"s": "0"
-},
-{
-"t": "StaticText",
-"id": "",
-"label": "327",
-"y": 2084.5,
-"h": 15.7,
-"x": 154.7,
-"w": 24.7,
-"s": "0"
-},
-{
-"t": "Button",
-"id": "",
-"label": "Moreton Bay Fig, 98",
-"y": 2070.3,
-"h": 44.0,
-"x": 199.3,
-"w": 185.3,
-"s": "0"
-},
-{
-"t": "StaticText",
-"id": "",
-"label": "Moreton Bay Fig",
-"y": 2083.8,
-"h": 17.0,
-"x": 246.3,
-"w": 102.0,
-"s": "0"
-},
-{
-"t": "StaticText",
-"id": "",
-"label": "98",
-"y": 2084.5,
-"h": 15.7,
-"x": 356.3,
-"w": 16.3,
-"s": "0"
-},
-{
-"t": "Button",
-"id": "",
-"label": "European Yew, 170",
-"y": 2122.3,
-"h": 44.0,
-"x": 16.0,
-"w": 178.7,
-"s": "0"
-},
-{
-"t": "StaticText",
-"id": "",
-"label": "European Yew",
-"y": 2135.8,
-"h": 17.0,
-"x": 63.0,
-"w": 87.0,
-"s": "0"
-},
-{
-"t": "StaticText",
-"id": "",
-"label": "170",
-"y": 2136.5,
-"h": 15.7,
-"x": 158.0,
-"w": 24.7,
-"s": "0"
-},
-{
-"t": "Button",
-"id": "",
-"label": "Giant Sequoia, 97",
-"y": 2122.3,
-"h": 44.0,
-"x": 202.7,
-"w": 170.7,
-"s": "0"
-},
-{
-"t": "StaticText",
-"id": "",
-"label": "Giant Sequoia",
-"y": 2135.8,
-"h": 17.0,
-"x": 249.7,
-"w": 87.3,
-"s": "0"
-},
-{
-"t": "StaticText",
-"id": "",
-"label": "97",
-"y": 2136.5,
-"h": 15.7,
-"x": 345.0,
-"w": 16.3,
-"s": "0"
-},
-{
-"t": "StaticText",
-"id": "",
-"label": "The map is still growing",
-"y": 2212.3,
+"label": "Know a tree that is not on the map?",
+"y": 995.7,
 "h": 23.0,
 "x": 32.0,
-"w": 200.7,
+"w": 302.0,
 "s": "0"
 },
 {
 "t": "StaticText",
 "id": "",
-"label": "You can add a tree by photographing it and filling in what you know.",
-"y": 2245.3,
+"label": "You can add a tree by taking a photo or uploading one you already have.",
+"y": 1028.7,
 "h": 38.0,
 "x": 32.0,
-"w": 338.0,
+"w": 272.0,
 "s": "0"
 },
 {
 "t": "Button",
 "id": "",
 "label": "Add a tree",
-"y": 2293.3,
+"y": 1076.7,
 "h": 48.0,
 "x": 32.0,
 "w": 338.0,
@@ -3166,10 +2656,540 @@
 "t": "Image",
 "id": "camera.fill",
 "label": "Camera",
-"y": 2309.3,
+"y": 1092.7,
 "h": 15.3,
 "x": 148.3,
 "w": 19.7,
+"s": "0"
+},
+{
+"t": "StaticText",
+"id": "",
+"label": "Our favourite tree cities",
+"y": 1170.7,
+"h": 25.3,
+"x": 16.0,
+"w": 223.3,
+"s": "0"
+},
+{
+"t": "Button",
+"id": "",
+"label": "See all",
+"y": 1164.3,
+"h": 44.0,
+"x": 328.0,
+"w": 58.0,
+"s": "0"
+},
+{
+"t": "StaticText",
+"id": "",
+"label": "See all",
+"y": 1177.3,
+"h": 18.0,
+"x": 328.0,
+"w": 47.0,
+"s": "0"
+},
+{
+"t": "Image",
+"id": "chevron.right",
+"label": "Forward",
+"y": 1181.7,
+"h": 9.3,
+"x": 380.0,
+"w": 5.3,
+"s": "0"
+},
+{
+"t": "Button",
+"id": "",
+"label": "Amsterdam, 28 trees",
+"y": 1208.0,
+"h": 120.0,
+"x": 16.0,
+"w": 172.0,
+"s": "0"
+},
+{
+"t": "StaticText",
+"id": "",
+"label": "Amsterdam",
+"y": 1284.3,
+"h": 19.3,
+"x": 26.0,
+"w": 82.3,
+"s": "0"
+},
+{
+"t": "StaticText",
+"id": "",
+"label": "28 trees",
+"y": 1304.7,
+"h": 13.3,
+"x": 26.0,
+"w": 43.7,
+"s": "0"
+},
+{
+"t": "Button",
+"id": "",
+"label": "Barcelona, 58 trees",
+"y": 1208.0,
+"h": 120.0,
+"x": 200.0,
+"w": 172.0,
+"s": "0"
+},
+{
+"t": "StaticText",
+"id": "",
+"label": "Barcelona",
+"y": 1284.3,
+"h": 19.3,
+"x": 210.0,
+"w": 70.0,
+"s": "0"
+},
+{
+"t": "StaticText",
+"id": "",
+"label": "58 trees",
+"y": 1304.7,
+"h": 13.3,
+"x": 210.0,
+"w": 44.0,
+"s": "0"
+},
+{
+"t": "Button",
+"id": "ambassador-wanted",
+"label": "Amsterdam is looking for an ambassador",
+"y": 1362.0,
+"h": 44.0,
+"x": 16.0,
+"w": 370.0,
+"s": "0"
+},
+{
+"t": "Image",
+"id": "checkmark.seal",
+"label": "Verified",
+"y": 1376.0,
+"h": 16.3,
+"x": 24.0,
+"w": 16.3,
+"s": "0"
+},
+{
+"t": "StaticText",
+"id": "",
+"label": "Amsterdam is looking for an ambassador",
+"y": 1375.5,
+"h": 17.0,
+"x": 58.0,
+"w": 281.7,
+"s": "0"
+},
+{
+"t": "Image",
+"id": "chevron.right",
+"label": "Forward",
+"y": 1378.7,
+"h": 10.7,
+"x": 379.0,
+"w": 6.3,
+"s": "0"
+},
+{
+"t": "StaticText",
+"id": "",
+"label": "Lists with an opinion",
+"y": 1436.0,
+"h": 25.3,
+"x": 16.0,
+"w": 192.3,
+"s": "0"
+},
+{
+"t": "Button",
+"id": "",
+"label": "Oldest · 4,000-4,500 years",
+"y": 1473.3,
+"h": 160.0,
+"x": 16.0,
+"w": 120.0,
+"s": "0"
+},
+{
+"t": "Button",
+"id": "",
+"label": "Thickest · 42 m",
+"y": 1473.3,
+"h": 160.0,
+"x": 148.0,
+"w": 120.0,
+"s": "0"
+},
+{
+"t": "Button",
+"id": "",
+"label": "Tallest",
+"y": 1473.3,
+"h": 160.0,
+"x": 280.0,
+"w": 120.0,
+"s": "0"
+},
+{
+"t": "StaticText",
+"id": "",
+"label": "Want to visit",
+"y": 1663.3,
+"h": 25.3,
+"x": 16.0,
+"w": 121.3,
+"s": "0"
+},
+{
+"t": "StaticText",
+"id": "",
+"label": "Sign in to keep a list of trees you want to visit.",
+"y": 1872.7,
+"h": 18.0,
+"x": 16.0,
+"w": 312.7,
+"s": "0"
+},
+{
+"t": "Button",
+"id": "discover-want-signin",
+"label": "Sign in",
+"y": 1902.7,
+"h": 48.0,
+"x": 16.0,
+"w": 370.0,
+"s": "0"
+},
+{
+"t": "StaticText",
+"id": "",
+"label": "Tree countries",
+"y": 1980.7,
+"h": 25.3,
+"x": 16.0,
+"w": 133.3,
+"s": "0"
+},
+{
+"t": "Button",
+"id": "",
+"label": "See all",
+"y": 1974.3,
+"h": 44.0,
+"x": 328.0,
+"w": 58.0,
+"s": "0"
+},
+{
+"t": "StaticText",
+"id": "",
+"label": "See all",
+"y": 1987.3,
+"h": 18.0,
+"x": 328.0,
+"w": 47.0,
+"s": "0"
+},
+{
+"t": "Image",
+"id": "chevron.right",
+"label": "Forward",
+"y": 1991.7,
+"h": 9.3,
+"x": 380.0,
+"w": 5.3,
+"s": "0"
+},
+{
+"t": "Button",
+"id": "",
+"label": "United States, 970 trees",
+"y": 2018.0,
+"h": 120.0,
+"x": 16.0,
+"w": 172.0,
+"s": "0"
+},
+{
+"t": "StaticText",
+"id": "",
+"label": "United States",
+"y": 2094.3,
+"h": 19.3,
+"x": 26.0,
+"w": 97.0,
+"s": "0"
+},
+{
+"t": "StaticText",
+"id": "",
+"label": "970 trees",
+"y": 2114.7,
+"h": 13.3,
+"x": 26.0,
+"w": 50.0,
+"s": "0"
+},
+{
+"t": "Button",
+"id": "",
+"label": "Netherlands, 576 trees",
+"y": 2018.0,
+"h": 120.0,
+"x": 200.0,
+"w": 172.0,
+"s": "0"
+},
+{
+"t": "StaticText",
+"id": "",
+"label": "Netherlands",
+"y": 2094.3,
+"h": 19.3,
+"x": 210.0,
+"w": 87.0,
+"s": "0"
+},
+{
+"t": "StaticText",
+"id": "",
+"label": "576 trees",
+"y": 2114.7,
+"h": 13.3,
+"x": 210.0,
+"w": 50.0,
+"s": "0"
+},
+{
+"t": "StaticText",
+"id": "",
+"label": "By species",
+"y": 2172.0,
+"h": 25.3,
+"x": 16.0,
+"w": 98.3,
+"s": "0"
+},
+{
+"t": "Button",
+"id": "",
+"label": "See all",
+"y": 2165.7,
+"h": 44.0,
+"x": 328.0,
+"w": 58.0,
+"s": "0"
+},
+{
+"t": "StaticText",
+"id": "",
+"label": "See all",
+"y": 2178.7,
+"h": 18.0,
+"x": 328.0,
+"w": 47.0,
+"s": "0"
+},
+{
+"t": "Image",
+"id": "chevron.right",
+"label": "Forward",
+"y": 2183.0,
+"h": 9.3,
+"x": 380.0,
+"w": 5.3,
+"s": "0"
+},
+{
+"t": "Button",
+"id": "",
+"label": "Pedunculate Oak, 481",
+"y": 2209.3,
+"h": 44.0,
+"x": 16.0,
+"w": 197.3,
+"s": "0"
+},
+{
+"t": "StaticText",
+"id": "",
+"label": "Pedunculate Oak",
+"y": 2222.8,
+"h": 17.0,
+"x": 63.0,
+"w": 105.7,
+"s": "0"
+},
+{
+"t": "StaticText",
+"id": "",
+"label": "481",
+"y": 2223.5,
+"h": 15.7,
+"x": 176.7,
+"w": 24.7,
+"s": "0"
+},
+{
+"t": "Button",
+"id": "",
+"label": "Ginkgo, 144",
+"y": 2209.3,
+"h": 44.0,
+"x": 221.3,
+"w": 135.7,
+"s": "0"
+},
+{
+"t": "StaticText",
+"id": "",
+"label": "Ginkgo",
+"y": 2222.8,
+"h": 17.0,
+"x": 268.3,
+"w": 44.0,
+"s": "0"
+},
+{
+"t": "StaticText",
+"id": "",
+"label": "144",
+"y": 2223.5,
+"h": 15.7,
+"x": 320.3,
+"w": 24.7,
+"s": "0"
+},
+{
+"t": "Button",
+"id": "",
+"label": "London Plane, 334",
+"y": 2261.3,
+"h": 44.0,
+"x": 16.0,
+"w": 175.3,
+"s": "0"
+},
+{
+"t": "StaticText",
+"id": "",
+"label": "London Plane",
+"y": 2274.8,
+"h": 17.0,
+"x": 63.0,
+"w": 83.7,
+"s": "0"
+},
+{
+"t": "StaticText",
+"id": "",
+"label": "334",
+"y": 2275.5,
+"h": 15.7,
+"x": 154.7,
+"w": 24.7,
+"s": "0"
+},
+{
+"t": "Button",
+"id": "",
+"label": "Giant Sequoia, 106",
+"y": 2261.3,
+"h": 44.0,
+"x": 199.3,
+"w": 179.0,
+"s": "0"
+},
+{
+"t": "StaticText",
+"id": "",
+"label": "Giant Sequoia",
+"y": 2274.8,
+"h": 17.0,
+"x": 246.3,
+"w": 87.3,
+"s": "0"
+},
+{
+"t": "StaticText",
+"id": "",
+"label": "106",
+"y": 2275.5,
+"h": 15.7,
+"x": 341.7,
+"w": 24.7,
+"s": "0"
+},
+{
+"t": "Button",
+"id": "",
+"label": "European Yew, 174",
+"y": 2313.3,
+"h": 44.0,
+"x": 16.0,
+"w": 178.7,
+"s": "0"
+},
+{
+"t": "StaticText",
+"id": "",
+"label": "European Yew",
+"y": 2326.8,
+"h": 17.0,
+"x": 63.0,
+"w": 87.0,
+"s": "0"
+},
+{
+"t": "StaticText",
+"id": "",
+"label": "174",
+"y": 2327.5,
+"h": 15.7,
+"x": 158.0,
+"w": 24.7,
+"s": "0"
+},
+{
+"t": "Button",
+"id": "",
+"label": "European Beech, 104",
+"y": 2313.3,
+"h": 44.0,
+"x": 202.7,
+"w": 191.7,
+"s": "0"
+},
+{
+"t": "StaticText",
+"id": "",
+"label": "European Beech",
+"y": 2326.8,
+"h": 17.0,
+"x": 249.7,
+"w": 100.0,
+"s": "0"
+},
+{
+"t": "StaticText",
+"id": "",
+"label": "104",
+"y": 2327.5,
+"h": 15.7,
+"x": 357.7,
+"w": 24.7,
 "s": "0"
 },
 {
@@ -3238,7 +3258,7 @@
 "label": "Search",
 "y": 141.3,
 "h": 16.7,
-"x": 34.0,
+"x": 33.7,
 "w": 16.7,
 "s": "fixed"
 },
@@ -3248,7 +3268,7 @@
 "label": "Search a place, a tree or a species",
 "y": 140.0,
 "h": 19.3,
-"x": 62.7,
+"x": 60.0,
 "w": 253.7,
 "s": "fixed"
 },
@@ -3325,7 +3345,7 @@
 {
 "t": "Button",
 "id": "tab-my-trees",
-"label": "My trees",
+"label": "Profile",
 "y": 798.0,
 "h": 50.0,
 "x": 243.7,
@@ -3345,21 +3365,51 @@
 {
 "t": "StaticText",
 "id": "",
-"label": "My trees",
+"label": "Profile",
 "y": 830.5,
 "h": 12.0,
-"x": 256.9,
-"w": 43.7,
+"x": 262.2,
+"w": 33.0,
 "s": "fixed"
 },
 {
 "t": "Button",
 "id": "tab-collect",
-"label": "Collect a tree",
+"label": "Add a tree",
 "y": 794.0,
 "h": 58.0,
 "x": 328.0,
 "w": 58.0,
+"s": "fixed"
+},
+{
+"t": "Image",
+"id": "tree.fill",
+"label": "tree.fill",
+"y": 803.3,
+"h": 25.7,
+"x": 340.7,
+"w": 25.3,
+"s": "fixed"
+},
+{
+"t": "Image",
+"id": "plus.circle.fill",
+"label": "Add",
+"y": 812.3,
+"h": 17.7,
+"x": 355.7,
+"w": 17.7,
+"s": "fixed"
+},
+{
+"t": "StaticText",
+"id": "",
+"label": "Add",
+"y": 830.5,
+"h": 12.0,
+"x": 347.0,
+"w": 20.0,
 "s": "fixed"
 }
 ]
@@ -3372,7 +3422,7 @@
 "t": "Button",
 "id": "signin-apple",
 "label": "Continue with Apple",
-"y": 606.3,
+"y": 530.3,
 "h": 48.0,
 "x": 24.0,
 "w": 354.0,
@@ -3382,7 +3432,7 @@
 "t": "StaticText",
 "id": "",
 "label": "Continue with Apple",
-"y": 620.0,
+"y": 544.0,
 "h": 20.7,
 "x": 123.0,
 "w": 156.0,
@@ -3392,7 +3442,7 @@
 "t": "Image",
 "id": "apple.logo",
 "label": "apple.logo",
-"y": 622.0,
+"y": 546.0,
 "h": 16.7,
 "x": 47.7,
 "w": 14.3,
@@ -3402,7 +3452,7 @@
 "t": "Button",
 "id": "signin-google",
 "label": "Continue with Google",
-"y": 664.3,
+"y": 588.3,
 "h": 48.0,
 "x": 24.0,
 "w": 354.0,
@@ -3412,10 +3462,30 @@
 "t": "Button",
 "id": "signin-email",
 "label": "Continue with email",
-"y": 722.3,
+"y": 646.3,
 "h": 48.0,
 "x": 24.0,
 "w": 354.0,
+"s": "fixed"
+},
+{
+"t": "Switch",
+"id": "signin-mail",
+"label": "Weekly tree mail and updates",
+"y": 718.3,
+"h": 52.0,
+"x": 24.0,
+"w": 354.0,
+"s": "fixed"
+},
+{
+"t": "StaticText",
+"id": "",
+"label": "Weekly tree mail and updates",
+"y": 735.3,
+"h": 18.0,
+"x": 44.0,
+"w": 201.7,
 "s": "fixed"
 },
 {
@@ -4467,41 +4537,61 @@
 {
 "t": "Button",
 "id": "mytrees-add-camera",
-"label": "Take a photograph",
+"label": "Camera",
 "y": 662.7,
-"h": 48.0,
+"h": 44.0,
 "x": 20.0,
-"w": 362.0,
+"w": 122.0,
 "s": "fixed"
 },
 {
 "t": "Image",
 "id": "camera",
 "label": "Camera",
-"y": 678.7,
-"h": 15.3,
-"x": 117.0,
-"w": 19.7,
+"y": 677.3,
+"h": 14.3,
+"x": 40.0,
+"w": 18.3,
+"s": "fixed"
+},
+{
+"t": "StaticText",
+"id": "",
+"label": "Camera",
+"y": 675.7,
+"h": 18.0,
+"x": 40.0,
+"w": 84.0,
 "s": "fixed"
 },
 {
 "t": "Button",
 "id": "mytrees-add-library",
-"label": "Choose from your photos",
-"y": 722.7,
-"h": 48.0,
-"x": 20.0,
-"w": 362.0,
+"label": "Your photos",
+"y": 662.7,
+"h": 44.0,
+"x": 152.0,
+"w": 153.3,
 "s": "fixed"
 },
 {
 "t": "Image",
 "id": "photo.on.rectangle",
 "label": "photo.on.rectangle",
-"y": 738.3,
-"h": 16.7,
-"x": 91.3,
-"w": 20.0,
+"y": 677.0,
+"h": 15.7,
+"x": 172.0,
+"w": 19.0,
+"s": "fixed"
+},
+{
+"t": "StaticText",
+"id": "",
+"label": "Your photos",
+"y": 675.8,
+"h": 18.0,
+"x": 172.0,
+"w": 115.3,
 "s": "fixed"
 },
 {
@@ -4607,7 +4697,7 @@
 {
 "t": "Button",
 "id": "tab-my-trees",
-"label": "My trees",
+"label": "Profile",
 "y": 798.0,
 "h": 50.0,
 "x": 243.7,
@@ -4627,21 +4717,51 @@
 {
 "t": "StaticText",
 "id": "",
-"label": "My trees",
+"label": "Profile",
 "y": 830.5,
 "h": 12.0,
-"x": 256.4,
-"w": 44.7,
+"x": 261.8,
+"w": 34.0,
 "s": "fixed"
 },
 {
 "t": "Button",
 "id": "tab-collect",
-"label": "Collect a tree",
+"label": "Add a tree",
 "y": 794.0,
 "h": 58.0,
 "x": 328.0,
 "w": 58.0,
+"s": "fixed"
+},
+{
+"t": "Image",
+"id": "tree.fill",
+"label": "tree.fill",
+"y": 803.3,
+"h": 25.7,
+"x": 340.7,
+"w": 25.3,
+"s": "fixed"
+},
+{
+"t": "Image",
+"id": "plus.circle.fill",
+"label": "Add",
+"y": 812.3,
+"h": 17.7,
+"x": 355.7,
+"w": 17.7,
+"s": "fixed"
+},
+{
+"t": "StaticText",
+"id": "",
+"label": "Add",
+"y": 830.5,
+"h": 12.0,
+"x": 347.0,
+"w": 20.0,
 "s": "fixed"
 }
 ]
@@ -4723,7 +4843,7 @@
 {
 "t": "Button",
 "id": "",
-"label": "Amsterdam",
+"label": "Amsterdam, Pending",
 "y": 235.3,
 "h": 155.7,
 "x": 20.0,
@@ -4731,13 +4851,53 @@
 "s": "178"
 },
 {
+"t": "StaticText",
+"id": "tile-pending",
+"label": "Pending",
+"y": 241.3,
+"h": 18.0,
+"x": 26.0,
+"w": 55.0,
+"s": "178"
+},
+{
 "t": "Button",
 "id": "",
-"label": "Amsterdam",
+"label": "Amsterdam, Pending",
 "y": 235.3,
 "h": 155.7,
 "x": 142.7,
 "w": 116.7,
+"s": "178"
+},
+{
+"t": "StaticText",
+"id": "tile-pending",
+"label": "Pending",
+"y": 241.3,
+"h": 18.0,
+"x": 148.7,
+"w": 55.0,
+"s": "178"
+},
+{
+"t": "Button",
+"id": "mytrees-add-tile",
+"label": "Add a tree",
+"y": 235.3,
+"h": 155.7,
+"x": 265.3,
+"w": 116.7,
+"s": "178"
+},
+{
+"t": "Image",
+"id": "plus",
+"label": "Add",
+"y": 291.7,
+"h": 18.0,
+"x": 314.7,
+"w": 18.0,
 "s": "178"
 },
 {
@@ -4853,7 +5013,7 @@
 {
 "t": "Button",
 "id": "tab-my-trees",
-"label": "My trees",
+"label": "Profile",
 "y": 798.0,
 "h": 50.0,
 "x": 243.7,
@@ -4873,21 +5033,51 @@
 {
 "t": "StaticText",
 "id": "",
-"label": "My trees",
+"label": "Profile",
 "y": 830.5,
 "h": 12.0,
-"x": 256.4,
-"w": 44.7,
+"x": 261.8,
+"w": 34.0,
 "s": "fixed"
 },
 {
 "t": "Button",
 "id": "tab-collect",
-"label": "Collect a tree",
+"label": "Add a tree",
 "y": 794.0,
 "h": 58.0,
 "x": 328.0,
 "w": 58.0,
+"s": "fixed"
+},
+{
+"t": "Image",
+"id": "tree.fill",
+"label": "tree.fill",
+"y": 803.3,
+"h": 25.7,
+"x": 340.7,
+"w": 25.3,
+"s": "fixed"
+},
+{
+"t": "Image",
+"id": "plus.circle.fill",
+"label": "Add",
+"y": 812.3,
+"h": 17.7,
+"x": 355.7,
+"w": 17.7,
+"s": "fixed"
+},
+{
+"t": "StaticText",
+"id": "",
+"label": "Add",
+"y": 830.5,
+"h": 12.0,
+"x": 347.0,
+"w": 20.0,
 "s": "fixed"
 }
 ]

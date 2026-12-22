@@ -407,6 +407,18 @@
         "what": "More for El Árbol del Tule right",
         "why": "Touch area, not drawing: the button is the iPhone's 44, laid out as 24 and hanging 20 past the column (Home.swift trendRow, Discover.kt TrendRow), its dots centred at 308 on both (screenshot, night QA 2026-12-08). Android widens it to its 48 minimum touch area and UI Automator cuts that at the next column's start (326), so its right edge reads 4 short.",
         "within": 5
+      },
+      {
+        "what": "tab-collect left",
+        "why": "Android's docked tab bar, 56 above the system bar with a word under every item, where the iPhone floats its capsule (_android_forced \"Tab bar\", Hidde 2026-11-17)."
+      },
+      {
+        "what": "tab-collect right",
+        "why": "Android's docked tab bar, 56 above the system bar with a word under every item, where the iPhone floats its capsule (_android_forced \"Tab bar\", Hidde 2026-11-17)."
+      },
+      {
+        "what": "tab-my-trees | tab-collect",
+        "why": "Android's docked tab bar, 56 above the system bar with a word under every item, where the iPhone floats its capsule (_android_forced \"Tab bar\", Hidde 2026-11-17)."
       }
     ]
   },
@@ -473,6 +485,30 @@
       {
         "what": "mytrees-add-library -> tab-discover",
         "why": "The two add buttons stand 4.4 lower than the iPhone's (the half stop, 52 percent of a taller visible height); the rest is Android's docked tab bar, whose items start 14.7 lower than the iPhone's floating capsule (_android_forced \"Tab bar\", Hidde 2026-11-17). It follows the device's bars: 37.6 on CI's emulator, 49.5 on the Mac's (status bar 24 against 47.6). Night QA 2026-12-08."
+      },
+      {
+        "what": "tab-collect left",
+        "why": "Android's docked tab bar, 56 above the system bar with a word under every item, where the iPhone floats its capsule (_android_forced \"Tab bar\", Hidde 2026-11-17)."
+      },
+      {
+        "what": "tab-collect right",
+        "why": "Android's docked tab bar, 56 above the system bar with a word under every item, where the iPhone floats its capsule (_android_forced \"Tab bar\", Hidde 2026-11-17)."
+      },
+      {
+        "what": "tab-my-trees | tab-collect",
+        "why": "Android's docked tab bar, 56 above the system bar with a word under every item, where the iPhone floats its capsule (_android_forced \"Tab bar\", Hidde 2026-11-17)."
+      },
+      {
+        "what": "mytrees-add-camera -> tab-discover",
+        "why": "The half stop is 52 percent of the visible height on both (BottomSheet.swift SheetHeight.half, MapSheet.kt SheetStops.HALF). The emulator's visible height is 846 against the iPhone's 778, so the sheet rests lower and its content ends further from the tab bar: the same rule on a taller screen."
+      },
+      {
+        "what": "Camera -> tab-discover",
+        "why": "The half stop is 52 percent of the visible height on both (BottomSheet.swift SheetHeight.half, MapSheet.kt SheetStops.HALF). The emulator's visible height is 846 against the iPhone's 778, so the sheet rests lower and its content ends further from the tab bar: the same rule on a taller screen."
+      },
+      {
+        "what": "Your photos -> tab-my-trees",
+        "why": "The half stop is 52 percent of the visible height on both (BottomSheet.swift SheetHeight.half, MapSheet.kt SheetStops.HALF). The emulator's visible height is 846 against the iPhone's 778, so the sheet rests lower and its content ends further from the tab bar: the same rule on a taller screen."
       }
     ]
   },
@@ -658,6 +694,18 @@
       },
       {
         "what": "tab-discover | tab-my-trees",
+        "why": "Android's docked tab bar, 56 above the system bar with a word under every item, where the iPhone floats its capsule (_android_forced \"Tab bar\", Hidde 2026-11-17)."
+      },
+      {
+        "what": "tab-collect left",
+        "why": "Android's docked tab bar, 56 above the system bar with a word under every item, where the iPhone floats its capsule (_android_forced \"Tab bar\", Hidde 2026-11-17)."
+      },
+      {
+        "what": "tab-collect right",
+        "why": "Android's docked tab bar, 56 above the system bar with a word under every item, where the iPhone floats its capsule (_android_forced \"Tab bar\", Hidde 2026-11-17)."
+      },
+      {
+        "what": "tab-my-trees | tab-collect",
         "why": "Android's docked tab bar, 56 above the system bar with a word under every item, where the iPhone floats its capsule (_android_forced \"Tab bar\", Hidde 2026-11-17)."
       }
     ]
