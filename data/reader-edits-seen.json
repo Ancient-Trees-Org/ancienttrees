@@ -5500,6 +5500,22 @@
     "species": "Pedunculate Oak"
    }
   },
+  "b3dd59a4-4bb7-48e6-8ed9-8a22638e459e": {
+   "seen_at": "2026-12-22T14:23:58",
+   "tree": "rotterdam/rot_020",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 51.908889,
+    "lng": 4.448232,
+    "months": [
+     12
+    ],
+    "name": "Historisch Delfshaven boom",
+    "note": null,
+    "species": null
+   }
+  },
   "b3f9f6cc-5523-439f-87cb-33e086ef8efa": {
    "seen_at": "2026-12-02T15:02:04",
    "tree": "bologna/bol_016",
