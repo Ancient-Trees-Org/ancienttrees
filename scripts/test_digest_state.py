@@ -55,6 +55,11 @@ class State(unittest.TestCase):
         self.files["a"] = "2"
         self.assertEqual(ds.problems(), ["a changed since"])
 
+    def test_a_tests_own_ledger_starts_nothing(self):
+        ds.done(ds.begin(), "1", self.yesterday)
+        ds.changed("test", os.path.join(self.dir.name, "ledger.json"))
+        self.assertEqual(ds.problems(), [])
+
     def test_an_older_day_is_found(self):
         ds.done(ds.begin(), "1", "2026-01-01")
         self.assertTrue(ds.problems())

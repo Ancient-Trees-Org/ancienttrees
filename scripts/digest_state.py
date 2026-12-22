@@ -97,8 +97,12 @@ def done(token, page, day):
     return True
 
 
-def changed(why):
-    """Never raises: recording his answer matters more than the page."""
+def changed(why, path=None):
+    """Never raises: recording his answer matters more than the page. `path` is
+    the ledger just written: a test writes one of its own, outside data/, and
+    that is no answer (the commit hook's tests kept the page refreshing)."""
+    if path is not None and not os.path.abspath(str(path)).startswith(os.path.join(ROOT, "data") + os.sep):
+        return
     if os.environ.get("CI") or os.environ.get("DIGEST_BUILDING"):
         return
     try:

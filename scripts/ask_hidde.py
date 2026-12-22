@@ -46,7 +46,7 @@ def save(doc):
         json.dump(doc, fh, ensure_ascii=False, indent=1)
         fh.write("\n")
     import digest_state  # the digest page hides and rebuilds itself (2026-12-22)
-    digest_state.changed("a photo question answered")
+    digest_state.changed("a photo question answered", LEDGER)
 
 
 def open_questions():

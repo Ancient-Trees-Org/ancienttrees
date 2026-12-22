@@ -73,7 +73,7 @@ def save(doc):
         json.dump(doc, fh, ensure_ascii=False, indent=1, sort_keys=True)
         fh.write("\n")
     import digest_state  # the digest page hides and rebuilds itself (2026-12-22)
-    digest_state.changed("feedback closed")
+    digest_state.changed("feedback closed", LEDGER)
 
 
 def _key():
