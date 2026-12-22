@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-22 reader judge: one mail reply, no trees waiting
+
+No reader's tree, photograph, report, note check or edit waited; `reader_backlog.py --unjudged` empty at start and end. One mail reply to today's Hong Kong ambassador invitation was a kind no: recorded with `ambassador.py --declined` (never asked for Hong Kong again) and feedback 2925 closed `handled`. Nothing changed on the site.
+
 ## 2026-12-22 eleventh attempt: same state, nothing built
 
 No claims standing, 0 READY leads, prepare.py names no workable staged city (own research paused). Rung 2: the iOS run 50925141219 failed because its `test` and `floor-look` jobs were cancelled at 57 minutes (runner capacity, not an assertion; `look` and `floor` passed), same as the earlier attempts' answer. The one open app bug (Perth tree count) waits for the reader's confirmation. Shipped nothing.
