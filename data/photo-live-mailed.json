@@ -3119,27 +3119,8 @@
    ]
   },
   "p_4064b82aff8911752e244c2a": {
-   "last": "2026-12-15",
-   "pending": [
-    {
-     "sighting_id": "66c75a89-c1d5-4029-89ca-ad00e5c014b3",
-     "tree_id": "hkg_002",
-     "tree_name": "The Stone Wall Trees of Forbes Street",
-     "city": "Hong Kong",
-     "city_slug": "hong-kong",
-     "display_name": null,
-     "live": "2026-12-15"
-    },
-    {
-     "sighting_id": "84031c2b-d4a2-4005-aaa0-384cc4f7a7a4",
-     "tree_id": "hkg_022",
-     "tree_name": "The Mountain Fig of Victoria Park",
-     "city": "Hong Kong",
-     "city_slug": "hong-kong",
-     "display_name": null,
-     "live": "2026-12-17"
-    }
-   ],
+   "last": "2026-12-22",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "dcffbd99-b1c4-403e-87c3-48ae83bf6d51",
@@ -3150,6 +3131,16 @@
      "sighting_id": "202f4482-0421-4ae4-b820-0ea186530fb8",
      "tree_id": "hkg_007",
      "mailed": "2026-12-15"
+    },
+    {
+     "sighting_id": "66c75a89-c1d5-4029-89ca-ad00e5c014b3",
+     "tree_id": "hkg_002",
+     "mailed": "2026-12-22"
+    },
+    {
+     "sighting_id": "84031c2b-d4a2-4005-aaa0-384cc4f7a7a4",
+     "tree_id": "hkg_022",
+     "mailed": "2026-12-22"
     }
    ]
   },
@@ -4578,18 +4569,8 @@
    ]
   },
   "p_d9b2a1d66fd1f88e2711c9a1": {
-   "last": "2026-12-10",
-   "pending": [
-    {
-     "sighting_id": "16325411-165b-4ed1-8762-8a95f820cdad",
-     "tree_id": "ell_001",
-     "tree_name": "The Winnie the Pooh Oak",
-     "city": "Ellesmere",
-     "city_slug": "ellesmere",
-     "display_name": null,
-     "live": "2026-12-21"
-    }
-   ],
+   "last": "2026-12-22",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "afb2e0c0-8c5b-420d-9b5a-dd30d21d0af3",
@@ -4630,6 +4611,11 @@
      "sighting_id": "a23fd916-6acd-48b8-b44f-fffa67f00280",
      "tree_id": "mrk_001",
      "mailed": "2026-12-10"
+    },
+    {
+     "sighting_id": "16325411-165b-4ed1-8762-8a95f820cdad",
+     "tree_id": "ell_001",
+     "mailed": "2026-12-22"
     }
    ]
   },
