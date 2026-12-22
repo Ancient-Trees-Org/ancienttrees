@@ -871,6 +871,7 @@ def night_mails():
     on the page he opens (Hidde, 2026-12-08: "we hadden afgesproken dat je
     mails zou klaarzetten daar heb ik niks van gemerkt"; they sat only in
     mail.md and morning.html). A draft whose file is gone was sent or dropped."""
+    import sent_drafts
     night = os.path.join(ROOT, "out", "night")
     try:
         days = sorted(d for d in os.listdir(night) if os.path.isfile(os.path.join(night, d, "mail.md")))
@@ -884,6 +885,10 @@ def night_mails():
     for path in dict.fromkeys(re.findall(r"Draft: (drafts/[\w./-]+\.md)", text)):
         full = os.path.join(ROOT, path)
         if not os.path.isfile(full):
+            continue
+        # Sent since the morning's overview was written (2026-12-22, a reply
+        # that stood under "ready for you" an hour after it had gone).
+        if sent_drafts.marked_sent(full) or sent_drafts.status_of(path) == "sent":
             continue
         with open(full, encoding="utf-8") as fh:
             draft = fh.read()
