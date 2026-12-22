@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-22 night window, sixth attempt: nothing to ship
+
+Same state as the fifth. No claims standing, `leads.py --ready` 0, `passcheck.py --pending` shows 2 unwritten trees (taiwan, wexford: under the six-tree minimum for a pass, wexford held for its pin) and the rest stale files, duplicates or id clashes. health.py rung 2 is the 12-21 iOS runner failure (already answered) and the Perth count BUG row waiting on the reader. Shipped nothing.
+
 ## 2026-12-22 reader judge: the Seoul ambassador's reply filed
 
 - One mail reply was waiting (2917): the Seoul ambassador agrees to look at the trees our "Looking after" mail named. Their badge has been in place since 2026-12-20 and nothing on the page changes yet, so it is closed `handled`. Their changes will come in through Suggest an edit.
