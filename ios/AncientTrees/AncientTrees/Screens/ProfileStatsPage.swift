@@ -23,6 +23,7 @@ struct StatsRow: View {
     @Environment(Profiles.self) private var profiles
     @Environment(Account.self) private var account
     @Environment(Navigator.self) private var navigator
+    @Environment(\.dynamicTypeSize) private var typeSize
     @State private var stats: ProfileStats?
 
     var body: some View {
@@ -45,15 +46,23 @@ struct StatsRow: View {
         navigator.push = .stats(userId: userId, name: name)
     }
 
+    /// POLARSTEPS' ROW, measured on Hidde's own profile (2026-12-22: "zou je de
+    /// opzet qua fontsize en uitlijning van polarsteps kunnen jatten"): the first
+    /// number 8 in from the picture above it, three equal columns, a hairline 31
+    /// tall between them with 13 after it, 17 over 13. No chevron, as there: it
+    /// took its width out of the third column only.
     private func row(_ s: ProfileStats) -> some View {
-        HStack(alignment: .top, spacing: 0) {
-            stat(s.found, StatWords.found(s.found), seal: true)
-            stat(s.photos, StatWords.photos(s.photos))
-            stat(s.collected, String(localized: "collected", comment: "under a number: trees collected"))
-            Image(systemName: "chevron.right").font(.caption.weight(.semibold))
-                .foregroundStyle(Brand.inkSoft.opacity(0.6))
-                .frame(maxHeight: .infinity)
+        // Equal columns, and a long word ("premières trouvailles") takes what it
+        // needs from the other two; at the largest text one under the other.
+        ViewThatFits(in: .horizontal) {
+            columns(s, whole: true)
+            if typeSize.isAccessibilitySize {
+                VStack(alignment: .leading, spacing: 8) { cells(s, whole: false, stacked: true) }
+            } else {
+                columns(s, whole: false)
+            }
         }
+        .padding(.horizontal, 8)
         .fixedSize(horizontal: false, vertical: true)
         .frame(minHeight: 44)
         .contentShape(.rect)
@@ -62,16 +71,32 @@ struct StatsRow: View {
         .accessibilityIdentifier("profile-stats-row")
     }
 
-    private func stat(_ n: Int, _ label: String, seal: Bool = false) -> some View {
-        VStack(alignment: .leading, spacing: 1) {
+    private func columns(_ s: ProfileStats, whole: Bool) -> some View {
+        HStack(alignment: .center, spacing: 0) { cells(s, whole: whole) }
+    }
+
+    @ViewBuilder private func cells(_ s: ProfileStats, whole: Bool, stacked: Bool = false) -> some View {
+        stat(s.found, StatWords.found(s.found), first: true, seal: true, whole: whole)
+        stat(s.photos, StatWords.photos(s.photos), first: stacked, whole: whole)
+        stat(s.collected, String(localized: "collected", comment: "under a number: trees collected"), first: stacked, whole: whole)
+    }
+
+    private func stat(_ n: Int, _ label: String, first: Bool = false, seal: Bool = false, whole: Bool) -> some View {
+        VStack(alignment: .leading, spacing: 0) {
             HStack(spacing: 4) {
-                Text(n, format: .number).font(.brand(22, .bold, relativeTo: .title3)).foregroundStyle(Brand.ink)
-                if seal, n > 0 { FirstFindSeal(size: 15) }
+                Text(n, format: .number).font(.brand(17, .bold, relativeTo: .headline)).foregroundStyle(Brand.ink)
+                if seal, n > 0 { FirstFindSeal(size: 14) }
             }
             Text(label).font(.footnote).foregroundStyle(Brand.inkSoft)
-                .lineLimit(1).minimumScaleFactor(0.8)
+                .lineLimit(1).minimumScaleFactor(0.7)
+                .fixedSize(horizontal: whole, vertical: false)
         }
+        .padding(.leading, first ? 0 : 13)
+        .padding(.trailing, 6)
         .frame(maxWidth: .infinity, alignment: .leading)
+        .overlay(alignment: .leading) {
+            if !first { Rectangle().fill(Brand.hairline).frame(width: 1, height: 31) }
+        }
     }
 }
 
@@ -79,7 +104,7 @@ struct StatsRow: View {
 enum StatWords {
     static func found(_ n: Int) -> String { n == 1 ? String(localized: "first find", comment: "under the number 1") : String(localized: "first finds", comment: "under a number") }
     static func photos(_ n: Int) -> String { n == 1 ? String(localized: "photo", comment: "under the number 1") : String(localized: "photos", comment: "under a number") }
-    static func notes(_ n: Int) -> String { n == 1 ? String(localized: "note", comment: "under the number 1") : String(localized: "notes", comment: "under a number") }
+    static func hearts(_ n: Int) -> String { n == 1 ? String(localized: "heart", comment: "under the number 1") : String(localized: "hearts", comment: "under a number") }
 }
 
 struct ProfileStatsPage: View {
@@ -124,7 +149,7 @@ struct ProfileStatsPage: View {
         LazyVGrid(columns: [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)], spacing: 10) {
             tile(s.found, StatWords.found(s.found), String(localized: "New on the map"), seal: true)
             tile(s.photos, StatWords.photos(s.photos), String(localized: "On the trees' pages"))
-            tile(s.notes, StatWords.notes(s.notes), String(localized: "Written on trees"))
+            if let h = s.hearts { tile(h, StatWords.hearts(h), String(localized: "On the photos")) }
             tile(s.collected, String(localized: "collected", comment: "under a number: trees collected"), String(localized: "Trees visited"))
         }
         .padding(.top, 4)
@@ -228,7 +253,7 @@ struct LeaderboardSoon: View {
                 HStack(alignment: .firstTextBaseline, spacing: 8) {
                     Text("Leaderboards").font(.brand(20, .bold, relativeTo: .title3)).foregroundStyle(Brand.ink)
                         .accessibilityAddTraits(.isHeader)
-                    Text("Coming soon").font(.caption.weight(.semibold)).foregroundStyle(Brand.moss)
+                    Text("Coming soon in Plus").font(.caption.weight(.semibold)).foregroundStyle(Brand.moss)
                         .padding(.horizontal, 8).padding(.vertical, 3)
                         .background(Brand.mossTint, in: .capsule)
                 }

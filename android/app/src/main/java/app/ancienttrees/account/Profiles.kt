@@ -548,7 +548,7 @@ object DemoPeople {
     /** The numbers on Marieke's profile and on your own (DemoPeople.swift). */
     fun stats(args: List<String>, userId: String): ProfileStats? {
         if (!on(args) || (userId != all[0].userId && userId != Account.STAND_IN_ID)) return null
-        return ProfileStats(1, 6, 2, 4, listOf("brn_001", "brn_002", "brn_008", "brn_005", "lon_002"))
+        return ProfileStats(1, 6, 9, 4, listOf("brn_001", "brn_002", "brn_008", "brn_005", "lon_002"))
     }
 
     fun publicProfile(args: List<String>, userId: String): Profiles.PublicProfile? {

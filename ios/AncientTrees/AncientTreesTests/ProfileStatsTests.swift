@@ -6,11 +6,16 @@ import Testing
 
 struct ProfileStatsTests {
     @Test func theServersAnswerDecodes() throws {
-        let s = try JSONDecoder().decode(ProfileStats.self, from: Data(#"{"found":21,"photos":77,"notes":17,"collected":27,"trees":["a","b"]}"#.utf8))
-        #expect(s.found == 21 && s.photos == 77 && s.notes == 17 && s.collected == 27 && s.trees == ["a", "b"])
+        let s = try JSONDecoder().decode(ProfileStats.self, from: Data(#"{"found":21,"photos":77,"hearts":17,"collected":27,"trees":["a","b"]}"#.utf8))
+        #expect(s.found == 21 && s.photos == 77 && s.hearts == 17 && s.collected == 27 && s.trees == ["a", "b"])
         #expect(!s.isEmpty)
     }
     /// A private profile answers null: no row, never a crash.
+    /// The server before 2026-12-22's second paste: no hearts, so no tile, never a zero.
+    @Test func anAnswerWithoutHeartsHasNone() throws {
+        let s = try JSONDecoder().decode(ProfileStats.self, from: Data(#"{"found":1,"photos":2,"notes":3,"collected":4,"trees":[]}"#.utf8))
+        #expect(s.hearts == nil)
+    }
     @Test func aPrivateProfileIsNoNumbers() {
         #expect((try? JSONDecoder().decode(ProfileStats.self, from: Data("null".utf8))) == nil)
     }

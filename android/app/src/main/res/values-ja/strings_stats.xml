@@ -5,13 +5,13 @@
     <string name="stats_found_other">初発見</string>
     <string name="stats_photo_one">写真</string>
     <string name="stats_photo_other">写真</string>
-    <string name="stats_note_one">メモ</string>
-    <string name="stats_note_other">メモ</string>
+    <string name="stats_heart_one">ハート</string>
+    <string name="stats_heart_other">ハート</string>
     <string name="stats_collected">集めた木</string>
     <string name="stats_title">%1$sさんの木</string>
     <string name="stats_found_sub">地図に新しく追加</string>
     <string name="stats_photos_sub">木のページに掲載</string>
-    <string name="stats_notes_sub">木について書いたもの</string>
+    <string name="stats_hearts_sub">写真に付いた数</string>
     <string name="stats_collected_sub">訪れた木</string>
     <string name="stats_where">場所</string>
     <string name="stats_places_one">1か所</string>
@@ -23,7 +23,7 @@
     <string name="stats_oldest_line">樹齢約%1$d年 · %2$s</string>
     <string name="stats_failed">現在表示できません。</string>
     <string name="board_title">ランキング</string>
-    <string name="board_soon">近日公開</string>
+    <string name="board_soon">Plusで近日公開</string>
     <string name="board_body">Ancient Trees Plusで、国内と世界での順位を確認できます。</string>
     <string name="board_tell">公開されたら知らせて</string>
 </resources>

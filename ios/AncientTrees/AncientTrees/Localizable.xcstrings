@@ -35523,94 +35523,94 @@
         }
       }
     },
-    "note": {
+    "heart": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notiz"
+            "value": "Herz"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "nota"
+            "value": "corazón"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "note"
+            "value": "cœur"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "nota"
+            "value": "cuore"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "メモ"
+            "value": "ハート"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "notitie"
+            "value": "hartje"
           }
         },
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "nota"
+            "value": "coração"
           }
         }
       }
     },
-    "notes": {
+    "hearts": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notizen"
+            "value": "Herzen"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "notas"
+            "value": "corazones"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "notes"
+            "value": "cœurs"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "note"
+            "value": "cuori"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "メモ"
+            "value": "ハート"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "notities"
+            "value": "hartjes"
           }
         },
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "notas"
+            "value": "corações"
           }
         }
       }
@@ -35799,48 +35799,48 @@
         }
       }
     },
-    "Written on trees": {
+    "On the photos": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zu Bäumen geschrieben"
+            "value": "Auf den Fotos"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Escritas sobre árboles"
+            "value": "En las fotos"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Écrites sur des arbres"
+            "value": "Sur les photos"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scritte sugli alberi"
+            "value": "Sulle foto"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "木について書いたもの"
+            "value": "写真に付いた数"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bij bomen geschreven"
+            "value": "Op de foto's"
           }
         },
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "Escritas sobre árvores"
+            "value": "Nas fotografias"
           }
         }
       }
@@ -36259,48 +36259,48 @@
         }
       }
     },
-    "Coming soon": {
+    "Coming soon in Plus": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Demnächst"
+            "value": "Demnächst in Plus"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Próximamente"
+            "value": "Próximamente en Plus"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bientôt"
+            "value": "Bientôt dans Plus"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "In arrivo"
+            "value": "In arrivo con Plus"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "近日公開"
+            "value": "Plusで近日公開"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Binnenkort"
+            "value": "Binnenkort in Plus"
           }
         },
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "Em breve"
+            "value": "Em breve no Plus"
           }
         }
       }

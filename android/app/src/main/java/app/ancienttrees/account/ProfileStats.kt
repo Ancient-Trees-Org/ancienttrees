@@ -12,13 +12,14 @@ import org.json.JSONObject
 data class ProfileStats(
     val found: Int,
     val photos: Int,
-    val notes: Int,
+    /** Hearts other people gave their photographs; null until the server counts them. */
+    val hearts: Int?,
     val collected: Int,
     /** Trees they visited or put on the map. No dates, no order. */
     val trees: List<String>,
 ) {
     /** Nothing to show yet: the profile then has no row of zeros. */
-    val isEmpty: Boolean get() = found == 0 && photos == 0 && notes == 0 && collected == 0
+    val isEmpty: Boolean get() = found == 0 && photos == 0 && collected == 0
 
     data class Place(val name: String, val trees: Int)
 
@@ -26,7 +27,7 @@ data class ProfileStats(
         fun parse(body: String): ProfileStats? = runCatching {
             val j = JSONObject(body)
             val t = j.getJSONArray("trees")
-            ProfileStats(j.getInt("found"), j.getInt("photos"), j.getInt("notes"), j.getInt("collected"),
+            ProfileStats(j.getInt("found"), j.getInt("photos"), if (j.isNull("hearts")) null else j.getInt("hearts"), j.getInt("collected"),
                 (0 until t.length()).map { t.getString(it) })
         }.getOrNull()
 

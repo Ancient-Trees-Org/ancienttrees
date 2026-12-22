@@ -526,22 +526,7 @@ private fun WhoYouAre(signedIn: Boolean, email: String?, mine: MyTrees, actions:
         val places = p?.myPlaces.orEmpty()
         val early = header?.earlyAdopter == true
         if (signedIn && (places.isNotEmpty() || early)) {
-            // Collect.swift: .frame(minHeight: 44).padding(.vertical, -9.5), 44 to hit
-            // and the pill's own height to lay out; at 44 the tags sat 9 lower.
-            Row(
-                horizontalArrangement = Arrangement.spacedBy(6.dp),
-                verticalAlignment = Alignment.CenterVertically,
-                modifier = Modifier
-                    .layout { m, c ->
-                        val pl = m.measure(c)
-                        val t = 9.5.dp.roundToPx()
-                        layout(pl.width, (pl.height - 2 * t).coerceAtLeast(0)) { pl.place(0, -t) }
-                    }
-                    .heightIn(min = 44.dp),
-            ) {
-                AmbassadorBadge(places, size = 13, open = { a -> header?.openPlace?.invoke(a.placeSlug, a.placeName) })
-                if (early) EarlyAdopterBadge(13)
-            }
+            TagLine(places, early) { a -> header?.openPlace?.invoke(a.placeSlug, a.placeName) }
         }
     }
 }

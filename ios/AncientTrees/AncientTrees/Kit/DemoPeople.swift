@@ -43,7 +43,7 @@ public enum DemoPeople {
     public static func stats(_ userId: String) -> ProfileStats? {
         // The fake session's account (Account.swift, -signed-in) is all zeros.
         guard on, userId == all[0].user_id || userId == "00000000-0000-0000-0000-000000000000" else { return nil }
-        return ProfileStats(found: 1, photos: 6, notes: 2, collected: 4,
+        return ProfileStats(found: 1, photos: 6, hearts: 9, collected: 4,
                             trees: ["brn_001", "brn_002", "brn_008", "brn_005", "lon_002"])
     }
 

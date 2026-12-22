@@ -11,6 +11,7 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
@@ -77,6 +78,31 @@ fun AmbassadorBadge(
         ) { pill() }
     } else {
         Box(Modifier.testTag("ambassador-badge")) { pill() }
+    }
+}
+
+/**
+ * The tags under a name, always one line (AmbassadorBadge.swift line; Hidde, 2026-12-22): early adopter
+ * steps aside when the two do not fit. 44 to hit, the pill's own height to lay out.
+ */
+@Composable
+fun TagLine(places: List<Profiles.Ambassador>, early: Boolean, open: (Profiles.Ambassador) -> Unit) {
+    androidx.compose.ui.layout.SubcomposeLayout(Modifier.fillMaxWidth()) { c ->
+        val free = androidx.compose.ui.unit.Constraints()
+        val gap = 6.dp.roundToPx()
+        val lone = subcompose("place") { AmbassadorBadge(places, size = 13, open = open) }.firstOrNull()
+        val gold = if (early) subcompose("early") { EarlyAdopterBadge(13) }.first() else null
+        val goldWidth = gold?.maxIntrinsicWidth(free.maxHeight) ?: 0
+        val placeWidth = lone?.maxIntrinsicWidth(free.maxHeight) ?: 0
+        val both = lone == null || gold == null || placeWidth + gap + goldWidth <= c.maxWidth
+        val a = lone?.measure(free.copy(maxWidth = c.maxWidth))
+        val b = if (both) gold?.measure(free.copy(maxWidth = c.maxWidth)) else null
+        val hit = maxOf(44.dp.roundToPx(), a?.height ?: 0, b?.height ?: 0)
+        val trim = 9.5.dp.roundToPx()
+        layout(c.maxWidth, hit - 2 * trim) {
+            a?.place(0, (hit - a.height) / 2 - trim)
+            b?.place(if (a == null) 0 else a.width + gap, (hit - b.height) / 2 - trim)
+        }
     }
 }
 

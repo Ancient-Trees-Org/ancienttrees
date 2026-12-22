@@ -10,13 +10,14 @@ import Foundation
 public struct ProfileStats: Decodable, Sendable, Hashable {
     public let found: Int
     public let photos: Int
-    public let notes: Int
+    /// Hearts other people gave their photographs; nothing until the server counts them.
+    public let hearts: Int?
     public let collected: Int
     /// Trees they visited or put on the map. No dates, no order.
     public let trees: [String]
 
     /// Nothing to show yet: the profile then has no row of zeros.
-    public var isEmpty: Bool { found == 0 && photos == 0 && notes == 0 && collected == 0 }
+    public var isEmpty: Bool { found == 0 && photos == 0 && collected == 0 }
 
     public struct Place: Hashable, Sendable { public let name: String; public let trees: Int }
 

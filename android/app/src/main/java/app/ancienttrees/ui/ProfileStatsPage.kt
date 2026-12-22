@@ -34,6 +34,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.layout.Layout
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -64,7 +65,7 @@ private fun foundWord(n: Int) = stringResource(if (n == 1) R.string.stats_found_
 @Composable
 private fun photoWord(n: Int) = stringResource(if (n == 1) R.string.stats_photo_one else R.string.stats_photo_other)
 @Composable
-private fun noteWord(n: Int) = stringResource(if (n == 1) R.string.stats_note_one else R.string.stats_note_other)
+private fun heartWord(n: Int) = stringResource(if (n == 1) R.string.stats_heart_one else R.string.stats_heart_other)
 
 /** Three numbers under the name; the whole row opens the page. */
 @Composable
@@ -73,8 +74,34 @@ fun StatsRow(host: PeopleHost, userId: String, name: String, reload: Int = 0) {
     var stats by remember(userId) { mutableStateOf(ProfileStats.cached(userId)) }
     LaunchedEffect(userId, reload) { stats = load(host, userId, fresh = reload > 1) }
     val s = stats?.takeIf { !it.isEmpty } ?: return
-    Row(
-        verticalAlignment = Alignment.CenterVertically,
+    // Equal columns, and a long word ("premières trouvailles") takes what it needs from the
+    // other two; where the three do not fit, one under the other (ProfileStatsPage.swift row).
+    Layout(
+        measurePolicy = { all, c ->
+            val cells = all.filterIndexed { i, _ -> i % 2 == 0 }
+            val lines = all.filterIndexed { i, _ -> i % 2 == 1 }
+            val after = 13.dp.roundToPx()
+            val need = cells.mapIndexed { i, m -> m.maxIntrinsicWidth(Int.MAX_VALUE) + if (i > 0) after else 0 }
+            if (need.sum() > c.maxWidth) {
+                val gap = 8.dp.roundToPx()
+                val p = cells.map { it.measure(c.copy(minWidth = 0, minHeight = 0)) }
+                layout(c.maxWidth, p.sumOf { it.height } + gap * (p.size - 1)) { var y = 0; p.forEach { it.place(0, y); y += it.height + gap } }
+            } else {
+                var left = c.maxWidth
+                val w = need.mapIndexed { i, n -> maxOf(n, left / (need.size - i)).coerceAtMost(left - need.drop(i + 1).sum()).also { left -= it } }
+                val p = cells.map { it.measure(c.copy(minWidth = 0, minHeight = 0)) }
+                val d = lines.map { it.measure(c.copy(minWidth = 0, minHeight = 0)) }
+                val h = maxOf(p.maxOf { it.height }, c.minHeight)
+                layout(c.maxWidth, h) {
+                    var x = 0
+                    p.forEachIndexed { i, it ->
+                        if (i > 0) d[i - 1].let { l -> l.place(x, (h - l.height) / 2) }
+                        it.place(if (i > 0) x + after else x, (h - it.height) / 2)
+                        x += w[i]
+                    }
+                }
+            }
+        },
         modifier = Modifier
             .fillMaxWidth()
             .heightIn(min = 44.dp)
@@ -82,24 +109,32 @@ fun StatsRow(host: PeopleHost, userId: String, name: String, reload: Int = 0) {
                 Measure.event("stats-open", mapOf("whose" to if (name.isEmpty()) "mine" else "other"))
                 host.openStats(userId, name)
             }
+            // Polarsteps' row, measured (ProfileStatsPage.swift row, 2026-12-22): 8 in from the picture,
+            // three equal columns, a hairline between them, no chevron.
+            .padding(horizontal = 8.dp)
             .testTag("profile-stats-row"),
-    ) {
-        Stat(s.found, foundWord(s.found), Modifier.weight(1f), seal = true)
-        Stat(s.photos, photoWord(s.photos), Modifier.weight(1f))
-        Stat(s.collected, stringResource(R.string.stats_collected), Modifier.weight(1f))
-        Icon(Sym.ChevronRight, null, tint = brand.inkSoft.copy(alpha = 0.6f), modifier = Modifier.size(18.dp))
-    }
+        content = {
+            Stat(s.found, foundWord(s.found), seal = true)
+            Divider()
+            Stat(s.photos, photoWord(s.photos))
+            Divider()
+            Stat(s.collected, stringResource(R.string.stats_collected))
+        },
+    )
 }
 
 @Composable
-private fun Stat(n: Int, label: String, modifier: Modifier, seal: Boolean = false) {
+private fun Divider() = Box(Modifier.size(1.dp, 31.dp).background(Brand.colors.hairline))
+
+@Composable
+private fun Stat(n: Int, label: String, seal: Boolean = false) {
     val brand = Brand.colors
-    Column(modifier, verticalArrangement = Arrangement.spacedBy(1.dp)) {
+    Column(Modifier.padding(end = 6.dp)) {
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
-            Text(NumberFormat.getIntegerInstance().format(n), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 22.sp, color = brand.ink)
-            if (seal && n > 0) FirstFindSeal(16.dp)
+            Text(NumberFormat.getIntegerInstance().format(n), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 17.sp, lineHeight = 21.sp, color = brand.ink)
+            if (seal && n > 0) FirstFindSeal(14.dp)
         }
-        Text(label, fontSize = 13.sp, color = brand.inkSoft, maxLines = 1, overflow = TextOverflow.Ellipsis)
+        Text(label, fontSize = 13.sp, lineHeight = 17.sp, color = brand.inkSoft, maxLines = 1, overflow = TextOverflow.Ellipsis)
     }
 }
 
@@ -149,8 +184,9 @@ private fun Numbers(host: PeopleHost, s: ProfileStats) {
             Tile(s.photos, photoWord(s.photos), stringResource(R.string.stats_photos_sub), Modifier.weight(1f))
         }
         Row(Modifier.height(IntrinsicSize.Min), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-            Tile(s.notes, noteWord(s.notes), stringResource(R.string.stats_notes_sub), Modifier.weight(1f))
+            s.hearts?.let { Tile(it, heartWord(it), stringResource(R.string.stats_hearts_sub), Modifier.weight(1f)) }
             Tile(s.collected, stringResource(R.string.stats_collected), stringResource(R.string.stats_collected_sub), Modifier.weight(1f))
+            if (s.hearts == null) Box(Modifier.weight(1f))
         }
     }
     if (trees.isNotEmpty()) Places(trees)

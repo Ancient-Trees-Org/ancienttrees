@@ -11,10 +11,15 @@
 --    tree's page. Written by scripts/sightings_link.py on every knock from the
 --    city files, as `added` is; one sending can carry four and not all go up.
 --    Until it is written a published photograph counts as one.
--- 2. profile_stats(uid): the four counts, and the ids of the trees they
+-- 2. profile_stats(uid): the counts, and the ids of the trees they
 --    visited or put on the map, from which each surface reads places, species
 --    and the oldest tree. Nothing public_profile() did not already show for the
---    trees; new to a visitor are the counts of photographs and notes.
+--    trees; new to a visitor are the counts of photographs, notes
+--    and hearts. HEARTS came the same day (Hidde: "ik zou dat misschien eerder
+--    likes op"), in place of notes on the page: what other people gave their
+--    photographs, never their own, matched to the photograph as
+--    my_photo_activity() does (heart-per-photo.sql), so the page and Activity
+--    count the same. Notes stay in the answer for builds that still read them.
 --
 -- WHO MAY ASK: anybody for a public profile, and you for your own, public or
 -- not. Private and unknown both answer null. No dates.
@@ -38,6 +43,15 @@ as $$
                from public.sightings sg
                where sg.user_id = p.user_id and sg.status = 'published' and sg.tree_id is not null),
     'notes', (select count(*) from public.tree_notes n where n.user_id = p.user_id and not n.hidden),
+    'hearts', (select count(*) from public.photo_likes l
+               where l.user_id <> p.user_id
+                 and regexp_replace(l.photo_id, '-(extra-[0-9]+|f-[0-9a-f]{8})$', '') in (
+                   select sg.id::text from public.sightings sg
+                   where sg.user_id = p.user_id and sg.status = 'published' and sg.photo is not null
+                   union
+                   select f.key from public.feed f
+                   where f.user_id = p.user_id and not f.hidden
+                     and f.key !~* '^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$')),
     'collected', (select count(*) from public.visited v where v.user_id = p.user_id),
     'trees', coalesce((select json_agg(t.tree_id order by t.tree_id) from (
         select v.tree_id from public.visited v where v.user_id = p.user_id

@@ -20,7 +20,8 @@ export const PROFILE_STATS_JS = `
   function track(n, v) { try { if (window.at && at.track) at.track(n, v); } catch (e) {} }
   function fill(root, s) {
     root.querySelectorAll('[data-stat]').forEach(function(b) {
-      var n = s[b.getAttribute('data-stat')] || 0;
+      var k = b.getAttribute('data-stat'), n = s[k] || 0;
+      if (k === 'hearts') b.hidden = s.hearts == null;   // nothing until the server counts them
       b.querySelector('b').textContent = num(n);
       var w = b.querySelector('[data-one]');
       w.textContent = w.getAttribute(n === 1 ? 'data-one' : 'data-many');
@@ -39,7 +40,7 @@ export const PROFILE_STATS_JS = `
       body: JSON.stringify({ uid: uid }) })
       .then(function(r) { return r.ok ? r.json() : null; })
       .then(function(s) {
-        if (!s || !(s.found || s.photos || s.notes || s.collected)) return;
+        if (!s || !(s.found || s.photos || s.collected)) return;
         fill(row, s);
         row.hidden = false;
         window.dispatchEvent(new Event('resize'));   // the phone sheet measures its header

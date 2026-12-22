@@ -59,7 +59,7 @@ fun FirstFindPill(modifier: Modifier = Modifier, large: Boolean = false, feed: B
     ) {
         FirstFindSeal(if (feed) 15.dp else if (large) 14.dp else 12.dp)
         Text(label, fontSize = if (feed) 12.sp else if (large) 11.sp else 10.sp, fontWeight = FontWeight.SemiBold,
-            color = brand.onMoss, maxLines = 1, lineHeight = if (feed) 14.sp else if (large) 13.sp else 12.sp)
+            color = brand.onMoss, maxLines = 2, lineHeight = if (feed) 14.sp else if (large) 13.sp else 12.sp)
     }
 }
 

@@ -5,13 +5,13 @@
     <string name="stats_found_other">eerste vondsten</string>
     <string name="stats_photo_one">foto</string>
     <string name="stats_photo_other">foto\'s</string>
-    <string name="stats_note_one">notitie</string>
-    <string name="stats_note_other">notities</string>
+    <string name="stats_heart_one">hartje</string>
+    <string name="stats_heart_other">hartjes</string>
     <string name="stats_collected">verzameld</string>
     <string name="stats_title">Bomen van %1$s</string>
     <string name="stats_found_sub">Nieuw op de kaart</string>
     <string name="stats_photos_sub">Op de boompagina\'s</string>
-    <string name="stats_notes_sub">Bij bomen geschreven</string>
+    <string name="stats_hearts_sub">Op de foto\'s</string>
     <string name="stats_collected_sub">Bezochte bomen</string>
     <string name="stats_where">Waar</string>
     <string name="stats_places_one">1 plaats</string>
@@ -23,7 +23,7 @@
     <string name="stats_oldest_line">Ongeveer %1$d jaar · %2$s</string>
     <string name="stats_failed">We kunnen dit nu even niet laten zien.</string>
     <string name="board_title">Ranglijsten</string>
-    <string name="board_soon">Binnenkort</string>
+    <string name="board_soon">Binnenkort in Plus</string>
     <string name="board_body">Bekijk waar je staat in jouw land en wereldwijd, met Ancient Trees Plus.</string>
     <string name="board_tell">Laat het me weten als het er is</string>
 </resources>

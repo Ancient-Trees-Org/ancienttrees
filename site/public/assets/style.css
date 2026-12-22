@@ -1072,6 +1072,10 @@ button.profile-avatar.profile-edit { border: 0; padding: 0; cursor: pointer; }
 }
 .profile-badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
 .profile-badges .profile-ambassador, .profile-badges .profile-early { margin: 0; }
+/* Always one line (Hidde, 2026-12-22): early adopter steps aside when it does not fit
+   beside the ambassador tag. It wraps to a second line that is not shown. */
+.profile-badges .profile-ambassador { max-width: 100%; box-sizing: border-box; overflow: hidden; white-space: nowrap; }
+.profile-badges { height: 32px; overflow: hidden; row-gap: 12px; align-items: center; align-content: flex-start; }
 .profile-badges:not(:has(> :not([hidden]))) { display: none; }
 /* 44px, Apple's own minimum, which the first sweep of the app found broken in
    four places. A gear is the easiest control on a page to under-size. */

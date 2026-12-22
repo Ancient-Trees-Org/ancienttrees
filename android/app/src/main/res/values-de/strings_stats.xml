@@ -5,13 +5,13 @@
     <string name="stats_found_other">Erstfunde</string>
     <string name="stats_photo_one">Foto</string>
     <string name="stats_photo_other">Fotos</string>
-    <string name="stats_note_one">Notiz</string>
-    <string name="stats_note_other">Notizen</string>
+    <string name="stats_heart_one">Herz</string>
+    <string name="stats_heart_other">Herzen</string>
     <string name="stats_collected">gesammelt</string>
     <string name="stats_title">Bäume von %1$s</string>
     <string name="stats_found_sub">Neu auf der Karte</string>
     <string name="stats_photos_sub">Auf den Baumseiten</string>
-    <string name="stats_notes_sub">Zu Bäumen geschrieben</string>
+    <string name="stats_hearts_sub">Auf den Fotos</string>
     <string name="stats_collected_sub">Besuchte Bäume</string>
     <string name="stats_where">Wo</string>
     <string name="stats_places_one">1 Ort</string>
@@ -23,7 +23,7 @@
     <string name="stats_oldest_line">Etwa %1$d Jahre · %2$s</string>
     <string name="stats_failed">Das können wir gerade nicht anzeigen.</string>
     <string name="board_title">Ranglisten</string>
-    <string name="board_soon">Demnächst</string>
+    <string name="board_soon">Demnächst in Plus</string>
     <string name="board_body">Sieh, wo du in deinem Land und weltweit stehst, mit Ancient Trees Plus.</string>
     <string name="board_tell">Sag mir, wenn es da ist</string>
 </resources>

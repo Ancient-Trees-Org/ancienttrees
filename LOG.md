@@ -1,6 +1,14 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-22 session: the numbers on a profile, set as Polarsteps sets them
+
+- **The row** (first finds, photos, collected) copies Polarsteps' countries, followers and following, measured on Hidde's own profile: 17 over 13, 8 in from the picture, equal columns with a hairline, no chevron. A long word takes the room it needs, and at the largest text the three stand one under the other. iPhone, Android and web.
+- **The tags under a name are one line** (Hidde, on a reader who looks after two places): early adopter steps aside when it does not fit beside the ambassador tag. His plan is to bring it back with badges later. The gap above and below the tags on somebody else's profile is smaller too.
+- **Hearts instead of notes** on the page behind the row (Hidde: is a note worth a statistic?). Counted by `profile_stats()`, other people's hearts only. **Needs `supabase/profile-stats.sql` pasted once more**; until then the page shows three counts.
+- **Leaderboards are tagged "Coming soon in Plus"**, in every language.
+- Android, found on the way: a narrow phone lost the word "following" beside Follow, and the First find label lost its second word in French.
+
 ## 2026-12-22 reader judge: a Madrid ginkgo and the Madrid cedar's first photograph
 
 - **Live**: a new reader's tree, The Ginkgo below the Faro de Moncloa (madrid/mad_021): a broad, low-branched old ginkgo in Parque del Oeste, the reader's photograph leads, pin on their phone's GPS fix, titles in seven languages, the Spanish page with it. Madrid's texts now count twenty-one trees (the intro no longer says the regional catalogue protects every one).

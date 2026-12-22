@@ -811,15 +811,11 @@ private fun PersonInner(host: PeopleHost, userId: String, onBack: () -> Unit) {
             if (p != null) {
                 StatsRow(host, userId, p.displayName, loads)
                 if (p.ambassador.isNotEmpty() || early) {
-                    Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
-                        AmbassadorBadge(p.ambassador.map { Profiles.Ambassador(p.userId, it.lowercase(), it, true) }, size = 13,
-                            open = { a ->
-                                val slug = host.catalogue?.browse?.cities.orEmpty().firstOrNull { it.name == a.placeName }?.slug
-                                    ?: java.text.Normalizer.normalize(a.placeName, java.text.Normalizer.Form.NFD)
-                                        .replace(Regex("\\p{M}+"), "").lowercase().replace(" ", "-")
-                                host.openPlace(slug, a.placeName)
-                            })
-                        if (early) EarlyAdopterBadge(13)
+                    TagLine(p.ambassador.map { Profiles.Ambassador(p.userId, it.lowercase(), it, true) }, early) { a ->
+                        val slug = host.catalogue?.browse?.cities.orEmpty().firstOrNull { it.name == a.placeName }?.slug
+                            ?: java.text.Normalizer.normalize(a.placeName, java.text.Normalizer.Form.NFD)
+                                .replace(Regex("\\p{M}+"), "").lowercase().replace(" ", "-")
+                        host.openPlace(slug, a.placeName)
                     }
                 }
                 LaneTabs(lane) { lane = it }
@@ -876,7 +872,9 @@ fun FollowLine(followers: Int, following: Int, onFollowers: (() -> Unit)? = null
     val f2 = stringResource(R.string.people_following_word)
     if (onFollowers != null && onFollowing != null) {
         // Two taps, each 44 tall to hit, as the iPhone's countButton.
-        Row(horizontalArrangement = Arrangement.spacedBy(14.dp), verticalAlignment = Alignment.CenterVertically) {
+        // One under the other where they do not fit beside Follow (PersonProfile.swift's
+        // ViewThatFits); a narrow phone lost the word "following". 22 apart, as there.
+        androidx.compose.foundation.layout.FlowRow(horizontalArrangement = Arrangement.spacedBy(14.dp), verticalArrangement = Arrangement.spacedBy((-22).dp)) {
             FollowCount(followers, f1, "person-followers", onFollowers)
             FollowCount(following, f2, "person-following", onFollowing)
         }
@@ -902,7 +900,7 @@ private fun FollowCount(n: Int, word: String, tag: String, onClick: () -> Unit) 
                 withStyle(SpanStyle(fontWeight = FontWeight.Bold)) { append("$n") }
                 append(" $word")
             },
-            fontSize = 13.sp, color = brand.inkSoft, maxLines = 1,
+            fontSize = 13.sp, color = brand.inkSoft, maxLines = 1, softWrap = false, overflow = TextOverflow.Ellipsis,
         )
     }
 }

@@ -5,13 +5,13 @@
     <string name="stats_found_other">first finds</string>
     <string name="stats_photo_one">photo</string>
     <string name="stats_photo_other">photos</string>
-    <string name="stats_note_one">note</string>
-    <string name="stats_note_other">notes</string>
+    <string name="stats_heart_one">heart</string>
+    <string name="stats_heart_other">hearts</string>
     <string name="stats_collected">collected</string>
     <string name="stats_title">%1$s\'s trees</string>
     <string name="stats_found_sub">New on the map</string>
     <string name="stats_photos_sub">On the trees\' pages</string>
-    <string name="stats_notes_sub">Written on trees</string>
+    <string name="stats_hearts_sub">On the photos</string>
     <string name="stats_collected_sub">Trees visited</string>
     <string name="stats_where">Where</string>
     <string name="stats_places_one">1 place</string>
@@ -23,7 +23,7 @@
     <string name="stats_oldest_line">About %1$d years · %2$s</string>
     <string name="stats_failed">We can\'t show this right now.</string>
     <string name="board_title">Leaderboards</string>
-    <string name="board_soon">Coming soon</string>
+    <string name="board_soon">Coming soon in Plus</string>
     <string name="board_body">See where you rank in your country and worldwide, with Ancient Trees Plus.</string>
     <string name="board_tell">Tell me when it\'s here</string>
 </resources>

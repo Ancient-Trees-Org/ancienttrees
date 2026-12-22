@@ -5,13 +5,13 @@
     <string name="stats_found_other">primeiras descobertas</string>
     <string name="stats_photo_one">foto</string>
     <string name="stats_photo_other">fotos</string>
-    <string name="stats_note_one">nota</string>
-    <string name="stats_note_other">notas</string>
+    <string name="stats_heart_one">coração</string>
+    <string name="stats_heart_other">corações</string>
     <string name="stats_collected">colecionadas</string>
     <string name="stats_title">Árvores de %1$s</string>
     <string name="stats_found_sub">Novas no mapa</string>
     <string name="stats_photos_sub">Nas páginas das árvores</string>
-    <string name="stats_notes_sub">Escritas sobre árvores</string>
+    <string name="stats_hearts_sub">Nas fotografias</string>
     <string name="stats_collected_sub">Árvores visitadas</string>
     <string name="stats_where">Onde</string>
     <string name="stats_places_one">1 lugar</string>
@@ -23,7 +23,7 @@
     <string name="stats_oldest_line">Cerca de %1$d anos · %2$s</string>
     <string name="stats_failed">Não conseguimos mostrar isto agora.</string>
     <string name="board_title">Classificações</string>
-    <string name="board_soon">Em breve</string>
+    <string name="board_soon">Em breve no Plus</string>
     <string name="board_body">Vê em que lugar estás no teu país e no mundo, com o Ancient Trees Plus.</string>
     <string name="board_tell">Avisa-me quando chegar</string>
 </resources>

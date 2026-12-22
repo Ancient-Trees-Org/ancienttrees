@@ -42,6 +42,23 @@ struct AmbassadorBadge: View {
         }
     }
 
+    /// THE TAGS UNDER A NAME, ALWAYS ONE LINE (Hidde, 2026-12-22, on a reader who
+    /// looks after two places: "wil je echt 2 regels en tags? Of moet de early
+    /// adapter dan gewoon wijken?"). Early adopter steps aside when the two do
+    /// not fit; the ambassador tag keeps its size. 44 to hit, the pill's own
+    /// height to lay out, so the space above and below is the pill's.
+    static func line(_ places: [Profiles.Ambassador], early: Bool, open: @escaping (Profiles.Ambassador) -> Void) -> some View {
+        ViewThatFits(in: .horizontal) {
+            HStack(spacing: 6) {
+                AmbassadorBadge(places: places, size: 13, open: open).fixedSize()
+                if early { EarlyAdopterBadge(size: 13).fixedSize() }
+            }
+            if places.isEmpty { EarlyAdopterBadge(size: 13) } else { AmbassadorBadge(places: places, size: 13, open: open) }
+        }
+        .frame(minHeight: 44)
+        .padding(.vertical, -9.5)
+    }
+
     @ViewBuilder private var pill: some View {
         if !places.isEmpty {
             HStack(spacing: 4) {

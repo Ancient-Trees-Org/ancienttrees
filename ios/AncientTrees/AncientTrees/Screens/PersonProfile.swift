@@ -52,10 +52,7 @@ struct PersonProfileView: View {
                 if let p = profile {
                     StatsRow(userId: userId, name: p.display_name, reload: loads)
                     if !p.ambassador.isEmpty || earlyAdopter {
-                        ViewThatFits(in: .horizontal) {
-                            HStack(spacing: 6) { tags(p) }
-                            VStack(alignment: .leading, spacing: 4) { tags(p) }
-                        }
+                        tags(p)
                     }
                     lanePicker
                     grid(p)
@@ -216,22 +213,19 @@ struct PersonProfileView: View {
         .accessibilityIdentifier("person-profile-follow")
     }
 
-    @ViewBuilder private func tags(_ p: Profiles.PublicProfile) -> some View {
-        if !p.ambassador.isEmpty {
-            // The badge opens its place, as your own does on My trees (Hidde,
-            // 2026-11-26: "als je ... drukt op zijn badge, dan word je niet
-            // naar die stad geleid"). The feed names a place by name, so the
-            // map's search finds it the way a typed name would.
-            AmbassadorBadge(places: p.ambassador.map {
-                Profiles.Ambassador(user_id: p.user_id, place_slug: $0.lowercased(), place_name: $0, public: true)
-            }, size: 13, open: { a in
-                let guess = a.place_name.folding(options: .diacriticInsensitive, locale: nil)
-                    .lowercased().replacingOccurrences(of: " ", with: "-")
-                let slug = catalogue.facets.cities.first(where: { $0.name == a.place_name })?.slug ?? guess
-                navigator.push = .city(slug)
-            }).fixedSize()
+    private func tags(_ p: Profiles.PublicProfile) -> some View {
+        // The badge opens its place, as your own does on My trees (Hidde,
+        // 2026-11-26: "als je ... drukt op zijn badge, dan word je niet
+        // naar die stad geleid"). The feed names a place by name, so the
+        // map's search finds it the way a typed name would.
+        AmbassadorBadge.line(p.ambassador.map {
+            Profiles.Ambassador(user_id: p.user_id, place_slug: $0.lowercased(), place_name: $0, public: true)
+        }, early: earlyAdopter) { a in
+            let guess = a.place_name.folding(options: .diacriticInsensitive, locale: nil)
+                .lowercased().replacingOccurrences(of: " ", with: "-")
+            let slug = catalogue.facets.cities.first(where: { $0.name == a.place_name })?.slug ?? guess
+            navigator.push = .city(slug)
         }
-        if earlyAdopter { EarlyAdopterBadge(size: 13).fixedSize() }
     }
 
     // MARK: - the two lists, Collect.swift's tabs and grid

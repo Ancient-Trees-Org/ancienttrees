@@ -992,14 +992,6 @@ struct CollectView: View {
     /// find-people beside it. The tree count lives in the All chip below.
     @ViewBuilder private var header: some View { whoYouAre }
 
-    @ViewBuilder private var tags: some View {
-        if !profiles.myPlaces.isEmpty {
-            AmbassadorBadge(places: profiles.myPlaces, size: 13,
-                            open: { navigator.push = .city($0.place_slug) }).fixedSize()
-        }
-        if earlyAdopter { EarlyAdopterBadge(size: 13).fixedSize() }
-    }
-
     @ViewBuilder private var whoYouAre: some View {
         VStack(alignment: .leading, spacing: 12) {
             whoRow
@@ -1011,20 +1003,10 @@ struct CollectView: View {
             // YOUR TAGS ON THEIR OWN ROW, under the whole header and level
             // with the page's left edge (Hidde, 2026-10-16: "the alignment is
             // pretty bad" about tags above the name; then option 1 of five:
-            // the gold tag beside the ambassador tag). Ambassador first;
-            // side by side, stacked only if the full width cannot hold both.
+            // the gold tag beside the ambassador tag). Ambassador first, and
+            // alone when the two do not fit (AmbassadorBadge.line).
             if account.isSignedIn, !profiles.myPlaces.isEmpty || earlyAdopter {
-                ViewThatFits(in: .horizontal) {
-                    HStack(spacing: 6) { tags }
-                    VStack(alignment: .leading, spacing: 4) { tags }
-                }
-                // 44 to hit, the pill's own height to lay out (Hidde,
-                // 2026-10-20, the "midden" spacing pass): the ambassador
-                // tag's 44-point tap frame added ten invisible points above
-                // and below the tags. Always 44 tall here, so the overhang is
-                // the same with one tag or two.
-                .frame(minHeight: 44)
-                .padding(.vertical, -9.5)
+                AmbassadorBadge.line(profiles.myPlaces, early: earlyAdopter) { navigator.push = .city($0.place_slug) }
             }
         }
     }
