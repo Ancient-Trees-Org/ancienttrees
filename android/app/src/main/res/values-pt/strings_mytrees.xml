@@ -6,7 +6,7 @@
     <string name="mt_signin_prompt">Regista-te e inicia sessão para adicionar e guardar árvores.</string>
     <string name="mt_collected">Colecionadas</string>
     <string name="mt_signin_collect">Inicia sessão para adicionar árvores com a câmara ou a partir das tuas fotos.</string>
-    <string name="mt_collected_empty">Adicionas aqui uma árvore fotografando-a com o botão da câmara.</string>
+    <string name="mt_collected_empty">Podes adicionar uma árvore tirando uma fotografia ou carregando uma que já tenhas.</string>
     <string name="mt_all">Todas %1$d</string>
     <plurals name="mt_followers">
         <item quantity="one">seguidor</item>
@@ -17,11 +17,7 @@
     <string name="mt_find_people">Encontrar pessoas</string>
     <string name="mt_edit_profile">Editar o teu perfil</string>
     <string name="mt_change_photo">Mudar a tua foto e o teu nome</string>
-    <string name="mt_first_tree">A tua primeira árvore está a %1$s</string>
-    <string name="mt_start_with">Começa por esta árvore</string>
-    <string name="mt_mission_body">Colecionas fotografando-a lá.</string>
-    <string name="mt_show_way">Mostrar o caminho</string>
-    <string name="mt_no_trees">Ainda sem árvores</string>
+    <string name="mt_no_trees">Coleciona as árvores que visitas</string>
     <string name="mt_no_trees_body">Podes adicionar qualquer árvore que fotografes, agora ou a partir das tuas fotos.</string>
     <string name="mt_not_loaded">As tuas árvores não carregaram</string>
     <string name="mt_not_loaded_body">Verifica a tua ligação e tenta de novo.</string>
@@ -70,4 +66,7 @@
     <string name="mg_confirm_body">As tuas fotos passam para a página dela e esta cópia sai das tuas árvores.</string>
     <string name="mg_confirm">Juntar árvores</string>
     <string name="mg_done">Árvores juntadas</string>
+    <string name="mt_collect_body">Podes colecionar uma árvore com uma fotografia tirada no local ou uma que já tenhas.</string>
+    <string name="mt_camera">Câmara</string>
+    <string name="mt_your_photos">As tuas fotos</string>
 </resources>

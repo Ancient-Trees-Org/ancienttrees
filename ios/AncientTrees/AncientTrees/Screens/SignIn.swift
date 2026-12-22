@@ -533,30 +533,25 @@ struct SignInSheet: View {
     /// WEEKLY TREE MAIL AND PRODUCT UPDATES (Hidde, 2026-12-08): unticked, above
     /// the terms, where AllTrails puts it. Under every way in since 2026-12-17
     /// ("bouw het vakje"): 530 of 928 new accounts came through Google or Apple
-    /// and never saw it. iOS has no checkbox of its own; SF Symbols' square, our moss.
+    /// and never saw it.
+    ///
+    /// A SWITCH AS WIDE AS THE BUTTONS since 2026-12-22 (Hidde, on the box: "die
+    /// staat heel gek uitgelijnd", then "optie b schakelaar is wel t mooist"):
+    /// iOS' own control, off until somebody turns it on.
     private var mailBox: some View {
-        Button { mailYes.toggle() } label: {
-            HStack(alignment: .firstTextBaseline, spacing: 10) {
-                Image(systemName: mailYes ? "checkmark.square.fill" : "square")
-                    .font(.system(size: 19))
-                    .foregroundStyle(mailYes ? Brand.moss : Brand.inkSoft)
-                Text(MailConsent.boxWords)
-                    .font(.subheadline).foregroundStyle(Brand.ink)
-                    .multilineTextAlignment(.leading)
-                    .fixedSize(horizontal: false, vertical: true)
-                Spacer(minLength: 0)
-            }
-            .padding(.horizontal, 6)
-            .frame(minHeight: 44)
-            .contentShape(.rect)
+        Toggle(isOn: $mailYes) {
+            Text(MailConsent.boxWords)
+                .font(.subheadline).foregroundStyle(Brand.ink)
+                .multilineTextAlignment(.leading)
+                .fixedSize(horizontal: false, vertical: true)
         }
-        .buttonStyle(.plain)
-        // The whole row takes the height its words need. Without it the row
-        // was squeezed to 44 at the largest text size while its three lines
-        // (fixed above) drew 129 tall, over the terms line (sweep, iPhone SE,
-        // 2026-12-17; the terms line's own fixedSize did not reach this).
+        .tint(Brand.moss)
+        .padding(.leading, 20).padding(.trailing, 12).padding(.vertical, 8)
+        .frame(minHeight: 52)
+        .overlay(RoundedRectangle(cornerRadius: 26, style: .continuous).strokeBorder(Brand.ink.opacity(0.14)))
+        // The row takes the height its words need: squeezed, it drew over the
+        // terms at the largest text size (sweep, iPhone SE, 2026-12-17).
         .fixedSize(horizontal: false, vertical: true)
-        .accessibilityAddTraits(mailYes ? .isSelected : [])
         .accessibilityIdentifier("signin-mail")
     }
 

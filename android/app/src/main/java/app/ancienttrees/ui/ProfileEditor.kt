@@ -41,7 +41,6 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Switch
-import androidx.compose.material3.SwitchDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -316,7 +315,7 @@ private fun PrivacyInner(
                             else -> confirming = true
                         }
                     },
-                    colors = SwitchDefaults.colors(checkedTrackColor = brand.moss, checkedThumbColor = Color.White),
+                    colors = brandSwitch(),
                 )
             }
             Text(

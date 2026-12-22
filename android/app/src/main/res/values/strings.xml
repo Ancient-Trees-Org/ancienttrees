@@ -98,7 +98,7 @@
     <string name="feed_people_title">People you may know</string>
     <string name="feed_people_not_now">Not now, %1$s</string>
     <string name="collect_a_tree">Collect a tree</string>
-    <string name="tab_collect">Collect</string>
+    <string name="tab_collect">Add</string>
     <!-- discover -->
     <string name="discover_search">Search a place, a tree or a species</string>
     <string name="discover_hero_1">Trees worth the walk,</string>
@@ -123,8 +123,8 @@
     <string name="discover_want_signin">Sign in to keep a list of trees you want to visit.</string>
     <string name="discover_species">By species</string>
     <string name="discover_islands">Tree islands</string>
-    <string name="discover_growing_title">The map is still growing</string>
-    <string name="discover_growing_body">You can add a tree by photographing it and filling in what you know.</string>
+    <string name="discover_growing_title">Know a tree that is not on the map?</string>
+    <string name="discover_growing_body">You can add a tree by taking a photo or uploading one you already have.</string>
     <string name="discover_add_tree">Add a tree</string>
     <string name="discover_more_near">More trees near you</string>
     <string name="discover_more_trees">More trees</string>
@@ -300,4 +300,5 @@
     <string name="camera_use_photo">Use photo</string>
     <string name="camera_shutter">Take photo</string>
     <string name="camera_switch">Switch camera</string>
+    <string name="signin_wall_line">Find old trees nearby and add your own.</string>
 </resources>

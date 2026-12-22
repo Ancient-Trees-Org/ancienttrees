@@ -94,7 +94,7 @@
     <string name="feed_people_title">知り合いかも</string>
     <string name="feed_people_not_now">%1$sさんの表示を閉じる</string>
     <string name="collect_a_tree">木を集める</string>
-    <string name="tab_collect">集める</string>
+    <string name="tab_collect">追加</string>
     <!-- discover -->
     <string name="discover_search">場所、木、樹種を検索</string>
     <string name="discover_hero_1">歩いて会いに行きたい木を、</string>
@@ -119,8 +119,8 @@
     <string name="discover_want_signin">ログインすると、行きたい木のリストを作れます。</string>
     <string name="discover_species">樹種から</string>
     <string name="discover_islands">木の島</string>
-    <string name="discover_growing_title">地図は今も広がっています</string>
-    <string name="discover_growing_body">木を撮影して、知っていることを書けば追加できます。</string>
+    <string name="discover_growing_title">地図にない木をご存じですか？</string>
+    <string name="discover_growing_body">写真を撮るか、すでにある写真をアップロードして木を追加できます。</string>
     <string name="discover_add_tree">木を追加</string>
     <string name="discover_more_near">近くのほかの木</string>
     <string name="discover_more_trees">ほかの木</string>
@@ -295,4 +295,5 @@
     <string name="photo_delete_title">この写真を削除しますか？</string>
     <string name="photo_delete_message">あなたの木から外れます。すでにその木のページに載っている場合は、そのまま残ります。</string>
     <string name="photo_deleted">写真を削除しました</string>
+    <string name="signin_wall_line">近くの古い木を見つけて、あなたの木も追加できます。</string>
 </resources>

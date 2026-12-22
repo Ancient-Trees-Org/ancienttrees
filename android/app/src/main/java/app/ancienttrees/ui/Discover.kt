@@ -521,6 +521,9 @@ private fun LazyListScope.discoverContent(
         }
     }
 
+    // Under the trees other people added, since 2026-12-22 (Home.swift growingCard).
+    block("growing") { GrowingCard(act.addTree) }
+
     block("cities") {
         Section(stringResource(R.string.discover_cities), seeAll = { open(DiscoverPage.Index(IndexKind.CITIES)) }) {
             Shelf(Modifier.padding(bottom = 4.dp)) {
@@ -600,8 +603,6 @@ private fun LazyListScope.discoverContent(
             }
         }
     }
-
-    block("growing") { GrowingCard(act.addTree) }
 
     // DOWN, NOT SIDEWAYS, AND IT DOES NOT END (Hidde, 2026-10-10): a grid of
     // three, nearest first. Only the rows on screen are drawn.
@@ -1156,7 +1157,7 @@ private fun SpeciesPill(sp: SpeciesCard, onClick: () -> Unit) {
     }
 }
 
-/** THE MAP IS NOT FINISHED, said out loud at the end of the browsing (Hidde, 2026-08-29). */
+/** THE MAP IS NOT FINISHED (Hidde, 2026-08-29), under New from visitors since 2026-12-22. */
 @Composable
 private fun GrowingCard(addTree: () -> Unit) {
     val brand = Brand.colors

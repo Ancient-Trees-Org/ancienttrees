@@ -96,7 +96,7 @@
     <string name="feed_people_title">Leute, die du vielleicht kennst</string>
     <string name="feed_people_not_now">Nicht jetzt, %1$s</string>
     <string name="collect_a_tree">Einen Baum sammeln</string>
-    <string name="tab_collect">Sammeln</string>
+    <string name="tab_collect">Hinzufügen</string>
     <!-- discover -->
     <string name="discover_search">Suche einen Ort, einen Baum oder eine Art</string>
     <string name="discover_hero_1">Bäume, die den Weg lohnen,</string>
@@ -121,8 +121,8 @@
     <string name="discover_want_signin">Melde dich an, um eine Liste der Bäume zu führen, die du besuchen willst.</string>
     <string name="discover_species">Nach Art</string>
     <string name="discover_islands">Bauminseln</string>
-    <string name="discover_growing_title">Die Karte wächst noch</string>
-    <string name="discover_growing_body">Du kannst einen Baum hinzufügen, indem du ihn fotografierst und einträgst, was du weißt.</string>
+    <string name="discover_growing_title">Kennst du einen Baum, der nicht auf der Karte ist?</string>
+    <string name="discover_growing_body">Du kannst einen Baum hinzufügen, indem du ein Foto machst oder eines hochlädst, das du schon hast.</string>
     <string name="discover_add_tree">Baum hinzufügen</string>
     <string name="discover_more_near">Mehr Bäume in deiner Nähe</string>
     <string name="discover_more_trees">Mehr Bäume</string>
@@ -297,4 +297,5 @@
     <string name="photo_delete_title">Dieses Foto löschen?</string>
     <string name="photo_delete_message">Es verschwindet aus deinen Bäumen. Steht es schon auf der Seite des Baums, bleibt es dort.</string>
     <string name="photo_deleted">Foto gelöscht</string>
+    <string name="signin_wall_line">Finde alte Bäume in deiner Nähe und füge eigene hinzu.</string>
 </resources>

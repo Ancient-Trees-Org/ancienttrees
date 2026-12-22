@@ -21,6 +21,7 @@ What is in it:
   pick the most hearted and saved ones, so a failed agent never stops the mail;
 - two near them: within NEAR_KM of a tree they saved, visited or photographed,
   else in the country on their profile, else that block is left out;
+- how to add a tree, every week (Hidde, 2026-12-22);
 - the Plus question, every week (Hidde, 2026-12-17: "gewoon elke keer"), to
   everybody who gets the mail, product updates on or not (Hidde, 2026-12-18);
 - under MIN_TREES good trees no mail that week.
@@ -83,6 +84,7 @@ T = {
     "en": dict(h="{n} new trees this week", sub="Added by people around the world. Here are our six favourites.",
                all="See all new trees", named="New {c}", country="New in your country", near="New near you",
                wrong="Not your country? <a>Change it</a>", nearsub="Close to trees you saved, visited or added",
+               add="Is a tree missing?", addp="You can add a tree by taking a photo or uploading one you already have.", addb="Add a tree",
                plus="Help us decide what to build next", plusp="We're working on Ancient Trees Plus. What would you like it to do that it doesn't do yet?",
                tell="Tell us", why="You signed up for our weekly tree mail.", allc="All trees {c}", map="See the map", off="Unsubscribe",
                settings="Email settings", privacy="Privacy", nl="the Netherlands", visitor="A visitor", like="Give a heart",
@@ -90,6 +92,7 @@ T = {
     "de": dict(h="{n} neue Bäume diese Woche", sub="Hinzugefügt von Menschen aus aller Welt. Das sind unsere sechs Favoriten.",
                all="Alle neuen Bäume ansehen", named="Neu {c}", country="Neu in deinem Land", near="Neu in deiner Nähe",
                wrong="Nicht dein Land? <a>Ändern</a>", nearsub="Nah an Bäumen, die du gespeichert, besucht oder hinzugefügt hast",
+               add="Fehlt ein Baum?", addp="Du kannst einen Baum hinzufügen, indem du ein Foto machst oder eines hochlädst, das du schon hast.", addb="Baum hinzufügen",
                plus="Hilf uns zu entscheiden, was wir als Nächstes bauen", plusp="Wir arbeiten an Ancient Trees Plus. Was soll es können, was es noch nicht kann?",
                tell="Sag es uns", why="Du hast dich für unsere wöchentliche Baum-Mail angemeldet.", allc="Alle Bäume {c}", map="Zur Karte", off="Abmelden",
                settings="E-Mail-Einstellungen", privacy="Datenschutz", nl="Niederlande", visitor="Ein Besucher", like="Ein Herz geben",
@@ -97,6 +100,7 @@ T = {
     "nl": dict(h="{n} nieuwe bomen deze week", sub="Toegevoegd door mensen over de hele wereld. Dit zijn onze zes favorieten.",
                all="Bekijk alle nieuwe bomen", named="Nieuw {c}", country="Nieuw in jouw land", near="Nieuw bij jou in de buurt",
                wrong="Niet jouw land? <a>Wijzig het</a>", nearsub="Dicht bij bomen die je hebt bewaard, bezocht of toegevoegd",
+               add="Mist er een boom?", addp="Je kunt een boom toevoegen door een foto te maken of er een te uploaden die je al hebt.", addb="Boom toevoegen",
                plus="Help ons kiezen wat we hierna bouwen", plusp="We werken aan Ancient Trees Plus. Wat zou je willen dat het kan, wat het nu nog niet kan?",
                tell="Vertel het ons", why="Je hebt je aangemeld voor onze wekelijkse boommail.", allc="Alle bomen {c}", map="Bekijk de kaart", off="Afmelden",
                settings="E-mailinstellingen", privacy="Privacy", nl="Nederland", visitor="Een bezoeker", like="Geef een hartje",
@@ -104,6 +108,7 @@ T = {
     "fr": dict(h="{n} nouveaux arbres cette semaine", sub="Ajoutés par des gens du monde entier. Voici nos six préférés.",
                all="Voir tous les nouveaux arbres", named="Nouveau {c}", country="Nouveau dans votre pays", near="Nouveau près de chez vous",
                wrong="Ce n'est pas votre pays ? <a>Le changer</a>", nearsub="Près d'arbres que vous avez enregistrés, visités ou ajoutés",
+               add="Il manque un arbre ?", addp="Vous pouvez ajouter un arbre en prenant une photo ou en envoyant une que vous avez déjà.", addb="Ajouter un arbre",
                plus="Aidez-nous à choisir la suite", plusp="Nous préparons Ancient Trees Plus. Que voudriez-vous qu'il fasse et qu'il ne fait pas encore ?",
                tell="Dites-nous", why="Vous êtes inscrit à notre e-mail hebdomadaire sur les arbres.", allc="Tous les arbres {c}", map="Voir la carte", off="Se désabonner",
                settings="Réglages des e-mails", privacy="Confidentialité", nl="Pays-Bas", visitor="Un visiteur", like="Donner un cœur",
@@ -111,6 +116,7 @@ T = {
     "es": dict(h="{n} árboles nuevos esta semana", sub="Añadidos por gente de todo el mundo. Estos son nuestros seis favoritos.",
                all="Ver todos los árboles nuevos", named="Nuevo {c}", country="Nuevo en tu país", near="Nuevo cerca de ti",
                wrong="¿No es tu país? <a>Cámbialo</a>", nearsub="Cerca de árboles que guardaste, visitaste o añadiste",
+               add="¿Falta un árbol?", addp="Puedes añadir un árbol haciendo una foto o subiendo una que ya tengas.", addb="Añadir un árbol",
                plus="Ayúdanos a decidir qué hacer ahora", plusp="Estamos preparando Ancient Trees Plus. ¿Qué te gustaría que hiciera que todavía no hace?",
                tell="Cuéntanos", why="Te apuntaste a nuestro correo semanal de árboles.", allc="Todos los árboles {c}", map="Ver el mapa", off="Darse de baja",
                settings="Ajustes de correo", privacy="Privacidad", nl="Países Bajos", visitor="Un visitante", like="Dar un corazón",
@@ -118,6 +124,7 @@ T = {
     "it": dict(h="{n} nuovi alberi questa settimana", sub="Aggiunti da persone di tutto il mondo. Ecco i nostri sei preferiti.",
                all="Vedi tutti i nuovi alberi", named="Novità {c}", country="Novità nel tuo paese", near="Novità vicino a te",
                wrong="Non è il tuo paese? <a>Cambialo</a>", nearsub="Vicino ad alberi che hai salvato, visitato o aggiunto",
+               add="Manca un albero?", addp="Puoi aggiungere un albero scattando una foto o caricandone una che hai già.", addb="Aggiungi un albero",
                plus="Aiutaci a decidere cosa fare dopo", plusp="Stiamo preparando Ancient Trees Plus. Cosa vorresti che facesse che ancora non fa?",
                tell="Diccelo", why="Ti sei iscritto alla nostra mail settimanale sugli alberi.", allc="Tutti gli alberi {c}", map="Vedi la mappa", off="Annulla l'iscrizione",
                settings="Impostazioni email", privacy="Privacy", nl="Paesi Bassi", visitor="Un visitatore", like="Dai un cuore",
@@ -125,6 +132,7 @@ T = {
     "pt": dict(h="{n} árvores novas esta semana", sub="Adicionadas por pessoas de todo o mundo. Estas são as nossas seis favoritas.",
                all="Ver todas as árvores novas", named="Novidades {c}", country="Novidades no teu país", near="Novidades perto de ti",
                wrong="Não é o teu país? <a>Altera-o</a>", nearsub="Perto de árvores que guardaste, visitaste ou adicionaste",
+               add="Falta uma árvore?", addp="Podes adicionar uma árvore tirando uma fotografia ou carregando uma que já tenhas.", addb="Adicionar uma árvore",
                plus="Ajuda-nos a decidir o que fazer a seguir", plusp="Estamos a preparar o Ancient Trees Plus. O que gostavas que fizesse e ainda não faz?",
                tell="Diz-nos", why="Subscreveste o nosso email semanal de árvores.", allc="Todas as árvores {c}", map="Ver o mapa", off="Cancelar a subscrição",
                settings="Definições de email", privacy="Privacidade", nl="Países Baixos", visitor="Um visitante", like="Dar um coração",
@@ -132,6 +140,7 @@ T = {
     "ja": dict(h="今週の新しい木：{n}本", sub="世界中の人が追加しました。私たちのお気に入りの6本です。",
                all="新しい木をすべて見る", named="{c}新しい木", country="あなたの国の新しい木", near="お近くの新しい木",
                wrong="国が違いますか？<a>変更する</a>", nearsub="保存、訪問、追加した木の近く",
+               add="載っていない木はありますか？", addp="写真を撮るか、すでにある写真をアップロードして木を追加できます。", addb="木を追加",
                plus="次に何を作るか、ご意見をください", plusp="Ancient Trees Plusを準備中です。今はまだできないことで、できるようになってほしいことは何ですか？",
                tell="意見を送る", why="毎週の木のメールにご登録いただいています。", allc="{c}木をすべて見る", map="地図を見る", off="配信停止",
                settings="メール設定", privacy="プライバシー", nl="オランダ", visitor="訪問者", like="ハートを送る",
@@ -393,6 +402,12 @@ def render(D, person):
         if path:
             out.append(button(label, link(path, kind + "-all"), quiet=True))
             text += ["", f"{label}: {SITE}{path}"]
+    # ADDING ONE, every week (Hidde, 2026-12-22, his words): readers asked for a
+    # way to add a tree that was already there.
+    add = link("/contribute", "add")
+    out += [rule % 40, f"<h2 {h2}>{e(L['add'])}</h2>",
+            f'<p style="margin:8px 0 20px;{sub % (16, 24)}">{e(L["addp"])}</p>', button(L["addb"], add, quiet=True)]
+    text += ["", L["add"], L["addp"], f"{L['addb']}: {add}"]
     if person.get("plus"):
         ask = link(page("/feed", lang), "plus", plus="mail")
         out += [rule % 40, f"<h2 {h2}>{e(L['plus'])}</h2>",

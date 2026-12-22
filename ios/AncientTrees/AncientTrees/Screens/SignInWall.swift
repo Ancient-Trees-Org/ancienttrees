@@ -45,9 +45,19 @@ struct SignInWall: View {
             // off at the top and the Privacy link at the foot (sweep,
             // 2026-12-18). The sign-in part is sized first (its priority
             // below); the top gets what is left, centred in it as the two
-            // spacers did, and shows the most that fits: icon and promise,
-            // the promise alone, or nothing. At ordinary sizes the first.
+            // spacers did, and shows the most that fits: icon, promise and
+            // line, icon and promise, the promise alone, or nothing. At ordinary sizes the first.
             ViewThatFits(in: .vertical) {
+                VStack(spacing: 26) {
+                    AppIconTile(size: 64, radius: 15)
+                    VStack(spacing: 12) {
+                        promise
+                        // What it is for, adding included (Hidde, 2026-12-22).
+                        Text("Find old trees nearby and add your own.")
+                            .font(.callout).foregroundStyle(Brand.inkSoft)
+                            .multilineTextAlignment(.center)
+                    }
+                }
                 VStack(spacing: 26) {
                     AppIconTile(size: 64, radius: 15)
                     promise

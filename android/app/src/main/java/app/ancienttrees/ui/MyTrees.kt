@@ -10,6 +10,8 @@
 
 package app.ancienttrees.ui
 
+import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.draw.rotate
 import android.graphics.Bitmap
 import android.graphics.BitmapFactory
 import android.util.LruCache
@@ -192,6 +194,7 @@ private fun MyTreesInner(
     // The country chip, nil for all of them (Hidde, 2026-10-09).
     var country by remember { mutableStateOf<String?>(null) }
     var selected by remember { mutableStateOf<Tree?>(null) }
+    var missionRaised by remember { mutableStateOf(false) }
     var before by remember { mutableStateOf<SheetHeight?>(null) }
     var recentre by remember { mutableIntStateOf(0) }
 
@@ -423,7 +426,17 @@ private fun MyTreesInner(
                     val nothing = visited.isEmpty() && wishlist.isEmpty() && ownTrees.isEmpty() && mine.sent.isEmpty()
                     val missed = nothing && (mine.missed || saves.missed)
                     if (shows && missed) NotLoaded(actions.reload)
-                    else if (shows && nothing) Mission(catalogue, origin, located, wishlist, saves, actions)
+                    else if (shows && nothing) {
+                        Mission(catalogue, origin, saves, mine, actions)
+                        // Open at full height while it is empty, once (Collect.swift mission): at half the
+                        // two buttons stood under the tab bar on a small phone.
+                        LaunchedEffect(Unit) {
+                            if (missionRaised) return@LaunchedEffect
+                            kotlinx.coroutines.delay(500)
+                            missionRaised = true
+                            if (sheet.height == SheetHeight.HALF) sheet.height = SheetHeight.FULL
+                        }
+                    }
                     if (!shows || !nothing) {
                         LanePicker(lane) {
                             if (it != lane) frameLane(it)
@@ -975,18 +988,41 @@ private fun SignedOutLane(lane: TreesLane, actions: MyTreesActions) {
     }
 }
 
-/** Collect.swift addPair: the add sheet's own pair, each opening its picker straight away. */
+/** Collect.swift addPair: two small ways in, side by side (Hidde, 2026-12-22: "2 kleine knoppen"), each opening its picker straight away. */
+@OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
 @Composable
-private fun AddPair(actions: MyTreesActions) {
-    Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-        SheetButtonView(SheetButton(stringResource(R.string.cf_take), SheetKind.PRIMARY, Sym.PhotoCamera) { actions.addPhoto(false) }, Modifier.testTag("mytrees-add-camera"))
-        SheetButtonView(SheetButton(stringResource(R.string.cf_choose), SheetKind.SECONDARY, Sym.PhotoLibrary) { actions.addPhoto(true) }, Modifier.testTag("mytrees-add-library"))
+private fun AddPair(actions: MyTreesActions, centred: Boolean = false) {
+    androidx.compose.foundation.layout.FlowRow(
+        horizontalArrangement = Arrangement.spacedBy(10.dp, if (centred) Alignment.CenterHorizontally else Alignment.Start),
+        verticalArrangement = Arrangement.spacedBy(10.dp),
+        modifier = Modifier.fillMaxWidth(),
+    ) {
+        AddButton(stringResource(R.string.mt_camera), Sym.PhotoCamera, "mytrees-add-camera") { actions.addPhoto(false) }
+        AddButton(stringResource(R.string.mt_your_photos), Sym.PhotoLibrary, "mytrees-add-library") { actions.addPhoto(true) }
+    }
+}
+
+@Composable
+private fun AddButton(title: String, icon: androidx.compose.ui.graphics.vector.ImageVector, tag: String, tap: () -> Unit) {
+    val brand = Brand.colors
+    Row(
+        Modifier
+            .heightIn(min = 48.dp)
+            .clip(CircleShape)
+            .background(brand.creamDark)
+            .clickable(role = Role.Button, onClick = tap)
+            .padding(horizontal = 18.dp)
+            .testTag(tag),
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Icon(icon, null, tint = brand.ink, modifier = Modifier.size(20.dp))
+        Text(title, fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = brand.ink, maxLines = 1)
     }
 }
 
 // MARK: - day zero: a mission, not a score
 
-/** missionTitle: the distance only when we know where you are. */
 /** Your trees could not be read, which says nothing about how many there are. */
 @Composable
 private fun NotLoaded(retry: () -> Unit) {
@@ -998,39 +1034,44 @@ private fun NotLoaded(retry: () -> Unit) {
     }
 }
 
+/** Three real trees near you, fanned: what a collection looks like (Collect.swift sampleCollection). */
 @Composable
-private fun Mission(catalogue: Catalogue, origin: Here, located: Boolean, wishlist: List<Tree>, saves: Saves, actions: MyTreesActions) {
+private fun SampleCollection(trees: List<Tree>, mine: MyTrees) {
+    if (trees.size < 3) return
     val brand = Brand.colors
-    val t = remember(catalogue, origin, located, wishlist) {
-        val heart = if (located) wishlist.minByOrNull { Geo.km(origin.lat, origin.lng, it.lat, it.lng) } else wishlist.firstOrNull()
-        heart ?: catalogue.trees.asSequence()
-            .filter { it.id !in saves.hearts && it.id !in saves.collected && it.photo != null }
-            .minByOrNull { Geo.km(origin.lat, origin.lng, it.lat, it.lng) }
-    }
-    // The two ways in first, then the nearest tree worth the walk (Collect.swift mission).
-    Column(verticalArrangement = Arrangement.spacedBy(28.dp)) {
-        Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-            Text(stringResource(R.string.mt_no_trees), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 24.sp, color = brand.ink)
-            Text(stringResource(R.string.mt_no_trees_body), fontSize = 15.sp, color = brand.inkSoft)
-            Box(Modifier.padding(top = 6.dp)) { AddPair(actions) }
-        }
-        if (t != null) {
-            Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                val km = Geo.km(origin.lat, origin.lng, t.lat, t.lng)
-                val far = Units.label(km)
-                Text(
-                    if (located) stringResource(R.string.mt_first_tree, far) else stringResource(R.string.mt_start_with),
-                    fontFamily = BrandFace,
-                    fontWeight = FontWeight.Bold,
-                    fontSize = 24.sp,
-                    lineHeight = 29.sp,
-                    color = brand.ink,
-                )
-                Text(stringResource(R.string.mt_mission_body), fontSize = 15.sp, color = brand.inkSoft)
-                TreeCard(t, onOpen = { actions.openTree(t) })
-                SheetButtonView(SheetButton(stringResource(R.string.mt_show_way), SheetKind.SECONDARY, Sym.TurnUpRight) { actions.openTree(t) })
+    Box(Modifier.fillMaxWidth().height(224.dp).clearAndSetSemantics {}, contentAlignment = Alignment.TopCenter) {
+        for (i in listOf(0, 2, 1)) {
+            val side = i - 1
+            Box(
+                Modifier
+                    .offset(x = (side * 92).dp, y = (8 + 16 + kotlin.math.abs(side) * 14).dp)
+                    .width(118.dp)
+                    .rotate(side * 9f)
+                    .shadow(8.dp, TILE),
+            ) {
+                CollectedTile(if (i == 1) trees[i].city else null) { OursPicture(trees[i], null, mine) }
+                if (i == 1) Icon(Sym.VerifiedFill, null, tint = brand.moss, modifier = Modifier.align(Alignment.TopEnd).padding(6.dp).size(30.dp)
+                    .drawBehind { drawCircle(Color.White, radius = size.minDimension * 0.3f) })
             }
         }
+    }
+}
+
+/** Day zero: what a collection is and the two ways to start it (Collect.swift mission, 2026-12-22). */
+@Composable
+private fun Mission(catalogue: Catalogue, origin: Here, saves: Saves, mine: MyTrees, actions: MyTreesActions) {
+    val brand = Brand.colors
+    val sample = remember(catalogue, origin) {
+        catalogue.trees.asSequence()
+            .filter { it.id !in saves.hearts && it.id !in saves.collected && it.photo != null }
+            .sortedBy { Geo.km(origin.lat, origin.lng, it.lat, it.lng) }.take(3).toList()
+    }
+    Column(Modifier.fillMaxWidth().testTag("collect-mission"), horizontalAlignment = Alignment.CenterHorizontally) {
+        SampleCollection(sample, mine)
+        Text(stringResource(R.string.mt_no_trees), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 24.sp, lineHeight = 29.sp, color = brand.ink, textAlign = TextAlign.Center)
+        Text(stringResource(R.string.mt_collect_body), fontSize = 15.sp, color = brand.inkSoft, textAlign = TextAlign.Center,
+            modifier = Modifier.padding(top = 8.dp).padding(horizontal = 24.dp))
+        Box(Modifier.padding(top = 20.dp)) { AddPair(actions, centred = true) }
     }
 }
 

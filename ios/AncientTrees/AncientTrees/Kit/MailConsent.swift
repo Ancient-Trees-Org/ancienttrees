@@ -28,8 +28,10 @@ public final class MailConsent {
     /// A tick on the sign-up step, waiting for the session (memory only).
     public var pending: (where: String, words: String)?
 
-    /// The words beside the box, stored with the yes.
-    public static var boxWords: String { String(localized: "Get our weekly tree mail and product updates") }
+    /// The words beside the switch, stored with the yes.
+    /// weekly_mail.py reads the person's language from them (LANG_MARKS), so a
+    /// new wording keeps each language's mark.
+    public static var boxWords: String { String(localized: "Weekly tree mail and updates") }
 
     /// What the sign-in request carries when the box is ticked.
     public static func signupData(words: String) -> [String: String] {

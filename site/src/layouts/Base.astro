@@ -220,6 +220,11 @@ const robotsName = noindexScope(Astro.url.pathname) === "google" ? "googlebot" :
   <nav class="bar-links">
     <a href={nav("/explore")} class="bar-map only-desktop" aria-current={cur("/explore")}>{t.map}</a>
     <a href={nav("/feed")} class="bar-map bar-feed only-desktop" aria-current={cur("/feed")}>{t.feed}</a>
+    {/* ADD A TREE IN THE BAR, desktop only (Hidde, 2026-12-22: "die kan je wel
+        lospakken ... alleen op desktop"): in the Explore menu readers did not
+        find it. From 1001px (style.css .bar-add): under that the French bar runs
+        out of room, and the menu keeps its row, as on the phone. */}
+    <a href="/contribute" class="bar-map bar-add only-desktop" aria-current={cur("/contribute")}>{t.suggestTree}</a>
     <details class="nav-drop nav-search only-mobile">
       <summary class="bar-search-btn" aria-label={t.search}><Fragment set:html={icon("magnifying-glass", "bold")} /></summary>
       <div class="nav-drop-menu nav-search-panel">
@@ -289,7 +294,7 @@ const robotsName = noindexScope(Astro.url.pathname) === "google" ? "googlebot" :
           </Fragment>
         )}
         <p class="nav-group only-mobile">{t.takePart}</p>
-        <a href="/contribute" class="nav-aside"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>{t.suggestTree}</a>
+        <a href="/contribute" class="nav-aside nav-add"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>{t.suggestTree}</a>
         {/* About took Sponsor's place here on 2026-10-14 (Hidde: "replace sponsor
             this project in the menu bar with about? and put a short sponsor this
             project button underneath"). The About page now carries his own story,

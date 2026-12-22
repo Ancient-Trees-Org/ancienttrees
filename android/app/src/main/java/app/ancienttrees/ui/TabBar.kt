@@ -9,13 +9,16 @@
 // pill behind it. Measured on his Galaxy S21 Ultra the same day: AllTrails and
 // Polarsteps both draw exactly this, 56 high, white, five labelled items
 // (CONVENTIONS.md "A tab bar on Android"). The places, glyphs, order and the camera
-// stay the iPhone's; the camera is the fourth item with its word under it, because
+// stay the iPhone's; adding a tree is the last item with its word under it, because
 // on a docked Android bar every item carries one.
 //
 // Glyphs are Material Symbols, the Android counterpart of SF Symbols. We never draw icons.
 
 package app.ancienttrees.ui
 
+import androidx.compose.foundation.layout.offset
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.draw.drawWithContent
 import androidx.compose.foundation.background
 import androidx.compose.ui.draw.shadow
 import androidx.compose.foundation.clickable
@@ -96,9 +99,10 @@ fun TabBar(selected: Int, select: (Int) -> Unit, collect: () -> Unit, modifier: 
                     modifier = Modifier.semantics { this.selected = on }.testTag(item.tag),
                 ) { select(i) }
             }
+            // A TREE WITH A PLUS, "Add" (TabBar.swift TreePlus; Hidde, 2026-12-22), was the camera.
             BarItem(
                 title = stringResource(R.string.tab_collect),
-                glyph = Sym.PhotoCamera,
+                glyph = null,
                 on = false,
                 role = Role.Button,
                 modifier = Modifier.testTag("tab-collect"),
@@ -113,7 +117,7 @@ fun TabBar(selected: Int, select: (Int) -> Unit, collect: () -> Unit, modifier: 
 }
 
 @Composable
-private fun RowScope.BarItem(title: String, glyph: ImageVector, on: Boolean, role: Role, modifier: Modifier, onClick: () -> Unit) {
+private fun RowScope.BarItem(title: String, glyph: ImageVector?, on: Boolean, role: Role, modifier: Modifier, onClick: () -> Unit) {
     val brand = Brand.colors
     val tint = if (on) brand.moss else brand.inkSoft
     Column(
@@ -124,7 +128,8 @@ private fun RowScope.BarItem(title: String, glyph: ImageVector, on: Boolean, rol
             .fillMaxHeight()
             .clickable(role = role, onClick = onClick),
     ) {
-        Icon(glyph, contentDescription = null, tint = tint, modifier = Modifier.size(26.dp)) // AllTrails' glyph weight, measured on Hidde's Samsung (2026-11-17)
+        if (glyph == null) TreePlus(tint)
+        else Icon(glyph, contentDescription = null, tint = tint, modifier = Modifier.size(26.dp)) // AllTrails' glyph weight, measured on Hidde's Samsung (2026-11-17)
         Spacer(Modifier.height(4.dp))
         // THE LABEL GROWS ONLY SO FAR (2026-12-01, the large-text walk: at the
         // phone's largest text five labels read "Discov" and "My"). The iPhone's
@@ -133,5 +138,27 @@ private fun RowScope.BarItem(title: String, glyph: ImageVector, on: Boolean, rol
         val scale = androidx.compose.ui.platform.LocalDensity.current.fontScale
         FitText(title, fontSize = (12f * minOf(scale, 1.3f) / scale).sp,
             fontWeight = if (on) FontWeight.SemiBold else FontWeight.Medium, color = tint)
+    }
+}
+
+/** TabBar.swift TreePlus: the tree, a disc with a plus bottom right cut out of its crown, the pair centred as one. */
+@Composable
+private fun TreePlus(tint: androidx.compose.ui.graphics.Color) {
+    androidx.compose.foundation.layout.Box(Modifier.size(width = 34.dp, height = 26.dp)) {
+        Icon(
+            Sym.TreeFill, contentDescription = null, tint = tint,
+            modifier = Modifier.size(26.dp)
+                .graphicsLayer { compositingStrategy = androidx.compose.ui.graphics.CompositingStrategy.Offscreen }
+                .drawWithContent {
+                    drawContent()
+                    drawCircle(
+                        androidx.compose.ui.graphics.Color.Black, radius = 10.dp.toPx(),
+                        center = androidx.compose.ui.geometry.Offset(24.5.dp.toPx(), 17.5.dp.toPx()),
+                        blendMode = androidx.compose.ui.graphics.BlendMode.Clear,
+                    )
+                },
+        )
+        Icon(Sym.AddCircleFill, contentDescription = null, tint = tint,
+            modifier = Modifier.offset(x = 14.5.dp, y = 7.5.dp).size(20.dp))
     }
 }

@@ -11,6 +11,7 @@ package app.ancienttrees.ui
 
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.offset
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
@@ -103,6 +104,9 @@ fun SignInWall(account: Account) {
                     Text(stringResource(R.string.discover_hero_1), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 30.sp, color = brand.ink, textAlign = TextAlign.Center)
                     Text(stringResource(R.string.discover_hero_2), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 30.sp, color = brand.moss, textAlign = TextAlign.Center)
                 }
+                // What it is for, adding included (SignInWall.swift, 2026-12-22): 12 under the promise.
+                Text(stringResource(R.string.signin_wall_line), fontSize = 16.sp, color = brand.inkSoft, textAlign = TextAlign.Center,
+                    modifier = Modifier.offset(y = (-14).dp))
             }
             Spacer(Modifier.weight(1f).heightIn(min = 24.dp))
             Column(

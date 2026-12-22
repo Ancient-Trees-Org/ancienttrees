@@ -154,20 +154,21 @@ final class SignInWallWalk: XCTestCase {
     // -mailbox turns the server's switch on. The tick stays on the email step.
     func testTheMailBoxStandsUnderEveryWayInAndStartsEmpty() {
         let app = launch(["-no-cover", "-mailbox"])
-        let box = app.buttons["signin-mail"]
+        let box = app.switches["signin-mail"]
         XCTAssertTrue(box.waitForExistence(timeout: 30), "no mail box on the wall's first screen")
         XCTAssertTrue(app.buttons["signin-google"].exists, "the box is not beside Google")
         XCTAssertTrue(box.isHittable, "the mail box is off the screen")
-        XCTAssertFalse(box.isSelected, "the mail box starts ticked")
+        XCTAssertEqual(box.value as? String, "0", "the mail switch starts on")
         let shot = XCTAttachment(screenshot: app.screenshot())
         shot.lifetime = .keepAlways
         shot.name = "mail-box"
         add(shot)
-        box.tap()
-        XCTAssertTrue(box.isSelected, "a tap did not tick the mail box")
+        // The knob: a tap on the middle of a switch row lands on its words.
+        box.coordinate(withNormalizedOffset: CGVector(dx: 0.92, dy: 0.5)).tap()
+        XCTAssertEqual(box.value as? String, "1", "a tap did not turn the mail switch on")
         app.buttons["signin-email"].tap()
         XCTAssertTrue(app.textFields.firstMatch.waitForExistence(timeout: 5), "email field did not open")
-        XCTAssertTrue(box.isSelected, "the tick went on the email step")
+        XCTAssertEqual(box.value as? String, "1", "the yes went on the email step")
     }
 
     func testSignedInNeverSeesTheWall() {

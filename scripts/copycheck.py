@@ -81,8 +81,9 @@ TICS = [
      "passive: nobody is doing this, so say who does"),
     # Two commands where an offer belongs. Body copy that opens with a bare
     # verb reads as an order; a BUTTON opening with one is correct, which is
-    # why this only fires on strings long enough to be a sentence.
-    (re.compile(r"^(?:Walk|Take|Photograph|Tap|Go|Find|Look|Open|Press)\b[^.?!]{20,}"),
+    # why this only fires on strings long enough to be a sentence. The first
+    # screen's line is Hidde's yes (2026-12-22: "die regel ... is prima").
+    (re.compile(r"^(?!Find old trees nearby and add your own)(?:Walk|Take|Photograph|Tap|Go|Find|Look|Open|Press)\b[^.?!]{20,}"),
      "command: opens with an order; offer it instead (\"You can ...\")"),
     # Our own machinery, in the reader's face.
     (re.compile(r"\b(?:the (?:feed|catalogue|register|database)|our data|the data)\b", re.I),

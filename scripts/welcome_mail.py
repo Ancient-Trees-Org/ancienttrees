@@ -1,0 +1,244 @@
+#!/usr/bin/env python3
+"""The welcome mail: once, to everybody who signed in for the first time.
+
+Hidde, 2026-12-22: "dat je eerst inlogt en vervolgens als iemand succesvol is,
+dat je zegt welkom bij Ancient Trees. Dit is de bedoeling. Zo kun je het
+invoeren." The confirmation mail (supabase/functions/send-email) reaches only
+email sign-ups, about four in ten; Google and Apple heard nothing. Design:
+drafts/design-2026-12-22-add-a-tree/ronde-4.html.
+
+    welcome_mail.py --render [--lang nl]   a page in out/welcome/, sends nothing
+    welcome_mail.py --on                   exit 0 once it is switched on
+    welcome_mail.py --who                  how many would get it now, sends nothing
+    welcome_mail.py --test-to <addr>       one real mail to one of OUR addresses
+    welcome_mail.py --send                 refuses while START is None
+
+Who: an account made on or after START that has signed in, once in its life.
+Never an account from before START, never one of ours, never an address on the
+do-not-contact list. Nothing older than MAX_AGE, so a stalled queue does not
+greet somebody a week late.
+
+Outside the week's rest in both directions, as the weekly mail is: it answers
+their own sign-up, and it must not hold back "your tree is live" the day after.
+Logged by account id in its own private file (data/outreach-welcome-mail.json,
+private_store.py), never in data/outreach-sent.json. Addresses are never printed.
+
+Language: the words beside the mail switch when they turned it on, else the one
+language of the country on their profile, else English. Nothing is stored for it.
+"""
+import argparse
+import datetime
+import json
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import weekly_mail as w  # noqa: E402  the shared look, languages and message
+
+SENT = os.path.join(w.ROOT, "data", "outreach-welcome-mail.json")
+OUT = os.path.join(w.ROOT, "out", "welcome")
+
+# HIDDE'S SWITCH: the moment from which new accounts get it, ISO with a zone
+# ("2026-12-23T12:00:00+00:00"). None: nothing goes. His yes on a test mail sets it.
+START = None
+
+MAX_AGE = datetime.timedelta(days=2)
+ART = w.SITE + "/mail/"
+COUNTRY_LANG = {"DE": "de", "AT": "de", "NL": "nl", "FR": "fr", "IT": "it", "PT": "pt", "BR": "pt", "JP": "ja",
+                "ES": "es", "MX": "es", "AR": "es", "CO": "es", "CL": "es", "PE": "es", "UY": "es"}
+
+T = {
+    "en": dict(h="Hello, tree lover!", s="Welcome to Ancient Trees", sub="Welcome to Ancient Trees.<br>Here is how it works.",
+               find="Find", findp="Open the map and see which old trees stand near you, or where you are going.",
+               collect="Collect", collectp="Visited one? Add your photo and it joins your collection.",
+               add="Add", addp="Know a tree that is not on the map? You can add a tree by taking a photo or uploading one you already have.",
+               map="Open the map", bye="Enjoy the walk!", alt="An old olive tree", why="You get this once, because you made an account."),
+    "de": dict(h="Hallo, Baumfreund!", s="Willkommen bei Ancient Trees", sub="Willkommen bei Ancient Trees.<br>So funktioniert es.",
+               find="Finden", findp="Öffne die Karte und sieh, welche alten Bäume in deiner Nähe stehen oder dort, wo du hinfährst.",
+               collect="Sammeln", collectp="Einen besucht? Füge dein Foto hinzu und er kommt in deine Sammlung.",
+               add="Hinzufügen", addp="Kennst du einen Baum, der nicht auf der Karte ist? Du kannst einen Baum hinzufügen, indem du ein Foto machst oder eines hochlädst, das du schon hast.",
+               map="Karte öffnen", bye="Viel Freude beim Spazieren!", alt="Ein alter Olivenbaum", why="Du bekommst diese Mail einmal, weil du ein Konto erstellt hast."),
+    "nl": dict(h="Hallo, bomenliefhebber!", s="Welkom bij Ancient Trees", sub="Welkom bij Ancient Trees.<br>Zo werkt het.",
+               find="Vind", findp="Open de kaart en zie welke oude bomen er bij jou in de buurt staan, of waar je naartoe gaat.",
+               collect="Verzamel", collectp="Bij een boom geweest? Voeg je foto toe en hij komt in je verzameling.",
+               add="Voeg toe", addp="Ken je een boom die niet op de kaart staat? Je kunt een boom toevoegen door een foto te maken of er een te uploaden die je al hebt.",
+               map="Open de kaart", bye="Veel wandelplezier!", alt="Een oude olijfboom", why="Je krijgt deze mail één keer, omdat je een account hebt gemaakt."),
+    "fr": dict(h="Bonjour, ami des arbres !", s="Bienvenue sur Ancient Trees", sub="Bienvenue sur Ancient Trees.<br>Voici comment ça marche.",
+               find="Trouver", findp="Ouvrez la carte et voyez quels vieux arbres se trouvent près de vous, ou là où vous allez.",
+               collect="Collectionner", collectp="Vous en avez visité un ? Ajoutez votre photo et il rejoint votre collection.",
+               add="Ajouter", addp="Vous connaissez un arbre qui n'est pas sur la carte ? Vous pouvez ajouter un arbre en prenant une photo ou en envoyant une que vous avez déjà.",
+               map="Ouvrir la carte", bye="Bonne balade !", alt="Un vieil olivier", why="Vous recevez cet e-mail une seule fois, car vous avez créé un compte."),
+    "es": dict(h="¡Hola, amante de los árboles!", s="Te damos la bienvenida a Ancient Trees", sub="Te damos la bienvenida a Ancient Trees.<br>Así funciona.",
+               find="Encuentra", findp="Abre el mapa y mira qué árboles viejos hay cerca de ti, o en el lugar al que vas.",
+               collect="Colecciona", collectp="¿Has visitado uno? Añade tu foto y pasa a tu colección.",
+               add="Añade", addp="¿Conoces un árbol que no está en el mapa? Puedes añadir un árbol haciendo una foto o subiendo una que ya tengas.",
+               map="Abrir el mapa", bye="¡Disfruta del paseo!", alt="Un viejo olivo", why="Recibes este correo una sola vez porque creaste una cuenta."),
+    "it": dict(h="Ciao, amante degli alberi!", s="Ti diamo il benvenuto su Ancient Trees", sub="Ti diamo il benvenuto su Ancient Trees.<br>Ecco come funziona.",
+               find="Trova", findp="Apri la mappa e guarda quali vecchi alberi ci sono vicino a te, o dove stai andando.",
+               collect="Colleziona", collectp="Ne hai visitato uno? Aggiungi la tua foto ed entra nella tua collezione.",
+               add="Aggiungi", addp="Conosci un albero che non è sulla mappa? Puoi aggiungere un albero scattando una foto o caricandone una che hai già.",
+               map="Apri la mappa", bye="Buona passeggiata!", alt="Un vecchio olivo", why="Ricevi questa mail una sola volta perché hai creato un account."),
+    "pt": dict(h="Olá, amante de árvores!", s="Damos-te as boas-vindas ao Ancient Trees", sub="Damos-te as boas-vindas ao Ancient Trees.<br>É assim que funciona.",
+               find="Encontra", findp="Abre o mapa e vê que árvores antigas há perto de ti, ou no sítio para onde vais.",
+               collect="Coleciona", collectp="Visitaste uma? Adiciona a tua fotografia e ela entra na tua coleção.",
+               add="Adiciona", addp="Conheces uma árvore que não está no mapa? Podes adicionar uma árvore tirando uma fotografia ou carregando uma que já tenhas.",
+               map="Abrir o mapa", bye="Bom passeio!", alt="Uma velha oliveira", why="Recebes este email uma única vez, porque criaste uma conta."),
+    "ja": dict(h="木が好きなあなたへ", s="Ancient Treesへようこそ", sub="Ancient Treesへようこそ。<br>使い方をご紹介します。",
+               find="見つける", findp="地図を開くと、近くやこれから行く場所にある古い木がわかります。",
+               collect="集める", collectp="木を訪れたら、写真を追加してコレクションに加えましょう。",
+               add="追加する", addp="地図にない木をご存じですか？写真を撮るか、すでにある写真をアップロードして木を追加できます。",
+               map="地図を開く", bye="よい散歩を！", alt="古いオリーブの木", why="このメールは、アカウントを作成した方に一度だけお送りしています。"),
+}
+
+
+def link(path, spot):
+    return w.link(path, spot).replace("utm_source=weekly", "utm_source=welcome")
+
+
+def render(lang, art=ART):
+    L, e = T[lang], w.e
+    sub = f"{w.BODY}font-size:16px;line-height:24px;color:{w.SOFT}"
+
+    def row(icon, h, p):
+        return (f'<tr><td width="64" valign="top" style="padding:0 16px 24px 0"><img src="{art}{icon}.png" width="48" height="48" alt="" style="display:block;border:0"></td>'
+                f'<td valign="top" style="padding:0 0 24px;{sub}"><span style="display:block;{w.HEAD}font-size:18px;line-height:24px;color:{w.INK}">{e(h)}</span>{e(p)}</td></tr>')
+
+    to_map = link(w.page("/explore", lang), "map")
+    card = (f'<img src="{art}logo.png" width="48" height="48" alt="" style="display:block;margin:0 auto 20px;border:0;border-radius:12px">'
+            f'<h1 style="margin:0;{w.HEAD}font-size:32px;line-height:37px;text-align:center;color:{w.INK}">{e(L["h"])}</h1>'
+            f'<p style="margin:8px 0 24px;text-align:center;{sub}">{L["sub"]}</p>'
+            f'<img src="{art}welcome.jpg" width="520" alt="{e(L["alt"])}" style="display:block;width:100%;height:auto;border:0;border-radius:16px">'
+            f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top:32px">'
+            + row("find", L["find"], L["findp"]) + row("collect", L["collect"], L["collectp"]) + row("add", L["add"], L["addp"]) + "</table>"
+            f'<div style="padding-top:12px">{w.button(L["map"], to_map)}</div>'
+            f'<p style="margin:32px 0 0;text-align:center;{sub}">{e(L["bye"])}<br>Hidde</p>')
+    foot = f'{e(L["why"])}<br><a href="{w.SITE}/privacy" style="color:{w.SOFT};text-decoration:underline">{e(w.T[lang]["privacy"])}</a><br>Ancient Trees, {e(w.T[lang]["nl"])}'
+    doc = (f'<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
+           f'<meta name="color-scheme" content="light"><meta name="supported-color-schemes" content="light"><title>{e(L["s"])}</title><style>'
+           f"@font-face{{font-family:Gabarito;font-weight:400 900;src:url({w.SITE}/assets/gabarito-latin.woff2) format('woff2')}}"
+           "@media(min-width:560px){.page{padding:24px 0!important}.card{padding:40px 40px 48px!important;border-radius:16px!important}}"
+           f'</style></head><body style="margin:0;padding:0;background:{w.PAGE}">'
+           f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" bgcolor="{w.PAGE}"><tr><td class="page" align="center" style="padding:0">'
+           f'<table role="presentation" width="600" cellpadding="0" cellspacing="0" style="width:100%;max-width:600px"><tr><td class="card" bgcolor="#FFFFFF" style="background:#FFFFFF;padding:32px 24px 40px">'
+           f'{card}</td></tr><tr><td style="padding:28px 20px 48px;{w.BODY}font-size:13px;line-height:21px;text-align:center;color:{w.SOFT}">{foot}</td></tr></table></td></tr></table></body></html>')
+    text = "\n".join([L["h"], L["sub"].replace("<br>", " "), ""] + [f"{L[k]}: {L[k + 'p']}" for k in ("find", "collect", "add")]
+                     + ["", f"{L['map']}: {to_map}", "", L["bye"], "Hidde", "", L["why"]])
+    return L["s"], doc, text
+
+
+def lang_for(words, iso):
+    return w.lang_of(words) if words else COUNTRY_LANG.get((iso or "").upper(), "en")
+
+
+def due(users, done, now, start, ours):
+    """The accounts to greet: made since `start`, signed in, not greeted, not ours."""
+    out = []
+    for u in users:
+        made, seen = u.get("created_at") and w.when(u["created_at"]), u.get("last_sign_in_at")
+        if made and seen and u.get("email") and u["id"] not in done and made >= start and w.when(seen) >= now - MAX_AGE and made >= now - MAX_AGE and not ours(u["id"]):
+            out.append(u)
+    return out
+
+
+def people_now(key, start):
+    import ours
+    import signin_watch
+    now = datetime.datetime.now(datetime.timezone.utc)
+    done = {r["user"] for r in w.load(SENT, {"sent": []})["sent"]}
+    todo = due(signin_watch.users(key), done, now, start, ours.is_ours)
+    if not todo:
+        return []
+    ids = "(" + ",".join(u["id"] for u in todo) + ")"
+    words = {r["user_id"]: r["words"] for r in w.api("/rest/v1/mail_consent_log?select=user_id,words&turned_on=is.true&user_id=in." + ids, key) or []}
+    iso = {p["user_id"]: p.get("country") for p in w.api("/rest/v1/profiles?select=user_id,country&user_id=in." + ids, key) or []}
+    return [(u["id"], u["email"], lang_for(words.get(u["id"]), iso.get(u["id"]))) for u in todo]
+
+
+def message(to, lang, art=ART):
+    subject, doc, text = render(lang, art)
+    m = w.message(to, subject, doc, text, "mailto:info@ancienttrees.app?subject=unsubscribe")
+    return m
+
+
+def send(key):
+    import mail_brake
+    import mailer
+    if not os.path.exists(mailer.SENT_LOG):
+        print("welcome mail: the send log is not here (private_store.py pull first); nothing sent")
+        return 1
+    try:  # no mail with holes in it
+        w.fetch(ART + "welcome.jpg")
+    except OSError as x:
+        print(f"welcome mail: its pictures do not open ({x}); nothing sent, the next run tries again")
+        return 1
+    dnc = {a.lower().strip() for a in w.load(mailer.SENT_LOG, {}).get("do_not_contact", [])}
+    todo = [p for p in people_now(key, datetime.datetime.fromisoformat(START))
+            if p[1].lower() not in dnc and "@" + p[1].lower().split("@")[1] not in dnc]
+    if not todo:
+        print("welcome mail: nobody new")
+        return 0
+    log, brake, n, why = w.load(SENT, {"sent": []}), mail_brake.Brake(), 0, None
+    with mailer.connect(w.creds(), timeout=60, kind=mailer.EXPECTED) as server:
+        for uid, to, lang in todo:
+            why = brake.check()
+            if why:
+                break
+            try:
+                server.send_message(message(to, lang), recent_ok="the welcome mail after a first sign-in (Hidde, 2026-12-22)")
+            except Exception as x:  # noqa: BLE001  one bad address never stops the rest
+                print(f"welcome mail: one not sent ({type(x).__name__})")
+                continue
+            brake.sent(to)
+            n += 1
+            log["sent"].append({"user": uid, "lang": lang, "at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")})
+            with open(SENT, "w", encoding="utf-8") as fh:
+                json.dump(log, fh, indent=1)
+    print(f"welcome mail: {n} sent" + (f", stopped: {why}" if why else ""))
+    return 1 if why else 0
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser()
+    for f in ("on", "render", "who", "send"):
+        ap.add_argument("--" + f, action="store_true")
+    ap.add_argument("--lang", default="en", choices=w.LANGS)
+    ap.add_argument("--art", default=ART, help="for --render: another folder with the pictures")
+    ap.add_argument("--test-to")
+    a = ap.parse_args(argv)
+    if a.on:
+        return 0 if START else 1
+    if a.render:
+        os.makedirs(OUT, exist_ok=True)
+        subject, doc, _ = render(a.lang, a.art)
+        with open(os.path.join(OUT, f"mail-{a.lang}.html"), "w", encoding="utf-8") as fh:
+            fh.write(doc)
+        print(f"{subject} -> out/welcome/mail-{a.lang}.html")
+        return 0
+    if a.test_to:
+        import mailer
+        if not a.test_to.lower().endswith("@ancienttrees.app"):
+            print("a test goes to one of our own addresses")
+            return 1
+        with mailer.connect(w.creds(), timeout=60, kind=mailer.EXPECTED) as server:
+            server.send_message(message(a.test_to, a.lang), recent_ok="a test to ourselves")
+        print("test sent")
+        return 0
+    if a.send and not START:
+        print("welcome mail: not started; Hidde's word sets START")
+        return 0
+    import people
+    key = people.service_key()
+    if not key:
+        print("welcome mail: no SUPABASE_SERVICE_KEY here")
+        return 1
+    if a.who:
+        start = datetime.datetime.fromisoformat(START) if START else datetime.datetime.now(datetime.timezone.utc) - MAX_AGE
+        import collections
+        todo = people_now(key, start)
+        print(f"{len(todo)} new accounts" + ("" if START else " in the last two days (it is off)"), dict(collections.Counter(p[2] for p in todo)))
+        return 0
+    return send(key) if a.send else ap.print_help() or 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

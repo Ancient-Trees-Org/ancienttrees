@@ -392,16 +392,22 @@ internal fun Ask(
         // unticked, above the terms, where AllTrails puts it. Under every way in since
         // 2026-12-17: Google and Apple never saw it.
         if (mailShown) {
+            // A switch as wide as the buttons since 2026-12-22 (SignIn.swift mailBox;
+            // Hidde: "optie b schakelaar is wel t mooist").
             Row(
-                horizontalArrangement = Arrangement.spacedBy(10.dp),
-                verticalAlignment = Alignment.Top,
-                modifier = Modifier.fillMaxWidth()
-                    .toggleable(value = mailYes, role = Role.Checkbox) { mailYes = it }
-                    .padding(horizontal = 6.dp, vertical = 2.dp).testTag("signin-mail"),
+                horizontalArrangement = Arrangement.spacedBy(12.dp),
+                verticalAlignment = Alignment.CenterVertically,
+                modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)
+                    .clip(RoundedCornerShape(26.dp))
+                    .border(1.dp, brand.ink.copy(alpha = 0.14f), RoundedCornerShape(26.dp))
+                    .toggleable(value = mailYes, role = Role.Switch) { mailYes = it }
+                    .padding(start = 20.dp, end = 12.dp).testTag("signin-mail"),
             ) {
-                Icon(if (mailYes) Sym.CheckBox else Sym.CheckBoxBlank, null,
-                    tint = if (mailYes) brand.moss else brand.inkSoft, modifier = Modifier.size(22.dp))
-                Text(mailWords, fontSize = 15.sp, color = brand.ink, modifier = Modifier.weight(1f))
+                Text(mailWords, fontSize = 15.sp, color = brand.ink, modifier = Modifier.weight(1f).padding(vertical = 8.dp))
+                androidx.compose.material3.Switch(
+                    checked = mailYes, onCheckedChange = null,
+                    colors = brandSwitch(),
+                )
             }
         }
         account.problem?.let { Text(problemText(it), fontSize = 13.sp, color = Color(0xFFFF3B30)) }

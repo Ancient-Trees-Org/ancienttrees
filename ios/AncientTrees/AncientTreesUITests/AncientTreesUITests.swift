@@ -260,10 +260,10 @@ final class AncientTreesUITests: XCTestCase {
             XCTAssertTrue(app.buttons[label].waitForExistence(timeout: 12),
                           "tab \(label) is missing from the bar")
         }
-        XCTAssertTrue(app.buttons["Collect a tree"].exists,
+        XCTAssertTrue(app.buttons["tab-collect"].exists,
                       "the camera button beside the bar is gone")
 
-        app.buttons["Collect a tree"].tap()
+        app.buttons["tab-collect"].tap()
         XCTAssertTrue(app.descendants(matching: .any)["spot-sheet"].waitForExistence(timeout: 6),
                       "the camera button did not present the collect sheet")
         app.buttons["spot-close"].tap()
@@ -309,7 +309,7 @@ final class AncientTreesUITests: XCTestCase {
         // tree from anywhere in the app. The screen's own line about
         // photographing was removed on 2026-08-25 at Hidde's ask, and asserting
         // a button he deleted would keep a removed thing alive in a test.
-        XCTAssertTrue(app.buttons["Collect a tree"].exists,
+        XCTAssertTrue(app.buttons["tab-collect"].exists,
                       "there is no way to collect a tree from the collection")
     }
 

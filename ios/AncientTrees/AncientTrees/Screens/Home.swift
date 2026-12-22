@@ -255,7 +255,6 @@ struct HomeView: View {
                 // One view for the top anchor: .id on the shelves' tuple
                 // would tag every shelf with it.
                 VStack(alignment: .leading, spacing: 30) { shelves }.id("discover-top")
-                growingCard
                 tailShelf.id("discover-tail")
                 Color.clear.frame(height: 90)        // clear of the floating tab bar
             }
@@ -572,28 +571,19 @@ struct HomeView: View {
     /// for one build and he took it off there, which is right: a store frame
     /// sells the promise, and this is a different job.
     ///
-    /// At the END of Discover on purpose. Somebody who has scrolled past the
-    /// cities, the oldest trees, the countries and the species has just seen
-    /// how much there is, which is the moment the gap is worth naming: they
-    /// know what a good entry looks like and they can tell whether their own
-    /// tree belongs. At the top it would be an apology before anybody had seen
-    /// anything.
+    /// Under "New from visitors" since 2026-12-22 (Hidde: "laten we het
+    /// doorvoeren overal"): at the end of the page nobody met it, and the row
+    /// above has just shown trees other people added.
     ///
     /// The wording follows PRODUCT_COPY.md rather than the corpus's own voice:
     /// the reader acts, no machinery is named, and there is no summary line
     /// after it.
     private var growingCard: some View {
         VStack(alignment: .leading, spacing: 10) {
-            Text("The map is still growing")
+            Text("Know a tree that is not on the map?")
                 .font(.brand(19, .bold, relativeTo: .headline))
                 .foregroundStyle(Brand.ink)
-            // NOT "some of the best ones came from readers", which is what this
-            // said for one build. Two trees have been sent in so far and
-            // neither is published, so that sentence was flattery dressed as a
-            // fact, which is the one thing this project does not do to its own
-            // readers. What is left is true: trees go on every week, and the
-            // map has gaps.
-            Text("You can add a tree by photographing it and filling in what you know.")
+            Text("You can add a tree by taking a photo or uploading one you already have.")
                 .font(.subheadline).foregroundStyle(Brand.inkSoft)
                 .fixedSize(horizontal: false, vertical: true)
             Button {
@@ -1001,6 +991,8 @@ struct HomeView: View {
             .accessibilityIdentifier("discover-visitors-loading")
             .transition(.opacity)
         }
+
+        growingCard
 
         cityShelf
 

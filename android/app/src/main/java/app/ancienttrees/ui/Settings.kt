@@ -519,9 +519,19 @@ private fun SwitchRow(icon: ImageVector, title: String, on: Boolean, tag: String
         Text(title, fontSize = 16.sp, color = brand.ink, modifier = Modifier.weight(1f))
         Switch(
             checked = on, onCheckedChange = null,
-            colors = SwitchDefaults.colors(checkedTrackColor = brand.moss, checkedThumbColor = Color.White),
+            colors = brandSwitch(),
         )
     }
+}
+
+/** One look for every switch: ours on, and off a quiet grey with a white knob, as on the iPhone. Material's own off is lilac. */
+@Composable
+internal fun brandSwitch() = Brand.colors.let { brand ->
+    SwitchDefaults.colors(
+        checkedTrackColor = brand.moss, checkedThumbColor = Color.White,
+        uncheckedTrackColor = brand.ink.copy(alpha = 0.22f), uncheckedThumbColor = Color.White,
+        uncheckedBorderColor = Color.Transparent,
+    )
 }
 
 @Composable

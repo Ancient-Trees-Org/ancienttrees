@@ -6,7 +6,7 @@
     <string name="mt_signin_prompt">Regístrate e inicia sesión para añadir y guardar árboles.</string>
     <string name="mt_collected">Coleccionados</string>
     <string name="mt_signin_collect">Inicia sesión para añadir árboles con tu cámara o desde tus fotos.</string>
-    <string name="mt_collected_empty">Añades un árbol aquí fotografiándolo con el botón de la cámara.</string>
+    <string name="mt_collected_empty">Puedes añadir un árbol haciendo una foto o subiendo una que ya tengas.</string>
     <string name="mt_all">Todos %1$d</string>
     <plurals name="mt_followers">
         <item quantity="one">seguidor</item>
@@ -17,11 +17,7 @@
     <string name="mt_find_people">Buscar personas</string>
     <string name="mt_edit_profile">Editar tu perfil</string>
     <string name="mt_change_photo">Cambiar tu foto y tu nombre</string>
-    <string name="mt_first_tree">Tu primer árbol está a %1$s</string>
-    <string name="mt_start_with">Empieza por este árbol</string>
-    <string name="mt_mission_body">Lo coleccionas fotografiándolo allí.</string>
-    <string name="mt_show_way">Indicar el camino</string>
-    <string name="mt_no_trees">Aún no hay árboles</string>
+    <string name="mt_no_trees">Colecciona los árboles que visitas</string>
     <string name="mt_no_trees_body">Puedes añadir cualquier árbol que fotografíes, ahora o desde tus fotos.</string>
     <string name="mt_not_loaded">Tus árboles no se han cargado</string>
     <string name="mt_not_loaded_body">Comprueba tu conexión e inténtalo de nuevo.</string>
@@ -70,4 +66,7 @@
     <string name="mg_confirm_body">Tus fotos pasan a su página y esta copia sale de tus árboles.</string>
     <string name="mg_confirm">Unir árboles</string>
     <string name="mg_done">Árboles unidos</string>
+    <string name="mt_collect_body">Puedes coleccionar un árbol con una foto que hagas allí o una que ya tengas.</string>
+    <string name="mt_camera">Cámara</string>
+    <string name="mt_your_photos">Tus fotos</string>
 </resources>

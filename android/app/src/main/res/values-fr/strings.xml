@@ -96,7 +96,7 @@
     <string name="feed_people_title">Personnes que vous connaissez peut-être</string>
     <string name="feed_people_not_now">Pas maintenant, %1$s</string>
     <string name="collect_a_tree">Collectionner un arbre</string>
-    <string name="tab_collect">Collectionner</string>
+    <string name="tab_collect">Ajouter</string>
     <!-- discover -->
     <string name="discover_search">Chercher un lieu, un arbre ou une espèce</string>
     <string name="discover_hero_1">Des arbres qui valent le détour,</string>
@@ -121,8 +121,8 @@
     <string name="discover_want_signin">Connectez-vous pour garder une liste des arbres que vous voulez voir.</string>
     <string name="discover_species">Par espèce</string>
     <string name="discover_islands">Îles aux arbres</string>
-    <string name="discover_growing_title">La carte grandit encore</string>
-    <string name="discover_growing_body">Vous pouvez ajouter un arbre en le photographiant et en indiquant ce que vous savez.</string>
+    <string name="discover_growing_title">Vous connaissez un arbre qui n\'est pas sur la carte ?</string>
+    <string name="discover_growing_body">Vous pouvez ajouter un arbre en prenant une photo ou en envoyant une que vous avez déjà.</string>
     <string name="discover_add_tree">Ajouter un arbre</string>
     <string name="discover_more_near">Plus d\'arbres près de vous</string>
     <string name="discover_more_trees">Plus d\'arbres</string>
@@ -297,4 +297,5 @@
     <string name="photo_delete_title">Supprimer cette photo ?</string>
     <string name="photo_delete_message">Elle quitte vos arbres. Si elle est déjà sur la page de l\'arbre, elle y reste.</string>
     <string name="photo_deleted">Photo supprimée</string>
+    <string name="signin_wall_line">Trouvez de vieux arbres près de vous et ajoutez les vôtres.</string>
 </resources>

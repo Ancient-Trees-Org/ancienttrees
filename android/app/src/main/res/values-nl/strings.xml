@@ -96,7 +96,7 @@
     <string name="feed_people_title">Mensen die je misschien kent</string>
     <string name="feed_people_not_now">Niet nu, %1$s</string>
     <string name="collect_a_tree">Een boom verzamelen</string>
-    <string name="tab_collect">Verzamelen</string>
+    <string name="tab_collect">Toevoegen</string>
     <!-- discover -->
     <string name="discover_search">Zoek een plaats, een boom of een soort</string>
     <string name="discover_hero_1">Bomen die de wandeling waard zijn,</string>
@@ -121,8 +121,8 @@
     <string name="discover_want_signin">Log in om een lijst bij te houden van bomen die je wilt bezoeken.</string>
     <string name="discover_species">Per soort</string>
     <string name="discover_islands">Bomeneilanden</string>
-    <string name="discover_growing_title">De kaart groeit nog</string>
-    <string name="discover_growing_body">Je kunt een boom toevoegen door hem te fotograferen en in te vullen wat je weet.</string>
+    <string name="discover_growing_title">Ken je een boom die niet op de kaart staat?</string>
+    <string name="discover_growing_body">Je kunt een boom toevoegen door een foto te maken of er een te uploaden die je al hebt.</string>
     <string name="discover_add_tree">Boom toevoegen</string>
     <string name="discover_more_near">Meer bomen bij jou in de buurt</string>
     <string name="discover_more_trees">Meer bomen</string>
@@ -297,4 +297,5 @@
     <string name="photo_delete_title">Deze foto verwijderen?</string>
     <string name="photo_delete_message">De foto verdwijnt uit je bomen. Staat hij al op de pagina van de boom, dan blijft hij daar staan.</string>
     <string name="photo_deleted">Foto verwijderd</string>
+    <string name="signin_wall_line">Vind oude bomen in de buurt en voeg je eigen toe.</string>
 </resources>

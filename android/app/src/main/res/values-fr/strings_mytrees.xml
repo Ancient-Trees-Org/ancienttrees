@@ -6,7 +6,7 @@
     <string name="mt_signin_prompt">Inscris-toi et connecte-toi pour ajouter et garder des arbres.</string>
     <string name="mt_collected">Collectés</string>
     <string name="mt_signin_collect">Connecte-toi pour ajouter des arbres avec ton appareil photo ou depuis tes photos.</string>
-    <string name="mt_collected_empty">Tu ajoutes un arbre ici en le photographiant avec le bouton appareil photo.</string>
+    <string name="mt_collected_empty">Vous pouvez ajouter un arbre en prenant une photo ou en envoyant une que vous avez déjà.</string>
     <string name="mt_all">Tous %1$d</string>
     <plurals name="mt_followers">
         <item quantity="one">abonné</item>
@@ -17,11 +17,7 @@
     <string name="mt_find_people">Trouver des gens</string>
     <string name="mt_edit_profile">Modifier ton profil</string>
     <string name="mt_change_photo">Changer ta photo et ton nom</string>
-    <string name="mt_first_tree">Ton premier arbre est à %1$s</string>
-    <string name="mt_start_with">Commence par cet arbre</string>
-    <string name="mt_mission_body">Tu le collectes en le photographiant sur place.</string>
-    <string name="mt_show_way">Montrer le chemin</string>
-    <string name="mt_no_trees">Pas encore d\'arbres</string>
+    <string name="mt_no_trees">Collectionnez les arbres que vous visitez</string>
     <string name="mt_no_trees_body">Tu peux ajouter n\'importe quel arbre que tu photographies, maintenant ou depuis tes photos.</string>
     <string name="mt_not_loaded">Tes arbres n\'ont pas pu être chargés</string>
     <string name="mt_not_loaded_body">Vérifie ta connexion et réessaie.</string>
@@ -70,4 +66,7 @@
     <string name="mg_confirm_body">Tes photos passent sur sa page, et cette copie quitte tes arbres.</string>
     <string name="mg_confirm">Fusionner les arbres</string>
     <string name="mg_done">Arbres fusionnés</string>
+    <string name="mt_collect_body">Vous pouvez collectionner un arbre avec une photo prise sur place ou une que vous avez déjà.</string>
+    <string name="mt_camera">Appareil photo</string>
+    <string name="mt_your_photos">Vos photos</string>
 </resources>

@@ -101,6 +101,8 @@ struct CollectView: View {
     @State private var scrollTopToken: UUID?
     @State private var sheetHeight: SheetHeight =
         ProcessInfo.processInfo.arguments.contains("-sheet=full") ? .full : .half
+    /// The empty profile opened the sheet once; a drag down after that stays down.
+    @State private var missionRaised = false
     @State private var selectedTree: Tree?
     /// Set when the tapped pin is one of YOUR trees, so its card wears your
     /// photograph and opens your tree's own page (Hidde, 2026-10-20).
@@ -772,7 +774,7 @@ struct CollectView: View {
             if lane == .want && list.isEmpty {
                 wantEmpty
             } else if lane == .seen && timeline.isEmpty {
-                Text("You can add a tree here by photographing it with the camera button.")
+                Text("You can add a tree by taking a photo or uploading one you already have.")
                     .font(.subheadline).foregroundStyle(Brand.inkSoft)
                     .padding(.top, 4)
             } else if lane == .want {
@@ -1231,41 +1233,6 @@ struct CollectView: View {
 
     // MARK: - day zero: a mission, not a score
 
-    /// The nearest tree worth walking to: your nearest heart if you have one,
-    /// the best suggestion nearby if you do not.
-    ///
-    /// NEAREST ONLY WHEN WE KNOW WHERE YOU ARE. `origin` falls back to the last
-    /// fix and then to Dam square, so with location refused this ranked every
-    /// tree by its distance from a square in Amsterdam and called the winner
-    /// yours. A heart you saved is still the right thing to put first; its
-    /// ORDER just stops pretending to be about proximity.
-    private var missionTree: Tree? {
-        if location.known {
-            return wishlist.min { $0.distanceKm(from: origin.lat, origin.lng)
-                                < $1.distanceKm(from: origin.lat, origin.lng) }
-                ?? Editorial.suggestions(catalogue: catalogue, origin: origin,
-                                         excluding: Set(saved.entries.keys), limit: 1).first
-        }
-        return wishlist.first
-            ?? Editorial.suggestions(catalogue: catalogue, origin: origin,
-                                     excluding: Set(saved.entries.keys), limit: 1).first
-    }
-
-    private func distanceLabel(_ t: Tree) -> String {
-        let km = t.distanceKm(from: origin.lat, origin.lng)
-        return km < 1 ? String(localized: "\(Int(km * 1000)) m") : String(localized: "\(km.formatted(.number.precision(.fractionLength(1)))) km")
-    }
-
-    /// The headline, which used to state a number it could not know.
-    ///
-    /// Pure so both branches are testable without a simulator that can refuse
-    /// anything. The known one is unchanged; the unknown one drops the distance
-    /// rather than softening it, because a hedge is still a claim.
-    static func missionTitle(locationKnown: Bool, distance: String) -> String {
-        locationKnown ? String(localized: "Your first tree is \(distance) away")
-                      : String(localized: "Start with this tree")
-    }
-
     /// Hands the photograph from the empty state's pair to the add flow,
     /// once the picker has gone (the tree page's openFlowWithPhoto).
     private func openFlowWithPhoto() {
@@ -1284,19 +1251,31 @@ struct CollectView: View {
     /// Add photos name them. Each opens its picker straight away, as the tree
     /// page's pair does (TreeDetail.startPhoto); signed out, a tap asks for
     /// the account first ("Sign in to add a tree") and the picker follows.
-    @ViewBuilder private var addPair: some View {
-        VStack(spacing: 12) {
-            Button { addPhoto(library: false) } label: {
-                Label("Take a photograph", systemImage: "camera")
-            }
-            .buttonStyle(SheetButtonStyle(kind: .primary))
-            .accessibilityIdentifier("mytrees-add-camera")
-            Button { addPhoto(library: true) } label: {
-                Label("Choose from your photos", systemImage: "photo.on.rectangle")
-            }
-            .buttonStyle(SheetButtonStyle(kind: .secondary))
-            .accessibilityIdentifier("mytrees-add-library")
+    ///
+    /// SMALL AND SIDE BY SIDE since 2026-12-22 (Hidde, on two full-width buttons:
+    /// "wel heel heftig ... iets subtieler", then "2 kleine knoppen"). One under
+    /// the other where the words do not fit beside each other.
+    private var addPair: some View {
+        ViewThatFits(in: .horizontal) {
+            HStack(spacing: 10) { addButtons }
+            VStack(alignment: .leading, spacing: 10) { addButtons }
         }
+    }
+
+    @ViewBuilder private var addButtons: some View {
+        addButton("Camera", "camera", library: false).accessibilityIdentifier("mytrees-add-camera")
+        addButton("Your photos", "photo.on.rectangle", library: true).accessibilityIdentifier("mytrees-add-library")
+    }
+
+    private func addButton(_ title: LocalizedStringKey, _ symbol: String, library: Bool) -> some View {
+        Button { addPhoto(library: library) } label: {
+            Label(title, systemImage: symbol)
+                .font(.subheadline.weight(.semibold)).foregroundStyle(Brand.ink)
+                .lineLimit(1).fixedSize()
+                .padding(.horizontal, 18).frame(minHeight: 44)
+                .background(Brand.creamDark, in: .capsule)
+        }
+        .buttonStyle(.plain)
     }
 
     private func addPhoto(library: Bool) {
@@ -1308,41 +1287,74 @@ struct CollectView: View {
         if account.isSignedIn { open() } else { nudge.require(.addTree, from: "my_trees", then: open) }
     }
 
-    /// Day zero: the two ways in first, then the nearest tree worth the walk
-    /// (goal 1), when there is one.
-    @ViewBuilder private var mission: some View {
-        VStack(alignment: .leading, spacing: 28) {
-            VStack(alignment: .leading, spacing: 10) {
-                Text("No trees yet")
-                    .font(.brand(24, .bold, relativeTo: .title)).foregroundStyle(Brand.ink)
-                Text("You can add any tree you photograph, now or from your photos.")
-                    .font(.subheadline).foregroundStyle(Brand.inkSoft)
-                    .fixedSize(horizontal: false, vertical: true)
-                addPair.padding(.top, 6)
-            }
-            if let t = missionTree {
-                VStack(alignment: .leading, spacing: 12) {
-                    if !location.known {
-                        LocationOffChip().padding(.bottom, 2)
-                    }
-                    Text(Self.missionTitle(locationKnown: location.known,
-                                           distance: distanceLabel(t)))
-                        .font(.brand(24, .bold, relativeTo: .title))
-                        .foregroundStyle(Brand.ink)
-                    Text("You can collect it by photographing it there.")
-                        .font(.subheadline).foregroundStyle(Brand.inkSoft)
-                        .fixedSize(horizontal: false, vertical: true)
-                    SheetLink(route: .tree(t.id)) { TreeCard(tree: t) }
-                    NavigationLink(value: Route.tree(t.id)) {
-                        Label("Show the way", systemImage: "arrow.turn.up.right")
-                    }
-                    // SECONDARY, because the filled green control on this screen
-                    // is the one that collects (AllTrails colours one thing).
-                    .buttonStyle(BrandButtonStyle(prominent: false))
+    /// Three real trees near you, fanned like Apple Wallet's empty state: what
+    /// a collection looks like (Hidde, 2026-12-22).
+    private var sampleTrees: [Tree] {
+        Array(Editorial.suggestions(catalogue: catalogue, origin: origin,
+                                    excluding: Set(saved.entries.keys), limit: 12)
+            .filter { $0.photo != nil }.prefix(3))
+    }
+
+    @ViewBuilder private var sampleCollection: some View {
+        let trees = sampleTrees
+        if trees.count == 3 {
+            ZStack {
+                ForEach(Array(trees.enumerated()), id: \.element.id) { i, t in
+                    let side = CGFloat(i - 1)
+                    CollectedTile(kind: .ours(t), city: i == 1 ? t.city : nil)
+                        .frame(width: 118)
+                        .clipShape(Self.tileShape)
+                        .overlay(alignment: .topTrailing) {
+                            if i == 1 {
+                                Image(systemName: "checkmark.seal.fill")
+                                    .font(.system(size: 26))
+                                    .symbolRenderingMode(.palette)
+                                    .foregroundStyle(.white, Brand.moss)
+                                    .padding(8)
+                            }
+                        }
+                        .shadow(color: .black.opacity(0.18), radius: 10, y: 4)
+                        .rotationEffect(.degrees(Double(side) * 9))
+                        .offset(x: side * 92, y: abs(side) * 14)
+                        .zIndex(i == 1 ? 1 : 0)
                 }
-                .accessibilityElement(children: .contain)
-                .accessibilityIdentifier("collect-mission")
             }
+            .frame(maxWidth: .infinity).frame(height: 190)
+            .padding(.top, 8).padding(.bottom, 26)
+            // A picture of a collection, not three links.
+            .allowsHitTesting(false)
+            .accessibilityHidden(true)
+        }
+    }
+
+    /// Day zero: what a collection is and the two ways to start it. The nearest
+    /// tree that stood under it went on 2026-12-22 (Hidde: "zou ik weghalen").
+    private var mission: some View {
+        VStack(spacing: 0) {
+            sampleCollection
+            Text("Collect the trees you visit")
+                .font(.brand(24, .bold, relativeTo: .title)).foregroundStyle(Brand.ink)
+                .multilineTextAlignment(.center)
+            Text("You can collect a tree with a photo you take there, or one you already have.")
+                .font(.subheadline).foregroundStyle(Brand.inkSoft)
+                .multilineTextAlignment(.center)
+                .fixedSize(horizontal: false, vertical: true)
+                .padding(.top, 8).padding(.horizontal, 24)
+            addPair.padding(.top, 20)
+        }
+        .frame(maxWidth: .infinity)
+        .accessibilityElement(children: .contain)
+        .accessibilityIdentifier("collect-mission")
+        // OPEN AT FULL HEIGHT WHILE IT IS EMPTY: at half the two buttons stood
+        // under the tab bar on an iPhone SE, and the map behind has no tree of
+        // yours to show yet.
+        // After half a second, so a collection still coming in never throws it up.
+        .task {
+            guard !missionRaised else { return }
+            try? await Task.sleep(for: .milliseconds(500))
+            guard !Task.isCancelled else { return }
+            missionRaised = true
+            if sheetHeight == .half { withAnimation(.snappy) { sheetHeight = .full } }
         }
     }
 }

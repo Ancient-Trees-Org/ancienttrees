@@ -80,8 +80,8 @@ struct TabBar: View {
     /// pattern only transfers with its preconditions, and the fifth tab is the
     /// precondition.
     ///
-    /// A camera and never a plus (Hidde, 2026-08-23): a plus promises a row in
-    /// a list, a camera says what you are about to do.
+    /// A camera and never a plus (Hidde, 2026-08-23), until 2026-12-22: a tree
+    /// with a plus and the word "Add" (see the disc below).
     /// THREE PLACES, and the deed is not one of them (Hidde, 2026-08-26:
     /// "Map, discover, my trees en een camera button zoals bij polarsteps los
     /// ... dus 3 iconen samen en dan de camera los want dat is geen pagina
@@ -257,30 +257,21 @@ struct TabBar: View {
             // read as one row rather than as a bar with something stuck beside
             // it. Same glass, same grey, same edge.
             //
-            // ITS GLYPH SITS 8.1 POINTS LOWER THAN THE THREE TAB ICONS, AND
-            // THAT IS DECIDED RATHER THAN MISSED. Hidde asked about it on
-            // 2026-09-13 and chose to leave it, so do not "fix" it: a fresh
-            // pair of eyes finds it every time, and it is the third thing on
-            // this control somebody has wanted to straighten.
-            //
-            // Measured off his own screenshot rather than argued about. The
-            // shapes are right: bar and disc are both 58 points tall and their
-            // centres agree to within a pixel, and the bar's own content is
-            // centred in it to within 1.3 points. What differs is the GLYPHS. A
-            // tab item is an icon with a word under it, so its icon rides in the
-            // upper half and lands 20.7 points from the bar's top; the disc
-            // carries a bare glyph, which centres at 28.8.
-            //
-            // Both ways of closing that gap cost more than the gap does. Moving
-            // the glyph up inside the disc leaves a circle whose contents are
-            // off centre, which always reads as broken; moving the whole disc up
-            // breaks the one-row line this comment is about. The reference has
-            // the same offset for the same reason, and a word under the camera
-            // is ruled out twice over (2026-08-24, 2026-08-26: it is an action
-            // rather than a place, so it carries no word).
+            // A TREE WITH A PLUS AND THE WORD "ADD" (Hidde, 2026-12-22: "mooie
+            // verbeteringen laten we het doorvoeren overal", option 5g of
+            // drafts/design-2026-12-22-add-a-tree/). Readers asked for a way to
+            // add a tree that was already there behind a bare camera. Replaces
+            // the wordless camera of 2026-08-24 and the glyph offset of
+            // 2026-09-13: with a word under it, the glyph rides level with the tabs'.
             Button(action: collect) {
-                Image(systemName: "camera.fill")
-                    .font(.system(size: 21, weight: .semibold))
+                VStack(spacing: Self.style.gap) {
+                    TreePlus().frame(height: Self.style.glyph + 3)
+                    Text("tab.add", comment: "tab bar, one short word under the tree with a plus: add a tree")
+                        .font(.system(size: Self.style.label, weight: Self.style.weightOff))
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.7)
+                        .frame(width: 46)
+                }
                     .foregroundStyle(Brand.ink)
                     .frame(width: 58, height: 58)
                     .background {
@@ -291,7 +282,7 @@ struct TabBar: View {
                     .shadow(color: .black.opacity(0.10), radius: 10, y: 3)
             }
             .buttonStyle(.plain)
-            .accessibilityLabel("Collect a tree")
+            .accessibilityLabel("Add a tree")
             .accessibilityIdentifier("tab-collect")
         }
         // 16, not 12: the capsule keeps 4 points inside it, so the first
@@ -300,5 +291,22 @@ struct TabBar: View {
         // right that a floating bar should line up with what it floats over.
         .padding(.horizontal, 16)
         .padding(.bottom, Self.bottomGap)
+    }
+}
+
+/// The tree with a plus on a disc, bottom right: two SF Symbols, the disc cut
+/// out of the crown so both read at this size, the pair centred as one.
+struct TreePlus: View {
+    var body: some View {
+        ZStack {
+            Image(systemName: "tree.fill").font(.system(size: 20))
+            Circle().frame(width: 20, height: 20).offset(x: 11, y: 5).blendMode(.destinationOut)
+        }
+        .compositingGroup()
+        .overlay {
+            Image(systemName: "plus.circle.fill").font(.system(size: 17, weight: .bold)).offset(x: 11, y: 5)
+        }
+        .offset(x: -3.6)
+        .accessibilityHidden(true)
     }
 }

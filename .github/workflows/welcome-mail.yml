@@ -1,0 +1,44 @@
+name: Welcome mail
+
+# Once, to everybody who signed in for the first time (Hidde, 2026-12-22;
+# scripts/welcome_mail.py). Four times an hour; GitHub drops some, and a
+# welcome half an hour later is still a welcome. START in that script is
+# Hidde's switch: while it is None the first step says no and nothing runs.
+
+on:
+  schedule:
+    - cron: "9,24,39,54 * * * *"
+  workflow_dispatch: {}
+
+jobs:
+  welcome:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    # The one queue for reader mail (qa check_reader_mail_runs_in_one_queue()).
+    concurrency:
+      group: reader-live-mail
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - id: on
+        run: python3 scripts/test_welcome_mail.py && if python3 scripts/welcome_mail.py --on; then echo "go=yes" >> "$GITHUB_OUTPUT"; else echo "go=no" >> "$GITHUB_OUTPUT"; fi
+      - name: Greet the new accounts
+        if: steps.on.outputs.go == 'yes'
+        env:
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+          OUTREACH_SMTP_HOST: ${{ secrets.OUTREACH_SMTP_HOST }}
+          OUTREACH_SMTP_PORT: ${{ secrets.OUTREACH_SMTP_PORT }}
+          OUTREACH_SMTP_USER: ${{ secrets.OUTREACH_SMTP_USER }}
+          OUTREACH_SMTP_PASS: ${{ secrets.OUTREACH_SMTP_PASS }}
+          RESEND_SMTP_HOST: ${{ secrets.RESEND_SMTP_HOST }}
+          RESEND_SMTP_PASS: ${{ secrets.RESEND_SMTP_PASS }}
+          OUTREACH_FROM: ${{ secrets.OUTREACH_FROM }}
+        run: |
+          # No pull, no send: an empty log would greet everybody again.
+          python3 scripts/private_store.py pull
+          python3 scripts/welcome_mail.py --send || true
+          python3 scripts/private_store.py push

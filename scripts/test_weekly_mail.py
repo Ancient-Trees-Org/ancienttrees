@@ -2,6 +2,7 @@
 python3 scripts/test_weekly_mail.py"""
 import datetime
 import os
+import json
 import re
 import sys
 from pathlib import Path
@@ -54,6 +55,12 @@ for lang, all_said in said.items():
 src = (ROOT / "site/src/lib/signin-strings.ts").read_text(encoding="utf-8")
 boxes = re.findall(r'mailBox: "([^"]+)"', src)
 ok("the website's eight boxes give eight languages", {w.lang_of(b) for b in boxes} == set(w.LANGS), [(w.lang_of(b), b) for b in boxes])
+# The apps' own words beside the switch (2026-12-22): a new wording that drops a mark mails people in English.
+apps = {"en": "Weekly tree mail and updates"}
+apps.update({l: v["stringUnit"]["value"] for l, v in json.loads((ROOT / "ios/AncientTrees/AncientTrees/Localizable.xcstrings").read_text(encoding="utf-8"))["strings"]["Weekly tree mail and updates"]["localizations"].items()})
+for lang in w.LANGS:
+    droid = (ROOT / "android/app/src/main/res" / ("values" if lang == "en" else "values-" + lang) / "strings_profile.xml").read_text(encoding="utf-8")
+    ok(f"both phones' switch in {lang}", {w.lang_of(apps[lang]), w.lang_of(re.search(r'name="mail_box">([^<]+)', droid)[1])} == {lang}, apps[lang])
 page = (ROOT / "site/src/pages/account/unsubscribe.astro").read_text(encoding="utf-8")
 again = dict(re.findall(r'^  (\w\w): \{ .*?again: "([^"]+)"', page, re.M))
 ok("the unsubscribe page speaks all eight", set(again) == set(w.LANGS), list(again))

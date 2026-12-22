@@ -10,7 +10,8 @@ checkmark.seal.fill). Lucide has no filled twins. One set, never mixed, and
 every glyph comes from it: nothing here is drawn by hand. Back, share and
 the overflow menu take Android's form (Airbnb's line, DECISIONS.md 2026-11-10).
 
-ONE EXCEPTION (DECISIONS.md 2026-11-12): the iPhone's `mappin`, a round head
+TWO EXCEPTIONS, both from Phosphor (DECISIONS.md 2026-11-12): `tree` fill for the iPhone's `tree.fill`
+(2026-12-22), and the iPhone's `mappin`, a round head
 on a needle (PinPicker.swift:57), has no twin in Material Symbols, whose pins
 are teardrops and a thumbtack (`keep`, which stood in until then and read as a
 different thing). It comes from Phosphor 2.1.1, `map-pin-simple` fill, the set
@@ -170,6 +171,7 @@ GLYPHS = {
     "Sparkle": ("auto_awesome", True, 400, False,
                 {"src": "gh", "part": 1, "centre": (9.0, 12.0), "reach": 6.575}),
     "Building": ("domain", False, 400, False),  # building.2
+    "TreeFill": ("tree", True, 400, False, {"src": "phosphor"}),  # tree.fill, the Add tab (2026-12-22): Material's park is a conifer
     "MapPin": ("map-pin-simple", True, 400, False, {"src": "phosphor"}),  # mappin: Phosphor's round head on a needle, the one glyph from outside the set (docstring)
     "CloseBold": ("close", False, 700, False),  # xmark .bold
     # The in-app camera's switch between back and front (2026-12-02), as the
@@ -316,7 +318,7 @@ def main():
             ds = [parts[opts["part"]].strip()]
         args = ", ".join(f'"{d}"' for d in ds)
         how = (", flipped" if opts.get("flip") else "") + (", from Google's repository" if src == "gh" else "") \
-            + (f", Phosphor {PH_VERSION} (MIT), the one glyph from outside the set" if src == "phosphor" else "")
+            + (f", Phosphor {PH_VERSION} (MIT), from outside the set" if src == "phosphor" else "")
         lines.append(f'    /** {name}{" filled" if fill else ""}, weight {weight}{how}. */')
         if "centre" in opts:
             cx, cy = opts["centre"]
