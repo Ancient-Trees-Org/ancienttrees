@@ -1,6 +1,11 @@
 # LOG
 
 <!-- archive-index -->
+## 2026-12-22 reader judge: the Faro de Moncloa ginkgo gets a reader's age
+
+- **Madrid, The Ginkgo below the Faro de Moncloa (mad_021)** now shows an age: about 80 years, give or take 20, by a reader's estimate (60 to 100). This came from a reader's correction, report 1000226. The page had no age before. The age is in the English page and the Spanish overlay. The report had words of their own, so no mail went out; it was closed `holds` with no draft.
+- Nothing else was waiting: no copyright notices, sightings, note checks, edits by readers, feedback or readers' words. `reader_backlog.py --unjudged` returned 0 at the start and at the end. qa source-only, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-22 reader judge: a second photograph of the Jim Warren Park Hackberry
 
 - **Franklin, Tennessee, The Jim Warren Park Hackberry (fwo_006)** has a second reader's photograph in its gallery. It shows the whole tree bare in winter among the playground. I compared it with the page's lead and the trunk matches: the same fork at head height and the same long low limb. The blind look said "cannot_tell". No GPS speaks against it (taken at our pin), so under the 2026-12-20 rule it goes up. The closer lead stays the lead, and the new photo is filed as `bare`.

@@ -887,6 +887,10 @@
       "id": "mad_021",
       "name": "The Ginkgo below the Faro de Moncloa",
       "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "About 80 years, give or take 20, by a reader's estimate",
+      "age_min": 60,
+      "age_max": 100,
+      "age_basis": "source",
       "location": {
         "address": "Parque del Oeste, below the Faro de Moncloa, 28008 Madrid",
         "latitude": 40.4356027,
@@ -912,7 +916,7 @@
         "sighting_id": "5000b836-b861-4999-9519-bd9ca7a7a40b",
         "date": "2026-12-22"
       },
-      "verify_notes": "2026-12-22 reader judge: sent by a reader (5000b836-b861-4999-9519-bd9ca7a7a40b, through the app). Photograph viewed: a broad old ginkgo, bare in winter, its short gnarled trunk opening low into long limbs that reach out level over the lawn, a carpet of fallen yellow leaves round its foot, the Faro de Moncloa tower behind, storm clouds and sunlight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Ginko Biloba', species 'Ginkgo', girth 300 cm (in the story as theirs). The Faro de Moncloa stands in the photograph behind the tree.",
+      "verify_notes": "2026-12-22 reader judge: sent by a reader (5000b836-b861-4999-9519-bd9ca7a7a40b, through the app). Photograph viewed: a broad old ginkgo, bare in winter, its short gnarled trunk opening low into long limbs that reach out level over the lawn, a carpet of fallen yellow leaves round its foot, the Faro de Moncloa tower behind, storm clouds and sunlight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Ginko Biloba', species 'Ginkgo', girth 300 cm (in the story as theirs). The Faro de Moncloa stands in the photograph behind the tree. 2026-12-22: a reader's correction (report 1000226) put its age at about 80 years, give or take 20; on the page as a reader's estimate.",
       "photo": {
         "url": "https://ancienttrees.app/photos/mad_021-ginkgo-below-the-faro-de-moncloa.jpg",
         "license": "Provided by a reader through Ancient Trees, all rights reserved",
