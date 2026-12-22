@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-22 night window, second attempt: nothing to ship
+
+Checked again: no claims standing, 0 READY leads, `passcheck.py --pending` lists only stale files and id clashes (taiwan and wexford hold one tree each that needs a story, not worth a pass alone). Own research is paused. The iOS run of 12-21 23:27 was cancelled at 57 minutes (jobs test and floor-look cancelled, the other two passed), so it is not an app fault; the branch run before it was green. Open APP bug is the Perth count, waiting on the reader.
+
 ## 2026-12-22 night window (01:11 UTC), a quiet one
 
 Nothing to publish: prepare.py has 0 READY leads, own research is paused, no reader waits (reader_backlog clean). health.py rung 2: the iOS run of 12-21 23:27 failed only because two macOS jobs ("test", "floor-look") were never acquired by a hosted runner (capacity), not an app fault; its other two jobs passed. The open APP bug row is the Perth count, left open for the reader's confirmation, it has its test. Vendored 5 small photo copies (data/photo-manifest.json); hor_001 and ulh_001 could not be downscaled ("is Pillow installed?"), left for the daily photos.yml. Press lists wait until 2027-01-05.
