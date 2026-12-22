@@ -17,7 +17,7 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 
 - **Asked** by Hidde after a list of ambassadors by activity: 14 of the 60 with an account never added anything, and of the ten of those who got the December check-in one answered.
 - **Built**: `scripts/ambassador_quiet.py`, nightly after the heads-up: a check-in at 3 months without a sign, the question at 9, a goodbye at 12 with which the badge comes off (first built as 3, 6, 7 and 8; Hidde: "mss toch lagner?"; the texts are his own; DECISIONS.md). Any sign or mail back starts the count again; a table or mailbox that cannot be read stops the run. Test: `scripts/test_ambassador_quiet.py`.
-- **Locked**: `APPROVED = False` until Hidde has read the three texts (`--texts`). Dry run on the live data: nobody today, Leuven and Pamplona first in early February; Pamplona and Lisbon are left to him (`quiet_by_hand`).
+- **On**: Hidde approved texts and timing ("Ja, slot eraf"). Dry run on the live data: nobody today, Leuven first in early February; Pamplona and Lisbon are left to him (`quiet_by_hand`).
 - The digest gets a line on a day a badge comes off or somebody he writes to himself is due.
 
 ## 2026-12-22 reader judge: a reader's second Zaandam wingnut is live

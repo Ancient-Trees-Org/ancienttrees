@@ -38,9 +38,9 @@ import ambassador  # noqa: E402
 import mailer  # noqa: E402
 import people  # noqa: E402
 
-# Hidde reads the three texts first (2026-12-22). Until this is True, --send
-# does nothing at all: no mail leaves and no badge comes off.
-APPROVED = False
+# Hidde approved the texts and the timing on 2026-12-22 ("Ja, slot eraf").
+# False stops everything: no mail leaves and no badge comes off.
+APPROVED = True
 
 HELLO_DAYS, ASK_DAYS, BYE_DAYS, STEP_DAYS = 91, 274, 365, 90
 
