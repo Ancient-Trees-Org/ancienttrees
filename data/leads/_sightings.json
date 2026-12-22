@@ -22942,6 +22942,45 @@
    "seen": "2026-12-22",
    "judged": "2026-12-22",
    "published_as": "madrid/mad_021"
+  },
+  {
+   "sighting_id": "40c70a2c-9b6e-48ef-ae72-c14abab4072a",
+   "user_id": "p_71169c5ba9a5dcbc0a305720",
+   "mine": false,
+   "name": "Monkey Puzzle",
+   "unsure_among": null,
+   "species": "Monkey Puzzle",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 51.8076778488848,
+   "longitude": -2.54755883931908,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 11,
+   "photo": "p_71169c5ba9a5dcbc0a305720/40C70A2C-9B6E-48EF-AE72-C14ABAB4072A.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/40c70a2c-9b6e-48ef-ae72-c14abab4072a-extra-1.jpg",
+    "out/sightings/40c70a2c-9b6e-48ef-ae72-c14abab4072a-extra-2.jpg",
+    "out/sightings/40c70a2c-9b6e-48ef-ae72-c14abab4072a-extra-3.jpg"
+   ],
+   "extra_months": [
+    11,
+    11,
+    11
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-22"
   }
  ]
 }
