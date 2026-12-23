@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 night run, second attempt: iOS finding, one enrich pass
+
+- **iOS app red on its schedule (rung 2, needs the Mac):** the scheduled run 51327748457 failed in `PushWalk.testAfterANoItSaysHow` (PushWalk.swift:95): "Failed to determine hittability of push-turn-on: activation point invalid" (Settled.swift:24), launched with `-pushdenied -tab=2 -settings -notifications -mailbox`. The button exists but has no hit point, so it is probably scrolled off or covered in that launch state. Not reproducible on this runner (no simulator). The push-triggered run 51350799731 was cancelled at 57 minutes in the test job, not a code failure. For Hidde: nothing; the Mac session should reproduce that one test on the simulator.
+- **Enrich:** claimed los-angeles+madrid (lax_034, mad_021, six gaps) and dispatched one verify agent. READY leads: 0; own research paused, so no new trees.
+
 ## 2026-12-23 night run: rung 1 and 2 only, no trees
 
 - **Rung 1:** three new tree notes read, none for the closed hide list, marked seen. Two note checks closed as holds: Warwick wwk_001 (the reader's 300-year estimate is already on the page) and Volta Reno vre_002 (the avenue of about 50-year-old oaks is already what the page says). Reader backlog empty.
