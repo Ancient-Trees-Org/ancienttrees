@@ -154,6 +154,9 @@
     "saves.sql": {
       "phrase": "the trees you save"
     },
+    "large-photos.sql": {
+      "phrase": "for some accounts in a larger size as well"
+    },
     "shared-sightings.sql": {
       "phrase": "anybody with the link"
     },
