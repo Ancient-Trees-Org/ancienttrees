@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 daily publish: queue empty
+
+- **Daily publish: queue empty.** No builder and no verified research file has changed since the 2026-12-22 check, on main or any branch. Every written tree in the 382 verified files was compared with data/cities by id, then by position and name: all are live, some under another id, except the Tulsa English oak (tsa_003, kept out on purpose: young and unmeasured). Nothing published by this run, no claims standing.
+- For Hidde: the daily task "publish-held-trees-daily" can be switched off under Scheduled; it has now found nothing three days in a row.
+
 ## 2026-12-23 session: the Kyoto ambassador's tip finished, the Great Camphor of Shoren-in live (kyo_024)
 
 - The reader judge had filed the tip from feedback 2955 as a lead for want of a source, a pin and a photograph. All three existed: Kyoto City's natural-monument page and ward leaflet (26.1 m, 5.94 m round, five trees), OpenStreetMap's five camphors tagged as city monument with this one named, and two Commons photographs with a clean licence. Kyoto is 23 trees; its FAQ and the Japanese page count along.
