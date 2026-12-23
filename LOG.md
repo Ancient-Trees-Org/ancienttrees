@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 night run, second attempt: still nothing to write
+
+- No claims standing. `leads.py --ready` 0. `passcheck.py --pending`: only taiwan (1) and wexford (1) are really unpublished, under the six-candidate floor; the 470 "awaiting a writer" are stale files or duplicates of live trees under other ids (cardiff, croatia, cyprus, granada, bristol and others), none touched. The iOS 18 floor-look failure is the same as the entry below. Nothing shipped.
+
 ## 2026-12-23 night run (00:09 UTC window): nothing useful to ship
 
 - Rung 1 clear: `reader_backlog.py` nothing waiting, `tree_notes.py --new` nothing new. `reader_words.py`: 0 notes to place (3 mail sentences wait for senders' yes). `recognise.py --stuck`, `pagegaps.py` (4 small species gaps, no new page types), enrich: nothing to do. Ready to write: 0; own research is paused, so no verify pass.
