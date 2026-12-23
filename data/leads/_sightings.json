@@ -22983,6 +22983,41 @@
    "seen": "2026-12-22",
    "judged": "2026-12-22",
    "published_as": "forest-of-dean/fod_001"
+  },
+  {
+   "sighting_id": "bc700c57-8ed5-4706-883a-f71390612a22",
+   "user_id": "p_9520ba9660e2393610c1fb84",
+   "mine": false,
+   "name": "Villa Bonita",
+   "unsure_among": null,
+   "species": "Moreton Bay Fig",
+   "age": "150 years",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "Opposite a 1920s apartment building named Villa Bonita",
+   "latitude": 34.104952917789,
+   "longitude": -118.339078758242,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_9520ba9660e2393610c1fb84/BC700C57-8ED5-4706-883A-F71390612A22.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/bc700c57-8ed5-4706-883a-f71390612a22-extra-1.jpg"
+   ],
+   "extra_months": [
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-23"
   }
  ]
 }
