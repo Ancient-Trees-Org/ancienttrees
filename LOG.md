@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 night run (00:09 UTC window): nothing useful to ship
+
+- Rung 1 clear: `reader_backlog.py` nothing waiting, `tree_notes.py --new` nothing new. `reader_words.py`: 0 notes to place (3 mail sentences wait for senders' yes). `recognise.py --stuck`, `pagegaps.py` (4 small species gaps, no new page types), enrich: nothing to do. Ready to write: 0; own research is paused, so no verify pass.
+- Rung 2, not fixed here: **iOS app red** (scheduled run 51178516512, floor-look "Does it line up on iOS 18": `appfit.py --os 18` flags `Switch` as TRAIL on signin, signin-email, signin-wall and notifications, plus DRIFT on 'build-line' and 'push-saved'). Needs the Mac simulator to reproduce; this runner cannot. For Hidde: a session on the Mac should read that artifact before the next build. Open app bug row: the Perth tree count (2026-12-15), left open until the reader confirms.
+- Commons photo shortlist (Olympic Redcedar etc.) left alone: no Google value under the reader cut. Nothing committed but this entry.
+
 ## 2026-12-22 reader judge: monkey puzzles in the Forest of Dean
 
 - **New on the map: The Monkey Puzzles of the Cyril Hart Arboretum** (forest-of-dean/fod_001), a reader's app tree: a tall, close group of monkey puzzles under one crown, beside a path in Forestry England's arboretum by the Speech House. The reader's photograph leads; a bark close-up and a second view of the stand from the other side are in the gallery, and a duplicate frame was left out. The reader placed the pin by hand, so it is approximate (it falls inside the arboretum on OpenStreetMap). Arboretum facts (1915, Ernest Wilson, over 200 species, free from dawn to dusk) come from Forestry England's page. New place Forest of Dean (one tree, so no place page yet); titles in seven languages; city names resolved.
