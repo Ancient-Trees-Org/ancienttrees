@@ -8217,6 +8217,25 @@
     "species": "Weeping Willow"
    }
   },
+  "f2443408-a69c-479b-bebd-f9f0f65cb1ca": {
+   "seen_at": "2026-12-23T20:10:40",
+   "tree": "philadelphia/phl_024",
+   "values": {
+    "age": null,
+    "girth_cm": 645,
+    "lat": 40.013944,
+    "lng": -75.297553,
+    "months": [
+     12,
+     12,
+     null,
+     null
+    ],
+    "name": "The Sycamore at 101 Cheswold Avenue",
+    "note": "e1fa5cc04f29b8d1",
+    "species": "American Sycamore"
+   }
+  },
   "f249d2ac-4e34-4bdf-9919-626a212de102": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "lumbini/lmb_001",
