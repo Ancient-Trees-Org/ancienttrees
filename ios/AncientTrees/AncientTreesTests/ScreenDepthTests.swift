@@ -83,6 +83,7 @@ final class ScreenDepthTests: XCTestCase {
         check(CollectionView.self)
         check(ContentView.self, stack: Self.rootStack)   // the root, built at launch
         check(ContributeView.self)
+        check(CountryFilter.self)
         check(CountryFlag.self)
         check(CountryList.self)
         check(DoneHUD.self)
