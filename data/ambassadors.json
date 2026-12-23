@@ -4639,6 +4639,16 @@
         "The Big Banyan of Mandrem"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_ef0ae91affd85e51cfd936c8",
+      "place_slug": "trieste",
+      "place_name": "Trieste",
+      "date": "2026-12-23",
+      "trees": [
+        "The Aleppo Pine of Villa Revoltella"
+      ],
+      "note": "asked in a P.S. under the photo-live mail (sightings_publish.py)"
     }
   ],
   "requested": [
