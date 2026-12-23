@@ -60,7 +60,9 @@ public final class AppSwitches {
 
     /// A 3000 PIXEL COPY of each photograph (Kit/LargePhotos.swift): OFF until the
     /// feed says so, then for this many accounts in a hundred, 0 being our own alone.
-    private(set) var largePhotos = false
+    /// -large-photos draws the switch on, for a test account before the feed says so.
+    private static var largeForced: Bool { ProcessInfo.processInfo.arguments.contains("-large-photos") }
+    private(set) var largePhotos = AppSwitches.largeForced
     private(set) var largePhotosShare = 0
 
     /// How many digits the code in the sign-in mail has ("code_length" in the feed):
@@ -98,7 +100,7 @@ public final class AppSwitches {
         pushShare = (s["push_share"] as? Int) ?? 0
         pushTreesShare = (s["push_trees_share"] as? Int) ?? 0
         pushTreesLangs = (s["push_trees_langs"] as? [String]) ?? ["en"]
-        largePhotos = (s["large_photos"] as? Bool) ?? false
+        largePhotos = Self.largeForced || ((s["large_photos"] as? Bool) ?? false)
         largePhotosShare = (s["large_photos_share"] as? Int) ?? 0
         codeLength = Self.codeLength(feed: s["code_length"])
         appleSheet = Self.appleSheet(feed: s["apple_sheet"], args: ProcessInfo.processInfo.arguments)
