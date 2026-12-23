@@ -108,7 +108,10 @@ object GoogleOneTap {
 
     private suspend fun request(activity: Activity, raw: String, option: androidx.credentials.CredentialOption): Outcome {
         val request = GetCredentialRequest.Builder().addCredentialOption(option).build()
-        return try {
+        // OFF THE MAIN THREAD (2026-12-23): the call into the phone's account service held a
+        // new reader's screen for six seconds under the wall (app_hang, build 16, Android 15).
+        // Credential Manager takes the call on any thread and shows its sheet itself.
+        return kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) { try {
             val cred = CredentialManager.create(activity).getCredential(activity, request).credential
             if (cred is CustomCredential && cred.type == GoogleIdTokenCredential.TYPE_GOOGLE_ID_TOKEN_CREDENTIAL)
                 Outcome.Token(GoogleIdTokenCredential.createFrom(cred.data).idToken, raw)
@@ -117,8 +120,10 @@ object GoogleOneTap {
             Outcome.Closed
         } catch (e: GetCredentialException) {
             Outcome.Fallback(e.javaClass.simpleName)
+        } catch (e: kotlinx.coroutines.CancellationException) {
+            throw e
         } catch (e: Exception) {
             Outcome.Fallback(e.javaClass.simpleName)
-        }
+        } }
     }
 }

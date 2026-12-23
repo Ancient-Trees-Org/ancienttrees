@@ -121,4 +121,45 @@ class SignInWallWalk {
         rule.waitUntilAtLeastOneExists(hasTestTag("tab-collect"), slow)
         assertFalse("the wall showed to a signed-in phone", exists("signin-wall"))
     }
+
+    // NO MAP UNDER THE WALL, AND ONE BEHIND IT (2026-12-23): the map was built out of
+    // sight under the wall and held a new phone's screen for seconds (app_hang, build 16).
+    // The way through is a code sign-in Supabase never sees: every request is answered here.
+    @Test fun theMapWaitsBehindTheWallAndComesOnceThrough() {
+        val session = """{"access_token":"walk","refresh_token":"walk","expires_in":3600,"user":{"id":"00000000-0000-4000-8000-000000000001","email":"walk@example.org"}}"""
+        Supa.testAnswer = { path ->
+            when {
+                path.startsWith("/auth/v1/otp") -> Supa.Reply(200, "{}")
+                path.startsWith("/auth/v1/verify") -> Supa.Reply(200, session)
+                else -> Supa.Reply(0, "")
+            }
+        }
+        try {
+            launch()
+            rule.waitUntilAtLeastOneExists(hasTestTag("signin-email"), slow)
+            Thread.sleep(3_000)
+            assertTrue("a map was built under the wall", maps() == 0)
+            rule.onNodeWithTag("signin-email").performClick()
+            rule.waitUntilAtLeastOneExists(hasTestTag("signin-email-field"), slow)
+            rule.onNodeWithTag("signin-email-field").performTextInput("walk@example.org")
+            rule.waitForIdle()
+            rule.tapInSight("signin-email-send", slow)
+            rule.waitUntilAtLeastOneExists(hasTestTag("signin-code-field"), slow)
+            rule.onNodeWithTag("signin-code-field").performTextInput("12345678")
+            rule.waitUntil(slow) { !exists("signin-wall") }
+            rule.waitUntil(slow) { maps() == 1 }
+            rule.waitUntilAtLeastOneExists(hasTestTag("tab-collect"), slow)
+        } finally {
+            scenario?.close()
+            scenario = null
+            ApplicationProvider.getApplicationContext<android.content.Context>()
+                .getSharedPreferences("auth", android.content.Context.MODE_PRIVATE).edit().remove("session.refresh").commit()
+        }
+    }
+
+    private fun maps(): Int {
+        var n = -1
+        scenario?.onActivity { n = app.ancienttrees.map.LiveMaps.count }
+        return n
+    }
 }

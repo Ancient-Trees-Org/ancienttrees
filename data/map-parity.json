@@ -2,6 +2,16 @@
  "_about": "Every way the maps differ between website, iPhone and Android, and what is owed. scripts/mapparity.py refuses a push that changes one platform's map without touching this file; qa check_map_parity_ledger() holds its shape. status: open (a platform owes the change), one-sided (different on purpose, with why), done. Hidde, 2026-11-20: \"niet alles moet hetzelfde maar als het kan wel\".",
  "rows": [
   {
+   "what": "When the map is built and which pin images it holds",
+   "since": "2026-12-23",
+   "web": "Nothing changed: the website has no sign-in wall over its map",
+   "ios": "TreeMap.swift: nothing changed; Play's frozen-frame count is about Android phones, and no iPhone hang report names the map's images",
+   "android": "MainActivity.kt: no map under the cover and the wall for somebody signed out, built once they are through; TreeMapView.kt: only the pin images the trees on the map wear, drawn beside the main thread, instead of every mix and all 98 pile counts; MapPreload reads MapLibre's library ahead. Pins look the same",
+   "status": "one-sided",
+   "owed": "",
+   "why": "Speed of the start on Android only; nothing a person sees differs"
+  },
+  {
    "what": "The tree page's small map in the photograph's corner",
    "since": "2026-12-17",
    "web": "tree-page-js.ts: the corner at every width (no side map on a desktop), an ordinary pin with its drawing and the neighbours as dots (atTreePins quiet()), 1.5 km across, 4:3; on a phone (96 wide, not 160) pin 22 and dots shrink with it; pressed it fills the photograph's place",

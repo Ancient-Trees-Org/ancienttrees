@@ -81,7 +81,9 @@ private val TAPPABLE = arrayOf(LAYER_SPREAD, LAYER_STACK, LAYER_PINS, LAYER_FAR,
 private class Spread(val spot: String, val at: Map<String, LatLng>)
 
 /** What the map's listeners read, so they always see the newest trees and spread. */
-private class MapHolder {
+private class MapHolder(private val context: Context) {
+    /** The pin images already in the style, by name; a new style starts empty. */
+    val worn = HashSet<String>()
     /** The dropped pin's marker, while there is one. */
     var dropped: org.maplibre.android.annotations.Marker? = null
     var trees: List<Tree> = emptyList()
@@ -118,13 +120,22 @@ private class MapHolder {
      * dipped once per data swap. Placement transitions are off for the swap and
      * back on once it is drawn, so a pan or zoom still fades pins as before.
      */
-    fun redraw(made: FeatureCollection? = null) {
+    fun redraw(made: FeatureCollection? = null, images: Map<String, Bitmap> = emptyMap()) {
         val st = style ?: return
         val swap = ++swaps
         // Only on a style still in charge: MapLibre throws when a transition is set
         // while a newer style loads (caught by the flow walk, 2026-11-11).
         if (st.isFullyLoaded) st.transition = org.maplibre.android.style.layers.TransitionOptions(300, 0, false)
-        st.getSourceAs<GeoJsonSource>(SOURCE)?.setGeoJson(made ?: collection(trees, spots, spread, collected, favourites))
+        val data = made ?: collection(trees, spots, spread, collected, favourites)
+        // ONLY THE PINS ON THIS MAP, before the data that names them (2026-12-23). Every
+        // mix of shape and corner and all 98 pile counts went in one by one at the start,
+        // over 200 images inside one frame: the longest hold of the screen in a cold start.
+        val fresh = pinNames(data).filterTo(HashSet()) { it !in worn }
+        if (fresh.isNotEmpty()) {
+            st.addImages(fresh.associateWithTo(HashMap()) { images[it] ?: PIN_IMAGES.getValue(it)(context) })
+            worn.addAll(fresh)
+        }
+        st.getSourceAs<GeoJsonSource>(SOURCE)?.setGeoJson(data)
         // THE FIRST PINS, timed from the process start: what a cold start costs a person.
         if (!firstPinsLogged && trees.isNotEmpty()) {
             firstPinsLogged = true
@@ -209,7 +220,7 @@ fun TreeMapView(
     val latestSelect by rememberUpdatedState(onSelect)
     val byId = remember(trees) { trees.associateBy { it.id } }
     val latestById by rememberUpdatedState(byId)
-    val holder = remember { MapHolder() }
+    val holder = remember { MapHolder(context.applicationContext) }
     var ready by remember { mutableStateOf<Pair<MapLibreMap, Style>?>(null) }
     val latestSelected by rememberUpdatedState(selected)
     val latestOnMine by rememberUpdatedState(onMine)
@@ -222,12 +233,7 @@ fun TreeMapView(
         holder.styleDark = darkStyle
         holder.nameFilters.clear()
         map.setStyle(styleFromDisk(context, if (darkStyle) STYLE_DARK else STYLE_LIGHT)) { style ->
-            // One image per shape, about fifteen, never one per species.
-            // Eight per shape: every mix of ticket, saved and collected.
-            for (shape in SpeciesIcons.icons.keys) for (t in listOf(false, true))
-                for (f in listOf(false, true)) for (c in listOf(false, true))
-                    style.addImage(iconName(shape, t, f, c), pinBitmap(context, shape, ticket = t, fav = f, seen = c))
-            for (n in 2..STACK_ICONS) style.addImage(stackName(n), stackBitmap(context, n))
+            // The pins' own images come with the trees that wear them (MapHolder.redraw).
             style.addImage(DOT_ICON, dotBitmap(context, PinRules.DOT_RADIUS, PinRules.DOT_RING))
             style.addImage(MINI_ICON, dotBitmap(context, PinRules.MINI_RADIUS, 1f))
             installLayers(style)
@@ -235,6 +241,7 @@ fun TreeMapView(
             installMine(style)
             installPlaceLabel(style)
             holder.style = style
+            holder.worn.clear()
             ready = map to style
         }
     }
@@ -400,15 +407,17 @@ fun TreeMapView(
         kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Main.immediate) {
             val ticked = holder.collected
             val saved = holder.favourites
-            val (spots, made) = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) {
+            val worn = holder.worn.toSet()
+            val (spots, made, images) = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) {
                 val s = Stacks.spots(trees)
-                s to collection(trees, s, null, ticked, saved)
+                val c = collection(trees, s, null, ticked, saved)
+                Triple(s, c, (pinNames(c) - worn).associateWith { PIN_IMAGES.getValue(it)(context) })
             }
             holder.trees = trees
             holder.spots = spots
             holder.spread = null
             // A save or a tick made meanwhile: those pins are made again.
-            holder.redraw(made.takeIf { holder.collected == ticked && holder.favourites == saved })
+            holder.redraw(made.takeIf { holder.collected == ticked && holder.favourites == saved }, images)
         }
     }
     // A save or a tick changes the pin at once, without touching a spread pile.
@@ -986,6 +995,26 @@ private fun stackBitmap(context: Context, n: Int): Bitmap {
     return bitmap
 }
 
+/** Every image a pin or a pile can wear, by name, each drawn only when it is asked for. */
+private val PIN_IMAGES: Map<String, (Context) -> Bitmap> by lazy {
+    buildMap {
+        for (shape in SpeciesIcons.icons.keys) for (t in listOf(false, true))
+            for (f in listOf(false, true)) for (c in listOf(false, true))
+                put(iconName(shape, t, f, c)) { pinBitmap(it, shape, ticket = t, fav = f, seen = c) }
+        for (n in 2..STACK_ICONS) put(stackName(n)) { stackBitmap(it, n) }
+    }
+}
+
+/** The names of the images these features wear. */
+private fun pinNames(data: FeatureCollection): Set<String> {
+    val names = HashSet<String>()
+    for (f in data.features().orEmpty()) {
+        f.getStringProperty("icon")?.let { names.add(it) }
+        f.getStringProperty("stack")?.takeIf { it.isNotEmpty() }?.let { names.add(it) }
+    }
+    return names
+}
+
 private fun iconName(shape: String) = "at-pin-$shape"
 
 /** The image for a shape and its corners: -t ticket, -f saved, -c collected (TreeMap.imageName). */
@@ -1224,7 +1253,27 @@ internal fun styleFromDisk(context: android.content.Context, url: String): Style
  */
 object LiveMaps {
     private val views = java.util.Collections.newSetFromMap(java.util.WeakHashMap<MapView, Boolean>())
+    /** How many maps are alive now (SignInWallWalk: none under the wall). */
+    val count: Int get() = views.size
     fun add(v: MapView) { views.add(v) }
     fun remove(v: MapView) { views.remove(v) }
     fun lowMemory() { views.toList().forEach { runCatching { it.onLowMemory() } } }
+}
+
+/**
+ * THE MAP'S LIBRARY READ FROM DISK AHEAD OF THE MAP (2026-12-23): MapLibre loads its
+ * native code inside the first MapView, on the main thread, and one reader's phone stood
+ * still for seven seconds on that line (app_hang, build 16). Loaded here it is there, or
+ * on its way, when the map asks. Once per process; a failure is left to the map itself.
+ */
+object MapPreload {
+    private var started = false
+
+    fun start() {
+        if (started) return
+        started = true
+        kotlin.concurrent.thread(name = "map-library", isDaemon = true) {
+            runCatching { org.maplibre.android.LibraryLoader.load() }
+        }
+    }
 }

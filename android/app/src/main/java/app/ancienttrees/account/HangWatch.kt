@@ -15,6 +15,9 @@ import android.os.SystemClock
 // shape of the crash note. Nothing about the person, nothing kept on the phone.
 object HangWatch {
     private const val EVERY_MS = 1_000L
+    /** The start is where the screen holds longest, so it is asked more often. */
+    private const val START_EVERY_MS = 250L
+    private const val START_MS = 20_000L
     internal const val HANG_MS = 2_000L
     /** A phone that keeps freezing has said so; the rest is the same news. */
     private const val MOST = 5
@@ -39,17 +42,26 @@ object HangWatch {
                 val asked = SystemClock.uptimeMillis()
                 val answered = java.util.concurrent.CountDownLatch(1)
                 main.post { answered.countDown() }
-                if (!answered.await(HANG_MS, java.util.concurrent.TimeUnit.MILLISECONDS)) {
-                    val where = Looper.getMainLooper().thread.stackTrace
+                // From Play's own line for a frozen frame the place is noted (FrameWatch);
+                // only two seconds is a hang.
+                val first = if (answered.await(FrameWatch.FROZEN_MS, java.util.concurrent.TimeUnit.MILLISECONDS)) null
+                    else Looper.getMainLooper().thread.stackTrace
+                val late = first != null &&
+                    !answered.await(HANG_MS - FrameWatch.FROZEN_MS, java.util.concurrent.TimeUnit.MILLISECONDS)
+                val where = if (late) Looper.getMainLooper().thread.stackTrace else first
+                if (where != null) {
                     answered.await()
                     val held = SystemClock.uptimeMillis() - asked
+                    FrameWatch.held(held, trace(where))
+                    if (!late) continue
                     android.util.Log.i("AncientTrees", "held ${held} ms, ${trace(where)}")
                     if (sent < MOST && !android.os.Debug.isDebuggerConnected()) {
                         sent++
                         Measure.event("app_hang", mapOf("secs" to secs(held), "trace" to trace(where), "tab" to Measure.tab))
                     }
                 }
-                Thread.sleep(EVERY_MS)
+                val sinceStart = SystemClock.elapsedRealtime() - android.os.Process.getStartElapsedRealtime()
+                Thread.sleep(if (sinceStart < START_MS) START_EVERY_MS else EVERY_MS)
             }
         } catch (_: InterruptedException) {
             // The app went to the back.

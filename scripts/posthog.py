@@ -19,6 +19,7 @@ debug builds), by reusing the digest's own helpers rather than a copy of them.
     python3 scripts/posthog.py --collected          trees collected, 14 days
     python3 scripts/posthog.py --collected 2        ... last 2 days
     python3 scripts/posthog.py --sync               changes that did not reach the account
+    python3 scripts/posthog.py --frozen             Android phones whose screen stood still over 0.7 s
     python3 scripts/posthog.py --install 3f2a       everything one install did, 14 days
     python3 scripts/posthog.py --day 2026-10-09     every event that day, per install
     python3 scripts/posthog.py --sql "SELECT event, count() FROM events GROUP BY 1"
@@ -77,6 +78,7 @@ def main():
     g = ap.add_mutually_exclusive_group(required=True)
     g.add_argument("--collected", nargs="?", const=14, type=int, metavar="DAYS")
     g.add_argument("--sync", nargs="?", const=14, type=int, metavar="DAYS")
+    g.add_argument("--frozen", nargs="?", const=14, type=int, metavar="DAYS")
     g.add_argument("--install", metavar="ID_PREFIX")
     g.add_argument("--day", metavar="YYYY-MM-DD")
     g.add_argument("--sql")
@@ -128,6 +130,31 @@ def main():
         table(["when (UTC)", "event", "tree", "why", "install", "version"],
               [[str(r[0])[:16].replace("T", " "), r[1],
                 names.get(r[2], r[2]), r[3], r[4], r[5]] for r in rows])
+    elif a.frozen is not None:
+        # FrameWatch.kt (from Android build 17 on), beside Play's "excessive frozen
+        # frames". Ours counts phones and Play counts daily sessions, so compare a
+        # build with the one before it, not our share with Play's.
+        cut = """timestamp >= now() - INTERVAL %d DAY AND startsWith(toString(properties.os), 'Android')
+                 AND toInt(properties.build_number) >= 17 %s""" % (a.frozen, and_ours)
+        rows = q("""
+            SELECT properties.build_number, uniqIf(distinct_id, event = 'app_open'),
+                   uniqIf(distinct_id, event = 'frames_frozen')
+            FROM events WHERE event IN ('app_open', 'frames_frozen') AND %s
+            GROUP BY 1 ORDER BY toInt(properties.build_number) DESC""" % cut)
+        if not rows:
+            print("No Android phone on build 17 or later yet; earlier builds do not count frozen frames.")
+            return 0
+        table(["build", "phones", "stood still", "share"],
+              [[r[0], r[1], r[2], "%.1f%%" % (100.0 * r[2] / r[1]) if r[1] else "?"] for r in rows])
+        print()
+        rows = q("""
+            SELECT properties.build_number, properties.screen, properties.os,
+                   coalesce(toString(properties.trace), ''), uniq(distinct_id) AS phones,
+                   max(toInt(properties.worst_ms))
+            FROM events WHERE event = 'frames_frozen' AND %s
+            GROUP BY 1, 2, 3, 4 ORDER BY phones DESC LIMIT 30""" % cut)
+        table(["build", "screen", "system", "phones", "longest ms", "held on"],
+              [[r[0], r[1], r[2], r[4], r[5], r[3] or "?"] for r in rows])
     elif a.install:
         pre = a.install.replace("'", "")
         rows = q("""

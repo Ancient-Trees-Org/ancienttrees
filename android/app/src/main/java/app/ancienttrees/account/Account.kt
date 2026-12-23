@@ -114,6 +114,9 @@ class Account(context: Context) {
     var standIn = false
         private set
 
+    /** A session is stored on this phone: whoever opened the app is most likely let in. */
+    val remembered: Boolean get() = !prefs.getString(KEY_REFRESH, null).isNullOrEmpty()
+
     /** Spend the stored token with the server; only its yes signs anybody in. */
     suspend fun restore() {
         val stored = prefs.getString(KEY_REFRESH, null)

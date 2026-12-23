@@ -103,6 +103,7 @@ class MainActivity : ComponentActivity() {
     }
 
     override fun onPause() {
+        app.ancienttrees.account.FrameWatch.pause()
         app.ancienttrees.account.HangWatch.pause()
         app.ancienttrees.account.TapWatch.pause()
         super.onPause()
@@ -146,6 +147,8 @@ class MainActivity : ComponentActivity() {
         if (savedInstanceState == null) readPush(intent)
         launch = LaunchArgs.from(intent, applicationInfo)
         if ("-no-cover" !in launch.args) app.ancienttrees.ui.CoverPhoto.start(applicationContext)
+        app.ancienttrees.map.MapPreload.start()
+        app.ancienttrees.account.FrameWatch.watch(this)
         app.ancienttrees.ui.cameraRefusedForTest = "-camera-refused" in launch.args
         app.ancienttrees.ui.ContentTranslation.fake = "-fake-translate" in launch.args
         app.ancienttrees.account.DemoNames.on = "-demo-names" in launch.args
@@ -737,6 +740,16 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
     // being checked, so a signed-in phone never sees it flash.
     val walled = ("-wall" in launch.args || ("-no-wall" !in launch.args && app.ancienttrees.ui.AppSwitches.signInWall)) &&
         account.state !is SignIn.SignedIn && account.state !is SignIn.Checking
+    // NO MAP UNDER THE WALL (2026-12-23): somebody new saw the cover and the wall while the
+    // map was built underneath, out of sight, and that held the screen longer than anything
+    // else in the start. It is built once they are through; a phone with a stored session
+    // still gets it under the cover. Once there it stays, also when somebody signs out.
+    var mapWanted by remember { mutableStateOf(account.remembered || launch.signedIn) }
+    val pastWall = !walled && account.state !is SignIn.Checking
+    androidx.compose.runtime.SideEffect {
+        if (pastWall) mapWanted = true
+        app.ancienttrees.account.FrameWatch.over = if (showingCover) "cover" else if (walled) "wall" else null
+    }
     LaunchedEffect(Unit) {
         if (showingCover) kotlinx.coroutines.delay(2400)
         showingCover = false
@@ -1342,7 +1355,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                             myPlaces = profiles.myPlaces.map { it.placeName },
                         ),
                     ) {
-                        MapTab(
+                        if (mapWanted || pastWall) MapTab(
                             catalogue = catalogue,
                             // Another tab in front covers it too: the map stays alive behind it.
                             covered = nav.tab != 0 || nav.stacks[0].isNotEmpty() || cameFrom != null,

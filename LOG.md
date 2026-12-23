@@ -13,6 +13,18 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 session: the Android start no longer builds the map behind the sign-in wall (for build 17)
+
+- **Why**: Hidde, on Play's 11.93% of visits with too many frozen frames: "zet alles klaar". The 12-22 change (the cover's photograph) was only part of it.
+- **What real phones said** (`app_hang`, build 16): five freezes on three phones, all signed out. Three, on one phone, in building the map (3, 7 and 9 s), one in Google's account sheet (6 s), one in Android's own drawing.
+- **Cause**: under the cover and the wall the whole map was built out of sight, with over 200 pin images added one by one in one frame. Nearly every Android visitor is new and meets exactly that.
+- **Changed**: no map until somebody is through the wall (a phone with a stored session still gets it under the cover); only the pin images in use, drawn beside the main thread; MapLibre's library read ahead (`MapPreload`); Google's account sheet asked off the main thread.
+- **Measured** on an Android 11 emulator, fresh starts to the wall, before is main of this morning (with the 12-22 change): main-thread time 507 to 122 ms (medians of 6). With the processor held busy as a slow phone's (`scripts/android_frames.py`, new): frames over 0.7 s in four starts 6 to 2. Noisy, another session was testing; not a real phone.
+- **The app now says it itself**: `frames_frozen` (FrameWatch.kt), one event for a visit with a frame over 0.7 s, with the screen, the length and the line it held on. `python3 scripts/posthog.py --frozen` reads it, per build, from build 17. No phone model and nothing about the person.
+- **After build 17 has been out a week**: `posthog.py --frozen`, and Play's share for 17 beside 16.
+- **Tested**: 328 unit tests; 56 of 58 walks on a small Android 17 phone, with a new one (no map under the wall, one map once through); pins compared side by side in Amsterdam and Lisbon, the same; a forced freeze was reported. Google's sheet was not tried with a real Google account. The full release check still has to run before build 17.
+- **Open, not from this change**: `theCameraTakesAPhotographInsideTheApp` and `aFurtherPhotographKeepsTheTreeBeingAdded` fail on main as well: after "Take a photograph" the camera does not open on the Android 17 emulator. Cause not looked into; the app or the emulator.
+
 ## 2026-12-23 session: good mail in spam is on the digest page
 
 Hidde found a good mail in his spam and asked why the digest had not told him. The inbox read has looked in spam since 2026-11-19 but said so only in a session's own output. `scripts/spam_mail.py` now gives the digest page the row "Mail in your spam": mail from a person to Ancient Trees or from somebody we wrote to, with its text and a link to it in Gmail. Machine reports and mailing lists stay out, a stranger's sales mail is one line. Read-only, one login an hour at most.

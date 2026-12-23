@@ -9,6 +9,8 @@ release (Android's "Baseline Profile"). Until 2026-12-22 the app shipped only it
 libraries' profile and none for its own code. Run it again when the start screen,
 the map tab or the sign-in wall changes a lot; an old profile does no harm, code it
 names that is gone is skipped.
+Since 2026-12-23 a signed-out start builds no map, so a recording made signed out
+loses the map's own lines: keep the ones of 2026-12-22, or record signed in as well.
 
 How: an unshrunk release build (-PstartProfile, so names are as written) starts a few
 times on the emulator, Android's own runtime notes what ran, and `pm dump-profiles`
