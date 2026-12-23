@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 night run, third attempt: nothing to ship, state re-read
+
+Nothing shipped. No claims stand. READY leads: 0. Own research is paused, and the 470 "awaiting a writer" trees are stale research files whose entries are already published. Health shows two red lines. (1) The iOS app run of 12-22 failed in floor-look (iOS 18 line-up, largest text size) and look (CLIPPED/DRIFT/SMALL). That needs a simulator session on a worktree, which a GitHub run cannot do. (2) One open app bug, the Perth tree count (2026-12-15), waits on the reader to confirm. Reader backlog is clear.
+
 ## 2026-12-23 night run, second attempt: still nothing to write
 
 - No claims standing. `leads.py --ready` 0. `passcheck.py --pending`: only taiwan (1) and wexford (1) are really unpublished, under the six-candidate floor; the 470 "awaiting a writer" are stale files or duplicates of live trees under other ids (cardiff, croatia, cyprus, granada, bristol and others), none touched. The iOS 18 floor-look failure is the same as the entry below. Nothing shipped.
