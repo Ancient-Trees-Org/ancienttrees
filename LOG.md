@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 night run, fourth attempt: nothing to write, nothing shipped
+
+- No claims standing. READY leads 0. `passcheck.py --pending` lists only stale files, within-50m duplicates of live trees and id clashes (alpujarras-rediam, bristol, cardiff, coimbra, cordoba-rediam, croatia-*, cyprus-*): nothing genuinely unpublished, and merging the clashing ids would overwrite live trees, so none were touched. Own research is paused, enrich says nothing to do, pagegaps only shows 4 species gaps (unestablished species). iOS ios.yml: newest main run 51350799731 failed with the `test` job cancelled and no failing step, and the scheduled run 51327748457 took 1h21m, so it reads as a timeout or supersession, not a code fault; needs a Mac look. Shipped no trees.
+
 ## 2026-12-23 night run, third attempt: no trees, one crash answer
 
 - Claims: none standing. READY leads: 0; own research paused, so nothing to write or verify. Answered the PostHog twin of the build 52 pin_tapped crash (dub_019) in data/crash-fixes.json, so app_crashes.py --open is clean. Still for the Mac: the iOS PushWalk finding below, and the Perth BUG row waits on the reader.
