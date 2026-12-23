@@ -13227,6 +13227,12 @@
   "826d4628-f832-41c6-976d-7127f3a5ae13": {
    "outcome": "lead",
    "date": "2026-12-23"
+  },
+  "1b1c94f7-3110-429a-b08f-1bf61617c0ca": {
+   "outcome": "held",
+   "date": "2026-12-23",
+   "tree_id": "lon_001",
+   "reason": "wrong_tree: test send from our own UI-test account (Demo), GPS on the test phone's Amsterdam point; it shows a broad-leaved evergreen with a swollen, burred trunk on a fenced grassy mound by a small shrine, the same Japanese camphor as earlier test sends, not the hollow, propped yew of Totteridge ch"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
