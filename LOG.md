@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 reader judge: one note check closed, nothing else waited
+
+- **No change to the product.** One note check was open: a note on the Forked Sycamore at 101 Cheswold (philadelphia/phl_024), flagged `given`. It came from the reader who added the tree. Everything it says (the low fork, the girth compared with the Willistown sycamore, the spot on Montgomery Avenue) is already on the page, so the check was closed `holds` with no answer.
+- Nothing else waited: no copyright notices, queued photographs, new-tree leads, reports, reader edits, feedback or tips, and no titles to translate. `reader_backlog.py --unjudged` was empty at the start and at the end. qa source checks and preflight came back clean (0 problems).
+
 ## 2026-12-23 reader judge: Lady Liberty in Longwood gets its first photograph (lgw_001)
 
 - **A reader's photograph now leads Lady Liberty** (longwood/lgw_001, the bald cypress in Big Tree Park). Until now the page had no photograph. The reader's picture looks up the tall trunk behind its iron fence, with the crown turning rust, and it was taken 7 m from our pin. Species and recognition line match, so there was nothing to compare against. The pin moved to the reader's fix (7 m) and is now confirmed. The photograph is filed by what it shows (`turning`), and the reader was sent the "on the page" mail.
