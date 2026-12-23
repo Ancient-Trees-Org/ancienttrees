@@ -28,7 +28,9 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - **Now**: iPhone and website delete both. The iPhone asks for the id in capitals and in lowercase, because a photograph sent from the website is stored in lowercase and the iPhone never found it. The website is live with the deploy, the iPhone with the next build.
 - **The tile** in `shared-thumbs` cannot be removed by an account (no policy); `shared_thumbs.py` drops it on its next run.
 - **Tests**: `DeletedPhotoTests.swift` (what the app really asks the server) and qa's `check_a_deleted_photograph_leaves_the_public_bucket()` over all four places; both red with the fault put back. As the test account, both buckets accept the delete and the file is gone.
-- **Counted, not deleted**: 113 of the 1,563 public copies have no row (59 accounts, 91 MB, all with a tile). 92 of them still have their private original too. Most of those may come from builds before the fix of 2026-11-17, when storage refused every delete, but that is not proven: a send whose row never landed looks the same. FOR HIDDE: may the 113 go? Phones on older builds keep adding to it until they update.
+- **The ones left behind are gone** (Hidde: "Ja, haal ze weg"): 113 of the 1,563 public copies had no row (59 accounts). Checked again just before: one had its row by then and stays, a send that landed late. The other 112 and their tiles are removed and the folders read back; nothing outside the list changed.
+- **Kept on purpose**: the private originals still there for 91 of them. A send whose row has not landed yet looks the same as a delete that failed before 2026-11-17, and the late one above shows it happens.
+- **Once more after the next iPhone build**: phones on older builds keep leaving copies until they update.
 
 ## 2026-12-23 reader judge: a winter photograph of the Brunswick Square plane into its gallery
 
