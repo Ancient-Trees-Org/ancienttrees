@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 reader judge: one test photo held, nothing else waiting
+
+- Held 2e3f68a9 (`wrong_tree`): another "Demo" upload from the app's UI-test account, sent from the test phone's Amsterdam point for the Totteridge Yew; it shows the same Japanese camphor as the earlier test sends. Nothing went up, no mail.
+- No copyright notices, reports, note checks, reader edits, feedback or tips open. The 12 leads still at `lead` are all our own account's (`mine`) and never go up by themselves. `reader_backlog.py --unjudged` empty at start and end.
+
 ## 2026-12-23 session: the Android camera starts again on every Android 17 phone (for build 17)
 
 - **What was wrong**: on Android 17 phones that list a newer HDR profile (8192), "Take a photograph" opened the camera and closed it at once, without a word. CameraX 1.4.2 could not read the profile; Google's release notes name the fault for 1.5.1 and older. Found by two walks that failed on the Android 17 emulator. Build 16 has it.

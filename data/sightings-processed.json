@@ -13187,6 +13187,12 @@
    "lon": -0.1055473,
    "extras": 0,
    "pin_checked": "2026-12-23"
+  },
+  "2e3f68a9-5524-48a9-91e5-a5118618ce5f": {
+   "outcome": "held",
+   "date": "2026-12-23",
+   "tree_id": "lon_001",
+   "reason": "wrong_tree: another 'Demo' upload from our own UI-test account (mine), sent from the test phone's default point in Amsterdam (358 km from the pin) for the Totteridge Yew. Photograph viewed: a great camphor with a burred, hollowed trunk on a grassy mound behind a wooden fence, a small shrine hut and "
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
