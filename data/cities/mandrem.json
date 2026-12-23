@@ -1,0 +1,90 @@
+{
+  "city": "Mandrem",
+  "country": "India",
+  "status": "needs_curation",
+  "intro": "Mandrem is a coastal village in Pernem taluka, at the northern tip of Goa, its beaches running into Ashvem and Morjim to the south. On the road down to Ashvem Beach grows an Indian banyan whose aerial roots have turned into a grove of trunks, with a small Hindu shrine built under its crown. A visitor sent us its photograph. We know of no record of its age or size yet.",
+  "meta_description": "The big banyan of Mandrem, North Goa: an Indian banyan with a small Hindu shrine under its crown on the road to Ashvem Beach, and how to find it.",
+  "hero_tree_id": "mdm_001",
+  "oldest_tree_id": "mdm_001",
+  "question_meta": "The big banyan of Mandrem, North Goa: an Indian banyan with a small Hindu shrine under its crown on the road to Ashvem Beach, and how to find it.",
+  "question_answer": "The Big Banyan of Mandrem, an Indian banyan beside the road from Mandrem to Ashvem Beach in North Goa. It is free to see, with a small Hindu shrine under its crown.",
+  "question_context": "Mandrem is a village at the northern end of Goa's coast, in Pernem taluka, where the beaches of Mandrem, Ashvem and Morjim run into one another. On the road from the village down to Ashvem Beach stands an Indian banyan, Ficus benghalensis, that map services list as the Big Banyan Tree. A banyan grows wider rather than taller with age: roots drop from its branches, reach the ground and thicken into new trunks, so an old tree becomes a grove that holds up its own crown. This one has done exactly that, and under it stands a small yellow Hindu shrine with a gilded spire, inscribed Shri Mahapurush Prasanna, with a tin-roofed shelter beside it. Banyans are sacred across India, and a shrine at the foot of one is a familiar sight in Goan villages. We have no record of this tree's age or girth. A visitor sent us its photograph, and if you know more about it, from the people who look after the shrine or from your own tape measure, tell us and we will add it.",
+  "faq": [
+    {
+      "q": "Can I visit the Big Banyan of Mandrem?",
+      "a": "Yes. It stands beside the road from Mandrem to Ashvem Beach, free to see at any time."
+    },
+    {
+      "q": "How do I recognise it?",
+      "a": "A small yellow Hindu shrine with a gilded spire stands under its crown, beside a street lamp and a tin-roofed shelter."
+    },
+    {
+      "q": "How old is the banyan at Mandrem?",
+      "a": "We know of no record of its age. If you know something about it, tell us on its page."
+    }
+  ],
+  "trees": [
+    {
+      "id": "mdm_001",
+      "name": "The Big Banyan of Mandrem",
+      "species": "Indian Banyan (Ficus benghalensis)",
+      "location": {
+        "address": "Beside the Ashvem Beach road (MDR 18), Mandrem, North Goa 403527",
+        "latitude": 15.6566659,
+        "longitude": 73.7218568,
+        "neighbourhood": "Mandrem"
+      },
+      "story": "Its roots have come down from the branches and grown into a forest of trunks, and a small Hindu shrine, inscribed Shri Mahapurush Prasanna, stands right beneath it. This Indian banyan grows beside the road from Mandrem to Ashvem Beach in North Goa, where map services list it simply as the Big Banyan Tree.",
+      "how_to_recognise": "A small yellow shrine with a green-edged arch and a gilded spire stands under the crown, beside a street lamp and a tin-roofed shelter, with a curtain of hanging roots behind it.",
+      "access": "Free. Beside the road from Mandrem to Ashvem Beach; the shrine stands under it.",
+      "verified_sources": [
+        "https://www.openstreetmap.org/node/4314268007 (OpenStreetMap: a tree named 'Banyan', marked as a tourist attraction, at 15.6566659, 73.7218568 in Mandrem, with a Hindu place of worship 13 m from it; read 2026-12-23)",
+        "Google Maps place 'Big Banyan Tree Ashvem', Ashvem Beach road, MDR 18, Mandrem, Goa 403527, the link the reader sent (2026-12-23)",
+        "Inscription on the shrine under the tree, photographed by a reader 2026-12-23"
+      ],
+      "found_by_reader": {
+        "sighting_id": "tip-2943",
+        "date": "2026-12-23"
+      },
+      "curation_status": "flagged",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "map listing",
+        "sighting_id": "tip-2943",
+        "date": "2026-12-23",
+        "note": "The reader sent a Google Maps link to 'Big Banyan Tree Ashvem', Mandrem 403527, and no coordinate of their own. The pin is OpenStreetMap's 'Banyan' tourist-attraction node in Mandrem, 13 m from a Hindu shrine node, which matches the shrine under the tree in the reader's photograph."
+      },
+      "verify_notes": "2026-12-23 reader judge: sent by a reader through the website (submission 2943, tip-2943), name 'Big Banyan Tree', place 'Goa, India', a Google Maps link and no coordinate. Photograph viewed: the banyan's spread from the road, its crown over the whole frame and dozens of aerial roots come down as trunks, a small yellow Hindu shrine under it inscribed 'श्री महापुरुष प्रसन्न', a street lamp and a tin-roofed shelter beside it, daylight, colour. The link resolves to 'Big Banyan Tree Ashvem, Ashvem Beach road Mandrem, MDR 18, Mandrem, Goa 403527'; Google gave no coordinate to a script, so the pin is OSM's 'Banyan' attraction node at Mandrem with a Hindu shrine 13 m off (an OSM 'Banyan' at Ashvem 15.6318, 73.7395 lies in Morjim 403512, the wrong postcode). Shrine inscription in Devanagari: 'श्री महापुरुष प्रसन्न' (Shri Mahapurush Prasanna). No register or encyclopaedia entry within 300 m (corroborate.py). Published under the closed list for a reader's tree (photograph, somewhat special, placeable). India is out of focus for our own research only, never for a reader's tree. No age or girth known.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/mdm_001-the-big-banyan-of-mandrem.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "source": "contributor",
+        "contributor_user_id": "p_fc3f7e1848340d7730f9be1b",
+        "sighting_id": "tip-2943",
+        "taken_month": 5,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent through the website (2026-12-23); viewed and approved on 2026-12-23: the banyan's spread from the road, its crown over the whole frame and dozens of aerial roots come down as trunks, a small yellow Hindu shrine under it inscribed 'श्री महापुरुष प्रसन्न', a street lamp and a tin-roofed shelter beside it, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/mdm_001-the-big-banyan-of-mandrem-tip-2943-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "taken_month": 5,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_fc3f7e1848340d7730f9be1b",
+          "sighting_id": "tip-2943-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-23 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ]
+}

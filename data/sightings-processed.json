@@ -13195,8 +13195,11 @@
    "reason": "wrong_tree: another 'Demo' upload from our own UI-test account (mine), sent from the test phone's default point in Amsterdam (358 km from the pin) for the Totteridge Yew. Photograph viewed: a great camphor with a burred, hollowed trunk on a grassy mound behind a wooden fence, a small shrine hut and "
   },
   "tip-2943": {
-   "outcome": "lead",
-   "date": "2026-12-23"
+   "outcome": "published",
+   "date": "2026-12-23",
+   "tree_id": "mdm_001",
+   "file": "mdm_001-the-big-banyan-of-mandrem.jpg",
+   "reason": "A big banyan grown into a grove of root-trunks with a shrine under it; placed from the reader's map link."
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

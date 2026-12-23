@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 reader judge: the big banyan of Mandrem, Goa
+
+- **New tree live: The Big Banyan of Mandrem** (mandrem/mdm_001, website tip 2943). It is an Indian banyan whose roots have grown into a grove of trunks, with a small Hindu shrine under it, beside the Ashvem Beach road in North Goa. The reader sent two photographs and a Google Maps link, but no coordinate. The link names "Big Banyan Tree Ashvem, Mandrem 403527", and OpenStreetMap's "Banyan" attraction node there (4314268007, 13 m from a shrine node) gives the pin, marked approximate. The shrine's inscription is in verify_notes. It is a new one-tree place, so there is no place page.
+- Their second photograph is in the gallery after reader_extras --same. The lead stays the shrine view: the gallery photo shows more of the tree, but the blind look answered cannot_tell, so there was no swap.
+- Seven app titles added. No reports, note checks, reader edits, feedback or copyright notices were open. `reader_backlog.py --unjudged` was empty at the start and at the end.
+
 ## 2026-12-23 five things Hidde found after the night check, and grey species lead somewhere
 
 App code changed, so the night check on 05786842b no longer covers what would be uploaded: run it again first.
