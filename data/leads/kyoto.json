@@ -75,12 +75,17 @@
     "longitude": 135.78168,
     "neighbourhood": "Shoren-in, Awataguchi, Higashiyama-ku, at the gate on the street north of Chion-in"
    },
-   "reason": "A reader's tip by mail, 2026-12-23 (feedback row 2955, a visitor who has walked the Higashiyama trees): the camphor of Shoren-in, a Kyoto City natural monument, near Chion-in. No photograph; the reader asked how to add a tree without one. Coordinate is the temple gate, approximate. Needs the city's natural-monument entry as a source and a photograph or a pin on the trunk to tell it apart from its neighbours; Shoren-in has several big camphors along its wall, so the page must say which one or treat the group as one stand.",
-   "sources": [],
-   "status": "lead",
+   "reason": "A reader's tip by mail, 2026-12-23 (feedback row 2955, a visitor who has walked the Higashiyama trees): the camphor of Shoren-in, a Kyoto City natural monument, near Chion-in. No photograph; the reader asked how to add a tree without one. Coordinate is the temple gate, approximate. Needs the city's natural-monument entry as a source and a photograph or a pin on the trunk to tell it apart from its neighbours; Shoren-in has several big camphors along its wall, so the page must say which one or treat the group as one stand. PUBLISHED 2026-12-23 as kyo_024: the city monument entry, the ward leaflet and the mapped trunk were found the same evening.",
+   "sources": [
+    "https://www2.city.kyoto.lg.jp/bunshi/bunkazai/siteisyasinn/tennnennsetumei.html",
+    "https://www.city.kyoto.lg.jp/kensetu/cmsfiles/contents/0000021/21773/higashiyama02.pdf",
+    "https://www.keihan.co.jp/navi/kyoto_tsu/tsu202411.html"
+   ],
+   "status": "published",
    "found_by_reader": {
     "tip": "mail reply, feedback row 2955"
-   }
+   },
+   "published_as": "kyoto/kyo_024"
   },
   {
    "name": "Mukuroji (soapberry) of Manosaka entrance, Kyoto Gyoen",

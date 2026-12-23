@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 session: the Kyoto ambassador's tip finished, the Great Camphor of Shoren-in live (kyo_024)
+
+- The reader judge had filed the tip from feedback 2955 as a lead for want of a source, a pin and a photograph. All three existed: Kyoto City's natural-monument page and ward leaflet (26.1 m, 5.94 m round, five trees), OpenStreetMap's five camphors tagged as city monument with this one named, and two Commons photographs with a clean licence. Kyoto is 23 trees; its FAQ and the Japanese page count along.
+- The best-looking Commons photograph (CC BY 2.5) was refused by qa on the old-licence rule and replaced by one under CC BY-SA 4.0, with a public-domain one in the strip.
+- Left for Hidde: his yes on the reply in drafts/reply-reader-2955-2026-12-23.md.
+
 ## 2026-12-23 reader judge: one mail reply, a plaque fact on the Chion-in soapberry
 
 - Nothing else waited: no copyright notices, sightings, reports, note checks, reader edits or tips; `reader_backlog.py --unjudged` empty at start and end.

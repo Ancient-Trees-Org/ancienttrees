@@ -18,7 +18,7 @@
     },
     {
       "q": "Are Kyoto's remarkable trees free to see?",
-      "a": "Most are. Seventeen of the twenty-two stand in free precincts: Kyoto Gyoen, Nashinoki Shrine, Goo Shrine, Nishi Honganji, Imakumano Shrine, Kamigamo Shrine, Maruyama Park, the Kyoto University campus, the open grounds of Chion-in and the small shrine of Tatsumi Daimyojin. The other five stand inside temples and Nijo Castle, which charge general admission, not a tree-specific fee."
+      "a": "Most are. Eighteen of the twenty-three stand in free precincts: Kyoto Gyoen, Nashinoki Shrine, Goo Shrine, Nishi Honganji, Imakumano Shrine, Kamigamo Shrine, Maruyama Park, the Kyoto University campus, the open grounds of Chion-in, the street side of Shoren-in and the small shrine of Tatsumi Daimyojin. The other five stand inside temples and Nijo Castle, which charge general admission, not a tree-specific fee."
     },
     {
       "q": "Did any of Kyoto's remarkable trees start life as a bonsai?",
@@ -1037,6 +1037,68 @@
         "sighting_id": "9c414769-c025-4ec6-b707-55c981c22855"
       },
       "how_to_recognise": "An old cherry with a short, knotted trunk inside a stone fence, right beside the torii of the small shrine."
+    },
+    {
+      "id": "kyo_024",
+      "name": "The Great Camphor of Shoren-in",
+      "species": "Camphor Tree (Cinnamomum camphora)",
+      "age_estimate": "about 800 years by tradition; Kyoto City puts the planting in the 13th century or later",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "height_m": 26.1,
+      "girth_cm": 594,
+      "location": {
+        "address": "Shoren-in, Jingu-michi, Awataguchi Sanjobo-cho, Higashiyama-ku, Kyoto",
+        "latitude": 35.0077889,
+        "longitude": 135.7827996,
+        "neighbourhood": "Higashiyama, just north of Chion-in"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap node named 青蓮院のクスノキ, tagged as a Kyoto City natural monument (京都市天然記念物), beside the entrance steles, 2026-12-23",
+      "how_to_recognise": "The camphor on the raised stone bank beside the temple entrance on Jingu-michi, with mossy roots spilling over the bank and low limbs reaching out over the street.",
+      "access": "Free. It stands outside the paid garden of Shoren-in, beside the entrance on Jingu-michi, and you see it from the street at any hour.",
+      "story": "The writer Yasunari Kawabata urged the painter Kaii Higashiyama to paint this camphor, and he did. The picture is called Toshi Furu Ki, a tree that has lived through many years.\n\nIt is one of five great camphors at Shoren-in that Kyoto City protects as a natural monument, most of them on the old earthen bank along Jingu-michi, the road from Maruyama Park to Heian Shrine. The city gives 26.1 metres in height and 5.94 metres round the trunk.\n\nBy tradition the monk Shinran, who was ordained at Shoren-in, planted them at the end of the 12th century. The city thinks they came later, because the temple only moved here in the 13th century and the trees follow the lines of the present grounds.",
+      "verified_sources": [
+        "https://www2.city.kyoto.lg.jp/bunshi/bunkazai/siteisyasinn/tennnennsetumei.html (Kyoto City, natural monuments explained: 青蓮院のクスノキ, five trees on the bank along Jingu-michi and in the garden beside it; Shinran tradition, planted after the temple moved here in the 13th century or later)",
+        "https://www.city.kyoto.lg.jp/kensetu/cmsfiles/contents/0000021/21773/higashiyama02.pdf (Kyoto City, notable trees of Higashiyama: 青蓮院 クスノキ, natural monument, height 26.1 m, girth 5.94 m, in good health)",
+        "https://www.keihan.co.jp/navi/kyoto_tsu/tsu202411.html (Keihan Railway, great trees of Kyoto, November 2024: about 800 years, Shinran, Kawabata and Higashiyama's painting 年経る樹)",
+        "https://commons.wikimedia.org/wiki/File:251218_Shoren-in_Kyoto_Japan17s3.jpg (standing and in full leaf on 18 December 2025)"
+      ],
+      "official_register": {
+        "name": "Kyoto City Natural Monument (京都市天然記念物), 青蓮院のクスノキ, five trees",
+        "url": "https://www2.city.kyoto.lg.jp/bunshi/bunkazai/siteisyasinn/tennnennsetumei.html"
+      },
+      "found_by_reader": {
+        "tip": "mail, 2026-12-23",
+        "date": "2026-12-23"
+      },
+      "verify_notes": "2026-12-23: tipped by mail (feedback row 2955). The register covers five trees; OpenStreetMap maps exactly five camphors tagged 京都市天然記念物 here and gives the name to this one, at the entrance corner beside the steles 青蓮院門跡 and 親鸞聖人得度聖地. Both photographs are of this corner: the stele with 親 beside the trunk in one, the steps, the steles and the street in the other. Height conflict: the ward leaflet gives 26.1 m, the monuments page 21.6 m for the tallest; the leaflet's figure is used because it comes with the girth and Keihan repeats it. The leaflet does not say which trunk it measured; it says the trunks are all about 6 m round. Count conflict: the leaflet says four stand in front of the temple, Keihan three along the wall, the register five in all. The leaflet says 登録 (registered), other pages 指定 (designated); the page says only natural monument. Ages left empty because the city's date has no lower bound. The geotag of the December 2025 Commons photograph (135.78059) is about 200 m too far west and was not used.",
+      "curation_status": "ai_generated",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/251218_Shoren-in_Kyoto_Japan17s3.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "663highland, Wikimedia Commons",
+        "status": "approved",
+        "width": 5472,
+        "height": 3648,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "note": "https://commons.wikimedia.org/wiki/File:251218_Shoren-in_Kyoto_Japan17s3.jpg, viewed 2026-12-23: the whole camphor on its stone bank beside the temple steps, the steles and the street behind it, daylight, colour, blue sky."
+      },
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Sh%C5%8Dren-in%2C_Kyoto_-_IMG_5066.JPG",
+          "license": "Public domain",
+          "attribution": "Daderot, Wikimedia Commons",
+          "status": "approved",
+          "width": 3264,
+          "height": 2448,
+          "taken_month": 10,
+          "taken_month_basis": "the photograph's own date",
+          "note": "https://commons.wikimedia.org/wiki/File:Sh%C5%8Dren-in,_Kyoto_-_IMG_5066.JPG, viewed 2026-12-23: trunk and low mossy limbs from the street, the stele of Shinran's ordination (first character 親 legible) at the left, daylight, colour."
+        }
+      ]
     }
   ],
   "oldest_tree_id": "kyo_007",
