@@ -40,7 +40,7 @@
     <string name="ot_change_girth">Umfang ändern</string>
     <string name="ot_remove_tree">Diesen Baum entfernen</string>
     <string name="ot_remove_title">%1$s aus deinen Bäumen entfernen?</string>
-    <string name="ot_remove_body">Dein Foto geht mit. Was du uns schon geschickt hast, bleibt bei uns.</string>
+    <string name="ot_remove_body">Dein Foto wird mit entfernt. Was du uns schon geschickt hast, bleibt bei uns.</string>
     <string name="ot_remove">Entfernen</string>
     <string name="ot_keep">Behalten</string>
     <string name="ot_approved">Erstfund</string>

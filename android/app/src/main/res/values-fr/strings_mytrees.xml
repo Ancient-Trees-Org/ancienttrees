@@ -40,7 +40,7 @@
     <string name="ot_change_girth">Changer la circonférence</string>
     <string name="ot_remove_tree">Retirer cet arbre</string>
     <string name="ot_remove_title">Retirer %1$s de tes arbres ?</string>
-    <string name="ot_remove_body">Ta photo part avec lui. Ce que tu nous as déjà envoyé reste chez nous.</string>
+    <string name="ot_remove_body">Votre photo est retirée aussi. Ce que vous nous avez déjà envoyé reste chez nous.</string>
     <string name="ot_remove">Retirer</string>
     <string name="ot_keep">Le garder</string>
     <string name="ot_approved">Première trouvaille</string>

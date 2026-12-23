@@ -48,7 +48,7 @@
     <string name="cancel">Cancelar</string>
     <string name="problem_not_email">Isso não parece um endereço de email.</string>
     <string name="problem_send">Não conseguimos enviar agora. Tenta de novo daqui a um minuto.</string>
-    <string name="problem_no_mail">Este endereço não pode receber e-mails.</string>
+    <string name="problem_no_mail">Este endereço não pode receber emails.</string>
     <string name="problem_link">Esse link de acesso já foi usado ou expirou. Pede um novo.</string>
     <string name="problem_google">O início de sessão com o Google não funcionou. Usa o teu email por agora.</string>
     <string name="problem_apple">O início de sessão com a Apple não funcionou. Usa o teu email por agora.</string>
@@ -109,7 +109,7 @@
     <string name="discover_a_visitor">Um visitante</string>
     <string name="visitors_intro">Fotografias que as pessoas tiraram junto às árvores, as mais recentes primeiro.</string>
     <string name="visitors_end">Já viste todas as fotografias por agora.</string>
-    <string name="discover_cities">As nossas cidades de árvores preferidas</string>
+    <string name="discover_cities">As nossas cidades preferidas para ver árvores</string>
     <string name="discover_oldest">A mais velha</string>
     <string name="discover_oldest_age">A mais velha · %1$s</string>
     <string name="discover_thickest">A mais grossa</string>
@@ -260,8 +260,8 @@
     <string name="feedback_needs_account">Com uma conta podes enviar comentários e receber a nossa resposta.</string>
     <!-- /tree page -->
     <!-- snack -->
-    <string name="snack_added">Adicionada a Quero visitar</string>
-    <string name="snack_removed">Removida de Quero visitar</string>
+    <string name="snack_added">Adicionada a «Quero visitar»</string>
+    <string name="snack_removed">Removida de «Quero visitar»</string>
     <string name="snack_undo">Desfazer</string>
     <string name="snack_view">Ver</string>
     <string name="snack_signed_in">Sessão iniciada</string>

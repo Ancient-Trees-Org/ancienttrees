@@ -3080,7 +3080,7 @@
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Een hek op slot, een schutting, openingstijden, privéterrein"
+            "value": "Een poort op slot, een hek, openingstijden, privéterrein"
           }
         },
         "pt": {
@@ -4530,7 +4530,7 @@
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Añadido a Quiero visitar"
+            "value": "Añadido a «Quiero visitar»"
           }
         },
         "fr": {
@@ -4542,7 +4542,7 @@
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiunto a Da visitare"
+            "value": "Aggiunto a «Da visitare»"
           }
         },
         "ja": {
@@ -4554,13 +4554,13 @@
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toegevoegd aan Wil ik bezoeken"
+            "value": "Toegevoegd aan ‘Wil ik bezoeken’"
           }
         },
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adicionada a Quero visitar"
+            "value": "Adicionada a «Quero visitar»"
           }
         }
       }
@@ -6050,13 +6050,13 @@
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hazte uno tú también"
+            "value": "Hazte embajador también"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Devenez-le aussi"
+            "value": "Devenez ambassadeur aussi"
           }
         },
         "it": {
@@ -6080,7 +6080,7 @@
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "Torna-te também um"
+            "value": "Torna-te embaixador também"
           }
         }
       }
@@ -6096,7 +6096,7 @@
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sé el embajador de %@"
+            "value": "Hazte embajador de %@"
           }
         },
         "fr": {
@@ -6188,7 +6188,7 @@
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sé el embajador de %@"
+            "value": "Hazte embajador de %@"
           }
         },
         "fr": {
@@ -13961,7 +13961,7 @@
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nu niet"
+            "value": "Niet nu"
           }
         },
         "pt": {
@@ -15372,13 +15372,13 @@
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nos villes d'arbres préférées"
+            "value": "Nos villes préférées pour voir des arbres"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le nostre città degli alberi preferite"
+            "value": "Le nostre città preferite per vedere alberi"
           }
         },
         "ja": {
@@ -15396,7 +15396,7 @@
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "As nossas cidades de árvores preferidas"
+            "value": "As nossas cidades preferidas para ver árvores"
           }
         }
       }
@@ -17300,7 +17300,7 @@
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quitado de Quiero visitar"
+            "value": "Quitado de «Quiero visitar»"
           }
         },
         "fr": {
@@ -17312,7 +17312,7 @@
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rimosso da Da visitare"
+            "value": "Rimosso da «Da visitare»"
           }
         },
         "ja": {
@@ -17324,13 +17324,13 @@
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Verwijderd uit Wil ik bezoeken"
+            "value": "Verwijderd uit ‘Wil ik bezoeken’"
           }
         },
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "Removida de Quero visitar"
+            "value": "Removida de «Quero visitar»"
           }
         }
       }
@@ -22583,7 +22583,7 @@
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este endereço não pode receber e-mails."
+            "value": "Este endereço não pode receber emails."
           }
         }
       }
@@ -26136,25 +26136,25 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wir arbeiten an Plus, damit Ancient Trees eine nachhaltige Plattform wird. Was soll Ancient Trees können, was es noch nicht kann?"
+            "value": "Wir arbeiten an Plus, damit Ancient Trees auf eigenen Beinen stehen kann. Was soll Ancient Trees können, was es noch nicht kann?"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estamos trabajando en Plus para que Ancient Trees sea una plataforma sostenible. ¿Qué te gustaría que hiciera y todavía no hace?"
+            "value": "Estamos preparando Plus para que Ancient Trees pueda sostenerse por sí misma. ¿Qué te gustaría que hiciera que todavía no hace?"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nous travaillons sur Plus pour faire d'Ancient Trees une plateforme durable. Que voudriez-vous qu'elle fasse et qu'elle ne fait pas encore ?"
+            "value": "Nous préparons Plus pour qu'Ancient Trees puisse voler de ses propres ailes. Que voudriez-vous y faire que vous ne pouvez pas encore faire ?"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stiamo preparando Plus per fare di Ancient Trees una piattaforma sostenibile. Cosa vorresti che facesse che ancora non fa?"
+            "value": "Stiamo preparando Plus perché Ancient Trees possa reggersi sulle proprie gambe. Cosa vorresti che facesse che ancora non fa?"
           }
         },
         "ja": {
@@ -26166,13 +26166,13 @@
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "We werken aan Plus om van Ancient Trees een duurzaam platform te maken. Wat zou je willen dat het kan, wat het nu nog niet kan?"
+            "value": "We werken aan Plus, zodat Ancient Trees op eigen benen kan staan. Wat zou je willen dat het kan, wat het nu nog niet kan?"
           }
         },
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estamos a trabalhar no Plus para tornar a Ancient Trees uma plataforma sustentável. O que gostavas que fizesse e ainda não faz?"
+            "value": "Estamos a trabalhar no Plus para que a Ancient Trees se possa sustentar sozinha. O que gostavas que fizesse e ainda não faz?"
           }
         }
       }
@@ -27482,7 +27482,7 @@
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vaut la visite"
+            "value": "Vaut le détour"
           }
         },
         "it": {
@@ -29637,19 +29637,19 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dein Foto kommt mit. Was du uns schon geschickt hast, bleibt bei uns."
+            "value": "Dein Foto wird mit entfernt. Was du uns schon geschickt hast, bleibt bei uns."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tu foto va con él. Lo que ya nos has enviado se queda con nosotros."
+            "value": "Tu foto también se quita. Lo que ya nos has enviado se queda con nosotros."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Votre photo part avec lui. Ce que vous nous avez déjà envoyé reste chez nous."
+            "value": "Votre photo est retirée aussi. Ce que vous nous avez déjà envoyé reste chez nous."
           }
         },
         "it": {
@@ -29667,13 +29667,13 @@
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Je foto gaat mee. Wat je ons al stuurde, blijft bij ons."
+            "value": "Je foto wordt ook verwijderd. Wat je ons al stuurde, blijft bij ons."
           }
         },
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "A tua foto vai com ela. O que já nos enviaste fica connosco."
+            "value": "A tua foto também é removida. O que já nos enviaste fica connosco."
           }
         }
       }
@@ -33900,7 +33900,7 @@
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Het lijkt een schermafbeelding. We kunnen alleen foto's gebruiken die je zelf hebt gemaakt."
+            "value": "Dit lijkt een schermafbeelding. We kunnen alleen foto's gebruiken die je zelf hebt gemaakt."
           }
         },
         "de": {

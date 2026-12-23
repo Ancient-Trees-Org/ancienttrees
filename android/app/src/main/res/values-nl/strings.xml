@@ -225,7 +225,7 @@
     <string name="ask_which_q">Naar welke heb je gekeken? (optioneel)</string>
     <string name="ask_which_hint">De dikkere stam, het dichtst bij het pad, bij het bankje</string>
     <string name="ask_reach_q">Wat hield je tegen? (optioneel)</string>
-    <string name="ask_reach_hint">Een hek op slot, een schutting, openingstijden, privéterrein</string>
+    <string name="ask_reach_hint">Een poort op slot, een hek, openingstijden, privéterrein</string>
     <string name="ask_twice_q">Welke andere boom is het? (optioneel)</string>
     <string name="ask_twice_hint">De naam, of waar de andere pin staat</string>
     <string name="ask_else_q">Zeg het in één zin.</string>
@@ -260,8 +260,8 @@
     <string name="feedback_needs_account">Met een account kun je feedback sturen en krijg je antwoord van ons.</string>
     <!-- /tree page -->
     <!-- snack -->
-    <string name="snack_added">Toegevoegd aan Wil ik bezoeken</string>
-    <string name="snack_removed">Verwijderd uit Wil ik bezoeken</string>
+    <string name="snack_added">Toegevoegd aan ‘Wil ik bezoeken’</string>
+    <string name="snack_removed">Verwijderd uit ‘Wil ik bezoeken’</string>
     <string name="snack_undo">Ongedaan maken</string>
     <string name="snack_view">Bekijken</string>
     <string name="snack_signed_in">Je bent ingelogd</string>

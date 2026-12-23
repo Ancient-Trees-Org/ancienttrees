@@ -108,7 +108,7 @@
     <string name="cf_tells_apart">Iets waaraan je hem herkent?</string>
     <string-array name="cf_count"><item>Twee</item><item>Drie</item><item>Vier</item><item>Vijf</item></string-array>
     <string name="own_photo_title">Heb je deze foto zelf gemaakt?</string>
-    <string name="own_photo_body">Het lijkt een schermafbeelding. We kunnen alleen foto\'s gebruiken die je zelf hebt gemaakt.</string>
+    <string name="own_photo_body">Dit lijkt een schermafbeelding. We kunnen alleen foto\'s gebruiken die je zelf hebt gemaakt.</string>
     <string name="own_photo_yes">Ja, zelf gemaakt</string>
     <string name="own_photo_no">Nee</string>
 </resources>

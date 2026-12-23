@@ -109,7 +109,7 @@
     <string name="discover_a_visitor">Un visitatore</string>
     <string name="visitors_intro">Foto scattate dai visitatori agli alberi, prima le più recenti.</string>
     <string name="visitors_end">Hai visto tutte le foto per ora.</string>
-    <string name="discover_cities">Le nostre città degli alberi preferite</string>
+    <string name="discover_cities">Le nostre città preferite per vedere alberi</string>
     <string name="discover_oldest">Il più antico</string>
     <string name="discover_oldest_age">Il più antico · %1$s</string>
     <string name="discover_thickest">Il più grosso</string>
@@ -260,8 +260,8 @@
     <string name="feedback_needs_account">Con un account puoi inviare un feedback e ricevere una nostra risposta.</string>
     <!-- /tree page -->
     <!-- snack -->
-    <string name="snack_added">Aggiunto a Da visitare</string>
-    <string name="snack_removed">Rimosso da Da visitare</string>
+    <string name="snack_added">Aggiunto a «Da visitare»</string>
+    <string name="snack_removed">Rimosso da «Da visitare»</string>
     <string name="snack_undo">Annulla</string>
     <string name="snack_view">Vedi</string>
     <string name="snack_signed_in">Hai effettuato l\'accesso</string>

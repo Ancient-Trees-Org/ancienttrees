@@ -22,17 +22,17 @@
     <string name="pp_failed">No se ha enviado. Inténtalo de nuevo en un momento.</string>
     <string name="pp_account">Con una cuenta puedes enviarlo y ver qué ha cambiado tu corrección.</string>
 
-    <string name="amb_become_the">Sé el embajador de %1$s</string>
+    <string name="amb_become_the">Hazte embajador de %1$s</string>
     <string name="amb_become_a">Sé embajador de %1$s</string>
     <string name="amb_role">Embajador de %1$s</string>
-    <string name="amb_one_too">Hazte uno tú también</string>
+    <string name="amb_one_too">Hazte embajador también</string>
     <string name="amb_request_sent">Solicitud enviada</string>
     <string name="amb_title_seated">Sé embajador de %1$s</string>
     <string name="amb_open_profile">Abrir el perfil de %1$s</string>
 
     <string name="plus_row">Ayuda a crear Ancient Trees Plus</string>
     <string name="plus_title">Ancient Trees Plus</string>
-    <string name="plus_message">Estamos trabajando en Plus para que Ancient Trees sea una plataforma sostenible. ¿Qué te gustaría que hiciera y todavía no hace?</string>
+    <string name="plus_message">Estamos preparando Plus para que Ancient Trees pueda sostenerse por sí misma. ¿Qué te gustaría que hiciera que todavía no hace?</string>
     <string name="plus_idea_hint">Me gustaría…</string>
     <string name="plus_skip">Omitir</string>
     <string name="plus_next">Siguiente</string>

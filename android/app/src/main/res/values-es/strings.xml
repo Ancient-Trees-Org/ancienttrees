@@ -129,7 +129,7 @@
     <string name="see_all">Ver todo</string>
     <string name="discover_ambassador_wanted">%1$s busca un embajador</string>
     <string name="discover_request_sent">Solicitud enviada.</string>
-    <string name="discover_amb_title">Sé el embajador de %1$s</string>
+    <string name="discover_amb_title">Hazte embajador de %1$s</string>
     <string name="discover_amb_message">Tú conoces mejor que nadie los árboles de aquí. Como embajador puedes:</string>
     <string name="discover_amb_p1">Añadir fotos de los árboles</string>
     <string name="discover_amb_p2">Comprobar los datos y decirnos qué árboles faltan</string>
@@ -260,8 +260,8 @@
     <string name="feedback_needs_account">Con una cuenta puedes enviar comentarios y recibir nuestra respuesta.</string>
     <!-- /tree page -->
     <!-- snack -->
-    <string name="snack_added">Añadido a Quiero visitar</string>
-    <string name="snack_removed">Quitado de Quiero visitar</string>
+    <string name="snack_added">Añadido a «Quiero visitar»</string>
+    <string name="snack_removed">Quitado de «Quiero visitar»</string>
     <string name="snack_undo">Deshacer</string>
     <string name="snack_view">Ver</string>
     <string name="snack_signed_in">Has iniciado sesión</string>

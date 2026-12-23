@@ -25,14 +25,14 @@
     <string name="amb_become_the">Devenez l\'ambassadeur de %1$s</string>
     <string name="amb_become_a">Devenez ambassadeur de %1$s</string>
     <string name="amb_role">Ambassadeur de %1$s</string>
-    <string name="amb_one_too">Devenez-le aussi</string>
+    <string name="amb_one_too">Devenez ambassadeur aussi</string>
     <string name="amb_request_sent">Demande envoyée</string>
     <string name="amb_title_seated">Devenez ambassadeur de %1$s</string>
     <string name="amb_open_profile">Ouvrir le profil de %1$s</string>
 
     <string name="plus_row">Aidez à créer Ancient Trees Plus</string>
     <string name="plus_title">Ancient Trees Plus</string>
-    <string name="plus_message">Nous travaillons sur Plus pour faire d\'Ancient Trees une plateforme durable. Que voudriez-vous qu\'elle fasse et qu\'elle ne fait pas encore ?</string>
+    <string name="plus_message">Nous préparons Plus pour qu\'Ancient Trees puisse voler de ses propres ailes. Que voudriez-vous y faire que vous ne pouvez pas encore faire ?</string>
     <string name="plus_idea_hint">J\'aimerais…</string>
     <string name="plus_skip">Passer</string>
     <string name="plus_next">Suivant</string>

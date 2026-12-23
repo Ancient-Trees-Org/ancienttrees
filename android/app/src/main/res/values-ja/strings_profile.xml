@@ -23,7 +23,7 @@
     <string name="signin_again">もう一度コードを送る</string>
     <string name="signin_check_sent_to">%1$s にサインインコードを送りました。</string>
     <string name="signin_check_sent_again">%1$sに新しいコードを送りました。最新のメールのコードを使ってください。</string>
-    <string name="signin_check_spam">届いていなければ、迷惑メールフォルダを確認する。</string>
+    <string name="signin_check_spam">届いていない場合は、迷惑メールフォルダをご確認ください。</string>
     <string name="signin_suggest">もしかして %1$s?</string>
     <string name="signin_change">別のアドレスを使う</string>
     <string name="signed_in">ログイン中</string>

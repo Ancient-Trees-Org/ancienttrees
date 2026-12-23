@@ -5,7 +5,7 @@
     <string name="signin_feedback">Melde dich an, um mitzureden</string>
     <string name="signin_feedback_sub">Wir prüfen jede Stimme, Korrektur und jeden Tipp, und über dein Konto sagen wir dir, was daraus wurde.</string>
     <string name="signin_ambassador">Melde dich an, um dich zu bewerben</string>
-    <string name="signin_ambassador_sub">Über dein Konto schreiben wir dir zur Liste.</string>
+    <string name="signin_ambassador_sub">Wir nutzen dein Konto, um dir wegen der Liste zu schreiben.</string>
     <string name="signin_follow">Melde dich an, um %1$s zu folgen</string>
     <string name="signin_follow_sub">Ein Konto merkt sich, wem du folgst, auf jedem Gerät.</string>
     <string name="signin_add">Melde dich an, um einen Baum hinzuzufügen</string>

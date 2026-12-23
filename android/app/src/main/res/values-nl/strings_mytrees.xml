@@ -40,7 +40,7 @@
     <string name="ot_change_girth">Omtrek wijzigen</string>
     <string name="ot_remove_tree">Deze boom verwijderen</string>
     <string name="ot_remove_title">%1$s uit je bomen verwijderen?</string>
-    <string name="ot_remove_body">Je foto gaat mee. Wat je ons al stuurde, blijft bij ons.</string>
+    <string name="ot_remove_body">Je foto wordt ook verwijderd. Wat je ons al stuurde, blijft bij ons.</string>
     <string name="ot_remove">Verwijderen</string>
     <string name="ot_keep">Houden</string>
     <string name="ot_approved">Eerste vondst</string>
