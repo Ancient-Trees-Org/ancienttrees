@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 night run, second attempt (window 21:32 UTC): nothing shipped, nothing was workable on Linux
+
+- No claims standing. `leads.py --ready` is 0. The 470 "awaiting a writer" are stale files or duplicates of live trees under other ids (passcheck --pending), so no write pass was dispatched. Own research is paused; no reader item waits (backlog clean).
+- iOS app red: the newest push run failed because the macOS runner was never acquired (capacity), not a test. The scheduled run of 12:04 failed on one test, `PushWalk.testAfterANoItSaysHow` ("push-turn-on" button: activation point invalid, Settled.swift:24). Looks like a layout or timing flake; I did not touch it, as it cannot be reproduced on this runner.
+- Open APP bug row in data/code-audit.json (1, older than 7 days) not fixed: needs the simulator.
+- For the Mac session: look at PushWalk's hittability on the notifications screen, and the open APP bug row.
+
 ## 2026-12-23 night run (window 21:32 UTC): crash answer fixed, no trees, nothing was ready to write
 
 - **No change to the product.** Rung 2 was the only work. health.py kept ringing the build 52 SIGKILL (10/9, 2026-12-23 12:33) although data/crash-fixes.json answered it: the answer sat under the symbolicated name `main (AncientTreesApp.swift:0)` and the Linux runner reads the raw frame `AncientTrees+0x4f4778`, so they never matched. Added the raw-signature entry (answered 2026-12-23, no cause found, no code fix); `crashes.py` now shows it answered. Same lesson as the 12-08 and 12-20 entries: answer under the raw frame too.
