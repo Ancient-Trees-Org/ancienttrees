@@ -1380,6 +1380,32 @@
    "outcome": "holds",
    "what": "already on the page: the reader added this tree and the age and the building opposite are in its story",
    "closed": "2026-12-23"
+  },
+  "p_addffde93fad476b08c49a1f|wwk_001": {
+   "tree_id": "wwk_001",
+   "city": "warwick",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-12-23T16:32:45.882557+00:00",
+   "flagged": "2026-12-23T16:34:16",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "Age already on the page as the reader's estimate (300 years or more); nothing to change.",
+   "closed": "2026-12-23"
+  },
+  "p_64aded5e0bdd8d60b3e78790|vre_002": {
+   "tree_id": "vre_002",
+   "city": "volta-reno",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-12-23T16:32:45.633854+00:00",
+   "flagged": "2026-12-23T16:34:16",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "Page already says an avenue of about 50-year-old oaks along Via Lame; the note's facts match.",
+   "closed": "2026-12-23"
   }
  }
 }

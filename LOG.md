@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 night run: rung 1 and 2 only, no trees
+
+- **Rung 1:** three new tree notes read, none for the closed hide list, marked seen. Two note checks closed as holds: Warwick wwk_001 (the reader's 300-year estimate is already on the page) and Volta Reno vre_002 (the avenue of about 50-year-old oaks is already what the page says). Reader backlog empty.
+- **Rung 2:** answered both unanswered iPhone crashes in data/crash-fixes.json: build 52 SIGKILL at main() after a pin tap on dub_019 (watchdog or memory, no cause from the report alone), and build 48 abort with no frame of ours. The Mac can read the termination reasons. The Perth tree-count BUG row stays open until the reader confirms. The iOS app workflow is still red on its schedule; not looked into this run. Own research is paused and nothing is ready to write, so no trees were made.
+
 ## 2026-12-23 reader judge: both Villa Revoltella pines in Trieste have their first photograph
 
 - **Trieste, tri_011 and tri_012:** one reader sent photographs of the park's two protected Aleppo pines from the app. Neither tree had a photograph before. tri_011 is a big leaning pine with an information board at its foot. tri_012 is a massive trunk with the region's monumental-tree tag wired round it. Both photos went live as the lead.
