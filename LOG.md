@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 night run, fourth attempt: same state, nothing shipped
+
+Claims none, READY 0, enrich nothing to do, reader backlog clear, only two real unpublished trees (taiwan, wexford; under the six-candidate floor). The red iOS run 51178516512 fails in floor-look (iOS 18, largest text) and look; it needs a simulator session on the Mac. Perth count bug stays open for the reader.
+
 ## 2026-12-23 night run, third attempt: nothing to ship, state re-read
 
 Nothing shipped. No claims stand. READY leads: 0. Own research is paused, and the 470 "awaiting a writer" trees are stale research files whose entries are already published. Health shows two red lines. (1) The iOS app run of 12-22 failed in floor-look (iOS 18 line-up, largest text size) and look (CLIPPED/DRIFT/SMALL). That needs a simulator session on a worktree, which a GitHub run cannot do. (2) One open app bug, the Perth tree count (2026-12-15), waits on the reader to confirm. Reader backlog is clear.
