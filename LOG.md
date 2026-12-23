@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 session: the privacy page caught up with the profile numbers and the Plus list
+
+- **Privacy page** (Hidde: "make sure that the compliance is caught up with the product"): names what the numbers page shows (countries, species, three oldest trees, the photograph with the most hearts, ambassador since) and the Plus list (what it keeps, why, how long). It also said a public profile is seen by signed-in people only; the profile page opens for anybody with the link, so it says that now. Finding `profile-numbers-page-not-on-privacy` closed.
+
 ## 2026-12-23 reader judge: only a test photograph waited
 
 Nothing from readers changed on the site. The one waiting photograph (473ffdd7) came from apptest, the app's UI-test account: "Demo", sent for the Totteridge Yew. It shows a camphor at a shrine and carries the test phone's default point in Amsterdam, so it was turned into a lead and held `no_location` as test data, with no mail, the same as 498f5f9e and 85d68b74 before it. Nothing was open in reports, note checks, readers' edits, feedback or copyright notices. reader_backlog `--unjudged` was empty at the start and the end. qa source checks, preflight and i18ncheck are clean.

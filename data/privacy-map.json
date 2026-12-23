@@ -137,7 +137,7 @@
       "phrase": "Edit profile"
     },
     "public-profiles.sql": {
-      "phrase": "A public profile can be seen by anybody signed in"
+      "phrase": "A public profile can be seen by anybody who has its link, with or without an account"
     },
     "approved-on-profiles.sql": {
       "phrase": "the trees you added yourself with their photograph and the spot where they stand"

@@ -112,10 +112,11 @@
       "id": "profile-numbers-page-not-on-privacy",
       "owner": "session",
       "first_seen": "2026-12-23",
-      "status": "open",
+      "status": "fixed",
       "summary": "The new page behind a profile's numbers shows countries visited, species collected, the oldest three trees, the most popular contribution and a Plus leaderboard waitlist card, but the privacy page's profile paragraph names only collected, want to visit, added trees and counts of trees, photographs and notes, and its waitlist sentence speaks of the app only.",
       "law": "GDPR art. 13(1)(c) and art. 5(1)(a): say what is shown to whom and why",
-      "fix": "Add one sentence to 'Your profile' naming the derived numbers (countries, species, oldest trees, most popular contribution) as shown with the profile's visibility, and let the waitlist sentence cover the Plus list; run privacycheck.py."
+      "fix": "Add one sentence to 'Your profile' naming the derived numbers (countries, species, oldest trees, most popular contribution) as shown with the profile's visibility, and let the waitlist sentence cover the Plus list; run privacycheck.py.",
+      "fixed_in": "2026-12-23, privacy page: the profile paragraph names countries, species, three oldest trees, most-hearted photograph and ambassador since; the Plus list is named with what it keeps, its basis and how long; and a public profile is said to be open to anybody with its link, signed in or not, as profile.astro loads it (the page said signed-in only)"
     }
   ]
 }
