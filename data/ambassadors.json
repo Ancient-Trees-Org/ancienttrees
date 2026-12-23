@@ -4619,6 +4619,16 @@
         "The Willow Oak of Clove Lake"
       ],
       "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_9520ba9660e2393610c1fb84",
+      "place_slug": "los-angeles",
+      "place_name": "Los Angeles",
+      "date": "2026-12-23",
+      "trees": [
+        "The Fig opposite Villa Bonita"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
