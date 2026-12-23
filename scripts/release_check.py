@@ -48,6 +48,7 @@ OUT = ROOT / "out" / "release-check"
 HISTORY = ROOT / "data" / "release-checks.json"
 PROJECT = ROOT / "ios" / "AncientTrees" / "AncientTrees.xcodeproj"
 DERIVED = pathlib.Path.home() / "Library" / "Developer" / "Xcode" / "DerivedData" / "at-release-check"
+FIT_SCRATCH = DERIVED.parent / "at-release-check-fit"
 JBR = "/Applications/Android Studio.app/Contents/jbr/Contents/Home"
 ADB = str(pathlib.Path.home() / "Library" / "Android" / "sdk" / "platform-tools" / "adb")
 PY = sys.executable
@@ -167,7 +168,11 @@ def ios_stages():
               # Required since 2026-12-09: CI's look and floor jobs fail on the same
               # findings and release.py refuses to archive while CI is red, so a "yes"
               # here with this red was a yes release.py would refuse.
-              py("scripts/appfit.py", "--device", "iPhone SE (sweep)"), 40 * MIN),
+              # ITS OWN BUILD FOLDER (2026-12-22): appfit builds in /tmp/dd by default, and
+              # macOS clears files in /tmp nobody touched for three days, so half a module
+              # cache was left and the app "did not build" with nothing wrong in it.
+              dict(py("scripts/appfit.py", "--device", "iPhone SE (sweep)"),
+                   env={"CLAUDE_SCRATCHPAD": str(FIT_SCRATCH)}), 40 * MIN),
     ]
 
 
@@ -410,6 +415,8 @@ def run_stage(s, folder):
         print(f"FAIL     {s['name']}  (no test-account session)", flush=True)
         return result
     env = dict(os.environ, **s["run"].get("env", {}))
+    if "CLAUDE_SCRATCHPAD" in s["run"].get("env", {}):
+        pathlib.Path(env["CLAUDE_SCRATCHPAD"]).mkdir(parents=True, exist_ok=True)
     cwd = ROOT / s["run"].get("cwd", ".")
     status = "fail"
     try:

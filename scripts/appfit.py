@@ -331,6 +331,27 @@ def link(screen):
 SHELF_PAGES = {"explore"}
 
 
+def apples_switches(screen):
+    """UISWITCH IS 63 BY 28 AND CANNOT BE MADE TALLER (2026-12-22), as the
+    segmented control's 32 (check). SwiftUI's Toggle reports a second Switch
+    around the words and the switch, the same height when the words are one
+    line; that one's ends are the glyph's and the switch's, not a margin. A
+    switch of any other size is ours and still judged. Returns their ids."""
+    scale = screen.get("scale", 1.0)
+    found = set()
+    for el in screen["els"]:
+        # At full size too: a wall drawn over a scaled-down sheet is not scaled.
+        if el.type == "Switch" and any(abs(el.w - 63 * k) <= 1 and abs(el.h - 28 * k) <= 1
+                                       for k in (scale, 1.0)):
+            found.add(id(el))
+            row = el.parent
+            while row is not None and row.type != "Switch":
+                row = row.parent
+            if row is not None and abs(row.h - el.h) <= 1:
+                found.add(id(row))
+    return found
+
+
 def in_shelf(el):
     """True when something above this element is a horizontal scroller."""
     p = el.parent
@@ -468,6 +489,7 @@ def check(screen, large=False):
     findings = []
     W = screen["w"]
     mark_shelves(screen)
+    switches = apples_switches(screen)
     els = screen["els"]
     # The floating bar, by the identifiers its own items carry. It is drawn
     # over every page, so anything it covers is unusable however well laid out.
@@ -585,6 +607,8 @@ def check(screen, large=False):
         # This is the same judgement as the keyboard above rather than a new
         # one: the gate is about OUR geometry.
         if el.type == "SegmentedControl" or inside(el, ("SegmentedControl",)):
+            continue
+        if id(el) in switches:
             continue
         # A LINK INSIDE A SENTENCE is a line of text, not a control (2026-10-02).
         # The sign-in sheet's "By continuing you agree to the Terms and the
@@ -776,7 +800,10 @@ def edge_drift(screen, els, side):
     # Leading edges. Only real content: something with width, on screen, and of
     # a type a reader can actually see.
     lefts = collections.defaultdict(list)
+    switches = apples_switches(screen)
     for el in els:
+        if id(el) in switches:
+            continue
         # The same exemptions the size loop above applies, and it did not:
         # Apple's keyboard and its own map furniture were exempt from CLIPPED
         # and SMALL and reported for DRIFT, so the search screen's finding was
