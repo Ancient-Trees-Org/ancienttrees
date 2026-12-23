@@ -19,6 +19,14 @@ Severities: **BLOCKER** (the site is wrong or broken; runs treat as rung 2),
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23
+
+Wednesday, no Monday duties. Last 24 hours: reader-judge commits (Hollywood fig lax_034 live, two photographs and the National Trust plaque added to the Castlemaine stone pine cmn_002), appfit and walk-test changes, digest and lastmod data; no site or copy source changed. Built Castlemaine: no em dashes or banned words; cmn_002's story states only the plaque's register listing, the 80 m figure matches the pins (about 83 m), the visitor's age is labelled as theirs, and the sign photograph sits in the gallery, not the lead.
+- WARN site/dist/collections/ancient-oaks-of-europe.html and europes-most-remarkable-yews.html: "every coordinate verified" still on the page; about a third of pins are approximate. Hard rule 2 (faked precision). Standing since 2026-12-15, eighth day; the app's collection screen carries the same sentence.
+- WARN data/cities/denver.json dnv_001 (Shakespeare Elm): species still "Wych Elm (Ulmus glabra)" while the story doubts the species. Standing since 2026-12-18.
+- NOTE site/dist/castlemaine.html: the cards read "Stone Pine · 150 years" and "River Red Gum · 530 years". The first is a visitor's guess and the second is "more than 530" by the National Trust's estimate; the card drops both qualifiers. Hard rule 2 (never sharpen a vague source); the tree pages themselves say it correctly.
+- Read fine (APP, SE): own-tree ("Pending"), people (Find people), photo-viewer (credit "Śryż (CC BY-SA 4.0)" shown), place-pin ("Where is it really?"), profile-edit, Settings (profile-signed-in); no clipped photos, contradictions or false counts.
+
 ## 2026-12-22
 
 Tuesday, no Monday duties. Last 24 hours: reader-judge commits, quiet night-window logs, a digest, photo copies, and one source change (a603d4007: tree story shown whole up to 150 words, past that five lines and Read more). The change reads correctly in TreeDetail.astro (button only rendered when storyLong; script folds only `[data-long]`). Built El Hierro, Franklin, Derby, Ekero, Oswestry, Fish Lake: no em dashes or banned words.
