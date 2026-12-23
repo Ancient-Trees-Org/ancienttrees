@@ -332,6 +332,15 @@
     },
     {
       "platform": "ios",
+      "signature": "exit on screen after pin_tapped",
+      "builds": [
+        "52"
+      ],
+      "answered_at": "2026-12-23",
+      "what": "The phone-side twin of the build 52 SIGKILL answered under main (AncientTreesApp.swift:0) the same day: iOS 27, 12:33 UTC, pin_tapped on dub_019, then a relaunch and an app_hang on the Map tab. The operating system ended the process while the map and card were drawing; no frame of ours, no server row involved. Looked into 2026-12-23 from PostHog on the Linux runner (no device log), no cause found, no code fix; a second phone or a repeat rings again."
+    },
+    {
+      "platform": "ios",
       "signature": "(no AncientTrees frame)",
       "builds": [
         "48"

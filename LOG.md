@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 night run, third attempt: no trees, one crash answer
+
+- Claims: none standing. READY leads: 0; own research paused, so nothing to write or verify. Answered the PostHog twin of the build 52 pin_tapped crash (dub_019) in data/crash-fixes.json, so app_crashes.py --open is clean. Still for the Mac: the iOS PushWalk finding below, and the Perth BUG row waits on the reader.
+
 ## 2026-12-23 night run, second attempt: iOS finding, one enrich pass
 
 - **iOS app red on its schedule (rung 2, needs the Mac):** the scheduled run 51327748457 failed in `PushWalk.testAfterANoItSaysHow` (PushWalk.swift:95): "Failed to determine hittability of push-turn-on: activation point invalid" (Settled.swift:24), launched with `-pushdenied -tab=2 -settings -notifications -mailbox`. The button exists but has no hit point, so it is probably scrolled off or covered in that launch state. Not reproducible on this runner (no simulator). The push-triggered run 51350799731 was cancelled at 57 minutes in the test job, not a code failure. For Hidde: nothing; the Mac session should reproduce that one test on the simulator.
