@@ -198,6 +198,10 @@ export const ADD_PHOTO_JS = `
         .then(function(r) {
           // A file already gone is not a failure; anything else is.
           if (!r.ok && r.status !== 404 && r.status !== 400) throw new Error('file');
+          // And the public copy made when it was sent (2026-12-23: it stayed).
+          return fetch(SB + '/storage/v1/object/shared-sightings/' + path, { method: 'DELETE', headers: h });
+        }).then(function(r) {
+          if (!r.ok && r.status !== 404 && r.status !== 400) throw new Error('file');
           return fetch(SB + '/rest/v1/sightings?id=eq.' + encodeURIComponent(id), { method: 'DELETE', headers: h });
         }).then(function(r) {
           if (!r.ok) throw new Error('row');

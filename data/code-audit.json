@@ -2335,6 +2335,17 @@
    "found_by": "hidde",
    "test": "scripts/pagecheck.py walk_open_in_app",
    "fixed_in": "9ec2c0db6"
+  },
+  {
+   "id": "ESC-2026-12-23-a-deleted-photograph-s-public-copy-staye",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "ios/AncientTrees/AncientTrees/Kit/SightingSync.swift:424",
+   "summary": "A deleted photograph's public copy stayed behind",
+   "first_seen": "2026-12-23",
+   "status": "open",
+   "found_by": "test",
+   "test": "AncientTreesTests/WhenAPhotographIsDeleted"
   }
  ]
 }

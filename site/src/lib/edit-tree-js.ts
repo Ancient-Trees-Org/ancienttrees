@@ -403,6 +403,8 @@ export const EDIT_TREE_JS = `
         [gone.photo, gone.sign_photo].concat(gone.extra_photos || []).filter(Boolean).forEach(function(p) {
           fetch(SB + '/storage/v1/object/sightings/' + p, { method: 'DELETE', headers: headers(s) }).catch(function() {});
         });
+        // And the lead's public copy (2026-12-23: it stayed).
+        if (gone.photo) fetch(SB + '/storage/v1/object/shared-sightings/' + gone.photo, { method: 'DELETE', headers: headers(s) }).catch(function() {});
         close();
         if (ctx.onRemoved) ctx.onRemoved(gone.id);
       }).catch(function() { status(W.failed); });

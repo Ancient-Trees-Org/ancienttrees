@@ -13,6 +13,15 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 session: deleting your own photograph takes the public copy too
+
+- **Fault**: on the iPhone and on the website (the tree page's "delete photo" and Edit tree's "Remove this tree") the row and the private file went, and `shared-sightings/<user>/<sighting>.jpg` stayed open to anyone with the address. Android already removed it.
+- **Nothing needs that copy after a delete**: the Feed, profiles and the share page all start from the row; the review reads the private bucket; a photograph on a tree's page lives in the `photos` bucket and stays.
+- **Now**: iPhone and website delete both. The iPhone asks for the id in capitals and in lowercase, because a photograph sent from the website is stored in lowercase and the iPhone never found it. The website is live with the deploy, the iPhone with the next build.
+- **The tile** in `shared-thumbs` cannot be removed by an account (no policy); `shared_thumbs.py` drops it on its next run.
+- **Tests**: `DeletedPhotoTests.swift` (what the app really asks the server) and qa's `check_a_deleted_photograph_leaves_the_public_bucket()` over all four places; both red with the fault put back. As the test account, both buckets accept the delete and the file is gone.
+- **Counted, not deleted**: 113 of the 1,563 public copies have no row (59 accounts, 91 MB, all with a tile). 92 of them still have their private original too. Most of those may come from builds before the fix of 2026-11-17, when storage refused every delete, but that is not proven: a send whose row never landed looks the same. FOR HIDDE: may the 113 go? Phones on older builds keep adding to it until they update.
+
 ## 2026-12-23 reader judge: a winter photograph of the Brunswick Square plane into its gallery
 
 - **Live**: a reader's bare-winter photograph of The Great Plane of Brunswick Square (London, lon_016) is in the tree's gallery behind the autumn lead. Taken 20 m from our pin; same broad old plane, but our lead hides the trunk, so neither look could match a fork (blind look: cannot tell, nothing against). Season filed as bare.

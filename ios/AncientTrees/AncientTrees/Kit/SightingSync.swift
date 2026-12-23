@@ -423,7 +423,15 @@ enum SightingSync {
     /// and never leave a file nothing points at.
     static func remove(account: Account, sightings: Sightings, id: UUID) async {
         guard let s = await account.freshSession() else { return }
-        await deleteObject("\(s.userId)/\(id.uuidString).jpg", token: s.accessToken)
+        // The PUBLIC copy first: it is the one anybody with the address can
+        // open, and until 2026-12-23 it stayed behind. Its tile in
+        // shared-thumbs goes with it on the next run of shared_thumbs.py; an
+        // account may not write there. A photograph on a tree's page lives in
+        // the photos bucket and is not touched.
+        await deletePublicCopy(id, session: s)
+        for path in spellings("\(s.userId)/\(id.uuidString).jpg") {
+            await deleteObject(path, token: s.accessToken)
+        }
         await deleteObject("\(s.userId)/\(Sightings.signFile(id))", token: s.accessToken)
         for n in 1...Sightings.maxExtras {
             await deleteObject("\(s.userId)/\(Sightings.extraFile(id, n))", token: s.accessToken)
@@ -464,7 +472,18 @@ enum SightingSync {
         return data
     }
 
-    private static func deleteObject(_ path: String, token: String) async {
+    /// A photograph sent from the website is stored under its id in lowercase,
+    /// one from a phone in capitals, and storage tells the two apart.
+    private static func spellings(_ path: String) -> [String] { [path, path.lowercased()] }
+
+    private static func deletePublicCopy(_ id: UUID, session s: Session) async {
+        for path in spellings("\(s.userId)/\(id.uuidString).jpg") {
+            await deleteObject(path, token: s.accessToken, bucket: sharedBucket)
+        }
+    }
+
+    private static func deleteObject(_ path: String, token: String,
+                                     bucket: String = SightingSync.bucket) async {
         let r = Supa.request("/storage/v1/object/\(bucket)/\(path)", method: "DELETE", token: token)
         _ = try? await Net.data(for: r)
     }
@@ -512,9 +531,7 @@ enum SightingSync {
             "/rest/v1/sightings?user_id=eq.\(s.userId)&id=eq.\(sighting.id.uuidString)",
             method: "PATCH", token: s.accessToken, body: ["shared": false],
             prefer: "return=minimal"))
-        let r = Supa.request("/storage/v1/object/\(sharedBucket)/\(s.userId)/\(sighting.id.uuidString).jpg",
-                             method: "DELETE", token: s.accessToken)
-        _ = try? await Net.data(for: r)
+        await deletePublicCopy(sighting.id, session: s)
         await MainActor.run { sightings.setShared(sighting.id, false) }
     }
 

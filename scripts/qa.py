@@ -1410,6 +1410,48 @@ def check_the_privacy_page_names_what_we_store():
     return ["%s (compliance audit, 2026-11-10)" % p for p in privacycheck.problems()]
 
 
+def deleted_photograph_faults(texts):
+    """[fault] for {file name: source}."""
+    # Where each surface deletes a reader's own sighting: the function (or the
+    # handler) from its opening words to its closing ones.
+    places = (("SightingSync.swift", "static func remove(", "sightings.deleted(id)", "deletePublicCopy("),
+              ("SightingSync.swift", "func deletePublicCopy(", "\n    }\n", "bucket: sharedBucket"),
+              ("MyTrees.kt", "suspend fun remove(", "return ok", 'deleteObject("shared-sightings"'),
+              ("add-photo-js.ts", "[data-own-del-yes]", "dropShot(fig)", "/object/shared-sightings/' + path, { method: 'DELETE'"),
+              ("edit-tree-js.ts", "$('.et-remove')", "ctx.onRemoved(", "/object/shared-sightings/' + gone.photo, { method: 'DELETE'"))
+    out = []
+    for name, start, end, need in places:
+        text = texts.get(name, "")
+        i = text.find(start)
+        j = text.find(end, i) if i >= 0 else -1
+        if j < 0:
+            out.append("%s: the place where a reader deletes their own photograph (%s) was not found, so nothing "
+                       "checks that its public copy goes too (2026-12-23)." % (name, start))
+            continue
+        code = "\n".join(l for l in text[i:j].splitlines() if not l.lstrip().startswith(("//", "*", "/*")))
+        if need not in code:
+            out.append("%s: a reader deletes their own photograph and the copy in the PUBLIC bucket "
+                       "shared-sightings stays behind (2026-12-23)." % name)
+    return out
+
+
+def check_a_deleted_photograph_leaves_the_public_bucket():
+    """Deleting your own photograph takes its public copy with it, everywhere.
+
+    Found 2026-12-23 while testing with our own account: the iPhone and the
+    website deleted the row and the private file and left
+    shared-sightings/<user>/<sighting>.jpg readable by anyone with the
+    address. The tile in shared-thumbs follows on the next run of
+    shared_thumbs.py. A photograph published on a tree's page lives in the
+    photos bucket and stays. Removing this check needs Hidde."""
+    root = Path(__file__).resolve().parent.parent
+    files = ("ios/AncientTrees/AncientTrees/Kit/SightingSync.swift",
+             "android/app/src/main/java/app/ancienttrees/account/MyTrees.kt",
+             "site/src/lib/add-photo-js.ts", "site/src/lib/edit-tree-js.ts")
+    return deleted_photograph_faults({Path(f).name: (root / f).read_text(encoding="utf-8")
+                                      for f in files if (root / f).exists()})
+
+
 def check_web_add_photo_is_shared():
     """A photograph sent from a tree page on the website says `shared: true`.
 
@@ -6944,6 +6986,7 @@ def main():
     failures += check_every_own_photo_has_a_card_copy()
     failures += check_every_copy_is_its_photograph()
     failures += check_web_add_photo_is_shared()
+    failures += check_a_deleted_photograph_leaves_the_public_bucket()
     failures += check_a_photo_is_a_visit_on_every_surface()
     failures += check_sightings_link_asks_only_for_real_rows()
     failures += check_a_sign_in_ends_where_the_tap_was_going()
