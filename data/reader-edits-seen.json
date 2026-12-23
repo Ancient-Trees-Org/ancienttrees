@@ -5876,8 +5876,7 @@
    }
   },
   "bc700c57-8ed5-4706-883a-f71390612a22": {
-   "edit_since": "2026-12-23T01:01:04",
-   "seen_at": "2026-12-23T00:32:17",
+   "seen_at": "2026-12-23T01:02:29",
    "tree": "los-angeles/lax_034",
    "values": {
     "age": "150 years",
@@ -5889,7 +5888,7 @@
      12
     ],
     "name": "Villa Bonita",
-    "note": "0ad4d8a3a0cde425",
+    "note": "7b9d474ed3735c41",
     "species": "Moreton Bay Fig"
    }
   },

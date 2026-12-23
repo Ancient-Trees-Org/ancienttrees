@@ -1367,6 +1367,19 @@
    "outcome": "holds",
    "what": "already on the page: playground setting, near the parking, standing alone",
    "closed": "2026-12-21"
+  },
+  "p_9520ba9660e2393610c1fb84|lax_034": {
+   "tree_id": "lax_034",
+   "city": "los-angeles",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-12-23T00:30:21.091388+00:00",
+   "flagged": "2026-12-23T01:02:36",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "already on the page: the reader added this tree and the age and the building opposite are in its story",
+   "closed": "2026-12-23"
   }
  }
 }

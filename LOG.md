@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 reader judge: the Hollywood fig's note follows its reader's edit
+
+The reader who added **The Fig opposite Villa Bonita** (los-angeles/lax_034) changed what they wrote about it, and their note on the tree now shows the new words (`reader_text_notes.py --follow`, edit marked done). Their new words agree with our story: the 1920s building across the road and the age of about 150 by a visitor's estimate. So no change was needed in the story or the fields. note_checks.py flagged the note for a given age, and I closed that check `holds` because the age is already on the page. No copyright notices, photographs, reader trees, reports, feedback or tips were waiting. The unjudged list was empty at the start and at the end. The 12 old leads from our own account were left as before.
+
 ## 2026-12-23 reader judge: two more photographs of the Castlemaine stone pine, and its plaque read
 
 A second reader sent two photographs of **The Forked Stone Pine of Castlemaine** (castlemaine/cmn_002). Both are now in its gallery. The first is the forked trunk seen from close below; I and the blind look both matched it by the same narrow V fork and the label below it. The second is the tree's National Trust plaque. It is marked as a sign, so it never leads. The page's lead, which shows the whole crown, stays. The plaque says the tree is "Listed on the Register of Significant Trees of Victoria", so the register listing is now our sourced fact: it went into the story, `verified_sources` and `verify_notes`. It gives no age or measurement. No copyright notices, reports, note checks, reader edits, feedback or tips were waiting. The unjudged list was empty at the start and at the end. The 12 old leads in _sightings.json with no hold (Nara, Kumamoto, Fukuoka, Cantonspark, September and October) are almost all our own account's photographs and none was sent by a stranger, so I left them as they were.
