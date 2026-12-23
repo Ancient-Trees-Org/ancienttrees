@@ -18,11 +18,11 @@ exit 1 above the other, so deploy.yml stops before the upload instead of
 timing out after it.
 
 Measured: 2026-12-08, 5,260 MB on disk was a 3,200 MB artifact, photographs
-2,352 MB of it. A tree page is ~430 KB, ~300 KB of it the same inline script
-on every page, which is where the next saving is. Bring the ceiling DOWN as
+2,352 MB of it. 2026-12-23: 977 MB, and 392 MB once the script every page
+repeats became shared files (scripts/shared_scripts.py). Bring the ceiling DOWN as
 the site shrinks, never up without Hidde.
 
-    python3 scripts/dist_size.py [--dist site/dist] [--warn-mb 800] [--limit-mb 1000]
+    python3 scripts/dist_size.py [--dist site/dist] [--warn-mb 600] [--limit-mb 800]
 """
 import argparse
 import collections
