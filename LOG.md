@@ -13,6 +13,15 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 session: the script every page repeats is now one set of files
+
+- **Why**: the built site packed to 977 MB and deploy.yml stops at 1,000; it grew about 9 MB a day, so publishing would have stopped within days. Hidde: "Ja, begin met pagina's".
+- **Changed**: `scripts/shared_scripts.py`, a deploy step after qa and before the Chrome check, moves an inline script found on 20 pages or more to `/js/<hash>.js`, in the same spot and order. Files of earlier builds stay 30 days, so a page kept by a browser or by Google still runs. The ceiling went down to 800 MB, the warning to 600.
+- **Stays inline**: the head, and on map pages everything soft-nav-js.ts runs again when a city is picked.
+- **Measured** on the built site of this morning: 977 to 392 MB packed. The Totteridge Yew 478 to 189 KB, home 363 to 143, London 787 to 651.
+- **Checked**: 11,491 pages put back together are byte for byte the old ones; pagecheck.py passes the same 56 checks on old and new; London to Lisbon still switches without a reload.
+- **Next, on Hidde's word**: readers' photographs kept at 3,000 pixels beside the small copy, for zooming in. Not in the repository or the backup, one copy, a switch to turn it off, a warning at 70% of Supabase's storage or egress.
+
 ## 2026-12-23 reader judge: one test photo held, nothing else waiting
 
 - Held 2e3f68a9 (`wrong_tree`): another "Demo" upload from the app's UI-test account, sent from the test phone's Amsterdam point for the Totteridge Yew; it shows the same Japanese camphor as the earlier test sends. Nothing went up, no mail.
