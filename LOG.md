@@ -13,6 +13,16 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 iOS night check on 05786842b: READY, 26 of 26
+
+- First pass 16 of 26; ten stages, four causes, none of them in the app. No app code changed.
+- **The seven language walks** looked for the map button's English words (since 2026-12-17). `buttons["collect-place"]` now: that page's identifier covers the button's own, so "collect-place-confirm" never reaches the tree.
+- **The small-phone fit check** built in /tmp/dd, which macOS clears after three days, so it "did not build". Its own folder now. Apple's switch (63 by 28) is no finding, a small switch of ours still is (`test_appfit_switch.py`).
+- **The ambassador walk** tapped the tab bar on the SE: XCUITest calls a row behind the floating bar hittable. It scrolls clear first.
+- **ButtonWalk** leaves "Tell me when it's here" alone signed in: a made-up session cannot join the list.
+- `release_check.py --stage` walks use the last build: after changing a test, run `--stage ios-build` first.
+- **Waits for Hidde**: without signal "Tell me when it's here" does nothing and says nothing, on both phones.
+
 ## 2026-12-23 reader judge: the Hollywood fig's note follows its reader's edit
 
 The reader who added **The Fig opposite Villa Bonita** (los-angeles/lax_034) changed what they wrote about it, and their note on the tree now shows the new words (`reader_text_notes.py --follow`, edit marked done). Their new words agree with our story: the 1920s building across the road and the age of about 150 by a visitor's estimate. So no change was needed in the story or the fields. note_checks.py flagged the note for a given age, and I closed that check `holds` because the age is already on the page. No copyright notices, photographs, reader trees, reports, feedback or tips were waiting. The unjudged list was empty at the start and at the end. The 12 old leads from our own account were left as before.
