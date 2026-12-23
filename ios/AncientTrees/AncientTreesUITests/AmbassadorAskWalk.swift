@@ -40,6 +40,16 @@ final class AmbassadorAskWalk: XCTestCase {
             app.swipeUp(); tries += 1
         }
         XCTAssertTrue(seat.exists, "no ambassador seat on screen", file: file, line: line)
+        // CLEAR OF THE TAB BAR (night check, 2026-12-22): on the SE the swipe left
+        // the row half behind the floating bar. XCUITest calls that hittable, and
+        // the tap opened the Feed. A finger scrolls the row into view first.
+        let bar = app.buttons["tab-feed"].firstMatch
+        var nudges = 0
+        while bar.exists && bar.isHittable && seat.frame.maxY > bar.frame.minY - 8 && nudges < 5 {
+            let mid = app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
+            mid.press(forDuration: 0.05, thenDragTo: mid.withOffset(CGVector(dx: 0, dy: -120)))
+            nudges += 1
+        }
         XCTAssertTrue(seat.isHittable, "the ambassador seat is on screen but cannot be tapped", file: file, line: line)
         seat.tap()
     }
