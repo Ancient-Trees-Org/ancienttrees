@@ -4649,6 +4649,16 @@
         "The Aleppo Pine of Villa Revoltella"
       ],
       "note": "asked in a P.S. under the photo-live mail (sightings_publish.py)"
+    },
+    {
+      "user_id": "p_addffde93fad476b08c49a1f",
+      "place_slug": "warwick",
+      "place_name": "Warwick",
+      "date": "2026-12-23",
+      "trees": [
+        "The Priory Park Black Locust"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
