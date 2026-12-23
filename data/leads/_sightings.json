@@ -23045,6 +23045,37 @@
    "seen": "2026-12-23",
    "hold": "no_location",
    "judged": "2026-12-23"
+  },
+  {
+   "sighting_id": "tip-2943",
+   "user_id": "p_fc3f7e1848340d7730f9be1b",
+   "mine": false,
+   "name": "Big Banyan Tree",
+   "unsure_among": null,
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": null,
+   "longitude": null,
+   "location_kind": null,
+   "near": "Goa ,India",
+   "taken_month": 5,
+   "photo": "p_fc3f7e1848340d7730f9be1b/0931a3dc-499a-4722-9fa5-131d9dfb8e4e.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/tip-2943-extra-1.jpg"
+   ],
+   "extra_months": [
+    5
+   ],
+   "nearest_published_m": null,
+   "register": null,
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-23"
   }
  ]
 }
