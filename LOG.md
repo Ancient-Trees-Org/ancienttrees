@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 night run, eighth attempt: nothing workable
+
+- Pulled, no claims standing, READY 0. `passcheck --pending` again lists only stale files, id collisions and duplicates within 50 m; taiwan and wexford hold one tree each, under the six-candidate floor. Own research is paused, so no verify pass was dispatched. Shipped nothing.
+
 ## 2026-12-23 night run, seventh attempt: nothing workable
 
 - Pulled, no claims, READY 0, pending shelf only stale or colliding files (taiwan and wexford hold one tree each, under the six-candidate floor). vendor_photos.py: hor_001 and ulh_001 not written because Pillow is missing on this runner; the Mac or photos.yml makes them. Shipped nothing.
