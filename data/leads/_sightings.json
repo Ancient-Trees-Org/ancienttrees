@@ -23255,6 +23255,45 @@
    "seen": "2026-12-23",
    "judged": "2026-12-23",
    "published_as": "volta-reno/vre_002"
+  },
+  {
+   "sighting_id": "f2443408-a69c-479b-bebd-f9f0f65cb1ca",
+   "user_id": "p_3bb2d9b77f839015a3f92de9",
+   "mine": false,
+   "name": "The Sycamore at 101 Cheswold Avenue",
+   "unsure_among": null,
+   "species": "American Sycamore",
+   "age": null,
+   "girth_cm": 645,
+   "girth_hugs": null,
+   "note": "The enormity of the trunk of this sycamore is hard to grasp let alone depict. It has nearly the same girth as the sycamore at Crum Creek bridge in Willistown but it has a special drama. Within ten feet of the ground it splits into two massive boughs so the trunk is more oval than circular. The greatest diameter is considerably greater than the narrowest. It stands right on Montgomery Avenue at the western edge of the condominium named 101 Cheswold. ",
+   "latitude": 40.0139436828473,
+   "longitude": -75.297552800002,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_3bb2d9b77f839015a3f92de9/F2443408-A69C-479B-BEBD-F9F0F65CB1CA.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/f2443408-a69c-479b-bebd-f9f0f65cb1ca-extra-1.jpg",
+    "out/sightings/f2443408-a69c-479b-bebd-f9f0f65cb1ca-extra-2.jpg",
+    "out/sightings/f2443408-a69c-479b-bebd-f9f0f65cb1ca-extra-3.jpg"
+   ],
+   "extra_months": [
+    12,
+    null,
+    null
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-23"
   }
  ]
 }
