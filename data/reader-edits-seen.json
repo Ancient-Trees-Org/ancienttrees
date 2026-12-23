@@ -8066,6 +8066,23 @@
     "species": "Oak (Quercus sp.)"
    }
   },
+  "f0f0f0f0-0000-4000-8000-000000002943": {
+   "seen_at": "2026-12-23T10:59:12",
+   "tree": "mandrem/mdm_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 15.656666,
+    "lng": 73.721857,
+    "months": [
+     12,
+     5
+    ],
+    "name": "The Big Banyan of Mandrem",
+    "note": null,
+    "species": "Indian Banyan (Ficus benghalensis)"
+   }
+  },
   "f104bd47-5f3a-47df-b794-3fa042f14dd3": {
    "seen_at": "2026-12-05T13:33:34",
    "tree": "new-york/nyc_145",

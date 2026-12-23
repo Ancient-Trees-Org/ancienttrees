@@ -6198,6 +6198,23 @@
     }
    },
    "tree": "balmerino/blm_001"
+  },
+  "f0f0f0f0-0000-4000-8000-000000002943": {
+   "extras": {
+    "1": {
+     "date": "2026-12-23",
+     "file": "mdm_001-the-big-banyan-of-mandrem-tip-2943-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the curtain of aerial-root trunks behind the tin-roofed shelter",
+     "in_new": "centre, behind the shelter, the shrine's yellow edge at the far left",
+     "in_old": "right of the shrine, behind the same shelter"
+    }
+   },
+   "tree": "mandrem/mdm_001"
   }
  }
 }
