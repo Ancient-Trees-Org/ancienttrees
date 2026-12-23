@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 night run (window 21:32 UTC): crash answer fixed, no trees, nothing was ready to write
+
+- **No change to the product.** Rung 2 was the only work. health.py kept ringing the build 52 SIGKILL (10/9, 2026-12-23 12:33) although data/crash-fixes.json answered it: the answer sat under the symbolicated name `main (AncientTreesApp.swift:0)` and the Linux runner reads the raw frame `AncientTrees+0x4f4778`, so they never matched. Added the raw-signature entry (answered 2026-12-23, no cause found, no code fix); `crashes.py` now shows it answered. Same lesson as the 12-08 and 12-20 entries: answer under the raw frame too.
+- **Not mine to fix from here:** iOS CI is red. The 12:04 scheduled run failed on one UI test, `PushWalk testAfterANoItSaysHow` ("push-turn-on" button: activation point invalid, `Settled.swift:24`); the push run of 14:02 never got a macOS runner ("job was not acquired", capacity). The test needs a simulator, so it waits for a session on the Mac. The open app bug row is the 12-15 Perth count one, left open on purpose until the reader confirms (its test exists).
+- Own research is paused and `leads.py --ready` holds 0, so no write pass. pagegaps (4 species, none worth an intro), recognise --stuck (0) and enrichment ("nothing to do anywhere") were empty. Outreach: a long list of press batches already waits on his word (quiet until 2027-01-05), so no new batch. Reddit untouched, as ruled.
+
 ## 2026-12-23 reader judge: one note check closed, nothing else waited
 
 - **No change to the product.** One note check was open: a note on the Forked Sycamore at 101 Cheswold (philadelphia/phl_024), flagged `given`. It came from the reader who added the tree. Everything it says (the low fork, the girth compared with the Willistown sycamore, the spot on Montgomery Avenue) is already on the page, so the check was closed `holds` with no answer.
