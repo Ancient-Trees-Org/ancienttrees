@@ -7018,7 +7018,8 @@
         "kyo_020",
         "kyo_021",
         "kyo_022",
-        "kyo_023"
+        "kyo_023",
+        "kyo_024"
       ],
       "since": "2026-11-27",
       "mailed": [
@@ -7032,7 +7033,11 @@
           "to": "p_9f7b25dda38d08dabcad19bf"
         }
       ],
-      "owed": {}
+      "owed": {
+        "p_9f7b25dda38d08dabcad19bf": [
+          "kyo_024"
+        ]
+      }
     },
     "powelltown": {
       "trees": [
