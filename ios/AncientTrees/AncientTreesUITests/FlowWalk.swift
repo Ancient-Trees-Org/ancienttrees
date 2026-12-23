@@ -222,10 +222,22 @@ final class FlowWalk: XCTestCase {
             Flow(name: "library-photo-no-place",
                  args: ["-collect", "-collect-place", "-at=51.16,0.96"] + signedIn, steps: [
                 Step(name: "zoom-in-first") {
-                    Self.tap($0, "Zoom in to the tree")
-                    XCTAssertTrue($0.buttons["The tree is here"].waitForExistence(timeout: 10))
+                    // By identifier, and the words must CHANGE: this read the two
+                    // English labels, so the walk failed in all seven other
+                    // languages while the app was right (night check, 2026-12-22).
+                    // The page's own identifier covers the button's
+                    // ("collect-place-confirm" never reaches the tree), and it is
+                    // the only button that carries it.
+                    let b = $0.buttons["collect-place"].firstMatch
+                    XCTAssertTrue(b.waitForExistence(timeout: 20), "no button under the map")
+                    let zoom = b.label
+                    b.tap()
+                    let placed = XCTNSPredicateExpectation(
+                        predicate: NSPredicate(format: "label != %@", zoom), object: b)
+                    XCTAssertEqual(XCTWaiter().wait(for: [placed], timeout: 10), .completed,
+                                   "the button zoomed in but never offered to place the tree")
                 },
-                Step(name: "the-tree-is-here") { Self.tap($0, "The tree is here") },
+                Step(name: "the-tree-is-here") { Self.tap($0, "collect-place") },
             ]),
             Flow(name: "add-new-tree-from-the-list",
                  // Beside the Hortus and Wertheimpark: four of ours within 80 m,
