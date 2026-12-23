@@ -562,6 +562,28 @@
    "agreed": null
   },
   {
+   "id": "sight:97827536-df42-48f6-ae00-59195316ab9f",
+   "seen": "2026-12-23",
+   "kind": "photo of a tree we map",
+   "tree": "Lady Liberty",
+   "city": "Longwood",
+   "species": "Bald Cypress (Taxodium distichum)",
+   "photo": "out/sightings/97827536-df42-48f6-ae00-59195316ab9f.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 7,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Bald Cypress (Taxodium distichum)"
+   },
+   "verdict": "publish",
+   "reason": "Upright view up the fenced bald cypress trunk beside the boardwalk, 7 m from our pin; the page had no photograph, so it leads.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:0778f333-2d93-47cd-86b5-0de96aeb796c",
    "seen": "2026-12-22",
    "kind": "a tree we do not map",

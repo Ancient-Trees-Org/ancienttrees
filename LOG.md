@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 reader judge: Lady Liberty in Longwood gets its first photograph (lgw_001)
+
+- **A reader's photograph now leads Lady Liberty** (longwood/lgw_001, the bald cypress in Big Tree Park). Until now the page had no photograph. The reader's picture looks up the tall trunk behind its iron fence, with the crown turning rust, and it was taken 7 m from our pin. Species and recognition line match, so there was nothing to compare against. The pin moved to the reader's fix (7 m) and is now confirmed. The photograph is filed by what it shows (`turning`), and the reader was sent the "on the page" mail.
+- Nothing else waited: no copyright notices, reports, note checks, reader edits, feedback or tips. The 12 leads at `lead` are our own account's (`mine`) and were left alone as before. `reader_backlog.py --unjudged` was empty at the start and the end. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-23 reader judge: the forked sycamore of Haverford live (phl_024)
 
 - **New tree live: The Forked Sycamore at 101 Cheswold** (philadelphia/phl_024), from the reader who sent the six Willistown trees. Four photographs viewed: a huge American sycamore forking low into two great limbs on the lawn of a condominium on Montgomery Avenue, Haverford, about 645 cm round by their measure. Seen from the street; hand-placed pin, so approximate. Filed under Philadelphia as a day trip (Lower Merion borders the city; Willistown is 15 km west). All four photographs on the page, the whole tree leads; titles in seven languages.

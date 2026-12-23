@@ -40,8 +40,8 @@
       "height_m": 25,
       "location": {
         "address": "Big Tree Park, 761 General Hutchison Parkway, Longwood, FL 32750",
-        "latitude": 28.718554,
-        "longitude": -81.331334,
+        "latitude": 28.718503,
+        "longitude": -81.331283,
         "neighbourhood": "Big Tree Park"
       },
       "story": "Lady Liberty is a bald cypress, and for most of her life she grew about 12 metres from an even older one. That was The Senator, usually put at 3,500 years old. In 2012 somebody lit a fire inside its hollow base and it burned down.\n\nLady Liberty is estimated at about 2,000 years old, according to the Seminole County marker beside her. The trunk is about 10 metres round. The marker makes her 27 metres tall and the state's champion tree register 25.\n\nStudents from Geneva Elementary School gave her the name in 2005. Before that she was known as the Companion tree or the Sister tree. She has a lightning rod, because Florida gets so much lightning.",
@@ -59,14 +59,28 @@
       "access": "Free. Big Tree Park, a Seminole County park, open daily from 8 a.m. until sunset (the county also gives 6 p.m.). A short boardwalk leads to the fenced tree; restrooms in the park.",
       "transport": "By car, or by bike: the park is a trailhead on the Cross Seminole Trail.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/lgw_001-lady-liberty.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "season_seen": "turning",
+        "source": "contributor",
+        "contributor_user_id": "p_989251903cbc2ba41c9f97e7",
+        "sighting_id": "97827536-df42-48f6-ae00-59195316ab9f",
+        "note": "Photographed by a reader and sent through the app (date unknown); a viewing pass approved it on 2026-12-23: Upright view up a single tall bald cypress trunk with a flared, buttressed base behind an iron palisade fence, crown thinning with rusty needles; 7 m from our pin. Closes the page's photo gap. Species seen: fibrous grey bark, broad buttressed base, sparse feathery deciduous needles turning rust, swamp forest around. Fits the description: a lone very large trunk ringed by a fence in swamp woodland, the fenced trunk the recognition line points at.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "ai_generated",
-      "location_precision": "approximate",
-      "verify_notes": "2026-10-18, from the US register sieve. Florida Forest Service champion register row (394 in, 82 ft, GPS point) plus Seminole County historic marker (2,000 years est., 389 in, 89 ft, named 2005 by Geneva Elementary) plus Spectrum News 13, 2026-03-13 (alive, lightning rod, park open daily 8 a.m. to sunset). Photo Longwood_Senator_Park_Lady01.jpg looked at: the fenced trunk from the boardwalk, named for her in the file; light OK. Pin is the register point, kept approximate."
+      "location_precision": "confirmed",
+      "verify_notes": "2026-10-18, from the US register sieve. Florida Forest Service champion register row (394 in, 82 ft, GPS point) plus Seminole County historic marker (2,000 years est., 389 in, 89 ft, named 2005 by Geneva Elementary) plus Spectrum News 13, 2026-03-13 (alive, lightning rod, park open daily 8 a.m. to sunset). Photo Longwood_Senator_Park_Lady01.jpg looked at: the fenced trunk from the boardwalk, named for her in the file; light OK. Pin is the register point, kept approximate.",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "97827536-df42-48f6-ae00-59195316ab9f",
+        "moved_m": 7,
+        "date": "2026-12-23",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
+      }
     }
   ]
 }
