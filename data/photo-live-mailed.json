@@ -3120,7 +3120,26 @@
   },
   "p_4064b82aff8911752e244c2a": {
    "last": "2026-12-22",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "2a336125-bcdf-4ccc-b4a4-2ae803071b31",
+     "tree_id": "cmn_002",
+     "tree_name": "The Forked Stone Pine of Castlemaine",
+     "city": "Castlemaine",
+     "city_slug": "castlemaine",
+     "display_name": null,
+     "live": "2026-12-23"
+    },
+    {
+     "sighting_id": "7ac50a32-e6bd-40c8-b115-ca589f0246a9",
+     "tree_id": "cmn_002",
+     "tree_name": "The Forked Stone Pine of Castlemaine",
+     "city": "Castlemaine",
+     "city_slug": "castlemaine",
+     "display_name": null,
+     "live": "2026-12-23"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "dcffbd99-b1c4-403e-87c3-48ae83bf6d51",

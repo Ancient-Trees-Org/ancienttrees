@@ -46,6 +46,50 @@
    "agreed": null
   },
   {
+   "id": "sight:7ac50a32-e6bd-40c8-b115-ca589f0246a9",
+   "seen": "2026-12-23",
+   "kind": "photo of a tree we map",
+   "tree": "The Forked Stone Pine of Castlemaine",
+   "city": "Castlemaine",
+   "species": "Stone Pine (Pinus pinea)",
+   "photo": "out/sightings/7ac50a32-e6bd-40c8-b115-ca589f0246a9.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 15,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Stone Pine (Pinus pinea)"
+   },
+   "verdict": "publish",
+   "reason": "The National Trust plaque on the trunk (Register of Significant Trees of Victoria, Pinus pinea), same visit and GPS; in the gallery as a sign, its text now the tree's source.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:2a336125-bcdf-4ccc-b4a4-2ae803071b31",
+   "seen": "2026-12-23",
+   "kind": "photo of a tree we map",
+   "tree": "The Forked Stone Pine of Castlemaine",
+   "city": "Castlemaine",
+   "species": "Stone Pine (Pinus pinea)",
+   "photo": "out/sightings/2a336125-bcdf-4ccc-b4a4-2ae803071b31.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 15,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Stone Pine (Pinus pinea)"
+   },
+   "verdict": "publish",
+   "reason": "The forked trunk of the stone pine from close below, the same V fork and label as the page's photographs (blind look agreed); in the gallery behind the whole-tree lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:0778f333-2d93-47cd-86b5-0de96aeb796c",
    "seen": "2026-12-22",
    "kind": "a tree we do not map",

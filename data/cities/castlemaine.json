@@ -103,9 +103,11 @@
         "longitude": 144.217025,
         "neighbourhood": "Castlemaine Botanical Gardens"
       },
-      "story": "A stone pine in the Castlemaine Botanical Gardens, about eighty metres south of the Royal Oak of 1863. Its trunk splits into two long stems under one umbrella crown. Stone pines come from the shores of the Mediterranean.",
+      "story": "A stone pine on the National Trust's Register of Significant Trees of Victoria, as the plaque on its trunk says, in the Castlemaine Botanical Gardens about eighty metres south of the Royal Oak of 1863. Its trunk splits into two long stems under one umbrella crown. Stone pines come from the shores of the Mediterranean.",
       "how_to_recognise": "On open grass among other tall pines: a stone pine whose plated red-brown trunk splits into two long stems a few metres up, a small label fixed to it just below the fork, its flat umbrella crown far overhead.",
-      "verified_sources": [],
+      "verified_sources": [
+        "Plaque at the tree by the National Trust (Victoria), photographed by a reader 2026-12-23: listed on the Register of Significant Trees of Victoria, Pinus pinea, Stone Pine"
+      ],
       "access": "Free, in the Castlemaine Botanical Gardens, a public park open every day.",
       "curation_status": "flagged",
       "location_precision": "confirmed",
@@ -120,7 +122,7 @@
         "sighting_id": "4dff68aa-5e39-4db5-be9e-d2cdf8c261d8",
         "date": "2026-11-21"
       },
-      "verify_notes": "2026-11-21 reader judge: sent by a reader through the app (sighting 4dff68aa-5e39-4db5-be9e-d2cdf8c261d8), photograph's own location. Photograph viewed: looking up a forked stone pine with deeply plated red-brown bark and a small label on its trunk, its umbrella crown high against blue sky, another forked pine beside it, daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: age '150 years', note 'Appears in the Victorian Register of Significant Trees.'. Age and register listing stated as theirs. A further photograph shows a twin-stemmed stone pine by a gazebo; not used, since it may be a different tree.",
+      "verify_notes": "2026-11-21 reader judge: sent by a reader through the app (sighting 4dff68aa-5e39-4db5-be9e-d2cdf8c261d8), photograph's own location. Photograph viewed: looking up a forked stone pine with deeply plated red-brown bark and a small label on its trunk, its umbrella crown high against blue sky, another forked pine beside it, daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: age '150 years', note 'Appears in the Victorian Register of Significant Trees.'. Age and register listing stated as theirs. A further photograph shows a twin-stemmed stone pine by a gazebo; not used, since it may be a different tree. 2026-12-23 reader judge: a second reader photographed the plaque on its trunk (sighting 7ac50a32): 'National Trust. Listed on the Register of Significant Trees of Victoria. Pinus pinea. Stone Pine.' That settles the register listing and the species; it gives no age or measurement.",
       "photo": {
         "url": "https://ancienttrees.app/photos/cmn_002-the-forked-stone-pine-of-castlemaine-4dff68aa-x2.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
@@ -151,6 +153,33 @@
           "taken_month": 11,
           "taken_month_basis": "the photograph's own date",
           "note": "Photographed by a reader and sent through the app (2026-11-21); viewed and approved by the reader judge on 2026-11-21: looking up a forked stone pine with deeply plated red-brown bark and a small label on its trunk, its umbrella crown high against blue sky, another forked pine beside it, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/cmn_002-the-forked-stone-pine-of-castlemaine-2a336125.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "source": "contributor",
+          "contributor_user_id": "p_4064b82aff8911752e244c2a",
+          "sighting_id": "2a336125-bcdf-4ccc-b4a4-2ae803071b31",
+          "note": "Photographed by a reader and sent through the app (2026-12-23); a viewing pass approved it on 2026-12-23: The forked trunk from close below, daylight and colour; the page's lead shows more of the tree, so this goes in the gallery. Species seen: plated red-brown pine bark, long bare stems, flat umbrella crowns of needles. Fits the description: one plated trunk splitting into two long stems a few metres up, a small pale label fixed below the fork, on open grass among other tall pines. Beside the photographs on the page: The same narrow V fork with the right stem leaning out and the same small label on the left side of the trunk below it as in the page's second photograph; same flared base on open grass. GPS 15 m from our pin.. The same trunk by: the trunk forks into two stems in a narrow V, the right stem leaning out, with a small label on the trunk below the fork. A blind look agreed, by: a single furrowed pine trunk that splits into two near-equal stems in a narrow V, the left stem rising almost straight and the right one leaning out to the right, with a small pale tag nailed to the left side of the trunk well below the fork.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/cmn_002-the-forked-stone-pine-of-castlemaine-7ac50a32.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "sign_subject": true,
+          "source": "contributor",
+          "contributor_user_id": "p_4064b82aff8911752e244c2a",
+          "sighting_id": "7ac50a32-e6bd-40c8-b115-ca589f0246a9",
+          "note": "Photographed by a reader and sent through the app (2026-12-23); a viewing pass approved it on 2026-12-23: The National Trust plaque on the trunk, a sign close-up: gallery, never the lead. Species seen: deeply plated stone pine bark; the plaque reads Pinus pinea, Stone Pine. Fits the description: the label fixed to the trunk that the recognition line names, on plated pine bark. Beside the photographs on the page: A close-up of bark and the plaque, no trunk shape to compare; sent by the same reader in the same visit as the forked-trunk photo, GPS 15 m from our pin, and the plaque names the species we record. Nothing speaks against it... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
         }
       ]
     },
