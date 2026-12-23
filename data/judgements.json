@@ -215,10 +215,10 @@
     "score": null,
     "note": "nothing measurable about Pedunculate Oak (Quercus robur)"
    },
-   "verdict": "hold",
-   "reason": "doubt_location: a broad oak in a split-rail fence, but its location lies 2 km south of Brockwell Park and neither look could match the trunk; the reader is asked where it was taken (photo_elsewhere).",
-   "hidde": null,
-   "agreed": null
+   "verdict": "publish",
+   "reason": "The Brockwell Oak, turned upright: stub in the fork and low left limb match our photographs. In the gallery.",
+   "hidde": "Yes, do it all",
+   "agreed": false
   },
   {
    "id": "lead:5000b836-b861-4999-9519-bd9ca7a7a40b",

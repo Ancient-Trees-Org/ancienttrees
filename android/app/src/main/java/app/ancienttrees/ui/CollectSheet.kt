@@ -105,6 +105,7 @@ import app.ancienttrees.feed.Geo
 import app.ancienttrees.feed.Here
 import app.ancienttrees.feed.Precision
 import app.ancienttrees.feed.Tree
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 import java.util.Date
 import java.util.Locale
@@ -199,6 +200,8 @@ fun CollectSheet(
     catalogue: Catalogue,
     origin: Here,
     located: Boolean,
+    /** [origin] is precise and of this moment, so a camera shot may be filed there. */
+    exact: Boolean,
     host: CollectHost,
     start: CollectStart,
     launch: CollectLaunch,
@@ -277,7 +280,8 @@ fun CollectSheet(
         extraMonths = emptyList()
         host.ticked(t.id)
         val from = photoFrom()
-        host.send { Collector.collect(host.account, t.id, t.name, image, h.lat, h.lng, more, d.date, d.basis, months, from) }
+        val note = fix.note
+        host.send { Collector.collect(host.account, t.id, t.name, image, h.lat, h.lng, more, d.date, d.basis, months, from, note) }
         stage = Stage.Ticked(t.id)
     }
 
@@ -345,18 +349,31 @@ fun CollectSheet(
         host.openMine(s.id)
     }
 
+    val exactNow by androidx.compose.runtime.rememberUpdatedState(exact)
+    val originNow by androidx.compose.runtime.rememberUpdatedState(origin)
+
+    // A SHOT WAITS A MOMENT FOR A REAL FIX: the app opens on the last known position,
+    // which can be hours old. Up to eight seconds, only when the phone may give a
+    // precise one; after that the tree's own pin, or the map, answers (resolve).
+    suspend fun awaitExact() {
+        if (exactNow || !preciseAllowed(context)) return
+        kotlinx.coroutines.withTimeoutOrNull(8_000) {
+            androidx.compose.runtime.snapshotFlow { exactNow }.first { it }
+        }
+    }
+
     // THE CAMERA PATH: standing there is the fix, unless the phone has none.
     fun resolve(image: ByteArray) {
         taken = null
         fromLibrary = false
-        when (val r = CollectRules.route(cameraShot = true, locationKnown = located, photoHasCoordinate = false)) {
-            is CollectRules.Route.Settle -> settle(image, origin, r.fix)
+        when (val r = CollectRules.route(cameraShot = true, locationKnown = exactNow, photoHasCoordinate = false)) {
+            is CollectRules.Route.Settle -> settle(image, originNow, r.fix)
             CollectRules.Route.AskForThePin -> {
                 if (known != null) {
                     settle(image, Here(known.lat, known.lng), Fix.PLACED)
                 } else {
                     shot = image
-                    placing = start.droppedAt ?: origin
+                    placing = start.droppedAt ?: originNow
                     placedBlind = start.droppedAt == null && !located
                     placeMoved = false
                     stage = Stage.Place
@@ -403,6 +420,7 @@ fun CollectSheet(
             // A copy in the phone's gallery, as the iPhone keeps one in Photos (CameraRoll).
             raw?.let { app.ancienttrees.account.CameraRoll.keep(context, it) }
             val jpeg = raw?.let { Collector.downsized(it) }
+            if (jpeg != null) awaitExact()
             reading = false
             if (jpeg != null) resolve(jpeg)
         }
@@ -819,6 +837,11 @@ private fun CloseRow(onClose: () -> Unit) {
 }
 
 // MARK: - Where does it stand
+
+/** "Precise" is on for this app: with only "approximate" no exact fix ever comes. */
+internal fun preciseAllowed(context: android.content.Context) =
+    androidx.core.content.ContextCompat.checkSelfPermission(context, android.Manifest.permission.ACCESS_FINE_LOCATION) ==
+        android.content.pm.PackageManager.PERMISSION_GRANTED
 
 /** Location allowed on this phone, a fix or not. */
 internal fun locationAllowed(context: android.content.Context): Boolean =

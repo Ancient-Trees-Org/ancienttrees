@@ -30,6 +30,8 @@ to what a judge wrote:
     python3 scripts/photo_checks.py --file <image>...   the bands on these files
     python3 scripts/photo_checks.py --allow bars <photo or sighting id> "<their yes, or what the bands are>" [--crop left,top,right,bottom]
                        (--crop: the photograph inside the screen, in pixels of the file as sent; without it the plain bands go by themselves)
+    python3 scripts/photo_checks.py --turn <sighting id> 90|180|270 "<what shows it lies on its side>"
+                       (degrees CLOCKWISE that put the ground at the bottom; the compare sheets and the page use it)
     python3 scripts/photo_checks.py --allow far <sighting id> "<what in the picture shows it is this tree>"
     python3 scripts/photo_checks.py --allow twin <photo or sighting id> "<why both pages may show it>"
 
@@ -216,6 +218,38 @@ def allow(rule, name, why, crop=None):
         fh.write("\n")
     print(f"photo_checks: {key} may pass the {rule} rule")
     return 0
+
+
+def turn(name, degrees, why):
+    """Record that a photograph lies on its side, and which way is up.
+
+    Hidde, 2026-12-23, on the Brockwell Oak ("what I also see is that this
+    picture is tilted. what does that mean?"): Android's in-app camera saved a
+    phone held sideways as portrait, with no tag to undo it. The judge and the
+    blind look both compared a tree lying down with one standing up, matched
+    nothing, and held our own oak as another tree."""
+    import datetime
+    if str(degrees) not in ("90", "180", "270") or len(why.strip()) < 12:
+        sys.exit("photo_checks: --turn <sighting id> 90|180|270 \"what shows it lies on its side\"")
+    key = os.path.splitext(os.path.basename(name))[0].lower()
+    doc = ledger()
+    rows = [r for r in doc.get("allowed", []) if not (r.get("rule") == "turn" and r.get("photo", "").lower() == key)]
+    rows.append({"rule": "turn", "photo": key, "why": why.strip(),
+                 "date": datetime.date.today().isoformat(), "clockwise": int(degrees)})
+    doc["allowed"] = rows
+    with open(LEDGER, "w", encoding="utf-8") as fh:
+        json.dump(doc, fh, ensure_ascii=False, indent=1)
+        fh.write("\n")
+    print(f"photo_checks: {key} is turned {degrees} degrees clockwise from here on; run --compare again")
+    return 0
+
+
+def upright(im, *names):
+    """The picture the right way up: the file's own tag, then a recorded turn."""
+    from PIL import ImageOps
+    im = ImageOps.exif_transpose(im)
+    row = allowed("turn", *names)
+    return im.rotate(-row["clockwise"], expand=True) if row else im
 
 
 def live(cities=None, photos=None):
@@ -431,6 +465,8 @@ def live_problems(rows=None):
 
 
 def main(argv):
+    if argv[:1] == ["--turn"] and len(argv) == 4:
+        return turn(argv[1], argv[2], argv[3])
     if argv[:1] == ["--allow"] and len(argv) == 4:
         return allow(argv[1], argv[2], argv[3])
     if argv[:1] == ["--allow"] and len(argv) == 6 and argv[4] == "--crop" and argv[1] == "bars":

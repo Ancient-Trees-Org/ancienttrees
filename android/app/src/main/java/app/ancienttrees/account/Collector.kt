@@ -184,6 +184,8 @@ object Collector {
         takenBasis: String? = null,
         /** The month of each of [extras], same order, null where unknown. */
         extraMonths: List<Int?> = emptyList(),
+        /** "device", "photo" or "placed": CollectRules.basis. */
+        locationBasis: String? = null,
     ): JSONObject =
         JSONObject()
             .put("user_id", userId)
@@ -208,6 +210,8 @@ object Collector {
                 if (extras.isNotEmpty()) put("extra_photos", JSONArray(extras))
                 // supabase/sighting-photo-dates.sql, as the iPhone sends them (2026-11-20).
                 if (takenBasis != null) put("taken_basis", takenBasis)
+                // supabase/sighting-location-basis.sql: where lat and lng came from.
+                if (locationBasis != null) put("location_basis", locationBasis)
                 if (extras.isNotEmpty() && extraMonths.any { it != null }) {
                     put("extra_photo_months", JSONArray(extras.indices.map { extraMonths.getOrNull(it) ?: JSONObject.NULL }))
                 }
@@ -268,6 +272,8 @@ object Collector {
         extraMonths: List<Int?> = emptyList(),
         /** "camera" or "library" (Sightings.record photoFrom), for the event only. */
         photoFrom: String? = null,
+        /** The Fix note this coordinate carries; only its kind is sent. */
+        fixNote: String = "",
     ): Boolean {
         val s = account.fresh() ?: return false
         // -signed-in's stand-in (Account.useStandIn): the iPhone keeps the row on the
@@ -288,11 +294,15 @@ object Collector {
         val extrasStored = landed.map { it.first }
         val full = row(s.userId, id, treeId, name, lat, lng, stored, taken = taken, status = status,
             note = note, species = species, extras = extrasStored, age = age, girthCm = girthCm,
-            takenBasis = takenBasis, extraMonths = landed.map { it.second })
+            takenBasis = takenBasis, extraMonths = landed.map { it.second },
+            locationBasis = app.ancienttrees.feed.CollectRules.basis(fixNote))
         val url = "/rest/v1/sightings?on_conflict=user_id,id"
         // Until supabase/sightings.sql's `client` column is live, a row carrying it is
         // refused; the photograph matters more than the label, so it goes again without.
         val ok = Supa.upsert(url, s.accessToken, JSONArray().put(full)) ||
+            // Until supabase/sighting-location-basis.sql is pasted: first without that key alone.
+            (full.has("location_basis") &&
+                Supa.upsert(url, s.accessToken, JSONArray().put(full.apply { remove("location_basis") }))) ||
             Supa.upsert(url, s.accessToken, JSONArray().put(full.apply { remove("client") })) ||
             // Until supabase/sighting-photo-dates.sql is pasted: without the date's basis
             // and the extras' months, every older field kept (SightingSync.push).
@@ -339,9 +349,10 @@ object Collector {
         takenBasis: String? = null,
         extraMonths: List<Int?> = emptyList(),
         photoFrom: String? = null,
+        fixNote: String = "",
     ): Boolean {
         if (!send(account, newId(), treeId, name, lat, lng, jpeg, extras, taken,
-                takenBasis = takenBasis, extraMonths = extraMonths, photoFrom = photoFrom)) return false
+                takenBasis = takenBasis, extraMonths = extraMonths, photoFrom = photoFrom, fixNote = fixNote)) return false
         return tick(account, treeId)
     }
 
@@ -353,7 +364,7 @@ object Collector {
     suspend fun saveDraft(account: Account, d: Draft, city: String?): Boolean {
         if (account.standIn) return true
         if (!send(account, d.id, null, d.name, d.lat, d.lng, d.jpeg, d.extras, d.taken, note = d.note, species = d.species,
-                age = d.age, girthCm = d.girthCm, takenBasis = d.takenBasis, extraMonths = d.extraMonths, photoFrom = d.photoFrom)) {
+                age = d.age, girthCm = d.girthCm, takenBasis = d.takenBasis, extraMonths = d.extraMonths, photoFrom = d.photoFrom, fixNote = d.fixNote)) {
             return false
         }
         val hint = String.format(Locale.ROOT, "%.5f, %.5f (%s)", d.lat, d.lng, d.fixNote)
@@ -361,7 +372,7 @@ object Collector {
         if (offered) {
             val uid = account.fresh()?.userId
             send(account, d.id, null, d.name, d.lat, d.lng, null, taken = d.taken, status = "sent", note = d.note,
-                species = d.species, age = d.age, girthCm = d.girthCm, takenBasis = d.takenBasis, storedPath = if (d.jpeg != null && uid != null) "$uid/${d.id}.jpg" else null)
+                species = d.species, age = d.age, girthCm = d.girthCm, takenBasis = d.takenBasis, fixNote = d.fixNote, storedPath = if (d.jpeg != null && uid != null) "$uid/${d.id}.jpg" else null)
         }
         return true
     }
@@ -377,7 +388,7 @@ object Collector {
     suspend fun saveUnsure(account: Account, d: Draft, city: String?, among: List<Pair<String, String>>): Boolean {
         if (account.standIn) return true
         if (!send(account, d.id, null, d.name, d.lat, d.lng, d.jpeg, d.extras, d.taken, note = d.note, species = d.species,
-                age = d.age, girthCm = d.girthCm, takenBasis = d.takenBasis, extraMonths = d.extraMonths, photoFrom = d.photoFrom)) {
+                age = d.age, girthCm = d.girthCm, takenBasis = d.takenBasis, extraMonths = d.extraMonths, photoFrom = d.photoFrom, fixNote = d.fixNote)) {
             return false
         }
         val hint = String.format(Locale.ROOT, "%.5f, %.5f (%s)", d.lat, d.lng, d.fixNote)

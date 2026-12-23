@@ -174,6 +174,14 @@ final class Sightings {
         /// Where the coordinate came from ("GPS, standing at the tree"), kept
         /// on a draft so the submission sent on Save can say it.
         var fixNote: String?
+        /// The kind of that place, one of three words: sent as `location_basis`
+        /// (supabase/sighting-location-basis.sql). Nil when it was never said.
+        var locationBasis: String? {
+            guard let note = fixNote else { return nil }
+            if note.hasPrefix("placed on the map") { return "placed" }
+            if note == CollectSheet.Fix.photo.note { return "photo" }
+            return note == CollectSheet.Fix.device.note ? "device" : nil
+        }
 
         /// When the account last took a copy of this, photograph and all.
         ///
@@ -1005,9 +1013,10 @@ final class Sightings {
                 date: Date = Date(), status: Status = .mine,
                 unsureOf: [String]? = nil, girthHugs: String? = nil,
                 place: String? = nil, sign: UIImage? = nil,
-                draft: Bool = false, fixNote: String? = nil,
+                draft: Bool = false,
                 extras: [UIImage] = [], extraMonths: [Int?] = [],
-                dateBasis: String? = nil, photoFrom: String? = nil) -> Sighting {
+                dateBasis: String? = nil, photoFrom: String? = nil,
+                fixNote: String? = nil) -> Sighting {
         let photoData = image.flatMap { Self.downsized($0) }
         // ONE PHOTOGRAPH IS SAVED ONCE (2026-12-03, a reader in Scarborough).
         // One tap on a tree of ours stored the same photograph as two trees

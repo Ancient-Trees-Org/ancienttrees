@@ -13,6 +13,16 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 session: the Brockwell Oak on its side, and what a location is worth
+
+- **The held photograph of the Brockwell Oak (lon_026) is in its gallery**, turned upright. Hidde asked whether an exact GPS made it another tree, and what the tilt meant. It is our oak: the broken stub in the fork and the low left limb match. Both looks had compared it lying down. The pin did not move.
+- **Android's camera saved a phone held sideways as portrait**: the app is locked to portrait and the camera read the screen's rotation. It follows the phone's sensor now (`heldRotation`).
+- **A rough or old position was filed as "GPS, standing at the tree"** in both apps: "approximate" location is a kilometre or more off on purpose, and the last known one can be hours old. Only a fix within 200 m and two minutes counts now. Android waits up to eight seconds for one; without it a tree of ours gets its own pin and a new tree asks for the pin. Of photographs sent for a tree of ours, 10 of 166 from Android and 35 of 1,171 others lay 500 m or more away.
+- **`location_basis`** on a sighting says device, photo or placed. The apps retry without it until it is pasted.
+- **The judge** turns a photograph upright first (`photo_checks.py --turn`), and an exact location with another tree is a new tree, never a hold (Hidde).
+- For Hidde: paste supabase/sighting-location-basis.sql in the Supabase SQL editor.
+- In the apps from their next builds.
+
 ## 2026-12-23 session: the privacy page caught up with the profile numbers and the Plus list
 
 - **Privacy page** (Hidde: "make sure that the compliance is caught up with the product"): names what the numbers page shows (countries, species, three oldest trees, the photograph with the most hearts, ambassador since) and the Plus list (what it keeps, why, how long). It also said a public profile is seen by signed-in people only; the profile page opens for anybody with the link, so it says that now. Finding `profile-numbers-page-not-on-privacy` closed.

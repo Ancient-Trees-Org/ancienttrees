@@ -99,6 +99,29 @@ def test_an_unmatched_trunk_goes_up_unless_its_place_speaks_against_it():
         assert "two different" in sp.same_tree_problem(verdict(**kw), OTHERS, (), near), "a no stays a hold"
 
 
+def test_our_own_pin_echoed_back_is_no_evidence():
+    base = {"city_slug": "x", "tree_id": "t", "latitude": 1.0, "longitude": 1.0, "distance_m": 2040}
+    assert sp.against(dict(base, location_kind="device")), "a real fix 2 km off speaks against it"
+    assert sp.against(dict(base, location_kind="placed")) is None
+
+
+def test_a_photograph_on_its_side_is_turned_before_anybody_compares():
+    """The Brockwell Oak, held as another tree while it lay down (2026-12-22)."""
+    from PIL import Image
+    import photo_checks
+    im = Image.new("RGB", (120, 160), "blue")
+    im.paste("green", (0, 0, 30, 160))  # the ground on the left edge
+    real = photo_checks.ledger
+    photo_checks.ledger = lambda: {"allowed": [{"rule": "turn", "photo": "abc", "clockwise": 270}]}
+    try:
+        up = photo_checks.upright(im, "out/sightings/ABC.jpg")
+        same = photo_checks.upright(im, "out/sightings/other.jpg")
+    finally:
+        photo_checks.ledger = real
+    assert up.size == (160, 120) and up.getpixel((80, 115)) == (0, 128, 0), "the ground is at the bottom"
+    assert same.size == (120, 160)
+
+
 def test_no_photo_on_the_page_needs_no_comparison():
     assert sp.same_tree_problem({"verdict": "approve"}, []) is None
 
@@ -112,5 +135,7 @@ if __name__ == "__main__":
         test_a_lead_that_shows_no_one_tree_compares_nothing()
         test_cannot_tell_is_only_for_a_hidden_trunk()
         test_an_unmatched_trunk_goes_up_unless_its_place_speaks_against_it()
+        test_our_own_pin_echoed_back_is_no_evidence()
+        test_a_photograph_on_its_side_is_turned_before_anybody_compares()
         test_no_photo_on_the_page_needs_no_comparison()
     print("test_same_trunk: ok")

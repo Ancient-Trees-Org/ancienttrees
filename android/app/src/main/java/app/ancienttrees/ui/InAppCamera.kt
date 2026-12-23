@@ -238,6 +238,20 @@ private fun CameraScreen(file: File, onDone: (Boolean) -> Unit) {
     }
 }
 
+/**
+ * Which way up the phone is held, from the sensor's degrees; null while it lies
+ * flat, when the last answer stands. The app is locked to portrait, so the screen's
+ * own rotation is always 0 and a phone held sideways saved a tree lying on its side
+ * (the Brockwell Oak, 2026-12-22). This is CameraX's own recipe for a locked screen.
+ */
+internal fun heldRotation(degrees: Int): Int? = when (degrees) {
+    in 45..134 -> android.view.Surface.ROTATION_270
+    in 135..224 -> android.view.Surface.ROTATION_180
+    in 225..314 -> android.view.Surface.ROTATION_90
+    in 0..44, in 315..359 -> android.view.Surface.ROTATION_0
+    else -> null
+}
+
 @Composable
 private fun Viewfinder(
     back: Boolean,
@@ -255,6 +269,16 @@ private fun Viewfinder(
     // The iPhone's system camera starts on Auto flash; so does this one.
     val capture = remember { ImageCapture.Builder().setCaptureMode(ImageCapture.CAPTURE_MODE_MINIMIZE_LATENCY).setFlashMode(ImageCapture.FLASH_MODE_AUTO).build() }
     var bound by remember { mutableStateOf(false) }
+
+    DisposableEffect(capture) {
+        val held = object : android.view.OrientationEventListener(context) {
+            override fun onOrientationChanged(orientation: Int) {
+                heldRotation(orientation)?.let { capture.targetRotation = it }
+            }
+        }
+        if (held.canDetectOrientation()) held.enable()
+        onDispose { held.disable() }
+    }
 
     DisposableEffect(back) {
         val future = ProcessCameraProvider.getInstance(context)
@@ -280,7 +304,6 @@ private fun Viewfinder(
         if (busy || !bound) return
         onBusy(true)
         Haptics.light(view)
-        capture.targetRotation = view.display?.rotation ?: android.view.Surface.ROTATION_0
         capture.takePicture(
             ImageCapture.OutputFileOptions.Builder(file).build(),
             ContextCompat.getMainExecutor(context),

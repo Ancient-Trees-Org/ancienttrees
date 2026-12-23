@@ -37,6 +37,9 @@ struct LocationState {
     /// The default is UNKNOWN: a view nobody gave the real value to must not
     /// believe it has a fix (the Dam square tree of 2026-10-01).
     var known: Bool = false
+    /// Precise and of this moment: only then is a camera shot filed where the
+    /// phone stands (LocationProvider.exact). Unknown means no, as above.
+    var exact: Bool = false
     /// Asked and refused, as opposed to not asked yet. The two need different
     /// buttons: a refusal can only be undone in Settings, while an unasked
     /// permission can still be asked right here.

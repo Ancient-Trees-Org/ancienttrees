@@ -32,6 +32,23 @@ class CollectRulesTest {
         assertEquals(CollectRules.Route.AskForThePin, CollectRules.route(false, true, false))
     }
 
+    // The Brockwell Oak, filed 2 km from its tree (2026-12-22): neither Android's
+    // "approximate" location nor an old last-known one is standing at the tree.
+    @Test fun onlyAPreciseFixOfThisMomentIsStandingThere() {
+        assertTrue(CollectRules.exact(12f, 1_000))
+        assertFalse(CollectRules.exact(2_000f, 1_000))
+        assertFalse(CollectRules.exact(12f, 60 * 60_000L))
+        assertFalse(CollectRules.exact(null, 1_000))
+    }
+
+    @Test fun theRowSaysWhereItsCoordinateCameFrom() {
+        assertEquals("device", CollectRules.basis(CollectRules.Fix.DEVICE.note))
+        assertEquals("photo", CollectRules.basis(CollectRules.Fix.PHOTO.note))
+        assertEquals("placed", CollectRules.basis(CollectRules.Fix.PLACED.note))
+        assertEquals("placed", CollectRules.basis("placed on the map by the reader"))
+        assertNull(CollectRules.basis(""))
+    }
+
     @Test fun nearbyIsFourHundredMetresNearestFirst() {
         assertEquals(listOf("m100", "m300"), CollectRules.nearby(lat, lng, listOf(km1, m300, m100)).map { it.id })
     }

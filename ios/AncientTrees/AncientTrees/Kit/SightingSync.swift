@@ -354,6 +354,7 @@ enum SightingSync {
         // taken_at is the moment a library photo without a date was picked,
         // so it is never filed as the photograph's season. Only when known.
         if let basis = sighting.dateBasis { row["taken_basis"] = basis }
+        if let place = sighting.locationBasis { row["location_basis"] = place }
         if !extrasStored.isEmpty, extraMonths.contains(where: { $0 != nil }) {
             row["extra_photo_months"] = extraMonths.map { $0 as Any? ?? NSNull() }
         }
@@ -382,6 +383,13 @@ enum SightingSync {
         // the sign is the least valuable thing in the row, never worth the tree.
         // The date's basis and the extras' months (2026-11-20) go first and
         // alone, so a database without them yet keeps every older field.
+        // Until supabase/sighting-location-basis.sql is pasted: first without
+        // that key alone, every other field kept.
+        if !landed, row["location_basis"] != nil {
+            row["location_basis"] = nil
+            landed = await Supa.post("/rest/v1/sightings?on_conflict=user_id,id",
+                                     token: s.accessToken, body: [row])
+        }
         if !landed, row["taken_basis"] != nil || row["extra_photo_months"] != nil {
             row["taken_basis"] = nil
             row["extra_photo_months"] = nil

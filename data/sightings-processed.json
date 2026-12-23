@@ -13102,12 +13102,6 @@
    "extras": 0,
    "pin_checked": "2026-12-22"
   },
-  "1ad5bd75-1571-4b87-a3f6-14f4e2c2d3c0": {
-   "outcome": "held",
-   "date": "2026-12-22",
-   "tree_id": "lon_026",
-   "reason": "doubt_location: a bare broad oak with a short massive trunk and broken stubs at its fork, inside a split-rail fence on a slope, sent for the Brockwell Oak; the file is turned on its side. Its location lies 2,040 m from our pin (earlier readers' fixes stood within 40 m), and neither my look nor the b"
-  },
   "7eeec7b9-8afa-4eb1-bfbd-742a9e0a8e05": {
    "outcome": "published",
    "date": "2026-12-22",
@@ -13181,6 +13175,18 @@
    "date": "2026-12-23",
    "tree_id": "lon_001",
    "reason": "Sent from apptest, our own UI-test account, named Demo, for the Totteridge Yew: the photograph shows a great camphor on a grassy mound with a small wooden shrine, a stone lantern and a wooden rail fence, not a hollow propped yew; the coordinate is the test phone's default point in Amsterdam. Test da"
+  },
+  "1ad5bd75-1571-4b87-a3f6-14f4e2c2d3c0": {
+   "outcome": "added",
+   "date": "2026-12-23",
+   "tree_id": "lon_026",
+   "city_slug": "london",
+   "file": "lon_026-the-brockwell-oak-1ad5bd75.jpg",
+   "reason": "The Brockwell Oak in winter, turned upright: the split stub in the fork and the low kinked limb on the left are the ones on our page. Hidde said yes on 2026-12-23. The coordinate 2 km off is the phone's rough or old position, not the tree's. Species seen: oak: short furrowed trunk, gnarled spreading",
+   "lat": 51.4297623,
+   "lon": -0.1055473,
+   "extras": 0,
+   "pin_checked": "2026-12-23"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

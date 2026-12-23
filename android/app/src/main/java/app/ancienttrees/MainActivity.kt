@@ -237,17 +237,21 @@ private fun share(context: Context, t: Tree, from: String = "map_card", message:
  */
 @SuppressLint("MissingPermission")
 @Composable
-private fun rememberFix(on: Boolean): Here? {
+private fun rememberFix(on: Boolean): app.ancienttrees.feed.LiveFix? {
     val context = LocalContext.current
-    var fix by remember { mutableStateOf<Here?>(null) }
-    DisposableEffect(on) {
+    var fix by remember { mutableStateOf<app.ancienttrees.feed.LiveFix?>(null) }
+    // Registered again on every return to the app: a phone gets no fixes behind another
+    // app, and one that then stands still would otherwise hear nothing new.
+    var visit by remember { mutableStateOf(0) }
+    androidx.lifecycle.compose.LifecycleEventEffect(androidx.lifecycle.Lifecycle.Event.ON_START) { visit++ }
+    DisposableEffect(on, visit) {
         val lm = context.getSystemService(Context.LOCATION_SERVICE) as? LocationManager
         if (!on || lm == null) return@DisposableEffect onDispose { }
         // An object, never a SAM lambda: before Android 11 LocationListener's
         // other callbacks are abstract, and the system calls onProviderDisabled
         // (AbstractMethodError on Android 9, build 5, 2026-12-05 and 12-06).
         val listener = object : LocationListener {
-            override fun onLocationChanged(l: android.location.Location) { fix = Here(l.latitude, l.longitude) }
+            override fun onLocationChanged(l: android.location.Location) { fix = l.live() }
             @Deprecated("Needed below Android 10")
             override fun onStatusChanged(provider: String?, status: Int, extras: android.os.Bundle?) {}
             override fun onProviderEnabled(provider: String) {}
@@ -265,7 +269,7 @@ private fun rememberFix(on: Boolean): Here? {
         val providers = wanted.filter { runCatching { lm.isProviderEnabled(it) }.getOrDefault(false) }
         (providers + LocationManager.PASSIVE_PROVIDER).mapNotNull { runCatching { lm.getLastKnownLocation(it) }.getOrNull() }
             .maxByOrNull { it.time }
-            ?.let { fix = Here(it.latitude, it.longitude) }
+            ?.let { fix = it.live() }
         for (p in providers) {
             runCatching { lm.requestLocationUpdates(p, 5_000L, 20f, listener, android.os.Looper.getMainLooper()) }
         }
@@ -273,6 +277,15 @@ private fun rememberFix(on: Boolean): Here? {
     }
     return fix
 }
+
+/** Its age counts from when it was measured, on the clock that never jumps. */
+private fun android.location.Location.live() = app.ancienttrees.feed.LiveFix(
+    Here(latitude, longitude),
+    app.ancienttrees.feed.CollectRules.exact(
+        if (hasAccuracy()) accuracy else null,
+        (android.os.SystemClock.elapsedRealtimeNanos() - elapsedRealtimeNanos) / 1_000_000,
+    ),
+)
 
 private val LOCATION = arrayOf(Manifest.permission.ACCESS_FINE_LOCATION, Manifest.permission.ACCESS_COARSE_LOCATION)
 
@@ -894,7 +907,8 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
 
     // WHERE YOU ARE: a live fix, kept up to date while the app is open, else
     // Dam square, the iPhone's first-launch-anywhere default (ContentView.origin).
-    val fix = rememberFix(granted && fixedAt == null)
+    val live = rememberFix(granted && fixedAt == null)
+    val fix = live?.here
     LaunchedEffect(fix) { fix?.let { here = it } }
     LaunchedEffect(granted, fix?.let { app.ancienttrees.account.Push.rough(it.lat, it.lng) }) {
         app.ancienttrees.account.Push.here(context, account, granted, fix?.let { it.lat to it.lng })
@@ -1770,6 +1784,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                     catalogue = cat,
                     origin = origin,
                     located = located,
+                    exact = fixedAt != null || live?.exact == true,
                     host = app.ancienttrees.ui.CollectHost(
                         account = account,
                         // Your own trees within 30 m lead the list (CollectSheet.swift).

@@ -148,6 +148,19 @@
     738,
     1258
    ]
+  },
+  {
+   "rule": "turn",
+   "photo": "1ad5bd75-1571-4b87-a3f6-14f4e2c2d3c0",
+   "why": "the grass and the fence stand on the left edge and the crown points right: the phone was held sideways",
+   "date": "2026-12-23",
+   "clockwise": 270
+  },
+  {
+   "rule": "far",
+   "photo": "1ad5bd75-1571-4b87-a3f6-14f4e2c2d3c0",
+   "why": "the broken stub in the fork, the low left limb and the fence are the Brockwell Oak's own; the coordinate is the phone's rough or old position",
+   "date": "2026-12-23"
   }
  ]
 }

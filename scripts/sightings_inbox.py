@@ -876,13 +876,13 @@ def main():
     select_cols = ["user_id", "id", "tree_id", "name", "note", "species", "age",
                    "girth_cm", "girth_hugs", "lat", "lng", "taken_at", "status",
                    "photo", "sign_photo", "extra_photos", "shared", "updated_at",
-                   "taken_basis", "extra_photo_months"]
+                   "taken_basis", "extra_photo_months", "location_basis"]
     query = ("/rest/v1/sightings?select=%s"
              "&or=(photo.not.is.null,extra_photos.not.is.null)&shared=eq.true&order=updated_at.asc,id.asc")
     try:
         rows = read_optional(query, select_cols,
                              ["girth_hugs", "sign_photo", "extra_photos",
-                              "taken_basis", "extra_photo_months"], "sightings")
+                              "taken_basis", "extra_photo_months", "location_basis"], "sightings")
     except urllib.error.HTTPError as e:
         print(f"sightings inbox: could not read sightings (HTTPError: {str(e)[:80]})")
         return 0
@@ -1036,7 +1036,7 @@ def main():
                     "latitude": row.get("lat"), "longitude": row.get("lng"),
                     # device | photo | placed | None: only the first two are a
                     # GPS fix (location_kind above, Hidde 2026-11-20).
-                    "location_kind": None if row.get("from_tip") else location_kind(sid),
+                    "location_kind": None if row.get("from_tip") else row.get("location_basis") or location_kind(sid),
                     # THE PLACE THEY TYPED, for a tip with no coordinate
                     # (2026-11-16: the Akaroa totara and the Kaštel Štafilić
                     # olive sat as "no coordinate or place name" for a day
@@ -1106,6 +1106,9 @@ def main():
             "sighting_id": sid, "user_id": people.ref(row["user_id"]),
             "tree_id": tid, "city_slug": t["slug"], "city": t["city"], "tree_name": t["name"],
             "match": how, "distance_m": dist, "mine": is_mine,
+            # device | photo | placed | None (older builds): "placed" is a finger or
+            # our own pin echoed back, no evidence of where the camera stood.
+            "location_kind": row.get("location_basis"),
             "current_photo": t["photo_status"], "current_source": t["photo_source"],
             # The tree as WE describe it, for the species and description
             # check. `species` below is the reader's own, optional, and often

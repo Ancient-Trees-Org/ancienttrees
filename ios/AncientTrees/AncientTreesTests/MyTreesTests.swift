@@ -443,6 +443,16 @@ struct APhotographNeverGetsAnInventedCoordinate {
                 "the default said known, so a sheet without the real value filed a tree at Dam square")
     }
 
+    /// A rough or old position is no fix (2026-12-23, a photograph filed 2 km
+    /// from the Brockwell Oak): Precise Location off answers kilometres out.
+    @Test func onlyAPreciseFixOfThisMomentIsStandingThere() {
+        #expect(LocationProvider.isExact(accuracy: 12, age: 1))
+        #expect(!LocationProvider.isExact(accuracy: 3000, age: 1))
+        #expect(!LocationProvider.isExact(accuracy: 12, age: 3600))
+        #expect(!LocationProvider.isExact(accuracy: -1, age: 1))
+        #expect(LocationState().exact == false)
+    }
+
     /// And the case it must not break: standing there with a real fix is still
     /// the whole point of the camera path, and asking for a pin there would be
     /// a question nobody should have to answer.

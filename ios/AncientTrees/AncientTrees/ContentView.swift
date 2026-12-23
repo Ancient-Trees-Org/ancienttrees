@@ -153,6 +153,7 @@ struct ContentView: View {
     /// amsterdam was"). appObjects carries it now, and the default is unknown.
     var locationState: LocationState {
         LocationState(known: location.coordinate != nil || debugOrigin != nil,
+                      exact: location.exact || debugOrigin != nil,
                       denied: location.status == .denied || location.status == .restricted,
                       allowed: location.status == .authorizedWhenInUse
                           || location.status == .authorizedAlways || debugOrigin != nil,
@@ -1416,6 +1417,16 @@ final class LocationProvider: NSObject, CLLocationManagerDelegate {
     nonisolated deinit {}  // no MainActor hop on the way out: SheetDragClock in BottomSheet.swift says why
     private let manager = CLLocationManager()
     var coordinate: (lat: Double, lng: Double)?
+    /// `coordinate` is precise and was measured while the app was open, so a
+    /// camera shot may be filed there. With Precise Location off iOS answers a
+    /// few kilometres out on purpose, and the first fix it hands over can be
+    /// an old one; both were filed as "GPS, standing at the tree" (found
+    /// 2026-12-23 through a photograph 2 km from the Brockwell Oak).
+    var exact = false
+
+    static func isExact(accuracy: Double, age: TimeInterval) -> Bool {
+        accuracy >= 0 && accuracy <= 200 && age <= 120
+    }
     /// Exposed so the app can tell the three cases apart: never asked, refused,
     /// and allowed. They want different screens, and until now nothing could
     /// distinguish them because nothing read the status at all.
@@ -1477,6 +1488,12 @@ final class LocationProvider: NSObject, CLLocationManagerDelegate {
     func locationManager(_ m: CLLocationManager, didUpdateLocations locs: [CLLocation]) {
         guard let l = locs.last else { return }
         let new = (lat: l.coordinate.latitude, lng: l.coordinate.longitude)
+        let good = Self.isExact(accuracy: l.horizontalAccuracy, age: -l.timestamp.timeIntervalSinceNow)
+        // A rough answer never replaces an exact one a few steps away.
+        if good != exact {
+            exact = good
+            coordinate = new
+        }
         if let old = coordinate, Geo.km(old, new) * 1000 < Self.minMove { return }
         coordinate = new
         UserDefaults.standard.set([new.lat, new.lng], forKey: Self.key)

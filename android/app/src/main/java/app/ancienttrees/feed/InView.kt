@@ -16,6 +16,12 @@ data class ViewBox(val south: Double, val west: Double, val north: Double, val e
 
 data class Here(val lat: Double, val lng: Double)
 
+/**
+ * The phone's position, and whether it may be called "standing at the tree":
+ * precise and of this moment ([CollectRules.exact]).
+ */
+data class LiveFix(val here: Here, val exact: Boolean)
+
 data class InView(val trees: List<Tree>, val total: Int)
 
 object Nearby {

@@ -172,6 +172,9 @@
     "sighting-photo-dates.sql": {
       "phrase": "the month each further photograph was taken"
     },
+    "sighting-location-basis.sql": {
+      "phrase": "the place you took it"
+    },
     "suggested-people.sql": {
       "phrase": "We may suggest a public profile"
     },

@@ -674,7 +674,7 @@ struct CollectSheet: View {
         taken = nil
         fromLibrary = false
         switch Self.route(cameraShot: true,
-                          locationKnown: location.known,
+                          locationKnown: location.exact,
                           photoHasCoordinate: false) {
         case .settle(let fix):
             settle(image, at: origin, fix: fix)
@@ -875,7 +875,7 @@ struct CollectSheet: View {
         let rec = sightings.record(treeId: t.id, name: t.name, lat: here.lat, lng: here.lng,
                                    image: image, date: dated.date, extras: extras,
                                    extraMonths: extraMonths, dateBasis: dated.basis,
-                                   photoFrom: photoFrom)
+                                   photoFrom: photoFrom, fixNote: fix.note)
         claimedId = rec.id
         sentPhotos = [image] + extras
         extras = []
@@ -1212,9 +1212,9 @@ struct CollectSheet: View {
                                  lat: here.lat, lng: here.lng, image: shot,
                                  date: dated.date,
                                  unsureOf: picks.map(\.id),
-                                 draft: true, fixNote: fix.note, extras: extras,
+                                 draft: true, extras: extras,
                                  extraMonths: extraMonths, dateBasis: dated.basis,
-                         photoFrom: photoFrom)
+                                 photoFrom: photoFrom, fixNote: fix.note)
         extras = []
         extraMonths = []
         shot = nil
@@ -1651,9 +1651,9 @@ struct CollectSheet: View {
                                  name: Sightings.fallbackName(species: nil, place: place),
                                  lat: here.lat, lng: here.lng, image: shot,
                                  date: dated.date, place: place,
-                                 draft: true, fixNote: fix.note, extras: extras,
+                                 draft: true, extras: extras,
                                  extraMonths: extraMonths, dateBasis: dated.basis,
-                         photoFrom: photoFrom)
+                                 photoFrom: photoFrom, fixNote: fix.note)
         extras = []
         extraMonths = []
         shot = nil

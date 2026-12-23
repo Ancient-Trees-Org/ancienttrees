@@ -182,7 +182,7 @@ def to_lead(entry, reason, today):
         "age": None, "girth_cm": entry.get("girth_cm"), "girth_hugs": entry.get("girth_hugs"),
         "note": entry.get("note") or "",
         "latitude": entry.get("latitude"), "longitude": entry.get("longitude"),
-        "near": entry.get("city"),
+        "near": entry.get("city"), "location_kind": entry.get("location_kind"),
         # Coded: the queue carries the raw storage path, whose first part is
         # the account id, and this file is public (qa's reader-traces check
         # stopped the push on four of these, 2026-11-17).
@@ -390,14 +390,13 @@ def write_image(src, dest):
     if problem:
         raise photo_checks.NeedsALook(problem)
     try:
-        from PIL import Image, ImageOps
+        from PIL import Image
     except ImportError:
         raise RuntimeError(
             "Pillow is not installed, and a reader's photograph must be rotated "
             "upright before it ships (qa refuses a self-hosted file whose EXIF "
             "tag would turn it again). Run: pip install pillow")
-    im = Image.open(src)
-    im = ImageOps.exif_transpose(im)
+    im = photo_checks.upright(Image.open(src), src)
     if im.mode not in ("RGB",):
         im = im.convert("RGB")
     # The phone's album round the photograph (its buttons, its row of
@@ -1081,7 +1080,7 @@ def _sheet(tiles, out):
     for i, (label, path) in enumerate(tiles):
         x, y = (i % cols) * size, (i // cols) * (size + bar)
         with Image.open(path) as im:
-            im = ImageOps.contain(ImageOps.exif_transpose(im).convert("RGB"), (size - 10, size - 10))
+            im = ImageOps.contain(photo_checks.upright(im, path).convert("RGB"), (size - 10, size - 10))
         draw.text((x + 8, y + 8), label, fill="black")
         sheet.paste(im, (x + 5, y + bar))
     os.makedirs(os.path.dirname(out), exist_ok=True)
@@ -1156,6 +1155,8 @@ def against(entry):
     d = entry.get("distance_m")
     if entry.get("latitude") is None or d is None:
         return None
+    if entry.get("location_kind") == "placed":
+        return None  # a finger on the map or our own pin echoed back, not where the camera stood
     path = os.path.join(ROOT, "data", "cities", f"{entry.get('city_slug')}.json")
     tree = next((t for t in load(path, {}).get("trees", []) if t.get("id") == entry.get("tree_id")), {})
     reach = READER_PIN_MAX_M if tree.get("location_precision") == "approximate" else SAME_SPOT_M

@@ -37,6 +37,26 @@ object CollectRules {
         PLACED("placed on the map by hand"),
     }
 
+    /**
+     * May this position be filed as where somebody stood? Android's "approximate"
+     * location is off by a kilometre or two on purpose, and the last known one can be
+     * hours old; both were filed as "GPS, standing at the tree" (the Brockwell Oak, 2 km
+     * from its tree, 2026-12-22). Such a position still opens the map in the right area.
+     */
+    fun exact(accuracyMetres: Float?, ageMillis: Long): Boolean =
+        accuracyMetres != null && accuracyMetres <= EXACT_METRES && ageMillis <= EXACT_AGE_MS
+
+    const val EXACT_METRES = 200f
+    const val EXACT_AGE_MS = 2 * 60_000L
+
+    /** The three words of `location_basis` (supabase/sighting-location-basis.sql), from a [Fix] note. */
+    fun basis(note: String): String? = when {
+        note.startsWith("placed on the map") -> "placed"
+        note == Fix.PHOTO.note -> "photo"
+        note == Fix.DEVICE.note -> "device"
+        else -> null
+    }
+
     /** CollectSheet.Route: a coordinate we may stand behind, or the pin step. */
     sealed class Route {
         data class Settle(val fix: Fix) : Route()
