@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 reader judge: both Villa Revoltella pines in Trieste have their first photograph
+
+- **Trieste, tri_011 and tri_012:** one reader sent photographs of the park's two protected Aleppo pines from the app. Neither tree had a photograph before. tri_011 is a big leaning pine with an information board at its foot. tri_012 is a massive trunk with the region's monumental-tree tag wired round it. Both photos went live as the lead.
+- Both photos carry the same coordinate, about 3 km north of the park, to 13 decimals. They come from an older build with no `location_kind`, so the coordinate is a stale phone position and not where the photos were taken. The far rule was allowed for each with `photo_checks.py --allow far`, and the confirmed register pins were left as they were. Neither page had a photograph to compare with, so no blind look was needed. The tag on tri_012 is too blurred to read, so nothing was taken from it.
+- Nothing else was waiting: no copyright notices, reports, note checks, readers' edits, feedback, notes or tips. The 12 leads at `lead` are our own account's (`mine`) and were left alone as before. `reader_backlog.py --unjudged` was empty at the start and at the end. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-23 reader judge: three readers' trees live, two new places (Volta Reno, Warwick)
 
 - **Volta Reno, north of Bologna (new place, two trees, sent by the reader behind Bentivoglio and Ferrara):** vre_001 *The Plane of San Donnino*, a tall London plane beside the oratory that stands far above the chapel and is about 3.5 m round by the reader's measure. vre_002 *The Oak Avenue of Via Lame* is two kilometres of pedunculate oaks running towards Savignano di Piano. The reader says they were replanted about 50 years ago in place of a centuries-old avenue. The avenue went live as one ensemble because the double row across the open plain is the reason to go. Both pins were placed by hand, so both are approximate. Each tree has 4 photographs.

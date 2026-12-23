@@ -13245,6 +13245,30 @@
   "325df70b-f50c-4b6c-9db6-52f70390d362": {
    "outcome": "published",
    "date": "2026-12-23"
+  },
+  "bccfa82a-85f3-43de-a5bb-52b17a015c81": {
+   "outcome": "published",
+   "date": "2026-12-23",
+   "tree_id": "tri_011",
+   "city_slug": "trieste",
+   "file": "tri_011-the-aleppo-pine-of-villa-revoltella.jpg",
+   "reason": "A big old pine in Villa Revoltella's park in daylight: long leaning trunk with deeply furrowed reddish bark, open long-needled crown, a park bench and an information board on a stand at its foot. Closes a gap: the page had no photograph. Species seen: pine: long needles in tufts, open irregular crow",
+   "lat": 45.6708380557573,
+   "lon": 13.822328141034,
+   "extras": 0,
+   "pin_checked": "2026-12-23"
+  },
+  "09a17a38-6cfb-4129-b14b-daed101d8af3": {
+   "outcome": "published",
+   "date": "2026-12-23",
+   "tree_id": "tri_012",
+   "city_slug": "trieste",
+   "file": "tri_012-the-second-aleppo-pine-of-villa-revoltella.jpg",
+   "reason": "A massive straight pine trunk on a lawn beside a gravel path in Villa Revoltella's park, with the region's monumental-tree tag wired round the trunk and a small green label below it; tall pine crown above. Closes a gap: the page had no photograph. Species seen: pine: long-needled tufts on horizontal",
+   "lat": 45.6708380557573,
+   "lon": 13.822328141034,
+   "extras": 0,
+   "pin_checked": "2026-12-23"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

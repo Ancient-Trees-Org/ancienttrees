@@ -5221,6 +5221,30 @@
      "mailed": "2026-12-23"
     }
    ]
+  },
+  "p_ef0ae91affd85e51cfd936c8": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "bccfa82a-85f3-43de-a5bb-52b17a015c81",
+     "tree_id": "tri_011",
+     "tree_name": "The Aleppo Pine of Villa Revoltella",
+     "city": "Trieste",
+     "city_slug": "trieste",
+     "display_name": null,
+     "live": "2026-12-23"
+    },
+    {
+     "sighting_id": "09a17a38-6cfb-4129-b14b-daed101d8af3",
+     "tree_id": "tri_012",
+     "tree_name": "The Second Aleppo Pine of Villa Revoltella",
+     "city": "Trieste",
+     "city_slug": "trieste",
+     "display_name": null,
+     "live": "2026-12-23"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

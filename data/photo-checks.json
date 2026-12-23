@@ -161,6 +161,18 @@
    "photo": "1ad5bd75-1571-4b87-a3f6-14f4e2c2d3c0",
    "why": "the broken stub in the fork, the low left limb and the fence are the Brockwell Oak's own; the coordinate is the phone's rough or old position",
    "date": "2026-12-23"
+  },
+  {
+   "rule": "far",
+   "photo": "bccfa82a-85f3-43de-a5bb-52b17a015c81",
+   "why": "both photos carry one identical coordinate to 13 decimals from an older build without location_kind, so a stale phone position; the picture shows a big tagged pine with its information board in a formal villa park, matching the park's two registered Aleppo pines the reader picked",
+   "date": "2026-12-23"
+  },
+  {
+   "rule": "far",
+   "photo": "09a17a38-6cfb-4129-b14b-daed101d8af3",
+   "why": "both photos carry one identical coordinate to 13 decimals from an older build without location_kind, so a stale phone position; the picture shows a big pine wearing the region's monumental-tree tag on a villa park lawn, matching the park's two registered Aleppo pines the reader picked",
+   "date": "2026-12-23"
   }
  ]
 }
