@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 reader judge: one app tree whose photograph had not arrived yet
+
+- **Two old cypresses at Vipolže manor (Goriška Brda, Slovenia)**, tip 2946, sent from the app at 14:50 UTC with a pin placed by hand. Three minutes later its sighting and photograph were still not on the server (probably still uploading), so it was not judged blind: filed as a lead in data/leads/vipolze.json with verdict `lead`. When the sighting arrives, the intake files it again and the next judge decides it from the photograph under the closed list.
+- Nothing else was waiting: no copyright notices, reports, note checks, readers' edits or feedback. The one other open lead is our own test account's Baarn conifer (826d4628, `mine`), left for Hidde as before.
+- `reader_backlog.py --unjudged`: empty at the start and at the end.
+
 ## 2026-12-23 session: the old copy of the website, read through once
 
 Hidde: "ik zag best veel rare copy op de website", then "Zet maar live" on the list, then "ik vond de sources pagina ook rare dingen hebben".

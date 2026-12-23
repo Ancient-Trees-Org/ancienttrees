@@ -1,0 +1,21 @@
+{
+  "leads": [
+    {
+      "name": "Two old cypresses at Vipolže manor, reader tip #2946",
+      "species": "Cypress (Cupressus sp.)",
+      "location": {
+        "address": "Vipolže manor (Vila Vipolže), Vipolže, Goriška Brda, Slovenia",
+        "latitude": 45.97166,
+        "longitude": 13.53798,
+        "neighbourhood": "Vipolže, Goriška Brda"
+      },
+      "location_precision": "approximate",
+      "pin_source": "reader's hand-placed pin (submissions row 2946)",
+      "reason": "Reader tree sent from the app 2026-12-23 14:50 UTC (submissions row 2946, sighting 51D34C55), pin placed by hand beside the Renaissance villa at Vipolže. The reader describes two very old cypresses on the villa's right-hand side and says nothing is known of their age. The sighting and its photograph had not reached the database when the reader judge looked at 14:53 (likely still uploading), so it was not judged blind. When the sighting arrives the intake files it again and it is judged under the closed list.",
+      "status": "lead",
+      "needs_verification": true,
+      "sighting_id": "51d34c55-5c1e-40f5-9362-0389de32d10a"
+    }
+  ],
+  "blocked": []
+}

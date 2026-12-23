@@ -200,6 +200,21 @@
    "agreed": null
   },
   {
+   "id": "tip:2946",
+   "seen": "2026-12-23",
+   "kind": "a tip without a photograph",
+   "tree": "51D34C55-5C1E-40F5-9362-0389DE32D10A",
+   "city": "",
+   "species": null,
+   "photo": null,
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "verdict": "lead",
+   "reason": "App tree at Vipolze manor, Goriska Brda, sent 14:50 UTC with a hand-placed pin; its sighting and photograph were not on the server three minutes later (still uploading). Filed in data/leads/vipolze.json and judged from the photograph when the sighting arrives through the intake, never blind.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:0778f333-2d93-47cd-86b5-0de96aeb796c",
    "seen": "2026-12-22",
    "kind": "a tree we do not map",
