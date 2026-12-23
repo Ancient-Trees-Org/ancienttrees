@@ -212,7 +212,7 @@ def parse(dump):
             continue
         if line.startswith("SWEEP>>>"):
             if current:
-                screens.append(drop_scaled_background(under_root(link(current))))
+                screens.append(drop_scaled_background(drop_pushed_away_page(under_root(link(current)))))
             current = None
             continue
         if current is None:
@@ -277,6 +277,26 @@ def drop_scaled_background(screen):
     return screen
 
 
+def drop_pushed_away_page(screen):
+    """Throw away the page a push slid aside (iOS 18, 2026-12-23).
+
+    UIKit parks the page underneath 30 per cent of the width off the left edge.
+    iOS 26 leaves it out of the tree, iOS 18 keeps it, so Settings under
+    Notifications was read as 80 things hanging off the left edge. A whole page
+    parked at exactly that place goes with all it holds; a card of ours that
+    hangs off the edge is not as wide and as tall as the screen."""
+    W, H = screen["w"], screen["h"]
+    doomed = set()
+    for el in screen["els"]:
+        if (id(el.parent) in doomed or (W > 0 and abs(el.x + 0.3 * W) <= 1.5
+                                        and abs(el.w - W) <= 1 and el.h >= 0.9 * H)):
+            doomed.add(id(el))
+    kept = [e for e in screen["els"] if id(e) not in doomed]
+    if kept:
+        screen["els"] = kept
+    return screen
+
+
 def under_root(screen):
     """Keep only the elements under the screen's named root, when it has one.
 
@@ -331,25 +351,35 @@ def link(screen):
 SHELF_PAGES = {"explore"}
 
 
+# UISwitch as iOS 26 and as iOS 18 draw it.
+NATIVE_SWITCH = ((63, 28), (51, 31))
+
+
 def apples_switches(screen):
-    """UISWITCH IS 63 BY 28 AND CANNOT BE MADE TALLER (2026-12-22), as the
-    segmented control's 32 (check). SwiftUI's Toggle reports a second Switch
-    around the words and the switch, the same height when the words are one
-    line; that one's ends are the glyph's and the switch's, not a margin. A
-    switch of any other size is ours and still judged. Returns their ids."""
+    """UISWITCH HAS ONE SIZE AND CANNOT BE MADE TALLER (2026-12-22): 63 by 28 on
+    iOS 26, 51 by 31 on iOS 18, as the segmented control's 32 (check). A switch
+    of any other size is ours and still judged.
+
+    SwiftUI's Toggle reports a second Switch around the words and the switch.
+    Its ends are the glyph's and the switch's, never a margin; its height is
+    Apple's only when the words are one line. Returns (ids free of the size
+    rule, ids free of the edge rule)."""
     scale = screen.get("scale", 1.0)
-    found = set()
+    size, edge = set(), set()
     for el in screen["els"]:
         # At full size too: a wall drawn over a scaled-down sheet is not scaled.
-        if el.type == "Switch" and any(abs(el.w - 63 * k) <= 1 and abs(el.h - 28 * k) <= 1
-                                       for k in (scale, 1.0)):
-            found.add(id(el))
+        if el.type == "Switch" and any(abs(el.w - w * k) <= 1 and abs(el.h - h * k) <= 1
+                                       for w, h in NATIVE_SWITCH for k in (scale, 1.0)):
+            size.add(id(el))
+            edge.add(id(el))
             row = el.parent
             while row is not None and row.type != "Switch":
                 row = row.parent
-            if row is not None and abs(row.h - el.h) <= 1:
-                found.add(id(row))
-    return found
+            if row is not None:
+                edge.add(id(row))
+                if abs(row.h - el.h) <= 1:
+                    size.add(id(row))
+    return size, edge
 
 
 def in_shelf(el):
@@ -489,7 +519,7 @@ def check(screen, large=False):
     findings = []
     W = screen["w"]
     mark_shelves(screen)
-    switches = apples_switches(screen)
+    switches, _ = apples_switches(screen)
     els = screen["els"]
     # The floating bar, by the identifiers its own items carry. It is drawn
     # over every page, so anything it covers is unusable however well laid out.
@@ -800,7 +830,7 @@ def edge_drift(screen, els, side):
     # Leading edges. Only real content: something with width, on screen, and of
     # a type a reader can actually see.
     lefts = collections.defaultdict(list)
-    switches = apples_switches(screen)
+    _, switches = apples_switches(screen)
     for el in els:
         if id(el) in switches:
             continue

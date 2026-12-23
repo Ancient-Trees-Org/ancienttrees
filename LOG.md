@@ -20,6 +20,8 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - **The small-phone fit check** built in /tmp/dd, which macOS clears after three days, so it "did not build". Its own folder now. Apple's switch (63 by 28) is no finding, a small switch of ours still is (`test_appfit_switch.py`).
 - **The ambassador walk** tapped the tab bar on the SE: XCUITest calls a row behind the floating bar hittable. It scrolls clear first.
 - **ButtonWalk** leaves "Tell me when it's here" alone signed in: a made-up session cannot join the list.
+- **GitHub's look jobs were red on the same switches**, plus iOS 18: a switch is 51 by 31 there, and iOS 18 keeps the page under a push in the tree, parked 30 per cent off the left (`drop_pushed_away_page`). Here now 0 findings on iOS 18.6, the largest text and 26.5. GitHub also had no Mac for `test` three times that night, so its iPhone check was still red at 03:00 and release.py waits for it.
+- Known and left: `-notifications` and `-privacy` open a pushed page through LaunchSheet, which only recognises sheets and so pushes again and again. Tests only; a tap pushes once.
 - `release_check.py --stage` walks use the last build: after changing a test, run `--stage ios-build` first.
 - **Waits for Hidde**: without signal "Tell me when it's here" does nothing and says nothing, on both phones.
 
