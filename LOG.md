@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 night run, fourth attempt: nothing workable
+
+- Pulled, no claims, READY 0, passcheck --pending holds only stale or duplicate-id files, own research paused. Reader backlog clean. Only red: the iOS scheduled run (runner/PushWalk flake, needs the simulator) and the Perth count bug (waits on the reader). Shipped nothing.
+
 ## 2026-12-23 night run, third attempt: photos vendored, nothing else workable
 
 - Claims none, READY 0, own research paused, 470 awaiting-a-writer are stale (see below). Vendored the 3 photographs missing from our domain (manifest plus -500 copies; ulh_001 could not be downscaled, left for photos.yml). The one open reader bug (Perth count) waits on the reader's confirmation. Nothing shipped in trees.
