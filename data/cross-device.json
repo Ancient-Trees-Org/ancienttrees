@@ -19,6 +19,11 @@
       "why": "Hearts and ticks. Tables saves and visited, merged as a union by CloudSync on launch and on sign-in; the website reads the same two tables.",
       "off": "Saved.forgetLocally(), called by ContentView.forgetIfSignedOut() at launch. It empties this phone only; the saves and visited tables keep the collection."
     },
+    "file:LargePhotos.swift": {
+      "verdict": "account",
+      "why": "The 3,000 pixel copy of a photograph (Hidde, 2026-12-23), on the phone only until wifi has taken it to the account's own folder in the private bucket sightings-large (supabase/large-photos.sql). FILE STORE: Application Support/large-photos, kept out of the phone's own backup.",
+      "off": "LargePhotos.forget(), called by Sightings.forgetLocally() for every tree the account holds; one the account has not got yet waits with its tree. Removing the tree removes both copies."
+    },
     "file:Sightings.swift": {
       "verdict": "account",
       "why": "The trees you added and every photograph you took, including one taken while ticking off a tree of ours. Table sightings plus the private sightings bucket, pushed by SightingSync on every change and on launch. FILE STORE rather than UserDefaults: Documents/sightings, found by the file-store scan.",

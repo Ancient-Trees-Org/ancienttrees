@@ -1165,7 +1165,7 @@ struct ContentView: View {
         }
         // A launch with no signal reads nothing; coming back to the app with
         // one tries again, once, if the profile never arrived.
-        .task { await AppSwitches.shared.refresh(); await Push.shared.refresh(account) }
+        .task { await AppSwitches.shared.refresh(); await Push.shared.refresh(account); await LargePhotos.shared.refresh(account, sightings) }
         .onChange(of: scenePhase) { _, phase in
             // On screen or not, for the unclean-exit count (Kit/ExitWatch.swift).
             if phase == .active { ExitWatch.foreground() }
@@ -1174,7 +1174,7 @@ struct ContentView: View {
             if phase == .active { HangWatch.resume() }
             if phase == .background { HangWatch.pause() }
             // Switches from the server, at every return (Kit/AppSwitches.swift).
-            if phase == .active { Task { await AppSwitches.shared.refresh(); await Push.shared.refresh(account) } }
+            if phase == .active { Task { await AppSwitches.shared.refresh(); await Push.shared.refresh(account); await LargePhotos.shared.refresh(account, sightings) } }
             if phase == .active, account.isSignedIn, !profiles.meLoaded {
                 Task { await reloadTheAccount() }
             }

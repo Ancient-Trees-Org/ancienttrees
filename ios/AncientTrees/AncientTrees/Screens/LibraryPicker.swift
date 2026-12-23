@@ -202,15 +202,18 @@ struct LibrarySheet: UIViewControllerRepresentable {
                 return
             }
             let rest = Array(results.dropFirst())
+            // 2400 is what Sightings keeps (1600) with room to spare; an account
+            // that keeps a large copy too needs the pixels for it.
+            let side = LargePhotos.shared.on ? Int(LargePhotos.maxPixel) : 2400
             Task {
-                var picked = await Self.read(result)
+                var picked = await Self.read(result, side: side)
                 // One at a time rather than in parallel: each is a decode of
                 // a large file, and running four at once is the memory spike
                 // this file exists to avoid.
                 var more: [UIImage] = []
                 var dates: [Date?] = []
                 for r in rest {
-                    if let p = await Self.read(r) {
+                    if let p = await Self.read(r, side: side) {
                         more.append(p.image)
                         dates.append(p.taken)
                     }
@@ -223,8 +226,8 @@ struct LibrarySheet: UIViewControllerRepresentable {
             }
         }
 
-        static func read(_ result: PHPickerResult) async -> Picked? {
-            let file = await fileContents(result.itemProvider)
+        static func read(_ result: PHPickerResult, side: Int) async -> Picked? {
+            let file = await fileContents(result.itemProvider, side: side)
             var image = file.image
             if image == nil { image = await loadImage(result.itemProvider) }
             guard let image else { return nil }
@@ -264,10 +267,9 @@ struct LibrarySheet: UIViewControllerRepresentable {
         /// The file's own metadata block AND the picture, downsampled while
         /// it is decoded, from one read of the file. Done inside the closure
         /// because loadFileRepresentation deletes its file the moment the
-        /// closure returns. 2400 pixels is what Sightings keeps at most
-        /// (1600) with room to spare, and decoding straight to that size
+        /// closure returns. Decoding straight to `side` pixels
         /// never holds the full bitmap in memory.
-        private static func fileContents(_ provider: NSItemProvider) async
+        private static func fileContents(_ provider: NSItemProvider, side: Int) async
             -> (image: UIImage?, properties: [CFString: Any]) {
             await withCheckedContinuation { cont in
                 _ = provider.loadFileRepresentation(forTypeIdentifier: UTType.image.identifier) { url, _ in
@@ -280,7 +282,7 @@ struct LibrarySheet: UIViewControllerRepresentable {
                         kCGImageSourceCreateThumbnailFromImageAlways: true,
                         kCGImageSourceCreateThumbnailWithTransform: true,
                         kCGImageSourceShouldCacheImmediately: true,
-                        kCGImageSourceThumbnailMaxPixelSize: 2400,
+                        kCGImageSourceThumbnailMaxPixelSize: side,
                     ]
                     let cg = CGImageSourceCreateThumbnailAtIndex(src, 0, opts as CFDictionary)
                     cont.resume(returning: (cg.map { UIImage(cgImage: $0) }, props))
