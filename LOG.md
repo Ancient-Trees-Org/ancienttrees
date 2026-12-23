@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 session: notifications about people switched on for everybody
+
+- **On Hidde's word** ("de sociale pushmeldingen kunnen gewoon aan toch voor iedereen sws?"): `push` true, `push_share` 100. Trees nearby stay with our own accounts (`push_trees_share` 0). The store builds of today do not know the switch, so people get it with the next version.
+- **In English for everybody** ("engels dan"): `push_langs` in data/app-switches.json, read by push_send.py people_lang; the words are ready in eight languages.
+- **Still to do before the Android build goes out**: see one real notification arrive through Google.
+
 ## 2026-12-23 session: the Android start no longer builds the map behind the sign-in wall (for build 17)
 
 - **Why**: Hidde, on Play's 11.93% of visits with too many frozen frames: "zet alles klaar". The 12-22 change (the cover's photograph) was only part of it.

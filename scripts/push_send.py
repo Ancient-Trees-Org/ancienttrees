@@ -594,6 +594,15 @@ def tree_langs():
         return set(json.load(fh).get("push_trees_langs") or ["en"])
 
 
+def people_lang(lang):
+    """The language of a message about people: the phone's own if it is in "push_langs"
+    (data/app-switches.json), else English (Hidde, 2026-12-23: "engels dan"). The words are
+    ready in all eight; a language joins by adding it to the switch."""
+    with open(os.path.join(ROOT, "data", "app-switches.json"), encoding="utf-8") as fh:
+        langs = json.load(fh).get("push_langs") or ["en"]
+    return lang if push_trees.short(lang) in langs else "en"
+
+
 def trees_share():
     """How many accounts in a hundred hear about trees, apart from the messages about people (Hidde, 2026-12-22:
     "de standaard social berichten voor iedereen live zetten maar mss deze boom dingen eerst testen")."""
@@ -688,7 +697,7 @@ def main(argv):
             # Drawn by chance per message, never per tree or kind, or the tree is measured and not the form.
             form = ("ask" if random.random() < ask else "plain") if it[0] == "nearby" else ""
             for p in (hears if it[0] == "nearby" else phones[u]) if really else ():
-                m = message(it, p["lang"], names, miles.get(u, miles_here(p["tz"])), form)
+                m = message(it, p["lang"] if it[0] == "nearby" else people_lang(p["lang"]), names, miles.get(u, miles_here(p["tz"])), form)
                 if not m:  # a tree without words in this language
                     continue
                 answer = by[p["platform"]](p["token"], m)
