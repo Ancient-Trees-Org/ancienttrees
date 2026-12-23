@@ -13211,6 +13211,18 @@
    "date": "2026-12-23",
    "tree_id": "lon_001",
    "reason": "Sent from our own UI-test account (name Demo) for the Totteridge Yew: the photograph shows a tall broadleaf evergreen, camphor-like, with one massive trunk on a fenced grassy mound, not the low multi-stemmed churchyard yew. The coordinate is the test phone's default point in Amsterdam, 358 km from t"
+  },
+  "1278ee8d-737b-47c1-a105-1ae066b85e03": {
+   "outcome": "added",
+   "date": "2026-12-23",
+   "tree_id": "lon_016",
+   "city_slug": "london",
+   "file": "lon_016-the-great-plane-of-brunswick-square-1278ee8d.jpg",
+   "reason": "A large London plane in winter, bare, filling the frame: a burred, swollen lower trunk that forks low into several pale upright stems with long limbs sweeping down to the ground, taken 20 m from our pin in Brunswick Square. Our lead shows the same broad plane in autumn leaf from across the lawn with",
+   "lat": 51.5241616666667,
+   "lon": -0.1221805,
+   "extras": 0,
+   "pin_checked": "2026-12-23"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

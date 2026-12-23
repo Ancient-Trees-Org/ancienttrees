@@ -153,6 +153,28 @@
    "agreed": null
   },
   {
+   "id": "sight:1278ee8d-737b-47c1-a105-1ae066b85e03",
+   "seen": "2026-12-23",
+   "kind": "photo of a tree we map",
+   "tree": "The Great Plane of Brunswick Square",
+   "city": "London",
+   "species": "London Plane (Platanus x acerifolia)",
+   "photo": "out/sightings/1278ee8d-737b-47c1-a105-1ae066b85e03.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 20,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about London Plane (Platanus x acerifolia)"
+   },
+   "verdict": "publish",
+   "reason": "A reader's winter photograph of the Brunswick Square plane, 20 m from our pin, same broad old plane; its burred low-forked trunk cannot be matched against our leafy lead, nothing speaks against it, so it went into the gallery behind the lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:0778f333-2d93-47cd-86b5-0de96aeb796c",
    "seen": "2026-12-22",
    "kind": "a tree we do not map",

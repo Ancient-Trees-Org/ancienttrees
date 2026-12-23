@@ -855,7 +855,23 @@
       },
       "curation_status": "ai_generated",
       "location_precision": "confirmed",
-      "how_to_recognise": "You can recognise it by the information board beside it and by its size, the one very large plane in a small square. It stands in Brunswick Square Gardens in Bloomsbury, with the Foundling Museum on the far side."
+      "how_to_recognise": "You can recognise it by the information board beside it and by its size, the one very large plane in a small square. It stands in Brunswick Square Gardens in Bloomsbury, with the Foundling Museum on the far side.",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/lon_016-the-great-plane-of-brunswick-square-1278ee8d.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "season_seen": "bare",
+          "source": "contributor",
+          "contributor_user_id": "p_6da244712fa5d084370b3b7e",
+          "sighting_id": "1278ee8d-737b-47c1-a105-1ae066b85e03",
+          "note": "Photographed by a reader and sent through the app (2026-12-23); a viewing pass approved it on 2026-12-23: A large London plane in winter, bare, filling the frame: a burred, swollen lower trunk that forks low into several pale upright stems with long limbs sweeping down to the ground, taken 20 m from our pin in Brunswick Square. Our lead shows the same broad plane in autumn leaf from across the lawn with its trunk hidden, so the trunk cannot be matched; nothing speaks against it. It goes in the gallery behind the whole-tree lead in leaf. Species seen: plane: mottled pale flaking bark, round seed balls hanging in the bare crown, broad spreading habit. Fits the description: one very large plane with a massive old trunk, standing alone in a small grassed square with railings and buildings behind. Beside the photographs on the page: New: bare winter view close in, burred low-forked trunk, limbs down to the ground. Old: the same broad, very large plane in autumn leaf from across a lawn behind a low fence, trunk mostly hidden by the crown. Same size and habit, same square setting, 20 m from our pin; no fork or burr visible in ours to match, and no conflict... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "lon_017",

@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 reader judge: a winter photograph of the Brunswick Square plane into its gallery
+
+- **Live**: a reader's bare-winter photograph of The Great Plane of Brunswick Square (London, lon_016) is in the tree's gallery behind the autumn lead. Taken 20 m from our pin; same broad old plane, but our lead hides the trunk, so neither look could match a fork (blind look: cannot tell, nothing against). Season filed as bare.
+- Nothing else waited: no copyright notices, reports, note checks, edits, feedback or tips. `reader_backlog.py --unjudged` empty at start and end.
+- The 12 `lead` rows without a hold in data/leads/_sightings.json are September and October owner-account and pre-closed-list rows that earlier runs also left; not a reader waiting, untouched.
+
 ## 2026-12-23 session: a large copy of each photograph, step 1 and 2 of 4 (iPhone, our own accounts only)
 
 - **Why**: we keep 1,600 pixels and throw the rest away. Hidde: "gewoon voor de toekomst van het product ... het is toch wel zonde als ze worden verkleind", then "Ja, in stappen".
