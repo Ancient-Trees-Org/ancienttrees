@@ -23,7 +23,7 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - The reader judge had filed the tip from feedback 2955 as a lead for want of a source, a pin and a photograph. All three existed: Kyoto City's natural-monument page and ward leaflet (26.1 m, 5.94 m round, five trees), OpenStreetMap's five camphors tagged as city monument with this one named, and two Commons photographs with a clean licence. Kyoto is 23 trees; its FAQ and the Japanese page count along.
 - The best-looking Commons photograph (CC BY 2.5) was refused by qa on the old-licence rule and replaced by one under CC BY-SA 4.0, with a public-domain one in the strip.
 - The plaque's line on the bark as soap is in the soapberry's story too, after all (Hidde: the plaque's information may simply be used). A sign read out to us by a reader counts as the sign.
-- Left for Hidde: his yes on the reply in drafts/reply-reader-2955-2026-12-23.md.
+- The reply (drafts/reply-reader-2955-2026-12-23.md) went out the same evening on his word, once both pages were live.
 
 ## 2026-12-23 reader judge: one mail reply, a plaque fact on the Chion-in soapberry
 
