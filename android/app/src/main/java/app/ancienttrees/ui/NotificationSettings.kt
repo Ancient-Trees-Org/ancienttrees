@@ -169,7 +169,7 @@ private fun promise(): String =
  * on screen. On a phone before Android 13 notifications are already on, so nothing is asked.
  */
 @Composable
-fun PushHost(account: Account, signedIn: Boolean, signedOut: Boolean, busy: Boolean, args: List<String>) {
+fun PushHost(account: Account, signedIn: Boolean, signedOut: Boolean, busy: Boolean, treeOpen: Boolean, args: List<String>) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     if (!AppSwitches.push) return
@@ -177,12 +177,13 @@ fun PushHost(account: Account, signedIn: Boolean, signedOut: Boolean, busy: Bool
     remember(args) {
         Push.faked = "-push" in args && "-signed-in" in args
         Push.fakedFirst = "-pushfirst" in args
+        if (Push.faked && "-pushnew" in args) Push.arrived()
         Push.fakedDenied = "-pushdenied" in args
         Push.fakedTrees = "-push-trees" in args
     }
     LaunchedEffect(signedIn, signedOut) {
         Push.look(context)
-        if (signedIn) Push.refresh(context, account, pushLang(context))
+        if (signedIn) { Push.signedIn(); Push.refresh(context, account, pushLang(context)) }
         else if (signedOut) Push.signedOut(context)
     }
     LifecycleEventEffect(Lifecycle.Event.ON_RESUME) {
@@ -190,7 +191,12 @@ fun PushHost(account: Account, signedIn: Boolean, signedOut: Boolean, busy: Bool
         if (signedIn) scope.launch { Push.refresh(context, account, pushLang(context)) }
     }
     var asking by remember { mutableStateOf("-pushask" in args) }
-    val ready = !busy && signedIn && Push.open(context) && Push.mayAsk && !Push.allowed && Push.permission != null
+    // The first tree page closed: now they know what they say yes to (PushAsk in Kit/Push.swift).
+    var hadTree by remember { mutableStateOf(false) }
+    LaunchedEffect(treeOpen) {
+        if (treeOpen) hadTree = true else if (hadTree) { hadTree = false; Push.leftATree() }
+    }
+    val ready = !busy && !treeOpen && Push.arrivedAt == null && signedIn && Push.open(context) && Push.mayAsk && !Push.allowed && Push.permission != null
     LaunchedEffect(ready) {
         if (!ready) return@LaunchedEffect
         // The map first; a sheet opened meanwhile cancels this (Kit/Push.swift PushAsk).

@@ -54,6 +54,14 @@ final class PushTests: XCTestCase {
         XCTAssertFalse(Push.parse([:]).held)
     }
 
+    /// Who just signed in is asked after a tree, or an hour on (Hidde, 2026-12-23).
+    func testWhoJustSignedInSeesATreeFirst() {
+        let now = Date()
+        XCTAssertTrue(Push.stillNew(now.addingTimeInterval(-3599), now: now))
+        XCTAssertFalse(Push.stillNew(now.addingTimeInterval(-3600), now: now))
+        XCTAssertFalse(Push.stillNew(nil, now: now), "an account from before waits for nothing")
+    }
+
     /// Opened for a few first: ours at 0, nobody before the server gave a number.
     func testAShareOfAccounts() {
         XCTAssertEqual(Push.parse(["bucket": 7]).bucket, 7)

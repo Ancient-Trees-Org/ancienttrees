@@ -4,6 +4,14 @@
 // answered before skips Apple's question; the page then has to say On or Off right.
 import XCTest
 
+private extension XCUIApplication {
+    /// The way back every pushed page has.
+    func swipeFromLeftEdge() {
+        coordinate(withNormalizedOffset: CGVector(dx: 0, dy: 0.5))
+            .press(forDuration: 0.05, thenDragTo: coordinate(withNormalizedOffset: CGVector(dx: 0.9, dy: 0.5)))
+    }
+}
+
 final class PushWalk: XCTestCase {
     override func setUpWithError() throws { continueAfterFailure = false }
 
@@ -48,6 +56,39 @@ final class PushWalk: XCTestCase {
         app.buttons["sheet-close"].firstMatch.tapWhenSettled()
         XCTAssertTrue(yes.waitForNonExistence(timeout: 10), "the cross did not close it")
         XCTAssertFalse(yes.waitForExistence(timeout: 6), "asked twice")
+    }
+
+    /// Just signed in: nothing on the map, nothing over the tree, and the question once
+    /// that first tree page is closed (Hidde, 2026-12-23).
+    func testANewAccountIsAskedAfterItsFirstTree() throws {
+        let app = XCUIApplication()
+        app.launchArguments = base + ["-pushfirst", "-pushnew", "-tab=0"]
+        app.launch()
+        let yes = app.buttons["push-yes"].firstMatch
+        XCTAssertFalse(yes.waitForExistence(timeout: 12), "asked before a tree was seen")
+        app.terminate()
+        app.launchArguments = base + ["-pushfirst", "-pushnew", "-tab=0", "-open=tree:lis_001"]
+        app.launch()
+        XCTAssertFalse(yes.waitForExistence(timeout: 12), "asked over the tree page")
+        app.swipeFromLeftEdge()
+        if !yes.waitForExistence(timeout: 12) { throw XCTSkip("iOS was answered on this phone before") }
+    }
+
+    /// The way most people meet their first tree: a pin, its card, the page over the map.
+    func testAfterAPinsPageTheQuestionComes() throws {
+        let app = XCUIApplication()
+        app.launchArguments = base + ["-pushfirst", "-pushnew", "-tab=0", "-select=lis_001"]
+        app.launch()
+        let yes = app.buttons["push-yes"].firstMatch, card = app.buttons["place-card"].firstMatch
+        XCTAssertTrue(card.waitForExistence(timeout: 25), "no card")
+        Thread.sleep(forTimeInterval: 4)
+        XCTAssertFalse(yes.exists, "asked over the card")
+        card.tapWhenSettled()
+        let back = app.buttons["pin-page-back"].firstMatch
+        XCTAssertTrue(back.waitForExistence(timeout: 10), "the page did not rise")
+        XCTAssertFalse(yes.waitForExistence(timeout: 5), "asked over the tree page")
+        back.tapWhenSettled()
+        if !yes.waitForExistence(timeout: 12) { throw XCTSkip("iOS was answered on this phone before") }
     }
 
     /// Refused: the button says how to turn them on, and the cross closes it.

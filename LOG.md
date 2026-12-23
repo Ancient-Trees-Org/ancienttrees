@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 session: new people are asked about notifications after their first tree
+
+- **Hidde**: "is dit slim is dit hoe iedereen het doet veel vragen", then "Ja, verplaats de vraag". It came right after signing in and the location question.
+- **Now**: who just signed in is asked once they close their first tree page, or at their next opening (a new start, or back after an hour). Accounts from before the update are asked at their next opening, as before. Never over a tree page.
+- **Why not after a first save**: counted on 840 new installs (12-08 to 12-16), 7% save, collect or add a tree in the first hour and 62% never and never come back; 77% open a tree. This reaches about 85%.
+- iPhone and Android, with a walk on each (PushWalk). To look at after a month: `push-asked` against `push-allowed`.
+
 ## 2026-12-23 reader judge: the big banyan of Mandrem, Goa
 
 - **New tree live: The Big Banyan of Mandrem** (mandrem/mdm_001, website tip 2943). It is an Indian banyan whose roots have grown into a grove of trunks, with a small Hindu shrine under it, beside the Ashvem Beach road in North Goa. The reader sent two photographs and a Google Maps link, but no coordinate. The link names "Big Banyan Tree Ashvem, Mandrem 403527", and OpenStreetMap's "Banyan" attraction node there (4314268007, 13 m from a shrine node) gives the pin, marked approximate. The shrine's inscription is in verify_notes. It is a new one-tree place, so there is no place page.

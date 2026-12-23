@@ -1785,7 +1785,12 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
         app.ancienttrees.ui.PushHost(
             account, signedIn,
             signedOut = account.state !is SignIn.SignedIn && account.state !is SignIn.Checking,
-            busy = collectStart != null || asking || walled || showingCover || locating, args = launch.args,
+            busy = collectStart != null || asking || walled || showingCover || locating,
+            // A tree page is up, also under a page opened from it (ContentView.treeOpen).
+            treeOpen = (nav.tab == 0 && rise.standing) || nav.stack.any {
+                it.page is app.ancienttrees.ui.Page.TreePage || it.page is app.ancienttrees.ui.Page.Mine || it.page is app.ancienttrees.ui.Page.Shared
+            },
+            args = launch.args,
         )
         app.ancienttrees.ui.ReviewAskHost(review, launch.args) { feedbackFromReview = true }
         app.ancienttrees.ui.LingeringIf(feedbackFromReview) {

@@ -49,6 +49,9 @@ public final class Navigator {
     /// A tree's page grown out of a pin's card stands over the map tab
     /// (TreeRise): the tab bar steps away, as on a pushed page.
     public var treePageOpen = false
+    /// The same page, also while another page stands on top of it: only its going
+    /// down ends it (Push.leftATree).
+    public var treeRisen = false
 
     /// THE ONE-LINE CONFIRMATION at the bottom of the screen (Hidde,
     /// 2026-10-10: "when pressing the bookmark sign a confirmation ... this

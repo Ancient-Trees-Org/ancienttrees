@@ -150,8 +150,19 @@ object Push {
     val permission: String? get() =
         if (Build.VERSION.SDK_INT >= 33) Manifest.permission.POST_NOTIFICATIONS else null
 
+    /** WHO JUST SIGNED IN SEES A TREE FIRST (Push.swift arrivedAt; Hidde, 2026-12-23): since when,
+     *  until they close their first tree page or come back an hour later. Null for everybody else. */
+    var arrivedAt by mutableStateOf<Long?>(null)
+        private set
+    private var wasOut = false
+    fun signedIn() { if (wasOut) { wasOut = false; arrived() } }
+    fun arrived() { arrivedAt = System.currentTimeMillis() }
+    fun leftATree() { arrivedAt = null }
+    fun stillNew(since: Long?, now: Long) = since != null && now - since < 3_600_000
+
     /** At launch, on every return, and on a sign-in. */
     suspend fun refresh(context: Context, account: Account, lang: String) {
+        if (!stillNew(arrivedAt, System.currentTimeMillis())) arrivedAt = null
         look(context)
         if (faked) {
             if (on == null) { on = Kind.entries.associateWith { true }; mayAsk = fakedFirst }
@@ -215,7 +226,7 @@ object Push {
     /** Signed out: this phone hears nothing more. Google drops the code as well, so
      *  it goes quiet even when our own server never heard. */
     suspend fun signedOut(context: Context) {
-        on = null; mayAsk = false; bucket = 100; held = false; tapped = null; told = null
+        on = null; mayAsk = false; bucket = 100; held = false; tapped = null; told = null; arrivedAt = null; wasOut = true
         if (faked || !available(context)) return
         val t = token
         token = null

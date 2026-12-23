@@ -834,6 +834,7 @@ struct MapTab: View {
         }
         .onChange(of: rise.covers) { _, up in
             withAnimation(.spring(duration: 0.3)) { navigator.treePageOpen = up }
+            navigator.treeRisen = up
         }
         .onDisappear { navigator.treePageOpen = false }
         .task {

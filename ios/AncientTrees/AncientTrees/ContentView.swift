@@ -769,7 +769,7 @@ struct ContentView: View {
         // Account, and above the stores it trapped for everybody who tapped it
         // (nine phones, builds 48 and 51; ReviewNotReallyWalk).
         .reviewAsk(reviewPrompt)
-        .modifier(PushAsk(busy: pushWaits))
+        .modifier(PushAsk(busy: pushWaits, treeOpen: treeOpen))
         .modifier(PushTap(store: store, navigator: navigator))
         .onChange(of: "\(location.status.rawValue) \(location.coordinate.map { "\(Push.rough($0))" } ?? "")", initial: true) {
             Push.shared.here(location.coordinate, location.status)
@@ -783,6 +783,13 @@ struct ContentView: View {
 
     /// No account and the wall is on: nothing but SignInWall shows.
     private var walled: Bool { AppSwitches.shared.signInWall && !account.isSignedIn }
+
+    /// A tree page is on this tab, also under a page opened from it.
+    private var treeOpen: Bool {
+        (tab == 0 && navigator.treeRisen) || path(tab).wrappedValue.contains {
+            switch $0 { case .tree, .mine, .shared: true; default: false }
+        }
+    }
 
     /// Our notifications question waits for the cover, the wall, any sheet and the
     /// location question: never two questions at once (Kit/Push.swift PushAsk).
@@ -1153,7 +1160,7 @@ struct ContentView: View {
         .onChange(of: account.isSignedIn) { _, now in
             Measure.signedIn = now
             Measure.account = now ? account.session?.userId : nil
-            if now { Task { await reloadTheAccount(); await Push.shared.refresh(account) } }
+            if now { Push.shared.arrived(); Task { await reloadTheAccount(); await Push.shared.refresh(account) } }
             else { forgetIfSignedOut(); Push.shared.signedOut() }
         }
         // A launch with no signal reads nothing; coming back to the app with

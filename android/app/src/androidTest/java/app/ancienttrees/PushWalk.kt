@@ -153,6 +153,18 @@ class PushWalk {
         rule.waitUntilDoesNotExist(hasTestTag("permission-open-settings"), 10_000)
     }
 
+    /** Just signed in: nothing over the map; after the first tree page closes, the question. */
+    @Test fun a_new_account_is_asked_after_its_first_tree() {
+        // The walks share one process: forget what an earlier one was answered.
+        kotlinx.coroutines.runBlocking { Push.faked = true; Push.signedOut(context) }
+        launch("-tab=0", "-pushfirst", "-pushnew", "-pushdenied", "-open=tree:lis_001")
+        Thread.sleep(8_000)
+        rule.onNodeWithTag("push-yes").assertDoesNotExist()
+        InstrumentationRegistry.getInstrumentation().uiAutomation
+            .performGlobalAction(android.accessibilityservice.AccessibilityService.GLOBAL_ACTION_BACK)
+        rule.waitUntilAtLeastOneExists(hasTestTag("push-yes"), 10_000)
+    }
+
     @Test fun the_question_can_be_put_away() {
         launch("-tab=0", "-pushask")
         rule.waitUntilAtLeastOneExists(hasTestTag("push-yes"), 30_000)

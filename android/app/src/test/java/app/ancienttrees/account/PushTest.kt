@@ -64,6 +64,13 @@ class PushTest {
         assertFalse(Push.hearsTrees(100, false, 100, en, "en"))
     }
 
+    /** Who just signed in is asked after a tree, or an hour on (PushTests.swift). */
+    @Test fun whoJustSignedInSeesATreeFirst() {
+        assertTrue(Push.stillNew(1_000L, 3_600_999L))
+        assertFalse(Push.stillNew(1_000L, 3_601_000L))
+        assertFalse(Push.stillNew(null, 1_000L))
+    }
+
     @Test fun theServersAnswer() {
         val (on, ask) = Push.parse(JSONObject("""{"tree_live":true,"reactions":false,"ask":true}"""))
         assertEquals(mapOf(Push.Kind.TREE_LIVE to true, Push.Kind.REACTIONS to false,

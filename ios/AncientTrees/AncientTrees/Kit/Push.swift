@@ -114,8 +114,20 @@ final class Push: NSObject {
     /// Before the app has finished launching, or the tap that opened it is lost.
     func start() { UNUserNotificationCenter.current().delegate = self }
 
+    /// WHO JUST SIGNED IN SEES A TREE FIRST (Hidde, 2026-12-23: "is dit slim ... veel
+    /// vragen"). Since when, until they close their first tree page or come back an hour
+    /// later. Nil for everybody else, so an account from before the update is asked at
+    /// once. In memory only: a new start of the app is a second opening.
+    private(set) var arrivedAt: Date? = faked && ProcessInfo.processInfo.arguments.contains("-pushnew") ? .now : nil
+    func arrived() { arrivedAt = .now }
+    func leftATree() { arrivedAt = nil }
+    nonisolated static func stillNew(_ since: Date?, now: Date) -> Bool {
+        since.map { now.timeIntervalSince($0) < 3600 } ?? false
+    }
+
     /// At launch, on every return, and on a sign-in.
     func refresh(_ account: Account) async {
+        if !Self.stillNew(arrivedAt, now: .now) { arrivedAt = nil }
         self.account = account
         guard AppSwitches.shared.push else { return }
         status = await UNUserNotificationCenter.current().notificationSettings().authorizationStatus
@@ -216,7 +228,7 @@ final class Push: NSObject {
     /// session is gone by now; iOS itself stops delivering as well, so a phone
     /// without signal goes quiet too.
     func signedOut() {
-        on = nil; mayAsk = false; bucket = 100; held = false; tapped = nil; told = .unknown
+        on = nil; mayAsk = false; bucket = 100; held = false; tapped = nil; told = .unknown; arrivedAt = nil
         UIApplication.shared.unregisterForRemoteNotifications()
         guard let t = token else { return }
         token = nil
@@ -350,24 +362,27 @@ final class PushDelegate: NSObject, UIApplicationDelegate {
     }
 }
 
-/// OUR QUESTION, on the root, once per account: the moment somebody is signed in and
-/// nothing else is up, so a new account sees it right after the wall and the location
-/// question, and an account from before at its next opening (Hidde, 2026-12-17). Ten of
-/// the thirteen apps we read ask in the first session; our own screen first is Strava's,
+/// OUR QUESTION, on the root, once per account, when nothing else is up: for who just
+/// signed in after the first tree page they close, else at their next opening, which is
+/// also when an account from before is asked (Hidde, 2026-12-23; it came right after the
+/// wall and the location question). Of new people 77% open a tree in their first hour and
+/// 7% save, collect or add one. Ten of the thirteen apps we read ask in the first session; our own screen first is Strava's,
 /// with its sample notification, Airbnb's cross, and komoot's "Continue" (CONVENTIONS.md
 /// "Asking for notifications"). Lets go when iOS never showed the sheet (as ReviewAsk
 /// does), so no other sheet is blocked and the question is kept for next time.
 struct PushAsk: ViewModifier {
     let busy: Bool
+    let treeOpen: Bool
     @State private var asking = false
     @State private var shown = false
 
     private var ready: Bool {
-        !busy && Push.shared.open && Push.shared.mayAsk && Push.shared.status == .notDetermined
+        !busy && !treeOpen && Push.shared.arrivedAt == nil && Push.shared.open && Push.shared.mayAsk && Push.shared.status == .notDetermined
     }
 
     func body(content: Content) -> some View {
         content
+            .onChange(of: treeOpen) { was, now in if was && !now { Push.shared.leftATree() } }
             .task(id: ready) {
                 guard ready else { return }
                 // The map first; a sheet opened meanwhile cancels this.
