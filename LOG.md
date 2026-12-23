@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 reader judge: only a test photograph waited
+
+Nothing from readers changed on the site. The one waiting photograph (473ffdd7) came from apptest, the app's UI-test account: "Demo", sent for the Totteridge Yew. It shows a camphor at a shrine and carries the test phone's default point in Amsterdam, so it was turned into a lead and held `no_location` as test data, with no mail, the same as 498f5f9e and 85d68b74 before it. Nothing was open in reports, note checks, readers' edits, feedback or copyright notices. reader_backlog `--unjudged` was empty at the start and the end. qa source checks, preflight and i18ncheck are clean.
+
+Breakage, separate: the CI UI test still sends this camphor photograph as a sighting of lon_001 on every run, and each one costs the judge a look. It would be worth having the test clean up after itself or send for a tree that matches.
+
 ## 2026-12-23 iOS night check on 05786842b: READY, 26 of 26
 
 - First pass 16 of 26; ten stages, four causes, none of them in the app. No app code changed.

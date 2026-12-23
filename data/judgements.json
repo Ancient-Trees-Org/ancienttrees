@@ -90,6 +90,27 @@
    "agreed": null
   },
   {
+   "id": "lead:473ffdd7-c213-4396-a24a-03766d56b3bf",
+   "seen": "2026-12-23",
+   "kind": "a tree we do not map",
+   "tree": "",
+   "city": "London",
+   "species": null,
+   "photo": "p_509872fdf0d610368f037fd5/473FFDD7-C213-4396-A24A-03766D56B3BF.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": null,
+   "verdict": "hold",
+   "reason": "no_location: sent from our own UI-test account; a camphor, not the Totteridge Yew, at the test phone's default point in Amsterdam. Test data, no mail.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:0778f333-2d93-47cd-86b5-0de96aeb796c",
    "seen": "2026-12-22",
    "kind": "a tree we do not map",

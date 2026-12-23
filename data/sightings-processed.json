@@ -13175,6 +13175,12 @@
    "lon": 144.217012099674,
    "extras": 0,
    "pin_checked": "2026-12-23"
+  },
+  "473ffdd7-c213-4396-a24a-03766d56b3bf": {
+   "outcome": "held",
+   "date": "2026-12-23",
+   "tree_id": "lon_001",
+   "reason": "Sent from apptest, our own UI-test account, named Demo, for the Totteridge Yew: the photograph shows a great camphor on a grassy mound with a small wooden shrine, a stone lantern and a wooden rail fence, not a hollow propped yew; the coordinate is the test phone's default point in Amsterdam. Test da"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

@@ -23020,6 +23020,31 @@
    "seen": "2026-12-23",
    "judged": "2026-12-23",
    "published_as": "los-angeles/lax_034"
+  },
+  {
+   "sighting_id": "473ffdd7-c213-4396-a24a-03766d56b3bf",
+   "user_id": "p_509872fdf0d610368f037fd5",
+   "mine": true,
+   "name": "",
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 52.3731,
+   "longitude": 4.8922,
+   "near": "London",
+   "photo": "p_509872fdf0d610368f037fd5/473FFDD7-C213-4396-A24A-03766D56B3BF.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "nearest_published_m": 358114,
+   "sent_for": "lon_001",
+   "status": "held",
+   "why": "Sent from our own UI-test account as the Totteridge Yew: the photograph shows a great camphor on a mound behind a wooden fence, and the coordinate is the test phone's default point in Amsterdam. Test data, no mail.",
+   "seen": "2026-12-23",
+   "hold": "no_location",
+   "judged": "2026-12-23"
   }
  ]
 }
