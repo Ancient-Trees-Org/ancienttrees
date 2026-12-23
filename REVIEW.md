@@ -19,6 +19,12 @@ Severities: **BLOCKER** (the site is wrong or broken; runs treat as rung 2),
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 compliance
+
+- profile-numbers-page-not-on-privacy (session): the new numbers page behind a profile (countries, species, oldest trees, most popular contribution, Plus leaderboard waitlist card) is not named in the privacy page's profile paragraph or waitlist sentence (GDPR art. 13).
+
+Checked and fine: notifications through Apple and Firebase (named, privacy page dated 22 December), quiet-ambassador mails (our own ambassadors, reset by any sign), welcome mail without unsubscribe (sent once, expected), weekly tree mail off until his word, no new tables beyond what privacycheck.py covers (it passes).
+
 ## 2026-12-23
 
 Wednesday, no Monday duties. Last 24 hours: reader-judge commits (Hollywood fig lax_034 live, two photographs and the National Trust plaque added to the Castlemaine stone pine cmn_002), appfit and walk-test changes, digest and lastmod data; no site or copy source changed. Built Castlemaine: no em dashes or banned words; cmn_002's story states only the plaque's register listing, the 80 m figure matches the pins (about 83 m), the visitor's age is labelled as theirs, and the sign photograph sits in the gallery, not the lead.
