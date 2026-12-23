@@ -23132,9 +23132,12 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-23"
+   "status": "held",
+   "why": "Sent from our own test account (data/our-accounts.json): a tall conifer seen through a rain-streaked upstairs window across walled back gardens, standing among private gardens behind houses in Baarn. Not seen from public ground in the photo; test data, no mail.",
+   "seen": "2026-12-23",
+   "hold": "not_public",
+   "not_public_evidence": "the photograph is taken from an upstairs window over fenced and walled back gardens; the tree stands behind the houses in a private garden, with no street or path in view",
+   "judged": "2026-12-23"
   }
  ]
 }

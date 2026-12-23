@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 reader judge: the test account's Baarn conifer held
+
+- **826d4628, "A tree in Baarn"**, sent from our own test account (data/our-accounts.json, `mine`). Earlier runs left it open, but under the brief a lead with no `hold` is waiting work, so it now has a verdict: held `not_public`. The photograph is taken from an upstairs window across walled back gardens, and the tall conifer stands among private gardens behind houses with no street or path in view. It is test data, so no mail went out. This is the same treatment as this morning's lon_001 test photo.
+- Nothing else was waiting: no copyright notices, sightings of our trees, reports, note checks, readers' edits, tips or feedback.
+- `reader_backlog.py --unjudged`: empty at the start and at the end. qa source-only, preflight (0 problems) and i18ncheck were clean.
+
 ## 2026-12-23 reader judge: one app tree whose photograph had not arrived yet
 
 - **Two old cypresses at Vipolže manor (Goriška Brda, Slovenia)**, tip 2946, sent from the app at 14:50 UTC with a pin placed by hand. Three minutes later its sighting and photograph were still not on the server (probably still uploading), so it was not judged blind: filed as a lead in data/leads/vipolze.json with verdict `lead`. When the sighting arrives, the intake files it again and the next judge decides it from the photograph under the closed list.
