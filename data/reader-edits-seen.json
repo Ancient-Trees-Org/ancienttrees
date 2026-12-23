@@ -5875,6 +5875,23 @@
     "species": "Sessile Oak"
    }
   },
+  "bc700c57-8ed5-4706-883a-f71390612a22": {
+   "seen_at": "2026-12-23T00:32:17",
+   "tree": "los-angeles/lax_034",
+   "values": {
+    "age": "150 years",
+    "girth_cm": null,
+    "lat": 34.104953,
+    "lng": -118.339079,
+    "months": [
+     12,
+     12
+    ],
+    "name": "Villa Bonita",
+    "note": "0ad4d8a3a0cde425",
+    "species": "Moreton Bay Fig"
+   }
+  },
   "bcadaac4-9b17-41ef-85ab-e0758c97caaa": {
    "seen_at": "2026-12-15T01:27:03",
    "tree": "franklin-tennessee/fwo_001",
