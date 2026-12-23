@@ -16,7 +16,7 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 ## 2026-12-23 night run, second attempt: iOS finding, one enrich pass
 
 - **iOS app red on its schedule (rung 2, needs the Mac):** the scheduled run 51327748457 failed in `PushWalk.testAfterANoItSaysHow` (PushWalk.swift:95): "Failed to determine hittability of push-turn-on: activation point invalid" (Settled.swift:24), launched with `-pushdenied -tab=2 -settings -notifications -mailbox`. The button exists but has no hit point, so it is probably scrolled off or covered in that launch state. Not reproducible on this runner (no simulator). The push-triggered run 51350799731 was cancelled at 57 minutes in the test job, not a code failure. For Hidde: nothing; the Mac session should reproduce that one test on the simulator.
-- **Enrich:** claimed los-angeles+madrid (lax_034, mad_021, six gaps) and dispatched one verify agent. READY leads: 0; own research paused, so no new trees.
+- **Enrich:** los-angeles+madrid (lax_034, mad_021, six gaps): the verify agent found no register record, measurement or access page for either tree, so nothing closed; the six gaps are recorded as dead ends for 90 days and the claim is released. READY leads: 0; own research is paused, so no new trees.
 
 ## 2026-12-23 night run: rung 1 and 2 only, no trees
 
