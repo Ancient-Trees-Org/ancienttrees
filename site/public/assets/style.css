@@ -3415,8 +3415,6 @@ figure.season .ph-foot { font-size: 12px; line-height: 1.5; }
 .content-page > .lede { font-size: 17px; font-weight: 400; line-height: 1.6; color: var(--ink); margin: 0 0 1.25rem; }
 /* The footer's wordmark and its column headings share one top line. */
 .footer-logo, .footer-col h4 { display: block; line-height: 16px; margin: 0 0 0.6rem; }
-/* The press line under the contribute form sat flush against the box above. */
-.sg-fine { margin-top: 1.5rem; }
 #signin-ask:focus { outline: none; }
 /* The tree page's location: the address, then the recognition line on its
    own line, instead of one run-on sentence in two colours. */

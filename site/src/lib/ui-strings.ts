@@ -33,6 +33,7 @@ export interface UiStrings {
   yourAccount: string;
   suggestTree: string;
   sponsor: string;
+  press: string;
   getApp: string;
   theApp: string;
   account: string;
@@ -94,7 +95,7 @@ export const UI: Record<Lang, UiStrings> = {
     countries: "Countries", species: "Species", parks: "Parks",
     collections: "Collections", yours: "Yours", savedTrees: "My trees",
     yourAccount: "Settings", suggestTree: "Add a tree",
-    sponsor: "Sponsor this project", getApp: "Download the app", theApp: "The app",
+    sponsor: "Sponsor this project", press: "Press", getApp: "Download the app", theApp: "The app",
     account: "Account", activity: "Activity", seeAll: "See all", search: "Search", searchPlaceholder: "Search a city or tree", back: "Back", menu: "Menu", support: "Support", privacy: "Privacy",
     terms: "Terms",
     copyright: "Copyright",
@@ -111,7 +112,7 @@ export const UI: Record<Lang, UiStrings> = {
     countries: "Países", species: "Especies", parks: "Parques",
     collections: "Colecciones", yours: "Tu perfil", savedTrees: "Mis árboles",
     yourAccount: "Ajustes", suggestTree: "Añadir un árbol",
-    sponsor: "Apoya este proyecto", getApp: "Descarga la app", theApp: "La app",
+    sponsor: "Apoya este proyecto", press: "Prensa", getApp: "Descarga la app", theApp: "La app",
     account: "Cuenta", activity: "Actividad", seeAll: "Ver todo", search: "Buscar", searchPlaceholder: "Busca una ciudad o un árbol", back: "Atrás", menu: "Menú", support: "Ayuda", privacy: "Privacidad",
     terms: "Términos",
     copyright: "Derechos de autor",
@@ -128,7 +129,7 @@ export const UI: Record<Lang, UiStrings> = {
     countries: "Paesi", species: "Specie", parks: "Parchi",
     collections: "Collezioni", yours: "Il tuo profilo", savedTrees: "I miei alberi",
     yourAccount: "Impostazioni", suggestTree: "Aggiungi un albero",
-    sponsor: "Sostieni il progetto", getApp: "Scarica l'app", theApp: "L'app",
+    sponsor: "Sostieni il progetto", press: "Stampa", getApp: "Scarica l'app", theApp: "L'app",
     account: "Account", activity: "Attività", seeAll: "Vedi tutti", search: "Cerca", searchPlaceholder: "Cerca una città o un albero", back: "Indietro", menu: "Menu", support: "Assistenza", privacy: "Privacy",
     terms: "Termini",
     copyright: "Diritto d'autore",
@@ -145,7 +146,7 @@ export const UI: Record<Lang, UiStrings> = {
     countries: "Landen", species: "Soorten", parks: "Parken",
     collections: "Collecties", yours: "Jouw profiel", savedTrees: "Mijn bomen",
     yourAccount: "Instellingen", suggestTree: "Boom toevoegen",
-    sponsor: "Steun dit project", getApp: "Download de app", theApp: "De app",
+    sponsor: "Steun dit project", press: "Pers", getApp: "Download de app", theApp: "De app",
     account: "Account", activity: "Activiteit", seeAll: "Alles bekijken", search: "Zoeken", searchPlaceholder: "Zoek een stad of boom", back: "Terug", menu: "Menu", support: "Hulp", privacy: "Privacy",
     terms: "Voorwaarden",
     copyright: "Auteursrecht",
@@ -162,7 +163,7 @@ export const UI: Record<Lang, UiStrings> = {
     countries: "Länder", species: "Arten", parks: "Parks",
     collections: "Sammlungen", yours: "Dein Profil", savedTrees: "Meine Bäume",
     yourAccount: "Einstellungen", suggestTree: "Baum hinzufügen",
-    sponsor: "Projekt unterstützen", getApp: "App laden", theApp: "Die App",
+    sponsor: "Projekt unterstützen", press: "Presse", getApp: "App laden", theApp: "Die App",
     account: "Konto", activity: "Aktivität", seeAll: "Alle ansehen", search: "Suchen", searchPlaceholder: "Suche eine Stadt oder einen Baum", back: "Zurück", menu: "Menü", support: "Hilfe", privacy: "Datenschutz",
     terms: "AGB",
     copyright: "Urheberrecht",
@@ -179,7 +180,7 @@ export const UI: Record<Lang, UiStrings> = {
     countries: "Países", species: "Espécies", parks: "Parques",
     collections: "Coleções", yours: "O teu perfil", savedTrees: "As minhas árvores",
     yourAccount: "Definições", suggestTree: "Adicionar uma árvore",
-    sponsor: "Apoiar o projeto", getApp: "Obter a app", theApp: "A app",
+    sponsor: "Apoiar o projeto", press: "Imprensa", getApp: "Obter a app", theApp: "A app",
     account: "Conta", activity: "Atividade", seeAll: "Ver tudo", search: "Pesquisar", searchPlaceholder: "Pesquisa uma cidade ou árvore", back: "Voltar", menu: "Menu", support: "Ajuda", privacy: "Privacidade",
     terms: "Termos",
     copyright: "Direitos de autor",
@@ -196,7 +197,7 @@ export const UI: Record<Lang, UiStrings> = {
     countries: "Pays", species: "Espèces", parks: "Parcs",
     collections: "Collections", yours: "Votre profil", savedTrees: "Mes arbres",
     yourAccount: "Paramètres", suggestTree: "Ajouter un arbre",
-    sponsor: "Soutenir le projet", getApp: "Télécharger l'app", theApp: "L'app",
+    sponsor: "Soutenir le projet", press: "Presse", getApp: "Télécharger l'app", theApp: "L'app",
     account: "Compte", activity: "Activité", seeAll: "Tout voir", search: "Rechercher", searchPlaceholder: "Rechercher une ville ou un arbre", back: "Retour", menu: "Menu", support: "Aide", privacy: "Confidentialité",
     terms: "Conditions",
     copyright: "Droits d'auteur",
@@ -213,7 +214,7 @@ export const UI: Record<Lang, UiStrings> = {
     countries: "国", species: "樹種", parks: "公園",
     collections: "コレクション", yours: "マイページ", savedTrees: "自分の木",
     yourAccount: "設定", suggestTree: "木を追加",
-    sponsor: "このプロジェクトを支援", getApp: "アプリを入手", theApp: "アプリ",
+    sponsor: "このプロジェクトを支援", press: "プレス", getApp: "アプリを入手", theApp: "アプリ",
     account: "アカウント", activity: "アクティビティ", seeAll: "すべて見る", search: "検索", searchPlaceholder: "都市や木を検索", back: "戻る", menu: "メニュー", support: "ヘルプ", privacy: "プライバシー",
     terms: "利用規約",
     copyright: "著作権",

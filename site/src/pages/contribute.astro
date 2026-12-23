@@ -13,10 +13,10 @@ import { DOWNSIZE_JS } from "../lib/image-downsize-js";
 import OwnPhotoSheet from "../components/OwnPhotoSheet.astro";
 
 const canonical = `${BASE_URL}/contribute`;
-const title = fitTitle(["Become Your City's Tree Guide", "Map Your City's Ancient Trees"], canonical);
+const title = fitTitle(["Add a Tree to the Map", "Add a Tree"], canonical);
 const description =
-  "Know the remarkable old trees of your city? Put them on the map. We check every tree, and its location above all, before it goes live.";
-const crumbItems: [string, string | null][] = [["Home", BASE_URL], ["Suggest a tree", null]];
+  "Know a remarkable old tree that isn't on the map? You can add it by telling us where it stands and what makes it special.";
+const crumbItems: [string, string | null][] = [["Home", BASE_URL], ["Add a tree", null]];
 
 const allCities = (await getCollection("cities")).filter(cityIsRenderable);
 const published = byCityListOrder(allCities.map((c) => ({ slug: c.id, city: c.data.city })));
@@ -27,11 +27,10 @@ const headExtra = ldScript(graph);
 <Base title={title} description={description} canonical={canonical} headExtra={headExtra}>
 <main class="content-page">
   <Breadcrumbs items={crumbItems} />
-  <h1 id="sg-h1">Become your city's tree guide</h1>
-  <p class="answer-first">The trees that matter most are often the ones only locals know. If you know your city's remarkable old trees, you can put them on the map.</p>
+  <h1 id="sg-h1">Add a tree</h1>
+  <p class="answer-first">Know a remarkable old tree that isn't on the map? You can add it by telling us where it stands and what makes it special.</p>
   <div class="prose-block">
-    <p>You know the trees we miss: the one on the corner everyone in the neighbourhood walks past, the one with a story only people who live there know.</p>
-    <p>We check every tree you send, and the location above all, because a wrong pin is worse than a missing tree. What you write about it shows on its page with your profile name, like a note.</p>
+    <p>If it's worth a detour, we'll put it on the map for everyone, with your words and your profile name on its page.</p>
   </div>
 
   {/* THE ACCOUNT IS ASKED FOR BEFORE THE TYPING, not after it (2026-09-24).
@@ -61,17 +60,17 @@ const headExtra = ldScript(graph);
          request from the privacy page) still arrive with it set. -->
     <input type="hidden" id="sg-kind" value="tree">
     <p class="sg-note" id="sg-kindnote" hidden></p>
-    <label>What tree, or trees, do you want to send?
+    <label>Which tree is it?
       <input type="text" id="sg-tree" placeholder="The plane on the church square">
     </label>
-    <label>Which city?
+    <label>City or town
       <input type="text" id="sg-city" required placeholder="Utrecht">
     </label>
-    <label>Where does it stand? <span class="sg-hint">A street, a park, or a Google Maps link. The single most useful thing you can give us.</span>
+    <label>Where does it stand? <span class="sg-hint">A street, a park or a Google Maps link.</span>
       <input type="text" id="sg-where" placeholder="Domplein, next to the cathedral entrance">
     </label>
-    <label><span id="sg-why-q">Why is it remarkable?</span> <span class="sg-hint" id="sg-why-hint">Shows on the tree's page with your profile name.</span>
-      <textarea id="sg-why" rows="3" placeholder="Old, huge, a story attached, or simply the tree everyone knows"></textarea>
+    <label><span id="sg-why-q">What makes it special?</span> <span class="sg-hint" id="sg-why-hint">Shows on the tree's page with your profile name.</span>
+      <textarea id="sg-why" rows="3" placeholder="Its age, its size, or a story people tell about it"></textarea>
     </label>
     {/* A PRIVACY REQUEST IS A MESSAGE, NOT A TREE (a reader, 2026-11-16: the
         terms page's "write to us" landed on a tree form). With kind=privacy the
@@ -93,7 +92,7 @@ const headExtra = ldScript(graph);
       <input type="checkbox" id="sg-faith">
       <span>I believe in good faith that this photograph is mine, or belongs to the person I act for, and that what I wrote here is correct.</span>
     </label>
-    <label>How far round is the trunk? <span class="sg-hint">Optional. In metres, at chest height. One hug is about 1.5 m.</span>
+    <label>How far round is the trunk? <span class="sg-hint">Optional, in metres. One hug is about 1.5 m.</span>
       <input type="text" inputmode="decimal" id="sg-girth" placeholder="4.2">
     </label>
     {/* A PHOTOGRAPH, which this page has asked for since it was written and had
@@ -110,12 +109,12 @@ const headExtra = ldScript(graph);
         app does the same on the tree's own page. */}
     <div class="sg-photo">
       <span class="sg-photo-label">Photos you took yourself</span>
-      <span class="sg-hint">Optional, up to four. They're shared on the tree's page. A photo of the sign helps: it often names the tree, the species and its age.</span>
+      <span class="sg-hint">Optional, up to four. If there's a sign, add a photo of that too.</span>
       <button type="button" id="sg-pic-btn" class="sg-pic-btn">Choose photos</button>
       <input id="sg-pic" type="file" accept="image/*" multiple hidden />
       <span id="sg-pic-name" class="sg-hint"></span>
     </div>
-    <button type="submit" class="go-btn">Send it in</button>
+    <button type="submit" class="go-btn">Send</button>
     <p class="sg-note" id="sg-note"></p>
   </form>
   {/* Asked when a chosen picture looks like a screenshot. */}
@@ -125,20 +124,9 @@ const headExtra = ldScript(graph);
        beside the button while the form is still on screen. -->
   <p class="sg-done" id="sg-done" hidden></p>
 
-  <p class="sg-fine">Writing about us? The numbers, image licences and caveats live on the <a href="/press">press page</a>.</p>
-
-  <h2>What helps most</h2>
-  <ul class="link-list">
-    <li><strong>Where exactly it stands.</strong> A street corner, a park entrance, or a dropped pin from Google Maps. The single most useful thing you can give us.</li>
-    <li><strong>Why it is remarkable.</strong> Old, enormous, strange, or tied to a local story.</li>
-    <li><strong>How thick the trunk is.</strong> You can measure it by putting your arms around it, and one adult hug is about a metre and a half.</li>
-    <li><strong>How you know.</strong> A link, a book, a plaque, or just that you grew up next to it.</li>
-    <li><strong>A photo you took yourself,</strong> if you have one. We can publish photos you took yourself or that carry an open licence.</li>
-  </ul>
-
-  <h2>Or fix something</h2>
+  <h2>Is something wrong on the map?</h2>
   <div class="prose-block">
-    <p>Spotted a wrong location, an age that looks off, or a tree that has fallen since we wrote about it? Those corrections are just as valuable. <a href={submitLink("correction")}>Send a correction</a> and say what is wrong.</p>
+    <p>If a tree is in the wrong place, has the wrong age or has fallen, you can let us know. <a href={submitLink("correction")}>Send a correction</a></p>
   </div>
 </main>
 <Fragment slot="scripts" set:html={`
@@ -219,11 +207,24 @@ const headExtra = ldScript(graph);
   if (kind && map[kind]) { document.getElementById('sg-kind').value = map[kind]; }
   // The dropdown is gone, so a deep link that is not about sending a tree has
   // to say so in words, or a privacy request looks like a tree form.
-  var kindNote = {correction: 'Sending a correction. Tell us what is wrong and where.',
-                  privacy: 'Sending a privacy request. Say what you would like removed.',
-                  copyright: 'Tell us which one. It comes off the site within a day while we look at it, and we write to you with what we decided. No account needed.'};
+  var kindNote = {copyright: 'Tell us which one. It comes off the site within a day while we look at it, and we write to you with what we decided. No account needed.'};
   var kn = kindNote[document.getElementById('sg-kind').value];
   if (kn) { var el = document.getElementById('sg-kindnote'); el.textContent = kn; el.hidden = false; }
+  // A link that is not about a new tree gets its own heading, without the
+  // invitation to add one (Hidde, 2026-12-23).
+  var heading = {correction: 'Send a correction', privacy: 'Send a privacy request',
+                 copyright: 'Is a photograph here yours?'}[document.getElementById('sg-kind').value];
+  if (heading) {
+    document.getElementById('sg-h1').textContent = heading;
+    document.title = heading + ' | Ancient Trees';
+    document.querySelectorAll('main > .answer-first, main > .prose-block, main > h2')
+      .forEach(function(el) { el.hidden = true; });
+  }
+  if (document.getElementById('sg-kind').value === 'correction') {
+    document.getElementById('sg-why-q').textContent = 'What is wrong?';
+    document.getElementById('sg-why-hint').hidden = true;
+    document.getElementById('sg-why').placeholder = '';
+  }
   if (document.getElementById('sg-kind').value === 'privacy') {
     ['sg-tree', 'sg-city', 'sg-where', 'sg-girth'].forEach(function(id) {
       var inp = document.getElementById(id);
@@ -238,12 +239,7 @@ const headExtra = ldScript(graph);
     document.getElementById('sg-email-row').hidden = !!session();
   }
   if (document.getElementById('sg-kind').value === 'copyright') {
-    // A photographer who followed the footer link lands on a page about
-    // them, not on the invitation to send trees (live check, 2026-12-06).
-    document.getElementById('sg-h1').textContent = 'Is a photograph here yours?';
     document.title = 'Copyright notice | Ancient Trees';
-    document.querySelectorAll('main > .answer-first, main > .prose-block, main > h2, main > .link-list, main > .sg-fine')
-      .forEach(function(el) { el.hidden = true; });
     ['sg-tree', 'sg-city', 'sg-girth'].forEach(function(id) {
       var inp = document.getElementById(id);
       inp.required = false;
@@ -491,7 +487,7 @@ const headExtra = ldScript(graph);
       // pressing again sends the words without it.
       if (paths.length < staged.photos.length && !window.__sgSendWithout) {
         window.__sgSendWithout = true;
-        inFlight = false; btn.disabled = false; btn.textContent = 'Send it in';
+        inFlight = false; btn.disabled = false; btn.textContent = 'Send';
         note.textContent = 'A photo could not be sent. Press send again to send without it, or try once more in a moment.';
         return;
       }
@@ -550,11 +546,11 @@ const headExtra = ldScript(graph);
         done.hidden = false;
         done.scrollIntoView({ block: 'center', behavior: 'smooth' });
       } else {
-        inFlight = false; btn.disabled = false; btn.textContent = 'Send it in';
+        inFlight = false; btn.disabled = false; btn.textContent = 'Send';
         note.textContent = 'That did not go through. Try again in a moment.';
       }
       }).catch(function() {
-        inFlight = false; btn.disabled = false; btn.textContent = 'Send it in';
+        inFlight = false; btn.disabled = false; btn.textContent = 'Send';
         note.textContent = 'No connection. Try again in a moment.';
       });
     });
