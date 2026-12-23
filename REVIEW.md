@@ -166,19 +166,3 @@ Web half: the last 24 hours were reader-judge, release-check, digest and log com
 - NOTE APP city-map-full.png (Aachen): the section heading "The one tree" reads oddly for a place with a single tree, and a second "Map" pill floats above the tab bar's Map tab; the two say the same thing. Look only.
 - NOTE APP collect-compare.png: no contradiction; copy and counts plausible. city.png, collect-away.png and collect-identify.png were not opened this run.
 
-## 2026-12-08 compliance
-
-Nothing new. No open rows. Checked this week's changes: the copyright notice route (privacy page names what is stored, five years, never shown; terms name the sender's confirmation and take-down; the public ledger data/copyright-claims.json holds no claimant name, address or words), the Bcc copy of replies to info+verstuurd@ (our own inbox, covered by the privacy page's mail sentence), translated stories on the phone (named), the digest clock (no reader data). Privacy and terms dated 6 December 2026.
-
-## 2026-12-08
-
-Tuesday, so no Monday duties. Last 24 hours: one reader tree (White Oak of Bryn Coed, bco_001, Pennsylvania), reader-judge and Android parity commits. No em dashes and no banned words in site/dist HTML (the two "must-see" hits are a third party's URL and headline in a source link).
-
-- WARN data/cities/bryn-coed.json bco_001 story: "It has had the whole meadow to itself, so it grew out instead of up" (and "young for a white oak, which can live two or three centuries") are causal and species claims no source says; the plaque only gives measurements and "100 to 150 years". Rule: no bridge claims, never fabricate (hard rule 2). Cut the "so" clause or source it.
-- WARN same story, "so even in bare winter that the crown reads as one shape" is ungrammatical ("so even ... that"). Replacement: "so even in bare winter the crown reads as one shape against the sky." The closer "If you know its history, tell us here." points to a field the page may not have.
-- NOTE same page: pin is a hand-placed approximate one, honestly labelled in the address; fine.
-- WARN APP tree-nophoto.png (Maastricht, Waldeckpark): the Species row shows "Caucasian Wingnut Pterocarya >" with the Latin name cut to the genus on the SE-size phone, so a species reads as a genus. Claims precision the screen does not give.
-- NOTE APP tree-nophoto.png: the "Add a photo" button in the "No photograph yet" card wraps to two lines; the same action sits in the bottom bar, so a shorter label ("Add") would fit. Look only.
-- NOTE APP species.png, tree.png, visitors.png: no contradiction, no cropped photograph, counts plausible.
-- Still standing from 2026-12-07 (grep today): WARN site/dist/miami/baobabs-of-collins-park.html and key-west/strangler-figs-of-the-key-west-cemetery.html "writer must not invent any" (public copy narrates process); WARN collections/ancient-oaks-of-europe.html, collections/europes-most-remarkable-yews.html and api/browse.json "every coordinate verified" (hard rule 2, about 1,860 pins approximate).
-

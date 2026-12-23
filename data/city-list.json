@@ -64,6 +64,14 @@
    "trees": 61
   },
   {
+   "city": "Montreal",
+   "country": "Canada",
+   "slug": "montreal",
+   "status": "published",
+   "demand_views_90d": null,
+   "trees": 14
+  },
+  {
    "city": "Kyoto",
    "country": "Japan",
    "slug": "kyoto",
@@ -79,14 +87,6 @@
    "slug": "copenhagen",
    "status": "published",
    "trees": 64
-  },
-  {
-   "city": "Montreal",
-   "country": "Canada",
-   "slug": "montreal",
-   "status": "published",
-   "demand_views_90d": null,
-   "trees": 14
   },
   {
    "city": "Amsterdam",
@@ -178,7 +178,7 @@
    "country": "Spain",
    "slug": "madrid",
    "status": "published",
-   "trees": 20
+   "trees": 21
   },
   {
    "city": "Nice",
@@ -623,7 +623,7 @@
    "slug": "rotterdam",
    "status": "published",
    "demand_views_90d": 104938,
-   "trees": 18
+   "trees": 19
   },
   {
    "city": "Warsaw",
