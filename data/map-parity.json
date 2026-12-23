@@ -2,6 +2,14 @@
  "_about": "Every way the maps differ between website, iPhone and Android, and what is owed. scripts/mapparity.py refuses a push that changes one platform's map without touching this file; qa check_map_parity_ledger() holds its shape. status: open (a platform owes the change), one-sided (different on purpose, with why), done. Hidde, 2026-11-20: \"niet alles moet hetzelfde maar als het kan wel\".",
  "rows": [
   {
+   "what": "Going to a place or a tree ends the map following you, and the place fits the strip between the controls and the sheet",
+   "since": "2026-12-23",
+   "web": "nothing to do: tree-map-js.ts makes its GeolocateControl without trackUserLocation, so the map never follows",
+   "ios": "TreeMap.swift go and travel: tracking off, centre and zoom by arithmetic (FarPlaceStaysWalk)",
+   "android": "TreeMapView.kt: following off when the map is moved to a place or a tree; its own fit already had room for the sheet",
+   "status": "done"
+  },
+  {
    "what": "When the map is built and which pin images it holds",
    "since": "2026-12-23",
    "web": "Nothing changed: the website has no sign-in wall over its map",
