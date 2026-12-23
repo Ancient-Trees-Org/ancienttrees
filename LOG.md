@@ -68,6 +68,7 @@ Hidde: "ik zag best veel rare copy op de website", then "Zet maar live" on the l
 - **/sources** printed our import notes as register names. Every register now has a line written for readers in PUBLIC_CREDIT (sources.ts), and qa refuses one without. Licences and prescribed credits kept.
 - **The fixed texts in seven languages**, read against the English: website, sign-in, footer, app popup, unsubscribe page. Portuguese spoke "tu" and "você" in one sheet and says "tu" now; Japanese was blunt in the footer and sign-in and is polite everywhere, like the apps; "sustainable platform" read as eco-friendly and now says standing on its own feet; the sign-in promised a reply to every vote in Dutch, German, French and Italian. Same words on iPhone and Android, with their next build. "Volgend", "Gefolgt" and "Abonné" stay: Instagram's own words.
 - **Not read**: the stories on the tree pages, and their translations (Hidde: "de boom verhalen zijn prima").
+- **Seen live afterwards, in all seven languages**: the Japanese home headline ended on two full stops ("。."), and a country page wrote "The oldest of them is The Wodanseiken". Both fixed in the templates (`HomePage.astro`, `[country].astro`).
 
 ## 2026-12-23 session: Hidde walks the app as a new person, first three things
 

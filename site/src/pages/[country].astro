@@ -254,7 +254,7 @@ const firstSentence = intro.data.intro.split(". ")[0] + ".";
 const introRest = intro.data.intro.slice(firstSentence.length).trimStart();
 const oldestLine =
   oldest && oldestCityStat
-    ? ` The oldest of them is ${oldest.name} in ${oldestCityStat.cityName}${ageInSentence(oldest) ? `, ${ageInSentence(oldest)}` : ""}.`
+    ? ` The oldest of them is ${oldest.name.replace(/^The /, "the ")} in ${oldestCityStat.cityName}${ageInSentence(oldest) ? `, ${ageInSentence(oldest)}` : ""}.`
     : "";
 
 const oldestTslug = oldestTrees.length ? oldestTrees[0].tslug : null;
