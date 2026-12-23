@@ -2,6 +2,15 @@
  "_about": "Every way the maps differ between website, iPhone and Android, and what is owed. scripts/mapparity.py refuses a push that changes one platform's map without touching this file; qa check_map_parity_ledger() holds its shape. status: open (a platform owes the change), one-sided (different on purpose, with why), done. Hidde, 2026-11-20: \"niet alles moet hetzelfde maar als het kan wel\".",
  "rows": [
   {
+   "what": "The map tells the notification question that the tree page over it went down, so a new account is asked after its first tree",
+   "since": "2026-12-23",
+   "web": "nothing to do: the website sends no notifications",
+   "ios": "MapTab.swift sets navigator.treeRisen; ContentView.treeOpen",
+   "android": "MainActivity.kt passes treeOpen from rise.standing and the open pages",
+   "status": "one-sided",
+   "why": "Notifications exist in the apps only"
+  },
+  {
    "what": "Going to a place or a tree ends the map following you, and the place fits the strip between the controls and the sheet",
    "since": "2026-12-23",
    "web": "nothing to do: tree-map-js.ts makes its GeolocateControl without trackUserLocation, so the map never follows",
