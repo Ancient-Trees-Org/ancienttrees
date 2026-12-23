@@ -23078,6 +23078,32 @@
    "seen": "2026-12-23",
    "judged": "2026-12-23",
    "published_as": "mandrem/mdm_001"
+  },
+  {
+   "sighting_id": "c97873dd-c706-47f8-9fd5-671de05def47",
+   "user_id": "p_509872fdf0d610368f037fd5",
+   "mine": true,
+   "name": "",
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 52.3731,
+   "longitude": 4.8922,
+   "near": "London",
+   "location_kind": null,
+   "photo": "p_509872fdf0d610368f037fd5/C97873DD-C706-47F8-9FD5-671DE05DEF47.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "nearest_published_m": 358114,
+   "sent_for": "lon_001",
+   "status": "held",
+   "why": "Sent from our own UI-test account as the Totteridge Yew: the photograph shows a great camphor-like tree on a mound behind a wooden fence, and the coordinate is the test phone's default point in Amsterdam. Test data, no mail.",
+   "seen": "2026-12-23",
+   "hold": "no_location",
+   "judged": "2026-12-23"
   }
  ]
 }

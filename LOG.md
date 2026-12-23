@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 reader judge: one test photograph, nothing from readers
+
+- Nothing from readers came in. The one queued photograph was the app's UI-test account (apptest, named "Demo") sending a camphor-like tree on a fenced mound as the Totteridge Yew (lon_001), placed on the test phone's default point in Amsterdam. Both looks, ours and the blind one, saw another tree. Recorded as `other_tree`, then held `no_location` as test data with no mail, the same as this morning's send from the same account.
+- No copyright notices, reports, note checks, reader edits, feedback or tips open. The 12 leads still at `lead` are our own account's (`mine`) and were left alone. `reader_backlog.py --unjudged` was empty at the start and the end; qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-23 session: new people are asked about notifications after their first tree
 
 - **Hidde**: "is dit slim is dit hoe iedereen het doet veel vragen", then "Ja, verplaats de vraag". It came right after signing in and the location question.

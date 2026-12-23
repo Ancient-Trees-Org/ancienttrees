@@ -13205,6 +13205,12 @@
    "outcome": "form_tip",
    "tip": 2943,
    "date": "2026-12-23"
+  },
+  "c97873dd-c706-47f8-9fd5-671de05def47": {
+   "outcome": "held",
+   "date": "2026-12-23",
+   "tree_id": "lon_001",
+   "reason": "Sent from our own UI-test account (name Demo) for the Totteridge Yew: the photograph shows a tall broadleaf evergreen, camphor-like, with one massive trunk on a fenced grassy mound, not the low multi-stemmed churchyard yew. The coordinate is the test phone's default point in Amsterdam, 358 km from t"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
