@@ -58,6 +58,11 @@ public final class AppSwitches {
     private(set) var pushTreesShare = 0
     private(set) var pushTreesLangs = ["en"]
 
+    /// A 3000 PIXEL COPY of each photograph (Kit/LargePhotos.swift): OFF until the
+    /// feed says so, then for this many accounts in a hundred, 0 being our own alone.
+    private(set) var largePhotos = false
+    private(set) var largePhotosShare = 0
+
     /// How many digits the code in the sign-in mail has ("code_length" in the feed):
     /// the one at which the field sends by itself. Eight until the feed says six.
     public private(set) var codeLength = 8
@@ -93,6 +98,8 @@ public final class AppSwitches {
         pushShare = (s["push_share"] as? Int) ?? 0
         pushTreesShare = (s["push_trees_share"] as? Int) ?? 0
         pushTreesLangs = (s["push_trees_langs"] as? [String]) ?? ["en"]
+        largePhotos = (s["large_photos"] as? Bool) ?? false
+        largePhotosShare = (s["large_photos_share"] as? Int) ?? 0
         codeLength = Self.codeLength(feed: s["code_length"])
         appleSheet = Self.appleSheet(feed: s["apple_sheet"], args: ProcessInfo.processInfo.arguments)
         if Self.wallForced {

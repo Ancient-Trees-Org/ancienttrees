@@ -13,6 +13,16 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 session: a large copy of each photograph, step 1 and 2 of 4 (iPhone, our own accounts only)
+
+- **Why**: we keep 1,600 pixels and throw the rest away. Hidde: "gewoon voor de toekomst van het product ... het is toch wel zonde als ze worden verkleind", then "Ja, in stappen".
+- **Measured** on 60 large photographs: 3,000 pixels is 2.9 MB as JPEG .80 (nine in ten under 3.9), 1.7 as HEIC. JPEG, so Android and the web can show it. AllTrails showed 2,048 on the one photograph measured.
+- **Built**: `Kit/LargePhotos.swift`. The small photograph goes first and everything keeps using it. The large one follows over wifi only, into its own private bucket (`supabase/large-photos.sql`), outside the repository and `backup_storage.py`. A failure is silent and tried again at the next opening.
+- **Switch**: `large_photos` and `large_photos_share` in data/app-switches.json; 0 is our own accounts. Nobody at all until the SQL is pasted.
+- **A removed further photograph** takes that tree's large extras with it: the account numbers them by place, and the wrong large one could end up beside a small one.
+- **Not built yet**: showing it (zooming in), Android, the web, a warning at 70% of Supabase's storage or egress. The warning comes before anybody but us is let in.
+- **Steps**: 1 measure, 2 Hidde's own phone, 3 a small share and a week of numbers (`large_photo` in PostHog: sent, kb), 4 everybody.
+
 ## 2026-12-23 session: the Android camera starts again on every Android 17 phone (for build 17)
 
 - **What was wrong**: on Android 17 phones that list a newer HDR profile (8192), "Take a photograph" opened the camera and closed it at once, without a word. CameraX 1.4.2 could not read the profile; Google's release notes name the fault for 1.5.1 and older. Found by two walks that failed on the Android 17 emulator. Build 16 has it.

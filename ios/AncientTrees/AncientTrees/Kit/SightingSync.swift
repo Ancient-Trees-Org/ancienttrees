@@ -414,6 +414,7 @@ enum SightingSync {
            signStored != nil || sightings.signImage(sighting) == nil,
            extrasStored.count == extraImages.count {
             await MainActor.run { sightings.markSynced(sighting.id, sent: sighting) }
+            LargePhotos.shared.send()
         }
     }
 
@@ -427,6 +428,7 @@ enum SightingSync {
         for n in 1...Sightings.maxExtras {
             await deleteObject("\(s.userId)/\(Sightings.extraFile(id, n))", token: s.accessToken)
         }
+        if AppSwitches.shared.largePhotos { await LargePhotos.deleteAll(id, session: s) }
         // Only the server's yes clears the pending delete; until then merge
         // keeps skipping the row and the next merge tries again.
         if await Supa.delete("/rest/v1/sightings?id=eq.\(id.uuidString)", token: s.accessToken) {

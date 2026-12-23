@@ -764,6 +764,8 @@ final class Sightings {
         }.max() ?? 0) + 1
         let file = Self.extraFile(id, n)
         guard (try? data.write(to: folder.appendingPathComponent(file))) != nil else { return }
+        // The account numbers them by their place; after a removal the two differ.
+        if n == files.count + 1 { LargePhotos.shared.keep(image, as: file) }
         var months = all[i].extraMonths ?? []
         while months.count < files.count { months.append(nil) }
         months = Array(months.prefix(files.count))
@@ -806,6 +808,7 @@ final class Sightings {
         var files = all[i].extraPhotos ?? []
         guard files.indices.contains(n) else { return }
         try? FileManager.default.removeItem(at: folder.appendingPathComponent(files[n]))
+        LargePhotos.shared.forgetExtras(id)
         files.remove(at: n)
         var months = all[i].extraMonths ?? []
         if months.indices.contains(n) { months.remove(at: n) }
@@ -1044,10 +1047,17 @@ final class Sightings {
             let file = s.id.uuidString + ".jpg"
             try? data.write(to: folder.appendingPathComponent(file))
             s.photo = file
+            if let image { LargePhotos.shared.keep(image, as: file) }
         }
         if let sign { s.signPhoto = writeSign(sign, for: s.id) }
         if !extras.isEmpty {
             (s.extraPhotos, s.extraMonths) = writeExtras(extras, months: extraMonths, for: s.id)
+            // Only when every one was written, so number n is the same picture there.
+            if s.extraPhotos?.count == min(extras.count, Self.maxExtras) {
+                for (n, img) in extras.prefix(Self.maxExtras).enumerated() {
+                    LargePhotos.shared.keep(img, as: Self.extraFile(s.id, n + 1))
+                }
+            }
         }
         s.dateBasis = dateBasis
         if draft { s.draft = true }
@@ -1247,6 +1257,7 @@ final class Sightings {
         guard !all.isEmpty else { return }
         let unsent = all.filter { $0.syncedAt == nil }
         for s in all where s.syncedAt != nil {
+            LargePhotos.shared.forget(s.id)
             for f in [s.photo, s.signPhoto].compactMap({ $0 }) {
                 try? FileManager.default.removeItem(at: folder.appendingPathComponent(f))
             }
@@ -1288,6 +1299,7 @@ final class Sightings {
             try? FileManager.default.removeItem(at: folder.appendingPathComponent(f))
         }
         let gone = all[i].id
+        LargePhotos.shared.forget(gone)
         all.remove(at: i)
         persist()
         markDeleting(gone)
