@@ -413,8 +413,9 @@ fun MapTab(
             is SearchHit.State -> FocusPlace.State(hit.name)
             else -> null
         }
-        // A PLACE RAISES THE LIST ONE STOP, NEVER LOWERS IT (Hidde, 2026-11-04).
-        if ((hit is SearchHit.City || hit is SearchHit.Country || hit is SearchHit.State || hit is SearchHit.Place) && (sheet.height == SheetHeight.PEEK || sheet.height == SheetHeight.BAR)) sheet.height = SheetHeight.CARD
+        // A PLACE OPENS THE LIST HALFWAY, ALWAYS (MapTab.swift; Hidde, 2026-12-23): under a list
+        // pulled to the top the map moved unseen.
+        if (hit is SearchHit.City || hit is SearchHit.Country || hit is SearchHit.State || hit is SearchHit.Place) sheet.height = SheetHeight.HALF
         flownPlace = hit as? SearchHit.Place
         selected = null
         val c = catalogue ?: return

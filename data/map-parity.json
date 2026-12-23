@@ -2,6 +2,15 @@
  "_about": "Every way the maps differ between website, iPhone and Android, and what is owed. scripts/mapparity.py refuses a push that changes one platform's map without touching this file; qa check_map_parity_ledger() holds its shape. status: open (a platform owes the change), one-sided (different on purpose, with why), done. Hidde, 2026-11-20: \"niet alles moet hetzelfde maar als het kan wel\".",
  "rows": [
   {
+    "what": "A city, a country, a state or any place picked opens the list at its middle stop, also from a full list",
+    "since": "2026-12-23",
+    "web": "the phone page opens a city on its own page with the map in view",
+    "ios": "MapTab.swift, take of a search hit",
+    "android": "MapTab.kt take()",
+    "status": "both phones",
+    "why": "Hidde: under a full list the jump could not be seen"
+  },
+  {
    "what": "The map tells the notification question that the tree page over it went down, so a new account is asked after its first tree",
    "since": "2026-12-23",
    "web": "nothing to do: the website sends no notifications",

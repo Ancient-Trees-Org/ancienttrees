@@ -78,6 +78,26 @@ struct SaveHeart: View {
         }
     }
 
+    /// The disc itself, also drawn on the picture that explains it (Collect.swift mission).
+    static func disc(saved: Bool) -> some View {
+        Image(systemName: saved ? "bookmark.fill" : "bookmark")
+            .font(.system(size: 15, weight: .semibold))
+            // Ink empty, moss filled once saved, as the website's
+            // .heart-card[aria-pressed="true"] (data/save-on-photo.json).
+            .foregroundStyle(saved
+                             ? Color(red: 0x4A / 255, green: 0x6B / 255, blue: 0x2A / 255)
+                             : Color(red: 0x26 / 255, green: 0x30 / 255, blue: 0x1E / 255))
+            .frame(width: 32, height: 32)
+            .background(.white, in: .circle)
+            .shadow(color: .black.opacity(0.18), radius: 2, y: 1)
+            // In the TOP RIGHT of Apple's 44-point tap target
+            // (scripts/appfit.py), 2 in, so with the callers' 6 the disc
+            // stands 8 from the corner, as on the website.
+            .padding([.top, .trailing], 2)
+            .frame(width: 44, height: 44, alignment: .topTrailing)
+            .contentShape(.rect)
+    }
+
     @ViewBuilder private var glyph: some View {
         switch look {
         case .onPhoto:
@@ -99,22 +119,7 @@ struct SaveHeart: View {
             // .heart-card, a white 32-point disc with a soft shadow, a 16-point
             // ink bookmark, 8 from the photograph's top and right. White in
             // dark mode too, because it sits on a photograph, not the page.
-            Image(systemName: isSaved ? "bookmark.fill" : "bookmark")
-                .font(.system(size: 15, weight: .semibold))
-                // Ink empty, moss filled once saved, as the website's
-                // .heart-card[aria-pressed="true"] (data/save-on-photo.json).
-                .foregroundStyle(isSaved
-                                 ? Color(red: 0x4A / 255, green: 0x6B / 255, blue: 0x2A / 255)
-                                 : Color(red: 0x26 / 255, green: 0x30 / 255, blue: 0x1E / 255))
-                .frame(width: 32, height: 32)
-                .background(.white, in: .circle)
-                .shadow(color: .black.opacity(0.18), radius: 2, y: 1)
-                // In the TOP RIGHT of Apple's 44-point tap target
-                // (scripts/appfit.py), 2 in, so with the callers' 6 the disc
-                // stands 8 from the corner, as on the website.
-                .padding([.top, .trailing], 2)
-                .frame(width: 44, height: 44, alignment: .topTrailing)
-                .contentShape(.rect)
+            Self.disc(saved: isSaved)
         case .plain:
             Image(systemName: isSaved ? "bookmark.fill" : "bookmark")
                 .font(.system(size: 17, weight: .medium))

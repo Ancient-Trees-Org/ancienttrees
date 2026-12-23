@@ -6,7 +6,6 @@
     <string name="mt_signin_prompt">Registreer en log in om bomen toe te voegen en te bewaren.</string>
     <string name="mt_collected">Verzameld</string>
     <string name="mt_signin_collect">Log in om bomen toe te voegen met je camera of uit je foto\'s.</string>
-    <string name="mt_collected_empty">Je kunt een boom toevoegen door een foto te maken of er een te uploaden die je al hebt.</string>
     <string name="mt_all_countries">Alle landen</string>
     <plurals name="mt_followers">
         <item quantity="one">volger</item>
@@ -69,4 +68,6 @@
     <string name="mt_collect_body">Je kunt een boom verzamelen met een foto die je daar maakt, of een die je al hebt.</string>
     <string name="mt_camera">Camera</string>
     <string name="mt_your_photos">Je foto\'s</string>
+    <string name="mt_want_title">Bewaar de bomen die je wilt bezoeken</string>
+    <string name="mt_want_body">Tik op de bladwijzer bij een boom en je vindt hem hier terug.</string>
 </resources>

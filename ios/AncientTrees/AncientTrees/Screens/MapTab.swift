@@ -944,13 +944,13 @@ struct MapTab: View {
                 case .state(let name): focusPlace = .state(name)
                 default: focusPlace = nil
                 }
-                // A PLACE RAISES THE LIST ONE STOP, NEVER LOWERS IT (Hidde,
-                // 2026-11-04: "het lijkt me logisch dat die lijst standaard wat
-                // hoger zit"). Apple Maps and Google Maps lift their sheet to a
-                // middle stop for a picked place, so its name, count, share and
-                // first card are in view; a sheet you raised yourself stays.
+                // A PLACE OPENS THE LIST HALFWAY, ALWAYS (Hidde, 2026-12-23: "dan
+                // heb je helemaal niet door dat je naar dat land springt"), as
+                // Apple Maps and Google Maps bring their sheet to a middle stop
+                // for a picked place. From 2026-11-04 it only ever went up, so
+                // under a list pulled to the top the map moved unseen.
                 switch hit {
-                case .city, .country, .state: if sheetHeight == .peek || sheetHeight == .bar { sheetHeight = .card }
+                case .city, .country, .state: withAnimation(.spring(duration: 0.3)) { sheetHeight = .half }
                 default: break
                 }
                 selected = nil
@@ -1035,15 +1035,15 @@ struct MapTab: View {
                 }
     }
 
-    /// Look at a town a search found, ours or not. The sheet rises to its
-    /// card stop, a deliberate move rather than the map settling, so the
+    /// Look at a town a search found, ours or not. The sheet goes to its
+    /// middle stop, a deliberate move rather than the map settling, so the
     /// empty card (or the town's trees) is what you see next.
     private func showPlace(_ p: PlaceOnMap) {
         selected = nil
         filters = MapFilters()
         flownPlace = p
         fly(to: p.lat, lng: p.lng, span: p.span)
-        if sheetHeight == .peek || sheetHeight == .bar { sheetHeight = .card }
+        withAnimation(.spring(duration: 0.3)) { sheetHeight = .half }
     }
 
     /// The cross: the list comes back at the height it had, the pin shrinks.

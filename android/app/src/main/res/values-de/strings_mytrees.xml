@@ -6,7 +6,6 @@
     <string name="mt_signin_prompt">Registriere dich und melde dich an, um Bäume hinzuzufügen und zu speichern.</string>
     <string name="mt_collected">Gesammelt</string>
     <string name="mt_signin_collect">Melde dich an, um Bäume mit deiner Kamera oder aus deinen Fotos hinzuzufügen.</string>
-    <string name="mt_collected_empty">Du kannst einen Baum hinzufügen, indem du ein Foto machst oder eines hochlädst, das du schon hast.</string>
     <string name="mt_all_countries">Alle Länder</string>
     <plurals name="mt_followers">
         <item quantity="one">Follower</item>
@@ -69,4 +68,6 @@
     <string name="mt_collect_body">Du kannst einen Baum mit einem Foto sammeln, das du dort machst oder schon hast.</string>
     <string name="mt_camera">Kamera</string>
     <string name="mt_your_photos">Deine Fotos</string>
+    <string name="mt_want_title">Speichere die Bäume, die du besuchen möchtest</string>
+    <string name="mt_want_body">Tippe bei einem Baum auf das Lesezeichen, dann findest du ihn hier wieder.</string>
 </resources>

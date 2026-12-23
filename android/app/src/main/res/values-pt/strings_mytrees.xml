@@ -6,7 +6,6 @@
     <string name="mt_signin_prompt">Regista-te e inicia sessão para adicionar e guardar árvores.</string>
     <string name="mt_collected">Colecionadas</string>
     <string name="mt_signin_collect">Inicia sessão para adicionar árvores com a câmara ou a partir das tuas fotos.</string>
-    <string name="mt_collected_empty">Podes adicionar uma árvore tirando uma fotografia ou carregando uma que já tenhas.</string>
     <string name="mt_all_countries">Todos os países</string>
     <plurals name="mt_followers">
         <item quantity="one">seguidor</item>
@@ -69,4 +68,6 @@
     <string name="mt_collect_body">Podes colecionar uma árvore com uma fotografia tirada no local ou uma que já tenhas.</string>
     <string name="mt_camera">Câmara</string>
     <string name="mt_your_photos">As tuas fotos</string>
+    <string name="mt_want_title">Guarda as árvores que queres visitar</string>
+    <string name="mt_want_body">Toca no marcador de uma árvore e encontra-la aqui.</string>
 </resources>

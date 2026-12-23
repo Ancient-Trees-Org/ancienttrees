@@ -303,6 +303,10 @@ final class AncientTreesUITests: XCTestCase {
         let app = launch(["-tab=2", "-signed-in"])
         XCTAssertTrue(app.otherElements["collect-mission"].waitForExistence(timeout: 12),
                       "no mission on the collection's day zero")
+        // The other tab explains the bookmark (Hidde, 2026-12-23).
+        app.buttons["lane-want"].firstMatch.tapWhenSettled()
+        XCTAssertTrue(app.otherElements["want-mission"].waitForExistence(timeout: 6), "Want to visit does not explain itself")
+        XCTAssertTrue(app.descendants(matching: .any)["want-find-trees"].exists)
         XCTAssertFalse(app.staticTexts["Species collected"].exists,
                        "the empty stamp grid renders before the first tick")
         // The camera in the middle of the bar, which is the way to collect a

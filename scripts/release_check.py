@@ -150,7 +150,7 @@ def ios_stages():
                                         "FeedRefreshWalk", "LocationAskWalk", "PersonProfileWalk",
                                         "ShareProfileWalk", "ShareOwnPhotoWalk", "TreeCardDragWalk", "UndoWalk",
                                         "WantRemoveWalk", "AddTileWalk", "AmbassadorAskWalk",
-                                        "ReviewNotReallyWalk", "PushWalk", "FarPlaceStaysWalk", "GreySpeciesWalk", "CountryFilterWalk")]), 40 * MIN,
+                                        "ReviewNotReallyWalk", "PushWalk", "FarPlaceStaysWalk", "GreySpeciesWalk", "CountryFilterWalk", "PlaceOpensHalfwayWalk")]), 40 * MIN,
               ["ios:walk:ReviewNotReallyWalk"]),
     ] + [
         # EVERY LANGUAGE (Hidde, 2026-12-10, after build 50 crashed in French and

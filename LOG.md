@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 session: Hidde walks the app as a new person, first three things
+
+- **Both tabs of the profile explain themselves** until they hold their first tree: Collected as it was, Want to visit new (three other trees near you, the bookmark on the middle one, "Save the trees you want to visit", Find trees near you). Before, one saved tree took the picture away and left a grey line. iPhone and Android, eight languages. The website still has its ghost row.
+- **A city or a country opens the list halfway, always** (Hidde: "dan heb je helemaal niet door dat je naar dat land springt"), from a tree page, Discover and search. It reverses 2026-11-04's "raises, never lowers". Test: PlaceOpensHalfwayWalk.
+- **Sign-in mail: the link first, the code small under it** (his word). In supabase/functions/send-email/index.ts, NOT LIVE until the function is deployed. Counted since 12-14: of 183 people who asked for a mail 176 got in, 124 with the code and 52 with the link, so both stay.
+- **The bookmark he had not made** came with the account: his +2 address dates from 2026-09-25, not from today. No event of today saved a tree, and the row is gone since he took it off, so what put it there is not proven. The account is in data/our-accounts.json.
+
 ## 2026-12-23 session: deleting your own photograph takes the public copy too
 
 - **Fault**: on the iPhone and on the website (the tree page's "delete photo" and Edit tree's "Remove this tree") the row and the private file went, and `shared-sightings/<user>/<sighting>.jpg` stayed open to anyone with the address. Android already removed it.

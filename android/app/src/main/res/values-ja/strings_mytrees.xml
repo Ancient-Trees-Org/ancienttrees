@@ -6,7 +6,6 @@
     <string name="mt_signin_prompt">登録してサインインすると、木を追加して保存できます。</string>
     <string name="mt_collected">コレクション</string>
     <string name="mt_signin_collect">ログインすると、カメラや写真から木を追加できます。</string>
-    <string name="mt_collected_empty">写真を撮るか、すでにある写真をアップロードして木を追加できます。</string>
     <string name="mt_all_countries">すべての国</string>
     <plurals name="mt_followers">
         <item quantity="other">フォロワー</item>
@@ -68,4 +67,6 @@
     <string name="mt_collect_body">その場で撮った写真や、すでにある写真で木を集められます。</string>
     <string name="mt_camera">カメラ</string>
     <string name="mt_your_photos">あなたの写真</string>
+    <string name="mt_want_title">行きたい木を保存しよう</string>
+    <string name="mt_want_body">木のブックマークをタップすると、ここに表示されます。</string>
 </resources>

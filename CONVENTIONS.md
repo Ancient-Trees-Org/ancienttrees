@@ -4990,3 +4990,7 @@ What it answers: about ten screenshots in five weeks, each a mail and days of wa
 Hidde: "hoe snel loggen we mensen eigenlijk uit en wat is conventie". **Google** (its help pages, through search): you stay signed in until you choose sign out, and other devices are signed out one by one from a list of your devices. **Supabase** (docs, read): a session lasts indefinitely by default, and a sign-out without a scope ends every session of the account. Airbnb shows a device history; what its sign-out ends was not found.
 
 **Ours:** signed in until you sign out, on this device only (`scope=local`), on all three surfaces. No list of devices: nobody asked for one.
+
+## A place you pick opens the list halfway (2026-12-23)
+
+Apple Maps and Google Maps bring their sheet to a middle stop for a picked place, from memory; the map moving is what says you went somewhere. Ours raised a low list and left a high one (2026-11-04), so from a full list the jump could not be seen. Hidde, 2026-12-23: always halfway.

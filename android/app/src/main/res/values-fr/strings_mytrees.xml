@@ -6,7 +6,6 @@
     <string name="mt_signin_prompt">Inscris-toi et connecte-toi pour ajouter et garder des arbres.</string>
     <string name="mt_collected">Collectés</string>
     <string name="mt_signin_collect">Connecte-toi pour ajouter des arbres avec ton appareil photo ou depuis tes photos.</string>
-    <string name="mt_collected_empty">Vous pouvez ajouter un arbre en prenant une photo ou en envoyant une que vous avez déjà.</string>
     <string name="mt_all_countries">Tous les pays</string>
     <plurals name="mt_followers">
         <item quantity="one">abonné</item>
@@ -69,4 +68,6 @@
     <string name="mt_collect_body">Vous pouvez collectionner un arbre avec une photo prise sur place ou une que vous avez déjà.</string>
     <string name="mt_camera">Appareil photo</string>
     <string name="mt_your_photos">Vos photos</string>
+    <string name="mt_want_title">Enregistrez les arbres que vous voulez visiter</string>
+    <string name="mt_want_body">Touchez le signet d’un arbre et vous le retrouverez ici.</string>
 </resources>

@@ -427,8 +427,9 @@ private fun MyTreesInner(
                     val nothing = visited.isEmpty() && wishlist.isEmpty() && ownTrees.isEmpty() && mine.sent.isEmpty()
                     val missed = nothing && (mine.missed || saves.missed)
                     if (shows && missed) NotLoaded(actions.reload)
-                    else if (shows && nothing) {
-                        Mission(catalogue, origin, saves, mine, actions)
+                    // BOTH TABS FROM THE FIRST DAY (Collect.swift; Hidde, 2026-12-23): each explains
+                    // itself until it holds its first tree.
+                    if (shows && !missed && (if (lane == TreesLane.SEEN) timeline.isEmpty() else wishlist.isEmpty())) {
                         // Open at full height while it is empty, once (Collect.swift mission): at half the
                         // two buttons stood under the tab bar on a small phone.
                         LaunchedEffect(Unit) {
@@ -438,7 +439,7 @@ private fun MyTreesInner(
                             if (sheet.height == SheetHeight.HALF) sheet.height = SheetHeight.FULL
                         }
                     }
-                    if (!shows || !nothing) {
+                    if (!shows || !missed) {
                         val lands = if (lane == TreesLane.SEEN) timeline.mapNotNull(::countryOf) else wishlist.map { it.country }
                         LanePicker(lane, filter = { m ->
                             if (shows) CountryFilter(countriesOf(lands), if (lane == TreesLane.SEEN) timeline.size else wishlist.size, country, m) { country = it }
@@ -457,6 +458,7 @@ private fun MyTreesInner(
                             cityOf = ::cityOf,
                             mine = mine,
                             actions = actions,
+                            mission = { Mission(lane == TreesLane.WANT, catalogue, origin, saves, mine, actions) },
                         )
                     }
                     Spacer(Modifier.height(24.dp))
@@ -733,8 +735,8 @@ private fun LaneContent(
     cityOf: (TimelineItem) -> String?,
     mine: MyTrees,
     actions: MyTreesActions,
+    mission: @Composable () -> Unit,
 ) {
-    val brand = Brand.colors
     Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(12.dp)) {
         if (!shows) {
             SignedOutLane(lane, actions)
@@ -744,7 +746,7 @@ private fun LaneContent(
         if (lane == TreesLane.SEEN) {
             val shown = if (country == null) timeline else timeline.filter { countryOf(it) == country }
             if (timeline.isEmpty()) {
-                Text(stringResource(R.string.mt_collected_empty), fontSize = 15.sp, color = brand.inkSoft, modifier = Modifier.padding(top = 4.dp))
+                mission()
             } else {
                 // THREE ACROSS, Instagram's profile grid, Discover's rounded tiles.
                 val add: List<@Composable () -> Unit> =
@@ -767,7 +769,7 @@ private fun LaneContent(
         } else {
             val list = wishlist.filter { country == null || it.country == country }
             if (list.isEmpty()) {
-                WantEmpty(actions.showMap)
+                mission()
             } else {
                 // THE SAME GRID as Collected (Hidde, 2026-10-09).
                 val tiles: List<@Composable () -> Unit> = list.map { t ->
@@ -899,17 +901,6 @@ private fun AddTile(add: () -> Unit) {
     }
 }
 
-/** wantEmpty: Discover's own empty row, three ghosts 2 apart, then the way to the map. */
-@Composable
-private fun WantEmpty(showMap: () -> Unit) {
-    Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
-        Row(horizontalArrangement = Arrangement.spacedBy(2.dp)) {
-            for (i in 0 until 3) Box(Modifier.weight(1f)) { WantGhost(mark = i == 0) }
-        }
-        WantInvite(showMap)
-    }
-}
-
 /** wantInvite: "Find trees near you", bordered, 50 high, to the map tab. */
 @Composable
 private fun WantInvite(showMap: () -> Unit) {
@@ -1006,7 +997,7 @@ private fun NotLoaded(retry: () -> Unit) {
 
 /** Three real trees near you, fanned: what a collection looks like (Collect.swift sampleCollection). */
 @Composable
-private fun SampleCollection(trees: List<Tree>, mine: MyTrees) {
+private fun SampleCollection(trees: List<Tree>, mine: MyTrees, want: Boolean) {
     if (trees.size < 3) return
     val brand = Brand.colors
     Box(Modifier.fillMaxWidth().height(224.dp).clearAndSetSemantics {}, contentAlignment = Alignment.TopCenter) {
@@ -1020,7 +1011,9 @@ private fun SampleCollection(trees: List<Tree>, mine: MyTrees) {
                     .shadow(8.dp, TILE),
             ) {
                 CollectedTile(if (i == 1) trees[i].city else null) { OursPicture(trees[i], null, mine) }
-                if (i == 1) Icon(Sym.VerifiedFill, null, tint = brand.moss, modifier = Modifier.align(Alignment.TopEnd).padding(6.dp).size(30.dp)
+                // The button they will meet on every photograph (SaveMark).
+                if (i == 1 && want) Box(Modifier.align(Alignment.TopEnd).padding(8.dp)) { SaveDisc(true) }
+                else if (i == 1) Icon(Sym.VerifiedFill, null, tint = brand.moss, modifier = Modifier.align(Alignment.TopEnd).padding(6.dp).size(30.dp)
                     .drawBehind { drawCircle(Color.White, radius = size.minDimension * 0.3f) })
             }
         }
@@ -1029,19 +1022,19 @@ private fun SampleCollection(trees: List<Tree>, mine: MyTrees) {
 
 /** Day zero: what a collection is and the two ways to start it (Collect.swift mission, 2026-12-22). */
 @Composable
-private fun Mission(catalogue: Catalogue, origin: Here, saves: Saves, mine: MyTrees, actions: MyTreesActions) {
+private fun Mission(want: Boolean, catalogue: Catalogue, origin: Here, saves: Saves, mine: MyTrees, actions: MyTreesActions) {
     val brand = Brand.colors
     val sample = remember(catalogue, origin) {
         catalogue.trees.asSequence()
             .filter { it.id !in saves.hearts && it.id !in saves.collected && it.photo != null }
-            .sortedBy { Geo.km(origin.lat, origin.lng, it.lat, it.lng) }.take(3).toList()
-    }
-    Column(Modifier.fillMaxWidth().testTag("collect-mission"), horizontalAlignment = Alignment.CenterHorizontally) {
-        SampleCollection(sample, mine)
-        Text(stringResource(R.string.mt_no_trees), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 24.sp, lineHeight = 29.sp, color = brand.ink, textAlign = TextAlign.Center)
-        Text(stringResource(R.string.mt_collect_body), fontSize = 15.sp, color = brand.inkSoft, textAlign = TextAlign.Center,
+            .sortedBy { Geo.km(origin.lat, origin.lng, it.lat, it.lng) }.take(6).toList()
+    }.let { if (want && it.size == 6) it.takeLast(3) else it.take(3) }
+    Column(Modifier.fillMaxWidth().testTag(if (want) "want-mission" else "collect-mission"), horizontalAlignment = Alignment.CenterHorizontally) {
+        SampleCollection(sample, mine, want)
+        Text(stringResource(if (want) R.string.mt_want_title else R.string.mt_no_trees), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 24.sp, lineHeight = 29.sp, color = brand.ink, textAlign = TextAlign.Center)
+        Text(stringResource(if (want) R.string.mt_want_body else R.string.mt_collect_body), fontSize = 15.sp, color = brand.inkSoft, textAlign = TextAlign.Center,
             modifier = Modifier.padding(top = 8.dp).padding(horizontal = 24.dp))
-        Box(Modifier.padding(top = 20.dp)) { AddPair(actions, centred = true) }
+        Box(Modifier.padding(top = 20.dp)) { if (want) WantInvite(actions.showMap) else AddPair(actions, centred = true) }
     }
 }
 

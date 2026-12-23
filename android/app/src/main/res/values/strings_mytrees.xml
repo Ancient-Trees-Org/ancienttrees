@@ -6,7 +6,6 @@
     <string name="mt_signin_prompt">Register and sign in to add and save trees.</string>
     <string name="mt_collected">Collected</string>
     <string name="mt_signin_collect">Sign in to add trees with your camera or from your photos.</string>
-    <string name="mt_collected_empty">You can add a tree by taking a photo or uploading one you already have.</string>
     <string name="mt_all_countries">All countries</string>
     <plurals name="mt_followers">
         <item quantity="one">follower</item>
@@ -69,4 +68,6 @@
     <string name="mt_collect_body">You can collect a tree with a photo you take there, or one you already have.</string>
     <string name="mt_camera">Camera</string>
     <string name="mt_your_photos">Your photos</string>
+    <string name="mt_want_title">Save the trees you want to visit</string>
+    <string name="mt_want_body">Tap the bookmark on a tree and you find it back here.</string>
 </resources>

@@ -509,12 +509,10 @@ struct CollectView: View {
             // photographed themselves was told "your first tree is 1.3 km
             // away" directly under a row saying they have two (seen the moment
             // the map could show an own tree at all, 2026-08-27).
-            if showsYourCollection, allVisited.isEmpty, saved.favourites.isEmpty,
-               sightings.yoursOnly.isEmpty { mission }
-            if !showsYourCollection || !saved.entries.isEmpty || !sightings.yoursOnly.isEmpty {
-                lanePicker
-                laneContent
-            }
+            // BOTH TABS FROM THE FIRST DAY (Hidde, 2026-12-23): each explains
+            // itself until it holds its first tree.
+            lanePicker
+            laneContent
             // The floating bar's own room is kept by the sheet now
             // (BottomSheet), so this is air at the end of a list rather than a
             // hole the size of a tab bar.
@@ -751,11 +749,9 @@ struct CollectView: View {
                 ? wishlist.filter { country == nil || $0.country == country } : []
             let wantShots = lane == .want ? sightings.newestShotByTree : [:]
             if lane == .want && list.isEmpty {
-                wantEmpty
+                mission
             } else if lane == .seen && timeline.isEmpty {
-                Text("You can add a tree by taking a photo or uploading one you already have.")
-                    .font(.subheadline).foregroundStyle(Brand.inkSoft)
-                    .padding(.top, 4)
+                mission
             } else if lane == .want {
                 // THE SAME GRID as Collected (Hidde, 2026-10-09: "maak van
                 // want to visit maar hetzelfde raster"), over AllTrails' and
@@ -801,31 +797,6 @@ struct CollectView: View {
         // empty lane while others remain (build 45 walk 1).
         .onChange(of: wishlist.map(\.id)) {
             if lane == .want, let c = country, !wishlist.contains(where: { $0.country == c }) { country = nil }
-        }
-    }
-
-    /// WANT TO VISIT, EMPTY: Discover's own empty row (the Discover design,
-    /// 2026-10-10): three ghost tiles in the grid's shape, so the lane reads as
-    /// a place waiting to be filled, one sentence, and a way to the map.
-    private var wantEmpty: some View {
-        VStack(alignment: .leading, spacing: 14) {
-            HStack(spacing: 2) {
-                ForEach(0..<3, id: \.self) { i in
-                    // A wash of ink rather than surfaceMuted: on this page's
-                    // ground the muted grey all but vanished.
-                    Brand.ink.opacity(0.06)
-                        .aspectRatio(3.0 / 4.0, contentMode: .fit)
-                        .overlay {
-                            if i == 0 {
-                                Image(systemName: "bookmark")
-                                    .font(.system(size: 22, weight: .medium))
-                                    .foregroundStyle(Brand.inkSoft.opacity(0.6))
-                            }
-                        }
-                }
-            }
-            .accessibilityHidden(true)
-            wantInvite
         }
     }
 
@@ -880,8 +851,8 @@ struct CollectView: View {
     /// The line and the way to the map, under an empty or a short list.
     private var wantInvite: some View {
         VStack(alignment: .leading, spacing: 14) {
-            // No line explaining the bookmark (Hidde, 2026-10-13: the icon
-            // speaks for itself).
+            // No line explaining the bookmark beside trees you saved (Hidde,
+            // 2026-10-13); the empty lane does explain it (mission, 2026-12-23).
             Label("Find trees near you", systemImage: "map")
                 .font(.brand(16, .bold))
                 .foregroundStyle(Brand.ink)
@@ -1254,11 +1225,12 @@ struct CollectView: View {
     }
 
     /// Three real trees near you, fanned like Apple Wallet's empty state: what
-    /// a collection looks like (Hidde, 2026-12-22).
+    /// a collection looks like (Hidde, 2026-12-22). Want to visit shows the next three.
     private var sampleTrees: [Tree] {
-        Array(Editorial.suggestions(catalogue: catalogue, origin: origin,
+        let near = Array(Editorial.suggestions(catalogue: catalogue, origin: origin,
                                     excluding: Set(saved.entries.keys), limit: 12)
-            .filter { $0.photo != nil }.prefix(3))
+            .filter { $0.photo != nil }.prefix(6))
+        return lane == .want && near.count == 6 ? Array(near.suffix(3)) : Array(near.prefix(3))
     }
 
     @ViewBuilder private var sampleCollection: some View {
@@ -1271,7 +1243,10 @@ struct CollectView: View {
                         .frame(width: 118)
                         .clipShape(Self.tileShape)
                         .overlay(alignment: .topTrailing) {
-                            if i == 1 {
+                            if i == 1, lane == .want {
+                                // The button they will meet on every photograph (SaveHeart .onPhoto).
+                                SaveHeart.disc(saved: true).padding(6)
+                            } else if i == 1 {
                                 Image(systemName: "checkmark.seal.fill")
                                     .font(.system(size: 26))
                                     .symbolRenderingMode(.palette)
@@ -1298,19 +1273,20 @@ struct CollectView: View {
     private var mission: some View {
         VStack(spacing: 0) {
             sampleCollection
-            Text("Collect the trees you visit")
+            Text(lane == .want ? "Save the trees you want to visit" : "Collect the trees you visit")
                 .font(.brand(24, .bold, relativeTo: .title)).foregroundStyle(Brand.ink)
                 .multilineTextAlignment(.center)
-            Text("You can collect a tree with a photo you take there, or one you already have.")
+            Text(lane == .want ? "Tap the bookmark on a tree and you find it back here."
+                               : "You can collect a tree with a photo you take there, or one you already have.")
                 .font(.subheadline).foregroundStyle(Brand.inkSoft)
                 .multilineTextAlignment(.center)
                 .fixedSize(horizontal: false, vertical: true)
                 .padding(.top, 8).padding(.horizontal, 24)
-            addPair.padding(.top, 20)
+            if lane == .want { wantInvite.padding(.top, 20) } else { addPair.padding(.top, 20) }
         }
         .frame(maxWidth: .infinity)
         .accessibilityElement(children: .contain)
-        .accessibilityIdentifier("collect-mission")
+        .accessibilityIdentifier(lane == .want ? "want-mission" : "collect-mission")
         // OPEN AT FULL HEIGHT WHILE IT IS EMPTY: at half the two buttons stood
         // under the tab bar on an iPhone SE, and the map behind has no tree of
         // yours to show yet.

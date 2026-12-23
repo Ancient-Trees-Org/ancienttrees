@@ -12,6 +12,11 @@
       "ref": "p_a7cbff08ed999f0a9c37d641"
     },
     {
+      "sha1": "a97c8bfc0c215d58116d3669a64ca36de20a7e70",
+      "who": "his +2 address, for testing (made 2026-09-25, used 2026-12-23)",
+      "ref": "p_7e39eab8ca7d38ea90083e72"
+    },
+    {
       "sha1": "d4e6c578be12fd0916a6277fa7bba4b482405484",
       "who": "a deleted test account: 44 Baarn rows typed Test, votes toggled nine times on one tree inside a minute"
     },

@@ -6,7 +6,6 @@
     <string name="mt_signin_prompt">Registrati e accedi per aggiungere e salvare alberi.</string>
     <string name="mt_collected">Collezionati</string>
     <string name="mt_signin_collect">Accedi per aggiungere alberi con la fotocamera o dalle tue foto.</string>
-    <string name="mt_collected_empty">Puoi aggiungere un albero scattando una foto o caricandone una che hai già.</string>
     <string name="mt_all_countries">Tutti i paesi</string>
     <plurals name="mt_followers">
         <item quantity="one">follower</item>
@@ -69,4 +68,6 @@
     <string name="mt_collect_body">Puoi collezionare un albero con una foto scattata lì o una che hai già.</string>
     <string name="mt_camera">Fotocamera</string>
     <string name="mt_your_photos">Le tue foto</string>
+    <string name="mt_want_title">Salva gli alberi che vuoi visitare</string>
+    <string name="mt_want_body">Tocca il segnalibro di un albero e lo ritrovi qui.</string>
 </resources>

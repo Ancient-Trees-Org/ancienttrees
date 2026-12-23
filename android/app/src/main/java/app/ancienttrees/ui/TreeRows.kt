@@ -176,12 +176,7 @@ fun SaveMark(tree: Tree, onPhoto: Boolean) {
             // in the top right of the 44 dp target so with the callers' 6 it stands 8
             // from the corner (SaveHeart .onPhoto; data/save-on-photo.json; qa).
             Box(Modifier.fillMaxSize().padding(top = 2.dp, end = 2.dp), contentAlignment = Alignment.TopEnd) {
-                Box(
-                    Modifier.size(32.dp).shadow(2.dp, CircleShape).background(Color.White, CircleShape),
-                    contentAlignment = Alignment.Center,
-                ) {
-                    Icon(if (on) Sym.BookmarkFillSemibold else Sym.BookmarkSemibold, null, tint = if (on) Color(0xFF4A6B2A) else Color(0xFF26301E), modifier = Modifier.size(16.dp))
-                }
+                SaveDisc(on)
             }
         } else {
             Icon(
@@ -191,6 +186,17 @@ fun SaveMark(tree: Tree, onPhoto: Boolean) {
                 modifier = Modifier.size(22.dp),
             )
         }
+    }
+}
+
+/** The disc itself, also drawn on the picture that explains it (SaveHeart.disc). */
+@Composable
+fun SaveDisc(on: Boolean) {
+    Box(
+        Modifier.size(32.dp).shadow(2.dp, CircleShape).background(Color.White, CircleShape),
+        contentAlignment = Alignment.Center,
+    ) {
+        Icon(if (on) Sym.BookmarkFillSemibold else Sym.BookmarkSemibold, null, tint = if (on) Color(0xFF4A6B2A) else Color(0xFF26301E), modifier = Modifier.size(16.dp))
     }
 }
 
