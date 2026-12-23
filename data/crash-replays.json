@@ -165,7 +165,7 @@
       "id": "ios-sigkill-main-build52",
       "platform": "ios",
       "what": "Build 52, 2026-12-23: SIGKILL (10/9) with only main() as our frame, after a pin tap on dub_019 and an app_hang on the Map tab. The operating system ended the process, same shape as the build 48 kills.",
-      "signatures": [{"signature": "main (AncientTreesApp.swift:0)", "builds": ["52"]}, {"signature": "exit on screen after pin_tapped", "builds": ["52"]}],
+      "signatures": [{"signature": "main (AncientTreesApp.swift:0)", "builds": ["52"]}, {"signature": "AncientTrees+0x4f4778", "builds": ["52"]},{"signature": "exit on screen after pin_tapped", "builds": ["52"]}],
       "caught_by": ["ios:walk:StressWalk"],
       "not_reproducible": "An OS kill has no fault in our code to replay and the report carries no termination reason. A repeat on a later build rings again."
     },
