@@ -101,6 +101,10 @@ final class ButtonWalk: XCTestCase {
         "map|map-recentre": "the camera already stands on the test's location",
         "map-bar|map-recentre": "the camera already stands on the test's location",
         "my-trees|map-recentre": "the camera already stands on the test's location",
+        // The walk's session is made up, so the server cannot put it on the
+        // list and the button stays. The signed-out tap, which opens the
+        // sign-in sheet, is SignedOutWalk's (night check, 2026-12-22).
+        "stats|leaderboard-tellme": "a made-up session cannot join the list",
     ]
 
     override func setUpWithError() throws {
