@@ -21,7 +21,7 @@ const published = byCityListOrder(allCities.map((c) => ({ slug: c.id, city: c.da
 
 const canonical = `${BASE_URL}/collections`;
 const title = fitTitle(["Collections: Remarkable Trees by Theme"], canonical);
-const description = "Hand-curated lists that cut across cities: the oldest, the strangest, the ones worth a detour. Every entry links to a verified tree.";
+const description = "Remarkable trees by theme: the oldest, the thickest, the tallest, the ones planted by kings, and where to find each of them.";
 const crumbItems: [string, string | null][] = [["Home", BASE_URL], ["Collections", null]];
 
 // A generated collection carries an empty `entries` array on disk and computes
@@ -53,7 +53,7 @@ const graph = [
 <main class="content-page">
   <Breadcrumbs items={crumbItems} />
   <h1>Collections</h1>
-  <div class="prose-block"><p>Collections group the trees by what makes them worth the trip: age, strangeness, the stories they carry. Every tree in them has its own map and directions.</p></div>
+  <div class="prose-block"><p>Trees grouped by what makes them worth the trip, from the oldest to the ones planted by kings.</p></div>
   {cards.length > 0 ? (
     <div class="cindex-grid" set:html={cards.join("")} />
   ) : (

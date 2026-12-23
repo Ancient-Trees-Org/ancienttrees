@@ -128,7 +128,7 @@
     <string name="discover_ambassador_wanted">%1$sのアンバサダーを募集中</string>
     <string name="discover_request_sent">申請を送りました。</string>
     <string name="discover_amb_title">%1$sのアンバサダーになる</string>
-    <string name="discover_amb_message">アンバサダーは、この場所の木の情報を正しくする手助けをします。</string>
+    <string name="discover_amb_message">ここの木をいちばんよく知っているのはあなたです。アンバサダーとしてできること：</string>
     <string name="discover_amb_p1">木の写真を追加する</string>
     <string name="discover_amb_p2">情報を確かめ、足りない木を教える</string>
     <string name="discover_amb_p3">木をめぐる散歩コースづくりを手伝う</string>

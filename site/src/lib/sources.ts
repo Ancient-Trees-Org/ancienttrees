@@ -39,14 +39,98 @@ export interface SourceCredit {
  *  one key: the fix is cosmetic and the diff would not be. */
 const COUNTRY_BY_FILE: Record<string, string> = {
   "amsterdam-bijzondere-bomen": "Netherlands",
+  "ede-monumentale-bomen": "Netherlands",
   "netherlands-lrmb": "Netherlands",
   "portugal-icnf": "Portugal",
   "hongkong-ovt": "Hong Kong",
   "singapore-heritage-trees": "Singapore",
   "portland-heritage-trees": "United States",
   "spokane-heritage-trees": "United States",
+  "san-francisco-landmark-trees": "United States",
+  "wisconsin-dnr-champion-trees": "United States",
   "massachusetts-dcr-legacy-trees": "United States",
   "quebec-city-arbres-remarquables": "Canada",
+};
+
+/** What the page prints for each register. The register file keeps what the
+ *  import recorded: layer names, filters, notes to ourselves about the licence.
+ *  Those used to go onto the page as they stood ("point-shaped nature
+ *  monuments", "verbatim wording as specified above", "filtered to REMARQUABLE
+ *  IS NOT NULL"), and Hidde saw them (2026-12-23). Wording a licence
+ *  prescribes is kept to the letter; where no attribution is given here the
+ *  file's own is printed. qa.py check_every_register_has_a_public_name refuses
+ *  a register without a line in this list. */
+const PUBLIC_CREDIT: Record<string, { name: string; attribution?: string; licence: string }> = {
+  "act-tree-register": { name: "ACT Tree Register", attribution: "© Australian Capital Territory", licence: "CC BY 4.0" },
+  "amsterdam-bijzondere-bomen": { name: "Bijzondere bomen, Amsterdam's register of special trees", attribution: "Gemeente Amsterdam", licence: "Amsterdam Maps Data terms of use, open licence" },
+  "andalucia-rediam": { name: "Inventario de árboles y arboledas singulares de Andalucía", attribution: "REDIAM, Junta de Andalucía", licence: "CC BY 4.0" },
+  "auckland-notable-trees": { name: "Notable Trees, Auckland Unitary Plan", attribution: "Auckland Council", licence: "CC BY 4.0" },
+  "azores-aip": { name: "Exemplares Arbóreos, classified trees of the Azores", attribution: "Governo dos Açores, Direção Regional da Cultura / SRAAC, Património Classificado dos Açores", licence: "CC BY 4.0" },
+  "balears-arbres-singulars": { name: "Catàleg d'Arbres Singulars", attribution: "Govern de les Illes Balears (SITIBSA)", licence: "CC BY" },
+  "barcelona-ail": { name: "Arbres d'interès local", attribution: "Ajuntament de Barcelona", licence: "CC BY 4.0" },
+  "bayern-naturdenkmale": { name: "Naturdenkmale in Bayern", attribution: "Datenquelle: Bayerisches Landesamt für Umwelt, www.lfu.bayern.de", licence: "CC BY 4.0" },
+  "berlin-naturdenkmale": { name: "Naturdenkmale in Berlin", attribution: "Land Berlin, Senatsverwaltung für Mobilität, Verkehr, Klimaschutz und Umwelt", licence: "Datenlizenz Deutschland Zero 2.0" },
+  "bordeaux-metropole-remarquables": { name: "Patrimoine arboré de Bordeaux Métropole", attribution: "Bordeaux Métropole", licence: "Licence Ouverte (Etalab)" },
+  "brisbane-significant-landscape-trees": { name: "Significant landscape trees, City Plan 2014", attribution: "Brisbane City Council", licence: "CC BY 4.0" },
+  "brussels-arbres-remarquables": { name: "Remarkable trees of Brussels", attribution: "heritage.brussels", licence: "CC BY 4.0" },
+  "canada-capital-ncc-remarkable-trees": { name: "A Living Legacy: Remarkable Trees of Canada's Capital", attribution: "National Capital Commission / Commission de la capitale nationale", licence: "Open Government Licence - Canada 2.0" },
+  "castilla-leon-arboles-notables": { name: "Árboles Notables de Castilla y León", attribution: "Junta de Castilla y León, freely available at https://idecyl.jcyl.es", licence: "Free use with attribution" },
+  "christchurch-district-plan-trees": { name: "Significant trees, Christchurch District Plan", attribution: "Christchurch City Council", licence: "CC BY 4.0" },
+  "croatia-spomenici-prirode": { name: "Registar zaštićenih područja, natural monuments of Croatia", licence: "No restrictions stated" },
+  "cyprus-forests": { name: "Μεμονωμένα δέντρα μνημεία της φύσης, trees protected as natural monuments", attribution: "Department of Forests, Republic of Cyprus, via data.gov.cy", licence: "CC BY 4.0" },
+  "czech-aopk-pamatne-stromy": { name: "Památné stromy, memorial trees of the Czech Republic", attribution: "AOPK ČR, Nature Conservation Agency of the Czech Republic", licence: "CC BY 4.0" },
+  "ede-monumentale-bomen": { name: "Overzicht waardevolle en monumentale bomen", attribution: "Gemeente Ede", licence: "Public Domain Mark 1.0" },
+  "estonia-eelis-yksikobjektid": { name: "Kaitstavad looduse üksikobjektid, protected natural features of Estonia", licence: "CC BY 4.0" },
+  "finland-helsinki-luonnonmuistomerkit": { name: "Luontotietojärjestelmä, Helsinki's nature information system", attribution: "City of Helsinki, City Survey Services", licence: "CC BY 4.0" },
+  "flanders-onroerend-erfgoed": { name: "Inventaris Onroerend Erfgoed, heritage trees of Flanders", attribution: "© agentschap Onroerend Erfgoed", licence: "Modellicentie voor gratis hergebruik, and CC BY-SA 4.0" },
+  "geneva-sitg-arbres-remarquables": { name: "Inventaire cantonal des arbres isolés, remarkable trees", attribution: "SITG / Ville de Genève", licence: "SITG open data terms (libre accès)" },
+  "graz-naturdenkmale": { name: "Naturdenkmale in Graz", licence: "CC BY 4.0" },
+  "hamburg-naturdenkmale": { name: "Naturdenkmale in Hamburg", attribution: "Freie und Hansestadt Hamburg, Behörde für Umwelt und Energie", licence: "Datenlizenz Deutschland Namensnennung 2.0" },
+  "hawaii-exceptional-trees": { name: "Exceptional Trees of Hawaii", attribution: "City and County of Honolulu, Department of Parks and Recreation", licence: "CC0 1.0" },
+  "hobart-significant-trees": { name: "Significant Tree Register, Hobart", attribution: "City of Hobart", licence: "CC BY 4.0" },
+  "hongkong-ovt": { name: "Register of Old and Valuable Trees and Stonewall Trees", licence: "DATA.GOV.HK Terms and Conditions of Use" },
+  "ireland-heritage-trees": { name: "Heritage Trees of Ireland", attribution: "Aubrey Fennell / Tree Council of Ireland, via the National Biodiversity Data Centre", licence: "CC BY 4.0" },
+  "italy-masaf": { name: "Elenco degli alberi monumentali d'Italia", attribution: "MASAF", licence: "CC BY 4.0" },
+  "japan-bunkacho": { name: "Natural Monuments of Japan (天然記念物)", attribution: "文化庁 国指定文化財等データベース", licence: "Free reuse with attribution, Japanese government website terms" },
+  "lithuania-stvk-gpo": { name: "Gamtos paveldo objektai, protected trees of Lithuania", licence: "Commercial reuse permitted, no named licence" },
+  "luxembourg-anf": { name: "Arbres remarquables du Luxembourg", attribution: "Administration de la nature et des forêts, Luxembourg", licence: "CC0 1.0" },
+  "lyon-arbres-remarquables": { name: "Arbres remarquables, Lyon", licence: "Licence Ouverte (Etalab)" },
+  "massachusetts-dcr-legacy-trees": { name: "Legacy Tree Program and Champion Trees of Massachusetts", licence: "Massachusetts public record, Mass.gov Terms of Use" },
+  "melbourne-boroondara-significant-trees": { name: "Significant Tree Register, Boroondara (Melbourne)", attribution: "City of Boroondara", licence: "CC BY 3.0 AU" },
+  "melbourne-yarra-significant-trees": { name: "Significant Trees, Yarra (Melbourne)", attribution: "City of Yarra", licence: "CC BY 4.0" },
+  "navarra-parflu": { name: "Árboles singulares, Parque Fluvial de la Comarca de Pamplona", attribution: "Información geográfica propiedad del Gobierno de Navarra", licence: "CC BY 4.0" },
+  "navarra-sitna": { name: "Monumentos Naturales de Navarra", attribution: "Información geográfica propiedad del Gobierno de Navarra", licence: "CC BY 4.0" },
+  "netherlands-lrmb": { name: "Landelijk Register Monumentale Bomen", attribution: "© Bomenstichting", licence: "Free to use with attribution" },
+  "ooe-naturdenkmaeler": { name: "Naturdenkmäler in Oberösterreich", attribution: "Land Oberösterreich, data.ooe.gv.at", licence: "CC BY 4.0" },
+  "paris-arbres-remarquables": { name: "Arbres remarquables de Paris", licence: "ODbL" },
+  "piemonte-alberi-monumentali": { name: "Alberi monumentali del Piemonte", licence: "CC BY 4.0" },
+  "poland-gdos-pomniki-przyrody": { name: "Pomniki przyrody, natural monuments of Poland", attribution: "GDOŚ (Generalna Dyrekcja Ochrony Środowiska)", licence: "CC0 1.0" },
+  "portland-heritage-trees": { name: "Heritage Trees of Portland, Oregon", licence: "CC BY-SA" },
+  "portugal-icnf": { name: "Arvoredo de Interesse Público", attribution: "ICNF", licence: "CC BY 4.0" },
+  "puglia-alberi-monumentali": { name: "Alberi monumentali della Puglia", licence: "CC BY 4.0" },
+  "quebec-city-arbres-remarquables": { name: "Arbres potentiellement remarquables, Québec", licence: "CC BY 4.0" },
+  "rlp-naturdenkmaeler": { name: "Naturdenkmale in Rheinland-Pfalz", attribution: "Die Daten wurden unter Verwendung der amtlichen Geofachdaten des Landschaftsinformationssystems Rheinland-Pfalz (LANIS) erzeugt. Sie unterliegen der Open Database Lizenz (ODbL). Extract of 2026-10-15", licence: "ODbL 1.0" },
+  "rouen-foret-arbres-remarquables": { name: "Arbres remarquables, Métropole Rouen Normandie 2019", attribution: "Métropole Rouen Normandie / ARBRES / ONF", licence: "Licence Ouverte (Etalab)" },
+  "salzburg-naturdenkmale": { name: "Naturdenkmäler in Salzburg", licence: "CC BY 4.0" },
+  "san-francisco-landmark-trees": { name: "Landmark trees in the San Francisco Street Tree List", attribution: "City and County of San Francisco, DataSF", licence: "PDDL 1.0 (public domain)" },
+  "sardinia-alberi-monumentali": { name: "Alberi monumentali della Sardegna", licence: "CC BY 4.0" },
+  "singapore-heritage-trees": { name: "Heritage Trees of Singapore", licence: "Singapore Open Data Licence 1.0" },
+  "slovakia-chranene-stromy": { name: "Chránené stromy, protected trees of Slovakia", licence: "CC BY 4.0" },
+  "spain-aragon-arboledas-singulares": { name: "Arboledas Singulares de Aragón", attribution: "Instituto Geográfico de Aragón (IGEAR), Gobierno de Aragón", licence: "CC BY 4.0" },
+  "spain-aragon-arboles-singulares": { name: "Árboles Singulares de Aragón", attribution: "Instituto Geográfico de Aragón (IGEAR), Gobierno de Aragón", licence: "CC BY 4.0" },
+  "spokane-heritage-trees": { name: "Spokane Heritage Tree Register", attribution: "Spokane Historic Preservation Office", licence: "none stated" },
+  "strasbourg-arbres-remarquables": { name: "Arbres remarquables, Strasbourg", licence: "Licence Ouverte (Etalab)" },
+  "sweden-stockholm-skyddsvarda-trad": { name: "Skyddsvärda träd, valuable trees in Stockholm county", attribution: "Länsstyrelsen Stockholm", licence: "No conditions apply" },
+  "sweden-vastra-gotaland-skyddsvarda-trad": { name: "Skyddsvärda träd, valuable trees in Västra Götaland", attribution: "Länsstyrelsen Västra Götaland", licence: "CC0 1.0" },
+  "tenerife-santacruz-arboles-singulares": { name: "Árboles singulares, Santa Cruz de Tenerife", licence: "CC BY" },
+  "thailand-rukkha": { name: "รุกข มรดกของแผ่นดิน, heritage trees of Thailand", attribution: "กรมส่งเสริมวัฒนธรรม กระทรวงวัฒนธรรม (Department of Cultural Promotion, Ministry of Culture), via data.go.th; 2019 list via Thai Wikipedia (CC BY-SA 4.0)", licence: "CC BY" },
+  "tirol-naturdenkmaeler": { name: "Naturdenkmäler in Tirol", attribution: "Land Tirol, data.tirol.gv.at (TIRIS), extract of 2026-10-15", licence: "CC BY 4.0" },
+  "tokyo": { name: "東京都文化財一覧, Tokyo's list of cultural properties", attribution: "Tokyo Metropolitan Government", licence: "CC BY 4.0" },
+  "toulouse-metropole-remarquables": { name: "Arbres remarquables, Toulouse Métropole", attribution: "Toulouse Métropole", licence: "Licence Ouverte 2.0 (Etalab)" },
+  "valencia-arboles-monumentales": { name: "Catálogo de Árboles Monumentales y Singulares de la Comunitat Valenciana", attribution: "Generalitat Valenciana, Institut Cartogràfic Valencià (ICV)", licence: "CC BY" },
+  "wien-naturdenkmale": { name: "Naturdenkmale in Wien", attribution: "Stadt Wien, data.wien.gv.at", licence: "CC BY 3.0 AT" },
+  "wisconsin-dnr-champion-trees": { name: "Wisconsin Champion Tree Program", licence: "Wisconsin public record, no reuse restriction stated" },
+  "zurich-geschuetzte-einzelbaeume": { name: "Geschützte Einzelbäume, protected trees of Zürich", attribution: "Stadt Zürich", licence: "CC0" },
 };
 
 type Raw = Record<string, unknown>;
@@ -171,11 +255,12 @@ export function sourceCredits(): SourceCredit[] {
         `a file without one cannot be credited and must not be imported.`,
       );
     }
-    const name = first(d.source, nested.name, d.dataset_name, d.register, d.catalogue) ?? slug;
+    const shown = PUBLIC_CREDIT[slug];
+    const name = shown?.name ?? first(d.source, nested.name, d.dataset_name, d.register, d.catalogue) ?? slug;
     out.push({
       name,
-      attribution: first(d.attribution, nested.publisher, d.authority),
-      licence: publicLicence(licence),
+      attribution: shown?.attribution ?? first(d.attribution, nested.publisher, d.authority),
+      licence: shown?.licence ?? publicLicence(licence),
       // A catalogue entry first, because that is the page a publisher wrote for
       // people; the endpoint is the fallback and gets stripped back to one.
       url: publicSourceUrl(first(d.metadata_url, d.dataset_catalog_url,

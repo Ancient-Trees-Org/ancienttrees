@@ -13,6 +13,18 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 session: the old copy of the website, read through once
+
+Hidde: "ik zag best veel rare copy op de website", then "Zet maar live" on the list, then "ik vond de sources pagina ook rare dingen hebben".
+
+- **Totals out of the city texts** ("Twenty-nine of the thirty-nine are free" on a page with 28): 35+ places, and the Dutch, French, Italian and Portuguese versions that had them. Do not write a page total into an intro or an answer; "most of them" does not go stale.
+- **Wrong facts**: Japan was in Europe, the Netherlands' oldest was a fruit tree, "626 places", "all ten of Porto's trees", the tallest list began at 65 metres, Toronto's parkette opened in spring 2027, New York's paid garden was free. Country and state pages pasted the whole age sentence in; `ageInSentence()` in age-short.ts now says the number or nothing.
+- **"Rarer and older trees count for more" is gone** from the homepage, eight languages: nothing in the product does that.
+- **Shorter**: 404, app, species, countries, parks, collections, terms, press, thirteen collection intros. "Verified" and "hand-curated" out of the Google texts.
+- **Ambassador sheet**: "You know the trees here best. As an ambassador you can:" on web, iPhone and Android. The phones get it with their next build.
+- **/sources** printed our import notes as register names. Every register now has a line written for readers in PUBLIC_CREDIT (sources.ts), and qa refuses one without. Licences and prescribed credits kept.
+- **Not read**: the stories on the tree pages, and the quality of the translations.
+
 ## 2026-12-23 session: Hidde walks the app as a new person, first three things
 
 - **Both tabs of the profile explain themselves** until they hold their first tree: Collected as it was, Want to visit new (three other trees near you, the bookmark on the middle one, "Save the trees you want to visit", Find trees near you). Before, one saved tree took the picture away and left a grey line. iPhone and Android, eight languages. The website still has its ghost row.

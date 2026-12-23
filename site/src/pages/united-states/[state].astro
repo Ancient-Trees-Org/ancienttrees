@@ -9,6 +9,7 @@ import { areaMapScript } from "../../lib/map-page-script";
 import { oneMapView } from "../../lib/place-head";
 import { getCollection, type CollectionEntry } from "astro:content";
 import { nTrees } from "../../lib/tree-count";
+import { ageInSentence } from "../../lib/age-short";
 import Base from "../../layouts/Base.astro";
 import TreeCard from "../../components/TreeCard.astro";
 import { cityIsRenderable, renderableTrees, treeSlugsForCity, type CityEntry } from "../../lib/trees";
@@ -150,7 +151,7 @@ const collLine =
 // Mid-sentence, a name's leading "The" is lower case: "is the Treaty Oak".
 const midName = (n: string) => n.replace(/^The /, "the ");
 const answer = oldest
-  ? `The oldest tree we map in ${state} is ${midName(oldest.tree.name)} in ${oldest.stat.name}, at ${oldest.tree.age_estimate ?? "an uncertain age"}.`
+  ? `The oldest tree we map in ${state} is ${midName(oldest.tree.name)} in ${oldest.stat.name}${ageInSentence(oldest.tree) ? `, ${ageInSentence(oldest.tree)}` : ""}.`
   : `These are the remarkable trees we map in ${state}.`;
 const countLine = `We map ${nTrees(total)} across ${places.length} places in ${state}.`;
 

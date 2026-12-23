@@ -130,7 +130,7 @@
     <string name="discover_ambassador_wanted">%1$s procura um embaixador</string>
     <string name="discover_request_sent">Pedido enviado.</string>
     <string name="discover_amb_title">Torna-te o embaixador de %1$s</string>
-    <string name="discover_amb_message">Um embaixador ajuda-nos a acertar nas árvores deste lugar.</string>
+    <string name="discover_amb_message">És tu quem melhor conhece as árvores daqui. Como embaixador podes:</string>
     <string name="discover_amb_p1">Adicionar fotografias das árvores</string>
     <string name="discover_amb_p2">Verificar os factos e dizer-nos que árvores faltam</string>
     <string name="discover_amb_p3">Ajudar a montar passeios que passem por elas</string>

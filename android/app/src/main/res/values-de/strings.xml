@@ -130,7 +130,7 @@
     <string name="discover_ambassador_wanted">%1$s sucht einen Botschafter</string>
     <string name="discover_request_sent">Anfrage gesendet.</string>
     <string name="discover_amb_title">Werde Botschafter für %1$s</string>
-    <string name="discover_amb_message">Ein Botschafter hilft uns, die Bäume dieses Ortes richtig zu erfassen.</string>
+    <string name="discover_amb_message">Du kennst die Bäume hier am besten. Als Botschafter kannst du:</string>
     <string name="discover_amb_p1">Fotos der Bäume hinzufügen</string>
     <string name="discover_amb_p2">Angaben prüfen und uns sagen, welche Bäume fehlen</string>
     <string name="discover_amb_p3">Spaziergänge zu den Bäumen zusammenstellen</string>

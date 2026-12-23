@@ -529,7 +529,7 @@ struct AmbassadorApplySheet: View {
             BrandSheet(
                 icon: "checkmark.seal",
                 title: seated ? String(localized: "Become an ambassador for \(place)") : String(localized: "Become the ambassador for \(place)"),
-                message: String(localized: "An ambassador helps us get the trees of this place right."),
+                message: String(localized: "You know the trees here best. As an ambassador you can:"),
                 points: [String(localized: "Add photographs of the trees"),
                          String(localized: "Check the facts and tell us which trees are missing"),
                          String(localized: "Help put together walks past them")],

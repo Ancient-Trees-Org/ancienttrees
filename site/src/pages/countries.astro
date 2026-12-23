@@ -71,7 +71,7 @@ const graph = [
 <main class="content-page">
   <Breadcrumbs items={crumbItems} />
   <h1>Ancient trees by country</h1>
-  <p class="answer-first">{totalC} cities across {countryCards.length} countries, {totalT} remarkable trees between them. Every country plants differently and protects differently, and it shows in what survived. Or go straight to <a href="/cities">the city list</a>.</p>
+  <p class="answer-first">{totalC} cities across {countryCards.length} countries, {totalT} remarkable trees between them. Pick a country, or go straight to <a href="/cities">the city list</a>.</p>
   <div class="cindex-grid" set:html={countryCards.map((c) => browseCard(`/${c.slug}`, c.display, `${c.cities} cities &middot; ${c.trees} trees`, c.face)).join("")} />
 </main>
 </Base>

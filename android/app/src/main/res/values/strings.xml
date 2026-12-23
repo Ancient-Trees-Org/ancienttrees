@@ -132,7 +132,7 @@
     <string name="discover_ambassador_wanted">%1$s is looking for an ambassador</string>
     <string name="discover_request_sent">Request sent.</string>
     <string name="discover_amb_title">Become the ambassador for %1$s</string>
-    <string name="discover_amb_message">An ambassador helps us get the trees of this place right.</string>
+    <string name="discover_amb_message">You know the trees here best. As an ambassador you can:</string>
     <string name="discover_amb_p1">Add photographs of the trees</string>
     <string name="discover_amb_p2">Check the facts and tell us which trees are missing</string>
     <string name="discover_amb_p3">Help put together walks past them</string>

@@ -6,7 +6,7 @@ import { areaMapScript } from "../lib/map-page-script";
 import { oneMapView } from "../lib/place-head";
 import { getCollection, type CollectionEntry } from "astro:content";
 import { nTrees } from "../lib/tree-count";
-import { ageShort } from "../lib/age-short";
+import { ageInSentence, ageShort } from "../lib/age-short";
 import Base from "../layouts/Base.astro";
 import TreeCard from "../components/TreeCard.astro";
 import { cityIsRenderable, renderableTrees, treeSlugsForCity, type CityEntry } from "../lib/trees";
@@ -254,7 +254,7 @@ const firstSentence = intro.data.intro.split(". ")[0] + ".";
 const introRest = intro.data.intro.slice(firstSentence.length).trimStart();
 const oldestLine =
   oldest && oldestCityStat
-    ? ` The oldest of them is ${oldest.name} in ${oldestCityStat.cityName}, at ${oldest.age_estimate ?? "an uncertain age"}.`
+    ? ` The oldest of them is ${oldest.name} in ${oldestCityStat.cityName}${ageInSentence(oldest) ? `, ${ageInSentence(oldest)}` : ""}.`
     : "";
 
 const oldestTslug = oldestTrees.length ? oldestTrees[0].tslug : null;

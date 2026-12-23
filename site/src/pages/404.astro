@@ -8,7 +8,7 @@ import Base from "../layouts/Base.astro";
 import { BASE_URL } from "../lib/site-config";
 
 const title = "Page not found";
-const description = "That page is not here. The map and the city list are, though.";
+const description = "We can't find that page. You can find every tree on the map or in the city list.";
 ---
 <Base
   title={title}
@@ -18,10 +18,9 @@ const description = "That page is not here. The map and the city list are, thoug
   headExtra={'<meta name="robots" content="noindex">'}
 >
   <main class="content-page">
-    <h1>That page is not here</h1>
+    <h1>We can't find that page</h1>
     <p>
-      The link may be old, or we may have moved something. Nothing is lost: every tree
-      on the site is reachable from the map or the city list.
+      You can find every tree on the map or in the city list.
     </p>
     <p>
       {/* The space after each separator is explicit. Astro drops the newline

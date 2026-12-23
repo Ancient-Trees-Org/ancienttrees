@@ -4312,7 +4312,7 @@
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiungi foto degli alberi"
+            "value": "Aggiungere foto degli alberi"
           }
         },
         "ja": {
@@ -4930,52 +4930,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Uma conta guarda quem segues, em todos os dispositivos."
-          }
-        }
-      }
-    },
-    "An ambassador helps us get the trees of this place right.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ein Botschafter hilft uns, die Bäume dieses Ortes richtig zu erfassen."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Un embajador nos ayuda a acertar con los árboles de este lugar."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Un ambassadeur nous aide à bien connaître les arbres de ce lieu."
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Un ambasciatore ci aiuta a raccontare bene gli alberi di questo luogo."
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "アンバサダーは、この場所の木の情報を正しくする手助けをします。"
-          }
-        },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Een ambassadeur helpt ons zorgen dat de bomen van deze plek kloppen."
-          }
-        },
-        "pt": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Um embaixador ajuda-nos a acertar nas árvores deste lugar."
           }
         }
       }
@@ -6798,7 +6752,7 @@
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Controlla i dati e dicci quali alberi mancano"
+            "value": "Controllare i dati e dirci quali alberi mancano"
           }
         },
         "ja": {
@@ -10307,7 +10261,7 @@
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aiuta a creare passeggiate tra questi alberi"
+            "value": "Aiutare a creare passeggiate tra questi alberi"
           }
         },
         "ja": {
@@ -28707,6 +28661,52 @@
           "stringUnit": {
             "state": "translated",
             "value": "Por agora já viste tudo."
+          }
+        }
+      }
+    },
+    "You know the trees here best. As an ambassador you can:": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Du kennst die Bäume hier am besten. Als Botschafter kannst du:"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tú conoces mejor que nadie los árboles de aquí. Como embajador puedes:"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "C'est vous qui connaissez le mieux les arbres d'ici. En tant qu'ambassadeur, vous pouvez :"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gli alberi di qui li conosci meglio tu. Come ambasciatore puoi:"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ここの木をいちばんよく知っているのはあなたです。アンバサダーとしてできること："
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jij kent de bomen hier het best. Als ambassadeur kun je:"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "És tu quem melhor conhece as árvores daqui. Como embaixador podes:"
           }
         }
       }

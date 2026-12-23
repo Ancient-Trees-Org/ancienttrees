@@ -62,7 +62,7 @@ function card(p: (typeof published)[number]): string {
 
 const canonical = `${BASE_URL}/cities`;
 const title = fitTitle(["Every City We Have Mapped", "Ancient Trees by City"], canonical);
-const description = "Every city on the map, by country: the remarkable old trees of each, verified, with their stories and exact spots.";
+const description = "Every city on the map, by country: the remarkable old trees of each, with their stories and exact spots.";
 const crumbItems: [string, string | null][] = [["Home", BASE_URL], ["Cities", null]];
 const total = published.reduce((s, p) => s + p.count, 0);
 

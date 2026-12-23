@@ -1595,6 +1595,19 @@ def check_a_photo_is_a_visit_on_every_surface():
     return out
 
 
+def check_every_register_has_a_public_name():
+    """/sources printed our import notes as register names ("filtered to
+    REMARQUABLE IS NOT NULL", "verbatim wording as specified above"). Hidde
+    saw it (2026-12-23). Every register gets a line written for readers in
+    PUBLIC_CREDIT, site/src/lib/sources.ts."""
+    src = Path("site/src/lib/sources.ts").read_text(encoding="utf-8")
+    block = src.split("const PUBLIC_CREDIT", 1)[-1].split("\n};", 1)[0]
+    return [f"data/registers/{f.name} has no line in PUBLIC_CREDIT (site/src/lib/sources.ts): "
+            "/sources would print the import note as its name"
+            for f in sorted(Path("data/registers").glob("*.json"))
+            if f'"{f.stem}": {{' not in block]
+
+
 def check_a_readers_words_go_public_only_after_the_field_said_so():
     """scripts/reader_text_notes.py turns the words a reader typed with the
     tree they sent into their note on its page (Hidde, 2026-11-15: "Ja, bouw
@@ -6775,6 +6788,7 @@ def main():
         check_one_map_script,
         check_readers_content_is_in_the_html,
         check_every_crash_names_its_catch,
+        check_every_register_has_a_public_name,
     ]
     if args.source_only:
         # The photo checks are left out on purpose: they read every image in

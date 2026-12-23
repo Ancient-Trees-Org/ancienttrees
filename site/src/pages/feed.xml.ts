@@ -105,7 +105,7 @@ export async function GET() {
     '<?xml version="1.0" encoding="utf-8"?>\n' +
     '<feed xmlns="http://www.w3.org/2005/Atom">\n' +
     `  <title>Ancient Trees: the newest remarkable trees</title>\n` +
-    `  <subtitle>The most remarkable ancient trees of the world's cities, newest first, each verified against its sources.</subtitle>\n` +
+    `  <subtitle>The most remarkable ancient trees of the world's cities, newest first.</subtitle>\n` +
     `  <link href="${BASE_URL}/feed.xml" rel="self"/>\n` +
     `  <link href="${BASE_URL}"/>\n` +
     `  <id>${BASE_URL}/feed.xml</id>\n` +

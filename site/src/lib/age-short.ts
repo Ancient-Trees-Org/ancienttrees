@@ -64,3 +64,13 @@ export function ageShort(tree: any, U?: Pick<UIStrings, "ageYears">, lang = "en"
   if (!t || NO_AGE.test(t) || t.length > 24 || !/\d/.test(t)) return null;
   return t;
 }
+
+/** The age as words inside an English sentence: "2,000 to 5,000 years old",
+ * "about 130 years old". The country and state pages used to paste the whole
+ * age_estimate in, which printed "at estimates range from roughly 2,000 to
+ * 5,000 years" (2026-12-23). Null when there is no number to say. */
+export function ageInSentence(tree: any): string | null {
+  const m = String(ageShort(tree) ?? "").match(/^(~?)(\d[\d,]*)(?:-(\d[\d,]*))? years?$/);
+  if (!m) return null;
+  return `${m[1] ? "about " : ""}${m[2]}${m[3] ? ` to ${m[3]}` : ""} years old`;
+}

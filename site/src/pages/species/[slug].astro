@@ -113,7 +113,7 @@ const speciesOgImage = speciesFaceUrl
     <h1>{common}</h1>
     <p class="sci-name" set:html={sciNameHtml(scientific)} />
     <p class="answer-first">
-      <Fragment set:html={latinHtml(firstSentence)} /> We map {n} of them, in {byCity.size} cit{byCity.size === 1 ? "y" : "ies"}.
+      <Fragment set:html={latinHtml(firstSentence)} /> There {n === 1 ? "is" : "are"} {n} on our map.
     </p>
     {introRest && <div class="prose-block" data-clamp><p set:html={latinHtml(introRest)} /></div>}
     {sections.map(({ city, cslug, rows }) => (
