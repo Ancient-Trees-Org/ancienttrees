@@ -1494,6 +1494,25 @@
     "species": "Ginkgo"
    }
   },
+  "325df70b-f50c-4b6c-9db6-52f70390d362": {
+   "seen_at": "2026-12-23T15:42:18",
+   "tree": "volta-reno/vre_002",
+   "values": {
+    "age": "75",
+    "girth_cm": null,
+    "lat": 44.66591,
+    "lng": 11.305832,
+    "months": [
+     12,
+     12,
+     12,
+     12
+    ],
+    "name": "Pedunculate Oak",
+    "note": "b7ac2da1d9bd1697",
+    "species": "Pedunculate Oak"
+   }
+  },
   "32b40a81-9200-47fd-b160-edb577c30e79": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "pemberton/pem_004",
@@ -2804,6 +2823,25 @@
     "species": "English Oak"
    }
   },
+  "5c28f26f-fce6-422c-91f8-b8d87e6c8c61": {
+   "seen_at": "2026-12-23T15:42:18",
+   "tree": "volta-reno/vre_001",
+   "values": {
+    "age": null,
+    "girth_cm": 350,
+    "lat": 44.666256,
+    "lng": 11.306093,
+    "months": [
+     12,
+     12,
+     12,
+     12
+    ],
+    "name": "London Plane",
+    "note": "2a88f09024647ad8",
+    "species": "London Plane"
+   }
+  },
   "5c50a3dc-fadb-4c5e-81d4-74d6e075a5df": {
    "seen_at": "2026-12-07T07:56:36",
    "tree": "istanbul/ist_023",
@@ -3884,6 +3922,22 @@
     "name": "Palm Beach Kapok",
     "note": null,
     "species": "Kapok"
+   }
+  },
+  "81782c72-3426-4596-8053-42badf39f38f": {
+   "seen_at": "2026-12-23T15:42:18",
+   "tree": "warwick/wwk_001",
+   "values": {
+    "age": "300 years (guess)",
+    "girth_cm": 600,
+    "lat": 52.284753,
+    "lng": -1.585517,
+    "months": [
+     12
+    ],
+    "name": "Priory Park black locust",
+    "note": "ed14e6605930f2d0",
+    "species": "Black Locust"
    }
   },
   "81bfa129-ea0e-4f2a-82cd-4625248520d2": {
