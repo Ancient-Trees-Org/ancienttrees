@@ -4245,6 +4245,21 @@
    },
    "tree": "london/lon_001"
   },
+  "bc700c57-8ed5-4706-883a-f71390612a22": {
+   "extras": {
+    "1": {
+     "date": "2026-12-23",
+     "file": "lax_034-the-fig-opposite-villa-bonita-bc700c57-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "cannot_tell_why": "close_up"
+    }
+   },
+   "tree": "los-angeles/lax_034"
+  },
   "bcde1019-cccf-445a-a2ab-81b2bdbb8809": {
    "extras": {
     "1": {

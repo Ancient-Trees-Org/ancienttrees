@@ -18,6 +18,34 @@
    "agreed": null
   },
   {
+   "id": "lead:bc700c57-8ed5-4706-883a-f71390612a22",
+   "seen": "2026-12-23",
+   "kind": "a tree we do not map",
+   "tree": "Villa Bonita",
+   "city": null,
+   "species": "Moreton Bay Fig",
+   "photo": "p_9520ba9660e2393610c1fb84/BC700C57-8ED5-4706-883A-F71390612A22.jpg",
+   "reader_note": "Opposite a 1920s apartment building named Villa Bonita",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Moreton Bay Fig"
+   },
+   "verdict": "publish",
+   "reason": "A wide old fig on a Hollywood street corner, many fused stems over spilling roots behind a railing, photographed from across the street with the photo's GPS: special and visible from public ground. Live as los-angeles/lax_034, species as Fig (Ficus sp.) since the close-up's leaves look smaller than a Moreton Bay fig's; the reader's 150 years stated as a visitor's estimate.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:0778f333-2d93-47cd-86b5-0de96aeb796c",
    "seen": "2026-12-22",
    "kind": "a tree we do not map",

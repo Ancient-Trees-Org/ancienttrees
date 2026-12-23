@@ -805,6 +805,72 @@
           "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
       ]
+    },
+    {
+      "id": "lax_034",
+      "name": "The Fig opposite Villa Bonita",
+      "species": "Fig (Ficus sp.)",
+      "age_estimate": "about 150 years, by a visitor's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Street corner near Franklin Avenue, Hollywood, Los Angeles",
+        "latitude": 34.104952917789,
+        "longitude": -118.339078758242,
+        "neighbourhood": "Hollywood"
+      },
+      "story": "A big fig on a street corner in Hollywood, a short walk from Franklin Avenue, about 150 years old by a visitor's estimate. Across the road stands Villa Bonita, an apartment building from the 1920s.",
+      "how_to_recognise": "On a street corner: a wide fig behind a low black iron railing, many pale grey stems fused into one trunk above a mass of roots that spill over the bed, a street sign on a pole at its side.",
+      "access": "Seen from the pavement at the corner; the roots are behind a railing, and we do not know whether the lawn behind it is open.",
+      "verified_sources": [
+        "A reader's photographs through the app, 2026-12-23"
+      ],
+      "found_by_reader": {
+        "sighting_id": "bc700c57-8ed5-4706-883a-f71390612a22",
+        "date": "2026-12-23"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "bc700c57-8ed5-4706-883a-f71390612a22",
+        "moved_m": 0,
+        "date": "2026-12-23",
+        "note": "The photograph's own location, where the reader stood across the street from the tree."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-23 reader judge: sent by a reader through the app (bc700c57-8ed5-4706-883a-f71390612a22), named 'Villa Bonita', species given as 'Moreton Bay Fig', age '150 years', note about the building opposite. Photographs viewed: the whole fig from across the street in low sun: many pale fused trunks rising from a mass of grey roots spilling over the bed behind a low black iron railing, a wide dense crown above, a street sign and parked cars at the right, daylight, colour. A bark close-up of the fused stems with narrow pointed leaves came with it. The leaves in the close-up are narrow and pointed, smaller than a Moreton Bay fig's, so the page says Fig (Ficus sp.) and asks. Pin from the photograph's GPS; OpenStreetMap puts it by First United Methodist Church, Franklin Avenue, Hollywood. No register entry within 100 m. Published under the closed list for a reader's tree (Hidde, 2026-11-17).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/lax_034-fig-opposite-villa-bonita.jpg",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 900,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_9520ba9660e2393610c1fb84",
+        "sighting_id": "bc700c57-8ed5-4706-883a-f71390612a22",
+        "sign_subject": false,
+        "note": "Photographed by a reader and sent through the app (2026-12-23); viewed and approved on 2026-12-23: the whole fig from across the street in low sun: many pale fused trunks rising from a mass of grey roots spilling over the bed behind a low black iron railing, a wide dense crown above, a street sign and parked cars at the right, daylight, colour. A bark close-up of the fused stems with narrow pointed leaves came with it. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/lax_034-the-fig-opposite-villa-bonita-bc700c57-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_9520ba9660e2393610c1fb84",
+          "sighting_id": "bc700c57-8ed5-4706-883a-f71390612a22-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-23 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     }
   ]
 }

@@ -23015,9 +23015,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-23"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-23: the whole fig from across the street in low sun: many pale fused trunks rising from a mass of grey roots spilling over the bed behind a low black iron railing, a wide dense crown above, a street sign and parked cars at the right, daylight, colour. A bark close-up of the fused stems with narrow pointed leaves came with it. Live as los-angeles/lax_034 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-23",
+   "judged": "2026-12-23",
+   "published_as": "los-angeles/lax_034"
   }
  ]
 }

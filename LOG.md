@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 reader judge: a Hollywood fig live
+
+New on the map: **The Fig opposite Villa Bonita** (los-angeles/lax_034), a wide many-stemmed fig on a Hollywood street corner near Franklin Avenue, sent through the app with the photograph's GPS. Its lead photo and the bark close-up are both on the page. Species written as Fig (Ficus sp.): the reader said Moreton Bay fig, but the leaves in the close-up look too small for one, so the page asks. Their 150 years is given as a visitor's estimate. Titles in seven languages applied. No copyright notices, reports, note checks, reader edits or feedback were waiting; the unjudged list was empty at the start and at the end.
+
 ## 2026-12-23 night run, fourth attempt: same state, nothing shipped
 
 Claims none, READY 0, enrich nothing to do, reader backlog clear, only two real unpublished trees (taiwan, wexford; under the six-candidate floor). The red iOS run 51178516512 fails in floor-look (iOS 18, largest text) and look; it needs a simulator session on the Mac. Perth count bug stays open for the reader.
