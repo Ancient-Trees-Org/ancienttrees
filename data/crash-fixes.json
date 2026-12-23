@@ -323,6 +323,15 @@
     },
     {
       "platform": "ios",
+      "signature": "AncientTrees+0x4f4778",
+      "builds": [
+        "52"
+      ],
+      "answered_at": "2026-12-23",
+      "what": "The raw form (the Linux runner cannot symbolicate) of the build 52 SIGKILL answered just below as main (AncientTreesApp.swift:0): 2026-12-23 12:33 UTC, 10/9, the operating system ending the process while the map and the dub_019 card drew. No frame of ours, no server row involved, no cause found, no code fix; a second phone or a repeat rings again."
+    },
+    {
+      "platform": "ios",
       "signature": "main (AncientTreesApp.swift:0)",
       "builds": [
         "52"
