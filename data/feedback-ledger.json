@@ -900,6 +900,11 @@
    "status": "handled",
    "what": "No to the Hong Kong ambassador ask, recorded with ambassador.py --declined; nothing else to act on"
   },
+  "2955": {
+   "date": "2026-12-23",
+   "status": "needs_hidde",
+   "what": "Plaque fact on the Chion-in soapberry added to its story (en, ja); Shoren-in camphor filed as a Kyoto lead; asks how to add a tree without a photo, suggested reply in drafts/reply-reader-2955-2026-12-23.md"
+  },
   "405": {
    "date": "2026-11-17",
    "status": "handled",

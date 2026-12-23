@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 reader judge: one mail reply, a plaque fact on the Chion-in soapberry
+
+- Nothing else waited: no copyright notices, sightings, reports, note checks, reader edits or tips; `reader_backlog.py --unjudged` empty at start and end.
+- Feedback 2955 (the Kyoto ambassador replying to the new-trees mail): the plaque at the Chion-in soapberry (kyo_021) says its seeds were made into prayer beads, now in its story in English and Japanese as the visitor's reading. Their line that the bark was used as soap was left out: our sources put the soap in the fruit husks, which the story already says. Their tip, the Shoren-in camphor (a Kyoto City natural monument), is a lead in data/leads/kyoto.json. They asked how to add a tree without a photo.
+- For Hidde: a suggested answer to the Kyoto ambassador is in drafts/reply-reader-2955-2026-12-23.md (the website form takes a tree with no photo; mailing works too). Check first that the app's camera button really needs a photo.
+
 ## 2026-12-23 night run, fourth attempt: nothing to write, nothing shipped
 
 - No claims standing. READY leads 0. `passcheck.py --pending` lists only stale files, within-50m duplicates of live trees and id clashes (alpujarras-rediam, bristol, cardiff, coimbra, cordoba-rediam, croatia-*, cyprus-*): nothing genuinely unpublished, and merging the clashing ids would overwrite live trees, so none were touched. Own research is paused, enrich says nothing to do, pagegaps only shows 4 species gaps (unestablished species). iOS ios.yml: newest main run 51350799731 failed with the `test` job cancelled and no failing step, and the scheduled run 51327748457 took 1h21m, so it reads as a timeout or supersession, not a code fault; needs a Mac look. Shipped no trees.
