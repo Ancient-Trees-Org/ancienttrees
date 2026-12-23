@@ -29,6 +29,18 @@ First small step when it opens: a PostHog event for a follow with where it came 
 
 ---
 
+## Hear the tree: the sound around it on its page (Hidde, 2026-12-23, "lijkt me mooi voor de toekomst. Op de backlog")
+
+A short recording made at the tree: leaves, birds, the bells of the square, for somebody who cannot go there. The idea came by mail from a reader in Córdoba, an audio engineer who records the surroundings of the trees they photograph and offered original recordings.
+
+**First small step:** two or three trees in Córdoba with this reader's recordings, on the web page only, to see whether anybody presses play. Needs their permission for the recordings, and their name only if they ask for it.
+
+**To find out before readers can record in the app:** how good a phone recording is with a simple windshield, and which noise tools keep leaves and birds (many are made for speech and may remove exactly those). A recording can also pick up people talking nearby, so somebody listens before it goes live.
+
+**Trigger: the first recording arrives and Hidde says go.** A run may not start it: it is new product, design with Hidde.
+
+---
+
 ## Build 41 and today's QA branch to main (Hidde, 2026-11-08, "zet maar ff op de backlog voor later")
 
 Everything from the 2026-11-08 session sits on branch `claude/gifted-cerf-cbp95i`, not on main: Discover's ambassador seat as a Button (AmbassadorAskWalk green), the pin blink fix, FlowWalk raising the sheet before it taps a card (green, red since 11-06), the real test account and the save round trips (web green; app's SignedInRoundTrip on its last fix, run on `b6d327f`), ButtonWalk, `release.py`'s red brake, `scripts/escaped.py`, the CI package cache, the `only` quick-run input. LOG.md 2026-11-08 has the detail.
