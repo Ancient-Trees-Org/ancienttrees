@@ -8,7 +8,11 @@ name: Send notifications
 # no sends, from the next quarter of an hour on main.
 
 on:
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      test_to:
+        description: "Four made-up ones to one of our own accounts (p_ code), nothing else"
+        default: ""
 
 permissions:
   contents: read
@@ -44,9 +48,11 @@ jobs:
       - name: Send what is due
         env:
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+          TEST_TO: ${{ inputs.test_to }}
           APNS_KEY: ${{ secrets.APNS_KEY }}
           APNS_KEY_ID: ${{ secrets.APNS_KEY_ID }}
           FCM_ACCESS_TOKEN: ${{ steps.google.outputs.access_token }}
         run: |
           pip install --quiet cryptography
+          if [ -n "$TEST_TO" ]; then python3 scripts/push_send.py --test "$TEST_TO"; exit; fi
           python3 scripts/push_send.py --send

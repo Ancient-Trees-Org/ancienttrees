@@ -30,6 +30,7 @@ account or a token (the log of a public repository is public).
 
     python3 scripts/push_send.py          dry run: how many would go
     python3 scripts/push_send.py --send
+    python3 scripts/push_send.py --test p_<code>   four made-up ones, to one of OUR accounts only
 How it does (opened per kind, language and tree; who came back): push_report.py
 Needs SUPABASE_SERVICE_KEY; APNS_KEY, APNS_KEY_ID for iPhone;
 FCM_ACCESS_TOKEN (Google's own sign-in step in push-send.yml) for Android. A missing one skips that platform.
@@ -620,7 +621,34 @@ def hears_trees(user, share):
     return int(hashlib.md5(("push share " + user).encode()).hexdigest()[:7], 16) % 100 < share
 
 
+def test(ref, count=4, gap=15):
+    """Hidde, 2026-12-23: "wil je nog wat random push messages naar me sturen". Real
+    delivery, made-up news (push_phone.py), to one account of data/our-accounts.json.
+    Nothing is claimed or counted, so the real rhythm does not move."""
+    import ours
+    import people
+    import push_phone
+    if ref not in ours.refs():
+        print("push_send: a test goes to our own accounts only")
+        return 1
+    rows = _req("/rest/v1/push_tokens?select=token,user_id,platform&order=updated_at.desc") or []
+    by = senders()
+    to = [r for r in rows if people.ref(r["user_id"]) == ref and r["platform"] in by]
+    near = push_phone.series((52.2, 5.3), datetime.datetime.now(UTC), 4)
+    news = random.sample(push_phone.personal(), 2) + random.sample(near, min(2, len(near)))
+    random.shuffle(news)
+    said = []
+    for i, m in enumerate(news[:count] if to else []):
+        if i:
+            time.sleep(gap)
+        said += [by[r["platform"]](r["token"], m) for r in to]
+    print("push_send: test, %d phone(s), answers: %s" % (len(to), ", ".join(said) or "none"))
+    return 0 if said and all(a == "ok" for a in said) else 1
+
+
 def main(argv):
+    if "--test" in argv:
+        return test(argv[argv.index("--test") + 1])
     really = "--send" in argv
     if really and not switched_on():
         print('push_send: "push" is off in data/app-switches.json, nothing sent')
