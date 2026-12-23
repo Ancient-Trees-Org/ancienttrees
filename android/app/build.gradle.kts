@@ -187,7 +187,9 @@ dependencies {
     // app behind another app, where Android ends it when memory runs short and a
     // tree being added was lost (106 background memory kills in 30 days, none on
     // screen). The iPhone's camera already runs inside the app (CameraPicker.swift).
-    val camerax = "1.4.2"
+    // 1.5.2 at least (2026-12-23): older ones cannot start the camera on Android 17
+    // phones that list a newer HDR profile (8192), Google's own release note.
+    val camerax = "1.5.3"
     implementation("androidx.camera:camera-core:$camerax")
     implementation("androidx.camera:camera-camera2:$camerax")
     implementation("androidx.camera:camera-lifecycle:$camerax")

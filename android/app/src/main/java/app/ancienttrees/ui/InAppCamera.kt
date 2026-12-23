@@ -171,6 +171,12 @@ fun rememberInAppCamera(onChooseInstead: (() -> Unit)? = null, onResult: (Boolea
     target?.let { file ->
         CameraScreen(
             file = file,
+            // As on a phone without a camera (CameraRoute.NO_CAMERA).
+            onFailed = {
+                target = null
+                file.delete()
+                instead?.invoke() ?: answer(false)
+            },
             onDone = { ok ->
                 target = null
                 if (!ok) file.delete()
@@ -194,7 +200,7 @@ private fun Context.findActivity(): Activity? {
 }
 
 @Composable
-private fun CameraScreen(file: File, onDone: (Boolean) -> Unit) {
+private fun CameraScreen(file: File, onFailed: () -> Unit, onDone: (Boolean) -> Unit) {
     var back by remember { mutableStateOf(true) }
     var shot by remember { mutableStateOf<Bitmap?>(null) }
     var busy by remember { mutableStateOf(false) }
@@ -230,6 +236,7 @@ private fun CameraScreen(file: File, onDone: (Boolean) -> Unit) {
                     onTaken = { shot = it },
                     onSwitch = { back = !back },
                     onClose = { onDone(false) },
+                    onFailed = onFailed,
                 )
             } else {
                 Review(still, onRetake = { shot = null; file.delete() }, onUse = { onDone(true) })
@@ -261,6 +268,7 @@ private fun Viewfinder(
     onTaken: (Bitmap) -> Unit,
     onSwitch: () -> Unit,
     onClose: () -> Unit,
+    onFailed: () -> Unit,
 ) {
     val context = LocalContext.current
     val owner = LocalLifecycleOwner.current
@@ -292,7 +300,13 @@ private fun Viewfinder(
                 p.unbindAll()
                 p.bindToLifecycle(owner, lens, use, capture)
                 bound = true
-            }.onFailure { onClose() }
+            }.onFailure {
+                // It closed without a word on Android 17 (2026-12-23), and nobody could say
+                // why. The reason is said to us, and the person gets their photographs.
+                android.util.Log.w("AncientTrees", "camera did not start", it)
+                app.ancienttrees.account.Measure.event("camera_failed", mapOf("why" to it.javaClass.simpleName))
+                onFailed()
+            }
         }, ContextCompat.getMainExecutor(context))
         onDispose {
             bound = false

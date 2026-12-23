@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 session: the Android camera starts again on every Android 17 phone (for build 17)
+
+- **What was wrong**: on Android 17 phones that list a newer HDR profile (8192), "Take a photograph" opened the camera and closed it at once, without a word. CameraX 1.4.2 could not read the profile; Google's release notes name the fault for 1.5.1 and older. Found by two walks that failed on the Android 17 emulator. Build 16 has it.
+- **How many people**: unknown. Android 17 and 16 phones that signed in recorded a photograph about equally often (33 of 444, 15 of 214, 21 days), so it is not most of them.
+- **Changed**: CameraX 1.5.3. A camera that fails to start for any other reason opens the person's photographs, as on a phone without a camera, and sends `camera_failed` with the kind of error.
+- **Tested**: 332 unit tests, the four camera walks, the shrunk release builds, and the failure forced with the old library.
+
 ## 2026-12-23 session: notifications about people switched on for everybody
 
 - **On Hidde's word** ("de sociale pushmeldingen kunnen gewoon aan toch voor iedereen sws?"): `push` true, `push_share` 100. Trees nearby stay with our own accounts (`push_trees_share` 0). The store builds of today do not know the switch, so people get it with the next version.
@@ -29,7 +36,7 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - **The app now says it itself**: `frames_frozen` (FrameWatch.kt), one event for a visit with a frame over 0.7 s, with the screen, the length and the line it held on. `python3 scripts/posthog.py --frozen` reads it, per build, from build 17. No phone model and nothing about the person.
 - **After build 17 has been out a week**: `posthog.py --frozen`, and Play's share for 17 beside 16.
 - **Tested**: 328 unit tests; 56 of 58 walks on a small Android 17 phone, with a new one (no map under the wall, one map once through); pins compared side by side in Amsterdam and Lisbon, the same; a forced freeze was reported. Google's sheet was not tried with a real Google account. The full release check still has to run before build 17.
-- **Open, not from this change**: `theCameraTakesAPhotographInsideTheApp` and `aFurtherPhotographKeepsTheTreeBeingAdded` fail on main as well: after "Take a photograph" the camera does not open on the Android 17 emulator. Cause not looked into; the app or the emulator.
+- The two camera walks that failed here failed on main too: see the camera entry above.
 
 ## 2026-12-23 session: good mail in spam is on the digest page
 
