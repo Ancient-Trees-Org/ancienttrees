@@ -534,6 +534,34 @@
    "agreed": null
   },
   {
+   "id": "lead:f2443408-a69c-479b-bebd-f9f0f65cb1ca",
+   "seen": "2026-12-23",
+   "kind": "a tree we do not map",
+   "tree": "The Sycamore at 101 Cheswold Avenue",
+   "city": null,
+   "species": "American Sycamore",
+   "photo": "p_3bb2d9b77f839015a3f92de9/F2443408-A69C-479B-BEBD-F9F0F65CB1CA.jpg",
+   "reader_note": "The enormity of the trunk of this sycamore is hard to grasp let alone depict. It has nearly the same girth as the sycamore at Crum Creek bridge in Willistown but it has a special drama. Within ten feet of the ground it splits into two massive boughs so the trunk is more oval than circular. The greatest diameter is considerably greater than the narrowest. It stands right on Montgomery Avenue at the western edge of the condominium named 101 Cheswold. ",
+   "reader_girth_cm": 645,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about American Sycamore"
+   },
+   "verdict": "publish",
+   "reason": "Live as philadelphia/phl_024: four photographs of a huge forked American sycamore in Haverford, 645 cm round by the visitor's measure, seen from Montgomery Avenue; hand-placed pin, approximate. Placed under Philadelphia as a day trip.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:0778f333-2d93-47cd-86b5-0de96aeb796c",
    "seen": "2026-12-22",
    "kind": "a tree we do not map",

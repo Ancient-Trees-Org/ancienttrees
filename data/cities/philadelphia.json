@@ -621,6 +621,91 @@
         "sighting_id": "dac0493f-948b-4aec-a3fb-10fd3bd90692",
         "note": "Photographed by a reader and sent through the app (2026-11-21); viewed and approved on 2026-11-21: the whole oak from the paved path, a short trunk splitting low into several leaning stems under one broad crown of long narrow toothed leaves, still green with first yellow, a planted bed in front and a low white polytunnel behind, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
       }
+    },
+    {
+      "id": "phl_024",
+      "name": "The Forked Sycamore at 101 Cheswold",
+      "species": "American Sycamore (Platanus occidentalis)",
+      "location": {
+        "address": "Montgomery Avenue, at the western edge of the 101 Cheswold condominium, Haverford, Lower Merion Township, PA",
+        "latitude": 40.0139436828473,
+        "longitude": -75.297552800002,
+        "neighbourhood": "Haverford (Lower Merion)"
+      },
+      "story": "This American sycamore is about 645 cm round, as a visitor measured it, nearly the girth of the great sycamore by the Crum Creek bridge in Willistown. Within about three metres of the ground its trunk splits into two massive limbs, so it is much wider one way than the other. It stands on Montgomery Avenue in Haverford, Lower Merion Township, at the western edge of the 101 Cheswold condominium.",
+      "how_to_recognise": "A huge pale, mottled sycamore on the lawn in front of a red-brick apartment block, its trunk forking low into two great limbs that spread in a wide V.",
+      "verified_sources": [
+        "Reader's photographs and note, sent to Ancient Trees 2026-12-23, through the app (f2443408-a69c-479b-bebd-f9f0f65cb1ca): Montgomery Avenue at the western edge of the 101 Cheswold condominium, Haverford"
+      ],
+      "access": "Beside Montgomery Avenue, on the lawn at the western edge of the 101 Cheswold condominium; it can be seen from the street. The grounds belong to the residents.",
+      "curation_status": "flagged",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "f2443408-a69c-479b-bebd-f9f0f65cb1ca",
+        "date": "2026-12-23",
+        "note": "The reader placed this pin on the map in the app; not a fix taken at the tree."
+      },
+      "found_by_reader": {
+        "sighting_id": "f2443408-a69c-479b-bebd-f9f0f65cb1ca",
+        "date": "2026-12-23"
+      },
+      "verify_notes": "2026-12-23 reader judge: sent by a reader through the app (f2443408-a69c-479b-bebd-f9f0f65cb1ca). Photographs viewed (4): a huge pale-barked American sycamore on a lawn before a red-brick condominium block, its trunk forking low into two great limbs in a wide V, two more tall trees to the right, bare winter crown, daylight, colour. Further photographs show the fork close up with the same building and glass bay behind. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: girth 645 cm, the trunk splitting into two boughs within ten feet of the ground, standing on Montgomery Avenue at the western edge of the 101 Cheswold condominium, nearly the girth of their Crum Creek bridge sycamore (wtn_001). No register entry within 100 m, no article within 300 m (corroborate.py). Placed under Philadelphia as a day trip: Haverford is in Lower Merion, which borders the city. Every figure on the page is stated as theirs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/phl_024-forked-sycamore-at-101-cheswold.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
+        "sighting_id": "f2443408-a69c-479b-bebd-f9f0f65cb1ca",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-23, through the app); viewed and approved on 2026-12-23: a huge pale-barked American sycamore on a lawn before a red-brick condominium block, its trunk forking low into two great limbs in a wide V, two more tall trees to the right, bare winter crown, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/phl_024-the-forked-sycamore-at-101-cheswold-f2443408-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
+          "sighting_id": "f2443408-a69c-479b-bebd-f9f0f65cb1ca-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-23 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/phl_024-the-forked-sycamore-at-101-cheswold-f2443408-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1382,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
+          "sighting_id": "f2443408-a69c-479b-bebd-f9f0f65cb1ca-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-23 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/phl_024-the-forked-sycamore-at-101-cheswold-f2443408-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
+          "sighting_id": "f2443408-a69c-479b-bebd-f9f0f65cb1ca-extra-3",
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-23 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     }
   ]
 }

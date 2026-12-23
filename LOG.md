@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 reader judge: the forked sycamore of Haverford live (phl_024)
+
+- **New tree live: The Forked Sycamore at 101 Cheswold** (philadelphia/phl_024), from the reader who sent the six Willistown trees. Four photographs viewed: a huge American sycamore forking low into two great limbs on the lawn of a condominium on Montgomery Avenue, Haverford, about 645 cm round by their measure. Seen from the street; hand-placed pin, so approximate. Filed under Philadelphia as a day trip (Lower Merion borders the city; Willistown is 15 km west). All four photographs on the page, the whole tree leads; titles in seven languages.
+- Nothing else waited: no copyright notices, reports, note checks, reader edits, open feedback or tips. `reader_backlog.py --unjudged` empty at start and end.
+
 ## 2026-12-23 daily publish: queue empty
 
 - **Daily publish: queue empty.** No builder and no verified research file has changed since the 2026-12-22 check, on main or any branch. Every written tree in the 382 verified files was compared with data/cities by id, then by position and name: all are live, some under another id, except the Tulsa English oak (tsa_003, kept out on purpose: young and unmeasured). Nothing published by this run, no claims standing.

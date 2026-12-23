@@ -5770,6 +5770,43 @@
    },
    "tree": "torna-hallestad/thl_001"
   },
+  "f2443408-a69c-479b-bebd-f9f0f65cb1ca": {
+   "extras": {
+    "1": {
+     "date": "2026-12-23",
+     "file": "phl_024-the-forked-sycamore-at-101-cheswold-f2443408-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-23",
+     "file": "phl_024-the-forked-sycamore-at-101-cheswold-f2443408-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-23",
+     "file": "phl_024-the-forked-sycamore-at-101-cheswold-f2443408-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the low fork into two great limbs in a V",
+     "in_new": "the fork fills the frame, glass bay of the brick block between the limbs",
+     "in_old": "the forking tree at the centre, the same glass bay behind it"
+    },
+    "2": {
+     "feature": "the low fork into two great limbs in a V",
+     "in_new": "the fork with the same brick block and glass bay behind it, a man beside it for scale",
+     "in_old": "the forking tree at the centre, the same glass bay behind it"
+    },
+    "3": {
+     "feature": "the low fork into two great limbs",
+     "in_new": "the flared base and fork seen from the side, the low brick wall behind it",
+     "in_old": "the forking tree at the centre, the low brick wall behind its foot"
+    }
+   },
+   "tree": "philadelphia/phl_024"
+  },
   "f249d2ac-4e34-4bdf-9919-626a212de102": {
    "extras": {
     "1": {
