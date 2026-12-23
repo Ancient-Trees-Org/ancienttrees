@@ -1085,6 +1085,10 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
         openShared = { id ->
             nav.push(if (myTrees.byId(id) != null) app.ancienttrees.ui.Page.Mine(id) else app.ancienttrees.ui.Page.Shared(id))
         },
+        here = here,
+        collected = saves.collected.toSet(),
+        openSpecies = { openSpecies(it) },
+        showOnMap = { goOnMap(SearchHit.OneTree(it)) },
                 )
 
     // A TREE PAGE on any stack.
@@ -1138,7 +1142,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                 },
                 catalogue = catalogue,
                 onSuggested = { snack = app.ancienttrees.ui.Snack(context.getString(R.string.et_suggest_thanks), icon = Sym.CheckCircleFill) },
-                onNoteDeleted = { undo -> snack = app.ancienttrees.ui.Snack(context.getString(R.string.note_deleted), icon = Sym.Delete, onUndo = undo) },
+                onNoteDeleted = { undo -> snack = app.ancienttrees.ui.Snack(context.getString(R.string.note_deleted), icon = Sym.Delete, onUndo = undo, onlyWayBack = true) },
                 collectedAt = saves.collectedAt[tree.id],
                 // REMOVED AT ONCE, WITH UNDO (TreeDetail.uncollectWithUndo): the
                 // photographs stay, Undo puts the tick back on its first day.
@@ -1148,6 +1152,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                     snack = app.ancienttrees.ui.Snack(
                         uncollectedText,
                         icon = Sym.Verified,
+                        onlyWayBack = true,
                         onUndo = {
                                 if (tree.id !in saves.collected) app.ancienttrees.ui.Haptics.success(view)
                                 scope.launch { if (tree.id !in saves.collected) saves.recollect(tree.id, at) }

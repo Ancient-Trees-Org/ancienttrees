@@ -20,7 +20,6 @@ import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
-import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -440,7 +439,10 @@ private fun MyTreesInner(
                         }
                     }
                     if (!shows || !nothing) {
-                        LanePicker(lane) {
+                        val lands = if (lane == TreesLane.SEEN) timeline.mapNotNull(::countryOf) else wishlist.map { it.country }
+                        LanePicker(lane, filter = { m ->
+                            if (shows) CountryFilter(countriesOf(lands), if (lane == TreesLane.SEEN) timeline.size else wishlist.size, country, m) { country = it }
+                        }) {
                             if (it != lane) frameLane(it)
                             lane = it
                             country = null
@@ -451,8 +453,7 @@ private fun MyTreesInner(
                             timeline = timeline,
                             wishlist = wishlist,
                             country = country,
-                            onCountry = { country = it },
-                            countryOf = ::countryOf,
+                                            countryOf = ::countryOf,
                             cityOf = ::cityOf,
                             mine = mine,
                             actions = actions,
@@ -629,8 +630,10 @@ private fun WhoRow(signedIn: Boolean, email: String?, mine: MyTrees, actions: My
                             Modifier
                                 .layout { m, c ->
                                     val p = m.measure(c)
+                                    // Its 44 takes no room either way, so it stands as close to the
+                                    // name as on anybody's profile (Hidde, 2026-12-23).
                                     val t = 12.dp.roundToPx()
-                                    layout(p.width, (p.height - 2 * t).coerceAtLeast(0)) { p.place(0, -t) }
+                                    layout((p.width - 2 * t).coerceAtLeast(0), (p.height - 2 * t).coerceAtLeast(0)) { p.place(-t, -t) }
                                 }
                                 .widthIn(min = 44.dp)
                                 .heightIn(min = 44.dp)
@@ -688,13 +691,14 @@ private fun Count(n: Int, word: String, onClick: () -> Unit) {
 
 /** lanePicker: underlined tabs on the page's left edge, plain words, no counts. */
 @Composable
-private fun LanePicker(lane: TreesLane, onPick: (TreesLane) -> Unit) {
+private fun LanePicker(lane: TreesLane, filter: @Composable (Modifier) -> Unit, onPick: (TreesLane) -> Unit) {
     val brand = Brand.colors
     Box(Modifier.fillMaxWidth()) {
         Box(Modifier.align(Alignment.BottomStart).fillMaxWidth().height(1.dp).background(brand.hairline))
-        Row(horizontalArrangement = Arrangement.spacedBy(24.dp)) {
+        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(24.dp)) {
             LaneTab(stringResource(R.string.mt_collected), lane == TreesLane.SEEN) { onPick(TreesLane.SEEN) }
             LaneTab(stringResource(R.string.want_to_visit), lane == TreesLane.WANT) { onPick(TreesLane.WANT) }
+            Box(Modifier.weight(1f), contentAlignment = Alignment.CenterEnd) { filter(Modifier) }
         }
     }
 }
@@ -725,7 +729,6 @@ private fun LaneContent(
     timeline: List<TimelineItem>,
     wishlist: List<Tree>,
     country: String?,
-    onCountry: (String?) -> Unit,
     countryOf: (TimelineItem) -> String?,
     cityOf: (TimelineItem) -> String?,
     mine: MyTrees,
@@ -739,9 +742,6 @@ private fun LaneContent(
         }
         val shots = mine.newestShotByTree
         if (lane == TreesLane.SEEN) {
-            val countries = timeline.mapNotNull(countryOf).groupingBy { it }.eachCount().toList()
-                .sortedWith(compareByDescending<Pair<String, Int>> { it.second }.thenBy { it.first })
-            CountryChips(countries, timeline.size, country, onCountry)
             val shown = if (country == null) timeline else timeline.filter { countryOf(it) == country }
             if (timeline.isEmpty()) {
                 Text(stringResource(R.string.mt_collected_empty), fontSize = 15.sp, color = brand.inkSoft, modifier = Modifier.padding(top = 4.dp))
@@ -765,9 +765,6 @@ private fun LaneContent(
                 } + add)
             }
         } else {
-            val countries = wishlist.groupingBy { it.country }.eachCount().toList()
-                .sortedWith(compareByDescending<Pair<String, Int>> { it.second }.thenBy { it.first })
-            CountryChips(countries, wishlist.size, country, onCountry)
             val list = wishlist.filter { country == null || it.country == country }
             if (list.isEmpty()) {
                 WantEmpty(actions.showMap)
@@ -807,21 +804,6 @@ private fun Grid(modifier: Modifier, tiles: List<@Composable () -> Unit>) {
                 for (tile in row) Box(Modifier.weight(1f)) { tile() }
                 repeat(3 - row.size) { Spacer(Modifier.weight(1f)) }
             }
-        }
-    }
-}
-
-/** The country chips, only when there is more than one country to choose between. */
-@Composable
-private fun CountryChips(countries: List<Pair<String, Int>>, total: Int, country: String?, onCountry: (String?) -> Unit) {
-    if (countries.size <= 1) return
-    Row(
-        Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()).padding(horizontal = 1.dp).offset(y = (-6).dp),
-        horizontalArrangement = Arrangement.spacedBy(8.dp),
-    ) {
-        FilterChip(stringResource(R.string.mt_all, total), null, country == null) { onCountry(null) }
-        for ((name, n) in countries) {
-            FilterChip("$name $n", null, country == name) { onCountry(if (country == name) null else name) }
         }
     }
 }

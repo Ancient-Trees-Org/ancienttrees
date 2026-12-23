@@ -3759,6 +3759,17 @@ def tree_doors_section(_today=None):
     if taps:
         out += ["", "| Discover row | Taps | People |", "|---|---:|---:|"]
         out += ["| %s | %d | %d |" % (r, n, p) for r, n, p in taps]
+    # The page behind a profile's numbers (Hidde, 2026-12-23: "meten we hoeveel
+    # mensen naar deze pagina gaan en wat ze doen?"). No row until somebody opens it.
+    page = _posthog("""
+        SELECT if(event = 'stats-open', 'opened', toString(properties.what)) AS w,
+               toString(properties.whose) AS o, count() AS n, count(DISTINCT distinct_id) AS p
+        FROM events
+        WHERE event IN ('stats-open', 'stats-tap') AND timestamp > now() - INTERVAL 7 DAY %s
+        GROUP BY w, o ORDER BY w != 'opened', n DESC""" % and_ours, key, project)
+    if page:
+        out += ["", "| Profile numbers page | Whose | Times | People |", "|---|---|---:|---:|"]
+        out += ["| %s | %s | %d | %d |" % (w, o, n, p) for w, o, n, p in page]
     return "\n".join(out)
 
 

@@ -7,7 +7,7 @@
     <string name="mt_collected">Colecionadas</string>
     <string name="mt_signin_collect">Inicia sessão para adicionar árvores com a câmara ou a partir das tuas fotos.</string>
     <string name="mt_collected_empty">Podes adicionar uma árvore tirando uma fotografia ou carregando uma que já tenhas.</string>
-    <string name="mt_all">Todas %1$d</string>
+    <string name="mt_all_countries">Todos os países</string>
     <plurals name="mt_followers">
         <item quantity="one">seguidor</item>
         <item quantity="other">seguidores</item>

@@ -28,6 +28,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.layout.layout
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import app.ancienttrees.R
@@ -82,27 +83,21 @@ fun AmbassadorBadge(
 }
 
 /**
- * The tags under a name, always one line (AmbassadorBadge.swift line; Hidde, 2026-12-22): early adopter
- * steps aside when the two do not fit. 44 to hit, the pill's own height to lay out.
+ * ONE TAG, THE ONE THAT SAYS MOST (AmbassadorBadge.swift line; Hidde, 2026-12-23): the place they look
+ * after, and early adopter only for who looks after none. 44 to hit, the pill's own height to lay out.
  */
 @Composable
 fun TagLine(places: List<Profiles.Ambassador>, early: Boolean, open: (Profiles.Ambassador) -> Unit) {
-    androidx.compose.ui.layout.SubcomposeLayout(Modifier.fillMaxWidth()) { c ->
-        val free = androidx.compose.ui.unit.Constraints()
-        val gap = 6.dp.roundToPx()
-        val lone = subcompose("place") { AmbassadorBadge(places, size = 13, open = open) }.firstOrNull()
-        val gold = if (early) subcompose("early") { EarlyAdopterBadge(13) }.first() else null
-        val goldWidth = gold?.maxIntrinsicWidth(free.maxHeight) ?: 0
-        val placeWidth = lone?.maxIntrinsicWidth(free.maxHeight) ?: 0
-        val both = lone == null || gold == null || placeWidth + gap + goldWidth <= c.maxWidth
-        val a = lone?.measure(free.copy(maxWidth = c.maxWidth))
-        val b = if (both) gold?.measure(free.copy(maxWidth = c.maxWidth)) else null
-        val hit = maxOf(44.dp.roundToPx(), a?.height ?: 0, b?.height ?: 0)
-        val trim = 9.5.dp.roundToPx()
-        layout(c.maxWidth, hit - 2 * trim) {
-            a?.place(0, (hit - a.height) / 2 - trim)
-            b?.place(if (a == null) 0 else a.width + gap, (hit - b.height) / 2 - trim)
-        }
+    if (places.isEmpty() && !early) return
+    Box(
+        Modifier.fillMaxWidth().layout { m, c ->
+            val p = m.measure(c)
+            val trim = 9.5.dp.roundToPx()
+            layout(p.width, p.height - 2 * trim) { p.place(0, -trim) }
+        }.heightIn(min = 44.dp),
+        contentAlignment = Alignment.CenterStart,
+    ) {
+        if (places.isEmpty()) EarlyAdopterBadge(13) else AmbassadorBadge(places, size = 13, open = open)
     }
 }
 

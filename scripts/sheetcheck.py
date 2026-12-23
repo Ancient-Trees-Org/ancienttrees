@@ -23,6 +23,8 @@ every overlay"). This check is what keeps the NEXT overlay on it:
   web   every `<dialog` under site/src carries class "at-sheet" (which is what
         components/Sheet.astro renders) or a class named in the same file.
 
+  all   a new full green button is a decision (data/green-buttons.json, 2026-12-23).
+
 Removing this check needs Hidde.
 """
 from __future__ import annotations
@@ -145,8 +147,39 @@ def check_web() -> list[str]:
     return out
 
 
+# FULL GREEN ONLY FOR WHAT A SCREEN IS FOR (Hidde, 2026-12-23: "Show on the map"
+# in green was "aggresief" and "gewoon lelijk"; on Take a photograph it is right,
+# "maar dan moet het gewoon mega primair zijn"). So a new one is a decision: the
+# light button (.secondary) or green words, unless the sheet exists for that one
+# act, and then its file's number goes up in data/green-buttons.json.
+GREEN = {
+    "app": (APP, "*.swift", re.compile(r"\.primary\(|kind: \.primary\b")),
+    "android": (ROOT / "android/app/src/main/java", "*.kt", re.compile(r"SheetKind\.PRIMARY\b")),
+    "web": (SITE, "*.*", re.compile(r"sheet-b--primary\b")),
+}
+
+
+def green_buttons() -> dict[str, int]:
+    out = {}
+    for root, pattern, green in GREEN.values():
+        for f in sorted(root.rglob(pattern)):
+            if f.suffix not in (".swift", ".kt", ".astro", ".ts") or f.name in ("BrandSheet.swift", "BrandSheet.kt", "Sheet.astro"):
+                continue
+            n = sum(len(green.findall(l)) for l in f.read_text(encoding="utf-8").splitlines()
+                    if not l.strip().startswith(("//", "*", "/*")))
+            if n:
+                out[str(f.relative_to(ROOT))] = n
+    return out
+
+
+def check_green() -> list[str]:
+    had = json.loads((ROOT / "data/green-buttons.json").read_text(encoding="utf-8"))["files"]
+    return [f"{f}: {n} full green buttons, {had.get(f, 0)} allowed; light (.secondary) or green words, unless the sheet exists for this act; then raise the number"
+            for f, n in green_buttons().items() if n > had.get(f, 0)]
+
+
 def main() -> int:
-    bad = check_app() + check_web()
+    bad = check_app() + check_web() + check_green()
     if bad:
         print("sheetcheck: an overlay that is not the one sheet (Kit/BrandSheet.swift, components/Sheet.astro)")
         print("\n".join(bad))

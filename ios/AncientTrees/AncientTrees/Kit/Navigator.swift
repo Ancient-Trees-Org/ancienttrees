@@ -79,15 +79,18 @@ public final class Navigator {
             self.undo = undo; self.undoAction = undoAction
         }
         public var offersUndo: Bool { undo != nil || undoAction != nil }
-        /// How long it stays (2026-11-30): four seconds for news, ten when it
-        /// carries Undo or View, Material's "long" snackbar for one with an
-        /// action (Compose SnackbarDuration.Long, 10 s), so the button can be
-        /// reached in time. With VoiceOver on it stays until it is answered
-        /// or replaced, as Material asks for an action under a screen reader.
+        /// How long it stays: four seconds, Material's short one and what the
+        /// website's save always had (Hidde, 2026-12-23: the saved line "blijft
+        /// te lang staan"; it stayed ten, for its View button). The filled
+        /// bookmark stays, and a second tap on it is the way back. TEN only
+        /// when Undo is the only way back: a deleted note, a collected tree's
+        /// first day. With VoiceOver on, one with a button stays until it is
+        /// answered or replaced, as Material asks under a screen reader.
         public func seconds(voiceOver: Bool) -> Double? {
-            let acts = offersUndo || viewWantToVisit
-            if acts && voiceOver { return nil }
-            return acts ? 10 : 4
+            if voiceOver && (offersUndo || viewWantToVisit) { return nil }
+            if undoAction != nil { return 10 }
+            if case .recollect = undo { return 10 }
+            return 4
         }
         public static func == (a: Snack, b: Snack) -> Bool { a.id == b.id }
     }

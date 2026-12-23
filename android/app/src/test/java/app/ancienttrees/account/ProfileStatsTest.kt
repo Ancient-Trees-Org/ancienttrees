@@ -44,6 +44,10 @@ class ProfileStatsTest {
         val oak = trees(20, "Pedunculate Oak (Quercus robur)")
         val all = oak + trees(11, "European Yew (Taxus baccata)") + trees(15, "London Plane (Platanus x hispanica)") +
             trees(30, "Oak (Quercus sp.)") + trees(9, "Ginkgo (Ginkgo biloba)") + trees(12, "Lime (Tilia cordata)", photo = false)
-        assertEquals(listOf("London Plane", "European Yew"), ProfileStats.missing(all, ProfileStats.species(oak.take(1))).map { it.name })
+        assertEquals(listOf("London Plane", "Lime", "European Yew"), ProfileStats.missing(all, ProfileStats.species(oak.take(1))).map { it.name })
+        // Five species on the map; the genus alone is none of them, collected or not.
+        assertEquals(20, ProfileStats.share(all, ProfileStats.species(oak.take(1))))
+        assertEquals(0, ProfileStats.share(all, ProfileStats.species(trees(1, "Oak (Quercus sp.)"))))
+        assertEquals(100, ProfileStats.share(all, ProfileStats.species(all)))
     }
 }

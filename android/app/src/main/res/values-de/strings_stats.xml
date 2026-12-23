@@ -15,6 +15,7 @@
     <string name="stats_countries">Besuchte Länder</string>
     <string name="stats_oldest">Älteste gesammelte Bäume</string>
     <string name="stats_species">Gesammelte Baumarten</string>
+    <string name="stats_species_share">%1$s aller Baumarten auf Ancient Trees</string>
     <string name="stats_see_all">Alle ansehen</string>
     <string name="stats_ambassador">Botschafter</string>
     <string name="stats_since">Seit %1$s</string>
@@ -22,4 +23,6 @@
     <string name="board_world">Weltweit</string>
     <string name="board_country">Dein Land</string>
     <string name="stats_not_yet">Noch nicht gesammelt</string>
+    <string name="stats_nearest">Noch nicht gesammelt. Dieser ist dir am nächsten.</string>
+    <string name="stats_oldest_near">Ältester Baum in deiner Nähe</string>
 </resources>

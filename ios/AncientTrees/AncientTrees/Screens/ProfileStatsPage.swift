@@ -128,14 +128,24 @@ struct ProfileStatsPage: View {
     /// Empty on your own.
     let name: String
     let catalogue: Catalogue
+    let origin: (lat: Double, lng: Double)
 
     @Environment(Profiles.self) private var profiles
     @Environment(Account.self) private var account
+    @Environment(Navigator.self) private var navigator
+    @Environment(\.locationState) private var location
+    @Environment(Units.self) private var units
+    @State private var toFind: ToFind?
+    @Environment(Saved.self) private var saved
+    @State private var next: (tree: Tree, km: Double)?
+    private struct ToFind: Identifiable { let kind: ProfileStats.Kind; var id: String { kind.name } }
     @State private var stats: ProfileStats?
     @State private var loaded = false
     @State private var allSpecies = false
     /// Worked out once: it reads every tree on the map.
     @State private var missing: [ProfileStats.Kind] = []
+    /// The part of every species on the map they have, in percent.
+    @State private var share = 0
     @Environment(\.dynamicTypeSize) private var typeSize
 
     var body: some View {
@@ -157,6 +167,69 @@ struct ProfileStatsPage: View {
         .brandGround()
         .navigationBarTitleDisplayMode(.inline)
         .task { await load(fresh: false) }
+        .task(id: "\(location.known) \(stats?.trees.count ?? -1) \(saved.collectedIds.count)") {
+            guard name.isEmpty, location.known, let s = stats else { next = nil; return }
+            let all = catalogue.trees, have = saved.collectedIds.union(s.trees), at = origin
+            next = await Task.detached { ProfileStats.oldestNear(all, without: have, lat: at.lat, lng: at.lng) }.value
+        }
+        .sheet(item: $toFind) { findSpecies($0.kind) }
+    }
+
+    /// What is used on this page (Hidde, 2026-12-23): which part, never which tree.
+    private func tap(_ what: String) { Measure.event("stats-tap", ["what": what, "whose": name.isEmpty ? "mine" : "other"]) }
+
+    // MARK: a species still to collect
+
+    /// A GREY ONE LEADS TO A TREE (Hidde, 2026-12-23, after eBird's Targets: what
+    /// you miss, with where to find it): the nearest one and the map, and its
+    /// picture and name open the species' page. Without a location nothing is
+    /// called near. On somebody else's page it does not say who has it.
+    private func findSpecies(_ k: ProfileStats.Kind) -> some View {
+        let near = location.known ? ProfileStats.nearest(k.trees, lat: origin.lat, lng: origin.lng) : nil
+        let face = catalogue.face(species: k.name) ?? k.trees[0]
+        let t = near?.tree ?? face
+        return BrandSheet(
+            title: SpeciesShown.name(k.name),
+            message: !name.isEmpty ? nil : near == nil ? String(localized: "Not collected yet") : String(localized: "Not collected yet. This one is nearest to you."),
+            // The light one: a full green button was "agressief" here (Hidde, 2026-12-23).
+            buttons: [.secondary(String(localized: "Show on the map"), id: "species-find-map") {
+                tap("find-map"); toFind = nil; navigator.searchOnMap = SearchOnMap(hit: .tree(t))
+            }],
+            extra: {
+                Button { tap("find-tree"); toFind = nil; navigator.push = .tree(t.id) } label: {
+                    treeRow(t, [near.map { EmptyPlace.distance($0.km, units.unit) }, t.city])
+                        .statsBox()
+                }
+                .buttonStyle(.plain)
+                .accessibilityIdentifier("species-find-tree")
+                .padding(.top, 18)
+            },
+            head: SheetHead(picture: AnyView(picture(face).grayscale(1).opacity(0.4))) {
+                tap("find-species"); toFind = nil; navigator.push = .species(k.name)
+            })
+    }
+
+    private func treeRow(_ t: Tree, _ facts: [String?], place: Int? = nil, toCollect: String? = nil) -> some View {
+        HStack(spacing: 12) {
+            if let place {
+                Text(place, format: .number).font(.brand(20, .bold)).foregroundStyle(Brand.moss).frame(minWidth: 22)
+            }
+            picture(t).grayscale(toCollect == nil ? 0 : 1).opacity(toCollect == nil ? 1 : 0.5)
+                .frame(width: 64, height: 64).background(Brand.surface).clipShape(.rect(cornerRadius: 10))
+            VStack(alignment: .leading, spacing: 2) {
+                if let toCollect {
+                    Text(toCollect).font(.caption.weight(.semibold)).foregroundStyle(Brand.moss).multilineTextAlignment(.leading)
+                }
+                Text(t.shownName).font(.brand(15, .bold)).foregroundStyle(Brand.ink)
+                    .lineLimit(2).multilineTextAlignment(.leading)
+                Text(facts.compactMap { $0 }.joined(separator: " · "))
+                    .font(.footnote).foregroundStyle(Brand.inkSoft).multilineTextAlignment(.leading)
+            }
+            Spacer(minLength: 0)
+            Image(systemName: "chevron.right").font(.caption.weight(.semibold)).foregroundStyle(Brand.inkSoft.opacity(0.6))
+        }
+        .padding(10)
+        .contentShape(.rect)
     }
 
     private func load(fresh: Bool) async {
@@ -164,7 +237,7 @@ struct ProfileStatsPage: View {
         loaded = true
         if let s = stats, missing.isEmpty {
             let all = catalogue.trees, have = ProfileStats.species(s.trees.compactMap { catalogue.tree($0) })
-            missing = await Task.detached { ProfileStats.missing(all, collected: have) }.value
+            (missing, share) = await Task.detached { (ProfileStats.missing(all, collected: have), ProfileStats.share(all, collected: have)) }.value
         }
     }
 
@@ -187,26 +260,26 @@ struct ProfileStatsPage: View {
     private func popular(_ p: ProfileStats.Popular, _ t: Tree) -> some View {
         Group {
             section(String(localized: "Most popular contribution"))
-            SheetLink(route: .tree(t.id)) {
-                VStack(alignment: .leading, spacing: 0) {
-                    Color.clear.frame(height: 220)
+            SheetLink(route: .tree(t.id), tapped: { tap("popular") }) {
+                // A row like the oldest trees: at full width it was "groot en lomp"
+                // (Hidde, 2026-12-23, of three sketches the thumbnail).
+                HStack(spacing: 12) {
+                    Color.clear.frame(width: 64, height: 64)
                         .overlay { if let url = URL(string: p.photo) { TreePhoto(url: url) { Brand.surfaceMuted } } }
-                        .clipped()
-                    HStack(spacing: 12) {
-                        VStack(alignment: .leading, spacing: 2) {
-                            Text(t.shownName).font(.brand(15, .bold)).foregroundStyle(Brand.ink)
-                                .lineLimit(2).multilineTextAlignment(.leading)
-                            Text(t.city).font(.footnote).foregroundStyle(Brand.inkSoft)
-                        }
-                        Spacer(minLength: 0)
-                        HStack(spacing: 4) {
-                            Image(systemName: "heart.fill").font(.system(size: 15)).foregroundStyle(Brand.moss)
-                            Text(p.hearts, format: .number).font(.brand(17, .bold)).foregroundStyle(Brand.ink)
-                        }
+                        .clipShape(.rect(cornerRadius: 10))
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text(t.shownName).font(.brand(15, .bold)).foregroundStyle(Brand.ink)
+                            .lineLimit(2).multilineTextAlignment(.leading)
+                        Text(t.city).font(.footnote).foregroundStyle(Brand.inkSoft)
                     }
-                    .padding(.horizontal, 14).padding(.vertical, 12)
+                    Spacer(minLength: 0)
+                    HStack(spacing: 4) {
+                        Image(systemName: "heart.fill").font(.system(size: 15)).foregroundStyle(Brand.moss)
+                        Text(p.hearts, format: .number).font(.brand(17, .bold)).foregroundStyle(Brand.ink)
+                    }
+                    .padding(.trailing, 4)
                 }
-                .clipShape(.rect(cornerRadius: 14))
+                .padding(10)
                 .statsBox()
                 .contentShape(.rect)
             }
@@ -238,27 +311,26 @@ struct ProfileStatsPage: View {
             VStack(spacing: 0) {
                 ForEach(Array(trees.enumerated()), id: \.element.id) { i, t in
                     if i > 0 { Rectangle().fill(Brand.hairline).frame(height: 1) }
-                    SheetLink(route: .tree(t.id)) {
-                        HStack(spacing: 12) {
-                            if trees.count > 1 {
-                                Text(i + 1, format: .number).font(.brand(20, .bold)).foregroundStyle(Brand.moss).frame(minWidth: 22)
-                            }
-                            picture(t).frame(width: 64, height: 64).clipShape(.rect(cornerRadius: 10))
-                            VStack(alignment: .leading, spacing: 2) {
-                                Text(t.shownName).font(.brand(15, .bold)).foregroundStyle(Brand.ink)
-                                    .lineLimit(2).multilineTextAlignment(.leading)
-                                Text([cardAge(t), t.city].compactMap { $0 }.joined(separator: " · "))
-                                    .font(.footnote).foregroundStyle(Brand.inkSoft).multilineTextAlignment(.leading)
-                            }
-                            Spacer(minLength: 0)
-                            Image(systemName: "chevron.right").font(.caption.weight(.semibold)).foregroundStyle(Brand.inkSoft.opacity(0.6))
-                        }
-                        .padding(10)
-                        .contentShape(.rect)
+                    SheetLink(route: .tree(t.id), tapped: { tap("oldest") }) {
+                        treeRow(t, [cardAge(t), t.city], place: trees.count > 1 ? i + 1 : nil)
                     }
                     .accessibilityIdentifier(i == 0 ? "stats-oldest" : "stats-oldest-\(i + 1)")
                 }
+                // ONE TO GO TO (Hidde, 2026-12-23): on your own page, where the
+                // phone knows where you are; grey as the species still to collect.
+                if let next {
+                    Rectangle().fill(Brand.hairline).frame(height: 1)
+                    SheetLink(route: .tree(next.tree.id), tapped: { tap("oldest-near") }) {
+                        treeRow(next.tree, [cardAge(next.tree), EmptyPlace.distance(next.km, units.unit)],
+                                toCollect: String(localized: "Oldest tree near you"))
+                            // Under the other pictures, past their numbers.
+                            .padding(.leading, trees.count > 1 ? 34 : 0)
+                            .background(Brand.mossTint)
+                    }
+                    .accessibilityIdentifier("stats-oldest-near")
+                }
             }
+            .clipShape(.rect(cornerRadius: 14))
             .statsBox()
         }
     }
@@ -295,14 +367,24 @@ struct ProfileStatsPage: View {
         }
     }
 
+    private func pictured(_ k: ProfileStats.Kind) -> Bool { (catalogue.face(species: k.name) ?? k.trees[0]).photo != nil }
+    private func seen(_ kinds: [ProfileStats.Kind]) -> [ProfileStats.Kind] { kinds.filter(pictured) }
+    private func unseen(_ kinds: [ProfileStats.Kind]) -> [ProfileStats.Kind] { kinds.filter { !pictured($0) } }
+
     @ViewBuilder private func species(_ kinds: [ProfileStats.Kind]) -> some View {
         if !kinds.isEmpty {
-            let have = allSpecies ? kinds : Array(kinds.prefix(8))
-            let grey = allSpecies ? missing : Array(missing.prefix(12 - have.count))
+            // One without a photograph anywhere comes last, yours too (Hidde, 2026-12-23).
+            let mineFirst = seen(kinds) + unseen(kinds), rest = seen(missing) + unseen(missing)
+            let have = allSpecies ? mineFirst : Array(mineFirst.prefix(8))
+            let grey = allSpecies ? rest : Array(rest.prefix(12 - have.count))
             let greyNames = Set(grey.map(\.name))
             section(String(localized: "Species collected"), kinds.count)
+            if share > 0 {
+                Text("\((Double(share) / 100).formatted(.percent)) of all species on Ancient Trees")
+                    .font(.system(size: 15)).foregroundStyle(Brand.inkSoft).padding(.top, -10)
+            }
             LazyVGrid(columns: grid, alignment: .leading, spacing: 16) {
-                ForEach(have + grey, id: \.name) { k in
+                ForEach(seen(have) + seen(grey) + unseen(have) + unseen(grey), id: \.name) { k in
                     let mine = !greyNames.contains(k.name)
                     VStack(spacing: 6) {
                         // The species' own picture, chosen on the server: grey until
@@ -310,25 +392,20 @@ struct ProfileStatsPage: View {
                         picture(catalogue.face(species: k.name) ?? k.trees[0])
                             .frame(width: 68, height: 68).clipShape(.circle)
                             .grayscale(mine ? 0 : 1).opacity(mine ? 1 : 0.4)
-                            .overlay(alignment: .topTrailing) {
-                                if mine, k.trees.count > 1 {
-                                    Text(k.trees.count, format: .number).font(.brand(12, .bold)).foregroundStyle(Brand.onMoss)
-                                        .padding(.horizontal, 6).frame(minWidth: 22, minHeight: 22)
-                                        .background(Brand.moss, in: .capsule)
-                                        .padding(2).background(Brand.ground, in: .capsule)
-                                        .dynamicTypeSize(.large)
-                                        .offset(x: 6, y: -4)
-                                }
-                            }
                         caption(SpeciesShown.name(k.name)).opacity(mine ? 1 : 0.7)
                     }
                     .frame(maxWidth: .infinity)
                     .accessibilityElement(children: .combine)
                     .accessibilityValue(mine ? "" : String(localized: "Not collected yet"))
+                    // Yours opens its page, a grey one the way to its nearest tree.
+                    .modifier(TapSpecies(mine: mine) {
+                        tap(mine ? "species-mine" : "species-grey")
+                        if mine { navigator.push = .species(k.name) } else { toFind = ToFind(kind: k) }
+                    })
                 }
             }
             if !allSpecies, kinds.count + missing.count > have.count + grey.count {
-                Button(String(localized: "See all")) { allSpecies = true }
+                Button(String(localized: "See all")) { tap("species-all"); allSpecies = true }
                     .font(.subheadline.weight(.semibold)).foregroundStyle(Brand.moss)
                     .frame(minHeight: 44).contentShape(.rect)
                     .accessibilityIdentifier("stats-species-all")
@@ -362,6 +439,15 @@ struct ProfileStatsPage: View {
             .statsBox()
             .accessibilityIdentifier("stats-ambassador")
         }
+    }
+}
+
+private struct TapSpecies: ViewModifier {
+    let mine: Bool
+    let open: () -> Void
+    func body(content: Content) -> some View {
+        Button(action: open) { content.contentShape(.rect) }
+            .buttonStyle(.plain).accessibilityIdentifier(mine ? "stats-species-mine" : "stats-species-grey")
     }
 }
 

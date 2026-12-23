@@ -47,14 +47,29 @@ data class ProfileStats(
         fun countries(trees: List<Tree>): List<Kind> = kinds(trees) { it.country }
         /** "Unknown species" is not a species somebody collected. */
         fun species(trees: List<Tree>): List<Kind> = kinds(trees) { if (it.commonName.startsWith("Unknown") || it.commonName == "Mixed species") "" else it.commonName }
+        /** The one of these nearest to a point, and how far in kilometres. */
+        fun nearest(trees: List<Tree>, lat: Double, lng: Double): Pair<Tree, Double>? =
+            trees.map { it to app.ancienttrees.feed.Geo.km(lat, lng, it.lat, it.lng) }.minByOrNull { it.second }
+
         /**
          * The species still to collect, drawn grey, most common first: ten trees or
-         * more on the map, one with a photograph, never a genus alone (ProfileStats.swift missing).
+         * more on the map, never a genus alone (ProfileStats.swift missing).
          */
         fun missing(all: List<Tree>, collected: List<Kind>): List<Kind> {
             val have = collected.map { it.name }.toSet()
             return species(all.filter { "(" in it.species && " sp." !in it.species })
-                .filter { k -> k.trees.size >= 10 && k.name !in have && k.trees.any { it.photo != null } }
+                .filter { k -> k.trees.size >= 10 && k.name !in have }
+        }
+
+        /**
+         * What part of every species on the map they have, in whole percent (Hidde,
+         * 2026-12-23): never 0 with one found, 100 only with all of them. A genus
+         * alone is no species, on either side (ProfileStats.swift share).
+         */
+        fun share(all: List<Tree>, collected: List<Kind>): Int {
+            val named = species(all.filter { "(" in it.species && " sp." !in it.species }).map { it.name }.toSet()
+            val have = collected.count { it.name in named }
+            return if (have == 0) 0 else maxOf(1, have * 100 / named.size)
         }
 
         /** The age the oldest is ranked by: the top of its range, else the bottom. */
@@ -62,6 +77,11 @@ data class ProfileStats(
         /** The three oldest, oldest first. */
         fun oldest(trees: List<Tree>): List<Tree> =
             trees.filter { (years(it) ?: 0) > 0 }.sortedWith(compareByDescending<Tree> { years(it) ?: 0 }.thenBy { it.id }).take(3)
+
+        /** The oldest within 25 km they have not collected, and how far (ProfileStats.swift oldestNear). */
+        fun oldestNear(all: List<Tree>, without: Set<String>, lat: Double, lng: Double): Pair<Tree, Double>? =
+            oldest(all.filter { it.id !in without && app.ancienttrees.feed.Geo.km(lat, lng, it.lat, it.lng) <= 25 }).firstOrNull()
+                ?.let { it to app.ancienttrees.feed.Geo.km(lat, lng, it.lat, it.lng) }
 
         /** The last answer per person, in memory only; asked again after ten minutes or on a refresh. */
         private val last = HashMap<String, Pair<Long, ProfileStats>>()

@@ -33,6 +33,8 @@ import SignInPanel from "../components/SignInPanel.astro";
 import SignInCode from "../components/SignInCode.astro";
 import Sheet from "../components/Sheet.astro";
 import ProfileStats from "../components/ProfileStats.astro";
+import CountryFilter from "../components/CountryFilter.astro";
+import { COUNTRY_FILTER_JS } from "../lib/country-filter-js";
 import { PROFILE_STATS_JS } from "../lib/profile-stats-js";
 import ProfileEditor from "../components/ProfileEditor.astro";
 import { PROFILE_EDITOR_JS } from "../lib/profile-editor-js";
@@ -142,9 +144,9 @@ const canonical = `${BASE_URL}/account`;
     <ProfileStats part="row" />
     {/* YOUR BADGES ON THEIR OWN ROW under the header, level with the page's
         left edge, as the app draws them (Collect.swift whoYouAre, Hidde
-        2026-10-16: "the alignment is pretty bad"). Ambassador first; the
-        early-adopter pill (lib/early-adopter.ts) after it in gold. Labels,
-        never buttons. The row hides itself while both are hidden. */}
+        2026-10-16: "the alignment is pretty bad"). One badge, the one
+        that says most (Hidde, 2026-12-23): early adopter (lib/early-adopter.ts)
+        only for who looks after no place; style.css hides it after the other. The row hides itself while both are hidden. */}
     <div class="profile-badges">
       <a class="profile-ambassador" id="in-ambassador" hidden></a>
       <p class="profile-early" id="in-early" hidden><Fragment set:html={icon("sparkle", "fill", "ic")} /><span>Early adopter</span></p>
@@ -225,14 +227,12 @@ const canonical = `${BASE_URL}/account`;
        Favourites is what you hearted. They are independent lists and a tree
        may be in both. -->
   <section class="acct-lanes" id="saved" hidden>
-    <div class="lane-picker" role="tablist" aria-label="Your lists">
+    <div class="lane-picker"><div class="lane-tabs" role="tablist" aria-label="Your lists">
       <button type="button" id="lane-mine" class="lane on" role="tab" aria-selected="true" aria-controls="pane-mine">Collected</button>
       <button type="button" id="lane-saved" class="lane" role="tab" aria-selected="false" aria-controls="pane-saved">Want to visit</button>
-    </div>
+    </div><CountryFilter part="button" /></div>
 
     <div id="pane-mine" role="tabpanel" aria-labelledby="lane-mine">
-      {/* Per country, the app's chips under Collected (Hidde, 2026-10-09). */}
-      <div id="country-chips" class="country-chips" hidden></div>
       <ul id="visited-list" class="saved-list" hidden></ul>
       <ul id="mine-list" class="saved-list" hidden></ul>
       {/* AND WHAT YOU SENT US THROUGH THE FORM, which until 2026-09-23 landed
@@ -250,7 +250,6 @@ const canonical = `${BASE_URL}/account`;
     </div>
 
     <div id="pane-saved" role="tabpanel" aria-labelledby="lane-saved" hidden>
-      <div id="country-chips-saved" class="country-chips" hidden></div>
       <ul id="saved-list" class="saved-list" hidden></ul>
       {/* Discover's empty row (2026-10-10), the app's wantEmpty: three ghost
           tiles in the grid's shape and the way to the map. No sentence
@@ -271,11 +270,12 @@ const canonical = `${BASE_URL}/account`;
   </div>
   </aside>
   <ProfileStats part="sheet" />
+  <CountryFilter part="sheet" />
   <div class="stage">
     <div id="map" class="map"></div>
   </div>
 </div>
-<Fragment slot="scripts" set:html={TREE_ACTIONS_JS + mapPageScript({ kind: "mine" }) + COUNTRY_JS + DOWNSIZE_JS + AVATAR_CROP_JS + PROFILE_STATS_JS + PROFILE_JS + PROFILE_EDITOR_JS + MY_TREES_JS + SHEET_JS + PEOPLE_JS + EDIT_TREE_JS + `
+<Fragment slot="scripts" set:html={TREE_ACTIONS_JS + mapPageScript({ kind: "mine" }) + COUNTRY_JS + DOWNSIZE_JS + AVATAR_CROP_JS + PROFILE_STATS_JS + COUNTRY_FILTER_JS + PROFILE_JS + PROFILE_EDITOR_JS + MY_TREES_JS + SHEET_JS + PEOPLE_JS + EDIT_TREE_JS + `
 <script>
 // YOUR PHOTO, NAME AND FLAG open Edit profile (components/ProfileEditor.astro),
 // and a save there repaints them here without a reload.

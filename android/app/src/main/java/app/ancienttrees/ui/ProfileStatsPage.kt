@@ -206,7 +206,7 @@ fun ProfileStatsScreen(host: PeopleHost, userId: String, name: String, onBack: (
                 )
                 val s = stats
                 when {
-                    s != null -> Numbers(host, s)
+                    s != null -> Numbers(host, s, name.isEmpty())
                     loaded -> Text(stringResource(R.string.stats_failed), fontSize = 16.sp, color = brand.inkSoft)
                     else -> Box(Modifier.fillMaxWidth().height(160.dp), contentAlignment = Alignment.Center) { CircularProgressIndicator(color = brand.moss) }
                 }
@@ -218,19 +218,31 @@ fun ProfileStatsScreen(host: PeopleHost, userId: String, name: String, onBack: (
 // Hidde's order (2026-12-22; ProfileStatsPage.swift numbers): the counts, the
 // leaderboard, the most loved photograph, then what you collected. A part with
 // nothing in it is not drawn.
+/** What is used on this page: which part, never which tree (ProfileStatsPage.swift tap). */
+private fun tapped(what: String, own: Boolean) = Measure.event("stats-tap", mapOf("what" to what, "whose" to if (own) "mine" else "other"))
+
 @Composable
-private fun Numbers(host: PeopleHost, s: ProfileStats) {
+private fun Numbers(host: PeopleHost, s: ProfileStats, own: Boolean) {
     val trees = remember(s, host.catalogue) { s.trees.mapNotNull { host.catalogue?.tree(it) } }
     StatsNumbers(s)
     LeaderboardSoon(host)
-    s.popular?.let { p -> host.catalogue?.tree(p.tree)?.let { t -> PopularPhoto(p, t) { host.openTree(t) } } }
+    s.popular?.let { p -> host.catalogue?.tree(p.tree)?.let { t -> PopularPhoto(p, t) { tapped("popular", own); host.openTree(t) } } }
     Countries(ProfileStats.countries(trees))
-    Oldest(ProfileStats.oldest(trees)) { host.openTree(it) }
+    val next by produceState<Pair<Tree, Double>?>(null, s, own, host.here, host.collected, host.catalogue) {
+        val here = host.here
+        value = if (!own || here == null) null else withContext(Dispatchers.Default) {
+            ProfileStats.oldestNear(host.catalogue?.trees.orEmpty(), host.collected + s.trees, here.lat, here.lng)
+        }
+    }
+    Oldest(ProfileStats.oldest(trees), next) { tapped(if (it.id == next?.first?.id) "oldest-near" else "oldest", own); host.openTree(it) }
     val kinds = remember(trees) { ProfileStats.species(trees) }
     val missing by produceState(emptyList<ProfileStats.Kind>(), kinds) {
         value = withContext(Dispatchers.Default) { ProfileStats.missing(host.catalogue?.trees.orEmpty(), kinds) }
     }
-    SpeciesFound(kinds, missing, host.catalogue)
+    val share by produceState(0, kinds) {
+        value = withContext(Dispatchers.Default) { ProfileStats.share(host.catalogue?.trees.orEmpty(), kinds) }
+    }
+    SpeciesFound(kinds, missing, share, host, own)
     LooksAfter(s.ambassador)
 }
 
@@ -254,19 +266,21 @@ private fun Line() = Box(Modifier.fillMaxWidth().height(1.dp).background(Brand.c
 private fun PopularPhoto(p: ProfileStats.Popular, t: Tree, open: () -> Unit) {
     val brand = Brand.colors
     SectionTitle(stringResource(R.string.stats_popular))
-    Column(Modifier.fillMaxWidth().statsBox().clickable(role = Role.Button, onClick = open).testTag("stats-popular")) {
-        Box(Modifier.fillMaxWidth().height(220.dp).background(brand.surfaceMuted)) {
+    // A row like the oldest trees (ProfileStatsPage.swift popular, Hidde 2026-12-23).
+    Row(
+        Modifier.fillMaxWidth().statsBox().clickable(role = Role.Button, onClick = open).padding(10.dp).testTag("stats-popular"),
+        verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp),
+    ) {
+        Box(Modifier.size(64.dp).clip(RoundedCornerShape(10.dp)).background(brand.surfaceMuted)) {
             RemoteImage(p.photo, null, Modifier.fillMaxSize(), placeholder = false)
         }
-        Row(Modifier.padding(horizontal = 14.dp, vertical = 12.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
-                Text(t.shownName, fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 15.sp, color = brand.ink, maxLines = 2, overflow = TextOverflow.Ellipsis)
-                Text(t.city, fontSize = 13.sp, color = brand.inkSoft)
-            }
-            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
-                Icon(Sym.HeartFill, null, tint = brand.moss, modifier = Modifier.size(18.dp))
-                Text(NumberFormat.getIntegerInstance().format(p.hearts), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 17.sp, color = brand.ink)
-            }
+        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+            Text(t.shownName, fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 15.sp, color = brand.ink, maxLines = 2, overflow = TextOverflow.Ellipsis)
+            Text(t.city, fontSize = 13.sp, color = brand.inkSoft)
+        }
+        Row(Modifier.padding(end = 4.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+            Icon(Sym.HeartFill, null, tint = brand.moss, modifier = Modifier.size(18.dp))
+            Text(NumberFormat.getIntegerInstance().format(p.hearts), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 17.sp, color = brand.ink)
         }
     }
 }
@@ -286,8 +300,8 @@ private fun <T> CollectionGrid(items: List<T>, columns: Int = 4, cell: @Composab
 }
 
 /** SwiftUI's .grayscale(1).opacity(0.4). */
-private fun Modifier.greyed(): Modifier = drawWithCache {
-    val paint = Paint().apply { colorFilter = ColorFilter.colorMatrix(ColorMatrix().apply { setToSaturation(0f) }); alpha = 0.4f }
+private fun Modifier.greyed(opacity: Float = 0.4f): Modifier = drawWithCache {
+    val paint = Paint().apply { colorFilter = ColorFilter.colorMatrix(ColorMatrix().apply { setToSaturation(0f) }); alpha = opacity }
     onDrawWithContent {
         drawIntoCanvas { c -> c.saveLayer(size.toRect(), paint); drawContent(); c.restore() }
     }
@@ -330,62 +344,120 @@ private fun Countries(lands: List<ProfileStats.Kind>) {
 }
 
 @Composable
-private fun Oldest(trees: List<Tree>, open: (Tree) -> Unit) {
+private fun Oldest(trees: List<Tree>, next: Pair<Tree, Double>?, open: (Tree) -> Unit) {
     if (trees.isEmpty()) return
     val brand = Brand.colors
     SectionTitle(stringResource(R.string.stats_oldest))
     Column(Modifier.fillMaxWidth().statsBox()) {
         trees.forEachIndexed { i, t ->
             if (i > 0) Line()
-            Row(
-                verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp),
-                modifier = Modifier.fillMaxWidth().clickable(role = Role.Button) { open(t) }.padding(10.dp).testTag(if (i == 0) "stats-oldest" else "stats-oldest-${i + 1}"),
-            ) {
-                if (trees.size > 1) Text("${i + 1}", fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 20.sp, color = brand.moss, textAlign = TextAlign.Center, modifier = Modifier.widthIn(min = 22.dp))
-                Box(Modifier.size(64.dp).clip(RoundedCornerShape(10.dp)).background(brand.surfaceMuted)) {
-                    t.photo?.let { RemoteImage(it.thumb ?: it.url, null, Modifier.fillMaxSize(), placeholder = false) }
-                }
-                Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
-                    Text(t.shownName, fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 15.sp, color = brand.ink, maxLines = 2, overflow = TextOverflow.Ellipsis)
-                    Text(listOfNotNull(t.cardAge, t.city).joinToString(" · "), fontSize = 13.sp, color = brand.inkSoft)
-                }
-                Icon(Sym.ChevronRight, null, tint = brand.inkSoft.copy(alpha = 0.6f), modifier = Modifier.size(18.dp))
-            }
+            TreeRow(
+                t, listOfNotNull(t.cardAge, t.city),
+                Modifier.clickable(role = Role.Button) { open(t) }.testTag(if (i == 0) "stats-oldest" else "stats-oldest-${i + 1}"),
+                if (trees.size > 1) i + 1 else null,
+            )
+        }
+        // One to go to, on your own page (ProfileStatsPage.swift oldest).
+        next?.let { (t, km) ->
+            Line()
+            TreeRow(
+                t, listOfNotNull(t.cardAge, EmptyPlace.distance(km)),
+                Modifier.background(brand.mossTint).clickable(role = Role.Button) { open(t) }.testTag("stats-oldest-near").padding(start = if (trees.size > 1) 34.dp else 0.dp),
+                toCollect = stringResource(R.string.stats_oldest_near),
+            )
         }
     }
 }
 
 @Composable
-private fun SpeciesFound(kinds: List<ProfileStats.Kind>, missing: List<ProfileStats.Kind>, catalogue: Catalogue?) {
+private fun TreeRow(t: Tree, facts: List<String>, modifier: Modifier, place: Int? = null, toCollect: String? = null) {
+    val brand = Brand.colors
+    Row(
+        verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp),
+        modifier = Modifier.fillMaxWidth().then(modifier).padding(10.dp),
+    ) {
+        place?.let { Text("$it", fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 20.sp, color = brand.moss, textAlign = TextAlign.Center, modifier = Modifier.widthIn(min = 22.dp)) }
+        Box(Modifier.size(64.dp).clip(RoundedCornerShape(10.dp)).background(brand.surface)) {
+            Box((if (toCollect == null) Modifier else Modifier.greyed(0.5f)).fillMaxSize().background(brand.surfaceMuted), contentAlignment = Alignment.Center) {
+                t.photo?.let { RemoteImage(it.thumb ?: it.url, null, Modifier.fillMaxSize(), placeholder = false) }
+                    ?: Icon(Sym.TreeFill, null, tint = brand.moss.copy(alpha = 0.6f), modifier = Modifier.size(22.dp))
+            }
+        }
+        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+            toCollect?.let { Text(it, fontSize = 12.sp, fontWeight = FontWeight.SemiBold, color = brand.moss) }
+            Text(t.shownName, fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 15.sp, color = brand.ink, maxLines = 2, overflow = TextOverflow.Ellipsis)
+            Text(facts.joinToString(" · "), fontSize = 13.sp, color = brand.inkSoft)
+        }
+        Icon(Sym.ChevronRight, null, tint = brand.inkSoft.copy(alpha = 0.6f), modifier = Modifier.size(18.dp))
+    }
+}
+
+/**
+ * A GREY ONE LEADS TO A TREE (Hidde, 2026-12-23): the nearest one and the map, and
+ * its picture and name open the species' page (ProfileStatsPage.swift find).
+ */
+@Composable
+private fun FindSpecies(k: ProfileStats.Kind, host: PeopleHost, mine: Boolean, onDismiss: () -> Unit) {
+    val close = onDismiss
+    val near = remember(k, host.here) { host.here?.let { ProfileStats.nearest(k.trees, it.lat, it.lng) } }
+    val face = remember(k) { host.catalogue?.faceOfSpecies(k.name) ?: k.trees[0] }
+    val t = near?.first ?: face
+    BrandSheet(
+        title = SpeciesShown.name(k.name),
+        onDismiss = onDismiss,
+        message = if (!mine) null else stringResource(if (near == null) R.string.stats_not_yet else R.string.stats_nearest),
+        buttons = listOf(SheetButton(stringResource(R.string.search_show_on_map), SheetKind.SECONDARY, tag = "species-find-map") { tapped("find-map", mine); close(); host.showOnMap(t) }),
+        head = SheetHead({
+            Box(Modifier.greyed().fillMaxSize().clip(CircleShape).background(Brand.colors.surfaceMuted)) {
+                face.photo?.let { RemoteImage(it.thumb ?: it.url, null, Modifier.fillMaxSize(), placeholder = false) }
+            }
+        }) { tapped("find-species", mine); close(); host.openSpecies(k.name) },
+    ) {
+        val slide = LocalSheetClose.current
+        Box(Modifier.padding(top = 18.dp).statsBox()) {
+            TreeRow(t, listOfNotNull(near?.let { EmptyPlace.distance(it.second) }, t.city), Modifier.clickable(role = Role.Button) { slide { tapped("find-tree", mine); close(); host.openTree(t) } }.testTag("species-find-tree"))
+        }
+    }
+}
+
+@Composable
+private fun SpeciesFound(kinds: List<ProfileStats.Kind>, missing: List<ProfileStats.Kind>, share: Int, host: PeopleHost, own: Boolean) {
     if (kinds.isEmpty()) return
+    val catalogue = host.catalogue
+    var toFind by remember { mutableStateOf<ProfileStats.Kind?>(null) }
+    toFind?.let { k -> FindSpecies(k, host, own) { toFind = null } }
     val brand = Brand.colors
     var all by remember { mutableStateOf(false) }
-    SectionTitle(stringResource(R.string.stats_species), kinds.size)
+    // 2 under the title, as on the iPhone (12 between parts, less 10).
+    Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
+        SectionTitle(stringResource(R.string.stats_species), kinds.size)
+        if (share > 0) {
+            val pct = java.text.NumberFormat.getPercentInstance(androidx.compose.ui.platform.LocalConfiguration.current.locales[0]).format(share / 100.0)
+            Text(stringResource(R.string.stats_species_share, pct), fontSize = 15.sp, color = brand.inkSoft)
+        }
+    }
     // Yours in colour, then the ones still to collect in grey (Hidde, 2026-12-22).
-    val have = if (all) kinds else kinds.take(8)
-    val grey = if (all) missing else missing.take(12 - have.size)
+    // One without a photograph anywhere comes last, yours too (Hidde, 2026-12-23).
+    val pictured = { k: ProfileStats.Kind -> (catalogue?.faceOfSpecies(k.name) ?: k.trees[0]).photo != null }
+    val have = remember(kinds, all) { kinds.sortedByDescending(pictured).let { if (all) it else it.take(8) } }
+    val grey = remember(missing, all, have) { missing.sortedByDescending(pictured).let { if (all) it else it.take(12 - have.size) } }
+    val shown = remember(have, grey) { (have.map { it to true } + grey.map { it to false }).sortedByDescending { pictured(it.first) } }
     val notYet = stringResource(R.string.stats_not_yet)
-    CollectionGrid(have.map { it to true } + grey.map { it to false }) { (k, mine) ->
-        Column(Modifier.semantics(mergeDescendants = true) { if (!mine) stateDescription = notYet }, horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(6.dp)) {
+    CollectionGrid(shown) { (k, mine) ->
+        Column(Modifier.clickable(role = Role.Button) { tapped(if (mine) "species-mine" else "species-grey", own); if (mine) host.openSpecies(k.name) else toFind = k }.testTag(if (mine) "stats-species-mine" else "stats-species-grey").semantics(mergeDescendants = true) { if (!mine) stateDescription = notYet }, horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(6.dp)) {
             Box {
                 Box((if (mine) Modifier else Modifier.greyed()).size(68.dp).clip(CircleShape).background(brand.surfaceMuted), contentAlignment = Alignment.Center) {
                     // The species' own picture, chosen on the server (ProfileStatsPage.swift).
                     val photo = remember(k.name) { catalogue?.faceOfSpecies(k.name)?.photo }
                     if (photo != null) RemoteImage(photo.thumb ?: photo.url, null, Modifier.fillMaxSize(), placeholder = false)
-                }
-                if (mine && k.trees.size > 1) {
-                    Box(
-                        Modifier.align(Alignment.TopEnd).offset(x = 6.dp, y = (-4).dp).background(brand.ground, CircleShape).padding(2.dp)
-                            .background(brand.moss, CircleShape).heightIn(min = 22.dp).widthIn(min = 22.dp).padding(horizontal = 6.dp),
-                        contentAlignment = Alignment.Center,
-                    ) { Text("${k.trees.size}", fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 12.sp, lineHeight = 14.sp, color = brand.onMoss) }
+                    else Icon(Sym.TreeFill, null, tint = brand.moss.copy(alpha = 0.6f), modifier = Modifier.size(22.dp))
                 }
             }
             Box(Modifier.alpha(if (mine) 1f else 0.7f)) { Caption(SpeciesShown.name(k.name)) }
         }
     }
     if (!all && kinds.size + missing.size > have.size + grey.size) {
-        Box(Modifier.heightIn(min = 44.dp).clickable(role = Role.Button) { all = true }.testTag("stats-species-all"), contentAlignment = Alignment.CenterStart) {
+        Box(Modifier.heightIn(min = 44.dp).clickable(role = Role.Button) { tapped("species-all", own); all = true }.testTag("stats-species-all"), contentAlignment = Alignment.CenterStart) {
             Text(stringResource(R.string.stats_see_all), fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = brand.moss)
         }
     }

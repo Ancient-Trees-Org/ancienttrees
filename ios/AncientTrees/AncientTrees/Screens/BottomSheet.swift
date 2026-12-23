@@ -311,13 +311,15 @@ struct SheetStillTap: ViewModifier {
 /// the same place: the root appends it to the showing tab's path.
 struct SheetLink<Content: View>: View {
     let route: Route
+    /// Counted with the tap, where a page wants to know what is used.
+    var tapped: () -> Void = {}
     @Environment(Navigator.self) private var navigator
     @ViewBuilder var content: Content
 
     var body: some View {
         content
             .contentShape(.rect)
-            .modifier(SheetStillTap(enabled: true) { navigator.push = route })
+            .modifier(SheetStillTap(enabled: true) { tapped(); navigator.push = route })
             // ONE ELEMENT, the way a NavigationLink was. Without this the card
             // stops being a single thing: its title, its species line and its
             // age each become their own element carrying the card's identifier,

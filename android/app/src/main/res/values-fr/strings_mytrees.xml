@@ -7,7 +7,7 @@
     <string name="mt_collected">Collectés</string>
     <string name="mt_signin_collect">Connecte-toi pour ajouter des arbres avec ton appareil photo ou depuis tes photos.</string>
     <string name="mt_collected_empty">Vous pouvez ajouter un arbre en prenant une photo ou en envoyant une que vous avez déjà.</string>
-    <string name="mt_all">Tous %1$d</string>
+    <string name="mt_all_countries">Tous les pays</string>
     <plurals name="mt_followers">
         <item quantity="one">abonné</item>
         <item quantity="other">abonnés</item>

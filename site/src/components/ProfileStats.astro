@@ -10,11 +10,12 @@
 // drags, and the sheet must not.
 import { icon } from "../lib/icons";
 import { switchOn } from "../lib/switches";
-import { speciesFaces } from "../lib/species-faces";
+import { speciesFaces, speciesPages } from "../lib/species-faces";
 import Sheet from "./Sheet.astro";
 interface Props { part: "row" | "sheet" }
 const { part } = Astro.props as Props;
 const FACES = part === "sheet" ? JSON.stringify(await speciesFaces()).replace(/</g, "\\u003c") : "";
+const PAGES = part === "sheet" ? JSON.stringify(await speciesPages()).replace(/</g, "\\u003c") : "";
 const SEAL = icon("seal-check", "fill", "ic");
 // Collected first (Hidde, 2026-12-22): the one number everybody has.
 const COUNTS = [
@@ -61,8 +62,9 @@ const COUNTS = [
     <div id="ps-lands" hidden><h4>Countries visited <span></span></h4><ul class="ps-grid"></ul></div>
     <div id="ps-old" hidden><h4>Oldest trees collected</h4><div class="ps-box ps-in"></div></div>
     <div id="ps-kinds" hidden>
-      <h4>Species collected <span></span></h4><ul class="ps-grid"></ul>
+      <h4>Species collected <span></span></h4><p id="ps-share"></p><ul class="ps-grid"></ul>
       <script type="application/json" id="ps-faces" is:inline set:html={FACES}></script>
+      <script type="application/json" id="ps-pages" is:inline set:html={PAGES}></script>
       <button type="button" class="ps-all" id="ps-all" hidden>See all</button>
     </div>
     <div id="ps-looks" hidden><h4>Ambassador</h4><ul class="ps-box ps-in"></ul></div>
@@ -89,6 +91,8 @@ const COUNTS = [
   dialog.ps-sheet .at-sheet-h { margin: 0 2.4rem 16px 0; overflow-wrap: anywhere; }
   .ps-sheet h4 { margin: 28px 0 0; font-size: 20px; line-height: 1.2; font-weight: 700; color: var(--ink); }
   .ps-sheet h4 span { margin-left: 4px; color: var(--ink-mid); }
+  #ps-share { margin: 2px 0 0; font-size: 15px; color: var(--ink-mid); }
+  #ps-share:empty { display: none; }
   .ps-box { border: 1px solid var(--cream-dark); border-radius: 14px; background: #fff; }
   .ps-in, .ps-grid { margin-top: 12px; padding: 0; list-style: none; }
   .ps-sheet [id^="ps-"][hidden] { display: none; }
@@ -97,15 +101,12 @@ const COUNTS = [
   .ps-old-a > i { min-width: 22px; font-size: 20px; font-style: normal; font-weight: 700; text-align: center; color: var(--moss); }
   .ps-old-a > svg { width: 14px; height: 14px; flex: none; color: var(--ink-light); }
   .ps-pic { flex: none; display: grid; place-items: center; width: 64px; height: 64px; border-radius: 10px; overflow: hidden; background: var(--surface); color: var(--moss); }
-  .ps-pic img, .ps-pop img { width: 100%; height: 100%; object-fit: cover; }
+  .ps-pic img { width: 100%; height: 100%; object-fit: cover; }
   .ps-pic svg { width: 24px; height: 24px; }
   .ps-t { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; font-size: 13px; color: var(--ink-mid); }
   .ps-t b { font-size: 15px; line-height: 1.25; color: var(--ink); }
-  .ps-pop { display: block; overflow: hidden; color: var(--ink); text-decoration: none; }
-  .ps-pop img { display: block; height: 220px; background: var(--surface); }
-  .ps-pop > span { display: flex; align-items: center; gap: 12px; padding: 12px 14px; }
-  .ps-pop .ps-h { display: flex; align-items: center; gap: 4px; font-size: 17px; font-weight: 700; }
-  .ps-pop svg { width: 16px; height: 16px; color: var(--moss); }
+  .ps-h { padding-right: 4px; display: flex; align-items: center; gap: 4px; font-size: 17px; font-weight: 700; }
+  .ps-h svg { width: 16px; height: 16px; color: var(--moss); }
   .ps-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px 4px; }
   .ps-grid li { position: relative; display: flex; flex-direction: column; align-items: center; gap: 6px; min-width: 0; font-size: 12px; line-height: 1.25; text-align: center; color: var(--ink-mid); overflow-wrap: break-word; }
   .ps-grid .ps-flag { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 1px rgba(0,0,0,.08); }
@@ -114,10 +115,11 @@ const COUNTS = [
   .ps-five li { font-size: 11px; }
   .ps-five .ps-flag { width: 44px; height: 44px; }
   .ps-tiny .ps-flag { width: 36px; height: 36px; }
+  #ps-kinds li a { display: flex; flex-direction: column; align-items: center; gap: 6px; max-width: 100%; color: inherit; text-decoration: none; }
+  #ps-kinds li a:hover, #ps-kinds li a:focus-visible { text-decoration: underline; }
   .ps-not .ps-pic { filter: grayscale(1); opacity: .4; }
-  .ps-not > span:nth-child(2) { opacity: .7; }
+  .ps-not .ps-name { opacity: .7; }
   .ps-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-  .ps-grid em { position: absolute; top: -4px; left: calc(50% + 14px); min-width: 22px; height: 22px; box-sizing: border-box; padding: 0 6px; border-radius: 11px; background: var(--moss); color: #fff; font-size: 12px; font-style: normal; font-weight: 700; line-height: 22px; box-shadow: 0 0 0 2px #fff; }
   .ps-all { display: block; min-height: 44px; margin: 4px 0 0; padding: 0; border: 0; background: none; font: inherit; font-size: 15px; text-align: left; font-weight: 600; color: var(--moss); cursor: pointer; }
   .ps-all[hidden] { display: none; }
   .ps-looks-li { display: flex; align-items: center; gap: 12px; padding: 14px; }

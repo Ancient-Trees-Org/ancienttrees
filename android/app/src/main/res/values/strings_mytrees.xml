@@ -7,7 +7,7 @@
     <string name="mt_collected">Collected</string>
     <string name="mt_signin_collect">Sign in to add trees with your camera or from your photos.</string>
     <string name="mt_collected_empty">You can add a tree by taking a photo or uploading one you already have.</string>
-    <string name="mt_all">All %1$d</string>
+    <string name="mt_all_countries">All countries</string>
     <plurals name="mt_followers">
         <item quantity="one">follower</item>
         <item quantity="other">followers</item>

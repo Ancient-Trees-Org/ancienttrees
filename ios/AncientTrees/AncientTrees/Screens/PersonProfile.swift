@@ -26,6 +26,7 @@ struct PersonProfileView: View {
 
     private enum Lane { case seen, want }
     @State private var lane: Lane = .seen
+    @State private var country: String?
     @State private var profile: Profiles.PublicProfile?
     @State private var loaded = false
     @State private var following = false
@@ -50,11 +51,10 @@ struct PersonProfileView: View {
             VStack(alignment: .leading, spacing: 16) {
                 header
                 if let p = profile {
+                    let tagged = !p.ambassador.isEmpty || earlyAdopter
                     StatsRow(userId: userId, name: p.display_name, reload: loads)
-                    if !p.ambassador.isEmpty || earlyAdopter {
-                        tags(p)
-                    }
-                    lanePicker
+                    if tagged { tags(p) }
+                    lanePicker(p)
                     grid(p)
                 } else if loaded {
                     Label("This profile is private.", systemImage: "lock")
@@ -230,11 +230,13 @@ struct PersonProfileView: View {
 
     // MARK: - the two lists, Collect.swift's tabs and grid
 
-    private var lanePicker: some View {
+    private func lanePicker(_ p: Profiles.PublicProfile) -> some View {
         HStack(spacing: 24) {
             laneTab(String(localized: "Collected", comment: "My trees lane: trees you collected"), .seen, id: "person-lane-collected")
             laneTab(String(localized: "Want to visit"), .want, id: "person-lane-want")
             Spacer(minLength: 0)
+            let all = lands(p)
+            CountryFilter(countries: CountryFilter.counted(all), total: all.count, country: $country)
         }
         .overlay(alignment: .bottom) { Rectangle().fill(Brand.hairline).frame(height: 1) }
         .accessibilityElement(children: .contain)
@@ -242,7 +244,7 @@ struct PersonProfileView: View {
 
     private func laneTab(_ title: String, _ which: Lane, id: String) -> some View {
         let on = lane == which
-        return Button { lane = which } label: {
+        return Button { lane = which; country = nil } label: {
             Text(title)
                 .font(.system(size: 16, weight: .semibold))
                 .foregroundStyle(on ? Brand.ink : Brand.inkSoft)
@@ -255,14 +257,25 @@ struct PersonProfileView: View {
         .accessibilityIdentifier(id)
     }
 
+    private func shownTrees(_ p: Profiles.PublicProfile) -> [Tree] {
+        (lane == .seen ? p.visited : p.saves).compactMap { catalogue.tree($0) }
+    }
+    private func shownOwn(_ p: Profiles.PublicProfile) -> [Profiles.OwnTree] { lane == .seen ? p.own.filter { $0.uuid != nil } : [] }
+    /// A tree of their own is in the country of the nearest tree we map, as on your page.
+    private func landOf(_ o: Profiles.OwnTree) -> String? {
+        guard let lat = o.lat, let lng = o.lng else { return nil }
+        return catalogue.nearest(to: lat, lng, limit: 1).first?.tree.country
+    }
+    private func lands(_ p: Profiles.PublicProfile) -> [String] { shownTrees(p).map(\.country) + shownOwn(p).compactMap(landOf) }
+
     /// Collected is our trees they ticked, "First find" on the ones they added
     /// that we took in, then their own trees that are not in our selection,
     /// each opening its shared page (Hidde, 2026-11-12; profile.astro's
     /// lists() and ownTile(), CONVENTIONS.md "Your own trees on a public
     /// profile"). Want to visit is our trees only, as before.
     @ViewBuilder private func grid(_ p: Profiles.PublicProfile) -> some View {
-        let trees = (lane == .seen ? p.visited : p.saves).compactMap { catalogue.tree($0) }
-        let own = lane == .seen ? p.own.filter { $0.uuid != nil } : []
+        let trees = shownTrees(p).filter { country == nil || $0.country == country }
+        let own = shownOwn(p).filter { country == nil || landOf($0) == country }
         let approved = Set(p.approved)
         // Newest upload first, back in time (Hidde, 2026-11-26), our trees and
         // their own mixed in one order; Want to visit newest save first.

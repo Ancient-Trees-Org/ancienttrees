@@ -49,6 +49,21 @@ struct ProfileStatsTests {
         #expect(names.count > 40 && names.count < 250)
         #expect(names.first == "London Plane" && !names.contains("Pedunculate Oak"))
         #expect(!names.contains("Oak") && !names.contains("Mixed species") && !names.contains { $0.hasPrefix("Unknown") })
-        #expect(grey.allSatisfy { $0.trees.count >= 10 && $0.trees.contains { $0.photo != nil } })
+        #expect(grey.allSatisfy { $0.trees.count >= 10 })
+        // From Baarn the nearest ginkgo is under an hour away, and none is nearer.
+        let ginkgo = try #require(grey.first { $0.name == "Ginkgo" })
+        let near = try #require(ProfileStats.nearest(ginkgo.trees, lat: 52.21, lng: 5.29))
+        #expect(near.km < 60 && ginkgo.trees.allSatisfy { $0.distanceKm(from: 52.21, 5.29) >= near.km })
+        #expect(ProfileStats.nearest([], lat: 0, lng: 0) == nil)
+        // The oldest near Baarn, and the next one once that is collected.
+        let first = try #require(ProfileStats.oldestNear(all, without: [], lat: 52.21, lng: 5.29))
+        let second = try #require(ProfileStats.oldestNear(all, without: [first.tree.id], lat: 52.21, lng: 5.29))
+        #expect(first.km <= 25 && second.km <= 25 && first.tree.id != second.tree.id)
+        #expect((ProfileStats.years(first.tree) ?? 0) >= (ProfileStats.years(second.tree) ?? 0))
+        #expect(ProfileStats.oldestNear(all, without: [], lat: 0, lng: -140) == nil)
+        // One species is never 0 percent, and all of them are 100.
+        #expect(ProfileStats.share(all, collected: ProfileStats.species([oak])) == 1)
+        #expect(ProfileStats.share(all, collected: ProfileStats.species(all)) == 100)
+        #expect(ProfileStats.share(all, collected: []) == 0)
     }
 }

@@ -9,7 +9,7 @@ import { icon } from "./icons";
 import { countryOptions } from "./countries";
 
 // "United Kingdom" to "gb": the flag beside a country's name, spelled our way.
-const OURS: Record<string, string> = { "Czechia": "Czech Republic", "Türkiye": "Turkey", "Congo - Kinshasa": "Democratic Republic of the Congo", "Myanmar (Burma)": "Myanmar" };
+export const OURS: Record<string, string> = { "Czechia": "Czech Republic", "Türkiye": "Turkey", "Congo - Kinshasa": "Democratic Republic of the Congo", "Myanmar (Burma)": "Myanmar" };
 const CODES = Object.fromEntries(countryOptions().map((c) => [OURS[c.name] ?? c.name, c.code]));
 
 const flat = (s: string) => s.replace(/\n/g, "").replace(/'/g, "");
@@ -85,8 +85,8 @@ export const PROFILE_STATS_JS = `
   function parts(s, cards) {
     var trees = (s.trees || []).map(function(id) { return cards[id]; }).filter(Boolean);
     var p = s.popular, pt = p && cards[p.tree];
-    put('ps-popular', !pt ? '' : link(pt, 'ps-box ps-pop', '<img src="' + esc(p.photo) + '" alt="" loading="lazy"><span><span class="ps-t"><b>' +
-      esc(pt.n) + '</b><span>' + esc(pt.c) + '</span></span><span class="ps-h">' + HEART + num(p.hearts) + '</span></span>'));
+    put('ps-popular', !pt ? '' : link(pt, 'ps-box ps-old-a ps-pop', '<span class="ps-pic"><img src="' + esc(p.photo) + '" alt="" loading="lazy"></span><span class="ps-t"><b>' +
+      esc(pt.n) + '</b><span>' + esc(pt.c) + '</span></span><span class="ps-h">' + HEART + num(p.hearts) + '</span>'));
     var lands = kinds(trees, function(c) { return c.k; });
     put('ps-lands', lands.map(function(l) {
       return '<li>' + (CODES[l.n] ? '<img class="ps-flag" src="/flags/' + CODES[l.n].toLowerCase() + '.svg" alt="">' : '') + esc(l.n) + '</li>';
@@ -102,24 +102,43 @@ export const PROFILE_STATS_JS = `
     var sp = kinds(trees, kind), all = el('ps-all'), have = {};
     sp.forEach(function(k) { have[k.n] = 1; });
     // The ones still to collect, grey, most common first: ten trees or more on the
-    // map, one with a photograph, never a genus alone (ProfileStats.swift missing).
-    var grey = !sp.length ? [] : kinds(Object.keys(cards).map(function(id) { return cards[id]; }).filter(function(c) {
-      return /\\(/.test(c.sp || '') && !/ sp\\./.test(c.sp); }), kind).filter(function(k) {
-      return k.t.length >= 10 && !have[k.n] && k.t.some(function(c) { return c.p; }); });
+    // map, never a genus alone (ProfileStats.swift missing).
+    var named = !sp.length ? [] : kinds(Object.keys(cards).map(function(id) { return cards[id]; }).filter(function(c) {
+      return /\\(/.test(c.sp || '') && !/ sp\\./.test(c.sp); }), kind);
+    // What part of them all they have, in whole percent (ProfileStats.swift share).
+    var got = named.filter(function(k) { return have[k.n]; }).length;
+    el('ps-share').textContent = got ? Math.max(1, Math.floor(got * 100 / named.length)) + '% of all species on Ancient Trees' : '';
+    var grey = named.filter(function(k) {
+      return k.t.length >= 10 && !have[k.n]; });
     // One picture per species, the one the species wears everywhere else.
-    var faces = {};
+    var faces = {}, pages = {};
+    try { pages = JSON.parse(el('ps-pages').textContent); } catch (e) {}
     try { faces = JSON.parse(el('ps-faces').textContent); } catch (e) {}
     function face(k) { var f = cards[faces[k.n]]; return pic(f && f.p ? f : k.t.filter(function(c) { return c.p; })[0]); }
+    // One without a photograph anywhere comes last, yours too (Hidde, 2026-12-23).
+    function last(ks) {
+      function seen(k) { var f = cards[faces[k.n]]; return (f && f.p) || k.t.some(function(c) { return c.p; }); }
+      return ks.filter(seen).concat(ks.filter(function(k) { return !seen(k); }));
+    }
     function species(mine, rest) {
-      put('ps-kinds', mine.concat(rest).map(function(k) {
-        if (!have[k.n]) return '<li class="ps-not">' + face(k) + '<span>' + esc(k.n) + '</span><span class="ps-sr">Not collected yet</span></li>';
-        return '<li>' + face(k) + (k.t.length > 1 ? '<em>' + k.t.length + '</em>' : '') + esc(k.n) + '</li>';
+      put('ps-kinds', last(mine.concat(rest)).map(function(k) {
+        // Each leads to its page, where its trees are (the apps, which know
+        // where you are, show the nearest first: ProfileStatsPage.swift find).
+        var not = !have[k.n], inner = face(k) + '<span class="ps-name">' + esc(k.n) + '</span>' + (not ? '<span class="ps-sr">Not collected yet</span>' : '');
+        return '<li' + (not ? ' class="ps-not"' : '') + '>' + (pages[k.n] ? '<a href="/species/' + esc(pages[k.n]) + '">' + inner + '</a>' : inner) + '</li>';
       }).join(''), sp.length);
     }
-    var first = sp.slice(0, 8), next = grey.slice(0, 12 - first.length);
+    var first = last(sp).slice(0, 8), next = last(grey).slice(0, 12 - first.length);
     species(first, next);
     all.hidden = sp.length + grey.length <= first.length + next.length;
-    all.onclick = function() { species(sp, grey); all.hidden = true; };
+    // What is used on this page: which part, never which tree (ProfileStatsPage.swift tap).
+    [['ps-popular', 'popular'], ['ps-old', 'oldest'], ['ps-kinds', 'species']].forEach(function(x) {
+      el(x[0]).onclick = function(e) {
+        var a = e.target.closest('a');
+        if (a) track('stats-tap', x[1] + (x[1] !== 'species' ? '' : a.parentNode.className === 'ps-not' ? '-grey' : '-mine'));
+      };
+    });
+    all.onclick = function() { track('stats-tap', 'species-all'); species(sp, grey); all.hidden = true; };
     put('ps-looks', (s.ambassador || []).map(function(a) {
       return '<li class="ps-looks-li">' + SEAL + '<span class="ps-t"><b>' + esc(a.place) + '</b><span>Since ' + esc(month(a.since)) + '</span></span></li>';
     }).join(''));

@@ -2,9 +2,9 @@
 // /api/browse.json carries to the apps, for a page that needs only that
 // (components/ProfileStats.astro). One species, one picture on every surface.
 import { getCollection } from "astro:content";
-import { cityIsInFeed } from "./trees";
+import { cityIsInFeed, cityIsRenderable } from "./trees";
 import { speciesFaceTree } from "./images";
-import { groupTreesBySpecies } from "./species";
+import { groupTreesBySpecies, speciesPageSlugs } from "./species";
 
 let made: Promise<Record<string, string>> | null = null;
 
@@ -18,4 +18,9 @@ export function speciesFaces(): Promise<Record<string, string>> {
     }
     return out;
   })());
+}
+
+/** English name -> slug, for every species with a page of its own. */
+export async function speciesPages(): Promise<Record<string, string>> {
+  return Object.fromEntries(speciesPageSlugs((await getCollection("cities")).filter(cityIsRenderable), await getCollection("species")));
 }

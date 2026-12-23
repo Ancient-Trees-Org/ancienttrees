@@ -382,18 +382,15 @@ struct TreeMap: UIViewRepresentable {
             // arrived and the opening shot pulled the map back to Amsterdam).
             context.coordinator.userMoved = true
             context.coordinator.lastMove = (move.region, Date())
-            let coordinator = context.coordinator
-            Self.go(map, to: Self.bounds(move.region), flying: { coordinator.flying = $0 }) {
-                // Landed: one report of where it stands now.
-                coordinator.flying = false
-                coordinator.mapView(map, regionDidChangeAnimated: true)
-            }
+            context.coordinator.travel(map, to: move.region)
         }
 
         // Paging through the sheet moves the map with you, which is the whole
         // point of staying on the map rather than opening a page.
         if let sel = selected, context.coordinator.centred != sel.id {
             context.coordinator.centred = sel.id
+            // A chosen tree holds the map too: no fix may slide it away (see go).
+            map.setUserTrackingMode(.none, animated: false, completionHandler: nil)
             // A TAP ON A PIN ENDS AN EARLIER FLIGHT (build 45 walk 1: the first
             // tap after launch still slid the map). The opening move or a search
             // was still "deliberate" for four seconds, so the card's inset re-flew
@@ -465,7 +462,22 @@ struct TreeMap: UIViewRepresentable {
     /// on the way from Amsterdam to Rome).
     @MainActor static func go(_ map: MLNMapView, to b: MLNCoordinateBounds,
                               flying: (Bool) -> Void = { _ in }, landed: @escaping () -> Void = {}) {
-        let target = map.cameraThatFitsCoordinateBounds(b)
+        // GOING SOMEWHERE ENDS THE FOLLOWING (Hidde, 2026-12-23: "Clicking on
+        // trees in Nashville it went there on the map but went back to my
+        // current location"). The locate arrow, and a tap on Map, leave the map
+        // following you, and the next fix pulled it home from the flight.
+        map.setUserTrackingMode(.none, animated: false, completionHandler: nil)
+        // BY ARITHMETIC, in the strip between the controls and the sheet
+        // (2026-12-23: Nashville opened between its trees, "No trees in view").
+        // MapLibre counts a content inset twice when it fits a box, and with
+        // the sheet over half the map nothing was left to fit into, so it kept
+        // whatever zoom the flight happened to be at.
+        let (centre, zoom) = fit(sw: b.sw, ne: b.ne, in: CGSize(
+            width: map.bounds.width,
+            height: map.bounds.height - map.contentInset.top - map.contentInset.bottom))
+        let target = MLNMapCamera(lookingAtCenter: centre,
+                                  altitude: MLNAltitudeForZoomLevel(zoom, 0, centre.latitude, map.bounds.size),
+                                  pitch: 0, heading: map.direction)
         let here = map.camera.centerCoordinate
         let there = target.centerCoordinate
         let metres = CLLocation(latitude: here.latitude, longitude: here.longitude)
@@ -475,7 +487,7 @@ struct TreeMap: UIViewRepresentable {
             .distance(from: CLLocation(latitude: seen.ne.latitude, longitude: seen.ne.longitude))
         if metres < max(seenWide, 1) * 1.5 {
             flying(false)
-            map.setVisibleCoordinateBounds(b, animated: true)
+            map.setCenter(centre, zoomLevel: zoom, animated: true)
             return
         }
         // Long enough to read the move, never a wait: 1.1 s next door, up to
@@ -1139,6 +1151,21 @@ struct TreeMap: UIViewRepresentable {
         /// A searched place is being flown to: in-between camera positions are not reported (TreeMap.go).
         var flying = false
 
+        /// The flight under way. One cut short by the rising sheet still says it
+        /// landed, and only the last one may (2026-12-23).
+        private var flight = 0
+
+        @MainActor func travel(_ map: MLNMapView, to region: MKCoordinateRegion) {
+            flight += 1
+            let mine = flight
+            TreeMap.go(map, to: TreeMap.bounds(region), flying: { self.flying = $0 }) { [weak self, weak map] in
+                guard let self, let map, self.flight == mine else { return }
+                // Landed: one report of where it stands now.
+                self.flying = false
+                self.mapView(map, regionDidChangeAnimated: true)
+            }
+        }
+
         /// EVERYTHING THAT NEEDS THE VIEW TO HAVE A SIZE, in one place, called
         /// from layoutSubviews as well as from updateUIView.
         ///
@@ -1225,7 +1252,7 @@ struct TreeMap: UIViewRepresentable {
                 // The inset change just cancelled any camera flight; finish a
                 // deliberate one into the new viewport (see lastMove).
                 if let m = lastMove, Date().timeIntervalSince(m.at) < 4 {
-                    map.setVisibleCoordinateBounds(TreeMap.bounds(m.region), animated: true)
+                    travel(map, to: m.region)
                 }
             }
 

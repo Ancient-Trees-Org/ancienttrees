@@ -13,6 +13,22 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 five things Hidde found after the night check, and grey species lead somewhere
+
+App code changed, so the night check on 05786842b no longer covers what would be uploaded: run it again first.
+
+- **The map went back to his own place after a tree in Nashville.** The locate arrow and the Map tab leave follow mode on, and the next gps fix pulled the map home. Moving the map to a place or a tree ends it, iPhone and Android. Found with it: MapLibre counted the room for the sheet twice when framing, so a far city stuck at the wrong zoom with "No trees in view"; `fit()` works it out itself now. `FarPlaceStaysWalk` moves the gps while it looks.
+- **The saved notice** stays 4 seconds, 10 only where Undo is the only way back (a deleted note, a tree taken out of the collection). VoiceOver keeps it until answered.
+- **The icons on a tree page** are one weight (17 semibold); share and save were thinner than the dots.
+- **"1% of all species on Ancient Trees"** under Species collected, apps and website.
+- **A grey species opens a sheet** with the nearest one, the map and its own page (CONVENTIONS.md; `GreySpeciesWalk`). On the website it links to the species' page.
+- **Under your three oldest: "Oldest tree near you"**, the oldest within 25 km you have not collected, its picture grey, on a green row. Your own page only, and only with a location; so not on the website.
+- **Full green is for the act a sheet exists for** (Take a photograph), never a side step: Show on the map is the light button. sheetcheck counts the green ones per file (data/green-buttons.json), so a new one is a decision. The ones that exist stay (his word, after seeing them in cream and light green).
+- Collected species open their page, no count on them, and one without a photograph comes last.
+- **What people do on that page is counted**: `stats-tap` with the part (popular, oldest, oldest-near, species-mine, species-grey, species-all, find-tree, find-map, find-species), never which tree. `stats-open` was there. The digest shows both under Discover's rows once strangers open it.
+- **A calmer profile** (Hidde: "de hele profielpagina erg rommelig", then "zo is het goed", version 1). The countries under Collected and Want to visit went behind a filter icon at the end of the tabs, on your own page and on everybody's, apps and website; on, the icon is filled in black with the country beside it. One badge, where it always stood: ambassador before early adopter. The flag on your own page as close to the name as on others'. Follow did not move. Tried and turned down: the badge beside the name, and everything in one white box. Tests: `CountryFilterWalk`.
+- **"Most popular contribution" is a row with a thumbnail** (he chose A). It is missing on his own page because our own accounts never enter the feed, so nobody can give those photographs a heart; not a fault.
+
 ## 2026-12-23 session: the script every page repeats is now one set of files
 
 - **Why**: the built site packed to 977 MB and deploy.yml stops at 1,000; it grew about 9 MB a day, so publishing would have stopped within days. Hidde: "Ja, begin met pagina's".

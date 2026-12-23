@@ -15,6 +15,7 @@
     <string name="stats_countries">Bezochte landen</string>
     <string name="stats_oldest">Oudste verzamelde bomen</string>
     <string name="stats_species">Verzamelde soorten</string>
+    <string name="stats_species_share">%1$s van alle soorten op Ancient Trees</string>
     <string name="stats_see_all">Toon alles</string>
     <string name="stats_ambassador">Ambassadeur</string>
     <string name="stats_since">Sinds %1$s</string>
@@ -22,4 +23,6 @@
     <string name="board_world">Wereldwijd</string>
     <string name="board_country">Jouw land</string>
     <string name="stats_not_yet">Nog niet verzameld</string>
+    <string name="stats_nearest">Nog niet verzameld. Deze is het dichtst bij jou.</string>
+    <string name="stats_oldest_near">Oudste boom bij jou in de buurt</string>
 </resources>

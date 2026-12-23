@@ -53,13 +53,14 @@ data class Snack(
     val onView: (() -> Unit)? = null,
     /** "Undo": puts back what was just removed. */
     val onUndo: (() -> Unit)? = null,
+    /** Undo is the only way back (a deleted note, a collected tree's first day): it stays longer. */
+    val onlyWayBack: Boolean = false,
     val id: Long = System.nanoTime(),
 )
 
-/** How long a snack stays before the accessibility stretch: 10 s with an action, 4 s without. */
-fun snackMillis(s: Snack): Long = snackMillis(hasAction = s.onUndo != null || s.onView != null)
-
-fun snackMillis(hasAction: Boolean): Long = if (hasAction) 10_000L else 4_000L
+/** How long a snack stays before the accessibility stretch (Navigator.Snack.seconds):
+ *  4 s, and 10 s when its Undo is the only way back. */
+fun snackMillis(s: Snack): Long = if (s.onlyWayBack) 10_000L else 4_000L
 
 /** Any screen posts a snack through this; the app root draws it. */
 val LocalSnack = compositionLocalOf<(Snack) -> Unit> { {} }
@@ -75,9 +76,8 @@ fun SnackBar(snack: Snack?, lift: Dp, viewLabel: String, undoLabel: String, dism
     val a11y = androidx.compose.ui.platform.LocalAccessibilityManager.current
     LaunchedEffect(snack?.id) {
         if (snack == null) return@LaunchedEffect
-        // Four seconds for news, ten with Undo or View (2026-11-30, the iPhone's
-        // Navigator.Snack.seconds): Material's long snackbar for an action, so the
-        // button can be reached. Android's accessibility manager stretches it for
+        // Four seconds, ten when Undo is the only way back (2026-12-23, the iPhone's
+        // Navigator.Snack.seconds). Android's accessibility manager stretches it for
         // a person who asked for more time (TalkBack: until answered), as
         // Compose's own SnackbarHost does.
         val ms = snackMillis(snack)

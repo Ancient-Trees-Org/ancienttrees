@@ -57,6 +57,8 @@ import app.ancienttrees.R
 /** SheetButton.Kind: what a button in a sheet looks like. */
 enum class SheetKind { PRIMARY, SECONDARY, DESTRUCTIVE, DESTRUCTIVE_QUIET, QUIET }
 
+class SheetHead(val picture: @Composable () -> Unit, val action: () -> Unit)
+
 data class SheetButton(
     val label: String,
     val kind: SheetKind = SheetKind.SECONDARY,
@@ -147,6 +149,8 @@ fun BrandSheet(
     /** BrandSheet.swift `tint: .gold`, the early-adopter sheet's tile. */
     iconTint: Color? = null,
     iconGround: Color? = null,
+    /** BrandSheet.swift `head`: a round picture over a title that opens a page. */
+    head: SheetHead? = null,
     extra: @Composable ColumnScope.() -> Unit = {},
 ) {
     val brand = Brand.colors
@@ -185,17 +189,34 @@ fun BrandSheet(
                     SheetIconTile(it, iconTint, iconGround)
                     Spacer(Modifier.height(16.dp))
                 }
-                Text(
-                    title,
-                    fontFamily = BrandFace,
-                    fontWeight = FontWeight.Bold,
-                    fontSize = 26.sp,
-                    lineHeight = 31.sp,
-                    color = brand.ink,
-                    textAlign = TextAlign.Center,
-                    style = headlineStyle(),
-                    modifier = Modifier.padding(horizontal = 18.dp).semantics { heading() },
-                )
+                val headline: @Composable (Modifier) -> Unit = { m ->
+                    Text(
+                        title,
+                        fontFamily = BrandFace,
+                        fontWeight = FontWeight.Bold,
+                        fontSize = 26.sp,
+                        lineHeight = 31.sp,
+                        color = brand.ink,
+                        textAlign = TextAlign.Center,
+                        style = headlineStyle(),
+                        modifier = m.semantics { heading() },
+                    )
+                }
+                if (head == null) headline(Modifier.padding(horizontal = 18.dp)) else Column(
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.spacedBy(10.dp),
+                    modifier = Modifier.clickable(role = Role.Button) { close(head.action) }.testTag("sheet-head"),
+                ) {
+                    Box(Modifier.size(84.dp)) { head.picture() }
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(6.dp),
+                        modifier = Modifier.padding(horizontal = 18.dp),
+                    ) {
+                        headline(Modifier.weight(1f, fill = false))
+                        Icon(Sym.ChevronRight, null, tint = brand.inkSoft.copy(alpha = 0.6f), modifier = Modifier.size(20.dp))
+                    }
+                }
                 message?.let {
                     Text(
                         it,

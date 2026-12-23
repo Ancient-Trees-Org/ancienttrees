@@ -122,8 +122,10 @@ struct SaveHeart: View {
                 .frame(width: 44, height: 44)
                 .contentShape(.rect)
         case .inToolbar:
+            // One line thickness for share, bookmark and the dots (Hidde,
+            // 2026-12-23); Android's three are semibold too.
             Image(systemName: isSaved ? "bookmark.fill" : "bookmark")
-                .font(.system(size: 17))
+                .font(.system(size: 17, weight: .semibold))
                 .foregroundStyle(Brand.moss)
                 .contentShape(.rect)
         case .pill(let loud):

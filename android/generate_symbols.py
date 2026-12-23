@@ -60,6 +60,7 @@ GLYPHS = {
     "KeyboardArrowDown": ("keyboard_arrow_down", False, 400, False),  # chevron.down
     "UnfoldMore": ("unfold_more", False, 400, False),  # chevron.up.chevron.down
     "Check": ("check", False, 400, False),  # checkmark
+    "FilterList": ("filter_list", False, 600, False),  # line.3.horizontal.decrease
     "CheckSemibold": ("check", False, 600, False),
     "CheckCircleFill": ("check_circle", True, 400, False),  # checkmark.circle.fill
     "Close": ("close", False, 600, False),  # xmark (always semibold or bold on the iPhone)

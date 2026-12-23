@@ -110,6 +110,9 @@ struct BrandSheet<Extra: View>: View {
     /// The tile's colour: moss everywhere, gold only for the early-adopter
     /// sheet, so it wears the badge's own colour (2026-10-16).
     var tint: SheetTileTint = .moss
+    /// A round picture over a title that opens a page of its own (a species,
+    /// 2026-12-23): both are one button, with the app's quiet arrow after the name.
+    var head: SheetHead? = nil
 
     @Environment(\.dismiss) private var dismiss
     @State private var height: CGFloat = 320
@@ -120,14 +123,26 @@ struct BrandSheet<Extra: View>: View {
                 if let icon {
                     SheetIconTile(symbol: icon, tint: tint).padding(.bottom, 16)
                 }
-                Text(title)
-                    .font(.brand(26, .bold, relativeTo: .title2))
-                    .foregroundStyle(Brand.ink)
-                    .multilineTextAlignment(.center)
-                    .fixedSize(horizontal: false, vertical: true)
+                if let head {
+                    Button(action: head.action) {
+                        VStack(spacing: 10) {
+                            head.picture.frame(width: 84, height: 84).clipShape(.circle)
+                                .accessibilityHidden(true)
+                            HStack(spacing: 6) {
+                                headline
+                                Image(systemName: "chevron.right").font(.system(size: 15, weight: .semibold))
+                                    .foregroundStyle(Brand.inkSoft.opacity(0.6)).accessibilityHidden(true)
+                            }
+                            .padding(.horizontal, 18)
+                        }
+                        .contentShape(.rect)
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityIdentifier("sheet-head")
+                } else {
                     // Clear of the cross in the corner on a long headline.
-                    .padding(.horizontal, 18)
-                    .accessibilityAddTraits(.isHeader)
+                    headline.padding(.horizontal, 18)
+                }
                 if let message {
                     Text(message)
                         .font(.system(size: 15))
@@ -194,7 +209,18 @@ struct BrandSheet<Extra: View>: View {
         .brandSheetHandle()
         .presentationBackground(Color(.systemBackground))
     }
+
+    private var headline: some View {
+        Text(title)
+            .font(.brand(26, .bold, relativeTo: .title2))
+            .foregroundStyle(Brand.ink)
+            .multilineTextAlignment(.center)
+            .fixedSize(horizontal: false, vertical: true)
+            .accessibilityAddTraits(.isHeader)
+    }
 }
+
+struct SheetHead { let picture: AnyView; let action: () -> Void }
 
 extension BrandSheet where Extra == EmptyView {
     init(icon: String? = nil, title: String, message: String? = nil, points: [String] = [],

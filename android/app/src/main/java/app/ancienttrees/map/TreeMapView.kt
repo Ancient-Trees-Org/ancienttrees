@@ -467,6 +467,9 @@ fun TreeMapView(
             return@LaunchedEffect
         }
         holder.centred = sel.id
+        // A chosen tree holds the map: the locate button left it following the phone, and
+        // the next fix slid it home (Hidde's iPhone, 2026-12-23, from Nashville; TreeMap.swift).
+        runCatching { map.locationComponent.cameraMode = CameraMode.NONE }
         // A tap on a pin ends an earlier flight (iOS TreeMap, build 45 walk 1): the opening
         // move or a search stayed "deliberate" for four seconds and the card's padding re-flew it.
         holder.lastMove = null

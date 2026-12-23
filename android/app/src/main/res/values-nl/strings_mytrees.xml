@@ -7,7 +7,7 @@
     <string name="mt_collected">Verzameld</string>
     <string name="mt_signin_collect">Log in om bomen toe te voegen met je camera of uit je foto\'s.</string>
     <string name="mt_collected_empty">Je kunt een boom toevoegen door een foto te maken of er een te uploaden die je al hebt.</string>
-    <string name="mt_all">Alle %1$d</string>
+    <string name="mt_all_countries">Alle landen</string>
     <plurals name="mt_followers">
         <item quantity="one">volger</item>
         <item quantity="other">volgers</item>

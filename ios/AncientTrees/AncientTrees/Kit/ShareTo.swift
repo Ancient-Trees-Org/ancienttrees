@@ -72,6 +72,7 @@ struct ShareTo: ToolbarContent {
                 // system size and space its own toolbar items IS that, and it
                 // keeps the 44 point target it was hand-drawn to guarantee.
                 Image(systemName: "square.and.arrow.up")
+                    .font(.system(size: 17, weight: .semibold))
             }
             .countsShare(from)
             .accessibilityLabel(label)

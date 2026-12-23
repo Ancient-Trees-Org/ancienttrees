@@ -149,6 +149,11 @@ class PeopleHost(
     val openPlace: (slug: String, name: String) -> Unit = { _, _ -> },
     /** Somebody's own tree: its shared page (SightingSync.url(for:)). */
     val openShared: (String) -> Unit = {},
+    /** Where the phone is, null while that is not known. */
+    val here: app.ancienttrees.feed.Here? = null,
+    val collected: Set<String> = emptySet(),
+    val openSpecies: (String) -> Unit = {},
+    val showOnMap: (Tree) -> Unit = {},
 )
 
 private data class Suggestion(val profile: Profiles.Profile, val reason: String, val ambassador: Boolean)
@@ -725,6 +730,7 @@ private fun PersonInner(host: PeopleHost, userId: String, onBack: () -> Unit) {
     var early by remember { mutableStateOf(false) }
     var knownName by remember { mutableStateOf<String?>(null) }
     var lane by remember { mutableStateOf(0) }
+    var country by remember { mutableStateOf<String?>(null) }
     var viewingAvatar by remember { mutableStateOf(false) }
     var acting by remember { mutableStateOf<Profiles.Profile?>(null) }
     // Goes up with every load, so the numbers are asked for again with it.
@@ -818,11 +824,17 @@ private fun PersonInner(host: PeopleHost, userId: String, onBack: () -> Unit) {
                         host.openPlace(slug, a.placeName)
                     }
                 }
-                LaneTabs(lane) { lane = it }
-                val trees = (if (lane == 0) p.visited else p.saves).mapNotNull { host.catalogue?.tree(it) }
+                val allTrees = (if (lane == 0) p.visited else p.saves).mapNotNull { host.catalogue?.tree(it) }
                 // Collected: our trees, Approved on the ones they added, then their own
                 // trees (Hidde, 2026-11-12; PersonProfile.swift grid(_:)).
-                val own = if (lane == 0) p.own.filter { it.opens } else emptyList()
+                val allOwn = if (lane == 0) p.own.filter { it.opens } else emptyList()
+                // A tree of their own is in the country of the nearest tree we map (PersonProfile.swift landOf).
+                val landOf = remember(p, host.catalogue) {
+                    p.own.associate { o -> o.id to host.catalogue?.let { c -> if (o.lat == null || o.lng == null) null else EmptyPlace.nearest(c, o.lat, o.lng)?.first?.country } }
+                }
+                LaneTabs(lane, filter = { CountryFilter(countriesOf(allTrees.map { it.country } + allOwn.mapNotNull { landOf[it.id] }), allTrees.size + allOwn.size, country) { country = it } }) { lane = it; country = null }
+                val trees = allTrees.filter { country == null || it.country == country }
+                val own = allOwn.filter { country == null || landOf[it.id] == country }
                 val approved = p.approved.toSet()
                 if (trees.isEmpty() && own.isEmpty()) {
                     Text(stringResource(if (lane == 0) R.string.person_none_collected else R.string.person_none_saved), fontSize = 15.sp, color = brand.inkSoft)
@@ -907,11 +919,11 @@ private fun FollowCount(n: Int, word: String, tag: String, onClick: () -> Unit) 
 
 /** Collect.swift's two lanes, plain underlined tabs on a hairline. */
 @Composable
-private fun LaneTabs(lane: Int, select: (Int) -> Unit) {
+private fun LaneTabs(lane: Int, filter: @Composable () -> Unit, select: (Int) -> Unit) {
     val brand = Brand.colors
     Box {
         HorizontalDivider(Modifier.align(Alignment.BottomStart), thickness = 1.dp, color = brand.hairline)
-        Row(horizontalArrangement = Arrangement.spacedBy(24.dp)) {
+        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(24.dp), verticalAlignment = Alignment.CenterVertically) {
             for ((i, label) in listOf(R.string.person_lane_collected, R.string.want_to_visit).withIndex()) {
                 val on = lane == i
                 Column(
@@ -923,6 +935,7 @@ private fun LaneTabs(lane: Int, select: (Int) -> Unit) {
                     Box(Modifier.fillMaxWidth().height(2.dp).background(if (on) brand.moss else Color.Transparent))
                 }
             }
+            Box(Modifier.weight(1f), contentAlignment = Alignment.CenterEnd) { filter() }
         }
     }
 }

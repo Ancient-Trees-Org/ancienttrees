@@ -263,31 +263,11 @@ struct CollectView: View {
             .sorted { $0.count != $1.count ? $0.count > $1.count : $0.name < $1.name }
     }
 
-    /// The country chips, above both lanes (Hidde, 2026-10-09: "kun je boven
-    /// want to visit dezelfde opties neerzetten"). Only when there is more
-    /// than one country to choose between; a row with one chip filters nothing.
-    @ViewBuilder private var countryChips: some View {
-        let countries = lane == .want ? wantCountries : collectedCountries
-        let total = lane == .want ? wishlist.count : timeline.count
-        if countries.count > 1 {
-            ScrollView(.horizontal, showsIndicators: false) {
-                HStack(spacing: 8) {
-                    FilterChip(label: String(localized: "All \(total)", comment: "filter chip: every country, with the number of trees"), icon: nil,
-                               on: country == nil) { country = nil }
-                    ForEach(countries, id: \.name) { c in
-                        FilterChip(label: "\(c.name) \(c.count)", icon: nil,
-                                   on: country == c.name) {
-                            country = country == c.name ? nil : c.name
-                        }
-                    }
-                }
-                .padding(.horizontal, 1)
-            }
-            .scrollClipDisabled()
-            // The chip is 44 to hit and 32 to see; the overhang below lets
-            // the photos sit 16 under the chips rather than 21.
-            .padding(.top, -6).padding(.bottom, -3)
-            .accessibilityIdentifier("collected-countries")
+    /// The countries, behind the icon at the end of the tabs (CountryFilter.swift).
+    @ViewBuilder private var countryFilter: some View {
+        if showsYourCollection {
+            CountryFilter(countries: lane == .want ? wantCountries : collectedCountries,
+                          total: lane == .want ? wishlist.count : timeline.count, country: $country)
         }
     }
 
@@ -697,6 +677,7 @@ struct CollectView: View {
             laneTab(String(localized: "Collected", comment: "My trees lane: trees you collected"), .seen, id: "lane-collected")
             laneTab(String(localized: "Want to visit"), .want, id: "lane-want")
             Spacer(minLength: 0)
+            countryFilter
         }
         .overlay(alignment: .bottom) {
             Rectangle().fill(Brand.hairline).frame(height: 1)
@@ -742,7 +723,6 @@ struct CollectView: View {
             // stood at or photographed, and tips you sent in words, in the
             // order they happened. Each card still says what it is.
             if lane == .seen {
-                countryChips
                 let shots = sightings.newestShotByTree
                 // THREE ACROSS, Instagram's profile grid (Hidde, 2026-10-09),
                 // and since 2026-10-10 the same rounded tiles inside the margin
@@ -769,7 +749,6 @@ struct CollectView: View {
             }
             let list = lane == .want
                 ? wishlist.filter { country == nil || $0.country == country } : []
-            if lane == .want { countryChips }
             let wantShots = lane == .want ? sightings.newestShotByTree : [:]
             if lane == .want && list.isEmpty {
                 wantEmpty
@@ -998,17 +977,18 @@ struct CollectView: View {
             // What you added, as numbers (Hidde, 2026-12-22), the row every
             // profile has. In the sheet's header, so a tap, not a Button.
             if account.isSignedIn, let me = account.session?.userId {
+                let tagged = !profiles.myPlaces.isEmpty || earlyAdopter
                 StatsRow(userId: me, name: "", inSheetHeader: true, gap: 12)
-            }
-            // YOUR TAGS ON THEIR OWN ROW, under the whole header and level
-            // with the page's left edge (Hidde, 2026-10-16: "the alignment is
-            // pretty bad" about tags above the name; then option 1 of five:
-            // the gold tag beside the ambassador tag). Ambassador first, and
-            // alone when the two do not fit (AmbassadorBadge.line).
-            if account.isSignedIn, !profiles.myPlaces.isEmpty || earlyAdopter {
-                AmbassadorBadge.line(profiles.myPlaces, early: earlyAdopter) { navigator.push = .city($0.place_slug) }
+                // THE TAG ON ITS OWN ROW, level with the page's left edge (Hidde,
+                // 2026-10-16), and one tag only since 2026-12-23: "eigenlijk dus
+                // ruimte voor 1 badge de belangrijkte" (AmbassadorBadge.line).
+                if tagged { tagLine }
             }
         }
+    }
+
+    private var tagLine: some View {
+        AmbassadorBadge.line(profiles.myPlaces, early: earlyAdopter) { navigator.push = .city($0.place_slug) }
     }
 
     @ViewBuilder private var whoRow: some View {
@@ -1110,7 +1090,6 @@ struct CollectView: View {
                             // no room, so the row keeps the flag's own height.
                             CountryFlag(code: profiles.myCountry)
                                 .accessibilityHidden(true)
-                                .frame(minWidth: 44)
                                 .overlay {
                                     Rectangle()
                                         .fill(.clear)

@@ -7,7 +7,7 @@
     <string name="mt_collected">コレクション</string>
     <string name="mt_signin_collect">ログインすると、カメラや写真から木を追加できます。</string>
     <string name="mt_collected_empty">写真を撮るか、すでにある写真をアップロードして木を追加できます。</string>
-    <string name="mt_all">すべて %1$d</string>
+    <string name="mt_all_countries">すべての国</string>
     <plurals name="mt_followers">
         <item quantity="other">フォロワー</item>
     </plurals>

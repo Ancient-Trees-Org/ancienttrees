@@ -15,6 +15,7 @@
     <string name="stats_countries">Countries visited</string>
     <string name="stats_oldest">Oldest trees collected</string>
     <string name="stats_species">Species collected</string>
+    <string name="stats_species_share">%1$s of all species on Ancient Trees</string>
     <string name="stats_see_all">See all</string>
     <string name="stats_ambassador">Ambassador</string>
     <string name="stats_since">Since %1$s</string>
@@ -22,4 +23,6 @@
     <string name="board_world">Worldwide</string>
     <string name="board_country">Your country</string>
     <string name="stats_not_yet">Not collected yet</string>
+    <string name="stats_nearest">Not collected yet. This one is nearest to you.</string>
+    <string name="stats_oldest_near">Oldest tree near you</string>
 </resources>

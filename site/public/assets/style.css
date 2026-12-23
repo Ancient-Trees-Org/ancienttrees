@@ -1072,10 +1072,11 @@ button.profile-avatar.profile-edit { border: 0; padding: 0; cursor: pointer; }
 }
 .profile-badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
 .profile-badges .profile-ambassador, .profile-badges .profile-early { margin: 0; }
-/* Always one line (Hidde, 2026-12-22): early adopter steps aside when it does not fit
-   beside the ambassador tag. It wraps to a second line that is not shown. */
+/* One badge, the one that says most (Hidde, 2026-12-23): early adopter only for
+   who looks after no place. */
+.profile-badges .profile-ambassador:not([hidden]) ~ .profile-early { display: none; }
 .profile-badges .profile-ambassador { max-width: 100%; box-sizing: border-box; overflow: hidden; white-space: nowrap; }
-.profile-badges { height: 32px; overflow: hidden; row-gap: 12px; align-items: center; align-content: flex-start; }
+.profile-badges { align-items: center; }
 .profile-badges:not(:has(> :not([hidden]))) { display: none; }
 /* 44px, Apple's own minimum, which the first sweep of the app found broken in
    four places. A gear is the easiest control on a page to under-size. */
@@ -3518,14 +3519,30 @@ figure.season .ph-foot { font-size: 12px; line-height: 1.5; }
   .tree-card.active { box-shadow: none; border-color: var(--moss); background: #fff; }
 }
 
-/* Per-country chips under Collected on /account (2026-10-09), the app's
-   FilterChip row: moss when on, a hairline pill when off. */
-.country-chips { display: flex; gap: 8px; overflow-x: auto; padding: 4px 0 14px; scrollbar-width: none; }
-.country-chips::-webkit-scrollbar { display: none; }
-.country-chip { flex: 0 0 auto; font: inherit; font-size: 13px; font-weight: 500; padding: 7px 12px;
-  border-radius: 999px; border: 1px solid var(--line, #e6e6e6); background: var(--surface, #fff);
-  color: var(--ink, #26301e); cursor: pointer; }
-.country-chip[aria-pressed="true"] { background: var(--moss); border-color: var(--moss); color: #fff; }
+/* The countries behind one icon at the end of the tabs (2026-12-23), the
+   app's CountryFilter: ink, never green; filled with the name beside it when on. */
+.lane-tabs { display: contents; }
+.country-filter { margin-left: auto; min-width: 44px; height: 44px; padding: 0; border: 0; background: none; cursor: pointer;
+  display: flex; align-items: center; justify-content: flex-end; gap: 6px; color: var(--ink); font: 600 14px var(--sans); }
+.country-filter[hidden] { display: none; }
+.country-filter span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.country-filter i { flex: none; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; }
+.country-filter svg { width: 22px; height: 22px; fill: currentColor; }
+.country-filter.on i { background: var(--ink); color: #fff; }
+.country-filter.on svg { width: 16px; height: 16px; }
+.cf-list { list-style: none; margin: 12px 0 0; padding: 0; text-align: left; max-height: 60vh; overflow-y: auto; }
+.cf-list li + li { border-top: 1px solid var(--cream-dark); }
+.cf-list button { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 52px; padding: 0; border: 0; background: none;
+  color: var(--ink); font: 400 16px var(--sans); cursor: pointer; text-align: left; }
+.cf-list i { flex: none; display: grid; place-items: center; width: 28px; height: 28px; }
+.cf-list img { width: 28px; height: 28px; border-radius: 50%; object-fit: cover; box-shadow: inset 0 0 0 1px rgba(0,0,0,.08); }
+.cf-list svg { width: 22px; height: 22px; fill: currentColor; }
+.cf-list b { flex: 1; min-width: 0; font-weight: 400; }
+.cf-list button[aria-pressed="true"] b { font-weight: 600; }
+.cf-list span { color: var(--ink-mid); font-size: 15px; }
+.cf-list em { flex: none; width: 18px; height: 18px; visibility: hidden; }
+.cf-list em svg { width: 18px; height: 18px; }
+.cf-list button[aria-pressed="true"] em { visibility: visible; }
 
 /* COLLECTED AND WANT TO VISIT AS INSTAGRAM'S GRID on /account (2026-10-09,
    the app's CollectedTile): three across, 3:4 tiles a hairline apart, the
@@ -3613,7 +3630,6 @@ figure.season .ph-foot { font-size: 12px; line-height: 1.5; }
 .profile-head .profile-who { margin-bottom: 0; }
 .acct-lanes { margin-top: 16px; }
 .acct-lanes .lane-picker { margin-bottom: 12px; }
-.acct-lanes .country-chips { padding: 0 0 12px; }
 .acct-lanes #pane-mine, .acct-lanes #pane-saved { margin-top: 0; }
 
 /* The one-line confirmation after the bookmark (2026-10-10), the app's SnackBar. */

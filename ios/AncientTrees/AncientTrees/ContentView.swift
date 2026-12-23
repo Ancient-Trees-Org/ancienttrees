@@ -549,7 +549,7 @@ struct ContentView: View {
         case .followListOf(let id, let followers):
             PeopleView(source: followers ? .followers : .following, owner: id, catalogue: cat)
         case .stats(let id, let name):
-            ProfileStatsPage(userId: id, name: name, catalogue: cat)
+            ProfileStatsPage(userId: id, name: name, catalogue: cat, origin: origin)
         case .visitors:
             VisitorPhotosView(catalogue: cat)
         case .feedPost(let p):

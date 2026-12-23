@@ -7,7 +7,7 @@
     <string name="mt_collected">Gesammelt</string>
     <string name="mt_signin_collect">Melde dich an, um Bäume mit deiner Kamera oder aus deinen Fotos hinzuzufügen.</string>
     <string name="mt_collected_empty">Du kannst einen Baum hinzufügen, indem du ein Foto machst oder eines hochlädst, das du schon hast.</string>
-    <string name="mt_all">Alle %1$d</string>
+    <string name="mt_all_countries">Alle Länder</string>
     <plurals name="mt_followers">
         <item quantity="one">Follower</item>
         <item quantity="other">Follower</item>

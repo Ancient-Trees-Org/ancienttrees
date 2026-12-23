@@ -48,14 +48,27 @@ public struct ProfileStats: Decodable, Sendable, Hashable {
     public static func species(_ trees: [Tree]) -> [Kind] {
         kinds(trees) { $0.commonName.hasPrefix("Unknown") || $0.commonName == "Mixed species" ? "" : $0.commonName }
     }
+    /// The one of these nearest to a point, and how far.
+    static func nearest(_ trees: [Tree], lat: Double, lng: Double) -> (tree: Tree, km: Double)? {
+        trees.map { ($0, $0.distanceKm(from: lat, lng)) }.min { $0.1 < $1.1 }.map { (tree: $0.0, km: $0.1) }
+    }
     /// The species still to collect, drawn grey (Hidde, 2026-12-22), most common
-    /// first. Only what somebody can come across: ten trees or more on the map,
-    /// one with a photograph. The map names 750, half of them one single tree,
+    /// first. Only what somebody can come across: ten trees or more on the map.
+    /// The map names 750, half of them one single tree,
     /// and a genus alone ("Oak (Quercus sp.)") is no species to look for.
     public static func missing(_ all: [Tree], collected: [Kind]) -> [Kind] {
         let have = Set(collected.map(\.name))
         return species(all.filter { $0.species.contains("(") && !$0.species.contains(" sp.") })
-            .filter { $0.trees.count >= 10 && !have.contains($0.name) && $0.trees.contains { $0.photo != nil } }
+            .filter { $0.trees.count >= 10 && !have.contains($0.name) }
+    }
+
+    /// What part of every species on the map they have, in whole percent (Hidde,
+    /// 2026-12-23): never 0 with one found, 100 only with all of them. A genus
+    /// alone is no species, on either side.
+    public static func share(_ all: [Tree], collected: [Kind]) -> Int {
+        let named = Set(species(all.filter { $0.species.contains("(") && !$0.species.contains(" sp.") }).map(\.name))
+        let have = collected.filter { named.contains($0.name) }.count
+        return have == 0 ? 0 : max(1, have * 100 / named.count)
     }
 
     /// The age the oldest is ranked by: the top of its range, else the bottom.
@@ -64,6 +77,11 @@ public struct ProfileStats: Decodable, Sendable, Hashable {
     public static func oldest(_ trees: [Tree]) -> [Tree] {
         Array(trees.filter { (years($0) ?? 0) > 0 }
             .sorted { (years($0) ?? 0, $1.id) > (years($1) ?? 0, $0.id) }.prefix(3))
+    }
+    /// The oldest within 25 km they have not collected (Hidde, 2026-12-23).
+    static func oldestNear(_ all: [Tree], without: Set<String>, lat: Double, lng: Double) -> (tree: Tree, km: Double)? {
+        oldest(all.filter { !without.contains($0.id) && $0.distanceKm(from: lat, lng) <= 25 }).first
+            .map { (tree: $0, km: $0.distanceKm(from: lat, lng)) }
     }
 
     /// The last answer per person, in memory only, so going back to a profile

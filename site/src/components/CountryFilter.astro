@@ -1,0 +1,16 @@
+---
+// The countries behind one icon (lib/country-filter-js.ts, 2026-12-23).
+// part="button" stands last in .lane-picker, part="sheet" at the end of the page.
+import Sheet from "./Sheet.astro";
+import { icon } from "../lib/icons";
+interface Props { part: "button" | "sheet" }
+const { part } = Astro.props;
+---
+{part === "button" ? (
+  <button type="button" class="country-filter" id="country-filter" aria-label="Country" aria-haspopup="dialog" hidden><span></span><i><Fragment set:html={icon("funnel-simple", "bold")} /></i></button>
+) : (
+  <Sheet lang="en" class="country-sheet" id="country-sheet" aria-labelledby="country-sheet-title">
+    <h3 class="at-sheet-h" id="country-sheet-title">Country</h3>
+    <ul class="cf-list"></ul>
+  </Sheet>
+)}

@@ -545,9 +545,13 @@ object DemoPeople {
         Suggested(all[1], "Baarn", 2, false),
     )
 
+    /** -rich-demo: a collection of a few months, for looking at the whole page (DemoPeople.swift). */
+    private val richTrees = listOf("brn_001", "ame_008", "lis_001", "brn_005", "utr_002", "brn_002", "lon_002", "brn_008", "lis_002")
+
     /** The numbers on Marieke's profile and on your own (DemoPeople.swift). */
     fun stats(args: List<String>, userId: String): ProfileStats? {
         if (!on(args) || (userId != all[0].userId && userId != Account.STAND_IN_ID)) return null
+        if ("-rich-demo" in args) return ProfileStats(1, 19, richTrees.size, richTrees, null, emptyList())
         // -lands=10: that many countries, for the size of the flags.
         val lands = args.firstOrNull { it.startsWith("-lands=") }?.drop(7)?.toIntOrNull()
         return ProfileStats(1, 6, 4, lands?.let { listOf("ame_008", "lon_002", "abh_001", "alv_001", "ant_001", "arz_001", "asg_001", "bcn_003", "agm_001", "abq_001", "seo_001", "rey_001", "cre_001", "csg_001").take(it) } ?: listOf("brn_001", "brn_002", "brn_008", "brn_005", "lon_002"),
@@ -560,10 +564,10 @@ object DemoPeople {
         return Profiles.PublicProfile(
             // A picture (2026-11-16), as DemoPeople.swift, so the sweep reaches the viewer it opens.
             userId, "Marieke", "https://caimvxiyrtifilimlkqw.supabase.co/storage/v1/object/public/photos/lon_002-the-royal-oak-13cd8329-800.jpg", "NL", "2026-09-01T10:00:00Z", 12, 4, listOf("Amsterdam"),
-            listOf("brn_001", "brn_002", "brn_008", "brn_005"), listOf("brn_003", "brn_007"),
+            if ("-rich-demo" in args) richTrees else listOf("brn_001", "brn_002", "brn_008", "brn_005"), listOf("brn_003", "brn_007"),
             // One tree she added that we took in, and one of her own (2026-11-12).
             approved = listOf("brn_001"),
-            own = listOf(Profiles.OwnTree("6F1A2B3C-4D5E-4F60-8A71-92B3C4D5E6F7", "Oak by the Eem",
+            own = if ("-rich-demo" in args) emptyList() else listOf(Profiles.OwnTree("6F1A2B3C-4D5E-4F60-8A71-92B3C4D5E6F7", "Oak by the Eem",
                 "Pedunculate Oak (Quercus robur)", null, 52.2121, 5.2873)),
         )
     }
