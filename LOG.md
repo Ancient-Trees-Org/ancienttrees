@@ -48,6 +48,11 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - **Not built yet**: showing it (zooming in), Android, the web, a warning at 70% of Supabase's storage or egress. The warning comes before anybody but us is let in.
 - **Steps**: 1 measure, 2 Hidde's own phone, 3 a small share and a week of numbers (`large_photo` in PostHog: sent, kb), 4 everybody.
 
+## 2026-12-23 reader judge: nothing from readers
+
+- Nothing from readers waited: no copyright notices, queued photographs, reports, note checks, reader edits, feedback or tips. `reader_backlog.py --unjudged` was empty at the start and the end.
+- The one open lead is our own (826d4628, "A tree in Baarn", `mine`, Hidde's +2 test account). Its photograph was fetched and looked at. It shows a tall conifer behind back gardens, taken through a rainy upstairs window. It was left as it is, like the other `mine` leads: our own trees are never auto-published, and this one is his to decide.
+
 ## 2026-12-23 reader judge: another test photograph held, nothing from readers
 
 - Held 1b1c94f7 (`wrong_tree`): one more "Demo" upload from the app's UI-test account for the Totteridge Yew (lon_001), sent from the test phone's Amsterdam point. It shows the same Japanese camphor on a fenced mound as the earlier test sends. Nothing went up and no mail went out.
