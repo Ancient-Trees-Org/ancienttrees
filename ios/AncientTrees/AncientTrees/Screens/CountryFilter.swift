@@ -1,3 +1,5 @@
+// Convention: Apple Mail (the filter button fills when on and says what it filters by), and Baymard
+// (a filter list opens in its own layer); CONVENTIONS.md "A filter behind an icon, and one badge on a profile".
 // The countries under Collected and Want to visit, behind one icon at the end
 // of the tabs (Hidde, 2026-12-23: "dat de landen selectie niet altijd open
 // staat maakt het ook wat rustiger"). It was a row of chips that always stood
