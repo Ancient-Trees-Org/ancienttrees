@@ -5239,19 +5239,15 @@
    ]
   },
   "p_989251903cbc2ba41c9f97e7": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-23",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "97827536-df42-48f6-ae00-59195316ab9f",
      "tree_id": "lgw_001",
-     "tree_name": "Lady Liberty",
-     "city": "Longwood",
-     "city_slug": "longwood",
-     "display_name": null,
-     "live": "2026-12-23"
+     "mailed": "2026-12-23"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
