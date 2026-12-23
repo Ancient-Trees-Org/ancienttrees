@@ -1156,6 +1156,16 @@ def compose(md, star_html, last_look):
                          odd=bool(mails)))
     except Exception as e:  # noqa: BLE001
         rows.append(_row("Mails ready for you", "?", inner="<p>%s</p>" % html.escape(str(e)[:120])))
+    # A good mail Google put in spam (Hidde, 2026-12-23: "een goede mail in mijn
+    # spam ... Kan je dit verbeteren?"). Only when there is one, or when we
+    # could not look.
+    try:
+        import spam_mail
+        part = spam_mail.digest_part(last_look)
+        if part:
+            rows.append(_row("Mail in your spam", part[0], inner=part[1], odd=part[2]))
+    except Exception as e:  # noqa: BLE001
+        rows.append(_row("Mail in your spam", "could not look", inner="<p>%s</p>" % html.escape(str(e)[:120]), odd=True))
     # The press machine (Hidde, 2026-12-11: "make this a habit machine not
     # randomly"): lists the night task made, what went, LinkedIn due, the score.
     try:

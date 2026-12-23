@@ -18,6 +18,8 @@
      "where": "sessions only, on Hidde's Mac (not counted: his own machine and address)"},
     {"script": "outreach_threads.py", "kind": "mailbox", "logins_per_day": 0,
      "where": "sessions only, on Hidde's Mac (not counted: his own machine and address)"},
+    {"script": "spam_mail.py", "kind": "mailbox", "logins_per_day": 0,
+     "where": "show_digest.py on Hidde's Mac, read-only, at most once an hour (not counted: his own machine and address; Hidde, 2026-12-23)"},
     {"script": "daily_digest.py", "kind": "api", "where": "data-digest.yml once a day: Search Console read (OAuth, read-only)"},
     {"script": "audience.py", "kind": "api", "where": "Search Console read (OAuth, read-only), by hand"},
     {"script": "ga_auth.py", "kind": "api", "where": "one-off OAuth setup on the Mac for GA and Search Console"},

@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 session: good mail in spam is on the digest page
+
+Hidde found a good mail in his spam and asked why the digest had not told him. The inbox read has looked in spam since 2026-11-19 but said so only in a session's own output. `scripts/spam_mail.py` now gives the digest page the row "Mail in your spam": mail from a person to Ancient Trees or from somebody we wrote to, with its text and a link to it in Gmail. Machine reports and mailing lists stay out, a stranger's sales mail is one line. Read-only, one login an hour at most.
+
 ## 2026-12-23 session: the Brockwell Oak on its side, and what a location is worth
 
 - **The held photograph of the Brockwell Oak (lon_026) is in its gallery**, turned upright. Hidde asked whether an exact GPS made it another tree, and what the tilt meant. It is our oak: the broken stub in the fork and the low left limb match. Both looks had compared it lying down. The pin did not move.
