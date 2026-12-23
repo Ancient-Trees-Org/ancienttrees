@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 night run, fifth attempt (22:32 window): nothing workable
+
+- Rung 1 clean: no photographs waiting; one new tree note (Forked Sycamore, phl_024, a description with no figures) read and marked seen, nothing to hide. Rung 2: iOS scheduled run still red (needs the simulator, not this runner) and the Perth count bug waits on the reader. READY 0, enrich nothing to do, reader_words 0 notes to place (3 mailed sentences wait for the senders' yes), recognise --stuck empty, own research paused. Shipped nothing.
+
 ## 2026-12-23 night run, fourth attempt: nothing workable
 
 - Pulled, no claims, READY 0, passcheck --pending holds only stale or duplicate-id files, own research paused. Reader backlog clean. Only red: the iOS scheduled run (runner/PushWalk flake, needs the simulator) and the Perth count bug (waits on the reader). Shipped nothing.
