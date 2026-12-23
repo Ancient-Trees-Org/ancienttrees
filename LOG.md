@@ -25,6 +25,12 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - **Changed**: CameraX 1.5.3. A camera that fails to start for any other reason opens the person's photographs, as on a phone without a camera, and sends `camera_failed` with the kind of error.
 - **Tested**: 332 unit tests, the four camera walks, the shrunk release builds, and the failure forced with the old library.
 
+## 2026-12-23 session: tree notifications open to everybody too, on English phones
+
+- **On Hidde's word** ("Waarom zouden we die boommeldingen niet ook gewoon live laten? ... alleen Engels lijkt me wel verstandig"): `push_trees_share` 0 to 100. People have to say yes first, so the group grows slowly by itself.
+- **Who**: phones in English (`push_trees_langs` stays `en`); another language hears nothing about trees. One account in ten is held out, to see whether they help. The first after three days, then weekly three times, every two weeks twice, then monthly, and push_learn.py's brake still stops them by itself.
+- **The question** comes once, after signing in and the location question, not after a first tree as the switch file said; that note is corrected.
+
 ## 2026-12-23 session: notifications about people switched on for everybody
 
 - **On Hidde's word** ("de sociale pushmeldingen kunnen gewoon aan toch voor iedereen sws?"): `push` true, `push_share` 100. Trees nearby stay with our own accounts (`push_trees_share` 0). The store builds of today do not know the switch, so people get it with the next version.
