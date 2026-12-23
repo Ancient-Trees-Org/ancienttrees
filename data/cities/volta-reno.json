@@ -1,0 +1,214 @@
+{
+  "city": "Volta Reno",
+  "country": "Italy",
+  "status": "needs_curation",
+  "intro": "Volta Reno is a hamlet of Argelato on the flat farmland of the Po plain, about fifteen kilometres north of Bologna, and a visitor has sent us two of its trees, a few steps apart. Beside the little oratory of San Donnino stands a London plane far taller than the chapel. From the edge of the hamlet an avenue of oaks runs for two kilometres along Via Lame towards Savignano di Piano, past Villa Talon.",
+  "meta_description": "Two trees at Volta Reno, north of Bologna, sent by a visitor: the tall plane of San Donnino and the two-kilometre oak avenue of Via Lame.",
+  "hero_tree_id": "vre_001",
+  "oldest_tree_id": "vre_001",
+  "question_meta": "The plane beside the oratory of San Donnino at Volta Reno, north of Bologna, and the oak avenue of Via Lame: where they stand and how to see them.",
+  "question_answer": "The Plane of San Donnino stands beside the Oratorio di San Donnino on Via Centese at Volta Reno, north of Bologna, and can be seen from the road.",
+  "question_context": "A visitor sent us this tree from Volta Reno, a hamlet of Argelato on the farmland of the Po plain about fifteen kilometres north of Bologna. It is a London plane, the hybrid plane planted along so many Italian roads, and it stands beside the small oratory of San Donnino on Via Centese, rising far above the chapel's roof. Its bark flakes in the plane's way into a patchwork of grey, olive and cream, and the trunk climbs straight for a long way before it forks into a high open crown. A bench and a low wooden rail stand at its foot, with ploughed fields behind. By the visitor's measure the trunk is about three and a half metres round, and by their account the land here was once that of the Talon marquises. Its age is not known. A few steps away begins a second tree the same visitor sent: the avenue of oaks along Via Lame, two kilometres long, which passes Villa Talon on its way to Savignano di Piano. Our pins are the points the visitor placed.",
+  "faq": [
+    {
+      "q": "Where is the Plane of San Donnino?",
+      "a": "Beside the Oratorio di San Donnino on Via Centese at Volta Reno, a hamlet of Argelato about fifteen kilometres north of Bologna."
+    },
+    {
+      "q": "Can I visit the Plane of San Donnino?",
+      "a": "Yes. It stands beside the road and the oratory, and the path at its foot is open."
+    },
+    {
+      "q": "How big is the Plane of San Donnino?",
+      "a": "The visitor who sent it puts its trunk at about three and a half metres round. We have no register measurement or age for it."
+    }
+  ],
+  "trees": [
+    {
+      "id": "vre_001",
+      "name": "The Plane of San Donnino",
+      "species": "London Plane (Platanus x acerifolia)",
+      "location": {
+        "address": "Beside the Oratorio di San Donnino, Via Centese, Volta Reno, Argelato, Metropolitan City of Bologna",
+        "latitude": 44.6662562135337,
+        "longitude": 11.3060932999625,
+        "neighbourhood": "Volta Reno"
+      },
+      "how_to_recognise": "A single tall plane with mottled grey and cream bark beside the small oratory, a green bench and a low wooden rail at its foot, open fields behind it.",
+      "access": "Free. Beside the road and the oratory, seen from the street and the path at its foot.",
+      "verified_sources": [
+        "Photographs and note sent by a reader through the Ancient Trees app, 2026-12-23: a London plane beside the Oratorio di San Donnino at Volta Reno"
+      ],
+      "story": "A London plane beside the little oratory of San Donnino at Volta Reno, on the farmland of the Po plain north of Bologna, standing far taller than the chapel. It grows on what was once the land of the Talon marquises, by a visitor's account, and its trunk is about three and a half metres round, as a visitor measured it.",
+      "found_by_reader": {
+        "sighting_id": "5c28f26f-fce6-422c-91f8-b8d87e6c8c61",
+        "date": "2026-12-23"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "5c28f26f-fce6-422c-91f8-b8d87e6c8c61",
+        "date": "2026-12-23",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-23 reader judge: sent by a reader (5c28f26f-fce6-422c-91f8-b8d87e6c8c61, through the app). Photographs viewed: the whole tall plane in winter from the path at its foot, mottled grey and cream bark, a bench and a wooden rail on the right, ploughed fields and a row of oaks behind, overcast daylight, colour; further photographs look up the trunk twice and show its base with the oak avenue and the Volta Reno sign beyond. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'London Plane', species 'London Plane', age 'None', girth 350 cm (kept in the story as theirs, not in girth_cm).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/vre_001-plane-of-san-donnino.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "source": "contributor",
+        "contributor_user_id": "p_64aded5e0bdd8d60b3e78790",
+        "sighting_id": "5c28f26f-fce6-422c-91f8-b8d87e6c8c61",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-23, through the app); viewed and approved on 2026-12-23: the whole tall plane in winter from the path at its foot, mottled grey and cream bark, a bench and a wooden rail on the right, ploughed fields and a row of oaks behind, overcast daylight, colour; further photographs look up the trunk twice and show its base with the oak avenue and the Volta Reno sign beyond. Not an open licence: ask before reuse elsewhere.",
+        "season_seen": "bare"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/vre_001-the-plane-of-san-donnino-5c28f26f-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_64aded5e0bdd8d60b3e78790",
+          "sighting_id": "5c28f26f-fce6-422c-91f8-b8d87e6c8c61-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-23 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/vre_001-the-plane-of-san-donnino-5c28f26f-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_64aded5e0bdd8d60b3e78790",
+          "sighting_id": "5c28f26f-fce6-422c-91f8-b8d87e6c8c61-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-23 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/vre_001-the-plane-of-san-donnino-5c28f26f-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_64aded5e0bdd8d60b3e78790",
+          "sighting_id": "5c28f26f-fce6-422c-91f8-b8d87e6c8c61-extra-3",
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-23 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
+        }
+      ]
+    },
+    {
+      "id": "vre_002",
+      "name": "The Oak Avenue of Via Lame",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 50 years, by a reader's estimate",
+      "age_basis": "source",
+      "location": {
+        "address": "Via Lame at Volta Reno, towards Savignano di Piano, Argelato, Metropolitan City of Bologna",
+        "latitude": 44.6659102135306,
+        "longitude": 11.3058315000394,
+        "neighbourhood": "Volta Reno"
+      },
+      "how_to_recognise": "Where the double row of tall oaks begins at the Volta Reno town sign: a narrow straight road running between them across open fields as far as you can see.",
+      "access": "Free. A public road between the two rows of oaks; walk on the grass verge.",
+      "verified_sources": [
+        "Photographs and note sent by a reader through the Ancient Trees app, 2026-12-23: a two-kilometre avenue of oaks along Via Lame from Volta Reno"
+      ],
+      "story": "Two kilometres of pedunculate oaks line Via Lame from Volta Reno to Savignano di Piano, passing Villa Talon on the way. By a visitor's account the oaks standing today were planted about fifty years ago in place of an avenue that had stood for centuries, and the avenue is counted among the area's environmental heritage.",
+      "found_by_reader": {
+        "sighting_id": "325df70b-f50c-4b6c-9db6-52f70390d362",
+        "date": "2026-12-23"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "325df70b-f50c-4b6c-9db6-52f70390d362",
+        "date": "2026-12-23",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-23 reader judge: sent by a reader (325df70b-f50c-4b6c-9db6-52f70390d362, through the app). Photographs viewed: a long straight road between two rows of tall bare oaks running to a vanishing point across flat ploughed fields, a parking sign on one trunk and a car at the verge, overcast daylight, colour; further photographs show the rows from the verge, the Volta Reno town sign beside the first oaks and ivy on several trunks. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Pedunculate Oak', species 'Pedunculate Oak', age '75', girth None cm (kept in the story as theirs, not in girth_cm).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/vre_002-oak-avenue-of-via-lame.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "source": "contributor",
+        "contributor_user_id": "p_64aded5e0bdd8d60b3e78790",
+        "sighting_id": "325df70b-f50c-4b6c-9db6-52f70390d362",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-23, through the app); viewed and approved on 2026-12-23: a long straight road between two rows of tall bare oaks running to a vanishing point across flat ploughed fields, a parking sign on one trunk and a car at the verge, overcast daylight, colour; further photographs show the rows from the verge, the Volta Reno town sign beside the first oaks and ivy on several trunks. Not an open licence: ask before reuse elsewhere.",
+        "season_seen": "bare"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/vre_002-the-oak-avenue-of-via-lame-325df70b-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_64aded5e0bdd8d60b3e78790",
+          "sighting_id": "325df70b-f50c-4b6c-9db6-52f70390d362-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-23 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/vre_002-the-oak-avenue-of-via-lame-325df70b-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_64aded5e0bdd8d60b3e78790",
+          "sighting_id": "325df70b-f50c-4b6c-9db6-52f70390d362-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-23 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/vre_002-the-oak-avenue-of-via-lame-325df70b-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_64aded5e0bdd8d60b3e78790",
+          "sighting_id": "325df70b-f50c-4b6c-9db6-52f70390d362-extra-3",
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-23 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
+        }
+      ]
+    }
+  ]
+}

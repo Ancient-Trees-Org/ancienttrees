@@ -1065,6 +1065,43 @@
    },
    "tree": "philadelphia/phl_007"
   },
+  "325df70b-f50c-4b6c-9db6-52f70390d362": {
+   "extras": {
+    "1": {
+     "date": "2026-12-23",
+     "file": "vre_002-the-oak-avenue-of-via-lame-325df70b-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-23",
+     "file": "vre_002-the-oak-avenue-of-via-lame-325df70b-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-23",
+     "file": "vre_002-the-oak-avenue-of-via-lame-325df70b-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the first trunks of the left-hand row beside the Volta Reno town sign",
+     "in_new": "the trunks across the frame, the sign at lower right",
+     "in_old": "the left-hand row, the sign at its far end"
+    },
+    "2": {
+     "feature": "the ivy-clad trunk in the right-hand row",
+     "in_new": "right of the road, centre",
+     "in_old": "right of the road, centre"
+    },
+    "3": {
+     "feature": "the ivy-clad trunk in the right-hand row",
+     "in_new": "right of the road, centre",
+     "in_old": "right of the road, centre"
+    }
+   },
+   "tree": "volta-reno/vre_002"
+  },
   "327c2230-b107-4210-b34f-3238035d1efd": {
    "extras": {
     "1": {
@@ -1918,6 +1955,43 @@
     }
    },
    "tree": "viroflay/vir_001"
+  },
+  "5c28f26f-fce6-422c-91f8-b8d87e6c8c61": {
+   "extras": {
+    "1": {
+     "date": "2026-12-23",
+     "file": "vre_001-the-plane-of-san-donnino-5c28f26f-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-23",
+     "file": "vre_001-the-plane-of-san-donnino-5c28f26f-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-23",
+     "file": "vre_001-the-plane-of-san-donnino-5c28f26f-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the big fork where the trunk splits into two leaders",
+     "in_new": "top centre, looking up the trunk",
+     "in_old": "middle of the tree, above the long straight trunk"
+    },
+    "2": {
+     "feature": "the flared base of the trunk with its root buttresses",
+     "in_new": "the whole frame, bench and rail at right behind",
+     "in_old": "bottom centre, bench at right"
+    },
+    "3": {
+     "feature": "the swelling of the trunk below the first fork",
+     "in_new": "upper middle, looking up",
+     "in_old": "middle of the trunk below the fork"
+    }
+   },
+   "tree": "volta-reno/vre_001"
   },
   "5d7c084e-0d59-4c25-9e03-3ea433d1eb3d": {
    "extras": {
@@ -2785,6 +2859,23 @@
     }
    },
    "tree": "amsterdam/ams_032"
+  },
+  "81782c72-3426-4596-8053-42badf39f38f": {
+   "extras": {
+    "1": {
+     "date": "2026-12-23",
+     "file": "wwk_001-the-priory-park-black-locust-81782c72-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the hollow twisted core of ribs and burrs between the side stems",
+     "in_new": "centre, behind the young trees",
+     "in_old": "centre, between the two furrowed stems"
+    }
+   },
+   "tree": "warwick/wwk_001"
   },
   "81bfa129-ea0e-4f2a-82cd-4625248520d2": {
    "extras": {
@@ -5614,6 +5705,23 @@
    },
    "tree": "ellesmere/ell_001"
   },
+  "f0f0f0f0-0000-4000-8000-000000002943": {
+   "extras": {
+    "1": {
+     "date": "2026-12-23",
+     "file": "mdm_001-the-big-banyan-of-mandrem-tip-2943-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the curtain of aerial-root trunks behind the tin-roofed shelter",
+     "in_new": "centre, behind the shelter, the shrine's yellow edge at the far left",
+     "in_old": "right of the shrine, behind the same shelter"
+    }
+   },
+   "tree": "mandrem/mdm_001"
+  },
   "f104bd47-5f3a-47df-b794-3fa042f14dd3": {
    "extras": {
     "1": {
@@ -6198,23 +6306,6 @@
     }
    },
    "tree": "balmerino/blm_001"
-  },
-  "f0f0f0f0-0000-4000-8000-000000002943": {
-   "extras": {
-    "1": {
-     "date": "2026-12-23",
-     "file": "mdm_001-the-big-banyan-of-mandrem-tip-2943-x1.jpg",
-     "verdict": "published"
-    }
-   },
-   "same": {
-    "1": {
-     "feature": "the curtain of aerial-root trunks behind the tin-roofed shelter",
-     "in_new": "centre, behind the shelter, the shrine's yellow edge at the far left",
-     "in_old": "right of the shrine, behind the same shelter"
-    }
-   },
-   "tree": "mandrem/mdm_001"
   }
  }
 }

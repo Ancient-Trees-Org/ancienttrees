@@ -53849,6 +53849,26 @@
 "pt": "A Lodewijkslinde de Vorden",
 "ja": "VordenのLodewijkslinde"
 },
+"vre_001": {
+"en": "The Plane of San Donnino",
+"nl": "De plataan van San Donnino",
+"de": "Die Platane von San Donnino",
+"fr": "Le platane de San Donnino",
+"es": "El plátano de San Donnino",
+"it": "Il platano di San Donnino",
+"pt": "O plátano de San Donnino",
+"ja": "サン・ドンニーノのプラタナス"
+},
+"vre_002": {
+"en": "The Oak Avenue of Via Lame",
+"nl": "De eikenlaan van Via Lame",
+"de": "Die Eichenallee der Via Lame",
+"fr": "L'allée de chênes de la Via Lame",
+"es": "La avenida de robles de la Via Lame",
+"it": "Il viale di querce di via Lame",
+"pt": "A alameda de carvalhos da Via Lame",
+"ja": "ラーメ通りのオーク並木"
+},
 "vrn_001": {
 "en": "Lizza dei Briganti",
 "nl": "Lizza dei Briganti",
@@ -55408,6 +55428,16 @@
 "it": "Tasso del sagrato di Boningale",
 "pt": "O teixo do adro de Boningale",
 "ja": "Boningale教会墓地のイチイ"
+},
+"wwk_001": {
+"en": "The Priory Park Black Locust",
+"nl": "De robinia van Priory Park",
+"de": "Die Robinie im Priory Park",
+"fr": "Le robinier de Priory Park",
+"es": "La falsa acacia de Priory Park",
+"it": "La robinia di Priory Park",
+"pt": "A robínia de Priory Park",
+"ja": "プライオリー・パークのニセアカシア"
 },
 "wye_001": {
 "en": "The Wye Oak (clone)",

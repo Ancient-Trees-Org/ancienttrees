@@ -1,0 +1,91 @@
+{
+  "city": "Warwick",
+  "country": "United Kingdom",
+  "status": "needs_curation",
+  "intro": "Warwick is the county town of Warwickshire, on the River Avon below its castle. A visitor has sent us one of its trees: a black locust in the wooded centre of Priory Park, the public park beside the town centre, its old trunk hollowed and twisted into ribs and burrs. The visitor who found it puts it at about six metres round.",
+  "meta_description": "A gnarled old black locust in the wooded heart of Priory Park, Warwick, sent by a visitor: where it stands and how to find it.",
+  "hero_tree_id": "wwk_001",
+  "oldest_tree_id": "wwk_001",
+  "question_meta": "The gnarled black locust in Priory Park, Warwick, sent by a visitor: where it stands in the park and how to recognise it.",
+  "question_answer": "The Priory Park Black Locust stands in the wooded area at the centre of Priory Park in Warwick, a free public park next to the town centre.",
+  "question_context": "A visitor sent us this tree from Priory Park, the public park on the north side of Warwick's town centre, and photographed it among the trees at the park's heart, away from the open lawns. It is a black locust, the North American tree with deeply furrowed, roped bark, and this one has grown old in an unusual way. Its main trunk has hollowed and twisted into a mass of ribs, burrs and open cavities, while two straighter stems with furrowed bark rise on either side, as if the tree had rebuilt itself around the old core. Young trees and dark holly crowd around it. The visitor puts the trunk at about six metres round and guesses it at 300 years or more; those are their figures, not a register's, and we have found no written record of the tree. Our pin is where the visitor stood to photograph it.",
+  "faq": [
+    {
+      "q": "Where is the Priory Park Black Locust?",
+      "a": "In the wooded area at the centre of Priory Park in Warwick, among the trees off the open lawns."
+    },
+    {
+      "q": "Can I visit the Priory Park Black Locust?",
+      "a": "Yes. Priory Park is a free public park in the centre of Warwick."
+    },
+    {
+      "q": "How old is the Priory Park Black Locust?",
+      "a": "The visitor who sent it guesses 300 years or more and puts its trunk at about six metres round. We have no recorded age for it."
+    }
+  ],
+  "trees": [
+    {
+      "id": "wwk_001",
+      "name": "The Priory Park Black Locust",
+      "species": "Black Locust (Robinia pseudoacacia)",
+      "age_estimate": "about 300 years or more, by a reader's estimate",
+      "age_basis": "source",
+      "location": {
+        "address": "Wooded area in the centre of Priory Park, Warwick",
+        "latitude": 52.2847533683531,
+        "longitude": -1.5855169331817,
+        "neighbourhood": "Priory Park"
+      },
+      "how_to_recognise": "In the trees at the heart of the park: a hollow trunk twisted into ribs, burrs and open holes, held between two straighter furrowed stems.",
+      "access": "Free. In Priory Park, a public park in the centre of Warwick, among the trees off the open lawns.",
+      "verified_sources": [
+        "Photographs and note sent by a reader through the Ancient Trees app, 2026-12-23: a black locust in the wooded centre of Priory Park, Warwick"
+      ],
+      "story": "A black locust in the wooded heart of Priory Park in Warwick, its old trunk hollowed and twisted into ribs and burrs between two straighter stems. A visitor puts it at about six metres round and at 300 years or more.",
+      "found_by_reader": {
+        "sighting_id": "81782c72-3426-4596-8053-42badf39f38f",
+        "date": "2026-12-23"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "81782c72-3426-4596-8053-42badf39f38f",
+        "moved_m": 0,
+        "date": "2026-12-23",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-23 reader judge: sent by a reader (81782c72-3426-4596-8053-42badf39f38f, through the app). Photographs viewed: the whole lower tree in a winter wood: a hollowed, twisted trunk of ribs, burrs and open cavities between two furrowed stems, leaf litter around, daylight, colour; a further photograph shows the same trunk from another side among young trees, a squirrel on it. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Priory Park black locust', species 'Black Locust', age '300 years (guess)', girth 600 cm (kept in the story as theirs, not in girth_cm). Species is the reader's; the hollow twisted core could also suggest a sweet chestnut, but the two side stems carry the roped, interlacing bark of a black locust, so their name stands.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/wwk_001-priory-park-black-locust.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "source": "contributor",
+        "contributor_user_id": "p_addffde93fad476b08c49a1f",
+        "sighting_id": "81782c72-3426-4596-8053-42badf39f38f",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-23, through the app); viewed and approved on 2026-12-23: the whole lower tree in a winter wood: a hollowed, twisted trunk of ribs, burrs and open cavities between two furrowed stems, leaf litter around, daylight, colour; a further photograph shows the same trunk from another side among young trees, a squirrel on it. Not an open licence: ask before reuse elsewhere.",
+        "season_seen": "bare"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/wwk_001-the-priory-park-black-locust-81782c72-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_addffde93fad476b08c49a1f",
+          "sighting_id": "81782c72-3426-4596-8053-42badf39f38f-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-23 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
+        }
+      ]
+    }
+  ]
+}

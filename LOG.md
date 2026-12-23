@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-23 reader judge: three readers' trees live, two new places (Volta Reno, Warwick)
+
+- **Volta Reno, north of Bologna (new place, two trees, sent by the reader behind Bentivoglio and Ferrara):** vre_001 *The Plane of San Donnino*, a tall London plane beside the oratory that stands far above the chapel and is about 3.5 m round by the reader's measure. vre_002 *The Oak Avenue of Via Lame* is two kilometres of pedunculate oaks running towards Savignano di Piano. The reader says they were replanted about 50 years ago in place of a centuries-old avenue. The avenue went live as one ensemble because the double row across the open plain is the reason to go. Both pins were placed by hand, so both are approximate. Each tree has 4 photographs.
+- **Warwick (new place, one tree):** wwk_001 *The Priory Park Black Locust*, a hollow trunk twisted into ribs and burrs in the wooded centre of the park. The reader puts it at about 6 m round and 300+ years. The phone's GPS fix confirms the pin. Its species is the reader's. verify_notes says the hollow core alone might suggest a sweet chestnut, but the side stems carry robinia bark.
+- 7 further photographs were each matched to their tree and published (reader_extras). All 10 photographs are filed as "bare", with their December dates. Titles are done in seven languages, and the judgements and `sight:` entries are recorded. No mail goes out from this run; the congratulation mail follows by itself.
+- No copyright notices, reports, note checks or readers' edits were waiting. `reader_backlog.py --unjudged` was empty at the start and at the end. qa source-only was clean, preflight found 0 problems after two story lines and two Warwick texts were fixed, and i18ncheck was clean. city_names.py found no Wikipedia article for Volta Reno.
+
 ## 2026-12-23 reader judge: the test account's Baarn conifer held
 
 - **826d4628, "A tree in Baarn"**, sent from our own test account (data/our-accounts.json, `mine`). Earlier runs left it open, but under the brief a lead with no `hold` is waiting work, so it now has a verdict: held `not_public`. The photograph is taken from an upstairs window across walled back gardens, and the tall conifer stands among private gardens behind houses with no street or path in view. It is test data, so no mail went out. This is the same treatment as this morning's lon_001 test photo.
