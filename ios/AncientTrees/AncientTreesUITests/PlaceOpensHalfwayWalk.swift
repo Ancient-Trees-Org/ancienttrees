@@ -6,6 +6,28 @@ import XCTest
 final class PlaceOpensHalfwayWalk: XCTestCase {
     override func setUpWithError() throws { continueAfterFailure = false }
 
+    /// London searched, then back to yourself: the field and the list are about here again
+    /// (Hidde, 2026-12-23: Baarn on the map with "Santa María del Tule" over it).
+    func testBackToYourselfEndsTheSearch() {
+        let app = XCUIApplication()
+        app.resetAuthorizationStatus(for: .location)
+        app.launchArguments = ["-no-wall", "-signed-in", "-no-cover", "-no-location-ask", "-no-review-prompt", "-no-nudge",
+                               "-tab=0", "-at=52.2121,5.2877", "-open=tree:lon_001"]
+        app.launch()
+        let link = app.buttons.matching(NSPredicate(format: "label ENDSWITH 'London'")).firstMatch
+        XCTAssertTrue(link.waitForExistence(timeout: 30))
+        link.tapWhenSettled()
+        let field = app.buttons["map-search-field"].firstMatch
+        let holds = NSPredicate(format: "label CONTAINS 'London'")
+        XCTAssertEqual(XCTWaiter.wait(for: [expectation(for: holds, evaluatedWith: field)], timeout: 10), .completed, "London is not in the field")
+        let arrow = app.buttons["map-recentre"].firstMatch
+        arrow.tapWhenSettled()
+        let allow = XCUIApplication(bundleIdentifier: "com.apple.springboard").alerts.buttons["Allow While Using App"].firstMatch
+        if allow.waitForExistence(timeout: 4) { allow.tap(); Thread.sleep(forTimeInterval: 1); arrow.tapWhenSettled() }
+        let gone = NSPredicate(format: "NOT (label CONTAINS 'London')")
+        XCTAssertEqual(XCTWaiter.wait(for: [expectation(for: gone, evaluatedWith: field)], timeout: 10), .completed, "the field still says London")
+    }
+
     func testCityAndCountryFromAFullList() {
         for (place, title) in [("London", "city"), ("United Kingdom", "country")] {
             let app = XCUIApplication()

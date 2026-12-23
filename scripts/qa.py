@@ -5135,6 +5135,10 @@ def check_the_save_on_a_photo_is_one_look():
     problems = []
     ios = (ROOT / "ios/AncientTrees/AncientTrees/Screens/SaveHeart.swift").read_text()
     on_photo = ios.split("case .onPhoto:")[-1].split("case .plain:")[0]
+    # The disc is one function, also drawn on the profile's explaining picture (2026-12-23).
+    if "Self.disc(saved:" not in on_photo:
+        problems.append("SaveHeart.swift .onPhoto: does not draw the shared disc")
+    on_photo += ios.split("static func disc(saved:")[-1].split("\n    }\n")[0]
     if "frame(width: %d, height: %d)" % (disc, disc) not in on_photo:
         problems.append("SaveHeart.swift .onPhoto: the disc is not %d points" % disc)
     if ".background(.white, in: .circle)" not in on_photo:
@@ -5153,6 +5157,9 @@ def check_the_save_on_a_photo_is_one_look():
     andr = ROOT / "android/app/src/main/java/app/ancienttrees/ui"
     rows = (andr / "TreeRows.kt").read_text()
     mark = rows.split("fun SaveMark(")[1].split("\n}\n")[0]
+    if "SaveDisc(on)" not in mark:
+        problems.append("TreeRows.kt SaveMark(onPhoto): does not draw the shared disc")
+    mark += rows.split("fun SaveDisc(")[-1].split("\n}\n")[0]
     for need, what in (("Modifier.size(%d.dp)" % disc, "a %d dp disc" % disc),
                        ("background(Color.White, CircleShape)", "a white disc"),
                        ("Modifier.size(%d.dp)" % glyph, "a %d dp glyph" % glyph),

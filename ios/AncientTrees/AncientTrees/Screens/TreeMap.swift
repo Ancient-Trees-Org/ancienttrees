@@ -295,7 +295,10 @@ struct TreeMap: UIViewRepresentable {
         // the app without looking at it, and untestable besides, which is how it
         // went missing on eight screens without a single gate noticing.
         if showsRecentre {
-            let recentre = RecentreButton(map: map, onRefused: onLocationRefused)
+            // GOING BACK TO YOURSELF ENDS A SEARCH TOO, as a finger does (Hidde, 2026-12-23:
+            // Baarn on the map, "Santa María del Tule" in the field, "No trees mapped here yet").
+            let recentre = RecentreButton(map: map, onRefused: onLocationRefused,
+                                          onCentre: { [weak c = context.coordinator] in c?.parent.onUserMove?() })
             recentre.translatesAutoresizingMaskIntoConstraints = false
             container.addSubview(recentre)
             let lift = recentre.bottomAnchor.constraint(equalTo: container.bottomAnchor, constant: -120)
@@ -2699,13 +2702,15 @@ final class RecentreButton: UIButton {
     nonisolated deinit {}  // no MainActor hop on the way out: SheetDragClock in BottomSheet.swift says why
     private weak var map: MLNMapView?
     private let onRefused: (() -> Void)?
+    private let onCentre: (() -> Void)?
     /// Kept alive, because a CLLocationManager released mid-request takes its
     /// question with it and the system never shows the dialog.
     private let asker = CLLocationManager()
 
-    init(map: MLNMapView, onRefused: (() -> Void)? = nil) {
+    init(map: MLNMapView, onRefused: (() -> Void)? = nil, onCentre: (() -> Void)? = nil) {
         self.map = map
         self.onRefused = onRefused
+        self.onCentre = onCentre
         super.init(frame: .zero)
         // Brand.raised, not systemBackground (2026-11-26): at night that is
         // pure black, a black hole on the map. See Brand.raised.
@@ -2756,6 +2761,8 @@ final class RecentreButton: UIButton {
         }
         map.showsUserLocation = true
         map.setUserTrackingMode(.follow, animated: true)
+        // Next tick: the Map tab presses this from inside a view update.
+        DispatchQueue.main.async { [onCentre] in onCentre?() }
         if map.direction != 0 { map.setDirection(0, animated: true) }
     }
 }
