@@ -175,6 +175,11 @@ Hidde: "ik zag best veel rare copy op de website", then "Zet maar live" on the l
 - **Not built yet**: showing it (zooming in), Android, the web, a warning at 70% of Supabase's storage or egress. The warning comes before anybody but us is let in.
 - **Steps**: 1 measure, 2 Hidde's own phone, 3 a small share and a week of numbers (`large_photo` in PostHog: sent, kb), 4 everybody.
 
+## 2026-12-23 reader judge: one more test photograph held, nothing from readers
+
+- Held 97e85b36 (`wrong_tree`): another "Demo" upload from the app's UI-test account for the Totteridge Yew (lon_001), sent from the test phone's Amsterdam point. It shows the same Japanese camphor on a fenced mound as the earlier test sends. Nothing went up and no mail went out.
+- No copyright notices, reports, note checks, reader edits, feedback, tips or mailed words were open. The 12 open leads are our own account's (`mine`) and were left alone. `reader_backlog.py --unjudged` was empty at the start and the end.
+
 ## 2026-12-23 reader judge: nothing from readers
 
 - Nothing from readers waited: no copyright notices, queued photographs, reports, note checks, reader edits, feedback or tips. `reader_backlog.py --unjudged` was empty at the start and the end.
