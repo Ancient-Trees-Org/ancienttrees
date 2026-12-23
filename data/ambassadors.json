@@ -4592,6 +4592,33 @@
         "The Monkey Puzzles of the Cyril Hart Arboretum"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_125cc5de010c1f0e8cc513a9",
+      "place_slug": "melbourne",
+      "place_name": "Melbourne",
+      "date": "2026-12-23",
+      "trees": [
+        "The Finer Holm Oak of Edinburgh Gardens",
+        "The Remnant River Red Gum of Edinburgh Gardens",
+        "The Southern Mahogany of Edinburgh Gardens",
+        "The Gum by the Edinburgh Gardens Skate Bowl",
+        "The Furrowed Giant of Curtain Square"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_cf6da535e398a2e75a957235",
+      "place_slug": "new-york",
+      "place_name": "New York",
+      "date": "2026-12-23",
+      "trees": [
+        "The Clove Lakes Colossus",
+        "The English Elm of Stuyvesant Square",
+        "The Willow Oak of Steinway Street",
+        "The Willow Oak of Clove Lake"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
     }
   ],
   "requested": [
@@ -5966,13 +5993,17 @@
         "akl_007"
       ],
       "since": "2026-11-15",
-      "mailed": [],
-      "owed": {
-        "p_4a3e8be0cafb822ba00b39d3": [
-          "akl_006",
-          "akl_007"
-        ]
-      }
+      "mailed": [
+        {
+          "date": "2026-12-23",
+          "trees": [
+            "akl_006",
+            "akl_007"
+          ],
+          "to": "p_4a3e8be0cafb822ba00b39d3"
+        }
+      ],
+      "owed": {}
     },
     "melbourne": {
       "trees": [
@@ -6950,14 +6981,18 @@
         "kyo_023"
       ],
       "since": "2026-11-27",
-      "mailed": [],
-      "owed": {
-        "p_9f7b25dda38d08dabcad19bf": [
-          "kyo_021",
-          "kyo_022",
-          "kyo_023"
-        ]
-      }
+      "mailed": [
+        {
+          "date": "2026-12-23",
+          "trees": [
+            "kyo_021",
+            "kyo_022",
+            "kyo_023"
+          ],
+          "to": "p_9f7b25dda38d08dabcad19bf"
+        }
+      ],
+      "owed": {}
     },
     "powelltown": {
       "trees": [
@@ -7415,13 +7450,17 @@
         "per_014"
       ],
       "since": "2026-12-14",
-      "mailed": [],
-      "owed": {
-        "p_3d179648f52a09618fc8b912": [
-          "per_013",
-          "per_014"
-        ]
-      }
+      "mailed": [
+        {
+          "date": "2026-12-23",
+          "trees": [
+            "per_013",
+            "per_014"
+          ],
+          "to": "p_3d179648f52a09618fc8b912"
+        }
+      ],
+      "owed": {}
     },
     "franklin-tennessee": {
       "trees": [
