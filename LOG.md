@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-24 reader judge: two ages for the Champernhayes Lane conifers
+
+- **The reader who added the two conifers by Champernhayes Lane (Wootton Fitzpaine) gave each an age of about 180 years**; both pages now carry it as their estimate (wfz_001, wfz_002), and their Pending is cleared (`reader_edits.py --done`).
+- Nothing else waited: no copyright notices, photographs, reports, note checks, feedback, tips or mailed words. The 12 `lead` rows in _sightings.json are our own account's (`mine`) and were left alone as before. `--unjudged` was 0 at the start and the end. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-24 the lead photograph shows the tree, not people
 
 - **The yang na of Chiang Mai (cnx_001) opened with a woman in front of the trunk**; Hidde: "ik vind dat het platform om bomen moet gaan". It now leads with the whole tree. New rule for every photograph: `people_shown`, BRIEF_READER_JUDGE.md, DECISIONS.md, enforced in sightings_publish.py.

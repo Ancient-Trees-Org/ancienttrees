@@ -11,6 +11,10 @@
       "id": "wfz_001",
       "name": "The Big Conifer of Champernhayes Lane",
       "species": "Conifer (Pinophyta)",
+      "age_estimate": "About 180 years, by a reader's estimate",
+      "age_min": 180,
+      "age_max": 180,
+      "age_basis": "source",
       "location": {
         "address": "Woodland by Champernhayes Lane, Penn, near Wootton Fitzpaine, Dorset",
         "latitude": 50.77078511,
@@ -34,7 +38,7 @@
         "note": "The pin marks where a reader stood to photograph this tree (the phone's own fix); the photograph was checked to show it."
       },
       "curation_status": "flagged",
-      "verify_notes": "2026-12-24 reader judge: sent by a reader (39f14880-0a73-47f5-89f8-06803d386437, through the app, the phone's own fix). Photograph viewed: a tall single-stemmed conifer from the bracken at its foot, a straight dark trunk rising through tiers of long level branches into a high crown of soft, drooping sprays, other conifers and rhododendron around it in a wood, overcast winter daylight, colour. Published under the closed list for a reader's tree. The reader's own figures: name and species 'Black Pine', girth 300 cm, note 'very big!'. Species left open: the crown in the photograph is of soft, flat, drooping sprays, which reads more like a Douglas fir or a hemlock than the stiff needle tufts of a black pine, so the page names no species until a reader settles it. Place from OpenStreetMap (Champernhayes Lane, Penn, Wootton Fitzpaine). Girth is the visitor's.",
+      "verify_notes": "2026-12-24 reader judge: sent by a reader (39f14880-0a73-47f5-89f8-06803d386437, through the app, the phone's own fix). Photograph viewed: a tall single-stemmed conifer from the bracken at its foot, a straight dark trunk rising through tiers of long level branches into a high crown of soft, drooping sprays, other conifers and rhododendron around it in a wood, overcast winter daylight, colour. Published under the closed list for a reader's tree. The reader's own figures: name and species 'Black Pine', girth 300 cm, note 'very big!'. Species left open: the crown in the photograph is of soft, flat, drooping sprays, which reads more like a Douglas fir or a hemlock than the stiff needle tufts of a black pine, so the page names no species until a reader settles it. Place from OpenStreetMap (Champernhayes Lane, Penn, Wootton Fitzpaine). Girth is the visitor's. 2026-12-24 reader judge: the reader who added it edited its age to about 180 years; on the page as their estimate.",
       "photo": {
         "url": "https://ancienttrees.app/photos/wfz_001-big-conifer-of-champernhayes-lane.jpg",
         "taken_month": 12,
@@ -54,6 +58,10 @@
       "id": "wfz_002",
       "name": "The Red-Barked Conifer of Champernhayes Lane",
       "species": "Conifer (Pinophyta)",
+      "age_estimate": "About 180 years, by a reader's estimate",
+      "age_min": 180,
+      "age_max": 180,
+      "age_basis": "source",
       "location": {
         "address": "Woodland by Champernhayes Lane, Penn, near Wootton Fitzpaine, Dorset",
         "latitude": 50.77141005,
@@ -77,7 +85,7 @@
         "note": "The phone's own fix where the reader photographed the trunk from its foot."
       },
       "curation_status": "flagged",
-      "verify_notes": "2026-12-24 reader judge: sent by a reader (3f521370-f6ad-42f2-b583-7c4892a7acaa, through the app, the phone's own fix). Photograph viewed: looking up a single straight conifer trunk from its foot, thick reddish-brown bark in scaly plates, long branches of soft drooping sprays above, birches and other conifers of the wood around it, overcast winter daylight, colour. Published under the closed list for a reader's tree. The reader's own figures: name and species 'Black Pine', girth 300 cm. The same account sent wfz_001 the same day with the same name and girth, its fix about 70 m to the south. wfz_001's photograph is a silhouette from the bracken that shows no bark, so the trunks cannot be compared; with an exact fix and nothing that proves them one tree, this goes live as its own tree (Hidde, 2026-12-24, BRIEF_READER_JUDGE.md 'Doubt is no hold either') and the reader is asked. If it proves to be the same trunk, fold it into wfz_001 (retire.py --reason 'duplicate of wfz_001', photo into the strip). Species left open: plated reddish bark and soft drooping sprays do not read as a black pine; a spruce, hemlock or Douglas fir is likelier. Girth is the visitor's.",
+      "verify_notes": "2026-12-24 reader judge: sent by a reader (3f521370-f6ad-42f2-b583-7c4892a7acaa, through the app, the phone's own fix). Photograph viewed: looking up a single straight conifer trunk from its foot, thick reddish-brown bark in scaly plates, long branches of soft drooping sprays above, birches and other conifers of the wood around it, overcast winter daylight, colour. Published under the closed list for a reader's tree. The reader's own figures: name and species 'Black Pine', girth 300 cm. The same account sent wfz_001 the same day with the same name and girth, its fix about 70 m to the south. wfz_001's photograph is a silhouette from the bracken that shows no bark, so the trunks cannot be compared; with an exact fix and nothing that proves them one tree, this goes live as its own tree (Hidde, 2026-12-24, BRIEF_READER_JUDGE.md 'Doubt is no hold either') and the reader is asked. If it proves to be the same trunk, fold it into wfz_001 (retire.py --reason 'duplicate of wfz_001', photo into the strip). Species left open: plated reddish bark and soft drooping sprays do not read as a black pine; a spruce, hemlock or Douglas fir is likelier. Girth is the visitor's. 2026-12-24 reader judge: the reader who added it edited its age to about 180 years; on the page as their estimate.",
       "photo": {
         "url": "https://ancienttrees.app/photos/wfz_002-red-barked-conifer-of-champernhayes-lane.jpg",
         "taken_month": 12,
