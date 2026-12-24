@@ -1401,6 +1401,12 @@ def main():
                 f.write(page)
         except OSError as e:
             print("could not write %s (%s)" % (folder, e))
+    # The press map beside it (Hidde, 2026-12-24); a failure never costs him the digest.
+    try:
+        import press_map
+        press_map.write()
+    except Exception as e:  # noqa: BLE001
+        print("press map: %s" % str(e)[:120])
     if digest_state.done(token, looked.number(now), day):
         print("digest page: up to date")
     else:

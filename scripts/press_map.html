@@ -1,0 +1,134 @@
+<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Perskaart</title>
+<!-- Template for scripts/press_map.py. The map's shapes (Natural Earth, US Census) and d3 load from jsDelivr; nothing of ours is sent there. -->
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<style>
+*{box-sizing:border-box}
+body{font:15px/1.5 -apple-system,system-ui,sans-serif;max-width:1240px;margin:0 auto;padding:16px 20px 60px;color:#1d2a1f;background:#fbfbf8}
+h1{font-size:22px;margin:8px 0 2px}h2{font-size:18px;margin:0}h3{font-size:14px;margin:20px 0 6px}
+.muted{color:#5d6457;font-size:13px}p{margin:6px 0}a{color:#3d6b35}
+.bar{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;margin:16px 0 8px}
+.seg{display:inline-flex;border:1px solid #d5d6cc;border-radius:9px;overflow:hidden;background:#fff}
+.seg button{font:inherit;font-size:13.5px;padding:6px 12px;border:0;border-right:1px solid #e3e3dc;background:none;color:#1d2a1f;cursor:pointer}
+.seg button:last-child{border:0}.seg button[aria-pressed=true]{background:#2f5b2b;color:#fff}
+button:focus-visible,tr:focus-visible,summary:focus-visible,path:focus-visible{outline:2px solid #1d2a1f;outline-offset:1px}
+.wrap{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:20px;align-items:start}
+.map{background:#fff;border:1px solid #ecebe4;border-radius:14px;padding:8px}
+.map svg{display:block;width:100%;height:auto}
+.land{stroke:#fff;stroke-width:.7}.hit{cursor:pointer}.hit:hover{stroke:#1d2a1f;stroke-width:1.2}.sel{stroke:#1d2a1f!important;stroke-width:2!important}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;padding:6px 8px 4px;font-size:12.5px;color:#5d6457}
+.legend span{display:inline-flex;align-items:center;gap:6px}.legend i{width:18px;height:12px;border-radius:3px;display:inline-block}
+.panel{background:#fff;border:1px solid #ecebe4;border-radius:14px;padding:16px 18px;position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto}
+.tag{display:inline-block;font-size:12.5px;font-weight:600;border-radius:7px;padding:2px 9px;background:#eef0e8;margin:4px 0}
+.step{padding:10px 0;border-top:1px solid #ecebe4}.step b{font-weight:600}
+.step .n{float:right;font-size:13px;color:#5d6457}
+.meter{display:flex;gap:2px;height:8px;border-radius:4px;background:#ecebe4;overflow:hidden;margin:6px 0 4px}.meter i{display:block;background:#2f5b2b}.meter i+i{background:#a3c78f}
+.chips{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}.chip{font-size:12.5px;border-radius:7px;padding:1px 8px;border:1px solid #d5d6cc}
+.chip.gemaild{background:#2f5b2b;border-color:#2f5b2b;color:#fff}.chip.klaar{background:#d5e6ca;border-color:#d5e6ca}.chip.ontbreekt{border-style:dashed;color:#5d6457}
+details{border-top:1px solid #ecebe4;padding:8px 0}summary{cursor:pointer;font-weight:600}
+ul{list-style:none;padding:0;margin:6px 0}li{padding:4px 0;font-size:13.5px;border-bottom:1px solid #f3f2ec;display:flex;gap:10px;justify-content:space-between}li span:last-child{color:#5d6457;white-space:nowrap;font-size:12.5px}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13.5px;margin-top:8px}
+th,td{text-align:left;padding:6px 10px;border-bottom:1px solid #e3e3dc;white-space:nowrap}th{background:#eef0e8;font-weight:600}
+td.r,th.r{text-align:right;font-variant-numeric:tabular-nums}tbody tr{cursor:pointer}tbody tr:hover{background:#f2f4ec}
+.sw{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:8px;vertical-align:-1px}
+#tip{position:fixed;pointer-events:none;background:#1d2a1f;color:#fff;border-radius:8px;padding:7px 10px;font-size:13px;line-height:1.4;max-width:270px;z-index:9}#tip[hidden]{display:none}
+.btn{display:inline-block;font:inherit;font-size:13.5px;border:1px solid #d5d6cc;border-radius:9px;background:#fff;color:#1d2a1f;padding:5px 12px;cursor:pointer;text-decoration:none;white-space:nowrap}.btn.main{background:#2f5b2b;border-color:#2f5b2b;color:#fff}
+#land{font:inherit;font-size:13.5px;padding:6px 10px;border:1px solid #d5d6cc;border-radius:9px;background:#fff}
+#people{max-width:860px}li.pp{align-items:center;padding:10px 0;font-size:15px}li.pp span:last-child{white-space:normal}li.pp .acts{display:flex;gap:8px;flex-shrink:0}[hidden]{display:none!important}
+@media(max-width:600px){li.pp{flex-wrap:wrap}}
+@media(max-width:900px){.wrap{grid-template-columns:minmax(0,1fr)}.panel{position:static;max-height:none}}
+</style></head><body>
+<h1>Perskaart</h1><p class="muted" id="sub"></p>
+<div class="bar"><div class="seg" id="pages" role="group" aria-label="Pagina"></div></div>
+<section id="people" hidden></section>
+<div id="mapPage"><div class="bar"><div class="seg" id="views" role="group" aria-label="Gebied"></div><div class="seg" id="modes" role="group" aria-label="Kleur"></div></div>
+<div class="wrap"><div><div class="map"><div id="map"></div><div class="legend" id="legend"></div></div>
+<div id="tables"></div></div>
+<aside class="panel" id="panel" aria-live="polite"></aside></div></div><div id="tip" hidden></div>
+<script>
+const D=/*DATA*/null;
+const NL={US:'Verenigde Staten',GB:'Verenigd Koninkrijk',IT:'Italië',AU:'Australië',CA:'Canada',DE:'Duitsland',NL:'Nederland',FR:'Frankrijk',ES:'Spanje',BE:'België',CH:'Zwitserland',DK:'Denemarken',IE:'Ierland',SE:'Zweden',NZ:'Nieuw-Zeeland',NO:'Noorwegen',AT:'Oostenrijk',PL:'Polen',LU:'Luxemburg',CZ:'Tsjechië',HU:'Hongarije',GR:'Griekenland',SI:'Slovenië',HR:'Kroatië',IS:'IJsland',ZA:'Zuid-Afrika',IL:'Israël',KR:'Zuid-Korea',BR:'Brazilië',AR:'Argentinië',TR:'Turkije',RO:'Roemenië',SK:'Slowakije',LT:'Litouwen',LV:'Letland',EE:'Estland',BG:'Bulgarije',RS:'Servië',HK:'Hongkong',MY:'Maleisië',ID:'Indonesië',PH:'Filipijnen',CL:'Chili',UA:'Oekraïne'};
+const nl=m=>NL[m.id]||m.name;
+const RAMP=['#dcebd2','#b3d29f','#80b069','#4b853e','#205420'],GREY='#e6e6e0',SAND='#d9c9a0';
+const STATUS={versturen:'Kans, mails staan klaar',lijst:'Kans, lijst nog maken',gedaan:'Gedaan',archief:'Archief'};
+const step=(v,cuts)=>v<=0?GREY:RAMP[cuts.filter(c=>v>=c).length];
+const MODES={
+ now:{name:'Kansen',col:m=>m.status==='gedaan'?SAND:step(m.now,[18,30,40,50]),lab:['Kleine kans','Grote kans'],tip:m=>STATUS[m.status]},
+ interest:{name:'Interessant',col:m=>m.interest<25?GREY:step(m.interest,[35,45,58,70]),lab:['Kleine markt','Grote markt'],tip:m=>'Markt '+m.interest+' van 100'},
+ trees:{name:'Bomen',col:m=>step(m.trees/m.goal.trees,[.5,.8,1,2]),lab:['Weinig voor dit land','Ruim genoeg'],tip:m=>m.trees+' bomen, ongeveer '+m.goal.trees+' nodig'},
+ mailed:{name:'Benaderd',col:m=>step(m.mailed,[5,12,22,35]),lab:['1 mail','35 of meer'],tip:m=>m.mailed+' gemaild, '+m.ready+' klaar'}};
+let view='world',mode='now',sel='US',geo=null;
+const by=new Map(D.markets.map(m=>[m.id,m])),byName=new Map(D.markets.map(m=>[(m.state?'S:':'')+m.name,m]));
+// The country counts its states too: the United States is national titles plus every state.
+const ALIAS={'United States of America':'United States'};
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const $=id=>document.getElementById(id);
+const sum=(k)=>D.markets.reduce((a,m)=>a+m[k],0);
+const dag=d=>d?new Date(d+'T12:00').toLocaleDateString('nl-NL',{day:'numeric',month:'short'}):'';
+$('sub').textContent=`${sum('mailed')} mensen en redacties gemaild, ${sum('ready')} mails klaar.`+(D.quiet?` Persmail ligt stil tot ${dag(D.quiet)}.`:'')+` Bijgewerkt ${dag(D.built.slice(0,10))} ${D.built.slice(11)}.`;
+function seg(el,opts,get,set,then=draw){el.innerHTML='';for(const [k,n] of opts){const b=document.createElement('button');b.textContent=n;b.setAttribute('aria-pressed',get()===k);b.onclick=()=>{set(k);then()};el.append(b)}}
+function shown(){return D.markets.filter(m=>view==='us'?m.state||m.id==='US':!m.state)}
+function pick(id){sel=id;panel();marks();if(innerWidth<900)$('panel').scrollIntoView({behavior:'smooth'})}
+function marks(){d3.selectAll('.hit').classed('sel',function(){return this.dataset.id===sel}).filter(function(){return this.dataset.id===sel&&this.tagName==='path'}).raise();d3.selectAll('circle.hit').raise()}
+function hover(s){s.on('mousemove',function(e){const m=by.get(this.dataset.id),t=$('tip');t.innerHTML='<b>'+esc(nl(m))+'</b><br>'+esc(MODES[mode].tip(m));t.hidden=false;t.style.left=Math.min(e.clientX+14,innerWidth-t.offsetWidth-8)+'px';t.style.top=(e.clientY+16)+'px'}).on('mouseleave',()=>$('tip').hidden=true)
+ .on('click',function(){pick(this.dataset.id)}).on('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(this.dataset.id)}}).attr('tabindex',0).attr('role','button').attr('aria-label',function(){const m=by.get(this.dataset.id);return nl(m)+', '+MODES[mode].tip(m)})}
+function map(){const box=$('map');box.innerHTML='';
+ if(!geo){box.innerHTML='<p class="muted" style="padding:20px">De kaart kon niet laden (geen internet?). De lijst hieronder werkt wel.</p>';return}
+ const W=960,H=view==='us'?560:view==='eu'?700:480,svg=d3.select(box).append('svg').attr('viewBox',`0 0 ${W} ${H}`);
+ const us=view==='us',fs=(us?geo.us:geo.world).features.filter(f=>f.properties.name!=='Antarctica');
+ const proj=us?d3.geoAlbersUsa().fitSize([W,H],geo.us):view==='eu'?d3.geoConicConformal().rotate([-12,0]).center([0,52]).parallels([40,62]).scale(1010).translate([W/2-20,H/2+15]).clipExtent([[0,0],[W,H]]):d3.geoNaturalEarth1().fitSize([W,H],{type:'FeatureCollection',features:fs});
+ const path=d3.geoPath(proj),mk=f=>byName.get((us?'S:':'')+(ALIAS[f.properties.name]||f.properties.name)),fill=f=>{const m=mk(f);return m?MODES[mode].col(m):GREY};
+ const g=svg.append('g');
+ const p=g.selectAll('path').data(fs).join('path').attr('class',f=>'land'+(mk(f)?' hit':'')).attr('d',path).attr('fill',fill);
+ p.filter(mk).each(function(f){this.dataset.id=mk(f).id}).call(hover);
+ const small=fs.filter(f=>{const m=mk(f);if(!m||(!m.machine&&!m.mailed))return false;const a=path.area(f);return a>0&&a<(us?90:45)});
+ g.selectAll('circle').data(small).join('circle').attr('class','land hit').attr('cx',f=>path.centroid(f)[0]).attr('cy',f=>path.centroid(f)[1]).attr('r',6).attr('fill',fill).each(function(f){this.dataset.id=mk(f).id}).call(hover);
+ marks()}
+function legend(){const M=MODES[mode];$('legend').innerHTML=`<span>${M.lab[0]}</span><span style="gap:2px">${RAMP.map(c=>`<i style="background:${c}"></i>`).join('')}</span><span>${M.lab[1]}</span><span><i style="background:${GREY}"></i>${mode==='mailed'?'Niemand':mode==='trees'?'Geen bomen':mode==='interest'?'Te klein':'Archief'}</span>`+(mode==='now'?`<span><i style="background:${SAND}"></i>Gedaan</span>`:'')}
+function table(){const all=shown(),row=m=>{const s=m.steps;return `<tr tabindex="0" data-id="${m.id}"><td><i class="sw" style="background:${MODES.now.col(m)}"></i>${esc(m.id==='US'&&view==='us'?'Landelijke titels':nl(m))}</td><td class="r">${m.mailed} van ${m.goal.mails}</td><td class="r">${m.ready}</td><td class="r">${s.bigTotal?s.big[0]+' van '+s.bigTotal:''}</td><td class="r">${s.people[0]}</td><td class="r">${s.linkedin[0]}</td><td class="r">${m.trees}</td></tr>`},
+ tab=l=>`<div class="scroll"><table><thead><tr><th>Land</th><th class="r">Gemaild</th><th class="r">Klaar</th><th class="r">Grote titels</th><th class="r">Journalisten</th><th class="r">LinkedIn</th><th class="r">Bomen</th></tr></thead><tbody>${l.map(row).join('')}</tbody></table></div>`,
+ kans=all.filter(m=>m.status==='versturen'||m.status==='lijst'),done=all.filter(m=>m.status==='gedaan'),arch=all.filter(m=>m.status==='archief');
+ $('tables').innerHTML=`<h3>Kansen (${kans.length})</h3>${tab(kans)}<h3>Gedaan (${done.length})</h3>${tab(done)}<details style="margin-top:20px"><summary>Archief (${arch.length})</summary>${tab(arch)}</details>`;
+ for(const r of $('tables').querySelectorAll('tbody tr')){r.onclick=()=>pick(r.dataset.id);r.onkeydown=e=>{if(e.key==='Enter')pick(r.dataset.id)}}}
+function meter(a,b,goal){const g=Math.max(goal,a+b,1);return `<div class="meter"><i style="width:${100*a/g}%"></i><i style="width:${100*b/g}%"></i></div>`}
+function panel(){const m=by.get(sel),s=m.steps,g=m.goal,who=(l)=>m.contacts.filter(c=>l.includes(c.layer));
+ const li=c=>`<li><span>${c.name?'<b>'+esc(c.name.replace(/ \(.*/,''))+'</b>, ':''}${esc(c.outlet)}</span><span>${c.state==='klaar'?'klaar':dag(c.date)}${c.answer?', '+c.answer:''}</span></li>`;
+ const lst=(t,l)=>{const r=who(l);return r.length?`<details><summary>${t} (${r.length})</summary><ul>${r.map(li).join('')}</ul></details>`:''};
+ const states=m.id==='US'?D.markets.filter(x=>x.state):[];
+ $('panel').innerHTML=`<h2>${esc(nl(m))}</h2><span class="tag">${STATUS[m.status]}</span><p>${esc(m.why)}</p>
+ ${m.id==='US'?`<p class="muted">Dit zijn de landelijke titels. De staten samen: ${states.reduce((a,x)=>a+x.mailed,0)} gemaild, ${states.reduce((a,x)=>a+x.ready,0)} klaar.</p>${view==='us'?'':'<p><button class="btn" id="toUs">Bekijk per staat</button></p>'}`:''}
+ ${m.published.length?`<div class="step"><b>Verschenen of gesproken</b><ul>${m.published.map(p=>`<li><span>${esc(p.outlet)}, ${esc(p.what)}</span><span>${dag(p.date)}</span></li>`).join('')}</ul></div>`:''}
+ <div class="step"><b>1. Grote titels</b><span class="n">${s.bigTotal?`${s.big[0]} van ${s.bigTotal} gemaild, ${s.big[1]} klaar`:'nog geen lijst'}</span>${meter(...s.big,s.bigTotal)}<div class="chips">${m.titles.map(t=>`<span class="chip ${t.state}" title="${t.state}">${esc(t.name)}</span>`).join('')}</div>${m.titles.length?'<p class="muted">Donker is gemaild, licht staat klaar, gestippeld ontbreekt.</p>':''}</div>
+ <div class="step"><b>2. Journalisten</b><span class="n">${s.people[0]} gemaild, ${s.people[1]} klaar</span>${meter(...s.people,g.people)}</div>
+ <div class="step"><b>3. LinkedIn</b><span class="n">${s.linkedin[0]} benaderd</span>${meter(s.linkedin[0],0,Math.max(1,Math.min(g.people,s.linkedin[0]+s.linkedin[1]+s.linkedin[2])))}${m.linkedin.length?`<button class="btn" id="toLi">${s.linkedin[1]?s.linkedin[1]+' nu te benaderen':'Bekijk de namen'}</button>`:''}</div>
+ <div class="step"><b>4. Regionaal en bladen</b><span class="n">${s.regional[0]} gemaild, ${s.regional[1]} klaar</span>${meter(...s.regional,g.regional)}</div>
+ <div class="step"><b>Bomen</b><span class="n">${m.trees}, waarvan ${m.photos} met foto</span>${meter(m.trees,0,g.trees)}<p class="muted">Ongeveer ${g.trees} nodig. ${m.phones} nieuwe telefoons in 30 dagen.</p></div>
+ ${lst('Grote titels',['groot'])}${lst('Journalisten',['journalist'])}${lst('Regionaal en bladen',['regionaal','blad'])}
+`;
+ $('panel').scrollTop=0;const b=$('toUs');if(b)b.onclick=()=>{view='us';draw()};const l=$('toLi');if(l)l.onclick=()=>{land=sel;when=s.linkedin[1]?'nu':m.linkedin.some(p=>p.when==='mail')?'mail':'gedaan';go('linkedin')}}
+// LinkedIn: whom to write now, whom after their mail, whom he wrote already. He reports in the chat.
+let page='map',land='',when='nu';
+const WHEN={nu:'Nu te benaderen',mail:'Eerst de mail',gedaan:'Al contact'};
+function go(p){page=p;history.replaceState(null,'',p==='linkedin'?'#linkedin':location.pathname);nav();scrollTo(0,0)}
+function nav(){seg($('pages'),[['map','Kaart'],['linkedin','LinkedIn']],()=>page,p=>{page=p;land='';go(p)});$('mapPage').hidden=page!=='map';$('people').hidden=page!=='linkedin';if(page==='linkedin')people()}
+const label=m=>m.id==='US'?'Verenigde Staten, landelijk':nl(m);
+function people(){const act=D.markets.filter(m=>m.linkedin.length&&(m.status!=='archief'||m.id===land)).sort((a,b)=>b.interest-a.interest);
+ const n=w=>act.filter(m=>!land||m.id===land).reduce((a,m)=>a+m.linkedin.filter(p=>p.when===w).length,0);
+ const row=p=>{const sub=[p.outlet,p.about].filter(Boolean).join(', '),st=p.when==='gedaan'?(p.state==='open'?'antwoordde per mail':p.state+' '+dag(p.date)):p.mailed?'gemaild '+dag(p.mailed):'';
+  return `<li class="pp"><span><b>${esc(p.name)}</b><br><span class="muted">${esc(sub)}${st?' · '+st:''}${p.doubt?' · <b>check of dit de juiste persoon is</b>':''}</span></span><span class="acts">${p.note&&p.when!=='gedaan'?`<button class="btn" data-note="${esc(p.note)}">Kopieer bericht</button>`:''}<a class="btn${p.profile?' main':''}" href="${esc(p.url)}" target="_blank" rel="noreferrer">${p.profile?'Open profiel':'Zoek op LinkedIn'}</a></span></li>`};
+ const groups=act.filter(m=>!land||m.id===land).map(m=>[m,m.linkedin.filter(p=>p.when===when)]).filter(g=>g[1].length);
+ $('people').innerHTML=`<div class="bar"><div class="seg" id="whens" role="group" aria-label="Wanneer"></div><select id="land" aria-label="Land"><option value="">Alle landen</option>${act.map(m=>`<option value="${m.id}"${m.id===land?' selected':''}>${esc(label(m))}</option>`).join('')}</select></div>`+
+  (groups.map(([m,ps])=>{const a=ps.filter(p=>p.profile),z=ps.filter(p=>!p.profile);return `<h3>${esc(label(m))} (${ps.length})</h3><ul>${a.map(row).join('')}</ul>${z.length?(a.length?`<details><summary>Zonder gevonden profiel (${z.length})</summary><ul>${z.map(row).join('')}</ul></details>`:`<ul>${z.map(row).join('')}</ul>`):''}`}).join('')||'<p class="muted">Niemand.</p>');
+ seg($('whens'),Object.entries(WHEN).map(([k,v])=>[k,v+' ('+n(k)+')']),()=>when,k=>when=k,people);
+ $('land').onchange=e=>{land=e.target.value;people()};
+ for(const b of $('people').querySelectorAll('[data-note]'))b.onclick=()=>navigator.clipboard.writeText(b.dataset.note).then(()=>{b.textContent='Gekopieerd';setTimeout(()=>b.textContent='Kopieer bericht',1800)})}
+function draw(){seg($('views'),[['world','Wereld'],['eu','Europa'],['us','Verenigde Staten']],()=>view,v=>{view=v;if(v==='us'&&!by.get(sel).state)sel='US';if(v!=='us'&&by.get(sel).state)sel='US'});
+ seg($('modes'),Object.entries(MODES).map(([k,m])=>[k,m.name]),()=>mode,v=>mode=v);map();legend();table();panel()}
+if(location.hash==='#linkedin')page='linkedin';
+nav();draw();
+const J=u=>fetch('https://cdn.jsdelivr.net/npm/'+u).then(r=>{if(!r.ok)throw 0;return r.json()});
+Promise.all([J('world-atlas@2.0.2/countries-50m.json'),J('us-atlas@3.0.1/states-10m.json')]).then(([w,u])=>{geo={world:topojson.feature(w,w.objects.countries),us:topojson.feature(u,u.objects.states)};
+ const fr=geo.world.features.find(f=>f.properties.name==='France');fr.geometry.coordinates=fr.geometry.coordinates.filter(c=>{const p=c[0][0];return p[0]>-10&&p[0]<12&&p[1]>40});
+ const n=new Set(geo.world.features.map(f=>ALIAS[f.properties.name]||f.properties.name));const miss=D.markets.filter(m=>!m.state&&!n.has(m.name)).map(m=>m.name);if(miss.length)console.warn('no shape for',miss.join(', '));draw()}).catch(e=>console.error('map shapes',e));
+</script></body></html>

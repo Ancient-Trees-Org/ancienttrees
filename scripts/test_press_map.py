@@ -1,0 +1,43 @@
+"""press_map.py: the title match, the interest score and the tree goal. No network, no private files."""
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import press_map as x  # noqa: E402
+
+
+def row(outlet, to="a@example.com"):
+    return {"outlet": outlet, "to": to}
+
+
+def main():
+    ind = ["irish independent", "independent.ie"]
+    assert x.is_title(row("Irish Independent (somebody)"), ind)
+    assert x.is_title(row("News", "a@news.independent.ie"), ind)
+    assert not x.is_title(row("Offaly Independent", "a@offalyindependent.ie"), ind)
+    assert not x.is_title(row("freelance (Der Spiegel)"), ["der spiegel"])
+    assert not x.is_title(row("Der Tagesspiegel", "a@tagesspiegel.de"), ["spiegel.de"])
+    assert x.interest("US", 335, 300) > x.interest("FR", 68, 70) > x.interest("LU", 0.67, 3)
+    assert x.interest("IN", 1450, 40) < x.interest("XX", 1450, 40)
+    assert x.tree_goal(0.6) == 20 and x.tree_goal(335) == 100
+    assert x.mail_goal(0.6) == 10 and x.mail_goal(124) == 55 and x.mail_goal(1450) == 60
+    # LinkedIn: mail first, then a week, then him; each person once.
+    x.pm.linkedin_log = lambda: {"people": {"Done": {"sent": "2026-12-08", "market": "NL"}}}
+    x.pm.linkedin_people = lambda: [{"country": "GB", "name": "No Mail", "linkedin_url": "https://l/in/a"},
+                                    {"country": "CA", "name": "Said No"}]
+    x.pm.today = lambda: "2026-12-24"
+    x.refused = lambda: {"no@paper.com"}
+    r = {"to": "", "answer": "", "url": None, "note": None, "outlet": "Paper"}
+    got = x.linkedin({"GB": [dict(r, name="Old", state="gemaild", date="2026-12-10"),
+                             dict(r, name="Fresh", state="gemaild", date="2026-12-21"),
+                             dict(r, name="Held", state="klaar", date=""),
+                             dict(r, name=None, to="no@paper.com", outlet="Paper, Said No", state="gemaild",
+                                  date="2026-12-03"),
+                             dict(r, name="No Mail", state="klaar", date="")]})
+    when = {p["name"]: p["when"] for people in got.values() for p in people}
+    assert when == {"Old": "nu", "Fresh": "mail", "Held": "mail", "No Mail": "mail", "Done": "gedaan"}, when
+    print("press map: ok")
+
+
+if __name__ == "__main__":
+    main()

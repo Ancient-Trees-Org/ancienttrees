@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-24 the press map
+
+- **A world map of the press rounds** for Hidde (`scripts/press_map.py`, http://127.0.0.1:8766/press.html, local only). His rules: green is a chance, a market worth it where we have not mailed enough yet; sand is done, mailed enough for its size (Japan); grey is the archive, too few trees or no market for us, and a country leaves it by itself once it has the trees. A click opens his four steps (big titles, journalists, LinkedIn, regional). Rebuilt with every digest and after `press_markets.py --done` and `--linkedin`. The mail goals, tree goals and big titles (data/press-big-titles.json) are Claude's first numbers, for Hidde to correct.
+- **A LinkedIn list beside it** (press.html#linkedin): whom he can write now (no mail address, or a week without an answer), with the message to copy and the profile; the rest waits for their mail. Who asked for no more mail is left out.
+- **Counts repaired**: 140 of 568 press mails belonged to no market, ten US papers counted as British (both in data/outreach-press-tags.json, private), Czechia read 0 trees instead of 71, and Hidde's 15 LinkedIn messages were in no count (drafts/linkedin-log.json, private).
+- **What it shows**: no national daily in Japan was mailed in 71 mails, and none of Le Monde, Le Figaro or Libération is mailed or on a list. The big titles refuse the night task's fetches ("Could not read" in the previews), so it fills up with smaller ones.
+
 ## 2026-12-24 the apps in Korean, and a press round for Korea
 
 - **Both apps speak Korean** (Hidde: "korea ook aanzetten ... koreaanse taal ... voor de app"): every string on iPhone and Android, the iPhone's permission questions, tree kinds for about 84 in 100 trees (`data/species-names-hand.json` holds the ones Wikipedia lacks), the titles of our twelve Korean trees, and places findable by their Korean name (서울, 파리). It reaches people with the next version of each app. The website stays at seven languages.

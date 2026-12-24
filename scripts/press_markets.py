@@ -41,6 +41,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FILE = os.path.join(ROOT, "data", "press-markets.json")
 LINKEDIN_LOG = os.path.join(ROOT, "drafts", "linkedin-log.json")   # private (names of journalists)
 BATCHES = os.path.join(ROOT, "drafts", "batches")
+TAGS = os.path.join(ROOT, "data", "outreach-press-tags.json")      # private (addresses)
+_TAGS = None
+TREE_COUNTRY = {"Czechia": "Czech Republic"}   # the market's name where data/cities spells it differently
 
 TREES_MIN = 20        # fewer tree pages than this: the market waits for trees first (Canada, 2026-12-11)
 RESOURCE_DAYS = 60    # a market sourced before comes back after this many days
@@ -183,9 +186,24 @@ TLD = {"nl": "NL", "uk": "GB", "de": "DE", "fr": "FR", "es": "ES", "pt": "PT", "
        "lu": "LU", "jp": "JP", "nz": "NZ", "pl": "PL", "fi": "FI", "cz": "CZ", "gr": "GR", "si": "SI"}
 
 
+def tags():
+    """address -> {market, person}: lists made before batches carried a market (2026-12-24: 140 of
+    568 press mails, the Washington Post and CNN among them, counted for no market at all)."""
+    try:
+        return json.load(open(TAGS, encoding="utf-8"))["tags"]
+    except (OSError, ValueError, KeyError):
+        return {}
+
+
 def market_of_row(r, idx, names):
-    """A press send-log row's market: its batch file's, else the row's country, else the address's domain."""
+    """A press send-log row's market: its tag, else its batch file's, else the row's country, else the
+    address's domain."""
+    global _TAGS
+    if _TAGS is None:
+        _TAGS = tags()
     to = (r.get("to") or "").lower()
+    if (_TAGS.get(to) or {}).get("market"):
+        return _TAGS[to]["market"]
     if to in idx and idx[to][0]:
         return idx[to][0]
     if r.get("country") in names:
@@ -225,7 +243,7 @@ def refresh(doc):
     names = {mk["name"]: mk["id"] for mk in doc["markets"] if mk["kind"] == "country"}
     for mk in doc["markets"]:
         mid = mk["id"]
-        mk["tree_pages"] = pages.get(mk["name"] if "-" not in mid else mid, 0) if mid != "US" else 0
+        mk["tree_pages"] = pages.get(TREE_COUNTRY.get(mk["name"], mk["name"]) if "-" not in mid else mid, 0) if mid != "US" else 0
         mk["phones_30d"] = phones.get(mid, 0)
         mk["web_30d"] = web.get(mid, 0)
         mine = [r for r in sent if market_of_row(r, idx, names) == mid]
@@ -304,10 +322,28 @@ def linkedin_log():
                         "(press_markets.py --linkedin). Private: synced by private_store.py.", "people": {}}
 
 
+def linkedin_people():
+    """The people found for LinkedIn only (data/outreach-linkedin-press.json, private)."""
+    try:
+        return json.load(open(os.path.join(ROOT, "data", "outreach-linkedin-press.json"), encoding="utf-8"))["people"]
+    except (OSError, ValueError, KeyError):
+        return []
+
+
 def linkedin_set(name, state):
     log = linkedin_log()
     p = log["people"].setdefault(name, {})
     p[state] = today()
+    if not p.get("market"):
+        for _to, (mid, _b, m) in batch_index().items():
+            if m.get("name") == name:
+                p.update(market=mid, outlet=m.get("outlet"))
+                break
+        else:
+            for x in linkedin_people():
+                if x.get("name") == name:
+                    p.update(market=x.get("country"), outlet=x.get("outlet"))
+                    break
     os.makedirs(os.path.dirname(LINKEDIN_LOG), exist_ok=True)
     json.dump(log, open(LINKEDIN_LOG, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     return p
@@ -373,17 +409,19 @@ def linkedin_due(day=None):
 def score():
     """Per market and per route: mails, human replies; LinkedIn sent and answered."""
     idx, answered = batch_index(), replies()
-    table = {}
+    table, tag = {}, tags()
+    markets = {mk["name"]: mk["id"] for mk in load()["markets"] if mk["kind"] == "country"}
     for r in press_rows():
         to = (r.get("to") or "").lower()
-        mid, _b, m = idx.get(to, (None, None, {}))
-        route = "named mail" if m.get("name") else "desk"
+        m = idx.get(to, (None, None, {}))[2]
+        mid = market_of_row(r, idx, markets)
+        route = "named mail" if m.get("name") or (tag.get(to) or {}).get("person") else "desk"
         row = table.setdefault(mid or "?", {"desk": [0, 0], "named mail": [0, 0], "linkedin": [0, 0]})
         row[route][0] += 1
         row[route][1] += to in answered
     names = {m.get("name"): mid for _to, (mid, _b, m) in idx.items() if m.get("name")}
     for name, p in linkedin_log()["people"].items():
-        row = table.setdefault(names.get(name) or "?", {"desk": [0, 0], "named mail": [0, 0], "linkedin": [0, 0]})
+        row = table.setdefault(p.get("market") or names.get(name) or "?", {"desk": [0, 0], "named mail": [0, 0], "linkedin": [0, 0]})
         if p.get("sent"):
             row["linkedin"][0] += 1
         if p.get("replied") or p.get("accepted"):
@@ -406,6 +444,15 @@ def ready_batches():
     return sorted(got, key=lambda x: x[0], reverse=True)
 
 
+def rebuild_map():
+    """The press map (press_map.py) follows every record made here. Never raises."""
+    try:
+        import press_map
+        press_map.write(offline=True)
+    except Exception as e:  # noqa: BLE001
+        print("press map not rebuilt (%s)" % str(e)[:80])
+
+
 def digest_parts():
     """(label, value, html) rows for show_digest.py's Press block."""
     import html as h
@@ -418,6 +465,8 @@ def digest_parts():
     label = ("Press lists waiting until %s" % PRESS_QUIET_UNTIL if quiet
              else "Press lists ready for your yes")
     ask = "Nothing to do: no new press mail before that day." if quiet else 'Say "ja" in a session to send.'
+    rows.append(("Press map", "per country", '<p><a href="http://127.0.0.1:8766/press.html" target="_blank">'
+                 "Open the press map</a>: who was mailed, what is ready and what each country still needs.</p>", False))
     # One table, the mail once (Hidde, 2026-12-15: "critically look at the dd":
     # sixteen samples of one text were ~190 lines). Every list sends the same
     # mail; only the greeting and the P.S. tree differ, so the table names the
@@ -539,6 +588,7 @@ def main(argv):
         note = argv[argv.index("--note") + 1] if "--note" in argv else None
         save(done(doc, argv[i + 1], argv[i + 2], note))
         print("recorded", argv[i + 1], argv[i + 2])
+        rebuild_map()
         return 0
     if "--linkedin" in argv:
         i = argv.index("--linkedin")
@@ -546,6 +596,7 @@ def main(argv):
         if state not in ("sent", "accepted", "replied", "declined"):
             raise SystemExit("state is sent|accepted|replied|declined")
         print(argv[i + 1], linkedin_set(argv[i + 1], state))
+        rebuild_map()
         return 0
     if "--known" in argv:
         for to, (name, outlet, state) in sorted(known(argv[argv.index("--known") + 1]).items()):
