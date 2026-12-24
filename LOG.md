@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-24 reader judge: a winter photograph of the Lime of Udrycze-Koniec
+
+- **udr_001, the Lime of Udrycze-Koniec**: a winter photograph of the tree from the reader who added it, taken 10 m from the pin, is now in the gallery behind their summer lead (season_seen `bare`). Neither my look nor the blind look could match a single feature: the summer leaves and the dark trunk against the sky hide it. Nothing differed either, and the GPS does not argue against it, so it went up under the 2026-12-20 rule.
+- Otherwise empty: no copyright notices, reports, note checks, reader edits, feedback or tips. The 12 old `lead` rows in _sightings.json without a hold are our own account's sightings from September and October (never published by a run), and earlier runs left them alone too. `--unjudged` was 0 at the start and the end.
+
 ## 2026-12-24 reader judge: Caesar, the 475-year-old red gum at Calvert, live
 
 - **New tree cvq_001, Caesar of Calvert** (new one-tree place `calvert`, Queensland): a forest red gum on the bank of Western Creek, sent from the app with two photographs and the photo's own GPS fix (pin confirmed). Ipswich City Council's arborists call it Caesar. Their news site (Ipswich First, 2018) says it seeded itself around 1550, which a resistograph reading put on record, and that it is 7.4 m round and the oldest tree the council knows of in the Ipswich area. The story, age (source) and `girth_cm` come from that article. Both photographs are on the page and both show the same forked trunk. Australia is app first, so for now the tree is in the app feed and shows only as a pin on the web.

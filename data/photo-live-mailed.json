@@ -5254,6 +5254,21 @@
      "mailed": "2026-12-24"
     }
    ]
+  },
+  "p_f0ee460d680557ce72ebfa79": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "3095288c-675d-4132-af31-dbe7f52c84db",
+     "tree_id": "udr_001",
+     "tree_name": "The Lime of Udrycze-Koniec",
+     "city": "Udrycze-Koniec",
+     "city_slug": "udrycze-koniec",
+     "display_name": null,
+     "live": "2026-12-24"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

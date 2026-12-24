@@ -86,6 +86,20 @@
           "sighting_id": "1468cedd-7185-4735-9134-de8780782b10-extra-1",
           "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
           "season_seen": "green"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/udr_001-the-lime-of-udrycze-koniec-3095288c.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "season_seen": "bare",
+          "source": "contributor",
+          "contributor_user_id": "p_f0ee460d680557ce72ebfa79",
+          "sighting_id": "3095288c-675d-4132-af31-dbe7f52c84db",
+          "note": "Photographed by a reader and sent through the app (2026-12-24); a viewing pass approved it on 2026-12-24: A winter view of the lime from the same reader who added the tree, taken 10 m from our pin: one thick furrowed trunk rising into a broad bare crown, one long low limb reaching left over the park grass. Our summer lead stays the lead; this one goes in the gallery. Species seen: bare broad-crowned broadleaf with dense fine twigs and furrowed dark bark, fits a small-leaved lime in winter. Fits the description: a single thick trunk on open park grass forking high into heavy limbs, as the recognition line says; the hollow is on a side the frame does not show. Beside the photographs on the page: New: bare winter tree, single straight furrowed trunk, a long low limb to the left, park lawn with a row of trees behind. Old: the same tree in full summer leaf with ivy on the trunk, forking high, open grass round it, and a close-up of the hollow. The leaves and the backlit trunk hide whether the low limb and the hollow line up, so no one feature can be matched; nothing plainly differs, the reader who added the tree sent it, and it was taken 10 m from our pin... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
         }
       ]
     }

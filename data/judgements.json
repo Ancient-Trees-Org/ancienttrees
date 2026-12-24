@@ -113,6 +113,28 @@
    "agreed": null
   },
   {
+   "id": "sight:3095288c-675d-4132-af31-dbe7f52c84db",
+   "seen": "2026-12-24",
+   "kind": "photo of a tree we map",
+   "tree": "The Lime of Udrycze-Koniec",
+   "city": "Udrycze-Koniec",
+   "species": "Small-leaved Lime (Tilia cordata)",
+   "photo": "out/sightings/3095288c-675d-4132-af31-dbe7f52c84db.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 10,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Small-leaved Lime (Tilia cordata)"
+   },
+   "verdict": "publish",
+   "reason": "A winter view of udr_001 from the reader who added it, 10 m from the pin; no feature matches either way under bare branches and summer leaf, nothing differs, so it goes in the gallery behind their summer lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:bc700c57-8ed5-4706-883a-f71390612a22",
    "seen": "2026-12-23",
    "kind": "a tree we do not map",
