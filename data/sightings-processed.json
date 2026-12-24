@@ -13510,7 +13510,8 @@
    "outcome": "published",
    "date": "2026-12-24",
    "tree_id": "wfz_002",
-   "reason": "A big conifer in woodland near Wootton Fitzpaine, 70 m from wfz_001; the phone's own fix at the tree."
+   "reason": "A big conifer in woodland near Wootton Fitzpaine, 70 m from wfz_001; the phone's own fix at the tree.",
+   "pin_checked": "2026-12-24"
   },
   "042e3691-e5b1-43f4-a02b-fe414dc1837e": {
    "outcome": "held",

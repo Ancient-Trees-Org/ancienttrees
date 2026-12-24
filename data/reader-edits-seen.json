@@ -1854,6 +1854,22 @@
     "species": null
    }
   },
+  "3f521370-f6ad-42f2-b583-7c4892a7acaa": {
+   "seen_at": "2026-12-24T13:16:51",
+   "tree": "wootton-fitzpaine/wfz_002",
+   "values": {
+    "age": null,
+    "girth_cm": 300,
+    "lat": 50.77141,
+    "lng": -2.917495,
+    "months": [
+     12
+    ],
+    "name": "Black Pine",
+    "note": "c6a1427d7119cd3c",
+    "species": "Black Pine"
+   }
+  },
   "3fb92f89-3fec-4c52-bf64-9d8dfdcc08cf": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "norfolk-island/nfk_001",
