@@ -1,5 +1,13 @@
 # LOG
 
+## 2026-12-24 (session with Hidde): four faults from the Google audit repaired
+
+- **City titles count what the page shows.** The count and the oldest age in a title now come from the trees listed on the page, not from the whole map (Trieste said 36 over four trees). The intro still gives the map's count and says so.
+- **City descriptions** mention what visitors wrote only where the page has notes.
+- **Photo makers in structured data:** where the page prints a photographer's name, the ImageObject now names the same person instead of "A visitor" with our copyright (`lib/visitor-photos.ts`).
+- **Work notes out of the texts** of 13 places (Frankfurt "returns 403", St. Francisville, Dunkeld and others), empty brackets and our register file names out of the source lines. `preflight.py` now refuses such notes in story, access, transport and how_to_recognise.
+- **Still open:** 491 open tree pages have no crawlable path from the homepage. The proposal is to open country pages with at least ten reader trees, rebuilt like the city page. Hidde sees a mockup first; nothing is built.
+
 ## 2026-12-24 reader judge: a Doi Suthep jackfruit and a Dorset conifer live from readers' photographs
 
 - **chiang-mai/cnx_004, The Jackfruit of Wat Phra That Doi Suthep, is live.** It stands in the temple's upper courtyard, and the photograph's own GPS fix is at it. The reader also sent a Google Lens screen of the sign tied to the rail, "Please be careful. The jackfruit is falling." I took the sign as true: it settles the species and goes in the story. The screenshot stays off the page (`screenshot`). The reader's 340 years is on the page as a visitor's estimate.

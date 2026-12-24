@@ -173,16 +173,20 @@ const tslugs = treeSlugsForCity(city);
 // below 200 years it is dropped, because "Oldest 100 Years" on Cadiz is
 // honest and sells the page worse than saying nothing (14 cities take that
 // fallback).
+// THE TITLE COUNTS WHAT THE PAGE SHOWS (2026-12-24): Trieste said 36 to See
+// over four trees, and Rome named the age of a tree it does not list. The map's
+// own count stands in the intro, which says it is the map's.
 const oldestHere = oldestTree(onMap, city.data);
-const oldestAge = oldestHere ? ageToken(oldestHere) : null;
+const oldestShown = oldestTree(trees, city.data);
+const oldestAge = oldestShown ? ageToken(oldestShown) : null;
 const oldestYears = oldestAge ? parseInt(oldestAge.replace(/,/g, ""), 10) : 0;
 const ageHook = oldestYears >= 200 ? oldestAge : null;
 // A title is title-cased, so the count is spelled out at one: "1 tree Worth
 // Visiting" is what nTrees() gives here and it reads like a bug rather than a
 // sentence. Everywhere else on the page the digit is right.
 const one = false; // a page has three trees at least
-const seeN = one ? "One Tree to See" : `${onMap.length} to See`;
-const treesN = one ? "One Tree" : `${onMap.length} Trees`;
+const seeN = one ? "One Tree to See" : `${trees.length} to See`;
+const treesN = one ? "One Tree" : `${trees.length} Trees`;
 // COPY TEST, running since 2026-09-10 (scripts/copytest.py, Contract C
 // v1.16). Half the pages with real demand name the age before the count, on
 // the hypothesis that the age is the hook and the count is inventory. The
@@ -209,7 +213,7 @@ const agedTitles = titleArm === "age_first"
     ];
 const title = fitTitle([
   ...(ageHook ? agedTitles : []),
-  `Ancient Trees in ${cityName}: ${one ? "One Remarkable Tree" : `${onMap.length} Remarkable Trees`} Worth Visiting`,
+  `Ancient Trees in ${cityName}: ${one ? "One Remarkable Tree" : `${trees.length} Remarkable Trees`} Worth Visiting`,
   `Ancient Trees in ${cityName}: ${treesN} Worth Visiting`,
   // A long place name (a national park, a German/Slovak compound name, an
   // American "City, State") can burn the whole budget before any hook fits,
@@ -229,8 +233,8 @@ const intro = shotCount > 0
   ? `${onMap.length} old trees in ${cityName} are on the map. Visitors photographed ${shotCount} of them${quotes.length ? ` and wrote ${nNotes}` : ""}.${oldestLine}`
   : `${onMap.length} old trees in ${cityName} are on the map. Visitors added ${trees.length} of them${quotes.length ? ` and wrote ${nNotes}` : ""}.${oldestLine}`;
 const description = shotCount > 0
-  ? `${shotCount} old trees in ${cityName}, photographed by people who went to see them, with their notes and the exact spot of every tree.`
-  : `The old trees of ${cityName} that visitors told us about, with their notes and the exact spot of every tree on the map.`;
+  ? `${shotCount} old trees in ${cityName}, photographed by people who went to see them${quotes.length ? ", with what they wrote and" : ", and"} where each one stands on the map.`
+  : `${trees.length} old trees in ${cityName} that visitors told us about${quotes.length ? ", with what they wrote and" : ", and"} where each one stands on the map.`;
 
 const countryUrl = countryPages.has(country) ? `${BASE_URL}/${countryPages.get(country)}` : null;
 const usState = country === "United States" ? usStateOf()[city.id] : undefined;

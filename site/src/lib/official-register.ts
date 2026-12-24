@@ -57,7 +57,7 @@ function registerNames(): Map<string, string> {
       if (!f.endsWith(".json")) continue;
       try {
         const d = JSON.parse(fs.readFileSync(path.join(dir, f), "utf-8"));
-        let name = typeof d.source === "string" ? d.source : (d.source?.name ?? "");
+        let name = typeof d.source === "string" ? d.source : (d.source?.name ?? d.register ?? "");
         name = String(name).split(/\s\(|[.;]\s|: /)[0].trim();
         if (name.length > 80) name = name.slice(0, 79).trimEnd() + "…";
         if (name) NAMES.set(f.replace(/\.json$/, ""), name);

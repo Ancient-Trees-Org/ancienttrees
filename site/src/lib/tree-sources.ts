@@ -53,7 +53,7 @@ function registerNames(): Map<string, string> {
       if (!f.endsWith(".json")) continue;
       try {
         const d = JSON.parse(fs.readFileSync(path.join(dir, f), "utf-8"));
-        const name = typeof d.source === "string" ? d.source.split(/[.;]\s/)[0].trim() : "";
+        const name = typeof d.source === "string" ? d.source.split(/[.;]\s/)[0].trim() : String(d.register ?? "").trim();
         if (name) REGISTER_NAMES.set(f.replace(/\.json$/, ""), name);
       } catch { /* a file without a source keeps its slug */ }
     }
@@ -98,6 +98,8 @@ function textLabel(raw: string): string {
   if (m && names.has(m[1])) s = names.get(m[1])! + s.slice(m[0].length);
   // A trailing pointer at our own file adds nothing the name before it lacks.
   s = s.replace(/,?\s*data\/registers\/[\w.-]+(\.json)?\b/g, "");
+  // Bracketed alone, the pointer left "()" behind (2026-12-24).
+  s = s.replace(/\s*\(\s*[,;]?\s*\)/g, "").replace(/\(\s*[,;]\s*/g, "(");
   s = s.replace(/^[\s,]+/, "").trim();
   if (s.length > 150) s = s.slice(0, 147).trimEnd() + "…";
   return s;
