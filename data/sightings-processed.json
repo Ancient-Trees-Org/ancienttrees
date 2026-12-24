@@ -13466,6 +13466,12 @@
    "date": "2026-12-24",
    "tree_id": "lon_001",
    "reason": "wrong_tree: sent from our own UI-test account (mine, named Demo, the test phone's default point in Amsterdam, 358 km off) for the Totteridge Yew. The photograph shows a huge camphor on a grassy mound behind a wooden fence at a Japanese shrine, the same test picture as before, not a hollow propped ye"
+  },
+  "9e30c4c1-b07f-4093-b6ec-33795ccb9300": {
+   "outcome": "held",
+   "date": "2026-12-24",
+   "tree_id": "lon_001",
+   "reason": "wrong_tree: sent from our own UI-test account (mine, named Demo, the test phone's default point in Amsterdam, 358 km off) for the Totteridge Yew. The photograph shows a huge camphor on a grassy mound behind a wooden fence at a Japanese shrine, the same test picture as before, not a hollow propped yew."
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
