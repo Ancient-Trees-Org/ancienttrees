@@ -1,0 +1,2125 @@
+{
+ "_note": "What a good press round means per market, read by scripts/press_map.py (Hidde, 2026-12-24). `titles`: the big fish, a first list by Claude from general knowledge, for Hidde to correct; `match` is found in an outlet name or address. `other`: countries not in the press machine, for the map's colour only. Matching: a pattern with a dot is a web domain, anything else whole words in the outlet name. No radio (Hidde, 2026-12-24).",
+ "titles": {
+  "US-AZ": [{"name": "The Arizona Republic", "match": ["azcentral.com", "arizona republic"]}, {"name": "Arizona Daily Star", "match": ["tucson.com", "arizona daily star"]}, {"name": "Arizona Highways", "match": ["arizonahighways.com", "arizona highways"]}, {"name": "Phoenix Magazine", "match": ["phoenixmag.com", "phoenix magazine"]}],
+  "US-TN": [{"name": "The Tennessean", "match": ["tennessean.com", "tennessean"]}, {"name": "Knoxville News Sentinel", "match": ["knoxnews.com", "knoxville news sentinel"]}, {"name": "The Commercial Appeal", "match": ["commercialappeal.com", "commercial appeal"]}, {"name": "Chattanooga Times Free Press", "match": ["timesfreepress.com", "times free press"]}],
+  "US-WI": [{"name": "Milwaukee Journal Sentinel", "match": ["jsonline.com", "milwaukee journal sentinel"]}, {"name": "Wisconsin State Journal", "match": ["madison.com", "wisconsin state journal"]}, {"name": "Milwaukee Magazine", "match": ["milwaukeemag.com", "milwaukee magazine"]}, {"name": "Green Bay Press-Gazette", "match": ["greenbaypressgazette.com", "green bay press-gazette"]}],
+  "GB": [
+   {
+    "name": "The Guardian",
+    "match": [
+     "guardian"
+    ]
+   },
+   {
+    "name": "BBC",
+    "match": [
+     "bbc.co.uk",
+     "bbc.com",
+     "bbc news"
+    ]
+   },
+   {
+    "name": "The Times",
+    "match": [
+     "thetimes",
+     "the times",
+     "sunday times"
+    ]
+   },
+   {
+    "name": "The Telegraph",
+    "match": [
+     "telegraph.co.uk",
+     "the telegraph",
+     "daily telegraph"
+    ]
+   },
+   {
+    "name": "The Independent",
+    "match": [
+     "independent.co.uk",
+     "the independent"
+    ]
+   },
+   {
+    "name": "Daily Mail",
+    "match": [
+     "dailymail",
+     "daily mail"
+    ]
+   },
+   {
+    "name": "Financial Times",
+    "match": [
+     "ft.com",
+     "financial times"
+    ]
+   },
+   {
+    "name": "Metro",
+    "match": [
+     "metro.co.uk",
+     "ukmetro.co.uk"
+    ]
+   },
+   {
+    "name": "The Herald (Schotland)",
+    "match": [
+     "theherald.co.uk",
+     "the herald, glasgow"
+    ]
+   },
+   {
+    "name": "The Scotsman",
+    "match": [
+     "scotsman"
+    ]
+   }
+  ],
+  "IT": [
+   {
+    "name": "Corriere della Sera",
+    "match": [
+     "corriere.it",
+     "corriere della sera"
+    ]
+   },
+   {
+    "name": "La Repubblica",
+    "match": [
+     "repubblica"
+    ]
+   },
+   {
+    "name": "La Stampa",
+    "match": [
+     "lastampa"
+    ]
+   },
+   {
+    "name": "Il Sole 24 Ore",
+    "match": [
+     "ilsole24ore"
+    ]
+   },
+   {
+    "name": "ANSA",
+    "match": [
+     "ansa.it"
+    ]
+   },
+   {
+    "name": "Il Fatto Quotidiano",
+    "match": [
+     "ilfattoquotidiano"
+    ]
+   },
+   {
+    "name": "Sky TG24",
+    "match": [
+     "sky tg24",
+     "skytv.it"
+    ]
+   },
+   {
+    "name": "RAI",
+    "match": [
+     "rai.it"
+    ]
+   },
+   {
+    "name": "Il Post",
+    "match": [
+     "ilpost.it"
+    ]
+   },
+   {
+    "name": "Avvenire",
+    "match": [
+     "avvenire"
+    ]
+   }
+  ],
+  "DE": [
+   {
+    "name": "Der Spiegel",
+    "match": [
+     "spiegel.de"
+    ]
+   },
+   {
+    "name": "Die Zeit",
+    "match": [
+     "zeit.de"
+    ]
+   },
+   {
+    "name": "Süddeutsche Zeitung",
+    "match": [
+     "sz.de",
+     "sueddeutsche"
+    ]
+   },
+   {
+    "name": "FAZ",
+    "match": [
+     "faz.net"
+    ]
+   },
+   {
+    "name": "Die Welt",
+    "match": [
+     "welt.de"
+    ]
+   },
+   {
+    "name": "taz",
+    "match": [
+     "taz.de"
+    ]
+   },
+   {
+    "name": "Der Tagesspiegel",
+    "match": [
+     "tagesspiegel"
+    ]
+   },
+   {
+    "name": "stern",
+    "match": [
+     "stern.de"
+    ]
+   },
+   {
+    "name": "Bild",
+    "match": [
+     "bild.de"
+    ]
+   },
+   {
+    "name": "ARD / tagesschau",
+    "match": [
+     "tagesschau",
+     "ard.de",
+     "wdr.de",
+     "ndr.de",
+     "br.de"
+    ]
+   },
+   {
+    "name": "ZDF",
+    "match": [
+     "zdf.de"
+    ]
+   }
+  ],
+  "NL": [
+   {
+    "name": "NRC",
+    "match": [
+     "nrc.nl"
+    ]
+   },
+   {
+    "name": "de Volkskrant",
+    "match": [
+     "volkskrant"
+    ]
+   },
+   {
+    "name": "Trouw",
+    "match": [
+     "trouw.nl"
+    ]
+   },
+   {
+    "name": "AD",
+    "match": [
+     "ad.nl"
+    ]
+   },
+   {
+    "name": "De Telegraaf",
+    "match": [
+     "telegraaf"
+    ]
+   },
+   {
+    "name": "Het Parool",
+    "match": [
+     "parool"
+    ]
+   },
+   {
+    "name": "NOS",
+    "match": [
+     "nos.nl"
+    ]
+   },
+   {
+    "name": "NU.nl",
+    "match": [
+     "nu.nl"
+    ]
+   },
+   {
+    "name": "Vroege Vogels (BNNVARA)",
+    "match": [
+     "vroege vogels",
+     "vroegevogels",
+     "bnnvara"
+    ]
+   }
+  ],
+  "BE": [
+   {
+    "name": "De Standaard",
+    "match": [
+     "standaard.be",
+     "de standaard"
+    ]
+   },
+   {
+    "name": "De Morgen",
+    "match": [
+     "demorgen",
+     "de morgen"
+    ]
+   },
+   {
+    "name": "Het Laatste Nieuws",
+    "match": [
+     "hln.be",
+     "laatste nieuws"
+    ]
+   },
+   {
+    "name": "Het Nieuwsblad",
+    "match": [
+     "nieuwsblad"
+    ]
+   },
+   {
+    "name": "VRT",
+    "match": [
+     "vrt",
+     "vrt.be"
+    ]
+   },
+   {
+    "name": "Le Soir",
+    "match": [
+     "lesoir",
+     "le soir"
+    ]
+   },
+   {
+    "name": "La Libre",
+    "match": [
+     "lalibre",
+     "la libre"
+    ]
+   },
+   {
+    "name": "RTBF",
+    "match": [
+     "rtbf"
+    ]
+   },
+   {
+    "name": "Belga (persbureau)",
+    "match": [
+     "belga",
+     "belga.be"
+    ]
+   }
+  ],
+  "FR": [
+   {
+    "name": "Le Monde",
+    "match": [
+     "lemonde.fr",
+     "le monde"
+    ]
+   },
+   {
+    "name": "Le Figaro",
+    "match": [
+     "lefigaro",
+     "le figaro"
+    ]
+   },
+   {
+    "name": "Libération",
+    "match": [
+     "liberation.fr",
+     "libération"
+    ]
+   },
+   {
+    "name": "Le Parisien",
+    "match": [
+     "leparisien",
+     "le parisien"
+    ]
+   },
+   {
+    "name": "Ouest-France",
+    "match": [
+     "ouest-france"
+    ]
+   },
+   {
+    "name": "France Télévisions",
+    "match": [
+     "francetv",
+     "france télévisions",
+     "franceinfo"
+    ]
+   },
+   {
+    "name": "AFP",
+    "match": [
+     "afp.com"
+    ]
+   },
+   {
+    "name": "L'Obs",
+    "match": [
+     "nouvelobs",
+     "l'obs"
+    ]
+   },
+   {
+    "name": "GEO",
+    "match": [
+     "geo.fr",
+     "geo france"
+    ]
+   }
+  ],
+  "ES": [
+   {
+    "name": "El País",
+    "match": [
+     "elpais.es",
+     "el país"
+    ]
+   },
+   {
+    "name": "El Mundo",
+    "match": [
+     "elmundo.es",
+     "el mundo"
+    ]
+   },
+   {
+    "name": "ABC",
+    "match": [
+     "abc.es"
+    ]
+   },
+   {
+    "name": "La Vanguardia",
+    "match": [
+     "lavanguardia"
+    ]
+   },
+   {
+    "name": "El Periódico",
+    "match": [
+     "elperiodico",
+     "el periódico"
+    ]
+   },
+   {
+    "name": "elDiario.es",
+    "match": [
+     "eldiario.es"
+    ]
+   },
+   {
+    "name": "RTVE",
+    "match": [
+     "rtve"
+    ]
+   },
+   {
+    "name": "Agencia EFE",
+    "match": [
+     "efe.com"
+    ]
+   },
+   {
+    "name": "20minutos",
+    "match": [
+     "20minutos"
+    ]
+   },
+   {
+    "name": "National Geographic España",
+    "match": [
+     "viajes national geographic",
+     "rba.es"
+    ]
+   }
+  ],
+  "PT": [
+   {
+    "name": "Público",
+    "match": [
+     "publico.pt"
+    ]
+   },
+   {
+    "name": "Expresso",
+    "match": [
+     "expresso"
+    ]
+   },
+   {
+    "name": "Diário de Notícias",
+    "match": [
+     "dn.pt"
+    ]
+   },
+   {
+    "name": "Jornal de Notícias",
+    "match": [
+     "jn.pt"
+    ]
+   },
+   {
+    "name": "Observador",
+    "match": [
+     "observador"
+    ]
+   },
+   {
+    "name": "RTP",
+    "match": [
+     "rtp.pt"
+    ]
+   },
+   {
+    "name": "Visão",
+    "match": [
+     "visao",
+     "visão"
+    ]
+   },
+   {
+    "name": "SIC Notícias",
+    "match": [
+     "sic.pt",
+     "sic notícias"
+    ]
+   },
+   {
+    "name": "Correio da Manhã",
+    "match": [
+     "cmjornal",
+     "correio da manhã"
+    ]
+   }
+  ],
+  "IE": [
+   {
+    "name": "The Irish Times",
+    "match": [
+     "irishtimes"
+    ]
+   },
+   {
+    "name": "Irish Independent",
+    "match": [
+     "irish independent",
+     "independent.ie"
+    ]
+   },
+   {
+    "name": "Irish Examiner",
+    "match": [
+     "examiner.ie"
+    ]
+   },
+   {
+    "name": "RTÉ",
+    "match": [
+     "rte.ie"
+    ]
+   },
+   {
+    "name": "TheJournal.ie",
+    "match": [
+     "thejournal.ie"
+    ]
+   },
+   {
+    "name": "Business Post",
+    "match": [
+     "businesspost",
+     "business post"
+    ]
+   }
+  ],
+  "AT": [
+   {
+    "name": "Der Standard",
+    "match": [
+     "derstandard"
+    ]
+   },
+   {
+    "name": "Die Presse",
+    "match": [
+     "diepresse"
+    ]
+   },
+   {
+    "name": "Kurier",
+    "match": [
+     "kurier.at"
+    ]
+   },
+   {
+    "name": "Kronen Zeitung",
+    "match": [
+     "krone.at",
+     "kronen zeitung"
+    ]
+   },
+   {
+    "name": "ORF",
+    "match": [
+     "orf.at"
+    ]
+   },
+   {
+    "name": "Kleine Zeitung",
+    "match": [
+     "kleinezeitung",
+     "kleine zeitung"
+    ]
+   },
+   {
+    "name": "Salzburger Nachrichten",
+    "match": [
+     "sn.at"
+    ]
+   }
+  ],
+  "CH": [
+   {
+    "name": "NZZ",
+    "match": [
+     "nzz.ch"
+    ]
+   },
+   {
+    "name": "Tages-Anzeiger",
+    "match": [
+     "tages-anzeiger"
+    ]
+   },
+   {
+    "name": "Blick",
+    "match": [
+     "blick.ch"
+    ]
+   },
+   {
+    "name": "20 Minuten",
+    "match": [
+     "20min.ch",
+     "20minuten.ch",
+     "20 minuten"
+    ]
+   },
+   {
+    "name": "SRF",
+    "match": [
+     "srf.ch"
+    ]
+   },
+   {
+    "name": "Le Temps",
+    "match": [
+     "letemps.ch"
+    ]
+   },
+   {
+    "name": "RTS",
+    "match": [
+     "rts.ch"
+    ]
+   },
+   {
+    "name": "Tribune de Genève",
+    "match": [
+     "tdg.ch"
+    ]
+   },
+   {
+    "name": "swissinfo",
+    "match": [
+     "swissinfo"
+    ]
+   }
+  ],
+  "LU": [
+   {
+    "name": "Luxemburger Wort",
+    "match": [
+     "wort.lu"
+    ]
+   },
+   {
+    "name": "RTL Luxembourg",
+    "match": [
+     "rtl.lu"
+    ]
+   },
+   {
+    "name": "Tageblatt",
+    "match": [
+     "tageblatt.lu"
+    ]
+   },
+   {
+    "name": "L'essentiel",
+    "match": [
+     "lessentiel"
+    ]
+   },
+   {
+    "name": "Luxembourg Times",
+    "match": [
+     "luxtimes"
+    ]
+   }
+  ],
+  "DK": [
+   {
+    "name": "Politiken",
+    "match": [
+     "politiken"
+    ]
+   },
+   {
+    "name": "Berlingske",
+    "match": [
+     "berlingske"
+    ]
+   },
+   {
+    "name": "Jyllands-Posten",
+    "match": [
+     "jp.dk",
+     "jyllands-posten"
+    ]
+   },
+   {
+    "name": "DR",
+    "match": [
+     "dr.dk"
+    ]
+   },
+   {
+    "name": "TV 2",
+    "match": [
+     "tv2.dk"
+    ]
+   },
+   {
+    "name": "Ekstra Bladet",
+    "match": [
+     "eb.dk",
+     "ekstra bladet"
+    ]
+   },
+   {
+    "name": "Kristeligt Dagblad",
+    "match": [
+     "kristeligt"
+    ]
+   },
+   {
+    "name": "Weekendavisen",
+    "match": [
+     "weekendavisen"
+    ]
+   }
+  ],
+  "NO": [
+   {
+    "name": "NRK",
+    "match": [
+     "nrk.no"
+    ]
+   },
+   {
+    "name": "Aftenposten",
+    "match": [
+     "aftenposten"
+    ]
+   },
+   {
+    "name": "VG",
+    "match": [
+     "vg.no"
+    ]
+   },
+   {
+    "name": "Dagbladet",
+    "match": [
+     "dagbladet"
+    ]
+   },
+   {
+    "name": "TV 2",
+    "match": [
+     "tv2.no"
+    ]
+   },
+   {
+    "name": "Morgenbladet",
+    "match": [
+     "morgenbladet"
+    ]
+   },
+   {
+    "name": "Bergens Tidende",
+    "match": [
+     "bt.no"
+    ]
+   }
+  ],
+  "SE": [
+   {
+    "name": "Dagens Nyheter",
+    "match": [
+     "dn.se"
+    ]
+   },
+   {
+    "name": "Svenska Dagbladet",
+    "match": [
+     "svd.se"
+    ]
+   },
+   {
+    "name": "Aftonbladet",
+    "match": [
+     "aftonbladet"
+    ]
+   },
+   {
+    "name": "Expressen",
+    "match": [
+     "expressen"
+    ]
+   },
+   {
+    "name": "SVT",
+    "match": [
+     "svt.se"
+    ]
+   },
+   {
+    "name": "Göteborgs-Posten",
+    "match": [
+     "gp.se"
+    ]
+   },
+   {
+    "name": "Sydsvenskan",
+    "match": [
+     "sydsvenskan"
+    ]
+   }
+  ],
+  "FI": [
+   {
+    "name": "Helsingin Sanomat",
+    "match": [
+     "hs.fi",
+     "helsingin sanomat"
+    ]
+   },
+   {
+    "name": "Yle",
+    "match": [
+     "yle.fi"
+    ]
+   },
+   {
+    "name": "Ilta-Sanomat",
+    "match": [
+     "iltasanomat",
+     "is.fi"
+    ]
+   },
+   {
+    "name": "Iltalehti",
+    "match": [
+     "iltalehti"
+    ]
+   },
+   {
+    "name": "Hufvudstadsbladet",
+    "match": [
+     "hbl.fi",
+     "hufvudstadsbladet"
+    ]
+   },
+   {
+    "name": "Suomen Luonto",
+    "match": [
+     "suomenluonto"
+    ]
+   }
+  ],
+  "AU": [
+   {
+    "name": "ABC",
+    "match": [
+     "abc",
+     "abc.net.au"
+    ]
+   },
+   {
+    "name": "Sydney Morning Herald",
+    "match": [
+     "smh.com.au",
+     "sydney morning herald"
+    ]
+   },
+   {
+    "name": "The Age",
+    "match": [
+     "theage"
+    ]
+   },
+   {
+    "name": "The Australian",
+    "match": [
+     "theaustralian",
+     "the australian"
+    ]
+   },
+   {
+    "name": "Guardian Australia",
+    "match": [
+     "guardian"
+    ]
+   },
+   {
+    "name": "news.com.au",
+    "match": [
+     "news.com.au"
+    ]
+   },
+   {
+    "name": "The West Australian",
+    "match": [
+     "wanews"
+    ]
+   },
+   {
+    "name": "SBS",
+    "match": [
+     "sbs.com.au"
+    ]
+   },
+   {
+    "name": "Australian Geographic",
+    "match": [
+     "ausgeo",
+     "australiangeographic",
+     "australian geographic"
+    ]
+   }
+  ],
+  "NZ": [
+   {
+    "name": "NZ Herald",
+    "match": [
+     "nzherald.co.nz",
+     "nz herald",
+     "new zealand herald"
+    ]
+   },
+   {
+    "name": "Stuff",
+    "match": [
+     "stuff.co.nz"
+    ]
+   },
+   {
+    "name": "RNZ",
+    "match": [
+     "rnz.co.nz"
+    ]
+   },
+   {
+    "name": "The Press / The Post",
+    "match": [
+     "thepress.co.nz",
+     "thepost.co.nz"
+    ]
+   },
+   {
+    "name": "Otago Daily Times",
+    "match": [
+     "odt.co.nz"
+    ]
+   },
+   {
+    "name": "NZ Geographic",
+    "match": [
+     "nzgeo",
+     "new zealand geographic"
+    ]
+   },
+   {
+    "name": "TVNZ",
+    "match": [
+     "tvnz"
+    ]
+   }
+  ],
+  "CA": [
+   {
+    "name": "CBC",
+    "match": [
+     "cbc.ca"
+    ]
+   },
+   {
+    "name": "CTV News",
+    "match": [
+     "ctv",
+     "bellmedia"
+    ]
+   },
+   {
+    "name": "The Globe and Mail",
+    "match": [
+     "globeandmail",
+     "globe and mail"
+    ]
+   },
+   {
+    "name": "Toronto Star",
+    "match": [
+     "thestar",
+     "toronto star",
+     "torstar"
+    ]
+   },
+   {
+    "name": "National Post",
+    "match": [
+     "nationalpost.com",
+     "national post"
+    ]
+   },
+   {
+    "name": "Global News",
+    "match": [
+     "globalnews",
+     "globaltv"
+    ]
+   },
+   {
+    "name": "La Presse",
+    "match": [
+     "lapresse",
+     "la presse"
+    ]
+   },
+   {
+    "name": "Radio-Canada",
+    "match": [
+     "radio-canada"
+    ]
+   },
+   {
+    "name": "Canadian Geographic",
+    "match": [
+     "canadiangeographic",
+     "canadian geographic"
+    ]
+   },
+   {
+    "name": "The Narwhal",
+    "match": [
+     "narwhal"
+    ]
+   }
+  ],
+  "JP": [
+   {
+    "name": "朝日新聞 Asahi",
+    "match": [
+     "asahi"
+    ]
+   },
+   {
+    "name": "読売新聞 Yomiuri",
+    "match": [
+     "yomiuri"
+    ]
+   },
+   {
+    "name": "毎日新聞 Mainichi",
+    "match": [
+     "mainichi"
+    ]
+   },
+   {
+    "name": "日本経済新聞 Nikkei",
+    "match": [
+     "nikkei"
+    ]
+   },
+   {
+    "name": "NHK",
+    "match": [
+     "nhk"
+    ]
+   },
+   {
+    "name": "産経新聞 Sankei",
+    "match": [
+     "sankei"
+    ]
+   },
+   {
+    "name": "共同通信 Kyodo",
+    "match": [
+     "kyodonews",
+     "共同通信"
+    ]
+   },
+   {
+    "name": "The Japan Times",
+    "match": [
+     "japantimes"
+    ]
+   }
+  ],
+  "PL": [
+   {
+    "name": "Gazeta Wyborcza",
+    "match": [
+     "wyborcza"
+    ]
+   },
+   {
+    "name": "Rzeczpospolita",
+    "match": [
+     "rp.pl",
+     "rzeczpospolita"
+    ]
+   },
+   {
+    "name": "Onet",
+    "match": [
+     "onet"
+    ]
+   },
+   {
+    "name": "Fakt",
+    "match": [
+     "fakt.pl"
+    ]
+   },
+   {
+    "name": "TVN24",
+    "match": [
+     "tvn24",
+     "tvn.pl"
+    ]
+   },
+   {
+    "name": "PAP",
+    "match": [
+     "pap.pl"
+    ]
+   },
+   {
+    "name": "Polityka",
+    "match": [
+     "polityka"
+    ]
+   },
+   {
+    "name": "National Geographic Polska",
+    "match": [
+     "national geographic"
+    ]
+   }
+  ],
+  "CZ": [
+   {
+    "name": "Mladá fronta Dnes / iDNES",
+    "match": [
+     "idnes"
+    ]
+   },
+   {
+    "name": "Deník N",
+    "match": [
+     "denikn"
+    ]
+   },
+   {
+    "name": "Hospodářské noviny",
+    "match": [
+     "hn.cz",
+     "ihned"
+    ]
+   },
+   {
+    "name": "Lidovky",
+    "match": [
+     "lidovky"
+    ]
+   },
+   {
+    "name": "Česká televize",
+    "match": [
+     "ceskatelevize"
+    ]
+   },
+   {
+    "name": "Seznam Zprávy",
+    "match": [
+     "seznamzpravy",
+     "sz.cz"
+    ]
+   },
+   {
+    "name": "ČTK",
+    "match": [
+     "ctk.cz"
+    ]
+   }
+  ],
+  "HU": [
+   {
+    "name": "Telex",
+    "match": [
+     "telex.hu"
+    ]
+   },
+   {
+    "name": "HVG",
+    "match": [
+     "hvg.hu"
+    ]
+   },
+   {
+    "name": "Index",
+    "match": [
+     "index.hu"
+    ]
+   },
+   {
+    "name": "24.hu",
+    "match": [
+     "24.hu"
+    ]
+   },
+   {
+    "name": "444",
+    "match": [
+     "444.hu"
+    ]
+   },
+   {
+    "name": "Népszava",
+    "match": [
+     "nepszava"
+    ]
+   },
+   {
+    "name": "Magyar Nemzet",
+    "match": [
+     "magyarnemzet"
+    ]
+   }
+  ],
+  "GR": [
+   {
+    "name": "Kathimerini",
+    "match": [
+     "kathimerini"
+    ]
+   },
+   {
+    "name": "Ta Nea",
+    "match": [
+     "tanea"
+    ]
+   },
+   {
+    "name": "To Vima",
+    "match": [
+     "tovima"
+    ]
+   },
+   {
+    "name": "ERT",
+    "match": [
+     "ert.gr"
+    ]
+   },
+   {
+    "name": "Proto Thema",
+    "match": [
+     "protothema"
+    ]
+   },
+   {
+    "name": "LiFO",
+    "match": [
+     "lifo"
+    ]
+   },
+   {
+    "name": "AMNA",
+    "match": [
+     "amna.gr"
+    ]
+   },
+   {
+    "name": "Naftemporiki",
+    "match": [
+     "naftemporiki"
+    ]
+   }
+  ],
+  "HR": [
+   {
+    "name": "Jutarnji list",
+    "match": [
+     "jutarnj",
+     "hanzamedia"
+    ]
+   },
+   {
+    "name": "Večernji list",
+    "match": [
+     "vecernji"
+    ]
+   },
+   {
+    "name": "24sata",
+    "match": [
+     "24sata"
+    ]
+   },
+   {
+    "name": "Index.hr",
+    "match": [
+     "index.hr"
+    ]
+   },
+   {
+    "name": "HRT",
+    "match": [
+     "hrt.hr"
+    ]
+   },
+   {
+    "name": "Novi list",
+    "match": [
+     "novilist"
+    ]
+   }
+  ],
+  "SI": [
+   {
+    "name": "Delo",
+    "match": [
+     "delo.si"
+    ]
+   },
+   {
+    "name": "Dnevnik",
+    "match": [
+     "dnevnik"
+    ]
+   },
+   {
+    "name": "RTV Slovenija",
+    "match": [
+     "rtvslo"
+    ]
+   },
+   {
+    "name": "Večer",
+    "match": [
+     "vecer.com"
+    ]
+   },
+   {
+    "name": "24ur",
+    "match": [
+     "24ur"
+    ]
+   }
+  ],
+  "IS": [
+   {
+    "name": "Morgunblaðið",
+    "match": [
+     "mbl.is"
+    ]
+   },
+   {
+    "name": "RÚV",
+    "match": [
+     "ruv.is"
+    ]
+   },
+   {
+    "name": "Vísir",
+    "match": [
+     "visir.is"
+    ]
+   }
+  ],
+  "SG": [
+   {
+    "name": "The Straits Times",
+    "match": [
+     "straits times"
+    ]
+   },
+   {
+    "name": "CNA",
+    "match": [
+     "cna",
+     "channelnewsasia"
+    ]
+   },
+   {
+    "name": "Mothership",
+    "match": [
+     "mothership"
+    ]
+   }
+  ],
+  "MX": [
+   {
+    "name": "El Universal",
+    "match": [
+     "eluniversal"
+    ]
+   },
+   {
+    "name": "Reforma",
+    "match": [
+     "reforma"
+    ]
+   },
+   {
+    "name": "Milenio",
+    "match": [
+     "milenio"
+    ]
+   },
+   {
+    "name": "La Jornada",
+    "match": [
+     "jornada"
+    ]
+   },
+   {
+    "name": "Excélsior",
+    "match": [
+     "excelsior"
+    ]
+   },
+   {
+    "name": "El País México",
+    "match": [
+     "elpais"
+    ]
+   },
+   {
+    "name": "National Geographic México",
+    "match": [
+     "ngenespanol",
+     "national geographic"
+    ]
+   }
+  ],
+  "US": [
+   {
+    "name": "The New York Times",
+    "match": [
+     "new york times",
+     "nytimes"
+    ]
+   },
+   {
+    "name": "The Washington Post",
+    "match": [
+     "washpost",
+     "washington post"
+    ]
+   },
+   {
+    "name": "CNN",
+    "match": [
+     "cnn"
+    ]
+   },
+   {
+    "name": "USA Today",
+    "match": [
+     "usatoday",
+     "usa today"
+    ]
+   },
+   {
+    "name": "AP",
+    "match": [
+     "apnews",
+     "ap.org",
+     "associated press"
+    ]
+   },
+   {
+    "name": "Wall Street Journal",
+    "match": [
+     "wsj",
+     "wall street journal"
+    ]
+   },
+   {
+    "name": "National Geographic",
+    "match": [
+     "natgeo",
+     "national geographic"
+    ]
+   },
+   {
+    "name": "Smithsonian Magazine",
+    "match": [
+     "smithsonian"
+    ]
+   },
+   {
+    "name": "The Atlantic",
+    "match": [
+     "theatlantic",
+     "the atlantic"
+    ]
+   },
+   {
+    "name": "Atlas Obscura",
+    "match": [
+     "atlasobscura"
+    ]
+   },
+   {
+    "name": "CBS News",
+    "match": [
+     "cbsnews",
+     "cbs news"
+    ]
+   },
+   {
+    "name": "NBC News",
+    "match": [
+     "nbcuni",
+     "nbc news"
+    ]
+   },
+   {
+    "name": "Outside",
+    "match": [
+     "outside magazine",
+     "outsideinc"
+    ]
+   },
+   {
+    "name": "Scientific American",
+    "match": [
+     "scientific american",
+     "sciam.com"
+    ]
+   }
+  ],
+  "US-CA": [
+   {
+    "name": "Los Angeles Times",
+    "match": [
+     "latimes",
+     "los angeles times"
+    ]
+   },
+   {
+    "name": "San Francisco Chronicle",
+    "match": [
+     "sfchronicle"
+    ]
+   },
+   {
+    "name": "San Diego Union-Tribune",
+    "match": [
+     "sduniontribune"
+    ]
+   },
+   {
+    "name": "Sacramento Bee",
+    "match": [
+     "sacbee",
+     "sacramento bee"
+    ]
+   },
+   {
+    "name": "Mercury News",
+    "match": [
+     "mercurynews",
+     "mercury news",
+     "bayareanewsgroup"
+    ]
+   },
+   {
+    "name": "LAist",
+    "match": [
+     "laist"
+    ]
+   }
+  ],
+  "US-TX": [
+   {
+    "name": "Dallas Morning News",
+    "match": [
+     "dallasnews"
+    ]
+   },
+   {
+    "name": "Houston Chronicle",
+    "match": [
+     "houstonchronicle",
+     "chron.com",
+     "houston chronicle"
+    ]
+   },
+   {
+    "name": "San Antonio Express-News",
+    "match": [
+     "express-news"
+    ]
+   },
+   {
+    "name": "Austin American-Statesman",
+    "match": [
+     "statesman"
+    ]
+   },
+   {
+    "name": "Texas Tribune",
+    "match": [
+     "texastribune"
+    ]
+   },
+   {
+    "name": "Texas Monthly",
+    "match": [
+     "texasmonthly",
+     "texas monthly"
+    ]
+   }
+  ],
+  "US-FL": [
+   {
+    "name": "Miami Herald",
+    "match": [
+     "miamiherald",
+     "miami herald"
+    ]
+   },
+   {
+    "name": "Tampa Bay Times",
+    "match": [
+     "tampabay.com"
+    ]
+   },
+   {
+    "name": "Orlando Sentinel",
+    "match": [
+     "orlandosentinel",
+     "orlando sentinel"
+    ]
+   },
+   {
+    "name": "South Florida Sun Sentinel",
+    "match": [
+     "sunsentinel",
+     "sun sentinel"
+    ]
+   },
+   {
+    "name": "Florida Times-Union",
+    "match": [
+     "jacksonville.com",
+     "times-union"
+    ]
+   }
+  ],
+  "US-NY": [
+   {
+    "name": "New York Post",
+    "match": [
+     "nypost"
+    ]
+   },
+   {
+    "name": "Daily News",
+    "match": [
+     "nydailynews.com",
+     "new york daily news"
+    ]
+   },
+   {
+    "name": "Newsday",
+    "match": [
+     "newsday"
+    ]
+   },
+   {
+    "name": "Gothamist / WNYC",
+    "match": [
+     "gothamist",
+     "wnyc"
+    ]
+   },
+   {
+    "name": "New York Magazine",
+    "match": [
+     "nymag",
+     "new york magazine"
+    ]
+   },
+   {
+    "name": "Times Union",
+    "match": [
+     "timesunion",
+     "times union"
+    ]
+   }
+  ],
+  "US-PA": [
+   {
+    "name": "Philadelphia Inquirer",
+    "match": [
+     "inquirer.com"
+    ]
+   },
+   {
+    "name": "Pittsburgh Post-Gazette",
+    "match": [
+     "post-gazette"
+    ]
+   },
+   {
+    "name": "PennLive",
+    "match": [
+     "pennlive"
+    ]
+   },
+   {
+    "name": "Spotlight PA",
+    "match": [
+     "spotlightpa"
+    ]
+   }
+  ],
+  "US-IL": [
+   {
+    "name": "Chicago Tribune",
+    "match": [
+     "chicagotribune",
+     "chicago tribune"
+    ]
+   },
+   {
+    "name": "Chicago Sun-Times",
+    "match": [
+     "suntimes",
+     "sun-times"
+    ]
+   },
+   {
+    "name": "WTTW",
+    "match": [
+     "wttw"
+    ]
+   },
+   {
+    "name": "Block Club Chicago",
+    "match": [
+     "blockclub"
+    ]
+   }
+  ],
+  "US-GA": [
+   {
+    "name": "Atlanta Journal-Constitution",
+    "match": [
+     "ajc.com",
+     "journal-constitution"
+    ]
+   },
+   {
+    "name": "Savannah Morning News",
+    "match": [
+     "savannahnow",
+     "savannah morning"
+    ]
+   }
+  ],
+  "US-VA": [
+   {
+    "name": "Richmond Times-Dispatch",
+    "match": [
+     "timesdispatch",
+     "times-dispatch"
+    ]
+   },
+   {
+    "name": "Virginian-Pilot",
+    "match": [
+     "pilotonline",
+     "virginian-pilot"
+    ]
+   },
+   {
+    "name": "VPM",
+    "match": [
+     "vpm"
+    ]
+   }
+  ],
+  "US-WA": [
+   {
+    "name": "Seattle Times",
+    "match": [
+     "seattletimes"
+    ]
+   },
+   {
+    "name": "Spokesman-Review",
+    "match": [
+     "spokesman"
+    ]
+   },
+   {
+    "name": "News Tribune",
+    "match": [
+     "thenewstribune",
+     "news tribune"
+    ]
+   },
+   {
+    "name": "Cascade PBS",
+    "match": [
+     "cascadepbs"
+    ]
+   }
+  ],
+  "US-MA": [
+   {
+    "name": "Boston Globe",
+    "match": [
+     "globe.com",
+     "boston globe"
+    ]
+   },
+   {
+    "name": "GBH",
+    "match": [
+     "gbh",
+     "wgbh"
+    ]
+   },
+   {
+    "name": "Boston Herald",
+    "match": [
+     "bostonherald"
+    ]
+   },
+   {
+    "name": "Cape Cod Times",
+    "match": [
+     "capecodtimes.com",
+     "cape cod times"
+    ]
+   }
+  ],
+  "US-LA": [
+   {
+    "name": "Times-Picayune",
+    "match": [
+     "theadvocate",
+     "times-picayune"
+    ]
+   },
+   {
+    "name": "Gambit",
+    "match": [
+     "gambit"
+    ]
+   },
+   {
+    "name": "Verite News",
+    "match": [
+     "verite"
+    ]
+   },
+   {
+    "name": "The Lens",
+    "match": [
+     "thelensnola"
+    ]
+   }
+  ],
+  "US-OR": [
+   {
+    "name": "The Oregonian",
+    "match": [
+     "oregonian.com",
+     "the oregonian"
+    ]
+   },
+   {
+    "name": "OPB",
+    "match": [
+     "opb.org"
+    ]
+   },
+   {
+    "name": "Willamette Week",
+    "match": [
+     "wweek"
+    ]
+   },
+   {
+    "name": "Register-Guard",
+    "match": [
+     "registerguard"
+    ]
+   },
+   {
+    "name": "Statesman Journal",
+    "match": [
+     "statesmanjournal"
+    ]
+   }
+  ],
+  "US-NV": [
+   {
+    "name": "Las Vegas Review-Journal",
+    "match": [
+     "reviewjournal"
+    ]
+   },
+   {
+    "name": "Las Vegas Sun",
+    "match": [
+     "lasvegassun"
+    ]
+   },
+   {
+    "name": "Reno Gazette-Journal",
+    "match": [
+     "rgj"
+    ]
+   },
+   {
+    "name": "Nevada Independent",
+    "match": [
+     "thenvindy",
+     "nevada independent"
+    ]
+   }
+  ],
+  "US-HI": [
+   {
+    "name": "Honolulu Star-Advertiser",
+    "match": [
+     "staradvertiser"
+    ]
+   },
+   {
+    "name": "Civil Beat",
+    "match": [
+     "civilbeat"
+    ]
+   }
+  ],
+  "US-DC": [
+   {
+    "name": "Washingtonian",
+    "match": [
+     "washingtonian"
+    ]
+   },
+   {
+    "name": "Washington City Paper",
+    "match": [
+     "washingtoncitypaper"
+    ]
+   },
+   {
+    "name": "Axios DC",
+    "match": [
+     "axios"
+    ]
+   },
+   {
+    "name": "DCist / The 51st",
+    "match": [
+     "51st"
+    ]
+   }
+  ]
+ },
+ "other": [
+  {
+   "id": "KR",
+   "name": "South Korea",
+   "population_m": 52.0
+  },
+  {
+   "id": "BR",
+   "name": "Brazil",
+   "population_m": 212.0
+  },
+  {
+   "id": "AR",
+   "name": "Argentina",
+   "population_m": 46.0
+  },
+  {
+   "id": "TR",
+   "name": "Turkey",
+   "population_m": 86.0
+  },
+  {
+   "id": "TW",
+   "name": "Taiwan",
+   "population_m": 23.0
+  },
+  {
+   "id": "RO",
+   "name": "Romania",
+   "population_m": 19.0
+  },
+  {
+   "id": "SK",
+   "name": "Slovakia",
+   "population_m": 5.4
+  },
+  {
+   "id": "LT",
+   "name": "Lithuania",
+   "population_m": 2.9
+  },
+  {
+   "id": "LV",
+   "name": "Latvia",
+   "population_m": 1.9
+  },
+  {
+   "id": "EE",
+   "name": "Estonia",
+   "population_m": 1.4
+  },
+  {
+   "id": "BG",
+   "name": "Bulgaria",
+   "population_m": 6.4
+  },
+  {
+   "id": "RS",
+   "name": "Serbia",
+   "population_m": 6.6
+  },
+  {
+   "id": "CY",
+   "name": "Cyprus",
+   "population_m": 1.3
+  },
+  {
+   "id": "MT",
+   "name": "Malta",
+   "population_m": 0.55
+  },
+  {
+   "id": "HK",
+   "name": "Hong Kong",
+   "population_m": 7.5
+  },
+  {
+   "id": "CN",
+   "name": "China",
+   "population_m": 1410.0
+  },
+  {
+   "id": "TH",
+   "name": "Thailand",
+   "population_m": 66.0
+  },
+  {
+   "id": "MY",
+   "name": "Malaysia",
+   "population_m": 35.0
+  },
+  {
+   "id": "ID",
+   "name": "Indonesia",
+   "population_m": 283.0
+  },
+  {
+   "id": "PH",
+   "name": "Philippines",
+   "population_m": 115.0
+  },
+  {
+   "id": "VN",
+   "name": "Vietnam",
+   "population_m": 101.0
+  },
+  {
+   "id": "CL",
+   "name": "Chile",
+   "population_m": 19.7
+  },
+  {
+   "id": "CO",
+   "name": "Colombia",
+   "population_m": 53.0
+  },
+  {
+   "id": "PE",
+   "name": "Peru",
+   "population_m": 34.0
+  },
+  {
+   "id": "UA",
+   "name": "Ukraine",
+   "population_m": 38.0
+  }
+ ]
+}

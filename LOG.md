@@ -1,5 +1,25 @@
 # LOG
 
+## 2026-12-24 Japan press list, writers at big titles
+
+- **Six mails wait for Hidde's yes** in drafts/batches/press-jp-2026-12-24.json (private, on hold): five named writers and one magazine desk of a national daily. The text is the Japanese round he approved on 17 December. Not before 5 January (press pause).
+- **Five new names on his LinkedIn list** (press.html#linkedin), one of them also in the batch: one route only. One name that was in doubt is confirmed.
+- **Who fits but has no address, whom first, and what to ask our contact in Kyoto on 7 January** stand in the batch's `notes`. Yomiuri, Mainichi and Sankei gave no tree writer in two rounds: do not repeat those searches.
+- **The 71 Japanese mails of the first rounds went out from 22 December**; no Japanese outlet had answered on the 24th. Judge them mid-January.
+- **Languages** (Hidde): never suggest one for a country that reads English well (Danish, Swedish, Norwegian and Polish are out). Korean in the apps was decided the same day in another session; see its own entry.
+
+## 2026-12-24 the press map
+
+- **A world map of the press rounds** for Hidde (`scripts/press_map.py`, http://127.0.0.1:8766/press.html, local only). His rules: green is a chance, a market worth it where we have not mailed enough yet; sand is done, mailed enough for its size (Japan); grey is the archive, too few trees or no market for us, and a country leaves it by itself once it has the trees. A click opens his four steps (big titles, journalists, LinkedIn, regional). Rebuilt with every digest and after `press_markets.py --done` and `--linkedin`. The mail goals, tree goals and big titles (data/press-big-titles.json) are Claude's first numbers, for Hidde to correct.
+- **A LinkedIn list beside it** (press.html#linkedin): whom he can write now (no mail address, or a week without an answer), with the message to copy and the profile; the rest waits for their mail. Who asked for no more mail is left out.
+- **Big fish, no radio** (Hidde): 168 writers and editors at the national titles of twelve countries added to his LinkedIn list, France and the US deepest; 76 radio mails taken out of the waiting batches (kept under `no_radio`, nothing deleted). The map now judges each country's list: sterk, redelijk or zwak, by the big titles and their writers only. Rules in BRIEF_PRESS.md 3b.
+- **Second round on the lists' quality**: about 190 more writers at big titles found, then every doubtful name looked up for a sign of work in 2025 or 2026. Only confirmed writers count now, and big markets need 15. Left or off the subject: off his list (`check` in data/outreach-linkedin-press.json). France went to sterk, Germany and Spain to redelijk; Italy and Japan stay zwak. 315 confirmed names with a profile can be written now.
+- **Whom first on LinkedIn** (Hidde): 26 names picked by reading, with the reason, on top of press.html#linkedin: ten for 27 to 30 December, the biggest from 5 January. Rule in BRIEF_PRESS.md 3b.
+- **A score per country, potential only** (Hidde: "puur op potentie ... op inwoners geld en mss of je denkt dat het in de cultuur past"): people 40, income per person 35, culture 25 (`potential()` in press_map.py; data/press-income.json from the World Bank, data/press-culture.json is Claude's estimate for him to correct). One list, highest first; colour says what we did: green a chance, sand mailed enough, grey needs trees first.
+- **The Natuurmonumenten of every country** (Hidde's tip from Dutch forestry): 46 societies in 22 countries found, their members' magazine and who decides there, on press.html#organisaties; the lane is in OUTREACH_STRATEGY.md. Natuurmonumenten itself was mailed once (press officer, 2026-10-27), no answer on file. A second mail with the Guardian news is drafted in the session and waits for his yes.
+- **Counts repaired**: 140 of 568 press mails belonged to no market, ten US papers counted as British (both in data/outreach-press-tags.json, private), Czechia read 0 trees instead of 71, and Hidde's 15 LinkedIn messages were in no count (drafts/linkedin-log.json, private).
+- **What it shows**: no national daily in Japan was mailed in 71 mails, and none of Le Monde, Le Figaro or Libération is mailed or on a list. The big titles refuse the night task's fetches ("Could not read" in the previews), so it fills up with smaller ones.
+
 ## 2026-12-24 the apps in Korean, and a press round for Korea
 
 - **Both apps speak Korean** (Hidde: "korea ook aanzetten ... koreaanse taal ... voor de app"): every string on iPhone and Android, the iPhone's permission questions, tree kinds for about 84 in 100 trees (`data/species-names-hand.json` holds the ones Wikipedia lacks), the titles of our twelve Korean trees, and places findable by their Korean name (서울, 파리). It reaches people with the next version of each app. The website stays at seven languages.
