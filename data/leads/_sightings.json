@@ -23669,9 +23669,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "sent by a reader who was not sure which tree it is; judged as a new tree unless the photograph shows one of ours (it then matches no tree we map until a judge says so).",
-   "seen": "2026-12-24"
+   "status": "duplicate",
+   "why": "Photograph viewed 2026-12-24: the row of bare cherries in Square Gabriel-Pierne under the dome of the Institut de France, the same file the same reader sent for par_082 (sighting 4bac4496, its second photograph); it shows our cherries, not a new tree.",
+   "seen": "2026-12-24",
+   "judged": "2026-12-24",
+   "duplicate_of": "paris/par_082"
   },
   {
    "sighting_id": "5824764c-fc57-4545-acbc-1b66882368a4",
@@ -23700,9 +23702,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "sent by a reader who was not sure which tree it is; judged as a new tree unless the photograph shows one of ours (it then matches no tree we map until a judge says so).",
-   "seen": "2026-12-24"
+   "status": "duplicate",
+   "why": "Photograph viewed 2026-12-24: a burred cherry trunk in a cobble ring in Square Gabriel-Pierne, the same file the same reader sent for par_082 (sighting 4bac4496); it shows one of our cherries, not a new tree.",
+   "seen": "2026-12-24",
+   "judged": "2026-12-24",
+   "duplicate_of": "paris/par_082"
   }
  ]
 }

@@ -3135,7 +3135,35 @@
         "taken_month_basis": "the photograph's own date",
         "season_seen": "bare",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-12-24, through the app); viewed and approved on 2026-12-24: a bare cherry in the small square behind the Institut de France: a stout mossy trunk ringed by cobbles, splitting into several limbs that spread wide over stone benches, two more cherries of the same row behind, railings and pale stone buildings, daylight, colour. The further photograph shows the square's row of cherries in front of the Institut's dome. Not an open licence: ask before reuse elsewhere."
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/par_082-the-cherry-of-square-gabriel-piern-4bac4496.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "season_seen": "bare",
+          "source": "contributor",
+          "contributor_user_id": "p_dd9b3b99b728a2210b311565",
+          "sighting_id": "4bac4496-9c98-440a-9bb8-26172ea454a9",
+          "note": "Photographed by a reader and sent through the app (2026-12-24); a viewing pass approved it on 2026-12-24: A cherry trunk in a ring of cobbles in Square Gabriel-Pierne, the Institut de France chapel and the rue de Seine railings behind, the square and row it was sent for; winter daylight, colour. Neither look can match it to the one trunk in our lead (our photograph is from another side and further off), and nothing speaks against it, so it goes in the gallery behind the lead. Species seen: banded, horizontally lenticelled cherry bark, bare winter crown of several stems. Fits the description: a stout trunk in a ring of cobbles opening into several wide limbs, in the little square behind the dome of the Institut de France. Beside the photographs on the page: New: a close trunk view, burred at mid-height, forking at about head height into several stems with old pruning cuts, cobble ring, planter wall and railings behind. Old: the row from the other side and further off, a mossy trunk in a cobble ring by the curved planter wall forking into wide limbs. Trunk proportions are alike; the burr side is not visible in ours. No conflict, no shared feature either... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/par_082-the-cherry-of-square-gabriel-piern-4bac4496-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "source": "contributor",
+          "contributor_user_id": "p_dd9b3b99b728a2210b311565",
+          "sighting_id": "4bac4496-9c98-440a-9bb8-26172ea454a9-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-24 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     }
   ]
 }

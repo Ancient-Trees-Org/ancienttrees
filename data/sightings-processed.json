@@ -13519,12 +13519,28 @@
    "reason": "An old horse chestnut in what looks like a private yard; held not_public, reader asked whether it can be seen from a road or path."
   },
   "0eccfd35-d9a7-4796-8f67-84cab634b9ea": {
-   "outcome": "lead",
-   "date": "2026-12-24"
+   "outcome": "duplicate",
+   "date": "2026-12-24",
+   "reason": "the same photograph as sighting 4bac4496 for par_082",
+   "duplicate_of": "paris/par_082"
   },
   "5824764c-fc57-4545-acbc-1b66882368a4": {
-   "outcome": "lead",
-   "date": "2026-12-24"
+   "outcome": "duplicate",
+   "date": "2026-12-24",
+   "reason": "the same photograph as sighting 4bac4496 for par_082",
+   "duplicate_of": "paris/par_082"
+  },
+  "4bac4496-9c98-440a-9bb8-26172ea454a9": {
+   "outcome": "added",
+   "date": "2026-12-24",
+   "tree_id": "par_082",
+   "city_slug": "paris",
+   "file": "par_082-the-cherry-of-square-gabriel-piern-4bac4496.jpg",
+   "reason": "A cherry trunk in a ring of cobbles in Square Gabriel-Pierne, the Institut de France chapel and the rue de Seine railings behind, the square and row it was sent for; winter daylight, colour. Neither look can match it to the one trunk in our lead (our photograph is from another side and further off),",
+   "lat": 48.8569783333333,
+   "lon": 2.33689666666667,
+   "extras": 1,
+   "pin_checked": "2026-12-24"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

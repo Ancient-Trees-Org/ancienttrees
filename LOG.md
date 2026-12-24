@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-24 reader judge: two photographs on the Cherry of Square Gabriel-Pierné
+
+- **A reader sent two winter photographs of the Square Gabriel-Pierné cherries in Paris (par_082)**: a close view of a burred cherry trunk in its cobble ring, and the row under the Institut de France dome. Both are now in the tree's gallery. Our lead stays on top: neither I nor the blind look could match the trunk to the single tree in our lead, and nothing points to a different tree.
+- The same reader sent the same two files again as "not sure which tree" (0eccfd35, 5824764c). Both are marked `duplicate_of` paris/par_082, and the photo check's twin rule lets those three files through.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, feedback or tips. `--unjudged` was 0 at the start and at the end. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-24 reader judge: two ages for the Champernhayes Lane conifers
 
 - **The reader who added the two conifers by Champernhayes Lane (Wootton Fitzpaine) gave each an age of about 180 years**; both pages now carry it as their estimate (wfz_001, wfz_002), and their Pending is cleared (`reader_edits.py --done`).

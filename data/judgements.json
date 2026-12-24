@@ -607,6 +607,78 @@
    "agreed": null
   },
   {
+   "id": "sight:4bac4496-9c98-440a-9bb8-26172ea454a9",
+   "seen": "2026-12-24",
+   "kind": "photo of a tree we map",
+   "tree": "The Cherry of Square Gabriel-Pierné",
+   "city": "Paris",
+   "species": "Cherry (Prunus sp.)",
+   "photo": "out/sightings/4bac4496-9c98-440a-9bb8-26172ea454a9.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 18,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Cherry (Prunus sp.)"
+   },
+   "verdict": "publish",
+   "reason": "In the gallery of par_082: a cherry trunk in a cobble ring in Square Gabriel-Pierne, plus the reader's wide view of the row under the Institut de France dome; neither look could match the one trunk to our lead, nothing speaks against it, so it stays behind the lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:0eccfd35-d9a7-4796-8f67-84cab634b9ea",
+   "seen": "2026-12-24",
+   "kind": "a tree we do not map",
+   "tree": "",
+   "city": null,
+   "species": null,
+   "photo": "p_dd9b3b99b728a2210b311565/0ECCFD35-D9A7-4796-8F67-84CAB634B9EA.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Duplicate of paris/par_082: the same reader's wide view of the Square Gabriel-Pierne cherries, sent again as not sure which tree; it is on par_082's page from sighting 4bac4496.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:5824764c-fc57-4545-acbc-1b66882368a4",
+   "seen": "2026-12-24",
+   "kind": "a tree we do not map",
+   "tree": "",
+   "city": null,
+   "species": null,
+   "photo": "p_dd9b3b99b728a2210b311565/5824764C-FC57-4545-ACBC-1B66882368A4.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Duplicate of paris/par_082: the same reader's cherry trunk photograph, sent again as not sure which tree; it is on par_082's page from sighting 4bac4496.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:bc700c57-8ed5-4706-883a-f71390612a22",
    "seen": "2026-12-23",
    "kind": "a tree we do not map",

@@ -178,6 +178,24 @@
    "photo": "09a17a38-6cfb-4129-b14b-daed101d8af3",
    "why": "both photos carry one identical coordinate to 13 decimals from an older build without location_kind, so a stale phone position; the picture shows a big pine wearing the region's monumental-tree tag on a villa park lawn, matching the park's two registered Aleppo pines the reader picked",
    "date": "2026-12-23"
+  },
+  {
+   "rule": "twin",
+   "photo": "4bac4496-9c98-440a-9bb8-26172ea454a9",
+   "why": "the same reader sent the same files again as an unsure-which-tree sighting (5824764c, 0eccfd35); both now duplicates of par_082",
+   "date": "2026-12-24"
+  },
+  {
+   "rule": "twin",
+   "photo": "0eccfd35-d9a7-4796-8f67-84cab634b9ea",
+   "why": "duplicate sending of the same reader's second photograph for par_082 (4bac4496); the lead is marked duplicate_of paris/par_082",
+   "date": "2026-12-24"
+  },
+  {
+   "rule": "twin",
+   "photo": "4bac4496-9c98-440a-9bb8-26172ea454a9-extra-1",
+   "why": "the same reader sent this file again as an unsure-which-tree sighting 0eccfd35, now a duplicate of par_082",
+   "date": "2026-12-24"
   }
  ]
 }
