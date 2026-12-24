@@ -1152,8 +1152,8 @@ setTimeout(function(){
         ]),
         (f"{base}/netherlands.html", "country page (Contract G)", [
             ("maplibregl-canvas", "country map canvas (JS ran)"),
-            ("ctry-row", "ranked city list rendered"),
-            ("oldest tree", "oldest-tree block"),
+            ("ctry-row", "the city and tree rows"),
+            ("Photographed by visitors", "visitors' photographs first (Contract G v1.31)"),
         ]),
         (f"{base}/contribute.html", "contribute", [
             ('id="suggest"', "native suggestion form"),
