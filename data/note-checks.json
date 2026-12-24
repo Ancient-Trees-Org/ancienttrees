@@ -1419,6 +1419,16 @@
    "outcome": "holds",
    "what": "already on the page: the low fork, the girth comparison with the Willistown sycamore and the spot on Montgomery Avenue came from the same reader when they added the tree",
    "closed": "2026-12-23"
+  },
+  "p_48cd024c76fcb12fe2d458cc|cvq_001": {
+   "tree_id": "cvq_001",
+   "city": "calvert",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-12-24T07:50:11.631007+00:00",
+   "flagged": "2026-12-24T07:52:01",
+   "status": "open"
   }
  }
 }
