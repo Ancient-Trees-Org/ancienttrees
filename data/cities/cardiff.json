@@ -355,7 +355,22 @@
         "moved_m": 11,
         "date": "2026-12-20",
         "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/crd_008-bute-park-wellingtonia-303fdd1b.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "source": "contributor",
+          "contributor_user_id": "p_0edbcfa5571943fb75fec6af",
+          "sighting_id": "303fdd1b-2d75-464d-9ed3-1bb4ec98644a",
+          "note": "Photographed by a reader and sent through the app (2026-12-24); a viewing pass approved it on 2026-12-24: A giant sequoia in the Blackweir woodland of Bute Park, seen from its foot up a straight red trunk among bare broadleaves, 68 m from our confirmed pin. Neither look can match a feature on the trunk to the page's photograph, nothing speaks against it and the GPS sits within one tree's reach, so it goes in the gallery behind the lead. Species seen: thick, soft, red-brown fibrous bark on a single straight trunk with a broad flared base, short drooping scale-leaved branches high up. Fits the description: a lone giant sequoia in deciduous woodland at the north end of Bute Park, trunk clearly several metres round, the tallest conifer in frame. Beside the photographs on the page: Both show a single red-barked giant sequoia in the Blackweir woodland. New: from the base looking up, flared foot, crown high, bare broadleaves around. Old: from further off, ivy up the left of the trunk, a slight bend, evergreen conifers behind. No scar or limb can be matched across the two angles; nothing shows two different trees, and the GPS lies 68 m from our confirmed pin... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "crd_013",

@@ -5803,8 +5803,7 @@
    }
   },
   "b777e8ed-5b12-4f4d-8c7f-767f1291e22e": {
-   "edit_since": "2026-12-24T10:03:49",
-   "seen_at": "2026-12-24T09:19:56",
+   "seen_at": "2026-12-24T10:04:47",
    "tree": "lubeck/lbk_001",
    "values": {
     "age": null,
@@ -5816,7 +5815,7 @@
      12
     ],
     "name": "Pedunculate Oak in Lübeck",
-    "note": null,
+    "note": "a9b5abea3f9a59eb",
     "species": "Pedunculate Oak"
    }
   },

@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-24 reader judge: a second photo of the Bute Park Wellingtonia, the Fritz Reuter Oak note follows its reader
+
+- **Cardiff, crd_008 Bute Park Wellingtonia**: a reader's photograph from the foot of a giant sequoia in the Blackweir woodland, 68 m from our confirmed pin, is in the gallery behind the lead. Neither our look nor the blind one could match a trunk feature across the two angles, and nothing speaks against it (2026-12-20 rule).
+- **Lübeck, lbk_001**: the reader who added the Fritz Reuter Oak changed their words; their note follows the edit (the story never quoted it).
+- No copyright notices, reports, note checks or feedback open; `reader_backlog.py --unjudged` empty at start and end. The 12 old own-account leads in _sightings.json (Nara, Kumamoto, Fukuoka, Amersfoort, Sept to Oct) stay as they were.
+
 ## 2026-12-24 six old trees around Valsavarenche in the app (Hidde: "ik wil natuurlijk dat je ze in de app zet")
 
 - **New in the app, Aosta Valley, for a friend of Hidde who is going there**: valsavarenche (vsv_001 the Great Larch of Bien, vsv_002 the Sycamore of Dégioz), rhemes-notre-dame (rnn_001 the Great Larch of Artalle), valgrisenche (vgr_001 the Great Larch of Arolla, 5.72 m, the thickest registered larch in the region), cogne (cgn_001 the Ash of Buthier) and la-salle (lsa_002 the Chestnut of Derby, 7.63 m). App first: no web page until a reader adds something.
