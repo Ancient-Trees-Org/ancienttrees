@@ -5356,19 +5356,15 @@
    ]
   },
   "p_641c595161a3f130f923a45b": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-24",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "dcf42c22-9f2e-4814-9085-91bb70647a4b",
      "tree_id": "dvr_001",
-     "tree_name": "The Doveridge Yew",
-     "city": "Doveridge",
-     "city_slug": "doveridge",
-     "display_name": null,
-     "live": "2026-12-24"
+     "mailed": "2026-12-24"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
