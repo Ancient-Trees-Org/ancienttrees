@@ -99,6 +99,28 @@ def test_an_unmatched_trunk_goes_up_unless_its_place_speaks_against_it():
         assert "two different" in sp.same_tree_problem(verdict(**kw), OTHERS, (), near), "a no stays a hold"
 
 
+def test_an_unmatched_trunk_with_two_sure_places_is_a_new_tree():
+    """Hidde, 2026-12-24: "just put it as a new tree if youre doubting"."""
+    real = sp.load
+    pin = {"precision": "confirmed"}
+    sp.load = lambda p, d=None: ({"trees": [{"id": "t", "location_precision": pin["precision"]}]}
+                                 if os.sep + "cities" + os.sep in str(p) else real(p, d))
+    e = {"sighting_id": "a", "city_slug": "x", "tree_id": "t", "latitude": 1.0, "longitude": 1.0,
+         "distance_m": 193, "location_kind": "device"}
+    try:
+        assert sp.another_tree(e, {})
+        assert sp.another_tree(dict(e, location_kind="photo"), {})
+        for kind in ("placed", None):
+            assert sp.another_tree(dict(e, location_kind=kind), {}) is None, "not a sure place: " + str(kind)
+        assert sp.another_tree(dict(e, distance_m=40), {}) is None, "near our pin is no other tree"
+        same_visit = {"b": {"outcome": "added", "tree_id": "t", "lat": 1.0, "lon": 1.0}}
+        assert sp.another_tree(e, same_visit) is None, "the same spot already showed our trunk"
+        pin["precision"] = "approximate"
+        assert sp.another_tree(e, {}) is None, "our own pin is not sure"
+    finally:
+        sp.load = real
+
+
 def test_our_own_pin_echoed_back_is_no_evidence():
     base = {"city_slug": "x", "tree_id": "t", "latitude": 1.0, "longitude": 1.0, "distance_m": 2040}
     assert sp.against(dict(base, location_kind="device")), "a real fix 2 km off speaks against it"
@@ -135,6 +157,7 @@ if __name__ == "__main__":
         test_a_lead_that_shows_no_one_tree_compares_nothing()
         test_cannot_tell_is_only_for_a_hidden_trunk()
         test_an_unmatched_trunk_goes_up_unless_its_place_speaks_against_it()
+        test_an_unmatched_trunk_with_two_sure_places_is_a_new_tree()
         test_our_own_pin_echoed_back_is_no_evidence()
         test_a_photograph_on_its_side_is_turned_before_anybody_compares()
         test_no_photo_on_the_page_needs_no_comparison()

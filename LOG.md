@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-24 three rules from Hidde, and the iPhone app compiles again
+
+- **A reader's tree nobody can match goes live as a new one** (DECISIONS): `another_tree()` in sightings_publish.py turns a `doubt_location` hold into `other_tree` when both places are sure. BRIEF_READER_JUDGE.md and test_same_trunk.py say the same.
+- **Ambassador asks count a yes by mail** (`ambassador_yes_by_mail()`): the digest page read 0 on a day two people had answered our invitation. One who also pressed the button counts once.
+- **`spam_mail.py --ignore <address>`** takes a sender off the digest page for good; the list lives in out/, never in git.
+- iOS: main did not compile (BottomSheet's grip row, since d56b69ae6); one expression again in 0313ca21b.
+
 ## 2026-12-24 reader judge: the Seoul zelkova gets its real photograph
 
 - **seo_006, the Hwayang-dong Zelkova (Seoul)**: our lead, a Commons file named for this tree, showed an evergreen conifer that cannot be a zelkova. Its own register and ko.wikipedia name a zelkova, and a reader's photograph of the tree's Seoul Natural Heritage sign agrees. That lead is held (`held_why`, kept in `photo_replaced`). The reader's whole-tree winter photograph (c19e5fa3, about 20 m from our confirmed pin) now leads. Their photograph of the sign (79b3f5e5) is in the gallery as `sign_subject`. Both blind looks said "different tree" only against the conifer, which is why the lead came off with `ours_was_wrong` (register and wiki links). To pass the compare step, the sign photo was set to held for a moment and then approved again.

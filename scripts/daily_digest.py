@@ -2303,6 +2303,27 @@ def quiet_ambassadors_line(today):
     return "**Quiet ambassadors:** %s." % "; ".join(rows) if rows else ""
 
 
+def ambassador_yes_by_mail(subs, doc=None):
+    """[(day, 1)] for everyone who said yes to our invitation by mail.
+
+    Hidde, 2026-12-24: the page said no new requests while two people had said
+    yes that morning ("kun je dat soort informatie niet aan elkaar laten
+    rijmen?"). A yes by mail has no submissions row; it is a badge granted to
+    somebody we invited. One who also pressed the button counts once."""
+    import people
+    if doc is None:
+        try:
+            doc = json.load(open(os.path.join(ROOT, "data", "ambassadors.json"), encoding="utf-8"))
+        except Exception:
+            return []
+    code = lambda u: people.ref(u) if u else None  # noqa: E731
+    asked = {code(r.get("user_id")) for r in subs if r.get("kind") == "ambassador"}
+    invited = {(code(i.get("user_id")), i.get("place_slug")) for i in doc.get("invited") or []}
+    return [(str(a.get("since") or ""), 1) for a in doc.get("ambassadors") or []
+            if a.get("since") and (code(a.get("user_id")), a.get("place_slug")) in invited
+            and code(a.get("user_id")) not in asked]
+
+
 def ambassador_requests_section(today):
     """Every open ambassador request, near the top, until the badge is granted.
 
@@ -2623,7 +2644,8 @@ def day_by_day_section(today):
                     and not is_ours(r.get("user_id")) and not is_mail(r)
                     and not (r.get("why") or "").startswith("vote undone")]
             fill("New trees added", ((r["created_at"], 1) for r in subs if r.get("kind") in ("tree", "city")))
-            fill("Ambassador asks", ((r["created_at"], 1) for r in subs if r.get("kind") == "ambassador"))
+            fill("Ambassador asks", [(r["created_at"], 1) for r in subs if r.get("kind") == "ambassador"]
+                 + ambassador_yes_by_mail(subs))
             feedback = [r for r in subs if r.get("kind") not in ("tree", "city", "ambassador")
                         and not is_vote(r)]
             # One row per kind, in the table itself (Hidde, 2026-11-24: "can

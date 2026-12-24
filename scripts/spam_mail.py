@@ -20,6 +20,7 @@ Read-only, on the Mac only, one login at most per hour (google_gate.py; the
 answer is kept in out/spam-mail.json, outside git).
 
     python3 scripts/spam_mail.py          # look now and print what the row would show
+    python3 scripts/spam_mail.py --ignore <address>   # Hidde said no: never on the page again
 """
 import datetime
 import email
@@ -35,6 +36,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = os.path.join(ROOT, "out", "spam-mail.json")
+IGNORED = os.path.join(ROOT, "out", "spam-ignored.json")  # addresses, so outside git
 MAX_AGE_S = 3600
 DAYS = 30  # Google deletes spam after thirty
 SALES = re.compile(r"unsubscribe|reply stop|opt[- ]?out|not a good fit\?", re.I)
@@ -128,9 +130,26 @@ def mails(now=None, fresh=False, reader=read):
     return got
 
 
+def ignored():
+    try:
+        with open(IGNORED, encoding="utf-8") as fh:
+            return set(json.load(fh))
+    except (OSError, ValueError):
+        return set()
+
+
+def ignore(address):
+    """Hidde, 2026-12-24, on one sender: "negeren vanaf nu"."""
+    os.makedirs(os.path.dirname(IGNORED), exist_ok=True)
+    with open(IGNORED, "w", encoding="utf-8") as fh:
+        json.dump(sorted(ignored() | {address.strip().lower()}), fh, indent=1)
+
+
 def to_show(got, last_look):
     """What belongs on the page: a known sender until it leaves spam, a
-    stranger until he has looked."""
+    stranger until he has looked, never one he said to ignore."""
+    no = ignored()
+    got = [m for m in got if (m.get("from") or "").lower() not in no]
     return [m for m in got if m["kind"] == "known" or not last_look or m["first"][:19] > last_look[:19]]
 
 
@@ -166,6 +185,11 @@ def digest_part(last_look, got=None):
 
 
 def main():
+    if "--ignore" in sys.argv:
+        ignore(sys.argv[sys.argv.index("--ignore") + 1])
+        import digest_state
+        digest_state.changed("spam sender ignored")
+        return 0
     got = mails(fresh=True)
     for m in got:
         print("%-7s %s  %s <%s>  %s" % (m["kind"], m["date"], m["name"], m["from"], m["subject"]))

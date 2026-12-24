@@ -1165,6 +1165,32 @@ def against(entry):
     return f"it was taken {round(d)} m from our pin, further than one tree explains ({reach} m)"
 
 
+def another_tree(entry, done):
+    """Why a photograph nobody can match is a tree of its own, or None.
+
+    Hidde, 2026-12-24, on a doubt we kept holding: "just put it as a new tree
+    if youre doubting ... en ik zou zorgen dat dingen niet tegengehouden
+    worden, maar gewoon live geknald worden". Both places must be sure: the
+    photograph's own fix (`device`, `photo`) and our pin (not approximate). A
+    photograph of the same visit that did show our trunk from the same spot
+    says the fix is off, not the tree (the Chiang Mai yang na, the same day)."""
+    if entry.get("location_kind") not in ("device", "photo"):
+        return None
+    path = os.path.join(ROOT, "data", "cities", f"{entry.get('city_slug')}.json")
+    tree = next((t for t in load(path, {}).get("trees", []) if t.get("id") == entry.get("tree_id")), {})
+    if tree.get("location_precision") != "confirmed":
+        return None
+    far = against(entry)
+    if not far:
+        return None
+    for sid, d in done.items():
+        if (sid != entry.get("sighting_id") and d.get("outcome") == "added" and d.get("tree_id") == entry.get("tree_id")
+                and d.get("lat") is not None and d.get("lon") is not None
+                and abs(d["lat"] - entry["latitude"]) < 0.0003 and abs(d["lon"] - entry["longitude"]) < 0.0003):
+            return None
+    return far
+
+
 def same_tree_problem(r, others, off=(), entry=None):
     """Why this approval may not go up, or None. `others` is page_photos(),
     `off` the names among them that taken_off() gives. With the queue's
@@ -1553,6 +1579,11 @@ def main():
         if not entry:
             print(f"  {sid}: not in the queue, skipped (run sightings_inbox.py first)")
             continue
+        if verdict == "hold" and reason.strip().startswith("doubt_location"):
+            far = another_tree(entry, done)
+            if far:
+                verdict = "other_tree"
+                reason = f"no look could match it to our trunk and {far}, both places exact. {reason}"
         if verdict == "other_tree":
             # A different tree than the one it was sent for: a new tree's
             # lead, never a reject. `other_tree` in done is not reopened by

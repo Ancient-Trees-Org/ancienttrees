@@ -1,5 +1,9 @@
 # Decisions
 
+## 2026-12-24: doubt about a reader's tree is a new tree, not a hold
+
+On a yang na held in Chiang Mai because nobody could match its trunk: "just put it as a new tree if youre doubting in these situation and send an email", and "ik zou zorgen dat dingen niet tegengehouden worden, maar gewoon live geknald worden". So: the photograph has its own exact location, our pin is confirmed, the two are apart, and the trunk cannot be matched, then it goes live as a new tree with the ordinary mail, until something proves it is the same one. One check first: another photograph of the same visit, from the same spot, that does show our trunk means the location is off and the photograph is ours.
+
 ## 2026-12-22: numbers on a profile, badges later, the leaderboard asked about first
 
 After a look at how others reward people (Google Maps, Reddit, iNaturalist; Polarsteps does not), Hidde wanted something small: "Het is niet een game, maar een klein beetje gamification is wel leuk". On the design with real profiles, "die ziet er een stuk beter uit", and then: "zullen we anders badges voor later bewaren maar al wel de stats live gaan zetten met een leaderboard waar op staat coming soon under plus let us know if youre interested?" So the counts are on every profile and free, badges are not built, and the leaderboard is one card saying it is coming with Plus, whose button puts the account on the list the Plus question already keeps (`plus_waitlist`; no new data about anybody, no price). How many press it (event `plus-tellme`, from `leaderboard`) says whether to build it.

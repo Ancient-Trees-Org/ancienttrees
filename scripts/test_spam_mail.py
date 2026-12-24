@@ -19,6 +19,19 @@ def kind(frm, subject="Hello", body="I love your map.", to=US, bulk=False):
     return s.sort_out(frm, to, subject, bulk, body, *KNOWN)
 
 
+def test_a_sender_he_said_to_ignore_stays_off():
+    """Hidde, 2026-12-24: "negeren vanaf nu"."""
+    real = s.IGNORED
+    with tempfile.TemporaryDirectory() as d:
+        s.IGNORED = os.path.join(d, "ignored.json")
+        try:
+            got = [{"from": f, "kind": "person", "first": "2026-12-24T08:00:00"} for f in ("a@x.example", "b@x.example")]
+            s.ignore("A@x.example")
+            assert [m["from"] for m in s.to_show(got, None)] == ["b@x.example"]
+        finally:
+            s.IGNORED = real
+
+
 def test_who_gets_a_line():
     assert kind("editor@paper.example", bulk=True) == "known", "a known sender's list header hides nothing"
     assert kind("other@trust.example") == "known"
