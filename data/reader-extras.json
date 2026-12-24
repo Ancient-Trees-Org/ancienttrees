@@ -3514,6 +3514,17 @@
    },
    "tree": "colchester/cls_002"
   },
+  "a018217b-ba25-4f02-b40f-e0f2521ebd9d": {
+   "extras": {
+    "1": {
+     "date": "2026-12-24",
+     "reason": "screenshot",
+     "verdict": "left_out",
+     "what": "a Google Lens translation screen of the sign at the tree"
+    }
+   },
+   "tree": "chiang-mai/cnx_004"
+  },
   "a037b3e9-0095-40b2-a911-f5bb95983577": {
    "extras": {
     "1": {

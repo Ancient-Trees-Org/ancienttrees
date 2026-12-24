@@ -498,6 +498,59 @@
    "agreed": null
   },
   {
+   "id": "lead:a018217b-ba25-4f02-b40f-e0f2521ebd9d",
+   "seen": "2026-12-24",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Chiang Mai",
+   "city": null,
+   "species": null,
+   "photo": "p_2321c482caf037b1114cb7c2/A018217B-BA25-4F02-B40F-E0F2521EBD9D.jpg",
+   "reader_note": "Jack fruit tree  Artocarpus heterophyllus on a mountain top Buddist temple",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Live as chiang-mai/cnx_004. The photograph shows a big gnarled jackfruit in the upper courtyard of Wat Phra That Doi Suthep, ringed by a golden rail with bells; the photograph's own GPS puts it there. The sign at the tree (read through the reader's translation screen) warns of falling jackfruit, confirming the species. Somewhat special: an old temple tree. The translation screenshot stays off the page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:39f14880-0a73-47f5-89f8-06803d386437",
+   "seen": "2026-12-24",
+   "kind": "a tree we do not map",
+   "tree": "Black Pine",
+   "city": null,
+   "species": "Black Pine",
+   "photo": "p_33155e1a0ba48694a88c3b27/39F14880-0A73-47F5-89F8-06803D386437.jpg",
+   "reader_note": "very big!",
+   "reader_girth_cm": 300,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Black Pine"
+   },
+   "verdict": "publish",
+   "reason": "Live as wootton-fitzpaine/wfz_001. The photograph shows a tall single-stemmed conifer above the bracken in a Dorset wood, the phone's own fix at it; about 3 m round by the reader. Somewhat special: a big conifer standing over the wood. Species left open (the reader says black pine; the drooping sprays read as a Douglas fir or hemlock). Unsure whether a path passes it, so it goes live with an honest access line.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:bc700c57-8ed5-4706-883a-f71390612a22",
    "seen": "2026-12-23",
    "kind": "a tree we do not map",

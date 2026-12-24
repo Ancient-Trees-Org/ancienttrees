@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-24 reader judge: a Doi Suthep jackfruit and a Dorset conifer live from readers' photographs
+
+- **chiang-mai/cnx_004, The Jackfruit of Wat Phra That Doi Suthep, is live.** It stands in the temple's upper courtyard, and the photograph's own GPS fix is at it. The reader also sent a Google Lens screen of the sign tied to the rail, "Please be careful. The jackfruit is falling." I took the sign as true: it settles the species and goes in the story. The screenshot stays off the page (`screenshot`). The reader's 340 years is on the page as a visitor's estimate.
+- **wootton-fitzpaine/wfz_001, The Big Conifer of Champernhayes Lane, is live as a new one-tree place in west Dorset.** The phone's own fix puts it in woodland by the lane. The girth of about 3 m is the visitor's. The reader called it a black pine, but its soft drooping sprays look more like a Douglas fir or a hemlock, so the species is left open as "Conifer". We cannot tell whether a path passes it, so it went live with an access line that says so. The app tree (3001) arrived while this run was going, and the intake filed it.
+- Submission 2997 (Lower Saxony) still has no sighting or photograph in the database. It is about 25 minutes old, so its `tip:2997` stays unjudged rather than being judged blind.
+- Titles were added in seven languages for both trees. `--unjudged` was 0 at the start and the end. qa source checks, preflight (0 problems), i18ncheck and season_seen are all clean. No copyright notices, queue photographs, reports, note checks, reader edits or feedback were waiting.
+
 ## 2026-12-24 night run (third attempt): nothing to write, smoke fix still unproven
 
 - No claims stood. `leads.py --ready` lists one lead (Winnipeg cottonwood, no source). `passcheck.py --pending` is mostly stale files, and the real shelf is under the six-candidate floor. Own research stays paused.

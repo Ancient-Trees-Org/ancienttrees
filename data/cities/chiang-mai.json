@@ -243,6 +243,57 @@
           "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-06 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
       ]
+    },
+    {
+      "id": "cnx_004",
+      "name": "The Jackfruit of Wat Phra That Doi Suthep",
+      "species": "Jackfruit (Artocarpus heterophyllus)",
+      "age_estimate": "about 340 years, by a visitor's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Wat Phra That Doi Suthep, upper terrace, Doi Suthep, Mueang Chiang Mai",
+        "latitude": 18.8048861111111,
+        "longitude": 98.9212583333333,
+        "neighbourhood": "Doi Suthep"
+      },
+      "how_to_recognise": "In the paved upper courtyard beside a white shrine with a gilded gable: a gnarled grey trunk on a stone-faced plinth, ringed by a golden rail hung with bells and a white sign, its dark crown spreading over the courtyard.",
+      "access": "In the upper courtyard of Wat Phra That Doi Suthep, a working temple on the mountain west of the city, open to visitors by day. Foreign visitors are usually asked for a small entry fee; dress modestly, with shoulders and knees covered.",
+      "paid_entry": true,
+      "story": "Its fruit drops hard enough that the temple has tied a sign to the rail around its trunk, asking people to be careful because the jackfruit falls. The tree grows on the upper terrace of Wat Phra That Doi Suthep, the temple on the mountain above Chiang Mai, founded in the 14th century. A visitor puts it at about 340 years old.",
+      "verified_sources": [
+        "https://en.wikipedia.org/wiki/Wat_Phra_That_Doi_Suthep (the temple on Doi Suthep, founded in the 14th century)",
+        "Sign on the rail at the tree, by the temple, photographed and translated by a reader 2026-12-24: 'Please be careful. The jackfruit is falling.'"
+      ],
+      "found_by_reader": {
+        "sighting_id": "a018217b-ba25-4f02-b40f-e0f2521ebd9d",
+        "date": "2026-12-24"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "a018217b-ba25-4f02-b40f-e0f2521ebd9d",
+        "moved_m": 0,
+        "date": "2026-12-24",
+        "note": "The pin marks where a reader stood to photograph this tree (the photograph's own location); the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-24 reader judge: sent by a reader (a018217b-ba25-4f02-b40f-e0f2521ebd9d, through the app). Photograph viewed: the whole jackfruit from its foot in the paved temple courtyard: a gnarled, knobbly grey trunk ringed by a golden rail hung with bells and a white sign, on a stone-faced plinth beside a white shrine with a gilded gable, the dense dark-green crown spreading over the courtyard and the eaves of a pavilion, blue sky, daylight, colour. The further photograph is a Google Lens screen of the sign on the rail, translated from Thai: 'Please be careful. The jackfruit is falling.' The sign is taken as true (CLAUDE.md, 2026-12-23) and confirms the species the reader gave. The Thai original on the sign is not legible in the photograph; only the reader's translation is. Published under the closed list for a reader's tree. The reader's own figures: species 'Jack fruit tree, Artocarpus heterophyllus', age '340', girth none. The age is stated as theirs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/cnx_004-jackfruit-of-wat-phra-that-doi-suthep.jpg",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1204,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_2321c482caf037b1114cb7c2",
+        "sighting_id": "a018217b-ba25-4f02-b40f-e0f2521ebd9d",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-24, through the app); viewed and approved on 2026-12-24: the whole jackfruit from its foot in the paved temple courtyard: a gnarled, knobbly grey trunk ringed by a golden rail hung with bells and a white sign, on a stone-faced plinth beside a white shrine with a gilded gable, the dense dark-green crown spreading over the courtyard and the eaves of a pavilion, blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere."
+      }
     }
   ]
 }

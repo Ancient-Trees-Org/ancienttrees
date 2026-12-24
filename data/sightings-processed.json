@@ -13493,8 +13493,16 @@
    "pin_checked": "2026-12-24"
   },
   "a018217b-ba25-4f02-b40f-e0f2521ebd9d": {
-   "outcome": "lead",
-   "date": "2026-12-24"
+   "outcome": "published",
+   "date": "2026-12-24",
+   "tree_id": "cnx_004",
+   "reason": "A jackfruit at Wat Phra That Doi Suthep we did not map; the photograph's own GPS at the temple's upper courtyard."
+  },
+  "39f14880-0a73-47f5-89f8-06803d386437": {
+   "outcome": "published",
+   "date": "2026-12-24",
+   "tree_id": "wfz_001",
+   "reason": "A big conifer in woodland near Wootton Fitzpaine we did not map; the phone's own fix at the tree."
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
