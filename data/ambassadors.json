@@ -5912,7 +5912,8 @@
         "par_078",
         "par_079",
         "par_080",
-        "par_081"
+        "par_081",
+        "par_082"
       ],
       "since": "2026-11-02",
       "mailed": [
@@ -5934,7 +5935,14 @@
           "to": "p_cdc28055a82c5ea92ef49afc"
         }
       ],
-      "owed": {}
+      "owed": {
+        "p_cdc28055a82c5ea92ef49afc": [
+          "par_082"
+        ],
+        "p_dd9b3b99b728a2210b311565": [
+          "par_082"
+        ]
+      }
     },
     "new-orleans": {
       "trees": [
@@ -6695,7 +6703,8 @@
         "cnx_003"
       ],
       "since": "2026-11-22",
-      "mailed": []
+      "mailed": [],
+      "owed": {}
     },
     "horn-bremen": {
       "trees": [
