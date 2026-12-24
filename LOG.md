@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-24 night run, fourth attempt of the window: nothing workable
+
+No claims standing, 0 READY leads, nothing awaiting a writer that is not a stale file or a duplicate of a live tree (passcheck --pending shows only "already published" or id/pin collisions), own research paused, enrich says nothing to do. Shipped nothing. Left for a session: iOS app schedule failures (3 in a row), 5 unmerged branches, stale data/research/*-verified.json files to delete.
+
 ## 2026-12-24 night run, third attempt of the window: nothing workable
 
 - Same state as the two before: no claims, READY 0, enrich nothing to do, own research paused, iOS UI tests (2 of 522) need the simulator. Health also shows the open Perth app-bug row (waits on the reader). Shipped nothing.
