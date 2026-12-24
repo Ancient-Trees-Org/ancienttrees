@@ -1,9 +1,9 @@
 {
  "generated": "scripts/tagged_shown.py",
  "since": "2026-11-01",
- "google_data_through": "2026-12-22",
- "tagged_pages_shown": 1054,
- "impressions": 4503,
+ "google_data_through": "2026-12-23",
+ "tagged_pages_shown": 1055,
+ "impressions": 4504,
  "clicks": 95,
  "pages": [
   {
@@ -10127,6 +10127,16 @@
    ],
    "first_day": "2026-11-03",
    "last_day": "2026-11-03"
+  },
+  {
+   "path": "/lisbon/bela-sombra-of-praca-antonio-sardinha",
+   "impressions": 1,
+   "clicks": 0,
+   "days": [
+    "2026-12-22"
+   ],
+   "first_day": "2026-12-22",
+   "last_day": "2026-12-22"
   },
   {
    "path": "/lisbon/belas-sombras-of-jardim-antonio-feijo",

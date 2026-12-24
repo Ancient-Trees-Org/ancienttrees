@@ -269,6 +269,14 @@
    "published": "2026-12-17",
    "found": "2026-12-19",
    "digest": "2026-12-18"
+  },
+  {
+   "id": "tag:google.com,2013:googlealerts/feed:6744406268670852753",
+   "title": "Sutjeska National Park - Bosnia and Herzegovina - Newswav",
+   "link": "https://newswav.com/video/sutjeska-national-park-bosnia-and-herzegovina-V2612_SRiwQl",
+   "published": "2026-12-23",
+   "not_us": true,
+   "found": "2026-12-24"
   }
  ],
  "rule": "Spikes of new phones per country and Google Alerts items, written by scripts/press_watch.py (Hidde, 2026-12-07). Public facts only: a post's outlet and address, never the people in its comments.",
