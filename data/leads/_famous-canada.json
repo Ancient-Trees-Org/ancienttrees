@@ -127,7 +127,9 @@
    "lng": -97.12922,
    "city": "Winnipeg",
    "status": "lead",
-   "reason": "2026-12-24: needs one look from the street to see it still stands."
+   "reason": "2026-12-24: needs one look from the street to see it still stands.",
+   "needs_verification": true,
+   "write_pass_note": "2026-12-24 write pass: not written. The lead carries no source, no verify_notes, no age or measurement and no access evidence for the school grounds; there is nothing verified to write a story from (hard rule 2) and every published tree must name a source. It was READY only because the prose reason passed has_source_evidence(); flagged needs_verification so leads.py stops offering it. Needs a verify pass (Canada is open to research): two sources for existence and species, whether it stands, and whether it can be seen from public ground."
   },
   {
    "name": "Royal Botanical Gardens heritage trees, Hamilton (about 19 trail trees)",
