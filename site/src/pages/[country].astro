@@ -9,8 +9,9 @@ import { nTrees } from "../lib/tree-count";
 import { ageInSentence, ageShort } from "../lib/age-short";
 import Base from "../layouts/Base.astro";
 import TreeCard from "../components/TreeCard.astro";
+import { placeHref } from "../lib/place-page";
 import { cityIsRenderable, renderableTrees, treeSlugsForCity, type CityEntry } from "../lib/trees";
-import { collectionEntries, MODES } from "../lib/collection-rank";
+import { collectionEntries, collectionHasPage, MODES } from "../lib/collection-rank";
 import { COUNTRY_MIN_CITIES, GROUP_ORDER, speciesGroup, speciesCommon, speciesScientific, speciesPageSlugs } from "../lib/species";
 import { usablePhoto, imgSrcset, cityFace, countryFaceTree, faceTreesOf, metaImageUrls, ogImageUrl, NO_PHOTO_SVG } from "../lib/images";
 import { breadcrumbSchema, ldScript, SITE_SCHEMA, BASE_URL } from "../lib/schema";
@@ -186,7 +187,7 @@ const rows = ranked.map((c, i) => {
   // "7 trees · oldest" with nothing after it read as a broken line (2026-10-04).
   const oldestAge = cityOldest ? ageShort(cityOldest) : null;
   if (oldestAge) sub += ` · oldest ${oldestAge}`;
-  return { i: i + 1, slug: c.slug, cityName: c.cityName, ph, sub };
+  return { i: i + 1, slug: c.slug, cityName: c.cityName, ph, sub, city: c.city };
 });
 
 // What actually grows here, grouped the way the species index groups it.
@@ -240,7 +241,7 @@ const stateRows = [...statePageBy.entries()].map(([st, slug]) => {
 const countrySlugSet = new Set(countryCities.map((c) => c.id));
 // collectionEntries rather than coll.data.entries: a generated collection holds
 // an empty array on disk and ranks itself at build time.
-const relColls = collections.filter((coll) =>
+const relColls = collections.filter((coll) => collectionHasPage(coll, citiesBySlug) &&
   collectionEntries(coll, citiesBySlug).some((e) => countrySlugSet.has(e.city_slug)));
 const collLine =
   relColls.length > 0
@@ -340,7 +341,7 @@ const mapScript = areaMapScript(
           <h2>Every place we map in {disp}</h2>
           <div class="ctry-list">
             {rows.map((r) => (
-              <a class="ctry-row" href={`/${r.slug}`}>
+              <a class="ctry-row" href={placeHref(r.slug, r.cityName, r.city.data.trees)}>
                 <span class="ctry-rank">{r.i}</span>
                 <Fragment set:html={r.ph} />
                 <span class="ctry-body"><b>{r.cityName}</b><span>{r.sub}</span></span>
@@ -382,7 +383,7 @@ const mapScript = areaMapScript(
               {oldestTrees.map((r) => (
                 <Fragment>
                   <TreeCard tree={r.tree} citySlug={r.stat.slug} treeSlug={r.tslug} note={r.note} omitAge />
-                  <p class="coll-citycta"><a href={`/${r.stat.slug}`}>{r.stat.cityName} &rarr;</a></p>
+                  <p class="coll-citycta"><a href={placeHref(r.stat.slug, r.stat.cityName, r.stat.city.data.trees)}>{r.stat.cityName} &rarr;</a></p>
                 </Fragment>
               ))}
             </Fragment>

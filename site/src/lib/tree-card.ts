@@ -55,6 +55,9 @@ export interface CardModel {
   seen?: boolean;
   /** The photo credit's HTML (creditLineHtml), or "". */
   creditHtml?: string;
+  /** Who photographed it and when, on the city page (reader-names-js.ts fills
+   *  the name of a public profile), as HTML, or "". */
+  byHtml?: string;
   /** "Read its story in the app" for a tree without a page, as HTML, or "". */
   appHtml?: string;
 }
@@ -93,6 +96,7 @@ export function treeCardHtml(m: CardModel, w: CardWords): string {
   var meta = metaHtml ? '<p class="tree-meta">' + metaHtml + "</p>" : "";
   var credit = m.creditHtml ? '<p class="tree-card-credit">' + m.creditHtml + "</p>" : "";
   var app = m.appHtml || "";
+  var by = m.byHtml ? '<p class="tree-card-by">' + m.byHtml + "</p>" : "";
 
   if (m.variant === "highlight") {
     var hl = m.hl || m.photo;
@@ -127,7 +131,7 @@ export function treeCardHtml(m: CardModel, w: CardWords): string {
       (showSeen ? '<div class="tag-row tree-row-tags">' + seen + "</div>" : "") + "</div>";
     out += '<div class="tree-row-save">' + button(m.savePhoto) + "</div>";
   } else {
-    out += '<div class="tree-card-top">' + heading + "</div>" + meta + story + app + credit;
+    out += '<div class="tree-card-top">' + heading + "</div>" + meta + by + story + app + credit;
   }
   return out + "</article>";
 }

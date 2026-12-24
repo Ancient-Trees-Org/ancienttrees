@@ -62,7 +62,6 @@ PAGES = [
     ("/cities", "cities index"),
     ("/contribute", "contribute"),
     ("/feed", "the Feed (was /visitors)"),
-    ("/nl/amsterdam", "translated city page"),
     # The one map's mine view (mapPageScript({kind: "mine"})): it draws
     # signed out too, an empty world, so a fault in it shows here.
     ("/account", "your trees, the mine map"),
@@ -401,8 +400,9 @@ def walk(browser, base, path, embedded, size):
 # city's map.
 # The page's own tree is the chosen pin among them, never a dot beside a
 # neighbour's full pin (Hidde, 2026-12-17).
-# The Wertheimpark wingnut has four trees inside that small frame.
-TREE_VIEW_WALK = ("/amsterdam/wertheimpark-wingnut", "/amsterdam#tree=")
+# This beech has six trees inside that small frame (the Wertheimpark wingnut
+# before it lost its page in the Google cut, 2026-12-24).
+TREE_VIEW_WALK = ("/copenhagen/weeping-beech-of-assistens", "/explore#tree=")
 
 
 def walk_tree_view(browser, base):
@@ -578,8 +578,9 @@ def walk_translated_card(browser, base):
     page = ctx.new_page()
     try:
         bad = []
-        # One in a city without a German page, one in a city with one.
-        for tree in ("lis_001", "ber_001"):
+        # Since the Google cut (2026-12-24) /de/explore forwards to /explore and
+        # keeps the part after the #, so a link shared before still opens.
+        for tree in ("lon_001", "cop_007"):
             page.goto("about:blank")
             page.goto(base + "/de/explore#tree=" + tree, wait_until="commit", timeout=LOAD_MS)
             page.wait_for_selector(".map-pop .tree-name a", timeout=30000)
@@ -1052,8 +1053,7 @@ def walk_open_in_app(browser, base):
         .filter((x) => !ids.has(x.dataset.tree) && ids.add(x.dataset.tree))[1];
         if (!b) return ''; b.click(); return b.dataset.tree; }"""
     try:
-        for path, own in (("/", ""), ("/species", ""), ("/london", "?city=london"), ("/nl/amsterdam", "?city=amsterdam"),
-                          ("/london/totteridge-yew", "tree")):
+        for path, own in (("/", ""), ("/species", ""), ("/london", "?city=london"), ("/london/totteridge-yew", "tree")):
             page = ctx.new_page()
             page.goto(base + path, wait_until="domcontentloaded", timeout=LOAD_MS)
             page.wait_for_function("() => window.atCollection && window.atOpenSignIn", timeout=10000)

@@ -9,15 +9,34 @@
 import fs from "node:fs";
 import path from "node:path";
 import { DATA } from "./data-dir";
-import { cityTranslation, languagesForCity, translatedCities, type CityTranslation } from "./i18n";
+import { cityTranslation, languagesForCity, type CityTranslation } from "./i18n";
 import { speciesNameRows } from "./species-names";
 import { treeTitles } from "./tree-titles";
 
 const overlays = new Map<string, CityTranslation | null>();
-/** The translated city page's own text, only where that page is built. */
+/** The city overlays the apps' names come from: the ones whose page was built
+ * until the Google cut (Hidde, 2026-12-24). The pages are gone, the names in
+ * seven languages stay in the feeds the phones read. */
+let wordPairs: Set<string> | undefined;
+function overlayWords(lang: string, slug: string): boolean {
+  if (!wordPairs) {
+    try {
+      const doc = JSON.parse(fs.readFileSync(path.join(DATA, "translations-kept.json"), "utf-8"));
+      wordPairs = new Set<string>([...(doc.kept ?? []), ...(doc.kept_until_2026_12_24 ?? [])].map((k: any) => `${k.lang}/${k.city}`));
+    } catch {
+      wordPairs = new Set();
+    }
+  }
+  return wordPairs.has(`${lang}/${slug}`);
+}
+const wordCities = (lang: string): string[] => {
+  overlayWords(lang, "");
+  return [...wordPairs!].filter((k) => k.startsWith(`${lang}/`)).map((k) => k.slice(lang.length + 1)).sort();
+};
+/** A translated city's own text, for its names. */
 function overlay(lang: string, slug: string): CityTranslation | null {
   const k = `${lang}/${slug}`;
-  if (!overlays.has(k)) overlays.set(k, languagesForCity(slug).includes(lang) ? cityTranslation(lang, slug) : null);
+  if (!overlays.has(k)) overlays.set(k, overlayWords(lang, slug) ? cityTranslation(lang, slug) : null);
   return overlays.get(k)!;
 }
 
@@ -30,7 +49,7 @@ export function treeNameIn(tree: { id: string; name: string }, slug: string, lan
 
 /** A tree's page, without the leading slash: the translated one where it exists. */
 export function treePathIn(slug: string, treeSlug: string, lang: string): string {
-  return (lang !== "en" && overlay(lang, slug) ? `${lang}/` : "") + `${slug}/${treeSlug}`;
+  return (lang !== "en" && languagesForCity(slug).includes(lang) ? `${lang}/` : "") + `${slug}/${treeSlug}`;
 }
 
 const speciesMaps = new Map<string, Map<string, string>>();
@@ -52,7 +71,7 @@ function speciesMap(lang: string): Map<string, string> {
   }
   // Then what our own translated pages call it, the most used where they differ.
   const said = new Map<string, Map<string, number>>();
-  for (const slug of translatedCities(lang)) {
+  for (const slug of wordCities(lang)) {
     let city: { trees?: { id: string; species?: string }[] };
     try { city = JSON.parse(fs.readFileSync(path.join(DATA, "cities", `${slug}.json`), "utf-8")); } catch { continue; }
     for (const t of city.trees ?? []) {

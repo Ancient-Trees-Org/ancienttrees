@@ -5,12 +5,11 @@
 // directory-format default.
 import { oneMapView } from "../lib/place-head";
 import { getCollection, type CollectionEntry } from "astro:content";
-import { checkCountPromises } from "../lib/count-promises";
 import Base from "../layouts/Base.astro";
-import { cityIsRenderable, renderableTrees, treeSlugsForCity, oldestTree, hasQuestionPage, type CityEntry } from "../lib/trees";
-import { collectionEntries } from "../lib/collection-rank";
+import { cityIsRenderable, renderableTrees, mapTrees, treeSlugsForCity, oldestTree, hasQuestionPage, type CityEntry } from "../lib/trees";
+import { collectionEntries, collectionHasPage } from "../lib/collection-rank";
 import { speciesCommon, speciesPageSlugs } from "../lib/species";
-import { usablePhoto, metaImageUrls, ogImageUrl, cityFaceTree, faceTreesOf } from "../lib/images";
+import { usablePhoto, readerPhotoId, photoLikeIds, metaImageUrls, ogImageUrl, cityFaceTree, faceTreesOf } from "../lib/images";
 import { speciesIcon } from "../lib/species-icons";
 import { peakFor } from "../lib/phenology";
 import { breadcrumbSchema, ldScript, SITE_SCHEMA, BASE_URL } from "../lib/schema";
@@ -23,7 +22,13 @@ import { arm } from "../lib/copy-test";
 import { submitLink, ageToken } from "../lib/tree-copy";
 import { mapHead } from "../lib/map";
 import TreeCard from "../components/TreeCard.astro";
-import { highlightsOf } from "../lib/highlights";
+import { readerScore } from "../lib/highlights";
+import { readerPage } from "../lib/app-first";
+import { builtNotes, noteDay } from "../lib/notes-built";
+import { isOwnPhoto, ownPhotoDay } from "../lib/visitor-photos";
+import { READER_NAMES_JS } from "../lib/reader-names-js";
+import { ageShort } from "../lib/age-short";
+import { icon } from "../lib/icons";
 import { splitForPage } from "../lib/day-trips";
 import PlaceHead from "../components/PlaceHead.astro";
 import PlaceIntro from "../components/PlaceIntro.astro";
@@ -69,11 +74,10 @@ export async function getStaticPaths() {
   // A place with one tree on the web has no page (lib/place-page, 2026-11-05):
   // it redirects to the tree. allCities stays whole for the props below, so
   // nearby-place lists and counts still see every place.
-  return allCities.filter((city) => placeHasPage(city.id, renderableTrees(city).length)).map((city) => {
-    const canonical = `${BASE_URL}/${city.id}`;
-    // Counted over the trees the page shows: an app-only tree (lib/app-first,
-    // 2026-11-05) is not on it, so "six trees" stays true at six.
-    checkCountPromises({ ...city.data, trees: renderableTrees(city) }, canonical);
+  // Since the Google cut (2026-12-24) a page needs three trees with something
+  // from a reader (lib/place-page). The intro and the FAQ are still written and
+  // checked for every place, because the app shows them; this page does not.
+  return allCities.filter((city) => placeHasPage(city.id)).map((city) => {
     const intro = city.data.intro;
     if (!intro) throw new Error(`${city.id}: city intro (60-100 words, unique) is required by Contract C`);
     const wc = intro.split(/\s+/).filter(Boolean).length;
@@ -106,14 +110,47 @@ const cslug = city.id;
 const oneMap = oneMapOn(cslug, "en")
   ? await oneMapView("en")
   : undefined;
-const trees = renderableTrees(city);
+// THE CITY PAGE IS WHAT VISITORS GAVE US (Hidde, 2026-12-24, Contract C v1.30):
+// their photographs large, with who and when; then what they wrote; every
+// other tree is a pin on the map. The stories stay on the trees' own pages.
+type AnyPhoto = { url?: string | null; source?: string | null; status?: string | null };
+const ownShot = (t: any): AnyPhoto | undefined =>
+  [t.photo, ...(t.photos ?? [])].find((p: any) => isOwnPhoto(p) && (p.status ?? "approved") === "approved");
+const paged = renderableTrees(city);
+const paperOrder = new Map(paged.map((t, i) => [t.id, i]));
+const byReaders = (list: any[]) => [...list].sort((a, b) =>
+  Number(Boolean(ownShot(b))) - Number(Boolean(ownShot(a)))
+  || Number(readerPage(b)) - Number(readerPage(a))
+  || readerScore(b) - readerScore(a)
+  || paperOrder.get(a.id)! - paperOrder.get(b.id)!);
 const withWalks = hasWalksPage(city);
-// The city's own trees first, then "A day trip away" (lib/day-trips.ts).
-const split = splitForPage(city.data.city, trees as any);
-// DIRECTION C (Hidde, 2026-11-05): the photographed trees first as
-// Highlights, then every tree as a row. One rule, lib/highlights.ts, which
-// the app reads from the feed too.
-const highlights = highlightsOf(cslug, trees);
+// The city's own trees first, then "A day trip away" (lib/day-trips.ts). The
+// map pairs its pins with the cards by position, so this order is the page's.
+const split0 = splitForPage(city.data.city, paged as any);
+const inTown = byReaders(split0.inTown as any[]);
+const away = split0.away.map((g) => ({ ...g, trees: byReaders(g.trees as any[]) }));
+const trees: typeof paged = [...inTown, ...away.flatMap((g) => g.trees)];
+const split = { inTown, away };
+// Everything we know here, page or not: what the map shows.
+const onMap = mapTrees(city);
+const restCount = onMap.length - trees.length;
+const shotCount = trees.filter((t) => ownShot(t)).length;
+/** The card's photograph is the visitor's own, so the name under it is true. */
+const cardTree = (t: any) => { const p = ownShot(t); return p ? { ...t, photo: p } : t; };
+function byline(t: any): string {
+  const p = ownShot(t) as any;
+  if (!p) return "";
+  const all = [t.photo, ...(t.photos ?? [])];
+  const at = all.indexOf(p);
+  const day = noteDay(ownPhotoDay(p), "en");
+  const who = p.source === "mine" ? "Ancient Trees" : ui("en").noteVisitor;
+  const words = `Photo: ${who}${day ? ` &middot; ${day}` : ""}`;
+  const id = readerPhotoId(p);
+  if (!id) return p.source === "mail" ? "" : words;
+  return `<span data-photo-by="${esc(id)}" data-heart="${esc(photoLikeIds(all)[at] ?? id)}">${words}</span>`;
+}
+const quotes = trees.flatMap((t) => builtNotes(t.id).map((n) => ({ n, t })))
+  .sort((x, y) => (y.n.created_at ?? "").localeCompare(x.n.created_at ?? ""));
 // Contract B v1.18: a one-tree place has no question page to link to.
 const cityHasQuestion = hasQuestionPage(city);
 const canonical = `${BASE_URL}/${cslug}`;
@@ -132,16 +169,16 @@ const tslugs = treeSlugsForCity(city);
 // below 200 years it is dropped, because "Oldest 100 Years" on Cadiz is
 // honest and sells the page worse than saying nothing (14 cities take that
 // fallback).
-const oldestHere = oldestTree(trees, city.data);
+const oldestHere = oldestTree(onMap, city.data);
 const oldestAge = oldestHere ? ageToken(oldestHere) : null;
 const oldestYears = oldestAge ? parseInt(oldestAge.replace(/,/g, ""), 10) : 0;
 const ageHook = oldestYears >= 200 ? oldestAge : null;
 // A title is title-cased, so the count is spelled out at one: "1 tree Worth
 // Visiting" is what nTrees() gives here and it reads like a bug rather than a
 // sentence. Everywhere else on the page the digit is right.
-const one = trees.length === 1;
-const seeN = one ? "One Tree to See" : `${trees.length} to See`;
-const treesN = one ? "One Tree" : `${trees.length} Trees`;
+const one = false; // a page has three trees at least
+const seeN = one ? "One Tree to See" : `${onMap.length} to See`;
+const treesN = one ? "One Tree" : `${onMap.length} Trees`;
 // COPY TEST, running since 2026-09-10 (scripts/copytest.py, Contract C
 // v1.16). Half the pages with real demand name the age before the count, on
 // the hypothesis that the age is the hook and the count is inventory. The
@@ -168,7 +205,7 @@ const agedTitles = titleArm === "age_first"
     ];
 const title = fitTitle([
   ...(ageHook ? agedTitles : []),
-  `Ancient Trees in ${cityName}: ${one ? "One Remarkable Tree" : `${trees.length} Remarkable Trees`} Worth Visiting`,
+  `Ancient Trees in ${cityName}: ${one ? "One Remarkable Tree" : `${onMap.length} Remarkable Trees`} Worth Visiting`,
   `Ancient Trees in ${cityName}: ${treesN} Worth Visiting`,
   // A long place name (a national park, a German/Slovak compound name, an
   // American "City, State") can burn the whole budget before any hook fits,
@@ -180,10 +217,16 @@ const title = fitTitle([
   `Ancient Trees in ${cityName}: ${seeN}`,
   `Ancient Trees in ${cityName}`,
 ]);
-const description =
-  city.data.meta_description ||
-  `The oldest and most remarkable trees in ${cityName}, ${country}: where they stand, their stories, and how to reach each one.`;
-const intro = city.data.intro!;
+// Facts counted from what is on the page, nothing written ahead of them.
+const oldestLine = oldestHere && ageShort(oldestHere as any, ui("en"), "en")
+  ? ` The oldest on it is ${oldestHere.name.replace(/^The /, "the ")}, ${ageShort(oldestHere as any, ui("en"), "en")}.` : "";
+const nNotes = quotes.length === 1 ? "one note" : `${quotes.length} notes`;
+const intro = shotCount > 0
+  ? `${onMap.length} old trees in ${cityName} are on the map. Visitors photographed ${shotCount} of them${quotes.length ? ` and wrote ${nNotes}` : ""}.${oldestLine}`
+  : `${onMap.length} old trees in ${cityName} are on the map. Visitors added ${trees.length} of them${quotes.length ? ` and wrote ${nNotes}` : ""}.${oldestLine}`;
+const description = shotCount > 0
+  ? `${shotCount} old trees in ${cityName}, photographed by people who went to see them, with their notes and the exact spot of every tree.`
+  : `The old trees of ${cityName} that visitors told us about, with their notes and the exact spot of every tree on the map.`;
 
 const countryUrl = countryPages.has(country) ? `${BASE_URL}/${countryPages.get(country)}` : null;
 const usState = country === "United States" ? usStateOf()[city.id] : undefined;
@@ -215,13 +258,12 @@ const markers: WalkMarker[] = trees.map((t, i) => {
   };
 });
 
-const faq = city.data.faq!;
 // collectionEntries rather than c.data.entries: a generated collection computes
 // its list at build time and its file holds an empty array, so a city whose
 // trees are in one got no cross-link at all.
 const citiesBySlug = new Map(allCities.map((c) => [c.id, c]));
 const collEntries = new Map(collections.map((c) => [c.data.slug, collectionEntries(c, citiesBySlug)]));
-const cityCollections = collections.filter((c) => collEntries.get(c.data.slug)!.some((e) => e.city_slug === cslug));
+const cityCollections = collections.filter((c) => collectionHasPage(c, citiesBySlug) && collEntries.get(c.data.slug)!.some((e) => e.city_slug === cslug));
 const coll = cityCollections[0] ?? null;
 let collLinkText: { phrase: string; verb: string } | null = null;
 if (coll) {
@@ -244,7 +286,7 @@ const citySpeciesLinks = [...speciesHere.entries()]
   .map(([common]) => [common, speciesPages.get(common)!] as const);
 
 const listElements = trees.map((t, i) => {
-  const p = usablePhoto(t);
+  const p = ownShot(t) ?? usablePhoto(t);
   return {
     "@type": "ListItem",
     position: i + 1,
@@ -253,7 +295,6 @@ const listElements = trees.map((t, i) => {
     item: {
       "@type": "TouristAttraction",
       name: t.name,
-      description: (t.story ?? "").slice(0, 200),
       ...(p?.url ? { image: metaImageUrls(p.url) } : {}),
       geo: { "@type": "GeoCoordinates", latitude: t.location.latitude, longitude: t.location.longitude },
     },
@@ -280,7 +321,6 @@ const graph = [
   ...SITE_SCHEMA,
   { "@type": "ItemList", name: title, itemListElement: listElements,
     ...(facePhotoUrl ? { image: metaImageUrls(facePhotoUrl) } : {}) },
-  { "@type": "FAQPage", mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
   breadcrumbSchema(crumbItems, canonical),
 ];
 // When a translation of this city exists, both language versions must name
@@ -318,23 +358,11 @@ const avgLng = markers.reduce((s, m) => s + m.lng, 0) / markers.length;
           <a class="passport-save" href="/account#saved">{ui("en").seeCollection}</a>
         </p>
       </PlaceIntro>
-      {highlights.length > 0 && (
-        <section class="city-highlights">
-          <h2 class="city-section-head">{ui("en").highlights}</h2>
-          <div class="tree-hl-list">
-            {highlights.map((t) => (
-              <TreeCard tree={t} citySlug={cslug} treeSlug={tslugs[t.id]} variant="highlight" canTick />
-            ))}
-          </div>
-        </section>
-      )}
-      {/* EVERY TREE as a row, highlights included again. The rows are the
-          .tree-card list the map script pairs with its pins, in pin order. */}
-      <h2 class="city-section-head">{ui("en").allTrees(split.inTown.length)}</h2>
-      <div class="tree-rows">
+      <h2 class="city-section-head">{shotCount > 0 ? "Photographed by visitors" : "Added by visitors"}</h2>
+      <div class="city-shots">
         {split.inTown.map((t) => (
-          <TreeCard tree={t} citySlug={cslug} treeSlug={tslugs[t.id]} index={trees.indexOf(t) + 1}
-                    variant="row" headingLevel={2} canTick />
+          <TreeCard tree={cardTree(t)} citySlug={cslug} treeSlug={tslugs[t.id]} index={trees.indexOf(t) + 1}
+                    variant="full" note="" byHtml={byline(t)} headingLevel={2} canTick />
         ))}
       </div>
       {split.away.length > 0 && (
@@ -343,14 +371,42 @@ const avgLng = markers.reduce((s, m) => s + m.lng, 0) / markers.length;
           {split.away.map((g) => (
             <Fragment>
               <p class="day-trip-where"><strong>{g.trip.place}</strong>{ui("en").dayTripWhere(g.trip.place, g.trip.km, g.trip.dir).slice(g.trip.place.length)}</p>
-              <div class="tree-rows">
+              <div class="city-shots">
                 {g.trees.map((t) => (
-                  <TreeCard tree={t} citySlug={cslug} treeSlug={tslugs[t.id]} index={trees.indexOf(t) + 1}
-                            variant="row" headingLevel={3} canTick />
+                  <TreeCard tree={cardTree(t)} citySlug={cslug} treeSlug={tslugs[t.id]} index={trees.indexOf(t) + 1}
+                            variant="full" note="" byHtml={byline(t)} headingLevel={3} canTick />
                 ))}
               </div>
             </Fragment>
           ))}
+        </section>
+      )}
+      {quotes.length > 0 && (
+        <section class="city-notes" id="city-notes">
+          <h2 class="city-section-head">What visitors wrote</h2>
+          <div class="td-notes-list">
+            {quotes.map(({ n, t }) => (
+              <div class="td-note">
+                <div class="td-note-meta">
+                  <span class="td-note-who">
+                    {n.author_name
+                      ? <span class="td-avatar">{n.author_name.trim().charAt(0).toUpperCase()}</span>
+                      : <span class="td-avatar td-avatar-anon" aria-hidden="true"><Fragment set:html={icon("leaf", "fill")} /></span>}
+                    <b>{n.author_name || ui("en").noteVisitor}</b>
+                  </span>
+                  {n.created_at && <time datetime={n.created_at.slice(0, 10)}>{noteDay(n.created_at, "en")}</time>}
+                </div>
+                <p>{n.body}</p>
+                <a class="city-note-tree" href={`/${cslug}/${tslugs[t.id]}`}>{t.name}</a>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+      {restCount > 0 && (
+        <section class="city-rest">
+          <h2 class="city-section-head">{restCount === 1 ? "One more on the map" : `${restCount} more on the map`}</h2>
+          <p>{restCount === 1 ? "This tree has" : "These trees have"} no photograph from a visitor yet. Tap a pin to see where it stands.</p>
         </section>
       )}
       <div class="panel-foot">
@@ -367,14 +423,7 @@ const avgLng = markers.reduce((s, m) => s + m.lng, 0) / markers.length;
           <a class="go-btn" href="/app" data-app-modal data-ev="app-cta">Get the app</a>
         </div>
 
-        <h2>Frequently asked</h2>
         <dl class="faq">
-          {faq.map((f) => (
-            <Fragment>
-              <dt>{f.q}</dt>
-              <dd>{f.a}</dd>
-            </Fragment>
-          ))}
           {cityHasQuestion && (
             <Fragment>
               <dt>More on the oldest tree</dt>
@@ -449,5 +498,5 @@ const avgLng = markers.reduce((s, m) => s + m.lng, 0) / markers.length;
       </div>
     </div>
   </div>
-  <Fragment slot="scripts" set:html={TREE_ACTIONS_JS + VISITED_SYNC_JS + cityMapScript(markers, [avgLat, avgLng], null, otherCities, [], split.inTown.map((t: any) => ({ lat: t.location.latitude, lng: t.location.longitude })), "en", oneMap, cityName) + SHEET_JS + SHARE_JS} />
+  <Fragment slot="scripts" set:html={TREE_ACTIONS_JS + VISITED_SYNC_JS + cityMapScript(markers, [avgLat, avgLng], null, otherCities, [], splitForPage(cityName, onMap as any).inTown.map((t: any) => ({ lat: t.location.latitude, lng: t.location.longitude })), "en", oneMap, cityName) + SHEET_JS + SHARE_JS + READER_NAMES_JS} />
 </Base>

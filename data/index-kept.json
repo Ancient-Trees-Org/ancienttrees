@@ -4,561 +4,669 @@
  "cities": {
   "singapore": {
    "impressions": 359,
-   "kept_trees": 5,
-   "trees": 34,
-   "place_page": true
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
   },
   "lisbon": {
    "impressions": 316,
-   "kept_trees": 19,
-   "trees": 37,
+   "kept_trees": 13,
+   "trees": 13,
    "place_page": true
   },
   "amsterdam": {
    "impressions": 284,
-   "kept_trees": 7,
-   "trees": 27,
+   "kept_trees": 6,
+   "trees": 6,
    "place_page": true
   },
   "barcelona": {
    "impressions": 284,
-   "kept_trees": 20,
-   "trees": 58,
+   "kept_trees": 22,
+   "trees": 22,
    "place_page": true
   },
   "seville": {
    "impressions": 259,
-   "kept_trees": 9,
-   "trees": 44,
+   "kept_trees": 5,
+   "trees": 5,
    "place_page": true
   },
   "bath": {
    "impressions": 255,
    "kept_trees": 2,
-   "trees": 5,
-   "place_page": true
+   "trees": 2,
+   "place_page": false
   },
   "tenerife": {
    "impressions": 241,
-   "kept_trees": 4,
-   "trees": 4,
-   "place_page": true
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
   },
   "berlin": {
    "impressions": 224,
-   "kept_trees": 50,
-   "trees": 63,
+   "kept_trees": 5,
+   "trees": 5,
    "place_page": true
   },
   "rome": {
    "impressions": 221,
-   "kept_trees": 10,
-   "trees": 31,
+   "kept_trees": 11,
+   "trees": 11,
    "place_page": true
   },
   "palermo": {
    "impressions": 216,
-   "kept_trees": 10,
-   "trees": 22,
+   "kept_trees": 4,
+   "trees": 4,
    "place_page": true
   },
   "oahu": {
    "impressions": 213,
-   "kept_trees": 5,
-   "trees": 21,
-   "place_page": true
+   "kept_trees": 4,
+   "trees": 4,
+   "place_page": false
   },
   "tokyo": {
    "impressions": 209,
-   "kept_trees": 16,
-   "trees": 22,
+   "kept_trees": 15,
+   "trees": 15,
    "place_page": true
   },
   "munich": {
    "impressions": 206,
-   "kept_trees": 34,
-   "trees": 63,
+   "kept_trees": 14,
+   "trees": 14,
    "place_page": true
   },
   "new-york": {
    "impressions": 188,
-   "kept_trees": 8,
-   "trees": 29,
+   "kept_trees": 13,
+   "trees": 13,
    "place_page": true
   },
   "edinburgh": {
    "impressions": 173,
-   "kept_trees": 9,
-   "trees": 21,
+   "kept_trees": 7,
+   "trees": 7,
    "place_page": true
   },
   "brussels": {
    "impressions": 171,
-   "kept_trees": 4,
-   "trees": 35,
+   "kept_trees": 8,
+   "trees": 8,
    "place_page": true
   },
   "dublin": {
    "impressions": 168,
-   "kept_trees": 4,
-   "trees": 19,
-   "place_page": true
+   "kept_trees": 3,
+   "trees": 3,
+   "place_page": false
   },
   "brisbane": {
    "impressions": 163,
-   "kept_trees": 3,
-   "trees": 20,
+   "kept_trees": 5,
+   "trees": 5,
    "place_page": true
   },
   "paris": {
    "impressions": 163,
-   "kept_trees": 14,
-   "trees": 58,
-   "place_page": true
-  },
-  "malaga": {
-   "impressions": 161,
-   "kept_trees": 5,
-   "trees": 9,
+   "kept_trees": 19,
+   "trees": 19,
    "place_page": true
   },
   "vienna": {
    "impressions": 161,
-   "kept_trees": 22,
-   "trees": 58,
+   "kept_trees": 10,
+   "trees": 10,
    "place_page": true
   },
   "london": {
    "impressions": 147,
-   "kept_trees": 25,
-   "trees": 32,
+   "kept_trees": 40,
+   "trees": 40,
    "place_page": true
   },
   "alicante": {
    "impressions": 146,
    "kept_trees": 1,
-   "trees": 21,
-   "place_page": true
+   "trees": 1,
+   "place_page": false
   },
   "athens": {
    "impressions": 130,
-   "kept_trees": 6,
-   "trees": 12,
+   "kept_trees": 3,
+   "trees": 3,
    "place_page": true
   },
   "cadiz": {
    "impressions": 125,
-   "kept_trees": 4,
-   "trees": 5,
-   "place_page": true
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
   },
   "pamplona": {
    "impressions": 125,
-   "kept_trees": 0,
-   "trees": 25,
+   "kept_trees": 3,
+   "trees": 3,
    "place_page": true
   },
   "porto": {
    "impressions": 124,
-   "kept_trees": 16,
-   "trees": 29,
-   "place_page": true
-  },
-  "prague": {
-   "impressions": 119,
-   "kept_trees": 21,
-   "trees": 30,
-   "place_page": true
-  },
-  "cagliari": {
-   "impressions": 116,
-   "kept_trees": 1,
-   "trees": 14,
+   "kept_trees": 13,
+   "trees": 13,
    "place_page": true
   },
   "glasgow": {
    "impressions": 110,
    "kept_trees": 4,
-   "trees": 6,
+   "trees": 4,
    "place_page": true
-  },
-  "ede": {
-   "impressions": 100,
-   "kept_trees": 1,
-   "trees": 7,
-   "place_page": true
-  },
-  "hinode": {
-   "impressions": 98,
-   "kept_trees": 1,
-   "trees": 1,
-   "place_page": false
   },
   "palma-de-mallorca": {
    "impressions": 95,
    "kept_trees": 2,
-   "trees": 6,
-   "place_page": true
+   "trees": 2,
+   "place_page": false
   },
   "los-angeles": {
    "impressions": 94,
-   "kept_trees": 3,
-   "trees": 11,
+   "kept_trees": 6,
+   "trees": 6,
    "place_page": true
   },
   "madrid": {
    "impressions": 93,
-   "kept_trees": 11,
-   "trees": 18,
-   "place_page": true
-  },
-  "arnhem": {
-   "impressions": 92,
-   "kept_trees": 3,
-   "trees": 32,
+   "kept_trees": 7,
+   "trees": 7,
    "place_page": true
   },
   "milan": {
    "impressions": 92,
-   "kept_trees": 13,
-   "trees": 30,
-   "place_page": true
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
   },
   "austin": {
    "impressions": 91,
-   "kept_trees": 3,
-   "trees": 10,
-   "place_page": true
-  },
-  "krakow": {
-   "impressions": 91,
-   "kept_trees": 8,
-   "trees": 38,
-   "place_page": true
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
   },
   "houston": {
    "impressions": 90,
-   "kept_trees": 0,
-   "trees": 11,
-   "place_page": true
+   "kept_trees": 3,
+   "trees": 3,
+   "place_page": false
   },
   "montreal": {
    "impressions": 90,
    "kept_trees": 2,
-   "trees": 14,
-   "place_page": true
+   "trees": 2,
+   "place_page": false
   },
   "sintra": {
    "impressions": 87,
-   "kept_trees": 6,
-   "trees": 7,
+   "kept_trees": 4,
+   "trees": 4,
    "place_page": true
   },
   "florence": {
    "impressions": 86,
-   "kept_trees": 8,
-   "trees": 27,
-   "place_page": true
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
   },
   "the-hague": {
    "impressions": 84,
-   "kept_trees": 3,
-   "trees": 26,
-   "place_page": true
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
   },
   "new-orleans": {
    "impressions": 83,
-   "kept_trees": 2,
-   "trees": 8,
+   "kept_trees": 7,
+   "trees": 7,
    "place_page": true
   },
   "reykjavik": {
    "impressions": 80,
    "kept_trees": 3,
-   "trees": 4,
+   "trees": 3,
    "place_page": true
   },
   "liverpool": {
    "impressions": 78,
-   "kept_trees": 1,
+   "kept_trees": 2,
    "trees": 2,
-   "place_page": true
+   "place_page": false
   },
   "valencia": {
    "impressions": 77,
    "kept_trees": 2,
-   "trees": 31,
-   "place_page": true
-  },
-  "guerneville": {
-   "impressions": 76,
-   "kept_trees": 2,
    "trees": 2,
-   "place_page": true
+   "place_page": false
   },
   "copenhagen": {
    "impressions": 75,
-   "kept_trees": 41,
-   "trees": 49,
+   "kept_trees": 53,
+   "trees": 53,
    "place_page": true
   },
   "chicago": {
    "impressions": 72,
-   "kept_trees": 1,
-   "trees": 38,
-   "place_page": true
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
   },
   "nara": {
    "impressions": 72,
-   "kept_trees": 4,
-   "trees": 15,
-   "place_page": true
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
   },
   "warsaw": {
    "impressions": 72,
-   "kept_trees": 16,
-   "trees": 39,
-   "place_page": true
+   "kept_trees": 3,
+   "trees": 3,
+   "place_page": false
   },
   "istanbul": {
    "impressions": 70,
-   "kept_trees": 4,
-   "trees": 14,
+   "kept_trees": 16,
+   "trees": 16,
    "place_page": true
   },
-  "cyprus": {
-   "impressions": 69,
-   "kept_trees": 0,
-   "trees": 4,
-   "place_page": true
+  "rogalin": {
+   "impressions": 70,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
   },
   "nijmegen": {
    "impressions": 69,
    "kept_trees": 1,
-   "trees": 20,
-   "place_page": true
+   "trees": 1,
+   "place_page": false
   },
   "cork": {
    "impressions": 68,
-   "kept_trees": 2,
-   "trees": 13,
-   "place_page": true
+   "kept_trees": 3,
+   "trees": 3,
+   "place_page": false
   },
   "dallas": {
    "impressions": 68,
    "kept_trees": 1,
-   "trees": 12,
-   "place_page": true
-  },
-  "venice": {
-   "impressions": 68,
-   "kept_trees": 6,
-   "trees": 11,
-   "place_page": true
-  },
-  "hobart": {
-   "impressions": 66,
-   "kept_trees": 0,
-   "trees": 11,
-   "place_page": true
-  },
-  "takeo": {
-   "impressions": 65,
-   "kept_trees": 1,
    "trees": 1,
    "place_page": false
   },
+  "venice": {
+   "impressions": 68,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "hobart": {
+   "impressions": 66,
+   "kept_trees": 3,
+   "trees": 3,
+   "place_page": true
+  },
   "fukuoka": {
    "impressions": 64,
-   "kept_trees": 11,
-   "trees": 18,
+   "kept_trees": 7,
+   "trees": 7,
    "place_page": true
   },
   "monterey": {
    "impressions": 64,
-   "kept_trees": 2,
-   "trees": 3,
-   "place_page": true
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
   },
   "ottawa": {
    "impressions": 63,
-   "kept_trees": 0,
-   "trees": 21,
-   "place_page": true
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
   },
   "portland": {
    "impressions": 63,
-   "kept_trees": 2,
-   "trees": 33,
-   "place_page": true
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
   },
   "sydney": {
    "impressions": 63,
-   "kept_trees": 1,
-   "trees": 7,
+   "kept_trees": 9,
+   "trees": 9,
    "place_page": true
   },
   "kanazawa": {
    "impressions": 60,
-   "kept_trees": 3,
-   "trees": 7,
-   "place_page": true
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
   },
   "sardinia": {
    "impressions": 60,
-   "kept_trees": 5,
-   "trees": 7,
-   "place_page": true
-  },
-  "vilnius": {
-   "impressions": 57,
    "kept_trees": 3,
-   "trees": 12,
+   "trees": 3,
    "place_page": true
   },
-  "coimbra": {
+  "borrowdale": {
    "impressions": 56,
-   "kept_trees": 0,
-   "trees": 6,
-   "place_page": true
-  },
-  "beijing": {
-   "impressions": 55,
    "kept_trees": 1,
-   "trees": 7,
-   "place_page": true
+   "trees": 1,
+   "place_page": false
   },
   "boston": {
    "impressions": 55,
-   "kept_trees": 2,
-   "trees": 13,
+   "kept_trees": 10,
+   "trees": 10,
    "place_page": true
   },
-  "fulufjallet": {
+  "madeira": {
+   "impressions": 55,
+   "kept_trees": 3,
+   "trees": 3,
+   "place_page": true
+  },
+  "san-francisco": {
    "impressions": 55,
    "kept_trees": 1,
    "trees": 1,
    "place_page": false
   },
-  "madeira": {
-   "impressions": 55,
-   "kept_trees": 1,
-   "trees": 11,
-   "place_page": true
-  },
-  "san-francisco": {
-   "impressions": 55,
-   "kept_trees": 3,
-   "trees": 12,
-   "place_page": true
-  },
   "seoul": {
    "impressions": 54,
-   "kept_trees": 5,
-   "trees": 8,
-   "place_page": true
-  },
-  "utrecht": {
-   "impressions": 54,
-   "kept_trees": 8,
-   "trees": 30,
-   "place_page": true
-  },
-  "osaka": {
-   "impressions": 53,
-   "kept_trees": 1,
-   "trees": 6,
-   "place_page": true
+   "kept_trees": 3,
+   "trees": 3,
+   "place_page": false
   },
   "crete": {
    "impressions": 52,
-   "kept_trees": 3,
-   "trees": 4,
-   "place_page": true
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
   },
   "hong-kong": {
    "impressions": 52,
-   "kept_trees": 5,
-   "trees": 21,
+   "kept_trees": 3,
+   "trees": 3,
    "place_page": true
   },
   "budapest": {
    "impressions": 51,
-   "kept_trees": 1,
-   "trees": 13,
+   "kept_trees": 4,
+   "trees": 4,
    "place_page": true
   },
   "kyoto": {
    "impressions": 51,
-   "kept_trees": 11,
-   "trees": 18,
+   "kept_trees": 13,
+   "trees": 13,
    "place_page": true
   },
   "leipzig": {
    "impressions": 51,
-   "kept_trees": 24,
-   "trees": 29,
-   "place_page": true
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
   },
   "granada": {
    "impressions": 50,
+   "kept_trees": 4,
+   "trees": 4,
+   "place_page": true
+  },
+  "seattle": {
+   "impressions": 49,
    "kept_trees": 3,
-   "trees": 9,
+   "trees": 3,
+   "place_page": false
+  },
+  "geneva": {
+   "impressions": 48,
+   "kept_trees": 4,
+   "trees": 4,
    "place_page": true
   },
   "melbourne": {
    "impressions": 47,
-   "kept_trees": 1,
-   "trees": 16,
+   "kept_trees": 17,
+   "trees": 17,
    "place_page": true
+  },
+  "toronto": {
+   "impressions": 47,
+   "kept_trees": 3,
+   "trees": 3,
+   "place_page": true
+  },
+  "stockholm": {
+   "impressions": 45,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "zurich": {
+   "impressions": 45,
+   "kept_trees": 3,
+   "trees": 3,
+   "place_page": false
+  },
+  "cambridge": {
+   "impressions": 44,
+   "kept_trees": 4,
+   "trees": 4,
+   "place_page": false
+  },
+  "naples": {
+   "impressions": 43,
+   "kept_trees": 5,
+   "trees": 5,
+   "place_page": true
+  },
+  "washington-dc": {
+   "impressions": 43,
+   "kept_trees": 9,
+   "trees": 9,
+   "place_page": true
+  },
+  "nice": {
+   "impressions": 42,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
   },
   "las-vegas": {
    "impressions": 41,
    "kept_trees": 6,
-   "trees": 11,
+   "trees": 6,
+   "place_page": true
+  },
+  "strasbourg": {
+   "impressions": 41,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "runnymede": {
+   "impressions": 40,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "vancouver": {
+   "impressions": 39,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "philadelphia": {
+   "impressions": 38,
+   "kept_trees": 5,
+   "trees": 5,
    "place_page": true
   },
   "kagoshima": {
    "impressions": 37,
-   "kept_trees": 4,
-   "trees": 16,
+   "kept_trees": 6,
+   "trees": 6,
+   "place_page": true
+  },
+  "perth": {
+   "impressions": 37,
+   "kept_trees": 9,
+   "trees": 9,
+   "place_page": true
+  },
+  "eindhoven": {
+   "impressions": 36,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "mexico-city": {
+   "impressions": 36,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "verona": {
+   "impressions": 36,
+   "kept_trees": 6,
+   "trees": 6,
    "place_page": true
   },
   "sequoia-national-park": {
    "impressions": 35,
+   "kept_trees": 5,
+   "trees": 5,
+   "place_page": true
+  },
+  "helsinki": {
+   "impressions": 34,
    "kept_trees": 1,
-   "trees": 7,
+   "trees": 1,
    "place_page": false
   },
   "oslo": {
    "impressions": 34,
-   "kept_trees": 3,
-   "trees": 4,
+   "kept_trees": 5,
+   "trees": 5,
    "place_page": true
+  },
+  "bristol": {
+   "impressions": 33,
+   "kept_trees": 13,
+   "trees": 13,
+   "place_page": true
+  },
+  "glastonbury": {
+   "impressions": 33,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "girona": {
+   "impressions": 32,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
   },
   "bucaco": {
    "impressions": 31,
    "kept_trees": 3,
-   "trees": 18,
+   "trees": 3,
    "place_page": true
+  },
+  "leiden": {
+   "impressions": 31,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "pittsburgh": {
+   "impressions": 31,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "tricase": {
+   "impressions": 31,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "boise": {
+   "impressions": 30,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "maastricht": {
+   "impressions": 28,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
   },
   "manchester": {
    "impressions": 28,
    "kept_trees": 1,
-   "trees": 5,
+   "trees": 1,
+   "place_page": false
+  },
+  "ljubljana": {
+   "impressions": 25,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "groningen": {
+   "impressions": 24,
+   "kept_trees": 4,
+   "trees": 4,
    "place_page": true
   },
   "charleston": {
    "impressions": 23,
    "kept_trees": 1,
-   "trees": 3,
-   "place_page": true
+   "trees": 1,
+   "place_page": false
   },
   "frankfurt": {
    "impressions": 23,
-   "kept_trees": 4,
-   "trees": 28,
+   "kept_trees": 7,
+   "trees": 7,
    "place_page": true
+  },
+  "jaegerspris-nordskov": {
+   "impressions": 23,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "lyon": {
+   "impressions": 23,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "cardiff": {
+   "impressions": 22,
+   "kept_trees": 4,
+   "trees": 4,
+   "place_page": true
+  },
+  "savannah": {
+   "impressions": 22,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
   },
   "schenklengsfeld": {
    "impressions": 22,
@@ -566,22 +674,82 @@
    "trees": 1,
    "place_page": false
   },
+  "bologna": {
+   "impressions": 21,
+   "kept_trees": 7,
+   "trees": 7,
+   "place_page": true
+  },
+  "heidelberg": {
+   "impressions": 21,
+   "kept_trees": 4,
+   "trees": 4,
+   "place_page": true
+  },
+  "zwolle": {
+   "impressions": 21,
+   "kept_trees": 4,
+   "trees": 4,
+   "place_page": true
+  },
+  "catania": {
+   "impressions": 20,
+   "kept_trees": 3,
+   "trees": 3,
+   "place_page": true
+  },
+  "chadds-ford": {
+   "impressions": 20,
+   "kept_trees": 6,
+   "trees": 6,
+   "place_page": true
+  },
+  "menorca": {
+   "impressions": 20,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
   "miyazaki": {
    "impressions": 20,
    "kept_trees": 1,
-   "trees": 8,
-   "place_page": true
+   "trees": 1,
+   "place_page": false
   },
   "olympic-national-park": {
    "impressions": 19,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "yakushima": {
+   "impressions": 19,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "genoa": {
+   "impressions": 18,
+   "kept_trees": 3,
+   "trees": 3,
+   "place_page": true
+  },
+  "llangernyw": {
+   "impressions": 18,
    "kept_trees": 1,
-   "trees": 4,
+   "trees": 1,
    "place_page": false
   },
   "nuremberg": {
    "impressions": 18,
    "kept_trees": 3,
-   "trees": 20,
+   "trees": 3,
+   "place_page": true
+  },
+  "oxford": {
+   "impressions": 18,
+   "kept_trees": 6,
+   "trees": 6,
    "place_page": true
   },
   "wessobrunn": {
@@ -593,40 +761,226 @@
   "freiburg": {
    "impressions": 17,
    "kept_trees": 1,
-   "trees": 8,
-   "place_page": true
+   "trees": 1,
+   "place_page": false
   },
   "padua": {
    "impressions": 17,
    "kept_trees": 2,
-   "trees": 14,
+   "trees": 2,
+   "place_page": false
+  },
+  "salamanca": {
+   "impressions": 16,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "york": {
+   "impressions": 16,
+   "kept_trees": 6,
+   "trees": 6,
    "place_page": true
+  },
+  "nagoya": {
+   "impressions": 15,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "tolpuddle": {
+   "impressions": 15,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
   },
   "stuttgart": {
    "impressions": 14,
    "kept_trees": 2,
-   "trees": 11,
+   "trees": 2,
+   "place_page": false
+  },
+  "derby": {
+   "impressions": 13,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "gdansk": {
+   "impressions": 13,
+   "kept_trees": 4,
+   "trees": 4,
    "place_page": true
+  },
+  "lausanne": {
+   "impressions": 13,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "simsbury": {
+   "impressions": 13,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "belfast": {
+   "impressions": 12,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "bilbao": {
+   "impressions": 12,
+   "kept_trees": 4,
+   "trees": 4,
+   "place_page": true
+  },
+  "buenos-aires": {
+   "impressions": 12,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "ekero": {
+   "impressions": 12,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
   },
   "hamburg": {
    "impressions": 12,
-   "kept_trees": 3,
-   "trees": 6,
+   "kept_trees": 4,
+   "trees": 4,
    "place_page": true
   },
   "dresden": {
    "impressions": 11,
    "kept_trees": 5,
-   "trees": 32,
+   "trees": 5,
+   "place_page": true
+  },
+  "perugia": {
+   "impressions": 11,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "tarragona": {
+   "impressions": 11,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "trieste": {
+   "impressions": 11,
+   "kept_trees": 4,
+   "trees": 4,
+   "place_page": true
+  },
+  "cremines": {
+   "impressions": 10,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "emmen": {
+   "impressions": 10,
+   "kept_trees": 6,
+   "trees": 6,
    "place_page": true
   },
   "regensburg": {
    "impressions": 10,
    "kept_trees": 1,
-   "trees": 8,
+   "trees": 1,
+   "place_page": false
+  },
+  "viroflay": {
+   "impressions": 10,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "a-coruna": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "aachen": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "achnacarry": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "adelaide": {
+   "impressions": 0,
+   "kept_trees": 3,
+   "trees": 3,
    "place_page": true
   },
+  "aguas-de-moura": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "aihole": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "akaroa": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
   "albertshausen": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "albuquerque": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "alerce-costero": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "algiers": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "alstonville": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "alum-creek": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "ames": {
    "impressions": 0,
    "kept_trees": 1,
    "trees": 1,
@@ -638,16 +992,94 @@
    "trees": 1,
    "place_page": false
   },
+  "ancient-bristlecone-pine-forest": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "antwerp": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "apollo-bay": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "ardkinglas": {
+   "impressions": 0,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "arezzo": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "argyroupoli": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "aruba": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "ashbrittle": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "atlanta": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "auckland": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "ayutthaya": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "azeitao": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "azores": {
+   "impressions": 0,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
   "baarn": {
    "impressions": 0,
-   "kept_trees": 3,
+   "kept_trees": 8,
    "trees": 8,
    "place_page": true
   },
   "bad-homburg": {
    "impressions": 0,
-   "kept_trees": 2,
-   "trees": 6,
+   "kept_trees": 3,
+   "trees": 3,
    "place_page": true
   },
   "bad-staffelstein": {
@@ -656,13 +1088,205 @@
    "trees": 1,
    "place_page": false
   },
+  "bagnolo-san-vito": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "balloch": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "balmerino": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
   "bamberg": {
    "impressions": 0,
    "kept_trees": 1,
-   "trees": 9,
+   "trees": 1,
+   "place_page": false
+  },
+  "bangor-maine": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "bar": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "bardolino": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "barmstedt": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "beechworth": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "belton": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "bengaluru": {
+   "impressions": 0,
+   "kept_trees": 4,
+   "trees": 4,
    "place_page": true
   },
+  "benmore": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "bentivoglio": {
+   "impressions": 0,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "beziers": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "bialowieza": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "big-bear-lake": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "bingley": {
+   "impressions": 0,
+   "kept_trees": 3,
+   "trees": 3,
+   "place_page": true
+  },
+  "birmingham": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "bloemendaal": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
   "boetersheim": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "bouillante": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "bowthorpe": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "bradford-on-avon": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "brecon": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "bridgetown": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "brighton": {
+   "impressions": 0,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "brook-kent": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "bryn-coed": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "buxted": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "cahuzac-sur-vere": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "cairns": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "cairo": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "caldas-da-rainha": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "calvert": {
    "impressions": 0,
    "kept_trees": 1,
    "trees": 1,
@@ -674,13 +1298,373 @@
    "trees": 1,
    "place_page": false
   },
+  "camaldoli": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "canberra": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "cannock-chase": {
+   "impressions": 0,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "canterbury": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "cape-neddick": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "cape-town": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "carmarthen": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "casargo": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "cascais": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "cassano-dadda": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "castle-donington": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "castle-howard": {
+   "impressions": 0,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "castleboro": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "castlemaine": {
+   "impressions": 0,
+   "kept_trees": 3,
+   "trees": 3,
+   "place_page": true
+  },
+  "castlemorton": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "castlepollard": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "cat-tien-national-park": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "cathedral-grove": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
   "chatenay-malabry": {
+   "impressions": 0,
+   "kept_trees": 3,
+   "trees": 3,
+   "place_page": true
+  },
+  "chattahoochee-national-forest": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "chiang-mai": {
+   "impressions": 0,
+   "kept_trees": 3,
+   "trees": 3,
+   "place_page": true
+  },
+  "chirk": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "chishang": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "christchurch": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "cimadolmo": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "ciudad-victoria": {
+   "impressions": 0,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "cobham-kent": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "coeur-dalene": {
+   "impressions": 0,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "colchester": {
+   "impressions": 0,
+   "kept_trees": 3,
+   "trees": 3,
+   "place_page": true
+  },
+  "coldwaltham": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "college-station": {
    "impressions": 0,
    "kept_trees": 1,
    "trees": 1,
    "place_page": false
   },
   "collm": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "conjoux": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "connemara": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "corigliano-d-otranto": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "cranleigh": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "crowhurst": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "curacao": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "cusop": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "daintree": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "darmstadt": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "dartington": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "dartmoor": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "daruvar": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "darwin": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "daylesford": {
+   "impressions": 0,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "defynnog": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "delhi": {
+   "impressions": 0,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "den-hout": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "denver": {
+   "impressions": 0,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "derby-derbyshire": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "devonport-tasmania": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "divonne-les-bains": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "djanet": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "doddington": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "dorking": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "doveridge": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "dujiangyan": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "dunkeld": {
+   "impressions": 0,
+   "kept_trees": 3,
+   "trees": 3,
+   "place_page": true
+  },
+  "earlysville": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "east-hampton": {
+   "impressions": 0,
+   "kept_trees": 7,
+   "trees": 7,
+   "place_page": true
+  },
+  "edwinstowe": {
    "impressions": 0,
    "kept_trees": 1,
    "trees": 1,
@@ -698,13 +1682,193 @@
    "trees": 1,
    "place_page": false
   },
+  "el-hierro": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "elleholm": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "ellesmere": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "enniskerry": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
   "erdmannrode": {
    "impressions": 0,
    "kept_trees": 1,
    "trees": 1,
    "place_page": false
   },
+  "esrum": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "essaouira": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "estavayer-le-lac": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "etoy": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "exeter": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "exton": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "farnham": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "ferrara": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "fertoujlak": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "fish-lake-utah": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "florianopolis": {
+   "impressions": 0,
+   "kept_trees": 4,
+   "trees": 4,
+   "place_page": true
+  },
+  "fontainebleau": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "forest-of-dean": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "formigine": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "foros-de-vale-figueira": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "fort-lauderdale": {
+   "impressions": 0,
+   "kept_trees": 3,
+   "trees": 3,
+   "place_page": true
+  },
+  "fortingall": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "francistown": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "franklin-tennessee": {
+   "impressions": 0,
+   "kept_trees": 6,
+   "trees": 6,
+   "place_page": true
+  },
   "friedewald": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "fukutsu": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "fulltofta": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "gavardo": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "geashill": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "geelong": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "geetbets": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "gettysburg": {
    "impressions": 0,
    "kept_trees": 1,
    "trees": 1,
@@ -713,10 +1877,82 @@
   "giessen": {
    "impressions": 0,
    "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "gilgandra": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "glenmoore": {
+   "impressions": 0,
+   "kept_trees": 3,
+   "trees": 3,
+   "place_page": true
+  },
+  "goll-woods": {
+   "impressions": 0,
+   "kept_trees": 4,
    "trees": 4,
    "place_page": true
   },
+  "gort": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "gothenburg": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "grenada": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "gresford": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "guidonia-montecelio": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "gwytherin": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
   "hainich-national-park": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "hanoi": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "hasselt": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "hatley": {
    "impressions": 0,
    "kept_trees": 1,
    "trees": 1,
@@ -728,7 +1964,229 @@
    "trees": 1,
    "place_page": false
   },
+  "heemstede": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "hervey-bay": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "hethersett": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "highworth": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "hillerod": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "hilversum": {
+   "impressions": 0,
+   "kept_trees": 4,
+   "trees": 4,
+   "place_page": true
+  },
   "himmelsberg": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "hiroshima": {
+   "impressions": 0,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "ho-chi-minh-city": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "hokuto": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "horn-bremen": {
+   "impressions": 0,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "howrah": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "humboldt-redwoods-state-park": {
+   "impressions": 0,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "ilha-grande": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "imer": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "ipswich": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "ise": {
+   "impressions": 0,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "islamorada": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "isparta": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "ivy-hatch": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "jelasnica": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "kamakura": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "kandy": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "kanker": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "kantharpura": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "kasama": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "kastela": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "katikati": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "kefalonia": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "kennett-square": {
+   "impressions": 0,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "keren": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "key-west": {
+   "impressions": 0,
+   "kept_trees": 4,
+   "trees": 4,
+   "place_page": true
+  },
+  "khao-yai": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "killarney": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "kingley-vale": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "kisantu": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "klippinge": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "kochi": {
    "impressions": 0,
    "kept_trees": 1,
    "trees": 1,
@@ -740,13 +2198,631 @@
    "trees": 1,
    "place_page": false
   },
-  "munsterland": {
+  "kotohira": {
    "impressions": 0,
    "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "kumamoto": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "kununurra": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "kvam": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "la-lande-patry": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "la-morra": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "la-salle": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "la-tene": {
+   "impressions": 0,
+   "kept_trees": 5,
+   "trees": 5,
+   "place_page": true
+  },
+  "lake-waikaremoana": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "lancaster": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "langwarrin": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "le-porge": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "leamington-spa": {
+   "impressions": 0,
+   "kept_trees": 7,
+   "trees": 7,
+   "place_page": true
+  },
+  "leeds": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "lesaka": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "lewes": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "lightning-ridge": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "lincoln-nebraska": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "linton-herefordshire": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "livorno": {
+   "impressions": 0,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "llanerfyl": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "lodsworth": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "logan-canyon": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "lohja": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "long-beach-mississippi": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "longwood": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "lorton": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "lubeck": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "lumbini": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "lummen": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "lytham": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "madison": {
+   "impressions": 0,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "magliano-in-toscana": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "maidstone": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "mainau": {
+   "impressions": 0,
+   "kept_trees": 6,
+   "trees": 6,
+   "place_page": true
+  },
+  "malmo": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "mamhilad": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "manaccan": {
+   "impressions": 0,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "mandrem": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "mangaluru": {
+   "impressions": 0,
+   "kept_trees": 4,
    "trees": 4,
    "place_page": true
   },
+  "maria-aurora": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "market-bosworth": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "maui": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "mbissel": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "mcgregor": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "mcminnville": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "meadville": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "meares-island": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "media-pennsylvania": {
+   "impressions": 0,
+   "kept_trees": 3,
+   "trees": 3,
+   "place_page": true
+  },
+  "melykut": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "messina": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "middle-brother-national-park": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "midhurst": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "milton-keynes": {
+   "impressions": 0,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "mirano": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "miriam-vale": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "mistley": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "mobile": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "moffat": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "moss-vale": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "mottisfont": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "mountain-home-state-forest": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "mouriscas": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "mrakotin": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "mudeford": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "muhltal": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "mumbai": {
+   "impressions": 0,
+   "kept_trees": 3,
+   "trees": 3,
+   "place_page": true
+  },
+  "munsterland": {
+   "impressions": 0,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "murs": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "nagasaki": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "nagi": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "nairobi": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "narita": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "nashville": {
+   "impressions": 0,
+   "kept_trees": 3,
+   "trees": 3,
+   "place_page": true
+  },
+  "nave": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "nevern": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "new-forest": {
+   "impressions": 0,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "newlands-corner": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "newtown": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "ngahinapouri": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "nicolet-national-forest": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
   "niedenstein": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "norfolk-island": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "north-berwick": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "norwich": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "noto": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "nottingham": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "oakland": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "oakville": {
+   "impressions": 0,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "ono": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "orchha": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "ormond-beach": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "orroroo": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "oswestry": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "ota": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "otsu": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "overton-on-dee": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "palm-beach": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "patagonia-arizona": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "pelham": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "pemberton": {
+   "impressions": 0,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "peterborough": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "peucang-island": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "pfungstadt": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "poggio-renatico": {
    "impressions": 0,
    "kept_trees": 1,
    "trees": 1,
@@ -758,13 +2834,67 @@
    "trees": 1,
    "place_page": false
   },
+  "port-renfrew": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
   "potsdam": {
    "impressions": 0,
-   "kept_trees": 2,
-   "trees": 18,
+   "kept_trees": 4,
+   "trees": 4,
    "place_page": true
   },
+  "powelltown": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "providence": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "quito": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "raesfeld": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "ragusa": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
   "ramsau-bei-berchtesgaden": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "rannoch-moor": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "redditch": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "reelig-glen": {
    "impressions": 0,
    "kept_trees": 1,
    "trees": 1,
@@ -776,19 +2906,361 @@
    "trees": 1,
    "place_page": false
   },
+  "richard-bong-state-recreation-area": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "ripley": {
+   "impressions": 0,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "roslin": {
+   "impressions": 0,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
   "rothenburg-ob-der-tauber": {
    "impressions": 0,
    "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "rotterdam": {
+   "impressions": 0,
+   "kept_trees": 4,
+   "trees": 4,
+   "place_page": true
+  },
+  "rubiana": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "rumskulla": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "rungis": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "ruvo-di-puglia": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "rye": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "sagole": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "salt-lake-city": {
+   "impressions": 0,
+   "kept_trees": 4,
+   "trees": 4,
+   "place_page": true
+  },
+  "samoens": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "san-antonio": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "san-diego": {
+   "impressions": 0,
+   "kept_trees": 3,
+   "trees": 3,
+   "place_page": true
+  },
+  "santa-barbara": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "santa-cruz-de-tenerife": {
+   "impressions": 0,
+   "kept_trees": 3,
+   "trees": 3,
+   "place_page": true
+  },
+  "santa-cruz": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "santa-maria-del-tule": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "santalfio": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "santiago-de-compostela": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "sarcedo": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "saulkrasti": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "savernake-forest": {
+   "impressions": 0,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "scarborough": {
+   "impressions": 0,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "scottsdale": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "seferihisar": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "segrie": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "serenbe": {
+   "impressions": 0,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "setubal": {
+   "impressions": 0,
+   "kept_trees": 5,
    "trees": 5,
    "place_page": true
+  },
+  "shanghai": {
+   "impressions": 0,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "sheffield": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "siliqua": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "silton": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "siquijor": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "soreze": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "split": {
+   "impressions": 0,
+   "kept_trees": 4,
+   "trees": 4,
+   "place_page": true
+  },
+  "squamish": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "st-albans": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "st-francisville": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "st-peter-port": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "stanton-upon-hine-heath": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "store-heddinge": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "stow-on-the-wold": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "sunderland-massachusetts": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "swaraj-dweep": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "syracuse": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
   },
   "takachiho": {
    "impressions": 0,
    "kept_trees": 2,
-   "trees": 5,
+   "trees": 2,
+   "place_page": false
+  },
+  "takayama": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "taketa": {
+   "impressions": 0,
+   "kept_trees": 3,
+   "trees": 3,
    "place_page": true
   },
+  "talbot": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "tamba": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "tampa": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
   "tangier": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "taormina": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "taunggyi": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "tauranga": {
+   "impressions": 0,
+   "kept_trees": 3,
+   "trees": 3,
+   "place_page": true
+  },
+  "te-araroa": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "telavi": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "tewkesbury": {
    "impressions": 0,
    "kept_trees": 1,
    "trees": 1,
@@ -800,13 +3272,331 @@
    "trees": 1,
    "place_page": false
   },
+  "thomasville": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "thredbo": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "tilaran": {
+   "impressions": 0,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "tisbury": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "toblach": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "toodyay": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "torna-hallestad": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "tortworth": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "tranekaer": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "trate": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "trephina-gorge": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "trollskogen": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "trowutta": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "tsagarada": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "tsitsikamma": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "tuatapere": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "tullamore": {
+   "impressions": 0,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "turin": {
+   "impressions": 0,
+   "kept_trees": 3,
+   "trees": 3,
+   "place_page": true
+  },
+  "udrycze-koniec": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "ulverston": {
+   "impressions": 0,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
   "untermerzbach": {
    "impressions": 0,
    "kept_trees": 1,
    "trees": 1,
    "place_page": false
   },
+  "valdemarpils": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "valley-forge": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "varese": {
+   "impressions": 0,
+   "kept_trees": 10,
+   "trees": 10,
+   "place_page": true
+  },
+  "verzy": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "vigeois": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "vilafant": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "villafranca-del-bierzo": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
   "volkenroda": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "volta-reno": {
+   "impressions": 0,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "waipoua-forest": {
+   "impressions": 0,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "wallingford": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "wantisden": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "warlingham": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "warwick": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "weeaproinah": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "wellfleet": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "wellington-somerset": {
+   "impressions": 0,
+   "kept_trees": 5,
+   "trees": 5,
+   "place_page": true
+  },
+  "westerham": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "willistown": {
+   "impressions": 0,
+   "kept_trees": 6,
+   "trees": 6,
+   "place_page": true
+  },
+  "wilmington-east-sussex": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "woking": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "woodside": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "worthing": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "wyndham": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "xalapa": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "yarpole": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "yellowstone": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "yungaburra": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "zaanstad": {
+   "impressions": 0,
+   "kept_trees": 2,
+   "trees": 2,
+   "place_page": false
+  },
+  "zafferana-etnea": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "zakynthos": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "zapotitlan-salinas": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "zeddam": {
+   "impressions": 0,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
+  "zierenberg": {
    "impressions": 0,
    "kept_trees": 1,
    "trees": 1,

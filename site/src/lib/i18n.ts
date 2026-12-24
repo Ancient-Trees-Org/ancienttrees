@@ -46,6 +46,13 @@ export function translatedLanguages(): string[] {
   return fs.readdirSync(dir).filter((d) => fs.statSync(path.join(dir, d)).isDirectory());
 }
 
+/** The languages the WEBSITE is offered in beside English: none since the
+ * Google cut (Hidde, 2026-12-24: "alle vertalingen weg"). The pages wait in
+ * site/src/pages/_<lang>, the texts in data/i18n; bringing one back is
+ * renaming its folder, listing its cities in data/translations-kept.json and
+ * naming it here. The apps' words do not come from this. */
+export const WEB_LANGUAGES: string[] = [];
+
 /** TRANSLATIONS TRIMMED (Hidde, 2026-11-05: "de website hard terugtrimmen").
  *
  * An overlay in data/i18n/<lang>/<city>.json builds only when the pair is on
@@ -4677,6 +4684,7 @@ export function languagesForCity(slug: string): string[] {
  * language is one of the keys.
  */
 export function hreflangSet(enPath: string, variants: Record<string, string>): string {
+  if (!Object.keys(variants).length) return ""; // one language: nothing to tell
   const out = [`<link rel="alternate" hreflang="en" href="${BASE_URL}${enPath}">`];
   for (const lang of Object.keys(variants).sort()) {
     out.push(`<link rel="alternate" hreflang="${lang}" href="${BASE_URL}${variants[lang]}">`);
@@ -4739,7 +4747,7 @@ const TRANSLATED_STANDING = new Set(["/", "/cities", "/explore"]);
  */
 export function pathInEveryLanguage(enPath: string): Record<string, string> {
   const clean = ("/" + enPath.replace(/^\/+|\/+$/g, "")).replace(/\/+/g, "/");
-  const langs = translatedLanguages();
+  const langs = WEB_LANGUAGES;
   const out: Record<string, string> = {};
 
   if (TRANSLATED_STANDING.has(clean)) {

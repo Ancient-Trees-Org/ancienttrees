@@ -80,35 +80,12 @@ export default function sitemapIntegration(): AstroIntegration {
         // at the flat sitemap.xml this hook writes, which is the only thing
         // the two ever had to agree on.
         logger.info(`wrote sitemap.xml with ${urls.length} url(s), ${[...imagesOf.values()].reduce((a, v) => a + v.length, 0)} own photograph(s)`);
-        // Recovery sitemap (2026-10-01): every page on data/noindex.json,
-        // dated the day it went on the list. Google only learns of a noindex
-        // by recrawling the page, and the main sitemap above drops noindexed
-        // pages, so without this the change would be found at Google's own
-        // slow pace. Delete this block once Search Console shows the pages
-        // as "Excluded by noindex".
-        // The strict cut (2026-10-22) lists a listing page by its data file,
-        // and a few files build no page (too few trees); a sitemap never names
-        // a url the build did not make.
+        // The recrawl sitemap (2026-10-01 to 2026-12-24) is gone: it kept
+        // handing Google the pages it was asked not to list, and two in three
+        // pages it read after 14 December were those (Hidde, the Google cut).
         const built = (p: string) =>
           fs.existsSync(path.join(distRoot, `${p.replace(/^\//, "")}.html`)) ||
           fs.existsSync(path.join(distRoot, p.replace(/^\//, ""), "index.html"));
-        const nf = path.join(process.cwd(), "../data/noindex.json");
-        if (fs.existsSync(nf)) {
-          const nd = JSON.parse(fs.readFileSync(nf, "utf-8"));
-          const raw = nd.paths ?? {};
-          const dated: [string, string][] = Array.isArray(raw)
-            ? raw.map((p: string) => [p, nd.since ?? fallback])
-            : Object.entries(raw);
-          const rec = dated
-            .filter(([p]) => built(p))
-            .map(([p, d]) => `  <url><loc>${BASE_URL}${p}</loc><lastmod>${d}</lastmod></url>\n`)
-            .join("");
-          fs.writeFileSync(
-            path.join(distRoot, "sitemap-recrawl.xml"),
-            `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${rec}</urlset>\n`,
-          );
-          logger.info(`wrote sitemap-recrawl.xml with ${dated.length} url(s)`);
-        }
         // Bing's sitemap (2026-10-08, Hidde: "Ok do the split"): the tree pages
         // Google alone is asked not to list. They carry the googlebot tag and
         // so fall out of sitemap.xml above (which Google reads, via robots.txt),

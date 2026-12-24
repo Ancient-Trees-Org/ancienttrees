@@ -11,12 +11,12 @@ import { fitTitle } from "../lib/title";
 import { byCityListOrder, exploreCities } from "../lib/city-order";
 import { isNoindexed } from "../lib/noindex";
 import { browseCard, collectionFace } from "../lib/browse-card";
-import { webCollectionEntries } from "../lib/collection-rank";
+import { webCollectionEntries, collectionHasPage } from "../lib/collection-rank";
 
 const allCities = (await getCollection("cities")).filter(cityIsRenderable);
 const citiesBySlug = new Map(allCities.map((c) => [c.id, c]));
 const allCollections = await getCollection("collectionPages");
-const collections = allCollections.filter((c) => c.data.status !== "needs_curation");
+const collections = allCollections.filter((c) => c.data.status !== "needs_curation" && collectionHasPage(c, citiesBySlug));
 const published = byCityListOrder(allCities.map((c) => ({ slug: c.id, city: c.data.city })));
 
 const canonical = `${BASE_URL}/collections`;

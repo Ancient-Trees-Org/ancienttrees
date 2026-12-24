@@ -32,7 +32,7 @@ import PlaceHead from "./PlaceHead.astro";
 import { worldHead, oneMapView } from "../lib/place-head";
 import { chrome } from "../lib/ui-strings";
 import PlaceIntro from "./PlaceIntro.astro";
-import { ui, hreflangSet, translatedLanguages } from "../lib/i18n";
+import { ui, hreflangSet, WEB_LANGUAGES } from "../lib/i18n";
 import LanguagePicker from "./LanguagePicker.astro";
 import { TREE_ACTIONS_JS } from "../lib/tree-actions-js";
 // My trees filters on the account's visited list, which this page did not
@@ -54,7 +54,7 @@ const canonical = lang === "en" ? `${BASE_URL}/explore` : `${BASE_URL}/${lang}/e
 const title = U.exploreTitle;
 const description = U.exploreDescription;
 const exploreVariants: Record<string, string> = { en: "/explore" };
-for (const l of translatedLanguages()) exploreVariants[l] = `/${l}/explore`;
+for (const l of WEB_LANGUAGES) exploreVariants[l] = `/${l}/explore`;
 
 const searchFormHtml = searchForm("explore", "ex-q", "ex-search", lang);
 // THE ONE MAP'S WORLD VIEW (map-page-script.ts, 2026-11-29: "dit is de hele

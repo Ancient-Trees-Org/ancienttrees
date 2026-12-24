@@ -223,11 +223,52 @@ def reader_added(tree):
 # thin_pages.renderable() and qa's check_an_app_only_tree_stays_off_the_web()
 # read this one. False puts every tree on the web again; Hidde's switch.
 APP_FIRST = True
+# THE GOOGLE CUT (Hidde, 2026-12-24: "dus doe alles"): the baseline and the
+# released list no longer earn a page. Only reader material (reader_page) or
+# data/web-pages-kept.json does. Twin of WEB_CUT in site/src/lib/app-first.ts.
+WEB_CUT = True
 APP_FIRST_BASELINE = "data/web-freeze-baseline.json"
 _APP_FIRST = {}
 
 
+def reader_page(tree):
+    """Something on the page only a reader, a photographer who gave us the
+    picture, or we ourselves could give (thin_pages.reader_content plus
+    reader_added). readerPage() in site/src/lib/app-first.ts is the same."""
+    from thin_pages import reader_content
+    return bool(reader_added(tree) or reader_content(tree))
+
+
+_KEPT = {}
+
+
+def web_page_kept(tree):
+    if "ids" not in _KEPT:
+        import json as _json
+        import os as _os
+        root = _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
+        try:
+            with open(_os.path.join(root, "data", "web-pages-kept.json"), encoding="utf-8") as fh:
+                _KEPT["ids"] = set(_json.load(fh).get("trees") or {})
+        except (OSError, ValueError):
+            _KEPT["ids"] = set()
+    return tree.get("id") in _KEPT["ids"]
+
+
+def app_only_before_cut(tree):
+    """The 2026-11-05 rule, for one thing only: which trees a place's written
+    words (intro, FAQ) count. They were written against the pages of then and
+    the app shows them; the city page no longer does."""
+    return _app_only_0(tree)
+
+
 def app_only(tree):
+    if WEB_CUT:
+        return not reader_page(tree) and not web_page_kept(tree)
+    return _app_only_0(tree)
+
+
+def _app_only_0(tree):
     """In the app, not yet on the website: not in the baseline (trees live
     2026-11-05, which keep their pages), no reader signal (reader_added), no
     visible reader's note (data/tree-notes-live.json)."""

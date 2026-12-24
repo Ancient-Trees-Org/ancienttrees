@@ -35,4 +35,26 @@ const description = "We can't find that page. You can find every tree on the map
       <a href="/contribute">tell us</a> and we will fix it.
     </p>
   </main>
+  {/* A tree or a place without a page is still on the map (api/gone.json.ts):
+      a person goes there at once. The status stays 404, which is what a
+      crawler reads. */}
+  <script is:inline>
+  (function() {
+    var path = decodeURIComponent(location.pathname).replace(/\/index\.html$|\.html$|\/+$/g, '').replace(/^\/+/, '')
+      .replace(/^(de|es|fr|it|ja|nl|pt)(\/|$)/, '');
+    if (!path) return;
+    fetch('/api/gone.json').then(function(r) { return r.ok ? r.json() : null; }).then(function(g) {
+      if (!g) return;
+      path = path.replace(/^cities\//, '');
+      if (g.a[path]) path = g.a[path];
+      var seg = path.split('/'), to = '';
+      if (g.t[path]) to = '/explore#tree=' + encodeURIComponent(g.t[path]);
+      else if (g.p[seg[0]]) to = '/explore#@' + g.p[seg[0]][1] + ',' + g.p[seg[0]][2] + ',13z,' + encodeURIComponent(g.p[seg[0]][0]);
+      else if (seg.length === 1 && g.k[seg[0]]) to = '/explore#country=' + encodeURIComponent(g.k[seg[0]]);
+      else if ((seg[0] === 'species' || seg[0] === 'collections') && seg[1]) to = '/' + seg[0];
+      else if (seg[0] === 'parks' || seg[0] === 'united-states') to = '/explore';
+      if (to) location.replace(to);
+    }).catch(function() {});
+  })();
+  </script>
 </Base>

@@ -4836,3 +4836,22 @@ body:has(.tree-page) { padding-bottom: calc(70px + env(safe-area-inset-bottom));
 @media (max-width: 899px) {
   .tree-page .tree-photo.tree-hero > figcaption.pc-named { padding: 0 16px; margin-bottom: -10px; }
 }
+
+/* THE CITY PAGE OF VISITORS' PHOTOGRAPHS (Hidde, 2026-12-24; Contract C
+   v1.30). The full tree card, its photograph taller, and under it who took
+   it and when (reader-names-js.ts, the tree page's byline). */
+.city-shots { padding: 0 0 8px; }
+.city-shots .tree-card { margin-bottom: 14px; }
+.city-shots .tree-card .tree-card-photo:not(.tree-card-tile) { height: auto; aspect-ratio: 4 / 5; max-height: 460px; }
+.tree-card .tree-card-by { position: relative; z-index: 1; display: flex; align-items: center; min-height: 24px;
+  margin: 0 var(--gutter); font-size: 13px; color: var(--ink-mid); }
+.tree-card-by .rn-byline { font-size: 13px; }
+.tree-card-by .rn-photo { min-height: 32px; }
+.tree-card-by .nfv-av { width: 22px; height: 22px; font-size: 12px; }
+.map-pop .tree-card-by { display: none; }
+.city-notes { padding: 0 0 10px; }
+.city-notes .td-notes-list { padding: 0 var(--gutter); }
+.city-notes .td-note { background: #fff; border: 1px solid var(--cream-dark); }
+.city-note-tree { display: inline-flex; align-items: center; min-height: 44px; margin: 0 0 -10px; font-size: 13px; font-weight: 600; color: var(--moss); }
+.city-rest p { margin: 0; padding: 0 var(--gutter) 14px; font-size: 14px; line-height: 1.5; color: var(--ink-mid); }
+@media (max-width: 899px) { .panel.is-detail .city-notes, .panel.is-detail .city-rest { display: none; } }

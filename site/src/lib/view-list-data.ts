@@ -98,9 +98,9 @@ async function buildViewListData(lang: string): Promise<ViewListData> {
   // nadenken dat alles wat je maakt ooit gaat bestaan uit miljoenen bomen."
   const FAVES = ["lisbon", "cadiz", "porto", "amsterdam", "kyoto", "rome", "palermo", "paris", "london", "barcelona"];
   const cityRows: ExploreCityRow[] = allCities
-    .filter((e) => renderableTrees(e).length > 0)
+    .filter((e) => placeHasPage(e.id))
     .map((e) => {
-      const trees = renderableTrees(e);
+      const trees = mapTrees(e);
       return {
         city: e.data.city,
         url: e.id,

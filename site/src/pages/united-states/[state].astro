@@ -12,8 +12,9 @@ import { nTrees } from "../../lib/tree-count";
 import { ageInSentence } from "../../lib/age-short";
 import Base from "../../layouts/Base.astro";
 import TreeCard from "../../components/TreeCard.astro";
+import { placeHref } from "../../lib/place-page";
 import { cityIsRenderable, renderableTrees, treeSlugsForCity, type CityEntry } from "../../lib/trees";
-import { collectionEntries, MODES } from "../../lib/collection-rank";
+import { collectionEntries, collectionHasPage, MODES } from "../../lib/collection-rank";
 import { GROUP_ORDER, speciesGroup, speciesCommon, speciesScientific, speciesPageSlugs } from "../../lib/species";
 import { usablePhoto, cityFace, cityFaceTree, faceTreesOf, metaImageUrls, ogImageUrl, NO_PHOTO_SVG } from "../../lib/images";
 import { breadcrumbSchema, ldScript, SITE_SCHEMA, BASE_URL } from "../../lib/schema";
@@ -136,7 +137,7 @@ const speciesSections = GROUP_ORDER.map((g) => ({
 })).filter((s) => s.items.length > 0);
 
 const placeSlugs = new Set(places.map((c) => c.id));
-const relColls = collections.filter((coll) =>
+const relColls = collections.filter((coll) => collectionHasPage(coll, citiesBySlug) &&
   collectionEntries(coll, citiesBySlug).some((e) => placeSlugs.has(e.city_slug)));
 const collLine =
   relColls.length > 0
@@ -215,7 +216,7 @@ const mapScript = areaMapScript(
           <h2>Every place we map in {state}</h2>
           <div class="ctry-list">
             {rows.map((r) => (
-              <a class="ctry-row" href={`/${r.slug}`}>
+              <a class="ctry-row" href={placeHref(r.slug, r.name, r.city.data.trees)}>
                 <span class="ctry-rank">{r.i}</span>
                 <Fragment set:html={r.ph} />
                 <span class="ctry-body"><b>{r.name}</b><span>{r.sub}</span></span>
@@ -251,7 +252,7 @@ const mapScript = areaMapScript(
               {oldestTrees.map((r) => (
                 <Fragment>
                   <TreeCard tree={r.tree} citySlug={r.stat.slug} treeSlug={r.tslug} note={r.note} omitAge />
-                  <p class="coll-citycta"><a href={`/${r.stat.slug}`}>{r.stat.name} &rarr;</a></p>
+                  <p class="coll-citycta"><a href={placeHref(r.stat.slug, r.stat.name, r.stat.city.data.trees)}>{r.stat.name} &rarr;</a></p>
                 </Fragment>
               ))}
             </Fragment>

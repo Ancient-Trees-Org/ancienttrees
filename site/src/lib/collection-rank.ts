@@ -392,6 +392,14 @@ export function collectionEntries(
  * filters on its own feed trees. Without this a curated collection naming an
  * app-only tree crashed its page and printed a count the page did not show.
  */
+export const COLLECTION_PAGE_MIN = 3;
+
+/** A collection has a page while three of its trees have one (the Google cut,
+ * 2026-12-24). In the app it is always whole. */
+export function collectionHasPage(coll: CollectionLike, citiesBySlug: Map<string, CityEntry>): boolean {
+  return webCollectionEntries(coll, citiesBySlug).length >= COLLECTION_PAGE_MIN;
+}
+
 export function webCollectionEntries(
   coll: CollectionLike,
   citiesBySlug: Map<string, CityEntry>,

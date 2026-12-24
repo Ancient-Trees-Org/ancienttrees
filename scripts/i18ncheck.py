@@ -101,7 +101,7 @@ def check(lang, slug):
     # 2026-11-05) is on no page in any language yet, so it is neither counted
     # in the prose nor owed a translation until a reader adds to it.
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-    from findable import app_only
+    from findable import app_only_before_cut as app_only
     en_trees = [t for t in en.get("trees", []) if not app_only(t)]
     n_trees = len(en_trees)
     copy = " ".join(str(d.get(k) or "") for k in COUNT_FIELDS)

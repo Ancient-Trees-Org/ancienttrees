@@ -6,7 +6,7 @@
 // unfiltered row pointed at a URL that may not exist, and under APP FIRST
 // that was 230 of them.
 import { getCollection } from "astro:content";
-import { cityIsRenderable, renderableTrees, slugify } from "../lib/trees";
+import { cityIsRenderable, renderableTrees, cityIsOnMap, mapTrees, treeHasPage, slugify } from "../lib/trees";
 import { groupTreesBySpecies, SPECIES_MIN_TREES } from "../lib/species";
 import { byCityListOrderEntry } from "../lib/city-order";
 import { citySearchNames } from "../lib/city-aliases";
@@ -18,7 +18,8 @@ import { cityPopularity } from "../lib/popularity";
 import { sciNameHtml } from "../lib/latin";
 
 export async function GET() {
-  const allCities = byCityListOrderEntry((await getCollection("cities")).filter(cityIsRenderable));
+  const allCities = byCityListOrderEntry((await getCollection("cities")).filter(cityIsOnMap));
+  const webCities = allCities.filter(cityIsRenderable);
   const countryIntros = await getCollection("countries");
   const stateIntros = await getCollection("states");
   const stateOf = usStateOf();
@@ -66,7 +67,7 @@ export async function GET() {
     // FIRST, lib/app-first.ts) in this index is a search result that opens a
     // page that does not exist, and qa's app-first check fails the deploy on
     // it (2026-11-05, every deploy that afternoon).
-    const shown = renderableTrees(entry);
+    const shown = mapTrees(entry);
     const at = shown.map((x) => x.location).find((l) => l.latitude != null && l.longitude != null);
     c.push({ city: d.city, country: d.country, n: shown.length, u: entry.id,
              ...(alt && alt.length ? { a: alt } : {}), ...(v ? { v } : {}),
@@ -74,19 +75,19 @@ export async function GET() {
              ...(at ? { p: [Math.round((at.latitude as number) * 100) / 100, Math.round((at.longitude as number) * 100) / 100] as [number, number] } : {}),
              ...(at && !placeHasPage(entry.id, shown.length) ? { o: [at.latitude as number, at.longitude as number] as [number, number] } : {}) });
     for (const tree of shown) {
-      t.push({ n: tree.name, c: d.city, u: `${entry.id}/${slugify(tree.name)}`, i: tree.id });
+      t.push({ n: tree.name, c: d.city, u: treeHasPage(tree) ? `${entry.id}/${slugify(tree.name)}` : `explore#tree=${encodeURIComponent(tree.id)}`, i: tree.id });
     }
   }
 
   const k: { country: string; cities: number; n: number; u: string }[] = [];
   for (const [country, cslug] of [...countryPages.entries()].sort((a, b) => a[0].localeCompare(b[0]))) {
     const cities = allCities.filter((e) => e.data.country === country);
-    const nTrees = cities.reduce((s, e) => s + renderableTrees(e).length, 0);
+    const nTrees = cities.reduce((s, e) => s + mapTrees(e).length, 0);
     k.push({ country, cities: cities.length, n: nTrees, u: cslug });
   }
 
   const introBySlug = new Map(speciesIntros.map((i) => [i.data.common_name, i]));
-  const groups = groupTreesBySpecies(allCities);
+  const groups = groupTreesBySpecies(webCities);
   const qualifying = [...groups.entries()].filter(
     ([common, members]) => members.length >= SPECIES_MIN_TREES && introBySlug.has(common),
   );
@@ -124,7 +125,7 @@ export async function GET() {
   // `r` is a US state with its own page, a place row of its own that opens
   // that page; `sn` every state's names in other languages, for its row and
   // for its places (Hidde, 2026-12-08, "Ja, bouw het").
-  const statePages = publishedStatePages(allCities, stateIntros, (e) => renderableTrees(e).length);
+  const statePages = publishedStatePages(webCities, stateIntros, (e) => renderableTrees(e).length);
   const r: { state: string; places: number; n: number; u: string }[] = [];
   for (const [state, slug] of [...statePages.entries()].sort((a, b) => a[0].localeCompare(b[0]))) {
     const places = allCities.filter((e) => e.data.country === "United States" && stateOf[e.id] === state);

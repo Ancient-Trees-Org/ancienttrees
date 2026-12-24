@@ -3,6 +3,7 @@
 import { getCollection, type CollectionEntry } from "astro:content";
 import Base from "../../layouts/Base.astro";
 import { cityIsRenderable, renderableTrees, treeSlugsForCity, distSpanBetween, type CityEntry, type Tree } from "../../lib/trees";
+import { collectionHasPage } from "../../lib/collection-rank";
 import { haversineKm } from "../../lib/walks";
 import { cityHasQuestionPage } from "../../lib/question-page";
 import { speciesCommon, speciesPageSlugs } from "../../lib/species";
@@ -62,9 +63,10 @@ export async function getStaticPaths() {
   // filter or a tree links to a park page that never builds.
   // Which published collections hold each tree, for the Discover more chips
   // (the app's collectionsWithThisTree). Drafts are never linked (Contract D).
+  const citiesBySlug = new Map(allCities.map((c) => [c.id, c]));
   const inCollections = new Map<string, { slug: string; title: string }[]>();
   for (const c of await getCollection("collectionPages")) {
-    if ((c.data as any).status === "needs_curation") continue;
+    if ((c.data as any).status === "needs_curation" || !collectionHasPage(c, citiesBySlug)) continue;
     for (const e of ((c.data as any).entries ?? [])) {
       if (!e?.tree_id) continue;
       const list = inCollections.get(e.tree_id) ?? [];

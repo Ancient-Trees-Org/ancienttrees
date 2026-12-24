@@ -5,8 +5,9 @@ import Base from "../../layouts/Base.astro";
 import TreeCard from "../../components/TreeCard.astro";
 import { TREE_ACTIONS_JS } from "../../lib/tree-actions-js";
 import Breadcrumbs from "../../components/Breadcrumbs.astro";
-import { cityIsRenderable, treeSlugsForCity, type CityEntry, renderableTrees } from "../../lib/trees";
-import { rankedBands, webCollectionEntries } from "../../lib/collection-rank";
+import { placeHref, placeHasPage } from "../../lib/place-page";
+import { cityIsRenderable, treeSlugsForCity, type CityEntry, renderableTrees, mapTrees } from "../../lib/trees";
+import { rankedBands, webCollectionEntries, collectionHasPage } from "../../lib/collection-rank";
 import { usablePhoto, imgSrcset } from "../../lib/images";
 import { breadcrumbSchema, ldScript, SITE_SCHEMA, BASE_URL } from "../../lib/schema";
 import { fitTitle } from "../../lib/title";
@@ -17,9 +18,9 @@ export async function getStaticPaths() {
   const allCities = (await getCollection("cities")).filter(cityIsRenderable);
   const citiesBySlug = new Map(allCities.map((c) => [c.id, c]));
   const collections = await getCollection("collectionPages");
-  const published = byCityListOrder(allCities.map((c) => ({ slug: c.id, city: c.data.city })));
+  const published = byCityListOrder(allCities.filter((c) => placeHasPage(c.id)).map((c) => ({ slug: c.id, city: c.data.city })));
 
-  return collections.map((coll) => ({
+  return collections.filter((coll) => collectionHasPage(coll, citiesBySlug)).map((coll) => ({
     params: { slug: coll.data.slug },
     props: { coll, citiesBySlug, published },
   }));
@@ -112,18 +113,18 @@ const exploreList = exploreCities(sections.map((x) => x.cslug), published, (slug
         {band.rows.map((r) => (
           <Fragment>
             <TreeCard tree={r.tree} citySlug={r.citySlug} treeSlug={r.slug} note={r.note} omitAge={ageMode} />
-            <p class="coll-citycta"><a href={`/${r.citySlug}`}>{r.city} &rarr;</a></p>
+            <p class="coll-citycta"><a href={placeHref(r.citySlug, r.city, citiesBySlug.get(r.citySlug)?.data.trees ?? [])}>{r.city} &rarr;</a></p>
           </Fragment>
         ))}
       </Fragment>
     ))}
     {sections.map(({ city, cslug, rows }) => (
       <Fragment>
-        <h2><a class="coll-city" href={`/${cslug}`}>{city.data.city}</a></h2>
+        <h2><a class="coll-city" href={placeHref(cslug, city.data.city, city.data.trees)}>{city.data.city}</a></h2>
         {rows.map(({ tree: t, note, slug: tslug }) => (
           <TreeCard tree={t} citySlug={cslug} treeSlug={tslug} note={note} />
         ))}
-        <p class="coll-citycta"><a href={`/${cslug}`}>See all {renderableTrees(city).length} trees in {city.data.city} on the map →</a></p>
+        <p class="coll-citycta"><a href={placeHref(cslug, city.data.city, city.data.trees)}>See all {mapTrees(city).length} trees in {city.data.city} on the map →</a></p>
       </Fragment>
     ))}
     <p class="suggest">

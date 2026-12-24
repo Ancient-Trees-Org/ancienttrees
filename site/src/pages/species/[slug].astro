@@ -5,6 +5,7 @@ import Base from "../../layouts/Base.astro";
 import TreeCard from "../../components/TreeCard.astro";
 import { TREE_ACTIONS_JS } from "../../lib/tree-actions-js";
 import Breadcrumbs from "../../components/Breadcrumbs.astro";
+import { placeHref } from "../../lib/place-page";
 import { cityIsRenderable, treeSlugsForCity, type CityEntry } from "../../lib/trees";
 import { groupTreesBySpecies, checkSpeciesNames, SPECIES_MIN_TREES, type SpeciesMember } from "../../lib/species";
 import { checkCityNames } from "../../lib/city-aliases";
@@ -118,7 +119,7 @@ const speciesOgImage = speciesFaceUrl
     {introRest && <div class="prose-block" data-clamp><p set:html={latinHtml(introRest)} /></div>}
     {sections.map(({ city, cslug, rows }) => (
       <Fragment>
-        <h2><a class="sp-citylink" href={`/${cslug}`}>{city.data.city}</a></h2>
+        <h2><a class="sp-citylink" href={placeHref(cslug, city.data.city, city.data.trees)}>{city.data.city}</a></h2>
         {rows.map(({ tree: t, slug: tslug }) => (
           <TreeCard tree={t} citySlug={cslug} treeSlug={tslug} omitSpecies />
         ))}

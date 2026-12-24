@@ -2,7 +2,8 @@
 // The "cities in view" chooser and the /explore favourites ordering both key
 // off this list.
 import { cityFace } from "./images";
-import { renderableTrees, type CityEntry } from "./trees";
+import { renderableTrees, mapTrees, type CityEntry } from "./trees";
+import { placeHasPage } from "./place-page";
 
 // Hand-picked favourites, ranked first in the chooser; everything else falls
 // back to tree count (build_site.py:5756-5757).
@@ -24,12 +25,12 @@ export interface OtherCityEntry {
  * matching the Python computation exactly, inconsistency and all). */
 export function otherCitiesFor(currentSlug: string, allCities: CityEntry[]): OtherCityEntry[] {
   return allCities
-    .filter((e) => e.id !== currentSlug && renderableTrees(e).length > 0)
+    .filter((e) => e.id !== currentSlug && placeHasPage(e.id))
     .map((e) => ({
       slug: e.id,
       city: e.data.city,
       country: e.data.country,
-      n: renderableTrees(e).length,
+      n: mapTrees(e).length,
       ph: cityFace(e.data, 400),
       rank: FAVES.includes(e.id) ? FAVES.indexOf(e.id) : 99,
       lat: renderableTrees(e).reduce((s, t) => s + (t.location.latitude ?? 0), 0) / renderableTrees(e).length,

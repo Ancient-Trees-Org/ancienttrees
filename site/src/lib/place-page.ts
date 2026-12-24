@@ -16,14 +16,49 @@
 // keeps its pages, since those are the pages Google chose.
 //
 // scripts/thin_pages.py reads PLACE_PAGE_MIN_TREES from this file as text.
-import { languagesForCity } from "./i18n";
+//
+// SINCE THE GOOGLE CUT (Hidde, 2026-12-24, "dus doe alles"): a place has a page
+// when at least three of its trees carry something from a reader
+// (app-first.ts readerPage). Everything else of it is on the map: /<place>
+// answers 404 to a crawler and 404.astro takes a person to the place on the
+// map. A page that is one or two trees says what the tree's own page says.
+import fs from "node:fs";
+import path from "node:path";
+import { DATA } from "./data-dir";
+import { readerPage } from "./app-first";
 
-export const PLACE_PAGE_MIN_TREES = 2;
+export const PLACE_PAGE_MIN_TREES = 3;
 
-/** Does a place with this many trees on the website get a page? */
-export function placeHasPage(slug: string, webTreeCount: number): boolean {
-  if (webTreeCount >= PLACE_PAGE_MIN_TREES) return true;
-  return webTreeCount > 0 && languagesForCity(slug).length > 0;
+const readerCounts = new Map<string, number>();
+
+/** How many of this place's trees carry something from a reader. */
+export function readerTreeCount(slug: string): number {
+  let n = readerCounts.get(slug);
+  if (n === undefined) {
+    try {
+      const doc = JSON.parse(fs.readFileSync(path.join(DATA, "cities", `${slug}.json`), "utf-8"));
+      n = (doc.trees ?? []).filter((t: any) => t.story && t.location?.latitude != null
+        && t.location?.longitude != null && readerPage(t)).length as number;
+    } catch {
+      n = 0;
+    }
+    readerCounts.set(slug, n);
+  }
+  return n;
+}
+
+/** Does this place have a page? The second argument is no longer used. */
+export function placeHasPage(slug: string, _webTreeCount?: number): boolean {
+  return readerTreeCount(slug) >= PLACE_PAGE_MIN_TREES;
+}
+
+/** A link to a place: its page, or the place on the map. */
+export function placeHref(slug: string, name: string, trees: any[]): string {
+  if (placeHasPage(slug)) return `/${slug}`;
+  const at = trees.filter((t) => t.location?.latitude != null && t.location?.longitude != null);
+  if (!at.length) return "/explore";
+  return townOnMap(name, at.reduce((s, t) => s + t.location.latitude, 0) / at.length,
+    at.reduce((s, t) => s + t.location.longitude, 0) / at.length);
 }
 
 /** Where a one-tree place's tree page sends "back" and "bigger map": the

@@ -4287,7 +4287,10 @@ def check_an_app_only_tree_stays_off_the_web():
                 out.append("app first: %s is app-only but a sitemap names %s" % (t.get("id"), page))
             if t.get("id") not in feed_ids:
                 out.append("app first: %s (%s) is app-only but missing from /api/trees.json" % (t.get("id"), t.get("name")))
-            if web_text and ('"%s"' % t.get("id")) in web_text:
+            # The search row of a tree without a page opens it on the map
+            # (explore#tree=<id>, the Google cut, 2026-12-24); it never carries
+            # the page's address.
+            if web_text and ('"%s"' % t.get("id") in web_text or '"%s"' % page.lstrip("/") in web_text):
                 out.append("app first: %s is app-only but the website's %s name it"
                            % (t.get("id"), "places or search" if pins_on else "pins, cards, places or search"))
             if pins_on and (cards.get(t.get("id")) or {}).get("u"):

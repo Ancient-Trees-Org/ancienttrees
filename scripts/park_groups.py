@@ -24,6 +24,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PARKS_TS = os.path.join(ROOT, "site", "src", "lib", "parks.ts")
 
 PARK_MIN_TREES = 5   # parks.ts PARK_MIN_TREES
+PARK_PAGES_OFF = True  # parks.ts PARK_PAGES_OFF (the Google cut, 2026-12-24)
 PARK_WAIVER_MIN = 3  # parks.ts PARK_WAIVER_MIN
 
 _WORDS = None
@@ -101,7 +102,7 @@ def city_parks(city_doc):
 
 def page_allowed(n, intro):
     """parks.ts parkPageIsAllowed(): Contract H's gate."""
-    if not intro:
+    if PARK_PAGES_OFF or not intro:
         return False
     if n >= PARK_MIN_TREES:
         return True

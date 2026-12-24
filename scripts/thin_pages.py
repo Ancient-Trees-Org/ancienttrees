@@ -31,7 +31,7 @@ import os
 import re
 import unicodedata
 
-from findable import findable, has_photo, enriched, app_only
+from findable import findable, has_photo, enriched, app_only, reader_page, WEB_CUT
 from enrich import gaps as enrich_gaps
 
 # Only a tree page WITH a photograph stays in Google's index (Hidde, 2026-10-06:
@@ -509,6 +509,34 @@ def main():
             elif READER_ONLY:
                 groups["reader_cut"].append(u)
 
+    # THE GOOGLE CUT (Hidde, 2026-12-24, "dus doe alles"): the pages that are
+    # left ARE the reader's pages, so the rules above have one line each now. A
+    # tree with something from a reader is open to Google, photograph or not. A
+    # place page exists only with place_page_min_trees() of those, and is open.
+    # The pages kept for proven visits (data/web-pages-kept.json) and the
+    # listing pages stay out of Google and in Bing, as before.
+    if WEB_CUT:
+        groups = {k: [] for k in groups}
+        returning, kept_thin, a_places, indexable, total_pages = [], [], [], set(), 0
+        for path in sorted(glob.glob(os.path.join(ROOT, "data", "cities", "*.json"))):
+            slug = os.path.basename(path)[:-5]
+            web = [t for t in json.load(open(path)).get("trees") or [] if renderable(t)]
+            total_pages += len(web)
+            for t in web:
+                u = f"{BASE}/{slug}/{slugify(t['name'])}"
+                indexable.add(u)
+                if not reader_page(t):
+                    groups["reader_cut"].append(u)
+            if sum(1 for t in web if reader_page(t)) >= place_page_min_trees():
+                total_pages += 1
+                indexable.add(f"{BASE}/{slug}")
+        for folder, prefix in LISTINGS:
+            for p in sorted(glob.glob(os.path.join(ROOT, "data", folder, "*.json"))):
+                d = json.load(open(p))
+                s = (d.get("slug") if isinstance(d, dict) else None) or os.path.basename(p)[:-5]
+                indexable.add(f"{BASE}{prefix}{s}")
+                groups["strict_cut"].append(f"{BASE}{prefix}{s}")
+
     returning.sort(key=lambda r: -r[0])
     take = RETURN_PER_BUILD
     live = live_sitemap()
@@ -633,7 +661,7 @@ def main():
         trees = [t for t in d.get("trees") or [] if renderable(t)]
         n_kept = sum(1 for t in trees if f"/{slug}/{slugify(t['name'])}" not in paths_before)
         # A place with no page (one tree, place-page.ts) is not "kept": it has no page in Google.
-        place_kept = f"/{slug}" not in paths_before and len(trees) >= place_page_min_trees()
+        place_kept = f"/{slug}" not in paths_before and sum(1 for t in trees if reader_page(t)) >= place_page_min_trees()
         if n_kept or place_kept:
             kept[slug] = {"impressions": roster_imps.get(slug, 0), "kept_trees": n_kept,
                           "trees": len(trees), "place_page": place_kept}

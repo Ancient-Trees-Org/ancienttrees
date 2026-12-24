@@ -674,7 +674,7 @@ function _searchTree(id) {
   }
   for (var ni = 0; ni < NEARBY.length; ni++) {
     if (NEARBY[ni].properties.id === id) {
-      location.href = '/' + NEARBY[ni].properties.cs + '#tree=' + encodeURIComponent(id);
+      location.href = '/explore#tree=' + encodeURIComponent(id);
       return true;
     }
   }

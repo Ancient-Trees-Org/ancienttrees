@@ -33,7 +33,8 @@
 import fs from "node:fs";
 import path from "node:path";
 import { DATA } from "./data-dir";
-import { renderableTrees, type CityEntry } from "./trees";
+import type { CityEntry } from "./trees";
+import { placeHasPage } from "./place-page";
 
 /** A place earns its own page at four verified trees (CLAUDE.md, "the count
  * follows the trees"), and that is the same line this index draws. */
@@ -65,5 +66,6 @@ export function isCityKind(entry: CityEntry): boolean {
 /** Does this place belong in the city index itself? */
 export function belongsInCityIndex(entry: CityEntry): boolean {
   if (!isCityKind(entry)) return false;
-  return renderableTrees(entry).length >= CITY_INDEX_FLOOR || rankedCitySlugs().has(entry.id);
+  // Only a place with a page (the Google cut, 2026-12-24).
+  return placeHasPage(entry.id);
 }

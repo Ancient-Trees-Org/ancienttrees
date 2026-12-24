@@ -61,7 +61,7 @@ PROMISE = [
 
 
 def check_city(path):
-    from findable import app_only
+    from findable import app_only_before_cut as app_only
     d = json.load(open(path))
     slug = os.path.basename(path)[:-5]
     # The count a reader sees: an app-only tree (findable.app_only, APP FIRST
@@ -3247,7 +3247,7 @@ def check_overlay_coverage():
         # An app-only tree (findable.app_only, APP FIRST 2026-11-05) is on no
         # translated page either, so it needs no overlay entry yet; the day a
         # reader adds to it and its page appears, it does.
-        from findable import app_only
+        from findable import app_only_before_cut as app_only
         missing = [t["id"] for t in city.get("trees", [])
                    if t["id"] not in translated and not app_only(t)]
         if missing:

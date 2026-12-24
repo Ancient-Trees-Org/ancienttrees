@@ -147,13 +147,6 @@ def main(argv):
         entries += sitemap_entries("https://%s/sitemap-bing.xml" % HOST)
     except Exception as e:
         print("indexnow: no sitemap-bing.xml (%s); Google-only pages not sent" % e)
-    if send_all:
-        # The noindexed pages too (2026-10-01): Bing only drops them once it
-        # has refetched them and seen the tag.
-        try:
-            entries += sitemap_entries("https://%s/sitemap-recrawl.xml" % HOST)
-        except Exception:
-            pass
     since = (datetime.date.today() - datetime.timedelta(days=days)).isoformat()
     urls = sorted({u for u, m in entries if send_all or (m and m >= since)})
     print("indexnow: %d URLs in the sitemap, %d to send (%s)"

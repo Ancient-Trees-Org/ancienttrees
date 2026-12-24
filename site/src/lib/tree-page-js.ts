@@ -95,7 +95,7 @@ if (mapEl) {
     source: 'around',
     iconOf: function (p) { return p.ic || 'broadleaf'; },
     open: function (p) {
-      location.href = '/' + p.cs + '#tree=' + encodeURIComponent(p.id);
+      location.href = '/explore#tree=' + encodeURIComponent(p.id);
       return true;
     },
     ready: function (p) {

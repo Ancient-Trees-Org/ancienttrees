@@ -1,8 +1,7 @@
 {
- "note": "Translated cities the build keeps (Hidde, 2026-11-05: 'de website hard terugtrimmen'). A city's overlay in a language builds only when the pair is listed here; every other overlay stays in data/i18n/ unbuilt and its URLs redirect to the English pages, as the fallback pages did from 2026-10-09. Listed: pairs Google still showed between 2026-11-01 and 2026-11-04 (data/tagged-still-shown.json). Add a pair to bring a translation back.",
- "since": "2026-11-01",
- "google_data_through": "2026-11-04",
- "kept": [
+ "note": "No translated page is built since 2026-12-24 (Hidde, the Google cut: 'alle vertalingen weg'). The overlays stay in data/i18n/ and every translated address goes to its English page. Move kept_until_2026_12_24 back into kept, and the site/src/pages/_<lang> folders back to <lang>, to bring them back. Before that: Translated cities the build keeps (Hidde, 2026-11-05: 'de website hard terugtrimmen'). A city's overlay in a language builds only when the pair is listed here; every other overlay stays in data/i18n/ unbuilt and its URLs redirect to the English pages, as the fallback pages did from 2026-10-09. Listed: pairs Google still showed between 2026-11-01 and 2026-11-04 (data/tagged-still-shown.json). Add a pair to bring a translation back.",
+ "kept": [],
+ "kept_until_2026_12_24": [
   {
    "lang": "de",
    "city": "berlin",
@@ -324,6 +323,8 @@
    "impressions": 3
   }
  ],
+ "since": "2026-11-01",
+ "google_data_through": "2026-11-04",
  "not_built": [
   {
    "lang": "de",

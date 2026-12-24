@@ -26,7 +26,7 @@ import { slugify, legacySlugify } from "./slug";
 import { cityHasQuestionPage, QUESTION_PAGE_MIN_TREES } from "./question-page";
 import { treeIsAppOnly } from "./app-first";
 import { placeHasPage } from "./place-page";
-import { QUESTION_SLUG, translatedLanguages, languagesForCity } from "./i18n";
+import { QUESTION_SLUG, WEB_LANGUAGES, translatedLanguages, languagesForCity } from "./i18n";
 
 const BASE_URL = "https://ancienttrees.app";
 
@@ -454,6 +454,14 @@ function readCityTrees(citySlug: string): { id: string; name: string }[] {
   return (data.trees ?? []).filter(treeIsRenderable);
 }
 
+/** Every tree of a place, with a page or not. */
+function feedTreeCount(citySlug: string): number {
+  const file = path.join(DATA, "cities", `${citySlug}.json`);
+  if (!fs.existsSync(file)) return 0;
+  return (JSON.parse(fs.readFileSync(file, "utf-8")).trees ?? [])
+    .filter((t: any) => t.story && t.location?.latitude != null && t.location?.longitude != null).length;
+}
+
 function treeSlugsForCity(citySlug: string): Record<string, string> {
   const file = path.join(DATA, "cities", `${citySlug}.json`);
   if (!fs.existsSync(file)) return {};
@@ -465,8 +473,50 @@ function treeSlugsForCity(citySlug: string): Record<string, string> {
   return out;
 }
 
+// THE GOOGLE CUT (Hidde, 2026-12-24). A redirect is only written to a page
+// that exists. A tree or a place that lost its page answers a real 404, and so
+// do its old addresses: hundreds of old urls all landing on one page is the
+// shape Google reads as a soft 404. People are not left there: 404.astro reads
+// /api/gone.json (goneAddresses below) and opens the tree on the map.
+const webTreePaths = new Map<string, Set<string>>();
+function targetExists(canonical: string): boolean {
+  const seg = canonical.replace(BASE_URL, "").split("/").filter(Boolean);
+  if (seg.length === 0) return true;
+  if (!fs.existsSync(path.join(DATA, "cities", `${seg[0]}.json`))) return true; // a standing page
+  if (seg.length === 1) return placeHasPage(seg[0]);
+  if (!webTreePaths.has(seg[0])) webTreePaths.set(seg[0], new Set(Object.values(treeSlugsForCity(seg[0]))));
+  return webTreePaths.get(seg[0])!.has(seg[1]);
+}
+
+let split: { live: RedirectStub[]; gone: RedirectStub[] } | null = null;
+function splitStubs() {
+  if (!split) {
+    const all = allStubs();
+    // A page written by the build always beats a stub for the same file.
+    split = { live: all.filter((s) => targetExists(s.canonical)), gone: all.filter((s) => !targetExists(s.canonical)) };
+  }
+  return split;
+}
+
 /** Every redirect stub the build must write, mirroring build_redirects(). */
 export function buildRedirectStubs(): RedirectStub[] {
+  return splitStubs().live;
+}
+
+/** Old addresses whose target has no page any more: English path -> the path
+ * it pointed at, for /api/gone.json. */
+export function goneAddresses(): Record<string, string> {
+  const out: Record<string, string> = {};
+  for (const s of splitStubs().gone) {
+    const from = s.outputPath.replace(/\/index\.html$/, "").replace(/\.html$/, "");
+    if (/^(de|es|fr|it|ja|nl|pt)\//.test(from) || from.startsWith("cities/")) continue;
+    const to = s.canonical.replace(`${BASE_URL}/`, "");
+    if (from !== to) out[from] = to;
+  }
+  return out;
+}
+
+function allStubs(): RedirectStub[] {
   const stubs: RedirectStub[] = [];
   const published = loadPublishedCitySlugs();
   const publishedSet = new Set(published);
@@ -475,7 +525,9 @@ export function buildRedirectStubs(): RedirectStub[] {
     // A place with one tree has no page (lib/place-page, Hidde 2026-11-05):
     // /<place>, /<place>/ and the old /cities/<place>/ all go to the tree.
     const webTrees = readCityTrees(slug);
-    if (!placeHasPage(slug, webTrees.length) && webTrees.length === 1) {
+    // Only a place that never had more than the one tree: a city whose other
+    // trees lost their pages is not that tree.
+    if (!placeHasPage(slug) && webTrees.length === 1 && feedTreeCount(slug) === 1) {
       const treeSlug = slugify(webTrees[0].name);
       const canonical = `${BASE_URL}/${slug}/${treeSlug}`;
       const title = "Moved: this tree";
@@ -551,9 +603,23 @@ export function buildRedirectStubs(): RedirectStub[] {
   // (Hidde: "it looks great build it"; components/FeedPage.astro).
   for (const lang of ["", "es", "it", "nl", "de", "pt", "fr", "ja"]) {
     const dir = lang ? `${lang}/` : "";
-    const canonical = `${BASE_URL}/${dir}feed`;
-    stubs.push({ outputPath: `${dir}visitors.html`, targetRelative: "./feed", canonical, title: "Moved: Feed" });
-    stubs.push({ outputPath: `${dir}visitors/index.html`, targetRelative: "../feed", canonical, title: "Moved: Feed" });
+    const up = lang ? "../" : "./";
+    const canonical = `${BASE_URL}/feed`;
+    stubs.push({ outputPath: `${dir}visitors.html`, targetRelative: `${up}feed`, canonical, title: "Moved: Feed" });
+    stubs.push({ outputPath: `${dir}visitors/index.html`, targetRelative: `${lang ? "../" : ""}../feed`, canonical, title: "Moved: Feed" });
+  }
+  // The parks index (PARK_PAGES_OFF, parks.ts): one page, to the map.
+  stubs.push({ outputPath: "parks.html", targetRelative: "./explore", canonical: `${BASE_URL}/explore`, title: "Moved: the map" });
+  // The seven language sites (Hidde, 2026-12-24: "alle vertalingen weg"): their
+  // standing pages go to the same page in English. Their cities and trees are
+  // in the overlay loop above.
+  for (const lang of translatedLanguages()) {
+    if (WEB_LANGUAGES.includes(lang)) continue;
+    stubs.push({ outputPath: `${lang}.html`, targetRelative: "./", canonical: `${BASE_URL}/`, title: "Moved: Ancient Trees" });
+    stubs.push({ outputPath: `${lang}/index.html`, targetRelative: "../", canonical: `${BASE_URL}/`, title: "Moved: Ancient Trees" });
+    for (const page of ["explore", "cities", "feed", "activity"]) {
+      stubs.push({ outputPath: `${lang}/${page}.html`, targetRelative: `../${page}`, canonical: `${BASE_URL}/${page}`, title: "Moved: Ancient Trees" });
+    }
   }
   // /support, removed 2026-11-01 (Hidde: "absolute onzin, haal maar helemaal
   // weg"). It is the App Store listing's Support URL, so it lands on /about,
@@ -796,7 +862,7 @@ export function renderRedirectStub(targetRel: string, canonical: string, title: 
     `<meta http-equiv="refresh" content="0; url=${targetRel}">` +
     `<link rel="canonical" href="${canonical}">` +
     `<title>${esc(title)}</title>` +
-    `<script>window.location.replace("${targetRel}");</script></head>` +
+    `<script>window.location.replace("${targetRel}" + location.search + location.hash);</script></head>` +
     `<body><p>This page moved to <a href="${targetRel}">${canonical}</a>.</p></body></html>`
   );
 }

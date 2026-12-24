@@ -1,0 +1,50 @@
+name: Google cut proof build
+on:
+  push:
+    branches: [google-cut]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      ASTRO_TELEMETRY_DISABLED: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: site/package-lock.json }
+      - run: npm ci
+        working-directory: site
+      - run: |
+          python3 -m pip install --quiet pillow playwright==1.60.0
+          python3 scripts/vendor_photos.py --manifest
+          python3 scripts/vendor_photos.py --small
+      - run: python3 scripts/preflight.py | grep -v ^NOTE
+        continue-on-error: true
+      - run: python3 scripts/lastmod.py --write && python3 scripts/thin_pages.py && python3 scripts/notes_for_build.py
+      - name: Build
+        run: npx astro build
+        working-directory: site
+      - name: Keep the pages
+        run: tar czf /tmp/dist.tgz --exclude=photos -C site dist
+      - uses: actions/upload-artifact@v4
+        with: { name: dist, path: /tmp/dist.tgz, retention-days: 3 }
+      - name: QA
+        if: always()
+        continue-on-error: true
+        run: python3 scripts/qa.py
+      - name: Feeds
+        if: always()
+        continue-on-error: true
+        run: python3 scripts/feedshape.py --dist site/dist
+      - name: Shared scripts
+        if: always()
+        continue-on-error: true
+        run: python3 scripts/shared_scripts.py --dist site/dist
+      - name: Chrome
+        if: always()
+        continue-on-error: true
+        env:
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+        run: python3 scripts/pagecheck.py

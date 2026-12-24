@@ -22,12 +22,12 @@
 //    rendered number followed by "trees" that overstates the real total, so
 //    the next person to type one by hand finds out immediately.
 import { getCollection } from "astro:content";
-import { cityIsRenderable, renderableTrees } from "./trees";
+import { cityIsOnMap, mapTrees } from "./trees";
 
-/** Every tree that actually has a page. */
+/** Every tree on the map, with a page or not (2026-12-24: most have none). */
 export async function totalTrees(): Promise<number> {
-  const cities = (await getCollection("cities")).filter(cityIsRenderable);
-  return cities.reduce((n, c) => n + renderableTrees(c).length, 0);
+  const cities = (await getCollection("cities")).filter(cityIsOnMap);
+  return cities.reduce((n, c) => n + mapTrees(c).length, 0);
 }
 
 /** The count rounded down to the nearest hundred: the number a claim may

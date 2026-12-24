@@ -91,6 +91,12 @@ export const PARK_MIN_TREES = 5;
  * later wearing his approval. */
 export const PARK_WAIVER_MIN = 3;
 
+/** NO PARK PAGES SINCE THE GOOGLE CUT (Hidde, 2026-12-24): four in five trees
+ * lost their page, so a park page would name a number of trees it cannot show.
+ * The intros stay on disk; false brings the pages back. park_groups.py has the
+ * same switch. */
+export const PARK_PAGES_OFF = true;
+
 /** May this park have a page? Contract H's gate, both halves of it.
  *
  * Contract H (blueprint v1.20) asks for five trees AND a hand-written intro:
@@ -108,7 +114,7 @@ export const PARK_WAIVER_MIN = 3;
  * with no intro is refused here, and every call site is correct by passing what
  * it has. */
 export function parkPageIsAllowed(treeCount: number, intro?: { below_gate?: unknown } | null): boolean {
-  if (!intro) return false;
+  if (PARK_PAGES_OFF || !intro) return false;
   if (treeCount >= PARK_MIN_TREES) return true;
   return treeCount >= PARK_WAIVER_MIN && Boolean(intro.below_gate);
 }

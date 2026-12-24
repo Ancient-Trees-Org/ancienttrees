@@ -3,7 +3,7 @@
 import { getCollection } from "astro:content";
 import Base from "../layouts/Base.astro";
 import Breadcrumbs from "../components/Breadcrumbs.astro";
-import { cityIsRenderable } from "../lib/trees";
+import { cityIsOnMap } from "../lib/trees";
 import { breadcrumbSchema, ldScript, SITE_SCHEMA, BASE_URL } from "../lib/schema";
 import { fitTitle } from "../lib/title";
 import { submitLink } from "../lib/tree-copy";
@@ -18,7 +18,7 @@ const description =
   "Know a remarkable old tree that isn't on the map? You can add it by telling us where it stands and what makes it special.";
 const crumbItems: [string, string | null][] = [["Home", BASE_URL], ["Add a tree", null]];
 
-const allCities = (await getCollection("cities")).filter(cityIsRenderable);
+const allCities = (await getCollection("cities")).filter(cityIsOnMap);
 const published = byCityListOrder(allCities.map((c) => ({ slug: c.id, city: c.data.city })));
 
 const graph = [...SITE_SCHEMA, breadcrumbSchema(crumbItems, canonical)];

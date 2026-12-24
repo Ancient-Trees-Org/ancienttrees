@@ -27,6 +27,7 @@ import { colourMonths, isSeasonal, seasonOfShot, type Season } from "./seasons";
 import { miniPin } from "./map";
 import { feedTreesOf, slugify } from "./trees";
 import { treeIsAppOnly } from "./app-first";
+import { placeHasPage } from "./place-page";
 import { usablePhoto, usablePhotos, thumbUrl, cardUrl, hosted, photoDims, creditRequired, creditName, creditText, heroFrame, readerPhotoId, photoLikeIds } from "./images";
 import { savesOf } from "./saves";
 import { readerSeen } from "./reader-edits";
@@ -246,11 +247,12 @@ export function feedTrees(cities: CityEntry[]): FeedTree[] {
         // phone can say "Your changes are pending" after Edit tree (Hidde,
         // 2026-11-30). Absent on every other tree.
         ...((r) => (r ? { sid: r.sid, seen: r.seen } : {}))(readerSeen(t.id)),
-        // An app-only tree has no page yet: its link is the city map with
-        // this tree's card open (city-map-script.ts reads #tree=<id>), so a
+        // An app-only tree has no page yet: its link is the city map, or the
+        // world map where the place has no page, with this tree's card open
+        // (city-map-script.ts and world-js.ts read #tree=<id>), so a
         // share from the app lands somewhere true. The page's own url the
         // day a reader adds to it.
-        url: treeIsAppOnly(t) ? `/${city.id}#tree=${t.id}` : `/${city.id}/${slugify(t.name)}`,
+        url: treeIsAppOnly(t) ? `${placeHasPage(city.id) ? `/${city.id}` : "/explore"}#tree=${t.id}` : `/${city.id}/${slugify(t.name)}`,
         // No `register`: the official register is shown on the website only,
         // in the tree's sources (Hidde, 2026-10-08: remove from the app).
         ...(trips.get(t.id) ? { day_trip: trips.get(t.id) } : {}),

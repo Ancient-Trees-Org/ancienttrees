@@ -5,6 +5,7 @@ import Base from "../../layouts/Base.astro";
 import TreeCard from "../../components/TreeCard.astro";
 import { TREE_ACTIONS_JS } from "../../lib/tree-actions-js";
 import Breadcrumbs from "../../components/Breadcrumbs.astro";
+import { placeHref } from "../../lib/place-page";
 import { cityIsRenderable, treeSlugsForCity, type CityEntry, type Tree } from "../../lib/trees";
 import { groupTreesByPark, parkGroupKey, parkPageIsAllowed } from "../../lib/parks";
 import { usablePhoto, imgSrcset } from "../../lib/images";
@@ -101,7 +102,7 @@ const graph = [...SITE_SCHEMA, breadcrumbSchema(crumbItems, canonical), { "@type
         city. It replaced "All 5 stand in San Diego, which maps 6 remarkable
         trees in total", a sentence that existed only to hold that link (Hidde,
         2026-10-04: "feels completely random and wrong"). */}
-    <p class="page-place"><a href={`/${cslug}`}>{cityName}</a>{city.data.country ? `, ${city.data.country}` : ""}</p>
+    <p class="page-place"><a href={placeHref(cslug, cityName, city.data.trees)}>{cityName}</a>{city.data.country ? `, ${city.data.country}` : ""}</p>
     <p class="lede">{firstSentence}</p>
     {rest && <div class="prose-block" data-clamp><p>{rest}</p></div>}
     <div class="park-list">

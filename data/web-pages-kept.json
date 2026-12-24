@@ -1,0 +1,397 @@
+{
+ "note": "THE GOOGLE CUT (Hidde, 2026-12-24, 'dus doe alles'). A tree has a web page only when a reader gave us something on it (findable.reader_page, site/src/lib/app-first.ts) or when it is listed here. Listed: trees without reader content whose page people demonstrably reach: a Bing click, three visits in 28 days, a Google click since 11-13, or a live link from another site, measured 2026-12-24. They keep the googlebot noindex like before. Every other tree is a pin on the map and in the app; its page returns at the same address the day a reader adds to it. Adding ids here is Hidde's.",
+ "trees": {
+  "ali_008": {
+   "page": "/alicante/ficus-de-benalua",
+   "why": "Bing: 2 click(s); 4 visits in 28 days"
+  },
+  "abw_001": {
+   "page": "/aruba/eagle-beach-fofoti",
+   "why": "Bing: 1 click(s)"
+  },
+  "bat_002": {
+   "page": "/bath/plane-tree-of-abbey-green",
+   "why": "Bing: 3 click(s)"
+  },
+  "bol_010": {
+   "page": "/bologna/camphor-of-san-michele-in-bosco",
+   "why": "Google: 1 click(s) since 11-13"
+  },
+  "bos_011": {
+   "page": "/boston/newtons-apple-tree-at-mit",
+   "why": "Bing: 2 click(s)"
+  },
+  "bbd_001": {
+   "page": "/bridgetown/queens-park-baobab",
+   "why": "Bing: 4 click(s)"
+  },
+  "bne_003": {
+   "page": "/brisbane/macadamia-nut-tree",
+   "why": "Bing: 1 click(s)"
+  },
+  "bri_005": {
+   "page": "/bristol/planes-of-queen-square",
+   "why": "Bing: 1 click(s)"
+  },
+  "cad_003": {
+   "page": "/cadiz/pohutukawa-of-parque-genoves",
+   "why": "Google: 1 click(s) since 11-13"
+  },
+  "cam_001": {
+   "page": "/cambridge/newtons-apple-tree",
+   "why": "Bing: 2 click(s)"
+  },
+  "cam_005": {
+   "page": "/cambridge/cambridge-oak",
+   "why": "Bing: 1 click(s)"
+  },
+  "cnk_002": {
+   "page": "/cannock-chase/groot-tree-brocton-coppice",
+   "why": "Bing: 4 click(s)"
+  },
+  "cbt_001": {
+   "page": "/canterbury/westgate-gardens-baobab-plane",
+   "why": "Bing: 1 click(s)"
+  },
+  "tly_001": {
+   "page": "/castlepollard/squires-walking-stick",
+   "why": "Bing: 1 click(s)"
+  },
+  "csg_001": {
+   "page": "/chishang/takeshi-kaneshiro-tree",
+   "why": "Bing: 1 click(s)"
+  },
+  "chc_002": {
+   "page": "/christchurch/albert-edward-oak",
+   "why": "Bing: 1 click(s)"
+  },
+  "clg_001": {
+   "page": "/college-station/century-tree",
+   "why": "Bing: 3 click(s)"
+  },
+  "cor_001": {
+   "page": "/cork/witchs-yew",
+   "why": "Bing: 1 click(s)"
+  },
+  "cor_002": {
+   "page": "/cork/great-western-red-cedar-of-blarney",
+   "why": "Bing: 2 click(s)"
+  },
+  "cor_006": {
+   "page": "/cork/cappadocian-maple-of-blarney",
+   "why": "Bing: 1 click(s)"
+  },
+  "dal_007": {
+   "page": "/dallas/ferris-plaza-live-oaks",
+   "why": "Bing: 1 click(s)"
+  },
+  "dgk_001": {
+   "page": "/daruvar/adam-the-daruvar-ginkgo",
+   "why": "Bing: 1 click(s)"
+  },
+  "dfy_001": {
+   "page": "/defynnog/defynnog-yew",
+   "why": "Bing: 1 click(s)"
+  },
+  "dho_001": {
+   "page": "/den-hout/heilige-eik-holy-oak-of-den-hout",
+   "why": "Bing: 1 click(s)"
+  },
+  "dub_009": {
+   "page": "/dublin/great-sycamore-of-farmleigh",
+   "why": "Bing: 2 click(s)"
+  },
+  "dub_012": {
+   "page": "/dublin/glasnevin-atlas-cedar",
+   "why": "Bing: 1 click(s)"
+  },
+  "edi_011": {
+   "page": "/edinburgh/john-muir-grove",
+   "why": "Bing: 4 click(s)"
+  },
+  "edi_016": {
+   "page": "/edinburgh/great-yew-of-ormiston",
+   "why": "Bing: 2 click(s)"
+  },
+  "ein_009": {
+   "page": "/eindhoven/box-elder-of-antonius-kerkhof",
+   "why": "Google: 1 click(s) since 11-13"
+  },
+  "enk_001": {
+   "page": "/enniskerry/tallest-tree-in-ireland-powerscourt",
+   "why": "3 visits in 28 days"
+  },
+  "flo_009": {
+   "page": "/florence/ginkgo-of-piazzale-michelangelo",
+   "why": "Bing: 1 click(s)"
+  },
+  "fuk_002": {
+   "page": "/fukuoka/ginkgo-of-kushida-shrine",
+   "why": "Bing: 1 click(s)"
+  },
+  "gby_002": {
+   "page": "/gettysburg/copse-of-trees",
+   "why": "Bing: 1 click(s)"
+  },
+  "gls_002": {
+   "page": "/glastonbury/magog-the-surviving-oak-of-gog-and-magog",
+   "why": "Bing: 1 click(s)"
+  },
+  "hel_002": {
+   "page": "/helsinki/kirjanpuisto-willow",
+   "why": "Bing: 2 click(s)"
+  },
+  "hou_003": {
+   "page": "/houston/kissing-tree",
+   "why": "Bing: 1 click(s)"
+  },
+  "kan_003": {
+   "page": "/kanazawa/karasaki-pine",
+   "why": "Bing: 1 click(s)"
+  },
+  "kly_001": {
+   "page": "/killarney/muckross-abbey-yew",
+   "why": "Bing: 1 click(s)"
+  },
+  "kyo_001": {
+   "page": "/kyoto/reclining-dragon-pine",
+   "why": "Google: 1 click(s) since 11-13"
+  },
+  "lei_006": {
+   "page": "/leiden/groenesteeg-beech",
+   "why": "Bing: 1 click(s)"
+  },
+  "lvp_001": {
+   "page": "/liverpool/allerton-oak",
+   "why": "Bing: 5 click(s)"
+  },
+  "lvp_002": {
+   "page": "/liverpool/calderstones-sweet-chestnut",
+   "why": "Bing: 1 click(s)"
+  },
+  "lju_004": {
+   "page": "/ljubljana/corner-plane-of-streliska-and-strossmayerjeva",
+   "why": "Google: 1 click(s) since 11-13"
+  },
+  "lon_009": {
+   "page": "/london/old-lions-of-kew",
+   "why": "Bing: 2 click(s)"
+  },
+  "lon_027": {
+   "page": "/london/dulwich-park-turkey-oak",
+   "why": "Bing: 3 click(s)"
+  },
+  "lon_032": {
+   "page": "/london/osterley-park-cork-oak",
+   "why": "Bing: 1 click(s)"
+  },
+  "lbm_001": {
+   "page": "/long-beach-mississippi/friendship-oak",
+   "why": "Bing: 1 click(s)"
+  },
+  "ltn_001": {
+   "page": "/lorton/lorton-yew-pride-of-lorton-vale",
+   "why": "Bing: 2 click(s)"
+  },
+  "lax_013": {
+   "page": "/los-angeles/el-pino-the-pine-tree",
+   "why": "Bing: 1 click(s)"
+  },
+  "maa_004": {
+   "page": "/maastricht/three-oldest-beeches-of-stadspark",
+   "why": "Bing: 1 click(s)"
+  },
+  "mmh_001": {
+   "page": "/mamhilad/mamhilad-yew",
+   "why": "Bing: 1 click(s)"
+  },
+  "mau_001": {
+   "page": "/maui/lahaina-banyan-tree",
+   "why": "Bing: 1 click(s)"
+  },
+  "men_003": {
+   "page": "/menorca/alzina-dalfuri-de-dalt",
+   "why": "Bing: 1 click(s)"
+  },
+  "mil_015": {
+   "page": "/milan/il-platano-siamese-di-villa-litta",
+   "why": "Bing: 1 click(s)"
+  },
+  "bfm_001": {
+   "page": "/miriam-vale/big-fig",
+   "why": "Bing: 1 click(s)"
+  },
+  "mty_001": {
+   "page": "/monterey/lone-cypress",
+   "why": "Bing: 2 click(s)"
+  },
+  "mtl_007": {
+   "page": "/montreal/honey-locust-of-section-b",
+   "why": "Bing: 1 click(s)"
+  },
+  "mhf_001": {
+   "page": "/mountain-home-state-forest/adam-tree",
+   "why": "Bing: 1 click(s)"
+  },
+  "muc_026": {
+   "page": "/munich/hackberry-of-the-luitpoldpark",
+   "why": "Google: 2 click(s) since 11-13"
+  },
+  "nce_006": {
+   "page": "/nice/palms-of-the-promenade-des-anglais",
+   "why": "Google: 1 click(s) since 11-13"
+  },
+  "hnl_001": {
+   "page": "/oahu/foster-garden-baobab",
+   "why": "Bing: 2 click(s)"
+  },
+  "hnl_002": {
+   "page": "/oahu/foster-garden-bodhi-tree",
+   "why": "Bing: 1 click(s)"
+  },
+  "hnl_009": {
+   "page": "/oahu/uh-manoa-art-building-baobab",
+   "why": "Bing: 1 click(s)"
+  },
+  "hnl_020": {
+   "page": "/oahu/foster-garden-rainbow-shower-tree",
+   "why": "Bing: 1 click(s)"
+  },
+  "tmr_001": {
+   "page": "/ono/jiji-sugi-and-baba-sugi-of-suwa-shrine",
+   "why": "Bing: 1 click(s)"
+  },
+  "par_019": {
+   "page": "/paris/sequoia-of-the-champs-elysees-gardens",
+   "why": "Bing: 1 click(s)"
+  },
+  "par_073": {
+   "page": "/paris/sycamore-maple-of-parc-monceau",
+   "why": "Bing: 1 click(s)"
+  },
+  "pel_001": {
+   "page": "/pelham/comfort-maple",
+   "why": "Bing: 1 click(s); 5 visits in 28 days"
+  },
+  "pit_009": {
+   "page": "/pittsburgh/champion-ginkgo-of-highland-park",
+   "why": "Bing: 2 click(s)"
+  },
+  "prv_001": {
+   "page": "/port-renfrew/big-lonely-doug",
+   "why": "6 visits in 28 days"
+  },
+  "ptl_026": {
+   "page": "/portland/mount-tabor-giant-linden",
+   "why": "Bing: 1 click(s)"
+  },
+  "rog_002": {
+   "page": "/rogalin/russ-oak",
+   "why": "linked from https://www.baumkunde.de/forum/viewtopic.php?t=20089"
+  },
+  "rot_002": {
+   "page": "/rotterdam/breitenbach-plane",
+   "why": "Bing: 1 click(s)"
+  },
+  "slm_001": {
+   "page": "/salamanca/sequoia-of-the-university",
+   "why": "Bing: 2 click(s); 3 visits in 28 days"
+  },
+  "sfo_002": {
+   "page": "/san-francisco/landmark-palms-of-dolores-street",
+   "why": "Bing: 1 click(s)"
+  },
+  "sav_003": {
+   "page": "/savannah/majestic-oak",
+   "why": "Bing: 2 click(s)"
+  },
+  "sea_006": {
+   "page": "/seattle/sylvia",
+   "why": "Bing: 1 click(s)"
+  },
+  "sea_023": {
+   "page": "/seattle/nw-59th-street-giant-sequoia",
+   "why": "Bing: 1 click(s)"
+  },
+  "seo_001": {
+   "page": "/seoul/munmyo-ginkgo",
+   "why": "Bing: 1 click(s)"
+  },
+  "seq_002": {
+   "page": "/sequoia-national-park/president",
+   "why": "Bing: 1 click(s)"
+  },
+  "seq_007": {
+   "page": "/sequoia-national-park/sentinel-tree",
+   "why": "Bing: 3 click(s)"
+  },
+  "sev_012": {
+   "page": "/seville/magnolia-of-the-cathedral",
+   "why": "Bing: 1 click(s)"
+  },
+  "sim_001": {
+   "page": "/simsbury/pinchot-sycamore",
+   "why": "Bing: 3 click(s)"
+  },
+  "sgp_018": {
+   "page": "/singapore/mandela-tree-of-orchid-plaza",
+   "why": "Bing: 1 click(s)"
+  },
+  "tok_009": {
+   "page": "/tokyo/meiji-jingu-gaien-ginkgo-avenue",
+   "why": "Bing: 1 click(s)"
+  },
+  "tok_022": {
+   "page": "/tokyo/camphor-tree-of-hongo-yumicho",
+   "why": "Bing: 1 click(s)"
+  },
+  "tol_001": {
+   "page": "/tolpuddle/tolpuddle-martyrs-tree",
+   "why": "Bing: 1 click(s)"
+  },
+  "tlm_002": {
+   "page": "/tullamore/charleville-forest-yew",
+   "why": "Bing: 1 click(s)"
+  },
+  "van_003": {
+   "page": "/vancouver/comox-street-wingnut",
+   "why": "Bing: 1 click(s)"
+  },
+  "ven_002": {
+   "page": "/venice/cypresses-of-san-michele-cemetery",
+   "why": "Bing: 1 click(s)"
+  },
+  "vie_009": {
+   "page": "/vienna/giant-sequoias-of-potzleinsdorfer-schlosspark",
+   "why": "Google: 1 click(s) since 11-13"
+  },
+  "war_032": {
+   "page": "/warsaw/chestnut-of-wiktorska",
+   "why": "Bing: 1 click(s)"
+  },
+  "wdc_001": {
+   "page": "/washington-dc/grant-memorial-bur-oak",
+   "why": "Bing: 1 click(s)"
+  },
+  "wdc_008": {
+   "page": "/washington-dc/survey-lodge-catalpas",
+   "why": "Bing: 2 click(s)"
+  },
+  "wdc_020": {
+   "page": "/washington-dc/arlington-house-deodar-cedar",
+   "why": "Bing: 1 click(s)"
+  },
+  "wyn_001": {
+   "page": "/wyndham/prison-boab-tree-hillgrove-lockup",
+   "why": "Bing: 1 click(s)"
+  },
+  "zur_003": {
+   "page": "/zurich/lindens-of-lindenhof",
+   "why": "Bing: 1 click(s)"
+  },
+  "mar_001": {
+   "page": "/zurich/marthalen-oak",
+   "why": "Bing: 1 click(s)"
+  }
+ }
+}
