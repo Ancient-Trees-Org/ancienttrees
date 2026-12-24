@@ -13476,13 +13476,21 @@
   "bb4fa165-8cb8-436b-adf5-de984334d7b7": {
    "outcome": "published",
    "date": "2026-12-24",
-   "tree_id": "par_082"
+   "tree_id": "par_082",
+   "lat": 48.8571279414527,
+   "lon": 2.33660799805304,
+   "taken_at": "2026-12-24",
+   "pin_checked": "2026-12-24"
   },
   "b5cadb4d-d19d-4f2f-ab42-ef31040d880f": {
    "outcome": "published",
    "date": "2026-12-24",
    "tree_id": "mad_022",
-   "reason": "Another tree than mad_019: the photograph shows an old olive with a short, massive, hollowed and fluted trunk and a dense silver-grey crown inside a rope fence on a Retiro lawn; our eucalyptus is a tall slender white-barked trunk. A new tree at the reader's GPS fix."
+   "reason": "Another tree than mad_019: the photograph shows an old olive with a short, massive, hollowed and fluted trunk and a dense silver-grey crown inside a rope fence on a Retiro lawn; our eucalyptus is a tall slender white-barked trunk. A new tree at the reader's GPS fix.",
+   "lat": 40.4107167905512,
+   "lon": -3.6871038620551,
+   "taken_at": "2026-12-24",
+   "pin_checked": "2026-12-24"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

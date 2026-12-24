@@ -5786,6 +5786,22 @@
     "species": null
    }
   },
+  "b5cadb4d-d19d-4f2f-ab42-ef31040d880f": {
+   "seen_at": "2026-12-24T12:17:22",
+   "tree": "madrid/mad_022",
+   "values": {
+    "age": "627",
+    "girth_cm": 300,
+    "lat": 40.410717,
+    "lng": -3.687104,
+    "months": [
+     12
+    ],
+    "name": "Olive in Madrid",
+    "note": "bf6edebfc9222f3d",
+    "species": "Olive"
+   }
+  },
   "b6c42a88-4f55-4e46-89f5-1acdf5703851": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "lincoln-nebraska/lne_001",
@@ -5946,6 +5962,22 @@
     "name": "Pedunculate Oak",
     "note": null,
     "species": "Pedunculate Oak"
+   }
+  },
+  "bb4fa165-8cb8-436b-adf5-de984334d7b7": {
+   "seen_at": "2026-12-24T12:17:22",
+   "tree": "paris/par_082",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 48.857128,
+    "lng": 2.336608,
+    "months": [
+     12
+    ],
+    "name": "The Robinier of Square Rene-Viviani",
+    "note": null,
+    "species": null
    }
   },
   "bb7d0c8c-f2ac-4015-930a-f10e0ce137bd": {
