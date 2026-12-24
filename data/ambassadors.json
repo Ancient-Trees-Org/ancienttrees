@@ -5310,6 +5310,22 @@
       "place_name": "Istanbul",
       "date": "2026-12-21",
       "note": "answered by hand: a personal reply is drafted for Hidde, the standard editor mail is not sent beside it"
+    },
+    {
+      "row": null,
+      "user_id": "p_bf90bfc272642bdc75f51047",
+      "place_slug": "perth",
+      "place_name": "Perth",
+      "date": "2026-12-24",
+      "note": "their yes by mail, answered with the standard editor mail on Hidde's word"
+    },
+    {
+      "row": null,
+      "user_id": "p_dd9b3b99b728a2210b311565",
+      "place_slug": "paris",
+      "place_name": "Paris",
+      "date": "2026-12-24",
+      "note": "their yes by mail, answered with the standard editor mail on Hidde's word"
     }
   ],
   "told": {

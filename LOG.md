@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-24 the two new ambassadors have their mail, and a doubt that was none
+
+The Perth and Paris ambassadors were answered in their own threads with the standard mail (Hidde: "verstuur alle 4"), and it is recorded, so the automatic welcome does not come on top. The Cedar of Père Lachaise is out of data/pin-doubts.json: our pin stands 0 m from the Paris tree register, with the same girth and height, so there was nothing to ask. Look a spot up ourselves before it goes in that file. The Old Jarrah Tree in Armadale stays in: Wikipedia is 41 m from our pin and a reader moved it 99 m.
+
 ## 2026-12-24 reader judge: the Fritz Reuter Oak in Lübeck, and two yang na photos go up
 
 - **New tree lubeck/lbk_001, the Fritz Reuter Oak** (new one-tree place `lubeck`, Germany): sent through the app (b777e8ed). It is a big pedunculate oak on the lawn of Lübeck's Stadtpark, splitting low into two great stems. A carved wooden post at its foot reads "Fritz Reuter Eik" under a bronze portrait, and the stone below names the Verein Fritz Reuter Lübeck. The first line of that stone, a date, is too worn to read, so no date is used. The pin is the phone's own GPS fix (confirmed). komoot lists the oak about 135 m away, as a finding aid. The whole-tree winter photograph leads, and the photo of the post is in the gallery as `sign_subject` (through reader_extras.py). Titles are in seven languages and city names are resolved.
