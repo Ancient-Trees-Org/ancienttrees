@@ -13557,6 +13557,12 @@
    "lon": -1.83148333333333,
    "extras": 0,
    "pin_checked": "2026-12-24"
+  },
+  "343aede4-fd96-4db6-b926-2eb897e341a5": {
+   "outcome": "held",
+   "date": "2026-12-24",
+   "tree_id": "lon_001",
+   "reason": "wrong_tree: sent from our own UI-test account (mine, named Demo, the test phone's default point in Amsterdam) for the Totteridge Yew. The photograph shows a huge camphor on a grassy mound behind a wooden fence at a Japanese shrine, the same test picture as before, not a hollow propped yew. Test data"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
