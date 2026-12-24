@@ -102,7 +102,7 @@
     },
     "reviewPrompt.yes.v1": {
       "verdict": "device",
-      "why": "The app version and day this install said yes to the review question, so it waits for a newer version."
+      "why": "The app version and day this install said yes to the review question of builds up to 1.0.8, so it waits for a newer version. Only read since 2026-12-24."
     },
     "at_id": {
       "verdict": "not a store",

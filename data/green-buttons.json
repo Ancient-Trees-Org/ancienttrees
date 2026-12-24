@@ -2,7 +2,6 @@
   "_why": "Full green buttons per file. scripts/sheetcheck.py refuses more, so a new one is a decision: green is only for the act a sheet exists for (Take a photograph, Send), and then the number goes up here. A side step (Show on the map) is the light button or green words. Hidde, 2026-12-23.",
   "files": {
     "ios/AncientTrees/AncientTrees/Kit/Push.swift": 1,
-    "ios/AncientTrees/AncientTrees/Kit/ReviewPrompt.swift": 1,
     "ios/AncientTrees/AncientTrees/Screens/AmbassadorBadge.swift": 3,
     "ios/AncientTrees/AncientTrees/Screens/CollectIntro.swift": 1,
     "ios/AncientTrees/AncientTrees/Screens/CollectSheet.swift": 5,

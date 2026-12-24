@@ -368,13 +368,14 @@ final class PushDelegate: NSObject, UIApplicationDelegate {
 /// wall and the location question). Of new people 77% open a tree in their first hour and
 /// 7% save, collect or add one. Ten of the thirteen apps we read ask in the first session; our own screen first is Strava's,
 /// with its sample notification, Airbnb's cross, and komoot's "Continue" (CONVENTIONS.md
-/// "Asking for notifications"). Lets go when iOS never showed the sheet (as ReviewAsk
-/// does), so no other sheet is blocked and the question is kept for next time.
+/// "Asking for notifications"). Lets go when iOS never showed the sheet, so no other sheet is blocked and the question is kept for next time.
 struct PushAsk: ViewModifier {
     let busy: Bool
     let treeOpen: Bool
     @State private var asking = false
     @State private var shown = false
+    /// How long the sheet gets to appear before the ask is given up.
+    private static let mustAppearWithin: Duration = .milliseconds(1500)
 
     private var ready: Bool {
         !busy && !treeOpen && Push.shared.arrivedAt == nil && Push.shared.open && Push.shared.mayAsk && Push.shared.status == .notDetermined
@@ -390,7 +391,7 @@ struct PushAsk: ViewModifier {
                 guard !Task.isCancelled else { return }
                 shown = false
                 asking = true
-                try? await Task.sleep(for: ReviewAsk.mustAppearWithin)
+                try? await Task.sleep(for: Self.mustAppearWithin)
                 if asking && !shown { asking = false }
             }
             .launchSheet("-pushask", isPresented: $asking)

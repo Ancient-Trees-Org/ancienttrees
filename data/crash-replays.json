@@ -43,7 +43,7 @@
         {"signature": "exit on screen after nothing measured", "builds": ["48"]}
       ],
       "caught_by": ["ios:walk:ReviewNotReallyWalk", "ios:source:test_pushed_pages_get_stores", "ios:walk:RapidTreeOpensWalk"],
-      "proven": "2026-12-15: ReviewNotReallyWalk terminates the app on build 51's code (iOS 26.5, signed in and out) and passes with .reviewAsk inside .appObjects on iPhone 17 Pro and iPad (iOS 26.5) and iPhone SE (iOS 18.6). All nine phones crashed at exactly their 3rd or 10th different tree, the moments the question comes."
+      "proven": "2026-12-15: ReviewNotReallyWalk terminates the app on build 51's code (iOS 26.5, signed in and out) and passes with .reviewAsk inside .appObjects on iPhone 17 Pro and iPad (iOS 26.5) and iPhone SE (iOS 18.6). All nine phones crashed at exactly their 3rd or 10th different tree, the moments the question comes. The question went on 2026-12-24 (Hidde); the walk now opens the form from Settings, signed in and out."
     },
     {
       "id": "android-empty-species-section",

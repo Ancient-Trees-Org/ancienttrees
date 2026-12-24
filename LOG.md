@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-24 no question of our own before the stores' rating dialogs (Hidde: "Haal hem weg")
+
+- "Are you enjoying Ancient Trees?" is gone. Android: the switch android_review_question is off, so installed apps go straight to Google's card at their next start. iPhone: out of the code, ships with 1.0.9. Same three moments, same limits; feedback stays in Settings.
+- **1.0.9 must be built from main after this change**, or it still carries the question.
+- Why: Google's in-app review guide forbids such a question, Apple's section 3 names "filtered" feedback, and it brought next to no feedback (CONVENTIONS.md "Asking for an App Store review").
+
 ## 2026-12-24 reader judge: a second photo of the Bute Park Wellingtonia, the Fritz Reuter Oak note follows its reader
 
 - **Cardiff, crd_008 Bute Park Wellingtonia**: a reader's photograph from the foot of a giant sequoia in the Blackweir woodland, 68 m from our confirmed pin, is in the gallery behind the lead. Neither our look nor the blind one could match a trunk feature across the two angles, and nothing speaks against it (2026-12-20 rule).

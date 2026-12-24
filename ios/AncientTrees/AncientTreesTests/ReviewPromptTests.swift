@@ -16,6 +16,12 @@ struct ReviewPromptTests {
         func clean() { UserDefaults.standard.removePersistentDomain(forName: name) }
     }
 
+    /// What a "Yes" to the question of builds up to 1.0.8 left on a phone.
+    private func oldYes(_ d: UserDefaults, _ version: String, _ date: Date) {
+        d.set(["first", "second", "third"], forKey: "reviewPrompt.fired.v2")
+        d.set(["version": version, "date": date] as [String: Any], forKey: "reviewPrompt.yes.v1")
+    }
+
     // MARK: - the pure decision
 
     @Test func staysQuietBeforeTheFirstMilestone() {
@@ -71,20 +77,6 @@ struct ReviewPromptTests {
         prompt.saw("lon_001"); prompt.saw("lon_001"); prompt.saw("lon_001")
         #expect(prompt.seenCount == 1)
         #expect(prompt.consider() == false)
-    }
-
-    // Release walk 2026-11-26, pass 1: the ask fired on the way out of the
-    // third tree page, never reached the screen, and was counted as asked
-    // (and its stuck sheet blocked collecting). One that never showed goes
-    // back, so the next pause asks again.
-    @Test func anAskThatNeverShowedIsAskedAgain() {
-        let s = Scratch(); defer { s.clean() }
-        let prompt = ReviewPrompt(defaults: s.defaults, suppressed: false)
-        prompt.saw("lon_001"); prompt.saw("lon_002"); prompt.saw("lon_003")
-        #expect(prompt.consider() == true)
-        #expect(prompt.lastFired == "first")
-        prompt.notShown(prompt.lastFired)
-        #expect(prompt.consider() == true)
     }
 
     @Test func asksAtTheThirdDifferentTree() {
@@ -150,7 +142,7 @@ struct ReviewPromptTests {
         let now = Date()
         prompt.saw("a"); prompt.saw("b"); prompt.saw("c")
         #expect(prompt.consider(now: now) == true)
-        prompt.answeredYes(now: now)
+        oldYes(s.defaults, "1.4", now)
 
         for i in 0..<30 { prompt.saw("tree_\(i)") }
         let yearLater = now.addingTimeInterval(365 * 86_400)
@@ -164,7 +156,7 @@ struct ReviewPromptTests {
         let first = ReviewPrompt(defaults: s.defaults, suppressed: false, version: "1.4")
         first.saw("a"); first.saw("b"); first.saw("c")
         #expect(first.consider(now: now) == true)
-        first.answeredYes(now: now)
+        oldYes(s.defaults, "1.4", now)
 
         // A new version too soon: quiet.
         let monthLater = now.addingTimeInterval(30 * 86_400)
