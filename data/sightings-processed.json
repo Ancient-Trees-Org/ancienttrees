@@ -13545,6 +13545,18 @@
   "52e794da-1515-4ec2-9c97-503dd4b9cec1": {
    "outcome": "published",
    "date": "2026-12-24"
+  },
+  "dcf42c22-9f2e-4814-9085-91bb70647a4b": {
+   "outcome": "added",
+   "date": "2026-12-24",
+   "tree_id": "dvr_001",
+   "city_slug": "doveridge",
+   "file": "dvr_001-the-doveridge-yew-dcf42c22.jpg",
+   "reason": "The Doveridge Yew seen down the churchyard walk under its oak frame, its rope-like limbs spread flat over the path and the fluted trunk on the right; a visitor with a pushchair walks through the frame, so it goes behind the lead. Species seen: European Yew (Taxus baccata): flat sprays of dark needle",
+   "lat": 52.90428,
+   "lon": -1.83148333333333,
+   "extras": 0,
+   "pin_checked": "2026-12-24"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

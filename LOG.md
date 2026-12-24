@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-24 reader judge: a new photo of the Doveridge Yew
+
+- **A reader's photograph of the Doveridge Yew (dvr_001) is in its gallery.** It looks down the churchyard walk under the oak frame, with the fluted trunk on the right. A blind look agreed it is the same trunk. A visitor walks through the frame, so it sits behind the lead (`people_shown`). The reader's mail goes through the weekly bundle.
+- Nothing else waited: no copyright notices, reports, note checks, reader edits, feedback, tips or further photographs. The 12 own-account leads in _sightings.json stay as they were. `--unjudged` was 0 at the start and the end. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-24 night run, fourth attempt (19:50): nothing shipped, nothing to ship
 
 - **Same picture as the third attempt.** health.py: iOS app red is the same runner-capacity failure; the one open app BUG (Perth count) already has its fix and test and waits for the reader to confirm; live page check orange once in 24h, site up. Rung 1 empty (reader backlog nothing over 24h). The only READY lead is still the Winnipeg cottonwood with no source, own research is paused, so no pass was dispatched. No product change.
