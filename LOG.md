@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-24 city page: visitors' photographs two in a row (Hidde: "mockup voorstel ziet er prima uit bouw maar zo")
+
+- One photograph of 440 a row became two of 4:3 side by side, in the homepage shelf's measures. Four trees on a first screen where one stood, the Copenhagen list a quarter of its length.
+- A tapped pin on a phone works as before. Checked at 1360, 820, 390 and 360 wide.
+
 ## 2026-12-24 reader judge: nothing from readers, another test upload held
 
 - No product change. The only queued photograph (ee68a9af, sent for the Totteridge Yew lon_001) came from our own UI-test account again ("Demo", the test phone's Amsterdam point) with the same shrine camphor picture. Held `wrong_tree` as test data. Nothing on the page changed and no mail went out.

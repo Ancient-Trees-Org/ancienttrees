@@ -4838,11 +4838,22 @@ body:has(.tree-page) { padding-bottom: calc(70px + env(safe-area-inset-bottom));
 }
 
 /* THE CITY PAGE OF VISITORS' PHOTOGRAPHS (Hidde, 2026-12-24; Contract C
-   v1.30). The full tree card, its photograph taller, and under it who took
-   it and when (reader-names-js.ts, the tree page's byline). */
+   v1.30). Two photographs side by side, the homepage shelf's own measures
+   (.shelf-row, .shelf-ph, .shelf-card b), and under each who took it and when
+   (reader-names-js.ts). Hidde the same day, on one photograph of 440 a row:
+   "te groot voor een overzichtelijke kaart", and "mockup voorstel ziet er
+   prima uit bouw maar zo". Not while a phone's sheet shows one tapped tree
+   (.is-detail): that tree keeps the full width. */
 .city-shots { padding: 0 0 8px; }
-.city-shots .tree-card { margin-bottom: 14px; }
-.city-shots .tree-card .tree-card-photo:not(.tree-card-tile) { width: 100%; height: 440px; aspect-ratio: auto; }
+.panel:not(.is-detail) .city-shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 16px; padding: 0 var(--gutter) 8px; }
+.panel:not(.is-detail) .city-shots .tree-card { margin: 0; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; overflow: visible; min-width: 0; }
+.panel:not(.is-detail) .city-shots .tree-card .tree-card-photo { width: 100%; height: auto; aspect-ratio: 4 / 3; margin: 0; border-radius: 16px; }
+.panel:not(.is-detail) .city-shots .tree-card.active .tree-card-photo { box-shadow: 0 0 0 3px var(--moss); }
+.panel:not(.is-detail) .city-shots .tree-card .tree-card-top { margin: 10px 0 0; padding: 0; }
+.panel:not(.is-detail) .city-shots .tree-card .tree-name { font-size: 15px; line-height: 1.3; }
+.panel:not(.is-detail) .city-shots .tree-card .tree-meta { margin: 3px 0 0; }
+.panel:not(.is-detail) .city-shots .tree-card .tree-card-by { margin: 4px 0 0; }
+.panel:not(.is-detail) .city-shots .tree-card .rn-byline, .panel:not(.is-detail) .city-shots .tree-card .rn-photo { min-width: 0; max-width: 100%; }
 .tree-card .tree-card-by { position: relative; z-index: 1; display: flex; align-items: center; min-height: 24px;
   margin: 0 var(--gutter); font-size: 13px; color: var(--ink-mid); }
 .tree-card-by .rn-byline { font-size: 13px; }

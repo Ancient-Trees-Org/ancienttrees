@@ -197,7 +197,7 @@ const html = treeCardHtml({
   metaParts,
   storyHtml: text ? latinHtml(text) : "",
   byHtml,
-  photo: hasPhoto ? imgSrcset(photoUrl, [500, 800], "(max-width: 800px) 100vw, 560px") : null,
+  photo: hasPhoto ? imgSrcset(photoUrl, [500, 800], byHtml ? "(max-width: 800px) 100vw, 240px" : "(max-width: 800px) 100vw, 560px") : null,
   hl: hasPhoto ? imgSrcset(photoUrl, [250, 500], "(max-width: 800px) 220px, 200px") : null,
   thumb: hasPhoto && isRow ? imgSrcset(photoUrl, [250], "64px") : null,
   savePhoto: hasPhoto ? thumbUrl(photoUrl, 500) : "",
