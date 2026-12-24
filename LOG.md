@@ -1,9 +1,14 @@
 # LOG
 
+## 2026-12-24 reader judge: nothing from readers, one more test upload held
+
+- No product change. The only queued photograph (ccfe17da, sent for the Totteridge Yew lon_001) was again our own UI-test account ("Demo", the test phone's Amsterdam point) with the shrine camphor picture. Held `wrong_tree` as test data, nothing on the page changed, no mail.
+- Nothing else waited: no copyright notices, reports, note checks, reader edits, feedback, further photographs or mailed words. The 12 own-account leads in _sightings.json stay as they were. `--unjudged` was 0 at the start and the end; qa source checks, preflight (0 problems) and i18ncheck are clean.
 
 ## 2026-12-24 night run (second attempt): nothing to ship
 
 - Resolved a rebase clash with the reader judge (kept its judged Cardiff photo entries, dropped my older queued copy). No claims stood; leads.py --ready 0; every verified research file left is stale, a duplicate within 50 m or an id clash (not writable without a hand fold); own research paused. iOS CI is queued, not red: the recent runs were cancelled by newer pushes.
+
 ## 2026-12-24 reader judge: two Bute Park photographs live, one sent for the ginkgo shows another tree
 
 - **The Old Man's Wood Beech (Cardiff, crd_005) has its first photograph**: the whole tall beech from its foot at the edge of the wood, its tag on the trunk, taken 3 m from our pin, so the pin moved there.
