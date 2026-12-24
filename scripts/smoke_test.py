@@ -1044,10 +1044,23 @@ def main():
     # failed every smoke test that afternoon on Aachen, so stubs are skipped.
     def _real(p):
         return 'http-equiv="refresh"' not in p.read_text(encoding="utf-8", errors="ignore")[:2000]
-    city = next(p for p in sorted(DIST.glob("*.html"))
-                if (DIST / p.stem).is_dir() and p.stem not in ("app", "plus") and _real(p))
-    tree = next(p for p in sorted((DIST / city.stem).glob("*.html"))
-                if p.name != "index.html" and "oldest-tree" not in p.name and _real(p))
+    # Since the Google cut (2026-12-24) the first folder alphabetically was
+    # /account, whose settings page has no save heart: a tree page is one
+    # that carries the save button, so a folder of site pages never matches.
+    def _tree_page(p):
+        return (p.name != "index.html" and "oldest-tree" not in p.name and _real(p)
+                and 'class="save-btn' in p.read_text(encoding="utf-8", errors="ignore"))
+    city = tree = None
+    for cp in sorted(DIST.glob("*.html")):
+        if not ((DIST / cp.stem).is_dir() and cp.stem not in ("app", "plus") and _real(cp)):
+            continue
+        hit = next((t for t in sorted((DIST / cp.stem).glob("*.html")) if _tree_page(t)), None)
+        if hit:
+            city, tree = cp, hit
+            break
+    if city is None:
+        print("SMOKE: no city page with a tree page that has a save heart in the build")
+        return 1
 
     with socket.socket() as s:
         s.bind(("127.0.0.1", 0))
