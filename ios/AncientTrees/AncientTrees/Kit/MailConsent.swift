@@ -31,7 +31,7 @@ public final class MailConsent {
     /// The words beside the switch, stored with the yes.
     /// weekly_mail.py reads the person's language from them (LANG_MARKS), so a
     /// new wording keeps each language's mark.
-    public static var boxWords: String { String(localized: "Weekly tree mail and updates") }
+    public static var boxWords: String { String(localized: "Get our weekly tree mail and product updates") }
 
     /// What the sign-in request carries when the box is ticked.
     public static func signupData(words: String) -> [String: String] {

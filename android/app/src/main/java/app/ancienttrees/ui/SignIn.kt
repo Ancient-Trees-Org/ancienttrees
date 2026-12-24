@@ -10,6 +10,8 @@
 
 package app.ancienttrees.ui
 
+import androidx.compose.foundation.layout.requiredSize
+import androidx.compose.foundation.interaction.MutableInteractionSource
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
@@ -392,22 +394,27 @@ internal fun Ask(
         // unticked, above the terms, where AllTrails puts it. Under every way in since
         // 2026-12-17: Google and Apple never saw it.
         if (mailShown) {
-            // A switch as wide as the buttons since 2026-12-22 (SignIn.swift mailBox;
-            // Hidde: "optie b schakelaar is wel t mooist").
+            // ALLTRAILS' OWN TICK ROW (SignIn.swift mailBox; Hidde, 2026-12-23, "doe
+            // maar precies deze na"): a small square on the buttons' left edge, one
+            // line of small grey words about as long as theirs, no frame.
             Row(
-                horizontalArrangement = Arrangement.spacedBy(12.dp),
+                horizontalArrangement = Arrangement.spacedBy(13.dp),
                 verticalAlignment = Alignment.CenterVertically,
-                modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)
-                    .clip(RoundedCornerShape(26.dp))
-                    .border(1.dp, brand.ink.copy(alpha = 0.14f), RoundedCornerShape(26.dp))
-                    .toggleable(value = mailYes, role = Role.Switch) { mailYes = it }
-                    .padding(start = 20.dp, end = 12.dp).testTag("signin-mail"),
+                modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)
+                    .toggleable(
+                        value = mailYes, role = Role.Checkbox,
+                        interactionSource = remember { MutableInteractionSource() }, indication = null,
+                    ) { mailYes = it }
+                    .testTag("signin-mail"),
             ) {
-                Text(mailWords, fontSize = 15.sp, color = brand.ink, modifier = Modifier.weight(1f).padding(vertical = 8.dp))
-                androidx.compose.material3.Switch(
-                    checked = mailYes, onCheckedChange = null,
-                    colors = brandSwitch(),
-                )
+                // The glyph has an eighth of air round it: drawn larger, so its square is 22 and on the edge.
+                Box(Modifier.size(22.dp), contentAlignment = Alignment.Center) {
+                    Icon(
+                        if (mailYes) Sym.CheckBox else Sym.CheckBoxBlank, null,
+                        tint = if (mailYes) brand.moss else brand.inkSoft, modifier = Modifier.requiredSize(29.dp),
+                    )
+                }
+                Text(mailWords, fontSize = 13.sp, lineHeight = 18.sp, color = brand.inkSoft, modifier = Modifier.weight(1f))
             }
         }
         account.problem?.let { Text(problemText(it), fontSize = 13.sp, color = Color(0xFFFF3B30)) }

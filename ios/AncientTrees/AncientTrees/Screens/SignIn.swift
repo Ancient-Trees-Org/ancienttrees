@@ -535,20 +535,21 @@ struct SignInSheet: View {
     /// ("bouw het vakje"): 530 of 928 new accounts came through Google or Apple
     /// and never saw it.
     ///
-    /// A SWITCH AS WIDE AS THE BUTTONS since 2026-12-22 (Hidde, on the box: "die
-    /// staat heel gek uitgelijnd", then "optie b schakelaar is wel t mooist"):
-    /// iOS' own control, off until somebody turns it on.
+    /// ALLTRAILS' OWN ROW since 2026-12-23, late (Hidde, with their screen: "te
+    /// onsubtiel, doe maar precies deze na ... 1 op 1 ... zoals die mooi
+    /// uitlijnt"), after a day as an outlined switch: a 22 point box on the
+    /// buttons' own left edge, small grey words 13 further, no frame. Measured
+    /// on his screenshot (402 wide). The website's own longer sentence, so the
+    /// line runs about as far as theirs ("maak alleen de regel ongeveer even
+    /// lang").
     private var mailBox: some View {
         Toggle(isOn: $mailYes) {
             Text(MailConsent.boxWords)
-                .font(.subheadline).foregroundStyle(Brand.ink)
+                .font(.footnote).foregroundStyle(Brand.inkSoft)
                 .multilineTextAlignment(.leading)
                 .fixedSize(horizontal: false, vertical: true)
         }
-        .tint(Brand.moss)
-        .padding(.leading, 20).padding(.trailing, 12).padding(.vertical, 8)
-        .frame(minHeight: 52)
-        .overlay(RoundedRectangle(cornerRadius: 26, style: .continuous).strokeBorder(Brand.ink.opacity(0.14)))
+        .toggleStyle(TickRow())
         // The row takes the height its words need: squeezed, it drew over the
         // terms at the largest text size (sweep, iPhone SE, 2026-12-17).
         .fixedSize(horizontal: false, vertical: true)
@@ -949,5 +950,25 @@ final class AppleSignIn: NSObject, ASAuthorizationControllerDelegate,
                 .compactMap { ($0 as? UIWindowScene)?.keyWindow }
                 .first ?? ASPresentationAnchor()
         }
+    }
+}
+
+/// A box and its words, the whole row the target; still a switch to VoiceOver.
+private struct TickRow: ToggleStyle {
+    func makeBody(configuration: Configuration) -> some View {
+        Button { configuration.isOn.toggle() } label: {
+            HStack(spacing: 13) {
+                Image(systemName: configuration.isOn ? "checkmark.square.fill" : "square")
+                    .resizable().scaledToFit().fontWeight(.light)
+                    .foregroundStyle(configuration.isOn ? Brand.moss : Brand.inkSoft.opacity(0.7))
+                    .frame(width: 22, height: 22)
+                configuration.label
+                Spacer(minLength: 0)
+            }
+            .frame(minHeight: 44)
+            .contentShape(.rect)
+        }
+        .buttonStyle(.plain)
+        .accessibilityRepresentation { Toggle(isOn: configuration.$isOn) { configuration.label } }
     }
 }

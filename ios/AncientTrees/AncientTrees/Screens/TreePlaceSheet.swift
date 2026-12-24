@@ -1,93 +1,148 @@
-// A tapped pin, in the map's own sheet.
+// A tapped pin: a small card floating over the map, ALLTRAILS' OWN.
 //
-// Reference: Apple Maps, recorded by hand in the iOS 26 simulator on
-// 2026-10-18 (CONVENTIONS.md, "Tapping a pin on a map that has a list in a
-// sheet"). A tap grows the pin and the SAME sheet becomes that place. Its top
-// is one row: a share circle on the left, the name and its kind centred, a
-// cross circle on the right, both circles centred on the two lines of text.
-// Everything under it starts on the same edge as the circles.
+// Hidde chose it from three on 2026-12-23 ("Zoals AllTrails"), after a day of
+// photographs across the sheet's whole width: "ziet er niet uit, speciaal niet
+// hoe het boven afrondt de foto", and "of er zo genoeg ruimte over blijft om in
+// de kaart te scrollen". Measured on his screenshot of AllTrails, 402 wide: 16
+// from the edges, corners of 22, the photograph 8 in with its own corners of 14,
+// the cross above the save at the right without circles, no handle. Theirs is 80
+// high; ours 96, because the photograph is the tree. No share here: it stands on
+// the page, one tap further.
 //
-// Measured off that recording and copied here: circles about 38 points,
-// glyphs dark on a pale fill; about 11 points from the grip to the row; one
-// 16 point edge for the circles and for the photograph under them.
+// It still lives in the map's sheet, which draws no ground while a tree is
+// chosen (BottomSheet, sheetCardFits), so a swipe up, a swipe down and a tap
+// answer as they did.
 //
-// Hidde, 2026-10-19 and 10-20, over four rendered rounds: the list card
-// rising "makes sense"; a cross on the photograph "seems unconventional"; a
-// lone cross over the card was "really sloppy ... benchmark conventions and
-// alignment". So the name moves up into Apple's row and the card below keeps
-// its photograph, heart and tags (TreeCard showText: false), so nothing is
-// said twice and every edge lines up.
+// Before this: a photograph across the sheet (2026-12-23), and Apple Maps' place
+// row (2026-10-19 to 12-23).
 //
-// The whole photograph opens the tree page, as every card does.
+// The whole card opens the tree page, as every card does.
 
 import SwiftUI
 
 struct TreePlaceHeader: View {
     let tree: Tree
+    /// A tree you added yourself wears your photograph, as its card does in
+    /// My trees (Hidde, 2026-10-20: the pin step "ook voor mijn eigen bomen").
+    var ownPhoto: UIImage? = nil
+    var isOwn = false
+    let onOpen: () -> Void
     let onClose: () -> Void
+    @Environment(Saved.self) private var saved
+    @Environment(\.dynamicTypeSize) private var typeSize
 
-    /// Species and age, the card's own line.
-    private var meta: String {
-        var parts = [tree.shownCommonName]
-        if let short = tree.shownAgeShort, !short.isEmpty {
-            parts.append(short)
-        } else if let lo = tree.ageMin, lo > 0 {
-            parts.append(tree.ageMax.map { $0 > lo ? String(localized: "\(lo)-\($0) years") : String(localized: "\(lo) years") } ?? String(localized: "\(lo) years"))
-        }
-        return parts.filter { !$0.isEmpty }.joined(separator: " · ")
+    private static let photo: CGFloat = 96
+
+    /// What the card and the tab bar under it cover of the map, with a name of
+    /// three lines, for the pin that must stay in sight (TreeMap.cardCover).
+    nonisolated static let cover: CGFloat = 240
+
+    private var age: String? {
+        if let short = tree.shownAgeShort, !short.isEmpty { return short }
+        guard let lo = tree.ageMin, lo > 0 else { return nil }
+        return tree.ageMax.map { $0 > lo ? String(localized: "\(lo)-\($0) years") : String(localized: "\(lo) years") } ?? String(localized: "\(lo) years")
     }
 
     var body: some View {
-        HStack(alignment: .center, spacing: 12) {
-            // A tree you added has no public page yet, so nothing to share:
-            // the same space stays empty and the name stays centred.
-            if tree.url.isEmpty {
-                Color.clear.frame(width: 38, height: 38)
-            } else {
-                ShareLink(item: Shared.page(tree.url, from: "map_card")!,
-                          subject: Text(tree.shownName)) {
-                    PlaceCircle(symbol: "square.and.arrow.up")
-                }
-                .buttonStyle(.plain)
-                .countsShare("map_card")
-                .accessibilityLabel("Share \(tree.shownName)")
-                .accessibilityIdentifier("place-share")
-            }
-
-            VStack(spacing: 2) {
-                Text(tree.shownName)
-                    .font(.brand(20, .bold, relativeTo: .title3))
-                    .foregroundStyle(Brand.ink)
-                    .lineLimit(3)
-                // A tree you added may have no species or age yet.
-                if !meta.isEmpty {
-                    Text(meta)
-                        .font(.subheadline)
-                        .foregroundStyle(.secondary)
-                        .lineLimit(2)
-                }
-            }
-            .multilineTextAlignment(.center)
-            .frame(maxWidth: .infinity)
-            // AT THE LARGEST TEXT the name was cut to "The Leidsebo..." and the
-            // species to "London Pla..." between the two circles (build 46
-            // round, 2026-11-30). It wraps now, and stops growing at
-            // accessibility2, as Apple's compact headers do and as My trees'
-            // stat row already does (Collect.swift); the tree page below
-            // scales all the way, which is where reading happens.
-            .dynamicTypeSize(...DynamicTypeSize.accessibility2)
-
-            Button(action: onClose) { PlaceCircle(symbol: "xmark") }
-                .buttonStyle(.plain)
-                .accessibilityLabel("Close")
-                .accessibilityIdentifier("place-close")
+        ZStack(alignment: .trailing) {
+            card
+            buttons
         }
-        .padding(.horizontal, 16)
-        // The sheet's header slot already sits 16 below the grip; Apple Maps'
-        // row starts about 11 under it (measured 2026-10-20), so pull it up.
-        .padding(.top, -14)
-        .padding(.bottom, 16)
+        .fixedSize(horizontal: false, vertical: true)
+        .background {
+            RoundedRectangle(cornerRadius: 22, style: .continuous).fill(Brand.surface)
+                .shadow(color: .black.opacity(0.18), radius: 12, y: 3)
+        }
+        // Room above for the shadow, which the sheet would cut.
+        .padding(.horizontal, 16).padding(.top, 14)
+        .accessibilityElement(children: .contain)
         .accessibilityIdentifier("place-header")
+    }
+
+    // A TAP, NOT A BUTTON (Hidde, 2026-11-04: "zodra ik hierover scroll, loopt
+    // hij vast"). A Button fires when the finger lifts inside it, so a swipe
+    // over this card opened the tree while the sheet was still moving under the
+    // finger; on iOS 26 that push froze the app in a layout loop between the
+    // sheet and the map. tapUnlessDragged fires only when the finger stayed
+    // still. One element with the button trait, for VoiceOver and the UI tests.
+    private var card: some View {
+        // FROM THE TOP, as AllTrails and Google Maps: centred, the title jumped
+        // with every tree's number of lines (Hidde, 2026-12-23).
+        HStack(alignment: .top, spacing: 12) {
+            picture
+                .frame(width: Self.photo, height: Self.photo)
+                .clipShape(.rect(cornerRadius: 14, style: .continuous))
+                .overlay(alignment: .bottomLeading) {
+                    // The tick of the "Collected" tag, whose word has no room here.
+                    if saved.isVisited(tree.id) {
+                        Image(systemName: "checkmark.circle.fill")
+                            .font(.system(size: 20)).symbolRenderingMode(.palette)
+                            .foregroundStyle(.white, Brand.canopy)
+                            .background(.white, in: .circle.inset(by: -1.5))
+                            .padding(7)
+                            .accessibilityLabel("Collected")
+                            .accessibilityIdentifier("tree-card-seen")
+                    }
+                }
+            VStack(alignment: .leading, spacing: 3) {
+                Text(tree.shownName)
+                    .font(.brand(18, .bold, relativeTo: .title3)).foregroundStyle(Brand.ink)
+                    .lineLimit(typeSize.isAccessibilitySize ? 5 : 3).fixedSize(horizontal: false, vertical: true)
+                // One line where it fits, else the age under the species, never
+                // a line that ends in the dot. A tree you added may have neither.
+                ViewThatFits(in: .horizontal) {
+                    Text([tree.shownCommonName, age ?? ""].filter { !$0.isEmpty }.joined(separator: " · ")).lineLimit(1)
+                    VStack(alignment: .leading, spacing: 1) {
+                        if !tree.shownCommonName.isEmpty { Text(tree.shownCommonName).lineLimit(1) }
+                        if let age { Text(age).lineLimit(1) }
+                    }
+                }
+                .font(.subheadline).foregroundStyle(Brand.inkSoft)
+            }
+            .multilineTextAlignment(.leading)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .padding(.top, 3)
+            // Stops growing here, as Apple's compact headers do; the page it
+            // opens scales all the way.
+            .dynamicTypeSize(...DynamicTypeSize.accessibility1)
+        }
+        .padding(8).padding(.trailing, 42)
+        .contentShape(.rect)
+        .tapUnlessDragged(onOpen)
+        .accessibilityElement(children: .combine)
+        .accessibilityAddTraits(.isButton)
+        .accessibilityAction(.default, onOpen)
+        .accessibilityIdentifier("place-card")
+    }
+
+    /// The photograph, or the species drawn: the card's own empty tile has words
+    /// that do not fit in 96 points, and they stand beside it here.
+    @ViewBuilder private var picture: some View {
+        if ownPhoto == nil, tree.photo == nil {
+            leafTile.overlay { SpeciesMark(species: tree.species, color: .white.opacity(0.9)).frame(width: 52, height: 52) }
+        } else {
+            TreeCard(tree: tree, showHeart: false, ownPhoto: ownPhoto, showText: false, bareHeight: Self.photo)
+        }
+    }
+
+    /// The cross over the save, each 56 square: together the card's whole
+    /// height, so no miss between them opens the tree. A tree you added is in your collection already,
+    /// so it has no save.
+    private var buttons: some View {
+        VStack(spacing: 0) {
+            Button(action: onClose) {
+                Image(systemName: "xmark").font(.system(size: 17, weight: .medium))
+                    .frame(width: 56, height: 56).contentShape(.rect)
+            }
+            .buttonStyle(.plain)
+            .accessibilityLabel("Close")
+            .accessibilityIdentifier("place-close")
+            Spacer(minLength: 0)
+            if !isOwn, ownPhoto == nil {
+                SaveHeart(tree: tree, look: .bare(56))
+            }
+        }
+        .foregroundStyle(Brand.ink)
     }
 }
 
@@ -167,32 +222,8 @@ extension View {
     }
 }
 
+/// Nothing under the card, which is the sheet's header. A point high, because a fitted card stop waits for a
+/// measured content (BottomSheet, sheetCardFits).
 struct TreePlaceBody: View {
-    let tree: Tree
-    /// A tree you added yourself wears your photograph, as its card does in
-    /// My trees (Hidde, 2026-10-20: the pin step "ook voor mijn eigen bomen").
-    var ownPhoto: UIImage? = nil
-    var isOwn = false
-    let onOpen: () -> Void
-
-    var body: some View {
-        // No heart on your own tree: it is in your collection already, the
-        // rule the tree page keeps too.
-        // A TAP, NOT A BUTTON (Hidde, 2026-11-04: "zodra ik hierover scroll,
-        // loopt hij vast"). A Button fires when the finger lifts inside it, so
-        // a swipe over this card opened the tree while the sheet was still
-        // moving under the finger; on iOS 26 that push froze the app in a
-        // layout loop between the sheet and the map. tapUnlessDragged fires
-        // only when the finger stayed still, as SheetLink does for the list.
-        TreeCard(tree: tree, showHeart: ownPhoto == nil && !isOwn, ownPhoto: ownPhoto, showText: false, photoRatio: 3.0 / 2.0)
-            .tapUnlessDragged(onOpen)
-            // One element with the button trait, as SheetLink makes of a list
-            // card, so VoiceOver and the UI tests still find one "place-card"
-            // button.
-            .accessibilityElement(children: .combine)
-            .accessibilityAddTraits(.isButton)
-            .accessibilityAction(.default, onOpen)
-            .accessibilityIdentifier("place-card")
-            .padding(.horizontal, 16)
-    }
+    var body: some View { Color.clear.frame(height: 1) }
 }

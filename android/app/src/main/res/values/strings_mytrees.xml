@@ -47,12 +47,11 @@
     <string name="ot_approved_body">You put this tree on the map, so everybody can find it.</string>
     <!-- Pending: a tree you added that we have not looked at yet (Hidde, 2026-12-14). -->
     <string name="ot_pending">Pending</string>
-    <string name="ot_pending_body">If it\'s worth a detour, we\'ll put it on the map for everyone.</string>
     <string name="ot_added_next">If it\'s worth a detour, we\'ll put it on the map for everyone. It stays in your trees either way.</string>
     <!-- Only in your trees: looked at, not on the map (Hidde, 2026-12-14). -->
     <string name="ot_only">Only in your trees</string>
     <string name="ot_only_body">It stays here for you. If others add it too, it can still go on the map.</string>
-    <string name="ot_more_photos">More photographs</string>
+    <string name="ot_more_photos">More photos</string>
     <string name="ot_more_photos_body">Optional. A photo of the sign helps: it often names the tree, the species and its age.</string>
     <string name="ot_add_photo">Add photo</string>
     <string name="ot_share_failed">That did not send. Try the link again when you have signal.</string>
@@ -70,4 +69,5 @@
     <string name="mt_your_photos">Your photos</string>
     <string name="mt_want_title">Save the trees you want to visit</string>
     <string name="mt_want_body">Tap the bookmark on a tree and you find it back here.</string>
+    <string name="ot_looking">In your trees. We\'re taking a look for the map.</string>
 </resources>

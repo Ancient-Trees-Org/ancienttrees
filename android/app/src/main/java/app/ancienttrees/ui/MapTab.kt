@@ -207,13 +207,17 @@ fun MapTab(
     val sheet = remember { SheetState(launch.sheet) }
     var selected by remember { mutableStateOf<Tree?>(null) }
     val riseScope = rememberCoroutineScope()
+    // Your own tree selects too, the same step as ours (MapTab.swift, 2026-10-20);
+    // its page is a page of its own, so nothing rises under its card.
+    fun ownOf(t: Tree?) = t?.let { c -> mine.firstOrNull { "mine-" + it.id == c.id } }
     // The page waits for the chosen tree; another pin or a closed card lets it go.
     LaunchedEffect(selected?.id) {
-        if (rise != null && rise.tree?.id != selected?.id) { rise.reset(); rise.tree = selected }
+        if (rise != null && rise.tree?.id != selected?.id) { rise.reset(); rise.tree = selected.takeIf { ownOf(it) == null } }
     }
     if (rise != null && selected != null) SideEffect { if (!rise.standing && rise.top == null) rise.cardTop = sheet.topPx }
     fun openCard(t: Tree) {
         TreeSource.mark("map/pin")
+        ownOf(t)?.let { onMine(it.id); return }
         if (rise == null) { onOpen(t); return }
         rise.tree = t
         rise.cardTop = sheet.topPx
@@ -306,7 +310,7 @@ fun MapTab(
     // the same question the pins answer (MapFilters.keeps).
     LaunchedEffect(filters) {
         val t = selected ?: return@LaunchedEffect
-        if (!filters.keeps(t, marks.collected, marks.saved)) selected = null
+        if (ownOf(t)?.let { !filters.keepsMine(it, marks.saved) } ?: !filters.keeps(t, marks.collected, marks.saved)) selected = null
     }
     // Never while a page covers the map: there back closed the hidden card or cleared
     // the searched place, and the page stayed (the user walk, 2026-11-17).
@@ -527,7 +531,7 @@ fun MapTab(
             quietSelect = launch.select,
             mine = if (!filters.isOn) mine else mine.filter { filters.keepsMine(it, marks.saved) },
             minePhoto = minePhoto,
-            onMine = onMine,
+            onMine = { id -> mine.firstOrNull { it.id == id }?.let { selected = it.asTree() } },
             collected = marks.collected,
             favourites = marks.saved,
             onLongPress = { lat, lng ->
@@ -606,7 +610,7 @@ fun MapTab(
             // before the sheet has measured its card (a tree chosen at launch left
             // it at 0, so the page stood at the top under a finger held halfway;
             // CardSwipeWalk.aPinsCardRisesIntoItsPageAndFallsBackIntoIt).
-            cardFollow = if (rise != null && selected != null) { raw ->
+            cardFollow = if (rise != null && selected != null && ownOf(selected) == null) { raw ->
                 if (rise.top == null) rise.cardTop = sheet.topPx
                 rise.follow(raw)
             } else null,
@@ -622,20 +626,21 @@ fun MapTab(
                     } else if (t == null) {
                         CountStrip(inReach, fold = sheet.pageProgress, atBar = sheet.height == SheetHeight.BAR, place = placeTitle)
                     } else {
-                        TreePlaceHeader(t, onShare = { onShare(t) }, onClose = { selected = null })
+                        TreePlaceHeader(t, onOpen = { openCard(t) }, onClose = { selected = null }, own = ownOf(t), mine = myTrees)
                     }
                     // THE IPHONE AS IT SHIPS (Hidde, 2026-11-12, "maak hem verder af"):
                     // MapTab.swift's header stacks the count or the place row and the
                     // map-idle marker (1 point, once the map is idle) with its 8
                     // spacing, so 9 more stand under it, count and place row alike.
-                    androidx.compose.foundation.layout.Spacer(Modifier.height(9.dp))
+                    // Not under a tree's card, which floats just over the tab bar.
+                    if (t == null) androidx.compose.foundation.layout.Spacer(Modifier.height(9.dp))
                 }
             },
         ) {
             val t = selected
             val d = dropped
             if (t != null) {
-                TreePlaceBody(t, onOpen = { openCard(t) })
+                TreePlaceBody()
             } else if (d != null) {
                 DroppedPinBody(d, onAdd = {
                     clearDropped()
@@ -968,41 +973,113 @@ private fun DroppedPinBody(spot: Here, onAdd: () -> Unit) {
 /** Five decimals, about a metre: what Google's card prints. */
 private fun droppedCoords(h: Here) = String.format(java.util.Locale.ROOT, "%.5f, %.5f", h.lat, h.lng)
 
-/** Apple Maps' place row (TreePlaceHeader): share, the name and its meta, a cross. */
+/**
+ * A tapped pin: a small card floating over the map, ALLTRAILS' OWN
+ * (TreePlaceSheet.swift TreePlaceHeader, Hidde 2026-12-23 "Zoals AllTrails"): 16
+ * from the edges, corners of 22, the photograph 96 square 8 in, the words from the
+ * top so the title never jumps, the cross over the save, each 56 to hit. The sheet
+ * it lives in draws no ground meanwhile (MapSheet cardFits).
+ * [own]: a tree you added, which wears your photograph and has no save.
+ */
 @Composable
-internal fun TreePlaceHeader(tree: Tree, onShare: () -> Unit, onClose: () -> Unit) {
+internal fun TreePlaceHeader(
+    tree: Tree,
+    onOpen: () -> Unit,
+    onClose: () -> Unit,
+    own: app.ancienttrees.account.OwnSighting? = null,
+    mine: app.ancienttrees.account.MyTrees? = null,
+) {
     // The tapped pin has its answer once this card has had a frame.
     LaunchedEffect(tree.id) {
         androidx.compose.runtime.withFrameNanos { }
         app.ancienttrees.account.TapWatch.answered()
     }
     val brand = Brand.colors
-    val meta = listOfNotNull(tree.shownCommonName.ifEmpty { null }, tree.shownAgeShort?.ifEmpty { null } ?: tree.cardAge).joinToString(" · ")
-    Row(
-        verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.spacedBy(12.dp),
-        modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp).offset(y = (-14).dp).padding(bottom = 2.dp),
+    val marks = LocalTreeMarks.current
+    val shape = RoundedCornerShape(22.dp)
+    val large = LocalDensity.current.fontScale > 1.5f
+    Box(
+        Modifier
+            .fillMaxWidth()
+            .padding(horizontal = 16.dp)
+            .padding(top = 14.dp)
+            .shadow(8.dp, shape, ambientColor = Color.Black.copy(alpha = 0.4f), spotColor = Color.Black.copy(alpha = 0.4f))
+            .background(brand.surface, shape)
+            .testTag("place-header"),
     ) {
-        PlaceCircle(Sym.Share, stringResource(R.string.map_share_tree, tree.shownName), onShare)
-        Column(Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally) {
-            Text(
-                tree.shownName,
-                fontFamily = BrandFace,
-                fontWeight = FontWeight.Bold,
-                fontSize = 20.sp,
-                lineHeight = 24.sp,
-                color = brand.ink,
-                // Three and two lines, the iPhone's TreePlaceSheet since 2026-11-30: at the
-                // largest text the name and species were cut between the two circles.
-                maxLines = 3,
-                overflow = TextOverflow.Ellipsis,
-                textAlign = TextAlign.Center,
-            )
-            if (meta.isNotEmpty()) {
-                Text(meta, fontSize = 15.sp, color = brand.inkSoft, maxLines = 2, overflow = TextOverflow.Ellipsis, textAlign = TextAlign.Center)
+        Row(
+            verticalAlignment = Alignment.Top,
+            horizontalArrangement = Arrangement.spacedBy(12.dp),
+            modifier = Modifier
+                .fillMaxWidth()
+                .clip(shape)
+                .clickable(role = Role.Button, onClick = onOpen)
+                .testTag("place-card")
+                .padding(8.dp)
+                .padding(end = 42.dp),
+        ) {
+            Box(Modifier.size(96.dp).clip(RoundedCornerShape(14.dp)).background(leafTile())) {
+                val mark: @Composable () -> Unit = {
+                    Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
+                        SpeciesMark(tree.species, Color.White.copy(alpha = 0.9f), Modifier.size(52.dp))
+                    }
+                }
+                val photo = tree.photo
+                when {
+                    own != null && mine != null -> OwnPhoto(own, mine, Modifier.fillMaxSize(), maxSide = 400, none = mark)
+                    photo != null -> RemoteImage(photo.card, null, Modifier.fillMaxSize(), fallback = {})
+                    else -> mark()
+                }
+                // The tick of the "Collected" tag, whose word has no room here.
+                if (tree.id in marks.collected) {
+                    val seen = stringResource(R.string.seen_it_done)
+                    Box(
+                        Modifier.align(Alignment.BottomStart).padding(6.dp).size(22.dp).background(Color.White, CircleShape)
+                            .semantics { contentDescription = seen }.testTag("tree-card-seen"),
+                        contentAlignment = Alignment.Center,
+                    ) { Icon(Sym.CheckCircleFill, null, tint = brand.canopy, modifier = Modifier.size(22.dp)) }
+                }
+            }
+            Column(Modifier.weight(1f).padding(top = 3.dp), verticalArrangement = Arrangement.spacedBy(3.dp)) {
+                Text(
+                    tree.shownName,
+                    fontFamily = BrandFace,
+                    fontWeight = FontWeight.Bold,
+                    fontSize = 18.sp,
+                    lineHeight = 22.sp,
+                    color = brand.ink,
+                    maxLines = if (large) 5 else 3,
+                    overflow = TextOverflow.Ellipsis,
+                )
+                PlaceMeta(listOfNotNull(tree.shownCommonName.ifEmpty { null }, tree.shownAgeShort?.ifEmpty { null } ?: tree.cardAge))
             }
         }
-        PlaceCircle(Sym.Close, stringResource(R.string.close), onClose)
+        val close = stringResource(R.string.close)
+        Box(
+            contentAlignment = Alignment.Center,
+            modifier = Modifier.align(Alignment.TopEnd).size(56.dp).clip(CircleShape)
+                .clickable(role = Role.Button, onClick = onClose)
+                .semantics { contentDescription = close }
+                .testTag("place-close"),
+        ) { Icon(Sym.Close, null, tint = brand.ink, modifier = Modifier.size(24.dp)) }
+        if (own == null) Box(Modifier.align(Alignment.BottomEnd)) { SaveMark(tree, onPhoto = false, onCard = true) }
+    }
+}
+
+/** Species and age on one line where they fit, else under each other, never a line that ends in the dot. */
+@Composable
+private fun PlaceMeta(parts: List<String>) {
+    if (parts.isEmpty()) return
+    val style = sfStyle(fontSize = 15.sp, color = Brand.colors.inkSoft)
+    val measurer = androidx.compose.ui.text.rememberTextMeasurer()
+    val line = parts.joinToString(" · ")
+    androidx.compose.foundation.layout.BoxWithConstraints(Modifier.fillMaxWidth()) {
+        val fits = remember(line, constraints.maxWidth, style) { measurer.measure(line, style, maxLines = 1).size.width <= constraints.maxWidth }
+        Column {
+            for (t in if (fits) listOf(line) else parts) {
+                androidx.compose.foundation.text.BasicText(t, style = style, maxLines = 1, overflow = TextOverflow.Ellipsis)
+            }
+        }
     }
 }
 

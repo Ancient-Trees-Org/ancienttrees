@@ -15,7 +15,6 @@
     <string name="cf_place_reason">La tua foto non dice dove è stata scattata, quindi cerca un luogo o un indirizzo e trascina la mappa finché il segnaposto è sull\'albero.</string>
     <string name="cf_tree_is_here">L\'albero è qui</string>
     <string name="cf_zoom_to_tree">Ingrandisci sull\'albero</string>
-    <string name="cf_which">Qual è?</string>
     <string name="cf_tap_to_compare">Non sai quale? Tocca %1$s per confrontare.</string>
     <string name="cf_blurb_yours">Hai già aggiunto un albero proprio qui. Se è lo stesso, la tua foto va con lui.</string>
     <string name="cf_blurb_far">Nessuno dei nostri alberi è segnato vicino alla tua foto. Questi sono i più vicini sulla nostra mappa. Se è uno di loro, il nostro segnaposto è sbagliato e la tua foto ci aiuta a correggerlo.</string>
@@ -23,7 +22,6 @@
     <string name="cf_blurb_rough">Il nostro segnaposto è approssimativo per alcuni, quindi non possiamo dirti quale sia quale. Scegline uno se lo sai, o di\' che non sei sicuro.</string>
     <string name="cf_blurb_device">Sei tra alberi che mappiamo. Scegli quello della tua foto.</string>
     <string name="cf_blurb_photo">La tua foto è stata scattata vicino a questi alberi. Scegli quello che hai fotografato, o di\' che non è nessuno di questi.</string>
-    <string name="cf_add_new">Aggiungi nuovo albero</string>
     <string name="cf_none_of_these">Non è nessuno di questi</string>
     <string name="cf_not_sure">Non so quale sia</string>
     <string name="cf_work_it_out">Lo capiremo dalla tua foto</string>
@@ -63,13 +61,6 @@
     <string name="cf_age">Età</string>
     <string name="cf_girth">Circonferenza</string>
     <string name="cf_species">Specie</string>
-    <string name="cf_add">Aggiungi</string>
-    <string name="cf_special">Cosa rende speciale questo albero?</string>
-    <string name="cf_more_photos">Altre foto</string>
-    <string name="cf_q_name">Come lo chiami?</string>
-    <string name="cf_q_age">Quanti anni ha, più o meno?</string>
-    <string name="cf_q_girth">Quanto misura il tronco di circonferenza?</string>
-    <string name="cf_girth_hint">In metri, all\'altezza del petto. Un abbraccio è circa 1,5 m.</string>
     <string name="cf_cancel">Annulla</string>
     <string name="cf_save">Salva</string>
     <string name="cf_kind_q">Che tipo di albero è?</string>
@@ -98,9 +89,9 @@
     <!-- Which one is it?, redesigned (Hidde, 2026-12-01). -->
     <string name="cf_new_tree_q">Un albero nuovo?</string>
     <string name="cf_your_photo">La tua foto</string>
-    <string name="cf_near_one">Uno dei nostri alberi è entro %1$s. È l\'albero qui sotto? O è un albero nuovo?</string>
-    <string name="cf_near_many">%1$s dei nostri alberi sono entro %2$s. È uno degli alberi qui sotto? O è un albero nuovo?</string>
-    <string name="cf_far_intro">L\'albero più vicino nel nostro database è a %1$s, quindi probabilmente è un albero nuovo.</string>
+    <string name="cf_near_one">Uno dei nostri alberi si trova entro %1$s.</string>
+    <string name="cf_near_many">%1$s dei nostri alberi si trovano entro %2$s.</string>
+    <string name="cf_far_intro">Qui non abbiamo ancora nessun albero. Il più vicino è a %1$s.</string>
     <string name="cf_or_ours">O è uno dei nostri?</string>
     <string name="cf_unsure_title">Non so quale</string>
     <string name="cf_unsure_card">Non eri sicuro di quale di questi fosse</string>
@@ -111,4 +102,11 @@
     <string name="own_photo_body">Sembra uno screenshot. Possiamo usare solo foto scattate da te.</string>
     <string name="own_photo_yes">Sì, l\'ho scattata io</string>
     <string name="own_photo_no">No</string>
+    <string name="cf_is_it_one">È questo?</string>
+    <string name="cf_is_it_these">È uno di questi?</string>
+    <string name="cf_yes_add">Sì, aggiungi questo albero</string>
+    <string name="cf_no_new">No, è un albero nuovo</string>
+    <string name="cf_none_new">Nessuno, è un albero nuovo</string>
+    <string name="cf_in_metres">In metri</string>
+    <string name="cf_share_yours">Condividi il tuo albero</string>
 </resources>

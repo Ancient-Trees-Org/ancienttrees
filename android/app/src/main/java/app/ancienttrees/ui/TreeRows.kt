@@ -157,7 +157,7 @@ fun Eyebrow(text: String, modifier: Modifier = Modifier) {
 
 /** The bookmark on a card (SaveHeart): over a photograph, or bare at the end of a row. */
 @Composable
-fun SaveMark(tree: Tree, onPhoto: Boolean) {
+fun SaveMark(tree: Tree, onPhoto: Boolean, onCard: Boolean = false) {
     val marks = LocalTreeMarks.current
     val on = tree.id in marks.saved
     val brand = Brand.colors
@@ -165,7 +165,8 @@ fun SaveMark(tree: Tree, onPhoto: Boolean) {
     Box(
         contentAlignment = Alignment.Center,
         modifier = Modifier
-            .size(44.dp)
+            // On the pin card its own corner of the card (SaveHeart .bare(56)).
+            .then(if (onCard) Modifier.size(56.dp).clip(CircleShape).testTag("save-heart") else Modifier.size(44.dp))
             .clickable(interactionSource = remember { MutableInteractionSource() }, indication = androidx.compose.foundation.LocalIndication.current, role = Role.Button) { marks.onSave(tree) }
             .semantics { contentDescription = label },
     ) {
@@ -180,9 +181,9 @@ fun SaveMark(tree: Tree, onPhoto: Boolean) {
             }
         } else {
             Icon(
-                if (on) Sym.BookmarkFill else Sym.Bookmark,
+                if (onCard) { if (on) Sym.BookmarkFillSemibold else Sym.BookmarkSemibold } else if (on) Sym.BookmarkFill else Sym.Bookmark,
                 null,
-                tint = if (on) brand.moss else brand.inkSoft,
+                tint = if (on || onCard) brand.moss else brand.inkSoft,
                 modifier = Modifier.size(22.dp),
             )
         }
@@ -413,8 +414,9 @@ fun TreeCard(
     }
 }
 
-/** A tapped pin's card (TreePlaceBody): the TreeCard with no text, on the sheet's 16 point edges. */
+/** Nothing under a tapped pin's card, which is the sheet's header (TreePlaceBody). A
+ *  point high, because the fitted card stop waits for a measured content. */
 @Composable
-fun TreePlaceBody(tree: Tree, onOpen: () -> Unit) {
-    TreeCard(tree, onOpen, Modifier.padding(horizontal = 16.dp), showText = false)
+fun TreePlaceBody() {
+    androidx.compose.foundation.layout.Spacer(Modifier.height(1.dp))
 }

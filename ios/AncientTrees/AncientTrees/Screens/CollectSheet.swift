@@ -542,14 +542,21 @@ struct CollectSheet: View {
                 // the App Store panel of adding a tree (2026-10-14).
                 if let name = ProcessInfo.processInfo.arguments
                     .first(where: { $0.hasPrefix("-describe-photo=") })?.dropFirst(16),
-                   let url = Bundle.main.url(forResource: String(name), withExtension: "jpg"),
-                   let img = UIImage(contentsOfFile: url.path) {
+                   let img = UIImage(contentsOfFile: name.hasPrefix("/") ? String(name) : Bundle.main.url(forResource: String(name), withExtension: "jpg")?.path ?? "") {
                     shot = img
                 } else {
                     shot = UIGraphicsImageRenderer(size: .init(width: 1, height: 1))
                         .image { _ in }
                 }
                 startDraft()
+                // -describe-filled: the same page filled in, to look at.
+                if ProcessInfo.processInfo.arguments.contains("-describe-filled"), let d = sightings.all.first(where: { $0.draft == true }) {
+                    sightings.update(d.id, name: "The Beech behind the Station", species: "European Beech (Fagus sylvatica)", age: "150 years", girthCm: 420,
+                                     note: "My grandfather carved his initials here in 1951. You can still find them on the north side.")
+                    if let img = UIImage(contentsOfFile: ProcessInfo.processInfo.arguments.first { $0.hasPrefix("-describe-extra=") }.map { String($0.dropFirst(16)) } ?? "") {
+                        sightings.addExtra(d.id, image: img, month: 11)
+                    }
+                }
                 return
             }
             if Launch.collectIdentify {
@@ -557,8 +564,9 @@ struct CollectSheet: View {
                 // action on this screen needs one and a simulator has no
                 // camera. Nothing draws it: the screen shows the candidates.
                 at = origin
-                shot = UIGraphicsImageRenderer(size: .init(width: 1, height: 1))
-                    .image { _ in }
+                shot = ProcessInfo.processInfo.arguments.first(where: { $0.hasPrefix("-describe-photo=") })
+                    .flatMap { UIImage(contentsOfFile: String($0.dropFirst(16))) }
+                    ?? UIGraphicsImageRenderer(size: .init(width: 1, height: 1)).image { _ in }
                 stage = .identify
                 return
             }
@@ -1022,30 +1030,40 @@ struct CollectSheet: View {
         let near = nothingNear ? [] : shortlist
         let d = Self.distance(Self.withinMetres(origin: here, near: near.map { ($0.lat, $0.lng) }))
         if leads && near.count == 1 {
-            return String(localized: "One of our trees stands within \(d) of it. Is it the tree below? Or is it a new tree?")
+            return String(localized: "One of our trees stands within \(d).")
         }
         if leads {
             let words = [String(localized: "Two"), String(localized: "Three"),
                          String(localized: "Four"), String(localized: "Five")]
             let n = words[min(max(near.count - 2, 0), 3)]
-            return String(localized: "\(n) of our trees stand within \(d) of it. Is it one of the trees below? Or is it a new tree?")
+            return String(localized: "\(n) of our trees stand within \(d).")
         }
         let nearest = catalogue.trees
             .map { Geo.km(here, ($0.lat, $0.lng)) }
             .filter { $0 <= 3 }
             .min()
         return nearest.map {
-            String(localized: "The nearest tree in our database is \(Self.distance(Int($0 * 1000))) from it, so this is probably a new tree.")
+            String(localized: "We don't have a tree here yet. Our nearest one is \(Self.distance(Int($0 * 1000))) away.")
         }
     }
 
     /// THE CLOSE BUTTON ON THE TITLE'S LINE (Hidde, 2026-12-01: the close
     /// "niet helemaal lekker in die overlay"), as Apple's and Google's map
     /// sheets carry it.
+    /// OUR TREES FURTHER THAN 80 M WAIT BEHIND ONE GREY LINE (Hidde, 2026-12-23:
+    /// three of ours under a photograph drew the tap, and one tap picked one).
+    @State private var showOurs = ProcessInfo.processInfo.arguments.contains("-show-ours")
+    private var nearCount: Int { candidates.isEmpty ? ownNear.count : (nothingNear ? 0 : shortlist.count) }
+    /// The green button answers the title: it is a new one, not one of ours.
+    private var footLabel: String {
+        guard leads || (candidates.isEmpty && !ownNear.isEmpty) else { return String(localized: "Yes, add this tree") }
+        return nearCount == 1 ? String(localized: "No, it's a new tree") : String(localized: "None of these, it's a new tree")
+    }
     private var identifyTitle: some View {
         HStack(alignment: .center) {
             Text(leads || (candidates.isEmpty && !ownNear.isEmpty)
-                 ? String(localized: "Which one is it?") : String(localized: "A new tree?"))
+                 ? (nearCount == 1 ? String(localized: "Is it this one?") : String(localized: "Is it one of these?"))
+                 : String(localized: "A new tree?"))
                 .font(.brand(26, .heavy)).foregroundStyle(Brand.ink)
                 .fixedSize(horizontal: false, vertical: true)
                 .accessibilityAddTraits(.isHeader)
@@ -1067,7 +1085,7 @@ struct CollectSheet: View {
             // Not the test hook's one-pixel stand-in (Android: size > 1).
             if let shot, shot.size.width > 1 {
                 Color.clear
-                    .frame(height: 128)
+                    .frame(height: leads ? 128 : 300)
                     .frame(maxWidth: .infinity)
                     .overlay { Image(uiImage: shot).resizable().aspectRatio(contentMode: .fill) }
                     .clipShape(.rect(cornerRadius: 16))
@@ -1094,6 +1112,24 @@ struct CollectSheet: View {
                     .buttonStyle(.plain)
                     .accessibilityIdentifier("collect-yours-\(i)")
             }
+            if !leads, !showOurs {
+                Button { withAnimation(.snappy) { showOurs = true } } label: {
+                    HStack(spacing: 12) {
+                        Text("Or is it one of ours?")
+                            .font(.system(size: 16)).foregroundStyle(Brand.inkSoft)
+                        Spacer(minLength: 0)
+                        Image(systemName: "chevron.down")
+                            .font(.system(size: 13, weight: .semibold))
+                            .foregroundStyle(Brand.inkSoft.opacity(0.7))
+                    }
+                    .frame(minHeight: 52)
+                    .overlay(alignment: .top) { Brand.hairline.frame(height: 1) }
+                    .overlay(alignment: .bottom) { Brand.hairline.frame(height: 1) }
+                    .contentShape(.rect)
+                }
+                .buttonStyle(.plain)
+                .accessibilityIdentifier("collect-one-of-ours")
+            } else {
             searchField
             if !leads && !candidates.isEmpty && query.trimmingCharacters(in: .whitespaces).isEmpty {
                 Text("Or is it one of ours?")
@@ -1110,11 +1146,8 @@ struct CollectSheet: View {
                     Button {
                         // A far tree is asked about once more, on the compare
                         // screen, because picking it also says our pin is wrong.
-                        if isFar(t) {
-                            withAnimation(.snappy) { stage = .compare(t.id) }
-                        } else if let shot, let at {
-                            claim(t, image: shot, at: at)
-                        }
+                        // A tap compares, it never picks (Hidde, 2026-12-23).
+                        withAnimation(.snappy) { stage = .compare(t.id) }
                     } label: { row(t) }
                         .buttonStyle(.plain)
                         .accessibilityIdentifier("collect-candidate-\(i)")
@@ -1130,6 +1163,7 @@ struct CollectSheet: View {
                     .accessibilityIdentifier("collect-compare-\(i)")
                 }
             }
+            }
         }
     }
 
@@ -1140,7 +1174,7 @@ struct CollectSheet: View {
         VStack(spacing: 4) {
             Divider()
             Button { startDraft() } label: {
-                Label("Add new tree", systemImage: "plus")
+                Text(footLabel)
             }
             .buttonStyle(SheetButtonStyle(kind: .primary))
             .accessibilityIdentifier("collect-none-of-these")
@@ -1420,18 +1454,8 @@ struct CollectSheet: View {
                 // not travel to the phone, which is the only place anybody is
                 // actually standing between two trees. About a fifth of trees
                 // carry one, so this is conditional and stays quiet otherwise.
-                if !t.howToRecognise.isEmpty {
-                    // Two lines; the whole line is behind ⓘ (Hidde, 2026-10-14:
-                    // "make it shorter"). At six lines a phone showed two
-                    // trees at a time.
-                    Text(t.howToRecognise)
-                        .font(.footnote)
-                        .foregroundStyle(Brand.ink)
-                        .multilineTextAlignment(.leading)
-                        .lineLimit(2)
-                        .truncationMode(.tail)
-                        .fixedSize(horizontal: false, vertical: true)
-                } else if t.precision == .approximate {
+                // What tells it apart is on the compare screen, a tap away.
+                if t.precision == .approximate {
                     // The metres above are measured from a pin that only ever
                     // claimed the park, and without this line they read as a
                     // precision we do not have. Same rule as the warning

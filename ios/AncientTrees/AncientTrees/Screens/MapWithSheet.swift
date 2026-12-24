@@ -61,7 +61,9 @@ struct MapWithSheet<Map: View, Header: View, Content: View, Floating: View>: Vie
     var body: some View {
         ZStack(alignment: .top) {
             map
-                .ignoresSafeArea(edges: [.top, .horizontal])
+                // To the very foot: a tapped tree's card floats, and the map
+                // shows around it and the tab bar (TreePlaceSheet).
+                .ignoresSafeArea()
                 .offset(y: parallax)
                 .animation(.spring(duration: 0.28), value: height)
                 // The map is told how much of it the sheet is covering, so its

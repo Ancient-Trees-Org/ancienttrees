@@ -81,6 +81,20 @@ def test_a_card_that_hangs_off_the_left_is_still_clipped():
     assert got, got
 
 
+# THE PIN CARD OF 2026-12-23: a square of 96 beside the words. The Transplanted Olive's
+# wide photograph measured x=-3 while the screenshot showed it inside its square.
+PIN = "Button, 0x6, {{16.0, 476.0}, {343.0, 112.0}}, identifier: 'place-card'"
+
+
+def test_the_pin_cards_square_crops_its_wide_photo():
+    assert not clipped(PIN, "  Image, 0x7, {{-3.0, 484.0}, {150.0, 96.0}}")
+
+
+def test_a_pin_card_photo_off_its_square_is_still_clipped():
+    assert clipped(PIN, "  Image, 0x7, {{-20.0, 484.0}, {150.0, 96.0}}")
+    assert clipped(PIN, "  Image, 0x7, {{-3.0, 470.0}, {150.0, 140.0}}")
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):

@@ -13,6 +13,15 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-24 session, overnight: adding a tree, the pin card and the mail line, on both phones
+
+- **Adding a tree, new from the question to the thank-you** (Hidde: "veel beter de boom toevoeg flow"). The title asks what you can answer, a tree of ours is only compared on a tap and never picked by it, every field stands on the page in its own shape and is typed there, and Save ends on a picture to share. The saved page lists what is missing, one line each. References and his words: CONVENTIONS.md "Adding a tree", "Which one is it".
+- **A tapped pin opens AllTrails' small card**, his choice from three designs. It starts at the top, so the title no longer jumps. The bookmark's button was only as big as its drawing (there and on the tree page of the iPhone); it answers in 56 by 56 now. A tap between two pins opens the nearest: your own tree could open its neighbour.
+- **The mail question on the first screen is AllTrails' small row** instead of a switch, one line in eight languages.
+- **The words that go public say so again**: "Shows on the tree's page with your profile name" had gone from the new page; back on both phones.
+- **iPhone, full release check: 26 of 26** (out/release-check/2026-12-23-2205-ios, notes.md). First pass 24. Both failures were the measurement: PlaceOpensHalfwayWalk looked for a list row that is not drawn yet on an iPhone SE (with the app's rule taken out it still fails), and appfit read a photograph cropped by the new card as off the screen. No app code changed after the build that was checked; that build is on Hidde's phone. Not uploaded: his.
+- **Android: the same, for its next build**, not a full release check. Also there: the photograph you just saved stood grey until the network gave it back; it stays now. 334 unit tests, every walk and the buttons on seven changed screens pass on the small emulator. Found on the way: an empty profile opens itself after half a second, and the arrow back to the map, tapped in that moment, was undone; the arrow wins now.
+
 ## 2026-12-24 night run, fourth attempt of the window: nothing workable
 
 No claims standing, 0 READY leads, nothing awaiting a writer that is not a stale file or a duplicate of a live tree (passcheck --pending shows only "already published" or id/pin collisions), own research paused, enrich says nothing to do. Shipped nothing. Left for a session: iOS app schedule failures (3 in a row), 5 unmerged branches, stale data/research/*-verified.json files to delete.
@@ -161,7 +170,7 @@ Hidde: "ik zag best veel rare copy op de website", then "Zet maar live" on the l
 - **Both tabs of the profile explain themselves** until they hold their first tree: Collected as it was, Want to visit new (three other trees near you, the bookmark on the middle one, "Save the trees you want to visit", Find trees near you). Before, one saved tree took the picture away and left a grey line. iPhone and Android, eight languages. The website still has its ghost row.
 - **A city or a country opens the list halfway, always** (Hidde: "dan heb je helemaal niet door dat je naar dat land springt"), from a tree page, Discover and search. It reverses 2026-11-04's "raises, never lowers". Test: PlaceOpensHalfwayWalk.
 - **The map stayed in the last place searched**: the locate arrow (and a second tap on Map) flew home but kept "Santa María del Tule" in the field and counted only its trees, so Baarn said "No trees mapped here yet". Going back to yourself now ends the search, as a finger on the map already did. Both phones; same test file.
-- **Sign-in mail: the link first, the code small under it** (his word). In supabase/functions/send-email/index.ts, NOT LIVE until the function is deployed. Counted since 12-14: of 183 people who asked for a mail 176 got in, 124 with the code and 52 with the link, so both stay.
+- **Sign-in mail: the link first, the code small under it** (his word). In supabase/functions/send-email/index.ts, LIVE since 2026-12-23, about 14:27 (deployed in the dashboard on his word; the version before it is 36b6640a1). Counted since 12-14: of 183 people who asked for a mail 176 got in, 124 with the code and 52 with the link, so both stay.
 - **The bookmark he had not made** came with the account: his +2 address dates from 2026-09-25, not from today. No event of today saved a tree, and the row is gone since he took it off, so what put it there is not proven. The account is in data/our-accounts.json.
 
 ## 2026-12-23 session: deleting your own photograph takes the public copy too

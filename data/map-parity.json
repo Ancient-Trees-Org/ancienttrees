@@ -2,13 +2,22 @@
  "_about": "Every way the maps differ between website, iPhone and Android, and what is owed. scripts/mapparity.py refuses a push that changes one platform's map without touching this file; qa check_map_parity_ledger() holds its shape. status: open (a platform owes the change), one-sided (different on purpose, with why), done. Hidde, 2026-11-20: \"niet alles moet hetzelfde maar als het kan wel\".",
  "rows": [
   {
-    "what": "A city, a country, a state or any place picked opens the list at its middle stop, also from a full list; the locate arrow ends the search, so the field and the list are about where you are",
-    "since": "2026-12-23",
-    "web": "the phone page opens a city on its own page with the map in view",
-    "ios": "MapTab.swift, take of a search hit",
-    "android": "MapTab.kt take()",
-    "status": "done",
-    "why": "Hidde: under a full list the jump could not be seen"
+   "what": "A tap between two pins opens the nearest, and your own tree's pin opens the same card with your photograph",
+   "since": "2026-12-23",
+   "web": "nothing to do: a pin is an element of its own there, so the one under the finger answers",
+   "ios": "TreeMap.swift nearest(); TreePlaceHeader ownPhoto",
+   "android": "TreeMapView.kt mineAt; MapTab.kt ownOf",
+   "status": "done",
+   "why": "Tapping your own tree could open its neighbour"
+  },
+  {
+   "what": "A city, a country, a state or any place picked opens the list at its middle stop, also from a full list; the locate arrow ends the search, so the field and the list are about where you are",
+   "since": "2026-12-23",
+   "web": "the phone page opens a city on its own page with the map in view",
+   "ios": "MapTab.swift, take of a search hit",
+   "android": "MapTab.kt take()",
+   "status": "done",
+   "why": "Hidde: under a full list the jump could not be seen"
   },
   {
    "what": "The map tells the notification question that the tree page over it went down, so a new account is asked after its first tree",
@@ -99,8 +108,8 @@
    "what": "A tapped tree's card header at the largest text: the name wraps to three lines and the species to two, instead of being cut between the share and close circles",
    "since": "2026-11-30",
    "web": "map-card-js.ts: the card's title is ordinary wrapping text in a card that grows, so nothing is cut; nothing owed",
-   "ios": "TreePlaceSheet.swift TreePlaceHeader: lineLimit 3 and 2, the header stops growing at accessibility2",
-   "android": "MapTab.kt TreePlaceHeader: maxLines 3 and 2, centred",
+   "ios": "TreePlaceSheet.swift TreePlaceHeader: lineLimit 3, 5 at accessibility sizes; stops growing at accessibility1",
+   "android": "MapTab.kt TreePlaceHeader: three lines, from the top",
    "status": "done",
    "owed": ""
   },
@@ -225,10 +234,10 @@
    "what": "A tapped pin's card",
    "since": "2026-10-24",
    "web": "Airbnb's card floats on the map (map-card-js.ts): beside the pin, or above or below it where the map is too narrow for either side (2026-11-20), never over its own pin; its photograph loads at once",
-   "ios": "the tree's own card rises in the sheet (Apple Maps)",
-   "android": "as iOS",
+   "ios": "AllTrails' small card floats over the map (TreePlaceSheet.swift, 2026-12-23): photograph left, words from the top, cross over bookmark at 56 each",
+   "android": "as iOS (MapTab.kt TreePlaceHeader)",
    "status": "one-sided",
-   "why": "Hidde chose both, CONVENTIONS.md \"Tapping a pin on a map that has a list in a sheet\" (2026-10-19, 2026-10-24)"
+   "why": "Hidde chose both, CONVENTIONS.md \"Tapping a pin on a map that has a list in a sheet\" (2026-10-24, 2026-12-23)"
   },
   {
    "what": "A tree chosen at launch (-select) while it is a dot",

@@ -472,7 +472,8 @@ class MyTrees(private val account: Account) {
         if (!account.standIn) return
         demoSeeded = true
         all = listOf(OwnSighting(id = d.id, treeId = null, name = d.name, lat = d.lat, lng = d.lng, date = System.currentTimeMillis(),
-            note = d.note, species = d.species, age = d.age, girthCm = d.girthCm)) + all
+            note = d.note, species = d.species, age = d.age, girthCm = d.girthCm,
+            photo = if ((d.jpeg?.size ?: 0) > 1) "demo/${d.id}.jpg" else null)) + all
         version++
     }
 

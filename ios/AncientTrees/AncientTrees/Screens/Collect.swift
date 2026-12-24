@@ -309,16 +309,17 @@ struct CollectView: View {
             // A tapped pin takes the sheet, as on the Map tab
             // (TreePlaceSheet.swift).
             if let t = selectedTree {
-                TreePlaceHeader(tree: t, onClose: { selectedTree = nil })
+                TreePlaceHeader(tree: t,
+                                ownPhoto: mine(for: t).flatMap { sightings.thumbnail($0, maxPixel: 900) },
+                                isOwn: mine(for: t) != nil,
+                                onOpen: { openPlace(t) },
+                                onClose: { selectedTree = nil })
             } else {
                 sheetHeader
             }
         } content: {
-            if let t = selectedTree {
-                TreePlaceBody(tree: t,
-                                  ownPhoto: mine(for: t).flatMap { sightings.thumbnail($0, maxPixel: 900) },
-                                  isOwn: mine(for: t) != nil,
-                                  onOpen: { openPlace(t) })
+            if selectedTree != nil {
+                TreePlaceBody()
             } else {
                 sheetBody
             }

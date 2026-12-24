@@ -661,15 +661,7 @@ fun CollectSheet(
                     shot = shot,
                     query = query,
                     onQuery = { query = it },
-                    onPick = { t ->
-                        if (CollectRules.isFar(here.lat, here.lng, t)) {
-                            stage = Stage.Compare(t.id)
-                        } else {
-                            val image = shot
-                            val h = at
-                            if (image != null && h != null) claim(t, image, h)
-                        }
-                    },
+                    // A tap compares, it never picks (CollectSheet.swift; Hidde, 2026-12-23).
                     onCompare = { stage = Stage.Compare(it.id) },
                     onNew = { startDraft() },
                     onNotSure = { notSure() },
@@ -932,9 +924,11 @@ private fun PlaceStep(
  * own photograph as a wide strip with its own label, never a tile like the trees,
  * so it is something to compare with and not a fourth choice (it matters most for a
  * photo from your library, taken days before); the search always; and the foot
- * always in reach: green "Add new tree", and while one of ours stands within 80 m
+ * always in reach: the green answer to the title (a new one), and while one of ours stands within 80 m
  * the quiet "I'm not sure which", which goes on to the tree page instead of ending.
- * Within 80 m the list leads ("Which one is it?"); further, "A new tree?".
+ * Within 80 m the list leads ("Is it one of these?"); further, "A new tree?" under your
+ * own photograph, and ours wait behind one grey line (CollectSheet.swift showOurs; Hidde,
+ * 2026-12-23: three of ours under a photograph drew the tap, and one tap picked one).
  */
 @Composable
 private fun IdentifyStep(
@@ -950,7 +944,6 @@ private fun IdentifyStep(
     shot: ByteArray?,
     query: String,
     onQuery: (String) -> Unit,
-    onPick: (Tree) -> Unit,
     onCompare: (Tree) -> Unit,
     onNew: () -> Unit,
     onNotSure: () -> Unit,
@@ -961,6 +954,9 @@ private fun IdentifyStep(
     // The list the screen talks about is the one near you, never search results.
     val near = if (nothingNear) emptyList() else shortlist
     val leads = CollectRules.listLeads(here.lat, here.lng, near)
+    var showOurs by remember { mutableStateOf(false) }
+    val yoursLead = candidates.isEmpty() && ownNear.isNotEmpty()
+    val nearCount = if (candidates.isEmpty()) ownNear.size else near.size
     val intro = when {
         candidates.isEmpty() && ownNear.isNotEmpty() -> stringResource(R.string.cf_blurb_yours)
         leads && near.size == 1 -> stringResource(R.string.cf_near_one,
@@ -982,7 +978,7 @@ private fun IdentifyStep(
             modifier = Modifier.fillMaxWidth().padding(start = 20.dp, end = 10.dp, top = 11.dp),
         ) {
             Text(
-                stringResource(if (leads || (candidates.isEmpty() && ownNear.isNotEmpty())) R.string.cf_which else R.string.cf_new_tree_q),
+                stringResource(if (!leads && !yoursLead) R.string.cf_new_tree_q else if (nearCount == 1) R.string.cf_is_it_one else R.string.cf_is_it_these),
                 fontFamily = BrandFace, fontWeight = FontWeight.ExtraBold, fontSize = 26.sp, lineHeight = 30.sp,
                 color = brand.ink, modifier = Modifier.weight(1f),
             )
@@ -999,7 +995,7 @@ private fun IdentifyStep(
         ) {
             val photo = remember(shot) { shot?.takeIf { it.size > 1 }?.let { android.graphics.BitmapFactory.decodeByteArray(it, 0, it.size) } }
             if (photo != null) {
-                Box(Modifier.fillMaxWidth().height(128.dp).clip(RoundedCornerShape(16.dp)).testTag("collect-your-photo")) {
+                Box(Modifier.fillMaxWidth().height(if (leads) 128.dp else 300.dp).clip(RoundedCornerShape(16.dp)).testTag("collect-your-photo")) {
                     androidx.compose.foundation.Image(
                         photo.asImageBitmap(), null,
                         contentScale = androidx.compose.ui.layout.ContentScale.Crop, modifier = Modifier.fillMaxSize(),
@@ -1024,7 +1020,16 @@ private fun IdentifyStep(
                     OwnRow(s, here, mine, Modifier.clickable(role = Role.Button) { onYours(s) }.testTag("collect-yours-$i"))
                 }
             }
-            run {
+            if (!leads && !showOurs) {
+                Column(Modifier.fillMaxWidth().clickable(role = Role.Button) { showOurs = true }.testTag("collect-one-of-ours")) {
+                    HorizontalDivider(color = brand.hairline)
+                    Row(Modifier.fillMaxWidth().heightIn(min = 52.dp), verticalAlignment = Alignment.CenterVertically) {
+                        Text(stringResource(R.string.cf_or_ours), fontSize = 16.sp, color = brand.inkSoft, modifier = Modifier.weight(1f))
+                        Icon(Sym.KeyboardArrowDown, null, tint = brand.inkSoft, modifier = Modifier.size(22.dp))
+                    }
+                    HorizontalDivider(color = brand.hairline)
+                }
+            } else {
                 Row(
                     verticalAlignment = Alignment.CenterVertically,
                     modifier = Modifier
@@ -1056,13 +1061,13 @@ private fun IdentifyStep(
                 }
             }
             val compass = stringArrayResource(R.array.cf_compass)
-            if (!leads && candidates.isNotEmpty() && query.isBlank()) {
+            if (!leads && showOurs && candidates.isNotEmpty() && query.isBlank()) {
                 Text(stringResource(R.string.cf_or_ours), fontSize = 13.sp, fontWeight = FontWeight.SemiBold, color = brand.inkSoft,
                     modifier = Modifier.padding(top = 4.dp))
             }
-            candidates.forEachIndexed { i, t ->
+            if (leads || showOurs) candidates.forEachIndexed { i, t ->
                 Box {
-                    CandidateRow(t, here, located, compass, Modifier.clickable(role = Role.Button) { onPick(t) }.testTag("collect-candidate-$i"))
+                    CandidateRow(t, here, located, compass, Modifier.clickable(role = Role.Button) { onCompare(t) }.testTag("collect-candidate-$i"))
                     val label = stringResource(R.string.cf_compare_named, t.shownName)
                     Box(
                         contentAlignment = Alignment.Center,
@@ -1084,7 +1089,10 @@ private fun IdentifyStep(
         Column(Modifier.fillMaxWidth().background(brand.ground).navigationBarsPadding()) {
             HorizontalDivider(color = brand.hairline)
             SheetButtonView(
-                SheetButton(stringResource(R.string.cf_add_new), SheetKind.PRIMARY, Sym.Add, action = onNew),
+                SheetButton(
+                    stringResource(if (!leads && !yoursLead) R.string.cf_yes_add else if (nearCount == 1) R.string.cf_no_new else R.string.cf_none_new),
+                    SheetKind.PRIMARY, null, action = onNew,
+                ),
                 Modifier.padding(start = 20.dp, end = 20.dp, top = 14.dp, bottom = if (leads) 0.dp else 16.dp).testTag("collect-none-of-these"),
             )
             if (leads) {
@@ -1158,9 +1166,8 @@ private fun CandidateRow(t: Tree, here: Here, located: Boolean, compass: Array<S
         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
             Text(t.shownName, fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 16.sp, color = brand.ink)
             Text(candidateLabel(t, here, located, compass), fontSize = 13.sp, color = brand.inkSoft)
-            if (t.howToRecognise.isNotEmpty()) {
-                Text(t.howToRecognise, fontSize = 13.sp, color = brand.ink, maxLines = 2, overflow = TextOverflow.Ellipsis)
-            } else if (t.precision == Precision.APPROXIMATE) {
+            // What tells it apart is on the compare screen, a tap away.
+            if (t.precision == Precision.APPROXIMATE) {
                 Text(stringResource(R.string.cf_rough_row), fontSize = 13.sp, color = brand.inkSoft)
             }
         }

@@ -42,9 +42,14 @@ final class PlaceOpensHalfwayWalk: XCTestCase {
             Thread.sleep(forTimeInterval: 2.5)
             let shot = XCTAttachment(screenshot: XCUIScreen.main.screenshot())
             shot.name = "halfway-\(title)"; shot.lifetime = .keepAlways; add(shot)
-            let card = app.descendants(matching: .any).matching(identifier: "tree-card").firstMatch
+            // The highlights stand first, and on an iPhone SE they fill the half: the rows
+            // under them are not drawn yet (release check, 2026-12-24).
+            let card = app.descendants(matching: .any).matching(NSPredicate(format: "identifier IN {'tree-card', 'highlight-card'}")).firstMatch
             XCTAssertTrue(card.waitForExistence(timeout: 10), "no trees under the \(title)")
-            XCTAssertGreaterThan(card.frame.minY, app.frame.height * 0.45, "the list still covers the map (\(title))")
+            // The line on top of the list says where the list begins, whatever stands under it.
+            let count = app.descendants(matching: .any).matching(identifier: "map-count").firstMatch
+            XCTAssertTrue(count.waitForExistence(timeout: 5), "no count above the \(title)'s list")
+            XCTAssertGreaterThan(count.frame.minY, app.frame.height * 0.45, "the list still covers the map (\(title))")
         }
     }
 }

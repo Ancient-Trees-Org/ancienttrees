@@ -506,7 +506,16 @@ enum SightingSync {
 
     static func publish(_ sighting: Sightings.Sighting, account: Account,
                         sightings: Sightings) async -> URL? {
+        // A TREE SAVED A MOMENT AGO MAY STILL BE ON ITS WAY: a link to a row that
+        // is not there yet opens nothing, so wait for it, and send it if it stuck.
+        for _ in 0..<60 where await MainActor.run(body: { sightings.inFlight[sighting.id] != nil }) {
+            try? await Task.sleep(for: .milliseconds(500))
+        }
         guard let s = await account.freshSession() else { return nil }
+        if await MainActor.run(body: { !landed(sighting.id, in: sightings) }) {
+            await push(session: s, sightings: sightings, sighting: sighting)
+            guard await MainActor.run(body: { landed(sighting.id, in: sightings) }) else { return nil }
+        }
         // The picture first, so a page never exists pointing at a file that is
         // not there. Same order as push(), and for the same reason.
         if let image = sightings.image(sighting), let data = Sightings.downsized(image) {

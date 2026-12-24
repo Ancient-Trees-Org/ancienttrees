@@ -24,7 +24,9 @@ import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.SemanticsMatcher
 import androidx.compose.ui.test.SemanticsNodeInteraction
 import androidx.compose.ui.test.click
+import androidx.compose.ui.test.hasAnyAncestor
 import androidx.compose.ui.test.hasContentDescription
+import androidx.compose.ui.test.hasSetTextAction
 import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.ComposeTestRule
@@ -369,8 +371,9 @@ class FlowWalk {
         Step("tap-the-camera") { tap("tab-collect"); waitFor("signin-sheet") },
     )
 
+    // Beside the Hortus and Wertheimpark, four of ours within 80 m, so the list leads (as the iPhone's walk).
     // WHICH ONE IS IT: compare, come back without committing, pick it, done.
-    @Test fun whichOneIsIt() = walk("which-one-is-it", listOf("-collect", "-collect-identify") + signedIn,
+    @Test fun whichOneIsIt() = walk("which-one-is-it", listOf("-collect", "-collect-identify", "-at=52.3666,4.9084") + signedIn,
         Step("compare-a-candidate") { tap("collect-compare-0") },
         Step("back-to-the-list") { tap("Back to the list") },
         Step("compare-it-again") { tap("collect-compare-0") },
@@ -383,8 +386,18 @@ class FlowWalk {
     @Test fun addATreeDraft() = walk("add-a-tree-draft", listOf("-collect", "-collect-describe") + signedIn,
         Step("try-to-leave") { tap("draft-back") },
         Step("keep-editing") { tap("Keep editing") },
-        Step("save-it") { tap("draft-save") },
-        Step("confirmed") { tap("saved-done") },
+        // Typed on the page itself, and Save straight from the field: the words
+        // still being typed have to be on the tree (2026-12-23).
+        Step("type-the-age") {
+            waitFor("draft-age")
+            rule.onNode(hasSetTextAction() and hasAnyAncestor(hasTestTag("draft-age")), useUnmergedTree = true).performTextInput("150 years")
+        },
+        Step("save-it") { tap("draft-save"); waitFor("saved-share") },
+        Step("confirmed") {
+            tap("saved-done")
+            waitFor("own-age")
+            assertTrue("the age still being typed was lost on Save", exists("150 years"))
+        },
     )
 
     // "Add a new tree" from the list ends on the new tree's draft page, near and far.
@@ -402,6 +415,7 @@ class FlowWalk {
     // A WRONG PIN (Seville, 2026-10-15): the far list offers the closest trees, a tap asks once, it collects.
     @Test fun aTreeWhosePinIsWrong() = walk("a-tree-whose-pin-is-wrong",
         listOf("-collect", "-collect-identify", "-at=37.4260,-6.0080") + signedIn,
+        Step("one-of-ours") { tap("collect-one-of-ours") },
         Step("pick-a-far-tree") { tap("collect-candidate-0") },
         Step("say-it-is-the-one") { tap("collect-this-is-the-one") },
         Step("done") { tap("collect-done") },
@@ -651,7 +665,7 @@ class FlowWalk {
             Step("retake") { tap("camera-retake"); waitFor("camera-shutter") },
             Step("shoot-and-use") {
                 shootAndUse()
-                rule.waitUntil(slow) { listOf("draft-back", "collect-search", "collect-compare-0", "Where does it stand?").any { exists(it) } }
+                rule.waitUntil(slow) { listOf("draft-back", "collect-none-of-these", "Where does it stand?").any { exists(it) } }
             },
         )
     }

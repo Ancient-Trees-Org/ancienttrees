@@ -29,7 +29,7 @@ final class WayBackLook: XCTestCase {
         XCTAssertEqual(app.buttons.matching(identifier: "map-search-field").count, 1, "not one search bar after Back")
 
         // 2. A pin's card up, then the page's back arrow; 3. up again, then a pull down.
-        for way in ["arrow", "pull"] {
+        for way in ["arrow", "pull", "photo"] {
             XCTAssertTrue(openACard(app, map), "no card")
             let card = app.buttons["place-card"]
             let from = card.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.6))
@@ -40,7 +40,7 @@ final class WayBackLook: XCTestCase {
             if way == "arrow" {
                 app.buttons["pin-page-back"].tap()
             } else {
-                let top = app.coordinate(withNormalizedOffset: CGVector(dx: 0.35, dy: 0.55))
+                let top = app.coordinate(withNormalizedOffset: CGVector(dx: 0.35, dy: way == "photo" ? 0.3 : 0.62))
                 top.press(forDuration: 0.05, thenDragTo: top.withOffset(CGVector(dx: 0, dy: 260)),
                           withVelocity: .default, thenHoldForDuration: 0)
             }

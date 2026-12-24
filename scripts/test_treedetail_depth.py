@@ -9,7 +9,7 @@ import unittest
 from pathlib import Path
 
 SRC = Path(__file__).resolve().parent.parent / "ios/AncientTrees/AncientTrees/Screens/TreeDetail.swift"
-SECTIONS = ["header", "mineStatus", "suggestionCard", "factsBlock", "seasonsRow", "yourPhotos",
+SECTIONS = ["header", "mineStatus", "suggestionCard", "ownFacts", "draftFields", "seasonsRow", "yourPhotos",
             "story", "morePhotosRow", "notesSection", "gettingThere", "WorthItView(tree: tree, edit: editRow)",
             "whereNext", "facts", "photographerLine"]
 

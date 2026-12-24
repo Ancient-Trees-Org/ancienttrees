@@ -47,7 +47,6 @@
     <string name="ot_approved_body">Puseste esta árvore no mapa, para que todos a encontrem.</string>
     <!-- Pending: a tree you added that we have not looked at yet (Hidde, 2026-12-14). -->
     <string name="ot_pending">Pendente</string>
-    <string name="ot_pending_body">Se valer um desvio, colocamo-la no mapa para todos.</string>
     <string name="ot_added_next">Se valer um desvio, colocamo-la no mapa para todos. Fica nas tuas árvores de qualquer forma.</string>
     <!-- Only in your trees: looked at, not on the map (Hidde, 2026-12-14). -->
     <string name="ot_only">Só nas tuas árvores</string>
@@ -70,4 +69,5 @@
     <string name="mt_your_photos">As tuas fotos</string>
     <string name="mt_want_title">Guarda as árvores que queres visitar</string>
     <string name="mt_want_body">Toca no marcador de uma árvore e encontra-la aqui.</string>
+    <string name="ot_looking">Nas tuas árvores. Estamos a ver se vai para o mapa.</string>
 </resources>

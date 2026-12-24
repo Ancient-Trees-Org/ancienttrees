@@ -11,6 +11,9 @@
 
 package app.ancienttrees.ui
 
+import androidx.compose.ui.focus.focusRequester
+import androidx.compose.ui.focus.FocusRequester
+import androidx.compose.runtime.LaunchedEffect
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.background
@@ -91,6 +94,8 @@ fun EditTree(
     account: app.ancienttrees.account.Account? = null,
     /** The text went: the page shows its Pending card and the snackbar. */
     onSuggested: () -> Unit = {},
+    /** Opened from one line on your own page: the cursor stands in that field (EditTree.swift startAt). */
+    startAt: EditableField? = null,
 ) {
     val brand = Brand.colors
     val context = LocalContext.current
@@ -116,6 +121,16 @@ fun EditTree(
     var discarding by remember { mutableStateOf(false) }
     var removing by remember { mutableStateOf(false) }
     var addMenu by remember { mutableStateOf(false) }
+    val cursor = remember { FocusRequester() }
+    fun Modifier.at(f: EditableField) = if (f == startAt) focusRequester(cursor) else this
+    if (startAt != null) {
+        val keyboard = androidx.compose.ui.platform.LocalSoftwareKeyboardController.current
+        LaunchedEffect(Unit) {
+            // After the screen has risen; a focus asked for during it is dropped.
+            kotlinx.coroutines.delay(450)
+            runCatching { cursor.requestFocus(); keyboard?.show() }
+        }
+    }
 
     val dirty = name != sighting.name || species != sighting.species.orEmpty() || age != sighting.age.orEmpty() ||
         girth != girthText || note != sighting.note || newStory != null ||
@@ -272,16 +287,16 @@ fun EditTree(
                         {}, stringResource(R.string.et_species), Modifier.fillMaxWidth().testTag("edit-tree-species"),
                         trailingIcon = Sym.ChevronRight, onClick = { choosingSpecies = true },
                     )
-                    FormField(age, { age = it }, stringResource(R.string.et_age), Modifier.fillMaxWidth().testTag("edit-tree-age"),
+                    FormField(age, { age = it }, stringResource(R.string.et_age), Modifier.fillMaxWidth().at(EditableField.AGE).testTag("edit-tree-age"),
                         placeholder = stringResource(R.string.et_age_prompt))
-                    FormField(girth, { girth = it }, stringResource(R.string.et_girth), Modifier.fillMaxWidth().testTag("edit-tree-girth"),
+                    FormField(girth, { girth = it }, stringResource(R.string.et_girth), Modifier.fillMaxWidth().at(EditableField.GIRTH).testTag("edit-tree-girth"),
                         keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
                         placeholder = stringResource(R.string.et_girth_prompt))
                     if (published != null && account != null && published.story.isNotEmpty()) {
                         FormField(story, { story = it }, stringResource(R.string.et_description), Modifier.fillMaxWidth().testTag("edit-tree-description"),
                             singleLine = false, minLines = 4)
                     }
-                    FormField(note, { note = it }, stringResource(R.string.et_special), Modifier.fillMaxWidth().testTag("edit-tree-note"),
+                    FormField(note, { note = it }, stringResource(R.string.et_special), Modifier.fillMaxWidth().at(EditableField.STORY).testTag("edit-tree-note"),
                         singleLine = false, minLines = 4, placeholder = stringResource(R.string.et_special_prompt))
                     Text(stringResource(R.string.et_hint), fontSize = 13.sp, color = brand.inkSoft, modifier = Modifier.padding(horizontal = 2.dp))
                     if (failed) Text(stringResource(R.string.et_failed), fontSize = 13.sp, color = brand.dangerText)

@@ -46,7 +46,6 @@
     <string name="ot_approved_body">あなたがこの木を地図に載せました。誰でも見つけられます。</string>
     <!-- Pending: a tree you added that we have not looked at yet (Hidde, 2026-12-14). -->
     <string name="ot_pending">保留中</string>
-    <string name="ot_pending_body">寄り道する価値があれば、みんなの地図に載せます。</string>
     <string name="ot_added_next">寄り道する価値があれば、みんなの地図に載せます。どちらでも、あなたの木に残ります。</string>
     <!-- Only in your trees: looked at, not on the map (Hidde, 2026-12-14). -->
     <string name="ot_only">あなたの木だけに</string>
@@ -69,4 +68,5 @@
     <string name="mt_your_photos">あなたの写真</string>
     <string name="mt_want_title">行きたい木を保存しよう</string>
     <string name="mt_want_body">木のブックマークをタップすると、ここに表示されます。</string>
+    <string name="ot_looking">あなたの木に追加済み。地図に載せるか確認しています。</string>
 </resources>

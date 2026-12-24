@@ -969,6 +969,52 @@
         }
       }
     },
+    "%@ of our trees stand within %@.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ unserer Bäume stehen im Umkreis von %2$@."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ de nuestros árboles están a menos de %2$@."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ de nos arbres se trouvent à moins de %2$@."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ dei nostri alberi si trovano entro %2$@."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%2$@以内に、掲載している木が%1$@あります。"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ van onze bomen staan binnen %2$@."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ das nossas árvores ficam a menos de %2$@."
+          }
+        }
+      }
+    },
     "%@ old": {
       "localizations": {
         "de": {
@@ -6637,6 +6683,190 @@
         }
       }
     },
+    "In your trees. We're taking a look for the map.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In deinen Bäumen. Wir schauen, ob er auf die Karte kommt."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En tus árboles. Estamos viendo si va al mapa."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dans vos arbres. Nous regardons s'il ira sur la carte."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nei tuoi alberi. Stiamo valutando se metterlo sulla mappa."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "あなたの木に追加済み。地図に載せるか確認しています。"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In je bomen. We kijken of hij op de kaart komt."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nas tuas árvores. Estamos a ver se vai para o mapa."
+          }
+        }
+      }
+    },
+    "Is it one of these?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ist es einer von diesen?"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Es uno de estos?"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Est-ce l'un de ceux-ci ?"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "È uno di questi?"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この中のどれかですか？"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Is het een van deze?"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "É uma destas?"
+          }
+        }
+      }
+    },
+    "Is it this one?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ist es dieser?"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Es este?"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Est-ce celui-ci ?"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "È questo?"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この木ですか？"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Is het deze?"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "É esta?"
+          }
+        }
+      }
+    },
+    "More photos": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Weitere Fotos"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Más fotos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plus de photos"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Altre foto"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ほかの写真"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meer foto's"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mais fotos"
+          }
+        }
+      }
+    },
     "Move and Scale": {
       "localizations": {
         "de": {
@@ -10653,6 +10883,52 @@
         }
       }
     },
+    "In metres": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In Metern"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En metros"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En mètres"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In metri"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "メートルで"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In meters"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Em metros"
+          }
+        }
+      }
+    },
     "In metres, at chest height. One hug is about 1.5 m.": {
       "localizations": {
         "de": {
@@ -13558,6 +13834,52 @@
         }
       }
     },
+    "No, it's a new tree": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nein, es ist ein neuer Baum"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No, es un árbol nuevo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Non, c'est un nouvel arbre"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No, è un albero nuovo"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "いいえ、新しい木です"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nee, het is een nieuwe boom"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não, é uma árvore nova"
+          }
+        }
+      }
+    },
     "No, not worth the trip": {
       "localizations": {
         "de": {
@@ -13922,6 +14244,52 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nenhuma das nossas árvores está marcada perto da tua foto. Estas são as mais próximas no nosso mapa. Se for uma delas, o nosso pin está errado e a tua foto ajuda-nos a corrigi-lo."
+          }
+        }
+      }
+    },
+    "None of these, it's a new tree": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keiner davon, es ist ein neuer"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ninguno, es un árbol nuevo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun, c'est un nouvel arbre"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessuno, è un albero nuovo"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "どれでもない、新しい木です"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geen van deze, het is een nieuwe"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhuma, é uma árvore nova"
           }
         }
       }
@@ -14891,6 +15259,52 @@
           "stringUnit": {
             "state": "translated",
             "value": "Em %@."
+          }
+        }
+      }
+    },
+    "One of our trees stands within %@.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einer unserer Bäume steht im Umkreis von %@."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uno de nuestros árboles está a menos de %@."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'un de nos arbres se trouve à moins de %@."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uno dei nostri alberi si trova entro %@."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@以内に、掲載している木が1本あります。"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Een van onze bomen staat binnen %@."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uma das nossas árvores fica a menos de %@."
           }
         }
       }
@@ -19312,6 +19726,52 @@
           "stringUnit": {
             "state": "translated",
             "value": "Partilhar o teu perfil"
+          }
+        }
+      }
+    },
+    "Share your tree": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deinen Baum teilen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comparte tu árbol"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Partager votre arbre"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Condividi il tuo albero"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "あなたの木をシェア"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deel je boom"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Partilha a tua árvore"
           }
         }
       }
@@ -25487,6 +25947,52 @@
         }
       }
     },
+    "We don't have a tree here yet. Our nearest one is %@ away.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hier haben wir noch keinen Baum. Unser nächster ist %@ entfernt."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aquí todavía no tenemos ningún árbol. El más cercano está a %@."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nous n'avons pas encore d'arbre ici. Le plus proche est à %@."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Qui non abbiamo ancora nessun albero. Il più vicino è a %@."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ここにはまだ木が登録されていません。一番近い木は%@先です。"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hier hebben we nog geen boom. Onze dichtstbijzijnde staat %@ verderop."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ainda não temos nenhuma árvore aqui. A mais próxima fica a %@."
+          }
+        }
+      }
+    },
     "We have no photograph or description of this one and only a rough pin, so we cannot help you be sure.": {
       "localizations": {
         "de": {
@@ -27740,6 +28246,52 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sim, %@ valeu a visita"
+          }
+        }
+      }
+    },
+    "Yes, add this tree": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ja, diesen Baum hinzufügen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sí, añadir este árbol"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oui, ajouter cet arbre"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sì, aggiungi questo albero"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "はい、この木を追加"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ja, voeg deze boom toe"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sim, adicionar esta árvore"
           }
         }
       }
@@ -31873,144 +32425,6 @@
         }
       }
     },
-    "One of our trees stands within %@ of it. Is it the tree below? Or is it a new tree?": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Einer unserer Bäume steht im Umkreis von %@. Ist es der Baum unten? Oder ist es ein neuer Baum?"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Uno de nuestros árboles está a menos de %@. ¿Es el árbol de abajo? ¿O es un árbol nuevo?"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Un de nos arbres se trouve à moins de %@. Est-ce l'arbre ci-dessous ? Ou est-ce un nouvel arbre ?"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Uno dei nostri alberi è entro %@. È l'albero qui sotto? O è un albero nuovo?"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%@以内に登録済みの木が1本あります。下の木ですか？それとも新しい木ですか？"
-          }
-        },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Een van onze bomen staat binnen %@ ervan. Is het de boom hieronder? Of is het een nieuwe boom?"
-          }
-        },
-        "pt": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Uma das nossas árvores fica a menos de %@. É a árvore abaixo? Ou é uma árvore nova?"
-          }
-        }
-      }
-    },
-    "%@ of our trees stand within %@ of it. Is it one of the trees below? Or is it a new tree?": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%1$@ unserer Bäume stehen im Umkreis von %2$@. Ist es einer der Bäume unten? Oder ist es ein neuer Baum?"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%1$@ de nuestros árboles están a menos de %2$@. ¿Es uno de los árboles de abajo? ¿O es un árbol nuevo?"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%1$@ de nos arbres se trouvent à moins de %2$@. Est-ce l'un des arbres ci-dessous ? Ou est-ce un nouvel arbre ?"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%1$@ dei nostri alberi sono entro %2$@. È uno degli alberi qui sotto? O è un albero nuovo?"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%2$@以内に登録済みの木が%1$@本あります。下の木のどれかですか？それとも新しい木ですか？"
-          }
-        },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%1$@ van onze bomen staan binnen %2$@ ervan. Is het een van de bomen hieronder? Of is het een nieuwe boom?"
-          }
-        },
-        "pt": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%1$@ das nossas árvores ficam a menos de %2$@. É uma das árvores abaixo? Ou é uma árvore nova?"
-          }
-        }
-      }
-    },
-    "The nearest tree in our database is %@ from it, so this is probably a new tree.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Der nächste Baum in unserer Datenbank steht %@ entfernt, also ist das wahrscheinlich ein neuer Baum."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "El árbol más cercano de nuestro mapa está a %@, así que seguramente es un árbol nuevo."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "L'arbre le plus proche dans notre base est à %@, donc c'est sans doute un nouvel arbre."
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "L'albero più vicino nel nostro database è a %@, quindi probabilmente è un albero nuovo."
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "登録済みの木で一番近いものは%@離れているため、おそらく新しい木です。"
-          }
-        },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "De dichtstbijzijnde boom in onze database staat %@ ervandaan, dus dit is waarschijnlijk een nieuwe boom."
-          }
-        },
-        "pt": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "A árvore mais próxima na nossa base de dados fica a %@, por isso esta é provavelmente uma árvore nova."
-          }
-        }
-      }
-    },
     "Your photo": {
       "localizations": {
         "de": {
@@ -34121,7 +34535,7 @@
         }
       }
     },
-    "Weekly tree mail and updates": {
+    "Get our weekly tree mail and product updates": {
       "localizations": {
         "de": {
           "stringUnit": {
@@ -34132,37 +34546,37 @@
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Correo semanal de árboles y novedades"
+            "value": "Correo semanal de árboles y otras novedades"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "E-mail hebdomadaire et nouveautés"
+            "value": "Notre e-mail hebdomadaire et les nouveautés"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mail settimanale sugli alberi e novità"
+            "value": "Ricevi la mail settimanale sugli alberi e novità"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "毎週の木のメールと最新情報"
+            "value": "毎週の木のメールと製品のお知らせを受け取る"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wekelijkse boommail en updates"
+            "value": "Ontvang de wekelijkse boommail en updates"
           }
         },
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "Email semanal de árvores e novidades"
+            "value": "Email semanal de árvores e outras novidades"
           }
         }
       }

@@ -100,8 +100,6 @@ import app.ancienttrees.feed.Catalogue
 import app.ancienttrees.feed.CollectRules
 import app.ancienttrees.feed.filterSpecies
 
-private enum class Field { NAME, AGE, GIRTH, STORY }
-
 /**
  * Sightings.girthCm(parsing:), the iPhone's rule exactly: metres as typed
  * ("4.2", "4,2 m"), centimetres when it says cm or the number is 30 or more
@@ -146,24 +144,24 @@ fun DraftTree(
     // while the draft kept Amsterdam, so Save put the tree there. Moving the pin on
     // a draft now moves the draft, as Airbnb's location step does.
     var draft by remember { mutableStateOf(initial) }
-    var name by remember { mutableStateOf(draft.name) }
-    var named by remember { mutableStateOf(false) }
+    // The name we made up is the placeholder; what the reader types over it wins.
+    var madeUp by remember { mutableStateOf(draft.name) }
+    var typed by remember { mutableStateOf("") }
+    val name = app.ancienttrees.account.OwnSighting.oneLine(typed).trim().ifEmpty { madeUp }
     var age by remember { mutableStateOf("") }
-    var girth by remember { mutableStateOf<Int?>(null) }
+    var girth by remember { mutableStateOf("") }
     var species by remember { mutableStateOf("") }
     var story by remember { mutableStateOf("") }
     var extras by remember { mutableStateOf(draft.extras) }
     var extraMonths by remember { mutableStateOf(draft.extras.indices.map { draft.extraMonths.getOrNull(it) }) }
-    var editing by remember { mutableStateOf<Field?>(null) }
     var choosingSpecies by remember { mutableStateOf(false) }
     var confirmingDiscard by remember { mutableStateOf(false) }
-    var removing by remember { mutableStateOf(false) }
     var placing by remember { mutableStateOf(false) }
-    var merging by remember { mutableStateOf(false) }
     var saving by remember { mutableStateOf(false) }
     var saveFailed by remember { mutableStateOf(false) }
     var savedId by remember { mutableStateOf<String?>(null) }
-    var savedName by remember { mutableStateOf<String?>(null) }
+    var justSaved by remember { mutableStateOf(false) }
+    var shareTick by remember { mutableStateOf(0) }
     // "I'M NOT SURE WHICH" (Hidde, 2026-12-01): the same page with the shortlist on
     // top, Send at the foot, and the thank-you after it (Collector.saveUnsure).
     val among = remember(draft.unsureOf, catalogue) { draft.unsureOf.mapNotNull { catalogue.byId[it] } }
@@ -176,19 +174,37 @@ fun DraftTree(
     // SAVED: the same page, now your tree, read from the account.
     val saved = savedId?.let { id -> mine?.takeIf { it.byId(id) != null } }
     if (saved != null) {
-        OwnTree(savedId!!, saved, catalogue, onBack = onDiscard, onCity = { slug, n -> onCity?.invoke(slug, n) })
-        savedName?.let { n ->
-            val done = { savedName = null }
+        // Merge moved here with the menu: a page still being filled in has none (TreeDetail.swift).
+        OwnTree(savedId!!, saved, catalogue, onBack = onDiscard, onCity = { slug, n -> onCity?.invoke(slug, n) },
+            account = account, onMerged = onMerged, shareTick = shareTick)
+        if (justSaved) {
+            // THE CARD TO SHARE, WHERE YOU LAND (TreeDetail.swift; Hidde, 2026-12-23).
+            val country = place?.let { p -> catalogue.trees.firstOrNull { it.citySlug == p.second }?.country }
+            val card by androidx.compose.runtime.produceState<android.graphics.Bitmap?>(null) {
+                value = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) {
+                    runCatching {
+                        ShareCard.render(context, draft.jpeg?.takeIf { it.size > 1 }?.let { BitmapFactory.decodeByteArray(it, 0, it.size) }, name,
+                            place?.let { ShareCard.place(it.first, country) } ?: species.substringBefore("(").trim().ifEmpty { null }, species.ifEmpty { null })
+                    }.getOrNull()
+                }
+            }
             BrandSheet(
-                icon = Sym.VerifiedFill,
-                // The name under the title, not in it: "You added A tree in
-                // Amsterdam" reads wrong. No "with your photograph".
                 title = stringResource(R.string.cf_added_title),
-                message = n,
-                onDismiss = done,
-                buttons = listOf(SheetButton(stringResource(R.string.cf_done), SheetKind.PRIMARY, tag = "saved-done", action = done)),
-                // What happens next (TreeDetail.swift saved-next; Hidde, 2026-12-14).
+                onDismiss = { justSaved = false },
+                buttons = listOf(
+                    SheetButton(stringResource(R.string.cf_share_yours), SheetKind.PRIMARY, Sym.ShareSemibold, tag = "saved-share") { justSaved = false; shareTick++ },
+                    SheetButton(stringResource(R.string.cf_done), SheetKind.QUIET, tag = "saved-done") { justSaved = false },
+                ),
                 extra = {
+                    // Smaller under large text, so Share stays in sight on a short screen.
+                    val tall = if (androidx.compose.ui.platform.LocalDensity.current.fontScale > 1.15f) 220.dp else 330.dp
+                    Box(Modifier.padding(top = 18.dp).height(tall), contentAlignment = Alignment.Center) {
+                        card?.let {
+                            Image(it.asImageBitmap(), null, contentScale = ContentScale.Fit,
+                                modifier = Modifier.height(tall).shadow(10.dp, RoundedCornerShape(18.dp)).clip(RoundedCornerShape(18.dp)).testTag("saved-card"))
+                        }
+                    }
+                    // What happens next (TreeDetail.swift saved-next; Hidde, 2026-12-14).
                     Text(
                         stringResource(R.string.ot_added_next),
                         fontSize = 15.sp,
@@ -204,7 +220,7 @@ fun DraftTree(
 
     fun save() {
         val d = draft.copy(name = name, note = story, species = species.ifEmpty { null }, age = age.ifEmpty { null },
-            girthCm = girth, extras = extras, extraMonths = extraMonths)
+            girthCm = girthCm(girth), extras = extras, extraMonths = extraMonths)
         if (account == null || mine == null) {
             onSave(d, city)
             return
@@ -225,7 +241,14 @@ fun DraftTree(
             if (ok) mine.load(force = true)
             saving = false
             when {
-                ok && mine.byId(d.id) != null -> { savedId = d.id; savedName = d.name }
+                ok && mine.byId(d.id) != null -> {
+                    mine.byId(d.id)?.photo?.let { path ->
+                        kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) {
+                            draft.jpeg?.takeIf { it.size > 1 }?.let { BitmapFactory.decodeByteArray(it, 0, it.size) }
+                        }?.let { keepOwnPhoto(path, it) }
+                    }
+                    savedId = d.id; justSaved = true
+                }
                 ok -> onDiscard()
                 else -> saveFailed = true
             }
@@ -265,136 +288,46 @@ fun DraftTree(
     BackHandler { if (!saving) confirmingDiscard = true }
 
     Box(Modifier.fillMaxSize().background(brand.ground)) {
-        Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState())) {
+        Column(Modifier.fillMaxSize().imePadding().verticalScroll(rememberScrollState())) {
             val bmp = remember(draft.jpeg) {
                 draft.jpeg?.takeIf { it.size > 1 }?.let { BitmapFactory.decodeByteArray(it, 0, it.size) }
             }
-            // heroHeight: the photograph's shape across the page, at most 60 percent of the screen.
+            // Shorter while you add, so every field below it is in view (TreeDetail.swift heroHeight).
             val screen = androidx.compose.ui.platform.LocalConfiguration.current
-            val heroH = remember(bmp, screen) {
-                val w = screen.screenWidthDp.toFloat()
-                val ratio = bmp?.let { it.width.toFloat() / it.height } ?: 1f
-                minOf(w / ratio, screen.screenHeightDp * 0.6f).dp
-            }
+            val heroH = (screen.screenHeightDp * 0.26f).coerceIn(170f, 220f).dp
             Box(Modifier.fillMaxWidth().height(heroH)) {
                 if (bmp != null) {
                     Image(bmp.asImageBitmap(), null, contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize())
                 }
             }
             Column(
-                verticalArrangement = Arrangement.spacedBy(28.dp),
+                verticalArrangement = Arrangement.spacedBy(20.dp),
                 modifier = Modifier.padding(horizontal = 20.dp).padding(top = 20.dp),
             ) {
-                Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                if (unsure) {
                     Text(
-                        if (unsure) stringResource(R.string.cf_unsure_title) else name,
-                        fontFamily = BrandFace,
-                        fontWeight = FontWeight.ExtraBold,
-                        fontSize = 28.sp,
-                        lineHeight = 33.sp,
-                        color = brand.ink,
-                        modifier = if (unsure) Modifier else Modifier.clickable(role = Role.Button) { editing = Field.NAME },
+                        stringResource(R.string.cf_unsure_title),
+                        fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 30.sp, lineHeight = 35.sp, color = brand.ink,
                     )
-                    if (unsure) {
-                        UnsureCard(among)
-                    } else if (place != null) {
-                        // placeLink: the city near it, tappable, or nothing when none is near.
-                        val see = stringResource(R.string.see_every_tree_in, place.first)
-                        Box(Modifier.heightIn(min = 44.dp), contentAlignment = Alignment.CenterStart) {
-                            Text(
-                                place.first,
-                                fontSize = 15.sp,
-                                color = brand.ink,
-                                textDecoration = TextDecoration.Underline,
-                                maxLines = 1,
-                                modifier = if (onCity == null) Modifier else Modifier
-                                    .clickable(role = Role.Button, interactionSource = remember { MutableInteractionSource() }, indication = androidx.compose.foundation.LocalIndication.current) {
-                                        onCity(place.second, place.first)
-                                    }
-                                    .semantics { contentDescription = see }
-                                    .testTag("draft-city"),
-                            )
-                        }
-                    }
-                    Facts(age, girth, species, onAge = { editing = Field.AGE }, onGirth = { editing = Field.GIRTH }, onSpecies = { choosingSpecies = true })
+                    UnsureCard(among)
                 }
-                if (story.isEmpty()) {
-                    Row(
-                        verticalAlignment = Alignment.CenterVertically,
-                        modifier = Modifier.heightIn(min = 44.dp).clickable(role = Role.Button) { editing = Field.STORY },
-                    ) {
-                        Icon(Sym.AddCircle, null, tint = brand.moss, modifier = Modifier.size(18.dp))
-                        Spacer(Modifier.width(5.dp))
-                        Text(stringResource(if (unsure) R.string.cf_tells_apart else R.string.cf_special), fontSize = 15.sp, color = brand.moss)
-                    }
-                } else {
-                    Text(story, fontSize = 17.sp, lineHeight = 22.sp, color = brand.ink, modifier = Modifier.clickable { editing = Field.STORY })
-                }
-                // morePhotosRow: up to three further photographs, the sign among
-                // them, and the Add photo tile with camera or your photos.
-                Column(verticalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.testTag("more-photos")) {
-                    Text(stringResource(R.string.cf_more_photos), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 15.sp, color = brand.ink)
-                    Text(stringResource(R.string.ot_more_photos_body), fontSize = 13.sp, color = brand.inkSoft)
-                    var tileMenu by remember { mutableStateOf(false) }
-                    Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                        for (e in extras) {
-                            val b = remember(e) { BitmapFactory.decodeByteArray(e, 0, e.size) }
-                            if (b != null) {
-                                Image(b.asImageBitmap(), null, contentScale = ContentScale.Crop, modifier = Modifier.size(88.dp).clip(RoundedCornerShape(12.dp)).testTag("draft-extra-photo"))
-                            }
-                        }
-                        if (extras.size < Collector.MAX_EXTRAS) {
-                            Box {
-                                Column(
-                                    Modifier
-                                        .size(88.dp)
-                                        .background(brand.surfaceMuted, RoundedCornerShape(12.dp))
-                                        .clickable(role = Role.Button) { tileMenu = true }
-                                        .testTag("add-extra-photo"),
-                                    horizontalAlignment = Alignment.CenterHorizontally,
-                                    verticalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterVertically),
-                                ) {
-                                    Icon(Sym.Add, null, tint = brand.moss, modifier = Modifier.size(22.dp))
-                                    Text(stringResource(R.string.ot_add_photo), fontSize = 12.sp, fontWeight = FontWeight.SemiBold, color = brand.moss)
-                                }
-                                DropdownMenu(expanded = tileMenu, onDismissRequest = { tileMenu = false }, containerColor = brand.surface) {
-                                    DropdownMenuItem(
-                                        text = { MenuText(stringResource(R.string.collect_camera), brand.ink) },
-                                        leadingIcon = { Icon(Sym.PhotoCamera, null, tint = brand.ink) },
-                                        onClick = {
-                                            tileMenu = false
-                                            runCatching { extraCamera.launch(shotFile) }
-                                        },
-                                    )
-                                    DropdownMenuItem(
-                                        text = { MenuText(stringResource(R.string.cf_choose), brand.ink) },
-                                        leadingIcon = { Icon(Sym.PhotoLibrary, null, tint = brand.ink) },
-                                        onClick = {
-                                            tileMenu = false
-                                            extraLibrary()
-                                        },
-                                    )
-                                }
-                            }
-                        }
-                    }
-                }
-                Spacer(Modifier.height(90.dp))
+                DraftFields(
+                    typed = typed, onTyped = { typed = it }, madeUp = madeUp, unsure = unsure,
+                    species = SpeciesShown.name(species.substringBefore("(").trim()), onSpecies = { choosingSpecies = true },
+                    age = age, onAge = { age = it }, girth = girth, onGirth = { girth = it }, story = story, onStory = { story = it },
+                    photos = remember(bmp, extras) { listOfNotNull(bmp) + extras.mapNotNull { BitmapFactory.decodeByteArray(it, 0, it.size) } },
+                    room = extras.size < Collector.MAX_EXTRAS,
+                    onPin = { placing = true },
+                    onCamera = { runCatching { extraCamera.launch(shotFile) } },
+                    onLibrary = { extraLibrary() },
+                )
+                Spacer(Modifier.height(90.dp).navigationBarsPadding())
             }
         }
 
-        // The back circle, which asks before anything is thrown away, and the
-        // ellipsis menu your saved tree carries: the fields you can fill, then
-        // Remove, last and marked (TreeDetail's mine-menu, drafts included).
-        DraftTopButtons(
-            onBack = { if (!saving) confirmingDiscard = true },
-            onEdit = { editing = it },
-            onSpecies = { choosingSpecies = true },
-            onRemove = { removing = true },
-            onMovePin = { placing = true },
-            onMerge = if (account != null && onMerged != null && !unsure) ({ merging = true }) else null,
-            nameable = !unsure,
-        )
+        // The back circle, which asks before anything is thrown away. No menu: every
+        // field stands on the page (TreeDetail.swift, 2026-12-23).
+        DraftBack { if (!saving) confirmingDiscard = true }
 
         // SAVE, on a tree still being added: the bar at the foot. After it the
         // page stays and this becomes Share (OwnTree above).
@@ -431,102 +364,14 @@ fun DraftTree(
             spanMetres = PinStart.opening(draft.lat, draft.lng, false, PinStart.codes(), catalogue).let { if (it.metres == PinStart.STREET_METRES) 300.0 else it.metres },
             startAt = PinStart.opening(draft.lat, draft.lng, false, PinStart.codes(), catalogue).let { app.ancienttrees.feed.Here(it.lat, it.lng) },
             onPlaced = { lat, lng ->
-                // The name followed the old place ("A tree in Amsterdam"): it follows
-                // the new one too, unless the reader typed a name of their own.
-                if (!named) {
-                    name = minePlace(catalogue, lat, lng)
-                        ?.let { context.getString(R.string.cf_a_tree_at, context.getString(R.string.cf_in_city, it.first)) }
-                        ?: context.getString(R.string.cf_unnamed)
-                }
+                // The name we made up followed the old place ("A tree in Amsterdam"): it
+                // follows the new one too; a name the reader typed stands over it.
+                madeUp = minePlace(catalogue, lat, lng)
+                    ?.let { context.getString(R.string.cf_a_tree_at, context.getString(R.string.cf_in_city, it.first)) }
+                    ?: context.getString(R.string.cf_unnamed)
                 draft = draft.copy(lat = lat, lng = lng, fixNote = "placed on the map by the reader", place = null)
                 placing = false
             },
-        )
-    }
-    // MERGE WITH ANOTHER TREE (TreeDetail.merge): the photographs go to that tree
-    // of ours and it is ticked, instantly; further than 400 m it is also the pin
-    // correction CollectSheet.reportPin sends.
-    if (merging && account != null) {
-        MergeChooser(
-            catalogue = catalogue,
-            lat = draft.lat,
-            lng = draft.lng,
-            onMerge = { t ->
-                scope.launch {
-                    val jpeg = draft.jpeg
-                    val ok = if (jpeg != null) {
-                        Collector.collect(account, t.id, t.name, jpeg, draft.lat, draft.lng, extras, draft.taken,
-                            draft.takenBasis, extraMonths, draft.photoFrom, draft.fixNote)
-                    } else {
-                        Collector.tick(account, t.id)
-                    }
-                    val metres = (Geo.km(draft.lat, draft.lng, t.lat, t.lng) * 1000).toInt()
-                    if (ok && metres > 400) {
-                        Submission.correction(
-                            t.city, t.name,
-                            String.format(java.util.Locale.ROOT, "%.6f, %.6f (%s)", draft.lat, draft.lng, draft.fixNote.ifEmpty { "where the person's own tree stands" }),
-                            "A tree the person added, merged into this one $metres m from the published position. " +
-                                "Our pin was ${if (t.precision == app.ancienttrees.feed.Precision.CONFIRMED) "marked confirmed" else "marked approximate"}.",
-                            t.url, account.fresh()?.accessToken,
-                        )
-                    }
-                    if (ok) onMerged?.invoke(t) else saveFailed = true
-                }
-            },
-            onClose = { merging = false },
-        )
-    }
-    if (removing) {
-        BrandSheet(
-            title = stringResource(R.string.ot_remove_title, name),
-            message = stringResource(R.string.ot_remove_body),
-            onDismiss = { removing = false },
-            buttons = listOf(
-                SheetButton(stringResource(R.string.ot_remove), SheetKind.DESTRUCTIVE) {
-                    removing = false
-                    onDiscard()
-                },
-                SheetButton(stringResource(R.string.ot_keep), SheetKind.SECONDARY) { removing = false },
-            ),
-        )
-    }
-
-    Lingering(editing) { f ->
-        FieldEditor(
-            prompt = stringResource(
-                when (f) {
-                    Field.NAME -> R.string.cf_q_name
-                    Field.AGE -> R.string.cf_q_age
-                    Field.GIRTH -> R.string.cf_q_girth
-                    Field.STORY -> R.string.cf_special
-                },
-            ),
-            // The iPhone's EditField.hint: girth explains the unit; the story says,
-            // where it is typed, that the words go public with the profile name
-            // (Hidde, 2026-11-15; qa check_a_readers_words_go_public_only_after_the_field_said_so).
-            hint = when (f) {
-                Field.GIRTH -> stringResource(R.string.cf_girth_hint)
-                Field.STORY -> stringResource(R.string.ot_story_hint)
-                else -> null
-            },
-            decimal = f == Field.GIRTH,
-            initial = when (f) {
-                Field.NAME -> name
-                Field.AGE -> age
-                Field.GIRTH -> girth?.let { String.format(java.util.Locale.ROOT, "%.1f", it / 100.0) }.orEmpty()
-                Field.STORY -> story
-            },
-            long = f == Field.STORY,
-            onSave = { text ->
-                when (f) {
-                    Field.NAME -> if (text.isNotEmpty()) { name = text; named = true }
-                    Field.AGE -> age = text
-                    Field.GIRTH -> girth = if (text.isEmpty()) null else girthCm(text) ?: girth
-                    Field.STORY -> story = text
-                }
-                editing = null
-            },
-            onCancel = { editing = null },
         )
     }
     if (choosingSpecies) {
@@ -537,10 +382,8 @@ fun DraftTree(
             onPick = { picked ->
                 species = picked
                 // Sightings.fallbackName: "Oak in Nara" the moment a species is known.
-                if (!named) {
-                    val kind = picked.substringBefore("(").trim()
-                    name = draft.place?.let { "$kind $it" } ?: kind
-                }
+                val kind = picked.substringBefore("(").trim()
+                madeUp = draft.place?.let { "$kind $it" } ?: kind
                 choosingSpecies = false
             },
             onClose = { choosingSpecies = false },
@@ -562,65 +405,19 @@ fun DraftTree(
     }
 }
 
-/** OwnTree's top row on a draft: back that asks, and the ⋯ menu (TreeDetail's mine-menu). */
+/** The back circle on a draft, which asks before it leaves. */
 @Composable
 @OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
-private fun DraftTopButtons(
-    onBack: () -> Unit,
-    onEdit: (Field) -> Unit,
-    onSpecies: () -> Unit,
-    onRemove: () -> Unit,
-    onMovePin: () -> Unit,
-    onMerge: (() -> Unit)?,
-    /** "I'm not sure which": no name to change, the shortlist stands for it. */
-    nameable: Boolean = true,
-) {
-    val brand = Brand.colors
-    var menu by remember { mutableStateOf(false) }
-    Row(
-        // At the top of the safe area, as the iPhone's toolbar (BackButton {16, 62}).
-        Modifier.fillMaxWidth().windowInsetsPadding(androidx.compose.foundation.layout.WindowInsets.statusBarsIgnoringVisibility).padding(horizontal = 16.dp).padding(top = TopRow.TOP),
-        verticalAlignment = Alignment.CenterVertically,
-    ) {
-        val back = stringResource(R.string.cf_back)
+private fun DraftBack(onBack: () -> Unit) {
+    val back = stringResource(R.string.cf_back)
+    // At the top of the safe area, as the iPhone's toolbar (BackButton {16, 62}).
+    Box(Modifier.windowInsetsPadding(androidx.compose.foundation.layout.WindowInsets.statusBarsIgnoringVisibility).padding(horizontal = 16.dp).padding(top = TopRow.TOP)) {
         Box(
             Modifier.size(TopRow.SIZE).softDisc()
                 .clickable(role = Role.Button, onClick = onBack).semantics { contentDescription = back }.testTag("draft-back"),
             contentAlignment = Alignment.Center,
         ) {
-            Icon(Sym.ArrowBack, null, tint = brand.moss, modifier = Modifier.size(20.dp))
-        }
-        Spacer(Modifier.weight(1f))
-        val more = stringResource(R.string.ot_more)
-        Box {
-            Box(
-                Modifier.size(TopRow.SIZE).softDisc()
-                    .clickable(role = Role.Button) { menu = true }.semantics { contentDescription = more }.testTag("mine-menu"),
-                contentAlignment = Alignment.Center,
-            ) {
-                Icon(Sym.MoreVert, null, tint = brand.moss, modifier = Modifier.size(22.dp)) // overflow: Android's form
-            }
-            DropdownMenu(expanded = menu, onDismissRequest = { menu = false }, containerColor = brand.surface) {
-                @Composable
-                fun item(label: Int, icon: androidx.compose.ui.graphics.vector.ImageVector, danger: Boolean = false, go: () -> Unit) =
-                    DropdownMenuItem(
-                        text = { MenuText(stringResource(label), if (danger) brand.dangerText else brand.ink) },
-                        leadingIcon = { Icon(icon, null, tint = if (danger) brand.dangerText else brand.ink, modifier = Modifier.size(20.dp)) },
-                        onClick = {
-                            menu = false
-                            go()
-                        },
-                    )
-                if (nameable) item(R.string.ot_change_name, Sym.Edit) { onEdit(Field.NAME) }
-                item(R.string.ot_change_species, Sym.Leaf) { onSpecies() }
-                item(R.string.ot_change_age, Sym.CalendarMonth) { onEdit(Field.AGE) }
-                item(R.string.ot_change_girth, Sym.Straighten) { onEdit(Field.GIRTH) }
-                item(R.string.ot_move_pin, Sym.PinDrop) { onMovePin() }
-                // A draft is neither ours nor folded into ours yet, so it may merge.
-                if (onMerge != null) item(R.string.ot_merge, Sym.Merge) { onMerge() }
-                HorizontalDivider(color = brand.hairline)
-                item(R.string.ot_remove_tree, Sym.Delete, danger = true) { onRemove() }
-            }
+            Icon(Sym.ArrowBack, null, tint = Brand.colors.moss, modifier = Modifier.size(20.dp))
         }
     }
 }
@@ -648,101 +445,6 @@ private fun UnsureCard(among: List<Tree>) {
                 }
                 Spacer(Modifier.width(10.dp))
                 Text(t.shownName, fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 15.sp, color = brand.ink, maxLines = 2)
-            }
-        }
-    }
-}
-
-/** The bordered block, labels on top: Age and Girth side by side, Species under them. */
-@Composable
-private fun Facts(age: String, girth: Int?, species: String, onAge: () -> Unit, onGirth: () -> Unit, onSpecies: () -> Unit) {
-    val brand = Brand.colors
-    Column(
-        Modifier
-            .padding(top = 10.dp)
-            .fillMaxWidth()
-            .border(1.dp, brand.hairline, RoundedCornerShape(14.dp))
-            .padding(horizontal = 16.dp, vertical = 12.dp),
-    ) {
-        Row(Modifier.height(androidx.compose.foundation.layout.IntrinsicSize.Min)) {
-            FactColumn(stringResource(R.string.cf_age), age.ifEmpty { null }, Modifier.weight(1f), onAge)
-            VerticalDivider(color = brand.hairline, modifier = Modifier.padding(horizontal = 12.dp))
-            FactColumn(stringResource(R.string.cf_girth), girth?.let { metres(it) }, Modifier.weight(1f), onGirth)
-        }
-        HorizontalDivider(color = brand.hairline, modifier = Modifier.padding(vertical = 10.dp))
-        FactColumn(stringResource(R.string.cf_species), SpeciesShown.name(species.substringBefore("(").trim()).ifEmpty { null }, Modifier.fillMaxWidth(), onSpecies)
-    }
-}
-
-@Composable
-private fun FactColumn(label: String, value: String?, modifier: Modifier, onClick: () -> Unit) {
-    val brand = Brand.colors
-    Column(modifier.heightIn(min = 44.dp).clickable(role = Role.Button, onClick = onClick), verticalArrangement = Arrangement.spacedBy(2.dp)) {
-        Text(label, fontSize = 13.sp, color = brand.inkSoft)
-        if (value == null) {
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                Icon(Sym.AddCircle, null, tint = brand.moss, modifier = Modifier.size(15.dp))
-                Spacer(Modifier.width(4.dp))
-                Text(stringResource(R.string.cf_add), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 16.sp, color = brand.moss)
-            }
-        } else {
-            Text(value, fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 19.sp, color = brand.ink, maxLines = 2)
-        }
-    }
-}
-
-/**
- * FieldEditor: one sheet for every blank, the same as OwnTree's (the iPhone has one
- * FieldEditor for both): Android's dialog bar, the field itself 4 lines tall for
- * the story so every part of it takes a tap, a decimal keypad for girth, and the
- * keyboard up with the sheet (TreeDetail.swift `.onAppear { focused = true }`).
- */
-@OptIn(ExperimentalMaterial3Api::class)
-@Composable
-private fun FieldEditor(prompt: String, hint: String?, decimal: Boolean, initial: String, long: Boolean, onSave: (String) -> Unit, onCancel: () -> Unit) {
-    val brand = Brand.colors
-    var text by remember { mutableStateOf(initial) }
-    val focus = remember { FocusRequester() }
-    val keyboard = androidx.compose.ui.platform.LocalSoftwareKeyboardController.current
-    LaunchedEffect(Unit) {
-        // A beat for the sheet to attach: on the first frame the keyboard was asked
-        // for and did not come (the age field, test-account walk 2026-11-17).
-        kotlinx.coroutines.delay(150)
-        runCatching { focus.requestFocus(); keyboard?.show() }
-    }
-    AppSheet(onDismissRequest = onCancel, containerColor = brand.ground) {
-        Column(Modifier.fillMaxWidth().padding(bottom = 16.dp).imePadding()) {
-            SheetNavBar(
-                full = false,
-                leading = stringResource(R.string.cancel) to onCancel,
-                title = prompt,
-                trailing = stringResource(R.string.ot_save) to { onSave(text.trim()) },
-            )
-            Column(Modifier.fillMaxWidth().padding(horizontal = 16.dp)) {
-                Spacer(Modifier.height(12.dp))
-                BasicTextField(
-                    value = text,
-                    onValueChange = { text = it },
-                    textStyle = sfStyle(fontSize = 17.sp, color = brand.ink),
-                    cursorBrush = SolidColor(brand.moss),
-                    singleLine = !long,
-                    minLines = if (long) 4 else 1,
-                    keyboardOptions = androidx.compose.foundation.text.KeyboardOptions(
-                        keyboardType = if (decimal) androidx.compose.ui.text.input.KeyboardType.Decimal else androidx.compose.ui.text.input.KeyboardType.Text,
-                    ),
-                    modifier = Modifier.fillMaxWidth().focusRequester(focus),
-                    decorationBox = { inner ->
-                        Box {
-                            if (text.isEmpty()) Text(prompt, fontSize = 17.sp, color = brand.inkSoft.copy(alpha = 0.6f))
-                            inner()
-                        }
-                    },
-                )
-                if (hint != null) {
-                    Spacer(Modifier.height(12.dp))
-                    Text(hint, fontSize = 13.sp, color = brand.inkSoft)
-                }
-                Spacer(Modifier.height(24.dp))
             }
         }
     }

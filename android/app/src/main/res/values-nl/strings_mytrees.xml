@@ -47,7 +47,6 @@
     <string name="ot_approved_body">Je hebt deze boom op de kaart gezet, zodat iedereen hem kan vinden.</string>
     <!-- Pending: a tree you added that we have not looked at yet (Hidde, 2026-12-14). -->
     <string name="ot_pending">In behandeling</string>
-    <string name="ot_pending_body">Is hij een omweg waard, dan zetten we hem voor iedereen op de kaart.</string>
     <string name="ot_added_next">Is hij een omweg waard, dan zetten we hem voor iedereen op de kaart. Hij blijft hoe dan ook bij jouw bomen.</string>
     <!-- Only in your trees: looked at, not on the map (Hidde, 2026-12-14). -->
     <string name="ot_only">Alleen in jouw bomen</string>
@@ -70,4 +69,5 @@
     <string name="mt_your_photos">Je foto\'s</string>
     <string name="mt_want_title">Bewaar de bomen die je wilt bezoeken</string>
     <string name="mt_want_body">Tik op de bladwijzer bij een boom en je vindt hem hier terug.</string>
+    <string name="ot_looking">In je bomen. We kijken of hij op de kaart komt.</string>
 </resources>

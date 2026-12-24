@@ -50,7 +50,6 @@
     <string name="map_the_one_tree">この1本</string>
     <string name="map_all_trees">%1$d本すべて</string>
     <string name="map_no_trees_in_view">表示範囲に木はありません</string>
-    <string name="map_share_tree">%1$sをシェア</string>
     <string name="map_free_to_visit">無料で訪問できる</string>
     <string name="map_back_to_my_location">現在地に戻る</string>
     <string name="map_standing_in_front">いま目の前にいるのは</string>

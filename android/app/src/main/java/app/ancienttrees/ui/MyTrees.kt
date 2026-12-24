@@ -402,11 +402,17 @@ private fun MyTreesInner(
                 if (own != null) actions.openMine(own.id) else actions.openTree(t)
             } },
             halfFits = !signedIn && selected == null,
-            pageClose = { sheet.height = SheetHeight.HALF },
+            // Back to the map wins: the empty page's own rise, waiting its half second,
+            // brought the page straight back (ButtonWalk, 2026-12-24).
+            pageClose = { missionRaised = true; sheet.height = SheetHeight.HALF },
             header = {
                 val t = selected
                 if (t != null) {
-                    TreePlaceHeader(t, onShare = {}, onClose = { selected = null })
+                    val own = ownAsTrees[t.id]
+                    TreePlaceHeader(
+                        t, onOpen = { if (own != null) actions.openMine(own.id) else actions.openTree(t) },
+                        onClose = { selected = null }, own = own, mine = mine,
+                    )
                 } else {
                     Box(Modifier.padding(horizontal = 20.dp).padding(bottom = 12.dp)) {
                         WhoYouAre(signedIn, email, mine, actions)
@@ -416,8 +422,7 @@ private fun MyTreesInner(
         ) {
             val t = selected
             if (t != null) {
-                val own = ownAsTrees[t.id]
-                TreePlaceBody(t, onOpen = { if (own != null) actions.openMine(own.id) else actions.openTree(t) })
+                TreePlaceBody()
             } else {
                 Column(
                     Modifier.fillMaxWidth().padding(horizontal = 20.dp),
@@ -435,6 +440,7 @@ private fun MyTreesInner(
                         LaunchedEffect(Unit) {
                             if (missionRaised) return@LaunchedEffect
                             kotlinx.coroutines.delay(500)
+                            if (missionRaised) return@LaunchedEffect
                             missionRaised = true
                             if (sheet.height == SheetHeight.HALF) sheet.height = SheetHeight.FULL
                         }
@@ -1102,6 +1108,15 @@ fun OwnPhoto(s: OwnSighting, mine: MyTrees, modifier: Modifier = Modifier, maxSi
         return
     }
     PrivatePhoto(path, mine, modifier, maxSide)
+}
+
+/**
+ * The photograph you just saved, kept for its own page: it was fetched back from the
+ * network after Save, so the page you land on opened grey (2026-12-24). The iPhone
+ * reads its own file.
+ */
+internal fun keepOwnPhoto(path: String, bitmap: Bitmap) {
+    ownPhotos.put("$path@1600", bitmap)
 }
 
 /** Your photograph from the private bucket, with your token, decoded to [maxSide]. */

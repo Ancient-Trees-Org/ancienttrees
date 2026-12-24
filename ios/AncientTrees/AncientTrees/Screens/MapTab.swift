@@ -627,15 +627,20 @@ struct MapTab: View {
                 } else if selected == nil {
                     countStrip
                 } else if let t = selected {
-                    // Apple Maps' place row: share, name, cross. See
-                    // TreePlaceSheet.swift for the measurements.
-                    TreePlaceHeader(tree: t, onClose: closePlace)
+                    // The tree's page, small: TreePlaceSheet.swift.
+                    TreePlaceHeader(tree: t,
+                                    ownPhoto: mine(for: t).flatMap { sightings.thumbnail($0, maxPixel: 900) },
+                                    isOwn: mine(for: t) != nil,
+                                    onOpen: { openPlace(t) },
+                                    onClose: closePlace)
                 }
                 // Invisible on purpose: a marker for testTappingAPinOpensItsTree
                 // to wait on, so it stops sleeping and guessing at when the
                 // pins are actually tappable. See TreeMap.onMapIdle.
                 if mapIdle {
-                    Color.clear.frame(width: 1, height: 1).accessibilityIdentifier("map-idle")
+                    // Nothing high to the layout: its point and the gap above it
+                    // made a tapped tree's card hop once the map was still.
+                    Color.clear.frame(width: 1, height: 1).accessibilityIdentifier("map-idle").padding(.top, -9)
                 }
     }
 
@@ -665,11 +670,8 @@ struct MapTab: View {
                 // sheet instead of scrolling past them. At full height the list
                 // scrolls, and the grabber at the top stays outside the scroll
                 // view so there is always a way back down.
-                if let t = selected {
-                    TreePlaceBody(tree: t,
-                                  ownPhoto: mine(for: t).flatMap { sightings.thumbnail($0, maxPixel: 900) },
-                                  isOwn: mine(for: t) != nil,
-                                  onOpen: { openPlace(t) })
+                if selected != nil {
+                    TreePlaceBody()
                 } else if let d = dropped {
                     DroppedPinBody(spot: d) {
                         // The add flow, its place map opening at the pin.

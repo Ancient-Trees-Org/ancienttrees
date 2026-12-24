@@ -510,9 +510,20 @@ def cropped_by_its_card(el, W):
     photograph in it read as starting at 9.5 against the page's 16, while the
     screenshot showed it sitting exactly in the card.
     """
-    return (el.type == "Image" and el.parent is not None
-            and el.parent.x >= -SAME and el.parent.right <= W + SAME
-            and el.w > el.parent.w)
+    if el.type != "Image" or el.parent is None:
+        return False
+    p = el.parent
+    if p.x < -SAME or p.right > W + SAME:
+        return False
+    # THE PIN CARD'S SQUARE (2026-12-24): 96 wide, 8 inside the card, with the words
+    # beside it, so the parent is the whole card and never narrower than the picture.
+    # A 3:2 photograph reads 150 wide from x=-3 and is seen as the square. Only at
+    # exactly that height and centred on exactly that square; anything else is judged.
+    if (p.ident == "place-card" and abs(el.h - 96) <= 1
+            and abs(el.y - (p.y + 8)) <= 1
+            and abs((el.x + el.w / 2) - (p.x + 8 + 48)) <= 1):
+        return True
+    return el.w > p.w
 
 
 def check(screen, large=False):

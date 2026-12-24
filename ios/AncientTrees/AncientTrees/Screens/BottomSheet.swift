@@ -498,7 +498,11 @@ struct BottomSheet<Header: View, Content: View>: View {
             // leegte tussen menu en de boom kaart"): the header, the content
             // and the same end room the list keeps clear of the floating bar,
             // never taller than half. Until both are measured, the fixed stop.
-            let fitted = headerBottom + contentHeight + barDepth + 8
+            // From SIZES, the header as drawn (no grip row here), never from where
+            // the header's foot stands: that place moves with the sheet, so the
+            // stop chased itself for seconds and rested too low, the species
+            // half under the tab bar (measured 2026-12-23).
+            let fitted = headerHeight + contentHeight + barDepth + 8
             let stop: (SheetHeight) -> CGFloat = { s in
                 // The bar is the grip and the header as drawn, plus a breath.
                 // From the header's own SIZE, never its position: a frame
@@ -510,7 +514,7 @@ struct BottomSheet<Header: View, Content: View>: View {
                 // verder weg toch? we maakte hier airbnb na"). Was 44 + header + 6.
                 if s == .bar, headerHeight > 0 { return (results ? 24 : 44) + headerHeight + (results ? -7 : 6) }
                 if s == .card, cardFits, contentHeight > 0 {
-                    return min(fitted, SheetHeight.half.points(in: visible))
+                    return min(fitted, visible * 0.6)
                 }
                 return s.points(in: visible)
             }
@@ -533,7 +537,8 @@ struct BottomSheet<Header: View, Content: View>: View {
             let fold = results ? pageProgress : 0
             // The grip row: 44 to hold, 24 at a results sheet's bar, where the
             // count sits right under the handle (the bar stop above).
-            let gripRow: CGFloat = results && height == .bar ? 24 : 44
+            // None over a tapped tree: its floating card has no handle.
+            let gripRow: CGFloat = cardFits ? 0 : results && height == .bar ? 24 : 44
             // What sits above the grip as the sheet becomes the page: the
             // status bar, or on a results sheet everything down to the foot of
             // the field floating over it, so the list starts right under it.
@@ -727,7 +732,9 @@ struct BottomSheet<Header: View, Content: View>: View {
                         // The page progress, from the same drawn height, so
                         // every visual that follows it follows the spring.
                         .preference(key: SheetPageProgressKey.self,
-                                    value: max(0, min(1, (drawn.size.height - bottom - halfPts) / max(page - halfPts, 1))))
+                                    // A tapped tree's card never becomes the page, also
+                                    // where it stands past half on a small phone.
+                                    value: cardFits ? 0 : max(0, min(1, (drawn.size.height - bottom - halfPts) / max(page - halfPts, 1))))
                 }
             )
             .overlay {
@@ -746,12 +753,14 @@ struct BottomSheet<Header: View, Content: View>: View {
                 }
             }
             .frame(maxWidth: .infinity)
-            .background(.regularMaterial)
+            // No ground under a tapped tree: its card floats over the map with
+            // a ground, corners and shadow of its own (TreePlaceSheet).
+            .background { if !cardFits { Rectangle().fill(.regularMaterial) } }
             // Solid once it is the page, so nothing shows through where the
             // sheet has become the screen; glass below that, as before.
             .background(Color(.systemBackground).opacity(progress))
-            .clipShape(.rect(topLeadingRadius: 16 * (1 - progress), topTrailingRadius: 16 * (1 - progress)))
-            .shadow(color: .black.opacity(0.12 * (1 - progress)), radius: 10, y: -3)
+            .clipShape(.rect(topLeadingRadius: cardFits ? 0 : 16 * (1 - progress), topTrailingRadius: cardFits ? 0 : 16 * (1 - progress)))
+            .shadow(color: .black.opacity(cardFits ? 0 : 0.12 * (1 - progress)), radius: 10, y: -3)
             .frame(maxHeight: .infinity, alignment: .bottom)
             // simultaneous, not exclusive: the scroll view has to keep working
             // for every gesture this one does not want.

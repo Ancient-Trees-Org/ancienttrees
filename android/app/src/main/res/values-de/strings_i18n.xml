@@ -54,7 +54,6 @@
     <string name="map_the_one_tree">Der eine Baum</string>
     <string name="map_all_trees">Alle %1$d Bäume</string>
     <string name="map_no_trees_in_view">Keine Bäume im Bild</string>
-    <string name="map_share_tree">%1$s teilen</string>
     <string name="map_free_to_visit">Kostenlos zu besuchen</string>
     <string name="map_back_to_my_location">Zurück zu meinem Standort</string>
     <string name="map_standing_in_front">Du stehst vor</string>

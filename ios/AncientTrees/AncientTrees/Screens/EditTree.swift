@@ -32,6 +32,11 @@ struct EditTree: View {
     var published: Tree? = nil
     /// The text went: the page shows its Pending card and the snackbar.
     var onSuggested: () -> Void = {}
+    /// Opened from one line on your own page: the cursor stands in that field.
+    var startAt: Field? = nil
+
+    enum Field: Hashable { case name, age, girth, note }
+    @FocusState private var focus: Field?
 
     @Environment(Sightings.self) private var sightings
     @Environment(Account.self) private var account
@@ -133,6 +138,12 @@ struct EditTree: View {
             story = published?.story ?? ""
             lat = sighting.lat
             lng = sighting.lng
+        }
+        .task {
+            // After the cover has risen; a focus set during it is dropped.
+            guard let startAt else { return }
+            try? await Task.sleep(for: .milliseconds(450))
+            focus = startAt
         }
         .sheet(isPresented: $choosingSpecies) {
             SpeciesChooser(catalogue: catalogue, nearby: nearbySpecies,
@@ -285,6 +296,7 @@ struct EditTree: View {
             VStack(spacing: 0) {
                 field("Name") {
                     TextField("What do you call it?", text: $name)
+                        .focused($focus, equals: .name)
                         .accessibilityIdentifier("edit-tree-name")
                 }
                 Divider().overlay(Brand.hairline)
@@ -304,12 +316,14 @@ struct EditTree: View {
                 Divider().overlay(Brand.hairline)
                 field("Age, roughly") {
                     TextField("How old is it?", text: $age)
+                        .focused($focus, equals: .age)
                         .accessibilityIdentifier("edit-tree-age")
                 }
                 Divider().overlay(Brand.hairline)
                 field("Girth at chest height") {
                     TextField("In metres. One hug is about 1.5 m.", text: $girth)
                         .keyboardType(.decimalPad)
+                        .focused($focus, equals: .girth)
                         .accessibilityIdentifier("edit-tree-girth")
                 }
                 Divider().overlay(Brand.hairline)
@@ -320,6 +334,7 @@ struct EditTree: View {
                 field("What makes it special") {
                     TextField("A story, what you saw, why it is worth the walk", text: $note, axis: .vertical)
                         .lineLimit(4...10)
+                        .focused($focus, equals: .note)
                         .accessibilityIdentifier("edit-tree-note")
                 }
             }

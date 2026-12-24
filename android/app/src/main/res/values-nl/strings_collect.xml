@@ -15,7 +15,6 @@
     <string name="cf_place_reason">Je foto zegt niet waar hij is gemaakt. Zoek een plaats of adres en sleep de kaart tot de pin op de boom staat.</string>
     <string name="cf_tree_is_here">De boom staat hier</string>
     <string name="cf_zoom_to_tree">Zoom in op de boom</string>
-    <string name="cf_which">Welke is het?</string>
     <string name="cf_tap_to_compare">Weet je niet welke? Tik op %1$s om te vergelijken.</string>
     <string name="cf_blurb_yours">Je hebt hier eerder een boom toegevoegd. Is het dezelfde, dan komt je foto erbij.</string>
     <string name="cf_blurb_far">Geen van onze bomen staat vlak bij je foto op de kaart. Dit zijn de dichtstbijzijnde. Is het er een van, dan klopt onze speld niet en helpt je foto ons die te verbeteren.</string>
@@ -23,7 +22,6 @@
     <string name="cf_blurb_rough">Onze speld is bij sommige hiervan ruw, dus we kunnen niet zeggen welke welke is. Kies er een als je het weet, of zeg dat je het niet zeker weet.</string>
     <string name="cf_blurb_device">Je staat tussen bomen die wij op de kaart hebben. Kies de boom op je foto.</string>
     <string name="cf_blurb_photo">Je foto is bij deze bomen gemaakt. Kies de boom die je fotografeerde, of zeg dat het geen van deze is.</string>
-    <string name="cf_add_new">Nieuwe boom toevoegen</string>
     <string name="cf_none_of_these">Het is geen van deze</string>
     <string name="cf_not_sure">Ik weet niet zeker welke</string>
     <string name="cf_work_it_out">We zoeken het uit aan de hand van je foto</string>
@@ -63,13 +61,6 @@
     <string name="cf_age">Leeftijd</string>
     <string name="cf_girth">Omtrek</string>
     <string name="cf_species">Soort</string>
-    <string name="cf_add">Toevoegen</string>
-    <string name="cf_special">Wat maakt deze boom bijzonder?</string>
-    <string name="cf_more_photos">Meer foto\'s</string>
-    <string name="cf_q_name">Hoe noem jij hem?</string>
-    <string name="cf_q_age">Hoe oud is hij ongeveer?</string>
-    <string name="cf_q_girth">Hoe dik is de stam rondom?</string>
-    <string name="cf_girth_hint">In meters, op borsthoogte. Eén omhelzing is ongeveer 1,5 m.</string>
     <string name="cf_cancel">Annuleer</string>
     <string name="cf_save">Bewaar</string>
     <string name="cf_kind_q">Wat voor boom is het?</string>
@@ -98,9 +89,9 @@
     <!-- Which one is it?, redesigned (Hidde, 2026-12-01). -->
     <string name="cf_new_tree_q">Een nieuwe boom?</string>
     <string name="cf_your_photo">Jouw foto</string>
-    <string name="cf_near_one">Eén van onze bomen staat binnen %1$s ervan. Is het de boom hieronder? Of is het een nieuwe boom?</string>
-    <string name="cf_near_many">%1$s van onze bomen staan binnen %2$s ervan. Is het een van de bomen hieronder? Of is het een nieuwe boom?</string>
-    <string name="cf_far_intro">De dichtstbijzijnde boom in onze database staat %1$s ervandaan, dus dit is waarschijnlijk een nieuwe boom.</string>
+    <string name="cf_near_one">Een van onze bomen staat binnen %1$s.</string>
+    <string name="cf_near_many">%1$s van onze bomen staan binnen %2$s.</string>
+    <string name="cf_far_intro">Hier hebben we nog geen boom. Onze dichtstbijzijnde staat %1$s verderop.</string>
     <string name="cf_or_ours">Of is het een van de onze?</string>
     <string name="cf_unsure_title">Niet zeker welke</string>
     <string name="cf_unsure_card">Je wist niet zeker welke van deze het is</string>
@@ -111,4 +102,11 @@
     <string name="own_photo_body">Dit lijkt een schermafbeelding. We kunnen alleen foto\'s gebruiken die je zelf hebt gemaakt.</string>
     <string name="own_photo_yes">Ja, zelf gemaakt</string>
     <string name="own_photo_no">Nee</string>
+    <string name="cf_is_it_one">Is het deze?</string>
+    <string name="cf_is_it_these">Is het een van deze?</string>
+    <string name="cf_yes_add">Ja, voeg deze boom toe</string>
+    <string name="cf_no_new">Nee, het is een nieuwe boom</string>
+    <string name="cf_none_new">Geen van deze, het is een nieuwe</string>
+    <string name="cf_in_metres">In meters</string>
+    <string name="cf_share_yours">Deel je boom</string>
 </resources>

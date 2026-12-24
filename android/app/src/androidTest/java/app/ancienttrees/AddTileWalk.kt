@@ -26,10 +26,12 @@ import org.junit.runner.RunWith
 class AddTileWalk {
     @get:Rule val rule = createEmptyComposeRule()
 
+    // THE LIST AT FULL HEIGHT (2026-12-24): at half, on a small phone, the tile's middle
+    // stands behind the tab bar while the page opens, and the tap opened the Feed.
     private fun myTrees(collected: String, then: () -> Unit) {
         val context = ApplicationProvider.getApplicationContext<Context>()
         val intent = Intent(context, MainActivity::class.java)
-            .putExtra("args", arrayOf("-no-cover", "-no-wall", "-signed-in", "-tab=2", "-at=51.5072,-0.1276", "-collected=$collected"))
+            .putExtra("args", arrayOf("-no-cover", "-no-wall", "-signed-in", "-tab=2", "-sheet=full", "-at=51.5072,-0.1276", "-collected=$collected"))
         ActivityScenario.launch<MainActivity>(intent).use { then() }
     }
 

@@ -15,7 +15,6 @@
     <string name="cf_place_reason">A tua foto não diz onde foi tirada, por isso procura um local ou uma morada e arrasta o mapa até o pin ficar na árvore.</string>
     <string name="cf_tree_is_here">A árvore está aqui</string>
     <string name="cf_zoom_to_tree">Aproximar da árvore</string>
-    <string name="cf_which">Qual é?</string>
     <string name="cf_tap_to_compare">Não sabes qual? Toca em %1$s para comparar.</string>
     <string name="cf_blurb_yours">Já adicionaste uma árvore aqui mesmo. Se for a mesma, a tua foto vai com ela.</string>
     <string name="cf_blurb_far">Nenhuma das nossas árvores está marcada perto da tua foto. Estas são as mais próximas no nosso mapa. Se for uma delas, o nosso pin está errado e a tua foto ajuda-nos a corrigi-lo.</string>
@@ -23,7 +22,6 @@
     <string name="cf_blurb_rough">O nosso pin é aproximado em algumas, por isso não conseguimos dizer qual é qual. Escolhe uma se souberes, ou diz que não tens a certeza.</string>
     <string name="cf_blurb_device">Estás entre árvores que mapeamos. Escolhe a da tua foto.</string>
     <string name="cf_blurb_photo">A tua foto foi tirada perto destas árvores. Escolhe a que fotografaste, ou diz que não é nenhuma delas.</string>
-    <string name="cf_add_new">Adicionar árvore nova</string>
     <string name="cf_none_of_these">Não é nenhuma destas</string>
     <string name="cf_not_sure">Não tenho a certeza de qual</string>
     <string name="cf_work_it_out">Vamos descobrir a partir da tua foto</string>
@@ -63,13 +61,6 @@
     <string name="cf_age">Idade</string>
     <string name="cf_girth">Perímetro</string>
     <string name="cf_species">Espécie</string>
-    <string name="cf_add">Adicionar</string>
-    <string name="cf_special">O que torna esta árvore especial?</string>
-    <string name="cf_more_photos">Mais fotos</string>
-    <string name="cf_q_name">Como lhe chamas?</string>
-    <string name="cf_q_age">Que idade tem, mais ou menos?</string>
-    <string name="cf_q_girth">Qual é o perímetro do tronco?</string>
-    <string name="cf_girth_hint">Em metros, à altura do peito. Um abraço são cerca de 1,5 m.</string>
     <string name="cf_cancel">Cancelar</string>
     <string name="cf_save">Guardar</string>
     <string name="cf_kind_q">Que tipo de árvore é?</string>
@@ -98,9 +89,9 @@
     <!-- Which one is it?, redesigned (Hidde, 2026-12-01). -->
     <string name="cf_new_tree_q">Uma árvore nova?</string>
     <string name="cf_your_photo">A tua foto</string>
-    <string name="cf_near_one">Uma das nossas árvores fica a menos de %1$s. É a árvore abaixo? Ou é uma árvore nova?</string>
-    <string name="cf_near_many">%1$s das nossas árvores ficam a menos de %2$s. É uma das árvores abaixo? Ou é uma árvore nova?</string>
-    <string name="cf_far_intro">A árvore mais próxima na nossa base de dados fica a %1$s, por isso esta é provavelmente uma árvore nova.</string>
+    <string name="cf_near_one">Uma das nossas árvores fica a menos de %1$s.</string>
+    <string name="cf_near_many">%1$s das nossas árvores ficam a menos de %2$s.</string>
+    <string name="cf_far_intro">Ainda não temos nenhuma árvore aqui. A mais próxima fica a %1$s.</string>
     <string name="cf_or_ours">Ou é uma das nossas?</string>
     <string name="cf_unsure_title">Não sei qual</string>
     <string name="cf_unsure_card">Não tinhas a certeza de qual destas é</string>
@@ -111,4 +102,11 @@
     <string name="own_photo_body">Parece uma captura de ecrã. Só podemos usar fotos tiradas por ti.</string>
     <string name="own_photo_yes">Sim, fui eu</string>
     <string name="own_photo_no">Não</string>
+    <string name="cf_is_it_one">É esta?</string>
+    <string name="cf_is_it_these">É uma destas?</string>
+    <string name="cf_yes_add">Sim, adicionar esta árvore</string>
+    <string name="cf_no_new">Não, é uma árvore nova</string>
+    <string name="cf_none_new">Nenhuma, é uma árvore nova</string>
+    <string name="cf_in_metres">Em metros</string>
+    <string name="cf_share_yours">Partilha a tua árvore</string>
 </resources>

@@ -108,7 +108,8 @@ class SheetState(initial: SheetHeight) {
 /**
  * [fullInset]: px from the top of the screen where the full sheet stops, for a
  * screen with a field fixed over the top (the map tab's search, Google Maps).
- * [cardFits]: the card stop is exactly as tall as the content (a tapped pin).
+ * [cardFits]: the card stop is exactly as tall as the content (a tapped pin), and the
+ * sheet draws no ground, shadow or grip: the card floats (BottomSheet.swift, 2026-12-23).
  * [barDepth]: the room kept at the end of the list for the floating tab bar.
  */
 @Composable
@@ -191,7 +192,7 @@ fun MapSheet(
             // The fitted card counts from the floating bar's depth, which is measured
             // from the edge already (map-pin's place row within 1 of the iPhone's).
             SheetHeight.CARD ->
-                if (cardFits && contentHeight > 0) minOf(headerBottom + contentHeight + barPx, halfPts)
+                if (cardFits && contentHeight > 0) minOf(headerBottom + contentHeight + barPx, visible * 0.6f)
                 else with(density) { SheetStops.CARD.toPx() } + homeLift
             SheetHeight.HALF -> fitHalf
             SheetHeight.FULL -> page
@@ -344,13 +345,13 @@ fun MapSheet(
         val peekPts = stop(SheetHeight.PEEK)
         val listShown = if (results) ((h - barPts) / maxOf(peekPts - barPts, 1f)).coerceIn(0f, 1f) else 1f
         val lead = if (results) fullInset * fold else top * progress
-        val corner = 16.dp * (1f - progress)
+        val corner = if (cardFits) 0.dp else 16.dp * (1f - progress)
         Column(
             Modifier
                 .align(Alignment.BottomCenter)
                 .fillMaxWidth()
                 .height(with(density) { (h + bottom).toDp() })
-                .shadow(10.dp, RoundedCornerShape(topStart = corner, topEnd = corner), ambientColor = Color.Black.copy(alpha = 0.12f * (1f - progress)), spotColor = Color.Black.copy(alpha = 0.12f * (1f - progress)))
+                .shadow(if (cardFits) 0.dp else 10.dp, RoundedCornerShape(topStart = corner, topEnd = corner), ambientColor = Color.Black.copy(alpha = 0.12f * (1f - progress)), spotColor = Color.Black.copy(alpha = 0.12f * (1f - progress)))
                 // The iPhone's regularMaterial over the map reads as a warm light
                 // grey (#F4F4F2 measured off its shots, 2026-11-10), not white.
                 .background(
@@ -361,7 +362,7 @@ fun MapSheet(
                     // Over the map the iPhone's material. The map's results list becomes the
                     // plain white page at full (build 42); My trees keeps the grey it measures
                     // at full height (#F5F6F5), where its white circles stand out.
-                    androidx.compose.ui.graphics.lerp(
+                    if (cardFits) Color.Transparent else androidx.compose.ui.graphics.lerp(
                         androidx.compose.ui.graphics.lerp(brand.ground, brand.surfaceMuted, 0.8f),
                         brand.ground,
                         if (results) progress else 0f,
@@ -397,7 +398,7 @@ fun MapSheet(
             Box(
                 Modifier
                     .fillMaxWidth()
-                    .height((if (results && state.height == SheetHeight.BAR) 24.dp else 44.dp) * (1f - fold))
+                    .height(if (cardFits) 0.dp else (if (results && state.height == SheetHeight.BAR) 24.dp else 44.dp) * (1f - fold))
                     .graphicsLayer { alpha = 1f - fold; clip = true }
                     .dragHandle({ dragNow(it) }, { settleNow(it) }),
                 contentAlignment = Alignment.TopCenter,
@@ -433,7 +434,7 @@ fun MapSheet(
                     .fillMaxWidth()
                     .dragHandle({ dragNow(it) }, { settleNow(it) })
                     .onSizeChanged {
-                        headerBottom = with(density) { (if (results && state.height == SheetHeight.BAR) 24.dp else 44.dp).toPx() } + it.height
+                        headerBottom = with(density) { (if (cardFits) 0.dp else if (results && state.height == SheetHeight.BAR) 24.dp else 44.dp).toPx() } + it.height
                         // Only while it is whole: the count folds away towards full.
                         if (fold == 0f && it.height > 0) headerHeight = it.height.toFloat()
                     },

@@ -416,7 +416,8 @@ final class Sightings {
         let photoArg = args.first(where: { $0.hasPrefix("-mine-photo=") })?.dropFirst(12)
         let real = photoArg.flatMap { Bundle.main.url(forResource: String($0), withExtension: "jpg") }
             .flatMap { UIImage(contentsOfFile: $0.path) }
-        for (i, name) in [real == nil ? "The oak on my street" : "The camphor by the shrine",
+            ?? photoArg.flatMap { UIImage(contentsOfFile: String($0)) }
+        for (i, name) in [real == nil ? "The oak on my street" : (photoArg?.hasPrefix("/") == true ? "The Beech behind the Station" : "The camphor by the shrine"),
                           "The lime by the water"].enumerated() {
             let made = record(treeId: nil, name: name,
                               note: i == 0 && real != nil
@@ -424,7 +425,7 @@ final class Sightings {
                               lat: lat + 0.004 * Double(i + 1), lng: lng + 0.006 * Double(i + 1),
                               image: i == 0 ? (real ?? Self.stand_in(i)) : Self.stand_in(i))
             if i == 0, real != nil {
-                update(made.id, species: "Camphor Tree", age: "about 800 years", girthCm: 1200)
+                if photoArg?.hasPrefix("/") == true { update(made.id, species: "European Beech", age: "about 150 years", girthCm: 420) } else { update(made.id, species: "Camphor Tree", age: "about 800 years", girthCm: 1200) }
             }
             // A FIXED id, so -open=mine: can address one. A tree of yours was
             // the last screen in this app no launch argument could open, which
@@ -1517,4 +1518,12 @@ final class Sightings {
         orphanPhotos = files.filter { $0.hasSuffix(".jpg") && !known.contains($0) }.sorted()
     }
 
+}
+
+extension Sightings.Sighting {
+    /// A name somebody gave it, not the one we made up from species and place.
+    var hasOwnName: Bool {
+        !name.isEmpty && name != Sightings.unnamed && name != Sightings.fallbackName(species: species, place: place)
+            && name != Sightings.fallbackName(species: nil, place: place)
+    }
 }

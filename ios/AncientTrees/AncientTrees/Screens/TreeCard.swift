@@ -59,8 +59,15 @@ struct TreeCard: View {
     /// raar"; the 190 strip was about 2:1 on a phone and cut a tall tree in
     /// half). Google Maps' place photo is about 3:2, AllTrails' card 4:3.
     var photoRatio: CGFloat? = nil
+    /// Only the photograph, edge to edge at this height: the top of a tapped
+    /// pin's sheet (TreePlaceSheet), which has its own corners and buttons.
+    var bareHeight: CGFloat? = nil
 
-    var body: some View {
+    @ViewBuilder var body: some View {
+        if let bareHeight { image.frame(maxWidth: .infinity).frame(height: bareHeight).clipped() } else { card }
+    }
+
+    private var card: some View {
         VStack(alignment: .leading, spacing: 0) {
             ZStack(alignment: .topTrailing) {
                 image
@@ -106,7 +113,7 @@ struct TreeCard: View {
     @ViewBuilder private var image: some View {
         if let own = ownPhoto {
             Color.clear
-                .photoBox(imageHeight, photoRatio)
+                .photoBox(bareHeight ?? imageHeight, photoRatio)
                 .overlay { Image(uiImage: own).resizable().aspectRatio(contentMode: .fill) }
                 .clipped()
                 .accessibilityHidden(true)
@@ -119,7 +126,7 @@ struct TreeCard: View {
             // width its own picture wants, and a card that does that makes the
             // page it sits on wider than the phone.
             Color.clear
-                .photoBox(imageHeight, photoRatio)
+                .photoBox(bareHeight ?? imageHeight, photoRatio)
                 .overlay {
                     TreePhoto(url: url) {
                         placeholder.overlay(ProgressView().tint(.white))
@@ -145,7 +152,7 @@ struct TreeCard: View {
             // CC BY or BY-SA picture with no credit anywhere at all, which is
             // what shipped once before and is the reason this comment exists.
         } else {
-            noPhoto.photoBox(imageHeight, photoRatio)
+            noPhoto.photoBox(bareHeight ?? imageHeight, photoRatio)
         }
     }
 

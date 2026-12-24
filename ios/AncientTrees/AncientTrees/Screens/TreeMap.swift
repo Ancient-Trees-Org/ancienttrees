@@ -421,7 +421,7 @@ struct TreeMap: UIViewRepresentable {
                 // (build 45 pass 3: a pin 1 point inside the card's strip
                 // swung the whole map; Apple Maps nudges it).
                 Self.nudge(map, pin: at, into: Self.openRect(map.bounds.size, top: map.contentInset.top,
-                                                             bottom: map.bounds.height * 0.45))
+                                                             bottom: Self.cardCover(map.bounds.height)))
             }
         } else if selected == nil, context.coordinator.centred != nil {
             // A tree was just let go: say once what is in view now, which
@@ -438,15 +438,18 @@ struct TreeMap: UIViewRepresentable {
 
     // MARK: camera arithmetic
 
+    /// What a tapped tree's card and the tab bar cover from below.
+    nonisolated static func cardCover(_ height: CGFloat) -> CGFloat { min(TreePlaceHeader.cover, height * 0.5) }
+
     /// Whether a chosen tree's pin, at `point` on a map of `size`, is out of
     /// sight: above the controls at the top, past an edge, or in the lower
-    /// 45% the tree's card rises over. 40 points of air on every side. Pure,
+    /// half the tree's card rises over. 40 points of air on every side. Pure,
     /// for the test (TreeMapPinTapTests).
     nonisolated static func pinNeedsMove(_ point: CGPoint, in size: CGSize, topCover: CGFloat) -> Bool {
         let air: CGFloat = 40
         let visible = CGRect(x: air, y: topCover + air,
                              width: max(0, size.width - 2 * air),
-                             height: max(0, size.height * 0.55 - topCover - air))
+                             height: max(0, size.height - cardCover(size.height) - topCover - air))
         return !visible.contains(point)
     }
 
@@ -940,8 +943,18 @@ struct TreeMap: UIViewRepresentable {
             // Yours first: they are drawn on top, so a tap that lands on one
             // meant that one. They were not in this list at all, which is why
             // they could not be opened.
-            let mineHits = map.visibleFeatures(in: box,
-                                               styleLayerIdentifiers: [MapLayers.live(MapLayers.mineLayer, on: style)])
+            // THE NEAREST ONE under the finger, not the first the map names:
+            // with two pins close together a tap on one opened its neighbour
+            // (2026-12-23, seen on two of your own trees 50 points apart).
+            func nearest(_ hits: [any MLNFeature]) -> [any MLNFeature] {
+                let far = hits.map { h -> (any MLNFeature, CGFloat) in
+                    let p = map.convert(h.coordinate, toPointTo: map)
+                    return (h, hypot(p.x - point.x, p.y - point.y))
+                }
+                return far.sorted { $0.1 < $1.1 }.map(\.0)
+            }
+            let mineHits = nearest(map.visibleFeatures(in: box,
+                                                       styleLayerIdentifiers: [MapLayers.live(MapLayers.mineLayer, on: style)]))
             if let hit = mineHits.first,
                let raw = hit.attribute(forKey: MapLayers.idKey) as? String,
                let id = UUID(uuidString: raw) {
@@ -953,12 +966,12 @@ struct TreeMap: UIViewRepresentable {
             // opens the tree (Hidde, 2026-10-24, the Airbnb way). A symbol
             // MapLibre did not place is not among the visible features, so a
             // tap on its dot reaches the dot layer underneath.
-            let treeHits = map.visibleFeatures(in: box,
+            let treeHits = nearest(map.visibleFeatures(in: box,
                                                styleLayerIdentifiers: [MapLayers.live(MapLayers.treeLayer, on: style),
                                                                        MapLayers.live(MapLayers.spreadLayer, on: style),
                                                                        MapLayers.live(MapLayers.dotLayer, on: style),
                                                                        MapLayers.live(MapLayers.farLayer, on: style),
-                                                                       MapLayers.live(MapLayers.miniLayer, on: style)])
+                                                                       MapLayers.live(MapLayers.miniLayer, on: style)]))
             // One of yours, whether at rest or spread out of a pile.
             if let hit = treeHits.first(where: {
                    let kind = $0.attribute(forKey: MapLayers.kindKey) as? String
@@ -1178,7 +1191,11 @@ struct TreeMap: UIViewRepresentable {
         @MainActor
         func settle(_ map: MLNMapView) {
             guard map.bounds.height > 0 else { return }
-            let coverage = parent.sheetCoverage?.points(in: map.bounds.height) ?? 0
+            // The map runs under the home bar where a sheet lies over it
+            // (MapWithSheet); the sheet counts its own height from above that.
+            let foot = parent.sheetCoverage == nil ? 0 : (map.window?.safeAreaInsets.bottom ?? 0)
+            let mapHeight = map.bounds.height - foot
+            let coverage = parent.sheetCoverage?.points(in: mapHeight) ?? 0
 
             // Keep the recentre control just above the sheet, whatever stop the
             // sheet is at. 12 points of air, and never lower than the old 120 so
@@ -1193,8 +1210,8 @@ struct TreeMap: UIViewRepresentable {
                 // frame. The content inset below deliberately stays on the stop.
                 let coverage = parent.livePoints ?? coverage
                 let place = TreeMap.recentrePlacement(coverage: coverage,
-                                                      mapHeight: map.bounds.height)
-                if abs(lift.constant - place.lift) > 1 { lift.constant = place.lift }
+                                                      mapHeight: mapHeight)
+                if abs(lift.constant - place.lift + foot) > 1 { lift.constant = place.lift - foot }
                 if let view = recentreView, abs(view.alpha - place.alpha) > 0.01 {
                     view.alpha = place.alpha
                     view.isUserInteractionEnabled = place.alpha > 0.05
@@ -1218,7 +1235,7 @@ struct TreeMap: UIViewRepresentable {
             // moved as a layer (MapWithSheet.parallax), and an inset that also
             // grew would re-aim the camera on release, which is the jump that
             // made the drag feel clunky.
-            let bottom = min(coverage, SheetHeight.half.points(in: map.bounds.height))
+            let bottom = min(coverage, SheetHeight.half.points(in: mapHeight)) + foot
             // AND THE TOP (Hidde, 2026-11-04: the United States opened with
             // its north under the search field and chips). The same content
             // inset, measured from the controls floating over the map, so a
@@ -1247,8 +1264,8 @@ struct TreeMap: UIViewRepresentable {
                         let at = map.convert(c, toPointTo: map)
                         if !map.bounds.contains(at) {
                             map.setCenter(c, zoomLevel: map.zoomLevel, animated: true)
-                        } else if TreeMap.pinHidden(at, in: map.bounds.size, top: topCover, bottom: bottom) {
-                            TreeMap.nudge(map, pin: at, into: TreeMap.openRect(map.bounds.size, top: topCover, bottom: bottom))
+                        } else if TreeMap.pinHidden(at, in: map.bounds.size, top: topCover, bottom: max(bottom, TreeMap.cardCover(h))) {
+                            TreeMap.nudge(map, pin: at, into: TreeMap.openRect(map.bounds.size, top: topCover, bottom: max(bottom, TreeMap.cardCover(h))))
                         }
                     }
                 }

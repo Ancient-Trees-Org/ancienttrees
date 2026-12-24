@@ -15,7 +15,6 @@
     <string name="cf_place_reason">写真に撮影場所の情報がありません。場所や住所を検索し、ピンが木の上に来るまで地図を動かしてください。</string>
     <string name="cf_tree_is_here">木はここです</string>
     <string name="cf_zoom_to_tree">木まで拡大する</string>
-    <string name="cf_which">どの木ですか？</string>
     <string name="cf_tap_to_compare">わからない場合は %1$s をタップして比べてください。</string>
     <string name="cf_blurb_yours">以前この場所に木を追加しています。同じ木なら、写真はその木に加わります。</string>
     <string name="cf_blurb_far">写真の近くに登録された木はありません。地図上で最も近い木を表示しています。このどれかなら、私たちのピンがずれているので、あなたの写真が修正の助けになります。</string>
@@ -23,7 +22,6 @@
     <string name="cf_blurb_rough">いくつかはピンがおおよその位置なので、どれがどれかはお伝えできません。わかればひとつ選び、わからなければそう教えてください。</string>
     <string name="cf_blurb_device">地図に載っている木々の中にいます。写真の木を選んでください。</string>
     <string name="cf_blurb_photo">写真はこれらの木の近くで撮影されました。撮った木を選ぶか、どれでもないと教えてください。</string>
-    <string name="cf_add_new">新しい木を追加</string>
     <string name="cf_none_of_these">どれでもない</string>
     <string name="cf_not_sure">どれか分からない</string>
     <string name="cf_work_it_out">写真から私たちが判断します</string>
@@ -63,13 +61,6 @@
     <string name="cf_age">樹齢</string>
     <string name="cf_girth">幹回り</string>
     <string name="cf_species">種類</string>
-    <string name="cf_add">追加</string>
-    <string name="cf_special">この木の特別なところは？</string>
-    <string name="cf_more_photos">その他の写真</string>
-    <string name="cf_q_name">何と呼びますか？</string>
-    <string name="cf_q_age">だいたい何歳ですか？</string>
-    <string name="cf_q_girth">幹回りはどのくらいですか？</string>
-    <string name="cf_girth_hint">メートルで、胸の高さで。ひと抱えは約1.5 mです。</string>
     <string name="cf_cancel">キャンセル</string>
     <string name="cf_save">保存</string>
     <string name="cf_kind_q">どんな木ですか？</string>
@@ -98,9 +89,9 @@
     <!-- Which one is it?, redesigned (Hidde, 2026-12-01). -->
     <string name="cf_new_tree_q">新しい木ですか？</string>
     <string name="cf_your_photo">あなたの写真</string>
-    <string name="cf_near_one">%1$s以内に私たちの木が1本あります。下の木ですか？それとも新しい木ですか？</string>
-    <string name="cf_near_many">%2$s以内に私たちの木が%1$s本あります。下の木のどれかですか？それとも新しい木ですか？</string>
-    <string name="cf_far_intro">データベースで一番近い木は%1$s離れているので、おそらく新しい木です。</string>
+    <string name="cf_near_one">%1$s以内に、掲載している木が1本あります。</string>
+    <string name="cf_near_many">%2$s以内に、掲載している木が%1$sあります。</string>
+    <string name="cf_far_intro">ここにはまだ木が登録されていません。一番近い木は%1$s先です。</string>
     <string name="cf_or_ours">それとも私たちの木ですか？</string>
     <string name="cf_unsure_title">どれか分からない</string>
     <string name="cf_unsure_card">どの木か分からなかった候補</string>
@@ -111,4 +102,11 @@
     <string name="own_photo_body">スクリーンショットのようです。掲載できるのは、ご自身で撮影した写真だけです。</string>
     <string name="own_photo_yes">はい、自分で撮りました</string>
     <string name="own_photo_no">いいえ</string>
+    <string name="cf_is_it_one">この木ですか？</string>
+    <string name="cf_is_it_these">この中のどれかですか？</string>
+    <string name="cf_yes_add">はい、この木を追加</string>
+    <string name="cf_no_new">いいえ、新しい木です</string>
+    <string name="cf_none_new">どれでもない、新しい木です</string>
+    <string name="cf_in_metres">メートルで</string>
+    <string name="cf_share_yours">あなたの木をシェア</string>
 </resources>

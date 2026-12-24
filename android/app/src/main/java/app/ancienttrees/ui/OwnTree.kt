@@ -119,8 +119,10 @@ fun OwnTree(
     account: app.ancienttrees.account.Account? = null,
     /** Merged into one of ours: the tick's haptic and "Trees merged" are the root's. */
     onMerged: ((Tree) -> Unit)? = null,
+    /** A new number shares the tree: "Share your tree" on the sheet after Save (DraftTree). */
+    shareTick: Int = 0,
 ) {
-    PlainText { OwnTreeInner(id, mine, catalogue, onBack, onCity, account, onMerged) }
+    PlainText { OwnTreeInner(id, mine, catalogue, onBack, onCity, account, onMerged, shareTick) }
 }
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -133,6 +135,7 @@ private fun OwnTreeInner(
     onCity: (slug: String, name: String) -> Unit,
     account: app.ancienttrees.account.Account?,
     onMerged: ((Tree) -> Unit)?,
+    shareTick: Int,
 ) {
     val brand = Brand.colors
     val context = LocalContext.current
@@ -153,6 +156,8 @@ private fun OwnTreeInner(
     var placing by remember { mutableStateOf(false) }
     // Edit tree (EditTree.kt), the one screen for everything on a tree you added.
     var editingTree by remember { mutableStateOf(false) }
+    // The field Edit tree opens in, from a line on this page.
+    var editAt by remember { mutableStateOf<EditableField?>(null) }
     var merging by remember { mutableStateOf(false) }
     var preparing by remember { mutableStateOf(false) }
     var shareFailed by remember { mutableStateOf(false) }
@@ -183,6 +188,31 @@ private fun OwnTreeInner(
         val renamed = context.getString(R.string.cf_a_tree_at, context.getString(R.string.cf_in_city, town))
         CollectRules.renameForTown(s.name, madeUp, renamed)?.let { mine.update(s.id, name = it) }
     }
+
+    // The link and the card, for the button at the foot and the sheet after Save (TreeDetail.shareMine).
+    fun share() {
+        if (preparing) return
+        preparing = true
+        scope.launch {
+            val url = mine.publish(s.id)
+            preparing = false
+            if (url == null) {
+                shareFailed = true
+                return@launch
+            }
+            app.ancienttrees.account.Measure.event("share_tapped", mapOf("where" to "your_photo"))
+            // THE CARD BESIDE THE LINK (ShareCard.kt, Strava).
+            ShareCard.send(
+                context, s.photo?.let { path -> mine.photoBytes(path) }, s.name,
+                // minePlaceLine: "Nara, Japan", or the species where nobody could name the place.
+                place = place?.let { p -> ShareCard.place(p.first, catalogue.trees.firstOrNull { it.citySlug == p.second }?.country) }
+                    ?: geocoded?.let { ShareCard.place(it, geocodedCountry) }
+                    ?: s.species?.substringBefore("(")?.trim(),
+                words = url, species = s.species, evenWithout = true,
+            )
+        }
+    }
+    LaunchedEffect(shareTick) { if (shareTick > 0) share() }
 
     BoxWithConstraints(Modifier.fillMaxSize().background(brand.ground)) {
         // heroHeight: the photograph's shape across the page, stopped at 60 percent of
@@ -252,12 +282,11 @@ private fun OwnTreeInner(
                     // Pending (TreeDetail.swift's mine-pending): the reader judge has not
                     // taken your change in yet (scripts/reader_edits.py).
                     if (s.published && OwnSighting.pending(s, catalogue.trees.firstOrNull { it.sid == s.id.lowercase() }?.seen)) MinePending()
-                    OwnFacts(s, onEdit = { editingTree = true }, onSpecies = { editingTree = true })
+                    OwnFacts(s, onEdit = { editAt = it; editingTree = true }, onSpecies = { choosingSpecies = true })
                 }
-                // story: the blank to fill, or the words you wrote.
-                if (s.note.isEmpty()) {
-                    Blank(stringResource(R.string.ot_prompt_story)) { editingTree = true }
-                } else {
+                // story: the words you wrote.
+                // The blank is a line of OwnFacts.
+                if (s.note.isNotEmpty()) {
                     ExpandableText(
                         androidx.compose.ui.text.AnnotatedString(s.note),
                         lines = remember(s.note) { StoryFold.limit(s.note) },
@@ -285,26 +314,7 @@ private fun OwnTreeInner(
             Box(Modifier.fillMaxWidth().height(0.5.dp).background(brand.hairline))
             Row(Modifier.fillMaxWidth().padding(horizontal = 20.dp).padding(top = 10.dp, bottom = 8.dp).navigationBarsPadding()) {
                 BigButton(stringResource(R.string.share_tree), Sym.ShareSemibold, Modifier.weight(1f)) {
-                    if (preparing) return@BigButton
-                    preparing = true
-                    scope.launch {
-                        val url = mine.publish(s.id)
-                        preparing = false
-                        if (url == null) {
-                            shareFailed = true
-                            return@launch
-                        }
-                        app.ancienttrees.account.Measure.event("share_tapped", mapOf("where" to "your_photo"))
-                        // THE CARD BESIDE THE LINK (ShareCard.kt, Strava).
-                        ShareCard.send(
-                            context, s.photo?.let { path -> mine.photoBytes(path) }, s.name,
-                            // minePlaceLine: "Nara, Japan", or the species where nobody could name the place.
-                            place = place?.let { p -> ShareCard.place(p.first, catalogue.trees.firstOrNull { it.citySlug == p.second }?.country) }
-                                ?: geocoded?.let { ShareCard.place(it, geocodedCountry) }
-                                ?: s.species?.substringBefore("(")?.trim(),
-                            words = url, species = s.species, evenWithout = true,
-                        )
-                    }
+                    share()
                 }
             }
         }
@@ -417,7 +427,8 @@ private fun OwnTreeInner(
             sighting = s,
             mine = mine,
             catalogue = catalogue,
-            onClose = { editingTree = false },
+            startAt = editAt,
+            onClose = { editingTree = false; editAt = null },
             onRemove = {
                 // Not the page's scope (ESC-2026-11-28): leaving must not cancel the removal.
                 kotlinx.coroutines.CoroutineScope(kotlinx.coroutines.Dispatchers.Main).launch { mine.remove(s.id) }
@@ -459,19 +470,17 @@ private fun MineStatus() {
     }
 }
 
-/** mine-awaits: a tree you added that we have not looked at yet (Hidde, 2026-12-14). */
+/** mine-awaits: one grey line on a tree we have not looked at yet (Hidde, 2026-12-23). */
 @Composable
 private fun MineAwaits() {
     val brand = Brand.colors
     Row(
-        Modifier.fillMaxWidth().background(brand.gold.copy(alpha = 0.14f), RoundedCornerShape(10.dp)).padding(12.dp).testTag("mine-awaits"),
-        horizontalArrangement = Arrangement.spacedBy(8.dp),
+        Modifier.fillMaxWidth().testTag("mine-awaits"),
+        horizontalArrangement = Arrangement.spacedBy(6.dp),
+        verticalAlignment = Alignment.CenterVertically,
     ) {
-        Icon(Sym.History, null, tint = brand.goldInk, modifier = Modifier.size(20.dp))
-        Column(verticalArrangement = Arrangement.spacedBy(3.dp)) {
-            Text(stringResource(R.string.ot_pending), fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = brand.ink)
-            Text(stringResource(R.string.ot_pending_body), fontSize = 13.sp, color = brand.inkSoft)
-        }
+        Icon(Sym.History, null, tint = brand.inkSoft, modifier = Modifier.size(17.dp))
+        Text(stringResource(R.string.ot_looking), fontSize = 13.sp, color = brand.inkSoft)
     }
 }
 
@@ -507,100 +516,44 @@ private fun MinePending() {
     }
 }
 
-/** factsBlock with your blanks: Age and Girth side by side, Species under them. */
+/**
+ * EVERYTHING YOU CAN ADD, ONE LINE EACH (TreeDetail.swift ownFacts; Hidde, 2026-12-23:
+ * "je zou het veel verder open willen zodat je ziet wat je kan toevoegen"): a tap opens
+ * that one thing, the species list or Edit tree standing in the field.
+ */
 @Composable
 private fun OwnFacts(s: OwnSighting, onEdit: (EditableField) -> Unit, onSpecies: () -> Unit) {
     val brand = Brand.colors
-    val shape = RoundedCornerShape(14.dp)
     val tree = s.asTree()
-    Column(Modifier.fillMaxWidth().clip(shape).background(brand.surface, shape).border(1.dp, brand.hairline, shape)) {
-        Column(Modifier.padding(top = 12.dp, bottom = 4.dp).padding(horizontal = 16.dp)) {
-            Row(Modifier.height(IntrinsicSize.Min)) {
-                Box(Modifier.weight(1f).padding(end = 16.dp)) {
-                    val age = s.age
-                    if (age == null) {
-                        FactColumn(stringResource(R.string.age)) { AddValue(stringResource(R.string.ot_add_age)) { onEdit(EditableField.AGE) } }
-                    } else {
-                        val first = age.split(',', ';', '(').first().trim()
-                        FactColumn(stringResource(R.string.age)) { FactValue(if (first.length > 24) stringResource(R.string.age_see_story) else first) }
-                    }
-                }
-                Box(Modifier.width(1.dp).height(44.dp).background(brand.hairline))
-                Box(Modifier.weight(1f).padding(start = 16.dp)) {
-                    FactColumn(stringResource(R.string.girth)) {
-                        val g = s.girthCm
-                        if (g != null) FactValue(stringResource(R.string.girth_value, metres(g)))
-                        else AddValue(stringResource(R.string.ot_add_girth)) { onEdit(EditableField.GIRTH) }
-                    }
-                }
-            }
-            Column(Modifier.fillMaxWidth()) {
-                Hairline()
-                val addSpecies = stringResource(R.string.ot_add_species)
-                Box(
-                    // TreeDetail.swift speciesColumn: the whole column is one button,
-                    // at least 44, the label and "Add" inside it; with its own 44 under
-                    // the label the card ran 18 taller than the iPhone's.
-                    Modifier.padding(top = 10.dp).let {
-                        if (tree.species.isEmpty()) it.fillMaxWidth().heightIn(min = 44.dp)
-                            .clickable(role = Role.Button, onClick = onSpecies)
-                            .semantics(mergeDescendants = true) { contentDescription = addSpecies }
-                        else it
-                    },
-                ) {
-                    // ON YOUR OWN TREE THIS NAMES THE SPECIES, it does not browse to one.
-                    FactColumn(stringResource(R.string.species)) {
-                        if (tree.species.isEmpty()) {
-                            AddValue(addSpecies, null)
-                        } else {
-                            Text(
-                                tree.shownCommonName,
-                                fontFamily = BrandFace,
-                                fontWeight = FontWeight.Bold,
-                                fontSize = 19.sp,
-                                lineHeight = 23.sp,
-                                color = brand.moss,
-                                maxLines = 2,
-                                modifier = Modifier.clickable(role = Role.Button, onClick = onSpecies),
-                            )
-                        }
-                    }
-                }
+    Column(Modifier.fillMaxWidth().padding(top = 8.dp)) {
+        OwnLine(stringResource(R.string.species), tree.shownCommonName.ifEmpty { null }, "species", onSpecies)
+        OwnLine(stringResource(R.string.age), s.age?.ifEmpty { null }, "age") { onEdit(EditableField.AGE) }
+        OwnLine(stringResource(R.string.girth), s.girthCm?.let { stringResource(R.string.girth_value, metres(it)) }, "girth") { onEdit(EditableField.GIRTH) }
+        if (s.note.isEmpty()) OwnLine(stringResource(R.string.et_special), null, "note") { onEdit(EditableField.STORY) }
+        androidx.compose.material3.HorizontalDivider(color = brand.hairline)
+    }
+}
+
+@Composable
+private fun OwnLine(label: String, value: String?, id: String, onClick: () -> Unit) {
+    val brand = Brand.colors
+    androidx.compose.material3.HorizontalDivider(color = brand.hairline)
+    Row(
+        Modifier.fillMaxWidth().heightIn(min = 54.dp).clickable(role = Role.Button, onClick = onClick).testTag("own-$id"),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(12.dp),
+    ) {
+        Text(label, fontSize = 16.sp, color = brand.ink, modifier = Modifier.weight(1f))
+        if (value != null) {
+            Text(value, fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 16.sp, color = brand.ink, maxLines = 1,
+                overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis, modifier = Modifier.weight(1.4f, fill = false))
+            Icon(Sym.ChevronRight, null, tint = brand.inkSoft, modifier = Modifier.size(20.dp))
+        } else {
+            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+                Icon(Sym.AddBold, null, tint = brand.moss, modifier = Modifier.size(18.dp))
+                Text(stringResource(R.string.ot_add), fontSize = 16.sp, fontWeight = FontWeight.SemiBold, color = brand.moss)
             }
         }
-    }
-}
-
-/** addValue: "Add", never "Add it"; the label above names the field. */
-@Composable
-private fun AddValue(label: String, onClick: (() -> Unit)?) {
-    val brand = Brand.colors
-    Row(
-        // Its own 44 button (age, girth), or, inside a column that is the button
-        // (species: TreeDetail.swift speciesColumn), plain words at their height.
-        if (onClick == null) Modifier else Modifier
-            .heightIn(min = 44.dp)
-            .clickable(role = Role.Button, interactionSource = remember { MutableInteractionSource() }, indication = androidx.compose.foundation.LocalIndication.current, onClick = onClick)
-            .semantics { contentDescription = label },
-        verticalAlignment = Alignment.Top,
-        horizontalArrangement = Arrangement.spacedBy(4.dp),
-    ) {
-        Icon(Sym.AddCircle, null, tint = brand.moss, modifier = Modifier.size(18.dp).padding(top = 2.dp))
-        Text(stringResource(R.string.ot_add), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 16.sp, color = brand.moss)
-    }
-}
-
-/** blank: an empty field offered rather than hidden, in green. */
-@Composable
-private fun Blank(label: String, onClick: () -> Unit) {
-    val brand = Brand.colors
-    Row(
-        Modifier.heightIn(min = 44.dp).clickable(role = Role.Button, onClick = onClick),
-        verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.spacedBy(5.dp),
-    ) {
-        Icon(Sym.AddCircle, null, tint = brand.moss, modifier = Modifier.size(18.dp))
-        Text(label, fontSize = 15.sp, color = brand.moss)
     }
 }
 

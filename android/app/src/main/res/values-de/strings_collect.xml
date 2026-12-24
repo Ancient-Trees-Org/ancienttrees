@@ -15,7 +15,6 @@
     <string name="cf_place_reason">Dein Foto verrät nicht, wo es aufgenommen wurde. Such einen Ort oder eine Adresse und verschieb die Karte, bis die Markierung auf dem Baum sitzt.</string>
     <string name="cf_tree_is_here">Der Baum steht hier</string>
     <string name="cf_zoom_to_tree">Zum Baum heranzoomen</string>
-    <string name="cf_which">Welcher ist es?</string>
     <string name="cf_tap_to_compare">Nicht sicher, welcher? Tippe auf %1$s zum Vergleichen.</string>
     <string name="cf_blurb_yours">Du hast genau hier schon einmal einen Baum hinzugefügt. Ist es derselbe, kommt dein Foto dazu.</string>
     <string name="cf_blurb_far">Keiner unserer Bäume ist nahe deinem Foto eingezeichnet. Das sind die nächsten auf unserer Karte. Ist es einer davon, liegt unsere Nadel daneben, und dein Foto hilft uns, sie zu korrigieren.</string>
@@ -23,7 +22,6 @@
     <string name="cf_blurb_rough">Unsere Nadel ist bei einigen davon ungenau, deshalb können wir nicht sagen, welcher welcher ist. Wähle einen, wenn du es weißt, oder sag, dass du unsicher bist.</string>
     <string name="cf_blurb_device">Du stehst zwischen Bäumen, die wir kartieren. Wähle den auf deinem Foto.</string>
     <string name="cf_blurb_photo">Dein Foto wurde bei diesen Bäumen aufgenommen. Wähle den, den du fotografiert hast, oder sag, dass es keiner davon ist.</string>
-    <string name="cf_add_new">Neuen Baum hinzufügen</string>
     <string name="cf_none_of_these">Es ist keiner davon</string>
     <string name="cf_not_sure">Ich bin nicht sicher, welcher</string>
     <string name="cf_work_it_out">Wir finden es anhand deines Fotos heraus</string>
@@ -63,13 +61,6 @@
     <string name="cf_age">Alter</string>
     <string name="cf_girth">Umfang</string>
     <string name="cf_species">Art</string>
-    <string name="cf_add">Hinzufügen</string>
-    <string name="cf_special">Was macht diesen Baum besonders?</string>
-    <string name="cf_more_photos">Weitere Fotos</string>
-    <string name="cf_q_name">Wie nennst du ihn?</string>
-    <string name="cf_q_age">Wie alt ist er ungefähr?</string>
-    <string name="cf_q_girth">Wie dick ist der Stamm im Umfang?</string>
-    <string name="cf_girth_hint">In Metern, auf Brusthöhe. Eine Umarmung sind etwa 1,5 m.</string>
     <string name="cf_cancel">Abbrechen</string>
     <string name="cf_save">Sichern</string>
     <string name="cf_kind_q">Was für ein Baum ist es?</string>
@@ -98,9 +89,9 @@
     <!-- Which one is it?, redesigned (Hidde, 2026-12-01). -->
     <string name="cf_new_tree_q">Ein neuer Baum?</string>
     <string name="cf_your_photo">Dein Foto</string>
-    <string name="cf_near_one">Einer unserer Bäume steht im Umkreis von %1$s. Ist es der Baum unten? Oder ist es ein neuer Baum?</string>
-    <string name="cf_near_many">%1$s unserer Bäume stehen im Umkreis von %2$s. Ist es einer der Bäume unten? Oder ist es ein neuer Baum?</string>
-    <string name="cf_far_intro">Der nächste Baum in unserer Datenbank steht %1$s entfernt, also ist das wahrscheinlich ein neuer Baum.</string>
+    <string name="cf_near_one">Einer unserer Bäume steht im Umkreis von %1$s.</string>
+    <string name="cf_near_many">%1$s unserer Bäume stehen im Umkreis von %2$s.</string>
+    <string name="cf_far_intro">Hier haben wir noch keinen Baum. Unser nächster ist %1$s entfernt.</string>
     <string name="cf_or_ours">Oder ist es einer von unseren?</string>
     <string name="cf_unsure_title">Nicht sicher, welcher</string>
     <string name="cf_unsure_card">Du warst nicht sicher, welcher es ist</string>
@@ -111,4 +102,11 @@
     <string name="own_photo_body">Es sieht wie ein Screenshot aus. Wir können nur Fotos verwenden, die du selbst gemacht hast.</string>
     <string name="own_photo_yes">Ja, selbst gemacht</string>
     <string name="own_photo_no">Nein</string>
+    <string name="cf_is_it_one">Ist es dieser?</string>
+    <string name="cf_is_it_these">Ist es einer von diesen?</string>
+    <string name="cf_yes_add">Ja, diesen Baum hinzufügen</string>
+    <string name="cf_no_new">Nein, es ist ein neuer Baum</string>
+    <string name="cf_none_new">Keiner davon, es ist ein neuer</string>
+    <string name="cf_in_metres">In Metern</string>
+    <string name="cf_share_yours">Deinen Baum teilen</string>
 </resources>

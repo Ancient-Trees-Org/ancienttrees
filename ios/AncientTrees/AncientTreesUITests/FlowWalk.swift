@@ -209,9 +209,23 @@ final class FlowWalk: XCTestCase {
                  args: ["-collect", "-collect-describe"] + signedIn, steps: [
                 Step(name: "try-to-leave") { Self.tap($0, "draft-back") },
                 Step(name: "keep-editing") { Self.tap($0, "draft-keep-editing") },
+                // The card to share in between (2026-12-23), then the page.
+                // Typed on the page itself, and Save straight from the field: the
+                // words still being typed have to be on the tree (2026-12-23).
+                Step(name: "type-the-age") {
+                    let age = $0.textFields["draft-age"]
+                    XCTAssertTrue(age.waitForExistence(timeout: 10), "no Age field on the page")
+                    age.tap()
+                    $0.typeText("150 years")
+                },
                 Step(name: "save-it") { Self.tap($0, "draft-save") },
-                // The confirmation in between (2026-10-14), then the page.
-                Step(name: "confirmed") { Self.tap($0, "saved-done") },
+                Step(name: "confirmed") {
+                    XCTAssertTrue($0.buttons["saved-share"].waitForExistence(timeout: 20), "no Share on the card after Save")
+                    Self.tap($0, "saved-done")
+                    let age = $0.descendants(matching: .any)["own-age"].firstMatch
+                    XCTAssertTrue(age.waitForExistence(timeout: 10), "no Age line on the saved page")
+                    XCTAssertTrue("\(age.label) \(age.value ?? "")".contains("150"), "the age still being typed was lost on Save: \(age.label)")
+                },
             ]),
 
             // "Add a new tree" from the list, which nothing walked until Hidde
@@ -257,6 +271,7 @@ final class FlowWalk: XCTestCase {
             // more than 400 m away, which is what this walks.
             Flow(name: "a-tree-whose-pin-is-wrong",
                  args: ["-collect", "-collect-identify", "-at=37.4260,-6.0080"] + signedIn, steps: [
+                Step(name: "one-of-ours") { Self.tap($0, "collect-one-of-ours") },
                 Step(name: "pick-a-far-tree") { Self.tap($0, "collect-candidate-0") },
                 Step(name: "say-it-is-the-one") { Self.tap($0, "collect-this-is-the-one") },
                 Step(name: "done") { Self.tap($0, "collect-done") },

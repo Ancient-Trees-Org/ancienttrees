@@ -1152,7 +1152,12 @@ private fun installMine(style: Style) {
 private fun mineAt(map: MapLibreMap, at: PointF, context: Context): String? {
     val reach = 22 * context.resources.displayMetrics.density
     val box = RectF(at.x - reach, at.y - reach, at.x + reach, at.y + reach)
-    return map.queryRenderedFeatures(box, LAYER_MINE).firstOrNull { it.hasProperty("mine_id") }?.getStringProperty("mine_id")
+    // The nearest under the finger, not the first the map names (TreeMap.swift, 2026-12-23).
+    return map.queryRenderedFeatures(box, LAYER_MINE).filter { it.hasProperty("mine_id") }.minByOrNull { f ->
+        val g = f.geometry() as? Point ?: return@minByOrNull Float.MAX_VALUE
+        val p = map.projection.toScreenLocation(LatLng(g.latitude(), g.longitude()))
+        (p.x - at.x) * (p.x - at.x) + (p.y - at.y) * (p.y - at.y)
+    }?.getStringProperty("mine_id")
 }
 
 /** A white disc with a moss ring and the broadleaf in moss: a tree of yours with no photograph yet. */

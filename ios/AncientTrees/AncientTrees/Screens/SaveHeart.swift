@@ -29,6 +29,7 @@ struct SaveHeart: View {
         case onPhoto     // over a card's picture, white on a dark scrim
         case inToolbar   // the tree page's top, the bare glyph on the bar's own glass
         case pill(loud: Bool)   // the tree page's bar, with the word
+        case bare(CGFloat)   // the toolbar's glyph with a square of its own to hit
         case plain       // at the end of a list row, the bare glyph (direction C)
     }
 
@@ -132,6 +133,15 @@ struct SaveHeart: View {
             Image(systemName: isSaved ? "bookmark.fill" : "bookmark")
                 .font(.system(size: 17, weight: .semibold))
                 .foregroundStyle(Brand.moss)
+                .contentShape(.rect)
+        case .bare(let side):
+            // The room to hit is INSIDE the button: a frame around it leaves
+            // only the glyph answering, and a near miss opened the tree (Hidde,
+            // 2026-12-23: "moeilijk aan te klikken").
+            Image(systemName: isSaved ? "bookmark.fill" : "bookmark")
+                .font(.system(size: 17, weight: .semibold))
+                .foregroundStyle(Brand.moss)
+                .frame(width: side, height: side)
                 .contentShape(.rect)
         case .pill(let loud):
             BarPill(symbol: isSaved ? "bookmark.fill" : "bookmark",
