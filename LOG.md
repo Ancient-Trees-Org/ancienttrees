@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-24 night run, third attempt of the window: nothing workable
+
+- Same state as the two before: no claims, READY 0, enrich nothing to do, own research paused, iOS UI tests (2 of 522) need the simulator. Health also shows the open Perth app-bug row (waits on the reader). Shipped nothing.
+
 ## 2026-12-24 night run, second attempt of the window: nothing workable
 
 - Pulled, no claims standing, READY 0, `passcheck --pending` only stale files and id collisions, enrich nothing to do, own research paused. Only red item: the open Perth count bug, which waits on the reader. Shipped nothing.
