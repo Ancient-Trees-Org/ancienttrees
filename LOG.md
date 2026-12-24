@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-24 reader judge: the Doi Suthep jackfruit's species edit taken in
+
+- **The reader who added the jackfruit at Wat Phra That Doi Suthep (chiang-mai/cnx_004) set its species to Jackfruit (Artocarpus heterophyllus) in Edit tree.** The page already said exactly that, so nothing on it changed. Their Pending is cleared (`reader_edits.py --done`).
+- Nothing else waited: no copyright notices, queued photographs, reports, note checks, feedback, tips or mailed words. The 12 `lead` rows in _sightings.json are our own account's (`mine`) and were left alone as before. `--unjudged` was 0 at the start and the end.
+
 ## 2026-12-24 (session with Hidde): five faults from the second Google audit repaired
 
 - **Photo dates:** 287 tree pages told Google their photograph was from 2026-09-04. The parser took any date in brackets, and every note ends on our own rule "No name is printed beside it (2026-09-04)". `dateCreated` is now only a stated camera date, `uploadDate` the day we placed it, and a photograph without either has no date (`lib/visitor-photos.ts`).
