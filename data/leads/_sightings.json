@@ -23641,6 +23641,68 @@
    "hold": "not_public",
    "not_public_evidence": "the photographs show a private yard round the tree: a brick shed with a wooden door, buckets, a homemade pallet bar, a tractor and building materials, with no road or path in view",
    "judged": "2026-12-24"
+  },
+  {
+   "sighting_id": "0eccfd35-d9a7-4796-8f67-84cab634b9ea",
+   "user_id": "p_dd9b3b99b728a2210b311565",
+   "mine": false,
+   "name": "",
+   "unsure_among": "The Robinier of Square Rene-Viviani (par_001); The Caucasian Elm of Square Samuel Paty (par_013); The Amur Cork Tree of Square Michel-Foucault (par_027)",
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 48.856793597268,
+   "longitude": 2.33676841526359,
+   "location_kind": null,
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_dd9b3b99b728a2210b311565/0ECCFD35-D9A7-4796-8F67-84CAB634B9EA.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 30,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "sent by a reader who was not sure which tree it is; judged as a new tree unless the photograph shows one of ours (it then matches no tree we map until a judge says so).",
+   "seen": "2026-12-24"
+  },
+  {
+   "sighting_id": "5824764c-fc57-4545-acbc-1b66882368a4",
+   "user_id": "p_dd9b3b99b728a2210b311565",
+   "mine": false,
+   "name": "",
+   "unsure_among": "The Robinier of Square Rene-Viviani (par_001); The Caucasian Elm of Square Samuel Paty (par_013); The Amur Cork Tree of Square Michel-Foucault (par_027)",
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 48.8570633756565,
+   "longitude": 2.33669132571567,
+   "location_kind": null,
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_dd9b3b99b728a2210b311565/5824764C-FC57-4545-ACBC-1B66882368A4.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 0,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "sent by a reader who was not sure which tree it is; judged as a new tree unless the photograph shows one of ours (it then matches no tree we map until a judge says so).",
+   "seen": "2026-12-24"
   }
  ]
 }
