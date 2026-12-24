@@ -4,18 +4,18 @@
   "face_tree_id": "mad_010",
   "status": "needs_curation",
   "intro": "Madrid's most remarkable trees are almost all immigrants, brought in by royal gardeners testing whether foreign species could survive freezing winters and scorching, dry summers. A Mexican swamp cypress has outlasted every native tree in the city's most famous park. A Himalayan cedar, an Atlas Mountains cedar, and a Caucasus elm all found the Madrid plateau survivable enough to grow for centuries. Even the city's oldest documented holm oak, one of the few genuinely native species here, grows wild in what was once a royal hunting ground. The region's Catalogue of Singular Trees protects most of them.",
-  "meta_description": "Madrid's remarkable trees are mostly foreign transplants: a Mexican cypress, a Himalayan cedar, a Caucasus elm. Twenty-one, and where to find them.",
-  "question_answer": "Madrid's oldest tree, by most accounts, is the Ahuehuete, a Montezuma cypress in the Parterre garden of Retiro Park, though its exact age is genuinely disputed: legend and old guidebooks claim it was planted in 1633, which would make it almost 400 years old, while recent studies by city arborists suggest it may be a much younger 200 years or less. Either way it stands in the Parterre, a five minute walk from Puerta de Alcala.",
-  "question_meta": "Madrid's oldest tree is a disputed-age Mexican cypress in Retiro Park, claimed at 400 years but possibly 200. Its story and twenty more trees.",
-  "question_context": "The Ahuehuete of the Parterre carries two irreconcilable stories about its own age. Guidebooks and the sign at its base repeat a long-standing claim that it was planted in 1633, during the creation of the Retiro as a royal hunting estate under the Count-Duke of Olivares, which would make it close to 400 years old and the oldest tree in Madrid by a wide margin. Specialists, including technicians from Madrid's own city council, are skeptical: the Parterre garden itself was laid out in 1714, replacing whatever vegetation existed before, and some estimates place the tree's planting after 1814, closer to two centuries old rather than four. Montezuma cypresses are native to Mexican wetlands and can live for millennia in the right conditions, so age alone cannot settle the question from the tree's condition. What is not disputed is the species: a swamp cypress from a country most Madrid residents have never associated with their own most famous park, thriving on the plateau for at least two centuries. Getting there: Puerta de Alcala, then a five minute walk into the Parterre garden.",
+  "meta_description": "Madrid's remarkable trees are mostly foreign transplants: a Mexican cypress, a Himalayan cedar, a Caucasus elm. Twenty-two, and where to find them.",
+  "question_answer": "Madrid's oldest dated tree is an olive in Retiro Park, which the city council dates to 1396, about 627 years old. It grew in Carabaña, south-east of the city, and has stood in the Retiro since April 2023. The oldest tree that has grown in Madrid all its life is probably the Ahuehuete, a Montezuma cypress in the Parterre garden, though its age is disputed: legend says it was planted in 1633, while city arborists suggest 200 years or less.",
+  "question_meta": "Madrid's oldest tree is an olive of 1396 in Retiro Park, planted there in 2023; the disputed Mexican cypress of the Parterre and twenty more trees.",
+  "question_context": "The Ahuehuete of the Parterre carries two irreconcilable stories about its own age. Guidebooks and the sign at its base repeat a long-standing claim that it was planted in 1633, during the creation of the Retiro as a royal hunting estate under the Count-Duke of Olivares, which would make it close to 400 years old. Specialists, including technicians from Madrid's own city council, are skeptical: the Parterre garden itself was laid out in 1714, replacing whatever vegetation existed before, and some estimates place the tree's planting after 1814, closer to two centuries old rather than four. Montezuma cypresses are native to Mexican wetlands and can live for millennia in the right conditions, so age alone cannot settle the question from the tree's condition. What is not disputed is the species: a swamp cypress from a country most Madrid residents have never associated with their own most famous park, thriving on the plateau for at least two centuries. Since 2023 the Retiro also holds an olive the city council dates to 1396, now its oldest tree. Getting there: Puerta de Alcala, then a five minute walk into the Parterre garden.",
   "faq": [
     {
       "q": "What is the oldest tree in Madrid?",
-      "a": "Probably the Ahuehuete, a Montezuma cypress in Retiro Park's Parterre garden, though its age is disputed between a legendary 1633 planting date and a more conservative recent estimate of around 200 years."
+      "a": "By date, an olive in Retiro Park that the city council dates to 1396; it grew in Carabaña and was planted in the park in 2023. Of the trees that have grown here all their lives, probably the Ahuehuete in the Parterre garden, though its age is disputed between a legendary 1633 planting and around 200 years."
     },
     {
       "q": "Where is the best place to see old trees in Madrid?",
-      "a": "Retiro Park, which holds eleven of the twenty-one trees on this list, more than any other single site, including the Ahuehuete, a Himalayan cedar, a three-trunked yew and a grove of bald cypresses."
+      "a": "Retiro Park, which holds more of the trees on this list than any other single site, including the olive of 1396, the Ahuehuete, a Himalayan cedar, a three-trunked yew and a grove of bald cypresses."
     },
     {
       "q": "Are Madrid's remarkable trees free to see?",
@@ -932,6 +932,67 @@
         "sighting_id": "5000b836-b861-4999-9519-bd9ca7a7a40b",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-12-22, through the app); viewed and approved on 2026-12-22: a broad old ginkgo, bare in winter, its short gnarled trunk opening low into long limbs that reach out level over the lawn, a carpet of fallen yellow leaves round its foot, the Faro de Moncloa tower behind, storm clouds and sunlight, colour. Not an open licence: ask before reuse elsewhere."
       }
+    },
+    {
+      "id": "mad_022",
+      "name": "The Olive of 1396 in the Retiro",
+      "species": "Olive (Olea europaea)",
+      "age_estimate": "about 627 years (dated to 1396 by Madrid city council; the nursery that sold it allows 40 to 50 years either way)",
+      "age_min": 577,
+      "age_max": 677,
+      "age_basis": "source",
+      "location": {
+        "address": "Jardines del Buen Retiro, Madrid",
+        "latitude": 40.4107167905512,
+        "longitude": -3.6871038620551,
+        "neighbourhood": "Retiro"
+      },
+      "how_to_recognise": "A low, broad olive alone on a lawn inside a rope fence on short posts, its trunk short, hollow and deeply fluted under a dense silver-grey crown.",
+      "access": "Free, in the Retiro park, open daily.",
+      "verified_sources": [
+        "https://diario.madrid.es/blog/notas-de-prensa/un-olivo-de-627-anos-se-convierte-en-el-arbol-mas-anciano-de-el-retiro/ (Madrid city council: an olive of 627 years becomes the oldest tree in El Retiro; bought from a nursery in Carabana for the initiative Un Arbol por Europa)",
+        "https://www.eldiario.es/madrid/somos/negocio-vender-arboles-centenarios-madrid-retiro-consiguio-olivo-627-anos_1_10134292.html (elDiario.es, 23 April 2023: in the Retiro since 12 April 2023, dated by the city to 1396, grown in Carabana and sold by the El Ventorro 1920 nursery, whose owner allows 40 to 50 years either way)"
+      ],
+      "story": "Madrid's city council dates this olive to 1396, which makes it the oldest tree in the Retiro, about 627 years old. It grew in Carabaña, a town on the Tajuña river south-east of the city, and a family nursery there sold it to Madrid for Un Árbol por Europa, a European tree-planting initiative. It has stood in the park since April 2023; its roots were prepared for two years before the move, a visitor says. The nursery allows its age 40 or 50 years either way. Its trunk is about three metres round, as a visitor measured it.",
+      "found_by_reader": {
+        "sighting_id": "b5cadb4d-d19d-4f2f-ab42-ef31040d880f",
+        "date": "2026-12-24"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "b5cadb4d-d19d-4f2f-ab42-ef31040d880f",
+        "date": "2026-12-24",
+        "note": "The app sent this position from a build that does not say whether it is a fix; kept approximate."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-24 reader judge: sent by a reader (b5cadb4d-d19d-4f2f-ab42-ef31040d880f, 2026-12-24, through the app). Photograph viewed: the whole old olive on a Retiro lawn inside a low rope fence: a short, massive trunk, hollowed and fluted, leaning under a dense silver-grey crown, blue sky, daylight, colour. The further photograph shows the same hollow, fluted trunk close up. Published under the closed list for a reader's tree. Reader's own figures: species 'Olive', girth 300 cm. Facts in the story not in verified_sources are stated as a visitor's.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/mad_022-olive-of-1396-in-the-retiro.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_f4256ac164eadc8da4b08338",
+        "sighting_id": "b5cadb4d-d19d-4f2f-ab42-ef31040d880f",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-24, through the app); viewed and approved on 2026-12-24: the whole old olive on a Retiro lawn inside a low rope fence: a short, massive trunk, hollowed and fluted, leaning under a dense silver-grey crown, blue sky, daylight, colour. The further photograph shows the same hollow, fluted trunk close up. Not an open licence: ask before reuse elsewhere."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/mad_022-the-olive-of-1396-in-the-retiro-b5cadb4d-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_f4256ac164eadc8da4b08338",
+          "sighting_id": "b5cadb4d-d19d-4f2f-ab42-ef31040d880f-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-24 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     }
   ]
 }

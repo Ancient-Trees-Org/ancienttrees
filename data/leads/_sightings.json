@@ -23465,9 +23465,39 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "sent by a reader who was not sure which tree it is; judged as a new tree unless the photograph shows one of ours (it then matches no tree we map until a judge says so).",
-   "seen": "2026-12-24"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-24: a bare cherry in the small square behind the Institut de France: a stout mossy trunk ringed by cobbles, splitting into several limbs that spread wide over stone benches, two more cherries of the same row behind, railings and pale stone buildings, daylight, colour. The further photograph shows the square's row of cherries in front of the Institut's dome. Live as paris/par_082 under the closed list.",
+   "seen": "2026-12-24",
+   "judged": "2026-12-24",
+   "published_as": "paris/par_082"
+  },
+  {
+   "sighting_id": "b5cadb4d-d19d-4f2f-ab42-ef31040d880f",
+   "user_id": "p_f4256ac164eadc8da4b08338",
+   "mine": false,
+   "name": "",
+   "species": "Olive",
+   "age": null,
+   "girth_cm": 300,
+   "girth_hugs": null,
+   "note": "The oldest tree in the Retiro. The tree was transplanted in 2023 as part of the “A Tree For Europe” initiative.\n\nAcquired from a nursery in Carabaña, and took two years of preparation to transplant it. Gardeners trimmed its roots closer to the trunk to build a closer root system. \n\nThe tree is infec",
+   "latitude": 40.4107167905512,
+   "longitude": -3.6871038620551,
+   "near": "Madrid",
+   "location_kind": null,
+   "photo": "p_f4256ac164eadc8da4b08338/B5CADB4D-D19D-4F2F-AB42-EF31040D880F.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/b5cadb4d-d19d-4f2f-ab42-ef31040d880f-extra-1.jpg"
+   ],
+   "nearest_published_m": 20,
+   "sent_for": "mad_019",
+   "status": "published",
+   "why": "Photograph viewed 2026-12-24: the whole old olive on a Retiro lawn inside a low rope fence: a short, massive trunk, hollowed and fluted, leaning under a dense silver-grey crown, blue sky, daylight, colour. The further photograph shows the same hollow, fluted trunk close up. Live as madrid/mad_022 under the closed list.",
+   "seen": "2026-12-24",
+   "judged": "2026-12-24",
+   "published_as": "madrid/mad_022"
   }
  ]
 }

@@ -1,197 +1,205 @@
 {
- "_note": "Spanish overlay for Madrid, hand-written 2026-08-22. The English page takes 98 impressions and zero clicks over the window, so the Spanish title and meta description are the whole bet: they are written around 'arboles singulares', the legal category Spain and the Comunidad de Madrid actually use, rather than a literal rendering of 'ancient trees'. Text only: every coordinate, photo, licence and pin stays in data/cities/madrid.json.",
- "city": "Madrid",
- "title": "Árboles singulares de Madrid: 21, del Retiro al Prado",
- "meta_description": "Los 21 árboles más notables de Madrid, casi todos forasteros: el ahuehuete de El Retiro, un cedro del Himalaya, un olmo del Cáucaso. Dónde están y qué ver.",
- "intro": "Los árboles más notables de Madrid son casi todos forasteros, traídos por jardineros reales que querían saber qué especies aguantaban los inviernos helados y los veranos secos de la meseta. Un ciprés mexicano ha sobrevivido a todos los árboles autóctonos del parque más famoso de la ciudad. Un cedro del Himalaya, un cedro del Atlas y un olmo del Cáucaso llevan aquí uno o dos siglos. Hasta la encina más antigua documentada, de las pocas autóctonas de la lista, creció en lo que era un coto real de caza. El Catálogo Regional de Árboles Singulares protege a la mayoría.",
- "question_title": "¿Cuál es el árbol más antiguo de Madrid? (edad discutida)",
- "question_meta": "El árbol más antiguo de Madrid es el Ahuehuete de El Retiro, un ciprés de Moctezuma: la tradición dice 1633, los técnicos municipales unos 200 años.",
- "question_answer": "El árbol más antiguo de Madrid, según la mayoría de las fuentes, es el Ahuehuete, un ciprés de Moctezuma que crece en el Jardín del Parterre de El Retiro, aunque su edad está realmente en disputa: la leyenda y las guías antiguas sostienen que se plantó en 1633, lo que le daría casi 400 años, mientras que estudios recientes de los técnicos municipales apuntan a unos 200 años o menos. En cualquier caso está en el Parterre, a cinco minutos a pie de la Puerta de Alcalá.",
- "question_context": "El Ahuehuete del Parterre arrastra dos versiones de su propio nacimiento que no pueden ser ciertas a la vez. Las guías y el cartel que tiene a los pies repiten una afirmación antigua: que se plantó en 1633, durante la creación del Retiro como finca real de recreo bajo el Conde-Duque de Olivares, lo que le daría cerca de 400 años y lo convertiría en el árbol más viejo de Madrid por mucha diferencia. Los especialistas, entre ellos técnicos del propio Ayuntamiento, dudan: el Jardín del Parterre se trazó en 1714, sustituyendo a lo que hubiera antes, y algunas estimaciones sitúan la plantación después de 1814, más cerca de dos siglos que de cuatro. Los ahuehuetes son originarios de los humedales mexicanos y pueden vivir milenios en las condiciones adecuadas, así que el estado del árbol por sí solo no zanja nada. Lo que nadie discute es la especie: un ciprés de pantano llegado de un país que casi ningún madrileño asocia con su parque más famoso, creciendo en la meseta desde hace al menos dos siglos. Cómo llegar: Puerta de Alcalá y cinco minutos a pie hasta el Parterre.",
- "faq": [
-  {
-   "q": "¿Cuál es el árbol más antiguo de Madrid?",
-   "a": "Probablemente el Ahuehuete, un ciprés de Moctezuma del Jardín del Parterre de El Retiro, aunque su edad está en disputa entre la fecha legendaria de plantación de 1633 y una estimación reciente y más prudente de unos 200 años."
-  },
-  {
-   "q": "¿Dónde se ven mejor los árboles viejos de Madrid?",
-   "a": "En El Retiro, que reúne once de los veintiún árboles de esta lista, más que ningún otro sitio: el Ahuehuete, un cedro del Himalaya, un tejo de tres troncos y un grupo de cipreses calvos plantados dentro del estanque."
-  },
-  {
-   "q": "¿Se pueden ver gratis los árboles singulares de Madrid?",
-   "a": "Casi todos. El Retiro, la Casa de Campo, el Campo del Moro y el Parque del Oeste son parques públicos y gratuitos. El Real Jardín Botánico cobra entrada general."
-  },
-  {
-   "q": "¿Por qué tantos árboles singulares de Madrid son especies extranjeras?",
-   "a": "Los jardineros reales españoles pasaron tres siglos importando árboles de todo el mundo para comprobar qué aguantaba el clima de Madrid. Varios de los supervivientes, un ciprés mexicano, un cedro del Himalaya, un olmo del Cáucaso, están hoy entre los ejemplares más viejos y más protegidos de la ciudad."
+  "_note": "Spanish overlay for Madrid, hand-written 2026-08-22. The English page takes 98 impressions and zero clicks over the window, so the Spanish title and meta description are the whole bet: they are written around 'arboles singulares', the legal category Spain and the Comunidad de Madrid actually use, rather than a literal rendering of 'ancient trees'. Text only: every coordinate, photo, licence and pin stays in data/cities/madrid.json.",
+  "city": "Madrid",
+  "title": "Árboles singulares de Madrid: 22, del Retiro al Prado",
+  "meta_description": "Los 22 árboles más notables de Madrid, casi todos forasteros: el ahuehuete de El Retiro, un cedro del Himalaya, un olmo del Cáucaso. Dónde están y qué ver.",
+  "intro": "Los árboles más notables de Madrid son casi todos forasteros, traídos por jardineros reales que querían saber qué especies aguantaban los inviernos helados y los veranos secos de la meseta. Un ciprés mexicano ha sobrevivido a todos los árboles autóctonos del parque más famoso de la ciudad. Un cedro del Himalaya, un cedro del Atlas y un olmo del Cáucaso llevan aquí uno o dos siglos. Hasta la encina más antigua documentada, de las pocas autóctonas de la lista, creció en lo que era un coto real de caza. El Catálogo Regional de Árboles Singulares protege a la mayoría.",
+  "question_title": "¿Cuál es el árbol más antiguo de Madrid? (edad discutida)",
+  "question_meta": "El árbol más antiguo de Madrid es un olivo de 1396 en el Retiro, plantado allí en 2023; el discutido ciprés mexicano del Parterre y veinte árboles más.",
+  "question_answer": "El árbol más antiguo de Madrid por fecha es un olivo del Retiro que el Ayuntamiento data en 1396, con unos 627 años. Creció en Carabaña, al sureste de la ciudad, y está en el parque desde abril de 2023. El más antiguo de los que han crecido siempre en Madrid es probablemente el Ahuehuete, un ciprés de Moctezuma del Jardín del Parterre, aunque su edad está en disputa: la leyenda dice que se plantó en 1633 y los técnicos municipales apuntan a unos 200 años o menos.",
+  "question_context": "El Ahuehuete del Parterre arrastra dos versiones de su propio nacimiento que no pueden ser ciertas a la vez. Las guías y el cartel que tiene a los pies repiten una afirmación antigua: que se plantó en 1633, durante la creación del Retiro como finca real de recreo bajo el Conde-Duque de Olivares, lo que le daría cerca de 400 años. Los especialistas, entre ellos técnicos del propio Ayuntamiento, dudan: el Jardín del Parterre se trazó en 1714, sustituyendo a lo que hubiera antes, y algunas estimaciones sitúan la plantación después de 1814, más cerca de dos siglos que de cuatro. Los ahuehuetes son originarios de los humedales mexicanos y pueden vivir milenios en las condiciones adecuadas, así que el estado del árbol por sí solo no zanja nada. Lo que nadie discute es la especie: un ciprés de pantano llegado de un país que casi ningún madrileño asocia con su parque más famoso, creciendo en la meseta desde hace al menos dos siglos. Desde 2023 el Retiro tiene además un olivo que el Ayuntamiento data en 1396, hoy su árbol más antiguo. Cómo llegar: Puerta de Alcalá y cinco minutos a pie hasta el Parterre.",
+  "faq": [
+    {
+      "q": "¿Cuál es el árbol más antiguo de Madrid?",
+      "a": "Por fecha, un olivo del Retiro que el Ayuntamiento data en 1396; creció en Carabaña y se plantó en el parque en 2023. De los que han crecido aquí toda su vida, probablemente el Ahuehuete del Jardín del Parterre, aunque su edad está en disputa entre una plantación legendaria en 1633 y unos 200 años."
+    },
+    {
+      "q": "¿Dónde se ven mejor los árboles viejos de Madrid?",
+      "a": "En El Retiro, que reúne más árboles de esta lista que ningún otro sitio: el olivo de 1396, el Ahuehuete, un cedro del Himalaya, un tejo de tres troncos y un grupo de cipreses calvos plantados dentro del estanque."
+    },
+    {
+      "q": "¿Se pueden ver gratis los árboles singulares de Madrid?",
+      "a": "Casi todos. El Retiro, la Casa de Campo, el Campo del Moro y el Parque del Oeste son parques públicos y gratuitos. El Real Jardín Botánico cobra entrada general."
+    },
+    {
+      "q": "¿Por qué tantos árboles singulares de Madrid son especies extranjeras?",
+      "a": "Los jardineros reales españoles pasaron tres siglos importando árboles de todo el mundo para comprobar qué aguantaba el clima de Madrid. Varios de los supervivientes, un ciprés mexicano, un cedro del Himalaya, un olmo del Cáucaso, están hoy entre los ejemplares más viejos y más protegidos de la ciudad."
+    }
+  ],
+  "strings_note": "Per-tree fields: name, species (Spanish common name, same Latin), age_estimate, access, transport, story. Stories 150-250 words, same bar as the English, no em dashes.",
+  "trees": {
+    "mad_001": {
+      "name": "El Ahuehuete del Parterre",
+      "species": "Ahuehuete (Taxodium mucronatum)",
+      "age_estimate": "de 200 a 390 años (la edad está realmente en disputa entre las fuentes)",
+      "access": "Gratuito, parque público.",
+      "transport": "Retiro (Metro L2) o Puerta de Alcalá, 5 min a pie.",
+      "story": "En Madrid a este árbol lo llaman El Abuelo. El cartel que tiene al lado dice que se plantó en 1633, cuando el Conde-Duque de Olivares abrió los terrenos que acabarían siendo El Retiro. Tendría entonces casi 400 años y sería el árbol más viejo de la ciudad.\n\nLos técnicos municipales lo dudan. El jardín que lo rodea se replantó por completo en 1714, y algunos especialistas creen que el árbol es posterior a 1814, o sea que andaría más cerca de los dos siglos.\n\nEs un ciprés de Moctezuma, un árbol mexicano que crece en humedales y puede vivir milenios. Su otro nombre, ahuehuete, viene del náhuatl y significa viejo del agua."
+    },
+    "mad_002": {
+      "name": "El cedro del Himalaya del Palacio de Cristal",
+      "species": "Cedro del Himalaya (Cedrus deodara)",
+      "age_estimate": "unos 150 años",
+      "access": "Gratuito, parque público.",
+      "transport": "Ibiza (Metro L9) o Retiro (Metro L2), 8 min a pie.",
+      "story": "Este cedro del Himalaya forma parte de la postal de siempre del Palacio de Cristal, junto al estanque que hay delante. El pabellón se construyó en 1887 para exponer plantas y animales traídos de Filipinas. Al cedro se le calculan unos 150 años, pero no consta cuándo se plantó.\n\nLa especie viene del Himalaya occidental, y su otro nombre, deodar, procede de una expresión sánscrita que significa madera de los dioses. Este ejemplar está protegido oficialmente como árbol singular."
+    },
+    "mad_003": {
+      "name": "El tejo de tres troncos del Palacio de Velázquez",
+      "species": "Tejo (Taxus baccata)",
+      "age_estimate": "más de 150 años",
+      "access": "Gratuito, parque público.",
+      "transport": "Ibiza (Metro L9), 10 min a pie.",
+      "story": "Este tejo tiene tres troncos que comparten una sola copa de 18 metros de diámetro. Miden 142, 120 y 140 centímetros de perímetro. El árbol tiene más de 150 años y solo 12 metros de altura, porque los tejos crecen despacio. Pueden vivir muchísimo, miles de años en buenas condiciones.\n\nCasi todo en un tejo es tóxico, salvo la carne que rodea la semilla. Este está protegido por la Comunidad de Madrid como árbol singular y tiene una valla de madera alrededor. El Palacio de Velázquez, a su lado, es una sala de exposiciones de 1883."
+    },
+    "mad_004": {
+      "name": "Los cipreses calvos del estanque del Palacio de Cristal",
+      "species": "Ciprés calvo (Taxodium distichum)",
+      "age_estimate": "unos 108 años",
+      "access": "Gratuito, parque público.",
+      "transport": "Ibiza (Metro L9) o Retiro (Metro L2), 8 min a pie.",
+      "story": "Varios cipreses calvos crecen directamente dentro del estanque que hay frente al Palacio de Cristal, con los troncos y las raíces bajas permanentemente sumergidos, un esquema de plantación que solo funciona porque esta conífera, a diferencia de casi cualquier otro árbol de piña, tolera y hasta prefiere el agua estancada. Los cipreses calvos desarrollan unas excrecencias de raíz por encima del agua llamadas neumatóforos, o rodillas de ciprés, que permiten a las raíces respirar el oxígeno que el suelo inundado no les da, una adaptación surgida en los pantanos del sureste de Estados Unidos y no en ningún sitio cercano a Madrid. Plantados hacia 1918, unas tres décadas después de que se levantara el pabellón de cristal en 1887, el grupo se ha convertido en una de las estampas más raras de un parque por lo demás dominado por plantaciones convencionales: coníferas adultas metidas hasta la pantorrilla en un estanque, duplicando su propia imagen en el agua de la que crecen. Uno de los ejemplares del grupo lleva la declaración de árbol singular de la Comunidad de Madrid, que protege una decisión de jardinería que en la España de 1918 era un experimento de verdad."
+    },
+    "mad_005": {
+      "name": "El ciprés del Real Jardín Botánico",
+      "species": "Ciprés mediterráneo (Cupressus sempervirens)",
+      "age_estimate": "unos 250 años",
+      "access": "Entrada de pago al Real Jardín Botánico.",
+      "transport": "Atocha (Metro L1) o Banco de España (Metro L2), 8 min a pie.",
+      "story": "Este ciprés tiene unos 250 años, más o menos los mismos que el jardín que lo rodea. Carlos III trasladó aquí el Real Jardín Botánico en 1781, junto a su nuevo paseo del Prado, y el árbol se plantó por esas fechas o ya crecía en este sitio. Es el más antiguo del jardín.\n\nDesde entonces ha pasado por la ocupación francesa durante la Guerra de la Independencia y por los años del siglo XIX en que el jardín estuvo cerrado y casi abandonado. Mide 32 metros de alto y unos 4 metros de perímetro."
+    },
+    "mad_006": {
+      "name": "El olmo del Cáucaso del Jardín Botánico",
+      "species": "Olmo del Cáucaso (Zelkova carpinifolia)",
+      "age_estimate": "unos 200 años",
+      "access": "Entrada de pago al Real Jardín Botánico.",
+      "transport": "Atocha (Metro L1) o Banco de España (Metro L2), 8 min a pie.",
+      "story": "Es una zelkova del Cáucaso, pariente de los olmos, y ha pasado sin problemas por un siglo de grafiosis que acabó con los olmos de verdad en toda Europa. La especie crece en bosques de montaña, de Georgia a Irán, y llegó a los jardines europeos en el siglo XVIII.\n\nEste árbol tiene unos 200 años y 4,85 metros de perímetro. Pasa de los 30 metros de alto, pero los botánicos y el personal del jardín discrepan en varios metros según cómo lo midan. Es uno de los árboles singulares protegidos de la Comunidad de Madrid."
+    },
+    "mad_007": {
+      "name": "La encina de la Glorieta del Trillo",
+      "species": "Encina (Quercus ilex)",
+      "age_estimate": "unos 300 años",
+      "access": "Gratuito, parque público.",
+      "transport": "Casa de Campo (Metro L5/L10), 20 min a pie o en la lanzadera del parque.",
+      "story": "Tres caminos de la Casa de Campo se juntan en esta encina, y la glorieta, la del Trillo, se llama así por ella. Tiene unos 300 años, 4,6 metros de perímetro y una copa de 18,5 metros de diámetro.\n\nLa mayor parte de su vida la ha pasado en terreno privado. La Casa de Campo fue coto real de caza desde el siglo XVI hasta 1931, cuando la Segunda República la abrió al público. Antes, los ciervos y los jabalíes de aquí eran para las cacerías de la Corona."
+    },
+    "mad_008": {
+      "name": "El pino carrasco del Campo del Moro",
+      "species": "Pino carrasco (Pinus halepensis)",
+      "age_estimate": "unos 150 años",
+      "access": "Gratuito, jardín público (cerrado los lunes).",
+      "transport": "Príncipe Pío (Metro L6/L10/Cercanías), 10 min a pie.",
+      "story": "Este pino carrasco crece bajo la fachada oeste del Palacio Real, en un terreno que perteneció durante siglos a la corona. Fue coto de caza, después campo de maniobras militares y, por poco tiempo, cantera de piedra para construir. Los jardines tomaron su forma actual en la década de 1890.\n\nEl pino tiene unos 150 años, 30 metros de altura y 2,55 metros de perímetro. Es uno de los seis árboles del Campo del Moro protegidos oficialmente como singulares. El pino carrasco es nativo del Mediterráneo y aguanta bien los veranos secos."
+    },
+    "mad_009": {
+      "name": "El Abuelo, el cedro del Parque del Oeste",
+      "species": "Cedro del Atlas (Cedrus atlantica)",
+      "age_estimate": "más de 150 años (la edad exacta no está confirmada)",
+      "access": "Gratuito, parque público.",
+      "transport": "Moncloa (Metro L3/L6), 10 min a pie.",
+      "story": "En el barrio llaman a este cedro del Atlas El Abuelo. Se le calculan más de 150 años, aunque su edad exacta no está establecida. Los cedros del Atlas vienen de las montañas de Marruecos y Argelia y no llegaron a los jardines europeos hasta alrededor de 1840, así que no puede ser de antes.\n\nEl Parque del Oeste se hizo a comienzos del siglo XX sobre antiguos vertederos y canteras, y hubo que rehacerlo después de los combates de la Guerra Civil. El cedro mide 26 metros de alto y 4,25 de perímetro, y es uno de los árboles singulares protegidos de la Comunidad de Madrid."
+    },
+    "mad_010": {
+      "name": "El pino piñonero de la Casa del Cura",
+      "species": "Pino piñonero (Pinus pinea)",
+      "age_estimate": "unos 230 años",
+      "access": "Gratuito, pero el aforo es limitado y conviene reservar con antelación; cerrado lunes y martes.",
+      "transport": "Canillejas (Metro L5), 15 min a pie, o El Capricho (Metro L5), 5 min a pie.",
+      "story": "María Josefa Pimentel, duquesa de Osuna, encargó El Capricho en 1784, cuando esto era campo abierto, a los paisajistas franceses Jean-Baptiste Mulot y Pierre Provost. Este pino piñonero es probablemente de aquellos primeros años, así que tendría unos 230. Crece entre arbustos junto a la Casa del Cura, una pequeña ermita.\n\nEl parque pasó décadas abandonado y en la Guerra Civil fue puesto de mando militar. La ciudad lo restauró y lo reabrió en los años noventa. El pino es uno de sus pocos árboles singulares catalogados."
+    },
+    "mad_011": {
+      "name": "El madroño de la Plaza de la Lealtad",
+      "species": "Madroño (Arbutus unedo)",
+      "age_estimate": "más de 100 años",
+      "access": "Gratuito, plaza pública.",
+      "transport": "Banco de España (Metro L2), 3 min a pie.",
+      "story": "El escudo de Madrid muestra un oso empinándose sobre un madroño. Por ese emblema, la Comunidad de Madrid incorporó este ejemplar a su catálogo de árboles singulares en 2015. Los historiadores están bastante seguros de que el árbol del escudo de 1222 era de otra especie.\n\nLos madroños suelen ser arbustos de tres o cuatro metros. Este lleva más de un siglo creciendo, y sus ramas llegaron a pesar tanto que hubo que ponerle muletas de hierro para que no lo tumbaran. En noviembre y diciembre tiene a la vez flores blancas y los frutos rojos del año anterior. El fruto sabe a poco, y el nombre latino unedo significa \"come solo uno\"."
+    },
+    "mad_012": {
+      "name": "El cedro del Líbano del Prado",
+      "species": "Cedro del Líbano (Cedrus libani)",
+      "age_estimate": "de 120 a 235 años (las fuentes no coinciden)",
+      "access": "Gratuito, jardín público del paseo del Prado.",
+      "transport": "Banco de España (Metro L2) o Estación del Arte (Metro L1), 5 min a pie.",
+      "story": "De este cedro del Líbano circulan tres edades. El catálogo regional dice unos 120 años. Las guías del paseo del Prado dicen 232, con lo que sería casi tan viejo como el edificio del museo. Una tercera versión lo relaciona con 1871, cuando se trazó el jardín alrededor de la estatua de Velázquez, y es la más plausible de las tres.\n\nMide 26 metros de alto, 4,5 de perímetro y 22 de copa, así que es casi tan ancho como alto. Las ramas en capas planas son típicas de los cedros del Líbano viejos. En el propio Líbano solo quedan unos pocos bosquetes protegidos."
+    },
+    "mad_013": {
+      "name": "El almez de la Plaza de Murillo",
+      "species": "Almez (Celtis australis)",
+      "age_estimate": "unos 140 años",
+      "access": "Gratuito, plaza pública.",
+      "transport": "Estación del Arte (Metro L1), 4 min a pie.",
+      "story": "En Aragón hubo valles enteros que vivieron de la madera de almez. Las ramas jóvenes se doblan mucho antes de partirse, y los pueblos las cortaban para hacer mangos de horcas. Este almez mide 25 metros de alto, cerca del máximo registrado para la especie, y 3,9 metros de perímetro.\n\nTiene unos 140 años, de la época en que la plaza tomó su forma actual. Las flores, pequeñas y verdes, salen en abril, y los frutos, del tamaño de un guisante, pasan del naranja al casi negro. El almez aguanta bien la sequía, el viento y los humos de los coches."
+    },
+    "mad_014": {
+      "name": "La picea del Himalaya de la Plaza de Murillo",
+      "species": "Picea del Himalaya (Picea smithiana)",
+      "age_estimate": "de 140 a 235 años (las fuentes no coinciden)",
+      "access": "Gratuito, plaza pública.",
+      "transport": "Estación del Arte (Metro L1), 4 min a pie.",
+      "story": "Las ramas laterales de esta pícea del Himalaya cuelgan casi en vertical, y el árbol entero parece estar derritiéndose. Tiene las acículas más largas de todas las píceas. En estado silvestre crece en las montañas de Afganistán, Cachemira, Nepal y el Tíbet, y las primeras semillas llegaron a Europa en 1818, a Escocia.\n\nLas guías municipales dicen que esta tiene 140 años. La ficha botánica de la plaza habla de una plantación hacia 1790, pero eso es anterior a la llegada de las primeras semillas. Mide 22 metros. La especie se llama también morinda, una palabra del Himalaya para la miel de flores, por las gotas de resina de las piñas jóvenes."
+    },
+    "mad_015": {
+      "name": "El arce plateado de cuatro troncos de Cecilio Rodríguez",
+      "species": "Arce plateado (Acer saccharinum)",
+      "age_estimate": "más de 100 años",
+      "access": "Gratuito, parque público. Los Jardines de Cecilio Rodríguez tienen un horario más corto que el resto de El Retiro y cierran al anochecer.",
+      "transport": "Ibiza (Metro L9), 5 min a pie.",
+      "story": "Más o menos a la altura de la cabeza, este arce plateado se divide en cuatro troncos que sostienen una copa de 15 metros de diámetro. Los jardineros suelen corregir esa forma cuando el árbol es joven, y aquí no lo hicieron. Tiene más de 100 años y mide 20 metros de alto.\n\nLos arces plateados vienen de las vegas de los ríos del este de Estados Unidos. El nombre es por el envés de la hoja, tan pálido que una brisa cambia el color del árbol entero. El jardín se trazó en los años cuarenta, en un terreno reservado en 1929 para ampliar la casa de fieras del parque. Los pavos reales que andan por aquí son lo que quedó de aquel plan."
+    },
+    "mad_016": {
+      "name": "El cedro alto de la Avenida del Perú",
+      "species": "Cedro del Líbano (Cedrus libani)",
+      "age_estimate": "unos 120 años",
+      "access": "Gratuito, parque público.",
+      "transport": "Retiro (Metro L2), 10 min a pie dentro del parque, u O'Donnell (Metro L6), 8 min.",
+      "story": "Con 33 metros, este cedro del Líbano es el más alto de los árboles catalogados de El Retiro. Tiene unos 120 años y 3,3 metros de perímetro, y ya crecía aquí cuando se inauguró en 1907 la estatua del general Martínez Campos que tiene al lado.\n\nDe jóvenes, los cedros del Líbano son conos estrechos, y solo los viejos tienen la copa plana que sale en la bandera libanesa. Este está a medio camino, todavía en punta arriba y ya ancho por abajo. Pueden vivir más de mil años."
+    },
+    "mad_017": {
+      "name": "El eucalipto al norte del Estanque",
+      "species": "Eucalipto blanco (Eucalyptus globulus)",
+      "age_estimate": "más de 100 años",
+      "access": "Gratuito, parque público.",
+      "transport": "Retiro (Metro L2), 8 min a pie.",
+      "story": "Este eucalipto azul ocupó el lugar de otro. En febrero de 2015 la Comunidad de Madrid tachó de su catálogo de árboles singulares 43 ejemplares muertos o desaparecidos, entre ellos otro eucalipto del Retiro. En la misma orden añadió este, a unos cientos de metros, por su valor histórico.\n\nTiene más de 100 años y más de 20 metros de altura, con una copa casi igual de ancha. La especie es de Tasmania. Llegó a España en la década de 1860 con la idea de que desecaba marismas y ahuyentaba la malaria, y en el noroeste se plantó tanto que hoy es un problema. La gente lleva un siglo grabando iniciales en este tronco, y varios divulgadores del arbolado han pedido al parque un cartel y una barandilla baja."
+    },
+    "mad_018": {
+      "name": "El olmo del Paseo de la Castellana",
+      "species": "Olmo (Ulmus sp.)",
+      "access": "Gratuito; un árbol de calle en el Paseo de la Castellana, abierto a cualquier hora.",
+      "transport": "Rubén Darío (Metro L5), a pocos minutos a pie.",
+      "story": "La propia guía verde de Madrid, publicada en 2026, llama a este olmo el árbol de calle más antiguo de la ciudad. El título le llegó cuando se perdieron los dos últimos árboles de calle que eran más viejos. La guía no da su edad.\n\nMide 18 metros de alto y 3,8 metros de perímetro, con una copa de 14 metros de diámetro, y está protegido como árbol singular en el plan urbanístico de 1997. La Castellana se trazó como prolongación de los paseos del Prado y de Recoletos, un eje que según la guía quedó terminado en 1834."
+    },
+    "mad_019": {
+      "name": "El eucalipto de tronco blanco de El Retiro",
+      "species": "Eucalipto (Eucalyptus sp.)",
+      "access": "Gratuito, parque público.",
+      "how_to_recognise": "Un tronco alto, pálido y de corteza lisa que sube casi recto entre cedros oscuros y colgantes junto a un camino de grava, con la copa suelta y plateada muy por encima de la suya.",
+      "story": "Un eucalipto alto, de tronco liso y blanco como el hueso, en la esquina suroeste del Retiro, cerca de la calle de Alfonso XII. Está entre cedros oscuros. El eucalipto azul catalogado del parque crece al norte del estanque grande."
+    },
+    "mad_020": {
+      "name": "El eucalipto frondoso del Retiro",
+      "species": "Eucalipto (Eucalyptus sp.)",
+      "access": "Gratuito, parque público.",
+      "how_to_recognise": "Un eucalipto enorme de copa ancha y pesada, verde grisácea, sobre gruesas ramas pálidas, con una cuerda baja alrededor de la base, en un césped entre cedros oscuros y pinos piñoneros.",
+      "story": "Un eucalipto grande en el suroeste del Retiro, con la copa por encima de los cedros y pinos piñoneros que lo rodean. Está a un corto paseo al sur del eucalipto de tronco blanco, más esbelto, cerca de la calle de Alfonso XII."
+    },
+    "mad_021": {
+      "name": "El ginkgo bajo el Faro de Moncloa",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "unos 80 años, 20 arriba o abajo, según la estimación de un lector",
+      "access": "Gratuito; el Parque del Oeste es un parque público, abierto todos los días.",
+      "how_to_recognise": "Un ginkgo ancho, de ramas bajas, solo en el césped con la torre del Faro de Moncloa justo detrás; a finales de otoño sus hojas caídas forman un anillo amarillo alrededor del tronco.",
+      "story": "Este ginkgo crece en el césped del Parque del Oeste, a la sombra del mirador del Faro de Moncloa. Su tronco es corto y nudoso y se abre muy bajo en ramas largas que se extienden sobre la hierba; mide unos tres metros de contorno, según lo midió un visitante. Los ginkgos se vuelven de un amarillo mantequilla en otoño y pierden las hojas casi de golpe."
+    },
+    "mad_022": {
+      "name": "El olivo de 1396 del Retiro",
+      "species": "Olivo (Olea europaea)",
+      "age_estimate": "unos 627 años (el Ayuntamiento de Madrid lo data en 1396; el vivero que lo vendió admite 40 o 50 años arriba o abajo)",
+      "access": "Gratuito, en el parque del Retiro, abierto todos los días.",
+      "how_to_recognise": "Un olivo bajo y ancho, solo en un césped dentro de un cordón sobre postes cortos, con el tronco corto, hueco y muy acanalado bajo una copa densa de color gris plata.",
+      "story": "El Ayuntamiento de Madrid data este olivo en 1396, lo que lo convierte en el árbol más antiguo del Retiro, con unos 627 años. Creció en Carabaña, un pueblo a orillas del Tajuña al sureste de la ciudad, y un vivero familiar de allí lo vendió a Madrid para Un Árbol por Europa, una iniciativa europea de plantación de árboles. Está en el parque desde abril de 2023; según un visitante, sus raíces se prepararon durante dos años antes del traslado. El vivero admite 40 o 50 años arriba o abajo en su edad. Su tronco mide unos tres metros de perímetro, según midió un visitante."
+    }
   }
- ],
- "strings_note": "Per-tree fields: name, species (Spanish common name, same Latin), age_estimate, access, transport, story. Stories 150-250 words, same bar as the English, no em dashes.",
- "trees": {
-  "mad_001": {
-   "name": "El Ahuehuete del Parterre",
-   "species": "Ahuehuete (Taxodium mucronatum)",
-   "age_estimate": "de 200 a 390 años (la edad está realmente en disputa entre las fuentes)",
-   "access": "Gratuito, parque público.",
-   "transport": "Retiro (Metro L2) o Puerta de Alcalá, 5 min a pie.",
-   "story": "En Madrid a este árbol lo llaman El Abuelo. El cartel que tiene al lado dice que se plantó en 1633, cuando el Conde-Duque de Olivares abrió los terrenos que acabarían siendo El Retiro. Tendría entonces casi 400 años y sería el árbol más viejo de la ciudad.\n\nLos técnicos municipales lo dudan. El jardín que lo rodea se replantó por completo en 1714, y algunos especialistas creen que el árbol es posterior a 1814, o sea que andaría más cerca de los dos siglos.\n\nEs un ciprés de Moctezuma, un árbol mexicano que crece en humedales y puede vivir milenios. Su otro nombre, ahuehuete, viene del náhuatl y significa viejo del agua."
-  },
-  "mad_002": {
-   "name": "El cedro del Himalaya del Palacio de Cristal",
-   "species": "Cedro del Himalaya (Cedrus deodara)",
-   "age_estimate": "unos 150 años",
-   "access": "Gratuito, parque público.",
-   "transport": "Ibiza (Metro L9) o Retiro (Metro L2), 8 min a pie.",
-   "story": "Este cedro del Himalaya forma parte de la postal de siempre del Palacio de Cristal, junto al estanque que hay delante. El pabellón se construyó en 1887 para exponer plantas y animales traídos de Filipinas. Al cedro se le calculan unos 150 años, pero no consta cuándo se plantó.\n\nLa especie viene del Himalaya occidental, y su otro nombre, deodar, procede de una expresión sánscrita que significa madera de los dioses. Este ejemplar está protegido oficialmente como árbol singular."
-  },
-  "mad_003": {
-   "name": "El tejo de tres troncos del Palacio de Velázquez",
-   "species": "Tejo (Taxus baccata)",
-   "age_estimate": "más de 150 años",
-   "access": "Gratuito, parque público.",
-   "transport": "Ibiza (Metro L9), 10 min a pie.",
-   "story": "Este tejo tiene tres troncos que comparten una sola copa de 18 metros de diámetro. Miden 142, 120 y 140 centímetros de perímetro. El árbol tiene más de 150 años y solo 12 metros de altura, porque los tejos crecen despacio. Pueden vivir muchísimo, miles de años en buenas condiciones.\n\nCasi todo en un tejo es tóxico, salvo la carne que rodea la semilla. Este está protegido por la Comunidad de Madrid como árbol singular y tiene una valla de madera alrededor. El Palacio de Velázquez, a su lado, es una sala de exposiciones de 1883."
-  },
-  "mad_004": {
-   "name": "Los cipreses calvos del estanque del Palacio de Cristal",
-   "species": "Ciprés calvo (Taxodium distichum)",
-   "age_estimate": "unos 108 años",
-   "access": "Gratuito, parque público.",
-   "transport": "Ibiza (Metro L9) o Retiro (Metro L2), 8 min a pie.",
-   "story": "Varios cipreses calvos crecen directamente dentro del estanque que hay frente al Palacio de Cristal, con los troncos y las raíces bajas permanentemente sumergidos, un esquema de plantación que solo funciona porque esta conífera, a diferencia de casi cualquier otro árbol de piña, tolera y hasta prefiere el agua estancada. Los cipreses calvos desarrollan unas excrecencias de raíz por encima del agua llamadas neumatóforos, o rodillas de ciprés, que permiten a las raíces respirar el oxígeno que el suelo inundado no les da, una adaptación surgida en los pantanos del sureste de Estados Unidos y no en ningún sitio cercano a Madrid. Plantados hacia 1918, unas tres décadas después de que se levantara el pabellón de cristal en 1887, el grupo se ha convertido en una de las estampas más raras de un parque por lo demás dominado por plantaciones convencionales: coníferas adultas metidas hasta la pantorrilla en un estanque, duplicando su propia imagen en el agua de la que crecen. Uno de los ejemplares del grupo lleva la declaración de árbol singular de la Comunidad de Madrid, que protege una decisión de jardinería que en la España de 1918 era un experimento de verdad."
-  },
-  "mad_005": {
-   "name": "El ciprés del Real Jardín Botánico",
-   "species": "Ciprés mediterráneo (Cupressus sempervirens)",
-   "age_estimate": "unos 250 años",
-   "access": "Entrada de pago al Real Jardín Botánico.",
-   "transport": "Atocha (Metro L1) o Banco de España (Metro L2), 8 min a pie.",
-   "story": "Este ciprés tiene unos 250 años, más o menos los mismos que el jardín que lo rodea. Carlos III trasladó aquí el Real Jardín Botánico en 1781, junto a su nuevo paseo del Prado, y el árbol se plantó por esas fechas o ya crecía en este sitio. Es el más antiguo del jardín.\n\nDesde entonces ha pasado por la ocupación francesa durante la Guerra de la Independencia y por los años del siglo XIX en que el jardín estuvo cerrado y casi abandonado. Mide 32 metros de alto y unos 4 metros de perímetro."
-  },
-  "mad_006": {
-   "name": "El olmo del Cáucaso del Jardín Botánico",
-   "species": "Olmo del Cáucaso (Zelkova carpinifolia)",
-   "age_estimate": "unos 200 años",
-   "access": "Entrada de pago al Real Jardín Botánico.",
-   "transport": "Atocha (Metro L1) o Banco de España (Metro L2), 8 min a pie.",
-   "story": "Es una zelkova del Cáucaso, pariente de los olmos, y ha pasado sin problemas por un siglo de grafiosis que acabó con los olmos de verdad en toda Europa. La especie crece en bosques de montaña, de Georgia a Irán, y llegó a los jardines europeos en el siglo XVIII.\n\nEste árbol tiene unos 200 años y 4,85 metros de perímetro. Pasa de los 30 metros de alto, pero los botánicos y el personal del jardín discrepan en varios metros según cómo lo midan. Es uno de los árboles singulares protegidos de la Comunidad de Madrid."
-  },
-  "mad_007": {
-   "name": "La encina de la Glorieta del Trillo",
-   "species": "Encina (Quercus ilex)",
-   "age_estimate": "unos 300 años",
-   "access": "Gratuito, parque público.",
-   "transport": "Casa de Campo (Metro L5/L10), 20 min a pie o en la lanzadera del parque.",
-   "story": "Tres caminos de la Casa de Campo se juntan en esta encina, y la glorieta, la del Trillo, se llama así por ella. Tiene unos 300 años, 4,6 metros de perímetro y una copa de 18,5 metros de diámetro.\n\nLa mayor parte de su vida la ha pasado en terreno privado. La Casa de Campo fue coto real de caza desde el siglo XVI hasta 1931, cuando la Segunda República la abrió al público. Antes, los ciervos y los jabalíes de aquí eran para las cacerías de la Corona."
-  },
-  "mad_008": {
-   "name": "El pino carrasco del Campo del Moro",
-   "species": "Pino carrasco (Pinus halepensis)",
-   "age_estimate": "unos 150 años",
-   "access": "Gratuito, jardín público (cerrado los lunes).",
-   "transport": "Príncipe Pío (Metro L6/L10/Cercanías), 10 min a pie.",
-   "story": "Este pino carrasco crece bajo la fachada oeste del Palacio Real, en un terreno que perteneció durante siglos a la corona. Fue coto de caza, después campo de maniobras militares y, por poco tiempo, cantera de piedra para construir. Los jardines tomaron su forma actual en la década de 1890.\n\nEl pino tiene unos 150 años, 30 metros de altura y 2,55 metros de perímetro. Es uno de los seis árboles del Campo del Moro protegidos oficialmente como singulares. El pino carrasco es nativo del Mediterráneo y aguanta bien los veranos secos."
-  },
-  "mad_009": {
-   "name": "El Abuelo, el cedro del Parque del Oeste",
-   "species": "Cedro del Atlas (Cedrus atlantica)",
-   "age_estimate": "más de 150 años (la edad exacta no está confirmada)",
-   "access": "Gratuito, parque público.",
-   "transport": "Moncloa (Metro L3/L6), 10 min a pie.",
-   "story": "En el barrio llaman a este cedro del Atlas El Abuelo. Se le calculan más de 150 años, aunque su edad exacta no está establecida. Los cedros del Atlas vienen de las montañas de Marruecos y Argelia y no llegaron a los jardines europeos hasta alrededor de 1840, así que no puede ser de antes.\n\nEl Parque del Oeste se hizo a comienzos del siglo XX sobre antiguos vertederos y canteras, y hubo que rehacerlo después de los combates de la Guerra Civil. El cedro mide 26 metros de alto y 4,25 de perímetro, y es uno de los árboles singulares protegidos de la Comunidad de Madrid."
-  },
-  "mad_010": {
-   "name": "El pino piñonero de la Casa del Cura",
-   "species": "Pino piñonero (Pinus pinea)",
-   "age_estimate": "unos 230 años",
-   "access": "Gratuito, pero el aforo es limitado y conviene reservar con antelación; cerrado lunes y martes.",
-   "transport": "Canillejas (Metro L5), 15 min a pie, o El Capricho (Metro L5), 5 min a pie.",
-   "story": "María Josefa Pimentel, duquesa de Osuna, encargó El Capricho en 1784, cuando esto era campo abierto, a los paisajistas franceses Jean-Baptiste Mulot y Pierre Provost. Este pino piñonero es probablemente de aquellos primeros años, así que tendría unos 230. Crece entre arbustos junto a la Casa del Cura, una pequeña ermita.\n\nEl parque pasó décadas abandonado y en la Guerra Civil fue puesto de mando militar. La ciudad lo restauró y lo reabrió en los años noventa. El pino es uno de sus pocos árboles singulares catalogados."
-  },
-  "mad_011": {
-   "name": "El madroño de la Plaza de la Lealtad",
-   "species": "Madroño (Arbutus unedo)",
-   "age_estimate": "más de 100 años",
-   "access": "Gratuito, plaza pública.",
-   "transport": "Banco de España (Metro L2), 3 min a pie.",
-   "story": "El escudo de Madrid muestra un oso empinándose sobre un madroño. Por ese emblema, la Comunidad de Madrid incorporó este ejemplar a su catálogo de árboles singulares en 2015. Los historiadores están bastante seguros de que el árbol del escudo de 1222 era de otra especie.\n\nLos madroños suelen ser arbustos de tres o cuatro metros. Este lleva más de un siglo creciendo, y sus ramas llegaron a pesar tanto que hubo que ponerle muletas de hierro para que no lo tumbaran. En noviembre y diciembre tiene a la vez flores blancas y los frutos rojos del año anterior. El fruto sabe a poco, y el nombre latino unedo significa \"come solo uno\"."
-  },
-  "mad_012": {
-   "name": "El cedro del Líbano del Prado",
-   "species": "Cedro del Líbano (Cedrus libani)",
-   "age_estimate": "de 120 a 235 años (las fuentes no coinciden)",
-   "access": "Gratuito, jardín público del paseo del Prado.",
-   "transport": "Banco de España (Metro L2) o Estación del Arte (Metro L1), 5 min a pie.",
-   "story": "De este cedro del Líbano circulan tres edades. El catálogo regional dice unos 120 años. Las guías del paseo del Prado dicen 232, con lo que sería casi tan viejo como el edificio del museo. Una tercera versión lo relaciona con 1871, cuando se trazó el jardín alrededor de la estatua de Velázquez, y es la más plausible de las tres.\n\nMide 26 metros de alto, 4,5 de perímetro y 22 de copa, así que es casi tan ancho como alto. Las ramas en capas planas son típicas de los cedros del Líbano viejos. En el propio Líbano solo quedan unos pocos bosquetes protegidos."
-  },
-  "mad_013": {
-   "name": "El almez de la Plaza de Murillo",
-   "species": "Almez (Celtis australis)",
-   "age_estimate": "unos 140 años",
-   "access": "Gratuito, plaza pública.",
-   "transport": "Estación del Arte (Metro L1), 4 min a pie.",
-   "story": "En Aragón hubo valles enteros que vivieron de la madera de almez. Las ramas jóvenes se doblan mucho antes de partirse, y los pueblos las cortaban para hacer mangos de horcas. Este almez mide 25 metros de alto, cerca del máximo registrado para la especie, y 3,9 metros de perímetro.\n\nTiene unos 140 años, de la época en que la plaza tomó su forma actual. Las flores, pequeñas y verdes, salen en abril, y los frutos, del tamaño de un guisante, pasan del naranja al casi negro. El almez aguanta bien la sequía, el viento y los humos de los coches."
-  },
-  "mad_014": {
-   "name": "La picea del Himalaya de la Plaza de Murillo",
-   "species": "Picea del Himalaya (Picea smithiana)",
-   "age_estimate": "de 140 a 235 años (las fuentes no coinciden)",
-   "access": "Gratuito, plaza pública.",
-   "transport": "Estación del Arte (Metro L1), 4 min a pie.",
-   "story": "Las ramas laterales de esta pícea del Himalaya cuelgan casi en vertical, y el árbol entero parece estar derritiéndose. Tiene las acículas más largas de todas las píceas. En estado silvestre crece en las montañas de Afganistán, Cachemira, Nepal y el Tíbet, y las primeras semillas llegaron a Europa en 1818, a Escocia.\n\nLas guías municipales dicen que esta tiene 140 años. La ficha botánica de la plaza habla de una plantación hacia 1790, pero eso es anterior a la llegada de las primeras semillas. Mide 22 metros. La especie se llama también morinda, una palabra del Himalaya para la miel de flores, por las gotas de resina de las piñas jóvenes."
-  },
-  "mad_015": {
-   "name": "El arce plateado de cuatro troncos de Cecilio Rodríguez",
-   "species": "Arce plateado (Acer saccharinum)",
-   "age_estimate": "más de 100 años",
-   "access": "Gratuito, parque público. Los Jardines de Cecilio Rodríguez tienen un horario más corto que el resto de El Retiro y cierran al anochecer.",
-   "transport": "Ibiza (Metro L9), 5 min a pie.",
-   "story": "Más o menos a la altura de la cabeza, este arce plateado se divide en cuatro troncos que sostienen una copa de 15 metros de diámetro. Los jardineros suelen corregir esa forma cuando el árbol es joven, y aquí no lo hicieron. Tiene más de 100 años y mide 20 metros de alto.\n\nLos arces plateados vienen de las vegas de los ríos del este de Estados Unidos. El nombre es por el envés de la hoja, tan pálido que una brisa cambia el color del árbol entero. El jardín se trazó en los años cuarenta, en un terreno reservado en 1929 para ampliar la casa de fieras del parque. Los pavos reales que andan por aquí son lo que quedó de aquel plan."
-  },
-  "mad_016": {
-   "name": "El cedro alto de la Avenida del Perú",
-   "species": "Cedro del Líbano (Cedrus libani)",
-   "age_estimate": "unos 120 años",
-   "access": "Gratuito, parque público.",
-   "transport": "Retiro (Metro L2), 10 min a pie dentro del parque, u O'Donnell (Metro L6), 8 min.",
-   "story": "Con 33 metros, este cedro del Líbano es el más alto de los árboles catalogados de El Retiro. Tiene unos 120 años y 3,3 metros de perímetro, y ya crecía aquí cuando se inauguró en 1907 la estatua del general Martínez Campos que tiene al lado.\n\nDe jóvenes, los cedros del Líbano son conos estrechos, y solo los viejos tienen la copa plana que sale en la bandera libanesa. Este está a medio camino, todavía en punta arriba y ya ancho por abajo. Pueden vivir más de mil años."
-  },
-  "mad_017": {
-   "name": "El eucalipto al norte del Estanque",
-   "species": "Eucalipto blanco (Eucalyptus globulus)",
-   "age_estimate": "más de 100 años",
-   "access": "Gratuito, parque público.",
-   "transport": "Retiro (Metro L2), 8 min a pie.",
-   "story": "Este eucalipto azul ocupó el lugar de otro. En febrero de 2015 la Comunidad de Madrid tachó de su catálogo de árboles singulares 43 ejemplares muertos o desaparecidos, entre ellos otro eucalipto del Retiro. En la misma orden añadió este, a unos cientos de metros, por su valor histórico.\n\nTiene más de 100 años y más de 20 metros de altura, con una copa casi igual de ancha. La especie es de Tasmania. Llegó a España en la década de 1860 con la idea de que desecaba marismas y ahuyentaba la malaria, y en el noroeste se plantó tanto que hoy es un problema. La gente lleva un siglo grabando iniciales en este tronco, y varios divulgadores del arbolado han pedido al parque un cartel y una barandilla baja."
-  },
-  "mad_018": {
-   "name": "El olmo del Paseo de la Castellana",
-   "species": "Olmo (Ulmus sp.)",
-   "access": "Gratuito; un árbol de calle en el Paseo de la Castellana, abierto a cualquier hora.",
-   "transport": "Rubén Darío (Metro L5), a pocos minutos a pie.",
-   "story": "La propia guía verde de Madrid, publicada en 2026, llama a este olmo el árbol de calle más antiguo de la ciudad. El título le llegó cuando se perdieron los dos últimos árboles de calle que eran más viejos. La guía no da su edad.\n\nMide 18 metros de alto y 3,8 metros de perímetro, con una copa de 14 metros de diámetro, y está protegido como árbol singular en el plan urbanístico de 1997. La Castellana se trazó como prolongación de los paseos del Prado y de Recoletos, un eje que según la guía quedó terminado en 1834."
-  },
-  "mad_019": {
-   "name": "El eucalipto de tronco blanco de El Retiro",
-   "species": "Eucalipto (Eucalyptus sp.)",
-   "access": "Gratuito, parque público.",
-   "how_to_recognise": "Un tronco alto, pálido y de corteza lisa que sube casi recto entre cedros oscuros y colgantes junto a un camino de grava, con la copa suelta y plateada muy por encima de la suya.",
-   "story": "Un eucalipto alto, de tronco liso y blanco como el hueso, en la esquina suroeste del Retiro, cerca de la calle de Alfonso XII. Está entre cedros oscuros. El eucalipto azul catalogado del parque crece al norte del estanque grande."
-  },
-  "mad_020": {
-   "name": "El eucalipto frondoso del Retiro",
-   "species": "Eucalipto (Eucalyptus sp.)",
-   "access": "Gratuito, parque público.",
-   "how_to_recognise": "Un eucalipto enorme de copa ancha y pesada, verde grisácea, sobre gruesas ramas pálidas, con una cuerda baja alrededor de la base, en un césped entre cedros oscuros y pinos piñoneros.",
-   "story": "Un eucalipto grande en el suroeste del Retiro, con la copa por encima de los cedros y pinos piñoneros que lo rodean. Está a un corto paseo al sur del eucalipto de tronco blanco, más esbelto, cerca de la calle de Alfonso XII."
-  },
-  "mad_021": {
-   "name": "El ginkgo bajo el Faro de Moncloa",
-   "species": "Ginkgo (Ginkgo biloba)",
-   "age_estimate": "unos 80 años, 20 arriba o abajo, según la estimación de un lector",
-   "access": "Gratuito; el Parque del Oeste es un parque público, abierto todos los días.",
-   "how_to_recognise": "Un ginkgo ancho, de ramas bajas, solo en el césped con la torre del Faro de Moncloa justo detrás; a finales de otoño sus hojas caídas forman un anillo amarillo alrededor del tronco.",
-   "story": "Este ginkgo crece en el césped del Parque del Oeste, a la sombra del mirador del Faro de Moncloa. Su tronco es corto y nudoso y se abre muy bajo en ramas largas que se extienden sobre la hierba; mide unos tres metros de contorno, según lo midió un visitante. Los ginkgos se vuelven de un amarillo mantequilla en otoño y pierden las hojas casi de golpe."
-  }
- }
 }

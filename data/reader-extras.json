@@ -4171,6 +4171,23 @@
    },
    "tree": "peterborough/pbo_001"
   },
+  "b5cadb4d-d19d-4f2f-ab42-ef31040d880f": {
+   "extras": {
+    "1": {
+     "date": "2026-12-24",
+     "file": "mad_022-the-olive-of-1396-in-the-retiro-b5cadb4d-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the hollow, deeply fluted lower trunk with a dark cavity between two ribbed stems",
+     "in_new": "the whole trunk in the centre, cavity facing the camera",
+     "in_old": "the trunk at the bottom centre under the crown, the same fluted ribs and cavity"
+    }
+   },
+   "tree": "madrid/mad_022"
+  },
   "b724f1db-2429-4905-a291-fa1bf50132cd": {
    "extras": {
     "1": {
@@ -4357,6 +4374,17 @@
     }
    },
    "tree": "madeira/mdr_005"
+  },
+  "bb4fa165-8cb8-436b-adf5-de984334d7b7": {
+   "extras": {
+    "1": {
+     "date": "2026-12-24",
+     "reason": "other_tree",
+     "verdict": "left_out",
+     "what": "a wide view of the square's row of cherries before the Institut de France dome; which of these trunks is the lead's cannot be told"
+    }
+   },
+   "tree": "paris/par_082"
   },
   "bb69be6b-1be3-4e93-8adb-0477f0ce1745": {
    "extras": {

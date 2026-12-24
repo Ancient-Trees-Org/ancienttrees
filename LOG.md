@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-24 reader judge: Madrid's olive of 1396 and a Paris cherry live
+
+- **New in Madrid: madrid/mad_022, the Olive of 1396 in the Retiro.** A reader sent it as a photograph of our white-trunked eucalyptus (mad_019, 20 m off). It is a different tree, so it became a tree of its own. Madrid city council dates it to 1396, which makes it the oldest tree in the Retiro. It came from a nursery in Carabaña and was planted in the park in April 2023 (council press note and elDiario.es). The reader's photo leads and their trunk close-up is in the gallery. The pin is approximate: their build did not say whether the position was a fix. Madrid's oldest-tree answer, question texts, FAQ and count (now 22) were rewritten in English and Spanish, because they had named the Ahuehuete as the oldest tree.
+- **New in Paris: paris/par_082, the Cherry of Square Gabriel-Pierné**, in the row behind the Institut de France dome. The new Paris ambassador sent it with "not sure which tree"; it is none of the three trees the app offered. best_time is April blossom (Ville de Paris, Sortiraparis). The pin is approximate. Their second photograph is a wide view of the whole row, and I could not tell which trunk is this tree, so it was left off as `other_tree`. A French overlay entry was added, and the Paris count is now "63 more" in English and French.
+- Report 1000229 (bb4fa165) was settled by the new tree and closed. **Reports 1000228 and 1000230 stay open.** They are the same ambassador's "which tree" reports for sightings 0eccfd35 and 5824764c in the same square, but neither sighting has a photograph in the database yet (the intake ran again and found nothing), so neither can be judged. The next run takes them once their photos arrive.
+- Titles were added in seven languages. `--unjudged` was 0 at the start and the end. qa source checks, preflight (0 problems) and i18ncheck are all clean. No copyright notices, note checks, reader edits or feedback were waiting.
+
 ## 2026-12-24 city page: visitors' photographs two in a row (Hidde: "mockup voorstel ziet er prima uit bouw maar zo")
 
 - One photograph of 440 a row became two of 4:3 side by side, in the homepage shelf's measures. Four trees on a first screen where one stood, the Copenhagen list a quarter of its length.

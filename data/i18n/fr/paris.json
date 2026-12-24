@@ -2,7 +2,7 @@
   "_note": "Overlay français de Paris, écrit à la main le 2026-08-22. Traduction de rendu, pas de recherche : chaque fait, âge, espèce et note d'accès vient de data/cities/paris.json et y reste vérifié. Le vocabulaire suit celui que lit un Parisien sur un panneau municipal, arbres remarquables, circonférence du tronc, houppier, plutôt qu'un calque de l'anglais. Texte seul : coordonnées, photos, licences et parcours restent dans le fichier anglais.",
   "city": "Paris",
   "title": "Arbres remarquables de Paris",
-  "meta_description": "Paris classe ses arbres remarquables comme des monuments. Le robinier de 1601, planté par l'herboriste du roi, et 62 autres à portée de métro.",
+  "meta_description": "Paris classe ses arbres remarquables comme des monuments. Le robinier de 1601, planté par l'herboriste du roi, et 63 autres à portée de métro.",
   "intro": "Paris consigne ses 200 000 arbres d'alignement et de parc dans un registre ouvert, comme une archive civique, et en distingue une poignée comme arbres remarquables. Ses deux doyens sont père et fils, deux robiniers faux-acacias élevés il y a quatre siècles à partir de graines américaines par l'herboriste du roi Jean Robin et son fils Vespasien, et tous deux fleurissent encore chaque printemps. On trouve parmi eux le plus vieil arbre de la ville, le plus haut, et une adresse qui porte un orme depuis le Moyen Âge. Chacun est à un trajet de métro.",
   "question_title": "Quel est le plus vieil arbre de Paris ? (1601)",
   "question_meta": "Le robinier du square René-Viviani, planté en 1601, est le plus vieil arbre de Paris. Son histoire, son adresse exacte et 62 autres arbres tout près.",
@@ -532,6 +532,13 @@
       "access": "Jardin public gratuit ; horaires selon la saison, voir paris.fr/lieux/jardin-des-serres-d-auteuil-1780.",
       "story": "L'arbre qui a donné son nom à la térébenthine est d'ordinaire un arbuste des collines méditerranéennes, et celui-ci est devenu un arbre d'une dizaine de mètres. La Ville de Paris le classe remarquable pour sa rareté botanique et son ampleur, et juge ses dimensions exceptionnelles pour une espèce traditionnellement bien plus modeste.\n\nC'est un pistachier térébinthe, Pistacia terebinthus, cousin du pistachier, dont la sève a d'abord servi à fabriquer l'essence de térébenthine. Chez cette espèce, chaque arbre est mâle ou femelle, et celui-ci est une femelle. Il penche au-dessus de la pelouse, le long des grandes serres du jardin des Serres d'Auteuil, et son tronc mesure 170 centimètres de tour.",
       "how_to_recognise": "Un tronc unique et penché, vert de mousse, sous une large couronne de branches tortueuses, sur la pelouse juste à côté de la longue serre, le panneau de la Ville de Paris « Pistachier térébinthe » à son pied."
+    },
+    "par_082": {
+      "name": "Le Cerisier du square Gabriel-Pierné",
+      "species": "Cerisier (Prunus sp.)",
+      "access": "Gratuit, square public ; les horaires changent avec la saison.",
+      "how_to_recognise": "L'un des cerisiers alignés du petit square derrière la coupole de l'Institut de France : un tronc trapu et moussu dans un cercle de pavés, qui s'ouvre en plusieurs larges branches au-dessus des bancs de pierre sculptés en livres ouverts.",
+      "story": "Chaque mois d'avril, ce cerisier et le reste de son alignement couvrent de fleurs blanches un minuscule square derrière la coupole de l'Institut de France. Le square Gabriel-Pierné a été aménagé rue de Seine en 1938 et a reçu en 1968 le nom du compositeur et organiste ; ses bancs de pierre sont sculptés en forme de livres ouverts."
     }
   }
 }
