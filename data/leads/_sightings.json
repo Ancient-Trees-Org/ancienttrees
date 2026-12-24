@@ -23296,6 +23296,41 @@
    "seen": "2026-12-23",
    "published_as": "philadelphia/phl_024",
    "judged": "2026-12-23"
+  },
+  {
+   "sighting_id": "d0dd5049-dceb-42d0-8a34-ab29b3a968af",
+   "user_id": "p_48cd024c76fcb12fe2d458cc",
+   "mine": false,
+   "name": "Old Caesar",
+   "unsure_among": null,
+   "species": "Eucalyptus tereticornis ‘Forest Red Gum’",
+   "age": "450",
+   "girth_cm": 740,
+   "girth_hugs": null,
+   "note": "Old Caesar is the oldest known tree in the Ipswich area, estimated to be around 450-475 years old - self-sown around 1550.",
+   "latitude": -27.6646798579705,
+   "longitude": 152.515748120782,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_48cd024c76fcb12fe2d458cc/D0DD5049-DCEB-42D0-8A34-AB29B3A968AF.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/d0dd5049-dceb-42d0-8a34-ab29b3a968af-extra-1.jpg"
+   ],
+   "extra_months": [
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-24"
   }
  ]
 }
