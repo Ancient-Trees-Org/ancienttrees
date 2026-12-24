@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-24 night run, sixth attempt: shelf empty, nothing shipped
+
+- No claims standing, `leads.py --ready` is 0, `passcheck.py --pending` holds only duplicates, stale files and the held Wexford lime (pin is in Bunclody, needs a verify pass; own research paused). Taiwan's file is already published. No pass dispatched because nothing is workable; no product change.
+
 ## 2026-12-24 write pass: three more Canadian trees, app first
 
 - **Three trees written and live in the app**: the Goldstream redcedar (vic_011, over 12 m round) and the Prospector's Trail Douglas-firs (vic_012, a pair near 60 m) in Goldstream Provincial Park under Victoria, and the 1918 Colorado blue spruce in Reader Rock Garden (cgy_001, new place Calgary). Earlier runs held them for one register source or no dated sighting; neither is on the closed list, so they ship flagged, pins approximate, with recognition lines. Titles in eight languages.
