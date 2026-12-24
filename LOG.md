@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-24 reader judge: nothing from readers, another test upload held
+
+- No product change. The only queued photograph (ee68a9af, sent for the Totteridge Yew lon_001) came from our own UI-test account again ("Demo", the test phone's Amsterdam point) with the same shrine camphor picture. Held `wrong_tree` as test data. Nothing on the page changed and no mail went out.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, feedback, further photographs or mailed words. The 12 own-account leads stay as they were. `--unjudged` was 0 at the start and the end. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-24 reader judge: the Fused Plane gets its first photograph, a new tree in Hoorn
 
 - **Paris, par_061 The Fused Plane of the Champ de Mars**: a Paris ambassador's photograph from the Eiffel Tower's west pillar, the tower's leg in the frame and plane bark and seed balls in the crown, is now the page's first photograph (its lead). The base stands partly behind the security fence.
