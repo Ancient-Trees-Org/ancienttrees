@@ -34,8 +34,8 @@
   },
   "bath": {
    "impressions": 255,
-   "kept_trees": 2,
-   "trees": 2,
+   "kept_trees": 1,
+   "trees": 1,
    "place_page": false
   },
   "tenerife": {
@@ -418,8 +418,8 @@
   },
   "granada": {
    "impressions": 50,
-   "kept_trees": 4,
-   "trees": 4,
+   "kept_trees": 3,
+   "trees": 3,
    "place_page": true
   },
   "seattle": {
@@ -1029,12 +1029,6 @@
    "place_page": false
   },
   "aruba": {
-   "impressions": 0,
-   "kept_trees": 1,
-   "trees": 1,
-   "place_page": false
-  },
-  "ashbrittle": {
    "impressions": 0,
    "kept_trees": 1,
    "trees": 1,

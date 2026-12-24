@@ -236,6 +236,8 @@ def reader_page(tree):
     picture, or we ourselves could give (thin_pages.reader_content plus
     reader_added). readerPage() in site/src/lib/app-first.ts is the same."""
     from thin_pages import reader_content
+    # A reader's pin alone puts nothing of theirs on the page.
+    tree = {k: v for k, v in tree.items() if k != "pin_source"}
     return bool(reader_added(tree) or reader_content(tree))
 
 

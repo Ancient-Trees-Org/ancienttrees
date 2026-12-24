@@ -135,6 +135,10 @@ const split = { inTown, away };
 const onMap = mapTrees(city);
 const restCount = onMap.length - trees.length;
 const shotCount = trees.filter((t) => ownShot(t)).length;
+// Large: what a visitor photographed. The other trees with a page (a note, a
+// find, a photographer who gave us theirs) are rows under it, in map order.
+const big = shotCount > 0 ? inTown.filter((t) => ownShot(t)) : inTown;
+const small = shotCount > 0 ? inTown.filter((t) => !ownShot(t)) : [];
 /** The card's photograph is the visitor's own, so the name under it is true. */
 const cardTree = (t: any) => { const p = ownShot(t); return p ? { ...t, photo: p } : t; };
 function byline(t: any): string {
@@ -219,7 +223,7 @@ const title = fitTitle([
 ]);
 // Facts counted from what is on the page, nothing written ahead of them.
 const oldestLine = oldestHere && ageShort(oldestHere as any, ui("en"), "en")
-  ? ` The oldest on it is ${oldestHere.name.replace(/^The /, "the ")}, ${ageShort(oldestHere as any, ui("en"), "en")}.` : "";
+  ? ` The oldest is ${oldestHere.name.replace(/^The /, "the ")} (${ageShort(oldestHere as any, ui("en"), "en")}).` : "";
 const nNotes = quotes.length === 1 ? "one note" : `${quotes.length} notes`;
 const intro = shotCount > 0
   ? `${onMap.length} old trees in ${cityName} are on the map. Visitors photographed ${shotCount} of them${quotes.length ? ` and wrote ${nNotes}` : ""}.${oldestLine}`
@@ -346,7 +350,7 @@ const avgLng = markers.reduce((s, m) => s + m.lng, 0) / markers.length;
                    placeRow={{ share: ui("en").share, copied: ui("en").shareCopied, close: ui("en").photoClose }} />
       </div>
       <div class="sheet-body">
-      <PlaceIntro text={intro} readMore={ui("en").readMore}>
+      <PlaceIntro text={intro} readMore={ui("en").readMore} open>
         {/* ONE SLIM WHITE BOX (direction C, Hidde, 2026-11-05): the ambassador.
             The Plus row has its own box under the trees (2026-11-06).
             .city-box in style.css. */}
@@ -360,27 +364,11 @@ const avgLng = markers.reduce((s, m) => s + m.lng, 0) / markers.length;
       </PlaceIntro>
       <h2 class="city-section-head">{shotCount > 0 ? "Photographed by visitors" : "Added by visitors"}</h2>
       <div class="city-shots">
-        {split.inTown.map((t) => (
+        {big.map((t) => (
           <TreeCard tree={cardTree(t)} citySlug={cslug} treeSlug={tslugs[t.id]} index={trees.indexOf(t) + 1}
                     variant="full" note="" byHtml={byline(t)} headingLevel={2} canTick />
         ))}
       </div>
-      {split.away.length > 0 && (
-        <section class="day-trips" id="day-trips">
-          <h2 class="day-trips-head">{ui("en").dayTripAway}</h2>
-          {split.away.map((g) => (
-            <Fragment>
-              <p class="day-trip-where"><strong>{g.trip.place}</strong>{ui("en").dayTripWhere(g.trip.place, g.trip.km, g.trip.dir).slice(g.trip.place.length)}</p>
-              <div class="city-shots">
-                {g.trees.map((t) => (
-                  <TreeCard tree={cardTree(t)} citySlug={cslug} treeSlug={tslugs[t.id]} index={trees.indexOf(t) + 1}
-                            variant="full" note="" byHtml={byline(t)} headingLevel={3} canTick />
-                ))}
-              </div>
-            </Fragment>
-          ))}
-        </section>
-      )}
       {quotes.length > 0 && (
         <section class="city-notes" id="city-notes">
           <h2 class="city-section-head">What visitors wrote</h2>
@@ -401,6 +389,33 @@ const avgLng = markers.reduce((s, m) => s + m.lng, 0) / markers.length;
               </div>
             ))}
           </div>
+        </section>
+      )}
+      {small.length > 0 && (
+        <section class="city-more">
+          <h2 class="city-section-head">More trees in {cityName}</h2>
+          <div class="tree-rows">
+            {small.map((t) => (
+              <TreeCard tree={t} citySlug={cslug} treeSlug={tslugs[t.id]} index={trees.indexOf(t) + 1}
+                        variant="row" note="" headingLevel={3} canTick />
+            ))}
+          </div>
+        </section>
+      )}
+      {split.away.length > 0 && (
+        <section class="day-trips" id="day-trips">
+          <h2 class="day-trips-head">{ui("en").dayTripAway}</h2>
+          {split.away.map((g) => (
+            <Fragment>
+              <p class="day-trip-where"><strong>{g.trip.place}</strong>{ui("en").dayTripWhere(g.trip.place, g.trip.km, g.trip.dir).slice(g.trip.place.length)}</p>
+              <div class="city-shots">
+                {g.trees.map((t) => (
+                  <TreeCard tree={cardTree(t)} citySlug={cslug} treeSlug={tslugs[t.id]} index={trees.indexOf(t) + 1}
+                            variant="full" note="" byHtml={byline(t)} headingLevel={3} canTick />
+                ))}
+              </div>
+            </Fragment>
+          ))}
         </section>
       )}
       {restCount > 0 && (

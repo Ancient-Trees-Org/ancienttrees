@@ -8,6 +8,15 @@ import Breadcrumbs from "../components/Breadcrumbs.astro";
 import { breadcrumbSchema, ldScript, SITE_SCHEMA, BASE_URL } from "../lib/schema";
 import { submitLink } from "../lib/tree-copy";
 import { pressNumbers, nf } from "../lib/press";
+import { getCollection } from "astro:content";
+import { cityIsRenderable } from "../lib/trees";
+import { collectionHasPage } from "../lib/collection-rank";
+
+// A list is linked while it has a page (the Google cut, 2026-12-24).
+const webCities = new Map((await getCollection("cities")).filter(cityIsRenderable).map((c) => [c.id, c]));
+const listed = new Set((await getCollection("collectionPages"))
+  .filter((c) => c.data.status !== "needs_curation" && collectionHasPage(c, webCities)).map((c) => c.data.slug));
+const hasPage = (slug: string) => listed.has(slug);
 
 const n = pressNumbers();
 const canonical = `${BASE_URL}/press`;
@@ -35,9 +44,9 @@ const graph = [
     <p>Ancient Trees maps the oldest and most remarkable trees of the world's cities, one tree at a time, with sources recorded per tree. {nf(n.trees)} trees in {n.cities} cities across {n.countries} countries so far, {n.species} distinct species, {n.sourced} of them carrying their sources on the page.</p>
 
     <h2>Stories from the data</h2>
-    <p><strong>August 2026: Europe's oldest city trees are mostly immigrants.</strong> {n.nn} of the {n.eu_trees} trees we map in European cities are species that are not native to Europe, and the commonest of all, the London plane ({n.plane} trees in {n.plane_cities} cities), exists nowhere in the wild. The individual arrivals carry the story: an ombu in Seville said to have come back with Christopher Columbus's son around 1529, Paris's oldest tree grown from seed posted out of the Appalachians in 1601, a London mulberry left over from a royal silk scheme that failed because silkworms will not eat black mulberry leaves. <a href="/collections/europes-oldest-trees-are-immigrants">The full list</a>.</p>
-    <p><strong>August 2026: which European city gives a tree lover the best single afternoon?</strong> Measured by how many remarkable trees stand within one walk of each other, not by how many a city has. <a href="/collections/europes-best-tree-city-trips">The ranking</a>.</p>
-    <p><strong>Standing: the oldest tree in every country we map.</strong> One tree per country, each with its sources. <a href="/collections/the-oldest-tree-in-every-country-we-map">The list</a>.</p>
+    <p><strong>August 2026: Europe's oldest city trees are mostly immigrants.</strong> {n.nn} of the {n.eu_trees} trees we map in European cities are species that are not native to Europe, and the commonest of all, the London plane ({n.plane} trees in {n.plane_cities} cities), exists nowhere in the wild. The individual arrivals carry the story: an ombu in Seville said to have come back with Christopher Columbus's son around 1529, Paris's oldest tree grown from seed posted out of the Appalachians in 1601, a London mulberry left over from a royal silk scheme that failed because silkworms will not eat black mulberry leaves.{hasPage("europes-oldest-trees-are-immigrants") && <Fragment> <a href="/collections/europes-oldest-trees-are-immigrants">The full list</a>.</Fragment>}</p>
+    <p><strong>August 2026: which European city gives a tree lover the best single afternoon?</strong> Measured by how many remarkable trees stand within one walk of each other, not by how many a city has.{hasPage("europes-best-tree-city-trips") && <Fragment> <a href="/collections/europes-best-tree-city-trips">The ranking</a>.</Fragment>}</p>
+    <p><strong>Standing: the oldest tree in every country we map.</strong> One tree per country, each with its sources.{hasPage("the-oldest-tree-in-every-country-we-map") && <Fragment> <a href="/collections/the-oldest-tree-in-every-country-we-map">The list</a>.</Fragment>}</p>
     <p>A local angle is one email away: for any of the {n.cities} cities we can supply that city's own fact sheet, its oldest tree, its story and what stands within a walk.</p>
 
     <h2>Press kit</h2>

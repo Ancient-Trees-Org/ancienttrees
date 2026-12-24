@@ -10,12 +10,14 @@ interface Props {
   readMore: string;
   /** /explore only: hooks for its text and its ambassador box (ex-*). */
   live?: boolean;
+  /** A short intro shown whole, without Read more (the city page). */
+  open?: boolean;
 }
-const { text, readMore, live } = Astro.props as Props;
+const { text, readMore, live, open } = Astro.props as Props;
 ---
 {/* /explore's world line is one sentence, so it starts open (no Read more);
     a searched country's intro closes it again (map.ts _headFor). */}
-<div class={live ? "city-intro is-open" : "city-intro"} id={live ? "ex-intro" : undefined}>
+<div class={live || open ? "city-intro is-open" : "city-intro"} id={live ? "ex-intro" : undefined}>
   <p class="lede">{text}</p>
   <button type="button" class="city-intro-more">{readMore}</button>
   {live && <div id="ex-box"></div>}

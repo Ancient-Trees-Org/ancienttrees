@@ -4842,7 +4842,7 @@ body:has(.tree-page) { padding-bottom: calc(70px + env(safe-area-inset-bottom));
    it and when (reader-names-js.ts, the tree page's byline). */
 .city-shots { padding: 0 0 8px; }
 .city-shots .tree-card { margin-bottom: 14px; }
-.city-shots .tree-card .tree-card-photo:not(.tree-card-tile) { height: auto; aspect-ratio: 4 / 5; max-height: 460px; }
+.city-shots .tree-card .tree-card-photo:not(.tree-card-tile) { width: 100%; height: 440px; aspect-ratio: auto; }
 .tree-card .tree-card-by { position: relative; z-index: 1; display: flex; align-items: center; min-height: 24px;
   margin: 0 var(--gutter); font-size: 13px; color: var(--ink-mid); }
 .tree-card-by .rn-byline { font-size: 13px; }
@@ -4854,4 +4854,4 @@ body:has(.tree-page) { padding-bottom: calc(70px + env(safe-area-inset-bottom));
 .city-notes .td-note { background: #fff; border: 1px solid var(--cream-dark); }
 .city-note-tree { display: inline-flex; align-items: center; min-height: 44px; margin: 0 0 -10px; font-size: 13px; font-weight: 600; color: var(--moss); }
 .city-rest p { margin: 0; padding: 0 var(--gutter) 14px; font-size: 14px; line-height: 1.5; color: var(--ink-mid); }
-@media (max-width: 899px) { .panel.is-detail .city-notes, .panel.is-detail .city-rest { display: none; } }
+@media (max-width: 899px) { .panel.is-detail .city-notes, .panel.is-detail .city-rest, .panel.is-detail .city-more > .city-section-head { display: none; } }

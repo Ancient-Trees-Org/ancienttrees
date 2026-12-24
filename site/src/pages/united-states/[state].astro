@@ -12,7 +12,7 @@ import { nTrees } from "../../lib/tree-count";
 import { ageInSentence } from "../../lib/age-short";
 import Base from "../../layouts/Base.astro";
 import TreeCard from "../../components/TreeCard.astro";
-import { placeHref } from "../../lib/place-page";
+import { placeHref, placeHasPage } from "../../lib/place-page";
 import { cityIsRenderable, renderableTrees, cityIsOnMap, mapTrees, treeSlugsForCity, type CityEntry } from "../../lib/trees";
 import { collectionEntries, collectionHasPage, MODES } from "../../lib/collection-rank";
 import { GROUP_ORDER, speciesGroup, speciesCommon, speciesScientific, speciesPageSlugs } from "../../lib/species";
@@ -169,7 +169,7 @@ const graph = [
   { "@type": "CollectionPage", name: `Oldest trees in ${state}`, description, url: canonical,
     ...(faceUrl ? { image: metaImageUrls(faceUrl) } : {}) },
   { "@type": "ItemList", name: `Places in ${state}`,
-    itemListElement: ranked.map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.name, url: `${BASE_URL}/${c.slug}` })) },
+    itemListElement: ranked.filter((c) => placeHasPage(c.slug)).map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.name, url: `${BASE_URL}/${c.slug}` })) },
   breadcrumbSchema(crumbItems, canonical),
 ];
 const headExtra = mapHead() + ogImage + "\n" + ldScript(graph);

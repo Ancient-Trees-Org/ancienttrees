@@ -108,7 +108,9 @@ export function readerSignal(t: any): boolean {
  * reader_content() are the same test. */
 export function readerPage(t: any): boolean {
   load();
-  if (readerSignal(t) || noted!.has(t?.id)) return true;
+  // A reader's pin alone puts nothing of theirs on the page. (The page loader
+  // drops pin_source, redirect-map.ts reads the raw file: both must agree.)
+  if (readerSignal({ ...t, pin_source: undefined }) || noted!.has(t?.id)) return true;
   if (t?.found_by_reader?.sighting_id) return true;
   if ((t?.photos ?? []).some((p: any) => p?.source === "contributor")) return true;
   const p = t?.photo;
