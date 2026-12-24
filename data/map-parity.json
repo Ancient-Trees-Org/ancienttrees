@@ -794,7 +794,8 @@
    "web": "404.astro with /api/gone.json: an old address opens /explore#tree=<id> or the place on the map; pins and search rows of such trees link to /explore#tree=<id>",
    "ios": "WebLink.swift: #tree=<id> on /explore and on a place, and an old /<city>/<tree> address finds the tree by its name (in the next build)",
    "android": "WebLink.kt: the same (in the next build)",
-   "status": "same"
+   "status": "open",
+   "owed": "ios and android: written and tested here, reaches phones with the next app builds"
   }
  ]
 }
