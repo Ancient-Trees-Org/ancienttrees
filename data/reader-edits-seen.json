@@ -6559,6 +6559,23 @@
     "species": null
    }
   },
+  "d0dd5049-dceb-42d0-8a34-ab29b3a968af": {
+   "seen_at": "2026-12-24T07:31:43",
+   "tree": "calvert/cvq_001",
+   "values": {
+    "age": "450",
+    "girth_cm": 740,
+    "lat": -27.66468,
+    "lng": 152.515748,
+    "months": [
+     12,
+     12
+    ],
+    "name": "Old Caesar",
+    "note": "7b2821c8ee292752",
+    "species": "Eucalyptus tereticornis ‘Forest Red Gum’"
+   }
+  },
   "d154ad48-c150-4631-ad2c-f192da020616": {
    "seen_at": "2026-12-02T07:51:51",
    "tree": "exton/ext_001",
