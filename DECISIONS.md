@@ -1,5 +1,9 @@
 # Decisions
 
+## 2026-12-24: the Google cut, web pages only where a reader gave something
+
+Hidde, after Google had kept showing us about 50 times a day since 28 September: "misschien is nu te hard ingrijpen beter dan niet hard genoeg", then "dus doe alles". The rule in one line: a tree has a web page when it carries a reader's photograph, note or find (`readerPage()` in app-first.ts, `reader_page()` in findable.py), or is one of the 98 with proven visits, clicks or links (data/web-pages-kept.json); a place has one with three reader trees (place-page.ts). The rest is on the map and in the apps, and its old address is a 404 that takes people to the map (404.astro, /api/gone.json). Translations and park pages are off. Undo: `WEB_CUT = false` in both files, `PLACE_PAGE_MIN_TREES`, `PARK_PAGES_OFF`, and rename pages/_<lang> back. Nothing structural changes again until a week after the January 2027 core update; verdict end of March 2027. Full terms: blueprint v1.30.
+
 ## 2026-12-24: doubt about a reader's tree is a new tree, not a hold
 
 On a yang na held in Chiang Mai because nobody could match its trunk: "just put it as a new tree if youre doubting in these situation and send an email", and "ik zou zorgen dat dingen niet tegengehouden worden, maar gewoon live geknald worden". So: the photograph has its own exact location, our pin is confirmed, the two are apart, and the trunk cannot be matched, then it goes live as a new tree with the ordinary mail, until something proves it is the same one. One check first: another photograph of the same visit, from the same spot, that does show our trunk means the location is off and the photograph is ours.

@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-24 the Google cut
+
+- Tree pages 4,967 to about 1,290, place pages to 107, translations and park pages off, one sitemap for Google (sitemap-recrawl.xml is gone). City pages show visitors' photographs and notes first (Contract C v1.30).
+- A removed address is a real 404; 404.astro reads /api/gone.json and opens the tree or the place on the map. Search on the site still finds every tree and place.
+- Both apps: an old link to a tree without a page opens that tree (WebLink.swift, WebLink.kt), from the next builds.
+- Next: nothing structural until a week after the January core update. First look then, verdict end of March 2027.
+
 ## 2026-12-24 the two new ambassadors have their mail, and a doubt that was none
 
 The Perth and Paris ambassadors were answered in their own threads with the standard mail (Hidde: "verstuur alle 4"), and it is recorded, so the automatic welcome does not come on top. The Cedar of Père Lachaise is out of data/pin-doubts.json: our pin stands 0 m from the Paris tree register, with the same girth and height, so there was nothing to ask. Look a spot up ourselves before it goes in that file. The Old Jarrah Tree in Armadale stays in: Wikipedia is 41 m from our pin and a reader moved it 99 m.
