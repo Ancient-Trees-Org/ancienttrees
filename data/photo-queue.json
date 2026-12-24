@@ -147295,6 +147295,22 @@
      "height": 4000
     }
    ]
+  },
+  "anu_001": {
+   "city": "Anuradhapura",
+   "name": "Jaya Sri Maha Bodhi",
+   "checked": "2026-12-24",
+   "candidates": [
+    {
+     "title": "File:Anuradhapura Bo Tree at Jaya Sri Maha Bodhi (2).jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Anuradhapura_Bo_Tree_at_Jaya_Sri_Maha_Bodhi_%282%29.jpg/500px-Anuradhapura_Bo_Tree_at_Jaya_Sri_Maha_Bodhi_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:Anuradhapura_Bo_Tree_at_Jaya_Sri_Maha_Bodhi_(2).jpg",
+     "licence": "CC BY-SA 4.0",
+     "author": "Pierre André Leclercq",
+     "judged": "approve",
+     "verdict": "the sacred trunk behind its golden fence, daylight, in leaf, fills the frame"
+    }
+   ]
   }
  },
  "notes": [
