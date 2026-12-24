@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-24 night run (third attempt): nothing to ship
+
+- No claims stood, leads.py --ready is 0, every verified research file is stale or a duplicate, own research is paused, reader_words has nothing waiting. The only open BUG row is the Perth tree count (ESC-2026-12-15), which waits for Hidde to say whether the bare count on a hand-moved map is enough. The iOS scheduled CI failure needs a session on the Mac.
+
 ## 2026-12-24 reader judge: nothing from readers, one more test upload held
 
 - No product change. The only queued photograph (ccfe17da, sent for the Totteridge Yew lon_001) was again our own UI-test account ("Demo", the test phone's Amsterdam point) with the shrine camphor picture. Held `wrong_tree` as test data, nothing on the page changed, no mail.
