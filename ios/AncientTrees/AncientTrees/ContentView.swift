@@ -764,9 +764,8 @@ struct ContentView: View {
         // it, which would leave `nearby` set and every later tree
         // waiting behind a banner nobody can see.
         .onChange(of: rootSheet != nil) { _, open in if open { nearby = nil } }
-        // INSIDE .appObjects, never after it: the form behind "Not really" reads
-        // Account, and above the stores it trapped for everybody who tapped it
-        // (nine phones, builds 48 and 51; ReviewNotReallyWalk).
+        // INSIDE .appObjects, never after it, as everything here that can open a
+        // screen: a form above the stores trapped on nine phones (builds 48, 51).
         .reviewAsk(reviewPrompt)
         .modifier(PushAsk(busy: pushWaits, treeOpen: treeOpen))
         .modifier(PushTap(store: store, navigator: navigator))
@@ -1301,7 +1300,7 @@ struct ContentView: View {
             } else if args.contains("-signin") {
                 rootSheet = .signIn(.keepTree("The Last Elm of Stationsplein"))
             } else if args.contains("-review-ask") {
-                // The review ask, openable without a finger. In real use it
+                // Apple's review dialog, openable without a finger. In real use it
                 // fires only after the third different tree page closes, and
                 // its fired set persists per install, so nobody who has used
                 // the app for a week can reach it again by tapping. A screen

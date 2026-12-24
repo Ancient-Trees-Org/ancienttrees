@@ -4,9 +4,9 @@
 // Convention: Apple's own developer guidance says to use the native
 // SKStoreReviewController prompt (never a homemade rating screen) and to ask
 // once somebody has shown engagement, at a pause rather than mid-task. Never
-// from a button and never on launch. Since 2026-10-06 a plain "are you
-// enjoying it?" question comes first, as Polarsteps does; see ReviewAsk below
-// and CONVENTIONS.md.
+// from a button and never on launch. No question of our own in front of it
+// since 2026-12-24 (Hidde: "Haal hem weg"); see ReviewAsk below and
+// CONVENTIONS.md.
 //
 // WHAT COUNTS AS ENGAGEMENT CHANGED ON 2026-09-04, on Hidde's ruling:
 // "afgevinkte bomen is wel te lang - ik denk naar 3 bomen bekeken in de
@@ -45,7 +45,8 @@ public final class ReviewPrompt {
     private let yesKey = "reviewPrompt.yes.v1"
     private let maxAsks = 3
     private let quietDays = 7.0
-    /// After a "Yes": silent until a NEWER version and this many days.
+    /// After a "Yes" to the question builds up to 1.0.8 asked first: silent
+    /// until a NEWER version and this many days.
     static let yesQuietDays = 120.0
     private let version: String
     private let suppressedOverride: Bool?
@@ -83,19 +84,14 @@ public final class ReviewPrompt {
 
     public var seenCount: Int { seen.count }
 
-    /// The version and day somebody said "Yes", until the one ask after it.
+    /// The version and day somebody said "Yes" to the question older builds
+    /// asked (up to 1.0.8), until the one ask after it. Nothing writes it any
+    /// more; it is still read so those people are not asked again too soon.
     private var yes: (version: String, date: Date)? {
         get {
             guard let d = defaults.dictionary(forKey: yesKey),
                   let v = d["version"] as? String, let t = d["date"] as? Date else { return nil }
             return (v, t)
-        }
-        set {
-            if let newValue {
-                defaults.set(["version": newValue.version, "date": newValue.date], forKey: yesKey)
-            } else {
-                defaults.removeObject(forKey: yesKey)
-            }
         }
     }
 
@@ -158,7 +154,7 @@ public final class ReviewPrompt {
         if let yes {
             guard Self.asksAgainAfterYes(yesVersion: yes.version, yesDate: yes.date,
                                          version: version, now: now) else { return false }
-            self.yes = nil
+            defaults.removeObject(forKey: yesKey)
             last = now
             pending = true
             return true
@@ -171,35 +167,8 @@ public final class ReviewPrompt {
         f.insert(name)
         fired = f
         last = now
-        lastFired = name
         pending = true
         return true
-    }
-
-    /// The ask was due but never reached the screen (another sheet, a page
-    /// still leaving): the milestone goes back unfired, so it is asked at the
-    /// next pause rather than lost (release walk 2026-11-26).
-    public func notShown(_ name: String?) {
-        guard let name else { return }
-        var f = fired
-        f.remove(name)
-        fired = f
-        last = nil
-    }
-
-    /// The milestone the last `consider()` fired, for `notShown`.
-    public private(set) var lastFired: String?
-
-    /// A "Yes" quiets the asking until a newer version, at least four months
-    /// on (Hidde, 2026-10-20). Apple never tells an app whether somebody
-    /// rated, so a yes that never became a rating gets one more chance, as
-    /// Apple's own sample asks once per version; somebody who did rate
-    /// usually sees nothing then, because iOS does not show its dialog
-    /// again. Every milestone counts as fired from here. A "Not really"
-    /// leaves the later milestones in place.
-    public func answeredYes(now: Date = Date()) {
-        fired = Set(Self.milestones.map(\.name))
-        yes = (version, now)
     }
 }
 
@@ -214,77 +183,31 @@ public final class ReviewPrompt {
 /// will take, and adding one generic closure to that chain tipped it into
 /// "unable to type-check this expression in reasonable time".
 ///
-/// Applied BEFORE the root's `.appObjects`, so the sheets below get the app's
-/// stores. It sat after it until 2026-12-15, and "Not really" trapped on the
-/// missing Account every time it was tapped (ReviewNotReallyWalk).
-///
-/// FIRST A QUESTION, since 2026-10-06 (Hidde: "Polarsteps doet dat ook
-/// gewoon"). The old comment said Guideline 5.6.1 forbids an "are you
-/// enjoying this?" step in front of the system dialog. It does not: 5.6.1
-/// disallows CUSTOM REVIEW PROMPTS, meaning a homemade rating screen in
-/// place of Apple's, and the "no gating" rule people quote is Google Play's.
-/// Polarsteps and many apps on the store ask a plain question first. A yes
-/// gets Apple's own dialog; a no opens the feedback form, which is the
-/// better outcome for somebody unhappy and for us: they are heard, and we
-/// learn what is wrong instead of reading it in a one-star review.
+/// NO QUESTION FIRST, since 2026-12-24 (Hidde: "Haal hem weg"). From 2026-10-06
+/// our own "Are you enjoying Ancient Trees?" came before Apple's dialog, and
+/// only a Yes reached it. Apple's rules name "filtered" feedback among the ways
+/// to be expelled (section 3), Google's in-app review guide asks for no question
+/// at all, and it brought next to no feedback. Feedback has its own row in
+/// Settings.
 struct ReviewAsk: ViewModifier {
     let prompt: ReviewPrompt
     @Environment(\.requestReview) private var requestReview
-    @State private var asking = false
-    @State private var feedback = false
-    @State private var wantsFeedback = false
-    @State private var wantsReview = false
-    @State private var shown = false
 
     /// How long after a pause the ask waits, so the page that noticed has
-    /// finished leaving: asked while a tree page was still sliding away, iOS
-    /// never showed the sheet, `asking` stayed true, and every other sheet of
-    /// the app (collect, add a photo) silently refused to open until the app
-    /// was killed (release walk 2026-11-26: after the third tree page).
+    /// finished leaving: asked while a tree page is still sliding away, iOS
+    /// may drop it (release walk 2026-11-26).
     static let settle: Duration = .milliseconds(800)
-    /// How long the sheet gets to appear before the ask is given up.
-    static let mustAppearWithin: Duration = .milliseconds(1500)
 
     func body(content: Content) -> some View {
         content
             .onChange(of: prompt.pending) { _, now in
                 guard now else { return }
                 prompt.pending = false
-                let fired = prompt.lastFired
                 Task { @MainActor in
                     try? await Task.sleep(for: Self.settle)
-                    shown = false
-                    asking = true
-                    try? await Task.sleep(for: Self.mustAppearWithin)
-                    // Never on screen: let go, so the rest of the app's
-                    // sheets work, and keep the milestone for next time.
-                    if asking && !shown {
-                        asking = false
-                        prompt.notShown(fired)
-                    }
+                    requestReview()
                 }
             }
-            // THE ONE SHEET (Kit/BrandSheet.swift, 2026-10-10). The feedback
-            // form opens once this one has gone, because two sheets cannot
-            // swap in one frame. Apple's dialog waits for the same reason:
-            // asked for while our sheet is still leaving, iOS may drop it.
-            .sheet(isPresented: $asking, onDismiss: {
-                if wantsFeedback { wantsFeedback = false; feedback = true }
-                if wantsReview { wantsReview = false; requestReview() }
-            }) {
-                BrandSheet(
-                    icon: "heart",
-                    title: String(localized: "Are you enjoying Ancient Trees?"),
-                    // Why a rating matters (Hidde, 2026-10-14). Allowed: 5.6.1
-                    // forbids rewarding or requiring a review, not explaining it.
-                    message: String(localized: "A rating helps other tree lovers find the app."),
-                    buttons: [
-                        .primary(String(localized: "Yes", comment: "answer to: are you enjoying Ancient Trees?"), id: "review-yes") { prompt.answeredYes(); wantsReview = true; asking = false },
-                        .secondary(String(localized: "Not really", comment: "answer to: are you enjoying Ancient Trees?"), id: "review-no") { wantsFeedback = true; asking = false },
-                    ])
-                .onAppear { shown = true }
-            }
-            .sheet(isPresented: $feedback) { ContributeView(feedbackMode: true) }
     }
 }
 

@@ -2623,14 +2623,15 @@ never a homemade rating screen in its place (that is what Guideline 5.6.1
 actually disallows: "custom review prompts"). Never wire it to a "Rate us"
 button.
 
-**A plain question first is allowed and is what we do, corrected by Hidde on
-2026-10-06** ("Polarsteps doet dat ook gewoon"). This entry used to say 5.6.1
-forbids an "are you enjoying this?" step as satisfaction gating. It does
-not; the no-gating rule is Google Play's, and Polarsteps asks exactly that on
-the App Store. So: a native alert, "Are you enjoying Ancient Trees?", Yes
-opens Apple's dialog, Not really opens the feedback form. The cost of having
-been wrong for a month was every unhappy reader going unheard. Ask at the end of a sequence the person has just
-completed successfully, never on launch and never mid-task.
+**No question of our own first, since 2026-12-24** (Hidde: "Haal hem weg").
+From 2026-10-06 "Are you enjoying Ancient Trees?" came before the dialog and
+only a Yes reached it. Google's in-app review guide says an app shouldn't ask
+any question before the card, "Do you like the app?" by name. Apple's section 3
+counts "filtered" feedback among the ways to be expelled from the Developer
+Program; it does not name this question. It also brought next to nothing: of
+16 messages from the feedback form, at most one looked like it came from "Not
+really". Feedback has its own row in Settings. Ask at the end of a sequence the
+person has just completed successfully, never on launch and never mid-task.
 
 **What counts, corrected by Hidde on 2026-09-04: trees LOOKED AT, not
 trees ticked off** ("afgevinkte bomen is wel te lang - ik denk naar 3
@@ -2669,12 +2670,11 @@ expected behaviour and never evidence of a bug here.
 already reviewed the app").** The fired set lives in UserDefaults per
 install, so an installed phone that has asked never asks again by tapping.
 On a device: delete the app, reinstall, open three DIFFERENT tree pages and
-close the third; our alert appears. After Yes, Apple's dialog follows the
+close the third. Apple's dialog follows the
 rules above (development build always, TestFlight never, App Store when
 Apple decides; Apple's page says nothing about a person who has already
-rated, read 2026-10-09). On a simulator or in the sweep: `-review-ask`
-launches straight into the alert (`scripts/appsweep.py` screen
-"review-ask").
+rated, read 2026-10-09). On a simulator: `-review-ask` raises Apple's
+dialog a beat after launch.
 
 Read 2026-09-03:
 - https://developer.apple.com/documentation/storekit/requesting-app-store-reviews

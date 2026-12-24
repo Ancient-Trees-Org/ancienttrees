@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-24 no question of our own before the stores' rating dialogs (Hidde: "Haal hem weg")
+
+- "Are you enjoying Ancient Trees?" is gone. Android: the switch android_review_question is off, so installed apps go straight to Google's card at their next start. iPhone: out of the code, ships with 1.0.9. Same three moments, same limits; feedback stays in Settings.
+- **1.0.9 must be built from main after this change**, or it still carries the question.
+- Why: Google's in-app review guide forbids such a question, Apple's section 3 names "filtered" feedback, and it brought next to no feedback (CONVENTIONS.md "Asking for an App Store review").
+
 ## 2026-12-24 reader judge: the Blackfriars Champion Plane has its first photograph
 
 - **Cardiff, crd_004 The Blackfriars Champion Plane**: a reader's winter photograph of the whole tree, bare, beside the low outline walls of the friary in Bute Park, 59 m from our pin, now leads a page that had no photograph (December, `season_seen` bare).

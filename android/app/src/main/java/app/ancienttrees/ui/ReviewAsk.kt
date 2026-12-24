@@ -8,8 +8,6 @@
 //   tick (the payoff). Never from a button, never on launch.
 // - Three milestones (3, 10, 25 trees seen), each at most once, at least seven
 //   days apart, three asks in the install's lifetime.
-// - A plain question first (Hidde, 2026-10-06: "Polarsteps doet dat ook
-//   gewoon"): Yes goes to the store, Not really opens the feedback form.
 // - After a Yes: silent until a NEWER version and at least 120 days (Hidde,
 //   2026-10-20); every milestone counts as fired from then. Not really leaves
 //   the later milestones in place.
@@ -20,12 +18,10 @@
 // The screen that notices only raises `pending`; the ROOT draws the sheet
 // (ReviewAskHost), because the screen that notices is usually the one going away.
 //
-// ON ANDROID Yes opens Google Play's own review card (the Play review library),
-// as the iPhone's Yes opens Apple's (Hidde, 2026-11-10: "prima doe dat"). Google's
-// guide (developer.android.com/guide/playcore/in-app-review) asks for no question
-// before the card; no enforcement case was found, so the question stays as on the
-// iPhone, behind the remote switch android_review_question (data/app-switches.json).
-// Switched off, the card comes at the same moments without the question. Google
+// GOOGLE'S CARD ALONE since 2026-12-24 (Hidde: "Haal hem weg"): the remote switch
+// android_review_question (data/app-switches.json) is off, because Google's guide
+// (developer.android.com/guide/playcore/in-app-review) asks for no question before
+// the card. The question below shows only if that switch goes on again. Google
 // decides whether the card actually shows (a quota) and never says; only when
 // the request itself fails does the Play Store page open instead.
 
