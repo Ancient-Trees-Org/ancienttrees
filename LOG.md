@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-24 night run: the smoke test works again
+
+- **Rung 2, the smoke test (red since the Google cut).** It picked the first folder with a matching .html as the "city", and after the cut that was /account, whose settings page has no save heart, so the stale-session, signed-in and every-button checks all failed on "no save heart". `scripts/smoke_test.py` now takes the first city whose tree page carries the save button. Not yet seen green: the next deploy's smoke run says.
+- The iOS app's two latest runs on main were cancelled (timeout and a newer push), not failed on a test. The one open app bug (Perth count, 2026-12-15) waits for the reader to confirm. Nothing from the reader judge was waiting. Own research is paused, so no trees were written this window.
+
 ## 2026-12-24 reader judge: one note check closed, nothing else waited
 
 - **The note under the Rubber Fig of the Ronda Sud (castellon-de-la-plana/cdp_001) flagged as a given fact holds no number**: it mentions an estimated girth, and the visitor's estimate of about six metres is already in the story. Closed `holds`, nothing on the page changed.
