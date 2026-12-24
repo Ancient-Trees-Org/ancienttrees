@@ -7,7 +7,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { DATA } from "./data-dir";
 import type { CityEntry, Tree } from "./trees";
-import { treeIsRenderable, renderableTrees } from "./trees";
+import { renderableTrees } from "./trees";
 
 // Widened 2026-09-18 while measuring our coverage of the world's best-known
 // parks (scripts/park_demand.py). Six words were missing and the gap was
@@ -166,11 +166,10 @@ export interface ParkGroup {
 }
 
 /** (city_slug, park name) -> group, mirroring group_trees_by_park(). */
-export function groupTreesByPark(cities: CityEntry[]): Map<string, ParkGroup> {
+export function groupTreesByPark(cities: CityEntry[], treesOf: (c: CityEntry) => Tree[] = renderableTrees): Map<string, ParkGroup> {
   const groups = new Map<string, ParkGroup>();
   for (const city of cities) {
-    for (const t of renderableTrees(city)) {
-      if (!treeIsRenderable(t)) continue;
+    for (const t of treesOf(city)) {
       const name = parkKey(t);
       if (!name) continue;
       const key = parkGroupKey(city.id, name);

@@ -5,7 +5,7 @@ import { getCollection } from "astro:content";
 import { nTrees } from "../lib/tree-count";
 import Base from "../layouts/Base.astro";
 import Breadcrumbs from "../components/Breadcrumbs.astro";
-import { cityIsRenderable, renderableTrees } from "../lib/trees";
+import { cityIsRenderable, mapTrees } from "../lib/trees";
 import { belongsInCityIndex } from "../lib/city-index";
 import { cityFace } from "../lib/images";
 import { browseCard } from "../lib/browse-card";
@@ -40,7 +40,7 @@ const row = (c: (typeof allPlaces)[number]) => ({
   slug: c.id,
   city: c.data.city,
   country: c.data.country,
-  count: renderableTrees(c).length,
+  count: mapTrees(c).length,
   face: cityFace(c.data, 400),
 });
 const published = allPlaces.filter(belongsInCityIndex).map(row);
@@ -61,8 +61,8 @@ function card(p: (typeof published)[number]): string {
 }
 
 const canonical = `${BASE_URL}/cities`;
-const title = fitTitle(["Every City We Have Mapped", "Ancient Trees by City"], canonical);
-const description = "Every city on the map, by country: the remarkable old trees of each, with their stories and exact spots.";
+const title = fitTitle(["Ancient Trees by City"], canonical);
+const description = "Cities by country, with visitors' photographs and notes of their remarkable old trees and the exact spot of each.";
 const crumbItems: [string, string | null][] = [["Home", BASE_URL], ["Cities", null]];
 const total = published.reduce((s, p) => s + p.count, 0);
 
@@ -79,8 +79,8 @@ const graph = [
 <Base title={title} description={description} canonical={canonical} headExtra={ldScript(graph)}>
 <main class="content-page">
   <Breadcrumbs items={crumbItems} />
-  <h1>Every city we have mapped</h1>
-  <p class="answer-first">{published.length} cities, {total} trees. Pick a city for its trees, or open <a href="/explore">the map</a> to see what is near you.</p>
+  <h1>Ancient trees by city</h1>
+  <p class="answer-first">{published.length} cities, {total} trees. Pick a city for its trees, or open <a href="/explore">the map</a> for every other place.</p>
   {countryGroups.map(([country, cities]) => (
     <Fragment>
       <h2 class="cindex-country">{country}</h2>

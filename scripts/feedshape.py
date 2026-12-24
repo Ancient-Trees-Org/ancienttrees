@@ -143,7 +143,7 @@ def profile(value, prefix="", out=None, depth=0):
 
 def fetch(path):
     try:
-        with urllib.request.urlopen(LIVE + path, timeout=30) as r:
+        with urllib.request.urlopen(urllib.request.Request(LIVE + path, headers={"User-Agent": "AncientTreesBot/1.0"}), timeout=30) as r:
             return json.loads(r.read())
     except (urllib.error.URLError, TimeoutError, ValueError, OSError):
         return None

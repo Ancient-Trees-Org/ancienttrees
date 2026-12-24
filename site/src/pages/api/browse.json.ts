@@ -136,8 +136,9 @@ export async function GET() {
     })
     .filter((c) => c.trees.length > 0);
 
+  // Every tree in the app, page or not (the Google cut, 2026-12-24).
   // The website's own park grouping, keyed the way /parks keys its intros.
-  const parkGroups = groupTreesByPark(cities);
+  const parkGroups = groupTreesByPark(cities, feedTreesOf);
   const parks = (await getCollection("parks")).map((p) => {
     const g = parkGroups.get(parkGroupKey(p.data.city_slug, p.data.park));
     const trees = g?.trees ?? [];
@@ -180,7 +181,7 @@ export async function GET() {
       // The country has its own page at /<slug>, the rule [country].astro
       // builds by, so the app's share button links only to pages that exist
       // (Hidde, 2026-11-04: "Japan ook deelbaar, net zoals een stad").
-      ...(inCountry.length >= COUNTRY_MIN_CITIES ? { page: true } : {}),
+      ...(inCountry.filter(cityIsRenderable).length >= COUNTRY_MIN_CITIES ? { page: true } : {}),
     };
   }).filter((c) => c.count > 0);
 
@@ -189,7 +190,7 @@ export async function GET() {
   // CARDS to print, not about which species exist, so it stays on that page:
   // the app still needs a face and an intro for a species page it can reach
   // from any tree.
-  const speciesMembers = groupTreesBySpecies(cities as CityEntry[]);
+  const speciesMembers = groupTreesBySpecies(cities as CityEntry[], feedTreesOf);
   const species = (await getCollection("species")).map((s) => {
     const members = speciesMembers.get(s.data.common_name ?? "") ?? [];
     return {
