@@ -47,7 +47,7 @@ import sys
 import unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LANGS = ("en", "es", "it", "nl", "de", "pt", "fr", "ja")
+LANGS = ("en", "es", "it", "nl", "de", "pt", "fr", "ja", "ko")
 DAY = datetime.timedelta(days=1)
 
 FIRST = 3 * DAY
@@ -65,7 +65,7 @@ POPULAR, TRIP_POPULAR = 20, 15        # people who opened it in a month
 OLD_NEAR = 150                        # close by a younger tree is worth telling (Hidde, 2026-12-22)
 APART = 1                             # km between two trees told one after the other
 NO_PHOTO_EVERY, FAR_EVERY = 28 * DAY, 28 * DAY  # far: over 50 km from them, one a month (Hidde, 2026-12-22)
-TITLE_MAX = {"ja": 19}  # else 38: what an iPhone 17 Pro shows on one line, seen 2026-12-18
+TITLE_MAX = {"ja": 19, "ko": 22}  # else 38: what an iPhone 17 Pro shows on one line, seen 2026-12-18
 PHOTO = "https://caimvxiyrtifilimlkqw.supabase.co/storage/v1/object/public/photos/%s-500.jpg"
 
 CLOSED = re.compile(r"paid|ticket|interior courtyard|by appointment|entry fee|admission|guided tour|not public|private|"
@@ -500,6 +500,17 @@ TEXT = {
            "ask": "近くに特別な木はありますか", "ask_b": "追加すると、ほかの人も見つけられます。",
            "first": "近くにはまだ地図に載った木がありません", "first_b": "ご存じの木を追加すると、最初の一本になります。",
            "here": "近くにあります。", "away": "約{far}先です。", "in": "（{place}）", "shot": "訪れた人が撮影しました。", "saved": "保存した{n}の近くです。"},
+    # Korean: no particle straight after a name, which would have to follow its last sound.
+    "ko": {"near": "근처의 나무: {n}", "gift": "추천하는 나무: {n}",
+           "new": "새로 추가된 나무: {n}",
+           "peak": "지금이 절정: {n}", "popular": "인기 있는 나무: {n}",
+           "old": "{n}, 약 {age}살", "old_s": "약 {age}살이에요.",
+           "trip": "떠나 볼 만한 나무: {n}",
+           "story": "{n} 이야기", "no_photo": "사진이 없는 나무: {n}",
+           "no_photo_s": "아직 사진이 없는 나무예요", "no_photo_b": "언젠가 지나는 길에 들러 보세요.",
+           "ask": "근처에 특별한 나무가 있나요?", "ask_b": "추가하면 다른 사람들도 찾아갈 수 있어요.",
+           "first": "근처에는 아직 지도에 나무가 없어요", "first_b": "아는 나무를 추가하면 첫 번째 나무가 돼요.",
+           "here": "근처에 있어요.", "away": "약 {far} 떨어져 있어요.", "in": "{place}에 있어요.", "shot": "방문자가 사진을 찍었어요.", "saved": "저장한 나무 근처예요: {n}."},
 }
 # WHEN THE NAME IS TOO LONG FOR THE LINE, THE NEWS IS THE TITLE and the name opens the
 # words under it (Hidde, 2026-12-18, on "De tamme kastanje van Lytham" alone in a title:
@@ -513,9 +524,10 @@ NEWS = {
     "it": {"new_any": "Novità sulla mappa", "peak_any": "Ora al suo meglio", "popular_any": "Tra i più visti di questo mese", "legend": "Una leggenda vicino a te", "aged": ("Un albero di circa {age} anni", "Alberi di circa {age} anni vicino a te"), "special": "Un albero speciale vicino a te", "specials": "Alberi speciali vicino a te", "special2": "Questo albero è vicino a te", "by": "Lì vicino: {m}.", "new": "Novità sulla mappa, vicino a te", "peak": "Ora al suo meglio, vicino a te", "popular": "Tra i più visti vicino a te", "trip": "Un'idea per una gita", "far2": "La storia di un albero speciale", "far": ("Un albero con una storia: {place}", "Alberi con una storia: {place}"), "saved": "Novità vicino a un albero salvato"},
     "pt": {"new_any": "Novidade no mapa", "peak_any": "Agora no seu melhor", "popular_any": "Entre as mais vistas este mês", "legend": "Uma lenda perto de ti", "aged": ("Uma árvore com cerca de {age} anos", "Árvores com cerca de {age} anos"), "special": "Uma árvore especial perto de ti", "specials": "Árvores especiais perto de ti", "special2": "Esta árvore fica perto de ti", "by": "Mesmo ao lado: {m}.", "new": "Novidade no mapa, perto de ti", "peak": "Agora no seu melhor, perto de ti", "popular": "Entre as mais vistas perto de ti", "trip": "Vale o passeio", "far2": "A história de uma árvore especial", "far": ("Uma árvore com história: {place}", "Árvores com história: {place}"), "saved": "Nova árvore perto de uma que guardaste"},
     "ja": {"new_any": "地図に加わった木", "peak_any": "今が見頃の木", "popular_any": "今月人気の木", "legend": "近くの木に伝わる物語", "aged": "近くにある樹齢約{age}年の木", "special": "近くにある特別な木", "specials": "近くにある特別な木々", "special2": "この木は近くにあります", "by": "{n}の近くです。", "new": "近くに木が追加されました", "peak": "近くの木が今見頃です", "popular": "近くで人気の木", "trip": "足をのばす価値のある木", "far2": "ある特別な木の物語", "far": "{place}の木の物語", "saved": "保存した木の近くに追加されました"},
+    "ko": {"new_any": "지도에 새로 추가된 나무", "peak_any": "지금이 절정인 나무", "popular_any": "이달에 인기 있는 나무", "legend": "근처 나무에 전해지는 전설", "aged": "근처에 있는 약 {age}살 나무", "special": "근처에 있는 특별한 나무", "specials": "근처에 있는 특별한 나무들", "special2": "이 나무가 근처에 있어요", "by": "저장한 나무: {n}.", "new": "근처에 나무가 추가됐어요", "peak": "근처 나무가 지금 절정이에요", "popular": "근처에서 인기 있는 나무", "trip": "찾아가 볼 만한 나무", "far2": "특별한 나무 이야기", "far": "{place}의 나무 이야기", "saved": "저장한 나무 근처에 추가됐어요"},
 }
 # A tree whose name does not say what it is ("Old Baldy").
-IS = {"en": "It is {a}.", "nl": "Het is {a}.", "de": "Es ist {a}.", "fr": "C'est {a}.", "es": "Es {a}.", "it": "È {a}.", "pt": "É {a}.", "ja": "{a}です。"}
+IS = {"en": "It is {a}.", "nl": "Het is {a}.", "de": "Es ist {a}.", "fr": "C'est {a}.", "es": "Es {a}.", "it": "È {a}.", "pt": "É {a}.", "ja": "{a}です。", "ko": "나무 종류: {a}."}
 # The same news with the tree's kind in it, always with "near you". Two blind readings of 2026-12-20: what
 # happened or a striking kind ("Near you: a giant sequoia") beats a vague title, an ordinary kind ("New on the
 # map: an elm") does worse than the plain sentence (85 of 120). So only for STRIKING kinds, or with a story.
@@ -530,9 +542,10 @@ KIND = {
     "it": {"legend": "Vicino a te, {a} con una leggenda", "special": "Vicino a te, {a} con una storia", "near": "Vicino a te: {a}", "new": "Novità vicino a te: {a}", "popular": "Popolare vicino a te: {a}"},
     "pt": {"legend": "{A} com lenda, perto de ti", "special": "{A} com história, perto de ti", "near": "Perto de ti: {a}", "new": "Novidade perto de ti: {a}", "popular": "Popular perto de ti: {a}"},
     "ja": {"legend": "伝説の残る{a}が近くに", "special": "近くの{a}の物語", "near": "近くにある{a}", "new": "近くの新着：{a}", "popular": "近くで人気：{a}"},
+    "ko": {"legend": "전설이 깃든 근처의 {a}", "special": "근처의 {a} 이야기", "near": "근처에 있는 {a}", "new": "근처에 새로 추가된 {a}", "popular": "근처에서 인기 있는 {a}"},
 }
 ARTICLES = {"en": "The", "nl": "De|Het", "de": "Der|Die|Das", "fr": "Le|La|Les|L'|L’|Un|Une", "es": "El|La|Los|Las",
-            "it": "Il|Lo|La|I|Gli|Le|L'|L’", "pt": "O|A|Os|As", "ja": "$^"}
+            "it": "Il|Lo|La|I|Gli|Le|L'|L’", "pt": "O|A|Os|As", "ja": "$^", "ko": "$^"}
 
 
 TREE_WORD = r"(?i)\b(?:tree|oak|yew|lime|elm|ash|beech|kauri|poplar|cedar|pine|plane|chestnut|mahogany|cypress|maple|lind[ae]n?|sycamore)$"
@@ -1112,7 +1125,7 @@ def title_and_body(got, lang, names, cat=None, miles=False, form="ask"):
         latin = re.search(r"\((\w+)(?: (?:x )?([\w-]+))?", t["species"])
         a = latin and (nouns().get(" ".join(filter(None, latin.groups()))) or nouns().get(latin.group(1)))
         kind_of = a[lang] if a else ""
-        bare = kind_of if lang == "ja" else re.sub(r"^\w+[\s'’]", "", kind_of)
+        bare = kind_of if lang in ("ja", "ko") else re.sub(r"^\w+[\s'’]", "", kind_of)
         fact = IS[lang].format(a=kind_of) if a else None
         if t["visitor"]:  # the news that tempts most (Hidde, 2026-12-17)
             fact = w["shot"]

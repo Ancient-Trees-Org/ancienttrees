@@ -156,9 +156,9 @@ just a month. An evergreen or a tree that looks the same all year gets no
 `best_time` at all: scarcity is what makes the badge worth anything, and an
 empty field is a correct answer.
 
-## Titles in seven languages
+## Titles in eight languages
 
-Each tree you write also gets its title in nl, de, fr, es, it, pt and ja (Hidde, 2026-12-14): our titles are descriptions, so "The Oak of Baarn" is "De eik van Baarn" on a Dutch phone. Place, park and person names and a tree's own established name stay as they are. Write them into a file as {"nl": {"<id>": "..."}, ...} and run `python3 scripts/tree_titles.py --apply <file>`; `--todo` lists what is missing.
+Each tree you write also gets its title in nl, de, fr, es, it, pt, ja and ko (Hidde, 2026-12-14; Korean 2026-12-24): our titles are descriptions, so "The Oak of Baarn" is "De eik van Baarn" on a Dutch phone. Place, park and person names and a tree's own established name stay as they are. Write them into a file as {"nl": {"<id>": "..."}, ...} and run `python3 scripts/tree_titles.py --apply <file>`; `--todo` lists what is missing.
 
 ## Species names
 

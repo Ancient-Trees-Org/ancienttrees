@@ -4,6 +4,8 @@
 
 Hidde, after leaning to Korean earlier that day without deciding: "ik heb geen geduld dus ik zeg korea ook aanzetten en daar ook een persronde voor klaar zetten", then "dit betekende koreaanse taal", "voor de app". So the apps only: no /ko pages, no new pages for Google. The press round goes ahead although Korea has twelve trees and stood as archived on the press map.
 
+Later that day, on a table of what Korean lacked next to the other languages: "Ja, alles gelijk", tree titles, both mails, notifications (written, off) and store text (shown to him first); "website niet". The unsubscribe page has Korean because the mail lands there; nothing links to it from the site.
+
 ## 2026-12-24: the Google cut, web pages only where a reader gave something
 
 Hidde, after Google had kept showing us about 50 times a day since 28 September: "misschien is nu te hard ingrijpen beter dan niet hard genoeg", then "dus doe alles". The rule in one line: a tree has a web page when it carries a reader's photograph, note or find (`readerPage()` in app-first.ts, `reader_page()` in findable.py), or is one of the 98 with proven visits, clicks or links (data/web-pages-kept.json); a place has one with three reader trees (place-page.ts). The rest is on the map and in the apps, and its old address is a 404 that takes people to the map (404.astro, /api/gone.json). Translations and park pages are off. Undo: `WEB_CUT = false` in both files, `PLACE_PAGE_MIN_TREES`, `PARK_PAGES_OFF`, and rename pages/_<lang> back. Nothing structural changes again until a week after the January 2027 core update; verdict end of March 2027. Full terms: blueprint v1.30.

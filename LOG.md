@@ -23,7 +23,9 @@
 ## 2026-12-24 the apps in Korean, and a press round for Korea
 
 - **Both apps speak Korean** (Hidde: "korea ook aanzetten ... koreaanse taal ... voor de app"): every string on iPhone and Android, the iPhone's permission questions, tree kinds for about 84 in 100 trees (`data/species-names-hand.json` holds the ones Wikipedia lacks), the titles of our twelve Korean trees, and places findable by their Korean name (서울, 파리). It reaches people with the next version of each app. The website stays at seven languages.
-- **Not in Korean yet**: the titles of the other trees (the phone's translator does them on the tree page, lists show English), notifications and the weekly mail (English), and the store listings. No native speaker has read the words. A branch that adds app strings (plus-payments) still needs their Korean.
+- **Same as the other languages since that evening** (Hidde: "Ja, alles gelijk. Boomtitels, beide mails, meldingen (blijven uit) en App Store-tekst; website niet"): all 5,660 tree titles (new trees now need eight, health.py counts them), the weekly and the welcome mail (for a phone in Korean or an account from Korea; their links go to the English site) with the unsubscribe page, 313 notification stories and all notification sentences, OFF like every language but English (`push_langs`, `push_trees_langs`), and the store text in drafts/app-store-metadata-ko.md and drafts/play-store-listing.md, NOT uploaded, waits for his yes.
+- **1.0.9 (build 53, in review) was built before this and does not speak Korean.** The next iPhone version does; add the Korean store language to that version.
+- No native speaker has read any of it. A branch that adds app strings (plus-payments) still needs their Korean.
 - **A Korean press round waits for Hidde** (press-kr-2026-12-24, on hold): 19 writers and one desk. Chosun, JoongAng, Dong-A, Yonhap, Hankyoreh and Korea JoongAng Daily refuse our tools and have nobody yet.
 
 ## 2026-12-24 (session with Hidde): four faults from the Google audit repaired

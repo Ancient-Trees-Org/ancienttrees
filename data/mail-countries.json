@@ -1,5 +1,5 @@
 {
-"_note": "Country names per ISO code in the eight languages, from Chrome's Intl.DisplayNames (CLDR), 2026-12-17; English as data/cities writes it. Read by scripts/weekly_mail.py. \"in\" is how each language says 'in <country>' in a heading, written by hand for the countries people are in; a country without one reads 'your country'.",
+"_note": "Country names per ISO code in the eight languages and Korean, from Chrome's Intl.DisplayNames (CLDR), 2026-12-17; English as data/cities writes it. Read by scripts/weekly_mail.py. \"in\" is how each language says 'in <country>' in a heading, written by hand for the countries people are in; a country without one reads 'your country'.",
 "names": {
 "AC": {
 "en": "Ascension Island",
@@ -9,7 +9,8 @@
 "es": "Isla de la Ascensión",
 "it": "Isola Ascensione",
 "pt": "Ilha de Ascensão",
-"ja": "アセンション島"
+"ja": "アセンション島",
+"ko": "어센션섬"
 },
 "AD": {
 "en": "Andorra",
@@ -19,7 +20,8 @@
 "es": "Andorra",
 "it": "Andorra",
 "pt": "Andorra",
-"ja": "アンドラ"
+"ja": "アンドラ",
+"ko": "안도라"
 },
 "AE": {
 "en": "United Arab Emirates",
@@ -29,7 +31,8 @@
 "es": "Emiratos Árabes Unidos",
 "it": "Emirati Arabi Uniti",
 "pt": "Emirados Árabes Unidos",
-"ja": "アラブ首長国連邦"
+"ja": "アラブ首長国連邦",
+"ko": "아랍에미리트"
 },
 "AF": {
 "en": "Afghanistan",
@@ -39,7 +42,8 @@
 "es": "Afganistán",
 "it": "Afghanistan",
 "pt": "Afeganistão",
-"ja": "アフガニスタン"
+"ja": "アフガニスタン",
+"ko": "아프가니스탄"
 },
 "AG": {
 "en": "Antigua & Barbuda",
@@ -49,7 +53,8 @@
 "es": "Antigua y Barbuda",
 "it": "Antigua e Barbuda",
 "pt": "Antígua e Barbuda",
-"ja": "アンティグア・バーブーダ"
+"ja": "アンティグア・バーブーダ",
+"ko": "앤티가 바부다"
 },
 "AI": {
 "en": "Anguilla",
@@ -59,7 +64,8 @@
 "es": "Anguila",
 "it": "Anguilla",
 "pt": "Anguila",
-"ja": "アンギラ"
+"ja": "アンギラ",
+"ko": "앵귈라"
 },
 "AL": {
 "en": "Albania",
@@ -69,7 +75,8 @@
 "es": "Albania",
 "it": "Albania",
 "pt": "Albânia",
-"ja": "アルバニア"
+"ja": "アルバニア",
+"ko": "알바니아"
 },
 "AM": {
 "en": "Armenia",
@@ -79,7 +86,8 @@
 "es": "Armenia",
 "it": "Armenia",
 "pt": "Armênia",
-"ja": "アルメニア"
+"ja": "アルメニア",
+"ko": "아르메니아"
 },
 "AO": {
 "en": "Angola",
@@ -89,7 +97,8 @@
 "es": "Angola",
 "it": "Angola",
 "pt": "Angola",
-"ja": "アンゴラ"
+"ja": "アンゴラ",
+"ko": "앙골라"
 },
 "AQ": {
 "en": "Antarctica",
@@ -99,7 +108,8 @@
 "es": "Antártida",
 "it": "Antartide",
 "pt": "Antártida",
-"ja": "南極"
+"ja": "南極",
+"ko": "남극 대륙"
 },
 "AR": {
 "en": "Argentina",
@@ -109,7 +119,8 @@
 "es": "Argentina",
 "it": "Argentina",
 "pt": "Argentina",
-"ja": "アルゼンチン"
+"ja": "アルゼンチン",
+"ko": "아르헨티나"
 },
 "AS": {
 "en": "American Samoa",
@@ -119,7 +130,8 @@
 "es": "Samoa Americana",
 "it": "Samoa Americane",
 "pt": "Samoa Americana",
-"ja": "米領サモア"
+"ja": "米領サモア",
+"ko": "아메리칸 사모아"
 },
 "AT": {
 "en": "Austria",
@@ -129,7 +141,8 @@
 "es": "Austria",
 "it": "Austria",
 "pt": "Áustria",
-"ja": "オーストリア"
+"ja": "オーストリア",
+"ko": "오스트리아"
 },
 "AU": {
 "en": "Australia",
@@ -139,7 +152,8 @@
 "es": "Australia",
 "it": "Australia",
 "pt": "Austrália",
-"ja": "オーストラリア"
+"ja": "オーストラリア",
+"ko": "오스트레일리아"
 },
 "AW": {
 "en": "Aruba",
@@ -149,7 +163,8 @@
 "es": "Aruba",
 "it": "Aruba",
 "pt": "Aruba",
-"ja": "アルバ"
+"ja": "アルバ",
+"ko": "아루바"
 },
 "AX": {
 "en": "Åland Islands",
@@ -159,7 +174,8 @@
 "es": "Islas Aland",
 "it": "Isole Åland",
 "pt": "Ilhas Aland",
-"ja": "オーランド諸島"
+"ja": "オーランド諸島",
+"ko": "올란드 제도"
 },
 "AZ": {
 "en": "Azerbaijan",
@@ -169,7 +185,8 @@
 "es": "Azerbaiyán",
 "it": "Azerbaigian",
 "pt": "Azerbaijão",
-"ja": "アゼルバイジャン"
+"ja": "アゼルバイジャン",
+"ko": "아제르바이잔"
 },
 "BA": {
 "en": "Bosnia & Herzegovina",
@@ -179,7 +196,8 @@
 "es": "Bosnia y Herzegovina",
 "it": "Bosnia ed Erzegovina",
 "pt": "Bósnia e Herzegovina",
-"ja": "ボスニア・ヘルツェゴビナ"
+"ja": "ボスニア・ヘルツェゴビナ",
+"ko": "보스니아 헤르체고비나"
 },
 "BB": {
 "en": "Barbados",
@@ -189,7 +207,8 @@
 "es": "Barbados",
 "it": "Barbados",
 "pt": "Barbados",
-"ja": "バルバドス"
+"ja": "バルバドス",
+"ko": "바베이도스"
 },
 "BD": {
 "en": "Bangladesh",
@@ -199,7 +218,8 @@
 "es": "Bangladés",
 "it": "Bangladesh",
 "pt": "Bangladesh",
-"ja": "バングラデシュ"
+"ja": "バングラデシュ",
+"ko": "방글라데시"
 },
 "BE": {
 "en": "Belgium",
@@ -209,7 +229,8 @@
 "es": "Bélgica",
 "it": "Belgio",
 "pt": "Bélgica",
-"ja": "ベルギー"
+"ja": "ベルギー",
+"ko": "벨기에"
 },
 "BF": {
 "en": "Burkina Faso",
@@ -219,7 +240,8 @@
 "es": "Burkina Faso",
 "it": "Burkina Faso",
 "pt": "Burquina Faso",
-"ja": "ブルキナファソ"
+"ja": "ブルキナファソ",
+"ko": "부르키나파소"
 },
 "BG": {
 "en": "Bulgaria",
@@ -229,7 +251,8 @@
 "es": "Bulgaria",
 "it": "Bulgaria",
 "pt": "Bulgária",
-"ja": "ブルガリア"
+"ja": "ブルガリア",
+"ko": "불가리아"
 },
 "BH": {
 "en": "Bahrain",
@@ -239,7 +262,8 @@
 "es": "Baréin",
 "it": "Bahrein",
 "pt": "Barein",
-"ja": "バーレーン"
+"ja": "バーレーン",
+"ko": "바레인"
 },
 "BI": {
 "en": "Burundi",
@@ -249,7 +273,8 @@
 "es": "Burundi",
 "it": "Burundi",
 "pt": "Burundi",
-"ja": "ブルンジ"
+"ja": "ブルンジ",
+"ko": "부룬디"
 },
 "BJ": {
 "en": "Benin",
@@ -259,7 +284,8 @@
 "es": "Benín",
 "it": "Benin",
 "pt": "Benin",
-"ja": "ベナン"
+"ja": "ベナン",
+"ko": "베냉"
 },
 "BL": {
 "en": "St. Barthélemy",
@@ -269,7 +295,8 @@
 "es": "San Bartolomé",
 "it": "Saint-Barthélemy",
 "pt": "São Bartolomeu",
-"ja": "サン・バルテルミー"
+"ja": "サン・バルテルミー",
+"ko": "생바르텔레미"
 },
 "BM": {
 "en": "Bermuda",
@@ -279,7 +306,8 @@
 "es": "Bermudas",
 "it": "Bermuda",
 "pt": "Bermudas",
-"ja": "バミューダ"
+"ja": "バミューダ",
+"ko": "버뮤다"
 },
 "BN": {
 "en": "Brunei",
@@ -289,7 +317,8 @@
 "es": "Brunéi",
 "it": "Brunei",
 "pt": "Brunei",
-"ja": "ブルネイ"
+"ja": "ブルネイ",
+"ko": "브루나이"
 },
 "BO": {
 "en": "Bolivia",
@@ -299,7 +328,8 @@
 "es": "Bolivia",
 "it": "Bolivia",
 "pt": "Bolívia",
-"ja": "ボリビア"
+"ja": "ボリビア",
+"ko": "볼리비아"
 },
 "BQ": {
 "en": "Caribbean Netherlands",
@@ -309,7 +339,8 @@
 "es": "Caribe neerlandés",
 "it": "Caraibi Olandesi",
 "pt": "Países Baixos Caribenhos",
-"ja": "オランダ領カリブ"
+"ja": "オランダ領カリブ",
+"ko": "네덜란드령 카리브"
 },
 "BR": {
 "en": "Brazil",
@@ -319,7 +350,8 @@
 "es": "Brasil",
 "it": "Brasile",
 "pt": "Brasil",
-"ja": "ブラジル"
+"ja": "ブラジル",
+"ko": "브라질"
 },
 "BS": {
 "en": "Bahamas",
@@ -329,7 +361,8 @@
 "es": "Bahamas",
 "it": "Bahamas",
 "pt": "Bahamas",
-"ja": "バハマ"
+"ja": "バハマ",
+"ko": "바하마"
 },
 "BT": {
 "en": "Bhutan",
@@ -339,7 +372,8 @@
 "es": "Bután",
 "it": "Bhutan",
 "pt": "Butão",
-"ja": "ブータン"
+"ja": "ブータン",
+"ko": "부탄"
 },
 "BV": {
 "en": "Bouvet Island",
@@ -349,7 +383,8 @@
 "es": "Isla Bouvet",
 "it": "Isola Bouvet",
 "pt": "Ilha Bouvet",
-"ja": "ブーベ島"
+"ja": "ブーベ島",
+"ko": "부베섬"
 },
 "BW": {
 "en": "Botswana",
@@ -359,7 +394,8 @@
 "es": "Botsuana",
 "it": "Botswana",
 "pt": "Botsuana",
-"ja": "ボツワナ"
+"ja": "ボツワナ",
+"ko": "보츠와나"
 },
 "BY": {
 "en": "Belarus",
@@ -369,7 +405,8 @@
 "es": "Bielorrusia",
 "it": "Bielorussia",
 "pt": "Bielorrússia",
-"ja": "ベラルーシ"
+"ja": "ベラルーシ",
+"ko": "벨라루스"
 },
 "BZ": {
 "en": "Belize",
@@ -379,7 +416,8 @@
 "es": "Belice",
 "it": "Belize",
 "pt": "Belize",
-"ja": "ベリーズ"
+"ja": "ベリーズ",
+"ko": "벨리즈"
 },
 "CA": {
 "en": "Canada",
@@ -389,7 +427,8 @@
 "es": "Canadá",
 "it": "Canada",
 "pt": "Canadá",
-"ja": "カナダ"
+"ja": "カナダ",
+"ko": "캐나다"
 },
 "CC": {
 "en": "Cocos (Keeling) Islands",
@@ -399,7 +438,8 @@
 "es": "Islas Cocos",
 "it": "Isole Cocos (Keeling)",
 "pt": "Ilhas Cocos (Keeling)",
-"ja": "ココス(キーリング)諸島"
+"ja": "ココス(キーリング)諸島",
+"ko": "코코스 제도"
 },
 "CD": {
 "en": "Democratic Republic of the Congo",
@@ -409,7 +449,8 @@
 "es": "República Democrática del Congo",
 "it": "Congo - Kinshasa",
 "pt": "Congo - Kinshasa",
-"ja": "コンゴ民主共和国(キンシャサ)"
+"ja": "コンゴ民主共和国(キンシャサ)",
+"ko": "콩고민주공화국"
 },
 "CF": {
 "en": "Central African Republic",
@@ -419,7 +460,8 @@
 "es": "República Centroafricana",
 "it": "Repubblica Centrafricana",
 "pt": "República Centro-Africana",
-"ja": "中央アフリカ共和国"
+"ja": "中央アフリカ共和国",
+"ko": "중앙 아프리카 공화국"
 },
 "CG": {
 "en": "Congo - Brazzaville",
@@ -429,7 +471,8 @@
 "es": "Congo",
 "it": "Congo-Brazzaville",
 "pt": "República do Congo",
-"ja": "コンゴ共和国(ブラザビル)"
+"ja": "コンゴ共和国(ブラザビル)",
+"ko": "콩고공화국"
 },
 "CH": {
 "en": "Switzerland",
@@ -439,7 +482,8 @@
 "es": "Suiza",
 "it": "Svizzera",
 "pt": "Suíça",
-"ja": "スイス"
+"ja": "スイス",
+"ko": "스위스"
 },
 "CI": {
 "en": "Côte d’Ivoire",
@@ -449,7 +493,8 @@
 "es": "Côte d’Ivoire",
 "it": "Costa d’Avorio",
 "pt": "Costa do Marfim",
-"ja": "コートジボワール"
+"ja": "コートジボワール",
+"ko": "코트디부아르"
 },
 "CK": {
 "en": "Cook Islands",
@@ -459,7 +504,8 @@
 "es": "Islas Cook",
 "it": "Isole Cook",
 "pt": "Ilhas Cook",
-"ja": "クック諸島"
+"ja": "クック諸島",
+"ko": "쿡 제도"
 },
 "CL": {
 "en": "Chile",
@@ -469,7 +515,8 @@
 "es": "Chile",
 "it": "Cile",
 "pt": "Chile",
-"ja": "チリ"
+"ja": "チリ",
+"ko": "칠레"
 },
 "CM": {
 "en": "Cameroon",
@@ -479,7 +526,8 @@
 "es": "Camerún",
 "it": "Camerun",
 "pt": "Camarões",
-"ja": "カメルーン"
+"ja": "カメルーン",
+"ko": "카메룬"
 },
 "CN": {
 "en": "China",
@@ -489,7 +537,8 @@
 "es": "China",
 "it": "Cina",
 "pt": "China",
-"ja": "中国"
+"ja": "中国",
+"ko": "중국 본토"
 },
 "CO": {
 "en": "Colombia",
@@ -499,7 +548,8 @@
 "es": "Colombia",
 "it": "Colombia",
 "pt": "Colômbia",
-"ja": "コロンビア"
+"ja": "コロンビア",
+"ko": "콜롬비아"
 },
 "CP": {
 "en": "Clipperton Island",
@@ -509,7 +559,8 @@
 "es": "Isla Clipperton",
 "it": "Isola di Clipperton",
 "pt": "Ilha de Clipperton",
-"ja": "クリッパートン島"
+"ja": "クリッパートン島",
+"ko": "클리퍼턴섬"
 },
 "CQ": {
 "en": "Sark",
@@ -519,7 +570,8 @@
 "es": "Sark",
 "it": "Sark",
 "pt": "Sark",
-"ja": "サーク島"
+"ja": "サーク島",
+"ko": "사크섬"
 },
 "CR": {
 "en": "Costa Rica",
@@ -529,7 +581,8 @@
 "es": "Costa Rica",
 "it": "Costa Rica",
 "pt": "Costa Rica",
-"ja": "コスタリカ"
+"ja": "コスタリカ",
+"ko": "코스타리카"
 },
 "CU": {
 "en": "Cuba",
@@ -539,7 +592,8 @@
 "es": "Cuba",
 "it": "Cuba",
 "pt": "Cuba",
-"ja": "キューバ"
+"ja": "キューバ",
+"ko": "쿠바"
 },
 "CV": {
 "en": "Cape Verde",
@@ -549,7 +603,8 @@
 "es": "Cabo Verde",
 "it": "Capo Verde",
 "pt": "Cabo Verde",
-"ja": "カーボベルデ"
+"ja": "カーボベルデ",
+"ko": "카보베르데"
 },
 "CW": {
 "en": "Curaçao",
@@ -559,7 +614,8 @@
 "es": "Curazao",
 "it": "Curaçao",
 "pt": "Curaçao",
-"ja": "キュラソー"
+"ja": "キュラソー",
+"ko": "퀴라소"
 },
 "CX": {
 "en": "Christmas Island",
@@ -569,7 +625,8 @@
 "es": "Isla de Navidad",
 "it": "Isola Christmas",
 "pt": "Ilha Christmas",
-"ja": "クリスマス島"
+"ja": "クリスマス島",
+"ko": "크리스마스섬"
 },
 "CY": {
 "en": "Cyprus",
@@ -579,7 +636,8 @@
 "es": "Chipre",
 "it": "Cipro",
 "pt": "Chipre",
-"ja": "キプロス"
+"ja": "キプロス",
+"ko": "키프로스"
 },
 "CZ": {
 "en": "Czech Republic",
@@ -589,7 +647,8 @@
 "es": "Chequia",
 "it": "Cechia",
 "pt": "Tchéquia",
-"ja": "チェコ"
+"ja": "チェコ",
+"ko": "체코"
 },
 "DE": {
 "en": "Germany",
@@ -599,7 +658,8 @@
 "es": "Alemania",
 "it": "Germania",
 "pt": "Alemanha",
-"ja": "ドイツ"
+"ja": "ドイツ",
+"ko": "독일"
 },
 "DG": {
 "en": "Diego Garcia",
@@ -609,7 +669,8 @@
 "es": "Diego García",
 "it": "Diego Garcia",
 "pt": "Diego Garcia",
-"ja": "ディエゴガルシア島"
+"ja": "ディエゴガルシア島",
+"ko": "디에고 가르시아"
 },
 "DJ": {
 "en": "Djibouti",
@@ -619,7 +680,8 @@
 "es": "Yibuti",
 "it": "Gibuti",
 "pt": "Djibuti",
-"ja": "ジブチ"
+"ja": "ジブチ",
+"ko": "지부티"
 },
 "DK": {
 "en": "Denmark",
@@ -629,7 +691,8 @@
 "es": "Dinamarca",
 "it": "Danimarca",
 "pt": "Dinamarca",
-"ja": "デンマーク"
+"ja": "デンマーク",
+"ko": "덴마크"
 },
 "DM": {
 "en": "Dominica",
@@ -639,7 +702,8 @@
 "es": "Dominica",
 "it": "Dominica",
 "pt": "Dominica",
-"ja": "ドミニカ国"
+"ja": "ドミニカ国",
+"ko": "도미니카"
 },
 "DO": {
 "en": "Dominican Republic",
@@ -649,7 +713,8 @@
 "es": "República Dominicana",
 "it": "Repubblica Dominicana",
 "pt": "República Dominicana",
-"ja": "ドミニカ共和国"
+"ja": "ドミニカ共和国",
+"ko": "도미니카 공화국"
 },
 "DZ": {
 "en": "Algeria",
@@ -659,7 +724,8 @@
 "es": "Argelia",
 "it": "Algeria",
 "pt": "Argélia",
-"ja": "アルジェリア"
+"ja": "アルジェリア",
+"ko": "알제리"
 },
 "EA": {
 "en": "Ceuta & Melilla",
@@ -669,7 +735,8 @@
 "es": "Ceuta y Melilla",
 "it": "Ceuta e Melilla",
 "pt": "Ceuta e Melilla",
-"ja": "セウタ・メリリャ"
+"ja": "セウタ・メリリャ",
+"ko": "세우타 및 멜리야"
 },
 "EC": {
 "en": "Ecuador",
@@ -679,7 +746,8 @@
 "es": "Ecuador",
 "it": "Ecuador",
 "pt": "Equador",
-"ja": "エクアドル"
+"ja": "エクアドル",
+"ko": "에콰도르"
 },
 "EE": {
 "en": "Estonia",
@@ -689,7 +757,8 @@
 "es": "Estonia",
 "it": "Estonia",
 "pt": "Estônia",
-"ja": "エストニア"
+"ja": "エストニア",
+"ko": "에스토니아"
 },
 "EG": {
 "en": "Egypt",
@@ -699,7 +768,8 @@
 "es": "Egipto",
 "it": "Egitto",
 "pt": "Egito",
-"ja": "エジプト"
+"ja": "エジプト",
+"ko": "이집트"
 },
 "EH": {
 "en": "Western Sahara",
@@ -709,7 +779,8 @@
 "es": "Sáhara Occidental",
 "it": "Sahara Occidentale",
 "pt": "Saara Ocidental",
-"ja": "西サハラ"
+"ja": "西サハラ",
+"ko": "서사하라"
 },
 "ER": {
 "en": "Eritrea",
@@ -719,7 +790,8 @@
 "es": "Eritrea",
 "it": "Eritrea",
 "pt": "Eritreia",
-"ja": "エリトリア"
+"ja": "エリトリア",
+"ko": "에리트리아"
 },
 "ES": {
 "en": "Spain",
@@ -729,7 +801,8 @@
 "es": "España",
 "it": "Spagna",
 "pt": "Espanha",
-"ja": "スペイン"
+"ja": "スペイン",
+"ko": "스페인"
 },
 "ET": {
 "en": "Ethiopia",
@@ -739,7 +812,8 @@
 "es": "Etiopía",
 "it": "Etiopia",
 "pt": "Etiópia",
-"ja": "エチオピア"
+"ja": "エチオピア",
+"ko": "에티오피아"
 },
 "FI": {
 "en": "Finland",
@@ -749,7 +823,8 @@
 "es": "Finlandia",
 "it": "Finlandia",
 "pt": "Finlândia",
-"ja": "フィンランド"
+"ja": "フィンランド",
+"ko": "핀란드"
 },
 "FJ": {
 "en": "Fiji",
@@ -759,7 +834,8 @@
 "es": "Fiyi",
 "it": "Figi",
 "pt": "Fiji",
-"ja": "フィジー"
+"ja": "フィジー",
+"ko": "피지"
 },
 "FK": {
 "en": "Falkland Islands (Islas Malvinas)",
@@ -769,7 +845,8 @@
 "es": "Islas Malvinas (Islas Falkland)",
 "it": "Isole Falkland (Isole Malvine)",
 "pt": "Ilhas Malvinas (Ilhas Falkland)",
-"ja": "フォークランド諸島 (マルビーナス諸島)"
+"ja": "フォークランド諸島 (マルビーナス諸島)",
+"ko": "포클랜드 제도"
 },
 "FM": {
 "en": "Micronesia",
@@ -779,7 +856,8 @@
 "es": "Micronesia",
 "it": "Micronesia",
 "pt": "Micronésia",
-"ja": "ミクロネシア連邦"
+"ja": "ミクロネシア連邦",
+"ko": "미크로네시아"
 },
 "FO": {
 "en": "Faroe Islands",
@@ -789,7 +867,8 @@
 "es": "Islas Feroe",
 "it": "Isole Fær Øer",
 "pt": "Ilhas Faroé",
-"ja": "フェロー諸島"
+"ja": "フェロー諸島",
+"ko": "페로 제도"
 },
 "FR": {
 "en": "France",
@@ -799,7 +878,8 @@
 "es": "Francia",
 "it": "Francia",
 "pt": "França",
-"ja": "フランス"
+"ja": "フランス",
+"ko": "프랑스"
 },
 "GA": {
 "en": "Gabon",
@@ -809,7 +889,8 @@
 "es": "Gabón",
 "it": "Gabon",
 "pt": "Gabão",
-"ja": "ガボン"
+"ja": "ガボン",
+"ko": "가봉"
 },
 "GB": {
 "en": "United Kingdom",
@@ -819,7 +900,8 @@
 "es": "Reino Unido",
 "it": "Regno Unito",
 "pt": "Reino Unido",
-"ja": "イギリス"
+"ja": "イギリス",
+"ko": "영국"
 },
 "GD": {
 "en": "Grenada",
@@ -829,7 +911,8 @@
 "es": "Granada",
 "it": "Grenada",
 "pt": "Granada",
-"ja": "グレナダ"
+"ja": "グレナダ",
+"ko": "그레나다"
 },
 "GE": {
 "en": "Georgia",
@@ -839,7 +922,8 @@
 "es": "Georgia",
 "it": "Georgia",
 "pt": "Geórgia",
-"ja": "ジョージア"
+"ja": "ジョージア",
+"ko": "조지아"
 },
 "GF": {
 "en": "French Guiana",
@@ -849,7 +933,8 @@
 "es": "Guayana Francesa",
 "it": "Guyana Francese",
 "pt": "Guiana Francesa",
-"ja": "仏領ギアナ"
+"ja": "仏領ギアナ",
+"ko": "프랑스령 기아나"
 },
 "GG": {
 "en": "Guernsey",
@@ -859,7 +944,8 @@
 "es": "Guernesey",
 "it": "Guernsey",
 "pt": "Guernsey",
-"ja": "ガーンジー"
+"ja": "ガーンジー",
+"ko": "건지"
 },
 "GH": {
 "en": "Ghana",
@@ -869,7 +955,8 @@
 "es": "Ghana",
 "it": "Ghana",
 "pt": "Gana",
-"ja": "ガーナ"
+"ja": "ガーナ",
+"ko": "가나"
 },
 "GI": {
 "en": "Gibraltar",
@@ -879,7 +966,8 @@
 "es": "Gibraltar",
 "it": "Gibilterra",
 "pt": "Gibraltar",
-"ja": "ジブラルタル"
+"ja": "ジブラルタル",
+"ko": "지브롤터"
 },
 "GL": {
 "en": "Greenland",
@@ -889,7 +977,8 @@
 "es": "Groenlandia",
 "it": "Groenlandia",
 "pt": "Groenlândia",
-"ja": "グリーンランド"
+"ja": "グリーンランド",
+"ko": "그린란드"
 },
 "GM": {
 "en": "Gambia",
@@ -899,7 +988,8 @@
 "es": "Gambia",
 "it": "Gambia",
 "pt": "Gâmbia",
-"ja": "ガンビア"
+"ja": "ガンビア",
+"ko": "감비아"
 },
 "GN": {
 "en": "Guinea",
@@ -909,7 +999,8 @@
 "es": "Guinea",
 "it": "Guinea",
 "pt": "Guiné",
-"ja": "ギニア"
+"ja": "ギニア",
+"ko": "기니"
 },
 "GP": {
 "en": "Guadeloupe",
@@ -919,7 +1010,8 @@
 "es": "Guadalupe",
 "it": "Guadalupa",
 "pt": "Guadalupe",
-"ja": "グアドループ"
+"ja": "グアドループ",
+"ko": "과들루프"
 },
 "GQ": {
 "en": "Equatorial Guinea",
@@ -929,7 +1021,8 @@
 "es": "Guinea Ecuatorial",
 "it": "Guinea Equatoriale",
 "pt": "Guiné Equatorial",
-"ja": "赤道ギニア"
+"ja": "赤道ギニア",
+"ko": "적도 기니"
 },
 "GR": {
 "en": "Greece",
@@ -939,7 +1032,8 @@
 "es": "Grecia",
 "it": "Grecia",
 "pt": "Grécia",
-"ja": "ギリシャ"
+"ja": "ギリシャ",
+"ko": "그리스"
 },
 "GS": {
 "en": "South Georgia & South Sandwich Islands",
@@ -949,7 +1043,8 @@
 "es": "Islas Georgia del Sur y Sandwich del Sur",
 "it": "Georgia del Sud e Sandwich Australi",
 "pt": "Ilhas Geórgia do Sul e Sandwich do Sul",
-"ja": "サウスジョージア・サウスサンドウィッチ諸島"
+"ja": "サウスジョージア・サウスサンドウィッチ諸島",
+"ko": "사우스조지아 사우스샌드위치 제도"
 },
 "GT": {
 "en": "Guatemala",
@@ -959,7 +1054,8 @@
 "es": "Guatemala",
 "it": "Guatemala",
 "pt": "Guatemala",
-"ja": "グアテマラ"
+"ja": "グアテマラ",
+"ko": "과테말라"
 },
 "GU": {
 "en": "Guam",
@@ -969,7 +1065,8 @@
 "es": "Guam",
 "it": "Guam",
 "pt": "Guam",
-"ja": "グアム"
+"ja": "グアム",
+"ko": "괌"
 },
 "GW": {
 "en": "Guinea-Bissau",
@@ -979,7 +1076,8 @@
 "es": "Guinea-Bisáu",
 "it": "Guinea-Bissau",
 "pt": "Guiné-Bissau",
-"ja": "ギニアビサウ"
+"ja": "ギニアビサウ",
+"ko": "기니비사우"
 },
 "GY": {
 "en": "Guyana",
@@ -989,7 +1087,8 @@
 "es": "Guyana",
 "it": "Guyana",
 "pt": "Guiana",
-"ja": "ガイアナ"
+"ja": "ガイアナ",
+"ko": "가이아나"
 },
 "HK": {
 "en": "Hong Kong",
@@ -999,7 +1098,8 @@
 "es": "Hong Kong",
 "it": "Hong Kong",
 "pt": "Hong Kong",
-"ja": "香港"
+"ja": "香港",
+"ko": "홍콩"
 },
 "HM": {
 "en": "Heard & McDonald Islands",
@@ -1009,7 +1109,8 @@
 "es": "Islas Heard y McDonald",
 "it": "Isole Heard e McDonald",
 "pt": "Ilhas Heard e McDonald",
-"ja": "ハード島・マクドナルド諸島"
+"ja": "ハード島・マクドナルド諸島",
+"ko": "허드 맥도널드 제도"
 },
 "HN": {
 "en": "Honduras",
@@ -1019,7 +1120,8 @@
 "es": "Honduras",
 "it": "Honduras",
 "pt": "Honduras",
-"ja": "ホンジュラス"
+"ja": "ホンジュラス",
+"ko": "온두라스"
 },
 "HR": {
 "en": "Croatia",
@@ -1029,7 +1131,8 @@
 "es": "Croacia",
 "it": "Croazia",
 "pt": "Croácia",
-"ja": "クロアチア"
+"ja": "クロアチア",
+"ko": "크로아티아"
 },
 "HT": {
 "en": "Haiti",
@@ -1039,7 +1142,8 @@
 "es": "Haití",
 "it": "Haiti",
 "pt": "Haiti",
-"ja": "ハイチ"
+"ja": "ハイチ",
+"ko": "아이티"
 },
 "HU": {
 "en": "Hungary",
@@ -1049,7 +1153,8 @@
 "es": "Hungría",
 "it": "Ungheria",
 "pt": "Hungria",
-"ja": "ハンガリー"
+"ja": "ハンガリー",
+"ko": "헝가리"
 },
 "IC": {
 "en": "Canary Islands",
@@ -1059,7 +1164,8 @@
 "es": "Canarias",
 "it": "Isole Canarie",
 "pt": "Ilhas Canárias",
-"ja": "カナリア諸島"
+"ja": "カナリア諸島",
+"ko": "카나리아 제도"
 },
 "ID": {
 "en": "Indonesia",
@@ -1069,7 +1175,8 @@
 "es": "Indonesia",
 "it": "Indonesia",
 "pt": "Indonésia",
-"ja": "インドネシア"
+"ja": "インドネシア",
+"ko": "인도네시아"
 },
 "IE": {
 "en": "Ireland",
@@ -1079,7 +1186,8 @@
 "es": "Irlanda",
 "it": "Irlanda",
 "pt": "Irlanda",
-"ja": "アイルランド"
+"ja": "アイルランド",
+"ko": "아일랜드"
 },
 "IL": {
 "en": "Israel",
@@ -1089,7 +1197,8 @@
 "es": "Israel",
 "it": "Israele",
 "pt": "Israel",
-"ja": "イスラエル"
+"ja": "イスラエル",
+"ko": "이스라엘"
 },
 "IM": {
 "en": "Isle of Man",
@@ -1099,7 +1208,8 @@
 "es": "Isla de Man",
 "it": "Isola di Man",
 "pt": "Ilha de Man",
-"ja": "マン島"
+"ja": "マン島",
+"ko": "맨섬"
 },
 "IN": {
 "en": "India",
@@ -1109,7 +1219,8 @@
 "es": "India",
 "it": "India",
 "pt": "Índia",
-"ja": "インド"
+"ja": "インド",
+"ko": "인도"
 },
 "IO": {
 "en": "British Indian Ocean Territory",
@@ -1119,7 +1230,8 @@
 "es": "Territorio Británico del Océano Índico",
 "it": "Territorio Britannico dell’Oceano Indiano",
 "pt": "Território Britânico do Oceano Índico",
-"ja": "英領インド洋地域"
+"ja": "英領インド洋地域",
+"ko": "차고스 제도"
 },
 "IQ": {
 "en": "Iraq",
@@ -1129,7 +1241,8 @@
 "es": "Irak",
 "it": "Iraq",
 "pt": "Iraque",
-"ja": "イラク"
+"ja": "イラク",
+"ko": "이라크"
 },
 "IR": {
 "en": "Iran",
@@ -1139,7 +1252,8 @@
 "es": "Irán",
 "it": "Iran",
 "pt": "Irã",
-"ja": "イラン"
+"ja": "イラン",
+"ko": "이란"
 },
 "IS": {
 "en": "Iceland",
@@ -1149,7 +1263,8 @@
 "es": "Islandia",
 "it": "Islanda",
 "pt": "Islândia",
-"ja": "アイスランド"
+"ja": "アイスランド",
+"ko": "아이슬란드"
 },
 "IT": {
 "en": "Italy",
@@ -1159,7 +1274,8 @@
 "es": "Italia",
 "it": "Italia",
 "pt": "Itália",
-"ja": "イタリア"
+"ja": "イタリア",
+"ko": "이탈리아"
 },
 "JE": {
 "en": "Jersey",
@@ -1169,7 +1285,8 @@
 "es": "Jersey",
 "it": "Jersey",
 "pt": "Jersey",
-"ja": "ジャージー"
+"ja": "ジャージー",
+"ko": "저지"
 },
 "JM": {
 "en": "Jamaica",
@@ -1179,7 +1296,8 @@
 "es": "Jamaica",
 "it": "Giamaica",
 "pt": "Jamaica",
-"ja": "ジャマイカ"
+"ja": "ジャマイカ",
+"ko": "자메이카"
 },
 "JO": {
 "en": "Jordan",
@@ -1189,7 +1307,8 @@
 "es": "Jordania",
 "it": "Giordania",
 "pt": "Jordânia",
-"ja": "ヨルダン"
+"ja": "ヨルダン",
+"ko": "요르단"
 },
 "JP": {
 "en": "Japan",
@@ -1199,7 +1318,8 @@
 "es": "Japón",
 "it": "Giappone",
 "pt": "Japão",
-"ja": "日本"
+"ja": "日本",
+"ko": "일본"
 },
 "KE": {
 "en": "Kenya",
@@ -1209,7 +1329,8 @@
 "es": "Kenia",
 "it": "Kenya",
 "pt": "Quênia",
-"ja": "ケニア"
+"ja": "ケニア",
+"ko": "케냐"
 },
 "KG": {
 "en": "Kyrgyzstan",
@@ -1219,7 +1340,8 @@
 "es": "Kirguistán",
 "it": "Kirghizistan",
 "pt": "Quirguistão",
-"ja": "キルギス"
+"ja": "キルギス",
+"ko": "키르기스스탄"
 },
 "KH": {
 "en": "Cambodia",
@@ -1229,7 +1351,8 @@
 "es": "Camboya",
 "it": "Cambogia",
 "pt": "Camboja",
-"ja": "カンボジア"
+"ja": "カンボジア",
+"ko": "캄보디아"
 },
 "KI": {
 "en": "Kiribati",
@@ -1239,7 +1362,8 @@
 "es": "Kiribati",
 "it": "Kiribati",
 "pt": "Quiribati",
-"ja": "キリバス"
+"ja": "キリバス",
+"ko": "키리바시"
 },
 "KM": {
 "en": "Comoros",
@@ -1249,7 +1373,8 @@
 "es": "Comoras",
 "it": "Comore",
 "pt": "Comores",
-"ja": "コモロ"
+"ja": "コモロ",
+"ko": "코모로"
 },
 "KN": {
 "en": "St. Kitts & Nevis",
@@ -1259,7 +1384,8 @@
 "es": "San Cristóbal y Nieves",
 "it": "Saint Kitts e Nevis",
 "pt": "São Cristóvão e Névis",
-"ja": "セントクリストファー・ネーヴィス"
+"ja": "セントクリストファー・ネーヴィス",
+"ko": "세인트키츠 네비스"
 },
 "KP": {
 "en": "North Korea",
@@ -1269,7 +1395,8 @@
 "es": "Corea del Norte",
 "it": "Corea del Nord",
 "pt": "Coreia do Norte",
-"ja": "北朝鮮"
+"ja": "北朝鮮",
+"ko": "북한"
 },
 "KR": {
 "en": "South Korea",
@@ -1279,7 +1406,8 @@
 "es": "Corea del Sur",
 "it": "Corea del Sud",
 "pt": "Coreia do Sul",
-"ja": "韓国"
+"ja": "韓国",
+"ko": "대한민국"
 },
 "KW": {
 "en": "Kuwait",
@@ -1289,7 +1417,8 @@
 "es": "Kuwait",
 "it": "Kuwait",
 "pt": "Kuwait",
-"ja": "クウェート"
+"ja": "クウェート",
+"ko": "쿠웨이트"
 },
 "KY": {
 "en": "Cayman Islands",
@@ -1299,7 +1428,8 @@
 "es": "Islas Caimán",
 "it": "Isole Cayman",
 "pt": "Ilhas Cayman",
-"ja": "ケイマン諸島"
+"ja": "ケイマン諸島",
+"ko": "케이맨 제도"
 },
 "KZ": {
 "en": "Kazakhstan",
@@ -1309,7 +1439,8 @@
 "es": "Kazajistán",
 "it": "Kazakistan",
 "pt": "Cazaquistão",
-"ja": "カザフスタン"
+"ja": "カザフスタン",
+"ko": "카자흐스탄"
 },
 "LA": {
 "en": "Laos",
@@ -1319,7 +1450,8 @@
 "es": "Laos",
 "it": "Laos",
 "pt": "Laos",
-"ja": "ラオス"
+"ja": "ラオス",
+"ko": "라오스"
 },
 "LB": {
 "en": "Lebanon",
@@ -1329,7 +1461,8 @@
 "es": "Líbano",
 "it": "Libano",
 "pt": "Líbano",
-"ja": "レバノン"
+"ja": "レバノン",
+"ko": "레바논"
 },
 "LC": {
 "en": "St. Lucia",
@@ -1339,7 +1472,8 @@
 "es": "Santa Lucía",
 "it": "Saint Lucia",
 "pt": "Santa Lúcia",
-"ja": "セントルシア"
+"ja": "セントルシア",
+"ko": "세인트루시아"
 },
 "LI": {
 "en": "Liechtenstein",
@@ -1349,7 +1483,8 @@
 "es": "Liechtenstein",
 "it": "Liechtenstein",
 "pt": "Liechtenstein",
-"ja": "リヒテンシュタイン"
+"ja": "リヒテンシュタイン",
+"ko": "리히텐슈타인"
 },
 "LK": {
 "en": "Sri Lanka",
@@ -1359,7 +1494,8 @@
 "es": "Sri Lanka",
 "it": "Sri Lanka",
 "pt": "Sri Lanka",
-"ja": "スリランカ"
+"ja": "スリランカ",
+"ko": "스리랑카"
 },
 "LR": {
 "en": "Liberia",
@@ -1369,7 +1505,8 @@
 "es": "Liberia",
 "it": "Liberia",
 "pt": "Libéria",
-"ja": "リベリア"
+"ja": "リベリア",
+"ko": "라이베리아"
 },
 "LS": {
 "en": "Lesotho",
@@ -1379,7 +1516,8 @@
 "es": "Lesoto",
 "it": "Lesotho",
 "pt": "Lesoto",
-"ja": "レソト"
+"ja": "レソト",
+"ko": "레소토"
 },
 "LT": {
 "en": "Lithuania",
@@ -1389,7 +1527,8 @@
 "es": "Lituania",
 "it": "Lituania",
 "pt": "Lituânia",
-"ja": "リトアニア"
+"ja": "リトアニア",
+"ko": "리투아니아"
 },
 "LU": {
 "en": "Luxembourg",
@@ -1399,7 +1538,8 @@
 "es": "Luxemburgo",
 "it": "Lussemburgo",
 "pt": "Luxemburgo",
-"ja": "ルクセンブルク"
+"ja": "ルクセンブルク",
+"ko": "룩셈부르크"
 },
 "LV": {
 "en": "Latvia",
@@ -1409,7 +1549,8 @@
 "es": "Letonia",
 "it": "Lettonia",
 "pt": "Letônia",
-"ja": "ラトビア"
+"ja": "ラトビア",
+"ko": "라트비아"
 },
 "LY": {
 "en": "Libya",
@@ -1419,7 +1560,8 @@
 "es": "Libia",
 "it": "Libia",
 "pt": "Líbia",
-"ja": "リビア"
+"ja": "リビア",
+"ko": "리비아"
 },
 "MA": {
 "en": "Morocco",
@@ -1429,7 +1571,8 @@
 "es": "Marruecos",
 "it": "Marocco",
 "pt": "Marrocos",
-"ja": "モロッコ"
+"ja": "モロッコ",
+"ko": "모로코"
 },
 "MC": {
 "en": "Monaco",
@@ -1439,7 +1582,8 @@
 "es": "Mónaco",
 "it": "Monaco",
 "pt": "Mônaco",
-"ja": "モナコ"
+"ja": "モナコ",
+"ko": "모나코"
 },
 "MD": {
 "en": "Moldova",
@@ -1449,7 +1593,8 @@
 "es": "Moldavia",
 "it": "Moldavia",
 "pt": "Moldávia",
-"ja": "モルドバ"
+"ja": "モルドバ",
+"ko": "몰도바"
 },
 "ME": {
 "en": "Montenegro",
@@ -1459,7 +1604,8 @@
 "es": "Montenegro",
 "it": "Montenegro",
 "pt": "Montenegro",
-"ja": "モンテネグロ"
+"ja": "モンテネグロ",
+"ko": "몬테네그로"
 },
 "MF": {
 "en": "St. Martin",
@@ -1469,7 +1615,8 @@
 "es": "San Martín",
 "it": "Saint Martin",
 "pt": "São Martinho",
-"ja": "サン・マルタン"
+"ja": "サン・マルタン",
+"ko": "생마르탱"
 },
 "MG": {
 "en": "Madagascar",
@@ -1479,7 +1626,8 @@
 "es": "Madagascar",
 "it": "Madagascar",
 "pt": "Madagascar",
-"ja": "マダガスカル"
+"ja": "マダガスカル",
+"ko": "마다가스카르"
 },
 "MH": {
 "en": "Marshall Islands",
@@ -1489,7 +1637,8 @@
 "es": "Islas Marshall",
 "it": "Isole Marshall",
 "pt": "Ilhas Marshall",
-"ja": "マーシャル諸島"
+"ja": "マーシャル諸島",
+"ko": "마셜 제도"
 },
 "MK": {
 "en": "North Macedonia",
@@ -1499,7 +1648,8 @@
 "es": "Macedonia del Norte",
 "it": "Macedonia del Nord",
 "pt": "Macedônia do Norte",
-"ja": "北マケドニア"
+"ja": "北マケドニア",
+"ko": "북마케도니아"
 },
 "ML": {
 "en": "Mali",
@@ -1509,7 +1659,8 @@
 "es": "Mali",
 "it": "Mali",
 "pt": "Mali",
-"ja": "マリ"
+"ja": "マリ",
+"ko": "말리"
 },
 "MM": {
 "en": "Myanmar",
@@ -1519,7 +1670,8 @@
 "es": "Myanmar (Birmania)",
 "it": "Myanmar (Birmania)",
 "pt": "Mianmar (Birmânia)",
-"ja": "ミャンマー (ビルマ)"
+"ja": "ミャンマー (ビルマ)",
+"ko": "미얀마"
 },
 "MN": {
 "en": "Mongolia",
@@ -1529,7 +1681,8 @@
 "es": "Mongolia",
 "it": "Mongolia",
 "pt": "Mongólia",
-"ja": "モンゴル"
+"ja": "モンゴル",
+"ko": "몽골"
 },
 "MO": {
 "en": "Macao",
@@ -1539,7 +1692,8 @@
 "es": "Macao",
 "it": "Macao",
 "pt": "Macau",
-"ja": "マカオ"
+"ja": "マカオ",
+"ko": "마카오"
 },
 "MP": {
 "en": "Northern Mariana Islands",
@@ -1549,7 +1703,8 @@
 "es": "Islas Marianas del Norte",
 "it": "Isole Marianne Settentrionali",
 "pt": "Ilhas Marianas do Norte",
-"ja": "北マリアナ諸島"
+"ja": "北マリアナ諸島",
+"ko": "북마리아나제도"
 },
 "MQ": {
 "en": "Martinique",
@@ -1559,7 +1714,8 @@
 "es": "Martinica",
 "it": "Martinica",
 "pt": "Martinica",
-"ja": "マルティニーク"
+"ja": "マルティニーク",
+"ko": "마르티니크"
 },
 "MR": {
 "en": "Mauritania",
@@ -1569,7 +1725,8 @@
 "es": "Mauritania",
 "it": "Mauritania",
 "pt": "Mauritânia",
-"ja": "モーリタニア"
+"ja": "モーリタニア",
+"ko": "모리타니"
 },
 "MS": {
 "en": "Montserrat",
@@ -1579,7 +1736,8 @@
 "es": "Montserrat",
 "it": "Montserrat",
 "pt": "Montserrat",
-"ja": "モントセラト"
+"ja": "モントセラト",
+"ko": "몬트세라트"
 },
 "MT": {
 "en": "Malta",
@@ -1589,7 +1747,8 @@
 "es": "Malta",
 "it": "Malta",
 "pt": "Malta",
-"ja": "マルタ"
+"ja": "マルタ",
+"ko": "몰타"
 },
 "MU": {
 "en": "Mauritius",
@@ -1599,7 +1758,8 @@
 "es": "Mauricio",
 "it": "Mauritius",
 "pt": "Maurício",
-"ja": "モーリシャス"
+"ja": "モーリシャス",
+"ko": "모리셔스"
 },
 "MV": {
 "en": "Maldives",
@@ -1609,7 +1769,8 @@
 "es": "Maldivas",
 "it": "Maldive",
 "pt": "Maldivas",
-"ja": "モルディブ"
+"ja": "モルディブ",
+"ko": "몰디브"
 },
 "MW": {
 "en": "Malawi",
@@ -1619,7 +1780,8 @@
 "es": "Malaui",
 "it": "Malawi",
 "pt": "Malaui",
-"ja": "マラウイ"
+"ja": "マラウイ",
+"ko": "말라위"
 },
 "MX": {
 "en": "Mexico",
@@ -1629,7 +1791,8 @@
 "es": "México",
 "it": "Messico",
 "pt": "México",
-"ja": "メキシコ"
+"ja": "メキシコ",
+"ko": "멕시코"
 },
 "MY": {
 "en": "Malaysia",
@@ -1639,7 +1802,8 @@
 "es": "Malasia",
 "it": "Malaysia",
 "pt": "Malásia",
-"ja": "マレーシア"
+"ja": "マレーシア",
+"ko": "말레이시아"
 },
 "MZ": {
 "en": "Mozambique",
@@ -1649,7 +1813,8 @@
 "es": "Mozambique",
 "it": "Mozambico",
 "pt": "Moçambique",
-"ja": "モザンビーク"
+"ja": "モザンビーク",
+"ko": "모잠비크"
 },
 "NA": {
 "en": "Namibia",
@@ -1659,7 +1824,8 @@
 "es": "Namibia",
 "it": "Namibia",
 "pt": "Namíbia",
-"ja": "ナミビア"
+"ja": "ナミビア",
+"ko": "나미비아"
 },
 "NC": {
 "en": "New Caledonia",
@@ -1669,7 +1835,8 @@
 "es": "Nueva Caledonia",
 "it": "Nuova Caledonia",
 "pt": "Nova Caledônia",
-"ja": "ニューカレドニア"
+"ja": "ニューカレドニア",
+"ko": "뉴칼레도니아"
 },
 "NE": {
 "en": "Niger",
@@ -1679,7 +1846,8 @@
 "es": "Níger",
 "it": "Niger",
 "pt": "Níger",
-"ja": "ニジェール"
+"ja": "ニジェール",
+"ko": "니제르"
 },
 "NF": {
 "en": "Norfolk Island",
@@ -1689,7 +1857,8 @@
 "es": "Isla Norfolk",
 "it": "Isola Norfolk",
 "pt": "Ilha Norfolk",
-"ja": "ノーフォーク島"
+"ja": "ノーフォーク島",
+"ko": "노퍽섬"
 },
 "NG": {
 "en": "Nigeria",
@@ -1699,7 +1868,8 @@
 "es": "Nigeria",
 "it": "Nigeria",
 "pt": "Nigéria",
-"ja": "ナイジェリア"
+"ja": "ナイジェリア",
+"ko": "나이지리아"
 },
 "NI": {
 "en": "Nicaragua",
@@ -1709,7 +1879,8 @@
 "es": "Nicaragua",
 "it": "Nicaragua",
 "pt": "Nicarágua",
-"ja": "ニカラグア"
+"ja": "ニカラグア",
+"ko": "니카라과"
 },
 "NL": {
 "en": "Netherlands",
@@ -1719,7 +1890,8 @@
 "es": "Países Bajos",
 "it": "Paesi Bassi",
 "pt": "Países Baixos",
-"ja": "オランダ"
+"ja": "オランダ",
+"ko": "네덜란드"
 },
 "NO": {
 "en": "Norway",
@@ -1729,7 +1901,8 @@
 "es": "Noruega",
 "it": "Norvegia",
 "pt": "Noruega",
-"ja": "ノルウェー"
+"ja": "ノルウェー",
+"ko": "노르웨이"
 },
 "NP": {
 "en": "Nepal",
@@ -1739,7 +1912,8 @@
 "es": "Nepal",
 "it": "Nepal",
 "pt": "Nepal",
-"ja": "ネパール"
+"ja": "ネパール",
+"ko": "네팔"
 },
 "NR": {
 "en": "Nauru",
@@ -1749,7 +1923,8 @@
 "es": "Nauru",
 "it": "Nauru",
 "pt": "Nauru",
-"ja": "ナウル"
+"ja": "ナウル",
+"ko": "나우루"
 },
 "NU": {
 "en": "Niue",
@@ -1759,7 +1934,8 @@
 "es": "Niue",
 "it": "Niue",
 "pt": "Niue",
-"ja": "ニウエ"
+"ja": "ニウエ",
+"ko": "니우에"
 },
 "NZ": {
 "en": "New Zealand",
@@ -1769,7 +1945,8 @@
 "es": "Nueva Zelanda",
 "it": "Nuova Zelanda",
 "pt": "Nova Zelândia",
-"ja": "ニュージーランド"
+"ja": "ニュージーランド",
+"ko": "뉴질랜드"
 },
 "OM": {
 "en": "Oman",
@@ -1779,7 +1956,8 @@
 "es": "Omán",
 "it": "Oman",
 "pt": "Omã",
-"ja": "オマーン"
+"ja": "オマーン",
+"ko": "오만"
 },
 "PA": {
 "en": "Panama",
@@ -1789,7 +1967,8 @@
 "es": "Panamá",
 "it": "Panama",
 "pt": "Panamá",
-"ja": "パナマ"
+"ja": "パナマ",
+"ko": "파나마"
 },
 "PE": {
 "en": "Peru",
@@ -1799,7 +1978,8 @@
 "es": "Perú",
 "it": "Perù",
 "pt": "Peru",
-"ja": "ペルー"
+"ja": "ペルー",
+"ko": "페루"
 },
 "PF": {
 "en": "French Polynesia",
@@ -1809,7 +1989,8 @@
 "es": "Polinesia Francesa",
 "it": "Polinesia Francese",
 "pt": "Polinésia Francesa",
-"ja": "仏領ポリネシア"
+"ja": "仏領ポリネシア",
+"ko": "프랑스령 폴리네시아"
 },
 "PG": {
 "en": "Papua New Guinea",
@@ -1819,7 +2000,8 @@
 "es": "Papúa Nueva Guinea",
 "it": "Papua Nuova Guinea",
 "pt": "Papua-Nova Guiné",
-"ja": "パプアニューギニア"
+"ja": "パプアニューギニア",
+"ko": "파푸아뉴기니"
 },
 "PH": {
 "en": "Philippines",
@@ -1829,7 +2011,8 @@
 "es": "Filipinas",
 "it": "Filippine",
 "pt": "Filipinas",
-"ja": "フィリピン"
+"ja": "フィリピン",
+"ko": "필리핀"
 },
 "PK": {
 "en": "Pakistan",
@@ -1839,7 +2022,8 @@
 "es": "Pakistán",
 "it": "Pakistan",
 "pt": "Paquistão",
-"ja": "パキスタン"
+"ja": "パキスタン",
+"ko": "파키스탄"
 },
 "PL": {
 "en": "Poland",
@@ -1849,7 +2033,8 @@
 "es": "Polonia",
 "it": "Polonia",
 "pt": "Polônia",
-"ja": "ポーランド"
+"ja": "ポーランド",
+"ko": "폴란드"
 },
 "PM": {
 "en": "St. Pierre & Miquelon",
@@ -1859,7 +2044,8 @@
 "es": "San Pedro y Miquelón",
 "it": "Saint-Pierre e Miquelon",
 "pt": "São Pedro e Miquelão",
-"ja": "サンピエール島・ミクロン島"
+"ja": "サンピエール島・ミクロン島",
+"ko": "생피에르 미클롱"
 },
 "PN": {
 "en": "Pitcairn Islands",
@@ -1869,7 +2055,8 @@
 "es": "Islas Pitcairn",
 "it": "Isole Pitcairn",
 "pt": "Ilhas Pitcairn",
-"ja": "ピトケアン諸島"
+"ja": "ピトケアン諸島",
+"ko": "핏케언 제도"
 },
 "PR": {
 "en": "Puerto Rico",
@@ -1879,7 +2066,8 @@
 "es": "Puerto Rico",
 "it": "Portorico",
 "pt": "Porto Rico",
-"ja": "プエルトリコ"
+"ja": "プエルトリコ",
+"ko": "푸에르토리코"
 },
 "PS": {
 "en": "Palestine",
@@ -1889,7 +2077,8 @@
 "es": "Palestina",
 "it": "Palestina",
 "pt": "Palestina",
-"ja": "パレスチナ"
+"ja": "パレスチナ",
+"ko": "팔레스타인"
 },
 "PT": {
 "en": "Portugal",
@@ -1899,7 +2088,8 @@
 "es": "Portugal",
 "it": "Portogallo",
 "pt": "Portugal",
-"ja": "ポルトガル"
+"ja": "ポルトガル",
+"ko": "포르투갈"
 },
 "PW": {
 "en": "Palau",
@@ -1909,7 +2099,8 @@
 "es": "Palaos",
 "it": "Palau",
 "pt": "Palau",
-"ja": "パラオ"
+"ja": "パラオ",
+"ko": "팔라우"
 },
 "PY": {
 "en": "Paraguay",
@@ -1919,7 +2110,8 @@
 "es": "Paraguay",
 "it": "Paraguay",
 "pt": "Paraguai",
-"ja": "パラグアイ"
+"ja": "パラグアイ",
+"ko": "파라과이"
 },
 "QA": {
 "en": "Qatar",
@@ -1929,7 +2121,8 @@
 "es": "Catar",
 "it": "Qatar",
 "pt": "Catar",
-"ja": "カタール"
+"ja": "カタール",
+"ko": "카타르"
 },
 "RE": {
 "en": "Réunion",
@@ -1939,7 +2132,8 @@
 "es": "Reunión",
 "it": "Riunione",
 "pt": "Reunião",
-"ja": "レユニオン"
+"ja": "レユニオン",
+"ko": "레위니옹"
 },
 "RO": {
 "en": "Romania",
@@ -1949,7 +2143,8 @@
 "es": "Rumanía",
 "it": "Romania",
 "pt": "Romênia",
-"ja": "ルーマニア"
+"ja": "ルーマニア",
+"ko": "루마니아"
 },
 "RS": {
 "en": "Serbia",
@@ -1959,7 +2154,8 @@
 "es": "Serbia",
 "it": "Serbia",
 "pt": "Sérvia",
-"ja": "セルビア"
+"ja": "セルビア",
+"ko": "세르비아"
 },
 "RU": {
 "en": "Russia",
@@ -1969,7 +2165,8 @@
 "es": "Rusia",
 "it": "Russia",
 "pt": "Rússia",
-"ja": "ロシア"
+"ja": "ロシア",
+"ko": "러시아"
 },
 "RW": {
 "en": "Rwanda",
@@ -1979,7 +2176,8 @@
 "es": "Ruanda",
 "it": "Ruanda",
 "pt": "Ruanda",
-"ja": "ルワンダ"
+"ja": "ルワンダ",
+"ko": "르완다"
 },
 "SA": {
 "en": "Saudi Arabia",
@@ -1989,7 +2187,8 @@
 "es": "Arabia Saudí",
 "it": "Arabia Saudita",
 "pt": "Arábia Saudita",
-"ja": "サウジアラビア"
+"ja": "サウジアラビア",
+"ko": "사우디아라비아"
 },
 "SB": {
 "en": "Solomon Islands",
@@ -1999,7 +2198,8 @@
 "es": "Islas Salomón",
 "it": "Isole Salomone",
 "pt": "Ilhas Salomão",
-"ja": "ソロモン諸島"
+"ja": "ソロモン諸島",
+"ko": "솔로몬 제도"
 },
 "SC": {
 "en": "Seychelles",
@@ -2009,7 +2209,8 @@
 "es": "Seychelles",
 "it": "Seychelles",
 "pt": "Seicheles",
-"ja": "セーシェル"
+"ja": "セーシェル",
+"ko": "세이셸"
 },
 "SD": {
 "en": "Sudan",
@@ -2019,7 +2220,8 @@
 "es": "Sudán",
 "it": "Sudan",
 "pt": "Sudão",
-"ja": "スーダン"
+"ja": "スーダン",
+"ko": "수단"
 },
 "SE": {
 "en": "Sweden",
@@ -2029,7 +2231,8 @@
 "es": "Suecia",
 "it": "Svezia",
 "pt": "Suécia",
-"ja": "スウェーデン"
+"ja": "スウェーデン",
+"ko": "스웨덴"
 },
 "SG": {
 "en": "Singapore",
@@ -2039,7 +2242,8 @@
 "es": "Singapur",
 "it": "Singapore",
 "pt": "Singapura",
-"ja": "シンガポール"
+"ja": "シンガポール",
+"ko": "싱가포르"
 },
 "SH": {
 "en": "St. Helena",
@@ -2049,7 +2253,8 @@
 "es": "Santa Elena",
 "it": "Sant’Elena",
 "pt": "Santa Helena",
-"ja": "セントヘレナ"
+"ja": "セントヘレナ",
+"ko": "세인트헬레나"
 },
 "SI": {
 "en": "Slovenia",
@@ -2059,7 +2264,8 @@
 "es": "Eslovenia",
 "it": "Slovenia",
 "pt": "Eslovênia",
-"ja": "スロベニア"
+"ja": "スロベニア",
+"ko": "슬로베니아"
 },
 "SJ": {
 "en": "Svalbard & Jan Mayen",
@@ -2069,7 +2275,8 @@
 "es": "Svalbard y Jan Mayen",
 "it": "Svalbard e Jan Mayen",
 "pt": "Svalbard e Jan Mayen",
-"ja": "スバールバル諸島・ヤンマイエン島"
+"ja": "スバールバル諸島・ヤンマイエン島",
+"ko": "스발바르제도-얀마웬섬"
 },
 "SK": {
 "en": "Slovakia",
@@ -2079,7 +2286,8 @@
 "es": "Eslovaquia",
 "it": "Slovacchia",
 "pt": "Eslováquia",
-"ja": "スロバキア"
+"ja": "スロバキア",
+"ko": "슬로바키아"
 },
 "SL": {
 "en": "Sierra Leone",
@@ -2089,7 +2297,8 @@
 "es": "Sierra Leona",
 "it": "Sierra Leone",
 "pt": "Serra Leoa",
-"ja": "シエラレオネ"
+"ja": "シエラレオネ",
+"ko": "시에라리온"
 },
 "SM": {
 "en": "San Marino",
@@ -2099,7 +2308,8 @@
 "es": "San Marino",
 "it": "San Marino",
 "pt": "San Marino",
-"ja": "サンマリノ"
+"ja": "サンマリノ",
+"ko": "산마리노"
 },
 "SN": {
 "en": "Senegal",
@@ -2109,7 +2319,8 @@
 "es": "Senegal",
 "it": "Senegal",
 "pt": "Senegal",
-"ja": "セネガル"
+"ja": "セネガル",
+"ko": "세네갈"
 },
 "SO": {
 "en": "Somalia",
@@ -2119,7 +2330,8 @@
 "es": "Somalia",
 "it": "Somalia",
 "pt": "Somália",
-"ja": "ソマリア"
+"ja": "ソマリア",
+"ko": "소말리아"
 },
 "SR": {
 "en": "Suriname",
@@ -2129,7 +2341,8 @@
 "es": "Surinam",
 "it": "Suriname",
 "pt": "Suriname",
-"ja": "スリナム"
+"ja": "スリナム",
+"ko": "수리남"
 },
 "SS": {
 "en": "South Sudan",
@@ -2139,7 +2352,8 @@
 "es": "Sudán del Sur",
 "it": "Sud Sudan",
 "pt": "Sudão do Sul",
-"ja": "南スーダン"
+"ja": "南スーダン",
+"ko": "남수단"
 },
 "ST": {
 "en": "São Tomé & Príncipe",
@@ -2149,7 +2363,8 @@
 "es": "Santo Tomé y Príncipe",
 "it": "São Tomé e Príncipe",
 "pt": "São Tomé e Príncipe",
-"ja": "サントメ・プリンシペ"
+"ja": "サントメ・プリンシペ",
+"ko": "상투메 프린시페"
 },
 "SV": {
 "en": "El Salvador",
@@ -2159,7 +2374,8 @@
 "es": "El Salvador",
 "it": "El Salvador",
 "pt": "El Salvador",
-"ja": "エルサルバドル"
+"ja": "エルサルバドル",
+"ko": "엘살바도르"
 },
 "SX": {
 "en": "Sint Maarten",
@@ -2169,7 +2385,8 @@
 "es": "Sint Maarten",
 "it": "Sint Maarten",
 "pt": "Sint Maarten",
-"ja": "シント・マールテン"
+"ja": "シント・マールテン",
+"ko": "신트마르턴"
 },
 "SY": {
 "en": "Syria",
@@ -2179,7 +2396,8 @@
 "es": "Siria",
 "it": "Siria",
 "pt": "Síria",
-"ja": "シリア"
+"ja": "シリア",
+"ko": "시리아"
 },
 "SZ": {
 "en": "Eswatini",
@@ -2189,7 +2407,8 @@
 "es": "Esuatini",
 "it": "Eswatini",
 "pt": "Essuatíni",
-"ja": "エスワティニ"
+"ja": "エスワティニ",
+"ko": "에스와티니"
 },
 "TA": {
 "en": "Tristan da Cunha",
@@ -2199,7 +2418,8 @@
 "es": "Tristán de Acuña",
 "it": "Tristan da Cunha",
 "pt": "Tristão da Cunha",
-"ja": "トリスタン・ダ・クーニャ"
+"ja": "トリスタン・ダ・クーニャ",
+"ko": "트리스탄다쿠나"
 },
 "TC": {
 "en": "Turks & Caicos Islands",
@@ -2209,7 +2429,8 @@
 "es": "Islas Turcas y Caicos",
 "it": "Isole Turks e Caicos",
 "pt": "Ilhas Turcas e Caicos",
-"ja": "タークス・カイコス諸島"
+"ja": "タークス・カイコス諸島",
+"ko": "터크스 케이커스 제도"
 },
 "TD": {
 "en": "Chad",
@@ -2219,7 +2440,8 @@
 "es": "Chad",
 "it": "Ciad",
 "pt": "Chade",
-"ja": "チャド"
+"ja": "チャド",
+"ko": "차드"
 },
 "TF": {
 "en": "French Southern Territories",
@@ -2229,7 +2451,8 @@
 "es": "Territorios Australes Franceses",
 "it": "Terre Australi Francesi",
 "pt": "Territórios Franceses do Sul",
-"ja": "仏領極南諸島"
+"ja": "仏領極南諸島",
+"ko": "프랑스령 남방 지역"
 },
 "TG": {
 "en": "Togo",
@@ -2239,7 +2462,8 @@
 "es": "Togo",
 "it": "Togo",
 "pt": "Togo",
-"ja": "トーゴ"
+"ja": "トーゴ",
+"ko": "토고"
 },
 "TH": {
 "en": "Thailand",
@@ -2249,7 +2473,8 @@
 "es": "Tailandia",
 "it": "Thailandia",
 "pt": "Tailândia",
-"ja": "タイ"
+"ja": "タイ",
+"ko": "태국"
 },
 "TJ": {
 "en": "Tajikistan",
@@ -2259,7 +2484,8 @@
 "es": "Tayikistán",
 "it": "Tagikistan",
 "pt": "Tadjiquistão",
-"ja": "タジキスタン"
+"ja": "タジキスタン",
+"ko": "타지키스탄"
 },
 "TK": {
 "en": "Tokelau",
@@ -2269,7 +2495,8 @@
 "es": "Tokelau",
 "it": "Tokelau",
 "pt": "Tokelau",
-"ja": "トケラウ"
+"ja": "トケラウ",
+"ko": "토켈라우"
 },
 "TL": {
 "en": "Timor-Leste",
@@ -2279,7 +2506,8 @@
 "es": "Timor-Leste",
 "it": "Timor Est",
 "pt": "Timor-Leste",
-"ja": "東ティモール"
+"ja": "東ティモール",
+"ko": "동티모르"
 },
 "TM": {
 "en": "Turkmenistan",
@@ -2289,7 +2517,8 @@
 "es": "Turkmenistán",
 "it": "Turkmenistan",
 "pt": "Turcomenistão",
-"ja": "トルクメニスタン"
+"ja": "トルクメニスタン",
+"ko": "투르크메니스탄"
 },
 "TN": {
 "en": "Tunisia",
@@ -2299,7 +2528,8 @@
 "es": "Túnez",
 "it": "Tunisia",
 "pt": "Tunísia",
-"ja": "チュニジア"
+"ja": "チュニジア",
+"ko": "튀니지"
 },
 "TO": {
 "en": "Tonga",
@@ -2309,7 +2539,8 @@
 "es": "Tonga",
 "it": "Tonga",
 "pt": "Tonga",
-"ja": "トンガ"
+"ja": "トンガ",
+"ko": "통가"
 },
 "TR": {
 "en": "Turkey",
@@ -2319,7 +2550,8 @@
 "es": "Turquía",
 "it": "Turchia",
 "pt": "Turquia",
-"ja": "トルコ"
+"ja": "トルコ",
+"ko": "튀르키예"
 },
 "TT": {
 "en": "Trinidad & Tobago",
@@ -2329,7 +2561,8 @@
 "es": "Trinidad y Tobago",
 "it": "Trinidad e Tobago",
 "pt": "Trinidad e Tobago",
-"ja": "トリニダード・トバゴ"
+"ja": "トリニダード・トバゴ",
+"ko": "트리니다드 토바고"
 },
 "TV": {
 "en": "Tuvalu",
@@ -2339,7 +2572,8 @@
 "es": "Tuvalu",
 "it": "Tuvalu",
 "pt": "Tuvalu",
-"ja": "ツバル"
+"ja": "ツバル",
+"ko": "투발루"
 },
 "TW": {
 "en": "Taiwan",
@@ -2349,7 +2583,8 @@
 "es": "Taiwán",
 "it": "Taiwan",
 "pt": "Taiwan",
-"ja": "台湾"
+"ja": "台湾",
+"ko": "대만"
 },
 "TZ": {
 "en": "Tanzania",
@@ -2359,7 +2594,8 @@
 "es": "Tanzania",
 "it": "Tanzania",
 "pt": "Tanzânia",
-"ja": "タンザニア"
+"ja": "タンザニア",
+"ko": "탄자니아"
 },
 "UA": {
 "en": "Ukraine",
@@ -2369,7 +2605,8 @@
 "es": "Ucrania",
 "it": "Ucraina",
 "pt": "Ucrânia",
-"ja": "ウクライナ"
+"ja": "ウクライナ",
+"ko": "우크라이나"
 },
 "UG": {
 "en": "Uganda",
@@ -2379,7 +2616,8 @@
 "es": "Uganda",
 "it": "Uganda",
 "pt": "Uganda",
-"ja": "ウガンダ"
+"ja": "ウガンダ",
+"ko": "우간다"
 },
 "UM": {
 "en": "U.S. Outlying Islands",
@@ -2389,7 +2627,8 @@
 "es": "Islas menores alejadas de EE. UU.",
 "it": "Isole Minori Esterne degli Stati Uniti",
 "pt": "Ilhas Menores Distantes dos EUA",
-"ja": "合衆国領有小離島"
+"ja": "合衆国領有小離島",
+"ko": "미국령 해외 제도"
 },
 "US": {
 "en": "United States",
@@ -2399,7 +2638,8 @@
 "es": "Estados Unidos",
 "it": "Stati Uniti",
 "pt": "Estados Unidos",
-"ja": "アメリカ合衆国"
+"ja": "アメリカ合衆国",
+"ko": "미국"
 },
 "UY": {
 "en": "Uruguay",
@@ -2409,7 +2649,8 @@
 "es": "Uruguay",
 "it": "Uruguay",
 "pt": "Uruguai",
-"ja": "ウルグアイ"
+"ja": "ウルグアイ",
+"ko": "우루과이"
 },
 "UZ": {
 "en": "Uzbekistan",
@@ -2419,7 +2660,8 @@
 "es": "Uzbekistán",
 "it": "Uzbekistan",
 "pt": "Uzbequistão",
-"ja": "ウズベキスタン"
+"ja": "ウズベキスタン",
+"ko": "우즈베키스탄"
 },
 "VA": {
 "en": "Vatican City",
@@ -2429,7 +2671,8 @@
 "es": "Ciudad del Vaticano",
 "it": "Città del Vaticano",
 "pt": "Cidade do Vaticano",
-"ja": "バチカン市国"
+"ja": "バチカン市国",
+"ko": "바티칸 시국"
 },
 "VC": {
 "en": "St. Vincent & Grenadines",
@@ -2439,7 +2682,8 @@
 "es": "San Vicente y las Granadinas",
 "it": "Saint Vincent e Grenadine",
 "pt": "São Vicente e Granadinas",
-"ja": "セントビンセント及びグレナディーン諸島"
+"ja": "セントビンセント及びグレナディーン諸島",
+"ko": "세인트빈센트그레나딘"
 },
 "VE": {
 "en": "Venezuela",
@@ -2449,7 +2693,8 @@
 "es": "Venezuela",
 "it": "Venezuela",
 "pt": "Venezuela",
-"ja": "ベネズエラ"
+"ja": "ベネズエラ",
+"ko": "베네수엘라"
 },
 "VG": {
 "en": "British Virgin Islands",
@@ -2459,7 +2704,8 @@
 "es": "Islas Vírgenes Británicas",
 "it": "Isole Vergini Britanniche",
 "pt": "Ilhas Virgens Britânicas",
-"ja": "英領ヴァージン諸島"
+"ja": "英領ヴァージン諸島",
+"ko": "영국령 버진아일랜드"
 },
 "VI": {
 "en": "U.S. Virgin Islands",
@@ -2469,7 +2715,8 @@
 "es": "Islas Vírgenes de EE. UU.",
 "it": "Isole Vergini Americane",
 "pt": "Ilhas Virgens Americanas",
-"ja": "米領ヴァージン諸島"
+"ja": "米領ヴァージン諸島",
+"ko": "미국령 버진아일랜드"
 },
 "VN": {
 "en": "Vietnam",
@@ -2479,7 +2726,8 @@
 "es": "Vietnam",
 "it": "Vietnam",
 "pt": "Vietnã",
-"ja": "ベトナム"
+"ja": "ベトナム",
+"ko": "베트남"
 },
 "VU": {
 "en": "Vanuatu",
@@ -2489,7 +2737,8 @@
 "es": "Vanuatu",
 "it": "Vanuatu",
 "pt": "Vanuatu",
-"ja": "バヌアツ"
+"ja": "バヌアツ",
+"ko": "바누아투"
 },
 "WF": {
 "en": "Wallis & Futuna",
@@ -2499,7 +2748,8 @@
 "es": "Wallis y Futuna",
 "it": "Wallis e Futuna",
 "pt": "Wallis e Futuna",
-"ja": "ウォリス・フツナ"
+"ja": "ウォリス・フツナ",
+"ko": "왈리스-푸투나 제도"
 },
 "WS": {
 "en": "Samoa",
@@ -2509,7 +2759,8 @@
 "es": "Samoa",
 "it": "Samoa",
 "pt": "Samoa",
-"ja": "サモア"
+"ja": "サモア",
+"ko": "사모아"
 },
 "XK": {
 "en": "Kosovo",
@@ -2519,7 +2770,8 @@
 "es": "Kosovo",
 "it": "Kosovo",
 "pt": "Kosovo",
-"ja": "コソボ"
+"ja": "コソボ",
+"ko": "코소보"
 },
 "YE": {
 "en": "Yemen",
@@ -2529,7 +2781,8 @@
 "es": "Yemen",
 "it": "Yemen",
 "pt": "Iêmen",
-"ja": "イエメン"
+"ja": "イエメン",
+"ko": "예멘"
 },
 "YT": {
 "en": "Mayotte",
@@ -2539,7 +2792,8 @@
 "es": "Mayotte",
 "it": "Mayotte",
 "pt": "Mayotte",
-"ja": "マヨット"
+"ja": "マヨット",
+"ko": "마요트"
 },
 "ZA": {
 "en": "South Africa",
@@ -2549,7 +2803,8 @@
 "es": "Sudáfrica",
 "it": "Sudafrica",
 "pt": "África do Sul",
-"ja": "南アフリカ"
+"ja": "南アフリカ",
+"ko": "남아프리카"
 },
 "ZM": {
 "en": "Zambia",
@@ -2559,7 +2814,8 @@
 "es": "Zambia",
 "it": "Zambia",
 "pt": "Zâmbia",
-"ja": "ザンビア"
+"ja": "ザンビア",
+"ko": "잠비아"
 },
 "ZW": {
 "en": "Zimbabwe",
@@ -2569,7 +2825,8 @@
 "es": "Zimbabue",
 "it": "Zimbabwe",
 "pt": "Zimbábue",
-"ja": "ジンバブエ"
+"ja": "ジンバブエ",
+"ko": "짐바브웨"
 }
 },
 "in": {
@@ -2581,7 +2838,8 @@
 "es": "en Estados Unidos",
 "it": "negli Stati Uniti",
 "pt": "nos Estados Unidos",
-"ja": "アメリカ合衆国の"
+"ja": "アメリカ合衆国の",
+"ko": "미국의"
 },
 "GB": {
 "en": "in the United Kingdom",
@@ -2591,7 +2849,8 @@
 "es": "en el Reino Unido",
 "it": "nel Regno Unito",
 "pt": "no Reino Unido",
-"ja": "イギリスの"
+"ja": "イギリスの",
+"ko": "영국의"
 },
 "IE": {
 "en": "in Ireland",
@@ -2601,7 +2860,8 @@
 "es": "en Irlanda",
 "it": "in Irlanda",
 "pt": "na Irlanda",
-"ja": "アイルランドの"
+"ja": "アイルランドの",
+"ko": "아일랜드의"
 },
 "JP": {
 "en": "in Japan",
@@ -2611,7 +2871,8 @@
 "es": "en Japón",
 "it": "in Giappone",
 "pt": "no Japão",
-"ja": "日本の"
+"ja": "日本の",
+"ko": "일본의"
 },
 "FR": {
 "en": "in France",
@@ -2621,7 +2882,8 @@
 "es": "en Francia",
 "it": "in Francia",
 "pt": "em França",
-"ja": "フランスの"
+"ja": "フランスの",
+"ko": "프랑스의"
 },
 "ES": {
 "en": "in Spain",
@@ -2631,7 +2893,8 @@
 "es": "en España",
 "it": "in Spagna",
 "pt": "em Espanha",
-"ja": "スペインの"
+"ja": "スペインの",
+"ko": "스페인의"
 },
 "PT": {
 "en": "in Portugal",
@@ -2641,7 +2904,8 @@
 "es": "en Portugal",
 "it": "in Portogallo",
 "pt": "em Portugal",
-"ja": "ポルトガルの"
+"ja": "ポルトガルの",
+"ko": "포르투갈의"
 },
 "IT": {
 "en": "in Italy",
@@ -2651,7 +2915,8 @@
 "es": "en Italia",
 "it": "in Italia",
 "pt": "em Itália",
-"ja": "イタリアの"
+"ja": "イタリアの",
+"ko": "이탈리아의"
 },
 "DE": {
 "en": "in Germany",
@@ -2661,7 +2926,8 @@
 "es": "en Alemania",
 "it": "in Germania",
 "pt": "na Alemanha",
-"ja": "ドイツの"
+"ja": "ドイツの",
+"ko": "독일의"
 },
 "NL": {
 "en": "in the Netherlands",
@@ -2671,7 +2937,8 @@
 "es": "en los Países Bajos",
 "it": "nei Paesi Bassi",
 "pt": "nos Países Baixos",
-"ja": "オランダの"
+"ja": "オランダの",
+"ko": "네덜란드의"
 },
 "BE": {
 "en": "in Belgium",
@@ -2681,7 +2948,8 @@
 "es": "en Bélgica",
 "it": "in Belgio",
 "pt": "na Bélgica",
-"ja": "ベルギーの"
+"ja": "ベルギーの",
+"ko": "벨기에의"
 },
 "LU": {
 "en": "in Luxembourg",
@@ -2691,7 +2959,8 @@
 "es": "en Luxemburgo",
 "it": "in Lussemburgo",
 "pt": "no Luxemburgo",
-"ja": "ルクセンブルクの"
+"ja": "ルクセンブルクの",
+"ko": "룩셈부르크의"
 },
 "AT": {
 "en": "in Austria",
@@ -2701,7 +2970,8 @@
 "es": "en Austria",
 "it": "in Austria",
 "pt": "na Áustria",
-"ja": "オーストリアの"
+"ja": "オーストリアの",
+"ko": "오스트리아의"
 },
 "CH": {
 "en": "in Switzerland",
@@ -2711,7 +2981,8 @@
 "es": "en Suiza",
 "it": "in Svizzera",
 "pt": "na Suíça",
-"ja": "スイスの"
+"ja": "スイスの",
+"ko": "스위스의"
 },
 "DK": {
 "en": "in Denmark",
@@ -2721,7 +2992,8 @@
 "es": "en Dinamarca",
 "it": "in Danimarca",
 "pt": "na Dinamarca",
-"ja": "デンマークの"
+"ja": "デンマークの",
+"ko": "덴마크의"
 },
 "NO": {
 "en": "in Norway",
@@ -2731,7 +3003,8 @@
 "es": "en Noruega",
 "it": "in Norvegia",
 "pt": "na Noruega",
-"ja": "ノルウェーの"
+"ja": "ノルウェーの",
+"ko": "노르웨이의"
 },
 "SE": {
 "en": "in Sweden",
@@ -2741,7 +3014,8 @@
 "es": "en Suecia",
 "it": "in Svezia",
 "pt": "na Suécia",
-"ja": "スウェーデンの"
+"ja": "スウェーデンの",
+"ko": "스웨덴의"
 },
 "AU": {
 "en": "in Australia",
@@ -2751,7 +3025,8 @@
 "es": "en Australia",
 "it": "in Australia",
 "pt": "na Austrália",
-"ja": "オーストラリアの"
+"ja": "オーストラリアの",
+"ko": "오스트레일리아의"
 },
 "CA": {
 "en": "in Canada",
@@ -2761,7 +3036,8 @@
 "es": "en Canadá",
 "it": "in Canada",
 "pt": "no Canadá",
-"ja": "カナダの"
+"ja": "カナダの",
+"ko": "캐나다의"
 },
 "NZ": {
 "en": "in New Zealand",
@@ -2771,7 +3047,8 @@
 "es": "en Nueva Zelanda",
 "it": "in Nuova Zelanda",
 "pt": "na Nova Zelândia",
-"ja": "ニュージーランドの"
+"ja": "ニュージーランドの",
+"ko": "뉴질랜드의"
 },
 "FI": {
 "en": "in Finland",
@@ -2781,7 +3058,8 @@
 "es": "en Finlandia",
 "it": "in Finlandia",
 "pt": "na Finlândia",
-"ja": "フィンランドの"
+"ja": "フィンランドの",
+"ko": "핀란드의"
 },
 "PL": {
 "en": "in Poland",
@@ -2791,7 +3069,8 @@
 "es": "en Polonia",
 "it": "in Polonia",
 "pt": "na Polónia",
-"ja": "ポーランドの"
+"ja": "ポーランドの",
+"ko": "폴란드의"
 },
 "CZ": {
 "en": "in the Czech Republic",
@@ -2801,7 +3080,8 @@
 "es": "en Chequia",
 "it": "in Cechia",
 "pt": "na Chéquia",
-"ja": "チェコの"
+"ja": "チェコの",
+"ko": "체코의"
 },
 "GR": {
 "en": "in Greece",
@@ -2811,7 +3091,8 @@
 "es": "en Grecia",
 "it": "in Grecia",
 "pt": "na Grécia",
-"ja": "ギリシャの"
+"ja": "ギリシャの",
+"ko": "그리스의"
 },
 "TR": {
 "en": "in Turkey",
@@ -2821,7 +3102,8 @@
 "es": "en Turquía",
 "it": "in Turchia",
 "pt": "na Turquia",
-"ja": "トルコの"
+"ja": "トルコの",
+"ko": "튀르키예의"
 },
 "HR": {
 "en": "in Croatia",
@@ -2831,7 +3113,8 @@
 "es": "en Croacia",
 "it": "in Croazia",
 "pt": "na Croácia",
-"ja": "クロアチアの"
+"ja": "クロアチアの",
+"ko": "크로아티아의"
 },
 "IN": {
 "en": "in India",
@@ -2841,7 +3124,8 @@
 "es": "en la India",
 "it": "in India",
 "pt": "na Índia",
-"ja": "インドの"
+"ja": "インドの",
+"ko": "인도의"
 },
 "BR": {
 "en": "in Brazil",
@@ -2851,7 +3135,8 @@
 "es": "en Brasil",
 "it": "in Brasile",
 "pt": "no Brasil",
-"ja": "ブラジルの"
+"ja": "ブラジルの",
+"ko": "브라질의"
 },
 "MX": {
 "en": "in Mexico",
@@ -2861,7 +3146,8 @@
 "es": "en México",
 "it": "in Messico",
 "pt": "no México",
-"ja": "メキシコの"
+"ja": "メキシコの",
+"ko": "멕시코의"
 },
 "ZA": {
 "en": "in South Africa",
@@ -2871,7 +3157,8 @@
 "es": "en Sudáfrica",
 "it": "in Sudafrica",
 "pt": "na África do Sul",
-"ja": "南アフリカの"
+"ja": "南アフリカの",
+"ko": "남아프리카의"
 }
 }
 }

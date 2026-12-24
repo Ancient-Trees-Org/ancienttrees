@@ -27,7 +27,7 @@ API = "https://api.appstoreconnect.apple.com/v1"
 LOCALES = {
     "English (U.K.)": "en-GB", "English (U.S.)": "en-US", "Dutch": "nl-NL",
     "German": "de-DE", "French": "fr-FR", "Spanish": "es-ES", "Italian": "it",
-    "Portuguese (Portugal)": "pt-PT", "Japanese": "ja",
+    "Portuguese (Portugal)": "pt-PT", "Japanese": "ja", "Korean": "ko",
 }
 LIMITS = {"name": 30, "subtitle": 30, "keywords": 100, "description": 4000, "whatsNew": 4000, "promotionalText": 170}
 
