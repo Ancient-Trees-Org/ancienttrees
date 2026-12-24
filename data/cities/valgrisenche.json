@@ -1,0 +1,69 @@
+{
+  "city": "Valgrisenche",
+  "country": "Italy",
+  "status": "needs_curation",
+  "intro": "Valgrisenche is a high side valley of the Aosta Valley, close to the French border. In the monumental wood of Arolla, at almost 2,000 metres, stands the thickest larch on the national register in the Aosta Valley, 5.72 metres round. Fourteen other larches in the same wood are on the register too. A marked mountain path from the hamlet of Usellières runs through the trees to a pasture higher up.",
+  "meta_description": "The Great Larch of Arolla in Valgrisenche is 5.72 metres round, the thickest on the national register in the Aosta Valley.",
+  "hero_tree_id": "vgr_001",
+  "oldest_tree_id": "vgr_001",
+  "trees": [
+    {
+      "id": "vgr_001",
+      "name": "The Great Larch of Arolla",
+      "species": "European Larch (Larix decidua)",
+      "age_estimate": "around 500 years, an estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "girth_cm": 572,
+      "height_m": 35.0,
+      "location": {
+        "address": "Protection forest of Arolla, Valgrisenche, Aosta Valley",
+        "latitude": 45.588078,
+        "longitude": 7.041878,
+        "neighbourhood": "Arolla"
+      },
+      "story": "This is the thickest larch on the national register in the whole Aosta Valley, 5.72 metres round and 35 metres tall. It is estimated at around 500 years old. It stands at almost 1,950 metres in the monumental wood of Arolla, among fourteen other registered larches.",
+      "how_to_recognise": "You can recognise it by the trunk, 5.72 metres round, clearly thicker than the other old larches around it. It stands in the monumental wood above the pastures of Arolla.",
+      "access": "Free, a mountain walk. From Usellières take the gravel road no. 12, after about ten minutes turn left on path 9A, then right at the Arolla pastures into the wood. Best from June to September.",
+      "verified_sources": [
+        "https://ilregistrodeglialberi.it/182-larice-valgrisenche-valle-daosta",
+        "https://lovevda.it/de/datenbank/7/tagesausfluge/valgrisenche/usellieres-alpe-mont-forchat/3123",
+        "italy-masaf.json, no. 11/L582/AO/02"
+      ],
+      "official_register": {
+        "name": "Elenco degli alberi monumentali d'Italia (MASAF), no. 11/L582/AO/02",
+        "url": null
+      },
+      "best_time": {
+        "months": [
+          10
+        ],
+        "kind": "autumn colour",
+        "label": "October, when the larches turn gold before they drop their needles"
+      },
+      "location_precision": "confirmed",
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-24, session, asked for by Hidde. MASAF coordinate, the same tree at the same point on ilregistrodeglialberi.it (about 505 years). Thickest of all Larix rows in the Valle d'Aosta part of data/registers/italy-masaf.json. Route and season from the regional tourist board. The other 14 register larches (L582) share this entry.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ],
+  "question_meta": "The Great Larch of Arolla in Valgrisenche is 5.72 metres round, the thickest on the national register in the Aosta Valley.",
+  "question_answer": "The oldest trees we know in Valgrisenche are the larches of Arolla, estimated at around 500 years. The thickest is 5.72 metres round and 35 metres tall.",
+  "question_context": "Fifteen larches in the wood of Arolla are on Italy's national register of monumental trees. The thickest is 5.72 metres round and 35 metres tall. No other registered larch in the Aosta Valley is as thick, and only three in the whole country are thicker. The others in the wood measure between 3.55 and 4.91 metres round. The oldest are estimated at around 500 years. We know of no ring count, so treat that as an estimate.\n\nThe wood is a protection forest and grows high, with the registered trees between 1,945 and 2,240 metres above sea level. The regional tourist board describes a walk through it. From Usellières, at 1,784 metres, you take gravel road no. 12 and after about ten minutes turn left on path 9A. At the Arolla pastures you turn right, and the path crosses the wood on its way to the pasture of Mont Forchat. The board gives about an hour and twenty minutes for the way up, with 395 metres of climbing, and June to September as the season.",
+  "faq": [
+    {
+      "q": "How do you get to the larches of Arolla?",
+      "a": "From Usellières, follow gravel road no. 12 and then path 9A. Turn right at the Arolla pastures into the wood."
+    },
+    {
+      "q": "When can you go?",
+      "a": "The regional tourist board gives June to September for the walk."
+    }
+  ]
+}

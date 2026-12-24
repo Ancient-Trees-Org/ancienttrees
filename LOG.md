@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-24 six old trees around Valsavarenche in the app (Hidde: "ik wil natuurlijk dat je ze in de app zet")
+
+- **New in the app, Aosta Valley, for a friend of Hidde who is going there**: valsavarenche (vsv_001 the Great Larch of Bien, vsv_002 the Sycamore of Dégioz), rhemes-notre-dame (rnn_001 the Great Larch of Artalle), valgrisenche (vgr_001 the Great Larch of Arolla, 5.72 m, the thickest registered larch in the region), cogne (cgn_001 the Ash of Buthier) and la-salle (lsa_002 the Chestnut of Derby, 7.63 m). App first: no web page until a reader adds something.
+- A larch wood is one entry, its thickest registered trunk; the other register rows are named in verify_notes.
+- Pins: confirmed for Artalle, Arolla and Buthier (two sources at the same point); approximate for Bien (sources 200 m apart), Dégioz and Derby (komoot about 500 m off).
+- No photographs: Commons had none of these trees near their pins; its search was too busy to rule out one by name. All six ages are estimates.
+
 ## 2026-12-24 the two new ambassadors have their mail, and a doubt that was none
 
 The Perth and Paris ambassadors were answered in their own threads with the standard mail (Hidde: "verstuur alle 4"), and it is recorded, so the automatic welcome does not come on top. The Cedar of Père Lachaise is out of data/pin-doubts.json: our pin stands 0 m from the Paris tree register, with the same girth and height, so there was nothing to ask. Look a spot up ourselves before it goes in that file. The Old Jarrah Tree in Armadale stays in: Wikipedia is 41 m from our pin and a reader moved it 99 m.

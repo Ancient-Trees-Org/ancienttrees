@@ -1537,6 +1537,10 @@
       "Kordeleina",
       "Couer d'Alene"
     ],
+    "cogne": [
+      "コーニュ",
+      "Cunia"
+    ],
     "coimbra": [
       "コインブラ",
       "Koimbra",
@@ -5531,6 +5535,10 @@
       "Reikahiki",
       "Reikiavike"
     ],
+    "rhemes-notre-dame": [
+      "レーム＝ノートル＝ダム",
+      "Remesium ad Nostram Dominam"
+    ],
     "rhenen": [
       "Gemeente Rhenen"
     ],
@@ -6894,6 +6902,10 @@
     "valentin-tineo": [
       "ヴァレンティン"
     ],
+    "valgrisenche": [
+      "ヴァルグリザンシュ",
+      "Grysantia Vallis"
+    ],
     "valley-forge": [
       "Vale Forge",
       "バレーフォージ",
@@ -6902,6 +6914,10 @@
     ],
     "vallombrosa": [
       "Valombrosa"
+    ],
+    "valsavarenche": [
+      "ヴァルサヴァランシュ",
+      "Savarantia Vallis"
     ],
     "vancouver": [
       "バンクーバー",
@@ -7706,6 +7722,7 @@
     "clonfert": "Clonfert",
     "coeur-dalene": "Coeur d'Alene, Idaho",
     "cofton-hackett": "Cofton Hackett",
+    "cogne": "Cogne",
     "coimbra": "Coimbra",
     "colchester": "Colchester",
     "coldwaltham": "Coldwaltham",
@@ -8380,6 +8397,7 @@
     "renavas": "Renavas",
     "reyersviller": "Reyersviller",
     "reykjavik": "Reykjavík",
+    "rhemes-notre-dame": "Rhêmes-Notre-Dame",
     "rhenen": "Rhenen",
     "richard-bong-state-recreation-area": "Richard Bong State Recreation Area",
     "riga": "Riga",
@@ -8605,8 +8623,10 @@
     "valencia": "Valencia",
     "valentin-tineo": "Valentin",
     "vales": "Vales",
+    "valgrisenche": "Valgrisenche",
     "valley-forge": "Valley Forge",
     "vallombrosa": "Vallombrosa",
+    "valsavarenche": "Valsavarenche",
     "vancouver": "Vancouver",
     "vancouver-washington": "Vancouver, Washington",
     "varese": "Varese",

@@ -1,0 +1,62 @@
+{
+  "city": "Cogne",
+  "country": "Italy",
+  "status": "needs_curation",
+  "intro": "Cogne is a mountain village in the Aosta Valley, on the north side of the Gran Paradiso. At the hamlet of Buthier, 1,570 metres above sea level, stands an old ash 4.72 metres round and 23 metres tall. It is estimated at about 200 years old. It is the only tree in Cogne on Italy's national register of monumental trees, and one of only three ashes on that register in the Aosta Valley.",
+  "meta_description": "The Ash of Buthier in Cogne is 4.72 metres round and about 200 years old, the village's only tree on Italy's national register.",
+  "hero_tree_id": "cgn_001",
+  "oldest_tree_id": "cgn_001",
+  "trees": [
+    {
+      "id": "cgn_001",
+      "name": "The Ash of Buthier",
+      "species": "European Ash (Fraxinus excelsior)",
+      "age_estimate": "about 200 years, an estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "girth_cm": 472,
+      "height_m": 23.0,
+      "location": {
+        "address": "Buthier, Cogne, Aosta Valley",
+        "latitude": 45.603803,
+        "longitude": 7.349325,
+        "neighbourhood": "Buthier"
+      },
+      "story": "No ash on Italy's national register of monumental trees stands higher than this one. It grows at Buthier, a hamlet of Cogne at 1,570 metres, and is 4.72 metres round. It is 23 metres tall and estimated at about 200 years old.",
+      "how_to_recognise": "You can recognise it by the trunk, 4.72 metres round. It stands at the hamlet of Buthier in Cogne.",
+      "access": "At the hamlet of Buthier. The national register does not say whether the ground is private, so look from the road if in doubt.",
+      "verified_sources": [
+        "https://ilregistrodeglialberi.it/60-frassino-maggiore-cogne-valle-daosta",
+        "https://www.wikidata.org/wiki/Q55743225",
+        "italy-masaf.json, no. 01/C821/AO/02"
+      ],
+      "official_register": {
+        "name": "Elenco degli alberi monumentali d'Italia (MASAF), no. 01/C821/AO/02",
+        "url": null
+      },
+      "location_precision": "confirmed",
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-24, session, asked for by Hidde. MASAF coordinate; ilregistrodeglialberi.it gives the same point and OpenStreetMap has a natural-monument ash 25 m away. Age about 205 years is the Registro's estimate.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ],
+  "question_meta": "The Ash of Buthier in Cogne is 4.72 metres round and about 200 years old, the village's only tree on Italy's national register.",
+  "question_answer": "The oldest tree we know in Cogne is the Ash of Buthier, estimated at about 200 years. It is 4.72 metres round.",
+  "question_context": "The ash stands at Buthier, a hamlet of Cogne at 1,570 metres above sea level. It is 4.72 metres round and 23 metres tall. An Italian tree register estimates it at about 200 years old. We know of no ring count or planting date, so treat that as an estimate.\n\nItaly's national register of monumental trees lists three ashes in the Aosta Valley. The one at Buthier is thicker than the ash of Perloz, at 3.81 metres, and thinner than the ash of Pont-Sec in Gressoney-Saint-Jean, at 5.70 metres. It is the only tree of any kind that the register lists in Cogne.\n\nMost of the other registered trees in the mountains around the Gran Paradiso are larches, in woods that were kept to protect the villages from avalanches. There are such woods at Bien in Valsavarenche, at Artalle in Rhêmes-Notre-Dame and at Arolla in Valgrisenche. The ash of Buthier is a different kind of tree to visit, a single broadleaf at a hamlet. The register does not say whether the ground is private, so look from the road if in doubt.",
+  "faq": [
+    {
+      "q": "Where is the Ash of Buthier?",
+      "a": "At the hamlet of Buthier in Cogne, at 1,570 metres."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 4.72 metres round and 23 metres tall."
+    }
+  ]
+}

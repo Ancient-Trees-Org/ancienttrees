@@ -2,7 +2,7 @@
   "city": "La Salle",
   "country": "Italy",
   "status": "needs_curation",
-  "intro": "La Salle is a village in the upper Aosta Valley, on the road from Aosta towards Courmayeur and Mont Blanc. Above it a path climbs through larch and spruce towards the Col du Bard, and beside that path a visitor found an old larch with a broad, leaning trunk and limbs hung all over with beard lichen. They sent us its photograph and a note urging others to go and see it.",
+  "intro": "La Salle is a village in the upper Aosta Valley, on the road from Aosta towards Courmayeur and Mont Blanc. Above it a path climbs through larch and spruce towards the Col du Bard, and beside that path a visitor found an old larch with a broad, leaning trunk and limbs hung all over with beard lichen. They sent us its photograph and a note urging others to go and see it. Across the valley, above the hamlet of Derby, stands a sweet chestnut 7.63 metres round.",
   "meta_description": "An old, lichen-hung European larch beside the path to the Col du Bard above La Salle, Aosta Valley, sent by a visitor.",
   "hero_tree_id": "lsa_001",
   "oldest_tree_id": "lsa_001",
@@ -69,6 +69,44 @@
           "taken_month_basis": "sent with the lead photograph the same day; the same summer visit shows in it"
         }
       ]
+    },
+    {
+      "id": "lsa_002",
+      "name": "The Chestnut of Derby",
+      "species": "Sweet Chestnut (Castanea sativa)",
+      "age_estimate": "around 500 years, an estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "girth_cm": 763,
+      "height_m": 23.0,
+      "location": {
+        "address": "Above the hamlet of Derby, La Salle, Aosta Valley",
+        "latitude": 45.726597,
+        "longitude": 7.094192,
+        "neighbourhood": "Derby"
+      },
+      "story": "A sweet chestnut 7.63 metres round, above the old hamlet of Derby. It is the end point of the regional tourist board's walk from La Salle, which passes the hamlet's castles and the church of Sant'Orso on the way. The tree is 23 metres tall and estimated at around 500 years old.",
+      "how_to_recognise": "You can recognise it by the trunk, 7.63 metres round. It stands above Derby, uphill from the meadows by the small cemetery.",
+      "access": "Free. The tourist board's walk from La Salle to Derby is about 5 km and goes up to the tree at the end, best from May to early November.",
+      "verified_sources": [
+        "https://www.lovevda.it/en/database/8/aosta-valley/valle-d-aosta/walk-from-la-salle-to-derby/1853",
+        "https://www.komoot.com/highlight/5695409",
+        "italy-masaf.json, no. 01/E458/AO/02"
+      ],
+      "official_register": {
+        "name": "Elenco degli alberi monumentali d'Italia (MASAF), no. 01/E458/AO/02",
+        "url": null
+      },
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-24, session, asked for by Hidde. MASAF coordinate (45.726597, 7.094192, 830 m); the komoot highlight stands about 500 m to the south-west at 850 m, so the pin stays approximate. Age about 503 years is a komoot user's figure, given as an estimate.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
     }
   ],
   "question_meta": "An old, lichen-hung European larch beside the path to the Col du Bard above La Salle, Aosta Valley, sent by a visitor.",
