@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-24 reader judge: a pollard oak in the Sarthe
+
+- **segrie/sgr_001, the Pollard Oak of Ségrie (new one-tree place, France)**: sent through the app (2fe67260). It is an old, hollowing pedunculate oak pollard in a hedge bank. The reader measured it at about 4 m round and puts it at about 300 years. The pin is the photograph's own GPS fix (confirmed). All three photographs were viewed and show the same trunk (the bracket fungus at its foot is the anchor). The wide view with the whole crown now leads (trunk-blind said yes), and the other two are in the gallery. No register entry or article nearby, so it went live under the closed list. The access line says we do not know whether the track beside it is public. Titles are in all seven languages.
+- Nothing else waited: no copyright notices, queue photos, reports, note checks, reader edits, feedback or tips. `--unjudged` was 0 at the start and the end. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-24 three rules from Hidde, and the iPhone app compiles again
 
 - **A reader's tree nobody can match goes live as a new one** (DECISIONS): `another_tree()` in sightings_publish.py turns a `doubt_location` hold into `other_tree` when both places are sure. BRIEF_READER_JUDGE.md and test_same_trunk.py say the same.

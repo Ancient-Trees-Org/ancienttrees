@@ -1,0 +1,108 @@
+{
+  "city": "Ségrie",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "Ségrie is a small village in the Sarthe, in the farmland north-west of Le Mans, where old hedges still divide the fields. In a hedge bank near the village stands an old pollard oak, about four metres round by a visitor's measure and about 300 years old by their estimate, cut back at head height for generations until its trunk swelled into a broad head. A visitor sent us its photograph in December 2026.",
+  "meta_description": "An old pollard oak in a hedge bank near Ségrie in the Sarthe, about four metres round: where it stands and how to recognise it.",
+  "question_meta": "An old pollard oak in a hedge bank near Ségrie in the Sarthe, about four metres round: where it stands and how to recognise it.",
+  "question_answer": "The Pollard Oak of Ségrie, a pedunculate oak in a hedge bank near the village, about four metres round and about 300 years old by a visitor's estimate, its trunk swollen into a broad head by centuries of pollarding.",
+  "question_context": "Ségrie is a village in the Sarthe department of the Pays de la Loire, in the country north-west of Le Mans. Like much of western France it is bocage country, where fields are divided by hedges planted on earth banks, and the oaks in those hedges were long worked for wood. A pollard is a tree cut back at about head height, above the reach of grazing animals, and then cut again every so many years for its branches, which farmers used for firewood, fencing and fodder. Each cutting makes the top of the trunk swell a little more, so an old pollard ends up with a short, very thick trunk crowned by a knobbly head of stubs, with a crop of younger branches above. Regular cutting also tends to keep a tree alive longer.This oak near Ségrie is one of these: a visitor measured it at about four metres round and puts it at about 300 years old, and its trunk has split and begun to hollow, as old pollards do. We do not yet know whether the track beside it is a public path. A visitor sent us its photograph in December 2026.",
+  "hero_tree_id": "sgr_001",
+  "oldest_tree_id": "sgr_001",
+  "faq": [
+    {
+      "q": "Where is the old oak at Ségrie?",
+      "a": "In a hedge bank beside a grassy track near the village of Ségrie, in the Sarthe, north-west of Le Mans."
+    },
+    {
+      "q": "How old is it?",
+      "a": "About 300 years, by the estimate of the visitor who sent it to us. No register has dated it."
+    },
+    {
+      "q": "What is a pollard oak?",
+      "a": "An oak cut back at about head height again and again over the years for its branches, so that the top of its trunk swells into a broad head from which new branches grow."
+    }
+  ],
+  "trees": [
+    {
+      "id": "sgr_001",
+      "name": "The Pollard Oak of Ségrie",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 300 years, by a reader's estimate",
+      "age_basis": "source",
+      "location": {
+        "address": "Hedge bank near Ségrie, Sarthe",
+        "latitude": 48.1965635041881,
+        "longitude": 0.0393761093286571,
+        "neighbourhood": "Ségrie"
+      },
+      "story": "This oak in a hedge bank near Ségrie, in the Sarthe, is about four metres round, as a visitor measured it, and about 300 years old by their estimate. It is an old pollard, a tree cut back at head height time after time, so that its trunk swelled into a broad head from which new branches grow.",
+      "how_to_recognise": "A short, massive oak trunk in the hedge, split and hollowing, topped by a swollen head of cut stubs with a crown of thin branches above, and a black bracket fungus low on the trunk.",
+      "access": "In a hedge bank beside a grassy track near Ségrie. We do not know whether the track is a public path.",
+      "verified_sources": [],
+      "found_by_reader": {
+        "sighting_id": "2fe67260-b874-4ed5-98f2-c373b5316f21",
+        "date": "2026-12-24"
+      },
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "2fe67260-b874-4ed5-98f2-c373b5316f21",
+        "moved_m": 0,
+        "date": "2026-12-24",
+        "note": "The pin marks where a reader stood to photograph this tree (the photograph's own location); the photograph was checked to show it."
+      },
+      "verify_notes": "2026-12-24 reader judge: sent by a reader through the app (2fe67260-b874-4ed5-98f2-c373b5316f21), name 'Pedunculate Oak in Ségrie', species 'Pedunculate Oak', age 'Environ 300 ans', girth 400 cm. Photograph viewed: the broad, hollowing trunk of an old pollard oak in a hedge bank, its swollen head cut back long ago and grown out into a crown of thinner branches, a black bracket fungus low on the trunk, bare in winter, grass verge and a track in front, daylight, colour. Two further photographs show the same trunk from nearer and from further back. No register entry within 100 m and no encyclopaedia article within 300 m (corroborate.py). Published under the closed list for a reader's tree: a GPS fix from the photograph and a veteran pollard worth the walk. Age and girth are the reader's.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/sgr_001-the-pollard-oak-of-s-grie-2fe67260-x2.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date, kept by the app",
+        "source": "contributor",
+        "contributor_user_id": "p_311a78ad7eac7cca45e69aac",
+        "sighting_id": "2fe67260-b874-4ed5-98f2-c373b5316f21-extra-2",
+        "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-24 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+        "lead_since": {
+          "date": "2026-12-24",
+          "why": "the whole tree, crown included, against the sky; the old lead crops the crown"
+        }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/sgr_001-pollard-oak-of-segrie.jpg",
+          "license": "Provided by a reader through Ancient Trees, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_311a78ad7eac7cca45e69aac",
+          "sighting_id": "2fe67260-b874-4ed5-98f2-c373b5316f21",
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date",
+          "season_seen": "bare",
+          "note": "Photographed by a reader and sent through the app (2026-12-24); viewed and approved on 2026-12-24: the broad, hollowing trunk of an old pollard oak in a hedge bank, its swollen head cut back long ago and grown out into a crown of thinner branches, a black bracket fungus low on the trunk, bare in winter, grass verge and a track in front, daylight, colour. Two further photographs show the same trunk from nearer and from further back. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/sgr_001-the-pollard-oak-of-s-grie-2fe67260-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_311a78ad7eac7cca45e69aac",
+          "sighting_id": "2fe67260-b874-4ed5-98f2-c373b5316f21-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-24 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ]
+}

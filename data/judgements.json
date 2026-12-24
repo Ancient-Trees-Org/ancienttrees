@@ -179,6 +179,35 @@
    "agreed": null
   },
   {
+   "id": "lead:2fe67260-b874-4ed5-98f2-c373b5316f21",
+   "seen": "2026-12-24",
+   "kind": "a tree we do not map",
+   "tree": "Pedunculate Oak in Ségrie",
+   "city": null,
+   "species": "Pedunculate Oak",
+   "photo": "p_311a78ad7eac7cca45e69aac/2FE67260-B874-4ED5-98F2-C373B5316F21.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 400,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": 1.02,
+    "via": "girth",
+    "note": "102% of the genus reference (392 cm, n=2, max 392)  THIN: fewer than ten records, treat as a hint"
+   },
+   "verdict": "publish",
+   "reason": "Live as segrie/sgr_001: an old hollowing pollard oak in a hedge bank near Ségrie (Sarthe), about 4 m round by the reader, GPS fix from the photograph. All three photographs viewed, same trunk; the wide view with the whole crown leads (trunk-blind yes).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:bc700c57-8ed5-4706-883a-f71390612a22",
    "seen": "2026-12-23",
    "kind": "a tree we do not map",

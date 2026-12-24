@@ -1008,6 +1008,33 @@
    },
    "tree": "woodside/wdd_001"
   },
+  "2fe67260-b874-4ed5-98f2-c373b5316f21": {
+   "extras": {
+    "1": {
+     "date": "2026-12-24",
+     "file": "sgr_001-the-pollard-oak-of-s-grie-2fe67260-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-24",
+     "file": "sgr_001-the-pollard-oak-of-s-grie-2fe67260-x2.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the black bracket fungus low on the trunk",
+     "in_new": "lower centre, at the foot of the trunk",
+     "in_old": "lower right of the trunk, near the ground"
+    },
+    "2": {
+     "feature": "the black bracket fungus low on the trunk",
+     "in_new": "at the foot of the trunk, centre",
+     "in_old": "lower right of the trunk, near the ground"
+    }
+   },
+   "tree": "segrie/sgr_001"
+  },
   "2ff7a641-c054-467c-8c04-7ed68b45aa43": {
    "extras": {
     "1": {
