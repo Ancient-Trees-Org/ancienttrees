@@ -656,6 +656,8 @@ REQUEST_SUBJECT = "Looking after {place}"
 # nu, dat betekent dat je verantwoordelijk bent voor deze dingen, zou je hier en
 # hier naar kunnen kijken"). The edit line is true since that day
 # (BRIEF_READER_JUDGE.md "Suggested edits").
+# HIS OWN VERSION SINCE 2026-12-24 (the Perth mail he rewrote: "Zet die
+# alsjeblieft als de standaard opzet, want die is beter").
 REQUEST_BODY = (
     "Hi,\n\n"
     "Great, thank you! You're now an ambassador for {place}, with the badge beside your name.\n\n"
@@ -663,26 +665,39 @@ REQUEST_BODY = (
     "Think of the list this way: if a tourist came to {place}, which trees would you want them "
     "to visit, and which stories would you love to share?\n{listlink}\n\n"
     "- You can edit everything about the trees on the list. Open a tree and choose \"Suggest an "
-    "edit\" from the menu at the top right, on the website or in the latest app version. Your "
-    "changes go on the page as you write them, usually the same day.\n"
+    "edit\" from the menu at the top right, in the app or on the website. Your changes go on the "
+    "page as you write them, usually the same day.\n"
     "- You help decide which trees belong on it. Add them yourself, and mail us if one "
     "should go.\n"
-    "- Help us get good photos of the trees.\n\n"
+    "- And you can help by taking good photos of the trees.\n\n"
     "{looks}"
     "Whenever you have time. Just reply to this mail.\n\n"
-    "Thanks for helping out,\nHidde / Ancient Trees\n"
+    "Thanks for helping out,\nHidde / Ancient Trees\n\n"
+    "P.S. I'm working on Ancient Trees every day, so feature requests and feedback on the app "
+    "are very welcome too.\n"
 )
+DOUBTS = os.path.join(ROOT, "data", "pin-doubts.json")
 
 
-def first_looks(trees):
-    """Up to two trees whose pin is rough. Never a tree without a photograph:
-    asking for one tree's picture reads as pushy, asking what they know of a
-    place does not (Hidde, 2026-12-21)."""
-    out = ["- %s: is it in the right spot on the map?" % t["name"]
-           for t in trees if t.get("location_precision") == "approximate"][:2]
-    if not out:
-        return ""
-    return "Could you have a look at %s first?\n%s\n\n" % ("these" if len(out) > 1 else "this one", "\n".join(out))
+def first_looks(trees, doubts=None):
+    """The one tree whose place we really doubt, or nothing at all.
+
+    Hidde, 2026-12-24, on a question picked from the label `approximate`: "Are
+    we actually doubting about this location, or are you just making up
+    questions?" and "doe het alleen als we daadwerkelijk twijfelen over een
+    locatie. En anders gewoon geen vraag". So the doubt is written down, with
+    its reason, in data/pin-doubts.json; a rough pin alone asks nothing."""
+    if doubts is None:
+        try:
+            with open(DOUBTS, encoding="utf-8") as fh:
+                doubts = json.load(fh).get("doubts") or {}
+        except (OSError, ValueError):
+            doubts = {}
+    for t in trees:
+        if (doubts.get(t.get("id")) or "").strip() and t.get("location_precision") == "approximate":
+            return ("One thing we're not sure about on the current list is the location of %s: "
+                    "is it in the right spot on the map?\n\n" % re.sub(r"^The ", "the ", t["name"]))
+    return ""
 
 
 def _trees(slug):

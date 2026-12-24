@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-24 the new ambassador's mail is Hidde's own version
+
+- REQUEST_BODY in ambassador.py is his text. The question about a tree comes only from data/pin-doubts.json (two trees, each with its reason) and is left out when there is none; before, any `approximate` pin became a question. Test: test_ambassador_standard_mail.py.
+
 ## 2026-12-24 six library alerts closed, two new ambassadors
 
 - **domutils 4.1.2** through an override of css-select 7 in site/package.json: svgo still asks for css-select 6, which only takes the leaky domutils 3. The branch build installed it and wrote all 7185 pages.
