@@ -197,14 +197,25 @@ fun MapSheet(
             SheetHeight.HALF -> fitHalf
             SheetHeight.FULL -> page
         }
-        val target = stop(state.height)
+        // THE LIST COMES UP FROM THE FOOT when a tapped tree's card is let go
+        // (BottomSheet.swift cardLeaving; Hidde, 2026-12-24: "dan schiet die lijst
+        // erin en gaat hij naar beneden"): the card stop without a tree is 400, so
+        // the sheet set off for halfway up before it turned back to its place.
+        var cardUp by remember { mutableStateOf(cardFits) }
+        val cardLeaving = cardUp && !cardFits && state.height == SheetHeight.CARD
+        val foot = with(density) { SheetStops.BAR.toPx() } + homeLift
+        val target = if (cardLeaving) foot else stop(state.height)
         val latestTarget by rememberUpdatedState(target)
         // Spring to the stop whenever it changes (a release, a pin, a search).
         LaunchedEffect(target) {
-            if (anim.value < 0) anim.snapTo(target) else anim.animateTo(target, SheetStops.motion)
+            if (anim.value < 0 || cardLeaving) anim.snapTo(target) else anim.animateTo(target, SheetStops.motion)
+        }
+        LaunchedEffect(cardFits, state.height) {
+            if (cardFits) cardUp = true
+            else if (cardUp) { androidx.compose.runtime.withFrameNanos { }; cardUp = false }
         }
         val floor = minOf(with(density) { 90.dp.toPx() }, stop(SheetHeight.BAR))
-        val h = (if (anim.value < 0) target else anim.value).coerceIn(floor, page)
+        val h = (if (anim.value < 0 || cardLeaving) target else anim.value).coerceIn(floor, page)
         SideEffect {
             state.points = h
             state.screen = total

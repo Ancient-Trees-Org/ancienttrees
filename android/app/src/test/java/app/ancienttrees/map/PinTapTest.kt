@@ -22,6 +22,12 @@ class PinTapTest {
         assertTrue(PinTap.needsMove(10f, 300f, w, h, 120f, 40f))
     }
 
+    @Test fun aTappedPinNeverZooms() {
+        org.junit.Assert.assertEquals(4.2, PinTap.zoomForChosen(true, 4.2, 10.0), 0.0)
+        org.junit.Assert.assertEquals(10.0, PinTap.zoomForChosen(false, 4.2, 10.0), 0.0)
+        org.junit.Assert.assertEquals(15.0, PinTap.zoomForChosen(false, 15.0, 10.0), 0.0)
+    }
+
     @Test fun onceTheCardIsUpOnlyACoveredPinIsHidden() {
         assertFalse(PinTap.hidden(200f, 300f, w, h, 150f, 380f, 40f))
         assertTrue(PinTap.hidden(200f, 600f, w, h, 150f, 380f, 40f))

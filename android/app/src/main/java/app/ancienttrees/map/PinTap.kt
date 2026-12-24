@@ -8,6 +8,9 @@ package app.ancienttrees.map
  * of air given in the same unit. Pure, for PinTapTest.
  */
 object PinTap {
+    /** The zoom a chosen tree is shown at (iOS TreeMap.zoomForChosen): a tapped pin keeps the map's own. */
+    fun zoomForChosen(tapped: Boolean, now: Double, city: Double): Double = if (tapped) now else maxOf(now, city)
+
     /** Before the card is up: the card will cover the lower 45% of the map. */
     fun needsMove(x: Float, y: Float, width: Float, height: Float, top: Float, air: Float): Boolean {
         val bottom = height * 0.55f

@@ -21,6 +21,13 @@ final class TreeMapPinTapTests: XCTestCase {
         XCTAssertTrue(TreeMap.pinNeedsMove(CGPoint(x: 200, y: -50), in: phone, topCover: 120))
     }
 
+    /// Hidde, 2026-12-24: a pin tapped over the UK zoomed the map in.
+    func testATappedPinNeverZooms() {
+        XCTAssertEqual(TreeMap.zoomForChosen(tapped: true, now: 4.2), 4.2)
+        XCTAssertGreaterThan(TreeMap.zoomForChosen(tapped: false, now: 4.2), 8)
+        XCTAssertEqual(TreeMap.zoomForChosen(tapped: false, now: 15), 15)
+    }
+
     /// Once the card is up: only a pin in the strip between the controls and
     /// the card counts as seen.
     func testOnceTheCardIsUpOnlyACoveredPinIsHidden() {

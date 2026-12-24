@@ -402,8 +402,10 @@ struct TreeMap: UIViewRepresentable {
             context.coordinator.lastMove = nil
             // Centred at the zoom it already had, never zoomed in: Apple Maps
             // leaves the neighbours on screen so the next pin is one tap away
-            // (recorded 2026-10-18). Only a map zoomed out past the city is
-            // brought in, so the tapped pin is not a dot among continents.
+            // (recorded 2026-10-18). A TAPPED PIN NEVER ZOOMS, however far out
+            // (Hidde, 2026-12-24, over the UK: "dan wil je eigenlijk niet dat hij
+            // inzoomt"); until then a map past the city was brought in. A tree
+            // chosen another way (search) still is.
             // ONLY WHEN THE PIN WOULD BE HIDDEN (Hidde, 2026-11-27: "dan
             // verspringt de hele kaart. Dat is niet echt een fijne interactie";
             // CONVENTIONS.md "Tapping a pin on a map that has a list in a
@@ -411,7 +413,9 @@ struct TreeMap: UIViewRepresentable {
             // "only moves when the pin would sit behind the card"). A pin you
             // tapped is where your finger is, so the map stays; a tree paged
             // to in the sheet, off screen or under the card, is brought in.
-            let zoom = max(map.zoomLevel, Self.zoom(forMeters: 20_000))
+            let tapped = context.coordinator.tappedID.map { sel.id.lowercased().hasSuffix($0.lowercased()) } ?? false
+            context.coordinator.tappedID = nil
+            let zoom = Self.zoomForChosen(tapped: tapped, now: map.zoomLevel)
             let coord = CLLocationCoordinate2D(latitude: sel.lat, longitude: sel.lng)
             let at = map.convert(coord, toPointTo: map)
             if zoom > map.zoomLevel + 0.01 || !map.bounds.contains(at) {
@@ -438,6 +442,12 @@ struct TreeMap: UIViewRepresentable {
     }
 
     // MARK: camera arithmetic
+
+    /// The zoom a chosen tree is shown at: the one it had for a tapped pin, no
+    /// wider than about a city for one chosen another way. Pure, for the test.
+    nonisolated static func zoomForChosen(tapped: Bool, now: Double) -> Double {
+        tapped ? now : max(now, zoom(forMeters: 20_000))
+    }
 
     /// What a tapped tree's card and the tab bar cover from below.
     nonisolated static func cardCover(_ height: CGFloat) -> CGFloat { min(TreePlaceHeader.cover, height * 0.5) }
@@ -805,6 +815,8 @@ struct TreeMap: UIViewRepresentable {
         var recentreLift: NSLayoutConstraint?
         /// And the control itself, so it can fade rather than be destroyed.
         weak var recentreView: UIView?
+        /// The tree a finger chose on this map, until the camera has answered it.
+        var tappedID: String?
         var recentreToken: UUID?
 
         init(_ p: TreeMap) { parent = p }
@@ -959,6 +971,7 @@ struct TreeMap: UIViewRepresentable {
             if let hit = mineHits.first,
                let raw = hit.attribute(forKey: MapLayers.idKey) as? String,
                let id = UUID(uuidString: raw) {
+                tappedID = raw
                 parent.onSelectMine?(id)
                 return
             }
@@ -982,6 +995,7 @@ struct TreeMap: UIViewRepresentable {
                let raw = hit.attribute(forKey: MapLayers.idKey) as? String,
                let id = UUID(uuidString: raw) {
                 Measure.event("pin_tapped", ["tree": "own"])
+                tappedID = raw
                 parent.onSelectMine?(id)
                 return
             }
@@ -992,6 +1006,7 @@ struct TreeMap: UIViewRepresentable {
                 // of new phones never reached tree_opened, which only fires on
                 // the full page, while a pin already shows the tree's card).
                 Measure.event("pin_tapped", ["tree": tree.id])
+                tappedID = tree.id
                 if let open = parent.onSelectTree {
                     open(tree.id)
                 } else {

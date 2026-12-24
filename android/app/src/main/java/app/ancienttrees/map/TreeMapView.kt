@@ -103,6 +103,8 @@ private class MapHolder(private val context: Context) {
     var lastMove: Pair<(MapLibreMap) -> Unit, Long>? = null
     /** The tree the camera last went to. */
     var centred: String? = null
+    /** The tree a finger chose on this map, until the camera has answered it. */
+    var tapped: String? = null
     /** Which style is on the map: dark or light, so a theme change swaps it once. */
     var styleDark: Boolean? = null
     /** The style's own place-name filters as it came, per layer (hideOwnName). */
@@ -296,6 +298,7 @@ fun TreeMapView(
                     mineAt(map, at, context)?.let { id ->
                         if (cardAnswers && latestSelected?.id != "mine-$id") app.ancienttrees.account.TapWatch.tapped("own")
                         app.ancienttrees.account.Measure.event("pin_tapped", mapOf("tree" to "own"))
+                        holder.tapped = id
                         latestOnMine(id)
                         return@addOnMapClickListener true
                     }
@@ -314,6 +317,7 @@ fun TreeMapView(
                     // A pin tap is a tree seen (TreeMap.swift, 2026-11-15).
                     if (tree != null && cardAnswers && latestSelected?.id != tree.id) app.ancienttrees.account.TapWatch.tapped(tree.id)
                     if (tree != null) app.ancienttrees.account.Measure.event("pin_tapped", mapOf("tree" to tree.id))
+                    holder.tapped = tree?.id
                     latestSelect(tree)
                     if (tree == null) latestTapEmpty()
                     true
@@ -473,9 +477,12 @@ fun TreeMapView(
         // A tap on a pin ends an earlier flight (iOS TreeMap, build 45 walk 1): the opening
         // move or a search stayed "deliberate" for four seconds and the card's padding re-flew it.
         holder.lastMove = null
-        // Centred at the zoom it already had, never zoomed in (Apple Maps leaves
-        // the neighbours on screen); only a map zoomed out past a city comes in.
-        val zoom = maxOf(map.cameraPosition.zoom, zoomFor(20_000.0))
+        // A TAPPED PIN NEVER ZOOMS, however far out (Hidde, 2026-12-24, over the UK:
+        // "dan wil je eigenlijk niet dat hij inzoomt"; Apple Maps leaves the neighbours
+        // on screen). A tree chosen another way (search) comes in to about a city.
+        val byFinger = holder.tapped?.let { sel.id.endsWith(it) } ?: false
+        holder.tapped = null
+        val zoom = PinTap.zoomForChosen(byFinger, map.cameraPosition.zoom, zoomFor(20_000.0))
         // ONLY WHEN THE PIN WOULD BE HIDDEN (Hidde, 2026-11-27: "dan verspringt
         // de hele kaart"; iOS TreeMap does the same): a pin you tapped is where
         // your finger is, so the map stays; one off screen or where the card

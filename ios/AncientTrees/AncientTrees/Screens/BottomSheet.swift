@@ -394,6 +394,11 @@ struct BottomSheet<Header: View, Content: View>: View {
     /// zijn"). The fitted card is the whole content, as in Apple Maps; down
     /// still lets the tree go.
     private var locked: Bool { listLocked || cardFits }
+    /// A tapped tree's card is up, or left in this very pass. The list then comes
+    /// up from the foot of the screen: the card stop without a tree is 400
+    /// points, so for a moment the list stood halfway up and fell (Hidde,
+    /// 2026-12-24: "dan schiet die lijst erin en gaat hij naar beneden").
+    @State private var cardLeaving = false
     /// The header's bottom and the content's height, read from the drawn
     /// frames, so a fitted card stop is the sheet's real content and nothing
     /// more (see sheetCardFits).
@@ -523,6 +528,7 @@ struct BottomSheet<Header: View, Content: View>: View {
                 if s == .card, cardFits, contentHeight > 0 {
                     return min(fitted, visible * 0.6)
                 }
+                if s == .card, !cardFits, cardLeaving { return SheetHeight.bar.points(in: visible) }
                 return s.points(in: visible)
             }
             let target = height == .full ? page : stop(height)
@@ -907,6 +913,9 @@ struct BottomSheet<Header: View, Content: View>: View {
                     }
             )
             .animation(.spring(duration: 0.28), value: height)
+            .onChange(of: cardFits, initial: true) { _, fits in
+                if fits { cardLeaving = true } else { withAnimation(.spring(duration: 0.28)) { cardLeaving = false } }
+            }
             // A DRAG iOS CUTS SHORT NEVER REACHES onEnded (2026-12-15): a call
             // or another app coming up mid-swipe left the card sunk, the tab
             // bar gone and every tap dead. `dragging` resets either way, so a
