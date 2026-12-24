@@ -5802,6 +5802,23 @@
     "species": "River Red Gum"
    }
   },
+  "b777e8ed-5b12-4f4d-8c7f-767f1291e22e": {
+   "seen_at": "2026-12-24T09:19:56",
+   "tree": "lubeck/lbk_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 53.877072,
+    "lng": 10.702491,
+    "months": [
+     12,
+     12
+    ],
+    "name": "Pedunculate Oak in Lübeck",
+    "note": null,
+    "species": "Pedunculate Oak"
+   }
+  },
   "b7d99b09-f879-4966-b389-2cc895572492": {
    "seen_at": "2026-12-07T07:56:36",
    "tree": "istanbul/ist_024",
