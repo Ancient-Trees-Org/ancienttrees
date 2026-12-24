@@ -536,14 +536,16 @@ def score():
 # ---------------------------------------------------------------- the digest page
 
 def ready_batches():
-    """Press batch files waiting for Hidde's yes (status on_hold), newest first."""
+    """Press batch files waiting for Hidde's yes (status on_hold), newest first.
+    One with `held_because` (outreach_send.why_held) is not ready: it waits for
+    something else than his yes."""
     got = []
     for path in glob.glob(os.path.join(BATCHES, "*press*.json")):
         try:
             doc = json.load(open(path, encoding="utf-8"))
         except (OSError, ValueError):
             continue
-        if doc.get("status") == "on_hold" and doc.get("mails"):
+        if doc.get("status") == "on_hold" and doc.get("mails") and not doc.get("held_because"):
             got.append((os.path.relpath(path, ROOT), doc))
     return sorted(got, key=lambda x: x[0], reverse=True)
 

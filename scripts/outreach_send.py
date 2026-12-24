@@ -140,6 +140,11 @@ def why_held(batch, now=None):
     # grote vissen niet in een batch versturen maar tegen de tijd samen benaderen").
     if batch.get("together"):
         why.append("the biggest names go one by one, together with Hidde (2026-12-24)")
+    # A list may carry its own reason to wait, which an approval does not lift:
+    # first used for Korean papers whose site says no addresses may be collected
+    # by a program (2026-12-24). Take the field out only once that is settled.
+    if batch.get("held_because"):
+        why.append(batch["held_because"])
     start = batch.get("send_from")
     if start and day < start:
         why.append(f"this list goes out from {start}, its own time zone")

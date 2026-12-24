@@ -1,5 +1,14 @@
 # LOG
 
+## 2026-12-24 the big press search
+
+- **3,106 new addresses in 25 countries** wait on hold (Hidde: "zo groot mogelijke lijst"), beside 1,061 that already stood ready. Every address was read on a page that lets us in, and its domain takes mail. Nothing was sent; the press pause runs until 5 January.
+- **224 names are kept apart** (`-top-` batches, `together`): he does those one by one with a session. The rest are plain lists of up to 60.
+- **At most two people per title in the first round**: 775 colleagues stand in `press-<cc>-colleagues-2026-12-24`, locked for a later round.
+- **Part of the Korean list is locked** (`press-kr-notice-2026-12-24`) until Hidde decides; do not search Korean sites by program again. Six German addresses whose imprint refuses unasked mail were taken out.
+- **New field `held_because`** in a batch: outreach_send.py refuses it even after an approval, and it does not count as ready on the map.
+- **To do before 5 January**: the Dutch text (his own of November, with one line changed) and the Canadian one go to Hidde on 27 December; many lists rest on a role or a profile rather than on a tree article; the digest's press block must be able to carry some 120 lists.
+
 ## 2026-12-25 A photo that became its own tree: the question goes by itself
 
 - The Henry Lane reader was mailed ("Your gum on Henry Lane") on Hidde's yes, with: "dont ask me again in these cases just add this to your system".
