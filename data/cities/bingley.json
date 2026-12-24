@@ -83,8 +83,8 @@
       "age_max": null,
       "location": {
         "address": "Woodland on the St Ives Estate, between Bingley and Harden, West Yorkshire",
-        "latitude": 53.8456711687521,
-        "longitude": -1.86742905437718,
+        "latitude": 53.845449,
+        "longitude": -1.867439,
         "neighbourhood": "St Ives Estate"
       },
       "how_to_recognise": "A beech whose mossy grey trunk splits a little above head height into two equal stems curving apart in a clean U, among tall Scots pines, with low wooden rails behind.",
@@ -101,13 +101,12 @@
       },
       "location_precision": "approximate",
       "pin_source": {
-        "kind": "reader's hand-placed pin",
-        "sighting_id": "cc4293ff-8120-4c19-a667-25947845b4ff",
-        "date": "2026-11-21",
-        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+        "kind": "reader report 1000231, pin moved on the map",
+        "date": "2026-12-24",
+        "note": "A reader moved our approximate pin 24 m on the map; placed by hand, so it stays approximate."
       },
       "curation_status": "flagged",
-      "verify_notes": "2026-11-21 reader judge: sent by a reader (cc4293ff-8120-4c19-a667-25947845b4ff, 2026-11-21, through the app). Photograph viewed: the whole beech in low evening sun, a single trunk dividing into two tall, equal stems in a U, among Scots pines and bare beeches, wooden rails behind, daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Forked European Beech near St Ives, Bingley', species 'European Beech', age '100-150'. Pin: placed by hand on the map by the reader, so approximate. Every figure on the page that is not in verified_sources is stated as theirs.",
+      "verify_notes": "2026-11-21 reader judge: sent by a reader (cc4293ff-8120-4c19-a667-25947845b4ff, 2026-11-21, through the app). Photograph viewed: the whole beech in low evening sun, a single trunk dividing into two tall, equal stems in a U, among Scots pines and bare beeches, wooden rails behind, daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Forked European Beech near St Ives, Bingley', species 'European Beech', age '100-150'. Pin: placed by hand on the map by the reader, so approximate. Every figure on the page that is not in verified_sources is stated as theirs. 2026-12-24 reader judge: report 1000231 moved the approximate pin 24 m on the map; taken (hand-placed, still approximate).",
       "photo": {
         "url": "https://ancienttrees.app/photos/bgy_002-forked-beech-of-st-ives.jpg",
         "license": "Provided by a reader through Ancient Trees, all rights reserved",

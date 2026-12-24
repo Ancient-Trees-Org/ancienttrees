@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-24 reader judge: Bingley beech pin moved
+
+- Report 1000231: a reader moved the approximate pin of the Forked Beech of St Ives (bgy_002, Bingley) 24 m on the map. Taken: the pin is placed by hand, so it stays approximate, `pin_source` names the report. Closed with the standard pin thank-you (sent without a page link: the tree feed answered 403).
+- Nothing else waited: no copyright notices, queued photographs, note checks, reader edits, feedback or tips. The 12 `lead` rows in _sightings.json are our own account's (`mine`) and were left alone as before. `--unjudged` was 0 at the start and the end. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-24 night run, sixth attempt: shelf empty, nothing shipped
 
 - No claims standing, `leads.py --ready` is 0, `passcheck.py --pending` holds only duplicates, stale files and the held Wexford lime (pin is in Bunclody, needs a verify pass; own research paused). Taiwan's file is already published. No pass dispatched because nothing is workable; no product change.
