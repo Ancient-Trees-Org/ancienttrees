@@ -331,7 +331,7 @@ def build(offline=False):
     rank = {"versturen": 0, "lijst": 0, "gedaan": 1, "archief": 2}
     out.sort(key=lambda r: (rank[r["status"]], -r["now"], -r["interest"]))
     lost = sum(len(v) for k, v in by.items() if k not in {r["id"] for r in out})
-    return {"markets": out, "organisations": organisations(), "phonesDay": ph_day, "lost": lost,
+    return {"markets": out, "organisations": organisations(), "first": pm.linkedin_first(), "phonesDay": ph_day, "lost": lost,
             "built": datetime.datetime.now().strftime("%Y-%m-%d %H:%M"), "quiet": quiet()}
 
 

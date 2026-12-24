@@ -331,6 +331,14 @@ def linkedin_people():
         return []
 
 
+def linkedin_first():
+    """Whom to write first, chosen by reading: [{"when", "people": [{"name", "why"}]}], best on top."""
+    try:
+        return json.load(open(os.path.join(ROOT, "data", "outreach-linkedin-press.json"), encoding="utf-8")).get("first") or []
+    except (OSError, ValueError):
+        return []
+
+
 def linkedin_gone():
     """Names a check found to have left or to write about something else."""
     return {p["name"] for p in linkedin_people() if p.get("check") in ("left", "wrong_beat")}

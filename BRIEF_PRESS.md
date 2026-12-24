@@ -36,6 +36,8 @@ His Guardian text, verbatim, English (copy it from drafts/batches/press-us-pa-20
 
 **A LinkedIn round where a title's site refuses us** (2026-12-24, 169 people in twelve countries): search WebSearch with `allowed_domains: ["linkedin.com"]` for "<title> journalist environment", also in the local language; the profile's own title or snippet must name the title; `doubt: true` where the beat or the job is unsure; `about` with `article` only for an article you really saw. Write `{"new": [{country, name, outlet, role, about, article, article_date, linkedin_url, doubt, evidence}], "found": [{country, name, linkedin_url, doubt}]}` and run `python3 scripts/press_markets.py --linkedin-add <file>`.
 
+**Whom first on LinkedIn** (Hidde, 2026-12-24): after a round, read the confirmed names and choose who goes first, in `first` of data/outreach-linkedin-press.json (private): fit with old trees and places to visit, then the title's reach, then the country's market. One person per title at a time, a one-line reason in Dutch, nobody at The Guardian while the message itself cites The Guardian.
+
 ## 4. LinkedIn note, for every A name
 
 Under 300 characters, counted by a script, one of the two openers only:
