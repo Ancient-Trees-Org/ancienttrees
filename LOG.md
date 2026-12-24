@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-24 reader judge: two Bute Park photographs live, one sent for the ginkgo shows another tree
+
+- **The Old Man's Wood Beech (Cardiff, crd_005) has its first photograph**: the whole tall beech from its foot at the edge of the wood, its tag on the trunk, taken 3 m from our pin, so the pin moved there.
+- **The Sunken Lawn Dawn Redwood (crd_011)** got a second reader's photograph, from another side of the lawn. It went in the gallery behind the lead. Neither my look nor the blind look could match a feature between the two. Nothing conflicts and the position is 76 m from our pin, so it is not held.
+- **Held: the photograph sent for the Sunken Lawn Ginkgo (crd_007)**, `doubt_location`. It shows a tree forking low into several stems, with seed balls hanging on long stalks and big lobed leaves underfoot: a plane or sweetgum, not our single-stemmed ginkgo. The photo has no location kind (an older build) and lies 75 m from our approximate pin, so the spot cannot settle which tree it is. The `photo_elsewhere` question was printed. There was no mail, because the sighting has no submissions row. **For a session:** send that question to the account's address as a one-mail batch (sighting d0f93b6e). The same person is being invited as Cardiff's ambassador today.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, feedback or mailed words. The 12 `lead` rows in _sightings.json are our own account's (`mine`) and were left alone as before. `--unjudged` was 0 at the start and the end. qa source checks are clean, preflight shows 0 problems and i18ncheck is clean.
+
 ## 2026-12-24 Android spacing: compared with the iPhone as it is now
 
 - **The Android spacing check was red for the wrong reason**: data/ios-frames.json still held the iPhone of 12-08, before the new pin card, profile and place screens. Measured again on an iPhone 17 Pro.

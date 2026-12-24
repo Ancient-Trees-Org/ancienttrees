@@ -5303,7 +5303,26 @@
   },
   "p_0edbcfa5571943fb75fec6af": {
    "last": "2026-12-24",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "0e4c002c-7a8c-47fd-a0f2-b272d0b9eeae",
+     "tree_id": "crd_005",
+     "tree_name": "Old Man's Wood Beech, Bute Park",
+     "city": "Cardiff",
+     "city_slug": "cardiff",
+     "display_name": null,
+     "live": "2026-12-24"
+    },
+    {
+     "sighting_id": "5424ff85-cf3c-4692-ba8d-5998169b9b27",
+     "tree_id": "crd_011",
+     "tree_name": "Sunken Lawn Dawn Redwood, Bute Park",
+     "city": "Cardiff",
+     "city_slug": "cardiff",
+     "display_name": null,
+     "live": "2026-12-24"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "303fdd1b-2d75-464d-9ed3-1bb4ec98644a",

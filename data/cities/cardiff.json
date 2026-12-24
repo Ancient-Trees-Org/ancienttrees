@@ -192,8 +192,8 @@
       "height_m": 34,
       "location": {
         "address": "East edge of Old Man's Wood west, just north of the Blackfriars site, Bute Park, Cardiff CF10 3ER",
-        "latitude": 51.48377,
-        "longitude": -3.18613,
+        "latitude": 51.483743,
+        "longitude": -3.186117,
         "neighbourhood": "Bute Park"
       },
       "story": "This beech may be older than the wood around it. Old Man's Wood did not exist in 1824 and was still scrub on a map of 1851. The park's tree survey worked out from the girth that the beech started around 1845 if the soil is good, or around 1768 if it is average.\n\nIt is 34 metres tall and was 4.58 metres round in 2023, up from 4.33 seven years earlier. When it was young, this was still the private ground of Cardiff Castle.",
@@ -216,13 +216,28 @@
         "label": "late October into November, when the crown turns copper and russet"
       },
       "how_to_recognise": "You can recognise it by its height, 34 metres, on the east edge of Old Man's Wood. It stands about 100 metres north of the Blackfriars planes; its tag is a black plastic plate, hard to read.",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/crd_005-old-man-s-wood-beech-bute-park.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_0edbcfa5571943fb75fec6af",
+        "sighting_id": "0e4c002c-7a8c-47fd-a0f2-b272d0b9eeae",
+        "note": "Photographed by a reader and sent through the app (2026-12-24); a viewing pass approved it on 2026-12-24: The whole beech from its foot: one tall smooth grey trunk flaring into root buttresses, rising into a high bare crown, a small tag on the trunk, beech litter all round, at the edge of a wood. Our page has no photograph; taken 3 m from our pin. Species seen: smooth grey bark, buttressed root flare, fine bare twigs, copper beech-leaf litter on the ground: European beech. Fits the description: a very tall single-stemmed tree at the edge of a wood with a tag on the trunk, as the recognition line says (34 m, a hard-to-read plate).. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "0e4c002c-7a8c-47fd-a0f2-b272d0b9eeae",
+        "moved_m": 3,
+        "date": "2026-12-24",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
       }
     },
     {
@@ -516,7 +531,23 @@
         "moved_m": 26,
         "date": "2026-12-20",
         "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/crd_011-sunken-lawn-dawn-redwood-bute-park-5424ff85.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "season_seen": "turning",
+          "source": "contributor",
+          "contributor_user_id": "p_0edbcfa5571943fb75fec6af",
+          "sighting_id": "5424ff85-cf3c-4692-ba8d-5998169b9b27",
+          "note": "Photographed by a reader and sent through the app (2026-12-24); a viewing pass approved it on 2026-12-24: The whole dawn redwood in winter russet from another side of the lawn; the same build as our lead, no feature either look could pin to both. Its position is 76 m from our confirmed pin, nothing speaks against it, so it goes in the gallery behind the better lead. Species seen: deciduous conifer in rust-brown winter foliage, single straight fluted stem with a flared buttressed base, narrow conical crown. Fits the description: a tall conical deciduous conifer with a buttressed red-brown trunk on the edge of a lawn. Beside the photographs on the page: New: one straight fluted stem, flared base, narrow cone of russet foliage, lower crown a little wider to the right, a hedge and a green container behind. Old: the same build seen from the open lawn with woodland behind. No conflict in trunk, habit or height; no single feature to match either. The blind look could not tell either... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "crd_012",

@@ -13405,6 +13405,36 @@
    "date": "2026-12-24",
    "tree_id": "lon_001",
    "reason": "wrong_tree: sent from our own UI-test account (mine, named Demo, the test phone's default point in Amsterdam) for the Totteridge Yew. The photograph shows a huge camphor on a grassy mound behind a wooden fence at a Japanese shrine, the same test picture as before, not a hollow propped yew. Test data"
+  },
+  "0e4c002c-7a8c-47fd-a0f2-b272d0b9eeae": {
+   "outcome": "published",
+   "date": "2026-12-24",
+   "tree_id": "crd_005",
+   "city_slug": "cardiff",
+   "file": "crd_005-old-man-s-wood-beech-bute-park.jpg",
+   "reason": "The whole beech from its foot: one tall smooth grey trunk flaring into root buttresses, rising into a high bare crown, a small tag on the trunk, beech litter all round, at the edge of a wood. Our page has no photograph; taken 3 m from our pin. Species seen: smooth grey bark, buttressed root flare, f",
+   "lat": 51.4837427712563,
+   "lon": -3.18611659616246,
+   "extras": 0,
+   "pin_checked": "2026-12-24"
+  },
+  "5424ff85-cf3c-4692-ba8d-5998169b9b27": {
+   "outcome": "added",
+   "date": "2026-12-24",
+   "tree_id": "crd_011",
+   "city_slug": "cardiff",
+   "file": "crd_011-sunken-lawn-dawn-redwood-bute-park-5424ff85.jpg",
+   "reason": "The whole dawn redwood in winter russet from another side of the lawn; the same build as our lead, no feature either look could pin to both. Its position is 76 m from our confirmed pin, nothing speaks against it, so it goes in the gallery behind the better lead. Species seen: deciduous conifer in ru",
+   "lat": 51.4854963945191,
+   "lon": -3.18659629950876,
+   "extras": 0,
+   "pin_checked": "2026-12-24"
+  },
+  "d0f93b6e-a0e3-4928-875f-af3b4fa68ca7": {
+   "outcome": "held",
+   "date": "2026-12-24",
+   "tree_id": "crd_007",
+   "reason": "Not our ginkgo: a low-forking several-stemmed tree with a fine twiggy crown full of seed balls hanging on long stalks and big lobed leaves on the grass, a plane or sweetgum, where our ginkgo is a single 22 m tree with fan leaves. Its position (no location kind, an older build) is 75 m from our appro"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
