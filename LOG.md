@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-24 night run, second attempt of the window: nothing workable
+
+- Pulled, no claims standing, READY 0, `passcheck --pending` only stale files and id collisions, enrich nothing to do, own research paused. Only red item: the open Perth count bug, which waits on the reader. Shipped nothing.
+
 ## 2026-12-24 night run (00:53 window): nothing workable
 
 - Rung 1 clean: no new tree notes, reader backlog nothing over 24h. Rung 2: the iOS scheduled run (21:49 UTC, 2 of 522 UI tests red on iOS 18: `testCityAndCountryFromAFullList` "no trees under the city", plus two retried ones, `AmbassadorAskWalk` hittability and `testSearchingForATreeMovesTheMapToIt`) needs the simulator, which this runner does not have; not touched. The open Perth count bug waits on the reader. READY 0, enrich nothing to do, own research paused, shelf holds only stale or colliding files. Shipped nothing.
