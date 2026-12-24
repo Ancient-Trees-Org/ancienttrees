@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-24 night run, third attempt (18:51): nothing shipped, nothing to ship
+
+- **Rung 2 read, no code fault.** The newest iOS runs on main (the push at 13:37 and the scheduled one at 12:14) failed because GitHub could not give them a macOS runner ("job was not acquired ... capacity constraints"). The tests that did get a runner (look, floor-look) passed, so no fix applies; the next scheduled run decides. The smoke test's latest runs are skipped (LOG-only pushes), so the 16:37 fix has not been seen green yet. The one open app BUG (Perth count) waits for the reader's word, and the open CUT row is not a run's.
+- Rung 1 had nothing (reader backlog empty). Only READY lead is still the Winnipeg cottonwood with no source. Own research is paused, so no verify or write pass was dispatched. No product change.
+
 ## 2026-12-24 night run, second attempt: nothing shipped, the shelf is empty
 
 - Pulled, no claims standing. `leads.py --ready` lists one lead, the Winnipeg Point Douglas School cottonwood, which has no source and needs a look from the street, so it is not ready to write. `passcheck.py --pending` lists only stale files, id collisions and duplicates within 50 m, plus five trees held on purpose: the Goldstream cedar and firs (one register, no way to pick the trunk), Reader's Blue Spruce in Calgary (no dated sighting), Wexford, Taiwan. Own research is paused, so no verify pass was dispatched. No product change.
