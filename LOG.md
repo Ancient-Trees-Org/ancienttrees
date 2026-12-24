@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-24 night run, second attempt: nothing shipped, the shelf is empty
+
+- Pulled, no claims standing. `leads.py --ready` lists one lead, the Winnipeg Point Douglas School cottonwood, which has no source and needs a look from the street, so it is not ready to write. `passcheck.py --pending` lists only stale files, id collisions and duplicates within 50 m, plus five trees held on purpose: the Goldstream cedar and firs (one register, no way to pick the trunk), Reader's Blue Spruce in Calgary (no dated sighting), Wexford, Taiwan. Own research is paused, so no verify pass was dispatched. No product change.
+
 ## 2026-12-24 night run: the smoke test works again
 
 - **Rung 2, the smoke test (red since the Google cut).** It picked the first folder with a matching .html as the "city", and after the cut that was /account, whose settings page has no save heart, so the stale-session, signed-in and every-button checks all failed on "no save heart". `scripts/smoke_test.py` now takes the first city whose tree page carries the save button. Not yet seen green: the next deploy's smoke run says.
