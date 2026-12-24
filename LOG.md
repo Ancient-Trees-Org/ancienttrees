@@ -1,5 +1,9 @@
 # LOG
 
+
+## 2026-12-24 night run (second attempt): nothing to ship
+
+- Resolved a rebase clash with the reader judge (kept its judged Cardiff photo entries, dropped my older queued copy). No claims stood; leads.py --ready 0; every verified research file left is stale, a duplicate within 50 m or an id clash (not writable without a hand fold); own research paused. iOS CI is queued, not red: the recent runs were cancelled by newer pushes.
 ## 2026-12-24 reader judge: two Bute Park photographs live, one sent for the ginkgo shows another tree
 
 - **The Old Man's Wood Beech (Cardiff, crd_005) has its first photograph**: the whole tall beech from its foot at the edge of the wood, its tag on the trunk, taken 3 m from our pin, so the pin moved there.
