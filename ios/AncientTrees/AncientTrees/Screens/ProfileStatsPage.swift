@@ -17,8 +17,10 @@ struct StatsRow: View {
     var reload = 0
     /// My trees draws it in the sheet's drag handle, where a Button eats the drag.
     var inSheetHeader = false
-    /// The stack's spacing it stands in, taken back while there is no row, so
-    /// a profile without numbers looks as it did.
+    /// The air above the row, its own and only while there is a row: it stands
+    /// in a stack without spacing under the header. Taking a stack's spacing back
+    /// with a negative padding did nothing, because no view is less than 0 high,
+    /// so a profile without numbers stood 12 lower (Android check, 2026-12-24).
     var gap: CGFloat = 16
 
     @Environment(Profiles.self) private var profiles
@@ -29,11 +31,14 @@ struct StatsRow: View {
     var body: some View {
         Group {
             if let s = stats ?? ProfileStats.last[userId]?.stats, !s.isEmpty {
-                if inSheetHeader { row(s).sheetTap { open() } } else {
-                    Button(action: open) { row(s) }.buttonStyle(.plain)
+                Group {
+                    if inSheetHeader { row(s).sheetTap { open() } } else {
+                        Button(action: open) { row(s) }.buttonStyle(.plain)
+                    }
                 }
+                .padding(.top, gap)
             } else {
-                Color.clear.frame(height: 0).padding(.top, -gap)
+                Color.clear.frame(height: 0)
             }
         }
         .task(id: "\(userId)-\(reload)") {

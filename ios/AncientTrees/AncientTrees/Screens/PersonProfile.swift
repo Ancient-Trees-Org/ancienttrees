@@ -49,10 +49,12 @@ struct PersonProfileView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 16) {
-                header
+                VStack(alignment: .leading, spacing: 0) {
+                    header
+                    if let p = profile { StatsRow(userId: userId, name: p.display_name, reload: loads) }
+                }
                 if let p = profile {
                     let tagged = !p.ambassador.isEmpty || earlyAdopter
-                    StatsRow(userId: userId, name: p.display_name, reload: loads)
                     if tagged { tags(p) }
                     lanePicker(p)
                     grid(p)

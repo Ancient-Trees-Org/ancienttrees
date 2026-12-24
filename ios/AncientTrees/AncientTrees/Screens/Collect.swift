@@ -945,12 +945,16 @@ struct CollectView: View {
 
     @ViewBuilder private var whoYouAre: some View {
         VStack(alignment: .leading, spacing: 12) {
-            whoRow
             // What you added, as numbers (Hidde, 2026-12-22), the row every
             // profile has. In the sheet's header, so a tap, not a Button.
-            if account.isSignedIn, let me = account.session?.userId {
+            VStack(alignment: .leading, spacing: 0) {
+                whoRow
+                if account.isSignedIn, let me = account.session?.userId {
+                    StatsRow(userId: me, name: "", inSheetHeader: true, gap: 12)
+                }
+            }
+            if account.isSignedIn, account.session?.userId != nil {
                 let tagged = !profiles.myPlaces.isEmpty || earlyAdopter
-                StatsRow(userId: me, name: "", inSheetHeader: true, gap: 12)
                 // THE TAG ON ITS OWN ROW, level with the page's left edge (Hidde,
                 // 2026-10-16), and one tag only since 2026-12-23: "eigenlijk dus
                 // ruimte voor 1 badge de belangrijkte" (AmbassadorBadge.line).

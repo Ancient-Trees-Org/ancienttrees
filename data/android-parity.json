@@ -128,6 +128,12 @@
       {
         "what": "tab-discover height",
         "why": "Android's docked tab bar, 56 above the system bar with a word under every item, where the iPhone floats its capsule (_android_forced \"Tab bar\", Hidde 2026-11-17)."
+      },
+      {
+        "what": "Highlights -> tab-discover",
+        "why": "Android's docked bar is 56 with the word under the icon where the iPhone's floating capsule item is 50, so the tab item's top sits about 4 higher and every gap down to it reads about 4 smaller (_android_forced \"Tab bar\", Hidde 2026-11-17).",
+        "within": 5,
+        "source": "CI run 51491648201 against SweepFrames 2026-12-24"
       }
     ]
   },
@@ -235,6 +241,18 @@
       {
         "what": "Species right",
         "why": "Not layout: the iPhone's Species filter chip was paired with the word Species in Android's tree card on a scrolled page. On the first page the chips' words stand at 276.3 and 276.8 and end 1 apart (night QA 2026-12-08, CI run 47920192870)."
+      },
+      {
+        "what": "place-card centre",
+        "why": "Not layout: the cross and the bookmark stand over the card's right end and UI Automator cuts a covered part off its box (16 to 330). The card itself, place-header, runs from 16 to 386 on both.",
+        "within": 29,
+        "source": "CI run 51491648201 against SweepFrames 2026-12-24"
+      },
+      {
+        "what": "Olive · 700-1,500 years -> tab-discover",
+        "why": "Android's docked bar is 56 with the word under the icon where the iPhone's floating capsule item is 50, so the tab item's top sits about 4 higher and every gap down to it reads about 4 smaller (_android_forced \"Tab bar\", Hidde 2026-11-17).",
+        "within": 6,
+        "source": "CI run 51491648201 against SweepFrames 2026-12-24"
       }
     ]
   },
@@ -419,6 +437,11 @@
       {
         "what": "tab-my-trees | tab-collect",
         "why": "Android's docked tab bar, 56 above the system bar with a word under every item, where the iPhone floats its capsule (_android_forced \"Tab bar\", Hidde 2026-11-17)."
+      },
+      {
+        "what": "More for Gija Jumulu right",
+        "why": "Touch area, not drawing: the button is the iPhone's 44, laid out as 24 and hanging 20 past the column (Home.swift trendRow, Discover.kt TrendRow), its dots centred at 308 on both (screenshot, night QA 2026-12-08). Android widens it to its 48 minimum touch area and UI Automator cuts that at the next column's start (326), so its right edge reads 4 short.",
+        "within": 5
       }
     ]
   },
@@ -846,6 +869,38 @@
       {
         "what": "tab-discover | tab-my-trees",
         "why": "Android's docked tab bar, 56 above the system bar with a word under every item, where the iPhone floats its capsule (_android_forced \"Tab bar\", Hidde 2026-11-17)."
+      },
+      {
+        "what": "tab-map left",
+        "why": "Android's docked tab bar, 56 above the system bar with a word under every item, where the iPhone floats its capsule (_android_forced \"Tab bar\", Hidde 2026-11-17). Since 2026-12-23 a place opens halfway whatever height was asked for, so this screen measures what city does."
+      },
+      {
+        "what": "tab-map right",
+        "why": "Android's docked tab bar, 56 above the system bar with a word under every item, where the iPhone floats its capsule (_android_forced \"Tab bar\", Hidde 2026-11-17). Since 2026-12-23 a place opens halfway whatever height was asked for, so this screen measures what city does."
+      },
+      {
+        "what": "tab-map height",
+        "why": "Android's docked tab bar, 56 above the system bar with a word under every item, where the iPhone floats its capsule (_android_forced \"Tab bar\", Hidde 2026-11-17). Since 2026-12-23 a place opens halfway whatever height was asked for, so this screen measures what city does."
+      },
+      {
+        "what": "filter-favourites -> map-count",
+        "why": "The half stop is 52 percent of the visible height on both (BottomSheet.swift SheetHeight.half, MapSheet.kt SheetStops.HALF). The emulator's visible height is 846 against the iPhone's 778, so the sheet rests lower: the gaps from the filter row down to the sheet and from the sheet's content to the tab bar grow with it. The same rule on a taller screen. Since 2026-12-23 a place opens halfway whatever height was asked for, so this screen measures what city does."
+      },
+      {
+        "what": "filter-mine -> map-count",
+        "why": "The half stop is 52 percent of the visible height on both (BottomSheet.swift SheetHeight.half, MapSheet.kt SheetStops.HALF). The emulator's visible height is 846 against the iPhone's 778, so the sheet rests lower: the gaps from the filter row down to the sheet and from the sheet's content to the tab bar grow with it. The same rule on a taller screen. Since 2026-12-23 a place opens halfway whatever height was asked for, so this screen measures what city does."
+      },
+      {
+        "what": "Want to visit -> map-count",
+        "why": "The half stop is 52 percent of the visible height on both (BottomSheet.swift SheetHeight.half, MapSheet.kt SheetStops.HALF). The emulator's visible height is 846 against the iPhone's 778, so the sheet rests lower: the gaps from the filter row down to the sheet and from the sheet's content to the tab bar grow with it. The same rule on a taller screen. Since 2026-12-23 a place opens halfway whatever height was asked for, so this screen measures what city does."
+      },
+      {
+        "what": "Collected -> map-count",
+        "why": "The half stop is 52 percent of the visible height on both (BottomSheet.swift SheetHeight.half, MapSheet.kt SheetStops.HALF). The emulator's visible height is 846 against the iPhone's 778, so the sheet rests lower: the gaps from the filter row down to the sheet and from the sheet's content to the tab bar grow with it. The same rule on a taller screen. Since 2026-12-23 a place opens halfway whatever height was asked for, so this screen measures what city does."
+      },
+      {
+        "what": "Species -> map-count",
+        "why": "The half stop is 52 percent of the visible height on both (BottomSheet.swift SheetHeight.half, MapSheet.kt SheetStops.HALF). The emulator's visible height is 846 against the iPhone's 778, so the sheet rests lower: the gaps from the filter row down to the sheet and from the sheet's content to the tab bar grow with it. The same rule on a taller screen. Since 2026-12-23 a place opens halfway whatever height was asked for, so this screen measures what city does."
       }
     ]
   },
@@ -1218,6 +1273,24 @@
       {
         "what": "top safe area -> activity-bell",
         "why": "The bell stands on the gear's line in My trees' header, 10 under Android's status bar, the full sheets' rule (Hidde 2026-11-17, MyTrees.kt; the gear's own line is allowed above). Night QA 2026-12-08."
+      },
+      {
+        "what": "mytrees-followers height",
+        "why": "Accessibility box, not layout: the name's and the flag's 44 tap boxes stand over the top of the counts' own 44 (MyTrees.kt zIndex, so the flag is whole for TalkBack), and UI Automator leaves the covered part out. The words stand on the same line on both.",
+        "within": 21,
+        "source": "CI run 51491648201 against SweepFrames 2026-12-24"
+      },
+      {
+        "what": "mytrees-edit-profile right",
+        "why": "Accessibility box, not layout: the flag's 44 tap box covers the last points of the name's own 44 (widthIn 44 on both), and UI Automator leaves the covered part out. The flag itself stands at 146 on both.",
+        "within": 6,
+        "source": "CI run 51491648201 against SweepFrames 2026-12-24"
+      },
+      {
+        "what": "mytrees-edit-profile | profile-flag",
+        "why": "Accessibility box, not layout: the flag's 44 tap box covers the last points of the name's own 44 (widthIn 44 on both), and UI Automator leaves the covered part out. The flag itself stands at 146 on both.",
+        "within": 6,
+        "source": "CI run 51491648201 against SweepFrames 2026-12-24"
       }
     ]
   },
