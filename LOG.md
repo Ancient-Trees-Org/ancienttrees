@@ -307,6 +307,13 @@ The Perth and Paris ambassadors were answered in their own threads with the stan
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-24 iPhone 1.0.9 (build 53) is with Apple; its button test explained
+
+- Hidde submitted 1.0.9, build 53. Manual release, phased over seven days (set through the API: his click had not been stored). Phased release is the default from now on, and his own phone gets the archived build with devicectl, never TestFlight (RELEASE_CHECKLIST.md, release.py).
+- Release check on build 53: 25 of 26 parts passed, and the one screen that kept ios-buttons red (map-pin) passed signed out and in once its simulator had a location; every other screen had passed. It failed on the map's arrow with a card open, because the simulator had no location: 0 of 12 taps moved the map without one, every tap with one that had somewhere to go. The stage sets a location now. ios-lang-ja passed on its repeat (a race in FlowWalk's library-photo step, open).
+- One tap on the card's cross did nothing during a heavy build here, and the tap did reach the app. Not reproduced: 0 lost of 32 finger-length presses on the cross and 96 on the bookmark (0.08 to 0.25 s, iOS 18 and 26), and 0 of 264 taps on the bookmark. Cause not found.
+- For the build after 1.0.9, on branch map-calm, not on main until Hidde has seen it: a tapped pin never zooms, and the list rises when the card closes.
+
 ## 2026-12-24 The snackbar stands above a pin's card; the live 1.0.8 looked at
 
 - Hidde's screenshot: "Added to Want to visit" lay over the card and the bookmark just tapped. Now 16 above the card, the location button gone while it shows, on iPhone and Android, map and profile map (`RootSnackLift` per tab; `pinCardHeight` on Android); two lines keep their air. SnackOnCardWalk on both, in the release check's other-walks.

@@ -315,7 +315,8 @@ Build {build} is in your Organizer, from {head}.
 Uploading is yours: it is your account and the one step that reaches Apple.
 
 Before you submit it (RELEASE_CHECKLIST.md, "Every build"):
-  On your own phone, from TestFlight, five minutes, signed in:
+  On his own phone, five minutes, signed in. He never uses TestFlight: install
+  the archive's own Products/Applications/AncientTrees.app with devicectl:
     1. Save a tree, close the app, open it: still saved.
     2. Collect a tree with a photograph.
     3. Tap "become an ambassador" on Discover: the sheet opens.

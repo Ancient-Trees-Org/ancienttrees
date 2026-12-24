@@ -131,7 +131,8 @@ def ios_stages():
               xcode("test-without-building", SMALL_OLD, only=[f"{ui}/FlowWalk"]), 40 * MIN,
               ["ios:walk:FlowWalk"]),
         stage("ios-buttons", "every button on the main screens answers, signed out and in",
-              xcode("test-without-building", SMALL_OLD, only=[f"{ui}/ButtonWalk"]), 120 * MIN),
+              dict(xcode("test-without-building", SMALL_OLD, only=[f"{ui}/ButtonWalk"]),
+                   location=(SMALL_OLD[1], "52.0907,5.1214")), 120 * MIN),
         # Every other walk launches with -no-wall; this is the first screen every new
         # person meets (Hidde, 2026-12-09: "de harde inlogwall zit er bij beide in?").
         stage("ios-wall", "the sign-in wall: nothing behind it, email through to check-your-email, never signed in",
@@ -422,6 +423,14 @@ def run_stage(s, folder):
         pathlib.Path(env["CLAUDE_SCRATCHPAD"]).mkdir(parents=True, exist_ok=True)
     cwd = ROOT / s["run"].get("cwd", ".")
     status = "fail"
+    if s["run"].get("location"):
+        # THE PHONE HAS TO BE SOMEWHERE (2026-12-24): a simulator without a location
+        # answers the map's arrow with nothing, and the walk called the arrow dead on
+        # three screens in one day. With one, it moved the map every time.
+        udid, at = s["run"]["location"]
+        subprocess.run(["xcrun", "simctl", "boot", udid], capture_output=True)
+        subprocess.run(["xcrun", "simctl", "bootstatus", udid], capture_output=True, timeout=180)
+        subprocess.run(["xcrun", "simctl", "location", udid, "set", at], capture_output=True)
     if s["run"].get("refuse_location"):
         udid = s["run"]["refuse_location"]
         # privacy only answers on a booted simulator; booting a booted one says so and is fine.

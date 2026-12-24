@@ -309,7 +309,7 @@ Anything off is an escaped bug: `python3 scripts/escaped.py --add APP "<what>"`,
 and the build does not go to review. When it is fixed, the test that now
 catches it is named with `--test`, or `qa.py` will not let the row close.
 
-**Phased release at submit.** App Store Connect, the version page, Version
+**Phased release at submit, always (Hidde, 2026-12-24: "altijd vanaf nu als standaard"); the session that makes the version sets it.** App Store Connect, the version page, Version
 Release: *Release update over 7-day period using phased release*. Apple hands
 the update to 1%, 2%, 5%, 10%, 20%, 50% and then everyone over seven days, and
 it can be paused from the same page if something is wrong. A bug like the dead
