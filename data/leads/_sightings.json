@@ -23498,6 +23498,41 @@
    "seen": "2026-12-24",
    "judged": "2026-12-24",
    "published_as": "madrid/mad_022"
+  },
+  {
+   "sighting_id": "a018217b-ba25-4f02-b40f-e0f2521ebd9d",
+   "user_id": "p_2321c482caf037b1114cb7c2",
+   "mine": false,
+   "name": "A tree in Chiang Mai",
+   "unsure_among": null,
+   "species": null,
+   "age": "340",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "Jack fruit tree  Artocarpus heterophyllus on a mountain top Buddist temple",
+   "latitude": 18.8048861111111,
+   "longitude": 98.9212583333333,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_2321c482caf037b1114cb7c2/A018217B-BA25-4F02-B40F-E0F2521EBD9D.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/a018217b-ba25-4f02-b40f-e0f2521ebd9d-extra-1.jpg"
+   ],
+   "extra_months": [
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-24"
   }
  ]
 }
