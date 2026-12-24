@@ -1432,6 +1432,16 @@
    "outcome": "holds",
    "what": "age, seeding year and oldest-in-Ipswich already on the page from the council source",
    "closed": "2026-12-24"
+  },
+  "p_a08f4af5b4315b49066afc94|lbk_001": {
+   "tree_id": "lbk_001",
+   "city": "lubeck",
+   "kinds": [
+    "dead"
+   ],
+   "updated_at": "2026-12-24T10:04:42.624119+00:00",
+   "flagged": "2026-12-24T10:18:38",
+   "status": "open"
   }
  }
 }
