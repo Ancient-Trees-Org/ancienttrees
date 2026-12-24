@@ -377,6 +377,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/d/dd/Anuradhapura_Bo_Tree_at_Jaya_Sri_Maha_Bodhi_%282%29.jpg": {
+   "base": "anu_001-jaya-sri-maha-bodhi",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/apb_001-myrtle-beech-of-maits-rest.jpg": {
    "base": "apb_001-myrtle-beech-of-maits-rest",
    "widths": [
@@ -2722,6 +2728,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/crd_004-the-blackfriars-champion-plane.jpg": {
+   "base": "crd_004-the-blackfriars-champion-plane",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/crd_005-old-man-s-wood-beech-bute-park.jpg": {
+   "base": "crd_005-old-man-s-wood-beech-bute-park",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/crd_006-coopers-field-turkey-oak-bute-park.jpg": {
    "base": "crd_006-coopers-field-turkey-oak-bute-park",
    "widths": [
@@ -2734,8 +2752,20 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/crd_008-bute-park-wellingtonia-303fdd1b.jpg": {
+   "base": "crd_008-bute-park-wellingtonia-303fdd1b",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/crd_011-sunken-lawn-dawn-redwood-bute-park.jpg": {
    "base": "crd_011-sunken-lawn-dawn-redwood-bute-park",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/crd_011-sunken-lawn-dawn-redwood-bute-park-5424ff85.jpg": {
+   "base": "crd_011-sunken-lawn-dawn-redwood-bute-park-5424ff85",
    "widths": [
     500
    ]
@@ -3199,6 +3229,18 @@
   },
   "https://ancienttrees.app/photos/cnx_001-yang-na-of-the-city-pillar-wat-chedi-luang-bd5b470f.jpg": {
    "base": "cnx_001-yang-na-of-the-city-pillar-wat-chedi-luang-bd5b470f",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cnx_001-yang-na-of-the-city-pillar-wat-chedi-luang-9656ddd1.jpg": {
+   "base": "cnx_001-yang-na-of-the-city-pillar-wat-chedi-luang-9656ddd1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cnx_001-yang-na-of-the-city-pillar-wat-chedi-luang-6f185399.jpg": {
+   "base": "cnx_001-yang-na-of-the-city-pillar-wat-chedi-luang-6f185399",
    "widths": [
     500
    ]
@@ -6739,6 +6781,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/hoo_014-twisted-tree-of-the-noorderplantsoen.jpg": {
+   "base": "hoo_014-twisted-tree-of-the-noorderplantsoen",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/4/4a/Horner_Kirche_-_Linde_jh.jpg": {
    "base": "hrn_001-horner-linde",
    "widths": [
@@ -9251,6 +9299,18 @@
   },
   "https://ancienttrees.app/photos/lax_034-the-fig-opposite-villa-bonita-bc700c57-x1.jpg": {
    "base": "lax_034-the-fig-opposite-villa-bonita-bc700c57-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/lbk_001-the-fritz-reuter-oak.jpg": {
+   "base": "lbk_001-the-fritz-reuter-oak",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/lbk_001-the-fritz-reuter-oak-b777e8ed-x1.jpg": {
+   "base": "lbk_001-the-fritz-reuter-oak-b777e8ed-x1",
    "widths": [
     500
    ]
@@ -12183,6 +12243,12 @@
     1000
    ]
   },
+  "https://ancienttrees.app/photos/par_061-the-fused-plane-of-the-champ-de-mars.jpg": {
+   "base": "par_061-the-fused-plane-of-the-champ-de-mars",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/par_065-the-ginkgo-of-the-serres-d-auteuil.jpg": {
    "base": "par_065-the-ginkgo-of-the-serres-d-auteuil",
    "widths": [
@@ -13824,6 +13890,24 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/sgr_001-the-pollard-oak-of-s-grie-2fe67260-x2.jpg": {
+   "base": "sgr_001-the-pollard-oak-of-s-grie-2fe67260-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/sgr_001-pollard-oak-of-segrie.jpg": {
+   "base": "sgr_001-pollard-oak-of-segrie",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/sgr_001-the-pollard-oak-of-s-grie-2fe67260-x1.jpg": {
+   "base": "sgr_001-the-pollard-oak-of-s-grie-2fe67260-x1",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/a/ad/2015_Mulberry_tree_in_Senica_SK.jpg": {
    "base": "sen_001-the-white-mulberry-of-senica",
    "widths": [
@@ -13844,6 +13928,18 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/2/25/%EC%84%9C%EC%9A%B8_%EB%AC%B8%EB%AC%98_%EC%9D%80%ED%96%89%EB%82%98%EB%AC%B4_%281%29.jpg": {
    "base": "seo_001-the-munmyo-ginkgo",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/seo_006-the-hwayang-dong-zelkova-c19e5fa3.jpg": {
+   "base": "seo_006-the-hwayang-dong-zelkova-c19e5fa3",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/seo_006-the-hwayang-dong-zelkova-79b3f5e5.jpg": {
+   "base": "seo_006-the-hwayang-dong-zelkova-79b3f5e5",
    "widths": [
     500
    ]
