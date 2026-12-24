@@ -84,6 +84,35 @@
    "agreed": null
   },
   {
+   "id": "lead:d0dd5049-dceb-42d0-8a34-ab29b3a968af",
+   "seen": "2026-12-24",
+   "kind": "a tree we do not map",
+   "tree": "Old Caesar",
+   "city": null,
+   "species": "Eucalyptus tereticornis ‘Forest Red Gum’",
+   "photo": "p_48cd024c76fcb12fe2d458cc/D0DD5049-DCEB-42D0-8A34-AB29B3A968AF.jpg",
+   "reader_note": "Old Caesar is the oldest known tree in the Ipswich area, estimated to be around 450-475 years old - self-sown around 1550.",
+   "reader_girth_cm": 740,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": 0.983,
+    "via": "girth",
+    "note": "98% of the genus reference (753 cm, n=38, max 1200)"
+   },
+   "verdict": "publish",
+   "reason": "Live as calvert/cvq_001: a whole forest red gum on a creek-bank lawn, photo GPS fix; it is the tree Ipswich City Council calls Caesar, about 475 years old and 7.4 m round (Ipswich First, 2018). Both photographs on the page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:bc700c57-8ed5-4706-883a-f71390612a22",
    "seen": "2026-12-23",
    "kind": "a tree we do not map",

@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-24 reader judge: Caesar, the 475-year-old red gum at Calvert, live
+
+- **New tree cvq_001, Caesar of Calvert** (new one-tree place `calvert`, Queensland): a forest red gum on the bank of Western Creek, sent from the app with two photographs and the photo's own GPS fix (pin confirmed). Ipswich City Council's arborists call it Caesar. Their news site (Ipswich First, 2018) says it seeded itself around 1550, which a resistograph reading put on record, and that it is 7.4 m round and the oldest tree the council knows of in the Ipswich area. The story, age (source) and `girth_cm` come from that article. Both photographs are on the page and both show the same forked trunk. Australia is app first, so for now the tree is in the app feed and shows only as a pin on the web.
+- Titles in seven languages added; `city_names.py` found no other names for Calvert.
+- Otherwise empty: no copyright notices, reports, note checks, reader edits or feedback. `--unjudged` was 0 at the start and the end.
+
 ## 2026-12-24 reader judge: three photographs of the Chiang Mai yang na
 
 - **One new photograph on cnx_001** (Yang Na of the City Pillar, Wat Chedi Luang): the view from the foot of the trunk went into the gallery. My look and the blind look both matched the big burl above the buttresses.

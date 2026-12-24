@@ -4771,6 +4771,23 @@
    },
    "tree": "tokyo/tok_025"
   },
+  "d0dd5049-dceb-42d0-8a34-ab29b3a968af": {
+   "extras": {
+    "1": {
+     "date": "2026-12-24",
+     "file": "cvq_001-caesar-of-calvert-d0dd5049-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the fork of the trunk into two pale stems with a dead snag on the left limb",
+     "in_new": "middle, trunk forks at about a third of the height, snag left",
+     "in_old": "centre, trunk forks at about a third of the height, snag left of the fork"
+    }
+   },
+   "tree": "calvert/cvq_001"
+  },
   "d154ad48-c150-4631-ad2c-f192da020616": {
    "extras": {
     "1": {

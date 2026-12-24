@@ -1,0 +1,94 @@
+{
+  "city": "Calvert",
+  "country": "Australia",
+  "status": "needs_curation",
+  "intro": "Calvert is a rural locality on Western Creek, on the western edge of the City of Ipswich in south-east Queensland, between Rosewood and Grandchester. On the creek bank beside the road bridge grows a forest red gum that Ipswich City Council's arborists call Caesar, thought to have seeded itself around 1550 and the oldest tree the council knows of in the Ipswich area. Its trunk is 7.4 metres round. A visitor sent us its photograph.",
+  "meta_description": "Caesar, the forest red gum at Calvert near Ipswich, Queensland: about 475 years old and 7.4 metres round, and how to find it on Western Creek.",
+  "question_meta": "Caesar, the forest red gum at Calvert near Ipswich, Queensland: about 475 years old and 7.4 metres round, and how to find it on Western Creek.",
+  "question_answer": "Caesar of Calvert, a forest red gum on the bank of Western Creek beside the road bridge at Calvert, west of Ipswich in Queensland. Ipswich City Council dates it to around 1550, the oldest tree it knows of in the Ipswich area, and it is free to see.",
+  "question_context": "Calvert lies on Western Creek, a tributary in the rural west of the City of Ipswich, in south-east Queensland. On the creek bank beside the road bridge stands a forest red gum, Eucalyptus tereticornis, that the council's arbor team named Caesar, for being bold, resilient and defiant. Councillor David Pahlke came across it in 2013 and had its age appraised with a resistograph, a fine drill that reads the density of the wood inside a living trunk; the result, sent to the National Trust's register of significant trees, put its seeding at around 1550, which makes it about 475 years old today and the oldest tree the council knows of in the Ipswich area, of any species. Its trunk measures 7.4 metres round, against about three metres for a typical mature forest red gum. The district was heavily logged in the nineteenth century, but this tree grew low on the creek bank, and bullock teams could not drag a log that size up the embankment, so it was left. Forest red gums take both flood and drought, which is part of why it is still standing. A visitor sent us its photograph in December 2026.",
+  "hero_tree_id": "cvq_001",
+  "oldest_tree_id": "cvq_001",
+  "faq": [
+    {
+      "q": "Where is Caesar, the old red gum at Calvert?",
+      "a": "On the bank of Western Creek beside the road bridge at Calvert, in the west of the City of Ipswich, Queensland. It stands on its own on a mown lawn and is easiest to take in from the foot of the bank."
+    },
+    {
+      "q": "How old is it?",
+      "a": "About 475 years. Ipswich City Council had its age appraised with a resistograph, which put its seeding at around 1550."
+    },
+    {
+      "q": "Why was it never cut down?",
+      "a": "It grew low on the creek bank, and the bullock teams that logged the district could not haul a log that size up the embankment, so it was left standing."
+    }
+  ],
+  "trees": [
+    {
+      "id": "cvq_001",
+      "name": "Caesar of Calvert",
+      "species": "Forest Red Gum (Eucalyptus tereticornis)",
+      "age_estimate": "about 475 years, self-sown around 1550",
+      "age_min": 450,
+      "age_max": 480,
+      "age_basis": "source",
+      "girth_cm": 740,
+      "location": {
+        "address": "Bank of Western Creek beside the road bridge, Calvert, City of Ipswich, Queensland",
+        "latitude": -27.6646798579705,
+        "longitude": 152.515748120782,
+        "neighbourhood": "Calvert"
+      },
+      "story": "Ipswich City Council's arborists call it Caesar, for being bold, resilient and defiant, and it is the oldest tree the council knows of anywhere in the Ipswich area. This forest red gum is thought to have seeded itself on the bank of Western Creek around 1550, more than two centuries before Europeans settled the district. Its trunk is 7.4 metres round, where an ordinary mature forest red gum measures about three.\n\nThe country around Calvert was heavily logged, but Caesar stood low on the creek bank, and the bullock teams could not haul a log that size up the embankment, so it was left standing. Councillor David Pahlke found it in 2013 and had its age estimated with a resistograph, a fine drill that reads the wood inside a living trunk.",
+      "how_to_recognise": "A tall gum standing on its own on the mown lawn of the creek bank, its pale, peeling trunk forking into two stems about a third of the way up, with a road bridge with white rails just behind it.",
+      "access": "Free. On the mown bank of Western Creek beside the road bridge at Calvert; it is easiest to take in from the foot of the bank.",
+      "verified_sources": [
+        "https://www.ipswichfirst.com.au/ipswichs-oldest-tree-long-roots/ (Ipswich First, Ipswich City Council's news site, 2018-02-08: 'Caesar', a Eucalyptus tereticornis on the bank of Western Creek at Calvert, about 468 years old, self-sown around 1550, age appraised with a Resistograph and sent to the National Trust's register of significant trees; 7.4 m round; the oldest tree known to council in the Ipswich area; spared because bullock teams could not haul a log up the creek bank)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "d0dd5049-dceb-42d0-8a34-ab29b3a968af",
+        "date": "2026-12-24"
+      },
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "d0dd5049-dceb-42d0-8a34-ab29b3a968af",
+        "moved_m": 0,
+        "date": "2026-12-24",
+        "note": "The pin marks where a reader stood to photograph this tree (the photograph's own location); the photograph was checked to show it."
+      },
+      "verify_notes": "2026-12-24 reader judge: sent by a reader through the app (d0dd5049-dceb-42d0-8a34-ab29b3a968af), name 'Old Caesar', species 'Eucalyptus tereticornis Forest Red Gum', age 450, girth 740 cm. Photograph viewed: the whole tall gum from the mown creek-bank lawn, its pale trunk forking about a third of the way up into a high open crown, a road bridge with white rails and a small sign board behind it, daylight, colour. The sign is too small in the frame to read. Matched to the tree Ipswich City Council calls Caesar at Calvert by name, species, girth (7.4 m) and setting (creek bank at Calvert); the photo's GPS lies at Calvert by Western Creek. The article says it is second on the Australian National Register of Big Trees for age among E. tereticornis (a finding aid, not copied). No register entry within 100 m in our imports (corroborate.py). Age: 468 in 2018 by the council's Resistograph appraisal, so about 475 now; the reader gives 450 to 475.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/cvq_001-caesar-of-calvert.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_48cd024c76fcb12fe2d458cc",
+        "sighting_id": "d0dd5049-dceb-42d0-8a34-ab29b3a968af",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent through the app (2026-12-24); viewed and approved on 2026-12-24: the whole tall gum from the mown creek-bank lawn, its pale trunk forking about a third of the way up into a high open crown, a road bridge with white rails and a small sign board behind it, daylight, colour. The sign is too small in the frame to read. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/cvq_001-caesar-of-calvert-d0dd5049-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_48cd024c76fcb12fe2d458cc",
+          "sighting_id": "d0dd5049-dceb-42d0-8a34-ab29b3a968af-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-24 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ]
+}

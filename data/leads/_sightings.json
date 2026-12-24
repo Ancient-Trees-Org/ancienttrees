@@ -23328,9 +23328,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-24"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-24: the whole tall gum from the mown creek-bank lawn, its pale trunk forking about a third of the way up into a high open crown, a road bridge with white rails and a small sign board behind it, daylight, colour. The sign is too small in the frame to read. The tree Ipswich City Council calls Caesar (Ipswich First, 2018). Live as calvert/cvq_001 under the closed list.",
+   "seen": "2026-12-24",
+   "judged": "2026-12-24",
+   "published_as": "calvert/cvq_001"
   }
  ]
 }
