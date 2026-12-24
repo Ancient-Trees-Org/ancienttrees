@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-24 reader judge: nothing to judge yet, one app tree still uploading
+
+- Nothing changed on the site. The one new row is submission 2997, an app tree sent at 12:30 UTC with a photo location near 52.94, 8.38 (Lower Saxony). It has no words, and neither its sighting nor its photograph is in the database yet; the intake ran again at 12:33 and found nothing new. Its `tip:2997` stub stays unjudged so no verdict is given blind. It is minutes old, so `--unjudged` does not name it yet; if the photograph arrives, the next poll judges it, and if not, `--unjudged` names it after 45 minutes.
+- Nothing else waited: no copyright notices, queue photographs, leads, reports, note checks, reader edits or feedback. `--unjudged` was 0 at the start and the end.
+
 ## 2026-12-24 reader judge: the Paris cherry's pin confirmed, two "which tree" reports closed
 
 - **paris/par_082 (Cherry of Square Gabriel-Pierné) now has a confirmed pin.** Report 1000230 came from the ambassador who added the tree. It carries a GPS fix taken standing at the tree, 8 m from their hand-placed pin. The pin moved to the fix and `pin_source` records it.

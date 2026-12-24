@@ -483,6 +483,21 @@
    "agreed": null
   },
   {
+   "id": "tip:2997",
+   "seen": "2026-12-24",
+   "kind": "a tip without a photograph",
+   "tree": "100BC1D1-A417-4DAF-863B-6082608E3629",
+   "city": "",
+   "species": null,
+   "photo": null,
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "verdict": null,
+   "reason": null,
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:bc700c57-8ed5-4706-883a-f71390612a22",
    "seen": "2026-12-23",
    "kind": "a tree we do not map",
