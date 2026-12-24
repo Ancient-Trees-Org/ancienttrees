@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-24 (fourth attempt) run, nothing to write
+
+- Same state as the third attempt: no claims, READY 0, own research paused, iOS fix d56b69ae6 queued in CI (the 02:27 failure was BottomSheet.swift:466 type-check timeout, which that commit splits). Shipped 0 trees; this line only.
+
 ## 2026-12-24 (third attempt) run, nothing to write
 
 - Claims: none standing. READY leads 0, awaiting-a-writer pile has no verified file to write, recognise --stuck 0, reader_words 0 notes waiting (3 mail sentences wait for the sender's yes), pagegaps only species with unknown names. Only open code-audit row is the Perth tree-count BUG, waiting for the reader to confirm.
