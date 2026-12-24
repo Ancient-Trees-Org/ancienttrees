@@ -23596,9 +23596,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-24"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-24: looking up a single straight conifer trunk from its foot, thick reddish-brown bark in scaly plates, long branches of soft drooping sprays above, birches and other conifers of the wood around it, overcast winter daylight, colour. Live as wootton-fitzpaine/wfz_002 under the closed list; same account and figures as wfz_001 70 m south, trunks not comparable, so its own tree until proved the same (reader asked).",
+   "seen": "2026-12-24",
+   "judged": "2026-12-24",
+   "published_as": "wootton-fitzpaine/wfz_002"
   },
   {
    "sighting_id": "042e3691-e5b1-43f4-a02b-fe414dc1837e",
@@ -23633,9 +23635,12 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-24"
+   "status": "held",
+   "why": "Photograph viewed 2026-12-24: a big horse chestnut, its short burred trunk splitting into several stems under a wide bare crown, standing in a gravel yard between a brick shed with a wooden door, buckets, a stacked pallet bar and a tractor, pasture and woods beyond; three photographs, winter daylight, colour. A striking old chestnut, but it stands in what looks like somebody's yard (hard rule 10); held not_public until the reader says it can be seen from a road or path, then it goes live with the pin on that spot.",
+   "seen": "2026-12-24",
+   "hold": "not_public",
+   "not_public_evidence": "the photographs show a private yard round the tree: a brick shed with a wooden door, buckets, a homemade pallet bar, a tractor and building materials, with no road or path in view",
+   "judged": "2026-12-24"
   }
  ]
 }

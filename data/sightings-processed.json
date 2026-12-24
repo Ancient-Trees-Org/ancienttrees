@@ -13507,12 +13507,15 @@
    "pin_checked": "2026-12-24"
   },
   "3f521370-f6ad-42f2-b583-7c4892a7acaa": {
-   "outcome": "lead",
-   "date": "2026-12-24"
+   "outcome": "published",
+   "date": "2026-12-24",
+   "tree_id": "wfz_002",
+   "reason": "A big conifer in woodland near Wootton Fitzpaine, 70 m from wfz_001; the phone's own fix at the tree."
   },
   "042e3691-e5b1-43f4-a02b-fe414dc1837e": {
-   "outcome": "lead",
-   "date": "2026-12-24"
+   "outcome": "held",
+   "date": "2026-12-24",
+   "reason": "An old horse chestnut in what looks like a private yard; held not_public, reader asked whether it can be seen from a road or path."
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

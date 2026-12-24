@@ -1,0 +1,32 @@
+{
+ "city": "Dötlingen",
+ "country": "Germany",
+ "leads": [
+  {
+   "id": "tip-2997",
+   "name": "A tree a reader sent from Dötlingen",
+   "species": "",
+   "age_estimate": "",
+   "age_min": null,
+   "age_max": null,
+   "girth_cm": null,
+   "location": {
+    "address": "Near Dötlingen, Landkreis Oldenburg, Lower Saxony",
+    "latitude": 52.93566,
+    "longitude": 8.38071,
+    "neighbourhood": "Dötlingen"
+   },
+   "verified_sources": [],
+   "access": "Unknown",
+   "status": "lead",
+   "found_by_reader": {
+    "tip": "submission 2997 (app, 2026-12-24)"
+   },
+   "pin_source": "the reader's photograph's own location (the sighting never reached our sightings table)",
+   "location_kind": "photo",
+   "reason": "A reader added it in the app on 2026-12-24 with no name, species or words. The sighting behind the row is not in the sightings table (deleted by the sender or kept to their own collection), so no photograph shows the tree, its species or whether it can be seen from public ground. Needs a photograph (a new sighting from them or anyone at this spot) to be judged under the closed list.",
+   "judged": "2026-12-24"
+  }
+ ],
+ "blocked": []
+}
