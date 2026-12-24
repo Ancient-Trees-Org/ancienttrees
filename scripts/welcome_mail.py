@@ -123,7 +123,7 @@ def render(lang, art=ART):
            f'<meta name="color-scheme" content="light"><meta name="supported-color-schemes" content="light"><title>{e(L["s"])}</title><style>'
            f"@font-face{{font-family:Gabarito;font-weight:400 900;src:url({w.SITE}/assets/gabarito-latin.woff2) format('woff2')}}"
            "@media(min-width:560px){.page{padding:24px 0!important}.card{padding:40px 40px 48px!important;border-radius:16px!important}}"
-           f'</style></head><body style="margin:0;padding:0;background:{w.PAGE}">'
+           f'</style></head><body style="margin:0;padding:0;background:{w.PAGE}{w.KEEP if lang == "ko" else ""}">'
            f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" bgcolor="{w.PAGE}"><tr><td class="page" align="center" style="padding:0">'
            f'<table role="presentation" width="600" cellpadding="0" cellspacing="0" style="width:100%;max-width:600px"><tr><td class="card" bgcolor="#FFFFFF" style="background:#FFFFFF;padding:32px 24px 40px">'
            f'{card}</td></tr><tr><td style="padding:28px 20px 48px;{w.BODY}font-size:13px;line-height:21px;text-align:center;color:{w.SOFT}">{foot}</td></tr></table></td></tr></table></body></html>')

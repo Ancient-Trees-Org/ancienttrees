@@ -308,6 +308,7 @@ def lang_of(words):
 
 # ---- the mail ---------------------------------------------------------------------
 INK, SOFT, MOSS, LINE, PAGE = "#26301E", "#5C6350", "#4A6B2A", "#E3E0D6", "#F2F1EB"
+KEEP = ";word-break:keep-all"  # Korean breaks a line at a space, never inside a word
 HEAD = "font-family:Gabarito,'Helvetica Neue',Helvetica,Arial,sans-serif;font-weight:700;"
 BODY = "font-family:Inter,'Helvetica Neue',Helvetica,Arial,sans-serif;"
 e = html.escape
@@ -430,7 +431,7 @@ def render(D, person):
            f'<meta name="color-scheme" content="light"><meta name="supported-color-schemes" content="light"><title>{e(h1)}</title><style>'
            f"@font-face{{font-family:Gabarito;font-weight:400 900;src:url({SITE}/assets/gabarito-latin.woff2) format('woff2')}}"
            "@media(min-width:560px){.page{padding:24px 0!important}.card{padding:40px 40px 48px!important;border-radius:16px!important}.n{font-size:18px!important;line-height:23px!important}}"
-           f'</style></head><body style="margin:0;padding:0;background:{PAGE}">'
+           f'</style></head><body style="margin:0;padding:0;background:{PAGE}{KEEP if lang == "ko" else ""}">'
            f'<div style="display:none;max-height:0;overflow:hidden">{e(pre)}{"&#847;&zwnj;&nbsp;" * 60}</div>'
            f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" bgcolor="{PAGE}"><tr><td class="page" align="center" style="padding:0">'
            f'<table role="presentation" width="600" cellpadding="0" cellspacing="0" style="width:100%;max-width:600px"><tr><td class="card" bgcolor="#FFFFFF" style="background:#FFFFFF;padding:32px 20px 40px">'
