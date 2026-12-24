@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-24 six library alerts closed, two new ambassadors
+
+- **domutils 4.1.2** through an override of css-select 7 in site/package.json: svgo still asks for css-select 6, which only takes the leaky domutils 3. The branch build installed it and wrote all 7185 pages.
+- **Perth and Paris** each have a second ambassador (both said yes by mail to our invitation).
+
 ## 2026-12-24 reader judge: a pollard oak in the Sarthe
 
 - **segrie/sgr_001, the Pollard Oak of Ségrie (new one-tree place, France)**: sent through the app (2fe67260). It is an old, hollowing pedunculate oak pollard in a hedge bank. The reader measured it at about 4 m round and puts it at about 300 years. The pin is the photograph's own GPS fix (confirmed). All three photographs were viewed and show the same trunk (the bracket fungus at its foot is the anchor). The wide view with the whole crown now leads (trunk-blind said yes), and the other two are in the gallery. No register entry or article nearby, so it went live under the closed list. The access line says we do not know whether the track beside it is public. Titles are in all seven languages.

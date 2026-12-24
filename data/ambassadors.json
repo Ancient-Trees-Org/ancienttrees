@@ -1,6 +1,6 @@
 {
   "_note": "Who looks after a place, written by scripts/ambassador.py --sync from the ambassadors table and never by hand. display_name appears only when the person consented to be named or their profile is public (public true, since 2026-10-28); the website prints that line and nothing else from here. An account that is deleted leaves on the next sync, which runs with photo_takedown.py on every knock.",
-  "synced": "2026-12-21T14:16Z",
+  "synced": "2026-12-24T08:45Z",
   "ambassadors": [
     {
       "user_id": "de4ed97a-01e5-42ce-83c3-28883cf6d91b",
@@ -131,12 +131,12 @@
       "profile_public": true
     },
     {
-      "user_id": "9577aee4-d231-453d-9a5a-944451418721",
-      "place_slug": "adelaide",
-      "place_name": "Adelaide",
+      "user_id": "0a819e62-0180-45de-8658-cbc56ec1c35d",
+      "place_slug": "edinburgh",
+      "place_name": "Edinburgh",
       "public": true,
       "since": "2026-11-16",
-      "display_name": "Damien C.",
+      "display_name": "Ross B.",
       "profile_public": true
     },
     {
@@ -167,12 +167,12 @@
       "profile_public": true
     },
     {
-      "user_id": "0a819e62-0180-45de-8658-cbc56ec1c35d",
-      "place_slug": "edinburgh",
-      "place_name": "Edinburgh",
+      "user_id": "9577aee4-d231-453d-9a5a-944451418721",
+      "place_slug": "adelaide",
+      "place_name": "Adelaide",
       "public": true,
       "since": "2026-11-16",
-      "display_name": "Ross B.",
+      "display_name": "Damien C.",
       "profile_public": true
     },
     {
@@ -336,6 +336,15 @@
       "since": "2026-11-23"
     },
     {
+      "user_id": "240eaf08-99c3-4433-a7da-b2744ccd45ac",
+      "place_slug": "bergamo",
+      "place_name": "Bergamo",
+      "public": true,
+      "since": "2026-11-23",
+      "display_name": "Nunzio F.",
+      "profile_public": true
+    },
+    {
       "user_id": "3893fe0b-e122-4eda-b8b5-7f58dbfe3075",
       "place_slug": "mexico-city",
       "place_name": "Mexico City",
@@ -345,13 +354,11 @@
       "profile_public": true
     },
     {
-      "user_id": "240eaf08-99c3-4433-a7da-b2744ccd45ac",
-      "place_slug": "bergamo",
-      "place_name": "Bergamo",
-      "public": true,
-      "since": "2026-11-23",
-      "display_name": "Nunzio F.",
-      "profile_public": true
+      "user_id": "67fb8609-5c7a-4ce5-b526-6dbb6da5616b",
+      "place_slug": "glasgow",
+      "place_name": "Glasgow",
+      "public": false,
+      "since": "2026-11-24"
     },
     {
       "user_id": "a469dfa2-201b-4959-bc95-8aee711ade79",
@@ -363,19 +370,21 @@
       "profile_public": true
     },
     {
-      "user_id": "67fb8609-5c7a-4ce5-b526-6dbb6da5616b",
-      "place_slug": "glasgow",
-      "place_name": "Glasgow",
-      "public": false,
-      "since": "2026-11-24"
-    },
-    {
       "user_id": "4f8f5bbc-4626-4507-9adc-afbd8c8eb4ba",
       "place_slug": "nottingham",
       "place_name": "Nottingham",
       "public": true,
       "since": "2026-11-25",
       "display_name": "Roger H.",
+      "profile_public": true
+    },
+    {
+      "user_id": "6d9117ef-9196-4f26-aeaf-a539dd6b4cdc",
+      "place_slug": "lake-waikaremoana",
+      "place_name": "Lake Waikaremoana",
+      "public": true,
+      "since": "2026-11-27",
+      "display_name": "Sunlit Chestnut 1733",
       "profile_public": true
     },
     {
@@ -394,15 +403,6 @@
       "public": true,
       "since": "2026-11-27",
       "display_name": "Evergreen Yew 7187",
-      "profile_public": true
-    },
-    {
-      "user_id": "6d9117ef-9196-4f26-aeaf-a539dd6b4cdc",
-      "place_slug": "lake-waikaremoana",
-      "place_name": "Lake Waikaremoana",
-      "public": true,
-      "since": "2026-11-27",
-      "display_name": "Sunlit Chestnut 1733",
       "profile_public": true
     },
     {
@@ -586,21 +586,21 @@
       "profile_public": true
     },
     {
+      "user_id": "7fbd8d77-a4c6-4e31-82c7-7772ee5b189a",
+      "place_slug": "london",
+      "place_name": "London",
+      "public": true,
+      "since": "2026-12-20",
+      "display_name": "Joseph B.",
+      "profile_public": true
+    },
+    {
       "user_id": "662634e7-1ca5-4591-9365-1a63fbe5c910",
       "place_slug": "melbourne",
       "place_name": "Melbourne",
       "public": true,
       "since": "2026-12-20",
       "display_name": "Angela S.",
-      "profile_public": true
-    },
-    {
-      "user_id": "9c341121-17b4-417f-bc1f-da5b055e102b",
-      "place_slug": "split",
-      "place_name": "Split",
-      "public": true,
-      "since": "2026-12-20",
-      "display_name": "Lara B.",
       "profile_public": true
     },
     {
@@ -613,12 +613,21 @@
       "profile_public": true
     },
     {
-      "user_id": "7fbd8d77-a4c6-4e31-82c7-7772ee5b189a",
-      "place_slug": "london",
-      "place_name": "London",
+      "user_id": "9c341121-17b4-417f-bc1f-da5b055e102b",
+      "place_slug": "split",
+      "place_name": "Split",
       "public": true,
       "since": "2026-12-20",
-      "display_name": "Joseph B.",
+      "display_name": "Lara B.",
+      "profile_public": true
+    },
+    {
+      "user_id": "123d166a-78be-467a-9b43-20ce5de18da9",
+      "place_slug": "istanbul",
+      "place_name": "Istanbul",
+      "public": true,
+      "since": "2026-12-21",
+      "display_name": "Ancient Cedar 0323",
       "profile_public": true
     },
     {
@@ -631,12 +640,21 @@
       "profile_public": true
     },
     {
-      "user_id": "123d166a-78be-467a-9b43-20ce5de18da9",
-      "place_slug": "istanbul",
-      "place_name": "Istanbul",
+      "user_id": "a918bde1-e5b4-41a0-b7dc-45da649ffacf",
+      "place_slug": "paris",
+      "place_name": "Paris",
       "public": true,
-      "since": "2026-12-21",
-      "display_name": "Ancient Cedar 0323",
+      "since": "2026-12-24",
+      "display_name": "Green Olive 3929",
+      "profile_public": true
+    },
+    {
+      "user_id": "3243c487-c3d5-40e1-9b7a-3fb210b10abb",
+      "place_slug": "perth",
+      "place_name": "Perth",
+      "public": true,
+      "since": "2026-12-24",
+      "display_name": "Carbon Sink",
       "profile_public": true
     },
     {
