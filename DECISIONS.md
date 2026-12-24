@@ -1,5 +1,9 @@
 # Decisions
 
+## 2026-12-24: the lead photograph shows the tree, not people
+
+Hidde, on the yang na of the city pillar in Chiang Mai, whose page opened with a woman in front of the trunk: "ik vind dat het platform om bomen moet gaan kun je altijd een foto van de boom zonder mensen als hoofdfoto kiezen". Until now only a group or a pose as the subject gave way (2026-12-10), and a person for scale could lead ("this one is very cool!", the Tsagarada plane, 2026-11-28). Now any photograph with somebody you notice goes behind one that shows the tree without them. With nothing else on file it still leads: a tree with a person beats an empty page. All 487 trees with a gallery were looked at the same day.
+
 ## 2026-12-24: Korean is the eighth language of the apps, not of the website
 
 Hidde, after leaning to Korean earlier that day without deciding: "ik heb geen geduld dus ik zeg korea ook aanzetten en daar ook een persronde voor klaar zetten", then "dit betekende koreaanse taal", "voor de app". So the apps only: no /ko pages, no new pages for Google. The press round goes ahead although Korea has twelve trees and stood as archived on the press map.

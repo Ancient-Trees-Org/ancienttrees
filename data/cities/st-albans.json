@@ -65,7 +65,8 @@
         "source": "contributor",
         "contributor_user_id": "p_64c558cfea32eeed57eb5a1b",
         "sighting_id": "18350796-1ab7-4f8e-aa00-7cc4c3e05840",
-        "note": "Photographed by a reader and sent through the app (2026-12-13); viewed and approved on 2026-12-13: the whole cedar at dusk from the cobbled lane, a short massive dark trunk splitting low into great limbs that run out almost level over an old brick wall, a wide flat-layered crown above, the flint and stone cathedral and the lit Welcome Centre door behind, people walking past for scale, colour. 1600 px long edge, a phone photograph, no overlay or watermark. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        "note": "Photographed by a reader and sent through the app (2026-12-13); viewed and approved on 2026-12-13: the whole cedar at dusk from the cobbled lane, a short massive dark trunk splitting low into great limbs that run out almost level over an old brick wall, a wide flat-layered crown above, the flint and stone cathedral and the lit Welcome Centre door behind, people walking past for scale, colour. 1600 px long edge, a phone photograph, no overlay or watermark. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "people_shown": true
       },
       "verify_notes": "2026-12-13 reader judge: sent by a reader through the app (sighting 18350796-1ab7-4f8e-aa00-7cc4c3e05840), named 'Cathedral Cedar Tree, St Albans', species 'Atlas Cedar', age '350', girth 600 cm, note 'Ancient Cedar Tree in St. Albans Cathedral Grounds.'; location_kind photo, so a GPS fix (confirmed). Photograph viewed: the whole cedar at dusk from the cobbled lane, a short massive dark trunk splitting low into great limbs that run out almost level over an old brick wall, a wide flat-layered crown above, the flint and stone cathedral and the lit Welcome Centre door behind, people walking past for scale, colour. 1600 px long edge, a phone photograph, no overlay or watermark. Two further photographs show the same tree from the Welcome Centre side and from the cathedral's west, a round brick building beside it. Species: flat layered sprays with a grey-blue cast fit the reader's Atlas cedar; a Cedar of Lebanon cannot be ruled out from dusk photographs, so readers may correct it. No register entry within 100 m and no article within 300 m (corroborate.py). Published under the closed list for a reader's tree (Hidde, 2026-11-17): a big old spreading cedar that stands out in the cathedral precinct. Age and girth are the reader's figures, kept in the story.",
       "photos": [
@@ -79,7 +80,8 @@
           "source": "contributor",
           "contributor_user_id": "p_64c558cfea32eeed57eb5a1b",
           "sighting_id": "18350796-1ab7-4f8e-aa00-7cc4c3e05840-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-13 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-13 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "people_shown": true
         },
         {
           "url": "https://ancienttrees.app/photos/sta_001-the-cathedral-cedar-of-st-albans-18350796-x2.jpg",
@@ -91,7 +93,8 @@
           "source": "contributor",
           "contributor_user_id": "p_64c558cfea32eeed57eb5a1b",
           "sighting_id": "18350796-1ab7-4f8e-aa00-7cc4c3e05840-extra-2",
-          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-13 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-13 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "people_shown": true
         }
       ]
     }

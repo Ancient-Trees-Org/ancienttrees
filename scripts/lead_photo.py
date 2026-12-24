@@ -9,6 +9,12 @@ colour; survives the centre card crop). A bark, plaque, label or leaf close-up
 is never the lead while a photograph of the tree itself is on file; it goes in
 the gallery, where it still counts.
 
+A photograph without people leads over one with somebody in it (Hidde,
+2026-12-24, a woman in front of the yang na of Chiang Mai: "ik vind dat het
+platform om bomen moet gaan"), as long as it shows the tree and not a sign or
+a bit of bark. A photograph with somebody you notice carries `people_shown`;
+a speck far off does not count. --list names those leads too.
+
 One guard: a photograph unique to us (a reader's, our own, one given with
 permission) stays ahead of a stock (Commons) one, because only a unique lead
 keeps a page in Google (`unique_photo()` in thin_pages.py reads the lead).
@@ -173,7 +179,12 @@ def listing():
             note = lead.get("note") or ""
             # What the viewing pass wrote the lead shows: after its colon.
             shows = note.split(": ", 1)[-1][:220]
-            if not CLOSE_UP.search(shows) or WHOLE.search(shows):
+            close = CLOSE_UP.search(shows) and not WHOLE.search(shows)
+            people = lead.get("people_shown") and any(
+                x.get("url") and x.get("status") in (None, "approved") and is_unique(x) >= is_unique(lead)
+                and not any(x.get(k) for k in ("people_shown", "people_subject", "sign_subject"))
+                for x in gallery)
+            if not close and not people:
                 continue
             hits += 1
             print(f"{name[:-5]}/{t['id']}  {t.get('name', '')[:40]}  gallery {len(gallery)}")

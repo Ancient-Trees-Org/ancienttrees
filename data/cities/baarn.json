@@ -118,7 +118,8 @@
         "lead_since": {
           "date": "2026-12-03",
           "why": "best-photo pass 2026-12-03: lead sequoia hemmed in by other trees; 1 the whole sequoia clear on its lawn"
-        }
+        },
+        "people_shown": true
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",

@@ -42,18 +42,20 @@
         "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
       },
       "photo": {
-        "url": "https://ancienttrees.app/photos/ybr_001-the-curtain-fig-tree.jpg",
-        "taken_month": 7,
-        "taken_month_basis": "the photograph's own date, kept by the app (2026-11-19)",
+        "url": "https://ancienttrees.app/photos/ybr_001-the-curtain-fig-tree-ff8f7eac-x1.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
-        "width": 1200,
-        "height": 1600,
+        "width": 1600,
+        "height": 1200,
         "source": "contributor",
         "contributor_user_id": "p_24edc9a8bd5f07a00e0b3133",
-        "sighting_id": "ff8f7eac-05bb-4474-a1bf-b44629a370cd",
-        "note": "Photographed by a reader and sent through the app (date unknown); a viewing pass approved it on 2026-11-16: The whole curtain of roots from crown to ground, from the boardwalk, daylight, colour, GPS fix.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "sighting_id": "ff8f7eac-05bb-4474-a1bf-b44629a370cd-extra-1",
+        "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+        "lead_since": {
+          "date": "2026-12-24",
+          "why": "the tree without people (Hidde, 2026-12-24)"
+        }
       },
       "girth_cm": 3900,
       "height_m": 50,
@@ -63,16 +65,19 @@
       },
       "photos": [
         {
-          "url": "https://ancienttrees.app/photos/ybr_001-the-curtain-fig-tree-ff8f7eac-x1.jpg",
+          "url": "https://ancienttrees.app/photos/ybr_001-the-curtain-fig-tree.jpg",
+          "taken_month": 7,
+          "taken_month_basis": "the photograph's own date, kept by the app (2026-11-19)",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
           "attribution": null,
           "status": "approved",
-          "width": 1600,
-          "height": 1200,
+          "width": 1200,
+          "height": 1600,
           "source": "contributor",
           "contributor_user_id": "p_24edc9a8bd5f07a00e0b3133",
-          "sighting_id": "ff8f7eac-05bb-4474-a1bf-b44629a370cd-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "sighting_id": "ff8f7eac-05bb-4474-a1bf-b44629a370cd",
+          "note": "Photographed by a reader and sent through the app (date unknown); a viewing pass approved it on 2026-11-16: The whole curtain of roots from crown to ground, from the boardwalk, daylight, colour, GPS fix.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "people_shown": true
         }
       ]
     }

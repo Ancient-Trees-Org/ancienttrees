@@ -72,7 +72,8 @@
         "source": "contributor",
         "contributor_user_id": "p_2fb168cd887679f3b6633670",
         "sighting_id": "6d6d0f62-5fa6-47eb-b618-614103ad8ff0",
-        "note": "Photographed by a reader and sent through the app (2018-09-22); a viewing pass approved it on 2026-11-15: Towering grand fir with its name plate at the base and a person for scale; backlit sky but the trunk and plate read clearly. Species seen: grand fir, straight tall trunk, plate on trunk. Fits the description: very tall straight conifer with plaque.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2018-09-22); a viewing pass approved it on 2026-11-15: Towering grand fir with its name plate at the base and a person for scale; backlit sky but the trunk and plate read clearly. Species seen: grand fir, straight tall trunk, plate on trunk. Fits the description: very tall straight conifer with plaque.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "people_shown": true
       },
       "pin_source": {
         "kind": "reader GPS fix",
@@ -150,7 +151,8 @@
         "source": "contributor",
         "contributor_user_id": "p_2fb168cd887679f3b6633670",
         "sighting_id": "c8d04675-2b33-4799-8579-159c24813e0b",
-        "note": "Photographed by a reader and sent through the app (2018-09-22); a viewing pass approved it on 2026-11-15: Multi-stemmed silver fir with the 'Europe's highest tree?' plaque at its foot, daylight and colour. Species seen: silver fir, fissured plated bark, candelabra stems. Fits the description: huge multi-stem trunk with the Europe's Highest Tree sign.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2018-09-22); a viewing pass approved it on 2026-11-15: Multi-stemmed silver fir with the 'Europe's highest tree?' plaque at its foot, daylight and colour. Species seen: silver fir, fissured plated bark, candelabra stems. Fits the description: huge multi-stem trunk with the Europe's Highest Tree sign.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "people_shown": true
       },
       "pin_source": {
         "kind": "reader GPS fix",

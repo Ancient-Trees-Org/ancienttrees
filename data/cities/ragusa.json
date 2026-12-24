@@ -56,17 +56,21 @@
       "curation_status": "flagged",
       "verify_notes": "Two registered figs about 25 m apart in the park: sheet 02 girth 950 cm, height 25 m and sheet 01 girth 900 cm, height 25 m; folded into one entry using the larger. Italian Botanical Heritage describes the first section of the park as shaded by large Ficus magnolioides (the old name of this species) and says the park holds roughly a hundred surviving plants (that count seen only in a search summary, not on the page fetched: do not use). Alive: iNaturalist Ficus macrophylla records at 36.88178,14.56456 on 2026-06-11 and 2026-03-24, some 20 m from the two register points (several figs stand in the park, so which one is the big one is not settled; OSM node is the register copy, fixme resurvey): pin approximate. No Commons file found. Recognise: the two huge figs with buttress roots in the first, shaded part of the park near the entrance side, far larger than the other figs there. Register plus a heritage guide and dated observations.",
       "photo": {
-        "url": "https://ancienttrees.app/photos/rgs_001-moreton-bay-figs-of-donnafugata-castle-park.jpg",
+        "url": "https://ancienttrees.app/photos/rgs_001-moreton-bay-figs-of-donnafugata-castle-park-f0cbe9e5.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
         "width": 1200,
         "height": 1600,
-        "taken_month": 9,
+        "taken_month": 5,
         "source": "contributor",
-        "contributor_user_id": "p_9797f583f1e19f3c4c5854e8",
-        "sighting_id": "5b3f2cb0-14f6-4477-b221-56b2911f76b2",
-        "note": "Photographed by a reader and sent through the app (2020-09-08); a viewing pass approved it on 2026-11-22: The whole fig inside its dry-stone ring by the castle wall, buttress roots pouring out over the bank; daylight, colour. Same trunk as the MASAF register entry 3 m from the photo's location. Species seen: large leathery oval leaves with rusty undersides, smooth grey bark, plank buttress roots: Ficus macrophylla. Fits the description: a huge fig on buttress roots in the shaded part of the park beside the castle, far bigger than the person in it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "contributor_user_id": "p_2c71763432822329e61d99d4",
+        "sighting_id": "f0cbe9e5-22b6-4b28-8213-2aa7ce938e72",
+        "note": "Photographed by a reader and sent through the app (2025-05-09); a viewing pass approved it on 2026-12-09: The whole fig from below inside its dry-stone ring by the castle wall, buttress roots spreading, limbs fanning out; 3 m from our pin. Same trunk as the current lead from another reader, which stays the lead; this goes in the gallery. Species seen: large leathery oval leaves, smooth grey bark, plank buttress roots: Ficus macrophylla. Fits the description: a giant fig on buttress roots beside the castle, far bigger than anything around it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "lead_since": {
+          "date": "2026-12-24",
+          "why": "the tree without people (Hidde, 2026-12-24)"
+        }
       },
       "paid_entry": true,
       "pin_source": {
@@ -79,6 +83,20 @@
       "age_basis": "source",
       "photos": [
         {
+          "url": "https://ancienttrees.app/photos/rgs_001-moreton-bay-figs-of-donnafugata-castle-park.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 9,
+          "source": "contributor",
+          "contributor_user_id": "p_9797f583f1e19f3c4c5854e8",
+          "sighting_id": "5b3f2cb0-14f6-4477-b221-56b2911f76b2",
+          "note": "Photographed by a reader and sent through the app (2020-09-08); a viewing pass approved it on 2026-11-22: The whole fig inside its dry-stone ring by the castle wall, buttress roots pouring out over the bank; daylight, colour. Same trunk as the MASAF register entry 3 m from the photo's location. Species seen: large leathery oval leaves with rusty undersides, smooth grey bark, plank buttress roots: Ficus macrophylla. Fits the description: a huge fig on buttress roots in the shaded part of the park beside the castle, far bigger than the person in it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "people_shown": true
+        },
+        {
           "url": "https://ancienttrees.app/photos/rgs_001-moreton-bay-figs-of-donnafugata-castle-park-5b3f2cb0-x1.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
           "attribution": null,
@@ -88,7 +106,8 @@
           "source": "contributor",
           "contributor_user_id": "p_9797f583f1e19f3c4c5854e8",
           "sighting_id": "5b3f2cb0-14f6-4477-b221-56b2911f76b2-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "people_shown": true
         },
         {
           "url": "https://ancienttrees.app/photos/rgs_001-moreton-bay-figs-of-donnafugata-castle-park-5b3f2cb0-x2.jpg",
@@ -101,19 +120,6 @@
           "contributor_user_id": "p_9797f583f1e19f3c4c5854e8",
           "sighting_id": "5b3f2cb0-14f6-4477-b221-56b2911f76b2-extra-2",
           "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
-        },
-        {
-          "url": "https://ancienttrees.app/photos/rgs_001-moreton-bay-figs-of-donnafugata-castle-park-f0cbe9e5.jpg",
-          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
-          "attribution": null,
-          "status": "approved",
-          "width": 1200,
-          "height": 1600,
-          "taken_month": 5,
-          "source": "contributor",
-          "contributor_user_id": "p_2c71763432822329e61d99d4",
-          "sighting_id": "f0cbe9e5-22b6-4b28-8213-2aa7ce938e72",
-          "note": "Photographed by a reader and sent through the app (2025-05-09); a viewing pass approved it on 2026-12-09: The whole fig from below inside its dry-stone ring by the castle wall, buttress roots spreading, limbs fanning out; 3 m from our pin. Same trunk as the current lead from another reader, which stays the lead; this goes in the gallery. Species seen: large leathery oval leaves, smooth grey bark, plank buttress roots: Ficus macrophylla. Fits the description: a giant fig on buttress roots beside the castle, far bigger than anything around it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
         },
         {
           "url": "https://ancienttrees.app/photos/rgs_001-moreton-bay-figs-of-donnafugata-castle-park-3c77a74b.jpg",

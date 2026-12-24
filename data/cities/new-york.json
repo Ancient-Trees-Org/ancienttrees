@@ -1781,32 +1781,37 @@
       "story": "This elm may be older than the park it stands in. NYC Parks thinks it was already growing here before 1836, the year Peter Gerard Stuyvesant gave this land to the city. Thought to, not known to. There is no planting record, and the claim is the register's own careful wording. If it holds, the tree was here first and the square came to it. Then there is the height. Parks measured it at 108.2 feet, about 33 metres, a tall tree by any standard and a striking one to find on a square in Manhattan. The trunk is slimmer than the height suggests, 42 inches across in the 1985 survey that first put it on the Great Trees list and 44 in the city's current forestry inventory, about 3.4 metres round. That inventory files it under Ulmus minor 'Atinia', the botanist's name for the English elm, and found it in Good condition in February 2026. For a tree that may have been standing here for close to two centuries, that is a decent report. It stands just inside the western gate, on the Second Avenue side of the square, free to visit whenever the park is open. If you know more about how old it really is, tell us.",
       "how_to_recognise": "You can recognise it by its height, about 33 metres, on a trunk only 42 to 44 inches across. It stands just inside the western gate of Stuyvesant Square, on the Second Avenue side.",
       "photo": {
-        "url": "https://ancienttrees.app/photos/nyc_121-the-english-elm-of-stuyvesant-square.jpg",
+        "url": "https://ancienttrees.app/photos/nyc_121-the-english-elm-of-stuyvesant-square-5bf6384c-x1.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
         "width": 1200,
         "height": 1600,
-        "taken_month": 4,
         "source": "contributor",
         "contributor_user_id": "p_cf6da535e398a2e75a957235",
-        "sighting_id": "5bf6384c-898b-4cdf-bf2e-21142b33b78f",
-        "note": "Photographed by a reader and sent through the app (2024-04-22); a viewing pass approved it on 2026-11-30: A tall, slim-trunked elm in fresh spring leaf inside the railed lawn of a Manhattan square, photographed from its foot; the reader's fix is 6 m from our pin. Daylight and colour, the whole tree in frame. The tree had no photograph. Species seen: elm: small toothed leaves just opening, deeply ridged grey-brown bark in long interlacing plates, a tall upswept crown forking high. Fits the description: very tall tree on a trunk slim for its height, standing inside the park railings with avenue traffic beyond, as the recognition line and story describe.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-        "season_seen": "fresh_leaf"
+        "sighting_id": "5bf6384c-898b-4cdf-bf2e-21142b33b78f-extra-1",
+        "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+        "season_seen": "fresh_leaf",
+        "lead_since": {
+          "date": "2026-12-24",
+          "why": "the tree without people (Hidde, 2026-12-24)"
+        }
       },
       "photos": [
         {
-          "url": "https://ancienttrees.app/photos/nyc_121-the-english-elm-of-stuyvesant-square-5bf6384c-x1.jpg",
+          "url": "https://ancienttrees.app/photos/nyc_121-the-english-elm-of-stuyvesant-square.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
           "attribution": null,
           "status": "approved",
           "width": 1200,
           "height": 1600,
+          "taken_month": 4,
           "source": "contributor",
           "contributor_user_id": "p_cf6da535e398a2e75a957235",
-          "sighting_id": "5bf6384c-898b-4cdf-bf2e-21142b33b78f-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
-          "season_seen": "fresh_leaf"
+          "sighting_id": "5bf6384c-898b-4cdf-bf2e-21142b33b78f",
+          "note": "Photographed by a reader and sent through the app (2024-04-22); a viewing pass approved it on 2026-11-30: A tall, slim-trunked elm in fresh spring leaf inside the railed lawn of a Manhattan square, photographed from its foot; the reader's fix is 6 m from our pin. Daylight and colour, the whole tree in frame. The tree had no photograph. Species seen: elm: small toothed leaves just opening, deeply ridged grey-brown bark in long interlacing plates, a tall upswept crown forking high. Fits the description: very tall tree on a trunk slim for its height, standing inside the park railings with avenue traffic beyond, as the recognition line and story describe.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "season_seen": "fresh_leaf",
+          "people_shown": true
         },
         {
           "url": "https://ancienttrees.app/photos/nyc_121-the-english-elm-of-stuyvesant-square-5bf6384c-x2.jpg",

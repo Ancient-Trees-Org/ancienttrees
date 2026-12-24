@@ -31,19 +31,22 @@
       "verify_notes": "2026-11-15: published from a reader's app photograph and GPS fix (sighting 0b0d29fa) on Hidde's 2026-10-21 ruling that a good photograph with a GPS fix is not held. The photographs show one very thick multi-stemmed London plane in a raised ivy bed beside a gravel car park, with a floodlight on a limb. The reader gave a girth of 700 cm and an age of 250 years. The same reader's photographs had first been sent to the Ankerwycke Yew page, where they were held as the wrong tree. No register entry within 100 m and no encyclopaedia article within 300 m (scripts/corroborate.py). Ownership of the car park is not known; access says so and shows where the tree stands. The tree is clearly seen from the road verge in the photograph's background, but we could not confirm the ground is public. 2026-12-18: a photograph came off this page (e7bef8af-60a5-46a9-98a5-4f6fdec6f2b8-extra-2): it shows the second plane, beside the building.",
       "access": "The tree stands in a raised bed at the edge of a gravel car park off Ashford Road. We do not know who the car park belongs to or whether it is open to the public, so look for signs before you go in.",
       "photo": {
-        "url": "https://ancienttrees.app/photos/mdb_001-the-baobab-plane-of-penenden-heath.jpg",
-        "taken_month": 10,
-        "taken_month_basis": "the photograph's own date, kept by the app (2026-11-19)",
+        "url": "https://ancienttrees.app/photos/mdb_001-the-baobab-plane-of-penenden-heath-e7bef8af.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
         "width": 1200,
         "height": 1600,
+        "taken_month": 10,
         "source": "contributor",
         "contributor_user_id": "p_48178e92fdea8f66a594fb70",
-        "sighting_id": "0b0d29fa-bc94-48a7-8014-4d103452c16d",
-        "note": "Photographed by a reader and sent through the app (2026-11-15); a viewing pass approved it on 2026-11-15: a very thick multi-stemmed plane in daylight, a visitor at the foot for scale. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-        "season_seen": "green"
+        "sighting_id": "e7bef8af-60a5-46a9-98a5-4f6fdec6f2b8",
+        "note": "Photographed by a reader and sent through the app (2024-10-27); a viewing pass approved it on 2026-11-17: Sent for the Ankerwycke Yew but shows a London plane; GPS and frames are the Baobab Plane of Penenden Heath (mdb_001, 0 m), the reader's own tree. Main frame duplicates the lead already on the page, so the new trunk view (extra 1) goes in the strip. Species seen: plane: maple-like leaves, flaking patchwork bark on the limbs, burred swollen base. Fits the description: very thick knobbled plane splitting into stout stems in a raised ivy bed at a gravel car park.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "green",
+        "lead_since": {
+          "date": "2026-12-24",
+          "why": "the tree without people (Hidde, 2026-12-24)"
+        }
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
@@ -57,18 +60,20 @@
       "girth_cm": 700,
       "photos": [
         {
-          "url": "https://ancienttrees.app/photos/mdb_001-the-baobab-plane-of-penenden-heath-e7bef8af.jpg",
+          "url": "https://ancienttrees.app/photos/mdb_001-the-baobab-plane-of-penenden-heath.jpg",
+          "taken_month": 10,
+          "taken_month_basis": "the photograph's own date, kept by the app (2026-11-19)",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
           "attribution": null,
           "status": "approved",
           "width": 1200,
           "height": 1600,
-          "taken_month": 10,
           "source": "contributor",
           "contributor_user_id": "p_48178e92fdea8f66a594fb70",
-          "sighting_id": "e7bef8af-60a5-46a9-98a5-4f6fdec6f2b8",
-          "note": "Photographed by a reader and sent through the app (2024-10-27); a viewing pass approved it on 2026-11-17: Sent for the Ankerwycke Yew but shows a London plane; GPS and frames are the Baobab Plane of Penenden Heath (mdb_001, 0 m), the reader's own tree. Main frame duplicates the lead already on the page, so the new trunk view (extra 1) goes in the strip. Species seen: plane: maple-like leaves, flaking patchwork bark on the limbs, burred swollen base. Fits the description: very thick knobbled plane splitting into stout stems in a raised ivy bed at a gravel car park.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-          "season_seen": "green"
+          "sighting_id": "0b0d29fa-bc94-48a7-8014-4d103452c16d",
+          "note": "Photographed by a reader and sent through the app (2026-11-15); a viewing pass approved it on 2026-11-15: a very thick multi-stemmed plane in daylight, a visitor at the foot for scale. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "season_seen": "green",
+          "people_shown": true
         },
         {
           "url": "https://ancienttrees.app/photos/mdb_001-the-baobab-plane-of-penenden-heath-0b0d29fa-x1.jpg",

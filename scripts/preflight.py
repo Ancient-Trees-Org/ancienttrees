@@ -3897,9 +3897,11 @@ def check_photo_fields_reach_the_site():
     # people_subject: people posing are the subject; a stand-in lead only,
     # read by feed_publish.py to keep it off the feed (Hidde, 2026-12-10).
     # sign_subject: the same for a sign or plaque (Hidde, 2026-12-18).
+    # people_shown: somebody you notice stands in it; never leads over a photo
+    # of the tree without people, stays in the Feed (Hidde, 2026-12-24).
     bookkeeping = {"sighting_id", "held_reason", "caption", "commons_file",
                    "approved_by", "approved_on", "live_first_on", "permission", "taken_month_basis",
-                   "lead_since", "people_subject", "sign_subject"}
+                   "lead_since", "people_subject", "sign_subject", "people_shown"}
     seen = {}
     for path in sorted(glob.glob(os.path.join("data", "cities", "*.json"))):
         with open(path, encoding="utf-8") as fh:
@@ -3939,7 +3941,7 @@ def check_posed_people_never_lead_over_the_tree(cities_dir=None):
                 continue
             better = [i for i, x in enumerate(t.get("photos") or [], 1)
                       if x and x.get("url") and not x.get("people_subject")
-                      and not x.get("sign_subject") and is_unique(x)
+                      and not x.get("people_shown") and not x.get("sign_subject") and is_unique(x)
                       and x.get("status") in (None, "approved")]
             if better:
                 out.append(f"FAIL {slug}/{t.get('id')}: the lead shows {what} "

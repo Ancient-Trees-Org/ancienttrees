@@ -20,6 +20,11 @@
    "swept": "2026-12-18",
    "what": "a photograph taken over 1 km from our pin waits for a look",
    "found": "696 live photographs with a place of their own; 1 was another tree and came off, the rest were looked at and allowed below"
+  },
+  "no_people": {
+   "swept": "2026-12-24",
+   "what": "the lead shows the tree without people when such a photograph is on file (people_shown)",
+   "found": "487 trees with a gallery looked at: 15 leads changed, 8 waited because the trunk could not be matched, the rest had no other photograph of the tree without people"
   }
  },
  "allowed": [

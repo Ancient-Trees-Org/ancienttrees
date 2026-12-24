@@ -42,20 +42,39 @@
         "note": "OSM node 1784412563, agreeing within 22 m with cretanbeaches.com's point."
       },
       "photo": {
-        "url": "https://ancienttrees.app/photos/agy_001-the-plane-of-the-five-virgins.jpg",
-        "taken_month_basis": "plain green plane leaf, some dry litter on the ground, no clear season shown (season pass, 2026-11-19)",
+        "url": "https://ancienttrees.app/photos/agy_001-the-plane-of-the-five-virgins-extra2.jpg",
+        "taken_month_basis": "plain green plane leaf, dry leaves on the ground are not plain autumn colour, no season shown (season pass, 2026-11-19)",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
-        "width": 1200,
-        "height": 1600,
+        "width": 1600,
+        "height": 1200,
         "source": "contributor",
         "contributor_user_id": "p_8c9d4367614fc26d12dff403",
         "sighting_id": "tip-692",
-        "note": "Photographed by a reader and sent through the website; looked at 2026-11-15: the whole burred bole and the twisting limbs in leaf, daylight. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
-        "season_seen": "green"
+        "note": "The same reader's further photograph, looked at 2026-11-15. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "season_seen": "green",
+        "lead_since": {
+          "date": "2026-12-24",
+          "why": "the tree without people (Hidde, 2026-12-24)"
+        }
       },
       "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/agy_001-the-plane-of-the-five-virgins.jpg",
+          "taken_month_basis": "plain green plane leaf, some dry litter on the ground, no clear season shown (season pass, 2026-11-19)",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_8c9d4367614fc26d12dff403",
+          "sighting_id": "tip-692",
+          "note": "Photographed by a reader and sent through the website; looked at 2026-11-15: the whole burred bole and the twisting limbs in leaf, daylight. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+          "season_seen": "green",
+          "people_shown": true
+        },
         {
           "url": "https://ancienttrees.app/photos/agy_001-the-plane-of-the-five-virgins-extra1.jpg",
           "taken_month": 11,
@@ -69,20 +88,6 @@
           "contributor_user_id": "p_8c9d4367614fc26d12dff403",
           "sighting_id": "tip-692",
           "note": "The same reader's further photograph, looked at 2026-11-15. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
-        },
-        {
-          "url": "https://ancienttrees.app/photos/agy_001-the-plane-of-the-five-virgins-extra2.jpg",
-          "taken_month_basis": "plain green plane leaf, dry leaves on the ground are not plain autumn colour, no season shown (season pass, 2026-11-19)",
-          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
-          "attribution": null,
-          "status": "approved",
-          "width": 1600,
-          "height": 1200,
-          "source": "contributor",
-          "contributor_user_id": "p_8c9d4367614fc26d12dff403",
-          "sighting_id": "tip-692",
-          "note": "The same reader's further photograph, looked at 2026-11-15. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
-          "season_seen": "green"
         },
         {
           "url": "https://ancienttrees.app/photos/agy_001-the-plane-of-the-five-virgins-extra3.jpg",

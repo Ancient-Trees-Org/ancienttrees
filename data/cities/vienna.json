@@ -1219,7 +1219,8 @@
         "source": "contributor",
         "contributor_user_id": "p_a76ab43a2cae587ebaea6dd4",
         "sighting_id": "62bbe882-256c-412b-a83b-748fa76c2e40",
-        "note": "Photographed by a reader and sent through the app (2026-12-01); a viewing pass approved it on 2026-12-02: The same pine from the same spot with a visitor hugging the trunk, which shows its girth; joins the gallery behind the lead. Species seen: plated pine bark, long needles in tufts, umbrella crown of a black pine, orange tag on the trunk. Fits the description: the same single pine in the small fenced park, same buildings behind.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-12-01); a viewing pass approved it on 2026-12-02: The same pine from the same spot with a visitor hugging the trunk, which shows its girth; joins the gallery behind the lead. Species seen: plated pine bark, long needles in tufts, umbrella crown of a black pine, orange tag on the trunk. Fits the description: the same single pine in the small fenced park, same buildings behind.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "people_shown": true
       },
       "how_to_recognise": "You can recognise it by being an Austrian pine standing on open lawn in a small park of playgrounds and grass. It stands in Ebner-Eschenbach-Park on Klostergasse, about 850 metres from the Sternwartepark pair.",
       "photos": [
@@ -1234,7 +1235,8 @@
           "source": "contributor",
           "contributor_user_id": "p_a76ab43a2cae587ebaea6dd4",
           "sighting_id": "e20d79fe-7176-4753-947c-6dcd1fbf13af",
-          "note": "Photographed by a reader and sent through the app (2026-12-01); a viewing pass approved it on 2026-12-02: The whole black pine from beneath on a snowy day: straight plated trunk with the city's orange natural-monument tag, broad umbrella crown, park fence and street behind; the reader's GPS fix is 11 m from our pin. Species seen: deeply plated grey-brown pine bark, long dark needles in dense tufts, spreading umbrella-shaped crown of a black pine. Fits the description: a single big pine on open ground in a small park ringed by a low fence, school buildings and a street beyond.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "note": "Photographed by a reader and sent through the app (2026-12-01); a viewing pass approved it on 2026-12-02: The whole black pine from beneath on a snowy day: straight plated trunk with the city's orange natural-monument tag, broad umbrella crown, park fence and street behind; the reader's GPS fix is 11 m from our pin. Species seen: deeply plated grey-brown pine bark, long dark needles in dense tufts, spreading umbrella-shaped crown of a black pine. Fits the description: a single big pine on open ground in a small park ringed by a low fence, school buildings and a street beyond.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "people_shown": true
         }
       ]
     },

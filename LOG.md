@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-24 the lead photograph shows the tree, not people
+
+- **The yang na of Chiang Mai (cnx_001) opened with a woman in front of the trunk**; Hidde: "ik vind dat het platform om bomen moet gaan". It now leads with the whole tree. New rule for every photograph: `people_shown`, BRIEF_READER_JUDGE.md, DECISIONS.md, enforced in sightings_publish.py.
+- **All 487 trees with a gallery looked at**: 15 leads swapped (the blind look agreed on each): cnx_001, agy_001, arz_001, bms_001, gle_001, hkg_007, kyo_019, mdb_001, nwf_002, nyc_121, plm_001, rgs_001, rkm_001, yak_003, ybr_001.
+- **Eight keep a lead with people** because the blind look could not match the trunk: brn_002, kmm_001, kyo_006, lri_001, lon_014, muc_014, par_002, wfl_001. Do not repeat without a new photograph. The other flagged trees have no better photograph.
+- scripts/test_sightings.py fails two tests in TestSameTree, before this change too: the tests are older than the anchor rule.
+
 ## 2026-12-24 Japan press list, writers at big titles
 
 - **Six mails wait for Hidde's yes** in drafts/batches/press-jp-2026-12-24.json (private, on hold): five named writers and one magazine desk of a national daily. The text is the Japanese round he approved on 17 December. Not before 5 January (press pause).

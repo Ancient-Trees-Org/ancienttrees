@@ -833,17 +833,21 @@
       "access": "Free. It stands at the edge of Kyoto Gyoen, beside a paved path along the park's stone wall.",
       "transport": "Marutamachi Station (Kyoto Municipal Subway Karasuma Line), roughly 3 minute walk",
       "photo": {
-        "url": "https://ancienttrees.app/photos/kyo_019-the-twisted-muku-of-omiya-gate-kyoto-gyoen.jpg",
+        "url": "https://ancienttrees.app/photos/kyo_019-the-twisted-muku-of-omiya-gate-kyoto-gyoen-f17b77f9.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
-        "width": 1200,
+        "width": 1084,
         "height": 1600,
+        "taken_month": 4,
         "source": "contributor",
-        "contributor_user_id": "p_6312cf4c9007b0fcfae9011c",
-        "sighting_id": "84ebae36-c683-4d39-86ac-a7db33d70910",
-        "note": "Hidde's own photograph, sent through the app on 2026-09-11 while looking for kyo_016 (the Sudajii); it shows this tree instead. Looked at in session 2026-09-11: whole tree in frame, trunk and crown readable, daylight, in leaf. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-        "taken_month": 9
+        "contributor_user_id": "p_9f7b25dda38d08dabcad19bf",
+        "sighting_id": "f17b77f9-8fa0-4fe2-af81-b92804eb0d11",
+        "note": "Photographed by a reader and sent through the app (2026-04-22); a viewing pass approved it on 2026-11-27: The twisted muku itself, in spring leaf, shot across the road through a window: the pale grey trunk forks and twists up past the top of the stone wall with its roots over the kerb, as the recognition line says. Window streaks run over the frame, so it goes in the strip behind the current lead rather than replacing it. Species seen: pale grey smooth trunk shedding in strips, small fresh green simple leaves, broad spreading crown: consistent with muku. Fits the description: pale twisting trunk with a burl rising from the top of the park's stone wall, roots spilling onto the kerb, street lamp beside it on the road edge.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "lead_since": {
+          "date": "2026-12-24",
+          "why": "the tree without people (Hidde, 2026-12-24)"
+        }
       },
       "verify_notes": "Added 2026-09-11 on Hidde's own ruling after seeing it: 'voeg m maar gewoon toe ik vind hem vet'. The evidence for this trunk is his photograph alone. Species is our identification from bark and leaves in that photograph (muku; keyaki the alternative, less likely because the bark shows no orange patches). No register, measurement or age. The cited source (the Kyoto Gyoen office, Ministry of the Environment) documents the setting, the park's outer woodland with many giant muku, enoki and keyaki, not this tree. Pin is kyo_016's approximate gate-area coordinate: Hidde reports it stands at that spot on the park's edge. The app recorded our pin rather than his phone's fix (CollectSheet.swift records t.lat/t.lng for a listed tree), so there is no GPS for the photograph.",
       "curation_note": "species identified from a photograph; ask readers",
@@ -856,17 +860,18 @@
       },
       "photos": [
         {
-          "url": "https://ancienttrees.app/photos/kyo_019-the-twisted-muku-of-omiya-gate-kyoto-gyoen-f17b77f9.jpg",
+          "url": "https://ancienttrees.app/photos/kyo_019-the-twisted-muku-of-omiya-gate-kyoto-gyoen.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
           "attribution": null,
           "status": "approved",
-          "width": 1084,
+          "width": 1200,
           "height": 1600,
-          "taken_month": 4,
           "source": "contributor",
-          "contributor_user_id": "p_9f7b25dda38d08dabcad19bf",
-          "sighting_id": "f17b77f9-8fa0-4fe2-af81-b92804eb0d11",
-          "note": "Photographed by a reader and sent through the app (2026-04-22); a viewing pass approved it on 2026-11-27: The twisted muku itself, in spring leaf, shot across the road through a window: the pale grey trunk forks and twists up past the top of the stone wall with its roots over the kerb, as the recognition line says. Window streaks run over the frame, so it goes in the strip behind the current lead rather than replacing it. Species seen: pale grey smooth trunk shedding in strips, small fresh green simple leaves, broad spreading crown: consistent with muku. Fits the description: pale twisting trunk with a burl rising from the top of the park's stone wall, roots spilling onto the kerb, street lamp beside it on the road edge.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "contributor_user_id": "p_6312cf4c9007b0fcfae9011c",
+          "sighting_id": "84ebae36-c683-4d39-86ac-a7db33d70910",
+          "note": "Hidde's own photograph, sent through the app on 2026-09-11 while looking for kyo_016 (the Sudajii); it shows this tree instead. Looked at in session 2026-09-11: whole tree in frame, trunk and crown readable, daylight, in leaf. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "taken_month": 9,
+          "people_shown": true
         }
       ]
     },

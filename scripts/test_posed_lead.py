@@ -46,6 +46,15 @@ def main():
     assert len(run(city(sign, [tree]))) == 1, "a sign never leads over a tree photo (2026-12-18)"
     assert run(city(sign, [posed])) == [], "nothing on file shows the tree itself"
 
+    # The lead shows the tree without people (Hidde, 2026-12-24).
+    shown = dict(READER, url="u/e.jpg", sighting_id="e", people_shown=True)
+    assert run(city(posed, [shown])) == [], "a photo with somebody in it is no better lead"
+    assert feed_publish.shows_the_tree(shown), "somebody for scale stays in the Feed"
+    import sightings_publish as sp
+    assert sp.without_people(tree) and not sp.without_people(shown) and not sp.without_people({})
+    assert sp.PEOPLE_WORD.search("a visitor at its foot for scale")
+    assert not sp.PEOPLE_WORD.search("the whole tree, trunk and crown, in daylight")
+
     rows = feed_publish.collect(places=[("testville", city(tree, [posed]))], mine=set(), ok={})
     assert "a" not in rows and "b" in rows, rows.keys()
     rows = feed_publish.collect(places=[("testville", dict(city(posed, []), trees=[dict(

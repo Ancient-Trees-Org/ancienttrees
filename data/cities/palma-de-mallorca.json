@@ -56,21 +56,21 @@
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
-        "url": "https://ancienttrees.app/photos/plm_001-s-olivera-de-cort-513c935b.jpg",
+        "url": "https://ancienttrees.app/photos/plm_001-s-olivera-de-cort-3c756f92.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
-        "width": 1600,
-        "height": 1200,
-        "taken_month": 10,
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 11,
         "source": "contributor",
-        "contributor_user_id": "p_d0011595a0e9b807c2d7281e",
-        "sighting_id": "513c935b-b7e0-4b76-93c2-6a8223d8274b",
-        "note": "Photographed by a reader and sent through the app (2025-10-05); in the strip since 2026-11-15, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-        "live_first_on": "2026-11-15",
+        "contributor_user_id": "p_d5b6b02503ae50c0b89c742a",
+        "sighting_id": "3c756f92-fc89-4a76-a714-06e8a6361b0f",
+        "note": "Photographed by a reader and sent through the app (2024-11-08); in the strip since 2026-11-17, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "live_first_on": "2026-11-17",
         "lead_since": {
-          "date": "2026-12-03",
-          "why": "best-photo pass 2026-12-03: stock lead (viewed) has scaffolding and a yellow cherry picker beside the olive; 1 shows the twisted trunk and crown clean"
+          "date": "2026-12-24",
+          "why": "the tree without people (Hidde, 2026-12-24)"
         }
       },
       "best_time": {
@@ -89,18 +89,23 @@
       "height_m": 6,
       "photos": [
         {
-          "url": "https://ancienttrees.app/photos/plm_001-s-olivera-de-cort-3c756f92.jpg",
+          "url": "https://ancienttrees.app/photos/plm_001-s-olivera-de-cort-513c935b.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
           "attribution": null,
           "status": "approved",
-          "width": 1200,
-          "height": 1600,
-          "taken_month": 11,
+          "width": 1600,
+          "height": 1200,
+          "taken_month": 10,
           "source": "contributor",
-          "contributor_user_id": "p_d5b6b02503ae50c0b89c742a",
-          "sighting_id": "3c756f92-fc89-4a76-a714-06e8a6361b0f",
-          "note": "Photographed by a reader and sent through the app (2024-11-08); in the strip since 2026-11-17, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-          "live_first_on": "2026-11-17"
+          "contributor_user_id": "p_d0011595a0e9b807c2d7281e",
+          "sighting_id": "513c935b-b7e0-4b76-93c2-6a8223d8274b",
+          "note": "Photographed by a reader and sent through the app (2025-10-05); in the strip since 2026-11-15, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "live_first_on": "2026-11-15",
+          "lead_since": {
+            "date": "2026-12-03",
+            "why": "best-photo pass 2026-12-03: stock lead (viewed) has scaffolding and a yellow cherry picker beside the olive; 1 shows the twisted trunk and crown clean"
+          },
+          "people_shown": true
         },
         {
           "url": "https://ancienttrees.app/photos/plm_001-s-olivera-de-cort-513c935b-x1.jpg",
@@ -112,7 +117,8 @@
           "source": "contributor",
           "contributor_user_id": "p_d0011595a0e9b807c2d7281e",
           "sighting_id": "513c935b-b7e0-4b76-93c2-6a8223d8274b-extra-1",
-          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "people_shown": true
         },
         {
           "url": "https://ancienttrees.app/photos/plm_001-s-olivera-de-cort-513c935b-x2.jpg",
@@ -124,7 +130,8 @@
           "source": "contributor",
           "contributor_user_id": "p_d0011595a0e9b807c2d7281e",
           "sighting_id": "513c935b-b7e0-4b76-93c2-6a8223d8274b-extra-2",
-          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "people_shown": true
         }
       ]
     },

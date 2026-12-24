@@ -59,21 +59,39 @@
       "curation_status": "flagged",
       "verify_notes": "2026-11-22 reader judge: sent by a reader (2dbab77d-6bcf-46e9-aa36-00369790ac15, 2026-11-22, through the app). Photograph viewed: the whole oak from across the road, a massive grey trunk with a dark hollow at head height, three great stems and a crown of russet November leaves, a child at its foot for scale, daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Pedunculate Oak near Hamburg', species 'Pedunculate Oak', age '600-650 years', girth 750 cm. Every figure on the page that is not in verified_sources is stated as theirs.",
       "photo": {
-        "url": "https://ancienttrees.app/photos/bms_001-thousand-year-oak-of-barmstedt.jpg",
-        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "url": "https://ancienttrees.app/photos/bms_001-the-thousand-year-oak-of-barmstedt-2dbab77d-x2.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
         "width": 1200,
         "height": 1600,
         "source": "contributor",
         "contributor_user_id": "p_949f61179af58ceb312cf9dd",
-        "sighting_id": "2dbab77d-6bcf-46e9-aa36-00369790ac15",
-        "note": "Photographed by a reader and sent to Ancient Trees (2026-11-22, through the app); viewed and approved on 2026-11-22: the whole oak from across the road, a massive grey trunk with a dark hollow at head height, three great stems and a crown of russet November leaves, a child at its foot for scale, daylight, colour. Not an open licence: ask before reuse elsewhere.",
-        "taken_month": 11,
-        "taken_month_basis": "the photograph's own date",
-        "season_seen": "turning"
+        "sighting_id": "2dbab77d-6bcf-46e9-aa36-00369790ac15-extra-2",
+        "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+        "season_seen": "turning",
+        "lead_since": {
+          "date": "2026-12-24",
+          "why": "the tree without people (Hidde, 2026-12-24)"
+        }
       },
       "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/bms_001-thousand-year-oak-of-barmstedt.jpg",
+          "license": "Provided by a reader through Ancient Trees, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_949f61179af58ceb312cf9dd",
+          "sighting_id": "2dbab77d-6bcf-46e9-aa36-00369790ac15",
+          "note": "Photographed by a reader and sent to Ancient Trees (2026-11-22, through the app); viewed and approved on 2026-11-22: the whole oak from across the road, a massive grey trunk with a dark hollow at head height, three great stems and a crown of russet November leaves, a child at its foot for scale, daylight, colour. Not an open licence: ask before reuse elsewhere.",
+          "taken_month": 11,
+          "taken_month_basis": "the photograph's own date",
+          "season_seen": "turning",
+          "people_shown": true
+        },
         {
           "url": "https://ancienttrees.app/photos/bms_001-the-thousand-year-oak-of-barmstedt-2dbab77d-x1.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
@@ -85,19 +103,6 @@
           "contributor_user_id": "p_949f61179af58ceb312cf9dd",
           "sighting_id": "2dbab77d-6bcf-46e9-aa36-00369790ac15-extra-1",
           "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
-          "season_seen": "turning"
-        },
-        {
-          "url": "https://ancienttrees.app/photos/bms_001-the-thousand-year-oak-of-barmstedt-2dbab77d-x2.jpg",
-          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
-          "attribution": null,
-          "status": "approved",
-          "width": 1200,
-          "height": 1600,
-          "source": "contributor",
-          "contributor_user_id": "p_949f61179af58ceb312cf9dd",
-          "sighting_id": "2dbab77d-6bcf-46e9-aa36-00369790ac15-extra-2",
-          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
           "season_seen": "turning"
         },
         {

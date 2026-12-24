@@ -585,7 +585,8 @@
           "date": "2026-12-03",
           "why": "best-photo pass 2026-12-03: stock lead (viewed from Commons) looks straight up the trunk; 1 shows the plane whole, burred trunk and crown"
         },
-        "season_seen": "green"
+        "season_seen": "green",
+        "people_shown": true
       },
       "curation_status": "flagged",
       "notes": "Coordinates updated 2026-07-22 from the EXIF geotag on a CC BY 4.0 photo captioned 'Barney of Barn Elms' (Matt Brown, May 2026). A second independent source found 2026-07-26: Open Plaques records a Great Trees of London commemorative plaque for this exact tree ('the oldest in London... platanus x hispanica') at 51.47441, -0.23106, about 9 metres from the EXIF position, close enough to be the same tree. Location precision upgraded on that agreement. Story rewritten 2026-07-28 to reach the standard word count, grounded entirely in facts already established above, no new claims added.",
@@ -604,7 +605,8 @@
           "contributor_user_id": "p_e8dba228047f1ba460227fd8",
           "sighting_id": "9c93b205-3812-4c19-9040-a4efe3511170",
           "note": "Photographed by a reader and sent through the app (2026-09-12); a viewing pass approved it on 2026-11-17: Sent for the Gnarled Beech of Hampstead Heath but shows a giant burred London plane at Barn Elms; GPS 17 m from Barney the Plane (lon_008). Main frame duplicates the reader's photo already in the strip, so the new close trunk view (extra 1) joins it. Species seen: plane: palmate leaves, pale flaking upper bark, massive burred bole. Fits the description: huge burred plane in woodland edge at Barn Elms, the reader standing at its foot for scale.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-          "season_seen": "green"
+          "season_seen": "green",
+          "people_shown": true
         }
       ]
     },
@@ -757,7 +759,8 @@
         "source": "contributor",
         "contributor_user_id": "p_1930a537941dd45cebc49579",
         "sighting_id": "29c28107-0cee-412b-911e-62cb94a71313",
-        "note": "Photographed by a reader and sent through the app (2026-11-21); a viewing pass approved it on 2026-11-21: The whole elm from the pavement of Marylebone High Street, tall single trunk rising to a broad crown in yellowing autumn leaf, the Memorial Garden railings and hedge beside it; the low sun behind the trunk darkens it but the tree is plainly recognisable. First photograph of this tree. Species seen: elm: small toothed oval leaves turning yellow, dark ridged bark, tall straight bole branching into a high spreading crown. Fits the description: a very tall tree on the pavement of a busy shopping street beside a railed garden, leaning out over the walkway toward the road, as the recognition line says.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "note": "Photographed by a reader and sent through the app (2026-11-21); a viewing pass approved it on 2026-11-21: The whole elm from the pavement of Marylebone High Street, tall single trunk rising to a broad crown in yellowing autumn leaf, the Memorial Garden railings and hedge beside it; the low sun behind the trunk darkens it but the tree is plainly recognisable. First photograph of this tree. Species seen: elm: small toothed oval leaves turning yellow, dark ridged bark, tall straight bole branching into a high spreading crown. Fits the description: a very tall tree on the pavement of a busy shopping street beside a railed garden, leaning out over the walkway toward the road, as the recognition line says.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "people_shown": true
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
