@@ -344,8 +344,17 @@ def build(offline=False):
     rank = {"versturen": 0, "lijst": 0, "gedaan": 1, "archief": 2}
     out.sort(key=lambda r: (rank[r["status"]] == 2 and not r["waits"], -r["score"], -r["interest"]))
     lost = sum(len(v) for k, v in by.items() if k not in {r["id"] for r in out})
-    return {"markets": out, "organisations": organisations(), "first": pm.linkedin_first(), "phonesDay": ph_day, "lost": lost,
+    return {"markets": out, "organisations": organisations(), "byhand": byhand(), "first": pm.linkedin_first(), "phonesDay": ph_day, "lost": lost,
             "built": datetime.datetime.now().strftime("%Y-%m-%d %H:%M"), "quiet": quiet()}
+
+
+def byhand():
+    """Big names on sites that refuse our reading: Hidde opens those himself. One with `done` leaves the page."""
+    try:
+        with open(os.path.join(ROOT, "data", "outreach-press-byhand.json"), encoding="utf-8") as f:
+            return [p for p in json.load(f)["people"] if not p.get("done")]
+    except OSError:
+        return []
 
 
 def organisations():
