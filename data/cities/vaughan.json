@@ -1,0 +1,66 @@
+{
+  "city": "Vaughan",
+  "country": "Canada",
+  "status": "needs_curation",
+  "intro": "Maple is an old village that is now part of Vaughan, north of Toronto. Three sugar maples stand there in the grounds of St. Andrew's Presbyterian Church on Keele Street, said to have been planted for shade. They were about 150 years old when they were nominated for Ontario's heritage tree programme in 2019. The church is about a kilometre on foot from Maple GO station, so you can come up from Toronto by train.",
+  "meta_description": "Three old sugar maples beside St. Andrew's Presbyterian Church in Maple, Vaughan, north of Toronto.",
+  "question_meta": "Vaughan's three heritage sugar maples stand in the grounds of St. Andrew's Presbyterian Church in Maple, a short walk from Maple GO station.",
+  "question_answer": "Vaughan's remarkable trees are three sugar maples in the grounds of St. Andrew's Presbyterian Church, 9860 Keele Street in Maple. They were about 150 years old when they were nominated for Ontario's heritage tree programme in 2019.",
+  "question_context": "The church was built in 1862 in the Carpenter Gothic style. Reverend William Aitken was its minister from 1865 to 1880, and his son became Lord Beaverbrook, the publisher and politician. Local children and people learning English have been taught to tap the maples for their sap. The last record we have of the trees is from 2019, so a new photograph would help. Maple was a village of its own before it became part of the city of Vaughan. The three trees are said to have been planted to give shade in the church grounds, and they are easy to recognise because they stand together as a group of three. They stand beside Keele Street, and the church grounds are free to visit. Coming from Toronto, take the train to Maple GO and walk about a kilometre. If you take a picture of the trees today, add it in the app, so that the next visitor knows how they are doing.",
+  "faq": [
+    {
+      "q": "Where are the sugar maples of Vaughan?",
+      "a": "In the grounds of St. Andrew's Presbyterian Church, 9860 Keele Street, in the old village of Maple."
+    },
+    {
+      "q": "Can I get there by public transport?",
+      "a": "Yes. The church is about a kilometre on foot from Maple GO station."
+    },
+    {
+      "q": "How old are they?",
+      "a": "About 150 years when they were nominated in 2019, so over 150 years now."
+    }
+  ],
+  "hero_tree_id": "vgo_001",
+  "oldest_tree_id": "vgo_001",
+  "trees": [
+    {
+      "id": "vgo_001",
+      "name": "The St. Andrew's Church Sugar Maples",
+      "species": "Sugar Maple (Acer saccharum)",
+      "age_estimate": "over 150 years",
+      "age_min": 150,
+      "age_max": 170,
+      "location": {
+        "address": "St. Andrew's Presbyterian Church, 9860 Keele Street, Maple, Vaughan",
+        "latitude": 43.85076,
+        "longitude": -79.51195,
+        "neighbourhood": "Maple"
+      },
+      "location_site": {
+        "name": "St. Andrew's Presbyterian Church grounds",
+        "radius_m": 40
+      },
+      "story": "Local children and people learning English have been taught to tap these three sugar maples for their sap. The trees are said to have been planted for shade in the grounds of St. Andrew's Presbyterian Church, built in 1862 in the Carpenter Gothic style. They were about 150 years old when they were nominated for Ontario's heritage tree programme in 2019, which is also the last time they were documented. Reverend William Aitken was the minister here from 1865 to 1880. His son became Lord Beaverbrook, the publisher and politician.",
+      "how_to_recognise": "You can recognise them as a group of three sugar maples. They stand in the grounds of St. Andrew's Presbyterian Church, the Carpenter Gothic church at 9860 Keele Street in Maple.",
+      "verified_sources": [
+        "https://services5.arcgis.com/aGI9Mx1pvNKY7ehV/arcgis/rest/services/Heritage_Tree_Map_V2_WFL1/FeatureServer/2",
+        "https://nominatim.openstreetmap.org/search?q=St+Andrew%27s+Presbyterian+Church+Keele+Street+Vaughan&format=json"
+      ],
+      "official_register": {
+        "name": "Ontario Heritage Tree Program (HT-2019-239-251)",
+        "url": "https://services5.arcgis.com/aGI9Mx1pvNKY7ehV/arcgis/rest/services/Heritage_Tree_Map_V2_WFL1/FeatureServer/2/query?where=HT_Num+LIKE+%27%252019-239%25%27&outFields=*&f=html"
+      },
+      "access": "Free; church grounds beside Keele Street (register marks the trees public). About 1 km on foot from Maple GO station",
+      "location_precision": "approximate",
+      "verify_notes": "Register only. Three sugar maples, about 150 years old at nomination in 2019, on the grounds of St. Andrew's Presbyterian Church, a Carpenter Gothic church built in 1862. Lord Beaverbrook's father, Rev. William Aitken, was minister here 1865 to 1880. Said to have been planted for shade; now used to teach local children and English-as-a-second-language students to tap sap. ALIVE NOT PROVEN since 2019: no iNaturalist observation; Esri imagery shows full crowns on the church grounds (date not checked), individual trunks not identified. The register's own coordinate (43.8508,-79.5720) is about 5 km west, in a housing estate, and is wrong; pin is the OSM church. Earlier pass rejected on transit from that wrong point.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

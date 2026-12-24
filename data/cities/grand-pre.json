@@ -1,0 +1,65 @@
+{
+  "city": "Grand-Pré",
+  "country": "Canada",
+  "status": "needs_curation",
+  "intro": "Grand-Pré, on the Minas Basin side of Nova Scotia, was an Acadian village until its people were deported in 1755. The old willows at the national historic site are by tradition what they left behind. Some have trunks that lie down and sprout again, and one was measured at about 7.3 metres round. They grow on the northern edge of the site, near the memorial church. The grounds are open all year.",
+  "meta_description": "The old French willows of Grand-Pré, Nova Scotia, linked by tradition to the Acadians deported in 1755.",
+  "question_meta": "The old French willows of Grand-Pré, Nova Scotia, are by tradition the trees planted by the Acadians who were deported in 1755.",
+  "question_answer": "Grand-Pré's remarkable trees are the old French willows at the national historic site, by tradition planted by the Acadians before the deportation of 1755. No single trunk is proven to be an original planting. One of the big ones is about 7.3 metres round.",
+  "question_context": "Canada's register of historic places dates the willows to the beginning of the Acadian presence, and Acadian settlement here began in the 1680s. The trees are declining from a suspected blight. Acadia University took genetic material from ten of them and has grown more than 300 young trees from it. Acadia University has said that the willows were planted more than 400 years ago, but that is earlier than the village itself. What can be seen today is a group of very old, broken and leaning trees along the northern boundary of the historic site, close to the memorial church. Some trunks have fallen over and sprouted again where they lie. The easiest one to pick out has a short, hollow trunk, which a visitor measured in 2020 at about 7.3 metres round. The garden and the outdoor grounds can be visited all year, at any hour. The visitor centre is only open from May to the middle of October.",
+  "faq": [
+    {
+      "q": "Where are the willows of Grand-Pré?",
+      "a": "On the northern boundary of Grand-Pré National Historic Site, near the memorial church."
+    },
+    {
+      "q": "Did the Acadians really plant them?",
+      "a": "Tradition says so and the register of historic places agrees on the period, but no single trunk is proven to be an original planting."
+    },
+    {
+      "q": "When can I visit?",
+      "a": "The garden and grounds are open all year. The visitor centre is open from May to mid October."
+    }
+  ],
+  "hero_tree_id": "gpr_001",
+  "oldest_tree_id": "gpr_001",
+  "trees": [
+    {
+      "id": "gpr_001",
+      "name": "The Old French Willows of Grand-Pré",
+      "species": "Willow (Salix sp.)",
+      "age_estimate": "Acadian-era by tradition",
+      "age_min": 270,
+      "age_max": 340,
+      "girth_cm": 732,
+      "location": {
+        "address": "Grand-Pré National Historic Site, 2205 Grand Pré Road, Grand-Pré, Nova Scotia",
+        "latitude": 45.109063,
+        "longitude": -64.311236,
+        "neighbourhood": "Grand-Pré"
+      },
+      "story": "The Acadians were deported from Grand-Pré in 1755. By tradition, the old willows they planted stayed behind. Canada's register of historic places dates them to the beginning of the Acadian presence. Acadia University says they were planted over 400 years ago, but that cannot be right, because Acadian settlement here only began in the 1680s. Nor is any single trunk proven to be an original planting. One of the big trunks is about 7.3 metres round, as a visitor measured it in 2020. The willows are declining from a suspected blight, so the university took genetic material from ten of them and has grown more than 300 young trees.",
+      "how_to_recognise": "You can recognise the measured willow by its short, hollow trunk, about 7.3 metres round. The old willows grow on the northern boundary of the historic site, near the memorial church, and some have trunks that lie down and sprout again.",
+      "verified_sources": [
+        "https://www.historicplaces.ca/en/rep-reg/place-lieu.aspx?id=3435",
+        "https://kcirvingcentre.acadiau.ca/?p=1358",
+        "https://www.inaturalist.org/observations/68148078",
+        "https://parks.canada.ca/lhn-nhs/ns/grandpre/visit/heures-hours"
+      ],
+      "official_register": {
+        "name": "Canadian Register of Historic Places",
+        "url": "https://www.historicplaces.ca/en/rep-reg/place-lieu.aspx?id=3435"
+      },
+      "access": "Parks Canada: garden and exterior grounds open year round, 24/7; visitor centre seasonal (May to mid October)",
+      "location_precision": "confirmed",
+      "verify_notes": "Register lists, as a defining element of the site, old French willows present from the beginning of the Acadian presence, growing on the northern boundary near the memorial church. Acadia University (K.C. Irving Centre): planted by Acadian settlers, survived the 1755 deportation, Parks Canada treats them as cultural artifacts; declining from a suspected blight (Colletotrichum salicis, Valsa salicina), genetic material of ten trees kept in tissue culture, over 300 new plants grown. CONFLICT: Acadia says planted 'over 400 years ago', which is impossible (Acadian Grand-Pré dates from about 1680); age here is derived from 'before 1755'. Pin and girth are from iNaturalist 68148078 (2020-09-19, 4 m, moretrees): a huge hollow-limbed short trunk with a man beside it; observer gives circumference 7.32 m, diameter 2.33 m, and a height of 31.54 m (height doubtful, not used). That observer identifies it as weeping willow Salix x pendulina; not proven that this trunk is one of the original Acadian plantings. Ensemble: several old willows with trunks lying and re-sprouting. Willows observed on the site September 2025 (iNaturalist 315669630, 314857107); the big trunk itself last seen 2020.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

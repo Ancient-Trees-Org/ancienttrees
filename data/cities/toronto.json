@@ -552,6 +552,47 @@
         "attribution": null,
         "status": "missing"
       }
+    },
+    {
+      "id": "tro_013",
+      "name": "The Davenport Road Catalpa",
+      "species": "Northern Catalpa (Catalpa speciosa)",
+      "age_estimate": "roughly 140 years",
+      "age_min": 135,
+      "age_max": 145,
+      "location": {
+        "address": "1390 Davenport Road, Toronto (view from the sidewalk)",
+        "latitude": 43.67365,
+        "longitude": -79.43876,
+        "neighbourhood": "Regal Heights"
+      },
+      "story": "This catalpa was planted around 1887, when the land along Davenport Road was still the Bull family's farm. Bartholomew Bull, from Tipperary in Ireland, came here in 1818 and was the first settler of what is now Regal Heights. In 1830 he founded the Davenport Road Methodist Church, which began in his own house. The farm was sold and subdivided in the early 1900s, and the tree stayed. The road beside it is much older still. It was part of an Indigenous trail along the shoreline of ancient Lake Iroquois, from the Don River to the Humber. The tree stands at a house, so look at it from the sidewalk.",
+      "how_to_recognise": "You can recognise it by the thick leaning limb and, in June, the white flowers. It stands beside a utility pole near 1390 Davenport Road and has a 'Recognized Heritage Tree' plaque. View it from the sidewalk.",
+      "verified_sources": [
+        "https://services5.arcgis.com/aGI9Mx1pvNKY7ehV/arcgis/rest/services/Heritage_Tree_Map_V2_WFL1/FeatureServer/2",
+        "https://www.inaturalist.org/observations/123214516"
+      ],
+      "official_register": {
+        "name": "Ontario Heritage Tree Program (HT-2014-99-105)",
+        "url": "https://services5.arcgis.com/aGI9Mx1pvNKY7ehV/arcgis/rest/services/Heritage_Tree_Map_V2_WFL1/FeatureServer/2/query?where=HT_Num+LIKE+%27%252014-99%25%27&outFields=*&f=html"
+      },
+      "access": "View from the public sidewalk on Davenport Road only; do not enter the front gardens",
+      "best_time": {
+        "months": [
+          6
+        ],
+        "kind": "flowers",
+        "label": "June, when the catalpa is covered in white flowers"
+      },
+      "location_precision": "approximate",
+      "verify_notes": "Register only, plus one observer. Register (nominated 2014): northern catalpa more than 125 years old, planted around 1887 on the Bull family property; Bartholomew Bull from Tipperary was the area's first settler (arrived 1818) and founded the Davenport Road Methodist Church in 1830 in his house; Davenport Road follows an Indigenous trail along the old Lake Iroquois shoreline from the Don to the Humber. The farm was subdivided in the early 1900s. Register marks it 'Public' while the address is a house; treated as view-only. iNaturalist 123214516 (2022-06-24, CC BY-NC, mr_murtaugh): tree in full white bloom, thick leaning limb, a utility pole beside it, and a photo of the 'Recognized Heritage Tree HT-2014-99-105' plaque. No girth. Pin: large crown over the sidewalk seen in Esri World Imagery (leaf-off) between the register point and the iNaturalist fix; not proven to be the same trunk, hence approximate.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
     }
   ]
 }

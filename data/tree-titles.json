@@ -1823,10 +1823,10 @@
 "en": "The Arburacellu (the Bird Tree)",
 "nl": "De Arburacellu (de Vogelboom)",
 "de": "Der Arburacellu (der Vogelbaum)",
-"fr": "L'Arburacellu (l'arbre aux oiseaux)",
-"es": "El Arburacellu (el árbol de los pájaros)",
-"it": "L'Arburacellu (l'albero degli uccelli)",
-"pt": "O Arburacellu (a árvore dos pássaros)",
+"fr": "L'Arburacellu (l'arbre-oiseau)",
+"es": "El Arburacellu (el árbol pájaro)",
+"it": "L'Arburacellu (l'albero uccello)",
+"pt": "O Arburacellu (a árvore pássaro)",
 "ja": "Arburacellu（鳥の木）"
 },
 "arb_002": {
@@ -15079,6 +15079,16 @@
 "pt": "A Gerichtslinde de Erdmannrode",
 "ja": "ErdmannrodeのGerichtslinde"
 },
+"edt_001": {
+"en": "The Holowach Tree",
+"nl": "De Holowach-boom",
+"de": "Der Holowach-Baum",
+"fr": "L'arbre Holowach",
+"es": "El árbol Holowach",
+"it": "L'albero Holowach",
+"pt": "A árvore Holowach",
+"ja": "Holowachの木"
+},
 "edw_001": {
 "en": "The Major Oak",
 "nl": "De Major Oak",
@@ -18989,6 +18999,16 @@
 "pt": "O carvalho de fronteira da Laboratoriegatan",
 "ja": "Laboratoriegatanの境界のオーク"
 },
+"gpr_001": {
+"en": "The Old French Willows of Grand-Pré",
+"nl": "De oude Franse wilgen van Grand-Pré",
+"de": "Die alten französischen Weiden von Grand-Pré",
+"fr": "Les vieux saules français de Grand-Pré",
+"es": "Los viejos sauces franceses de Grand-Pré",
+"it": "I vecchi salici francesi di Grand-Pré",
+"pt": "Os velhos salgueiros franceses de Grand-Pré",
+"ja": "Grand-Préの古いフランスの柳"
+},
 "gra_001": {
 "en": "The Cypress of San Juan de la Cruz",
 "es": "El ciprés de San Juan de la Cruz",
@@ -20918,6 +20938,16 @@
 "it": "Il pino nodoso di Tullisaari",
 "pt": "O pinheiro nodoso de Tullisaari",
 "ja": "Tullisaariのこぶの松"
+},
+"hfx_001": {
+"en": "The Public Gardens Weeping Beech",
+"nl": "De treurbeuk van de Public Gardens",
+"de": "Die Hängebuche in den Public Gardens",
+"fr": "Le hêtre pleureur des Public Gardens",
+"es": "El haya llorona de los Public Gardens",
+"it": "Il faggio pendulo dei Public Gardens",
+"pt": "A faia-chorona dos Public Gardens",
+"ja": "Public Gardensのシダレブナ"
 },
 "hga_001": {
 "en": "Minamihanazawa no Hananoki",
@@ -34869,6 +34899,16 @@
 "pt": "Alte Tanzlinde von Neudrossenfeld",
 "ja": "Alte Tanzlinde von Neudrossenfeld"
 },
+"ndg_001": {
+"en": "The Whirlpool Point Limber Pine",
+"nl": "De buigzame den van Whirlpool Point",
+"de": "Die Nevada-Zirbelkiefer am Whirlpool Point",
+"fr": "Le pin flexible de Whirlpool Point",
+"es": "El pino flexible de Whirlpool Point",
+"it": "Il pino flessibile di Whirlpool Point",
+"pt": "O pinheiro-flexível de Whirlpool Point",
+"ja": "Whirlpool Pointのフレキシマツ"
+},
 "ndn_001": {
 "en": "Niedensteiner Tanzlinde",
 "nl": "Niedensteiner Tanzlinde",
@@ -34918,6 +34958,16 @@
 "it": "Baobá de Nísia Floresta",
 "pt": "Baobá de Nísia Floresta",
 "ja": "Baobá de Nísia Floresta"
+},
+"nfo_001": {
+"en": "The Lundy's Lane Copper Beech",
+"nl": "De bruine beuk van Lundy's Lane",
+"de": "Die Blutbuche an der Lundy's Lane",
+"fr": "Le hêtre pourpre de Lundy's Lane",
+"es": "El haya roja de Lundy's Lane",
+"it": "Il faggio rosso di Lundy's Lane",
+"pt": "A faia-púrpura de Lundy's Lane",
+"ja": "Lundy's Laneのムラサキブナ"
 },
 "nfw_001": {
 "en": "The Huff Creek Road White Pine",
@@ -35768,6 +35818,26 @@
 "it": "Il tiglio del villaggio di Nuenen",
 "pt": "A Dorpslinde de Nuenen",
 "ja": "NuenenのDorpslinde"
+},
+"nvc_001": {
+"en": "Grandpa Capilano",
+"nl": "Grandpa Capilano",
+"de": "Grandpa Capilano",
+"fr": "Grandpa Capilano",
+"es": "Grandpa Capilano",
+"it": "Grandpa Capilano",
+"pt": "Grandpa Capilano",
+"ja": "Grandpa Capilano"
+},
+"nvc_002": {
+"en": "The Big Cedar of Kennedy Falls Trail",
+"nl": "De grote reuzenlevensboom van de Kennedy Falls Trail",
+"de": "Der große Riesenlebensbaum am Kennedy Falls Trail",
+"fr": "Le grand thuya géant du Kennedy Falls Trail",
+"es": "La gran tuya gigante del Kennedy Falls Trail",
+"it": "La grande tuia gigante del Kennedy Falls Trail",
+"pt": "A grande tuia-gigante do Kennedy Falls Trail",
+"ja": "Kennedy Falls Trailの大きなベイスギ"
 },
 "nvj_001": {
 "en": "Olmo de Navajas",
@@ -41498,6 +41568,26 @@
 "it": "Abete di Red Creek",
 "pt": "O abeto-de-douglas de Red Creek",
 "ja": "Red Creek Fir"
+},
+"prv_003": {
+"en": "Harris Creek Spruce",
+"nl": "De sitkaspar van Harris Creek",
+"de": "Die Sitka-Fichte am Harris Creek",
+"fr": "L'épicéa de Sitka de Harris Creek",
+"es": "La pícea de Sitka de Harris Creek",
+"it": "L'abete di Sitka di Harris Creek",
+"pt": "A pícea-de-sitka de Harris Creek",
+"ja": "Harris Creekのシトカトウヒ"
+},
+"prv_004": {
+"en": "San Juan Spruce",
+"nl": "De sitkaspar van de San Juan River",
+"de": "Die Sitka-Fichte am San Juan River",
+"fr": "L'épicéa de Sitka de la San Juan River",
+"es": "La pícea de Sitka del San Juan River",
+"it": "L'abete di Sitka del San Juan River",
+"pt": "A pícea-de-sitka do San Juan River",
+"ja": "San Juan Riverのシトカトウヒ"
 },
 "prz_001": {
 "en": "Dąb Dunin",
@@ -51219,6 +51309,16 @@
 "pt": "O choupo-do-canadá do Sunnybrook Park",
 "ja": "Sunnybrook Parkのコットンウッド"
 },
+"tro_013": {
+"en": "The Davenport Road Catalpa",
+"nl": "De trompetboom van Davenport Road",
+"de": "Der Trompetenbaum an der Davenport Road",
+"fr": "Le catalpa de Davenport Road",
+"es": "La catalpa de Davenport Road",
+"it": "La catalpa di Davenport Road",
+"pt": "A catalpa da Davenport Road",
+"ja": "Davenport Roadのキササゲ"
+},
 "trs_001": {
 "en": "Trolleken (the Troll Oak of Trollskogen)",
 "nl": "Trolleken (de trolleik van het Trollskogen)",
@@ -52488,6 +52588,16 @@
 "it": "Leccio dei Cappuccini",
 "pt": "Azinheira dos capuchinhos",
 "ja": "カプチン会のセイヨウヒイラギガシ"
+},
+"vgo_001": {
+"en": "The St. Andrew's Church Sugar Maples",
+"nl": "De suikeresdoorns van St. Andrew's Church",
+"de": "Die Zuckerahorne an der St. Andrew's Church",
+"fr": "Les érables à sucre de St. Andrew's Church",
+"es": "Los arces de azúcar de St. Andrew's Church",
+"it": "Gli aceri da zucchero di St. Andrew's Church",
+"pt": "Os áceres-açucareiros da St. Andrew's Church",
+"ja": "St. Andrew's Churchのサトウカエデ"
 },
 "vgr_001": {
 "en": "The Great Larch of Arolla",

@@ -1,0 +1,67 @@
+{
+  "city": "Halifax",
+  "country": "Canada",
+  "status": "needs_curation",
+  "intro": "The Halifax Public Gardens keep a tree you can walk into. The branches of this weeping beech grow up, then out, then down to the ground, and under them it is quiet enough that people come to sing or play an instrument. The gardens' own audio tour says the tree is known for its acoustics and puts it at 130 to 160 years old. The gardens are free, with gate hours set by the city.",
+  "meta_description": "The weeping beech of the Halifax Public Gardens, where people come to sing under the branches.",
+  "question_meta": "The weeping beech of the Halifax Public Gardens is most likely 130 to 160 years old and known for its acoustics.",
+  "question_answer": "The remarkable tree of Halifax is the weeping beech in the Public Gardens, most likely between 130 and 160 years old according to the gardens' own audio tour. Its branches hang to the ground and hide the trunk, and the space underneath is known for its acoustics.",
+  "question_context": "The tree was grafted, and the scar is still there as a bulging ring around the middle of the trunk. Many names and initials have been carved into the bark over the years. Visitors have reported a barred owl asleep in the crown. In autumn the dark green leaves turn copper. From the outside you see a wide dome of leaves and no trunk at all. You have to step under the branches to find it, with two benches and a label at its foot. The crown is so dense that it keeps out much of the noise of the city, and that is why people come here to sing, to play an instrument or to read a book. The audio tour that the Public Gardens made about their trees stops here too. The gardens lie in the south end of Halifax, close to the centre, and they are free. The city decides when the gates open and close, so check the season before you go in winter.",
+  "faq": [
+    {
+      "q": "Where is the weeping beech in Halifax?",
+      "a": "In the Halifax Public Gardens. Look for a wide dome of branches that reaches the ground; a label stands at the trunk, between two benches."
+    },
+    {
+      "q": "How old is it?",
+      "a": "Most likely between 130 and 160 years, according to the gardens' audio tour."
+    },
+    {
+      "q": "Is it free to visit?",
+      "a": "Yes. The gardens are free, and the city sets the opening hours and the season."
+    }
+  ],
+  "hero_tree_id": "hfx_001",
+  "oldest_tree_id": "hfx_001",
+  "trees": [
+    {
+      "id": "hfx_001",
+      "name": "The Public Gardens Weeping Beech",
+      "species": "Weeping Beech (Fagus sylvatica 'Pendula')",
+      "age_estimate": "130 to 160 years",
+      "age_min": 130,
+      "age_max": 160,
+      "location": {
+        "address": "Halifax Public Gardens, Halifax, Nova Scotia",
+        "latitude": 44.643783,
+        "longitude": -63.581178,
+        "neighbourhood": "South End"
+      },
+      "story": "People come to this weeping beech to sing. The canopy is so dense that it keeps out the noise of the city, and the Public Gardens' own audio tour says it is known for its acoustics. Others bring an instrument or a book. The branches grow up, then out, then down to the ground, so you only see the trunk once you are underneath. It has a bulging ring around the middle, the scar from when the tree was grafted, and many carved names and initials. Visitors have even reported a barred owl asleep in the crown. The tour says the tree is most likely between 130 and 160 years old.",
+      "how_to_recognise": "You can recognise it by the wide dome of branches that hides the trunk. Underneath, a label reading 'weeping European beech' stands at the base of the trunk, between two benches.",
+      "verified_sources": [
+        "https://halifaxpublicgardens.ca/s/1_HPG_Weeping-Tree_Audio-2022_Final.pdf",
+        "https://www.inaturalist.org/observations/386647273",
+        "https://www.inaturalist.org/observations/224675002"
+      ],
+      "access": "Free public garden; gate hours and season set by the city",
+      "best_time": {
+        "months": [
+          10,
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "autumn, when the dark green leaves turn copper"
+      },
+      "location_precision": "confirmed",
+      "verify_notes": "One source: the Public Gardens' own weeping-tree audio tour (halifaxpublicgardens.ca, 2022). The large weeping European beech stands between two benches, labelled, 'most likely somewhere within the range of 130-160 years old'; a broad umbrella dome with twisting branches reaching toward the ground, trunk visible only from inside; visible graft scar as a bulging ring around the trunk; bark carved with initials and names; known for its acoustics, people sing or play instruments or read under it; leaves turn copper in fall (tour's wording). Alive: iNaturalist 386647273 (2026-07-30, weeping beech with a bench beneath, 4 m) and 224675002 (2024-06-23, 4 m), pin from these. That this cluster of observations is the toured tree rather than another weeping beech is inferred from the bench and the size; no girth.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+ "nl": {
+  "bc_001": "De sitkaspar van Harris Creek",
+  "bc_002": "De sitkaspar van de San Juan River",
+  "bc_005": "Grandpa Capilano",
+  "bc_006": "De grote reuzenlevensboom van de Kennedy Falls Trail",
+  "ea_001": "De bruine beuk van Lundy's Lane",
+  "ea_002": "De trompetboom van Davenport Road",
+  "ea_003": "De suikeresdoorns van St. Andrew's Church",
+  "ea_004": "De oude Franse wilgen van Grand-Pré",
+  "ea_005": "De treurbeuk van de Public Gardens",
+  "pr_001": "De Holowach-boom",
+  "pr_002": "De buigzame den van Whirlpool Point"
+ },
+ "de": {
+  "bc_001": "Die Sitka-Fichte am Harris Creek",
+  "bc_002": "Die Sitka-Fichte am San Juan River",
+  "bc_005": "Grandpa Capilano",
+  "bc_006": "Der große Riesenlebensbaum am Kennedy Falls Trail",
+  "ea_001": "Die Blutbuche an der Lundy's Lane",
+  "ea_002": "Der Trompetenbaum an der Davenport Road",
+  "ea_003": "Die Zuckerahorne an der St. Andrew's Church",
+  "ea_004": "Die alten französischen Weiden von Grand-Pré",
+  "ea_005": "Die Hängebuche in den Public Gardens",
+  "pr_001": "Der Holowach-Baum",
+  "pr_002": "Die Nevada-Zirbelkiefer am Whirlpool Point"
+ },
+ "fr": {
+  "bc_001": "L'épicéa de Sitka de Harris Creek",
+  "bc_002": "L'épicéa de Sitka de la San Juan River",
+  "bc_005": "Grandpa Capilano",
+  "bc_006": "Le grand thuya géant du Kennedy Falls Trail",
+  "ea_001": "Le hêtre pourpre de Lundy's Lane",
+  "ea_002": "Le catalpa de Davenport Road",
+  "ea_003": "Les érables à sucre de St. Andrew's Church",
+  "ea_004": "Les vieux saules français de Grand-Pré",
+  "ea_005": "Le hêtre pleureur des Public Gardens",
+  "pr_001": "L'arbre Holowach",
+  "pr_002": "Le pin flexible de Whirlpool Point"
+ },
+ "es": {
+  "bc_001": "La pícea de Sitka de Harris Creek",
+  "bc_002": "La pícea de Sitka del San Juan River",
+  "bc_005": "Grandpa Capilano",
+  "bc_006": "La gran tuya gigante del Kennedy Falls Trail",
+  "ea_001": "El haya roja de Lundy's Lane",
+  "ea_002": "La catalpa de Davenport Road",
+  "ea_003": "Los arces de azúcar de St. Andrew's Church",
+  "ea_004": "Los viejos sauces franceses de Grand-Pré",
+  "ea_005": "El haya llorona de los Public Gardens",
+  "pr_001": "El árbol Holowach",
+  "pr_002": "El pino flexible de Whirlpool Point"
+ },
+ "it": {
+  "bc_001": "L'abete di Sitka di Harris Creek",
+  "bc_002": "L'abete di Sitka del San Juan River",
+  "bc_005": "Grandpa Capilano",
+  "bc_006": "La grande tuia gigante del Kennedy Falls Trail",
+  "ea_001": "Il faggio rosso di Lundy's Lane",
+  "ea_002": "La catalpa di Davenport Road",
+  "ea_003": "Gli aceri da zucchero di St. Andrew's Church",
+  "ea_004": "I vecchi salici francesi di Grand-Pré",
+  "ea_005": "Il faggio pendulo dei Public Gardens",
+  "pr_001": "L'albero Holowach",
+  "pr_002": "Il pino flessibile di Whirlpool Point"
+ },
+ "pt": {
+  "bc_001": "A pícea-de-sitka de Harris Creek",
+  "bc_002": "A pícea-de-sitka do San Juan River",
+  "bc_005": "Grandpa Capilano",
+  "bc_006": "A grande tuia-gigante do Kennedy Falls Trail",
+  "ea_001": "A faia-púrpura de Lundy's Lane",
+  "ea_002": "A catalpa da Davenport Road",
+  "ea_003": "Os áceres-açucareiros da St. Andrew's Church",
+  "ea_004": "Os velhos salgueiros franceses de Grand-Pré",
+  "ea_005": "A faia-chorona dos Public Gardens",
+  "pr_001": "A árvore Holowach",
+  "pr_002": "O pinheiro-flexível de Whirlpool Point"
+ },
+ "ja": {
+  "bc_001": "Harris Creekのシトカトウヒ",
+  "bc_002": "San Juan Riverのシトカトウヒ",
+  "bc_005": "Grandpa Capilano",
+  "bc_006": "Kennedy Falls Trailの大きなベイスギ",
+  "ea_001": "Lundy's Laneのムラサキブナ",
+  "ea_002": "Davenport Roadのキササゲ",
+  "ea_003": "St. Andrew's Churchのサトウカエデ",
+  "ea_004": "Grand-Préの古いフランスの柳",
+  "ea_005": "Public Gardensのシダレブナ",
+  "pr_001": "Holowachの木",
+  "pr_002": "Whirlpool Pointのフレキシマツ"
+ }
+}

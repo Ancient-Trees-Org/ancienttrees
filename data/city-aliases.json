@@ -1987,6 +1987,14 @@
       "Edinburgo",
       "Edinborg"
     ],
+    "edmonton": [
+      "エドモントン",
+      "Edmontonas",
+      "Edmontona",
+      "Edmundopolis",
+      "Edmontono",
+      "Ēadhelmtūn"
+    ],
     "effeltrich": [
       "エッフェルトリヒ"
     ],
@@ -2608,6 +2616,14 @@
       "Lungsod ng Granada",
       "Qranada"
     ],
+    "grand-pre": [
+      "Kulturlandschaft Grand Pré",
+      "Lieu historique national de Grand-Pré",
+      "Paisaje cultural del Grand Pré",
+      "Paisagem de Grand-Pré",
+      "Lloc històric nacional del Grand-Pré",
+      "Grand-Pré National Historic Site"
+    ],
     "graz": [
       "グラーツ",
       "Štýrský Hradec",
@@ -2737,6 +2753,19 @@
       "Hainich Kok-ka Kong-hn̂g",
       "Hainich nasjonalpark",
       "Nacia Parko Hainich"
+    ],
+    "halifax": [
+      "ハリファックス",
+      "Halifaksas",
+      "Helifeksa",
+      "Halifaxia",
+      "Galifaks",
+      "Halafacs",
+      "Halhġefeaxe",
+      "Halifaks",
+      "Halifakso",
+      "Halifax Tē-khu Chhī",
+      "Munisipyo Rehiyonal han Halifax"
     ],
     "hallstatt": [
       "ハルシュタット",
@@ -4731,6 +4760,20 @@
       "Dinas Efrog Newydd",
       "New York-borg"
     ],
+    "niagara-falls": [
+      "Niagarawatervallen",
+      "Niagarafälle",
+      "Chutes du Niagara",
+      "Cataratas del Niágara",
+      "Cascate del Niagara",
+      "Cataratas do Niágara",
+      "ナイアガラの滝",
+      "Cascades del Niàgara",
+      "Niagaravandfaldene",
+      "Niagarafallen",
+      "Niagarafalla",
+      "Niagaran putoukset"
+    ],
     "nice": [
       "Nizza",
       "Niza",
@@ -4805,6 +4848,10 @@
     "north-berwick": [
       "Bearaig a Tuath",
       "North Berrick"
+    ],
+    "north-vancouver": [
+      "ノースバンクーバー",
+      "Vancouver Utara"
     ],
     "norwich": [
       "ノリッジ",
@@ -6953,6 +7000,10 @@
     "vassununga": [
       "Parque Estadual Vassununga"
     ],
+    "vaughan": [
+      "ヴォーン",
+      "Vonas"
+    ],
     "veliki-preslav": [
       "Weliki Preslaw",
       "Preslav",
@@ -7800,6 +7851,7 @@
     "eagle-wisconsin": "Eagle, Wisconsin",
     "ede": "Ede, Netherlands",
     "edinburgh": "Edinburgh",
+    "edmonton": "Edmonton",
     "edwinstowe": "Edwinstowe",
     "effeltrich": "Effeltrich",
     "eichigt": "Eichigt",
@@ -7896,6 +7948,7 @@
     "gottingen": "Göttingen",
     "gran-canaria": "Gran Canaria",
     "granada": "Granada",
+    "grand-pre": "Grand-Pré National Historic Site",
     "granit": "Granit, Bulgaria",
     "graz": "Graz",
     "grazalema": "Sierra de Grazalema Natural Park",
@@ -7916,6 +7969,7 @@
     "haarlem": "Haarlem",
     "haarlemmermeer": "Haarlemmermeer",
     "hainich-national-park": "Hainich National Park",
+    "halifax": "Halifax, Nova Scotia",
     "hallstatt": "Hallstatt",
     "hamburg": "Hamburg",
     "hampton-virginia": "Hampton, Virginia",
@@ -8262,6 +8316,7 @@
     "new-york": "New York City",
     "newlands-corner": "Newlands Corner",
     "ngahinapouri": "Ngāhinapōuri",
+    "niagara-falls": "Niagara Falls",
     "nice": "Nice",
     "nichinan-tottori": "Nichinan, Tottori",
     "nicorps": "Nicorps",
@@ -8273,6 +8328,7 @@
     "nisia-floresta": "Nísia Floresta",
     "norfolk-island": "Norfolk Island",
     "north-berwick": "North Berwick",
+    "north-vancouver": "North Vancouver (city)",
     "norwich": "Norwich",
     "noto": "Noto",
     "nottingham": "Nottingham",
@@ -8631,6 +8687,7 @@
     "vancouver-washington": "Vancouver, Washington",
     "varese": "Varese",
     "vassununga": "Vassununga State Park",
+    "vaughan": "Vaughan",
     "veliki-preslav": "Veliki Preslav",
     "velke-borove": "Veľké Borové",
     "velke-opatovice": "Velké Opatovice",
@@ -9057,6 +9114,7 @@
     "neba": "no article within 40 km, tried Neba (Neba, no coordinates, disambiguation page); Neba, Japan; search: Toyota, Aichi; search: New Japan Cup; search: List of villages in Japan",
     "newtown": "no article within 40 km, tried Newtown (Newtown, no coordinates, disambiguation page); Newtown, United Kingdom; search: Newtown; search: New York City; search: Racism in the United Kingdom",
     "nicolet-national-forest": "no article within 40 km, tried Nicolet National Forest (Chequamegon–Nicolet National Forest, no coordinates); Nicolet National Forest, United States; search: Chequamegon–Nicolet National Forest; search: List of national forests of the United States; search: Pisgah National Forest",
+    "nordegg": "no article within 40 km, tried Nordegg (Nordegg, 59 km away); Nordegg, Canada; search: Nordegg; search: Martin Nordegg; search: List of postal codes of Canada: T",
     "novo-selo": "no article within 40 km, tried Novo Selo (Novo Selo, no coordinates, disambiguation page); Novo Selo, Bulgaria (Novo Selo, Vidin Province, 240 km away); search: Novo Selo-Petrich; search: Novo Selo Municipality, Bulgaria; search: Vidin Province",
     "olympic-national-park": "no article within 40 km, tried Olympic National Park (Olympic National Park, 75 km away); Olympic National Park, United States; search: Park City, Utah; search: List of national parks of the United States; search: Olympic National Park",
     "ono": "no article within 40 km, tried Ono (Ono, no coordinates, disambiguation page); Ono, Japan (Ono, Hyōgo, 580 km away); search: Jiro Ono; search: Masanosuke Ono; search: Yoko Ono",

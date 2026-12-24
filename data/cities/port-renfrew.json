@@ -104,6 +104,76 @@
         "qid": "Q28455366",
         "views": 634
       }
+    },
+    {
+      "id": "prv_003",
+      "name": "Harris Creek Spruce",
+      "species": "Sitka Spruce (Picea sitchensis)",
+      "age_estimate": "not documented",
+      "girth_cm": 1005,
+      "height_m": 62,
+      "location": {
+        "address": "Pacific Marine Road, Harris Creek",
+        "latitude": 48.66035,
+        "longitude": -124.22572
+      },
+      "story": "The old forest around this Sitka spruce was logged more than a century ago, and the spruce was left standing. The Ancient Forest Alliance thinks its size may have saved it. It grows near the bed of Harris Creek, a 30-second walk from the Pacific Marine Road and about 20 kilometres from Port Renfrew. British Columbia's big tree registry measured it in 2022 at 62.4 metres tall and 3.2 metres through the trunk, while the Alliance puts the width at nearly four. The base flares out into the roots, which a fence protects from trampling, and many of the branches are covered in moss.",
+      "how_to_recognise": "You can recognise it by the fence around its flared base and the moss on its branches. It stands at the end of a short path from a small pullout on the Pacific Marine Road. The road signs are easy to miss.",
+      "verified_sources": [
+        "https://ancientforestalliance.org/ancient-forests/hiking-guides/old-growth-forest-hikes-port-renfrew/",
+        "https://en.wikipedia.org/wiki/Harris_Creek_Sitka_Spruce",
+        "https://www.openstreetmap.org/node/2373885423",
+        "https://www.inaturalist.org/observations/389183956",
+        "https://www.inaturalist.org/observations/337911350"
+      ],
+      "official_register": {
+        "name": "BC BigTree Registry (University of British Columbia)",
+        "url": "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/"
+      },
+      "access": "Free. Short flat path off the Pacific Marine Road, about 20 km from Port Renfrew towards Lake Cowichan; roadside pull-off.",
+      "location_precision": "confirmed",
+      "verify_notes": "Ancient Forest Alliance: about 4 m wide, over 60 m tall, moss-covered; the surrounding old forest was logged over a century ago and this one tree was spared; a 30-second walk off the road. Registry #566 (measured 2022-10-21): 3.20 m diameter, 62.4 m. Diameter conflict: AFA and Wikipedia say about 4 m, registry 3.2 m (girth uses registry). Wikipedia: fence protects the roots, path wheelchair accessible. Wikipedia's coordinate is wrong (about 2 km off); pin is the named OSM tree node, matching the registry and iNaturalist. Alive: observed 2026-08-05.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "prv_004",
+      "name": "San Juan Spruce",
+      "species": "Sitka Spruce (Picea sitchensis)",
+      "age_estimate": "not documented",
+      "girth_cm": 1165,
+      "location": {
+        "address": "San Juan Bridge Recreation Site, Bear Main",
+        "latitude": 48.58817,
+        "longitude": -124.18676
+      },
+      "story": "Until July 2016 this was the second largest Sitka spruce known in the world by volume, behind only the Queets Spruce in Washington. Then it lost much of its crown. Wikipedia blames a lightning strike and the Ancient Forest Alliance blames storms, but they agree that the tree is much smaller than it was. The Alliance calls it still half alive. The trunk was measured at 11.65 metres round in 1998, before the damage. It stands on the bank of the San Juan River among bigleaf maples draped in moss. The recreation site here has been deactivated, but the Alliance says walk-in access is still allowed. The logging road route has changed recently, so check its latest directions before you go.",
+      "how_to_recognise": "You can recognise it by the broken crown on a very thick trunk, 11.65 metres round when it was measured. It stands on the bank of the San Juan River, among bigleaf maples with moss-draped branches.",
+      "verified_sources": [
+        "https://ancientforestalliance.org/ancient-forests/hiking-guides/old-growth-forest-hikes-port-renfrew/",
+        "https://en.wikipedia.org/wiki/San_Juan_Spruce",
+        "https://www.openstreetmap.org/node/1782935053",
+        "https://www.inaturalist.org/observations/141925108"
+      ],
+      "official_register": {
+        "name": "BC BigTree Registry (University of British Columbia)",
+        "url": "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/"
+      },
+      "access": "Free. Walk in from the deactivated San Juan Bridge recreation site on logging roads, about 35 minutes from Port Renfrew. The driving route changed in 2026: check the Ancient Forest Alliance's latest directions.",
+      "location_precision": "confirmed",
+      "verify_notes": "Stands, but broken: lost much of its crown (Wikipedia: lightning strike, July 2016; AFA: storms), described by AFA as 'still half alive', a storm-battered giant. Formerly Canada's largest Sitka spruce and second in the world by volume. Diameter 3.6 to 3.71 m (registry #175, measured 1998; circumference 11.65 m). The 62.5 m height predates the break, so left out. Alive: area observation 2026 (lifecheck), Sitka spruce at the spot 2022-11 and 2024-06; no dated photo of the crown after 2024.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
     }
   ]
 }

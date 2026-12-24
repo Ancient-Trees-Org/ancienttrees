@@ -1,0 +1,142 @@
+[
+ {
+  "id": "ea_001",
+  "name": "The Lundy's Lane Copper Beech",
+  "species": "Copper Beech (Fagus sylvatica 'Atropunicea')",
+  "age_estimate": "planted in 1914",
+  "age_min": 112,
+  "age_max": 120,
+  "location": {
+   "address": "Drummond Hill Cemetery, 6110 Lundy's Lane, Niagara Falls, Ontario",
+   "latitude": 43.089056,
+   "longitude": -79.095402,
+   "neighbourhood": "Drummond Hill"
+  },
+  "place": "Niagara Falls",
+  "verified_sources": [
+   "https://www.historicplaces.ca/en/rep-reg/place-lieu.aspx?id=9753",
+   "https://commons.wikimedia.org/wiki/File:Copper_Beech_Tree-Drummond_Hill_Cemetery-Niagara_Falls-Ontario-HPC9753-20221016.jpg",
+   "https://www.inaturalist.org/observations/77794449"
+  ],
+  "official_register": {
+   "name": "Canadian Register of Historic Places",
+   "url": "https://www.historicplaces.ca/en/rep-reg/place-lieu.aspx?id=9753"
+  },
+  "access": "Free; public city cemetery (City of Niagara Falls), daytime",
+  "location_precision": "confirmed",
+  "curation_status": "ai_generated",
+  "verify_notes": "Planted in Drummond Hill Cemetery in 1914 to mark the centenary of the Battle of Lundy's Lane (War of 1812); designated by City of Niagara Falls under the Ontario Heritage Act (by-law 2003-136 per search summary, register page is the source for designation). Register: smooth grey 'elephant hide' bark, leaves light green to russet to bronze, rounded crown branching close to the ground, memorial to the soldiers killed. Laura Secord is buried in the same cemetery. Commons photo 2022-10-16 (CC BY-SA 4.0, Mhsheikholeslami) shows the living tree: huge short multi-limbed trunk, carved bark, a scar with decayed wood on one side, a 'Heritage Tree 1914 Copper Beech' plaque on a stone beside it, iron fence behind. iNaturalist 77794449 (2021-05-07, copper leaves, 6 m) and 286454485 (2021-09-29, carved trunk, 8 m). Pin set on the single dark purple crown visible in Esri World Imagery (capture date not checked)."
+ },
+ {
+  "id": "ea_002",
+  "name": "The Davenport Road Catalpa",
+  "species": "Northern Catalpa (Catalpa speciosa)",
+  "age_estimate": "roughly 140 years",
+  "age_min": 135,
+  "age_max": 145,
+  "location": {
+   "address": "1390 Davenport Road, Toronto (view from the sidewalk)",
+   "latitude": 43.67365,
+   "longitude": -79.43876,
+   "neighbourhood": "Regal Heights"
+  },
+  "place": "Toronto",
+  "verified_sources": [
+   "https://services5.arcgis.com/aGI9Mx1pvNKY7ehV/arcgis/rest/services/Heritage_Tree_Map_V2_WFL1/FeatureServer/2",
+   "https://www.inaturalist.org/observations/123214516"
+  ],
+  "official_register": {
+   "name": "Ontario Heritage Tree Program (HT-2014-99-105)",
+   "url": "https://services5.arcgis.com/aGI9Mx1pvNKY7ehV/arcgis/rest/services/Heritage_Tree_Map_V2_WFL1/FeatureServer/2/query?where=HT_Num+LIKE+%27%252014-99%25%27&outFields=*&f=html"
+  },
+  "access": "View from the public sidewalk on Davenport Road only; do not enter the front gardens",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "verify_notes": "Register only, plus one observer. Register (nominated 2014): northern catalpa more than 125 years old, planted around 1887 on the Bull family property; Bartholomew Bull from Tipperary was the area's first settler (arrived 1818) and founded the Davenport Road Methodist Church in 1830 in his house; Davenport Road follows an Indigenous trail along the old Lake Iroquois shoreline from the Don to the Humber. The farm was subdivided in the early 1900s. Register marks it 'Public' while the address is a house; treated as view-only. iNaturalist 123214516 (2022-06-24, CC BY-NC, mr_murtaugh): tree in full white bloom, thick leaning limb, a utility pole beside it, and a photo of the 'Recognized Heritage Tree HT-2014-99-105' plaque. No girth. Pin: large crown over the sidewalk seen in Esri World Imagery (leaf-off) between the register point and the iNaturalist fix; not proven to be the same trunk, hence approximate."
+ },
+ {
+  "id": "ea_003",
+  "name": "The St. Andrew's Church Sugar Maples",
+  "species": "Sugar Maple (Acer saccharum)",
+  "age_estimate": "over 150 years",
+  "age_min": 150,
+  "age_max": 170,
+  "location": {
+   "address": "St. Andrew's Presbyterian Church, 9860 Keele Street, Maple, Vaughan",
+   "latitude": 43.85076,
+   "longitude": -79.51195,
+   "neighbourhood": "Maple"
+  },
+  "place": "Vaughan",
+  "verified_sources": [
+   "https://services5.arcgis.com/aGI9Mx1pvNKY7ehV/arcgis/rest/services/Heritage_Tree_Map_V2_WFL1/FeatureServer/2",
+   "https://nominatim.openstreetmap.org/search?q=St+Andrew%27s+Presbyterian+Church+Keele+Street+Vaughan&format=json"
+  ],
+  "official_register": {
+   "name": "Ontario Heritage Tree Program (HT-2019-239-251)",
+   "url": "https://services5.arcgis.com/aGI9Mx1pvNKY7ehV/arcgis/rest/services/Heritage_Tree_Map_V2_WFL1/FeatureServer/2/query?where=HT_Num+LIKE+%27%252019-239%25%27&outFields=*&f=html"
+  },
+  "access": "Free; church grounds beside Keele Street (register marks the trees public). About 1 km on foot from Maple GO station",
+  "location_precision": "approximate",
+  "location_site": {
+   "name": "St. Andrew's Presbyterian Church grounds",
+   "radius_m": 40
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Register only. Three sugar maples, about 150 years old at nomination in 2019, on the grounds of St. Andrew's Presbyterian Church, a Carpenter Gothic church built in 1862. Lord Beaverbrook's father, Rev. William Aitken, was minister here 1865 to 1880. Said to have been planted for shade; now used to teach local children and English-as-a-second-language students to tap sap. ALIVE NOT PROVEN since 2019: no iNaturalist observation; Esri imagery shows full crowns on the church grounds (date not checked), individual trunks not identified. The register's own coordinate (43.8508,-79.5720) is about 5 km west, in a housing estate, and is wrong; pin is the OSM church. Earlier pass rejected on transit from that wrong point."
+ },
+ {
+  "id": "ea_004",
+  "name": "The Old French Willows of Grand-Pré",
+  "species": "Willow (Salix sp.)",
+  "age_estimate": "Acadian-era by tradition",
+  "age_min": 270,
+  "age_max": 340,
+  "girth_cm": 732,
+  "location": {
+   "address": "Grand-Pré National Historic Site, 2205 Grand Pré Road, Grand-Pré, Nova Scotia",
+   "latitude": 45.109063,
+   "longitude": -64.311236,
+   "neighbourhood": "Grand-Pré"
+  },
+  "place": "Grand-Pré",
+  "verified_sources": [
+   "https://www.historicplaces.ca/en/rep-reg/place-lieu.aspx?id=3435",
+   "https://kcirvingcentre.acadiau.ca/?p=1358",
+   "https://www.inaturalist.org/observations/68148078",
+   "https://parks.canada.ca/lhn-nhs/ns/grandpre/visit/heures-hours"
+  ],
+  "official_register": {
+   "name": "Canadian Register of Historic Places",
+   "url": "https://www.historicplaces.ca/en/rep-reg/place-lieu.aspx?id=3435"
+  },
+  "access": "Parks Canada: garden and exterior grounds open year round, 24/7; visitor centre seasonal (May to mid October)",
+  "location_precision": "confirmed",
+  "curation_status": "flagged",
+  "verify_notes": "Register lists, as a defining element of the site, old French willows present from the beginning of the Acadian presence, growing on the northern boundary near the memorial church. Acadia University (K.C. Irving Centre): planted by Acadian settlers, survived the 1755 deportation, Parks Canada treats them as cultural artifacts; declining from a suspected blight (Colletotrichum salicis, Valsa salicina), genetic material of ten trees kept in tissue culture, over 300 new plants grown. CONFLICT: Acadia says planted 'over 400 years ago', which is impossible (Acadian Grand-Pré dates from about 1680); age here is derived from 'before 1755'. Pin and girth are from iNaturalist 68148078 (2020-09-19, 4 m, moretrees): a huge hollow-limbed short trunk with a man beside it; observer gives circumference 7.32 m, diameter 2.33 m, and a height of 31.54 m (height doubtful, not used). That observer identifies it as weeping willow Salix x pendulina; not proven that this trunk is one of the original Acadian plantings. Ensemble: several old willows with trunks lying and re-sprouting. Willows observed on the site September 2025 (iNaturalist 315669630, 314857107); the big trunk itself last seen 2020."
+ },
+ {
+  "id": "ea_005",
+  "name": "The Public Gardens Weeping Beech",
+  "species": "Weeping European Beech (Fagus sylvatica 'Pendula')",
+  "age_estimate": "130 to 160 years",
+  "age_min": 130,
+  "age_max": 160,
+  "location": {
+   "address": "Halifax Public Gardens, Halifax, Nova Scotia",
+   "latitude": 44.643783,
+   "longitude": -63.581178,
+   "neighbourhood": "South End"
+  },
+  "place": "Halifax",
+  "verified_sources": [
+   "https://halifaxpublicgardens.ca/s/1_HPG_Weeping-Tree_Audio-2022_Final.pdf",
+   "https://www.inaturalist.org/observations/386647273",
+   "https://www.inaturalist.org/observations/224675002"
+  ],
+  "access": "Free public garden; gate hours and season set by the city",
+  "location_precision": "confirmed",
+  "curation_status": "flagged",
+  "verify_notes": "One source: the Public Gardens' own weeping-tree audio tour (halifaxpublicgardens.ca, 2022). The large weeping European beech stands between two benches, labelled, 'most likely somewhere within the range of 130-160 years old'; a broad umbrella dome with twisting branches reaching toward the ground, trunk visible only from inside; visible graft scar as a bulging ring around the trunk; bark carved with initials and names; known for its acoustics, people sing or play instruments or read under it; leaves turn copper in fall (tour's wording). Alive: iNaturalist 386647273 (2026-07-30, weeping beech with a bench beneath, 4 m) and 224675002 (2024-06-23, 4 m), pin from these. That this cluster of observations is the toured tree rather than another weeping beech is inferred from the bench and the size; no girth."
+ }
+]

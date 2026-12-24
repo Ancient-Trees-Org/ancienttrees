@@ -1,0 +1,60 @@
+{
+  "city": "Nordegg",
+  "country": "Canada",
+  "status": "needs_curation",
+  "intro": "West of Nordegg the David Thompson Highway follows the North Saskatchewan River into the Rockies, past Abraham Lake. At Whirlpool Point, a few hundred metres from the road, a limber pine grows straight out of the rock above the river. Its trunk is up to 4.7 metres round. The magazine Canada's History says it is impossible to know its age exactly, but counts it among the oldest trees in the country.",
+  "meta_description": "The Whirlpool Point limber pine west of Nordegg, Alberta, counted among the oldest trees in Canada.",
+  "question_meta": "The Whirlpool Point limber pine west of Nordegg, Alberta, is counted among the oldest trees in Canada, though its exact age is unknown.",
+  "question_answer": "The remarkable tree near Nordegg is the Whirlpool Point limber pine, beside the David Thompson Highway on the bank of the North Saskatchewan River. It is thought to be over 1,000 years old, and one estimate runs close to 3,000.",
+  "question_context": "In 1986 two researchers took a ten-centimetre core from the pine and counted 400 rings. The figure of nearly 3,000 years comes from extrapolating that short sample. The mapmaker David Thompson and his wife Charlotte Small came past here in the early 1800s, when, the magazine reckons, the tree looked almost the same as now. Whether it is one thousand or three thousand years old, nobody can say for certain, because a short core only shows the outer part of the trunk. What you can see for yourself is the shape: a massive, gnarled trunk that rises directly from the bare rock, with the river below and the mountains behind. From the pullout on Highway 11 it is a short walk on a footpath. This is a remote road, so fill up before you leave Nordegg. Stay off the roots and leave the wood alone, as a tree on bare rock has very little soil to live from.",
+  "faq": [
+    {
+      "q": "Where is the Whirlpool Point limber pine?",
+      "a": "On the bank of the North Saskatchewan River at Whirlpool Point, a short walk from a pullout on Highway 11, west of Nordegg."
+    },
+    {
+      "q": "How old is it?",
+      "a": "Nobody knows exactly. It is thought to be over 1,000 years old, and one estimate from a short core runs close to 3,000."
+    },
+    {
+      "q": "How do I recognise it?",
+      "a": "By the massive, gnarled trunk, up to 4.7 metres round, growing out of the rock."
+    }
+  ],
+  "hero_tree_id": "ndg_001",
+  "oldest_tree_id": "ndg_001",
+  "trees": [
+    {
+      "id": "ndg_001",
+      "name": "The Whirlpool Point Limber Pine",
+      "species": "Limber Pine (Pinus flexilis)",
+      "age_estimate": "over 1,000 years",
+      "age_min": 1000,
+      "age_max": 3000,
+      "girth_cm": 470,
+      "location": {
+        "address": "Whirlpool Point, David Thompson Highway (Highway 11), Clearwater County, Alberta, on the bank of the North Saskatchewan River above Abraham Lake",
+        "latitude": 52.00095,
+        "longitude": -116.46905,
+        "neighbourhood": "Kootenay Plains"
+      },
+      "story": "In 1986 two researchers took a ten-centimetre core from this limber pine and counted 400 rings in it. Extrapolating from that count gives an age close to 3,000 years, which is a long leap from a short sample. Canada's History says it is impossible to know exactly, but counts it among the oldest trees in the country. The pine grows out of the rock at Whirlpool Point, on the bank of the North Saskatchewan River, a few hundred metres from the David Thompson Highway. The magazine reckons it looked almost the same when Thompson, the mapmaker, and his wife Charlotte Small came past in the early 1800s.",
+      "how_to_recognise": "You can recognise it by the massive, gnarled trunk, up to 4.7 metres round, growing out of the rock. It stands at Whirlpool Point, on the bank of the North Saskatchewan River.",
+      "verified_sources": [
+        "https://canadashistory.ca/explore/environment/what-the-old-tree-has-seen",
+        "https://en.wikipedia.org/wiki/Pinus_flexilis",
+        "https://albertashistoricplaces.com/2012/05/24/the-burmis-tree-the-most-photographed-tree-in-alberta/"
+      ],
+      "access": "Free; short walk from a roadside pullout on Highway 11 (OpenStreetMap maps footpaths at Whirlpool Point)",
+      "location_precision": "approximate",
+      "verify_notes": "Canada's History (tree's-voice feature, states the tree is real): grows from rock at Whirlpool Point on the North Saskatchewan, a bit north of Banff National Park, one of Canada's oldest trees, exact age impossible to say, ring samples suggest it could be 3,000 years or older. Wikipedia (Pinus flexilis): one of the world's oldest living limber pines; maximum girth 185 inches (470 cm); 1986 core of 10 cm held 400 rings, extrapolated to close to 3,000 years (a long extrapolation, treat as weak). Alberta Historic Places blog: much older than the dead Burmis Tree. Age range is wide on purpose. Alive: iNaturalist 387066710 (2026-07-26, captioned 'The Grandmother Tree at Whirlpool Point'), also 231075079 (2024-07-19) and 184707392 (2023-09-16). Pin is the cluster of GPS-tagged limber pine photos from 2021, 2023 and 2024 at 52.00095,-116.46905; 184707392 shows a massive sprawling trunk there. That this is the very tree is inferred, hence approximate; the 'Grandmother Tree' photo was taken from about 75 m southwest. Photo leads: iNaturalist 184707392 (CC BY), 387066710 (no licence, do not use).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "city": "Niagara Falls",
+  "country": "Canada",
+  "status": "needs_curation",
+  "intro": "Drummond Hill Cemetery on Lundy's Lane stands on the general site of one of the hardest battles of the War of 1812. A copper beech grows among the graves there, planted in 1914 to mark a hundred years since the fighting of 25 July 1814. The City of Niagara Falls gave it heritage protection in 2003. The cemetery is public and free to walk into during the day, and in autumn the leaves turn a tawny bronze.",
+  "meta_description": "The Lundy's Lane copper beech in Niagara Falls, Ontario, planted in 1914 on the battlefield of 1814.",
+  "question_meta": "The Lundy's Lane copper beech in Niagara Falls, Ontario, was planted in 1914 to mark the centenary of the Battle of Lundy's Lane.",
+  "question_answer": "The remarkable tree of Niagara Falls is the Lundy's Lane copper beech in Drummond Hill Cemetery, planted in 1914 for the hundredth anniversary of the Battle of Lundy's Lane. It has a short, thick trunk with smooth grey bark, and a plaque on a stone beside it.",
+  "question_context": "The battle lasted six hours on 25 July 1814 and ended with the dark. Each side lost more than 800 men and both claimed victory. The beech is a memorial to the soldiers who were killed. Laura Secord, who alerted the British to a coming American attack in 1813, is buried in the same cemetery. A stone beside the tree carries a plaque that calls it a heritage tree and gives the year 1914. The city gave the beech formal heritage protection in 2003. The bark is smooth and grey, like the skin of an elephant, and the short trunk branches close to the ground. The colour changes through the year: the leaves open light green in spring, turn russet in summer and end as a tawny bronze in autumn, which is the best time to see it. The cemetery lies on Lundy's Lane in the Drummond Hill part of the city. It is public, and you can walk in for free during the day.",
+  "faq": [
+    {
+      "q": "Where is the copper beech of Niagara Falls?",
+      "a": "In Drummond Hill Cemetery, 6110 Lundy's Lane, beside a stone with a heritage tree plaque."
+    },
+    {
+      "q": "How old is it?",
+      "a": "It was planted in 1914, so it is a little over 110 years old."
+    },
+    {
+      "q": "When does it look its best?",
+      "a": "In autumn, when the russet leaves turn a tawny bronze. In spring they open light green."
+    }
+  ],
+  "hero_tree_id": "nfo_001",
+  "oldest_tree_id": "nfo_001",
+  "trees": [
+    {
+      "id": "nfo_001",
+      "name": "The Lundy's Lane Copper Beech",
+      "species": "Copper Beech (Fagus sylvatica 'Atropunicea')",
+      "age_estimate": "planted in 1914",
+      "age_min": 112,
+      "age_max": 120,
+      "location": {
+        "address": "Drummond Hill Cemetery, 6110 Lundy's Lane, Niagara Falls, Ontario",
+        "latitude": 43.089056,
+        "longitude": -79.095402,
+        "neighbourhood": "Drummond Hill"
+      },
+      "story": "This copper beech was planted in 1914 for the hundredth anniversary of the Battle of Lundy's Lane. The fighting on 25 July 1814 lasted six hours, until darkness ended it. Each side lost more than 800 men and both claimed victory. The tree stands on the general site of the battle, in Drummond Hill Cemetery, as a memorial to the soldiers who were killed. Laura Secord, who alerted the British to a coming American attack in 1813, is buried in the same cemetery. The leaves open light green, turn russet in summer and end the year a tawny bronze. The City of Niagara Falls gave the beech heritage protection in 2003.",
+      "how_to_recognise": "You can recognise it by the smooth grey bark, like elephant hide, on a short, thick trunk that branches close to the ground. It stands in Drummond Hill Cemetery beside a stone with a 'Heritage Tree 1914 Copper Beech' plaque.",
+      "verified_sources": [
+        "https://www.historicplaces.ca/en/rep-reg/place-lieu.aspx?id=9753",
+        "https://commons.wikimedia.org/wiki/File:Copper_Beech_Tree-Drummond_Hill_Cemetery-Niagara_Falls-Ontario-HPC9753-20221016.jpg",
+        "https://www.inaturalist.org/observations/77794449"
+      ],
+      "official_register": {
+        "name": "Canadian Register of Historic Places",
+        "url": "https://www.historicplaces.ca/en/rep-reg/place-lieu.aspx?id=9753"
+      },
+      "access": "Free; public city cemetery (City of Niagara Falls), daytime",
+      "best_time": {
+        "months": [
+          10,
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "autumn, when the russet leaves turn tawny bronze"
+      },
+      "location_precision": "confirmed",
+      "verify_notes": "Planted in Drummond Hill Cemetery in 1914 to mark the centenary of the Battle of Lundy's Lane (War of 1812); designated by City of Niagara Falls under the Ontario Heritage Act (by-law 2003-136 per search summary, register page is the source for designation). Register: smooth grey 'elephant hide' bark, leaves light green to russet to bronze, rounded crown branching close to the ground, memorial to the soldiers killed. Laura Secord is buried in the same cemetery. Commons photo 2022-10-16 (CC BY-SA 4.0, Mhsheikholeslami) shows the living tree: huge short multi-limbed trunk, carved bark, a scar with decayed wood on one side, a 'Heritage Tree 1914 Copper Beech' plaque on a stone beside it, iron fence behind. iNaturalist 77794449 (2021-05-07, copper leaves, 6 m) and 286454485 (2021-09-29, carved trunk, 8 m). Pin set on the single dark purple crown visible in Esri World Imagery (capture date not checked).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

@@ -257,7 +257,7 @@
     <string name="we_read_every_tip">Nous lisons chaque message.</string>
     <string name="done">OK</string>
     <string name="report_needs_account">Avec un compte, vous pouvez envoyer un arbre et suivre ce qu\'il devient.</string>
-    <string name="feedback_needs_account">Avec un compte, tu peux envoyer un avis et recevoir notre réponse.</string>
+    <string name="feedback_needs_account">Avec un compte, vous pouvez envoyer un avis et recevoir notre réponse.</string>
     <!-- /tree page -->
     <!-- snack -->
     <string name="snack_added">Ajouté à « À visiter »</string>

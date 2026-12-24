@@ -1,0 +1,89 @@
+{
+  "city": "North Vancouver",
+  "country": "Canada",
+  "status": "needs_curation",
+  "intro": "North Vancouver runs from the harbour up into the rainforest of the North Shore, and two of its giants stand beside trails there. Grandpa Capilano is a Douglas fir 2.4 metres through the trunk, on the Giant Fir Trail below Cleveland Dam. The big cedar on the Kennedy Falls Trail in Lynn Valley asks more of you: about an hour and a half on a rooty, muddy path. Both are free to visit.",
+  "meta_description": "Two rainforest giants in North Vancouver: Grandpa Capilano, a Douglas fir below Cleveland Dam, and the big cedar on the Kennedy Falls Trail.",
+  "question_meta": "North Vancouver's two mapped giants are Grandpa Capilano, a Douglas fir, and the big cedar of the Kennedy Falls Trail, said to be over 600 years old.",
+  "question_answer": "North Vancouver's oldest mapped tree is the big western red cedar on the Kennedy Falls Trail in Lynn Valley, said by the local tourism board to be over 600 years old and about four metres across. Grandpa Capilano, a Douglas fir in Capilano River Regional Park, is the easier one to reach.",
+  "question_context": "The forest around the cedar was logged, and the trail still follows overgrown logging roads through the Lynn Creek valley. The cedar has several gnarly upper trunks instead of one straight one, which is probably why the loggers left it. Grandpa Capilano, also known as Grandfather Capilano, grows beside the Giant Fir Trail in a park with several giant firs. No age is recorded for it. Destination Vancouver, the local tourism board, calls it the stand-out tree of the park. The two make very different outings. For the Douglas fir you walk a short way down from Cleveland Dam, just above the river, and the tree stands about five metres from the path. For the cedar you need proper shoes and at least three hours, because the path is rough and the way back is as long as the way in. If you have the time, go on past the cedar for another half an hour to Kennedy Falls. Both trails are free to walk.",
+  "faq": [
+    {
+      "q": "Which big tree in North Vancouver is easiest to visit?",
+      "a": "Grandpa Capilano. It stands about five metres from the Giant Fir Trail in Capilano River Regional Park, below Cleveland Dam."
+    },
+    {
+      "q": "How hard is the walk to the big cedar?",
+      "a": "It takes about an hour and a half one way on the Kennedy Falls Trail, which is rooty and muddy. Kennedy Falls is another 30 minutes further on."
+    },
+    {
+      "q": "How old are these trees?",
+      "a": "The cedar is said to be over 600 years old. For Grandpa Capilano we have found no recorded age."
+    }
+  ],
+  "hero_tree_id": "nvc_001",
+  "oldest_tree_id": "nvc_002",
+  "trees": [
+    {
+      "id": "nvc_001",
+      "name": "Grandpa Capilano",
+      "species": "Douglas Fir (Pseudotsuga menziesii)",
+      "age_estimate": "not documented",
+      "girth_cm": 754,
+      "location": {
+        "address": "Giant Fir Trail, Capilano River Regional Park",
+        "latitude": 49.35622,
+        "longitude": -123.11265
+      },
+      "story": "Grandpa Capilano is a Douglas fir 2.4 metres through the trunk. Destination Vancouver, the local tourism board, calls it the stand-out tree of Capilano River Regional Park, a rainforest with several giant firs. It grows beside the Giant Fir Trail, just downstream of Cleveland Dam, and is also known as Grandfather Capilano.",
+      "how_to_recognise": "You can recognise it by the trunk, 2.4 metres across. It stands about five metres from the Giant Fir Trail, below Cleveland Dam.",
+      "verified_sources": [
+        "https://www.destinationvancouver.com/inspirations/outdoors/where-to-see-big-trees-in-vancouver",
+        "https://www.inaturalist.org/observations/183804421",
+        "https://www.inaturalist.org/observations/340173131",
+        "https://www.inaturalist.org/observations/218277189"
+      ],
+      "access": "Free. Capilano River Regional Park (Metro Vancouver), on the Giant Fir Trail below Cleveland Dam.",
+      "location_precision": "confirmed",
+      "verify_notes": "One written source (Destination Vancouver tourism board): the stand-out tree of the park, a Douglas-fir 2.4 m in diameter on the Giant Fir Trail. Also called Grandfather Capilano (iNaturalist). An observer mentions a sign at the tree. Pin from iNaturalist fixes of 4 to 5 m accuracy, 5 m from the trail. Alive February 2026. No age or height documented for this tree. Not in the registry.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "nvc_002",
+      "name": "The Big Cedar of Kennedy Falls Trail",
+      "species": "Western Red Cedar (Thuja plicata)",
+      "age_estimate": "over 600 years",
+      "age_min": 600,
+      "girth_cm": 1257,
+      "location": {
+        "address": "Kennedy Falls Trail, Lynn Valley",
+        "latitude": 49.38398,
+        "longitude": -123.039
+      },
+      "story": "This cedar probably survived the loggers because it was the wrong shape. Instead of one big straight trunk it has several gnarly upper ones, and Destination Vancouver thinks that is why it was left when the rest of the forest was cut. The tourism board gives it a diameter of about four metres and says it is said to be over 600 years old. Reaching it takes about an hour and a half on a rooty, muddy trail that follows overgrown logging roads through the Lynn Creek valley. Kennedy Falls is another 30 minutes further on.",
+      "how_to_recognise": "You can recognise it by the several gnarly upper trunks rising from one base about four metres across. It stands on the Kennedy Falls Trail, about an hour and a half's hike in and 30 minutes before the falls.",
+      "verified_sources": [
+        "https://www.destinationvancouver.com/inspirations/outdoors/where-to-see-big-trees-in-vancouver",
+        "https://www.openstreetmap.org/node/7706169806",
+        "https://www.inaturalist.org/observations/217194613",
+        "https://www.inaturalist.org/observations/352297209"
+      ],
+      "access": "Free. Lynn Valley, Cedar Tree / Kennedy Falls Trail: rugged, rooty and muddy, about 1.5 hours' hike to the tree.",
+      "location_precision": "confirmed",
+      "verify_notes": "Destination Vancouver: said to be over 600 years old, about 4 m in diameter, probably spared by loggers because it splits into several gnarly upper trunks. OSM tree node 'Big Cedar' with note 'Over 600 years old'. Alive April 2026. Age is 'said to be'. One written source.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+[
+ {
+  "id": "pr_001",
+  "name": "The Holowach Tree",
+  "place": "Edmonton",
+  "species": "Horse Chestnut (Aesculus hippocastanum)",
+  "age_estimate": "about 100 years",
+  "age_min": 95,
+  "age_max": 115,
+  "location": {
+   "address": "Alley south of Jasper Avenue between 105 and 106 Street, Edmonton, Alberta",
+   "latitude": 53.540304,
+   "longitude": -113.5022826,
+   "neighbourhood": "Downtown"
+  },
+  "verified_sources": [
+   "https://dailyhive.com/edmonton/edmonton-historic-holowach-tree",
+   "https://www.uccab.ca/place/holowach-tree/",
+   "https://www.openstreetmap.org/node/5057350292"
+  ],
+  "access": "Free; stands in a public downtown back alley, fenced with wrought iron, with a bench",
+  "location_precision": "confirmed",
+  "curation_status": "ai_generated",
+  "verify_notes": "Horse chestnut, not native to Edmonton, planted around 1920 behind the laundry/shop and home of Sam Holowach, a Ukrainian immigrant, from seed brought from Vienna by his son Walter, who studied violin there and played in the Edmonton Symphony Orchestra (Daily Hive 2026-05-04, UCCAB, English Wikipedia Ambrose Holowach). Another son, Ambrose Holowach, became an MP and Alberta cabinet minister. Slated to be cut in 1998; citizens and businesses rallied and the City of Edmonton stepped in (Daily Hive). Daily Hive 2026-05-04 describes it as still standing, fenced, with a bench. Pin is OSM natural=tree node 5057350292 named Holowach Tree. OSM height tag 23.2 not used (unsourced). No open photo found (Commons geosearch 80 m: none of the tree)."
+ },
+ {
+  "id": "pr_002",
+  "name": "The Whirlpool Point Limber Pine",
+  "place": "Whirlpool Point, Highway 11, Alberta",
+  "species": "Limber Pine (Pinus flexilis)",
+  "age_estimate": "over 1,000 years",
+  "age_min": 1000,
+  "age_max": 3000,
+  "girth_cm": 470,
+  "location": {
+   "address": "Whirlpool Point, David Thompson Highway (Highway 11), Clearwater County, Alberta, on the bank of the North Saskatchewan River above Abraham Lake",
+   "latitude": 52.00095,
+   "longitude": -116.46905,
+   "neighbourhood": "Kootenay Plains"
+  },
+  "verified_sources": [
+   "https://canadashistory.ca/explore/environment/what-the-old-tree-has-seen",
+   "https://en.wikipedia.org/wiki/Pinus_flexilis",
+   "https://albertashistoricplaces.com/2012/05/24/the-burmis-tree-the-most-photographed-tree-in-alberta/"
+  ],
+  "access": "Free; short walk from a roadside pullout on Highway 11 (OpenStreetMap maps footpaths at Whirlpool Point)",
+  "location_precision": "approximate",
+  "curation_status": "ai_generated",
+  "verify_notes": "Canada's History (tree's-voice feature, states the tree is real): grows from rock at Whirlpool Point on the North Saskatchewan, a bit north of Banff National Park, one of Canada's oldest trees, exact age impossible to say, ring samples suggest it could be 3,000 years or older. Wikipedia (Pinus flexilis): one of the world's oldest living limber pines; maximum girth 185 inches (470 cm); 1986 core of 10 cm held 400 rings, extrapolated to close to 3,000 years (a long extrapolation, treat as weak). Alberta Historic Places blog: much older than the dead Burmis Tree. Age range is wide on purpose. Alive: iNaturalist 387066710 (2026-07-26, captioned 'The Grandmother Tree at Whirlpool Point'), also 231075079 (2024-07-19) and 184707392 (2023-09-16). Pin is the cluster of GPS-tagged limber pine photos from 2021, 2023 and 2024 at 52.00095,-116.46905; 184707392 shows a massive sprawling trunk there. That this is the very tree is inferred, hence approximate; the 'Grandmother Tree' photo was taken from about 75 m southwest. Photo leads: iNaturalist 184707392 (CC BY), 387066710 (no licence, do not use)."
+ },
+ {
+  "id": "pr_003",
+  "name": "Reader's Blue Spruce",
+  "place": "Calgary",
+  "species": "Colorado Blue Spruce (Picea pungens)",
+  "age_estimate": "over 100 years",
+  "age_min": 108,
+  "age_max": 125,
+  "location": {
+   "address": "Reader Rock Garden, Calgary, Alberta, on the corner of the main lawn by the house",
+   "latitude": 51.03006,
+   "longitude": -114.05635,
+   "neighbourhood": "Reader Rock Garden"
+  },
+  "verified_sources": [
+   "https://www.calgary.ca/parks/reader-rock-garden-walking-tour.html",
+   "https://www.calgary.ca/parks/reader-rock-garden.html"
+  ],
+  "access": "Free; public city park garden",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "verify_notes": "City of Calgary walking tour (ground's owner): a Colorado blue spruce on the corner of the lawn, planted in 1918, over 100 years old, considered exotic in Calgary then. It is in the garden built by William Reader, parks superintendent, credited by the city with over 800 acres of park space and tens of thousands of trees; do not state he planted this tree himself unless another source says so. Garden restored 2006, Provincial Historic Resource. Flagged: one owner source, and no dated observation of this particular spruce (city page current; iNaturalist has Picea pungens in the garden 2023-05-01, ids 158996741 and 158989110, not proven to be this tree). Pin is the OpenStreetMap garden centre, not the tree. To tell apart: blue spruce at the corner of the main lawn. No photo found."
+ }
+]
