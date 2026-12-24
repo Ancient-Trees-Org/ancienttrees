@@ -1238,7 +1238,12 @@ setTimeout(function(){
         for c in sorted(countries_dir.glob("*.html"))[:1]:
             if (DIST / c.name).exists():
                 sweep.append("/" + c.name)
-    es_tree = next((h for h in sorted(DIST.glob("es/*/*.html")) if "arbol-mas" not in h.name and h.name != "index.html"), None)
+    def _moved_stub(p):
+        # Since THE GOOGLE CUT (2026-12-24) a translated page is a one-line
+        # redirect stub; measuring it hangs the harness on its own redirect.
+        return 'http-equiv="refresh"' in p.read_text(encoding="utf-8", errors="ignore")[:2000]
+    es_tree = next((h for h in sorted(DIST.glob("es/*/*.html"))
+                    if "arbol-mas" not in h.name and h.name != "index.html" and not _moved_stub(h)), None)
     if es_tree:
         sweep.append("/" + str(es_tree.relative_to(DIST)))
     every = every_button_asks_or_does_nothing(chrome, base, sweep)
@@ -1281,7 +1286,7 @@ setTimeout(function(){
     translated = [(p, f"{p.split('/')[1]} {kind}")
                   for p, kind in (("/nl/amsterdam.html", "city"),
                                   ("/de/berlin/berlins-tallest-tree.html", "tree"))
-                  if (DIST / p.lstrip("/")).is_file()]
+                  if (DIST / p.lstrip("/")).is_file() and not _moved_stub(DIST / p.lstrip("/"))]
     for page, label in [(f"/{city.name}", "city page"),
                         ("/index.html", "homepage"),
                         ("/explore.html", "explore"),

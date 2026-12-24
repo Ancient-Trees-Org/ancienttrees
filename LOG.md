@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-24 night run (second attempt): smoke test fixed at the cause, nothing published
+
+- **Smoke test:** the last three runs died on the same Chrome timeout on /nl/amsterdam.html. Reproduced against the live site: that address is now a one-line redirect stub (THE GOOGLE CUT removed translations), and the fit check and the every-button sweep (which picks an `es/*/*.html` page) measured stubs, which hang on their own redirect. The page is fine; the test's picks were stale. smoke_test.py now skips moved stubs when choosing translated pages. Not yet proven green: the next push run is the check. If the `.ambassador-apply` or settings-heart lines still fail, they are separate.
+- **Shelf:** only 5 verified trees await a story (Canada, Taiwan, Wexford), under the six-candidate floor for a write pass; the one READY lead (Winnipeg cottonwood) has no source. No claims stood. Own research stays paused.
+- Resolved a LOG.md rebase conflict with the reader judge's entry, keeping both.
+
 ## 2026-12-24 reader judge: nothing to judge yet, one app tree still uploading
 
 - Nothing changed on the site. The one new row is submission 2997, an app tree sent at 12:30 UTC with a photo location near 52.94, 8.38 (Lower Saxony). It has no words, and neither its sighting nor its photograph is in the database yet; the intake ran again at 12:33 and found nothing new. Its `tip:2997` stub stays unjudged so no verdict is given blind. It is minutes old, so `--unjudged` does not name it yet; if the photograph arrives, the next poll judges it, and if not, `--unjudged` names it after 45 minutes.
