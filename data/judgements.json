@@ -346,6 +346,71 @@
    "agreed": null
   },
   {
+   "id": "sight:f5d538ff-6459-4272-9175-54aec2929306",
+   "seen": "2026-12-24",
+   "kind": "photo of a tree we map",
+   "tree": "The Fused Plane of the Champ de Mars",
+   "city": "Paris",
+   "species": "London Plane (Platanus x acerifolia)",
+   "photo": "out/sightings/f5d538ff-6459-4272-9175-54aec2929306.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 51,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about London Plane (Platanus x acerifolia)"
+   },
+   "verdict": "publish",
+   "reason": "The Fused Plane at the Eiffel Tower's west pillar, the tower's leg in frame, plane bark and seed balls; first photograph of par_061, now its lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:2b409ede-1352-4a86-866b-4a5eded68da7",
+   "seen": "2026-12-24",
+   "kind": "photo of a tree we map",
+   "tree": "The Lime of the Noorderplantsoen",
+   "city": "Hoorn",
+   "species": "Lime (Tilia sp.)",
+   "photo": "out/sightings/2b409ede-1352-4a86-866b-4a5eded68da7.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 49,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Lime (Tilia sp.)"
+   },
+   "verdict": "publish",
+   "reason": "Sent for the Wilhelmina lime but another trunk (concrete kerb, no jubilee fence, a fenced tree behind it); a big twisted old tree in the Noorderplantsoen, live as its own tree hoorn/hoo_014.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:2b409ede-1352-4a86-866b-4a5eded68da7",
+   "seen": "2026-12-24",
+   "kind": "a tree we do not map",
+   "tree": "",
+   "city": "Hoorn",
+   "species": null,
+   "photo": "p_e839dfb930b9c8b33556141e/2B409EDE-1352-4A86-866B-4A5EDED68DA7.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "A big old tree with a deeply furrowed twisting trunk in Hoorn's Noorderplantsoen, 49 m from the Wilhelmina lime it was sent for; live as hoorn/hoo_014, species left for readers to confirm.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:bc700c57-8ed5-4706-883a-f71390612a22",
    "seen": "2026-12-23",
    "kind": "a tree we do not map",

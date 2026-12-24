@@ -13441,6 +13441,24 @@
    "date": "2026-12-24",
    "tree_id": "lon_001",
    "reason": "wrong_tree: sent from our own UI-test account (mine, named Demo, the test phone's default point in Amsterdam) for the Totteridge Yew. The photograph shows a huge camphor on a grassy mound behind a wooden fence at a Japanese shrine, the same test picture as before, not a hollow propped yew. Test data"
+  },
+  "f5d538ff-6459-4272-9175-54aec2929306": {
+   "outcome": "published",
+   "date": "2026-12-24",
+   "tree_id": "par_061",
+   "city_slug": "paris",
+   "file": "par_061-the-fused-plane-of-the-champ-de-mars.jpg",
+   "reason": "A big bare plane behind the security fence at the west pillar of the Eiffel Tower, the tower's leg in frame at right; several stems rise from a low base, as the page says. First photograph this tree has. Species seen: bare winter crown with pale flaking patches on the upper limbs and seed balls hang",
+   "lat": 48.8573950063892,
+   "lon": 2.29316851124381,
+   "extras": 0,
+   "pin_checked": "2026-12-24"
+  },
+  "2b409ede-1352-4a86-866b-4a5eded68da7": {
+   "outcome": "published",
+   "date": "2026-12-24",
+   "tree_id": "hoo_012",
+   "reason": "Another tree than the Wilhelmina lime: this trunk stands in paving inside a square concrete kerb with no jubilee fence, while our lime is ringed by its fence in open ground; a low fenced enclosure shows in the background behind it, likely our lime. A large old tree with a deeply furrowed, twisted tr"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

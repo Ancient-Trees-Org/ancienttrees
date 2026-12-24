@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-24 reader judge: the Fused Plane gets its first photograph, a new tree in Hoorn
+
+- **Paris, par_061 The Fused Plane of the Champ de Mars**: a Paris ambassador's photograph from the Eiffel Tower's west pillar, the tower's leg in the frame and plane bark and seed balls in the crown, is now the page's first photograph (its lead). The base stands partly behind the security fence.
+- **Hoorn, new tree hoo_014 The Twisted Tree of the Noorderplantsoen**: sent as a photograph of the Wilhelmina lime (hoo_012), but it shows another trunk. This one stands in paving inside a concrete kerb with no jubilee fence, and a fenced tree shows behind it. It is a big old tree with a deeply furrowed, twisting trunk, 49 m from the lime, so it is live as its own tree with an approximate pin (an older app build, no fix kind). The species is left as "to be confirmed": the bark could be a sweet or horse chestnut, or an old lime. Hoorn's intro, meta, question texts and FAQ now count thirteen trees. Seven titles added. The congratulation mail waits for the deploy.
+- Nothing else waiting: no copyright notices, reports, note checks, edits or feedback. `reader_backlog.py --unjudged` was empty at the start and the end.
+
 ## 2026-12-24 the Google cut
 
 - Tree pages 4,967 to about 1,290, place pages to 107, translations and park pages off, one sitemap for Google (sitemap-recrawl.xml is gone). City pages show visitors' photographs and notes first (Contract C v1.30).

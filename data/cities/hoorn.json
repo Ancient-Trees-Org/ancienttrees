@@ -2,11 +2,11 @@
   "city": "Hoorn",
   "country": "Netherlands",
   "status": "needs_curation",
-  "intro": "Hoorn's oldest trees stand where its city walls used to. Nine registered trees grow in and around the Oosterplantsoen, the park that replaced the town's demolished fortifications: a copper beech that glows red every May, two silver maples, an elm that survived Dutch elm disease twice, and an unconfirmed plane. Three more stand apart: a storm-battered poplar in Wilhelminapark, a coronation lime opposite the station, and the last two of twenty elms on the artificial peninsula of Park Baadland. All twelve come from the national monumental tree register.",
-  "meta_description": "Twelve registered trees around Hoorn, from a copper beech that glows red in May to the last two of twenty elms on an old harbour peninsula.",
+  "intro": "Hoorn's oldest trees stand where its city walls used to. Nine registered trees grow in and around the Oosterplantsoen, the park that replaced the town's demolished fortifications: a copper beech that glows red every May, two silver maples, an elm that survived Dutch elm disease twice, and an unconfirmed plane. Four more stand apart: a storm-battered poplar in Wilhelminapark, a coronation lime and a big twisted tree a visitor sent us, both opposite the station, and the last two of twenty elms on the artificial peninsula of Park Baadland. Twelve of the thirteen come from the national monumental tree register.",
+  "meta_description": "Thirteen old trees around Hoorn, from a copper beech that glows red in May to the last two of twenty elms on an old harbour peninsula.",
   "question_answer": "Hoorn's oldest documented trees are a run of three, a copper beech, a London plane and a silver maple in the Oosterplantsoen, all dated by the national monumental tree register to between 1860 and 1870, roughly 160 years old.",
-  "question_meta": "A copper beech, a plane and a silver maple in the Oosterplantsoen, all planted around 1860 to 1870, are Hoorn's oldest documented trees. All 12.",
-  "question_context": "Every tree on this page comes from a single source, the Dutch national monumental tree register, which gives most of them only a ten year planting band rather than a precise year; exceptions are the horse chestnut opposite house 37, dated to an actual recorded year, 1901, and the lime in the Noorderplantsoen, planted in 1898 for Queen Wilhelmina's coronation. Nine of the twelve stand within a few hundred metres of the Oosterpoort, the town's one surviving medieval gate, on ground that was working fortification until the nineteenth century emptied the walls out and turned the space into the public walking park you can visit today. The other three stand in separate parks across town: Wilhelminapark, the Noorderplantsoen opposite the station, and the artificial peninsula of Park Baadland. One tree, a plane recorded near house 37, is entered only as a plane: the register gives no species, and neither the London plane nor its own parent, the oriental plane, can be ruled out from anything we have been able to find, so this page asks a visitor who can read the leaf shape to settle it and tell us which one it actually is.",
+  "question_meta": "A copper beech, a plane and a silver maple in the Oosterplantsoen, all planted around 1860 to 1870, are Hoorn's oldest documented trees. All 13.",
+  "question_context": "Twelve of the thirteen trees on this page come from a single source, the Dutch national monumental tree register, which gives most of them only a ten year planting band rather than a precise year; exceptions are the horse chestnut opposite house 37, dated to an actual recorded year, 1901, and the lime in the Noorderplantsoen, planted in 1898 for Queen Wilhelmina's coronation. Nine of the thirteen stand within a few hundred metres of the Oosterpoort, the town's one surviving medieval gate, on ground that was working fortification until the nineteenth century emptied the walls out and turned the space into the public walking park you can visit today. The other four stand in separate parks across town: Wilhelminapark, the Noorderplantsoen opposite the station, and the artificial peninsula of Park Baadland. One tree, a plane recorded near house 37, is entered only as a plane: the register gives no species, and neither the London plane nor its own parent, the oriental plane, can be ruled out from anything we have been able to find, so this page asks a visitor who can read the leaf shape to settle it and tell us which one it actually is.",
   "faq": [
     {
       "q": "What is the oldest tree in Hoorn?",
@@ -14,11 +14,11 @@
     },
     {
       "q": "Are Hoorn's remarkable trees free to visit?",
-      "a": "Yes, all twelve. Every one stands in a public park open at any time, free of charge: the Oosterplantsoen, Wilhelminapark, the Noorderplantsoen or Park Baadland."
+      "a": "Yes, all thirteen. Every one stands in a public park open at any time, free of charge: the Oosterplantsoen, Wilhelminapark, the Noorderplantsoen or Park Baadland."
     },
     {
       "q": "Why are so many of Hoorn's old trees in one small park?",
-      "a": "Most of them, nine of the twelve, because the Oosterplantsoen was made from the town's own demolished fortifications through the nineteenth century, and the walking park that replaced the walls is where most of the planting from that period survives. The other three stand in Wilhelminapark, the Noorderplantsoen and Park Baadland."
+      "a": "Most of them, nine of the thirteen, because the Oosterplantsoen was made from the town's own demolished fortifications through the nineteenth century, and the walking park that replaced the walls is where most of the planting from that period survives. The other four stand in Wilhelminapark, the Noorderplantsoen and Park Baadland."
     }
   ],
   "trees": [
@@ -467,6 +467,52 @@
       "official_register": {
         "name": "Landelijk Register Monumentale Bomen (Bomenstichting), no. 1682399",
         "url": null
+      }
+    },
+    {
+      "id": "hoo_014",
+      "name": "The Twisted Tree of the Noorderplantsoen",
+      "species": "Unknown species (broadleaf, to be confirmed)",
+      "location": {
+        "address": "Noorderplantsoen, opposite the railway station, Hoorn",
+        "latitude": 52.6443618257089,
+        "longitude": 5.05451702513271,
+        "neighbourhood": "Noorderplantsoen"
+      },
+      "how_to_recognise": "A lone broad tree standing in a square concrete kerb on the paving of the park, its thick trunk deeply furrowed and twisting, with long low limbs spreading wide and an old-style lamp post on either side.",
+      "access": "Free, public park, open daily.",
+      "verified_sources": [
+        "Landelijk Register Monumentale Bomen (Bomenstichting), entry nr 1683821 (the Wilhelmina lime nearby and the park's history)",
+        "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1683821&outFields=*&f=json"
+      ],
+      "story": "This big tree stands on the paving of the Noorderplantsoen, the park opposite Hoorn's railway station, about fifty metres from the lime planted for Queen Wilhelmina's coronation in 1898. The park itself was laid out on a filled-in part of the old city moat when the station opened in 1882.",
+      "found_by_reader": {
+        "sighting_id": "2b409ede-1352-4a86-866b-4a5eded68da7",
+        "date": "2026-12-24"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "2b409ede-1352-4a86-866b-4a5eded68da7",
+        "date": "2026-12-24",
+        "note": "The app sent this position with the photograph from an older build that does not say whether it is a fix; kept approximate."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-24 reader judge: sent by a reader through the app as a photograph of hoo_012, the Wilhelmina lime, but it shows another trunk: this one stands in paving inside a square concrete kerb with no jubilee fence, and a low fenced tree shows behind it. Photograph viewed: the whole bare tree from the park paving: a thick, deeply furrowed trunk twisting as it rises out of a square concrete kerb, long low limbs spreading wide, old-style lamp posts either side and the park lawn behind, overcast daylight, colour. Species not settled from the photograph (the spiral-furrowed bark could be sweet or horse chestnut, or an old lime): readers are asked. Published under the closed list for a reader's tree.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/hoo_014-twisted-tree-of-the-noorderplantsoen.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_e839dfb930b9c8b33556141e",
+        "sighting_id": "2b409ede-1352-4a86-866b-4a5eded68da7",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-24, through the app); viewed and approved on 2026-12-24: the whole bare tree from the park paving: a thick, deeply furrowed trunk twisting as it rises out of a square concrete kerb, long low limbs spreading wide, old-style lamp posts either side and the park lawn behind, overcast daylight, colour. Not an open licence: ask before reuse elsewhere."
       }
     }
   ]

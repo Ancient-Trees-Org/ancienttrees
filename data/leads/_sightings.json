@@ -23409,6 +23409,32 @@
    "seen": "2026-12-24",
    "judged": "2026-12-24",
    "published_as": "lubeck/lbk_001"
+  },
+  {
+   "sighting_id": "2b409ede-1352-4a86-866b-4a5eded68da7",
+   "user_id": "p_e839dfb930b9c8b33556141e",
+   "mine": false,
+   "name": "",
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 52.6443618257089,
+   "longitude": 5.05451702513271,
+   "near": "Hoorn",
+   "location_kind": null,
+   "photo": "p_e839dfb930b9c8b33556141e/2B409EDE-1352-4A86-866B-4A5EDED68DA7.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "nearest_published_m": 49,
+   "sent_for": "hoo_012",
+   "status": "published",
+   "why": "Photograph viewed 2026-12-24: the whole bare tree from the park paving: a thick, deeply furrowed trunk twisting as it rises out of a square concrete kerb, long low limbs spreading wide, old-style lamp posts either side and the park lawn behind, overcast daylight, colour. Another tree than hoo_012; live as hoorn/hoo_014 under the closed list.",
+   "seen": "2026-12-24",
+   "judged": "2026-12-24",
+   "published_as": "hoorn/hoo_014"
   }
  ]
 }
