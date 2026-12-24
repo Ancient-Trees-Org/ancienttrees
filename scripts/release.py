@@ -326,15 +326,6 @@ Before you submit it (RELEASE_CHECKLIST.md, "Every build"):
        him by name when you hand him the build; take it out once he has tried it.
   Anything off: escaped.py --add, and no submit.
   At submit: Version Release -> "Release update over 7-day period using phased release".""")
-    # Hidde, 2026-12-16: "onthou dat voor de volgende upload". The opener photo
-    # came off with 1.0.8; the panels still show the last tab as "My trees".
-    # Take this out once the new panels are up.
-    print("""
-Once the new version exists in App Store Connect, before submit:
-  NEW SCREENSHOTS: the store's panels still call the last tab "My trees"; in
-  the app it is "Profile". Make them again (scripts/appstore_frames.py), show
-  Hidde, then python3 scripts/asc_screenshots.py <framed-dir> --apply.
-  No opener photo: the map stays first.""")
     return 0
 
 

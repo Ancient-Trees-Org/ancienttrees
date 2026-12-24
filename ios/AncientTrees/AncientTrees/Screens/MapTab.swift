@@ -206,6 +206,9 @@ struct MapTab: View {
         }
     }
 
+    @State private var cardHeight: CGFloat = 0
+    @Environment(\.floatingBarDepth) private var barDepth
+
     private var visibleBox: Box {
         guard let r = mapRegion else {
             // No region yet: a small box around where we think we are, rather
@@ -633,6 +636,7 @@ struct MapTab: View {
                                     isOwn: mine(for: t) != nil,
                                     onOpen: { openPlace(t) },
                                     onClose: closePlace)
+                        .onGeometryChange(for: CGFloat.self) { $0.size.height } action: { cardHeight = $0 }
                 }
                 // Invisible on purpose: a marker for testTappingAPinOpensItsTree
                 // to wait on, so it stops sleeping and guessing at when the
@@ -642,6 +646,12 @@ struct MapTab: View {
                     // made a tapped tree's card hop once the map was still.
                     Color.clear.frame(width: 1, height: 1).accessibilityIdentifier("map-idle").padding(.top, -9)
                 }
+    }
+
+    /// How tall the tapped pin's card is, which the snackbar stands on.
+    private var snackLift: [Int: CGFloat] {
+        if selected != nil, !rise.covers { return [0: RootSnackLift.above(card: cardHeight, barDepth: barDepth, under: mapIdle ? 7 : 0)] }
+        return sheetHeight == .full ? [0: 70] : [:]
     }
 
     /// A tapped tree's page, from its card: a tap, or a swipe up on it.
@@ -813,7 +823,7 @@ struct MapTab: View {
             }
         }
         // The snackbar stands where the pill stood, 70 up (RootSnackLift).
-        .preference(key: RootSnackLift.self, value: sheetHeight == .full ? 70 : nil)
+        .preference(key: RootSnackLift.self, value: snackLift)
         .animation(.easeOut(duration: 0.2), value: navigator.snack == nil)
     }
 

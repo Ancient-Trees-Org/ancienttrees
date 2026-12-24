@@ -165,11 +165,39 @@ struct SnackLift: PreferenceKey {
 /// would land: the map tab's "Map" pill at the full list (Hidde, 2026-11-05:
 /// "added to want to visit is awkwardly placed here", then "should
 /// temporarily replace the map button"): the pill steps aside while the
-/// snackbar shows, and the snackbar takes its spot. Nil means the usual 92.
+/// snackbar shows, and the snackbar takes its spot. And a tapped pin's card,
+/// which the line covered with the bookmark that was just tapped (Hidde,
+/// 2026-12-24): it stands 8 above the card. Per tab, because every tab stays
+/// built and a pin left open on the map says nothing about My trees. No entry
+/// means the usual place above the tab bar.
 struct RootSnackLift: PreferenceKey {
-    static let defaultValue: CGFloat? = nil
-    static func reduce(value: inout CGFloat?, nextValue: () -> CGFloat?) {
-        if let n = nextValue() { value = max(value ?? 0, n) }
+    static let defaultValue: [Int: CGFloat] = [:]
+    static func reduce(value: inout [Int: CGFloat], nextValue: () -> [Int: CGFloat]) {
+        value.merge(nextValue()) { max($0, $1) }
+    }
+    /// The usual place: 8 above the tab bar.
+    static let aboveTabBar: CGFloat = 53
+    /// 16 above a pin's card, the margin at its sides (Hidde, 2026-12-24, on two
+    /// white blocks a point apart: "het voelt nog steeds net raar"). `card`
+    /// includes the 14 its shadow has on top (TreePlaceHeader); under it
+    /// lie TreePlaceBody's point, the `barDepth` + 8 a fitted sheet keeps clear
+    /// (BottomSheet), and `under`: what a screen's header draws below the card
+    /// (the map tab's idle marker, 7 as drawn). SnackOnCardWalk holds the 16 on
+    /// both maps.
+    static func above(card: CGFloat, barDepth: CGFloat, under: CGFloat = 0) -> CGFloat {
+        card - 14 + under + 1 + barDepth + 8 + 16
+    }
+}
+
+private struct SnackOverMapKey: EnvironmentKey { static let defaultValue = false }
+
+extension EnvironmentValues {
+    /// The snackbar stands on a pin's card, where the location button rests: the
+    /// button steps aside while it shows, one thing at a time as with the Map
+    /// pill (Hidde, 2026-12-24: it peeked out behind the line).
+    var snackOverMap: Bool {
+        get { self[SnackOverMapKey.self] }
+        set { self[SnackOverMapKey.self] = newValue }
     }
 }
 
@@ -218,6 +246,8 @@ struct SnackBar: View {
                 }
             }
             .padding(.leading, 16).padding(.trailing, 8)
+            // Two lines (German, large text) keep their air.
+            .padding(.vertical, 6)
             .frame(minHeight: 52)
             .background(Brand.surface, in: .rect(cornerRadius: 14))
             .overlay { RoundedRectangle(cornerRadius: 14).strokeBorder(Brand.hairline, lineWidth: 1) }

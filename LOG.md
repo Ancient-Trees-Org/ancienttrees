@@ -86,6 +86,16 @@ The Perth and Paris ambassadors were answered in their own threads with the stan
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-24 The snackbar stands above a pin's card; the live 1.0.8 looked at
+
+- Hidde's screenshot: "Added to Want to visit" lay over the card and the bookmark just tapped. Now 16 above the card, the location button gone while it shows, on iPhone and Android, map and profile map (`RootSnackLift` per tab; `pinCardHeight` on Android); two lines keep their air. SnackOnCardWalk on both, in the release check's other-walks.
+- The release check's ios-faults needs location refused on its simulator and never set it (RefusedWalk failed on a clean one); it does now.
+- Live 1.0.8 (52), before the next upload: 221 people, 377 opens, one crash, and that one is a freeze of 19 seconds with a trace (app_hang), not "no cause found": see data/crash-fixes.json. Rage taps: 47 on 19 phones, 18 of them one phone switching tabs; the rest scattered over the map. Nothing else open.
+- Few pins in Montreal and Nashville: not the spacing rule (40 to 24 points gives one or two more), the trees stand on top of each other (six round McGill, three on one cemetery point, five at Vanderbilt). Proposed to Hidde for later, picture first: a small count on the pin, a tap still opens the tree.
+- **1.0.9 stands in App Store Connect** (PREPARE_FOR_SUBMISSION, nothing submitted): What's new in nine locales (drafts/app-store-metadata-1.0.9.md) and six new panels, on Hidde's word. His corrections: numbers on the profile, the pin card open over a full map (Paris; Rome looked bare), sunny posts in the Feed. appstore_shots.py makes these scenes; its `-feed-trees=` needs a DEBUG hook in FeedPosts.swift that waits until after the upload, so the tested code stays what ships.
+- **"Pixels" on the store's web page**: panel 6 was a small photo blown up (now his own, of the Kofuji camphor). The rest is Apple's: it serves copies of at most 600 px wide.
+- FeedRefreshWalk failed once in the release check (Feed empty for 30 s on its first load), then passed 12 of 12 on two simulators, also under load. Cause not found.
+
 ## 2026-12-24 reader judge: one note check closed, nothing else waiting
 
 - Note check on Caesar of Calvert (cvq_001, flagged `given`): its age, seeding year and "oldest in the Ipswich area" are already on the page from Ipswich City Council's source; closed `holds`.

@@ -50,35 +50,40 @@ ORIGIN = "-at=52.3731,4.8922"
 #
 # So every subject here is now chosen and the reason is written down, because
 # the data moves under it: a tree can lose its photograph, a city can gain one.
+# A made-up reader, never a real name in an advert (Hidde, 2026-10-14).
+ALEX = ["-signed-in", "-as=Alex", "-followers=38", "-following=24"]
+PHOTO = ("https://caimvxiyrtifilimlkqw.supabase.co/storage/v1/object/public/photos/"
+         "rom_011-the-himalayan-cedar-of-the-german-institute-1200.jpg")
+
+SHARP = ROOT / "site/public/photos/fuk_018-the-camphor-of-kofuji-tenmangu.jpg"
+
 SHOTS = [
-    # HIS OWN CHOICES, 2026-08-29. He photographed the app on his real phone
-    # and sent seven frames back with "deze fotos heb ik gemaakt lijken me
-    # beter", and he was right about every one of them. What made them better
-    # was not the phone: it was the subjects. Cadiz and Lisbon instead of
-    # Amsterdam, because their trees are photographed and their pages open on
-    # pictures rather than on empty cards, and the sheet at card height so two
-    # trees are visible under the map instead of a list covering it.
-    ("1-map", ["-tab=0", "-sheet=card", "-at=41.8967,12.4822"], 9),
-    # The Ficus of Alameda Apodaca rather than S'Ozzastru, which he also chose
-    # and which is the better photograph: its page carries a ticket notice, and
-    # "you need a ticket" is the wrong promise on the second panel of a store
-    # listing. This one is free, outdoors, and the sea is behind it.
-    ("2-tree", ["-tab=0", "-open=tree:cad_001", "-at=36.5366,-6.3010"], 7),
-    # Barcelona, not Lisbon, since 2026-10-14: Lisbon's page names its
-    # ambassador, and a real person's name has no place in an advert (Hidde:
-    # "dont show a real name"). Barcelona has no ambassador and is photographed.
-    ("3-city", ["-tab=0", "-open=city:barcelona"], 8),
-    ("4-discover", ["-tab=1"], 6),
-    ("5-my-trees", ["-tab=2", "-signed-in", "-as=Alex",   # a made-up name, never a real one (2026-10-14)
-                   
-                    "-collected=cad_001,cad_002,cad_003",
-                    "-at=36.5366,-6.3010"], 7),
-    # The one panel that shows what a person DOES rather than what we hold, and
-    # the only one he had that I could not make: it was not in the list.
-    # The draft page you fill in after the photograph, not the camera sheet
-    # (Hidde, 2026-10-14): what adding a tree actually looks like.
-    ("6-add", ["-tab=1", "-signed-in", "-collect", "-collect-describe",
-               "-describe-photo=hero-1", "-at=33.5577,130.1953"], 8),
+    # 1.0.9 (2026-12-24): the scenes the store shows, which had drifted from this
+    # list. Pick trees that HAVE a photograph and look at every panel: "At their
+    # best now" is empty in Rome, Sydney and Tokyo in December, not in Lisbon.
+    # The pin card open, over a full map: Rome round its cedar looked bare (Hidde,
+    # 2026-12-24).
+    ("1-map", ["-tab=0", "-select=par_005", "-at=48.8790,2.3089"], 14),
+    # Signed out: a made-up session cannot load the notes, and the page says so.
+    ("2-tree", ["-tab=0", "-open=tree:rom_011", "-at=41.8890,12.4700"], 14),
+    ("5-my-trees", ["-tab=2", *ALEX, "-country=GB", "-avatar=" + PHOTO,
+                    # The numbers row (Hidde, 2026-12-24: "het profiel heeft geen
+                    # stats"): a made-up reader has none on the server. The demo
+                    # says 9 collected, so nine trees stand here.
+                    "-people-demo", "-rich-demo",
+                    "-collected=rom_010,rom_015,rom_006,rom_018,rom_008,rom_003,rom_005,rom_001,rom_011",
+                    "-at=41.8890,12.4700"], 28),
+    ("4-discover", ["-tab=1", *ALEX, "-at=38.7169,-9.1399"], 14),
+    # The Feed, with green and sunny posts chosen by hand (Hidde, 2026-12-24:
+    # "iets zonnigere ... minder winter"). Choose anew: the posts must be among
+    # the last 144.
+    ("3-city", ["-tab=4", *ALEX, "-at=41.8890,12.4700",
+                "-feed-trees=tao_001,syd_019,ehi_001,mel_028,per_007,mhl_001"], 22),
+    # On a fresh install: the demo trees outlive a launch. The photograph is
+    # Hidde's own of a camphor by a shrine (SHARP below): the bundled hero-1 is a
+    # small file blown up, and the store's web page showed it blurred.
+    ("6-add", ["-tab=2", *ALEX, "-mine-demo", "-mine-photo=hero-1",
+               "-open=mine:00000000-0000-0000-0000-0000000000a1", "-at=33.5577,130.1953"], 14),
 ]
 
 
@@ -119,7 +124,13 @@ def main():
         appsweep.build(dd)
     if not app.exists():
         sys.exit(f"no built app at {app}; run without --no-build")
+    sh("xcrun", "simctl", "uninstall", udid, BUNDLE, check=False)
     sh("xcrun", "simctl", "install", udid, str(app))
+    inside = pathlib.Path(sh("xcrun", "simctl", "get_app_container", udid, BUNDLE, "app").stdout.strip())
+    for hero in inside.rglob("hero-1.jpg"):   # the simulator's copy, never ours
+        hero.write_bytes(SHARP.read_bytes())
+    sh("xcrun", "simctl", "status_bar", udid, "override", "--time", "09:41",
+       "--batteryState", "discharging", "--batteryLevel", "100", "--cellularBars", "4", "--wifiBars", "3")
 
     out = pathlib.Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
@@ -135,7 +146,8 @@ def main():
         # appended after the default and never read. A shot that names a place
         # gets that place and no default at all.
         origin = [] if any(a.startswith("-at=") for a in extra) else [ORIGIN]
-        sh("xcrun", "simctl", "launch", udid, BUNDLE, *origin, "-reset-blocks", "-no-wall", *extra)
+        sh("xcrun", "simctl", "launch", udid, BUNDLE, *origin, "-reset-blocks", "-reset-collection", "-no-wall",
+           "-no-cover", "-no-location-ask", "-no-nudge", "-no-review-prompt", "-demo-names", *extra)
         time.sleep(wait)
         f = out / f"{name}.png"
         sh("xcrun", "simctl", "io", udid, "screenshot", str(f))

@@ -787,6 +787,15 @@
    "android": "the same as the iPhone",
    "status": "open",
    "owed": "ios and android: the Latin instead of the English where we hold no name in the language, as the website does since 2026-12-21"
+  },
+  {
+   "what": "The Want to visit message stands 16 above a chosen pin's card, and the location button steps aside meanwhile",
+   "since": "2026-12-24",
+   "web": "on a phone .at-snack stands at a fixed 96 from the foot, .pin-card at 16: read in style.css, so it probably lies over the card; not looked at",
+   "ios": "RootSnackLift.above (SaveHeart.swift), on the map and the profile's map",
+   "android": "snackLiftAbove (SnackBar.kt), the same two maps",
+   "status": "open",
+   "owed": "web: the message above the pin card on a phone"
   }
  ]
 }

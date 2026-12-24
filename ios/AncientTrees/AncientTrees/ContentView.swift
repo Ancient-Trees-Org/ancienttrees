@@ -35,7 +35,7 @@ struct ContentView: View {
     @State private var showingCover = !ProcessInfo.processInfo.arguments.contains("-no-cover")
     /// The height of a pushed page's docked bar, which the snackbar sits on.
     @State private var snackLift: CGFloat?
-    @State private var rootSnackLift: CGFloat?
+    @State private var rootSnackLift: [Int: CGFloat] = [:]
     /// Reporting and blocking, which the social half cannot ship without.
     @State fileprivate var moderation = Moderation()
     /// What this account has already said about a tree, read from the account
@@ -749,13 +749,12 @@ struct ContentView: View {
         .onPreferenceChange(SnackLift.self) { snackLift = $0 }
         .onPreferenceChange(RootSnackLift.self) { rootSnackLift = $0 }
         .overlay(alignment: .bottom) {
-            // The map tab's root only: another tab's root has nothing floating.
             SnackBar(lift: path(tab).wrappedValue.isEmpty
                      // 8 above the floating tab bar, whose top stands 45 above
                      // the safe area (measured 2026-11-30; 92 was from before
                      // the wider bar and left the line 48 up, Hidde: "seems
                      // placed weird"). Material 3: just above the navigation.
-                     ? ((tab == 0 ? rootSnackLift : nil) ?? 53)
+                     ? (rootSnackLift[tab] ?? RootSnackLift.aboveTabBar)
                      : (snackLift ?? 0) + 12)
         }
         .overlay(alignment: .top) { nearbyBannerOverlay }

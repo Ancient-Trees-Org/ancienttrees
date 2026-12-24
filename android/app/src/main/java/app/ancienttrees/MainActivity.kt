@@ -1698,6 +1698,12 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                 nav.top is app.ancienttrees.ui.Page.TreePage -> androidx.compose.ui.unit.Dp(96f)
                 // Where the Map pill stood (RootSnackLift).
                 nav.tab == 0 && nav.stack.isEmpty() && mapStop == app.ancienttrees.ui.SheetHeight.FULL -> androidx.compose.ui.unit.Dp(70f)
+                // The page grown out of a pin's card has a tree page's action bar.
+                nav.tab == 0 && nav.stack.isEmpty() && rise.covers -> androidx.compose.ui.unit.Dp(96f)
+                // Above a tapped pin's card (RootSnackLift.above).
+                nav.stack.isEmpty() && app.ancienttrees.ui.pinCardHeight[nav.tab] != null -> with(androidx.compose.ui.platform.LocalDensity.current) {
+                    app.ancienttrees.ui.snackLiftAbove(app.ancienttrees.ui.pinCardHeight.getValue(nav.tab).toDp())
+                }
                 // 8 above the bottom bar, whose top stands 54 above the system bar
                 // (measured 2026-11-30; 92 left the line floating 38 up, Hidde: "seems
                 // placed weird"). Material 3: just above the navigation.
