@@ -14,6 +14,9 @@
 - **Held: the horse chestnut in Tronchet (Sarthe), as `not_public`.** It is a striking burred old tree, but all three photographs show a private yard round it (shed, buckets, a pallet bar, a tractor) and no road or path in view (hard rule 10). The standard not_public mail is queued for the next knock (row 3005). If they say it can be seen from public ground, it goes live with the pin on that spot.
 - **tip:2997 (Dötlingen, Lower Saxony) is filed as a lead** in data/leads/dotlingen.json. The app sighting behind the row never reached the sightings table: it was deleted or kept to the reader's own collection. So there is no photograph and no words, and no mail went.
 - `--unjudged` was 0 at the start and the end. qa source checks, preflight (0 problems after fixing my own two), i18ncheck and season_seen are all clean. No copyright notices, queue photographs, reports, note checks, reader edits, feedback or readers' words were waiting.
+## 2026-12-24 night run (fourth attempt): rung 2 only, nothing changed
+
+- health.py is red on two rows, both already known. The smoke failure is the 12:21 run. Its fix, 347456645 at 12:39, has not run, because every later push run was skipped and this runner gets HTTP 403 dispatching smoke.yml. If `.ambassador-apply` or the settings-page heart lines still fail, they are separate and need a look at the rerun. The open app BUG row (Perth count) waits for the reader. Rung 1 shows 2 reader photographs without a verdict (a Black Pine near 50.77, -2.92 and a tree in Tronchet); the reader judge owns them, and its entry above says Tronchet was held. No trees written, since own research is paused and the shelf is under the floor.
 
 ## 2026-12-24 reader judge: a Doi Suthep jackfruit and a Dorset conifer live from readers' photographs
 
