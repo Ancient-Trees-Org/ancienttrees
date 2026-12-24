@@ -48,13 +48,14 @@ said = {"de": ["Unsere wöchentliche Baum-Mail und Produktneuigkeiten erhalten",
         "es": ["Recibir nuestro correo semanal sobre árboles y las novedades del producto", "Correo semanal de árboles"],
         "it": ["Ricevi la nostra mail settimanale sugli alberi e le novità del prodotto"],
         "pt": ["Receber o nosso email semanal de árvores e as novidades do produto", "E-mail semanal de árvores"],
-        "ja": ["毎週の木のメールとアプリの最新情報を受け取る"]}
+        "ja": ["毎週の木のメールとアプリの最新情報を受け取る"],
+        "ko": ["주간 나무 메일과 제품 소식 받기", "주간 나무 메일"]}
 for lang, all_said in said.items():
     for s in all_said:
         ok(f"{lang}: {(s or 'nothing')[:30]}", w.lang_of(s) == lang, w.lang_of(s))
 src = (ROOT / "site/src/lib/signin-strings.ts").read_text(encoding="utf-8")
 boxes = re.findall(r'mailBox: "([^"]+)"', src)
-ok("the website's eight boxes give eight languages", {w.lang_of(b) for b in boxes} == set(w.LANGS), [(w.lang_of(b), b) for b in boxes])
+ok("the website's eight boxes give eight languages", {w.lang_of(b) for b in boxes} == set(w.LANGS) - {"ko"}, [(w.lang_of(b), b) for b in boxes])
 # The apps' own words beside the switch (2026-12-22): a new wording that drops a mark mails people in English.
 apps = {"en": "Get our weekly tree mail and product updates"}
 apps.update({l: v["stringUnit"]["value"] for l, v in json.loads((ROOT / "ios/AncientTrees/AncientTrees/Localizable.xcstrings").read_text(encoding="utf-8"))["strings"]["Get our weekly tree mail and product updates"]["localizations"].items()})
@@ -63,7 +64,7 @@ for lang in w.LANGS:
     ok(f"both phones' switch in {lang}", {w.lang_of(apps[lang]), w.lang_of(re.search(r'name="mail_box">([^<]+)', droid)[1])} == {lang}, apps[lang])
 page = (ROOT / "site/src/pages/account/unsubscribe.astro").read_text(encoding="utf-8")
 again = dict(re.findall(r'^  (\w\w): \{ .*?again: "([^"]+)"', page, re.M))
-ok("the unsubscribe page speaks all eight", set(again) == set(w.LANGS), list(again))
+ok("the unsubscribe page speaks all nine", set(again) == set(w.LANGS), list(again))
 for lang, words in again.items():
     ok(f"turned back on in {lang} stays {lang}", w.lang_of(words) == lang, words)
 
@@ -122,7 +123,7 @@ ok("the knock may start the pick", 'allowed_bots: "github-actions[bot]"' in (ROO
 
 # the mail, in every language
 INN = w.load(str(ROOT / "data" / "mail-countries.json"), {})["in"]
-ok("every country is said in all eight", all(set(v) == set(w.LANGS) for v in INN.values()))
+ok("every country is said in all nine", all(set(v) == set(w.LANGS) for v in INN.values()))
 D = dict(day="2026-12-18", count=12, best=best, fit=fit, images={}, names=names, titles={}, **{"in": INN})
 for lang in w.LANGS:
     off = w.off_link("tok", lang)
@@ -149,6 +150,7 @@ _, doc, _ = w.render(D, dict(lang="nl", iso="LU", block=("country", fit[:2]), pl
 ok("no button to a page that is not there", "/luxembourg" not in doc)
 _, doc, _ = w.render(D, dict(lang="nl", iso="NL", block=("near", fit[:2]), plus=False, off="x"))
 ok("near goes to the map", "/nl/explore?" in doc)
+ok("Korean links to pages that exist", w.page("/feed", "ko") == "/feed" and "/ko/" not in w.render(D, dict(lang="ko", iso="GB", block=("country", fit[:2]), plus=True, off="x"))[1])
 ok("same words for every language", all(set(w.T[l]) == set(w.T["en"]) for l in w.LANGS))
 m = w.message("a@b.c", "S", "<p>x</p>", "x", "https://x/off")
 ok("a List-Unsubscribe header", m["List-Unsubscribe"] == "<https://x/off>")

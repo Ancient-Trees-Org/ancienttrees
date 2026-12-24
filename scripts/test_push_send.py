@@ -119,7 +119,7 @@ class Push(unittest.TestCase):
         for lang, t in P.TEXT.items():
             self.assertEqual(fields(t), fields(P.TEXT["en"]), lang)
             self.assertNotIn("—", "".join(t.values()))
-        self.assertEqual(set(P.TEXT), {"en", "es", "it", "nl", "de", "pt", "fr", "ja"})
+        self.assertEqual(set(P.TEXT), {"en", "es", "it", "nl", "de", "pt", "fr", "ja", "ko"})
         self.assertEqual(P.words("pt-BR", "tree"), P.TEXT["pt"]["tree"])
         self.assertEqual(P.words("sv", "tree"), P.TEXT["en"]["tree"])
 

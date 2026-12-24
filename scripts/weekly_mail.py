@@ -74,11 +74,12 @@ NEAR_KM = 50
 NEAR_N = 2
 W, H = 600, 750
 
-LANGS = ("en", "de", "nl", "fr", "es", "it", "pt", "ja")
+LANGS = ("en", "de", "nl", "fr", "es", "it", "pt", "ja", "ko")
+NO_PAGES = ("en", "ko")  # Korean is a language of the apps only (Hidde, 2026-12-24): its links go to the English site
 # A piece of the consent sentence that only that language has; the web, the
 # iPhone and Android differ a little in Spanish and Portuguese.
 LANG_MARKS = (("de", "baum-mail"), ("nl", "boommail"), ("fr", "hebdomadaire"),
-              ("it", "settimanale"), ("es", "correo semanal"), ("pt", "mail semanal"), ("ja", "毎週"))
+              ("it", "settimanale"), ("es", "correo semanal"), ("pt", "mail semanal"), ("ja", "毎週"), ("ko", "주간 나무"))
 
 T = {
     "en": dict(h="{n} new trees this week", sub="Added by people around the world. Here are our six favourites.",
@@ -145,6 +146,14 @@ T = {
                tell="意見を送る", why="毎週の木のメールにご登録いただいています。", allc="{c}木をすべて見る", map="地図を見る", off="配信停止",
                settings="メール設定", privacy="プライバシー", nl="オランダ", visitor="訪問者", like="ハートを送る",
                pre="{a}、{b}ほか"),
+    "ko": dict(h="이번 주 새로운 나무 {n}그루", sub="전 세계 사람들이 추가했어요. 저희가 고른 여섯 그루를 소개해요.",
+               all="새로운 나무 모두 보기", named="{c} 새로운 나무", country="우리나라의 새로운 나무", near="내 주변의 새로운 나무",
+               wrong="다른 나라에 계신가요? <a>변경하기</a>", nearsub="저장하거나 방문하거나 추가한 나무 근처예요",
+               add="빠진 나무가 있나요?", addp="사진을 찍거나 가지고 있는 사진을 올려 나무를 추가할 수 있어요.", addb="나무 추가",
+               plus="다음에 무엇을 만들지 함께 정해 주세요", plusp="Ancient Trees Plus를 준비하고 있어요. 아직 없는 기능 중 어떤 것이 있으면 좋을까요?",
+               tell="의견 보내기", why="주간 나무 메일을 신청하셔서 보내 드려요.", allc="{c} 나무 모두 보기", map="지도 보기", off="수신 거부",
+               settings="이메일 설정", privacy="개인정보 처리방침", nl="네덜란드", visitor="방문자", like="하트 보내기",
+               pre="{a}, {b} 외"),
 }
 
 
@@ -313,7 +322,7 @@ def link(path, spot, **q):
 
 
 def page(path, lang):
-    return path if lang == "en" else "/" + lang + path
+    return path if lang in NO_PAGES else "/" + lang + path
 
 
 def country_page(names, iso):

@@ -17,7 +17,7 @@ import glob
 import json
 import os
 
-LANGS = ["nl", "de", "fr", "es", "it", "pt", "ja"]
+LANGS = ["nl", "de", "fr", "es", "it", "pt", "ja", "ko"]
 PATH = "data/tree-titles.json"
 
 

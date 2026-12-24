@@ -971,17 +971,17 @@ def main():
     except Exception as e:
         unknown.append("reader backlog (%s)" % str(e)[:40])
 
-    # Every tree has its title in the app's seven languages (Hidde, 2026-12-14:
+    # Every tree has its title in the app's eight languages (Hidde, 2026-12-14:
     # "en in het vervolg maak je meerdere titels aan"); a few new ones may wait
     # a run, a forgotten step rings.
     try:
         import tree_titles
         gap = tree_titles.missing()
         if len(gap) > tree_titles.MAX_MISSING:
-            print(f"  {'Tree titles':20s} {'LATE':10s} {len(gap)} tree(s) without all seven")
+            print(f"  {'Tree titles':20s} {'LATE':10s} {len(gap)} tree(s) without all eight")
             problems.append("%d tree(s) lack their titles in the app's languages "
                             "(python3 scripts/tree_titles.py --todo): %s. Translate per BRIEF_WRITING.md "
-                            "\"Titles in seven languages\" and --apply." % (len(gap), ", ".join(gap[:5])))
+                            "\"Titles in eight languages\" and --apply." % (len(gap), ", ".join(gap[:5])))
         else:
             print(f"  {'Tree titles':20s} {'ok':10s} {len(gap)} waiting")
     except Exception as e:

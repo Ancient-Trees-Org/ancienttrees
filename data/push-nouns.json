@@ -7,7 +7,8 @@
   "es": "un roble",
   "it": "una quercia",
   "pt": "um carvalho",
-  "ja": "オークの木"
+  "ja": "オークの木",
+  "ko": "참나무"
  },
  "Quercus ilex": {
   "en": "a holm oak",
@@ -17,7 +18,8 @@
   "es": "una encina",
   "it": "un leccio",
   "pt": "uma azinheira",
-  "ja": "カシの木"
+  "ja": "カシの木",
+  "ko": "털가시나무"
  },
  "Quercus suber": {
   "en": "a cork oak",
@@ -27,7 +29,8 @@
   "es": "un alcornoque",
   "it": "una sughera",
   "pt": "um sobreiro",
-  "ja": "コルクガシ"
+  "ja": "コルクガシ",
+  "ko": "코르크나무"
  },
  "Quercus virginiana": {
   "en": "a live oak",
@@ -37,7 +40,8 @@
   "es": "un roble de Virginia",
   "it": "una quercia",
   "pt": "um carvalho",
-  "ja": "オークの木"
+  "ja": "オークの木",
+  "ko": "라이브오크"
  },
  "Platanus": {
   "en": "a plane tree",
@@ -47,7 +51,8 @@
   "es": "un plátano de sombra",
   "it": "un platano",
   "pt": "um plátano",
-  "ja": "プラタナス"
+  "ja": "プラタナス",
+  "ko": "플라타너스"
  },
  "Tilia": {
   "en": "a lime tree",
@@ -57,7 +62,8 @@
   "es": "un tilo",
   "it": "un tiglio",
   "pt": "uma tília",
-  "ja": "ボダイジュの仲間"
+  "ja": "ボダイジュの仲間",
+  "ko": "피나무"
  },
  "Ficus": {
   "en": "a fig tree",
@@ -67,7 +73,8 @@
   "es": "un ficus",
   "it": "un ficus",
   "pt": "uma figueira",
-  "ja": "イチジクの仲間"
+  "ja": "イチジクの仲間",
+  "ko": "무화과나무"
  },
  "Fagus": {
   "en": "a beech",
@@ -77,7 +84,8 @@
   "es": "un haya",
   "it": "un faggio",
   "pt": "uma faia",
-  "ja": "ブナの木"
+  "ja": "ブナの木",
+  "ko": "너도밤나무"
  },
  "Ginkgo": {
   "en": "a ginkgo",
@@ -87,7 +95,8 @@
   "es": "un ginkgo",
   "it": "un ginkgo",
   "pt": "um ginkgo",
-  "ja": "イチョウ"
+  "ja": "イチョウ",
+  "ko": "은행나무"
  },
  "Cedrus": {
   "en": "a cedar",
@@ -97,7 +106,8 @@
   "es": "un cedro",
   "it": "un cedro",
   "pt": "um cedro",
-  "ja": "ヒマラヤスギの仲間"
+  "ja": "ヒマラヤスギの仲間",
+  "ko": "시다"
  },
  "Ulmus": {
   "en": "an elm",
@@ -107,7 +117,8 @@
   "es": "un olmo",
   "it": "un olmo",
   "pt": "um ulmeiro",
-  "ja": "ニレの木"
+  "ja": "ニレの木",
+  "ko": "느릅나무"
  },
  "Acer": {
   "en": "a maple",
@@ -117,7 +128,8 @@
   "es": "un arce",
   "it": "un acero",
   "pt": "um bordo",
-  "ja": "カエデの木"
+  "ja": "カエデの木",
+  "ko": "단풍나무"
  },
  "Acer pseudoplatanus": {
   "en": "a sycamore",
@@ -127,7 +139,8 @@
   "es": "un arce",
   "it": "un acero",
   "pt": "um bordo",
-  "ja": "カエデの木"
+  "ja": "カエデの木",
+  "ko": "개버즘단풍"
  },
  "Taxus": {
   "en": "a yew",
@@ -137,7 +150,8 @@
   "es": "un tejo",
   "it": "un tasso",
   "pt": "um teixo",
-  "ja": "イチイの木"
+  "ja": "イチイの木",
+  "ko": "주목"
  },
  "Pinus": {
   "en": "a pine",
@@ -147,7 +161,8 @@
   "es": "un pino",
   "it": "un pino",
   "pt": "um pinheiro",
-  "ja": "マツの木"
+  "ja": "マツの木",
+  "ko": "소나무"
  },
  "Aesculus": {
   "en": "a horse chestnut",
@@ -157,7 +172,8 @@
   "es": "un castaño de Indias",
   "it": "un ippocastano",
   "pt": "um castanheiro-da-índia",
-  "ja": "トチノキの仲間"
+  "ja": "トチノキの仲間",
+  "ko": "마로니에"
  },
  "Populus": {
   "en": "a poplar",
@@ -167,7 +183,8 @@
   "es": "un álamo",
   "it": "un pioppo",
   "pt": "um choupo",
-  "ja": "ポプラ"
+  "ja": "ポプラ",
+  "ko": "포플러"
  },
  "Cinnamomum": {
   "en": "a camphor tree",
@@ -177,7 +194,8 @@
   "es": "un alcanforero",
   "it": "un canforo",
   "pt": "uma canforeira",
-  "ja": "クスノキ"
+  "ja": "クスノキ",
+  "ko": "녹나무"
  },
  "Eucalyptus": {
   "en": "a gum tree",
@@ -187,7 +205,8 @@
   "es": "un eucalipto",
   "it": "un eucalipto",
   "pt": "um eucalipto",
-  "ja": "ユーカリ"
+  "ja": "ユーカリ",
+  "ko": "유칼립투스"
  },
  "Sequoiadendron": {
   "en": "a giant sequoia",
@@ -197,7 +216,8 @@
   "es": "una secuoya gigante",
   "it": "una sequoia gigante",
   "pt": "uma sequoia-gigante",
-  "ja": "ジャイアントセコイア"
+  "ja": "ジャイアントセコイア",
+  "ko": "거삼나무"
  },
  "Sequoia": {
   "en": "a coast redwood",
@@ -207,7 +227,8 @@
   "es": "una secuoya",
   "it": "una sequoia",
   "pt": "uma sequoia",
-  "ja": "セコイア"
+  "ja": "セコイア",
+  "ko": "세쿼이아"
  },
  "Metasequoia": {
   "en": "a dawn redwood",
@@ -217,7 +238,8 @@
   "es": "una metasecuoya",
   "it": "una metasequoia",
   "pt": "uma metassequoia",
-  "ja": "メタセコイア"
+  "ja": "メタセコイア",
+  "ko": "메타세쿼이아"
  },
  "Fraxinus": {
   "en": "an ash",
@@ -227,7 +249,8 @@
   "es": "un fresno",
   "it": "un frassino",
   "pt": "um freixo",
-  "ja": "トネリコの木"
+  "ja": "トネリコの木",
+  "ko": "물푸레나무"
  },
  "Taxodium": {
   "en": "a bald cypress",
@@ -237,7 +260,8 @@
   "es": "un ciprés calvo",
   "it": "un cipresso calvo",
   "pt": "um cipreste-dos-pântanos",
-  "ja": "ヌマスギ"
+  "ja": "ヌマスギ",
+  "ko": "낙우송"
  },
  "Taxodium mucronatum": {
   "en": "a Montezuma cypress",
@@ -247,7 +271,8 @@
   "es": "un ahuehuete",
   "it": "un cipresso di Montezuma",
   "pt": "um cipreste-de-montezuma",
-  "ja": "メキシコヌマスギ"
+  "ja": "メキシコヌマスギ",
+  "ko": "멕시코낙우송"
  },
  "Celtis": {
   "en": "a hackberry",
@@ -257,7 +282,8 @@
   "es": "un almez",
   "it": "un bagolaro",
   "pt": "um lódão",
-  "ja": "エノキの木"
+  "ja": "エノキの木",
+  "ko": "팽나무"
  },
  "Castanea": {
   "en": "a sweet chestnut",
@@ -267,7 +293,8 @@
   "es": "un castaño",
   "it": "un castagno",
   "pt": "um castanheiro",
-  "ja": "クリの木"
+  "ja": "クリの木",
+  "ko": "유럽밤나무"
  },
  "Araucaria": {
   "en": "an araucaria",
@@ -277,7 +304,8 @@
   "es": "una araucaria",
   "it": "un'araucaria",
   "pt": "uma araucária",
-  "ja": "ナンヨウスギ"
+  "ja": "ナンヨウスギ",
+  "ko": "아라우카리아"
  },
  "Cupressus": {
   "en": "a cypress",
@@ -287,7 +315,8 @@
   "es": "un ciprés",
   "it": "un cipresso",
   "pt": "um cipreste",
-  "ja": "イトスギ"
+  "ja": "イトスギ",
+  "ko": "사이프러스"
  },
  "Styphnolobium": {
   "en": "a pagoda tree",
@@ -297,7 +326,8 @@
   "es": "una sófora",
   "it": "una sofora",
   "pt": "uma sófora",
-  "ja": "エンジュ"
+  "ja": "エンジュ",
+  "ko": "회화나무"
  },
  "Pterocarya": {
   "en": "a wingnut",
@@ -307,7 +337,8 @@
   "es": "una pterocaria",
   "it": "una pterocaria",
   "pt": "uma pterocária",
-  "ja": "サワグルミの仲間"
+  "ja": "サワグルミの仲間",
+  "ko": "중국굴피나무"
  },
  "Olea": {
   "en": "an olive tree",
@@ -317,7 +348,8 @@
   "es": "un olivo",
   "it": "un olivo",
   "pt": "uma oliveira",
-  "ja": "オリーブの木"
+  "ja": "オリーブの木",
+  "ko": "올리브나무"
  },
  "Liriodendron": {
   "en": "a tulip tree",
@@ -327,7 +359,8 @@
   "es": "un tulípero",
   "it": "un tulipifero",
   "pt": "um tulipeiro",
-  "ja": "ユリノキ"
+  "ja": "ユリノキ",
+  "ko": "백합나무"
  },
  "Morus": {
   "en": "a mulberry",
@@ -337,7 +370,8 @@
   "es": "una morera",
   "it": "un gelso",
   "pt": "uma amoreira",
-  "ja": "クワの木"
+  "ja": "クワの木",
+  "ko": "뽕나무"
  },
  "Zelkova": {
   "en": "a zelkova",
@@ -347,7 +381,8 @@
   "es": "una zelkova",
   "it": "una zelkova",
   "pt": "uma zelkova",
-  "ja": "ケヤキの木"
+  "ja": "ケヤキの木",
+  "ko": "느티나무"
  },
  "Pseudotsuga": {
   "en": "a Douglas fir",
@@ -357,7 +392,8 @@
   "es": "un abeto de Douglas",
   "it": "un abete di Douglas",
   "pt": "um abeto-de-douglas",
-  "ja": "ダグラスファー"
+  "ja": "ダグラスファー",
+  "ko": "미송"
  },
  "Salix": {
   "en": "a willow",
@@ -367,7 +403,8 @@
   "es": "un sauce",
   "it": "un salice",
   "pt": "um salgueiro",
-  "ja": "ヤナギの木"
+  "ja": "ヤナギの木",
+  "ko": "버드나무"
  },
  "Phytolacca": {
   "en": "an ombú",
@@ -377,7 +414,8 @@
   "es": "un ombú",
   "it": "un ombú",
   "pt": "uma bela-sombra",
-  "ja": "オンブーの木"
+  "ja": "オンブーの木",
+  "ko": "옴부나무"
  },
  "Magnolia": {
   "en": "a magnolia",
@@ -387,7 +425,8 @@
   "es": "una magnolia",
   "it": "una magnolia",
   "pt": "uma magnólia",
-  "ja": "モクレンの仲間"
+  "ja": "モクレンの仲間",
+  "ko": "목련"
  },
  "Catalpa": {
   "en": "a catalpa",
@@ -397,7 +436,8 @@
   "es": "una catalpa",
   "it": "una catalpa",
   "pt": "uma catalpa",
-  "ja": "キササゲの仲間"
+  "ja": "キササゲの仲間",
+  "ko": "개오동"
  },
  "Cryptomeria": {
   "en": "a Japanese cedar",
@@ -407,7 +447,8 @@
   "es": "un cedro japonés",
   "it": "un cedro giapponese",
   "pt": "um cedro-japonês",
-  "ja": "スギの木"
+  "ja": "スギの木",
+  "ko": "삼나무"
  },
  "Agathis": {
   "en": "a kauri",
@@ -417,7 +458,8 @@
   "es": "un kauri",
   "it": "un kauri",
   "pt": "um kauri",
-  "ja": "カウリの木"
+  "ja": "カウリの木",
+  "ko": "카우리나무"
  },
  "Dracaena": {
   "en": "a dragon tree",
@@ -427,7 +469,8 @@
   "es": "un drago",
   "it": "un albero del drago",
   "pt": "um dragoeiro",
-  "ja": "リュウケツジュ"
+  "ja": "リュウケツジュ",
+  "ko": "용혈수"
  },
  "Ceiba": {
   "en": "a ceiba",
@@ -437,7 +480,8 @@
   "es": "una ceiba",
   "it": "una ceiba",
   "pt": "uma ceiba",
-  "ja": "セイバの木"
+  "ja": "セイバの木",
+  "ko": "케이바나무"
  },
  "Picea": {
   "en": "a spruce",
@@ -447,7 +491,8 @@
   "es": "una pícea",
   "it": "un abete rosso",
   "pt": "uma pícea",
-  "ja": "トウヒの木"
+  "ja": "トウヒの木",
+  "ko": "가문비나무"
  },
  "Podocarpus": {
   "en": "a podocarpus",
@@ -457,7 +502,8 @@
   "es": "un podocarpo",
   "it": "un podocarpo",
   "pt": "um podocarpo",
-  "ja": "マキの仲間"
+  "ja": "マキの仲間",
+  "ko": "나한송"
  },
  "Metrosideros": {
   "en": "a pōhutukawa",
@@ -467,7 +513,8 @@
   "es": "un pōhutukawa",
   "it": "un pōhutukawa",
   "pt": "um pōhutukawa",
-  "ja": "ポフツカワ"
+  "ja": "ポフツカワ",
+  "ko": "포후투카와"
  },
  "Carpinus": {
   "en": "a hornbeam",
@@ -477,7 +524,8 @@
   "es": "un carpe",
   "it": "un carpino",
   "pt": "um carpino",
-  "ja": "シデの木"
+  "ja": "シデの木",
+  "ko": "서어나무"
  },
  "Adansonia": {
   "en": "a baobab",
@@ -487,7 +535,8 @@
   "es": "un baobab",
   "it": "un baobab",
   "pt": "um embondeiro",
-  "ja": "バオバブ"
+  "ja": "バオバブ",
+  "ko": "바오밥나무"
  },
  "Juglans": {
   "en": "a walnut tree",
@@ -497,7 +546,8 @@
   "es": "un nogal",
   "it": "un noce",
   "pt": "uma nogueira",
-  "ja": "クルミの木"
+  "ja": "クルミの木",
+  "ko": "호두나무"
  },
  "Ailanthus": {
   "en": "a tree of heaven",
@@ -507,7 +557,8 @@
   "es": "un ailanto",
   "it": "un ailanto",
   "pt": "um ailanto",
-  "ja": "ニワウルシ"
+  "ja": "ニワウルシ",
+  "ko": "가죽나무"
  },
  "Cercidiphyllum": {
   "en": "a katsura",
@@ -517,7 +568,8 @@
   "es": "un katsura",
   "it": "un katsura",
   "pt": "um katsura",
-  "ja": "カツラの木"
+  "ja": "カツラの木",
+  "ko": "계수나무"
  },
  "Robinia": {
   "en": "a false acacia",
@@ -527,7 +579,8 @@
   "es": "una falsa acacia",
   "it": "una robinia",
   "pt": "uma robínia",
-  "ja": "ニセアカシア"
+  "ja": "ニセアカシア",
+  "ko": "아까시나무"
  },
  "Phoenix": {
   "en": "a date palm",
@@ -537,7 +590,8 @@
   "es": "una palmera datilera",
   "it": "una palma da datteri",
   "pt": "uma tamareira",
-  "ja": "ナツメヤシの仲間"
+  "ja": "ナツメヤシの仲間",
+  "ko": "대추야자"
  },
  "Pyrus": {
   "en": "a pear tree",
@@ -547,7 +601,8 @@
   "es": "un peral",
   "it": "un pero",
   "pt": "uma pereira",
-  "ja": "ナシの木"
+  "ja": "ナシの木",
+  "ko": "배나무"
  },
  "Samanea": {
   "en": "a rain tree",
@@ -557,7 +612,8 @@
   "es": "un samán",
   "it": "un albero della pioggia",
   "pt": "uma árvore-da-chuva",
-  "ja": "レインツリー"
+  "ja": "レインツリー",
+  "ko": "레인트리"
  },
  "Abies": {
   "en": "a fir",
@@ -567,7 +623,8 @@
   "es": "un abeto",
   "it": "un abete",
   "pt": "um abeto",
-  "ja": "モミの木"
+  "ja": "モミの木",
+  "ko": "전나무"
  },
  "Gleditsia": {
   "en": "a honey locust",
@@ -577,7 +634,8 @@
   "es": "una acacia de tres espinas",
   "it": "uno spino di Giuda",
   "pt": "um espinheiro-da-virgínia",
-  "ja": "サイカチの仲間"
+  "ja": "サイカチの仲間",
+  "ko": "주엽나무"
  },
  "Maclura": {
   "en": "an Osage orange",
@@ -587,7 +645,8 @@
   "es": "un naranjo de Luisiana",
   "it": "una maclura",
   "pt": "uma laranjeira-de-osage",
-  "ja": "オーセージオレンジ"
+  "ja": "オーセージオレンジ",
+  "ko": "오세이지오렌지"
  },
  "Schinus": {
   "en": "a pepper tree",
@@ -597,7 +656,8 @@
   "es": "un pimentero",
   "it": "un falso pepe",
   "pt": "uma pimenteira-bastarda",
-  "ja": "コショウボク"
+  "ja": "コショウボク",
+  "ko": "후추나무"
  },
  "Arbutus": {
   "en": "a strawberry tree",
@@ -607,7 +667,8 @@
   "es": "un madroño",
   "it": "un corbezzolo",
   "pt": "um medronheiro",
-  "ja": "イチゴノキ"
+  "ja": "イチゴノキ",
+  "ko": "아르부투스"
  },
  "Juniperus": {
   "en": "a juniper",
@@ -617,7 +678,8 @@
   "es": "un enebro",
   "it": "un ginepro",
   "pt": "um zimbro",
-  "ja": "ビャクシン"
+  "ja": "ビャクシン",
+  "ko": "향나무"
  },
  "Betula": {
   "en": "a birch",
@@ -627,7 +689,8 @@
   "es": "un abedul",
   "it": "una betulla",
   "pt": "uma bétula",
-  "ja": "カバノキ"
+  "ja": "カバノキ",
+  "ko": "자작나무"
  },
  "Corylus colurna": {
   "en": "a Turkish hazel",
@@ -637,7 +700,8 @@
   "es": "un avellano turco",
   "it": "un nocciolo turco",
   "pt": "uma aveleira-turca",
-  "ja": "トルコハシバミ"
+  "ja": "トルコハシバミ",
+  "ko": "튀르키예개암나무"
  },
  "Torreya": {
   "en": "a torreya",
@@ -647,7 +711,8 @@
   "es": "una torreya",
   "it": "una torreya",
   "pt": "uma torreya",
-  "ja": "カヤの木"
+  "ja": "カヤの木",
+  "ko": "비자나무"
  },
  "Liquidambar": {
   "en": "a sweet gum",
@@ -657,7 +722,8 @@
   "es": "un liquidámbar",
   "it": "un liquidambar",
   "pt": "um liquidâmbar",
-  "ja": "モミジバフウ"
+  "ja": "モミジバフウ",
+  "ko": "미국풍나무"
  },
  "Washingtonia": {
   "en": "a fan palm",
@@ -667,7 +733,8 @@
   "es": "una palmera",
   "it": "una palma",
   "pt": "uma palmeira",
-  "ja": "ワシントンヤシ"
+  "ja": "ワシントンヤシ",
+  "ko": "워싱턴야자"
  },
  "Crataegus": {
   "en": "a hawthorn",
@@ -677,7 +744,8 @@
   "es": "un espino",
   "it": "un biancospino",
   "pt": "um pilriteiro",
-  "ja": "サンザシ"
+  "ja": "サンザシ",
+  "ko": "산사나무"
  },
  "Malus": {
   "en": "an apple tree",
@@ -687,7 +755,8 @@
   "es": "un manzano",
   "it": "un melo",
   "pt": "uma macieira",
-  "ja": "リンゴの木"
+  "ja": "リンゴの木",
+  "ko": "사과나무"
  },
  "Gymnocladus": {
   "en": "a Kentucky coffeetree",
@@ -697,7 +766,8 @@
   "es": "un cafetero de Kentucky",
   "it": "un gimnoclado",
   "pt": "um cafeeiro-do-kentucky",
-  "ja": "ケンタッキーコーヒーツリー"
+  "ja": "ケンタッキーコーヒーツリー",
+  "ko": "켄터키커피나무"
  },
  "Larix": {
   "en": "a larch",
@@ -707,7 +777,8 @@
   "es": "un alerce",
   "it": "un larice",
   "pt": "um lariço",
-  "ja": "カラマツ"
+  "ja": "カラマツ",
+  "ko": "잎갈나무"
  },
  "Wisteria": {
   "en": "a wisteria",
@@ -717,7 +788,8 @@
   "es": "una glicinia",
   "it": "un glicine",
   "pt": "uma glicínia",
-  "ja": "フジの木"
+  "ja": "フジの木",
+  "ko": "등나무"
  },
  "Platanus occidentalis": {
   "en": "a sycamore",
@@ -727,7 +799,8 @@
   "es": "un plátano de sombra",
   "it": "un platano",
   "pt": "um plátano",
-  "ja": "プラタナス"
+  "ja": "プラタナス",
+  "ko": "양버즘나무"
  },
  "Platanus racemosa": {
   "en": "a sycamore",
@@ -737,7 +810,8 @@
   "es": "un plátano de sombra",
   "it": "un platano",
   "pt": "um plátano",
-  "ja": "プラタナス"
+  "ja": "プラタナス",
+  "ko": "양버즘나무"
  },
  "Podocarpus totara": {
   "en": "a tōtara",
@@ -747,7 +821,8 @@
   "es": "un tōtara",
   "it": "un tōtara",
   "pt": "um tōtara",
-  "ja": "トタラの木"
+  "ja": "トタラの木",
+  "ko": "토타라"
  },
  "Araucaria bidwillii": {
   "en": "a bunya pine",
@@ -757,7 +832,8 @@
   "es": "una araucaria",
   "it": "un'araucaria",
   "pt": "uma araucária",
-  "ja": "ナンヨウスギ"
+  "ja": "ナンヨウスギ",
+  "ko": "부냐소나무"
  },
  "Araucaria araucana": {
   "en": "a monkey puzzle",
@@ -767,7 +843,8 @@
   "es": "una araucaria",
   "it": "un'araucaria",
   "pt": "uma araucária",
-  "ja": "チリマツ"
+  "ja": "チリマツ",
+  "ko": "칠레소나무"
  },
  "Araucaria heterophylla": {
   "en": "a Norfolk pine",
@@ -777,7 +854,8 @@
   "es": "un pino de Norfolk",
   "it": "un pino di Norfolk",
   "pt": "um pinheiro-de-norfolk",
-  "ja": "ノーフォークマツ"
+  "ja": "ノーフォークマツ",
+  "ko": "노퍽소나무"
  },
  "Ficus carica": {
   "en": "a fig tree",
@@ -787,7 +865,8 @@
   "es": "una higuera",
   "it": "un fico",
   "pt": "uma figueira",
-  "ja": "イチジクの木"
+  "ja": "イチジクの木",
+  "ko": "무화과나무"
  },
  "Banyan": {
   "en": "a banyan",
@@ -797,7 +876,8 @@
   "es": "un baniano",
   "it": "un baniano",
   "pt": "uma figueira-de-bengala",
-  "ja": "バンヤンの木"
+  "ja": "バンヤンの木",
+  "ko": "벵골보리수"
  },
  "Quercus acutissima": {
   "en": "an oak",
@@ -807,7 +887,8 @@
   "es": "un roble",
   "it": "una quercia",
   "pt": "um carvalho",
-  "ja": "クヌギの木"
+  "ja": "クヌギの木",
+  "ko": "상수리나무"
  },
  "Quercus dentata": {
   "en": "an oak",
@@ -817,7 +898,8 @@
   "es": "un roble",
   "it": "una quercia",
   "pt": "um carvalho",
-  "ja": "カシワの木"
+  "ja": "カシワの木",
+  "ko": "떡갈나무"
  },
  "Quercus glauca": {
   "en": "an oak",
@@ -827,7 +909,8 @@
   "es": "un roble",
   "it": "una quercia",
   "pt": "um carvalho",
-  "ja": "カシの木"
+  "ja": "カシの木",
+  "ko": "종가시나무"
  },
  "Quercus canariensis": {
   "en": "an oak",
@@ -837,6 +920,7 @@
   "es": "un roble",
   "it": "una quercia",
   "pt": "um carvalho",
-  "ja": "カシの木"
+  "ja": "カシの木",
+  "ko": "참나무"
  }
 }

@@ -162,6 +162,16 @@ TEXT = {
            "like_more": "{who}さんと他{n}人があなたの写真にいいねしました。",
            "follower_more": "{who}さんと他{n}人があなたをフォローしました。",
            "saw": "あなたが保存した木を{who}さんが撮影しました。", "saws": "保存した木の新しい写真が{n}枚あります。"},
+    "ko": {"visitor": "방문자",
+           "tree": "추가한 나무가 지도에 올라갔어요.", "trees": "추가한 나무 {n}그루가 지도에 올라갔어요.",
+           "like": "{who}님이 회원님의 사진에 하트를 눌렀어요.", "likes": "{n}명이 회원님의 사진에 하트를 눌렀어요.",
+           "note": "{who}님이 메모를 남겼어요.", "notes": "추가한 나무에 새 메모가 {n}개 있어요.",
+           "mixed": "사진과 나무에 새 하트와 메모가 있어요.",
+           "follower": "{who}님이 회원님을 팔로우하기 시작했어요.", "followers": "{n}명이 회원님을 팔로우하기 시작했어요.",
+           "post": "{who}님이 나무를 공유했어요.", "posts": "팔로우하는 사람들의 새 사진이 {n}장 있어요.",
+           "like_more": "{who}님 외 {n}명이 회원님의 사진에 하트를 눌렀어요.",
+           "follower_more": "{who}님 외 {n}명이 회원님을 팔로우하기 시작했어요.",
+           "saw": "저장한 나무를 {who}님이 촬영했어요.", "saws": "저장한 나무의 새 사진이 {n}장 있어요."},
 }
 
 
@@ -171,6 +181,8 @@ def words(lang, key, **kw):
         kw["who"] = table["visitor"]
         if table is TEXT["ja"]:  # no "san" behind "a visitor"
             return table[key].replace("{who}さん", table["visitor"]).format(**kw)
+        if table is TEXT["ko"]:  # nor "nim", and the particle after it follows the last sound
+            return table[key].replace("{who}님이", "방문자가").replace("{who}님", "방문자").format(**kw)
     return table[key].format(**kw)
 
 

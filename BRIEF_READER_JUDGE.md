@@ -170,7 +170,7 @@ Then `python3 scripts/reader_words.py`: sentences that came by mail, with the se
 
 ## Before you push
 
-**A tree that went live, or whose title changed, gets its title in the app's seven languages** (Hidde, 2026-12-14: "en in het vervolg maak je meerdere titels aan"): `python3 scripts/tree_titles.py --todo --out out/tmp/titles-todo.json`, translate the rows yourself into {"nl": {"<id>": "..."}, "de": ..., "fr", "es", "it", "pt", "ja"} (natural titles, the usual common name of the species in that language; place, park and person names and a tree's own established name never translated), then `--apply` that file. Until then the phone's translator covers it.
+**A tree that went live, or whose title changed, gets its title in the app's eight languages** (Hidde, 2026-12-14: "en in het vervolg maak je meerdere titels aan"): `python3 scripts/tree_titles.py --todo --out out/tmp/titles-todo.json`, translate the rows yourself into {"nl": {"<id>": "..."}, "de": ..., "fr", "es", "it", "pt", "ja", "ko"} (natural titles, the usual common name of the species in that language; place, park and person names and a tree's own established name never translated), then `--apply` that file. Until then the phone's translator covers it.
 
 
 `python3 scripts/qa.py --source-only` must say nothing to fix: it refuses a reader's raw account id in any public file (write `people.ref(uid)`, never the id), which on 2026-11-17 slipped past a run's push and failed every deploy for over an hour.

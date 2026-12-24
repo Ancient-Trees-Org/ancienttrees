@@ -264,7 +264,7 @@ does all of it, unasked, in this order:
    the session looking at every finding itself before fixing it.
 4. **The fixes merged**, CI green, the build on Hidde's phone, and one short
    report: what was found, what was fixed, what waits for him.
-Language: both apps follow the phone's language in eight languages since
+Language: both apps follow the phone's language in nine languages (Korean since 2026-12-24) since
 2026-12-04 (Hidde: "doe"), and each lists its own Language setting in the
 system (iOS Settings › Ancient Trees, Android 13+ App languages). The second
 walk runs in English plus one pass with the phone in Dutch and one in German
