@@ -331,8 +331,35 @@ def build(offline=False):
     rank = {"versturen": 0, "lijst": 0, "gedaan": 1, "archief": 2}
     out.sort(key=lambda r: (rank[r["status"]], -r["now"], -r["interest"]))
     lost = sum(len(v) for k, v in by.items() if k not in {r["id"] for r in out})
-    return {"markets": out, "phonesDay": ph_day, "lost": lost,
+    return {"markets": out, "organisations": organisations(), "phonesDay": ph_day, "lost": lost,
             "built": datetime.datetime.now().strftime("%Y-%m-%d %H:%M"), "quiet": quiet()}
+
+
+def organisations():
+    """The Natuurmonumenten of every country (data/outreach-organisations.json, private), with our own
+    mails to them counted from the send log: last date, how many, and whether a person answered."""
+    try:
+        rows = json.load(open(os.path.join(ROOT, "data", "outreach-organisations.json"), encoding="utf-8"))["organisations"]
+        sent = json.load(open(os.path.join(ROOT, "data", "outreach-sent.json"), encoding="utf-8"))["sent"]
+    except (OSError, ValueError, KeyError):
+        return []
+    answered, out = pm.replies(), []
+
+    def at(address, sites):
+        domain = (address or "").lower().split("@")[-1]
+        return any(domain == s or domain.endswith("." + s) for s in sites)
+    for o in rows:
+        if not o.get("show"):
+            continue
+        dates = sorted(r["date"][:10] for r in sent if at(r.get("to"), o["site"]))
+        out.append({"country": o["country"], "name": o["name"].split(" (")[0], "members": o["members_n"],
+                    "magazine": o["magazine"], "first": bool(o["first"]), "site": o["site"][0],
+                    "door": o.get("door_name") or "", "page": o.get("door_page") or "",
+                    "address": bool(o.get("address")), "mailed": dates[-1] if dates else "",
+                    "times": len(dates), "answered": any(at(a, o["site"]) for a in answered) or any(
+                        "(reply" in str(r.get("outlet")).lower() and at(r.get("to"), o["site"]) for r in sent)})
+    out.sort(key=lambda o: (not o["first"], -(o["members"] or 0)))
+    return out
 
 
 def quiet():
