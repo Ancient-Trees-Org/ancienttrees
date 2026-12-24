@@ -6720,10 +6720,19 @@
       "trees": [
         "cnx_001",
         "cnx_002",
-        "cnx_003"
+        "cnx_003",
+        "cnx_004"
       ],
       "since": "2026-11-22",
-      "mailed": [],
+      "mailed": [
+        {
+          "date": "2026-12-24",
+          "trees": [
+            "cnx_004"
+          ],
+          "to": "p_729e302d7f04d07965d7a3fc"
+        }
+      ],
       "owed": {}
     },
     "horn-bremen": {
