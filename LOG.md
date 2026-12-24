@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-24 reader judge: one note check closed, nothing else waiting
+
+- Note check on Caesar of Calvert (cvq_001, flagged `given`): its age, seeding year and "oldest in the Ipswich area" are already on the page from Ipswich City Council's source; closed `holds`.
+- No photographs, reader trees, reports, edits, feedback, copyright notices or tips were waiting; `reader_backlog.py --unjudged` was empty at start and end.
+
 ## 2026-12-24 reader judge: a winter photograph of the Lime of Udrycze-Koniec
 
 - **udr_001, the Lime of Udrycze-Koniec**: a winter photograph of the tree from the reader who added it, taken 10 m from the pin, is now in the gallery behind their summer lead (season_seen `bare`). Neither my look nor the blind look could match a single feature: the summer leaves and the dark trunk against the sky hide it. Nothing differed either, and the GPS does not argue against it, so it went up under the 2026-12-20 rule.

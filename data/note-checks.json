@@ -1428,7 +1428,10 @@
    ],
    "updated_at": "2026-12-24T07:50:11.631007+00:00",
    "flagged": "2026-12-24T07:52:01",
-   "status": "open"
+   "status": "closed",
+   "outcome": "holds",
+   "what": "age, seeding year and oldest-in-Ipswich already on the page from the council source",
+   "closed": "2026-12-24"
   }
  }
 }
