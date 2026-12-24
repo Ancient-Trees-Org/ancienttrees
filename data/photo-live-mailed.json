@@ -5302,28 +5302,20 @@
    ]
   },
   "p_0edbcfa5571943fb75fec6af": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-24",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "303fdd1b-2d75-464d-9ed3-1bb4ec98644a",
      "tree_id": "crd_008",
-     "tree_name": "Bute Park Wellingtonia",
-     "city": "Cardiff",
-     "city_slug": "cardiff",
-     "display_name": null,
-     "live": "2026-12-24"
+     "mailed": "2026-12-24"
     },
     {
      "sighting_id": "636ee15f-2940-46fb-902f-332b0213fe96",
      "tree_id": "crd_004",
-     "tree_name": "The Blackfriars Champion Plane",
-     "city": "Cardiff",
-     "city_slug": "cardiff",
-     "display_name": null,
-     "live": "2026-12-24"
+     "mailed": "2026-12-24"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {

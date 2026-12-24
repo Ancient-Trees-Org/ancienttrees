@@ -4731,6 +4731,16 @@
         "The Pollard Oak of Ségrie"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_0edbcfa5571943fb75fec6af",
+      "place_slug": "cardiff",
+      "place_name": "Cardiff",
+      "date": "2026-12-24",
+      "trees": [
+        "Bute Park Wellingtonia"
+      ],
+      "note": "asked in a P.S. under the photo-live mail (sightings_publish.py)"
     }
   ],
   "requested": [
