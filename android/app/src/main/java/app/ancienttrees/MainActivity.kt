@@ -1702,7 +1702,10 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                 nav.tab == 0 && nav.stack.isEmpty() && rise.covers -> androidx.compose.ui.unit.Dp(96f)
                 // Above a tapped pin's card (RootSnackLift.above).
                 nav.stack.isEmpty() && app.ancienttrees.ui.pinCardHeight[nav.tab] != null -> with(androidx.compose.ui.platform.LocalDensity.current) {
-                    app.ancienttrees.ui.snackLiftAbove(app.ancienttrees.ui.pinCardHeight.getValue(nav.tab).toDp())
+                    app.ancienttrees.ui.snackLiftAbove(
+                        app.ancienttrees.ui.pinCardHeight.getValue(nav.tab).toDp(),
+                        under = androidx.compose.ui.unit.Dp(if (nav.tab == 0) 9f else 0f),
+                    )
                 }
                 // 8 above the bottom bar, whose top stands 54 above the system bar
                 // (measured 2026-11-30; 92 left the line floating 38 up, Hidde: "seems

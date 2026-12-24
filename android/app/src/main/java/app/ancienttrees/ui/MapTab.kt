@@ -633,8 +633,9 @@ fun MapTab(
                     // MapTab.swift's header stacks the count or the place row and the
                     // map-idle marker (1 point, once the map is idle) with its 8
                     // spacing, so 9 more stand under it, count and place row alike.
-                    // Not under a tree's card, which floats just over the tab bar.
-                    if (t == null) androidx.compose.foundation.layout.Spacer(Modifier.height(9.dp))
+                    // Under a tree's card too: the iPhone's stands 21 over the tab item
+                    // (measured 2026-12-24), and without them this one stood 9.
+                    androidx.compose.foundation.layout.Spacer(Modifier.height(9.dp))
                 }
             },
         ) {

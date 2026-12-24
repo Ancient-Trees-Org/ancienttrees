@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-24 Android spacing: compared with the iPhone as it is now
+
+- **The Android spacing check was red for the wrong reason**: data/ios-frames.json still held the iPhone of 12-08, before the new pin card, profile and place screens. Measured again on an iPhone 17 Pro.
+- **Two real differences.** The tree card stood 9 dp too low over the tab bar on Android's map: raised, and the snackbar above it counts the 9 (`snackLiftAbove(under)`). And a profile without numbers keeps 12 empty points under the counts on the iPhone: repaired on branch `iphone-profile-gap`, NOT on main until 1.0.9 is uploaded. Four `TEMPORARY` allowances on early-adopter in data/android-parity.json go out with it, after measuring that screen again.
+- **Left out of the comparison**: own-tree-only, stats, notifications and push-ask. The two test phones stand in different states there (Android's notifications are off, which adds a block; another person's numbers), so gaps cannot be paired. No fault seen in their dumps.
+
 ## 2026-12-24 no question of our own before the stores' rating dialogs (Hidde: "Haal hem weg")
 
 - "Are you enjoying Ancient Trees?" is gone. Android: the switch android_review_question is off, so installed apps go straight to Google's card at their next start. iPhone: out of the code, ships with 1.0.9. Same three moments, same limits; feedback stays in Settings.

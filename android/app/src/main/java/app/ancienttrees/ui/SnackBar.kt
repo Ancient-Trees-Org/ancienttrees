@@ -73,9 +73,9 @@ var snackUp by mutableStateOf(false)
 
 /** 16 above a pin's card, the margin at its sides, from the system bar's top. [card]
  *  includes the 14 its shadow has on top; under it lie TreePlaceBody's point and the
- *  bar's depth + 8 (MapSheet). */
+ *  bar's depth + 8 (MapSheet), and on the map tab the 9 more its header keeps ([under]). */
 @Composable
-fun snackLiftAbove(card: Dp): Dp = card - 14.dp + 1.dp + TabBar.floatDepth + 8.dp + 16.dp
+fun snackLiftAbove(card: Dp, under: Dp = 0.dp): Dp = card - 14.dp + 1.dp + TabBar.floatDepth + 8.dp + 16.dp + under
 
 val LocalSnack = compositionLocalOf<(Snack) -> Unit> { {} }
 
