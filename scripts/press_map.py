@@ -261,6 +261,7 @@ def build(offline=False):
     big = json.load(open(TITLES, encoding="utf-8"))
     n_trees, by, (ph, ph_day) = trees(), contacts(), phones(offline)
     income = json.load(open(os.path.join(ROOT, "data", "press-income.json"), encoding="utf-8"))["income"]
+    dry = json.load(open(os.path.join(ROOT, "data", "press-dry.json"), encoding="utf-8"))["dry"]
     culture = json.load(open(os.path.join(ROOT, "data", "press-culture.json"), encoding="utf-8"))["culture"]
     li = linkedin(by)
     try:
@@ -336,7 +337,8 @@ def build(offline=False):
                     "contacts": sorted(({k: r[k] for k in ("name", "outlet", "state", "date", "layer", "answer")}
                                         for r in rows), key=lambda r: (r["state"], r["date"], r["outlet"])),
                     "linkedin": links, "quality": good, "writers": len(writers),
-                    "advice": "Genoeg verzameld, nu benaderen." if good == "sterk" else
+                    "search": "" if good == "sterk" else "uitgezocht" if mid in dry else "nog te vinden",
+                    "advice": "Genoeg verzameld, nu benaderen." if good == "sterk" else dry[mid]["note"] if mid in dry else
                     ("Alleen nog zoeken bij " if good == "redelijk" and missing else "Nog een paar schrijvers bij " if good == "redelijk" else "Eerst schrijvers bij ") + (
                         ", ".join(missing[:4]) if missing else "de grote titels") + "."})
     rank = {"versturen": 0, "lijst": 0, "gedaan": 1, "archief": 2}

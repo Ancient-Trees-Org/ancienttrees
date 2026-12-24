@@ -1,4 +1,5 @@
 """press_map.py: the title match, the interest score and the tree goal. No network, no private files."""
+import json
 import os
 import sys
 
@@ -22,6 +23,9 @@ def main():
     # The score is potential only: people, income and culture, never what we did there.
     assert x.potential(335, 86000, 5) == [40, 35, 25]
     assert sum(x.potential(124, 33800, 5)) > sum(x.potential(52, 36000, 4)) > sum(x.potential(24, 14000, 4))
+    with open(os.path.join(x.ROOT, "data", "press-dry.json"), encoding="utf-8") as f:
+        dry = json.load(f)["dry"]
+    assert dry and all(d["date"] and d["note"] for d in dry.values())
     assert x.tree_goal(0.6) == 20 and x.tree_goal(335) == 100
     assert x.mail_goal(0.6) == 10 and x.mail_goal(124) == 55 and x.mail_goal(1450) == 60
     # LinkedIn: mail first, then a week, then him; each person once.
