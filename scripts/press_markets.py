@@ -566,11 +566,7 @@ def digest_parts():
     # 2026-12-17); outreach_send.py refuses them until the same day.
     from outreach_send import PRESS_QUIET_UNTIL
     quiet = today() < PRESS_QUIET_UNTIL
-    label = ("Press lists waiting until %s" % PRESS_QUIET_UNTIL if quiet
-             else "Press lists ready for your yes")
-    ask = "Nothing to do: no new press mail before that day." if quiet else 'Say "ja" in a session to send.'
-    rows.append(("Press map", "per country", '<p><a href="http://127.0.0.1:8766/press.html" target="_blank">'
-                 "Open the press map</a>: who was mailed, what is ready and what each country still needs.</p>", False))
+    label, ask = "Press lists ready for your yes", 'Say "ja" in a session to send.'
     # One table, the mail once (Hidde, 2026-12-15: "critically look at the dd":
     # sixteen samples of one text were ~190 lines). Every list sends the same
     # mail; only the greeting and the P.S. tree differ, so the table names the
@@ -595,8 +591,9 @@ def digest_parts():
                  "to %s</summary>%s</details><p>%s</p>"
                  % ("".join(trs), h.escape(m.get("outlet") or m.get("to") or ""), pre % h.escape(m.get("body", "")),
                     ask))
-    rows.append((label, "%d lists, %d mails" % (
-        len(ready), sum(len(d["mails"]) for _p, d in ready)) if ready else 0, inner or None, bool(ready) and not quiet))
+    if not quiet:       # the press map row carries what is ready while they wait
+        rows.append((label, "%d lists, %d mails" % (
+            len(ready), sum(len(d["mails"]) for _p, d in ready)) if ready else 0, inner or None, bool(ready)))
 
     yday = (datetime.date.today() - datetime.timedelta(days=1)).isoformat()
     sent = [r for r in press_rows() if (r.get("date") or r.get("sent_at") or "")[:10] >= yday]
@@ -604,21 +601,12 @@ def digest_parts():
     by = {}
     for r in sent:
         by.setdefault(re.sub(r"^press-|-\d{4}-\d{2}-\d{2}$", "", str(r.get("batch") or "?")), []).append(r)
-    rows.append(("Press mails sent since yesterday", len(sent), "".join(
+    if sent:
+        rows.append(("Press mails sent since yesterday", len(sent), "".join(
         '<details><summary style="cursor:pointer">%s: %d</summary><ul>%s</ul></details>' % (
             h.escape(b), len(rs), "".join("<li>%s</li>" % h.escape(r.get("outlet") or r.get("to") or "")
                                           for r in rs))
         for b, rs in sorted(by.items(), key=lambda kv: -len(kv[1]))) or None, False))
-
-    due = linkedin_due()
-    rows.append(("LinkedIn to send (mailed 7+ days, no answer)", len(due), "".join(
-        '<div style="border-top:1px solid #eee;padding:8px 0"><b>%s</b>, %s (%s, mailed %s)<br>%s'
-        '<pre style="white-space:pre-wrap;font:inherit;background:#f4f1ea;padding:8px 10px;border-radius:8px">%s</pre>'
-        '</div>' % (h.escape(d["name"]), h.escape(d.get("outlet") or ""), h.escape(d["market"] or "?"),
-                    d["mailed"], ('<a href="%s" target="_blank">profile</a>' % h.escape(d["linkedin_url"]))
-                    if d.get("linkedin_url") else
-                    ('<a href="%s" target="_blank">find on LinkedIn</a>' % h.escape(linkedin_search(d["name"]))),
-                    h.escape(d.get("note") or "(no note on file)")) for d in due) or None, bool(due)))
 
     sc = score()
     total = sum(v[1] for r in sc.values() for v in r.values())

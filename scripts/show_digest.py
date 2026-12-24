@@ -1168,6 +1168,19 @@ def compose(md, star_html, last_look):
         rows.append(_row("Mail in your spam", "could not look", inner="<p>%s</p>" % html.escape(str(e)[:120]), odd=True))
     # The press machine (Hidde, 2026-12-11: "make this a habit machine not
     # randomly"): lists the night task made, what went, LinkedIn due, the score.
+    # The press map and its LinkedIn list open from here, with today's numbers
+    # (Hidde, 2026-12-24: "kun je deze perskaart integreren in de dd").
+    try:
+        import press_map
+        d = job("pressmap", press_map.write)
+        now_li = sum(1 for m in d["markets"] if m["status"] != "archief"
+                     for p in m["linkedin"] if p["when"] == "nu")
+        rows.append(_row("Press map", "%d mailed, %d ready" % (
+            sum(m["mailed"] for m in d["markets"]), sum(m["ready"] for m in d["markets"])),
+            href="http://127.0.0.1:8766/press.html"))
+        rows.append(_row("LinkedIn to send", now_li, href="http://127.0.0.1:8766/press.html#linkedin"))
+    except Exception as e:  # noqa: BLE001
+        rows.append(_row("Press map", "?", inner="<p>%s</p>" % html.escape(str(e)[:120])))
     try:
         import press_markets
         for label, value, inner, odd in press_markets.digest_parts():
@@ -1306,6 +1319,7 @@ def main():
         "days": lambda: daily_digest.day_by_day_section(datetime.date.today()),
         "star": lambda: north_star_html(datetime.date.fromisoformat(day) + datetime.timedelta(days=1)),
         "quality": quality.assess,
+        "pressmap": __import__("press_map").write,
         "photos": lambda: subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "reader_photos.py")],
                                          capture_output=True, text=True, timeout=900).stdout})
     md = fresh_answers(md)
@@ -1401,12 +1415,6 @@ def main():
                 f.write(page)
         except OSError as e:
             print("could not write %s (%s)" % (folder, e))
-    # The press map beside it (Hidde, 2026-12-24); a failure never costs him the digest.
-    try:
-        import press_map
-        press_map.write()
-    except Exception as e:  # noqa: BLE001
-        print("press map: %s" % str(e)[:120])
     if digest_state.done(token, looked.number(now), day):
         print("digest page: up to date")
     else:
