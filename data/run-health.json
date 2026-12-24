@@ -2,162 +2,6 @@
  "note": "One record per night run, written by the workflow's own Run health step, never by the run. A run cannot leave this empty by giving up, which is the entire point: on 2026-08-15 four runs ended after nine minutes of a sixty minute window and left no trace at all. 'denials' counts commands the allowlist refused; it read 4 to 25 until 2026-08-15 and has returned null since, because the SDK key it reads went away. Treat a null as a broken instrument, not a zero.",
  "runs": [
   {
-   "started": "2026-10-12T18:55:34+00:00",
-   "date": "2026-10-12",
-   "run_id": "38294119439",
-   "minutes": 87.8,
-   "minutes_basis": "measured",
-   "attempts": 4,
-   "turns": 179,
-   "denials": 0,
-   "denials_source": "permission_denials: no names in the record",
-   "ended": "success",
-   "tokens": 1275944,
-   "claims_held": [],
-   "commits": 20,
-   "cities_touched": 34,
-   "cities": [
-    {
-     "city": "amersfoort",
-     "trees": 0
-    },
-    {
-     "city": "ancient-bristlecone-pine-forest",
-     "trees": 0
-    },
-    {
-     "city": "crecy-en-ponthieu",
-     "trees": 0
-    },
-    {
-     "city": "dengfeng",
-     "trees": 0
-    },
-    {
-     "city": "enschede",
-     "trees": 0
-    },
-    {
-     "city": "fontaine-belfort",
-     "trees": 0
-    },
-    {
-     "city": "fonte-colombo",
-     "trees": 0
-    },
-    {
-     "city": "gornja-stubica",
-     "trees": 0
-    },
-    {
-     "city": "guernica",
-     "trees": 0
-    },
-    {
-     "city": "himi",
-     "trees": 0
-    },
-    {
-     "city": "horn-bremen",
-     "trees": 0
-    },
-    {
-     "city": "iheya",
-     "trees": 0
-    },
-    {
-     "city": "krasnystaw",
-     "trees": 0
-    },
-    {
-     "city": "matera",
-     "trees": 0
-    },
-    {
-     "city": "nyingchi",
-     "trees": 0
-    },
-    {
-     "city": "pagramantis-regional-park",
-     "trees": 0
-    },
-    {
-     "city": "plauginiai-forest",
-     "trees": 0
-    },
-    {
-     "city": "rannee",
-     "trees": 0
-    },
-    {
-     "city": "raudone",
-     "trees": 0
-    },
-    {
-     "city": "salzburg",
-     "trees": 0
-    },
-    {
-     "city": "ueda",
-     "trees": 0
-    },
-    {
-     "city": "uzovska-panica",
-     "trees": 0
-    },
-    {
-     "city": "velke-borove",
-     "trees": 0
-    },
-    {
-     "city": "velke-opatovice",
-     "trees": 0
-    },
-    {
-     "city": "venlo",
-     "trees": 0
-    },
-    {
-     "city": "venon",
-     "trees": 0
-    },
-    {
-     "city": "vilnius",
-     "trees": 0
-    },
-    {
-     "city": "vorden",
-     "trees": 0
-    },
-    {
-     "city": "wessobrunn",
-     "trees": 0
-    },
-    {
-     "city": "wolfheze",
-     "trees": 0
-    },
-    {
-     "city": "xhoris",
-     "trees": 0
-    },
-    {
-     "city": "yabu",
-     "trees": 0
-    },
-    {
-     "city": "zalgiriai",
-     "trees": 0
-    },
-    {
-     "city": "zehdenick",
-     "trees": 0
-    }
-   ],
-   "trees": 0,
-   "logged": true
-  },
-  {
    "started": "2026-10-12T20:25:49+00:00",
    "date": "2026-10-12",
    "run_id": "38298455264",
@@ -13070,6 +12914,31 @@
    "trees": 0,
    "logged": true,
    "other_files": 9
+  },
+  {
+   "started": "2026-12-24T10:31:54+00:00",
+   "date": "2026-12-24",
+   "run_id": "51565612725",
+   "minutes": 8.2,
+   "minutes_basis": "measured",
+   "attempts": 4,
+   "turns": 82,
+   "denials": 2,
+   "denials_source": "permission_denials: Bash(git), Bash(sed ; git ; git | tail ...)",
+   "ended": "success",
+   "tokens": 934777,
+   "claims_held": [],
+   "commits": 7,
+   "cities_touched": 1,
+   "cities": [
+    {
+     "city": "cardiff",
+     "trees": 0
+    }
+   ],
+   "trees": 0,
+   "logged": true,
+   "other_files": 8
   }
  ],
  "schedule_changes": [

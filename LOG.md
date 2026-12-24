@@ -7,12 +7,34 @@
 - Both apps: an old link to a tree without a page opens that tree (WebLink.swift, WebLink.kt), from the next builds.
 - Next: nothing structural until a week after the January core update. First look then, verdict end of March 2027.
 
+## 2026-12-24 night run (fourth attempt): nothing to ship
+
+- Same state: no claims, leads.py --ready 0, own research paused, no reader work waiting. The iOS "failure" on build 53 (run 51566000005) is two cancelled jobs (look, test) and two skipped, no failed step: a later push cancelled it. The earlier scheduled-CI failures still need a session on the Mac. The open BUG row is the Perth count, waiting on the reader. Nothing written.
+
+## 2026-12-24 night run (third attempt): nothing to ship
+
+- No claims stood, leads.py --ready is 0, every verified research file is stale or a duplicate, own research is paused, reader_words has nothing waiting. The only open BUG row is the Perth tree count (ESC-2026-12-15), which waits for Hidde to say whether the bare count on a hand-moved map is enough. The iOS scheduled CI failure needs a session on the Mac.
+
+## 2026-12-24 reader judge: nothing from readers, one more test upload held
+
+- No product change. The only queued photograph (ccfe17da, sent for the Totteridge Yew lon_001) was again our own UI-test account ("Demo", the test phone's Amsterdam point) with the shrine camphor picture. Held `wrong_tree` as test data, nothing on the page changed, no mail.
+- Nothing else waited: no copyright notices, reports, note checks, reader edits, feedback, further photographs or mailed words. The 12 own-account leads in _sightings.json stay as they were. `--unjudged` was 0 at the start and the end; qa source checks, preflight (0 problems) and i18ncheck are clean.
+
+## 2026-12-24 night run (second attempt): nothing to ship
+
+- Resolved a rebase clash with the reader judge (kept its judged Cardiff photo entries, dropped my older queued copy). No claims stood; leads.py --ready 0; every verified research file left is stale, a duplicate within 50 m or an id clash (not writable without a hand fold); own research paused. iOS CI is queued, not red: the recent runs were cancelled by newer pushes.
+
 ## 2026-12-24 reader judge: two Bute Park photographs live, one sent for the ginkgo shows another tree
 
 - **The Old Man's Wood Beech (Cardiff, crd_005) has its first photograph**: the whole tall beech from its foot at the edge of the wood, its tag on the trunk, taken 3 m from our pin, so the pin moved there.
 - **The Sunken Lawn Dawn Redwood (crd_011)** got a second reader's photograph, from another side of the lawn. It went in the gallery behind the lead. Neither my look nor the blind look could match a feature between the two. Nothing conflicts and the position is 76 m from our pin, so it is not held.
 - **Held: the photograph sent for the Sunken Lawn Ginkgo (crd_007)**, `doubt_location`. It shows a tree forking low into several stems, with seed balls hanging on long stalks and big lobed leaves underfoot: a plane or sweetgum, not our single-stemmed ginkgo. The photo has no location kind (an older build) and lies 75 m from our approximate pin, so the spot cannot settle which tree it is. The `photo_elsewhere` question was printed. There was no mail, because the sighting has no submissions row. **For a session:** send that question to the account's address as a one-mail batch (sighting d0f93b6e). The same person is being invited as Cardiff's ambassador today.
 - Nothing else was waiting: no copyright notices, reports, note checks, reader edits, feedback or mailed words. The 12 `lead` rows in _sightings.json are our own account's (`mine`) and were left alone as before. `--unjudged` was 0 at the start and the end. qa source checks are clean, preflight shows 0 problems and i18ncheck is clean.
+## 2026-12-24 night run (10:31 UTC window): checked, nothing to ship
+
+- Rung 1: three new tree notes read and marked seen (Lübeck note is pasted web text, Caesar of Calvert gives an age, Chiang Mai is a visit tip); note_checks had nothing new. Three reader photographs (crd_005, crd_007, crd_011) wait for the reader judge, which owns them; nothing over 24 hours.
+- Rung 2: health.py red on the iOS run and one open app bug. The iOS failure at 08:17 was the BottomSheet.swift compile error, already fixed on main by 0313ca21b, and a newer run is building. The open bug (Perth tree count) waits for the reader to confirm.
+- Rungs 5 to 9: own research is paused, 0 leads ready to write, pagegaps shows no real species gap, no stuck recognition lines. Photo shortlist holds only a CC BY-SA 2.0 candidate, which the CC 4.0 rule bars. Did nothing useful beyond this, and no tree was added.
 
 ## 2026-12-24 Android spacing: compared with the iPhone as it is now
 

@@ -181,7 +181,9 @@ export async function GET() {
       // The country has its own page at /<slug>, the rule [country].astro
       // builds by, so the app's share button links only to pages that exist
       // (Hidde, 2026-11-04: "Japan ook deelbaar, net zoals een stad").
-      ...(inCountry.filter(cityIsRenderable).length >= COUNTRY_MIN_CITIES ? { page: true } : {}),
+      // Said on every row, true or false, since the Google cut (2026-12-24): a
+      // field that was on every row and then is missing can stop an old app.
+      page: inCountry.filter(cityIsRenderable).length >= COUNTRY_MIN_CITIES,
     };
   }).filter((c) => c.count > 0);
 
