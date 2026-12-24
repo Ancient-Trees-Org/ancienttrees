@@ -2648,6 +2648,22 @@
     "species": "Stewartia"
    }
   },
+  "52e794da-1515-4ec2-9c97-503dd4b9cec1": {
+   "seen_at": "2026-12-24T14:45:08",
+   "tree": "castellon-de-la-plana/cdp_001",
+   "values": {
+    "age": null,
+    "girth_cm": 600,
+    "lat": 39.977246,
+    "lng": -0.060214,
+    "months": [
+     12
+    ],
+    "name": "Big rubber tree by Castello de Plana shopping centre.",
+    "note": "a666e1b510a2b3b6",
+    "species": "Rubber Fig"
+   }
+  },
   "5448d534-dcde-45d8-bc09-d6c316ef2ac0": {
    "seen_at": "2026-12-12T11:07:02",
    "tree": "velletri/vlt_001",
