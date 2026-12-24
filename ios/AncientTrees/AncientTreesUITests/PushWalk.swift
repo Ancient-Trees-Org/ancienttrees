@@ -97,10 +97,17 @@ final class PushWalk: XCTestCase {
         app.launchArguments = base + ["-pushdenied", "-tab=2", "-settings", "-notifications", "-mailbox"]
         app.launch()
         let on = app.buttons["push-turn-on"].firstMatch
-        XCTAssertTrue(on.waitForExistence(timeout: 20))
-        on.tapWhenSettled()
         let open = app.buttons["permission-open-settings"].firstMatch
-        XCTAssertTrue(open.waitForExistence(timeout: 10), "no way back")
+        XCTAssertTrue(on.waitForExistence(timeout: 20))
+        // The page rebuilds itself when the phone's answer and the server's arrive, and
+        // on a busy runner the button was gone between the look and the tap (scheduled
+        // runs of 2026-12-24, "Activation point invalid"). Find it again and tap only
+        // what has settled, until the sheet is up.
+        for _ in 0..<4 where !open.exists {
+            if on.waitForExistence(timeout: 10), on.waitUntilSettled(timeout: 10) { on.tap() }
+            if open.waitForExistence(timeout: 6) { break }
+        }
+        XCTAssertTrue(open.exists, "no way back")
         XCTAssertFalse(app.buttons["permission-decline"].exists)
         // By its label: PermissionRecovery's own identifier covers the cross's.
         app.buttons["Close"].firstMatch.tapWhenSettled()
