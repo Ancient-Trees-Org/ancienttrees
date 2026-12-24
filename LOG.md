@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-24 night run (third attempt): nothing to write, smoke fix still unproven
+
+- No claims stood. `leads.py --ready` lists one lead (Winnipeg cottonwood, no source). `passcheck.py --pending` is mostly stale files, and the real shelf is under the six-candidate floor. Own research stays paused.
+- Smoke test: the fix in 347456645 has not run yet, because its push run was skipped and this runner cannot dispatch smoke.yml (HTTP 403). Someone with access needs to rerun it.
+- The open BUG row (Perth count, ESC-2026-12-15) waits for the reader or Hidde, so I left it.
+
 ## 2026-12-24 night run (second attempt): smoke test fixed at the cause, nothing published
 
 - **Smoke test:** the last three runs died on the same Chrome timeout on /nl/amsterdam.html. Reproduced against the live site: that address is now a one-line redirect stub (THE GOOGLE CUT removed translations), and the fit check and the every-button sweep (which picks an `es/*/*.html` page) measured stubs, which hang on their own redirect. The page is fine; the test's picks were stale. smoke_test.py now skips moved stubs when choosing translated pages. Not yet proven green: the next push run is the check. If the `.ambassador-apply` or settings-heart lines still fail, they are separate.
