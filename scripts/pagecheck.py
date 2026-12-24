@@ -231,6 +231,9 @@ WALK_JS = r"""
     const b = m.getBoundingClientRect();
     return {k: m.dataset.walk, x: b.left + b.width / 2, y: b.top + b.height / 2,
             w: b.width, h: b.height, pos: getComputedStyle(m).position,
+            // A pin under a filter chip cannot be tapped by anybody; the walk
+            // tapped the chip instead (California, 2026-12-24).
+            free: m.contains(document.elementFromPoint(b.left + b.width / 2, b.top + b.height / 2)),
             active: m.classList.contains('active'), name: m.getAttribute('aria-label') || ''};
   });
   return {
@@ -298,7 +301,7 @@ def walk(browser, base, path, embedded, size):
             bad.append("the search field fills only part of its pill (%s), so most of it takes no click" % narrow[0])
 
         # Pointing at a pin.
-        seen = [p for p in s0["pins"] if _inside(p, m)]
+        seen = [p for p in s0["pins"] if p["free"] and _inside(p, m)]
         if not seen:
             bad.append("no pin stands inside the map to point at")
             return bad
@@ -341,7 +344,7 @@ def walk(browser, base, path, embedded, size):
 
         # A click on a pin opens the card beside it.
         s4 = page.evaluate(WALK_JS)
-        live = [p for p in s4["pins"] if _inside(p, m)]
+        live = [p for p in s4["pins"] if p["free"] and _inside(p, m)]
         if live:
             t = live[len(live) // 2]
             page.mouse.click(t["x"], t["y"])
