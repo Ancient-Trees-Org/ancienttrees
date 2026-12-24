@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-24 daily publish: queue empty
+
+- **Daily publish: queue empty.** The only builder and verified files added since the 2026-12-23 check are the Canada ones (build_canada_2026_12_24.py). Their fourteen trees were compared with data/cities by position and name: the eleven that were written are live, and the other three (the Goldstream redcedar, the Prospector's Trail firs, Reader's Blue Spruce) were left out on purpose, see the Canada entry. They do not wait for the pace. Nothing published by this run.
+- For Hidde: the daily task "publish-held-trees-daily" can be switched off under Scheduled; it has now found nothing four days in a row.
+
 ## 2026-12-24 night run, third attempt (18:51): nothing shipped, nothing to ship
 
 - **Rung 2 read, no code fault.** The newest iOS runs on main (the push at 13:37 and the scheduled one at 12:14) failed because GitHub could not give them a macOS runner ("job was not acquired ... capacity constraints"). The tests that did get a runner (look, floor-look) passed, so no fix applies; the next scheduled run decides. The smoke test's latest runs are skipped (LOG-only pushes), so the 16:37 fix has not been seen green yet. The one open app BUG (Perth count) waits for the reader's word, and the open CUT row is not a run's.
