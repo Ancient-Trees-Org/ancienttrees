@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-24 the Android spacing check: no people in it, and a second look
+
+- **Readers' names are out of data/ios-frames.json** (explore, feed, visitors), and `without_people()` keeps them out when the iPhone is measured again: a name does not belong in a public file, and who sent the newest photograph changes by the hour, which failed the check on two rows 191 points off.
+- **A screen that did not open is opened once more** (`unopened()`): on GitHub's emulator the tree page was read while the search still stood there. A second miss still fails.
+
 ## 2026-12-24 night run (fourth attempt): nothing to ship
 
 - Same state: no claims, leads.py --ready 0, own research paused, no reader work waiting. The iOS "failure" on build 53 (run 51566000005) is two cancelled jobs (look, test) and two skipped, no failed step: a later push cancelled it. The earlier scheduled-CI failures still need a session on the Mac. The open BUG row is the Perth count, waiting on the reader. Nothing written.

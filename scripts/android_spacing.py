@@ -116,6 +116,24 @@ def kinds_fit(e, n):
 
 # ---------------------------------------------------------------- the iPhone
 
+OPENS_PROFILE = ", open profile"
+AGO = re.compile(r"^·? ?\d+ ?(s|m|h|d|w|min)$")
+
+
+def without_people(els):
+    """The elements without the people in them: who sent the newest photographs is
+    live, so it says nothing about spacing (another hour, another order: Android
+    failed on two names 191 off, 2026-12-24), and a reader's name does not
+    belong in a public file. Their first letter and "2h ago" go with the name."""
+    names = {e["label"][:-len(OPENS_PROFILE)] for e in els if e["label"].endswith(OPENS_PROFILE)}
+    if not names:
+        return els
+    return [e for e in els
+            if not e["label"].endswith(OPENS_PROFILE) and e["label"] not in names
+            and not AGO.match(e["label"])
+            and not (e["t"] == "StaticText" and len(e["label"].strip()) == 1 and e["label"] != "·")]
+
+
 def ios_from_dump(path):
     import appfit
     screens = appfit.parse(pathlib.Path(path).read_text())
@@ -162,7 +180,7 @@ def ios_from_dump(path):
             out_top = {"t": "SheetTop", "id": "sheet-top", "label": "", "y": round(p.y, 1), "h": 0.0,
                        "x": round(p.x, 1), "w": round(p.w, 1), "s": "fixed"}
             els.append(out_top)
-        out[s["name"]] = {"w": s["w"], "h": s["h"], "els": els}
+        out[s["name"]] = {"w": s["w"], "h": s["h"], "els": without_people(els)}
     IOS_FRAMES.write_text(json.dumps(out, indent=0, ensure_ascii=False) + "\n")
     print(f"wrote {IOS_FRAMES.relative_to(ROOT)}: {len(screens)} screens")
 
@@ -936,6 +954,15 @@ def judge(screen, ios, xml_pages, density, safe_and, screen_h_dp, allowed, h_pen
             "failing": sum(1 for r in rows if r["fails"])}
 
 
+def unopened(name, ios, density, h_dp, safe):
+    """True when the pages just read hold nothing of this screen (the judge's own
+    measure of "the screen did not open")."""
+    if not ios or len(ios["els"]) < 3:
+        return False
+    pages = [p.read_text() for p in sorted(XML_DIR.glob(f"{name}-[0-9]*.xml"))]
+    return not pages or judge(name, ios, pages, density, safe, h_dp, [])["matched"] < 2
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--ios-dump")
@@ -997,6 +1024,12 @@ def main():
                 for name in names:
                     print(f"  {name}", flush=True)
                     dump_screen(adb, name, list(FRAMES[name]), PAGES, density)
+                    # THE SCREEN BEFORE IT still stood there (CI, 2026-12-24: the tree
+                    # page was read as the search under it, and the app then started
+                    # over): once more, and only a second miss is a fault.
+                    if unopened(name, ios_all.get(name), density, h_px * 160 / density, (top, bottom)):
+                        print(f"  {name}: nothing of it on the screen, once more", flush=True)
+                        dump_screen(adb, name, list(FRAMES[name]), PAGES, density)
             finally:
                 adb.shell("wm", "density", "reset")
             XML_DIR.mkdir(parents=True, exist_ok=True)
