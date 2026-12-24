@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-25 night run (window from 23:55): iOS scheduled red traced to one flaky test
+
+- **Rung 2: the iOS app's scheduled runs (12:14 and 21:49) failed on a real test, not on capacity.** `PushWalk.testAfterANoItSaysHow`: the "Turn on notifications" button existed, then was gone ("Activation point invalid", then no match) because the settings page rebuilds when the phone's and the server's answers arrive. Not a product fault. The test now finds the button again and taps only a settled one, up to four times, until the recovery sheet is up. Not compiled here (Linux runner); the next iOS run on main is the proof. No visible change.
+- The one open app BUG row (Perth tree count) still waits for the reader and Hidde's word, as logged.
+
 ## 2026-12-24 reader judge: one test upload held, nothing else waiting
 
 - No product change. The only queued photograph (343aede4, sent for the Totteridge Yew lon_001) was again our own UI-test account ("Demo", the test phone's Amsterdam point) with the shrine camphor picture. Held `wrong_tree` as test data. Nothing on the page changed and no mail went out.
