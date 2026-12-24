@@ -19,6 +19,14 @@ Severities: **BLOCKER** (the site is wrong or broken; runs treat as rung 2),
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-24
+
+Last 24 hours: one data commit (Chiang Mai cnx_001 gets a second reader photograph in the gallery, the lead unchanged), plus the Android/iOS adding-a-tree work from 12-23. Built chiang-mai.html and its yang na page: no em dashes, the new photograph is a reader's, all rights reserved, with no name printed, as the 2026-09-04 rule requires.
+
+- WARN APP signin-email.png (sign-in sheet): the toggle "Weekly tree mail and updates" offers a mail that does not exist yet. The 2026-12-23 compliance entry records the weekly tree mail as off until Hidde's word. Hard list / CLAUDE.md "promising what is not there"; either the toggle waits until the mail does, or the label says what is actually sent. FOR HIDDE only if he wants the toggle kept as an opt-in collected ahead of the mail.
+- NOTE APP search.png: the tab bar and Add button float over the iOS keyboard-tip sheet ("Speed up your typing...") in the SE sweep. This is the simulator's first-run keyboard dialog, not our screen; the sweep could dismiss it so the search state is seen clean.
+- NOTE APP profile.png and refused.png: Settings shows Location "On" while the refused sheet (location off) is the same session's other state. Different sweep states, no contradiction on a single screen.
+
 ## 2026-12-23 compliance
 
 - profile-numbers-page-not-on-privacy (session): the new numbers page behind a profile (countries, species, oldest trees, most popular contribution, Plus leaderboard waitlist card) is not named in the privacy page's profile paragraph or waitlist sentence (GDPR art. 13).
