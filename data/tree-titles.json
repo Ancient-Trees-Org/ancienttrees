@@ -9999,6 +9999,16 @@
 "pt": "A tília do Huntington Castle",
 "ja": "Huntington Castleのボダイジュ"
 },
+"cgn_001": {
+"en": "The Ash of Buthier",
+"nl": "De es van Buthier",
+"de": "Die Esche von Buthier",
+"fr": "Le frêne de Buthier",
+"es": "El fresno de Buthier",
+"it": "Il frassino di Buthier",
+"pt": "O freixo de Buthier",
+"ja": "ビュティエのトネリコ"
+},
 "cgo_001": {
 "en": "The Great Beech of Casargo",
 "nl": "De grote beuk van Casargo",
@@ -28879,6 +28889,16 @@
 "pt": "O lariço barbudo do caminho do Col du Bard",
 "ja": "Col du Bardの小道のひげのカラマツ"
 },
+"lsa_002": {
+"en": "The Chestnut of Derby",
+"nl": "De kastanje van Derby",
+"de": "Die Kastanie von Derby",
+"fr": "Le châtaignier de Derby",
+"es": "El castaño de Derby",
+"it": "Il castagno di Derby",
+"pt": "O castanheiro de Derby",
+"ja": "デルビーのクリの木"
+},
 "lsb_001": {
 "en": "Japanese Chestnut at Saint John the Apostle",
 "nl": "De Japanse kastanje bij Saint John the Apostle",
@@ -42729,6 +42749,16 @@
 "pt": "A tramazeira de Rannoch",
 "ja": "Rannochのナナカマド"
 },
+"rnn_001": {
+"en": "The Great Larch of Artalle",
+"nl": "De grote lariks van Artalle",
+"de": "Die große Lärche von Artalle",
+"fr": "Le grand mélèze d'Artalle",
+"es": "El gran alerce de Artalle",
+"it": "Il grande larice di Artalle",
+"pt": "O grande lariço de Artalle",
+"ja": "アルタルの大カラマツ"
+},
 "rob_001": {
 "en": "The Great Linden of the Muhlacker",
 "nl": "De grote linde van de Muhlacker",
@@ -52449,6 +52479,16 @@
 "pt": "Azinheira dos capuchinhos",
 "ja": "カプチン会のセイヨウヒイラギガシ"
 },
+"vgr_001": {
+"en": "The Great Larch of Arolla",
+"nl": "De grote lariks van Arolla",
+"de": "Die große Lärche von Arolla",
+"fr": "Le grand mélèze d'Arolla",
+"es": "El gran alerce de Arolla",
+"it": "Il grande larice di Arolla",
+"pt": "O grande lariço de Arolla",
+"ja": "アローラの大カラマツ"
+},
 "vgs_001": {
 "en": "The Old Yew of Vigeois",
 "nl": "De oude taxus van Vigeois",
@@ -53938,6 +53978,26 @@
 "it": "La quercia millenaria di Veryn",
 "pt": "O carvalho milenar de Veryn",
 "ja": "Verynの千年オーク"
+},
+"vsv_001": {
+"en": "The Great Larch of Bien",
+"nl": "De grote lariks van Bien",
+"de": "Die große Lärche von Bien",
+"fr": "Le grand mélèze de Bien",
+"es": "El gran alerce de Bien",
+"it": "Il grande larice di Bien",
+"pt": "O grande lariço de Bien",
+"ja": "ビアンの大カラマツ"
+},
+"vsv_002": {
+"en": "The Sycamore of Dégioz",
+"nl": "De esdoorn van Dégioz",
+"de": "Der Bergahorn von Dégioz",
+"fr": "L'érable sycomore de Dégioz",
+"es": "El arce blanco de Dégioz",
+"it": "L'acero di monte di Dégioz",
+"pt": "O bordo de Dégioz",
+"ja": "デジョのセイヨウカジカエデ"
 },
 "vwa_001": {
 "en": "American Chestnuts at the O. O. Howard House",

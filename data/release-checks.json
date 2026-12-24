@@ -2,6 +2,29 @@
  "_about": "Every release check (scripts/release_check.py): when, which platform, which commit, ready or not. Newest first.",
  "runs": [
   {
+   "run": "2026-12-24-1012-ios",
+   "platform": "ios",
+   "commit": "c77d328ad",
+   "ready": false,
+   "passed": 16,
+   "stages": 26,
+   "failed": [
+    "ios-other-walks"
+   ],
+   "not_run": [
+    "ios-buttons",
+    "ios-wall",
+    "ios-signed-out",
+    "ios-lang-nl",
+    "ios-lang-fr",
+    "ios-lang-es",
+    "ios-lang-it",
+    "ios-lang-pt",
+    "ios-lang-ja"
+   ],
+   "finished": "2026-12-24T10:59:58"
+  },
+  {
    "run": "2026-12-23-2205-ios",
    "platform": "ios",
    "commit": "80d242bde",

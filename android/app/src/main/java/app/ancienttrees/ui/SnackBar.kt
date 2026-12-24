@@ -63,6 +63,20 @@ data class Snack(
 fun snackMillis(s: Snack): Long = if (s.onlyWayBack) 10_000L else 4_000L
 
 /** Any screen posts a snack through this; the app root draws it. */
+/** How tall a tapped pin's card stands, per tab (0 the map, 2 the profile's map), and
+ *  nothing while no pin is chosen: the bar stands above it (Hidde, 2026-12-24: it
+ *  covered the card and the bookmark just tapped; RootSnackLift). In pixels. */
+val pinCardHeight = androidx.compose.runtime.mutableStateMapOf<Int, Int>()
+
+/** The bar is up: over a pin's card the location button steps aside for it. */
+var snackUp by mutableStateOf(false)
+
+/** 16 above a pin's card, the margin at its sides, from the system bar's top. [card]
+ *  includes the 14 its shadow has on top; under it lie TreePlaceBody's point and the
+ *  bar's depth + 8 (MapSheet), and on the map tab the 9 more its header keeps ([under]). */
+@Composable
+fun snackLiftAbove(card: Dp, under: Dp = 0.dp): Dp = card - 14.dp + 1.dp + TabBar.floatDepth + 8.dp + 16.dp + under
+
 val LocalSnack = compositionLocalOf<(Snack) -> Unit> { {} }
 
 /** SwiftUI's .easeIn. */
@@ -74,6 +88,7 @@ val SignedInIcon: ImageVector = Sym.CheckCircleFill
 fun SnackBar(snack: Snack?, lift: Dp, viewLabel: String, undoLabel: String, dismiss: () -> Unit, modifier: Modifier = Modifier) {
     val brand = Brand.colors
     val a11y = androidx.compose.ui.platform.LocalAccessibilityManager.current
+    androidx.compose.runtime.SideEffect { snackUp = snack != null }
     LaunchedEffect(snack?.id) {
         if (snack == null) return@LaunchedEffect
         // Four seconds, ten when Undo is the only way back (2026-12-23, the iPhone's
@@ -107,12 +122,14 @@ fun SnackBar(snack: Snack?, lift: Dp, viewLabel: String, undoLabel: String, dism
                 .padding(horizontal = 16.dp)
                 .padding(bottom = lift)
                 .fillMaxWidth()
+                .testTag("snack")
                 .defaultMinSize(minHeight = 52.dp)
                 .shadow(14.dp, RoundedCornerShape(14.dp), ambientColor = Color.Black.copy(alpha = 0.16f), spotColor = Color.Black.copy(alpha = 0.16f))
                 .background(brand.surface, RoundedCornerShape(14.dp))
                 .border(1.dp, brand.hairline, RoundedCornerShape(14.dp))
                 .padding(start = 16.dp, end = 8.dp)
-                .testTag("snack"),
+                // Two lines (German, large text) keep their air.
+                .padding(vertical = 6.dp),
         ) {
             Icon(s.icon, null, tint = brand.moss, modifier = Modifier.size(20.dp))
             Text(s.text, fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = brand.ink, maxLines = 2, modifier = Modifier.weight(1f))

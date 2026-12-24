@@ -382,7 +382,7 @@ private fun MyTreesInner(
                 }
             }
         }
-        Box(Modifier.fillMaxSize().navigationBarsPadding().graphicsLayer { alpha = place.second }) {
+        if (!(snackUp && selected != null)) Box(Modifier.fillMaxSize().navigationBarsPadding().graphicsLayer { alpha = place.second }) {
             RecentreButton(
                 onClick = { if (granted) recentre++ else onUseMyLocation() },
                 modifier = Modifier
@@ -411,7 +411,7 @@ private fun MyTreesInner(
                     val own = ownAsTrees[t.id]
                     TreePlaceHeader(
                         t, onOpen = { if (own != null) actions.openMine(own.id) else actions.openTree(t) },
-                        onClose = { selected = null }, own = own, mine = mine,
+                        onClose = { selected = null }, own = own, mine = mine, tab = 2,
                     )
                 } else {
                     Box(Modifier.padding(horizontal = 20.dp).padding(bottom = 12.dp)) {

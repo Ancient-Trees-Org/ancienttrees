@@ -177,9 +177,11 @@ struct PinSelection: ViewModifier {
     var open: ((Tree) -> Void)? = nil
     @State private var before: SheetHeight?
     @Environment(\.colorScheme) private var scheme
+    @Environment(Navigator.self) private var navigator
 
     func body(content: Content) -> some View {
         content
+            .environment(\.snackOverMap, selected != nil && navigator.snack != nil)
             // The card stop takes the tree's own height while one is chosen.
             .environment(\.sheetCardFits, selected != nil)
             .environment(\.sheetCardOpen, selected.flatMap { t in open.map { o in { o(t) } } })

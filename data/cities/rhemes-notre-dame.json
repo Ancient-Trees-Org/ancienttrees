@@ -1,0 +1,69 @@
+{
+  "city": "Rhêmes-Notre-Dame",
+  "country": "Italy",
+  "status": "needs_curation",
+  "intro": "Rhêmes-Notre-Dame is a mountain village in a side valley of the Aosta Valley, on the edge of the Gran Paradiso. Above the hamlet of Artalle stands a wood of old larches that protects the houses below from avalanches. Forty-two of the old trees are left, and twenty-one of them are on Italy's national register of monumental trees. The thickest of those is 4.35 metres round and estimated at around 500 years old.",
+  "meta_description": "Above Artalle in Rhêmes-Notre-Dame stands a wood of old larches, 21 of them on Italy's national register. The thickest is 4.35 metres round.",
+  "hero_tree_id": "rnn_001",
+  "oldest_tree_id": "rnn_001",
+  "trees": [
+    {
+      "id": "rnn_001",
+      "name": "The Great Larch of Artalle",
+      "species": "European Larch (Larix decidua)",
+      "age_estimate": "around 500 years, an estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "girth_cm": 435,
+      "height_m": 31.0,
+      "location": {
+        "address": "Protection forest above Artalle, Rhêmes-Notre-Dame, Aosta Valley",
+        "latitude": 45.594836,
+        "longitude": 7.137433,
+        "neighbourhood": "Artalle"
+      },
+      "story": "Felling in the wood above Artalle is said to have been banned since 1600, because the trees protect the hamlet below. Forty-two old larches are left from that time. This is the thickest of the 21 on Italy's national register, 4.35 metres round and 31 metres tall. It is estimated at around 500 years old.",
+      "how_to_recognise": "You can recognise it by the trunk, 4.35 metres round, the thickest of the registered larches here. It stands in the larch wood above Artalle.",
+      "access": "Free, in the Gran Paradiso National Park. The wood is on the slope above Artalle. This is avalanche ground, so check the local bulletin in winter.",
+      "verified_sources": [
+        "https://ilregistrodeglialberi.it/156-larice-rhemes-notre-dame-valle-daosta",
+        "https://italianbotanicaltrips.com/2018/01/08/la-valle-rheme-notre-dame-suoi-larici-antichi/",
+        "italy-masaf.json, no. 18/H262/AO/02"
+      ],
+      "official_register": {
+        "name": "Elenco degli alberi monumentali d'Italia (MASAF), no. 18/H262/AO/02",
+        "url": null
+      },
+      "best_time": {
+        "months": [
+          10
+        ],
+        "kind": "autumn colour",
+        "label": "October, when the larches turn gold before they drop their needles"
+      },
+      "location_precision": "confirmed",
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-24, session, asked for by Hidde. MASAF coordinate, the same tree at the same point on ilregistrodeglialberi.it (Larice di Artalle n. 18, about 505 years, health good). Felling ban since 1600 and 42 larches: italianbotanicaltrips.com. The other 20 register larches (01 to 21/H262) stand within 600 m and share this entry.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ],
+  "question_meta": "Above Artalle in Rhêmes-Notre-Dame stands a wood of old larches, 21 of them on Italy's national register. The thickest is 4.35 metres round.",
+  "question_answer": "The oldest trees we know in Rhêmes-Notre-Dame are the larches above Artalle, estimated at around 500 years. The thickest on the national register is 4.35 metres round.",
+  "question_context": "The wood above Artalle was kept to protect the hamlet, and felling there is said to have been banned since 1600. Forty-two of the old larches are still standing. An Italian tree register estimates them at around 500 years old. We know of no ring count, so treat that as an estimate.\n\nTwenty-one of the larches are on the national register of monumental trees, more than in any other wood in the Aosta Valley. They measure between 3.52 and 4.35 metres round and grow at 1,660 to 1,720 metres above sea level. The tallest reaches 35.5 metres. They stand close together, and an Italian botany site gives that as the reason why the trunks are large but not exceptional.\n\nLarches are the only conifers native to the Alps that drop their needles. In October the whole wood turns gold, and in winter it stands bare. The slope is avalanche ground, so in snow the local bulletin comes first. The next valley to the east, Valsavarenche, has a protection wood of the same kind behind the hamlet of Bien.",
+  "faq": [
+    {
+      "q": "Where do the old larches stand?",
+      "a": "On the slope above the hamlet of Artalle."
+    },
+    {
+      "q": "When is the best time to see them?",
+      "a": "October, when the larches turn gold."
+    }
+  ]
+}

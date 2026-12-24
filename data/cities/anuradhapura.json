@@ -52,10 +52,16 @@
       "how_to_recognise": "You can recognise it as the tree on the highest terrace, about 6.5 metres up behind tall railings and a golden fence. The Bodhi trees on the four terraces below it are younger.",
       "age_basis": "source",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Anuradhapura_Bo_Tree_at_Jaya_Sri_Maha_Bodhi_%282%29.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Pierre André Leclercq, via Wikimedia Commons",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-24",
+        "width": 3000,
+        "height": 4000,
+        "attribution_url": "https://commons.wikimedia.org/wiki/User:Pierre_Andr%C3%A9_Leclercq",
+        "taken_month": 10
       }
     }
   ]

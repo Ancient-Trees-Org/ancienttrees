@@ -54,6 +54,7 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.platform.testTag
 import app.ancienttrees.R
 import app.ancienttrees.feed.shownName
@@ -569,7 +570,7 @@ fun MapTab(
         // button nobody can see). Read through its own derivedStateOf, so a drag
         // recomposes only when it crosses the line, not every frame.
         val controlsShown by remember { derivedStateOf { place.second > 0.01f } }
-        if (!searching && controlsShown) {
+        if (!searching && controlsShown && !(snackUp && selected != null)) {
             Box(
                 Modifier
                     .fillMaxSize()
@@ -626,14 +627,15 @@ fun MapTab(
                     } else if (t == null) {
                         CountStrip(inReach, fold = sheet.pageProgress, atBar = sheet.height == SheetHeight.BAR, place = placeTitle)
                     } else {
-                        TreePlaceHeader(t, onOpen = { openCard(t) }, onClose = { selected = null }, own = ownOf(t), mine = myTrees)
+                        TreePlaceHeader(t, onOpen = { openCard(t) }, onClose = { selected = null }, own = ownOf(t), mine = myTrees, tab = 0)
                     }
                     // THE IPHONE AS IT SHIPS (Hidde, 2026-11-12, "maak hem verder af"):
                     // MapTab.swift's header stacks the count or the place row and the
                     // map-idle marker (1 point, once the map is idle) with its 8
                     // spacing, so 9 more stand under it, count and place row alike.
-                    // Not under a tree's card, which floats just over the tab bar.
-                    if (t == null) androidx.compose.foundation.layout.Spacer(Modifier.height(9.dp))
+                    // Under a tree's card too: the iPhone's stands 21 over the tab item
+                    // (measured 2026-12-24), and without them this one stood 9.
+                    androidx.compose.foundation.layout.Spacer(Modifier.height(9.dp))
                 }
             },
         ) {
@@ -988,7 +990,10 @@ internal fun TreePlaceHeader(
     onClose: () -> Unit,
     own: app.ancienttrees.account.OwnSighting? = null,
     mine: app.ancienttrees.account.MyTrees? = null,
+    /** The tab this card stands on, for the snackbar over it (pinCardHeight). */
+    tab: Int,
 ) {
+    androidx.compose.runtime.DisposableEffect(tab) { onDispose { pinCardHeight.remove(tab) } }
     // The tapped pin has its answer once this card has had a frame.
     LaunchedEffect(tree.id) {
         androidx.compose.runtime.withFrameNanos { }
@@ -1000,6 +1005,7 @@ internal fun TreePlaceHeader(
     val large = LocalDensity.current.fontScale > 1.5f
     Box(
         Modifier
+            .onSizeChanged { pinCardHeight[tab] = it.height }
             .fillMaxWidth()
             .padding(horizontal = 16.dp)
             .padding(top = 14.dp)

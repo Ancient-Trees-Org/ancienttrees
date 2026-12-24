@@ -4711,6 +4711,36 @@
         "The Nakama Banyan Gate"
       ],
       "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_a08f4af5b4315b49066afc94",
+      "place_slug": "lubeck",
+      "place_name": "Lübeck",
+      "date": "2026-12-24",
+      "trees": [
+        "The Fritz Reuter Oak"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_311a78ad7eac7cca45e69aac",
+      "place_slug": "segrie",
+      "place_name": "Ségrie",
+      "date": "2026-12-24",
+      "trees": [
+        "The Pollard Oak of Ségrie"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_0edbcfa5571943fb75fec6af",
+      "place_slug": "cardiff",
+      "place_name": "Cardiff",
+      "date": "2026-12-24",
+      "trees": [
+        "Bute Park Wellingtonia"
+      ],
+      "note": "asked in a P.S. under the photo-live mail (sightings_publish.py)"
     }
   ],
   "requested": [

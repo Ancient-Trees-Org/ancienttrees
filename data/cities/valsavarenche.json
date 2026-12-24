@@ -1,0 +1,102 @@
+{
+  "city": "Valsavarenche",
+  "country": "Italy",
+  "status": "needs_curation",
+  "intro": "Valsavarenche is a side valley of the Aosta Valley that lies entirely within the Gran Paradiso National Park. Behind the hamlet of Bien, nearly ninety old larches protect the houses from avalanches and falling rock. The local tourist office puts them at more than 350 years old, and seven are on Italy's national register of monumental trees. In the main village, Dégioz, about two kilometres away, an old sycamore stands beside the town hall square.",
+  "meta_description": "Nearly ninety old larches guard the hamlet of Bien in Valsavarenche, in the Gran Paradiso National Park. The wood is put at more than 350 years.",
+  "hero_tree_id": "vsv_001",
+  "oldest_tree_id": "vsv_001",
+  "trees": [
+    {
+      "id": "vsv_001",
+      "name": "The Great Larch of Bien",
+      "species": "European Larch (Larix decidua)",
+      "age_estimate": "more than 350 years, by local estimates",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "girth_cm": 438,
+      "height_m": 32.0,
+      "location": {
+        "address": "Protection forest behind the hamlet of Bien, Valsavarenche, Aosta Valley",
+        "latitude": 45.573889,
+        "longitude": 7.214194,
+        "neighbourhood": "Bien"
+      },
+      "story": "Nearly ninety old larches stand behind the houses of Bien and shield the hamlet from avalanches and falling rock. The valley's tourist office puts the wood at more than 350 years old. This is the thickest of the seven larches here on Italy's national register of monumental trees, 4.38 metres round and 32 metres tall.",
+      "how_to_recognise": "You can recognise it by the trunk, 4.38 metres round, the thickest of the registered larches here. It stands in the larch wood behind the houses of Bien.",
+      "access": "Free. The wood is on the slope behind Bien, about 2 km from Dégioz. We found no marked path to the trunk itself. This is avalanche ground, so check the local bulletin in winter.",
+      "verified_sources": [
+        "https://www.visitvalsavarenche.com/valsavarenche/i-villaggi/14-luoghi-da-scoprire/",
+        "https://ilregistrodeglialberi.it/187-larice-valsavarenche-valle-daosta",
+        "italy-masaf.json, no. 02/L647/AO/02"
+      ],
+      "official_register": {
+        "name": "Elenco degli alberi monumentali d'Italia (MASAF), no. 02/L647/AO/02",
+        "url": null
+      },
+      "best_time": {
+        "months": [
+          10
+        ],
+        "kind": "autumn colour",
+        "label": "October, when the larches turn gold before they drop their needles"
+      },
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-24, session, asked for by Hidde. Register coordinate (MASAF); ilregistrodeglialberi.it puts the same group about 200 m further north, so the pin stays approximate. Pro Loco: nearly 90 larches, more than 350 years, up to 31 m and 4.5 m round. Registro estimates about 405 years. Six more register larches (01, 03 to 07/L647) stand within 300 m and share this entry.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "vsv_002",
+      "name": "The Sycamore of Dégioz",
+      "species": "Sycamore (Acer pseudoplatanus)",
+      "age_estimate": "about 200 years, by local estimates",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "girth_cm": 243,
+      "height_m": 16.5,
+      "location": {
+        "address": "Beside the town hall square, Dégioz, Valsavarenche, Aosta Valley",
+        "latitude": 45.591714,
+        "longitude": 7.209427,
+        "neighbourhood": "Dégioz"
+      },
+      "story": "Dégioz, the main village of Valsavarenche, has its own monumental tree beside the town hall square. It is a sycamore of more than 200 years, by the local tourist office's estimate, 2.43 metres round and 16.5 metres tall.",
+      "how_to_recognise": "You can recognise it by the trunk, 2.43 metres round. It stands beside the pavement, next to the town hall square in Dégioz.",
+      "access": "Free, beside the pavement in the middle of the village.",
+      "verified_sources": [
+        "https://www.visitvalsavarenche.com/valsavarenche/i-villaggi/14-luoghi-da-scoprire/",
+        "https://ilregistrodeglialberi.it/194-acero-montano-valsavarenche-valle-daosta"
+      ],
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-24, session, asked for by Hidde. Two sources agree on species, size and place (Pro Loco: over 200 years, over 16 m, almost 2.5 m round, next to the municipal square). Coordinate from ilregistrodeglialberi.it, which calls its positions indicative.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ],
+  "question_meta": "Nearly ninety old larches guard the hamlet of Bien in Valsavarenche, in the Gran Paradiso National Park. The wood is put at more than 350 years.",
+  "question_answer": "The oldest trees we know in Valsavarenche are the larches behind the hamlet of Bien, put at more than 350 years by the local tourist office. The thickest on the national register is 4.38 metres round.",
+  "question_context": "The larches of Bien are still there because the hamlet needs them. They stand on the slope behind the houses and hold back avalanches and falling rock, which is why the wood is managed as a protection forest. Nearly ninety old trees are left. The local tourist office puts them at more than 350 years old, and an Italian tree register estimates about 400. We know of no ring count, so treat both as estimates.\n\nSeven of the larches are on the national register of monumental trees. They measure between 3.48 and 4.38 metres round and grow at 1,710 to 1,770 metres above sea level. The two tallest reach 32 metres. Larches are the only conifers native to the Alps that drop their needles, so the wood turns gold in October and stands bare in winter.\n\nAbout two kilometres away in Dégioz, a sycamore stands beside the town hall square. It is thought to be about 200 years old, 2.43 metres round and 16.5 metres tall. It is the easier of the two stops, right in the village beside the pavement.",
+  "faq": [
+    {
+      "q": "Where are the old larches of Valsavarenche?",
+      "a": "Behind the houses of Bien, about 2 km from Dégioz."
+    },
+    {
+      "q": "Can you visit in winter?",
+      "a": "The sycamore in Dégioz stands in the village. The wood at Bien is avalanche ground, so check the local bulletin first."
+    }
+  ]
+}

@@ -298,7 +298,7 @@ private fun AmbassadorSeat(place: String, seated: Boolean, link: Boolean) {
 
 /**
  * SWITCHES FROM THE SERVER (Kit/AppSwitches.swift): data/app-switches.json sent
- * in /api/version.json as `switches`; until it answers, everything is ON. Whether
+ * in /api/version.json as `switches`; until it answers, everything is ON unless its line says it starts OFF. Whether
  * this install answered is the one flag kept here ("device" in
  * data/cross-device.json, android:device/plus.answered.v1).
  */
@@ -307,13 +307,13 @@ object AppSwitches {
     private const val ANSWERED = "plus.answered.v1"
     var plusAsk by mutableStateOf(true)
         private set
-    /** android_review_question: the question before Google Play's review card (ui/ReviewAsk.kt). */
-    var reviewQuestion by mutableStateOf(true)
+    /** android_review_question: the question before Google Play's review card (ui/ReviewAsk.kt); off since 2026-12-24, so it starts OFF. */
+    var reviewQuestion by mutableStateOf(false)
         private set
     /** signin_wall: the first start asks for an account (ui/SignInWall.kt, AppSwitches.swift). */
     var signInWall by mutableStateOf(true)
         private set
-    /** mail_consent: the mail box on the email step (account/MailConsent.kt); the one switch that starts OFF. */
+    /** mail_consent: the mail box on the email step (account/MailConsent.kt); starts OFF. */
     var mailConsent by mutableStateOf(false)
         private set
     /** push: notifications (account/Push.kt); starts OFF, as on the iPhone (AppSwitches.swift). */
@@ -366,7 +366,7 @@ object AppSwitches {
             }.getOrNull()
         } ?: return
         plusAsk = s.optBoolean("plus_ask", true)
-        reviewQuestion = s.optBoolean("android_review_question", true)
+        reviewQuestion = s.optBoolean("android_review_question", false)
         signInWall = s.optBoolean("signin_wall", true)
         codeLength = codeLength(s.optInt("code_length", 8))
         pushShare = s.optInt("push_share", 0)

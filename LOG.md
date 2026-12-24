@@ -7,6 +7,45 @@
 - Both apps: an old link to a tree without a page opens that tree (WebLink.swift, WebLink.kt), from the next builds.
 - Next: nothing structural until a week after the January core update. First look then, verdict end of March 2027.
 
+## 2026-12-24 reader judge: two Bute Park photographs live, one sent for the ginkgo shows another tree
+
+- **The Old Man's Wood Beech (Cardiff, crd_005) has its first photograph**: the whole tall beech from its foot at the edge of the wood, its tag on the trunk, taken 3 m from our pin, so the pin moved there.
+- **The Sunken Lawn Dawn Redwood (crd_011)** got a second reader's photograph, from another side of the lawn. It went in the gallery behind the lead. Neither my look nor the blind look could match a feature between the two. Nothing conflicts and the position is 76 m from our pin, so it is not held.
+- **Held: the photograph sent for the Sunken Lawn Ginkgo (crd_007)**, `doubt_location`. It shows a tree forking low into several stems, with seed balls hanging on long stalks and big lobed leaves underfoot: a plane or sweetgum, not our single-stemmed ginkgo. The photo has no location kind (an older build) and lies 75 m from our approximate pin, so the spot cannot settle which tree it is. The `photo_elsewhere` question was printed. There was no mail, because the sighting has no submissions row. **For a session:** send that question to the account's address as a one-mail batch (sighting d0f93b6e). The same person is being invited as Cardiff's ambassador today.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, feedback or mailed words. The 12 `lead` rows in _sightings.json are our own account's (`mine`) and were left alone as before. `--unjudged` was 0 at the start and the end. qa source checks are clean, preflight shows 0 problems and i18ncheck is clean.
+
+## 2026-12-24 Android spacing: compared with the iPhone as it is now
+
+- **The Android spacing check was red for the wrong reason**: data/ios-frames.json still held the iPhone of 12-08, before the new pin card, profile and place screens. Measured again on an iPhone 17 Pro.
+- **Two real differences.** The tree card stood 9 dp too low over the tab bar on Android's map: raised, and the snackbar above it counts the 9 (`snackLiftAbove(under)`). And a profile without numbers keeps 12 empty points under the counts on the iPhone: repaired on branch `iphone-profile-gap`, NOT on main until 1.0.9 is uploaded. Four `TEMPORARY` allowances on early-adopter in data/android-parity.json go out with it, after measuring that screen again.
+- **Left out of the comparison**: own-tree-only, stats, notifications and push-ask. The two test phones stand in different states there (Android's notifications are off, which adds a block; another person's numbers), so gaps cannot be paired. No fault seen in their dumps.
+
+## 2026-12-24 no question of our own before the stores' rating dialogs (Hidde: "Haal hem weg")
+
+- "Are you enjoying Ancient Trees?" is gone. Android: the switch android_review_question is off, so installed apps go straight to Google's card at their next start. iPhone: out of the code, ships with 1.0.9. Same three moments, same limits; feedback stays in Settings.
+- **1.0.9 must be built from main after this change**, or it still carries the question.
+- Why: Google's in-app review guide forbids such a question, Apple's section 3 names "filtered" feedback, and it brought next to no feedback (CONVENTIONS.md "Asking for an App Store review").
+
+## 2026-12-24 reader judge: the Blackfriars Champion Plane has its first photograph
+
+- **Cardiff, crd_004 The Blackfriars Champion Plane**: a reader's winter photograph of the whole tree, bare, beside the low outline walls of the friary in Bute Park, 59 m from our pin, now leads a page that had no photograph (December, `season_seen` bare).
+- **London, lon_001 Totteridge Yew**: one more "Demo" upload from our own UI-test account (the camphor picture, Amsterdam test coordinate), held as test data. No mail.
+- **Lübeck, lbk_001**: the note check on the Fritz Reuter Oak's note is closed `holds`. It doubts nothing: it tells the writer's life, and his death in 1874 set off the dead flag. Its 1933 date did not go into the fields, because its own dates clash.
+- No copyright notices, reports, reader edits, feedback or further photographs waited. `reader_backlog.py --unjudged` was 0 at the start and the end. The 12 own-account leads stay as they were. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
+## 2026-12-24 reader judge: a second photo of the Bute Park Wellingtonia, the Fritz Reuter Oak note follows its reader
+
+- **Cardiff, crd_008 Bute Park Wellingtonia**: a reader's photograph from the foot of a giant sequoia in the Blackweir woodland, 68 m from our confirmed pin, is in the gallery behind the lead. Neither our look nor the blind one could match a trunk feature across the two angles, and nothing speaks against it (2026-12-20 rule).
+- **Lübeck, lbk_001**: the reader who added the Fritz Reuter Oak changed their words; their note follows the edit (the story never quoted it).
+- No copyright notices, reports, note checks or feedback open; `reader_backlog.py --unjudged` empty at start and end. The 12 old own-account leads in _sightings.json (Nara, Kumamoto, Fukuoka, Amersfoort, Sept to Oct) stay as they were.
+
+## 2026-12-24 six old trees around Valsavarenche in the app (Hidde: "ik wil natuurlijk dat je ze in de app zet")
+
+- **New in the app, Aosta Valley, for a friend of Hidde who is going there**: valsavarenche (vsv_001 the Great Larch of Bien, vsv_002 the Sycamore of Dégioz), rhemes-notre-dame (rnn_001 the Great Larch of Artalle), valgrisenche (vgr_001 the Great Larch of Arolla, 5.72 m, the thickest registered larch in the region), cogne (cgn_001 the Ash of Buthier) and la-salle (lsa_002 the Chestnut of Derby, 7.63 m). App first: no web page until a reader adds something.
+- A larch wood is one entry, its thickest registered trunk; the other register rows are named in verify_notes.
+- Pins: confirmed for Artalle, Arolla and Buthier (two sources at the same point); approximate for Bien (sources 200 m apart), Dégioz and Derby (komoot about 500 m off).
+- No photographs: Commons had none of these trees near their pins; its search was too busy to rule out one by name. All six ages are estimates.
+
 ## 2026-12-24 the two new ambassadors have their mail, and a doubt that was none
 
 The Perth and Paris ambassadors were answered in their own threads with the standard mail (Hidde: "verstuur alle 4"), and it is recorded, so the automatic welcome does not come on top. The Cedar of Père Lachaise is out of data/pin-doubts.json: our pin stands 0 m from the Paris tree register, with the same girth and height, so there was nothing to ask. Look a spot up ourselves before it goes in that file. The Old Jarrah Tree in Armadale stays in: Wikipedia is 41 m from our pin and a reader moved it 99 m.
@@ -80,6 +119,16 @@ The Perth and Paris ambassadors were answered in their own threads with the stan
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-24 The snackbar stands above a pin's card; the live 1.0.8 looked at
+
+- Hidde's screenshot: "Added to Want to visit" lay over the card and the bookmark just tapped. Now 16 above the card, the location button gone while it shows, on iPhone and Android, map and profile map (`RootSnackLift` per tab; `pinCardHeight` on Android); two lines keep their air. SnackOnCardWalk on both, in the release check's other-walks.
+- The release check's ios-faults needs location refused on its simulator and never set it (RefusedWalk failed on a clean one); it does now.
+- Live 1.0.8 (52), before the next upload: 221 people, 377 opens, one crash, and that one is a freeze of 19 seconds with a trace (app_hang), not "no cause found": see data/crash-fixes.json. Rage taps: 47 on 19 phones, 18 of them one phone switching tabs; the rest scattered over the map. Nothing else open.
+- Few pins in Montreal and Nashville: not the spacing rule (40 to 24 points gives one or two more), the trees stand on top of each other (six round McGill, three on one cemetery point, five at Vanderbilt). Proposed to Hidde for later, picture first: a small count on the pin, a tap still opens the tree.
+- **1.0.9 stands in App Store Connect** (PREPARE_FOR_SUBMISSION, nothing submitted): What's new in nine locales (drafts/app-store-metadata-1.0.9.md) and six new panels, on Hidde's word. His corrections: numbers on the profile, the pin card open over a full map (Paris; Rome looked bare), sunny posts in the Feed. appstore_shots.py makes these scenes; its `-feed-trees=` needs a DEBUG hook in FeedPosts.swift that waits until after the upload, so the tested code stays what ships.
+- **"Pixels" on the store's web page**: panel 6 was a small photo blown up (now his own, of the Kofuji camphor). The rest is Apple's: it serves copies of at most 600 px wide.
+- FeedRefreshWalk failed once in the release check (Feed empty for 30 s on its first load), then passed 12 of 12 on two simulators, also under load. Cause not found.
+
 ## 2026-12-24 reader judge: one note check closed, nothing else waiting
 
 - Note check on Caesar of Calvert (cvq_001, flagged `given`): its age, seeding year and "oldest in the Ipswich area" are already on the page from Ipswich City Council's source; closed `holds`.
@@ -891,3 +940,7 @@ No claims stood; leads.py --ready lists 0; enrich, recognise --stuck and prepare
 - New: **The Plane Avenue of Carlton Gardens** (melbourne/mel_029, sighting db747e84). It went live with both of the reader's photographs. The lead photo looks down the double row of planes to the fountain and the Royal Exhibition Building. The second shows one row from the lawn. The photo's GPS fix is on the path, so the pin is confirmed. The National Trust register (trusttrees.org.au) lists the avenue: planted by the trustees 1878 to 1880, 30 m tall in 2010. The sources disagree on how many trees it has (36, 50, 26), so the page gives no number. Titles are in all seven languages, and season is set to `green` on both photos.
 - Nothing else was waiting: no queued photographs, reports, note checks, reader edits, copyright notices or unjudged feedback. `reader_backlog.py --unjudged` was empty at the start and at the end.
 
+
+## 2026-12-24 session: a photograph for the Jaya Sri Maha Bodhi
+
+- Hidde got an Instagram message about this tree and wants to answer with its link. The page (anuradhapura/anu_001) was live without a photograph. It now carries one from Wikimedia Commons (CC BY-SA 4.0, Pierre André Leclercq, October 2015): the trunk on the upper terrace behind the golden fence. Fifteen other open Commons pictures were looked at and passed over: stupas, night shots, details, or possibly one of the younger Bodhi trees.

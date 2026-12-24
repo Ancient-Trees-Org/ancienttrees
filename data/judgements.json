@@ -236,6 +236,116 @@
    "agreed": null
   },
   {
+   "id": "sight:303fdd1b-2d75-464d-9ed3-1bb4ec98644a",
+   "seen": "2026-12-24",
+   "kind": "photo of a tree we map",
+   "tree": "Bute Park Wellingtonia",
+   "city": "Cardiff",
+   "species": "Giant Sequoia (Sequoiadendron giganteum)",
+   "photo": "out/sightings/303fdd1b-2d75-464d-9ed3-1bb4ec98644a.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 68,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Giant Sequoia (Sequoiadendron giganteum)"
+   },
+   "verdict": "publish",
+   "reason": "Giant sequoia photographed from its foot in the Blackweir woodland, 68 m from our confirmed pin; neither look could match a trunk feature, nothing speaks against it, so it is in the gallery behind the lead of crd_008.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:636ee15f-2940-46fb-902f-332b0213fe96",
+   "seen": "2026-12-24",
+   "kind": "photo of a tree we map",
+   "tree": "The Blackfriars Champion Plane",
+   "city": "Cardiff",
+   "species": "London Plane (Platanus x acerifolia)",
+   "photo": "out/sightings/636ee15f-2940-46fb-902f-332b0213fe96.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 59,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about London Plane (Platanus x acerifolia)"
+   },
+   "verdict": "publish",
+   "reason": "A reader's winter photograph of the whole Blackfriars Champion Plane beside the friary's outline walls in Bute Park; the page had none, it leads now.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:d0f93b6e-a0e3-4928-875f-af3b4fa68ca7",
+   "seen": "2026-12-24",
+   "kind": "photo of a tree we map",
+   "tree": "Sunken Lawn Ginkgo, Bute Park",
+   "city": "Cardiff",
+   "species": "Ginkgo (Ginkgo biloba)",
+   "photo": "out/sightings/d0f93b6e-a0e3-4928-875f-af3b4fa68ca7.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 75,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Ginkgo (Ginkgo biloba)"
+   },
+   "verdict": "hold",
+   "reason": "Looked at: a several-stemmed tree with hanging seed balls and lobed leaves, a plane or sweetgum, not our ginkgo; doubt_location, the reader is asked which tree and where",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:0e4c002c-7a8c-47fd-a0f2-b272d0b9eeae",
+   "seen": "2026-12-24",
+   "kind": "photo of a tree we map",
+   "tree": "Old Man's Wood Beech, Bute Park",
+   "city": "Cardiff",
+   "species": "European Beech (Fagus sylvatica)",
+   "photo": "out/sightings/0e4c002c-7a8c-47fd-a0f2-b272d0b9eeae.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 3,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Beech (Fagus sylvatica)"
+   },
+   "verdict": "publish",
+   "reason": "Looked at: the whole tall beech from its foot at the wood's edge, tag on the trunk, 3 m from our pin; now the page's first photograph",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:5424ff85-cf3c-4692-ba8d-5998169b9b27",
+   "seen": "2026-12-24",
+   "kind": "photo of a tree we map",
+   "tree": "Sunken Lawn Dawn Redwood, Bute Park",
+   "city": "Cardiff",
+   "species": "Dawn Redwood (Metasequoia glyptostroboides)",
+   "photo": "out/sightings/5424ff85-cf3c-4692-ba8d-5998169b9b27.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 76,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Dawn Redwood (Metasequoia glyptostroboides)"
+   },
+   "verdict": "publish",
+   "reason": "Looked at: the whole dawn redwood in winter russet from another side of the lawn, no conflict with our lead; in the gallery behind it",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:bc700c57-8ed5-4706-883a-f71390612a22",
    "seen": "2026-12-23",
    "kind": "a tree we do not map",

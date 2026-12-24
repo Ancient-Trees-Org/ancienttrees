@@ -231,6 +231,8 @@ Ours (MapTab.swift `onSelectTree`) pushed the full tree page on a pin tap, which
 
 **Changed 2026-12-23, both apps: AllTrails' card** (Hidde chose it from three designs beside screenshots of AllTrails and Google Maps he sent: "Zoals AllTrails"). A small card floats over the map with the photograph as a square at the left, the name and "species · age" beside it, the cross over the bookmark at the right without circles, no handle, no ground behind it. Measured on his AllTrails screenshot, 402 wide: 16 from the edges, corners 22, photograph 8 in with corners 14. Theirs is 80 high, ours 96, because the photograph is the tree. Words start at the TOP, as in AllTrails and Google Maps: centred, the title jumped with every tree's number of lines. Cross and bookmark each answer in 56 by 56. A tap opens the page, a swipe up too, a short swipe down lets go. A tree of your own opens the same card with your photograph, without a bookmark. A tap between two pins opens the nearest. It replaces Apple Maps' row of 2026-10-20 and a day of photographs across the sheet's width ("ziet er niet uit"). The website keeps Airbnb's card. TreePlaceSheet.swift, MapTab.kt TreePlaceHeader.
 
+**The snackbar stands above the card (Hidde, 2026-12-24, on his screenshot: it lay over the card and the bookmark just tapped).** Material 3's rule, a snackbar never covers what it is about: 16 above a tapped pin's card (the margin at its sides), both apps, the map and the profile's map. The first version stood a point above it, two white blocks against each other (Hidde the same day: "het voelt nog steeds net raar"); he chose this over the top of the screen, beside each other. The location button steps aside for its four seconds. On the page grown out of the card it stands above that page's action bar.
+
 **The chosen pin stays large and moss (Hidde, 2026-12-17: "dan vind ik toch je huidige optie het best").** Beside it he saw a white disc with a moss tree, and Airbnb's near-black at 42 px. Its size is always even (52): at 51 it stood on half a pixel and blurred on an ordinary screen.
 
 **Every website map, one pin (Hidde, 2026-11-20: "we zijn nu de hele tijd verschillende versies aan het onderhouden ik wil gewoon 1 goede").** The card was one, the pins were two: the city map drew its own trees as DOM pins with the species on them (cream disc, moss ring, the three corners, grows moss when chosen) and every other map, the city map's neighbours and the tree page's small map included, drew moss circles in a symbol layer with no hover. **Looked up on Airbnb's map, Kyoto, desktop, the same day:** pointing at a listing in the list turns its pin to the chosen look (dark, on top); a tap on a pin turns it to the chosen look and opens the card over the map; the list itself is not marked and does not scroll. So now: every map draws the city pin through site/src/lib/tree-pins-js.ts (`atTreePins`: dots in a GL layer, full pins as DOM only for what is in view, PIN_DISTANCE and the zoomed-out split as before, same-spot stacks fan full pins), the tapped tree's card through `atTreePinCard` (a page's own card for the tree when it has one, so the profile's card carries your photograph), and pointing at a tree in any list lights its pin with the chosen look (`atPinsFollowList`, any element with `data-tree-id`). Three list designs that marked the grid tile (a ring, the other tiles faded, both) were drawn first and dropped: no reference does it. qa `check_every_map_shows_pins_the_same_way()` refuses a map that draws a pin of its own. **The look is the app's** (Hidde, the same day, after A and B side by side: "B, de app-pin"): a moss disc (#335933) 34 across in a 3 white ring, the species in white at 20, 1.5 times the size when chosen, a dot a moss disc of radius 4 in a 1.5 white ring. It reads on the pale base map where the cream web pin sank into it, and the apps already drew it. Web and app cannot share code, so they share `PIN_SPEC` (lib/map.ts), which tree-pins-js.ts writes its CSS from and qa compares with TreeMap.swift. **A dot never sits under a pin** (Hidde, the same day, on Baarn: "je sommige pins niet ziet omdat andere eroverheen gaat"): as Airbnb draws its mini-pins only where they stand free and "the rest are simply not drawn", a tree whose pin did not fit is a dot only where the dot clears every full pin (half a pin plus the dot plus 3) and every other dot; otherwise it waits for a zoom.
@@ -2621,14 +2623,15 @@ never a homemade rating screen in its place (that is what Guideline 5.6.1
 actually disallows: "custom review prompts"). Never wire it to a "Rate us"
 button.
 
-**A plain question first is allowed and is what we do, corrected by Hidde on
-2026-10-06** ("Polarsteps doet dat ook gewoon"). This entry used to say 5.6.1
-forbids an "are you enjoying this?" step as satisfaction gating. It does
-not; the no-gating rule is Google Play's, and Polarsteps asks exactly that on
-the App Store. So: a native alert, "Are you enjoying Ancient Trees?", Yes
-opens Apple's dialog, Not really opens the feedback form. The cost of having
-been wrong for a month was every unhappy reader going unheard. Ask at the end of a sequence the person has just
-completed successfully, never on launch and never mid-task.
+**No question of our own first, since 2026-12-24** (Hidde: "Haal hem weg").
+From 2026-10-06 "Are you enjoying Ancient Trees?" came before the dialog and
+only a Yes reached it. Google's in-app review guide says an app shouldn't ask
+any question before the card, "Do you like the app?" by name. Apple's section 3
+counts "filtered" feedback among the ways to be expelled from the Developer
+Program; it does not name this question. It also brought next to nothing: of
+16 messages from the feedback form, at most one looked like it came from "Not
+really". Feedback has its own row in Settings. Ask at the end of a sequence the
+person has just completed successfully, never on launch and never mid-task.
 
 **What counts, corrected by Hidde on 2026-09-04: trees LOOKED AT, not
 trees ticked off** ("afgevinkte bomen is wel te lang - ik denk naar 3
@@ -2667,12 +2670,11 @@ expected behaviour and never evidence of a bug here.
 already reviewed the app").** The fired set lives in UserDefaults per
 install, so an installed phone that has asked never asks again by tapping.
 On a device: delete the app, reinstall, open three DIFFERENT tree pages and
-close the third; our alert appears. After Yes, Apple's dialog follows the
+close the third. Apple's dialog follows the
 rules above (development build always, TestFlight never, App Store when
 Apple decides; Apple's page says nothing about a person who has already
-rated, read 2026-10-09). On a simulator or in the sweep: `-review-ask`
-launches straight into the alert (`scripts/appsweep.py` screen
-"review-ask").
+rated, read 2026-10-09). On a simulator: `-review-ask` raises Apple's
+dialog a beat after launch.
 
 Read 2026-09-03:
 - https://developer.apple.com/documentation/storekit/requesting-app-store-reviews

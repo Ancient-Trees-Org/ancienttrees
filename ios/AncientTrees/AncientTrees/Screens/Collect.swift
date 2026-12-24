@@ -104,6 +104,7 @@ struct CollectView: View {
     /// The empty profile opened the sheet once; a drag down after that stays down.
     @State private var missionRaised = false
     @State private var selectedTree: Tree?
+    @State private var cardHeight: CGFloat = 0
     /// Set when the tapped pin is one of YOUR trees, so its card wears your
     /// photograph and opens your tree's own page (Hidde, 2026-10-20).
     @State private var selectedMine: UUID?
@@ -314,6 +315,7 @@ struct CollectView: View {
                                 isOwn: mine(for: t) != nil,
                                 onOpen: { openPlace(t) },
                                 onClose: { selectedTree = nil })
+                    .onGeometryChange(for: CGFloat.self) { $0.size.height } action: { cardHeight = $0 }
             } else {
                 sheetHeader
             }
@@ -335,6 +337,9 @@ struct CollectView: View {
             }
         }
         .pinSelection($selectedTree, height: $sheetHeight, open: openPlace)
+        // The snackbar stands on a tapped pin's card, as on the Map tab.
+        .preference(key: RootSnackLift.self,
+                    value: selectedTree != nil ? [2: RootSnackLift.above(card: cardHeight, barDepth: barDepth)] : [:])
         // TAPPING MY TREES WHILE ON IT scrolls the list back up (Hidde,
         // 2026-11-22, "3 makes sense"; Instagram's profile tab, Strava's You).
         .environment(\.sheetScrollTop, scrollTopToken)

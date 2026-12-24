@@ -143,10 +143,13 @@ def ios_stages():
               xcode("test-without-building", SMALL_OLD, only=[f"{ui}/SignedInRoundTrip"],
                     env={"RELEASE_CHECK_SESSION": "1"}), 20 * MIN),
         stage("ios-faults", "offline, slow, server error, expired session, garbage feed",
-              xcode("test-without-building", SMALL_OLD, only=[f"{ui}/FaultWalk", f"{ui}/RefusedWalk"]), 25 * MIN),
+              # RefusedWalk needs location refused on the simulator. Nothing here set it,
+              # so it passed or failed on what the last run left behind (2026-12-24).
+              dict(xcode("test-without-building", SMALL_OLD, only=[f"{ui}/FaultWalk", f"{ui}/RefusedWalk"]),
+                   refuse_location=SMALL_OLD[1]), 25 * MIN),
         stage("ios-other-walks", "the walks each bug report left behind",
               xcode("test-without-building", SMALL_OLD, only=[
-                  f"{ui}/{w}" for w in ("BackKeepsPlaceWalk", "CardSwipeUpWalk", "CountryStaysWalk",
+                  f"{ui}/{w}" for w in ("BackKeepsPlaceWalk", "CardSwipeUpWalk", "SnackOnCardWalk", "CountryStaysWalk",
                                         "FeedRefreshWalk", "LocationAskWalk", "PersonProfileWalk",
                                         "ShareProfileWalk", "ShareOwnPhotoWalk", "TreeCardDragWalk", "UndoWalk",
                                         "WantRemoveWalk", "AddTileWalk", "AmbassadorAskWalk",
@@ -419,6 +422,13 @@ def run_stage(s, folder):
         pathlib.Path(env["CLAUDE_SCRATCHPAD"]).mkdir(parents=True, exist_ok=True)
     cwd = ROOT / s["run"].get("cwd", ".")
     status = "fail"
+    if s["run"].get("refuse_location"):
+        udid = s["run"]["refuse_location"]
+        # privacy only answers on a booted simulator; booting a booted one says so and is fine.
+        subprocess.run(["xcrun", "simctl", "boot", udid], capture_output=True)
+        subprocess.run(["xcrun", "simctl", "bootstatus", udid], capture_output=True, timeout=180)
+        subprocess.run(["xcrun", "simctl", "privacy", udid, "revoke", "location", "app.ancienttrees.AncientTrees"],
+                       capture_output=True)
     try:
         with open(log, "w") as f:
             f.write("$ " + " ".join(s["run"]["cmd"]) + "\n\n")

@@ -153,6 +153,7 @@ struct TreeMap: UIViewRepresentable {
     /// a moving thumb is worse than a map that opened slightly wrong, and that
     /// is already written down in settle().
     @Environment(\.sheetPoints) private var livePoints
+    @Environment(\.snackOverMap) private var snackOver
     /// How far the controls floating over the top of this map reach down
     /// (the map tab's search field and chips), so a place is framed in what
     /// is left to see. Zero where nothing floats over the map.
@@ -1212,9 +1213,10 @@ struct TreeMap: UIViewRepresentable {
                 let place = TreeMap.recentrePlacement(coverage: coverage,
                                                       mapHeight: mapHeight)
                 if abs(lift.constant - place.lift + foot) > 1 { lift.constant = place.lift - foot }
-                if let view = recentreView, abs(view.alpha - place.alpha) > 0.01 {
-                    view.alpha = place.alpha
-                    view.isUserInteractionEnabled = place.alpha > 0.05
+                let alpha = parent.snackOver ? 0 : place.alpha
+                if let view = recentreView, abs(view.alpha - alpha) > 0.01 {
+                    view.alpha = alpha
+                    view.isUserInteractionEnabled = alpha > 0.05
                 }
             }
 
