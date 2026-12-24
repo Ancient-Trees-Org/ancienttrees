@@ -1454,7 +1454,10 @@
    ],
    "updated_at": "2026-12-24T15:04:41.056317+00:00",
    "flagged": "2026-12-24T15:11:12",
-   "status": "open"
+   "status": "closed",
+   "outcome": "holds",
+   "what": "no number in the note; the visitor's girth estimate of about six metres is already on the page",
+   "closed": "2026-12-24"
   }
  }
 }

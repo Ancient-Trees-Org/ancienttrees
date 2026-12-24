@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-24 reader judge: one note check closed, nothing else waited
+
+- **The note under the Rubber Fig of the Ronda Sud (castellon-de-la-plana/cdp_001) flagged as a given fact holds no number**: it mentions an estimated girth, and the visitor's estimate of about six metres is already in the story. Closed `holds`, nothing on the page changed.
+- No copyright notices, queued photographs, reports, edits, feedback or tips. The 12 `lead` rows in _sightings.json are our own account's (`mine`) and were left alone. `--unjudged` was 0 at the start and the end.
+
 ## 2026-12-24 reader judge: the Doi Suthep jackfruit's species edit taken in
 
 - **The reader who added the jackfruit at Wat Phra That Doi Suthep (chiang-mai/cnx_004) set its species to Jackfruit (Artocarpus heterophyllus) in Edit tree.** The page already said exactly that, so nothing on it changed. Their Pending is cleared (`reader_edits.py --done`).
