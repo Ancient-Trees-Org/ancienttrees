@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-24 (third attempt) run, nothing to write
+
+- Claims: none standing. READY leads 0, awaiting-a-writer pile has no verified file to write, recognise --stuck 0, reader_words 0 notes waiting (3 mail sentences wait for the sender's yes), pagegaps only species with unknown names. Only open code-audit row is the Perth tree-count BUG, waiting for the reader to confirm.
+- iOS fix (BottomSheet ternaries) was still queued in CI; a Linux runner cannot build it. Shipped 0 trees, changed nothing but this line.
+
 ## 2026-12-24 (later attempt) run, nothing to write
 
 - Claims: none standing. READY leads: 0. Own research paused, so no verify pass. Reader backlog clear.
