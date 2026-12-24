@@ -17599,6 +17599,14 @@
       "tokens": 299000,
       "trees": 0,
       "note": "About 299,000, from the two agents' own reports. Two photo-judge passes recorded season_seen on 560 reader photographs. Logged late, on 2026-12-17."
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "verify+write",
+      "target": "canada",
+      "tokens": 545000,
+      "trees": 11,
+      "note": "Three verify passes (136k, 149k, 132k) and one write pass (128k). Eleven trees in nine places, no photographs."
     }
   ]
 }

@@ -23,7 +23,7 @@
 - No product change. The only photograph in the queue (9e30c4c1, sent for the Totteridge Yew lon_001) came from our own UI-test account again ("Demo", the test phone's Amsterdam point). It is the same shrine camphor picture as before. Held `wrong_tree` as test data, no page change, no mail.
 - Nothing else was waiting: no copyright notices, reports, note checks, reader edits, feedback, tips, further photographs or mailed words. The 12 own-account leads stay as they were. `--unjudged` was 0 at the start and the end. qa source checks, preflight (0 problems) and i18ncheck are clean.
 
-## 2026-12-24 session: Canada, eleven new trees in eight places
+## 2026-12-24 session: Canada, eleven new trees in nine places
 
 - **Live in the app** (app first, no web page yet): Port Renfrew the Harris Creek and San Juan spruces; North Vancouver Grandpa Capilano and the Kennedy Falls cedar; Niagara Falls the Lundy's Lane beech; Toronto the Davenport Road catalpa; Vaughan the St. Andrew's sugar maples; Grand-Pré the French willows; Halifax the Public Gardens weeping beech; Edmonton the Holowach Tree; Nordegg the Whirlpool Point limber pine. All flagged, none with a photograph. Merged by scripts/build_canada_2026_12_24.py.
 - **Not shipped**: the Goldstream redcedar and two firs (one register, no way to pick the trunk), Reader's Blue Spruce in Calgary (no dated sighting), Avatar Grove (closed), the Cheewhat Giant (no public trail we can show), the Annex bur oak in Toronto (private garden), the Victoria Park elm in Calgary (felled 2024). Winnipeg: the Point Douglas School cottonwood (49.90220,-97.12922) needs one look from the street.

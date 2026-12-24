@@ -25,7 +25,9 @@
    ],
    "status": "lead",
    "species": "Maple (Acer sp.)",
-   "species_basis": "genus read from the tree's own name; ask the reader which species"
+   "species_basis": "genus read from the tree's own name; ask the reader which species",
+   "city": "Langley, British Columbia",
+   "reason": "2026-12-24: the tree stands in Langley, BC, not in Cambridge, Ontario."
   },
   {
    "name": "Comfort Maple",
@@ -90,6 +92,51 @@
    ],
    "status": "blocked",
    "reason": "FELLED: the city cut the diseased elm in early 2021 (CTV News, Global News). photo-batch-2, 2026-10-22."
+  },
+  {
+   "name": "Goldstream Giant Redcedar",
+   "species": "Western Redcedar (Thuja plicata)",
+   "lat": null,
+   "lng": null,
+   "city": "Langford",
+   "status": "lead",
+   "reason": "2026-12-24: One register only, and no way to pick the trunk out on the ground. Facts in data/research/canada-*-dec24-verified.json."
+  },
+  {
+   "name": "Prospector's Trail Douglas-firs",
+   "species": "Coast Douglas-fir (Pseudotsuga menziesii)",
+   "lat": null,
+   "lng": null,
+   "city": "Langford",
+   "status": "lead",
+   "reason": "2026-12-24: One register only, and no way to pick the trunks out on the ground. Facts in data/research/canada-*-dec24-verified.json."
+  },
+  {
+   "name": "Reader's Blue Spruce",
+   "species": "Colorado Blue Spruce (Picea pungens)",
+   "lat": null,
+   "lng": null,
+   "city": "Calgary",
+   "status": "lead",
+   "reason": "2026-12-24: No dated sighting of the tree still standing. Facts in data/research/canada-*-dec24-verified.json."
+  },
+  {
+   "name": "Point Douglas School cottonwood, Winnipeg",
+   "species": "Cottonwood (Populus deltoides)",
+   "lat": 49.9022,
+   "lng": -97.12922,
+   "city": "Winnipeg",
+   "status": "lead",
+   "reason": "2026-12-24: needs one look from the street to see it still stands."
+  },
+  {
+   "name": "Royal Botanical Gardens heritage trees, Hamilton (about 19 trail trees)",
+   "lat": null,
+   "lng": null,
+   "city": "Hamilton",
+   "status": "lead",
+   "source": "https://www.rbg.ca/app/uploads/HeritageTrees.pdf",
+   "reason": "2026-12-24: the list is found, its trees not yet checked one by one."
   }
  ],
  "blocked": [
@@ -104,6 +151,26 @@
    "lat": null,
    "lng": null,
    "reason": "Dead. A c.800-year-old western redcedar stump in Stanley Park, Vancouver, hollowed by fire long ago; it lost its crown and became a stump-only landmark decades ago, was slated for removal after a December 2006 windstorm, and was structurally saved in 2011 with a concrete foundation and concealed steel supports funded by ~$100,000 in private donations (reopened October 2011). It is a preserved dead stump/heritage structure, not a living tree. Confirmed by en.wikipedia.org/wiki/Hollow_Tree and globalnews.ca coverage of the 2011 reopening. Hard rule: never publish a dead tree as a collectible, however famous."
+  },
+  {
+   "name": "Avatar Grove",
+   "city": "Port Renfrew",
+   "reason": "2026-12-24: Closed to visitors."
+  },
+  {
+   "name": "Cheewhat Giant",
+   "city": "Vancouver Island",
+   "reason": "2026-12-24: No public trail to it that we can show."
+  },
+  {
+   "name": "Annex bur oak",
+   "city": "Toronto",
+   "reason": "2026-12-24: Stands in a private garden."
+  },
+  {
+   "name": "Victoria Park Stampede elm",
+   "city": "Calgary",
+   "reason": "2026-12-24: Felled in 2024."
   }
  ]
 }
