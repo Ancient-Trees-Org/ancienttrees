@@ -548,8 +548,9 @@ struct BottomSheet<Header: View, Content: View>: View {
             // count sits right under the handle (the bar stop above).
             // None over a tapped tree: its floating card has no handle.
             let resultsBar: Bool = results && height == .bar
-            let gripRow: CGFloat
-            if cardFits { gripRow = 0 } else if resultsBar { gripRow = 24 } else { gripRow = 44 }
+            // One expression: an `if` that assigns is a view to this builder, and
+            // main did not compile with it (2026-12-24).
+            let gripRow: CGFloat = cardFits ? 0 : (resultsBar ? 24 : 44)
             // What sits above the grip as the sheet becomes the page: the
             // status bar, or on a results sheet everything down to the foot of
             // the field floating over it, so the list starts right under it.
