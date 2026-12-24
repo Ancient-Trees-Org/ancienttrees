@@ -224,7 +224,7 @@
   {
    "what": "Pointing at a tree, in the list or on the map, lights its pin",
    "since": "2026-11-20",
-   "web": "atPinsFollowList and the pin's and dot's own hover (tree-pins-js.ts) on every map: the pin turns full and chosen-looking over the rest and moves no other pin; the card waits for a click (Airbnb)",
+   "web": "atPinsFollowList and the pin's and dot's own hover (tree-pins-js.ts) on every map: the pin turns full and chosen-looking over the rest and moves no other pin; the card waits for a click (Airbnb); since 2026-12-24 each pin also carries its tree's id (data-pin-of) for pagecheck.py, which nobody sees",
    "ios": "none",
    "android": "none",
    "status": "one-sided",
