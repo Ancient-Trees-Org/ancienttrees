@@ -3,7 +3,23 @@
  "dry": {
   "DE": {
    "date": "2026-12-24",
-   "note": "Laatste zoekronde: 11 namen bekeken, 3 bruikbaar. Veel grote kranten sluiten hun site voor ons af."
+   "note": "Laatste zoekronde: 8 goede namen erbij, vooral bij Die Welt en het ZDF. Veel grote kranten sluiten hun site voor ons af."
+  },
+  "AT": {
+   "date": "2026-12-24",
+   "note": "Laatste zoekronde: 3 goede namen. Bijna alle grote titels sluiten hun site voor ons af."
+  },
+  "BE": {
+   "date": "2026-12-24",
+   "note": "Laatste zoekronde: 6 goede namen. Bij de grote Vlaamse kranten vonden we niemand zeker."
+  },
+  "ES": {
+   "date": "2026-12-24",
+   "note": "Laatste zoekronde: 3 goede namen. Bijna alle grote titels sluiten hun site voor ons af."
+  },
+  "IT": {
+   "date": "2026-12-24",
+   "note": "Laatste zoekronde: 11 goede namen. Bij RAI, La Stampa en ANSA vonden we niemand zeker."
   }
  }
 }
