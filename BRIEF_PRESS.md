@@ -30,6 +30,12 @@ Only an address read on a live page of the outlet or the person, that page in `a
 
 His Guardian text, verbatim, English (copy it from drafts/batches/press-us-pa-2026-12-11.json): "Hi {first name}," or "Hi,", the intro, the Guardian line and link, the goal line, "Would it be interesting to talk?", "Thanks,\nHidde", and "P.S. One of the trees on the map is {tree name}, {one fact from our own story}:" plus the tree link. The P.S. tree is from that market, has a web page (curl -m 20 answers 200; an app-only tree has none), and the fact comes from our own story. No such tree: no P.S. Never a tree from another market.
 
+## 3b. Big fish first, no radio (Hidde, 2026-12-24, wins over anything above)
+
+"Focus je op de grote vissen, de grote schrijvers voor de grote kranten" and "doe maar niet radio". So: named writers and section editors at the national papers and magazines of data/press-big-titles.json. No radio station or programme (`press_markets.is_radio`; the ones already found are parked in `no_radio` in their batch file). `python3 scripts/press_map.py --list` gives each country's list quality: **sterk** means stop collecting there, **redelijk** means only the titles named as missing, **zwak** means writers at the big titles before any other name. No more local papers, blogs or city sites in a country that is not **sterk**.
+
+**A LinkedIn round where a title's site refuses us** (2026-12-24, 169 people in twelve countries): search WebSearch with `allowed_domains: ["linkedin.com"]` for "<title> journalist environment", also in the local language; the profile's own title or snippet must name the title; `doubt: true` where the beat or the job is unsure; `about` with `article` only for an article you really saw. Write `{"new": [{country, name, outlet, role, about, article, article_date, linkedin_url, doubt, evidence}], "found": [{country, name, linkedin_url, doubt}]}` and run `python3 scripts/press_markets.py --linkedin-add <file>`.
+
 ## 4. LinkedIn note, for every A name
 
 Under 300 characters, counted by a script, one of the two openers only:

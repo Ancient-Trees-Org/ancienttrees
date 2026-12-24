@@ -27,6 +27,7 @@ on Hidde's yes (outreach_send.py, then the knock in the market's own daytime).
     python3 scripts/press_markets.py --known <id>       everyone already mailed or on a list there, sent or not
     python3 scripts/press_markets.py --linkedin-missing named people without a profile whose own pages nobody read yet
     python3 scripts/press_markets.py --score            per market and per route
+    python3 scripts/press_markets.py --linkedin-add <file> a search round into Hidde's LinkedIn list
     python3 scripts/press_markets.py --linkedin-due     A names mailed 7+ days ago, no answer
     python3 scripts/press_markets.py --linkedin "<name>" sent|accepted|replied|declined
 """
@@ -330,6 +331,67 @@ def linkedin_people():
         return []
 
 
+# Hidde, 2026-12-24: "ik heb niet zoveel zin in radio ... doe maar niet radio". US public radio by call sign.
+RADIO = re.compile(
+    r"\bradio(?!-canada)\b|\brádio\b|rozhlas|newsradio|\bNPR\b|\bNHPR\b|\bTSF\b|antena 1|france inter|\bRTN\b|"
+    r"public media|public broadcasting|connecticut public|vermont public|"
+    r"\b(?:WBEZ|WGLT|KUER|KBSX|WWNO|WPR|KUNC|WVXU|WGCU|WUWM|KCBX|KVPR|KALW|KDRT|KLCC|WAMC|WBUR|KPBX|KPTZ|KUOW|KNKX|"
+    r"WTOP|WUSF|WJCT|WUWF|WQCS|KUNR|KNPR|WSHU|WHRO|WABE|WLRN|WESA|WHYY|WAMU|KAMU|KQED)\b", re.I)
+
+
+def is_radio(outlet):
+    """A radio station or programme. A magazine or paper that only mentions one is not."""
+    return bool(RADIO.search(outlet or "")) and not re.search(r"magazine|gothamist|writer and radio|podcasts?\)", outlet or "", re.I)
+
+
+GUARDIAN = ("The Guardian wrote about it: https://www.theguardian.com/environment/2026/nov/15/"
+            "ancient-tree-worth-a-detour-digital-app- Would it be interesting to talk? Hidde")
+
+
+def short_note(name, note=None):
+    """The note if LinkedIn takes it (300 characters), else his second opener."""
+    if note and len(note) <= 300:
+        return note
+    return ("Hi %s, I'm making Ancient Trees, a map of old trees worth a detour, which felt like your territory. %s"
+            % (name.split()[0], GUARDIAN))
+
+
+def linkedin_add(path):
+    """A search round's file into the LinkedIn list: {"new": [...], "found": [...]} (BRIEF_PRESS.md, step 4)."""
+    where = os.path.join(ROOT, "data", "outreach-linkedin-press.json")
+    doc, got = json.load(open(where, encoding="utf-8")), json.load(open(path, encoding="utf-8"))
+    have = {p["name"] for p in doc["people"]}
+    urls = {p["linkedin_url"].rstrip("/") for p in doc["people"] if p.get("linkedin_url")}
+    added = found = 0
+    for p in got.get("new") or []:
+        url = (p.get("linkedin_url") or "").split("?")[0]
+        if "linkedin.com/in/" not in url or p["name"] in have or url.rstrip("/") in urls or is_radio(p["outlet"]):
+            continue
+        # "the article about" only with an article somebody really saw
+        own = None
+        if p.get("about") and p.get("article"):
+            own = ("Hi %s, I found you through the article about %s. I'm building Ancient Trees, a map of old trees "
+                   "worth a detour. %s" % (p["name"].split()[0], p["about"].rstrip("."), GUARDIAN))
+        doc["people"].append({k: p.get(k) for k in ("country", "name", "outlet", "role", "about", "article",
+                                                    "article_date", "doubt", "evidence")})
+        doc["people"][-1].update(linkedin_url=url, note=short_note(p["name"], own), has_mail=False, new=True, added=today())
+        have.add(p["name"])
+        urls.add(url.rstrip("/"))
+        added += 1
+    for p in got.get("found") or []:
+        row = next((x for x in doc["people"] if x["name"] == p["name"]), None)
+        if row and not row.get("linkedin_url"):
+            row.update(linkedin_url=p["linkedin_url"], doubt=bool(p.get("doubt")))
+            found += 1
+        elif not row:
+            doc["people"].append({"country": p["country"], "name": p["name"], "outlet": p.get("outlet") or "",
+                                  "linkedin_url": p["linkedin_url"], "doubt": bool(p.get("doubt")), "note": None,
+                                  "has_mail": True, "new": False, "added": today()})
+            found += 1
+    json.dump(doc, open(where, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    return "%d added, %d profiles found for known people" % (added, found)
+
+
 def linkedin_set(name, state):
     log = linkedin_log()
     p = log["people"].setdefault(name, {})
@@ -602,6 +664,10 @@ def main(argv):
         for to, (name, outlet, state) in sorted(known(argv[argv.index("--known") + 1]).items()):
             print("%-7s %s | %s | %s" % (state, to, name or "-", outlet))
         return 0
+    if "--linkedin-add" in argv:
+        print(linkedin_add(argv[argv.index("--linkedin-add") + 1]))
+        rebuild_map()
+        return
     if "--linkedin-missing" in argv:
         rows = linkedin_missing()
         for mid, name, outlet, source, batch in rows:

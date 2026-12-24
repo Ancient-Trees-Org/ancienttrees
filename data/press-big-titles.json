@@ -1,5 +1,5 @@
 {
- "_note": "What a good press round means per market, read by scripts/press_map.py (Hidde, 2026-12-24). `titles`: the big fish, a first list by Claude from general knowledge, for Hidde to correct; `match` is found in an outlet name or address. `other`: countries not in the press machine, for the map's colour only. Matching: a pattern with a dot is a web domain, anything else whole words in the outlet name.",
+ "_note": "What a good press round means per market, read by scripts/press_map.py (Hidde, 2026-12-24). `titles`: the big fish, a first list by Claude from general knowledge, for Hidde to correct; `match` is found in an outlet name or address. `other`: countries not in the press machine, for the map's colour only. Matching: a pattern with a dot is a web domain, anything else whole words in the outlet name. No radio (Hidde, 2026-12-24).",
  "titles": {
   "GB": [
    {
@@ -209,13 +209,6 @@
     "match": [
      "zdf.de"
     ]
-   },
-   {
-    "name": "Deutschlandfunk",
-    "match": [
-     "deutschlandfunk",
-     "deutschlandradio"
-    ]
    }
   ],
   "NL": [
@@ -380,15 +373,6 @@
      "francetv",
      "france télévisions",
      "franceinfo"
-    ]
-   },
-   {
-    "name": "Radio France",
-    "match": [
-     "radiofrance.com",
-     "radiofrance.fr",
-     "france inter",
-     "france bleu"
     ]
    },
    {
@@ -841,14 +825,6 @@
     ]
    },
    {
-    "name": "Sveriges Radio",
-    "match": [
-     "sverigesradio",
-     "sr.se",
-     "sveriges radio"
-    ]
-   },
-   {
     "name": "Göteborgs-Posten",
     "match": [
      "gp.se"
@@ -1166,13 +1142,6 @@
     ]
    },
    {
-    "name": "Polskie Radio",
-    "match": [
-     "polskieradio",
-     "polskie radio"
-    ]
-   },
-   {
     "name": "PAP",
     "match": [
      "pap.pl"
@@ -1221,12 +1190,6 @@
     "name": "Česká televize",
     "match": [
      "ceskatelevize"
-    ]
-   },
-   {
-    "name": "Český rozhlas",
-    "match": [
-     "rozhlas"
     ]
    },
    {
@@ -1516,12 +1479,6 @@
     ]
    },
    {
-    "name": "NPR",
-    "match": [
-     "npr"
-    ]
-   },
-   {
     "name": "CNN",
     "match": [
      "cnn"
@@ -1640,12 +1597,6 @@
     ]
    },
    {
-    "name": "KQED",
-    "match": [
-     "kqed"
-    ]
-   },
-   {
     "name": "LAist",
     "match": [
      "laist"
@@ -1727,12 +1678,6 @@
      "jacksonville.com",
      "times-union"
     ]
-   },
-   {
-    "name": "WLRN",
-    "match": [
-     "wlrn"
-    ]
    }
   ],
   "US-NY": [
@@ -1791,18 +1736,6 @@
     ]
    },
    {
-    "name": "WHYY",
-    "match": [
-     "whyy"
-    ]
-   },
-   {
-    "name": "WESA",
-    "match": [
-     "wesa"
-    ]
-   },
-   {
     "name": "PennLive",
     "match": [
      "pennlive"
@@ -1831,12 +1764,6 @@
     ]
    },
    {
-    "name": "WBEZ",
-    "match": [
-     "wbez"
-    ]
-   },
-   {
     "name": "WTTW",
     "match": [
      "wttw"
@@ -1855,18 +1782,6 @@
     "match": [
      "ajc.com",
      "journal-constitution"
-    ]
-   },
-   {
-    "name": "Georgia Public Broadcasting",
-    "match": [
-     "gpb.org"
-    ]
-   },
-   {
-    "name": "WABE",
-    "match": [
-     "wabe"
     ]
    },
    {
@@ -1893,12 +1808,6 @@
     ]
    },
    {
-    "name": "WHRO",
-    "match": [
-     "whro"
-    ]
-   },
-   {
     "name": "VPM",
     "match": [
      "vpm"
@@ -1910,12 +1819,6 @@
     "name": "Seattle Times",
     "match": [
      "seattletimes"
-    ]
-   },
-   {
-    "name": "KUOW",
-    "match": [
-     "kuow"
     ]
    },
    {
@@ -1936,12 +1839,6 @@
     "match": [
      "cascadepbs"
     ]
-   },
-   {
-    "name": "KNKX",
-    "match": [
-     "knkx"
-    ]
    }
   ],
   "US-MA": [
@@ -1950,12 +1847,6 @@
     "match": [
      "globe.com",
      "boston globe"
-    ]
-   },
-   {
-    "name": "WBUR",
-    "match": [
-     "wbur"
     ]
    },
    {
@@ -1991,12 +1882,6 @@
     "name": "Gambit",
     "match": [
      "gambit"
-    ]
-   },
-   {
-    "name": "WWNO",
-    "match": [
-     "wwno"
     ]
    },
    {
@@ -2070,12 +1955,6 @@
      "thenvindy",
      "nevada independent"
     ]
-   },
-   {
-    "name": "KNPR",
-    "match": [
-     "knpr"
-    ]
    }
   ],
   "US-HI": [
@@ -2090,12 +1969,6 @@
     "match": [
      "civilbeat"
     ]
-   },
-   {
-    "name": "Hawaii Public Radio",
-    "match": [
-     "hawaiipublicradio"
-    ]
    }
   ],
   "US-DC": [
@@ -2103,18 +1976,6 @@
     "name": "Washingtonian",
     "match": [
      "washingtonian"
-    ]
-   },
-   {
-    "name": "WTOP",
-    "match": [
-     "wtop"
-    ]
-   },
-   {
-    "name": "WAMU",
-    "match": [
-     "wamu"
     ]
    },
    {

@@ -39,7 +39,6 @@ PHONES = os.path.join(ROOT, "out", "press-map-phones.json")
 
 # Claude's first numbers (2026-12-24), for Hidde to correct.
 GREY_UNDER = 25          # interest below this: not a market to spend a round on
-BIG_SHARE = 0.6          # of the big titles mailed or ready: step 1 is good
 PEOPLE_GOAL = (8, 4)     # named journalists, for a market over and under 8 million people
 REGIONAL_GOAL = (4, 2)
 READY_MIN = 5            # fewer mails on hold than this is not a list to send
@@ -181,6 +180,15 @@ def refused():
         return set()
 
 
+def quality(titles, writers, goal):
+    """How good the list is, by the big fish only (Hidde, 2026-12-24): the big titles where we have
+    somebody, by mail or on LinkedIn, and the named writers at those titles. Local papers count for nothing."""
+    share = sum(1 for t in titles if t["state"] != "ontbreekt") / len(titles) if titles else 0
+    if share >= 0.7 and writers >= goal:
+        return "sterk"
+    return "redelijk" if share >= 0.5 and writers >= goal / 2 else "zwak"
+
+
 def linkedin(by_market):
     """market id -> people for LinkedIn, each once. `when`: "nu" (no mail address, or mailed
     LINKEDIN_AFTER days ago without an answer), "mail" (their mail goes first), "gedaan"."""
@@ -199,7 +207,8 @@ def linkedin(by_market):
     today = datetime.date.fromisoformat(pm.today())
 
     def add(mid, name, x):
-        if not name or name in seen:
+        if not name or name in seen or (pm.is_radio(x.get("outlet") or mail_row(name)[1].get("outlet"))
+                                        and not (log.get(name) or {}).get("sent")):
             return
         seen.add(name)
         p, (rmid, r) = log.get(name) or {}, mail_row(name)
@@ -222,10 +231,10 @@ def linkedin(by_market):
         # a state's own row wins over the national list
         mid = rmid if (rmid or "").startswith("US-") else mid
         out.setdefault(mid, []).append({
-            "name": name, "outlet": m.group(1) if m else outlet, "about": x.get("about") or "",
+            "name": name, "outlet": m.group(1) if m else outlet, "about": x.get("role") or x.get("about") or "",
             "url": url or pm.linkedin_search(name), "profile": bool(url), "doubt": bool(x.get("doubt")),
             "state": state, "date": p.get("sent") or "", "mailed": mailed, "when": when,
-            "note": x.get("note") or r.get("note") or ""})
+            "note": pm.short_note(name, x.get("note") or r.get("note"))})
     for x in pm.linkedin_people():
         add(x.get("country"), x.get("name"), x)
     for name, (mid, _r) in row_of.items():
@@ -256,14 +265,19 @@ def build(offline=False):
     for m in markets:
         mid, people = m["id"], m.get("population_m") or 0
         t = n_trees.get(mid if mid.startswith("US-") else pm.TREE_COUNTRY.get(m["name"], m["name"]), [0, 0])
-        rows = by.get(mid, [])
-        titles = []
+        rows, links = by.get(mid, []), li.get(mid, [])
+        titles, writers = [], set()
         for x in big["titles"].get(mid, []):
             hit = [r for r in rows if is_title(r, x["match"])]
             for r in hit:
                 r["big"] = True
+            there = [p for p in links if is_title(
+                {"outlet": p["outlet"], "to": ""}, x["match"] + [n.strip().lower() for n in x["name"].split("/")])]
+            for p in there:
+                p["big"] = True
+            writers |= {p["name"] for p in there} | {r["name"] or r["outlet"] for r in hit if r["person"]}
             titles.append({"name": x["name"], "state": "gemaild" if any(r["state"] == "gemaild" for r in hit)
-                           else "klaar" if hit else "ontbreekt"})
+                           else "klaar" if hit else "linkedin" if any(p["profile"] for p in there) else "ontbreekt"})
 
         def count(rs):
             return [sum(1 for r in rs if r["state"] == "gemaild"), sum(1 for r in rs if r["state"] == "klaar")]
@@ -277,21 +291,14 @@ def build(offline=False):
         goal = {"people": PEOPLE_GOAL[0 if large else 1], "regional": REGIONAL_GOAL[0 if large else 1],
                 "trees": tree_goal(people), "mails": mail_goal(people)}
         steps = {"big": count(titles), "bigTotal": len(titles), "people": count(persons), "regional": count(rest)}
-        links = li.get(mid, [])
+        links.sort(key=lambda p: (not p["profile"], not p.get("big"), p["doubt"]))
+        good = quality(titles, len(writers), goal["people"])
+        missing = [t["name"] for t in titles if t["state"] == "ontbreekt"]
         steps["linkedin"] = [sum(1 for p in links if p["state"] != "open"),
                              sum(1 for p in links if p["when"] == "nu" and p["profile"]),
                              sum(1 for p in links if p["when"] == "mail" and p["profile"])]
         mailed, ready = count(rows)
         score = interest(mid, people, ph.get(mid, 0))
-        big_ok = bool(titles) and sum(steps["big"]) >= BIG_SHARE * len(titles)
-        people_ok = sum(steps["people"]) >= goal["people"]
-        gaps = []
-        if titles and not big_ok:
-            gaps.append("grote titels als " + ", ".join([x["name"] for x in titles if x["state"] == "ontbreekt"][:3]))
-        if not titles:
-            gaps.append("een lijst van grote titels")
-        if not people_ok:
-            gaps.append("journalisten (%d van %d)" % (sum(steps["people"]), goal["people"]))
         share = min(1.0, mailed / goal["mails"])
         if mid in OUT_OF_FOCUS:
             status, why = "archief", "Buiten onze focus."
@@ -305,13 +312,10 @@ def build(offline=False):
                 t[0], math.ceil(TREES_SHARE * goal["trees"]))
         elif share >= ENOUGH:
             status, why = "gedaan", "%d gemaild, genoeg voor deze ronde. LinkedIn is de volgende stap." % mailed
-        elif ready >= READY_MIN:
+        elif ready >= READY_MIN and good != "zwak":
             status, why = "versturen", "%d van ongeveer %d gemaild, %d mails klaar." % (mailed, goal["mails"], ready)
         else:
-            status, why = "lijst", "%d van ongeveer %d gemaild, en er staat nog geen lijst klaar." % (
-                mailed, goal["mails"])
-        if status != "archief" and gaps:
-            why += " Ontbreekt nog: " + "; ".join(gaps) + "."
+            status, why = "lijst", "%d van ongeveer %d gemaild, %d mails klaar." % (mailed, goal["mails"], ready)
         now = round(score * (1 - share)) if status in ("versturen", "lijst") else 0
         out.append({"id": mid, "name": m["name"], "state": mid.startswith("US-"), "interest": score, "now": now,
                     "status": status, "why": why, "trees": t[0], "photos": t[1], "goal": goal, "phones": ph.get(mid, 0),
@@ -320,7 +324,10 @@ def build(offline=False):
                     "published": [p for p in published if p["market"] == mid],
                     "contacts": sorted(({k: r[k] for k in ("name", "outlet", "state", "date", "layer", "answer")}
                                         for r in rows), key=lambda r: (r["state"], r["date"], r["outlet"])),
-                    "linkedin": links})
+                    "linkedin": links, "quality": good, "writers": len(writers),
+                    "advice": "Genoeg verzameld, nu benaderen." if good == "sterk" else
+                    ("Alleen nog zoeken bij " if good == "redelijk" else "Eerst schrijvers bij ") + (
+                        ", ".join(missing[:4]) if missing else "de grote titels") + "."})
     rank = {"versturen": 0, "lijst": 0, "gedaan": 1, "archief": 2}
     out.sort(key=lambda r: (rank[r["status"]], -r["now"], -r["interest"]))
     lost = sum(len(v) for k, v in by.items() if k not in {r["id"] for r in out})

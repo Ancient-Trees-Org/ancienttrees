@@ -36,6 +36,15 @@ def main():
                              dict(r, name="No Mail", state="klaar", date="")]})
     when = {p["name"]: p["when"] for people in got.values() for p in people}
     assert when == {"Old": "nu", "Fresh": "mail", "Held": "mail", "No Mail": "mail", "Done": "gedaan"}, when
+    # Quality counts big titles and their writers only; radio never reaches his list.
+    here, gone = {"state": "klaar"}, {"state": "ontbreekt"}
+    assert x.quality([here] * 7 + [gone] * 3, 8, 8) == "sterk"
+    assert x.quality([here] * 5 + [gone] * 5, 4, 8) == "redelijk"
+    assert x.quality([here] * 9 + [gone], 0, 8) == "zwak" and x.quality([], 9, 8) == "zwak"
+    for name in ("Radio Kraków", "KUOW", "CBC Radio, Ideas", "NPR Short Wave"):
+        assert x.pm.is_radio(name), name
+    for name in ("Radio-Canada Québec", "Desert Companion (Nevada Public Radio magazine)", "Le Monde", "WELT"):
+        assert not x.pm.is_radio(name), name
     print("press map: ok")
 
 

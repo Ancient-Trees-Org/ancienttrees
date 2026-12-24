@@ -25,7 +25,7 @@ button:focus-visible,tr:focus-visible,summary:focus-visible,path:focus-visible{o
 .step .n{float:right;font-size:13px;color:#5d6457}
 .meter{display:flex;gap:2px;height:8px;border-radius:4px;background:#ecebe4;overflow:hidden;margin:6px 0 4px}.meter i{display:block;background:#2f5b2b}.meter i+i{background:#a3c78f}
 .chips{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}.chip{font-size:12.5px;border-radius:7px;padding:1px 8px;border:1px solid #d5d6cc}
-.chip.gemaild{background:#2f5b2b;border-color:#2f5b2b;color:#fff}.chip.klaar{background:#d5e6ca;border-color:#d5e6ca}.chip.ontbreekt{border-style:dashed;color:#5d6457}
+.chip.gemaild{background:#2f5b2b;border-color:#2f5b2b;color:#fff}.chip.klaar{background:#d5e6ca;border-color:#d5e6ca}.chip.linkedin{border-color:#2f5b2b;color:#2f5b2b}.chip.ontbreekt{border-style:dashed;color:#5d6457}
 details{border-top:1px solid #ecebe4;padding:8px 0}summary{cursor:pointer;font-weight:600}
 ul{list-style:none;padding:0;margin:6px 0}li{padding:4px 0;font-size:13.5px;border-bottom:1px solid #f3f2ec;display:flex;gap:10px;justify-content:space-between}li span:last-child{color:#5d6457;white-space:nowrap;font-size:12.5px}
 .scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13.5px;margin-top:8px}
@@ -51,7 +51,7 @@ const D=/*DATA*/null;
 const NL={US:'Verenigde Staten',GB:'Verenigd Koninkrijk',IT:'Italië',AU:'Australië',CA:'Canada',DE:'Duitsland',NL:'Nederland',FR:'Frankrijk',ES:'Spanje',BE:'België',CH:'Zwitserland',DK:'Denemarken',IE:'Ierland',SE:'Zweden',NZ:'Nieuw-Zeeland',NO:'Noorwegen',AT:'Oostenrijk',PL:'Polen',LU:'Luxemburg',CZ:'Tsjechië',HU:'Hongarije',GR:'Griekenland',SI:'Slovenië',HR:'Kroatië',IS:'IJsland',ZA:'Zuid-Afrika',IL:'Israël',KR:'Zuid-Korea',BR:'Brazilië',AR:'Argentinië',TR:'Turkije',RO:'Roemenië',SK:'Slowakije',LT:'Litouwen',LV:'Letland',EE:'Estland',BG:'Bulgarije',RS:'Servië',HK:'Hongkong',MY:'Maleisië',ID:'Indonesië',PH:'Filipijnen',CL:'Chili',UA:'Oekraïne'};
 const nl=m=>NL[m.id]||m.name;
 const RAMP=['#dcebd2','#b3d29f','#80b069','#4b853e','#205420'],GREY='#e6e6e0',SAND='#d9c9a0';
-const STATUS={versturen:'Kans, mails staan klaar',lijst:'Kans, lijst nog maken',gedaan:'Gedaan',archief:'Archief'};
+const STATUS={versturen:'Kans, mails staan klaar',lijst:'Kans, eerst een betere lijst',gedaan:'Gedaan',archief:'Archief'};
 const step=(v,cuts)=>v<=0?GREY:RAMP[cuts.filter(c=>v>=c).length];
 const MODES={
  now:{name:'Kansen',col:m=>m.status==='gedaan'?SAND:step(m.now,[18,30,40,50]),lab:['Kleine kans','Grote kans'],tip:m=>STATUS[m.status]},
@@ -86,8 +86,8 @@ function map(){const box=$('map');box.innerHTML='';
  g.selectAll('circle').data(small).join('circle').attr('class','land hit').attr('cx',f=>path.centroid(f)[0]).attr('cy',f=>path.centroid(f)[1]).attr('r',6).attr('fill',fill).each(function(f){this.dataset.id=mk(f).id}).call(hover);
  marks()}
 function legend(){const M=MODES[mode];$('legend').innerHTML=`<span>${M.lab[0]}</span><span style="gap:2px">${RAMP.map(c=>`<i style="background:${c}"></i>`).join('')}</span><span>${M.lab[1]}</span><span><i style="background:${GREY}"></i>${mode==='mailed'?'Niemand':mode==='trees'?'Geen bomen':mode==='interest'?'Te klein':'Archief'}</span>`+(mode==='now'?`<span><i style="background:${SAND}"></i>Gedaan</span>`:'')}
-function table(){const all=shown(),row=m=>{const s=m.steps;return `<tr tabindex="0" data-id="${m.id}"><td><i class="sw" style="background:${MODES.now.col(m)}"></i>${esc(m.id==='US'&&view==='us'?'Landelijke titels':nl(m))}</td><td class="r">${m.mailed} van ${m.goal.mails}</td><td class="r">${m.ready}</td><td class="r">${s.bigTotal?s.big[0]+' van '+s.bigTotal:''}</td><td class="r">${s.people[0]}</td><td class="r">${s.linkedin[0]}</td><td class="r">${m.trees}</td></tr>`},
- tab=l=>`<div class="scroll"><table><thead><tr><th>Land</th><th class="r">Gemaild</th><th class="r">Klaar</th><th class="r">Grote titels</th><th class="r">Journalisten</th><th class="r">LinkedIn</th><th class="r">Bomen</th></tr></thead><tbody>${l.map(row).join('')}</tbody></table></div>`,
+function table(){const all=shown(),row=m=>{const s=m.steps;return `<tr tabindex="0" data-id="${m.id}"><td><i class="sw" style="background:${MODES.now.col(m)}"></i>${esc(m.id==='US'&&view==='us'?'Landelijke titels':nl(m))}</td><td class="r">${m.mailed} van ${m.goal.mails}</td><td class="r">${m.ready}</td><td class="r">${s.bigTotal?m.titles.filter(t=>t.state!=='ontbreekt').length+' van '+s.bigTotal:''}</td><td class="r">${m.writers}</td><td class="r">${s.linkedin[1]}</td><td>${m.quality}</td><td class="r">${m.trees}</td></tr>`},
+ tab=l=>`<div class="scroll"><table><thead><tr><th>Land</th><th class="r">Gemaild</th><th class="r">Klaar</th><th class="r">Grote titels</th><th class="r">Schrijvers</th><th class="r">LinkedIn nu</th><th>Lijst</th><th class="r">Bomen</th></tr></thead><tbody>${l.map(row).join('')}</tbody></table></div>`,
  kans=all.filter(m=>m.status==='versturen'||m.status==='lijst'),done=all.filter(m=>m.status==='gedaan'),arch=all.filter(m=>m.status==='archief');
  $('tables').innerHTML=`<h3>Kansen (${kans.length})</h3>${tab(kans)}<h3>Gedaan (${done.length})</h3>${tab(done)}<details style="margin-top:20px"><summary>Archief (${arch.length})</summary>${tab(arch)}</details>`;
  for(const r of $('tables').querySelectorAll('tbody tr')){r.onclick=()=>pick(r.dataset.id);r.onkeydown=e=>{if(e.key==='Enter')pick(r.dataset.id)}}}
@@ -96,10 +96,10 @@ function panel(){const m=by.get(sel),s=m.steps,g=m.goal,who=(l)=>m.contacts.filt
  const li=c=>`<li><span>${c.name?'<b>'+esc(c.name.replace(/ \(.*/,''))+'</b>, ':''}${esc(c.outlet)}</span><span>${c.state==='klaar'?'klaar':dag(c.date)}${c.answer?', '+c.answer:''}</span></li>`;
  const lst=(t,l)=>{const r=who(l);return r.length?`<details><summary>${t} (${r.length})</summary><ul>${r.map(li).join('')}</ul></details>`:''};
  const states=m.id==='US'?D.markets.filter(x=>x.state):[];
- $('panel').innerHTML=`<h2>${esc(nl(m))}</h2><span class="tag">${STATUS[m.status]}</span><p>${esc(m.why)}</p>
+ $('panel').innerHTML=`<h2>${esc(nl(m))}</h2><span class="tag">${STATUS[m.status]}</span><p>${esc(m.why)}</p><p><b>Lijst: ${m.quality}.</b> ${m.writers===1?'1 schrijver':m.writers+' schrijvers'} bij de grote titels. ${esc(m.advice)}</p>
  ${m.id==='US'?`<p class="muted">Dit zijn de landelijke titels. De staten samen: ${states.reduce((a,x)=>a+x.mailed,0)} gemaild, ${states.reduce((a,x)=>a+x.ready,0)} klaar.</p>${view==='us'?'':'<p><button class="btn" id="toUs">Bekijk per staat</button></p>'}`:''}
  ${m.published.length?`<div class="step"><b>Verschenen of gesproken</b><ul>${m.published.map(p=>`<li><span>${esc(p.outlet)}, ${esc(p.what)}</span><span>${dag(p.date)}</span></li>`).join('')}</ul></div>`:''}
- <div class="step"><b>1. Grote titels</b><span class="n">${s.bigTotal?`${s.big[0]} van ${s.bigTotal} gemaild, ${s.big[1]} klaar`:'nog geen lijst'}</span>${meter(...s.big,s.bigTotal)}<div class="chips">${m.titles.map(t=>`<span class="chip ${t.state}" title="${t.state}">${esc(t.name)}</span>`).join('')}</div>${m.titles.length?'<p class="muted">Donker is gemaild, licht staat klaar, gestippeld ontbreekt.</p>':''}</div>
+ <div class="step"><b>1. Grote titels</b><span class="n">${s.bigTotal?`${s.big[0]} van ${s.bigTotal} gemaild, ${s.big[1]} klaar`:'nog geen lijst'}</span>${meter(...s.big,s.bigTotal)}<div class="chips">${m.titles.map(t=>`<span class="chip ${t.state}" title="${t.state}">${esc(t.name)}</span>`).join('')}</div>${m.titles.length?'<p class="muted">Donker is gemaild, licht staat klaar, groene rand is een schrijver op LinkedIn, gestippeld ontbreekt.</p>':''}</div>
  <div class="step"><b>2. Journalisten</b><span class="n">${s.people[0]} gemaild, ${s.people[1]} klaar</span>${meter(...s.people,g.people)}</div>
  <div class="step"><b>3. LinkedIn</b><span class="n">${s.linkedin[0]} benaderd</span>${meter(s.linkedin[0],0,Math.max(1,Math.min(g.people,s.linkedin[0]+s.linkedin[1]+s.linkedin[2])))}${m.linkedin.length?`<button class="btn" id="toLi">${s.linkedin[1]?s.linkedin[1]+' nu te benaderen':'Bekijk de namen'}</button>`:''}</div>
  <div class="step"><b>4. Regionaal en bladen</b><span class="n">${s.regional[0]} gemaild, ${s.regional[1]} klaar</span>${meter(...s.regional,g.regional)}</div>
