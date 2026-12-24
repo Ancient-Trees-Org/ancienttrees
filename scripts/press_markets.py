@@ -331,6 +331,11 @@ def linkedin_people():
         return []
 
 
+def linkedin_gone():
+    """Names a check found to have left or to write about something else."""
+    return {p["name"] for p in linkedin_people() if p.get("check") in ("left", "wrong_beat")}
+
+
 # Hidde, 2026-12-24: "ik heb niet zoveel zin in radio ... doe maar niet radio". US public radio by call sign.
 RADIO = re.compile(
     r"\bradio(?!-canada)\b|\brádio\b|rozhlas|newsradio|\bNPR\b|\bNHPR\b|\bTSF\b|antena 1|france inter|\bRTN\b|"
@@ -356,22 +361,50 @@ def short_note(name, note=None):
             % (name.split()[0], GUARDIAN))
 
 
+NATURE = re.compile(r"\b(trees?|oaks?|forests?|woods|woodlands?|pines?|chestnuts?|sequoias?|redwoods?|elms?|mangroves?|"
+                    r"wild\w*|nature|natural|national parks?|species|birds?|hik\w+|trails?|walk\w*|gardens?|"
+                    r"landscapes?|mountains?|meadows?|swamps?|mushrooms?|botan\w+)\b", re.I)
+
+
+def own_note(p):
+    """His first opener, when there is a real article to name and it is about nature: "I found you
+    through the article about Colorado water law" would not be believed from a tree map."""
+    if not (p.get("about") and p.get("article")) or not NATURE.search(p["about"]):
+        return None
+    return ("Hi %s, I found you through the article about %s. I'm building Ancient Trees, a map of old trees "
+            "worth a detour. %s" % (p["name"].split()[0], p["about"].rstrip("."), GUARDIAN))
+
+
 def linkedin_add(path):
     """A search round's file into the LinkedIn list: {"new": [...], "found": [...]} (BRIEF_PRESS.md, step 4)."""
     where = os.path.join(ROOT, "data", "outreach-linkedin-press.json")
     doc, got = json.load(open(where, encoding="utf-8")), json.load(open(path, encoding="utf-8"))
     have = {p["name"] for p in doc["people"]}
     urls = {p["linkedin_url"].rstrip("/") for p in doc["people"] if p.get("linkedin_url")}
-    added = found = 0
+    added = found = checked = gone = 0
+    for c in got.get("checked") or []:
+        p = next((x for x in doc["people"] if x["name"] == c["name"]), None)
+        if not p and c["status"] in ("left", "wrong_beat"):
+            p = {"name": c["name"], "outlet": c.get("outlet")}      # only in a mail batch: remembered, never shown
+            doc["people"].append(p)
+        if not p:
+            continue
+        p.update(checked=today(), check=c["status"], check_evidence=c.get("evidence"))
+        checked += 1
+        if c["status"] in ("left", "wrong_beat"):
+            gone += 1       # kept in the file, off his list (linkedin_people)
+            continue
+        p["doubt"] = c["status"] != "ok"
+        if c["status"] == "ok":
+            p.update({k: c[k] for k in ("outlet", "role") if c.get(k)})
+            if c.get("about") and c.get("article") and not p.get("article"):
+                p.update(about=c["about"], article=c["article"], article_date=c.get("article_date"))
+                p["note"] = short_note(p["name"], own_note(p))
     for p in got.get("new") or []:
         url = (p.get("linkedin_url") or "").split("?")[0]
         if "linkedin.com/in/" not in url or p["name"] in have or url.rstrip("/") in urls or is_radio(p["outlet"]):
             continue
-        # "the article about" only with an article somebody really saw
-        own = None
-        if p.get("about") and p.get("article"):
-            own = ("Hi %s, I found you through the article about %s. I'm building Ancient Trees, a map of old trees "
-                   "worth a detour. %s" % (p["name"].split()[0], p["about"].rstrip("."), GUARDIAN))
+        own = own_note(p)
         doc["people"].append({k: p.get(k) for k in ("country", "name", "outlet", "role", "about", "article",
                                                     "article_date", "doubt", "evidence")})
         doc["people"][-1].update(linkedin_url=url, note=short_note(p["name"], own), has_mail=False, new=True, added=today())
@@ -389,7 +422,8 @@ def linkedin_add(path):
                                   "has_mail": True, "new": False, "added": today()})
             found += 1
     json.dump(doc, open(where, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    return "%d added, %d profiles found for known people" % (added, found)
+    return "%d added, %d profiles found for known people, %d checked of whom %d off the list" % (
+        added, found, checked, gone)
 
 
 def linkedin_set(name, state):

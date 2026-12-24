@@ -120,7 +120,7 @@ def is_title(row, patterns):
     if "freelance" in outlet:
         return False
     for p in patterns:
-        if "." in p and " " not in p:
+        if "." in p and " " not in p and domain:
             if domain == p or domain.endswith("." + p):
                 return True
         elif re.search(r"(?<!\w)%s(?!\w)" % re.escape(p), outlet) or p in domain.split("."):
@@ -203,7 +203,7 @@ def linkedin(by_market):
     def mail_row(name):
         """Their mail row: by name, or an older one that names them only in the outlet."""
         return row_of.get(name) or next(((mid, r) for mid, r in everyone if name in r["outlet"]), (None, {}))
-    out, seen = {}, set()
+    out, seen = {}, set(pm.linkedin_gone()) - {n for n, p in log.items() if p.get("sent")}
     today = datetime.date.fromisoformat(pm.today())
 
     def add(mid, name, x):
@@ -275,9 +275,9 @@ def build(offline=False):
                 {"outlet": p["outlet"], "to": ""}, x["match"] + [n.strip().lower() for n in x["name"].split("/")])]
             for p in there:
                 p["big"] = True
-            writers |= {p["name"] for p in there} | {r["name"] or r["outlet"] for r in hit if r["person"]}
+            writers |= {p["name"] for p in there if not p["doubt"]} | {r["name"] or r["outlet"] for r in hit if r["person"]}
             titles.append({"name": x["name"], "state": "gemaild" if any(r["state"] == "gemaild" for r in hit)
-                           else "klaar" if hit else "linkedin" if any(p["profile"] for p in there) else "ontbreekt"})
+                           else "klaar" if hit else "linkedin" if any(p["profile"] and not p["doubt"] for p in there) else "ontbreekt"})
 
         def count(rs):
             return [sum(1 for r in rs if r["state"] == "gemaild"), sum(1 for r in rs if r["state"] == "klaar")]
@@ -292,7 +292,7 @@ def build(offline=False):
                 "trees": tree_goal(people), "mails": mail_goal(people)}
         steps = {"big": count(titles), "bigTotal": len(titles), "people": count(persons), "regional": count(rest)}
         links.sort(key=lambda p: (not p["profile"], not p.get("big"), p["doubt"]))
-        good = quality(titles, len(writers), goal["people"])
+        good = quality(titles, len(writers), 15 if interest(mid, people, ph.get(mid, 0)) >= 60 else goal["people"])
         missing = [t["name"] for t in titles if t["state"] == "ontbreekt"]
         steps["linkedin"] = [sum(1 for p in links if p["state"] != "open"),
                              sum(1 for p in links if p["when"] == "nu" and p["profile"]),
@@ -326,7 +326,7 @@ def build(offline=False):
                                         for r in rows), key=lambda r: (r["state"], r["date"], r["outlet"])),
                     "linkedin": links, "quality": good, "writers": len(writers),
                     "advice": "Genoeg verzameld, nu benaderen." if good == "sterk" else
-                    ("Alleen nog zoeken bij " if good == "redelijk" else "Eerst schrijvers bij ") + (
+                    ("Alleen nog zoeken bij " if good == "redelijk" and missing else "Nog een paar schrijvers bij " if good == "redelijk" else "Eerst schrijvers bij ") + (
                         ", ".join(missing[:4]) if missing else "de grote titels") + "."})
     rank = {"versturen": 0, "lijst": 0, "gedaan": 1, "archief": 2}
     out.sort(key=lambda r: (rank[r["status"]], -r["now"], -r["interest"]))

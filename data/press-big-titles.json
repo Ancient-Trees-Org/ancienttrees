@@ -1,6 +1,9 @@
 {
  "_note": "What a good press round means per market, read by scripts/press_map.py (Hidde, 2026-12-24). `titles`: the big fish, a first list by Claude from general knowledge, for Hidde to correct; `match` is found in an outlet name or address. `other`: countries not in the press machine, for the map's colour only. Matching: a pattern with a dot is a web domain, anything else whole words in the outlet name. No radio (Hidde, 2026-12-24).",
  "titles": {
+  "US-AZ": [{"name": "The Arizona Republic", "match": ["azcentral.com", "arizona republic"]}, {"name": "Arizona Daily Star", "match": ["tucson.com", "arizona daily star"]}, {"name": "Arizona Highways", "match": ["arizonahighways.com", "arizona highways"]}, {"name": "Phoenix Magazine", "match": ["phoenixmag.com", "phoenix magazine"]}],
+  "US-TN": [{"name": "The Tennessean", "match": ["tennessean.com", "tennessean"]}, {"name": "Knoxville News Sentinel", "match": ["knoxnews.com", "knoxville news sentinel"]}, {"name": "The Commercial Appeal", "match": ["commercialappeal.com", "commercial appeal"]}, {"name": "Chattanooga Times Free Press", "match": ["timesfreepress.com", "times free press"]}],
+  "US-WI": [{"name": "Milwaukee Journal Sentinel", "match": ["jsonline.com", "milwaukee journal sentinel"]}, {"name": "Wisconsin State Journal", "match": ["madison.com", "wisconsin state journal"]}, {"name": "Milwaukee Magazine", "match": ["milwaukeemag.com", "milwaukee magazine"]}, {"name": "Green Bay Press-Gazette", "match": ["greenbaypressgazette.com", "green bay press-gazette"]}],
   "GB": [
    {
     "name": "The Guardian",
@@ -1409,12 +1412,6 @@
     "name": "Mothership",
     "match": [
      "mothership"
-    ]
-   },
-   {
-    "name": "TODAY",
-    "match": [
-     "todayonline"
     ]
    }
   ],

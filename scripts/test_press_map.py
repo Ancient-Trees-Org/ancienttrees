@@ -25,6 +25,7 @@ def main():
     x.pm.linkedin_log = lambda: {"people": {"Done": {"sent": "2026-12-08", "market": "NL"}}}
     x.pm.linkedin_people = lambda: [{"country": "GB", "name": "No Mail", "linkedin_url": "https://l/in/a"},
                                     {"country": "CA", "name": "Said No"}]
+    x.pm.linkedin_gone = lambda: set()
     x.pm.today = lambda: "2026-12-24"
     x.refused = lambda: {"no@paper.com"}
     r = {"to": "", "answer": "", "url": None, "note": None, "outlet": "Paper"}
