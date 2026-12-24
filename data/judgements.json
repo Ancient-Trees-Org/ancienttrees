@@ -679,6 +679,34 @@
    "agreed": null
   },
   {
+   "id": "lead:52e794da-1515-4ec2-9c97-503dd4b9cec1",
+   "seen": "2026-12-24",
+   "kind": "a tree we do not map",
+   "tree": "Big rubber tree by Castello de Plana shopping centre.",
+   "city": null,
+   "species": "Rubber Fig",
+   "photo": "p_72a20618a237d61defba61e2/52E794DA-1515-4EC2-9C97-503DD4B9CEC1.jpg",
+   "reader_note": "it’s very big and the canopy is very wide. Like an umbrella. Beautiful. Estimated girth. ",
+   "reader_girth_cm": 600,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Rubber Fig"
+   },
+   "verdict": "publish",
+   "reason": "A wide-spreading rubber fig on a public square on the Ronda Sud, Castellon de la Plana; photograph viewed, the whole tree in daylight. Live as castellon-de-la-plana/cdp_001 with the reader's hand-placed pin, approximate.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:bc700c57-8ed5-4706-883a-f71390612a22",
    "seen": "2026-12-23",
    "kind": "a tree we do not map",

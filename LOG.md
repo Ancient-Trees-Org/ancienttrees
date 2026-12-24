@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-24 reader judge: a rubber fig in Castellón de la Plana
+
+- **A reader's rubber fig on the Ronda Sud in Castellón de la Plana is live** (castellon-de-la-plana/cdp_001), with their photograph leading: a wide fig on a public square, its long limbs held out level in every direction. It is a one-tree place, so there is no place page yet. The pin is the reader's hand-placed one, so it is approximate (OpenStreetMap places it on Ronda Sud). The species and the six-metre girth are the reader's, and the story says so. Titles are in the app's eight languages, and the city's other-language names have been looked up.
+- Nothing else waited: no copyright notices, queued photographs, reports, note checks, reader edits, feedback, tips or mailed words. `--unjudged` was 0 at the start and the end. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-24 reader judge: two photographs on the Cherry of Square Gabriel-Pierné
 
 - **A reader sent two winter photographs of the Square Gabriel-Pierné cherries in Paris (par_082)**: a close view of a burred cherry trunk in its cobble ring, and the row under the Institut de France dome. Both are now in the tree's gallery. Our lead stays on top: neither I nor the blind look could match the trunk to the single tree in our lead, and nothing points to a different tree.

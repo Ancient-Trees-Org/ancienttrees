@@ -1,0 +1,74 @@
+{
+  "city": "Castellón de la Plana",
+  "country": "Spain",
+  "status": "needs_curation",
+  "intro": "Castellón de la Plana is the capital of its province in the Valencian Community, on the coastal plain a few kilometres inland from the Mediterranean and its port at El Grau. On a paved square by the Ronda Sud, in the south of the city, grows a rubber fig whose long limbs reach out level in every direction under a broad dark crown. A visitor sent us its photograph and puts its trunk at about six metres round.",
+  "meta_description": "The rubber fig on the Ronda Sud in Castellón de la Plana, a wide-spreading tree in a public square: where it grows and what we know about it.",
+  "hero_tree_id": "cdp_001",
+  "oldest_tree_id": "cdp_001",
+  "trees": [
+    {
+      "id": "cdp_001",
+      "name": "The Rubber Fig of the Ronda Sud",
+      "species": "Rubber Fig (Ficus elastica)",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Public square beside the Ronda Sud, Castellón de la Plana",
+        "latitude": 39.9772462203465,
+        "longitude": -0.060213645537786,
+        "neighbourhood": "Ronda Sud"
+      },
+      "story": "A rubber fig on the Ronda Sud in the south of Castellón de la Plana, its long low limbs reaching out level over the paving of a public square. Its trunk is about six metres round, as a visitor estimated it.",
+      "how_to_recognise": "On the paved square by the Ronda Sud: one short trunk on a low stone kerb, its roots spread over the ground, and long grey limbs held out level in every direction under a broad, dark, glossy crown.",
+      "verified_sources": [],
+      "found_by_reader": {
+        "sighting_id": "52e794da-1515-4ec2-9c97-503dd4b9cec1",
+        "date": "2026-12-24"
+      },
+      "verify_notes": "2026-12-24 reader judge: sent by a reader through the app (sighting 52e794da-1515-4ec2-9c97-503dd4b9cec1), pin placed by hand on the map (location_kind placed), so approximate. Photograph viewed: the whole fig from the paved square, one short trunk on a stone kerb with roots spread over the ground, long grey limbs held out level in every direction under a broad dark glossy crown, lamp post on the right, daylight, colour, no person you notice at card size. Reverse geocode of the pin (OpenStreetMap): Ronda Sud, Castelló de la Plana, 12006. No register entry within 100 m, no encyclopaedia article within 300 m. The reader's own figures: name 'Big rubber tree by Castello de Plana shopping centre.', species 'Rubber Fig', girth 600 cm (their estimate). Species is the reader's; published under the closed list for a reader's tree (Hidde, 2026-11-17).",
+      "access": "Free, in a public square beside the Ronda Sud, open at all hours.",
+      "curation_status": "flagged",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "52e794da-1515-4ec2-9c97-503dd4b9cec1",
+        "date": "2026-12-24",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "photo": {
+        "url": "https://ancienttrees.app/photos/cdp_001-rubber-fig-of-the-ronda-sud.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "source": "contributor",
+        "contributor_user_id": "p_72a20618a237d61defba61e2",
+        "sighting_id": "52e794da-1515-4ec2-9c97-503dd4b9cec1",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "people_shown": false,
+        "sign_subject": false,
+        "note": "Photographed by a reader and sent through the app (2026-12-24); a viewing pass approved it on 2026-12-24: the whole fig from the paved square, one short trunk on a stone kerb with roots spread over the ground, long grey limbs held out level in every direction under a broad dark glossy crown, lamp post on the right, daylight, colour, no person you notice at card size. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    }
+  ],
+  "question_meta": "The rubber fig on the Ronda Sud in Castellón de la Plana, a wide-spreading tree in a public square: where it grows and what we know about it.",
+  "question_answer": "The Rubber Fig of the Ronda Sud grows in a public square beside the Ronda Sud, in the south of Castellón de la Plana. It is free to see at any hour.",
+  "question_context": "Castellón de la Plana lies on the coastal plain of the Valencian Community, a few kilometres inland from the Mediterranean, and like many towns on this coast it has planted figs from warmer parts of the world in its squares. The tree on our map is a rubber fig, Ficus elastica, a native of the forests of south and south-east Asia that grows into a broad shade tree where winters stay mild. It stands on a paved square by the Ronda Sud, the ring road through the south of the city. From a short trunk on a stone kerb, with its roots spread over the ground around it, long grey limbs reach out almost level in every direction, and above them a dark, glossy crown spreads wider than the tree is tall. A visitor who sent us its photograph puts the trunk at about six metres round. We do not know when it was planted or who planted it. If you know the tree, or have measured it, tell us on its page and we will add what you found, with a photograph if you have one.",
+  "faq": [
+    {
+      "q": "Where is the rubber fig in Castellón de la Plana?",
+      "a": "On a paved public square beside the Ronda Sud, in the south of the city. Our pin marks the spot a visitor placed on the map."
+    },
+    {
+      "q": "Can I visit The Rubber Fig of the Ronda Sud?",
+      "a": "Yes. It stands in a public square, free to see at any hour."
+    },
+    {
+      "q": "How big is the rubber fig on the Ronda Sud?",
+      "a": "A visitor estimated its trunk at about six metres round. We have no official measurement or age for it yet."
+    }
+  ]
+}
