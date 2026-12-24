@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-24 night run, fifth attempt (21:51): nothing shipped, nothing to ship
+
+- **Rung 2 read again, still no code fault.** The failed iOS run on main (13:37 push) never got a macOS runner ("job was not acquired ... capacity constraints"), so no fix applies; a scheduled run was queued at 21:49. The one open app BUG (Perth count) has its fix and test and waits for the reader. Live page check orange once in 24h, site up. Rung 1 empty (reader backlog nothing over 24h).
+- Only READY lead is still the Winnipeg cottonwood with no source; own research is paused, so no pass was dispatched. No product change.
+
 ## 2026-12-24 reader judge: a new photo of the Doveridge Yew
 
 - **A reader's photograph of the Doveridge Yew (dvr_001) is in its gallery.** It looks down the churchyard walk under the oak frame, with the fluted trunk on the right. A blind look agreed it is the same trunk. A visitor walks through the frame, so it sits behind the lead (`people_shown`). The reader's mail goes through the weekly bundle.
