@@ -1213,6 +1213,22 @@
     "species": "Sourwood"
    }
   },
+  "2b409ede-1352-4a86-866b-4a5eded68da7": {
+   "seen_at": "2026-12-24T11:05:57",
+   "tree": "hoorn/hoo_014",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 52.644362,
+    "lng": 5.054517,
+    "months": [
+     12
+    ],
+    "name": "The Lime of the Noorderplantsoen",
+    "note": null,
+    "species": null
+   }
+  },
   "2b60934b-b1d3-4799-9020-d3189d754166": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "savernake-forest/svk_002",
