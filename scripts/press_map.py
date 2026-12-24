@@ -46,10 +46,6 @@ READY_MIN = 5            # fewer mails on hold than this is not a list to send
 LOW = {"TR", "IN", "ID", "PH", "MX", "BR", "ZA", "TH", "MY", "AR", "CN", "CO", "CL", "PE", "VN", "UA"}
 ENOUGH = 0.85            # of the mail goal: this round is done
 TREES_SHARE = 0.6        # of the tree goal: fewer and the country waits in the archive
-# No version of the app in their language, and English gets us less far there.
-OTHER_LANGUAGE = {"KR", "CN", "TW", "HK", "TH", "VN", "ID", "TR", "GR", "HU", "CZ", "PL", "RO", "SK", "BG", "RS", "UA",
-                  "IL", "HR", "SI", "LT", "LV", "EE"}
-ANSWER_DAYS = 14         # a mail younger than this has not had its chance yet
 OUT_OF_FOCUS = pm.OUT_OF_FOCUS | {"ZA"}   # South Africa: Africa is out of focus
 
 
@@ -83,10 +79,7 @@ def phones(offline):
         try:
             import press_watch as pw
             day = (datetime.date.today() - datetime.timedelta(days=1)).isoformat()
-            since = (datetime.date.fromisoformat(day) - datetime.timedelta(days=29)).isoformat()
-            series = pw.app_series(day, days=90) or {}
-            got = {cc: sum(n for d, n in s.items() if d >= since) for cc, s in series.items()}
-            got.update({"90-" + cc: sum(s.values()) for cc, s in series.items()} if got else {})
+            got = {cc: sum(s.values()) for cc, s in (pw.app_series(day, days=30) or {}).items()}
             got.update({"US-" + s: n for s, n in pm.us_state_phones(day).items()})
             if got:
                 os.makedirs(os.path.dirname(PHONES), exist_ok=True)
@@ -110,18 +103,11 @@ def interest(mid, people, n_phones):
     return round(100 * min(1.0, 0.6 * min(s, 1) + 0.4 * d))
 
 
-def bet(mid, people, income, phones90, mailed_old, share, tree_part, good):
-    """Hidde, 2026-12-24: "een soort van score waar op in te zetten". 0 to 100 in four parts: money 40 (people
-    times income), response 30 (new phones per million people in 90 days), room left in the press 15, ready 15
-    (trees 10, the list 5). A country we hardly mailed, or only just, is not judged on its few phones: half its
-    response is an expectation, lower where the app does not speak the language."""
-    worth = people * income * (0.1 if mid in LOW else 1) / 1e6      # trillions of dollars
-    money = min(1.0, max(0.0, math.log(max(worth, 0.05) / 0.05) / math.log(28.9 / 0.05)))
-    seen = min(1.0, math.log(1 + phones90 / max(people, 0.3)) / math.log(1 + 50))
-    if mailed_old < 0.25:
-        seen = (seen + (0.25 if mid in OTHER_LANGUAGE else 0.5)) / 2
-    ready = 10 * min(1.0, tree_part) + {"sterk": 5, "redelijk": 3}.get(good, 0)
-    return [round(40 * money), round(30 * seen), round(15 * (1 - share)), round(ready)]
+def potential(people, income, culture):
+    """Hidde, 2026-12-24: "puur op potentie ... op inwoners geld en mss of je denkt dat het in de cultuur past".
+    0 to 100: people 40, income per person 35, culture 25 (1 to 5). What we did there is colour, never score."""
+    size = min(1.0, max(0.0, math.log(max(people, 0.5) / 0.5) / math.log(335 / 0.5)))
+    return [round(40 * size), round(35 * min(1.0, income / 60000)), 5 * culture]
 
 
 def tree_goal(people):
@@ -275,7 +261,7 @@ def build(offline=False):
     big = json.load(open(TITLES, encoding="utf-8"))
     n_trees, by, (ph, ph_day) = trees(), contacts(), phones(offline)
     income = json.load(open(os.path.join(ROOT, "data", "press-income.json"), encoding="utf-8"))["income"]
-    old = (datetime.date.fromisoformat(pm.today()) - datetime.timedelta(days=ANSWER_DAYS)).isoformat()
+    culture = json.load(open(os.path.join(ROOT, "data", "press-culture.json"), encoding="utf-8"))["culture"]
     li = linkedin(by)
     try:
         published = json.load(open(pm.TAGS, encoding="utf-8")).get("published") or []
@@ -339,12 +325,7 @@ def build(offline=False):
             status, why = "versturen", "%d van ongeveer %d gemaild, %d mails klaar." % (mailed, goal["mails"], ready)
         else:
             status, why = "lijst", "%d van ongeveer %d gemaild, %d mails klaar." % (mailed, goal["mails"], ready)
-        # the national row speaks for the whole country, so its states' mails count as tried
-        tried = [r for k, v in by.items() if k == mid or (mid == "US" and k.startswith("US-")) for r in v]
-        parts = bet(mid, people, income.get(mid[:2], 15000),
-                    ph.get("90-" + mid, 3 * ph.get(mid, 0)),
-                    sum(1 for r in tried if r["state"] == "gemaild" and r["date"] <= old) / goal["mails"],
-                    share, t[0] / goal["trees"], good)
+        parts = potential(people, income.get(mid[:2], 15000), culture.get(mid, culture.get(mid[:2], 3)))
         now = round(score * (1 - share)) if status in ("versturen", "lijst") else 0
         out.append({"id": mid, "name": m["name"], "state": mid.startswith("US-"), "interest": score, "now": now,
                     "score": sum(parts), "parts": parts, "waits": why.startswith("Wacht op bomen"),

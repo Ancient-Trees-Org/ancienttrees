@@ -19,11 +19,9 @@ def main():
     assert not x.is_title(row("Der Tagesspiegel", "a@tagesspiegel.de"), ["spiegel.de"])
     assert x.interest("US", 335, 300) > x.interest("FR", 68, 70) > x.interest("LU", 0.67, 3)
     assert x.interest("IN", 1450, 40) < x.interest("XX", 1450, 40)
-    # The score: more people came is more, and a round of three days ago proves nothing yet.
-    assert sum(x.bet("GB", 69, 53000, 3400, 1, 1, 5, "sterk")) > sum(x.bet("GB", 69, 53000, 300, 1, 1, 5, "sterk"))
-    assert x.bet("JP", 124, 33800, 39, 0, 1, 3, "zwak")[1] > x.bet("JP", 124, 33800, 39, 1, 1, 3, "zwak")[1]
-    assert x.bet("KR", 52, 36000, 7, 0, 0, .2, "zwak")[1] < x.bet("JP", 124, 33800, 39, 0, 1, 3, "zwak")[1]
-    assert max(x.bet("US", 335, 86000, 99999, 9, 0, 9, "sterk")) == 40
+    # The score is potential only: people, income and culture, never what we did there.
+    assert x.potential(335, 86000, 5) == [40, 35, 25]
+    assert sum(x.potential(124, 33800, 5)) > sum(x.potential(52, 36000, 4)) > sum(x.potential(24, 14000, 4))
     assert x.tree_goal(0.6) == 20 and x.tree_goal(335) == 100
     assert x.mail_goal(0.6) == 10 and x.mail_goal(124) == 55 and x.mail_goal(1450) == 60
     # LinkedIn: mail first, then a week, then him; each person once.
