@@ -18,6 +18,72 @@
    "agreed": null
   },
   {
+   "id": "sight:9656ddd1-0d50-4191-8a15-c1a23cfe36bb",
+   "seen": "2026-12-24",
+   "kind": "photo of a tree we map",
+   "tree": "Yang Na of the City Pillar, Wat Chedi Luang",
+   "city": "Chiang Mai",
+   "species": "Yang Na (Dipterocarpus alatus)",
+   "photo": "out/sightings/9656ddd1-0d50-4191-8a15-c1a23cfe36bb.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 193,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Yang Na (Dipterocarpus alatus)"
+   },
+   "verdict": "hold",
+   "reason": "doubt_location: a whole tall yang na seen from the chedi side; neither look could match the trunk, the courtyard holds more than one yang na and the coordinate lies 193 m from our confirmed pin. The reader is asked which tree it is.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:bd5b470f-236d-4fdb-9612-21fc6952609c",
+   "seen": "2026-12-24",
+   "kind": "photo of a tree we map",
+   "tree": "Yang Na of the City Pillar, Wat Chedi Luang",
+   "city": "Chiang Mai",
+   "species": "Yang Na (Dipterocarpus alatus)",
+   "photo": "out/sightings/bd5b470f-236d-4fdb-9612-21fc6952609c.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 193,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Yang Na (Dipterocarpus alatus)"
+   },
+   "verdict": "publish",
+   "reason": "Same trunk as our photographs (the big burl above the buttress flare, matched by the blind look too); a view up the trunk, so it went into the gallery behind the lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:6f185399-be6d-40af-b961-fff867b80d32",
+   "seen": "2026-12-24",
+   "kind": "photo of a tree we map",
+   "tree": "Yang Na of the City Pillar, Wat Chedi Luang",
+   "city": "Chiang Mai",
+   "species": "Yang Na (Dipterocarpus alatus)",
+   "photo": "out/sightings/6f185399-be6d-40af-b961-fff867b80d32.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 192,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Yang Na (Dipterocarpus alatus)"
+   },
+   "verdict": "hold",
+   "reason": "doubt_location: a tall yang na far across the courtyard behind a posing visitor, into the sun; the trunk cannot be matched, more than one yang na stands there and the coordinate lies 192 m from our confirmed pin. The reader is asked which tree it is.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:bc700c57-8ed5-4706-883a-f71390612a22",
    "seen": "2026-12-23",
    "kind": "a tree we do not map",

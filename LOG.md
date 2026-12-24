@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-24 reader judge: three photographs of the Chiang Mai yang na
+
+- **One new photograph on cnx_001** (Yang Na of the City Pillar, Wat Chedi Luang): the view from the foot of the trunk went into the gallery. My look and the blind look both matched the big burl above the buttresses.
+- **Two held `doubt_location`, same reader, same visit**: a whole-tree view from the chedi side and a distant shot behind a person posing. Neither look could match the trunk, the courtyard has more than one yang na, and the coordinates lie 193 m from our confirmed pin. The photograph matched at the foot of the trunk carries the same coordinate, so the reader's GPS is rough (`location_kind` empty, an older build). The real doubt is which trunk. These were added to the reader's collection only, so there is no submissions row and nothing was mailed.
+- For Hidde: the photo_elsewhere question for that reader is in drafts/photo-elsewhere-cnx_001-2026-12-24.md, for a session to send as a one-mail batch.
+- Otherwise empty: no copyright notices, reports, note checks, reader edits or feedback, and `--unjudged` was 0 at the start and the end. The 12 waiting leads in _sightings.json are all our own account's (`mine`), so they were left alone.
+
 ## 2026-12-24 session, overnight: adding a tree, the pin card and the mail line, on both phones
 
 - **Adding a tree, new from the question to the thank-you** (Hidde: "veel beter de boom toevoeg flow"). The title asks what you can answer, a tree of ours is only compared on a tap and never picked by it, every field stands on the page in its own shape and is typed there, and Save ends on a picture to share. The saved page lists what is missing, one line each. References and his words: CONVENTIONS.md "Adding a tree", "Which one is it".

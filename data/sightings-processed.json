@@ -13291,6 +13291,30 @@
    "date": "2026-12-23",
    "tree_id": "lon_001",
    "reason": "wrong_tree: another 'Demo' upload from our own UI-test account (mine), sent from the test phone's default point in Amsterdam (358 km from the pin) for the Totteridge Yew. Photograph viewed: a great camphor with a burred, hollowed trunk on a grassy mound behind a wooden fence, a small shrine hut and "
+  },
+  "bd5b470f-236d-4fdb-9612-21fc6952609c": {
+   "outcome": "added",
+   "date": "2026-12-24",
+   "tree_id": "cnx_001",
+   "city_slug": "chiang-mai",
+   "file": "cnx_001-yang-na-of-the-city-pillar-wat-chedi-luang-bd5b470f.jpg",
+   "reason": "Looking straight up the trunk from its buttressed foot into a small high crown, daylight with the sun in frame. The tree itself is the subject, but the photographs already on the page show more of the trunk, so it goes in the gallery. Species seen: a single very tall straight bole of pale mottled gr",
+   "lat": 18.7867194444444,
+   "lon": 98.9880138888889,
+   "extras": 0,
+   "pin_checked": "2026-12-24"
+  },
+  "9656ddd1-0d50-4191-8a15-c1a23cfe36bb": {
+   "outcome": "held",
+   "date": "2026-12-24",
+   "tree_id": "cnx_001",
+   "reason": "doubt_location: a fine daylight view of a whole tall yang na beside the corrugated fence and the scaffolded chedi, from the other side than our photographs, so the burl that marks our trunk cannot be seen; neither look could match the trunk, the courtyard holds more than one yang na (a second stands"
+  },
+  "6f185399-be6d-40af-b961-fff867b80d32": {
+   "outcome": "held",
+   "date": "2026-12-24",
+   "tree_id": "cnx_001",
+   "reason": "doubt_location: a tall yang na seen across the Wat Chedi Luang courtyard behind a visitor posing in front, against the sun; at this distance the burl that marks our trunk cannot be made out, neither look could match the trunk, the courtyard holds more than one yang na and the coordinate lies 192 m f"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
