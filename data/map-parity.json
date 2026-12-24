@@ -9,6 +9,15 @@
    "android": "nothing to do: no behaviour changed",
    "status": "one-sided",
    "why": "Dead code removal on one platform; the map's behaviour is the same on all three"
+   },
+   {
+   "what": "A tapped pin never zooms the map, the map stays still unless the pin would stand out of sight, and the list rises from the foot when the card is let go",
+   "since": "2026-12-24",
+   "web": "the pin already keeps the zoom (map-card-js.ts); its card is Airbnb's, with no list to bring back",
+   "ios": "TreeMap.swift zoomForChosen and settle (the card's real cover); BottomSheet.swift cardLeaving",
+   "android": "PinTap.kt zoomForChosen and cardCover; MapSheet.kt cardLeaving",
+   "status": "open",
+   "owed": "ios and android: written and tested here, reaches phones with the next app builds"
   },
   {
    "what": "A tap between two pins opens the nearest, and your own tree's pin opens the same card with your photograph",

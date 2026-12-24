@@ -97,6 +97,7 @@ import app.ancienttrees.feed.Geo
 import app.ancienttrees.feed.Here
 import app.ancienttrees.feed.Tree
 import app.ancienttrees.feed.ViewBox
+import app.ancienttrees.map.PinTap
 import app.ancienttrees.map.MoveRequest
 import app.ancienttrees.map.TreeMapView
 import kotlinx.coroutines.Dispatchers
@@ -363,7 +364,14 @@ private fun MyTreesInner(
             recentre = recentre,
             onView = {},
             moveTo = laneMove ?: frame,
-            bottomCover = with(density) { if (sheet.height == SheetHeight.PEEK) SheetStops.PEEK.toPx() else sheet.halfPx },
+            // A tapped tree's card covers its own height, as on the Map tab (2026-12-24).
+            bottomCover = with(density) {
+                when {
+                    selected != null && sheet.height == SheetHeight.CARD -> PinTap.COVER_DP.dp.toPx()
+                    sheet.height == SheetHeight.PEEK -> SheetStops.PEEK.toPx()
+                    else -> sheet.halfPx
+                }
+            },
             modifier = Modifier.fillMaxSize().graphicsLayer { translationY = sheet.parallax() },
         )
 

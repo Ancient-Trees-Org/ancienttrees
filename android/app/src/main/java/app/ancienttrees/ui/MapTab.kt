@@ -88,6 +88,7 @@ import app.ancienttrees.feed.Geo
 import app.ancienttrees.feed.Here
 import app.ancienttrees.feed.Tree
 import app.ancienttrees.feed.ViewBox
+import app.ancienttrees.map.PinTap
 import app.ancienttrees.map.MoveRequest
 import app.ancienttrees.map.PlaceLabel
 import app.ancienttrees.map.TreeMapView
@@ -527,7 +528,14 @@ fun MapTab(
             // (MapSheet homeLift): without it a place was framed 17 too low, and on a
             // small phone its name went under the sheet (2026-12-18).
             bottomCover = (stopCoverage + with(density) { (34.dp.toPx() - navBottom).coerceAtLeast(0f) })
-                .let { c -> minOf(c, sheet.halfPx.takeIf { it > 0 } ?: c) } + navBottom,
+                .let { c -> minOf(c, sheet.halfPx.takeIf { it > 0 } ?: c) }
+                .let { c ->
+                    // A TREE'S CARD COVERS WHAT IT COVERS (iOS TreeMap.settle, 2026-12-24): its
+                    // stop says 400 and the card is about 200, so a pin in the middle of the
+                    // screen counted as covered and the map slid up under the finger.
+                    if (selected != null && sheet.height == SheetHeight.CARD)
+                        minOf(c + navBottom, with(density) { PinTap.COVER_DP.dp.toPx() }) else c + navBottom
+                },
             moveTo = moveTo,
             quietSelect = launch.select,
             mine = if (!filters.isOn) mine else mine.filter { filters.keepsMine(it, marks.saved) },

@@ -11,9 +11,13 @@ object PinTap {
     /** The zoom a chosen tree is shown at (iOS TreeMap.zoomForChosen): a tapped pin keeps the map's own. */
     fun zoomForChosen(tapped: Boolean, now: Double, city: Double): Double = if (tapped) now else maxOf(now, city)
 
-    /** Before the card is up: the card will cover the lower 45% of the map. */
-    fun needsMove(x: Float, y: Float, width: Float, height: Float, top: Float, air: Float): Boolean {
-        val bottom = height * 0.55f
+    /** What a tapped tree's card and the tab bar cover from below (iOS TreeMap.cardCover), in dp. */
+    const val COVER_DP = 240f
+    fun cardCover(height: Float, density: Float): Float = minOf(COVER_DP * density, height * 0.5f)
+
+    /** Before the card is up: outside the part of the map the card will leave. */
+    fun needsMove(x: Float, y: Float, width: Float, height: Float, top: Float, air: Float, cover: Float): Boolean {
+        val bottom = height - cover
         return x < air || x > width - air || y < top + air || y > bottom
     }
 

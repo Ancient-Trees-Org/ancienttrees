@@ -10,16 +10,22 @@ class PinTapTest {
     private val h = 874f
 
     @Test fun aPinInTheOpenUpperMapStaysPut() {
-        assertFalse(PinTap.needsMove(200f, 300f, w, h, 120f, 40f))
+        assertFalse(PinTap.needsMove(200f, 300f, w, h, 120f, 40f, 240f))
     }
 
     @Test fun aPinTheCardWouldCoverIsBroughtUp() {
-        assertTrue(PinTap.needsMove(200f, 700f, w, h, 120f, 40f))
+        assertTrue(PinTap.needsMove(200f, 700f, w, h, 120f, 40f, 240f))
     }
 
     @Test fun aPinUnderTheFieldOrOffTheEdgeIsBroughtIn() {
-        assertTrue(PinTap.needsMove(200f, 100f, w, h, 120f, 40f))
-        assertTrue(PinTap.needsMove(10f, 300f, w, h, 120f, 40f))
+        assertTrue(PinTap.needsMove(200f, 100f, w, h, 120f, 40f, 240f))
+        assertTrue(PinTap.needsMove(10f, 300f, w, h, 120f, 40f, 240f))
+    }
+
+    /** 2026-12-24: the card counted as 400 high, so a pin in the middle slid up under the finger. */
+    @Test fun aPinInTheMiddleOfTheScreenStaysPut() {
+        assertFalse(PinTap.needsMove(200f, 449f, w, h, 120f, 40f, PinTap.cardCover(h, 1f)))
+        assertFalse(PinTap.hidden(200f, 449f, w, h, 120f, PinTap.cardCover(h, 1f), 40f))
     }
 
     @Test fun aTappedPinNeverZooms() {

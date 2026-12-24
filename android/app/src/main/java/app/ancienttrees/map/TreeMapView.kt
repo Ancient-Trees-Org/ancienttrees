@@ -492,12 +492,13 @@ fun TreeMapView(
         val zoomsIn = zoom > map.cameraPosition.zoom + 0.01
         val w = mapView.width.toFloat()
         val h = mapView.height.toFloat()
-        if (!zoomsIn && !PinTap.needsMove(at.x, at.y, w, h, holder.padTop.toFloat(), air)) return@LaunchedEffect
+        val cover = PinTap.cardCover(h, mapView.resources.displayMetrics.density)
+        if (!zoomsIn && !PinTap.needsMove(at.x, at.y, w, h, holder.padTop.toFloat(), air, cover)) return@LaunchedEffect
         // ON SCREEN BUT WHERE THE CARD WILL RISE OR UNDER THE FIELD: slid just far
         // enough to stand clear, not to the middle (iOS TreeMap.nudge, build 45 pass 3).
         val onScreen = at.x in 0f..w && at.y in 0f..h
         if (!zoomsIn && onScreen) {
-            nudge(map, PinTap.shift(at.x, at.y, w, h, holder.padTop.toFloat(), h * 0.45f, air))
+            nudge(map, PinTap.shift(at.x, at.y, w, h, holder.padTop.toFloat(), cover, air))
             return@LaunchedEffect
         }
         val redo: (MapLibreMap) -> Unit = {

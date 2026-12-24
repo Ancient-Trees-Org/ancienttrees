@@ -1252,7 +1252,12 @@ struct TreeMap: UIViewRepresentable {
             // moved as a layer (MapWithSheet.parallax), and an inset that also
             // grew would re-aim the camera on release, which is the jump that
             // made the drag feel clunky.
-            let bottom = min(coverage, SheetHeight.half.points(in: mapHeight)) + foot
+            let sheet = min(coverage, SheetHeight.half.points(in: mapHeight)) + foot
+            // A TREE'S CARD COVERS WHAT IT COVERS (2026-12-24): its stop says 400
+            // points and the card is about 200, so a pin in the middle of the
+            // screen counted as covered and the map slid up under the finger.
+            let bottom = parent.selected != nil && parent.sheetCoverage == .card
+                ? min(sheet, TreeMap.cardCover(map.bounds.height)) : sheet
             // AND THE TOP (Hidde, 2026-11-04: the United States opened with
             // its north under the search field and chips). The same content
             // inset, measured from the controls floating over the map, so a

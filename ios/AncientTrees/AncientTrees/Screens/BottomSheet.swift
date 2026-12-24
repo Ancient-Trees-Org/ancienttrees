@@ -528,7 +528,11 @@ struct BottomSheet<Header: View, Content: View>: View {
                 if s == .card, cardFits, contentHeight > 0 {
                     return min(fitted, visible * 0.6)
                 }
-                if s == .card, !cardFits, cardLeaving { return SheetHeight.bar.points(in: visible) }
+                // 90, the least `h` below allows whatever the header measures:
+                // with 80 the sheet said 90 and then 80 within one frame, SwiftUI
+                // dropped the height it came to rest at, and the arrow over the
+                // map stayed behind the list.
+                if s == .card, !cardFits, cardLeaving { return 90 }
                 return s.points(in: visible)
             }
             let target = height == .full ? page : stop(height)
@@ -914,7 +918,10 @@ struct BottomSheet<Header: View, Content: View>: View {
             )
             .animation(.spring(duration: 0.28), value: height)
             .onChange(of: cardFits, initial: true) { _, fits in
-                if fits { cardLeaving = true } else { withAnimation(.spring(duration: 0.28)) { cardLeaving = false } }
+                if fits { cardLeaving = true; return }
+                // A tick later: the sheet's next stop comes first, or the 400
+                // of an empty card stop is said after all.
+                DispatchQueue.main.async { withAnimation(.spring(duration: 0.28)) { cardLeaving = false } }
             }
             // A DRAG iOS CUTS SHORT NEVER REACHES onEnded (2026-12-15): a call
             // or another app coming up mid-swipe left the card sunk, the tab
