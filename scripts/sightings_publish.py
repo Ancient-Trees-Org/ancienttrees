@@ -1165,6 +1165,18 @@ def against(entry):
     return f"it was taken {round(d)} m from our pin, further than one tree explains ({reach} m)"
 
 
+def seen_here(entry, done):
+    """True when another photograph from the same spot did show our trunk: the
+    fix is off then, not the tree (the Chiang Mai yang na, 2026-12-24: 193 m
+    from our pin, a minute from one with our tree's burl in it)."""
+    if entry.get("latitude") is None or entry.get("longitude") is None:
+        return False
+    return any(sid != entry.get("sighting_id") and d.get("outcome") == "added" and d.get("tree_id") == entry.get("tree_id")
+               and d.get("lat") is not None and d.get("lon") is not None
+               and abs(d["lat"] - entry["latitude"]) < 0.0003 and abs(d["lon"] - entry["longitude"]) < 0.0003
+               for sid, d in done.items())
+
+
 def another_tree(entry, done):
     """Why a photograph nobody can match is a tree of its own, or None.
 
@@ -1181,22 +1193,15 @@ def another_tree(entry, done):
     if tree.get("location_precision") != "confirmed":
         return None
     far = against(entry)
-    if not far:
-        return None
-    for sid, d in done.items():
-        if (sid != entry.get("sighting_id") and d.get("outcome") == "added" and d.get("tree_id") == entry.get("tree_id")
-                and d.get("lat") is not None and d.get("lon") is not None
-                and abs(d["lat"] - entry["latitude"]) < 0.0003 and abs(d["lon"] - entry["longitude"]) < 0.0003):
-            return None
-    return far
+    return None if not far or seen_here(entry, done) else far
 
 
-def same_tree_problem(r, others, off=(), entry=None):
+def same_tree_problem(r, others, off=(), entry=None, done=None):
     """Why this approval may not go up, or None. `others` is page_photos(),
     `off` the names among them that taken_off() gives. With the queue's
     `entry`, a trunk nobody can match is no reason to hold it unless its place
     speaks against it (against()); a "no" from either look always is."""
-    doubt = None if entry is None else against(entry)
+    doubt = None if entry is None or seen_here(entry, done or {}) else against(entry)
     unmatched_is_fine = entry is not None and not doubt
     if not others:
         return None
@@ -1581,7 +1586,10 @@ def main():
             continue
         if verdict == "hold" and reason.strip().startswith("doubt_location"):
             far = another_tree(entry, done)
-            if far:
+            if seen_here(entry, done):
+                verdict = r["verdict"] = "strip"
+                reason = reason.split(":", 1)[-1].strip() + " Another photograph from the same spot shows our trunk."
+            elif far:
                 verdict = "other_tree"
                 reason = f"no look could match it to our trunk and {far}, both places exact. {reason}"
         if verdict == "other_tree":
@@ -1626,7 +1634,7 @@ def main():
                   f"Left in the queue.")
             continue
         if not vouch:
-            problem = same_tree_problem(r, page_photos(entry), taken_off(entry), entry)
+            problem = same_tree_problem(r, page_photos(entry), taken_off(entry), entry, done)
             if problem:
                 print(f"  REFUSED {entry['tree_id']} {entry['tree_name'][:40]}: {problem}. Left in the queue.")
                 continue

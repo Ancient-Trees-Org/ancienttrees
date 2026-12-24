@@ -115,6 +115,13 @@ def test_an_unmatched_trunk_with_two_sure_places_is_a_new_tree():
         assert sp.another_tree(dict(e, distance_m=40), {}) is None, "near our pin is no other tree"
         same_visit = {"b": {"outcome": "added", "tree_id": "t", "lat": 1.0, "lon": 1.0}}
         assert sp.another_tree(e, same_visit) is None, "the same spot already showed our trunk"
+        assert sp.seen_here(e, same_visit) and not sp.seen_here(e, {})
+        elsewhere = {"b": dict(same_visit["b"], lat=1.01)}
+        assert not sp.seen_here(e, elsewhere), "another spot proves nothing"
+        blind(same_tree="cannot_tell")
+        v = verdict(same_tree="cannot_tell", verdict="strip")
+        assert sp.same_tree_problem(v, OTHERS, (), e, same_visit) is None, "it goes in the gallery"
+        assert sp.same_tree_problem(v, OTHERS, (), e, {}), "without that proof its place speaks against it"
         pin["precision"] = "approximate"
         assert sp.another_tree(e, {}) is None, "our own pin is not sure"
     finally:

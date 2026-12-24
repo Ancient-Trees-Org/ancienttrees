@@ -54,6 +54,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ask_hidde  # noqa: E402
 import corroborate  # noqa: E402
 import ours  # noqa: E402
+import sightings_publish  # noqa: E402  seen_here()
 import photo_size  # noqa: E402  small files flagged for a look at who took them (2026-12-06)
 import supa_page  # noqa: E402  every table read pages past the 1,000 cap (2026-11-30)
 
@@ -966,6 +967,11 @@ def main():
                                   for l in leads_doc["leads"]))
                       # Hidde said it is this tree (ask_hidde.py --answer ... --yes).
                       or (outcome == "held" and sid in ask_hidde.said_yes())
+                      # Held on its location, and a photograph from the same spot
+                      # has since shown our trunk (2026-12-24, Chiang Mai).
+                      or (outcome == "held" and str(done[sid].get("reason") or "").startswith("doubt_location")
+                          and sightings_publish.seen_here({"sighting_id": sid, "tree_id": done[sid].get("tree_id"),
+                                                               "latitude": row.get("lat"), "longitude": row.get("lng")}, done))
                       or (outcome in ("held", "rejected")
                           and (sid in v_sight or people.ref(row.get("user_id")) in v_user)))
             if not reopen:
