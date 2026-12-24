@@ -234,7 +234,8 @@ WALK_JS = r"""
             // A pin under a filter chip cannot be tapped by anybody; the walk
             // tapped the chip instead (California, 2026-12-24).
             free: m.contains(document.elementFromPoint(b.left + b.width / 2, b.top + b.height / 2)),
-            active: m.classList.contains('active'), name: m.getAttribute('aria-label') || ''};
+            active: m.classList.contains('active'), name: m.getAttribute('aria-label') || '',
+            id: m.getAttribute('data-pin-of') || ''};
   });
   return {
     map: r ? {l: r.left, t: r.top, r: r.right, b: r.bottom} : null,
@@ -325,7 +326,7 @@ def walk(browser, base, path, embedded, size):
               && !(b.left >= m.l && b.right <= m.r && b.top >= m.t && b.bottom <= m.b)
               && !e.closest('.maplibregl-map'); })
           .slice(0, 1).map(e => { const b = e.getBoundingClientRect();
-            return {x: b.left + b.width / 2, y: b.top + Math.min(b.height / 2, 30), text: e.textContent}; })""", m)
+            return {x: b.left + b.width / 2, y: b.top + Math.min(b.height / 2, 30), id: e.getAttribute('data-tree-id')}; })""", m)
         if rows:
             s2 = page.evaluate(WALK_JS)
             page.mouse.move(rows[0]["x"], rows[0]["y"])
@@ -337,8 +338,10 @@ def walk(browser, base, path, embedded, size):
             act = [p for p in s3["pins"] if p["active"]]
             if len(act) > 1:
                 bad.append("pointing at one row lit %d pins" % len(act))
-            elif act and act[0]["name"] and act[0]["name"] not in rows[0]["text"]:
-                bad.append("pointing at a row lit another tree's pin (%s)" % act[0]["name"])
+            # By the tree's id, not its name: a country's pins carry no name and
+            # MapLibre then calls them "Map marker" (2026-12-24).
+            elif act and act[0]["id"] != rows[0]["id"]:
+                bad.append("pointing at a row lit another tree's pin (%s, not %s)" % (act[0]["id"] or act[0]["name"], rows[0]["id"]))
             page.mouse.move(m["l"] + 8, m["b"] - 8)
             time.sleep(0.8)
 

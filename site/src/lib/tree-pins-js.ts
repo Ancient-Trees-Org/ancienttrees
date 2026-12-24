@@ -158,6 +158,8 @@ function atTreePins(map, o) {
   function make(f) {
     var p = f.properties, el = document.createElement('div');
     el.className = 'pin-tree';
+    // Which tree this pin is, for pagecheck.py: a country's pins carry no name.
+    el.setAttribute('data-pin-of', idOf(f));
     if (p.name) { el.title = p.name; }
     el.innerHTML = atPinMarkup(o.iconOf(p), p.paid === 1 || p.paid === true);
     el.addEventListener('click', function(e) {
