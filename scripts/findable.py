@@ -241,6 +241,18 @@ def reader_page(tree):
     return bool(reader_added(tree) or reader_content(tree))
 
 
+def visitor_photo(tree):
+    """A photograph on this tree that somebody gave to us: a reader's through
+    the app, one mailed to us, or our own. This opens a page to Google (Hidde,
+    2026-12-24: "Is dat genoeg voor Google?" on a page resting on one note).
+    A tip, a note, or a picture used with permission from somebody's own
+    website keeps the page live but not in Google: the picture is on that site
+    too. Twin of ownShot() in site/src/lib/visitor-card.ts."""
+    return any((p or {}).get("url") and p.get("source") in ("contributor", "mine", "mail")
+               and (p.get("status") or "approved") == "approved"
+               for p in [tree.get("photo")] + (tree.get("photos") or []))
+
+
 _KEPT = {}
 
 

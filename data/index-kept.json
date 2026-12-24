@@ -112,8 +112,8 @@
   },
   "paris": {
    "impressions": 163,
-   "kept_trees": 19,
-   "trees": 19,
+   "kept_trees": 21,
+   "trees": 21,
    "place_page": true
   },
   "vienna": {
@@ -178,8 +178,8 @@
   },
   "madrid": {
    "impressions": 93,
-   "kept_trees": 7,
-   "trees": 7,
+   "kept_trees": 8,
+   "trees": 8,
    "place_page": true
   },
   "milan": {
@@ -812,6 +812,12 @@
    "trees": 4,
    "place_page": true
   },
+  "hoorn": {
+   "impressions": 13,
+   "kept_trees": 1,
+   "trees": 1,
+   "place_page": false
+  },
   "lausanne": {
    "impressions": 13,
    "kept_trees": 2,
@@ -1414,8 +1420,8 @@
   },
   "chiang-mai": {
    "impressions": 0,
-   "kept_trees": 3,
-   "trees": 3,
+   "kept_trees": 4,
+   "trees": 4,
    "place_page": true
   },
   "chirk": {
@@ -3522,6 +3528,12 @@
    "impressions": 0,
    "kept_trees": 1,
    "trees": 1,
+   "place_page": false
+  },
+  "wootton-fitzpaine": {
+   "impressions": 0,
+   "kept_trees": 2,
+   "trees": 2,
    "place_page": false
   },
   "worthing": {

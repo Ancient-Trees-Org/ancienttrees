@@ -9,7 +9,7 @@ import Base from "../layouts/Base.astro";
 import { cityIsRenderable, renderableTrees, mapTrees, treeSlugsForCity, oldestTree, hasQuestionPage, type CityEntry } from "../lib/trees";
 import { collectionEntries, collectionHasPage } from "../lib/collection-rank";
 import { speciesCommon, speciesPageSlugs } from "../lib/species";
-import { usablePhoto, readerPhotoId, photoLikeIds, metaImageUrls, ogImageUrl, cityFaceTree, faceTreesOf } from "../lib/images";
+import { usablePhoto, metaImageUrls, ogImageUrl, cityFaceTree, faceTreesOf } from "../lib/images";
 import { speciesIcon } from "../lib/species-icons";
 import { peakFor } from "../lib/phenology";
 import { breadcrumbSchema, ldScript, SITE_SCHEMA, BASE_URL } from "../lib/schema";
@@ -25,7 +25,7 @@ import TreeCard from "../components/TreeCard.astro";
 import { readerScore } from "../lib/highlights";
 import { readerPage } from "../lib/app-first";
 import { builtNotes, noteDay } from "../lib/notes-built";
-import { isOwnPhoto, ownPhotoDay } from "../lib/visitor-photos";
+import { ownShot, cardTree, byline } from "../lib/visitor-card";
 import { READER_NAMES_JS } from "../lib/reader-names-js";
 import { ageShort } from "../lib/age-short";
 import { icon } from "../lib/icons";
@@ -113,9 +113,6 @@ const oneMap = oneMapOn(cslug, "en")
 // THE CITY PAGE IS WHAT VISITORS GAVE US (Hidde, 2026-12-24, Contract C v1.30):
 // their photographs large, with who and when; then what they wrote; every
 // other tree is a pin on the map. The stories stay on the trees' own pages.
-type AnyPhoto = { url?: string | null; source?: string | null; status?: string | null };
-const ownShot = (t: any): AnyPhoto | undefined =>
-  [t.photo, ...(t.photos ?? [])].find((p: any) => isOwnPhoto(p) && (p.status ?? "approved") === "approved");
 const paged = renderableTrees(city);
 const paperOrder = new Map(paged.map((t, i) => [t.id, i]));
 const byReaders = (list: any[]) => [...list].sort((a, b) =>
@@ -139,20 +136,6 @@ const shotCount = trees.filter((t) => ownShot(t)).length;
 // find, a photographer who gave us theirs) are rows under it, in map order.
 const big = shotCount > 0 ? inTown.filter((t) => ownShot(t)) : inTown;
 const small = shotCount > 0 ? inTown.filter((t) => !ownShot(t)) : [];
-/** The card's photograph is the visitor's own, so the name under it is true. */
-const cardTree = (t: any) => { const p = ownShot(t); return p ? { ...t, photo: p } : t; };
-function byline(t: any): string {
-  const p = ownShot(t) as any;
-  if (!p) return "";
-  const all = [t.photo, ...(t.photos ?? [])];
-  const at = all.indexOf(p);
-  const day = noteDay(ownPhotoDay(p), "en");
-  const who = p.source === "mine" ? "Ancient Trees" : ui("en").noteVisitor;
-  const words = `Photo: ${who}${day ? ` &middot; ${day}` : ""}`;
-  const id = readerPhotoId(p);
-  if (!id) return p.source === "mail" ? "" : words;
-  return `<span data-photo-by="${esc(id)}" data-heart="${esc(photoLikeIds(all)[at] ?? id)}">${words}</span>`;
-}
 const quotes = trees.flatMap((t) => builtNotes(t.id).map((n) => ({ n, t })))
   .sort((x, y) => (y.n.created_at ?? "").localeCompare(x.n.created_at ?? ""));
 // Contract B v1.18: a one-tree place has no question page to link to.

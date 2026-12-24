@@ -6,7 +6,8 @@
 - **City descriptions** mention what visitors wrote only where the page has notes.
 - **Photo makers in structured data:** where the page prints a photographer's name, the ImageObject now names the same person instead of "A visitor" with our copyright (`lib/visitor-photos.ts`).
 - **Work notes out of the texts** of 13 places (Frankfurt "returns 403", St. Francisville, Dunkeld and others), empty brackets and our register file names out of the source lines. `preflight.py` now refuses such notes in story, access, transport and how_to_recognise.
-- **Still open:** 491 open tree pages have no crawlable path from the homepage. The proposal is to open country pages with at least ten reader trees, rebuilt like the city page. Hidde sees a mockup first; nothing is built.
+- **Copy test city-title-age-first closed** (no winner, the control stays). It was 49 days past its review, and the titles that count only the page's own trees broke its split, which failed the 13:15 deploy. The next test waits in the queue until after the March verdict.
+- **Stricter, same day (Hidde's yes, blueprint v1.31):** a tree page is open to Google only with a photograph somebody gave us, a city page only with three such trees, and twelve country pages (twenty or more such trees) open, rebuilt to show only those trees with direct links. That also gives Google a path to most of the tree pages it could reach only by the sitemap. The other pages stay live and in Bing.
 
 ## 2026-12-24 reader judge: a second Dorset conifer live, a Tronchet chestnut held behind a yard
 

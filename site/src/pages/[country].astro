@@ -9,11 +9,14 @@ import { nTrees } from "../lib/tree-count";
 import { ageInSentence, ageShort } from "../lib/age-short";
 import Base from "../layouts/Base.astro";
 import TreeCard from "../components/TreeCard.astro";
-import { placeHref, placeHasPage } from "../lib/place-page";
+import { placeHref, placeHasPage, COUNTRY_OPEN_MIN_PHOTOS, PLACE_PAGE_MIN_TREES } from "../lib/place-page";
+import { ownShot, cardTree, byline } from "../lib/visitor-card";
+import { ownPhotoDay } from "../lib/visitor-photos";
+import { READER_NAMES_JS } from "../lib/reader-names-js";
 import { cityIsRenderable, renderableTrees, cityIsOnMap, mapTrees, treeSlugsForCity, type CityEntry } from "../lib/trees";
 import { collectionEntries, collectionHasPage, MODES } from "../lib/collection-rank";
 import { COUNTRY_MIN_CITIES, GROUP_ORDER, speciesGroup, speciesCommon, speciesScientific, speciesPageSlugs } from "../lib/species";
-import { usablePhoto, imgSrcset, cityFace, countryFaceTree, faceTreesOf, metaImageUrls, ogImageUrl, NO_PHOTO_SVG } from "../lib/images";
+import { usablePhoto, imgSrcset, cityFace, countryFaceTree, faceTreesOf, thumbUrl, metaImageUrls, ogImageUrl, NO_PHOTO_SVG } from "../lib/images";
 import { breadcrumbSchema, ldScript, SITE_SCHEMA, BASE_URL } from "../lib/schema";
 import { fitTitle } from "../lib/title";
 import { mapHead, pinPriority, countryName } from "../lib/map";
@@ -93,6 +96,34 @@ const cityStats = countryCities.map((c) => ({
 }));
 const total = cityStats.reduce((s, c) => s + c.count, 0);
 
+// THE COUNTRY PAGE IS WHAT VISITORS GAVE US, like the city page (Contract G
+// v1.31, Hidde, 2026-12-24). Only trees with a photograph somebody gave us:
+// the newest as cards, then the cities whose own page is open to Google, then
+// every other tree with a link straight to its page. That last list is what
+// gives Google a path to 400-odd pages it could reach only by the sitemap.
+// Under COUNTRY_OPEN_MIN_PHOTOS the page stays as it was, and out of Google.
+const visited = cityStats.flatMap((stat) => {
+  const slugs = treeSlugsForCity(stat.city);
+  return renderableTrees(stat.city).filter((t) => ownShot(t)).map((t) => ({
+    tree: t as any, stat, href: `/${stat.slug}/${slugs[t.id]}`, tslug: slugs[t.id],
+    day: ownPhotoDay(ownShot(t) as any) ?? "", thumb: thumbUrl(ownShot(t)!.url ?? "", 300) }));
+});
+const open = visited.length >= COUNTRY_OPEN_MIN_PHOTOS;
+const shotsIn = new Map<string, typeof visited>();
+for (const v of visited) shotsIn.set(v.stat.slug, [...(shotsIn.get(v.stat.slug) ?? []), v]);
+const openCities = cityStats
+  .filter((c) => (shotsIn.get(c.slug)?.length ?? 0) >= PLACE_PAGE_MIN_TREES && placeHasPage(c.slug))
+  .map((c) => ({ ...c, shots: shotsIn.get(c.slug)! }))
+  .sort((a, b) => b.shots.length - a.shots.length || a.cityName.localeCompare(b.cityName));
+const openCitySlugs = new Set(openCities.map((c) => c.slug));
+const elsewhere = visited.filter((v) => !openCitySlugs.has(v.stat.slug))
+  .sort((a, b) => a.stat.cityName.localeCompare(b.stat.cityName) || a.tree.name.localeCompare(b.tree.name));
+// The newest, one per place, so one busy city does not fill the first screen.
+const newest: typeof visited = [];
+for (const v of [...visited].sort((a, b) => b.day.localeCompare(a.day) || a.tree.name.localeCompare(b.tree.name))) {
+  if (newest.length < 12 && !newest.some((n) => n.stat.slug === v.stat.slug)) newest.push(v);
+}
+
 // Blueprint v1.19 (2026-09-19, Hidde's yes): the tail names TREES rather than
 // cities. It was a cities title on a page whose measured demand is
 // tree-shaped: "oldest tree in the netherlands" reaches /nijmegen and
@@ -107,7 +138,11 @@ const total = cityStats.reduce((s, c) => s + c.count, 0);
 // is a claim about the COUNTRY, and Taiwan's list runs down to a 90 year old
 // tree. "Oldest First" describes what the page does, which is true on every
 // one of them, and the count is trees we actually hold.
-const title = fitTitle([
+const title = fitTitle(open ? [
+  `Ancient Trees in ${disp}: ${visited.length} Photographed by Visitors`,
+  `Ancient Trees in ${disp}: ${visited.length} to Visit`,
+  `Ancient Trees in ${country}`,
+] : [
   `Ancient Trees in ${disp}: ${total} to Visit, Oldest First`,
   `Ancient Trees in ${disp}, Oldest First`,
   `Ancient Trees in ${disp}: ${total} to Visit`,
@@ -120,7 +155,9 @@ const title = fitTitle([
 // it a lie. Three had already drifted when this was found: Italy said 360 of
 // 364, Poland 128 of 133 and 23 places of 24. The title beside it has always
 // used the live count; only this line was carrying a snapshot.
-const description = (intro.data.meta_description ?? "")
+const description = open
+  ? `${visited.length} old trees in ${disp}, photographed by people who went to see them, and where each one stands on the map.`
+  : (intro.data.meta_description ?? "")
   .replace(/\{trees\}/g, String(total))
   .replace(/\{cities\}/g, String(countryCities.length))
   .replace(/\{places\}/g, String(countryCities.length));
@@ -263,7 +300,10 @@ const oldestLine =
 const oldestTslug = oldestTrees.length ? oldestTrees[0].tslug : null;
 const oldestPhoto = oldest ? usablePhoto(oldest) : null;
 
-const listElements = ranked.filter((c) => placeHasPage(c.slug)).map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.cityName, url: `${BASE_URL}/${c.slug}` }));
+const listed = open
+  ? [...openCities.map((c) => ({ name: c.cityName, path: `/${c.slug}` })), ...elsewhere.map((v) => ({ name: v.tree.name as string, path: v.href }))]
+  : ranked.filter((c) => placeHasPage(c.slug)).map((c) => ({ name: c.cityName, path: `/${c.slug}` }));
+const listElements = listed.map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.name, url: `${BASE_URL}${c.path}` }));
 // The country's face in a shared link and in Google: the biggest city's face,
 // exactly the tree /countries and /api/browse.json front the country with
 // (2026-09-24). Country pages carried no og:image at all, so every one of
@@ -279,7 +319,7 @@ const graph = [
   ...SITE_SCHEMA,
   { "@type": "CollectionPage", name: `Ancient trees in ${disp}`, description, url: canonical,
     ...(countryFacePhotoUrl ? { image: metaImageUrls(countryFacePhotoUrl) } : {}) },
-  { "@type": "ItemList", name: `Cities in ${disp}`, itemListElement: listElements },
+  { "@type": "ItemList", name: open ? title : `Cities in ${disp}`, itemListElement: listElements },
   breadcrumbSchema(crumbItems, canonical),
 ];
 const headExtra = mapHead() + countryOgImage + "\n" + ldScript(graph);
@@ -320,9 +360,50 @@ const mapScript = areaMapScript(
                    placeRow={{ share: ui("en").share, copied: ui("en").shareCopied, close: ui("en").photoClose }} />
       </div>
       <div class="sheet-body">
-        <PlaceIntro text={`${firstSentence} We map ${total} trees in ${countryCities.length} cities here.${oldestLine} ${introRest}`}
+        <PlaceIntro open={open} text={open
+                      ? `${total} old trees in ${disp} are on the map. Visitors photographed ${visited.length} of them.`
+                      : `${firstSentence} We map ${total} trees in ${countryCities.length} cities here.${oldestLine} ${introRest}`}
                     readMore={ui("en").readMore} />
+        {open && (
+          <Fragment>
+            <h2 class="city-section-head">Photographed by visitors</h2>
+            <div class="city-shots">
+              {newest.map((v) => (
+                <TreeCard tree={cardTree(v.tree)} citySlug={v.stat.slug} treeSlug={v.tslug} place={v.stat.cityName}
+                          variant="full" note="" byHtml={byline(v.tree)} headingLevel={3} omitAge />
+              ))}
+            </div>
+          </Fragment>
+        )}
         <div class="ctry-sheet">
+          {open && openCities.length > 0 && (
+            <Fragment>
+              <h2>Cities in {disp}</h2>
+              <div class="ctry-list">
+                {openCities.map((c) => (
+                  <a class="ctry-row" href={`/${c.slug}`}>
+                    <span class="ctry-ph"><img src={c.shots[0].thumb} alt="" loading="lazy" /></span>
+                    <span class="ctry-body"><b>{c.cityName}</b><span>{nTrees(c.shots.length)} photographed by visitors</span></span>
+                    <span class="ctry-chev" aria-hidden="true">›</span>
+                  </a>
+                ))}
+              </div>
+            </Fragment>
+          )}
+          {open && elsewhere.length > 0 && (
+            <Fragment>
+              <h2>{openCities.length > 0 ? "Trees elsewhere in" : "Every tree they photographed in"} {disp}</h2>
+              <div class="ctry-list">
+                {elsewhere.map((v) => (
+                  <a class="ctry-row" href={v.href}>
+                    <span class="ctry-ph"><img src={v.thumb} alt="" loading="lazy" /></span>
+                    <span class="ctry-body"><b>{v.tree.name}</b><span>{v.stat.cityName} · {speciesCommon(v.tree)}</span></span>
+                    <span class="ctry-chev" aria-hidden="true">›</span>
+                  </a>
+                ))}
+              </div>
+            </Fragment>
+          )}
           {stateRows.length > 0 && (
             <Fragment>
               <h2>Oldest trees by state</h2>
@@ -340,6 +421,7 @@ const mapScript = areaMapScript(
           {/* "Place", not "city": this list is where the single famous trees live
               now that /cities keeps them in a section of its own (2026-09-11), and
               the Flinders Ranges have never been a city. */}
+          {!open && <Fragment>
           <h2>Every place we map in {disp}</h2>
           <div class="ctry-list">
             {rows.map((r) => (
@@ -351,7 +433,8 @@ const mapScript = areaMapScript(
               </a>
             ))}
           </div>
-          {speciesSections.length > 0 && (
+          </Fragment>}
+          {!open && speciesSections.length > 0 && (
             <section class="ctry-species">
               <h2>{speciesTotal} species grow in {disp}</h2>
               {speciesSections.map((s) => (
@@ -369,7 +452,7 @@ const mapScript = areaMapScript(
               ))}
             </section>
           )}
-          {oldestTrees.length > 0 && (
+          {!open && oldestTrees.length > 0 && (
             <Fragment>
               {/* "we map", never a bare "the oldest trees in X". The heading this
                   replaced already said "mapped" and dropping it would have been a
@@ -392,7 +475,7 @@ const mapScript = areaMapScript(
           )}
         </div>
         <div class="panel-foot">
-          {intro.data.register_note && (
+          {!open && intro.data.register_note && (
             <p class="notice">{intro.data.register_note}</p>
           )}
           <p class="suggest" set:html={`${collLine}See <a href="/cities">every city on the map</a>, or <a href="/explore">open the map</a> to find what is near you.`} />
@@ -404,5 +487,5 @@ const mapScript = areaMapScript(
       <div id="map" class="map"></div>
     </div>
   </div>
-  <Fragment slot="scripts" set:html={TREE_ACTIONS_JS + VISITED_SYNC_JS + mapScript + SHEET_JS + SHARE_JS} />
+  <Fragment slot="scripts" set:html={TREE_ACTIONS_JS + VISITED_SYNC_JS + mapScript + SHEET_JS + SHARE_JS + (open ? READER_NAMES_JS : "")} />
 </Base>
