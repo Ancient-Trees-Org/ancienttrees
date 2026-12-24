@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-24 night run, fourth attempt (19:50): nothing shipped, nothing to ship
+
+- **Same picture as the third attempt.** health.py: iOS app red is the same runner-capacity failure; the one open app BUG (Perth count) already has its fix and test and waits for the reader to confirm; live page check orange once in 24h, site up. Rung 1 empty (reader backlog nothing over 24h). The only READY lead is still the Winnipeg cottonwood with no source, own research is paused, so no pass was dispatched. No product change.
+
 ## 2026-12-24 daily publish: queue empty
 
 - **Daily publish: queue empty.** The only builder and verified files added since the 2026-12-23 check are the Canada ones (build_canada_2026_12_24.py). Their fourteen trees were compared with data/cities by position and name: the eleven that were written are live, and the other three (the Goldstream redcedar, the Prospector's Trail firs, Reader's Blue Spruce) were left out on purpose, see the Canada entry. They do not wait for the pace. Nothing published by this run.
