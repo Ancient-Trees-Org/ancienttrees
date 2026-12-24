@@ -5312,6 +5312,15 @@
      "city_slug": "cardiff",
      "display_name": null,
      "live": "2026-12-24"
+    },
+    {
+     "sighting_id": "636ee15f-2940-46fb-902f-332b0213fe96",
+     "tree_id": "crd_004",
+     "tree_name": "The Blackfriars Champion Plane",
+     "city": "Cardiff",
+     "city_slug": "cardiff",
+     "display_name": null,
+     "live": "2026-12-24"
     }
    ],
    "sent": []

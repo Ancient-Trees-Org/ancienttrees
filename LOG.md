@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-24 reader judge: the Blackfriars Champion Plane has its first photograph
+
+- **Cardiff, crd_004 The Blackfriars Champion Plane**: a reader's winter photograph of the whole tree, bare, beside the low outline walls of the friary in Bute Park, 59 m from our pin, now leads a page that had no photograph (December, `season_seen` bare).
+- **London, lon_001 Totteridge Yew**: one more "Demo" upload from our own UI-test account (the camphor picture, Amsterdam test coordinate), held as test data. No mail.
+- **Lübeck, lbk_001**: the note check on the Fritz Reuter Oak's note is closed `holds`. It doubts nothing: it tells the writer's life, and his death in 1874 set off the dead flag. Its 1933 date did not go into the fields, because its own dates clash.
+- No copyright notices, reports, reader edits, feedback or further photographs waited. `reader_backlog.py --unjudged` was 0 at the start and the end. The 12 own-account leads stay as they were. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-24 reader judge: a second photo of the Bute Park Wellingtonia, the Fritz Reuter Oak note follows its reader
 
 - **Cardiff, crd_008 Bute Park Wellingtonia**: a reader's photograph from the foot of a giant sequoia in the Blackweir woodland, 68 m from our confirmed pin, is in the gallery behind the lead. Neither our look nor the blind one could match a trunk feature across the two angles, and nothing speaks against it (2026-12-20 rule).

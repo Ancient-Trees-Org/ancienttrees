@@ -1441,7 +1441,10 @@
    ],
    "updated_at": "2026-12-24T10:04:42.624119+00:00",
    "flagged": "2026-12-24T10:18:38",
-   "status": "open"
+   "status": "closed",
+   "outcome": "holds",
+   "what": "No doubt in it: the note retells the writer's life (his death in 1874 tripped the dead flag). Its line that stele and oak date from 1933 for his birth centenary clashes with his 1810 birth, so no planting year went into the fields.",
+   "closed": "2026-12-24"
   }
  }
 }

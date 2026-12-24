@@ -13387,6 +13387,24 @@
    "lon": -3.19334072530868,
    "extras": 0,
    "pin_checked": "2026-12-24"
+  },
+  "636ee15f-2940-46fb-902f-332b0213fe96": {
+   "outcome": "published",
+   "date": "2026-12-24",
+   "tree_id": "crd_004",
+   "city_slug": "cardiff",
+   "file": "crd_004-the-blackfriars-champion-plane.jpg",
+   "reason": "The whole London plane in winter, bare: a massive buttressed trunk forking into two great upright stems and a wide crown, beside the low outline walls of the Blackfriars friary ground plan in Bute Park with an information board on the path. 59 m from our pin. The page had no photograph; this leads. ",
+   "lat": 51.4832158600379,
+   "lon": -3.18585324094401,
+   "extras": 0,
+   "pin_checked": "2026-12-24"
+  },
+  "3c7693e9-4d64-49c5-af09-b024abd98811": {
+   "outcome": "held",
+   "date": "2026-12-24",
+   "tree_id": "lon_001",
+   "reason": "wrong_tree: sent from our own UI-test account (mine, named Demo, the test phone's default point in Amsterdam) for the Totteridge Yew. The photograph shows a huge camphor on a grassy mound behind a wooden fence at a Japanese shrine, the same test picture as before, not a hollow propped yew. Test data"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
