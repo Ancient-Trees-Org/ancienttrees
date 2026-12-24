@@ -463,6 +463,13 @@ struct BottomSheet<Header: View, Content: View>: View {
             .safeAreaInsets.bottom ?? 0
     }
 
+    /// How far past half the sheet stands, 0 to 1 (split out so the compiler
+    /// type-checks the body in reasonable time).
+    private func pageFraction(_ past: CGFloat, _ span: CGFloat) -> CGFloat {
+        let fraction: CGFloat = past / max(span, 1)
+        return max(0, min(1, fraction))
+    }
+
     var body: some View {
         GeometryReader { geo in
             // THE SHEET REACHES THE BOTTOM OF THE SCREEN (Hidde, 2026-08-29:
@@ -528,6 +535,8 @@ struct BottomSheet<Header: View, Content: View>: View {
             // Below a fixed field the sheet stays a card all the way up: no
             // squared corners, no chevron, no status-bar strip.
             let progress = fullInset > 0 && !results ? 0 : pageProgress
+            let cornerRadius: CGFloat = cardFits ? 0 : 16 * (1 - progress)
+            let shadowOpacity: Double = cardFits ? 0 : 0.12 * Double(1 - progress)
             // AT FULL HEIGHT THE LIST IS THE PAGE (Hidde, 2026-11-08, Airbnb,
             // build 42): on a results sheet the grip row folds away as the
             // sheet rises past half, so the list starts right under the field
@@ -538,7 +547,9 @@ struct BottomSheet<Header: View, Content: View>: View {
             // The grip row: 44 to hold, 24 at a results sheet's bar, where the
             // count sits right under the handle (the bar stop above).
             // None over a tapped tree: its floating card has no handle.
-            let gripRow: CGFloat = cardFits ? 0 : results && height == .bar ? 24 : 44
+            let resultsBar: Bool = results && height == .bar
+            let gripRow: CGFloat
+            if cardFits { gripRow = 0 } else if resultsBar { gripRow = 24 } else { gripRow = 44 }
             // What sits above the grip as the sheet becomes the page: the
             // status bar, or on a results sheet everything down to the foot of
             // the field floating over it, so the list starts right under it.
@@ -734,7 +745,7 @@ struct BottomSheet<Header: View, Content: View>: View {
                         .preference(key: SheetPageProgressKey.self,
                                     // A tapped tree's card never becomes the page, also
                                     // where it stands past half on a small phone.
-                                    value: cardFits ? 0 : max(0, min(1, (drawn.size.height - bottom - halfPts) / max(page - halfPts, 1))))
+                                    value: cardFits ? CGFloat(0) : pageFraction(drawn.size.height - bottom - halfPts, page - halfPts))
                 }
             )
             .overlay {
@@ -759,8 +770,8 @@ struct BottomSheet<Header: View, Content: View>: View {
             // Solid once it is the page, so nothing shows through where the
             // sheet has become the screen; glass below that, as before.
             .background(Color(.systemBackground).opacity(progress))
-            .clipShape(.rect(topLeadingRadius: cardFits ? 0 : 16 * (1 - progress), topTrailingRadius: cardFits ? 0 : 16 * (1 - progress)))
-            .shadow(color: .black.opacity(cardFits ? 0 : 0.12 * (1 - progress)), radius: 10, y: -3)
+            .clipShape(.rect(topLeadingRadius: cornerRadius, topTrailingRadius: cornerRadius))
+            .shadow(color: .black.opacity(shadowOpacity), radius: 10, y: -3)
             .frame(maxHeight: .infinity, alignment: .bottom)
             // simultaneous, not exclusive: the scroll view has to keep working
             // for every gesture this one does not want.

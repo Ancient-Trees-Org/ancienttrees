@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-24 08:12 UTC run (rung 2, iOS CI red)
+
+- Rung 1 empty (reader backlog clear). health.py red: iOS app failed to compile, `BottomSheet.swift:466` "unable to type-check this expression in reasonable time" (CI run 51491648383), after commit 4b990707e added chained ternaries to the sheet body.
+- Split those ternaries into typed `let`s (`gripRow`, `cornerRadius`, `shadowOpacity`) and moved the page-fraction maths into `pageFraction()`. No behaviour change intended. **Not compiled here: this runner is Linux, so the next iOS CI run is the proof.** If it is still red, the error line names the next expression to split.
+- The open APP bug (Perth count, 2026-12-15) stays open on purpose until the reader confirms. No trees written: own research is paused and nothing was ready to write.
+
 <!-- archive-index -->
 
 **Older entries live in the archive**, moved by `scripts/archive_logs.py`, nothing deleted:
