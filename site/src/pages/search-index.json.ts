@@ -83,7 +83,9 @@ export async function GET() {
   for (const [country, cslug] of [...countryPages.entries()].sort((a, b) => a[0].localeCompare(b[0]))) {
     const cities = allCities.filter((e) => e.data.country === country);
     const nTrees = cities.reduce((s, e) => s + mapTrees(e).length, 0);
-    k.push({ country, cities: cities.length, n: nTrees, u: cslug });
+    k.push({ country, cities: cities.length, n: nTrees,
+      // A country without a page opens on the map (404.astro does the same).
+      u: webCities.filter((e) => e.data.country === country).length >= 3 ? cslug : `explore#country=${encodeURIComponent(country)}` });
   }
 
   const introBySlug = new Map(speciesIntros.map((i) => [i.data.common_name, i]));

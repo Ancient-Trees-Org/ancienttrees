@@ -9,8 +9,8 @@ import { nTrees } from "../lib/tree-count";
 import { ageInSentence, ageShort } from "../lib/age-short";
 import Base from "../layouts/Base.astro";
 import TreeCard from "../components/TreeCard.astro";
-import { placeHref } from "../lib/place-page";
-import { cityIsRenderable, renderableTrees, treeSlugsForCity, type CityEntry } from "../lib/trees";
+import { placeHref, placeHasPage } from "../lib/place-page";
+import { cityIsRenderable, renderableTrees, cityIsOnMap, mapTrees, treeSlugsForCity, type CityEntry } from "../lib/trees";
 import { collectionEntries, collectionHasPage, MODES } from "../lib/collection-rank";
 import { COUNTRY_MIN_CITIES, GROUP_ORDER, speciesGroup, speciesCommon, speciesScientific, speciesPageSlugs } from "../lib/species";
 import { usablePhoto, imgSrcset, cityFace, countryFaceTree, faceTreesOf, metaImageUrls, ogImageUrl, NO_PHOTO_SVG } from "../lib/images";
@@ -43,7 +43,9 @@ function esc(s: string): string {
 }
 
 export async function getStaticPaths() {
-  const allCities = (await getCollection("cities")).filter(cityIsRenderable);
+  // The page counts and maps every tree we have there; whether the page exists
+  // is still asked of the places with a tree page (the Google cut, 2026-12-24).
+  const allCities = (await getCollection("cities")).filter(cityIsOnMap);
   const intros = await getCollection("countries");
   const collections = await getCollection("collectionPages");
 
@@ -63,7 +65,7 @@ export async function getStaticPaths() {
   }
 
   return intros
-    .filter((intro) => (byCountry.get(intro.data.country)?.length ?? 0) >= COUNTRY_MIN_CITIES)
+    .filter((intro) => (byCountry.get(intro.data.country)?.filter(cityIsRenderable).length ?? 0) >= COUNTRY_MIN_CITIES)
     .map((intro) => ({
       params: { country: intro.data.slug },
       props: { intro, countryCities: byCountry.get(intro.data.country)!, collections,
@@ -87,7 +89,7 @@ const cityStats = countryCities.map((c) => ({
   city: c,
   slug: c.id,
   cityName: c.data.city,
-  count: renderableTrees(c).length,
+  count: mapTrees(c).length,
 }));
 const total = cityStats.reduce((s, c) => s + c.count, 0);
 
@@ -153,7 +155,7 @@ const ranked = [...cityStats].sort((a, b) => b.count - a.count || a.cityName.loc
 // a documented age.
 const COUNTRY_TOP_N = 10;
 const agedTrees = cityStats
-  .flatMap((stat) => renderableTrees(stat.city).map((t) => ({ tree: t, stat })))
+  .flatMap((stat) => mapTrees(stat.city).map((t) => ({ tree: t, stat })))
   .filter((r) => (r.tree.age_min ?? 0) > 0 || (r.tree.age_max ?? 0) > 0)
   .sort((a, b) =>
     (b.tree.age_min ?? 0) - (a.tree.age_min ?? 0) ||
@@ -167,7 +169,7 @@ const oldestTrees = agedTrees.slice(0, COUNTRY_TOP_N).map(({ tree, stat }) => ({
   // page and /collections/trees-older-than-400-years cannot word the same
   // fact two ways.
   note: MODES.oldest.note(tree),
-})).filter((r) => r.tslug);
+}));
 const oldest = oldestTrees.length ? oldestTrees[0].tree : null;
 const oldestCityStat = oldestTrees.length ? oldestTrees[0].stat : null;
 
@@ -176,7 +178,7 @@ const rows = ranked.map((c, i) => {
   const ph = face
     ? `<span class="ctry-ph"><img src="${esc(face)}" alt="" loading="lazy"></span>`
     : NO_PHOTO_SVG;
-  const cityOldest = renderableTrees(c.city).reduce<null | (typeof c.city.data.trees)[number]>((best, t) => {
+  const cityOldest = mapTrees(c.city).reduce<null | (typeof c.city.data.trees)[number]>((best, t) => {
     if (!best) return t;
     const a: [number, number] = [t.age_min ?? 0, t.age_max ?? 0];
     const b: [number, number] = [best.age_min ?? 0, best.age_max ?? 0];
@@ -207,7 +209,7 @@ const speciesPageBy = speciesPageSlugs(
   (await getCollection("cities")).filter(cityIsRenderable), speciesIntros);
 const speciesCount = new Map<string, { count: number; sci: string }>();
 for (const stat of cityStats) {
-  for (const t of renderableTrees(stat.city)) {
+  for (const t of mapTrees(stat.city)) {
     const common = speciesCommon(t);
     // A combined name ("London Plane, Large-leaved Lime and Silver Maple") is
     // one ENTRY covering several species, not a species. It belongs on the city
@@ -230,7 +232,7 @@ const speciesTotal = speciesCount.size;
 // Contract L: the United States page lists its state pages, which is how they
 // are reached from above (the place pages' breadcrumbs reach them from below).
 const statePageBy = country === "United States"
-  ? publishedStatePages(countryCities, await getCollection("states"), (c) => renderableTrees(c).length)
+  ? publishedStatePages(countryCities.filter(cityIsRenderable), await getCollection("states"), (c) => renderableTrees(c).length)
   : new Map<string, string>();
 const stateOfPlace = usStateOf();
 const stateRows = [...statePageBy.entries()].map(([st, slug]) => {
@@ -261,7 +263,7 @@ const oldestLine =
 const oldestTslug = oldestTrees.length ? oldestTrees[0].tslug : null;
 const oldestPhoto = oldest ? usablePhoto(oldest) : null;
 
-const listElements = ranked.map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.cityName, url: `${BASE_URL}/${c.slug}` }));
+const listElements = ranked.filter((c) => placeHasPage(c.slug)).map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.cityName, url: `${BASE_URL}/${c.slug}` }));
 // The country's face in a shared link and in Google: the biggest city's face,
 // exactly the tree /countries and /api/browse.json front the country with
 // (2026-09-24). Country pages carried no og:image at all, so every one of
@@ -289,7 +291,7 @@ const mapScript = areaMapScript(
     slug: c.slug,
     city: c.cityName,
     count: c.count,
-    markers: renderableTrees(c.city).map((t) => {
+    markers: mapTrees(c.city).map((t) => {
       const ts = treeSlugsForCity(c.city)[t.id];
       return { id: t.id, lat: t.location.latitude!, lng: t.location.longitude!, url: ts ? `/${c.slug}/${ts}` : undefined,
                pr: pinPriority(Boolean(usablePhoto(t)), savesOf(t.id)),

@@ -13,7 +13,7 @@ import { ageInSentence } from "../../lib/age-short";
 import Base from "../../layouts/Base.astro";
 import TreeCard from "../../components/TreeCard.astro";
 import { placeHref } from "../../lib/place-page";
-import { cityIsRenderable, renderableTrees, treeSlugsForCity, type CityEntry } from "../../lib/trees";
+import { cityIsRenderable, renderableTrees, cityIsOnMap, mapTrees, treeSlugsForCity, type CityEntry } from "../../lib/trees";
 import { collectionEntries, collectionHasPage, MODES } from "../../lib/collection-rank";
 import { GROUP_ORDER, speciesGroup, speciesCommon, speciesScientific, speciesPageSlugs } from "../../lib/species";
 import { usablePhoto, cityFace, cityFaceTree, faceTreesOf, metaImageUrls, ogImageUrl, NO_PHOTO_SVG } from "../../lib/images";
@@ -39,7 +39,7 @@ function esc(s: string): string {
 }
 
 export async function getStaticPaths() {
-  const allCities = (await getCollection("cities")).filter(cityIsRenderable);
+  const allCities = (await getCollection("cities")).filter(cityIsOnMap);
   const intros = await getCollection("states");
   const collections = await getCollection("collectionPages");
   const usPlaces = allCities.filter((c) => c.data.country === "United States");
@@ -55,7 +55,7 @@ export async function getStaticPaths() {
       return { intro, places };
     })
     .filter(({ places }) =>
-      places.length >= STATE_MIN_PLACES &&
+      places.filter(cityIsRenderable).length >= STATE_MIN_PLACES &&
       places.reduce((n, c) => n + renderableTrees(c).length, 0) >= STATE_MIN_TREES)
     .map(({ intro, places }) => ({
       params: { state: intro.data.slug },
@@ -74,7 +74,7 @@ const { intro, places, collections, citiesBySlug } = Astro.props as Props;
 const state = intro.data.state;
 const canonical = `${BASE_URL}/united-states/${intro.data.slug}`;
 
-const stats = places.map((c) => ({ city: c, slug: c.id, name: c.data.city, count: renderableTrees(c).length }));
+const stats = places.map((c) => ({ city: c, slug: c.id, name: c.data.city, count: mapTrees(c).length }));
 const total = stats.reduce((s, c) => s + c.count, 0);
 
 const title = fitTitle([
@@ -96,15 +96,14 @@ const ranked = [...stats].sort((a, b) => b.count - a.count || a.name.localeCompa
 // documented age.
 const TOP_N = 10;
 const oldestTrees = stats
-  .flatMap((stat) => renderableTrees(stat.city).map((t) => ({ tree: t, stat })))
+  .flatMap((stat) => mapTrees(stat.city).map((t) => ({ tree: t, stat })))
   .filter((r) => (r.tree.age_min ?? 0) > 0 || (r.tree.age_max ?? 0) > 0)
   .sort((a, b) =>
     (b.tree.age_min ?? 0) - (a.tree.age_min ?? 0) ||
     (b.tree.age_max ?? 0) - (a.tree.age_max ?? 0) ||
     a.tree.name.localeCompare(b.tree.name))
   .slice(0, TOP_N)
-  .map(({ tree, stat }) => ({ tree, stat, tslug: treeSlugsForCity(stat.city)[tree.id], note: MODES.oldest.note(tree) }))
-  .filter((r) => r.tslug);
+  .map(({ tree, stat }) => ({ tree, stat, tslug: treeSlugsForCity(stat.city)[tree.id], note: MODES.oldest.note(tree) }));
 const oldest = oldestTrees[0] ?? null;
 
 const rows = ranked.map((c, i) => {
@@ -112,7 +111,7 @@ const rows = ranked.map((c, i) => {
   const ph = face
     ? `<span class="ctry-ph"><img src="${esc(face)}" alt="" loading="lazy"></span>`
     : NO_PHOTO_SVG;
-  return { i: i + 1, slug: c.slug, name: c.name, ph, sub: nTrees(c.count) };
+  return { i: i + 1, slug: c.slug, name: c.name, ph, sub: nTrees(c.count), city: c.city };
 });
 
 const speciesIntros = await getCollection("species");
@@ -120,7 +119,7 @@ const speciesPageBy = speciesPageSlugs(
   (await getCollection("cities")).filter(cityIsRenderable), speciesIntros);
 const speciesCount = new Map<string, { count: number; sci: string }>();
 for (const stat of stats) {
-  for (const t of renderableTrees(stat.city)) {
+  for (const t of mapTrees(stat.city)) {
     const common = speciesCommon(t);
     if (!common || common.includes(",") || / and /.test(common)) continue;
     const cur = speciesCount.get(common) ?? { count: 0, sci: speciesScientific(t.species ?? "") };
@@ -182,7 +181,7 @@ const mapScript = areaMapScript(
     slug: c.slug,
     city: c.name,
     count: c.count,
-    markers: renderableTrees(c.city).map((t) => {
+    markers: mapTrees(c.city).map((t) => {
       const ts = treeSlugsForCity(c.city)[t.id];
       return { id: t.id, lat: t.location.latitude!, lng: t.location.longitude!, url: ts ? `/${c.slug}/${ts}` : undefined,
                pr: pinPriority(Boolean(usablePhoto(t)), savesOf(t.id)), ic: speciesIconKey(speciesCommon(t)),

@@ -30,7 +30,8 @@ import { speciesIcon } from "../lib/species-icons";
 interface Props {
   tree: any;
   citySlug: string;
-  treeSlug: string;
+  /** Undefined for a tree without a page: its card opens it on the map. */
+  treeSlug?: string;
   /** The map number. Present on the city page, absent everywhere else, and it
    *  is what the meta/story indent lines up with, so no number means no indent. */
   index?: number;
@@ -101,7 +102,7 @@ const photo = usablePhoto(tree);
 const creditLine = photo && creditRequired(photo.license) ? creditText(photo.attribution, photo.license) : null;
 // The href is functional rather than cosmetic, so it generalises properly:
 // English lives at the root, every other language under its own prefix.
-const href = lang === "en" || fallback ? `/${citySlug}/${treeSlug}` : `/${lang}/${citySlug}/${treeSlug}`;
+const href = !treeSlug ? `/explore#tree=${encodeURIComponent(tree.id)}` : lang === "en" || fallback ? `/${citySlug}/${treeSlug}` : `/${lang}/${citySlug}/${treeSlug}`;
 
 // A compact card takes the first sentence. Splitting on ". " alone cut
 // "Quercus robur. It stands..." in the wrong place on any story opening with

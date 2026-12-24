@@ -3089,13 +3089,19 @@ def check_one_tree_places_have_no_question_page():
     def is_stub(html):
         return "Moved:" in html and 'http-equiv="refresh"' in html.lower()
 
+    try:
+        gone = set(_json.loads((DIST / "api" / "gone.json").read_text(encoding="utf-8"))["p"])
+    except (OSError, ValueError, KeyError):
+        gone = set()
     live, unresolved = [], []
     for slug in sorted(small):
         for q in qslugs:
             for cand in (DIST / slug / f"{q}.html", DIST / slug / q / "index.html"):
                 if cand.exists() and not is_stub(cand.read_text(encoding="utf-8")):
                     live.append(str(cand.relative_to(DIST)))
-        if not (DIST / slug / "oldest-tree.html").exists():
+        # The Google cut (Hidde, 2026-12-24): a place without a page answers 404
+        # and 404.astro takes people on from /api/gone.json.
+        if not (DIST / slug / "oldest-tree.html").exists() and slug not in gone:
             unresolved.append(f"{slug}/oldest-tree")
     if live:
         out.append("%d question page(s) built for a place with fewer than %d trees "
@@ -4288,9 +4294,9 @@ def check_an_app_only_tree_stays_off_the_web():
             if t.get("id") not in feed_ids:
                 out.append("app first: %s (%s) is app-only but missing from /api/trees.json" % (t.get("id"), t.get("name")))
             # The search row of a tree without a page opens it on the map
-            # (explore#tree=<id>, the Google cut, 2026-12-24); it never carries
-            # the page's address.
-            if web_text and ('"%s"' % t.get("id") in web_text or '"%s"' % page.lstrip("/") in web_text):
+            # (explore#tree=<id>, the Google cut, 2026-12-24), so it names the
+            # id; what it may never carry is the page's address.
+            if web_text and '"%s"' % page.lstrip("/") in web_text:
                 out.append("app first: %s is app-only but the website's %s name it"
                            % (t.get("id"), "places or search" if pins_on else "pins, cards, places or search"))
             if pins_on and (cards.get(t.get("id")) or {}).get("u"):
