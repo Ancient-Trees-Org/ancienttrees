@@ -13304,18 +13304,6 @@
    "extras": 0,
    "pin_checked": "2026-12-24"
   },
-  "9656ddd1-0d50-4191-8a15-c1a23cfe36bb": {
-   "outcome": "held",
-   "date": "2026-12-24",
-   "tree_id": "cnx_001",
-   "reason": "doubt_location: a fine daylight view of a whole tall yang na beside the corrugated fence and the scaffolded chedi, from the other side than our photographs, so the burl that marks our trunk cannot be seen; neither look could match the trunk, the courtyard holds more than one yang na (a second stands"
-  },
-  "6f185399-be6d-40af-b961-fff867b80d32": {
-   "outcome": "held",
-   "date": "2026-12-24",
-   "tree_id": "cnx_001",
-   "reason": "doubt_location: a tall yang na seen across the Wat Chedi Luang courtyard behind a visitor posing in front, against the sun; at this distance the burl that marks our trunk cannot be made out, neither look could match the trunk, the courtyard holds more than one yang na and the coordinate lies 192 m f"
-  },
   "d0dd5049-dceb-42d0-8a34-ab29b3a968af": {
    "outcome": "published",
    "date": "2026-12-24"
@@ -13358,6 +13346,10 @@
   },
   "2fe67260-b874-4ed5-98f2-c373b5316f21": {
    "outcome": "published",
+   "date": "2026-12-24"
+  },
+  "b777e8ed-5b12-4f4d-8c7f-767f1291e22e": {
+   "outcome": "lead",
    "date": "2026-12-24"
   }
  },

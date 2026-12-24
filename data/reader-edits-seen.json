@@ -1426,6 +1426,24 @@
     "species": "Common Hackberry"
    }
   },
+  "2fe67260-b874-4ed5-98f2-c373b5316f21": {
+   "seen_at": "2026-12-24T09:10:33",
+   "tree": "segrie/sgr_001",
+   "values": {
+    "age": "Environ 300 ans",
+    "girth_cm": 400,
+    "lat": 48.196564,
+    "lng": 0.039376,
+    "months": [
+     12,
+     12,
+     12
+    ],
+    "name": "Pedunculate Oak in Ségrie",
+    "note": null,
+    "species": "Pedunculate Oak"
+   }
+  },
   "2ff7a641-c054-467c-8c04-7ed68b45aa43": {
    "seen_at": "2026-12-19T15:28:48",
    "tree": "roslin/rln_001",

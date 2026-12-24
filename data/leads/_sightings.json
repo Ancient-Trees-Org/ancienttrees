@@ -23372,6 +23372,41 @@
    "seen": "2026-12-24",
    "judged": "2026-12-24",
    "published_as": "segrie/sgr_001"
+  },
+  {
+   "sighting_id": "b777e8ed-5b12-4f4d-8c7f-767f1291e22e",
+   "user_id": "p_a08f4af5b4315b49066afc94",
+   "mine": false,
+   "name": "Pedunculate Oak in Lübeck",
+   "unsure_among": null,
+   "species": "Pedunculate Oak",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 53.8770716870709,
+   "longitude": 10.7024909835408,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_a08f4af5b4315b49066afc94/B777E8ED-5B12-4F4D-8C7F-767F1291E22E.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/b777e8ed-5b12-4f4d-8c7f-767f1291e22e-extra-1.jpg"
+   ],
+   "extra_months": [
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-24"
   }
  ]
 }
