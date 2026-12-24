@@ -5,6 +5,11 @@
 - One photograph of 440 a row became two of 4:3 side by side, in the homepage shelf's measures. Four trees on a first screen where one stood, the Copenhagen list a quarter of its length.
 - A tapped pin on a phone works as before. Checked at 1360, 820, 390 and 360 wide.
 
+## 2026-12-24 reader judge: nothing from readers, a third test upload held
+
+- No product change. The only photograph in the queue (9e30c4c1, sent for the Totteridge Yew lon_001) came from our own UI-test account again ("Demo", the test phone's Amsterdam point). It is the same shrine camphor picture as before. Held `wrong_tree` as test data, no page change, no mail.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, feedback, tips, further photographs or mailed words. The 12 own-account leads stay as they were. `--unjudged` was 0 at the start and the end. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-24 reader judge: nothing from readers, another test upload held
 
 - No product change. The only queued photograph (ee68a9af, sent for the Totteridge Yew lon_001) came from our own UI-test account again ("Demo", the test phone's Amsterdam point) with the same shrine camphor picture. Held `wrong_tree` as test data. Nothing on the page changed and no mail went out.
