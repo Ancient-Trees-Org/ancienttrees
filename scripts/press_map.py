@@ -328,7 +328,7 @@ def build(offline=False):
         parts = potential(people, income.get(mid[:2], 15000), culture.get(mid, culture.get(mid[:2], 3)))
         now = round(score * (1 - share)) if status in ("versturen", "lijst") else 0
         out.append({"id": mid, "name": m["name"], "state": mid.startswith("US-"), "interest": score, "now": now,
-                    "score": sum(parts), "parts": parts, "waits": why.startswith("Wacht op bomen"),
+                    "score": sum(parts), "parts": parts, "people": people, "waits": why.startswith("Wacht op bomen"),
                     "status": status, "why": why, "trees": t[0], "photos": t[1], "goal": goal, "phones": ph.get(mid, 0),
                     "mailed": mailed, "ready": ready, "steps": steps, "titles": titles,
                     "machine": m["kind"] != "other",
