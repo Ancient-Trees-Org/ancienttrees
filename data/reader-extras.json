@@ -4196,6 +4196,21 @@
    },
    "tree": "adelaide/ads_003"
   },
+  "b777e8ed-5b12-4f4d-8c7f-767f1291e22e": {
+   "extras": {
+    "1": {
+     "date": "2026-12-24",
+     "file": "lbk_001-the-fritz-reuter-oak-b777e8ed-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "cannot_tell_why": "sign"
+    }
+   },
+   "tree": "lubeck/lbk_001"
+  },
   "b857f880-f788-4ef9-897e-70196eab0544": {
    "extras": {
     "1": {

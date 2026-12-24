@@ -34,8 +34,8 @@
     "score": null,
     "note": "nothing measurable about Yang Na (Dipterocarpus alatus)"
    },
-   "verdict": "hold",
-   "reason": "doubt_location: a whole tall yang na seen from the chedi side; neither look could match the trunk, the courtyard holds more than one yang na and the coordinate lies 193 m from our confirmed pin. The reader is asked which tree it is.",
+   "verdict": "publish",
+   "reason": "Re-judged under the 2026-12-24 rule: neither look sees another tree, and a photograph from the same visit at the same coordinate showed our trunk's burl, so the 193 m is the phone's rough fix. In the gallery of cnx_001 behind the lead.",
    "hidde": null,
    "agreed": null
   },
@@ -78,8 +78,8 @@
     "score": null,
     "note": "nothing measurable about Yang Na (Dipterocarpus alatus)"
    },
-   "verdict": "hold",
-   "reason": "doubt_location: a tall yang na far across the courtyard behind a posing visitor, into the sun; the trunk cannot be matched, more than one yang na stands there and the coordinate lies 192 m from our confirmed pin. The reader is asked which tree it is.",
+   "verdict": "publish",
+   "reason": "Re-judged under the 2026-12-24 rule: the same yang na far across the courtyard behind a posing visitor; no look sees another tree and the same visit's photo at this coordinate showed our trunk. Gallery only, marked posed, kept off the Feed.",
    "hidde": null,
    "agreed": null
   },
@@ -204,6 +204,34 @@
    },
    "verdict": "publish",
    "reason": "Live as segrie/sgr_001: an old hollowing pollard oak in a hedge bank near Ségrie (Sarthe), about 4 m round by the reader, GPS fix from the photograph. All three photographs viewed, same trunk; the wide view with the whole crown leads (trunk-blind yes).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:b777e8ed-5b12-4f4d-8c7f-767f1291e22e",
+   "seen": "2026-12-24",
+   "kind": "a tree we do not map",
+   "tree": "Pedunculate Oak in Lübeck",
+   "city": null,
+   "species": "Pedunculate Oak",
+   "photo": "p_a08f4af5b4315b49066afc94/B777E8ED-5B12-4F4D-8C7F-767F1291E22E.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak"
+   },
+   "verdict": "publish",
+   "reason": "A big pedunculate oak alone on the Stadtpark lawn in Lübeck, splitting low into two stems, with a carved memorial post 'Fritz Reuter Eik' at its foot; phone GPS fix at the tree. Live as lubeck/lbk_001, the post photo in its gallery as a sign.",
    "hidde": null,
    "agreed": null
   },

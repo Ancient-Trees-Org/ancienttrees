@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-24 reader judge: the Fritz Reuter Oak in Lübeck, and two yang na photos go up
+
+- **New tree lubeck/lbk_001, the Fritz Reuter Oak** (new one-tree place `lubeck`, Germany): sent through the app (b777e8ed). It is a big pedunculate oak on the lawn of Lübeck's Stadtpark, splitting low into two great stems. A carved wooden post at its foot reads "Fritz Reuter Eik" under a bronze portrait, and the stone below names the Verein Fritz Reuter Lübeck. The first line of that stone, a date, is too worn to read, so no date is used. The pin is the phone's own GPS fix (confirmed). komoot lists the oak about 135 m away, as a finding aid. The whole-tree winter photograph leads, and the photo of the post is in the gallery as `sign_subject` (through reader_extras.py). Titles are in seven languages and city names are resolved.
+- **cnx_001, the Chiang Mai yang na**: the two photographs held `doubt_location` this morning (9656ddd1, 6f185399) came back to the queue and are now in the gallery. Both my look and the blind look said cannot_tell, and neither saw another tree. A photograph from the same visit at the same coordinate already showed our trunk's burl, so the 193 m is the phone's rough fix (`seen_here()`, the 2026-12-20 and 12-24 rules). 6f185399 has a visitor posing in it, so it is `people_subject` and stays off the Feed and the lead. The question drafted this morning (drafts/photo-elsewhere-cnx_001-2026-12-24.md) is marked WITHDRAWN: do not send it.
+- Feedback: the Paris ambassador's "yes" by mail (the badge already went out today) and a five-star Play review closed `handled`.
+- Nothing else waited: no copyright notices, reports, note checks, reader edits or tips. `--unjudged` was 0 at the start and the end. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-24 the new ambassador's mail is Hidde's own version
 
 - REQUEST_BODY in ambassador.py is his text. The question about a tree comes only from data/pin-doubts.json (two trees, each with its reason) and is left out when there is none; before, any `approximate` pin became a question. Test: test_ambassador_standard_mail.py.

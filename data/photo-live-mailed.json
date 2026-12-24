@@ -5246,7 +5246,26 @@
   },
   "p_2321c482caf037b1114cb7c2": {
    "last": "2026-12-24",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "9656ddd1-0d50-4191-8a15-c1a23cfe36bb",
+     "tree_id": "cnx_001",
+     "tree_name": "Yang Na of the City Pillar, Wat Chedi Luang",
+     "city": "Chiang Mai",
+     "city_slug": "chiang-mai",
+     "display_name": null,
+     "live": "2026-12-24"
+    },
+    {
+     "sighting_id": "6f185399-be6d-40af-b961-fff867b80d32",
+     "tree_id": "cnx_001",
+     "tree_name": "Yang Na of the City Pillar, Wat Chedi Luang",
+     "city": "Chiang Mai",
+     "city_slug": "chiang-mai",
+     "display_name": null,
+     "live": "2026-12-24"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "bd5b470f-236d-4fdb-9612-21fc6952609c",

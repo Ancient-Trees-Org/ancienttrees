@@ -1,0 +1,92 @@
+{
+  "city": "Lübeck",
+  "country": "Germany",
+  "status": "needs_curation",
+  "intro": "Lübeck, the old Hanseatic port on the Trave in Schleswig-Holstein, keeps its Stadtpark in St. Gertrud, north of the old town beyond the Burgtor. On its lawn stands a big pedunculate oak dedicated to Fritz Reuter, the Mecklenburg writer who wrote in Low German, with a carved memorial post at its foot put up by the city's Fritz Reuter society. A visitor sent us its photograph in December 2026.",
+  "meta_description": "The Fritz Reuter Oak in Lübeck's Stadtpark: a big pedunculate oak with a carved memorial post at its foot, where it stands and how to recognise it.",
+  "question_meta": "The Fritz Reuter Oak in Lübeck's Stadtpark: a big pedunculate oak with a carved memorial post at its foot, where it stands and how to recognise it.",
+  "question_answer": "The Fritz Reuter Oak, a big pedunculate oak on the lawn of the Stadtpark in St. Gertrud, marked by a carved post reading Fritz Reuter Eik that Lübeck's Fritz Reuter society put up at its foot.",
+  "question_context": "Lübeck's Stadtpark lies in the district of St. Gertrud, north of the old town, between residential streets east of the Travemünder Allee and less than a kilometre from the Burgtor, the old north gate. It is the city's largest park, a landscape of lawns, paths and old trees. Fritz Reuter, born in Mecklenburg in 1810 and dead in 1874, was the best-loved writer in Low German, the language of the north German coast and its Hanseatic towns, and societies in his name keep his memory in towns across the region, Lübeck among them. Lübeck's Verein Fritz Reuter put up a carved wooden post at the foot of this oak, with a bronze portrait of the writer and his name and the Low German word for oak, Eik. The tree is a pedunculate oak whose short trunk splits low into two great stems under a wide crown. We do not yet know when it was planted or dedicated: the date on the stone is worn. A visitor sent us its photograph in December 2026.",
+  "hero_tree_id": "lbk_001",
+  "oldest_tree_id": "lbk_001",
+  "faq": [
+    {
+      "q": "Where is the Fritz Reuter Oak in Lübeck?",
+      "a": "On the lawn of the Stadtpark in St. Gertrud, north of the old town beyond the Burgtor."
+    },
+    {
+      "q": "Who was Fritz Reuter?",
+      "a": "A Mecklenburg writer of the nineteenth century, the best-known author in Low German, the language of the north German coast."
+    },
+    {
+      "q": "How do I recognise the tree?",
+      "a": "It stands alone on the lawn, splitting low into two great stems, with a tall carved wooden post reading Fritz Reuter Eik at its foot."
+    }
+  ],
+  "trees": [
+    {
+      "id": "lbk_001",
+      "name": "The Fritz Reuter Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "location": {
+        "address": "Stadtpark, St. Gertrud, Lübeck",
+        "latitude": 53.8770716870709,
+        "longitude": 10.7024909835408,
+        "neighbourhood": "St. Gertrud"
+      },
+      "story": "Fritz Reuter Eik, Low German for the Fritz Reuter Oak, is carved on the wooden post at the foot of this pedunculate oak in Lübeck's Stadtpark, under a bronze portrait of the writer. The stone it stands on names Lübeck's Fritz Reuter society, the Verein Fritz Reuter, which keeps the memory of the nineteenth-century Mecklenburg author who wrote in Low German. The oak itself splits low into two great stems and spreads a wide crown over the lawn.",
+      "how_to_recognise": "A big oak standing alone on the lawn, its short trunk splitting low into two great stems, with a tall carved wooden post at its foot reading Fritz Reuter Eik under a bronze portrait medallion.",
+      "access": "Free. On the lawn of Lübeck's Stadtpark, a public park.",
+      "verified_sources": [
+        "Memorial post at the tree by the Verein Fritz Reuter Lübeck, photographed by a reader 2026-12-24",
+        "https://www.komoot.com/highlight/554101 (komoot highlight: the Fritz Reuter oak in Lübeck's Stadtpark; finding aid, about 135 m from the reader's fix)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "b777e8ed-5b12-4f4d-8c7f-767f1291e22e",
+        "date": "2026-12-24"
+      },
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "b777e8ed-5b12-4f4d-8c7f-767f1291e22e",
+        "moved_m": 0,
+        "date": "2026-12-24",
+        "note": "The pin marks where a reader stood to photograph this tree (the phone's own location); the photograph was checked to show it."
+      },
+      "verify_notes": "2026-12-24 reader judge: sent by a reader through the app (b777e8ed-5b12-4f4d-8c7f-767f1291e22e), name 'Pedunculate Oak in Lübeck', species 'Pedunculate Oak', no age or girth. Photograph viewed: the whole pedunculate oak bare in winter on a park lawn, a short massive trunk splitting low into two great stems and a wide crown of twisting limbs, paths and other old park trees behind, daylight, colour. The further photograph shows the foot of the same mossy trunk with a carved wooden memorial post in front of it. Memorial post at its foot: 'Fritz Reuter Eik' (Low German) under a bronze relief portrait; on the granite stone below: '... Verein Fritz Reuter Lübeck', its first line (a date) too worn to read in the photograph, so no date is used. No register entry within 100 m and no encyclopaedia article within 300 m (corroborate.py). Published under the closed list for a reader's tree: a GPS fix from the phone and a big named memorial oak.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/lbk_001-the-fritz-reuter-oak.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_a08f4af5b4315b49066afc94",
+        "sighting_id": "b777e8ed-5b12-4f4d-8c7f-767f1291e22e",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "note": "Photographed by a reader and sent through the app (2026-12-24); viewed and approved on 2026-12-24: the whole pedunculate oak bare in winter on a park lawn, a short massive trunk splitting low into two great stems and a wide crown of twisting limbs, paths and other old park trees behind, daylight, colour. The further photograph shows the foot of the same mossy trunk with a carved wooden memorial post in front of it. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/lbk_001-the-fritz-reuter-oak-b777e8ed-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_a08f4af5b4315b49066afc94",
+          "sighting_id": "b777e8ed-5b12-4f4d-8c7f-767f1291e22e-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-24 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "sign_subject": true
+        }
+      ]
+    }
+  ]
+}

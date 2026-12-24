@@ -23404,9 +23404,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-24"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-24: the whole pedunculate oak bare in winter on a park lawn, a short massive trunk splitting low into two great stems and a wide crown of twisting limbs, paths and other old park trees behind, daylight, colour. The further photograph shows the foot of the same mossy trunk with a carved wooden memorial post in front of it. Live as lubeck/lbk_001 under the closed list.",
+   "seen": "2026-12-24",
+   "judged": "2026-12-24",
+   "published_as": "lubeck/lbk_001"
   }
  ]
 }
