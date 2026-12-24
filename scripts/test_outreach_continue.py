@@ -80,6 +80,9 @@ def test_only_the_named_list_passes_the_press_pause_and_on_its_day():
     assert why(jp, "2026-12-22T01:30+01:00") == []  # the same day read from here
     assert "press mail" in why(nl, "2026-12-22T09:30+09:00")[0]
     assert why(dict(jp, press_quiet_ok=" "), "2026-12-22T09:30+09:00")
+    # The biggest names: held whatever else is approved, also after the quiet weeks.
+    assert why(dict(jp, together=True), "2026-12-22T09:30+09:00")
+    assert why(dict(jp, together=True), "2027-01-12T09:30+09:00")
 
 
 def test_the_dry_run_names_a_gate_that_would_refuse():

@@ -135,6 +135,11 @@ def why_held(batch, now=None):
     why = []
     if press_is_quiet(batch, day):
         why.append(f"no new press mail before {PRESS_QUIET_UNTIL} (Hidde, 2026-12-17)")
+    # The biggest names never go out as a list: Hidde and a session do them one
+    # by one, each in a batch of its own (Hidde, 2026-12-24: "laten we de grote
+    # grote vissen niet in een batch versturen maar tegen de tijd samen benaderen").
+    if batch.get("together"):
+        why.append("the biggest names go one by one, together with Hidde (2026-12-24)")
     start = batch.get("send_from")
     if start and day < start:
         why.append(f"this list goes out from {start}, its own time zone")
