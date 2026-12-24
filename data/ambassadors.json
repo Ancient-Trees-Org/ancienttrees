@@ -4659,6 +4659,40 @@
         "The Priory Park Black Locust"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_dd9b3b99b728a2210b311565",
+      "place_slug": "paris",
+      "place_name": "Paris",
+      "date": "2026-12-24",
+      "trees": [
+        "The Terebinth of the Serres d'Auteuil"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_bf90bfc272642bdc75f51047",
+      "place_slug": "perth",
+      "place_name": "Perth",
+      "date": "2026-12-24",
+      "trees": [
+        "The Many-Stemmed Tuart of Morley",
+        "The Tuart by the Picnic Shelter",
+        "The Park Street Fig",
+        "The Christmas Tree of Rosebery Street"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_3187c89ebb9a049f017c6aa5",
+      "place_slug": "yakushima",
+      "place_name": "Yakushima",
+      "date": "2026-12-24",
+      "trees": [
+        "Hahakosugi, the Mother and Child Cedar",
+        "The Nakama Banyan Gate"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
     }
   ],
   "requested": [
@@ -5352,19 +5386,22 @@
             "cop_056",
             "cop_057"
           ]
+        },
+        {
+          "date": "2026-12-24",
+          "trees": [
+            "cop_058",
+            "cop_059",
+            "cop_060",
+            "cop_061",
+            "cop_062",
+            "cop_063",
+            "cop_064"
+          ],
+          "to": "mail:Hans Erik Lund"
         }
       ],
-      "owed": {
-        "mail:Hans Erik Lund": [
-          "cop_058",
-          "cop_059",
-          "cop_060",
-          "cop_061",
-          "cop_062",
-          "cop_063",
-          "cop_064"
-        ]
-      }
+      "owed": {}
     },
     "florence": {
       "trees": [
@@ -5800,17 +5837,20 @@
           "trees": [
             "par_076"
           ]
+        },
+        {
+          "date": "2026-12-24",
+          "trees": [
+            "par_077",
+            "par_078",
+            "par_079",
+            "par_080",
+            "par_081"
+          ],
+          "to": "p_cdc28055a82c5ea92ef49afc"
         }
       ],
-      "owed": {
-        "p_cdc28055a82c5ea92ef49afc": [
-          "par_077",
-          "par_078",
-          "par_079",
-          "par_080",
-          "par_081"
-        ]
-      }
+      "owed": {}
     },
     "new-orleans": {
       "trees": [
@@ -6189,22 +6229,25 @@
           "trees": [
             "ads_003"
           ]
+        },
+        {
+          "date": "2026-12-24",
+          "trees": [
+            "ads_004",
+            "ads_005",
+            "ads_006",
+            "ads_007",
+            "ads_008",
+            "ads_009",
+            "ads_010",
+            "ads_011",
+            "ads_012",
+            "ads_013"
+          ],
+          "to": "p_4c6d780bd118980f5c6e58c6"
         }
       ],
-      "owed": {
-        "p_4c6d780bd118980f5c6e58c6": [
-          "ads_004",
-          "ads_005",
-          "ads_006",
-          "ads_007",
-          "ads_008",
-          "ads_009",
-          "ads_010",
-          "ads_011",
-          "ads_012",
-          "ads_013"
-        ]
-      }
+      "owed": {}
     },
     "willistown": {
       "trees": [
@@ -6313,14 +6356,18 @@
         "bud_016"
       ],
       "since": "2026-11-17",
-      "mailed": [],
-      "owed": {
-        "p_a7a653264fa40e4cd5e46219": [
-          "bud_014",
-          "bud_015",
-          "bud_016"
-        ]
-      }
+      "mailed": [
+        {
+          "date": "2026-12-24",
+          "trees": [
+            "bud_014",
+            "bud_015",
+            "bud_016"
+          ],
+          "to": "p_a7a653264fa40e4cd5e46219"
+        }
+      ],
+      "owed": {}
     },
     "gdansk": {
       "trees": [

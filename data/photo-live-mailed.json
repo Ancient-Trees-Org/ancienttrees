@@ -4983,18 +4983,8 @@
    "sent": []
   },
   "p_dd9b3b99b728a2210b311565": {
-   "last": "2026-12-17",
-   "pending": [
-    {
-     "sighting_id": "1d8cfdf4-7851-40cb-8acf-3c0a7f5da940",
-     "tree_id": "par_081",
-     "tree_name": "The Terebinth of the Serres d'Auteuil",
-     "city": "Paris",
-     "city_slug": "paris",
-     "display_name": null,
-     "live": "2026-12-18"
-    }
-   ],
+   "last": "2026-12-24",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "d059be94-d370-4c8f-9232-980bf3b228e4",
@@ -5005,6 +4995,11 @@
      "sighting_id": "1f609344-7ba8-4516-8e22-e37497a37d02",
      "tree_id": "par_065",
      "mailed": "2026-12-17"
+    },
+    {
+     "sighting_id": "1d8cfdf4-7851-40cb-8acf-3c0a7f5da940",
+     "tree_id": "par_081",
+     "mailed": "2026-12-24"
     }
    ]
   },
