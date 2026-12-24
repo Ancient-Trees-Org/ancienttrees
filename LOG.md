@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-24 (later attempt) run, nothing to write
+
+- Claims: none standing. READY leads: 0. Own research paused, so no verify pass. Reader backlog clear.
+- Vendored 4 small photo copies (cnx_001, cvq_001 x2, udr_001); hor_001 and ulh_001 could not be downscaled here (no Pillow on this runner), the daily photos.yml will take them.
+- iOS fix of 08:17 (BottomSheet ternaries) was still queued in CI when I looked. Android's red run 51491648201 failed in the `spacing` emulator job; I did not find the failing assertion in the log tail, so that is for the next run to read (`gh run view 51491648201 --log-failed`, look for the first failing step, not the tail).
+- Shipped 0 trees.
+
 ## 2026-12-24 08:12 UTC run (rung 2, iOS CI red)
 
 - Rung 1 empty (reader backlog clear). health.py red: iOS app failed to compile, `BottomSheet.swift:466` "unable to type-check this expression in reasonable time" (CI run 51491648383), after commit 4b990707e added chained ternaries to the sheet body.
