@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-24 night run (fourth attempt): nothing to ship
+
+- Same state: no claims, leads.py --ready 0, own research paused, no reader work waiting. The iOS "failure" on build 53 (run 51566000005) is two cancelled jobs (look, test) and two skipped, no failed step: a later push cancelled it. The earlier scheduled-CI failures still need a session on the Mac. The open BUG row is the Perth count, waiting on the reader. Nothing written.
+
 ## 2026-12-24 night run (third attempt): nothing to ship
 
 - No claims stood, leads.py --ready is 0, every verified research file is stale or a duplicate, own research is paused, reader_words has nothing waiting. The only open BUG row is the Perth tree count (ESC-2026-12-15), which waits for Hidde to say whether the bare count on a hand-moved map is enough. The iOS scheduled CI failure needs a session on the Mac.
