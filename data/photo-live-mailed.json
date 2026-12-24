@@ -5265,6 +5265,30 @@
      "mailed": "2026-12-24"
     }
    ]
+  },
+  "p_db04c8fdd8186832a156a36a": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "79b3f5e5-1502-4aad-93bb-5034dc2e266a",
+     "tree_id": "seo_006",
+     "tree_name": "The Hwayang-dong Zelkova",
+     "city": "Seoul",
+     "city_slug": "seoul",
+     "display_name": null,
+     "live": "2026-12-24"
+    },
+    {
+     "sighting_id": "c19e5fa3-fa7f-4e8c-9d63-6d06ab3c2177",
+     "tree_id": "seo_006",
+     "tree_name": "The Hwayang-dong Zelkova",
+     "city": "Seoul",
+     "city_slug": "seoul",
+     "display_name": null,
+     "live": "2026-12-24"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

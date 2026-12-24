@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-24 reader judge: the Seoul zelkova gets its real photograph
+
+- **seo_006, the Hwayang-dong Zelkova (Seoul)**: our lead, a Commons file named for this tree, showed an evergreen conifer that cannot be a zelkova. Its own register and ko.wikipedia name a zelkova, and a reader's photograph of the tree's Seoul Natural Heritage sign agrees. That lead is held (`held_why`, kept in `photo_replaced`). The reader's whole-tree winter photograph (c19e5fa3, about 20 m from our confirmed pin) now leads. Their photograph of the sign (79b3f5e5) is in the gallery as `sign_subject`. Both blind looks said "different tree" only against the conifer, which is why the lead came off with `ours_was_wrong` (register and wiki links). To pass the compare step, the sign photo was set to held for a moment and then approved again.
+- **Report 1000227** (the Seoul ambassador's suggested edit): `girth_cm` 750 taken over as written, and the sign at the tree agrees (28 m, 7.5 m at chest height). The plaque is added to `verified_sources` and its English text to `verify_notes`. Closed `changed`.
+- Nothing else waited: no copyright notices, note checks, reader edits, feedback or tips. The 12 `lead` rows in _sightings.json are our own account's (`mine`) and were left alone as before. `--unjudged` was 0 at the start and the end. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-24 (fourth attempt) run, nothing to write
 
 - Same state as the third attempt: no claims, READY 0, own research paused, iOS fix d56b69ae6 queued in CI (the 02:27 failure was BottomSheet.swift:466 type-check timeout, which that commit splits). Shipped 0 trees; this line only.

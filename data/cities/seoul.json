@@ -238,18 +238,23 @@
       "story": "In 1882 Queen Min fled the palace in disguise when soldiers mutinied over unpaid wages, and she is recorded to have rested here on her way south. There was a royal pavilion beside this tree then, built in the early 15th century under King Sejong. The pavilion is gone.\n\nThe tree is a zelkova of about 700 years old, 28 metres tall and seven and a half metres round. A couple of metres up, the trunk splits into four huge limbs. They rest on metal supports, and parts of the trunk have been treated for rot. Six younger zelkovas have grown up around it.",
       "verified_sources": [
         "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8_%ED%99%94%EC%96%91%EB%8F%99_%EB%8A%90%ED%8B%B0%EB%82%98%EB%AC%B4",
-        "http://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=2331100020000"
+        "http://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=2331100020000",
+        "Plaque at the tree by the Seoul Metropolitan Government (Seoul Natural Heritage), photographed by a reader 2026-12-24"
       ],
       "access": "Free, in a small public green space in Hwayang-dong.",
       "transport": "Konkuk University Station (Lines 2 and 7), about a 20 minute walk or a short ride on bus 102.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/%EC%84%9C%EC%9A%B8_%ED%99%94%EC%96%91%EB%8F%99_%EB%8A%90%ED%8B%B0%EB%82%98%EB%AC%B4.jpg",
-        "license": "KOGL Type 1",
-        "attribution": "Cultural Heritage Administration of Korea, via Wikimedia Commons",
+        "url": "https://ancienttrees.app/photos/seo_006-the-hwayang-dong-zelkova-c19e5fa3.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
         "width": 1200,
-        "height": 1051,
-        "taken_month": 8
+        "height": 1600,
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_db04c8fdd8186832a156a36a",
+        "sighting_id": "c19e5fa3-fa7f-4e8c-9d63-6d06ab3c2177",
+        "note": "Photographed by a reader and sent through the app (date unknown); a viewing pass approved it on 2026-12-24: The whole zelkova in winter, bare: a massive short trunk splitting low into many heavy spreading limbs, a broken snag in the middle, a low railing round it. The real tree, where our old lead showed a conifer. Species seen: deciduous broadleaf, bare, fine twiggy crown on heavy limbs, a zelkova's vase shape. Fits the description: a huge trunk splitting a few metres up into big limbs, a railing round it in a small green space with blocks of flats behind, as the story and recognition line say. Beside the photographs on the page: Our held Commons lead shows an evergreen conifer with one straight stem and a propped low limb; this is a bare deciduous broadleaf with a short trunk splitting into many limbs. Two different trees; ours was the wrong photograph, this one is the zelkova the sign at the spot names (the reader's other photograph, 7 m away)... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "ai_generated",
       "location_precision": "confirmed",
@@ -265,7 +270,31 @@
         "name": "Seoul Metropolitan Monument No. 2 (Seoul Metropolitan Government), no. Seoul Monument 2 (KHS id 23,00020000,11)",
         "url": "http://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=2331100020000"
       },
-      "height_m": 28
+      "height_m": 28,
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/seo_006-the-hwayang-dong-zelkova-79b3f5e5.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "season_seen": "bare",
+          "sign_subject": true,
+          "source": "contributor",
+          "contributor_user_id": "p_db04c8fdd8186832a156a36a",
+          "sighting_id": "79b3f5e5-1502-4aad-93bb-5034dc2e266a",
+          "note": "Photographed by a reader and sent through the app (date unknown); a viewing pass approved it on 2026-12-24: The tree's own sign (Seoul Natural Heritage, 'Zelkova Tree in Hwayang-dong', 28 m tall, 7.5 m round at chest height), with the bare zelkova's trunk and limbs behind it. Goes in the gallery behind the lead. Species seen: bare deciduous broadleaf behind the sign, grey-brown trunk splitting low into heavy limbs; the sign names it a zelkova. Fits the description: the sign names this tree, the Hwayang-dong zelkova, with the 28 m height and 7.5 m girth our page gives; the trunk behind it splits into big limbs. Beside the photographs on the page: Our held Commons lead shows an evergreen conifer with scale leaves and one straight stem; the tree behind this sign is a bare deciduous broadleaf whose trunk splits low into limbs. Two different trees, and ours is the wrong one: the sign at the spot names the zelkova... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ],
+      "photo_replaced": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/%EC%84%9C%EC%9A%B8_%ED%99%94%EC%96%91%EB%8F%99_%EB%8A%90%ED%8B%B0%EB%82%98%EB%AC%B4.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Cultural Heritage Administration of Korea, via Wikimedia Commons",
+        "status": "held"
+      },
+      "girth_cm": 750,
+      "verify_notes": "2026-12-24: girth 750 cm from the ambassador of Seoul (suggested edit, report 1000227); the plaque at the tree agrees: 'This tree is a Zelkova and measures 28 meters tall and 7.5 meters wide in circumference at chest height. A pavilion called \"Hwayangjeong\" is located near the tree. There used to be a ranch near the pavilion that raised horses, and King Sejong of the Joseon is known to have appreciated the landscape and the view of horses romping around the pavilion.' The old Commons lead showed an evergreen conifer, not this tree; held and replaced by a reader's photograph of the bare zelkova."
     },
     {
       "id": "seo_007",

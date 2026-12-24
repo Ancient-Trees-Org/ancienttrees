@@ -135,6 +135,50 @@
    "agreed": null
   },
   {
+   "id": "sight:79b3f5e5-1502-4aad-93bb-5034dc2e266a",
+   "seen": "2026-12-24",
+   "kind": "photo of a tree we map",
+   "tree": "The Hwayang-dong Zelkova",
+   "city": "Seoul",
+   "species": "Saw-leaf Zelkova (Zelkova serrata)",
+   "photo": "out/sightings/79b3f5e5-1502-4aad-93bb-5034dc2e266a.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 25,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Saw-leaf Zelkova (Zelkova serrata)"
+   },
+   "verdict": "publish",
+   "reason": "Gallery of seo_006 behind the lead: the tree's Seoul Natural Heritage sign (28 m, 7.5 m girth) with the bare trunk behind; sign_subject, never the lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:c19e5fa3-fa7f-4e8c-9d63-6d06ab3c2177",
+   "seen": "2026-12-24",
+   "kind": "photo of a tree we map",
+   "tree": "The Hwayang-dong Zelkova",
+   "city": "Seoul",
+   "species": "Saw-leaf Zelkova (Zelkova serrata)",
+   "photo": "out/sightings/c19e5fa3-fa7f-4e8c-9d63-6d06ab3c2177.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 18,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Saw-leaf Zelkova (Zelkova serrata)"
+   },
+   "verdict": "publish",
+   "reason": "Lead of seo_006: the whole Hwayang-dong zelkova, bare in winter, about 20 m from our confirmed pin. It replaces a Commons lead that showed an evergreen conifer, not a zelkova (register and ko.wikipedia name a zelkova, the tree's own sign photographed in the same send agrees).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:bc700c57-8ed5-4706-883a-f71390612a22",
    "seen": "2026-12-23",
    "kind": "a tree we do not map",
