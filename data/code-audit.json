@@ -2347,6 +2347,16 @@
    "found_by": "test",
    "test": "AncientTreesTests/WhenAPhotographIsDeleted",
    "fixed_in": "1ba4f875a"
+  },
+  {
+   "id": "APP-CODE-unused-topspecies",
+   "surface": "APP",
+   "kind": "CODE",
+   "file": "ios/AncientTrees/AncientTrees/Screens/MapTab.swift:1647",
+   "summary": "MapTab.topSpecies is never read; it groups and sorts the whole catalogue but nothing calls it.",
+   "fix": "Delete the property.",
+   "first_seen": "2026-12-24",
+   "status": "open"
   }
  ]
 }

@@ -19,6 +19,12 @@ Severities: **BLOCKER** (the site is wrong or broken; runs treat as rung 2),
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-24 code (full)
+
+- APP-CODE-unused-topspecies, ios/AncientTrees/AncientTrees/Screens/MapTab.swift:1647: MapTab.topSpecies is never read.
+
+Coverage note: a pattern-led pass, not a line-by-line read. Checked force unwraps, first() and [0] on Android and iPhone, SwiftUI computed properties that run on every redraw, and listener handling in the website scripts (soft-nav records and removes them, so no double listeners). All clean. The largest files (TreeDetail.kt, MainActivity.kt, Discover.kt, signin-js.ts, map-page-script.ts) were not read whole.
+
 ## 2026-12-24
 
 Last 24 hours: one data commit (Chiang Mai cnx_001 gets a second reader photograph in the gallery, the lead unchanged), plus the Android/iOS adding-a-tree work from 12-23. Built chiang-mai.html and its yang na page: no em dashes, the new photograph is a reader's, all rights reserved, with no name printed, as the 2026-09-04 rule requires.
